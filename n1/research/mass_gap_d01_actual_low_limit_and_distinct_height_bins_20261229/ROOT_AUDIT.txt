@@ -1,0 +1,20 @@
+START ActualD01HistoryLimit
+'XuGap.ActualD01HistoryLimit.actual_low_density_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryLimit.actual_uniform_low_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryLimit.physical_spacing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryLimit.actual_sequence_window_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryLimit.actual_low_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryLimit.actual_low_limit_not_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+9a6ae2bd6ce0bbfe009bd28cbf9fb79054d222969e641c378008124416f8426a  XuGap/ActualD01HistoryLimit.lean
+START ActualD01HeightProjectionSum
+'XuGap.ActualD01HeightProjectionSum.low_projection_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightProjectionSum.height_set_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightProjectionSum.low_projection_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+258f9b18ec099c6f614a8ca4a9f94f619c59f7146fea934337bd78b31919505c  XuGap/ActualD01HeightProjectionSum.lean
+START ActualD01MaskedBinSum
+'XuGap.ActualD01MaskedBinSum.masked_density_zero_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01MaskedBinSum.masked_density_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01MaskedBinSum.original_bin_density_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+a6971c40634429f53803810807cd1df1390e96b03fb88d7129735e9ee81e8c14  XuGap/ActualD01MaskedBinSum.lean

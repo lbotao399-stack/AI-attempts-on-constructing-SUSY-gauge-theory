@@ -1,0 +1,17 @@
+START ActualPointRemainderGraph
+'XuGap.actualPointRemainder_graphBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointRemainder_graphConverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+f608b7936f9b7e6e5a657b17d60dd3ad910fad3e63764aea952990cce3f20809  XuGap/ActualPointRemainderGraph.lean
+START ActualPointRemainderUniformGraph
+'XuGap.actualPointRemainder_uniformGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+d159fd625d4f1398330d222cdf6444aae2eaf93a312e439dcf63be16f0263658  XuGap/ActualPointRemainderUniformGraph.lean
+START ActualWilsonTailStart
+'XuGap.actualWilsonTailStart_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailStart_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailStart_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailStart_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+dc01bb3d41312f42f742ef4f029aea6cba2c6f262e25186d35a7e67fc7a354dc  XuGap/ActualWilsonTailStart.lean
+START ActualCommonWilsonTailStartGraph
+'XuGap.actualCommonWilsonWordTailStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonWilson_tailStartGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+dbd72f4f4f0e9116f4c8469e8d479f3e220edaea3848e5c48371e05049302cc4  XuGap/ActualCommonWilsonTailStartGraph.lean

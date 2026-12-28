@@ -1,0 +1,14 @@
+# Original same-history complete-coordinate discrepancy and all-band spectral variation
+
+Physical cutoff fixed, original undivided coefficient and original vacuum Z. Let h be preweight history with literal fine Haar marginal. Define complex density W(f,g)=gaugeDensity(U) fieldWord(U,0,[f,g])/Z, where f is plus and g minus pure chiral actual row at each draw. A fixed one-end difference f=B−T stays plus. Define 
+C_f(i)=W(f,e_i), with every original coordinate e_i, no norm of inverse substituted. Row linearity exact even singular gives W(f,g)=g C_f (column pairing, no conjugation). Define opposite left column similarly.
+
+On regular D, original two-word W(f,g) = vacuum times g T(-C) fᵀ, charge transpose covariance Eᵀ C=C E, E positive-height orthogonal mask commutes T. Hence W(f E,g)=W(f,g E). On singular D both sides zero by actual pure opposite source rank bound; off collar weighted density zero. Thus for each E positive spectral mask,
+
+W(fE,g)=(g E) C_f=(g E)(E C_f).
+
+This holds for each distinct height projector and for any union mask (including arbitrary sharp partitions); no eigenvector frame choice. For mutually orthogonal mask blocks E_j at a single history draw,
+
+Σ_j |W(f E_j,g)| ≤ (Σ_j ||gE_j||₂²)^.5 (Σ_j ||E_j C_f||₂²)^.5 ≤ ||g||₂||C_f||₂.
+
+Euclidean row and column norms, exact Hermitian E. Indeed bilinear row-column pairing Cauchy follows through conjugated row, both frame sums orthogonal. For the discrepancy at second row, use W(fE_j,g)= (f E_j) C'_g, identical directly. This pointwise square-sum bound applies to fixed finite spectrum (repeated heights combined); a weight in modulus ≤1 can be inserted anywhere, and even an adaptive measurable partition does not alter inequality. Finite variation measurable via dyadic bins without spectral frame selection. Multiply and integrate on the SAME normalized physical source density already included in C_f. If ||g||≤sqrt(a)P and the original Probe donor supplies sqrt(a)∫||C_f||≤ε, then total variation of this endpoint discrepancy over arbitrary positive subbands ≤P ε. No additional power of a or count of bands, no multiplication of separate random norms with separate histories. For actual pair B,B→T,T sum the two endpoint differences. For T,T comparator, sharp high mask 1_(c>ab) and actual row norm sqrt(a)c,d implies integrated |W_high(T,T)|≤cd/b from true D^-1 on high, independent of inverse-bad norm. Absolute variation high partition itself can be paid by same orthogonal Cauchy with mask reciprocal; no internal low total variation bound for T,T follows. Source-weighted whole-coordinate discrepancy Probe is an actual analytic premise, not proved by finite identity. Higher composite words need actual pair-removal/remaining-word source supplier, not generic iteration of the two-row result. This is U08/U09 finite connector only.

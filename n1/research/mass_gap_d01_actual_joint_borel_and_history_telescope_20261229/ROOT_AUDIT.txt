@@ -1,0 +1,46 @@
+START ActualD01JointBorelMask
+'XuGap.ActualD01JointBorelMask.denominator_on_config_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01JointBorelMask.denominator_on_config_inv_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01JointBorelMask.rational_on_config_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01JointBorelMask.high_approx_on_config_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01JointBorelMask.equal_approx_on_config_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01JointBorelMask.strict_high_joint_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01JointBorelMask.equal_height_joint_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ae1d5fb35b6d22bf24e3e469a44e856024d32d1d16f757566098d944fd094e06  XuGap/ActualD01JointBorelMask.lean
+START ActualD01OriginalMaskedLinearity
+'XuGap.ActualD01OriginalMaskedLinearity.original_two_word_bra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.original_two_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.original_two_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.masked_density_add_mask' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.masked_density_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.masked_density_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalMaskedLinearity.masked_density_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4bec67ae75dedfab0150f16e8822f662507fb85d412739f26828e90dd19cda60  XuGap/ActualD01OriginalMaskedLinearity.lean
+START ActualD01HistoryHighTelescope
+'XuGap.ActualD01HistoryHighTelescope.high_density_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryHighTelescope.original_high_comparison_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c93ff0a1f07fb30ecf5b0416bceeaa9ecb8650d8236ac158ffd62d4549cc8ac1  XuGap/ActualD01HistoryHighTelescope.lean

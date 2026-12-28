@@ -1,5 +1,5 @@
 import FixedPair
-import EquatorFields
+import ConeCovariance
 
 /-!
 # Deriving the spatial initial identity from the two averaged estimates
@@ -7,8 +7,9 @@ import EquatorFields
 The boundary value is evaluated only at the cut of the original smoothed
 spatial product. All positive-time samples use the two actual moving
 primitives. At the boundary one may either continue the angular error
-using the disk, use first-order meridian transport of the raw product
-or use a reflected test on the same sector, including the fixed
+using the disk, use first-order meridian transport, use weak first-order
+covariance on the six planes or use a reflected test on the same
+sector, including the fixed
 weighted time integral without any rate in the separation.
 -/
 noncomputable section
@@ -91,6 +92,7 @@ def trace_expansion (T₀ : SpinMultiplet C₀ B₀ R₀)
       (∀ y, cut w e ((K w).i y) = C₀.full (M.embed y) e) ∧
       (spatial_trace a.U w e (inwardU x e) ∨
         equator_transport C₀ φ z w e (inwardU x e) ∨
+        equator_action C₀ φ z w e (inwardU x e) ∨
         reflectedTest J₀ s.Ω (heatPair x) (heatPolar a.U w)) ∧
       (∀ t, 0 ≤ t → cut w e (((K w).ray z).field t) = inwardN x e t))
 
@@ -140,7 +142,8 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
       have spatial : spatial_error a.U p.w e (inwardU x e) :=
         err.elim (trace_spatial_error a.U s p.unit radial) (fun h₁ =>
           h₁.elim (equator_spatial_error a.U s modes h₀.1.le p.unit radial)
-            (fun hn => reflect a.U hn e h₀.1))
+            (fun h₂ => h₂.elim (action_spatial_error a.U s modes h₀.1.le p.unit p.spatial radial)
+              (fun hn => reflect a.U hn e h₀.1)))
       exact tested_spatial_part a.U M.separates fp positive modes p.unit h₀.1.le spatial
         U.U (fun _ _ => rfl)
   refine ⟨?_,cost,B₁,_,rfl,pt,b⟩

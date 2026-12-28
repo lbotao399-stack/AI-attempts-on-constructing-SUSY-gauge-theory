@@ -1,0 +1,5 @@
+# Actual positive spectral masks and complete-coordinate source discrepancy
+
+Two exact native source modules, 18 root trust-zero standard-axiom reports, independent source-scope ACCEPT. Actual positive/zero masks are Borel, and the positive-low mask is jointly Borel in the physical cutoff. The original undivided exterior two-word source, opposite chirality and full coordinate expansion give row contraction and the two endpoint discrepancy-column bounds before integration. The independent finite inverse-budget and all-band discrepancy arguments are exact same-history statements; orthogonal partition Cauchy introduces no band-count factor. The original Probe cap is still an analytic premise.
+
+The accompanying U09 criterion note distinguishes low-window approximation to a positive physical uncut two-point test from absolute vanishing of that low contribution. No rubric change, uniform original all-test source-weighted control or U08/U09 completion follows. Research evidence only, no score change.

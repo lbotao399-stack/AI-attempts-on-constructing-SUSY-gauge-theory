@@ -1,0 +1,3 @@
+# Actual original low-limit identity and distinct spectral-height bin sums
+
+Three independently accepted exact native modules, 12 root trust-zero standard-axiom reports. Physical spacing d/n is literal; original low error equals high magnitude before integration, and supplied high asymptotics transfer without alteration to the low approximation. If the uncut limit is nonzero, the signed low limit is nonzero. Actual distinct positive heights sum to the exact low filter and bin differences; original masked source density is additive and agrees with the finite distinct-height sum, even at deficient matrix rank. No arbitrary measurable eigenframe, no estimate of the actual high asymptotic or full-family absolute low variation. No U08/U09 or flagship score change.

@@ -1,0 +1,16 @@
+START NativePairSiteAlgebra947
+'XuGap.NativePairSiteAlgebra947.siteKernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteAlgebra947.siteKernel_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteAlgebra947.siteKernel_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteAlgebra947.siteKernel_sharp_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSiteAlgebra947.siteTrace_product_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+86e2231403e134c7e37e11483c4bf13452be5f120e13e69b3f1a93df32f15705  XuGap/NativePairSiteAlgebra947.lean
+START NativePairTwoVectorBessel947
+'XuGap.NativePairTwoVectorBessel947.two_vector_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+77ce386f6ac8df27e1729267298bb0ea921ca77ec060e5f40793ead06c36e04e  XuGap/NativePairTwoVectorBessel947.lean
+START NativeBandReducedProjection947
+'XuGap.NativeBandReducedProjection947.occupiedPlus_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandReducedProjection947.occupiedPlus_range_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandReducedProjection947.occupiedPlus_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeBandReducedProjection947.occupiedPlus_range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+da4f83b9eace4fb1fcbd379ff912aee66b27e1644f1a34fe0ac5a1ec38e414f4  XuGap/NativeBandReducedProjection947.lean

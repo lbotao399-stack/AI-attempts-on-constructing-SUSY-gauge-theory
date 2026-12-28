@@ -1,0 +1,79 @@
+START ActualD01SourceOrderPhase
+'XuGap.ActualD01SourceOrderPhase.source_exponent_add_two' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualD01SourceOrderPhase.source_phase_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SourceOrderPhase.source_phase_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SourceOrderPhase.source_phase_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SourceOrderPhase.source_phase_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+e6594978a20a948348d74e0316bafed5735e6a3876184bb05528f59b4757614b  XuGap/ActualD01SourceOrderPhase.lean
+START ActualD01AllRankHeightEdge
+'XuGap.ActualD01AllRankHeightEdge.remove_centered_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHeightEdge.original_height_word_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01AllRankHeightEdge.height_preimage_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHeightEdge.regular_height_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHeightEdge.original_centered_height_remove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01AllRankHeightEdge.original_centered_height_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+92aa825872b9fc4b1171a1b04b2259ef4bb00a6f8004de959875acb8b206524f  XuGap/ActualD01AllRankHeightEdge.lean
+START ActualD01AllRankHighEdge
+'XuGap.ActualD01AllRankHighEdge.real_spec_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.high_reciprocal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.high_preimage_matrix_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.high_preimage_row_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.high_preimage_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.overlap_complement_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.all_rank_high_centered_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.original_high_centered_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01AllRankHighEdge.original_high_word_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+b780b51b66f99dfd9b57f92cbc0e6f8d8d2578acfd8e8e6615027a02cef60b3a  XuGap/ActualD01AllRankHighEdge.lean
+START ActualD01CollarEnergyExtension
+'XuGap.ActualD01CollarEnergyExtension.overlap_extension_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.overlap_extension_eq_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.energy_extension_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.energy_extension_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.energy_extension_eq_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.original_mask_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.psdMask_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01CollarEnergyExtension.extension_mask_eq_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+243dc53ed1c2d1f5461ee3da09f79d1bf1128b6f12f490bdb897060ef2d63ae1  XuGap/ActualD01CollarEnergyExtension.lean
+START ActualD01RationalScalarMask
+'XuGap.ActualD01RationalScalarMask.ratio_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalScalarMask.ratio_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalScalarMask.rational_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalScalarMask.rational_strict_high_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01RationalScalarMask.rational_equal_height_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+767b370a7423e60c49ed7d8bdae3e895ebf9710d949190b517924df70da340e5  XuGap/ActualD01RationalScalarMask.lean
+START ActualD01RationalMatrixMask
+'XuGap.ActualD01RationalMatrixMask.denominator_values_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.psd_pow_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.denominator_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.denominator_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.denominator_det_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.rational_matrix_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.high_approx_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.equal_approx_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.high_approx_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01RationalMatrixMask.equal_approx_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ba8155c8591e32ea2319c8ad952874c35463b6f486896ca4a29d39facbb191eb  XuGap/ActualD01RationalMatrixMask.lean

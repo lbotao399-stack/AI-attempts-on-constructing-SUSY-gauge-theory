@@ -1,0 +1,34 @@
+START ActualCenterTimeUniformGraph
+'XuGap.actualCenterTime_uniformWeightedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterTime_uniformGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+1d52b0bfae00d0c769beb5a0c958d00a1f642a2c1d6058e031dfa0add6f86217  XuGap/ActualCenterTimeUniformGraph.lean
+START ActualOriginalCenterTimeEqMap
+'XuGap.actualOriginalCenterTime_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalCenterTime_eqMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalCenterTime_uniformGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+1ce204a4a0361786a15ba44b813260dd2387f8ee035a1182d9659170581521e6  XuGap/ActualOriginalCenterTimeEqMap.lean
+START ActualWilsonCorrected
+'XuGap.actualWilsonCorrected_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonCorrected_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+66171e3b7432b59393fe91b1db64d62cf20fd67c2ee6612498f7df5217656fc4  XuGap/ActualWilsonCorrected.lean
+START ActualWilsonTailPoint
+'XuGap.actualWilsonTailCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTail_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailCost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailCost_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTailPointForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+08f5e4443487433443c3ee559bba20ce0d107d1e3a55b1dc05535c6c853dbb95  XuGap/ActualWilsonTailPoint.lean
+START ActualWilsonTailGraph
+'XuGap.actualWilsonTail_graphBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWilsonTail_graphConverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+22b461e8ab7db3c8e376ff6fa4169b7aabdccf3930906cee05c2094948b1fd34  XuGap/ActualWilsonTailGraph.lean
+START ActualWilsonTailUniform
+'XuGap.actualWilsonTail_uniformGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+697b5daa70c6e0bc4c9b1588cc052bc353f067facc452ba930666b15d3070eac  XuGap/ActualWilsonTailUniform.lean
+START ActualWilsonCorrectedGraphSource
+'XuGap.actualWilsonCorrected_graphSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+0bbc9d34a3bbc39571ef3e47f9392fb4cb0844eb6fa4cff121f6f83b47e4a639  XuGap/ActualWilsonCorrectedGraphSource.lean
+START ActualCommonWilsonGraph
+'XuGap.actualCommonWilsonWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonWilson_graphSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+29dbc4da99d488e4cd255c984013667be3efbc5f584cbcb7c902135e595a73f9  XuGap/ActualCommonWilsonGraph.lean

@@ -1,0 +1,44 @@
+START ActualD01PositiveBorelMask
+'XuGap.ActualD01PositiveBorelMask.threshold_seq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.positive_mask_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.positive_mask_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.zero_mask_eq_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.zero_mask_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.positive_low_eq_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveBorelMask.positive_low_joint_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ca5972517aa872c32b31cff245f37e57f861348e79712314e75db079fbbb4218  XuGap/ActualD01PositiveBorelMask.lean
+START ActualD01HistoryDiscrepancyColumn
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_history_left_discrepancy_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_history_discrepancy_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_two_right_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_two_left_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.high_projection_minus_chir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_opposite_high_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_history_column_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.original_history_left_column_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.row_high_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.history_high_discrepancy_column_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryDiscrepancyColumn.history_high_left_discrepancy_column_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d3eef464baa3ea48b85be0f7835ed0a86e4883737228765bc07a87accc238079  XuGap/ActualD01HistoryDiscrepancyColumn.lean
