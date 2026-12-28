@@ -1,0 +1,7 @@
+MagneticLandauGaussian947.lean: 5 declarations checked
+MagneticLandauGap947.lean: 4 declarations checked
+MagneticLandauResidue947.lean: 8 declarations checked
+MagneticLandauFourier947.lean: 3 declarations checked
+MagneticFourierXDerivative947.lean: 1 declarations checked
+MagneticLandauModeKernel947.lean: 6 declarations checked
+PASS 27 trust-zero declarations; standard axioms only.
