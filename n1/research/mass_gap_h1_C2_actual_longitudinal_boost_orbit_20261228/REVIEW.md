@@ -1,0 +1,1 @@
+Independent 944 exact ACCEPT true longitudinal rapidity and actual Lorentz inverse position phase, actual BandGrid transfer, dual time move and same compact approximation shift. Root independently replayed four exact sources under trust zero; 11 standard reports no diagnostics. No numerical boost power, locality change, full C2 or terminal proof claimed.

@@ -1,0 +1,82 @@
+[
+  {
+    "module": "XuGap.ActualEvenBoostPowers67",
+    "kind": "new",
+    "path": "ActualEvenBoostPowers67.lean",
+    "blob": "fff2950b8f04fd124b1bb5d677cbbdbd6623a678",
+    "sha256": "e4bb55566d187337f3ab1d5684f912933f22600f1b11324a3547990522712411",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualSpatialAxisRotation",
+    "kind": "new",
+    "path": "ActualSpatialAxisRotation.lean",
+    "blob": "28c656134f4f81d3f038877993e4f78f1f0e96ce",
+    "sha256": "6728fc8c9db6017f80042e22b92471596ec7e58d3914fe388101ef8b450dcd1b",
+    "prints": 6
+  },
+  {
+    "module": "XuGap.ActualTransferRotate",
+    "kind": "new",
+    "path": "ActualTransferRotate.lean",
+    "blob": "c5c6974c114849df2e94ebf133bc3bda66e7ca8e",
+    "sha256": "996fb761a86217cb0a9533423cb8e58d3766b2557236fd2f16d14063915a94f6",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualPhysicalShellRotate",
+    "kind": "new",
+    "path": "ActualPhysicalShellRotate.lean",
+    "blob": "ab6329bd5d45d034d4176d26e34ce2f155534fc3",
+    "sha256": "3176f4d2afe94d61889d9cebbfae83f0d060c7ce0634882e41eb490c75ace92b",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualNullChartRotation",
+    "kind": "new",
+    "path": "ActualNullChartRotation.lean",
+    "blob": "40e2c26ca54092b4fe0349da55d6f8ebdc7e3787",
+    "sha256": "6fa3dfc8ae83284eb769612ad1f68783caa71243c76b94db9b051d209111b8ae",
+    "prints": 5
+  },
+  {
+    "module": "XuGap.ActualRotateTransferPatch",
+    "kind": "new",
+    "path": "ActualRotateTransferPatch.lean",
+    "blob": "b0805c7b453bab8c8287b51d434fed6f94b64302",
+    "sha256": "b9b64a6d294aaae75863d9326b0ef3779bbecd4fe62ade845142154bcf78078e",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualHullFieldLinearity",
+    "kind": "new",
+    "path": "ActualHullFieldLinearity.lean",
+    "blob": "7d962b0194edb2c61492a49bc94251820b2b5a64",
+    "sha256": "98c7c2428758f176a9b5fc447f6c7da12158a3aefcdabf1622ddeb4e8ad2e476",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualAngularEventual",
+    "kind": "new",
+    "path": "ActualAngularEventual.lean",
+    "blob": "39401e42c7f9ba2ba34f66053a47a549d2f1a695",
+    "sha256": "0ea8db7146f309d5ec24a4bafc838ff41f0537865024241b0bc91a5e5ae8fe49",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualAllAxisPointPowers",
+    "kind": "new",
+    "path": "ActualAllAxisPointPowers.lean",
+    "blob": "5e323d0c510f351f41de5f7aac6360901a3078d5",
+    "sha256": "580e05dbe0824a9370ee64a041fd48fd098789756f2072077d9a216356a6beb7",
+    "prints": 4
+  },
+  {
+    "module": "XuGap.ActualHullAngularPowers",
+    "kind": "new",
+    "path": "ActualHullAngularPowers.lean",
+    "blob": "83f1b5cc8d41ffef88321575e464b89b98c77002",
+    "sha256": "03406fe95847cd7ec278708e6b8e3910a1634fdc00dc22d004074c7b413df1a2",
+    "prints": 4
+  }
+]

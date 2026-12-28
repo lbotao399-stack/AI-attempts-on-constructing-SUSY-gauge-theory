@@ -1,0 +1,4 @@
+Complex-skew perturbation checks: 2040; maximum actual/bound: 1.000000000
+Actual-matrix spectral minor checks: 2040; radii: 0.1, 0.5, 2.0
+Zero/near-zero unitary-congruence minor checks: 504; full saturation retained
+PASS: finite floating-point inequalities only; no physical probability, integral, or uniformity certificate

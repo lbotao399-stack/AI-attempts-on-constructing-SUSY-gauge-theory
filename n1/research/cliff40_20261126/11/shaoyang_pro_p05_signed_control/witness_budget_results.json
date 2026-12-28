@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "method": "exact rational arithmetic; Machin alternating series, positive Taylor remainder, integer sqrt",
+  "physical_input": {
+    "N": 432,
+    "V": 34828517376,
+    "negative_mass_m": "-9820671690445/100000000000000000",
+    "witness_source": "stage45_wilson_homogeneous_sign_20261128/verify_homogeneous_sign.py",
+    "new_auxiliary_a": "4/7",
+    "new_auxiliary_epsilon": "49/V",
+    "same_radius_pair_cost": "3135/3136"
+  },
+  "certified_intervals": {
+    "pi": [
+      "3141592653589793/1000000000000000",
+      "1570796326794897/500000000000000"
+    ],
+    "new_E": [
+      "422963138369/10000000000",
+      "42296313837/1000000000"
+    ],
+    "old_E": [
+      "14012235/4",
+      "3503058751/1000"
+    ]
+  },
+  "exact_consequences": {
+    "new_E_less_than": "423/10",
+    "old_E_greater_than": "3503000",
+    "same_radius_source_ratio_less_than": "2500000000000000000",
+    "average_sign_greater_than": "4/10000000000000000000",
+    "Z_over_selected_Z_star_greater_than": "4/10000000000000000000"
+  },
+  "noncertificate_display_only": {
+    "new_E_lower_endpoint": 42.296313836930324,
+    "new_E_upper_endpoint": 42.29631383693034,
+    "old_E_lower_endpoint": 3503058.750341831,
+    "old_E_upper_endpoint": 3503058.7503418326
+  },
+  "scope": "finite original thermal measure at the same mass as the N432 sign witness; no numerical gauge integration and no thermodynamic claim"
+}

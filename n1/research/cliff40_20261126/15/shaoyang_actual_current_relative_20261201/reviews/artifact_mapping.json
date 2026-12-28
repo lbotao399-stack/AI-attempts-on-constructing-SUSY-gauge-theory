@@ -1,0 +1,66 @@
+{
+  "source_review_manifest": "final_review.json",
+  "review_manifest_sha256": "cb5502a1f3a0622cca8d14fdcf119f383edc6ac50945893c8418e382c40b282f",
+  "copied_artifacts": {
+    "final_review.md": {
+      "path_relative_to_packet": "REVIEW.md",
+      "sha256": "e0e8edf4065285e25acc09715c3992ca5832fc8846e9097bed360edce308e6b1",
+      "bytes": 13119
+    },
+    "final_source_preservation.json": {
+      "path_relative_to_packet": "reviews/final_source_preservation.json",
+      "sha256": "7099ce56bc296dc7c7f9309f5f2a8740e9f3d0896b2c9a0116363008c41c663f",
+      "bytes": 6061
+    },
+    "final-replay/all.json": {
+      "path_relative_to_packet": "reviews/final-replay/all.json",
+      "sha256": "f6ea11a32d2a798649226d9d8d9494a7f1b2fa7c11067310fa91c5beddddf502",
+      "bytes": 3870
+    },
+    "independent_trace_replay.py": {
+      "path_relative_to_packet": "reviews/independent_trace_replay.py",
+      "sha256": "55e56a252303016c8b7578fd8825649dc8218d597047542e4d2c4bd2d31945ba",
+      "bytes": 3984
+    },
+    "independent_trace_receipt.json": {
+      "path_relative_to_packet": "reviews/independent_trace_receipt.json",
+      "sha256": "be58389e59e861198a56f496075ec90b7bb5fd6c452fa9beb528aba16173c564",
+      "bytes": 3885
+    },
+    "independent_weighted_replay.py": {
+      "path_relative_to_packet": "reviews/independent_weighted_replay.py",
+      "sha256": "01f914ef2ce85114a1b81274702f43540de4027428a6f49fdecb8202ecdf1bbf",
+      "bytes": 2824
+    },
+    "independent_weighted_receipt.json": {
+      "path_relative_to_packet": "reviews/independent_weighted_receipt.json",
+      "sha256": "87486f8f97f92734bcc0b75083744fec4ccafe0436591f3a6754105c8a2eb4a4",
+      "bytes": 503
+    },
+    "independent_frequency_replay.py": {
+      "path_relative_to_packet": "reviews/independent_frequency_replay.py",
+      "sha256": "96b84c03cfe96b54445dd1e90b98655b761908332ae80ce28d9c5b4a905d5439",
+      "bytes": 3599
+    },
+    "independent_frequency_receipt.json": {
+      "path_relative_to_packet": "reviews/independent_frequency_receipt.json",
+      "sha256": "5a8aeedb3c409d785bb7c6c05079bfa2079144c9c186767071f85ecccac872fe",
+      "bytes": 1308
+    },
+    "input242-replay.json": {
+      "path_relative_to_packet": "reviews/input242-replay.json",
+      "sha256": "75cb06c2bb97e53e3052f463d16665da677975b9f281c18be4148d6862f5fa60",
+      "bytes": 873
+    },
+    "input239-bindings.json": {
+      "path_relative_to_packet": "reviews/input239-bindings.json",
+      "sha256": "12b8389edd824718c2006b1cffed872ef714bfbbe2f9b600fbe2f6e2e9779c6a",
+      "bytes": 1238
+    },
+    "unchanged_governance.json": {
+      "path_relative_to_packet": "reviews/unchanged_governance.json",
+      "sha256": "6860bd67aa1aeb957e0e25d01256c4917a2160c1f36babf1f80455af3a73c7b4",
+      "bytes": 379
+    }
+  }
+}

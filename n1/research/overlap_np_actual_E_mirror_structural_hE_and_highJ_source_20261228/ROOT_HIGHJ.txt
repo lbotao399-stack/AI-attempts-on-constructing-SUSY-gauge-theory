@@ -1,0 +1,3 @@
+PASS exact longitudinal Laurent identity and trace 45
+PASS integer symmetrized numerator
+I_T certified 1.1699796124232302 1.1710477291340198

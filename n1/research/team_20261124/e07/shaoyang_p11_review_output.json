@@ -1,0 +1,42 @@
+{
+  "independent_method": "direct 2x2 matrix clovers; complete 972x972 H, all colors/spins/sites",
+  "script_sha256": "7703d4950a2c10583ec54d5fcf9af1113bd8cad33d1896c43dd2f64902577ae9",
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "sympy": "1.14.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O"
+  },
+  "invocation": {
+    "python_executable": "/private/tmp/shaoyang-susy-04-venv/bin/python",
+    "script": "/private/tmp/shaoyang-susy-pro-20261201-p11/n1/research/team_20261124/e07/shaoyang_p11_review_checks.py",
+    "isolated": true,
+    "dont_write_bytecode": true,
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "portable_command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B n1/research/team_20261124/e07/shaoyang_p11_review_checks.py",
+  "N": 3,
+  "checks": [
+    {
+      "holonomy": true,
+      "dimension": 972,
+      "kernel_dimension_m0": 4,
+      "C_D_skew_error": 0.0,
+      "H_hermitian_error": 0.0,
+      "mass_low_operator_norm_times_g_over_V": 0.062333534814229895,
+      "difference_from_expected": 9.113733726869725e-12
+    },
+    {
+      "holonomy": false,
+      "dimension": 972,
+      "kernel_dimension_m0": 0,
+      "C_D_skew_error": 0.0,
+      "H_hermitian_error": 0.0,
+      "mass_low_operator_norm_times_g_over_V": 0.0,
+      "difference_from_expected": 0.0
+    }
+  ],
+  "result": "PASS",
+  "scope": "finite CPU cross-check; no gauge expectation or scale proof"
+}

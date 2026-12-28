@@ -1,0 +1,33 @@
+{
+  "task_id": "shaoyang-susy-pro-20261201-p03",
+  "route": "wilson_majorana",
+  "milestone": "B08",
+  "related_issues": [
+    147,
+    149
+  ],
+  "original_owner": "Li Botao / lbotao399-stack",
+  "human_operator": "Guo Shaoyang",
+  "ai": "ChatGPT, GPT-6 Astra Pro",
+  "authors": [
+    "/root",
+    "/root/covariance_bound",
+    "/root/structural_inverse"
+  ],
+  "distinct_internal_ai_reviewer": "/root/independent_review",
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "input_pr245": "6e08bd5efbb9995ed377675402aa3961b269e509",
+  "input_pr223": "c9db87beb60f435f279905616445aeb4fd897132",
+  "branch": "shaoyang-susy-pro-20261201-p03",
+  "base": "main",
+  "file_scope": [
+    "n1/research/shaoyang_b08_correlated_histories_p03_20261201/",
+    "n1/research/INDEX.md (generated)"
+  ],
+  "first_missing_estimate": "The complete normalized shared-cycle derivative Gram, or the signed covariance difference, together with a same-mass corrected retained determinant margin exceeding the original cutoff error.",
+  "score_change": false,
+  "ownership_change": false,
+  "numerator_endpoint_work": false,
+  "gpu": false,
+  "publication": "draft PR; no main write and no automatic merge"
+}

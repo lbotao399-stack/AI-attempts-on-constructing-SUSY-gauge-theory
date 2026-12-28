@@ -1,0 +1,31 @@
+START NativeExactEndpointSum947
+'XuGap.NativeExactEndpointSum947.exact_endpoint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+e50a1bd5ac874e77e1294276cf17d75db8be149d6360dc7d68c8e9eee5628e81  XuGap/NativeExactEndpointSum947.lean
+START NativeTransportedFieldRegroup947
+'XuGap.NativeTransportedFieldRegroup947.transportedKernel_field_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+054021ba1cf3f37214ebc358eca6b2cc4a540ed3dcd66da2c598b5044d634a36  XuGap/NativeTransportedFieldRegroup947.lean
+START NativeActualBandFieldApply947
+'XuGap.NativeActualBandFieldApply947.physicalBandField_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualBandFieldApply947.nativeBandMatrix_field_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualBandFieldApply947.actual_nativeBandMatrix_field_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+4a4b6aea122eb13b221cb2f067830bc6d581e00bc0f634de6a90b5d38398ddd0  XuGap/NativeActualBandFieldApply947.lean
+START NativeActualPhysicalFieldEnergy947
+'XuGap.NativeActualPhysicalFieldEnergy947.flattenField_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPhysicalFieldEnergy947.matrixFieldApply_flatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPhysicalFieldEnergy947.physical_field_energy_from_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+fa597f59628e7cecd294739d94e378a494f1c95d9ca7730e12c70bde97f62274  XuGap/NativeActualPhysicalFieldEnergy947.lean
+START NativeActualOccupiedThreshold947
+'XuGap.NativeActualOccupiedThreshold947.occupied_uniform_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+298e30d931c1fa7f2a1870785ea5023e7a7aa7e1eb37b3967bbdd24c858be38b  XuGap/NativeActualOccupiedThreshold947.lean

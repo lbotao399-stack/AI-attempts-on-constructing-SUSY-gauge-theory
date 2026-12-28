@@ -1,0 +1,40 @@
+{
+  "N": 36,
+  "arithmetic": "exact SymPy Gaussian integers and rationals",
+  "four_leaf_checks": 2400,
+  "full_current_rank": 2,
+  "magnetic_rank": 4,
+  "mixed_orders_retained": 2,
+  "negative_controls": [
+    "one mixed order omitted fails",
+    "opposite duality flips kernel",
+    "near-cancellation constants 4,16,64"
+  ],
+  "periodic_representatives": 100,
+  "scope": "raw original clover coefficient matrices only; no thermal Q or B/G claim",
+  "source_matrix_shape": [
+    4,
+    12
+  ],
+  "sources": [
+    {
+      "blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md"
+    },
+    {
+      "blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/current_and_ward.md"
+    },
+    {
+      "blob": "9adb6b1ef07cc5ded967fbaad422eb82919d5941",
+      "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+      "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_ward_clover_cancellation.py"
+    }
+  ],
+  "status": "pass",
+  "sympy": "1.14.0",
+  "witness_comparison_square": "-2",
+  "witness_magnetic_square": "2"
+}

@@ -1,0 +1,53 @@
+{
+  "reviewer": "/root/scope_review",
+  "status": "PASS",
+  "method": "complete six-state matrix-product traces plus exact scalar sign check",
+  "direct_trace_records": [
+    {
+      "x": "1/2",
+      "t": 12,
+      "rho_float": 1.470588018674528,
+      "R_over_G_float": -0.17647041493962237,
+      "strict_gram": true,
+      "six_real_combinations_checked": true
+    },
+    {
+      "x": "1/2",
+      "t": 13,
+      "rho_float": 1.4705881811470842,
+      "R_over_G_float": -0.17647054491766742,
+      "strict_gram": true,
+      "six_real_combinations_checked": true
+    },
+    {
+      "x": "1/2",
+      "t": 24,
+      "rho_float": 1.4705882352941047,
+      "R_over_G_float": -0.1764705882352838,
+      "strict_gram": true,
+      "six_real_combinations_checked": true
+    },
+    {
+      "x": "2592/2593",
+      "t": 12,
+      "rho_float": 0.37056070613459924,
+      "R_over_G_float": 0.7278002245701083,
+      "strict_gram": true,
+      "six_real_combinations_checked": true
+    }
+  ],
+  "matching_frequency": {
+    "x": "2592/2593",
+    "sinh_u": "5185/13442112"
+  },
+  "large_exact_sign": {
+    "t": 4096,
+    "r_less_than_3_over_8": true,
+    "R_negative": true
+  },
+  "limits_from_analytic_leading_coefficients": {
+    "B_over_G": "25/17",
+    "R_over_G": "-3/17"
+  },
+  "physical_Wilson_claim": false
+}

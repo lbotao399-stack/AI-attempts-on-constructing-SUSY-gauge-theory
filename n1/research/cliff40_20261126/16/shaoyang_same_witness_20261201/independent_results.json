@@ -1,0 +1,40 @@
+{
+  "GPU": false,
+  "adversarial_intake": {
+    "actual_input_reasons": 27,
+    "declared_hypotheses_are_not_validated_proofs": true,
+    "literal_unknown_placeholders_accepted": [],
+    "rejected_adversarial_candidates": 166
+  },
+  "classification": "distinct internal AI review; finite exact CPU checks",
+  "covariance": {
+    "three_state_nonsymmetric_complex_cases": 120
+  },
+  "finite_algebra": {
+    "minimality": "analytic atom/pair count, not enumeration",
+    "tuple_exterior_polynomials": 14
+  },
+  "formal_verification": false,
+  "mass_windows": {
+    "exact_mass_interval_cases": 240,
+    "independent_log_tests": 18,
+    "stiffness_corollary_arithmetic": true
+  },
+  "physical_integration": false,
+  "reviewer": "/root/scope_reviewer \u2014 OpenAI ChatGPT, GPT-6 Astra Pro",
+  "science_commit": "6291b756293bfa077c637d3783432fa20c3989f3",
+  "sha256": {
+    "PROOF.md": "6ae649cd8c6cf3a222b75ae7351af007e339fde1c12a9921ad7685982d40d752",
+    "README.md": "af5f12fa8006b7936fc178768b2a7636495203136b75e420b998c353dc4f1ce6",
+    "actual_inputs.json": "c7774f194d5a1f637c64939819e2c1bf104b73d9dd217c694567a078ccb54498",
+    "finite_candidate.json": "364a6dd032522e61444dabaf0cf81dbd21125f2750a0fc7eb407065f19b81e48",
+    "verify.py": "38fa84bab8d7670a8229af3a6f4bd51bd845cba3358368fcb0c78e70e8056720",
+    "witness.py": "e8be51beb1f9c6aeee3828b04dc28290886e170b22882c75b73ff13cd3e7dd1c"
+  },
+  "source_transport": {
+    "nonconstant_reference_identities": 4000,
+    "three_state_density_cases": 1273,
+    "weighted_base_measure_cases": 1060
+  },
+  "status": "PASS"
+}

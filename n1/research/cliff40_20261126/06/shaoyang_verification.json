@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; exact",
+  "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "matrix_jet_orders": 8,
+  "ordered_noncommuting_words_through": 6,
+  "holonomy_controls": 40,
+  "affine_comparison_steps": 3,
+  "amplification_steps": 16,
+  "last_amplification": "1431655765/32768",
+  "reset_error_bound": [
+    "47/833",
+    "214/4165"
+  ],
+  "negative_controls": [
+    "Majorana factor",
+    "seagull",
+    "missing fourth jet",
+    "amplified decaying forcing",
+    "singular reset",
+    "omitted z response"
+  ],
+  "physical_trajectory_verified": false,
+  "lean_build_run": false
+}

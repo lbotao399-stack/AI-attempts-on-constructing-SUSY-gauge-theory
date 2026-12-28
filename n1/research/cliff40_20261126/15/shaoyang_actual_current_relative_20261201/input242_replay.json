@@ -1,0 +1,23 @@
+{
+  "formal_proof": false,
+  "groups": {
+    "absolute_tail_scale_failure": "PASS",
+    "paired_weights_shifted_square_mixed_legs": {
+      "PASS": 16
+    },
+    "sharp_scalar_bound": {
+      "PASS": 656,
+      "scope": "finite rational instances; analytic proof in README"
+    },
+    "strict_gram_negative_row": {
+      "PASS": true,
+      "R_over_G": "-1/4"
+    },
+    "three_immutable_input_blobs": "PASS",
+    "zero_gap_tail_counterexample": {
+      "PASS": true,
+      "last_midband_fraction": "1022058887193/35184373110890887193"
+    }
+  },
+  "physical_Wilson_margin_proved": false
+}

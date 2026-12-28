@@ -1,0 +1,21 @@
+{
+  "algebra": {
+    "even_source_sets": 400,
+    "false_common_vacuum_weight_rejected": 5,
+    "negative_vacua": 2,
+    "saturation_checks": 5,
+    "singular_vacua": 2,
+    "strict_compressions": 363
+  },
+  "literal_wilson_stencil": {
+    "c_t": "161224993/161266465",
+    "exact_complement_gram_tests": 7,
+    "exact_diagonal_rows": 72,
+    "exact_nearest_entries": 1104,
+    "mass": "1/2592",
+    "physical_majorana_dimension": 3072,
+    "physical_sites": 256
+  },
+  "scope": "Exact finite identities only; no Haar integration or cutoff claim.",
+  "sympy_version": "1.14.0"
+}

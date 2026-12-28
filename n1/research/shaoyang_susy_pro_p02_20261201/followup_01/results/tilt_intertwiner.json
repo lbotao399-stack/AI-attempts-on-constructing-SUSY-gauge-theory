@@ -1,0 +1,14 @@
+{
+  "algebra_dependency": "verify_boundary_channels.py Clifford definitions and checks",
+  "arithmetic": "Gaussian rational matrices",
+  "auxiliary_threshold_witness_period": 36,
+  "complete_rectangular_source_identities": 9,
+  "hermitian_part_identities": 3,
+  "nonzero_retained_source_defects": 9,
+  "original_mass_gap_retained": "1/2592",
+  "physical_gauge_integrals_evaluated": 0,
+  "physical_polarization_bounds_certified": 0,
+  "scope": "auxiliary operator and complete source identities only; not a physical endpoint certificate",
+  "status": "pass",
+  "unitary_full_spin_color_shifts": 4
+}

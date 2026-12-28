@@ -1,0 +1,186 @@
+{
+  "schema": "shaoyang-p09-manifest-1",
+  "task": "SUSY Pro P09 / cliff40-09 bounded companion",
+  "route": "wilson_majorana",
+  "milestone": "C15 unchanged",
+  "operator": "Guo Shaoyang",
+  "authors": [
+    "OpenAI ChatGPT GPT-6 Astra Pro /root",
+    "OpenAI ChatGPT GPT-6 Astra Pro /root/thermal_contact",
+    "OpenAI ChatGPT GPT-6 Astra Pro /root/local_intake"
+  ],
+  "independent_review": "OpenAI ChatGPT GPT-6 Astra Pro /root/scope_review; separately tasked internal AI review, same model family; no merge authorization",
+  "branch": "shaoyang-susy-pro-20261201-p09",
+  "base_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "frozen_criterion": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "open_inputs": [
+    {
+      "pr": 243,
+      "commit": "abf5b2098c5330b456ee9c666d705f27b8fcaca4"
+    },
+    {
+      "pr": 235,
+      "commit": "2130484b4ffcb66a13801dd4f1ea8966e6c2182e"
+    },
+    {
+      "pr": 208,
+      "commit": "d8b4dd8430cbbebfbaece117da1ca0e9651dc38e"
+    }
+  ],
+  "original_october_files": [
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Intake.lean",
+      "git_blob": "27f30ba000f0f37f95c7f236195ef21decef3ea7"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Weaving.lean",
+      "git_blob": "a0dbc3e45ded8a65f5ee6d1913da7247b6e719cf"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Push/ABSOLUTE_SUMS/Mixed.lean",
+      "git_blob": "26512ce23c65185a29f840a6f1d943a06b854cb7"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Push/ABSOLUTE_SUMS/Buy.lean",
+      "git_blob": "a0abc057603ae01e57303d64e4899ca6dcc598c7"
+    }
+  ],
+  "owners_preserved": {
+    "119": "lbotao399-stack",
+    "143": "Renko6626",
+    "144": "lbotao399-stack"
+  },
+  "scientific_file_scope": "n1/research/cliff40_20261126/09/shaoyang_p09_*",
+  "shared_change": "Only the required generated n1/research/INDEX.md row for this previously absent main directory",
+  "results": [
+    "Exact complete matrix contact and division-free full-source transport inside the same actual conditional integrals",
+    "Exact local induced operator norm via physical-basis minors at unchanged prescribed field weights",
+    "Coefficientwise-sup and ordered-jet majorants with full path reads and an explicit conditional support reserve",
+    "Actual flat antiperiodic Wilson 36^4 -> 12^4 -> 4^4 reset counterexample, exact 4/17 retained coefficient",
+    "Actual one-link all-shortest-path non-scalar contact coefficient 136/98415",
+    "Scoped failure of a vanishing regular-allowance embedding and an unpaid fixed support reserve"
+  ],
+  "excluded": [
+    "Full original scalar Intake or C15 acceptance",
+    "Complete interacting marked primitive admission and actual rough relative denominator bound",
+    "Connected score/forced summability or a thermal/continuum limit theorem",
+    "Any score or ownership change; GPU calculation; Lean certification"
+  ],
+  "review_science_sha256": {
+    "shaoyang_p09_local_contact_intake.md": "7b34d7d16b6873108140143bbb7fd6c437900a03060c7ac25d94e77a7b48d932",
+    "shaoyang_p09_verify_thermal.py": "41c5786f81ecf258c1956b2a633f7c1c9bfd0de6221f8c539df44d7cb0627771",
+    "shaoyang_p09_verify_intake.py": "56d45d99059d465149d30f1147c69869748541d8b17d1af107bc733caf3205bc"
+  },
+  "executed_receipt": "shaoyang_p09_receipt.json",
+  "review_file": "shaoyang_p09_review.md",
+  "review_sha256": "ec6e04b15a79c774bba4fd6dd9ecd572cd219a7e226bf1e9ef89af4ac77222c7",
+  "publication": "Output commit and remote head are recorded in the draft PR; this file does not contain a recursive self-commit identifier.",
+  "repository_inputs": [
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENTS.md",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "COORDINATION.md",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/AGENTS.md",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENT_BRIEFING.md",
+      "git_blob": "b0d62613960e8f1c07233471a807c6fc26029612"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/ledger.json",
+      "git_blob": "e4de9bd123cb27b6aa89fdc5f597a5df0b913d74"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/workflow.md",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_recovery_20261125/15_majorana_block.md",
+      "git_blob": "e1a695158d0d8dc34b9537e7fa439afc77c68f79"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_recovery_20261125/verify_majorana_block.py",
+      "git_blob": "5f50e9fbfa458b56abd2bf696fdf4ca9313902a5"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "commit": "abf5b2098c5330b456ee9c666d705f27b8fcaca4",
+      "path": "n1/research/cliff40_20261126/09/shaoyang_marked_tower.md",
+      "git_blob": "54c9e83fd120beafcabbc6f5fa1e6ba2ad3fea70"
+    },
+    {
+      "commit": "2130484b4ffcb66a13801dd4f1ea8966e6c2182e",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "6b6798fc14c12dd828ce16ddae173c74ee169dbc"
+    },
+    {
+      "commit": "d8b4dd8430cbbebfbaece117da1ca0e9651dc38e",
+      "path": "n1/research/cliff40_20261126/09/marked_pfaffian_chart.md",
+      "git_blob": "b01c906433318829deddf202edfc823ea2687533"
+    },
+    {
+      "commit": "d8b4dd8430cbbebfbaece117da1ca0e9651dc38e",
+      "path": "n1/research/cliff40_20261126/09/root_fixed_source_slice.md",
+      "git_blob": "192160d46856305d57b65ce4d19cd4341eaeb225"
+    },
+    {
+      "commit": "d8b4dd8430cbbebfbaece117da1ca0e9651dc38e",
+      "path": "n1/research/cliff40_20261126/09/grouped_noise_score_jets.md",
+      "git_blob": "e6651950a10942c0aa4957172a1f13024ac07241"
+    },
+    {
+      "commit": "d8b4dd8430cbbebfbaece117da1ca0e9651dc38e",
+      "path": "n1/research/cliff40_20261126/09/literal_rep_translation_obstruction.md",
+      "git_blob": "289ab198cc644d429a57f596828dc6dc58a27a85"
+    },
+    {
+      "commit": "a901387556ac578738baa8c5e0c5360bcc865656",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/odd_ratio_and_complex_tube.md",
+      "git_blob": "a85e733a157e928fbc1ba0a3dead1c15006f67ed"
+    },
+    {
+      "commit": "8014eea95b68db9e201be6f1b2e8929e86e68a15",
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob": "f108388de21c0fa1cf7688ce0e691f41c31aa36f"
+    }
+  ],
+  "artifacts_sha256": {
+    "shaoyang_p09_local_contact_intake.md": "7b34d7d16b6873108140143bbb7fd6c437900a03060c7ac25d94e77a7b48d932",
+    "shaoyang_p09_receipt.json": "b6ce3fa36d436aa78c1d2280385a7958295ca6f06475ff16f24be270b563697b",
+    "shaoyang_p09_review.md": "ec6e04b15a79c774bba4fd6dd9ecd572cd219a7e226bf1e9ef89af4ac77222c7",
+    "shaoyang_p09_verify_intake.py": "56d45d99059d465149d30f1147c69869748541d8b17d1af107bc733caf3205bc",
+    "shaoyang_p09_verify_thermal.py": "41c5786f81ecf258c1956b2a633f7c1c9bfd0de6221f8c539df44d7cb0627771"
+  },
+  "generated_index_sha256": "d008c451b7fa08d60970ece1414b01365073329f7076537b01cdfaaf6a9effe0"
+}

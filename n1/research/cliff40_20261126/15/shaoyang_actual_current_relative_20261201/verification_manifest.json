@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "receipt": "thermal_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_thermal_obstruction.py"
+    },
+    {
+      "receipt": "frequency_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_common_frequency.py"
+    },
+    {
+      "receipt": "operator_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_operator_comparison.py"
+    },
+    {
+      "receipt": "raw_clover_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_raw_clover_comparison.py"
+    },
+    {
+      "receipt": "thermal_cut_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_thermal_cut_transport.py"
+    },
+    {
+      "receipt": "input242_replay.json",
+      "role": "read-only pinned input replay",
+      "script": "inputs/verify_input242.py"
+    },
+    {
+      "receipt": "input239_replay.json",
+      "role": "read-only pinned input replay",
+      "script": "inputs/verify_input239_margin.py"
+    }
+  ],
+  "files": {
+    "README.md": "d32d6b3e59b821f6dcf40b6a2cd49d6752bdea100d62a5fa15b6ccea596666d8",
+    "WORK_PACKET.md": "4d92898a31dec7c645cd8389163d0d014cea14d8a7125c21b2e3f0bf09a86691",
+    "frequency_receipt.json": "2be3e1d45fc27b7426666f54ef0434f2bf4ae9e3e99e44536afe2b4c2254c7b0",
+    "input239_replay.json": "116c74f95d06401656e0d8b12247b3f84ae96eae5212115f894deddd51422c6e",
+    "input242_replay.json": "27230a22892f09f5142b43bf28d5ab02a6a3c172e1037b5edf31ef3c6c230abd",
+    "input_provenance.json": "c6a2b233778aa0865f9400dbd78dd378440bf2e6a84d822c6598ddb6243c4e2b",
+    "inputs/input239_current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "inputs/input239_electric_row.md": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+    "inputs/input239_endpoint_scope.md": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7",
+    "inputs/input239_gamma_source.py": "a20730cdbfbea27d6c0c3ead5e8da01abc5455d6ef9a21e396ae0945c4f33f77",
+    "inputs/input239_original_condition.md": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f",
+    "inputs/input242_midband.md": "958007bf29f3de6f765778c7296a9f0d4f7c3b6b248cf56d286b4c729379e7d4",
+    "inputs/inputs/actual_endpoint_margin_scope.md": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7",
+    "inputs/inputs/complete_equal_momentum_thermal_gram.md": "f8550bc68d6c3fc7a3cb6c126202cf29576d6a678f057f6ad791d1f5f4843099",
+    "inputs/inputs/complete_integrated_electric_row_bound.md": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9",
+    "inputs/sources.json": "58fd368505251c54eb00000caf9dbaf9f4d138bed3e3f19abf20a970b65019bb",
+    "inputs/verify_input239_margin.py": "c3b685affb398b4e0e2877c341773590b3b4e89c3afe48573fd9e7958a061eec",
+    "inputs/verify_input242.py": "108d3421abadc5213d93a787e29845eacdbfff24a82a80fc50a9f0bf5a00acff",
+    "local_run_summary.json": "faad229422212554297c2ee7ca5f364a6b10be4202c9b2931805fcdc76476b5b",
+    "nearby_cut_supplier.md": "3cbb841816bb2619838c3c45e2f3ea4a43534a6b8711bb0415a241184a80f741",
+    "operator_comparison.md": "ae7c7f71fbc6517c06e46c5c5689d3943574cfc99a6babec55a8ede4eafc802f",
+    "operator_receipt.json": "b9238e7cca8765db2ca9a280db8b46c80dc62941f7e35106fb31bccb3db2b141",
+    "raw_clover_obstruction.md": "198f64eb16099425eedf3fd3ac309c49dc1ec2fb46d4db1eec3c9a62a95f2cf6",
+    "raw_clover_receipt.json": "6bfd6750b4719e4b9ca170ac5920e8ade77278ef7dcbecf73dca11df249cbdda",
+    "requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "thermal_cut_receipt.json": "844e69b2f0f605e418841d8d14f1e29cbf3e85a945e28107344c98fed07bd722",
+    "thermal_obstruction.md": "457a66ebbe10eb9b37942e38a634fef51c7b869a7459c6d1794e38e32c02a24e",
+    "thermal_receipt.json": "95272c349c185d62c9dc56b4c206d58fab53d348d7b806361019afb740a3dfe1",
+    "verify_common_frequency.py": "1d1ff85716d49407f9d255cd2b54f1c1f746e9bbf85eb77c3a89340dd804a6ba",
+    "verify_operator_comparison.py": "00bc063a34f435986d0319cfd4a9fc2fd51b12ddd55c10d7856c2857716f37fb",
+    "verify_packet.py": "5e57c31e900acd5a1e445c13aa850f8a56d18f4f7b4bb653cea495e2c35613d8",
+    "verify_raw_clover_comparison.py": "0321a116cc6802d0a321dc86d40fe9871cb9427d1a9f2df103eb9bc80d16aa94",
+    "verify_thermal_cut_transport.py": "866b909c7a706814b5aff3b30e309d6a3b2ba65756d5cb2e5b0852c6cb6b637d",
+    "verify_thermal_obstruction.py": "a940c9ee49fb46c848e866d811d7922527dbb064fbb12357617ab6264feed4af"
+  },
+  "schema_version": 1,
+  "scope": "finite identities; original Wilson positive relative margin remains unproved"
+}

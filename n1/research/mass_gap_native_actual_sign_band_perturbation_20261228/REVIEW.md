@@ -1,0 +1,1 @@
+Independent 947/944 ACCEPT exact source Path/Order/Sign/Band/PatchEnergy; root separately replayed all five new sources after verified imports, 11 standard axiom reports. Prior closure exact source-only verified; full dependency replay not repeated. Research only.

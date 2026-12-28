@@ -1,0 +1,1 @@
+{"block_Dyson_identity": "exact", "fixture_dimension": 6, "left_inverse_order": "verified", "noncommuting_wrong_order_negative_control": "detected", "nonzero_remainder": true, "physical_integral_evaluations": 0, "right_inverse_order": "verified", "scope": "finite generic matrix algebra only"}

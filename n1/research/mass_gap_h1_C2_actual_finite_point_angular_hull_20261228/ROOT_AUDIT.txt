@@ -1,0 +1,60 @@
+'XuGap.actualRefined_even_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenBoost_refined6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenBoost_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+e4bb55566d187337f3ab1d5684f912933f22600f1b11324a3547990522712411  XuGap/ActualEvenBoostPowers67.lean
+START ActualSpatialAxisRotation
+'XuGap.actualJointVector_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSplit_jointVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointVector_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialAxes_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialAxes_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+6728fc8c9db6017f80042e22b92471596ec7e58d3914fe388101ef8b450dcd1b  XuGap/ActualSpatialAxisRotation.lean
+START ActualTransferRotate
+'XuGap.actualRotateTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotateTest_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOffsetPhase_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferRotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTransferRotate_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+996fb761a86217cb0a9533423cb8e58d3766b2557236fd2f16d14063915a94f6  XuGap/ActualTransferRotate.lean
+START ActualPhysicalShellRotate
+'XuGap.actualRotation_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotation_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotationUnitary_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotation_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotation_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+3176f4d2afe94d61889d9cebbfae83f0d060c7ce0634882e41eb490c75ace92b  XuGap/ActualPhysicalShellRotate.lean
+START ActualNullChartRotation
+'XuGap.actualNullSpatial_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNullSpatial_not_antipode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNullRotation_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNullRotation_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualNullRotation_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+6fa3dfc8ae83284eb769612ad1f68783caa71243c76b94db9b051d209111b8ae  XuGap/ActualNullChartRotation.lean
+START ActualRotateTransferPatch
+'XuGap.actualRotateCompact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotateCompact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotateCompact_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRotateNull_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+b9b64a6d294aaae75863d9326b0ef3779bbecd4fe62ade845142154bcf78078e  XuGap/ActualRotateTransferPatch.lean
+START ActualHullFieldLinearity
+'XuGap.actualHullPoint_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHullPoint_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHullMoving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHullMoving_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+98c7c2428758f176a9b5fc447f6c7da12158a3aefcdabf1622ddeb4e8ad2e476  XuGap/ActualHullFieldLinearity.lean
+START ActualAngularEventual
+'XuGap.actualAngular_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+0ea8db7146f309d5ec24a4bafc838ff41f0537865024241b0bc91a5e5ae8fe49  XuGap/ActualAngularEventual.lean
+START ActualAllAxisPointPowers
+'XuGap.actualAllAxisOdd_refined5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualAllAxisOdd_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualAllAxisEven_refined6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualAllAxisEven_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+580e05dbe0824a9370ee64a041fd48fd098789756f2072077d9a216356a6beb7  XuGap/ActualAllAxisPointPowers.lean
+START ActualHullAngularPowers
+'XuGap.actualHull_refinedEven6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHull_refinedOdd5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHull_coarseEven7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualHull_coarseOdd7' depends on axioms: [propext, Classical.choice, Quot.sound]
+03406fe95847cd7ec278708e6b8e3910a1634fdc00dc22d004074c7b413df1a2  XuGap/ActualHullAngularPowers.lean

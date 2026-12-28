@@ -1,0 +1,168 @@
+{
+  "reviewer": "OpenAI ChatGPT, GPT-6 Astra Pro; /root/independent_review",
+  "human_operator": "Guo Shaoyang",
+  "review_type": "distinct nonauthor internal same-system AI review; not external human refereeing or formal verification",
+  "decision": "pass for the stated bounded research scope; no endpoint acceptance, score change or merge approval",
+  "contribution_disclosure": "Reviewer identified the inherited PR207 frequency input and suggested the actual-current-relative comparison; independent acceptance of that corollary is excluded here and assigned to frequency_scope_review.",
+  "exclusions": [
+    "independent acceptance of the actual-current-relative corollary",
+    "physical numerator endpoint signs",
+    "a two-endpoint bracket",
+    "critical-mass selection or cross-scale theorem",
+    "score or ownership changes",
+    "maintainer merge authority"
+  ],
+  "input_shas": {
+    "main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "pr247": "6cdea086509eac8902e4d9802f6fa7638901c949",
+    "pr223": "c9db87beb60f435f279905616445aeb4fd897132",
+    "pr207": "2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6"
+  },
+  "reviewed_files": [
+    {
+      "path": "conditional_dependence.md",
+      "sha256": "d5204f39dcaad530465659c728c4ee0d5bf27e8aeb9e955d412de840438e552d"
+    },
+    {
+      "path": "source_sewing.md",
+      "sha256": "74c725ad4059ff45af02c875a5fbaa06163f408f743092877a45c72fbf2d0291"
+    },
+    {
+      "path": "open_source_dependence.md",
+      "sha256": "903249cf77a94d595bbda1a52a1780eb7a92e6af13559e3dc8a6631f8ba592d7"
+    },
+    {
+      "path": "gauge_orbit_dependence.md",
+      "sha256": "b8c68aca1d02c62ff059433a159a9f7c484fea1cf1b82c1649c1dd6e4e13a539"
+    },
+    {
+      "path": "complete_source_constants.md",
+      "sha256": "286e51e51e58fa24cee02dfb11d61fc95ecdcce19da4390f4d7ed02bf8eaef35"
+    },
+    {
+      "path": "conditional_source_cancellation.md",
+      "sha256": "1aca6a9f9a12a660b8257150a03d78fef95b66ba2a85b377a9a57eb6d106a778"
+    },
+    {
+      "path": "endpoint_handoff.md",
+      "sha256": "318b26e71bbfbaacc9fd06383ef2d30f5914b9837c192093143121855f5cfd12"
+    },
+    {
+      "path": "verify_conditional_dependence.py",
+      "sha256": "cf0133bc9af7f0e3226b8aa175037359d3198afb3c90349107e8f8893864c6a9"
+    },
+    {
+      "path": "verify_source_sewing.py",
+      "sha256": "0b6e693c3256193dcc4ca45d90bcd861ecce0007997de71711c067cde9a8170d"
+    },
+    {
+      "path": "verify_open_source.py",
+      "sha256": "5770a5df35db96db0daaae70cabbe54e0d08d38e9878bc9e25b41a13ca33053a"
+    },
+    {
+      "path": "verify_orbit_covariance.py",
+      "sha256": "749b5ae2397dbd76637bf25d592c9c3ccb3a57d42a4d9d408c61822fb10d1a49"
+    },
+    {
+      "path": "verify_complete_source_constants.py",
+      "sha256": "4a98b39cbf06ca75b796721ebd41bb416d32b693575b92eaae59a70f5c7e3e10"
+    },
+    {
+      "path": "reviews/review_rank.py",
+      "sha256": "9b05131ae19081d8c34bfd45545a5e282c5af432825428fcba00274ee539f0dd"
+    },
+    {
+      "path": "reviews/review_dyson.py",
+      "sha256": "cc583a85b9225fc1bcd3a2843046b7bc7df270f5881309668786b351289f8d0f"
+    },
+    {
+      "path": "inputs/actual_endpoint_margin_scope.md",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+    },
+    {
+      "path": "inputs/complete_electric_column_and_cut_rate.md",
+      "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+    },
+    {
+      "path": "inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "inputs/joint_conditional_haar_identity.md",
+      "sha256": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2"
+    },
+    {
+      "path": "inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "inputs/positive_endpoint_frequency.md",
+      "sha256": "e8bd96de6996b9f74162ada5cdda9447e80a3d808db1eed83677974faca8189f"
+    },
+    {
+      "path": "inputs/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "path": "inputs/project_gamma_basis.py",
+      "sha256": "e9a1306f70cf764694cc7a74e175994f36502812a1f675dbb392435349d4014d"
+    },
+    {
+      "path": "inputs/signed_projection.md",
+      "sha256": "c7ba64560674409d66010e5375df523b08a5696887941eaadcf1fb74917b6df6"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "f60e6baea81d7a378433348a1bd41c4d75b2b40cf9c820615f05f5fd0c521782"
+    }
+  ],
+  "verification": [
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/verify_conditional_dependence.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/verify_source_sewing.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/verify_open_source.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/verify_orbit_covariance.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/verify_complete_source_constants.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/reviews/review_rank.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    },
+    {
+      "command": "python3 -I -B n1/research/shaoyang_susy_pro_p02_20261201/reviews/review_dyson.py",
+      "exit_code": 0,
+      "saved_output_match": true
+    }
+  ],
+  "independent_reviewer_fixtures": [
+    "reviews/review_rank.py",
+    "reviews/review_dyson.py"
+  ],
+  "source_audit": {
+    "vendored_exact_commit_path_matches": 9,
+    "protected_files_unchanged": 12
+  },
+  "unresolved_objections_within_reviewed_scope": [],
+  "physical_gauge_integrals_evaluated": 0,
+  "endpoint_signs_certified": 0,
+  "timestamp_utc": "2026-11-30T18:47:28.729737+00:00"
+}

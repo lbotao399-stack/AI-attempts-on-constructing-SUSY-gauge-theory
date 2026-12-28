@@ -1,0 +1,23 @@
+{
+  "chi_row_norm_squared_per_spatial_volume": "96",
+  "common_error_factor": "2 kappa e + e^2",
+  "determinant_error_coefficient": "9216 N^3",
+  "method": "exact complete-source Clifford and rational two-history algebra",
+  "numerator_error_coefficient": "4608 sqrt(2) N^3",
+  "partial_S_row_norm_squared_per_spatial_volume": "48",
+  "partial_T_row_norm_squared_per_spatial_volume": "24",
+  "physical_anchor_evaluated": false,
+  "plane_inner_products": 36,
+  "positive_endpoint_relative_rate": "-2 log(2593/2592)/3",
+  "probe_row_norm_squared": "96",
+  "readout_constants": [
+    "96",
+    "48 sqrt(2)",
+    "48"
+  ],
+  "readouts_unitary": 2,
+  "relative_rate_numeric_onset": null,
+  "reuses_orbit_algebra": true,
+  "spatial_gamma_inner_products": 9,
+  "two_history_error_monomials": 6
+}

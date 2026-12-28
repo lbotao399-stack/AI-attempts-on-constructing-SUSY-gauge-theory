@@ -1,0 +1,23 @@
+[
+  {
+    "ref": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+    "copy": "/tmp/p01-scope-review/input239/complete_same_mass_ratio_certificate.md",
+    "git_blob": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+    "sha256": "c38b2efbd3efda8593a8637e0a915fe1c925a789b60c5e6f50b08cba90ce29c3"
+  },
+  {
+    "ref": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/electric/complete_integrated_electric_row_bound.md",
+    "copy": "/tmp/p01-scope-review/input239/complete_integrated_electric_row_bound.md",
+    "git_blob": "dc04d453e8816a3b6be58b3c822d54a7319eec12",
+    "sha256": "d109f259a52b741dd905dd8298c7d98f9e38607b3f9e88cefd0fa0f7729086e9"
+  },
+  {
+    "ref": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/actual_endpoint_margin_scope.md",
+    "copy": "/tmp/p01-scope-review/input239/actual_endpoint_margin_scope.md",
+    "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+    "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+  }
+]

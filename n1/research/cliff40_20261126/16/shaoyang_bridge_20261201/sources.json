@@ -1,0 +1,70 @@
+{
+  "source_commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7"
+    },
+    {
+      "path": "n1/AGENTS.md",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a"
+    },
+    {
+      "path": "COORDINATION.md",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8"
+    },
+    {
+      "path": "n1/research/INDEX.md",
+      "sha256": "95204a675bc4b443c859273691ec3f7b229768c6a855d9f8062fedf868bd2c7a",
+      "git_blob": "2619ab8dc4291e58c902bdd53bf563c65507d03b"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w6_two_parameter_shooting/README.md",
+      "sha256": "25b1880054bafa2b34f20dc8331e275a0b12068bdb91945847e5cc00e15e9c59",
+      "git_blob": "10b4c08494055fb777690534cb217f6c1725a60f"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w6_two_parameter_shooting/verify_coupled_reset.py",
+      "sha256": "10ed1575cf50f415781c7d5ae5cd6114840c049062e4fd2082c73af354dee541",
+      "git_blob": "601b07848d4be02850ce222d7b55be7623722a72"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+      "sha256": "336927ee2d7a8c983510731574a174fa380b52ad3cc8d76211cb9e42fc17fcd3",
+      "git_blob": "e8eda6f729a8b0ac8f3c9a746864160d9a82f76c"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/13/verify_coupled_response.py",
+      "sha256": "cfb77848aa0c98064e997148f56027d1b9820956c2a433806de2cb3ae58a45ca",
+      "git_blob": "fe2f9a8a89cbc2dc62d063d1c312944978a375f4"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/16/README.md",
+      "sha256": "4dcd1ffc10773060fd22c394696e21861add10afec584db8cd626a8cfb4490c1",
+      "git_blob": "f4d8b561307bafe62367464e6242cee98fd8f63d"
+    }
+  ]
+}

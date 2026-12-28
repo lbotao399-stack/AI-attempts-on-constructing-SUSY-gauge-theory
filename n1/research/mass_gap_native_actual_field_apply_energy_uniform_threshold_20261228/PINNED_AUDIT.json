@@ -1,0 +1,42 @@
+[
+  {
+    "module": "XuGap.NativeExactEndpointSum947",
+    "kind": "new",
+    "path": "NativeExactEndpointSum947.lean",
+    "blob": "f0111087cf6c61f8d7f5c89f56a10a59438d18e3",
+    "sha256": "e50a1bd5ac874e77e1294276cf17d75db8be149d6360dc7d68c8e9eee5628e81",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.NativeTransportedFieldRegroup947",
+    "kind": "new",
+    "path": "NativeTransportedFieldRegroup947.lean",
+    "blob": "d2509a436345bbd3528de315b87c64310208561e",
+    "sha256": "054021ba1cf3f37214ebc358eca6b2cc4a540ed3dcd66da2c598b5044d634a36",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.NativeActualBandFieldApply947",
+    "kind": "new",
+    "path": "NativeActualBandFieldApply947.lean",
+    "blob": "8cc67cf597ac3afe647ad0511e9d2473713f0d6b",
+    "sha256": "4a4b6aea122eb13b221cb2f067830bc6d581e00bc0f634de6a90b5d38398ddd0",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.NativeActualPhysicalFieldEnergy947",
+    "kind": "new",
+    "path": "NativeActualPhysicalFieldEnergy947.lean",
+    "blob": "a23b88668b178ebcc01807c63bd0f0a0b18b09e2",
+    "sha256": "fa597f59628e7cecd294739d94e378a494f1c95d9ca7730e12c70bde97f62274",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.NativeActualOccupiedThreshold947",
+    "kind": "new",
+    "path": "NativeActualOccupiedThreshold947.lean",
+    "blob": "6353ad5a0065ff9588ea66766a33557c04416256",
+    "sha256": "298e30d931c1fa7f2a1870785ea5023e7a7aa7e1eb37b3967bbdd24c858be38b",
+    "prints": 1
+  }
+]

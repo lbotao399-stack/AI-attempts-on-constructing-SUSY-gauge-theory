@@ -1,0 +1,61 @@
+{
+  "actual_Wilson_g0_gt_b_certified": false,
+  "actual_Wilson_integral_evaluated": false,
+  "copied_source_records_git_blob_checked": 13,
+  "executions": [
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "thermal_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_thermal_obstruction.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "frequency_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_common_frequency.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "operator_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_operator_comparison.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "raw_clover_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_raw_clover_comparison.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "thermal_cut_receipt.json",
+      "role": "new finite checker",
+      "script": "verify_thermal_cut_transport.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "input242_replay.json",
+      "role": "read-only pinned input replay",
+      "script": "inputs/verify_input242.py"
+    },
+    {
+      "exit_code": 0,
+      "frozen_receipt_equal": true,
+      "receipt": "input239_replay.json",
+      "role": "read-only pinned input replay",
+      "script": "inputs/verify_input239_margin.py"
+    }
+  ],
+  "new_finite_checkers": 5,
+  "read_only_input_replays": 2,
+  "science_files_sha256_checked": 34,
+  "scope": "finite identities and frozen provenance; analytic theorems require written review",
+  "status": "PASS"
+}

@@ -1,0 +1,46 @@
+{
+  "base_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "observed_pr160_head": "b17cd4ee47a4f11ce21ede15fcf38ea3a5c4cbf9",
+  "python": "3.14.7",
+  "platform": "Darwin",
+  "sources": [
+    {
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md",
+      "git_blob": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "sha256": "3e637b025372a704c6f29517ce875401db1a516b51efa5c8ec4d7ffb8064af4d"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_gap_calendar.py",
+      "git_blob": "f43f1d7e6dbaf4c9b9768b036160480189959af1",
+      "sha256": "059e06edd64a3169ed4531e9f5307e79d46681db81c2c5dba466e3d9ec8e18ad"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/10/README.md",
+      "git_blob": "102683a9313ebaea1dc631dc61637164103da032",
+      "sha256": "70db1a61f3d37c1254db5cbcddbc8b3c5d21a7e1b14ae65234e033c9751ce39d"
+    }
+  ],
+  "commands": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_actual_sector_bounds/verify.py",
+      "exit_code": 0,
+      "stdout": "replay.txt"
+    },
+    {
+      "command": "python3 -I -B n1/research/october_route_20261125/w2_fermion_block/uniform_block/verify_gap_calendar.py",
+      "exit_code": 0,
+      "stdout": "inherited_gap_replay.txt"
+    }
+  ],
+  "scope": "Written analytic endpoint bound plus exact finite algebra controls; no numerical integration of physical gauge law, no Lean build."
+}

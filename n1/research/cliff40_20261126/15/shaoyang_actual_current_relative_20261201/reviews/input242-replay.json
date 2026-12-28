@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/tmp/p01-scope-review/input242/verify.py"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"groups\": {\n    \"three_immutable_input_blobs\": \"PASS\",\n    \"paired_weights_shifted_square_mixed_legs\": {\n      \"PASS\": 16\n    },\n    \"sharp_scalar_bound\": {\n      \"PASS\": 656,\n      \"scope\": \"finite rational instances; analytic proof in README\"\n    },\n    \"strict_gram_negative_row\": {\n      \"PASS\": true,\n      \"R_over_G\": \"-1/4\"\n    },\n    \"zero_gap_tail_counterexample\": {\n      \"PASS\": true,\n      \"last_midband_fraction\": \"1022058887193/35184373110890887193\"\n    },\n    \"absolute_tail_scale_failure\": \"PASS\"\n  },\n  \"physical_Wilson_margin_proved\": false,\n  \"formal_proof\": false\n}\n",
+  "stderr": "",
+  "source_commit": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2"
+}

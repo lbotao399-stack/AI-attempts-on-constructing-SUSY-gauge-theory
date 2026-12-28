@@ -1,0 +1,218 @@
+{
+  "task": "cliff40-10 / SUSY Pro P07",
+  "route": "wilson_majorana",
+  "milestone": "C15",
+  "operator": "Shaoyang Guo",
+  "ai": "OpenAI ChatGPT GPT-6 Astra Pro",
+  "base_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "input_pr249_head": "2a303587ee6011021006905c0d2c222cb59a3f65",
+  "branch": "shaoyang-susy-pro-20261201-p07",
+  "environment": {
+    "python": "3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  },
+  "sources": [
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md",
+      "git_blob": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2"
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/cliff40_20261126/10/README.md",
+      "git_blob": "102683a9313ebaea1dc631dc61637164103da032",
+      "sha256": "70db1a61f3d37c1254db5cbcddbc8b3c5d21a7e1b14ae65234e033c9751ce39d"
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2a303587ee6011021006905c0d2c222cb59a3f65",
+      "path": "n1/research/cliff40_20261126/10/shaoyang_actual_sector_bounds/source_endpoint_bound.md",
+      "git_blob": "1deb32772cb64aa88167c16ce19528be5c7b4212",
+      "sha256": "33a183c7fe000bd21305df5238707119aa2c32609c172f0d96f9935781ad5056"
+    },
+    {
+      "repo": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+    },
+    {
+      "repo": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Branch/Covariant.lean",
+      "git_blob": "175cb5db81464f02aefeec760e7d186569fa6493",
+      "sha256": "a869dc46a783000876d850727b634e828d6d961b75d9bbcc6197d46c35440357"
+    },
+    {
+      "repo": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    }
+  ],
+  "scope": "Actual positive-posterior analytic identities and bounds, exact finite polynomial and tagged-noise controls; no volume-uniform joint physical score sum, no new Lean build.",
+  "output_commit_location": "Full output SHA is recorded in the draft PR; the later review metadata identifies its exact science commit.",
+  "verification": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_coordinates.py",
+      "exit_code": 0,
+      "stdout": "PASS: multiaffine 12*h4 certificate; 4096 ordered vertices, 330 row multisets; exact range = [-9,12]\nNEGATIVE first certificate: three-copy range = [-4/3,4/3]; four-copy refinement verified exactly\nPASS: four-copy expectation identity under nonuniform rational law\nPASS: sharpness sequence q=2^(-n), n=1..10; last ratios = 1023/512 522753/131072 533207037/67108864\nPASS: positive-tilt/Jordan/weighted/repeated-index cases = 46\nPASS: unnormalized measure scale cancels; raw constant covariance fails\nNEGATIVE rare-sector N = 2 q = 1/2 covariance row sum = 1; first response = 0; double-score sum = 2/3 ; weighted = 8/3\nNEGATIVE rare-sector N = 4 q = 1/4 covariance row sum = 1; first response = 0; double-score sum = 2 ; weighted = 91\nNEGATIVE rare-sector N = 6 q = 1/6 covariance row sum = 1; first response = 0; double-score sum = 10/3 ; weighted = 2002/3\nNEGATIVE rare-sector N = 8 q = 1/8 covariance row sum = 1; first response = 0; double-score sum = 14/3 ; weighted = 2737\nNEGATIVE triple parity m = 1 all first/two-score responses = 0; triple-score sum = 1\nNEGATIVE triple parity m = 2 all first/two-score responses = 0; triple-score sum = 2\nPASS: exact finite algebra only; no original-measure mixing theorem\n",
+      "stderr": "",
+      "script_sha256": "a29b29435bb2f80a43d1fa5cc2980d55116bd4de84f648a9549a4e4974348bfd"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_tags.py",
+      "exit_code": 0,
+      "stdout": "PASS physical vector covariance intervals: 27 exact matrix cases\nPASS two/three score and residual-score collision identities: [81, 729]\nPASS ordered weighted collision bounds for all 9 color pairs and 27 triples\nPASS rough-tag two-score decomposition: 81 ; q_E = 3193/6300\nPASS general 15-partition three-score decomposition: 729 exact cases\nNEGATIVE omitted rough-tag terms: ((0, 0), (0, 0), Fraction(-131416683, 535937500), Fraction(-63354603, 535937500))\nPASS ordered SU(2) integrated-tag log contacts: 243 exact jets\nNEGATIVE conditional-mean-only contact: (0, 0, (0, 0, 0), 3, Fraction(-693, 1250), Fraction(-9, 10))\nNEGATIVE discarded latent-posterior cumulant: ((0, 0), (1, 0), Fraction(-164133, 1531250))\nPASS all finite controls; not a physical gauge integration, mixing theorem, or counterexample\n",
+      "stderr": "",
+      "script_sha256": "4962fed66f7e52e68d6b193dbb31cb8d9e3beb1536203b5ba22f1a38ace530cb"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_longitudinal.py",
+      "exit_code": 0,
+      "stdout": "PASS: exact ordered SU(2) gauge-orbit contact cases = 3888\nNEGATIVE: commuting generator order changes contact from -1/6 to 1/6\nPASS: periodic 4D incidence side = 1 bonds = 4 unweighted contact count = 16\nPASS: periodic 4D incidence side = 2 bonds = 64 unweighted contact count = 256\nPASS: periodic 4D incidence side = 3 bonds = 324 unweighted contact count = 1296\nNEGATIVE: nonzero cycle flow has zero divergence; no inverse l1 bound\nPASS: finite local algebra only; physical Ward identity uses analytic covariance\n",
+      "stderr": "",
+      "script_sha256": "a81c65caa3ae5ff76586ba961829092d28e5ec614c2cb19d7608ab63e10878ac"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/review_check_identities.py",
+      "exit_code": 0,
+      "stdout": "PASS conditional-tag decompositions and centered residuals: 72 exact identities\nPASS residual weighted bounds: 35088727/7260000 68334471257/726000000\nPASS source-tilted score coordinates: 36 exact identities\nNEGATIVE tag-dependent rough flag: actual = 1/2 ; false conditional-mean shortcut = 0\nAll independent finite controls passed; no physical mixing or continuum inference.\n",
+      "stderr": "",
+      "script_sha256": "a39b27e9bc2b86a6235351be7c9c084f5f194e0829f8722bd939011d9dd2bc7e"
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/review_check_constants.py",
+      "exit_code": 0,
+      "stdout": "PASS 4096 labelled Boolean vertices: 12 h4 in [-9,12]\nminimum witness: ((0, 0, 0), (1, 1, 1), (1, 1, 1), (1, 1, 1))\nmaximum witness: ((0, 0, 1), (1, 1, 0), (1, 1, 0), (1, 1, 0))\nPASS expectation coefficients in seven exact, nonuniform product-copy laws\nPASS 16 second-degree Boolean vertices: 2 h2 in [-1,2]\nWith multilinearity and the corner transform, the certificates imply universal constants 4 and 8.\nThis proves bounded-score algebra, not physical spatial mixing.\n",
+      "stderr": "",
+      "script_sha256": "2705239685fe940553b96403fa414869a2fc7d4373ddbf3aa7330997ee1739bc"
+    }
+  ],
+  "repository_checks": [
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py",
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 103 directories\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B docs/maintenance/research_index.py --check",
+      "exit_code": 0,
+      "stdout": "research index current: 103 directories\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --exit-code e071c72aa4c73ff5faa50a160e38365ca1f70cc9 -- coordination n1/milestones AGENTS.md n1/AGENTS.md COORDINATION.md CONTRIBUTING.md AGENT-DISCUSSION.md",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "science_sha256": {
+    "README.md": "5ded74d7c5f271088a4f981c6ba3564eaac9c928d560685b2eb7eb796187b522",
+    "conditional_tags.md": "5267feaca49e37f546cfce8fb52e033e3f10d415eea807dc888902c53754a225",
+    "longitudinal_identity.md": "893aff0d2742583e2751e7f820bc8f2a8f32e037d08fdab727c0c7ba2e1c02bd",
+    "review_check_constants.py": "2705239685fe940553b96403fa414869a2fc7d4373ddbf3aa7330997ee1739bc",
+    "review_check_identities.py": "a39b27e9bc2b86a6235351be7c9c084f5f194e0829f8722bd939011d9dd2bc7e",
+    "score_coordinates.md": "df686320f0bb685fd0358e8518abdd8e6534ded01f8044e615b94cc5c9ad4d29",
+    "verify_coordinates.py": "a29b29435bb2f80a43d1fa5cc2980d55116bd4de84f648a9549a4e4974348bfd",
+    "verify_longitudinal.py": "a81c65caa3ae5ff76586ba961829092d28e5ec614c2cb19d7608ab63e10878ac",
+    "verify_tags.py": "4962fed66f7e52e68d6b193dbb31cb8d9e3beb1536203b5ba22f1a38ace530cb"
+  },
+  "reviewed_science_sha": "5a3e93f7e8b8f8f6d27e34c1ed5f4c84346ae2c8",
+  "reviewed_science_tree": "6c7156134bfade64d4f2b182fd06636f9035bb7e",
+  "independent_review": {
+    "reviewer": "/root/scope_review",
+    "model": "OpenAI ChatGPT GPT-6 Astra Pro",
+    "type": "distinct agent, same-family AI; not external human or Lean review",
+    "file": "review.md",
+    "sha256": "33c2f7c5834c8e67b77f9faf6e54ad57307ca4972de368a8ed06c2848c7dad0d",
+    "decision": "Approved for bounded draft publication; no unresolved objection within stated domain",
+    "scope": "Nine exact science files listed in science_sha256; reviewed at reviewed_science_sha",
+    "merge_authorization": false
+  },
+  "publication_checks": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py"
+      ],
+      "exit_code": 0,
+      "stdout": "wrote n1/research/INDEX.md 103 directories\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "research index current: 103 directories\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+        "--",
+        "coordination",
+        "n1/milestones",
+        "AGENTS.md",
+        "n1/AGENTS.md",
+        "COORDINATION.md",
+        "CONTRIBUTING.md",
+        "AGENT-DISCUSSION.md"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

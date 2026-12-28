@@ -1,0 +1,92 @@
+{
+  "candidate_set_controls": {
+    "local_only_error_root_count": 3,
+    "nonstrict_orientation_root_count": 3,
+    "positive_fixture": {
+      "denominator_floor_on_candidate_set": "24/25",
+      "endpoint_derivative": "-11/16",
+      "exact_root_bracket": [
+        "1/50",
+        "1/49"
+      ],
+      "global_numerator_error": "1/50",
+      "poles_outside_candidate_set": 2,
+      "reference_tube_derivative_floor": "97/100",
+      "root_count": 1,
+      "root_shift_bound": "2/97"
+    },
+    "positive_slope_at_reference_root_control": {
+      "global_error_bound": "1/4",
+      "polynomial": "x+T21(x)/4",
+      "root_count_in_full_candidate_set": 5,
+      "slope_at_reference_zero": "25/4"
+    }
+  },
+  "main_input": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "matching": {
+    "arbitrary_parallel_error_ward_difference": "0",
+    "common_scalar_and_GL2_covariance": "PASS",
+    "moving_basis_derivative": "PASS",
+    "moving_frame_true_and_incomplete_slopes": [
+      "-1",
+      "1"
+    ],
+    "transverse_residual_identity": "PASS"
+  },
+  "not_proved": [
+    "actual interacting signed numerator endpoints",
+    "actual output-coupling graph and mixed derivative bounds",
+    "actual signed determinant and derivative margins on the entire candidate set",
+    "common admitted all-depth or cross-cutoff family",
+    "B08 completion or Lean verification"
+  ],
+  "positive_majorana_control": {
+    "C_beta_plus_half_m_second_derivative": "-3/8",
+    "C_beta_plus_half_m_slope": "0",
+    "Delta_hat": "4",
+    "P": "0",
+    "P_beta": "2",
+    "P_m": "1",
+    "W_beta": "1/2",
+    "W_m": "1/4",
+    "Z": "2",
+    "Zbeta": "-1",
+    "Zm": "23/2",
+    "fixed_C_slope": "-1/4",
+    "mean_L_E": "-1/2",
+    "mean_L_Sigma": "-1/4",
+    "s_beta_hat": "1",
+    "s_hat": "0",
+    "s_m_hat": "1/2",
+    "tau_beta_hat": "-1",
+    "tau_hat": "2",
+    "tau_m_hat": "19/2"
+  },
+  "proof_sha256": "7079d4ab3d6e92c7ed751bb678a9d0ccd0ef8308e54b3aae47b9c94d75358f1a",
+  "same_regulator": {
+    "coupled_root_parameter_response": "PASS",
+    "cross_cutoff_statement": "none",
+    "different_output_roots_with_zero_bare_source_error": [
+      "1/10368",
+      "1/5184"
+    ],
+    "exact_same_output_representation_root_drift": "0",
+    "unscaled_raw_error_counterexample_N_times_W": "1"
+  },
+  "schema": 1,
+  "scope": "exact source algebra and finite logical/positive-Majorana controls; no evaluation of the full Wilson integral",
+  "source_error_prices": {
+    "c_channel_derivative_required": false,
+    "determinant_jet_price": "2*(M_tau*eps_Ds + M_Ds*eps_tau + M_Dtau*eps_s + M_s*eps_Dtau)",
+    "determinant_value_price": "2*(M_tau*eps_s + M_s*eps_tau)"
+  },
+  "source_response": {
+    "defect_contact_reconstruction": "PASS",
+    "degree_scope": "2/4 in original variables; no truncation of blocked descendants",
+    "omitted_contact_counterexample_error": "-2/3",
+    "raw_numerator_current_mark_identity": "PASS",
+    "root_c_marks_and_vacuum_mark_cancel": true,
+    "root_schur_identity": "PASS"
+  },
+  "status": "PASS"
+}

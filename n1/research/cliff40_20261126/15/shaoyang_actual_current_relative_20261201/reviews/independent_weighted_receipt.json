@@ -1,0 +1,23 @@
+{
+  "reviewer": "/root/scope_review",
+  "claim": "finite review of weighted block proof; not a Wilson calculation",
+  "positive_cases": [
+    {
+      "input_norm2": "109",
+      "output_norm2": "193/8",
+      "bound_norm2": "109/4"
+    },
+    {
+      "input_norm2": "9",
+      "output_norm2": "9/8",
+      "bound_norm2": "9/4"
+    },
+    {
+      "input_norm2": "1",
+      "output_norm2": "1/8",
+      "bound_norm2": "1/4"
+    }
+  ],
+  "wrong_right_orientation_amplification": "16",
+  "status": "PASS"
+}

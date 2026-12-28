@@ -1,0 +1,149 @@
+{
+  "status": "REJECT_INTAKE",
+  "scientific_acceptance": false,
+  "physical_estimates_computed": false,
+  "input_prs": {
+    "241": "04194252743676671b7a84dc607601f5f37af3db",
+    "242": "fbf6871ce7471c00c9fff0694faa8bd5a1161cc2",
+    "245": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "246": "e5bb30e5900fd62b7ee42264d974b0359404d75d",
+    "247": "6cdea086509eac8902e4d9802f6fa7638901c949"
+  },
+  "reasons": [
+    {
+      "role": "fixed_output_graph",
+      "field": "conditioning",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "fixed_output_graph",
+      "field": "actual_admitted_graph",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "fixed_output_graph",
+      "field": "common_original_mass_source_domain",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "signed_endpoints",
+      "field": "coupling_path",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "signed_endpoints",
+      "field": "left_signed_interval",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "signed_endpoints",
+      "field": "right_signed_interval",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "signed_endpoints",
+      "field": "finite_N_original_normalized_tail_error",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "base_law",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "conditioning",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "coupling_path",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "history_parameters",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "source_dictionary",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "root_condition",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "a_lower_at_physical_root",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "s_upper_at_physical_root",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "b_upper_at_physical_root",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "actual_source_map_and_radius_budget",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "terminal_disintegration_or_weighted_law_comparison",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "same_radius_source_budget",
+      "field": "conditional_root_mass_window_or_physical_root_replacement",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "zero_set_regular_denominator",
+      "field": "coupling_path",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "zero_set_regular_denominator",
+      "field": "actual_rho_upper_on_all_P_zeros",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "zero_set_regular_denominator",
+      "field": "W_over_c2_squared_lower_if_paying_error",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "retained_determinant_certificate",
+      "field": "coupling_path",
+      "problem": "identity_or_comparison_required"
+    },
+    {
+      "role": "retained_determinant_certificate",
+      "field": "retained_joint_magnitude_lower",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "retained_determinant_certificate",
+      "field": "both_covariances_upper",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "retained_determinant_certificate",
+      "field": "untruncated_E_q_a2_upper",
+      "problem": "actual_bound_not_supplied"
+    },
+    {
+      "role": "retained_determinant_certificate",
+      "field": "finite_N_relative_error",
+      "problem": "actual_bound_not_supplied"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS_SCOPE_CHECKS_INDEX_DEFERRED",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "returncode": 0,
+      "output": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/test_manage.py"
+      ],
+      "returncode": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "docs/maintenance/research_index.py",
+        "--check"
+      ],
+      "returncode": 1,
+      "output": "n1/research/INDEX.md is stale; run docs/maintenance/research_index.py\n"
+    }
+  ],
+  "index_note": "Read-only index check is expected to report stale because the user explicitly forbids editing the shared index in this followup. No index regeneration or shared edit is performed."
+}

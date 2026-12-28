@@ -1,0 +1,1 @@
+Independent 944 source ACCEPT exact literal compact bridge4/9 and time-only refined uniform-family limit9/16, same physical 2t, actual original support/local primitive variations, uniform C_E and actual Hilbert convergence. Root separate exact 13 module trust-zero replay produced 25 standard reports, no diagnostics. No boost, C2 or terminal H1/U1 inference.

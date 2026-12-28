@@ -1,0 +1,61 @@
+{
+  "GPU": false,
+  "conditional_terminal_root": {
+    "conditional_root": "-1/10368",
+    "full_exterior_polynomials": 10,
+    "integrated_root": "-1/5184",
+    "residual_at_conditional_root": "1/10368"
+  },
+  "input_hygiene": {
+    "actual_intake_rejected": true,
+    "actual_rejection_reasons": 27,
+    "malformed_input_controls": 7
+  },
+  "law_and_saturation": {
+    "general_transfer_cases": 106,
+    "minimal_counterexample": [
+      {
+        "m": "-1/2592",
+        "source_ratio_mu": "864/215",
+        "source_ratio_nu": "2592/1943",
+        "valid_transfer_upper": "864/215"
+      },
+      {
+        "m": "0",
+        "source_ratio_mu": "4",
+        "source_ratio_nu": "4/3",
+        "valid_transfer_upper": "4"
+      },
+      {
+        "m": "1/2592",
+        "source_ratio_mu": "864/217",
+        "source_ratio_nu": "2592/1945",
+        "valid_transfer_upper": "7768/1945"
+      }
+    ],
+    "reference_conversion_cases": 4,
+    "terminal_weight_negative_control": true
+  },
+  "mass_window": {
+    "N432_mass": "-1964134338089/20000000000000000",
+    "N432_mass_inside_J_N": true,
+    "exact_interval_cases": 75,
+    "inertia_recomputed": false
+  },
+  "physical_Wilson_integration": false,
+  "q_normalization": {
+    "negative_controls": 4,
+    "random_exact_cases": 96
+  },
+  "same_witness_candidate": {
+    "finite_numbers_recomputed": true,
+    "positive_routes": 2,
+    "same_witness_negative_controls": 23
+  },
+  "scope": "exact finite auxiliary arithmetic plus source-domain audit",
+  "sign_and_scale": {
+    "groups": 8,
+    "regular_root_does_not_mean_transverse": true
+  },
+  "status": "PASS"
+}

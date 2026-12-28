@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "symbolic_identities": 11,
+  "neighborhood_constant": 192,
+  "actual_haar_integral_evaluated": false,
+  "endpoint_sign_proved": false,
+  "scope": "complete original column identities; analytic positive-measure proof is separate"
+}

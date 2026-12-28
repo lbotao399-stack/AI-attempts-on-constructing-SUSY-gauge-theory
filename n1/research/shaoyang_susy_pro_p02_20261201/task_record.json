@@ -1,0 +1,32 @@
+{
+  "task": "shaoyang-susy-pro-20261201-p02",
+  "milestone": "B08",
+  "route": "wilson_majorana",
+  "human_operator": "Guo Shaoyang",
+  "ai_system": "OpenAI ChatGPT, GPT-6 Astra Pro",
+  "branch": "shaoyang-susy-pro-20261201-p02",
+  "base_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "input_pr247": "6cdea086509eac8902e4d9802f6fa7638901c949",
+  "input_pr223": "c9db87beb60f435f279905616445aeb4fd897132",
+  "linked_issues": [
+    149,
+    150
+  ],
+  "existing_issue_owner": "lbotao399-stack",
+  "ownership_changed": false,
+  "output_scope": "n1/research/shaoyang_susy_pro_p02_20261201/",
+  "first_missing_estimate": "Strict signed integrated numerator anchor and same-mass determinant margin at one original admissible endpoint; then opposite signs on one common interval.",
+  "scoring_changes_requested": false,
+  "gpu_used": false,
+  "authors": [
+    "/root",
+    "/root/conditional_cancellation",
+    "/root/endpoint_route"
+  ],
+  "reviewers": [
+    "/root/independent_review",
+    "/root/frequency_scope_review"
+  ],
+  "reviewer_contribution_disclosed": "independent_review identified the inherited physical frequency input; a distinct nonauthor frequency_scope_review separately audits the corollary",
+  "input_pr207_frequency": "2d8fdb9cc98ee492e7ab9406fa3dd841edc316a6"
+}

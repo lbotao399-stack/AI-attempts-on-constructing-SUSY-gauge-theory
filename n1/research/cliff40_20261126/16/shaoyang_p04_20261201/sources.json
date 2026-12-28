@@ -1,0 +1,115 @@
+{
+  "frozen_criterion_input": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "input_status": "PR 241 is an open conditional comparison interface, not an accepted interacting supplier",
+  "main_input": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "milestone": "B08 (unchanged)",
+  "pr_241_head_input": "04194252743676671b7a84dc607601f5f37af3db",
+  "repository": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+  "route": "Wilson-Majorana",
+  "schema": 1,
+  "sources": [
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "path": "AGENTS.md",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "path": "COORDINATION.md",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "path": "CONTRIBUTING.md",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "5efce59c0aca3b59c59d8708c23d299310c2145a",
+      "path": "n1/AGENTS.md",
+      "sha256": "70861fffc481c9ec5d34b57e9c88fc104ea01758cc621043b66a16cb5b3151ba"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "4c32c93fbb9aa86f740e7f27ea96af07aa9c3f98",
+      "path": "n1/research/cliff40_20261126/13/coupled_physical_response.md",
+      "sha256": "2ac570f51d3c40dd34c72081d8c91b630321a509493e376757d68add900ef4ac"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "84eda33e5ca98db9aefcb8361030e9efc2cc6ecb",
+      "path": "n1/research/stage41_ward_20261124/mass/terminal_ward_root_stability.md",
+      "sha256": "9147d7ea6864d03fc409ef03374ee8b5d2e41ec0ee8f36888ebe1e7a49053b81"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "8fe9fc004ccb3df0d2483dd6ba31a15496e06bea",
+      "path": "n1/research/stage45_curved_20261124/mass/ward_residual_and_conditioning.md",
+      "sha256": "6fe13c468722a9b95ca26d299ab8e86ca777e816dc3deda6c42bfb716b973f12"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "b8f16688ca7e242175fb38ed9183ecd30001c527",
+      "path": "n1/research/stage41_ward_20261124/joint_rg_ward_20261126/study/joint_density_defect_transport.md",
+      "sha256": "6c98434020661e200c1715a47321694a883febc6dfb0f61042c21b3b9af6d9f5"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "b76074cd08556c933ce9cc989f2ac9df7c6b0726",
+      "path": "n1/research/cliff40_20261126/16/ward_mass_tail/ward_mass_tail.md",
+      "sha256": "c47dbce24454e494b38bf2dea5b3554cf54646405a51afa2aa11f53e7b5b846b"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "4f43d20d6cd9db127f2ba5cfa0c671c7eb46a02c",
+      "path": "n1/research/cliff40_20261126/16/mass_response/joint_mass_coarse_domain.md",
+      "sha256": "61d0a24786da387642fb661a42cdf62ecb5a991eb44c5be9b5ba75f056da9359"
+    },
+    {
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "a20ba0d052bddfcf45eef9ad08e52f38037067ab",
+      "path": "n1/research/team_20261124/c14/canonical_source_metric_20261125/continuation/ward_mass/proof.md",
+      "sha256": "bcceae6808250a1a52dc91c69a870c0f58ff140f9fd46196c2a8a1e2d73ce7d7"
+    },
+    {
+      "commit": "04194252743676671b7a84dc607601f5f37af3db",
+      "git_blob": "b827156576e3004bc761d401e000c17712788074",
+      "path": "n1/research/cliff40_20261126/16/shaoyang_bridge_20261201/bridge.md",
+      "sha256": "6410c6b9676519b9cb51c769e1f033e2fb6c3057fba01babe79771b66b16f0d7"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "path": "n1/milestones/catalog.md",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "git_blob": "3f735d72c96156543597a3ac50c9511bd0bf2d4c",
+      "path": "n1/milestones/workflow.md",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ],
+  "task": "cliff40-16 / Issue 150; bounded P04 supplier"
+}

@@ -1,0 +1,18 @@
+{
+  "base": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "sha256": {
+    "n1/research/team_20261124/e07/README.md": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4",
+    "n1/research/stage30_20261124/wilson/ward/current_and_ward.md": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+    "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f",
+    "n1/research/stage30_20261124/wilson/ward/thermal_channels.md": "5b22f71b6819e04486ec174fab6ef6a33907c8a2b2c3cbd83bbad6310ba40397",
+    "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md": "04d1cad5ced52fe528f872761d3af3f20744ebf2643619ba99e5c3bd680eca38",
+    "n1/research/stage35_20261124/currents/positive_mass_contact.md": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+  },
+  "observed_open_pr_heads": {
+    "166": "2ba2f6970e4f4ab87f25911f5f1dcb94287b9151",
+    "207": "905495c8c5ff05f508efa736fe8189bf948fb8a1",
+    "223": "c9db87beb60f435f279905616445aeb4fd897132",
+    "238": "d2523fc3f19e31023578dde473d782831036443c",
+    "239": "890995fbbfb84c8b839ad648dcfa45799e28498f"
+  }
+}

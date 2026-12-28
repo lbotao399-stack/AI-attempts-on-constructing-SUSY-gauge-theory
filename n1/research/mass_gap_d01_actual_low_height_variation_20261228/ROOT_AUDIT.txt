@@ -1,0 +1,151 @@
+START ActualD01NativeInverse
+'XuGap.ActualD01NativeInverse.inverse_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.inverse_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.actual_inverse_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.actual_centered_antihermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.inverse_chir_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.actual_centered_chiral_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01NativeInverse.actual_centered_positive_inverse_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01NativeInverse.actual_energy_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 8f0068cf22030a66e4a0a22de81eb124a2d19625
+3a18e0f0a3aaf68fff573dd39e9e5992f57831f1ec14fd782fd02db07ad570a5  XuGap/ActualD01NativeInverse.lean
+START ActualD01SpectralProjection
+'XuGap.ActualD01SpectralProjection.energy_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energyFrame_unitary_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energyFrame_unitary_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energy_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energy_eigen_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energy_chir_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energy_inverse_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energyMask_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energyMask_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.energyMask_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralProjection.height_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 94dcb67093237794dd5f0aee18250ef29c01a11d
+0ba00760889329b2d909968f916bc9d52e498945414d5a740a79c0ceb275baec  XuGap/ActualD01SpectralProjection.lean
+START ActualD01SpectralCharge
+'XuGap.ActualD01SpectralCharge.native_charge_chir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralCharge.energy_charge_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralCharge.diagonal_mask_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SpectralCharge.energy_mask_charge_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 131b7f41958570d1a65a5aa3f80c12c7193c569f
+fd7eec2e420c0f6af0d14be9be014ec25acdf5a867747ee2fa742599c54b4340  XuGap/ActualD01SpectralCharge.lean
+START ActualD01EnergyFilterBound
+'XuGap.ActualD01EnergyFilterBound.energy_centered_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01EnergyFilterBound.energy_centered_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01EnergyFilterBound.energy_height_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01EnergyFilterBound.projection_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01EnergyFilterBound.height_centered_energy_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 7d68b0743932b36f270f90f51b4494382e62ef5f
+5385d6bba5f677dee4754ba7c6a7543f12fc57b2588a97787e6fa127c7ca8fad  XuGap/ActualD01EnergyFilterBound.lean
+START ActualD01HeightSourceBound
+'XuGap.ActualD01HeightSourceBound.euc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightSourceBound.euc_op_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightSourceBound.centered_height_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightSourceBound.actual_height_bilinear_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 8f024b7b7d7afeb0cd70bc5be92cecea489f4db2
+7e25e4ec24e9c882a9c7707e38da395b37dc80c5ec4758e0c83839db976cded1  XuGap/ActualD01HeightSourceBound.lean
+START ActualD01OriginalTwoSource
+'XuGap.ActualD01OriginalTwoSource.original_two_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01OriginalTwoSource.charge_chir_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01OriginalTwoSource.opposite_charge_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalTwoSource.opposite_original_two_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01OriginalTwoSource.height_chiral_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01OriginalTwoSource.actual_height_opposite_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS df01564adfb7641c1c558d455fdb98f36ae481d1
+b429debced79ff474d89edc512ae080745ac6d03a1387eef84e1ff34adb2844e  XuGap/ActualD01OriginalTwoSource.lean
+START ActualD01PositiveFilterTrace
+'XuGap.ActualD01PositiveFilterTrace.trace_spec_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveFilterTrace.energy_eigen_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveFilterTrace.energy_eigen_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PositiveFilterTrace.actual_inverse_energy_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01PositiveFilterTrace.actual_positive_filter_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d83d97b2f461f109e13fcd923e6862efbfcdcaf1
+fe670cb303a882206cda6c83635f7e499d427c72cec00e2899d5f90fa6bc9b98  XuGap/ActualD01PositiveFilterTrace.lean
+START ActualD01SingularOpposite
+'XuGap.ActualD01SingularOpposite.kernel_chiral_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SingularOpposite.singular_some_chiral_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SingularOpposite.chiral_mode_dim_at_least_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01SingularOpposite.row_kernel_in_chiral_subspace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01SingularOpposite.opposite_mode_dot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01SingularOpposite.singular_opposite_original_word_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 4541b76a1eff326aabe97411e122293261bc6ec7
+a69c992b98239c26953277671c53d9e1233cb5d9f2cb94dbcdea391e6a1d6436  XuGap/ActualD01SingularOpposite.lean
+START ActualD01PhysicalRowNorm
+'XuGap.ActualD01PhysicalRowNorm.rowEuc_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.row_euc_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.conjugate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.normal_euc_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.unitary_euc_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.charge_unitarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.charge_real_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.inverse_charge_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.inverse_height_charge_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.inverse_height_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalRowNorm.row_inverse_dual_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+0ad58dc9a5a0f90357fe6eacaa3738663397a90910a308cd7c1aff655efe2b33  XuGap/ActualD01PhysicalRowNorm.lean
+START ActualD01OriginalHeightBound
+'XuGap.ActualD01OriginalHeightBound.charge_partner_inverse_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01OriginalHeightBound.height_charge_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01OriginalHeightBound.actual_regular_height_two_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cae78268a53716a104b7ebfad6cd05b734611d3bf9a63ce3ee25aba15d2b191c  XuGap/ActualD01OriginalHeightBound.lean
+START ActualD01PhysicalHeightDensity
+'XuGap.ActualD01PhysicalHeightDensity.height_source_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01PhysicalHeightDensity.original_vacuum_density_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01PhysicalHeightDensity.actual_height_density_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+26ee0985e2231ef4e4f00726fdff3646c9dd07244df666d9f04febc29273817d  XuGap/ActualD01PhysicalHeightDensity.lean
+START ActualD01PhysicalVariation
+'XuGap.ActualD01PhysicalVariation.actual_height_budget_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01PhysicalVariation.actual_height_variation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01PhysicalVariation.actual_low_height_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6dee7364265f250c7fd27f9f62c486a4a803a59ab7e1d747ee6e5a1485ef60af  XuGap/ActualD01PhysicalVariation.lean
+'XuGap.ActualD01HeightBudgetIdentity.mask_dual_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HeightBudgetIdentity.height_budget_low_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+d0560be03871d6d14d3372f96a76b1df4489062e52fadec0af55c39fbec51d0a  XuGap/ActualD01HeightBudgetIdentity.lean
+'XuGap.ActualD01IntegratedVariation.rawLowVariation_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01IntegratedVariation.weightedInverseBudget_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01IntegratedVariation.raw_low_young_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01IntegratedVariation.actual_integrated_low_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+67c5109c76fb1e9b3f6f1bf2de25e11d0eca367754583737afc172b2d1ea19ac  XuGap/ActualD01IntegratedVariation.lean

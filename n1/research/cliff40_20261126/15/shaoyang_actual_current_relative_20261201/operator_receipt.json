@@ -1,0 +1,80 @@
+{
+  "complete_momentum_blocks": 2,
+  "fixed_band": "[log(2), 2 log(2)]",
+  "groups_passed": [
+    "complete_two_arc_flattened_band_with_zero_gap_atoms",
+    "positive_block_certificate_with_full_cross_products",
+    "negative_control_omitted_block_cross_products",
+    "exact_two_external_legs_and_residual_cross_norm"
+  ],
+  "kind": "auxiliary_exact_operator_algebra",
+  "periods": [
+    {
+      "B_over_G": "9/64",
+      "N": 36,
+      "R_over_G": "23/32",
+      "all_two_arc_powers_checked": 24,
+      "band_weight_identity": "Q(J,J)=d_t(log2) H_I=G",
+      "certified_kappa": "1/2",
+      "cross_block_omission_negative_control": {
+        "actual_ratio": "1",
+        "correct_alpha": "2",
+        "false_upper": "1/2"
+      },
+      "eta": "0",
+      "external_leg_residual": {
+        "combined_over_G": "4",
+        "dropping_either_leg_fails": true,
+        "left_over_G": "2016410887/3144960",
+        "mixed_over_G": "-2010120967/3144960",
+        "right_over_G": "2016410887/3144960"
+      },
+      "mu": "201375744/240719544335",
+      "positive_block_factorization": true,
+      "positive_residual_cross_negative_control": {
+        "actual_combined_over_G": "4",
+        "false_cross_dropped_value_over_G": "2",
+        "left_over_G": "1",
+        "mixed_over_G": "1",
+        "right_over_G": "1"
+      },
+      "t": 12,
+      "zero_gap_fraction": "240518168591/240719544335"
+    },
+    {
+      "B_over_G": "9/64",
+      "N": 39,
+      "R_over_G": "23/32",
+      "all_two_arc_powers_checked": 26,
+      "band_weight_identity": "Q(J,J)=d_t(log2) H_I=G",
+      "certified_kappa": "1/2",
+      "cross_block_omission_negative_control": {
+        "actual_ratio": "1",
+        "correct_alpha": "2",
+        "false_upper": "1/2"
+      },
+      "eta": "0",
+      "external_leg_residual": {
+        "combined_over_G": "4",
+        "dropping_either_leg_fails": true,
+        "left_over_G": "209530632283/150976512",
+        "mixed_over_G": "-209228679259/150976512",
+        "right_over_G": "209530632283/150976512"
+      },
+      "mu": "805404672/1924950753295",
+      "positive_block_factorization": true,
+      "positive_residual_cross_negative_control": {
+        "actual_combined_over_G": "4",
+        "false_cross_dropped_value_over_G": "2",
+        "left_over_G": "1",
+        "mixed_over_G": "1",
+        "right_over_G": "1"
+      },
+      "t": 13,
+      "zero_gap_fraction": "1924145348623/1924950753295"
+    }
+  ],
+  "physical_comparison_proved": false,
+  "physical_wilson_integral_evaluated": false,
+  "source_outputs": 4
+}

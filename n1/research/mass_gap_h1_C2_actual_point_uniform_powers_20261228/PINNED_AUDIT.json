@@ -1,0 +1,98 @@
+[
+  {
+    "module": "XuGap.ActualTimePointCoreMatrix",
+    "kind": "new",
+    "path": "ActualTimePointCoreMatrix.lean",
+    "blob": "e53140b0482c8144f73cecd093d5fb3d007c633c",
+    "sha256": "223ef36276575c791d17e2019260ad87b139c22465b02d8417e9b371b3645bcd",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualBoostPointTimeCovariance",
+    "kind": "new",
+    "path": "ActualBoostPointTimeCovariance.lean",
+    "blob": "287e19cac6dfce3a36f2b38260d160ecc45f5d72",
+    "sha256": "84983c77a594923ceb7a24b35fca9e357ba7922fe93ca008edb1bc0ae65457ed",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualBoostTimeTransport",
+    "kind": "new",
+    "path": "ActualBoostTimeTransport.lean",
+    "blob": "fcfdde4212903154ca18e90b86414d2bb5edb6c2",
+    "sha256": "71e056e499ba7a958186ba15eba45b3b533e16de33cf9cd623122e641040fa1c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualBoostTimeBox",
+    "kind": "new",
+    "path": "ActualBoostTimeBox.lean",
+    "blob": "b8a0f5eb08aa5e3a0efc399ef31d16025546512f",
+    "sha256": "27f1417d36e426f69c9c15418aae045cc7c64784459c881adcd6d1730b771336",
+    "prints": 3
+  },
+  {
+    "module": "XuGap.ActualCompactTestDetection",
+    "kind": "new",
+    "path": "ActualCompactTestDetection.lean",
+    "blob": "8d1db64ebea7fc1323e7c4053642cae77d39ebe5",
+    "sha256": "b8c0e5329134e41161b946d957c1fbd168b2e9264b5834e2b907320a008cb4a8",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPointOddVariations",
+    "kind": "new",
+    "path": "ActualPointOddVariations.lean",
+    "blob": "f8381800cff02ead2343f871072968ad1405a2e3",
+    "sha256": "8d93e38a72218a0cd76cb4d411695b196dbccfb7090c8b66312048590c843625",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualPointBandVariation",
+    "kind": "new",
+    "path": "ActualPointBandVariation.lean",
+    "blob": "e644abe053a1b907601af2e3ff4077f6f376b762",
+    "sha256": "0910503f8128a84ec9cbf95e4c957d21f5f39362728d1c093c54205b5322fee4",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualBoostShellIntegral",
+    "kind": "new",
+    "path": "ActualBoostShellIntegral.lean",
+    "blob": "21df23c64c069f2720b57feee7cb2bce4ff6bdb3",
+    "sha256": "eebaa05f8881063a94377a04510dc161ccb7825279b75f3995be6ecec91a7deb",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualBoostShellEstimate",
+    "kind": "new",
+    "path": "ActualBoostShellEstimate.lean",
+    "blob": "f6d53ebd0780a2a4748bc4735488b4c10fe6048b",
+    "sha256": "93ad143f98a85bdb31616d10a86ac762ff3ba8490081861027096a5905e6514c",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOddBoostUniformPowers",
+    "kind": "new",
+    "path": "ActualOddBoostUniformPowers.lean",
+    "blob": "660da1a395a2bf7ff927cccb9ed536074af97a6d",
+    "sha256": "bc5055de452c6a1ba9063da06661031fac4c1c5cbd504d2258e640e53017e9e1",
+    "prints": 1
+  },
+  {
+    "module": "XuGap.ActualOddBoostPowers57",
+    "kind": "new",
+    "path": "ActualOddBoostPowers57.lean",
+    "blob": "16f3953cb812b1f8ed5f19f9861839632a90cbfe",
+    "sha256": "fc2d32719ae40a7c3e0b7edd418118cff61ad33372a93e25dbda3b5d8233fa00",
+    "prints": 2
+  },
+  {
+    "module": "XuGap.ActualEvenPointShell",
+    "kind": "new",
+    "path": "ActualEvenPointShell.lean",
+    "blob": "1f70ae688560b5da2cace1ae325ab5f9b31f3e92",
+    "sha256": "fcb8b6819d0eada73251f369ec2d303f56039af13f39ca734f668e8d86b27a9d",
+    "prints": 3
+  }
+]

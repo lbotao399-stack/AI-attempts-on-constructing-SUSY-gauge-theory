@@ -1,0 +1,166 @@
+# Higher ordered gauge jets with one fixed Wilson–Majorana reference
+
+Bounded contribution to #140 and #148, C16, Wilson–Majorana. Human operator:
+Guo Shaoyang; author: OpenAI Codex (GPT-6). Existing human issue ownership remains
+Li Botao. Branch `shaoyang-susy-20261201-09`, base and exact source snapshot
+`e071c72aa4c73ff5faa50a160e38365ca1f70cc9`. No acceptance/status change requested.
+
+## Sources and first missing estimate
+
+All paths below are read at that exact snapshot:
+- `06/determinant_curvature_comparison.md`, §§1–5: physical kernel, marked
+  norm, complete Hessian and conditional reference slope.
+- `05/covariant_dirac_reference.md`: same-field covariant reference, not its
+  flat substitution; no generated gauge-jet supplier is inferred from it.
+- `n1/research/october_route_20261125/w6_two_parameter_shooting/README.md`, §§2–5:
+  coupled residual gains, compact rectangle and still-conditional suppliers
+  (repository-root path).
+- `14/coarse_alignment/coarse_alignment.md`: actual later-step gap obstruction.
+- `n1/research/october_recovery_20261125/ROUTE.md`, and notes 05, 14, 16: normalization,
+  calendar orientation, source and reset obligations.
+The older immutable inputs of the first item remain attributed there, in
+particular `8f42f5bf4bb61d43eb6939bb2f60ebb6bcfc91fb` for its science and
+`72cd7b4a952082f23555239bfa7ea9eef3b4bca4` for W2. We import the source's bare
+bounds, not an independent proof of them. The first missing estimate is the
+complete marked gauge-jet price of the generated interacting operator and the
+connected interaction factor, on a common admitted compact parameter domain.
+
+## 1. Fixed comparison and a finite-order theorem
+
+At each declared scale and field U, fix once and for all
+M0(U)=D_ref(mu,z;U)+Q(U)^T Q(U), M(U)=M0(U)+E(U), with the SAME U, thermal
+seam, finite spin/color space, Q, mass and z conventions. There are twelve
+coordinates/site. The reference may be interacting; the theorem does not
+construct it. No reference replacement is made inside differentiation. The
+constant Pf(3C_coarse) is retained in the physical normalization and cancels
+only in this same-kernel ratio. Set
+F=-1/2 Tr Log M, F0=-1/2 Tr Log M0 on the common invertible oriented branch.
+
+Fix an integer P>=1. Use the marked lifted-tree norm of source §4, extended to
+up to P ordered derivative marks, and assume it is submultiplicative for
+disjoint sublists of marks. The same tree-union proof works for any finite
+number of marks. Lifts retain winding signs. All bounds below are uniform
+on the specified domain, not merely at selected field samples.
+Let ||G0||<=g0, ||E||<=e0, q=g0 e0<1, g=g0/(1-q), d0=g0*q/(1-q), a0=g0.
+For 1<=j<=P let u_j bound EVERY ordered j-jet of M0 and e_j the corresponding
+jet of E, summed over all derivative labels in that marked norm. Define
+
+    a_n = g0 sum_{j=1}^n binom(n,j) u_j a_{n-j},
+    d_n = d0 sum_{j=1}^n binom(n,j) u_j a_{n-j}
+        + g sum_{j=1}^n binom(n,j) [e_j a_{n-j}+(u_j+e_j)d_{n-j}],
+    h_n = 6 sum_{j=0}^{n-1} binom(n-1,j)
+                    [d_j u_{n-j}+(a_j+d_j)e_{n-j}].                 (1)
+
+Then ||G0^(n)||<=a_n, ||G^(n)-G0^(n)||<=d_n and the marked trace-density
+norm of the ordered n-jet of F-F0 is <=h_n. Ordinary operator-norm inputs
+instead imply only the unmarked bound |(F-F0)^(n)|/V<=h_n. Those two input
+hypotheses must not be interchanged.
+
+Proof: for an ordered derivative word w, repeated Leibniz applied to MG=I
+has one term for each subset S of its positions, preserving the order within
+both subwords. Thus
+
+    G_w = -G sum_{empty != S subset w} M_{w|S} G_{w|S^c}.           (2)
+
+This holds for noncommuting left derivatives: no permutation of derivatives
+is made. Subtract the reference formula. Split each summand as
+(G-G0) M0_S G0_Sc + G E_S G0_Sc + G M_S (G_Sc-G0_Sc).
+Induction and the binomial count prove a_n,d_n. For F, differentiate
+-1/2 Tr(G M_first) with the remaining n-1 ordered derivatives; subtraction
+has terms deltaG * M0_jet + G * E_jet. The full spin/color trace costs 12,
+so the Majorana factor makes 6. This proves h_n, including all mixed terms.
+The Neumann series proves the zeroth estimates along M0+tE, 0<=t<=1.
+It also gives the nonperturbative vacuum bound |F-F0|/V<=-6 log(1-q).
+None of this expands in the physical coupling or drops the interaction.
+
+For any spatial moment order r>=1 of a marked response, the same bounds give
+(r/(exp(1)*alpha))^r h_n, since sup_{x>=0} x^r exp(-alpha*x) has this value.
+For r=0 use h_n. This is a spatial moment price, NOT decay in RG depth.
+One must include stationary-lift derivatives when composing with a nonlinear
+lift: beyond the Hessian, lower action jets times higher lift jets generally
+survive. Formula (1) can instead be applied directly to the pulled-back M,
+provided its complete pulled-back jet prices are supplied. The conversion
+V_f/V_c and the length units of source (22) still apply.
+
+On a real one-parameter gauge flow generated by a fixed direction whose
+contractions are bounded by one in the marked-jet norm, with |t|<=R and the
+above domain valid on the whole segment, Taylor's integral remainder for F-F0 after degree p<P is
+at most V*h_{p+1}*|t|^(p+1)/(p+1)!. This is a finite-order theorem, not
+convergence of the infinite perturbation series. For a general accelerated
+path U(t), apply (1) to the complete pulled-back t-jets, including all path
+derivatives; unpriced path speed or acceleration is not allowed. Independent gauge directions
+retain (2); a scalar Taylor argument is not a license to commute them.
+
+## 2. No finite jet order bootstraps the next even order
+
+This is an analytic counterexample to a supplier implication on the ORIGINAL
+bare centered Wilson reference; it is not a generated-flow counterexample.
+Let M_b=D_W(0;U)+Q(U)^T Q(U) on the source's thermal tori, with periods divisible
+by three and greater than two. Import Re M_b>=1/54 and ||M_b||<=9. For integers
+r,n>=1 define a diagonal perturbation, on all twelve site coordinates,
+
+ E_{r,n}(U)_xx = epsilon/(24*2^(r-1))
+       sum_{p incident to x} [1-Re tr_2(U_p^n)/2]^r I_12.          (3)
+
+It is gauge covariant, positive, local on exactly the same plaquette support,
+and preserves the reference's Majorana, quaternionic and geometric symmetries.
+Since each price lies in [0,2], 0<=E<=2 epsilon, independently of r,n and volume.
+The compact gap and the source's spatial inverse-decay argument remain valid.
+Every gauge jet of E at identity below order 2r vanishes. For any smooth path
+with infinitesimal curvature curl A, its first nonzero repeated derivative is
+
+ E^(2r)_xx = epsilon*(2r)!*n^(2r)/(24*2^(2r-1))
+                   sum_{p incident to x}|curl A_p|^(2r) I_12.    (4)
+
+Indeed price(U_p(t)^n)=n^2|curl A_p|^2 t^2/2+O(t^3); raising to r proves (4).
+All nonlinear terms in Log(M_b+E)-Log M_b start at order 4r. The dependence
+of M_b(t)^(-1) cannot enter order 2r except through its value at zero. Hence
+
+ d^(2r)/dt^(2r) log[Pf(C(M_b+E))/Pf(CM_b)] at 0
+ >= epsilon*(2r)!*n^(2r)/(2^(2r-1)*4374)
+                         sum_p |curl A_p|^(2r).                 (5)
+
+Proof of the constant: Re G_b>=I/4374; the trace/incidence factor is
+(1/2)*12*(4/24)=1. Reality permits taking the real part. For the effective
+action the sign reverses. r=1 recovers the source's exact n^2 obstruction.
+For any fixed P choose 2r>P; all jets through P agree exactly at identity,
+yet the 2r jet is unbounded as n grows. Thus even a successful Hessian check,
+uniform compact gap and spatial decay do not bound higher gauge response.
+This does not assert uniform smallness of the lower jets on a fixed complex
+neighborhood; that stronger hypothesis would pay for the missing derivatives.
+
+## 3. Full interaction and normalization remainder
+
+The actual logarithm includes the full normalized interaction factor with all
+physical sources. Write Z_W(J)=<exp(-W+J)>_M explicitly, where J denotes the
+complete even source coupling and no source degree is dropped.
+Define I=-log Z_W(J) on its nonzero body domain. The determinant bound alone
+never bounds I. A complete coefficientwise source norm bound w_n on the
+n-jet of I-I_ref adds w_n to h_n. Its normalized expectations contain the
+actual signed body denominator. If that body vanishes or lacks a proved
+lower bound, the logarithmic comparison stops; the inverse-free Berezin
+polynomial still exists. No positive-measure covariance estimate is used.
+
+Likewise let b_n bound the remainder of any chosen finite physical-coupling
+expansion of the REFERENCE on this same domain. The total derivative invoice
+is h_n+w_n+b_n, plus separately paid pure-gauge and lift/extraction errors.
+An expression such as exp(-c/g_a^2)=exp(-c*beta/4) must remain in b_n or w_n
+unless an actual bound with specified c>0 has been proved. No such physical
+nonperturbative bound is asserted here. The same-normalization reference slope
+is s=3/pi^2=(9/11)*11/(3*pi^2), beta=4/g_a^2. It is a reference shell value;
+the blocked lattice remainder remains open exactly as in source (25)–(26).
+
+## 4. Evidence and limits
+
+Run `python3 -I -B n1/research/cliff40_20261126/06/verify_shaoyang_higher_jets.py`.
+The standard-library exact rational verifier compares two independent finite
+computations: inverse/trace derivative recurrence versus formal polynomial
+inverse and trace-log expansion. Noncommuting symmetric 2x2 matrices A are embedded as A tensor I_2 tensor I_3
+into a twelve-coordinate Majorana-compatible fixture, with charge matrix
+I_2 tensor J_2 tensor I_3, J_2 the standard skew matrix. The fixtures are algebraic
+controls, not a lattice simulation. It also checks ordered-word Leibniz
+combinatorics, high-order leading coefficients, omission controls and the
+comparison recursion in the companion note. Analytic proofs above supply the
+all-r statement and norm consequences; the finite executed orders do not.
+No Lean declarations or Lean build. A distinct internal AI review is recorded in `shaoyang_independent_review.md`.
+It is not external human review or acceptance of the complete physical task.

@@ -1,0 +1,18 @@
+'XuGap.NativeActualPlaquetteBound947.actual_lifted_reference_loop_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteBound947.actual_lifted_plaquette_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteBound947.actual_reference_plaquette_from_fundamental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteBound947.actual_reference_plaquette_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOccupiedUniform.occupied_uniform_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualFieldFlatten947.flattenField_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualFieldFlatten947.unflattenField_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualFieldFlatten947.flattenField_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualFieldFlatten947.block_entry_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualFieldFlatten947.flatten_block_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

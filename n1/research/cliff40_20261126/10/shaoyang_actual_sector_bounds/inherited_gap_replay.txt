@@ -1,0 +1,1 @@
+{"edge_congestion": "27", "exact_backward_windows": 8, "fifth_fluctuation_mode": "0", "fine_coordinates": 972, "paths": 633, "status": "PASS"}

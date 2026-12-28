@@ -1,0 +1,40 @@
+START ActualNativeQuaternionicMatrix
+'XuGap.ActualNativeQuaternionicMatrix.jReal_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.jReal_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicMatrix.nativeJ_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+59aaff3a62c6c9d91acd13cff6f7c168d9cf660f7f0a830ab6ef08d197047c91  XuGap/ActualNativeQuaternionicMatrix.lean
+START ActualNativeQuaternionicGraph
+'XuGap.ActualNativeQuaternionicGraph.positiveProjection_jReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeQuaternionicGraph.graphC_jReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionicGraph.graphF_jReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+cf2bb40507076d38e93b22f9ed5ab89d8fcfd1dc20b1a2d2299871669430d5d7  XuGap/ActualNativeQuaternionicGraph.lean
+START ActualNativeOccupiedComparison
+'XuGap.ActualNativeOccupiedComparison.occupiedHalfOverlap_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOccupiedComparison.occupiedHalfOverlap_diff_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOccupiedComparison.occupiedHalfOverlap_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+fe0a0893fc6f6af5fd5dc076414cdf439faac1288bea7ff4fcffe3c320183495  XuGap/ActualNativeOccupiedComparison.lean
+START ActualNativeTwoComparison
+'XuGap.ActualNativeTwoComparison.two_comparison_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+47eb1b50e78596fa0265a4d27e99c85b6ef4469c994e9aa31f1573f5f20992fb  XuGap/ActualNativeTwoComparison.lean
+START ActualNativeOccupiedEnergy
+'XuGap.ActualNativeOccupiedEnergy.occupied_comparison_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+61745552d4b9668641e1bfac96f07018c91c9ed83e0bef66084a50b718c4326a  XuGap/ActualNativeOccupiedEnergy.lean
+START ActualNativeOccupiedGraphEnergy
+'XuGap.ActualNativeOccupiedGraphEnergy.occupied_graph_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+e26eed64b69ea443b138218c652d4382cd320816698c966d11dba54b45b13fe4  XuGap/ActualNativeOccupiedGraphEnergy.lean
+START ActualNativeAdjointEnergy
+'XuGap.ActualNativeAdjointEnergy.matrix_adjoint_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+0ee0405bbda2c2512e2de3b70d7e8024125c2183561d31971276e281dabc72e3  XuGap/ActualNativeAdjointEnergy.lean

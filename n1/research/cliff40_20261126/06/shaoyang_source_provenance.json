@@ -1,0 +1,62 @@
+{
+  "base": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "python": "3.14.7",
+  "sources": [
+    {
+      "path": "n1/research/cliff40_20261126/06/determinant_curvature_comparison.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "620d39113f21afe3ea3ae3af83d9203605344446",
+      "sha256": "a83f457f562bdfccb2b6e8bfd5ab3b925eee496f239d6294826d574d9727e779"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/05/covariant_dirac_reference.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "c045b3de441d0ef35dae4a8c07339cdd7f517cb5",
+      "sha256": "e58fb573d50c0d195cbe10f2a1e4bfdd9b50d352814ac9fbd8ea8ca797596440"
+    },
+    {
+      "path": "n1/research/cliff40_20261126/14/coarse_alignment/coarse_alignment.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "be9721c5c36e09b591f08b652e76715d6674fee1",
+      "sha256": "dc81290cbd4c3c6b7d320a153dbfd0271ade39e64850cc94069d967c4a3bfffa"
+    },
+    {
+      "path": "n1/research/october_route_20261125/w6_two_parameter_shooting/README.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "10b4c08494055fb777690534cb217f6c1725a60f",
+      "sha256": "25b1880054bafa2b34f20dc8331e275a0b12068bdb91945847e5cc00e15e9c59"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/ROUTE.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "afa5de471f474bf3beb66b2f3694ff5f44965bc6",
+      "sha256": "b26ee84abc33a5df179f63d24d0a8242db9a237b72981664947542d78856a321"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/05_running_coupling.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "a536bc9a9fbcfa2b250d2bb9d2f2d927d42d6840",
+      "sha256": "813e7d7d8d0a7dd75a313f3af2805e514d84ac0691f6a0c83dbe90cc71ce1c3e"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/14_coupled_shooting.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "e8eda6f729a8b0ac8f3c9a746864160d9a82f76c",
+      "sha256": "336927ee2d7a8c983510731574a174fa380b52ad3cc8d76211cb9e42fc17fcd3"
+    },
+    {
+      "path": "n1/research/october_recovery_20261125/16_determinant_in_rep.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "3ee91c103f89c9590d418ac0e369bebe26ab8221",
+      "sha256": "cd94b5af669f04063b79cd0f26901c44d56224d0369d51c6ad71a409101338dc"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "source_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    }
+  ],
+  "new_lean_declarations": [],
+  "lean_build_run": false
+}

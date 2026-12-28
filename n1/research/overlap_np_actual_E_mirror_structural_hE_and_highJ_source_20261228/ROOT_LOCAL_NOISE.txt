@@ -1,0 +1,1 @@
+PASS5 actual centered direct opposite-color noise root block interval (.0062105688,.0062105689)

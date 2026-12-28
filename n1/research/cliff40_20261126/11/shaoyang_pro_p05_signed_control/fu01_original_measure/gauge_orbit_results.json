@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integers and Fraction only",
+  "tree_geometry": [
+    {
+      "N": 3,
+      "sites": 81,
+      "tree_edges": 80,
+      "free_edges": 244,
+      "max_depth": 8
+    },
+    {
+      "N": 4,
+      "sites": 256,
+      "tree_edges": 255,
+      "free_edges": 769,
+      "max_depth": 12
+    },
+    {
+      "N": 6,
+      "sites": 1296,
+      "tree_edges": 1295,
+      "free_edges": 3889,
+      "max_depth": 20
+    }
+  ],
+  "new_rational_SU2_checks": {
+    "all_original_links": 324,
+    "tree_gauge_covariance_checks": 324,
+    "center_pushforward_checks": 324,
+    "telescoping_free_edges": 244,
+    "missing_root_rotation_rejected_on_free_edges": 244,
+    "missing_center_sign_rejected_on_free_edges": 60,
+    "old_sign_or_positive_box_replays": 0
+  },
+  "heatbath_and_net_constants": {
+    "e_rational_upper": "1631/600",
+    "heatbath_prefactor_upper": "396/35",
+    "two_cap_conditional_coefficient": 3888,
+    "double_radius_coefficient": 31104,
+    "site_gauge_net_coefficient": 768
+  },
+  "N432": {
+    "V": 34828517376,
+    "epsilon": "9/3200000000000000",
+    "tree_delta": "31041/3200000000000000",
+    "direct_per_volume_factor": "94416774918585123378465927158427/512000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "strict_per_volume_upper": "10^-96",
+    "whole_mass_Emax": "417942270720/2591",
+    "whole_mass_E_upper": 162000000,
+    "direct_physical_source_decay": 3343456668096,
+    "rounded_direct_decay": 3300000000000,
+    "tree_two_cap_upper": "15967739613262966191/256000000000000000000000000000000000000000000",
+    "tree_physical_source_decay": 2612057803173,
+    "rounded_tree_decay": 2600000000000
+  },
+  "analytic_allN_scaling": {
+    "epsilon": "c/N^2, c>0 fixed; no claim of negative certificate at these radii",
+    "V_logN_coefficient": -18,
+    "V_loglogN_coefficient": 6,
+    "remainder": "O_c(V), uniform original physical mass cap"
+  },
+  "scope": "New geometry, gauge/center algebra, exact constants and scaling only. Probability estimates use the written original-law proof; no numerical Haar integral, old replay, full-negative-sector coverage or C14 closure."
+}

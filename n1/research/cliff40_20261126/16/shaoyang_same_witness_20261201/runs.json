@@ -1,0 +1,86 @@
+{
+  "timestamp_utc": "2026-11-30T18:35:09.853513+00:00",
+  "python": "3.10.11",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "device": "MacBook-Pro-3.local",
+  "repo_input": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "runs": [
+    {
+      "name": "exact_verifier",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/verify.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "verification.json",
+      "stdout_sha256": "48f83027f74d3f2f49d31bf6524751e8f2c30ba3a297e9dda7bf5ea736237429",
+      "stderr": ""
+    },
+    {
+      "name": "finite_intake",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--candidate",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/finite_candidate.json"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "finite_intake_receipt.json",
+      "stdout_sha256": "d2cefd0e7e8592b431e8fd9cf4fdc57f6ce5d4259af6207cca4a1a5ca1cd38a8",
+      "stderr": ""
+    },
+    {
+      "name": "actual_intake",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--actual",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/actual_inputs.json"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout": "actual_intake_receipt.json",
+      "stdout_sha256": "120c703ac735e59e10f193d134305b464997b608126974dba20935946fcbddc2",
+      "stderr": ""
+    },
+    {
+      "name": "source_bytes",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "n1/research/cliff40_20261126/16/shaoyang_same_witness_20261201/witness.py",
+        "--source-check",
+        "."
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "source_check_receipt.json",
+      "stdout_sha256": "8849d3e1d8caadabaf070389cdbe66878669f9424a233216e4726f8d717822bf",
+      "stderr": ""
+    },
+    {
+      "name": "coordination",
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "coordination/manage.py",
+        "check"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stdout_sha256": "20f86f652170bf05a8e6ed0ca39e3212c7afd099eb3e07c73d1b83c8ba26b38b",
+      "stderr": ""
+    }
+  ]
+}

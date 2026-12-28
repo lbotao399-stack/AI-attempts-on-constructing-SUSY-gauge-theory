@@ -1,0 +1,32 @@
+{
+  "action_coefficient": "22958251203443737680129140163/9765625000000000000000000",
+  "amplitude_ratio": "900/159998035865662361",
+  "checks": "PASS",
+  "discarded_inside_argmin": [
+    1,
+    -4,
+    -2,
+    0
+  ],
+  "discarded_inside_blocks": 7952,
+  "discarded_inside_gap_rational_floor": "1690602699533/500000000000000000",
+  "excluded": "No upper negative-sector bound; no thermodynamic or tuned-root inference",
+  "fundamental_link_radius": "9/3200000000000000",
+  "global_singular_gap_lower": "9/100000000000000",
+  "haar_per_link": "243/131072000000000000000000000000000000000000000000",
+  "inherited_exact_inertia_checks": 34,
+  "links": 139314069504,
+  "majorana_coordinates": 417942208512,
+  "mass_center": "1964134338089/20000000000000000",
+  "mass_half_width": "9/400000000000000",
+  "negative_probability_lower_formula": "exp(-beta*action_coefficient)*amplitude_ratio^pfaffian_pairs*haar_per_link^links",
+  "outside_box_gap_rational_floor": "63030834345039/250000000000000000",
+  "pfaffian_pairs": 208971104256,
+  "scope": "Original N=432 finite thermal Wilson regulator, normalized Haar, all beta>=0",
+  "size_only": {
+    "coefficient_of_minus_beta_decimal_not_certificate": "2350.9249232326387384452239526912",
+    "log_lower_q_at_beta0_decimal_not_certificate": "-21205876278112.069037675540160661191470445207418239"
+  },
+  "source_sha256": "6ac80f284c6ebdc19900d61b69e21ca700dffe27dc99be41c41db49730255119",
+  "volume": 34828517376
+}

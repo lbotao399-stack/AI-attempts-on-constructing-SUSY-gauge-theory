@@ -1,0 +1,66 @@
+# Frozen exact research package: first-step E-mirror cubic and quartic components (no grade)
+
+All filenames below refer to the independently scoped frozen source notes and checkers in the dedicated shared research folder. Primary source November PDF 693327be07b624cd7c98344da10f6c6bab533fbb, commit 6ca21d98b4022263fd7f2a3de5b5913b8495ee02. The interval checkers require Python 3 and NumPy; recommended OPENBLAS_NUM_THREADS=1. FILE denotes the associated script filename. n4/n8 are structural finite true-cover moment fixtures; do not infer actual admitted selected period, symmetric wrap reconciliation, or physical h_E. The n8 larger run receipts are author-only where specified. Exact independent receipts stored in each note. No score.
+
+- np-qO-actual-E-mirror-source-first-stationary-BCH-piece-dec28.md
+  - Bytes: 5248
+  - SHA256: b71d514e1fdbeb6626490a951e9465d7e89d411e9c2bdfe2a5bf40daa837db2f
+- check_np_actual_E_mirror_source_first_stationary_BCH_piece_dec28.py
+  - Bytes: 8344
+  - SHA256: 7c9160308b105d4204f9febdcd0187cb7a655af5d33138840ac2af623d163263
+  - Invocation: python check_np_actual_E_mirror_source_first_stationary_BCH_piece_dec28.py 3 6 32 1 1
+- np-qO-actual-E-mirror-stationary-cubic-centered-predictor-Fourier-moment-dec28.md
+  - Bytes: 10816
+  - SHA256: 6fa9d9b70e155f64bfbb100822fb40b060b726becbc2c1de93b9693ef4fd1c6d
+- np-qO-actual-E-mirror-stationary-cubic-symmetric-anchor-dec28.md
+  - Bytes: 10255
+  - SHA256: 798ff765d4519c4152a7caf6460580d33f0ad2b4b6c93326a0637f1ee08fb5e8
+- check_np_actual_E_mirror_stationary_cubic_symmetric_anchor_dec28.py
+  - Bytes: 16845
+  - SHA256: edf6a7dcc094a3c7369a815983e7218f009b62a0cd6627f8f6518c9b5b93a8a2
+  - Invocation: python check_np_actual_E_mirror_stationary_cubic_symmetric_anchor_dec28.py 4 64 (independent); python check_np_actual_E_mirror_stationary_cubic_symmetric_anchor_dec28.py 8 128 (author)
+- np-qO-actual-E-mirror-source-zero-stationary-second-BCH-A2-piece-dec28.md
+  - Bytes: 3408
+  - SHA256: ca8acb457b5133181929f36c1de1b111eccb1641cf1ff74a5fcab6d0f474809e
+- check_np_actual_E_mirror_source_zero_stationary_second_BCH_A2_piece_dec28.py
+  - Bytes: 8360
+  - SHA256: 1ecd2f886628513e0a1950d763b764915c88330a93d53b03713fa8b9c85e264f
+  - Invocation: python check_np_actual_E_mirror_source_zero_stationary_second_BCH_A2_piece_dec28.py 3 6 32 1 1
+- np-qO-actual-E-mirror-source-zero-stationary-BCH-A3-inversion-zero-dec28.md
+  - Bytes: 4755
+  - SHA256: a5b55cc1fd89c5e15a4118fdf3747ed547aaeb9edd4aa406b7994124414c01a1
+- check_np_actual_E_mirror_BCH_A3_inversion_zero_dec28.py
+  - Bytes: 16964
+  - SHA256: 4b49a5e6dbd0d4755eb3e70730f588b1deccbf04261128510a5b4a46f7e5078b
+  - Invocation: python check_np_actual_E_mirror_BCH_A3_inversion_zero_dec28.py 4 64
+- np-qO-actual-E-mirror-direct-Wilson-A4-source-Fourier-symmetric-second-moment-dec28.md
+  - Bytes: 6100
+  - SHA256: 93ff7ec3b124ddfd887ee5af6084fd262c553e5a836e1cc5fba82a89c1b5794a
+- check_np_actual_E_mirror_direct_Wilson_A4_symmetric_second_moment_dec28.py
+  - Bytes: 13049
+  - SHA256: 00eca833c869b8310aa2e9869896a3f67460d3a340a3908014d7487f96c6a97a
+  - Invocation: python check_np_actual_E_mirror_direct_Wilson_A4_symmetric_second_moment_dec28.py 4 64 (independent); python check_np_actual_E_mirror_direct_Wilson_A4_symmetric_second_moment_dec28.py 8 64 (author)
+- check_np_actual_Wilson_mixed_quartic_quaternion_Hessian_dec28.py
+  - Bytes: 1422
+  - SHA256: ce97b227253385b88fcfa6dd5324e1fbed12d713d6f324f219b530babe8b2e17
+  - Invocation: python check_np_actual_Wilson_mixed_quartic_quaternion_Hessian_dec28.py
+- np-qO-actual-E-mirror-complete-parallel-color-stationary-quartic-dec28.md
+  - Bytes: 7504
+  - SHA256: c7a4ccc12e9b2c554013ae06e51eee75c822bd53d3d8ced047c92119287fd452
+- check_np_actual_E_mirror_complete_parallel_color_stationary_quartic_dec28.py
+  - Bytes: 12494
+  - SHA256: 585f14e74dbf5cb70eb52cab4eb1d855a865209210b0309e48c892abc1452a57
+  - Invocation: python check_np_actual_E_mirror_complete_parallel_color_stationary_quartic_dec28.py 4 64 (independent); python check_np_actual_E_mirror_complete_parallel_color_stationary_quartic_dec28.py 8 128 (author)
+- np-qO-actual-E-mirror-exchange-forcing-small-block-inverse-dec28.md
+  - Bytes: 9329
+  - SHA256: 198aec0812bafd362b61bc88311ac0f1cd84f02bb802b343e4b0adc3f7023fef
+- np-qO-actual-E-mirror-anchored-exchange-forcing-inverse-numerical-dec28.md
+  - Bytes: 6049
+  - SHA256: b8bf2e6e2d8febcd502d118b4500bb4689dc502352dd483191d96b2e63126510
+- check_np_actual_E_mirror_anchored_exchange_forcing_inverse_dec28.py
+  - Bytes: 20157
+  - SHA256: 6bebbb7d4087db5cea269f0071b4a3575b765005a7087d67808ab0c8841b5d24
+  - Invocation: python check_np_actual_E_mirror_anchored_exchange_forcing_inverse_dec28.py 4 64 (independent); python check_np_actual_E_mirror_anchored_exchange_forcing_inverse_dec28.py 8 64 (author)
+- np-qO-actual-E-mirror-exchange-symmetric-wrap-constant-gauge-response-dec28.md
+  - Bytes: 7671
+  - SHA256: f00e1833b8c3acc1bb1acfabb24318e1f2f0b557ed46a5ac5198e6471119ff4d

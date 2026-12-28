@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact fractions and Gaussian rationals; no floats",
+  "new_literal_endpoint_updates": 64,
+  "thermal_seam_signs": [
+    -1,
+    1
+  ],
+  "noncompact_rank_countercontrol": true,
+  "haar_sphere_monomial_identities": 495,
+  "adjoint_character_moments": [
+    "0",
+    "1",
+    "1",
+    "3"
+  ],
+  "uniform_reference": {
+    "mass": "s=t+4/V",
+    "q_upper": "1",
+    "source_pair_upper": "3/4",
+    "K_upper": "81"
+  },
+  "negative_patch": {
+    "N": 432,
+    "V": 34828517376,
+    "epsilon": "9/3200000000000000",
+    "one_link_probability_upper": "129730653/819200000000000000000000000000000000000000000",
+    "one_link_upper_less_than": "1/10^36",
+    "mu_s_patch_upper_less_than": "10^-5015306502144",
+    "scalar_log_cost_at_t0_less_than": 42000000,
+    "scalar_log_cost_whole_window_less_than": 162000000,
+    "actual_physical_signed_loss_and_source_patch_upper_less_than": "10^-5000000000000",
+    "scope": "fixed original link patch; all0<=t<=1/2592 at beta=4log432; not entire negative event"
+  },
+  "actual_original_staple_heatbath": {
+    "direction": 0,
+    "kappa_lower": "1456422135857/10000000000",
+    "kappa_upper": "728211067929/5000000000",
+    "series_degree": 320,
+    "moments": [
+      {
+        "power": 1,
+        "lower": "989718589/1000000000",
+        "upper": "98971859/100000000"
+      },
+      {
+        "power": 2,
+        "lower": "979613357/1000000000",
+        "upper": "489806679/500000000"
+      },
+      {
+        "power": 3,
+        "lower": "242420019/250000000",
+        "upper": "969680077/1000000000"
+      },
+      {
+        "power": 4,
+        "lower": "19198293/20000000",
+        "upper": "239978663/250000000"
+      },
+      {
+        "power": 5,
+        "lower": "95031311/100000000",
+        "upper": "950313111/1000000000"
+      },
+      {
+        "power": 6,
+        "lower": "235217901/250000000",
+        "upper": "188174321/200000000"
+      },
+      {
+        "power": 7,
+        "lower": "931586399/1000000000",
+        "upper": "1164483/1250000"
+      },
+      {
+        "power": 8,
+        "lower": "461226937/500000000",
+        "upper": "7379631/8000000"
+      }
+    ],
+    "scope": "original pure-gauge one-link conditional at the negative witness exterior, not a fermion or full-gauge average"
+  },
+  "blind_absolute_error": {
+    "best_certified_coefficient": "42/29",
+    "uniform_c4_coefficient": "8/5",
+    "cannot_certify_positivity_from_that_budget": true
+  },
+  "definition_helper_sha256": "f79f73407720a2bb0cc20eaf936188c18053c9747468c95b16673c3bf122833c",
+  "original_witness_data_sha256": "6ac80f284c6ebdc19900d61b69e21ca700dffe27dc99be41c41db49730255119",
+  "old_verifiers_executed": false
+}

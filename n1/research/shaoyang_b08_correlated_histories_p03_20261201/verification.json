@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "python": "3.14.7",
+  "source_files": 10,
+  "protected_files": 10,
+  "reviewed_file_bindings": 23,
+  "exact_cpu_programs": 4,
+  "results": [
+    {
+      "program": "verify_covariance.py",
+      "result": {
+        "status": "PASS",
+        "scope": "Exact finite algebra only; the original-law analytic bounds are proved in the note.",
+        "groups": [
+          "noncommutative tree and cycle coordinates",
+          "AP color and clover invariance",
+          "exact Haar moments and finite-degree constant",
+          "bilinear alignment invariance"
+        ],
+        "D24": 5525,
+        "D_even4": 35,
+        "physical_variance_constant": "1/39200",
+        "example_p24_mean": "8/9",
+        "example_p24_variance": "17/2268",
+        "conditional_derivative_constant": 54,
+        "cycle_cost_power_per_chord": 48
+      }
+    },
+    {
+      "program": "verify_alignment.py",
+      "result": {
+        "status": "PASS",
+        "scope": "exact finite Haar polynomial controls; no interacting gauge integral",
+        "groups": [
+          "original_SU2_Casimirs_and_Haar_normalization",
+          "complex_Dirichlet_alignment_and_variable_lambda_negative_control"
+        ],
+        "degree_six_Casimir": 12,
+        "Dirichlet_gram": "589/1152",
+        "complex_fixture_covariance": "1/4 - I/4",
+        "variable_lambda_covariance": "-1/4",
+        "gpu": false,
+        "repository_writes": 0
+      }
+    },
+    {
+      "program": "verify_product_tail.py",
+      "result": {
+        "status": "PASS",
+        "scope": "exact chart integrals only; inherited analytic physical crossing",
+        "python": "3.14.7",
+        "sympy": "1.14.0",
+        "groups": [
+          "product_pole_exact_integral_and_log_coefficient",
+          "sharp_local_threshold_and_truncated_second_moment",
+          "pole_cancellation_and_shared_diagonal_negative_controls",
+          "physical_and_current_normalization_scaling"
+        ],
+        "source_git_blob": "ccea74bcdef7b028967bac053300a21d394986d3",
+        "source_sha256": "c2b8f8cb713518f566ee2e1c2920480b9e728de821885a083fac4d4132a52699",
+        "gpu": false,
+        "repository_writes": 0
+      }
+    },
+    {
+      "program": "verify_fractional_moment.py",
+      "result": {
+        "status": "PASS",
+        "scope": "layer-cake integration and constants, not physical integral evaluation",
+        "python": "3.14.7",
+        "sympy": "1.14.0",
+        "checks": [
+          "exact_layer_cake_split_and_independent_product",
+          "r_equals_4N4_and_strict_finite_volume_q_range",
+          "one_link_q_9_over_8_exact_constant",
+          "no_L2_inference_and_normalization"
+        ],
+        "source_git_blob": "ade4470c7158f9ecf343bf57322264ce9a486b93",
+        "source_sha256": "2ca6be5c8b664f7bafa7ec43a35007fc10de52714f9dd4abe135bfa84ae4a2b3",
+        "gpu": false,
+        "repository_writes": 0
+      }
+    }
+  ],
+  "packet_writes": 0,
+  "gpu": false,
+  "scope": "finite identities and source preservation; analytic claims are in the proofs"
+}

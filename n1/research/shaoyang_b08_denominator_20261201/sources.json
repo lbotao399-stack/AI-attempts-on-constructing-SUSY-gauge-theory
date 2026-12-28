@@ -1,0 +1,44 @@
+[
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/original_condition.md",
+    "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/two_history.md",
+    "git_blob": "4036f1d4385feb8657900108687f7406907f4e3d",
+    "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_longitudinal_control_20261128/longitudinal/complete_longitudinal_mass_gram.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/longitudinal.md",
+    "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+    "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/complete_electric_column_and_cut_rate.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/cut_rate.md",
+    "git_blob": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+    "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_running_domain/domain/original_ward_running_domains.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/running_domain.md",
+    "git_blob": "626d2445972c01ab453408c283616ad4609cd0c2",
+    "sha256": "47e33f068067932de9860ce8d143e4ebbbb8987b3070fc57e64cb389355363ec"
+  },
+  {
+    "path": "n1/research/cliff40_20261126/15/b08_joint_haar_block_20261129/comparison/physical_orbit_covariance_and_residual.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "local": "inputs/orbit_covariance.md",
+    "git_blob": "f331e16320ec2ad11cfdeb0b0984b8ab3170aa95",
+    "sha256": "9680f6a43bd63243a56f3756f69b03f3e45b9e35fb284206b7103f8035002b14"
+  }
+]

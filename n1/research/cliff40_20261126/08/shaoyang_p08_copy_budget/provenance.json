@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "task": "SUSY Pro P08; cliff40-08; C15; Wilson-Majorana",
+  "human_operator": "Shaoyang Guo",
+  "existing_issue_owner": "Li Botao (unchanged)",
+  "authors": [
+    "OpenAI ChatGPT GPT-6 Astra Pro /root",
+    "OpenAI ChatGPT GPT-6 Astra Pro /root/forced_route",
+    "OpenAI ChatGPT GPT-6 Astra Pro /root/posterior_route",
+    "OpenAI ChatGPT GPT-6 Astra Pro /root/physical_lower"
+  ],
+  "distinct_reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/scope_review; same model family; not external human review",
+  "branch": "shaoyang-susy-pro-20261201-p08",
+  "base_sha": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "target": "main",
+  "output_scope": "n1/research/cliff40_20261126/08/shaoyang_p08_copy_budget/",
+  "derived_shared_file": "n1/research/INDEX.md (generated count only)",
+  "frozen_rubric_commit": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "frozen_rubric_path": "n1/milestones/catalog.md#c15",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "AGENTS.md",
+      "git_blob": "f09252b7a1c1360df61453a508846a3ccd033fe7",
+      "sha256": "d2dfa4dfbbb3381c0780b749884c458cca93f1e9cee34e87f80e9e3b2cecf8a1"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "COORDINATION.md",
+      "git_blob": "8fa61d8782ccc00b201f72f8fb8697e94383d8c1",
+      "sha256": "47fdc8f76caa495d7542ede060a775b0cea336ab2442bdd7ee13d13f8a1bacd0"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "CONTRIBUTING.md",
+      "git_blob": "102277df991646e9e8250bd7e91bef2d744495a8",
+      "sha256": "b3cd92929bb2d24d283c59eb71f2361af80d69e65a714b1aa255ff2ee6fa1f17"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/milestones/obstructions.md",
+      "git_blob": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/cliff40_20261126/08/interacting_forced_invoices.md",
+      "git_blob": "41e53f050ebd49a5559ef6700b36e7c8818f73fb",
+      "sha256": "7191fed342b4ff9ccbcef87716b6050c73150719b0da5e6b2500fa7f49d7d965"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/uniform_block/gap_decay_and_calendar.md",
+      "git_blob": "63ea5adf6a056187cce8ae06a28c12813acff48f",
+      "sha256": "3e637b025372a704c6f29517ce875401db1a516b51efa5c8ec4d7ffb8064af4d"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w2_fermion_block/body_soul/reality_and_complete_sources.md",
+      "git_blob": "46b114f10f44bcd16871c29b5e9f96cf2acb7509",
+      "sha256": "b12738fbca78d784087708e88d9cc42a858c8834e2f19ca8918cc2ca5fa37439"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w5_soul_step/gauge/complete_grassmann_cluster_bounds.md",
+      "git_blob": "f108388de21c0fa1cf7688ce0e691f41c31aa36f",
+      "sha256": "f36bb29479378e8fd97a854d7270c796edd9f5a99eb799aef70e3b2b1e2eed1a"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md",
+      "git_blob": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/determinant_gauge/local_pfaffian_reweight_and_invoice.md",
+      "git_blob": "01d4ca81615bcdd1d5b43730c678c0645450c995",
+      "sha256": "483e6e981168f95ac5913a58a1f7cd303e9c02e366a0e78d811a0d57bd5d4b25"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Reach.lean",
+      "git_blob": "ba17cc1ecd5b8425130d559bb2ce176816d1e82c",
+      "sha256": "daca21b3b7f171f9c858f8bbe7c74698621e665799c9d50d2c12b8d3d85f04b9"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Gauge/MatrixGroup.lean",
+      "git_blob": "9db6c958d7502f354bb0562cec862ac6b7fd2364",
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Next/FLUCTUATIONS/Defs.lean",
+      "git_blob": "1fdfd861a340a74c96491aab3262f8480829fb82",
+      "sha256": "cfe1b7857a889af78a26c591584a6dcfc130cf273e65e669ad7553327cd2648a"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Next/FLUCTUATIONS/Prediction.lean",
+      "git_blob": "dd4e942c56b1b0c9ba79e345fe74b777ddd72806",
+      "sha256": "ed749bb9678688e0c1d9957eb63fa327bc20e2859fc33bae7cdcdf50519afa4f"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Block.lean",
+      "git_blob": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Masks.lean",
+      "git_blob": "67be3989459e1cba1f9840ab4187c817b6738a4a",
+      "sha256": "4f2a9b761b1a170ec4527dad7c1cc0062c0385d871c8831c54e684a13ef87a5f"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Measurable.lean",
+      "git_blob": "b39b7e077249f12e3da3725d5cb06123b48e1e5a",
+      "sha256": "11f974109ad0168d0aa5b5ffc9100969d187c9767409051bdb50781a1ab69456"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Patch.lean",
+      "git_blob": "1ba0ee683120d9355e9501b8139a31e8b8b752b8",
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2a303587ee6011021006905c0d2c222cb59a3f65",
+      "path": "n1/research/cliff40_20261126/10/shaoyang_actual_sector_bounds/README.md",
+      "git_blob": "c1a66a9761855e259c0f23f6b6e5f6b4323c8d26",
+      "input_status": "open PR #249, scope retained; not independently promoted to accepted main evidence"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2a303587ee6011021006905c0d2c222cb59a3f65",
+      "path": "n1/research/cliff40_20261126/10/shaoyang_actual_sector_bounds/source_endpoint_bound.md",
+      "git_blob": "1deb32772cb64aa88167c16ce19528be5c7b4212",
+      "input_status": "open PR #249, scope retained; not independently promoted to accepted main evidence"
+    }
+  ],
+  "scientific_scope": {
+    "kernel_comparison": "Original StepData/Branches; real fixed V, positive input; finite link changes",
+    "physical_lower": "First W=0 raw ratio-three Wilson input, |m|<=1/108, original complete fields and sources, positive actual Pfaffian body",
+    "source_projection": "eta degree two at chi=J=0, as a lower witness within the full original norm",
+    "upper_bound": "Actual normalized fiber; source-weighted tail; full physical density oscillation charged; actual exterior marginal",
+    "copy_theorem": "Conditioned on original complete actual Ready/Hit families; every factorial/support retained",
+    "excluded": [
+      "all-scale C15 closure",
+      "later interacting input admission",
+      "signed-body probability extension",
+      "joint score summability",
+      "automatic identification with all six Gaussian warning categories",
+      "source-copy diagnostic identified with a localized W5 atom",
+      "Lean build or external human certification"
+    ]
+  },
+  "delivery": {
+    "output_commit": "recorded as the full remote head in the PR body; no self-referential in-file commit",
+    "merge_status": "draft for main process; no direct main push or automatic score change"
+  }
+}

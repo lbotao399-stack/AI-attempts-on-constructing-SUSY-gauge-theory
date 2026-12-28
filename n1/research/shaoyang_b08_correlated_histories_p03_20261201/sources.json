@@ -1,0 +1,72 @@
+[
+  {
+    "local": "inputs/correlated_history.md",
+    "commit": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "path": "n1/research/shaoyang_b08_denominator_20261201/correlated_history.md",
+    "git_blob": "11f47ad57cc1af28464a8c74d4ed83579c1ffbe2",
+    "sha256": "1280bf51a566a355f0fafaf134221d08ec95ec91a97c81b62b8571505c2cdcef"
+  },
+  {
+    "local": "inputs/margin_and_tails.md",
+    "commit": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "path": "n1/research/shaoyang_b08_denominator_20261201/margin_and_tails.md",
+    "git_blob": "94fba84c507817c4e1c9aecbdb016f65eac609f6",
+    "sha256": "ef2a7f2cbb315774d67256439c954adf28db1c580dbf94e7ee9696a2ad39bd3d"
+  },
+  {
+    "local": "inputs/cut_rate.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/complete_electric_column_and_cut_rate.md",
+    "git_blob": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+    "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+  },
+  {
+    "local": "inputs/two_history.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "path": "n1/research/cliff40_20261126/15/b08_integrated_certificates_20261128/integrated_tuning/weighted_haar_sign_certificates.md",
+    "git_blob": "4036f1d4385feb8657900108687f7406907f4e3d",
+    "sha256": "d988e8d02cac52c3ec2914dae7a043ac11db37b4c25020ea61919af7b0b3ff34"
+  },
+  {
+    "local": "inputs/original_condition.md",
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "path": "n1/research/cliff40_20261126/15/b08_physical_conditioning_20261128/inputs/original_condition.md",
+    "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+  },
+  {
+    "local": "inputs/longitudinal.md",
+    "commit": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "path": "n1/research/shaoyang_b08_denominator_20261201/inputs/longitudinal.md",
+    "git_blob": "544f2c8aa1a995a28ba4f6ff73e38355e765e1bf",
+    "sha256": "24dd8a01d1b7a85d71b0bc6a12c121afb723056c86ce5aa0eb6b614f565382ac"
+  },
+  {
+    "local": "inputs/helical_crossing.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "path": "n1/research/stage45_ordered_physical_ward_20261128/rank_two_helical_ward_overlap.md",
+    "git_blob": "ccea74bcdef7b028967bac053300a21d394986d3",
+    "sha256": "c2b8f8cb713518f566ee2e1c2920480b9e728de821885a083fac4d4132a52699"
+  },
+  {
+    "local": "inputs/positive_mass_contact.md",
+    "commit": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+    "git_blob": "80ff6b6517f5e697022eba4751a2b6769a8e8566",
+    "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+  },
+  {
+    "local": "inputs/local_gauge_marginal.md",
+    "commit": "6e08bd5efbb9995ed377675402aa3961b269e509",
+    "path": "n1/research/wilson_local_gauge_marginal/README.md",
+    "git_blob": "8393ae439dccc08b75f87427447bc717fb9dd9af",
+    "sha256": "398c00e96b43e7e5b73c9c3cbd88e969fbdfc99b89dcfddc58681a2cc84b3a9b"
+  },
+  {
+    "local": "inputs/local_pfaffian_sublevels.md",
+    "commit": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+    "path": "n1/research/stage45_wilson_local_sublevel_20261128/local_pfaffian_sublevels.md",
+    "git_blob": "ade4470c7158f9ecf343bf57322264ce9a486b93",
+    "sha256": "2ca6be5c8b664f7bafa7ec43a35007fc10de52714f9dd4abe135bfa84ae4a2b3"
+  }
+]

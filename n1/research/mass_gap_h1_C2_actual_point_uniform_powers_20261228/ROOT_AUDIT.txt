@@ -1,0 +1,46 @@
+START ActualTimePointCoreMatrix
+'XuGap.actualTimePointCoreRead_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollified_coreMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimePointCore_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+223ef36276575c791d17e2019260ad87b139c22465b02d8417e9b371b3645bcd  XuGap/ActualTimePointCoreMatrix.lean
+START ActualBoostPointTimeCovariance
+'XuGap.actualBoostPoint_time_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeBump_coreRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostPoint_time_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+84983c77a594923ceb7a24b35fca9e357ba7922fe93ca008edb1bc0ae65457ed  XuGap/ActualBoostPointTimeCovariance.lean
+START ActualBoostTimeTransport
+'XuGap.actualBoostPoint_timeAverage_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+71e056e499ba7a958186ba15eba45b3b533e16de33cf9cd623122e641040fa1c  XuGap/ActualBoostTimeTransport.lean
+START ActualBoostTimeBox
+'XuGap.actualBoostTimePoint_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostTimePoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostTimePoint_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+27f1417d36e426f69c9c15418aae045cc7c64784459c881adcd6d1730b771336  XuGap/ActualBoostTimeBox.lean
+START ActualCompactTestDetection
+'XuGap.actualCompactTest_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+b8c0e5329134e41161b946d957c1fbd168b2e9264b5834e2b907320a008cb4a8  XuGap/ActualCompactTestDetection.lean
+START ActualPointOddVariations
+'XuGap.actualPoint_evenVariation_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+8d93e38a72218a0cd76cb4d411695b196dbccfb7090c8b66312048590c843625  XuGap/ActualPointOddVariations.lean
+START ActualPointBandVariation
+'XuGap.actualPointBand_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointBand_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+0910503f8128a84ec9cbf95e4c957d21f5f39362728d1c093c54205b5322fee4  XuGap/ActualPointBandVariation.lean
+START ActualBoostShellIntegral
+'XuGap.actualBoostShell_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+eebaa05f8881063a94377a04510dc161ccb7825279b75f3995be6ecec91a7deb  XuGap/ActualBoostShellIntegral.lean
+START ActualBoostShellEstimate
+'XuGap.actualBoostShell_averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+93ad143f98a85bdb31616d10a86ac762ff3ba8490081861027096a5905e6514c  XuGap/ActualBoostShellEstimate.lean
+START ActualOddBoostUniformPowers
+'XuGap.actualOddBoost_uniformPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+bc5055de452c6a1ba9063da06661031fac4c1c5cbd504d2258e640e53017e9e1  XuGap/ActualOddBoostUniformPowers.lean
+START ActualOddBoostPowers57
+'XuGap.actualOddBoost_refined5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOddBoost_coarse7' depends on axioms: [propext, Classical.choice, Quot.sound]
+fc2d32719ae40a7c3e0b7edd418118cff61ad33372a93e25dbda3b5d8233fa00  XuGap/ActualOddBoostPowers57.lean
+START ActualEvenPointShell
+'XuGap.actualRealCut_zero_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualMoving_null_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenPoint_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+fcb8b6819d0eada73251f369ec2d303f56039af13f39ca734f668e8d86b27a9d  XuGap/ActualEvenPointShell.lean

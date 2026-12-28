@@ -1,0 +1,65 @@
+[
+  {
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/complete_electric_column_and_cut_rate.md",
+    "copy": "inputs/complete_electric_column_and_cut_rate.md",
+    "git_blob": "74570bae2ad43c1da0534d66a37d6ba618213dcd",
+    "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+  },
+  {
+    "commit": "c9db87beb60f435f279905616445aeb4fd897132",
+    "path": "n1/research/cliff40_20261126/15/b08_canonical_current_20261130/force_center_tail_bridge.md",
+    "copy": "inputs/force_center_tail_bridge.md",
+    "git_blob": "e95bc6034dc685def1843808f1749b3052de4dd0",
+    "sha256": "52936769a859fcca623b1adfac89bdf16b66348d88f09d1262fa501f569ce698"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/residual/complete_same_mass_ratio_certificate.md",
+    "copy": "inputs/complete_same_mass_ratio_certificate.md",
+    "git_blob": "7c3f35cbd6303d04af48db8adda6d61093012d01",
+    "sha256": "c38b2efbd3efda8593a8637e0a915fe1c925a789b60c5e6f50b08cba90ce29c3"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_exchange_20261201/conditional/complete_thermal_gram_remainder.md",
+    "copy": "inputs/complete_thermal_gram_remainder.md",
+    "git_blob": "eb28ffe2b59f4d7491b6e1058c1c022d44496503",
+    "sha256": "76dcdd3f3d718a03b5cfc5f25c40d60e196a14f93d4d1f5666f9c590e36a4dc0"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_electric_row_20261129/signed/inputs/original_condition.md",
+    "copy": "inputs/original_condition.md",
+    "git_blob": "9212e1c3d7c4a84b014ac84a0318f58ddcfa21ba",
+    "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/complete_ward_clover_cancellation_test.md",
+    "copy": "inputs/complete_ward_clover_cancellation_test.md",
+    "git_blob": "857f89c9a752988a80739838ce493ef0a3ce35d8",
+    "sha256": "347e7167da12a8406a0ac6d400400dad10cd97a080428e706a5bb50abedf2df6"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/signed/verify_complete_ward_clover_cancellation.py",
+    "copy": "inputs/verify_complete_ward_clover_cancellation.py",
+    "git_blob": "9adb6b1ef07cc5ded967fbaad422eb82919d5941",
+    "sha256": "a20730cdbfbea27d6c0c3ead5e8da01abc5455d6ef9a21e396ae0945c4f33f77"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/actual_endpoint_margin_scope.md",
+    "copy": "inputs/actual_endpoint_margin_scope.md",
+    "git_blob": "ae5c563092c1f2215273a130033eee3608e1ebce",
+    "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+  },
+  {
+    "commit": "890995fbbfb84c8b839ad648dcfa45799e28498f",
+    "path": "n1/research/cliff40_20261126/15/b08_bv_physical_margin_20261201/residual/verify_actual_margin_scope.py",
+    "copy": "inputs/verify_actual_margin_scope.py",
+    "git_blob": "e29821fbbcbc095b3c994d9a66e334be5997ed9f",
+    "sha256": "c3b685affb398b4e0e2877c341773590b3b4e89c3afe48573fd9e7958a061eec"
+  }
+]

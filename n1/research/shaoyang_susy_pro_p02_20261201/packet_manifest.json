@@ -1,0 +1,169 @@
+{
+  "format": "p02-packet-sha256-v1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "58bde9d16d40ac844401b33936393ed91bd0d884b48c010e89399c47fa9f3af3"
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "86ede1df22c32932f644b89cca0aa61c034e830927c4becaf857f86adf347cec"
+    },
+    {
+      "path": "complete_source_constants.md",
+      "sha256": "286e51e51e58fa24cee02dfb11d61fc95ecdcce19da4390f4d7ed02bf8eaef35"
+    },
+    {
+      "path": "conditional_dependence.md",
+      "sha256": "d5204f39dcaad530465659c728c4ee0d5bf27e8aeb9e955d412de840438e552d"
+    },
+    {
+      "path": "conditional_source_cancellation.md",
+      "sha256": "1aca6a9f9a12a660b8257150a03d78fef95b66ba2a85b377a9a57eb6d106a778"
+    },
+    {
+      "path": "endpoint_handoff.md",
+      "sha256": "318b26e71bbfbaacc9fd06383ef2d30f5914b9837c192093143121855f5cfd12"
+    },
+    {
+      "path": "gauge_orbit_dependence.md",
+      "sha256": "b8c68aca1d02c62ff059433a159a9f7c484fea1cf1b82c1649c1dd6e4e13a539"
+    },
+    {
+      "path": "inputs/actual_endpoint_margin_scope.md",
+      "sha256": "b989b909019efbd41181545b434f5d08f877f439de1de65690e08ffe1359bfa7"
+    },
+    {
+      "path": "inputs/complete_electric_column_and_cut_rate.md",
+      "sha256": "f7b38ab22d1e7cd7c3c248b7177aae3bf4f4b0e5e779c2b30e856bf2e75577cb"
+    },
+    {
+      "path": "inputs/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "inputs/joint_conditional_haar_identity.md",
+      "sha256": "21588d984c783c91335d7e2bded38544c36d09e32efa1e683e8dded922798bd2"
+    },
+    {
+      "path": "inputs/original_condition.md",
+      "sha256": "14f3a9461664279b81f44b191543be2a2d209ac17ace8fa97be0ba5261a86d1f"
+    },
+    {
+      "path": "inputs/positive_endpoint_frequency.md",
+      "sha256": "e8bd96de6996b9f74162ada5cdda9447e80a3d808db1eed83677974faca8189f"
+    },
+    {
+      "path": "inputs/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "path": "inputs/project_gamma_basis.py",
+      "sha256": "e9a1306f70cf764694cc7a74e175994f36502812a1f675dbb392435349d4014d"
+    },
+    {
+      "path": "inputs/signed_projection.md",
+      "sha256": "c7ba64560674409d66010e5375df523b08a5696887941eaadcf1fb74917b6df6"
+    },
+    {
+      "path": "open_source_dependence.md",
+      "sha256": "903249cf77a94d595bbda1a52a1780eb7a92e6af13559e3dc8a6631f8ba592d7"
+    },
+    {
+      "path": "replay.py",
+      "sha256": "0374f760a679948e874b81fcc356e300c147987c3f66472188a3e3c379c1c15f"
+    },
+    {
+      "path": "results/complete_source_constants.json",
+      "sha256": "cb4cefde4af6d3c513055f30b112c590745c521886995e77f3e2c5e315ba44d8"
+    },
+    {
+      "path": "results/conditional_dependence.json",
+      "sha256": "3ba842d2cbdee110dbc113a21719527fcfc0a346b8243ff0eab46c1acd0c217d"
+    },
+    {
+      "path": "results/open_source.json",
+      "sha256": "a9b8ccbacf4c72cf1daeb300d6bff5f4033f529c576b472707276b5ec006c405"
+    },
+    {
+      "path": "results/orbit_covariance.json",
+      "sha256": "641ea000127a67a75cf82b6d13fa21e3fee57e4fe49e35c4c21cbfa15ce42c3b"
+    },
+    {
+      "path": "results/review_dyson.txt",
+      "sha256": "92fd16a43134fa988ecebdcb85e07567769d6d7e0402aa70019f364fa6fc819a"
+    },
+    {
+      "path": "results/review_frequency.txt",
+      "sha256": "0bb63a5f702b46a5eb6d1a7295933f2506735ddc8fe21a76b3e3f37b4de4b87a"
+    },
+    {
+      "path": "results/review_rank.txt",
+      "sha256": "b4ba49f02dd37a7f09ba79f0be880e17c1a9c1a952f4cb5500ea64917f4b44b6"
+    },
+    {
+      "path": "results/source_sewing.json",
+      "sha256": "7001ae6578bdba723138d9d723874ff869435b56cc2d28a20189d068f41848cf"
+    },
+    {
+      "path": "reviews/FREQUENCY_REVIEW.md",
+      "sha256": "4d100b5a5bb0c63155b3c66bf20e9760ad81d5e839f0bbba68c3f25f568c085d"
+    },
+    {
+      "path": "reviews/REVIEW.md",
+      "sha256": "65762220c65eda3e838167a4c93f40098cafccb8822604a1dc6495f04ab91a20"
+    },
+    {
+      "path": "reviews/frequency_review_bindings.json",
+      "sha256": "0927a70c0b499740ee450126db6744a42a586d9c736ff8f969e2d4242e698a09"
+    },
+    {
+      "path": "reviews/review_bindings.json",
+      "sha256": "eeb989c3ac902a443540216b00a41bca0e1a57f452b2ca80c19b51e902ede1e8"
+    },
+    {
+      "path": "reviews/review_dyson.py",
+      "sha256": "cc583a85b9225fc1bcd3a2843046b7bc7df270f5881309668786b351289f8d0f"
+    },
+    {
+      "path": "reviews/review_frequency.py",
+      "sha256": "1b94f6831c6e7d83057ba3dd7d609c13c2127d05fbd037390eedf8b4392404d8"
+    },
+    {
+      "path": "reviews/review_rank.py",
+      "sha256": "9b05131ae19081d8c34bfd45545a5e282c5af432825428fcba00274ee539f0dd"
+    },
+    {
+      "path": "source_sewing.md",
+      "sha256": "74c725ad4059ff45af02c875a5fbaa06163f408f743092877a45c72fbf2d0291"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "f60e6baea81d7a378433348a1bd41c4d75b2b40cf9c820615f05f5fd0c521782"
+    },
+    {
+      "path": "task_record.json",
+      "sha256": "292c4b96edceca3d7a656fbde1d678a8eeb6d0eee7d3f127132306db2e7f2d66"
+    },
+    {
+      "path": "verify_complete_source_constants.py",
+      "sha256": "4a98b39cbf06ca75b796721ebd41bb416d32b693575b92eaae59a70f5c7e3e10"
+    },
+    {
+      "path": "verify_conditional_dependence.py",
+      "sha256": "cf0133bc9af7f0e3226b8aa175037359d3198afb3c90349107e8f8893864c6a9"
+    },
+    {
+      "path": "verify_open_source.py",
+      "sha256": "5770a5df35db96db0daaae70cabbe54e0d08d38e9878bc9e25b41a13ca33053a"
+    },
+    {
+      "path": "verify_orbit_covariance.py",
+      "sha256": "749b5ae2397dbd76637bf25d592c9c3ccb3a57d42a4d9d408c61822fb10d1a49"
+    },
+    {
+      "path": "verify_source_sewing.py",
+      "sha256": "0b6e693c3256193dcc4ca45d90bcd861ecce0007997de71711c067cde9a8170d"
+    }
+  ]
+}

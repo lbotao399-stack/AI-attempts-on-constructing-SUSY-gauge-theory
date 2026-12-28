@@ -1,0 +1,32 @@
+==== K1 BCH n32
+raw coefficient terms 172 averaged terms 264 sign collapsed 72
+STRUCTURE 3 6 32 1 1 orbits 4844 weight 1048576
+DIRECTED SOURCE-FIRST STATIONARY-FIRST BCH PIECE 0.1552032439889391 0.15520324398960691
+==== K0 BCH A2 n32
+raw coefficient terms 178 averaged terms 276 sign collapsed 80
+STRUCTURE 3 6 32 1 1 orbits 4844 weight 1048576
+DIRECTED SOURCE-ZERO STATIONARY-SECOND BCH A2 PIECE 0.0871569297372345 0.087156929737513
+==== Wilson quaternion exact
+PASS256 exact quaternion stationary direct Wilson quartic Hessian identities
+==== symmetric K1 cubic n4
+first batch finite (np.float64(-421.76623240117885), np.float64(-421.75953049909276)) (np.float64(26.57563600278821), np.float64(26.575930154505475))
+DIRECTED common a0 anchor W,N (np.float64(0.5900399003450881), np.float64(0.5900416531594976)) (np.float64(-0.08402529889788844), np.float64(-0.08402501007698401)) SUM (np.float64(0.5060146014471996), np.float64(0.5060166430825137))
+DIRECTED common a1 anchor W,N (np.float64(0.5193980830187055), np.float64(0.5193988487838461)) (np.float64(-0.08144937898548099), np.float64(-0.08144889867023271)) SUM (np.float64(0.43794870403322445), np.float64(0.4379499501136135))
+DIRECTED symmetric anchor W,N (np.float64(0.5547189916818965), np.float64(0.5547202509716722)) (np.float64(-0.08273733894168477), np.float64(-0.08273695437360833)) SUM (np.float64(0.4719816527402118), np.float64(0.4719832965980638))
+==== A3 parity fixture n4
+first batch finite (np.float64(-0.0018486051843942255), np.float64(0.0018486051843951137)) (np.float64(-4.8966425887570536e-05), np.float64(4.8966425865824144e-05))
+DIRECTED common a0 anchor W,N (np.float64(-4.960382612979161e-07), np.float64(4.960382612980245e-07)) (np.float64(-3.6146112996422084e-08), np.float64(3.614611296715835e-08)) SUM (np.float64(-5.321843742943383e-07), np.float64(5.32184374265183e-07))
+DIRECTED common a1 anchor W,N (np.float64(-2.0537376942960778e-07), np.float64(2.0537376943866087e-07)) (np.float64(-9.084814870670561e-08), np.float64(9.084814871763993e-08)) SUM (np.float64(-2.9622191813631345e-07), np.float64(2.9622191815630083e-07))
+DIRECTED symmetric anchor W,N (np.float64(-3.507060153637621e-07), np.float64(3.5070601536834286e-07)) (np.float64(-6.349713085156388e-08), np.float64(6.349713084239919e-08)) SUM (np.float64(-4.1420314621532607e-07), np.float64(4.142031462107421e-07))
+==== direct Wilson n4
+first second-jet batch (np.float64(-0.37112661252732015), np.float64(-0.3711263138095927))
+DIRECTED mixed direct Wilson A4 part (np.float64(-0.0031849816026977605), np.float64(-0.0031849815781221304))
+==== parallel quartic n4
+first Cartan-parallel batch (np.float64(0.00021917768901660406), np.float64(0.00021917769908605722)) (np.float64(0.1965059895151081), np.float64(0.19650601106193236))
+axis cross check actual parallel quartic block [-0.02485632] [-0.02485632]
+DIRECTED complete parallel-color Wilson (np.float64(-1.4646979408914254e-05), np.float64(-1.464697940644278e-05)) noise (np.float64(-0.0012605701280312895), np.float64(-0.0012605701238592865)) sum (np.float64(-0.001275217107440204), np.float64(-0.001275217103265729))
+==== anchored exchange n4
+first forcing gauge interval width 2.242001965335288e-06 first energy (array([395.83322351,   4.68471037]), array([395.83322414,   4.68471047]))
+gauge check all aliases, max interval width 4.450497031388039e-06
+directed anchored exchange source energies (array([16.067993526597782 ,  1.7121937525070146]), array([16.06799355229169  ,  1.7121937581899185]))
+directed exchange contribution (np.float64(-0.22430937187163566), np.float64(-0.22430937138137277))

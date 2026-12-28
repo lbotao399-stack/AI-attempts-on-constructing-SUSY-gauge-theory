@@ -1,0 +1,19 @@
+START ActualLongitudinalBoostOrbit
+'XuGap.actualLongitudinalBoost_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostSpace_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpatialPhase_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostSpatial_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+b95a18842f0ceabac55eff31cd889b6a0beadf2b7075650c5ceb6abe84cedab4  XuGap/ActualLongitudinalBoostOrbit.lean
+START ActualLongitudinalBoostGrid
+'XuGap.actualOffsetPhase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostGrid_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostGrid_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostGrid_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+d2838b10be70209a7c026a95eb665e22d450abdfc705fedc7c7f25b067092f01  XuGap/ActualLongitudinalBoostGrid.lean
+START ActualBoostDualTime
+'XuGap.actualBoostDualTime_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualBoostDualTime_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ebe8496836271c9de64c337885401840dd2d6b5a85bb15709e15c850d4e0daa5  XuGap/ActualBoostDualTime.lean
+START ActualPointTimeShift
+'XuGap.actualPointTime_spatialShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+f1923cb44dc5b1db0d6d50ceaf8b2ec53c3dffb56b2a222d2ce49f5361881b1b  XuGap/ActualPointTimeShift.lean

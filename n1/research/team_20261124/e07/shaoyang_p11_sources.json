@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "starting_pr": 240,
+  "starting_pr_head": "559829f4b8d90e86edfe44d34fd72dab11b511bf",
+  "frozen_criterion": "b1ad828db63243a62941cc7416fe970710ffc654",
+  "route": "wilson_majorana",
+  "milestone": "E07",
+  "sources": [
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/ward/thermal_channels.md",
+      "sha256": "5b22f71b6819e04486ec174fab6ef6a33907c8a2b2c3cbd83bbad6310ba40397"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+      "sha256": "04d1cad5ced52fe528f872761d3af3f20744ebf2643619ba99e5c3bd680eca38"
+    },
+    {
+      "path": "n1/research/stage35_20261124/currents/positive_mass_contact.md",
+      "sha256": "a2981f43fdd16c5ce07f74577e062d63fbac7d9015819271d12d61218c8c1d64"
+    },
+    {
+      "path": "n1/research/stage25_20261124/source_transfer_theorem.md",
+      "sha256": "2957edc0d24f105e3a76027259bd089a6a7ae08cb2b47fe95d146829b0970de3"
+    },
+    {
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656"
+    },
+    {
+      "path": "n1/research/team_20261124/e07/README.md",
+      "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88"
+    },
+    {
+      "path": "n1/milestones/workflow.md",
+      "sha256": "f069fa1b60e6d773c6525a773b761c97d117e18c22a1d5385cd9fb4ddc4c94c0"
+    },
+    {
+      "path": "n1/milestones/obstructions.md",
+      "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+    }
+  ]
+}

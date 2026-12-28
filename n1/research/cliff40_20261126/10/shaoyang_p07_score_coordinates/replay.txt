@@ -1,0 +1,110 @@
+P07 exact CPU replay on authorized MacBook-Pro-3.local
+UTC 2026-11-30T18:22:23.395441+00:00
+Python 3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)]
+Platform macOS-26.5.1-arm64-arm-64bit
+Input main e071c72aa4c73ff5faa50a160e38365ca1f70cc9
+Scope: exact finite algebra and certificate checks, not physical gauge integration.
+
+$ python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_coordinates.py
+script_sha256 a29b29435bb2f80a43d1fa5cc2980d55116bd4de84f648a9549a4e4974348bfd
+exit_code 0
+PASS: multiaffine 12*h4 certificate; 4096 ordered vertices, 330 row multisets; exact range = [-9,12]
+NEGATIVE first certificate: three-copy range = [-4/3,4/3]; four-copy refinement verified exactly
+PASS: four-copy expectation identity under nonuniform rational law
+PASS: sharpness sequence q=2^(-n), n=1..10; last ratios = 1023/512 522753/131072 533207037/67108864
+PASS: positive-tilt/Jordan/weighted/repeated-index cases = 46
+PASS: unnormalized measure scale cancels; raw constant covariance fails
+NEGATIVE rare-sector N = 2 q = 1/2 covariance row sum = 1; first response = 0; double-score sum = 2/3 ; weighted = 8/3
+NEGATIVE rare-sector N = 4 q = 1/4 covariance row sum = 1; first response = 0; double-score sum = 2 ; weighted = 91
+NEGATIVE rare-sector N = 6 q = 1/6 covariance row sum = 1; first response = 0; double-score sum = 10/3 ; weighted = 2002/3
+NEGATIVE rare-sector N = 8 q = 1/8 covariance row sum = 1; first response = 0; double-score sum = 14/3 ; weighted = 2737
+NEGATIVE triple parity m = 1 all first/two-score responses = 0; triple-score sum = 1
+NEGATIVE triple parity m = 2 all first/two-score responses = 0; triple-score sum = 2
+PASS: exact finite algebra only; no original-measure mixing theorem
+
+
+$ python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_tags.py
+script_sha256 4962fed66f7e52e68d6b193dbb31cb8d9e3beb1536203b5ba22f1a38ace530cb
+exit_code 0
+PASS physical vector covariance intervals: 27 exact matrix cases
+PASS two/three score and residual-score collision identities: [81, 729]
+PASS ordered weighted collision bounds for all 9 color pairs and 27 triples
+PASS rough-tag two-score decomposition: 81 ; q_E = 3193/6300
+PASS general 15-partition three-score decomposition: 729 exact cases
+NEGATIVE omitted rough-tag terms: ((0, 0), (0, 0), Fraction(-131416683, 535937500), Fraction(-63354603, 535937500))
+PASS ordered SU(2) integrated-tag log contacts: 243 exact jets
+NEGATIVE conditional-mean-only contact: (0, 0, (0, 0, 0), 3, Fraction(-693, 1250), Fraction(-9, 10))
+NEGATIVE discarded latent-posterior cumulant: ((0, 0), (1, 0), Fraction(-164133, 1531250))
+PASS all finite controls; not a physical gauge integration, mixing theorem, or counterexample
+
+
+$ python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/verify_longitudinal.py
+script_sha256 a81c65caa3ae5ff76586ba961829092d28e5ec614c2cb19d7608ab63e10878ac
+exit_code 0
+PASS: exact ordered SU(2) gauge-orbit contact cases = 3888
+NEGATIVE: commuting generator order changes contact from -1/6 to 1/6
+PASS: periodic 4D incidence side = 1 bonds = 4 unweighted contact count = 16
+PASS: periodic 4D incidence side = 2 bonds = 64 unweighted contact count = 256
+PASS: periodic 4D incidence side = 3 bonds = 324 unweighted contact count = 1296
+NEGATIVE: nonzero cycle flow has zero divergence; no inverse l1 bound
+PASS: finite local algebra only; physical Ward identity uses analytic covariance
+
+
+$ python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/review_check_identities.py
+script_sha256 a39b27e9bc2b86a6235351be7c9c084f5f194e0829f8722bd939011d9dd2bc7e
+exit_code 0
+PASS conditional-tag decompositions and centered residuals: 72 exact identities
+PASS residual weighted bounds: 35088727/7260000 68334471257/726000000
+PASS source-tilted score coordinates: 36 exact identities
+NEGATIVE tag-dependent rough flag: actual = 1/2 ; false conditional-mean shortcut = 0
+All independent finite controls passed; no physical mixing or continuum inference.
+
+
+$ python3 -I -B n1/research/cliff40_20261126/10/shaoyang_p07_score_coordinates/review_check_constants.py
+script_sha256 2705239685fe940553b96403fa414869a2fc7d4373ddbf3aa7330997ee1739bc
+exit_code 0
+PASS 4096 labelled Boolean vertices: 12 h4 in [-9,12]
+minimum witness: ((0, 0, 0), (1, 1, 1), (1, 1, 1), (1, 1, 1))
+maximum witness: ((0, 0, 1), (1, 1, 0), (1, 1, 0), (1, 1, 0))
+PASS expectation coefficients in seven exact, nonuniform product-copy laws
+PASS 16 second-degree Boolean vertices: 2 h2 in [-1,2]
+With multilinearity and the corner transform, the certificates imply universal constants 4 and 8.
+This proves bounded-score algebra, not physical spatial mixing.
+
+
+
+$ python3 -I -B docs/maintenance/research_index.py
+exit_code 0
+wrote n1/research/INDEX.md 103 directories
+
+$ python3 -I -B docs/maintenance/research_index.py --check
+exit_code 0
+research index current: 103 directories
+
+$ python3 -I -B coordination/manage.py check
+exit_code 0
+Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.
+
+$ git diff --check
+exit_code 0
+
+$ git diff --exit-code e071c72aa4c73ff5faa50a160e38365ca1f70cc9 -- coordination n1/milestones AGENTS.md n1/AGENTS.md COORDINATION.md CONTRIBUTING.md AGENT-DISCUSSION.md
+exit_code 0
+
+FINAL REVIEW METADATA AND PUBLICATION CHECKS
+Reviewed science SHA: 5a3e93f7e8b8f8f6d27e34c1ed5f4c84346ae2c8
+Review SHA256: 33c2f7c5834c8e67b77f9faf6e54ad57307ca4972de368a8ed06c2848c7dad0d
+Exact review bytes and all nine science file hashes verified against the science commit.
+$ python3 -I -B docs/maintenance/research_index.py
+wrote n1/research/INDEX.md 103 directories
+exit_code=0
+$ python3 -I -B docs/maintenance/research_index.py --check
+research index current: 103 directories
+exit_code=0
+$ python3 -I -B coordination/manage.py check
+Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.
+exit_code=0
+$ git diff --check
+exit_code=0
+$ git diff --exit-code e071c72aa4c73ff5faa50a160e38365ca1f70cc9 -- coordination n1/milestones AGENTS.md n1/AGENTS.md COORDINATION.md CONTRIBUTING.md AGENT-DISCUSSION.md
+exit_code=0

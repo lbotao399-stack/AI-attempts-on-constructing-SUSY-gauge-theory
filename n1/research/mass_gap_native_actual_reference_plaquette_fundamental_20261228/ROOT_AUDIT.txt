@@ -1,0 +1,139 @@
+START NativeMagneticSmoothPerturb947
+'XuGap.NativeMagneticSmoothPerturb947.weightedTheta_contDiff_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeMagneticSmoothPerturb947.theta_contDiff_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSmoothPerturb947.normalizedTheta_contDiff_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeMagneticSmoothPerturb947.perturbPhi_contDiff_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+e9db3147f9dcd682f400143cd8d21bdd59c11a50d2cf89b3dfce6c9b87017376  XuGap/NativeMagneticSmoothPerturb947.lean
+START NativeCayleyJointSmooth947
+'XuGap.NativeCayleyJointSmooth947.cayley_joint_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+07d860b4ddeab779bb990a01fa565edc142546b583e951acaf30c8df3a8425fe  XuGap/NativeCayleyJointSmooth947.lean
+START NativeReferenceMidpointSmooth947
+'XuGap.NativeReferenceMidpointSmooth947.midpoint_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeReferenceMidpointSmooth947.midpoint_phi_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReferenceMidpointSmooth947.midpoint_parameter_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeReferenceMidpointSmooth947.midpoint_matrix_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+eed2deaa8084d432ee0c3e91a1b1bc68d51e75a4ada69a3a3f2f8dab10a7d628  XuGap/NativeReferenceMidpointSmooth947.lean
+START NativeMagneticJointLinkSmooth947
+'XuGap.NativeMagneticJointLinkSmooth947.forward_phase_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticJointLinkSmooth947.forward_phase_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticJointLinkSmooth947.diagonal_phase_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeMagneticJointLinkSmooth947.reference_coordinate_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeMagneticJointLinkSmooth947.reference_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+6b84399716d1d0395ae0b7f322b7131296cb4389fb1e01053a909a12e88837b2  XuGap/NativeMagneticJointLinkSmooth947.lean
+START NativeSignedReferenceMatrix947
+'XuGap.NativeSignedReferenceMatrix947.signedReferenceMatrix_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSignedReferenceMatrix947.gridVec_sub_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSignedReferenceMatrix947.actual_referenceBack_matrix_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+60b8fee34df90367a9fc30dae161107ca7a787ed6d3b6fefb0f1136890944773  XuGap/NativeSignedReferenceMatrix947.lean
+START NativeSignedReferenceMatrixSmooth947
+'XuGap.NativeSignedReferenceMatrixSmooth947.signedReferenceMatrix_coordinate_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+8bb11b4ce87c8fea8aba4b44ad70dbaeb10ab5b7eef3693e168d936fd1a55a67  XuGap/NativeSignedReferenceMatrixSmooth947.lean
+START NativeMagneticSampleOperator947
+'XuGap.NativeMagneticSampleOperator947.entry_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeMagneticSampleOperator947.unitary_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+f48571476fe7ca7bd0665c3795c2170e888a023914917e6546e669c26c91e536  XuGap/NativeMagneticSampleOperator947.lean
+START NativeActualReferenceLoopChord947
+'XuGap.NativeActualReferenceLoopChord947.actual_gridPath_donor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReferenceLoopChord947.donor_colorAction_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReferenceLoopChord947.donor_colorAction_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReferenceLoopChord947.donor_colorAction_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReferenceLoopChord947.actual_reference_loop_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualReferenceLoopChord947.actual_reference_loop_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+439492f500b26aa983137b5343082e348713e87d19112ec43a257225945e7849  XuGap/NativeActualReferenceLoopChord947.lean
+START NativeDonorAdjointChord947
+'XuGap.NativeDonorAdjointChord947.entry_le_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorAdjointChord947.matOf_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorAdjointChord947.vecOf_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorAdjointChord947.colorAd_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeDonorAdjointChord947.donorAd_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ea297934790712498a31463a9482298df78c2062d05a8729e05338241bd5f3f2  XuGap/NativeDonorAdjointChord947.lean
+START NativeSignedReferenceBounds947
+'XuGap.NativeSignedReferenceBounds947.signedReferenceMatrix_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+391d586b99262eedf88cf32408f7c44bd08c293f38c9be7875fa73c337ab0fd9  XuGap/NativeSignedReferenceBounds947.lean
+START NativeCompactParameterTaylor947
+'XuGap.NativeCompactParameterTaylor947.compact_taylor_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeCompactParameterTaylor947.compact_derivative_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c076288787ee9ed03e644aa0c9565d59d56457f2dbc0a9680a9d2a116db28020  XuGap/NativeCompactParameterTaylor947.lean
+'XuGap.NativeCompactLinkParameter947.compact_link_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSmoothSignedCorner947.smooth_signed_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSmoothSignedCorner947.smooth_signed_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativeActualPlaquetteGeometry947
+'XuGap.NativeActualPlaquetteGeometry947.actualH_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPlaquetteGeometry947.gridVec_representative_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteGeometry947.signed_gridVec_shift_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteGeometry947.reference_back_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteGeometry947.plaquetteWord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPlaquetteGeometry947.reference_plaquette_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+6542eaf9bf195567cbc0664f605833a61ea5adaa1025ac990a54a055b3ae68ef  XuGap/NativeActualPlaquetteGeometry947.lean
+START NativeActualPlaquetteRoute947
+'XuGap.NativeActualPlaquetteRoute947.shifted_reference_position_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteRoute947.referenceBack_near_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteRoute947.referenceBack_shift_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteRoute947.referenceRoute_SU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeActualPlaquetteRoute947.reference_route_corner_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteRoute947.reference_plaquette_fundamental_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+af4a83fa9ba66fdb4d115cf39c98c3435f7f9278979f6e827f55eab62f8eab02  XuGap/NativeActualPlaquetteRoute947.lean
+'XuGap.NativeActualPlaquetteFundamental947.reference_plaquette_uniform_fundamental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeActualPlaquetteFundamental947.donor_colorAction_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
