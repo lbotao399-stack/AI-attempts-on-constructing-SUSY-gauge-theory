@@ -1,5 +1,5 @@
 import FixedPair
-import ConeCovariance
+import EdgeError
 
 /-!
 # Deriving the spatial initial identity from the two averaged estimates
@@ -9,7 +9,8 @@ spatial product. All positive-time samples use the two actual moving
 primitives. At the boundary one may either continue the angular error
 using the disk, use first-order meridian transport, use weak first-order
 covariance on the six planes or use a reflected test on the same
-sector, including the fixed
+sector. The interior six-plane option uses the spacelike trace proved
+for the canonical fields. The reflected alternative allows the fixed
 weighted time integral without any rate in the separation.
 -/
 noncomputable section
@@ -93,6 +94,7 @@ def trace_expansion (T₀ : SpinMultiplet C₀ B₀ R₀)
       (spatial_trace a.U w e (inwardU x e) ∨
         equator_transport C₀ φ z w e (inwardU x e) ∨
         equator_action C₀ φ z w e (inwardU x e) ∨
+        equator_planes C₀ φ z w e ∨
         reflectedTest J₀ s.Ω (heatPair x) (heatPolar a.U w)) ∧
       (∀ t, 0 ≤ t → cut w e (((K w).ray z).field t) = inwardN x e t))
 
@@ -102,6 +104,7 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
     (spin : SL2 → H ≃ₗᵢ[ℂ] H) (loc : (resolved Ψ).Local g q.positive hookTests)
     (p : Probe L₀) {x : ℕ → ℝ → physicalSite q p.spinor p.w}
     (hx : siteComponents (resolved Ψ) ℓ v x) {X Y₁ : E}
+    (boundary : edge_trace C₀ φ p.spinor p.w (inwardU x))
     (reflect : ∀ W : ∀ i, DescendantWord C₀ φ M.embed (components p.spinor) i,
       reflectedTest J₀ s.Ω (heatPair x) (heatPolar W p.w) →
       ∀ e : ℝ, 0 < e → spatial_error W p.w e (inwardU x e))
@@ -117,7 +120,12 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
   let j := fun e => (chartRead C₀ e).comp M.embed
   constructor
   · apply weak_start (K := active_gradient D M h k hn K fp) loc p C (U.read a.charges) B₁ j cut hx
-    filter_upwards [tail] with e he
+    have bands : ∀ᶠ e : ℝ in lo, finite_terms (inwardU x e) := by
+      filter_upwards [tail,Ioc_mem_nhdsGT zero_lt_one] with e he h₀
+      exact finite_endpoint ((K p.w).ray p.spinor) B₁ (cut p.w e)
+        (bareP g h₀.1.le p.spinor) (bareQ q h₀.1.le p.spinor) (he h₀).2.2 (b e h₀.1)
+        (segment_integral loc p.spatial p.unit hx h₀)
+    filter_upwards [tail,edge_interval bands,bands] with e he near radial
     intro h₀
     obtain ⟨read,err,n⟩ := he h₀
     refine ⟨?_,?_,?_,n,b e h₀.1⟩
@@ -136,14 +144,13 @@ theorem trace_site (T₀ : SpinMultiplet C₀ B₀ R₀)
         (congrArg (bareQ q h₀.1.le p.spinor) (read y).symm)
     · have positive := tested_order_from_arcs (P := Ψ) (N := (K p.w).first)
         (M := second) a.U T₀ q eq h (companion p) ord modes
-      have radial := finite_endpoint ((K p.w).ray p.spinor) B₁ (cut p.w e)
-        (bareP g h₀.1.le p.spinor) (bareQ q h₀.1.le p.spinor) n (b e h₀.1)
-        (segment_integral loc p.spatial p.unit hx h₀)
       have spatial : spatial_error a.U p.w e (inwardU x e) :=
         err.elim (trace_spatial_error a.U s p.unit radial) (fun h₁ =>
           h₁.elim (equator_spatial_error a.U s modes h₀.1.le p.unit radial)
             (fun h₂ => h₂.elim (action_spatial_error a.U s modes h₀.1.le p.unit p.spatial radial)
-              (fun hn => reflect a.U hn e h₀.1)))
+              (fun h₃ => h₃.elim
+                (edge_spatial_error a.U s modes h₀.1 p.unit p.spatial boundary near)
+                (fun hn => reflect a.U hn e h₀.1))))
       exact tested_spatial_part a.U M.separates fp positive modes p.unit h₀.1.le spatial
         U.U (fun _ _ => rfl)
   refine ⟨?_,cost,B₁,_,rfl,pt,b⟩

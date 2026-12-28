@@ -86,9 +86,13 @@ theorem trace_probe (g : Generators m) (Ψ : PointFamily m Λ) (q : Charges g Ψ
   have hx : siteComponents (resolved Ψ) (fields.probes φ one v p.spinor p.w) v x :=
     compact_components (F := resolved Ψ) (q := q) (same_rotations eq (rotations M₀ tensor)) actual
   have par := fields.probe_parity φ one v p.spinor p.w
+  have boundary : edge_trace C₀ φ p.spinor p.w (inwardU x) := by
+    intro d hd t u hu ht
+    exact edge_probe (P₀ := Ψ) q eq loc M₀ tensor charge cap scalar k hn invar split fields
+      rfl (companion p) hx p.unit p.spatial d hd t hu ht
   have pair := trace_site (Ψ := Ψ) (q := q) (x := x) (M := M) (cut := cut)
     (D := D₀) (fp := fp) (K := K) (X := X p.spinor p.w) (Y₁ := Y₁ p.spinor p.w)
-    (T := T₀) (W := W) (J := J) M₀ eq scalar k hn T loc p hx
+    (T := T₀) (W := W) (J := J) M₀ eq scalar k hn T loc p hx boundary
       (fun W => fixed_error fields W eq split loc cyclic p.spatial p.unit hx par.1 par.2.1) data
   have powers := site_data (P := Ψ) (p := p) (v := v) (ℓ := fields.probes φ one v p.spinor p.w)
     M₀ q eq split tensor charge cap scalar k hn (fields.scalar_even invar) rfl spin invar actual

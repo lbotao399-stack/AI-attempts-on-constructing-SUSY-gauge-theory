@@ -1,0 +1,3 @@
+# Exact original historical retained-contact reader and mixed-start restoration
+
+Two source-pinned independently accepted results. The actual historical near inverse agrees asymptotically with the isolated scalar and mass response read through the actual retained left insertion. The literal mixed-start mass/weight-four overlap equals the old completed product minus the exact retained compact six-vector and scalar, determined uniquely by the old common reference and mixed Taylor data, up to a controlled joint TV remainder. No arbitrary fitted low vector; divergent scalar j_N keeps the exact historical retained complement. The original all-raw U/O4/equation baseline and prescribed current-row counterterm identification remain open. No E10 grade change.

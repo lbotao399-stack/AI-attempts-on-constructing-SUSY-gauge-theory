@@ -6,6 +6,8 @@ import TraceProbe
 Only after obtaining the two finite probe lists do we need one system
 of angular and radial primitives for their union. The reflected
 comparison and the angular trace can be chosen separately at each probe.
+For the six-plane option at interior energies the boundary identity
+follows from locality, spectrum and the matched single fields.
 The reflected case derives growth for the actual subtraction. A single
 fixed reflected integral may be used with no decay rate. No uniform
 constant over all possible finite sphere covers is required.

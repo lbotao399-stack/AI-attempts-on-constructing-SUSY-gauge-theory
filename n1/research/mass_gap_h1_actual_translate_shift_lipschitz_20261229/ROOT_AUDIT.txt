@@ -1,0 +1,9 @@
+START ActualTranslateSeminormLipschitz
+'XuGap.actualBand_cut_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslate_piece_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTranslate_p_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+8c105e5c3bc3f94caf3f03b68f3c72d07634ed679ba6f38b6329dab9bd59bd2e  XuGap/ActualTranslateSeminormLipschitz.lean
+START ActualShiftSeminormLipschitz
+'XuGap.actualTranslate_zero_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormRegular.shift_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+57943cf825b7e5f8f552f22b301b6e93c788d4e8f6c69f09ec95506b9beec608  XuGap/ActualShiftSeminormLipschitz.lean

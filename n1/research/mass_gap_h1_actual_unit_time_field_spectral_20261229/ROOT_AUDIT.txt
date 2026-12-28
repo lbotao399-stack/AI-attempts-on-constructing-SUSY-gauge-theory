@@ -1,0 +1,4 @@
+START ActualUnitTimeFieldSpectral
+'XuGap.actualUnitPointBlock_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeField_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+57eccca3a2c2f2b0b5334cd5ac58540cf45a9207f880ad7666bcc7820a21144a  XuGap/ActualUnitTimeFieldSpectral.lean

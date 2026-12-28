@@ -1,0 +1,27 @@
+START ActualD01HistoryUltrasoft
+'XuGap.ActualD01HistoryUltrasoft.row_mask_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryUltrasoft.history_low_variation_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryUltrasoft.full_inverse_budget_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryUltrasoft.history_low_variation_full_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryUltrasoft.integrated_history_low_full_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryUltrasoft.actual_ultrasoft_mass_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a91c745c1c461e5cc458e8e66df5183f9fea155918e4df762e937e7bc0fb5b92  XuGap/ActualD01HistoryUltrasoft.lean
+START ActualD01HistoryCenteredUltrasoft
+'XuGap.ActualD01HistoryCenteredUltrasoft.centered_second_budget_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryCenteredUltrasoft.full_inverse_budget_from_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryCenteredUltrasoft.integrated_full_from_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+f3cfba43d2efad71d2e24390e48169c30302d86f64caa7a002dac6e113e66141  XuGap/ActualD01HistoryCenteredUltrasoft.lean

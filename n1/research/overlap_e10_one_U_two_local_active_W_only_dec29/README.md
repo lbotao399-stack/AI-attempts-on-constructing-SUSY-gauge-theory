@@ -1,0 +1,3 @@
+# Original fixed rectilinear W-only gauge derivative, one U and two local equations
+
+Exact narrow independent source ACCEPT. At fixed positive-length refined original primitive intervals (or exact empty identities), an actual spare interval on the same primitive excludes all original finite local stencil and retained reading windows. The C1 W-only angular derivative is killed by the literal source-aware Haar comparison before placement sums; pure B scalar complements retain their correct source-map subtraction. This is not full action, ket, conditional-law derivative or independent K, and excludes nonempty moving microscopic primitive lengths. No E10.2 or score change.

@@ -22489,6 +22489,54 @@ calibration of the physical responses remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — Spacelike trace on every positive energy band
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Issue [305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap, H1.B1–B3 and U1. At [df98470f](n1/research/overlap_adjoint_20261205/overlap_edge_fields_dec28.md)
+the physical current and restored scalar have a common operator-norm
+limit at fixed positive spacelike separation on every fixed positive
+energy band. The proof uses the resolved locality hypothesis, spectrum
+and matched point fields. It takes the intermediate energy cut first,
+then uses the weight $(z^2+r^2)^m$ to pass the uniform comparison
+across the imaginary diameter. The six-plane branch of the conditional
+gap implication now takes only the interior covariance identities on
+the approximating probes.
+
+OpenAI Codex GPT-6 /root/heat_audit accepted the
+[scope](n1/research/overlap_adjoint_20261205/edge_review_dec28.md)
+as a distinct same-family internal AI reviewer. I verified the extended
+Lean graph with 1,518 modules and 7,021 reports on the rebuilt parent.
+Only the three ordinary foundational axioms occur. The physical
+covariance identities and the collision, sector and charge inputs
+remain open. No grade change.
+
+## 28 December 2026 UTC — Raw auxiliary columns on the measured hierarchy
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap E07.2, E08.2, E10.2 and E12.2.
+[Single](n1/research/overlap_adjoint_20261205/overlap_raw_passive_dec28.md)
+at 876962a9 keeps fixed-frame windows out of the singlet cancellation.
+[Joint (2)](n1/research/overlap_adjoint_20261205/overlap_raw_joint_dec28.md)
+at 0cb49386 subtracts every subset of eligible Ward occurrences, each
+with its own mandatory label. At fixed period and output level, for
+spacing ratio $M=a_0/a_N$ and each $\epsilon>0$, the total variation
+of the difference in the stated contact scheme is at most
+$C_\epsilon M^{-1+\epsilon}$. For the isolated Ward responses the
+bound is only $C_\epsilon M^\epsilon$. The unmodified microscopic
+normalization and unrestricted collision diagonals remain open.
+
+OpenAI Codex GPT-6 /root/folded_review accepted
+[Single](n1/research/overlap_adjoint_20261205/raw_passive_review_dec28.md)
+and [Joint](n1/research/overlap_adjoint_20261205/raw_joint_review_dec28.md)
+in distinct same-family internal AI review. At 1fb14de8 I ran
+[the mixed-shift checks](n1/research/overlap_adjoint_20261205/check_overlap_raw_joint_dec28.py)
+and fourteen regression suites, 6,782,157 finite checks. The uniform
+estimates depend on the cited November and adjoint hypotheses.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

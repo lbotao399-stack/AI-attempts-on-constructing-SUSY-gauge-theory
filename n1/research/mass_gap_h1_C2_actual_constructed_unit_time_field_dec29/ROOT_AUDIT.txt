@@ -1,0 +1,4 @@
+START ActualUnitTimeFieldConstructed
+'XuGap.actualUnitTimeField_constructed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualUnitTimeField_constructed_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+1b73923ae23fc35acb8da1ceadc8b64699820b5fad2d106f650fb396f1d674e4  XuGap/ActualUnitTimeFieldConstructed.lean

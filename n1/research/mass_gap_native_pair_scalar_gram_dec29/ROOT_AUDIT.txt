@@ -1,0 +1,6 @@
+START NativePairScalarGram947
+'XuGap.NativePairScalarGram947.gram4_trace_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairScalarGram947.gram4_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairScalarGram947.gram4_product_trace_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairScalarGram947.gram4_product_trace_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+8c5ffa92574cae547c5d85a477f67a23cae741c1c578a52a8bca822f56a353be  XuGap/NativePairScalarGram947.lean

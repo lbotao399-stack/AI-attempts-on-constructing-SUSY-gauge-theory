@@ -1,0 +1,15 @@
+START ActualD01HistoryAnnealedGram
+'XuGap.ActualD01HistoryAnnealedGram.regular_word_inverse_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryAnnealedGram.row_gram_budget_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualD01HistoryAnnealedGram.original_opposite_inverse_row_density_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryAnnealedGram.original_history_annealed_young_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualD01HistoryAnnealedGram.actual_annealed_observer_gram_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ce74001759c789a0970a58b9a8221a82557d7b5c5bbef0fbae6bc6e71db98213  XuGap/ActualD01HistoryAnnealedGram.lean
