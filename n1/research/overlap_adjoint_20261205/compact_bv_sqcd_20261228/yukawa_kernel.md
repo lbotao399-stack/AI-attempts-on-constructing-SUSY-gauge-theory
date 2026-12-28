@@ -16,6 +16,8 @@ In this statement one can fix a closed perturbation ball strictly inside $B$ wit
 
 Equivalently, take the subspace of complex bilinear forms on $K_1\times K_2$ obtained by integrating against smooth dual tests in $B$. At any nonzero vector of one space the induced functionals exhaust the full dual of the other. This property will be called transitivity here. There is no claim that all matrices are obtained simultaneously by a linear test.
 
+The stronger [kernel product theorem](kernel_products.md) below this argument in the reading order proves full interpolation and also handles equal Casimirs. The proof here suffices for the defining-color application.
+
 ## 2. Control of moving linear relations
 
 Within any given open set of connections take a smaller open set where both kernels are minimal and of constant dimensions, using Minimal kernel. Put $S_i=S_\sigma\otimes R_i$ in the local frames. Choose a smaller ball of allowed variations inside $B$ and use that ball for both tests and variations below. For the linear map
