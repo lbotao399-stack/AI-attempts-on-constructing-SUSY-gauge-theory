@@ -138,6 +138,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [One passive spinor](passive_spinor.md) separates the two charges in the raw auxiliary Ward responses. It gains a full inverse power up to an arbitrary loss in the current charge and gives a one-scalar relative fit for the other. [The inverse-coupling estimate](passive_rate.md) sharpens this relative fit. Both use the positive physical support margins and the common measured integration.
 
+[Absolute decay](passive_decay.md) uses the newer relative wave estimate to handle smooth profiles and several separated raw incidences. The [measured comparison](passive_measured.md) keeps the full graph and complementary numerical terms. Under the stated schedule and upstream estimates, the auxiliary raw minus centered difference is $O_\epsilon(x_N^{-7/6+\epsilon})$ after the indicated operations. [Checks](check_passive_decay.py) exercise signs and exponents.
+
 For the measured source problem, [rotations](rotations.md) and [shared paths](shared_paths.md) give compact color estimates and a conditional joint total-variation comparison for SU(2). [Three-hit contacts](contacts.md) and [the nearest obstruction](nearest.md) distinguish a bare contact that diverges from a subtracted one. The local-column result above addresses all sixteen columns in its stated stencil and measurement classes. Arbitrary separately marked microscopic terms on the full physical source family require their own bounds.
 
 ## Replaying the calculations

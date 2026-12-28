@@ -139,3 +139,6 @@ $$
 This follows by substituting the definitions and is useful when testing the physical conversion of [Local coefficients section 5](../overlap_local_ward_coefficients_dec28.md). In particular, if $d_N$ stays bounded, a bound on $R_{s,N}$ by $O_s(\beta_N^{1/2-\eta})$ for any fixed $\eta>0$ would suffice for disappearance at this cut. Passing such a bound to varying cuts in the measured problem would also need the column and search estimates. Equation (2) leaves the fixed-cut question open. The factor is a passive external transport, distinct from the active spinor matrix and from the Ward-current wave.
 
 [The finite replay](check_passive_rate.py) tests the stationary divergence cancellation, conditional covariance signs and both ordered recursions. It does not bound $R_{s,N}$ uniformly in a physical continuum limit.
+
+
+**Later input.** [Absolute decay](passive_decay.md) and the [measured extension](passive_measured.md) use the new parent computation of the relative logarithm. They address the physical size directly with two placements of the passive index. The open question above describes what follows from (1)–(2) here alone.
