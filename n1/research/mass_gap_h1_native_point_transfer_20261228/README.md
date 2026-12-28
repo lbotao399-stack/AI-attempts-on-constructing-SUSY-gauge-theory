@@ -6,7 +6,7 @@ Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean p
 
 ## From one physical field to ordinary small energies
 
-Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`native_tensor`](NativeTensor.lean#L39) proves that for every $\delta>0$ and every sufficiently small positive $E$,
+Take a single `ContinuumSector` $X$ and a nonempty finite family of its field labels $a_j$. Let $A_j(E)$ denote the physical point form at the origin compressed on both sides to the closed energy band $[0,E]$. With the hypotheses below, [`regular_tensor`](RegularTensor.lean#L33) proves that for every $\delta>0$ and every sufficiently small positive $E$,
 $$
     \max_j\|A_j(E)\|\le \delta E^5 .
 $$
@@ -14,8 +14,15 @@ The threshold applies to every component at once. None of the labels needs to be
 
 * For each component assume [`FifthBound`](FieldPair.lean#L26), a bound $\|A_j(E)\|\le C_j E^5$ near zero.
 * Assume the original compact-test `WardLocality` and [conjugate vacuum decay](CanonicalAverage.lean#L22) $\|A_j(E)^*\Omega\|=o(E^5)$. This is a hypothesis on one vector per label.
-* For each component and every strictly increasing selection $u$ of dyadic indices, put $e_i=2^{-u(i)}$. [DyadicReadings](NativeTensor.lean#L19) asks for one ultrafilter containing all tails, one short seed and one nonnegative bound $K$ for this selection.
-* For that choice and every test in a diamond of radius $0<\eta\le 1$, [NativeReadings](NativeReadings.lean#L22) requires a local reading and a measurement orbit at each smoothing parameter $t>0$. The operator must equal the short average of the effect at $t$ of the particular graph constructed below. The orbit acts at unit energy with radius parameter $\eta$ and constant $24$.
+* For each component and every strictly increasing selection $u$ of dyadic indices, put $e_i=2^{-u(i)}$. [DyadicRegular](RegularTensor.lean#L19) asks for **one** ultrafilter containing all tails on that selection. For every Schwartz test supported inside a diamond of radius $0<\eta\le1$, both native rows of the resulting field pair must satisfy [EnergyRegular](../mass_gap_formal_20261227/XuGap/GraphScale.lean#L26). This is an order-one energy bound for each iterated commutator, including order zero. Its constants may depend on the row, test and derivative order.
+
+### Constructing the local measurements
+
+For a test $f$ in the diamond, take the actual field at $e_i^{-1}f(e_i x)$ and its original backward action. [PhysicalParity](PhysicalParity.lean) derives the parity of both native rows from the original grading. [LocalRows](LocalRows.lean) places their translates in the original ball centered at $y/e_i$ of radius $\eta/e_i$. The compact Ward identity supplies the charge variation in the opposite parity. The conjugate row uses the conjugate test at the original conjugate label.
+
+[ShiftWindows](ShiftWindows.lean) and [NativeShift](NativeShift.lean) transport these translates through the original cutoff windows. [SpinRows](SpinRows.lean) handles the factor $1/\sqrt{e_i}$ in the charge variation. [PhysicalLocality](PhysicalLocality.lean) then proves the signed locality identities on the same native core for the two actions and their actual spin variation.
+
+[LocalOrbit](LocalOrbit.lean) assembles these identities, the adjoint pairing, the native D3 data and the two regularity bounds. One seed with radii $1/32$ and $1/16$ and its slope cost work for every test and every smoothing parameter. This constructs all readings needed in [the preceding theorem](NativeTensor.lean#L39). The preceding theorem remains available for a direct measurement argument.
 
 ### Where the square average and charge data come from
 
@@ -29,7 +36,7 @@ The threshold applies to every component at once. None of the labels needs to be
 
 If convergence on the full dyadic sequence failed, there would be a strictly increasing selection on which the ratio stayed above some positive number everywhere. No ultrafilter on that selection could give zero. [DyadicLimit](DyadicLimit.lean) then places $E$ below a dyadic scale $d$ with $d\le 2E$. Nesting gives $\|A_j(E)\|\le\|A_j(d)\|$ and the denominator costs at most $2^5$. An alternative lemma accepts all cofinal ultrafilters on the original dyadic sequence.
 
-The fifth-power argument remains conditional on the original field estimates, Ward locality and the local readings above. It does not supply a microscopic continuum sector or establish H1.
+The fifth-power argument remains conditional on the original field estimates, Ward locality and the stated native order-one energy bounds. It does not supply a microscopic continuum sector or establish H1.
 
 ## The two underlying transfer arguments
 

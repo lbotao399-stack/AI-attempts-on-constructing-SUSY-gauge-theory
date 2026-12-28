@@ -1,0 +1,51 @@
+START ActualBlockMapPhysicalRead
+'XuGap.actualBlockMap_eq_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+0484f3b2c018ae3dd393da46c45f52a227390b0c2de678dc94080a88f4c74076  XuGap/ActualBlockMapPhysicalRead.lean
+START ActualTimeMollifiedProfile
+'XuGap.actualTimeHalfProfile_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollifiedProfile_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollifiedProfile_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+94a471e27287559728b8642d035ffa305bc27114799b9f3b59fff67e6c22f3ea  XuGap/ActualTimeMollifiedProfile.lean
+START ActualTimeMollifiedRead
+'XuGap.actualPointTime_block_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointTimeSpatial_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollified_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+a1fbbb937085b5801857b52c3808935e43699873e93be67764668544f9ad3779  XuGap/ActualTimeMollifiedRead.lean
+START ActualTimeMollifiedPhysical
+'XuGap.actualPointTimeSpatial_eq_smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollifiedPhysical_p_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+7cb7e1c0e7bdbd0d1ad45cd65c3eee1e2b838eb145101612620b450161feb200  XuGap/ActualTimeMollifiedPhysical.lean
+START ActualTimeMollifiedSupport
+'XuGap.actualSpatialMollifier_radius_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollifiedProfile_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+970ca8d7298d74c1b678965056a953d8cdc29d86feb976a1686e6b4d0fcfab42  XuGap/ActualTimeMollifiedSupport.lean
+START ActualTimeMollifiedUniform
+'XuGap.actualTimeMollified_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+52aafb318b346947df5276063bf689fe1fa3134f5fe0910dcbd379f4126f5008  XuGap/ActualTimeMollifiedUniform.lean
+START ActualConjugateTimeTest
+'XuGap.actualConjugateTimeTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugateTimeTest_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeMollifiedProfile_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+0e3b6228a688201bb2d4f007530ed5c974929c458942498c335378528e4ffe35  XuGap/ActualConjugateTimeTest.lean
+START ActualPairUniformFamily
+'XuGap.ActualUniformSeminormRegular.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPairCentered_familyUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+b204c523324bd7ae78bdb0b7b0f692706aea603689ed2f52f4359e79cc921a27  XuGap/ActualPairUniformFamily.lean
+START ActualPairCenterCropFamily
+'XuGap.actualOriginalPair_centerCrop_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+a568cec0e185f6fe75860fbb8cac92ab0f1608226f81989695ed65dadd3001af  XuGap/ActualPairCenterCropFamily.lean
+START ActualOriginalOddRefinedFamily
+'XuGap.actualOriginalOdd_refinedCrop_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+cb658060b599765292e364c0e87781cf1c8b0d14bd976886fa01b6cbca543d29  XuGap/ActualOriginalOddRefinedFamily.lean
+START ActualTimeOddRefinedFamily
+'XuGap.actualTimeOdd_refinedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+9e28dbefdbc9fc5b8082f005c4d803ae0fa78434c1e7cbd696a9705d09b7d95c  XuGap/ActualTimeOddRefinedFamily.lean
+START ActualSeminormStrongProduct
+'XuGap.ActualSeminormStrongLimit.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormStrongLimit.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormStrongLimit.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeminormStrongLimit.hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+bd02ca9c133df1543e51f6afc0dd1bf087ff609e1bc463a5893a57647a14faa7  XuGap/ActualSeminormStrongProduct.lean
+START ActualTimeOddRefinedLimit
+'XuGap.actualTimeOdd_refinedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+cefc9ad72f04ccc82fe7b0efe89dde591c02b6dec30e63fff4e0347f9c3309ef  XuGap/ActualTimeOddRefinedLimit.lean

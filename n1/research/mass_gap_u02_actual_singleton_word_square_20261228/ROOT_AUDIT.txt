@@ -1,0 +1,77 @@
+START ActualU2OccupiedWordMinorRead
+'XuGap.ActualU2OccupiedWordMinorRead.coordinateWord_repeated_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OccupiedWordMinorRead.occupation_lhom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2OccupiedWordMinorRead.occupation_read_wrong_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2OccupiedWordMinorRead.occupation_word_minor_read_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS c2218922e4c0d2b8e064857fdaeb45f97a9ec7e9
+fc0c429b643991e327a076745b2d7ff956c7a7da856ad5c7ce154e5246d3b431  XuGap/ActualU2OccupiedWordMinorRead.lean
+START ActualU2CompletePairOccupationAction
+'XuGap.ActualU2CompletePairOccupationAction.complete_X_pair_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2CompletePairOccupationAction.complete_X_pair_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2CompletePairOccupationAction.fullPairSelection_append' depends on axioms: [propext]
+'XuGap.ActualU2CompletePairOccupationAction.complete_plus_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2CompletePairOccupationAction.complete_minus_remove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 62e07c656f1969ebcc3cf5bcb1205e73f8d0f4d7
+e896335efece5993b5f744ad8f96fc6faa784a1c2349647726f377d7fabde1aa  XuGap/ActualU2CompletePairOccupationAction.lean
+START ActualU2NativeOccupationBraRead
+'XuGap.ActualU2NativeOccupationBraRead.pairedWedge_as_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupationBraRead.native_pairWedge_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeOccupationBraRead.native_selected_bra_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeOccupationBraRead.native_bra_wrong_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 50ff017cc9d4c9a8f6ccdb70e2363fdb18f652ed
+3e4f5202d80564babefe561c43159becbcec2aece62f1d4d8b28df2ca2cfec1e  XuGap/ActualU2NativeOccupationBraRead.lean
+START ActualU2SingletonOccupationTransition
+'XuGap.ActualU2SingletonOccupationTransition.singletonResult_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2SingletonOccupationTransition.pairSlot_eq_or_partner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2SingletonOccupationTransition.singleton_transition_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS df45ab2a9f35cd4c91bb19464294d3266593dddd
+adcfe9f61539bce42f9307272c6505dc8723575ab13da21044325665780bc695  XuGap/ActualU2SingletonOccupationTransition.lean
+START ActualU2NativeWordMinorIdentity
+'XuGap.ActualU2NativeWordMinorIdentity.reference_read_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeWordMinorIdentity.native_word_minor_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 4b2b2dbe95eee5d74ea0596421002386821dfc84
+e648796d05df8a64844950cdd808746f05ccc800a5e3ae68959f52938e23ecf2  XuGap/ActualU2NativeWordMinorIdentity.lean
+START ActualU2SingletonSquareIndex
+'XuGap.ActualU2SingletonSquareIndex.fixedPlus_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SingletonSquareIndex.exponent_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SingletonSquareIndex.singleton_word_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c59d9641c68f65b7e8ae891a45c9071db4b9be1c
+586b2eeb782826e3a6b3b1d7b193dafdc4acb6111f6b3b9eaaeb3ef1d18d35e8  XuGap/ActualU2SingletonSquareIndex.lean
+START ActualU2FullPairOrder
+'XuGap.ActualU2FullPairOrder.fullPairWord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FullPairOrder.pairCreateTerm_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2FullPairOrder.fullPairWord_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS b6aea524d4a5f29a4a99730db3d96b87ea07299e
+64a6fc5f33e61f534a9aa388eb282f9168f1d13da92437d87ec174883918358e  XuGap/ActualU2FullPairOrder.lean
+START ActualU2NativeSingletonSquare
+'XuGap.ActualU2NativeSingletonSquare.native_singleton_square_coordinate_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 7bbfeaf2a48935e40f724545cff85d0aa7ac9680
+ddf765e9adc3da3e584a6fde967e91171706dfd267c4cd9b99eddcf6dd2c1825  XuGap/ActualU2NativeSingletonSquare.lean

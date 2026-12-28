@@ -783,11 +783,11 @@
       }
     },
     "U1": {
-      "graded": 49.75,
-      "graded_exact": "199/4",
-      "closed_atomic_weight": 5,
+      "graded": 51.0,
+      "graded_exact": "51",
+      "closed_atomic_weight": 10,
       "atoms": 19,
-      "complete_atoms": 1,
+      "complete_atoms": 2,
       "terminal_complete": false,
       "rows": {
         "U01": {
@@ -849,9 +849,9 @@
           "dependencies": [
             "U1.U01"
           ],
-          "grade": "3/4",
-          "basis": "Actual original finite undivided gauge/Pfaffian law now has strict positive real denominator, nonnegative real massless weight and normalized vacuum probability supported on the integer zero-index sector, with the original nonzero source sectors retained. The actual integer/open sectors and axial phase, literal face/site flags and their exact undivided source integral partitions, all-rank ordered source congruence and full saturation, exact reference and auxiliary Pf=1 and local central quadratic contact inverse support are formally checked on the same original law. Exact 17+13 new modules (142+58 root trust-zero public reports) and independent narrow scientific ACCEPT. No new volume-uniform or continuum statement.",
-          "remaining": "Prove full original occupied centered all-rank identity (2) including CAR phase and zero-mode saturation, Square paired-source positivity and exact combined raw contact/saturation/deletion support in the same finite law. Do not infer boundary-null, exceptional ancestry or index divisibility from the finite partition.",
+          "grade": "1",
+          "basis": "ActualU1FiniteRegulator original undivided periodic SU(2) Haar plus massless four-antiperiodic adjoint half-overlap finite law has nonnegative vacuum Pfaffian and strictly positive partition, original sector/flags and same source law. OccupiedLaws.occupied_laws and every_occupied_stage now prove actual full ordered raw/centered identity on all source stages (including singular D source saturation), contact CAR phase and exact matching/deletion/saturation support, arbitrary ordered chiral-line (including repeated labels) crossed-copy Square nonnegative pair expansion and integrated one w/Z law with actual link sectors. The exact original #1268, integrated by #1270 with all 267 non-index paths unchanged, supplies both finite law closures. Author fresh trust-zero 250-module replay/1441 standard reports, original separate signed scope reviewer explicitly accepts U02=1, additional distinct independent 947 actual source/criterion ACCEPT. Root verified both source inventories, whole author replay counts, both 23 regression tests, actual main merge, no altered rubric. No continuum, uniform, divisibility, trajectory or terminal U1 inference. Earlier own alternate proof packets corroborate but receive no duplicate credit.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2OriginalDenominator.lean",
@@ -912,6 +912,86 @@
               "path": "n1/research/mass_gap_u02_sector_source_contact_20261228/REVIEW.md",
               "commit": "05722ae906617775578aa4c81c2ddeda4671609b",
               "blob_sha": "610308ec384bbb9ef11ba25540d11507ffd0cc4b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "07fbb7406adc8963bb998c5149a026dd1a4202a9"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/ROOT_AUDIT.txt",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e4c8b9e37cc061fbb822d644984bc19a81809fde"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_finite_measure_20261228/PINNED_AUDIT.json",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "d40eb48d0fe0df56a9e28d5c18bbf07e63f46ceb"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedLaws.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "49c6fa70505ccf7f9f0919d8b5494260ab068527"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedAtLinks.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "cc217b87cc590e9bfb99bae9c4b48d3af088c544"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/OccupiedCharacteristic.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "3a60bbf89c1655d4ec05e6ec6825342da5b8c2ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PhysicalSquare.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "6eac3c2b8302f9dfe610d298af5ac7fdb54423b7"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/IntegratedSquare.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "140198300b901c8aee97de942f26413f71d22bc0"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/WordSupport.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "ba381673b7717df87b940ea90ec24c8a9007c49b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ContactRecursion.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "36f9a5488549f51895cce8bccbf7feca0a88677d"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/EquationDeletions.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "0cbf5e430726ffc3a14d2dc3b91be79038a90614"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredDeletion.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "f641dda85a4133d91ba67535c06ca76c9ee3911b"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/MeasuredMatch.lean",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "436bfefe6ce44ba2f2922795b0286b92e43cc4ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/ROOT_AUDIT.txt",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "36a9760405831112e1ea084d0e658456c85d7f68"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/PINNED_AUDIT.json",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e6b942ad953d89d0814ee77536a0735abf3e9979"
+            },
+            {
+              "path": "n1/research/mass_gap_u02_occupied_20261228/scope_dec28.md",
+              "commit": "a9ae38dd7cc563891f1928b2bd3c09252670cbf6",
+              "blob_sha": "e50c5bf54f13c298ae33bb2e4fd1639a440d969f"
             }
           ],
           "open_dependencies": []
@@ -939,9 +1019,7 @@
               "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
             }
           ],
-          "open_dependencies": [
-            "U1.U02"
-          ]
+          "open_dependencies": []
         },
         "U04": {
           "id": "U04",
@@ -967,7 +1045,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03"
           ]
         },
@@ -1278,7 +1355,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U14"
           ]
         },
@@ -1447,7 +1523,6 @@
             }
           ],
           "open_dependencies": [
-            "U1.U02",
             "U1.U03",
             "U1.U04",
             "U1.U05",

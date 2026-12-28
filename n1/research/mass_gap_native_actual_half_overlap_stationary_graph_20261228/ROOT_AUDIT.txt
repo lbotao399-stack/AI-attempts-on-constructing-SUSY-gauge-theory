@@ -1,0 +1,43 @@
+START ActualNativeHalfOverlapComparator
+'XuGap.ActualNativeHalfOverlapComparator.gammaSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.gammaSign_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.gammaColor_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.gammaMatrix_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.actualSignMatrix_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.halfOverlap_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeHalfOverlapComparator.halfOverlap_difference_entry_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+9debfa4b5d80d5943aace674d761238810cf1770b4713bbca1723ba410d439fb  XuGap/ActualNativeHalfOverlapComparator.lean
+START ActualNativeHalfOverlapEnergy
+'XuGap.ActualNativeHalfOverlapEnergy.halfOverlap_weighted_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeHalfOverlapEnergy.halfOverlap_energy_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+0ed9c0fb2c0aba81629bf9b76d6faa4d4c78a740b80cd474e50624b913614aff  XuGap/ActualNativeHalfOverlapEnergy.lean
+START ActualNativeStationaryRows
+'XuGap.ActualNativeStationaryRows.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.term_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.stationaryRows_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.stationaryRows_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+1b8968721b371457410a554e23ec221b292f7012e28ad90334d2afcf7ca46eef  XuGap/ActualNativeStationaryRows.lean
+START ActualNativePositiveBandBound
+'XuGap.ActualNativePositiveBandBound.identity_rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePositiveBandBound.scale_rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePositiveBandBound.positiveBand_rowCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePositiveBandBound.rowBound_lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePositiveBandBound.colBound_lower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+4cadde397088f48b2029dd98cf9e3297d08df7359dfa83d566483771dac72ec7  XuGap/ActualNativePositiveBandBound.lean
+START ActualNativeStationaryRate
+'XuGap.ActualNativeStationaryRate.stationary_weight_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRate.native_stationary_row_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRate.torusNatDist_four_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+a784fd74fad0373d67719547192106a201808b6f8672a5900e3bf1c98aa6fa61  XuGap/ActualNativeStationaryRate.lean
+'XuGap.ActualNativeStationaryGraph.native_graphC_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryGraph.native_stationary_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
