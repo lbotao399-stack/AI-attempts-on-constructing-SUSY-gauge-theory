@@ -24,9 +24,19 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 | Understand the contact problem in #305 | [Local columns](local_ward.md), [transfer proof](local_transfer.md), [nonzero divergence](local_covariance.md), [canonical BV change](local_bv.md) | Conditional interacting SU(2) comparison after explicit subtractions |
 | Get an actual continuum example | [Abelian law](torus.md), [Maxwell charges](maxwell.md), [compact singlets](singlets.md), [matter charges](free_matter.md) | Free limits, including a joint four-space sequence for compact color and paired matter |
 
-### Compact connected groups and center quotients
+### Compact groups, center quotients and components
 
 [Central backgrounds](flux_blocks.md) gives the cochain transported by each blocking step and proves the rank-difference condition. [Flux reflection](flux_reflection.md) derives the character inequalities on the heat integral. [Comparison in flux](flux_transfer.md) gives the conditional transfer to the actual massless integral, with one common vacuum divisor. [Vacuum multipliers](vacuum_multipliers.md) identifies the resulting four-space local sector, including its contacts and mass witness. This calculation is for the **full sum** in [Products (3)](products.md), using its folded action. There is no assumption of a flat representative or of suppression of all nontrivial center classes.
+
+* [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. The comparison in flux above keeps the semisimple classes without such suppression.
+
+[Connected groups](connected_groups.md) combines these results for any compact connected pure group. The finite check tests [diagonal center characters and the SUSY signs](check_connected_groups.py). [Mixed fields](mixed_fields.md) constructs local products from different factors with a common spacetime argument, with [the abelian translation and energy tests](check_mixed_fields.py).
+
+[Disconnected groups](component_sum.md) derives the finite sum over component holonomies, obstructions and twisted central corrections. [The calculator](component_data.py) computes their finite cohomology and multiplicities. [Torus backgrounds](component_torus.md) gives the surviving holonomies, including the saturation factors from compact Haar measure and the periodic gluino zero modes.
+
+[Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
+
+[Matching to the original sources](original_sources.md) keeps the original renormalized products on their domain, including the scalar correction and the redundant sources. It gives a triangular canonical map on physical variables, a separate substitution on redundant inputs, and their intertwining identities. See the [cotangent lift](source_change.py) and [finite QME check](check_source_change.py).
 
 ### Topology, chiral symmetry and flavor
 
@@ -54,14 +64,6 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 * [A scalar boundary phase](boundary.md) gives a resonance test and the small-phase law. [Bulk alternatives](massless.md) analyze a bounded Yukawa and a stabilizing scalar potential. [Cubic vacua](cubic_vacua.md) gives sufficient confinement tests, examples with singlets and a baryon obstruction, as well as a mass construction.
 * [Matrix integral](matrix.md) and [compact localization](localization.md) keep all flat backgrounds and their logarithmic cases. [Holonomy](holonomy.md) controls resonant matter on the four-space sequence. [Mass trajectory](mass_trajectory.md) separates a unique Fock vacuum from residual constant squark variables. [Ward limit](ward_limit.md) treats the individual microscopic Ward rows on that weak sequence.
 * At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
-* [Products](products.md) keeps the sector sum of a central quotient. It gives a conditional interacting extension to certain products with a torus. The comparison in flux above keeps the semisimple classes without such suppression.
-
-[Connected groups](connected_groups.md) combines these results for any compact connected pure group. The finite check tests [diagonal center characters and the SUSY signs](check_connected_groups.py). [Mixed fields](mixed_fields.md) constructs local products from different factors with a common spacetime argument, with [the abelian translation and energy tests](check_mixed_fields.py).
-n[Disconnected groups](component_sum.md) derives the finite sum over component holonomies, obstructions and twisted central corrections. [The calculator](component_data.py) computes their finite cohomology and multiplicities.
-
-[Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
-
-[Matching to the original sources](original_sources.md) keeps the original renormalized products on their domain, including the scalar correction and the redundant sources. It gives a triangular canonical map on physical variables, a separate substitution on redundant inputs, and their intertwining identities. See the [cotangent lift](source_change.py) and [finite QME check](check_source_change.py).
 
 ### What the BV equations test
 
