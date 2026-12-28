@@ -21864,3 +21864,17 @@ the bare slope with the mass contact before taking limits.
 No new score or unconditional conclusion.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+[Bare slope](n1/research/mass_gap_20261227/gap_bare_slope_dec28.md)
+at bbb20355f4ddc6729c218dcc72e64b7382bea7b7 gives
+$\mathfrak m'(0)\to2$ in the original fixed-ratio scheme
+with the separated weight of Local Ward. The
+[review](n1/research/mass_gap_20261227/gap_bare_slope_review_dec28.md)
+records the correction to the Taylor estimate, the shifted
+force and 4,654 finite checks. Keep the stated construction
+inputs. Next check which exceptional couplings can be removed
+from the common physical selection. No new grade.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

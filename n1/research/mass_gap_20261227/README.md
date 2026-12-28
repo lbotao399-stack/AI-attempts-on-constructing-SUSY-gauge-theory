@@ -346,3 +346,16 @@ the [internal review](gap_local_ward_review_dec28.md) and
 [finite checks](check_gap_local_ward_dec28.py).
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 16. The slope in the bare mass variable, 28 December 2026
+
+[The bare derivative](gap_bare_slope_dec28.md) tends to $2$ at fixed
+period with the weight of §15 and the construction hypotheses there.
+The joint term created by the residual and the integrated mass is
+small relative to the spinor. Its leading flat reading vanishes on
+summing a complete parent cell. The [review](gap_bare_slope_review_dec28.md)
+and [finite tests](check_gap_bare_slope_dec28.py) cover the collar
+shift, relative estimates and exterior deletion signs. The depth
+threshold can still depend on the period.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
