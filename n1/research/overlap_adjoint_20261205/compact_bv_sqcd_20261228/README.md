@@ -75,6 +75,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Large real orbits](higgs_reduction.md) reduces the sign-kernel model to the stabilizer with its remaining charged matter and gives the extra determinant for the original vertex. [Moving-frame BV](higgs_reduction_bv.md) includes the ghost correction and [the residual limits](higgs_reduction_limits.md) separate a free charged sequence from a conditional interacting pure sector. See the [column filter](higgs_filter.py), [fermion and boson checks](check_higgs_reduction.py), [ghost signs](check_higgs_reduction_bv.py) and [rank and corner tests](check_higgs_reduction_limits.py).
 
+[Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
+
 * [Local operator counts](operator_counts.md) separate spin, color, flavor, free field equations and total derivatives. [The SQCD counterterm basis](sqcd_operators.md) gives the complete low-weight neutral scalar list under its stated symmetries and the ambiguity left by D-flat matching.
 * [SQCD one-loop matching](sqcd_matching.md) gives the induced mass and a short-range alternative with zero bare scalar mass, including an interval certificate. [Finite-box stability](sqcd_stability.md) and [the holonomy comparison](sqcd_tubes.md) give signed normalization for the actual matched integrals. [Constant-mode powers](sqcd_power.md) locate the logarithms for the unitary, orthogonal and symplectic families. [Adjoint powers](adjoint_power.md) give the corresponding result for every compact simple Lie algebra.
 * [Exact weak-coupling laws](sqcd_limits.md) give the signed leading constants and joint observable limits in all four cases, including the regular D-flat measure and both logarithmic endpoints. [Large boxes](sqcd_volume.md) give the limiting mass distribution and the first difference between the two vertices.
@@ -89,6 +91,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 * At a different scaling, $t$ of order $g/N^2$ for side $N$, matter stays coupled to the four constant matrices. See [coupled matrix estimate](coupled_matrix.md) and [coupled box limit](coupled_box.md). These are finite-box asymptotics.
 
 ### What the BV equations test
+
+[Extended adjoint multiplets](extended_clifford.md) fixes the eight- and sixteen-component conventions and the change of antifield rank. [Classical master action](extended_classical.md) derives the commutator cubic and the gauge-ghost law. [The compact identity](extended_lattice.md) retains the full finite breaking. [Abelian limits](extended_abelian.md) constructs the extended charges and a finite-mode QME. See [the matrices](extended_abelian.py), [tensor tests](check_extended_abelian.py), [nonabelian square](check_extended_classical.py) and [stencil checks](check_extended_lattice.py).
 
 [Physical master equation](simple_bv.md) derives the global ghost law from the interacting enclosing currents for the simple groups, conditional on the same limit. It keeps numerical and higher contacts. [Finite source actions](finite_source_bv.md) encode arbitrarily specified orders in finite-dimensional quantum master equations, and give a separate trace prescription on the original sources. See the [polynomial implementation](source_jets.py) and [nonlinear test](check_source_jets.py).
 
