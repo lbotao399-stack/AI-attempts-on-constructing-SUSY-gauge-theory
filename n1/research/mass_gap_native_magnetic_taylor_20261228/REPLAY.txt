@@ -1,0 +1,7 @@
+Root independent actual separate imports on pinned Lean 4.19.0 + Mathlib, trust zero; EXIT 0 all 28 new declarations standard axioms only.
+NativePeriodicTaylor947 5
+NativeGridTaylorEnergy947 3
+NativeSmoothStencilEnergy947 3
+NativeMagneticChart947 12
+NativeMagneticChartSmooth947 5
+Independent source ACCEPT actual periodic integrated Taylor and exact smooth line-bundle seam; no genuine non-Abelian reference transfer claimed.
