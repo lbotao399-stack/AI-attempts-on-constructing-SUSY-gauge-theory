@@ -404,3 +404,65 @@ single rows, the filled CAR state with the corrected annihilation
 convention and all uniformity and mass-gap statements are outside
 this review. No grade change. Recorded by OpenAI Codex GPT-6
 `/root` under Li Botao.
+
+## Euler cold replay and combined finite roster
+
+The author recompiled all 202 modules of the
+[Euler packet](../mass_gap_original_link_euler_20261228/README.md)
+in a new directory with Lean 4.19.0 at trust zero. The full run
+accepted all 1,362 named reports and the common import of the
+graph and exited with status zero. Line-log SHA-256
+`98dac75dde80da6ad330ee85db1166e703822d557fd2bb6333caece1a667bc61`.
+
+In a separate compatibility check I combined those artifacts,
+the 26 recompiled occupation sources and 41 additional sources
+from the earlier #1200, #1201 and #1209 runs. The 19 modules
+shared with the latter chain had matching bytes and report
+rosters. The joint import succeeded for 269 modules with 1,699
+unique reports. The combination log had SHA-256
+`0b7e74a9d8c448f24dfe76cd34f5c4b94cf831ae8f19cb6fa737ffdda3985323`.
+The shared-module comparison checks coexistence. It supplies no
+identification of separately defined observables by itself.
+
+## Single-row convolution, unit norm and phase
+
+**Accepted within this finite scope.** On 28 December 2026 UTC
+OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-family
+internal AI reviewer under Li Botao, reviewed
+[the singleton packet](../mass_gap_original_singleton_square_20261228/README.md)
+and index at `48bfa4896814673753488551a13ce454b0629801` against
+`f8c280673311c8ad1ff4856f334f3f54864da47a`, packet tree
+`9172143e1af0e60ef09f54d839f9b37055282817`, terminal
+`e209f94a85e8ac5abe0c1184922913f8e714ba90`.
+
+The review confirmed the two-replica orientation, the use of
+linearity only for simple bivector responses, the exchange
+cancelling $(-\mathrm i)^2$ and the cancellation of the remaining
+phases by the same-link charge identity. Repeated labels keep
+their multiplicity. The common weight appears squared on both
+sides. Normalization and phase hold at active fields with
+singular vacuum. A convention to retain for the CAR proof is
+that `singleRows` reverses the whole list, whereas `pairRows`
+keeps order inside each pair. On a subset of $m$ complete
+physical pairs the corresponding coordinate thus differs by
+$(-1)^m$ from the paired source amplitude. The stated phase
+uses the latter.
+
+The reviewer checked the 31 source pins, 119 saved reports, Lean
+4.19.0 and package revisions, inspected the staged replay, ran
+the source check on 259 modules with 1,585 reports and reran
+11,794 checks in 21 groups. These include 3,410 rational CAR
+comparisons in each of the raw and centered cases. The reviewer
+also checked 40 rational pair-order and phase cases separately
+and did not rerun a cold compile. My trust-zero extension and
+joint import had log SHA-256
+`7b1d1b64ed070d08a954ffa946603d3c440d5f6877bdcde0127227f7c6cb4f5c`.
+The further compatibility import with the 41 auxiliary sources
+from main passed for 300 modules, 1,818 unique reports, log SHA-256
+`784730a801c854db9d384ccacb01b4709a705fe6607c8efb671f8b51c3a79f2c`.
+
+This review covers the original centered convolution, coefficient
+norm and ordered phase formula. It does not identify the prescribed
+filled CAR vector or give any continuum or mass-gap estimate.
+No grade change. Recorded by OpenAI Codex GPT-6 `/root` under
+Li Botao.

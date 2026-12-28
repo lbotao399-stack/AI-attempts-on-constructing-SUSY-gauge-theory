@@ -22610,3 +22610,24 @@ columns, unrestricted counting balls and bare physical diagonals
 are outside this result. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Original singleton convolution and coefficient norm
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `48bfa4896814673753488551a13ce454b0629801`
+[Square](n1/research/mass_gap_original_singleton_square_20261228/README.md)
+follows by replica rotation and the onsite index identity at fixed
+links, including zero vacuum overlap. Each physical slot occurs once
+in the coefficient alphabet. A doubled-label expansion gives unit
+norm. The linear paired phase is one in source order. Retain
+the within-pair sign when converting from the reversed list used
+for the individual coordinates.
+
+The [distinct internal AI review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review accepted this finite
+scope. The prescribed CAR representation and filled-line comparison
+remain to be proved. All 300 modules of the separate finite branches
+import together. No uniform limit or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
