@@ -33,6 +33,7 @@ COMPLETION_STAGES = {
         ('D03.2.2', '6/5'), ('D09', '2'), ('F01', '1'), ('F05', '2'))),
 }
 COMPLETION_REASONS = {
+    '1.35.0': 'Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.',
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
                'no criterion, weight, route, or scoring-rule change.'),
     '1.21.0': ('Cross-family reviewed completion of existing adjoint overlap F04 and F08; '
@@ -214,6 +215,956 @@ AUTH_130 = {'D03.2.2': {'proofs': {'9327f144481ac45a29055df2d0aa0bca40092993:n1/
                     'limits; signed different-family scientific reviewer, exact root-recorder receipt.')}}
 HELD_130 = ["D01.2", "D06.2", "D08", "D11", "D12", "E07.2", "E08.2", "E09", "E10.2", "E11",
             "E12.2", "E13.2", "E14.2", "E15.2", "E16.2", "F06"]
+AUTH_135 = {'rows': [{'atom': 'E07.2',
+           'route': 'adjoint_overlap',
+           'weight': '9/5',
+           'prior_grade': '1/2',
+           'grade': '3/4',
+           'status': 'partial',
+           'grade_basis': 'Two nested surface fluxes calibrate physical current modulus; original six '
+                          'breaking rows on fixed positive nested cells, growing Borel windows and rough '
+                          'flags, shrinking grids and fixed-anchor rounded rays. Complete physical local '
+                          'counted family and independent six-plane transported clovers, continuum '
+                          'curvature-action force and concentrated direct triple shifts; outward interval '
+                          'numerical contacts vanish after the signed completion. Full E07.2 is explicitly '
+                          'HOLD: separate raw/unsubtracted and arbitrary unintegrated history rows require '
+                          'Z_N/beta_N(U_*), individual raw coefficient replacement before absolute sum, '
+                          'simultaneous raw multiple breaking and Dirac low-window spectral matching remain '
+                          'open.',
+           'review': 'overlap_local_ward_coefficients_review_dec28.md',
+           'reviewer': 'Google Antigravity Gemini (Google DeepMind)',
+           'reviewer_family': 'Google Gemini',
+           'author_family': 'OpenAI GPT-6',
+           'review_sections': 'Signed independent third-model-family AI issue comment 8140527944 on PR '
+                              '#1113, exact inspected head/tree; original scope note provides contextual '
+                              'proof review and is not attributed to Gemini. All original acceptance '
+                              'clauses, explicit limits and exclusions in the archived signed comment. Not a '
+                              'human review.',
+           'review_receipt': {'kind': 'signed_issue_comment',
+                              'id': 8140527944,
+                              'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                              'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1113#issuecomment-8140527944',
+                              'author_id': 256404220,
+                              'author_login': 'lbotao399-stack',
+                              'inspected_commit': '43e97f0aaa1b90c33cac9c1a647360c44b83ffc7',
+                              'inspected_tree': '4d69cda57becc09204ca0d972d5001b72d24b63f',
+                              'comment_record_path': 'n1/milestones/grade_transitions/map_1_35_0_scientific_comment_1113.json',
+                              'comment_record_blob': '84a17db3b08e68e7691374f2965c6af35eb97aee',
+                              'body_sha256': 'b46cb8c819e85b8f0e16c2dffafc33c882e232b76fb109b62aed4e2f7fbb759e',
+                              'created_at': '2026-12-28T05:40:38Z',
+                              'updated_at': '2026-12-28T05:40:38Z'},
+           'proofs': ['overlap_local_ward_coefficients_dec28.md',
+                      'overlap_local_ward_force_dec28.md',
+                      'overlap_local_ward_incidence_dec28.md',
+                      'overlap_local_ward_limits_dec28.md',
+                      'overlap_local_ward_count_dec28.md',
+                      'overlap_local_ward_curvature_pairs_dec28.md',
+                      'overlap_local_ward_curvature_paths_dec28.md',
+                      'overlap_local_ward_distance_dec28.md',
+                      'overlap_local_ward_readings_dec28.md',
+                      'overlap_local_ward_separated_dec28.md',
+                      'check_overlap_local_ward_dec28.py',
+                      'check_overlap_local_ward_force_dec28.py',
+                      'overlap_absolute_modulus_dec27.md',
+                      'overlap_absolute_ward_dec27.md',
+                      'overlap_absolute_incidence_dec27.md',
+                      'overlap_absolute_enclosure_dec27.md',
+                      'overlap_absolute_affine_dec27.md',
+                      'overlap_absolute_vectors_dec27.md',
+                      'check_overlap_absolute_dec27.py',
+                      'overlap_reconstruction_release_dec27.md',
+                      'overlap_reconstruction_averages_dec27.md',
+                      'overlap_reconstruction_flags_dec27.md',
+                      'overlap_reconstruction_gauge_dec27.md',
+                      'overlap_reconstruction_tied_dec27.md',
+                      'overlap_reconstruction_windows_dec27.md',
+                      'check_overlap_reconstruction_dec27.py',
+                      'overlap_measured_limits_dec28.md',
+                      'overlap_measured_nested_dec27.md',
+                      'overlap_measured_rays_dec27.md',
+                      'overlap_measured_contacts_dec27.md',
+                      'check_overlap_measured_paths_dec28.py',
+                      'overlap_ward_contact_measure_dec28.md',
+                      'overlap_ward_contact_triple_dec28.md',
+                      'overlap_ward_physical_tests_dec28.md',
+                      'overlap_ward_cubic_integral_dec28.md',
+                      'overlap_ward_mass_response_dec28.md',
+                      'overlap_ward_mass_retained_dec28.md',
+                      'overlap_ward_mass_symbol_dec28.md',
+                      'overlap_ward_mass_transfer_dec28.md',
+                      'check_overlap_ward_cubic_proof_dec28.py',
+                      'check_overlap_ward_mass_integral_dec28.py',
+                      'check_overlap_ward_mass_symbol_dec28.py',
+                      'check_overlap_ward_physical_tests_dec28.py'],
+           'proof_sections': {'overlap_local_ward_coefficients_dec28.md': 'Original proof contribution to '
+                                                                          'the signed clause-by-clause '
+                                                                          'scope; precise equations and '
+                                                                          'limits enumerated in cited signed '
+                                                                          'comment.',
+                              'overlap_local_ward_force_dec28.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_local_ward_incidence_dec28.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_local_ward_limits_dec28.md': 'Original proof contribution to the '
+                                                                    'signed clause-by-clause scope; precise '
+                                                                    'equations and limits enumerated in '
+                                                                    'cited signed comment.',
+                              'overlap_local_ward_count_dec28.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_local_ward_curvature_pairs_dec28.md': 'Original proof contribution to '
+                                                                             'the signed clause-by-clause '
+                                                                             'scope; precise equations and '
+                                                                             'limits enumerated in cited '
+                                                                             'signed comment.',
+                              'overlap_local_ward_curvature_paths_dec28.md': 'Original proof contribution to '
+                                                                             'the signed clause-by-clause '
+                                                                             'scope; precise equations and '
+                                                                             'limits enumerated in cited '
+                                                                             'signed comment.',
+                              'overlap_local_ward_distance_dec28.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_local_ward_readings_dec28.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_local_ward_separated_dec28.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'check_overlap_local_ward_dec28.py': 'Exact finite fixture checker only; not '
+                                                                   'analytic uniformity proof.',
+                              'check_overlap_local_ward_force_dec28.py': 'Exact finite fixture checker only; '
+                                                                         'not analytic uniformity proof.',
+                              'overlap_absolute_modulus_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_absolute_ward_dec27.md': 'Original proof contribution to the signed '
+                                                                'clause-by-clause scope; precise equations '
+                                                                'and limits enumerated in cited signed '
+                                                                'comment.',
+                              'overlap_absolute_incidence_dec27.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_absolute_enclosure_dec27.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_absolute_affine_dec27.md': 'Original proof contribution to the signed '
+                                                                  'clause-by-clause scope; precise equations '
+                                                                  'and limits enumerated in cited signed '
+                                                                  'comment.',
+                              'overlap_absolute_vectors_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'check_overlap_absolute_dec27.py': 'Exact finite fixture checker only; not '
+                                                                 'analytic uniformity proof.',
+                              'overlap_reconstruction_release_dec27.md': 'Original proof contribution to the '
+                                                                         'signed clause-by-clause scope; '
+                                                                         'precise equations and limits '
+                                                                         'enumerated in cited signed '
+                                                                         'comment.',
+                              'overlap_reconstruction_averages_dec27.md': 'Original proof contribution to '
+                                                                          'the signed clause-by-clause '
+                                                                          'scope; precise equations and '
+                                                                          'limits enumerated in cited signed '
+                                                                          'comment.',
+                              'overlap_reconstruction_flags_dec27.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_reconstruction_gauge_dec27.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_reconstruction_tied_dec27.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_reconstruction_windows_dec27.md': 'Original proof contribution to the '
+                                                                         'signed clause-by-clause scope; '
+                                                                         'precise equations and limits '
+                                                                         'enumerated in cited signed '
+                                                                         'comment.',
+                              'check_overlap_reconstruction_dec27.py': 'Exact finite fixture checker only; '
+                                                                       'not analytic uniformity proof.',
+                              'overlap_measured_limits_dec28.md': 'Original proof contribution to the signed '
+                                                                  'clause-by-clause scope; precise equations '
+                                                                  'and limits enumerated in cited signed '
+                                                                  'comment.',
+                              'overlap_measured_nested_dec27.md': 'Original proof contribution to the signed '
+                                                                  'clause-by-clause scope; precise equations '
+                                                                  'and limits enumerated in cited signed '
+                                                                  'comment.',
+                              'overlap_measured_rays_dec27.md': 'Original proof contribution to the signed '
+                                                                'clause-by-clause scope; precise equations '
+                                                                'and limits enumerated in cited signed '
+                                                                'comment.',
+                              'overlap_measured_contacts_dec27.md': 'Original proof contribution to the '
+                                                                    'signed clause-by-clause scope; precise '
+                                                                    'equations and limits enumerated in '
+                                                                    'cited signed comment.',
+                              'check_overlap_measured_paths_dec28.py': 'Exact finite fixture checker only; '
+                                                                       'not analytic uniformity proof.',
+                              'overlap_ward_contact_measure_dec28.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_ward_contact_triple_dec28.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_ward_physical_tests_dec28.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_ward_cubic_integral_dec28.md': 'Original proof contribution to the '
+                                                                      'signed clause-by-clause scope; '
+                                                                      'precise equations and limits '
+                                                                      'enumerated in cited signed comment.',
+                              'overlap_ward_mass_response_dec28.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_ward_mass_retained_dec28.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_ward_mass_symbol_dec28.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_ward_mass_transfer_dec28.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'check_overlap_ward_cubic_proof_dec28.py': 'Exact finite fixture checker only; '
+                                                                         'not analytic uniformity proof.',
+                              'check_overlap_ward_mass_integral_dec28.py': 'Exact finite fixture checker '
+                                                                           'only; not analytic uniformity '
+                                                                           'proof.',
+                              'check_overlap_ward_mass_symbol_dec28.py': 'Exact finite fixture checker only; '
+                                                                         'not analytic uniformity proof.',
+                              'check_overlap_ward_physical_tests_dec28.py': 'Exact finite fixture checker '
+                                                                            'only; not analytic uniformity '
+                                                                            'proof.'}},
+          {'atom': 'E15.2',
+           'route': 'adjoint_overlap',
+           'weight': '4/5',
+           'prior_grade': '3/4',
+           'grade': '1',
+           'status': 'complete',
+           'grade_basis': 'All four original frozen clauses on the same selected normalized physical source '
+                          'domain: local momentum Taylor subtraction and invertible independent '
+                          'null/equation-column triangular transformation restore all omitted Taylor-band '
+                          'contacts and leave pure source derivations with full graded quantum consistency. '
+                          'Uniform → Connected → Lift is acyclic; continuum sector logarithms only where '
+                          'Z(0)=1; the original fluctuating undivided density, gauge and Z4/index phases '
+                          'retain all saturation strata.',
+           'review': 'overlap_gap_ward_lift_review_dec27.md',
+           'reviewer': 'Google Antigravity Gemini (Google DeepMind)',
+           'reviewer_family': 'Google Gemini',
+           'author_family': 'OpenAI GPT-6',
+           'review_sections': 'Signed independent third-model-family AI issue comment 8140527248 on PR '
+                              '#1081, exact inspected head/tree; original scope note provides contextual '
+                              'proof review and is not attributed to Gemini. All original acceptance '
+                              'clauses, explicit limits and exclusions in the archived signed comment. Not a '
+                              'human review.',
+           'review_receipt': {'kind': 'signed_issue_comment',
+                              'id': 8140527248,
+                              'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                              'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1081#issuecomment-8140527248',
+                              'author_id': 256404220,
+                              'author_login': 'lbotao399-stack',
+                              'inspected_commit': '13a0dc88d5955437f14494d9f05a3499d21fdc1b',
+                              'inspected_tree': 'dc9a7bdf8c7a3f7cf4b6b6e273c98f7ee34c0061',
+                              'comment_record_path': 'n1/milestones/grade_transitions/map_1_35_0_scientific_comment_1081.json',
+                              'comment_record_blob': '9366b02a448915471189551b8c0a9fda7b2ae8ab',
+                              'body_sha256': 'b1bc95b81217335e8e66c5fed3d83e122231f488c9b2172f7a768f359ae94037',
+                              'created_at': '2026-12-28T05:40:36Z',
+                              'updated_at': '2026-12-28T05:40:36Z'},
+           'proofs': ['overlap_gap_ward_null_dec27.md',
+                      'overlap_gap_ward_lift_dec27.md',
+                      'overlap_gap_ward_connected_dec27.md',
+                      'overlap_gap_ward_subtraction_dec27.md',
+                      'overlap_gap_ward_uniform_dec27.md',
+                      'overlap_gap_ward_measured_dec27.md',
+                      'overlap_gap_ward_ordered_dec27.md',
+                      'check_overlap_gap_ward_dec27.py',
+                      'overlap_joint_currents_ordered_dec28.md',
+                      'overlap_joint_currents_curvature_dec28.md'],
+           'proof_sections': {'overlap_gap_ward_null_dec27.md': 'Original proof contribution to the signed '
+                                                                'clause-by-clause scope; precise equations '
+                                                                'and limits enumerated in cited signed '
+                                                                'comment.',
+                              'overlap_gap_ward_lift_dec27.md': 'Original proof contribution to the signed '
+                                                                'clause-by-clause scope; precise equations '
+                                                                'and limits enumerated in cited signed '
+                                                                'comment.',
+                              'overlap_gap_ward_connected_dec27.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_gap_ward_subtraction_dec27.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_gap_ward_uniform_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_gap_ward_measured_dec27.md': 'Original proof contribution to the '
+                                                                    'signed clause-by-clause scope; precise '
+                                                                    'equations and limits enumerated in '
+                                                                    'cited signed comment.',
+                              'overlap_gap_ward_ordered_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'check_overlap_gap_ward_dec27.py': 'Exact finite fixture checker only; not '
+                                                                 'analytic uniformity proof.',
+                              'overlap_joint_currents_ordered_dec28.md': 'Original proof contribution to the '
+                                                                         'signed clause-by-clause scope; '
+                                                                         'precise equations and limits '
+                                                                         'enumerated in cited signed '
+                                                                         'comment.',
+                              'overlap_joint_currents_curvature_dec28.md': 'Original proof contribution to '
+                                                                           'the signed clause-by-clause '
+                                                                           'scope; precise equations and '
+                                                                           'limits enumerated in cited '
+                                                                           'signed comment.'},
+           'hypothesis_checks': ['Original November and A/B/C/D/F baseline, common massless four-axis AP '
+                                 'periodic-gauge trivial-center selected physical e=0 trajectory.',
+                                 'Null/Lift/Subtraction: independent source directions, exact local '
+                                 'counterterms and restored Taylor contacts at each finite weight, all '
+                                 'singletons fixed.',
+                                 'Uniform and Connected: actual common supported physical sector threshold '
+                                 'and normalized local logarithm, not log of microscopic vacuum density.',
+                                 'Measured/Ordered and #1148: complete original measured-plus-polynomial '
+                                 'source, graded brackets and gauge/sector constraints before higher '
+                                 'mixing.'],
+           'excluded_claims': ['No additional E07.2/E08.2/E10.2/E12.2/D01.2, Wilson, H1 or U1 credit; E07.2 '
+                               'full completion explicitly held.',
+                               'No independent unsubtracted raw-channel limits or unconditional '
+                               'lattice-to-mass-gap claim. Finite checkers certify only finite identities; '
+                               'third-family AI review, not human peer review.'],
+           'next_action': 'Continue independently held raw normalized and low-window obligations without '
+                          'weakening any original criterion.'},
+          {'atom': 'E16.2',
+           'route': 'adjoint_overlap',
+           'weight': '4/5',
+           'prior_grade': '3/4',
+           'grade': '1',
+           'status': 'complete',
+           'grade_basis': 'All four original frozen clauses: one complete common hierarchy for arbitrary '
+                          'fixed finite polynomial weights and stress/current multiplicity, the full '
+                          'Schedule elementary measured list and independent standalone six-run Y. Exact '
+                          'inside-measure mixed Eq/current/Y Lambda_N contact, restriction-compatible '
+                          'exp(-Lambda_N) and inverse, untouched singletons fixed, ordered undivided '
+                          'original Ward, boundary/domain motion, weak Borel whole coefficients and '
+                          'gauge/Z4/index phase before higher mixing establish all four real variations '
+                          'without spectator-dependent fitting or discarded sectors.',
+           'review': 'overlap_joint_currents_ordered_review_dec28.md',
+           'reviewer': 'Google Antigravity Gemini (Google DeepMind)',
+           'reviewer_family': 'Google Gemini',
+           'author_family': 'OpenAI GPT-6',
+           'review_sections': 'Signed independent third-model-family AI issue comment 8140526625 on PR '
+                              '#1148, exact inspected head/tree; original scope note provides contextual '
+                              'proof review and is not attributed to Gemini. All original acceptance '
+                              'clauses, explicit limits and exclusions in the archived signed comment. Not a '
+                              'human review.',
+           'review_receipt': {'kind': 'signed_issue_comment',
+                              'id': 8140526625,
+                              'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                              'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1148#issuecomment-8140526625',
+                              'author_id': 256404220,
+                              'author_login': 'lbotao399-stack',
+                              'inspected_commit': 'ff24a81b9b0badf0837af3a5994da5022f9de3c3',
+                              'inspected_tree': '0012e66c75e7e659c08a995bbb69947fb844cb80',
+                              'comment_record_path': 'n1/milestones/grade_transitions/map_1_35_0_scientific_comment_1148.json',
+                              'comment_record_blob': '4de95c6364b085bc4bb823018c3deb613ee83cc8',
+                              'body_sha256': '70544e446fa1e6d319664475ba9d926697af449564026011477cf4587f71b457',
+                              'created_at': '2026-12-28T05:40:34Z',
+                              'updated_at': '2026-12-28T05:40:34Z'},
+           'proofs': ['overlap_joint_currents_ordered_dec28.md',
+                      'overlap_joint_currents_curvature_dec28.md',
+                      'overlap_joint_currents_sites_dec28.md',
+                      'overlap_joint_currents_averages_dec28.md',
+                      'overlap_joint_currents_probes_dec28.md',
+                      'check_overlap_joint_currents_dec28.py',
+                      'overlap_gap_ward_lift_dec27.md',
+                      'overlap_gap_ward_measured_dec27.md',
+                      'overlap_gap_ward_ordered_dec27.md',
+                      'overlap_gap_ward_connected_dec27.md',
+                      'overlap_gap_ward_uniform_dec27.md',
+                      'overlap_local_ward_curvature_pairs_dec28.md',
+                      'overlap_local_ward_incidence_dec28.md'],
+           'proof_sections': {'overlap_joint_currents_ordered_dec28.md': 'Original proof contribution to the '
+                                                                         'signed clause-by-clause scope; '
+                                                                         'precise equations and limits '
+                                                                         'enumerated in cited signed '
+                                                                         'comment.',
+                              'overlap_joint_currents_curvature_dec28.md': 'Original proof contribution to '
+                                                                           'the signed clause-by-clause '
+                                                                           'scope; precise equations and '
+                                                                           'limits enumerated in cited '
+                                                                           'signed comment.',
+                              'overlap_joint_currents_sites_dec28.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.',
+                              'overlap_joint_currents_averages_dec28.md': 'Original proof contribution to '
+                                                                          'the signed clause-by-clause '
+                                                                          'scope; precise equations and '
+                                                                          'limits enumerated in cited signed '
+                                                                          'comment.',
+                              'overlap_joint_currents_probes_dec28.md': 'Original proof contribution to the '
+                                                                        'signed clause-by-clause scope; '
+                                                                        'precise equations and limits '
+                                                                        'enumerated in cited signed comment.',
+                              'check_overlap_joint_currents_dec28.py': 'Exact finite fixture checker only; '
+                                                                       'not analytic uniformity proof.',
+                              'overlap_gap_ward_lift_dec27.md': 'Original proof contribution to the signed '
+                                                                'clause-by-clause scope; precise equations '
+                                                                'and limits enumerated in cited signed '
+                                                                'comment.',
+                              'overlap_gap_ward_measured_dec27.md': 'Original proof contribution to the '
+                                                                    'signed clause-by-clause scope; precise '
+                                                                    'equations and limits enumerated in '
+                                                                    'cited signed comment.',
+                              'overlap_gap_ward_ordered_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_gap_ward_connected_dec27.md': 'Original proof contribution to the '
+                                                                     'signed clause-by-clause scope; precise '
+                                                                     'equations and limits enumerated in '
+                                                                     'cited signed comment.',
+                              'overlap_gap_ward_uniform_dec27.md': 'Original proof contribution to the '
+                                                                   'signed clause-by-clause scope; precise '
+                                                                   'equations and limits enumerated in cited '
+                                                                   'signed comment.',
+                              'overlap_local_ward_curvature_pairs_dec28.md': 'Original proof contribution to '
+                                                                             'the signed clause-by-clause '
+                                                                             'scope; precise equations and '
+                                                                             'limits enumerated in cited '
+                                                                             'signed comment.',
+                              'overlap_local_ward_incidence_dec28.md': 'Original proof contribution to the '
+                                                                       'signed clause-by-clause scope; '
+                                                                       'precise equations and limits '
+                                                                       'enumerated in cited signed comment.'},
+           'hypothesis_checks': ['Original November and A/B/C/D/F baseline, common massless four-axis AP '
+                                 'periodic-gauge trivial-center selected physical e=0 trajectory.',
+                                 'Ordered/Sites/Averages/Probes: common actual measured-plus-polynomial '
+                                 'hierarchy with all fixed finite current and stress multiplicities; '
+                                 'integrated TV and slow exhaustion.',
+                                 'Curvature: exact independent standalone six-run Y mixed equation-current '
+                                 'contact, exp(-Lambda_N), restriction to all sublists and no additional '
+                                 'singleton correction.',
+                                 'Undivided original ordered transposes and complete chiral/index '
+                                 'projection; all four real supersymmetries on same four-axis AP physical '
+                                 'measure.'],
+           'excluded_claims': ['No additional E07.2/E08.2/E10.2/E12.2/D01.2, Wilson, H1 or U1 credit; E07.2 '
+                               'full completion explicitly held.',
+                               'No independent unsubtracted raw-channel limits or unconditional '
+                               'lattice-to-mass-gap claim. Finite checkers certify only finite identities; '
+                               'third-family AI review, not human peer review.'],
+           'next_action': 'Continue independently held raw normalized and low-window obligations without '
+                          'weakening any original criterion.'}],
+ 'sources': {'overlap_gap_ward_lift_review_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_review_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_review_dec27.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '293558a3b79de5f770855f8a7122dd942a0cce04',
+                                                       'kind': 'scope_review',
+                                                       'pull_request': 1081,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_review_dec27.md'},
+             'overlap_gap_ward_null_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_null_dec27.md',
+                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_null_dec27.md',
+                                                'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                'blob_sha': 'f02861e403875725d3b58c508a34430e15121453',
+                                                'kind': 'proof_note',
+                                                'pull_request': 1081,
+                                                'availability': 'assessed_main',
+                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_null_dec27.md'},
+             'overlap_gap_ward_lift_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md',
+                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md',
+                                                'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                'blob_sha': '2bfc7e92992d2c84b69b37cf0fcae96265a36942',
+                                                'kind': 'proof_note',
+                                                'pull_request': 1081,
+                                                'availability': 'assessed_main',
+                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md'},
+             'overlap_gap_ward_connected_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_connected_dec27.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_connected_dec27.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': '33a85666600d0352851d8284d1390686ac34eefa',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1081,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_connected_dec27.md'},
+             'overlap_gap_ward_subtraction_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_subtraction_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_subtraction_dec27.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '227151097cddfcf5ebc03654df07c4e3d850f2dc',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1081,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_subtraction_dec27.md'},
+             'overlap_gap_ward_uniform_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': 'a2a80e3ffc7dbffc004a23dcb4d8cdf2b03a9052',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1081,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_uniform_dec27.md'},
+             'overlap_gap_ward_measured_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_measured_dec27.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_measured_dec27.md',
+                                                    'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                    'blob_sha': 'c764b5046916274e977075e67ae988b315510e36',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1081,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_measured_dec27.md'},
+             'overlap_gap_ward_ordered_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_gap_ward_ordered_dec27.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_gap_ward_ordered_dec27.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': 'b2bf9f90cbcfe5e63dd023f240339b1b9c12dd95',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1081,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_gap_ward_ordered_dec27.md'},
+             'check_overlap_gap_ward_dec27.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_gap_ward_dec27.py',
+                                                 'path': 'n1/research/overlap_adjoint_20261205/check_overlap_gap_ward_dec27.py',
+                                                 'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                 'blob_sha': '6908bc010fcb6b2062d6d0a7c48d0084543dce80',
+                                                 'kind': 'proof_note',
+                                                 'pull_request': 1081,
+                                                 'availability': 'assessed_main',
+                                                 'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_gap_ward_dec27.py'},
+             'overlap_joint_currents_ordered_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': 'a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1148,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md'},
+             'overlap_joint_currents_curvature_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_curvature_dec28.md',
+                                                           'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_curvature_dec28.md',
+                                                           'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                           'blob_sha': '4c3c8af31f9a9cb92cc69ed726e386abb620a015',
+                                                           'kind': 'proof_note',
+                                                           'pull_request': 1148,
+                                                           'availability': 'assessed_main',
+                                                           'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_curvature_dec28.md'},
+             'overlap_joint_currents_ordered_review_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_review_dec28.md',
+                                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_review_dec28.md',
+                                                                'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                                'blob_sha': '6ca928ae7ffea878ebc8fc1a862a637222829409',
+                                                                'kind': 'scope_review',
+                                                                'pull_request': 1148,
+                                                                'availability': 'assessed_main',
+                                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_review_dec28.md'},
+             'overlap_joint_currents_sites_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_sites_dec28.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_sites_dec28.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '34ebae9a8c9042c1402926c2be9c16d449e5fcca',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1148,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_sites_dec28.md'},
+             'overlap_joint_currents_averages_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_averages_dec28.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_averages_dec28.md',
+                                                          'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                          'blob_sha': '19418ac368518e453f997f8a0937614a54ba0354',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1148,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_averages_dec28.md'},
+             'overlap_joint_currents_probes_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_joint_currents_probes_dec28.md',
+                                                        'path': 'n1/research/overlap_adjoint_20261205/overlap_joint_currents_probes_dec28.md',
+                                                        'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                        'blob_sha': '489d482a536ee97083e6ef81aaf548cd6744b97e',
+                                                        'kind': 'proof_note',
+                                                        'pull_request': 1148,
+                                                        'availability': 'assessed_main',
+                                                        'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_joint_currents_probes_dec28.md'},
+             'check_overlap_joint_currents_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_joint_currents_dec28.py',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/check_overlap_joint_currents_dec28.py',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '2c7ed9935d37ad825d6a87dd92056f981cbab369',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1148,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_joint_currents_dec28.py'},
+             'overlap_local_ward_curvature_pairs_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_pairs_dec28.md',
+                                                             'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_pairs_dec28.md',
+                                                             'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                             'blob_sha': 'd822a111342b8fb3abadd5dc4c1e28337bb57624',
+                                                             'kind': 'proof_note',
+                                                             'pull_request': 1113,
+                                                             'availability': 'assessed_main',
+                                                             'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_pairs_dec28.md'},
+             'overlap_local_ward_incidence_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_incidence_dec28.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_incidence_dec28.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '39dcf4cad175eddb0bda9a7dcb317680d38b5183',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1113,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_incidence_dec28.md'},
+             'overlap_local_ward_coefficients_review_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_review_dec28.md',
+                                                                 'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_review_dec28.md',
+                                                                 'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                                 'blob_sha': 'a1c03d31fb655647923544fd8c20bd86cbf4f4a5',
+                                                                 'kind': 'scope_review',
+                                                                 'pull_request': 1113,
+                                                                 'availability': 'assessed_main',
+                                                                 'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_review_dec28.md'},
+             'overlap_local_ward_coefficients_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md',
+                                                          'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                          'blob_sha': '5f5045f046215936ef2077bd1f3862057f91c112',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1113,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md'},
+             'overlap_local_ward_force_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_force_dec28.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_force_dec28.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': '5c22572432142aa9d4785edaaae6d5d1390c8807',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1113,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_force_dec28.md'},
+             'overlap_local_ward_limits_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_limits_dec28.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_limits_dec28.md',
+                                                    'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                    'blob_sha': '09e40adbad22748f243e378db158a8379f133ea9',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1113,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_limits_dec28.md'},
+             'overlap_local_ward_count_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_count_dec28.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_count_dec28.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': '6fe99629fe49e47eff333bb7e856a4a6966047c8',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1113,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_count_dec28.md'},
+             'overlap_local_ward_curvature_paths_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_paths_dec28.md',
+                                                             'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_paths_dec28.md',
+                                                             'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                             'blob_sha': '151334623f3acf48507d995828297f12dbb144bb',
+                                                             'kind': 'proof_note',
+                                                             'pull_request': 1113,
+                                                             'availability': 'assessed_main',
+                                                             'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_curvature_paths_dec28.md'},
+             'overlap_local_ward_distance_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_distance_dec28.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_distance_dec28.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': 'e2ebc0a658ad29f2ec5db2085a10679af877c004',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1113,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_distance_dec28.md'},
+             'overlap_local_ward_readings_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_readings_dec28.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_readings_dec28.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': 'e90368c5a4c856c79242d5b5336c6ac79f386690',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1113,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_readings_dec28.md'},
+             'overlap_local_ward_separated_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_local_ward_separated_dec28.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_local_ward_separated_dec28.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': 'f95ac7e577aa2c0c487724bbaecdda9f9cf1dc55',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1113,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_local_ward_separated_dec28.md'},
+             'check_overlap_local_ward_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_local_ward_dec28.py',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/check_overlap_local_ward_dec28.py',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': 'bcca577c2b8c037aa8b67d5a5cada10fe7998168',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1113,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_local_ward_dec28.py'},
+             'check_overlap_local_ward_force_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_local_ward_force_dec28.py',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/check_overlap_local_ward_force_dec28.py',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': '83f4cec2c5e764f4d1177ee60a03870958f2a87e',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1113,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_local_ward_force_dec28.py'},
+             'overlap_absolute_modulus_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_modulus_dec27.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_modulus_dec27.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': '64b90e0074fa9b9a9a95203aedb9696c237441f2',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1102,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_modulus_dec27.md'},
+             'overlap_absolute_ward_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_ward_dec27.md',
+                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_ward_dec27.md',
+                                                'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                'blob_sha': 'b32307c546a36d3abd8fbba5aa6858bae6acee8d',
+                                                'kind': 'proof_note',
+                                                'pull_request': 1102,
+                                                'availability': 'assessed_main',
+                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_ward_dec27.md'},
+             'overlap_absolute_incidence_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_incidence_dec27.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_incidence_dec27.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': 'e70debad426b8097ac39889fa02a54cab85f3ee5',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1102,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_incidence_dec27.md'},
+             'overlap_absolute_enclosure_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_dec27.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_dec27.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': 'b4239dd7c218e74b7089b2e4cbd1232c3a1701a9',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1102,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_enclosure_dec27.md'},
+             'overlap_absolute_affine_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_affine_dec27.md',
+                                                  'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_affine_dec27.md',
+                                                  'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                  'blob_sha': '19657718ceda0f542cd72a61de23152f1ac0c417',
+                                                  'kind': 'proof_note',
+                                                  'pull_request': 1102,
+                                                  'availability': 'assessed_main',
+                                                  'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_affine_dec27.md'},
+             'overlap_absolute_vectors_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_absolute_vectors_dec27.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_absolute_vectors_dec27.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': 'b96aca39e44a0c2464a182a26b1a718ab8ea6b2c',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1102,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_absolute_vectors_dec27.md'},
+             'check_overlap_absolute_dec27.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_absolute_dec27.py',
+                                                 'path': 'n1/research/overlap_adjoint_20261205/check_overlap_absolute_dec27.py',
+                                                 'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                 'blob_sha': '8987e05e26e1766edb088cf73b08e12c01961114',
+                                                 'kind': 'proof_note',
+                                                 'pull_request': 1102,
+                                                 'availability': 'assessed_main',
+                                                 'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_absolute_dec27.py'},
+             'overlap_reconstruction_release_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_dec27.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_dec27.md',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': '11b7924b4e19107648f7b350fa9fd15cd46f6103',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1104,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_release_dec27.md'},
+             'overlap_reconstruction_averages_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_dec27.md',
+                                                          'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_dec27.md',
+                                                          'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                          'blob_sha': '1f1bea2ee7e6304f2bd9331ce4772bb3f89e8c82',
+                                                          'kind': 'proof_note',
+                                                          'pull_request': 1104,
+                                                          'availability': 'assessed_main',
+                                                          'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_averages_dec27.md'},
+             'overlap_reconstruction_flags_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_dec27.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '20425d033cd506c5ce9755a855d68beb6de9c5d3',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1104,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_flags_dec27.md'},
+             'overlap_reconstruction_gauge_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_dec27.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_dec27.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': 'fb0e5f8981cf2e1048ae598790fa05f0cf3d3c9a',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1104,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_gauge_dec27.md'},
+             'overlap_reconstruction_tied_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_dec27.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_dec27.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': '044669d66363ac6297c56219124327b2c4d32600',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1104,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_tied_dec27.md'},
+             'overlap_reconstruction_windows_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_dec27.md',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_dec27.md',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': 'fa426851e80e9e05ddf72b0c772392007ab00435',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1104,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_reconstruction_windows_dec27.md'},
+             'check_overlap_reconstruction_dec27.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_reconstruction_dec27.py',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/check_overlap_reconstruction_dec27.py',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': 'cf3afba619b6a00f13e3db754a68a070bf58e644',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1104,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_reconstruction_dec27.py'},
+             'overlap_measured_limits_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_measured_limits_dec28.md',
+                                                  'path': 'n1/research/overlap_adjoint_20261205/overlap_measured_limits_dec28.md',
+                                                  'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                  'blob_sha': 'd032ce9b9835b93611b90a7210eb0ed6f75eec35',
+                                                  'kind': 'proof_note',
+                                                  'pull_request': 1106,
+                                                  'availability': 'assessed_main',
+                                                  'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_measured_limits_dec28.md'},
+             'overlap_measured_nested_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_measured_nested_dec27.md',
+                                                  'path': 'n1/research/overlap_adjoint_20261205/overlap_measured_nested_dec27.md',
+                                                  'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                  'blob_sha': '907afb36d315d9771b3f07f3d11f3f81864091a0',
+                                                  'kind': 'proof_note',
+                                                  'pull_request': 1106,
+                                                  'availability': 'assessed_main',
+                                                  'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_measured_nested_dec27.md'},
+             'overlap_measured_rays_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_measured_rays_dec27.md',
+                                                'path': 'n1/research/overlap_adjoint_20261205/overlap_measured_rays_dec27.md',
+                                                'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                'blob_sha': 'd53fcc5eb5320dcacf0f04fe59bc8a1c1563ffb1',
+                                                'kind': 'proof_note',
+                                                'pull_request': 1106,
+                                                'availability': 'assessed_main',
+                                                'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_measured_rays_dec27.md'},
+             'overlap_measured_contacts_dec27.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_measured_contacts_dec27.md',
+                                                    'path': 'n1/research/overlap_adjoint_20261205/overlap_measured_contacts_dec27.md',
+                                                    'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                    'blob_sha': '722cd93997c04c61405946de593c9824f0548f09',
+                                                    'kind': 'proof_note',
+                                                    'pull_request': 1106,
+                                                    'availability': 'assessed_main',
+                                                    'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_measured_contacts_dec27.md'},
+             'check_overlap_measured_paths_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_measured_paths_dec28.py',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/check_overlap_measured_paths_dec28.py',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': '9eceef5d63e44cce9c59e116464a21c4fa4024bc',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1106,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_measured_paths_dec28.py'},
+             'overlap_ward_contact_measure_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_dec28.md',
+                                                       'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_dec28.md',
+                                                       'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                       'blob_sha': 'cd905825f69e26e4fb99b9ab1ba9c2c936f52f3b',
+                                                       'kind': 'proof_note',
+                                                       'pull_request': 1116,
+                                                       'availability': 'assessed_main',
+                                                       'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_contact_measure_dec28.md'},
+             'overlap_ward_contact_triple_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_dec28.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_dec28.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': 'dda31d028e02d17063eff537620e3fdbbe68ce2a',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1116,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_contact_triple_dec28.md'},
+             'overlap_ward_physical_tests_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_dec28.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_dec28.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': '0eda90cd6b46283f7976103df5f25e05dc4898c9',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1122,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_physical_tests_dec28.md'},
+             'overlap_ward_cubic_integral_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_cubic_integral_dec28.md',
+                                                      'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_cubic_integral_dec28.md',
+                                                      'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                      'blob_sha': '0254d55041ea7663f5e8bf554e9ab6817aecad8d',
+                                                      'kind': 'proof_note',
+                                                      'pull_request': 1122,
+                                                      'availability': 'assessed_main',
+                                                      'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_cubic_integral_dec28.md'},
+             'overlap_ward_mass_response_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_mass_response_dec28.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_mass_response_dec28.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': 'f35093409b513bee775cb40b777b473c3885dc02',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1122,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_mass_response_dec28.md'},
+             'overlap_ward_mass_retained_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_mass_retained_dec28.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_mass_retained_dec28.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': '0f259f23f73aeeabee22681076625f26198c4c84',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1122,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_mass_retained_dec28.md'},
+             'overlap_ward_mass_symbol_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_mass_symbol_dec28.md',
+                                                   'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_mass_symbol_dec28.md',
+                                                   'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                   'blob_sha': '9db9c35f2e7b8fbd1d67d51eaeb2e98cf2aa3c81',
+                                                   'kind': 'proof_note',
+                                                   'pull_request': 1122,
+                                                   'availability': 'assessed_main',
+                                                   'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_mass_symbol_dec28.md'},
+             'overlap_ward_mass_transfer_dec28.md': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/overlap_ward_mass_transfer_dec28.md',
+                                                     'path': 'n1/research/overlap_adjoint_20261205/overlap_ward_mass_transfer_dec28.md',
+                                                     'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                     'blob_sha': 'a66c76080ce8b58b5a012e88bbb7b2cc50997ea6',
+                                                     'kind': 'proof_note',
+                                                     'pull_request': 1122,
+                                                     'availability': 'assessed_main',
+                                                     'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/overlap_ward_mass_transfer_dec28.md'},
+             'check_overlap_ward_cubic_proof_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_ward_cubic_proof_dec28.py',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/check_overlap_ward_cubic_proof_dec28.py',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': 'b4752df9a9dbb1f65f3d80725a5c5d0378d64adf',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1122,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_ward_cubic_proof_dec28.py'},
+             'check_overlap_ward_mass_integral_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_integral_dec28.py',
+                                                           'path': 'n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_integral_dec28.py',
+                                                           'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                           'blob_sha': '2436fc3f41bacd0079c75c60c986f32a2f095683',
+                                                           'kind': 'proof_note',
+                                                           'pull_request': 1122,
+                                                           'availability': 'assessed_main',
+                                                           'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_integral_dec28.py'},
+             'check_overlap_ward_mass_symbol_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_symbol_dec28.py',
+                                                         'path': 'n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_symbol_dec28.py',
+                                                         'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                         'blob_sha': '093e3cddfd606fbd0c51906b547ca30fbe5f8132',
+                                                         'kind': 'proof_note',
+                                                         'pull_request': 1122,
+                                                         'availability': 'assessed_main',
+                                                         'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_ward_mass_symbol_dec28.py'},
+             'check_overlap_ward_physical_tests_dec28.py': {'id': 'f9433a47e12cd92df7b35e210f1693d0f94c918f:n1/research/overlap_adjoint_20261205/check_overlap_ward_physical_tests_dec28.py',
+                                                            'path': 'n1/research/overlap_adjoint_20261205/check_overlap_ward_physical_tests_dec28.py',
+                                                            'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                                                            'blob_sha': 'f734b1d8196552f442975e4510acea1569578e89',
+                                                            'kind': 'proof_note',
+                                                            'pull_request': 1122,
+                                                            'availability': 'assessed_main',
+                                                            'url': 'https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f9433a47e12cd92df7b35e210f1693d0f94c918f/n1/research/overlap_adjoint_20261205/check_overlap_ward_physical_tests_dec28.py'}},
+ 'source_main': {'commit': 'f9433a47e12cd92df7b35e210f1693d0f94c918f',
+                 'tree': 'b68c7f7236f3a1258e1f8b10d795ba6328db8d93'},
+ 'refused': ['D01.2', 'E08.2', 'E10.2', 'E12.2']}
+REASON_135 = 'Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.'
 AUTH_134 = {'row': {'atom': 'E13.2',
          'route': 'adjoint_overlap',
          'weight': '8/5',
@@ -1514,6 +2465,13 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.35.0':
+        require(descriptor['sources'] == AUTH_135['sources'] and descriptor['decisions'] == AUTH_135['rows'] and descriptor['source_main'] == AUTH_135['source_main'] and descriptor['refused'] == AUTH_135['refused'], 'Map 1.35 exact cross-family E13.2 signed issue-comment authorization or held frontier changed')
+        for row in AUTH_135['rows']:
+            rr=row['review_receipt']
+            data=(root/rr['comment_record_path']).read_bytes()
+            item=json.loads(data)
+            require(api['git_blob'](data)==rr['comment_record_blob'] and item['id']==rr['id'] and item['html_url']==rr['url'] and item['user']['id']==rr['author_id'] and item['user']['login']==rr['author_login'] and item['created_at']==rr['created_at'] and item['updated_at']==rr['updated_at'] and __import__('hashlib').sha256(item['body'].encode()).hexdigest()==rr['body_sha256'], 'Map 1.35 exact external comment record changed')
     if version == '1.34.0':
         require(descriptor['sources'] == AUTH_134['sources'] and descriptor['decisions'] == [AUTH_134['row']] and descriptor['source_main'] == AUTH_134['source_main'] and descriptor['refused'] == HELD_134, 'Map 1.34 exact cross-family E13.2 signed issue-comment authorization or held frontier changed')
         rr=AUTH_134['row']['review_receipt']
@@ -1571,7 +2529,7 @@ def _pending(api, version):
 
     completion_reviews, completion_receipts = set(), set()
     for row in descriptor['decisions']:
-        completion = bool(authorized) or (version == '1.28.0' and row.get('status') == 'complete')
+        completion = bool(authorized) or (version in {'1.28.0','1.35.0'} and row.get('status') == 'complete')
         require(isinstance(row, dict) and set(row) == DECISION_KEYS | (COMPLETION_KEYS if completion else set()), 'invalid decision fields')
         atom, route = row['atom'], row['route']
         target = route, atom
@@ -1582,7 +2540,7 @@ def _pending(api, version):
         state = part['routes'][route]
         if completion:
             require(((route, atom, weight) in authorized or
-                     (version == '1.28.0' and (route, atom, weight, 'complete') in MIXED_128)) and weight == F(row['weight'])
+                     (version == '1.28.0' and (route, atom, weight, 'complete') in MIXED_128) or (version == '1.35.0' and atom in {'E15.2','E16.2'} and route == 'adjoint_overlap' and weight == F(4,5))) and weight == F(row['weight'])
                     and row['status'] == 'complete' and state['status'] == 'partial'
                     and F(row['prior_grade']) == api['grade_of'](state) == (F(1,2) if version == '1.32.0' and atom == 'D11' else F(3,4))
                     and F(row['grade']) == 1 and api['on_main'](state, held)
@@ -1604,7 +2562,14 @@ def _pending(api, version):
         rname = row['review']
         rsrc = held[ids[rname]]
         receipt = row['review_receipt']
-        if version == '1.34.0':
+        if version == '1.35.0':
+            require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids
+                    and isinstance(receipt, dict) and receipt == next(d['review_receipt'] for d in AUTH_135['rows'] if d['atom']==atom)
+                    and receipt['kind'] == 'signed_issue_comment' and type(receipt['id']) is int
+                    and receipt['commit'] == rsrc['commit'] and receipt['url'] ==
+                        ('https://github.com/' + ledger['repository'] + '/pull/' + str(rsrc['pull_request']) + '#issuecomment-' + str(receipt['id'])),
+                    'missing exact Map1.35 signed issue-comment receipt: ' + atom)
+        elif version == '1.34.0':
             require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids
                     and isinstance(receipt, dict) and receipt == AUTH_134['row']['review_receipt']
                     and receipt['kind'] == 'signed_issue_comment' and type(receipt['id']) is int
@@ -1713,7 +2678,7 @@ def _pending(api, version):
         def ref(name, sections, scope):
             return {'source': ids[name], 'sections': sections, 'scope': scope}
 
-        scope = ref(rname, row['review_sections'], 'Independent cross-family grade scope review for ' + atom)
+        scope = ref(rname, row['review_sections'], ('Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for ' if version == '1.35.0' else 'Independent cross-family grade scope review for ') + atom)
         closure = [ref(name, row['proof_sections'][name],
                        'Proof support within the independently reviewed ' + atom + ' scope only')
                    for name in row['proofs']] + [scope]
@@ -1848,6 +2813,15 @@ def validate(api, ledger, candidate=False):
                     and after['grade_counts'][route] == {'0':0,'1':87,'3/4':13,'1/2':3,'1/4':0}
                     and all(deltas[r] == 0 for r in deltas if r != route),
                     'Map 1.30 unexpected authorized arithmetic')
+        if version == '1.35.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(17,20)
+                    and after['route_scores'][route] == after['main_only_route_scores'][route] == F(391,4)
+                    and after['route_credit_breakdown'][route]['completed_weight'] == F(463,5)
+                    and after['explicit_grade_count'] == 4
+                    and after['grade_counts'][route] == {'0':0,'1':98,'3/4':4,'1/2':1,'1/4':0}
+                    and all(deltas[r] == 0 for r in deltas if r != route),
+                    'Map 1.35 unexpected authorized arithmetic')
         if version == '1.34.0':
             route = 'adjoint_overlap'
             require(deltas[route] == F(2,5)
