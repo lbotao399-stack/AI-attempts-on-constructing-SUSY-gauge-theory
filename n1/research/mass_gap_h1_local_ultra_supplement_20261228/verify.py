@@ -1,0 +1,101 @@
+"""Check the B6 and actual rooted-gradient H1 helpers on pinned Mathlib."""
+import argparse
+import json
+import os
+import shutil
+import tempfile
+import re
+import subprocess
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+DEFAULT = HERE.parent / "mass_gap_formal_20261227"
+REV = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
+MODULES = {
+    "ActualBoundedCoreGraph.lean": 2,
+    "ActualSmoothContractionReading.lean": 2,
+    "ActualDirectWardPair.lean": 2,
+    "ActualScaledNestedTail.lean": 7,
+    "ActualPositiveAverageFactor.lean": 3,
+    "ActualMeasurementZeroTail.lean": 2,
+    "ActualFiniteBandUltralimit.lean": 9,
+    "ActualFiniteBandUltralimitMaps.lean": 4,
+    "ActualFiniteBandUltralimitCut.lean": 4,
+    "ActualFiniteBandUltralimitTranslation.lean": 5,
+    "ActualFiniteBandUltralimitStrong.lean": 6,
+    "ActualFiniteBandUltralimitCutCoherence.lean": 4,
+}
+AUDIT = re.compile(r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])")
+
+def run(project, *args, env=None):
+    proc = subprocess.run(args, cwd=project, env=env, capture_output=True, text=True, timeout=120)
+    if proc.returncode or proc.stderr.strip():
+        raise RuntimeError(f"{args} exited {proc.returncode}\n{proc.stdout}\n{proc.stderr}")
+    return proc.stdout.strip()
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--project", type=Path, default=DEFAULT)
+    project = parser.parse_args().project.resolve()
+    version = run(project, "lean", "--version")
+    if "version 4.19.0," not in version:
+        raise ValueError(version)
+    manifest = json.loads((project / "lake-manifest.json").read_text())
+    pins = manifest["packages"]
+    if [p["rev"] for p in pins if p["name"] == "mathlib"] != [REV]:
+        raise ValueError("Mathlib pin")
+    for p in pins:
+        got = run(project, "git", "-C", str(project / ".lake/packages" / p["name"]), "rev-parse", "HEAD")
+        if got != p["rev"]:
+            raise ValueError(f"Unpinned dependency: {p['name']}")
+    all_names = set()
+    with tempfile.TemporaryDirectory(prefix="xu-ultra-") as scratch:
+        overlay = Path(scratch)
+        namespace = overlay / "XuGap"
+        namespace.mkdir()
+        donor = project / ".lake/build/lib/lean/XuGap"
+        if not donor.is_dir():
+            raise ValueError("Build the pinned donor modules first.")
+        for obj in donor.glob("*.olean"):
+            (namespace / obj.name).symlink_to(obj.resolve())
+        env = dict(os.environ, LEAN_PATH=str(overlay) + os.pathsep + run(project, "lake", "env", "printenv", "LEAN_PATH"))
+        all_names = replay(project, overlay, namespace, env)
+    print(f"PASS {len(all_names)} trust-zero declarations; standard axioms only.")
+
+def replay(project, overlay, namespace, env):
+    all_names = set()
+    for name, count in MODULES.items():
+        path = HERE / name
+        code = path.read_text()
+        # These modules contain no admitted proofs or extra trust mechanisms.
+        stripped = re.sub(r"/-.*?-/|--[^\n]*", "", code, flags=re.S)
+        if re.search(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|opaque)\b", stripped):
+            raise ValueError(f"Forbidden token: {name}")
+        expected = set(re.findall(r"(?m)^#print axioms\s+([\w.']+)\s*$", code))
+        theorems = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:theorem|lemma)\s+([\w'.]+)\b", stripped)}
+        declarations = {d.rsplit(".", 1)[-1] for d in re.findall(r"(?m)^\s*(?:noncomputable\s+)?(?:theorem|lemma|def)\s+([\w'.]+)\b", stripped)}
+        expected_suffixes = {d.rsplit(".", 1)[-1] for d in expected}
+        if len(expected) != count or not theorems <= expected_suffixes <= declarations:
+            raise ValueError(f"Missing explicit audit: {name}")
+        actual = set()
+        source = namespace / name
+        shutil.copyfile(path, source)
+        output = run(project, "lean", "-j1", "--trust=0", "-R", str(overlay), "-o", str(source.with_suffix(".olean")), str(source), env=env)
+        for line in re.sub(r"\n[ \t]+", " ", output).splitlines():
+            match = AUDIT.fullmatch(line)
+            if match is None:
+                raise ValueError(f"Unexpected compiler output: {line}")
+            decl, axioms = match.groups()
+            used = set(axioms.split(", ")) if axioms else set()
+            if not used <= ALLOWED or decl in actual:
+                raise ValueError(f"Invalid axiom audit: {line}")
+            actual.add(decl)
+        if actual != expected or actual & all_names:
+            raise ValueError(f"Declaration audit differs: {name}")
+        all_names |= actual
+        print(f"{name}: {len(actual)} declarations checked")
+    return all_names
+
+if __name__ == "__main__":
+    main()

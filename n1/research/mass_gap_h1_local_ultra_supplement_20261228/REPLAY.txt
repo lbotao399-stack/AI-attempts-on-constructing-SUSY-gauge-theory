@@ -1,0 +1,13 @@
+ActualBoundedCoreGraph.lean: 2 declarations checked
+ActualSmoothContractionReading.lean: 2 declarations checked
+ActualDirectWardPair.lean: 2 declarations checked
+ActualScaledNestedTail.lean: 7 declarations checked
+ActualPositiveAverageFactor.lean: 3 declarations checked
+ActualMeasurementZeroTail.lean: 2 declarations checked
+ActualFiniteBandUltralimit.lean: 9 declarations checked
+ActualFiniteBandUltralimitMaps.lean: 4 declarations checked
+ActualFiniteBandUltralimitCut.lean: 4 declarations checked
+ActualFiniteBandUltralimitTranslation.lean: 5 declarations checked
+ActualFiniteBandUltralimitStrong.lean: 6 declarations checked
+ActualFiniteBandUltralimitCutCoherence.lean: 4 declarations checked
+PASS 50 trust-zero declarations; standard axioms only.

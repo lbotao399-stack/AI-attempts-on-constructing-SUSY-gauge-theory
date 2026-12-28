@@ -1,0 +1,8 @@
+B6SharedWilson.lean: 3 declarations checked
+B6LinearPrimitive.lean: 2 declarations checked
+B6AdmissibleCoefficients.lean: 3 declarations checked
+ActualRootedGradient.lean: 2 declarations checked
+ActualRootedCurlAction.lean: 3 declarations checked
+ActualRootedTensorMotion.lean: 6 declarations checked
+ActualRootedConeStrict.lean: 1 declarations checked
+PASS 20 trust-zero declarations; standard axioms only.
