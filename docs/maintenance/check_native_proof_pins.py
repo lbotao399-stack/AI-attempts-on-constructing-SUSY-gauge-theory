@@ -31,12 +31,14 @@ def main():
             try: data=ast.literal_eval(node.value)
             except (TypeError,ValueError,SyntaxError): skipped.append(f'{f.relative_to(ROOT)}:{key} nonliteral'); continue
             if not isinstance(data,dict): skipped.append(f'{f.relative_to(ROOT)}:{key} not dict'); continue
+            if isinstance(node.value,ast.Dict) and len(node.value.keys)!=len(data):
+                bad.append(f'{f.relative_to(ROOT)}:{key}: duplicate literal key');continue
             for name,entry in data.items():
                 if key=='DONOR_PINS': path=DONOR/name; expected=entry
                 elif isinstance(entry,(list,tuple)) and len(entry)==2: path=RESEARCH/entry[0]/name; expected=entry[1]
                 else: skipped.append(f'{f.relative_to(ROOT)}:{key}:{name} other schema');continue
                 if not isinstance(expected,str) or len(expected)!=40 or any(c not in '0123456789abcdef' for c in expected):
-                    skipped.append(f'{f.relative_to(ROOT)}:{key}:{name} not literal SHA');continue
+                    bad.append(f'{f.relative_to(ROOT)}:{key}:{name} malformed literal SHA');continue
                 if not path.resolve().is_relative_to(RESEARCH.resolve()): raise ValueError('nonresearch source path')
                 count+=1;saw=True
                 got=gid(path) if path.is_file() else 'MISSING'
