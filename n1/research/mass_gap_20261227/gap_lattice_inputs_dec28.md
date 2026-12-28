@@ -419,3 +419,195 @@ checked 144 new theorem reports. The construction is finite.
 It does not give a bound on $Z_{n,\beta}^{-1}$ uniform in the
 cutoff, reflection positivity of the limiting Schwinger functions,
 or the spectrum of the reconstructed translation group.
+
+## 12. The full source polynomial
+
+Input e73c994dca9cc209deb3adc5b1ee9f98fe5128e1. We use Measure §4
+from the same revision as §1 above. The theorem here is about the
+four-seam trajectory, with positive exponent and the single field
+of §§8–11.
+
+Given $k$ ordered rows $B$ in all the original coordinates and $N=12n^4$,
+write $k+2r=N$. When no such natural number $r$ exists the answer is
+zero by degree. Otherwise put the $k$ linear slots first and $r$ ordered
+pairs last. An order assignment $e$ identifies these with $I$ from §9.
+The raw coefficient is
+$$
+ {\cal B}_e(A,B)=\frac{1}{2^r r!}\sum_{\sigma}
+  \operatorname{sgn}(\sigma)
+  \prod_{j<k} B_{j,\sigma e(j)}
+  \prod_{p<r} A_{\sigma e(p,0),\sigma e(p,1)}.
+$$
+Here the source indices and pair slots are a disjoint union. This
+computes the ordered product of the linear insertions followed by
+$\exp(\lambda^T A\lambda/2)$. There is no permutation of external
+anticommuting parameters into this formula.
+
+[SourceTop](../mass_gap_formal_20261227/XuGap/SourceTop.lean) expands the substitution in each row and pair, splits
+the assignments in §9 over those two sets of slots and obtains
+$$
+ {\cal B}_e(Y^T A Y,BY)=\det(Y){\cal B}_e(A,B)
+$$
+even for singular $Y$. [SourceMinor](../mass_gap_formal_20261227/XuGap/SourceMinor.lean), [SourceOrder](../mass_gap_formal_20261227/XuGap/SourceOrder.lean) and
+[SourceLinearity](../mass_gap_formal_20261227/XuGap/SourceLinearity.lean) give multilinearity, alternation, vanishing for
+a repeated row, and the exact signed complementary minor. Specifically,
+if $a$ lists distinct selected coordinates followed by an enumeration
+of their complement, use the corresponding identity rows $B_a$.
+Then
+$$
+ {\cal B}_e(A,B_a)=\operatorname{sgn}(a\circ e^{-1})
+     \operatorname{Pf}(A_{\rm rest}).
+$$
+Only permutations fixing all selected coordinates contribute in the
+order $a$. They are precisely the extensions by the identity of
+permutations of the remaining coordinates. Changing the order of
+the complementary list affects both factors consistently.
+
+[SourceEnds](../mass_gap_formal_20261227/XuGap/SourceEnds.lean) and [SourceGrouping](../mass_gap_formal_20261227/XuGap/SourceGrouping.lean) group consecutive rows into
+pairs, then use any bijection from row pairs plus residual pairs to
+the pair labels of §9. Replacing the bijection permutes whole pairs,
+with sign one. [PhysicalSource](../mass_gap_formal_20261227/XuGap/PhysicalSource.lean) uses the very same physical order
+as the vacuum. [SourceTransport](../mass_gap_formal_20261227/XuGap/SourceTransport.lean) allows the equivalent full matrix
+storage order, transporting the slot assignment as well.
+[SourceDegree](../mass_gap_formal_20261227/XuGap/SourceDegree.lean) and [SourceHierarchy](../mass_gap_formal_20261227/XuGap/SourceHierarchy.lean) give the version indexed by
+a list of any length, including odd lengths and excess degree.
+
+For a gauge observable $f$ and possibly link-dependent rows $B(U)$,
+the common normalized answer is
+$$
+ Z_{n,\beta}^{-1}\int w_\beta(U)f(U)
+       {\cal B}_e(A_0(U),B(U))\,dU .
+$$
+[SourceIntegral](../mass_gap_formal_20261227/XuGap/SourceIntegral.lean) proves integrability for continuous data on
+the compact link space. For this assertion no estimate on a pointwise
+propagator is needed. Gauge change $U\mapsto U^g$ sends the rows to
+$BG^T$ and preserves the coefficient. The empty insertion gives the
+vacuum law and the partition normalizes the unit to one. At full
+saturation the polynomial is the determinant of the rows in physical
+order, independent of $A$. In particular inserting all coordinates in
+order with $f=1$ gives the pure gauge partition divided by $Z_{n,\beta}$.
+
+## 13. A flat example with exactly eight zero modes at every side
+
+The earlier [thermal example](../overlap_adjoint_20261205/flat_holonomy.md)
+(blob 1c4f6a42ff9f3da430e8e653f5cb72551acb1f53) has a single
+antiperiodic direction on a side-two box. Here all four directions
+are antiperiodic and $n$ is arbitrary. We compute the kernel again.
+
+First, [ParallelSpinor](../mass_gap_formal_20261227/XuGap/ParallelSpinor.lean) and [FlatEnergy](../mass_gap_formal_20261227/XuGap/FlatEnergy.lean) show for *any* flat
+links in the present model that
+$$
+ Dv=0\quad\Longleftrightarrow\quad T_i v=v \quad (i=0,1,2,3).
+$$
+Flatness implies zero exchange defect, so $H^2\ge I$. For a zero mode
+the polar estimate in §7 gives
+$\operatorname{Re}\langle v,Bv\rangle\le-\|v\|^2$ where here $B$
+is the negative Wilson operator of §7. The four nonnegative
+difference energies there must all vanish. Conversely parallel
+$v$ and $\chi v$ have negative Wilson action $-I$, so
+$H v=-\chi v$ and $H^2v=v$. With the continuous sign extension $f$
+of §7, the identity
+$$
+ H-f(H)=\left(\frac{f(t)}{|t|+1}\right)(H)(H^2-I)
+$$
+holds by functional calculus on the gapped spectrum. It implies
+$f(H)v=Hv$, giving $Dv=0$.
+
+In [SeamTurn](../mass_gap_formal_20261227/XuGap/SeamTurn.lean) put quaternion $\mathbf i$ on every forward link
+crossing a seam, with all other links one. Transverse steps do not
+change seam membership, and the holonomies commute. Every plaquette
+is one, so the pure gauge weight is positive. The adjoint action is
+$\operatorname{diag}(1,-1,-1)$. On the first colour the spin seam
+still forces every parallel component to vanish. On the other two
+colours the seam signs cancel, and parallel sections are constant on
+all four circles. [TurnedKernel](../mass_gap_formal_20261227/XuGap/TurnedKernel.lean) exhibits the complex linear
+equivalence from four spins times two colour values to the *whole*
+kernel. In the following we call these links $U_\star$. The dimension
+is exactly eight for every $n>0$.
+
+## 14. Why eight rows suffice and fewer cannot
+
+[SourceRank](../mass_gap_formal_20261227/XuGap/SourceRank.lean) proves the lower bound for arbitrary smearings. If
+$k<\dim\ker A$ there is a nonzero $v$ with $Av=Bv=0$. Choose a row
+$u^T$ with $u^T v=1$. For $Y=I-vu^T$, skewness gives
+$Y^T A Y=A$, $BY=B$, and $\det Y=0$. Section 12 forces the answer
+to vanish.
+
+For sufficiency we need the Pfaffian square identity beyond §10,
+since the complementary minor is a different matrix.
+[PfaffianUnit](../mass_gap_formal_20261227/XuGap/PfaffianUnit.lean) and [PfaffianSquare](../mass_gap_formal_20261227/XuGap/PfaffianSquare.lean) prove
+$\operatorname{Pf}(M)^2=\det M$ for every skew matrix on paired
+coordinates. Start at the unit skew form $J$ with upper entries
+one, $J^2=-I$ and determinant one. Near it, $D'=-JM$ satisfies
+$\|D'-I\|<1$ and $(D')^T J=JD'$. The contracting root of §10
+proves the identity in this neighbourhood. Both sides are entire
+functions of $z$ on $J+z(M-J)$ by finite sums and products. The
+analytic identity theorem gives equality at one, including for a
+singular endpoint.
+
+[KernelMinor](../mass_gap_formal_20261227/XuGap/KernelMinor.lean) and [SourceCoordinates](../mass_gap_formal_20261227/XuGap/SourceCoordinates.lean) prove sufficiency when
+restriction to the selected coordinates maps $\ker A$ bijectively
+onto the selected coordinate space. For any vector killed by the
+complementary minor, extend it by zero at the selected coordinates
+to get $w$. Then $Aw$ is supported on those selected coordinates.
+For every $v\in\ker A$ one has $v^T Aw=0$. Surjectivity on the
+selected coordinates implies $Aw=0$. Injectivity there gives $w=0$.
+The minor is invertible, and hence its Pfaffian is nonzero.
+
+[OriginModes](../mass_gap_formal_20261227/XuGap/OriginModes.lean) applies both arguments at $U_\star$. The invertible
+charge matrix preserves the kernel of $D$ under left multiplication.
+The eight rows selecting, at the origin, both flipped colours for each
+spin give the inverse of the parametrization in §13. Exactly eight
+insertions already give a nonzero numerator at a configuration where
+the vacuum coefficient vanishes.
+
+## 15. A nonzero integrated singlet
+
+The nonzero value at one configuration does not by itself control
+cancellation in the Haar integral. Here that issue can be settled
+for the stated eight rows.
+
+Use [ComplementBlocks](../mass_gap_formal_20261227/XuGap/ComplementBlocks.lean) and [ComplementLower](../mass_gap_formal_20261227/XuGap/ComplementLower.lean) with the order
+of [OriginBlock](../mass_gap_formal_20261227/XuGap/OriginBlock.lean). The selected rows consist of complete spin
+blocks. Thus $C$ and $K$ map the complementary space into itself.
+Write $M_r$ for restriction to the complementary rows and columns.
+In particular $(K^T M K)_r=K_r^T M_r K_r$. If $(A_m)_r$ killed
+a nonzero vector, extend by zero to $w$. Then $Cw$ has complementary
+support and $CD_m w$ has selected support. Unitarity of $C$ implies
+$\operatorname{Re}\langle w,D_m w\rangle=0$. But on the closed
+support, $\|D_m-I\|\le1-m$ gives
+$\operatorname{Re}\langle w,D_m w\rangle\ge m\|w\|^2$ for
+$0<m\le1$. This proves invertibility at positive interpolation mass,
+in particular for $C_r$.
+
+In [SpinMinorSign](../mass_gap_formal_20261227/XuGap/SpinMinorSign.lean), $K_r^T C_r K_r=C_r$ now gives $\det K_r=1$
+by congruence and the nonzero Pfaffian of $C_r$. The compressed
+conjugation identity implies that
+$q(U,m)=\operatorname{Pf}((A_m(U))_r)$ is real. Its value at one
+is a common nonzero reference $q_1$. The intermediate value theorem
+gives $q_1 q(U,0)\ge0$ throughout the support. This product is
+strictly positive at $U_\star$ by §14. The corresponding weighted
+integral is strictly positive by continuity and full support of Haar.
+The permutation sign in §12 is fixed, so [EightPoint](../mass_gap_formal_20261227/XuGap/EightPoint.lean) proves the
+normalized expectation of these eight ordered rows is nonzero.
+
+Finally [ColourOrbit](../mass_gap_formal_20261227/XuGap/ColourOrbit.lean) and [EightSinglet](../mass_gap_formal_20261227/XuGap/EightSinglet.lean) make the observable
+gauge invariant. Rotate the eight rows by the same adjoint rotation
+$u$ at the origin and average over probability Haar in $u$. In a
+gauge change $g$, the rotated coefficient at $U^g$ equals that at
+$U$ with frame $u g(0)$. Right invariance gives a singlet at each
+configuration. The integrated answer for each fixed frame agrees
+with the original answer by gauge change of variables. The integrand
+is jointly continuous on the compact product, so Fubini gives
+$$
+ \texttt{eightSingletMean}(n,\beta)\ne0
+ \quad(n>0\ \text{even},\ \beta\in\mathbb R).
+$$
+
+These 28 additional modules passed the local trust-zero checks
+and repository source and theorem audits for 159 public results.
+The example uses a bare coincident observable. It supplies neither a
+uniform lower bound as the cutoff changes nor a renormalized chiral
+relation. It gives no assertion about the Haar measure of the set
+of singular links. The open questions about the continuum translation
+spectrum remain as in §11.
