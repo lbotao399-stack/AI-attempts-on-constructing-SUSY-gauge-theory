@@ -1,0 +1,5 @@
+# Review of the separated physical binary contour and marked order-two target
+
+Independent internal mathematical reader: 944 Ward math, December 28. ACCEPT in the stated scope: actual Expansion Theorem 1 allows point profiles, uniform separation, annular primitive order w−1/2 with error r^−ε and annular BM times dbar z factor r; q can be moved onto separated spectator W. The normalized sphere becomes the same residue-normalized angular measure, giving a summable finite quotient and exact constant ξ. No triple associativity, no comparison of independent quantizations, no nonzero physical ξ proof, and no assumption that the separating detectors are q-closed.
+
+Root independently materialized both exact notes and reference checker, confirmed SHA256 against the frozen author packet, and ran the reference rational checker. It returns the two-loop marked scalar coefficient −1/2048 in the stated units; see ROOT_BF_MARKED_TWO_LOOP.txt. This is a twist benchmark, not a physical order-two result. The review is internal to the same model family, and no primary score criterion is changed.
