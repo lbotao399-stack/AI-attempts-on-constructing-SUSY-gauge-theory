@@ -77,6 +77,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Principal orbits](principal_orbits.md) shows that even the complex principal D-flat points have one compact stabilizer type. Equation (4) separates the gauge law of the original unpinned theory from the full quotient law. [The projected vertex](principal_filter.md) leaves the pure stabilizer law in this limit. See [the implementation](principal_filter.py) and [the complex $SO(5)$ example](check_principal_filter.py).
 
+[The split propagator](principal_spinors.md) computes the full projected spinor matrix and its fifteen additional corner residues when the complex normal is not real. The summed field cancels them. [BV over the quotient](principal_bv.md) retains these contacts. [The physical sequence](principal_continuum.md) gives the elementary weak master equation and the status of an unpinned interacting color sector. See [the spinor inversion](check_principal_spinors.py) and [the moving frame and ghost calculations](check_principal_bv.py).
+
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
 
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
