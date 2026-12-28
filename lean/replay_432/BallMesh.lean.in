@@ -1,0 +1,189 @@
+import BallMotion
+import LocalBounds.SpectralMesh
+import LocalBounds.PositiveChart
+import LocalBounds.SpectralLink
+import LocalBounds.Common
+import LocalBounds.PolynomialNet
+
+/-!
+# Physical spectral approximants for the ball observation
+
+The same energy cut is used on both sides. The reflected mesh includes
+its sign. Rescale the sum of the two frequencies, including the zero
+frequency of the complement. The norm bound holds even on padded entries.
+-/
+
+noncomputable section
+open MeasureTheory Set Filter Topology
+open scoped InnerProductSpace ComplexConjugate
+namespace XuGap.BallComparison
+open D3
+
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 120000
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {Γ : Module.End ℂ D} {S : Superalgebra D}
+    {P : ℝ → H →L[ℂ] H} {V : Vacuum H} {E r : ℝ}
+
+private def tab {ι : Type} [Fintype ι] {Y : Type*} [Zero Y] (f : ι → Y) (n : ℕ) : Y :=
+  if h : n < Fintype.card ι then f ((Fintype.equivFin ι).symm ⟨n,h⟩) else 0
+
+private theorem paired {m n : ℕ} (p : Fin m × Fin n → Momentum)
+    (q : Fin m × Fin n → (H →L[ℂ] H)) (φ : Momentum → ℂ) :
+    (∑ i ∈ Finset.range (Fintype.card (Fin m × Fin n)), φ (tab p i) • tab q i) =
+      ∑ i, ∑ j, φ (p (i,j)) • q (i,j) := by
+  let e := (Fintype.equivFin (Fin m × Fin n)).symm
+  have h := e.sum_comp fun z => φ (p z) • q z
+  rw [Fintype.sum_prod_type] at h
+  rw [Finset.sum_range, ← h]
+  exact Finset.sum_congr rfl fun i _ => by simp only [tab,dif_pos i.isLt,e]
+
+theorem phase_scale (r : ℝ) (x p : Momentum) :
+    offsetPhase (r • p) x = D2.phase (r • coords x) p := by
+  change offsetPhase (r • p) x = D2.phase (r • coordinates x) p
+  rw [D2.phase,map_smul,ContinuousLinearEquiv.symm_apply_apply,
+    real_inner_smul_left,offsetPhase,real_inner_smul_right]
+
+variable {T : Translations H}
+
+def pairs (a : D2.Resolution T E) (r : ℝ) (A : H →L[ℂ] H) :
+    FiniteWaves Momentum (H →L[ℂ] H) where
+  size n := Fintype.card (Fin (a.left n).count × Fin (a.right n).count)
+  freq n := tab (fun i : Fin (a.left n).count × Fin (a.right n).count =>
+    r • ((a.left n).p i.1 + (a.right n).p i.2))
+  coeff n := tab (fun i : Fin (a.left n).count × Fin (a.right n).count =>
+    (a.left n).B i.1 * A * (a.right n).B i.2)
+
+theorem pairs_eval (a : D2.Resolution T E) (r : ℝ) (A : H →L[ℂ] H) (n : ℕ)
+    (x : Momentum) :
+    (pairs a r A).eval n (fun p => offsetPhase p x) =
+      (a.left n).atX (r • coords x) * A * (a.right n).atX (r • coords x) := by
+  simp only [FiniteWaves.eval,pairs]
+  rw [paired (φ := fun p => offsetPhase p x),D2.mesh_product]
+  simp only [phase_scale]
+
+theorem pairs_size (a : D2.Resolution T E) (hr : 0 < r) (he : 0 < E)
+    (A : H →L[ℂ] H) (n i : ℕ) : ‖(pairs a r A).freq n i‖ ≤ 4*(E*r) := by
+  simp only [pairs,tab]
+  split
+  · rw [norm_smul, Real.norm_eq_abs, abs_of_pos hr]
+    apply le_trans (mul_le_mul_of_nonneg_left
+      ((norm_add_le _ _).trans (add_le_add ((a.left n).band _) ((a.right n).band _))) hr.le)
+    exact le_of_eq (by ring)
+  · rw [norm_zero]
+    positivity
+
+theorem rescaled_corner (hr : 0 < r) (E : ℝ) (A : H →L[ℂ] H) (x : Spacetime) :
+    corner (dilate V hr) (scaledCut P r) (E*r) A x = corner V P E A (r • x) := by
+  simp only [corner,compression,radius_cut hr E P,Vacuum.translate,dilate,smul_neg]
+
+variable [CompleteSpace H]
+
+def mesh_read (m : Units V S P Γ) (hr : 0 < r) (he : 0 < E)
+    (A : H →L[ℂ] H) (a : D2.Resolution T E)
+    (hl : ∀ x, T.L x = motion V P E x) (hh : ∀ x, T.R x = motion V P E (-x)) :
+    WaveRead (E*r) (fun x => corner (dilate V hr) (scaledCut P r) (E*r) A (coords x)) where
+  waves := pairs a r (compression P E A)
+  size := pairs_size a hr he _
+  M := ‖compression P E A‖
+  bounded n x := by
+    rw [pairs_eval]
+    exact block_norm _ _ _ (a.boundL n _) (a.boundR n _)
+  limit x := by
+    have lim := ((a.limitL (r • coords x)).mul_const (compression P E A)).mul
+      (a.limitR (r • coords x))
+    have eq := shift_corner m he.le (r • coords x) 0 A
+    simp only [add_zero,show corner V P E A 0 = compression P E A by
+      simp [corner,Vacuum.translate,V.zero]] at eq
+    rw [hl,hh,eq] at lim
+    simp only [pairs_eval,rescaled_corner hr]
+    exact lim
+
+section Spectrum
+open Compose
+
+variable {Y : Type*} [MeasurableSpace Y] {ν : Measure Y}
+    {Z : Spectral.Model H ν} {s : Continuum.Sector D} {t : Continuum.Motion s}
+    {g : Continuum.Generators t} {e : Continuum.Grading s}
+
+theorem cut_motion_left (g : Continuum.Generators t) (b : Spectral.Boosts Z)
+    (action : ∀ x, t.U x = Z.U (-x)) (he : 0 ≤ E) (x : Spacetime) :
+    (b.tr E).L x = motion (vacuum g) s.P E x := by
+  change Z.L E (Spectral.split x) = t.U (-x) * s.P E + (1 - s.P E)
+  rw [action,neg_neg,physical_cut g b action he,Spectral.Model.U,Spectral.Model.L,sub_mul,one_mul]
+  abel
+
+theorem cut_motion_right (g : Continuum.Generators t) (b : Spectral.Boosts Z)
+    (action : ∀ x, t.U x = Z.U (-x)) (he : 0 ≤ E) (x : Spacetime) :
+    (b.tr E).R x = motion (vacuum g) s.P E (-x) := by
+  rw [← cut_motion_left g b action he]
+  change Z.L E (-Spectral.split x) = Z.L E (Spectral.split (-x))
+  rw [map_neg]
+
+theorem spectral_kinematics (m : Units (vacuum g) S s.P Γ) (hr : 0 < r) (he : 0 < E)
+    (b : Spectral.Boosts Z) (action : ∀ x, t.U x = Z.U (-x)) (B : H →L[ℂ] H) :
+    Nonempty (BallBand (rescale S hr) (m.rescaled hr).cut (mul_pos he hr)
+       (measured (vacuum g) s.P hr E B)) := by
+  obtain ⟨a⟩ := both_meshes b he
+  let W := dilate (vacuum g) hr
+  let A := W.center (average W B)
+  exact ⟨kinematics (m.rescaled hr) (mul_pos he hr) A
+    (mesh_read m hr he A a (cut_motion_left g b action he.le) (cut_motion_right g b action he.le))⟩
+
+local instance : TopologicalSpace SL2 := spinTopology
+
+/-- Neither a spectral model nor a separate band approximation is an
+input here. The spin representation acts on the original Hilbert space. -/
+theorem spin_kinematics (q : Continuum.Charges g e)
+    (m : Units (vacuum g) S s.P Γ) (hr : 0 < r) (he : 0 < E)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v)) (B : H →L[ℂ] H) :
+    Nonempty (BallBand (rescale S hr) (m.rescaled hr).cut (mul_pos he hr)
+       (measured (vacuum g) s.P hr E B)) := by
+  obtain ⟨X,ms,η,C,action⟩ := charged_model q
+  exact spectral_kinematics m hr he (spinBoosts action R unit mul strong cov) action B
+
+variable {J Λ : Type*} [AddCommGroup J] [Module ℝ J] {τ : Continuum.Tests J}
+
+/-- The remaining field condition concerns only the bounded, centered
+observable. In particular it need not identify any spectral mesh. -/
+def WordRead (m : Units V S P Γ) (hr : 0 < r) (B : H →L[ℂ] H) : Prop :=
+  ∃ w : CenteredLocal (translations (dilate V hr))
+    (point (m.rescaled hr) ((dilate V hr).center (average (dilate V hr) B))),
+    w.embed = D.subtype
+
+theorem fields_band (F : Continuum.Fields t τ Λ) (q : Continuum.Charges g F.grade)
+    (cyclic : F.EnergyCyclic) (locality : strong_local F) (ward : local_variation F q)
+    (R : SL2 → H ≃ₗᵢ[ℂ] H) (unit : ∀ v, R 1 v = v)
+    (mul : ∀ h k v, R (h*k) v = R h (R k v))
+    (strong : ∀ v, Continuous (fun h => R h v))
+    (cov : ∀ h x v, t.U x (R h v) = R h (t.U (spinTest h x) v))
+    (a : Spacetime) (hr : 0 < r) (he : 0 < E) (hu : E*r ≤ 1)
+    (words : ∀ B ∈ evenAlgebra (charge_units q) (polyNet F q cyclic locality ward) a hr,
+      IsSelfAdjoint B → ‖B‖ ≤ 1 → WordRead (charge_units q) hr B) :
+    EvenLocalBand 12 bump E r (s.P E) (s.Ω : H)
+      (evenAlgebra (charge_units q) (polyNet F q cyclic locality ward) a hr) := by
+  have d := smooth_iff.mp ((charge_units q).smooth_domain
+    (domain_of_sector s q.physical q.time.symm _))
+  refine band_of_residual (charge_units q) d (polyNet F q cyclic locality ward) a hr he hu ?_
+  intro B hb hs hn
+  obtain ⟨w,hw⟩ := words B hb hs hn
+  obtain ⟨k⟩ := spin_kinematics q (charge_units q) hr he R unit mul strong cov B
+  exact ⟨residual (charge_units q) hr he B k w hw⟩
+
+/-- The two estimates now concern exactly the same compressed operator.
+The direct bound is also available at E = 0 without a BallObservation. -/
+theorem both_bounds (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) (hr : 0 < r) (hu : E*r ≤ 1)
+    (h : EvenLocalBand 12 bump E r (P E) V.Ω (evenAlgebra m M a hr))
+    {B : H →L[ℂ] H} (hb : B ∈ evenAlgebra m M a hr) (hn : ‖B‖ ≤ 1)
+    (u : BallPartition) :
+    ‖centeredRead (P E) V.Ω B‖ ≤ min (measurementCost * (E*r)) ((8*u.cost 12 bump) * (E*r)) := by
+  have he : 0 < E := pos_of_mul_pos_left (band_positive h) hr.le
+  exact le_min (physical_bound m d M a hr he.le hu hb hn)
+    (h.estimate u (by norm_num [bump]) hu hb hn)
+
+end Spectrum
+end XuGap.BallComparison

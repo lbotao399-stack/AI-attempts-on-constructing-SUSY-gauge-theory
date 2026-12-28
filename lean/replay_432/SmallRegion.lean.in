@@ -1,0 +1,994 @@
+import XuGap.BallSmall
+import XuGap.LiftFlow
+import XuGap.GraphAlgebra
+import LocalBounds.Small
+import Mathlib.Analysis.InnerProductSpace.Dual
+
+/-!
+# Common smooth domains and the zero-energy endpoint of the small-ball bound
+
+This independent client uses the original Small, Ball and Lift interfaces.
+The graph comparisons keep the same submodule of the same Hilbert space.
+The endpoint argument uses a fixed family of cuts and a fixed operator.
+It permits the auxiliary observations and even their algebras to vary.
+-/
+
+noncomputable section
+open scoped InnerProductSpace ComplexConjugate
+open Set Filter Topology
+namespace XuGap.BallComparison
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {N T F Γ : Module.End ℂ D} {R : H →L[ℂ] H}
+
+theorem preserves_iff : D3.Preserves F R ↔ PreservesGraph R F :=
+  ⟨fun h _ hx => h _ hx, fun h _ hx => h hx⟩
+
+theorem smear_iff : D3.FieldsBounded N F ↔ SmoothSmear N F := Iff.rfl
+
+theorem skew_iff : D3.Skew T ↔ CoreSkew T := Iff.rfl
+
+theorem regular_iff : D3.Regular N T ↔ EnergyRegular N T := by
+  have eq (j : ℕ) : ((gradedAction N false)^j) T = (D3.bracket N)^[j] T := by
+    induction j with
+    | zero => rfl
+    | succ j ih =>
+      rw [pow_succ', Module.End.mul_apply, ih, Function.iterate_succ_apply']
+      rfl
+  simp only [D3.Regular, EnergyRegular, eq]
+
+theorem inverse_iff {t : ℝ} (s : CoreSkew T) :
+    D3.Inverse T t R ↔ CoreInverse T t R :=
+  ⟨fun h => ⟨h.positive, h.dense, h.undo⟩, fun h => ⟨h.pos, h.dense, h.inverse, h.le s⟩⟩
+
+theorem to_scale (p : PowerCore N) : D3.Scale N :=
+  ⟨p.dense, p.range, p.grows, p.symmetric⟩
+
+variable [CompleteSpace H]
+
+theorem generated_iff {fields : Set (Module.End ℂ D)} :
+    D3.Generated fields R ↔ GeneratedByFields fields R := by
+  simp only [D3.Generated, GeneratedByFields, preserves_iff]
+
+/-- Apply Hahn–Banach and Riesz to a functional on an arbitrary subspace. -/
+theorem represent (K : Submodule ℂ H) (f : K →L[ℂ] ℂ) :
+    ∃ w : H, ∀ u : K, ⟪(u : H),w⟫_ℂ = conj (f u) := by
+  obtain ⟨g,hg,_⟩ := exists_extension_norm_eq K f
+  refine ⟨(InnerProductSpace.toDual ℂ H).symm g, fun u => ?_⟩
+  rw [← inner_conj_symm, InnerProductSpace.toDual_symm_apply, hg]
+
+/-- Neither density nor symmetry is required for the domain comparison. -/
+theorem smooth_iff : D3.SmoothDomain N ↔ FullPowerDomain N := by
+  constructor
+  · intro h v hv
+    apply h v
+    intro j
+    obtain ⟨w,hw⟩ := hv j
+    refine ⟨‖w‖, fun u => ?_⟩
+    rw [hw, norm_inner_symm]
+    exact norm_inner_le_norm _ _
+  · intro h v hv
+    apply h v
+    intro j
+    obtain ⟨C,hC⟩ := hv j
+    let l : D →ₗ[ℂ] ℂ := (innerₛₗ ℂ v).comp (D.subtype.comp (N^j))
+    let f := l.mkContinuous C (by
+      intro u
+      change ‖⟪v,((N^j) u : H)⟫_ℂ‖ ≤ _
+      rw [norm_inner_symm]
+      exact hC u)
+    obtain ⟨w,hw⟩ := represent D f
+    refine ⟨w, fun u => ?_⟩
+    rw [hw]
+    exact (inner_conj_symm _ _).symm
+
+/-- Every vector orthogonal to the domain belongs to all the adjoint domains. -/
+theorem dense (h : FullPowerDomain N) : Dense (D : Set H) := by
+  rw [Submodule.dense_iff_topologicalClosure_eq_top, Submodule.topologicalClosure_eq_top_iff,
+    Submodule.eq_bot_iff]
+  intro x hx
+  have z := (Submodule.mem_orthogonal D x).mp hx
+  have mem : x ∈ D := by
+    apply h x
+    intro j
+    refine ⟨0, fun u => ?_⟩
+    rw [inner_zero_right]
+    exact z _ ((N^j) u).property
+  exact inner_self_eq_zero.mp (z x mem)
+
+/-- Lower bound, symmetry and the full domain suffice. No dense-range or
+surjectivity premise is used. Represent y on the range of N by sending
+Nu to the inner product of y and u. All higher adjoint powers of the
+representing vector exist since y itself lies in the invariant domain. -/
+theorem power_core (h : FullPowerDomain N) (s : D3.Sym N)
+    (b : ∀ u, ‖u‖ ≤ ‖N u‖) : PowerCore N := by
+  refine ⟨dense h, ?_, s, b⟩
+  let L := D.subtype.comp N
+  have inj : Function.Injective L := by
+    intro u v huv
+    have hz : L (u-v) = 0 := by rw [map_sub, huv, sub_self]
+    have lt : ‖u-v‖ ≤ ‖L (u-v)‖ := b _
+    rw [hz, norm_zero] at lt
+    exact sub_eq_zero.mp (norm_le_zero_iff.mp lt)
+  let e := LinearEquiv.ofInjective L inj
+  intro y
+  let l : LinearMap.range L →ₗ[ℂ] ℂ := (innerₛₗ ℂ y).comp e.symm.toLinearMap
+  let f := l.mkContinuous ‖y‖ (by
+    intro u
+    have hu : ‖e.symm u‖ ≤ ‖L (e.symm u)‖ := b _
+    rw [LinearEquiv.ofInjective_symm_apply] at hu
+    exact (norm_inner_le_norm y (e.symm u)).trans (mul_le_mul_of_nonneg_left hu (norm_nonneg _)))
+  obtain ⟨x,hx⟩ := represent _ f
+  have weak (u : D) : ⟪(N u : H),x⟫_ℂ = ⟪u,y⟫_ℂ := by
+    apply (hx (e u)).trans
+    change conj ⟪y,e.symm (e u)⟫_ℂ = _
+    rw [e.symm_apply_apply, inner_conj_symm]
+  have mem : x ∈ D := by
+    apply h x
+    intro j
+    cases j with
+    | zero => exact ⟨x, fun _ => rfl⟩
+    | succ j =>
+      refine ⟨(N^j) y, fun u => ?_⟩
+      rw [pow_succ', Module.End.mul_apply, weak]
+      exact s.power j u y
+  let u : D := ⟨x,mem⟩
+  refine ⟨u, ?_⟩
+  apply ext_inner_left ℂ
+  intro v
+  exact (s v u).symm.trans (weak v)
+
+theorem scale_iff (h : D3.SmoothDomain N) : D3.Scale N ↔ PowerCore N :=
+  ⟨fun a => power_core (smooth_iff.mp h) a.symm a.expand, to_scale⟩
+
+variable {S : Superalgebra D} {P : ℝ → H →L[ℂ] H} {V : D3.Vacuum H}
+
+theorem physical_core (m : D3.Units V S P Γ)
+    (domain : ∀ v : H, v ∈ D ↔ D3.AllPowers (D3.weight S) v) :
+    FullPowerDomain (D3.weight S) ∧ PowerCore (D3.weight S) := by
+  have h := smooth_iff.mp (m.smooth_domain (m.domain_iff.mpr domain))
+  exact ⟨h, power_core h m.scale.symm m.scale.expand⟩
+
+open D3
+variable {B : H →L[ℂ] H}
+
+/-- For the physical cutoffs the adjoint-domain and iterated graph
+conditions give exactly the same set of vectors. -/
+theorem physical_domain_iff (m : Units V S P Γ) :
+    FullPowerDomain (weight S) ↔ (∀ v : H, v ∈ D ↔ AllPowers (weight S) v) := by
+  refine ⟨fun h => m.domain_iff.mp ?_, fun d => (physical_core m d).1⟩
+  intro v hv
+  obtain ⟨t,rfl,ht⟩ := m.all_powers v hv
+  have pair (u : D) (j : ℕ) : ⟪(weight S u : H),t j⟫_ℂ = ⟪(u : H),t (j+1)⟫_ℂ := by
+    have sub : (D3.graph (weight S) : Set (H × H)) ⊆
+        {p | ⟪(weight S u : H),p.1⟫_ℂ = ⟪(u : H),p.2⟫_ℂ} := by
+      rintro _ ⟨w,rfl⟩
+      exact m.scale.symm u w
+    exact closure_minimal sub (isClosed_eq (by fun_prop) (by fun_prop)) (ht j)
+  have move (j k : ℕ) (u : D) :
+      ⟪((weight S ^ k) u : H),t j⟫_ℂ = ⟪(u : H),t (j+k)⟫_ℂ := by
+    induction k generalizing j with
+    | zero => simp
+    | succ k ih =>
+      rw [pow_succ', Module.End.mul_apply, pair, ih, show j+1+k = j+(k+1) by omega]
+  exact h _ fun k => ⟨_,move 0 k⟩
+
+omit [CompleteSpace H] in
+/-- Polarization recovers both chiralities from the real charges. -/
+theorem chiral_odd {X Y : Module.End ℂ D}
+    (a : Γ * (X + Y) = -((X + Y) * Γ))
+    (b : Γ * (Complex.I • X + (-Complex.I) • Y) =
+      -((Complex.I • X + (-Complex.I) • Y) * Γ)) :
+    Γ * X = -(X * Γ) ∧ Γ * Y = -(Y * Γ) := by
+  have c := congrArg (fun T : Module.End ℂ D => (-Complex.I) • T) b
+  simp only [mul_add, add_mul, mul_smul_comm, smul_mul_assoc, smul_add, smul_neg,
+    smul_smul, neg_mul, mul_neg, Complex.I_mul_I, neg_neg, one_smul, neg_smul] at c
+  rw [mul_add, add_mul] at a
+  have twice (Z : Module.End ℂ D) : (2:ℂ) • Z = Z + Z := by rw [two_smul]
+  constructor
+  · apply smul_right_injective (Module.End ℂ D) (show (2:ℂ) ≠ 0 by norm_num)
+    dsimp only
+    rw [twice,twice]
+    calc
+      _ = (Γ * X + Γ * Y) + (Γ * X + -(Γ * Y)) := by abel
+      _ = _ := by rw [a,c]; abel
+  · apply smul_right_injective (Module.End ℂ D) (show (2:ℂ) ≠ 0 by norm_num)
+    dsimp only
+    rw [twice,twice]
+    calc
+      _ = (Γ * X + Γ * Y) - (Γ * X + -(Γ * Y)) := by abel
+      _ = _ := by rw [a,c]; abel
+
+theorem parity (m : Units V S P Γ) (d : FullPowerDomain (weight S)) :
+    ChargeParity S Γ := by
+  have both (i : Fin 2) : Γ * S.Q i = -(S.Q i * Γ) ∧ Γ * S.bar i = -(S.bar i * Γ) := by
+    apply chiral_odd
+    · rcases (show i = 0 ∨ i = 1 by omega) with rfl | rfl
+      · simpa only [D3.realCharge, map_zero, map_one, zero_smul, one_smul,
+          add_zero] using m.odd 1 0
+      · simpa only [D3.realCharge, map_zero, map_one, zero_smul, one_smul,
+          zero_add] using m.odd 0 1
+    · rcases (show i = 0 ∨ i = 1 by omega) with rfl | rfl
+      · simpa only [D3.realCharge, map_zero, Complex.conj_I, zero_smul,
+          add_zero] using m.odd Complex.I 0
+      · simpa only [D3.realCharge, map_zero, Complex.conj_I, zero_smul,
+          zero_add] using m.odd 0 Complex.I
+  exact ⟨power_core d m.scale.symm m.scale.expand, m.parity.inv, m.parity.symm,
+    m.parity.energy, fun i => (both i).1, fun i => (both i).2⟩
+
+/-- The coordinate inclusion of a spatial point at time zero. -/
+def space (x : Spatial) : Spacetime := Fin.cons (0:ℝ) (fun i => x i)
+
+theorem space_cont : Continuous space := by
+  apply continuous_pi
+  intro i
+  refine Fin.cases ?_ (fun j => ?_) i
+  · exact continuous_const
+  · change Continuous (fun x : Spatial => x j)
+    fun_prop
+
+theorem space_apart {x y : Spatial} (h : 12 < ‖y-x‖) : Apart 6 (space x) (space y) := by
+  refine ⟨rfl, ?_⟩
+  by_contra! hn
+  have b (i : Fin 3) : ‖(y-x) i‖^2 ≤ (6:ℝ)^2 := by
+    apply pow_le_pow_left₀ (norm_nonneg _)
+    change ‖y i - x i‖ ≤ 6
+    rw [Real.norm_eq_abs,abs_sub_comm]
+    simpa only [space, Fin.cons_succ] using (hn i).le
+  have a := Finset.sum_le_sum (s := Finset.univ) (fun i _ => b i)
+  have norm : ‖y-x‖^2 = ∑ i : Fin 3, ‖(y-x) i‖^2 := by simp only [PiLp.norm_sq_eq_of_L2]
+  rw [← norm] at a
+  norm_num at a
+  nlinarith
+
+omit [CompleteSpace H] in
+def orbit (m : Units V S P Γ) (hn : ‖B‖ ≤ 1) (x : Spacetime) :
+    ObservationOrbit (weight S) where
+  U t := V.translate B (x + timeVec t)
+  continuous v := (V.cont B v).comp (continuous_const.add (continuous_id.smul continuous_const))
+  unit t := by
+    unfold Vacuum.translate
+    refine (norm_mul_le _ _).trans (mul_le_one₀ ?_ (norm_nonneg _) (V.contract _))
+    exact (norm_mul_le _ _).trans (mul_le_one₀ (V.contract _) (norm_nonneg _) hn)
+  dif u v t := by
+    have d := m.ward B u v (x + timeVec t) (coord 0)
+    rw [momentum_coord] at d
+    have h : HasLineDerivAt ℝ (fun r => D3.matrix V B u v (x + timeVec r))
+        (Complex.I * (D3.matrix V B (S.P 0 u) v (x + timeVec t) -
+          D3.matrix V B u (S.P 0 v) (x + timeVec t))) t 1 := by
+      unfold HasLineDerivAt at d ⊢
+      simpa only [timeVec, smul_eq_mul, mul_one, add_smul, add_assoc] using d
+    have shift {f : ℝ → ℂ} {c : ℂ} (k : HasLineDerivAt ℝ f c t 1) :
+        HasDerivAt f c t := by
+      simp only [HasLineDerivAt, smul_eq_mul, mul_one] at k
+      have ke : HasDerivAt (fun z => f (t+z)) c (t-t) := by rw [sub_self]; exact k
+      have kk := ke.comp_sub_const t t
+      simpa only [show ∀ z : ℝ, t+(z-t) = z from fun z => by ring] using kk
+    have e := shift h
+    simp only [D3.matrix] at e
+    convert e using 1
+    simp only [weight, LinearMap.add_apply, Module.End.one_apply, Submodule.coe_add,
+      inner_add_left, map_add, inner_add_right]
+    ring
+
+theorem smear_eq (m : Units V S P Γ) (core : SmoothDomain (weight S)) (hn : ‖B‖ ≤ 1)
+    (x : Spacetime) :
+    (orbit m hn x).smear (smooth_iff.mp core) (timeBump bump) = m.onDomain core hn x := by
+  apply LinearMap.ext
+  intro v
+  apply Subtype.ext
+  apply ext_inner_left ℂ
+  intro u
+  change ⟪u,(orbit m hn x).average (timeBump bump) v⟫_ℂ =
+    ⟪u,V.translate (D3.average V B) x v⟫_ℂ
+  rw [ObservationOrbit.weak, average_at]
+  rfl
+
+omit [CompleteSpace H] in
+theorem charge_eq (G : Superalgebra D) (z : ℂ) :
+    D3.realCharge G 1 z = G.realQ z := by
+  simp only [D3.realCharge, Superalgebra.realQ, XuGap.realCharge, map_one, one_smul]
+
+/-- For each generator use a single parity for all real charges. -/
+theorem graded_remote (n : Net V S Γ) {y : Spacetime} {X : Module.End ℂ D}
+    (comm : ∀ F ∈ n.fields y, Commute X F) {F : Module.End ℂ D} (hf : F ∈ n.fields y) :
+    ∃ p : Bool, (Γ * F = if p then -(F * Γ) else F * Γ) ∧
+      ∀ z : ℂ, ‖z‖ ≤ 1 → Commute X (gradedAction (S.realQ z) p F) := by
+  obtain ⟨σ,hσ,eq,h⟩ := n.graded y F hf
+  rcases hσ with rfl|rfl
+  · rw [one_smul] at eq
+    refine ⟨false,eq.symm,fun z _ => ?_⟩
+    simpa only [charge_eq, one_smul, gradedAction_even] using comm _ (h 1 z)
+  · have neg (W : Module.End ℂ D) : (-1:ℂ) • W = -W := neg_one_smul ℂ W
+    have eq' := eq.trans (neg _)
+    refine ⟨true,?_,fun z _ => ?_⟩
+    · change Γ * F = -(F * Γ)
+      rw [eq',neg_neg]
+    · have e := comm _ (h 1 z)
+      rw [charge_eq] at e
+      have t : S.realQ z * F - (-1:ℂ) • (F * S.realQ z) =
+          gradedAction (S.realQ z) true F := by rw [neg, sub_neg_eq_add, gradedAction_odd]
+      exact t ▸ e
+
+/-- Construct the local part of a ball observation on the original core.
+The radius 12 converts Euclidean distance to coordinate separation. -/
+def family (m : Units V S P Γ) (core : SmoothDomain (weight S))
+    (n : Net V S Γ) (hb : EvenLocal n.innerTests B) (hn : ‖B‖ ≤ 1)
+    (hs : ContinuousLinearMap.adjoint B = B) : BallFamily S Γ bump 12 where
+  parity := parity m (smooth_iff.mp core)
+  full := smooth_iff.mp core
+  orbit x := orbit m hn (space x)
+  cont t v := (V.cont B v).comp (space_cont.add continuous_const)
+  herm x := by
+    intro t u v
+    let a := space x + timeVec t
+    change ⟪V.translate B a u,v⟫_ℂ = ⟪u,V.translate B a v⟫_ℂ
+    change ⟪V.U a (B (V.U (-a) u)),v⟫_ℂ = ⟪u,V.U a (B (V.U (-a) v))⟫_ℂ
+    rw [V.adj]
+    rw [← ContinuousLinearMap.adjoint_inner_right, hs]
+    rw [V.adj, neg_neg]
+  even x := by
+    erw [smear_eq m core hn (space x)]
+    exact (n.smoothed m core hb hn hs).even _
+  locality x y dist := by
+    dsimp only
+    erw [smear_eq m core hn (space x), smear_eq m core hn (space y)]
+    have far := space_apart dist
+    let A := m.onDomain core hn
+    have s := n.smoothed m core hb hn hs
+    constructor
+    · intro i
+      have eq := derivative_local A (s.symm (space y)) (s.nearby _ _ far (coord i))
+        (fun u v => m.local_derivative s.read u v _ _)
+      rw [momentum_coord] at eq
+      exact eq.symm
+    · have mem := n.translate _ (n.average_mem hb)
+      have sep : D3.Separated (space x) (space y) := by
+        obtain ⟨he,i,hi⟩ := far
+        refine ⟨i,?_⟩
+        rw [he,sub_self,abs_zero]
+        linarith
+      have comm (F) (hf : F ∈ n.fields (space y)) : Commute (A (space x)) F := by
+        apply LinearMap.ext
+        intro v
+        apply n.closed _ F hf
+        exact n.affiliated _ _ sep _ (mem _) F hf ((v : H),(F v : H))
+          ((D3.graph F).le_topologicalClosure ⟨v,rfl⟩)
+      refine ⟨n.fields (space y), ⟨_, generated_iff.mp (n.generate _ _ (mem _)),s.read _⟩, ?_⟩
+      intro F hf
+      exact ⟨n.energy _ _ hf, comm F hf, graded_remote n comm hf⟩
+
+theorem family_initial (m : Units V S P Γ) (core : SmoothDomain (weight S))
+    (n : Net V S Γ) (hb : EvenLocal n.innerTests B) (hn : ‖B‖ ≤ 1)
+    (hs : ContinuousLinearMap.adjoint B = B) :
+    ((family m core n hb hn hs).orbit 0).U 0 = B := by
+  have hz : space 0 = 0 := by
+    ext i
+    exact Fin.cases rfl (fun _ => by simp [space]) i
+  change V.translate B (space 0 + timeVec 0) = B
+  simp [hz, timeVec, Vacuum.translate, V.zero]
+
+/-- Forget the Euclidean norm on four-momenta when using translations. -/
+def coords (x : Momentum) : Spacetime := fun i => x i
+
+theorem coords_space (x : Spatial) : coords (ballSpace x) = space x := by
+  ext i
+  fin_cases i <;> rfl
+
+theorem coords_cont : Continuous coords := by
+  apply continuous_pi
+  intro i
+  change Continuous (fun x : Momentum => x i)
+  fun_prop
+
+/-- This orbit uses the same energy cut on both sides, including at zero. -/
+def corner (V : Vacuum H) (P : ℝ → H →L[ℂ] H) (e : ℝ) (A : H →L[ℂ] H)
+    (x : Spacetime) : H →L[ℂ] H := compression P e (V.translate A x)
+
+omit [CompleteSpace H] in
+theorem corner_norm (m : Units V S P Γ) {e : ℝ} (he : 0 ≤ e)
+    (A : H →L[ℂ] H) (x : Spacetime) : ‖corner V P e A x‖ ≤ ‖A‖ :=
+  (block_norm _ _ _ (m.cut.contract _ he) (m.cut.contract _ he)).trans
+    (block_norm _ _ _ (V.contract _) (V.contract _))
+
+omit [CompleteSpace H] in
+theorem corner_lipschitz (m : Units V S P Γ) {e : ℝ} (he : 0 ≤ e)
+    (A : H →L[ℂ] H) (x y : Spacetime) :
+    ‖corner V P e A x - corner V P e A y‖ ≤ 8*e*‖compression P e A‖ * ‖x-y‖ := by
+  refine matrix_norm _ (by positivity) (fun u v => ?_)
+  change ‖⟪u,P e (V.translate A x (P e v)) - P e (V.translate A y (P e v))⟫_ℂ‖ ≤ _
+  rw [inner_sub_right,← m.cut.hermitian e he,← m.cut.hermitian e he]
+  rw [mul_right_comm (8*e*‖compression P e A‖)]
+  exact m.difference he A u v x y
+
+omit [CompleteSpace H] in
+theorem corner_regular (m : Units V S P Γ) {e : ℝ} (he : 0 ≤ e) (A : H →L[ℂ] H) :
+    RegularBand (fun x => corner V P e A (coords x)) := by
+  have h : LipschitzWith ⟨8*e*‖compression P e A‖, by positivity⟩ (corner V P e A) := by
+    apply LipschitzWith.of_dist_le_mul
+    intro x y
+    rw [dist_eq_norm,dist_eq_norm]
+    exact corner_lipschitz m he A x y
+  exact ⟨h.continuous.comp coords_cont, ‖A‖,fun x => corner_norm m he A _⟩
+
+/-- Read the centered average as an operator identity, not just on
+vacuum matrix elements. The same scalar is subtracted at every point. -/
+theorem family_spatial (m : Units V S P Γ) (core : SmoothDomain (weight S))
+    (n : Net V S Γ) (hb : EvenLocal n.innerTests B) (hn : ‖B‖ ≤ 1)
+    (hs : ContinuousLinearMap.adjoint B = B) {e : ℝ} (he : 0 < e) :
+    (family m core n hb hn hs).realizes m.cut he
+      (fun x => corner V P e (V.center (average V B)) (coords x)) ⟪V.Ω,B V.Ω⟫_ℂ := by
+  intro y v
+  change P e (V.translate (V.center (average V B)) (coords (ballSpace y)) (P e v)) +
+    V.expect B • P e v =
+    P e ((orbit m hn (space y)).smear (smooth_iff.mp core) (timeBump bump) (m.cut.core he.le v))
+  rw [coords_space, smear_eq m core hn (space y), V.translation_sub, average_expect, map_sub, map_smul,
+    m.cut.idem e he.le, sub_add_cancel]
+  rfl
+
+/-- The even algebra at a fixed physical radius, including its adjoint law. -/
+def evenAlgebra (m : Units V S P Γ) (M : PhysicalNet V S Γ)
+    (a : Spacetime) {r : ℝ} (hr : 0 < r) : StarSubalgebra ℂ (H →L[ℂ] H) where
+  carrier := {B | B ∈ M.full a r ∧ Commute M.grading B}
+  zero_mem' := ⟨(M.full a r).zero_mem,Commute.zero_right _⟩
+  one_mem' := ⟨(M.full a r).one_mem,Commute.one_right _⟩
+  add_mem' hx hy := ⟨(M.full a r).add_mem hx.1 hy.1,hx.2.add_right hy.2⟩
+  mul_mem' hx hy := ⟨(M.full a r).mul_mem hx.1 hy.1,hx.2.mul_right hy.2⟩
+  algebraMap_mem' c := ⟨(M.full a r).algebraMap_mem c,(Algebra.commutes c _).symm⟩
+  star_mem' := by
+    intro X h
+    refine ⟨M.adj _ _ hr _ h.1,?_⟩
+    have e : Commute M.grading X := h.2
+    have g : star M.grading = M.grading := M.grading_adj m.parity.symm
+    change M.grading * star X = star X * M.grading
+    simpa only [star_mul,g] using congrArg star e.eq.symm
+
+theorem even_iff (m : Units V S P Γ) (M : PhysicalNet V S Γ) (a : Spacetime)
+    {r : ℝ} (hr : 0 < r) :
+    B ∈ evenAlgebra m M a hr ↔ GeneratedByFields (M.fields a r) B ∧ Commute M.grading B :=
+  and_congr ((M.generation a r hr B).trans generated_iff) Iff.rfl
+
+/-- Every self-adjoint contraction in the actual even algebra has a
+ball family at its own radius. The original grading and domain are retained. -/
+def atRadius (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r : ℝ} (hr : 0 < r)
+    (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    BallFamily (rescale S hr) Γ bump 12 :=
+  family (m.rescaled hr) ((smooth_iff.mpr d).rescale hr)
+    (M.atRadius m (smooth_iff.mpr d) a hr) ((M.tests_iff _ hr _).mpr hb) hn hs
+
+theorem atRadius_initial (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r : ℝ} (hr : 0 < r)
+    (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    ((atRadius m d M a hr hb hs hn).orbit 0).U 0 = B :=
+  family_initial (m.rescaled hr) ((smooth_iff.mpr d).rescale hr)
+    (M.atRadius m (smooth_iff.mpr d) a hr) ((M.tests_iff _ hr _).mpr hb) hn hs
+
+omit [CompleteSpace H] in
+/-- The new band parameter gives exactly the prescribed physical cut. -/
+theorem radius_cut {r : ℝ} (hr : 0 < r) (E : ℝ) (P : ℝ → H →L[ℂ] H) :
+    scaledCut P r (E*r) = P E := by
+  rw [scaledCut, mul_div_cancel_right₀ _ hr.ne']
+
+theorem atRadius_spatial (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    let W := dilate V hr
+    let U := fun x => corner W (scaledCut P r) (E*r) (W.center (average W B)) (coords x)
+    (atRadius m d M a hr hb hs hn).realizes (m.rescaled hr).cut (mul_pos he hr)
+      U ⟪V.Ω,B V.Ω⟫_ℂ ∧ RegularBand U := by
+  exact ⟨family_spatial (m.rescaled hr) ((smooth_iff.mpr d).rescale hr)
+             (M.atRadius m (smooth_iff.mpr d) a hr) ((M.tests_iff _ hr _).mpr hb) hn hs
+             (mul_pos he hr),
+         corner_regular (m.rescaled hr) (mul_pos he hr).le _⟩
+
+/-- With the same algebra and domain assumptions, the direct estimate
+includes the zero-energy endpoint. -/
+theorem physical_bound (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r)
+    (he : 0 ≤ E) (band : E*r ≤ 1) (hb : B ∈ evenAlgebra m M a hr) (hn : ‖B‖ ≤ 1) :
+    ‖P E * (B - ⟪V.Ω,B V.Ω⟫_ℂ • (1 : H →L[ℂ] H)) * P E‖ ≤ measurementCost * (E*r) :=
+  small_region_from_graph m ((physical_domain_iff m).mp d) M a he hr band hb.1 hb.2 hn
+
+/-!
+## Physical time evolution in operator norm
+
+Act by the physical translation on the spectral band and by the identity
+on its orthogonal complement. This retains the initial condition on all
+of H, even when the energy projection has a nontrivial kernel.
+-/
+
+variable {e : ℝ}
+
+def motion (V : Vacuum H) (P : ℝ → H →L[ℂ] H) (e : ℝ) (x : Spacetime) :
+    H →L[ℂ] H := V.U x * P e + (1 - P e)
+
+omit [CompleteSpace H] in
+theorem motion_apply (x : Spacetime) (v : H) :
+    motion V P e x v = V.U x (P e v) + (v - P e v) := rfl
+
+omit [CompleteSpace H] in
+theorem cut_move (m : Units V S P Γ) (he : 0 ≤ e) (x : Spacetime) (v : H) :
+    P e (V.U x v) = V.U x (P e v) :=
+  DFunLike.congr_fun (m.reduces e he x).eq v
+
+omit [CompleteSpace H] in
+theorem motion_cut (m : Units V S P Γ) (he : 0 ≤ e) (x : Spacetime) (v : H) :
+    motion V P e x (P e v) = V.U x (P e v) := by
+  rw [motion_apply, m.cut.idem e he, sub_self, add_zero]
+
+omit [CompleteSpace H] in
+theorem cut_motion (m : Units V S P Γ) (he : 0 ≤ e) (x : Spacetime) (v : H) :
+    P e (motion V P e x v) = V.U x (P e v) := by
+  rw [motion_apply, map_add, map_sub, cut_move m he, m.cut.idem e he, sub_self, add_zero]
+
+omit [CompleteSpace H] in
+theorem motion_zero : motion V P e 0 = 1 := by
+  rw [motion, V.zero, one_mul]
+  abel
+
+omit [CompleteSpace H] in
+theorem motion_add (m : Units V S P Γ) (he : 0 ≤ e) (x y : Spacetime) :
+    motion V P e (x+y) = motion V P e x * motion V P e y := by
+  apply ContinuousLinearMap.ext
+  intro v
+  change _ = motion V P e x (motion V P e y v)
+  rw [motion_apply, motion_apply (V := V) (P := P) (e := e) x, cut_motion m he, motion_apply,
+    V.add]
+  change V.U x (V.U y (P e v)) + _ = _
+  abel
+
+omit [CompleteSpace H] in
+theorem motion_adj (m : Units V S P Γ) (he : 0 ≤ e) (x : Spacetime) (u v : H) :
+    ⟪motion V P e x u,v⟫_ℂ = ⟪u,motion V P e (-x) v⟫_ℂ := by
+  rw [motion_apply, motion_apply, inner_add_left, inner_add_right, inner_sub_left,
+    inner_sub_right,V.adj,m.cut.hermitian e he,m.cut.hermitian e he,cut_move m he]
+
+omit [CompleteSpace H] in
+theorem motion_norm (m : Units V S P Γ) (he : 0 ≤ e) (x : Spacetime) :
+    ‖motion V P e x‖ ≤ 1 := by
+  apply ContinuousLinearMap.opNorm_le_bound _ zero_le_one
+  intro v
+  have a := motion_adj m he x v (motion V P e x v)
+  have eq : motion V P e (-x) (motion V P e x v) = v := by
+    change (motion V P e (-x) * motion V P e x) v = v
+    rw [← motion_add m he, neg_add_cancel, motion_zero]
+    rfl
+  rw [eq] at a
+  have b := congrArg Complex.re a
+  have n (u : H) : (⟪u,u⟫_ℂ).re = ‖u‖ ^ 2 := inner_self_eq_norm_sq (𝕜 := ℂ) u
+  rw [n, n] at b
+  rw [one_mul]
+  exact le_of_sq_le_sq (le_of_eq b) (norm_nonneg _)
+
+omit [CompleteSpace H] in
+theorem component_bound (m : Units V S P Γ) (he : 0 ≤ e) (i : Fin 4) (v : H) :
+    ‖S.P i (m.cut.core he v)‖ ≤ e * ‖v‖ :=
+  ((m.spectral e he i _ (m.cut.core_fixed he v)).2).trans
+    (mul_le_mul_of_nonneg_left (m.cut.core_contract he v) he)
+
+def component (m : Units V S P Γ) (he : 0 ≤ e) (i : Fin 4) : H →L[ℂ] H :=
+  (D.subtype.comp ((S.P i).comp (m.cut.core he))).mkContinuous e (component_bound m he i)
+
+omit [CompleteSpace H] in
+theorem component_motion (m : Units V S P Γ) (he : 0 ≤ e) (i : Fin 4) (x : Spacetime) (v : H) :
+    component m he i (motion V P e x v) = V.U x (S.P i (m.cut.core he v)) := by
+  apply ext_inner_left ℂ
+  intro u
+  have fixed (w : H) : P e (S.P i (m.cut.core he w)) = (S.P i (m.cut.core he w) : H) :=
+    m.fixed_momentum he i _ (m.cut.core_fixed he w)
+  have h : P e (V.U x (S.P i (m.cut.core he v))) = V.U x (S.P i (m.cut.core he v)) := by
+    rw [cut_move m he, fixed]
+  change ⟪u,(S.P i (m.cut.core he (motion V P e x v)) : H)⟫_ℂ = _
+  rw [← fixed,← m.cut.hermitian e he,← h,← m.cut.hermitian e he]
+  change ⟪m.cut.core he u,S.P i (m.cut.core he (motion V P e x v))⟫_ℂ = _
+  rw [← m.symm i]
+  change ⟪(S.P i (m.cut.core he u) : H),P e (motion V P e x v)⟫_ℂ = _
+  rw [cut_motion m he]
+  exact m.move x i (m.cut.core he u) (m.cut.core he v)
+
+
+def generator (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) :=
+  ∑ i, (b i : ℂ) • component m he i
+
+omit [CompleteSpace H] in
+theorem generator_apply (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) (v : H) :
+    generator m he b v = (momentum S b (m.cut.core he v) : H) := by
+  simp only [generator, momentum, ContinuousLinearMap.sum_apply, LinearMap.sum_apply,
+    ContinuousLinearMap.smul_apply, LinearMap.smul_apply, Submodule.coe_sum, Submodule.coe_smul]
+  rfl
+
+omit [CompleteSpace H] in
+theorem generator_coord (m : Units V S P Γ) (he : 0 ≤ e) (i : Fin 4) :
+    generator m he (coord i) = component m he i := by
+  apply ContinuousLinearMap.ext
+  intro v
+  rw [generator_apply, momentum_coord]
+  rfl
+
+omit [CompleteSpace H] in
+theorem generator_motion (m : Units V S P Γ) (he : 0 ≤ e) (b x : Spacetime) (v : H) :
+    generator m he b (motion V P e x v) = V.U x (momentum S b (m.cut.core he v)) := by
+  simp only [generator, momentum, ContinuousLinearMap.sum_apply, LinearMap.sum_apply,
+    ContinuousLinearMap.smul_apply, LinearMap.smul_apply, Submodule.coe_sum, Submodule.coe_smul,
+    component_motion, map_sum, map_smul]
+
+/-- Upgrade the strong differential equation with a bounded, fixed
+generator to the operator-norm derivative by uniqueness of the flow. -/
+theorem norm_derivative (A : H →L[ℂ] H) (U : ℝ → H →L[ℂ] H) (init : U 0 = 1)
+    (d : ∀ v t, HasDerivAt (fun s => U s v) (A (U t v)) t) (t : ℝ) :
+    HasDerivAt U (A * U t) t := by
+  have h := (hasDerivAt_exp_smul_const' A (t:ℂ)).scomp t Complex.ofRealCLM.hasDerivAt
+  simp only [Function.comp_def,Complex.ofRealCLM_apply,Complex.ofReal_one,one_smul] at h
+  have ht (s : ℝ) (v : H) := lift_exp_eq A (fun z => U z v) (d v) 0 s
+  simp only [init, zero_add] at ht
+  convert h using 1 <;> try rfl
+  · funext s
+    apply ContinuousLinearMap.ext
+    intro v
+    exact (ht s v).symm
+  · apply ContinuousLinearMap.ext
+    intro v
+    exact congrArg A (ht t v).symm
+
+/-- The sign comes from the negative translation used in the vector Ward
+identity. One time direction determines both flows. -/
+theorem back_derivative (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) (t : ℝ) :
+    HasDerivAt (fun s => motion V P e (-(s • b)))
+      (((-Complex.I) • generator m he b) * motion V P e (-(t • b))) t := by
+  refine norm_derivative _ _ ?_ ?_ t
+  · simp only [zero_smul, neg_zero, motion_zero]
+  intro v s
+  have a := m.vector_derivative (m.cut.core he v) ((s • b)) b
+  unfold HasLineDerivAt at a
+  have a' : HasDerivAt (fun z : ℝ => D3.vector V (m.cut.core he v) ((s • b) + z • b))
+      ((-Complex.I) • D3.vector V (momentum S b (m.cut.core he v)) ((s • b))) (s-s) := by
+    rw [sub_self]
+    exact a
+  have step := a'.comp_sub_const s s
+  have c := step.add_const (v - P e v)
+  have shift (z : ℝ) : (s • b) + (z-s) • b = (z • b) := by
+    rw [← add_smul,add_sub_cancel]
+  change HasDerivAt (fun z => V.U (-(z • b)) (P e v) + (v - P e v))
+    ((-Complex.I) • generator m he b (motion V P e (-(s • b)) v)) s
+  rw [generator_motion]
+  simp only [shift,D3.vector] at c
+  exact c
+
+theorem along_derivative (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) (t : ℝ) :
+    HasDerivAt (fun s : ℝ => motion V P e (s • b))
+      ((Complex.I • generator m he b) * motion V P e (t • b)) t := by
+  have h := (back_derivative m he b (-t)).scomp t (hasDerivAt_id' t).neg
+  simpa only [Function.comp_def,neg_smul,neg_neg,neg_mul,neg_one_smul,one_smul] using h
+
+def backward (m : Units V S P Γ) (he : 0 ≤ e) (hu : e ≤ 1) : BandFlow H 1 where
+  U t := motion V P e (-timeVec t)
+  G := (-Complex.I) • component m he 0
+  initial := by simp only [timeVec,zero_smul,neg_zero,motion_zero]
+  generator := by
+    refine (norm_smul_le (-Complex.I) (component m he 0)).trans ?_
+    rw [norm_neg,Complex.norm_I,one_mul]
+    exact ((component m he 0).opNorm_le_bound he (component_bound m he 0)).trans hu
+  contract t := motion_norm m he _
+  derivative t := by simpa only [timeVec,generator_coord] using back_derivative m he (coord 0) t
+
+def forward (m : Units V S P Γ) (he : 0 ≤ e) (hu : e ≤ 1) : BandFlow H 1 where
+  U t := (backward m he hu).U (-t)
+  G := -(backward m he hu).G
+  initial := by rw [neg_zero, BandFlow.initial]
+  generator := by rw [norm_neg]; exact BandFlow.generator _
+  contract _ := BandFlow.contract _ _
+  derivative t := by
+    rw [neg_mul]
+    simpa only [Function.comp_def, neg_one_smul] using
+      ((backward m he hu).derivative (-t)).scomp t (hasDerivAt_id' t).neg
+
+/-- The band dynamics implement the physical conjugation exactly. -/
+theorem time_read (m : Units V S P Γ) (he : 0 ≤ e) (hu : e ≤ 1)
+    (B : H →L[ℂ] H) (t : ℝ) (v : H) :
+    bandConjugation (forward m he hu) (backward m he hu) t
+      (centeredRead (P e) V.Ω B) v =
+      P e (V.translate B (timeVec t) (P e v)) - V.expect B • P e v := by
+  change motion V P e (-timeVec (-t))
+    (P e (B (P e (motion V P e (-timeVec t) v)) -
+      V.expect B • P e (motion V P e (-timeVec t) v))) = _
+  have z : -timeVec (-t) = timeVec t := by rw [timeVec,neg_smul,neg_neg,timeVec]
+  have cancel : V.U (timeVec t) (V.U (-timeVec t) (P e v)) = P e v := by
+    change (V.U (timeVec t) * V.U (-timeVec t)) (P e v) = P e v
+    rw [← V.add, add_neg_cancel, V.zero]
+    rfl
+  rw [z,motion_cut m he,cut_motion m he,← cut_move m he,map_sub,map_smul,
+    cancel]
+  change P e (V.U (timeVec t) (B (V.U (-timeVec t) (P e v))) - V.expect B • P e v) = _
+  rw [map_sub,map_smul,m.cut.idem e he]
+  rfl
+
+theorem family_time (m : Units V S P Γ) (core : SmoothDomain (weight S))
+    (n : Net V S Γ) (hb : EvenLocal n.innerTests B) (hn : ‖B‖ ≤ 1)
+    (hs : ContinuousLinearMap.adjoint B = B) (he : 0 ≤ e) (hu : e ≤ 1) :
+    (family m core n hb hn hs).time_law P e V.Ω B (forward m he hu) (backward m he hu) := by
+  intro t v
+  have hz : space 0 = 0 := by
+    ext i
+    exact Fin.cases rfl (fun _ => by simp [space]) i
+  rw [time_read]
+  change _ = P e (V.translate B (space 0 + timeVec t) (P e v)) - V.expect B • P e v
+  rw [hz,zero_add]
+
+theorem atRadius_time (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 ≤ E)
+    (hu : E*r ≤ 1) (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    (atRadius m d M a hr hb hs hn).time_law (scaledCut P r) (E*r) V.Ω B
+      (forward (m.rescaled hr) (mul_nonneg he hr.le) hu)
+      (backward (m.rescaled hr) (mul_nonneg he hr.le) hu) :=
+  family_time (m.rescaled hr) ((smooth_iff.mpr d).rescale hr)
+    (M.atRadius m (smooth_iff.mpr d) a hr) ((M.tests_iff _ hr _).mpr hb) hn hs
+    (mul_nonneg he hr.le) hu
+
+/-- A common orbit for comparing the two small-region estimates. -/
+def measured (V : Vacuum H) (P : ℝ → H →L[ℂ] H) {r : ℝ} (hr : 0 < r)
+    (E : ℝ) (B : H →L[ℂ] H) (x : Momentum) : H →L[ℂ] H :=
+  let W := dilate V hr
+  corner W (scaledCut P r) (E*r) (W.center (average W B)) (coords x)
+
+theorem radius_average (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (hu : E*r ≤ 1) (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    timeAverage bump (bandConjugation (forward (m.rescaled hr) (mul_pos he hr).le hu)
+      (backward (m.rescaled hr) (mul_pos he hr).le hu)) (centeredRead (P E) V.Ω B) =
+      measured V P hr E B 0 := by
+  have h := (atRadius m d M a hr hb hs hn).average_eq
+    (atRadius_spatial m d M a hr he hb hs hn).1 (atRadius_time m d M a hr he.le hu hb hs hn)
+  rw [radius_cut hr E P] at h
+  exact h
+
+theorem radius_remove (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (hu : E*r ≤ 1) (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1) :
+    ‖centeredRead (P E) V.Ω B‖ ≤ 2 * ‖measured V P hr E B 0‖ := by
+  rw [← radius_average m d M a hr he hu hb hs hn]
+  exact undo_time_smear bump _ _ (by norm_num [bump]) _
+
+/-- Data left to supply for the particular measured orbit. Spatial and
+temporal realization, norm continuity and smearing have already been proved. -/
+structure Residual (m : Units V S P Γ) {r E : ℝ} (hr : 0 < r)
+    (he : 0 < E) (B : H →L[ℂ] H) where
+  kinematics : BallBand (rescale S hr) (m.rescaled hr).cut (mul_pos he hr)
+    (measured V P hr E B)
+  translations : VacuumTranslations H
+  vacuum : translations.vac = V.Ω
+  pieces : EnergyPieces D H
+  field : PointForm pieces
+  centered : CenteredBand translations field (measured V P hr E B)
+  embed : centered.field.embed = D.subtype
+  left : centered.left = (m.rescaled hr).cut.core (mul_pos he hr).le
+  right : centered.right = (m.rescaled hr).cut.core (mul_pos he hr).le
+
+def observation (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (hu : E*r ≤ 1) (hb : B ∈ evenAlgebra m M a hr) (hs : IsSelfAdjoint B) (hn : ‖B‖ ≤ 1)
+    (data : Residual m hr he B) : BallObservation 12 bump (E*r) (P E) V.Ω B where
+  D := D
+  G := rescale S hr
+  Γ := Γ
+  P := scaledCut P r
+  cut := (m.rescaled hr).cut
+  pos := mul_pos he hr
+  band := radius_cut hr E P
+  family := atRadius m d M a hr hb hs hn
+  initial := atRadius_initial m d M a hr hb hs hn
+  U := measured V P hr E B
+  spatial := (atRadius_spatial m d M a hr he hb hs hn).1
+  kinematics := data.kinematics
+  translations := data.translations
+  vacuum := data.vacuum
+  pieces := data.pieces
+  field := data.field
+  centered := data.centered
+  embed := data.embed
+  left := data.left
+  right := data.right
+  forward := forward (m.rescaled hr) (mul_pos he hr).le hu
+  backward := backward (m.rescaled hr) (mul_pos he hr).le hu
+  time := atRadius_time m d M a hr he.le hu hb hs hn
+
+theorem band_of_residual (m : Units V S P Γ) (d : FullPowerDomain (weight S))
+    (M : PhysicalNet V S Γ) (a : Spacetime) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (hu : E*r ≤ 1) (data : ∀ X ∈ evenAlgebra m M a hr, IsSelfAdjoint X → ‖X‖ ≤ 1 →
+      Nonempty (Residual m hr he X)) :
+    EvenLocalBand 12 bump E r (P E) V.Ω (evenAlgebra m M a hr) := by
+  intro X hx hs hn
+  obtain ⟨k⟩ := data X hx hs hn
+  exact ⟨observation m d M a hr he hu hx hs hn k⟩
+
+/-!
+## Canonical translation, energy and point-form data
+
+Use the actual spectral intervals, with the first interval containing
+the zero mode. No rank assumption is needed at the endpoints.
+-/
+
+def translations (V : Vacuum H) : VacuumTranslations H where
+  U x := V.U (coords x)
+  vac := V.Ω
+  mul x y v := by
+    have h : coords (x+y) = coords x + coords y := rfl
+    rw [h,V.add]
+    rfl
+  isometry x v := by
+    have le (a : Spacetime) (u : H) : ‖V.U a u‖ ≤ ‖u‖ := by
+      simpa only [one_mul] using (V.U a).le_of_opNorm_le (V.contract a) u
+    refine le_antisymm (le _ _) ?_
+    have h := le (-coords x) (V.U (coords x) v)
+    change ‖(V.U (-coords x) * V.U (coords x)) v‖ ≤ _ at h
+    rw [← V.add, neg_add_cancel,V.zero] at h
+    exact h
+  invariant x v := by
+    have h := V.adj (-coords x) V.Ω v
+    rwa [V.fixed,neg_neg,eq_comm] at h
+  unique v h fixed := by
+    have hf (x : Spacetime) : V.U x v = v := fixed ((WithLp.equiv 2 (Fin 4 → ℝ)).symm x)
+    obtain ⟨z,hz⟩ := V.unique v hf
+    rw [hz] at h ⊢
+    rw [inner_smul_right,inner_self_eq_norm_sq_to_K,V.unit] at h
+    simpa using congrArg (fun c : ℂ => c • V.Ω) h
+
+def lower (P : ℝ → H →L[ℂ] H) (n : ℕ) : H →L[ℂ] H :=
+  if n = 0 then 0 else P n
+
+def interval (P : ℝ → H →L[ℂ] H) (n : ℕ) := lower P (n+1) - lower P n
+
+omit [CompleteSpace H] in
+theorem interval_limit (m : Units V S P Γ) (v : D) :
+    Tendsto (fun n => ∑ k ∈ Finset.range n, interval P k (v : H)) atTop (𝓝 (v : H)) := by
+  refine (D3.cut_limit S m.cut v).congr' ?_
+  filter_upwards [eventually_gt_atTop (0:ℕ)] with n hn
+  change P n v = ∑ k ∈ Finset.range n, (lower P (k+1) v - lower P k v)
+  rw [Finset.sum_range_sub (fun k => lower P k v)]
+  simp [lower,hn.ne']
+
+omit [CompleteSpace H] in
+theorem interval_rapid (m : Units V S P Γ) (p : ℕ) (v : D) :
+    BddAbove (Set.range fun j : ℕ => (1+(j:ℝ))^p * ‖interval P j (v : H)‖) := by
+  let A := ‖(S.P 0 ^ p) v‖
+  have a : 0 ≤ A := norm_nonneg _
+  have tail (j : ℕ) : (j:ℝ)^p * ‖(v : H) - P j v‖ ≤ A+A := by
+    refine (m.cut.high_powers (Nat.cast_nonneg j) v p).trans ((norm_sub_le _ _).trans ?_)
+    exact add_le_add le_rfl (m.cut.core_contract (Nat.cast_nonneg j) _)
+  refine ⟨‖v‖ + 2^p*((A+A)+(A+A)),?_⟩
+  rintro _ ⟨j,rfl⟩
+  by_cases hj : j = 0
+  · subst j
+    have v1 : ‖P 1 v‖ ≤ ‖v‖ := m.cut.core_contract (show (0:ℝ) ≤ 1 by norm_num) v
+    simpa [interval, lower] using v1.trans
+      (le_add_of_nonneg_right (show (0:ℝ) ≤ 2^p*((A+A)+(A+A)) by positivity))
+  have t : (j:ℝ)^p * ‖(v : H) - P (↑(j+1:ℕ)) v‖ ≤ A+A :=
+    (mul_le_mul_of_nonneg_right (pow_le_pow_left₀ (by positivity)
+      (show (j:ℝ) ≤ ↑(j+1:ℕ) by simp) p) (norm_nonneg _)).trans (tail (j+1))
+  have b : interval P j (v : H) =
+      ((v : H) - P j v) - ((v : H) - P (↑(j+1:ℕ)) v) := by
+    unfold interval
+    rw [lower,lower,if_neg (Nat.succ_ne_zero _),if_neg hj]
+    change P (↑(j+1:ℕ)) v - P j v = _
+    abel
+  have hi : 1 ≤ (j:ℝ) := by exact_mod_cast Nat.one_le_iff_ne_zero.mpr hj
+  refine le_trans ?_ (le_add_of_nonneg_left (norm_nonneg _))
+  calc
+    _ ≤ (2*(j:ℝ))^p * ‖interval P j (v : H)‖ :=
+      mul_le_mul_of_nonneg_right (pow_le_pow_left₀ (by positivity) (by linarith) p) (norm_nonneg _)
+    _ ≤ _ := by
+      rw [mul_pow,mul_assoc,b]
+      apply mul_le_mul_of_nonneg_left _ (by positivity)
+      exact (mul_le_mul_of_nonneg_left (norm_sub_le _ _) (by positivity)).trans
+        (by rw [mul_add];exact add_le_add (tail j) t)
+
+def pieces (m : Units V S P Γ) : EnergyPieces D H where
+  piece j := (interval P j).toLinearMap.comp D.subtype
+  sep v h := by
+    apply Subtype.ext
+    refine tendsto_nhds_unique (interval_limit m v) (tendsto_const_nhds.congr (fun n => ?_))
+    exact (Finset.sum_eq_zero fun k _ => h k).symm
+  rapid := interval_rapid m
+
+def pair (A : H →L[ℂ] H) : D →ₗ⋆[ℂ] D →ₗ[ℂ] ℂ where
+  toFun u :=
+    { toFun := fun v => ⟪(u : H),A v⟫_ℂ
+      map_add' := by intro x y; simp only [Submodule.coe_add,map_add,inner_add_right]
+      map_smul' := by intro z v; simp only [Submodule.coe_smul_of_tower, map_smul,inner_smul_right,
+        RingHom.id_apply, smul_eq_mul] }
+  map_add' := by
+    intro x y
+    apply LinearMap.ext
+    intro z
+    exact inner_add_left (x : H) (y : H) (A z)
+  map_smul' := by
+    intro c x
+    apply LinearMap.ext
+    intro z
+    exact inner_smul_left (x : H) (A z) c
+
+def point (m : Units V S P Γ) (A : H →L[ℂ] H) : PointForm (pieces m) where
+  read x := pair (V.translate A (coords x))
+  continuous u v := continuous_const.inner ((V.cont A (v : H)).comp coords_cont)
+  m := 0
+  C := ‖A‖
+  nonneg := norm_nonneg _
+  block x _ _ := V.translate A (coords x)
+  growth x _ _ := by
+    rw [pow_zero,mul_one]
+    exact block_norm _ _ _ (V.contract _) (V.contract _)
+  resolve x u v := by
+    let B := V.translate A (coords x)
+    have t := (interval_limit m u).inner (𝕜 := ℂ)
+      ((B.continuous.tendsto _).comp (interval_limit m v))
+    change Tendsto (fun n => ∑ j ∈ Finset.range n, ∑ k ∈ Finset.range n,
+      ⟪interval P j u, B (interval P k v)⟫_ℂ) atTop (𝓝 ⟪(u : H),B v⟫_ℂ)
+    simp only [Function.comp_def,sum_inner] at t
+    simpa only [map_sum, inner_sum] using t
+
+/-- The energy resolution and the cut use the same physical projection. -/
+theorem point_read (m : Units V S P Γ) (he : 0 ≤ e) (A : H →L[ℂ] H)
+    (x : Momentum) (u v : H) :
+    ⟪u,corner V P e A (coords x) v⟫_ℂ =
+      (point m A).read x (m.cut.core he u) (m.cut.core he v) := by
+  change ⟪u,P e (V.translate A (coords x) (P e v))⟫_ℂ = _
+  rw [← m.cut.hermitian e he]
+  rfl
+
+def centered (m : Units V S P Γ) (he : 0 ≤ e) (A : H →L[ℂ] H)
+    (locality : CenteredLocal (translations V) (point m A)) :
+    CenteredBand (translations V) (point m A) (fun x => corner V P e A (coords x)) where
+  field := locality
+  regular := corner_regular m he _
+  left := m.cut.core he
+  right := m.cut.core he
+  realize := point_read m he A
+
+/-- Reduce the remaining field-side input to the local-word condition
+for the actual centered, time-smoothed observable. -/
+def residual (m : Units V S P Γ) {r E : ℝ} (hr : 0 < r) (he : 0 < E)
+    (B : H →L[ℂ] H)
+    (k : BallBand (rescale S hr) (m.rescaled hr).cut (mul_pos he hr) (measured V P hr E B))
+    (w : CenteredLocal (translations (dilate V hr))
+      (point (m.rescaled hr) ((dilate V hr).center (average (dilate V hr) B))))
+    (embed : w.embed = D.subtype) : Residual m hr he B where
+  kinematics := k
+  translations := translations (dilate V hr)
+  vacuum := rfl
+  pieces := pieces (m.rescaled hr)
+  field := point (m.rescaled hr) ((dilate V hr).center (average (dilate V hr) B))
+  centered := centered (m.rescaled hr) (mul_pos he hr).le _ w
+  embed := embed
+  left := rfl
+  right := rfl
+
+variable {Ω : H} {A : StarSubalgebra ℂ (H →L[ℂ] H)} {f : ContDiffBump (0:ℝ)} {L E r : ℝ}
+
+/-- Even the zero member would have to come with a positive band. -/
+theorem band_positive (p : EvenLocalBand L f E r R Ω A) : 0 < E*r := by
+  obtain ⟨w⟩ := p 0 A.zero_mem (by simp [IsSelfAdjoint]) (by simp)
+  exact w.pos
+
+/-- The endpoint only needs observations at arbitrarily small positive
+band widths, not convergence of the observation data. The physical cuts
+and the centered operator are fixed. -/
+theorem zero_endpoint (p : EnergyCut (S.P 0) P)
+    (hf : 4*1*f.rOut ≤ 1) (hn : ‖B‖ ≤ 1)
+    (observed : ∀ δ : ℝ, 0 < δ → ∃ e : ℝ, 0 < e ∧ e * r < δ ∧
+      ∃ M : StarSubalgebra ℂ (H →L[ℂ] H), B ∈ M ∧ EvenLocalBand L f e r (P e) Ω M) :
+    P 0 * (B - ⟪Ω,B Ω⟫_ℂ • (1 : H →L[ℂ] H)) * P 0 = 0 := by
+  obtain ⟨u⟩ := ball_partition
+  let C := 8 * u.cost L f
+  have hc : 0 ≤ C := mul_nonneg (by norm_num) (u.nonneg L f)
+  let X := B - ⟪Ω,B Ω⟫_ℂ • (1 : H →L[ℂ] H)
+  change P 0 * X * P 0 = 0
+  by_contra bad
+  have hp := norm_pos_iff.mpr bad
+  have c1 : 0 < C + 1 := by positivity
+  obtain ⟨e,he,hs,M,hB,h⟩ := observed (min 1 (‖P 0 * X * P 0‖/(C+1))) (by positivity)
+  obtain ⟨h1,h2⟩ := lt_min_iff.mp hs
+  have bound : ‖P e * X * P e‖ ≤ C * (e*r) := h.estimate u hf h1.le hB hn
+  have sm := (lt_div_iff₀ c1).mp h2
+  have low := (D3.zero_compress p he X).trans bound
+  nlinarith [band_positive h]
+
+end XuGap.BallComparison

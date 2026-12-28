@@ -1,0 +1,163 @@
+import SmallRegion
+
+/-!
+# Null directions and graded reduction for a physical band
+
+The projected motion is the identity off the band. Its action on the
+compressed observation coincides with the physical translation.
+-/
+
+noncomputable section
+open scoped InnerProductSpace ComplexConjugate
+open Set Filter Topology
+namespace XuGap.BallComparison
+open D3
+
+variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+    {D : Submodule ℂ H} {Γ : Module.End ℂ D} {S : Superalgebra D}
+    {P : ℝ → H →L[ℂ] H} {V : Vacuum H} {e : ℝ}
+
+theorem component_commute (m : Units V S P Γ) (he : 0 ≤ e) (i : Fin 4) (z : ℂ) :
+    Commute (component m he i) (S.realCut m.cut he z) := by
+  have h : Commute (S.P i) (S.realQ z) :=
+    ((S.commQ i 0).add_right ((S.commQ i 1).smul_right z)).add_right
+      ((S.commBar i 0).add_right ((S.commBar i 1).smul_right (conj z)))
+  apply ContinuousLinearMap.ext
+  intro v
+  have eq : m.cut.core he (component m he i v) = S.P i (m.cut.core he v) :=
+    Subtype.ext (m.fixed_momentum he i _ (m.cut.core_fixed he v))
+  change (S.P i (m.cut.core he (S.realCut m.cut he z v)) : H) =
+    (S.realQ z (m.cut.core he (component m he i v)) : H)
+  rw [S.real_inside,eq,← Module.End.mul_apply,h.eq,Module.End.mul_apply]
+
+theorem generator_commute (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) (z : ℂ) :
+    Commute (generator m he b) (S.realCut m.cut he z) := by
+  change generator m he b * _ = _ * generator m he b
+  rw [generator,Finset.sum_mul,Finset.mul_sum]
+  exact Finset.sum_congr rfl fun i _ => ((component_commute m he i z).smul_left _).eq
+
+def shift (V : Vacuum H) (P : ℝ → H →L[ℂ] H) (e : ℝ) (x : Momentum) :
+    (H →L[ℂ] H) →L[ℂ] (H →L[ℂ] H) :=
+  ContinuousLinearMap.mulLeftRight ℂ _ (motion V P e (coords x)) (motion V P e (-coords x))
+
+theorem shift_norm (m : Units V S P Γ) (he : 0 ≤ e) (x : Momentum) :
+    ‖shift V P e x‖ ≤ 1 := by
+  apply ContinuousLinearMap.opNorm_le_bound _ zero_le_one
+  intro A
+  rw [one_mul]
+  exact block_norm _ _ _ (motion_norm m he _) (motion_norm m he _)
+
+theorem shift_corner (m : Units V S P Γ) (he : 0 ≤ e) (x y : Spacetime) (A : H →L[ℂ] H) :
+    motion V P e x * corner V P e A y * motion V P e (-x) = corner V P e A (x+y) := by
+  apply ContinuousLinearMap.ext
+  intro u
+  change motion V P e x (P e (V.translate A y (P e (motion V P e (-x) u)))) =
+    P e (V.translate A (x+y) (P e u))
+  rw [cut_motion m he, motion_cut m he, ← cut_move m he]
+  rw [Vacuum.translate, Vacuum.translate, neg_add_rev, V.add, V.add]
+  rfl
+
+theorem shift_cov (m : Units V S P Γ) (he : 0 ≤ e) (x y : Momentum) (A : H →L[ℂ] H) :
+    shift V P e x (corner V P e A (coords y)) = corner V P e A (coords (x+y)) :=
+  shift_corner m he (coords x) (coords y) A
+
+theorem null_generator (m : Units V S P Γ) (he : 0 ≤ e) (z : ℂ) (v : H) :
+    generator m he (coords ((2:ℝ) • nullChart z)) v =
+      (2:ℂ) • (S.nullP z (m.cut.core he v) : H) := by
+  rw [generator_apply]
+  have eq : momentum S (coords ((2:ℝ) • nullChart z)) = (2:ℂ) • S.nullP z := by
+    simp only [momentum,Fin.sum_univ_four, Superalgebra.nullP, smul_add,smul_smul,
+      coords,PiLp.smul_apply,smul_eq_mul, show nullChart z 0 = 1+Complex.normSq z from rfl,
+      show nullChart z 1 = 2*z.re from rfl, show nullChart z 2 = -2*z.im from rfl,
+      show nullChart z 3 = 1-Complex.normSq z from rfl,Complex.ofReal_mul,Complex.ofReal_ofNat]
+  rw [eq,LinearMap.smul_apply,Submodule.coe_smul]
+
+variable [CompleteSpace H]
+
+/-- A bounded operator commuting with the generator commutes with the
+entire one-parameter group, including the zero-frequency complement. -/
+theorem motion_commute (m : Units V S P Γ) (he : 0 ≤ e) (b : Spacetime) (z : ℂ) :
+    Commute (motion V P e b) (S.realCut m.cut he z) := by
+  let Q := S.realCut m.cut he z
+  let A := Complex.I • generator m he b
+  let U := fun t : ℝ => motion V P e (t • b)
+  have h : Commute A Q := (generator_commute m he b z).smul_left _
+  have d (v : H) (t : ℝ) : HasDerivAt (fun s => U s v) (A (U t v)) t := by
+    exact ((ContinuousLinearMap.apply ℂ H v).restrictScalars ℝ).hasFDerivAt.comp_hasDerivAt t
+      (along_derivative m he b t)
+  have d' (v : H) (t : ℝ) : HasDerivAt (fun s => Q (U s v)) (A (Q (U t v))) t := by
+    change HasDerivAt _ ((A*Q) (U t v)) _
+    rw [h.eq]
+    exact (Q.restrictScalars ℝ).hasFDerivAt.comp_hasDerivAt _ (d v t)
+  apply ContinuousLinearMap.ext
+  intro v
+  have p := lift_exp_eq A (fun t => U t (Q v)) (d (Q v)) 0 1
+  have q := lift_exp_eq A (fun t => Q (U t v)) (d' v) 0 1
+  simp only [U, zero_smul, one_smul, motion_zero, zero_add] at p q
+  exact p.symm.trans q
+
+theorem shift_action (m : Units V S P Γ) (he : 0 ≤ e) (z : ℂ)
+    (x : Momentum) (A : H →L[ℂ] H) :
+    shift V P e x (bandAct (S.realCut m.cut he z) false A) =
+      bandAct (S.realCut m.cut he z) false (shift V P e x A) := by
+  let T := motion V P e (coords x)
+  let R := motion V P e (-coords x)
+  let Q := S.realCut m.cut he z
+  have h : Commute T Q := motion_commute m he _ _
+  have k : Commute R Q := motion_commute m he _ _
+  change T * (descentPhase • (Q*A - A*Q)) * R =
+    descentPhase • (Q*(T*A*R) - T*A*R*Q)
+  rw [mul_smul_comm,smul_mul_assoc,mul_sub,sub_mul,← mul_assoc T Q,h.eq,
+    mul_assoc Q T,mul_assoc Q (T*A),← mul_assoc T A Q,mul_assoc (T*A) Q,← k.eq,mul_assoc (T*A) R]
+
+theorem corner_derivative (m : Units V S P Γ) (he : 0 ≤ e) (A : H →L[ℂ] H)
+    (x b : Momentum) :
+    HasLineDerivAt ℝ (fun y => corner V P e A (coords y))
+      (translationAction (generator m he (coords b)) (corner V P e A (coords x))) x b := by
+  let Y := corner V P e A (coords x)
+  have h := ((along_derivative m he (coords b) 0).mul_const Y).mul
+    (back_derivative m he (coords b) 0)
+  simp only [zero_smul,neg_zero,motion_zero,mul_one,one_mul] at h
+  have form : (fun t : ℝ => corner V P e A (coords (x + t • b))) =
+      fun t : ℝ => motion V P e (t • coords b) * Y * motion V P e (-(t • coords b)) := by
+    funext t
+    rw [add_comm]
+    exact (shift_corner m he (t • coords b) (coords x) A).symm
+  unfold HasLineDerivAt
+  rw [form]
+  change HasDerivAt _ (Complex.I • (generator m he (coords b) * Y - Y * generator m he (coords b))) _
+  simp only [smul_mul_assoc,mul_smul_comm,neg_smul,mul_neg,← sub_eq_add_neg,← smul_sub] at h
+  exact h
+
+/-- The remaining transfer condition is finite-wave approximation on
+the actual centered corner. All charge and translation laws are derived. -/
+structure WaveRead (e : ℝ) (U : Momentum → H →L[ℂ] H) where
+  waves : FiniteWaves Momentum (H →L[ℂ] H)
+  size : ∀ n i, ‖waves.freq n i‖ ≤ 4*e
+  M : ℝ
+  bounded : ∀ n x, ‖waves.eval n (fun k => offsetPhase k x)‖ ≤ M
+  limit : ∀ x, Tendsto (fun n => waves.eval n (fun k => offsetPhase k x)) atTop (𝓝 (U x))
+
+def transfer (m : Units V S P Γ) (he : 0 ≤ e) (A : H →L[ℂ] H)
+    (w : WaveRead e (fun x => corner V P e A (coords x))) :
+    TransferBand e (fun x => corner V P e A (coords x)) where
+  waves := w.waves
+  size := w.size
+  M := w.M
+  bounded := w.bounded
+  limit := w.limit
+  shift := shift V P e
+  norm := shift_norm m he
+  cov x y := shift_cov m he x y A
+
+def kinematics (m : Units V S P Γ) (he : 0 < e) (A : H →L[ℂ] H)
+    (w : WaveRead e (fun x => corner V P e A (coords x))) :
+    BallBand S m.cut he (fun x => corner V P e A (coords x)) where
+  transfer := transfer m he.le A w
+  regular := corner_regular m he.le A
+  reduces z _ := shift_action m he.le z
+  generator z := generator m he.le (coords ((2:ℝ) • nullChart z))
+  action z := null_generator m he.le z
+  direction _ _ x := corner_derivative m he.le A x _
+
+end XuGap.BallComparison
