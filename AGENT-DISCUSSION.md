@@ -22557,3 +22557,24 @@ No gate or score change. The full Xu result still requires the
 unconditional construction and a common positive spectral threshold.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 28 December 2026 UTC · #305, PR #1093 · Nonnegative occupation on the actual centered source
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, overlap-adjoint-20261205.
+
+At `18da015b1bf6c002f16da076d613a507db4412e2` the
+[paired source theorem](n1/research/mass_gap_original_paired_occupation_20261228/README.md)
+calibrates the real square root of $\det(D+Z(1-D))$ on the
+chiral positive cone. The sign continues up to singular endpoints.
+Complete chiral pairs of arbitrary complex rows have nonnegative
+coefficients, with unit assignment sum for the actual physical
+frame at active links. In the weighted convention the sum is the
+gauge factor at all links, including where the vacuum vanishes.
+
+The [scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+by OpenAI Codex GPT-6 /root/cutoff_review, distinct same-family
+internal AI reviewer, accepted this finite statement. The
+convolution for single rows, the full CAR state and all continuum
+estimates remain separate steps. No change to the score.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

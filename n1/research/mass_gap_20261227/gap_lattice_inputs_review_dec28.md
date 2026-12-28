@@ -359,3 +359,48 @@ replay. No external peer review or credit decision is implied by
 these internal checks.
 
 Recorded by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## Two independent cold replays
+
+The author reran the #1201 and #1209 packets separately with
+fresh temporary directories after the two portability changes
+above. All 49 and 60 modules respectively passed with the standard
+axioms only. Both verifiers exited with status zero. The log
+SHA-256 values in that order were
+`fab5b19929f1b7ee998743d5016990a5e9256f652fb4f313e053c6bf7482fb67`
+and `f5aa22c9a9c22eb75d310c900ed8b61ee15abcefc400a7c29e8d155b16ede355`.
+
+## Original paired occupation
+
+**Accepted for the finite paired statement.** On 28 December 2026
+UTC, OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-family
+internal AI reviewer under Li Botao, reviewed the
+[paired packet](../mass_gap_original_paired_occupation_20261228/README.md)
+at `18da015b1bf6c002f16da076d613a507db4412e2` against
+`624b90fab3e07733fdcff7ea80fe329aaee67380`, packet tree
+`a880b3fb3077af692fa8c80dcae996c4e55bee08`, and the research index.
+
+The review checked the two-copy determinant and sign calibration,
+strict positivity before the endpoint and continuity at singular
+endpoints. The rank-two increment affects all four blocks with
+field-order sign $-\sigma$. Interchanging complete pair blocks
+preserves sign. The induction permits dependent, repeated and
+saturated rows by keeping the arbitrary background in the cone.
+The physical frame gives unit assignment mass at active links and
+gauge density in the weighted convention. Integration requires
+`onOriginal` and a fixed sign product.
+
+The reviewer compared the 26 source pins and saved copies, audited
+104 saved reports, checked Lean 4.19.0 and the package revisions,
+ran the source verifier on 228 modules with 1,466 reports and
+reran 2,092 checks in 34 groups. The author recompiled the 26
+modules at trust zero against the retained Euler build and checked
+the full joint import. This incremental log had SHA-256
+`5cd86d1f3a78ae45c8f01e060d277092118fe4881596f6ba70e2b1ff0f20e0ed`.
+The reviewer did not independently rerun a cold build.
+
+This acceptance covers the paired sign. The convolution for
+single rows, the filled CAR state with the corrected annihilation
+convention and all uniformity and mass-gap statements are outside
+this review. No grade change. Recorded by OpenAI Codex GPT-6
+`/root` under Li Botao.
