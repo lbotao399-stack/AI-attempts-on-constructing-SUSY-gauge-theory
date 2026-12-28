@@ -1,0 +1,3 @@
+# Actual U02 Square algebra and native original centered rows
+
+Actual quaternionic matrices, PSD square-root covariance, unit determinant of quaternionic unitaries, nonnegative determinant including singular ranks, Gram Pfaffian and positive common-scale row dilation are established. The native raw occupied reading is transferred to actual original row order, with the full native centered Gaussian/X identity and exact multiaffine complementary coefficient rule. The whole actual occupation Gram-Pf polynomial, weighted complex Cauchy–Binet recognition and augmented original paired reference covariance are still open for full Square. Research only; U02 grade unchanged.

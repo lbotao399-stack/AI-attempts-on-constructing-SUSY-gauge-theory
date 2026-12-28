@@ -4,8 +4,8 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 71.0,
-      "graded_exact": "71",
+      "graded": 72.5,
+      "graded_exact": "145/2",
       "closed_atomic_weight": 24,
       "atoms": 19,
       "complete_atoms": 5,
@@ -193,19 +193,74 @@
             "H1.A2",
             "H1.B3"
           ],
-          "grade": "1/2",
-          "basis": "Written original smooth-core route and scoped formal ingredients, without a complete native transfer proof.",
-          "remaining": "Derive the required original narrow-box transfer and scalar removal from the declared smooth-core hypotheses.",
+          "grade": "3/4",
+          "basis": "Original Eq.(2) odd spatial locality and arbitrary spectral subprojection bound and Eq.(3) centered even narrow transverse bound on same original compact smooth source are derived with uniform graph/actual local Ward analysis, original cyclic zero-transfer removal and actual cut Y. The arbitrary complex even source splits through its literal conjugate-field/profile formal adjoint into symmetric rows with the same compressed center, and the finite two-Q, two-barQ, four-P primitive row memberships suffice for all spin variations and their squares. Fixed-scale graph regularity from original PointForm and smooth-core D→D is independently reviewed mathematically using complete spectral seminorm topology and Baire UBP. The 6/19 and 5/16 exact source packets were independently replayed at trust zero and merged; independent criterion-specific same-family review explicitly accepts 3/4 under frozen rubric. No C2/boost/Eq4 or actual U1 credit.",
+          "remaining": "Register the actual same-source compact finite primitive generator variation membership and conjugate formal-adjoint roster from declared H1 original upstream physical fields. Complete the fixed-scale spectral Fréchet topology/Baire graph argument in Lean. These remain explicit obligations; full C1 and terminal H1 are open.",
           "evidence": [
             {
-              "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformSeminorm.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "5978239f6b2780549c5a2e840bef46ff2ff9b2b3"
             },
             {
-              "path": "n1/research/mass_gap_formal_20261227/XuGap/BoostOddPoint.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "298827e91a2e09ecf3d9897cf1ea5c374ae39889"
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualPairUniformRegular.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "99811876b86e9ec77be100b8fe2a4fbeffd240ca"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualUniformWardBox.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "cf321e182a1ae6ebcedf2dc13f2414de566ccf93"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualSpatialPairLocal.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "c9277f3ad018d5a82f878b33e00ab36911898830"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalOddSpatial.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "a0c2572f17c076c19e15badd10286cbbca3da4a6"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_original_C1_Eq2_3_20261228/ActualOriginalEvenCentered.lean",
+              "commit": "0ee5ee73fb4268c649f72200e4a9214694dfef8f",
+              "blob_sha": "7cc5d14e11936e85172720e419148ffcc854b104"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteWardRoster.lean",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "79c773f210b373c547b07c4ce833cc1716faae7a"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualFiniteEvenCentered.lean",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "2db0c68e435041f285abcfee0007e6dd9d28d217"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualEvenRealImag.lean",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "53b57a75f883b9314951a8289cf0c3bfb28bbacd"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualOriginalEvenComplex.lean",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "5bd7404026a9e284c6674a0aa9954febdb0af317"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/ActualCompactAdjointRow.lean",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "832f4ae468bc33566d822754eed4d97e5873ad38"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-fixed-scale-primitive-graph-Baire-from-actual-PointForm-dec28.md",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "a5afe63e4f3480396ae0663a5f91d4d2bd489a82"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_C1_complex_finite_roster_20261228/PR1097-H1-C1-original-criterion-three-quarter-signed-945-944-dec28.md",
+              "commit": "5e08aa2a4bb83ac51ad97647f0733fd868fa54c4",
+              "blob_sha": "6cefb0867620c4dfb0c14b056aae159c36eb0adf"
             }
           ],
           "open_dependencies": [

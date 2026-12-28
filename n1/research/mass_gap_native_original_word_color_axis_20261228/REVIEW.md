@@ -1,0 +1,1 @@
+Independent 944ward_math exact source ACCEPT all five frozen modules /32 public declarations. Actual author and root separate trust-zero replay byte-identical with standard axioms. Exact prior closure hashes verified. No full physical hUR transport result or rank/score inferred from this packet.

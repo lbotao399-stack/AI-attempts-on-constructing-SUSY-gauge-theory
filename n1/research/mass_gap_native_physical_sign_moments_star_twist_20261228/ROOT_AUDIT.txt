@@ -1,0 +1,35 @@
+START ActualNativePhysicalSignDefect
+'XuGap.ActualNativePhysicalSignDefect.nativeRate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignDefect.nativeMoment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignDefect.QColor_m0_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignDefect.QColor_m0_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignDefect.QColor_m2_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignDefect.QColor_m2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a466683c918697f04729f4f0eae95237d2d34064c13de52b91c894de98e52111  XuGap/ActualNativePhysicalSignDefect.lean
+START ActualNativeTwistedPath
+'XuGap.ActualNativeTwistedPath.twistedEdge_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twisted_gridPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twisted_gridPath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twistedEdge_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twistedEdge_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twisted_orderTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTwistedPath.twistedEdge_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ae8a7f8471ebe3617934dd74dc5c609f42d2d1a3bfdda05fa4b8fef889998d9e  XuGap/ActualNativeTwistedPath.lean
+START ActualNativeQColorAdjoint
+'XuGap.ActualNativeQColorAdjoint.QOp_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColorAdjoint.spinLift_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQColorAdjoint.QColor_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS d3dcc882a808795f4315b20d663f2c680b4c392884ae5993972fcccf03c36640  XuGap/ActualNativeQColorAdjoint.lean
+START ActualNativeColorMatrix
+'XuGap.ActualNativeColorMatrix.colorBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorBasis_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorBasis_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorBasis_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorMatrix.colorEntry_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS a545321cf03f2af915aaae1dbe9b2206716f6910a76932b420e17537ae244a40  XuGap/ActualNativeColorMatrix.lean

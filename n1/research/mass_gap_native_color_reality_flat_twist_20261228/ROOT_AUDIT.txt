@@ -1,0 +1,40 @@
+START ActualNativeColorReality
+'XuGap.ActualNativeColorReality.colorJ_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorJ_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorJ_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorJ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorJ_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorJReal_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.QColor_spinJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeColorReality.colorLift_spinJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 175abdc481754a82b7c1c7461918aa1b8a8e4c5bb80a55a26c50abe11bcb0238  XuGap/ActualNativeColorReality.lean
+START ActualNativePhysicalSignPath
+'XuGap.ActualNativePhysicalSignPath.colorLiftLM_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.gridPath_colorLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.physicalOrderTransport_color' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.physicalOrderTransport_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.physicalOrderTransport_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.physicalOrderTransport_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePhysicalSignPath.physicalOrderTransport_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS b9b9de35ff937c3952f960760454c21a3fd9adc4f5b7eaa7c7604c9e81af3f16  XuGap/ActualNativePhysicalSignPath.lean
+START ActualNativeFlatTwist
+'XuGap.ActualNativeFlatTwist.axisWrap_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.axisWrap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.axisWrap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFlatTwist.twistFactor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 403aadde49f59c809d870f4e1ca41c99611b0ca5a49c1d8dadeaa63751f7efbc  XuGap/ActualNativeFlatTwist.lean

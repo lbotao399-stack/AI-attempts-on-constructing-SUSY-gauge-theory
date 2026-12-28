@@ -1,0 +1,95 @@
+START ActualU2QuaternionicMatrixAlgebra
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_unitary_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.Jstd_unitary_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.qTransform_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.qTransform_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.qTransform_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.qTransform_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.qTransform_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicMatrixAlgebra.quaternion_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 87e7e4dd2f04cf1ea56e22096e6bbef2fc782a97 4098c6921b8090ad4f7577d7b93a7d7970723f306af542d11838edeeefd4dd90  XuGap/ActualU2QuaternionicMatrixAlgebra.lean
+START ActualU2QuaternionicUnitaryDet
+'XuGap.ActualU2QuaternionicUnitaryDet.qmap_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicUnitaryDet.quaternion_unitary_symplectic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2QuaternionicUnitaryDet.quaternion_unitary_det_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 081ec49d8f8b3009f759678555c91650556d5b59 7a353a0984902c966dd3a52525cca81d437f845d837a4931a616d1bac4800f08  XuGap/ActualU2QuaternionicUnitaryDet.lean
+START ActualU2QuaternionicDetPositive
+'XuGap.ActualU2QuaternionicDetPositive.psd_det_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicDetPositive.quaternionic_det_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 191e86d656d46e3da70333cb4662f3f629ef8835 45ce74c15139842cb6b823530c44f6f2b2f1147e27b0330093c212b28f0522f5  XuGap/ActualU2QuaternionicDetPositive.lean
+START ActualU2QuaternionicGramPf
+'XuGap.ActualU2QuaternionicGramPf.pairPf_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicGramPf.pairPf_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicGramPf.quaternionic_psd_gram_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicGramPf.quaternionic_gram_pf_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2QuaternionicGramPf.quaternionic_gram_pf_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2QuaternionicGramPf.quaternionic_gram_pf_complete_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS b1b7674c5bfa15313f75c89f132b183a581cf846 5c654f203e3c3ef3ae826587be5ef8bb84b4a00c65c5be94f8be93a6a5336821  XuGap/ActualU2QuaternionicGramPf.lean
+START ActualU2PairWordDeletion
+'XuGap.ActualU2PairWordDeletion.coordinate_contract_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.removePair_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.removePair_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.coordinateWord_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.remove_pair_full_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.inverse_pair_full_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2PairWordDeletion.inverse_pair_missing_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3cc9f1ab6d23e7fdcd070ceb98120896f110aa83 2beba9ebeef1634b0ed19355e61f11b60ca450b5c5b765cc5e2eba29950d97d3  XuGap/ActualU2PairWordDeletion.lean
+START ActualU2QuaternionicRowDilation
+'XuGap.ActualU2QuaternionicRowDilation.qRect_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicRowDilation.qRect_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicRowDilation.qRect_real_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicRowDilation.qTransform_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicRowDilation.qTransform_of_rect_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2QuaternionicRowDilation.actual_row_dilation_of_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 5823ecea59a2096abf9e05a79dec4573fa65f2ff 64c9c61aa3216612e32db1584d406aefaaae30b7acbb7100eaaa8857b667d559  XuGap/ActualU2QuaternionicRowDilation.lean
+START ActualU2NativeOccupiedRows
+'XuGap.ActualU2NativeOccupiedRows.gaussian_all_rank_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedRows.raw_native_flat_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedRows.orderedWord_dimension_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedRows.flat_native_matrix_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedRows.original_to_paired_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeOccupiedRows.native_original_raw_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 4f6964a40a6ea0a3261546dcc441f63615cd4d59 303f77444b6fa998beefd8f2f491360965e79bb3be3a4b49d2843f3cdf80324a  XuGap/ActualU2NativeOccupiedRows.lean
+START ActualU2NativeCenteredIdentity
+'XuGap.ActualU2NativeCenteredIdentity.flatten_unflatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2NativeCenteredIdentity.exterior_flatten_unflatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeCenteredIdentity.native_raw_gaussian_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU2NativeCenteredIdentity.native_centered_gaussian_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS fa9c1c0e17db8a3920dd5a31e1e95e960baea7aa 0998bc06024f6ddb5061a96ce662f48b9bae8b5124d040d78a3ed758e70f3380  XuGap/ActualU2NativeCenteredIdentity.lean
+START ActualU2RowDilationScale
+'XuGap.ActualU2RowDilationScale.small_positive_gram_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2RowDilationScale.complete_quaternionic_row_dilation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS d7c6e187fa26440a2bb98466d2dd646f7286d820 c915e393622908c768ef7235e59f48f60d3ec3f9afb5ff1662df5f509e4ea344  XuGap/ActualU2RowDilationScale.lean
+START ActualU2SquareCoefficient
+'XuGap.ActualU2SquareCoefficient.subsetExponent_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SquareCoefficient.complement_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2SquareCoefficient.square_full_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS c648a7bce792da68d8990e30964abae99c5dd0d5 381069988d7a713c79678099fd4531aa318c258f8373e31b52df6d014b72713b  XuGap/ActualU2SquareCoefficient.lean

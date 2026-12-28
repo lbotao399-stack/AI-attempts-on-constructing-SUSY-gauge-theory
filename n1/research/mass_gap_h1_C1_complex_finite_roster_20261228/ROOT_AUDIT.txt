@@ -1,0 +1,26 @@
+START ActualFiniteWardRoster
+'XuGap.actualGradedDiff_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGradedDiff_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalSpin_square_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualLocalVariational_spinSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 11b8e7d0df58d3069fba5d3d297be08d65217b4677307fe3fbf65832232d972f  XuGap/ActualFiniteWardRoster.lean
+START ActualFiniteEvenCentered
+'XuGap.actualFiniteEven_centeredCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f9f4a2d16a9d6b0f1a65f2104bf2987c2c767d7c806d6f5cb54026b1c70bf72c  XuGap/ActualFiniteEvenCentered.lean
+START ActualEvenRealImag
+'XuGap.actualEvenReal_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenImag_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEven_realImag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEven_centerRealImag' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 569d4890fde2012896f81ec7c30e55a98f8c8a7fd247ea07d0692870b6ce67c4  XuGap/ActualEvenRealImag.lean
+START ActualOriginalEvenComplex
+'XuGap.actualOddDiff_smear_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOddDiff_smear_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOddDiff_smear_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalEven_complexCenteredCrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS de2899cfeb4c83070bc2a9ea9a346d44dc3862ac39d23f073f90a4f932a5cdd9  XuGap/ActualOriginalEvenComplex.lean
+START ActualCompactAdjointRow
+'XuGap.actualCompConjugated_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualConjugated_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSmear_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS f4484bcd2ede841e9080686c7f6031f5a02f115160954ba7b8cd089afb632be5  XuGap/ActualCompactAdjointRow.lean
