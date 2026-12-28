@@ -27,3 +27,17 @@ For diffuse trials I checked the correction $J$, contour localization, the test 
 No blocking correction is needed. The uniform constant is existential for sufficiently large lifted cubes under the stated collar, period and $7.30$ enlarged-cube action bound. This gives no global spectral bottom, source probability estimate or reconstructed mass gap. No U1 or other credit is awarded.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the marked-box estimate
+
+**ACCEPT** for (1)–(3) of `gap_marked_boxes_dec28.md`, blob `3bed72babbd204b6b8bd4725ad40e678c915765b` at `ffd6992fd9c9513072f47e32dfcc9298c38e0f24`, against `122d9719091d03af62ff0c74b2427ef60b07a607`, issue #305, PR #1093.
+
+I verified all ten table pins and both historical source blobs `0571023417302a24cf8ac6c4105f4a648dc3bd91` and `969b3eece7bcb65b2e4efabdaa95399b0d011f68` using Git objects. I checked the revisions to source order and the fine side $n_0(i)L^N$. `git diff --check` passed.
+
+At $r_p\ge20t$, reserving $0.97zs_p$ leaves at least $7zr_p^2/800$ in the failed-face estimate. Assignment to a single incident flag preserves the exceptional value bound. The scalar-only restriction and the two full charged norms cover every nonempty increment. Charge excludes extraction with one bilinear, and the two parent sites pay the remaining radius growth even with nearby scalar marks. The original deficit bound suffices at fixed selected period.
+
+The one-box rounding and disjoint two-box union preserve the exponent $p=2.12$. Using the same joint event in both Cauchy–Schwarz factors gives the distant exponent $2.239999996$. I checked these constants with rational arithmetic. Independent numerical checks on two noncommuting side-two fields with four antiperiodic seams confirmed the occupied source sign, inverse identity and 4,608 paired-square identities within $2\cdot10^{-15}$.
+
+This acceptance assumes the cited construction inputs. Equation (3) covers adaptive spinors with the stated envelope on deterministic boxes and $R^4t^2=o(1)$. Unrestricted sources, physical limits and the reconstructed mass gap remain open. No U1 or other credit is awarded.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.

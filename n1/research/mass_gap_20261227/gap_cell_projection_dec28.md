@@ -4,7 +4,9 @@
 
 Li Botao, operator. OpenAI Codex GPT-6 /root. Adjoint overlap,
 D01.2 for Xu U1. Input ffd6992fd9c9513072f47e32dfcc9298c38e0f24. Research in this
-directory. No grade change.
+directory. [Exact checks](check_gap_cell_projection_dec28.py)
+cover the rational margins, matrix identities and path counts.
+No grade change.
 
 **Result.** At the fixed selected physical period, the contribution
 from eliminating the directions orthogonal to the cell averages
@@ -58,15 +60,15 @@ $Q$, which determine a vector since $H>0$ on $\ker Q$.
 
 For an arbitrary measurable row, written as a column, require
 $$
-                 |f_i|\le a^2 P_0(x)                             \tag{2}
+                 |f_i|\le a^2 p_0(x)                             \tag{2}
 $$
 at every fine slot for a fixed polynomial. Additional randomness is
 allowed with the same gauge marginal. There are constants $c_0,c_1>0$ and
-polynomial $P_1$, independent of cutoff and $0<\delta\le1$, such that
+a polynomial $p_1$, independent of cutoff and $0<\delta\le1$, such that
 $$
  \mathbb E_0\|E_q C^{-1/2}G f\|^2
  \ \le c_0 q^2 h^4\,\mathbb E_0\|f\|^2
-                   +P_1(x)(a^{2.12}+q^2 e^{-c_1 x^{0.52}}).                              \tag{3}
+                   +p_1(x)(a^{2.12}+q^2 e^{-c_1 x^{0.52}}).                  \tag{3}
 $$
 The expectation is only in the probability law. The marked
 upper estimates that justify it retain the undivided singular
@@ -117,7 +119,7 @@ estimate only. The original startup threshold remains $t$ of Boxes.
 Let $P_1$ be $P$ restricted to nonbad cells, $P_0'$ its restriction
 to cells neither bad nor exceptional. They are orthogonal projections
 since $P$ acts by cells. We use $P_0'$ to distinguish this projection
-from the polynomial in (2). Write $G_i$ for the compressed inverse
+from the polynomial $p_0$ in (2). Write $G_i$ for the compressed inverse
 as in (1) with $P_1$ or $P_0'$ in place of $P$. The following
 estimates hold on the full admitted collar for sufficiently large $x$,
 even if the full $H$ has a kernel:
@@ -152,7 +154,8 @@ The same calculation applies to $W$. Hence
 $$
  \langle v,Wv\rangle+\sum_\alpha\|\chi_\alpha v\|_4^2
         \le C_4\big(\|Dv\|^2+R^{-2}\|v\|^2\big).                  \tag{6}
-$$
+$
+
 ## 3. Mean-zero estimates on the two ranges
 
 On a cell with no internal chord above $u$, pass to the root frame
@@ -285,7 +288,7 @@ In particular there is a direct bound
 $$
  \mathbb E_0\|E_q C^{1/2}(f-f_{\rm av})\|^2
  \le C_{14}q^2h^4\mathbb E_0\|f\|^2+
-   P_2(x)(a^{2.12}+q^2 e^{-c_1x^{0.52}}).                       \tag{11}
+   p_2(x)(a^{2.12}+q^2 e^{-c_1x^{0.52}}).                       \tag{11}
 $$
 The $g_b$ term uses Boxes (3) before projection, and the $G_1$
 term uses the two estimates following (9). Equivalently one can use
