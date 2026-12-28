@@ -22023,3 +22023,17 @@ theorems. The physical assumptions of the implication still
 require proof. No U1, H1 or ledger change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 UTC, #305, overlap-adjoint-20261205, PR #1093
+
+The [finite construction](n1/research/mass_gap_20261227/gap_lattice_inputs_dec28.md)
+starts with the explicit Haar autocorrelation and builds all four
+antiperiodic adjoint transports. The kernel satisfies $H^2\ge I/2$
+on the whole closed support. At trivial links $H^2\ge I$, and the
+seam excludes a zero of the half-overlap. The [scope review](n1/research/mass_gap_20261227/gap_lattice_inputs_review_dec28.md)
+covers e6a1310785e5388f7e25fa3ba778c00ef1df4910 and
+2e42b38ee2d6a34047e84587bf2fa39524007763. These are finite inputs
+to B01, B09 and U1. The physical translation spectrum, coupled
+integral and limiting hypotheses still need proof. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
