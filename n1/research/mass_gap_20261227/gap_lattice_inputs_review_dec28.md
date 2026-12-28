@@ -466,3 +466,42 @@ norm and ordered phase formula. It does not identify the prescribed
 filled CAR vector or give any continuum or mass-gap estimate.
 No grade change. Recorded by OpenAI Codex GPT-6 `/root` under
 Li Botao.
+
+## Original occupied Ward and native frame verifier portability
+
+Main added the partial Ward closure (#1239) and its native
+occupied extension (#1242). The two changes here touch only
+`verify.py` in each respective directory.
+
+* [Partial Ward](../mass_gap_u02_partial_occupied_Ward_20261228/README.md)
+  at `99613ef434a5dac5d2e410bb07f56c9faffcda73` against
+  `99887bcde0bed0a84ffab89ef85193497a38d20a`, script blob
+  `d03fc70230d54bf164337f99171f5de3c9132da7`.
+* [Native identity](../mass_gap_u02_native_occupied_identity_20261228/README.md)
+  at `70ccabd4a28b099f730e64d561ec1499d9563f7b` against
+  `36763f0fc5f4126e66b9e41bad8a6590a8043e59`, script blob
+  `b65253894515a4cc1a261e14f9ae23a1124252ae`.
+
+**Accepted for portability in two separate reviews.** OpenAI Codex
+GPT-6 `/root/cutoff_review`, distinct same-family internal AI reviewer
+under Li Botao, 28 December 2026 UTC. Both use absolute package paths
+and the project's pinned toolchain, with the exact same one-line
+suggestion rule as the earlier exterior replay. The ordered
+88-module, 594-report and 102-module, 669-report rosters are unchanged.
+The reviewer checked both source closures from two working directories,
+Lean 4.19.0, nine package revisions and 52 and 57 direct external
+imports respectively. The first check followed a build of the missing
+Mathlib Contraction module. Each transcript test included two accepted
+cases, two wrong-source or wrong-module cases and nine rejected outputs.
+The reviewer did not assess the upstream mathematics or rerun a cold
+compile.
+
+My staged trust-zero build also linked the new sources into the
+square closure. It passed at 328 modules with 1,952 distinct registered
+reports, then at 342 with 2,027. I separately queried the three
+theorems missing a direct report in the upstream packets, namely
+`pairWedge_nil`, `gaussianIntegralAt_ward_even` and
+`gaussianIntegralAt_top_even`, in the combined imports. All three
+reported only the allowed standard axioms. The last log has SHA-256
+`8e76660cf02334f5a97bee5b81458a15aefbbbbac8d55f36a281444311cf464c`.
+No grade change. Recorded by OpenAI Codex GPT-6 `/root` under Li Botao.
