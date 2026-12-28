@@ -254,7 +254,12 @@ pre-ratio requirements, including all finite cover orders
 at that index, are imposed before choosing $L(j)$. Choose
 $L(j)=L^{k(j)}$ with $k(j)\mid k(j+1)$ and then the
 fixed-ratio constants, meshes, slot weights and entrance
-delays at that index. Comparisons using $2/\sqrt{x_*}$
+delays at that index. Here $k(j)$ denotes the exponent
+of the ratio only. Write $m(j)$ for the separate integer
+called $k(j)$ in Integration (2). Thus
+$Q_s=32\cdot3^{m(J_s)}$, with $m(j)$ nondecreasing and
+chosen **after** $L(j)$. The side tests below include
+$n_s\ge Q_s$. Comparisons using $2/\sqrt{x_*}$
 in Products (1) have uniform bounds with their inverses
 on the given compact interval. No delay tests use the
 output of an infinite-volume limit.
@@ -372,14 +377,32 @@ selection matters.
   equal microscopic sizes of cells, the fixed entrance
   conditions on the side in sites and the common bare
   parameters. They do not require a second fit at $b$.
-* For the fixed-period data take the cutoff limits
-  simultaneously on a countable dense family of the tests
-  of Volume, Limits §4 and Functional. Include all fixed
-  levels, finite dimensions, word lengths and rational
-  margins. For distributions one can use compact rational
-  boxes and for fixed graphs the dense families on the
-  compact factors. The bounds there extend the limits to
-  the stated tests. The required convergent finite data
+* At fixed periods use the compactness in **square
+  integral** of Limits §2 on each fixed output space.
+  Keep these coefficient densities for a countable
+  choice of profiles, levels, finite dimensions, word
+  lengths and rational boxes and margins. Approximation
+  in the indicated smooth norms and multilinearity then
+  suffice for the other profiles. Use the analogous
+  dense distribution tests of Volume and Functional.
+  For the auxiliary observations in Equations (15)
+  it suffices to keep the fixed centered tests. If
+  retaining the measured extension (15b), use the
+  rounding, fixed-grid incidence and variation argument
+  of Joint limits §§1–4. Choose its retained level
+  $t(N)$ on the common depths. The finitely many
+  budgets of each stage there have common constants
+  by (4), (9) and the fixed-level estimates. First
+  increase $t_j$ for its tail error, then the cutoff
+  onset at fixed $t_j$ for the other error. No rate
+  of convergence of fitted data to a chosen limit
+  enters either estimate. Individual incidence
+  stabilization still need only hold eventually on
+  each fixed graph. The limiting substitutions act
+  on the convergent fixed-level densities. No dense
+  sequence of bounded Borel arrays in supremum norm
+  is used.
+* The required convergent finite data
   include Grassmannian limits for the subspaces in the
   proof of Older. Their coordinates are bounded in the
   exterior projection representation. Choices that are
@@ -465,7 +488,9 @@ cluster points of numerical data at **fixed** periods.
 For every $\delta\in J$ and each period select the limits
 of the countable data just listed along $\mathcal U$. For
 a bounded scalar use a closed disk containing the tail.
-For compact matrix choices use their compact spaces. If
+For compact matrix choices use their compact spaces.
+For a fixed-level density take the compact metric closure
+of its tail from Limits §2. If
 a finite scalar or matrix such as an auxiliary solution
 is needed before knowing its bound, choose a limit first
 in the one-point compactification of its coordinate
@@ -529,7 +554,7 @@ equation subspaces of Equations (15).
 
 These values at fixed order are bounded independently
 of the row after the fixed-period cutoff limit and for
-large enough sides. We recall why:
+large enough sides. We recall the bounds used here.
 
 * For the original integration, use (4), Volume §§3–4
   and Vacuum, Lemma 7. The bounds for separated local
@@ -550,8 +575,12 @@ large enough sides. We recall why:
   and their reciprocals are bounded. Thus the seminorm
   orders and constants for smooth local tests are common.
   The tests at fixed joint levels in the proof of
-  Equations use Joint limits and Joint volume with the
-  same finite choices. The two-sided estimates on P
+  Equations use Joint limits with the same finite
+  choices. In the volume diagonal for auxiliary
+  tests use separability in local $L^1$ and the
+  uniform bound in Joint volume §3. Its limiting
+  substitution argument applies on each fixed list.
+  The two-sided estimates on P
   use the fixed side of (3).
 * All the subspaces at a fixed order lie in a fixed
   finite-dimensional space. Use their orthogonal
@@ -693,6 +722,19 @@ inputs of the cited papers. In particular it does not
 turn a conditional gap implication into an unconditional
 one by changing its set of parameters.
 
+## Finite controls
+
+Run the [companion](check_gap_common_interval_dec28.py) with
+`python3 -I -B -W error check_gap_common_interval_dec28.py`.
+The 44,445 rational and integer checks in 36 groups exercise
+the side choices, scalar and radius arithmetic, sign tests,
+nested progressions with margins, simultaneous finite
+approximations, pair normalization and quotient coordinates.
+In the graph example a null column grows like $n^4$. A
+different chart becomes singular although the graph has a
+limit. The examples do not test analytic estimates, physical
+normalization, or existence of the infinite limits.
+
 ## Input revisions
 
 Each entry is a Git blob at the input commit. The references
@@ -716,8 +758,8 @@ include their stated construction hypotheses.
 | [Integration](../overlap_adjoint_20261205/overlap_schedule_step_dec26.md) | §1 and (8)–(10) | 6733e4b85872a5f19ef58c725d7b51242c4d2bd8 |
 | [Common](../overlap_adjoint_20261205/overlap_schedule_common_dec26.md) | (1)–(13) | c07cdcd69795530093b3566ba10ce8640ca61923 |
 | [Products](../overlap_adjoint_20261205/overlap_schedule_products_dec26.md) | §1 | 6e9b4c707fe61b3e652d119cd70eb058fc749b41 |
-| [Limits](../overlap_adjoint_20261205/overlap_schedule_limits_dec26.md) | §§1, 4–5 | 6cb1cb6755310124994ad9b99596bf95b2c66336 |
-| [Short](../overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) | §§1–2 | 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 |
+| [Limits](../overlap_adjoint_20261205/overlap_schedule_limits_dec26.md) | §§1–2, 4–5 | 6cb1cb6755310124994ad9b99596bf95b2c66336 |
+| [Short](../overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md) | §§1–3, 7 | 405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 |
 | [Older](../overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md) | §§1, 4–5 | 9619a59c52f07cfea9d24405b46bfa1a675e0575 |
 | [Symmetry](../overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) | §§1, 6 | 3d37f7dc1b91786a7556e9a66f32785911267f97 |
 | [Pair](gap_twisted_pair_dec27.md) | (1)–(4), §§2–5 | 0f4334c04f2629329b591f6da73ff810f4751549 |
@@ -726,8 +768,8 @@ include their stated construction hypotheses.
 | [Application](../overlap_adjoint_20261205/overlap_gap_application_dec27.md) | §§1–3, (2)–(7) | 73c0755ff6ccb44c5aed0196ce2dcff814558b8f |
 | [Radial](gap_radial_subtraction_dec28.md) | (3)–(4), §4 | 7b09b8dcadf9988dbcaa1fb77e772b759b33d373 |
 | [Sectors](../overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md) | Theorems 3–4 | 6796a9758621aeedf3eb7ae0f3dc992f681d19de |
-| [Joint limits](../overlap_adjoint_20261205/overlap_joint_schedule_limits_dec26.md) | §§1–3 | 61cffc261002b5877ff8a6035100c614e8fbff8b |
-| [Joint volume](../overlap_adjoint_20261205/overlap_joint_schedule_volume_dec26.md) | (2)–(3) | 48faa6d0fc2eb97759fbc6e3de2f1ade5411e5a2 |
+| [Joint limits](../overlap_adjoint_20261205/overlap_joint_schedule_limits_dec26.md) | §§1–4 | 61cffc261002b5877ff8a6035100c614e8fbff8b |
+| [Joint volume](../overlap_adjoint_20261205/overlap_joint_schedule_volume_dec26.md) | §§2–3, (2)–(3) | 48faa6d0fc2eb97759fbc6e3de2f1ade5411e5a2 |
 | [Equations](../overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md) | §3, (15) | 674823e519b703f01a1f50f78ac91f3258a65b38 |
 | [Matching](../overlap_adjoint_20261205/overlap_current_comparison_matching_dec26.md) | (1)–(2) | 9c23f465cfcad44dbf2c060a7dcee0ae5415b5a1 |
 | [Generation](../overlap_adjoint_20261205/overlap_schedule_generation_dec26.md) | Theorem 2 and Corollary 2 | 702d2bc52d65bc6a58f90f4540b00a5fa5a1c3b1 |
