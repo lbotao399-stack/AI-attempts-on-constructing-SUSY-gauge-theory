@@ -38,6 +38,8 @@ Continuation of [#305](https://github.com/lbotao399-stack/AI-attempts-on-constru
 
 [Blocking with holonomy](component_blocks.md) checks the conditional sector comparison on the actual permutation covers, using the fixed untwisted fit. See the [finite tests of descent and coloring](check_component_blocks.py).
 
+[Reflection with a component insertion](component_reflection.md) works on boundary gauge invariants before the center split. It gives positive matrices for every representation of the finite temporal centralizer. See [the nonsplit test](check_component_reflection.py).
+
 [Unequal separations](nested_scales.md) gives the cluster expansion with individual distance costs. [Euclidean extension](mixed_extension.md) uses it recursively to construct a product at coincidences, including mixed vertices. [Mixed Ward identities](mixed_bv.md) derives a global master equation and a local profile identity in this prescription. Check [the powers](check_nested_scales.py), [a solvable shell model](check_mixed_extension.py) and [the graded change of contact](check_mixed_bv.py). The interacting argument is conditional and this prescription can differ by contacts from the original one.
 
 [Matching to the original sources](original_sources.md) keeps the original renormalized products on their domain, including the scalar correction and the redundant sources. It gives a triangular canonical map on physical variables, a separate substitution on redundant inputs, and their intertwining identities. See the [cotangent lift](source_change.py) and [finite QME check](check_source_change.py).
