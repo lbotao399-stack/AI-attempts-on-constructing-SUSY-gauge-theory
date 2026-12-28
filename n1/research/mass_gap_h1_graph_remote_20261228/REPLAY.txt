@@ -1,0 +1,11 @@
+ActualFieldGraphEffect.lean: 6 declarations checked
+ActualDoublePowerCore.lean: 7 declarations checked
+ActualDoubleEnergyRegular.lean: 3 declarations checked
+ActualGraphEffectResolvent.lean: 2 declarations checked
+ActualDoubleRemote.lean: 4 declarations checked
+ActualGraphRemotePreserves.lean: 2 declarations checked
+ActualCoreResolventAllPositive.lean: 2 declarations checked
+ActualGraphEffectRemoteStable.lean: 1 declarations checked
+ActualEnergyTranslationGenerator.lean: 2 declarations checked
+ActualAverageGraphStable.lean: 1 declaration checked
+PASS 30 new actual separate-import trust-zero declarations against 245 previously audited declarations, standard axioms only.

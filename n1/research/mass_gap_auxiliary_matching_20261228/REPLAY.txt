@@ -1,0 +1,6 @@
+ActualAuxiliaryMatching.lean: 6 declarations checked
+ActualAuxiliaryComparison.lean: 2 declarations checked
+ActualAuxiliaryScalarSum.lean: 2 declarations checked
+ActualAuxiliaryPatch.lean: 4 declarations checked
+ActualAuxiliaryPositive.lean: 2 declarations checked
+PASS 16 actual separate-import trust-zero declarations, standard axioms only.
