@@ -1,0 +1,10 @@
+Root strict separate-import replay, pinned Lean 4.19.0/Mathlib, --trust=0, all 11 new declarations standard axioms, exit 0 across three successive actual packets. Old ActualMeasurementZeroTail 2 also replayed unchanged.
+ActualSmoothedGraphShift 2
+ActualShellTimeAverage 1
+ActualMovingAverage 1
+ActualMovingEffectSquare 1
+ActualBroadWeight 2
+ActualEffectShellTail 1
+ActualMeasurementBound 1
+ActualEffectFieldRead 2
+Independent mathematical source ACCEPT for each stated scope; native physical Eq15 and D4 density/strict gap not inferred.

@@ -1,0 +1,8 @@
+Root independent actual separate imports, pinned Lean 4.19.0/Mathlib, trust zero; EXIT 0 all 21 audited declarations, standard axioms only.
+ActualNativeSupportedKernel 2
+ActualNativeSobolev 3
+ActualNativeInverseSum 12
+ActualNativeUniformSup 1
+ActualNativeSupLocalization 1
+ActualNativePairSlots 2
+Independent mathematical ACCEPT: exact finite shell measure and raw sup, residual size only with true native gap and sampled D; original source dynamical conditions remain.

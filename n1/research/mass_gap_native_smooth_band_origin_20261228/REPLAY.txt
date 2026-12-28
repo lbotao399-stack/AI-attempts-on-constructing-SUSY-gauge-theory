@@ -1,0 +1,8 @@
+Root independent actual separate imports, Lean 4.19.0 pinned Mathlib, trust zero, all 48 new declarations standard axioms only, EXIT 0.
+NativeSmoothBandDirichlet947 4
+NativeSmoothBandRegular947 12
+NativeSmoothBandPrincipal947 13
+NativeSmoothBandNonprincipal947 8
+NativeSmoothBandFilled947 6
+NativeSmoothBandOrigin947 5
+Independent mathematical scope ACCEPT actual odd-M regular numerator/denominator, filled value and +iγ/2 slope. Actual complex inversion and curved reference not inferred.

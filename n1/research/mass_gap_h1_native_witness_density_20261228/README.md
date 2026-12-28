@@ -1,0 +1,9 @@
+# Xu-gap native witness, test-column density and actual D4 contradiction
+
+Research-only. ActualOriginalEffectShape derives the original positive true-cut bound and broad-weight family from one normalized profile, the literal F/G graph and original native square average. The native matrix witness with positive eventual bound is converted to the actual nonzero low-band vector output by the true P1/auxiliary2 strict sandwich, not a postulated limiting nonzero vector.
+
+ActualOriginalLocalPair keeps the original full native F/G source blocks and norms, carried adjoint, graph and same sourceAverage. Test-column linearity descends through exact native source blocks/embedding continuity and cut exhaustion. Every prescribed forbidden native test block at auxiliary input2 being zero implies the whole actual test column is zero. The Hilbert orthogonal complement lemma reduces the selected vector's local support approximation to scalar uniqueness. The actual conditional density theorem then gives the full right-output norm approximation on that same P1 vector, without requiring cyclicity or uniform operator-norm Reeh–Schlieder.
+
+ActualNativePointContradiction combines the exact native nonzero matrix witness, original positive graph Eq15, actual local Ward support and the full-vector approximation in Eq20: the actual D4 compression estimate then contradicts the witness. The scalar uniqueness and forbidden-frequency source zero premises are still explicit, not proved by this wrapper. The companion analytic note shows a mathematical ordinary holomorphic semigroup route to scalar uniqueness from actual covariance, Schwartz continuity and time-frequency transfer; the full formal source/analytic port has not yet been compiled.
+
+No H1/U1 or score change. Seven modules, 17 new root checked declarations, 422 prior exact source pins, trust-zero Lean 4.19.0 with pinned Mathlib. Independent mathematical review ACCEPT in the stated conditional scope.

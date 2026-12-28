@@ -1,0 +1,10 @@
+Root actual independent separate imports, pinned Mathlib Lean 4.19.0 --trust=0, all 27 new audited declarations standard axioms only, exit 0.
+ActualMagneticGraphInverse 7
+ActualMagneticGraphProjector 5
+ActualMagneticGraphBound 5
+ActualMagneticBlockFlatten 7
+ActualMagneticGraphClosure 1
+ActualMagneticBlockAdjoint 2
+Independent source ACCEPT both-sided inverse, true graph projection and symmetric weighted bound/orthonormal-star flattening; actual stationary smallness remains premise.
+
+Standalone reproducibility rerun: exact proof source files unchanged; the checker resolves unqualified #print axioms names by their explicit pinned source namespace, then compares the full qualified declaration names exactly. Full clean-overlay verifier replay passed with standard axioms only.

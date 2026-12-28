@@ -1,0 +1,14 @@
+Root independent actual separate-import replay, Lean 4.19.0 pinned Mathlib, --trust=0. Two successive actual source packets, EXIT 0, all 43 prints standard axioms only.
+NativeGridStencilCommute947 3
+NativeCovariantPathTaylor947 3
+NativeOverlapGradientSymbol947 4
+NativeFourier947 8
+NativeGridKernelDerivative947 4
+NativeCovariantEdgeTaylor947 3
+NativeFourierParseval947 3
+NativeOverlapSpinSymbol947 4
+NativeFourierInverse947 2
+NativeFourierGradient947 6
+NativeFreeOverlapGradient947 2
+NativeSchurRowCol947 1
+Independent mathematical scope ACCEPT: actual finite periodic flat comparator, not covariant/AP seam, smooth graph M>1 or global native transfer.
