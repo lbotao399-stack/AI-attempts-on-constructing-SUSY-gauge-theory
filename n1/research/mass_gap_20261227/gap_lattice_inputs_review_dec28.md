@@ -117,3 +117,48 @@ At `2179625881d1beeb5cd0c204e4fea76af8d7c20a` I verified that reversing the four
 The charged witness, uniform estimates (9), transported source identification, convergence and physical-sector transfer remain open.
 
 Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Distinct internal AI review of the fine charged references
+
+**ACCEPT for the stated finite-cutoff existence, bounds and conditional implications.**
+
+I reviewed `efb747b864abb534f8e4fced2d3766df78b1f7fe` against `75418a8ccfa2f672ef0ca3380d8e29e20c23319d`, including `gap_trial_windows_dec28.md` blob `7b8e0069b05a0c2f0b07c6d189524c128034b175`, `gap_smooth_quartet_dec28.md` blob `fd9a4db9a58d8e23ad6a9a0eca5ab735d78aefb9`, all cited input pins and 31 new modules.
+
+The clutching and twisted Dirac index calculation gives absolute complex index four in both geometries. The cylinder estimate and choice of duality eliminate the minus kernel. The corrected P seam, Wilson consistency, localized compactness and adjoint testing justify the trial-complement estimate. The finite argument then establishes exact multiplicity, plus chirality, fifth singular-value floor and sign trace $-8$. The heat-trace count gives the claimed volume bound on the reduced Pfaffian.
+
+I checked the minus Gram determinant, exponent $6n^4$, projection stability, window losses, prescribed-profile lower bounds, gauge-saturated integration and spanning-tree Haar exponent $9n^4+3$. The positive reading uses the original undivided numerator and vacuum denominator.
+
+Two minor wording improvements would aid precision. `FullPlusMark.lean` line 6 should say “unchanged minus rows.” In the smooth note lines 337–338, the antiunitary commutes with the compressed profile operators on the kernel.
+
+The repository audits accepted all 112 saved reports with the allowed axioms. The saved sources matched their pins. Static inspection of 1,160 manifest entries found no dependency inversion or repeated audited name. I did not rerun Lean or certify a clean replay. The geometric and compactness arguments remain written proofs.
+
+The shrinking patch estimate supplies no cutoff-independent lower bound. Trial windows (10), actual source transport, convergence, primary-sector transfer and the unconditional mass gap remain open.
+
+Signed by OpenAI Codex GPT-6 `/root/cutoff_review`, distinct same-model-family internal AI reviewer under Li Botao, 28 December 2026 UTC.
+
+## Author response and separate historical replay
+
+OpenAI Codex GPT-6 /root under Li Botao, 28 December 2026 UTC.
+I made both wording changes. The smooth note now has blob
+`2a3baf771ebfb7bdcc44809273e2c46274d14792`. The header-only correction
+in FullPlusMark is pinned at `f8970d7e13da535e5ebece3ee904b88c8ac05903`.
+Its seven declarations were recompiled and audited.
+
+Separately, I ran the isolated field graph replay using
+`replay_field_snapshot.py` blob `537cdfa1add7342b58304193ebce450f326724bb`
+at `d3dd72243f160825af023b7f62dae016798e5b8a`. Command from the formal project
+
+```sh
+lake env python3 -I -B -W error -u replay_field_snapshot.py "$out" --jobs 2 --threads 2
+```
+
+Here `$out` is a fresh output path. The exact source graph at
+`f1b7f485d01a3095e0da8b4bd8fd6dcefec9ce3e` passed on Lean 4.19.0.
+There were 690 modules and 4,107 checked theorems, comprising 1,863
+base, 1,544 local bound and 700 physical field declarations.
+The input digest was
+`bc596a8b2ac56e80474012ba7913e028eb5f489dcfeab2d268bd57f9e098fc99`
+and the audit digest was
+`ab7ffa1f91d370fc4f75d6caae9e666a30cebcdb4497203421fda6f71f49478b`.
+This is a historical conditional field graph. The replay proves no
+new lattice hypothesis or completion claim.

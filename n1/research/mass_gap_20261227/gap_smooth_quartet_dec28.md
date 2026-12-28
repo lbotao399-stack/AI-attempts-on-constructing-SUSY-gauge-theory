@@ -334,8 +334,8 @@ $$
 for fixed positive $\lambda_f,\lambda_g$ and all sufficiently large
 $n$. In detail $(K_n A_n)^*(K_n A_n)\to1$ and each weighted
 matrix differs from $A_n^* f A_n$ or $A_n^* g A_n$ by $O(a)$.
-The range is the whole kernel. The two restrictions commute with
-the antiunitary on that kernel. In Pair (3) the eigenvalues of
+The range is the whole kernel. The two compressed profile operators
+commute with the antiunitary on that kernel. In Pair (3) the eigenvalues of
 $(\tau H_f)1-H_f$ interchange the two eigenvalues on quaternionic
 lines, with $\tau$ half complex trace. Hence the mixed coefficient
 is at least $2\lambda_f\lambda_g R_{D_n}$. The positivity of a trace

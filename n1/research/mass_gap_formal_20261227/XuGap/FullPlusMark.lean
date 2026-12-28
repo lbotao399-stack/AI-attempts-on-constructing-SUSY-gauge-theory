@@ -3,7 +3,7 @@ import XuGap.FourDifference
 import XuGap.ReducedPfaffian
 
 /-!
-# The full plus mark and the unchanged minus columns
+# The full plus mark and the unchanged minus rows
 
 Its pencil always has the filled determinant when the complete
 kernel is plus. Its unchanged rows determine the ordinary nullity.
