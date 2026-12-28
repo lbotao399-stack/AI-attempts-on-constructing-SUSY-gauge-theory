@@ -2,7 +2,437 @@
 
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [H1 and U1 diagnostics](../mass_gap_h1_u1_progress_20261228/SCORE.md) · [Verified source list](sources.json) · [Replay](REPLAY.md)
 
-Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
+Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
+
+## Replaying against the continuum theorem
+
+The [continuum result](../mass_gap_formal_20261227/XuGap/ContinuumGap.lean)
+entered the parent library in [#1358](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1358).
+This replay loads the expanded `XuGap` module under its original name.
+It includes all 429 additional modules and preserves their public
+declarations. The earlier 296 modules of this supplement compile
+unchanged. See [REPLAY](REPLAY.md) for the pinned input graph.
+
+## Countably covered shear orbits
+
+[CountableOrbitGap](CountableOrbitGap.lean) uses two conditions on the
+action reconstructed by the chart. Equal spin matrices act identically,
+and the upper shear orbit of each field lies in a countable union of
+finite-dimensional subspaces. The spaces need not be invariant and can
+depend on the field. [CountableShears](CountableShears.lean) proves the
+equivalence with the original diagonal orbit condition.
+
+There are two uses of the Baire category theorem. First,
+[ActionBound](ActionBound.lean) covers the physical group by closed sets
+on which the energy seminorms have common bounds. On the interior of
+one such set, [graph interpolation](GraphInterpolation.lean) turns
+Hilbert continuity into continuity for each measured field. Translation
+of this neighborhood gives [continuity everywhere](ActionGraph.lean).
+[ShearQuotient](ShearQuotient.lean) then descends the measurement to
+the complex parameter without assuming a continuous choice of lifts.
+
+Second, the image of a finite-dimensional space in the product of
+scalar measurements is closed. [CountableTranslate](CountableTranslate.lean)
+finds an open set of parameters whose images lie in one such space.
+A basis of the local span stays there under all sufficiently small
+translations. Subdivision gives the whole shear orbit, and
+[OrbitPivot](OrbitPivot.lean) gives a finite span for the full action.
+
+## Finite spans and continuity of the action
+
+[FiniteOrbitGap](FiniteOrbitGap.lean) replaces the polynomial test by
+three conditions on the measured action. The action factors through
+the spin matrices, each field lies in a finite-dimensional
+invariant subspace, and every algebraic linear functional is continuous
+along its upper shear orbit. The subspaces can depend on the field.
+[FiniteRestriction](FiniteRestriction.lean) passes to continuous
+operators on each such subspace. [FiniteShears](FiniteShears.lean)
+proves the equivalence.
+
+For a real one-parameter subgroup, an average on a short interval
+is invertible. Translating the interval gives a derivative from its
+two endpoints. Conjugation by a diagonal matrix doubles the parameter.
+The derivative is therefore conjugate to twice itself. In finite
+dimension its nonzero powers cannot give infinitely many distinct
+eigenvalues for conjugation. The exponential series truncates.
+Combining the real and imaginary shear lines yields the polynomial in
+$z,\bar z$ used by [ShearGap](ShearGap.lean).
+
+## Polynomial action on one shear
+
+[ShearGap](ShearGap.lean) only tests the orbit expansion on the
+upper unipotent subgroup. For each field the action at a lift of
+$U(z)$ must be a finite sum of fixed fields with coefficients
+$z^a\bar z^b$. The same coefficients must work for every lift of
+that matrix. In particular, $z=0$ tests the kernel of the spin map.
+
+[ShearEquivalence](ShearEquivalence.lean) proves equivalence with
+the diagonal condition in [ThreeTransformGap](ThreeTransformGap.lean).
+For the forward implication the lower shear comes from conjugation.
+[SpinPivot](SpinPivot.lean) factors a matrix on a chart where a
+first-column entry is nonzero. Clearing the chart denominators
+gives polynomial identities that hold even at the missing points.
+For first column $(a,c)$, the three squared moduli of $a,c,a+c$
+suffice. [PivotCover](PivotCover.lean) recovers the mixed products
+using their quadratic equation and applies the determinant identity.
+[SpinGluing](SpinGluing.lean) then gives a global polynomial in matrix
+entries and their conjugates. Conversely one can restrict that
+polynomial to $U(z)$ term by term.
+
+## Measurements at three group elements
+
+[ThreeTransformGap](ThreeTransformGap.lean) uses three lifts and
+fourteen field equalities. At all three lifts check the four axial
+entries. At the first two also check the reference field $B_*$.
+Each equality is an identity of matrix elements for all test vectors
+in the core. The three [matrix conditions](AxialGeneration.lean) are
+
+1. $\operatorname{diag}(t,t^{-1})$ with $t=\exp(1+\pi i\sqrt{2})$.
+2. The upper shear with parameter one.
+3. Any determinant-one matrix sending the first basis vector to the second.
+
+[SpinFrequency](SpinFrequency.lean) separates the weights $t^a\bar t^b$
+for all integer pairs. Under the polynomial orbit hypothesis,
+[finite interpolation](WeightInterpolation.lean) recovers the entire
+diagonal law from that one element, with no bound shared by different
+fields. [Conjugating the shear](UpperSpin.lean) gives the upper
+triangular subgroup. The third lift supplies the other matrix chart.
+[ThreeTransforms](ThreeTransforms.lean) proves equivalence with the
+full axial law and the character on the reference line.
+
+## Scalar invariance from the axial measurements
+
+[AxialScalarGap](AxialScalarGap.lean) derives the scalar law on the
+same chart. [ScalarColumn](ScalarColumn.lean) uses the polar relation
+and determinant one to transport the first descendant.
+Chirality and the mixed bracket then set every derivative of
+$A(g)s-s$ to zero. Grading and the fixed vacuum make this difference
+even and centered.
+
+[StationaryPoint](StationaryPoint.lean) proves that an even,
+centered field with zero derivatives vanishes on every energy
+band. The argument uses the absence of a constant in the translated
+centered field, which follows from locality and cyclicity.
+[StationaryZero](StationaryZero.lean) passes through the actual
+compact tests to the original field space. This proves
+[scalar invariance](ScalarMotion.lean) without assuming a
+separate scalar transformation rule.
+
+## Recovering the quartic from one line
+
+[CharacterGap](CharacterGap.lean) takes the field $B_*$ and its
+character on the stabilizer of the first spinor line. If $g e_0=t e_0$,
+the required factor on the field is $\overline{t}^4$.
+[LineCharacter](LineCharacter.lean) proves both directions between
+this test and existence of a covariant quartic with the prescribed
+value, under the point-label and diagonal hypotheses.
+[LineTensor](LineTensor.lean) proves uniqueness.
+
+The two [charts](SpinCharts.lean) use first columns $(1,z)$ and
+$(z,1)$. On their overlap, the field values satisfy
+$h(z)=\overline z^4 k(1/z)$.
+[Coefficient uniqueness](ChartUnique.lean) and the
+[degree bound](ChartDegree.lean) eliminate all positive holomorphic
+degrees and conjugate degrees above four.
+[ChartPole](ChartPole.lean) identifies the fourth coefficient with
+$k(0)$. [HighestTensor](HighestTensor.lean) thus recovers the value
+on the missing line as well, including the zero-field case.
+
+## Diagonal matrix elements suffice
+
+[DiagonalGap](DiagonalGap.lean) needs a polynomial for each diagonal
+matrix element of each field. Its degree and the list of spin entries
+may depend on the vector as well as the field. The number of point
+fields can be infinite.
+
+For fixed $v$, [SpinTables](SpinTables.lean) gives countably many
+possible finite lists, each spanning a closed subspace of the
+function space on the group. The [smooth graph](SmoothGraph.lean)
+records each weighted sequence of energy bands. It is a closed
+subspace of a complete metrizable space, maps onto the physical
+domain and makes the point forms [continuous](GraphContinuity.lean).
+
+By [Baire category](QuadraticCover.lean), one of the lists works
+on an open set. Subtracting twice the value at the center from the
+sum of the values at two opposite displacements recovers a nonzero
+multiple of the diagonal form on any given vector.
+[Polarization](DiagonalSpan.lean) then handles every off-diagonal
+pair, including for a non-Hermitian field.
+[UniformOrbit](UniformOrbit.lean) obtains one finite list per field
+and proves the converse restriction.
+
+## Constructing the spin multiplet on the measured field space
+
+[PointLabelGap](PointLabelGap.lean) is a specialization with explicit
+coverage and separation conditions. It uses the following properties.
+
+* The compact test slots have their indicated grading.
+  For each parity, vanishing on all compact tests forces vanishing
+  of that slot on all the original real tests
+  ([slotDetection](ChartOrigin.lean)).
+* Every field label at the origin is represented by the sum of
+  the two point slots of some field in $V$
+  ([pointLabels](PointLabels.lean)).
+  The Lorentz transformations of the point fields have finite
+  polynomial expansions in the spin matrix entries and their
+  conjugates, tested by scalar matrix elements.
+* The central element acts by the physical grading. The current,
+  reference tensor, scalar and physical supercharges obey the
+  stated transformation laws.
+
+[Detection](PointDetect.lean) gives uniqueness, and the finite
+mixing already in the sector supplies existence of the transformed
+field. [PointAction](PointAction.lean) turns this into an action.
+The same coverage yields compact generator coverage, including the
+support condition. [PointBrackets](PointBrackets.lean),
+[SpinEntries](SpinEntries.lean) and [PointCharges](PointCharges.lean)
+transport both charges from the Hilbert space through the compact
+smears. [PointCenter](PointCenter.lean) recovers parity.
+[ScalarOrbit](ScalarOrbit.lean) lifts polynomial coefficients using
+a left inverse of the injective point evaluation.
+[ObservedSpin](ObservedSpin.lean) assembles the multiplet.
+
+These hypotheses need separate justification for a given sector.
+The earlier versions remain available without this specialization.
+
+## Adjoint identities on the measured currents
+
+[CurrentMeasurementGap](CurrentMeasurementGap.lean) needs no dagger
+operation on the whole space of unsmeared fields. It retains
+`C.realTests`, the condition that the imaginary part of a real compact
+test acts by zero. The two versions accept Ward locality or its
+derivation from compact generator coverage.
+
+The [mixed identity](MixedPair.lean) supplies the two relations for
+`StressPair` directly. For the reality of a stress reading, work on
+the original common domain, separately for each real smear.
+[CurrentDomain](CurrentDomain.lean) transports adjoint pairings through
+the derivatives and graded descendants. The reversal sign in the
+mixed current cancels the conjugation of the imaginary stress
+coefficient. [StressDomain](StressDomain.lean) and
+[TensorDomain](TensorDomain.lean) compare the two matrix elements
+through the metric trace correction and both Cartesian changes of
+basis.
+
+[PairReading](PairReading.lean) restricts the pair to the countable
+family and verifies reality on compact tests.
+[PairedRoot](PairedRoot.lean) and [PairedFifth](PairedFifth.lean)
+use these two identities in the gradient argument.
+[CurrentCircles](CurrentCircles.lean) uses the zero auxiliary map
+only in closing the countable family. It makes no assertion that
+the zero map implements adjoints.
+
+## The rotation chart from spin kinematics
+
+[SpinMeasurementGap](SpinMeasurementGap.lean) supplies the cap lift
+internally. The [measurable difference argument](MeasuredDifferences.lean)
+covers the range of the observation by countably many open sets.
+One preimage has positive Haar measure. On its difference set a
+continuous pairing stays close to its value at the identity.
+
+[Apply this to the spin columns](SpinContinuity.lean) and the inverse
+action on a fixed spinor. This gives continuity of each orbit.
+[PhysicalCap](PhysicalCap.lean) recovers the four real momentum
+coordinates from the dual spin symbol, then uses the existing rotation
+chart for the same action. The measurable spin action, its dual
+identity and the topological group hypotheses remain in force.
+
+## One fixed charge profile on vacuum words
+
+[WeakChargeGap](WeakChargeGap.lean) uses one fixed time bump and one
+family of spatial cutoffs. For a compact generator \(A\), direction \(j\)
+and two finite vacuum words, [weakNormalization](WeakNormalization.lean)
+asks for arbitrarily large radii at which the matrix element of
+\(i[T^{j0}(\chi_R h),A]\) is arbitrarily close to the corresponding
+matrix element of \(i[P^j,A]\). The radius may depend on the pair and
+tolerance. An ordinary weak limit suffices.
+
+[Localizing the generator](LocalStressTest.lean) and
+[changing the window](OrdinaryWindow.lean) give
+[eventual constancy](OrdinaryStable.lean) by compact conservation and
+locality, before identifying the constant. The
+[common-domain pairing for momentum](GeneratorPair.lean) comes from the
+mixed supercharge relation. [Vacuum words](WordMatrix.lean) detect
+equality by cyclicity and the two domain adjoints, also for
+[the commutators](ProbePair.lean). This identifies the constant and
+gives [equivalence to the full normalization](FixedNormalization.lean)
+under `testParity C`. The value of that constant still needs physical
+input.
+
+## Building the stress system from its normalization
+
+[OrdinaryGap](OrdinaryGap.lean) replaces the supplied stress system in
+[the two FZ criteria](FZTensors.lean) by `ordinaryStress C κ`. For each
+compact generator, all sufficiently large radii must give
+\([T^{j0}(\varphi h)-P^j,A]=0\). Here \(h\) has unit integral and vanishes
+outside \([-r,r]\), and the spatial function is one through \(2r\) and zero
+from \(3r\) on. The threshold can depend on the generator.
+
+[PhysicalStress](PhysicalStress.lean) fills in the other fields of the
+structure. [Comparing the projections](NativeProjection.lean) uses skew
+symmetry to reconcile the two trace conventions. The real test tensor
+carries the weight \(-s_i s_j s_k\), with \(s_i\) the metric sign. It
+[remains fixed by projection](SignedTests.lean), so the [transpose
+calculation](ProjectionRead.lean) removes the projection after pairing.
+[The axial three-form](AxialThree.lean) includes the two raised indices
+and both signs from the volume contraction. With the [volume
+identity](DualVolume.lean), [integration by parts](RawIdentity.lean)
+and [the sum over the tests](TestedIdentity.lean), this gives the
+complete hook identity with coefficient `D1.coeff true κ`. The argument
+does not fix the overall translation charge.
+
+This step brings 61 more existing sources into the replay, including
+the declaration-free `XuGap` import file. The file has an empty name list.
+All public declarations in this supplement are checked again through
+the single entry module.
+
+## Conservation on the original smooth domain
+
+[The current calculation](CurrentBalance.lean) uses the ordered and conjugate FZ constraints, the mixed anticommutator and commuting derivatives. The divergence of the symmetric block is the gradient of its spin trace. [Restoring the metric term](CurrentConserved.lean) cancels that gradient. [Changing to real indices](CurrentCartesian.lean) gives the signed divergence. This part adapts the common-domain FZ calculation in #1185 to the native Pauli conventions. The proof imports the fixed native modules directly and has no dependency on the other PR.
+
+For a real compact test, define its reading by [adding the two parity samples](ChartDensity.lean). On every finite band [the translation derivative](FieldAxis.lean) follows from the original motion. [Integration by parts](FieldParts.lean) moves it to the compact test. [Equality on the common domain](CornerDetection.lean) follows by removing the output cutoff first, then using the domain adjoint to remove the input cutoff. There is no assertion of a bounded extension of the unsmeared field.
+
+The [measured stress](TestedConservation.lean) raises both real indices. Its divergence on compact tests vanishes. [Locality](ChartLocality.lean) follows for each even component even when its label was assigned the other parity, since the corresponding test operator must then vanish. [The residual integral](MeasuredStress.lean) reduces to a single ordinary charge profile. The value of that ordinary charge still requires a normalization law.
+
+## Constructing the measured FZ tensor
+
+[The FZ version](FZTensors.lean) constructs the stress tensor, its hook labels, the matching equality and the real readings in the original multiplet. The two entry points keep the choice between Ward locality and generation by compact chart samples. They use the same physical scalar and [the same collision data](PhysicalTensors.lean).
+
+For $x=(a,b)$ and $y=(c,d)$ let $P(x,y)=Q_c\bar Q_d J_{ab}-\partial_{cd}J_{ab}$. Write
+$$
+S(x,y)=\frac{P(x,y)+P(y,x)}{2i\kappa},\qquad
+\chi=-[S(00,11)-S(01,10)-S(10,01)+S(11,00)] .
+$$
+[The physical stress](CurrentStress.lean) is $S+g\chi$. The mixed block alone would omit its metric correction. [Conjugation](CurrentReality.lean) gives a minus sign on $P$, which cancels the sign on the imaginary coefficient. [Evenness](EvenStress.lean) identifies the appropriate parity sample. [The resulting hook component](StressLabels.lean) is independent of the allowed choice of imaginary phase.
+
+A symmetric field reading need not have a literally fixed conjugate index. [Compact real tests](RealRead.lean) detect symmetry at the origin. [The new involution](RealIndices.lean) fixes just these real readings, retains the other partners and preserves all words and cyclicity. [The change of indices](MeasuredSplit.lean) takes place after obtaining the transfer split, so no collision or locality hypothesis is silently moved to a new labelling. The physical stress-system laws for the resulting stress label are still inputs to these two statements.
+
+## From the collision tensors to Ward locality
+
+The [collision-tensor theorem](WardTensors.lean) takes the inputs of `SpinMultiplet.gap_of_collision_tensors` except for `OperatorLocality`. Its route through [the laboratory rays](WardLaboratory.lean) and [the original physical circles](WardCircles.lean) keeps the two basis measurements on each ray and uses the same original Hilbert space throughout.
+
+A [second theorem](GeneratedTensors.lean) derives `WardLocality` under a generation condition. For each compactly supported test $f$ and each physical label, [coverage](TestCoverage.lean) asks that the smeared operator belong to the complex span of chart samples with support inside $\operatorname{tsupp} f$. The coefficients and the contributing tests can depend on the smeared operator. Surjectivity of $(p,v)\mapsto C.\mathrm{label}(p,v)$ suffices. Coverage is an extra condition for this route.
+
+Here is why the support restriction matters. [Tensor statistics](ChartParity.lean) identify the effect of the central spin rotation on each compact sample. Apply the projection
+$$
+X\longmapsto \tfrac12\bigl(X+(-1)^p\Gamma X\Gamma\bigr)
+$$
+to the finite expression before taking the supercharge bracket. It keeps the required parity without enlarging the region. [The chiral calculation](ChartBracket.lean) uses the two original descent laws and their phase to express the real charge action by samples of the opposite parity. [Ward locality](ChartWard.lean) follows by finite linearity. No choice of a dual label for these samples enters this argument.
+
+Both statements remain conditional on the physical stress system and its matching, the scalar data with nonzero vacuum root, the shared collision data and the radial Wilson estimates for each direction.
+
+## The odd estimate from Ward locality
+
+[The estimate for the original physical circles](WardCircles.lean) needs only `WardLocality` for the local approximation step. [The operator estimate](RatioOdd.lean) derives `fineOdd`. In particular the proof no longer takes `OperatorLocality`, a uniform bound on the two enlarged input columns, or a sharp annular estimate as an additional assumption.
+
+Fix a support radius $R>0$, the localization radius, the growth degree and its coefficient. Choose the time bump and the leading constant now. For any scale $e$ and $0<s\leq1$, take $1+n\geq1/s$. The [cone estimate](RatioCrop.lean) sends the original energy band $Ee$ into $(1+n)e$ under the adapted boost at $\tau=sE$. The [longitudinal bound](RatioTime.lean) controls the time frequency of the pushed test independently of $s$ and $e$. This justifies the same inverse time average for every choice.
+
+The [box estimate](RatioPrice.lean) combines a spatial volume proportional to $e^{-3}$ with a Fourier volume proportional to $(\tau e)^3/\tau$. The square root costs one power of $\tau$. The [return to the original shell](RatioShell.lean) contributes $\tau^{5/2}$, giving a bound $B(sE)^{7/2}$. The threshold for $E$ may depend on the chosen enlargement and the field. The leading constant $B$ is fixed before either is chosen.
+
+The resulting gap theorem still assumes physical circles, the field and stress identities, a nonzero root and the stated kinematic, label and ordinary-charge hypotheses.
+
+## A uniform constant for the two input columns
+
+[The crop estimate](JointBox.lean#L27) applies to any odd slice that admits simultaneous local polynomial approximations and satisfies a polynomial energy bound. The two smoothed columns act on inputs up to $(1+n)e$. Their outputs need no cutoff. For every fixed nonnegative integer $n$, the estimate holds for all sufficiently narrow transverse rectangles. It has the **same leading constant for every $n$**. The width threshold may depend on $n$ and the slice.
+
+The [shell table](InputTable.lean) and [simultaneous approximation](JointClosure.lean) keep the original operator and its adjoint together. A local polynomial approximates both columns to error at most one in input operator norm. Its action on the vacuum can therefore be controlled by [the lowest energy band](JointVacuum.lean) independently of the larger input band. The polynomial may depend on that band. The [locality estimate](JointEstimate.lean#L38) absorbs its remaining error by shrinking the transverse width only after the polynomial has been fixed. This step uses the compact generator Ward identity.
+
+For localization radius $r/e$ and time bump $b$, the squared norm is bounded by the constant `inputCost` times the squared input norm, the volume of the spatial ball of radius $6(r+b_{\rm out})/e$ and $\int |g|^2$. The result allows the input band to be chosen after a transfer ratio has been fixed. The transfer test in [the next reduction](RefinedSlices.lean#L21) still requires the boost geometry and removal of the time average.
+
+## Reduction to an odd field on one energy scale
+
+[The reduction](RefinedGap.lean#L49) starts with the original physical circles and the other hypotheses in the fixed-radius theorem. It replaces both profile estimates by [one odd estimate](RefinedSlices.lean#L21). On a coherent odd slice of boost weight $5/2$ the requested bound is
+$$
+\|\operatorname{shellRead}(d,sE,D_E)\|\le B(sE)^{7/2}.
+$$
+The test $d$, its support bound, the localization radius and the polynomial growth constants determine $B$. For each admissible pair of slices, each energy scale and each fixed $0<s\le1$, the bound need only hold for sufficiently small $E$. The threshold can depend on all of these choices.
+
+The [bracket estimate](RefinedBracket.lean) combines two odd bounds after division on a transfer patch. [The even estimate](RefinedSlices.lean#L51) costs $4B E^3s^{5/2}$ and works on all the physical scales with the same constant. [The endpoint](RefinedPrimitive.lean) uses the unit scale. On a [radial line](RefinedRadial.lean#L37) the energy argument becomes $e^t E$. The fourth power from the field rescaling then leaves the integrable factor $e^{-t}$. The limit is taken at fixed $t$ and $s$ before applying the excess argument below. This reduction still requires the odd estimate.
+
+## A fixed-radius criterion on the matched fields
+
+The [physical profile theorem](PhysicalProfiles.lean#L35) uses the same chart, hooks, stress labels and vacuum root as the gradient theorem below. For each unit spatial direction the [circle condition](ProfileCircle.lean#L28) supplies one linear primitive, the centered scalar, the physical line frames and the matching identity. On each compact test away from the characteristic hyperplane it adds two bounds on the even fields.
+
+* The local term $B$ has a tested norm bounded by $K E^3s^{5/2}$ for each fixed $0<s\le1$ at sufficiently small energy.
+* For the actual separated term $M$, the [radial bound](FixedIntegral.lean#L18) is
+  $$
+  \|M(E,s,t)\|\le K E^3s^{5/2}\exp(-t)
+  $$
+  at each fixed $0<s\le1$ and $t>0$, for sufficiently small energy. The constant is common to all such pairs. The threshold can depend on both parameters.
+
+The [integral proof](FixedIntegral.lean#L22) takes the positive part of the excess over the target after dividing by $E^3$. At fixed $s$, the coarse estimate already in the line frame gives an integrable majorant independent of $E$. The integrated excess tends to zero, so it eventually costs at most $s^{5/2}$. The [matching argument](FixedMatch.lean#L29) gains the missing $E^{1/2}$ from the charge and [bounds the far endpoint](FixedEndpoint.lean#L22). The [reflection argument](ReverseSharp.lean#L63) gives the second orientation from the same data.
+
+These steps isolate the two sharper estimates on physical fields. The physical profile theorem still assumes both bounds.
+
+## From gradients to both curls
+
+The [fixed-gradient theorem](GradientGap.lean#L46) derives the sharp annular bounds for the two current curls from estimates on the gradient remainders. For a unit spatial direction $w$, take one linear primitive $K$ on the whole orthogonal spin circle. For each admissible spinor and transfer test, the difference $D(E,s)$ between the rooted shell and the directional gradient must satisfy
+
+$$
+\exists B\ge0,\quad\forall s\in(0,1],\quad
+\exists E_0(s)>0,\quad
+0<E<E_0(s)\ \Longrightarrow\
+\|D(E,s)\|\le B E^{7/2}s^{5/2}.
+$$
+
+The [definition](FixedSpin.lean#L32) fixes $K$ before choosing the spinor or test. The cost $B$ may depend on both. The threshold may also depend on $s$. This order of choices allows a later application to limits at a fixed relative transfer.
+
+The [submodule of remainders](FixedRadius.lean#L17) is closed under smoothing by a fixed multiplier. In its quotient the [inverse of the root factor](FixedSmooth.lean#L28) gives an exact gradient on each circle. [Eliminating that gradient](FixedSpin.lean#L54) leaves a remainder of the displayed size. The curl multiplies it by $isE$, adding one to each exponent. [The two hook identities](FixedProfile.lean#L32) give the required profiles on the original ring and its reflection. The proof first bounds the actual normalized norms and only then takes the limsup.
+
+This route retains both original rooted gradient hypotheses, the fixed-radius bounds for the two gradient remainders, and the physical and stress inputs listed below.
+
+## The two current curls
+
+For each chirality and each fixed spinor $z$, let $X$ be the current curl in the original multiplet chart. Write $R_G(E,t)$ for its transfer measurement with the single ring $G$ defined below, at energy $E$ and relative radius $0<t\le 1$. The [curl criterion](CurlCore.lean#L31) proves
+
+$$
+\|X(E)\|=o(E^{9/2})
+\quad\Longleftrightarrow\quad
+\exists K\ge0,\ \forall t\in(0,1],\
+\limsup_{E\downarrow0}\frac{\|R_G(E,t)\|}{E^{9/2}}\le Kt^{7/2}.
+$$
+
+The chart has axial covariance. The sector satisfies Ward locality. The two rooted gradient identities use a nonzero root and its reflected partner. Under these assumptions the proof supplies the coarse bound with $t^{3/2}$, the vanishing central piece and vacuum decay. The constant in the display may depend on $z$ and the chirality.
+
+1. [The shell calculation](OddComponent.lean) uses the rooted identities on the original and reflected circles. [The vacuum estimate](ShellVacuum.lean) first controls just the timelike projection. The chart's local spectrum puts the curl vacuum column inside that projection. [Transfer reversal](ForwardProfile.lean) permits the use of this forward column.
+2. [The criterion on a countable space](CurlCriterion.lean) uses the local spectrum and the vanishing low-frequency tail. Passing through a small word core preserves both physical columns and labels. This removes the countability condition on the original space.
+3. An extra factor $\sqrt E$ from a supercharge gives [order-five decay of each Cartesian component](FifthCurl.lean#L60). The maximum is over a finite set. [The gap theorem](CurlGap.lean#L54) combines this decay with the existing outer tail and stress argument. It concludes $HP(e)=0$, a one-dimensional vacuum band, and $p=0$ or $p_0^2-\|\mathbf p\|^2\ge e^2$ on the joint support, for a common $e>0$.
+
+The final implication uses the displayed sharp bound on both curls, the chart and gradient hypotheses, the dagger and stress identities, field matching, self-conjugate labels and the ordinary stress system. This step does not construct an instance of those physical data.
+
+## A single annular profile in the original energy units
+
+For $\frac32\le d\le6$, [`profile_iff`](ProfileLimit.lean#L38) proves a necessary and sufficient condition for $\|A(E)\|=o(E^d)$. Here $A(E)$ denotes one original point field compressed at energy $E$. The assumptions are Ward locality, $\|A(E)^*\Omega\|=o(E^d)$, and the two coarse bounds below. These hypotheses matter for the forward implication from a sharp annular bound to decay of the full operator.
+
+Write $R(g,b,s)$ for [the transfer measurement](TransferUnits.lean#L16) of the original orbit of $A(b)$ with symbol $g(k/s)$. Let $L$ be the smooth low-frequency cutoff and $G(k)=L(k)-L(4k)$ as [below](#deriving-the-two-bounds-from-annular-tests). The [coarse assumptions](CoarseShift.lean#L16) for $0<b\le 1/8$ and $0<t\le1$ are
+$$
+ \lim_{k\to\infty}R(L,b,4^{-k}b)=0,\qquad
+ \|R(G,b,tb)\|\le C b^d t^{3/2}.
+$$
+The first limit is in operator norm at fixed $b$. A common $C$ bounds all $b,t$. The [sharp condition](RelativeRings.lean#L19) is that one $D\ge0$ works for all $0<t\le1$ in
+$$
+ \limsup_{E\downarrow0}\frac{\|R(G,E,tE)\|}{E^d}\le D t^{d-1}.
+$$
+The limit superior is taken separately at each $t$. The proof [bounds its argument](RelativeRings.lean#L23) first. This is important for the real-valued limsup in Lean.
+
+To recover all required outer energies, set $E=e_i n$ and $t=s/n$. [Rescaling](RelativeScale.lean#L32) gives the bound $K n s^{d-1}$ after division by $e_i^d$ for every fixed $s>0$ and positive integer $n$, eventually in $i$. Values $s/n>1$ follow from the coarse envelope. [Convolution at the same radius](SameRadius.lean#L34) bounds the divided multiplier by a constant times this same reading. At small scales $(r^2)^{d-1}\le r$ for $0<r\le1$. At large scales $s^{d-1}\le s^5$ for $s\ge1$. These are the two endpoints of the stated range of $d$. This [supplies both sharp bounds](OneProfile.lean#L29) for the argument below.
+
+Conversely, the full little-o estimate gives the sharp condition with $D=0$ by the fixed kernel norm bound. The [finite-family result](ProfileLimit.lean#L46) uses the same $d$ and permits the constants to vary by component. Establishing the estimates for the physical theory remains open.
+
+## A variable normalization exponent
+
+For any fixed real $d\ge 0$, [`rate_tensor`](RateTensor.lean#L56) gives the simultaneous estimate
+$$
+    \max_j \|A_j(E)\|\le\delta E^d
+$$
+for all sufficiently small $E>0$ and each $\delta>0$. It suffices to assume `WardLocality` and the following two conditions for each label.
+
+* [`RateVacuum`](RateAverage.lean#L19) requires $\|A_j(E)^*\Omega\|/E^d\to0$ as $E\downarrow0$.
+* [`RateRings`](RateTensor.lean#L20) uses the three tests and the two groups of annular estimates [below](#deriving-the-two-bounds-from-annular-tests). Use $e_i^{-d}A_j(e_i n)$ in the orbit, retaining the same right hand sides. In particular the large-scale factor is still $s^5$. Its power comes from the six integrations by parts and summability.
+
+The proof [rescales the compact test](RateTest.lean#L16) to $e_i^{4-d}f(e_i x)$. The scalar relating this to the fifth-order test need not be bounded as $i\to\infty$. The argument identifies the [actual smear](RateIdentify.lean) at each scale and applies the [vacuum estimate](RateAverage.lean#L23) with the new normalization. The coarse estimate at height one [controls the low bands](RateGrowth.lean#L39). The original point form controls the high bands. A natural number greater than $d$ absorbs the remaining polynomial growth. Finally, [nesting the compressions](RateSpread.lean) costs at most $2^d$ between consecutive dyadic energies. This proves the [ordinary one-field limit](RateTensor.lean#L41) and gives the maximum bound by finite intersection.
+
+The fifth-order result below also provides alternative entry points when a point bound or a smear bound is already known.
 
 ## From one physical field to ordinary small energies
 
@@ -18,9 +448,38 @@ The threshold applies to every component at once. None of the labels needs to be
 $$
   \left\|P_{e_i n}\,\operatorname{smear}(a_j,f_i)\,P_{e_i n}\right\|\le A_f(1+n).
 $$
-The threshold in $i$ may depend on $f$, the label and $n$. The same $A_f$ works for every $n$ at a given label. This bound is a separate physical input. Polynomial growth of the point field alone gives no such step in this argument.
+The threshold in $i$ may depend on $f$, the label and $n$. The same $A_f$ works for every $n$ at a given label. One can supply this bound directly or derive it by the annular argument below. Polynomial growth of the point field alone gives no such step in this argument.
 
 [`square_tensor`](SquareTensor.lean#L46) also accepts a weaker selection condition. For each strictly increasing sequence of dyadic indices one may choose a single ultrafilter containing the tails of the index set. It must work for all the tests and integers for this label. The displayed bound then need only hold on a member of that ultrafilter, which may vary with $f,n$. [`regular_tensor`](RegularTensor.lean#L33) remains available with a direct bound on the two native rows.
+
+### Deriving the two bounds from annular tests
+
+[`ring_tensor`](RingTensor.lean#L40) gives the same conclusion from Ward locality, conjugate vacuum decay and [`FieldRings`](RingTensor.lean#L19) for the original fields. It derives both the fifth-power bound and the equal-cutoff bound. Here are the precise annular hypotheses, including the condition at transfer zero.
+
+Fix a label and let $n=4^p$ with $p$ a nonnegative integer. Use [the orbit](MovingRings.lean#L15) of the original square $e_i^{-5} A_j(e_i n)$ under translations by $x/e_i$. Write $R_i(g,s)$ for its [transfer measurement](../mass_gap_formal_20261227/XuGap/BoostPatch.lean#L31) with symbol $g(k/s)$, suppressing $n$ in the notation. Take the [smooth cutoff](../mass_gap_formal_20261227/XuGap/TransferBand.lean#L18) $L$ equal to one through radius four and zero from radius eight. Set
+$$
+    G(k)=L(k)-L(4k),\qquad
+    D(k)=G(k)\bigg/\sum_{\mu=0}^3 k_\mu^6 .
+$$
+The quotient extends by zero around the origin. Only these three fixed profiles enter the following estimates.
+
+1. [Sharp bounds](RingBounds.lean#L16). One $C\ge0$ works for every $n$. For each fixed scale and $n$ the corresponding bound holds for all sufficiently large $i$.
+$$
+\begin{aligned}
+  \|R_i(G,r^2)\| &\le C(1+n)r &&(0<r\le1),\\
+  \|R_i(D,s)\| &\le C(1+n)s^5 &&(s\ge1).
+\end{aligned}
+$$
+2. [Control at the center](CenterDecay.lean#L20). For each $n$ there is $B_n\ge0$ such that, for all sufficiently large $i$, one has both
+$$
+   \lim_{k\to\infty} R_i(L,4^{-k})=0,\qquad
+   \|R_i(G,4^{-k})\|\le B_n 2^{-3k}\quad(k\ge0).
+$$
+Here the threshold for $i$ works for every $k$. No uniform growth bound on $B_n$ is imposed. The limit is in operator norm at each such $i$.
+
+The low cutoffs telescope and cost at most $(8/7)B_n 2^{-3k}$. At $n=1$ the outer cutoff is already one on the transfer region. [`coarse_origin`](CoarseOrigin.lean#L41) obtains the fifth-power bound using just this case and nesting of the energy bands.
+
+For a fixed test, [six integrations by parts](SixthTest.lean#L15) convert the second sharp bound into an estimate proportional to $C(1+n)/s$ for the tested annulus. The terms at $s=4^k$ are summable. The first sharp bound gives the summable factor $2^{-k}$ in the other direction. For each $n$, choose the inner cutoff by the center estimate and the outer cutoff by transfer support. The [finite sum](RingSum.lean#L16) only intersects finitely many eventual estimates, so the sharp bounds need no common threshold over scales. [Rounding the energy up](CofinalRings.lean#L21) costs a factor at most four in $1+n$. [`ring_orders`](RingTensor.lean#L22) then identifies the original physical smear. Verifying the annular estimates and the disappearance of the central part in the intended theory remains open.
 
 ### From one square to both rows
 

@@ -22637,6 +22637,40 @@ current calibration require further work. The new checker passed
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 28 December 2026 UTC — A nonzero clover incidence on the physical gluino row
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, E07.2, E08.2, E10.2 and E12.2.
+
+At ec51ee37, [Curvature (2)–(3)](n1/research/overlap_adjoint_20261205/overlap_completed_curvature_dec28.md)
+extends the designated comparison to independent six-run clovers
+on the fitted massless four-axis antiperiodic adjoint overlap
+family. Keep the original signed normalization and all cited
+adjoint and November hypotheses. For one continuing row only
+a single designated six-run end gives an extra term. Relative
+to the local column its site factor is $a^2/3$ at spacing $a$.
+Use the full ordinary pair number, or the first equation moment
+if the direct term has been replaced by its Taylor value.
+
+On the same fixed ordinary and clover tests, (9)–(12) give a
+bare calibrated coefficient of modulus at least
+$c_{\epsilon,d}y^{1/6-\epsilon}$ for $0<\epsilon<1/6$,
+with $y$ the running inverse coupling and $d$ the fixed selected
+period. The masked coefficient is exactly zero by deletion.
+Use fixed continuous clover tests in the continuum formula.
+Bounds at a cutoff allow bounded site profiles.
+
+The [scope review](n1/research/overlap_adjoint_20261205/completed_curvature_review_dec28.md)
+by OpenAI Codex GPT-6 /root/equation_scope accepts the extension.
+The [separate defect review](n1/research/overlap_adjoint_20261205/defect_scope_review_dec28.md)
+by the same independent internal AI reviewer accepts E07.2 and
+E08.2 separately at e89eeef9 for the completed physical insertion.
+The individual mixed transformations of all generators remain
+open. The new checker passed 93,460 finite checks. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

@@ -1,0 +1,42 @@
+START ActualWindowWaveTimeIBP
+'XuGap.actualWindowWave_time_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+00c46b342f14442d276acdcb013c4eb1d1704f3624519af9022c6036ed010d5f  XuGap/ActualWindowWaveTimeIBP.lean
+START ActualCoreEqRawWindows
+'XuGap.ActualUltraPreHilbert.actualCore_eq_of_rawWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2f6f4f5aa51d808a3b02d814f6a596022802672d7940f810b24f231f295246dd  XuGap/ActualCoreEqRawWindows.lean
+START ActualWindowCapScaledGenerator
+'XuGap.ActualUltraPreHilbert.actualWindowCap_scaledGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualWindow_scaledP_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualRawWindowCore_scaledP' depends on axioms: [propext, Classical.choice, Quot.sound]
+91c4ec874577bb6d767728075b2700ac6aec8d7325e2f26533bb7b5b231e3fe1  XuGap/ActualWindowCapScaledGenerator.lean
+START ActualScaledReadTimeRaw
+'XuGap.actualTimeDiffTest_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTimeDiffTest_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualScaledRead_time_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+46529adfe4f9fb6440a6a0a3e49da6684438577f55647b6af141c791a2d7b19b  XuGap/ActualScaledReadTimeRaw.lean
+START ActualScaledReadTimeCore
+'XuGap.ActualUltraPreHilbert.actualScaledRead_time_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+f4f76b27bcf3a27ececad7877b026689c9d9daf36a91d5e749a882fe89729db0  XuGap/ActualScaledReadTimeCore.lean
+'XuGap.ActualUltraPreHilbert.actualPhysicalPair_sameCoreLocality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+5ca00eb242d98cc261c2384a39f0abaf71c4f1e38c1f233271574fbdc7b971da  XuGap/ActualPhysicalPairSameCoreLocality.lean
+START ActualPhysicalLocalMeasurementFromNative
+'XuGap.ActualUltraPreHilbert.actualOriginalSmear_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualNative_spin_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualPhysicalLocalMeasurement_fromNative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ee2a97962176227d1844a5ceb79e349d0dd179762101a40e6a2ab905028b68fc  XuGap/ActualPhysicalLocalMeasurementFromNative.lean
+START ActualOriginalTimeFamilyFromRaw
+'XuGap.ActualUltraPreHilbert.actualTimeDiffIter_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualOriginalTimeRead_family_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+3263c6f3f59940c84a4636a84f7489048ef99fce7a5cfde318ae8492c3c3f8c7  XuGap/ActualOriginalTimeFamilyFromRaw.lean
+START ActualOriginalTimeRegularFromPoint
+'XuGap.ActualUltraPreHilbert.actualOriginalTimeRead_regularFromPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+478129f2252aa418d593c04e6e1f63990483930cb95032c140788bdf0c7d3302  XuGap/ActualOriginalTimeRegularFromPoint.lean

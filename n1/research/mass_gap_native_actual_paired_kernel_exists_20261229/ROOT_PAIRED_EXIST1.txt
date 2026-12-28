@@ -1,0 +1,4 @@
+'XuGap.NativeGWActualPairedKernel947.native_paired_kernel_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+04105d918f4c1a97935afe2e89062d3f5e697616e4290f63ec747646080c2735  XuGap/NativeGWActualPairedExist947.lean

@@ -1,0 +1,26 @@
+# Building the collision descent from reference components
+
+[Conclusion and sector hypotheses](README.md) · [Measurements on smooth vectors](LABORATORY.md#starting-from-matrix-elements) · [Build instructions](REPLAY.md)
+
+Both [`gap_from_reference`](LocalBounds/ReferenceGap.lean#L27) and [`gap_from_compact_reference`](LocalBounds/ReferenceGap.lean#L64) prove the same conditional gap for the physical translation action. They supply the rotation and boost data used in the [matrix-element proof](LocalBounds/MatrixGap.lean#L25). The fields and labels that occur in the measurements are the original ones.
+
+## Choosing an entry
+
+* The first theorem uses the [two charge columns](LocalBounds/FieldColumns.lean#L35), the statistics law, and scalar action of the unit on every ambient test and parity. Scalar action suffices for stationarity. The compact unit sample fixes the normalization.
+* The compact version assumes that the compact tests separate the original field vectors, that the group center acts by the grading on the smooth core, and that the center fixes the unit. [Charge separation](LocalBounds/FieldColumns.lean#L40) recovers both charge columns. [Stationarity](LocalBounds/UnitSlots.lean#L50) follows because the odd component of the unit vanishes and the identity commutes with translations. [Separation on the quotient](QUOTIENT.md) alone would only give the identities modulo the common kernel of the compact tests.
+
+Both entries use the same sampled multiplet, nonzero scalar vacuum value, ordinary weak charge normalization and strongly continuous spin action. They require coverage of the field generators. The compact version asks for the reference measurements for every proof of the resulting rotation law.
+
+## What is chosen once
+
+For each unit spatial direction, [`referenceLines`](LocalBounds/ReferenceLines.lean#L77) fixes the angular space, separating tests, reference preimage, finite part, mean coefficients and a common restoration order for the two offset columns. Only then does it vary the normalized spinor orthogonal to that direction. The shell measurements, transpose and angular motion identities and the even radial expansion refer to this same choice. This order ensures that the two offset measurements determine one linear family.
+
+1. [Finite tensor orbits](LocalBounds/TensorOrbits.lean#L27) allow the number and degree of monomials in the matrix entries and their conjugates to depend on the field. Their coefficients for a given field work on the whole group. [Conjugation of the diagonal subgroup](LocalBounds/DiagonalTurn.lean#L69) and [linear independence of real exponentials](LocalBounds/ExpCells.lean) give the finite weight decomposition [for each physical boost](LocalBounds/FieldBoost.lean#L56). The charge columns and multiplet relations supply the [rotated fields](LocalBounds/RotatedFields.lean#L54).
+2. [Reference components](LocalBounds/ReferenceFrame.lean#L33) include scalar invariance, commutation with the Casimir, covariance of the basis columns and a middle-slot realization for each nonzero higher component of the reference preimage. [Spanning by pure powers](LocalBounds/MiddleSlot.lean#L33) extends the transformation law to the full tensor. In degree $2k+3$ the slot indexed by $k+1$ has diagonal weight $1/2$ and odd central character. The finite decomposition then identifies the higher components in every rotated frame.
+3. [The common mean](LocalBounds/MeanForms.lean#L29) uses one undotted and two dotted indices. Its contraction has weight $3/2$ and odd central character. The remainder estimate is for each fixed separating test. It gives no uniform norm convergence over tests.
+4. [The shell measurement](LocalBounds/ComplexAxis.lean#L76) identifies the left generator using derivatives along the real and imaginary axes of the complex diagonal subgroup. Their combination cancels the conjugate derivative. This only involves [scalar observations](LocalBounds/ObservedSlots.lean#L30) on the algebraic field space. [The translation gradient](LocalBounds/AxisAction.lean#L53) transforms by the mixed charge relation. These calculations yield the two required left weights $1/2$ and $-1/2$.
+5. [The constructed descent](LocalBounds/ReferenceDescent.lean#L53) combines those facts with the scalar finite part, projection identity, transpose and first descent. [`reference_matrix`](LocalBounds/ReferenceLines.lean#L95) then supplies the matrix-element entry. This route still needs the actual short-distance estimates for the ordered products.
+
+## Scope of the comparison
+
+The comparison with [#1153](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1153) uses [the merged snapshot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ce5ad8dd8c53563b3724c22ac87cefa64a8a72f8). The finite spin orbit, polarized collision, mean tensor and left Cartan conditions there motivate the inputs above. Here the spinor $z$ corresponds to the conjugate of the reference $u$. The action uses the explicit spin matrices. The [two source pins](REPLAY.md) stay fixed. Realizing the reference decomposition, shell identities, weak normalization and Wilson measurements in the proposed continuum theory remains open.
