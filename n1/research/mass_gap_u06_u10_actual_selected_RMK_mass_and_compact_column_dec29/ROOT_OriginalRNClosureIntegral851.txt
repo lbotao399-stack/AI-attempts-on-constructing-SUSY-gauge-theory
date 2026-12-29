@@ -1,0 +1,2 @@
+'XuGap.originalRNClosedLinearMap851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNClosureIntegral851' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteNativeBand948.NativeInput.real_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteNativeBand948.NativeInput.fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

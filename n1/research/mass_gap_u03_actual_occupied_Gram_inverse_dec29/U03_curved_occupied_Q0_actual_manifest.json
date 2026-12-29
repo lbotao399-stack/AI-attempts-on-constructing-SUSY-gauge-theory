@@ -1,0 +1,79 @@
+[
+  {
+    "name": "ActualStationaryFreeGramEnvelope948",
+    "source": "efc0edb047cb42a6a8590a63a95f8ded8bdf49a28a125103898dbc6a726ec3da",
+    "log": "1d15e066095287b33d21f45400b9cd5851090288f0c9fb82b10172dae988e6bc",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryFreeGramScale948",
+      "XuGap.ActualStationaryCountableMarkedProduct948"
+    ]
+  },
+  {
+    "name": "ActualStationaryWeightedGramProduct948",
+    "source": "6a023b14d230ed098c4d6a3964accba75f1252282b9eda319cd908405b04a398",
+    "log": "12b88a18392d24db2401f749507689ac9b63203ab90f14168fd2f19a4a8827b2",
+    "reports": 3,
+    "imports": [
+      "XuGap.NativeStationaryInheritanceWeight947",
+      "Mathlib"
+    ]
+  },
+  {
+    "name": "ActualStationaryWeightedGramSeries948",
+    "source": "cdbe31341cb2d55856dc6654e48be92067e82a85e16b2d0ab330da7e6b95f215",
+    "log": "e12dfbcd6da164ad5e8993df5d2f50e7bf5fdc726edbfcbde10e7af26caaf947",
+    "reports": 5,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramProduct948"
+    ]
+  },
+  {
+    "name": "ActualStationaryWeightedGramNeumann948",
+    "source": "37e2e52399fa9cf370c351f0112ab81b8966ddbb52e7432685267d0b69d257d6",
+    "log": "9075f55469dddba84e36b57f693ee435e4b60d7d82d7a00805914e73bbb5bbe2",
+    "reports": 6,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramSeries948"
+    ]
+  },
+  {
+    "name": "ActualStationaryWeightedGramReserve948",
+    "source": "aff0676eee4124a1865297e5cccbcd0ae5b516354efaa4de3a7eda5a98c67c87",
+    "log": "f72637adb91bbc8c9f02b63afa75cf0cbdf449c46a51495f3d7408705f3575b2",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramProduct948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCurvedGramInverse948",
+    "source": "4fd789311ea42ea338c793ab9e0ccd9b29cfe278032c1f00fd68c9c37bf2b6e7",
+    "log": "556b089323592382b491b48888c6e4efe341bc1f40f5966a9eb8bec8c3217a06",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramNeumann948",
+      "XuGap.ActualStationaryWeightedGramReserve948",
+      "XuGap.ActualStationaryCompleteInverseBudget948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCurvedGramError948",
+    "source": "67f725aa01c0b4cce74028c9e1220a9fbf0f6dbb3020c54d238516f004bfacfa",
+    "log": "84904afa45bdf7009796b68fb791582fe6d10961b60a8ded9f3253d51f99740a",
+    "reports": 6,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramProduct948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCurvedQ0Source948",
+    "source": "8dd0e74dccad5fed032af9c03e63ebfb9c1d6af866b3ad9bfbcccb836b5a0f6f",
+    "log": "98877221ab63ea5f55ad3e61ffda44c493d87749b7eb40176ad6c4cffecc1def",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryCurvedGramInverse948",
+      "XuGap.ActualStationaryCurvedGramError948"
+    ]
+  }
+]

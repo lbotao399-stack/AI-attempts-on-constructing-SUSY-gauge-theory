@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryForceSecondChain948.first_derivative_path_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryForceSecondChain948.original_second' depends on axioms: [propext, Classical.choice, Quot.sound]

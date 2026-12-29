@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryCurvedGramError948.bound_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedGramError948.bound_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedGramError948.bound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedGramError948.curved_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedGramError948.original_power_reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCurvedGramError948.literal_original_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

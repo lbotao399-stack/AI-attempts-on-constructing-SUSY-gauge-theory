@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.originalRNOpRoster_encode851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNOpRoster_seed851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNOpRoster_closed851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNOpEval_center851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNOpRoster_center851' depends on axioms: [propext, Classical.choice, Quot.sound]

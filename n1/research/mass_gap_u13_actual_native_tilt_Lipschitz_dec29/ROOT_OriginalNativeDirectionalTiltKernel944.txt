@@ -1,0 +1,4 @@
+'XuGap.originalNativeDirectionalTiltKernel944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeTiltFactorBound944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeTiltRosterUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeTiltRosterIdentity944' depends on axioms: [propext, Classical.choice, Quot.sound]

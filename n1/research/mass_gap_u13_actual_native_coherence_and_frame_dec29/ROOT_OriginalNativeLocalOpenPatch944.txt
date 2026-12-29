@@ -1,0 +1,3 @@
+'XuGap.originalNativeHaarPatchPos944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondPatchFloor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeProductPatchFloor944' depends on axioms: [propext, Classical.choice, Quot.sound]

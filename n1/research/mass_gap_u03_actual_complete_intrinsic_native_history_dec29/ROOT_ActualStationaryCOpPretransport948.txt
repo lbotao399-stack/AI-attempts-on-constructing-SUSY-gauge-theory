@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryCOpPretransport948.actual_COp_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCOpPretransport948.actual_COp_native_coef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCOpPretransport948.actual_COp_row_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCOpPretransport948.actual_COp_col_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

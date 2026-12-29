@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryWeightedGramProduct948.rooted_submul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWeightedGramProduct948.matrix_cost_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryWeightedGramProduct948.matrix_bound_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

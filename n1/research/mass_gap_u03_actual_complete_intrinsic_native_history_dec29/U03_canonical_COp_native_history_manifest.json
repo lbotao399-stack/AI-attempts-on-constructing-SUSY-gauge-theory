@@ -1,0 +1,138 @@
+[
+  {
+    "name": "ActualStationaryInheritedCountable948",
+    "source": "d36d574f9c49512d256ebdbb6692b4a44167fb8659d74fff9b41519073557a94",
+    "log": "47c987c884fb2584d8763651151a4b6bfa4db43782ab0f257e59c14ac00759e7",
+    "reports": 1,
+    "imports": [
+      "XuGap.NativeStationaryInheritanceSum947"
+    ]
+  },
+  {
+    "name": "ActualStationaryInheritedBudgetAdd948",
+    "source": "b75ef2cef627970f0240bc58f2c8d9c4912d0c96667523cc9b9c34e46249f9c1",
+    "log": "b936f25b8058dbb3ba279ef0b0b5c5333689627a2970e96c07f3a0f2f616be63",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryGeneratedBudget948",
+      "XuGap.ActualStationaryGeneratedRosterAdd948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCanonicalMass948",
+    "source": "3d09bca8e780855989fe27e9b3d5ad7acc6dd2ad8515fedbd07650474f2334f2",
+    "log": "7cb213a24eea5375565846f0071715f6ae95db09f385651969f1195c547cb4a6",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryInheritedBudgetAdd948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCanonicalRosterHistory948",
+    "source": "63a4bef93d5b7e0a840791d74305a6f6eda582d01a261473c3987b44443dcc55",
+    "log": "388f0d2ec41966986b0d9037a6ab1120fe96dffa12c86a601cebbcf73169294b",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryCanonicalMass948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCanonicalHistoryCtor948",
+    "source": "3bd8d7f2d9222302284962b57f6ee1be432c4367135eef4dd3ea00f9179da200",
+    "log": "a50eb292f9f619ae7335fe9d5cde8840e90d732e83e7145a12501723cbf45d7a",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryCanonicalRosterHistory948",
+      "XuGap.ActualStationaryHistoryProvider948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCOpPretransport948",
+    "source": "b16dcd95918a3fa93696796065165ce9f09f469749a14616185a90ad884f5454",
+    "log": "9df1392d063110d49090f326eecbaba7cdae3b3550fc313bb0211dcc8a1e0c61",
+    "reports": 4,
+    "imports": [
+      "XuGap.ActualNativeColorMatrix",
+      "XuGap.ActualStationaryNativeRoster948",
+      "XuGap.ActualStationaryCountableNative948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCOpNativeBudget948",
+    "source": "3ebb44f27c16e26fe3b650c457514923f321b06ab69b6d8b00ff11f3639a6325",
+    "log": "695f8e64eb95bc143bd476a29004bbf0e1dc08075eeb77420c76bf7628586604",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryCOpPretransport948",
+      "XuGap.ActualStationaryNativeRosterCtor948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCOpPacketCtor948",
+    "source": "1378532df5deb46dbe7322302d953b8d2bb117a19dccebd2be401b2d746460d6",
+    "log": "767b26cc0118f31da7c2edf40c482a3c319a7b6f97335c393548a5a397d7fb22",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryCOpNativeBudget948"
+    ]
+  },
+  {
+    "name": "ActualStationaryTerminalBlockRegister948",
+    "source": "6730b8b1fe9adb4e0e3f67e4a7985a7c06c9e2be4154abf1a3b8fa6357454fcf",
+    "log": "2f02fb0e2cc8c1d623ffa61fc178032a555522980fb6a49fff26643453023e94",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryCanonicalHistoryCtor948",
+      "XuGap.ActualStationaryCOpPretransport948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCombinedTerminalRegister948",
+    "source": "357c97d31c5fd5c4c8210e257358f517fcf28195fead0082018b113664109a9c",
+    "log": "dfadd9cbf39e83fb44d64fde0542e9cccc317beb2e4565b639ffad487bd884d0",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryTerminalBlockRegister948"
+    ]
+  },
+  {
+    "name": "ActualStationaryTerminalCOpPacket948",
+    "source": "ee6d57fc28b6935f0cc750b9a3ebc0400acdf654c2e79f99bdc60922052d7b9e",
+    "log": "d9b38a79db3e4c1b73ac240d0da1728e18ae2e35f3b960a94cfb353d639c5b52",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryCombinedTerminalRegister948",
+      "XuGap.ActualStationaryCOpPacketCtor948"
+    ]
+  },
+  {
+    "name": "ActualStationaryScaleHistory948",
+    "source": "7831b95b03f5d58a6a8f9b1c9147f7704f8fef91528d3206d68055e51e257c8c",
+    "log": "0c1df21a15f93171d8bc3a4ec195bfe757f0bc566a925d8bc2f547e6c192cba1",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryHistoryProvider948"
+    ]
+  },
+  {
+    "name": "ActualStationaryScaledNativeHistory948",
+    "source": "f9f607650def23f4412f113fec6f67b36d3d17d4bed0c2f490b97430d5563582",
+    "log": "c2fb46d41932dd14a7b3c5ae15b6afce08c30986bd3daa90421c2fc25251fca3",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryScaleHistory948",
+      "XuGap.ActualStationaryHistoryNativeBand948"
+    ]
+  },
+  {
+    "name": "ActualStationaryCanonicalNativeBand948",
+    "source": "6052042100dc9bcfa7ac245d5e0c88092b81bef9547828a4febdea24cf0a9cd3",
+    "log": "4c3441caa4d81153cd07b302498d34aac897165965784ae54ac280668f224f8d",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryTerminalCOpPacket948",
+      "XuGap.ActualStationaryScaledNativeHistory948",
+      "XuGap.ActualStationaryTwoPhaseNativeBand948"
+    ]
+  }
+]

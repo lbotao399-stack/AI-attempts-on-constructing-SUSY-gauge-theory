@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryForceHessianChain948.hessian_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceHessianChain948.actual_hessian_along' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

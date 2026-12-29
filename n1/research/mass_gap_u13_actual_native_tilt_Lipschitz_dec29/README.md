@@ -1,0 +1,2 @@
+# Actual native tilted kernel and chord-Lipschitz centered read
+Eight exact frozen modules root independently strict replayed (22 ordinary reports). Actual native held arbitrary color conjugation and same raw normalized directional tilt; exact full signed read equality and real chord-Lipschitz centered subgaussian bound under actual Haar density, from two-copy price, radial half-Z and Jensen/cosh. B7 independent narrow ACCEPT. Does not bound normalized full interacting source, physical arbitrary-frame nonlinear or all-depth tracking. No score.

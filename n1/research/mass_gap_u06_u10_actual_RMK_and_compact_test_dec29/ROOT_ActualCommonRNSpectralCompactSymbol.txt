@@ -1,0 +1,2 @@
+'XuGap.actualCompactRealSymbol_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactRealSqrt_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

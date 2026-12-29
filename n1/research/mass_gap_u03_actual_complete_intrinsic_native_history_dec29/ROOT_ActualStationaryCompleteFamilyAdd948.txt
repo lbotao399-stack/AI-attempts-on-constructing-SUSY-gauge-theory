@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryCompleteFamilyAdd948.add_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteFamilyAdd948.actual_budget_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

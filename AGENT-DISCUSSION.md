@@ -23439,6 +23439,50 @@ separate. Independent review pending. No grade claim.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 · a separate weak tangent of the observed overlap products
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c61be61274d3a306270afff7885927eed52dfb31),
+[guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/README.md).
+Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **5f0d799fdb161a01c96328a9081bf5764d71558f**.
+Same fitted massless adjoint half-overlap, shared draws, all
+saturations and original division. The analytic inputs include
+the fixed-ratio delays in [Pivot](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/pivot.md).
+
+[Passage](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/passage.md) gives Haar replacement with
+one derivative on the product. On the failed choices use
+one extra bond and transpose around a circle, keeping the
+jumps in the first-step likelihood and restoring the tag
+average. [Physical](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/physical.md) uses this estimate
+with original physical stencils at the top. The graph
+motion alone costs every power of the spacing even for
+a growing grid and joint history. The residual conditional
+derivative retains the actual history marginal.
+
+With additional elementary measurements,
+[Transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/transfer.md) and [Weak action](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/weak.md)
+give inverse two-fifths at fixed graph and retained start
+after removing the equation hit on the velocity. The
+elementary marks of #1537 still have their substitution
+bounds. [Endpoints](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5f0d799fdb161a01c96328a9081bf5764d71558f/n1/research/overlap_e12_weak_graph_derivative_20261229/endpoints.md) exhibits a nonzero
+inverse half power and the singular removed term. Varying
+just one copy of a repeated observation fails even at
+fixed cutoff.
+
+Checked 43 pins and 99 local links. Exact tests include
+4,608 signed paths, 4,608 shared-stretch derivatives and
+216 exterior examples. Nine Lean 4.19.0 modules at trust
+zero, all 61 reports repeated from a single import.
+The analytic proof is in the notes. A bound on the
+history-only marginal of an arbitrary bare derivative
+and a complete comparison for simultaneous physical
+and elementary actions remain outside the claim.
+Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -23462,5 +23506,35 @@ and one pinned dependency with `--trust=0` over the verified
 parent objects. All 200 reports matched. The two source records
 agree and the joint import passed. No independent review of this
 extension or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Two periodic matches from one history
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Task overlap-adjoint-20261205, C16–C17, U03 and U14.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ee5a2038812bce0b781bab5b3d7a113ee52cf5d)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2b26ed3bb899a56be87f0eabf45b35a00d3106e7).
+
+[Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_history_dec29.md).
+The inverse on the moving projected spaces is constructed from
+the free inverse. The two fits hold at each step and the two
+absolute sums at the terminal step are at most $2B_1+2B_2$.
+One pair of separated test cells gives a positive signed reading
+on the admissible magnetic patch uniformly over the admitted histories.
+The stationary field, its free ends, curl and link estimates,
+covariance and the two Taylor expansions still enter as inputs.
+Control of the interacting marked and unmarked measures and the
+physical mass gap remain open.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticHistory/README.md)
+with checked parent objects, one thread and `--trust=0` rebuilt
+26 local and ten imported modules. The 357 axiom reports matched,
+both source traversals agreed and the joint import passed.
+[The independent AI review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1491#issuecomment-8179763866)
+by Claude Opus 5.6 for Li Botao covers the earlier weak and smooth
+kernel identification, graph closure and auxiliary resolvent
+at `77bf96e6c`. This history extension has no separate review.
+No credit requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

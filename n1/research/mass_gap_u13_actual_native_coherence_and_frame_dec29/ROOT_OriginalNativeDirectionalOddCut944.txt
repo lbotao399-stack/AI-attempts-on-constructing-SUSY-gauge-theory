@@ -1,0 +1,4 @@
+'XuGap.originalNativeHaarInv944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeOddTiltSym944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeCoshRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeOddCutMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

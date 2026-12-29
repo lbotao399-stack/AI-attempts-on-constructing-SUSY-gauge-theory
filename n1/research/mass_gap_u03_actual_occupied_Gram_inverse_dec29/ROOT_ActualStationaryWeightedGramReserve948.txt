@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryWeightedGramReserve948.rooted_from_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryWeightedGramReserve948.actual_rooted_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

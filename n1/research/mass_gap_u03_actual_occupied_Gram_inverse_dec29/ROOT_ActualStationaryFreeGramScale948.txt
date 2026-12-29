@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryFreeGramScale948.exp_tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFreeGramScale948.signed_geometric_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFreeGramScale948.four_dimensional_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

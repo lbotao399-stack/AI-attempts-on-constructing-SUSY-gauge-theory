@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryCOpPacketCtor948.Packet.toNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCOpPacketCtor948.Packet.same_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

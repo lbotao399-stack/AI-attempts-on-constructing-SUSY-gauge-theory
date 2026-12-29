@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryFreeGramEnvelope948.env_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFreeGramEnvelope948.env4_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFreeGramEnvelope948.actual_cover_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.NativeSchwartz.originalU06RationalMomentum_dense851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RationalMomentum_countable851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU06SpectralCode_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06SpectralSeed_center851' depends on axioms: [propext, Classical.choice, Quot.sound]

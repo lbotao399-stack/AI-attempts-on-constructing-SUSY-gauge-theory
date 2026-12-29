@@ -1,0 +1,3 @@
+'XuGap.originalCoshSquareSmall944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCoshSquareLarge944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSquareCoshMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

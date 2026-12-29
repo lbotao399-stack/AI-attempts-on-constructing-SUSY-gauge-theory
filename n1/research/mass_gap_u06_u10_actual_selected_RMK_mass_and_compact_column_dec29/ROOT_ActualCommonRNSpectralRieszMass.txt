@@ -1,0 +1,1 @@
+'XuGap.actualSelectedCompactMeasure_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

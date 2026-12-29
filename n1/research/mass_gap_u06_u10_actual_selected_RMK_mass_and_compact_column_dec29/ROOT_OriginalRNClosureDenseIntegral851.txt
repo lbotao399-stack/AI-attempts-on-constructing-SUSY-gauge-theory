@@ -1,0 +1,3 @@
+'XuGap.originalRNDenseClosure851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNDenseRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNDenseSmearIntegral851' depends on axioms: [propext, Classical.choice, Quot.sound]

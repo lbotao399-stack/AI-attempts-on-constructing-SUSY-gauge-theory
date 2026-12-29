@@ -1,0 +1,5 @@
+'XuGap.originalNativeDiagonalSU944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeCircleRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeTiltZUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeTiltCircleRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeDirectionMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

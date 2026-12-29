@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteRosterHistory948.RootedRoster.mass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRosterHistory948.RosterUpdate.actual_mass_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

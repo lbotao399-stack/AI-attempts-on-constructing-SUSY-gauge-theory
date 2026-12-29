@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU06RNSharpRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNCoarseWaveRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNCoarseBlockRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNActualBlockRead851' depends on axioms: [propext, Classical.choice, Quot.sound]

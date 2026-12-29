@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCombinedTerminalRegister948.actual_terminal_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

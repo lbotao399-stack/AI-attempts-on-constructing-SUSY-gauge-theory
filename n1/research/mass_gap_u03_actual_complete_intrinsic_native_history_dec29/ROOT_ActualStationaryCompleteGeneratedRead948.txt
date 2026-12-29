@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCompleteGeneratedRead948.actual_generated_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

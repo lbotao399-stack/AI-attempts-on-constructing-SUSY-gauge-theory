@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCompleteGeneratedGraph948.actualGenerated_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryCompleteBudgetRead948.bounded_word_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteBudgetRead948.actual_abs_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteBudgetRead948.actual_packet_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

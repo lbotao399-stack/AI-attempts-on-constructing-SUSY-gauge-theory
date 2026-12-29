@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryWeightedGramSeries948.bound_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWeightedGramSeries948.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWeightedGramSeries948.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWeightedGramSeries948.series_entry_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryWeightedGramSeries948.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.originalNativeCosTilt944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeZMono944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeDirectionalExact944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeDirectionalMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

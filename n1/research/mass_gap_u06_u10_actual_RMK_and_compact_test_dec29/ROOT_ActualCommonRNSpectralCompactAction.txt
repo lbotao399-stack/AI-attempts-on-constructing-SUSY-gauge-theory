@@ -1,0 +1,4 @@
+'XuGap.actualCompactSelectedRead_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSelectedRead_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSelectedRead_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSelectedRead_star' depends on axioms: [propext, Classical.choice, Quot.sound]

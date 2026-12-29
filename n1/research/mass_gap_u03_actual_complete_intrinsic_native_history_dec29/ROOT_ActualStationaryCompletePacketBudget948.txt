@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryCompletePacketBudget948.packet_neg_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompletePacketBudget948.packet_add_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompletePacketBudget948.packet_mul_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

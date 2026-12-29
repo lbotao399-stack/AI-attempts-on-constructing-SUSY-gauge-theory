@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU06RNExplicitRegister851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNExplicitRegister_act851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNFieldAction_sub851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNFieldGraphDiff851' depends on axioms: [propext, Classical.choice, Quot.sound]

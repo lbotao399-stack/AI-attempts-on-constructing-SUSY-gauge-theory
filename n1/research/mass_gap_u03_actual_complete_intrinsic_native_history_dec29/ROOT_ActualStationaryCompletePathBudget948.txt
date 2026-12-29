@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompletePathBudget948.true_radius_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompletePathBudget948.complete_path_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

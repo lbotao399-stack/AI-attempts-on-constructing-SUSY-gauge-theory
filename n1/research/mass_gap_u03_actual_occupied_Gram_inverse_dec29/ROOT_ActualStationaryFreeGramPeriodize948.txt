@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryFreeGramPeriodize948.character_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFreeGramPeriodize948.actual_cover_periodize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

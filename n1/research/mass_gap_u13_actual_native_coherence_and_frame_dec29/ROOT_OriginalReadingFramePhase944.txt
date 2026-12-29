@@ -1,0 +1,3 @@
+'XuGap.originalReadingFrameDet944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalReadingFramePhase944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMissingFrameDet944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteRadius948.completeRadius_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRadius948.mark_shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteRadius948.completeRadius_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteRadius948.true_anchor_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

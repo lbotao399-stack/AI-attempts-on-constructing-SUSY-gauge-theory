@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryForceRootJets948.actual_root_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

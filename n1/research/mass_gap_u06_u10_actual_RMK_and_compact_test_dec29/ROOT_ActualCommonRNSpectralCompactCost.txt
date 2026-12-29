@@ -1,0 +1,2 @@
+'XuGap.actualCompactSelectedRead_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSelectedRead_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

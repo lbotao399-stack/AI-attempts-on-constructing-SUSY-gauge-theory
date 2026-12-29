@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryScaleHistory948.terminal_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScaleHistory948.ceiling_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

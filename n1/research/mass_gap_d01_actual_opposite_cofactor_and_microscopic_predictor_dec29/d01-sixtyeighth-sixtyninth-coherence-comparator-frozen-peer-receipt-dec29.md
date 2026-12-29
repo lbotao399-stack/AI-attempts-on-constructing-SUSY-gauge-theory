@@ -1,0 +1,6 @@
+# Packets68–69 frozen actual flat conditional coherence and nonlinear scalar comparator
+
+Exact packet68 /tmp/d01-actual-flat-coherence-column-moment-and-low-mass-tail-dec29.md 5716 bytes SHA256 9d84e7386f0cfba3f2b9c2a2ad43f82429cb453a8637e9941eb6f833a595a973.
+Exact packet69 /tmp/d01-actual-abelian-relative-phase-amplitude-nonlinear-coherence-comparator-dec29.md 8485 bytes SHA256 e0272ce14349cbf456fcdf2d0de522cb80fab7e3096b5ad34e2da9710daf2128.
+
+Independent U13 narrow ACCEPT 68 entry/col b^-4 a^-3=C M^-3 b^-1, row C a, geometric sum; original literal Bhat adaptive mass dominates by earlier deterministic scalar occupancy before conditional actual raw comparison tail, no independence low frame. 69 restricted commuting relative chart exact signs, h gradient retained under clipping only remainder, Duhamel deterministic entrywise envelope and row×max squared coordinate sensitivities, independent symmetrization/cosh Lipschitz mgf. Doob needs fixed deterministic actual y_j and same conditional innovation law; affine random band alone insufficient. g odd, h periodic gradient/translation mean0. Restricted nonlinear comparator uses native scalar raw marginals, not actual noncommuting physical trajectory, no true K_B or score.

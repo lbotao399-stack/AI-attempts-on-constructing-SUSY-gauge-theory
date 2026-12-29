@@ -1,0 +1,2 @@
+'XuGap.originalNativeLipschitzMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeLipschitzPredictorMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

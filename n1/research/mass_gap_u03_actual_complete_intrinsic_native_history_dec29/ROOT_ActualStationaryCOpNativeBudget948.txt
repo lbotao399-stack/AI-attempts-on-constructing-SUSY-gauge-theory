@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCOpNativeBudget948.actual_COp_native_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

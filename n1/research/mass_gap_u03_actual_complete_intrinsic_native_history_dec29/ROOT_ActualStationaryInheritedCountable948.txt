@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryInheritedCountable948.countable_inherited_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.actualSelectedCompactFunctional_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedCompactMeasure_read' depends on axioms: [propext, Classical.choice, Quot.sound]

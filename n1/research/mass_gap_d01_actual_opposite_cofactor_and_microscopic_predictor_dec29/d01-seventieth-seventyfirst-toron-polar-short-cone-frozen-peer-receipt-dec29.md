@@ -1,0 +1,8 @@
+# Packets70–71 frozen actual rank-two polar chart and conditional toron short-cone tracking
+
+Exact packet70 /tmp/d01-actual-SU2-ranktwo-polar-relative-transport-chart-dec29.md 9275 bytes SHA256 bce508178c8bd1867dc001a428e6f3eb94c41c69dd16c45bb7140ddbcffc5b02.
+Exact packet71 /tmp/d01-actual-toron-short-coherence-cone-probability-dec29.md 7826 bytes SHA256 421e285d1a5391a4becdb84a8afd10bf8c197bf0355d4340ac5a0c1b98e005aa.
+
+Independent U13 narrow ACCEPT70 exact local rank-two polar W=O JH, AP sign O→ORπ, H unchanged, relative lifted G conjugate twist; row factor, q_R polar, logscale/traceless, relative Q covariance; predictable fresh conjugation only when actual tag/frame row before draw and unchanged regular/clipping inactive. Polar derivative unique KJ+JD, h gradient,T Q0f, O(2) extension conjugation kills so3/traceless means, AP Rπ commutes, h periodic mean; fixed reference translation. Actual group cutoff Lipschitz concentration and stop locality needed. No arbitrary spin-entangled class.
+
+Independent U13 narrow ACCEPT71 exact conditional special bare toron short-cone tracking: complete cone support grows geometrically L^(k−j) times max stencil, count exp(Cm)poly; m=c'S_N²=o(N),≫log x, S_k/S_N→1, one-root union exp(Cm) vs exp(-cS²), no total volume. True tracked regular/no clipping cone exact relative fresh draws/tag and AP lifts. Actual normalized log amplitude Q0f row1+O(t²), mS²/x→0; T small, orientation unitary, average normalized plane root mass yields expected loss small. HOLD actual optional K/repair dependencies if unbounded, deterministic y_j requirement, actual ranktwo factored special reference. No full depth inverse moments, U09/D01 or score.

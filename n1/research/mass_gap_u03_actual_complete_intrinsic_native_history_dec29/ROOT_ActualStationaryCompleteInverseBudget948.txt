@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteInverseBudget948.constant_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteInverseBudget948.inverseBudget_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

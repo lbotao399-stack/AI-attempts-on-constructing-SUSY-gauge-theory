@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteHistoryCtor948.actual_terminal_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteHistoryCtor948.actual_terminal_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

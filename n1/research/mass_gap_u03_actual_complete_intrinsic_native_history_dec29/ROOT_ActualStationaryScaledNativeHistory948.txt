@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryScaledNativeHistory948.flat_rows_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScaledNativeHistory948.flat_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScaledNativeHistory948.flat_band_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

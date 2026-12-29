@@ -1,0 +1,5 @@
+'XuGap.originalNativeBondPriceNonnegative944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondZLeOne944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondFloor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondRosterFloor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondRosterHaarRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
