@@ -1,0 +1,4 @@
+'XuGap.actualGroundCornerSpan_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCornerSpan_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCornerSpan_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCornerSpan_normal' depends on axioms: [propext, Classical.choice, Quot.sound]

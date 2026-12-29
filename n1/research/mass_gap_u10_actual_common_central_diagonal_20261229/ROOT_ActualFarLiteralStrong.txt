@@ -1,0 +1,2 @@
+'XuGap.actualFarLiteral_zeroCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarLiteral_strong' depends on axioms: [propext, Classical.choice, Quot.sound]

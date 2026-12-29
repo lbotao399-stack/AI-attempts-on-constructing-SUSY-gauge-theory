@@ -1,0 +1,2 @@
+'XuGap.actualCommonLorentz_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonLorentz_extension_column' depends on axioms: [propext, Classical.choice, Quot.sound]

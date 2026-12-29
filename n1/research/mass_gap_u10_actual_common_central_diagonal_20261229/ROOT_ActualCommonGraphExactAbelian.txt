@@ -1,0 +1,3 @@
+'XuGap.actualGroundCorner_exactOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCorner_exactComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_exactAbelian' depends on axioms: [propext, Classical.choice, Quot.sound]

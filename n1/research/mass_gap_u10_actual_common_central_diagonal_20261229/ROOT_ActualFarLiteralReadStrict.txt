@@ -1,0 +1,2 @@
+'XuGap.actualFarLiteralSymbol_bounded_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarLiteral_read_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

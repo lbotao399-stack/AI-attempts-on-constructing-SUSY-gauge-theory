@@ -23159,6 +23159,33 @@ are written proofs. No score change. Independent review pending.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 and #908 · separated low overlap measurements
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite-Weyl question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e4be4b0094ee780f6b407aabf49357b27bb8d321)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/78af5fb341f4d19ec50e471dd60a4ac25e429b6d).
+
+[Separated measurements](n1/research/mass_gap_d01_separated_low_frames_20261229/README.md)
+uses the actual retained ket and one signed divisor. The
+marked argument permits a fixed list of microscopic pairs of
+either chirality separated from each other. Three separated
+measurements pay a discrepancy in any fixed number of independently
+projected slots on the stated finite-rank class. Exact zeros,
+unbalanced kernels and the original unit contact are included.
+For two opposite slots a separate spatial estimate using
+inverse squared distance allows arbitrary rank. The complementary
+source integral and the low tail of the comparison word remain open.
+
+The five Lean 4.19.0 modules passed at trust zero with 21 public
+reports repeated from a joint import. The exact tests passed
+1,932 paired determinant and 7,355 assembly checks. The physical
+transport and spatial arguments are written proofs. No grade
+change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 29 December 2026 UTC · #305 · The original magnetic integrals and the four limiting modes
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proofs and author replay.

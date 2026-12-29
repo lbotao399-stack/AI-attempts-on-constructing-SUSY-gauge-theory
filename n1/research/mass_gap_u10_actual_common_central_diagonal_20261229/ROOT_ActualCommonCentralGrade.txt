@@ -1,0 +1,2 @@
+'XuGap.actualCommonCentral_grade_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentral_grade' depends on axioms: [propext, Classical.choice, Quot.sound]

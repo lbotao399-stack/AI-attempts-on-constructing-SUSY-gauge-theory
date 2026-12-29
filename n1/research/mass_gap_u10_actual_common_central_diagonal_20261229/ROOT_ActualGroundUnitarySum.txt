@@ -1,0 +1,2 @@
+'XuGap.actualGroundUnitary_sumGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundUnitary_sumNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

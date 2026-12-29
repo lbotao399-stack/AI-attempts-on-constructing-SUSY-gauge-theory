@@ -92,6 +92,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 70 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
+| [`n1/research/mass_gap_d01_separated_low_frames_20261229`](mass_gap_d01_separated_low_frames_20261229) | 13 | Separated measurements of low overlap modes |  |
 | [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 15 | Sharp spectral errors with the full retained output |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
@@ -270,6 +271,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
+| [`n1/research/mass_gap_u10_actual_common_central_diagonal_20261229`](mass_gap_u10_actual_common_central_diagonal_20261229) | 160 | U10 actual common central W*, ground cyclicity and diagonal physical source |  |
 | [`n1/research/mass_gap_u13_original_reflected_heat_mixed_scale_20261229`](mass_gap_u13_original_reflected_heat_mixed_scale_20261229) | 16 | U13 original reflected core moment, heat cut and mixed-scale source estimates |  |
 | [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u1_actual_canonical_point_shape_sigma_20261229`](mass_gap_u1_actual_canonical_point_shape_sigma_20261229) | 22 | Actual canonical point, shape, Lorentz and sigma catalogue replay |  |
@@ -313,7 +315,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6295 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 6301 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |

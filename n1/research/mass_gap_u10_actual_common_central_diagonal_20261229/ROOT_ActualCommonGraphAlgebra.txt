@@ -1,0 +1,5 @@
+'XuGap.actualCommonGraph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

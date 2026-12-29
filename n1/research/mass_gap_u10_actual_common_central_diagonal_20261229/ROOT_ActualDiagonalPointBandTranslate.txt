@@ -1,0 +1,2 @@
+'XuGap.actualCanonicalPointBlock_translatePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCanonicalPointBlock_translate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.actualCommonLorentz_atom_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonLorentz_atom' depends on axioms: [propext, Classical.choice, Quot.sound]

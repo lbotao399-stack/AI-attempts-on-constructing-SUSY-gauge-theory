@@ -1,0 +1,2 @@
+'XuGap.actualCommonGraph_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_atom' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.actualGroundCut_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCut_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCorner_cutComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundExpSupported_props' depends on axioms: [propext, Classical.choice, Quot.sound]

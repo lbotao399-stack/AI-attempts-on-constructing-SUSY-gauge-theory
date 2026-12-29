@@ -1,0 +1,2 @@
+'XuGap.actualGroundAtomColumn_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundAtomColumn_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

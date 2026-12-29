@@ -3788,5 +3788,118 @@
         "blob_sha": "944f1edb6db521a8e716c9930c063268c14ec505"
       }
     }
+  },
+  {
+    "atom": "U1.U10",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Literal original physical far-grid Fourier strong mean identifies true E on the original joint spectrum; actual compressed odd vanishing and commuting corners, whole original GraphComm abelian/WOT closure and faithful vacuum, exact ground cyclic closure ZΩ=range E via supported exponential derivative; actual original central unitary extension, literal canonical point block and unchanged PointForm, same-carrier grade, physical energy-cut Q/bar and original Operators8 source. Concrete mathematical measurable diagonal over this actual Z provides rank-one fiber ground, actual point/origin band graph and countable word/spectral/charge/Frechet consistency on the same conull set, with actual same-measure selectors. Root exact 78 source modules/137 standard reports and frozen bundle manifest verified; exact integrated #1493, two independent frozen partial criterion ACCEPTs. Substantial original local physical-source central and diagonal mathematics beyond prior half-grade, not actual full typed reconstructed selected λ.",
+      "remaining": "Integrate actual measurable DI and full typed hBare/odd Short/Lorentz ground fix/all selected domain/vacuum registration from same reconstructed U05/U06 physical common carrier and actual high source. No full U10 or U1 claim.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "73c0755ff6ccb44c5aed0196ce2dcff814558b8f"
+        },
+        {
+          "path": "n1/research/mass_gap_20261227/gap_sector_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "83446d92ef8b538238f644477c7d1870041ae275"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/README.md",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "78b0b91c1fda679c106d7571af8c2b29c75b4480"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/SOURCE.md",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "45ecaacf1b33f45526019f322b55165cf4e434fd"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/REVIEW.md",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "7118b777b8cbf19b9198f0d5ad6ba176af625ea6"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/SOURCES.sha256",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "a5c5e29b12c1486ba25d6b277f4c908bb0ddfb84"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualCommonGraphExactAbelian.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "c00a71f745988329d1f520a16eaa73cb4bf747b6"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualCommonGraphExactAbelian.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "769d6d33ad51fa5de9d5e1655f8342f15cecb077"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualCommonGraphCyclicFull.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "92d1c1ada8b3e5ab3d507377b0ddf8d1d17e7ba0"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualCommonGraphCyclicFull.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "461d592187a736a964485f2d2ee0cc60adc77c89"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualCommonGraphWeakLimit.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "e3ce17887af4f4112b044e1043266df56de56617"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualCommonGraphWeakLimit.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "69d8ce760aa0d8c82ee008c46a9b4c1d2a8b0321"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualGroundUnitaryExtensionUnitary.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "48bcc04d5aec46364de956cf62c6fa90229acbb6"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualGroundUnitaryExtensionUnitary.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "1619032794d1a8410b6169cc5c7761027209e068"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalCanonicalPointForm.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "5353a960041974abe0c76bcf232c3356f6810394"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualDiagonalCanonicalPointForm.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "5da53868816506ab1fe6aac303b7395e15217a1c"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualCommonCentralPhysicalCharges.lean",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "3bfaa6edc65eec7bfa560e8018f618ea500bb8ed"
+        },
+        {
+          "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ROOT_ActualCommonCentralPhysicalCharges.txt",
+          "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+          "blob_sha": "4ce35eb69f9f3301db9d485d0452c7d67492da62"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U10-actual-common-central-diagonal-frozen-partial-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI Dot U10 actual common source and root strict exact replay",
+      "reviewer": "OpenAI Dot independent U13 and D01 frozen criterion reviewers",
+      "scope": "Original U10 partial3/4, same actual common central/physical point and charge data, mathematical DI source, literal selected typed physical hBare still open. No complete-only change.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/REVIEW.md",
+        "commit": "aefbcfceef0941aeff2bf54426774c2d908dbe2e",
+        "blob_sha": "7118b777b8cbf19b9198f0d5ad6ba176af625ea6"
+      }
+    }
   }
 ]

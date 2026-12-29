@@ -1,0 +1,2 @@
+'XuGap.actualFarWeightedSymbol_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarWeightedRead' depends on axioms: [propext, Classical.choice, Quot.sound]

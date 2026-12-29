@@ -1,0 +1,2 @@
+'XuGap.actualCommonGraph_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_corner_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.actualGroundCorner_normalNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGroundCorner_adjointNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]

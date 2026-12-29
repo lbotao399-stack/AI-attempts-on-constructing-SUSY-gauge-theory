@@ -1,0 +1,2 @@
+'XuGap.actualFarProductSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFarLiteralSymbol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
