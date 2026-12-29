@@ -1,0 +1,3 @@
+# SIGN HOLD — December 29
+
+The exact gamma polynomial and magnitude of the free edge are verified. The previous statement of ν=+1 uses the relative difference derivative p_u for u=x−y. The literal LLC input b(x), p_α c(y) uses p_y P(u)=−p_u P(u). The endpoint sign must be reconciled with the physical input/descendant dictionary before any assertion of signed equality. Until this independent review is complete, HOLD the signed edge equivalence, and do not use ν=+1 as a literal Wick edge factor. All conclusions based on this proposed signed edge identification beyond its magnitude remain unverified. Binary Hom source and the separately formal marked graph computations are independent. No score was taken from this result.
