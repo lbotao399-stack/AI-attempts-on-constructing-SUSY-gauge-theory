@@ -1,0 +1,5 @@
+native p directions = raw two-endpoint checker directions, χ_v=2Xraw dotted
+qnative V charge factor 2*s_J using c2=-4 and V=Araw/2
+ζ_χ/g= -2*s_J ζ_BF,hat/g= rho_F/2 at rho_F=2 -> +1
+αhat/ζhat benchmark = -g/(32*pi**2)
+PASS — ordinary conditional normalization only, no actual ζ

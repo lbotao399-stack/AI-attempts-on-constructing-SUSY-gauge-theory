@@ -1,0 +1,4 @@
+PASS gamma, charge symmetric pair and antisym curvature matrices
+PASS every fully symmetric 3-spin Fierz coefficient (4x4^3 = 256)
+PASS gamma(D_mu F) gamma_mu = - D_mu F_mu nu gamma_nu modulo Bianchi
+Localized positive-exponent action coefficient -2 gamma(F(V)) gamma_mu X = - S_mu(raw)

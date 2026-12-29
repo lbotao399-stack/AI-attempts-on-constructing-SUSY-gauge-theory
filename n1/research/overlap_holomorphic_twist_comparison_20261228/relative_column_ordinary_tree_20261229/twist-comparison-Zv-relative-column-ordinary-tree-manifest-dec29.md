@@ -1,0 +1,25 @@
+# Exact source packet: relative physical source reductions and ordinary tree benchmark
+
+No score or actual ζ/g claim. Marked actual estimates remain conditional.
+
+- `twist-comparison-Zv-flat-open-interval-dec29.md` SHA256 `2f382491c1fb97c3d0fb5bb30cec840b545fb2e1bd37663c9a928296feccd7dd` (5926 bytes)
+- `twist-comparison-Zv-marked-two-weak-activity-dec29.md` SHA256 `204e6768019527cc1ce388275c84e4690dfbaaa81f3d6f363c80bb77c3443b35` (3238 bytes)
+- `twist-comparison-Zv-flat-transverse-gauge-interval-dec29.md` SHA256 `e7d4923c13c60fb3c39ed18c37646c813e22398717fc15a2a03a32f705a026ac` (5175 bytes)
+- `twist-comparison-Zv-flat-pair-sum-dec29.md` SHA256 `31b69d8eb16151afcfe817a8e7f3d8bcac64654a4ec3ce84473a06ebc835071d` (4985 bytes)
+- `twist-comparison-Zv-synchronized-column-difference-dec29.md` SHA256 `d07a87c896eef12db9ae25e3f8fb03ead30a72cdc7c560706c42986f06830294` (6227 bytes)
+- `twist-comparison-Zv-common-read-covariantizer-dec29.md` SHA256 `47d15fbc213dba7e3d4e6a5264ee23ea7f40c2482a8a2dd03603166b4fe5f4f0` (4549 bytes)
+- `twist-comparison-Zv-strong-flat-zero-read-dec29.md` SHA256 `918d29270b2ee46d1c6246502f7f4533f2b42828cb0ca7e7c9b660b43051ea10` (9111 bytes)
+- `twist-comparison-Zv-two-window-relative-cumulant-dec29.md` SHA256 `ba5262b91b06b7a3fbc01f54974734349455bd31b5db71ce4567fbd17288f51c` (8887 bytes)
+- `twist-comparison-Zv-relative-cumulant-support-dec29.md` SHA256 `bc0603f57109107c5f1dffb5625150b47852c17aea71d069b46890affbcb8fe6` (7479 bytes)
+- `twist-comparison-Zv-low-roster-relevant-mixing-rate-dec29.md` SHA256 `334d7d646af7aff299651b0083a1fc9a7b8d8d843279b6e76352a0184605be6e` (6411 bytes)
+- `twist-comparison-Zv-exact-blocked-spin-first-variation-dec29.md` SHA256 `03aef93f5a678d65e8814d09aa745b982edd8e22da87f3200032f990c7f110de` (7253 bytes)
+- `twist-comparison-Zv-selected-stationary-first-mark-dec29.md` SHA256 `d98277cdc35bedb2b46af183719bf85013c50ac4648979ed42ec98edf2bee42c` (7970 bytes)
+- `twist-comparison-Zv-pure-cubic-detector-first-order-dec29.md` SHA256 `669c39d338bdde29c906f8d8bf0f8387a11b9234dde7cd7ec383d2bbd83c0e82` (3530 bytes)
+- `twist-comparison-Zv-BF-tree-charge-normalization-dec29.md` SHA256 `66e71995629f16e242229090745510ebd4c874e2f1ec4b7bf61ffe6178fd9baa` (4014 bytes)
+- `twist-comparison-Zv-ordinary-classical-Noether-proof-dec29.md` SHA256 `e57382fe3d8e4b5214bdb74aa40347787a88c339adf11a55cf4d27868ab15e2e` (4865 bytes)
+- `twist-comparison-Zv-direct-flat-normalized-column-family-dec29.md` SHA256 `f8f4eceff8917c434093fa3c11e8c46039c7c1b3c99e864593873ed28734644e` (8833 bytes)
+- `twist-comparison-Zv-relative-column-ordinary-tree-peer-receipt-dec29.md` SHA256 `c4483e664b7b19ff8e389e3a8189a8f00938ec442a96ebb0bc1dee0c0af33896` (1970 bytes)
+- `check_twist_comparison_Zv_BF_tree_charge_frame_dec29.py` SHA256 `d8ec695c1b14a2fd4e7d4ad4566673ba707bf475d518bed78732d6733c1f91b0` (1636 bytes)
+- `Zv_BF_tree_charge_frame.out` SHA256 `ff6572e90809b5b0e9da92cf66b171525c3adeae0f5ba069b215c267ca9db8ea` (287 bytes)
+- `check_twist_comparison_Zv_ordinary_classical_Noether_dec29.py` SHA256 `ad3613391ed285b8ac3c93c50f1de5c17c24130d98f610d147326f6b46e337a3` (1713 bytes)
+- `Zv_ordinary_classical_Noether.out` SHA256 `1d70a87ba1216e6bbc5ae767b11e827b75e887f1abbbeebe2bee993f2ab031db` (287 bytes)
