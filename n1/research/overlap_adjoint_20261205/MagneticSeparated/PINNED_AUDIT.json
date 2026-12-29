@@ -1,0 +1,108 @@
+{
+  "input": "94d69593422238b784a8203087e6c1f363996e33",
+  "modules": {
+    "ApartBound": {
+      "log": "fbbc31efc62bb05e98f7306fb56f756cbcbe5b37dc49c3efdfc8378b4099c80c",
+      "reports": 3,
+      "sha256": "eab3e0abd058680dfaf635f03268ff084e61ebd281cf324733a305d3c4a71062",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartBound.lean"
+    },
+    "ApartChart": {
+      "log": "a8c7ebdeb77966e7daf81ae8205332afaef72d99b45aa4f65463fe97cbc250ad",
+      "reports": 5,
+      "sha256": "e026c083eecc11054560c4981f8e6549611e86bd5c8c5cdcafb849df791df3bf",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartChart.lean"
+    },
+    "ApartCut": {
+      "log": "1c800eda46bdf65052fd965e4370b208d9d64ed38d57aff4ba2b0f0b4c67b12a",
+      "reports": 6,
+      "sha256": "771928613935024c13e7ff12d567ad86e79daf5fc1ea89de96d65d87b45e7f38",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartCut.lean"
+    },
+    "ApartDensity": {
+      "log": "efa0d464af2b8e8d164d89b29cb57f33acdcdd8e6053a811d8025a1161cc5e20",
+      "reports": 9,
+      "sha256": "cf96fc51e8a53e855ef18ca4ef81b85903ecc39fb147ab3192105fb977d8808f",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartDensity.lean"
+    },
+    "ApartFactor": {
+      "log": "db7bf51dc755671a63040a740c65c8a35f111a0e887e37d482a201745523796d",
+      "reports": 9,
+      "sha256": "a3e3aea46d0b14903461c313619bbe9e5ca18832438c159a753964fcb1e480a5",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartFactor.lean"
+    },
+    "ApartHeld": {
+      "log": "0b3941503652e8751755016e20df344d16d8385cae85dcef3783ee43733d1943",
+      "reports": 4,
+      "sha256": "3335a0a78926d93fd5957ee81e9e898c2f85d78e8669d3aa66dc0800d2101567",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartHeld.lean"
+    },
+    "ApartKernel": {
+      "log": "632683eb4951fd7b7ba60aa2a002b557946d7b23193b428d97234f5f9659ef48",
+      "reports": 7,
+      "sha256": "09a3627183c4851644023f9c7c36a668827a83ab63a8087bc3c43b31a4efdb7b",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartKernel.lean"
+    },
+    "ApartLength": {
+      "log": "ff0bb4cf6e27dcc9ab4e97567df087972b783e15ff908e25e1ec291016806a05",
+      "reports": 5,
+      "sha256": "fe976854bf10c32aecef8739c488b533ead2d9e52f0937c8286d5acc23d1f0f7",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartLength.lean"
+    },
+    "ApartLimit": {
+      "log": "5a806b95f6de07cad302270dc88413cadc4c3c5dd883578769788ef7e8aa90db",
+      "reports": 4,
+      "sha256": "d1b14efaef31e39e925e095a6521f8cc1e8f8dc72f4885fa85bf2485b3aa0636",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartLimit.lean"
+    },
+    "ApartPrice": {
+      "log": "0d34ba93ebf7a27ec69a46d1700c888abb50a94e9e9ba49ae17ee24988b1a9f4",
+      "reports": 13,
+      "sha256": "30c41b27c65e9ff4f76b060e706f95f049069cb26ccea851c8929a9cbd8099ec",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartPrice.lean"
+    },
+    "ApartPull": {
+      "log": "a933f396a485b0908c11ef815a0213573116ff573798f96a9dcf948a4969ea53",
+      "reports": 5,
+      "sha256": "583348bac77f09b8d50919c141802632286c27d36ea517decad200d17dc03c23",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartPull.lean"
+    },
+    "ApartReach": {
+      "log": "c4ca571454efcd9461d3a18e3d4dff55b3beddde8a1079938f87d75979887422",
+      "reports": 10,
+      "sha256": "755c60f81031382439d3fb3c8c2d9c33c273d3f307501992c60dbe6a346e35c2",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartReach.lean"
+    },
+    "ApartSector": {
+      "log": "c4eb1461c67b989db9b965dbe85b2a3ee5106f95fbc63d47d72af2c5150ee45d",
+      "reports": 1,
+      "sha256": "7b2949e8462e98dad49ba5412cf01b7d66555f2a05da1b6f60b62908d38dfd0d",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartSector.lean"
+    },
+    "ApartSeven": {
+      "log": "7cd9b2a63bd451cfb07c05446c64e2d35a3bd7c20a78ad37d51b79a235158f67",
+      "reports": 12,
+      "sha256": "16e27ccf9f2c2e86fe772589ef6b6947c112a493e198d441af975574976304f1",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartSeven.lean"
+    },
+    "ApartWords": {
+      "log": "134ad1c78511fe6b39f42fba15612ce1eca09dc85102d0864563ad98f7372765",
+      "reports": 8,
+      "sha256": "3a2df7aa3517f448b042d566eb1a52e9e3cc0ff49d14220a4b398ec7637acad8",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticSeparated/ApartWords.lean"
+    }
+  },
+  "parent": {
+    "audit": "f6d20b9e26d981312fa56c5a601c7dc9d15d518505132200488e7d7e339ef394",
+    "cache": "5077c07e073c286f1617237468d85827585879fc041a7b61738ffa618a745b1d",
+    "comparison_audit": "15acb4025bf9730c725239abef79b3d9d3fca8f503cf5c93e647bf74bf2cbe6e",
+    "driver": "48ccb166d8821d40bd73ec78a17a58953e95eba7507aad36ffb28556265c0ac6",
+    "inputs": "f3c48164b9e214e91313b93064383d4401224651eac9a71884e06e555ff493bc",
+    "joint": "b29f4030fd9007e44bae68505696e6c996a48a2b4bcf1594d28289b1af368db7",
+    "manifest": "06d1adfa6d53388a8d6d1319d6d30f3afba2df160349a2c92e0e15fb4f09f2ae",
+    "modules": 13,
+    "reports": 177,
+    "revision": "8a6e0936422afb677b513e803338af8a642f0d0b",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}
