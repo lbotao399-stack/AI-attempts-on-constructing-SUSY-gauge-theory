@@ -1,0 +1,28 @@
+'XuGap.ActualRepairCenterChartDec30.frame_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCenterChartDec30.chart_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCenterChartDec30.restoreRepair_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOddSignDec30.center_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOddSignDec30.coords_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOddSignDec30.selector_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOddSignDec30.selector_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairChosenChartDec30.actual_center_chart_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairChosenChartDec30.actual_center_repair_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairDeckChartDec30.lifted_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairDeckChartDec30.repaired_deck_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairDeckChartDec30.right_lift_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.invariant_partition_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.frameSection_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.bitAction_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.effectiveFrame_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.effectiveFrame_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.treeFrame_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.treeBits_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairOrbitMeasureDec30.actualTreeFrame_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

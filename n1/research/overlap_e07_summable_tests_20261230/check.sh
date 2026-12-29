@@ -50,6 +50,25 @@ compile "$here" MeasuredLift
 compile "$here" Representatives
 compile "$here" RetainedReading
 compile "$here" PointwiseLift
+compile "$here" MeasureBound
+compile "$here" ScalarNet
+compile "$here" VectorLimit
+compile "$here" VariationLimits
+compile "$here" SimpleAction
+compile "$here" SimpleDiff
+compile "$here" ProductBudget
+compile "$here" SimpleBound
+compile "$here" SeriesMeasure
+compile "$here" Weight
+compile "$here" SimpleLimit
+compile "$here" WeightExists
+compile "$here" IndicatorWeight
+compile "$here" ModeBudget
+compile "$here" LeastBudget
+compile "$here" VectorBox
+compile "$here" WeightedSeries
+compile "$here" VectorAssignment
+compile "$here" VectorLift
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 75
-test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 33
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 107
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 39

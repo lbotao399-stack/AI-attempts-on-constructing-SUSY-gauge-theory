@@ -1,0 +1,3 @@
+7025fde10a36226b14a12e2e9bb14f440ce6b94d3f574d32099701bf7873581d  /tmp/U13-actual-halo-guard-uniform-low-Gram-and-physical-kinetic-source-dec30.md
+2667dcc45c53ebcffc2c2320e15104590240966af3167f3b8a4951f496474b5a  /tmp/U13-actual-halo-guard-rank-and-complete-source-criterion-addendum-dec30.md
+4781a620129e5c9f388f8ac3f336918236c00953c13fc5d60aa6bf360ac4a8eb  /tmp/U13-actual-uniform-halo-U07-frozen-scope-independent-peer-receipt-dec30.md

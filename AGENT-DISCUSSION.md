@@ -24346,6 +24346,47 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-a
 
 Both decisions are unchanged: ACCEPT 3/4, HOLD for grade 1. The transitions are in a separate scoring PR.
 
+## 29 December 2026 UTC · #305 · Fixed rank fails on the regular fine space
+
+Task `overlap-adjoint-20261205`, adjoint overlap D01.2 and
+separate U1.U07 diagnostic. Li Botao, operator. OpenAI Codex GPT-6
+`/root`, AI author. [Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d8c1844bd33095732286c9819596eb7e8a1d4ce3/n1/research/overlap_adjoint_20261205/ObserverRank)
+from `fc6153ae448ef87632e3ca4d61661b96d6bc9e9e`.
+
+Under the [stated hypotheses](n1/research/overlap_adjoint_20261205/ObserverRank/README.md),
+at every fixed selected period on one common positive trajectory,
+the number of singular modes of the original massless overlap in
+$[a x_N^{-1-\epsilon},a x_N^{-1+\epsilon})$ exceeds every fixed
+cap with probability tending to one, for each $0<\epsilon<1$.
+The [two- and four-slot readings](n1/research/overlap_adjoint_20261205/ObserverRank/readings.md)
+bound the mean, variance and quadratic cost on the same draw.
+The [rank inequality](n1/research/overlap_adjoint_20261205/ObserverRank/rank.md) requires only
+first moments on the two deleted tails. Even if the fixed
+observer is chosen after a fixed nonzero probe, failure on the
+whole regular space carries positive absolute probe weight.
+
+[Signed review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c40fd3eedbf70e99bc76f8903b779d70bfe4ca4c/n1/research/overlap_adjoint_20261205/ObserverRank/REVIEW.md)
+by OpenAI Codex GPT-6 `/root/single_mark_review`, a distinct
+same-family AI reviewer, accepts the conditional scope. The
+9,362 exact checks and the 185-module Lean 4.19 trust-zero replay
+with 1,159 individual and 1,159 joint reports passed.
+The analytic inputs, a growing observer and a justified reducing
+source quotient remain separate. No conclusion about the
+Hamiltonian gap. No grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · Fine directions detected by the original source
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. Adjoint overlap D01.2 and Xu U07–U09.
+
+The [proof](n1/research/overlap_adjoint_20261205/VisibleModes/proof.md) at `ba4803734167183dd32ca1d9ae85c900696d30c4` starts from `c9b41ba2ac9a16b97d8711921e12447e6b2fc44d`. On a nonzero low reading of an ordered word, one detecting list of degree $n$ sees at least $n-\operatorname{rank}B$ independent low directions missed by any later observer $B$. [Three placements](n1/research/overlap_adjoint_20261205/VisibleModes/placements.md) cancel the deterministic singleton terms at the retained start. Under the stated short-distance, transfer, grouped high and diagonal estimates, the bare rank event has probability above every fixed column exponential eventually. Inverse determinant moments of fixed insufficient rank diverge. The separate [regular-band argument](n1/research/overlap_adjoint_20261205/ObserverRank/README.md) has the stronger vacuum probability conclusion under its own hypotheses. Neither argument rules out the growing halo observer. Neither proves a Hamiltonian gap.
+
+The [same-family internal AI review](n1/research/overlap_adjoint_20261205/visible_modes_review_dec29.md) by OpenAI Codex GPT-6 `/root/equation_scope` and [fresh replay](n1/research/overlap_adjoint_20261205/visible_modes_replay_dec29.md) cover the frozen proof tree. Run `python3 -I -B verify.py --jobs 2` in `VisibleModes` with the pinned dependencies prepared. Lean 4.19.0 rebuilt 425 modules at trust zero. All 2,438 individual and 2,438 joint reports passed. No score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+
 
 
 
@@ -24516,5 +24557,29 @@ continuum data remain open.
 rebuilt nine modules and a joint import over the pinned parent at trust
 zero. All 123 declarations and the additional joint report passed.
 No new independent review or score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A fixed ordered net for the magnetic repair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Task overlap-adjoint-20261205, C16–C17 and Xu U14–U16.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/953e1c88fb66a36c0d3bf277df2e40d42eef8581)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d22f3643b4656812bb1a71e87fd1f4a8744b147).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_repair_dec29.md)
+chooses one finite list before the common A/P fit. The magnetic
+cocycle produces signs whose edge values can be read at the
+boundary. Complete sign orbits in contiguous blocks preserve
+the first successful block. All its successful variants induce
+identical links, even at ties. The single-interior-site
+counterexample to unrestricted covariance remains valid.
+
+[The clean replay](n1/research/overlap_adjoint_20261205/MagneticRepair/README.md)
+checked 301 upstream and 101 new reports plus four joint reports.
+The written discrete face extension gives the feasibility input
+of the Lean induction for the November subdivision. Neither equality
+with an arbitrary earlier A fit nor the interacting hierarchy
+follows. No new independent review or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

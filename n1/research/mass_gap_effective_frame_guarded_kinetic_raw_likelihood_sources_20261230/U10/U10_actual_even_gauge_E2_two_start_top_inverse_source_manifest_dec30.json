@@ -1,0 +1,14 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "restricted actual pure-gauge E two-start top-block inverse arithmetic; math-only no grade",
+  "source": {
+    "name": "u10-actual-even-gauge-E2-two-start-top-inverse-telescope-dec30.md",
+    "sha256": "a2823a2f01c72781f9a60b682883dd2f4d9fbcb0f4e178f2115972f1b0bdec2e",
+    "bytes": 5762,
+    "peer": "B1/B7 ACCEPT actual scalar top H and inverse telescope, normalized child recurrence, lower coords absent, boundary ΔD, raw t exact; full nonprincipal/weak/actual source still named"
+  },
+  "peer_addendum": {
+    "source": "b6e5034d4004ed8efd415b54b2aecc1390d75f1cfb69ada8f0423b385fa624fa",
+    "B7": "ACCEPT actual principal formal activity-degree zero after common scalar/W, no physical determinant constant or per-U normalization"
+  }
+}

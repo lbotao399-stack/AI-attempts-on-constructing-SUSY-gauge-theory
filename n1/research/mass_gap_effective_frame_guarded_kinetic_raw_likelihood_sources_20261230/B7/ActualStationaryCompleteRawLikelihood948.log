@@ -1,0 +1,12 @@
+'XuGap.ActualStationaryCompleteRawLikelihood948.whole_weight_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawLikelihood948.whole_likelihood_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawLikelihood948.whole_likelihood_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawLikelihood948.whole_signed_likelihood_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

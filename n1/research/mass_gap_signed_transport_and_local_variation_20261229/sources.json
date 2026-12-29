@@ -1,0 +1,313 @@
+{
+  "XuGap.SignedTransportAndVariation": {
+    "imports": [
+      "XuGap.Sprint19RegisteredWindow",
+      "XuGap.Sprint28ChiralSlots",
+      "XuGap.Sprint28ProjectedPair",
+      "XuGap.Sprint28RepairWindow",
+      "XuGap.Sprint30FieldEquation"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/SignedTransportAndVariation.lean",
+    "prints": 0,
+    "sha256": "a0027a407b326ba66803185d91357b1a6a3f84fa9f0661c39ae088d0ab74e37d"
+  },
+  "XuGap.Sprint19AffineRows": {
+    "imports": [
+      "XuGap.Sprint19FiniteColumns"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19AffineRows.lean",
+    "prints": 4,
+    "sha256": "07c1ea8020eb82058c8d431327c461ebc8ca72029f111f1cdd3e73029785562d"
+  },
+  "XuGap.Sprint19FiniteColumns": {
+    "imports": [
+      "XuGap.Sprint19Precision"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19FiniteColumns.lean",
+    "prints": 11,
+    "sha256": "253d73bcd712fa9ffce36e6523e1468809d57b175edbd5b5d2349233bc487480"
+  },
+  "XuGap.Sprint19Gaussian": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19Gaussian.lean",
+    "prints": 14,
+    "sha256": "663d0ae4682cf968a088fee3cd699be383a1d3a9f349c24a1e5e46bfc649b1b7"
+  },
+  "XuGap.Sprint19HardDecisions": {
+    "imports": [
+      "XuGap.Sprint19WindowPrice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19HardDecisions.lean",
+    "prints": 5,
+    "sha256": "e7d09cf03b056c706257e1c38845b090e19e24ce603836814ffb5cff40159631"
+  },
+  "XuGap.Sprint19HeldPrice": {
+    "imports": [
+      "XuGap.Sprint19HeldSlice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19HeldPrice.lean",
+    "prints": 10,
+    "sha256": "1fbc8b14a94c6d5280980615e62aaca670a5f37b2a280588e189d6c32ab4604e"
+  },
+  "XuGap.Sprint19HeldRead": {
+    "imports": [
+      "XuGap.Sprint19HeldPrice",
+      "XuGap.Sprint19SignedRoster"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19HeldRead.lean",
+    "prints": 5,
+    "sha256": "da4a191685b3762f890a62a8e7a8c5edb13a6b7a9c5fd1ab59e148badd9ea650"
+  },
+  "XuGap.Sprint19HeldSlice": {
+    "imports": [
+      "XuGap.Sprint19WindowPrice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19HeldSlice.lean",
+    "prints": 14,
+    "sha256": "0029ad2356ddf1dfdbe89fb0a8736171f88450184096e6ebe6901011a0fb48e7"
+  },
+  "XuGap.Sprint19History": {
+    "imports": [
+      "XuGap.Sprint19JointEntropy"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19History.lean",
+    "prints": 9,
+    "sha256": "6540fb230d7c42a0bb9f3abd5c0e87e92f8e78ad853c6a9a0ba1c2ab4fe497af"
+  },
+  "XuGap.Sprint19JointEntropy": {
+    "imports": [
+      "XuGap.Sprint19Gaussian",
+      "XuGap.Sprint19SignedTransport"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19JointEntropy.lean",
+    "prints": 9,
+    "sha256": "cfd191ec3b77d3a634b90744d9fc49d0fecc30a3f7475794ff39a8a7e119acc5"
+  },
+  "XuGap.Sprint19JointWitness": {
+    "imports": [
+      "XuGap.Sprint19WindowPrice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19JointWitness.lean",
+    "prints": 11,
+    "sha256": "490743cf40973bfb2a1a99f87739571b69a14deaa9fe91167f3e4d03c2d987b1"
+  },
+  "XuGap.Sprint19LogMass": {
+    "imports": [
+      "XuGap.Sprint19PhysicalWindow"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19LogMass.lean",
+    "prints": 5,
+    "sha256": "64b9db12ce35e8664646706ed331a46043a1452ec8676538ab527fd30970512c"
+  },
+  "XuGap.Sprint19PhysicalWindow": {
+    "imports": [
+      "XuGap.Sprint19AffineRows",
+      "XuGap.Sprint19HeldRead",
+      "XuGap.Sprint19QuadraticWeight",
+      "XuGap.Sprint19ScaleWitness",
+      "XuGap.Sprint19JointWitness"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19PhysicalWindow.lean",
+    "prints": 53,
+    "sha256": "0e0cfb63f23161e6f978067dc5f8417ac83703c1ad59c491c80a08a4e48b3309"
+  },
+  "XuGap.Sprint19Precision": {
+    "imports": [
+      "XuGap.Sprint19JointEntropy"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19Precision.lean",
+    "prints": 12,
+    "sha256": "c9f36d3739e383b44a8593996d94591f1b96c62000a0bc73856aea2687b1fce0"
+  },
+  "XuGap.Sprint19QuadraticWeight": {
+    "imports": [
+      "XuGap.Sprint19History"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19QuadraticWeight.lean",
+    "prints": 4,
+    "sha256": "0e6bfeb027e2e074bf58b427fd030e556ae74faab061fa2b8beba9cf6e2d9f92"
+  },
+  "XuGap.Sprint19RegisteredWindow": {
+    "imports": [
+      "XuGap.Sprint19WeightedWindow"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19RegisteredWindow.lean",
+    "prints": 6,
+    "sha256": "ee90d1a35d56935cf2ba32fee8afe9a1882a5efc62e96b5395ab80dea913c83b"
+  },
+  "XuGap.Sprint19ScaleWitness": {
+    "imports": [
+      "XuGap.Sprint19WindowPrice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19ScaleWitness.lean",
+    "prints": 11,
+    "sha256": "605162cda288ee64c1995228369157053f59631cda113b649ad7bc00fd1fd477"
+  },
+  "XuGap.Sprint19SignedRoster": {
+    "imports": [
+      "XuGap.Sprint19HardDecisions"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19SignedRoster.lean",
+    "prints": 7,
+    "sha256": "5a3277f36b16e7f5c64f4c4f62b573a520c4d61bd2d97a9388772ce9af4df779"
+  },
+  "XuGap.Sprint19SignedTransport": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19SignedTransport.lean",
+    "prints": 6,
+    "sha256": "33f5a379c8234f11388aa400ee4d67c80cf84649112599682cb52e46f59dced5"
+  },
+  "XuGap.Sprint19TiltedHistory": {
+    "imports": [
+      "XuGap.Sprint19TiltedPrice"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19TiltedHistory.lean",
+    "prints": 3,
+    "sha256": "69aebceecabca6075c23e08e09a9506f1d1a14af964b8cb372e1a645668fcedf"
+  },
+  "XuGap.Sprint19TiltedPrice": {
+    "imports": [
+      "XuGap.Sprint19LogMass"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19TiltedPrice.lean",
+    "prints": 6,
+    "sha256": "2783fe6c311d778f0d1e68d7362c0c65fe6596ec584ec14f496dce527660b608"
+  },
+  "XuGap.Sprint19WeightedWindow": {
+    "imports": [
+      "XuGap.Sprint19TiltedHistory"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19WeightedWindow.lean",
+    "prints": 4,
+    "sha256": "6ff150a4dd65890bdce41e24b033676489042473f1a05ced73eb7a9f2f49e949"
+  },
+  "XuGap.Sprint19WindowPrice": {
+    "imports": [
+      "XuGap.Sprint19FiniteColumns",
+      "XuGap.Sprint19History"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint19WindowPrice.lean",
+    "prints": 9,
+    "sha256": "fab1cd121d57bafba08c7c649538617405b5834913c89d5f9e36b0378233c8b1"
+  },
+  "XuGap.Sprint28ChainResidual": {
+    "imports": [
+      "XuGap.Sprint28FrameBlocks"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28ChainResidual.lean",
+    "prints": 5,
+    "sha256": "6cf4fe41574dcfe7a63b94f46b37591ed240ad02d0954a05705a85bee1abceab"
+  },
+  "XuGap.Sprint28ChiralSlots": {
+    "imports": [
+      "XuGap.Sprint28ChainResidual"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28ChiralSlots.lean",
+    "prints": 15,
+    "sha256": "8cca62eb30da557b223ad1736b54ed3834f4a6b8410a35d291e5b9ec59046b6d"
+  },
+  "XuGap.Sprint28FrameBlocks": {
+    "imports": [
+      "XuGap.Sprint28MarkedOrder"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28FrameBlocks.lean",
+    "prints": 6,
+    "sha256": "3560f8b671faa9d00d057854322694fba539d91843288fc363657ce95d33cc47"
+  },
+  "XuGap.Sprint28IncomingCAR": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28IncomingCAR.lean",
+    "prints": 11,
+    "sha256": "64dd394ea141c846af79dd4676d27708e31ff5fc525a8b3f5bd6c29aa0ad9b87"
+  },
+  "XuGap.Sprint28MarkedOrder": {
+    "imports": [
+      "XuGap.Sprint28MovingColumn"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28MarkedOrder.lean",
+    "prints": 6,
+    "sha256": "d9e6b87e254044596cb4f012f3165c6a2ee1127309844c739408b485e1c5400f"
+  },
+  "XuGap.Sprint28MovingColumn": {
+    "imports": [
+      "XuGap.Sprint28IncomingCAR"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28MovingColumn.lean",
+    "prints": 11,
+    "sha256": "3303b3402e2924500c1f003998ad8c9dc52d35a68da3e3260276a59a9646a3c7"
+  },
+  "XuGap.Sprint28ProjectedPair": {
+    "imports": [
+      "XuGap.Sprint28IncomingCAR"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28ProjectedPair.lean",
+    "prints": 7,
+    "sha256": "d739d6219bda0a17a6e50d2cd8e146ea39f8b9a2c4afadba18a54acf7e660e98"
+  },
+  "XuGap.Sprint28RepairWindow": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint28RepairWindow.lean",
+    "prints": 3,
+    "sha256": "49e8b4adfa1f53291f2d31899beb02f95fd4cc4b4032ce703d68420b553bb48f"
+  },
+  "XuGap.Sprint30AxialRegister": {
+    "imports": [
+      "XuGap.Sprint30HistoryTransfer",
+      "XuGap.Sprint30ExternalCopies"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30AxialRegister.lean",
+    "prints": 3,
+    "sha256": "33baeac7b7cfb8c37d80d8ce57e2c3dbc154e253db58d24f884477f247c30be9"
+  },
+  "XuGap.Sprint30AxialSquare": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30AxialSquare.lean",
+    "prints": 4,
+    "sha256": "8fdb3c36f379c0be0f4548de16fd6a24ee2b67540c1ab30babc8dac945ed0f25"
+  },
+  "XuGap.Sprint30ExternalCopies": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30ExternalCopies.lean",
+    "prints": 6,
+    "sha256": "0dcfb053cb52a321cc977f90bf514c6928349f8c011c46efa9687fd7a225b04f"
+  },
+  "XuGap.Sprint30FieldEquation": {
+    "imports": [
+      "XuGap.Sprint30TwoContacts",
+      "XuGap.Sprint30FreeDiagonal"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30FieldEquation.lean",
+    "prints": 3,
+    "sha256": "c29a5c1c65b3eda8b36091b961ebc29ae56c6fa1d13f72832076cae60ce37382"
+  },
+  "XuGap.Sprint30FreeDiagonal": {
+    "imports": [],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30FreeDiagonal.lean",
+    "prints": 6,
+    "sha256": "e0056daa77364b4d14553410d2319db2252f31c68e1a498b4a303f2b9a47ef29"
+  },
+  "XuGap.Sprint30HistoryTransfer": {
+    "imports": [
+      "XuGap.Sprint30AxialSquare"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30HistoryTransfer.lean",
+    "prints": 8,
+    "sha256": "919cb101d34f66dc42f91f9591e2e04bbd7126ba9410a2010bb19f3cb6481714"
+  },
+  "XuGap.Sprint30OrderedRows": {
+    "imports": [
+      "XuGap.Sprint30AxialRegister"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30OrderedRows.lean",
+    "prints": 7,
+    "sha256": "4093508f24d8fcf3801e953292bb883f80b148bc0a38f54801cc85040a1cc0d5"
+  },
+  "XuGap.Sprint30TwoContacts": {
+    "imports": [
+      "XuGap.Sprint30OrderedRows"
+    ],
+    "path": "n1/research/mass_gap_signed_transport_and_local_variation_20261229/XuGap/Sprint30TwoContacts.lean",
+    "prints": 4,
+    "sha256": "784c9675d7647080780e3a1f474440b21538cc1a27d8ba2546f838ed08aa9f8a"
+  }
+}

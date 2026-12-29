@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryRawRosterLikelihood948.roster_likelihood_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRawRosterLikelihood948.roster_likelihood_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRawRosterLikelihood948.roster_likelihood_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

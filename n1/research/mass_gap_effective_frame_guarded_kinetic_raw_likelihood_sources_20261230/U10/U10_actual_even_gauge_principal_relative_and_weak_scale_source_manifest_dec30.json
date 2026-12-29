@@ -1,0 +1,19 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "actual restricted weak scale/inner segment and pure-gauge principal marked-only relative source; source-only, no strict Lean or grade",
+  "files": [
+    {
+      "name": "u10-actual-E2-weak-Gaussian-short-reduction-scale-separation-dec30.md",
+      "sha256": "2251d657749f0202ca17c1459d8535c713e2c7e0157b1a233483dd3c7710ff73",
+      "bytes": 6343,
+      "peer": "B7 ACCEPT db0a3902 with explicit correction allowance multiplies both t and S^-1; final source2251d657 incorporates correction; actual physical normalized row (4)/complete source remain"
+    },
+    {
+      "name": "u10-actual-even-gauge-principal-marked-only-relative-Integrand-source-dec30.md",
+      "sha256": "b6e5034d4004ed8efd415b54b2aecc1390d75f1cfb69ada8f0423b385fa624fa",
+      "bytes": 6030,
+      "peer": "B1 ACCEPT exact relative Integrand selection, literal formal zero unmarked activity degree not setting determinant constant; selected finite Gaussian vs ideal, all actual residuals retained"
+    }
+  ],
+  "remaining": "Actual original nonlinear integrated weak/forced/nonprincipal root, full true generated signed source and normalized gauge-only Short2/4; no physical decoupling."
+}

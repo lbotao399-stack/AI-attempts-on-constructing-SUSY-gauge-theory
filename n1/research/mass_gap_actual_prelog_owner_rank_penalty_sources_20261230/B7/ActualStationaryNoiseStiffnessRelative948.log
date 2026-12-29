@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNoiseStiffnessRelative948.actual_noise_stationary_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNoiseStiffnessRelative948.actual_noise_relative_resolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

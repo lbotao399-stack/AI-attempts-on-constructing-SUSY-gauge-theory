@@ -1,0 +1,369 @@
+[
+  {
+    "module": "VisibleModes.VisibleRight",
+    "file": "VisibleRight.lean",
+    "sha256": "947990f1c59512fe079b1a3cc439cc9a6d359285b14cd48f10978cba6a5cd68f",
+    "reports": [
+      "XuGap.visible_inverse",
+      "XuGap.visible_rank",
+      "XuGap.visible_of_right",
+      "XuGap.visible_implication",
+      "XuGap.visible_hidden"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleHeight",
+    "file": "VisibleHeight.lean",
+    "sha256": "65662d3456c1730efe2716198c29a85e3e01237014d9034acf5b12804a06b688",
+    "reports": [
+      "XuGap.visible_cut",
+      "XuGap.visible_word",
+      "XuGap.visible_skew",
+      "XuGap.visible_defect",
+      "XuGap.visible_cut_entry"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleKinetic",
+    "file": "VisibleKinetic.lean",
+    "sha256": "ed1722b560159c3e4b883b80c4c4bffe7a3ad6a789af70c7db50d1c33b9ae43a",
+    "reports": [
+      "XuGap.visible_kinetic",
+      "XuGap.visible_outside",
+      "XuGap.visible_zero"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleStrict",
+    "file": "VisibleStrict.lean",
+    "sha256": "3b7c75e1867f582ff5a74d3862dcf9c97eb443f72191bf79d1919b1b40559cd6",
+    "reports": [
+      "XuGap.visible_positive",
+      "XuGap.visible_strict"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleBlade",
+    "file": "VisibleBlade.lean",
+    "sha256": "e8bd28b6815020249a6c2a82b326ae85fbf0f5ac78b12435743c06758807aae4",
+    "reports": [
+      "XuGap.visible_blade_inverse",
+      "XuGap.visible_center",
+      "XuGap.visible_center_defect",
+      "XuGap.visible_center_whole"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleRead",
+    "file": "VisibleRead.lean",
+    "sha256": "fae2371cc3c915c7274ed2914d809a1f1df10fe8849cd0d445ea88b82aeb1cef",
+    "reports": [
+      "XuGap.visible_sum",
+      "XuGap.visible_read",
+      "XuGap.visible_packet",
+      "XuGap.visible_scalar",
+      "XuGap.visible_exact"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleLow",
+    "file": "VisibleLow.lean",
+    "sha256": "254ad9a2dad15e86ac5fd0d68c780b5ca7f724e452299605766c08cae68892be",
+    "reports": [
+      "XuGap.visible_low",
+      "XuGap.visible_full",
+      "XuGap.visible_binding",
+      "XuGap.visible_unfiltered",
+      "XuGap.visible_low_defect",
+      "XuGap.visible_massive_hit"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleBorel",
+    "file": "VisibleBorel.lean",
+    "sha256": "b1716bfbf863a1c0f80acf15430218dfed2ba3e598cf58773d29935aa646e6f2",
+    "reports": [
+      "XuGap.visible_contract_borel",
+      "XuGap.visible_lines_borel",
+      "XuGap.visible_low_borel",
+      "XuGap.visible_full_borel"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleProfiles",
+    "file": "VisibleProfiles.lean",
+    "sha256": "04f0d2a1d2aaaa257ebfa8bd41d9b41ee59a4df278883cec26361cbb93473e36",
+    "reports": [
+      "XuGap.visible_free_vector",
+      "XuGap.visible_each",
+      "XuGap.visible_three"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleDiagonal",
+    "file": "VisibleDiagonal.lean",
+    "sha256": "2a3c0675f071865ee41650a4199efb446fda48324c18391f6fa783c3cd21633a",
+    "reports": [
+      "XuGap.visible_choice",
+      "XuGap.visible_choice_unit",
+      "XuGap.visible_choice_cap",
+      "XuGap.visible_mix",
+      "XuGap.visible_diagonal",
+      "XuGap.visible_uniform"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleCancel",
+    "file": "VisibleCancel.lean",
+    "sha256": "323b9569cf8193646fc991a73f85908de8ac5c39ed06b833ad08abf392faa81b",
+    "reports": [
+      "XuGap.visible_margin",
+      "XuGap.visible_cancel"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleCap",
+    "file": "VisibleCap.lean",
+    "sha256": "e1f58a04ae57bd4ff7b6016b47918e54b108d48b98046024aeae0b00cc6eb7b8",
+    "reports": [
+      "XuGap.visible_prod_bound",
+      "XuGap.visible_sum_bound",
+      "XuGap.visible_count",
+      "XuGap.visible_contract_cap",
+      "XuGap.visible_line_cap",
+      "XuGap.visible_cap"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleIntegral",
+    "file": "VisibleIntegral.lean",
+    "sha256": "7b721f0b60d594e0b3ad04d7eb9931e5b1566a62a5552c0b327fac325f3520d0",
+    "reports": [
+      "XuGap.visible_mass",
+      "XuGap.visible_probability",
+      "XuGap.visible_signed"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleFamily",
+    "file": "VisibleFamily.lean",
+    "sha256": "2e2a90201e8c6163ab62995fa06f01b549b29039f0b5f0de8cb190eec9df4c72",
+    "reports": [
+      "XuGap.VisibleFamily",
+      "XuGap.VisibleFamily.source",
+      "XuGap.VisibleFamily.low",
+      "XuGap.VisibleFamily.weight",
+      "XuGap.VisibleFamily.hit",
+      "XuGap.visible_price",
+      "XuGap.VisibleFamily.budget",
+      "XuGap.VisibleFamily.source_borel",
+      "XuGap.VisibleFamily.low_borel",
+      "XuGap.VisibleFamily.weight_borel",
+      "XuGap.VisibleFamily.hit_borel",
+      "XuGap.VisibleFamily.dominates",
+      "XuGap.VisibleFamily.nonneg"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleFinite",
+    "file": "VisibleFinite.lean",
+    "sha256": "a437dc30f2170c9f0939aebda2a12cc950daacbf45264f627164448280cfe713",
+    "reports": [
+      "XuGap.VisibleFamily.bound",
+      "XuGap.VisibleFamily.max_weight",
+      "XuGap.VisibleFamily.max_low",
+      "XuGap.VisibleFamily.finite_weight",
+      "XuGap.VisibleFamily.finite_source",
+      "XuGap.VisibleFamily.finite_low"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleEvent",
+    "file": "VisibleEvent.lean",
+    "sha256": "52c7cdebd7a3298fd9e43c422b1f530ceea15d478fc38f7a69bc5d24f19f3b97",
+    "reports": [
+      "XuGap.visible_empty",
+      "XuGap.VisibleFamily.some_read",
+      "XuGap.VisibleFamily.admitted",
+      "XuGap.VisibleFamily.hit_mass",
+      "XuGap.VisibleFamily.hit_probability",
+      "XuGap.VisibleFamily.hit_signed"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleVector",
+    "file": "VisibleVector.lean",
+    "sha256": "e4dc259c896969de59a5ab491c8b1f38fa5756ea334cb5a7f7f72acd91390920",
+    "reports": [
+      "XuGap.visible_nested",
+      "XuGap.visible_all_cuts",
+      "XuGap.visible_kernel_unit",
+      "XuGap.visible_vector",
+      "XuGap.visible_factor"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleWitness",
+    "file": "VisibleWitness.lean",
+    "sha256": "be977610ac5c3c7321fbf3b6b5f18f24a4ac0506f18495aeaa9c6b0d03d6294e",
+    "reports": [
+      "XuGap.VisibleFamily.witness"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleRate",
+    "file": "VisibleRate.lean",
+    "sha256": "908d9d04af77f65efce6c18a14e9eb29f395222def8d9144d89c8d24997001e3",
+    "reports": [
+      "XuGap.visible_rate",
+      "XuGap.visible_column_rate"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleMargins",
+    "file": "VisibleMargins.lean",
+    "sha256": "9306b7610e09f721715ace606056c7211e1c60fa4e4d120418378a9de647c7f2",
+    "reports": [
+      "XuGap.VisibleFamily.seaLaw",
+      "XuGap.visible_signed_margin",
+      "XuGap.visible_weight_limit",
+      "XuGap.visible_prob_limit"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleDet",
+    "file": "VisibleDet.lean",
+    "sha256": "7adbc5cb4a8eb2b0623eae7ca14cd8f60c9e138d80921da810cd40884d09b73a",
+    "reports": [
+      "XuGap.visible_det",
+      "XuGap.VisibleFamily.singular",
+      "XuGap.visible_infinite",
+      "XuGap.VisibleFamily.inverse"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisiblePlateau",
+    "file": "VisiblePlateau.lean",
+    "sha256": "79fb33a21be965987c6467fed613a17e39f9ca48e0ecb14ca53b320738740d5a",
+    "reports": [
+      "XuGap.visible_plateau",
+      "XuGap.visible_exponential",
+      "XuGap.visible_plateau_inverse"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleSplit",
+    "file": "VisibleSplit.lean",
+    "sha256": "6de4c694d88a9a6bd224ef87cdd5e9daed54adc080e8ec8aa0bcf6075ccbe7a4",
+    "reports": [
+      "XuGap.visible_split",
+      "XuGap.visible_conj_choice"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleSubtract",
+    "file": "VisibleSubtract.lean",
+    "sha256": "c47adefa168eba3ee0e529344ef89a32a3d72421048e64b31fe77cb82f65b4b8",
+    "reports": [
+      "XuGap.visible_subtractions",
+      "XuGap.visible_subtract"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleRoster",
+    "file": "VisibleRoster.lean",
+    "sha256": "42aa27494185e1c20d40243a074bf7cf928e09c4b29a518b6875deba058affe7",
+    "reports": [
+      "XuGap.VisibleFamily.reweight",
+      "XuGap.VisibleFamily.reweight_budget",
+      "XuGap.VisibleFamily.reweight_cap",
+      "XuGap.VisibleFamily.error",
+      "XuGap.VisibleFamily.reweight_error",
+      "XuGap.VisibleFamily.finite_error"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisiblePanel",
+    "file": "VisiblePanel.lean",
+    "sha256": "4ecd4f85722699556015a204aa174a5a9abe8923e51b9c43dd5d83f2f81b4f29",
+    "reports": [
+      "XuGap.VisibleFamily.entry",
+      "XuGap.VisibleFamily.panel",
+      "XuGap.VisibleFamily.entry_budget",
+      "XuGap.VisibleFamily.entry_sum",
+      "XuGap.VisibleFamily.panel_sum"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleSignal",
+    "file": "VisibleSignal.lean",
+    "sha256": "5a3811c2544e90324f8cc72b38d705864ba4e71c6c8235d74ce2d90367c956bb",
+    "reports": [
+      "XuGap.VisibleFamily.signal",
+      "XuGap.VisibleFamily.extract",
+      "XuGap.VisibleFamily.reweight_integral",
+      "XuGap.VisibleFamily.support"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleLimit",
+    "file": "VisibleLimit.lean",
+    "sha256": "9a17ed254fa91bbbbe9fa98b5a4aefbfeb1d222a7f824d40bcd2032791e03840",
+    "reports": [
+      "XuGap.visible_signal_limit"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleSelection",
+    "file": "VisibleSelection.lean",
+    "sha256": "237df192f56eb0e3ac89225e86c410e26b0f0ed81ef6107866f629e2ab0cebdc",
+    "reports": [
+      "XuGap.visible_onset",
+      "XuGap.visible_candidate",
+      "XuGap.visible_diagonal_rate"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleTrace",
+    "file": "VisibleTrace.lean",
+    "sha256": "61c34e0b56f71af90f557fd748034c89b57bfefa8e8ba095f6ad98c51e8fef49",
+    "reports": [
+      "XuGap.visible_trace_rank",
+      "XuGap.visible_cut_borel",
+      "XuGap.visible_many",
+      "XuGap.visible_many_borel"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleGauge",
+    "file": "VisibleGauge.lean",
+    "sha256": "1b286546f97e416218f12811afa7f7e28e7d732fc5c7ed72db403ed589c1ebab",
+    "reports": [
+      "XuGap.visible_gauge",
+      "XuGap.visible_pullback",
+      "XuGap.VisibleFamily.dimension",
+      "XuGap.VisibleFamily.bare",
+      "XuGap.VisibleFamily.change_draw"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleObstruction",
+    "file": "VisibleObstruction.lean",
+    "sha256": "0d1a5e09535c372ef36981dc4917881d1798354fe2c4b1852cd17395b2aaafbb",
+    "reports": [
+      "XuGap.visible_intersection",
+      "XuGap.visible_bare_witness",
+      "XuGap.visible_bare_singular"
+    ]
+  },
+  {
+    "module": "VisibleModes.VisibleTransfer",
+    "file": "VisibleTransfer.lean",
+    "sha256": "21cad0026a2a93abe44d547577bdcd1116cc68c663848f565c98889dba3419a7",
+    "reports": [
+      "XuGap.visible_bare_probability",
+      "XuGap.visible_selected",
+      "XuGap.visible_new_inverse"
+    ]
+  }
+]

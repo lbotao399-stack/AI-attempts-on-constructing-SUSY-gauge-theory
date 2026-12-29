@@ -1,0 +1,20 @@
+{
+  "scope": "New source-specific P marked actual owner/first-exit/nonlinear registration, plus explicit erratum actual SU2 bare source and same separated branch extension. No grade; excludes all earlier strict archives.",
+  "files": [
+    {
+      "path": "/agent_notes/lattice/U14-U15-actual-P-typed-seed-complete-marked-nonlinear-owner-mapping-dec30.md",
+      "bytes": 20156,
+      "sha256": "7cd65d5add2ffeac0787eece9b5961f79b86919bae4911062d56214a79987026"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-actual-P-typed-owner-first-exit-route-peer-addendum-dec30.md",
+      "bytes": 3949,
+      "sha256": "0ede2ac4eb7d8ea3112e3c6796484647a4bb7744f0a44dca7fb235e53ee4b8ac"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-P-actual-SU2-bare-repair-and-separated-extension-erratum-dec30.md",
+      "bytes": 3152,
+      "sha256": "aa87216d71cc0d25ce1e0da1bf029571960527040e7393569c5aac638c3f9187"
+    }
+  ]
+}

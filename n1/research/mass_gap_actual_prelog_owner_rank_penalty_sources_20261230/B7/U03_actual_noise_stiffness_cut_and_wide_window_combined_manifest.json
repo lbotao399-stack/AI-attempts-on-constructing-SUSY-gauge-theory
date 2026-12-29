@@ -1,0 +1,134 @@
+{
+  "scope": "New strict 2 modules/5 ordinary reports exact physical counting-coordinate matrices: same literal (8.36) current stiffness relative equation and same cut-flat determinant ratio. Source binding in five reviewed source notes separately; no physical all-history generated occurrence or full \u0394/grade, no independent root replay. Old published donors not rearchived. New affine-minimum note pending peer and excluded.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryNoiseStiffnessRelative948.lean",
+        "size": 2204,
+        "sha256": "e92ba419f8c84c237548566d9821f66a664e6a549707f5e671cebbe13a854665"
+      },
+      "log": {
+        "path": "ActualStationaryNoiseStiffnessRelative948.log",
+        "size": 285,
+        "sha256": "fb18c881a2f5a981ac6b718a127bee784c8c689f325abc719d166fa41154dbeb"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualCutFlatNoiseScalarDeterminant948.lean",
+        "size": 2349,
+        "sha256": "b83029756367c26a5df30e12562ce03a4b55c328de7affe16e8d35ea36f83fc7"
+      },
+      "log": {
+        "path": "ActualCutFlatNoiseScalarDeterminant948.log",
+        "size": 401,
+        "sha256": "c13657969fe77f33f64301e97ddf387276d0afd259ac69d2928970657248081a"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+        "Mathlib.Tactic"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 5,
+  "published_donor_scope": "New Lean modules import Mathlib only (no missing XuGap donor closure). Math source prior exact actual native cover/root, full raw likelihood/repair and original theorem notes referenced; prior packets not repeated. Exact #1691 main root previously reported e8ef3005aa9e2d17ded79cee0f96af386fc227af.",
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_raw_likelihood_rooted_complex_scalar_combined_manifest.json",
+      "size": 10225,
+      "sha256": "6f742fea335679def5f87bb5ac4397e2e9e8bacb93ee9d7ebfe4a435daed7c91"
+    },
+    {
+      "path": "U03_actual_complete_raw_repair_startup_cover_combined_manifest.json",
+      "size": 23499,
+      "sha256": "29159b09ae07fd5d2da331dc471338cce983bf3ecac9721adf7d31346bd1d1d4"
+    },
+    {
+      "path": "U03_actual_native_cover_rooted_strict_manifest.json",
+      "size": 3775,
+      "sha256": "1c4d54ee4e71896e285854041762a4f16b3c90118d70f06f7cb96f1ae2992a93"
+    }
+  ],
+  "source_peer_receipts": [
+    {
+      "note": {
+        "path": "U03_actual_raw_trial_H_complete_local_hit_and_rooted_insertion_source.md",
+        "size": 10594,
+        "sha256": "8eeab1063bc04cd843046fe358fe5386e31946c63dfa0d051965d9d76a0e3733"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe"
+      ],
+      "decision": "narrow conditional mathematical ACCEPT",
+      "scope": "Literal \u00a77.1 complete predictor hull, actual root hit no volume, enhancement within existing genuine spare and one actual noise seed owner, not full integrated cap."
+    },
+    {
+      "note": {
+        "path": "U03_actual_one_step_noise_stiffness_stationary_quadratic_resolvent_source.md",
+        "size": 7758,
+        "sha256": "ba3cdbdee043fa811f8a0ca46ced3895c8874247b06e4bb22282efc47f000f24"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe",
+        "/root/np_twist"
+      ],
+      "decision": "narrow conditional mathematical ACCEPT",
+      "scope": "Same actual incoming K/Q/tree at current \u03ba only, explicit relative formula and no p\u00b2 current raw classical quadratic term; common history and loop/fit distinct."
+    },
+    {
+      "note": {
+        "path": "U03_actual_cut_flat_noise_precision_scalar_determinant_response.md",
+        "size": 9108,
+        "sha256": "2a82ef335125324edd85a676789b9fd876cc546569153037f85aa07eb67b9a0f"
+      },
+      "reviewers": [
+        "/root/u13_probe",
+        "/root/np_twist"
+      ],
+      "decision": "narrow conditional mathematical ACCEPT",
+      "scope": "Literal no-hole cut A^flat and actual shared noise channels, true output dim12V, raw entropy exact cancellation, residual current trace not zero; cut differs uncut and other Reset pieces named."
+    },
+    {
+      "note": {
+        "path": "U03_actual_wide_raw_trial_affine_noise_extraction_and_small_residual_source.md",
+        "size": 11947,
+        "sha256": "75e93e5d13a538e548a339de56ddc60951416c03b61bf9c45057439c1a03696d"
+      },
+      "reviewers": [
+        "/root/b1_source"
+      ],
+      "decision": "narrow conditional mathematical ACCEPT",
+      "scope": "SU2 chord exact affine residual after same original z_b shift; wide cubic pg, added linear/constant explicitly retained; not complex contour or full \u0394."
+    },
+    {
+      "note": {
+        "path": "U03_actual_wide_noise_trial_same_selected_window_inverse_source.md",
+        "size": 11186,
+        "sha256": "4f52f8dac269ceb601256ac01fd5cadcb9e75b27739cc335ec5592830ed20195"
+      },
+      "reviewers": [
+        "/root/b1_source"
+      ],
+      "decision": "narrow conditional mathematical ACCEPT",
+      "scope": "Same true selected window all crossing rows, weighted Neumann, exact boundary residual and same recipe/real mean, complex transpose only; no new full stationary prescription."
+    }
+  ],
+  "code_peer_receipts": [
+    {
+      "reviewer": "/root/u13_probe",
+      "module": "ActualStationaryNoiseStiffnessRelative948",
+      "scope": "Exact code narrow ACCEPT e92ba419; actual same tree Kf,Q and Kappa symmetry cross product, original hQ each, right inverse supplied, no coarse singular inverse, no prior history or loop."
+    }
+  ],
+  "cut_code_peer": "Exact strict author3 ordinary, mathematical source reviewed U13/NP, independent exact code review requested, not claimed here."
+}

@@ -1,0 +1,425 @@
+{
+  "XuGap.ConnectedPressureBounds": {
+    "imports": [
+      "XuGap.Sprint05ChargedTransfer",
+      "XuGap.Sprint05GreedyMass",
+      "XuGap.Sprint05OrderBounds",
+      "XuGap.Sprint05ScaleSum",
+      "XuGap.Sprint05TreeSchur",
+      "XuGap.Sprint05WickBound",
+      "XuGap.Sprint22BirthDelay",
+      "XuGap.Sprint23CommonLog",
+      "XuGap.Sprint29MatchedRange",
+      "XuGap.Sprint29SparseCapture"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/ConnectedPressureBounds.lean",
+    "prints": 0,
+    "sha256": "6d4a8987a4d1767e27f2cc9ed6cc8f0a84cdfccca2cea940de0e5956b773717a"
+  },
+  "XuGap.Sprint05ChargedTransfer": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05ChargedTransfer.lean",
+    "prints": 2,
+    "sha256": "fa76862f9e2b83e60499c07738d0c76d2a6ad26182f4e27e8d3733c490acd6e4"
+  },
+  "XuGap.Sprint05ComplexGram": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05ComplexGram.lean",
+    "prints": 3,
+    "sha256": "03e920df90bb7b14bf0b47ac0d191e726507478c972ac28e309623a2d36ede89"
+  },
+  "XuGap.Sprint05CycleFloor": {
+    "imports": [
+      "XuGap.Sprint05Extension"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05CycleFloor.lean",
+    "prints": 6,
+    "sha256": "76092253f26da67e0ba48021935bd7cbbcc7f93f9d991a85e4d52eacfb6a10f1"
+  },
+  "XuGap.Sprint05Extension": {
+    "imports": [
+      "XuGap.Sprint05TightBlocks"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05Extension.lean",
+    "prints": 4,
+    "sha256": "6664bd65147cc34c9e5409c4c869fb2efb647ae676968abc87def42a2f2427aa"
+  },
+  "XuGap.Sprint05GramMasks": {
+    "imports": [
+      "XuGap.Sprint05ComplexGram"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05GramMasks.lean",
+    "prints": 4,
+    "sha256": "78d4beae4bf525371711fd7c7b7b3a6bfff009953c18a257e026390cdd24b443"
+  },
+  "XuGap.Sprint05GreedyMass": {
+    "imports": [
+      "XuGap.Sprint05Extension"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05GreedyMass.lean",
+    "prints": 7,
+    "sha256": "31fed6e7cc3e6c527eb69d32f02c44c5947a232658816638c53f0adf73b1597b"
+  },
+  "XuGap.Sprint05MaskedMinor": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05MaskedMinor.lean",
+    "prints": 3,
+    "sha256": "7f79defbc78e7f8b19dc15c3ebb448a11687a78cbfdb72d026d8672fe758a17a"
+  },
+  "XuGap.Sprint05OrderBounds": {
+    "imports": [
+      "XuGap.Sprint05CycleFloor"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05OrderBounds.lean",
+    "prints": 4,
+    "sha256": "889c2215f5c0756adc0c86fda60a72ff5d54f11ac8679a8328a39d6e30501091"
+  },
+  "XuGap.Sprint05Packing": {
+    "imports": [
+      "XuGap.Sprint05TwoColours",
+      "XuGap.Sprint05ResidualCuts",
+      "XuGap.Sprint05Extension"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05Packing.lean",
+    "prints": 4,
+    "sha256": "17d2b2c39ac309ec9e0036472f83664cbcc656c0180f34f3dec0303f8023a864"
+  },
+  "XuGap.Sprint05PartitionRank": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05PartitionRank.lean",
+    "prints": 6,
+    "sha256": "a8675ff71733da760541704365fd2c029fc9554a99c4713205965426a415cdb8"
+  },
+  "XuGap.Sprint05PrimitiveGram": {
+    "imports": [
+      "XuGap.Sprint05PrimitiveMinor",
+      "XuGap.Sprint05GramMasks"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05PrimitiveGram.lean",
+    "prints": 2,
+    "sha256": "cf36dca57f916b2bb4e1fcf50bbb5c5c4729f7f16229ca1ed5d7832a1e74cf34"
+  },
+  "XuGap.Sprint05PrimitiveMinor": {
+    "imports": [
+      "XuGap.Sprint05Packing",
+      "XuGap.Sprint05MaskedMinor"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05PrimitiveMinor.lean",
+    "prints": 1,
+    "sha256": "9a55720f228cfb964f3a3c53b7bddcbd5c3e76a802dd69142ea6fbc8fc7666d9"
+  },
+  "XuGap.Sprint05ResidualCuts": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05ResidualCuts.lean",
+    "prints": 4,
+    "sha256": "e6650386a6bda4b0f8553b05f56253f2ce1b5c906a01c9047a3b32441c9657d3"
+  },
+  "XuGap.Sprint05ScalePairs": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05ScalePairs.lean",
+    "prints": 3,
+    "sha256": "da386bbc763623e7001b587cc7c0fc7663829c16dac16bc65a3db05d182a1484"
+  },
+  "XuGap.Sprint05ScaleSum": {
+    "imports": [
+      "XuGap.Sprint05ScalePairs"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05ScaleSum.lean",
+    "prints": 2,
+    "sha256": "248727c7b4d181832f445621adb36c824f8ee1b1153538d619d76755f6923831"
+  },
+  "XuGap.Sprint05SlotParity": {
+    "imports": [
+      "XuGap.Sprint05PrimitiveMinor"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05SlotParity.lean",
+    "prints": 4,
+    "sha256": "59cc3208e4de1d52336dcae41931207d7692e2cd83a4ab1d792253a02d8662b4"
+  },
+  "XuGap.Sprint05TightBlocks": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05TightBlocks.lean",
+    "prints": 6,
+    "sha256": "a7328f28ae8d8e46c62297218b29f8261e0e4bb00c5d71cafa035de869608ac5"
+  },
+  "XuGap.Sprint05TreeSchur": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05TreeSchur.lean",
+    "prints": 3,
+    "sha256": "9fd9ddc3b3d5f21e1872503b59d55e6511bc844c4430a87f899b2600bf085a8a"
+  },
+  "XuGap.Sprint05TwoColours": {
+    "imports": [
+      "XuGap.Sprint05PartitionRank"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05TwoColours.lean",
+    "prints": 4,
+    "sha256": "235173eb285fde3174ae452141e73d0acae7a1d19367b3e093e87447e73b809d"
+  },
+  "XuGap.Sprint05WickBound": {
+    "imports": [
+      "XuGap.Sprint05PrimitiveGram",
+      "XuGap.Sprint05SlotParity"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint05WickBound.lean",
+    "prints": 1,
+    "sha256": "2b77610c406912815f51826a4db8fda25239101d0ecb24e79e4c75a8f6469abe"
+  },
+  "XuGap.Sprint22BirthDelay": {
+    "imports": [
+      "XuGap.Sprint22DelayedHeat",
+      "XuGap.Sprint22PeriodEstimate"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22BirthDelay.lean",
+    "prints": 5,
+    "sha256": "9def659411cebd78b810289aad19d2fa978bc5c5615128ae400017855b26da83"
+  },
+  "XuGap.Sprint22CompensatedPair": {
+    "imports": [
+      "XuGap.Sprint22TwoMarkCluster"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22CompensatedPair.lean",
+    "prints": 3,
+    "sha256": "15acc4e37cc505ee802f3f9c801227248996d3b78c13bc60896cc5a10bb914c2"
+  },
+  "XuGap.Sprint22DelayedHeat": {
+    "imports": [
+      "XuGap.Sprint22FourAxisHeat",
+      "XuGap.Sprint22SelectedCutoffs"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22DelayedHeat.lean",
+    "prints": 4,
+    "sha256": "5904c595225dec221d8e3bdca15025792b6b7944ec86f315cf5b91ba9f07bb58"
+  },
+  "XuGap.Sprint22FourAxisHeat": {
+    "imports": [
+      "XuGap.Sprint22ReflectedAxis"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22FourAxisHeat.lean",
+    "prints": 7,
+    "sha256": "9f01d3d6f8faa61b188662744d649438a7390b158fd3eac5a95cb91d23cd7e62"
+  },
+  "XuGap.Sprint22LocalizedCover": {
+    "imports": [
+      "XuGap.Sprint22PeriodMesh"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22LocalizedCover.lean",
+    "prints": 7,
+    "sha256": "1bb177c3622d39394ecfcc7d36a51c60f184d17e2e3de7487c036ed43ffd613e"
+  },
+  "XuGap.Sprint22PeriodEstimate": {
+    "imports": [
+      "XuGap.Sprint22TerminalRows",
+      "XuGap.Sprint22ScalarTail",
+      "XuGap.Sprint22SelectedCutoffs"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22PeriodEstimate.lean",
+    "prints": 3,
+    "sha256": "26a6dfead8798f5dbf1c31a7cec7f6a6c77d5ccd100ec5828da3e6dd6b8d27f2"
+  },
+  "XuGap.Sprint22PeriodMesh": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22PeriodMesh.lean",
+    "prints": 5,
+    "sha256": "b559a26571e7283ac0d7d5a1f058d378220d9dca6681653c6e348f44951af148"
+  },
+  "XuGap.Sprint22ReflectedAxis": {
+    "imports": [
+      "XuGap.Sprint22SlabRun"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22ReflectedAxis.lean",
+    "prints": 3,
+    "sha256": "74c4c2413ebc1c0ffdc9b85d775b1906e2830903f292fbecd732e16fe803d7fc"
+  },
+  "XuGap.Sprint22ScalarTail": {
+    "imports": [
+      "XuGap.Sprint22LocalizedCover"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22ScalarTail.lean",
+    "prints": 3,
+    "sha256": "516fd4cf72c4f21bc7f793b1987f0e3c2c996877f5872dff523aa26588e3434f"
+  },
+  "XuGap.Sprint22SelectedCutoffs": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22SelectedCutoffs.lean",
+    "prints": 3,
+    "sha256": "0a3ece43febc29acce2535576519a4a72f1ac692ba5d1d7e561f04a3c9b21ef0"
+  },
+  "XuGap.Sprint22SlabRun": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22SlabRun.lean",
+    "prints": 2,
+    "sha256": "a97d4e1470292232d69b3bdc939a2affa688090ca3736c6aa2bb27b1e6295d0b"
+  },
+  "XuGap.Sprint22TerminalRows": {
+    "imports": [
+      "XuGap.Sprint22CompensatedPair"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22TerminalRows.lean",
+    "prints": 5,
+    "sha256": "99ee3ebd5e570fd2f6ae9f4fd1a728f1e14e8c1a7a786f3d484053e7b5bf1e2b"
+  },
+  "XuGap.Sprint22TwoMarkCluster": {
+    "imports": [
+      "XuGap.Sprint22LocalizedCover"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22TwoMarkCluster.lean",
+    "prints": 4,
+    "sha256": "27378eb8f854f020e289fb8cab0061270228dc4980e1bb07ef343ed940e0172d"
+  },
+  "XuGap.Sprint23AbsolutePairs": {
+    "imports": [
+      "XuGap.Sprint23RecordedStep",
+      "XuGap.Sprint23PackingIdentity"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23AbsolutePairs.lean",
+    "prints": 6,
+    "sha256": "dd39081a5aa648e7842b984d40090b3cc0b74dc0db6cd2512959eaabf8760d05"
+  },
+  "XuGap.Sprint23CommonLog": {
+    "imports": [
+      "XuGap.Sprint23ConnMultimark"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23CommonLog.lean",
+    "prints": 5,
+    "sha256": "2fe28dc36a7ee3b214e6bb15344240aa3cdd7c1fca7049891bcc88b163c706c1"
+  },
+  "XuGap.Sprint23ConnMultimark": {
+    "imports": [
+      "XuGap.Sprint23AbsolutePairs"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23ConnMultimark.lean",
+    "prints": 5,
+    "sha256": "a05beafb907bb2eedee38eeab29b141e81845b4e4596e63212563ceadfa21247"
+  },
+  "XuGap.Sprint23ConnStep": {
+    "imports": [
+      "XuGap.Sprint23SeparatedInsertion",
+      "XuGap.Sprint23SupportAlgebra"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23ConnStep.lean",
+    "prints": 5,
+    "sha256": "0812fda1cd73037632f03c88fb361afa5f1f11ab5a64dc3169b1bc770d656035"
+  },
+  "XuGap.Sprint23ConnectedExclusion": {
+    "imports": [
+      "XuGap.Sprint23RegularGas",
+      "XuGap.Sprint23ExclusionEstimates"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23ConnectedExclusion.lean",
+    "prints": 11,
+    "sha256": "8941d3f81fadfbf62bf1071672a735309548471e98572ed7745a6e1b71f27784"
+  },
+  "XuGap.Sprint23ExclusionEstimates": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23ExclusionEstimates.lean",
+    "prints": 5,
+    "sha256": "c21f319ca5c5c739ed9658bc366f34e144260d2539c957df8074506102ab30cf"
+  },
+  "XuGap.Sprint23LocalizedResponse": {
+    "imports": [
+      "XuGap.Sprint23MixedResponse"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23LocalizedResponse.lean",
+    "prints": 3,
+    "sha256": "5d2dcc19ea041c902e2014ddc4b2dde7ef8e8236386bfa0537f6e04733126c33"
+  },
+  "XuGap.Sprint23MarkedQuotient": {
+    "imports": [
+      "XuGap.Sprint23ConnectedExclusion"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23MarkedQuotient.lean",
+    "prints": 9,
+    "sha256": "197bd70c505932355b74a82ecc1d62cb4bc2edcd4ae4a555fb47bc6f046b7bf8"
+  },
+  "XuGap.Sprint23MixedResponse": {
+    "imports": [
+      "XuGap.Sprint23MarkedQuotient"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23MixedResponse.lean",
+    "prints": 9,
+    "sha256": "54032c43be40df95433f13c2bd26321f8e52bbd44b283e78b7fc5087d6b9b32b"
+  },
+  "XuGap.Sprint23PackingIdentity": {
+    "imports": [
+      "XuGap.Sprint23TwoInsertions"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23PackingIdentity.lean",
+    "prints": 6,
+    "sha256": "b07c28dd183740fa3a5be0c5b9b5d2b7f339b2dd589cdd906fdfd885edff1212"
+  },
+  "XuGap.Sprint23RecordedStep": {
+    "imports": [
+      "XuGap.Sprint23ConnStep"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23RecordedStep.lean",
+    "prints": 6,
+    "sha256": "32161cb0ac0f51b7fbe93431bc4cfeff5b2ebe1acd6656ec2b00d2231046fd18"
+  },
+  "XuGap.Sprint23RegularGas": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23RegularGas.lean",
+    "prints": 9,
+    "sha256": "634f5a482957323195e88a023b7007d310ef7c0c5255fe53120ba6f40f41c21c"
+  },
+  "XuGap.Sprint23RootToHit": {
+    "imports": [
+      "XuGap.Sprint23RootedPolarization"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23RootToHit.lean",
+    "prints": 5,
+    "sha256": "d46920a5a9ad2822164477db4b6515e7356bbedf143fb21d16a0de3f236300f8"
+  },
+  "XuGap.Sprint23RootedPolarization": {
+    "imports": [
+      "XuGap.Sprint23MixedResponse"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23RootedPolarization.lean",
+    "prints": 4,
+    "sha256": "b4da33d4e13f97b99abf708b3bafa25e7c198fc2a63c98eed8644f8f4a244a7c"
+  },
+  "XuGap.Sprint23SeparatedInsertion": {
+    "imports": [
+      "XuGap.Sprint23LocalizedResponse",
+      "XuGap.Sprint23TwoInsertions",
+      "XuGap.Sprint23RootToHit"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23SeparatedInsertion.lean",
+    "prints": 3,
+    "sha256": "82ed89a8c760ad06ff7f10cc1f91dcc5fe34126b9a62201ed6ab9819590dd95e"
+  },
+  "XuGap.Sprint23SupportAlgebra": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23SupportAlgebra.lean",
+    "prints": 10,
+    "sha256": "a4d4c3964e389b3f712f95bb72f5edf3dc53cecda72e87a29cdff126b9dc4ce1"
+  },
+  "XuGap.Sprint23TwoInsertions": {
+    "imports": [
+      "XuGap.Sprint23RootedPolarization"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint23TwoInsertions.lean",
+    "prints": 10,
+    "sha256": "a85fdd92316aa1b229deec4dd76cc4c92655f333a2ec90573e1669353b1747f3"
+  },
+  "XuGap.Sprint29MatchedRange": {
+    "imports": [
+      "XuGap.Sprint29RelativeLift"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint29MatchedRange.lean",
+    "prints": 5,
+    "sha256": "1a06f83c6c14abd0924f0ce5ffc413c9633576a15565d509ad376f7f0e1bdf84"
+  },
+  "XuGap.Sprint29RelativeLift": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint29RelativeLift.lean",
+    "prints": 8,
+    "sha256": "6c2d50d9e0e81d1ce6b377dd9a70afd32d7679fe03439d91f73d0a6940fbf992"
+  },
+  "XuGap.Sprint29SparseCapture": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint29SparseCapture.lean",
+    "prints": 4,
+    "sha256": "2aa4b55de5c94d41da7a29da987cc1947d250fda1f8eee55694e7f5033596927"
+  }
+}

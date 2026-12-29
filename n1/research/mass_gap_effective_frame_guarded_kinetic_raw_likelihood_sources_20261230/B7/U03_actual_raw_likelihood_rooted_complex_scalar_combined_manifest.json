@@ -1,0 +1,226 @@
+{
+  "scope": "New exact four author strict modules/12 ordinary reports (actual native rooted cover and actual one-link/retained-roster/whole physical site/bond/tree conditional raw likelihood). Seven actual reviewed source notes incl sharp radial scalar. Actual integrated hHit/root cap, complete generated physical source, remaining full \u0394/normalization and grade not asserted. No independent root replay. Original published exact dependencies only pointers, no prior duplicated modules/logs.",
+  "published_main_pin_reported_by_root": "e8ef3005aa9e2d17ded79cee0f96af386fc227af (#1691)",
+  "prior_archive_locks": [
+    {
+      "path": "U03_actual_complete_raw_repair_startup_cover_combined_manifest.json",
+      "size": 23499,
+      "sha256": "29159b09ae07fd5d2da331dc471338cce983bf3ecac9721adf7d31346bd1d1d4"
+    },
+    {
+      "path": "U03_actual_complete_raw_repair_missing_donor_closure_manifest.json",
+      "size": 23822,
+      "sha256": "8ba2099095feb690fe3c23808eb0cea401293d8e32eecf6a8d25a35bdb2a8dfc"
+    }
+  ],
+  "module_count": 4,
+  "ordinary_author_reports": 12,
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualU03NativeCoverRooted948.lean",
+        "size": 1586,
+        "sha256": "a5199a8266996ad022ac041b54c13769805e2284297b0f7f28c5c906b968831b"
+      },
+      "log": {
+        "path": "ActualU03NativeCoverRooted948.log",
+        "size": 124,
+        "sha256": "19e6a3558b8bbd15793c9edf89ad73dfc30cfde9c99b26e4e704dc3cfd182db6"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryNativeRawLikelihood948.lean",
+        "size": 3118,
+        "sha256": "c82cf26fa226e35eb9aee6d6ca225f04df37110c54f37c47981ad4f4ca93dc81"
+      },
+      "log": {
+        "path": "ActualStationaryNativeRawLikelihood948.log",
+        "size": 507,
+        "sha256": "65c57a452635f42ef56169b01544785f50e262173c667877f8ce9daff174f3df"
+      },
+      "ordinary_author_reports": 4,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryRawRosterLikelihood948.lean",
+        "size": 2847,
+        "sha256": "a4521da43ba00f315cd2daa4d60d7292493235e31accad63d772c4dad2e303f1"
+      },
+      "log": {
+        "path": "ActualStationaryRawRosterLikelihood948.log",
+        "size": 398,
+        "sha256": "fd27524daac4ee62a3f624a5acb737b729c53cd5c6f7d084b915e50c744efb05"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawLikelihood948.lean",
+        "size": 3696,
+        "sha256": "fc520598d8f3c408942656b301058e3f2cd562341a4cfe264e37052e2740fdb0"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawLikelihood948.log",
+        "size": 533,
+        "sha256": "a542bf48ed718f23e6ec8e222dbaf424995782ba3097926c32040e1ce014da48"
+      },
+      "ordinary_author_reports": 4,
+      "observed_exit": 0
+    }
+  ],
+  "published_direct_donor_pins": [
+    {
+      "module": "OriginalNativeBondNoise944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondNoise944.lean",
+      "blob": "00f40431eca7e0f1e6d7d35fe12537773d03cfed",
+      "sha256": "2b27059838c17f5112c4caf20f25ba7f9a9d5bd5075f4ebbaec6d7bc85ac5a93",
+      "known_main_pin": "eff30944aa6fef3079e4a38de644e357e3a6649d"
+    },
+    {
+      "module": "OriginalNativeRawLinkMarginal944",
+      "path": "n1/research/mass_gap_u13_actual_common_window_and_tail_dec29/OriginalNativeRawLinkMarginal944.lean",
+      "blob": "96f21f5b23b8e1d0bc0eb736ee16e65e1f598360",
+      "sha256": "6fd15b3a104c4e13651ce7c8cb98ef9f5685f91beb0b312fc542de80313aac41",
+      "known_main_pin": "eff30944aa6fef3079e4a38de644e357e3a6649d"
+    },
+    {
+      "module": "OriginalShortRootedPacking851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortRootedPacking851.lean",
+      "blob": "dd2c54562e7aa6f2166dfe612055003a370007f7",
+      "sha256": "30e9b3d0ff675de54b867473ece717ace3270255d327459d652e981193af9e15",
+      "known_main_pin": "eff30944aa6fef3079e4a38de644e357e3a6649d"
+    },
+    {
+      "module": "ActualU03NativeConnectedCoverCard948",
+      "source": {
+        "path": "XuGap/ActualU03NativeConnectedCoverCard948.lean",
+        "size": 1520,
+        "sha256": "9ffaac317df17fda6b244627229c2b9cdc0f83f011a5afa88a00e8e2a5ee5cc3"
+      },
+      "published_folder_reported_by_root": "n1/research/mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230",
+      "known_main_pin": "e8ef3005aa9e2d17ded79cee0f96af386fc227af",
+      "note": "Exact source in prior #1691 verified parent archive; do not duplicate."
+    },
+    {
+      "module": "ActualStationaryCompleteRawRead944",
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawRead944.lean",
+        "size": 5422,
+        "sha256": "d43e843ce37eac80ae4b3bf1211852022efc640807c559fecc7b78658f452e74"
+      },
+      "published_folder_reported_by_root": "n1/research/mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230",
+      "known_main_pin": "e8ef3005aa9e2d17ded79cee0f96af386fc227af",
+      "note": "Exact source in prior #1691 verified parent archive; do not duplicate."
+    }
+  ],
+  "published_rooted_recursive_donor_manifest": {
+    "path": "U03_actual_native_cover_rooted_strict_manifest.json",
+    "size": 3775,
+    "sha256": "1c4d54ee4e71896e285854041762a4f16b3c90118d70f06f7cb96f1ae2992a93"
+  },
+  "source_note_reviews": [
+    {
+      "source": {
+        "path": "U03_actual_complete_raw_coupling_score_chisquare_source.md",
+        "size": 10930,
+        "sha256": "7792e92d0c9afdc9c119cc5978d26a1800365b0934ab35c2a24ac46cc56f4da0"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Exact same original y-only conditional likelihood moments/chronology and signed L\u00b2 source; no moving masks, fitted \u03b4 rate or full physical normalization."
+    },
+    {
+      "source": {
+        "path": "U03_actual_complete_raw_coupling_score_positive_base_addendum.md",
+        "size": 2221,
+        "sha256": "2909a37afb8944431569373e8e65b1b560fecb474f0f93305e18267cb82a00aa"
+      },
+      "reviewers": [
+        "/root/u13_probe (reviewer suggested this exact consequence)"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Same unchanged positive microscopic base; no weight duplication."
+    },
+    {
+      "source": {
+        "path": "U03_actual_raw_y_score_selected_good_seed_source.md",
+        "size": 11089,
+        "sha256": "463dbd04af186cb5caa2185c8598eef786596fe3f1e107af6a7753e49568930c"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Actual original good normalized t\u00b2 score and true detailed strict noise n\u00b2 reserve for fixed selected/seed derivatives; no hard derivative, duplicate owner, or entire coefficient cap."
+    },
+    {
+      "source": {
+        "path": "U03_actual_complex_raw_likelihood_quadratic_trial_source.md",
+        "size": 6847,
+        "sha256": "69ad48730f9588a1a24c348743fa5638115f729833d1a92649b88a4e0f9a92f2"
+      },
+      "reviewers": [
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Literal complex ratio under same real reference, radial no-zero disk and conditional squared absolute moment linear cancellation; Cauchy restricted true fixed observer/source and original disk. Raw \u2212m logZ contribution once."
+    },
+    {
+      "source": {
+        "path": "U03_actual_complex_trial_raw_noise_local_activity_source.md",
+        "size": 8961,
+        "sha256": "04c27a167d24d5d39c23824ed71929e78742381e29bb05ece6c0d9aa12a86f51"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Exact original local H=e^-zs\u22121 factors and same scalar; good small true trial only, actual same noise owner subset tail and reserve; no full wide strip H small or moving sources."
+    },
+    {
+      "source": {
+        "path": "U03_actual_raw_y_score_original_wide_trial_strip_addendum.md",
+        "size": 4876,
+        "sha256": "54715606b9f52f94854776a14233950e08dc66321a99b4aa218f73fb8935fb3f"
+      },
+      "reviewers": [
+        "/root/b1_source",
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "True wide original trial point complex score from actual radial derivative ratio, not falsely small finite H; same selected/genuine seed reserve; full physical \u0394 source remains open."
+    },
+    {
+      "source": {
+        "path": "U03_actual_SU2_radial_sharp_reset_entropy_source.md",
+        "size": 7400,
+        "sha256": "9916bd58409f6069d104e882f6b19156aebf91ec86986540173204d44b085d36"
+      },
+      "reviewers": [
+        "/root/u13_probe"
+      ],
+      "verdict": "narrow conditional source ACCEPT",
+      "scope": "Primary actual metric j0, sharp \u22123/8 radial coefficient and original Reset counts/signs, fixed stiffness derivative only."
+    }
+  ],
+  "exact_code_peer_review": {
+    "reviewer": "/root/u13_probe",
+    "modules": [
+      "ActualStationaryNativeRawLikelihood948",
+      "ActualStationaryRawRosterLikelihood948",
+      "ActualStationaryCompleteRawLikelihood948"
+    ],
+    "decision": "Narrow ACCEPT actual original normalized positive Z, exact same held Q, one-link Haar unit and squared partition ratio; actual Fintype finite retained roster same Haar powers; whole W actual s,b,t conditional unit, same D.out and same Q/weight pointwise signed likelihood read. Formal integral equality does not supply actual F integrability; L\u00b2 and full history source separate. No independent replay or grade."
+  },
+  "rooted_scope": "strict author one report actual native cover-cardinality \u2192 existing positive rooted majorant, actual hHit remains explicit. Prior source-level two-tree geometry B1/U10 narrow ACCEPT; exact new body peer requested, no claimed reply here."
+}

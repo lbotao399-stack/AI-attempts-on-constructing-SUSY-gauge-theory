@@ -1,0 +1,13 @@
+# Independent scope receipts: actual old-A component repair and Haar orbit symmetrization
+
+Dec 30 research only. No U1 grade change.
+
+B7 narrow ACCEPT for old-net component-lift alternative: actual preassigned repair component D, not arbitrary later expanding coefficient; common chart before affected Haar frame draw (or invariant under exact same predicate transport); deterministic deck shifts preserve full Haar on C. One globally reused P repair read, complete true D diameter ≥cn for long case, spare cover exp(−cn/b). No pointwise old-net center equivalence.
+
+U13 narrow conditional ACCEPT: November p1043 assigned D literally tests all marks in Rrep-neighborhood S and (2rrep+20)-neighborhood D, no first exit via mark chain, enlarged D contains full determining reads. One lift, shared g right inverse deck change once; same old A local absolute net law, no pointwise equivalence. Winding/noninjective D long cover price. Global chart switch NOT fixed-radius; every Startup/Integrand/Vacuum affected read must carry complete D and negative exits or has no paid comparison. Unpulled priority/frame operands excluded.
+
+B7 narrow ACCEPT refined Haar center symmetrization: actual odd σ disintegrates Haar into uniform center ε independent positive-section q. Actual preassigned C and k(q·U) determined by q,U,ξ and before ε. ε→εk conditional permutation, g_eff preserves q, involutive Haar-preserving. All original frame-dependent reads evaluate g_eff. Fixed ε restored center covariance by strict chart algebra; lift shared q/ε once, no re-canonicalization per deck. Full D and winding fallback remain binding, no pointwise deterministic equivalence.
+
+U13 narrow ACCEPT exact old full-record law under effective frame pullback: conditional held U,ξ,C, original Haar g and uniform ε give εk uniform conditional g; same normalized product Haar effective g. Fixed ε center covariance by k'=h_root k h^-1. Every old g read must use g_eff, no unpulled g. Whole C nonlocal, full determining D and negative exit tests, long fallback actual cover price. U13 separately accepts no-added-randomness variant: original g=ε q with uniform ε independent Haar quotient section, use k(q·U) to permute ε and preserve exact old full Haar law. No new independent per-cell average. 
+
+These receipts cover the finite conditional mathematical law and original support-bound scope, not actual all-history generated coefficient occurrence, old unmodified raw g reads, terminal margin or complete U1. The cited Nov pp1042–43 and p974 support obligations are source-specific, not claimed automatically for every old raw marginal.

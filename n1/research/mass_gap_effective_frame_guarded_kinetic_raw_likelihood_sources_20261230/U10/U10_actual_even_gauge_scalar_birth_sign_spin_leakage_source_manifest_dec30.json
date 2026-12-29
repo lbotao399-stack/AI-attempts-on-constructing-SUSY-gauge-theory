@@ -1,0 +1,28 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "Actual original E2 scalar births, odd supporting sublists, conditional all-depth spin leakage; source-only/no grade",
+  "sources": [
+    {
+      "name": "u10-actual-even-gauge-spatial-sign-odd-sublists-connected-read-source-dec30.md",
+      "sha256": "a4059c2c9dd4f0615399b1317cf5e61160be16c2534952c96b90631be983e0d5",
+      "bytes": 4387,
+      "peer": "B1 ACCEPT exact full integrated spatial-sign odd supporting sublists, not individual held root"
+    },
+    {
+      "name": "u10-actual-even-gauge-E2-original-N-and-t-scalar-birth-source-dec30.md",
+      "sha256": "2f00f7f2dfd62e68b4955d8a2474ec3d14dd8339122174a751a2d43440ce4477",
+      "bytes": 4903,
+      "peer": "B1/D01 ACCEPT same literal scalar births at N and t, evolved full arrays and physical Eq22/26 remain"
+    },
+    {
+      "name": "u10-actual-even-gauge-E2-uniform-spin-leakage-physical-column-source-dec30.md",
+      "sha256": "682cef50efa1f53ca22cafaa89a8883f5bef2ec008d951c3c3b6835d8176495d",
+      "bytes": 10317,
+      "peer": "B1/B7 conditional narrow ACCEPT original formal slot-grade through-w4 reading, actual full one-step injection and T(3) reduction named; read pin requested"
+    }
+  ],
+  "prior_exact_archives": [
+    "frozen_u10_actual_even_gauge_principal_relative_and_weak_scale_source_2.tar.gz",
+    "frozen_u10_actual_even_gauge_E2_two_start_top_inverse_source_1.tar.gz"
+  ]
+}

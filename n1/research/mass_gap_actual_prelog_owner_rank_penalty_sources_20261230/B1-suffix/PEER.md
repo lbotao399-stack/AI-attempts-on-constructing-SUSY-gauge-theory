@@ -1,0 +1,9 @@
+# Narrow signed independent source reviews (no score)
+
+D01 independent exact e66217a3… ACCEPT: same positive complete quaternion determinant p_m m^r and odd r Y(0)=0; first Taylor plus fixed retained tail, one physical scalar. Native K² order with 3/4 correct m≤b≤1/2; det order via doubled minmax; e_r sum principal quaternion minors coefficient det_H(I+tH) valid by paired Pfaffian expansion. Bound lambda_r event and b=a√(rho/beta) ratio ≤1+beta rho. Fixed retained dimension, not microscopic count or even r/critical annulus. At crossover b=a√(rho/beta), r=1 already gives comparable rank event bound; genuinely higher exterior rank improvement deeper b≈m, not critical annulus. No grade.
+
+B7 independent exact cca170e4… ACCEPT; clarification: polynomial supremum cost means polynomial in beta_N, actual comparison x_N or RG depth 1+N on actual final plateau (rho=L^-ceil(sqrt(u)), u=ceil(N^theta)), not polynomial in UV physical lattice linear size d/a_N or a_N^-1. True §7.1 current raw U_s-only Markov kernel with deterministic same fit, strictly new auxiliary draw only; already-used boundary e_s/prior masks excluded. Positive optional prefix source measure and same suffix kernel exact TV contraction, fixed t gauge clover bounded, vector centered only if all coefficient degrees and true row maps factor through U_s/new suffix, no reconstructing raw contacts. No full U05/U06 grade.
+
+D01 independent exact d04c384… ACCEPT: actual Analytic(4) true retained A_s pushforward TV; fixed degree complete absolute vector recurrence supplies coefficient TV at same s,d; radius sqrt(rho) tail absorbed by beta rho. Quotient same fixed bounded empty read and baseline, finite degree scaling harmless; event can vary N but must be retained A_s (no discarded earlier fine history). 
+
+Signed /root/b1_source; exact peer messages archived in source-oriented prose, no root replay or publishing action.
