@@ -1,0 +1,30 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "Actual raw pseudoscalar local Dirichlet double contact and actual complete fixed minimum-weight coalescent source, explicit scalar local variation. Source-only no U12/U10 grade; true original physical primitive and scalar/anomaly matching named.",
+  "sources": [
+    {
+      "name": "u10-actual-axial-raw-pseudoscalar-mass-double-contact-dirichlet-source-dec30.md",
+      "sha256": "69b0be68131fc1179d1395efffef4afad9a704290dfd590f40334a3988d73f21",
+      "bytes": 6481,
+      "peer": "NP ACCEPT amended actual even microscopic half-period ties; raw Dirichlet sign/two gains, true flat second jet, no physical scalar matching"
+    },
+    {
+      "name": "u10-actual-axial-mixed-raw-contact-boundary-original-root-norm-source-dec30.md",
+      "sha256": "ec6a85be049e70b4ae6c3f1fd5d415775def7ef41d30c59f1f924bb294e7b2f6",
+      "bytes": 9655,
+      "peer": "NP conditional ACCEPT actual Physical stencils admission, grouped row and true joined stencil boundary norm, scalar actual matching separate"
+    },
+    {
+      "name": "u10-actual-axial-current-coalescent-all-fixed-minimal-weights-contact-log-source-dec30.md",
+      "sha256": "f9eaf923bd168d3aa42fa1fc7fed19d71a8883278f8f88a78fd718ffd42cc43d",
+      "bytes": 11932,
+      "peer": "NP conditional ACCEPT actual bare block classification and exterior derivative log, all fixed min external fields, actual mixed scalar subtraction only"
+    },
+    {
+      "name": "u10-actual-local-axial-variation-minimal-neutral-opposite-odd-scalar-contact-map-dec30.md",
+      "sha256": "ca7eadfa79594722f3b03df955f8749ee602af40cf21b1a8c80d9ce59afa24df",
+      "bytes": 7628,
+      "peer": "NP ACCEPT exact finite neutral/opposite-odd local variation, actual D_f B_N scalar Taylor contact with >=1 derivative of f, no continuum matching"
+    }
+  ]
+}

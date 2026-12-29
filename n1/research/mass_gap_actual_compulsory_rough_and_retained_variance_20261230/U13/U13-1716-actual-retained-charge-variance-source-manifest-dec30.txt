@@ -1,0 +1,6 @@
+493e67f8d92a569abee75b5583e13de27b7cff923fd113dc72f57fe0917d0254  U13-1716-actual-retained-charge-real-rooted-variance-profile-mixed-row-dec30.md
+78543fedd82e56ae325d24a1f8cc66d465521af017165c5cefeec8d30395478b  check_1716_retained_charge_real_rooted_variance_dec30.py
+4b90cdd655a7eda5438dc5db21c29902def23b71c9b34cb8d762501981d6c3ca  U13-1716-actual-parallel-scalar-positive-retained-profile-dressed-covariance-dec30.md
+6ffa19b9aae3f63340b0dcb0f5fd87bc822fdda972d16069138d5cb994153a76  U13-1716-actual-parallel-scalar-profile-Schur-and-weighted-valence-target-dec30.md
+4171f2edb40e2e8d3a0e6241f835e683b1ec73f17f8a0e71f619cc46eface6be  U13-1716-actual-parallel-scalar-finite-retained-alignment-diagnostic-dec30.md
+e4651b261d12e3b9377c7f3910021c7f3c36c697a275237c79540ec43e114214  U13-1716-actual-retained-charge-variance-peer-scope-dec30.md

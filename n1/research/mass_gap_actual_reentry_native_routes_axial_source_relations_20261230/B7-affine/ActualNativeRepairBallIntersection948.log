@@ -1,0 +1,9 @@
+'XuGap.ActualNativeRepairBallIntersection948.clipped_offset_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBallIntersection948.actual_balls_meet_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBallIntersection948.actual_box_ball_intersection_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

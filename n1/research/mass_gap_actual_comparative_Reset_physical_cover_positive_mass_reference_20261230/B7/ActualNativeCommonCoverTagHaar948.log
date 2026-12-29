@@ -1,0 +1,3 @@
+'XuGap.ActualNativeCommonCoverTagHaar948.actual_common_cover_tag_haar_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

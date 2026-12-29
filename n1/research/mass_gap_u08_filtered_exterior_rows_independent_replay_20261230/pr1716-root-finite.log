@@ -1,0 +1,52 @@
+    8 GW
+   48 cell lower bound
+    8 charge
+   40 charge split
+   48 compensated scalar
+  944 complete sign
+ 1000 direct diagonal
+ 1000 direct price
+   40 divided trace
+  160 dual contraction
+   40 even budget
+   48 even integral
+   40 exact trace
+   48 first derivative
+  160 ground state relation
+   48 independent even
+   48 independent full rows
+   48 independent low restrictions
+   48 independent normalized uncut
+   48 independent odd
+   48 independent same cell
+   48 independent uncut
+    8 massive mirror
+   48 normalized even
+   48 normalized inverse
+   48 normalized odd
+   40 odd budget
+   80 odd two endpoints Bessel
+   80 one endpoint Bessel
+  280 one endpoint direct Pf
+   48 opposite coefficient
+   80 orthogonal Bessel
+ 1000 orthogonal exact
+   40 parallel Hilbert Schmidt
+ 1000 parallel coefficient
+   48 probability
+    7 rejected log
+ 1000 relative Wick determinant
+   40 retained charge conversion
+   40 retained real part
+   40 retained skew
+   48 same Weyl coefficient
+   48 six direct
+   40 trace interference
+ 1000 two endpoints direct Pf
+   48 two label cancellation
+   48 uncut repetition
+   48 uniform Gram
+   24 unitary
+   40 vacuum retained
+    1 valid log
+PASS 9288 exact checks in 51 groups

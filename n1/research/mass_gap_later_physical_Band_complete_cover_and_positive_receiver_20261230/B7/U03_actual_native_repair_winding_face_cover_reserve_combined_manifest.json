@@ -1,0 +1,119 @@
+{
+  "scope": "Actual winding gives distinct original positive face count and sharp one-coordinate geometric cover count. Twelve ordinary strict author reports, B1 source mathematical narrow ACCEPT, NP static typed face ACCEPT. Physical reserve only same actual threshold/owner; no additional independent event or grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairBadFacePrice948.lean",
+        "size": 5453,
+        "sha256": "f165f436b3760dc0570bfc20ace8f1ee71d137ffcffd875236e0335f29fc4a84"
+      },
+      "log": {
+        "path": "ActualNativeRepairBadFacePrice948.log",
+        "size": 759,
+        "sha256": "8588043619a7484125e5f7cfb058c5ecd53e0f6567d1379bd9bb97f111806c92"
+      },
+      "ordinary_author_reports": 6,
+      "observed_exit": 0,
+      "peer_scope": "NP exact static narrow ACCEPT; no root replay",
+      "imports": [
+        "XuGap.ActualNativeRepairOwnerPathWinding948",
+        "XuGap.ActualStationaryPhysicalSignedWind944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairWindingCoordinate948.lean",
+        "size": 4017,
+        "sha256": "0a0c97abfc427902628eacc9385551a3d36dd3daad56bafe6d9d84b265735108"
+      },
+      "log": {
+        "path": "ActualNativeRepairWindingCoordinate948.log",
+        "size": 520,
+        "sha256": "c1e0071575cce0a63adb04fac4b585c3606131089f903a25c41adae3e92a7fe7"
+      },
+      "ordinary_author_reports": 4,
+      "observed_exit": 0,
+      "peer_scope": "B1 mathematical narrow ACCEPT; D01 exact code peer requested",
+      "imports": [
+        "XuGap.ActualNativeRepairOwnerPathWinding948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairWindingCoverPrice948.lean",
+        "size": 2616,
+        "sha256": "352924ead9d2c0f229b8bb842ba20e5fa57cd26b534b765c36556e25d18b838d"
+      },
+      "log": {
+        "path": "ActualNativeRepairWindingCoverPrice948.log",
+        "size": 263,
+        "sha256": "c4630dc0e571e3bf79d3a52281bb6510b7820312a2cc6581346ded38b72b43bc"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "peer_scope": "B1 mathematical narrow ACCEPT; D01 exact code peer requested",
+      "imports": [
+        "XuGap.ActualNativeRepairWindingCoordinate948"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 12,
+  "source_note": {
+    "path": "U03_actual_native_winding_bad_face_and_cover_reserve_source.md",
+    "size": 6856,
+    "sha256": "4205e2edd82a4da4db164c89a6dc823a4778a3c6c682d7b79bb0de6d959c557d"
+  },
+  "published_donor_locks": [
+    {
+      "path": "XuGap/ActualStationaryPhysicalSignedWind944.lean",
+      "size": 3238,
+      "sha256": "32cb8409b437230356ead2f6f45b2255d46ab10400b957dc1936bbf5d1a204a6"
+    }
+  ],
+  "exact_original_face_geometry_source": "Original ActualU2SiteFlags in n1/research/mass_gap_u02_sector_source_contact_20261228/ActualU2SiteFlags.lean, original ActualU2Flags.Face. Upstream actual F supplied; no direct original siteFlags olean currently.",
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_native_repair_owner_winding_chart_combined_manifest.json",
+      "size": 4124,
+      "sha256": "70b96de2c6bcd1d8ac32a74aabd818284b207689ccba2fa7853bcfca5d5ee016"
+    }
+  ],
+  "peer_scope": "D01 exact narrow ACCEPT prior mark radius f34cd2f7 and short chart da33aa2e, NP exact narrow ACCEPT source372570ed; NP exact narrow ACCEPT typed face f165f436; B1 exact source4205e2ed narrow ACCEPT geometric/seed distinction, no independent strict replay.",
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeRepairBadFacePrice948.lean",
+      "size": 5453,
+      "sha256": "f165f436b3760dc0570bfc20ace8f1ee71d137ffcffd875236e0335f29fc4a84"
+    },
+    {
+      "path": "ActualNativeRepairBadFacePrice948.log",
+      "size": 759,
+      "sha256": "8588043619a7484125e5f7cfb058c5ecd53e0f6567d1379bd9bb97f111806c92"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairWindingCoordinate948.lean",
+      "size": 4017,
+      "sha256": "0a0c97abfc427902628eacc9385551a3d36dd3daad56bafe6d9d84b265735108"
+    },
+    {
+      "path": "ActualNativeRepairWindingCoordinate948.log",
+      "size": 520,
+      "sha256": "c1e0071575cce0a63adb04fac4b585c3606131089f903a25c41adae3e92a7fe7"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairWindingCoverPrice948.lean",
+      "size": 2616,
+      "sha256": "352924ead9d2c0f229b8bb842ba20e5fa57cd26b534b765c36556e25d18b838d"
+    },
+    {
+      "path": "ActualNativeRepairWindingCoverPrice948.log",
+      "size": 263,
+      "sha256": "c4630dc0e571e3bf79d3a52281bb6510b7820312a2cc6581346ded38b72b43bc"
+    },
+    {
+      "path": "U03_actual_native_winding_bad_face_and_cover_reserve_source.md",
+      "size": 6856,
+      "sha256": "4205e2edd82a4da4db164c89a6dc823a4778a3c6c682d7b79bb0de6d959c557d"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+'XuGap.ActualNativeRepairShortCycleGap948.CoverChart.bounded_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairShortCycleGap948.actual_short_chart_cycle_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairShortCycleGap948.actual_cycle_unused_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

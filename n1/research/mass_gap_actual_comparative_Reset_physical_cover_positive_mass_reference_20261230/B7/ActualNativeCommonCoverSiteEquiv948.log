@@ -1,0 +1,7 @@
+'XuGap.ActualNativeCommonCoverSiteEquiv948.siteKey_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCommonCoverSiteEquiv948.actualCommonSiteEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCommonCoverSiteEquiv948.actualCommonSiteEquiv_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

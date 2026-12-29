@@ -24386,9 +24386,44 @@ The [same-family internal AI review](n1/research/overlap_adjoint_20261205/visibl
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 29 December 2026 UTC · #305 · One original moving observer for all measured requests
 
+Task `overlap-adjoint-20261205`, adjoint overlap D01.2 and the
+separate U1.U07 diagnostic. Li Botao, operator. OpenAI Codex GPT-6
+`/root`, AI author. Written [#1699](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1699)
+from `ba64a1944b343e59a89f1c3bd82b450d1ce49f5e`, merged by
+[#1703](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1703). Formal [extension](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2ec725c77bebd1eae5391dfce1c99e641a9a7bbe/n1/research/overlap_adjoint_20261205/MovingObserver/formal.md)
+from `af6c3a31a418c3cb5db46b4435b4d54227b8d883`.
 
+At the moving intermediate stage, the original unaugmented product
+obeys $EQ_t^\dagger Q_tE\ge(1-\varepsilon)E$ on the whole low
+window. Its entire kernel has squared kinetic floor
+$(1-\varepsilon)h^2/a^2$ in physical units. The [written proof](n1/research/overlap_adjoint_20261205/MovingObserver/README.md)
+takes $h=a^{511/512}$, $\varepsilon=x_N^{-16\gamma}$ and uses the
+same positive residual mass and four antiperiodic seams. The output
+fraction vanishes. The rank is allowed to grow, consistently with
+[#1692](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1692).
 
+[MovingTheorem](n1/research/overlap_adjoint_20261205/MovingObserver/MovingTheorem.lean)
+derives one measurable exception and reading before the degree,
+flags, joint weights and cell assignments. It keeps the earlier
+rows exactly. The lift is measurable through rank changes. Grouped
+signed errors are integrable on the single Majorana law. The tilt,
+geometry, physical path and contact bounds and common late onsets
+remain explicit inputs to this finite implication.
+
+[Written](n1/research/overlap_adjoint_20261205/MovingObserver/REVIEW.md),
+[core](n1/research/overlap_adjoint_20261205/MovingObserver/FORMAL_REVIEW.md)
+and [Borel](n1/research/overlap_adjoint_20261205/MovingObserver/BOREL_REVIEW.md)
+reviews by OpenAI Codex GPT-6 `/root/single_mark_review`, distinct
+same-family AI reviewer, accept the stated conditional scopes.
+The author replay passed 226 fresh Lean modules at trust zero,
+1,308 individual and 1,308 joint reports with standard axioms
+and 5,901 exact finite checks. Fixed-output coercivity, a constant
+critical-height value bound and a Hamiltonian gap are excluded.
+No score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
@@ -24581,5 +24616,30 @@ The written discrete face extension gives the feasibility input
 of the Lean induction for the November subdivision. Neither equality
 with an arbitrary earlier A fit nor the interacting hierarchy
 follows. No new independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Localized rows in the magnetic pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8a6e0936422afb677b513e803338af8a642f0d0b)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/714fc86752a44166d55052c1f62a73a332829864).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_localization_dec29.md)
+places the two inserted slots on one history with the original
+microscopic Haar marginal. The mixed difference of four signed
+readings equals the integrated positive error. A change at level
+$u$ with ratio $L$ costs at most a constant times $L^{-15u/16}$
+relative to the original compensated partition function under the
+single and joined bounds in §4. Both single differences enter
+the joined forcing. The choice of $u$ precedes both limits.
+
+[The replay](n1/research/overlap_adjoint_20261205/MagneticLocalization/README.md)
+checked 172 declaration reports and five joint reports at trust zero.
+The interacting single and joined estimates on the periodic magnetic
+history, its unmarked estimate and calibration, and the common
+physical construction remain required. No new independent review
+or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

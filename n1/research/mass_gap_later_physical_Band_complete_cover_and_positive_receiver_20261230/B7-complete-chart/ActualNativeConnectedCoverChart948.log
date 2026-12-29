@@ -1,0 +1,9 @@
+'XuGap.ActualNativeConnectedCoverChart948.actual_connected_cover_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeConnectedCoverChart948.actual_connected_cover_cycle_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeConnectedCoverChart948.actual_no_cover_chart_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

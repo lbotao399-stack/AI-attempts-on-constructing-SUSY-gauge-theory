@@ -1,0 +1,15 @@
+'XuGap.ActualU03LiteralThresholdIncidence948.actual_face_chord_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03LiteralThresholdIncidence948.actual_nonzero_default_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03LiteralThresholdIncidence948.actual_threshold_subset_nondeft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03LiteralThresholdIncidence948.actual_flag_incident_nondeft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03LiteralThresholdIncidence948.actual_intact_sector_incidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

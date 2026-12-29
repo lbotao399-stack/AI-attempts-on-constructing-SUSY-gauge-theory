@@ -1,0 +1,25 @@
+Analytic input files 120, sha256 915b38f4c43a53d897376c3f554578f89d04d4990f8cfcaaa4910cf7d1a1f9b9
+Local modules 21, declarations 110, manifest sha256 e77b21ceaac13b93205ea971c2e3d1806d7ec8f91aafd33a24e5db11cf48d962
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+checked VacuumRank.Capacity 3
+checked VacuumRank.Envelope 5
+checked VacuumRank.Vacuum 3
+checked VacuumRank.Mixing 7
+checked VacuumRank.Scale 7
+checked VacuumRank.Condition 10
+checked VacuumRank.Singular 2
+checked VacuumRank.Packet 6
+checked VacuumRank.Sampling 7
+checked VacuumRank.Subspaces 4
+checked VacuumRank.Channels 10
+checked VacuumRank.Compression 5
+checked VacuumRank.Sectors 9
+checked VacuumRank.Separation 2
+checked VacuumRank.Diagonal 7
+checked VacuumRank.Eliminate 3
+checked VacuumRank.FiniteLaw 2
+checked VacuumRank.WeightedLimit 3
+checked VacuumRank.Charge 6
+checked VacuumRank.Center 6
+checked VacuumRank.Conclusion 3
+PASS 21 modules, 110 individual and 110 joint reports, sha256 ac775455ada6d210f152018485450a285fb816e23d3f5d2f4ee75fc05f6fcdc2

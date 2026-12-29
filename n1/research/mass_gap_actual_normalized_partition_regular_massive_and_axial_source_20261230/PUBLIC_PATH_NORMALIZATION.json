@@ -1,0 +1,44 @@
+[
+  {
+    "file": "NP/np-twist-U13-dressed-alignment-B1-guard-B7-typed-U10-neutral-independent-scope.md",
+    "original_sha256": "bb8cc2e7d56f96fc5202e8b33fe0f32c4c0d6ff65c4f3c520bacf2d411e1cfab",
+    "public_sha256": "d83a3ea539d4908cdc497aa3f2006ee79553a7f4ab7f63d0a682c5d76c8e3b64",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-parallel-scalar-B1-entropy-D01-rough-guard-independent-scope.md",
+    "original_sha256": "e1d5e32d4658f93c3bfb0d6679e7b2ce38e689caf26ee8a637da4c5f36e9053b",
+    "public_sha256": "054af4f7e307d5f81d85608d6c83f9603e7a8e9c1318da051e56aa66829d262c",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-D01-regular-relative-two-row-B7-two-mark-U10-derivative-label-independent-scope.md",
+    "original_sha256": "f1889cd1d7443849d61113ab327d9881737f0be31173a105826434eb680ff207",
+    "public_sha256": "e65379d636ee2353900a1127cfe6875bad179d6a363ecdc4cceaff713d03979b",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-regular-massive-covariance-U10-positive-soft-multidensity-independent-scope.md",
+    "original_sha256": "3644986764dca2ef60bce37d861cb5bc09c5c7b6ff23eb3367077823b776e00a",
+    "public_sha256": "e0fcdd84237a447c5a35650f7747d11c987fcdc83fc8cd610b3dedf0dc55f21f",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-valence-GW-Schur-B1-fixed-compensated-density-independent-scope.md",
+    "original_sha256": "ba17fa44069324351897b55ef0bfe6adf828dbf94d95ab81d251634978f279d7",
+    "public_sha256": "786f9d8c8d9f01e3a3c01cb73e3c468f492dfbc168be4afd2c794321dd2efe8d",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-B7-B1-complete-comparative-Reset-and-marked-source-independent-scope.md",
+    "original_sha256": "18f4c77984824e5961352d14cc1c9b579d9c580b18b9a33cd3df3d8ee59d4494",
+    "public_sha256": "c5dc1d037651753dbfa66be1ce93b273babf745845a5c76c1b5ba19740fcf3ac",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "D01/U08-actual-regular-positive-mass-relative-Gaussian-source-manifest-dec30.json",
+    "original_sha256": "18694985a4ce586d9b3a0753b355312dfb257917fdc6756f8a12e2abfdfe73c8",
+    "public_sha256": "b47f134e01db1bceeb6c0deaf269c667673b98d6d5ea254199e25a332d462f3e",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  }
+]

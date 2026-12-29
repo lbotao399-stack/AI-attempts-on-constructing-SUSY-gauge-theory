@@ -1,0 +1,30 @@
+{
+  "title": "U08 actual regular positive quadratic reference and exact relative connected sources",
+  "scope": "Research-only regular no-hole conditional; rough/integrated same-sea pressure remain, no grade",
+  "entries": [
+    {
+      "path": "U08-actual-curved-positive-reference-uniform-unit-site-inverse-dec30.md",
+      "sha256": "f3ca6d904fbd6f73bdd6fce308c9ddb131e43c479884676327be7ba4854a7028",
+      "bytes": 8676,
+      "review": "/root/u13_probe narrow ACCEPT 2026-12-29 21:11 UTC"
+    },
+    {
+      "path": "U08-actual-regular-positive-quadratic-relative-connected-Gram-tree-dec30.md",
+      "sha256": "5fc61a13f993fa95f91d7b06690234ece8f9eb9fb731a599528adb6c01e18c5c",
+      "bytes": 9764,
+      "review": "/root/u13_probe narrow ACCEPT 2026-12-29 21:11 UTC"
+    },
+    {
+      "path": "U08-actual-regular-massive-pure-excitation-transition-Gram-source-dec30.md",
+      "sha256": "d410ec42ba223281e1d5bfba341db2da3d0077d7ef104cd29e2f77c58f885fc7",
+      "bytes": 6686,
+      "review": "/root/u13_probe narrow ACCEPT 2026-12-29 21:11 UTC"
+    },
+    {
+      "path": "U08-actual-regular-massive-two-row-relative-connected-response-dec30.md",
+      "sha256": "8a22cef442b81c33ac8cc6bb807c038b4ddc2f71325bdb0cd9ffb773f714ebd8",
+      "bytes": 6085,
+      "review": "/root/u13_probe narrow ACCEPT 2026-12-29 21:11 UTC"
+    }
+  ]
+}

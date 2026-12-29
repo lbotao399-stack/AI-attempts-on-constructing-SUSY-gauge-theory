@@ -1,0 +1,199 @@
+{
+  "scope": "Original actual complete physical connected cover (overlap or nearest-neighbor contact) yields true short common chart and at least one unused position in each nonzero bounded repair instruction cycle. Nineteen ordinary strict author reports. No independent root replay or grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairLongPathCover948.lean",
+        "size": 2706,
+        "sha256": "525ec3d781da6983d54ab56759de9eaf99ab83599160d77bc66b43f34374a502"
+      },
+      "log": {
+        "path": "ActualNativeRepairLongPathCover948.log",
+        "size": 241,
+        "sha256": "d2f834a6f5ff2ba9d22082eb7c4b50d930dea5de7143e7cbdeabb9f556cbd847"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "peer_scope": "B1 and NP static ACCEPT",
+      "imports": [
+        "XuGap.ActualNativeRepairWindingCoverPrice948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairCoverChart948.lean",
+        "size": 4905,
+        "sha256": "e7381a50d53ac37f105a2cca75e047c5ce0760d8f4ee005d2c20c3be0b6e6cad"
+      },
+      "log": {
+        "path": "ActualNativeRepairCoverChart948.log",
+        "size": 613,
+        "sha256": "0844d5babf44cb0df4db460200f5ea07bd1c04725978e787c436c448716aedaa"
+      },
+      "ordinary_author_reports": 5,
+      "observed_exit": 0,
+      "peer_scope": "B1 and NP static ACCEPT",
+      "imports": [
+        "XuGap.ActualNativeRepairLongPathCover948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairShortCycleGap948.lean",
+        "size": 3481,
+        "sha256": "2ff6bf07db38696074aee3810a17d29e98d63104285b18b9ad46de606d2061cf"
+      },
+      "log": {
+        "path": "ActualNativeRepairShortCycleGap948.log",
+        "size": 391,
+        "sha256": "e2e963c768da8e02c0947d2114a07411349fe3e856fe32c3f8e3d545a4f3ad7a"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "NP static ACCEPT",
+      "imports": [
+        "XuGap.ActualNativeRepairCoverChart948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeConnectedCoverChart948.lean",
+        "size": 2392,
+        "sha256": "dbafaff3f210efb5523004ddddda32d4715e8c2ed9312c3f30a95df3fce79006"
+      },
+      "log": {
+        "path": "ActualNativeConnectedCoverChart948.log",
+        "size": 402,
+        "sha256": "20696b732af057300c253a8594d3c7df49e0879a3b2e51f6630b31edea743817"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "Author strict; peer requested",
+      "imports": [
+        "XuGap.ActualNativeRepairShortCycleGap948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeContactCoverChart948.lean",
+        "size": 3322,
+        "sha256": "4e8df3e9aae74b9fb1486eaacfad569a3de3e6118a3df3d7d722386571e606df"
+      },
+      "log": {
+        "path": "ActualNativeContactCoverChart948.log",
+        "size": 490,
+        "sha256": "9ba2131de10826fe6a39ecd163c53b63b5b6f96940f8076b8810ddbb5e643320"
+      },
+      "ordinary_author_reports": 4,
+      "observed_exit": 0,
+      "peer_scope": "Author strict; peer requested",
+      "imports": [
+        "XuGap.ActualNativeConnectedCoverChart948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeBallContactLift948.lean",
+        "size": 1803,
+        "sha256": "d3124286cb5509f7bb84b705971e5af807f434e57baa55d263f55ac77177b709"
+      },
+      "log": {
+        "path": "ActualNativeBallContactLift948.log",
+        "size": 252,
+        "sha256": "b7baa59ad81473e08b5ee9761842adea5d1414769301e87879aa5ec9f65e7aec"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "peer_scope": "Author strict; peer requested",
+      "imports": [
+        "XuGap.ActualNativeContactCoverChart948"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 19,
+  "source_note": {
+    "path": "U03_actual_complete_connected_cover_short_chart_and_instruction_cycle_gap_source.md",
+    "size": 6180,
+    "sha256": "51111e208cedfef131f3445260425e37aec741394ed9295b417b9af4ccc08b45"
+  },
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_native_repair_winding_face_cover_reserve_combined_manifest.json",
+      "size": 4782,
+      "sha256": "89960da61f134f5e34592153633fec7f50b244fe511945f7fe0dc0eabf329f47"
+    },
+    {
+      "path": "U03_actual_native_repair_owner_winding_chart_combined_manifest.json",
+      "size": 4124,
+      "sha256": "70b96de2c6bcd1d8ac32a74aabd818284b207689ccba2fa7853bcfca5d5ee016"
+    }
+  ],
+  "peer_scope": "B1 and NP static exact narrow ACCEPT LongPath and CoverChart; NP exact narrow ACCEPT ShortCycleGap; D01 exact ACCEPT prior physical face and winding coordinate/cover. Last three actual cover witness bridge modules requested exact peer.",
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeRepairLongPathCover948.lean",
+      "size": 2706,
+      "sha256": "525ec3d781da6983d54ab56759de9eaf99ab83599160d77bc66b43f34374a502"
+    },
+    {
+      "path": "ActualNativeRepairLongPathCover948.log",
+      "size": 241,
+      "sha256": "d2f834a6f5ff2ba9d22082eb7c4b50d930dea5de7143e7cbdeabb9f556cbd847"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairCoverChart948.lean",
+      "size": 4905,
+      "sha256": "e7381a50d53ac37f105a2cca75e047c5ce0760d8f4ee005d2c20c3be0b6e6cad"
+    },
+    {
+      "path": "ActualNativeRepairCoverChart948.log",
+      "size": 613,
+      "sha256": "0844d5babf44cb0df4db460200f5ea07bd1c04725978e787c436c448716aedaa"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairShortCycleGap948.lean",
+      "size": 3481,
+      "sha256": "2ff6bf07db38696074aee3810a17d29e98d63104285b18b9ad46de606d2061cf"
+    },
+    {
+      "path": "ActualNativeRepairShortCycleGap948.log",
+      "size": 391,
+      "sha256": "e2e963c768da8e02c0947d2114a07411349fe3e856fe32c3f8e3d545a4f3ad7a"
+    },
+    {
+      "path": "XuGap/ActualNativeConnectedCoverChart948.lean",
+      "size": 2392,
+      "sha256": "dbafaff3f210efb5523004ddddda32d4715e8c2ed9312c3f30a95df3fce79006"
+    },
+    {
+      "path": "ActualNativeConnectedCoverChart948.log",
+      "size": 402,
+      "sha256": "20696b732af057300c253a8594d3c7df49e0879a3b2e51f6630b31edea743817"
+    },
+    {
+      "path": "XuGap/ActualNativeContactCoverChart948.lean",
+      "size": 3322,
+      "sha256": "4e8df3e9aae74b9fb1486eaacfad569a3de3e6118a3df3d7d722386571e606df"
+    },
+    {
+      "path": "ActualNativeContactCoverChart948.log",
+      "size": 490,
+      "sha256": "9ba2131de10826fe6a39ecd163c53b63b5b6f96940f8076b8810ddbb5e643320"
+    },
+    {
+      "path": "XuGap/ActualNativeBallContactLift948.lean",
+      "size": 1803,
+      "sha256": "d3124286cb5509f7bb84b705971e5af807f434e57baa55d263f55ac77177b709"
+    },
+    {
+      "path": "ActualNativeBallContactLift948.log",
+      "size": 252,
+      "sha256": "b7baa59ad81473e08b5ee9761842adea5d1414769301e87879aa5ec9f65e7aec"
+    },
+    {
+      "path": "U03_actual_complete_connected_cover_short_chart_and_instruction_cycle_gap_source.md",
+      "size": 6180,
+      "sha256": "51111e208cedfef131f3445260425e37aec741394ed9295b417b9af4ccc08b45"
+    }
+  ]
+}

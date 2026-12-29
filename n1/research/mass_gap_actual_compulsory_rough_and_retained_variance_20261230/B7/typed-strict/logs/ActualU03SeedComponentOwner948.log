@@ -1,0 +1,12 @@
+'XuGap.ActualU03SeedComponentOwner948.seed_component_eq_of_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03SeedComponentOwner948.owner_support_disjoint_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03SeedComponentOwner948.actual_owner_contains_seed_halo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03SeedComponentOwner948.actual_required_region_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

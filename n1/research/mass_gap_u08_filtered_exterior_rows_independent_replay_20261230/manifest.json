@@ -1,0 +1,432 @@
+{
+  "analytic": {
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/B7_scope.md": "28ffbe8d37d0c86adf148a597048b1be14f2dadd",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Charge.lean": "231d26db423f69803a842301016e41f03d365c4d",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Convolution.lean": "4605255f0b3e08d1604e2d86f52c32bec8be37d9",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/D01_B09_scope.md": "0353a5b806907d7c0d2981eec781f5bfd6561171",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/D01_COMMON_SCOPE_RECEIPT.md": "eb975542fb5671f29b238205e7522931f4e4cd4e",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Equations.lean": "5a085602f9d095b5f4b5ac9fb9ab62681ff122be",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Filtration.lean": "a8dadedbf2e6799ed63579da3af3656c8dc2cf14",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Margin.lean": "0cb193648578a1fbf5fbd36c910612ac4acc84ab",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/NP_E07_E08_scope.md": "b01a89e81552a2262434b0f721ed6338b82aade5",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/NP_downstream_companion.md": "0c7b4e8ebafd18d80b2f37042a57d9f20e8c9e96",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Plateau.lean": "bc5c1b59d215f5549e99f4c82e794bb18a64b1f5",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/README.md": "dfc1bbe5e39276eb0a7551906487fc8ad10f68b7",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Residual.lean": "54edb3efea3c88e0f9ac9788c04a787ed67ff4fd",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Separation.lean": "59240e9de5451f74aaa9f68662e4a8f3794eb59b",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Spurion.lean": "5be3399c7a8ccd28dc51addd6b99f55af0734f20",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/U10_replicated_budget.md": "1dfab26731507fd7cffcdc5cee6e0aabc8668d95",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/U10_scope.md": "ddd883094ac547b075005a846726ef6c4633585a",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/U13_full_scope.md": "761e2a1e71ae37892d380f570ffda3a0604084ad",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/Witness.lean": "8225192c634e974a2bea981c6afc652de3a25208",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/check_bounds.py": "2d70c7048412d2e064bfd82a8e458e960bfb5787",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/check_response.py": "d84b1316fe9c7baf47151319d6f8d8b94a3c0497",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/check_source.py": "ab60c99be9d3080cc768f2b0bdf554d9cdd238c9",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/chirality.md": "57e1635e551400400ed8a058d42c704e083e63fb",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/continuations.md": "418cb302d3f55b40231be83eaaceaa4cf1146973",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/incidences.md": "d4f443590db06f98a0ebb2f4eca60f327bd982c5",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/limits.md": "5d190d946f525ee1dacea313d1352155faa1e392",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/measured.md": "3a96b9b76899c0cd5b0ff5359443ede1b210a445",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/mixing.md": "00fcbbbdd3a91a3ee9621483c8079df1ce80bfff",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/paths.md": "88a5e41a5e2083c056e6a8c231f77e2daf4d2202",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/probes.md": "7bef8df1e1eaa44430ecae71deb5be287a6c8a52",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/products.md": "66517c580bb313e7e39b2dd7e772f139223d7f7b",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/root_exact_replay.log": "e72b6656ebf8b1c5dc57b2e19f858b700ef7f789",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/scientific_comment_1628.json": "a31e01abc0ca44572d3f069fae9d01800b47aac4",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/sources.txt": "cc8222dedaee6cb9254d75dd779b6e972f58e6b9",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/trajectory.md": "8e90118c1841e254fe392e143b2cd16ee45bb0bc",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/verify.py": "2c6a7758ff5ec90c5586cd35f9bc38a1af5796cd",
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/weight.md": "ed90e2204cc0857aa4804d935602687b7d0b4431",
+    "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-probe-sharp-unmarked-mass-and-Holder-height-concentration-dec28.md": "757f8847f90e2da77cedea5cb080487a1c22673c",
+    "n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29/D01-original-single-filtered-whole-word-all-rank-error-TV-with-existing-Probe-dec29.md": "6b9285562e1caac884a0eb00bf1712fd79ceba78",
+    "n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29/D01-original-unbalanced-saturated-common-occupancy-TV-via-exact-auxiliary-dilation-dec29.md": "c4f3c9d1427f367dc8c6f43db2b318827cd36beb",
+    "n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29/README.md": "3d6579dcb68780a39a592ce57d89c9dccc1956ab",
+    "n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29/SOURCES.sha256": "8692b68ffb291a006ba90b21ec4252be8d304f14",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Assembly.lean": "ac5274a71ff2cce6b77d1358b47560125fcd1a8d",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/CellPrice.lean": "2a00a0402587f9146570cc0f7f38eb16ca3bdec4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/CompleteRows.lean": "7ac242bb0cae64a56997e8336d88dc189aeafc27",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Eigenlaw.lean": "19b98c26f502ecea37f83529798104b12fddcd35",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Heights.lean": "a568d242915b2886a159eb7bf75948b233b1f8bf",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Increments.lean": "9dd8f0b3306fc184f1d780150e54cb7390d5225e",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Margins.lean": "dc4303dc7439e718e7c76699c58d4c4cd579c84f",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md": "a9b0cb678b94c63268de331d57b2438eeaf6be95",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Pairing.lean": "ab5e20669941b343800ab57e20dea5c2ac5b78fa",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/README.md": "056cbcd6b4a749c2d13ba7a689fdf50ee38c9956",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/WardBound.lean": "a2650760657e256a35b9f9cf5bae091d5b3f11a4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md": "6479672ca8aa51fca852f510f41868e4f1c445a8",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_budgets.py": "87e1ee70abfb33271f8035742d4b437a1d18e685",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_cuts.py": "68a3ba63bd01ac0d76ef9b8ad41c0608f921cbda",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_lattice.py": "2afcd29db43fe1c097cc4841565b653ef8fe3a1f",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_source.py": "bc0202ebb6c762027ce9895e2ac59c2ee7c347ee",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/columns.md": "2cec1091b4daf09b131d8d6688746b8399c55e45",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/links.md": "9a85a94a7b241337877b2a127de98c7458870d39",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/local.md": "8f10e98e661a38cbeb62b6684f852813efa26117",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/paths.md": "4a8f3e944abb6d423a55c7f035d67727fd19f89a",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/selection.md": "34cdf9a4d347f7fbaf7b17aa69fb7e13fa238ae0",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sharp.md": "ea7fb6bb5871b683f5a3a603c3a2602d8e0e20d4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/source.md": "74fb77bf805a2f4a52abec18c636b0a808baaa30",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sources.txt": "d2423b393fb781f0d034cae4d16bed42bf1b3c41",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/start.md": "3cc9e9851f44921a7fe34230080840151579639c",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/transport.md": "4b0180e5b04728ccd6d03ef5e636413d11cdc920",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/verify.py": "fcb0e812b0feffb21c39148c624fc9b80dc84e0e",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/ward.md": "11490115c5db31184384456ce78f8ee6f121457d",
+    "n1/research/mass_gap_effective_frame_guarded_kinetic_raw_likelihood_sources_20261230/B1/D01-851-actual-odd-complete-retained-rank-deep-height-source-dec30.md": "2b6d3280ebfb1a94d937770995bcbdc8fc120219",
+    "n1/research/mass_gap_formal_20261227/lake-manifest.json": "992fa4b3e9e3b4ee008c8173c3991546f34f9683",
+    "n1/research/mass_gap_formal_20261227/lakefile.toml": "47590324cddc73fb863e483b5ff92204cc837b64",
+    "n1/research/mass_gap_formal_20261227/lean-toolchain": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalCells.lean": "c8dfcb0846fff708b490818ae5105f8cc812aaec",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalLine.lean": "0dc7883a5a0b0005e89ce9492df9df3b343eb3c0",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalMean.lean": "89ff42a54aa5a5a93a2f25636f60f72f6569d1bf",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalResponse.lean": "f2cdf46b15a3831ba26ef8ea5c768be3111c111b",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalStage.lean": "aa1f46c7359e31d76c26cf43adf447dc398a84d4",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/README.md": "f98870d000e6ae92acc945b516d149608ecd1381",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md": "a9bfafe4d653f5ea5a635738fcec8de9d5a469c3",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/check_exact.py": "5070e36813defd065e3f6fdcc5e988cf2173a2a6",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/response.md": "6014b0459e16e90e079ed976fdca5f8d77939318",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/sharpness.md": "f18c80a3044cfc06347412e4d8c41d45b77f4590",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/values.md": "c82e8a7302aa8ec3689e49be4850180a83d0cb0c",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/verify.py": "984d81de97f92826559eabd86a5c9f90b5cbecdd",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/ENVELOPE_REVIEW.md": "e24ac994b944a94a4b8ce3995f74003fbe0a096d",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/README.md": "8f32a04ed74f62db99a5082bf5e28e0d509f901f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md": "24b35e2b6c9c69fccc1a2ffe0069187536e30c5f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaBound.lean": "f0b03b130a52021d555c100ab1d88bbb0639e6e1",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaCentered.lean": "1c9907697befbfa8e41cda0a7ab02ccac9447e42",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaChoice.lean": "0104496ec2bcef1af10e83ea402af71b9ba2a4e0",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaContact.lean": "04ab04eb925f66a1efe33b2811ab80c48a8d41ab",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEndpoints.lean": "e4ad6d6efb737f1cc57a7c803a86f810d9135525",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEnergy.lean": "a146f11b6f5efc3ed2ff2a006a0042cce8d7945c",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEnvelope.lean": "34e96a62dc558285de33c0db1b7ea089fee0dd3b",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaFlags.lean": "642ee003380d57e3c8d7c47fc9771206b9e9e7e8",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaHistory.lean": "05dac2f1fcf5d6fed6b358bbbbcdce728c9dd29c",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaIncidence.lean": "a645f173453fa4bba9ea084f65213f873d846ba2",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaLimit.lean": "369f2a1d753a1e89c4df93c1a1743aea804fa400",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaMoment.lean": "a99a63a4f29cd86aa6baf78c97f670ea372867ed",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaNorm.lean": "7468c70d38e07b5823bdd4fdaaf1e61630786e69",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaOpposite.lean": "db01218649a87d7fead8b86032b50a197c2e0cb1",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaPairs.lean": "a1fb150e2034355df7ceb201421213a6b5e86e1f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaPhysical.lean": "38d29435ae6b79a89edf6f9a81903fc2a7fd7510",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaRecursion.lean": "202bee3be1806382fe778994c94cc6b4583f85cc",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaSharp.lean": "b69761f97825914f5a6475bfa448bfa300241172",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaSpectrum.lean": "4193e122cf4345bd3a17f9e6fbc85ca2f7453977",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaStage.lean": "9308e371c90dded6c6a02006ce078101d8ab5ff4",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaTelescoping.lean": "d52a28d9b14123f2637115719cc75cb8f2a475ec",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaTickets.lean": "bb81f95a0dffc260e9c893c48197c871cc0dc0f0",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaVariation.lean": "c2cd2043e36efc83f1528846317c5542b3bcc634",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaWindow.lean": "6ffb2ec34a3fe30c4d03b358d6c24fdb64ccbea9",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/WINDOW_REVIEW.md": "5da86bad1fb1f2365a13791199604036f49ae8c6",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_envelope.py": "9cdaa70aecebedbe3e331a38fd15203c5c3bf377",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_exact.py": "152a070abe79c3f41ff0e15cc94e265a7c20ec9b",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_windows.py": "d9bae370577f8fe89a7b67e591889303d3b90148",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md": "0577a5ad8bde050bcfd14c49f9688f2c32714db3",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md": "4800628271a2e86a377744027eb4ec6a9d252129",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md": "7d1df98a654f4af1b02285675e8f4f872ebf264f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/verify.py": "ceb109fb9b1a0a1d9473709da5faf1af222bc3ea",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/windows.md": "d50759d81e1ceadf62e9f26bb44b6532f5ce2037",
+    "n1/research/overlap_adjoint_20261205/overlap_division_joint_dec24.md": "a6eabf5dfdace4684494449f516d7c7c81bdc2af",
+    "n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md": "59e21bc5fe4d4585840a014a9160bcfbcc16b8d2",
+    "n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md": "d9abbdc1ba3f43b8fa719d4d302433128f12b480",
+    "n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md": "f6e9d24b8419e44b639dad8bb11cff2326f6cebb",
+    "n1/research/overlap_adjoint_20261205/overlap_joint_roots_dec24.md": "02da315a26f728eb4f15e10f4606a220dd4fd56d",
+    "n1/research/overlap_adjoint_20261205/overlap_joint_schedule_contacts_dec26.md": "24bc7c181e95df09246f538a18e4f703027665f6",
+    "n1/research/overlap_adjoint_20261205/overlap_joint_schedule_table_dec26.md": "e740066ac9bbe1c41b68ec70286c9397fefc5486",
+    "n1/research/overlap_adjoint_20261205/overlap_joint_schedule_variation_dec26.md": "12bdbf486f0432f8c14c37b4f4e2107536bf0b27",
+    "n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md": "72170af7001bbbb355ebe1409d7f09eb4df5b1f1",
+    "n1/research/overlap_adjoint_20261205/overlap_window_contacts_dec28.md": "4bf5a09c6d9dd1be0739f04e8f591e97778f6e3a",
+    "n1/research/overlap_adjoint_20261205/overlap_window_interval_dec28.md": "813d57fed03586e065210e45446d9dc5c73369c2",
+    "n1/research/overlap_adjoint_20261205/overlap_window_probe_dec28.md": "90621c1d3cae139592526bc8cb0ccfd48105dca5"
+  },
+  "imports": {
+    "ExteriorRead.Cells": [],
+    "ExteriorRead.Conclusion": [
+      "ExteriorRead.Rate",
+      "ExteriorRead.Fibre",
+      "ExteriorRead.Contacts",
+      "ExteriorRead.Cells",
+      "ExteriorRead.Remainder"
+    ],
+    "ExteriorRead.Contacts": [
+      "ExteriorRead.Physical"
+    ],
+    "ExteriorRead.Creation": [],
+    "ExteriorRead.Direct": [
+      "ExteriorRead.Heights"
+    ],
+    "ExteriorRead.Draw": [
+      "ExteriorRead.Measured"
+    ],
+    "ExteriorRead.Event": [
+      "ExteriorRead.Physical"
+    ],
+    "ExteriorRead.Example": [],
+    "ExteriorRead.Expansion": [
+      "ExteriorRead.Superposition"
+    ],
+    "ExteriorRead.Fermions": [
+      "ExteriorRead.Creation"
+    ],
+    "ExteriorRead.Fibre": [
+      "ExteriorRead.Example"
+    ],
+    "ExteriorRead.Heights": [
+      "ExteriorRead.Trace"
+    ],
+    "ExteriorRead.Integrated": [
+      "ExteriorRead.Draw"
+    ],
+    "ExteriorRead.Measured": [
+      "ExteriorRead.Pair",
+      "ExteriorRead.Parallel",
+      "ExteriorRead.One"
+    ],
+    "ExteriorRead.Odd": [],
+    "ExteriorRead.One": [
+      "ExteriorRead.Parity",
+      "ExteriorRead.Heights"
+    ],
+    "ExteriorRead.Pair": [
+      "ExteriorRead.Direct",
+      "ExteriorRead.Creation"
+    ],
+    "ExteriorRead.Parallel": [
+      "ExteriorRead.Expansion",
+      "ExteriorRead.Scalar",
+      "ExteriorRead.Direct"
+    ],
+    "ExteriorRead.Parity": [
+      "ExteriorRead.Trace"
+    ],
+    "ExteriorRead.Physical": [
+      "ExteriorRead.Integrated",
+      "ExteriorRead.Odd"
+    ],
+    "ExteriorRead.Rate": [
+      "ExteriorRead.Event"
+    ],
+    "ExteriorRead.Remainder": [
+      "ExteriorRead.Pair"
+    ],
+    "ExteriorRead.Scalar": [
+      "ExteriorRead.Heights"
+    ],
+    "ExteriorRead.Superposition": [
+      "ExteriorRead.Fermions"
+    ],
+    "ExteriorRead.Trace": []
+  },
+  "reports": {
+    "ExteriorRead.Cells": [
+      "ExteriorRead.group",
+      "ExteriorRead.group_price",
+      "ExteriorRead.masked_cells",
+      "ExteriorRead.telescope_cells"
+    ],
+    "ExteriorRead.Conclusion": [
+      "ExteriorRead.original_prices"
+    ],
+    "ExteriorRead.Contacts": [
+      "ExteriorRead.split_contact",
+      "ExteriorRead.contact_price",
+      "ExteriorRead.weighted_prices"
+    ],
+    "ExteriorRead.Creation": [
+      "ExteriorRead.Creator",
+      "ExteriorRead.creator_square",
+      "ExteriorRead.creator_vacuum",
+      "ExteriorRead.creator_bound",
+      "ExteriorRead.creator_orthogonal",
+      "ExteriorRead.read_double"
+    ],
+    "ExteriorRead.Direct": [
+      "ExteriorRead.lengths",
+      "ExteriorRead.direct_sum",
+      "ExteriorRead.total",
+      "ExteriorRead.total_nonneg",
+      "ExteriorRead.total_add",
+      "ExteriorRead.both_prices"
+    ],
+    "ExteriorRead.Draw": [
+      "ExteriorRead.OnDraw",
+      "ExteriorRead.draw_prices"
+    ],
+    "ExteriorRead.Event": [
+      "ExteriorRead.divided_single",
+      "ExteriorRead.divided_mean",
+      "ExteriorRead.mean_square",
+      "ExteriorRead.weighted_mean"
+    ],
+    "ExteriorRead.Example": [
+      "ExteriorRead.dFirst",
+      "ExteriorRead.dSecond",
+      "ExteriorRead.zFirst",
+      "ExteriorRead.zSecond",
+      "ExteriorRead.six",
+      "ExteriorRead.six_expansion",
+      "ExteriorRead.six_lower",
+      "ExteriorRead.six_exact",
+      "ExteriorRead.six_diverges",
+      "ExteriorRead.odd_example"
+    ],
+    "ExteriorRead.Expansion": [
+      "ExteriorRead.Paired.bare",
+      "ExteriorRead.Paired.normalize",
+      "ExteriorRead.Paired.coeff",
+      "ExteriorRead.Paired.denom",
+      "ExteriorRead.Paired.undo",
+      "ExteriorRead.Paired.bare_formula",
+      "ExteriorRead.Paired.bare_one",
+      "ExteriorRead.Paired.down_slot",
+      "ExteriorRead.Paired.bare_two",
+      "ExteriorRead.Paired.with_direct"
+    ],
+    "ExteriorRead.Fermions": [
+      "ExteriorRead.Paired",
+      "ExteriorRead.Paired.up",
+      "ExteriorRead.Paired.down",
+      "ExteriorRead.Paired.up_adj",
+      "ExteriorRead.Paired.down_ground",
+      "ExteriorRead.Paired.down_create",
+      "ExteriorRead.Paired.down_contract",
+      "ExteriorRead.Paired.relative_car",
+      "ExteriorRead.Paired.decompose"
+    ],
+    "ExteriorRead.Fibre": [
+      "ExteriorRead.denom",
+      "ExteriorRead.charged",
+      "ExteriorRead.mixed",
+      "ExteriorRead.weight",
+      "ExteriorRead.partition",
+      "ExteriorRead.cell",
+      "ExteriorRead.vacuum_identity",
+      "ExteriorRead.response_odd",
+      "ExteriorRead.response_even",
+      "ExteriorRead.response_cell",
+      "ExteriorRead.partition_price",
+      "ExteriorRead.fixed_preweight"
+    ],
+    "ExteriorRead.Heights": [
+      "ExteriorRead.Frame",
+      "ExteriorRead.asRow",
+      "ExteriorRead.response",
+      "ExteriorRead.col",
+      "ExteriorRead.response_price",
+      "ExteriorRead.column_sum",
+      "ExteriorRead.two_column_sum",
+      "ExteriorRead.row_sum"
+    ],
+    "ExteriorRead.Integrated": [
+      "ExteriorRead.linear_price",
+      "ExteriorRead.measured_prices"
+    ],
+    "ExteriorRead.Measured": [
+      "ExteriorRead.two",
+      "ExteriorRead.on_pair"
+    ],
+    "ExteriorRead.Odd": [
+      "ExteriorRead.derivative_cap",
+      "ExteriorRead.odd_price",
+      "ExteriorRead.tail_term",
+      "ExteriorRead.tail_finite",
+      "ExteriorRead.tail_series"
+    ],
+    "ExteriorRead.One": [
+      "ExteriorRead.single",
+      "ExteriorRead.single_nonneg",
+      "ExteriorRead.on_single",
+      "ExteriorRead.compare_single",
+      "ExteriorRead.physical_one"
+    ],
+    "ExteriorRead.Pair": [
+      "ExteriorRead.double_sum",
+      "ExteriorRead.compress_sum",
+      "ExteriorRead.pair_price"
+    ],
+    "ExteriorRead.Parallel": [
+      "ExteriorRead.Paired.normalize_norm",
+      "ExteriorRead.Paired.coeff_norm",
+      "ExteriorRead.Paired.Evaluation",
+      "ExteriorRead.Paired.parallel_total",
+      "ExteriorRead.Paired.scalar_total"
+    ],
+    "ExteriorRead.Parity": [
+      "ExteriorRead.dot_cross",
+      "ExteriorRead.dot_le_product",
+      "ExteriorRead.Split",
+      "ExteriorRead.cross_price",
+      "ExteriorRead.single_price",
+      "ExteriorRead.uncut_price"
+    ],
+    "ExteriorRead.Physical": [
+      "ExteriorRead.Response",
+      "ExteriorRead.response_price_odd",
+      "ExteriorRead.cancel_mass",
+      "ExteriorRead.filtered_prices"
+    ],
+    "ExteriorRead.Rate": [
+      "ExteriorRead.wave_price",
+      "ExteriorRead.wave_single",
+      "ExteriorRead.wave_double",
+      "ExteriorRead.tiny_transfer",
+      "ExteriorRead.power_delay"
+    ],
+    "ExteriorRead.Remainder": [
+      "ExteriorRead.parallel_bounds",
+      "ExteriorRead.parallel_identity",
+      "ExteriorRead.remainder_price"
+    ],
+    "ExteriorRead.Scalar": [
+      "ExteriorRead.one_row",
+      "ExteriorRead.paired_norm",
+      "ExteriorRead.value",
+      "ExteriorRead.value_nonneg",
+      "ExteriorRead.scalar_pair",
+      "ExteriorRead.scalar_sum"
+    ],
+    "ExteriorRead.Superposition": [
+      "ExteriorRead.Paired.liftUp",
+      "ExteriorRead.Paired.liftDown",
+      "ExteriorRead.Paired.level",
+      "ExteriorRead.Paired.lift_adj",
+      "ExteriorRead.Paired.lift_vac",
+      "ExteriorRead.Paired.lift_one",
+      "ExteriorRead.Paired.lift_car",
+      "ExteriorRead.Paired.creator"
+    ],
+    "ExteriorRead.Trace": [
+      "ExteriorRead.energy",
+      "ExteriorRead.energy_nonneg",
+      "ExteriorRead.dotRe",
+      "ExteriorRead.dot_self",
+      "ExteriorRead.dot_sq",
+      "ExteriorRead.carry_real",
+      "ExteriorRead.retained_real",
+      "ExteriorRead.trace_price"
+    ]
+  },
+  "sources": {
+    "ExteriorRead.Cells": "f457c9177dbdb8f4cb45c8b66182c2ebaaecfbd980b9f0388afcf9470ed1af41",
+    "ExteriorRead.Conclusion": "232fbd4b4592fb3834623187909a255e6e11039db8095e1bd5e8f5b33cd29d4a",
+    "ExteriorRead.Contacts": "c936b38e82a660ee93de96cddeee8cdc7d46405f340abde9fb949b141f414f3e",
+    "ExteriorRead.Creation": "fae08a6af20a18313d661b8681d99964ce37c025da81af587cf41e1486e5bda9",
+    "ExteriorRead.Direct": "eca74cea5514052d75a3a54b7a5faa39156d76ce4f89a1606db45ac6ff637fe1",
+    "ExteriorRead.Draw": "cf137f12246115091d52faa90d1b0050a0b12813b7e042702332cfe6101357ba",
+    "ExteriorRead.Event": "10802565bf58e801977c2522fb242075b0c9b21ac739a1729118c37884f41c35",
+    "ExteriorRead.Example": "aeb766308428ad7154ac3aef3ae891e6c600c1d15e8fb7af64308e56b69528d6",
+    "ExteriorRead.Expansion": "2c29f50ea26dbd57e23c978549f2393c46d6c756d31ea84919fa8277934fa442",
+    "ExteriorRead.Fermions": "bad328e62431b2a9632606a937c6c1defcdd38e49050363f20c1efc8865779b6",
+    "ExteriorRead.Fibre": "6dc90e7dc1416334bc0d3a8acc5971d78098f3a4e3d1f730c353324a7a320956",
+    "ExteriorRead.Heights": "0658009f482c705b478688678c2c3a57c3ea1e955aa81708797570c8938e53fc",
+    "ExteriorRead.Integrated": "dc0cc2cc8de23bccf517b00dc328d8b123ebf41ffb25a20056b039b51c668e21",
+    "ExteriorRead.Measured": "aca7a7f4b37574e8e24e314f04e8aec7327dd4c24efc1c5eba93fef1a4ac01ac",
+    "ExteriorRead.Odd": "93efd2dbf0863867339e34bac7b8179372de2d1b8c8e65ae810881175a8efbd0",
+    "ExteriorRead.One": "5485564564a0342e809bb4bad0a63d4e874d8becb67af285b83ad1b0f5ae331b",
+    "ExteriorRead.Pair": "f36b80657cfa87aa79f306b56942e1e5dd4d80736cf29cd7824cd4ae4382df43",
+    "ExteriorRead.Parallel": "89d14e6ea8fb8ef737d69c165d761e6c563d7a0f821edf79343f6261d1992ff1",
+    "ExteriorRead.Parity": "70e0627496456a3e65b8a42b9aabc7088a0edeab22adab59b5adbe4b8ac3da38",
+    "ExteriorRead.Physical": "3d9152b1d9f6b257b8da1483f0ebcae4d60ffd8d98d3b19dfc4ac24645111d9d",
+    "ExteriorRead.Rate": "8cdb80222b0c36a087152bf7c09145d401f425c8b52f13760574853d1ae99b06",
+    "ExteriorRead.Remainder": "10fea16809da3c79e6c91b27e3efab5bb9fe7e2bd7e466f5a5cb0b4b9d55caac",
+    "ExteriorRead.Scalar": "35892040c862f5842204c78d6f7dea373cc19347cd839859327b7913b8ea6262",
+    "ExteriorRead.Superposition": "b3dfd4982a9beaf783600d9909676ecd3128c2f2aa2f2cf80284da6e15062a9f",
+    "ExteriorRead.Trace": "f574c0584d612dcd5e05a2092b9c28c889825940367ccc63f16cda730aeb6032"
+  }
+}

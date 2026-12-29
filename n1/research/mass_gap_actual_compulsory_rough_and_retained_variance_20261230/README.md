@@ -1,0 +1,14 @@
+# Actual compulsory rough packing and retained-profile variance
+
+Source-only research supplement to the actual selected adjoint-overlap construction, following source #1721. No diagnostic score changes. The proofs here are conditional on the precise original physical source hypotheses, not substitutes for the missing uniform physical lower normalization or independently resolved critical covariance.
+
+- B1: exact single physical partition through Reset induction and fixed-physical marked P cutoff Cauchy. Previous four exact notes already in #1721; the attempted entropy Lean file is explicitly unreplayed and earns no formal evidence.
+- B7: physical literal flag selector and owner/typed seed multiplicity; previous exact physical key/tree modules independently directly replayed, 11 modules / 18 reports. This is a scope receipt, not a new grade.
+- D01: actual arbitrary quadratic reference absorption, degree-two and degree-three weak gains, corrected two-sided h^-3 guarded regular linked bound, and compulsory disjoint rough packing upper. The held rough contribution can have no empty term; the upper relative to the safe reference does not furnish an integrated lower bound.
+- U13: real-rooted signed retained charge Laurent polynomial and variance identity give actual retained-profile mixed-row control, paying the bounded finite-rank correction conditional on the original same-sea odd-weight and native row assumptions. The direct independently resolved fine profile covariance remains open. Root replayed the supplied exact rational checker: 294 tests (12 shifted and 6 zero-root cases). Other predecessor notes are already in #1721.
+- U10: actual odd fermion contact row, full plateau deletion and exact coarse E1 pushthrough, including the GW chirality sign; physical combined-counterterm normalization remains open.
+- NP: independent same-model-family source reviews of the stated exact inputs. Original-to-published hashes distinguish only harmless removal of private path prefixes.
+
+The common fixed physical cutoff/period and source normalizations remain binding. The original strict U1 criterion is unchanged; no unconditional mass-gap or complete profile-scalar claim is made.
+
+Additional typed seed tranche: three exact author Lean modules (typed roster, connected owner support, and literal threshold incidence) have 14 ordinary axiom reports and final EXIT0. Independent scientific reviewers accepted the narrow actual finite source scope. Root independent replay is pending at archive creation; it is not counted as a fresh root run here. Their original two donor source hashes are recorded in the tranche manifest. The NP UniformBounds note supplies the conditional compactness/stronger-seminorm bridge to the draft theorem interface (#1686), not the missing actual all-source normalized prelimit estimate.

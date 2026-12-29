@@ -84,3 +84,11 @@ nor a participation hypothesis. The separate
 and diagnostic rubric remain unchanged. No unconditional
 lattice existence, Hamiltonian gap, exactly massless sharp
 comparison or grade transition follows here.
+
+## Formal extension
+
+[The finite implication and replay](formal.md) include a single
+measurable reading, its normalized output coefficient and an
+expectation bound for the joint sharp error under the stated
+path, geometric and moment inputs. See the [core review](FORMAL_REVIEW.md)
+and [Borel extension review](BOREL_REVIEW.md).

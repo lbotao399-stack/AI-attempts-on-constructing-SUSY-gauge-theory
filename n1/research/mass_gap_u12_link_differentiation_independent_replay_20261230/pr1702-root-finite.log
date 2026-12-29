@@ -1,0 +1,28 @@
+PASS 278 direct and transitive input modules, 1650 input reports, 47 new modules, 238 theorems, 311 new reports
+PASS 10531 exact checks, 196 nonzero derivatives, 94 at zero vacuum, 108 repeated lists
+Detected altered formulas {'drift': 146, 'old pair': 204, 'birth': 117, 'sign': 154, 'spin': 151, 'density': 186}
+PASS 301 numerical checks on four 2^4 lattices
+charge square                      1 max scaled error 0
+Clifford                          16 max scaled error 0
+SU2 det                           15 max scaled error 2.22e-16
+SU2 path                          15 max scaled error 1.777e-16
+SU2 tangent                       15 max scaled error 2.919e-12
+dead collar                        3 max scaled error 0
+collar value refinement           24 max scaled error 5.924e-13
+collar log-slope refinement       24 max scaled error 2.427e-10
+plaquette log-density             24 max scaled error 2.025e-10
+seam/unitarity                    16 max scaled error 4.441e-16
+transport tangent                 16 max scaled error 2.22e-16
+Wilson self-adjoint               20 max scaled error 0
+Wilson tangent                    20 max scaled error 0
+sign involution                    4 max scaled error 2.442e-15
+sign tangent                       4 max scaled error 3.61e-16
+sign commutator                    4 max scaled error 8.087e-16
+overlap iteration                  4 max scaled error 7.775e-16
+tangent iteration                  4 max scaled error 3.61e-16
+overlap finite difference          4 max scaled error 3.121e-12
+Majorana skew                     16 max scaled error 6.661e-16
+Majorana tangent                  16 max scaled error 1.407e-16
+contact skew                      16 max scaled error 1.407e-16
+Majorana log-slope                16 max scaled error 7.27e-12
+constant mass endpoint             4 max scaled error 0

@@ -1,0 +1,35 @@
+{
+  "status": "conditional actual source research only; no score",
+  "files": [
+    {
+      "path": "U15-actual-P-inherited-complete-source-fixed-A-reentry-relative-error-dec30.md",
+      "bytes": 11991,
+      "sha256": "dc3ee9b98cb42ad2fdd3ad87f5e78e5b8c862a030aab095ff7508c0c4319f446"
+    },
+    {
+      "path": "U15-actual-P-same-A-marked-first-join-inherited-relative-error-dec30.md",
+      "bytes": 11398,
+      "sha256": "5b2f5b9d8c979789072ce2c90c1edd8beef48612183ea2bb60dbb67e3f514d43"
+    },
+    {
+      "path": "U15-actual-P-Pair-bare-left-word-startup-marked-source-dec30.md",
+      "bytes": 8044,
+      "sha256": "ba410f42172e2483cce0a7547e08579c1bd92623990b706b6ab1dade6b5b0edb"
+    },
+    {
+      "path": "U15-actual-P-complete-terminal-upper-and-relative-error-envelope-dec30.md",
+      "bytes": 9048,
+      "sha256": "c12d1b1de0701cc2d0679058b258157963958c6c962a9646a5351b9167cdb073"
+    },
+    {
+      "path": "U15-actual-fixed-physical-P-probe-later-same-A-observing-level-dec30.md",
+      "bytes": 12948,
+      "sha256": "259cade1dc141eca5184423c18bdc48e6af7107abf290a557cb465b5781c09a7"
+    },
+    {
+      "path": "U15-actual-P-inherited-marked-fixed-physical-probe-peer-dec30.md",
+      "bytes": 3827,
+      "sha256": "cb99eeb6c63af91491ac4c43cd3794815edc35f884bb5e24068fe6f08685747c"
+    }
+  ]
+}

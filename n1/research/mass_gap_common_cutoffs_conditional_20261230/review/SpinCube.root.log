@@ -1,0 +1,3 @@
+'XuGap.pauliAxis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.spinEntry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.spinCubeEntry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

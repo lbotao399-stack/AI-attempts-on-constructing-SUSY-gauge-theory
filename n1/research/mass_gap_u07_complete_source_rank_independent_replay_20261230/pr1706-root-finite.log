@@ -1,0 +1,38 @@
+   35 GW
+  104 Schur Pfaffian
+   12 approx rank
+  160 both ranks
+    2 cancellation
+  120 channel grouping
+   35 charge
+   52 complete increment
+ 1425 complete positive
+   26 conditional symmetry
+   26 cross signs
+  200 degree
+    8 entry bound
+  972 inner bound
+   26 left annihilation
+    4 mass sign
+   35 massive mirror
+    8 no correction
+   26 nonsingular
+   40 odd at zero
+    8 orthogonal
+    8 output budget
+   26 partner
+   26 rank change
+   12 regular contribution
+    7 rejected log
+   26 right annihilation
+    3 saturated sector
+   40 single derivative
+   14 singular extension
+   14 singular four
+   14 singular zero
+   26 skew
+   12 tail identity
+  100 uncrossed cancellation
+   48 unitary
+    1 valid log
+PASS 3701 exact checks in 37 groups

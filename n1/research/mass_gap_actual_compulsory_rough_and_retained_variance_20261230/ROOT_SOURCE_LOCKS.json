@@ -1,0 +1,187 @@
+[
+  {
+    "file": "B1/PEER.md",
+    "source_sha256": "5d5f4886e000cfbaa3ff6b77ac65a90e8b7799f309fd00081dfdc9179ed06ed5",
+    "published_sha256": "5d5f4886e000cfbaa3ff6b77ac65a90e8b7799f309fd00081dfdc9179ed06ed5"
+  },
+  {
+    "file": "B1/ROOT_DUPLICATE_SOURCE_PIN.md",
+    "source_sha256": "c1aeea36a10809a0188c1a73ca024620f55503b0adc9495fa0da6e1850027e98",
+    "published_sha256": "c1aeea36a10809a0188c1a73ca024620f55503b0adc9495fa0da6e1850027e98"
+  },
+  {
+    "file": "B1/SHA256SUMS",
+    "source_sha256": "dcafab8a4f8326e1e7b1311642632d4601c7ad850f7787a0e15f0e1a8b22c3a6",
+    "published_sha256": "dcafab8a4f8326e1e7b1311642632d4601c7ad850f7787a0e15f0e1a8b22c3a6"
+  },
+  {
+    "file": "B1/U03-851-actual-empty-coefficient-one-partition-physical-Scalar-through-Reset-induction-dec30.md",
+    "source_sha256": "cf2c01c0b968a63f50c3ea9d898ba0bc353713c0e63fc55cac854edb574b4fad",
+    "published_sha256": "cf2c01c0b968a63f50c3ea9d898ba0bc353713c0e63fc55cac854edb574b4fad"
+  },
+  {
+    "file": "B1/U15-851-actual-P-fixed-physical-marked-cutoff-Cauchy-with-A-normalized-tail-dec30.md",
+    "source_sha256": "e28b0a6799003e750e8f7d458136f4d9d0962e6ae5b56f33881a0fd43ed3abde",
+    "published_sha256": "e28b0a6799003e750e8f7d458136f4d9d0962e6ae5b56f33881a0fd43ed3abde"
+  },
+  {
+    "file": "B1/unreplayed/OriginalActualFittedPhysicalEntropy851.lean",
+    "source_sha256": "a357fd203456eba705d0c88d53b69f2a055674191c4bb63e20acb6aa406f09f2",
+    "published_sha256": "a357fd203456eba705d0c88d53b69f2a055674191c4bb63e20acb6aa406f09f2"
+  },
+  {
+    "file": "B1/unreplayed/STATUS.md",
+    "source_sha256": "87232b2088f8b6dea0049ae5108125ed838248923d69d34a698c832c3c96e96e",
+    "published_sha256": "87232b2088f8b6dea0049ae5108125ed838248923d69d34a698c832c3c96e96e"
+  },
+  {
+    "file": "B1/unreplayed/replay.log",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "B7/ROOT_COMPLETE_DIRECT_PHYSICAL_KEY_TREE_REPLAY.md",
+    "source_sha256": "b7537ae5d7b6bf6c86c981df0e2bfee5b1d975291eb509652073db18b2a53650",
+    "published_sha256": "b7537ae5d7b6bf6c86c981df0e2bfee5b1d975291eb509652073db18b2a53650"
+  },
+  {
+    "file": "B7/U03-actual-original-typed-sector-literal-flag-selector-energy-owner-addendum-dec30.md",
+    "source_sha256": "b3f0b9c1063ea1abbf1d7a6c0d066d5e4fa45800d1310f8d16c5bae74faacd0f",
+    "published_sha256": "b3f0b9c1063ea1abbf1d7a6c0d066d5e4fa45800d1310f8d16c5bae74faacd0f"
+  },
+  {
+    "file": "B7/U03-actual-typed-seed-native-cardinality-and-owner-rooted-price-dec30.md",
+    "source_sha256": "38c354fe7f3356f51411d3375f6df68b517f653060bda1dd3ddb295b04317662",
+    "published_sha256": "38c354fe7f3356f51411d3375f6df68b517f653060bda1dd3ddb295b04317662"
+  },
+  {
+    "file": "D01/U08-actual-arbitrary-quadratic-pure-excitation-mass-reference-absorption-dec30.md",
+    "source_sha256": "e085fba3b196d74a78857afa008fbc336a18b9eb543b0e2988d96c2fc6685fae",
+    "published_sha256": "e085fba3b196d74a78857afa008fbc336a18b9eb543b0e2988d96c2fc6685fae"
+  },
+  {
+    "file": "D01/U08-actual-compulsory-rough-packing-weighted-flag-upper-on-same-mass-reference-dec30.md",
+    "source_sha256": "5748f2fe29868120c529e7ddbf4e9decb07911cea270fe8ae181dec66d6b8023",
+    "published_sha256": "5748f2fe29868120c529e7ddbf4e9decb07911cea270fe8ae181dec66d6b8023"
+  },
+  {
+    "file": "D01/U08-actual-guarded-two-sided-h-cubed-covariance-and-mass-order-three-high-gain-dec30.md",
+    "source_sha256": "c0c97bf9c563aa1e49d56461ce0d8601448ac393cf9935357acc78f804ba4a04",
+    "published_sha256": "c0c97bf9c563aa1e49d56461ce0d8601448ac393cf9935357acc78f804ba4a04"
+  },
+  {
+    "file": "D01/U08-actual-mass-order-two-high-exterior-gain-from-original-Match-and-Components-dec30.md",
+    "source_sha256": "84cfc24fbe57dff972bdbe2962c62a9a5dde565e3ab0dcc11aa1a3b00606da27",
+    "published_sha256": "84cfc24fbe57dff972bdbe2962c62a9a5dde565e3ab0dcc11aa1a3b00606da27"
+  },
+  {
+    "file": "NP/np-twist-D01-quadratic-mass2-high-gain-B7-intact-sector-independent-scope.md",
+    "source_sha256": "3812e8577e664d9e15964ad6596c7c98274a60ad0c472584ccd2cd0473f0f950",
+    "published_sha256": "b09b19d1c33886ef46d277956671a346cfd334778313c9e7d1a12e46e057df06"
+  },
+  {
+    "file": "NP/np-twist-D01-rough-packing-B7-seed-count-U10-coarse-E1-independent-scope.md",
+    "source_sha256": "85be530297e19e8535f437d3152c09dbccedfb6719b62a0c71f03b17ccd75627",
+    "published_sha256": "26d1b167f6d5a76e39a7fddb5d88165f738c0c20813f2bc2095b98ab1fe88d06"
+  },
+  {
+    "file": "NP/np-twist-U13-retained-variance-D01-mass3-B1-marked-Cauchy-U10-plateau-independent-scope.md",
+    "source_sha256": "bb7889f2430b5868343efc06988c9b915b90399dd84fbfaa9be51cef716d9cf8",
+    "published_sha256": "85ff0edbf45fc09ccca33c3a42e3229ccdbac514de7c7616cac35be4452a59c7"
+  },
+  {
+    "file": "U10/u10-actual-anomaly-null-E1-row-through-canonical-coarse-source-exact-derivative-mixed-contact-dec30.md",
+    "source_sha256": "1b418b05d4b6f59b6fe2bbec6cc511bff2fa8e75103bb0dcedecd3ed846e1257",
+    "published_sha256": "1b418b05d4b6f59b6fe2bbec6cc511bff2fa8e75103bb0dcedecd3ed846e1257"
+  },
+  {
+    "file": "U10/u10-actual-anomaly-null-coarse-E1-contact-GW-simplified-chiral-cross-source-dec30.md",
+    "source_sha256": "50f780450df30f44c8a0434ee08cf5d9bdb945a0326d2c5b4d795132b3e840c3",
+    "published_sha256": "50f780450df30f44c8a0434ee08cf5d9bdb945a0326d2c5b4d795132b3e840c3"
+  },
+  {
+    "file": "U10/u10-actual-anomaly-null-contact-one-odd-fermion-row-sector-and-top-deletion-source-dec30.md",
+    "source_sha256": "720478b7d695b5b5b06734c90eeb137dfe041e6ee2c51d423a5294d43d4efa7b",
+    "published_sha256": "720478b7d695b5b5b06734c90eeb137dfe041e6ee2c51d423a5294d43d4efa7b"
+  },
+  {
+    "file": "U10/u10-actual-anomaly-null-contact-plateau-fermion-deletion-full-physical-action-dec30.md",
+    "source_sha256": "da50a44ae8e3a4349aad1fedace187be1c95ed967b0e584a916a36f61b1ff46f",
+    "published_sha256": "da50a44ae8e3a4349aad1fedace187be1c95ed967b0e584a916a36f61b1ff46f"
+  },
+  {
+    "file": "U13/ROOT_REPLAY.txt",
+    "source_sha256": "e0d31dd9d3c76a905b41e7548fb56682aa3d6893109caa96c26e003c857c3ceb",
+    "published_sha256": "e0d31dd9d3c76a905b41e7548fb56682aa3d6893109caa96c26e003c857c3ceb"
+  },
+  {
+    "file": "U13/U13-1716-actual-retained-charge-real-rooted-variance-profile-mixed-row-dec30.md",
+    "source_sha256": "493e67f8d92a569abee75b5583e13de27b7cff923fd113dc72f57fe0917d0254",
+    "published_sha256": "493e67f8d92a569abee75b5583e13de27b7cff923fd113dc72f57fe0917d0254"
+  },
+  {
+    "file": "U13/U13-1716-actual-retained-charge-variance-peer-scope-dec30.md",
+    "source_sha256": "e4651b261d12e3b9377c7f3910021c7f3c36c697a275237c79540ec43e114214",
+    "published_sha256": "e4651b261d12e3b9377c7f3910021c7f3c36c697a275237c79540ec43e114214"
+  },
+  {
+    "file": "U13/U13-1716-actual-retained-charge-variance-source-manifest-dec30.txt",
+    "source_sha256": "ed407627a4713240cdaff491645aa0258d1b387b8f061da87433f58aadd9af04",
+    "published_sha256": "6747b94920d617c963241c78c7927e8f517a8eba32469b0ac9c5ba4d246ab36f"
+  },
+  {
+    "file": "U13/check_1716_retained_charge_real_rooted_variance_dec30.py",
+    "source_sha256": "78543fedd82e56ae325d24a1f8cc66d465521af017165c5cefeec8d30395478b",
+    "published_sha256": "78543fedd82e56ae325d24a1f8cc66d465521af017165c5cefeec8d30395478b"
+  },
+  {
+    "file": "B7/typed-strict/U03_actual_typed_seed_first_three_manifest.txt",
+    "source_sha256": "7d783fefd88b66b1a057edfe4ae7edf34674ebed338f6c870502c41f0e41d09d",
+    "published_sha256": "7d783fefd88b66b1a057edfe4ae7edf34674ebed338f6c870502c41f0e41d09d"
+  },
+  {
+    "file": "B7/typed-strict/U03_actual_typed_seed_first_three_peer_scope.md",
+    "source_sha256": "f40fe17ba8141acd042be15439a3295ead7767618004df1491178dacbb55ce3f",
+    "published_sha256": "f40fe17ba8141acd042be15439a3295ead7767618004df1491178dacbb55ce3f"
+  },
+  {
+    "file": "B7/typed-strict/XuGap/ActualU03LiteralThresholdIncidence948.lean",
+    "source_sha256": "542ccb7fc1f248a3c4e5c3cb2044547526bff37ddbd67cea0283d6d2ae849079",
+    "published_sha256": "542ccb7fc1f248a3c4e5c3cb2044547526bff37ddbd67cea0283d6d2ae849079"
+  },
+  {
+    "file": "B7/typed-strict/XuGap/ActualU03SeedComponentOwner948.lean",
+    "source_sha256": "371180ceff7f1f2186c08916d9e156d29fe5c0ddf07475d3ab4760e4e0878a41",
+    "published_sha256": "371180ceff7f1f2186c08916d9e156d29fe5c0ddf07475d3ab4760e4e0878a41"
+  },
+  {
+    "file": "B7/typed-strict/XuGap/ActualU03TypedSeedRoster948.lean",
+    "source_sha256": "d18d1bb565e818924bc8de98250ca3752b6ede913539783c01d2090d421de1f8",
+    "published_sha256": "d18d1bb565e818924bc8de98250ca3752b6ede913539783c01d2090d421de1f8"
+  },
+  {
+    "file": "B7/typed-strict/logs/ActualU03LiteralThresholdIncidence948.log",
+    "source_sha256": "63e18790079e20da89e9922c88f54cc347fc2d42404cf9a2bc9268ab993cf53e",
+    "published_sha256": "63e18790079e20da89e9922c88f54cc347fc2d42404cf9a2bc9268ab993cf53e"
+  },
+  {
+    "file": "B7/typed-strict/logs/ActualU03SeedComponentOwner948.log",
+    "source_sha256": "08de0146b601945728e381bbbee5b970f76b97c86e0e33cdc0f6b40ecb10b696",
+    "published_sha256": "08de0146b601945728e381bbbee5b970f76b97c86e0e33cdc0f6b40ecb10b696"
+  },
+  {
+    "file": "B7/typed-strict/logs/ActualU03TypedSeedRoster948.log",
+    "source_sha256": "873d2b7fcdc2fed9fa24a751d5617b9c65f93ff7cd7dcb20cac52b6478432bd3",
+    "published_sha256": "873d2b7fcdc2fed9fa24a751d5617b9c65f93ff7cd7dcb20cac52b6478432bd3"
+  },
+  {
+    "file": "NP/np-twist-pr1713-conditional-UniformBounds-original-Limits-residual-bridge.md",
+    "source_sha256": "029c5d278560febbe11df183c3eaf025fc1e36b0d95832fc415125b483b3f7a1",
+    "published_sha256": "029c5d278560febbe11df183c3eaf025fc1e36b0d95832fc415125b483b3f7a1"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "085d0d8e3706b640b62431b54179cd6497290ca2f52e7e9dd80a4c6c3e65b90d",
+    "published_sha256": "085d0d8e3706b640b62431b54179cd6497290ca2f52e7e9dd80a4c6c3e65b90d"
+  }
+]

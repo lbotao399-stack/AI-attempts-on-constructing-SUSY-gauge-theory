@@ -1,0 +1,30 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "Actual local axial mass source, exact first local raw normalized Ward phase derivative and fixed prescribed mixed profile; source-only no continuum/pressure/grade",
+  "sources": [
+    {
+      "name": "u10-actual-local-axial-mass-vacuum-derivative-linear-reflection-source-dec30.md",
+      "sha256": "fe16483b5bc2efe5c7d9f44e5c6288318ae665d24a367be6e581d87190886f81",
+      "bytes": 7768,
+      "peer": "D01/NP narrow ACCEPT exact complex-linear physical site reflection at equal mass, actual local B,\u03bd vacuum zero; numerical phase pressure cancels function, not phase-blind"
+    },
+    {
+      "name": "u10-actual-local-chiral-mass-matrix-source-and-distinguished-profile-soft-bound-dec30.md",
+      "sha256": "f92fd18302941bbbb489d13c5318ffba821cad9c8031407b8cf25c5853881aae",
+      "bytes": 11157,
+      "peer": "NP narrow ACCEPT exact local C-selftranspose matrix Schur/contact/order; conditional actual location-resolved prescribed fixed-list local f phase soft bound, not raw unsubtracted contacts"
+    },
+    {
+      "name": "u10-actual-local-phase-raw-row-and-contact-kernel-commutator-source-dec30.md",
+      "sha256": "1ade6c238a3aa721f74fac3a8efc8e9c99904a4d21bc3cdb2a8f2e56f340c991",
+      "bytes": 9830,
+      "peer": "NP narrow ACCEPT exact local slot and kernel endpoint derivative, actual unit contacts and extra raw a profile difference on complete path moments, no automatic renormalized gain"
+    },
+    {
+      "name": "u10-actual-local-raw-axial-Ward-contact-and-phase-derivative-identity-dec30.md",
+      "sha256": "c76f14f83e429bd10ba1be107dc2e59d04d2542373ec7540c8291cde579a10f4",
+      "bytes": 9685,
+      "peer": "D01/NP narrow ACCEPT exact finite local raw Ward contact and true phase derivative (A)-(D), normalized reflection and actual extractor chain rule, remaining scenario physical current/index/contact limits"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+'XuGap.trialEnergy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.trialEnergy_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.trialEnergy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.trialEnergy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.trialEnergy_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.levelMean_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "NP/np-twist-U13-noncommuting-Gaussian-D01-normalized-columns-U10-index-B7-full-tree-independent-scope.md",
+    "original_sha256": "2a791cb2dd1fe074dc144681a7e915a6418b882efa12b79996a5ca0050de0ddd",
+    "public_sha256": "616fdb800cb70621deba3d71b3c2d57a92322bfcddb47d48f674c89b334352d4",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U10-smooth-index-U13-four-mode-B1-stationary-Reset-independent-scope.md",
+    "original_sha256": "c362362a034400540889fc480dab033728d2cc9b2952c14f125b8eba1242f41c",
+    "public_sha256": "02abe674703e6199d3a538192fa4f85121b854b2bfbbc2cf79aaf496bf82b02d",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-D01-stationary-bare-zero-common-selection-P-residual-independent-scope.md",
+    "original_sha256": "ce139b4390f73a7850dd48b47af42784f58711f040a55cf4036477e2fe682125",
+    "public_sha256": "467e5318114ad799b65cc6939ac22617fc64a4636c11447903a48f773b8f91f7",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U10-local-variation-U13-flat-Gram-B7-common-key-B1-cutoff-independent-scope.md",
+    "original_sha256": "a22268ea905194c06d4dc75e0e829e55d1a8319eb9abebdcd5ba567655e560ab",
+    "public_sha256": "5fc54852cc085e40f170601f7130c734b19f6096a1864ee5bbd0ff5462b40d4f",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U10-boundary-log-U13-complete-line-profile-independent-scope.md",
+    "original_sha256": "b2c66053ece4fd93ea56ca3acf1018f49a44826b400a72efe8874336627264a1",
+    "public_sha256": "45eb75665f455a31acbf4b0ad05dbf52ecacc2e4587fd7818036dba531b44363",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "U13/U13-actual-massive-positive-reference-source-manifest-dec30.txt",
+    "original_sha256": "8c40ca0fae5196f39f558460840650a0c8c2107f452443b82de1499ff0b818b1",
+    "public_sha256": "3f9bbfcfcd15cfdfb9e6cc65b7b1faf7375d3bdaac21a63f617f6a8c4875fd81",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "U13/U13-actual-retained-Gaussian-positive-mass-receiver-manifest-dec30.txt",
+    "original_sha256": "3c3b04d6b493c18195d411444c3a485a8baef8bb19b992461bba0ba7b7367d75",
+    "public_sha256": "03a062b76fdec9df0c31a59020fca00dcb847199e44b9d4feab2eea06f747fae",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "D01/U03-U08-actual-stationary-construction-and-rank-append-manifest-dec30.json",
+    "original_sha256": "de97ac73d4b843b9ca76d1df9f17967f77a523c798cae98db041b7cd845f4608",
+    "public_sha256": "2423691f9decf2bd5c142fb78132d1342f5a2bd0c14bdea961e877dba7f29eac",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  }
+]

@@ -1,0 +1,4 @@
+'XuGap.ActualNativeCoverPhysicalChart948.physicalRootedChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCoverPhysicalChart948.actual_contact_physical_rooted_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

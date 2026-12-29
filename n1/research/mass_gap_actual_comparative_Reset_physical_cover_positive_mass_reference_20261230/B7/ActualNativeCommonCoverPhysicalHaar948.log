@@ -1,0 +1,3 @@
+'XuGap.ActualNativeCommonCoverPhysicalHaar948.actual_common_query_haar_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

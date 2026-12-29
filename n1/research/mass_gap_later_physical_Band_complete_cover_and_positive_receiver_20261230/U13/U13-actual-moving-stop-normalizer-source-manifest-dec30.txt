@@ -1,0 +1,2 @@
+b40f3558ae3a6aebd00e37542457df8b05097f8657b594ef2a97d30b599307b9  U13-actual-coherent-critical-valence-moving-stop-normalizer-reduction-dec30.md
+a9a35feee5bfc54e7d34b5e1088bd14a007eede8ea3875e7cc5de479fa427165  U13-actual-moving-stop-normalizer-peer-scope-dec30.md

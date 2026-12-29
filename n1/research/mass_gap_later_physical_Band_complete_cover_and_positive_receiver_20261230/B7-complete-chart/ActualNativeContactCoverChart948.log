@@ -1,0 +1,10 @@
+'XuGap.ActualNativeContactCoverChart948.contact_path_enlarge' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeContactCoverChart948.actual_pad_radius_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeContactCoverChart948.actual_contact_cover_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeContactCoverChart948.actual_contact_cover_cycle_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

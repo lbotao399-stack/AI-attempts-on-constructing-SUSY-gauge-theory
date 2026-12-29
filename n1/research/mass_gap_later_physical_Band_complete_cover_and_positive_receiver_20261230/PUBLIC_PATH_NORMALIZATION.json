@@ -1,0 +1,80 @@
+[
+  {
+    "file": "B1-later-Band/PEER.md",
+    "original_sha256": "d445be18e9269074f81ff9d458357d59f06860a6e7fede503294879278724350",
+    "public_sha256": "663c2c52000811a20e89adac311766542275355ead02b8e8aecb59b55a9a06dd",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-moving-stop-B7-contact-cover-U10-even-scalar-independent-scope.md",
+    "original_sha256": "4e6e116d26d262f22cdd86aa5be22b0f611a5cf41e489f7d30783303d389a60e",
+    "public_sha256": "7f9950a00312a6a951487163d138da8800f08b1979a0a9bee7e4294442bc36d4",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-B1-later-Band-cap-U10-scalar-curvature-independent-scope.md",
+    "original_sha256": "c13872881cd5aadaa2653a77b6e72921cf0b428588a2abeb1251f12049586e92",
+    "public_sha256": "874bdeb2bdaac3906cfef720ed394d5cb7275dce1d1a78dbef609471ecd16b00",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-retained-positive-profile-receiver-independent-scope.md",
+    "original_sha256": "c8540cdfeb84c14c687d815bd8afcd60b2460ac5f350d6abdce62fc4a0d1c9d9",
+    "public_sha256": "1ee0760c7e882d4a1b39b75bf0bed72b1a254b363c75142a9d72a82cff253b66",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U10-coalescent-odd-no-counterterm-boundary-criterion-independent-scope.md",
+    "original_sha256": "71bba229306a9fd566032a7dc95dbb1ac31556933981cfa8b164675702a736cf",
+    "public_sha256": "4e746545388918e61c7ae98fd15ee344ab2dd193f408ade5a54558191bf15ad3",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-D01-later-physical-probe-B1-flat-vacuum-odd-Ward-criterion-independent-scope.md",
+    "original_sha256": "8be48d8465d20ae689ded5e4159a82d9136ce6bc9000110da6998e8bd755947b",
+    "public_sha256": "0b38326545c4b2060b850e45dabfb4244759a3fe9f9165e96359cbd97390cbdd",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-B1-short-transport-two-norm-inherited-independent-scope.md",
+    "original_sha256": "3cbdd6cb18afd6a7ba0e0535814c9a7fbe96f69e2b4679e492ebae1d082e7fe5",
+    "public_sha256": "b4525513edc32b32f88533c3745d227e9af438006bf2fc6994c4592bcdd919b7",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-VisibleModes-growing-observer-B1-terminal-weak-patch-independent-scope.md",
+    "original_sha256": "087c9551e1fc7682d877b7df55c8090e27154652ce779ecdce4ce85bac13a663",
+    "public_sha256": "c10558b8999569e9e70fa2eb02c7e73e2be945726ed037a0a165d980e3d539e9",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-guard-trace-D01-marked-startup-envelope-independent-scope.md",
+    "original_sha256": "7ca96cafd352a7c842466daaefab5c512f57755d5bf3f2239a98f591cf421f9d",
+    "public_sha256": "42507cbccc7aba559b06ba3bc386bc7a8ee48efeb26f1cee1343cffdaf87082a",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-neutral-pressure-B7-winding-cover-U10-joint-current-independent-scope.md",
+    "original_sha256": "22c85fb83d42dd431ecc853a5ef9c4de44811275f98942bc6822be6ef2d10774",
+    "public_sha256": "3a7228bf1a51783a2e3cdb395cb41c571f11e6e2f5a7dbd1e96ef6fcee6291eb",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "U13/U13-actual-moving-stop-normalizer-source-manifest-dec30.txt",
+    "original_sha256": "710481e45adda0534d8d1c0732111ac7c6fbb7ed9eb41a71b6967e2a2b717b38",
+    "public_sha256": "e50f45517fdb42ffe95843b52451bf234fdf5082804c5f7f59fa4d4dd66d5235",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "U13/U13-actual-high-trace-pressure-source-manifest-dec30.txt",
+    "original_sha256": "0c996221fa2de8dce719129d9c94dadbc4507a7403b0230351a47d557170cd4b",
+    "public_sha256": "afc6c4f4cdeb7b2d2adadff584e773eff8e22615c9b9bb92a4885d56bf37a7b5",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "D01/U15-actual-inherited-marked-terminal-and-fixed-physical-probe-manifest-dec30.json",
+    "original_sha256": "53ca92efb7156796c3e22b5fcc4168109fe89792789bcfa9e233feea56ee4f5b",
+    "public_sha256": "eca3581efdfda7f899f8a2942888bb787516a20ee46c2771173c6f0dc43856c7",
+    "change": "Private staging path prefix removed; scientific contents, hashes and reviewer scope unchanged"
+  }
+]

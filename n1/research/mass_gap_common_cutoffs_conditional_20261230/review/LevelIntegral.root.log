@@ -1,0 +1,3 @@
+'XuGap.levelMean_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.meanSmall_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.meanSmall_series' depends on axioms: [propext, Classical.choice, Quot.sound]

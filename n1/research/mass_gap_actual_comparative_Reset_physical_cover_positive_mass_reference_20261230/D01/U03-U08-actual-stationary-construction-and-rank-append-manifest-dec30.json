@@ -1,0 +1,25 @@
+{
+  "status": "conditional actual-source research; no score; independent narrow peer accepted",
+  "files": [
+    {
+      "path": "U03-actual-A-stationary-curvature-roster-from-bare-zero-construction-dec30.md",
+      "bytes": 10927,
+      "sha256": "457afc3e35d51e3b1d5c947eddc4595b6a8324648f45114a8895b9e7863a04c7"
+    },
+    {
+      "path": "U03-actual-A-constructed-stationary-numerical-rows-common-selection-dec30.md",
+      "bytes": 6765,
+      "sha256": "022bd7ac7b1ed2985417451ced696096346f58136f5f317e44ed7f7a9d924fa5"
+    },
+    {
+      "path": "U08-actual-finite-coherent-row-append-to-micro-high-pressure-split-dec30.md",
+      "bytes": 5212,
+      "sha256": "1fc7a82260b8012a62d281881169953d0d4ea3f48ae920cf279e6d7d98995151"
+    },
+    {
+      "path": "U03-U08-actual-stationary-construction-and-rank-append-final-peer-dec30.md",
+      "bytes": 2745,
+      "sha256": "aad84f8e36a6bfc03a33fb02e6414185588d781f250c193a953480c8ac6ce6b1"
+    }
+  ]
+}

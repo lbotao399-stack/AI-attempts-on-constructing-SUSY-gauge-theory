@@ -1,0 +1,44 @@
+{
+  "status": "conditional source research only; no score",
+  "already_archived_excluded": [
+    "1f075d60",
+    "cf0acd64"
+  ],
+  "files": [
+    {
+      "path": "U15-actual-bare-P-thicker-patch-eigenvalue-count-finite-ratio-dec30.md",
+      "bytes": 8743,
+      "sha256": "32048c289259bd13c0d93c249293570ec678cfccc2165b69a5b913b6e056325f"
+    },
+    {
+      "path": "U15-actual-bare-P-spanning-tree-gauge-orbit-finite-ratio-dec30.md",
+      "bytes": 3851,
+      "sha256": "651596af3ae1ce77a3ec5013a275cf91909675efc0f78d29e33470a98c507f09"
+    },
+    {
+      "path": "U15-actual-bare-P-spanning-tree-gauge-orbit-peer-dec30.md",
+      "bytes": 1198,
+      "sha256": "462cf1c7d64b64264f5f48e0a18f4c91092f1302734f9d871096aac99d839ada"
+    },
+    {
+      "path": "U15-actual-P-fresh-rooted-low-cumulant-relative-terminal-supplier-dec30.md",
+      "bytes": 11958,
+      "sha256": "5838f7996b75d6ef2e702cbe5751a1a27c03daad9ad8ab0ca58ec1b52efcd94b"
+    },
+    {
+      "path": "U15-actual-P-nohole-gauge-window-ideal-jet-source-dec30.md",
+      "bytes": 10949,
+      "sha256": "f2c44f30b3dfeeb8c3ef1b0616be02348f75c2999714bd701160c20b666ac6dc"
+    },
+    {
+      "path": "U15-actual-P-magnetic-color-tadpole-and-ideal-mixed-stationary-source-dec30.md",
+      "bytes": 11496,
+      "sha256": "d027df9f983739dc8c7172679465fb9668c2e9d6b1511eb2f010fffb6d8af726"
+    },
+    {
+      "path": "U15-actual-P-fresh-cumulant-magnetic-ideal-and-bare-thick-peer-dec30.md",
+      "bytes": 3781,
+      "sha256": "13f8d045f4759b090a98cb669d6ab045c123ba6cd817a376b14454da8d12e89a"
+    }
+  ]
+}

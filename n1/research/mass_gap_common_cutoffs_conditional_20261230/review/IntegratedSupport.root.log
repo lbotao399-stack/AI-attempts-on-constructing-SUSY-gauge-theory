@@ -1,0 +1,2 @@
+'XuGap.support_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.integrated_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

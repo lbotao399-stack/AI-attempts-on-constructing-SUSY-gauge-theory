@@ -1,0 +1,313 @@
+{
+  "scope": "Nine strict source modules, 16 ordinary reports. Actual physical forward link/site key relations, exact finite distinct key equivalences, same raw product Haar and true held local site/bond gauge-Haar receiver; complete retained tree data marginal and finite three-roster reindex separately strict. Direct all-three tree gauge comparison composition source-level, not yet strict: interrupted first long elaboration and splitting. No independent replay or grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCoverPhysicalChart948.lean",
+        "size": 1829,
+        "sha256": "a49db95fa213c82a408cad95f3d6fa1299a00ec819b8348b66ccf9b5e703dbdd"
+      },
+      "log": {
+        "path": "ActualNativeCoverPhysicalChart948.log",
+        "size": 261,
+        "sha256": "655ce1aff719d2313c2d18120a4db9a235c1be30a77b27f4f9041156a1df953f"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeContactCoverChart948",
+        "XuGap.ActualStationaryShortChartPhysicalForward944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverQueryKeys948.lean",
+        "size": 2901,
+        "sha256": "908ca32183aae267fde525cbade4de84183d02c2cab89110ddec361739b7be08"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverQueryKeys948.log",
+        "size": 370,
+        "sha256": "53221896dfab4e4c23d85147494c1453bd26e8a5cdc926b1b0cdbcaeaf07ad2e"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCoverPhysicalChart948",
+        "XuGap.ActualStationaryShortChartRepeatedDeck944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverQueryEquiv948.lean",
+        "size": 3694,
+        "sha256": "4e5b08924afbc99a7e3ebb2baecd48cdac191c3874487b75bd3ced6717861f0e"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverQueryEquiv948.log",
+        "size": 394,
+        "sha256": "3e4ec8b6226e0fc8a2b17ed4d00ea801d6d060f0f5e872f51f346415a6871373"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCommonCoverQueryKeys948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverPhysicalHaar948.lean",
+        "size": 2190,
+        "sha256": "c530a4fa771b29c2ea0d421ee9ec7e3b5419b072989b48c0fd4c1d35c7e82d27"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverPhysicalHaar948.log",
+        "size": 138,
+        "sha256": "04501daa5d5cf0f4b9bebb37a85f3076c91384079cfcfe75aa3c2d180fac7d00"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCommonCoverQueryEquiv948",
+        "XuGap.ActualStationaryInitialPhysicalHaar944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverSiteEquiv948.lean",
+        "size": 3981,
+        "sha256": "111124da3cc57ddffe3f70ef96f7e95e5abf065b8ab1cebfc753b41082b9efa8"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverSiteEquiv948.log",
+        "size": 374,
+        "sha256": "d665139f83c2ffc6c0293ca388c996c457f2cae0c1998df201ffafacb9a49631"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCommonCoverQueryEquiv948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverTagHaar948.lean",
+        "size": 2718,
+        "sha256": "20710b1525f408bb99b6f2e3d05441618a14223b86cf3acb5371eaa60ef39ac8"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverTagHaar948.log",
+        "size": 137,
+        "sha256": "f0b63f490ad043bac596c5d62f929c4976961ea38048ba4133119216a87130de"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCommonCoverSiteEquiv948",
+        "XuGap.ActualStationaryNativeCommonTagHaarCylinder944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverTagGaugeHaar948.lean",
+        "size": 3389,
+        "sha256": "14689e62c6584ce2b07418f15793a518a2b90d72cd0020b22a9934a90273392c"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverTagGaugeHaar948.log",
+        "size": 148,
+        "sha256": "ac219df0783ee752198b670327d8b1cec3dd390b9a09b9a1d9ef8b83a6217e78"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCommonCoverTagHaar948",
+        "XuGap.ActualStationaryRawHaarGaugeChart944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCompleteTreeTagReindex948.lean",
+        "size": 2615,
+        "sha256": "b2b678adc38592d69364b1d4e02fe018102ebf71535a605915b6a7c4afb454e2"
+      },
+      "log": {
+        "path": "ActualNativeCompleteTreeTagReindex948.log",
+        "size": 133,
+        "sha256": "0cc9b0c8733afe770e4457dca3bee65e67d31bf46cc46a906695b3eb29cb7337"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualStationaryCompleteTreeCylinder944",
+        "Mathlib.Logic.Equiv.Fintype"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCompleteTreeGaugeData948.lean",
+        "size": 3134,
+        "sha256": "a135c509ee365151647bbb86c845daff1055881421bdf55b6c66aeac4cbade6d"
+      },
+      "log": {
+        "path": "ActualNativeCompleteTreeGaugeData948.log",
+        "size": 131,
+        "sha256": "c3f75dca1a40e81a716d3b2db750ca9e2635e0c3172a3004c21c08196b14b8fb"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCompleteTreeTagReindex948",
+        "XuGap.ActualStationaryRawHaarGaugeChart944"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 16,
+  "source_note": {
+    "path": "U03_actual_complete_cover_physical_forward_site_tree_gauge_cylinder_source.md",
+    "size": 7594,
+    "sha256": "0f0509f1ed9d7e9073f122b0fb609e21edbe44f4d35b84a8388c20ce7f99a0dd"
+  },
+  "peer_scope": "NP exact narrow ACCEPT source note 0f0509f1, code scope separately requested; first nine author strict exit0. Actual complete tree same retained source composition conditional, final direct Lean module excluded pending.",
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_complete_connected_cover_chart_cycle_gap_combined_manifest.json",
+      "size": 7110,
+      "sha256": "30b08dd7d1faa436610b5cc66588e432c3b3a5eacc8b46d0e58e483e9cb733cf"
+    },
+    {
+      "path": "U03_actual_complete_raw_repair_startup_cover_combined_manifest.json",
+      "size": 23499,
+      "sha256": "29159b09ae07fd5d2da331dc471338cce983bf3ecac9721adf7d31346bd1d1d4"
+    }
+  ],
+  "old_donor_locks": [
+    {
+      "path": "XuGap/ActualStationaryShortChartPhysicalForward944.lean",
+      "size": 2833,
+      "sha256": "69bb66545c1c329643ed8d08180623c432c1ebf856dde1c51b83f24086d96a9e"
+    },
+    {
+      "path": "XuGap/ActualStationaryShortChartRepeatedDeck944.lean",
+      "size": 2933,
+      "sha256": "c6d9409fe526341458f4e1b1302db84e7764a7aa6437933a6b79787c762571a9"
+    },
+    {
+      "path": "XuGap/ActualStationaryInitialPhysicalHaar944.lean",
+      "size": 3898,
+      "sha256": "0bb6adfbf5f2c258191682663be421bb05311c3d9877de311e323d0cd16c4098"
+    },
+    {
+      "path": "XuGap/ActualStationaryNativeCommonTagHaarCylinder944.lean",
+      "size": 4094,
+      "sha256": "dd8597660ad4c938d202ed8f408e0f1221e5e500aeb7109a6d14aceebe70ec97"
+    },
+    {
+      "path": "XuGap/ActualStationaryRawHaarGaugeChart944.lean",
+      "size": 2476,
+      "sha256": "440b065cdd58724efb5da851c6049b6de2c766e192015ad1ef53c5939d4656d2"
+    },
+    {
+      "path": "XuGap/ActualStationaryCompleteTreeCylinder944.lean",
+      "size": 2809,
+      "sha256": "e8320288a3612561514662daa16b7d474ec6386ac64a92a9ffd4e76c7222bd6f"
+    }
+  ],
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeCoverPhysicalChart948.lean",
+      "size": 1829,
+      "sha256": "a49db95fa213c82a408cad95f3d6fa1299a00ec819b8348b66ccf9b5e703dbdd"
+    },
+    {
+      "path": "ActualNativeCoverPhysicalChart948.log",
+      "size": 261,
+      "sha256": "655ce1aff719d2313c2d18120a4db9a235c1be30a77b27f4f9041156a1df953f"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverQueryKeys948.lean",
+      "size": 2901,
+      "sha256": "908ca32183aae267fde525cbade4de84183d02c2cab89110ddec361739b7be08"
+    },
+    {
+      "path": "ActualNativeCommonCoverQueryKeys948.log",
+      "size": 370,
+      "sha256": "53221896dfab4e4c23d85147494c1453bd26e8a5cdc926b1b0cdbcaeaf07ad2e"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverQueryEquiv948.lean",
+      "size": 3694,
+      "sha256": "4e5b08924afbc99a7e3ebb2baecd48cdac191c3874487b75bd3ced6717861f0e"
+    },
+    {
+      "path": "ActualNativeCommonCoverQueryEquiv948.log",
+      "size": 394,
+      "sha256": "3e4ec8b6226e0fc8a2b17ed4d00ea801d6d060f0f5e872f51f346415a6871373"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverPhysicalHaar948.lean",
+      "size": 2190,
+      "sha256": "c530a4fa771b29c2ea0d421ee9ec7e3b5419b072989b48c0fd4c1d35c7e82d27"
+    },
+    {
+      "path": "ActualNativeCommonCoverPhysicalHaar948.log",
+      "size": 138,
+      "sha256": "04501daa5d5cf0f4b9bebb37a85f3076c91384079cfcfe75aa3c2d180fac7d00"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverSiteEquiv948.lean",
+      "size": 3981,
+      "sha256": "111124da3cc57ddffe3f70ef96f7e95e5abf065b8ab1cebfc753b41082b9efa8"
+    },
+    {
+      "path": "ActualNativeCommonCoverSiteEquiv948.log",
+      "size": 374,
+      "sha256": "d665139f83c2ffc6c0293ca388c996c457f2cae0c1998df201ffafacb9a49631"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverTagHaar948.lean",
+      "size": 2718,
+      "sha256": "20710b1525f408bb99b6f2e3d05441618a14223b86cf3acb5371eaa60ef39ac8"
+    },
+    {
+      "path": "ActualNativeCommonCoverTagHaar948.log",
+      "size": 137,
+      "sha256": "f0b63f490ad043bac596c5d62f929c4976961ea38048ba4133119216a87130de"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverTagGaugeHaar948.lean",
+      "size": 3389,
+      "sha256": "14689e62c6584ce2b07418f15793a518a2b90d72cd0020b22a9934a90273392c"
+    },
+    {
+      "path": "ActualNativeCommonCoverTagGaugeHaar948.log",
+      "size": 148,
+      "sha256": "ac219df0783ee752198b670327d8b1cec3dd390b9a09b9a1d9ef8b83a6217e78"
+    },
+    {
+      "path": "XuGap/ActualNativeCompleteTreeTagReindex948.lean",
+      "size": 2615,
+      "sha256": "b2b678adc38592d69364b1d4e02fe018102ebf71535a605915b6a7c4afb454e2"
+    },
+    {
+      "path": "ActualNativeCompleteTreeTagReindex948.log",
+      "size": 133,
+      "sha256": "0cc9b0c8733afe770e4457dca3bee65e67d31bf46cc46a906695b3eb29cb7337"
+    },
+    {
+      "path": "XuGap/ActualNativeCompleteTreeGaugeData948.lean",
+      "size": 3134,
+      "sha256": "a135c509ee365151647bbb86c845daff1055881421bdf55b6c66aeac4cbade6d"
+    },
+    {
+      "path": "ActualNativeCompleteTreeGaugeData948.log",
+      "size": 131,
+      "sha256": "c3f75dca1a40e81a716d3b2db750ca9e2635e0c3172a3004c21c08196b14b8fb"
+    },
+    {
+      "path": "U03_actual_complete_cover_physical_forward_site_tree_gauge_cylinder_source.md",
+      "size": 7594,
+      "sha256": "0f0509f1ed9d7e9073f122b0fb609e21edbe44f4d35b84a8388c20ce7f99a0dd"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+294 exact rational Laurent/Pf, negative-root Sturm, signed parity shift, variance and profile mixed-row checks passed; shifted=12, zero-root=6

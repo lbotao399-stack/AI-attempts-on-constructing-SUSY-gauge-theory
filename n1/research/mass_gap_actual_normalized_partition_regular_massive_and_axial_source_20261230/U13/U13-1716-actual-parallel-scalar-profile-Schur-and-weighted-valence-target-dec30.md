@@ -1,0 +1,36 @@
+# #1716 intrinsic parallel scalar: exact accretive profile Schur kernel and original retained-weighted valence target
+Signed /root/u13_probe. Research only. Reviewed exact #1716 scientific7c2d1a62c… `filtered.md`, `columns.md`, `transfer.md`, `example.md`. This does not remove its finite counterexample. The original positive physical sea m=aρ, original full retained B_s, true independently assigned fine whole heights, one physical vacuum denominator, and actual comparison endpoints only are unchanged. No new fit or score.
+
+## 1. Exact same-history intrinsic scalar as a finite-rank accretive profile
+Notation from #1716: J=C_f^-1, H=B K B†, M=H J_s, C_*=B K J, K=(1−D)D_m^-1 UNscaled, N_*=||ξ|| with ξ=exp(M paired exterior), actual f_c=f E_c,g_d=g E_d. For skew Takagi M=U Δ U^T (real block Δ), the relative creation parallel coefficient in Filtered (4) is α(u,v)=Σ_i t_i w_i u'_i v'_{p(i)}, w_i=(1+t_i²)^−1, u'=U†u,v'=U†v. Consequently exact basis-independent
+   α(u,v)=−u^T M† (I+MM†)^−1 v.
+Indeed −M† (I+MM†)^−1=bar U Δ (I+ΔΔ†)^−1 U†, exactly the skew pairing in that basis. With the literal Filtered u_c=−C_* f_c^T,v_d=C_* g_d^T and C_*^T=−K J B^T, J B^T=B† J_s, the intrinsic scalar b_cd+α equals
+ λ_cd=f_c K_parallel J g_d^T,
+ K_parallel=K−K B† H† (I+H H†)^−1 B K.                         (1)
+No need invert K or H, valid c=0,1 or any rank of retained B. Both matrices of (1) are same actual history; M† product regular positive I+MM† always invertible. Thus the omitted parallel quantity of Filtered (8) is exactly
+             N_* Σ_{c,d}|f_c K_parallel J g_d^T|.               (2)
+The exterior projection argument of #1716 correctly pays its orthogonal component only.
+
+On the complement of the original unit-height subspace where K invertible, Woodbury reads K_parallel=(K^-1+B†H†B)^−1, and Re K^-1=mI. Because H+H†=2m B K K† B†≥0, the induced profile B†H†B is accretive, with Re profile=m B†B K K† B†B. Consequently Re K_parallel≥m K_parallel K_parallel† and also ≥m K_parallel†K_parallel, by inverse real-part formula on that subspace and continuity/direct extension for unit modes. Actual Γ-hermiticity and C-transpose also inherited (B real spin blind, H†=Γ_s H Γ_s, K†=Γ KΓ). This is a true finite-rank accretive profile but generally non-Hermitian and K-dependent; not the earlier real positive mass profile A=mI+B†B. Its formula alone supplies no independent spectral-height estimate or physical profile Jacobian. In particular it is an exact Woodbury correction, not a new fitted Dirac.
+
+For literal endpoint rows f=lB,g=rB, set H_c=B E_c K B†, Σ_c H_c=H. Then (1) gives exact independently resolved retained kernel
+  λ_cd = l [δ_cd H_c−H_c H†(I+HH†)^−1 H_d] J_s r^T.
+After summing signed c,d, B K_parallel B†=(I+HH†)^−1 H and norm≤1/2. This *grouped* cancellation does not bound (2): separate H_c may cancel or their products have large individually resolved absolute. Endpoints after actual #1669 comparison need not factor through B, so use (1) for those rows, not an independent B-range assumption. The actual row-range identity is only for original exact retained endpoints or their literal fixed lower substitutions.
+
+## 2. Exact positive retained weight and direct sufficient same-law target
+From5b2251e8 at original fixed stop s, unscaled literal profile A=mI+B†B satisfies p_A=P_{m,s}(empty)=p_m F. Here F is the exact positive complete-line sum of #1716, N_*≤F and conversely F≤2^{n_lines/2}N_* by Cauchy–Schwarz in the fixed complete-coordinate sublist (same exterior orthonormal norm). Thus actual N_* weighted law is comparable at fixed dimension to actual retained-profile weight Fπ_m; its total F mass≤C by Analytic(5). This is the original physical positive retained measure identified as a profile law, not a new independently fitted density. In particular no passage to unweighted π_m is free.
+
+Define pointwise nonnegative ordinary spectral quadratic J_f=f|K| f† and Q_B=Tr(B |K| B†). Fine K normal, whole heights E_c orthogonal and commute K; J charge transpose and actual B symmetry retain the right row norm. Direct diagonal term in (1) has usual signed-height absolute sum ≤sqrt(J_f J_g). For the rank correction, define r_c=f E_c K B† and s_d=B K J E_d^T g^T in actual order (or g_d^T). For each c use polar K and Cauchy on each retained column; sum c and apply Cauchy on the lengths to get
+   Σ_c ||r_c|| ≤ sqrt(J_f Q_B),    Σ_d ||s_d||≤sqrt(J_g Q_B).
+The latter follows identically by charge transpose; no change to whole heights. Since ||H†(I+HH†)^−1||≤1/2, the complete intrinsic parallel absolute sum obeys the pointwise bound
+   Σ_{cd}|λ_cd|≤ sqrt(J_f J_g)(1+Q_B/2).                        (3)
+This uses no false positivity of individual off-diagonal heights. It is a sufficient bound, not optimal: may overcount genuine H-direction cancellations. Combining (2),(3) with N_*≤F, same-law Cauchy and exact Z_A/Z_m≤C gives
+ E_m[N_* Σ|λ_cd|] ≤ C [ E_A J_f(1+Q_B) · E_A J_g(1+Q_B)]^{1/2}.   (4)
+Here E_A=P_{m,s}(empty)dμ/Z_A is exact original profile normalized law of same sea via positive complete-line. Equation (4) identifies a concrete **retained-weighted** valence source requirement. Unweighted first inverse J_f or even its expectation on π_m is not enough, and the positive induced profile inverse K_A=(K^-1+B†B)^−1 is not the K inside J_f. Removing rank mass profile is a genuine coherent low source operation.
+
+Original first inverse identity |K|≤H_m^-1/2, so one sufficient actual inequality for a designated row is
+   ∫_0^∞ E_A[(1+Q_B) f(H_m+M²)^−1 f†] dM ≤ C
+(or subpower uniform appropriate to frozen rubric). The first-order GW Schur ce862e14 can rewrite the valence resolvent directly on this same set of histories. However its earlier additive error proof used original π_m crude norm/Response; to carry the additional weight 1+Q_B one must check its actual positive retained-weighted moments (crude Q_B≤||B||² rank/m costs ρ^-1, rapid in a still pays some errors but not critical inverse). This weighted donor is more demanding than the unweighted same-sea critical annulus. No proof available from local rare core trace or positive massive regular reference alone. The massive reference concerns local relative rooted fields and may eventually pay weighted source; it does not currently pay a complete absolute independent-height operator.
+
+## 3. Explicit counterexample scope and exact missing theorem
+The finite #1716 Example is compatible with bounded unweighted J at the displayed low heights: on its rare event probability ∼w² and rows sqrt b, K height ∼(bw)^−1, each J_f∼w^-1, so unweighted mean O(w). But N_* on the same event is ∼w^-2 (at y=0 and small y/w), because the four-slot retained Pf and other coefficients have that size. Thus even weighted direct mean can grow w^-1; the example exact six-slot parallel contribution is ∼w^-1 under π_m. This confirms that solving only unweighted critical valence would not settle full two-endpoint exterior scalar. This is a finite algebraic limitation, not an actual admitted physical Wilson counterexample. The physical proof needs control of the true coherent low modes under the original positive retained profile/whole vector weight, or sharper cancellations in (1) under actual histories. The exact algebra above isolates that source; no grade advance or bound claimed.

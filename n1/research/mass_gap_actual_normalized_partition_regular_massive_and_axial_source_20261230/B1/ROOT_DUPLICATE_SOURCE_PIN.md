@@ -1,0 +1,1 @@
+Matching source exact duplicates from #1717: 09ec/a27 comparative B1 and 4bd/a3fe B7 selected/compulsory. Exact byte comparisons PASS. Original six-packet manifest preserved, new a5e3/5401 notes retained.

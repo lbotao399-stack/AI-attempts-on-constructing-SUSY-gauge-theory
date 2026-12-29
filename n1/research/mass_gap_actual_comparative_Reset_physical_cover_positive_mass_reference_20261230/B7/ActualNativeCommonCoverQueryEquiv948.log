@@ -1,0 +1,9 @@
+'XuGap.ActualNativeCommonCoverQueryEquiv948.queryRepresentative_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCommonCoverQueryEquiv948.actualCommonQueryEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCommonCoverQueryEquiv948.actualCommonQueryEquiv_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

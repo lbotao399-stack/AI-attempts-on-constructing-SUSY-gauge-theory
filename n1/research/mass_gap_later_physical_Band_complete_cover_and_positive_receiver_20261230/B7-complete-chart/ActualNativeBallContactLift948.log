@@ -1,0 +1,6 @@
+'XuGap.ActualNativeBallContactLift948.actual_contact_center_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeBallContactLift948.actual_ball_contact_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

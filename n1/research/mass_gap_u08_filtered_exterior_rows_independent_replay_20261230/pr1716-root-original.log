@@ -1,0 +1,29 @@
+Analytic input files 134, sha256 2e1faca8e681ab8979fadf08b832d9966f32b73594cc0fac3c417d192b786540
+Local modules 25, declarations 137, manifest sha256 dd6276084caf552c3e519b1c2a299210cf67247cb17b95458c75ecdbd03c857a
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+checked ExteriorRead.Cells 4
+checked ExteriorRead.Example 10
+checked ExteriorRead.Creation 6
+checked ExteriorRead.Odd 5
+checked ExteriorRead.Trace 8
+checked ExteriorRead.Fibre 12
+checked ExteriorRead.Parity 6
+checked ExteriorRead.Fermions 9
+checked ExteriorRead.Heights 8
+checked ExteriorRead.One 5
+checked ExteriorRead.Direct 6
+checked ExteriorRead.Superposition 8
+checked ExteriorRead.Pair 3
+checked ExteriorRead.Scalar 6
+checked ExteriorRead.Expansion 10
+checked ExteriorRead.Remainder 3
+checked ExteriorRead.Parallel 5
+checked ExteriorRead.Measured 2
+checked ExteriorRead.Draw 2
+checked ExteriorRead.Integrated 2
+checked ExteriorRead.Physical 4
+checked ExteriorRead.Contacts 3
+checked ExteriorRead.Event 4
+checked ExteriorRead.Rate 5
+checked ExteriorRead.Conclusion 1
+PASS 25 modules, 137 individual and 137 joint reports, sha256 989b41182b4b9b74f857d03f33b3dd7be21e3e52afb15debfe40f0aefebcf9fd

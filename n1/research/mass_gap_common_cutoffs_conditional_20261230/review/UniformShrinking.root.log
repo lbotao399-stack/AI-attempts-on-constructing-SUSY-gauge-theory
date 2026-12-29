@@ -1,0 +1,2 @@
+'XuGap.trial_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.common_empty_band' depends on axioms: [propext, Classical.choice, Quot.sound]

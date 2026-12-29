@@ -1,0 +1,3 @@
+PASS 175 direct and transitive input modules, 1083 input reports, 46 new modules, 206 theorems, 231 new reports
+PASS 15312 exact exterior, vacuum and mass-response checks, 17 saturated nonzero examples, 4 negative controls
+PASS 51963 exact complex-row, occurrence and restricted readings, 75 strict massive inequalities, 4 saturated vectors

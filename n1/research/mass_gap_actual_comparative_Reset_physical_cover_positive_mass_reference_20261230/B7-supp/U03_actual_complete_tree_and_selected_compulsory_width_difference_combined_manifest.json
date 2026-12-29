@@ -1,0 +1,104 @@
+{
+  "scope": "Exact final complete retained tree gauge comparison strict 2 ordinary reports, plus independently peer-reviewed actual fixed-trial selected-window normalized density and full compulsory-owner cross-width source proofs. Original actual common selected physical inputs/complete labels, strict envelopes required. No independent root replay or grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCompleteTreeGaugeCompare948.lean",
+        "size": 2588,
+        "sha256": "3f65e8f54ca3098f3dc058ea2da7a06aef11a8a400f71ca84887474a5c3608de"
+      },
+      "log": {
+        "path": "ActualNativeCompleteTreeGaugeCompare948.log",
+        "size": 134,
+        "sha256": "45c9b3532a16a66832139cbfd10c752a40f35bf80f285e48504c1717cb15eef4"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCompleteTreeGaugeData948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeCommonCoverTreeGaugeHaar948.lean",
+        "size": 3540,
+        "sha256": "acc1ba7cd8fb3d7e128f067e309c548f739210f61e9b1754a650963ef0839780"
+      },
+      "log": {
+        "path": "ActualNativeCommonCoverTreeGaugeHaar948.log",
+        "size": 153,
+        "sha256": "6ae2b85927127ba8fc12a9b2ef7d05bbec612789cecc4e3b437a199cda305994"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeCompleteTreeGaugeCompare948",
+        "XuGap.ActualNativeCommonCoverSiteEquiv948"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 2,
+  "source_peer_receipts": [
+    {
+      "file": {
+        "path": "U03_actual_fixed_trial_width_difference_selected_window_and_common_real_density_source.md",
+        "size": 14292,
+        "sha256": "4bd5438f7132e6df8d630d16cac12890af95521328bea57a3328d5fe77e7a135"
+      },
+      "peer_scope": "B1 exact narrow mathematical ACCEPT, no full generator/grade"
+    },
+    {
+      "file": {
+        "path": "U03_actual_compulsory_seed_full_normalized_owner_width_difference_source.md",
+        "size": 13902,
+        "sha256": "a3fe2df24ecf778fb918b7a5dcdd4fef4f7562c7a4f4efe0cf24668d30cba362"
+      },
+      "peer_scope": "B1 exact narrow mathematical ACCEPT, no full generator/grade"
+    }
+  ],
+  "peer_scope": "NP exact static narrow ACCEPT code CompleteTreeGaugeCompare3f65e8 and final direct specialization acc1ba7c (log pending during peer review, now exact author PASS1); original actual physical-key source0f0509f1 previously accepted.",
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_complete_cover_physical_key_tree_gauge_read_combined_manifest.json",
+      "size": 11278,
+      "sha256": "6b2cdc0b539122814f4983e9fd0a0a20085bb797368c82a8c0be9ed29e1ff28a"
+    },
+    {
+      "path": "U03_actual_noise_stiffness_cut_and_wide_window_combined_manifest.json",
+      "size": 5961,
+      "sha256": "dfe20bfed6aefb27fc660fcd8c3aa5d5b98668ccd29797762f04bb4cd46d886b"
+    }
+  ],
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeCompleteTreeGaugeCompare948.lean",
+      "size": 2588,
+      "sha256": "3f65e8f54ca3098f3dc058ea2da7a06aef11a8a400f71ca84887474a5c3608de"
+    },
+    {
+      "path": "ActualNativeCompleteTreeGaugeCompare948.log",
+      "size": 134,
+      "sha256": "45c9b3532a16a66832139cbfd10c752a40f35bf80f285e48504c1717cb15eef4"
+    },
+    {
+      "path": "XuGap/ActualNativeCommonCoverTreeGaugeHaar948.lean",
+      "size": 3540,
+      "sha256": "acc1ba7cd8fb3d7e128f067e309c548f739210f61e9b1754a650963ef0839780"
+    },
+    {
+      "path": "ActualNativeCommonCoverTreeGaugeHaar948.log",
+      "size": 153,
+      "sha256": "6ae2b85927127ba8fc12a9b2ef7d05bbec612789cecc4e3b437a199cda305994"
+    },
+    {
+      "path": "U03_actual_fixed_trial_width_difference_selected_window_and_common_real_density_source.md",
+      "size": 14292,
+      "sha256": "4bd5438f7132e6df8d630d16cac12890af95521328bea57a3328d5fe77e7a135"
+    },
+    {
+      "path": "U03_actual_compulsory_seed_full_normalized_owner_width_difference_source.md",
+      "size": 13902,
+      "sha256": "a3fe2df24ecf778fb918b7a5dcdd4fef4f7562c7a4f4efe0cf24668d30cba362"
+    }
+  ]
+}

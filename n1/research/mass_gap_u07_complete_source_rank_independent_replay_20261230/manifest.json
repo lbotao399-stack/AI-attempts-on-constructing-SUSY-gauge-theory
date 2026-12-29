@@ -1,0 +1,370 @@
+{
+  "analytic": {
+    "n1/research/mass_gap_d01_common_residual_trajectory_20261229/chirality.md": "57e1635e551400400ed8a058d42c704e083e63fb",
+    "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-probe-sharp-unmarked-mass-and-Holder-height-concentration-dec28.md": "757f8847f90e2da77cedea5cb080487a1c22673c",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Assembly.lean": "ac5274a71ff2cce6b77d1358b47560125fcd1a8d",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/CellPrice.lean": "2a00a0402587f9146570cc0f7f38eb16ca3bdec4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/CompleteRows.lean": "7ac242bb0cae64a56997e8336d88dc189aeafc27",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Eigenlaw.lean": "19b98c26f502ecea37f83529798104b12fddcd35",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Heights.lean": "a568d242915b2886a159eb7bf75948b233b1f8bf",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Increments.lean": "9dd8f0b3306fc184f1d780150e54cb7390d5225e",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Margins.lean": "dc4303dc7439e718e7c76699c58d4c4cd579c84f",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md": "a9b0cb678b94c63268de331d57b2438eeaf6be95",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/Pairing.lean": "ab5e20669941b343800ab57e20dea5c2ac5b78fa",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/README.md": "056cbcd6b4a749c2d13ba7a689fdf50ee38c9956",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/WardBound.lean": "a2650760657e256a35b9f9cf5bae091d5b3f11a4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md": "6479672ca8aa51fca852f510f41868e4f1c445a8",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_budgets.py": "87e1ee70abfb33271f8035742d4b437a1d18e685",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_cuts.py": "68a3ba63bd01ac0d76ef9b8ad41c0608f921cbda",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_lattice.py": "2afcd29db43fe1c097cc4841565b653ef8fe3a1f",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/check_source.py": "bc0202ebb6c762027ce9895e2ac59c2ee7c347ee",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/columns.md": "2cec1091b4daf09b131d8d6688746b8399c55e45",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/links.md": "9a85a94a7b241337877b2a127de98c7458870d39",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/local.md": "8f10e98e661a38cbeb62b6684f852813efa26117",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/paths.md": "4a8f3e944abb6d423a55c7f035d67727fd19f89a",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/selection.md": "34cdf9a4d347f7fbaf7b17aa69fb7e13fa238ae0",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sharp.md": "ea7fb6bb5871b683f5a3a603c3a2602d8e0e20d4",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/source.md": "74fb77bf805a2f4a52abec18c636b0a808baaa30",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sources.txt": "d2423b393fb781f0d034cae4d16bed42bf1b3c41",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/start.md": "3cc9e9851f44921a7fe34230080840151579639c",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/transport.md": "4b0180e5b04728ccd6d03ef5e636413d11cdc920",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/verify.py": "fcb0e812b0feffb21c39148c624fc9b80dc84e0e",
+    "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/ward.md": "11490115c5db31184384456ce78f8ee6f121457d",
+    "n1/research/mass_gap_formal_20261227/lake-manifest.json": "992fa4b3e9e3b4ee008c8173c3991546f34f9683",
+    "n1/research/mass_gap_formal_20261227/lakefile.toml": "47590324cddc73fb863e483b5ff92204cc837b64",
+    "n1/research/mass_gap_formal_20261227/lean-toolchain": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/README.md": "201987e702fc510c3a263f82401751102dd1b80e",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/ROOT_SHA256SUMS": "046bf753dca88b2aa6e1ec7120b99e6361b4a8f4",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-halo-guard-rank-and-complete-source-criterion-addendum-dec30.md": "2fef9c486a258f2aeb466be386218fe8abc076fd",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-halo-guard-uniform-low-Gram-and-physical-kinetic-source-dec30.md": "9b7fb6df520062ab62f791be9bda77c7a8279f66",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-halo-low-high-native-transfer-manifest-dec30.txt": "da37de0cfa005502c24729e78328807cf1a6fd79",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-halo-low-high-native-transfer-peer-receipt-dec30.md": "b7e4ca8ddebf6871014ffe18eee5ec94edea8143",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-halo-observer-low-high-native-spectral-read-transfer-dec30.md": "af8ce476de52f0ee9d43d022f75cbbca94f89a13",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-uniform-halo-U07-frozen-scope-independent-peer-receipt-dec30.md": "7b23ac9056599e9678b53a3afe411d01828bc3d0",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/U13-actual-uniform-halo-U07-frozen-scope-manifest-dec30.txt": "ffa94c0e346ce193d80ed03d38245a47043c2b1a",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/np-twist-u13-halo-rank-complete-source-addendum-independent-scope.md": "d0c3b48e14ed7c2208193dfd514e7b7a33e9e02a",
+    "n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230/np-twist-u13-moving-halo-uniform-low-Gram-independent-scope-review.md": "2c34e521dfdbd7f76bdaf310917054d8b0c450eb",
+    "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/notes/U07-positive-sea-actual-uncut-observer-source-criterion-dec30.md": "b9ed8cd7ad1f77af4dd8cb28406ff4a69129ae47",
+    "n1/research/mass_gap_u1_u07_fixed_height_20261229/README.md": "1b7ccc27cf4323113619d3c1e6576be1d376832c",
+    "n1/research/mass_gap_u1_u07_fixed_height_20261229/check_fixed_height.py": "4a97d247f21f6e39bf9f559c7406d77a33434e16",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalCells.lean": "c8dfcb0846fff708b490818ae5105f8cc812aaec",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalLine.lean": "0dc7883a5a0b0005e89ce9492df9df3b343eb3c0",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalMean.lean": "89ff42a54aa5a5a93a2f25636f60f72f6569d1bf",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalResponse.lean": "f2cdf46b15a3831ba26ef8ea5c768be3111c111b",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalStage.lean": "aa1f46c7359e31d76c26cf43adf447dc398a84d4",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/README.md": "f98870d000e6ae92acc945b516d149608ecd1381",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md": "a9bfafe4d653f5ea5a635738fcec8de9d5a469c3",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/check_exact.py": "5070e36813defd065e3f6fdcc5e988cf2173a2a6",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/response.md": "6014b0459e16e90e079ed976fdca5f8d77939318",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/sharpness.md": "f18c80a3044cfc06347412e4d8c41d45b77f4590",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/values.md": "c82e8a7302aa8ec3689e49be4850180a83d0cb0c",
+    "n1/research/overlap_adjoint_20261205/CriticalHeights/verify.py": "984d81de97f92826559eabd86a5c9f90b5cbecdd",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverBand.lean": "d0aa88edf976d07a7b4e8910d8877abe32b3395c",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverBorel.lean": "35aaf29ba9c999428901b77a849de01a8bc6e781",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverBudget.lean": "73972d4d11b40583ff672028519303058c506054",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverConcentration.lean": "944b522d4aac834ed52363a997aee5c91435d151",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverDiagonal.lean": "0e604ac6b1e5a3e374a402cadb399744d9938157",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverEvent.lean": "af1a3dc40e1f6de6c5516fda271c598dced42f32",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverFour.lean": "fc14785a10a71095694c3f68c8eed0eabcd5df05",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverLimit.lean": "cd7c43c200a40da57a978402ddb84ae730ced910",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverMean.lean": "69163b65d7eff417b3b0b2d2facc11e691380bf9",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverProbability.lean": "ab5e369db286749fdeb9a9715b819f85e2a62555",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverSpectrum.lean": "ed4e35c506a53b17453d78eb966316d2b688c43f",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverTails.lean": "40dc73f0fccae98426022d3b69a1911c0ec5529d",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/ObserverVariance.lean": "0b0dfeba1968e8aba9874ff445bbace4acb59b53",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/README.md": "b91e113a50da4b263157decf6a9234748de9afa5",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/REVIEW.md": "7b990f1213a813f0b67b4a2fb0053b5268026d56",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/check_exact.py": "b3523dacd91875187ac78ee9cd509225668a4fc4",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/rank.md": "c258a3b5fc429c773b74d05450d224c0f46310f1",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/readings.md": "31e96c0abe24ab49d90152c46a6936749d7f21df",
+    "n1/research/overlap_adjoint_20261205/ObserverRank/verify.py": "ee8f48ffcb4a25a311ed4f34753946a21098f50f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/ENVELOPE_REVIEW.md": "e24ac994b944a94a4b8ce3995f74003fbe0a096d",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/README.md": "8f32a04ed74f62db99a5082bf5e28e0d509f901f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md": "24b35e2b6c9c69fccc1a2ffe0069187536e30c5f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaBound.lean": "f0b03b130a52021d555c100ab1d88bbb0639e6e1",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaCentered.lean": "1c9907697befbfa8e41cda0a7ab02ccac9447e42",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaChoice.lean": "0104496ec2bcef1af10e83ea402af71b9ba2a4e0",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaContact.lean": "04ab04eb925f66a1efe33b2811ab80c48a8d41ab",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEndpoints.lean": "e4ad6d6efb737f1cc57a7c803a86f810d9135525",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEnergy.lean": "a146f11b6f5efc3ed2ff2a006a0042cce8d7945c",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaEnvelope.lean": "34e96a62dc558285de33c0db1b7ea089fee0dd3b",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaFlags.lean": "642ee003380d57e3c8d7c47fc9771206b9e9e7e8",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaHistory.lean": "05dac2f1fcf5d6fed6b358bbbbcdce728c9dd29c",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaIncidence.lean": "a645f173453fa4bba9ea084f65213f873d846ba2",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaLimit.lean": "369f2a1d753a1e89c4df93c1a1743aea804fa400",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaMoment.lean": "a99a63a4f29cd86aa6baf78c97f670ea372867ed",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaNorm.lean": "7468c70d38e07b5823bdd4fdaaf1e61630786e69",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaOpposite.lean": "db01218649a87d7fead8b86032b50a197c2e0cb1",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaPairs.lean": "a1fb150e2034355df7ceb201421213a6b5e86e1f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaPhysical.lean": "38d29435ae6b79a89edf6f9a81903fc2a7fd7510",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaRecursion.lean": "202bee3be1806382fe778994c94cc6b4583f85cc",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaSharp.lean": "b69761f97825914f5a6475bfa448bfa300241172",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaSpectrum.lean": "4193e122cf4345bd3a17f9e6fbc85ca2f7453977",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaStage.lean": "9308e371c90dded6c6a02006ce078101d8ab5ff4",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaTelescoping.lean": "d52a28d9b14123f2637115719cc75cb8f2a475ec",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaTickets.lean": "bb81f95a0dffc260e9c893c48197c871cc0dc0f0",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaVariation.lean": "c2cd2043e36efc83f1528846317c5542b3bcc634",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaWindow.lean": "6ffb2ec34a3fe30c4d03b358d6c24fdb64ccbea9",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/WINDOW_REVIEW.md": "5da86bad1fb1f2365a13791199604036f49ae8c6",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_envelope.py": "9cdaa70aecebedbe3e331a38fd15203c5c3bf377",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_exact.py": "152a070abe79c3f41ff0e15cc94e265a7c20ec9b",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/check_windows.py": "d9bae370577f8fe89a7b67e591889303d3b90148",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md": "0577a5ad8bde050bcfd14c49f9688f2c32714db3",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md": "4800628271a2e86a377744027eb4ec6a9d252129",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md": "7d1df98a654f4af1b02285675e8f4f872ebf264f",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/verify.py": "ceb109fb9b1a0a1d9473709da5faf1af222bc3ea",
+    "n1/research/overlap_adjoint_20261205/PositiveHistory/windows.md": "d50759d81e1ceadf62e9f26bb44b6532f5ce2037",
+    "n1/research/overlap_adjoint_20261205/overlap_division_connected_dec24.md": "410a60374454c009fc491f795d845805283f7f17",
+    "n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md": "d9abbdc1ba3f43b8fa719d4d302433128f12b480",
+    "n1/research/overlap_adjoint_20261205/overlap_division_variation_dec24.md": "f6e9d24b8419e44b639dad8bb11cff2326f6cebb",
+    "n1/research/overlap_adjoint_20261205/overlap_joint_schedule_variation_dec26.md": "12bdbf486f0432f8c14c37b4f4e2107536bf0b27",
+    "n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md": "72170af7001bbbb355ebe1409d7f09eb4df5b1f1",
+    "n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md": "6e9b4c707fe61b3e652d119cd70eb058fc749b41"
+  },
+  "imports": {
+    "VacuumRank.Capacity": [],
+    "VacuumRank.Center": [
+      "VacuumRank.FiniteLaw"
+    ],
+    "VacuumRank.Channels": [
+      "VacuumRank.Sampling"
+    ],
+    "VacuumRank.Charge": [
+      "VacuumRank.FiniteLaw"
+    ],
+    "VacuumRank.Compression": [
+      "VacuumRank.Subspaces"
+    ],
+    "VacuumRank.Conclusion": [
+      "VacuumRank.Center",
+      "VacuumRank.Charge",
+      "VacuumRank.WeightedLimit",
+      "VacuumRank.Separation",
+      "VacuumRank.Scale",
+      "VacuumRank.Singular"
+    ],
+    "VacuumRank.Condition": [
+      "VacuumRank.Capacity"
+    ],
+    "VacuumRank.Diagonal": [
+      "VacuumRank.Compression"
+    ],
+    "VacuumRank.Eliminate": [
+      "VacuumRank.Diagonal"
+    ],
+    "VacuumRank.Envelope": [],
+    "VacuumRank.FiniteLaw": [
+      "VacuumRank.Eliminate",
+      "VacuumRank.Vacuum"
+    ],
+    "VacuumRank.Mixing": [
+      "VacuumRank.Capacity"
+    ],
+    "VacuumRank.Packet": [
+      "VacuumRank.Capacity",
+      "VacuumRank.Envelope",
+      "VacuumRank.Vacuum"
+    ],
+    "VacuumRank.Sampling": [
+      "VacuumRank.Mixing",
+      "VacuumRank.Envelope"
+    ],
+    "VacuumRank.Scale": [
+      "VacuumRank.Envelope"
+    ],
+    "VacuumRank.Sectors": [
+      "VacuumRank.Channels",
+      "VacuumRank.Packet"
+    ],
+    "VacuumRank.Separation": [
+      "VacuumRank.Sectors"
+    ],
+    "VacuumRank.Singular": [
+      "VacuumRank.Vacuum"
+    ],
+    "VacuumRank.Subspaces": [
+      "VacuumRank.Condition"
+    ],
+    "VacuumRank.Vacuum": [],
+    "VacuumRank.WeightedLimit": [
+      "VacuumRank.FiniteLaw"
+    ]
+  },
+  "reports": {
+    "VacuumRank.Capacity": [
+      "VacuumRank.low_capacity",
+      "VacuumRank.misses",
+      "VacuumRank.split_budget"
+    ],
+    "VacuumRank.Center": [
+      "VacuumRank.center",
+      "VacuumRank.cancel_products",
+      "VacuumRank.center_price",
+      "VacuumRank.center_integrable",
+      "VacuumRank.center_integral",
+      "VacuumRank.variance_paid"
+    ],
+    "VacuumRank.Channels": [
+      "VacuumRank.Channels",
+      "VacuumRank.series",
+      "VacuumRank.series_coeff",
+      "VacuumRank.series_eval",
+      "VacuumRank.mark_regular",
+      "VacuumRank.mark_soft",
+      "VacuumRank.two_ranks",
+      "VacuumRank.restore",
+      "VacuumRank.restored_square",
+      "VacuumRank.restored_price"
+    ],
+    "VacuumRank.Charge": [
+      "VacuumRank.odd_impossible",
+      "VacuumRank.append_odd",
+      "VacuumRank.compensation",
+      "VacuumRank.first_response",
+      "VacuumRank.soft_pair",
+      "VacuumRank.inner_integral"
+    ],
+    "VacuumRank.Compression": [
+      "VacuumRank.compression_rank",
+      "VacuumRank.trim",
+      "VacuumRank.trim_rank",
+      "VacuumRank.trim_error",
+      "VacuumRank.rank_allowance"
+    ],
+    "VacuumRank.Conclusion": [
+      "VacuumRank.TestAt",
+      "VacuumRank.one_cutoff",
+      "VacuumRank.complete_source_rank"
+    ],
+    "VacuumRank.Condition": [
+      "VacuumRank.gram",
+      "VacuumRank.deflate",
+      "VacuumRank.conditioned",
+      "VacuumRank.apply_mirror",
+      "VacuumRank.singular_rows",
+      "VacuumRank.condition_formula",
+      "VacuumRank.change_rank",
+      "VacuumRank.conditional_left",
+      "VacuumRank.conditional_right",
+      "VacuumRank.conditional_mirror"
+    ],
+    "VacuumRank.Diagonal": [
+      "VacuumRank.budget",
+      "VacuumRank.column_inequality",
+      "VacuumRank.colVec",
+      "VacuumRank.mass",
+      "VacuumRank.loss",
+      "VacuumRank.mass_formula",
+      "VacuumRank.trace_price"
+    ],
+    "VacuumRank.Eliminate": [
+      "VacuumRank.loss_le",
+      "VacuumRank.localized_trace",
+      "VacuumRank.conditioned_trace"
+    ],
+    "VacuumRank.Envelope": [
+      "VacuumRank.unit_smul_norm",
+      "VacuumRank.leibniz",
+      "VacuumRank.price",
+      "VacuumRank.price_pos",
+      "VacuumRank.pf_bound"
+    ],
+    "VacuumRank.FiniteLaw": [
+      "VacuumRank.pay_event",
+      "VacuumRank.conditioned_event"
+    ],
+    "VacuumRank.Mixing": [
+      "VacuumRank.patch",
+      "VacuumRank.patch_capacity",
+      "VacuumRank.pencil",
+      "VacuumRank.pencil_bound",
+      "VacuumRank.pencil_eval",
+      "VacuumRank.channel_bound",
+      "VacuumRank.channel_zero"
+    ],
+    "VacuumRank.Packet": [
+      "VacuumRank.Packet",
+      "VacuumRank.response",
+      "VacuumRank.crowded",
+      "VacuumRank.supported",
+      "VacuumRank.response_le",
+      "VacuumRank.packet_law"
+    ],
+    "VacuumRank.Sampling": [
+      "VacuumRank.slot",
+      "VacuumRank.slot_le",
+      "VacuumRank.slot_injective",
+      "VacuumRank.interpolation",
+      "VacuumRank.sampled_bound",
+      "VacuumRank.degree_of_pencil",
+      "VacuumRank.channel_price"
+    ],
+    "VacuumRank.Scale": [
+      "VacuumRank.delay",
+      "VacuumRank.fraction",
+      "VacuumRank.integer_power",
+      "VacuumRank.delay_cost",
+      "VacuumRank.large_event",
+      "VacuumRank.slower_than_exponential",
+      "VacuumRank.strip_price"
+    ],
+    "VacuumRank.Sectors": [
+      "VacuumRank.Split",
+      "VacuumRank.joint",
+      "VacuumRank.sector",
+      "VacuumRank.assembled",
+      "VacuumRank.sectors_sum",
+      "VacuumRank.support_joint",
+      "VacuumRank.sectorCost",
+      "VacuumRank.sector_le",
+      "VacuumRank.many_soft"
+    ],
+    "VacuumRank.Separation": [
+      "VacuumRank.surviving_sector",
+      "VacuumRank.joint_law"
+    ],
+    "VacuumRank.Singular": [
+      "VacuumRank.singular_moment",
+      "VacuumRank.inverse_moment"
+    ],
+    "VacuumRank.Subspaces": [
+      "VacuumRank.rank_plus",
+      "VacuumRank.image_size",
+      "VacuumRank.entry",
+      "VacuumRank.remove_columns"
+    ],
+    "VacuumRank.Vacuum": [
+      "VacuumRank.vacuum_bound",
+      "VacuumRank.retain",
+      "VacuumRank.price_floor"
+    ],
+    "VacuumRank.WeightedLimit": [
+      "VacuumRank.divide_bound",
+      "VacuumRank.subset_limit",
+      "VacuumRank.full_limit"
+    ]
+  },
+  "sources": {
+    "VacuumRank.Capacity": "9cbb0775b4da1968c89c86a3486a993793980092d9c182fff8639253fc680859",
+    "VacuumRank.Center": "0f0c28c74182426c0708632fd1ebbd6f366e56d13cfa3a2b916c8ffa71d20922",
+    "VacuumRank.Channels": "3319f11637e14b1c14aa1d0e911b29ae782b7863ed67699b6b8cad822f54843a",
+    "VacuumRank.Charge": "371ca4aa151dae1d5b25e4e9b1497ac854bf152566029049e7a7cfbd0a1c76cc",
+    "VacuumRank.Compression": "e7b7fc9f9a61c86fd2d8c1af290188a454dd27e692aeba226dd51c393f66d4c8",
+    "VacuumRank.Conclusion": "20806fb9962456ee6e796fdaff7879557778f3a889d802fe7f53b3a3269b9d54",
+    "VacuumRank.Condition": "54c93744f1020fd63ed5ebed9c21a7d4407a5a1f17e9da003f8617e00364cbc9",
+    "VacuumRank.Diagonal": "b979026523f43469809365b08d9726f5da30806e5fcdaac896cc3ad1583c947e",
+    "VacuumRank.Eliminate": "e735d73ae82535d862049127f2ee5d577560268ecf239cdddf599a6eca03a495",
+    "VacuumRank.Envelope": "a89fea87294ae6e25ddc02cad86f5680278edef4c608e85a649ea4b3bd6f8cf3",
+    "VacuumRank.FiniteLaw": "d4e75d6b900a58ca1217f6b10e646b8bae9e783b08f19ab5032d8f8683c87174",
+    "VacuumRank.Mixing": "0c9fc700ee6be04f1e171ee0fce908c6c51a03f9fe3bc83d347b9f5f6b02b8a4",
+    "VacuumRank.Packet": "89b62b93b5fd199abacbcc5acb1d13cf73e1ab7394e9a63b3ddedb8658a233b9",
+    "VacuumRank.Sampling": "42a97f10cbc9668056409bd312479ced06fdd252072312f2f97ab17c6b246619",
+    "VacuumRank.Scale": "26f69b0c97a6a288ec8b5ea33b134fb8d708947479ec1019d002529afd1bbdd9",
+    "VacuumRank.Sectors": "84f3cc7e8b67bc1518f38f6a88cf896e4b1d0c1d369ca681fa8093e6d11ebc37",
+    "VacuumRank.Separation": "f2d5bb3f8a53aa22c696e831ae850e55135b5235df958074856c47600f8cb82f",
+    "VacuumRank.Singular": "d14e34795a206a02d730e13cff8800b2ff8a169d8ac548648b250e3a9e24db77",
+    "VacuumRank.Subspaces": "53d1d4310e59162fba726f2a44aed5e4d2a2dc5b39328ff565b71a22a9a15b35",
+    "VacuumRank.Vacuum": "2fc5c85d8d8c00ad8a718ab3c1463d70ba1e1eb07abc75d35fe7995981f4a372",
+    "VacuumRank.WeightedLimit": "e4fc09171d1eb5186ac0e46120e4283b51a91dd2c767e56823a50c29903175ff"
+  }
+}

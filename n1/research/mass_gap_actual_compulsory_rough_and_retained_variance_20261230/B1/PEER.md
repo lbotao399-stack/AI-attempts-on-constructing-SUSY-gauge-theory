@@ -1,0 +1,7 @@
+# Exact independent narrow source peer scope
+0888e75e: D01,NP ACCEPT actual repaired paired canonical phase, finite complete absolute density difference, same genuine positive fixed-period partition lower. No general earlier history or growing-period claim.
+d9199626: D01,NP ACCEPT actual P noncontractive finite prefix from rare high-stage A/P anchor, true same A short transport and own long tails; scalar summed once; actual P local complete width/seed/marked source conditions.
+f6ef2054: NP ACCEPT exact final; B7 ACCEPT earlier identical proof 3f93b5e6, final clarification effective Startup β_N includes prescribed collar shift (raw bare law unchanged). Exact same physical Q_s uniform normalized bound fixed L/J from true actual Reset scalar, same first-box lower+upper. No variable ratio claim.
+15ff4841: B7,NP ACCEPT actual pre-L A_tr row and protected log/left direction/A0 recovery under actual original flat and guarded primitive conditions. No output bound assumed, no unconditional absolute cap claimed.
+cf2c01c0: B7 ACCEPT exact one physical partition through actual Startup, Chain contacts and η=0, original whole gauge/repair unit, wave identity degree0 and literal signed gas/log/Reset scalar. Actual finite source realization/absolute limits remain genuine premises.
+Related independent B7 two-mark source e7d7feb6 and typed complete original roster e50e0793 B1 ACCEPT, archived B7 separately; do not double count. No new U1/U03/U15 score, no root or author strict Lean replay claim.

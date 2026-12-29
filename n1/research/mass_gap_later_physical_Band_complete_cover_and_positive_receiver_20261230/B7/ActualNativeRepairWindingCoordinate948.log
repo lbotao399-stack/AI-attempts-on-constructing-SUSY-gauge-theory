@@ -1,0 +1,10 @@
+'XuGap.ActualNativeRepairWindingCoordinate948.path_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairWindingCoordinate948.path_hit_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairWindingCoordinate948.winding_coord_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairWindingCoordinate948.actual_winding_coordinate_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

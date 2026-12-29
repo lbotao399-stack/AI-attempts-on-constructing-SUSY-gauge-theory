@@ -1,0 +1,7 @@
+'XuGap.ActualNativeRepairShortChart948.sup_lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairShortChart948.actual_owner_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairShortChart948.HeldOwnerChart.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairShortChart948.HeldOwnerChart.root_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairShortChart948.bad_chart_mark_price' depends on axioms: [propext, Classical.choice, Quot.sound]

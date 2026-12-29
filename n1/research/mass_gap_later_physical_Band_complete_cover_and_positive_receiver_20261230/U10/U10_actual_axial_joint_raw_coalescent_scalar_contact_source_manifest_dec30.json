@@ -1,0 +1,42 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "Actual finite raw kinetic/contact source, restricted odd and even weight-three same prescribed mixed comparison; deterministic microscopic local scalar contact. Source-only; no U12/U10 grade. The odd raw contact is additional boundary D_N distinct from original Products G_T=0; full true boundary registration remains conditional.",
+  "sources": [
+    {
+      "name": "u10-actual-local-axial-kinetic-raw-current-and-massive-occupied-graph-source-dec30.md",
+      "sha256": "9ca591f3653b6c4252ca2cd5dc59bc61108c74ef0883bccfebe4644d780f51c4",
+      "bytes": 9494,
+      "peer": "NP/D01 ACCEPT exact raw kinetic \u03c7 cancellation, actual same positive mass occupied graph and multilocal spurion; no coincident Ward limit"
+    },
+    {
+      "name": "u10-actual-joint-centered-raw-kinetic-current-complete-contact-source-dec30.md",
+      "sha256": "c143f03e4000be20b242c5a5932953f233c9eb09a7b9fffaa078c9d2f29ab53f",
+      "bytes": 9460,
+      "peer": "NP ACCEPT exact joint centered/\u03bbold source and four true contact families; complete finite path labels, no normalized coalescent bound alone"
+    },
+    {
+      "name": "u10-actual-axial-current-coalescent-odd-low-weight-no-contact-counterterm-source-dec30.md",
+      "sha256": "b614b40f2a2886256491f679da8d084241cabd2934638561940915259cdcd2b7",
+      "bytes": 14085,
+      "peer": "NP conditional ACCEPT actual odd low-weight recurrence: G_T=0 prescribed; joint raw extra boundary D_N requires original complete norm and same single propagation; no full raw contact normalization"
+    },
+    {
+      "name": "u10-actual-axial-current-coalescent-even-weight3-prescribed-scalar-remainder-dec30.md",
+      "sha256": "5772e20e3c48bb6da70beef213c41ee648a2027f5fef7549ced930afd9482094",
+      "bytes": 7704,
+      "peer": "NP conditional ACCEPT same actual Products total-order2 scalar-subtracted comparison and boundary data, not raw scalar equality"
+    },
+    {
+      "name": "u10-actual-axial-current-raw-scalar-mass-double-contact-flat-zero-dec30.md",
+      "sha256": "aba1a5478186a7b13a5e0513e0c24b68d14f7b07dc00a3ad0a4d0ad55c3fff96",
+      "bytes": 4104,
+      "peer": "NP ACCEPT exact raw local scalar mass double cross sign and all flat numerical profile tests zero; not curved integrated scalar"
+    },
+    {
+      "name": "u10-actual-axial-raw-local-mass-contact-quadratic-curvature-bound-dec30.md",
+      "sha256": "ec885d8c31929f82540c4e9b04630618225aee5ee7cc16c25f8ed109ccb7bcf3",
+      "bytes": 6756,
+      "peer": "NP ACCEPT actual local deterministic quadratic curvature profile contact via endpoint resolvents, no UV normalization or pressure"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+'XuGap.ActualNativeRepairBadFacePrice948.flag_vertex_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairBadFacePrice948.flag_base_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairBadFacePrice948.actual_component_face_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBadFacePrice948.actual_component_face_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBadFacePrice948.actual_winding_face_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBadFacePrice948.distinct_component_face_rosters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,43 @@
+{
+  "old": "f7cad471223c096c75dccacdc9b89c57e783ea13",
+  "main": "cf6e068d417f1dbf53f007bcd6b4db41797a81a5",
+  "sources": {
+    "LevelMean": "72a20aa3f40412e7061fdea29f1e1e6366985ebace857fe6f180e5097a3d2180",
+    "LevelScale": "83a05d3332c7ce5da1f78d525c3a10efc74c643f66f5a4c906afc0e366e7833f",
+    "LevelSelection": "492c3835d18b1fffc0bdb2a4286c8500fe5e4eab99541245a486cec4035b3ef2",
+    "LevelIntegral": "1193f3eccc95f92dced8c89ffe898e989dedcd0bfdcd0733d11bac2412226d00",
+    "UniformShrinking": "2586c36bde1563c545ca6b0da5527f36f26f8638a6a84c2a5da28fdd8e97e503",
+    "RealBand": "aeb4a452b2db176e83aaed3c540a109391afb042a60919975cd5e664421db623",
+    "TrialEstimates": "b9c2c3af5adce454494e52272b8437be4ecd2137ba211bb148bc51ea44f25394",
+    "CommonWard": "be07f1a3d348814ecbddca154586fcea119c0c573241b1ecd45200a64a2d826c",
+    "LastStep": "b1f37afdcfa325a78c814d3dc06ebf3de4d9227c61c9f89b917229219b998915",
+    "Ward": "4b25f105013ed3ea06b84cae7bc59401dafcb7aca656dc5fa3a918cb18c21ef4",
+    "Spectrum": "5c472948780a4e9e563367a798fa4d6c8aace986fd98d50726eaeabe4082f012",
+    "IntegratedSupport": "4f524b5ab5a0738230b02c5cca0433e42a51011e9b1d2ad464a734c51398af6a",
+    "SpinCube": "59e5d14c337c1b6a8f06a081babd476efc20a666a2b38e7f345153fd109db9ba",
+    "MassGapBootstrap": "8ee25dd8ac2253d47cb7090d79439ff6ff4cf33f45de38a60fc566b623ce01bd",
+    "ChiralRootDescent": "fc361dae247bb8a5a57d47c20cc0c9001aff32b733d0059ee4955c970315911f"
+  },
+  "fresh_in_order": [
+    "LevelMean",
+    "LevelScale",
+    "LevelSelection",
+    "LevelIntegral",
+    "UniformShrinking",
+    "TrialEstimates",
+    "CommonWard",
+    "IntegratedSupport",
+    "SpinCube"
+  ],
+  "targets": [
+    "LevelMean",
+    "LevelScale",
+    "LevelSelection",
+    "LevelIntegral",
+    "UniformShrinking",
+    "TrialEstimates",
+    "CommonWard",
+    "IntegratedSupport",
+    "SpinCube"
+  ]
+}

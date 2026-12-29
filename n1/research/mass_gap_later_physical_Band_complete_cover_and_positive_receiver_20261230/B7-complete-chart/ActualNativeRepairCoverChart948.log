@@ -1,0 +1,11 @@
+'XuGap.ActualNativeRepairCoverChart948.actual_padding_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairCoverChart948.native_route_owner_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairCoverChart948.actual_small_cover_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairCoverChart948.CoverChart.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairCoverChart948.no_small_chart_cover_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

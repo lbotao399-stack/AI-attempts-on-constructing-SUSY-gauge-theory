@@ -1,0 +1,6 @@
+'XuGap.ActualNativeRepairWindingCoverPrice948.projected_ball_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairWindingCoverPrice948.actual_winding_cover_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
