@@ -6,20 +6,20 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 ## Status
 
-Milestone map 1.7.0: 75 milestones, 86 atomic gates, 100 points. On each route an atomic gate earns its weight times a grade: by default complete 1, partial 1/2, open or blocked 0. A different grade needs a stated basis and sign-off by a reviewer from a different model family than the author.
+[Milestone map 1.39.0](n1/milestones/README.md) · 2026-12-29 · 75 milestones · 103 atomic gates · [Assessment PR #1606](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1606)
 
-| Route | Regulator | Status | Score |
-|---|---|---|---:|
-| **Wilson–Majorana** | compact Wilson gauge action, one adjoint Wilson–Majorana gluino, thermal boundary conditions | **Active core route** | **70.10** |
-| **Adjoint overlap** | one complete adjoint overlap Majorana field, donor normalization, thermal boundary conditions | **Active parallel route** | **70.40** |
-| Native four-corner | four-corner gauge action, native fermion geometry ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 37.8 |
-| Native original | original based-plaquette action, native blocked gluino ([archived](archive/dormant_routes/native_25_26)) | Archived / frozen | 39.8 |
+| Route | Status | Score / 100 | Gates complete | Points from complete gates | Partial credit |
+|---|---|---:|---:|---:|---:|
+| **Adjoint overlap** | Active parallel | **99.60** | 102/103 | 98.40 | 1.20 |
+| **Wilson–Majorana** | Active core | **72.70** | 61/103 | 45.68 | 27.02 |
+| [Native four-corner](archive/dormant_routes/native_25_26) | Archived | 37.80 | 25/103 | 26.00 | 11.80 |
+| [Native original](archive/dormant_routes/native_25_26) | Archived | 39.80 | 24/103 | 25.00 | 14.80 |
 
-Scores, evidence pins and unchanged acceptance texts: [`n1/milestones/ledger.json`](n1/milestones/ledger.json), [`n1/milestones/catalog.md`](n1/milestones/catalog.md), and the [canonical coordination snapshot](COORDINATION.md). The full original field and source hierarchies, actual critical trajectory, renormalized supersymmetry currents, four physical supercharges and their common domain remain the target.
+**Adjoint overlap** has one remaining gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), on low-spectrum propagation in the opposite-Weyl sector. It earns ¾ of 1.60 points. The other 102 gates contribute 98.40 points, giving **98.40 + 1.20 = 99.60**. The construction remains open.
 
-The current canonical assessment is [pull request #543](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/543), pinned at `a27d59e129ade989a510a1cdc81da44b5cf7fc2b`. [Research and reviews](n1/research/joint65_20261211/seventy_1212/README.md) · [Assessment audit](n1/milestones/thermal_assessment_review_20261212.md). The overlap B02 and B03 credits use the asymptotic regulator alternative on a sufficiently weak, coupled thermal sequence. Its scaling limit is free. Requiring the interacting running trajectory of G08 instead would leave both partial and give 69.40. B07 takes the spatial limit at positive mass. The interacting trajectory and physical charges remain open.
+Each route is scored separately. Scores measure weighted proof obligations under the project's internal review criteria. They do not estimate the work remaining or certify a full formal proof.
 
-The scores include separately reviewed older pull-request evidence. Completed gates carry **40.48** Wilson points and **40.80** overlap points. Default partial grades contribute **29.62** Wilson points and **29.60** overlap points. The [Wilson B08.3.3 review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/513) accounts for the additional 0.02 on the Wilson route. [Earlier Wilson integration](coordination/reviews/main_score_integration_20261202/README.md).
+[Reviewed assessment](coordination/assessment.json) · [Evidence ledger](n1/milestones/ledger.json) · [Acceptance criteria](n1/milestones/catalog.md) · [Coordination](COORDINATION.md)
 
 ## Where things are
 
@@ -28,12 +28,12 @@ The scores include separately reviewed older pull-request evidence. Completed ga
 | `main` | everything: milestone map and ledger, all research packets, entry points, task registry; base branch for all work. A file on `main` is not an accepted result; credit is decided only by the ledger. |
 | branch `codex/n1-milestone-map-20261124` | former research branch (PR #8), merged into `main` on 25 November 2026; kept read-only for evidence links |
 | [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: one row per research directory with its title and source PRs (generated) |
-| [`n1/`](n1/README.md) | active $\mathcal N=1$ Wilson–Majorana calculations; `n1/milestones/` holds the map, ledger and catalog |
+| [`n1/`](n1/README.md) | active $\mathcal N=1$ Wilson–Majorana and adjoint overlap calculations; `n1/milestones/` holds the map, ledger and catalog |
 | [`lean/`](lean/README.md) | kernel-checked Lean 4.19.0 formal verification suite (`python3 -I -B lean/verify_lean_suite.py`) |
 | [`archive/dormant_routes/`](archive/dormant_routes/README.md) | isolated dormant routes (`native_original` 25, `native_corners` 26, `#170` continuum flow) and deferred `n4/` & `mssm/` targets |
 | [`coordination/`](coordination/) | `tasks.json` (task registry), `project.json`, validator `manage.py`, reviews |
 | [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log (append only) |
-| [`AGENT_BRIEFING.md`](AGENT_BRIEFING.md) | orientation for new agents and nonspecialists |
+| [`AGENT_BRIEFING.md`](AGENT_BRIEFING.md) | historical orientation from 24 November 2026. For current scores see the [milestone map](n1/milestones/README.md) |
 | [`docs/archive/2026-11-29/`](docs/archive/2026-11-29/README.md), [`2026-12-01/`](docs/archive/2026-12-01/README.md) | PR condensation archive (`archive/pr-N` tags) and dormant-route isolation record (`archive/branch/*` tags) |
 | [`docs/maintenance/`](docs/maintenance/README.md) | repository health view, B08 evidence index, maintenance log |
 | [`docs/results_log.md`](docs/results_log.md) | result summaries formerly in this README |
