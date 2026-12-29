@@ -33,7 +33,9 @@ class FullHyper:
         for x in (self.t, self.adj, self.J):
             if not np.isrealobj(x) or not np.allclose(x+x.swapaxes(-1, -2), 0):
                 raise ValueError("expected real skew generators")
-        self.generators = np.array([block_diag(a, t) for a, t in zip(self.adj, self.t)])
+        self.generators = np.zeros((self.d, self.n, self.n))
+        self.generators[:, :self.d, :self.d] = self.adj
+        self.generators[:, self.d:, self.d:] = self.t
         # Hessian on Phi divided by g, per unit adjoint scalar.
         self.cubic = -1j*np.sqrt(2)*self.t@self.J
 
