@@ -1,0 +1,11 @@
+START ActualGlobalPointWindowSource
+b86064a66896a42de9b241d35ab358ad259fab5d5a01f13b10e13fced4fbe584  XuGap/ActualGlobalPointWindowSource.lean
+'XuGap.ActualUltraPreHilbert.actualNativeWindow_eq_energyWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointWindow_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointWindow_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointWindow_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUltraPreHilbert.actualGlobalPointWindow_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

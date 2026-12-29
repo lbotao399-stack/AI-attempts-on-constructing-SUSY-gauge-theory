@@ -1,0 +1,3 @@
+# Actual global physical temporal window and column source
+
+Five exact supplement modules, 14 separate trust-zero Lean 4.19 standard axiom reports from root replay, and pinned archived original donors. The true compact temporal Fourier support kills high separated energy windows. Exact cut-to-original data identities, the four padded-window rows, finite lower-energy estimates and a summable actual whole-column connector are proved on the same spectrum and original global Schwartz point block. The packet does not prove the upstream physical compact source/point-energy estimates or an actual U1 theorem. The H1.D1 frozen conditional criterion is reviewed separately before any credit change.

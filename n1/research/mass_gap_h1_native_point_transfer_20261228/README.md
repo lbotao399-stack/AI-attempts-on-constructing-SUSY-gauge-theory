@@ -4,6 +4,67 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Finite tests for the angular rows
+
+[FiniteAngularGap](FiniteAngularGap.lean) uses scalar angular integrals
+on the actual sphere. For each of the two displacement flags,
+[CollisionSamples](CollisionSamples.lean) selects ordered pairs from
+the required list whose simple tensors span the others. A span of
+field labels of dimension $r$ needs at most $r^2$ pairs per flag.
+The selection precedes the choice of spectators and angular degree.
+[AngleSamples](AngleSamples.lean) selects independent Cartesian
+monomials on the sphere up to degree $d$ in the unscaled test and
+$d+1$ in the displaced test. [SampleMeasurements](SampleMeasurements.lean)
+proves equivalence to the full list of moments. The estimates are
+still limits for **each** spectator, with the original radial factors.
+
+The covariance tests are finite in a different sense.
+[FiniteRows](FiniteRows.lean) proves that for $n$ independent radial
+germs there exist at most $n$ scalar comparisons and at most $n$
+times beyond any given start. Equality of the summed rows on their
+product is equivalent to the full row law. The comparisons use
+actual transformation parameters, input slots, directions and
+spectator evaluations. They depend on the allowed coefficient
+space, while the times can depend on the radial germs. These
+existence results give no algorithm for locating a privileged grid.
+
+[SampledRows](SampledRows.lean) also derives the moment hypotheses
+from the earlier pole estimates with the exterior orbit assumptions.
+The new entrance uses the moments directly. It retains the local
+identity, the surface errors and the physical normalization.
+
+## Constructing the spin frame from orbit readings
+
+[OrbitFrame](OrbitFrame.lean) gives an equivalence for the existence
+of a frame on some basis. The data are label parity, the charge law
+on the Hilbert space, the three primary transformations and the
+diagonal point measurements in [SpinTables](SpinTables.lean).
+Each measured orbit must have a finite expansion in matrix entries
+and their conjugates. Length and coefficients may depend on the
+field and vector. Compact detection and label coverage are retained.
+[BasisCriterion](BasisCriterion.lean) gives the equivalent criterion
+using spin factorization and countable covers of shear orbits.
+
+Here are the parts that produce a basis of the actual field space.
+
+1. [PairSqueeze](PairSqueeze.lean) isolates an extreme coordinate by
+   a scaled shear. [PairSimple](PairSimple.lean) shows that an
+   invariant subspace meeting a nonzero paired tensor image contains
+   that whole image.
+2. [ColumnMerge](ColumnMerge.lean) uses polarization and the
+   determinant-one identity to combine matrix powers. The resulting
+   polynomial functions are spanned by paired tensor images.
+3. [HullProjection](HullProjection.lean) splits the embedded field
+   space on this span. [PairOrbit](PairOrbit.lean) transfers the
+   spanning statement to the original space. [SelectedSpin](SelectedSpin.lean)
+   selects independent complete copies after separating the two
+   parities. No global finite dimension is used.
+
+[OrbitFrameGap](OrbitFrameGap.lean) chooses a basis by this result.
+The subsequent window and collision measurements must refer to that
+choice. The argument gives neither a unique tensor basis nor a
+transport rule for arbitrary measurements between different windows.
+
 ## One contracted insertion for each closed field
 
 [PartnerGap](PartnerGap.lean) needs a finite-dimensional fit only for

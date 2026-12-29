@@ -22877,6 +22877,36 @@ the corresponding equation insertions remain open. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 29 December 2026 UTC — the measured mixed contact with the gluino shift fixed
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, E12.2. Input
+[1f570e60](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/1f570e6060a155ef025de5c1c61821738b899b94),
+[proof commit ae9f901d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ae9f901d8527e49bf3a83a32a0bf658789156e04).
+
+[Translate the combined equation square](n1/research/overlap_adjoint_20261205/overlap_marked_shift_dec29.md)
+before marking. This isolates the velocity hit, its left derivative
+and the mixed derivative on the shared subtraction, at every rank.
+[The transport estimate](n1/research/overlap_adjoint_20261205/overlap_marked_match_dec29.md)
+keeps the output columns in the terminal count. On fixed positive
+six-run cells, one can keep the original gluino shift and
+[add a corrected equation](n1/research/overlap_adjoint_20261205/overlap_equation_compensation_dec29.md)
+to the clover action with coefficient $d_N(G-2\kappa/q_N)$.
+The individual current contacts are then opposite on the shared
+pair to projected error $O_{t,d}(y^{-1/60})$. This includes
+further measured equation slots. The two-slot plateau determines
+the coefficient in this choice of scheme. Polynomial bounds give
+$G>1/10$ and $2\kappa-G>1/20$.
+
+[The exact checker](n1/research/overlap_adjoint_20261205/check_overlap_equation_compensation_dec29.py)
+passed 67,485 finite assertions with Python in isolated mode
+and warnings as errors. The analytic conclusions use the stated
+adjoint inputs. Shrinking and local measured marks and general
+additional microscopic products are still open here.
+Independent review pending. No grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

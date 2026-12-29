@@ -1,0 +1,21 @@
+START ActualFZFromOriginalWard
+a8582d6820ccedf635e11808bd9d9ade121f2d44f940fbeccce5ed3f47893c2e  XuGap/ActualFZFromOriginalWard.lean
+'XuGap.actualRealCompactAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenOriginalBar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEvenOriginalQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFZ_fromOriginalWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFZFromCommonClasses
+8b317c7f4c41d747e1f75c238afe76dfaad63430cde86292dfb0ee7e743e9e5e  XuGap/ActualFZFromCommonClasses.lean
+'XuGap.actualCommonFZ_chiralRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonFZ_wardRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFZ_fromCommonClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualCommonClassDerivative
+63982696ea7a4e50cd25cbd7c24503a22b673c393bb6fc0b376fbbac13e399e0  XuGap/ActualCommonClassDerivative.lean
+'XuGap.actualCommonClassQ_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonClassBar_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonClassDeriv_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFZAnchorsFromCommonClasses
+b35e05b503719de916f0576265759709203d144cdd126afad43dc4aa8529d0d6  XuGap/ActualFZAnchorsFromCommonClasses.lean
+'XuGap.actualCommonFZ_curl_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRealCompact_integral_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeFZAnchors_fromCommonClasses' depends on axioms: [propext, Classical.choice, Quot.sound]

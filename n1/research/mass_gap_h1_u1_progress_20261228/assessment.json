@@ -4,11 +4,11 @@
   "diagnostic_only": true,
   "systems": {
     "H1": {
-      "graded": 80.5,
-      "graded_exact": "161/2",
-      "closed_atomic_weight": 46,
+      "graded": 81.75,
+      "graded_exact": "327/4",
+      "closed_atomic_weight": 51,
       "atoms": 19,
-      "complete_atoms": 9,
+      "complete_atoms": 10,
       "terminal_complete": false,
       "rows": {
         "A1": {
@@ -667,9 +667,9 @@
             "H1.A1",
             "H1.C2"
           ],
-          "grade": "3/4",
-          "basis": "Native row summation/high transfer checks completed; exact physical point sampler to original row hypothesis remains.",
-          "remaining": "Derive hRows/hWindow/hCost from original point integration and common physical scale.",
+          "grade": "1",
+          "basis": "Exact original Eq.(12)/(13) compact global physical point integral, actual scaled padded rows and true nested cuts, exact temporal Fourier window annihilation for every sample (including vacuum input), continuous polynomial row cost and summable actual whole input column. Root separate trust-zero replay of 14 standard axiom reports and two independent frozen criterion full ACCEPTs; only named A1/C2 original point growth and common physical source remain upstream, no extra hRows/hWindow/hCost or D2 premise. Conditional H1 connector only.",
+          "remaining": "",
           "evidence": [
             {
               "path": "n1/research/mass_gap_h1_native_cone_density_20261228/ActualNativeColumnSummable.lean",
@@ -685,6 +685,46 @@
               "path": "n1/research/mass_gap_20261227/gap_curl_locality_dec27.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "245ece04edc5cc37323482d22c8e54d2e7b28239"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/ActualPaddedWindowTimeZero.lean",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "39a55573e32d6be1f9108770fe3b6b166acf60a5"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/ActualLineConvolutionIntegralZero.lean",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "418d5e60400d536c1f2b0175bdb4957a1d59ed89"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/ActualPaddedWindowFrequencyCutZero.lean",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "7e2e03823bb58c37342138ee7dd9d1a7f09691f9"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/ActualGlobalPointWindowSource.lean",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "9324b8b6146a116b64bd52ead5edee0d94f8c035"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/ActualGlobalPointWindowColumn.lean",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "dbbab6acd955d04f061964565865c3d74ad1a416"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/DONOR_SOURCES.tsv",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "6b36c8962da1d559d83690c279b905b4462af6f0"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/H1-D1-original-criterion-full-connector-scope-945-dec28.md",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "0f04d5b3b4ea060dfc1081841878d74905779566"
+            },
+            {
+              "path": "n1/research/mass_gap_h1_D1_actual_global_temporal_window_20261229/H1-D1-frozen-criterion-independent-full-connector-review-944math-dec28.md",
+              "commit": "d012b8d611c7c9e13b1f6a2535895de16010c45c",
+              "blob_sha": "a683692524fe408a74c948773d98dc6aedc841ba"
             }
           ],
           "open_dependencies": [
@@ -714,9 +754,7 @@
               "blob_sha": "99ba3d9bf1a8070ef3da4e92b5a066a1692bb035"
             }
           ],
-          "open_dependencies": [
-            "H1.D1"
-          ]
+          "open_dependencies": []
         },
         "D3": {
           "id": "D3",
@@ -839,9 +877,7 @@
               "blob_sha": "d41963633822688b6a785254c01c4c995742ae7f"
             }
           ],
-          "open_dependencies": [
-            "H1.D1"
-          ]
+          "open_dependencies": []
         },
         "D5": {
           "id": "D5",
@@ -999,9 +1035,7 @@
               "blob_sha": "7f49e5d45c4f7c01f42992834422fe5cdfa2d257"
             }
           ],
-          "open_dependencies": [
-            "H1.D1"
-          ]
+          "open_dependencies": []
         },
         "E1": {
           "id": "E1",
@@ -1164,7 +1198,6 @@
             "H1.B2",
             "H1.B3",
             "H1.C2",
-            "H1.D1",
             "H1.E1",
             "H1.E2",
             "H1.E3"

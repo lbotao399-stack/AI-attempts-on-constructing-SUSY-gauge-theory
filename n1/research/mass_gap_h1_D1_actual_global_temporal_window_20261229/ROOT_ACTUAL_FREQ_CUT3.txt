@@ -1,0 +1,5 @@
+START ActualPaddedWindowFrequencyCutZero
+6eb58b5dc11ec9ff9b1c029a47204068c64160b0bd8199e5cd48af76e0bbba31  XuGap/ActualPaddedWindowFrequencyCutZero.lean
+'XuGap.actualFrequencyRange_of_compact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPaddedWindowSpatialShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPaddedWindowFrequencyCutZero' depends on axioms: [propext, Classical.choice, Quot.sound]

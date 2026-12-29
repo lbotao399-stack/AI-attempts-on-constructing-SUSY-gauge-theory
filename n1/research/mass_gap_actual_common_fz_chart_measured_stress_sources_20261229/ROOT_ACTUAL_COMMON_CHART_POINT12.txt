@@ -1,0 +1,20 @@
+START ActualFaithfulLabelPoint
+50ae046d403a676811385a4985b1a66f3a4a1bf28f09f21b4d26164cab7c3451  XuGap/ActualFaithfulLabelPoint.lean
+'XuGap.actualFaithfulLabel_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFaithfulLabelVacuum
+2bd7cdf44f1fb6639389ef2098051217b7e909844f71921f7808ba80afd3b631  XuGap/ActualFaithfulLabelVacuum.lean
+'XuGap.actualFaithfulLabel_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualCommonFaithfulChart
+01d0f780da14b31007661ecd21f6c9f8d3dfe9e263405134837958e6605dd615  XuGap/ActualCommonFaithfulChart.lean
+'XuGap.actualCommonFaithfulChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonFaithfulScalarAnchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonFaithful_originalScalar_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonFaithful_originalUnit_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualFaithfulLabelForms
+7a39bb89d3e93941cdf95c66630b11a2480b14fbd22e2771b8d66f6ee3ff251f  XuGap/ActualFaithfulLabelForms.lean
+'XuGap.actualOriginalForm_test_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulLabel_full_read' depends on axioms: [propext, Classical.choice, Quot.sound]

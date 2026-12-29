@@ -1,0 +1,5 @@
+'XuGap.actualTimeAxis_eq_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualAdjacentBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualWindowWave_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPaddedWindowTimeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+c217b7d6659c387bfa89de29c37bf3b09def3458d7d1a746344e642e797736d9  XuGap/ActualPaddedWindowTimeZero.lean

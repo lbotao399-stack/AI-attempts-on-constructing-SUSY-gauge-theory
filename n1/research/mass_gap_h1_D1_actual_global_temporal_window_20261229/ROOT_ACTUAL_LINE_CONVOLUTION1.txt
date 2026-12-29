@@ -1,0 +1,4 @@
+START ActualLineConvolutionIntegralZero
+'XuGap.actualLineConvolution_integral_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0 ActualLineConvolutionIntegralZero
+6df0325a0e522794dd8c32b293ae4db24e7794a52b71b6a992f3d9cce64ea211  XuGap/ActualLineConvolutionIntegralZero.lean
