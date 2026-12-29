@@ -23041,3 +23041,45 @@ the ratio in (3) of the first note are not supplied. No change of
 assessment. Independent review pending.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · Extended multiplets, interacting scalar branches and moving BV backgrounds
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side research in draft
+[#1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262).
+The input is the adjoint half-overlap and its supported measure, with
+the explicit [compact-group extension](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/regulator.md).
+The following statements concern the new candidate theories and the
+source calculus. They do not certify an interacting extended continuum.
+
+* At [45699e9b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/45699e9b),
+  [constrained spin auxiliaries](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_wick.md)
+  retain all sixteen commuting components using a Wick distribution
+  on the incidence space, without a normalized inverse at rank change.
+  [The original finite lattice](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_lattice.md)
+  has a weighted master defect including the completed gauge-ghost row.
+* At [226cf1df](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/226cf1df),
+  the [unpinned adjoint limit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_mass.md)
+  has a signed leading coefficient with power the rank for two real
+  scalars and three times the rank for six with the commutator cubic.
+  In [the light global master identity](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_continuum.md)
+  the moving scalar reference contributes a finite gauge-ghost contact.
+  Its centered version vanishes on the expanding ordinary test class.
+* The [charged eight-ghost theory](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_classical.md)
+  includes full hypermultiplets. [The small-mass formula](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_mass.md)
+  at [fe4e266c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fe4e266c)
+  uses the largest real quotient dimension and the original complementary
+  Pfaffian. The main estimates for review are the
+  [parameter-dependent slices](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_slices.md)
+  and [the balance of the two real Jacobians](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_bound.md).
+  At [2b17141b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2b17141b)
+  the [weak trajectory](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_continuum.md)
+  selects the largest remaining photon rank in a dimension tie. It
+  keeps both microscopic spinor rows in the first limit, including
+  their additional contact and corner terms. The final multiplets
+  are free, on the indicated vacuum mixture.
+
+The tests include the full oriented finite matrices. They are not
+independent verification of the analytic bounds. No change to the
+frozen pure SU(2) ledger. Distinct review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
