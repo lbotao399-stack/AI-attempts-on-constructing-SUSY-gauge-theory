@@ -1,0 +1,149 @@
+{
+  "modules": [
+    {
+      "module": "D4Bridge.LowerTail",
+      "sha256": "2e9c7716809ccfbba22f97bd16bbf763ecb690c836d8869b3e41a2f4ee0cd880",
+      "log_sha256": "a92aee01ec48afc56e1b1e1ddfc1be467e7e3475f9dbc66b48cab59d50522868",
+      "reports": 7
+    },
+    {
+      "module": "D4Bridge.MinorityCost",
+      "sha256": "46313bb7f8b4b065a9b4432a0375911e62ae28ccec6c86e6bc6f20363c763ae4",
+      "log_sha256": "79c110cc5b30f4223d160bd3d2074527899bdd2a3cddfe5310fa9654721df6f7",
+      "reports": 4
+    },
+    {
+      "module": "D4Bridge.MinorityLimit",
+      "sha256": "689b5052f58b9727ea195a7a409a81fdd9a7afa6cbfb92017e42622df67512a5",
+      "log_sha256": "f91c805395e232d459e2e47772ab498fe9300d502c6a83060a02e5a9b50ce546",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.MinorityTest",
+      "sha256": "fc679bd2a0e7bb495f1257504ba579cbe63dfeca1df2a364be4076763b0469f1",
+      "log_sha256": "f98d447c828bca1e3001845454109a01fbd4df06475816f9004c45253c8fb63b",
+      "reports": 1
+    },
+    {
+      "module": "D4Bridge.OptimalBudget",
+      "sha256": "6465f76dd574dd492fc0ff6bd1bed770e357cc9d0eca7324f7ed526239d8e757",
+      "log_sha256": "be78c4826b350d8079bf60d7123d7a7b756d2bc0bc2e120086eeaec68ba3d981",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.PeriodChoice",
+      "sha256": "81d782342ea3bd14ce3ba6c58c0088b342d436306a2fd34690ea2ba373de5da4",
+      "log_sha256": "d2925c57a1e7702704b7d3e89b93a6fa97b7ff40280ba53da1255a9f5668c976",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.PeriodDeficit",
+      "sha256": "c86398c2f7d830441df855593dc1d79182f1b8ce1ac2b9c45b0f797994435759",
+      "log_sha256": "425600fa198b024802f42e9f01672c5b91faa9a181ffb40e0049745ed233061b",
+      "reports": 4
+    },
+    {
+      "module": "D4Bridge.PeriodErrors",
+      "sha256": "312f653c01739885dc8eddaae3030c43f57d00abb139d5c6bfb5fbf3fc0f95d4",
+      "log_sha256": "26ed919f524463644ccb4d762c91905881f4365f46fcaa219b3e78c9b48c8e7a",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.PeriodJoint",
+      "sha256": "0e0e9dff25a5ebf373284a12facc6ab7d00bab071d308db1b453e7160ba24043",
+      "log_sha256": "1d3574c801b7618574ff68584e3136126e45d4ff925bdb1a95c66ad74555a590",
+      "reports": 3
+    },
+    {
+      "module": "D4Bridge.PeriodMark",
+      "sha256": "89c3ffba6ae8dc4832be94e37ebd42fe6686f6b2ffc0ac18c4bf0e68874ab2d5",
+      "log_sha256": "7327c27a2b6da3069223a5fc9a280123ed902a7746dc667d238c57a77ed4e6ca",
+      "reports": 3
+    },
+    {
+      "module": "D4Bridge.PeriodWeights",
+      "sha256": "866072b4f4bf2b049da58f4aed5902c55d246f4bc1befa9180de530efb75940d",
+      "log_sha256": "516c0aa85c416145c7831a7dfa6f91c9b553546a9b33b82cbbff13035f00d079",
+      "reports": 4
+    },
+    {
+      "module": "D4Bridge.RegulatorDiagonal",
+      "sha256": "e3f6428f62f16502b746f2720fdd329d067662fde3def73cfd7a594ebb2c083c",
+      "log_sha256": "57560edf32a2ad9ecee74964d5d389043f307bf6c7cde928a2380bb860d7ab03",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.RegulatorFunctional",
+      "sha256": "ee46e125fbe0441f9a14f05e0038e4084d293684b99614067fb0eeb1f121cc72",
+      "log_sha256": "da4c83010c1df0be4d7e5744df87e49eb3ec345de31ac88602b4dbdd932b12d4",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.RegulatorLaw",
+      "sha256": "75e0fddc9b25d379f5d3d9ce4308ba4b7bef0fed8f3bf147cb33bdcdcc7808c2",
+      "log_sha256": "d5d0aad96e8acbefc3e9373efc9225e6014cc4e2f16a2293dd3f88b7afd7e646",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.RegulatorLift",
+      "sha256": "757630e4461b71a24f0a81c85dcec09857f98ea95b4d947cc7e11829af58330f",
+      "log_sha256": "36c02fef2a08b2accdcf8140e3954d36a957035c778edf9f7bb894bf917b4635",
+      "reports": 1
+    },
+    {
+      "module": "D4Bridge.RegulatorMarks",
+      "sha256": "2daa529781542d40f1b25aed5536768acffc4bfc8b6679f06433643de2f026b7",
+      "log_sha256": "53bf7be81eabda902bd1fc3d64c75189a7770b7756ba4ba3092fa7162b185b16",
+      "reports": 1
+    },
+    {
+      "module": "D4Bridge.RegulatorMoment",
+      "sha256": "47de8a870a0d0ac65e48efb35fb84e176f695318a60f7b3df2011b8efe16eb66",
+      "log_sha256": "4b6d2d69f1b4fc54626b20d30e234b3608e79f84bf541ea5b1454697bf386971",
+      "reports": 1
+    },
+    {
+      "module": "D4Bridge.RegulatorRecord",
+      "sha256": "875fcdf7dfc72e89ba722fbc6616cfec78c7f543dba824849c1f2f02026adead",
+      "log_sha256": "7e9fab2eacb9c5e9b9b5bffb468e9c10078781b1b2b05a475290859feb7d1afc",
+      "reports": 9
+    },
+    {
+      "module": "D4Bridge.RegulatorRows",
+      "sha256": "942527ffe2c8d4e2ab4419ebfee3ac15dc1c9932d9ba71dc5682b2178da843cb",
+      "log_sha256": "02f355fb65b25571fd6f651da61977f8102571b49681ff0dbb82174442bf6b2f",
+      "reports": 1
+    },
+    {
+      "module": "D4Bridge.RegulatorSupport",
+      "sha256": "1fecd2b9526d66104616562e3c078c1522f776c8a50c206876070b4cad643a7d",
+      "log_sha256": "ee1f92f7e2f7d90821b1680576f643414cda0da517bb0d2b528128b066660b9f",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.RegulatorTails",
+      "sha256": "0974477af14d96ca1c6afe384337e376d65759f3af83dcd939330e440a861de7",
+      "log_sha256": "cd433bbf703479c66a5a879253a5a1defbe7b68c78f57f3f1331762a13833bca",
+      "reports": 2
+    },
+    {
+      "module": "D4Bridge.RescaledProbe",
+      "sha256": "2a7356f746101c7e7a6db21bcc1097d6e2295e30481f5da9cfd850863dcca997",
+      "log_sha256": "7cbd126b957a3ecfdf8e029bf76dbc72a47108baeab576cbc285e97a2718ce26",
+      "reports": 3
+    },
+    {
+      "module": "D4Bridge.SeparateCutoffs",
+      "sha256": "a203668c41be10d4f62d9deb44be353fbc1feaad79ca1b2738f3ec9feb81f7fe",
+      "log_sha256": "fac8513039bf9dbab0dd0b3d072dfd9d21ac6c7f18179153afb1063b5adc3820",
+      "reports": 3
+    },
+    {
+      "module": "D4Bridge.SharedBudget",
+      "sha256": "5a53ccb59c24435ae65ddb8da6ff977b5aefff5b61f045d6b3e9c1889f08a664",
+      "log_sha256": "0f2c23073f172a25f0f1af28424f49c49abd0288ec7cf968a73fef6eead4999e",
+      "reports": 3
+    }
+  ],
+  "reports": 66
+}

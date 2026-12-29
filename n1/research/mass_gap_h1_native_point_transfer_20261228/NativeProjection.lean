@@ -1,4 +1,5 @@
 import D4Bridge.MeasuredStress
+import XuGap
 import LocalBounds.DualTensor
 
 /-! The native trace contracts slots one and three. The fixed projection uses

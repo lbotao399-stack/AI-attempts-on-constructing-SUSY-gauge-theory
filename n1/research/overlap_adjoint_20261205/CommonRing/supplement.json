@@ -1,0 +1,3326 @@
+{
+  "D4Bridge.FaithfulAnchors": {
+    "imports": [
+      "D4Bridge.FaithfulSamples",
+      "XuGap.ActualFaithfulScalarLabelAnchors",
+      "XuGap.PointFirst",
+      "XuGap.IdentitySmear",
+      "XuGap.ChartTrajectory"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FaithfulAnchors.lean",
+    "prints": 4,
+    "sha256": "acdcf10ab55bea58bf1975ba4613c8685a9220da4970e8b649bf4f381d55c9cd"
+  },
+  "D4Bridge.FaithfulSamples": {
+    "imports": [
+      "D4Bridge.ChartNames",
+      "XuGap.ActualFaithfulLabelPoint"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/FaithfulSamples.lean",
+    "prints": 2,
+    "sha256": "5529fdb8c856c6f92fa79d8a33cbc0d696670b3fa1fd3a057ca352cc08c1ebdc"
+  },
+  "D4Bridge.PointAction": {
+    "imports": [
+      "D4Bridge.PointLabels"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/PointAction.lean",
+    "prints": 4,
+    "sha256": "92ceb24152916b2515e46465ac7a0228e972aa69827e76c3e2994bb70ac6a757"
+  },
+  "D4Bridge.ScalarColumn": {
+    "imports": [
+      "XuGap.PhysicalQuartic",
+      "XuGap.PointPolar"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ScalarColumn.lean",
+    "prints": 2,
+    "sha256": "16b90b8fab83e812940ed32bd2dee071fe786ebdfaa34438f1df394a39a458bc"
+  },
+  "D4Bridge.ScalarMotion": {
+    "imports": [
+      "D4Bridge.ScalarColumn",
+      "D4Bridge.StationaryZero"
+    ],
+    "path": "n1/research/mass_gap_h1_native_point_transfer_20261228/ScalarMotion.lean",
+    "prints": 2,
+    "sha256": "a60316663329ef67697b6f0c9a94644706fd6e36812335669ffbf61fc2a765ab"
+  },
+  "XuGap.ActualCommonParityProject": {
+    "imports": [
+      "XuGap.ActualTaggedCommonEquiv"
+    ],
+    "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualCommonParityProject.lean",
+    "prints": 6,
+    "sha256": "9178569d112bf55a9f3cee5e0597b0d4744b5e620256d91be6ff2a3fbf4b2be6"
+  },
+  "XuGap.ActualCommonRNChargeRoster": {
+    "imports": [
+      "XuGap.ActualCommonRNDiagonalChargeAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNChargeRoster.lean",
+    "prints": 3,
+    "sha256": "a53d2eae685edcfb089856d24bf7f59fcfc12c1c8b34a0ef9c47caf1ba6e33ab"
+  },
+  "XuGap.ActualCommonRNContinuumFields": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldRegister",
+      "XuGap.ActualCommonRNLocalityClosure",
+      "XuGap.ActualCommonRNSuperalgebra",
+      "XuGap.ContinuumDomain"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNContinuumFields.lean",
+    "prints": 2,
+    "sha256": "1c35a41fb02bde211194d4406bfcb2c8a44782e045357e443d8e5aa2b63b853b"
+  },
+  "XuGap.ActualCommonRNCoreFieldAssembly": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldAssembly",
+      "XuGap.FieldClosure"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNCoreFieldAssembly.lean",
+    "prints": 2,
+    "sha256": "2d839d5ab03963f368ecf045ed1515d97bc7e2b5e45b0464224bb865d3a82581"
+  },
+  "XuGap.ActualCommonRNDiagonalChargeAssembly": {
+    "imports": [
+      "XuGap.ActualCommonRNCoreFieldAssembly",
+      "XuGap.Superalgebra"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNDiagonalChargeAssembly.lean",
+    "prints": 4,
+    "sha256": "26cf796ef07fe62934f4a1e5486f773bbaa6967c855d605349fd614f71163559"
+  },
+  "XuGap.ActualCommonRNFieldAssembly": {
+    "imports": [
+      "XuGap.RowAssembly",
+      "XuGap.PointForm"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNFieldAssembly.lean",
+    "prints": 3,
+    "sha256": "db7ab58803f42bc86cdf905bc23a6288707e63e867917845edb29f95cff1a763"
+  },
+  "XuGap.ActualCommonRNFieldEquivariance": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldRegister",
+      "XuGap.TranslationWaves",
+      "XuGap.ContinuumSector"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNFieldEquivariance.lean",
+    "prints": 2,
+    "sha256": "4ece320adab17199b473d191162b52a3e459ab6702299007d5d8b714d54e8e51"
+  },
+  "XuGap.ActualCommonRNFieldGraphBound": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNFieldGraphBound.lean",
+    "prints": 2,
+    "sha256": "c0da46a86a92fa96e6dbd0b5d0320225b33e5be038e7effa04bf870369b5ddf8"
+  },
+  "XuGap.ActualCommonRNFieldPointSample": {
+    "imports": [
+      "XuGap.ActualCommonRNPointRectangle",
+      "XuGap.ActualCommonRNCoreFieldAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNFieldPointSample.lean",
+    "prints": 1,
+    "sha256": "666ef7b16977fb03a07aa25fd8c30f7f859b114e48d02860b50c7e84f59caf74"
+  },
+  "XuGap.ActualCommonRNFieldRegister": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldPointSample",
+      "XuGap.ActualCommonRNFieldGraphBound",
+      "XuGap.ActualCommonRNGradingAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNFieldRegister.lean",
+    "prints": 3,
+    "sha256": "9c7119cc54c182a10a81dc0a4668444ab2bfb326eeb58f75939299fe8e755a79"
+  },
+  "XuGap.ActualCommonRNGradingAssembly": {
+    "imports": [
+      "XuGap.ActualCommonRNCoreFieldAssembly",
+      "XuGap.GradedNet"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNGradingAssembly.lean",
+    "prints": 3,
+    "sha256": "0cb4598c34266e0a62fd84a862a315c12add17aa5ca5dfb1ca251aeb428d1084"
+  },
+  "XuGap.ActualCommonRNLocalityClosure": {
+    "imports": [
+      "XuGap.ActualCommonRNFieldGraphBound"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNLocalityClosure.lean",
+    "prints": 2,
+    "sha256": "ca7dba197ea4eaa7357d7ce96705f82b3c2893637e0a9602e0591e2e88951858"
+  },
+  "XuGap.ActualCommonRNLorentzFieldEquivariance": {
+    "imports": [
+      "XuGap.ActualCommonRNLorentzGraphBound",
+      "XuGap.ActualCommonRNFieldRegister"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNLorentzFieldEquivariance.lean",
+    "prints": 1,
+    "sha256": "d333df2cceebf365c7da8dc387382947a639e16789d52799cecf80255b5ebcc1"
+  },
+  "XuGap.ActualCommonRNLorentzGraphBound": {
+    "imports": [
+      "XuGap.ActualCommonRNLocalityClosure",
+      "XuGap.ContinuumSector"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNLorentzGraphBound.lean",
+    "prints": 2,
+    "sha256": "9dbf9d1f114b106c40d0b84454d58d98434aeb0bb5cdba1ffaff983c136d8d50"
+  },
+  "XuGap.ActualCommonRNMomentumRegister": {
+    "imports": [
+      "XuGap.ActualCommonRNChargeRoster",
+      "XuGap.FourGenerators"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNMomentumRegister.lean",
+    "prints": 3,
+    "sha256": "e097a0206f637c9810c5e7ff33884f526f912e3096a718b0d756ddcee32f350c"
+  },
+  "XuGap.ActualCommonRNPointAssemblySeries": {
+    "imports": [
+      "XuGap.PointForm",
+      "XuGap.RowAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNPointAssemblySeries.lean",
+    "prints": 3,
+    "sha256": "0874e4b571ddf00616de379685540e0e97a7adebd8d97a6b0a5abbd1444c659a"
+  },
+  "XuGap.ActualCommonRNPointFormAssembly": {
+    "imports": [
+      "XuGap.ActualCommonRNPointAssemblySeries"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNPointFormAssembly.lean",
+    "prints": 2,
+    "sha256": "3f8a698779992686f57b99d199df2c903b2f4e4768fec14f8a80eb2c422be8b6"
+  },
+  "XuGap.ActualCommonRNPointNonzeroSmear": {
+    "imports": [
+      "XuGap.ActualDiagonalPointBandBounds",
+      "XuGap.ActualDiagonalCompactEquality"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_short_slab_detection_dec29/ActualCommonRNPointNonzeroSmear.lean",
+    "prints": 1,
+    "sha256": "8a86b98f384247cd7d52b7fff401bcb8b5100729b78efee586a10aa84f8a3e3b"
+  },
+  "XuGap.ActualCommonRNPointRectangle": {
+    "imports": [
+      "XuGap.ActualCommonRNPointFormAssembly"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNPointRectangle.lean",
+    "prints": 2,
+    "sha256": "67287755f693c8332c866d5fdd6e8b0f20de9294ef511f19f15a7cb88c45eb1e"
+  },
+  "XuGap.ActualCommonRNSelectedBare": {
+    "imports": [
+      "XuGap.ActualCommonRNContinuumFields",
+      "XuGap.ActualCommonRNMomentumRegister",
+      "XuGap.ActualCommonRNFieldEquivariance",
+      "XuGap.ActualCommonRNLorentzFieldEquivariance",
+      "XuGap.ActualPrimaryBareFiber",
+      "XuGap.ActualCommonRNPointNonzeroSmear"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNSelectedBare.lean",
+    "prints": 2,
+    "sha256": "7b993bf9cc6ab6b44b307a75752976dcd9099b8dcb4dfb3d45da8975af6717d6"
+  },
+  "XuGap.ActualCommonRNSelectedGood": {
+    "imports": [
+      "XuGap.ActualCommonRNSelectedBare"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_selected_typed_sector_dec29/ActualCommonRNSelectedGood.lean",
+    "prints": 1,
+    "sha256": "4c9ebf4431818285bd47b025e1cf19bc16147b026fc4b94c566578820eb60594"
+  },
+  "XuGap.ActualCommonRNSuperalgebra": {
+    "imports": [
+      "XuGap.ActualCommonRNChargeRoster"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29/ActualCommonRNSuperalgebra.lean",
+    "prints": 1,
+    "sha256": "3d7cc184546eb8106e814bd3ba74f3ff360304dd9a9c03575578af618fc3ffda"
+  },
+  "XuGap.ActualCommonRNU18Carrier": {
+    "imports": [
+      "XuGap.ActualCommonRNSelectedGood",
+      "XuGap.NativePairActualSelectedScalarLimit947"
+    ],
+    "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ActualCommonRNU18Carrier.lean",
+    "prints": 5,
+    "sha256": "c2d1fda5fc22e645fd514cad15aaebad791c3c469f2e4e10e78ea561d27a0722"
+  },
+  "XuGap.ActualCommonRNU18Registry": {
+    "imports": [
+      "XuGap.ActualCommonRNU18Carrier"
+    ],
+    "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ActualCommonRNU18Registry.lean",
+    "prints": 5,
+    "sha256": "5fe32296ed266884b21939a3d8b61ae96e2d593f9fa0d2777c70a69bc11cd632"
+  },
+  "XuGap.ActualCompactTestDetection": {
+    "imports": [
+      "XuGap.ActualTestShift",
+      "XuGap.OffsetTransfer"
+    ],
+    "path": "n1/research/mass_gap_h1_C2_actual_point_uniform_powers_20261228/ActualCompactTestDetection.lean",
+    "prints": 1,
+    "sha256": "b8c0e5329134e41161b946d957c1fbd168b2e9264b5834e2b907320a008cb4a8"
+  },
+  "XuGap.ActualDiagonalCompactEquality": {
+    "imports": [
+      "XuGap.ActualCompactTestDetection"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalCompactEquality.lean",
+    "prints": 1,
+    "sha256": "bc4ca15b78bfa64892d136d6ec458e14e5ab55b73b249d3bf73a6a355e3618ba"
+  },
+  "XuGap.ActualDiagonalPointBandBounds": {
+    "imports": [
+      "XuGap.ActualDiagonalPointBandCentral"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointBandBounds.lean",
+    "prints": 3,
+    "sha256": "8dd3eb6478368ff362cc73a75310fd7b3d30a542d64b37a43529d2aab45242d5"
+  },
+  "XuGap.ActualDiagonalPointBandCentral": {
+    "imports": [
+      "XuGap.ActualDiagonalPointBandCorner"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointBandCentral.lean",
+    "prints": 1,
+    "sha256": "a9c611796b552dff8a7e39e1729c6d621b8f69faf6948fdd64db1b4c5770a9a2"
+  },
+  "XuGap.ActualDiagonalPointBandCorner": {
+    "imports": [
+      "XuGap.ActualDiagonalPointTranslationGraph",
+      "XuGap.ActualDiagonalPointSingleBand"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointBandCorner.lean",
+    "prints": 2,
+    "sha256": "7b4337ae3d909962e715dfff1110374e90e26509c8dfb04fcdf9c86ff8813745"
+  },
+  "XuGap.ActualDiagonalPointFromGraph": {
+    "imports": [
+      "XuGap.ActualDiagonalPointGraphDetect",
+      "XuGap.RealCutoff"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointFromGraph.lean",
+    "prints": 1,
+    "sha256": "7f4a5a527665cc935a21286452273ea6c6c8e03189a9f865c51f60e76fff9380"
+  },
+  "XuGap.ActualDiagonalPointGraphDetect": {
+    "imports": [
+      "XuGap.ActualDiagonalPointGraphTest",
+      "XuGap.ActualDiagonalCompactEquality",
+      "XuGap.ActualPresectorPointCovariance"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointGraphDetect.lean",
+    "prints": 1,
+    "sha256": "1b9ff836f6f19cf5a8ec58398390da5c854c0e922f0aa1bfeb4570cb354887c9"
+  },
+  "XuGap.ActualDiagonalPointGraphTest": {
+    "imports": [
+      "XuGap.ActualSectorsWordComm"
+    ],
+    "path": "n1/research/overlap_adjoint_20261205/CommonRing/XuGap/ActualDiagonalPointGraphTest.lean",
+    "prints": 1,
+    "sha256": "ed5f54b727a98580426ad6f13ed32779a0af028b3a47031264ffbadd9b25ece4"
+  },
+  "XuGap.ActualDiagonalPointSingleBand": {
+    "imports": [
+      "XuGap.ContinuumDomain"
+    ],
+    "path": "n1/research/overlap_adjoint_20261205/CommonRing/XuGap/ActualDiagonalPointSingleBand.lean",
+    "prints": 1,
+    "sha256": "ece835da0b60d469cb9939f304cfb5a45b011158b57139cd980b986b4acd1175"
+  },
+  "XuGap.ActualDiagonalPointTranslationGraph": {
+    "imports": [
+      "XuGap.ActualDiagonalPointFromGraph",
+      "XuGap.ActualSectorsSameRead"
+    ],
+    "path": "n1/research/mass_gap_u10_actual_common_central_diagonal_20261229/ActualDiagonalPointTranslationGraph.lean",
+    "prints": 1,
+    "sha256": "5fc28f46993a9a22208fbc1d41a6b7ef99a399c14b2496370913a77328c52fef"
+  },
+  "XuGap.ActualFZAnchorsFromCommonClasses": {
+    "imports": [
+      "XuGap.ActualFZFromCommonClasses",
+      "XuGap.ActualCommonClassDerivative",
+      "XuGap.ActualFreeFZLabelAnchors"
+    ],
+    "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFZAnchorsFromCommonClasses.lean",
+    "prints": 3,
+    "sha256": "b35e05b503719de916f0576265759709203d144cdd126afad43dc4aa8529d0d6"
+  },
+  "XuGap.ActualFZFromCommonClasses": {
+    "imports": [
+      "XuGap.ActualFZFromOriginalWard"
+    ],
+    "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFZFromCommonClasses.lean",
+    "prints": 3,
+    "sha256": "8b317c7f4c41d747e1f75c238afe76dfaad63430cde86292dfb0ee7e743e9e5e"
+  },
+  "XuGap.ActualFaithfulLabelForms": {
+    "imports": [
+      "XuGap.ActualFaithfulLabelPoint",
+      "XuGap.ActualCompactTestDetection"
+    ],
+    "path": "n1/research/mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualFaithfulLabelForms.lean",
+    "prints": 3,
+    "sha256": "7a39bb89d3e93941cdf95c66630b11a2480b14fbd22e2771b8d66f6ee3ff251f"
+  },
+  "XuGap.ActualFaithfulScalarAnchors": {
+    "imports": [
+      "XuGap.ActualFaithfulChart"
+    ],
+    "path": "n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229/ActualFaithfulScalarAnchors.lean",
+    "prints": 5,
+    "sha256": "6a7bc548953fa000b26d0eeffa2bfa2d0f3eae20d2ce151f72bab3a1bf4d0f5a"
+  },
+  "XuGap.ActualFaithfulScalarLabelAnchors": {
+    "imports": [
+      "XuGap.ActualFaithfulScalarAnchors"
+    ],
+    "path": "n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229/ActualFaithfulScalarLabelAnchors.lean",
+    "prints": 1,
+    "sha256": "2e3b7997f6572e9b6edf392e6b61a30009951d879ea9f7682b95934b495501d8"
+  },
+  "XuGap.ActualFiniteTimeSymbol": {
+    "imports": [
+      "XuGap.ActualReadSmoothGraph",
+      "XuGap.ContinuumDomain"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualFiniteTimeSymbol.lean",
+    "prints": 5,
+    "sha256": "6de50396f076a5d373841de43c1810ad49dd48307e8897e829fdb736531811fb"
+  },
+  "XuGap.ActualFreeFZLabelAnchors": {
+    "imports": [
+      "XuGap.ActualFreeFZAnchors"
+    ],
+    "path": "n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229/ActualFreeFZLabelAnchors.lean",
+    "prints": 1,
+    "sha256": "2aed609734f8d9f5a1bbcf0ec6c589f015d3cdeb47ef5323c1932babf6a931b1"
+  },
+  "XuGap.ActualGeneratedTranslate": {
+    "imports": [
+      "XuGap.ActualReadSmoothGraph",
+      "XuGap.CoreShift"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGeneratedTranslate.lean",
+    "prints": 2,
+    "sha256": "4a6d97e1747909707986993a7c3d9f2ba06537f59b0a715a2b303ddf36d882d7"
+  },
+  "XuGap.ActualGraphCyclicFromAtoms": {
+    "imports": [
+      "XuGap.ActualGraphPlateauWords",
+      "XuGap.ActualGraphCyclicFromRegularization"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphCyclicFromAtoms.lean",
+    "prints": 1,
+    "sha256": "06777b0f4f85bfd6d950689aa0a8bac867a7e7800734db5c910c2c3f95811eba"
+  },
+  "XuGap.ActualGraphCyclicFromRegularization": {
+    "imports": [
+      "XuGap.ContinuumDomain",
+      "XuGap.RealCutoff"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphCyclicFromRegularization.lean",
+    "prints": 1,
+    "sha256": "85c8179de6ba16709123ca6688a5abe48f1c79f0f105f65f3c199f2f666952c0"
+  },
+  "XuGap.ActualGraphPlateau": {
+    "imports": [
+      "XuGap.ActualReadSmoothGraph",
+      "XuGap.RealCutoff",
+      "XuGap.TimeShell"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphPlateau.lean",
+    "prints": 8,
+    "sha256": "778cab4dffa0e1f220f1427337c2e9a2ad6a57760aa304ad1d3e76d2b56b68d3"
+  },
+  "XuGap.ActualGraphPlateauWords": {
+    "imports": [
+      "XuGap.ActualGeneratedTranslate",
+      "XuGap.ActualGraphRiemannRead"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphPlateauWords.lean",
+    "prints": 2,
+    "sha256": "6dcba938f4f39b94e3431b6d1ecf1245ffb13bfdb4b8977ee46ef0a07759e49e"
+  },
+  "XuGap.ActualGraphRiemannRead": {
+    "imports": [
+      "XuGap.ActualGraphRiemannSymbol"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphRiemannRead.lean",
+    "prints": 1,
+    "sha256": "5876d685fea0361e415d207698ca29323b0bbf51cd9a11dc53f3f697cf660aff"
+  },
+  "XuGap.ActualGraphRiemannSymbol": {
+    "imports": [
+      "XuGap.ActualGraphPlateau",
+      "XuGap.ActualRiemannSymbolLimit"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphRiemannSymbol.lean",
+    "prints": 4,
+    "sha256": "09ed0a4fc99eab3b10fa17adbde28fc1f899d78476eb38170ec86dc7b7e25b2d"
+  },
+  "XuGap.ActualJointMeasureCharacters": {
+    "imports": [
+      "XuGap.MomentumMesh"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualJointMeasureCharacters.lean",
+    "prints": 5,
+    "sha256": "6b692c0abcee08f2f39b04533ced9a70babaaf8ab92ab4d1a5b07549fb9c9b9d"
+  },
+  "XuGap.ActualLorentzActionFromPoincare": {
+    "imports": [
+      "XuGap.ActualSpectralReadMotion",
+      "XuGap.LorentzDomain"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualLorentzActionFromPoincare.lean",
+    "prints": 2,
+    "sha256": "2c798835d1a8701ba306d5741d5cb40d50854b5422a95cef9a0ce84ff3addf0c"
+  },
+  "XuGap.ActualMagneticGraphBound": {
+    "imports": [
+      "XuGap.ActualMagneticKernelMoment"
+    ],
+    "path": "n1/research/mass_gap_native_graph_projection_20261228/ActualMagneticGraphBound.lean",
+    "prints": 5,
+    "sha256": "24d06fe3ace3e23544dd892770eb688b64afef1f7630158913fa766f820326e7"
+  },
+  "XuGap.ActualMagneticGraphClosure": {
+    "imports": [
+      "XuGap.ActualMagneticGraphInverse",
+      "XuGap.ActualMagneticGraphProjector",
+      "XuGap.ActualMagneticGraphBound"
+    ],
+    "path": "n1/research/mass_gap_native_graph_projection_20261228/ActualMagneticGraphClosure.lean",
+    "prints": 1,
+    "sha256": "6013b64b0918a04ded70c4e6987f0fc6121213f01910a46340741ba5377ba1bf"
+  },
+  "XuGap.ActualMagneticGraphInverse": {
+    "imports": [
+      "XuGap.ActualMagneticWeightedSign"
+    ],
+    "path": "n1/research/mass_gap_native_graph_projection_20261228/ActualMagneticGraphInverse.lean",
+    "prints": 7,
+    "sha256": "2383ceb6addcc53580d2a3be672b3182abeed8fb2616dcf53a8cbe38525f0284"
+  },
+  "XuGap.ActualMagneticGraphProjector": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_graph_projection_20261228/ActualMagneticGraphProjector.lean",
+    "prints": 5,
+    "sha256": "5e4c6b42f3ddb50639b4e0c63e7248520f2b87923852499e7208af2e12173cf2"
+  },
+  "XuGap.ActualMagneticGraphSeries": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_band_pair_20261228/ActualMagneticGraphSeries.lean",
+    "prints": 4,
+    "sha256": "bfdcc561e3dc5719ca51a38dcfb5b48320832dd7ccc5fc43a4956b2635dc18ce"
+  },
+  "XuGap.ActualMagneticGroupedDefect": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_path_defect_20261228/ActualMagneticGroupedDefect.lean",
+    "prints": 4,
+    "sha256": "56c37f7044125024044ed39a86c9bdb8627a828c3e88a1794746639158e2c207"
+  },
+  "XuGap.ActualMagneticKernelMoment": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_band_pair_20261228/ActualMagneticKernelMoment.lean",
+    "prints": 3,
+    "sha256": "e54676254c2645b000d1cc6623130a73432aae1f1e52476750c5a09a72b00cee"
+  },
+  "XuGap.ActualMagneticPathTransport": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_path_defect_20261228/ActualMagneticPathTransport.lean",
+    "prints": 21,
+    "sha256": "bb6a183e57a07a6593733e2425391502a9e0600e6e4fda0ec19a3f3f1a3f7c7f"
+  },
+  "XuGap.ActualMagneticSignMatrix": {
+    "imports": [
+      "XuGap.ActualMagneticSignScalar",
+      "XuGap.ActualMagneticWeightedSign"
+    ],
+    "path": "n1/research/mass_gap_native_sign_series_20261228/ActualMagneticSignMatrix.lean",
+    "prints": 6,
+    "sha256": "55dc3fa87fc9e829af182403a300fee9230442e6ce4438359d5628e6d8da9a7e"
+  },
+  "XuGap.ActualMagneticSignScalar": {
+    "imports": [
+      "XuGap.ActualMagneticGraphSeries"
+    ],
+    "path": "n1/research/mass_gap_native_sign_series_20261228/ActualMagneticSignScalar.lean",
+    "prints": 11,
+    "sha256": "9d6682f2aa9e8c9f67ca000db7bd1bc1fc2d98c6ad52615ed7e09a9d0dae4d9c"
+  },
+  "XuGap.ActualMagneticStripMoments": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_strip_convolution_20261228/ActualMagneticStripMoments.lean",
+    "prints": 6,
+    "sha256": "d0f3de6015e791c059ee4034a67bc8f85c1eb40b121f59ad8e46b7a14ddd1deb"
+  },
+  "XuGap.ActualMagneticTransportedConvolution": {
+    "imports": [
+      "XuGap.ActualMagneticGroupedDefect"
+    ],
+    "path": "n1/research/mass_gap_native_strip_convolution_20261228/ActualMagneticTransportedConvolution.lean",
+    "prints": 6,
+    "sha256": "6f364a03b41ef0a1c5ec175baca597d9ea28d81c6bb8353f70aa08ec2ff60455"
+  },
+  "XuGap.ActualMagneticWeightedSign": {
+    "imports": [
+      "XuGap.ActualMagneticKernelMoment",
+      "XuGap.ActualMagneticGraphSeries"
+    ],
+    "path": "n1/research/mass_gap_native_sign_series_20261228/ActualMagneticWeightedSign.lean",
+    "prints": 6,
+    "sha256": "7cbe5c25b0659fd99cdbff11f1ecf1b5fbfe61492f85d805184d555ef33aba66"
+  },
+  "XuGap.ActualNativeActualContour": {
+    "imports": [
+      "XuGap.ActualNativeTorusLift"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeActualContour.lean",
+    "prints": 12,
+    "sha256": "f55cc17a02e02a445ade96d6e4402bd56476cc0ceda045318c27d0d2e807d9f7"
+  },
+  "XuGap.ActualNativeAdjointEnergy": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeAdjointEnergy.lean",
+    "prints": 1,
+    "sha256": "0ee0405bbda2c2512e2de3b70d7e8024125c2183561d31971276e281dabc72e3"
+  },
+  "XuGap.ActualNativeAwaySlice": {
+    "imports": [
+      "XuGap.ActualNativeComplexAway",
+      "XuGap.ActualNativeComplexHolomorphic",
+      "XuGap.ActualNativeCenteredReduction"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeAwaySlice.lean",
+    "prints": 7,
+    "sha256": "c0c08965751dacfe9330813d5a68a9fda0bf893ccef829a4baff632a54b05df7"
+  },
+  "XuGap.ActualNativeAwayVariation": {
+    "imports": [
+      "XuGap.ActualNativeAwaySlice",
+      "XuGap.ActualNativeStripSeparation",
+      "XuGap.ActualNativeGraphScalar"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeAwayVariation.lean",
+    "prints": 6,
+    "sha256": "5df0035568535b405c8d8ed2201f6728fc50c0aa09b770c5812d9d318ba8633c"
+  },
+  "XuGap.ActualNativeAxisOrder": {
+    "imports": [
+      "XuGap.ActualMagneticPathTransport",
+      "XuGap.ActualNativeTorusWeight"
+    ],
+    "path": "n1/research/mass_gap_native_signed_axis_path_20261228/ActualNativeAxisOrder.lean",
+    "prints": 10,
+    "sha256": "df08f7859de920e7ce252254cd7310b3501ab86d09f099f9c1fdcf28337d757b"
+  },
+  "XuGap.ActualNativeBandCoefficient": {
+    "imports": [
+      "XuGap.ActualNativeBandHaar",
+      "XuGap.ActualNativeHaarWeights",
+      "XuGap.ActualNativeTorusMoments"
+    ],
+    "path": "n1/research/mass_gap_native_operator_moments_20261228/ActualNativeBandCoefficient.lean",
+    "prints": 4,
+    "sha256": "05f199fe1c3ae25a02fbcc7af3440967e98262642d19da6750f7929899ed0a15"
+  },
+  "XuGap.ActualNativeBandHaar": {
+    "imports": [
+      "XuGap.ActualNativeGlobalOperator",
+      "XuGap.ActualNativeActualContour"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeBandHaar.lean",
+    "prints": 5,
+    "sha256": "f6fdad962f7895f608d8f8c83b6e35e456a90ac0db02ad0b6cf7e01b610579e5"
+  },
+  "XuGap.ActualNativeBandInvolution": {
+    "imports": [
+      "XuGap.ActualNativeGamma5",
+      "XuGap.NativeSmoothBandSpin947",
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeBandInvolution.lean",
+    "prints": 7,
+    "sha256": "0003bab061cacaa35443bf67cb3e8d738018915813386e9787aa47e24bbc392e"
+  },
+  "XuGap.ActualNativeBandKernel": {
+    "imports": [
+      "XuGap.ActualNativeBandCoefficient"
+    ],
+    "path": "n1/research/mass_gap_native_operator_moments_20261228/ActualNativeBandKernel.lean",
+    "prints": 7,
+    "sha256": "10c8bb42e56d858c8d753a9d8e0f20e8f3b9c04844ba2165f3596badedc269f0"
+  },
+  "XuGap.ActualNativeBandOperatorMoments": {
+    "imports": [
+      "XuGap.ActualNativeBandKernel"
+    ],
+    "path": "n1/research/mass_gap_native_operator_moments_20261228/ActualNativeBandOperatorMoments.lean",
+    "prints": 6,
+    "sha256": "fde42ac1acd07408fde5ae24f77daca62195f8998aa685729b6dcb97800f592b"
+  },
+  "XuGap.ActualNativeBandPatchEnergy": {
+    "imports": [
+      "XuGap.ActualNativeSignPerturb",
+      "XuGap.ActualNativeBandPerturb",
+      "XuGap.ActualNativeHalfOverlapComparator",
+      "XuGap.ActualNativeSignSchur"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sign_band_perturbation_20261228/ActualNativeBandPatchEnergy.lean",
+    "prints": 1,
+    "sha256": "70b74c58cf74958482eb7c0ec57ea187add950267cf282496576641132125b91"
+  },
+  "XuGap.ActualNativeBandPerturb": {
+    "imports": [
+      "XuGap.ActualNativeHalfOverlapComparator",
+      "XuGap.ActualNativeSignSchur"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sign_band_perturbation_20261228/ActualNativeBandPerturb.lean",
+    "prints": 2,
+    "sha256": "3a75c36f1d6b7fe72d961a0b24e3a6025d9939feb3a08594edfbc09e03500897"
+  },
+  "XuGap.ActualNativeBandQHermitian": {
+    "imports": [
+      "XuGap.ActualNativeBandSignHaar"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeBandQHermitian.lean",
+    "prints": 3,
+    "sha256": "632a65100c1d45135b07adb7e224e7fe50952033ee199525df34562143351fa0"
+  },
+  "XuGap.ActualNativeBandQReality": {
+    "imports": [
+      "XuGap.ActualNativeBandSpinReality",
+      "XuGap.ActualNativeHaarReality"
+    ],
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeBandQReality.lean",
+    "prints": 3,
+    "sha256": "b710648315f8b70f25800112f44d4f36e7e1cdc79f24ca550c3813fc85942235"
+  },
+  "XuGap.ActualNativeBandSignConvolution": {
+    "imports": [
+      "XuGap.ActualNativeBandSignHaar"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeBandSignConvolution.lean",
+    "prints": 6,
+    "sha256": "cabbbd24fe4dd2542fd50bcc8258e75fed8c09d8fb8a17a3d5fe36671fbc1b9b"
+  },
+  "XuGap.ActualNativeBandSignHaar": {
+    "imports": [
+      "XuGap.ActualNativeBandInvolution",
+      "XuGap.ActualNativeBandOperatorMoments",
+      "XuGap.ActualNativeHaarMatrix",
+      "XuGap.ActualNativeHaarReality"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeBandSignHaar.lean",
+    "prints": 7,
+    "sha256": "54f926aadceaef1d3b8139477064376e7688d921bcbdd66ae436db1b7c9c8c71"
+  },
+  "XuGap.ActualNativeBandSignWeight": {
+    "imports": [
+      "XuGap.ActualNativeBandSignConvolution"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeBandSignWeight.lean",
+    "prints": 1,
+    "sha256": "db09477a5550b8b31980fcdf9798dd4f4424d448b01a3800365e2ff1196ee384"
+  },
+  "XuGap.ActualNativeBandSpinReality": {
+    "imports": [
+      "XuGap.ActualNativeBandSignHaar",
+      "XuGap.NativeBandNegation947"
+    ],
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeBandSpinReality.lean",
+    "prints": 12,
+    "sha256": "ad73588b63b1bffd5d73e5f1746f5b21cb5b2e5c0d606e2ee8aebba21d316f30"
+  },
+  "XuGap.ActualNativeCenteredReduction": {
+    "imports": [
+      "XuGap.ActualNativePuncturedPeriodic"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeCenteredReduction.lean",
+    "prints": 7,
+    "sha256": "2bbaa073c01d4c4814a3e23b69d990e2441147036744d42cd87d46ee34f263fb"
+  },
+  "XuGap.ActualNativeColorMatrix": {
+    "imports": [
+      "XuGap.ActualNativeQColor",
+      "XuGap.ActualNativeBandOperatorMoments"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_moments_star_twist_20261228/ActualNativeColorMatrix.lean",
+    "prints": 11,
+    "sha256": "a545321cf03f2af915aaae1dbe9b2206716f6910a76932b420e17537ae244a40"
+  },
+  "XuGap.ActualNativeColorNorm": {
+    "imports": [
+      "XuGap.ActualNativeSpinColorLift"
+    ],
+    "path": "n1/research/mass_gap_native_spin_color_norm_20261228/ActualNativeColorNorm.lean",
+    "prints": 5,
+    "sha256": "249d2caa8bd321f9060592cb3c5f0cbf43e5db5dd5e57d468a69f2df19ea9c01"
+  },
+  "XuGap.ActualNativeColorReality": {
+    "imports": [
+      "XuGap.ActualNativeQOperatorReality",
+      "XuGap.ActualNativeQColor"
+    ],
+    "path": "n1/research/mass_gap_native_color_reality_flat_twist_20261228/ActualNativeColorReality.lean",
+    "prints": 8,
+    "sha256": "175abdc481754a82b7c1c7461918aa1b8a8e4c5bb80a55a26c50abe11bcb0238"
+  },
+  "XuGap.ActualNativeComplexAlias": {
+    "imports": [
+      "XuGap.NativeSmoothBandAlias947"
+    ],
+    "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeComplexAlias.lean",
+    "prints": 9,
+    "sha256": "9c1c1ee03a3b0d4e64d5e9bfad8e866da12005a2bf7a553af36685cf41ae6ad8"
+  },
+  "XuGap.ActualNativeComplexAliasSum": {
+    "imports": [
+      "XuGap.ActualNativeComplexCone",
+      "XuGap.NativeSmoothBandAliasSum947"
+    ],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativeComplexAliasSum.lean",
+    "prints": 7,
+    "sha256": "bd22b3bf604d7309c842b9fde6601c23d6377a2bfd8232f90b9dc6fb830a42df"
+  },
+  "XuGap.ActualNativeComplexAway": {
+    "imports": [
+      "XuGap.ActualNativeComplexPrincipalLocal",
+      "XuGap.ActualNativePuncturedPeriodic"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeComplexAway.lean",
+    "prints": 8,
+    "sha256": "18bc5cb2afae10f9b9283572ac5a4e63e654c378427aafaa77de067afe96c83d"
+  },
+  "XuGap.ActualNativeComplexCone": {
+    "imports": [
+      "XuGap.ActualNativeWilsonScaledDenominator",
+      "XuGap.NativeSmoothBandRealDenom947"
+    ],
+    "path": "n1/research/mass_gap_native_ap_complex_wilson_cone_20261228/ActualNativeComplexCone.lean",
+    "prints": 7,
+    "sha256": "baf21a0bda77b781fe8685f66389d5850d9da8bd0a90ecb0fd86168de848371f"
+  },
+  "XuGap.ActualNativeComplexFilled": {
+    "imports": [
+      "XuGap.ActualNativeComplexAliasSum",
+      "XuGap.NativeSmoothBandFilled947"
+    ],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativeComplexFilled.lean",
+    "prints": 11,
+    "sha256": "b3fa191a2995fdb3ace94974b2520c7d62acb6b8992f688fbcfb6f9799eec228"
+  },
+  "XuGap.ActualNativeComplexHolomorphic": {
+    "imports": [
+      "XuGap.ActualNativePuncturedPeriodic",
+      "XuGap.ActualNativeComplexFilled"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeComplexHolomorphic.lean",
+    "prints": 7,
+    "sha256": "2c9c44aa8e00c256f2e1a8431fd40363e3f3aa5c585af72a0bb32ff2e085d165"
+  },
+  "XuGap.ActualNativeComplexJoint": {
+    "imports": [
+      "XuGap.ActualNativeComplexHolomorphic",
+      "XuGap.ActualNativeComplexOperator"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeComplexJoint.lean",
+    "prints": 10,
+    "sha256": "6a0fc7763b9e966c74b39583c0069af872cdc6fc10733763ec0276b98bd40d8b"
+  },
+  "XuGap.ActualNativeComplexOperator": {
+    "imports": [
+      "XuGap.ActualNativeComplexFilled",
+      "XuGap.ActualNativePrincipalFill"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeComplexOperator.lean",
+    "prints": 6,
+    "sha256": "f870e68ecfe862027dcc468b39f109f5841583ebd8b9a163a4b7b3fe8c501f6a"
+  },
+  "XuGap.ActualNativeComplexPeriod": {
+    "imports": [
+      "XuGap.ActualNativeComplexAliasSum",
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativeComplexPeriod.lean",
+    "prints": 10,
+    "sha256": "84b1644197b32792c4c9ab25f8e3da8ecaa1d99c4b784b8c6846c8473f216ab5"
+  },
+  "XuGap.ActualNativeComplexPrincipalLocal": {
+    "imports": [
+      "XuGap.ActualNativeComplexFilled",
+      "XuGap.ActualNativePrincipalFill"
+    ],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativeComplexPrincipalLocal.lean",
+    "prints": 13,
+    "sha256": "6dc69b37e1e7468ae5a6705eb0b7fa0959b1ba306bc3a53ac7a41c70f48416bc"
+  },
+  "XuGap.ActualNativeComplexWilson": {
+    "imports": [
+      "XuGap.ActualNativeComplexAlias",
+      "XuGap.ActualNativeStripSeparation"
+    ],
+    "path": "n1/research/mass_gap_native_ap_complex_wilson_cone_20261228/ActualNativeComplexWilson.lean",
+    "prints": 11,
+    "sha256": "25d4ffa7fe90944c23ea2dd28c5e9e9b4522a220b7a4e6f821120d6933c79c88"
+  },
+  "XuGap.ActualNativeFilledHolomorphic": {
+    "imports": [
+      "XuGap.ActualNativeComplexHolomorphic",
+      "XuGap.ActualNativeComplexOperator"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeFilledHolomorphic.lean",
+    "prints": 7,
+    "sha256": "4b47733b337544b470803b9c59a96a0ffb200a8767414f5822438b8464c3cd61"
+  },
+  "XuGap.ActualNativeFinitePath": {
+    "imports": [
+      "XuGap.ActualNativeAxisOrder"
+    ],
+    "path": "n1/research/mass_gap_native_signed_axis_path_20261228/ActualNativeFinitePath.lean",
+    "prints": 6,
+    "sha256": "0e4120068579204f51fbb6a06b41adf68934eac422d86631fc3adb494f2453f7"
+  },
+  "XuGap.ActualNativeFourierMoments": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_auxiliary_frame_20261228/ActualNativeFourierMoments.lean",
+    "prints": 8,
+    "sha256": "3b7556696ab842bb5b0d7a136c7a84bd2bfc35af8a9498d470831a2d61a3ef49"
+  },
+  "XuGap.ActualNativeGamma5": {
+    "imports": [
+      "XuGap.MagneticDiracSpinEnergy947",
+      "XuGap.MagneticGammaHermitian947"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/ActualNativeGamma5.lean",
+    "prints": 6,
+    "sha256": "b21f844515d0b7889b597b28717dceda6bcafc2c8517516a011906b6cc02ee34"
+  },
+  "XuGap.ActualNativeGlobalBand": {
+    "imports": [
+      "XuGap.ActualNativeAwayVariation",
+      "XuGap.ActualNativeFilledHolomorphic"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeGlobalBand.lean",
+    "prints": 10,
+    "sha256": "4c12c0f068c42308f2768cacd6a0d84f491e0fbab36ec76c8fc88d225d4eceb8"
+  },
+  "XuGap.ActualNativeGlobalCenter": {
+    "imports": [
+      "XuGap.ActualNativeCenteredReduction",
+      "XuGap.ActualNativeComplexOperator"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeGlobalCenter.lean",
+    "prints": 6,
+    "sha256": "0c71984496acc02687e856214f31d74862dedfb2a3288a1b00628e804bc058a0"
+  },
+  "XuGap.ActualNativeGlobalOperator": {
+    "imports": [
+      "XuGap.ActualNativeGlobalBand",
+      "XuGap.ActualNativeComplexJoint",
+      "XuGap.ActualNativeGlobalCenter"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeGlobalOperator.lean",
+    "prints": 9,
+    "sha256": "b3ed37a1ea5245d6e5bda97726526fdbfdda42b4c237b68ee38b09487b9e6261"
+  },
+  "XuGap.ActualNativeGraphScalar": {
+    "imports": [
+      "XuGap.ActualNativePrincipalFill"
+    ],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativeGraphScalar.lean",
+    "prints": 2,
+    "sha256": "4ac56c51b11c20748421ebccd17c529beabaf46de95af7eff7757801e4a2993c"
+  },
+  "XuGap.ActualNativeHaarConvolution": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_operator_moments_20261228/ActualNativeHaarConvolution.lean",
+    "prints": 5,
+    "sha256": "9a21f7c2002ad93e456d37ac4a632c64fce8777db1a3dc89baa190065bc30144"
+  },
+  "XuGap.ActualNativeHaarMatrix": {
+    "imports": [
+      "XuGap.ActualNativeHaarConvolution"
+    ],
+    "path": "n1/research/mass_gap_native_haar_gw_cutoff_20261228/ActualNativeHaarMatrix.lean",
+    "prints": 4,
+    "sha256": "9647f5e1886c3de047572faa54a2e3b9b62ef4c990112acbca23d3c7b52414c7"
+  },
+  "XuGap.ActualNativeHaarReality": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_haar_gw_cutoff_20261228/ActualNativeHaarReality.lean",
+    "prints": 4,
+    "sha256": "323bb30acc04a8fd6d50c50e592bea2dee12d6cc41273de0b4e4c16582df9524"
+  },
+  "XuGap.ActualNativeHaarWeights": {
+    "imports": [
+      "XuGap.ActualMagneticStripMoments"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeHaarWeights.lean",
+    "prints": 4,
+    "sha256": "bd411645c6afa8dd11de06502526220e2b1dd6ae09235de87e6c487f62eded2c"
+  },
+  "XuGap.ActualNativeHalfOverlapComparator": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignComparator",
+      "XuGap.ActualNativePhysicalSignMatrix",
+      "XuGap.ActualNativeSpectralProjection"
+    ],
+    "path": "n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228/ActualNativeHalfOverlapComparator.lean",
+    "prints": 7,
+    "sha256": "9debfa4b5d80d5943aace674d761238810cf1770b4713bbca1723ba410d439fb"
+  },
+  "XuGap.ActualNativeOccupiedComparison": {
+    "imports": [
+      "XuGap.ActualNativeHalfOverlapComparator"
+    ],
+    "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeOccupiedComparison.lean",
+    "prints": 3,
+    "sha256": "fe0a0893fc6f6af5fd5dc076414cdf439faac1288bea7ff4fcffe3c320183495"
+  },
+  "XuGap.ActualNativeOrderAverage": {
+    "imports": [
+      "XuGap.ActualNativeAxisOrder"
+    ],
+    "path": "n1/research/mass_gap_native_signed_axis_path_20261228/ActualNativeOrderAverage.lean",
+    "prints": 8,
+    "sha256": "30d45bcd2a1115d211ce25f8ba42bca7d009623ea097649ce91e3633eca3ba35"
+  },
+  "XuGap.ActualNativeOrderPerturb": {
+    "imports": [
+      "XuGap.ActualNativePathPerturb",
+      "XuGap.ActualNativePhysicalSignPath"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sign_band_perturbation_20261228/ActualNativeOrderPerturb.lean",
+    "prints": 2,
+    "sha256": "150b701bbf0e1d8b1592fd0df92a64725bbbf061700bd73d7155ad1d102de03f"
+  },
+  "XuGap.ActualNativeOrderedTransport": {
+    "imports": [
+      "XuGap.ActualNativeFinitePath",
+      "XuGap.ActualNativeOrderAverage"
+    ],
+    "path": "n1/research/mass_gap_native_signed_axis_path_20261228/ActualNativeOrderedTransport.lean",
+    "prints": 4,
+    "sha256": "e609d7d7bf7cf35b367d0bc071f01d70db6aff84ac28c0c1155038ec10f8dd47"
+  },
+  "XuGap.ActualNativePatchEnergy": {
+    "imports": [
+      "XuGap.ActualNativeAdjointEnergy"
+    ],
+    "path": "n1/research/mass_gap_native_actual_donor_chord_patch_triangle_20261228/ActualNativePatchEnergy.lean",
+    "prints": 1,
+    "sha256": "bcb7c66a815d573d5f858c458d45d4031b491854c4cc1053e0d75855efc6e2a0"
+  },
+  "XuGap.ActualNativePathPerturb": {
+    "imports": [
+      "XuGap.ActualNativeFinitePath"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sign_band_perturbation_20261228/ActualNativePathPerturb.lean",
+    "prints": 2,
+    "sha256": "b692fea4953fa5feaea63ab7e0bf3538634be1241e8e8da044e9724030c70eb1"
+  },
+  "XuGap.ActualNativePhysicalSignComparator": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignDefect",
+      "XuGap.ActualNativeBandSignConvolution"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativePhysicalSignComparator.lean",
+    "prints": 3,
+    "sha256": "c87ed0a5fc16bba047482d209948203611c67a662c5c9487999200eacb0fcc2c"
+  },
+  "XuGap.ActualNativePhysicalSignDefect": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignPath",
+      "XuGap.ActualMagneticTransportedConvolution"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_moments_star_twist_20261228/ActualNativePhysicalSignDefect.lean",
+    "prints": 6,
+    "sha256": "a466683c918697f04729f4f0eae95237d2d34064c13de52b91c894de98e52111"
+  },
+  "XuGap.ActualNativePhysicalSignJ": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignMatrix",
+      "XuGap.ActualNativePhysicalSignReality"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativePhysicalSignJ.lean",
+    "prints": 6,
+    "sha256": "1e9ef5cc29b03f79ddae2953b00fa6b8bb8ce75b6b64cba67b426a186150af49"
+  },
+  "XuGap.ActualNativePhysicalSignMatrix": {
+    "imports": [
+      "XuGap.ActualNativeColorMatrix",
+      "XuGap.ActualNativePhysicalSignSize",
+      "XuGap.ActualNativePhysicalSignWeightedDefect",
+      "XuGap.ActualMagneticSignMatrix"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativePhysicalSignMatrix.lean",
+    "prints": 8,
+    "sha256": "bc5f4e87e8bdddf10de392a55acfe4a67bf9b5b8a1c01fc262bec14020956ed8"
+  },
+  "XuGap.ActualNativePhysicalSignPath": {
+    "imports": [
+      "XuGap.ActualNativeOrderedTransport",
+      "XuGap.ActualNativeQColor"
+    ],
+    "path": "n1/research/mass_gap_native_color_reality_flat_twist_20261228/ActualNativePhysicalSignPath.lean",
+    "prints": 7,
+    "sha256": "b9b9de35ff937c3952f960760454c21a3fd9adc4f5b7eaa7c7604c9e81af3f16"
+  },
+  "XuGap.ActualNativePhysicalSignReality": {
+    "imports": [
+      "XuGap.ActualNativeColorReality",
+      "XuGap.ActualNativePhysicalSignDefect"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_weighted_defect_20261228/ActualNativePhysicalSignReality.lean",
+    "prints": 4,
+    "sha256": "26462efd33e1f622bb03c8a1bf6b57e693cfb7d1e1a7b550a88e55e89d993e8a"
+  },
+  "XuGap.ActualNativePhysicalSignSize": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignStar"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_weighted_defect_20261228/ActualNativePhysicalSignSize.lean",
+    "prints": 5,
+    "sha256": "9db2e5cc3b1fbd7640be4b36c27f348e6b1cd283c6c3438ad1e3aba544e374f4"
+  },
+  "XuGap.ActualNativePhysicalSignStar": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignDefect",
+      "XuGap.ActualNativeQColorAdjoint"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_weighted_defect_20261228/ActualNativePhysicalSignStar.lean",
+    "prints": 3,
+    "sha256": "001f601e6d7ba8a5234acc26573bac3570a5822ced18fc469dfb5e723a57fad2"
+  },
+  "XuGap.ActualNativePhysicalSignWeightedDefect": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignDefect"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_weighted_defect_20261228/ActualNativePhysicalSignWeightedDefect.lean",
+    "prints": 1,
+    "sha256": "1314e03714cc9abfe0d5446f1ce20d13f8df8063163445a436cd7d918071d03c"
+  },
+  "XuGap.ActualNativePrincipalFill": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_complex_strip_20261228/ActualNativePrincipalFill.lean",
+    "prints": 4,
+    "sha256": "58eabd75886207160a3838865fe3fc626403490183a76c6027c7d5a09aae287c"
+  },
+  "XuGap.ActualNativePuncturedPeriodic": {
+    "imports": [
+      "XuGap.ActualNativeComplexPeriod"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativePuncturedPeriodic.lean",
+    "prints": 4,
+    "sha256": "99248bd72a0ad9041f5109e103e257a97e916bbd722a99873e08ffae745c320c"
+  },
+  "XuGap.ActualNativeQColor": {
+    "imports": [
+      "XuGap.ActualNativeBandSignWeight",
+      "XuGap.ActualNativeSpinColorLift"
+    ],
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeQColor.lean",
+    "prints": 8,
+    "sha256": "dcf15cfdb9869338d86dbdf3f4b38ce6751402b0b7ee6927066b3f79f9f974fd"
+  },
+  "XuGap.ActualNativeQColorAdjoint": {
+    "imports": [
+      "XuGap.ActualNativeQColor",
+      "XuGap.ActualNativeBandQHermitian"
+    ],
+    "path": "n1/research/mass_gap_native_physical_sign_moments_star_twist_20261228/ActualNativeQColorAdjoint.lean",
+    "prints": 3,
+    "sha256": "d3dcc882a808795f4315b20d663f2c680b4c392884ae5993972fcccf03c36640"
+  },
+  "XuGap.ActualNativeQOperatorReality": {
+    "imports": [
+      "XuGap.ActualNativeBandQReality",
+      "XuGap.ActualNativeBandSignConvolution"
+    ],
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeQOperatorReality.lean",
+    "prints": 3,
+    "sha256": "e5d6e9826257ed4faa7dc344203fed67e1f1129d83e53d1dc2767887c6ae1773"
+  },
+  "XuGap.ActualNativeQuaternionicGraph": {
+    "imports": [
+      "XuGap.ActualNativeQuaternionicMatrix",
+      "XuGap.ActualNativeSpectralProjection",
+      "XuGap.ActualMagneticGraphClosure"
+    ],
+    "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeQuaternionicGraph.lean",
+    "prints": 3,
+    "sha256": "cf2bb40507076d38e93b22f9ed5ab89d8fcfd1dc20b1a2d2299871669430d5d7"
+  },
+  "XuGap.ActualNativeQuaternionicMatrix": {
+    "imports": [
+      "XuGap.ActualNativePhysicalSignJ",
+      "XuGap.ActualNativeSpectralReality",
+      "XuGap.ActualNativeHalfOverlapComparator"
+    ],
+    "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeQuaternionicMatrix.lean",
+    "prints": 8,
+    "sha256": "59aaff3a62c6c9d91acd13cff6f7c168d9cf660f7f0a830ab6ef08d197047c91"
+  },
+  "XuGap.ActualNativeSignPerturb": {
+    "imports": [
+      "XuGap.ActualNativeOrderPerturb",
+      "XuGap.ActualNativePhysicalSignMatrix"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sign_band_perturbation_20261228/ActualNativeSignPerturb.lean",
+    "prints": 4,
+    "sha256": "7e897fb4f723437f4b263b9956239c1b3ee344454a4946a932fd9d517f5dba47"
+  },
+  "XuGap.ActualNativeSignSchur": {
+    "imports": [
+      "XuGap.NativeSchurRowCol947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativeSignSchur.lean",
+    "prints": 4,
+    "sha256": "9dba805a7bfd40ca80a5144380afea5740b8974bbc6dfe2875dc014963df68d9"
+  },
+  "XuGap.ActualNativeSmoothBandMoments": {
+    "imports": [
+      "XuGap.ActualNativeFourierMoments",
+      "XuGap.NativeSmoothBandOrigin947"
+    ],
+    "path": "n1/research/mass_gap_native_ap_torus_moments_20261228/ActualNativeSmoothBandMoments.lean",
+    "prints": 3,
+    "sha256": "8437659e18de81fdf36d62fb4d0f35f85d6857e87d845238dab71e0d91ac0248"
+  },
+  "XuGap.ActualNativeSpectralProjection": {
+    "imports": [
+      "XuGap.ActualMagneticSignMatrix"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativeSpectralProjection.lean",
+    "prints": 4,
+    "sha256": "c3a3fcdc0168da9e209c82d0755f2368fc72cba57dfbe9b5ee67bf05de1d395a"
+  },
+  "XuGap.ActualNativeSpectralReality": {
+    "imports": [
+      "XuGap.ActualMagneticSignMatrix"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_spectral_band_20261228/ActualNativeSpectralReality.lean",
+    "prints": 6,
+    "sha256": "0d313431bce5a754415d5136cdd4133da4708693f449573cc887dab486925cd2"
+  },
+  "XuGap.ActualNativeSpinColorLift": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_spin_color_norm_20261228/ActualNativeSpinColorLift.lean",
+    "prints": 15,
+    "sha256": "b9ef686661ba6e53509c498cc589d9d33277d0d50c87d7b3e0550ef0682b7988"
+  },
+  "XuGap.ActualNativeStripContour": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeStripContour.lean",
+    "prints": 4,
+    "sha256": "d827a1a5ee945929904d529abe6b00791cc05c54eef715b470ddd6f38c01601b"
+  },
+  "XuGap.ActualNativeStripSeparation": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeStripSeparation.lean",
+    "prints": 10,
+    "sha256": "85265f3629c256b66c64efbbf214cf7d4d5d0c71fc8533ba2ee2f910ec1fe49f"
+  },
+  "XuGap.ActualNativeTorusContour": {
+    "imports": [
+      "XuGap.ActualNativeStripContour"
+    ],
+    "path": "n1/research/mass_gap_native_ap_complex_strip_20261228/ActualNativeTorusContour.lean",
+    "prints": 4,
+    "sha256": "1291a4014fda4e88268b36570bdf4a42094ac9763bd49f8a1c0c4c32deaf214e"
+  },
+  "XuGap.ActualNativeTorusLift": {
+    "imports": [
+      "XuGap.ActualNativeTorusContour"
+    ],
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeTorusLift.lean",
+    "prints": 6,
+    "sha256": "7bb80d26d2f73f16a5f51966f0170e0ff9379c4081323d6940f456dbc96d5c6d"
+  },
+  "XuGap.ActualNativeTorusMoments": {
+    "imports": [
+      "XuGap.ActualNativeSmoothBandMoments"
+    ],
+    "path": "n1/research/mass_gap_native_ap_torus_moments_20261228/ActualNativeTorusMoments.lean",
+    "prints": 4,
+    "sha256": "150b8b68a58e785c6d63a7eedc71caf277bd0dbc5b47fdebb7f08edaaab33ecc"
+  },
+  "XuGap.ActualNativeTorusWeight": {
+    "imports": [
+      "XuGap.ActualNativeHaarWeights"
+    ],
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeTorusWeight.lean",
+    "prints": 11,
+    "sha256": "378568877a3785b7c74958bbb0fb89bcadf8ed022969fa07610050c67bf8effe"
+  },
+  "XuGap.ActualNativeWilsonScaledDenominator": {
+    "imports": [
+      "XuGap.ActualNativeComplexWilson"
+    ],
+    "path": "n1/research/mass_gap_native_ap_complex_wilson_cone_20261228/ActualNativeWilsonScaledDenominator.lean",
+    "prints": 9,
+    "sha256": "a00272ca60d1f0205917e329caf40da06fa6f0324c94e59c99e80d448facac4e"
+  },
+  "XuGap.ActualOriginalGraphCyclic": {
+    "imports": [
+      "XuGap.ActualGraphCyclicFromAtoms",
+      "XuGap.ActualContinuumSmearShift"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualOriginalGraphCyclic.lean",
+    "prints": 2,
+    "sha256": "d37cc5db40e6f4ddf11b46350c4dc302c22d3ebedd099f6be362fbd76a69e23b"
+  },
+  "XuGap.ActualOriginalOddSector": {
+    "imports": [
+      "XuGap.ActualCompactTestDetection",
+      "XuGap.TwistedJacobi"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualOriginalOddSector.lean",
+    "prints": 4,
+    "sha256": "2f09ca8c6cf6e2e22303b1ffee3d530286ea541466f5bdcc1b5ae4f30afba421"
+  },
+  "XuGap.ActualOriginalPoincareFiber": {
+    "imports": [
+      "XuGap.ActualLorentzActionFromPoincare"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualOriginalPoincareFiber.lean",
+    "prints": 3,
+    "sha256": "f24f03e3ddcfd4d6c2523bbca0fc4dfe1d89e08b0a7413ba4ae0a8e01c795768"
+  },
+  "XuGap.ActualOriginalSectorIrreducibility": {
+    "imports": [
+      "XuGap.ContinuumSector"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualOriginalSectorIrreducibility.lean",
+    "prints": 1,
+    "sha256": "e9d62aaa5d50b5829f26e95d2e33994f02f3dc74e2f305cc333f5f835ee7ebd0"
+  },
+  "XuGap.ActualPresectorAxisFlow": {
+    "imports": [
+      "XuGap.ActualPresectorChargeMomentum",
+      "XuGap.TimeExtension",
+      "XuGap.CoreShift",
+      "XuGap.MomentumMesh"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPresectorAxisFlow.lean",
+    "prints": 5,
+    "sha256": "6a0c67de9c97a946ca13ba5636dc399f9f6165efc7327665f16be8938e721654"
+  },
+  "XuGap.ActualPresectorChargeCut": {
+    "imports": [
+      "XuGap.FourGenerators",
+      "XuGap.RealCutoff"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualPresectorChargeCut.lean",
+    "prints": 3,
+    "sha256": "37dc1d2ab4fed3a403761995a2c4268ef55d9a9255e2b34e110a9d22bfa62f8d"
+  },
+  "XuGap.ActualPresectorChargeMomentum": {
+    "imports": [
+      "XuGap.ActualPresectorChargeCut"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualPresectorChargeMomentum.lean",
+    "prints": 3,
+    "sha256": "8e5788a4f133c93f8195ba71fff2c131afe394ae226c60d52c71ac29a81ef1df"
+  },
+  "XuGap.ActualPresectorChargeMove": {
+    "imports": [
+      "XuGap.ActualPresectorAxisFlow"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPresectorChargeMove.lean",
+    "prints": 4,
+    "sha256": "e0469d0829f375c423b08681ff71c03fca81074422165139e35ed1b3201f30d7"
+  },
+  "XuGap.ActualPresectorGradeCenter": {
+    "imports": [
+      "XuGap.ContinuumSector",
+      "XuGap.MomentumMesh"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPresectorGradeCenter.lean",
+    "prints": 5,
+    "sha256": "d604ba95858d624751e34ee72f0f9a430b67a4562f644c54e693609ef0f524d9"
+  },
+  "XuGap.ActualPresectorPointCovariance": {
+    "imports": [
+      "XuGap.ActualCompactTestDetection",
+      "XuGap.ActualShapePushforward",
+      "XuGap.ActualContinuumSmearShift"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPresectorPointCovariance.lean",
+    "prints": 6,
+    "sha256": "1452548dd2e0a1af37e318bdd27b03ebea98e7657c131e86d5e86eff6e007a49"
+  },
+  "XuGap.ActualPresectorPushFixed": {
+    "imports": [
+      "XuGap.ActualPresectorPointCovariance"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPresectorPushFixed.lean",
+    "prints": 2,
+    "sha256": "4e9eb7de7787f52c43ebaf8d0cb9a7376d871df6316d825ed8d73a71ea94816f"
+  },
+  "XuGap.ActualPresectorVacuum": {
+    "imports": [
+      "XuGap.VacuumCut"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualPresectorVacuum.lean",
+    "prints": 4,
+    "sha256": "8555759d9f1f1a8a1521a37c1cac8019e149e24270e07348d5776d60da81bbaf"
+  },
+  "XuGap.ActualPrimaryBareFiber": {
+    "imports": [
+      "XuGap.ActualPrimaryRankOneFiber",
+      "XuGap.ActualSectorsRankOneAE"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPrimaryBareFiber.lean",
+    "prints": 2,
+    "sha256": "d54e2ee424eab9866581e6397c5ee815cd07c43f56a18a34b11e08d16a2e7d1e"
+  },
+  "XuGap.ActualPrimaryRankOneFiber": {
+    "imports": [
+      "XuGap.ActualPrimarySelectedFiber",
+      "XuGap.ActualSectorsPureFromRankOne",
+      "XuGap.ActualSectorsInvariantCut"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPrimaryRankOneFiber.lean",
+    "prints": 3,
+    "sha256": "2d902a74d5ae5491e1d448b06cc35d5da51a9a169f09c0808a2e0189b9e234cd"
+  },
+  "XuGap.ActualPrimarySelectedFiber": {
+    "imports": [
+      "XuGap.ActualSelectedFiberSource",
+      "XuGap.ActualOriginalPoincareFiber",
+      "XuGap.ActualOriginalSectorIrreducibility",
+      "XuGap.ActualPresectorPushFixed"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualPrimarySelectedFiber.lean",
+    "prints": 3,
+    "sha256": "305250fd64527451bc11e6a0a999a022d0057d7097cbfc7673a331447df65c60"
+  },
+  "XuGap.ActualReadSmoothGraph": {
+    "imports": [
+      "XuGap.SpectralBands",
+      "XuGap.FourGenerators"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualReadSmoothGraph.lean",
+    "prints": 5,
+    "sha256": "716867a15300fa01f50839258a2de66c19637ae952379fb00cbd90bd3f82b5c3"
+  },
+  "XuGap.ActualRiemannSymbolLimit": {
+    "imports": [
+      "XuGap.ActualRiemannTimeSymbol"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualRiemannSymbolLimit.lean",
+    "prints": 1,
+    "sha256": "c5dcdad49b9484a1967381aa721d6313f615519ae3cf83328c1e778436082a17"
+  },
+  "XuGap.ActualRiemannTimeSymbol": {
+    "imports": [
+      "XuGap.ActualFiniteTimeSymbol"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualRiemannTimeSymbol.lean",
+    "prints": 8,
+    "sha256": "00f85f93f01bb63cff4caea01ea63d9c142b7e657715ff0296f425f4ea951d63"
+  },
+  "XuGap.ActualSectorsInvariantCut": {
+    "imports": [
+      "XuGap.ActualSectorsOppositeRead"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsInvariantCut.lean",
+    "prints": 2,
+    "sha256": "543807c9f6665fc8f67adb9716d5bb3626e7386684f71ffae57893d4974bcca8"
+  },
+  "XuGap.ActualSectorsMixedMeasure": {
+    "imports": [
+      "XuGap.ActualJointMeasureCharacters"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsMixedMeasure.lean",
+    "prints": 4,
+    "sha256": "5c241cbaa2f9e33969ddb322ce210ab7c95d30e20db23e20bca938df73736904"
+  },
+  "XuGap.ActualSectorsOppositeRead": {
+    "imports": [
+      "XuGap.ActualSectorsPolarization",
+      "XuGap.FourGenerators"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsOppositeRead.lean",
+    "prints": 2,
+    "sha256": "03b3c831b578e5ebc39b4cb7d83a867a9e8f6aa6c20cbd445a3dafd1b4898bb0"
+  },
+  "XuGap.ActualSectorsOppositeWord": {
+    "imports": [
+      "XuGap.ActualSectorsWordCovariance",
+      "XuGap.ActualSectorsOppositeRead"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsOppositeWord.lean",
+    "prints": 2,
+    "sha256": "ff7ad53408e95d1a72d8c16ced34a44c20b737dcdc375e2fd584f90b4688094c"
+  },
+  "XuGap.ActualSectorsPolarization": {
+    "imports": [
+      "XuGap.ActualSectorsMixedMeasure",
+      "XuGap.ActualSpectralMeasureMotion"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsPolarization.lean",
+    "prints": 4,
+    "sha256": "92fb927ee7b2bc0dda504d859010b8725cdabc27c8e8a73adf002e384535029c"
+  },
+  "XuGap.ActualSectorsPureFromRankOne": {
+    "imports": [
+      "XuGap.ActualSectorsOppositeWord"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsPureFromRankOne.lean",
+    "prints": 5,
+    "sha256": "14ed330a6fd0f2758d19b7b71fd08033e99f9231e76dd9e2b0c6a00da5164b0c"
+  },
+  "XuGap.ActualSectorsRankOneAE": {
+    "imports": [
+      "XuGap.ActualSectorsInvariantCut"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsRankOneAE.lean",
+    "prints": 2,
+    "sha256": "40430305400cd4831c4ea51408a075df5b3b6ec74df6f4ebb0ebed02dd68b537"
+  },
+  "XuGap.ActualSectorsSameRead": {
+    "imports": [
+      "XuGap.ActualSectorsOppositeRead"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsSameRead.lean",
+    "prints": 3,
+    "sha256": "7c9becc5cee3bf35176fdfad2a34952540373ca4e70c4fc642793a7f1cfb1931"
+  },
+  "XuGap.ActualSectorsWordComm": {
+    "imports": [
+      "XuGap.ContinuumSector"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsWordComm.lean",
+    "prints": 4,
+    "sha256": "53ce995f3eb38b0381b3fe45591f7bb8749afe2b1ad422265b5e81e62acf3539"
+  },
+  "XuGap.ActualSectorsWordCovariance": {
+    "imports": [
+      "XuGap.ActualSectorsWordComm",
+      "XuGap.ActualPresectorPushFixed"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSectorsWordCovariance.lean",
+    "prints": 4,
+    "sha256": "e2ecc1c0386c66c32b8498347d8cf98cad378b20e0bcb41ac6637694185baa07"
+  },
+  "XuGap.ActualSelectedFiberSource": {
+    "imports": [
+      "XuGap.ActualTaggedOriginalSectorFromSources",
+      "XuGap.ActualOriginalOddSector"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSelectedFiberSource.lean",
+    "prints": 4,
+    "sha256": "ff5606d5728f049debc50fada8f579ca74188ad3f8bc3266615ecf87439b55bd"
+  },
+  "XuGap.ActualShapePushforward": {
+    "imports": [
+      "XuGap.ContinuumSector",
+      "XuGap.TimeFrequency"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_canonical_point_shape_sigma_20261229/ActualShapePushforward.lean",
+    "prints": 7,
+    "sha256": "7dd4dd692b846e850c029a8f976833fe81fd61c2be1cc7b768242f4e892983f9"
+  },
+  "XuGap.ActualSpectralMeasureMotion": {
+    "imports": [
+      "XuGap.ActualJointMeasureCharacters"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSpectralMeasureMotion.lean",
+    "prints": 3,
+    "sha256": "4ac9bde161af44f398f2c5ad9a567b289b49a96502cfc9b3d4f3a2ed2f00c38e"
+  },
+  "XuGap.ActualSpectralReadMotion": {
+    "imports": [
+      "XuGap.ActualSpectralMeasureMotion"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualSpectralReadMotion.lean",
+    "prints": 3,
+    "sha256": "86e5f205e91ee1f29fdb13f0619a3191a9d1532f11c4bca77cdb02b8b8d5db54"
+  },
+  "XuGap.ActualTaggedOriginalSector": {
+    "imports": [
+      "XuGap.ActualPresectorPointCovariance"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualTaggedOriginalSector.lean",
+    "prints": 3,
+    "sha256": "5488126eb0451b88a1012c7293aadd94735cd0e855f5ef8d03b935e80fda90ec"
+  },
+  "XuGap.ActualTaggedOriginalSectorFromSources": {
+    "imports": [
+      "XuGap.ActualTaggedOriginalSector",
+      "XuGap.ActualOriginalGraphCyclic",
+      "XuGap.ActualTranslationGeneratorFromDerivative",
+      "XuGap.ActualPresectorChargeMove",
+      "XuGap.ActualPresectorGradeCenter",
+      "XuGap.ActualPresectorVacuum"
+    ],
+    "path": "n1/research/mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualTaggedOriginalSectorFromSources.lean",
+    "prints": 1,
+    "sha256": "3f7166c8e7b2ca2e639e49d9415a5b149e86f8e124d112671404d795b46e3205"
+  },
+  "XuGap.ActualTranslationGeneratorFromDerivative": {
+    "imports": [
+      "XuGap.FourGenerators"
+    ],
+    "path": "n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualTranslationGeneratorFromDerivative.lean",
+    "prints": 2,
+    "sha256": "d16f4c98fc03b8483ace3c9c0ea4ea195f4f78ca6834c5ea251121b6edd1de2b"
+  },
+  "XuGap.ActualU2QuaternionicBasis": {
+    "imports": [],
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2QuaternionicBasis.lean",
+    "prints": 2,
+    "sha256": "6aa2389f94098a380661fff544dc2abed6a709b8fa6a889b72a79783cbf3ee66"
+  },
+  "XuGap.MagneticBoundedKernel947": {
+    "imports": [
+      "XuGap.MagneticJointProjection947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticBoundedKernel947.lean",
+    "prints": 4,
+    "sha256": "43d00863fe8212da20c47da1ca485d552334d4d97d6965e54818194efec884b5"
+  },
+  "XuGap.MagneticCovariantFourier947": {
+    "imports": [
+      "XuGap.MagneticLandauFourier947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticCovariantFourier947.lean",
+    "prints": 3,
+    "sha256": "50ca5d622307527f5f44df3db3675b46a816b32b0640f5fd112d523129ef52bd"
+  },
+  "XuGap.MagneticCoverCov947": {
+    "imports": [
+      "XuGap.MagneticPhysicalSeam947",
+      "XuGap.MagneticCoverDescent947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticCoverCov947.lean",
+    "prints": 6,
+    "sha256": "a510f7d16b3dec2e0adc9c37568c1f6cb9bff0e633b47be40fb876a0c0a6e6db"
+  },
+  "XuGap.MagneticCoverDescent947": {
+    "imports": [
+      "XuGap.MagneticMixedDerivatives947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticCoverDescent947.lean",
+    "prints": 6,
+    "sha256": "89a34baad53181903a64708dc88ffbb99939dbb60e5489cbe597bc83a4e0e18e"
+  },
+  "XuGap.MagneticCoverGreen947": {
+    "imports": [
+      "XuGap.MagneticSliceDerivatives947",
+      "XuGap.MagneticRectangleGreen947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticCoverGreen947.lean",
+    "prints": 4,
+    "sha256": "ad2b8f2bd38a6e53cf22a6e58ddf31803b8fc5fc357439ecd240287ac2afddd9"
+  },
+  "XuGap.MagneticCrossSeam947": {
+    "imports": [
+      "XuGap.MagneticDiracAnticommutator947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticCrossSeam947.lean",
+    "prints": 4,
+    "sha256": "d0671ef646a8239187351cf640cadbaffa92b812ea50969d622435aaac65c71c"
+  },
+  "XuGap.MagneticDiracAnticommutator947": {
+    "imports": [
+      "XuGap.MagneticMixedDerivatives947",
+      "XuGap.MagneticGammaHermitian947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticDiracAnticommutator947.lean",
+    "prints": 6,
+    "sha256": "dd015ec6b3eace181302059805d69dbc6d567a7546ad34cf892d7dbd825c2e9f"
+  },
+  "XuGap.MagneticDiracGreen947": {
+    "imports": [
+      "XuGap.MagneticCoverGreen947",
+      "XuGap.MagneticDiracAnticommutator947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticDiracGreen947.lean",
+    "prints": 8,
+    "sha256": "f952b1537e0394df0c2127f419321dee4e1a63bcc0244b3619100cc6e22d3829"
+  },
+  "XuGap.MagneticDiracIntegralEnergy947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticDiracIntegralEnergy947.lean",
+    "prints": 1,
+    "sha256": "936c7623d9522ec6093fccf2a331b7691626e77afc977ab6129233faea65ce14"
+  },
+  "XuGap.MagneticDiracSpinEnergy947": {
+    "imports": [
+      "XuGap.MagneticSpin947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticDiracSpinEnergy947.lean",
+    "prints": 3,
+    "sha256": "945c30afddae3b53aaccefddb32bef93fedfc0036dda9f72961bed5eec87e8a1"
+  },
+  "XuGap.MagneticFourierXDerivative947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_landau_20261228/MagneticFourierXDerivative947.lean",
+    "prints": 1,
+    "sha256": "41ea1de21976f708684e66871a09fe52031a5d36ceeaff8bea5b5ab93b4caf6d"
+  },
+  "XuGap.MagneticGammaHermitian947": {
+    "imports": [
+      "XuGap.MagneticDiracSpinEnergy947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticGammaHermitian947.lean",
+    "prints": 7,
+    "sha256": "f9cf0c0f6422f2f7edd4de4827d0aab1203a7010627ef3dfdb881c8f5e09fd87"
+  },
+  "XuGap.MagneticGreen947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticGreen947.lean",
+    "prints": 6,
+    "sha256": "0d9d6c419a16888f38df0e5fa11c89b1459303ca1de098b5d62aebc3185a86a3"
+  },
+  "XuGap.MagneticGroundCover947": {
+    "imports": [
+      "XuGap.MagneticThetaJointDiff947",
+      "XuGap.MagneticPhysicalProductFloor947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticGroundCover947.lean",
+    "prints": 7,
+    "sha256": "59bf23a0169578566cf2a845a7494ea774c8776cf5784436f58141323dcf2eaa"
+  },
+  "XuGap.MagneticGroundDerivatives947": {
+    "imports": [
+      "XuGap.MagneticGroundFrame947",
+      "XuGap.MagneticCovariantFourier947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticGroundDerivatives947.lean",
+    "prints": 5,
+    "sha256": "ddf1a6eb56f6b3db9678aefcdd03915f67b82ccf712aa8b02773401676afc69f"
+  },
+  "XuGap.MagneticGroundFrame947": {
+    "imports": [
+      "XuGap.MagneticTheta947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticGroundFrame947.lean",
+    "prints": 10,
+    "sha256": "c2048621765ca0058dc38f477ba21c5513d25306131891fd53d649f951ca0910"
+  },
+  "XuGap.MagneticGroundFrameActual947": {
+    "imports": [
+      "XuGap.MagneticGroundNull947",
+      "XuGap.MagneticNegativeProductFloor947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticGroundFrameActual947.lean",
+    "prints": 12,
+    "sha256": "ef291dc65cbfc11a35a0f82850185f828fa6e49d5d904c53213f5e97ce176ef0"
+  },
+  "XuGap.MagneticGroundNull947": {
+    "imports": [
+      "XuGap.MagneticGroundCover947",
+      "XuGap.MagneticSpinComponentEnergy947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticGroundNull947.lean",
+    "prints": 10,
+    "sha256": "41f0ceb8805c2fb913f6ac0085348fee0fd3cb698bc489421be1e7f37c501a47"
+  },
+  "XuGap.MagneticGroundProjection947": {
+    "imports": [
+      "XuGap.MagneticSectionHilbert947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticGroundProjection947.lean",
+    "prints": 5,
+    "sha256": "2d0d7bd471404ad49c883c44893e9faf8cfba1b20fa1d97c082049593e76adb0"
+  },
+  "XuGap.MagneticJointPlaneFloor947": {
+    "imports": [
+      "XuGap.MagneticRealPlaneFloor947",
+      "XuGap.MagneticProductKernelBound947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticJointPlaneFloor947.lean",
+    "prints": 6,
+    "sha256": "0727ec3b8709f133910b72e66adc91bdaecd63f96d2cd57db309e8dcd86bf608"
+  },
+  "XuGap.MagneticJointProjection947": {
+    "imports": [
+      "XuGap.MagneticKernelProjection947",
+      "XuGap.MagneticLandauFiniteFubini947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticJointProjection947.lean",
+    "prints": 2,
+    "sha256": "03600c8a3a02eae2d1c8ef3a64decb759611bea4f267e40f68807f04ca24e966"
+  },
+  "XuGap.MagneticKernelProjection947": {
+    "imports": [
+      "XuGap.MagneticLandauFubini947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticKernelProjection947.lean",
+    "prints": 6,
+    "sha256": "35146f755ad7861b71b0ea84ea82587fcf5a0f08392d031b7afa721ea1e99ed2"
+  },
+  "XuGap.MagneticLandauAdjointDecay947": {
+    "imports": [
+      "XuGap.MagneticLandauGap947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_weak_core_20261228/MagneticLandauAdjointDecay947.lean",
+    "prints": 2,
+    "sha256": "a651b80a1470bffd83ca5e53037e591d06d36aef15b88a3faa63349db04acf58"
+  },
+  "XuGap.MagneticLandauCore947": {
+    "imports": [
+      "XuGap.MagneticLandauGap947",
+      "XuGap.MagneticLandauWeakKernel947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_weak_core_20261228/MagneticLandauCore947.lean",
+    "prints": 10,
+    "sha256": "50b1b91dea15bd3b2229e766b1c6acc48b48cd2ba4a6699e54a01155313c8cd6"
+  },
+  "XuGap.MagneticLandauFiniteFubini947": {
+    "imports": [
+      "XuGap.MagneticLandauFubini947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticLandauFiniteFubini947.lean",
+    "prints": 1,
+    "sha256": "22b0c8f42d29fab358a0192167d859808a008be3b8d75cbe4dfdda498fc5ea64"
+  },
+  "XuGap.MagneticLandauFourier947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_landau_20261228/MagneticLandauFourier947.lean",
+    "prints": 3,
+    "sha256": "40d66089a2fedec3e8c955041a5dd20afad2f6be409f7b83e94206086e33e500"
+  },
+  "XuGap.MagneticLandauFourierSynthesis947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_theta_20261228/MagneticLandauFourierSynthesis947.lean",
+    "prints": 5,
+    "sha256": "371a9665b04cf79c090352d0ab3696668b7b88427cc333948c6952aca0f0ba43"
+  },
+  "XuGap.MagneticLandauFubini947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_weak_core_20261228/MagneticLandauFubini947.lean",
+    "prints": 4,
+    "sha256": "42ddf4b89842644e1ae960ae73bcc123e2645f7ab3c5f0bb28fe8215b4a0d8c3"
+  },
+  "XuGap.MagneticLandauGap947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_landau_20261228/MagneticLandauGap947.lean",
+    "prints": 4,
+    "sha256": "eceb9004cfd36e09e2c2b645a2faf9bc90e91e5b85c9d13fd84141dd8c741062"
+  },
+  "XuGap.MagneticLandauNormIdentity947": {
+    "imports": [
+      "XuGap.MagneticLandauUnwrappedMoments947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticLandauNormIdentity947.lean",
+    "prints": 1,
+    "sha256": "acac2353356b74f382625e05b9f0ef40a1660ef79971c44a1915fe7fae2b423c"
+  },
+  "XuGap.MagneticLandauResidue947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_landau_20261228/MagneticLandauResidue947.lean",
+    "prints": 8,
+    "sha256": "dcd5e349ae3090c78035b3ddf1fd88251ccc6e997f836b06e0c2dc1da1f34b36"
+  },
+  "XuGap.MagneticLandauUnwrappedMoments947": {
+    "imports": [
+      "XuGap.MagneticLandauResidue947",
+      "XuGap.MagneticLandauFourier947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticLandauUnwrappedMoments947.lean",
+    "prints": 4,
+    "sha256": "1de313d386d26dc96dc64014be187303f0c715dfc2b7c68ed42d9d4b7fc393c5"
+  },
+  "XuGap.MagneticLandauWeakKernel947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_weak_core_20261228/MagneticLandauWeakKernel947.lean",
+    "prints": 4,
+    "sha256": "ebb5af56183726a30196f9e722d3f5e66ffa449c26b01b1c7d0de588063f9a75"
+  },
+  "XuGap.MagneticMeasureBounds947": {
+    "imports": [
+      "XuGap.MagneticLandauNormIdentity947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticMeasureBounds947.lean",
+    "prints": 8,
+    "sha256": "99f0fa9b955516d1567bd7d0fa92c06a7e9c040350737b0249bac0ee495fe2fa"
+  },
+  "XuGap.MagneticMixedDerivatives947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticMixedDerivatives947.lean",
+    "prints": 7,
+    "sha256": "2bd77277dfa1c2ab1d7c8946b586db14598c82bb6acbee837e900b5a921c048e"
+  },
+  "XuGap.MagneticNegativeFlux947": {
+    "imports": [
+      "XuGap.MagneticDiracGreen947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticNegativeFlux947.lean",
+    "prints": 7,
+    "sha256": "b92532bbb4d39fa32924745ad30035b304bb76c6864e4fbfc86bf4504b6e5b1a"
+  },
+  "XuGap.MagneticNegativeProductFloor947": {
+    "imports": [
+      "XuGap.MagneticPhysicalProductFloor947",
+      "XuGap.MagneticNegativeFlux947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticNegativeProductFloor947.lean",
+    "prints": 4,
+    "sha256": "55db026700a0f418bc84077ba41b8c644466e72687c5eddc316d2d695a69ee95"
+  },
+  "XuGap.MagneticPhysicalEnergy947": {
+    "imports": [
+      "XuGap.MagneticDiracGreen947",
+      "XuGap.MagneticDiracIntegralEnergy947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticPhysicalEnergy947.lean",
+    "prints": 1,
+    "sha256": "2514747538db0def57ccf865737cdc6e6c005140cc2c35274647094f38c31726"
+  },
+  "XuGap.MagneticPhysicalProductFloor947": {
+    "imports": [
+      "XuGap.MagneticSpinComponentEnergy947",
+      "XuGap.MagneticProductFrame947",
+      "XuGap.MagneticTensorKernel947",
+      "XuGap.MagneticPhysicalEnergy947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticPhysicalProductFloor947.lean",
+    "prints": 4,
+    "sha256": "d01a9034d0a0a38b49aa4bf84ff536eab7f24c2c600703cd7dffc9a1f0a9a5ad"
+  },
+  "XuGap.MagneticPhysicalScalarSlices947": {
+    "imports": [
+      "XuGap.MagneticJointPlaneFloor947",
+      "XuGap.MagneticDiracGreen947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticPhysicalScalarSlices947.lean",
+    "prints": 5,
+    "sha256": "385129fd4d141d4c68af71cd094c5e6a14177a79b97de0700df8310af6354eaa"
+  },
+  "XuGap.MagneticPhysicalSeam947": {
+    "imports": [
+      "XuGap.MagneticCrossSeam947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticPhysicalSeam947.lean",
+    "prints": 4,
+    "sha256": "38466ab142124c719374d1138fb4d4c24086962f0202b760f0c51a79ebb75eea"
+  },
+  "XuGap.MagneticProductFrame947": {
+    "imports": [
+      "XuGap.MagneticGroundProjection947",
+      "XuGap.MagneticLandauFiniteFubini947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticProductFrame947.lean",
+    "prints": 5,
+    "sha256": "57ea2004407a2708d7900740c5d40e2cd3281eb76fab0805b1909bf6506d65b5"
+  },
+  "XuGap.MagneticProductKernelBound947": {
+    "imports": [
+      "XuGap.MagneticBoundedKernel947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticProductKernelBound947.lean",
+    "prints": 2,
+    "sha256": "3e4a6d2f4bbfbcf52c9730e57ef9176348c0f3a29a3eac2f665fd5d71d3afe4c"
+  },
+  "XuGap.MagneticProjectedKernel947": {
+    "imports": [
+      "XuGap.MagneticProjectedPlane947",
+      "XuGap.MagneticProductFrame947",
+      "XuGap.MagneticKernelProjection947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticProjectedKernel947.lean",
+    "prints": 2,
+    "sha256": "b8d7516331e3560ceb2b4e1b6b99a53921e1e0e9c041e4990df6bb474e8f949a"
+  },
+  "XuGap.MagneticProjectedPlane947": {
+    "imports": [
+      "XuGap.MagneticGroundProjection947",
+      "XuGap.MagneticGroundDerivatives947",
+      "XuGap.MagneticTwoPlaneGap947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticProjectedPlane947.lean",
+    "prints": 9,
+    "sha256": "589a4e53b06345663518efd0394d047c08d59fbff2ba0b8d30aef02f67d55c62"
+  },
+  "XuGap.MagneticRealPlaneFloor947": {
+    "imports": [
+      "XuGap.MagneticProjectedKernel947",
+      "XuGap.MagneticMeasureBounds947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticRealPlaneFloor947.lean",
+    "prints": 3,
+    "sha256": "8bd0a0f16d5da05b1288c88e4964a589525debb3f16e30c2c761618cafc59dbe"
+  },
+  "XuGap.MagneticRectangleGreen947": {
+    "imports": [
+      "XuGap.MagneticGreen947",
+      "XuGap.MagneticMeasureBounds947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticRectangleGreen947.lean",
+    "prints": 2,
+    "sha256": "a0c84387e2c95a1f851f3b1cf544982c4253b2f31d2e438d17162425dd3776a5"
+  },
+  "XuGap.MagneticSectionHilbert947": {
+    "imports": [
+      "XuGap.MagneticLandauNormIdentity947",
+      "XuGap.MagneticSmoothResidueGraph947",
+      "XuGap.MagneticGroundFrame947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticSectionHilbert947.lean",
+    "prints": 14,
+    "sha256": "1dd062c2abbc215c8f30f99a8f29640d346cd85a34dcb4e11ee848c52305be69"
+  },
+  "XuGap.MagneticSliceDerivatives947": {
+    "imports": [
+      "XuGap.MagneticCoverCov947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticSliceDerivatives947.lean",
+    "prints": 6,
+    "sha256": "5f9602b8a92ca3db9ae040af1e9a9c4b1323e6cd8fdc46e4845a1bdb5ae504c8"
+  },
+  "XuGap.MagneticSmoothResidueGraph947": {
+    "imports": [
+      "XuGap.MagneticLandauUnwrappedMoments947",
+      "XuGap.MagneticCovariantFourier947",
+      "XuGap.MagneticFourierXDerivative947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticSmoothResidueGraph947.lean",
+    "prints": 3,
+    "sha256": "5976a53d6e60e165e4b2038154f644948b8972ff89c59d88d2e1699ff59cec3f"
+  },
+  "XuGap.MagneticSmoothWeakPairing947": {
+    "imports": [
+      "XuGap.MagneticLandauCore947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticSmoothWeakPairing947.lean",
+    "prints": 3,
+    "sha256": "4dca80f1a2e1fc96629402fe3d07baaa224965aa35f33077e86e691fd7092804"
+  },
+  "XuGap.MagneticSpin947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_reference_20261228/MagneticSpin947.lean",
+    "prints": 11,
+    "sha256": "2096243aadcf8b871946cc80df31fe3f1ebd5f531515cc6ec60507b18387a4af"
+  },
+  "XuGap.MagneticSpinComponentEnergy947": {
+    "imports": [
+      "XuGap.MagneticPhysicalScalarSlices947",
+      "XuGap.MagneticPhysicalEnergy947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticSpinComponentEnergy947.lean",
+    "prints": 9,
+    "sha256": "64466faa00b1ec3b103858d4acc0707f97e70bb10f5173df2069823ffbe3fe65"
+  },
+  "XuGap.MagneticTensorKernel947": {
+    "imports": [
+      "XuGap.MagneticProductKernelBound947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_four_dimensional_20261228/MagneticTensorKernel947.lean",
+    "prints": 2,
+    "sha256": "2a441b5f3d7a92582746c5aa7265261161f17dfc317f57625cbf386a1ab7dfd5"
+  },
+  "XuGap.MagneticTheta947": {
+    "imports": [
+      "XuGap.MagneticLandauFourierSynthesis947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_theta_20261228/MagneticTheta947.lean",
+    "prints": 7,
+    "sha256": "a921c30ca25ee0110ff4f38ab3d425292b1f1ee19ef3ee20778468268756f53e"
+  },
+  "XuGap.MagneticThetaJointDiff947": {
+    "imports": [
+      "XuGap.MagneticTheta947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticThetaJointDiff947.lean",
+    "prints": 12,
+    "sha256": "3ef06f6788ba1a1588814d156931af6e6b27c5010121db0f343cd997b734ba3f"
+  },
+  "XuGap.MagneticTwoPlaneGap947": {
+    "imports": [
+      "XuGap.MagneticSmoothResidueGraph947",
+      "XuGap.MagneticLandauNormIdentity947",
+      "XuGap.MagneticSmoothWeakPairing947",
+      "XuGap.MagneticLandauAdjointDecay947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_two_plane_20261228/MagneticTwoPlaneGap947.lean",
+    "prints": 2,
+    "sha256": "f4a13770868b75b7fa21113383ff1ad17b05303abc59408413daab529143444c"
+  },
+  "XuGap.NativeActualBackLinkSU947": {
+    "imports": [
+      "XuGap.NativeActualReflectedBackLink947"
+    ],
+    "path": "n1/research/mass_gap_native_original_word_color_axis_20261228/NativeActualBackLinkSU947.lean",
+    "prints": 5,
+    "sha256": "aca2b8ba70ad66f66772dbe5d4da8f3ca2cc87f3e12da4d48dd4877584fabfb0"
+  },
+  "XuGap.NativeActualBandFieldApply947": {
+    "imports": [
+      "XuGap.NativeActualFieldFlatten947",
+      "XuGap.NativeTransportedFieldRegroup947",
+      "XuGap.NativeActualWordTransportNorm947",
+      "XuGap.ActualNativePhysicalSignComparator"
+    ],
+    "path": "n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228/NativeActualBandFieldApply947.lean",
+    "prints": 3,
+    "sha256": "4a4b6aea122eb13b221cb2f067830bc6d581e00bc0f634de6a90b5d38398ddd0"
+  },
+  "XuGap.NativeActualChiralScalarPoint947": {
+    "imports": [
+      "XuGap.ActualFaithfulLabelForms",
+      "XuGap.ActualFaithfulScalarAnchors",
+      "XuGap.VectorCovariance"
+    ],
+    "path": "n1/research/mass_gap_u1_native_same_sector_scalar_20261229/NativeActualChiralScalarPoint947.lean",
+    "prints": 2,
+    "sha256": "ab850992b0fdcc717ba753f1c8efea5ec17bde9093ac8b1c549d05c2085dae97"
+  },
+  "XuGap.NativeActualDeckFrame947": {
+    "imports": [
+      "XuGap.NativeReflectedDeck947",
+      "XuGap.NativeReflectedPath947",
+      "XuGap.NativePActualLift947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_deck_backlink_20261228/NativeActualDeckFrame947.lean",
+    "prints": 7,
+    "sha256": "5a751083e6fe4e8abfd66fbdb50498cf3e358b129a2a21b1c21c420fa9a6264a"
+  },
+  "XuGap.NativeActualEucCoords947": {
+    "imports": [
+      "XuGap.NativeActualFieldFlatten947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_euclidean_color_pair_dec29/NativeActualEucCoords947.lean",
+    "prints": 2,
+    "sha256": "ee005908e56448aa5f74201cd223d576f84c50054eb14c8bedb47daaa09a7acc"
+  },
+  "XuGap.NativeActualEucField947": {
+    "imports": [
+      "XuGap.NativeActualEucFieldCore947",
+      "XuGap.NativeActualPhysicalFieldEnergy947"
+    ],
+    "path": "n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29/NativeActualEucField947.lean",
+    "prints": 3,
+    "sha256": "07be09f24ddef888e4f1d8564dc1623e7e53e1b7c538696e2f216e381c13ab3f"
+  },
+  "XuGap.NativeActualEucFieldCore947": {
+    "imports": [
+      "XuGap.NativeActualEucLinear947",
+      "XuGap.NativeActualEucMass947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_euclidean_color_pair_dec29/NativeActualEucFieldCore947.lean",
+    "prints": 3,
+    "sha256": "79bea5e1515ed855c03ace5c732aaf5ad1ebca8315c011b8b934a18b0f49a655"
+  },
+  "XuGap.NativeActualEucLinear947": {
+    "imports": [
+      "XuGap.NativeActualEucCoords947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_euclidean_color_pair_dec29/NativeActualEucLinear947.lean",
+    "prints": 1,
+    "sha256": "c25f702e2d4d3ebca84e145d349d7f430005dadc2354027f2f0ec8f31a469fe0"
+  },
+  "XuGap.NativeActualEucMass947": {
+    "imports": [
+      "XuGap.NativeActualEucCoords947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_euclidean_color_pair_dec29/NativeActualEucMass947.lean",
+    "prints": 1,
+    "sha256": "51dec670efbbee6fd9e894ab8f4b6521d3f4a98b7848584d75258406a7b9404d"
+  },
+  "XuGap.NativeActualFieldFlatten947": {
+    "imports": [
+      "XuGap.ActualNativeHalfOverlapComparator",
+      "XuGap.NativeReflectedTransportedBand947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_physical_curvature_raw_flatten_20261228/NativeActualFieldFlatten947.lean",
+    "prints": 5,
+    "sha256": "a24e523ee5c0fea38b69d6005fdc16a6e8de62d20c2da179ccfbf69aa79fa2ad"
+  },
+  "XuGap.NativeActualPairSiteKernel947": {
+    "imports": [
+      "XuGap.NativePairSiteGram947",
+      "XuGap.NativeReflectedGrid947"
+    ],
+    "path": "n1/research/mass_gap_native_paired_site_basis_and_torus_dec29/NativeActualPairSiteKernel947.lean",
+    "prints": 4,
+    "sha256": "fe9bce1687c304b9d4bc8af35dd9d370f2b0b8a0911843d92bb1357c108e3c13"
+  },
+  "XuGap.NativeActualPhysicalFieldEnergy947": {
+    "imports": [
+      "XuGap.NativeActualBandFieldApply947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228/NativeActualPhysicalFieldEnergy947.lean",
+    "prints": 3,
+    "sha256": "fa597f59628e7cecd294739d94e378a494f1c95d9ca7730e12c70bde97f62274"
+  },
+  "XuGap.NativeActualReflectedBackLink947": {
+    "imports": [
+      "XuGap.NativeActualDeckFrame947",
+      "XuGap.NativeReflectedPeriodizedEdge947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_deck_backlink_20261228/NativeActualReflectedBackLink947.lean",
+    "prints": 10,
+    "sha256": "998cf73f6d67c8b8945e6e781caa39e62f3f41a2a99479db0df00ba30b493940"
+  },
+  "XuGap.NativeActualSmoothBand947": {
+    "imports": [
+      "XuGap.NativeSmoothBandVector947",
+      "XuGap.NativeSmoothBandSpin947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeActualSmoothBand947.lean",
+    "prints": 3,
+    "sha256": "9fbb14b1c9770b7975505101800018300a2b8fdd8bdffd045006da03b75e003b"
+  },
+  "XuGap.NativeActualWordTransportNorm947": {
+    "imports": [
+      "XuGap.NativeActualWordTransportReflection947",
+      "XuGap.NativeActualBackLinkSU947",
+      "XuGap.NativeReflectedTransportedBand947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_word_transport_reflection_20261228/NativeActualWordTransportNorm947.lean",
+    "prints": 5,
+    "sha256": "d80ef270318b6f13eb79bf2a57896e949883ba56b57abef500891a26cc6f81af"
+  },
+  "XuGap.NativeActualWordTransportReflection947": {
+    "imports": [
+      "XuGap.NativeReflectedAxisRoster947",
+      "XuGap.NativeActualReflectedBackLink947",
+      "XuGap.NativeDonorColorEntries947",
+      "XuGap.ActualNativePhysicalSignPath"
+    ],
+    "path": "n1/research/mass_gap_native_actual_word_transport_reflection_20261228/NativeActualWordTransportReflection947.lean",
+    "prints": 3,
+    "sha256": "2f4f1819ae584baa8a541b5f4c4abb0d41810ccc9cab53f00ad6dc616eea2da0"
+  },
+  "XuGap.NativeBandNegation947": {
+    "imports": [
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_band_sign_involution_20261228/NativeBandNegation947.lean",
+    "prints": 7,
+    "sha256": "99c95147e043187ee5048d0abb516bfe0adc0d9790830a914c5b8dae361b2a67"
+  },
+  "XuGap.NativeColorMatrixBridge947": {
+    "imports": [
+      "XuGap.ActualNativeColorNorm",
+      "XuGap.NativePSU2947",
+      "XuGap.NativeMagneticNeutralLift947"
+    ],
+    "path": "n1/research/mass_gap_native_physical_color_donor_20261228/NativeColorMatrixBridge947.lean",
+    "prints": 16,
+    "sha256": "9849b05ab1ef8c34d517a5c4e34bd9464a2ac30e2e3139978e27de55fac80ad7"
+  },
+  "XuGap.NativeDonorBandBridge947": {
+    "imports": [
+      "XuGap.NativeDonorSpinMatrix947",
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeDonorBandBridge947.lean",
+    "prints": 3,
+    "sha256": "11572a491b5b656bf665f8b899ae84b83953db718f34edccf0278ed726962cb5"
+  },
+  "XuGap.NativeDonorColorBridge947": {
+    "imports": [
+      "XuGap.NativeColorMatrixBridge947"
+    ],
+    "path": "n1/research/mass_gap_native_physical_color_donor_20261228/NativeDonorColorBridge947.lean",
+    "prints": 9,
+    "sha256": "c6b5ed8d0a7aed4ab09a9cd0ea02870a938f2ac6932f50f4d479abc594f24327"
+  },
+  "XuGap.NativeDonorColorEntries947": {
+    "imports": [
+      "XuGap.NativeDonorColorReality947"
+    ],
+    "path": "n1/research/mass_gap_native_original_word_color_axis_20261228/NativeDonorColorEntries947.lean",
+    "prints": 4,
+    "sha256": "c56fa9a6d9a72e0e344324db18d97939763dece055ab8579a4656d3c57ce29f6"
+  },
+  "XuGap.NativeDonorColorReality947": {
+    "imports": [
+      "XuGap.NativeDonorColorBridge947"
+    ],
+    "path": "n1/research/mass_gap_native_original_word_color_axis_20261228/NativeDonorColorReality947.lean",
+    "prints": 7,
+    "sha256": "a4caf897e39f312d350a04dd265b4a400acddd0e4e2f1382e139dbfae0b018b3"
+  },
+  "XuGap.NativeDonorSpinBridge947": {
+    "imports": [
+      "XuGap.MagneticSpin947"
+    ],
+    "path": "n1/research/mass_gap_native_donor_spin_bridge_20261228/NativeDonorSpinBridge947.lean",
+    "prints": 13,
+    "sha256": "bcc4c892893c0fe57e4a05d675b26ab0fd21e267478881f14e326342b3e2cb22"
+  },
+  "XuGap.NativeDonorSpinMatrix947": {
+    "imports": [
+      "XuGap.NativeDonorSpinBridge947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeDonorSpinMatrix947.lean",
+    "prints": 3,
+    "sha256": "2b4847ffd857c3d1d03972ae44c091dd271fe001b4d07da6be38f0b819413ab4"
+  },
+  "XuGap.NativeExactEndpointSum947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228/NativeExactEndpointSum947.lean",
+    "prints": 1,
+    "sha256": "e50a1bd5ac874e77e1294276cf17d75db8be149d6360dc7d68c8e9eee5628e81"
+  },
+  "XuGap.NativeFunctionalAQuotient947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_u1_native_functional_ordered_budget_20261229/NativeFunctionalAQuotient947.lean",
+    "prints": 3,
+    "sha256": "d78b4748d1a2f5b9732fa10476da162f961d35ad85532e8a5e0c7ef6a6d0c447"
+  },
+  "XuGap.NativeGWActualAntiunitary947": {
+    "imports": [
+      "XuGap.NativeGWActualKernelReality947",
+      "XuGap.NativeGWMatrixProjection947"
+    ],
+    "path": "n1/research/mass_gap_native_antiunitary_profile_roster_integral_20261229/NativeGWActualAntiunitary947.lean",
+    "prints": 8,
+    "sha256": "91b88f5041a1738f845aea51303ba76725d33b1601095a5c906f557f35779f4b"
+  },
+  "XuGap.NativeGWActualGammaReality947": {
+    "imports": [
+      "XuGap.NativeGWGammaMatrixReality947",
+      "XuGap.ActualNativeOccupiedComparison"
+    ],
+    "path": "n1/research/mass_gap_native_occupied_gamma_reality_dec29/NativeGWActualGammaReality947.lean",
+    "prints": 1,
+    "sha256": "e86b20bfb4380f664e5c7e6bfe3df76b5a6523340345f5bf41d2f0ee833d3f43"
+  },
+  "XuGap.NativeGWActualInterpUpper947": {
+    "imports": [
+      "XuGap.NativeActualEucField947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sample_rank_four_20261229/NativeGWActualInterpUpper947.lean",
+    "prints": 1,
+    "sha256": "d373662c0ecb880c34bf687e1b3337cfcae394472f6dd4bbba1d56a85c3a24f3"
+  },
+  "XuGap.NativeGWActualInterpolatedRank947": {
+    "imports": [
+      "XuGap.NativeGWInterpolatedLowRank947",
+      "XuGap.NativeGWPatchRank947",
+      "XuGap.NativeGWOCCBinding947",
+      "XuGap.ActualNativeBandPatchEnergy",
+      "XuGap.ActualNativePatchEnergy"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sample_rank_four_20261229/NativeGWActualInterpolatedRank947.lean",
+    "prints": 1,
+    "sha256": "c0a32166bd8273add8c4807199e4fa332ffee162280fcce63a595bfbe519d668"
+  },
+  "XuGap.NativeGWActualKernelReality947": {
+    "imports": [
+      "XuGap.NativeGWActualGammaReality947"
+    ],
+    "path": "n1/research/mass_gap_native_raw_kernel_roster_complex_trace_20261229/NativeGWActualKernelReality947.lean",
+    "prints": 5,
+    "sha256": "ba4c4dd48e8bd0c57ec0bfeacdb3c9321d0ab8823c29728cbc54fac68edfae43"
+  },
+  "XuGap.NativeGWActualPair9FloorSampleRawHistorySourcePatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairRawHistorySourcePatch947",
+      "XuGap.NativePairBand7LiteralSampleBinder947",
+      "XuGap.NativePair9MeasuredFloor947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9FloorSampleRawHistorySourcePatch947.lean",
+    "prints": 1,
+    "sha256": "00b3b8f50479d4d9eef209b8e97f5b35f89c27c9775355b7c9027859daada745"
+  },
+  "XuGap.NativeGWActualPair9OrderedFixedSource947": {
+    "imports": [
+      "XuGap.NativeGWActualPair9FloorSampleRawHistorySourcePatch947",
+      "XuGap.NativePairActualOrderedScalarLimit947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedFixedSource947.lean",
+    "prints": 3,
+    "sha256": "6ef29343d5ecf260173b36f6153c83c3f07227c39852fe2e25d69161d8f0e47e"
+  },
+  "XuGap.NativeGWActualPair9OrderedSharedHistory947": {
+    "imports": [
+      "XuGap.NativeGWActualPair9OrderedVacuumSource947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedSharedHistory947.lean",
+    "prints": 1,
+    "sha256": "342dedb247b5f1270b4be22d8d5132f69ae891e3c9106b13aa9db9d571c321d9"
+  },
+  "XuGap.NativeGWActualPair9OrderedVacuumSource947": {
+    "imports": [
+      "XuGap.NativeGWActualPair9OrderedFixedSource947",
+      "XuGap.NativePairActualVacuumSource947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPair9OrderedVacuumSource947.lean",
+    "prints": 1,
+    "sha256": "86df9664aa2298e0bc7273d14ec08c4b8ff8497c889c724cad8ce6bf38b0f629"
+  },
+  "XuGap.NativeGWActualPairAllSourcePatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairGraphSourcePatch947",
+      "XuGap.NativeGWActualProjectedSampleCap947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairAllSourcePatch947.lean",
+    "prints": 2,
+    "sha256": "cd20588fd92e3068ba849d610bbade1b837bdd47818e5279838d201d95926953"
+  },
+  "XuGap.NativeGWActualPairFixedMarginPatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairPhysicalPatch947",
+      "XuGap.NativePairSafeMargin947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFixedMarginPatch947.lean",
+    "prints": 1,
+    "sha256": "d0879b3fa8642988f65f67d435fc0c117266a1931e62e38fb2111060c75ee365"
+  },
+  "XuGap.NativeGWActualPairFloorMarginPatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairFixedMarginPatch947",
+      "XuGap.NativePairSafeRealGeometry947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairFloorMarginPatch947.lean",
+    "prints": 1,
+    "sha256": "4d64b47cedb91b39b8ddb8763614cb6f3f698685c465987cf021a7319350785c"
+  },
+  "XuGap.NativeGWActualPairFrame947": {
+    "imports": [
+      "XuGap.NativeGWActualPairedRank947",
+      "XuGap.NativeGWFieldJEuc947",
+      "XuGap.NativeActualPairSiteKernel947"
+    ],
+    "path": "n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229/NativeGWActualPairFrame947.lean",
+    "prints": 1,
+    "sha256": "c4b4442be920eaf4efff8f9507b6522e362389fd065e3b14ae53a65f6db6d6a0"
+  },
+  "XuGap.NativeGWActualPairGraphSourcePatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairRankSourcePatch947",
+      "XuGap.ActualNativeQuaternionicGraph",
+      "XuGap.ActualNativePhysicalSignSize"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairGraphSourcePatch947.lean",
+    "prints": 2,
+    "sha256": "167fb65d90762d8d64158fac2758d274f19bb4f73dda963c8f8c775025dbbef0"
+  },
+  "XuGap.NativeGWActualPairPhysicalPatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairTerminalPatch947",
+      "XuGap.NativePairSafeLoss947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairPhysicalPatch947.lean",
+    "prints": 1,
+    "sha256": "6b5d87ddf9719937dcb8e418e60233d9ba0b81a0b76eb12480e2fcee1f70e83e"
+  },
+  "XuGap.NativeGWActualPairRankSourcePatch947": {
+    "imports": [
+      "XuGap.NativeGWActualRank4Sources947",
+      "XuGap.NativeGWActualPairFloorMarginPatch947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRankSourcePatch947.lean",
+    "prints": 2,
+    "sha256": "58383358d1847af2240d7f6fbd7545b7b34ed144719c6bdc5884aa6ae1f09a81"
+  },
+  "XuGap.NativeGWActualPairRawHistorySourcePatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairAllSourcePatch947",
+      "XuGap.NativePairActualRawMarginalRN947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualPairRawHistorySourcePatch947.lean",
+    "prints": 1,
+    "sha256": "e25a5d704919fceea57f27b674a852e5851a2ffa062a995d34d24c5aa7c81ece"
+  },
+  "XuGap.NativeGWActualPairRoster947": {
+    "imports": [
+      "XuGap.NativeGWActualPairFrame947",
+      "XuGap.NativePairSafeMass947",
+      "XuGap.NativePairTorusCount947",
+      "XuGap.NativePairProfileRead947"
+    ],
+    "path": "n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229/NativeGWActualPairRoster947.lean",
+    "prints": 1,
+    "sha256": "68b3aa2cdb99946bf757f4f08b0b6c7516b9ea895a734678e65cec85b38608ec"
+  },
+  "XuGap.NativeGWActualPairTerminalPatch947": {
+    "imports": [
+      "XuGap.NativeGWActualPairRoster947",
+      "XuGap.NativePairTerminalRoster947",
+      "XuGap.NativePairMarginalIntegral947"
+    ],
+    "path": "n1/research/overlap_adjoint_20261205/CommonRing/XuGap/NativeGWActualPairTerminalPatch947.lean",
+    "prints": 1,
+    "sha256": "db367f9085e14b0dfe06d5527cdf133eafb109dc2d01060eb1984683a97ce5ab"
+  },
+  "XuGap.NativeGWActualPairedExist947": {
+    "imports": [
+      "XuGap.NativeGWActualAntiunitary947",
+      "XuGap.ActualU2QuaternionicBasis"
+    ],
+    "path": "n1/research/mass_gap_native_actual_paired_kernel_exists_20261229/NativeGWActualPairedExist947.lean",
+    "prints": 1,
+    "sha256": "04105d918f4c1a97935afe2e89062d3f5e697616e4290f63ec747646080c2735"
+  },
+  "XuGap.NativeGWActualPairedRank947": {
+    "imports": [
+      "XuGap.NativeGWActualAntiunitary947",
+      "XuGap.NativeGWActualPairedExist947",
+      "XuGap.NativeGWPairedBasisRank947"
+    ],
+    "path": "n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229/NativeGWActualPairedRank947.lean",
+    "prints": 1,
+    "sha256": "1968ab9199f78fcd938ea48589023d6744ccd7e75586777d17ff63f0b5fe3604"
+  },
+  "XuGap.NativeGWActualProjectedSampleCap947": {
+    "imports": [
+      "XuGap.NativeGWActualPairedExist947",
+      "XuGap.NativeActualEucFieldCore947",
+      "XuGap.NativeGWQuantSampleSpan947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativeGWActualProjectedSampleCap947.lean",
+    "prints": 2,
+    "sha256": "dc75466ad0f485f0ad39f3874ae187bf04d7938f94e82efcf194540efea0069e"
+  },
+  "XuGap.NativeGWActualProjection947": {
+    "imports": [
+      "XuGap.NativeGWPairEigenspace947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWActualProjection947.lean",
+    "prints": 4,
+    "sha256": "bd4c69287acafdd4552aa9d01207f1ac8342864803d82cd994ecfc73b2900643"
+  },
+  "XuGap.NativeGWActualRank4Sources947": {
+    "imports": [
+      "XuGap.NativeGWActualInterpolatedRank947",
+      "XuGap.NativeGWActualInterpUpper947",
+      "XuGap.NativeGWActualSampleSpan947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sample_rank_four_20261229/NativeGWActualRank4Sources947.lean",
+    "prints": 1,
+    "sha256": "80b438ebd0c7ff519ce0a2783dc67a6b1a05bf61adc8b1c9b58e666b478fd646"
+  },
+  "XuGap.NativeGWActualSampleSpan947": {
+    "imports": [
+      "XuGap.NativeGWFieldChirality947",
+      "XuGap.NativeActualEucField947",
+      "XuGap.NativeGWQuantSampleSpan947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_sample_rank_four_20261229/NativeGWActualSampleSpan947.lean",
+    "prints": 1,
+    "sha256": "68c1683baac52d9b7f4d32c4035080b66e57d7cf03fa418a4465b7a82bc4b31d"
+  },
+  "XuGap.NativeGWBlockBinding947": {
+    "imports": [
+      "XuGap.NativeGWPreferredGap947",
+      "XuGap.NativeGWBlockGeometry947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWBlockBinding947.lean",
+    "prints": 3,
+    "sha256": "494c7a87d6142ebae2e8f93f53dd8b5d90de32a5bd6672393800133ade7fe0d2"
+  },
+  "XuGap.NativeGWBlockGeometry947": {
+    "imports": [
+      "XuGap.NativeGWActualProjection947",
+      "XuGap.NativeGWIndex947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWBlockGeometry947.lean",
+    "prints": 7,
+    "sha256": "ef5a103583f1a32a6a8d117325264b716282eab6595ecbfc8136b86e88641184"
+  },
+  "XuGap.NativeGWFieldChirality947": {
+    "imports": [
+      "XuGap.NativeGWOCCBinding947",
+      "XuGap.NativeActualEucFieldCore947"
+    ],
+    "path": "n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29/NativeGWFieldChirality947.lean",
+    "prints": 7,
+    "sha256": "19a00becd9774bfca3d41a1189491f1c51a881c2b4731c13b1b426a5c1f42bce"
+  },
+  "XuGap.NativeGWFieldJEuc947": {
+    "imports": [
+      "XuGap.NativeGWFieldJTwice947",
+      "XuGap.NativeGWActualAntiunitary947",
+      "XuGap.NativeActualEucFieldCore947"
+    ],
+    "path": "n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229/NativeGWFieldJEuc947.lean",
+    "prints": 1,
+    "sha256": "bc19550a2b3ba0d57f274dc5c4bbc34d4ead869fcbdc8539c6feb01ec819090e"
+  },
+  "XuGap.NativeGWFieldJTwice947": {
+    "imports": [
+      "XuGap.NativePairLocalColorJ947",
+      "XuGap.NativeReflectedGrid947"
+    ],
+    "path": "n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229/NativeGWFieldJTwice947.lean",
+    "prints": 1,
+    "sha256": "1a82e13b87060899da7fcb35068031c25f8721d499cac0702c0af9b7f4231193"
+  },
+  "XuGap.NativeGWGammaMatrixReality947": {
+    "imports": [
+      "XuGap.NativeGWGammaScalarReality947",
+      "XuGap.ActualNativeQuaternionicMatrix"
+    ],
+    "path": "n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29/NativeGWGammaMatrixReality947.lean",
+    "prints": 1,
+    "sha256": "70788b24c403ce7412a740fad5e00c17365f841bd43967a60c04e325030d5315"
+  },
+  "XuGap.NativeGWGammaScalarReality947": {
+    "imports": [
+      "XuGap.ActualNativeHalfOverlapComparator"
+    ],
+    "path": "n1/research/mass_gap_native_actual_gram_and_gamma_scalar_dec29/NativeGWGammaScalarReality947.lean",
+    "prints": 2,
+    "sha256": "09e91f24022ce78863e383ce726ea56418490838122616ee58b3e6d1c0c5b351"
+  },
+  "XuGap.NativeGWIndex947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_haar_gw_cutoff_20261228/NativeGWIndex947.lean",
+    "prints": 10,
+    "sha256": "403492b3601498b77e8177e0c9514448b72d6beb6e229363d274b8b3343a8a66"
+  },
+  "XuGap.NativeGWInterpolatedLowRank947": {
+    "imports": [
+      "XuGap.NativeGWStableLowRank947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWInterpolatedLowRank947.lean",
+    "prints": 1,
+    "sha256": "17568454fe3687457b5329e0ac02ed2555cf018c5a3a68193f95235a3c1e3064"
+  },
+  "XuGap.NativeGWLowEnergy947": {
+    "imports": [
+      "XuGap.NativeGWLowRoster947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWLowEnergy947.lean",
+    "prints": 6,
+    "sha256": "c4310afdebe7e5dcf2d16c542f858ffcf5d4f47724504501f04970d19598b497"
+  },
+  "XuGap.NativeGWLowRankPair947": {
+    "imports": [
+      "XuGap.NativeGWLowEnergy947",
+      "XuGap.NativeGWBlockBinding947",
+      "XuGap.NativeGWZeroRank947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWLowRankPair947.lean",
+    "prints": 10,
+    "sha256": "95e0e2e0376bc99ec1ae5aaff40e0d7a77074ddcc2bd0251b2102e7731d44062"
+  },
+  "XuGap.NativeGWLowRoster947": {
+    "imports": [
+      "XuGap.NativeGWActualProjection947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWLowRoster947.lean",
+    "prints": 4,
+    "sha256": "fd4ad11334356e068ec89999842eda1b0ac6fc37661569e07fb2aef435052540"
+  },
+  "XuGap.NativeGWMatrixProjection947": {
+    "imports": [
+      "XuGap.NativeGWIndex947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWMatrixProjection947.lean",
+    "prints": 4,
+    "sha256": "999a941db08d073cba00f75c5bf0779636d237a7c083cc2cb11403ce3ce072de"
+  },
+  "XuGap.NativeGWMatrixReflection947": {
+    "imports": [
+      "XuGap.NativeGWMatrixProjection947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWMatrixReflection947.lean",
+    "prints": 7,
+    "sha256": "f469acfaeff8878c18f1dd24227ea221e2c0c0841858ab029cd349132c2a609d"
+  },
+  "XuGap.NativeGWOCCBinding947": {
+    "imports": [
+      "XuGap.NativeGWMatrixReflection947",
+      "XuGap.ActualNativeOccupiedComparison"
+    ],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWOCCBinding947.lean",
+    "prints": 9,
+    "sha256": "a22a3278b1a32ce53795edb58e9a2e419c658130dfdeeba5bc394452f17d8d36"
+  },
+  "XuGap.NativeGWPairEigenspace947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWPairEigenspace947.lean",
+    "prints": 2,
+    "sha256": "917e6092117ed972b1a877b51f7ed8ad5879f5203c08aec9aa8a2640451551b7"
+  },
+  "XuGap.NativeGWPairedBasisRank947": {
+    "imports": [
+      "XuGap.ActualU2QuaternionicBasis"
+    ],
+    "path": "n1/research/mass_gap_native_paired_site_basis_and_torus_dec29/NativeGWPairedBasisRank947.lean",
+    "prints": 3,
+    "sha256": "d79ab24221a31004a0f1f70caa1d7bb6976c6cbb70a633ec755a0627672c08c5"
+  },
+  "XuGap.NativeGWPatchRank947": {
+    "imports": [
+      "XuGap.NativeGWMatrixProjection947",
+      "XuGap.ActualNativeOccupiedComparison",
+      "XuGap.ActualNativeBandPatchEnergy",
+      "XuGap.ActualNativePatchEnergy"
+    ],
+    "path": "n1/research/mass_gap_native_actual_OCCC_patch_rank_and_color_moments_20261228/NativeGWPatchRank947.lean",
+    "prints": 2,
+    "sha256": "4fe56433e85c9676a4d4bd8d282fd2edecbc481e239f7196f171d1d87a28dd2e"
+  },
+  "XuGap.NativeGWPreferredGap947": {
+    "imports": [
+      "XuGap.NativeGWActualProjection947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWPreferredGap947.lean",
+    "prints": 3,
+    "sha256": "6be2249f57e7008069fac6c77a3218a14993ae135a4413339d9093ded6c86799"
+  },
+  "XuGap.NativeGWQuantSampleSpan947": {
+    "imports": [
+      "XuGap.NativeSampleQuantitativeGram947"
+    ],
+    "path": "n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29/NativeGWQuantSampleSpan947.lean",
+    "prints": 2,
+    "sha256": "d21d7a403a9d393fc271c3d9938107d198cb217e96360beffa2b818fddce428f"
+  },
+  "XuGap.NativeGWStableLowRank947": {
+    "imports": [
+      "XuGap.NativeGWLowRankPair947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWStableLowRank947.lean",
+    "prints": 3,
+    "sha256": "daf80af09df19afbd8e8205ee88cb85e3e65d8fa97d14a20ab1e46efdca8742a"
+  },
+  "XuGap.NativeGWZeroRank947": {
+    "imports": [
+      "XuGap.NativeGWBlockBinding947"
+    ],
+    "path": "n1/research/mass_gap_native_gw_paired_rank_49_dec29/NativeGWZeroRank947.lean",
+    "prints": 6,
+    "sha256": "4d224db48d2e662b0c5d60cda84f44e6216b7dbbb0dd34ce92c218700726154f"
+  },
+  "XuGap.NativeGridCells947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/NativeGridCells947.lean",
+    "prints": 8,
+    "sha256": "d6b5fe61d5c754e61d3e50650cf95c9f501112b51d9f3b6aeab6db3f5e7e772c"
+  },
+  "XuGap.NativeGridChargedGram947": {
+    "imports": [
+      "XuGap.NativeGridReferenceGram947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_neutral_full_20261228/NativeGridChargedGram947.lean",
+    "prints": 4,
+    "sha256": "d832f565195ab4eccc76c5af57fb30c79c9c81e9c840e627c1b4f3b24b0d95b5"
+  },
+  "XuGap.NativeGridHaar947": {
+    "imports": [
+      "XuGap.NativeGridCells947",
+      "XuGap.MagneticCoverDescent947",
+      "XuGap.MagneticLandauNormIdentity947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/NativeGridHaar947.lean",
+    "prints": 3,
+    "sha256": "b4372e44a78113e74c3bfe0940c91d2fe4b770dec00c6bdcb28391fe6faaf7f1"
+  },
+  "XuGap.NativeGridReferenceGram947": {
+    "imports": [
+      "XuGap.NativeGridSmoothSampling947",
+      "XuGap.NativeGridHaar947",
+      "XuGap.MagneticGroundFrameActual947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_neutral_full_20261228/NativeGridReferenceGram947.lean",
+    "prints": 3,
+    "sha256": "78b836d74b5ae6082084330e23893dffe892e1b358fef2ad0671dfe428ed3414"
+  },
+  "XuGap.NativeGridSmoothSampling947": {
+    "imports": [
+      "XuGap.NativeGridStep947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/NativeGridSmoothSampling947.lean",
+    "prints": 4,
+    "sha256": "22cda6c2449767472f0f594c5e4d7a4ed1629581585d26747efbe133b69fb8da"
+  },
+  "XuGap.NativeGridStep947": {
+    "imports": [
+      "XuGap.NativeGridCells947"
+    ],
+    "path": "n1/research/mass_gap_magnetic_smooth_grid_20261228/NativeGridStep947.lean",
+    "prints": 8,
+    "sha256": "daf7ef36ffff57942de90e305d5b035a35b1fad0dacfc822fdd8af868ad056be"
+  },
+  "XuGap.NativeMagneticAdmissibleLift947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativeMagneticAdmissibleLift947.lean",
+    "prints": 4,
+    "sha256": "41b5918f06221edc2d063949e8213d1a64d792b0f7cfb983a9e3d6b31238dee6"
+  },
+  "XuGap.NativeMagneticCayley947": {
+    "imports": [
+      "XuGap.NativeMagneticPerturbCovariance947",
+      "XuGap.NativePSU2947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_p_sampling_20261228/NativeMagneticCayley947.lean",
+    "prints": 7,
+    "sha256": "364e4df3c8f618e05e46fe297348feb653accfb617684c19bc0320425088cd0d"
+  },
+  "XuGap.NativeMagneticNeutralLift947": {
+    "imports": [
+      "XuGap.NativeGridChargedGram947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativeMagneticNeutralLift947.lean",
+    "prints": 12,
+    "sha256": "a7c35e6cb7c077aad244c34dc34ef511f28eef9ac074c31393ef84b47e4f283f"
+  },
+  "XuGap.NativeMagneticPerturbBound947": {
+    "imports": [
+      "XuGap.NativeMagneticNeutralLift947"
+    ],
+    "path": "n1/research/mass_gap_native_p_coercivity_20261228/NativeMagneticPerturbBound947.lean",
+    "prints": 5,
+    "sha256": "3671f02d6777e03720aec12ee94d466d00ade7a2d4d24a148b27fe4dd094dead"
+  },
+  "XuGap.NativeMagneticPerturbCovariance947": {
+    "imports": [
+      "XuGap.NativePTransitions947",
+      "XuGap.NativeMagneticNeutralLift947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativeMagneticPerturbCovariance947.lean",
+    "prints": 3,
+    "sha256": "a7783c5578087b6d5b3b2387982b70f0692f25a1c1d47464b997a80a2635a516"
+  },
+  "XuGap.NativeMagneticSampling947": {
+    "imports": [
+      "XuGap.NativeMagneticCayley947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_p_sampling_20261228/NativeMagneticSampling947.lean",
+    "prints": 7,
+    "sha256": "afca0190a9096b7d8b1c36adf17679998d0d801e21915d49c480f4c38ac3d636"
+  },
+  "XuGap.NativeOverlapGradientSymbol947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_free_gradient_20261228/NativeOverlapGradientSymbol947.lean",
+    "prints": 4,
+    "sha256": "79a2035b6cfff7e9f4fc60f8ed216851b6e97d7f470f13bcb5961169ddbcfcdd"
+  },
+  "XuGap.NativeOverlapSpinSymbol947": {
+    "imports": [
+      "XuGap.NativeOverlapGradientSymbol947",
+      "XuGap.MagneticGammaHermitian947"
+    ],
+    "path": "n1/research/mass_gap_native_free_gradient_20261228/NativeOverlapSpinSymbol947.lean",
+    "prints": 4,
+    "sha256": "9c2158cc7a5b6a5fb4c1be62dec81b211e3203de775339f27b00b7a9938a816e"
+  },
+  "XuGap.NativePActualLift947": {
+    "imports": [
+      "XuGap.NativePSU2947",
+      "XuGap.NativeMagneticAdmissibleLift947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePActualLift947.lean",
+    "prints": 4,
+    "sha256": "2583f2f7485b2ddc6c940e1e3c51ba67fd523b917cb77fa872b38795d4893deb"
+  },
+  "XuGap.NativePSU2947": {
+    "imports": [
+      "XuGap.NativePTransitionCocycle947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePSU2947.lean",
+    "prints": 7,
+    "sha256": "5113652285bd390a892510c83ba064550b4f96398df9958beca8482d4d8cd025"
+  },
+  "XuGap.NativePTransitionCocycle947": {
+    "imports": [
+      "XuGap.NativePTransitions947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePTransitionCocycle947.lean",
+    "prints": 3,
+    "sha256": "28099fe36603839312c33e5294de8bffcd1e8818bbc4dad01ece85a19de56f6a"
+  },
+  "XuGap.NativePTransitions947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePTransitions947.lean",
+    "prints": 17,
+    "sha256": "e65768c25d40d23b386a93bbbe8153c4042e9e9234a29b75305f33839ab77c4b"
+  },
+  "XuGap.NativePair9ActualMarkedBinder947": {
+    "imports": [
+      "XuGap.NativePairContinuumTraceBound947",
+      "XuGap.NativePairProfileRead947",
+      "XuGap.NativePairBasisIndependence947",
+      "XuGap.NativePairActualBasisChange947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePair9ActualMarkedBinder947.lean",
+    "prints": 2,
+    "sha256": "1092f350b32f5c172a2dd27d4d7ea5567b5e0e6e73fa3128e79b00cebc615dc7"
+  },
+  "XuGap.NativePair9MeasuredFloor947": {
+    "imports": [
+      "XuGap.NativePair9ActualMarkedBinder947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePair9MeasuredFloor947.lean",
+    "prints": 2,
+    "sha256": "2faf9b1a02ca4614712bad6293fc34921155574eeea24fe532bdebdb9363b2d6"
+  },
+  "XuGap.NativePairActualBasisChange947": {
+    "imports": [
+      "XuGap.NativePairSameSpanBasisChange947",
+      "XuGap.NativeGWFieldJEuc947",
+      "XuGap.NativeGWActualPairedExist947",
+      "XuGap.NativePairComplexTrace947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualBasisChange947.lean",
+    "prints": 3,
+    "sha256": "6e175e8039dd6cac95d428aefac3ea109cbff6794c880155460469e70d2d357b"
+  },
+  "XuGap.NativePairActualOrderedScalarLimit947": {
+    "imports": [
+      "XuGap.NativePairActualSelectedScalarLimit947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualOrderedScalarLimit947.lean",
+    "prints": 1,
+    "sha256": "a6ecf500b8e405be8a8224a12af8cf1f198b01625117cfc96a64ca5425b88cce"
+  },
+  "XuGap.NativePairActualRawMarginalRN947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualRawMarginalRN947.lean",
+    "prints": 1,
+    "sha256": "f6f531cd879bd982e99fd59118e0b9410444c190f922d0147f412d0272a060cb"
+  },
+  "XuGap.NativePairActualSelectedScalarLimit947": {
+    "imports": [
+      "XuGap.NativePairMarginalIntegral947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualSelectedScalarLimit947.lean",
+    "prints": 1,
+    "sha256": "d3554637f40a2d426eb982369580e59e94896a8ddf8a20f1474cf511c4740b34"
+  },
+  "XuGap.NativePairActualVacuumSource947": {
+    "imports": [
+      "XuGap.NativePairActualRawMarginalRN947",
+      "XuGap.NativePairMarginalIntegral947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairActualVacuumSource947.lean",
+    "prints": 3,
+    "sha256": "ff43674d38629e080e0176f75270627c8ae367efc16ddba20326c1922a0a6e2a"
+  },
+  "XuGap.NativePairBand7ActualSampleRead947": {
+    "imports": [
+      "XuGap.NativePairBand7WeightedRead947",
+      "XuGap.NativePairActualBasisChange947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairBand7ActualSampleRead947.lean",
+    "prints": 4,
+    "sha256": "2ea9b7a43bd593a5f236e0905169227695c70d2d30f5a3e88496dcb7737907d3"
+  },
+  "XuGap.NativePairBand7LiteralSampleBinder947": {
+    "imports": [
+      "XuGap.NativePairBand7ActualSampleRead947",
+      "XuGap.NativePair9ActualMarkedBinder947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairBand7LiteralSampleBinder947.lean",
+    "prints": 2,
+    "sha256": "1154a5f5774157cc96b1f458f07e5ebec0cf30e93a495460ac63a0b017115f1e"
+  },
+  "XuGap.NativePairBand7WeightedRead947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairBand7WeightedRead947.lean",
+    "prints": 4,
+    "sha256": "d320ea88f0f7a9b022c4902a3038cd6f34a93d3b154b002075c2a13f5b9f5137"
+  },
+  "XuGap.NativePairBasisIndependence947": {
+    "imports": [
+      "XuGap.NativePairComplexTrace947"
+    ],
+    "path": "n1/research/mass_gap_native_mixed_wick_and_pair_basis_20261229/NativePairBasisIndependence947.lean",
+    "prints": 3,
+    "sha256": "55d327d8fec8d961a20a76b1adbda4a76b9e1b4c35b465f115681488f745fce8"
+  },
+  "XuGap.NativePairComplexTrace947": {
+    "imports": [
+      "XuGap.NativeActualPairSiteKernel947",
+      "XuGap.NativePairScalarGram947"
+    ],
+    "path": "n1/research/mass_gap_native_raw_kernel_roster_complex_trace_20261229/NativePairComplexTrace947.lean",
+    "prints": 4,
+    "sha256": "7ee4cec75c50cf426f6a0198a5a01a3ae83564d6be8b0cd8f6c9203a27c9dbbe"
+  },
+  "XuGap.NativePairContinuumTraceBound947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairContinuumTraceBound947.lean",
+    "prints": 3,
+    "sha256": "260c0a838b76fc845ac83457991c7b30acd02fe6e8e2d1242bb40460f8313f98"
+  },
+  "XuGap.NativePairLocalColorJ947": {
+    "imports": [
+      "XuGap.ActualNativeColorReality",
+      "XuGap.NativePairTwoVectorBessel947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_euclidean_color_pair_dec29/NativePairLocalColorJ947.lean",
+    "prints": 4,
+    "sha256": "00b48eb0945d10ceb3754ed24c6973bcd120f3f5c522409bbba1eecbe95a9d28"
+  },
+  "XuGap.NativePairMarginalIntegral947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_antiunitary_profile_roster_integral_20261229/NativePairMarginalIntegral947.lean",
+    "prints": 2,
+    "sha256": "5b033f8aac48a1aaf333bac7e41226f1ea63f83408f41023983449d5cc0a2f4b"
+  },
+  "XuGap.NativePairProfileRead947": {
+    "imports": [
+      "XuGap.NativePairComplexTrace947",
+      "XuGap.NativePairRosterMass947"
+    ],
+    "path": "n1/research/mass_gap_native_antiunitary_profile_roster_integral_20261229/NativePairProfileRead947.lean",
+    "prints": 3,
+    "sha256": "82eb3ded401c3b7a12831ef68ac895041e8de9722ec39b0ea34129fc28f7e0b0"
+  },
+  "XuGap.NativePairRosterMass947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_raw_kernel_roster_complex_trace_20261229/NativePairRosterMass947.lean",
+    "prints": 1,
+    "sha256": "30670026f5a2feaaae7e769abb76db2844e92bc2fdd9ac09db25632e1deff2e4"
+  },
+  "XuGap.NativePairSafeGeometry947": {
+    "imports": [
+      "XuGap.NativePairTorusCount947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairSafeGeometry947.lean",
+    "prints": 1,
+    "sha256": "0df10d343f2ba27147560574421060d452187ca1f57182cb4492ecacde5d324c"
+  },
+  "XuGap.NativePairSafeLoss947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229/NativePairSafeLoss947.lean",
+    "prints": 1,
+    "sha256": "f2eeb081e12c21e765230da6574be4cbe21cf075a1158c278465e7407025c761"
+  },
+  "XuGap.NativePairSafeMargin947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_common_covariance_paired_roster_replay_20261229/NativePairSafeMargin947.lean",
+    "prints": 3,
+    "sha256": "105dee1d6dd10741a95730ad92ac1a8bd0487fbba017d4b63399423dab5065ee"
+  },
+  "XuGap.NativePairSafeMass947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_paired_site_basis_and_torus_dec29/NativePairSafeMass947.lean",
+    "prints": 1,
+    "sha256": "f87831ac05e3c1cb9078a66716d5a797ae5fdeaeab505938a5a41f10962ec8e4"
+  },
+  "XuGap.NativePairSafeRealGeometry947": {
+    "imports": [
+      "XuGap.NativePairSafeGeometry947"
+    ],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairSafeRealGeometry947.lean",
+    "prints": 2,
+    "sha256": "fc346cab665d10340a65108f8f91a8b3144cb4f4a83bfb359646560e5302fc23"
+  },
+  "XuGap.NativePairSameSpanBasisChange947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229/NativePairSameSpanBasisChange947.lean",
+    "prints": 3,
+    "sha256": "e008c9fd59530f57ce6f8e4b1a3fd381a2fe740a3e15e5afac62c0fa902e949a"
+  },
+  "XuGap.NativePairScalarGram947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_pair_scalar_gram_dec29/NativePairScalarGram947.lean",
+    "prints": 4,
+    "sha256": "8c5ffa92574cae547c5d85a477f67a23cae741c1c578a52a8bca822f56a353be"
+  },
+  "XuGap.NativePairSiteAlgebra947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_pair_site_and_reduced_projection_20261229/NativePairSiteAlgebra947.lean",
+    "prints": 5,
+    "sha256": "86e2231403e134c7e37e11483c4bf13452be5f120e13e69b3f1a93df32f15705"
+  },
+  "XuGap.NativePairSiteGram947": {
+    "imports": [
+      "XuGap.NativePairSiteGramForm947",
+      "XuGap.NativePairScalarGram947"
+    ],
+    "path": "n1/research/mass_gap_native_paired_site_basis_and_torus_dec29/NativePairSiteGram947.lean",
+    "prints": 3,
+    "sha256": "f3ccf411f4072d0b9d2cba55c4a2c61a276db2c22703cbccfbb30b0d8a371d03"
+  },
+  "XuGap.NativePairSiteGramForm947": {
+    "imports": [
+      "XuGap.NativePairLocalColorJ947",
+      "XuGap.NativePairSiteAlgebra947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_gram_and_gamma_scalar_dec29/NativePairSiteGramForm947.lean",
+    "prints": 1,
+    "sha256": "43d44a34ad5487cbe9d7499f3e6cf0fa5054f27c3ec98dca3b7b06f2f538269e"
+  },
+  "XuGap.NativePairTerminalRoster947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_antiunitary_profile_roster_integral_20261229/NativePairTerminalRoster947.lean",
+    "prints": 1,
+    "sha256": "1dad520b2e89b2b1754c602ee426ff086f584d5b47d0b81733ebcb6fb0b41381"
+  },
+  "XuGap.NativePairTorusCount947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_paired_site_basis_and_torus_dec29/NativePairTorusCount947.lean",
+    "prints": 7,
+    "sha256": "b7539dead39bb7f94e72d2301eb9775dbc04fb8cf46912710393e2e2add6a54a"
+  },
+  "XuGap.NativePairTwoVectorBessel947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_pair_site_and_reduced_projection_20261229/NativePairTwoVectorBessel947.lean",
+    "prints": 1,
+    "sha256": "77ce386f6ac8df27e1729267298bb0ea921ca77ec060e5f40793ead06c36e04e"
+  },
+  "XuGap.NativeReflectedActualLift947": {
+    "imports": [
+      "XuGap.NativeReflectedP947",
+      "XuGap.NativePActualLift947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_p_sampling_20261228/NativeReflectedActualLift947.lean",
+    "prints": 4,
+    "sha256": "a89becddafec99ee694ef1ab7227632065948a4f5af9861db2234179a7063ec4"
+  },
+  "XuGap.NativeReflectedAxisRoster947": {
+    "imports": [
+      "XuGap.NativeReflectedPath947",
+      "XuGap.NativeReflectedGrid947",
+      "XuGap.NativeReflectedLiftConjugacy947",
+      "XuGap.ActualNativeOrderedTransport"
+    ],
+    "path": "n1/research/mass_gap_native_original_word_color_axis_20261228/NativeReflectedAxisRoster947.lean",
+    "prints": 5,
+    "sha256": "fd673a30de6651fc0cde5a32a1bd175aeb43f0b9f14355764353ebddb58ede4e"
+  },
+  "XuGap.NativeReflectedBandKernel947": {
+    "imports": [
+      "XuGap.NativeReflectedBandSpin947",
+      "XuGap.NativeReflectedHaar947",
+      "XuGap.ActualNativeBandSignHaar",
+      "XuGap.ActualNativeBandOperatorMoments"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_kernel_transport_20261228/NativeReflectedBandKernel947.lean",
+    "prints": 9,
+    "sha256": "6a50335d011876b63c7bce4fc63b86120a11f4c475973bbc9f3c3b8e34be487d"
+  },
+  "XuGap.NativeReflectedBandOperator947": {
+    "imports": [
+      "XuGap.NativeReflectedBandKernel947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_kernel_transport_20261228/NativeReflectedBandOperator947.lean",
+    "prints": 2,
+    "sha256": "93b1a7daf39cd9fea87718fc48e3aff03cbb2a82c8f87036403684ca90adf071"
+  },
+  "XuGap.NativeReflectedBandSpin947": {
+    "imports": [
+      "XuGap.NativeReflectedBandVector947",
+      "XuGap.NativeReflectedDirac947",
+      "XuGap.NativeDonorBandBridge947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedBandSpin947.lean",
+    "prints": 5,
+    "sha256": "ef88aeeee3f5fb0cac177f97fa68f06ed4965953da905273b3f7056c1135b46e"
+  },
+  "XuGap.NativeReflectedBandVector947": {
+    "imports": [
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedBandVector947.lean",
+    "prints": 9,
+    "sha256": "43d92a8a00c61e2401cd7a01ce19f0f2fc404fabae4fb87dc8cc05f09845b5a1"
+  },
+  "XuGap.NativeReflectedDeck947": {
+    "imports": [
+      "XuGap.NativeReflectedGrid947",
+      "XuGap.NativeReflectedLiftConjugacy947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_deck_backlink_20261228/NativeReflectedDeck947.lean",
+    "prints": 8,
+    "sha256": "5666d3780bb74b6450899e6883e56b35b6906c7479878da78357c0267d481b07"
+  },
+  "XuGap.NativeReflectedDirac947": {
+    "imports": [
+      "XuGap.NativeDonorSpinBridge947",
+      "XuGap.NativeReflectedP947",
+      "XuGap.MagneticMixedDerivatives947",
+      "XuGap.MagneticGammaHermitian947",
+      "XuGap.NativeMagneticPerturbBound947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedDirac947.lean",
+    "prints": 9,
+    "sha256": "590780992f2494eaaca845fee48949b471e6503154e51253309bc1f7a7794e1b"
+  },
+  "XuGap.NativeReflectedGrid947": {
+    "imports": [
+      "XuGap.NativeReflectedBandVector947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedGrid947.lean",
+    "prints": 4,
+    "sha256": "53de0735abd0aded1c820ac2159ab2c9baeb191e5734482741192061b0ecd864"
+  },
+  "XuGap.NativeReflectedHaar947": {
+    "imports": [
+      "XuGap.NativeReflectedBandVector947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedHaar947.lean",
+    "prints": 4,
+    "sha256": "96223e2b55b5d77ed9cba5625364c2f14d9f8502274f30fd8d134ffda270f2ab"
+  },
+  "XuGap.NativeReflectedLiftConjugacy947": {
+    "imports": [
+      "XuGap.NativeReflectedActualLift947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_kernel_transport_20261228/NativeReflectedLiftConjugacy947.lean",
+    "prints": 6,
+    "sha256": "d7316c2dd4fc883eb2b7304b24085225c9f456a41ccf5575b7d5f0003d9824ce"
+  },
+  "XuGap.NativeReflectedP947": {
+    "imports": [
+      "XuGap.NativeMagneticSampling947",
+      "XuGap.NativePTransitionCocycle947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_p_sampling_20261228/NativeReflectedP947.lean",
+    "prints": 8,
+    "sha256": "650331901ab5ad32df2d6d0fcff3be2b986224f6166f860cccfd35a6cb1e2105"
+  },
+  "XuGap.NativeReflectedPath947": {
+    "imports": [
+      "XuGap.NativeReflectedBandVector947",
+      "XuGap.ActualMagneticPathTransport"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_dirac_band_path_grid_20261228/NativeReflectedPath947.lean",
+    "prints": 5,
+    "sha256": "4a4ae8c3a0f04f5926f88f8f524d5f448aa1981b13cc904de63a9b9364424c15"
+  },
+  "XuGap.NativeReflectedPeriodizedEdge947": {
+    "imports": [
+      "XuGap.NativeReflectedDeck947",
+      "XuGap.NativeReflectedPath947"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_deck_backlink_20261228/NativeReflectedPeriodizedEdge947.lean",
+    "prints": 2,
+    "sha256": "b323bb250bd90bb3ba4ca3228f0f04c4de5c6104633a69631da5aba869550ae4"
+  },
+  "XuGap.NativeReflectedTransportedBand947": {
+    "imports": [
+      "XuGap.NativeReflectedBandOperator947",
+      "XuGap.NativeReflectedGrid947",
+      "XuGap.ActualNativeSpinColorLift",
+      "XuGap.ActualNativeColorNorm"
+    ],
+    "path": "n1/research/mass_gap_native_reflected_kernel_transport_20261228/NativeReflectedTransportedBand947.lean",
+    "prints": 9,
+    "sha256": "a5c09fab036c5feeefcf8fc4cb521d5f73d9ece0bedbb86e6384cbf54b768e9b"
+  },
+  "XuGap.NativeRingNeutralRank947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_u1_actual_full_ring_energy_source_20261229/NativeRingNeutralRank947.lean",
+    "prints": 3,
+    "sha256": "7e499da70fc552be7ababe36cdb82cf31bf719fbc65251ce45e1f2b90dcc3bb8"
+  },
+  "XuGap.NativeSampleQuantitativeGram947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_gamma_field_chirality_quant_sample_dec29/NativeSampleQuantitativeGram947.lean",
+    "prints": 3,
+    "sha256": "ef4afff160c6a259bff1d10c78c10d6093b723bbd54df29ad4c6f7e93c1bb33e"
+  },
+  "XuGap.NativeSchurRowCol947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_free_gradient_20261228/NativeSchurRowCol947.lean",
+    "prints": 1,
+    "sha256": "dc7cb98ab30829f01aa4c66fc898ee9481b347bb326fa68a8b3c6bd633e4b58d"
+  },
+  "XuGap.NativeSmoothBandAlias947": {
+    "imports": [
+      "XuGap.NativeOverlapGradientSymbol947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandAlias947.lean",
+    "prints": 5,
+    "sha256": "4008fd07c1debe0a32d28841e09da44e38c54459550d9a9597c4822953c16490"
+  },
+  "XuGap.NativeSmoothBandAliasSum947": {
+    "imports": [
+      "XuGap.NativeSmoothBandRealDenom947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandAliasSum947.lean",
+    "prints": 6,
+    "sha256": "6786105ecd71c8ed0a86023bd62042c1913929db3b82a245f7ce59a13550a795"
+  },
+  "XuGap.NativeSmoothBandDirichlet947": {
+    "imports": [
+      "XuGap.NativeActualSmoothBand947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandDirichlet947.lean",
+    "prints": 4,
+    "sha256": "4e95a559740d217f0e5aef31c5d5d0822b06e38e6850c9888f05be1d1635431c"
+  },
+  "XuGap.NativeSmoothBandFilled947": {
+    "imports": [
+      "XuGap.NativeSmoothBandNonprincipal947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandFilled947.lean",
+    "prints": 6,
+    "sha256": "659409d8459d80e263da67b9002775b5be87f90db45443f4e8d8e4bbf9732492"
+  },
+  "XuGap.NativeSmoothBandNonprincipal947": {
+    "imports": [
+      "XuGap.NativeSmoothBandPrincipal947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandNonprincipal947.lean",
+    "prints": 8,
+    "sha256": "d0038ead3ca1a5fe4242e87db995db058de19e0bb72c02c370fe5269d348c2ec"
+  },
+  "XuGap.NativeSmoothBandOrigin947": {
+    "imports": [
+      "XuGap.NativeSmoothBandFilled947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandOrigin947.lean",
+    "prints": 5,
+    "sha256": "374f5b4c7aea1a7a8db61fbe9bf3d26d6d6ff2feffc4b3e9451f8e79bebaa472"
+  },
+  "XuGap.NativeSmoothBandPrincipal947": {
+    "imports": [
+      "XuGap.NativeSmoothBandRegular947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandPrincipal947.lean",
+    "prints": 13,
+    "sha256": "f201c488f80c111beb0435bea0d24aa3ca92c272a33ec90e8f8f208710fd4b7d"
+  },
+  "XuGap.NativeSmoothBandRealDenom947": {
+    "imports": [
+      "XuGap.NativeSmoothBandAlias947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandRealDenom947.lean",
+    "prints": 5,
+    "sha256": "43af2707836794223dd27abf1bdc6de01fc3ffbf2c20dd4fa3e797ae8a841763"
+  },
+  "XuGap.NativeSmoothBandRegular947": {
+    "imports": [
+      "XuGap.NativeSmoothBandDirichlet947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_origin_20261228/NativeSmoothBandRegular947.lean",
+    "prints": 12,
+    "sha256": "0790798af0faa2042320789e2f3b647491473cd8ffc5a9542c02820b4627f523"
+  },
+  "XuGap.NativeSmoothBandSpin947": {
+    "imports": [
+      "XuGap.NativeOverlapSpinSymbol947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandSpin947.lean",
+    "prints": 5,
+    "sha256": "6b04365d559806e9e2c3da3e5facb856d3122066417178a5c46d5dafdd9f4cd1"
+  },
+  "XuGap.NativeSmoothBandVector947": {
+    "imports": [
+      "XuGap.NativeSmoothBandAliasSum947"
+    ],
+    "path": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandVector947.lean",
+    "prints": 3,
+    "sha256": "a9f15beaa36262103da67d701814ebe448d34d7bf65e5c820a86aef8a69f58ad"
+  },
+  "XuGap.NativeTransportedFieldRegroup947": {
+    "imports": [
+      "XuGap.ActualMagneticTransportedConvolution",
+      "XuGap.NativeExactEndpointSum947"
+    ],
+    "path": "n1/research/mass_gap_native_actual_field_apply_energy_uniform_threshold_20261228/NativeTransportedFieldRegroup947.lean",
+    "prints": 1,
+    "sha256": "054021ba1cf3f37214ebc358eca6b2cc4a540ed3dcd66da2c598b5044d634a36"
+  }
+}

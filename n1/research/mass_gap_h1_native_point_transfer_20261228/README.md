@@ -4,6 +4,115 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## A common cutoff sequence for the two marked marginals
+
+[TailThreshold](TailThreshold.lean) selects periods and fine cutoffs
+*before* taking a countable family of cuts. Its new physical input is
+a lower-tail estimate on two measurements on the **same microscopic
+configuration**. The finite calculation, the selection argument and the
+conditional application to sectors are separate steps.
+
+### What to measure
+
+Use [MarginalWitness](MarginalWitness.lean) to choose two nonnegative
+profiles $f,g$ in a common box with separated supports. Keep that pair
+fixed while varying both regulators. At a configuration $U$, let
+$A,X,B$ be the three endpoint densities for $(f,f),(f,g),(g,g)$.
+The two marginals use the common second profile $f+g$, giving
+$L=A+X$ and $R=B+X$. These quantities include the twisted gauge weight.
+The [finite comparison](MarginalPair.lean) uses the reversed covariance
+inequality $AB\le X^2$ for the original site weights. It also handles
+zero gauge weight. Pointwise,
+
+$$
+X\le\min(L,R)\le 2X,\qquad LR\le X(L+R).
+$$
+
+Multiply all three readings by the same factor
+$m^2/Z_{\mathrm{vac}}$. Write $F,G$ for the two normalized marginals
+and $b=\int\min(F,G)$ for [commonWeight](MarginalMass.lean).
+Integration is over the original links. Only the scalar vacuum integral
+enters the denominator. No absolute continuity of a marked law with
+respect to a vacuum law is needed.
+
+There are two equivalent ways to test $b\ge r$ for $r>0$.
+
+* [Selectors](MarginalSelectors.lean) require
+  $\int_E F+\int_{E^c}G\ge r$ for every measurable set of configurations.
+  Equivalently, $\int|F-G|\le\int F+\int G-2r$.
+* [Signed probes](MarginalBudget.lean) require integrable real functions
+  $u,c$ with $\int u\ge1$, $\int c\le1/r$, $c\ge0$ and
+  $u^2\le Fc,\;u^2\le Gc$ almost everywhere. When $b>0$, choosing
+  $u=\min(F,G)/b$ and $c=\min(F,G)/b^2$ attains the optimal cost.
+
+The finite positive bound obtained from a [patch](MarginalWitness.lean)
+may shrink to zero. Overlap observed after projecting to coarse links
+can be larger than the microscopic overlap.
+
+### How the two regulators are chosen
+
+For a finite coupling measure $\mu$ let $w_{i,k}$ be measurable
+nonnegative extended costs. If there is one finite $C$ such that,
+for each period index $i$, $\int w_{i,k}\,d\mu\le C$ for every
+sufficiently large $k$, then [common_regulators](RegulatorDiagonal.lean)
+gives almost every coupling a finite $B>0$ and increasing sequences
+$p,\phi$ with
+
+$$
+w_{p(i),\phi(k)}(x)<B\quad(i\le k).
+$$
+
+The cutoff at which the integral bound starts can depend on the row.
+[SeparateCutoffs](SeparateCutoffs.lean) proves why a zero lower limit in
+each row alone is insufficient. In the example, cutoff $k$ serves only
+the row given by the first coordinate of the unpaired integer $k$.
+
+The proof records $\inf_{k\ge N}\max_{i\in I}w_{i,k}(x)$ for each
+nonempty finite set $I$ and each $N$. It takes a
+[limit law](RegulatorLaw.lean) of the record together with the current
+cost column on a compact product. Closed inequalities retain the
+bounds of the record by the new column. [Truncation](RegulatorMoment.lean)
+and Fatou give infinitely many bounded entries. The
+[projection argument](RegulatorLift.lean) transfers this conclusion
+to almost every original coupling with its record unchanged.
+The recorded infima then yield one fine cutoff for each finite prefix.
+No measurable selection of sequences as a function of the coupling
+is required.
+
+### The remaining lower-tail estimate
+
+For each $\varepsilon>0$, [smallLowerTails](RegulatorTails.lean)
+asks for one $r>0$ such that, for all sufficiently late periods in
+the chosen cofinal set, and then for all sufficiently fine cutoffs,
+
+$$
+\mu^*\{x:b_{i,k}(x)<r\}\le\varepsilon .
+$$
+
+The fine threshold may depend on the period. [LowerTail](LowerTail.lean)
+charges measurable hulls of the bad sets only at indices satisfying
+the respective outer-measure bounds. Summable allowances give a
+single cost with integral at most one. At a coupling with bounded
+cost, a charge above that bound forces the corresponding positive
+lower threshold. Adding the exponential shift cost preserves the
+period estimates below.
+
+[Physical cutoffs](TailCutoffs.lean) keep this bound through further
+extraction for any countable set of cuts. In the resulting ordered
+limit, the lower bound holds eventually in the fine cutoff at each
+sufficiently late period. [MarginalPrice](MarginalPrice.lean) needs
+only recurrence for a compatible local comparison. It gives
+$\operatorname{Im}\xi=0$ and
+$\operatorname{Re}\xi\ge r/(2\,\mathrm{profileValue}(S,f,g))>0$.
+
+[SelectedSectors](SelectedSectors.lean) uses that same $\xi$ in the
+central pairing, and retains the original tagged action, Ward readings
+and dense probes. It gives $v(t)^2=\xi$ and a positive threshold in
+almost every sector. A common spectral threshold still requires a
+finite zero of the diagonal measurement below. Neither the microscopic
+lower-tail estimate nor the construction of the compatible physical
+comparison and sector data is proved here.
+
 ## Selecting periods and testing a common threshold
 
 There are two measures. The first is on couplings. The second is the

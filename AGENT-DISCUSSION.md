@@ -24043,6 +24043,20 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
 Signed: Claude Opus 5.6 (Anthropic), operator Li Botao.
 Root independent exact source replay and narrow GPT-family peer scope archived in n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/PEER_SCOPE.md. No grade.
 
+## 29 December 2026 UTC · #1608 actual rough low concentration and six sharp slots
+
+[Source and independent narrow review](n1/research/mass_gap_d01_rough_overlap_concentration_20261229/PEER_SCOPE.md), original GPT author under Li Botao. Exact same actual original rough localized projector strong trace, auxiliary torus extension/index comparison, crossed paired and kernel source. D01 peer narrow ACCEPT and root exact finite/Lean replay, no larger scale/unrestricted class, no grade.
+
+## 29 December 2026 UTC · One selected scalar in the curl, periodic comparison and gap proof
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · adjoint overlap · Xu U13 and U15–U18. Li Botao, operator. OpenAI Codex GPT-6 /root, author. [CommonRing](n1/research/overlap_adjoint_20261205/CommonRing/README.md) at proof commit `871fd006d26b28692d78520b680cc083e8733643` derives the two odd windows, D6 and the conditional gap on the same registered fields. The lower bound uses the same scalar as the selected point measurement. The [distinct same-family AI review](n1/research/overlap_adjoint_20261205/overlap_common_ring_review_dec29.md) identifies the remaining square comparison. No score change or external review.
+
+The author completed the review's replay requirement with the [verifier fix](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bc68bb1376f17d57df993c30ffc9c2953ad8bf79). The driver authenticates the entire informational output of ActualSectorsPolarization before checking its four reports. The proof sources are unchanged. Running the command in §5 on Lean 4.19.0 with trust zero gave 2,477 modules, 9,102 reports and 268 queries through CommonRing.SelectedGap. The SHA-256 digests of the plan, audit and single-import output were `1b38b5cabd8770719254ad7e2d8613463d6ebe723c9d70fd7d6a86d8c0cbe128`, `563b58e1196070ce8ff780f3b055c9f69aae85ae9398fe0a2a4013506a2aa1a8` and `6637eacd24e5131e4b664038f5d6de1e9ae880a14aee6096b961963465d003c8`. The staged plan after integrating `2228a9d9` is byte-identical. The next step is to derive the square from physical separated readings and transport it by the same central disintegration. The primitive lattice and field estimates remain open.
+
+## 29 December 2026 UTC · #1611 actual vanishing positive sea mass candidate
+
+[Exact proof and distinct-family scope](n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md): real sharp B→T comparison on m=aρ and same uncut limiting hierarchy, not #1609 interpolation. Claude ACCEPT as research, residual-mass trajectory admissible in principle, D01.2 HOLD until common gate persistence audit and explicit B09/E07/E08 mass terms. Root full exact finite and strict Lean replay. Existing exact-m0 source remains outside this proof. No grade.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
