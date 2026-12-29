@@ -107,6 +107,8 @@ At the logarithmic Wilson coupling [bulk pressure](simple_pressure.md) gives a c
 
 [Above equal flavors](sqcd_excess.md) treats every $N_f>N_c$, with negative gluino insertions. The residual Gram determinant includes regular propagation on the complement of the zero modes. A point-source argument gives strictness on separated regions. [Matrix checks](check_sqcd_excess.py) include extra zero pairs.
 
+[Small-mass expansions](soft_expansion.md) give power and logarithm asymptotics of the signed finite integrals at fixed lattice for general compact groups. [A scalar window](sqcd_window.md) resolves a strictly positive part of the two-color SQCD response at every positive coupling, including $y=g/\sqrt2$. [A site weight](sqcd_site.md) gives nonvanishing of the ordinary word for a small generic modification of the action. [Radial](check_soft_expansion.py) and [matrix checks](check_sqcd_window.py) cover the exponents and angular factors.
+
 [Simultaneous removal](higgs_soft.md) treats $s=t^{-1/2}$ and a pinned real orbit $R$ with $R/s\to\infty$, including charged light matter. It compares the full residual measures to order $s/R$. [The BV comparison](higgs_soft_bv.md) keeps the correction to the gauge ghost. [The $SO(4)$ test](check_higgs_soft.py) includes a divergent imaginary displacement with controlled differences.
 
 [Cubic reduction](higgs_cubic.md) includes a growing superpotential Hessian and the three-adjoint example. [The central gauge term](extended_reduction.md) explains the background shift of the gauge-ghost antifield. Check [the mass powers and ghost profiles](check_higgs_cubic.py).
