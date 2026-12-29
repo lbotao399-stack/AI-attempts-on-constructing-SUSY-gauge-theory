@@ -1,0 +1,12 @@
+SY2 1/108 1/36
+m1SY1 0 0
+m2 5/54 5/18
+minusQ2U0 0 0
+minusQ1U1new -11/108 -11/36
+minusQ1W0/24 1/12 1/4
+SUM 1/12 1/4 Y8 2 6
+Q1_m1ZB 8/27 8/9
+Q1_U1chi0 -5/18 -5/6
+Q1_tree_terms_sum 1/54 1/18
+PASS exact fixed residual Cartan split; no physical coefficient
+EXIT 0
