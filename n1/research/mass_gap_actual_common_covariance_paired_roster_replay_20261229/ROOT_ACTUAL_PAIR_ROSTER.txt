@@ -1,0 +1,5 @@
+START NativeGWActualPairRoster947
+68b3aa2cdb99946bf757f4f08b0b6c7516b9ea895a734678e65cec85b38608ec  XuGap/NativeGWActualPairRoster947.lean
+'XuGap.NativeGWActualPairRoster947.actual_rank4_safe_profile_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

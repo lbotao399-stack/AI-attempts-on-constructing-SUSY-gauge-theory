@@ -1,0 +1,5 @@
+# Actual common covariance and same-F paired roster replay
+
+Twelve exact supplemental Lean modules, 21 root independent trust-zero standard-axiom reports, precise same-original donor pins and separate scientific source reviews. The original tagged point read and native transformation law give actual same-field covariance; actual graph-cyclic local words, vacuum and native charge bounds give the corresponding core charge intertwining. The same-F paired kernel gives true finite site frame mass/cap and safe fixed roster read. These are actual typed connectors with explicitly retained physical common-class action and source conditions, not a proof of strict marked physical positivity or every continuum Ward relation. No score changes.
+
+Separate independent Energy/Gram trial audit for #1392 supplies the three selected sharp-vacuum distances from the actual original same coefficients under the named sector/field assumptions. This is an alternative conditional helper, not a proof of their lattice realization.

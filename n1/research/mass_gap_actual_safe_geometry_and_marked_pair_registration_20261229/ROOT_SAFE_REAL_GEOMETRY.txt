@@ -1,0 +1,14 @@
+VERIFY NativePairTorusCount947
+'XuGap.NativePairTorusCount947.valInterval_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.cyclicNear_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.cyclicHalf_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.allCoord_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.oneCoord_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.badDifferences_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairTorusCount947.badPair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY NativePairSafeGeometry947
+'XuGap.NativePairSafeGeometry947.safePair_integer_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY NativePairSafeRealGeometry947
+'XuGap.NativePairSafeRealGeometry947.floor_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSafeRealGeometry947.safePair_real_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROOT PASS

@@ -1,0 +1,11 @@
+test_exterior_word (__main__.SharpLines.test_exterior_word) ... ok
+test_input_sources (__main__.SharpLines.test_input_sources) ... ok
+test_interpolation (__main__.SharpLines.test_interpolation) ... ok
+test_paired_blocks (__main__.SharpLines.test_paired_blocks) ... ok
+test_scalar_obstructions (__main__.SharpLines.test_scalar_obstructions) ... ok
+test_singular_separation (__main__.SharpLines.test_singular_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.850s
+
+OK

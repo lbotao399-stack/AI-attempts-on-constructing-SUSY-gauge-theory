@@ -1,0 +1,8 @@
+START ActualTaggedCompactCovarianceFromMix
+76b10fa95a7d86970fa526989f76464f895a3b00f8e5113d7dbca3fd5e5f24e2  XuGap/ActualTaggedCompactCovarianceFromMix.lean
+'XuGap.actualTaggedCompactCovariance_fromMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualCoreChargeIntertwining
+704ecb0005bfc4cb403065da1258cc8192177ad427ef167387251eaa265fc998  XuGap/ActualCoreChargeIntertwining.lean
+'XuGap.actualCoreChargeIntertwines_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreChargeIntertwines_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCoreChargeIntertwines_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+START ActualTaggedPolarQ
+be3d620a5243523afa9b280ec3451c1229c756ca3330f53d381b6e1ef3b97997  XuGap/ActualTaggedPolarQ.lean
+'XuGap.actualTaggedPolarQ_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualTaggedCoreChargeIntertwines
+403a1ed76178df3e30edbec6ee692df74f7b9b687810195b9994b9be0a0e33e1  XuGap/ActualTaggedCoreChargeIntertwines.lean
+'XuGap.actualTaggedCoreCharge_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]

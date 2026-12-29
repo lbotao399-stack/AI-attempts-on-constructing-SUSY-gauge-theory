@@ -1,0 +1,12 @@
+'SharpLines.partner_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.pair_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.pair_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.sum_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.matching_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.zero_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.both_zero_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.erase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpLines.matchCount' does not depend on any axioms
+'SharpLines.matching_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -22907,6 +22907,35 @@ Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
 
+## 2026-12-29 · #305 · independent sharp height substitutions in the full coefficient ket
+
+Adjoint overlap D01.2 and XuGap U08–U09, task
+`overlap-adjoint-20261205`. Input
+[`c9eb248ac7947fc4d526403cf213bfc4d142b7da`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/c9eb248ac7947fc4d526403cf213bfc4d142b7da).
+[Proof commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/676bef02e60c970e92508c915404458a41623e02/n1/research/mass_gap_d01_sharp_lines_20261229).
+
+[Matching the singular blocks](n1/research/mass_gap_d01_sharp_lines_20261229/sharp_lines.md)
+recovers the repeated quaternion line without dividing by a small
+singular value. The original integrated comparison error for two
+independently projected rows of the same chirality is rapid at all
+heights, with arbitrary unfiltered retained spectators. The derivation
+uses the stated one-probe bounds and selected plateau order.
+[Opposite signs](n1/research/mass_gap_d01_sharp_lines_20261229/mixed_rows.md)
+have an exact off-diagonal residual. Two algebraic examples rule
+out a deduction of unrestricted rapid variation from those probe
+bounds alone.
+[Simultaneous interpolation](n1/research/mass_gap_d01_sharp_lines_20261229/interpolation.md)
+gives a matching bound for arbitrary signs and degree. A polynomial
+cost suffices at each fixed degree on the specified event. A uniform
+cost gives summability at every fixed radius. Controlling the remaining
+source integral, including invisible low subspaces, is still open.
+
+All six Python groups passed. All twelve Lean declarations replayed at
+trust zero with standard axioms. These are finite checks. Independent
+scientific review pending. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
 ## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
 
 Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on

@@ -1,0 +1,8 @@
+START NativePairSafeLoss947
+f2eeb081e12c21e765230da6574be4cbe21cf075a1158c278465e7407025c761  XuGap/NativePairSafeLoss947.lean
+'XuGap.NativePairSafeLoss947.physical_safe_loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+START NativePairSafeMargin947
+105dee1d6dd10741a95730ad92ac1a8bd0487fbba017d4b63399423dab5065ee  XuGap/NativePairSafeMargin947.lean
+'XuGap.NativePairSafeMargin947.safeMargin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSafeMargin947.safeMargin_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairSafeMargin947.safeMargin_pays_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

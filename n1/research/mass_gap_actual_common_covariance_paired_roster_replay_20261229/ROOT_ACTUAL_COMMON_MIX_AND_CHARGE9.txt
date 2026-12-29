@@ -1,0 +1,17 @@
+START ActualFaithfulChartCommonForms
+f1286b5b18e138c9278e2ed33722a9519e2e26e5e651ec96b24e419eb99ed047  XuGap/ActualFaithfulChartCommonForms.lean
+'XuGap.actualFaithfulChart_form_of_RealRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFaithfulChart_commonForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualTaggedPointReadLinear
+5c2e9edadd221d5d70aa0bb1295888a6c60a9aa26f181629d45385028557b479  XuGap/ActualTaggedPointReadLinear.lean
+'XuGap.actualTaggedCompactSmear_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualTaggedPointRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualCommonChartCovarianceFromMix
+40a174af497f79aedf0d8260adcafc4a56312379a7b5b94fcfa3a996ca7d45d1  XuGap/ActualCommonChartCovarianceFromMix.lean
+'XuGap.actualTaggedPointRead_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonChart_covariance_fromMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+START ActualOriginalChargeSeminorm
+caede7cebb2ca115413904ac69b7012ae35da4cc85447c83d0ed7a1379694c07  XuGap/ActualOriginalChargeSeminorm.lean
+'XuGap.actualPlainCharge_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSliceCore_commPlainCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPlainCharge_semiregular' depends on axioms: [propext, Classical.choice, Quot.sound]

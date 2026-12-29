@@ -1,0 +1,3 @@
+START NativeGWActualPairFrame947
+c4b4442be920eaf4efff8f9507b6522e362389fd065e3b14ae53a65f6db6d6a0  XuGap/NativeGWActualPairFrame947.lean
+'XuGap.NativeGWActualPairFrame947.actual_pair_frame_mass_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
