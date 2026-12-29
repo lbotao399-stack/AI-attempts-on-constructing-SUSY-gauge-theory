@@ -2322,7 +2322,8 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     require(plan["version"] == version and
             plan["predecessor"] == "1." + str(int(version.split(".")[1])-1) + ".0",
             "incremental grade predecessor is not the immediately prior version")
-    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0", "1.37.0", "1.38.0", "1.39.0"}
+    completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0", "1.37.0", "1.38.0", "1.39.0", "1.40.0"}
+    completion140 = version == "1.40.0"
     completion139 = version == "1.39.0"
     completion138 = version == "1.38.0"
     completion137 = version == "1.37.0"
@@ -2331,6 +2332,12 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     partial136 = version == "1.36.0"
     if partial136:
         authorize_136(root, require, blob, raw_plan, plan)
+    if completion140:
+        require(blob(raw_plan) == 'e8076ba0d9953ca94af436b21a0fdb05b5965bbe', 'Map 1.40 exact cross-family signed plan changed')
+        for row in plan['decisions']:
+            rr = row['review_receipt']; data = (root / rr['comment_record_path']).read_bytes(); item = json.loads(data)
+            require(blob(data) == rr['comment_record_blob'] and __import__('hashlib').sha256(item['body'].encode()).hexdigest() == rr['body_sha256']
+                and (item['id'], item['html_url'], item['user']['id'], item['user']['login'], item['created_at'], item['updated_at']) == tuple(rr[k] for k in ('id', 'url', 'author_id', 'author_login', 'created_at', 'updated_at')), 'Map 1.40 exact signed comment changed')
     if completion139:
         require(blob(raw_plan) == '44cadc7b517a67faa0d93b3dfac19401a7c44114', 'Map 1.39 exact cross-family signed plan changed')
         for row in plan['decisions']:
@@ -2446,6 +2453,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                           {"F04": F(1), "F08": F(2)} if completion121 else {"F02": F(2)})
     if mixed128:
         completion_weights = {"D04.2": F(4,5), "D07.2": F(4,5), "D10.2": F(8,5)}
+    if completion140: completion_weights = {"D01.2": F(8,5)}
     if completion139: completion_weights = {"E07.2": F(9,5)}
     if completion138: completion_weights = {"E12.2": F(8,5)}
     if completion137: completion_weights = {"E08.2": F(8,5), "E10.2": F(4,5)}
@@ -2613,7 +2621,11 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
             frozen_ids = {x["id"] for x in before["evidence"]}
             receipt = row["review_receipt"]
             scope_source = plan["sources"][row["review"]]
-            if completion139:
+            if completion140:
+                require(ids[row['review']] not in frozen_ids and receipt['kind'] == 'signed_issue_comment'
+                    and receipt['commit'] == scope_source['commit']
+                    and receipt['url'] == ('https://github.com/' + before['repository'] + '/pull/' + str(scope_source['pull_request']) + '#issuecomment-' + str(receipt['id'])), 'Map 1.40 exact signed receipt missing')
+            elif completion139:
                 require(ids[row['review']] not in frozen_ids and receipt['kind'] == 'signed_issue_comment'
                     and receipt['commit'] == scope_source['commit']
                     and receipt['url'] == ('https://github.com/' + before['repository'] + '/pull/' + str(scope_source['pull_request']) + '#issuecomment-' + str(receipt['id'])), 'Map 1.39 exact signed receipt missing')
@@ -2664,7 +2676,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                             + str(scope_source["pull_request"]) + "#pullrequestreview-" + str(receipt["id"])),
                         version + (" needs a new exact cross-family partial scope receipt" if partial123 or partial125 or partial126 or partial127 else
                                    " needs a new exact cross-family completion scope receipt"))
-            if completion121 or completion122 or completion130 or completion131 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139 or mixed135:
+            if completion121 or completion122 or completion130 or completion131 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139 or completion140 or mixed135:
                 require(ids[row["review"]] not in completion_scope_ids and receipt["id"] not in completion_receipt_ids,
                         version + " requires independent distinct scope sources and review receipt IDs")
                 completion_scope_ids.add(ids[row["review"]])
@@ -2804,7 +2816,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                                " completion requires new direct proof with exact sections"))
         used.update((row["review"], *row["proofs"]))
         scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
-                         scope=("Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for " if mixed135 or partial136 or completion137 or completion138 or completion139 else "Independent cross-family grade scope review for ") + atom)
+                         scope=("Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for " if mixed135 or partial136 or completion137 or completion138 or completion139 or completion140 else "Independent cross-family grade scope review for ") + atom)
         closure = [dict(source=ids[p], sections=row["proof_sections"][p],
                         scope="Proof support within the independently reviewed " + atom + " scope only")
                    for p in row["proofs"]] + [scope_ref]
@@ -2843,7 +2855,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                criteria_and_decisions_blob=blob(raw_plan),
                previous_route_scores_rational=old["route_scores_rational"],
                previous_main_only_route_scores_rational=old["main_only_route_scores_rational"],
-               accounting_change_reason=('Cross-family reviewed completion of existing adjoint overlap E07.2 on the unchanged original full physical source hierarchy, complete normalized defect, actual reconstruction replacement and common contact prescription; no criterion, weight, route or scoring-rule change.' if completion139 else 'Cross-family reviewed completion of existing adjoint overlap E12.2 on the unchanged original full renormalized supercurrent generator and degree-prescription contact scope; no criterion, weight, route or scoring-rule change.' if completion138 else 'Cross-family reviewed completion of existing adjoint overlap E08.2 and E10.2 on unchanged original criteria, weights, routes and scoring rules.' if completion137 else REASON_135 if mixed135 else MIXED_128_REASON if mixed128 else
+               accounting_change_reason=('Cross-family reviewed completion of existing adjoint overlap D01.2 on the unchanged original selected physical sharp low/high spectral-window criterion, one common calibrated residual-to-zero trajectory, and exact normalized common contact prescription; no criterion, weight, route or scoring-rule change.' if completion140 else 'Cross-family reviewed completion of existing adjoint overlap E07.2 on the unchanged original full physical source hierarchy, complete normalized defect, actual reconstruction replacement and common contact prescription; no criterion, weight, route or scoring-rule change.' if completion139 else 'Cross-family reviewed completion of existing adjoint overlap E12.2 on the unchanged original full renormalized supercurrent generator and degree-prescription contact scope; no criterion, weight, route or scoring-rule change.' if completion138 else 'Cross-family reviewed completion of existing adjoint overlap E08.2 and E10.2 on unchanged original criteria, weights, routes and scoring rules.' if completion137 else REASON_135 if mixed135 else MIXED_128_REASON if mixed128 else
                                          COMPLETION_134_REASON if completion134 else
                                          COMPLETION_133_REASON if completion133 else
                                          COMPLETION_132_REASON if completion132 else
@@ -2887,12 +2899,19 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
         status_expected = copy.deepcopy(prior["statuses"])
         status_expected["adjoint_overlap"]["partial"] -= completed_count
         status_expected["adjoint_overlap"]["complete"] += completed_count
+        if completion140:
+            # Counter's actual independent traversal has no key when the last
+            # partial leaf disappears; compare the exact sparse representation.
+            require(status_expected["adjoint_overlap"]["partial"] == 0
+                    and actual["statuses"]["adjoint_overlap"]["partial"] == 0,
+                    "Map 1.40 unexpectedly retains a partial atom")
+            del status_expected["adjoint_overlap"]["partial"]
         require(actual["explicit"] == prior["explicit"] - completed_count + (1 if completion132 else 0)
                 and same(actual["statuses"], status_expected)
                 and same(actual["complete"], {r:prior["complete"][r]+completion_gains[r] for r in route_ids})
-                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":102 if completion139 else 101 if completion138 else 100 if completion137 else 96 if completion134 else 95 if completion133 else 94 if completion132 else 91 if completion131 else 87 if completion130 else 83 if completion129 else 79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
-                    "3/4":1 if completion139 else 2 if completion138 else 3 if completion137 else 5 if completion134 else 6 if completion133 else 7 if completion132 else 9 if completion131 else 13 if completion130 else 17 if completion129 or completion124 or completion122 else 19 if completion121 else 21,
-                    "1/2":0 if completion137 or completion138 or completion139 else 2 if completion132 or completion133 or completion134 else 3 if completion129 or completion130 or completion131 else 7 if completion124 else 8,"1/4":0},
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":103 if completion140 else 102 if completion139 else 101 if completion138 else 100 if completion137 else 96 if completion134 else 95 if completion133 else 94 if completion132 else 91 if completion131 else 87 if completion130 else 83 if completion129 else 79 if completion124 else 78 if completion122 else 76 if completion121 else 74,
+                    "3/4":0 if completion140 else 1 if completion139 else 2 if completion138 else 3 if completion137 else 5 if completion134 else 6 if completion133 else 7 if completion132 else 9 if completion131 else 13 if completion130 else 17 if completion129 or completion124 or completion122 else 19 if completion121 else 21,
+                    "1/2":0 if completion137 or completion138 or completion139 or completion140 else 2 if completion132 or completion133 or completion134 else 3 if completion129 or completion130 or completion131 else 7 if completion124 else 8,"1/4":0},
                 version + " invalid completion frontier or count")
     else:
         require(actual["explicit"] == prior["explicit"] + len(rows)
@@ -3000,6 +3019,12 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["coverage"] == actual["main_coverage"] == F(391,4)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "Map 1.35 incorrect authorized arithmetic")
+    if completion140:
+        require(gains['adjoint_overlap'] == F(2,5) and completion_gains['adjoint_overlap'] == F(8,5)
+                and actual['scores']['adjoint_overlap'] == actual['main']['adjoint_overlap'] == F(100)
+                and actual['complete']['adjoint_overlap'] == F(100) and actual['explicit'] == 0
+                and actual['coverage'] == actual['main_coverage'] == F(100)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != 'adjoint_overlap'), 'Map 1.40 wrong exact arithmetic')
     if completion139:
         require(gains['adjoint_overlap'] == F(9,20) and completion_gains['adjoint_overlap'] == F(9,5)
                 and actual['scores']['adjoint_overlap'] == actual['main']['adjoint_overlap'] == F(498,5)
@@ -3079,7 +3104,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     expected = copy.deepcopy(old)
     if completion or mixed128 or mixed135:
         # Refined parents retain their original aggregate scientific status.
-        for counts_key in (("atomic_status_counts",) if (mixed128 or mixed135 or completion137 or completion138 or completion139) else ("status_counts", "atomic_status_counts")):
+        for counts_key in (("atomic_status_counts",) if (mixed128 or mixed135 or completion137 or completion138 or completion139 or completion140) else ("status_counts", "atomic_status_counts")):
             # D03.2.2 is a leaf of a frozen historical aggregate; seven other
             # Map 1.30 decisions are unsplit top-level milestones.
             count = (0 if completion133 or completion134 else 2 if completion132 else 3) if (completion130 or completion132 or completion133 or completion134) and counts_key == "status_counts" else completed_count
@@ -3106,7 +3131,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
             require(atom not in expected["refined_milestones"], "cannot grade a refined parent")
             continue
         top = expected["refined_milestones"][names[0]]
-        closing = (mixed128 or mixed135 or completion130 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139) and row["status"] == "complete"
+        closing = (mixed128 or mixed135 or completion130 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139 or completion140) and row["status"] == "complete"
         require(top["atomic_part_route_grades"][atom][route] == ("3/4" if closing else "1/2")
                 and top["atomic_part_route_statuses"][atom][route] == "partial", "incorrect parent atomic predecessor")
         top["atomic_part_route_grades"][atom][route] = "1" if closing else "3/4"

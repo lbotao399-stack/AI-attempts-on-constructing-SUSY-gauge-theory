@@ -1919,7 +1919,8 @@ def render(project, assessment, task_document):
         grade_only = assessment["map_version"] == "1.13.0" or incremental
         mixed_128 = assessment["map_version"] in {"1.28.0","1.35.0"}
         dual_completion = assessment["map_version"] in {"1.21.0", "1.22.0"}
-        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0", "1.37.0", "1.38.0", "1.39.0"}
+        completion = assessment["map_version"] in {"1.20.0", "1.21.0", "1.22.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0", "1.37.0", "1.38.0", "1.39.0", "1.40.0"}
+        completion140 = assessment["map_version"] == "1.40.0"
         completion139 = assessment["map_version"] == "1.39.0"
         completion138 = assessment["map_version"] == "1.38.0"
         completion137 = assessment["map_version"] == "1.37.0"
@@ -1943,7 +1944,10 @@ def render(project, assessment, task_document):
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
             if incremental:
-                if completion139:
+                if completion140:
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " completion of existing D01.2 gate**"
+                elif completion139:
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " completion of existing E07.2 gate**"
                 elif completion138:
@@ -2043,6 +2047,9 @@ def render(project, assessment, task_document):
                                + f"Total: +{score_text(total_weight)} completed-weight, +{score_text(proof_credit)} graded proof credit"
                                + f" and +{score_text(scope_credit)} scope-grade credit."
                                + " Original refined parent aggregate scientific statuses are unchanged.")
+                elif completion140:
+                    phase = "Proposed completion" if assessment.get("assessment_state") == "proposed" else "Reviewed completion"
+                    message = phase + " of D01.2 on its unchanged original selected physical sharp spectral-window scope and common residual-to-zero trajectory. +1.60 completed-weight, +0.40 graded proof credit. All overlap atomic leaves complete at stated scope; refined parents remain frozen."
                 elif completion139:
                     phase = "Proposed completion" if assessment.get("assessment_state") == "proposed" else "Reviewed completion"
                     message = phase + " of E07.2 on its unchanged original physical source hierarchy, whole normalized defect and common contact prescription. +1.80 completed-weight, +0.45 graded proof credit. Refined parents unchanged; D01.2 held."
@@ -2092,7 +2099,7 @@ def render(project, assessment, task_document):
                           "|---|---:|---:|---|"]
                 for decision in decisions:
                     commit, path = decision["scope_review"].split(":",1)
-                    if dual_completion or mixed_128 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139:
+                    if dual_completion or mixed_128 or completion132 or completion133 or completion134 or completion137 or completion138 or completion139 or completion140:
                         prior_label = str(Fraction(str(decision["prior_grade"])))
                         grade_label = str(Fraction(str(decision["grade"]))) + (" (complete)" if decision["status"] == "complete" else "")
                     else:
@@ -2100,7 +2107,7 @@ def render(project, assessment, task_document):
                         grade_label = "1 (complete)" if completion else "3/4"
                     lines.append("| {} | {} | {} | {} |".format(
                         decision["atom"], prior_label, grade_label,
-                        ("[Cross-family signed issue comment]("+decision["review_receipt"]["url"]+")" if assessment["map_version"] in {"1.35.0", "1.36.0", "1.37.0", "1.38.0", "1.39.0"} else file_link(project,path,commit,"Cross-family review"))))
+                        ("[Cross-family signed issue comment]("+decision["review_receipt"]["url"]+")" if assessment["map_version"] in {"1.35.0", "1.36.0", "1.37.0", "1.38.0", "1.39.0", "1.40.0"} else file_link(project,path,commit,"Cross-family review"))))
                 lines += ["", ("The previous " + predecessor + " assessment, proof decisions and review history stay frozen."
                                 if incremental else "The previous 1.12.0 spin, proof decisions and review history stay frozen."), ""]
             else:

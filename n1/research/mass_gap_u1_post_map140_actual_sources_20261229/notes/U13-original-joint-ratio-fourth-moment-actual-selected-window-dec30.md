@@ -1,0 +1,23 @@
+# Actual joined ratio fourth-moment source (November 10.27 and 12.5)
+Primary November PDF pinned SHA1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24, Proposition10.7 pp127–129, (10.25),(10.27); §12.1 (12.5), pp153–155; original overlap Components §2,4. Actual selected covariance, not a new comparison. Mathematical specialization of already exact Gaussian tilted determinant donor; direct final fourth-power formal body in progress, no score.
+
+Fix held original V, actual selection/tree/samples, frozen values and one true selected component. Actual selected principal covariance C[I,I] from same window (not row-truncated and not conditional covariance of unaccounted-for correlated omitted coordinates) has C≤K I, active coordinate injective roster I, Q=C^-1. With β real part in original strip, actual complex marginal absolute density is (|β|/Reβ)^{d/2} times real normalized covariance y C/Reβ, whose cap K can be enlarged by factor2. No independent per-ratio Gaussian.
+
+Use actual distinct selected ratio labels γ of (10.27), preserving each complete support and one/two physical vector endpoint occurrences, including repeats. Let d_{γi}≥0 count occurrences of real coordinate i in one/two vector endpoints; Σ_i dγi≤D fixed by that block dimension. Define xγ=√bγ, Pγ=1+Σ_i dγi Z_i². Actual Proposition10.7 coefficient-envelope (10.25) supplies |φγ(Z)|≤bγ Pγ, also derivatives before any reanchoring, and small hit Σ_{γ containing i}xγ; keep every distinct label and same coordinate, no separate independence. At xγ≤1, |exp φ−1|≤|φ|exp|φ|≤x²P exp(x²P)≤x exp(2xP), elementary scalar inequality previously strict originalRatioCharge944; complex exponential initial inequality follows by integrating derivative of exp(t φ), t∈[0,1], ||exp(t φ)||≤exp|φ|.
+
+Thus on the one actual Gaussian:
+  |Πγ(expφγ−1)|^4 ≤ (Πγ xγ)^4 exp(8Σγ xγ) exp(8Σ_i m_i Z_i²),  m_i=Σγ dγi xγ.
+Put T=16 diag(m_i), with Tii≤1/(2K) as paid by (10.25). Prior strict covariance cap+diagonal tilt originalGaussianMomentBound944, originalActualEndpointGaussian944, and exact trace estimate originalEndpointTrace944 give
+  ∫ exp(8Σ m_i Z_i²) dN(0,C) ≤ exp(trace(C T)) ≤ exp(16 K D Σγ xγ).
+Therefore
+  ||Πγ(expφγ−1)||_{L4} ≤ (Πγ xγ) exp((2+4 K D) Σγ xγ)
+                         ≤ Πγ [e^{2+4KD} xγ]
+since xγ≤1. All endpoint multiplicities, including coincidences, paid exactly once in trace. No number of volume sites or independent factors. If no ratio labels, empty product=1 and actual Gaussian probability normalization is one.
+
+For fixed normalized derivative order k, on each hit label ∂^j expφ is expφ times finite Bell polynomial in positive-order derivatives (one or more, total j≤k). Their original bounds bγ Pγ still use same endpoints; derivative of Z at held-U chart adds actual polynomial velocity and endpoint reanchoring only on finitely hit labels. Fixed powers of xγPγ absorbed by exp(C_k xγPγ), retaining at least one xγ per hit; zero-hit labels remain same coefficient. More explicitly if n≥1, (x²P)^n=x^n(xP)^n≤x[(xP)^n] for x≤1, and sup_{u≥0}u^n e^{-u} finite; combine x exp((C_k+1)xP). Increase T factor from16 to fixed C(k) and tighten original same hit threshold before coupling choice; all other velocity factors remain in actual score/polynomial budget. No differentiation of hard test; only original fixed-chart derivative envelope used.
+
+For actual joint event E (distinct physical representatives, repeated coordinates grouped), original Gaussian tail from same real C:
+  E[|Fbd Frat Fder| 1_E] ≤ ||Fbd||∞ ||Frat||_4 P(E)^{1/4} ||Fder||_2
+by Hölder exponents 4,4,2 on same measure. Keep actual compulsory seed product price and no-seed local factor in Fbd; ratio selected array Frat paid above; score+fixed-order polynomial Fder actual (12.7) and retained measure chart; tail from actual representative coordinate roster, no independent noise replacement. Original complex-marginal multiplier exp(9d/(1+log y)^60) attaches ONCE to entire component, d charged by complete support cover as Components §2, not independently at each marked endpoint.
+
+This is exact original finite ratio integrated norm given genuine actual coefficient and envelope roster. Remaining physical source: actual (10.25) absolute complete hit budget and normalized derivative envelopes for all generated rows, actual protected held-chart change (12.6), seed product bounds and component cover, full integrated marked gas/connected series at every original depth. Exact selected-window row/guard/common path closure donors establish parts, but do not imply all integrated source occurrence or uniform weighted norm. No U13 grade, no positivity of signed gas, no nonlinear log/exp exchange through conditional law.

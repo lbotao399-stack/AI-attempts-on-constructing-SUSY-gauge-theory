@@ -1,0 +1,26 @@
+(1, 1) tree cohomology 1 left (ghosts, b): {(2, 0): 1}
+(2, 1) tree cohomology 2 left (ghosts, b): none
+(3, 1) tree cohomology 2 left (ghosts, b): none
+(2, 2) tree cohomology 2 left (ghosts, b): none
+(4, 1) tree cohomology 2 left (ghosts, b): none
+(3, 2) tree cohomology 2 left (ghosts, b): none
+(5, 1) tree cohomology 2 left (ghosts, b): none
+(4, 2) tree cohomology 4 left (ghosts, b): none
+(3, 3) tree cohomology 1 left (ghosts, b): {(2, 2): 1}
+(6, 1) tree cohomology 2 left (ghosts, b): none
+(5, 2) tree cohomology 6 left (ghosts, b): none
+(4, 3) tree cohomology 6 left (ghosts, b): none
+(7, 1) tree cohomology 2 left (ghosts, b): none
+(6, 2) tree cohomology 8 left (ghosts, b): none
+(5, 3) tree cohomology 12 left (ghosts, b): none
+(4, 4) tree cohomology 6 left (ghosts, b): none
+(8, 1) tree cohomology 2 left (ghosts, b): none
+(7, 2) tree cohomology 10 left (ghosts, b): none
+(6, 3) tree cohomology 18 left (ghosts, b): none
+(5, 4) tree cohomology 14 left (ghosts, b): none
+(9, 1) tree cohomology 2 left (ghosts, b): none
+(8, 2) tree cohomology 12 left (ghosts, b): none
+(7, 3) tree cohomology 24 left (ghosts, b): none
+(6, 4) tree cohomology 24 left (ghosts, b): none
+(5, 5) tree cohomology 10 left (ghosts, b): {(2, 4): 1, (5, 1): 1}
+PASS 16s

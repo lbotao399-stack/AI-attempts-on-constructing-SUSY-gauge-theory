@@ -1,0 +1,329 @@
+=== B7 ActualStationaryFundamentalPath944 EXIT 0 ===
+'XuGap.ActualStationaryFundamentalPath944.fundamental_query_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFundamentalPath944.fundamental_path_query_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryFundamentalDeckCorrection944 EXIT 0 ===
+'XuGap.ActualStationaryFundamentalDeckCorrection944.centerSU_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFundamentalDeckCorrection944.fundamentalGammaEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFundamentalDeckCorrection944.correctedSeamLink_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryFundamentalLocalChart944 EXIT 0 ===
+'XuGap.ActualStationaryFundamentalLocalChart944.fundamental_path_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryFundamentalDeckWord944 EXIT 0 ===
+'XuGap.ActualStationaryFundamentalDeckWord944.edge_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFundamentalDeckWord944.word_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B7 ActualStationaryFundamentalForwardChart944 EXIT 0 ===
+'XuGap.ActualStationaryFundamentalForwardChart944.fundamentalStep_from_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFundamentalForwardChart944.alignedForward_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFundamentalForwardChart944.fundamental_path_forward_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryNativeFundamentalDeckWord944 EXIT 0 ===
+'XuGap.ActualStationaryNativeFundamentalDeckWord944.actualAbsorbedStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeFundamentalDeckWord944.actualAbsorbedPath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeFundamentalDeckWord944.actualFundamentalEndpointWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualSitePathChart944 EXIT 0 ===
+'XuGap.ActualStationaryActualSitePathChart944.pairActual_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryActualSitePathChart944.actualPairFrameMinimum_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryCommonLiftForward944 EXIT 0 ===
+'XuGap.ActualStationaryCommonLiftForward944.liftedSite_step' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryCommonLiftForward944.alignedCover_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCommonLiftForward944.actualShortChart_liftedStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryLocalCorrectedFundamental944 EXIT 0 ===
+'XuGap.ActualStationaryLocalCorrectedFundamental944.localCorrected_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryLocalCorrectedFundamental944.localCorrected_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryPhysicalUnitWind944 EXIT 0 ===
+'XuGap.ActualStationaryPhysicalUnitWind944.unitWind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPhysicalUnitWind944.actualPositiveWind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualBondPathChart944 EXIT 0 ===
+'XuGap.ActualStationaryActualBondPathChart944.actualBondSample_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryActualBondPathChart944.actualBondBranch_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualAxialPathChart944 EXIT 0 ===
+'XuGap.ActualStationaryActualAxialPathChart944.actualAxialCandidate_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryActualAxialPathChart944.actualSiteBranch_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryShortChartPhysicalForward944 EXIT 0 ===
+'XuGap.ActualStationaryShortChartPhysicalForward944.physicalShortForward_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryShortChartPhysicalForward944.physicalShortForward_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryCorrectedPathRead944 EXIT 0 ===
+'XuGap.ActualStationaryCorrectedPathRead944.correctedPhysicalStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCorrectedPathRead944.truePhysicalPath_locallyRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryPhysicalSignedWind944 EXIT 0 ===
+'XuGap.ActualStationaryPhysicalSignedWind944.originalSite_advance_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalSignedWind944.actualNegativeWind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalSignedWind944.turnedStep_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalSignedWind944.actualSignedDeckWind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualFrameGuard944 EXIT 0 ===
+'XuGap.ActualStationaryActualFrameGuard944.actualFrameGuard_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryShortChartRepeatedDeck944 EXIT 0 ===
+'XuGap.ActualStationaryShortChartRepeatedDeck944.actualForwardBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryShortChartRepeatedDeck944.repeatedQuery_sameDeck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualEligibility944 EXIT 0 ===
+'XuGap.ActualStationaryActualEligibility944.actualAxialEligibility_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryPhysicalChartDeck944 EXIT 0 ===
+'XuGap.ActualStationaryPhysicalChartDeck944.turnA_add_exact' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryPhysicalChartDeck944.actualChartDeck_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalChartDeck944.actualChartDeck_positiveBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B7 ActualStationaryActualShortMagneticRead944 EXIT 0 ===
+'XuGap.ActualStationaryActualShortMagneticRead944.actualShortMagnetic_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryActualShortMagneticRead944.actualShortMagneticRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== U13 OriginalSelectedGaussianScoreMoment944 EXIT 0 ===
+'XuGap.originalSelectedGaussianPolynomialMoment944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedGaussianScoreLTwo944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalSelectedRatioFourth944 EXIT 0 ===
+'XuGap.originalSelectedRatioProduct944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedRatioFourth944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalSelectedGaussianVectorTail944 EXIT 0 ===
+'XuGap.originalSelectedGaussianVectorTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalGeometricTagSwap944 EXIT 0 ===
+'XuGap.originalGeomHybridSwapBefore944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomHybridSwapAfter944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomPairWeightSwap944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalScalarPairDifference944 EXIT 0 ===
+'XuGap.originalCurvaturePairProductCost944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCurvaturePairDifferenceCost944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarOrdinaryMomentPair944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarOrdinaryPairBudget944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalFlatPositiveDeficit944 EXIT 0 ===
+'XuGap.originalFlatDeficitClosed944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatDeficitModification944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatPositiveCompletionPrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalSelectedGaussianHolder944 EXIT 0 ===
+'XuGap.originalJointComponentHolder944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalGeometricTagCovariance944 EXIT 0 ===
+'XuGap.originalGeomSwapIncrement944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomAdjacentSum944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomPairTelescoping944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomWeightMass944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomCovariance944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalScalarRootedPairBudget944 EXIT 0 ===
+'XuGap.originalScalarCombinedPairBudget944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarCombinedProductMajorant944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarRadiusLarge944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarRadiusSmall944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalFlatDoubledGram944 EXIT 0 ===
+'XuGap.originalFlatFineGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatNoiseGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatProjectionSquare944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatProjectionHermitian944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatComplementGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatThreeFormGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalSelectedGaussianComponent944 EXIT 0 ===
+'XuGap.originalSelectedGaussianComponent944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalGeometricTagCovarianceBudget944 EXIT 0 ===
+'XuGap.originalGeomPairWeightMass944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomPairWeightNonneg944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomWeightComplex944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomPairWeightComplex944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGeomCovarianceBudget944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalScalarInheritedCell944 EXIT 0 ===
+'XuGap.originalScalarRadiusSplit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarInheritedAnchor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalScalarInheritedCell944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U13 OriginalFlatDoubledComplete944 EXIT 0 ===
+'XuGap.originalFlatModifiedInverseCurvature944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFlatDoubledComplete944' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortMandatoryHalo851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortMandatoryRadius851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortMandatoryReadInside851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortMandatoryOwnerJoin851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortRawCoverage851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortRawCoverageProduct851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortRawFlagOwner851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortMandatoryGenerator851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortMandatoryQueryMem851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortMandatoryQueriesDisjoint851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalShortMandatoryGeneratorUnion851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalShortMandatoryGeneratorProduct851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+=== B1 OriginalShortRawSeedIncidence851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortRawSeedIncidence851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortAssignedSeedIncidence851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortFrozenGenerator851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortFrozenForDisjoint851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortFrozenGeneratorUnion851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortFrozenGeneratorProduct851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortExclusiveVariants851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortExclusiveVariants851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortExclusiveWithRequired851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortCountablePacking851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortCountablePackingFinite851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortCountablePackingSummable851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalShortPackingPowersetCofinal851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortCountablePackingLimit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortPackingRootLimit851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortPackingRootSummable851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortPackingRootLimit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortRootedPacking851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortRootTree_nonneg851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortRootIntersectionSum851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortRootTreeBound851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortPackingHolomorphic851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortPackingHolomorphic851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortRootedPackingHit851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortRootedPackingHit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortActualCapHistory851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortActualCapHistory851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortActualReturnedCap851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortSeedWalkCount851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortSeedWalkCount851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortScheduleFitBudget851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortFitRadiusBudget851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortFitLipschitzBudget851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortSeedHitSeries851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortSeedHitSeries851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortActualSourceHistory851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortActualSourceHistory851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortActualNormalizedWord851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== B1 OriginalShortSeedHitFromWalk851 EXIT 0 ===
+'XuGap.NativeSchwartz.originalShortSeedHitFromWalk851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== D01 ActualU1ResidualStageDec30 EXIT 0 ===
+'XuGap.residual_mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_physical_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_empty_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_zero_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_zero_eqRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_vacuum_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.residual_source_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actual_weighted_residual_vacuum_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actual_residual_denominator_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actual_residual_denominator_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== U11 OriginalU11CommonRawFluxDec30 EXIT 0 ===
+'XuGap.NativeSchwartz.originalCommonWordZeroDec30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalCommonWordEqDec30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalCommonWordRegularDec30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalCommonRawFluxDec30' depends on axioms: [propext, Classical.choice, Quot.sound]

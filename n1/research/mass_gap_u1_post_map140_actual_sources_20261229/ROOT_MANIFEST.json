@@ -1,0 +1,345 @@
+{
+  "B7": {
+    "modules": [
+      {
+        "module": "ActualStationaryFundamentalPath944",
+        "source_sha256": "fd635ac021de6815324f019b968bc42bf90bcd97be3fa20abfde3833d1abf525",
+        "root_log_sha256": "2430672620c65c10f644cc2dd8235474c0fc00c28726d61d14ed2957413f665a",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryFundamentalDeckCorrection944",
+        "source_sha256": "ee0695b793333678084584dacce9d18181ca7174cffcfbe16a061f17e8c7806b",
+        "root_log_sha256": "184e7656e76e5d819b6bf9ad22cb6ef62b1fb1b3a332368a66cf364ca8a5962f",
+        "reports": 3
+      },
+      {
+        "module": "ActualStationaryFundamentalLocalChart944",
+        "source_sha256": "2c1ce306ca06cc9eef1ca267624a8da87f92e260e7a4b664d02b679f0a5f764a",
+        "root_log_sha256": "745471318df0de88fd1da4455232c67e115e7ebb1ee59c781bbb0c4b52cf62dd",
+        "reports": 1
+      },
+      {
+        "module": "ActualStationaryFundamentalDeckWord944",
+        "source_sha256": "9c99ea85831019ffbde64dcfaef05ecec6d2f814204587459c43b34254dd9593",
+        "root_log_sha256": "50c87c2605fefc6fe55f6d7979d51c8e18a77d60615fbcd16f2bbf79bc023a60",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryFundamentalForwardChart944",
+        "source_sha256": "30a3ae91e39b3f8945c214281dd1ed0849e2bbe9cdc5acd7d47c21609daa0b98",
+        "root_log_sha256": "cbf89808304d92f8c6fad65d20174a2c436d1fe5991239743eb28a5f7193338f",
+        "reports": 3
+      },
+      {
+        "module": "ActualStationaryNativeFundamentalDeckWord944",
+        "source_sha256": "cf83aeab917eb9a120bbbb1207e7ca593e03c12e4d198ba5ee31cdf09cebdfea",
+        "root_log_sha256": "c0a3a72e8783f226997bfd314708cbfa16464a4c563f78a49ba6343af3e638d7",
+        "reports": 3
+      },
+      {
+        "module": "ActualStationaryActualSitePathChart944",
+        "source_sha256": "b7dc6e3cdf0fc9a175af551c870d3adbceded852058ad0aab0da27ddf43043fb",
+        "root_log_sha256": "931c656b81c23e47587327df63c9d56a480013b29ede38c3857bd4d62e6a8f84",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryCommonLiftForward944",
+        "source_sha256": "cc40f124992e39f4ed89da8614634e61adbe05e315701d79c00beca81f1389b8",
+        "root_log_sha256": "187eb0ffda291fb76fc70a77e489a49481a8cb8bb6d6cd6ffbdb014bb8915491",
+        "reports": 3
+      },
+      {
+        "module": "ActualStationaryLocalCorrectedFundamental944",
+        "source_sha256": "8afd3bd518df72d6c4cc4500d85aab922c5a36a081719283f71c676a40a4f036",
+        "root_log_sha256": "9231d4a97fddaa1ecb7bca7b21280e3f3088d14cb833182a792d58f599cec4b7",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryPhysicalUnitWind944",
+        "source_sha256": "ae35e4f6d494be229b83a3a448229105938105b448141827b7580d855c6d14fb",
+        "root_log_sha256": "712ce4331c3fb7d25d85cef3a5c45f100961359765362a640f2f5200ab951b53",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryActualBondPathChart944",
+        "source_sha256": "15723790ccc3350647fa27822bd6db41588ef0bc6267d655a2d42c209135ed7f",
+        "root_log_sha256": "f21457e84338954f7f2bbc0dd436f739e7d9f9a86253e2e9b18c8a9c965c09ee",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryActualAxialPathChart944",
+        "source_sha256": "2eaab75919458aee8b2e3a28280a8d57d474009d77652cb3e9b39508a958334a",
+        "root_log_sha256": "7839f34a96fb639db875c39ac36d742516a44ea5d6a26fd19bd3b8441fb7d59e",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryShortChartPhysicalForward944",
+        "source_sha256": "69bb66545c1c329643ed8d08180623c432c1ebf856dde1c51b83f24086d96a9e",
+        "root_log_sha256": "334a99d7ce61a0a4a4fec3b44ebe89e742996ee6303db9020f7cd7079fda909b",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryCorrectedPathRead944",
+        "source_sha256": "871fecabe8f97517dc94a90947524bf85113ebabaeff4e9e8f4c7d581ea601a2",
+        "root_log_sha256": "97e293001d11ce2ec4fa4c88b5cc77fa0056fa3d55483f68fa6d10c1f797185f",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryPhysicalSignedWind944",
+        "source_sha256": "32cb8409b437230356ead2f6f45b2255d46ab10400b957dc1936bbf5d1a204a6",
+        "root_log_sha256": "fa848dbc7c0b63e743d06df3e4a777d300c97ce8a644650df8a8e8e5c5eaaa4e",
+        "reports": 4
+      },
+      {
+        "module": "ActualStationaryActualFrameGuard944",
+        "source_sha256": "4e4a647efb8459d1e58458616af14553452232556e84a097ff7e6dc22efae62b",
+        "root_log_sha256": "7823c981b79326c447c2fb9b1b2fe514cabd9db600450f62d667aeae77dc4813",
+        "reports": 1
+      },
+      {
+        "module": "ActualStationaryShortChartRepeatedDeck944",
+        "source_sha256": "c6d9409fe526341458f4e1b1302db84e7764a7aa6437933a6b79787c762571a9",
+        "root_log_sha256": "f1e4ad05cff26c8e1251be464e076ac99ee3a50524d2649634f19bd820db93ef",
+        "reports": 2
+      },
+      {
+        "module": "ActualStationaryActualEligibility944",
+        "source_sha256": "5b50ed6864466a2891bb745e106b1dbda71b8fca6b6f6426ec2d489332b10b15",
+        "root_log_sha256": "4393a1825522684fa08c57b4db17450c37922a2b1ae4527eaffc0ecb254aab87",
+        "reports": 1
+      },
+      {
+        "module": "ActualStationaryPhysicalChartDeck944",
+        "source_sha256": "14fdaeecfc44597a6b9d7326017636d1eee4cfb6976fd83855e328b1f5e30f72",
+        "root_log_sha256": "0b9aa60fd6ac85bd42dd392b999d8a2a03f3b5f223ca0d25531872974fbfb868",
+        "reports": 3
+      },
+      {
+        "module": "ActualStationaryActualShortMagneticRead944",
+        "source_sha256": "b5c72141d98b401b3e5c37cf65580fe7f915d82c4aefc036d9df610ae757df1e",
+        "root_log_sha256": "135e2ba63f1183a4f9c4bd065729111d5914f670bd398e9a1826b3c8b78bf64c",
+        "reports": 2
+      }
+    ],
+    "reports": 44
+  },
+  "U13": {
+    "modules": [
+      {
+        "module": "OriginalSelectedGaussianScoreMoment944",
+        "source_sha256": "dd068b548fdaf312af95f823eab4451976017e0c82d91881913a6a415cfe1129",
+        "root_log_sha256": "3c1c43f478ee837aa5102b4cb7b1e6cd47695df888ec98640505ee55c5463bbb",
+        "reports": 2
+      },
+      {
+        "module": "OriginalSelectedRatioFourth944",
+        "source_sha256": "e32bfae8adff00dfcdff49762b7026d9bed9ff574ae91fdbbc881dd4c83fd045",
+        "root_log_sha256": "77fa13e9f2efaf886f5527764249ccf02fcce251ce128b308404eadd2252795f",
+        "reports": 2
+      },
+      {
+        "module": "OriginalSelectedGaussianVectorTail944",
+        "source_sha256": "db6db28cffd42402e8af78be3e274b0cb7be9026184d1853be4c9710c8a2b12e",
+        "root_log_sha256": "653eefa376450577197f2049fb5355e66e13a8d0ab40ae9b759da84aed811add",
+        "reports": 1
+      },
+      {
+        "module": "OriginalGeometricTagSwap944",
+        "source_sha256": "79a587703cf2603fbfb9a6d31de47d63103934d2b3480a2e2b56e403d744f9cf",
+        "root_log_sha256": "72ea6bbb294ef56414ccd910b09edfc1ab650592bf9c16755c74daafb878c9fe",
+        "reports": 3
+      },
+      {
+        "module": "OriginalScalarPairDifference944",
+        "source_sha256": "5ac77d02556bd3b0dbe37ce97e927a1ea19fa7ddf45aaf6fe04599bdf16887bf",
+        "root_log_sha256": "d88a957eb7d762d986148e92a1b4495720c383ddbf697c6a5a20d5485334c5d5",
+        "reports": 4
+      },
+      {
+        "module": "OriginalFlatPositiveDeficit944",
+        "source_sha256": "2732b42d3ce23e430fdce7b1972911d8310c4468db927d900e2cfe10e200be02",
+        "root_log_sha256": "aa9a00384922d7919699f1e7f918652aa62c9164db5f0d8bb31de54a9863f9fb",
+        "reports": 3
+      },
+      {
+        "module": "OriginalSelectedGaussianHolder944",
+        "source_sha256": "2fa869d36c2b194aa8b82c914277d0dd6d7da272a37c8a54000a8e0e705d3b13",
+        "root_log_sha256": "464fe1a8aac3943ae77a4402e1a3bf41a2191150d10298c69d60246f1a69e471",
+        "reports": 1
+      },
+      {
+        "module": "OriginalGeometricTagCovariance944",
+        "source_sha256": "8c5308a8d490d1a93872264869d3eba53f7b84681ae4f0b321f0fcc589e67ea9",
+        "root_log_sha256": "b7e74760416697e82d2ff0812cd780e9730676b4a87ffa73dc77a0677549d9fc",
+        "reports": 5
+      },
+      {
+        "module": "OriginalScalarRootedPairBudget944",
+        "source_sha256": "b590a0e1cafff480dcea0936ae6b59648794eb0b2a133c108d40c538af3412ba",
+        "root_log_sha256": "d28b3efa23cf7471d2ea74f785337c680541c94b9fc2ee432a2a3b0fbdc9b6d3",
+        "reports": 4
+      },
+      {
+        "module": "OriginalFlatDoubledGram944",
+        "source_sha256": "b748f9208494629f23a190c2a90ae1e610899953418582ce2bdd253708f90b7a",
+        "root_log_sha256": "45a9baaa8337847df0a1cf16b9709c826e84f6c3c61ac4e80373974c14075d70",
+        "reports": 6
+      },
+      {
+        "module": "OriginalSelectedGaussianComponent944",
+        "source_sha256": "6a2b8cc66cca3983d926af021828ecaf05a3424f905bfffcb304be5466957e90",
+        "root_log_sha256": "18b77607c1eeecf09c6c402a4bd0b47617143b6bb79391a5ca2912b70b9978c4",
+        "reports": 1
+      },
+      {
+        "module": "OriginalGeometricTagCovarianceBudget944",
+        "source_sha256": "13ecd186d5a0d0d948151abede782356548bdbd8e93f12efeee5b3e1183239f6",
+        "root_log_sha256": "8aa094d008f024f1680a38c203d0ede973a2b1a1bfa697b9ebda67a8ccf0d9ab",
+        "reports": 5
+      },
+      {
+        "module": "OriginalScalarInheritedCell944",
+        "source_sha256": "6e28289a238472552b36c7ff30ed075b6168d4320128b03325b609f94ce11dee",
+        "root_log_sha256": "bb32a924dc3aaf7789728f95187d48dcaee42c7fb8829e47b04ba1fbb253cce8",
+        "reports": 3
+      },
+      {
+        "module": "OriginalFlatDoubledComplete944",
+        "source_sha256": "7e2ebf7eea181cd10f7774c3f2d18652f496443d6a63a814161e331058c63df0",
+        "root_log_sha256": "b3a0a12a67190be386802850a281f3e805c99f6f072405a3118f860e1d16cdf7",
+        "reports": 2
+      }
+    ],
+    "reports": 42
+  },
+  "B1": {
+    "modules": [
+      {
+        "module": "OriginalShortMandatoryHalo851",
+        "source_sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8",
+        "root_log_sha256": "36a405ad658c41eab379a35eab62c30d12bb73ab14b7501bc50391e53320b920",
+        "reports": 3
+      },
+      {
+        "module": "OriginalShortRawCoverage851",
+        "source_sha256": "cf835ff85a5d8c89d8205ad3f4e8f45032ea0a1e80c6626aee236917e8882892",
+        "root_log_sha256": "10234bbd5b9772aa6946c0fe1f22bc55ed83bddee18e257148700335e0fa2666",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortMandatoryGenerator851",
+        "source_sha256": "94cc9ca436944847a4ace1ebffdb081722afc26fa9833b1f3896fa648483bc40",
+        "root_log_sha256": "f0ae67fb42e9a51d9995f398f917f8499008232a8bb2de9ef6efcd0793da3ad0",
+        "reports": 4
+      },
+      {
+        "module": "OriginalShortRawSeedIncidence851",
+        "source_sha256": "0b2116751a2e69b250b06c4dfa2dc8614a3fee8b7b931151f93fe2b0055bd6c6",
+        "root_log_sha256": "16d0df1f9bbd850ca03745c784c0a959b61ba01c338af75d7437230c18f0d002",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortFrozenGenerator851",
+        "source_sha256": "4ce395be726665f7d073f9588e2c9369d3c7eea1359833d20a03194119ff5e50",
+        "root_log_sha256": "ea86ac272f19f8893cd8f3540c7c05c860ef0a3887357f7fa0946f3dda8fef3a",
+        "reports": 3
+      },
+      {
+        "module": "OriginalShortExclusiveVariants851",
+        "source_sha256": "c940ce25513c89fe1b4b589ba429c4265a262ca47a864faf47f6843011dac7d9",
+        "root_log_sha256": "ad2953b70c8569e272f0095a7dee58012692d5e50c1b092b1ca51c5171e05c95",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortCountablePacking851",
+        "source_sha256": "d72ccf62950491739e74d95e28349eecb3d94cee3511604678e0be25e3efc62a",
+        "root_log_sha256": "350112eb5b5762dcd2e288c9f9f98f347e2b204d6132682473304377651cddbd",
+        "reports": 4
+      },
+      {
+        "module": "OriginalShortPackingRootLimit851",
+        "source_sha256": "a028280e6cdd416234e27a2479cf5e24916d568f0a96b7dd4ec6c3c54d7b0036",
+        "root_log_sha256": "8e27697c60b223559504c2c127b888addf746f611301e6e60d669aa1e2dbcf1d",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortRootedPacking851",
+        "source_sha256": "30e9b3d0ff675de54b867473ece717ace3270255d327459d652e981193af9e15",
+        "root_log_sha256": "cc1aea296abfdf06ac7aa5e6f94edb9f0022b79351494c15854f31e3754ce25d",
+        "reports": 3
+      },
+      {
+        "module": "OriginalShortPackingHolomorphic851",
+        "source_sha256": "29560083619bf3b61f89ff976618716f42de27f4b94e9ffea46e33f9210a229c",
+        "root_log_sha256": "856cc34d179288bf5e63ade0bc6dcf3372060304a45555d0b940cff8ab4a1dbb",
+        "reports": 1
+      },
+      {
+        "module": "OriginalShortRootedPackingHit851",
+        "source_sha256": "32dfd1dda99d0c8bc6a3bf6276d1365e6b01df4ce294e567275cb1cd337bf11d",
+        "root_log_sha256": "d2520e622d4737c24b6586117cbd98569b23dd78aad99692955e7f69f7542801",
+        "reports": 1
+      },
+      {
+        "module": "OriginalShortActualCapHistory851",
+        "source_sha256": "6c61962dca3289b163ca56f63ec49a428973f44a2c8a7165472dfee09b70fa21",
+        "root_log_sha256": "6d469ac8327f7a80bc65328649a2987138beab470d9b1fbea56efde033dabc51",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortSeedWalkCount851",
+        "source_sha256": "9f5fb7af366a540b34e41d6f44783de780ea95be84ed37cdbebe4892c8cc0241",
+        "root_log_sha256": "7374799629100863e35e77516caeabb89ab64fe52844e29439fad4074f10a135",
+        "reports": 1
+      },
+      {
+        "module": "OriginalShortScheduleFitBudget851",
+        "source_sha256": "e6e5a73dba98508761d4bfaa9409ea1549aa2a92b511c94a7e5c900448f28096",
+        "root_log_sha256": "527cc7570e94d61fafa8817dd67182178e20d4423dc9070d0643ddd4c6a14a47",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortSeedHitSeries851",
+        "source_sha256": "d59edea623673db14a0bfbdac37aa0b128580dba886cefd360d090703747867e",
+        "root_log_sha256": "837f3b14f40078ccd337657752cfd9b0aa6e426ee26d0de19f5cd082e57c3e90",
+        "reports": 1
+      },
+      {
+        "module": "OriginalShortActualSourceHistory851",
+        "source_sha256": "6b56387b8691074647be0113f30bcd4afc60514ecaf68c9600ad9754dc588a55",
+        "root_log_sha256": "a420bc78d7d8e943a88f1fe2ed05e1a743f2d2822f880ad3a05dd639a2018324",
+        "reports": 2
+      },
+      {
+        "module": "OriginalShortSeedHitFromWalk851",
+        "source_sha256": "03642b7a84cddde05a25ef08012ee8bb60a1a042d468bdb93d96f24677242997",
+        "root_log_sha256": "49ef4aa8e57071416c36425aef2b131762de70ab94b49118a400dbc9f14737cd",
+        "reports": 1
+      }
+    ],
+    "reports": 36
+  },
+  "D01": {
+    "modules": [
+      {
+        "module": "ActualU1ResidualStageDec30",
+        "source_sha256": "4ce04357597fa051a67e4d982df802ad2263acfd16bba3465eb5d7433442cdc2",
+        "root_log_sha256": "c0599b2aa8ca88093ea381c3da369291dc65073d7b5860bd687c59aeaf2b007d",
+        "reports": 12
+      }
+    ],
+    "reports": 12
+  },
+  "U11": {
+    "modules": [
+      {
+        "module": "OriginalU11CommonRawFluxDec30",
+        "source_sha256": "2b4ae9dc8646bf4536857b7359c23e54c9aee11bff5cfccc7851666d4c11c903",
+        "root_log_sha256": "eb8fa542a7f0dc04d0abe164355c536d87d96d4e1b4fd0f791bdc00b4e7cc08a",
+        "reports": 4
+      }
+    ],
+    "reports": 4
+  }
+}

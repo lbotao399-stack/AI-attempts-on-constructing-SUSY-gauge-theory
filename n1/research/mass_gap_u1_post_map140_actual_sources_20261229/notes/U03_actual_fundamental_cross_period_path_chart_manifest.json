@@ -1,0 +1,168 @@
+{
+  "note": "lean-audit/drafts/b7_group_author/U03_actual_fundamental_cross_period_path_chart.md",
+  "note_sha256": "1d49ddf862143f6a749de2dbf7446b546da4a134aea7fd31c954e70b92d2413d",
+  "modules": [
+    {
+      "module": "ActualStationaryFundamentalPath944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFundamentalPath944.lean",
+      "sha256": "fd635ac021de6815324f019b968bc42bf90bcd97be3fa20abfde3833d1abf525",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryFundamentalPath944.log",
+      "log_sha256": "2430672620c65c10f644cc2dd8235474c0fc00c28726d61d14ed2957413f665a",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryFundamentalLocalChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFundamentalLocalChart944.lean",
+      "sha256": "2c1ce306ca06cc9eef1ca267624a8da87f92e260e7a4b664d02b679f0a5f764a",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryFundamentalLocalChart944.log",
+      "log_sha256": "745471318df0de88fd1da4455232c67e115e7ebb1ee59c781bbb0c4b52cf62dd",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryFundamentalForwardChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFundamentalForwardChart944.lean",
+      "sha256": "30a3ae91e39b3f8945c214281dd1ed0849e2bbe9cdc5acd7d47c21609daa0b98",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryFundamentalForwardChart944.log",
+      "log_sha256": "cbf89808304d92f8c6fad65d20174a2c436d1fe5991239743eb28a5f7193338f",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryActualSitePathChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualSitePathChart944.lean",
+      "sha256": "b7dc6e3cdf0fc9a175af551c870d3adbceded852058ad0aab0da27ddf43043fb",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualSitePathChart944.log",
+      "log_sha256": "931c656b81c23e47587327df63c9d56a480013b29ede38c3857bd4d62e6a8f84",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryActualBondPathChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualBondPathChart944.lean",
+      "sha256": "15723790ccc3350647fa27822bd6db41588ef0bc6267d655a2d42c209135ed7f",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualBondPathChart944.log",
+      "log_sha256": "f21457e84338954f7f2bbc0dd436f739e7d9f9a86253e2e9b18c8a9c965c09ee",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryActualAxialPathChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualAxialPathChart944.lean",
+      "sha256": "2eaab75919458aee8b2e3a28280a8d57d474009d77652cb3e9b39508a958334a",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualAxialPathChart944.log",
+      "log_sha256": "7839f34a96fb639db875c39ac36d742516a44ea5d6a26fd19bd3b8441fb7d59e",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryActualFrameGuard944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualFrameGuard944.lean",
+      "sha256": "4e4a647efb8459d1e58458616af14553452232556e84a097ff7e6dc22efae62b",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualFrameGuard944.log",
+      "log_sha256": "7823c981b79326c447c2fb9b1b2fe514cabd9db600450f62d667aeae77dc4813",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryActualEligibility944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualEligibility944.lean",
+      "sha256": "5b50ed6864466a2891bb745e106b1dbda71b8fca6b6f6426ec2d489332b10b15",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualEligibility944.log",
+      "log_sha256": "4393a1825522684fa08c57b4db17450c37922a2b1ae4527eaffc0ecb254aab87",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCommonLiftForward944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryCommonLiftForward944.lean",
+      "sha256": "cc40f124992e39f4ed89da8614634e61adbe05e315701d79c00beca81f1389b8",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryCommonLiftForward944.log",
+      "log_sha256": "187eb0ffda291fb76fc70a77e489a49481a8cb8bb6d6cd6ffbdb014bb8915491",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryShortChartPhysicalForward944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryShortChartPhysicalForward944.lean",
+      "sha256": "69bb66545c1c329643ed8d08180623c432c1ebf856dde1c51b83f24086d96a9e",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryShortChartPhysicalForward944.log",
+      "log_sha256": "334a99d7ce61a0a4a4fec3b44ebe89e742996ee6303db9020f7cd7079fda909b",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryFundamentalDeckCorrection944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFundamentalDeckCorrection944.lean",
+      "sha256": "ee0695b793333678084584dacce9d18181ca7174cffcfbe16a061f17e8c7806b",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryFundamentalDeckCorrection944.log",
+      "log_sha256": "184e7656e76e5d819b6bf9ad22cb6ef62b1fb1b3a332368a66cf364ca8a5962f",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryFundamentalDeckWord944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFundamentalDeckWord944.lean",
+      "sha256": "9c99ea85831019ffbde64dcfaef05ecec6d2f814204587459c43b34254dd9593",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryFundamentalDeckWord944.log",
+      "log_sha256": "50c87c2605fefc6fe55f6d7979d51c8e18a77d60615fbcd16f2bbf79bc023a60",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryNativeFundamentalDeckWord944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeFundamentalDeckWord944.lean",
+      "sha256": "cf83aeab917eb9a120bbbb1207e7ca593e03c12e4d198ba5ee31cdf09cebdfea",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryNativeFundamentalDeckWord944.log",
+      "log_sha256": "c0a3a72e8783f226997bfd314708cbfa16464a4c563f78a49ba6343af3e638d7",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryLocalCorrectedFundamental944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryLocalCorrectedFundamental944.lean",
+      "sha256": "8afd3bd518df72d6c4cc4500d85aab922c5a36a081719283f71c676a40a4f036",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryLocalCorrectedFundamental944.log",
+      "log_sha256": "9231d4a97fddaa1ecb7bca7b21280e3f3088d14cb833182a792d58f599cec4b7",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCorrectedPathRead944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryCorrectedPathRead944.lean",
+      "sha256": "871fecabe8f97517dc94a90947524bf85113ebabaeff4e9e8f4c7d581ea601a2",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryCorrectedPathRead944.log",
+      "log_sha256": "97e293001d11ce2ec4fa4c88b5cc77fa0056fa3d55483f68fa6d10c1f797185f",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryShortChartRepeatedDeck944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryShortChartRepeatedDeck944.lean",
+      "sha256": "c6d9409fe526341458f4e1b1302db84e7764a7aa6437933a6b79787c762571a9",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryShortChartRepeatedDeck944.log",
+      "log_sha256": "f1e4ad05cff26c8e1251be464e076ac99ee3a50524d2649634f19bd820db93ef",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryPhysicalUnitWind944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryPhysicalUnitWind944.lean",
+      "sha256": "ae35e4f6d494be229b83a3a448229105938105b448141827b7580d855c6d14fb",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryPhysicalUnitWind944.log",
+      "log_sha256": "712ce4331c3fb7d25d85cef3a5c45f100961359765362a640f2f5200ab951b53",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryPhysicalSignedWind944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryPhysicalSignedWind944.lean",
+      "sha256": "32cb8409b437230356ead2f6f45b2255d46ab10400b957dc1936bbf5d1a204a6",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryPhysicalSignedWind944.log",
+      "log_sha256": "fa848dbc7c0b63e743d06df3e4a777d300c97ce8a644650df8a8e8e5c5eaaa4e",
+      "reports": 4
+    },
+    {
+      "module": "ActualStationaryPhysicalChartDeck944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryPhysicalChartDeck944.lean",
+      "sha256": "14fdaeecfc44597a6b9d7326017636d1eee4cfb6976fd83855e328b1f5e30f72",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryPhysicalChartDeck944.log",
+      "log_sha256": "0b9aa60fd6ac85bd42dd392b999d8a2a03f3b5f223ca0d25531872974fbfb868",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryActualShortMagneticRead944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryActualShortMagneticRead944.lean",
+      "sha256": "b5c72141d98b401b3e5c37cf65580fe7f915d82c4aefc036d9df610ae757df1e",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryActualShortMagneticRead944.log",
+      "log_sha256": "135e2ba63f1183a4f9c4bd065729111d5914f670bd398e9a1826b3c8b78bf64c",
+      "reports": 2
+    }
+  ],
+  "reports": 44,
+  "scope": "actual fundamental carry, true retained per-path chart and forward-query relation, literal all-pair cost/minimizer; no whole physical history or grade"
+}

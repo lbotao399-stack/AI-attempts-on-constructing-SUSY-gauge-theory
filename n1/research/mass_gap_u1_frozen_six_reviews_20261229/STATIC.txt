@@ -1,0 +1,9 @@
+Transport 57 38 323 137 39
+Pressure 80 53 255 169 54
+Ward 76 57 478 335 203
+Insertions 61 43 274 181 44
+Spectra 58 37 247 132 849
+Endpoints 41 22 111 151 635
+Total 373 250 1688 1105 1824
+Distinct paths 1649 distinct Lean modules 1228
+PASS. Query sites identify the requesting module, not the declaring module.
