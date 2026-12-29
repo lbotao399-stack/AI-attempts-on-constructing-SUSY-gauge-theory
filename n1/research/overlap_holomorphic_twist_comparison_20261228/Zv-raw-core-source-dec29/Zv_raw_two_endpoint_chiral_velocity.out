@@ -1,0 +1,4 @@
+chiral rows p_n,p_m: [Matrix([[0, 0, 2, 0]]), Matrix([[0, 0, 0, 2]])]
+fermion-clover variation zero exactly for each oriented plane
+two ordered endpoint gauge contacts coalesced = -X_v in units g² (g Q), all polarizations
+number of polarized cubic spin-color monomials 8
