@@ -1,0 +1,8 @@
+PASS exact Massey W1 = 15/4 X0 modulo delta, not just Cartan signal
+K1 size 6
+V0,V1,Vprim0,adj,Vprim1,U1h sizes 84 273 333 183 105 378
+first-homotopy-only W axis ratio 15/4
+PASS alternative first-homotopy U1 verified against primary m2 full U2; W1 classes equal 15/4 X0
+PASS formal receiver: S Lref=1/4, S W0=6, S L_j=0, residual Y8/16, correction W0 coefficient -1/16, 2 S L=-1/4
+PASS formal commutative gauge: m1(S,C)=δhSC/2, K1=hSC/2; symmetric m1SC=K1=0, symmetric direct V1 axis zero, V1 axis invariant
+Actual moved-reader residue/t and normalized curved U remain unproved.
