@@ -1,0 +1,6 @@
+'XuGap.ActualU03LiteralRowSelector948.actual_failed_row_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03LiteralRowSelector948.actual_outside_selector_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

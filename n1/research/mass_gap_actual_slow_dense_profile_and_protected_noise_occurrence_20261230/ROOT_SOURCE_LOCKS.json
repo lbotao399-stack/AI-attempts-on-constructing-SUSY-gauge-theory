@@ -1,0 +1,127 @@
+[
+  {
+    "file": "B1/U1-851-actual-dense-weak-moving-paired-profile-source-and-direct-cells-dec30.md",
+    "source_sha256": "560b507a7db6817130b3a9701453e3b795b268fbc75ed9d536cdff1536d3f8d9",
+    "published_sha256": "560b507a7db6817130b3a9701453e3b795b268fbc75ed9d536cdff1536d3f8d9"
+  },
+  {
+    "file": "B1/U1-851-actual-separated-moving-paired-profile-strength-direct-source-dec30.md",
+    "source_sha256": "66f4a5ffeef48f5d86ace80995a5fb2904739f3501fe222c6b55d4c7bc7df40e",
+    "published_sha256": "66f4a5ffeef48f5d86ace80995a5fb2904739f3501fe222c6b55d4c7bc7df40e"
+  },
+  {
+    "file": "B7/ROOT_Y_OPERATOR_REPLAY.txt",
+    "source_sha256": "ecc318b2390b1681051f2262bf9b4e639ee92c05c71ed934f061eacb9875e626",
+    "published_sha256": "ecc318b2390b1681051f2262bf9b4e639ee92c05c71ed934f061eacb9875e626"
+  },
+  {
+    "file": "B7/U1-actual-fixed-finite-microscopic-local-profile-augmentation-positive-odd-source-dec30.md",
+    "source_sha256": "65b91ca5fbeb346fc35740ca2da2d8ee5b012be3259cb951799ab9a5a9548d4a",
+    "published_sha256": "65b91ca5fbeb346fc35740ca2da2d8ee5b012be3259cb951799ab9a5a9548d4a"
+  },
+  {
+    "file": "B7/U1-actual-fixed-order-local-overlap-Gaussian-Y-operator-and-profile-mixed-attachments-dec30.md",
+    "source_sha256": "640122bb6abd9b3dbbc153d8932b658dc331dfe369d0fb2adf20f2cac9c30ecc",
+    "published_sha256": "640122bb6abd9b3dbbc153d8932b658dc331dfe369d0fb2adf20f2cac9c30ecc"
+  },
+  {
+    "file": "B7/check_local_gaussian_Y_operator_dec30.log",
+    "source_sha256": "ecc318b2390b1681051f2262bf9b4e639ee92c05c71ed934f061eacb9875e626",
+    "published_sha256": "ecc318b2390b1681051f2262bf9b4e639ee92c05c71ed934f061eacb9875e626"
+  },
+  {
+    "file": "B7/check_local_gaussian_Y_operator_dec30.py",
+    "source_sha256": "0fcc7847d410ccab3d3bd02403381501fd6bf39e69f07167d7aa2fc3ff156322",
+    "published_sha256": "0fcc7847d410ccab3d3bd02403381501fd6bf39e69f07167d7aa2fc3ff156322"
+  },
+  {
+    "file": "B7/independent_peer_scope.md",
+    "source_sha256": "08d0aed7b4a12d169be613bbd4343319292c19ab50c51dcd2f9aa909a703330d",
+    "published_sha256": "08d0aed7b4a12d169be613bbd4343319292c19ab50c51dcd2f9aa909a703330d"
+  },
+  {
+    "file": "B7/manifest.sha256",
+    "source_sha256": "a23c3602f00547f1cedb2d97cb36ea46fa09f47c72c7bd63d7495bb94a7fd242",
+    "published_sha256": "a23c3602f00547f1cedb2d97cb36ea46fa09f47c72c7bd63d7495bb94a7fd242"
+  },
+  {
+    "file": "D01/U08-1716-actual-lower-column-normalization-aggregate-high-star-amplitude-obstruction-dec30.md",
+    "source_sha256": "fdab778c762bee6be443e7fb0df09a4e74196ef9bae0f001529dde5ca8827076",
+    "published_sha256": "fdab778c762bee6be443e7fb0df09a4e74196ef9bae0f001529dde5ca8827076"
+  },
+  {
+    "file": "D01/U08-1716-actual-polynomial-high-star-protected-inflated-centered-chart-same-weight-occurrence-dec30.md",
+    "source_sha256": "bd351ae3a9bf7390595cdc1d647db533ccc6f249b88d564cecd0bb48256e61d1",
+    "published_sha256": "bd351ae3a9bf7390595cdc1d647db533ccc6f249b88d564cecd0bb48256e61d1"
+  },
+  {
+    "file": "D01/U08-1716-actual-stronger-fixed-finer-comparator-profile-transplant-and-grouped-receiver-dec30.md",
+    "source_sha256": "fd8b60c891dd39dfaa422f9c26c16a51d679a97119ead50199c7bcc8fda9e694",
+    "published_sha256": "fd8b60c891dd39dfaa422f9c26c16a51d679a97119ead50199c7bcc8fda9e694"
+  },
+  {
+    "file": "NP/U08-actual-low-multiplier-sewing-rank-tail-necessary-condition-dec30.md",
+    "source_sha256": "0c42ee596fdc50b43d98e5d4784d13ad2e4373f852576d3c983757ebc5739d25",
+    "published_sha256": "0c42ee596fdc50b43d98e5d4784d13ad2e4373f852576d3c983757ebc5739d25"
+  },
+  {
+    "file": "NP/U08-actual-polynomial-high-star-delocalized-low-pair-visibility-upper-obstruction-dec30.md",
+    "source_sha256": "1e5537c8fea3e06e65c63b428d718cbe8555bed3f3e3149eeed227c18a2b328b",
+    "published_sha256": "1e5537c8fea3e06e65c63b428d718cbe8555bed3f3e3149eeed227c18a2b328b"
+  },
+  {
+    "file": "NP/U08-actual-slow-dense-observer-low-only-one-endpoint-grouped-direct-receiver-dec30.md",
+    "source_sha256": "ca385f354fbaf38630c3c00bf2d67d507dc2070d2537a0d250d33f07d81f7336",
+    "published_sha256": "ca385f354fbaf38630c3c00bf2d67d507dc2070d2537a0d250d33f07d81f7336"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "a88e75eec879fbeaf52fcfa6952b88fcbd00008b317c068247acc84d3af3a0f2",
+    "published_sha256": "a88e75eec879fbeaf52fcfa6952b88fcbd00008b317c068247acc84d3af3a0f2"
+  },
+  {
+    "file": "ROOT/EnergyClaim.root.log",
+    "source_sha256": "28a0bf75a7f4085b93532feda952a41b4a3cc861bca59a8248cb851dbebb9c45",
+    "published_sha256": "28a0bf75a7f4085b93532feda952a41b4a3cc861bca59a8248cb851dbebb9c45"
+  },
+  {
+    "file": "ROOT/EnergyExact.root.log",
+    "source_sha256": "16de3ee1603f7fd792728f3b9944891ca56906f48c3971ea57dd512d8dc9bb91",
+    "published_sha256": "16de3ee1603f7fd792728f3b9944891ca56906f48c3971ea57dd512d8dc9bb91"
+  },
+  {
+    "file": "ROOT/README.md",
+    "source_sha256": "4fc08fcd80510dde9549b4006eb182af3cb847de5511d6bd676196d85787662e",
+    "published_sha256": "4fc08fcd80510dde9549b4006eb182af3cb847de5511d6bd676196d85787662e"
+  },
+  {
+    "file": "U10/u10-actual-index-raw-current-single-label-born-detector-anomaly-alpha-contrast-dec30.md",
+    "source_sha256": "6ba0cbb4507b9045308bb3d89eda8ae864362c9fac5f5e1bc2c9940f03eb5005",
+    "published_sha256": "6ba0cbb4507b9045308bb3d89eda8ae864362c9fac5f5e1bc2c9940f03eb5005"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-raw-local-mass-soft-fixed-born-output-no-field-counterterm-dec30.md",
+    "source_sha256": "b41e963b28bba8e372970faa50465b2add2723842404dcee0be17b4f7e2f95f4",
+    "published_sha256": "b41e963b28bba8e372970faa50465b2add2723842404dcee0be17b4f7e2f95f4"
+  },
+  {
+    "file": "U13/U13-1716-actual-adaptive-protected-star-pattern-and-aggregate-small-ball-transfer-dec30.md",
+    "source_sha256": "93c87a04bfbc4d0218ca03fbbd348f7f61e76dbf7a010dd9d894b9331d010169",
+    "published_sha256": "93c87a04bfbc4d0218ca03fbbd348f7f61e76dbf7a010dd9d894b9331d010169"
+  },
+  {
+    "file": "D01/U08-1716-actual-stopped-moving-column-difference-local-mark-inverse-square-source-dec30.md",
+    "source_sha256": "a1c392b15272758d78e1613162677c3f71b12976bc684f39bc0f78ab326ebb2e",
+    "published_sha256": "a1c392b15272758d78e1613162677c3f71b12976bc684f39bc0f78ab326ebb2e"
+  },
+  {
+    "file": "NP/U08-actual-delocalized-low-pair-all-independent-star-fluctuation-upper-addendum-dec30.md",
+    "source_sha256": "fcefa2d8146b1fb60a7a22389f9a74866d6b90505b8870a46bbb857a9dedfc88",
+    "published_sha256": "fcefa2d8146b1fb60a7a22389f9a74866d6b90505b8870a46bbb857a9dedfc88"
+  },
+  {
+    "file": "NP/np-twist-source18-moving-profile-native-chart-and-source-geometry-independent-scope.md",
+    "source_sha256": "07d70c601f204bb28c00c7f3618f0c8ac56f96e69cbe9e2295708303aa5e0bf7",
+    "published_sha256": "07d70c601f204bb28c00c7f3618f0c8ac56f96e69cbe9e2295708303aa5e0bf7"
+  }
+]

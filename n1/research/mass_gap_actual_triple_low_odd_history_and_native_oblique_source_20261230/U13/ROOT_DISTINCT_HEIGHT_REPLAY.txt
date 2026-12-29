@@ -1,0 +1,2 @@
+928 exact rational independent-height profile, retained charge, and block cancellation checks passed.
+372 further exact oblique-height residual and dominant-height cancellation checks passed, including both negative low/high signs.

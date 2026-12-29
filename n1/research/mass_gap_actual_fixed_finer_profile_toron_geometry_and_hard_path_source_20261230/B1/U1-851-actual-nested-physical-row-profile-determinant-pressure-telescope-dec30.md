@@ -1,0 +1,50 @@
+# Actual chronological row profiles: an exact causal determinant-pressure telescope and its missing high-complement step
+
+Signed /root/b1_source. Research only. Same original finite positive sea and true complete raw chronology, actual Interval A_j=e^{z_j/2}S_j, B_j=B_{j,N}, fixed selected plateau and normalized original physical Z_m; U13 rooted variance and actual halo kinetic inequality are distinct inputs. The construction below uses the **actual unscaled physical row map**, no unrelated profile fit. It removes the future-observer dependency of a single high determinant pressure expression at the algebraic level, and supplies the genuine complementary local coefficient from the physically used block map. It does not supply the needed all-depth weighted inverse of the complementary step, or equality with the fitted extracted numerical scalar b_N. No grade.
+
+## 1. Nested positive row strengths on the same raw history
+
+Work on a single original admitted raw draw and positive physical m=a rho. Here D is the original fine half-overlap, K=(1-D)D_m^-1 the unscaled covariance, B_N=I, B_j=A_j B_{j+1}, down to observed s. All rectangular maps are the actual signed AP transports, tree/repair choices and one wave fit of Interval. The counting norm Schur estimate on the true A_j is ||A_j||<=e^{z_j/2} L^-1/2<1, after actual chosen delay on fixed L (and choose s in the delayed plateau). Finite earlier steps are not required. The entries of A_j are real-spin-paired in the actual conjugate structure, commute chirality and intertwine J across domains.
+
+Put P_j=B_j†B_j. Then P_N=I, 0≤P_j≤P_{j+1}≤I, and the exact genuine difference is
+
+ P_{j+1}-P_j=B_{j+1}† C_j B_{j+1},  C_j=I-A_j†A_j≥(1-r²)I
+
+for a fixed upper r<1. This does NOT use a physical orthogonal projector B_j†B_j; actual row norms, including the fitted wave, remain. On the physical positive profile mI+P_j define K_j^A=(K^-1+P_j)^-1 on supported native nonunit heights, extended by zero on unit height as in actual source/charge variance; equivalently K_j^A=K-K B_j†(I+B_jKB_j†)^-1 B_jK everywhere. No bare K^-1 needed at unit heights. Since P_j commutes chirality and J, its real paired positive Pfaffian p_j(m)=p_m F_j(m), F_j(m)^2=det(I+B_j K B_j†), is exactly the complete-line strength polynomial with all rows of B_j. The determinant identity is at ONE draw, not an analytic extrapolation of a normalized physical vacuum at new m.
+
+At N, profile P_N=I gives p_N(m)=p_{1+m} (the actual fine profile mass m+1; no new sea). There is no positivity problem for this extra proof-only mass >1, since each physical quartet has factor c²+(1+m)²(1-c²)>0, each kernel factor 1+m>0, unit-height fixed. The original p_1=1. For general spin-blind positive profiles, positivity follows from accretivity of K and the actual real charge Pfaffian orientation along the positive profile interpolation. In particular F_j≥1, and F_{j+1}≥F_j by actual added positive matrix profile, or via the ratio below.
+
+## 2. A newly explicit local complementary physical row source
+
+The positive C_j^(1/2) is a matrix on the actual j+1 fine coordinates. Write its literal series
+ C_j^(1/2)=I+Σ_{k≥1} (-1)^k binom(1/2,k)(A_j†A_j)^k.
+The absolute series in counting operator norm converges on every draw by r<1. For the **actual source norm**, not just operator norm, use the true path row and column estimates of original Chain and Interval: A_j†A_j has absolute block row and column sums bounded by e^{z_j}L^-1 (the product L^-5/2·L^3/2), with actual paired path labels before grouping. Fixed L and delay give a strict number r_abs<1. Each complete factor carries the two actual chronological A paths, same tree masks, same wave and true relative AP seams. A longer series term uses the actual connected chain of these supports, not endpoint infimum. The original finite native step has bounded true path length O_L(1) and fixed c-padding; give each factor a sufficiently small fixed exponential support/length reserve so the literal absolute bound remains <1. A normalized fixed mixed derivative of order k0 can strike at most k0 factors, costing polynomial k^k0 times geometric tail, with each struck factor replaced by its actual bounded complete A source. On hard tests use actual permitted bounded extensions agreeing on admitted branch before differentiating; no derivatives of discrete flags or repaired law. Thus C_j^(1/2) has genuine local complete row coefficients on the j+1 lattice, beyond arbitrary square root norm.
+
+The complementary rows Q_j=C_j^(1/2) B_{j+1} are actual retained j+1 rows followed by these explicit local coefficients. They satisfy Q_j†Q_j=P_{j+1}-P_j and intertwine J, preserve chirality. They are proof-only auxiliary complete paired row insertions, not an independent physical source normalization. The input prefix B_{j+1} is the actual carried exterior substitution; the auxiliary coefficients are born at the current true A_j read, not microscopic functions requiring all future lower draws. The exact profile equality p_{j+1}/p_j=sqrt(det(I+Q_j K_j^A Q_j†)) has positive complete-line expansion in Q_j on the SAME p_j profile. DO NOT bound expectations by assuming independence of these factors.
+
+## 3. Exact causal compressed covariance and local determinant update
+
+Define H_j=B_j K B_j† and G_j=H_j(I+H_j)^-1. Accretivity of H_j gives ||G_j||≤1: ||v+H_j v||²≥||H_jv||², with I+H_j invertible. Also K_j^A compressed by B_j is G_j. At the bare end
+ G_N=K(I+K)^-1=(1-D)[I+m(1-D)]^-1.
+This initial inverse has uniform local row/col bounds and literal geometric expansion for small m using original exponential D locality; there is no D^-1 in its expression. The held complete path reads are the physical original bare D, not future repaired maps.
+
+At the actual next A=A_j let C=I-A†A. Put M_j=I-C G_{j+1}. Then identity plus determinant lemma give
+
+ I+H_j=I+A H_{j+1}A†,
+ det M_j=det(I+H_j)/det(I+H_{j+1})=F_j(m)^2/F_{j+1}(m)^2>0,
+ G_j=A G_{j+1} M_j^-1 A†.                                      (1)
+
+The order is exact: M_j=(I+A†A H_{j+1})(I+H_{j+1})^-1, so G M_j^-1=H(I+A†A H)^-1 before compression. It is invertible at m>0 because I+A H A† is invertible, and Sylvester determinant identity gives the finite determinant equality including all surplus dimension. No inverse of the rectangular A. The real logarithm of positive determinant in (1) telescopes:
+
+ log p_s(m) = log p_{1+m} + (1/2) Σ_{j=s}^{N-1} log det M_j(m),
+ log p_m     = log p_{1+m} + (1/2) Σ log det M_j(m) - log F_s(m).  (2)
+
+This is a **causal** recursion: G_{j+1} only depends on original raw microscopic U and true prefix draws; M_j reads precisely current true A_j and that prefix state. Future lower draws are unnecessary. It removes the algebraic future-operand problem in the single fixed moving penalty source. For derivatives in m, M_j'=-C_j G_{j+1}', and differentiating (1) uses M_j^-1 C_j G_{j+1}' M_j^-1 in the actual order. The derivative of log det M_j is -Tr(M_j^-1 C_j G_{j+1}'), and higher fixed derivatives follow from the same product rule. At positive m no division by an unmarked local Pfaffian is introduced: (2) is a physical profile identity, not a normalization of separate cluster terms.
+
+One can likewise telescope the positive **squared kinetic** penalties L_j=H_m+P_j when H_m=m²+(1-m²)D†D. The same algebra with G_j positive=B_j L_j^-1 B_j† and M_j=I-C_j G_{j+1} yields L_j determinant ratios and positive trace derivative in m² on the actual chronology, with base G_N=(H_m+I)^-1, uniformly local. This may be convenient for explicit high determinant pressure. It is not the positive Pfaffian profile update of (2); determinant powers and physical low remainder must be kept distinct.
+
+## 4. Exact quantitative gap in the proposed pressure use
+
+The causal equation and explicit local Q_j do **not** by themselves give a local path expansion for M_j^-1. Although C_j≥(1-r²)I, ||C_j||=1 on actual discarded row directions (A_j rectangular), and G_{j+1} has norm tending to1 near native low modes. The norm bound ||G_{j+1}||≤1 alone does not make ||C_j G_{j+1}||<1 by a fixed margin. This explains why the square root coefficient in §2 is easy but the determinant update in (1) is not. The concrete needed donor is a weighted local inverse/relative log-diagonal bound for the actual M_j on its complementary j+1 rows, on the full actual regular/forced source with true local omissions, with mass derivatives at fixed inherited profiles and the physical sharp first odd mark. A mere finite-volume lower det M_j is insufficient. At the moving logarithmic microscopic width where U13 proves uniform guarded kinetic gap and weighted inverse, such a donor can be approached for the squared kinetic penalty L_j with halo; it does not extend automatically to every coarse level, since U13 regular-supported Poincare assumes R² delta small. Also actual physical microscopic halo projections of different stages are not nested in the carried B_j rows: a later bad cell may contain discarded earlier coordinates. One may NOT silently replace P_{j+1}-P_j by a nested halo difference, or assume all fine history unflagged.
+
+Even if every high update admitted this local source cap, a second precise step is required: compare the root scalar extracted from the actual uniform-mass degree2 update with half the summed causal local determinant log second coefficients in (2) plus the **same** low reference contribution of F_s. The original b_N is fixed by actual Linear/Connected scalar restoration, not by choice of profile. This requires genuine local source equality/cancellation (including the halo/failed-mask companions), not selecting a scalar to make the residual normalized partition close to 1. At fixed positive m these telescopes are exact before integrating; their log averages are not log of the physical averaged partition. In particular covariance with a true odd source, or the sharper low secondary row insertion, is not paid by pointwise determinant identity. The missing uniform actual pressure comparison is exactly here. No claim of high gap all-depth, uniform original b2 correction, or low spectral absolute estimate.

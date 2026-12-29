@@ -1,0 +1,43 @@
+# Actual triple-low direct scalar: secondary whole-height moment under the sharp O/(βρ) measure
+
+Signed /root/d01_low. Research-only. Strengthens dominant-height literal matrix criterion af53c558 by using original #1716 one-endpoint odd product and U13 exact triple strictly-low residual da86f541, isolated high H comparator a5af93c4, B1 exact true odd source f74818f0. New sufficient remaining secondary moment is directly under original positive finite μ_O=Oπ_m/(β_Nρ), rather than E_A. These two normalized weights are not ordered uniformly; 'more source-targeted' is not a claim of logical implication between their moments. Does not prove that actual moment or substitute a moving profile.
+
+Fix original physical positive sea m=aρ, full actual B_s and profile K_A, physical exterior norm N_*>=1, O original odd complete-line sum, F full retained even+odd, E_m N_*≤E_m F≤C fixed s,d. Let f=lB,g=rB BOTH literal original retained rows with fixed true lower coefficients (or actual fixed lower substitution). External comparator T may be different and need not factor through B; we only use it for estimates of single-endpoint norms after exact literal algebra. For original whole heights c,d write u_c=f_c K_A B† and v_d=B K_A J g_d^T, original canonical signs. Exact mixed row estimate of cc83: Σ||u_c||≤X_f/N_*, Σ||v_d||≤X_g/N_* where X_f,X_g true one-endpoint independent-height vector norm sums. Original Columns(5) pointwise m X_f²/N_*≤C R_f² O etc on the relevant actual ordinary rows, and Sharp(2)/Transfer provides explicit rapid endpoint changes to sharper comparison rows with R_*²≤C_J a x^-1+η. Thus one may bound weighted moments of actual X_f by its comparison value plus actual explicit rapid error if outside extra factor has fixed deterministic P_Nρ^-K envelope; no need to pretend comparison row still lB in an algebraic identity. This distinction matters below because original LITERAL row norm may only have crude P_N.
+
+U13 da86f541 already shows exact remaining external c,d both <b=q x^-ε, q=a/β, c!=d, and internal H_L=Σ_{e<b}H_e. All external or internal higher terms paid subpower by isolated Sharp and original X products. Keep this actual residual
+     S=E_m N_* Σ_{c,d<b,c!=d}|u_c H_L v_d|.
+Whole exact kernel is one height here (unit excluded). Choose actual Borel distinguished c_*<b whose ||H_c|| (or actual isolated comparator ||Htilde_c||) is maximum among low heights, deterministic tie by actual sorted label. If low empty residual zero. Set H_sec=Σ_{e<b,e!=c_*}H_e and D_sec=Σ_{e<b,e!=c_*}||H_e||, nonnegative SECONDARY absolute sum (not grouped norm). H_H=sum higher, D_H=sum higher absolute norms. Let S0=I+H_H+H_sec, so H_c*=H+I−S0.
+
+## 1. Exact dominant low algebra, use the FULL grouped H before any internal cut
+
+By prior U13 external-high elimination da86f541, the full remaining distinct-height scalar equals up to already paid subpower terms
+  S_full_low=E_m N_* Σ_{c,d<b,c!=d}|u_c H v_d|,
+still with the FULL grouped H. Equivalently replace H by H_L afterwards (internal high already paid a5af); here keep full H to use its exact identities, avoiding any additional high or secondary factor. For external c!=*, true u_c H=f_c K B†−u_c=l H_c−u_c. If c=c_* then d!=*; true H v_d=B K J g_d^T−v_d=H_d J_s r^T−v_d. Assign each ordered distinct pair to one of these identities (disjoint split c!=* versus c=*). Hence on each actual draw
+ N_* Σ_{c,d<b,c!=d}|u_c H v_d|
+ <= (||l|| X_g+||r|| X_f) D_sec + C X_f X_g/N_* .              (1)
+All H_c amplitudes on the first term are for genuine non-dominant LOW heights; even a single arbitrarily large low height makes D_sec zero. This avoids needing either a low observer condition number or a high-group H estimate IN THIS STEP (those high external terms were already paid earlier). Both literal retained endpoints used exactly in lH_c and H_d J_s r^T. We do not assert these equalities for comparison T.
+
+## 2. Actual odd weighted secondary bound, preserve literal algebra until endpoint norm estimates
+
+High and low isolated same-history H comparator of a5af gives E_m Σ_c||H_c−Htilde_c||≤P_Nρ^-K(L^-u/8+a^{2/5}), explicit original rate. Actual secondary D_sec versus comparator Dtilde_sec differs by at most same total error (or twice when comparing two adaptive maxima), even if the maximizing height is chosen from the comparator. Deterministic N*,X_f,g,H outside source envelopes P_Nρ^-K (fixed degree/rank) mean all these isolated errors are rapid by SPECIFIC Start(2) rate, not a generic 'rapid'. We may therefore use comparator Dtilde_sec in estimates while original u,v,N*,O,K_A and literal algebra remain fixed. Likewise original X_f/g comparison to their genuine one-endpoint source norms on only displayed endpoints has true explicit rapid error paid by outside factors in (1); do not compare nonlinear profile itself. Now use sharper comparison R_* bound a x^-1+η on norm inequalities only.
+
+Define finite actual positive μ_O=(βρ)^-1 O π_m, total mass≤C by original Columns; no division by a possibly zero mean O. From m X_g²/N_*≤C R_g² O and E_m N_*≤C, for any nonnegative actual D with crude deterministic envelope to pay endpoint retransfer,
+ E_m [X_g D]
+ <=(E_m[X_g² D²/N_*])^1/2 (E_m N_*)^1/2
+ <= C R_g sqrt(β/a) ( ∫ D² dμ_O )^1/2
+plus explicit rapid when using comparison radius for original X. Similarly f. The term E_m[X_f X_g/N_*] is the already paid original one-endpoint L² product, O(x^η). Therefore exact (1), previously paid external-high and (if desired) internal-high terms and explicit rapid errors imply
+ S <= C_{s,d,J}[ x^(2η+ε)+x^η + x^(η/2)(∫ Dtilde_sec² dμ_O)^1/2 ] + rapid.     (2)
+The high term shown includes harmless prior high estimates. Thus a NEW more source-targeted actual sufficient donor (not a logical weakening of the E_A secondary² moment without an additional relation between measures) is
+                        ∫ Dtilde_low_secondary² dμ_O <= x^o(1).           (3)
+Only the secondary low absolute sum is weighted by the original O source. Arbitrarily large single contributing low height is harmless throughout; no need control H_max or full E_A moment. Original B1 odd-weighted flags can now pay a true localized event intersecting this residual with their correct βρ without converting to plain rare probability. Need fixed physical contact moments if additional multiplier; no arbitrary unregistered incidence.
+
+## 3. Exact two distinct low-group occurrence formulation of the remaining donor
+
+For any finite nonnegative list h_c (one number per whole distinct low height), let D_sec=Σ h_c−max h_c. If D_sec>t>0, there exist TWO disjoint sets of actual low heights I,J, each with sum >t/2. Indeed if max>t/2, choose that singleton and its complement (D_sec>t). Otherwise, take actual height order and accumulate entries until first exceed t/2 (possible since total>t); this sum≤t, and total−sum >= D_sec+max−(t/2+max)>t/2. If equality edge cases use non-strict endpoints or a harmless slightly smaller threshold. Conversely two disjoint subsets each with sum>t imply D_sec>t, since whichever subset lacks a maximizing height survives in the secondary sum. All choices made from true Borel whole-height list, not a split of exact degeneracy. This is a precise multiple-height **observable amplitude** event, not just counting every weak eigenvalue including invisible ones.
+
+Thus (3) is equivalently controlled, up to threshold constants, by the actual μ_O weighted layer-cake tail of two disjoint low groups of significant retained comparator amplitude h_c=||Btilde E_c K Btilde†||:
+   ∫ Dtilde_sec² dμ_O = 2∫_0^{D_max} t μ_O(Dtilde_sec>t) dt,
+   D_max<=P_N ρ^-K' (true finite crude envelope).
+For instance actual same-source event tail μ_O(two such groups with sum>t)≤P(x) t^{-2−δ} beyond subpower t (with actual P subpower and fixed δ>0), or any integrated tail of same cost, would pay. A mere unweighted expectation of low H on π_m, or low support probability under E_A without the amplitude/moment and correct O weight, does not imply (3). One actual dominant low height never triggers the secondary criterion even if all its modes overlap B and saturate; two distinct low groups still include the original finite #1716 obstruction. This is a weaker actual target than summing all low amplitudes, not a proved rarity of those events.
+
+B1 genuine localized odd flag bound f74818f0 and B7 native path deletion b027f5cc pay measured bad-path mixed correction (and strong hard-witness high-level direct errors when actual rates beat ρ powers), but do not imply two low amplitude groups are supported on those flag events. Actual physical low distribution/coherent spectral source, including regular histories, remains needed. No grade.

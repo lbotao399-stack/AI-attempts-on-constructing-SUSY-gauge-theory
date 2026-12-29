@@ -1,0 +1,11 @@
+# Actual moving local inverse, sparse profile and generated plateau source
+
+Source-only continuation of #1732 on the same original physical law. No diagnostic score change.
+
+- B1: actual intermediate local paired-row inverse-square under the fixed original positive retained profile, with genuine failed-owner attachment and sharp mass join. Same actual incident strong fine/noise witness joint local rare inverse-square source; no arbitrary failed mask, no growing full profile measure or adaptive coherent row norm. Exact qL margin explicit.
+- D01/NP: actual sparse moving local positive profile augmentation, conditional localized two-endpoint exact resolved-support rank-optimized receiver, deterministic stronger-profile α extension and one-endpoint moving-support budget. This is source-specific and requires actual fixed or weighted resolved support, not uncut localization or whole moving volume. Root independently checked 4,704 exact rational sparse-positive forward Woodbury/observed contraction identities; not physical source or continuum proof.
+- NP: actual fixed-count moving canonical measured source centered vanishing under named original no-small-gauge Measured rate, distinct from generated physical source. Prior source15 signed independent scope receipt preserved, with prior source files not duplicated.
+- B7: literal fixed-level flat compatible toron native T alias/ridge commutator check; actual nonflat cumulative geometry remains open.
+- U10: actual measured massive constant phase/soft response, genuine generated B_s plus canonical S joint raw block (explicitly not identical), first original fine-step relative gradient and actual fixed born generated broad-plateau unscaled raw FE quadratic vanishing with true wave and prepushforward source. Physical independent α/z, full local contact and massless limit remain distinct. The prior four fixed measured source notes already appeared in #1731; retained exact original manifest documents all nine.
+
+These source results are not an unrestricted U1 supplier. Any source not separately supported by a final independent peer receipt is retained only as explicitly conditional mathematical research; no grade or unconditional mass-gap claim. The exact source-lock manifest distinguishes published hash from original only where private path prefixes were removed.

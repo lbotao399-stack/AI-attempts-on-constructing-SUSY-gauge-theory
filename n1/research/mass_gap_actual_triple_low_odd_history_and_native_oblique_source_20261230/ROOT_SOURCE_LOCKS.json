@@ -1,0 +1,187 @@
+[
+  {
+    "file": "B1/PEER.md",
+    "source_sha256": "a213dad039087ca6b0a8f4ee6b091be5a954af2b87dba363208eb0b82f4694ed",
+    "published_sha256": "a213dad039087ca6b0a8f4ee6b091be5a954af2b87dba363208eb0b82f4694ed"
+  },
+  {
+    "file": "B1/SHA256SUMS",
+    "source_sha256": "e9cd044659cc2ad5a8abc7d44ec19fc13e59b6b94cf2ad90509ba360ea7e4501",
+    "published_sha256": "e9cd044659cc2ad5a8abc7d44ec19fc13e59b6b94cf2ad90509ba360ea7e4501"
+  },
+  {
+    "file": "B1/U1-851-actual-hard-fine-noise-seed-physical-and-odd-weighted-local-rarity-dec30.md",
+    "source_sha256": "0230ddca554a5507ce91d9f03ae9b3d50128c84e1868e48ddd5fb7d18fb649d8",
+    "published_sha256": "0230ddca554a5507ce91d9f03ae9b3d50128c84e1868e48ddd5fb7d18fb649d8"
+  },
+  {
+    "file": "B1/U1-851-actual-hard-witness-normalized-profile-mixed-row-rare-tail-dec30.md",
+    "source_sha256": "861b309898ae8423726cc594d4e3e834f86490bd1127d15b606e1d6459e677ef",
+    "published_sha256": "861b309898ae8423726cc594d4e3e834f86490bd1127d15b606e1d6459e677ef"
+  },
+  {
+    "file": "B7/U1-actual-normalized-native-column-flagged-path-deletion-and-diffuse-Schur-source-dec30.md",
+    "source_sha256": "1950c367151146c178b3fc64570725c3cc3acf9ccbbc4fdc445038bc042fe8a2",
+    "published_sha256": "1950c367151146c178b3fc64570725c3cc3acf9ccbbc4fdc445038bc042fe8a2"
+  },
+  {
+    "file": "B7/U1-actual-odd-flagged-path-row-profile-mixed-correction-transfer-dec30.md",
+    "source_sha256": "b027f5cccf0502bd1742a8461d1f4ecc216d415eaed9204e97be329d200a48e8",
+    "published_sha256": "b027f5cccf0502bd1742a8461d1f4ecc216d415eaed9204e97be329d200a48e8"
+  },
+  {
+    "file": "B7/U1_actual_odd_weighted_native_path_manifest.txt",
+    "source_sha256": "04f95b0ba2a455d4e24ebff907e82bce86d05f49a9d453d64addc222f88732a3",
+    "published_sha256": "04f95b0ba2a455d4e24ebff907e82bce86d05f49a9d453d64addc222f88732a3"
+  },
+  {
+    "file": "B7/U1_actual_odd_weighted_native_path_peer_scope.md",
+    "source_sha256": "5bb9d0ae48681a5600ee7de0dbd42af91ebb20b471518b1efcde1661bcb968fe",
+    "published_sha256": "5bb9d0ae48681a5600ee7de0dbd42af91ebb20b471518b1efcde1661bcb968fe"
+  },
+  {
+    "file": "B7/typed-remaining/ActualU03EnergyOwnerRefinement948.lean",
+    "source_sha256": "bb7d3356f42cedb690462754329c43643d5a13194f3b359da528252949e83be5",
+    "published_sha256": "bb7d3356f42cedb690462754329c43643d5a13194f3b359da528252949e83be5"
+  },
+  {
+    "file": "B7/typed-remaining/ActualU03IntactPhysicalKCoverage948.lean",
+    "source_sha256": "2544ca3d9f836352edc81ea460f7f814235449cda1aa46a59fcbd459133c785b",
+    "published_sha256": "2544ca3d9f836352edc81ea460f7f814235449cda1aa46a59fcbd459133c785b"
+  },
+  {
+    "file": "B7/typed-remaining/ActualU03KIncidenceQSuppression948.lean",
+    "source_sha256": "197079a22d2a4ffb57e8a4f6a3cd60c1367f51c2089f2cd9d18dc56dddcc8c0a",
+    "published_sha256": "197079a22d2a4ffb57e8a4f6a3cd60c1367f51c2089f2cd9d18dc56dddcc8c0a"
+  },
+  {
+    "file": "B7/typed-remaining/ActualU03LiteralFreezeSelection948.lean",
+    "source_sha256": "69c4ec3816f18a17760fa396e6dff35d464fb34b61c975a289e26c7fc2b2461d",
+    "published_sha256": "69c4ec3816f18a17760fa396e6dff35d464fb34b61c975a289e26c7fc2b2461d"
+  },
+  {
+    "file": "B7/typed-remaining/ActualU03LiteralRowSelector948.lean",
+    "source_sha256": "ebb0bcf58a5d950aadb85c92f22cae54fd2fba78345547cfdb48a85644ed3576",
+    "published_sha256": "ebb0bcf58a5d950aadb85c92f22cae54fd2fba78345547cfdb48a85644ed3576"
+  },
+  {
+    "file": "B7/typed-remaining/U03_actual_typed_seed_remaining_manifest.txt",
+    "source_sha256": "532e2cf914b2adf6011039bf320ba51e66d558c918663d6c15f4a76e416bbad9",
+    "published_sha256": "532e2cf914b2adf6011039bf320ba51e66d558c918663d6c15f4a76e416bbad9"
+  },
+  {
+    "file": "B7/typed-remaining/U03_actual_typed_seed_remaining_peer_scope.md",
+    "source_sha256": "77871bc3dc6d02dda9977f152ad7ef8d0692b229fc17381731a8dccece0a5627",
+    "published_sha256": "77871bc3dc6d02dda9977f152ad7ef8d0692b229fc17381731a8dccece0a5627"
+  },
+  {
+    "file": "B7/typed-remaining/logs/ActualU03EnergyOwnerRefinement948.log",
+    "source_sha256": "0ce685dfa55b9c02cdd71ec6358ad7fe7c4a33b944e5f52ae5f88ed056098b2c",
+    "published_sha256": "0ce685dfa55b9c02cdd71ec6358ad7fe7c4a33b944e5f52ae5f88ed056098b2c"
+  },
+  {
+    "file": "B7/typed-remaining/logs/ActualU03IntactPhysicalKCoverage948.log",
+    "source_sha256": "3836435545bf4e14388e022b1a2e05f517b9fa12bfc4e3e39b229d946b1ceb82",
+    "published_sha256": "3836435545bf4e14388e022b1a2e05f517b9fa12bfc4e3e39b229d946b1ceb82"
+  },
+  {
+    "file": "B7/typed-remaining/logs/ActualU03KIncidenceQSuppression948.log",
+    "source_sha256": "3f2f60f66e7c68be463771a0d4b0a1634677bbfed3c165f170f96e4b76db5d0b",
+    "published_sha256": "3f2f60f66e7c68be463771a0d4b0a1634677bbfed3c165f170f96e4b76db5d0b"
+  },
+  {
+    "file": "B7/typed-remaining/logs/ActualU03LiteralFreezeSelection948.log",
+    "source_sha256": "622fe2f6d0051efd2079a40ee207ad65ed82e9d8504b9d8a18bc988d75b8abd0",
+    "published_sha256": "622fe2f6d0051efd2079a40ee207ad65ed82e9d8504b9d8a18bc988d75b8abd0"
+  },
+  {
+    "file": "B7/typed-remaining/logs/ActualU03LiteralRowSelector948.log",
+    "source_sha256": "04dea10564687542ccde3fa3b1d4e8ce582d4b507069549d202ab1a8427810a9",
+    "published_sha256": "04dea10564687542ccde3fa3b1d4e8ce582d4b507069549d202ab1a8427810a9"
+  },
+  {
+    "file": "D01/U08-1716-actual-dominant-whole-height-removal-and-secondary-low-source-dec30.md",
+    "source_sha256": "af53c5589e13ef3b32f52b8d0a9a3cb410e7d35896e41d11d0e8977fa73fe220",
+    "published_sha256": "af53c5589e13ef3b32f52b8d0a9a3cb410e7d35896e41d11d0e8977fa73fe220"
+  },
+  {
+    "file": "D01/U08-1716-actual-literal-retained-low-oblique-projector-direct-profile-criterion-dec30.md",
+    "source_sha256": "c63140be9f8f23dc160d418a07f616364df01b82ebbc2098d1ac8e6a1180d3cc",
+    "published_sha256": "c63140be9f8f23dc160d418a07f616364df01b82ebbc2098d1ac8e6a1180d3cc"
+  },
+  {
+    "file": "NP/U08-actual-odd-measure-profile-mixed-row-joint-rare-history-concentration-dec30.md",
+    "source_sha256": "39371101ccd0d3a42a1852bb8562a74824f6519e3dc803265fc7e00dd478eda8",
+    "published_sha256": "39371101ccd0d3a42a1852bb8562a74824f6519e3dc803265fc7e00dd478eda8"
+  },
+  {
+    "file": "NP/np-twist-U13-triple-low-D01-oblique-B1-hard-U10-S-anchor-independent-scope.md",
+    "source_sha256": "36bb78efafa28e27e09963f61d5d1d0a8028617d85165319ef965054b6b406f8",
+    "published_sha256": "36bb78efafa28e27e09963f61d5d1d0a8028617d85165319ef965054b6b406f8"
+  },
+  {
+    "file": "NP/np-twist-odd-joint-mixed-variance-U10-nested-complement-independent-scope.md",
+    "source_sha256": "1ac22cb194cf1f3239c62a228f87a3b9d768297a2fb10348cfe945cceb065619",
+    "published_sha256": "ee29e3a50882b585b15747c0374b773bf880254f324ae70cc1bef1fac659c627"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "072a8fd221eab12053d461ec082818e1c2a55e5ff45f91ef08404cb2a03135ea",
+    "published_sha256": "072a8fd221eab12053d461ec082818e1c2a55e5ff45f91ef08404cb2a03135ea"
+  },
+  {
+    "file": "U10/U10_actual_E2_raw_scalar_and_covariant_null_choice_manifest_dec30.json",
+    "source_sha256": "b4b492aa9c2ada2d49d4498c7102f37fc39667bc1a3aa63deccb37d1b1ab277c",
+    "published_sha256": "b4b492aa9c2ada2d49d4498c7102f37fc39667bc1a3aa63deccb37d1b1ab277c"
+  },
+  {
+    "file": "U10/u10-actual-S-root-paired-minimum-odd-top-read-anchor-invariance-cut-residual-dec30.md",
+    "source_sha256": "5fbe6527ed0a2a0c8a64b5c75c31ca530329b50177b34323e3611a76f5688405",
+    "published_sha256": "5fbe6527ed0a2a0c8a64b5c75c31ca530329b50177b34323e3611a76f5688405"
+  },
+  {
+    "file": "U10/u10-actual-axial-E2-coalescent-numerical-scalar-translation-parity-quadrature-source-dec30.md",
+    "source_sha256": "f2be6a0be318ad285aeefa347d50c07f923d5f99e70533b74fedb9ca0ed200bc",
+    "published_sha256": "f2be6a0be318ad285aeefa347d50c07f923d5f99e70533b74fedb9ca0ed200bc"
+  },
+  {
+    "file": "U10/u10-actual-original-nested-null-complements-both-involutions-pseudoscalar-row-selection-dec30.md",
+    "source_sha256": "9ebc3bbfd54d79bad2e00bd7146e316873b29a507ac30095d5e3c5e8f5dabeb3",
+    "published_sha256": "9ebc3bbfd54d79bad2e00bd7146e316873b29a507ac30095d5e3c5e8f5dabeb3"
+  },
+  {
+    "file": "U13/ROOT_DISTINCT_HEIGHT_REPLAY.txt",
+    "source_sha256": "6c1e2731690ed4be2ff04f6f12245939e41fee680d77aa0a6c99dcbebafb2b93",
+    "published_sha256": "6c1e2731690ed4be2ff04f6f12245939e41fee680d77aa0a6c99dcbebafb2b93"
+  },
+  {
+    "file": "U13/U13-1716-actual-distinct-height-H-high-comparator-split-dec30.md",
+    "source_sha256": "a5af93c423e7a1576738bc639fbfc44497a10a2cd0393f5a32e867a1861e8c0c",
+    "published_sha256": "a5af93c423e7a1576738bc639fbfc44497a10a2cd0393f5a32e867a1861e8c0c"
+  },
+  {
+    "file": "U13/U13-1716-actual-distinct-height-scalar-triple-strict-low-reduction-dec30.md",
+    "source_sha256": "da86f54197e7f5e6fab9e957d6da3503784c5b224b49d6e1936fc17cfc664dcf",
+    "published_sha256": "da86f54197e7f5e6fab9e957d6da3503784c5b224b49d6e1936fc17cfc664dcf"
+  },
+  {
+    "file": "U13/U13-1716-actual-strict-low-H-odd-guard-split-dec30.md",
+    "source_sha256": "021ca31fc9621de4b6354ec1857abfb2c5ad80717479c077e1d93ea486ac10c2",
+    "published_sha256": "021ca31fc9621de4b6354ec1857abfb2c5ad80717479c077e1d93ea486ac10c2"
+  },
+  {
+    "file": "U13/U13-1716-actual-triple-strict-low-and-odd-guard-peer-scope-dec30.md",
+    "source_sha256": "d2e1702928ab95ac991db4610c9c7803dcee4b678a1a568d8ffd796d0f46dcc8",
+    "published_sha256": "d2e1702928ab95ac991db4610c9c7803dcee4b678a1a568d8ffd796d0f46dcc8"
+  },
+  {
+    "file": "U13/U13-1716-actual-triple-strict-low-and-odd-guard-source-manifest-dec30.txt",
+    "source_sha256": "920a8cf506f1f48f960cf09bfe8575b0208b014c45fde04db5093cc481baa515",
+    "published_sha256": "920a8cf506f1f48f960cf09bfe8575b0208b014c45fde04db5093cc481baa515"
+  },
+  {
+    "file": "U13/check_distinct_height_profile_identity.py",
+    "source_sha256": "93a4c7ae5eb46d0d5312327ac71b80294b478e052da29cd530374282d0a067f8",
+    "published_sha256": "93a4c7ae5eb46d0d5312327ac71b80294b478e052da29cd530374282d0a067f8"
+  }
+]

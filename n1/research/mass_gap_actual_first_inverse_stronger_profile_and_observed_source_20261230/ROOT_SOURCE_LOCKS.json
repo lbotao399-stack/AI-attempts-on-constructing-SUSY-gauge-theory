@@ -1,0 +1,127 @@
+[
+  {
+    "file": "B1/PEER.md",
+    "source_sha256": "2ea4d08289e119f778ae7d08549a8af8ed9d47a1af9da9b99f08baa305951261",
+    "published_sha256": "2ea4d08289e119f778ae7d08549a8af8ed9d47a1af9da9b99f08baa305951261"
+  },
+  {
+    "file": "B1/SHA256SUMS",
+    "source_sha256": "8b9d13f82a89402b0e15160017c4506b7086e9acc9df81edd4462e3fdd67ae0d",
+    "published_sha256": "8b9d13f82a89402b0e15160017c4506b7086e9acc9df81edd4462e3fdd67ae0d"
+  },
+  {
+    "file": "B1/U1-851-actual-high-trace-fixed-finer-complete-profile-weighted-fluctuation-dec30.md",
+    "source_sha256": "f36571566bae00ac8a330f2fb5ccaa5f92ef29c87ebbd802ef950f88d8e46e29",
+    "published_sha256": "f36571566bae00ac8a330f2fb5ccaa5f92ef29c87ebbd802ef950f88d8e46e29"
+  },
+  {
+    "file": "B1/U1-851-actual-moving-guarded-profile-trace-causal-waiting-source-dec30.md",
+    "source_sha256": "885a3cd64066b62a9890302208a9a5ac1b3d35b19fde46fb5091962565b556ab",
+    "published_sha256": "885a3cd64066b62a9890302208a9a5ac1b3d35b19fde46fb5091962565b556ab"
+  },
+  {
+    "file": "B1/U1-851-actual-moving-high-trace-odd-retained-measure-concentration-dec30.md",
+    "source_sha256": "dbecd5ffe5cfe860dd71aaeb68ccc3350aaf86b10aa4e0054eb195be5a986a9a",
+    "published_sha256": "dbecd5ffe5cfe860dd71aaeb68ccc3350aaf86b10aa4e0054eb195be5a986a9a"
+  },
+  {
+    "file": "D01/U08-1716-B1-compensated-near-resonance-direct-profile-and-phase-augmented-joint-source-obstruction-dec30.md",
+    "source_sha256": "5e8e694a28ccf901ec6a29d714114184c9a6c823acc6324c480d7cd69084094f",
+    "published_sha256": "5e8e694a28ccf901ec6a29d714114184c9a6c823acc6324c480d7cd69084094f"
+  },
+  {
+    "file": "D01/U08-1716-actual-fixed-finer-stronger-profile-direct-height-comparison-and-partial-second-moment-dec30.md",
+    "source_sha256": "190d7e798ced285bc7576185e0427c98a325f69575af6986fa8b372ad585ebd6",
+    "published_sha256": "190d7e798ced285bc7576185e0427c98a325f69575af6986fa8b372ad585ebd6"
+  },
+  {
+    "file": "D01/U08-1716-direct-low-source-exact-fixed-rank-multiplier-and-commutator-receiver-dec30.md",
+    "source_sha256": "960a78b0b69c0ce0651a08adb05d1041a462b8e6643e9d1d86e11b21ebd90661",
+    "published_sha256": "960a78b0b69c0ce0651a08adb05d1041a462b8e6643e9d1d86e11b21ebd90661"
+  },
+  {
+    "file": "NP/U08-actual-near-toron-height-degeneracy-null-set-positive-sea-dec30.md",
+    "source_sha256": "f7fce1da78ea991dedc67ca19deafd62c3ded94181ae07db3ff7c6534d1c188d",
+    "published_sha256": "f7fce1da78ea991dedc67ca19deafd62c3ded94181ae07db3ff7c6534d1c188d"
+  },
+  {
+    "file": "NP/U08-actual-positive-sea-global-toron-link-tube-negligible-fixed-profile-dec30.md",
+    "source_sha256": "87b79b3c9df880aa006b2535781e05664033db9dab0bad8acb84b6f878824047",
+    "published_sha256": "87b79b3c9df880aa006b2535781e05664033db9dab0bad8acb84b6f878824047"
+  },
+  {
+    "file": "NP/U08-actual-same-Weyl-two-moderate-height-direct-profile-mass-part-rapid-dec30.md",
+    "source_sha256": "f0fe7c6648bb60c06f0ed713559b5556581c60093440256986cdfe943c346819",
+    "published_sha256": "f0fe7c6648bb60c06f0ed713559b5556581c60093440256986cdfe943c346819"
+  },
+  {
+    "file": "NP/U08-actual-secondary-odd-moment-hard-deleted-column-same-law-transfer-dec30.md",
+    "source_sha256": "3b53568e0ab246338ecde924914d7f2b80f72dda1e30ef31827de1073aa7f202",
+    "published_sha256": "3b53568e0ab246338ecde924914d7f2b80f72dda1e30ef31827de1073aa7f202"
+  },
+  {
+    "file": "NP/U1-actual-canonical-fixed-resolution-local-roster-period-uniform-bounds-scope-dec30.md",
+    "source_sha256": "db52eabb64a381a230fd64944e2e1ff5881ce2c4dbb1a0e538a39f60da206b41",
+    "published_sha256": "db52eabb64a381a230fd64944e2e1ff5881ce2c4dbb1a0e538a39f60da206b41"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "7f5fa1af6b0b7e4594a0dc6657c34e938ee3b1648aa3faba741d1ab76437386e",
+    "published_sha256": "7f5fa1af6b0b7e4594a0dc6657c34e938ee3b1648aa3faba741d1ab76437386e"
+  },
+  {
+    "file": "ROOT_SCOPE_RECEIPT.md",
+    "source_sha256": "a597c0b7ba871e7c6eb38016aaf576402760f6ffb0b584d0c65675fe4b362fe8",
+    "published_sha256": "a597c0b7ba871e7c6eb38016aaf576402760f6ffb0b584d0c65675fe4b362fe8"
+  },
+  {
+    "file": "U10/u10-actual-canonical-coarse-one-clover-one-slot-physical-normalized-measured-source-dec30.md",
+    "source_sha256": "39e95a8eb72629f79b80a39e9f39c110783a1cfefda50b1a7cbd981deee19957",
+    "published_sha256": "39e95a8eb72629f79b80a39e9f39c110783a1cfefda50b1a7cbd981deee19957"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-bare-action-global-pressure-and-canonical-cell-exception-dec30.md",
+    "source_sha256": "2bf7838816945d13401eb886b85b5542375ab578dbdf891fb895edf9169e01f7",
+    "published_sha256": "2bf7838816945d13401eb886b85b5542375ab578dbdf891fb895edf9169e01f7"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-canonical-fixed-roster-complete-line-variation-source-bound-dec30.md",
+    "source_sha256": "fc14a91825103c19e07aa81a646a530440892364cc7e6b98758ebaa9cb88d521",
+    "published_sha256": "fc14a91825103c19e07aa81a646a530440892364cc7e6b98758ebaa9cb88d521"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-constant-axial-E1-canonical-quadratic-massive-source-degree-two-dec30.md",
+    "source_sha256": "43c3339d0c1cd20c8b0690d5c299741aa2f8954fb3f8b7932f2642dd9362dd2b",
+    "published_sha256": "43c3339d0c1cd20c8b0690d5c299741aa2f8954fb3f8b7932f2642dd9362dd2b"
+  },
+  {
+    "file": "U13/ROOT_STRONGER_PROFILE_REPLAY.txt",
+    "source_sha256": "aa7f866023070928b382766386c8e541a39c13883f39f92058262acf1e4d7897",
+    "published_sha256": "aa7f866023070928b382766386c8e541a39c13883f39f92058262acf1e4d7897"
+  },
+  {
+    "file": "U13/U13-1716-actual-fixed-finer-first-inverse-peer-scope-dec30.md",
+    "source_sha256": "9c7d664dec0c6d02d8bce70521a77f8c5ed2df5728c2d11287979320232508db",
+    "published_sha256": "9c7d664dec0c6d02d8bce70521a77f8c5ed2df5728c2d11287979320232508db"
+  },
+  {
+    "file": "U13/U13-1716-actual-fixed-finer-first-inverse-source-manifest-dec30.txt",
+    "source_sha256": "068b9dba413f92fb909c44d5bd93f835d7ecff7c52347128fc6c94a2385e5fff",
+    "published_sha256": "068b9dba413f92fb909c44d5bd93f835d7ecff7c52347128fc6c94a2385e5fff"
+  },
+  {
+    "file": "U13/U13-1716-actual-fixed-finer-weighted-first-inverse-and-one-endpoint-sewing-dec30.md",
+    "source_sha256": "40ab6b2b225bfc4c58220125844ff5dafedfbba122102646cc93cdd3e97717e7",
+    "published_sha256": "40ab6b2b225bfc4c58220125844ff5dafedfbba122102646cc93cdd3e97717e7"
+  },
+  {
+    "file": "U13/U13-1716-actual-same-Weyl-reducing-source-finer-profile-positive-part-dec30.md",
+    "source_sha256": "5bfa36da7db8abe73f958846c9ba3769a462624fe93f22134448060e8e16b612",
+    "published_sha256": "5bfa36da7db8abe73f958846c9ba3769a462624fe93f22134448060e8e16b612"
+  },
+  {
+    "file": "U13/check_same_law_stronger_profile_and_first_inverse.py",
+    "source_sha256": "4daf431dcf882eb03375bdd9c59d6ddf33c19ed3a70e68562983adec9bedfe13",
+    "published_sha256": "4daf431dcf882eb03375bdd9c59d6ddf33c19ed3a70e68562983adec9bedfe13"
+  }
+]

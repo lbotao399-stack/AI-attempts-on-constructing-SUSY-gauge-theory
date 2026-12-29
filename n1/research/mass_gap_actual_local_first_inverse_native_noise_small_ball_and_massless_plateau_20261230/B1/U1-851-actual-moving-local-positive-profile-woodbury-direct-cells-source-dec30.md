@@ -1,0 +1,24 @@
+# One genuine moving local paired-line augmentation: its full direct independent-height covariance correction costs subpower
+
+Signed /root/b1_source. Research only. Same positive physical π_m, fixed lower profile A_s and actual retained exterior norm N_*≤F_s as #1716, actual moving local single-line strength source 41cdae8a. Uses actual ordinary transferable comparator radius on original two-row problem when available; no change to measured physical rows, no normalized enlarged profile. Exact finite paired-line algebra and original local odd source. One added paired line only (or one adaptive choice with actual deterministic envelope); no growing full F_j or simultaneous unsupported multi-line strength. No grade.
+
+Let W_f=(f,f') stack the true moving native local paired line of B_j, d=f Re K_A_s f†, G_f=W_f K_A_s W_f†=d I_2. Let α=D_o^-1>0 be the deterministic actual positive proof-only strength of41cdae8a, D_o=p_j^C(q^depth+a_j/β_j) or the true exact geometric-sum variant if qL spare not available. Define K_+=K_{A_s+α W_f†W_f} by the same accretive supported profile, NOT physical sea change or sqrt(I-A) beyond admissibility. Exact Woodbury is
+
+ K_A_s-K_+ = α K_A_s W_f† (1+αd)^-1 W_f K_A_s.         (1)
+
+The actual pair complete polynomial F_+=F_s(1+αd), O_+=O_s+α O_f gives the already proved local strength inequality (41cdae8a equation E, keep both partners)
+ E_{A_s}[ α||W_f K_A_s||_HS²/(1+αd)]≤C (β_N/a_N)(1+αD_o).    (2)
+This was obtained from pointwise charge variance m F_+||sqrtα W_f K_+||²≤2r O_+, sharp one compulsory odd local line and original O_s≤Cβρ. The denominator is ESSENTIAL: no unsupported unweighted second moment inferred by removal of it. For a true hard event H at the same physical step with 25627c6 joint source, 41cdae8a's event proof gives exactly (2) with 1_H on left and extra ε_j on right. The row itself is the true f, not chosen by height.
+
+Let u,v be two actual ordinary external rows with deterministic counting norm bounds R_u,R_v, true whole native spectral projections E_c (including zero/unit) and original charge transpose J. Keep independent height pair (c,d) all throughout. With u_c=u E_c,v_d=v E_d, Bessel and Cauchy over orthogonal height vectors give pointwise
+ Σ_{c,d}|u_c (K_A_s-K_+) J v_d^T|
+ ≤ α/(1+αd) (Σ_c||u_c K_A_s W_f†||)(Σ_d||W_f K_A_s J v_d^T||)
+ ≤ α R_u R_v ||W_f K_A_s||_HS²/(1+αd).                   (3)
+Here Γ-Hermiticity/actual charge and partner preserve the mixed HS norm at the first end; conjugated transposes use the original E_c-J compatibility, no commute K_A_s with E_c. Orthogonal height Bessel uses distinct WHOLE original projections once, including original kernel; no new spectral operator of changed profile. This is precisely the independently resolved direct term, not signed sum before absolute.
+
+Multiply by N_*≤F_s and integrate with original physical π_m. Use E_m F_s≤C_{s,d} and (2), choosing α=D_o^-1:
+ E_m N_* Σ_{c,d}|u_c (K_A_s-K_+) J v_d^T|
+ ≤ C_{s,d} R_u R_v (β_N/a_N).                            (4)
+Thus for the actual external comparator rows with R_u R_v≤C_J (a/β_N) x^η, this is subpower on the original selected schedule. Any ordinary-to-comparator transfer must use original paid Sharp only on its permitted full expression; (4) is stated on the two actual rows with that radius, not an independent shortcut through the profile. With true hard-selected local augmentation α 1_H W_f†W_f, zero correction off H and inside (4) receives ε_j. No inverse rho or R factor even for lower moving j. In particular the strength α can be large relative to the original upper bound on a physical mass profile; positivity here is exact finite paired-line polynomial and supported accretive algebra, not extrapolation of a physical mass choice.
+
+If an auxiliary conditional choice of ONE local coordinate line is made, e.g. a sampled observer row, assign its true original coordinate and measurable probability q_y on the same history. When a deterministic envelope 0≤q_y≤Q_y is actually supplied, (4) sums with Σ Q_y (or Σ Q_y ε_{j,y} for actual hard witnesses with true joint sources). This covers one sampled local augmentation with actual finite weighted support; no independence of q_y and row/field asserted. It does NOT control an adaptive height-dependent selected location without such envelope. A simultaneous collection of many local profiles is different: one cannot iterate (4) using only E_m O_s, because the already augmented charge polynomial then contains its genuine multiple compulsory-line odd sources; nearby coincident opposite pairs may emit large neutral scalars. It requires their actual joint marked source estimates and determinant strength budget. No claim of full low direct scalar after augmentation; choosing actual source-visible detector which suppresses secondary strict-low covariance remains a separate genuine geometry/physical source condition. No grade.

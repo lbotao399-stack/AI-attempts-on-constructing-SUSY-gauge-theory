@@ -1,0 +1,7 @@
+Source-only, no standalone score.
+ffb57516cace8d4fd1c0b137b36e1fb60085ee8d0cde0827e47d2ed210d6e2f2 8236 U1-actual-high-depth-hard-witness-path-direct-profile-covariance-removal-dec30.md
+7caa1a548d3704785da5f47671d8359bab58d284c1b08836c022f3864209f79c 5106 U1-actual-high-depth-hard-path-internal-low-H-odd-weighted-error-dec30.md
+3d05c1d95bf33e209adc34a39dccb405ebb962390b088943ad561cacd3fd52d6 4194 U1-actual-hard-path-true-repair-witness-binding-addendum-dec30.md
+b7dbae27780b925f4c65c42b475e79cd3169fa48fd53f3239b413cbbc5c63481 8096 U03-actual-overlap-energy-proof-exact-large-split-and-shrinking-witness-source-dec30.md
+2f69315cc6b178b633793a20766ca0972855fe9090ac70eb05a8557cce7c3183 8573 U1-actual-moving-local-observer-strong-weak-threshold-same-F-O-regular-history-dec30.md
+545f2808ce60958f05a647e3868a0892a6d3f7044291a08075767cf4de58047e 2377 U1_actual_strong_hard_path_moving_cell_peer_scope.md

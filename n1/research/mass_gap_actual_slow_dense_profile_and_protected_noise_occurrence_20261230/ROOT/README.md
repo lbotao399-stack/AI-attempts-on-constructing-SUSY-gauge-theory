@@ -1,0 +1,3 @@
+# Direct targeted statement replay of H1 #1730 (integrated #1732)
+
+The two exact newly authored EnergyClaim and EnergyExact source modules were compiled independently with Lean 4.19.0 and trust zero, using the previously independently compiled, exact pinned GoT.Defs object and original library roots. Final EXIT0, two plus two standard-axiom reports. The source SHA256 pins are d2638ef024f250ff79caca7730c4ebfb537a1ebbeca669d30977ea5e45cb9465 (GoT.Defs), e7c390faa3986bacbedb8f36aa7455f1fda2c689eae598b2fa040f1e19b40898 (EnergyClaim) and ccbd8dbe8c9107149348a844ee0e95faadbbe93ba3a8807419aa43bf420a0e6b (EnergyExact). This supplements the prior pending root targeted receipt. Not a fresh independent build or kernel replay of all 2178 modules, and no grade change.

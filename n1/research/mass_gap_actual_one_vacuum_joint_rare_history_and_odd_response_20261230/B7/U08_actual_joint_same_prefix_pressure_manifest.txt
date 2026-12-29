@@ -1,0 +1,4 @@
+Source-only. No standalone grade.
+df7ad08512f4651d9229b984d2be7108297cb4ae17d9e12bed43bdcd558d93da 15772 U08-actual-typed-weighted-flag-pressure-and-joint-summed-native-history-source-dec30.md
+4fb2b74bd13175af0d9946adbcd982008dfa065a07a067515050f0c1019fcdb0 6054 U08-actual-same-sea-short-continuation-joint-flag-pressure-scope-addendum-dec30.md
+8c7ddef7e8e212aa63797a23a85339b6d4bd31627488984387044004b00a0804 1781 U08_actual_joint_same_prefix_pressure_peer_scope.md

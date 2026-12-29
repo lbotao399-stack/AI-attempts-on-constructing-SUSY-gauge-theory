@@ -1,0 +1,12 @@
+# One physical vacuum, joint rare history, and odd retained mass response
+
+Source-only continuation of #1724. The common actual physical sea, fixed original retained profile and selected cutoff/period order are kept throughout. No score changes.
+
+- D01: same-prefix coarse flag deletion/magnification pressure, positive residual extension for the actual short lower-depth window, literal retained row guard correction and precise translation-average/adaptive participation criterion. The signed held upper is not a physical valence lower.
+- B1: fixed-period positive sea/retained local flag mark, selected-period massless pressure upper, and sharp odd retained complete-line flag mass response (β_Nρ times the rare factor). Final exact source clarifies uniform massless constants only on the original selected periods after each own cutoff onset. Sharp odd response conditional on the true marked mass seed reserve; no global P_N loss. The fixed marked P predecessor is already in #1724.
+- B7: same actual one-law joint Hölder mgf and normalized weighted history rare tail, with precise positive sea critical short-depth scope; no arbitrary adaptive low row inference. Supplementary root direct verification: all three #1724 typed modules now independently compiled, 14 reports identical to author.
+- NP: fixed-rank true retained-profile transfer of the same-law joint concentration, extended polynomial early window plus original localized late tail. Strong superpolynomial N rarity is not inverse-sea ρ suppression. No general period/rank uniformity or arbitrary higher-order field bound.
+- U13: mixed-row uniform profile strength and real-valence monotonicity, literal endpoint exact zero-height incidence, exact distinct-height grouped H residual reduction. Low coherent amplification still unresolved.
+- U10: actual null/contact single recursion, raw E1/axial index scalar and exact two-D zero-internal-scalar identity, same-sector one-odd heat read, and conditional original spin-reality/reflection composition. Physical independent anomaly normalization still unresolved. Root independently executed 1,952 exact rational GW/matrix/Grassmann-Wick checks of the bare algebra and derivative signs; not a continuum detector-tail test.
+
+Each retained exact source and scope receipt is separately signed; the source lock records original and published hashes with only private path prefixes removed where present. These are construction-specific conditional source estimates and exact algebra; none is an unconditional U1 theorem or a new grade.

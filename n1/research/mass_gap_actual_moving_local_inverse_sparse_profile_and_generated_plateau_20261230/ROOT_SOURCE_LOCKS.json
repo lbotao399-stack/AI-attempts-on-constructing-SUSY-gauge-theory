@@ -1,0 +1,102 @@
+[
+  {
+    "file": "B1/PEER.md",
+    "source_sha256": "e8e557289cf1b8bbeb86aecd0faffe23c9cb586902b9487ad2b402d52aa979bc",
+    "published_sha256": "e8e557289cf1b8bbeb86aecd0faffe23c9cb586902b9487ad2b402d52aa979bc"
+  },
+  {
+    "file": "B1/SHA256SUMS",
+    "source_sha256": "316d408116e659d6427204915becb5cb30023580fa6c136fe14766a0f14af41f",
+    "published_sha256": "316d408116e659d6427204915becb5cb30023580fa6c136fe14766a0f14af41f"
+  },
+  {
+    "file": "B1/U1-851-actual-moving-local-paired-row-fixed-profile-inverse-source-dec30.md",
+    "source_sha256": "241c6d1111ed1249d9f1d08ceb43e4e2c336720498682a3efdb1be2d8563bf3b",
+    "published_sha256": "241c6d1111ed1249d9f1d08ceb43e4e2c336720498682a3efdb1be2d8563bf3b"
+  },
+  {
+    "file": "B1/U1-851-actual-strong-witness-moving-local-profile-inverse-square-source-dec30.md",
+    "source_sha256": "25627c6d4ed8fd45fdc2682b4259703fb84026c13efa84657478a16ca11ff441",
+    "published_sha256": "25627c6d4ed8fd45fdc2682b4259703fb84026c13efa84657478a16ca11ff441"
+  },
+  {
+    "file": "B7/U1-actual-flat-toron-native-T-fixed-level-alias-ridge-commutator-dec30.md",
+    "source_sha256": "078aa183e5bd5377d27f61b7270dfe3f9d40f0be1ce8c50b2d70877c80de7b89",
+    "published_sha256": "078aa183e5bd5377d27f61b7270dfe3f9d40f0be1ce8c50b2d70877c80de7b89"
+  },
+  {
+    "file": "D01/ROOT_SPARSE_PROFILE_REPLAY.txt",
+    "source_sha256": "ce667b75f9173804ce95babb53706e3bfd2b256d603bd0c4f3124e0677876af9",
+    "published_sha256": "ce667b75f9173804ce95babb53706e3bfd2b256d603bd0c4f3124e0677876af9"
+  },
+  {
+    "file": "D01/U08-1716-actual-localized-two-endpoint-resolved-support-optimized-rank-and-hard-weight-receiver-dec30.md",
+    "source_sha256": "44149e8254da34c681b2edd3d53f97d937b067bd4d553ee84590edda2b8b2f5c",
+    "published_sha256": "44149e8254da34c681b2edd3d53f97d937b067bd4d553ee84590edda2b8b2f5c"
+  },
+  {
+    "file": "D01/U08-1716-actual-sparse-moving-local-row-profile-augmentation-without-growing-complete-source-dec30.md",
+    "source_sha256": "129b1b8fbdd4a42287a69711775d73a4d3ad9c12e6f3d48d07385ae20d03d5d2",
+    "published_sha256": "129b1b8fbdd4a42287a69711775d73a4d3ad9c12e6f3d48d07385ae20d03d5d2"
+  },
+  {
+    "file": "D01/U08-1716-actual-stronger-profile-strength-extension-linear-cost-dec30.md",
+    "source_sha256": "9ae4c7843fea0a7ae5fe8e42cf16b58d915a47d34917547d55ed11debb083cd8",
+    "published_sha256": "9ae4c7843fea0a7ae5fe8e42cf16b58d915a47d34917547d55ed11debb083cd8"
+  },
+  {
+    "file": "D01/check_sparse_profile_forward_update.py",
+    "source_sha256": "36853ada4014c4f85c35ee57600d552cb713801451c946f6a3422ef6a9307486",
+    "published_sha256": "36853ada4014c4f85c35ee57600d552cb713801451c946f6a3422ef6a9307486"
+  },
+  {
+    "file": "NP/U08-actual-finite-count-moving-canonical-measured-profile-vanishing-one-endpoint-source-dec30.md",
+    "source_sha256": "0572771f2fbc85a74f44962af5c21ec800027ea799f7fc8d01920f169a190d80",
+    "published_sha256": "0572771f2fbc85a74f44962af5c21ec800027ea799f7fc8d01920f169a190d80"
+  },
+  {
+    "file": "NP/U08-actual-moving-local-row-inverse-one-endpoint-source-support-budget-dec30.md",
+    "source_sha256": "139d8667c53b39601f3e37f6788944e3585a52b01283bf0694b0a0c228a55397",
+    "published_sha256": "139d8667c53b39601f3e37f6788944e3585a52b01283bf0694b0a0c228a55397"
+  },
+  {
+    "file": "NP/np-twist-source15-actual-low-source-and-fixed-measured-bounds-independent-scope.md",
+    "source_sha256": "e3ea25573772853043bcdaa731f5fdeb084f504b216a72a04d5ab25cd39a36bf",
+    "published_sha256": "e3ea25573772853043bcdaa731f5fdeb084f504b216a72a04d5ab25cd39a36bf"
+  },
+  {
+    "file": "README.md",
+    "source_sha256": "2940c51e1648a14ca3b0986ce111612b57f40b6ff87ba6913b4fbef773dc67fb",
+    "published_sha256": "2940c51e1648a14ca3b0986ce111612b57f40b6ff87ba6913b4fbef773dc67fb"
+  },
+  {
+    "file": "U10/U10_actual_positive_fixed_measured_and_generated_axial_source_9_manifest_dec30.json",
+    "source_sha256": "0b0767f89037c58b6402047f3c1435530b21b107f4f389450fe8d49049e0589b",
+    "published_sha256": "0b0767f89037c58b6402047f3c1435530b21b107f4f389450fe8d49049e0589b"
+  },
+  {
+    "file": "U10/u10-actual-generated-B-first-raw-step-gradient-good-action-relative-wave-bound-dec30.md",
+    "source_sha256": "4668c28fdab3e9fa1ba7561269031e261d8e5442bba89bafc9c599ded8b7447f",
+    "published_sha256": "4668c28fdab3e9fa1ba7561269031e261d8e5442bba89bafc9c599ded8b7447f"
+  },
+  {
+    "file": "U10/u10-actual-generated-and-canonical-joint-constant-axial-E1-mixed-quadratic-source-dec30.md",
+    "source_sha256": "2509f65a2e1d65b6df393cb9cfc736fe65e7fed6b6e6b8e688f878cb15813f68",
+    "published_sha256": "2509f65a2e1d65b6df393cb9cfc736fe65e7fed6b6e6b8e688f878cb15813f68"
+  },
+  {
+    "file": "U10/u10-actual-generated-fixed-stop-local-plateau-massive-E1-raw-variation-source-dec30.md",
+    "source_sha256": "1711c41cf7b5db8ef80a2f5602ccfb4e7858782c1b6f2f7ca64aa9067c8134b5",
+    "published_sha256": "1711c41cf7b5db8ef80a2f5602ccfb4e7858782c1b6f2f7ca64aa9067c8134b5"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-canonical-measured-constant-phase-soft-degree-source-dec30.md",
+    "source_sha256": "f2528aa9679e431582190e8aa76cb9eaad2feeafdcf6b23b01465cca630e515f",
+    "published_sha256": "f2528aa9679e431582190e8aa76cb9eaad2feeafdcf6b23b01465cca630e515f"
+  },
+  {
+    "file": "U10/u10-actual-positive-sea-constant-phase-axial-E1-canonical-degree-source-identity-dec30.md",
+    "source_sha256": "3f268ab9c4cd3c242ab594e4f7a9f2663eba9b02f881a89fe61165f97e68851c",
+    "published_sha256": "3f268ab9c4cd3c242ab594e4f7a9f2663eba9b02f881a89fe61165f97e68851c"
+  }
+]

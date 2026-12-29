@@ -24643,3 +24643,27 @@ physical construction remain required. No new independent review
 or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A separated four-column reading on the magnetic patch
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/94d69593422238b784a8203087e6c1f363996e33)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b2427443813178173001a30717c1526ecaefb528).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_separated_dec29.md)
+uses the six minors of two columns among four to obtain a signal
+on four mutually separated sites from the unmarked graph bound.
+At a held field the full complex reading equals the original
+history integral. A chain joining two arms costs more than $L^k$
+links at level $k$ counted from the terminal side. One additional
+length moment and convergence of the individual columns at a fixed
+level suffice for the comparison in the original mass units.
+
+[The replay](n1/research/overlap_adjoint_20261205/MagneticSeparated/README.md)
+checked 101 declaration reports and five joint reports at trust zero.
+The unmarked and calibrated interacting estimates on P, the common
+physical tests and continuum hypotheses remain required. No new
+independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

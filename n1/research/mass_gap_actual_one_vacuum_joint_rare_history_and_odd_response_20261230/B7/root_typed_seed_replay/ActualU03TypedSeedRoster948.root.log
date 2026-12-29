@@ -1,0 +1,7 @@
+'XuGap.ActualU03TypedSeedRoster948.fine_seed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TypedSeedRoster948.noise_seed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TypedSeedRoster948.output_seed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TypedSeedRoster948.fine_incidence_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TypedSeedRoster948.actual_output_site_in_halo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

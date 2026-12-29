@@ -48,7 +48,11 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
+| [`n1/research/lean_h1_annular_coefficients_20261230`](lean_h1_annular_coefficients_20261230) | 16 | Finite coefficient bounds for the physical annular readings |  |
+| [`n1/research/lean_h1_annular_coefficients_independent_scope_20261230`](lean_h1_annular_coefficients_independent_scope_20261230) | 2 | Exact conditional annular coefficient intake |  |
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
+| [`n1/research/lean_h1_full_energy_support_20261230`](lean_h1_full_energy_support_20261230) | 24 | Energy laws and smooth Weyl sequences in a theory satisfying SYM |  |
+| [`n1/research/lean_h1_full_energy_support_independent_scope_20261230`](lean_h1_full_energy_support_independent_scope_20261230) | 2 | Exact conditional H1 energy support intake |  |
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
@@ -62,15 +66,22 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_compulsory_rough_and_retained_variance_20261230`](mass_gap_actual_compulsory_rough_and_retained_variance_20261230) | 38 | Actual compulsory rough packing and retained-profile variance |  |
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
+| [`n1/research/mass_gap_actual_first_inverse_stronger_profile_and_observed_source_20261230`](mass_gap_actual_first_inverse_stronger_profile_and_observed_source_20261230) | 26 | Fixed finer first inverse, stronger profile, and actual observed source |  |
+| [`n1/research/mass_gap_actual_fixed_finer_profile_toron_geometry_and_hard_path_source_20261230`](mass_gap_actual_fixed_finer_profile_toron_geometry_and_hard_path_source_20261230) | 30 | Fixed finer profile, actual toron geometry, and strong hard-path source |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
 | [`n1/research/mass_gap_actual_generated_history_sources_20261230`](mass_gap_actual_generated_history_sources_20261230) | 45 | Actual generated-history primitive and magnetic-source research archive |  |
+| [`n1/research/mass_gap_actual_local_first_inverse_native_noise_small_ball_and_massless_plateau_20261230`](mass_gap_actual_local_first_inverse_native_noise_small_ball_and_massless_plateau_20261230) | 27 | Genuine local first inverse, conditional native noise small-ball, and massless plateau |  |
+| [`n1/research/mass_gap_actual_moving_local_inverse_sparse_profile_and_generated_plateau_20261230`](mass_gap_actual_moving_local_inverse_sparse_profile_and_generated_plateau_20261230) | 21 | Actual moving local inverse, sparse profile and generated plateau source |  |
 | [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 33 | Native presector spectral graph and Stone-generator replay |  |
 | [`n1/research/mass_gap_actual_normalized_partition_regular_massive_and_axial_source_20261230`](mass_gap_actual_normalized_partition_regular_massive_and_axial_source_20261230) | 47 | Actual normalized physical partition, regular massive response and restricted axial Ward sources |  |
+| [`n1/research/mass_gap_actual_one_vacuum_joint_rare_history_and_odd_response_20261230`](mass_gap_actual_one_vacuum_joint_rare_history_and_odd_response_20261230) | 36 | One physical vacuum, joint rare history, and odd retained mass response |  |
 | [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 21 | Actual original angular finite part, radial primitive and unit separation |  |
 | [`n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229`](mass_gap_actual_original_origin_pair_and_stress_registration_20261229) | 10 | Actual original origin-field, pair and stress source registration |  |
 | [`n1/research/mass_gap_actual_prelog_owner_rank_penalty_sources_20261230`](mass_gap_actual_prelog_owner_rank_penalty_sources_20261230) | 68 | Actual pre-log source primitives, physical repair owner, and local rank/low-mode refinements |  |
 | [`n1/research/mass_gap_actual_reentry_native_routes_axial_source_relations_20261230`](mass_gap_actual_reentry_native_routes_axial_source_relations_20261230) | 79 | Actual generated history, native repair and local axial source relations |  |
 | [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 64 | Actual safe-pair integer and physical clearance |  |
+| [`n1/research/mass_gap_actual_slow_dense_profile_and_protected_noise_occurrence_20261230`](mass_gap_actual_slow_dense_profile_and_protected_noise_occurrence_20261230) | 26 | Actual slow dense profile, protected noise occurrence, and finite local operator source |  |
+| [`n1/research/mass_gap_actual_triple_low_odd_history_and_native_oblique_source_20261230`](mass_gap_actual_triple_low_odd_history_and_native_oblique_source_20261230) | 38 | Actual triple-low profile source, odd history, and native oblique criterion |  |
 | [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
@@ -448,8 +459,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7108 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7127 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
+| [`n1/research/overlap_current_conservation_20261230`](overlap_current_conservation_20261230) | 32 | Recovering current dimensions, conservation and the full stress action |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
 | [`n1/research/overlap_d01_actual_Hardy_packets108_115_dec29`](overlap_d01_actual_Hardy_packets108_115_dec29) | 14 | Conditional original physical D01.2 low-tail Hardy estimates, packets 108–115 |  |
 | [`n1/research/overlap_d01_actual_Hardy_resonance_packets116_124_dec29`](overlap_d01_actual_Hardy_resonance_packets116_124_dec29) | 16 | Actual D01.2 Hardy geometry and resonance reductions, packets 116–124 |  |
@@ -540,6 +552,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 32 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_stress_translation_20261230`](overlap_stress_translation_20261230) | 34 | Translating every field with the localized stress tensor |  |
+| [`n1/research/overlap_stress_translation_independent_scope_20261230`](overlap_stress_translation_independent_scope_20261230) | 2 | Exact independent conditional stress translation intake |  |
+| [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |

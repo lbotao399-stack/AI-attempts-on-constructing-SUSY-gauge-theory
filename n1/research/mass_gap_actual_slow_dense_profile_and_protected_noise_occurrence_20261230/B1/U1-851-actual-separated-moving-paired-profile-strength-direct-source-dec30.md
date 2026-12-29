@@ -1,0 +1,59 @@
+# Finite physically separated actual moving paired-line strong profiles: sharp odd source and direct covariance correction
+
+Signed /root/b1_source. Research only. Uses actual enlarged fixed-s c/β_N mass disk 47fa2b3d, actual moving local pair birth 241c6d11, actual one-line odd strength 41cdae8a, complete pair/charge-variance algebra and exact original specified-label Local/Connected root estimates. Fixed physical s,d, fixed chosen final L,J with actual preselected qL<1 and original output cover spare A>1; same physical original positive sea m=a_N rho. A finite prescribed number k of actual moving level-j local paired lines at pairwise **separated physical sites** with torus distance ≥ell>0, ell fixed independently of N,j. This is not a growing/dense roster, coincident strong sources or arbitrary adaptive spectral detector. No grade.
+
+## 1. One local line at enlarged fixed source radius
+
+At genuine j>s, choose actual local centered pair f_l,f_l' of B_j in its original color/chirality frame. Use literal intermediate Birth(1),(2) or microscopic raw top, and bounded complement on true supplying Bad flag as241c6d. To bound a selected color line use its positive color sum, actual gauge-singlet paired source on full retained vector. Distinct sites below ensure multiple such color sums compatible; no single colored coefficient assumed gauge invariant in estimates.
+
+At actual proof mass radius |z|≤c/β_N of47fa, the sharp actual current mass input is D_i^m≤C c a_i/x_i≤C' a_i/β_i by that radius induction. All true original scalar extraction b_N factored unchanged. For one specified pair mark the original Local bound gives residual norm U_i≤p_j^C q^(j-1-i) uniformly total mass degrees. Pure pair charge2 has no numerical scalar at zero mass, and mass-dependent emitted scalars need one actual mass join. The genuine mixed recurrence and scalar sum of241c6d now use D_i^m≤C c a_i/β_i. Thus the total emitted scalar cost through s at the enlarged proof radius plus residual at s is bounded by
+
+ D_j=C p_j^C [q^(j-1-s)+a_j/β_j].
+
+This is uniform at this fixed observing s; use actual qL<1 selected as above, else literal old mass sum and corresponding envelope. The pure scalar zero is exact charge-two; all emitted scalar terms arising from actual forced seed companions are part of D_j. Choose deterministic positive proof strength α_j=D_j^-1 (or any ≤this). This is a finite polynomial coefficient rescaling, NOT treat α_j as a small raw physical coupling at level j. To do estimates use original independent tiny square-zero label radii in actual joint source, extract their fixed finite coefficients and multiply by α_j afterwards. Actual nonlinear hit bounds are coefficientwise, no evaluation of a huge perturbation before integration. The full paired profile polynomial is multilinear in the strengths of each selected complete line, so at most k labels.
+
+At earlier output i, the scaled residual of one label ≤C q^(-(i-s)) because D_j≥C p_j^C q^(j-1-s). Its scaled *total* emitted numerical scalars through s is ≤C by the preceding true mass bound. Emit only actual numerical term when no arguments remain; products of already emitted scalars with other labels factor outside current integrations (original Marked Local), not new source vertices.
+
+## 2. Why finite separated multiple strong labels are controllable
+
+For any two distinct chosen labels their assigned parent roots at level i have physical torus distance ≥ell/2 whenever the actual a_i is sufficiently small relative to ell, since each root shifts by at most C_L a_i under the original nested parent map. A complete connected support containing both actual parent roots then has original radius-b_i cover number ≥c ell/(a_i b_i). This is true even if site set disconnected but original cover connected (actual B7 complete native cover); no inference from mere flag count. The original actual complete marked source estimates are with output exponent A>1, stronger than the fixed input/terminal exponent; spend one fixed part of this actual reserve at the FIRST join of two distinct labels. It gives
+
+ E_i = exp[-c' ell/(a_i b_i)]
+
+at high levels i, and use E_i=1 over the finite lower range with a_i not small. Here b_i polylog x_i and a_i geometric, so E_i decays faster than any geometric in i. True ordered required seed components, complete read/hit supports, first/second trees and restore retained. A joint term can't bypass this because support contains the parents of both labels; a genuinely disconnected product of separate marked entries is NOT charged E_i or called a join. Original numerical scalar root support retained before erasing arguments, so same reserve before emission. No physical cutoff/lattice change to choose this reserve; the actual original selected Local proof must have fixed A>1 spare.
+
+Work coefficientwise in distinct specified labels, now multiply each coefficient by the desired product of α_j. For a singleton residual use q^{-(i-s)} above. At first birth level j, any connected multi-label coefficient (two or more labels) already needs the same physical separation reserve E_{j-1}; its unscaled raw cost is p_j^{C_k} times original label product, by actual finite raw third-list/complete coefficient join bounds (all real true used paths, mass inputs and seed prices). Multiplying by α_j^{|S|} may grow at most C_k p_j^{C_k'} q^{-|S|(j-s)}; the supergeometric E_{j-1} absorbs all of this at large j. This applies to a numerical scalar in that first output as well, before actual erased support. At j=s+O(1) constants finite.
+
+For later true join of two or more residual nonempty label subsets, use actual coefficientwise Local/Connected rooted cost p_i^{C_k} times product of their residual norms, with E_i from complete support at this join. All actual extra mass label terms in that local join are absorbed by the original uniform small joint mass radius/hit reserve of47fa; no repeating derivatives with number of mass labels. Old upper unmarked mass and gauge values unchanged. A coefficient already containing all its labels transfers linearly at specified q, including actual emitted scalar at that stage. Its nonlinear interactions with new marked labels are distinct proper partitions; do not count an already emitted scalar as input. For finite k every proper partition has smaller label blocks.
+
+Induct on |S|. For singleton at i use C q^{-(i-s)}. For smaller multisets already prove a uniform (possibly ell,k large) bound on residual scaled norms over all i, plus total emitted scalars. Then at a first genuine join of S with |S|≥2 its total forcing over i is bounded by a fixed finite number of terms each dominated by
+
+ C_{k,ell} Σ_{i≥s} p_i^{C_k} q^{-k(i-s)} E_i < infinity.      (1)
+
+The geometric q linear transfer and actual scalar output conservation from the specified-label bound give a uniform bound on every joint residual at every level, and on the sum of its all emitted numerical scalars. No extra depth product p_i or sum over unlabeled positions outside genuine local hit. Products of already emitted scalars and residual/disconnected components at actual fixed output give only finitely many set partitions of k, with their individual uniform bounds. This proves a uniform complete residual/marked total coefficient bound for each subset on the entire actual mass analytic radius c/β_N after the proof strengths. It is not a bound for nearby roots approaching each other at scale a_j; those can emit a short neutral scalar at a high level without E_i and defeat these strong intensities. It also requires the genuine original complete marked primitive on the actual joint all-mass source, including unmasked failed coordinate pair support at each selected row. The proof uses fixed finite k raw-slot capacity and actual bound from Birth; no arbitrary external product of marginal physical expectations.
+
+The fixed s,d complete-line evaluation then yields, for the actual combined fixed-rank proof source W=[sqrt(α_j)W_{f_1};...;sqrt(α_j)W_{f_k}] on top of lower B_s, a uniform absolute Taylor coefficient sum at r_N=c/β_N after EXACT common original b_N(z). Do not exponentiate a finite marked scalar as an unbounded unrelated vacuum; in the multilinear k labels expand it exactly and retain its coefficients as just bounded. All physical source strengths correspond to actual complete-line pair coefficients, repeats zero by exterior. For individual selected color rows bound each compulsory subset by the true color-summed source just estimated (positive final complete readings). Signs within complete products fixed, no independently signed marginals.
+
+## 3. Positive joint complete source and sharp odd physical coefficient
+
+Let P_W=W†W, A_+=A_s+P_W, F_+=p_{A_+}/p_m true combined complete-line strength polynomial. For positive arbitrary α_j this is meaningful in the exact supported accretive determinant/finite paired polynomial sense of41cdae8a; do not use symmetric sqrt(I-A) outside admissible. Let O_+ be its odd COMPLETE-line sum, all combined lower and selected paired line subsets with odd total. The previous absolute source estimates imply at physical z=rho
+
+ E_m F_+ ≤ C_{s,d,k,ell},
+ E_m O_+ ≤ C_{s,d,k,ell} β_N rho.                            (2)
+
+For the second, every odd undivided coefficient vanishes at z=0 by original index4Z on actual microscopic raw history, independently of the chosen gauge-singlet source birth and strength. After common actual b_N factoring still zero. At enlarged actual analytic mass radius r_N the uniform absolute coefficient sum above has no degree0 odd term, hence at rho the norm gains rho/r_N=β_N rho/c. Divide by the SAME actual Zcomp(rho)≥1/2 (original physical π_m). No new enlarged-profile normalizer choice. The fixed number of combined lines r equals lower fixed number plus k, independent of j,N. No use of ∫F_j full growing output.
+
+## 4. Direct absolute covariance correction for simultaneous finite separated strong rows
+
+By exact Woodbury on supported K, with G=W K_A_s W†,
+ K_A_s-K_+ = K_A_s W†(I+G)^-1 W K_A_s
+           = K_+ W†(I+G) W K_+.
+The orders follow from K_+W†(I+G)=K_A_s W† and (I+G)W K_+=W K_A_s. G is accretive and charge-paired; (I+G)J_W is skew and its singular values pair. Moreover all singular values of I+G ≥1 by accretivity. Thus ||I+G||≤det(I+G)^(1/2)=F_+/F_s, exact positive ratio. For arbitrary true native independently height-filtered two ordinary external rows u_c,v_d with deterministic norm envelopes R_u,R_v, Bessel at both real charge-compatible ends as cf2c0719 gives
+ N_* Σ_cd |u_c (K_A_s-K_+) J v_d^T|
+ ≤ R_u R_v F_s ||I+G|| ||W K_+||_HS²
+ ≤ R_u R_v F_+ ||W K_+||_HS².
+No commute K_+ with E_c; sum all distinct original whole heights including coincidences and kernel. Apply actual combined charge-variance proof on [B_s;W]: m F_+ ||W K_+||²≤2r O_+ (dropping other nonnegative mixed norm contributions), valid for all positive strengths by complete polynomial algebra as41cdae8a. Integrate on the original π_m using (2), m=a rho:
+
+ E_m N_* Σ_cd |u_c (K_A_s-K_+) J v_d^T| ≤ C_{s,d,k,ell} R_uR_v β_N/a.
+
+Thus simultaneous proof-only strong augmentation by this finite physically separated actual local roster costs subpower on actual external comparable radius R_uR_v≤C a/β_N x^η. It does not need ∫||W K_A_s||² or individual large strength iteration. Actual original ordinary comparator transfer only where separately proved, not a new profile sharp equivalence. No physical changed mass or enlarged vacuum. The direct scalar with augmented profile might still contain low modes not captured by these selected separated rows; no all-low detector completeness, low determinant pressure or arbitrary close/adaptive choice proved. Finite source geometry and original genuine joint all-order mass source primitive are the exact hypotheses. No grade.

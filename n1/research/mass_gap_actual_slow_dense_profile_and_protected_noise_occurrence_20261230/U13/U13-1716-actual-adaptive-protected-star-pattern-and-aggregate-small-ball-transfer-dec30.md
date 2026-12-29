@@ -1,0 +1,60 @@
+# Actual protected star patterns without all-grid PASS; aggregate source conditional small-ball and true visibility scale
+
+Signed /root/u13_probe. Research only. Companion native star law cb149b2f, dimension-free weighted sublevel65411d96, D01 actual centered chart occurrence bd351ae3 and physical normalization/visibility limitation (D01 current source), B1 actual strong F/O local witness and B7 actual path counts. This removes the need to condition ALL candidate stars good simultaneously in the conditional anti-concentration theorem, including exponentially many candidate sites. It does NOT remove the physical long-lower-column amplitude dilution or prove actual low pair visibility/source transport. No grade.
+
+## 1. Select genuine protected membership pattern inside actual conditional product law
+
+Fix an actual high intermediate j>s with j>=N^p, p>theta, beta_j~x_j, same original physical pi_m, F_s and O_s at fixed retained s,d, and any fixed set Z of pairwise nonadjacent actual j-sites (possibly large, every finite cutoff). Use actual star disintegration cb149b2f with invariant record held: independent true radial g_z, later actual raw record pulled back, exact upper coarse repair covariance, no independent frame additions. For each z define its own invariant-record condition G_z: eta_z>=c beta_j and entire actual centered outer cube of fixed small radius r0 is within identity clip on ALL upper crossing replicas changed by that star. Disjoint star bonds ensure changing another selected star does not alter these clip arguments; each affected crossing has one selected endpoint. This individual condition is the actual per-star condition of D01 bd351ae3. The actual G_z can fail; it is not a new forcing of physical history.
+
+Choose inner centered radius delta_N=K sqrt(log x_N/beta_j) <=r0 at high j, fixed K chosen for desired polynomial error. On each complete actual draw let
+    I_z=1{G_z and actual g_z lies in its inner centered cube}.
+Let good set Z_good={z:I_z=1}; for excluded stars retain their actual g_z values. Condition, in addition to invariant record, on the full selector pattern I and the excluded actual g coordinates. Since reference g_z are exactly independent, and individual membership test depends only on its own g_z with invariant condition, the selected g_z remain EXACTLY independent centered radial variables each restricted to its actual inner cube. No probability lower bound for this whole pattern is needed. The other g_z are genuinely held, not silently integrated or re-sampled. Conditional pattern law is before retained weight.
+
+Varying only included good g_z keeps every affected upper compatible crossing raw by its individual clip, and every other upper crossing unchanged (excluded g fixed). Therefore ENTIRE upper B_j is constant for all included variables, even if many excluded stars have rough raw data. Later complete gauge covariance gives final B_s left output gauge times fixed lower L with right local rotations, exactly cb149b2f. True fixed source v,w are prefix-fixed bare directions carried by this unchanged B_j; they may depend on held record/excluded g but NOT varying selected good g, except through the fixed clip-independent B_j. Fixed original F_s/O_s on this conditional pattern are actual nonnegative rotation polynomials of bounded TOTAL degree at fixed s,d; no changed profile. Hence 65411d96 applies with its dimension-free constants to ANY realized included set, including empty (no visibility then). No union over patterns because this is conditioning and then integrating the exact original law.
+
+## 2. Weighted excluded fraction, not whole-grid occurrence
+
+For each specified z the genuine fixed actual finite local witness roster gives: failure of G_z or being outside its outer cube implies a true strong fine/coarse/noise event (D01 bd351ae3 actual sum gC≈kI and clip margin argument). Original marked high-depth true F_s and sharp O_s rates imply weighted probability <=epsilon_strong for normalized F_s and finite O_s/(beta rho), uniformly deterministic z at this high step. No other stars needed. For G_z true and other g fixed, the actual F_s/O_s on z's outer chart is a positive bounded-degree polynomial of that ONE rotation, entire upper B_j constant there. True conditional radial tail to inflated inner cube ≤x^-A for K large; conditional Cauchy with actual one-site positive weight norm (same relative polynomial approximation/CW or finite-dimensional ratio) yields weighted outside-inner tail <=x^-A/2 times the corresponding actual outer weight integral. Integrate the exact conditional record and held other coordinates. Thus for each genuine star
+   E_{mu_h} 1_{I_z=0} <= epsilon_N,
+where mu_h is original pi_m, original F_s-weighted measure (normalization >=1 fixed), or finite original O_s/(beta rho) measure; constants fixed s,d. Here epsilon_N=explicit strong rate+arbitrarily high fixed polynomial x^-K'. It is not asserted to beat every rho power for the inner polynomial tail. This proof does not require every OTHER star good, and h depends on all other actual sites/history without change. Uniform per-site statement follows on the fixed independent star set; the individual actual hard witness roster is finite at fixed step, not entire grid.
+
+Sum and divide by actual j-site count V_j (or |Z| if nonempty): for arbitrary cardinal Z, including exponential, E_{mu_h} (#excluded/V_j) <=epsilon_N. No assertion that zero stars are excluded. A Markov event yields small actual weighted fraction with chosen threshold. This is stronger than global product chart occurrence which required polynomial roster but weaker than all-chart goodness; it is appropriate for diffuse input pairs. It remains valid averaging a proof independent choice of Z (below). No selection of arbitrary spectral-adaptive candidate stars with unverified true local event law.
+
+## 3. Aggregate visibility selection and explicit loss bound
+
+Write fixed upper source images v,w as unit vectors (a known nonunit norm can be factored, or exact pair wedge considered) on true j-sites. On a displayed condition assume deterministic diffuse caps ||v_z||²,||w_z||²<=D/V_j, and actual weighted source pair visibility
+   V_all=Σ_{z<z', nonadjacent} lambda_z² lambda_z'²||Delta_{zz'}||²
+       >= v0 Lambda^4,
+where Delta=v_z⊗w_z'−w_z⊗v_z', lambda_z actual min color singular of true lower column M_z=L_{:,z} (or its true invariant lower), Lambda deterministic upper bound on every lambda_z, v0>0 prescribed. This ACTUAL normalized visibility hypothesis is not proved here. v,w must stay fixed when varying included rotations; for every pattern this means prefix-fixed bare directions carried by the genuine unchanged B_j, not a pair selected from final source response using those rotations. Lambda can be the true path column cap of original lower map. All V_all summands, lambda,Delta and diffuse caps are invariant under the included rotations (same B_j and left/right unitary lower covariance), so the conditions are measurable with the held pattern record.
+
+Choose a proof independent set Z at random by iid Bernoulli p marks on actual j-sites and keeping a marked site iff none of its neighboring sites marked (fixed p in (0,1)). These proof marks are not physical noise or gauge tags and not used in defining B, F, O. Each nonadjacent unordered pair is simultaneously kept with probability >=c_p>0 (bounded degree union of neighbor sets). For each full actual physical draw, before actual exclusions,
+    E_Z V_Z>=c_p V_all,   0<=V_Z<=V_all,
+where V_Z sums true pair weights over Z. Thus P_Z(V_Z>=c_p V_all/2)>=c'_p>0. This is a pointwise bound given actual complete draw, independent of statistical physics. We apply the exact conditional star theorem separately for each auxiliary selected set, then average; no change of physical trajectory.
+
+Removing excluded stars loses
+ V_Z−V_good
+   <=Lambda^4 Σ_{z excluded} Σ_{z'}||Delta_{zz'}||²
+   <= C Lambda^4 [Σ_excluded ||v_z||²+Σ_excluded ||w_z||²]
+   <= C Lambda^4 D (#excluded/V_j).
+This uses only actual orthogonal counting norms of the input vectors, no count of eigenheights. The actual source caps can be history-dependent only through the stated deterministic D bound. Therefore by §2 and positive Markov,
+    (mu_h×P_Z){V_Z−V_good >= (c_p/4) v0 Lambda^4}
+       <= C D epsilon_N / v0.                           (1)
+All scalings held; no assumption V_Z large independent of excluded events. If desired, for orthonormal v,w the unweighted total pair identity is ||v∧w||²=Σ_same-site wedge²+Σ_{z<z'}||Delta||². Diffuse caps yield same-site and adjacent cross contribution at most C D/V_j; hence their nonadjacent unweighted total near1. This would give V_all lower only with actual corresponding lower column visibility on their occupied sites; upper norm alone cannot imply it.
+
+## 4. Actual weighted sublevel after conditioning pattern
+
+On each exact included pattern and fixed invariant chart record, if V_good>=c v0 Lambda^4, cb149 aggregate L² gives
+    ||L G^-1 v ∧ L G^-1 w||_{L²(reference chart)}
+       >= c delta_small^C polylog(x)^-C Lambda² sqrt(v0),
+where delta_small∼beta_j^-1/2 for covariance lower inside inflated inner cube (actual natural subcube comparable mass as D01 chart occurrence). 6541 dimension-free polynomial sublevel under actual F_s/O_s chart tilt therefore controls true wedge below threshold
+    T = c tau delta_small^C polylog(x)^-C Lambda² sqrt(v0)
+by C[ tau^(1/(2d)) + delta_N^(2M+2)/tau ] times conditional actual positive weight mass. All rank/degree constants fixed retained s,d. We may integrate over events of record-measurable invariant visibility and source caps. No uniformity for tau=rho^K with fixed M. Average also over all proof independent sets.
+
+If original actual draw has V_all>=v0 Lambda^4 and actual small wedge below T, then with proof selection probability >=c'_p it has V_Z>=c_p V_all/2. Except bad visibility loss (1), corresponding good V_good>=c_p v0 Lambda^4/4, where conditional chart sublevel above applies. Divide by this fixed c'_p only. Hence under original SAME physical measure mu_h:
+  mu_h(actual small wedge <=T AND actual displayed visibility/diffuse/source conditions)
+   <= C [ D epsilon_N / v0 + tau^(1/(2d)) + delta_N^(2M+2)/tau ].  (2)
+This is a true conditional-noise-based source small-ball inequality with no artificial F/O division, no all-grid PASS, and no loss from number of candidate stars. It uses visibility and actual prefix-fixed source conditions; it cannot be applied to a source selected adaptively from the very varied final rows unless its invariant representation is proved. It is NOT a deterministic actual lower of V_all.
+
+## 5. Physical normalization obstruction for long lower column, and exact remaining multistage need
+
+True original map L=B_{s,j} has scalar alpha R^{3/2} times normalized path bar B, R=a_s/a_j=L^{j-s} (actual common wave alpha), row1/col R^-4. Each site's entire column across fixed retained s outputs has norm <=alpha R^-5/2 by absolute endpoint mass; true total map norm <=alpha R^-1/2. Thus Lambda can be alpha R^-5/2, and even if all v,w unit orthonormal and all stars retained, V_all<=Lambda^4||v∧w||². The scale Lambda² sqrt(v0) in (2) is at most alpha² R^-5||v∧w||, whereas natural normalized two-image norm scale is alpha² R^-1||v∧w||. Hence random local site rotations over long lower column can at best certify this lower threshold with factor R^-4 loss EVEN WITH full aggregate sum and no site-count loss. At high j>=N^p, fixed physical s, R exponential; not a subpower conditioning theorem. For a SINGLE genuine native step R=L fixed, or genuinely fixed finite j−s, the normalization loss is a fixed constant, but input actual low pair may already have collapsed before that step. Applying a per-step polynomial lower repeatedly over N-s stages also accumulates unacceptable loss; would need actual multiplicative near-isometry/relative spectral transfer on mostly regular stages or a different source lower. This is the real remaining physical geometry, not a missing count estimate or arbitrary independent Haar mechanism. No grade.

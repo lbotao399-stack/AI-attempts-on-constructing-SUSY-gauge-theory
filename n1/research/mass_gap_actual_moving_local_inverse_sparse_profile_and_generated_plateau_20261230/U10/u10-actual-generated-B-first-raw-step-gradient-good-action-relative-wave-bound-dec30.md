@@ -1,0 +1,34 @@
+# Actual generated B_s: first raw-step transported smooth column pays native kinetic defect with explicit wave envelope
+Signed /root/u10_sector. Primary Stationary be6db9289afcec35ad04616a858153b785a437dd §1 (four centered probability boxes times L^{3/2}, averaged coordinate path orders); Integrand 2d7533f6e81eb64d8a9b608248764072445d4367 §1 lines35–44 fixes raw-fine repair only in comparison column; actual Repair675aca93ccc4f06c717cfcd21657901feff34368 §1 local exact identity on all raw fine small plaquettes; Variation f6e9d24b8419e44b639dad8bb11cff2326f6cebb §2–3 actual B_s and Schur row/column sums; actual native Wilson gradient ee92767a, positive action tail2bf78388, actual generated joint N_M2509f65a. This is a new deterministic relative-wave estimate for the actual generated column, not substitute B_s=canonical S. No full physical wave or e_q normalization.
+
+## 1. Exact first fine-step scalar/difference rows with raw-fine compatible repair
+Let l=L_N actual finest→next ratio. At this step S_f has each coefficient
+   a_{o,x}=l^{3/2} Π_{mu=1}^4 k_l(x_mu−l o_mu),
+where k_l is fourfold convolution of centered 1D uniform boxes of side l, times the actual average of adjoint path transports (over coordinate orders), including true AP signs; actual signs/root shifts may translate support but do not affect estimates. Each normalized 1D box has sup l^-1, convolution preserves this; first difference of the box has only two endpoint impulses ±l^-1, hence after threefold more convolution ||Δ k_l||∞≤2l^-2. Thus a_{o,x}≤l^-5/2, |a_{o,x+e}−a_{o,x}|≤2l^-7/2, support side O(l), any fixed fine x (or x+e) reads at most fixed C coarse roots. This is pointwise not weighted absolute decomposition into all histories.
+
+For fine adjacent x,y on raw U, compare the two actual transport paths from same o to x and y in each fixed coordinate order, followed by the literal raw fine link joining endpoints. If the local raw-fine compatible repair is inactive on both paths, these transports use actual raw U links by Integrand§1/Repair§1. Difference of the two path products then uses at most C l swaps: move the one additional unit edge of the changed coordinate from end to its coordinate position, crossing only later coordinate runs of total length O(l); exact cancel reverse edge if offset changes toward zero. Each true differing square is an actual fine plaquette in O(l) support of x. For arbitrary signs/offsets the swap is unitary with actual oriented plaquette chord; AP seam factors agree by same endpoints and common lift on large side. Average over same coordinate-order path list, no replace by one chosen path. If coefficient vanishes at one endpoint, use weight difference only (no path for zero term required).
+  
+Let R_N be the actual read radius needed to inspect all fine repair inputs for paths from all coarse roots incident to x,y, plus the coordinate exchange squares (R_N≥C l, finite at same fixed index). Let τ≤actual t_rep threshold. Define bad x if ANY raw fine fundamental plaquette in this radius has chord >τ. On complement original Repair identity holds on all true path links (uniform in its auxiliary instructions, the version explicitly uses raw fine V, not a noisy coarse repair). Then path difference norm≤C l τ (adjoint chord≤2 fundamental); combined with weight difference and fixed coarse incidence:
+    Σ_o ||U_raw(x,y) (S_f)_{o,y}^T − (S_f)_{o,x}^T|| 
+         ≤ C l^-5/2 [l^-1 + l τ]   (good x).
+On bad x, use ≤C l^-5/2 without derivative or weak expansion. Orientation of U is transport y→x here (same native ∇ as ee92767a). Both actual output scalar coefficients and chosen compatible path products are kept; no claim raw U weak on every site. Count fine bad x by actual raw face witness:
+    #bad/V ≤ C (1+R_N)^4 S(U)/(V τ²),
+because each bad x has at least one face with chord²>τ² and each face appears in ≤C(1+R_N)^4 actual x-neighborhoods. No independence.
+
+## 2. Exact upper part of B_s and same-history normalized kinetic error
+Write actual B_s=B_upper e^{z_{N−1}/2} S_f, where B_upper consists of true earlier levels, with their own all-depth history. Let H=a_s/a_N, L_total_upper=H/l. Variation §3 says scalar column sum at a step is ratio^-5/2 and row sum ratio^{3/2}, preserved as upper bounds for absolute block matrix norms including every unitary path. Absolute column sums multiply; real wave factors give
+    ||(B_upper^T v)_o|| ≤ W_upper (H/l)^-5/2 ||v||_∞
+for every site o at the next level, where W_upper=exp(½ Σ_{j≤N−2, j≥s}|z_j|), regardless of upper repairs. Thus at every fine x,
+    ||(∇_μ B_s^T v)_x|| ≤ C W_N H^-5/2 ||v||_∞
+                           [l^-1+lτ + 1_bad(x)]
+(up to replacing by constant on the bad event), W_N=exp(½Σ_{j=s}^{N−1}|z_j|). Same actual first-step comparison, no all-depth derivative multiplication. Squaring and summing over fine volume V=n^4, ||v||∞≤||v||_2, native D upper gradient bound gives on every actual gauge+auxiliary history
+   ||D B_s^T||² ≤ C_D' W_N² H^-1 (n/H)^4
+       [ l^-2+l² τ² + (1+R_N)^4 S(U)/(V τ²) ].
+Also ||D B_s^T||²≤W_N²/H always by native ||D||≤1 and original true Schur norm. Neither estimate assumes B_s is injective or compatible with canonical S.
+
+On same original positive residual good action event of2bf78388, S(U)/V≤C(1+logβ)/β. Thus the exact generated own-gram deficit B_sD†DB_s^T from2509 obeys 
+   ||H B_sD†DB_s^T|| ≤ C_{d,u} W_N² e_N,
+   e_N=l^-2+l²τ² +(1+R_N)^4(1+logβ)/(β τ²),
+at fixed physical H/n (n/H=d/u fixed). This holds for ALL actual auxiliary histories on that raw event, importantly Integrand chose the raw-fine repair argument, not arbitrary coarse noise. The smallness e_N→0 follows if τ=β^-1/8 below actual t_rep and original selected l→∞ with l,R_N=β^{o(1)}. State these **as actual parameter schedule checks**: Integration/Common allow finite fixed data delays at each index but do not silently impose a new threshold after selection. If this exact quantitative relation for R_N,t_rep isn't pinned, keep explicit e_N. Bad action event remains exponentially rare under original positive residual law for actual bounded-degree source. 
+
+Most importantly the estimate is **relative to exact wave envelope W_N²**. Original Integration |z_j|≤C_j w_j/(L_j h_j²) does not alone give W_N² e_N→0. To use the physical unnormalized row with original normalization one needs actual `W_N² e_N` or more refined weighted row control exploiting true B_upper and e_q inverse with no invented field normalization. Likewise the whole generated quadratic source requires the actual joint source variation from2509 (positive complete-line supplier if available). These are explicit remaining physical conditions, not paid by relative first-step comparison. The new bound proves both generated endpoints' relative own-Gram kinetic defect from genuine original raw-fine repair and first-step smoothing; no absolute normalized independent local anomaly contact, αΓ, mixed z_s or grade.

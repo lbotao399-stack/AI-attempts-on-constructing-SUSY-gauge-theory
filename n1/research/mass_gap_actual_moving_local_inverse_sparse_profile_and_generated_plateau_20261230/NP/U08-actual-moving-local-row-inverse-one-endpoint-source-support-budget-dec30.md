@@ -1,0 +1,18 @@
+# Actual moving intermediate local inverse rows: one-endpoint limited-support sewing receiver
+Signed /root/np_twist. Conditional precise use of B1 actual local moving paired-row source241c6d1111ed1249d9f1d08ceb43e4e2c336720498682a3efdb1be2d8563bf3b, not full growing profile, no grade. Exact original fixed physical B_s profile and original π_m. Complements U13 fixed finer global norm40ab6b2b and one-endpoint sewing. Same original actual generated moving B_j, not canonical measured rows.
+
+Take j=N−O(loglog x), R=a_j/a≤polylog x, actual B1 one-specified-pair birth including genuine failed Bad K attachment, true local qL<1 margin on selected plateau. B1 (4) gives uniformly every actual native moving y/slot
+ E_{A_s} || (B_j)_{y,slot} K_A ||² ≤ R x^o(1),
+where E_{A_s}=F_sπ_m/E_mF_s fixed original s,d; output count not inserted. K_A actual m>0 profile of B_s. This is a local receiver independent of growth of full moving F_j. Do not infer global moving operator norm from it.
+
+Let actual ordinary external g with true comparison norm ||g||≤C_J sqrt(a/β)x^{η/2}; whole original heights E_d. Suppose a designated independently resolved other endpoint f_c=fE_c is represented on actual records as f_c=l_c B_j for c in chosen whole-height low subset, WITH deterministic measurable envelope on moving coefficients. This is a source-specific condition, no arbitrary low vector injectivity assumption. For each c, Bessel on g_d gives
+ Σ_d |l_c B_j K_A J g_d^T|≤||g|| ||l_c B_j K_A||.
+Two useful sufficient coefficient budgets:
+1. Deterministic row envelope q_y≥Σ_c |(l_c)_y| including spin/color count, sum Q_tot=Σ_y q_y. Then by triangle, actual E_A local Cauchy and same N_*≤F_s,
+ E_m N_* Σ_cd |f_c K_A J g_d^T| ≤ C sqrt(aR/β) x^{η/2+o(1)} Q_tot.
+This allows adaptive coefficients dominated pointwise by q_y, not merely random total l¹ bound (which could choose worst row adaptively).
+2. If all l_c are supported on a deterministic moving set S of M coordinate rows and Σ_c||l_c||≤L_* deterministically, then on each draw Σ_c||l_c B_j K_A||≤L_* ||B_j|_S K_A||HS. Exact same local squared bound summed only over S yields
+ E_m N_* Σ_cd |f_c K_A J g_d^T| ≤ C L_* sqrt(a R M/β) x^{η/2+o(1)}.
+No dependence on total moving V_j, no determinant profile of growing B_j, both Weyl types and other external height arbitrary. Original ordinary Sharp changes back endpoints only when applicable; exact physical factor 1−m and unit separately.
+
+This identifies an explicit source geometry cost in original units. In a genuine source-specific conditioned low projection of normalized moving observer R^1/2 B_j, a coefficient ℓ² size scale for one physical endpoint may be L_*~sqrt(a R) times subpower (actual estimate must prove sum over whole heights, not merely each vector). Then the latter bound is subpower when M≤β/(aR)^2 times subpower, i.e. roughly a two-dimensional physical support count at moving cell scale, not the full four-dimensional moving volume. A local finite support or sufficiently small deterministic coefficient envelope is genuinely enough; the actual ordinary fixed physical rows generally aggregate far more cells. Merely diffuse global normalized coefficients do NOT pay this bound: M~(d/(aR))⁴ and the factor can diverge. Need true spatial summability of the moving covariance or stronger actual support/participation geometry; no assertion low eigenvectors are localized on two-dimensional sets. This is precise actual one-endpoint conditional receiver on a moving local physical source using a real proved local pair inverse budget, not a shortcut from observer kinetic gap or all-volume row cap. No grade.

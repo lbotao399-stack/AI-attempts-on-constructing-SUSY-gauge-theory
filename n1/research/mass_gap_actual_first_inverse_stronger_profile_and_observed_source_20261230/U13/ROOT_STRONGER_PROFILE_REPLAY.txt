@@ -1,0 +1,1 @@
+189 exact rational stronger-profile reverse Woodbury, first-inverse back-transfer, determinant norm and charge checks passed.

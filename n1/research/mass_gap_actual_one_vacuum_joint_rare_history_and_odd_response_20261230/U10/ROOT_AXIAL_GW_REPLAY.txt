@@ -1,0 +1,1 @@
+1952 exact rational matrix and Grassmann-Wick checks passed (GW, C-transpose, centered EOM, zero scalar, external derivative signs).

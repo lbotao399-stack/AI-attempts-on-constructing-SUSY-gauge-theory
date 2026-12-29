@@ -1,0 +1,1 @@
+704 exact rational same-chirality paired local positive strength, determinant and Woodbury algebra checks passed.

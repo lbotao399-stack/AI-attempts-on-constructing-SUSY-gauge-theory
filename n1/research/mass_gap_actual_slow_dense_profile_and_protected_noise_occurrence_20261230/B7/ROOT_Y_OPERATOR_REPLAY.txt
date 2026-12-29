@@ -1,0 +1,2 @@
+Exact rational checks: 30984; all passed.
+Finite algebra sign check only; no physical/profile/RG assumption discharged.

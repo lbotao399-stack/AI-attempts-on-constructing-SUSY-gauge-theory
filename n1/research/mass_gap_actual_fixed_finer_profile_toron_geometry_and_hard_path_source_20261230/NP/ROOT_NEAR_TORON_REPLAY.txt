@@ -1,0 +1,5 @@
+Exact continuum Weyl Schur leading block: rank one, nonzero singular value sqrt(2) for p0=1.
+e=0.05, n=100000: lower=2.775714e-17, upper=5.543227e-08, upper/(a e^2)=0.705786, first high/a=1.000660
+e=0.02, n=1000000: lower=3.775166e-16, upper=8.883104e-10, upper/(a e^2)=0.706895, first high/a=1.000106
+e=0.01, n=10000000: lower=2.001483e-16, upper=2.221286e-11, upper/(a e^2)=0.707057, first high/a=1.000026
+3 deterministic finite constant-link overlap blocks passed; this is a numerical check of splitting, not a probability bound.

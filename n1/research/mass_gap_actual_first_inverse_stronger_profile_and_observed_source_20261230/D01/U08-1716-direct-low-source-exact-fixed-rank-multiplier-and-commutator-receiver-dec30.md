@@ -1,0 +1,24 @@
+# Actual fixed-row direct low source: equivalent sign multiplier and exact fixed-finer commutator receiver
+
+Signed /root/d01_low. Research only. This is a criterion in the original measured fixed physical source, not a proof of its outstanding absolute moment.
+
+Keep the actual positive sea, original B_s and P_s, K_A=(I+KP_s)^-1 K, H=B_s K B_s†, Q=(I+H)^-1. Native E_c are true whole heights including zero and unit. For each two specified physical rows f,g, the ordinary K part of f E_c K_A J E_d^T g^T is diagonal in heights and already subject to original Sharp. The correction M_cd = f E_c K B_s† Q B_s K J E_d^T g^T has rank at most the fixed retained row dimension r, independent of the number of actual heights. Keep diagonal entries in this matrix; deleting the diagonal need not preserve rank.
+
+For any complex finite matrix M of rank <=r,
+   sum_ij |M_ij| <= r sup_{|alpha_i|,|beta_j|<=1}|alpha^T M beta|.
+Proof: equip the complex row span with the absolute coordinate sum norm. Auerbach basis e_k of norm 1 and dual norm-1 coordinate functionals phi_k exists by maximizing the absolute determinant of a basis among unit vectors in this fixed-dimensional space. Replacing one maximizing vector by an arbitrary unit vector and expanding the determinant proves the dual norm-1 assertion. Each phi_k extends by finite-dimensional Hahn–Banach to the coordinate space; its dual vector beta has coordinate modulus <=1. The sum of the row norms is at most sum_k sum_i |phi_k(M_i)|; the inner sum is exactly a supremum over alpha, proving the result. Reverse inequality holds by triangle. If only real signs are desired, separate real and imaginary parts of alpha and beta; the resulting factor is at most 4, and the real cube's extrema are signs. The diagonal absolute sum by itself is <= the same complex multiplier supremum: select diagonal phases, multiply by independent real Rademacher signs at both endpoints and average the bilinear form to isolate the diagonal. For the off-diagonal absolute sum, apply the rank estimate to M with its diagonal intact. Masked low subsets can be restricted first, still fixed rank.
+
+This supplies an equivalent bounded fixed-rank **two multiplier** actual source target, not an observer Gram or positive lower-bound hypothesis. The sign patterns can be adaptive finite Borel functions of the complete draw; pointwise selection is allowed, but expectations of all fixed patterns separately do not bound the expectation of their supremum. The original declared whole-height Borel mask source is required on this same external row and fixed profile. For a genuine native sign U=sum_c epsilon_c E_c, the rotated row B_s U is still paired/chiral, and commutation with K gives the exact same individual bare H and F as B_s. It does not give a bound on the actual mixed profile B_s plus B_s U: the cross H block need not be moderate even if both diagonal H blocks cancel. A large antihermitian off-diagonal block with zero diagonal is compatible with accretivity. Therefore one cannot infer the required phase multiplier source by the individually unchanged complete-line vacuum. An actual joint masked positive source bound is genuinely new, and the original ordinary Sharp does not establish it for K_A.
+
+## Actual fixed finer commutator receiver
+
+Fix true finer V=B_t in the same original hierarchy and B_s=L V, with fixed output catalogs and true paired lower map L. Define
+   G=V K_A V†,  A_c=V K_A E_c V†,  A_d=V K_A E_d V†,
+   S_cd=V E_c K_A E_d V†.
+Use the exact supported-native inverse identity
+   [E_c,K_A]=K_A(P_s E_c−E_c P_s)K_A,
+valid at the unit height via K=0 and the literal Woodbury identity. Since P_s=V†L†L V, compress it on both sides, and obtain
+   (I−G L†L) S_cd = delta_cd A_c − A_c L†L A_d.
+In fact I−G L†L=(I+H_V L†L)^-1, H_V=V K V†, by the exact Woodbury formula; no rectangular inverse. Thus on an actual source event ||G|| ||L||²<1/2, the coefficient inverse is bounded by 2 pointwise. On this event the independently resolved off-diagonal absolute sum is paid by products of one-endpoint compressed norms, if their measured product is bounded in the physical units. This is a different sufficient local source criterion, with an explicit source failure event, not an arbitrary Gram condition. 
+
+U13's true fixed-finer one-row inverse moment 40ab6b2b gives only first moment, not the product under the original F_s. Neither the event's complement nor two-row norm is paid by it without another genuine source estimate. The literal V=B_s case reduces exactly to I−G=Q, recovering the prior unresolved bare-height insertion; the receiver is not a circular new estimate by itself. In particular no claim that increasing fixed t makes ||G|| ||L||² small with a known actual rate: the constants in the true fixed-t moment may grow with t. No use of varying physical observing period or shifted sea, no grade.

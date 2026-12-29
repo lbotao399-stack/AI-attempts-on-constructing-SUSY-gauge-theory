@@ -1,0 +1,1 @@
+968 exact rational quaternion and integer adjoint-twirl ANOVA orthogonality checks passed; finite algebra only.
