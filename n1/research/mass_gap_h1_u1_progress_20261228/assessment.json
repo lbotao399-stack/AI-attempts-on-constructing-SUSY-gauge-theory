@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 66.75,
-      "graded_exact": "267/4",
+      "graded": 68.75,
+      "graded_exact": "275/4",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2363,9 +2363,9 @@
             "U1.U02",
             "U1.U03"
           ],
-          "grade": "1/2",
-          "basis": "Substantial reviewed interacting source hierarchy; remaining raw E07/E08/E10 and full source supplier formalization.",
-          "remaining": "Pay the original remaining rough/active/zero-saturation and raw-source conditions.",
+          "grade": "3/4",
+          "basis": "Actual original interacting fermion/source one-step RG and literal P1 Regions/Repair compatible selected caps, all-rank grouped sign with zero modes, complete rough-flag/rare-scale price and physical raw/source charge replacement, original E07.2/E08.2/E10.2 measured contacts and row propagation already reviewed on the accepted trajectory. Exact two independent frozen B7/U13 criterion ACCEPTs, cross-family Claude Opus 5.6 exact U04 ACCEPT conditional on full direct replay, and noncircular original fixed-ratio Breaking(16a) source clarification independently accepted by B7/U13. All 13 exact direct Lean4.19 trust-zero roots EXIT0 with 38 ordinary-axiom reports byte-identical to author logs, exact source and Git evidence archived in #1678. This is substantial original partial-stage proof content, not a complete interacting hierarchy. No U05/U06 downstream assumption is used for the reflected pair lower.",
+          "remaining": "Complete actual simultaneous integrated generated regular and forced physical source/seed caps and the original full all-depth interacting hierarchy (12.9), including U03 binding and same-history formal source supplier; the finite algebra lemmas still assume literal primitive row/floor/price inputs. Full actual U04 grade 1 and unconditional U1 mass gap remain open.",
           "evidence": [
             {
               "path": "n1/research/overlap_adjoint_20261205/overlap_local_ward_coefficients_dec28.md",
@@ -2376,6 +2376,81 @@
               "path": "n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-851-frozen-half-to-three-quarter-source-assessment-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "0ca064e89475b90109749ba048477751ffb8ae92"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-851-frozen-partial-criterion-pin-erratum-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "93dd8c6e7af7cd41cb00503d00dec0082ffbcd41"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-851-original-Regions2-P1-single-lattice-weighted-source-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "52cb7143d0d85752bc80f0dfa69c9e44ab7ee580"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-851-original-Repair2-compatible-pair-generated-cap-source-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "68d9504769355b6c9a01b4518d00022438bbf54e"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-851-original-raw-Ward-rough-one-group-source-replacement-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "9229efd7827513a19a2778adf8eb4e875b17106a"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-B7-independent-frozen-three-quarter-review-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "31d99f3e080f821af3da507f25eb76d35857ec7b"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-B7-independent-frozen-three-quarter-review-pin-erratum-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "31c313b9a0483346177ece5e073288313110795c"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/notes/U04-frozen-criterion-independent-partial-three-quarter-source-review-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "e2ecb878bf6222ca3b37903ab56ffe813c68ae15"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/root_final_replay/README.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "01ebd90547b8e17f1ebbdc7c4d3218b6c8021873"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/root_final_replay/ROOT_DIRECT_REPLAY.json",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "e82d0256fb09c9324ad734f7cda162c71dc33a93"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/root_final_replay/ROOT_SHA256SUMS",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "fa6c01e625aadcfd4225b872b87aa1c2ca600379"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U04.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "c8b342bddd4e3b935a896adf9ddfdc86e6e04e6a"
+            },
+            {
+              "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/errata_1664/original-provenance/U03-U04-851-cross-family-1664-four-clarification-erratum-dec30.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "1a96bd494dd3d8ac5f61ab5958fae728a0fcc519"
+            },
+            {
+              "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/errata_1664/original-provenance/peer-dispositions.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "8e3926d8d1bef8bf2a700a9d121c0b96a9ad2fda"
+            },
+            {
+              "path": "n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230/POST_1664_ERRATUM.md",
+              "commit": "60c67e060e731f7b57aca99d6e54983e73b50db9",
+              "blob_sha": "de2575fc60e197ae6888760ebcae006fd6fdeafe"
             }
           ],
           "open_dependencies": [

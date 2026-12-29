@@ -1,0 +1,43 @@
+{
+  "scope": "Actual whole native character spectral sign is exact periodization/common cover and scalar 12-dimensional flattening; local true winding diagonal and trace exponential bound for same held gauge, not independent regenerated P/A. Actual old curvature loop/cap and loss hypotheses.",
+  "base_manifest": "2bb8d01550dfc3be4351c51c62d98fab5ac75c803aeac6a7ddce9c9434cf56ed",
+  "modules": [
+    {
+      "module": "ActualStationaryCoverSignSummable948",
+      "source_sha256": "9a752cf94a960de9c98c89cb337caa6c81b9913b7a13ac46119f54169d76ec06",
+      "log_sha256": "75d1e8838195b611983141927d0455d419765b41605af5727c004df47884231c",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCommonCoverDiagonal948",
+      "source_sha256": "34e703f23124b568a3199f8b0f41cd0ff9c9b203bc212b411b4335f8c7d66a94",
+      "log_sha256": "eb03fe9c2a16f88b3b6c4f4e59e3ae3f64b7809a9ffe603b78000b93e0500bcf",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverFlatten948",
+      "source_sha256": "29b6d6e6c158eec43742ad3a8707b329c53630951ccabe5f7e1c30c150ef9d8f",
+      "log_sha256": "47b0e83107fe863ef69d92ee703d0cbebecd4598ca05d262a6a1ec73c8aa73af",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryCoverFlattenSign948",
+      "source_sha256": "af722f751613fddf001d5dbb7c31654d4d27df7ff2e7c893008a477ef947e159",
+      "log_sha256": "7199f8ec0bb241dbe616cf4fd1b57745d0339df9270fa0d7fec96125ce298cff",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverNativeDiagonal948",
+      "source_sha256": "f5fda5207e2cc0180a036cbfdcecd7a2ecb5a25061e8f8dfa76b846979bed40c",
+      "log_sha256": "2cc1b10e7f5f6917723808acf3e1ea9737aba5430270b2ff13b159fad6f9b2e5",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverNativeSpectral948",
+      "source_sha256": "072e47a804502f890ebcfd00080c79e206f8f5cd9b9e7a4c6269a805d25d6aef",
+      "log_sha256": "0df8bf377590893d3f01857a25041e242f0135ac32ac49eb696c8d58bdb2a887",
+      "reports": 2
+    }
+  ],
+  "total_reports": 11
+}

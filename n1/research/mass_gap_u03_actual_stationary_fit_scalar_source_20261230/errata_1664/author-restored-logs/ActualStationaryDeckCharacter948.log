@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryDeckCharacter948.phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacter948.phase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacter948.phase_reverse_star' depends on axioms: [propext, Classical.choice, Quot.sound]

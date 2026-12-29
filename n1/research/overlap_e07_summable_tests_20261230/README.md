@@ -119,13 +119,44 @@ argument through the actual normed space.
 | [WindowSeries](WindowSeries.lean) | The dyadic estimate gives absolute convergence in the finite product norm. Apply uniqueness of the absolutely summable Fourier series to each derivative to prove **window_series**. |
 | [PeriodicAssignment](PeriodicAssignment.lean) | Pass the series to the subspace containing both the modes and the given jet. This avoids extending a vector-valued map to arbitrary arrays. **periodic_assignment_limit** allows changing finite lists and yields convergence as $b_N\to0$. |
 
+## Smooth tests in a fixed finite cover
+
+On **c71cc37834fbd5d21cac8547e1f9204c8b18dc3b** we implement the cutoff and domain steps
+of the [same proof](../overlap_e07_physical_scope_20261229/assignment-tests.md#L43).
+These steps were also discussed in the
+[Claude Opus 5.6 AI review of #1661](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1661#issuecomment-8195794409).
+That review concerns the earlier version.
+
+For each lift $j$ use a normalized unit torus, an allowed set $K_j$ and
+a smooth cutoff $\chi_j$ vanishing off $K_j$. Here smooth means continuous
+ordered coordinate derivatives of every order. The inputs $f_{ju}$ are
+smooth, vanish off $K_j$ and have derivatives through $h+p+1$ bounded by
+$C_j$. The cutoff equals one wherever such an input is nonzero.
+Each $T_{ji}$ is linear on **smooth functions vanishing off $K_j$ only**.
+Assume the common bound (1) with constant $b_j$ on that domain. Allow
+arbitrary factors $|d_{jiu}|\le1$, including fixed spin signs. Then
+
+$$
+ \sum_{i\in S}\sup_u\left\|\sum_j d_{jiu} T_{ji}(f_{ju})\right\|
+ \le \sum_j b_j 2^h\|\chi_j\|_{C^h} C_j (2\pi)^h (2\cdot4^p).
+$$
+
+There is no cost proportional to the number of assignments.
+
+| Source step | Checked implementation |
+|---|---|
+| Smooth domain | [SmoothWindow](SmoothWindow.lean) and [SmoothSupport](SmoothSupport.lean) show that the series converges in the subspace spanned by smooth arrays and that every element of this subspace has a smooth representative. [SmoothDomain](SmoothDomain.lean) applies the common bound there. |
+| Multiplication | [JetProduct](JetProduct.lean) splits each ordered derivative between the two factors. [SmoothSupport](SmoothSupport.lean) bounds the product by $2^h$ times the two window norms. |
+| Larger box | [BoxTests](BoxTests.lean) maps the smooth window to a function on the allowed domain by multiplying its zeroth entry by the cutoff. **cutoff_recovers** uses the plateau pointwise. [CutoffEstimates](CutoffEstimates.lean) transfers (1) with the displayed loss. |
+| Independent suprema | [FiniteGlue](FiniteGlue.lean) and [SignedGlue](SignedGlue.lean) control the finite sum using bounded ranges on each lift. [AtlasTransfer](AtlasTransfer.lean) and [SupportedAtlas](SupportedAtlas.lean) prove the displayed estimate. |
+| Limit | [SupportedLimit](SupportedLimit.lean) allows varying assignments, maps, signs and test families. The finite cover, cutoffs and jet bounds are fixed. If every $b_j$ tends to zero, so does the left hand side. |
+
 ## Remaining analytic inputs
 
-The original argument has a finite cover, spin frames and a smooth
-cutoff in the larger admissible lift. One must still implement that
-localization, the affine changes of scale and the return to physical
-tests. A map originally defined on smooth tests alone needs a domain
-argument before it can act on all the arrays in **periodic_assignment**.
+For the physical application one must supply the actual partition,
+lifted tests, cutoff functions, affine changes of scale and spin frames.
+The displayed estimate applies to those pieces once the local bounds
+and the formula for gluing their measured readings have been verified.
 The sharper periodic estimate leaves the source's $h+p+2$ assumption
 on physical tests in place.
 The common estimate itself, the identification of the
@@ -143,7 +174,7 @@ In the [pinned Lean environment](../mass_gap_formal_20261227/README.md#5-reprodu
 run **lake env bash ../overlap_e07_summable_tests_20261230/check.sh**.
 The script builds the original finite module and the new modules into
 an isolated temporary directory. [Inspect.lean](Inspect.lean) is a
-read-only client. It checks owners and kinds for 35 theorems and 16
+read-only client. It checks owners and kinds for 57 theorems and 28
 definitions. It recursively collects their axioms and checks that the
 limits and multiplier bound use the indicated summation lemmas and that
 the periodic estimate uses the derivative and Fourier arguments.
@@ -151,9 +182,11 @@ the periodic estimate uses the derivative and Fourier arguments.
 The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order.
-All 51 packet declaration reports contain only **propext**, **Classical.choice**
+All 85 packet declaration reports contain only **propext**, **Classical.choice**
 and **Quot.sound**. The **periodic_assignment_limit** query visited 35,225 names, including
-library and generated declarations. [SHA256SUMS](SHA256SUMS) binds the
+library and generated declarations. The **supported_limit** query visited 35,287
+and checks for the product, support, gluing and Fourier dependencies.
+[SHA256SUMS](SHA256SUMS) binds the
 new source files. The upstream AssignmentTests Git blob is
 **8fc8a4dcc85240810a81ee3abc3c36f977265b53**.
 These checks do not constitute a separate scientific scope review.

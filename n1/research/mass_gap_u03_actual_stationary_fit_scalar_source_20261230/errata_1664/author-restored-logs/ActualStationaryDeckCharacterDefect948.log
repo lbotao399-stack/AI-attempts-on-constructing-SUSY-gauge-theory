@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryDeckCharacterDefect948.charU_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacterDefect948.char_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacterDefect948.char_weighted_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

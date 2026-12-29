@@ -1,0 +1,5 @@
+GoT.MassGap (T : GoT.Theory) : Prop
+GoT.GapOfTheory : Prop
+def GoT.Stmt.Root : Prop :=
+GoT.GapOfTheory
+'GoT.Stmt.Root' depends on axioms: [propext, Classical.choice, Quot.sound]

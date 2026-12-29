@@ -40,6 +40,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
 | [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
+| [`n1/research/gap_of_theory_20261227`](gap_of_theory_20261227) | 218 | From the claimed properties of N=1 SU(2) SYM to a mass gap |  |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
 | [`n1/research/joint60_20261210`](joint60_20261210) | 24 | Joint current, stress and contact bounds in both original compact blocks |  |
@@ -47,7 +48,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 25 | A Euclidean one-step test for the conditional H1 gap |  |
+| [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 35 | A Euclidean one-step test for the conditional H1 gap |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`n1/research/mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
@@ -174,6 +175,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_local_effect_20261228`](mass_gap_h1_local_effect_20261228) | 8 | Xu-gap D3 shifted graph orbit, local effect approximation and ultrafilter integrals |  |
 | [`n1/research/mass_gap_h1_local_ultra_supplement_20261228`](mass_gap_h1_local_ultra_supplement_20261228) | 15 | Actual direct local contractions and finite-band Hilbert ultralimit in Lean |  |
 | [`n1/research/mass_gap_h1_narrow_transverse_centered_20261228`](mass_gap_h1_narrow_transverse_centered_20261228) | 17 | Original narrow transverse centered bound |  |
+| [`n1/research/mass_gap_h1_native_composition_review_20261229`](mass_gap_h1_native_composition_review_20261229) | 9 | A second proof at the declared continuum signature |  |
 | [`n1/research/mass_gap_h1_native_cone_density_20261228`](mass_gap_h1_native_cone_density_20261228) | 23 | Actual native cone-test density: derive Eq. (20) in the fixed input-vector norm |  |
 | [`n1/research/mass_gap_h1_native_exact_window_20261229`](mass_gap_h1_native_exact_window_20261229) | 8 | The simultaneous momentum constraint in a native XuGap block |  |
 | [`n1/research/mass_gap_h1_native_field_energy_20261228`](mass_gap_h1_native_field_energy_20261228) | 27 | Actual native field core, rapid domain and spectral linear-energy graph |  |
@@ -305,13 +307,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_actual_reflected_positive_native_orientation_dec29`](mass_gap_u03_actual_reflected_positive_native_orientation_dec29) | 40 | Exact actual reflected positive original / negative native occupied projector registration |  |
 | [`n1/research/mass_gap_u03_actual_scalar_log_offset_dec29`](mass_gap_u03_actual_scalar_log_offset_dec29) | 33 | Actual scalar log offset and fitted array |  |
 | [`n1/research/mass_gap_u03_actual_signed_real_word_normalizer_dec29`](mass_gap_u03_actual_signed_real_word_normalizer_dec29) | 25 | Original nonlinear signed real-edge word and normalizer |  |
-| [`n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230`](mass_gap_u03_actual_stationary_fit_scalar_source_20261230) | 112 | Original U03 actual stationary, fitted-flow and scalar source evidence |  |
+| [`n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230`](mass_gap_u03_actual_stationary_fit_scalar_source_20261230) | 181 | Original U03 actual stationary, fitted-flow and scalar source evidence |  |
 | [`n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229`](mass_gap_u03_actual_stationary_primary_hessian_20261229) | 57 | Actual primary stationary Hessian: exact source and root replay |  |
 | [`n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29`](mass_gap_u03_actual_variable_rate_native_band_dec29) | 26 | Actual variable-rate physical band and registered native terminal source |  |
 | [`n1/research/mass_gap_u03_reflected_physical_source_terminal_registration_dec29`](mass_gap_u03_reflected_physical_source_terminal_registration_dec29) | 31 | Exact complete reflected physical source and terminal native registration |  |
 | [`n1/research/mass_gap_u03_u10_native_covariance_and_wick_dec29`](mass_gap_u03_u10_native_covariance_and_wick_dec29) | 44 | Actual native comparison and local covariance/Wick source receivers |  |
 | [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual U03/U10/U13 signed-source receivers: exact archival package |  |
-| [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 107 | Original U04 local source and frozen partial-criterion evidence |  |
+| [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
@@ -397,6 +399,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u1_native_xi_conditional_ledger_20261229`](mass_gap_u1_native_xi_conditional_ledger_20261229) | 13 | Conditional native xi supplier ledger, actual Band and P source refinements |  |
 | [`n1/research/mass_gap_u1_november_minimal_primary_proof_audits_20261229`](mass_gap_u1_november_minimal_primary_proof_audits_20261229) | 11 | Direct primary November proof-scope audit for minimal physical xi |  |
 | [`n1/research/mass_gap_u1_post_map140_actual_sources_20261229`](mass_gap_u1_post_map140_actual_sources_20261229) | 84 | Original native source progress after Map 1.40: U1 research packet |  |
+| [`n1/research/mass_gap_u1_u07_fixed_height_20261229`](mass_gap_u1_u07_fixed_height_20261229) | 2 | U07: one retained observer cannot have a kinetic gap at a height where high lines are negligible |  |
 | [`n1/research/november_d04_common_hierarchy_20261202`](november_d04_common_hierarchy_20261202) | 7 | D04 — conditional fixed-volume common graded hierarchy |  |
 | [`n1/research/november_d05_interaction_witness_20261203`](november_d05_interaction_witness_20261203) | 67 | D05 separated gauge–gluino covariance on finite Wilson lattices |  |
 | [`n1/research/november_d06_rotation_recovery_20261203`](november_d06_rotation_recovery_20261203) | 56 | Wilson D06: Local cubic equation-of-motion rotation contact |  |
@@ -428,7 +431,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229`](overlap_d01_actual_partial_mass_relative_shell_20261229) | 1 | Actual partial-mass relative shell localization |  |
 | [`n1/research/overlap_d11_nonexact_center_flux_20261226`](overlap_d11_nonexact_center_flux_20261226) | 39 | Nonexact center flux in the four-sign adjoint overlap measure |  |
 | [`n1/research/overlap_e07_physical_scope_20261229`](overlap_e07_physical_scope_20261229) | 10 | E07.2 on original links, including the measured coincidences |  |
-| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 16 | From one common test bound to a sum of independent suprema |  |
+| [`n1/research/overlap_e07_summable_tests_20261230`](overlap_e07_summable_tests_20261230) | 28 | From one common test bound to a sum of independent suprema |  |
 | [`n1/research/overlap_e08_same_source_coincidences_20261229`](overlap_e08_same_source_coincidences_20261229) | 32 | Individual measured fermion assignments beside coincident original breakings |  |
 | [`n1/research/overlap_e10_actual_finite_predictor_frame_trace_dec29`](overlap_e10_actual_finite_predictor_frame_trace_dec29) | 6 | Actual fixed-cutoff predictor directional trace and local frame rank defects |  |
 | [`n1/research/overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29`](overlap_e10_actual_shared_birth_and_moderate_skeleton_dec29) | 4 | Actual shared birth pair and narrow moderate-skeleton combinatorics |  |

@@ -1,0 +1,24 @@
+{
+  "scope": "Actual unitary complex Bloch character applied to original native U, exact Hermitian weighted defect, no complex block reality or independent histories",
+  "modules": [
+    {
+      "module": "ActualStationaryDeckCharacter948",
+      "source_sha256": "9d6d31ce30b885f8ee5be2869e6280263c010036a44008eb800ea881fcc73ac2",
+      "log_sha256": "d93d15ed4369fcee6babc5cb96b91d77f84c18fe1f96bdb2ff01ce6b0393d955",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryDeckCharacterPath948",
+      "source_sha256": "f495c299bd8e7a3de04e2059187eccd9911924db8298de0667d67506b9766f59",
+      "log_sha256": "f484b40bca1cf81233a1fafeb7c79f932817baabc57f26c2c894e837fdb255a1",
+      "reports": 4
+    },
+    {
+      "module": "ActualStationaryDeckCharacterDefect948",
+      "source_sha256": "ec4a48e5e4fd186d3d66258cb3f514dd42c8d2f78bb16e29a0b0c440f112c49f",
+      "log_sha256": "0b3144bfdbf3df79c2db8e72b685e5c1211574baeb266170bb817098bad6f20e",
+      "reports": 3
+    }
+  ],
+  "total_reports": 10
+}

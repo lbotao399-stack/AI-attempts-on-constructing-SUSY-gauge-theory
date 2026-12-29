@@ -1,5 +1,6 @@
 import Lean
 import OptimalMass
+import StrongBoundary
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -73,8 +74,25 @@ def sameBinders : Expr → Expr → Option Nat
     (`ClosedThreshold, `XuGap.ContinuumSector.word_iff_limit, true),
     (`ClosedThreshold, `XuGap.ContinuumSector.step_iff_closed, true),
     (`OptimalMass, `XuGap.ContinuumSector.admissible_rates, true),
-    (`OptimalMass, `XuGap.ContinuumSector.optimal_mass, true)]
-  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass]
+    (`OptimalMass, `XuGap.ContinuumSector.optimal_mass, true),
+    (`NullRapidity, `XuGap.rapidity_null, true),
+    (`NullFubini, `XuGap.select_positive_parameter, true),
+    (`OrbitNull, `XuGap.JointSpectrum.event_zero, true),
+    (`OrbitNull, `XuGap.LorentzAction.event_orbit, true),
+    (`EnergyDensity, `XuGap.measurable_boost_energy, true),
+    (`EnergyDensity, `XuGap.LorentzAction.energy_null, true),
+    (`EnergyDensity, `XuGap.JointSpectrum.energyPart, false),
+    (`EnergyDensity, `XuGap.JointSpectrum.energy_finite, true),
+    (`EnergyDensity, `XuGap.LorentzAction.energy_ac, true),
+    (`PhaseDecay, `XuGap.phase_decay, true),
+    (`TimeMarginal, `XuGap.JointSpectrum.time_integral, true),
+    (`TimePolarization, `XuGap.mixed_decay, true),
+    (`TimeClustering, `XuGap.LorentzAction.time_mixing, true),
+    (`TimeClustering, `XuGap.ContinuumSector.real_time_cluster, true),
+    (`TimeClustering, `XuGap.ContinuumSector.word_cluster, true),
+    (`StrongBoundary, `XuGap.JointSpectrum.translation_distance, true),
+    (`StrongBoundary, `XuGap.JointSpectrum.time_strong_iff, true)]
+  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass, `NullRapidity, `NullFubini, `OrbitNull, `EnergyDensity, `PhaseDecay, `TimeMarginal, `TimePolarization, `TimeClustering, `StrongBoundary]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -133,7 +151,25 @@ def sameBinders : Expr → Expr → Option Nat
     if n == `XuGap.LorentzAction.no_positive_energy then
       unless state.visited.contains `XuGap.close_triple do
         throwError "missing dependency XuGap.close_triple"
-  unless thms == 51 && defs == 6 do throwError "incomplete selection"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `XuGap.LorentzAction.energy_ac do
+        throwError "missing dependency XuGap.LorentzAction.energy_ac"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `XuGap.rapidity_null do
+        throwError "missing dependency XuGap.rapidity_null"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `XuGap.select_positive_parameter do
+        throwError "missing dependency XuGap.select_positive_parameter"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `XuGap.LorentzAction.event_orbit do
+        throwError "missing dependency XuGap.LorentzAction.event_orbit"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `Real.tendsto_integral_exp_smul_cocompact do
+        throwError "missing dependency Real.tendsto_integral_exp_smul_cocompact"
+    if n == `XuGap.ContinuumSector.word_cluster then
+      unless state.visited.contains `XuGap.mixed_decay do
+        throwError "missing dependency XuGap.mixed_decay"
+  unless thms == 67 && defs == 7 do throwError "incomplete selection"
   let some old := env.find? `XuGap.MultipletChart.gap_from_continuum | throwError "old"
   for n in [`XuGap.MultipletChart.gap_and_euclidean_decay,
       `XuGap.MultipletChart.word_readout_from_continuum] do

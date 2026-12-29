@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryUnperiodizedDefect948.actual_cover_defect_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

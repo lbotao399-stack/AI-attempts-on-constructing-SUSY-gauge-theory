@@ -1,0 +1,55 @@
+{
+  "scope": "Actual original NativeSign/QColor/nativeU true lifted defect, all character native raw finite reads and same whole sign Taylor bound and exact finite sign read. Explicit original held gauge loops and loss; no regenerated history or score.",
+  "base_manifest": "f26d2d370a5cc86798a0f5ac799801f19feaaf33542c4446c864c68f4729e0ca",
+  "modules": [
+    {
+      "module": "ActualStationaryUnperiodizedDefect948",
+      "source_sha256": "3276a091eaf87cd85bb972c7a62d1196059be54eaff059c8cba4b5923297e9ce",
+      "log_sha256": "0767bfec7c8636bca670a805c2cf4bf521255d43feb4a9a9a2d09877e1b93c94",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverSignSource948",
+      "source_sha256": "c428cb6c82547bb7344709604ab1c7363d4ddca5e8cd6359f6086e11c41eac88",
+      "log_sha256": "b9c22b20e7030f95d87a522ca735adafc5d6b76db46a512b3f288be7de43faf0",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverCharacterAlgebra948",
+      "source_sha256": "e736c87d2f2f96cee06dcdd21a03e7fa21f3b3dceddadd3130988d633c252fd4",
+      "log_sha256": "03272e58897b8b4cd206659229a1161a323d1c92718b5e8e9142667971cd3e97",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverTaylorSign948",
+      "source_sha256": "59469cad86316d28694c66a8a542c52de174e80f64c514c7c29416f292c83516",
+      "log_sha256": "ca4b4168bff5f9daca210075b4bd703b0c60f6ff743f60a8d66e52ef930fb41d",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverDefectRead948",
+      "source_sha256": "a01de7e739aad3356dc3141471b00db58dedd2df767c17ca99edd8c4eec8f366",
+      "log_sha256": "2a9e51d2f4c7f8edfa3c3b361ad99ded7fd147404d0ab8a8d64bb5b2be9127bf",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverNativeRead948",
+      "source_sha256": "a63d81befb4aa066f5739fed7c8a44ffb474dd60f97ff1ee2fd6c8ff425b0e03",
+      "log_sha256": "91a5212bf4b4a746cef0b8fc0194f9ef53209aeabafebcaa7a3840d3defb730c",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverNativeTaylor948",
+      "source_sha256": "f8481d5fd19313e1ce37027a0bb1c16cab4807c088e752b946d10f12e5da6635",
+      "log_sha256": "41309a2cd2d59d0c50f4680fdf6adc43204638a41bf0bd537bd1fcaa16141c25",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverSignRead948",
+      "source_sha256": "a49f137052b45bc7429dabdc7720d51639161d5ee8ea9386d90e855acb446a01",
+      "log_sha256": "550284449ede288f7c8aa4cba58a4d10b12b910310833804a959855b83524ff4",
+      "reports": 1
+    }
+  ],
+  "total_reports": 11
+}

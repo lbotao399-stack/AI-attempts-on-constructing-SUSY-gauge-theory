@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryCoverNativeRead948.actual_char_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCoverNativeRead948.actual_char_flatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

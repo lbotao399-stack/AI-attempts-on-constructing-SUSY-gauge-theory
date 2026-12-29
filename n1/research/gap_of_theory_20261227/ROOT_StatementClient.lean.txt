@@ -1,0 +1,5 @@
+import GoT.Stmt.Root
+#check GoT.MassGap
+#check GoT.GapOfTheory
+#print GoT.Stmt.Root
+#print axioms GoT.Stmt.Root

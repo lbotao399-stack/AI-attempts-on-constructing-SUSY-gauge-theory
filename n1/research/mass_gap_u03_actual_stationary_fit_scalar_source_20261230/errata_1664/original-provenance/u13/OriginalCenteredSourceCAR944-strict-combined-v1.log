@@ -1,0 +1,3 @@
+'XuGap.MagneticGrid.originalCenteredInitialOrthogonal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalCenteredFinalOrthogonal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalCenteredFinalMixedCAR944' depends on axioms: [propext, Classical.choice, Quot.sound]

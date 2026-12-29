@@ -1,0 +1,12 @@
+OriginalRawComparisonCAR944 status=0 reports=5
+OriginalRawComparisonNormal944 status=0 reports=4
+OriginalRawComparisonGroup944 status=0 reports=4
+OriginalRawComparisonPrice944 status=0 reports=7
+/tmp/post100-source2-replay.sh: line 22: ]: command not found
+'XuGap.MagneticFock947.originalRawNormalStepDegree944' does not depend on any axioms
+'XuGap.MagneticFock947.originalRawNormalWordDegree944' does not depend on any axioms
+'XuGap.MagneticFock947.originalRawNormalPriceDegree944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawNormalWordPrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawModeLengthPartition944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawTotalModePrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawTotalComparisonPrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
