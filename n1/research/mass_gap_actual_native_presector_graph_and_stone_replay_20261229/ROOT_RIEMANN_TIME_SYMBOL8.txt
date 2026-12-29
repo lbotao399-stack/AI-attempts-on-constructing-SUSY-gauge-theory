@@ -1,0 +1,8 @@
+'XuGap.actualTimePhase_sub_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannTime_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannTime_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannTime_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannTime_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannCoeff_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannSymbol_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRiemannSymbol_error' depends on axioms: [propext, Classical.choice, Quot.sound]

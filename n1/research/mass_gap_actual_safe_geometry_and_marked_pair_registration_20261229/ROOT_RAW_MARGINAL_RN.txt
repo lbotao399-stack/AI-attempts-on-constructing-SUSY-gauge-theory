@@ -1,0 +1,3 @@
+'XuGap.NativePairActualRawMarginalRN947.actual_raw_terminal_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

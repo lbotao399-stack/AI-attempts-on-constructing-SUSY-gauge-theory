@@ -1,0 +1,7 @@
+'XuGap.NativePairSameSpanBasisChange947.finite_frame_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairSameSpanBasisChange947.finite_same_span_basis_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairSameSpanBasisChange947.readGram_conj' depends on axioms: [propext, Classical.choice, Quot.sound]

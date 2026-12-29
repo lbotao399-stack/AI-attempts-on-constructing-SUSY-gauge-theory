@@ -1,0 +1,4 @@
+'XuGap.NativePairBand7WeightedRead947.siteMul_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairBand7WeightedRead947.siteMul_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairBand7WeightedRead947.siteMul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativePairBand7WeightedRead947.siteWeighted_error' depends on axioms: [propext, Classical.choice, Quot.sound]

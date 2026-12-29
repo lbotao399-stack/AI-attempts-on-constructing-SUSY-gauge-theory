@@ -1,0 +1,9 @@
+s= 2 q= 1 degree<=4 rosters= 658 six-slot=3/4 Gf= 3 Gw= 12
+s= 2 q= 1/49 degree<=4 rosters= 658 six-slot=3/4 Gf= 3 Gw= 12
+s= 5 q= 1 degree<=4 rosters= 658 six-slot=3/4 Gf= 15/2 Gw= 375/2
+s= 5 q= 1/49 degree<=4 rosters= 658 six-slot=3/4 Gf= 15/2 Gw= 375/2
+s= 17 q= 1 degree<=4 rosters= 658 six-slot=3/4 Gf= 51/2 Gw= 14739/2
+s= 17 q= 1/49 degree<=4 rosters= 658 six-slot=3/4 Gf= 51/2 Gw= 14739/2
+s= 101 q= 1 degree<=4 rosters= 658 six-slot=3/4 Gf= 303/2 Gw= 3090903/2
+s= 101 q= 1/49 degree<=4 rosters= 658 six-slot=3/4 Gf= 303/2 Gw= 3090903/2
+EXACT FINITE CHECKS PASS

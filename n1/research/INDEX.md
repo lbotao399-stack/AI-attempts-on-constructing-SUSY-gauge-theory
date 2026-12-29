@@ -57,9 +57,10 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229`](mass_gap_actual_cyclic_transition_and_local_contact_moment_audits_20261229) | 8 | Restricted actual cyclic-transition, local tangent and contact moment audits |  |
 | [`n1/research/mass_gap_actual_faithful_common_and_native_paired_replay_20261229`](mass_gap_actual_faithful_common_and_native_paired_replay_20261229) | 13 | Exact faithful common field transport and native paired kernel replay |  |
 | [`n1/research/mass_gap_actual_fz_chart_circle_helpers_replay_20261229`](mass_gap_actual_fz_chart_circle_helpers_replay_20261229) | 21 | Actual faithful FZ chart, circle source helpers and native antiunitary replay |  |
-| [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 5 | Actual original angular finite part, radial primitive and unit separation |  |
+| [`n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229`](mass_gap_actual_native_presector_graph_and_stone_replay_20261229) | 22 | Native presector spectral graph and Stone-generator replay |  |
+| [`n1/research/mass_gap_actual_original_angular_primitive_unit_20261229`](mass_gap_actual_original_angular_primitive_unit_20261229) | 12 | Actual original angular finite part, radial primitive and unit separation |  |
 | [`n1/research/mass_gap_actual_original_origin_pair_and_stress_registration_20261229`](mass_gap_actual_original_origin_pair_and_stress_registration_20261229) | 10 | Actual original origin-field, pair and stress source registration |  |
-| [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 6 | Actual safe-pair integer and physical clearance |  |
+| [`n1/research/mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229`](mass_gap_actual_safe_geometry_and_marked_pair_registration_20261229) | 21 | Actual safe-pair integer and physical clearance |  |
 | [`n1/research/mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229`](mass_gap_actual_weak_cap_and_local_contact_third_jet_audits_20261229) | 14 | Actual weak-cap source bounds and local contact third-jet audits |  |
 | [`n1/research/mass_gap_actual_weighted_history_high_raw_noise_20261229`](mass_gap_actual_weighted_history_high_raw_noise_20261229) | 7 | Actual original weighted history and normalized raw block noise |  |
 | [`n1/research/mass_gap_auxiliary_matching_20261228`](mass_gap_auxiliary_matching_20261228) | 9 | Actual auxiliary A/P matching and positive coefficient implications |  |
@@ -87,7 +88,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_raw_reference_neutral_paid_charge_dec29`](mass_gap_d01_raw_reference_neutral_paid_charge_dec29) | 5 | Raw-restorable neutral-or-paid noise charge and proof-reference lift |  |
 | [`n1/research/mass_gap_d01_raw_restore_group_neutrality_dec29`](mass_gap_d01_raw_restore_group_neutrality_dec29) | 4 | Local raw predictor rank transfer and restored group neutrality |  |
 | [`n1/research/mass_gap_d01_screened_source_range_tail_20261229`](mass_gap_d01_screened_source_range_tail_20261229) | 4 | Actual screened repeated quaternion line and penalized source-range tail criterion |  |
-| [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 9 | Sharp spectral errors with the full retained output |  |
+| [`n1/research/mass_gap_d01_sharp_lines_20261229`](mass_gap_d01_sharp_lines_20261229) | 15 | Sharp spectral errors with the full retained output |  |
 | [`n1/research/mass_gap_d01_strong_noise_topology_dec29`](mass_gap_d01_strong_noise_topology_dec29) | 5 | Actual auxiliary strong noise and deterministic topology thresholds |  |
 | [`n1/research/mass_gap_d01_ultrasoft_inverse_observer_scope_dec29`](mass_gap_d01_ultrasoft_inverse_observer_scope_dec29) | 11 | Original ultrasoft row and adaptive observer scope |  |
 | [`n1/research/mass_gap_d01_unbalanced_and_single_filtered_tv_dec29`](mass_gap_d01_unbalanced_and_single_filtered_tv_dec29) | 4 | Unbalanced occupancy dilation and original single filtered whole-word TV |  |

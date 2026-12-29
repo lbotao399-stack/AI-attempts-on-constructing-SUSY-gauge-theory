@@ -1,0 +1,3 @@
+'XuGap.actualPresectorMomentum_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorQ_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorBar_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]

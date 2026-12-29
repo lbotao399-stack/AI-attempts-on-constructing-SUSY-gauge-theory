@@ -1,0 +1,9 @@
+'XuGap.NativePairContinuumTraceBound947.trace_half_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairContinuumTraceBound947.continuum_pair_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativePairContinuumTraceBound947.continuum_pair_entry_diff_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

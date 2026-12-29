@@ -1,0 +1,3 @@
+'XuGap.NativePairActualOrderedScalarLimit947.actual_ordered_selected_scalar_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

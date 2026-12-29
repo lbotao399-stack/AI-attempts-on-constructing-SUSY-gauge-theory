@@ -1,0 +1,22 @@
+VERIFY ActualReadSmoothGraph
+'XuGap.actualReadSmooth_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualReadSmooth_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualReadSmooth_p_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualReadSmooth_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualReadSmooth_graph_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY ActualGraphPlateau
+'XuGap.actualGraphPlateau_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateau_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateau_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateau_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateau_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateauMap_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateauMap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGraphPlateauMap_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY ActualFiniteTimeSymbol
+'XuGap.actualBoundedSymbol_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualJointRead_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFiniteTimeSymbol_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFiniteTimeSymbol_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFiniteTimeSymbol_graphWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROOT PASS

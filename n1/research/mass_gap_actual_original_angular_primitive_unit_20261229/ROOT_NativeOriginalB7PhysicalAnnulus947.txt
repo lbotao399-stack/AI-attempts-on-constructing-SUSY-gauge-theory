@@ -1,0 +1,7 @@
+'XuGap.NativeOriginalB7PhysicalAnnulus947.familySeed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7PhysicalAnnulus947.familyApply_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7PhysicalAnnulus947.familyApply_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7PhysicalAnnulus947.familyEnd_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeOriginalB7PhysicalAnnulus947.physicalRotationTests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

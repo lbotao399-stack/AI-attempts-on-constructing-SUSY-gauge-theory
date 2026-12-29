@@ -58,3 +58,8 @@ the star and zero reconstructions, and the matching recurrence.
 The derivation of the block estimates, the physical identifications
 and integrated estimates are in the written proofs. Neither
 checker verifies those analytic steps.
+
+### Follow-up original-source scalar reduction
+The subsequent all-rank scalar synthesis was mathematically checked independently by the original-source reviewer 947: the kernel one-row term is the screened Schur scalar, not the unscreened X, and the non-scalar terms are paid by actual admitted singleton/positive-cut budgets. The exact exterior-degree detection ratio was separately checked by 944: the first high quaternion channel or compulsory kernel-four stratum requires original degree-six sharp control, beyond the existing degree-four proof. Both original measure and unrestricted source/low-window criteria remain binding. No score.
+The accompanying degree-six first-quaternion finite countermodel was independently checked by 947, including the exact determinant 3/4 under original-style weights while the stated degree-four budgets hold. It is a logical nonimplication of those finite inequalities, not a measured original gauge-law history or a counterexample to the physical theorem.
+The degree-six counterexample now has a standalone exact rational checker. Independent reviewer and root both reproduced its eight parameter combinations, 5264 source rosters and literal six-slot value 3/4; the selective Gram and kernel identities are checked in the same script. No actual gauge-law or full-tail claim.

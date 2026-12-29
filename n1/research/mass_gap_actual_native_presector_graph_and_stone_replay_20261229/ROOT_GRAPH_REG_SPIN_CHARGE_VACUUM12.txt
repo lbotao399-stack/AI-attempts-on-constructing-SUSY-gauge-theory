@@ -1,0 +1,17 @@
+VERIFY ActualGraphCyclicFromRegularization
+'XuGap.actualGraphCyclic_of_regularizing_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY ActualSpinRayHermitian
+'XuGap.actualPosHermitian_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPosHermitian_spinRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpinMatrix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSpinRay_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY ActualPresectorChargeCut
+'XuGap.actualPresectorQ_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorBar_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresectorGenerator_cut_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFY ActualPresectorVacuum
+'XuGap.actualPresector_ground_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresector_energy_zero_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresector_ground_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPresector_unique_from_invariantSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROOT PASS
