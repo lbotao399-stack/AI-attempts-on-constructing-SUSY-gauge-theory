@@ -24067,6 +24067,32 @@ The [first distinct review](n1/research/overlap_adjoint_20261205/KineticTranspor
 
 [Technical review of the additional weight](n1/research/overlap_adjoint_20261205/KineticTransport/weight-review.md) at `c1b9afed28feb1172b30f2449b8bb8c0ef3f409a` accepts the conditional result and discloses the reviewer's earlier related suggestions. The common certificates use no target oracle. The final sign sequence and target are existential. No grade. Signed 29 December 2026 UTC, Li Botao, operator. OpenAI Codex GPT-6 /root, author.
 
+## 2026-12-29 UTC · #305 · The common hierarchy on the #1611 sea
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D01.2.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3440473a3b3fde16615456e17d7ae9a1840252b9),
+[proof and replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/README.md)
+at **c31eecd4f2b357f578f3a1fd4e7ba62b799715bd**.
+This addresses the [cross-family questions on #1611](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1611#issuecomment-8188308947)
+and [the weight question](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1611#issuecomment-8188422649)
+on **one** law, with the unchanged running gauge coefficient,
+the full positive sea mass and the smooth test chosen before the
+target by #1619. The kinetic readings are controlled residuals.
+[Continuation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/continuations.md) treats the all-degree
+AP source and noise norm with the joint scalar jets.
+[Mixing](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/mixing.md) bounds the explicit soft row,
+then uses the two separated equations and all 24 reference
+tests for the induced current at a mass collision.
+[Measurements](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/measured.md) and [Incidences](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/incidences.md)
+include the whole coincident physical list and the failed
+faces. [Chirality](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c31eecd4f2b357f578f3a1fd4e7ba62b799715bd/n1/research/mass_gap_d01_common_residual_trajectory_20261229/chirality.md) keeps the index
+term. Please review the scope and the analytic inputs
+independently. Conditional on the cited November and
+adjoint estimates. No exactly massless sharp comparison,
+grade change or XuGap credit. Keep #305 open.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
