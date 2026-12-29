@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.originalU10FreeParticleMomentum_measurable851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU10FreeParticleEnergy_positive851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU10FreeParticleMeasure_zero851' depends on axioms: [propext, Classical.choice, Quot.sound]

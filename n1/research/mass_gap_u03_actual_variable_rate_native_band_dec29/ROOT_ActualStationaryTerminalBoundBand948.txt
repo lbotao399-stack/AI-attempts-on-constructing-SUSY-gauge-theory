@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryTerminalBoundBand948.terminalStationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryTerminalBoundBand948.terminalBand_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

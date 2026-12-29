@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPFourierWave948.axis_phase_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPFourierWave948.ap_wave_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPFourierWave948.physical_ap_wave_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

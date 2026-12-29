@@ -1,0 +1,42 @@
+{
+  "scope": "True common-cover group, product and series absolute budget with no volume factor; exact fixed-A physical-array and separately extracted scalar deterministic Pair Eq5 comparison. Actual coefficient generation and periodization/curvature source separate; no grade.",
+  "modules": [
+    {
+      "module": "ActualStationaryCoverGenericGroup948",
+      "source_sha256": "06ca8c9cd1551470648fd09860f5299d38e6e7d9a92753970af6c5dea4812e9a",
+      "log_sha256": "da23c7966fabcf23bda2d776d16c0599fb6983d9efb371c39d08b1c940861de1",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverMajorant948",
+      "source_sha256": "252ad2cc56bd20a7ad6a561db996cd7e911bf30d3f88ab220ec525764a46ae7e",
+      "log_sha256": "ef52b0b9ca8d0e2d947adbdcfcb69504467ca0e19ed5852111e2ed7d02ccc592",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverProduct948",
+      "source_sha256": "92863972181eb18de0cdea2091c246bcee0ae65dd4d67ee800d2a0d103882f04",
+      "log_sha256": "41b8ebf373c5a925c915d9821b69f68ea56942500a3566bfddf5524cf400f0be",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverSeries948",
+      "source_sha256": "673cf71d7f5cde7d65e26d5628f72aff58eb8d2ba09b8f65817f7cc6a1e6d340",
+      "log_sha256": "9b1d8df93d822bf41931ae45b2997dfa13ceec6e5d19d504105cf33a9d0c9d52",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryFixedPeriodPrice948",
+      "source_sha256": "3ee9dd1210997fb13c4e211400772d0e5c54cb9d52b29d225eb31191af44311c",
+      "log_sha256": "50a8160352ceb87e1ba91226c39647f208f2b765ef0b8401390a0f2a3489d77b",
+      "reports": 5
+    },
+    {
+      "module": "ActualStationaryFixedPeriodFullArray948",
+      "source_sha256": "61b6c534a7cd87fd1d5f097a79a49f77fa7313aba570d07acbb4d8da7e520a93",
+      "log_sha256": "4b513f6167ea2e1562d0dccea4bbeba1726911457dd99378a8fd620a8b984f7c",
+      "reports": 1
+    }
+  ],
+  "total_reports": 10
+}

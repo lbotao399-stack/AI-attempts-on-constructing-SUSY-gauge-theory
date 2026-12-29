@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryAPGraphRegistration948.ap_pull_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPGraphRegistration948.ap_push_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPGraphRegistration948.ap_pull_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPGraphRegistration948.ap_push_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPGraphRegistration948.actual_ap_graph_registration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

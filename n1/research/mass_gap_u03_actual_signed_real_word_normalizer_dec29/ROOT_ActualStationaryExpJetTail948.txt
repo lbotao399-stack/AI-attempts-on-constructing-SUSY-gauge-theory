@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryExpJetTail948.exp_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryExpJetTail948.coeff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryExpJetTail948.exp_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

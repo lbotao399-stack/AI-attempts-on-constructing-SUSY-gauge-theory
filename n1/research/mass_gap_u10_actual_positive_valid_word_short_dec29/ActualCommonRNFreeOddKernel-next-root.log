@@ -1,0 +1,6 @@
+'XuGap.actualFreeOddKernel_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddKernel_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddKernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddCenter_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddHalfBall_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddKernel_profile' depends on axioms: [propext, Classical.choice, Quot.sound]

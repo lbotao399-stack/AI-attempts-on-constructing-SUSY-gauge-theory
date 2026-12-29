@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryAntiperiodicLift948.physical_open_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

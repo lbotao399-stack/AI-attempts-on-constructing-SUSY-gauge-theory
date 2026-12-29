@@ -1,0 +1,5 @@
+# Exact 120 independent U13 source scope ACCEPT
+
+True row P_c=T E_c T^-1, effective A=T+ qX T-^T diagonal λ, exact native intertwining P+ diagλ=diagλ (P-)^T both signs. |P_ji|≤P min(1,λ_j/λ_i) implies r_i=min(1,λ_i) weighted marked vector transfer; kernel block equivalent metric by E0 splitting. Exact opposite bare lift on broad selected space, ordinary e FIRST counting cap, diagonal effective coupling isolates f and unselected annihilation; high tails absent. Big moment enlarge finite set if necessary, λ²≥1; small moment λ² weighting, high marked Schur via effective λ threshold. No native-axis alignment, finite broad rank, original weighted source, arbitrary fixed displayed-degree true sharp masks. Binding actual bounded spectral obliqueness in Hardy quotient (both signs), actual history/physical contacts not proved; no score.
+10587 /tmp/d01-actual-Hardy-quotient-oblique-spectral-projections-effective-SVD-full-sharp-dec29.md
+b17cbc067be63259520deda69cb7f6a443b07dde1e94c3748f0dc453f7d6638f  /tmp/d01-actual-Hardy-quotient-oblique-spectral-projections-effective-SVD-full-sharp-dec29.md

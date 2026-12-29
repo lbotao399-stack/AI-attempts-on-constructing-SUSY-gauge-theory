@@ -1,0 +1,6 @@
+'XuGap.originalRNPhysicalChargeCoreFix851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalChargeCol_comp851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalMomentumCol_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalMomentumCoreFix851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalBispinorCol_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalOriginalBandLaws851' depends on axioms: [propext, Classical.choice, Quot.sound]

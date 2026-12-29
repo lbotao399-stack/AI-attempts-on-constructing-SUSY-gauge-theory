@@ -4,6 +4,94 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Selecting periods and testing a common threshold
+
+There are two measures. The first is on couplings. The second is the
+central measure of a sector decomposition at a selected coupling. The
+selection and spectral conclusions apply in that order.
+
+### Periods at one coupling
+
+[PeriodChoice](PeriodChoice.lean) isolates the measure argument using
+the estimates in [Vacuum energy, Lemma 6(a) and Proposition 2, equation
+(23)](../overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md)
+and a cofinal list of periods as in
+[the schedule argument](../overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md).
+Here $D$ denotes the quantity called $H_i^{[l]}$ in Lemma 6(a).
+The estimates are hypotheses of the Lean result. The argument chooses
+one error subsequence by the uniform integral bound. It then uses
+a weighted sum of the exponential costs with weights
+$1/((j+1)(j+2))$. For almost every coupling there is a further
+subsequence $p$ and a finite $B>0$ with
+
+$$
+e_{p(n)}^{[j]}\longrightarrow 0\quad\text{for each fixed }j,
+\qquad
+D_{p(n)}^{[j]}\le
+\frac{\log B+\log((j+1)(j+2))}{\theta}\quad\text{for all }n,j.
+$$
+
+This gives simultaneous convergence for countably many fixed shifts.
+It makes no pointwise estimate of the supremum of the errors over shifts.
+
+[PeriodJoint](PeriodJoint.lean) and [PeriodMark](PeriodMark.lean)
+add a separate hypothesis for marked observables. At each period the
+lower limit of the cutoff integrals of the following cost must have
+a common finite bound.
+
+$$
+\exp(\alpha g_{i,k})+\max(0,d_{i,k}/\varepsilon_i),
+\qquad \alpha>0,\quad \varepsilon_i>0,\quad \varepsilon_i\to0.
+$$
+
+The contrast and defect share a cutoff. Two separate lower limits
+could select disjoint sets of cutoffs. [CommonScalar](CommonScalar.lean)
+makes the resulting `rosterLower` available before the finite probe list
+is chosen. A cofinal refinement of the outer periods is allowed.
+[JointRatio](JointRatio.lean) uses convergence on the full inner tail
+and the following additional inequality for the actual numerators
+and one positive denominator $Z$.
+
+$$
+\delta(\kappa-d) e^{-g} Z \le \sum_j P_j.
+$$
+
+If the ordered limits of $P_j/Z$ are $\xi m_j$ with $m_j\ge0$, this
+proves $\sum_j m_j>0$, $\operatorname{Im}\xi=0$ and
+$\operatorname{Re}\xi\ge\delta\kappa B^{-1/\alpha}/(2\sum_j m_j)>0$.
+The budget and numerator inequality remain separate physical obligations.
+
+### The same scalar in the central decomposition
+
+[SectorPrice](SectorPrice.lean) uses the original
+[central test](../mass_gap_u1_native_same_sector_scalar_20261229/NativeSectorChiralSquare947.lean)
+to obtain $v(t)^2=\xi$ almost everywhere. It applies the lower bound
+to $|v(t)|^2$ and feeds that same $v(t)$ into the two circles.
+[SectorReadings](SectorReadings.lean) lists the remaining measurements
+explicitly. The ambient space for the central test may differ from the
+space carrying the sectors.
+
+[DiagonalThreshold](DiagonalThreshold.lean) needs only countably many
+diagonal probability differences on a dense set $w_j$ in each sector.
+Write $P_t$ for the actual cuts and $a_n=1/(n+1)$. The observable is
+
+$$
+L_n=\int\sum_{j\ge0}
+\frac{\min\{1,\|(P_t(a_n)-P_t(0))w_j(t)\|^2\}}
+{(j+1)(j+2)}\,d\nu(t).
+$$
+
+[BandDiagonal](BandDiagonal.lean) identifies each squared norm with
+the difference of two probabilities for unit probes, or the corresponding
+unnormalized weights for general probes. [DiagonalUniform](DiagonalUniform.lean)
+proves that the measure of sectors failing the threshold $a_n$ tends to
+zero. Thus $L_n\to0$. A common positive threshold almost everywhere is
+equivalent to $L_n=0$ at some finite $n$. The proof does not infer that
+zero from convergence. [RosterThreshold](RosterThreshold.lean) gives an
+alternative test using matrix entries of the bounded energy operator.
+Neither test constructs the original microscopic measures or a fixed
+positive threshold for them.
+
 ## Building the sector from tagged measurements
 
 [GeneratedThreshold](GeneratedThreshold.lean) starts with a joint spectrum,

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPReality948.ap_raw_native_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReality948.ap_spectral_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReality948.ap_occupied_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReality948.ap_occupied_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReality948.ap_occupied_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]

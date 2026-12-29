@@ -1,0 +1,9 @@
+# Exact 116/117 independent U13 narrow ACCEPT
+
+116: strongly isolated selected LOW rectangle full selected top, actual Hardy axes and paired source Schur of residual f,h after repeated-row subtraction, low rows exact overlaps/kernel saturation. Alternative free sharp axis k with optimized lift as ordinary high residual costs σ_k^-2, product K_Ukσ_k^-2=K_all. Before exterior expansion duplicate chosen literal complex u rows vanish; full low top requires every nonsharp axis once, so extra high leaks only on two sharp coordinates. S*K0 and Sσ_k√K0K_all ≤1; switched marked residual through original low moments. Grouped internal high contractions, no arbitrary sharp Wick splitting. Full opposite low rectangle even unique F unprojected high.
+117: any outside positive-high named slot removed by exact matched opposite pair. Unmarked contraction q/t polynomial smooth cost leaves marked singleton/unprojected covered earlier. Marked consumed pair: original Edges direct estimate on same augmented complete source [Λ_C D] rapid, D≤P and E_C²=2Λ_CM_C give [√q E_C D] rapid, remaining singleton by orthogonality. Entire fixed displayed opposite two independently sharp positions, arbitrary other unprojected ordinary actual spectators, on strong finite isolated band. Actual all-history occurrence, moderate spectra, >2 sharp positions and divergent contacts remain. No score.
+
+11142 /tmp/d01-actual-John-Hardy-opposite-composite-high-marked-leak-cancellation-dec29.md
+f8d6488789d283d892782892f17f9e164cd21b44b9c5ad409dc4f922273be01c  /tmp/d01-actual-John-Hardy-opposite-composite-high-marked-leak-cancellation-dec29.md
+5496 /tmp/d01-actual-opposite-composite-high-named-slot-removal-augmented-source-dec29.md
+ef6b18a0998cf31a72908eda98fc2b03f20ce7c15375ddbfd37804e69df937d3  /tmp/d01-actual-opposite-composite-high-named-slot-removal-augmented-source-dec29.md

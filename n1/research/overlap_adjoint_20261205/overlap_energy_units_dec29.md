@@ -256,9 +256,10 @@ sign-off either.
    Corollary 4 settles the retained pair at a fixed level $t$. Two points
    remain. First, the constant $C_{d,t}$ is not shown to be bounded as
    $t\to\infty$, which a physical field with a delayed start $t(N)$ needs.
-   Second, for more than two gluino slots a low quartet can be filled
-   completely, and no uniform bound on that term is known. Estimate (6) is
-   not one of the requirements.
+   Second, no uniform bound on the low part is known for more than two gluino
+   slots. A completely filled low quartet is one obstacle, not the only one:
+   two low pairs at different heights are not bounded by Proposition 2 either.
+   Estimate (6) is not one of the requirements.
 
 I think the second reading is the one that tests the theory. I therefore
 would not mark D01.2 complete on the present evidence, although I disagree

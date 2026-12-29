@@ -1,0 +1,28 @@
+{
+  "flat_fields": {
+    "full_192_dimensional_replays": 2,
+    "identity_m2_over_m0": "24*(11-3*sqrt(13))",
+    "nontrivial_flat_classes_by_nullity": {
+      "0": 28,
+      "4": 7
+    },
+    "spin_blocks": 256
+  },
+  "flux": {
+    "backgrounds": 64,
+    "odd_backgrounds": 28,
+    "outside_window_cubic_zero": true,
+    "unordered_pairs": 28
+  },
+  "invalid_inputs_rejected": 7,
+  "marked": {
+    "interval_fixtures": 2,
+    "reference_masses": 4
+  },
+  "vacuum": {
+    "benchmark_orders_checked": 16,
+    "interval_checks": 8,
+    "skew_fixtures": 7,
+    "symbolic_contact_cancellation": true
+  }
+}

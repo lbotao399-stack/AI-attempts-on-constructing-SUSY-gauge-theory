@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryVariableReflectedRegister948.physical_rate_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryFixedPeriodPrice948.backward_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFixedPeriodPrice948.fixed_period_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFixedPeriodPrice948.actual_fixed_period_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryFixedPeriodPrice948.backward_unroll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFixedPeriodPrice948.actual_fixed_A_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

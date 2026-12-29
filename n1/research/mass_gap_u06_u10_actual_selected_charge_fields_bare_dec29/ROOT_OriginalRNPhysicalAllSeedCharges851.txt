@@ -1,0 +1,3 @@
+'XuGap.NativeSchwartz.originalRNPhysicalAllChargeRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalAllChargeMem851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalAllOldRead851' depends on axioms: [propext, Classical.choice, Quot.sound]

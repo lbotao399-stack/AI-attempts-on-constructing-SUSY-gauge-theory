@@ -1,0 +1,3 @@
+'XuGap.NativeSchwartz.originalU10TimedShiftValid851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10TimedPrependValid851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10TimedChart851' depends on axioms: [propext, Classical.choice, Quot.sound]

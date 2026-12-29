@@ -1,0 +1,46 @@
+# Bare-frame Hardy trim: stable good or ONE arbitrary poor quaternion direction, full low donor; high Schur on all-good without B detector
+
+New source extension of exact native Hardy packet111/112 and deterministic trim packet92. Use literal original actual bare low+kernel frame (NOT a causal partial observer), same physical period and original weighted complete-site PSD donor. All source degree fixed; no gauge occurrence or score. This replaces uniform individual native Hardy by weaker **stable truncated Gram** permitting arbitrary bad spikes, and for opposite double permits one entirely undetected direction in combined chirality rank.
+
+## 1. Actual bare frame trimming and duals
+
+On event actual broad low window E (c<q/x^K0 and all true kernel) has bounded quaternion rank per sign, let V_± orthonormal paired bare frames, total site trace μ(x)=Σ_±Tr V_±(x)^*V_±(x). At fixed mesh a and torus form bad set C from all actual lattice-centered dyadic balls with μ(B)>K R², R≥a, K=x^D fixed power. Vitali descending disjoint selection covers union within bounded enlargement, ΣR_i²≤C/K, volume≤C K^-2. Put G=complement. Then μ_G(B_R)≤C K R² and actual Hardy potential ≤C K(1+log1/a) by dyadic shells, uniformly in physical center as packet92. These are adaptive numerical proof sets, no derivatives or new weights in physical history.
+
+Suppose Gram A_±=V_±†χ_G V_± each on full broad frame has eigenvalues≥κ=x^-A except at most ONE total quaternion eigenline across two signs. All-good case has none. A restriction of this Gram to any actual native subband E'⊂E incl kernel inherits at most one poor direction by minmax; H potential from full μ remains valid for every smaller frame. In each selected combined low+kernel E', choose paired orthonormal coefficient eigenbasis v_j of restricted Gram, good if λ_j≥κ. For good line form
+   u_j=√q χ_G V' A'^{-1}_good v_j ,
+where V' indexed by selected frame and inverse on good eigenbasis only. Its exact selected overlap is √q v_j (zero poor and every other selected). Norm²≤q/κ; normalized row Hardy ≤C κ^-2 K(1+log1/a), polynomial. For the at most one poor line use exact u_p=√q V' v_p, norm√q, arbitrary Hardy; exact selected overlap, annihilate all actual outside selected. Together rows have exact full selected overlap matrix I in chosen good/poor basis. All dual choices adaptive algebraic on true source, no propagation theorem for duals. All-good full exact dual rows may themselves have large high spectral components, but counting norm bounded as above.
+
+## 2. Selected isolated band and low marked donor
+
+As broad rank bounded R, choose finite polynomial hierarchy of heights with R+1 disjoint intervals ensuring one vacant interval. Let selected E' be ALL true positive lines below deeper edge, plus compulsory kernel, cmax≤q/x^{K_next}; outside positive heights ≥t=q/x^{K_current}. Choose exponents recursively after fixed K,κ and displayed degree costs; empty selected positive case separate. This gap choice is algebraic event partition of the identical actual source, no changed physical thresholds. The low top proof needs only P_N cmax/t small; exponent chosen later so can force any prescribed fixed polynomial decay.
+
+Let d=2r+k_++k_- selected complete pair degree, M=p_tail q^d ∏_{positive selected}(c_l^-2−1). Literal full paired coefficient on chosen u_j is M plus finite high replacement error: exact selected overlap I, all true kernel required, outside singular c≥t. In native basis between chosen rows, positive covariance ideal singular values at least C q/cmax; outside matrix norm≤P_N q/t. Rotate among combined sign frames if chosen good/poor basis mixes kernel and positive; top low coefficient invariant and finite exterior expansion has exact kernel columns, replacing at least one positive native factor by high gives relative magnitude ≤P_N(cmax/t)^h for h≥1 (fixed degree, finite row/high matrix, no microscopic index count). All norm/inverse overlap factors already polynomial. Thus selected complete source ≥c M if gap sufficiently deep. If one poor Hardy huge, put that sole row FIRST in weighted PSD backward replacement, so every later ordinary Hardy polynomial. If all good any order. Original unmarked weighted site donor gives [M]≤P_N.
+
+Replace one selected paired u_j by actual mandatory f of same sign. Leading coefficient M||f V' v_j||²/q exactly from alternating full top in rotated basis (incl possible kernel mixing). Outside high replacement error ≤P_N (cmax/t) M by same finite matrix estimates and bounded f norm. Original weighted one-F site donor applies with all remaining u as ordinary rows; if poor remains put it first free, if not all costs polynomial. Therefore
+    [M ||f E'||²/q] ≤ rapid + P_N (cmax/t) [M] .
+For any predetermined polynomial decay J choose gap hierarchy deeper than every P_N and demanded J, then both base and marked low moments fit. Same if r=0: full exact compulsory volume has no high replacement and no gap. Rotation mixing selected heights does not affect full marked norm, no statement individual pair labels aligned to poor.
+
+Thus entire original opposite two-slot sharp comparison on this bounded broad-rank class: any F in selected low slot pays exact finite-depth native envelope by above; high outside slot paid original Mixed(1),(7) with q/t polynomial and same original one-probe; actual zero slots and stars included. Unmarked retained other coefficients as original. This directly covers stable Hardy-trim bulk with one arbitrary genuinely poor line, not requiring diffuse pointwise good frame, localized poor power support, nor terminal B detector. It includes frames with unbounded exact H due tiny spikes.
+
+## 3. All-good: high marked moment by adaptive bare dual Schur, no B observer
+
+Now assume full broad Gram has NO poor lines, so selected good dual roster entirely polynomial Hardy, and use native orthonormal basis for selected combined kernel+positive (take linear combos of all-good duals to realize this; finite degree H and norm uniform). Every selected dual has exact √q native selected overlap, all other selected lines annihilated. Select the full u roster together with f and opposite bare e. Original e-FIRST weighted source followed by backwards replace all u gives
+    q Σ_e [P_s(f,e,u_1,...,u_d)]≤rapid.
+Projection restriction to true high paired e_H after integration pointwise justified by positivity quadratic of complete e row. No projected e propagation or new source.
+
+Subtract f's selected true kernel coordinates using their INCLUDED u kernel rows: f'=f−Σ_j τ_j u_{ker,j}, with τ=f kernel/√q (exact kernel annihilation). This does not change selected complete coefficient with full u roster, because repeated kernel row wedge zero, and same paired subtraction exact. τ moment paid by §2. The selected positives form actual quaternion cross matrix A=A0+R with A0 diagonal ideal native q X_l and ||R||≤P_N q/t. Gap ensures smallest selected ideal singular≥C q/cmax and relative high norm≤P_N cmax/t, so A invertible, det factor ≥c times M (with included kernel exact). For high e of opposite sign, extra Schur scalar
+    z_e − v A^-1 u_e ,
+where z_e=f' X e_H^T, u_e=selected-plus-dual X e_H^T (appropriate opposite convention), v=f' X selected-minus-dual^T. Schur complete paired coefficient ≥c M |z_e−v A^-1u_e|². If r=0 no A block; exact full kernel + high pair immediately. All signs reflected if f other chirality.
+
+By ordinary orthogonality e_high basis and dual row norms:
+    Σ_e ||u_e||² ≤ P_N q/t²,
+    ||v_H||² ≤ P_N q ||f' X E_H^T||²,
+    ||A^-1|| ≤ P_N cmax/q.
+Thus q Σ_e |v_H A^-1 u_e|² ≤ P_N(cmax/t)² q||f' X E_H^T||².
+For v_L use exact native row overlap after removing kernel: v_L A0^-1 has norm≤||f' E'_positive||/√q, and A0 A^-1 norm≤2 on deep gap (put factors in this order). Hence
+    q Σ_e |v_L A^-1 u_e|² ≤ P_N (q/t)² ||f E'_positive||²/q.
+Here f' positive selected equals f, since u_kernel exact annihilates all selected positives. Multiply M, latter paid §2; choose gap after polynomial factors P_N and q/t so first high coefficient including triangle constants <1/4, absorb pointwise. Original positive e-first donor pays Schur source. Restore f_H from f' using dual high norm bound and τ kernel moment: correction cost≤P_N(q/t)²||f E0||²/q. Conclude [M q||f X E_H^T||²] rapid.
+
+This is same finite Schur algebra as packet105 but using adaptive **bare duals with weighted source**, no physical stable B observer or retained-row conditioning. Combined with low marked moments of §2, [M]poly and grouped native inverse powers, fixed displayed-degree entire sharp B→T error on all-good trimmed broad bounded-rank class. All actual bounded physical/contact coefficients and selected onsets unchanged; independently divergent contacts need own estimates. Opposite one-poor extension only (high F via original Mixed); full arbitrary composites with poor row plus high F require e-first which would force poor Hardy, not asserted.
+
+No proof actual all-history broad rank or Gram property. This is strictly weaker geometric premise (Hardy trim with stable bulk vs pointwise diffuse) and no terminal observer. Remaining multiple poor quotient directions, growing-rank trim, source occurrence. Peer requested especially combined-frame high replacement bound and adaptive bare dual Schur.

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPNativeDefect948.apSign_reverse_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativeDefect948.apU_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativeDefect948.apU_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativeDefect948.ap_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativeDefect948.ap_weighted_defect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPActualRelative948.normalizedAP_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPActualRelative948.normalizedAP_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPActualRelative948.actual_open_phase_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

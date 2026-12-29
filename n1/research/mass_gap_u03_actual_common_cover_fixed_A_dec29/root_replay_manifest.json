@@ -1,0 +1,74 @@
+[
+  {
+    "module": "ActualStationaryCoverGenericGroup948",
+    "source_sha256": "06ca8c9cd1551470648fd09860f5299d38e6e7d9a92753970af6c5dea4812e9a",
+    "root_log_sha256": "da23c7966fabcf23bda2d776d16c0599fb6983d9efb371c39d08b1c940861de1",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverMajorant948",
+    "source_sha256": "252ad2cc56bd20a7ad6a561db996cd7e911bf30d3f88ab220ec525764a46ae7e",
+    "root_log_sha256": "ef52b0b9ca8d0e2d947adbdcfcb69504467ca0e19ed5852111e2ed7d02ccc592",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverProduct948",
+    "source_sha256": "92863972181eb18de0cdea2091c246bcee0ae65dd4d67ee800d2a0d103882f04",
+    "root_log_sha256": "41b8ebf373c5a925c915d9821b69f68ea56942500a3566bfddf5524cf400f0be",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverSeries948",
+    "source_sha256": "673cf71d7f5cde7d65e26d5628f72aff58eb8d2ba09b8f65817f7cc6a1e6d340",
+    "root_log_sha256": "9b1d8df93d822bf41931ae45b2997dfa13ceec6e5d19d504105cf33a9d0c9d52",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryFixedPeriodPrice948",
+    "source_sha256": "3ee9dd1210997fb13c4e211400772d0e5c54cb9d52b29d225eb31191af44311c",
+    "root_log_sha256": "50a8160352ceb87e1ba91226c39647f208f2b765ef0b8401390a0f2a3489d77b",
+    "reports": 5
+  },
+  {
+    "module": "ActualStationaryFixedPeriodFullArray948",
+    "source_sha256": "61b6c534a7cd87fd1d5f097a79a49f77fa7313aba570d07acbb4d8da7e520a93",
+    "root_log_sha256": "4b513f6167ea2e1562d0dccea4bbeba1726911457dd99378a8fd620a8b984f7c",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverGenericDefect948",
+    "source_sha256": "bd63df786804236bb14245b41652d69fa41c4bdc7578dacea769ab5bed579e2e",
+    "root_log_sha256": "05da8384c57cf55aab25468468bbb1d991a8ad684798fc8c875dcdbd8330b3c8",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverPeriodization948",
+    "source_sha256": "a2fd13dbb9202333eac2582328f32466d8f86d7b35bb9ed962815b394c782969",
+    "root_log_sha256": "b6bb833b1e40239cb4f8f2b162001393a906f28bc56fcc5caa6d4128546d1ba2",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryFixedPeriodStartup948",
+    "source_sha256": "e1c52870fd1d757e0e3f661d35f0b7ccc7099efdf6a506ab390e52c3039fd20f",
+    "root_log_sha256": "6609b8818e6a05fa7a33d5877e576977989b466fc1391454164dd08e62d189b0",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCoverGenericCharacter948",
+    "source_sha256": "3094b7a22363afd5d417ba5a5ca79dd371b99242bab9fe79c178ac0ed97a819c",
+    "root_log_sha256": "69cd2905068669bd78e98d7405363d63f1eba5bdf780fecd9f1fd841a26477c2",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryCovariantCoverAlgebra948",
+    "source_sha256": "682846b62185ce926def351219f72b6dc5c299b7fef64665f2d1ae579d628c07",
+    "root_log_sha256": "a5df003ebac390e96f2272422795468bc8c1760afa7a32f5c281640d8b507107",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryCovariantCoverPeriodization948",
+    "source_sha256": "c06a40550c2ff16e3300634c7b87398163c27a81d66b7877d3598f886e75af12",
+    "root_log_sha256": "d08d3c3f56ff645aec45046fadcb63cdf4ab300534de9d90bc748d902b43ec14",
+    "reports": 1
+  }
+]

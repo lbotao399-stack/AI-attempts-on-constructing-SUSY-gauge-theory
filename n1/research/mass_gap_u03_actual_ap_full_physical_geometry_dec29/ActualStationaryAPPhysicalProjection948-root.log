@@ -1,0 +1,17 @@
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_raw_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_raw_hermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_raw_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_native_unweighted_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_raw_unweighted_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_occupied_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPPhysicalProjection948.ap_positive_eq_reflected_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

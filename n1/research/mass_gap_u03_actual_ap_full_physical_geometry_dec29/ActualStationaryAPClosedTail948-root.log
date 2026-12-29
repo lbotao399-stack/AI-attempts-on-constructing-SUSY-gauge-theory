@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryAPClosedTail948.physical_endpoint_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPClosedTail948.physical_closed_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPClosedTail948.physical_closed_phase_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

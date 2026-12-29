@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU10PointWeight_integral851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10PointWeight_nonneg851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10PointWeight_support851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10PointWeight_integrable851' depends on axioms: [propext, Classical.choice, Quot.sound]

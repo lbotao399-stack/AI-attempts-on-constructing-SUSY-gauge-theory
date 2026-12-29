@@ -1,0 +1,14 @@
+{
+  "route": "adjoint_overlap", "part": "E10.2", "criterion_unchanged": true,
+  "before": "3/4", "after_recommended": "1", "weight": 0.8,
+  "graded_delta": 0.2, "completed_weight_delta": 0.8,
+  "main": "d2534b0da2e16e834ebe34199fc8acd5611aac2d",
+  "clauses": {"1": "ACCEPT both renormalized gauge/gluino identities on common continuum source functional", "2": "ACCEPT separate physical and measured arbitrary fixed-weight composite contact maps including collisions and common-domain compatibility", "3": "ACCEPT exact current-channel replacement with only same prescribed contacts"},
+  "merge_evidence": [
+    {"pr":1559,"head":"9bd8919150e65530d6c288dfdff7a8179d0e6232","merge":"06b14efa980faaa708fbd9d832a030f02084ffa6","review_comments":[8181724429,8182372063,8182713412,8183115254,8183237684]},
+    {"pr":1566,"head":"e46a3bd0616aa6028233ff423c9f35052c16ba73","merge":"d2534b0da2e16e834ebe34199fc8acd5611aac2d","review_comments":[8182901890,8183284847]}
+  ],
+  "pins": {"MeasuredEquations/equations.md":"b494c2df5eb68eac0f08403afbbcdc36c2d6cddb","MeasuredEquations/jets.md":"a7355cbecbe8546a08945f73217c8adecacc017f","MeasuredEquations/limits.md":"24822033d9408d3d6d2efb3fa39f08824e047a83","MeasuredEquations/Physical/estimates.md":"69e0814e60da274097bea26cde9994fbb20f785c","MeasuredEquations/Physical/contacts.md":"670929e2d5e9bdeb0560441a59aa51b8e727a3b6","MeasuredEquations/weight-five.md":"ed3cfab1adb5489a943e8e8d522f883bb1260d5d","overlap_separate_mixed_contacts_dec29.md":"0b9257a8250b34cade9d12c29f7f027567246eb6"},
+  "scope": "Same declared original normalized source hierarchy and common-schedule cited analytical input. No raw bare divergent limits or disjoint-trajectory equality required. No U1/Xu gap/Wilson or other gate change.",
+  "official_adoption": "Separate scoring PR after exact root independent validation; no change merely by this receipt."
+}

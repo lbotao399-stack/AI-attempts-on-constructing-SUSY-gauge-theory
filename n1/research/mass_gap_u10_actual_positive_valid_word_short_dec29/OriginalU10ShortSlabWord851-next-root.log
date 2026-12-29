@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU10ShortTwoWord_reflect851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10ShortFourWord_reflect851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10ShortTwoWord_separated851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10ShortFourWord_separated851' depends on axioms: [propext, Classical.choice, Quot.sound]

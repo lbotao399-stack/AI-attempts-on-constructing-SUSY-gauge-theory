@@ -1,0 +1,3 @@
+# Actual common magnetic cover algebra and fixed-A physical price
+
+Source-only independent root replay: 12 exact modules, 17 standard public axiom reports. Real lifted weighted product and series, generic physical defect moment and exact winding periodization, fixed-A full array and extracted scalar recurrence, nonzero startup tail, complex deck character and noncommuting magnetic seam conjugation. Exact original author manifests and independent root logs preserved; these results are conditional on actual stated physical coefficients. They do not establish full generated array/actual gauge-history comparison, nonzero condensate or unconditional mass gap. No grade.

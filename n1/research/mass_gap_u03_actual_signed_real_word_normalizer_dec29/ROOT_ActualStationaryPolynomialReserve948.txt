@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryPolynomialReserve948.polynomial_reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPolynomialReserve948.weighted_polynomial_reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

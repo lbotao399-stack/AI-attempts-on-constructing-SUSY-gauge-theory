@@ -1,0 +1,8 @@
+'XuGap.actualCombinedSourceRoster_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_expr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_exprDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCombinedSourceRoster_dense' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPNativePath948.ap_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativePath948.ap_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativePath948.ap_physical_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativePath948.apU_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPNativePath948.ap_concat_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

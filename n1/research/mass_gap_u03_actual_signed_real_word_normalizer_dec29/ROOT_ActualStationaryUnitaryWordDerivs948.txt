@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryUnitaryWordDerivs948.word_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryUnitaryWordDerivs948.first_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryUnitaryWordDerivs948.second_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryUnitaryWordDerivs948.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

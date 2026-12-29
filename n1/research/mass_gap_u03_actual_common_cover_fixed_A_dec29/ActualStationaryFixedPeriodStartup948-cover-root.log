@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryFixedPeriodStartup948.actual_fixed_A_with_startup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

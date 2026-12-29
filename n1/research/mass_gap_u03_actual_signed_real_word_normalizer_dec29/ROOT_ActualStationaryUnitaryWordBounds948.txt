@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryUnitaryWordBounds948.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryUnitaryWordBounds948.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryUnitaryWordBounds948.third_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

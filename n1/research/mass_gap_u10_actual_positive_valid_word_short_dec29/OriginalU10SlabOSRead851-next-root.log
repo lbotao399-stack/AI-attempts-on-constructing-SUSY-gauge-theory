@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.originalU10SlabOSForward851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10SlabOSBack851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10SlabOSPair851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10SlabOSTwo851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10SlabOSFour851' depends on axioms: [propext, Classical.choice, Quot.sound]

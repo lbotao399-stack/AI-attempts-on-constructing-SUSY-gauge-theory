@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryAPPhysicalKernel948.ap_reflected_curved_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPPhysicalReality948.nativeCut_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPPhysicalReality948.nativeCut_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPPhysicalReality948.ap_physical_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

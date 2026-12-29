@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryAPReflectionCut948.val_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReflectionCut948.wind_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPReflectionCut948.apSign_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -42,7 +42,7 @@ python3 -I -B -W error -u "$d/verify.py" --lean "$lean" \
 sha256sum "$d/sources.json" "$scratch/proofs/reports/PublicCheck.log"
 ```
 
-Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 2131 new public names again in one file importing only `D4Bridge.GeneratedThreshold`.
+Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit axiom reports, allowing `propext`, `Classical.choice` and `Quot.sound`. It then checks the 2194 new public names again in one file importing only `D4Bridge.DiagonalThreshold`.
 
 | Layer | Modules | Distinct audited names |
 | --- | ---: | ---: |
@@ -53,14 +53,14 @@ Every source is rebuilt with `-j1 --trust=0`. The verifier accepts only explicit
 | Published spectator and energy inputs | 15 | 38 |
 | Published physical terminal inputs | 46 | 117 |
 | Published tagged sector inputs | 24 | 84 |
-| This supplement | 655 | 2131 |
-| Total | 2,490 | 8,790 |
+| This supplement | 676 | 2194 |
+| Total | 2,511 | 8,853 |
 
-The new names comprise 1623 theorems and 508 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
+The new names comprise 1672 theorems and 522 definitions. The second check is excluded from the total. The clean run reported zero diagnostics. These SHA-256 values identify the inputs and the single-import report.
 
 ```text
-fb3b19ac422e263d9f3559678f6044653aa8c00c58be1da8fa7c4b1937badefb  sources.json
-b44413a55485a6fc031cdfbe6658dc933e3687ec1369e38dc35f1de8867e89e0  proofs/reports/PublicCheck.log
+9d24cc6d84af8feb0f5648db6def2e361685c8ca92bce0ecd7245ccaf411f5d9  sources.json
+e13790ca58d0bb267d735d3bceb2ae2d49b7e54f5f4864ee4048788344485106  proofs/reports/PublicCheck.log
 ```
 
-A second local check compared the returned logs and the staged bytes with every locked source and checked the same 2131 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.
+A second local check compared the returned logs and the staged bytes with every locked source and checked the same 2194 reports against the per-module records. Mathematical review of the interface to the physical theory is separate.

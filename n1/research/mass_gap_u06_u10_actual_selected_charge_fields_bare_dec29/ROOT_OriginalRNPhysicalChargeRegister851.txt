@@ -1,0 +1,5 @@
+'XuGap.originalRNPhysicalChargeCol_bound851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalChargeCol_right851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalChargeCol_diag851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalChargeRegister851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalChargeRegister_act851' depends on axioms: [propext, Classical.choice, Quot.sound]

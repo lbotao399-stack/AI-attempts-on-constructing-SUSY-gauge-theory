@@ -1556,7 +1556,7 @@ SPIN_CODE_REVIEW = {'path': 'n1/milestones/overlap_spin_implementation_review_1_
 # Successors are explicitly admitted; files or arbitrary ledger versions do not
 # automatically become executable scoring stages. Each listed stage is bound to
 # a reviewed manifest and its receipt by the incremental engine.
-INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0', '1.24.0', '1.25.0', '1.26.0', '1.27.0', '1.28.0', '1.29.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0', '1.35.0', '1.36.0')
+INCREMENTAL_GRADE_MAPS = ('1.14.0', '1.15.0', '1.16.0', '1.17.0', '1.18.0', '1.19.0', '1.20.0', '1.21.0', '1.22.0', '1.23.0', '1.24.0', '1.25.0', '1.26.0', '1.27.0', '1.28.0', '1.29.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0', '1.35.0', '1.36.0', '1.37.0', '1.38.0')
 LIVE_MAPS = ('1.11.0', '1.12.0', '1.13.0', *INCREMENTAL_GRADE_MAPS)
 
 
@@ -1566,7 +1566,7 @@ def is_incremental_grade_map(version):
 
 def is_completion_map(version):
     """Explicitly authorized completions of existing atomic gates."""
-    return version in {'1.20.0', '1.21.0', '1.22.0', '1.24.0', '1.29.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0'}
+    return version in {'1.20.0', '1.21.0', '1.22.0', '1.24.0', '1.29.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0', '1.37.0', '1.38.0'}
 
 
 def is_successor_version(version):
@@ -2742,7 +2742,11 @@ def render_catalog(ledger, result):
                        '[Independent overlap route and baseline](overlap_route_1_6.md)')
         elif is_incremental_grade_map(ledger['map_version']):
             proposal = transition_plan(ledger['map_version'])
-            if ledger['map_version'] == '1.36.0':
+            if ledger['map_version'] == '1.38.0':
+                suffix = '. E12.2 completes on its unchanged original full degree-prescribed generator scope; all other statuses unchanged.'
+            elif ledger['map_version'] == '1.37.0':
+                suffix = '. E08.2 and E10.2 complete on unchanged original criteria; all other statuses unchanged.'
+            elif ledger['map_version'] == '1.36.0':
                 suffix = '. D01.2 advances from 1/2 to 3/4 on its unchanged criterion, full completion held. No completed-weight or status change.'
             elif ledger['map_version'] == '1.35.0':
                 suffix = '. E15.2 and E16.2 complete at unchanged original scope; E07.2 advances to 3/4, full completion held.'
@@ -2783,6 +2787,10 @@ def render_catalog(ledger, result):
                 suffix = ('. One independently reviewed F02 completion; all other statuses and criteria unchanged.'
                           if is_completion_map(ledger['map_version']) else '. No completed-weight or status change.')
             out[-2] = ' · '.join(transition_links(proposal)) + suffix
+            if ledger['map_version'] == '1.38.0':
+                out += ['**Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. E12 is also now atomically complete on adjoint overlap.', '']
+            elif ledger['map_version'] == '1.37.0':
+                out += ['**Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. E08 and E10 are also now atomically complete on adjoint overlap.', '']
             if ledger['map_version'] in {'1.35.0', '1.36.0'}:
                 out += ['**Reading refined parents:** Aggregate statuses and parent prose remain frozen; consult atomic leaves for current closure and credit. On adjoint overlap every atomic leaf of D03, D04, D06, D07, D10, E13, E14, E15 and E16 is complete at its stated scope.', '']
             if ledger['map_version'] == '1.34.0':
@@ -2999,6 +3007,9 @@ def transition_links(proposal):
     new_dir = version.replace('.', '_')
     links = [f'[Frozen map {predecessor}](history/map_{old_dir}/assessment.json)',
              f'[Decision plan](grade_transitions/map_{new_dir}.json)']
+    if version in {"1.37.0", "1.38.0"}:
+        links.extend("[Cross-family signed issue comment](" + d["review_receipt"]["url"] + ")" for d in proposal["decisions"])
+        return links
     if version in {"1.35.0", "1.36.0"}:
         links.extend("[Signed third-family issue comment](" + d["review_receipt"]["url"] + ")" for d in proposal["decisions"])
         return links
@@ -3043,7 +3054,7 @@ def render_incremental_grade_section(ledger, result, names):
     if is_completion_map(ledger['map_version']):
         heading = ('**Independent completion review on the unchanged ' +
                    ' and '.join(d['atom'] for d in proposal['decisions']) + ' criteria**'
-                   if ledger['map_version'] in {'1.21.0', '1.22.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0'} else
+                   if ledger['map_version'] in {'1.21.0', '1.22.0', '1.30.0', '1.31.0', '1.32.0', '1.33.0', '1.34.0', '1.37.0', '1.38.0'} else
                    '**Independent completion review on the unchanged F10 criterion**'
                    if ledger['map_version'] == '1.24.0' else
                    '**Independent completion review on the unchanged F09 criterion**'
@@ -3439,7 +3450,11 @@ def render_readme(ledger, result):
                 parents = [k for k, n in nodes.items() if 'credit_parts' in n
                            and n['routes']['adjoint_overlap']['status'] != 'complete']
                 parents = 'On the adjoint overlap route the split parents ' + ', '.join(parents[:-1]) + ' and ' + parents[-1]
-            if ledger['map_version'] in {'1.35.0', '1.36.0'}:
+            if ledger['map_version'] == '1.38.0':
+                banner += ['', parents + ' retain frozen historical aggregate statuses. Consult atomic leaves for current closure and credit: D03, D04, D06, D07, D10, E08, E10, E12, E13, E14, E15 and E16 now have all atomic leaves complete at stated scope.', '']
+            elif ledger['map_version'] == '1.37.0':
+                banner += ['', parents + ' retain frozen historical aggregate statuses. Consult atomic leaves for current closure and credit: D03, D04, D06, D07, D10, E08, E10, E13, E14, E15 and E16 now have all atomic leaves complete at stated scope.', '']
+            elif ledger['map_version'] in {'1.35.0', '1.36.0'}:
                 banner += ['', parents + ' retain frozen historical aggregate statuses. Consult their atomic leaves for current closure and credit: D03, D04, D06, D07, D10, E13, E14, E15 and E16 now have all atomic leaves complete at stated scope. Historical updates remain unchanged.', '']
             elif ledger['map_version'] == '1.34.0':
                 banner += ['', parents + ' retain frozen historical aggregate statuses. Consult their atomic leaves for current closure and credit: D03, D04, D06, D07, D10, E13 and E14 now have all atomic leaves complete at stated scope. Historical updates remain unchanged.', '']

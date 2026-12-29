@@ -1,0 +1,48 @@
+PASS MeasuredEquations: 33 input blobs and 86 local links at 7cd726ab447f4ef39901bc5cffaf90ec8b1dca33
+PASS Physical: 23 input blobs and 44 local links at 84ba13b79b2f901164ba740e9472fea9ccf2feb3
+{'quadratic contact': 6, 'raw integral': 48, 'conjugation on basis': 576, 'unmeasured equation': 576, 'integrated measured equation': 576, 'iterated generators': 30, 'weak transposition': 30, 'no free link derivative': 30, 'positive external degree': 30, 'separated primitive': 64, 'inverse transform': 64, 'all partial completions': 60}
+exact: symmetrized leading identity and 231 nonzero Laurent pivots
+SU(2): 18 two-link checks, max relative error 9.01e-11
+PASS 12288 integer two-link identities and 18096 independent-site checks. Max leading relative error at radius 65536 5.432e-06
+PASS 5376 seam reads rejected, 1536 reconstructed translations, 192 old-site dependencies witnessed
+formal exponential inverse: 6
+literal minus full generator: 36
+two-block physical exponential: 36
+weak contact on full output: 36
+root equation before averaging: 36
+secondary equation and both subtraction signs: 36
+nonzero two-block corrections: 1
+nonzero repeated force derivatives: 1
+nonzero action on output: 1
+direct polarized signs: 480
+all contact forests: 480
+nested signs: 3520
+two odd labels, encoded: 8
+negative control, unconverted: 8
+one face density: 225
+total derivative order: 225
+same-face quotient vs. power series: 48
+isolated jet: 1855
+field vector: 525
+numerical coefficient: 525
+PASS 8088 finite checks
+PASS: 1843 checks
+  input blob                                    6
+  gauge contact at fixed pairs                  40
+  gluino contact at fixed pairs                 160
+  gluino contact meets unpaired labels only     160
+  two gluino contacts have no joint term        160
+  joint contact of a gauge and a gluino root    240
+  a transport hit leaves a joint contact at the label 84
+  matchings give the whole coefficient          6
+  cut test vanishes on a short contact          300
+  difference of the two rules                   300
+  remainder is the Taylor tail                  300
+  Taylor order beats the absolute cost          87
+MeasuredWard: 10 declarations
+MeasuredBlocks: 4 declarations
+MeasuredSubsets: 8 declarations
+MeasuredInverse: 5 declarations
+MeasuredForest: 8 declarations
+MeasuredBounds: 5 declarations
+PASS 6 modules, 40 public reports, standard axioms only

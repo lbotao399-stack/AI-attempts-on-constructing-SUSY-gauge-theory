@@ -1,0 +1,4 @@
+Try this: ring_nf
+'XuGap.ActualStationaryRealNormalizer948.actual_normalizer_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

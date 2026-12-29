@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.actualOriginalCatalogueWord_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualOriginalCatalogueWordRoster_encode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.actualOriginalCatalogueWordRoster_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

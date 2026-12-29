@@ -1,0 +1,2 @@
+'XuGap.actualShortPartitionProductBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualShortPartitionResid' depends on axioms: [propext, Classical.choice, Quot.sound]

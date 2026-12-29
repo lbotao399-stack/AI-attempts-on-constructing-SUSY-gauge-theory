@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryAPRootedRow948.phaseDelta_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPRootedRow948.phaseDelta_tsum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPRootedRow948.phaseDelta_row_col' depends on axioms: [propext, Classical.choice, Quot.sound]

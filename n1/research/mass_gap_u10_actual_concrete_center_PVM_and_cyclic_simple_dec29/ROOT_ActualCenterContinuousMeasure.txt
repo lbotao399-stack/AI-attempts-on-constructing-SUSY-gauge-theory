@@ -1,0 +1,2 @@
+'XuGap.actualCenterPositiveFunctional_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCenterScalarMeasure_read' depends on axioms: [propext, Classical.choice, Quot.sound]

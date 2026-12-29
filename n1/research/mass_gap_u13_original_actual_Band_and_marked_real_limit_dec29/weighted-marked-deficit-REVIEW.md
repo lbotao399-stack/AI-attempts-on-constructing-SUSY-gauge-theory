@@ -1,0 +1,3 @@
+Independent B7 narrow ACCEPT (exact source message): Same actual f,w,E μ integrable, AE f≥w/32−E, integrated E≤(∫w)/64 implies ∫f≥(∫w)/64≥m/64, actual real limit preserves closed bound. Does not infer positivity from error sign alone; actual joint weighted defect and same compensated baseline/source remain binding.
+
+Source map also includes conditional actual original vacuum counterpart TwistSeries.vacuum_part_gap accepts actual Band/FlatControl/Reading and any finite regular P_j, no fixed finite ConnectedRows; actual normalized original read/regular source and common physical scalar remain named. No gate/score.

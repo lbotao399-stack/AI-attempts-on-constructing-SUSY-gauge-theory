@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryOriginalSignedTaylor948.word_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryOriginalSignedTaylor948.original_path_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

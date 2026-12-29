@@ -1,0 +1,2 @@
+'XuGap.originalMarkedWeightedLower944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMarkedWeightedLimit944' depends on axioms: [propext, Classical.choice, Quot.sound]

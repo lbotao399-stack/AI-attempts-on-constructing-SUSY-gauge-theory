@@ -1,0 +1,4 @@
+'XuGap.ActualStationarySqrtNormalizer948.normalizer_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySqrtNormalizer948.actual_sqrt_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

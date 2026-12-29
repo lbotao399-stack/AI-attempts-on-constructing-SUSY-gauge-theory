@@ -1,0 +1,2 @@
+'XuGap.actualOriginalShortOddTwo_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalShortOddFour_error' depends on axioms: [propext, Classical.choice, Quot.sound]

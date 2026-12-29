@@ -1,0 +1,295 @@
+{
+  "scope": "Original actual U10 fixed valid positive slab and selected odd source, no grade; no obsolete all-L raw state assumption. All listed strict ordinary reports only. Source analytic Short(9)/actual raw source, prior U05/U06/U10 selected carrier remain binding.",
+  "modules": [
+    {
+      "module": "OriginalU10SlabOSRead851",
+      "source_sha256": "732c38378b84e8c47b3f7079791e57bc384add80518121d2970a84b65d2f0496",
+      "log_sha256": "9617e8881b4bc727da8cb7c2c5a54fc68b0bd0a08e1dd260d0a9d89285f17944",
+      "reports": 5,
+      "imports": [
+        "XuGap.OriginalU06RawSlabColumn851",
+        "XuGap.ActualCommonRNBoundedSlabHeat"
+      ]
+    },
+    {
+      "module": "OriginalU10ShortError851",
+      "source_sha256": "171623ba053af2b3b281169c1f142adda020053a4f0bc6b20a3f1acaed13298b",
+      "log_sha256": "68e6bb363f6edac64c775569510a4209acb062ab0cf67d92db277976bf3912e7",
+      "reports": 3,
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Topology.Algebra.Order.Field"
+      ]
+    },
+    {
+      "module": "OriginalU10ShortSlabGeometry851",
+      "source_sha256": "819c570275427ff441e45351df55e778416eadb7ebc82f94fa59ee367695cc33",
+      "log_sha256": "0e4e978db9e7e8aadcfc6f8859861154c2413897cb08eb5951ce8d8e42f701e7",
+      "reports": 2,
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FinCases"
+      ]
+    },
+    {
+      "module": "OriginalU10ShortSlabWord851",
+      "source_sha256": "02388c81dfd0b7a1af33ed7881a068f8daa51ca8536a5e993d0fc86c5ff83937",
+      "log_sha256": "2a1d8953245ef81f0381b9fa2abba1759a3c396df64be46e5eafa06dc2a3cda2",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalU10ShortSlabGeometry851"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabPhysicalRead851",
+      "source_sha256": "cca0d9ef83e5c69bc2101c60e6e839b5c171321bc7a54af559cf84c87e621944",
+      "log_sha256": "7c5c974a3e1890182833f1e0071470dc988bc0d1d4c6aac3fecc14292ccf6517",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalU06HeatRestore851",
+        "XuGap.ActualCommonRNBoundedSlabHeat"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeParticleSpectrum851",
+      "source_sha256": "35f409c5e1ac93930c8045aa5b7f4d77cf368374cd732eb4348953fc5fe5eeed",
+      "log_sha256": "1a42813d50f15131c4f5f22d8e94fa5f7c28fab969b3db02bcb44e62f5c0c3a3",
+      "reports": 3,
+      "imports": [
+        "XuGap.JointSpectrum",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Measure.WithDensity"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeRankOne851",
+      "source_sha256": "d1f3909a2f3007d5805d6ccf5863e9f7efbf0ee588eae98b6815972bec98af4f",
+      "log_sha256": "7ba09a096217f88087498a993762068e97955ea688e4e002f84b9ab4500effb4",
+      "reports": 5,
+      "imports": [
+        "XuGap.OriginalU10FreeParticleSpectrum851"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeFockSNAG851",
+      "source_sha256": "3f1af6fed009bcd5d8bb5c056a25e79141620fb9ee7fd92ca32b00f7818319ba",
+      "log_sha256": "698b1dc7ec8e46a18fdf87b29a372239777e719aab43c7602ec17ae522b93c20",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10FreeParticleSpectrum851",
+        "XuGap.OriginalU05SameSNAGMeasure851"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeFockOddSlab851",
+      "source_sha256": "af586056a17d88fd2e458c0affd76de0c764a46944e5f569acf2ebf427e7a515",
+      "log_sha256": "b970d334c07e3180b2f088c91ebeb3568d982422700d64f77debe82dd6fb49bf",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10FreeFockSNAG851",
+        "XuGap.OriginalU10FreeRankOne851",
+        "XuGap.ActualCommonRNFreeOddSlab"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabIntegral851",
+      "source_sha256": "51929eed245fc83e118d7212225db077fca0c5f66ba8b38f6e0ca1a03f0ba67a",
+      "log_sha256": "99bbbc129f0612d4a324988ddaa3d523f46d8f180f7deb5c6a1bfd1fdb2f3043",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10SlabPhysicalRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabHeatStrong851",
+      "source_sha256": "65be494045bbfbf0b98aebf154aa8704af0cc4c1b5abfff55a6742f8dee7c71c",
+      "log_sha256": "162d30abb90c2902d04bc0898d8b57c208ded65a81440771ee27c0774c1fd256",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU06RationalHeatFamily851",
+        "XuGap.OriginalU10SlabPhysicalRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabKernelCont851",
+      "source_sha256": "b37df41075d4caa6cf2c078f94a413702ef0f169f6dbd4cc0360c2330b58273b",
+      "log_sha256": "da88aab6f61c2c77a439b02acd7b0e23d4bfbbe971e54faff9146c65c9e63d25",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU10SlabHeatStrong851"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabPhysicalIntegral851",
+      "source_sha256": "8562342dc5e9b6898b1d21e981f4b08bbfec7c2681567f6a7c718e8831edfef1",
+      "log_sha256": "8fcfcdc57024bd0a1c4fa7c4ed1de7aa3afc26e2360efa9988573999d9d49fac",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU10SlabKernelCont851",
+        "XuGap.OriginalU10SlabIntegral851"
+      ]
+    },
+    {
+      "module": "OriginalU10SlabAdjointPair851",
+      "source_sha256": "b7a810fd857b0a621b455cfbf27b0ae49eac182244162d71c6f48cf4ce8fc979",
+      "log_sha256": "bd990de00196154f7ab73aa1092ae461cd10275e827110057244396c52f53d66",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU06PhysicalHeatAdjointSource851",
+        "XuGap.OriginalU10SlabPhysicalRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10RawAdjointFromBack851",
+      "source_sha256": "d8ee5baaad2e6ce5eafecb5823fbe908a671dba7ad0fd0af5df95887934f4bcd",
+      "log_sha256": "e68e246b776d85f35fd89b13e02646a976f0223501211a4c3df5de7ea9937004",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10SlabOSRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10FixedSlabProfile851",
+      "source_sha256": "d09f57f7a632b2d59e7f86ce47e073e9f26f2d07ee5795b2e0e89baa55e22e45",
+      "log_sha256": "3dba55f460edd95cbc505932cf0669e94b75b5f645c0100583737a919b6592db",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10SlabPhysicalIntegral851"
+      ]
+    },
+    {
+      "module": "OriginalU10FixedSlabBack851",
+      "source_sha256": "970667974ad990c1983ee1296665e6b189254fd7a354a13dd603358b8ba653b2",
+      "log_sha256": "a7ba6a8e8328eb0005e29a13b6530bad44393612d29376acb99a5499aeaca8c9",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10SlabAdjointPair851",
+        "XuGap.OriginalU10FixedSlabProfile851"
+      ]
+    },
+    {
+      "module": "OriginalU10FixedSlabRaw851",
+      "source_sha256": "2dd44fda02c987450c7095cc2a96beb517bc3d597a9c4bc9b947e1e338f93245",
+      "log_sha256": "6e5e4414232932f59daedab84f824eac88ada8d0568575b7d1bbcba0aef534e9",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10FixedSlabBack851",
+        "XuGap.OriginalU10RawAdjointFromBack851"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeBumpMargin851",
+      "source_sha256": "583e7776e6475a9c085f8fb66ae735eafbbc27ffe24a45973e38105d17a7d73d",
+      "log_sha256": "8508a0d2378bf96a797207b9f9013b261cb4e8677d3844c6eb0b88ea9025fef2",
+      "reports": 1,
+      "imports": [
+        "XuGap.ActualCommonRNFreeOddSlab"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeBumpDilation851",
+      "source_sha256": "320355391012c2850604498666cadcbf4e6881cad821cdfe7490627750740c1a",
+      "log_sha256": "85e3a45dde5faeca0f3de07fb50529f73e8e61005ad70a3a48b2b0ffdd99babd",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalU10FreeBumpMargin851"
+      ]
+    },
+    {
+      "module": "OriginalU10ActualSlabProfile851",
+      "source_sha256": "781cca7e11a91e63a9ca50f0954482d82145b66531b3b45a8237cfa91fe52a23",
+      "log_sha256": "4d8d2c95b925ee681fcf60020c97cf6df5f2a6d854dc8f188bd5d52dfcbccc2a",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalU10FreeBumpDilation851",
+        "XuGap.OriginalU10FixedSlabBack851"
+      ]
+    },
+    {
+      "module": "OriginalU10ShortValidRead851",
+      "source_sha256": "ea82269f8f639b89894799f4d2ff1e6b32daf576c89b2392d6cca4dccd643802",
+      "log_sha256": "bd031d2b50e1d4e7efc86e0121fee1b24075dc66161dc334f653cdf33d86c99f",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU10SlabOSRead851",
+        "XuGap.OriginalU10ShortSlabWord851"
+      ]
+    },
+    {
+      "module": "OriginalU10FreeShortValidProfile851",
+      "source_sha256": "202bf5393321624257417b0704fa47443c32eb43920223664cca11e191574a77",
+      "log_sha256": "d7c5839e818583e1f802900acae443981b06ad6bc399f3b0731a89e9904b92b6",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalU10FreeFockOddSlab851",
+        "XuGap.OriginalU10ShortValidRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10ValidWordSyntax851",
+      "source_sha256": "af8707d3ed5332bbc66132f55bb94bfdee5864506a79759e063eeb9f6ab7ffe2",
+      "log_sha256": "30e89fd71a2a257644568f7d7a70045014325ed3b6e7d1649217d8f135ae8547",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalU10ShortValidRead851",
+        "Mathlib.LinearAlgebra.Finsupp.LinearCombination"
+      ]
+    },
+    {
+      "module": "OriginalU10ValidWordGeometry851",
+      "source_sha256": "874e87444962410d9c999388565660377c97ebefc3c76f498c260d757398ea41",
+      "log_sha256": "3717388599774b995c19367eed2e78bd150dbc0dd3e9e63322deb5e6dd839669",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalU10ValidWordSyntax851"
+      ]
+    },
+    {
+      "module": "OriginalU10ValidWordRead851",
+      "source_sha256": "ad42ccc7e9767f883e8b00398860197a3f96828646103a27f3754f7c9e531db9",
+      "log_sha256": "bd9d6c65cd184f0c4b2190191a180d36750b81cc27e70e4b479cecd76a797fb2",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalU10ValidWordSyntax851",
+        "Mathlib.LinearAlgebra.Finsupp.LinearCombination"
+      ]
+    },
+    {
+      "module": "OriginalU10ValidLinearRead851",
+      "source_sha256": "ab4c7ea0334b73b37d267a26c7c18f2301327d6590a6db827c9283f238c52c28",
+      "log_sha256": "4a81fbf520f0f7440c6d82b74160452ec422794a9218df8cfd0e284f0c182945",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalU10ValidWordRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10ValidWeakRead851",
+      "source_sha256": "9bb8ad537a571c53860f927af8dd888548065adb06f8a6c6c3fbd501eb544509",
+      "log_sha256": "8182f85b4fc6ad660a0eca95c8180b818a055c04c23ecd59bc44ba87993652a9",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU10ValidLinearRead851"
+      ]
+    },
+    {
+      "module": "OriginalU10PhysicalShortLabels851",
+      "source_sha256": "b69c2e379a78b706a0c26d19c93ad031a629c872b7d1b04aa95d344b98c5f00a",
+      "log_sha256": "9a2ccfcecf70c789b1a4c1a7dadb159e4553d0f0d197309b254f92fa2184dd34",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalU10ActualSlabProfile851",
+        "XuGap.OriginalU10ValidWordSyntax851"
+      ]
+    }
+  ],
+  "old_generic_not_adopted": [
+    "OriginalU10ShortSlabSource851",
+    "OriginalU10FreeSlabWordRead851",
+    "OriginalU10FreeShortSameProfile851",
+    "OriginalU10RawWordSyntax851"
+  ],
+  "total_reports": 68
+}

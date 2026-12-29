@@ -1,0 +1,688 @@
+[
+  {
+    "module": "ActualCommonRNFreeHeatLongTime",
+    "source_sha256": "5979098c652795f52350fce713ebe689a68a7b7e544a8afe861ccabd59aea5c3",
+    "root_log_sha256": "ca0137cba510bbfec7cc12b7a7c16cb5bdde486bc6126548f6785cac137a3adb",
+    "reports": 2,
+    "root_log": "ActualCommonRNFreeHeatLongTime-next-root.log"
+  },
+  {
+    "module": "ActualCommonRNFreeOddProfile",
+    "source_sha256": "ec2b3e0ae4e98d52133e304367f8740ec2cd57602c2ba4e093cf678a30175f0d",
+    "root_log_sha256": "e92d7157acd9baa8ca8923a10cf00a82804c34d6f9694f3a9ccb6557ce22d09f",
+    "reports": 3,
+    "root_log": "ActualCommonRNFreeOddProfile-next-root.log"
+  },
+  {
+    "module": "ActualCommonRNPrimitiveRosterVacuumZero",
+    "source_sha256": "023d00f898270702126eaefef8a7c6cd9caf5a2c8651283e9090619cde07beec",
+    "root_log_sha256": "83779444416d74f1ceb286429d2864ca78e962ded4f61a33b7c9e64fd9b7b1cd",
+    "reports": 1,
+    "root_log": "ActualCommonRNPrimitiveRosterVacuumZero-next-root.log"
+  },
+  {
+    "module": "ActualCommonRNTrueGeneratedFromActualWordReads",
+    "source_sha256": "db6be6e255cd84c01d393dfd48f0fc7ba00d035f5b5b096472e5625c84aea77c",
+    "root_log_sha256": "b9f9c9be6d0c4ed194d1e416b25400cedeb1c0ece82cc657782a22b09a56c970",
+    "reports": 1,
+    "root_log": "ActualCommonRNTrueGeneratedFromActualWordReads-next-root.log"
+  },
+  {
+    "module": "ActualOriginalCompactLabelSpan",
+    "source_sha256": "668fa0481cea39cffaa91652dc6eea5e68334ee881fca517ae3eff7e289b4a35",
+    "root_log_sha256": "2b5b6325b225e545c4ac5760ccb8a2e6270567240b50894bbc4ce619ffcae3d1",
+    "reports": 1,
+    "root_log": "ActualOriginalCompactLabelSpan-next-root.log"
+  },
+  {
+    "module": "ActualOriginalOddShortCumulant",
+    "source_sha256": "b56afe5ff3c4bb720e8799f63e33cd1dbea06b3ca4c2596f14ad8d6156af814a",
+    "root_log_sha256": "5abd0b931ab4aad25a44b3fb4074db6590cdddad86e15c4d29933d5fdb355d90",
+    "reports": 1,
+    "root_log": "ActualOriginalOddShortCumulant-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalOddWickColor3",
+    "source_sha256": "317920f10b8f6ac18ad0e0bcb9d06dcbf0d153093e3148ab37e93626955265ea",
+    "root_log_sha256": "c9c60a22fe691d965996cbbf83ae57bcd5a1c5522069c226d62588e95e14f614",
+    "reports": 1,
+    "root_log": "ActualOriginalOddWickColor3-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalOddWickLineError",
+    "source_sha256": "39f2bc47408b312ad81fe5759f74dac6d02aadcf9f5c5cdf847522094d22c5f5",
+    "root_log_sha256": "e9e0a55d0159d6753fd7a4da7a61e31345f6f7be1aeafad7475c4ba158e78081",
+    "reports": 2,
+    "root_log": "ActualOriginalOddWickLineError-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalPhysicalGradeWitness",
+    "source_sha256": "e61c2900a20256877a8ed5ce7266b0919b828f31defc0dbdb5790abe137796de",
+    "root_log_sha256": "2917a47112ff7513e6281a0103d9259daa0e7705d07c29a9aca7c8ebac1441d0",
+    "reports": 1,
+    "root_log": "ActualOriginalPhysicalGradeWitness-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortBell4",
+    "source_sha256": "5d4a5e83cce4e497ef31278699925f7d1ce87423c08b72e520c34cc860b3f6b8",
+    "root_log_sha256": "c587cc552572d90fd217a7ff01145c51d6aa60e0be68b2898d5c487dbee13304",
+    "reports": 1,
+    "root_log": "ActualOriginalShortBell4-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortChessMaximum",
+    "source_sha256": "5a99b3bc13a9294a321f334ee3aeaf521ae735a96b04a80877be901960b5c59d",
+    "root_log_sha256": "86705692b5652da855307ffb675d977247e608847be074685d7333464422d155",
+    "reports": 1,
+    "root_log": "ActualOriginalShortChessMaximum-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortChessRun",
+    "source_sha256": "42d3880bfae0f2d57f96968c80f56927de4f58cf9204df1493d74b1fc8cb8122",
+    "root_log_sha256": "f0c231472ad3136dc7d62915289f0526c38c77110de98861584ca6b36b40c7df",
+    "reports": 2,
+    "root_log": "ActualOriginalShortChessRun-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortCoordinateGeom",
+    "source_sha256": "3953aff1cb57d16aed87ef490cef74cd55a9273aa0c79b011ddedfe840eb6313",
+    "root_log_sha256": "0f111d64d8311b3d5fca33c79abd1407cc8f281ac3571797abdde8768d1bb60e",
+    "reports": 1,
+    "root_log": "ActualOriginalShortCoordinateGeom-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortCurlLeading4",
+    "source_sha256": "4e8d599cd2dec723b4a5bc7eccf03fcccb11ae0bf169ab1c5e29a89f00a6686e",
+    "root_log_sha256": "5ad8f014590169cf9138696037241a773610f35ab33a8cd2b07ddcba253a82f1",
+    "reports": 1,
+    "root_log": "ActualOriginalShortCurlLeading4-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortCurlSymbolTelescoping",
+    "source_sha256": "70fc4dcd196d0068d1125b8e042f95a750dcf3920ba3da7d3a7a66b5546aca12",
+    "root_log_sha256": "52e30aff1ea758e7a405ebf1863229638bdbf47f16ff60fcfb6d4f74fe520fdf",
+    "reports": 3,
+    "root_log": "ActualOriginalShortCurlSymbolTelescoping-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortDegreeProduct",
+    "source_sha256": "a203ef1e233cbac6f47ff803787149c1bd8bacd3c758f55169e1f20dacb08824",
+    "root_log_sha256": "e719b562c4e57f4b83e4b713dbbae85d950982489ee20766c567f0c5b28f24e2",
+    "reports": 1,
+    "root_log": "ActualOriginalShortDegreeProduct-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortDegreeRescale",
+    "source_sha256": "35ba9339137e6ff5ee7a2f0dc47d740009dd91ee119dc6e85a20c688bee034d6",
+    "root_log_sha256": "515b5a394f7b794029503dfe9084d8d3b5d230fad1c60548cd21c7d44fca09ab",
+    "reports": 1,
+    "root_log": "ActualOriginalShortDegreeRescale-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortEndRate",
+    "source_sha256": "de177a10a541cc8e356b604301c671311e850572047762e297461e432416ad61",
+    "root_log_sha256": "b39b3a2c2ee0b683a9723157e57ea4260a40ddfd85c62f9f448029f1a7168bda",
+    "reports": 1,
+    "root_log": "ActualOriginalShortEndRate-next-root.log"
+  },
+  {
+    "module": "ActualOriginalShortFilledRecurrence",
+    "source_sha256": "c78452ed7a035d9fdb6874dcfb9bcb685715bfcb45b0d5d8308f6b380c5a5517",
+    "root_log_sha256": "9e3f7fad93317baa5ecc892fc3b6681b00158b5a369aafb4becaf3366b41b742",
+    "reports": 1,
+    "root_log": "ActualOriginalShortFilledRecurrence-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortFilledWeight",
+    "source_sha256": "37a31d6aec1d8c15c9a07b7a893870c6c1f9758b5dc1ec96e632d1f3141c1222",
+    "root_log_sha256": "4db5e0ba54227920438e1ddc512ef2033b7fe38ad83573e8c5ee28e3a036df61",
+    "reports": 1,
+    "root_log": "ActualOriginalShortFilledWeight-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortFlatPairComposition",
+    "source_sha256": "854be65b74f05e59a46f6e5ba6443cd77c3ccb66e812d87ddd0307ca9f5e3e41",
+    "root_log_sha256": "65eedaea1e476d994a5e8617045ce16d0fe051b5b3a2806b7c5d4ac034c10608",
+    "reports": 1,
+    "root_log": "ActualOriginalShortFlatPairComposition-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortHolonomyLogTail",
+    "source_sha256": "8de3db8e636434e35c32aee1d2a63eefa4ff839455e293a1475f4d0e3400ac62",
+    "root_log_sha256": "380db7470e9716df2df519e6449668d838df023c4712a0a0a08a6e49540ea0ec",
+    "reports": 1,
+    "root_log": "ActualOriginalShortHolonomyLogTail-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortHolonomyOneHit",
+    "source_sha256": "c79368f5813db50293bb90f7c85ef28e71ca92e0d0ce13381cb1cff6b34cb49e",
+    "root_log_sha256": "68c5814d5136ffe777d70e69d0b04611b03301160812b26e210d57135196a847",
+    "reports": 1,
+    "root_log": "ActualOriginalShortHolonomyOneHit-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortLabelCoordinate",
+    "source_sha256": "751e4ec56a1a0bc0d58ed2dee7449a1d4fe8816eaadfad316340d8b7195744da",
+    "root_log_sha256": "bd4a5b3c1bc48bde7631fec6e1035c5cac663b23c05a36077b578f8f3662eb42",
+    "reports": 1,
+    "root_log": "ActualOriginalShortLabelCoordinate-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortLogCoeff",
+    "source_sha256": "3a69b614370cf463c70a636faeda132c0b957a47cdfeecf401256304e8b12672",
+    "root_log_sha256": "e0380d4d5d9d732b9b1362c7e9e19ee406cc903b9b7422199c2c33ef230a3d8b",
+    "reports": 1,
+    "root_log": "ActualOriginalShortLogCoeff-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortPartitionDifference",
+    "source_sha256": "98d1b257a203eb92f12a3faa2401189976397b4f03e896438ab522fe455ad946",
+    "root_log_sha256": "844d37479eff7a4d79822b70c0e6175f762867ee0790ecf02030e74a6c5cdbb0",
+    "reports": 2,
+    "root_log": "ActualOriginalShortPartitionDifference-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortPlateauRate",
+    "source_sha256": "f6e67940b443ca1159f649ec504da4037f48d6bc359a0ded9228e844b155faed",
+    "root_log_sha256": "ad19bbb35dd9089660debefecb37c83231fb0635d129dc92b9554eeaefeab452",
+    "reports": 1,
+    "root_log": "ActualOriginalShortPlateauRate-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortRootTransport",
+    "source_sha256": "009266791815a8fd5478c6867cb948f30f4eb1fdbf340258d986cb21a8ac3c73",
+    "root_log_sha256": "87a5e6cb54e57f1a33622553b8542038959d9331f742b3b0e757769334ed03a5",
+    "reports": 1,
+    "root_log": "ActualOriginalShortRootTransport-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortUnitaryBound",
+    "source_sha256": "23ecd0bb066ff38b3ca00967adb2e0756867dcf8f73ca8bf37023ea3ad04afe5",
+    "root_log_sha256": "ee4073c376b8c67c117a048acf56a3efb8374b459a2dd60195f4ae045beb357d",
+    "reports": 1,
+    "root_log": "ActualOriginalShortUnitaryBound-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalWordGraphStep",
+    "source_sha256": "66237357bafb48eebc164cd306e1e813e185ad63a971f45c31c74f6db3aa01ce",
+    "root_log_sha256": "57ad15b580c81423131803044c21c8957a78f3fff49032e14a1e914ebe204b0c",
+    "reports": 1,
+    "root_log": "ActualOriginalWordGraphStep-next-root.log"
+  },
+  {
+    "module": "ActualOriginalWordRationalRoster",
+    "source_sha256": "79b5850b5538194428fbdf6e010849b5fb0e8a877464416d50a83b880456850f",
+    "root_log_sha256": "bcf61de2cdfdbac738cb786845d56aeed801c842ac9b54a645e5eb4058bb027b",
+    "reports": 3,
+    "root_log": "ActualOriginalWordRationalRoster-next-root.log"
+  },
+  {
+    "module": "ActualSelectedPositiveSameFiber",
+    "source_sha256": "a043538ff4d5a5633e389168e1e9618af376aa3146a787d36e3c6386d93d64a4",
+    "root_log_sha256": "403ed11cab7c75aa3ebe0ba1da722d7a5ffb6b7e70d216aafed364ca3711e467",
+    "reports": 1,
+    "root_log": "ActualSelectedPositiveSameFiber-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeParticleSpectrum851",
+    "source_sha256": "35f409c5e1ac93930c8045aa5b7f4d77cf368374cd732eb4348953fc5fe5eeed",
+    "root_log_sha256": "1a42813d50f15131c4f5f22d8e94fa5f7c28fab969b3db02bcb44e62f5c0c3a3",
+    "reports": 3,
+    "root_log": "OriginalU10FreeParticleSpectrum851-next-root.log"
+  },
+  {
+    "module": "OriginalU10ShortError851",
+    "source_sha256": "171623ba053af2b3b281169c1f142adda020053a4f0bc6b20a3f1acaed13298b",
+    "root_log_sha256": "68e6bb363f6edac64c775569510a4209acb062ab0cf67d92db277976bf3912e7",
+    "reports": 3,
+    "root_log": "OriginalU10ShortError851-next-root.log"
+  },
+  {
+    "module": "OriginalU10ShortSlabGeometry851",
+    "source_sha256": "819c570275427ff441e45351df55e778416eadb7ebc82f94fa59ee367695cc33",
+    "root_log_sha256": "0e4e978db9e7e8aadcfc6f8859861154c2413897cb08eb5951ce8d8e42f701e7",
+    "reports": 2,
+    "root_log": "OriginalU10ShortSlabGeometry851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabOSRead851",
+    "source_sha256": "732c38378b84e8c47b3f7079791e57bc384add80518121d2970a84b65d2f0496",
+    "root_log_sha256": "9617e8881b4bc727da8cb7c2c5a54fc68b0bd0a08e1dd260d0a9d89285f17944",
+    "reports": 5,
+    "root_log": "OriginalU10SlabOSRead851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabPhysicalRead851",
+    "source_sha256": "cca0d9ef83e5c69bc2101c60e6e839b5c171321bc7a54af559cf84c87e621944",
+    "root_log_sha256": "7c5c974a3e1890182833f1e0071470dc988bc0d1d4c6aac3fecc14292ccf6517",
+    "reports": 3,
+    "root_log": "OriginalU10SlabPhysicalRead851-next-root.log"
+  },
+  {
+    "module": "ActualCommonRNFreeOddKernel",
+    "source_sha256": "1f0b07c468fa7050f351138325519bbeb6471372c077cec046e1fe93880b9cd0",
+    "root_log_sha256": "76f658ac4acdead14f826dae92e74b608eb1530aeb613caafa74e64987a0f770",
+    "reports": 6,
+    "root_log": "ActualCommonRNFreeOddKernel-next-root.log"
+  },
+  {
+    "module": "ActualOriginalBasisWords",
+    "source_sha256": "96a47fbb4b563e7ba60b2b3b328bd836f1daf6550c5e17a555731277e7122ea0",
+    "root_log_sha256": "827083d33dbbfbe0505a16b6e9826427e01fda1913fb09329c04295ee8ab8915",
+    "reports": 3,
+    "root_log": "ActualOriginalBasisWords-next-root.log"
+  },
+  {
+    "module": "ActualOriginalCombinedVectorRoster",
+    "source_sha256": "8f4bc3d6b3c0a5093b7780bbe39182cfd04be921ff967f3b32989c98bf3726e1",
+    "root_log_sha256": "db97e5345dfa5a901ce7dae451cfe0fee615727e334247c68e58d56bcbda6548",
+    "reports": 8,
+    "root_log": "ActualOriginalCombinedVectorRoster-next-root.log"
+  },
+  {
+    "module": "ActualOriginalOddWickCross",
+    "source_sha256": "37f8e90c194e748f2f42a44829fd9e3726b4d2dfe0b0e54e9fbe5345622f3c23",
+    "root_log_sha256": "b6cb8002053b9b51af3c2e28ef7b9d7658854fa2948ad8ead4f28a057349c721",
+    "reports": 1,
+    "root_log": "ActualOriginalOddWickCross-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortConnectedExtraction",
+    "source_sha256": "8d0c4f95391fc6eb479bceac1e22363c3218f83639185683402efff8e565d637",
+    "root_log_sha256": "f15914de952db645bb0b044455f4626b91489038d4ecd4eaad0f151b598948fe",
+    "reports": 2,
+    "root_log": "ActualOriginalShortConnectedExtraction-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortDyadicTail",
+    "source_sha256": "36e4511317ef5a04c2ea6720d6ab729f0958e01a0804704d3c4f41ce78fbc75b",
+    "root_log_sha256": "7709024d9731248f723d20cf2faa63be91eef72f83d17638122230d1b669b120",
+    "reports": 2,
+    "root_log": "ActualOriginalShortDyadicTail-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortHolonomyLogRemainder",
+    "source_sha256": "fd2c5627ce741f1d3be64a7e9811faf9cf5848a7c689a797f7b98fb1b3cfa246",
+    "root_log_sha256": "22de85cdbaec3ab2da13d4c782366b26f9029708d990e041f00c996ea97496a3",
+    "reports": 1,
+    "root_log": "ActualOriginalShortHolonomyLogRemainder-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortLinkExpTail",
+    "source_sha256": "8b2b0640e63d690990a0cb98561a8ed2a174145e6f7ea77580f5beb066ce0226",
+    "root_log_sha256": "056cb995eb6aaba69d7fef8621bf2867e5b852fae4f7702dcc898e20972f39c2",
+    "reports": 1,
+    "root_log": "ActualOriginalShortLinkExpTail-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortOddReadError",
+    "source_sha256": "1a6255d414c8bbd9477ae026d98624ffdb2ff78c6f006fed7d474ce8f8415c1e",
+    "root_log_sha256": "0f201510275e5356ca1f695b8ac919e00b87fa63d2715da46c54ae051477f6fe",
+    "reports": 2,
+    "root_log": "ActualOriginalShortOddReadError-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortPlateauIterate",
+    "source_sha256": "70ab6a2bc85df0ccaebecfc54128508aecb5efe353746fd5b6e5afce62136257",
+    "root_log_sha256": "75d4e9f852d13a756bfd554978715a5e5ae2eeec7ea7bd581b4a40d880164f84",
+    "reports": 1,
+    "root_log": "ActualOriginalShortPlateauIterate-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortPlateauStep",
+    "source_sha256": "8c89bb889fe104a001b2510380abdce8f9577fd8f1e05fb01a919fc3e653da18",
+    "root_log_sha256": "0cdb5b7cc0fc7fb06c619b2a5dbd505db4397e1b62cc726cdc1a2d4341dd91d6",
+    "reports": 1,
+    "root_log": "ActualOriginalShortPlateauStep-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalSlabCenterRead",
+    "source_sha256": "7090ddc375721ea715cef79be1d1792bcf14f04fcb161e5e75d763cd00d901fb",
+    "root_log_sha256": "9a9b569641ebf334df74ce22f0d5b19308550072097db23e017240982e2b7453",
+    "reports": 1,
+    "root_log": "ActualOriginalSlabCenterRead-next-root.log"
+  },
+  {
+    "module": "ActualOriginalSlabGradeRead",
+    "source_sha256": "c0d189e0113051040e56026917798beff01883291a331e6188b6175b7a95ef10",
+    "root_log_sha256": "ffe3164353c9fb064580dacec34168709a5af982ac44df36e70b420d41f3a0dc",
+    "reports": 1,
+    "root_log": "ActualOriginalSlabGradeRead-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeFockSNAG851",
+    "source_sha256": "3f1af6fed009bcd5d8bb5c056a25e79141620fb9ee7fd92ca32b00f7818319ba",
+    "root_log_sha256": "698b1dc7ec8e46a18fdf87b29a372239777e719aab43c7602ec17ae522b93c20",
+    "reports": 1,
+    "root_log": "OriginalU10FreeFockSNAG851-next-root.log"
+  },
+  {
+    "module": "OriginalU10FreeRankOne851",
+    "source_sha256": "d1f3909a2f3007d5805d6ccf5863e9f7efbf0ee588eae98b6815972bec98af4f",
+    "root_log_sha256": "7ba09a096217f88087498a993762068e97955ea688e4e002f84b9ab4500effb4",
+    "reports": 5,
+    "root_log": "OriginalU10FreeRankOne851-next-root.log"
+  },
+  {
+    "module": "OriginalU10RawAdjointFromBack851",
+    "source_sha256": "d8ee5baaad2e6ce5eafecb5823fbe908a671dba7ad0fd0af5df95887934f4bcd",
+    "root_log_sha256": "e68e246b776d85f35fd89b13e02646a976f0223501211a4c3df5de7ea9937004",
+    "reports": 1,
+    "root_log": "OriginalU10RawAdjointFromBack851-next-root.log"
+  },
+  {
+    "module": "OriginalU10ShortSlabWord851",
+    "source_sha256": "02388c81dfd0b7a1af33ed7881a068f8daa51ca8536a5e993d0fc86c5ff83937",
+    "root_log_sha256": "2a1d8953245ef81f0381b9fa2abba1759a3c396df64be46e5eafa06dc2a3cda2",
+    "reports": 4,
+    "root_log": "OriginalU10ShortSlabWord851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabAdjointPair851",
+    "source_sha256": "b7a810fd857b0a621b455cfbf27b0ae49eac182244162d71c6f48cf4ce8fc979",
+    "root_log_sha256": "bd990de00196154f7ab73aa1092ae461cd10275e827110057244396c52f53d66",
+    "reports": 2,
+    "root_log": "OriginalU10SlabAdjointPair851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabHeatStrong851",
+    "source_sha256": "65be494045bbfbf0b98aebf154aa8704af0cc4c1b5abfff55a6742f8dee7c71c",
+    "root_log_sha256": "162d30abb90c2902d04bc0898d8b57c208ded65a81440771ee27c0774c1fd256",
+    "reports": 2,
+    "root_log": "OriginalU10SlabHeatStrong851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabIntegral851",
+    "source_sha256": "51929eed245fc83e118d7212225db077fca0c5f66ba8b38f6e0ca1a03f0ba67a",
+    "root_log_sha256": "99bbbc129f0612d4a324988ddaa3d523f46d8f180f7deb5c6a1bfd1fdb2f3043",
+    "reports": 1,
+    "root_log": "OriginalU10SlabIntegral851-next-root.log"
+  },
+  {
+    "module": "ActualCommonRNFreeOddSlab",
+    "source_sha256": "7271a736c38c2b6fa178447ff4a3ea40485f253d95d84a2f0287b8da4debccac",
+    "root_log_sha256": "16801a813461818623c7141f9848d0ee2d353dbfd36d0e951206eda637a0714a",
+    "reports": 1,
+    "root_log": "ActualCommonRNFreeOddSlab-next-root.log"
+  },
+  {
+    "module": "ActualOriginalBasisCatalogueWords",
+    "source_sha256": "c1431b34afa84350ce44bb6c9000c1973deb596bbff93a84295d9a4eb45b56cb",
+    "root_log_sha256": "00ba28a140fc7963e3404ce8fe74e54f25aa9b33d04cd454ca920a5e888924da",
+    "reports": 1,
+    "root_log": "ActualOriginalBasisCatalogueWords-next-root.log"
+  },
+  {
+    "module": "ActualOriginalShortFourWordLedger",
+    "source_sha256": "36c62e9d0521ad770f67b57e4564dc560b90256f9b5f8a3fd77b4c4937a00245",
+    "root_log_sha256": "7bcf6fb026ac51f154b6753b7ca5a80799e7e9624103ef94b3cac1498695027b",
+    "reports": 3,
+    "root_log": "ActualOriginalShortFourWordLedger-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortGoodPlaquette",
+    "source_sha256": "c7d2d1b303a47171d53a05306e4d6279db34938e2f4777a9914928beccae5a3e",
+    "root_log_sha256": "53d73f82c669f0db21ca2fca1c27cf2ba6db735ff9857c9eca23c655a28c88ed",
+    "reports": 1,
+    "root_log": "ActualOriginalShortGoodPlaquette-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortOddReadLimit",
+    "source_sha256": "603ce95ccb6658e0220d4da452761d5962ef3c3575579e604175f07ef055e10f",
+    "root_log_sha256": "bdd871aab03c305423b9aa3ac70d9c31f60be051a8f8f3436cae1467039f462f",
+    "reports": 2,
+    "root_log": "ActualOriginalShortOddReadLimit-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ShortValidRead851",
+    "source_sha256": "ea82269f8f639b89894799f4d2ff1e6b32daf576c89b2392d6cca4dccd643802",
+    "root_log_sha256": "bd031d2b50e1d4e7efc86e0121fee1b24075dc66161dc334f653cdf33d86c99f",
+    "reports": 2,
+    "root_log": "OriginalU10ShortValidRead851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10SlabKernelCont851",
+    "source_sha256": "b37df41075d4caa6cf2c078f94a413702ef0f169f6dbd4cc0360c2330b58273b",
+    "root_log_sha256": "da88aab6f61c2c77a439b02acd7b0e23d4bfbbe971e54faff9146c65c9e63d25",
+    "reports": 2,
+    "root_log": "OriginalU10SlabKernelCont851-next-root.log"
+  },
+  {
+    "module": "ActualOriginalCatalogueWordDense",
+    "source_sha256": "20434db796195f3cc0e484c6b40de8aaa0ff67b8569e4bf9182b1900d57bd066",
+    "root_log_sha256": "04ee558a72c9248b94b9ef34bf4d533d037c350afc5d7164b0452431221aa8de",
+    "reports": 3,
+    "root_log": "ActualOriginalCatalogueWordDense-next-root.log"
+  },
+  {
+    "module": "ActualOriginalShortOddSelectedValid",
+    "source_sha256": "23b0fcc50e99d869b500383a796a98d19314b19cdd209b2b6a2a92dcbe1394a0",
+    "root_log_sha256": "b4956ca5b2742f3251d563550cfb681226961e766c2d072f055208fd667e7772",
+    "reports": 1,
+    "root_log": "ActualOriginalShortOddSelectedValid-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeBumpMargin851",
+    "source_sha256": "583e7776e6475a9c085f8fb66ae735eafbbc27ffe24a45973e38105d17a7d73d",
+    "root_log_sha256": "8508a0d2378bf96a797207b9f9013b261cb4e8677d3844c6eb0b88ea9025fef2",
+    "reports": 1,
+    "root_log": "OriginalU10FreeBumpMargin851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeFockOddSlab851",
+    "source_sha256": "af586056a17d88fd2e458c0affd76de0c764a46944e5f569acf2ebf427e7a515",
+    "root_log_sha256": "b970d334c07e3180b2f088c91ebeb3568d982422700d64f77debe82dd6fb49bf",
+    "reports": 1,
+    "root_log": "OriginalU10FreeFockOddSlab851-next-root.log"
+  },
+  {
+    "module": "OriginalU10SlabPhysicalIntegral851",
+    "source_sha256": "8562342dc5e9b6898b1d21e981f4b08bbfec7c2681567f6a7c718e8831edfef1",
+    "root_log_sha256": "8fcfcdc57024bd0a1c4fa7c4ed1de7aa3afc26e2360efa9988573999d9d49fac",
+    "reports": 2,
+    "root_log": "OriginalU10SlabPhysicalIntegral851-next-root.log"
+  },
+  {
+    "module": "OriginalU10ValidWordSyntax851",
+    "source_sha256": "af8707d3ed5332bbc66132f55bb94bfdee5864506a79759e063eeb9f6ab7ffe2",
+    "root_log_sha256": "30e89fd71a2a257644568f7d7a70045014325ed3b6e7d1649217d8f135ae8547",
+    "reports": 3,
+    "root_log": "OriginalU10ValidWordSyntax851-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalCataloguePrefix",
+    "source_sha256": "5b2bf5cf173c7dfec9b7e601602a19cb1badcbba539d96895518d1ef3d4bd878",
+    "root_log_sha256": "49276f12a07a850a5ed73d9c9dbae7ed5fa51eba7614cd39f0ea9dcb8dd1d82f",
+    "reports": 5,
+    "root_log": "ActualOriginalCataloguePrefix-next-root.log"
+  },
+  {
+    "module": "OriginalU10FixedSlabProfile851",
+    "source_sha256": "d09f57f7a632b2d59e7f86ce47e073e9f26f2d07ee5795b2e0e89baa55e22e45",
+    "root_log_sha256": "3dba55f460edd95cbc505932cf0669e94b75b5f645c0100583737a919b6592db",
+    "reports": 1,
+    "root_log": "OriginalU10FixedSlabProfile851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeBumpDilation851",
+    "source_sha256": "320355391012c2850604498666cadcbf4e6881cad821cdfe7490627750740c1a",
+    "root_log_sha256": "85e3a45dde5faeca0f3de07fb50529f73e8e61005ad70a3a48b2b0ffdd99babd",
+    "reports": 3,
+    "root_log": "OriginalU10FreeBumpDilation851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FreeShortValidProfile851",
+    "source_sha256": "202bf5393321624257417b0704fa47443c32eb43920223664cca11e191574a77",
+    "root_log_sha256": "d7c5839e818583e1f802900acae443981b06ad6bc399f3b0731a89e9904b92b6",
+    "reports": 1,
+    "root_log": "OriginalU10FreeShortValidProfile851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidWordGeometry851",
+    "source_sha256": "874e87444962410d9c999388565660377c97ebefc3c76f498c260d757398ea41",
+    "root_log_sha256": "3717388599774b995c19367eed2e78bd150dbc0dd3e9e63322deb5e6dd839669",
+    "reports": 3,
+    "root_log": "OriginalU10ValidWordGeometry851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidWordRead851",
+    "source_sha256": "ad42ccc7e9767f883e8b00398860197a3f96828646103a27f3754f7c9e531db9",
+    "root_log_sha256": "bd9d6c65cd184f0c4b2190191a180d36750b81cc27e70e4b479cecd76a797fb2",
+    "reports": 3,
+    "root_log": "OriginalU10ValidWordRead851-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalCatalogueSelectedDense",
+    "source_sha256": "ebd35c33a134ea1791d3ce54913d00935ffce5e68268dd4f00f1df79cc2e324e",
+    "root_log_sha256": "86b0658d24ad1392fc3eb587517b799e9d3b3089ff06661da6bf9bc09cc1f5bc",
+    "reports": 1,
+    "root_log": "ActualOriginalCatalogueSelectedDense-next-root.log"
+  },
+  {
+    "module": "ActualOriginalFixedSlabCenter",
+    "source_sha256": "5c91d094bad8282b9b1fe8a766b6aea9548cf84a26318e0a40f67a57e2b821e0",
+    "root_log_sha256": "cebda438fe7d8e3f152ce0da7cdeddc43e4f5cbbcfb821f0b8a896ae667e9598",
+    "reports": 1,
+    "root_log": "ActualOriginalFixedSlabCenter-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalFixedSlabGrade",
+    "source_sha256": "df639401e879e70b0b050206867889a77427b8e867fdb354d70d23074ce05ec3",
+    "root_log_sha256": "3940e8e01b8301e2dd27893508609e7f8421a96b695c4c043fc600614a0ad4b3",
+    "reports": 1,
+    "root_log": "ActualOriginalFixedSlabGrade-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalPhysicalCatalogueWordReceiver",
+    "source_sha256": "09f4d881ae141a10685871c83757a8bdf8668ebec062dc8e175c42fa81aaaae6",
+    "root_log_sha256": "7dbe5e8a6292733367de66ee7a062b861cbcfbac4939dda2abce10349855639c",
+    "reports": 1,
+    "root_log": "ActualOriginalPhysicalCatalogueWordReceiver-next-root.log"
+  },
+  {
+    "module": "OriginalU10FixedSlabBack851",
+    "source_sha256": "970667974ad990c1983ee1296665e6b189254fd7a354a13dd603358b8ba653b2",
+    "root_log_sha256": "a7ba6a8e8328eb0005e29a13b6530bad44393612d29376acb99a5499aeaca8c9",
+    "reports": 1,
+    "root_log": "OriginalU10FixedSlabBack851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidLinearRead851",
+    "source_sha256": "ab4c7ea0334b73b37d267a26c7c18f2301327d6590a6db827c9283f238c52c28",
+    "root_log_sha256": "4a81fbf520f0f7440c6d82b74160452ec422794a9218df8cfd0e284f0c182945",
+    "reports": 4,
+    "root_log": "OriginalU10ValidLinearRead851-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalPhysicalCatalogueDense",
+    "source_sha256": "0b4b32d4598d332242c5459824d9470e53cc834c985909ef839d0c48a9f7ebae",
+    "root_log_sha256": "6f7a584fb3768b0663903367c5f12b06dc5f484467c18433ade5f31b7f0df8a0",
+    "reports": 1,
+    "root_log": "ActualOriginalPhysicalCatalogueDense-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ActualSlabProfile851",
+    "source_sha256": "781cca7e11a91e63a9ca50f0954482d82145b66531b3b45a8237cfa91fe52a23",
+    "root_log_sha256": "4d8d2c95b925ee681fcf60020c97cf6df5f2a6d854dc8f188bd5d52dfcbccc2a",
+    "reports": 4,
+    "root_log": "OriginalU10ActualSlabProfile851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10FixedSlabRaw851",
+    "source_sha256": "2dd44fda02c987450c7095cc2a96beb517bc3d597a9c4bc9b947e1e338f93245",
+    "root_log_sha256": "6e5e4414232932f59daedab84f824eac88ada8d0568575b7d1bbcba0aef534e9",
+    "reports": 1,
+    "root_log": "OriginalU10FixedSlabRaw851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidWeakRead851",
+    "source_sha256": "9bb8ad537a571c53860f927af8dd888548065adb06f8a6c6c3fbd501eb544509",
+    "root_log_sha256": "8182f85b4fc6ad660a0eca95c8180b818a055c04c23ecd59bc44ba87993652a9",
+    "reports": 2,
+    "root_log": "OriginalU10ValidWeakRead851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10PhysicalShortLabels851",
+    "source_sha256": "b69c2e379a78b706a0c26d19c93ad031a629c872b7d1b04aa95d344b98c5f00a",
+    "root_log_sha256": "9a2ccfcecf70c789b1a4c1a7dadb159e4553d0f0d197309b254f92fa2184dd34",
+    "reports": 2,
+    "root_log": "OriginalU10PhysicalShortLabels851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidSlabJoint851",
+    "source_sha256": "253eb198489df8ceb627e5ed7520a6632f5843fe62661bdfdc9200a0aef0ddb4",
+    "root_log_sha256": "e08fbf619ee07afc61b376dd9f2149959fe81ce198722e2601ab6eebc014dbb9",
+    "reports": 1,
+    "root_log": "OriginalU10ValidSlabJoint851-valid-root.log"
+  },
+  {
+    "module": "ActualOriginalShortOddSelectedJoint",
+    "source_sha256": "8bbd24c125b16c4e96728343c50106572090411c7960ad40b3a96012e794217b",
+    "root_log_sha256": "fbd5b11838fad118a7ed586d93ed1dcf30d1bf21043d6c3c8050050ef1d480d7",
+    "reports": 1,
+    "root_log": "ActualOriginalShortOddSelectedJoint-valid-root.log"
+  },
+  {
+    "module": "OriginalU10PhysicalValidChart851",
+    "source_sha256": "41a666e91e71292b787822ec1e323224bad983e9a13cfd8bfcd7ea8954105c8f",
+    "root_log_sha256": "3c3a9af08b3c31c6b96162b95ff128a220eb26e7177025d894c98b42d60bfa6d",
+    "reports": 2,
+    "root_log": "OriginalU10PhysicalValidChart851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10ValidPointDensity851",
+    "source_sha256": "573d3920fac13c658fb757df06dca3181c608388fe4fcca2822ee2c0d573c749",
+    "root_log_sha256": "b20b779063ad74bd070c4b32127070b3a0a14bc9ec98dc00405f1e6efc57db95",
+    "reports": 2,
+    "root_log": "OriginalU10ValidPointDensity851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10AdmittedProfile851",
+    "source_sha256": "bf211aae27cb83bbf7674c8c37ce8b565b2a7492109f5ab166163efe6f18d9e6",
+    "root_log_sha256": "f0555c8db22702b5165fbf080625e5be808a36d7d453b379c1db3355adc9fcbd",
+    "reports": 2,
+    "root_log": "OriginalU10AdmittedProfile851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10AdmittedValidChart851",
+    "source_sha256": "e7081ea3bef160f6f79942a5decccb4a9ad03faa6a9f52b4bfe1b5bd6a0f6731",
+    "root_log_sha256": "7ef5c9d67808ba0474a73aeef613754910c57409072251213706ecc959d74cab",
+    "reports": 2,
+    "root_log": "OriginalU10AdmittedValidChart851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10AdmittedPointBump851",
+    "source_sha256": "728fa45457da589abcde5d7201957d7bd95ac621b6f8e285f2e17d35db8d9f20",
+    "root_log_sha256": "2c35006faf353c42c9d0f2c7a95ec56bb3685150985173dbb802b3ce0031d7d5",
+    "reports": 2,
+    "root_log": "OriginalU10AdmittedPointBump851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10PointWordMargin851",
+    "source_sha256": "57148a3c114024f97bf8cbb243780a08cbdb49e77fceb356759c630acf35e1ae",
+    "root_log_sha256": "fb6512625bc97c7be3bafd8eeb8374759c2b838e990dc3df45e7d0295de21d27",
+    "reports": 2,
+    "root_log": "OriginalU10PointWordMargin851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10PointWordWeight851",
+    "source_sha256": "561cfd6f7432cd9c212b7bb75e3a301265042033e635d729a957ffa3a16d5c46",
+    "root_log_sha256": "fe56c74acf429921d64aca2bd5ec9c46333bc1d229f87df17a1b2ebcaba966a1",
+    "reports": 4,
+    "root_log": "OriginalU10PointWordWeight851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10PointWordIntegral851",
+    "source_sha256": "4f9683c48035a14d46329ce56659a4f5e8722df28cc3fe1548517d7de189f715",
+    "root_log_sha256": "cf6782751c201c98588ee3aeea63153bc0f8430aa45e31b119c68ee3ab4e3081",
+    "reports": 1,
+    "root_log": "OriginalU10PointWordIntegral851-valid-root.log"
+  },
+  {
+    "module": "OriginalU10OrderedPointDense851",
+    "source_sha256": "d1e0390f0135cb5254262a10e95c29b109f718e4362b27b7947e029c8e0572ce",
+    "root_log_sha256": "831a505ccd85173128cff62eb4e4e146f0f46853faa27ee54c35efd5da279fd8",
+    "reports": 3,
+    "root_log": "OriginalU10OrderedPointDense851-valid-root.log"
+  }
+]

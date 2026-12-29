@@ -1,0 +1,3 @@
+'XuGap.originalRNPhysicalSelectedChargeFamily_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalSelectedChargeFamily_laws851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalSelectedChargeFamily_grade851' depends on axioms: [propext, Classical.choice, Quot.sound]

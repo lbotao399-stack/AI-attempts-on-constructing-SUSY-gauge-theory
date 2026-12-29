@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryThreeRecovery948.radius_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryThreeRecovery948.triangular_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]

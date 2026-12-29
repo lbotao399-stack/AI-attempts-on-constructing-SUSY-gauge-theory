@@ -1,0 +1,25 @@
+  gluino row, raw order                         48
+  gauge row, raw order                          12
+  the ordering term alone does not vanish       12
+  Clifford relations                            16
+  charge matrix                                 2
+  gluino shift of a weight 3 bilinear           24
+  the shift has one letter                      24
+  the shift is not zero                         6
+  mass generator                                1
+  the shift keeps the chirality                 1
+  raising outputs                               15179
+  no lowering output without letters            15179
+  weight of the output of a bilinear            1
+  one letter and one clover                     1
+  homogeneous complement                        60
+  nested complements                            60
+  gluino block                                  200
+  gauge block                                   200
+  the total is unchanged                        200
+  no other change has the property              200
+  ordered sum of the six parts                  1802
+  marked blocks                                 26
+  number of pinned inputs                       1
+  pinned input                                  15
+PASS 33270 checks, 15 pinned inputs

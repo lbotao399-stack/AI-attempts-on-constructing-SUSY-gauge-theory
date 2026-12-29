@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU10NormalizedWordApprox851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10AdmittedWordDense851' depends on axioms: [propext, Classical.choice, Quot.sound]

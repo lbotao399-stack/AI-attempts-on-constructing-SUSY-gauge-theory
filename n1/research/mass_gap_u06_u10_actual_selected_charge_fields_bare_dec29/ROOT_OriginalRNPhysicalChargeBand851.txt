@@ -1,0 +1,6 @@
+'XuGap.originalRNPhysicalBandCut851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalBandCutSupport851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalQBandAction851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalBarBandAction851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalQCol_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNPhysicalBarCol_read851' depends on axioms: [propext, Classical.choice, Quot.sound]

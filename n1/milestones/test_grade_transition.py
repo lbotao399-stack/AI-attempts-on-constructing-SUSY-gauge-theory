@@ -375,6 +375,26 @@ APPROVED_STAGES["1.36.0"] = {
     "prior_grades": {(a, "adjoint_overlap"): F(3, 4) for a in ("E07.2", "E08.2", "E10.2", "E12.2")},
     "prior_score": F("97.75"), "score": F("98.15"), "completed": F("92.60"), "explicit_grades": 5,
 }
+APPROVED_STAGES["1.37.0"] = {
+    "predecessor": "1.36.0", "prior_ledger_blob": "f62c3c7925b783f643b7a0ab94b7e564773772ad",
+    "prior_assessment_blob": "8bc038ff4b5b3152e7cdd2a6a1390b6db8f379ac",
+    "prior_test_blob": "3b01f164cb7c0d916aa635a157a77fa38a1bcd46",
+    "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+    "decisions": {("E08.2", "adjoint_overlap"): F(8,5), ("E10.2", "adjoint_overlap"): F(4,5)},
+    "held": {"D01.2", "E07.2", "E12.2"},
+    "prior_grades": {(a,"adjoint_overlap"): F(3,4) for a in ("D01.2","E07.2","E08.2","E10.2","E12.2")},
+    "prior_score": F("98.15"), "score": F("98.75"), "completed": F(95), "explicit_grades": 3,
+}
+APPROVED_STAGES["1.38.0"] = {
+    "predecessor": "1.37.0", "prior_ledger_blob": "d4bda0040319c40d4f67cbf44a6a71b311e8eaf1",
+    "prior_assessment_blob": "22d5516c53be135d82e232b6aa7efa999776608b",
+    "prior_test_blob": "c0a61cea8052e7ba72cfa06076a8a257dd58b79f",
+    "prior_workflow_blob": "7e46969d3ee0e54d4666bfaff6f291ee6de811f7",
+    "decisions": {("E12.2","adjoint_overlap"): F(8,5)},
+    "held": {"D01.2","E07.2"},
+    "prior_grades": {(a,"adjoint_overlap"): F(3,4) for a in ("D01.2","E07.2","E12.2")},
+    "prior_score": F("98.75"), "score": F("99.15"), "completed": F("96.60"), "explicit_grades": 2,
+}
 CANDIDATE = "--candidate" in sys.argv
 if CANDIDATE:
     sys.argv.remove("--candidate")
@@ -389,7 +409,7 @@ else:
                if CANDIDATE else json.loads((HERE / "ledger.json").read_bytes())["map_version"])
 assert VERSION in APPROVED_STAGES, "unauthorized incremental regression stage"
 APPROVED = APPROVED_STAGES[VERSION]
-COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0")
+COMPLETION = VERSION in ("1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0", "1.37.0", "1.38.0")
 MIXED = VERSION == "1.28.0"
 PREDECESSOR = APPROVED["predecessor"]
 ROUTE = "adjoint_overlap"
@@ -398,7 +418,7 @@ DUAL_COMPLETION = VERSION in ("1.21.0", "1.22.0")
 SECOND_ATOM = list(APPROVED["decisions"])[1][0] if DUAL_COMPLETION else None
 # The held-atom mutation must actually change a default-half grade;
 # a previously reviewed 3/4 hold would make that test a no-op.
-if VERSION in {"1.24.0", "1.36.0"}:
+if VERSION in {"1.24.0", "1.36.0", "1.37.0", "1.38.0"}:
     # The exact F10 and D01.2 scope may list only already-reviewed partial holds.
     HELD_ATOM = next((atom for atom in sorted(APPROVED["held"])
                       if APPROVED["prior_grades"].get((atom, ROUTE), F(1, 2)) == F(1, 2)),
@@ -406,7 +426,7 @@ if VERSION in {"1.24.0", "1.36.0"}:
 else:
     HELD_ATOM = next(atom for atom in sorted(APPROVED["held"])
                      if (atom, ROUTE) not in APPROVED["prior_grades"])
-HELD_MUTATION_GRADE = F(1, 2) if (VERSION in {"1.24.0", "1.36.0"} and
+HELD_MUTATION_GRADE = F(1, 2) if (VERSION in {"1.24.0", "1.36.0", "1.37.0", "1.38.0"} and
     APPROVED["prior_grades"].get((HELD_ATOM, ROUTE)) == F(3, 4)) else F(3, 4)
 DELTA = sum((w / 4 for w in APPROVED["decisions"].values()), F(0)) + (F(1,2) if VERSION == "1.32.0" else F(0))
 COMPLETE_ATOMS = ({("E15.2", ROUTE), ("E16.2", ROUTE)} if VERSION=="1.35.0" else set(APPROVED["decisions"]) if COMPLETION else
@@ -692,7 +712,7 @@ class IncrementalGradeTransition(unittest.TestCase):
         for key in ("status_counts", "atomic_status_counts"):
             expected = copy.deepcopy(self.before_assessment[key])
             changed = len(COMPLETE_ATOMS) if key == "atomic_status_counts" else (
-                0 if MIXED or VERSION in {"1.33.0","1.34.0","1.35.0"} else 2 if VERSION == "1.32.0" else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
+                0 if MIXED or VERSION in {"1.33.0","1.34.0","1.35.0","1.37.0","1.38.0"} else 2 if VERSION == "1.32.0" else 3 if VERSION == "1.30.0" else len(COMPLETE_ATOMS))
             expected[ROUTE]["partial"] -= changed
             expected[ROUTE]["complete"] += changed
             self.assertEqual(after[key], expected)
@@ -709,6 +729,8 @@ class IncrementalGradeTransition(unittest.TestCase):
                                  "1.32.0": {"0": 0, "1": 94, "3/4": 7, "1/2": 2, "1/4": 0},
                                  "1.33.0": {"0": 0, "1": 95, "3/4": 6, "1/2": 2, "1/4": 0},
                                  "1.34.0": {"0": 0, "1": 96, "3/4": 5, "1/2": 2, "1/4": 0},
+                                 "1.37.0": {"0": 0, "1": 100, "3/4": 3, "1/2": 0, "1/4": 0},
+                                 "1.38.0": {"0": 0, "1": 101, "3/4": 2, "1/2": 0, "1/4": 0},
                              }[VERSION])
         if VERSION == "1.36.0":
             self.assertEqual(after["grade_counts"][ROUTE], {"0": 0, "1": 98, "3/4": 5, "1/2": 0, "1/4": 0})
@@ -794,7 +816,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                     self.assertEqual(state, prior, (atom, route))
         for (atom, route), grade in APPROVED["prior_grades"].items():
             self.assertEqual(manager.grade_of(previous[atom][0]["routes"][route]), grade)
-            if (atom, route) in APPROVED["decisions"] and VERSION == "1.35.0":
+            if (atom, route) in APPROVED["decisions"] and VERSION in {"1.35.0", "1.37.0", "1.38.0"}:
                 self.assertIn((atom, route), COMPLETE_ATOMS)
                 self.assertEqual(manager.grade_of(current[atom][0]["routes"][route]), F(1))
             else:
@@ -877,6 +899,22 @@ class IncrementalGradeTransition(unittest.TestCase):
                 mutations.extend([(f"wrong receipt for {atom}", wrong_receipt_for(index)),
                                   (f"wrong proof section for {atom}", wrong_sections_for(index))])
             mutations.append(("unauthorized held atom instead of reviewed one", set_row("atom", "E10.2")))
+        if VERSION == "1.38.0":
+            mutations.extend([
+                ("wrong signed author", lambda p:p["decisions"][0]["review_receipt"].update(author_id=1)),
+                ("wrong comment ID", lambda p:p["decisions"][0]["review_receipt"].update(id=123)),
+                ("changed original hypothesis", lambda p:p["decisions"][0].update(hypothesis_checks=["unrestricted"])),
+                ("released held gate", lambda p:p["refused"].remove("E07.2")),
+                ("omitted proof", lambda p:p["decisions"][0]["proofs"].pop()),
+            ])
+        if VERSION == "1.37.0":
+            mutations.extend([
+                ("shared signed receipt", lambda p:p["decisions"][0].update(review_receipt=p["decisions"][1]["review_receipt"])),
+                ("wrong signed author", lambda p:p["decisions"][0]["review_receipt"].update(author_id=1)),
+                ("changed original hypothesis", lambda p:p["decisions"][1].update(hypothesis_checks=["unrestricted"])),
+                ("released held gate", lambda p:p["refused"].remove("E12.2")),
+                ("omitted proof", lambda p:p["decisions"][1]["proofs"].pop()),
+            ])
         if VERSION == "1.36.0":
             mutations.extend([
                 ("full completion instead of the signed partial", lambda p: p["decisions"][0].update(status="complete", grade="1")),
@@ -1075,7 +1113,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                     pin_api["verify_sources"](self.plan, root=self.fixture)
             source_pin = self.fixture / SOURCES
             corrupt = read(source_pin)
-            if VERSION in {"1.35.0", "1.36.0"}:
+            if VERSION in {"1.35.0", "1.36.0", "1.37.0", "1.38.0"}:
                 corrupt["origins"] = {}
             else:
                 corrupt["ancestry"] = []
@@ -1092,13 +1130,13 @@ class IncrementalGradeTransition(unittest.TestCase):
                          if src["kind"] == "proof_note")
             scope_name, scope = next((name, src) for name, src in self.plan["sources"].items()
                                      if src["kind"] == "scope_review")
-            if VERSION in {"1.35.0", "1.36.0"}:
+            if VERSION in {"1.35.0", "1.36.0", "1.37.0", "1.38.0"}:
                 # Each new source is already tied to exactly source_main, so
                 # corrupt each distinct authentic external receipt instead.
                 for row in self.plan["decisions"]:
                     review_artifact = self.fixture / row["review_receipt"]["comment_record_path"]
                     with altered(review_artifact, review_artifact.read_bytes()+b"\n"):
-                        with self.assertRaisesRegex(ValueError, "external comment record"):
+                        with self.assertRaisesRegex(ValueError, "external comment record|exact signed comment changed"):
                             engine["replay"](vars(manager), VERSION, candidate=True)
                 return
             if VERSION == "1.34.0":
@@ -1106,7 +1144,7 @@ class IncrementalGradeTransition(unittest.TestCase):
                 # bytes but is not the exact inspected/merged provenance.
                 review_artifact = self.fixture / self.plan["decisions"][0]["review_receipt"]["comment_record_path"]
                 with altered(review_artifact, review_artifact.read_bytes()+b"\n"):
-                    with self.assertRaisesRegex(ValueError, "external comment record"):
+                    with self.assertRaisesRegex(ValueError, "external comment record|exact signed comment changed"):
                         engine["replay"](vars(manager), VERSION, candidate=True)
                 inspected = next((name, src) for name, src in self.plan["sources"].items()
                                  if src["kind"] == "proof_note" and src["commit"] != scope["commit"])

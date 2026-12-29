@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryAPScale948.scale_val' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryAPScale948.scale_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPScale948.scale_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPScale948.scale_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

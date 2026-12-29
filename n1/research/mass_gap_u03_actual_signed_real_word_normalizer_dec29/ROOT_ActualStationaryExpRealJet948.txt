@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryExpRealJet948.square_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryExpRealJet948.linear_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryExpRealJet948.real_edge_jet' depends on axioms: [propext, Classical.choice, Quot.sound]

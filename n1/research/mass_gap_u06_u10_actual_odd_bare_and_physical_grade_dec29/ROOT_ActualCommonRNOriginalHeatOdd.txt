@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.actualRNOriginalOddPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualRNOriginalOddHeat' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.actualRNOriginalOddSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNOriginalOddWeakSlab' depends on axioms: [propext, Classical.choice, Quot.sound]

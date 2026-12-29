@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPTriangle948.physical_endpoint_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPTriangle948.original_ap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPTriangle948.index_length_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPTriangle948.trianglePhase_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPTriangle948.triangle_phase_error' depends on axioms: [propext, Classical.choice, Quot.sound]

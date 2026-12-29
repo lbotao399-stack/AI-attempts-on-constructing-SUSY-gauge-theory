@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryOriginalSignedRealWord948.actual_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryOriginalSignedRealWord948.actual_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryOriginalSignedRealWord948.signed_derivs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryOriginalSignedRealWord948.signed_norms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

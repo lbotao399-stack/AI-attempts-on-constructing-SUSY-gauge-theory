@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPStripProduct948.strip_product_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPStripProduct948.strip_product_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPStripProduct948.strip_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

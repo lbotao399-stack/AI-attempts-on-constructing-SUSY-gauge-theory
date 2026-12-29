@@ -1,0 +1,3 @@
+'XuGap.actualShortCurlInverseDifference' does not depend on any axioms
+'XuGap.actualShortCurlTelescoping' depends on axioms: [propext]
+'XuGap.actualShortCurlTelescoping_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

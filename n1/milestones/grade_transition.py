@@ -20,6 +20,8 @@ ACTIVE = ('wilson_majorana', 'adjoint_overlap')
 REASON = ('Cross-family reviewed non-default partial grades on existing route(s); '
           'no criterion, status, weight, or completed-weight change.')
 COMPLETION_STAGES = {
+    '1.38.0': (('adjoint_overlap','E12.2',F(8,5)),),
+    '1.37.0': (('adjoint_overlap', 'E08.2', F(8,5)), ('adjoint_overlap', 'E10.2', F(4,5))),
     '1.20.0': (('adjoint_overlap', 'F02', F(2)),),
     '1.21.0': (('adjoint_overlap', 'F04', F(1)), ('adjoint_overlap', 'F08', F(2))),
     '1.22.0': (('adjoint_overlap', 'F03', F(1)), ('adjoint_overlap', 'F07', F(1))),
@@ -34,6 +36,8 @@ COMPLETION_STAGES = {
         ('D03.2.2', '6/5'), ('D09', '2'), ('F01', '1'), ('F05', '2'))),
 }
 COMPLETION_REASONS = {
+    '1.38.0': 'Cross-family reviewed completion of existing adjoint overlap E12.2 on the unchanged original full renormalized supercurrent generator and degree-prescription contact scope; no criterion, weight, route or scoring-rule change.',
+    '1.37.0': 'Cross-family reviewed completion of existing adjoint overlap E08.2 and E10.2 on unchanged original criteria, weights, routes and scoring rules.',
     '1.35.0': 'Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.',
     '1.20.0': ('Cross-family reviewed completion of existing adjoint overlap F02; '
                'no criterion, weight, route, or scoring-rule change.'),
@@ -2444,6 +2448,26 @@ def _source_ids(api, descriptor, ledger):
     return held, old_ids, refs
 
 
+AUTH_137_PLAN_BLOB = 'e668e90d5049216f7c26706daba9fb25c5b36b46'
+
+AUTH_138_PLAN_BLOB = '28479860f750e1051a61dade9614b1a6639c5e5b'
+
+def authorize_138(api, root, descriptor):
+    require(api['git_blob'](plan_path(api, '1.38.0').read_bytes()) == AUTH_138_PLAN_BLOB, 'Map 1.38 exact cross-family signed decisions changed')
+    for row in descriptor['decisions']:
+        rr = row['review_receipt']; data = (root / rr['comment_record_path']).read_bytes(); item = json.loads(data)
+        require(api['git_blob'](data) == rr['comment_record_blob'] and hashlib.sha256(item['body'].encode()).hexdigest() == rr['body_sha256']
+            and (item['id'], item['html_url'], item['user']['id'], item['user']['login'], item['created_at'], item['updated_at']) == tuple(rr[k] for k in ('id', 'url', 'author_id', 'author_login', 'created_at', 'updated_at')),
+            'Map 1.38 exact signed comment changed')
+
+def authorize_137(api, root, descriptor):
+    require(api['git_blob'](plan_path(api, '1.37.0').read_bytes()) == AUTH_137_PLAN_BLOB, 'Map 1.37 exact cross-family signed decisions changed')
+    for row in descriptor['decisions']:
+        rr = row['review_receipt']; data = (root / rr['comment_record_path']).read_bytes(); item = json.loads(data)
+        require(api['git_blob'](data) == rr['comment_record_blob'] and hashlib.sha256(item['body'].encode()).hexdigest() == rr['body_sha256']
+            and (item['id'], item['html_url'], item['user']['id'], item['user']['login'], item['created_at'], item['updated_at']) == tuple(rr[k] for k in ('id', 'url', 'author_id', 'author_login', 'created_at', 'updated_at')),
+            'Map 1.37 exact signed comment changed')
+
 def authorize_136(api, root, descriptor):
     """Accept only the pinned plan and the archived signed comment behind it."""
     raw = plan_path(api, '1.36.0').read_bytes()
@@ -2503,6 +2527,10 @@ def _pending(api, version):
     if completion:
         require(tuple((row['route'], row['atom'], F(row['weight'])) for row in descriptor['decisions']) == authorized,
                 'unexpected authorized completion frontier for ' + version)
+    if version == '1.38.0':
+        authorize_138(api, root, descriptor)
+    if version == '1.37.0':
+        authorize_137(api, root, descriptor)
     if version == '1.36.0':
         authorize_136(api, root, descriptor)
     if version == '1.35.0':
@@ -2602,7 +2630,15 @@ def _pending(api, version):
         rname = row['review']
         rsrc = held[ids[rname]]
         receipt = row['review_receipt']
-        if version == '1.36.0':
+        if version == '1.38.0':
+            require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids and receipt['kind'] == 'signed_issue_comment'
+                    and receipt['commit'] == rsrc['commit'] and receipt['url'] == ('https://github.com/' + ledger['repository'] + '/pull/' + str(rsrc['pull_request']) + '#issuecomment-' + str(receipt['id'])),
+                    'Map 1.38 exact signed scope receipt missing: ' + atom)
+        elif version == '1.37.0':
+            require(rsrc['kind'] == 'scope_review' and ids[rname] not in old_ids and receipt['kind'] == 'signed_issue_comment'
+                    and receipt['commit'] == rsrc['commit'] and receipt['url'] == ('https://github.com/' + ledger['repository'] + '/pull/' + str(rsrc['pull_request']) + '#issuecomment-' + str(receipt['id'])),
+                    'Map 1.37 exact signed scope receipt missing: ' + atom)
+        elif version == '1.36.0':
             require(rsrc['kind'] == 'scope_review' and set(ids.values()).isdisjoint(old_ids)
                     and receipt['commit'] == rsrc['commit'] == descriptor['source_main']['commit']
                     and receipt['url'] == ('https://github.com/' + ledger['repository'] + '/pull/'
@@ -2724,7 +2760,7 @@ def _pending(api, version):
         def ref(name, sections, scope):
             return {'source': ids[name], 'sections': sections, 'scope': scope}
 
-        scope = ref(rname, row['review_sections'], ('Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for ' if version in {'1.35.0', '1.36.0'} else 'Independent cross-family grade scope review for ') + atom)
+        scope = ref(rname, row['review_sections'], ('Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for ' if version in {'1.35.0', '1.36.0', '1.37.0', '1.38.0'} else 'Independent cross-family grade scope review for ') + atom)
         closure = [ref(name, row['proof_sections'][name],
                        'Proof support within the independently reviewed ' + atom + ' scope only')
                    for name in row['proofs']] + [scope]
@@ -2859,6 +2895,18 @@ def validate(api, ledger, candidate=False):
                     and after['grade_counts'][route] == {'0':0,'1':87,'3/4':13,'1/2':3,'1/4':0}
                     and all(deltas[r] == 0 for r in deltas if r != route),
                     'Map 1.30 unexpected authorized arithmetic')
+        if version == '1.38.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(2,5) and after['route_scores'][route] == after['main_only_route_scores'][route] == F(1983,20)
+                and after['route_credit_breakdown'][route]['completed_weight'] == F(483,5) and after['explicit_grade_count'] == 2
+                and after['grade_counts'][route] == {'0':0,'1':101,'3/4':2,'1/2':0,'1/4':0}
+                and all(deltas[r] == 0 for r in deltas if r != route), 'Map 1.38 unexpected authorized arithmetic')
+        if version == '1.37.0':
+            route = 'adjoint_overlap'
+            require(deltas[route] == F(3,5) and after['route_scores'][route] == after['main_only_route_scores'][route] == F(395,4)
+                    and after['route_credit_breakdown'][route]['completed_weight'] == F(95) and after['explicit_grade_count'] == 3
+                    and after['grade_counts'][route] == {'0':0,'1':100,'3/4':3,'1/2':0,'1/4':0}
+                    and all(deltas[r] == 0 for r in deltas if r != route), 'Map 1.37 unexpected authorized arithmetic')
         if version == '1.36.0':
             route = 'adjoint_overlap'
             require(deltas[route] == F(2,5)

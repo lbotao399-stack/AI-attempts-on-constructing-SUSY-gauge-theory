@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryAntiperiodicArithmetic948.mismatch_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAntiperiodicArithmetic948.open_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAntiperiodicArithmetic948.closed_mismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

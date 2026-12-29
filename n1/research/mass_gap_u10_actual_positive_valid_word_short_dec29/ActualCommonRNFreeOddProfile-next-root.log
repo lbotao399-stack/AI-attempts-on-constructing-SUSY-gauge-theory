@@ -1,0 +1,3 @@
+'XuGap.actualFreeOddAxisCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddAxisCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualFreeOddPositiveProfile' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCoverGenericCharacter948.actPhase_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCoverGenericCharacter948.phase_period_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

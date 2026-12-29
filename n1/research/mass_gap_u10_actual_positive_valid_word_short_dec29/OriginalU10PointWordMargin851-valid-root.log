@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU10FiniteMargin851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU10OrderedPointWordMargin851' depends on axioms: [propext, Classical.choice, Quot.sound]

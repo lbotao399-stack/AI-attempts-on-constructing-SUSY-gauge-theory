@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAPSpinCocycle948.wind_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPSpinCocycle948.wind_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPSpinCocycle948.apSign_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPSpinCocycle948.apSign_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPSpinCocycle948.apSign_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]

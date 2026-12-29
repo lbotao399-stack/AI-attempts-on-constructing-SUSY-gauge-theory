@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryPlateauRecovery948.radius_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPlateauRecovery948.rate_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPlateauRecovery948.rate_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPlateauRecovery948.finite_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]

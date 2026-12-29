@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryVariableRecovery948.actual_three_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

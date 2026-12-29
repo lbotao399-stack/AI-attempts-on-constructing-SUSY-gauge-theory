@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryAPOriginalSite948.originalSite_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAPOriginalSite948.originalSite_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPOriginalSite948.original_site_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryAPOriginalSite948.native_original_ap_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+[
+  {
+    "module": "ActualStationaryPlateauRecovery948",
+    "source_sha256": "2e8a2b3f951ce9ac8af8e1af760257bc1758d6357eca2fa52c702f515aeb8c82",
+    "log_sha256": "0969b9420630dd34793ebb10337e2fd250bae6a203b674c16eb55dfbd91c7495",
+    "reports": 4
+  },
+  {
+    "module": "ActualStationaryThreeRecovery948",
+    "source_sha256": "a446957948a0ffc3b9c3dd56697804e165be429e950d96bd3e58c4bc0f390c6a",
+    "log_sha256": "c88165386bec8c634a0cd7bcc917d7561cafce74c4697165930c74b8c7f15877",
+    "reports": 2
+  }
+]
