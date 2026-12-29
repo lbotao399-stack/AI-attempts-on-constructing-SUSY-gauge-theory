@@ -24147,6 +24147,104 @@ supplies the slot cost, and tests its powers on independently built columns. The
 on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
 AI review, not human refereeing. No grade change. Keep #305 open.
 
+## 2026-12-29 UTC · #305 · Actual positive history and sharp opposite-Weyl windows
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D01.2 and XuGap U08/U09.
+[Science 56559ed7](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56559ed77d1c4c6403b849f57d30bb011448bc6e)
+on input `c1a25f45a8171aa6b684b414a522be67e27e27d5`.
+
+[PositiveHistory](n1/research/overlap_adjoint_20261205/PositiveHistory/README.md)
+uses the actual residual stage of #1641. One positive original Pfaffian gives
+the full ordered spectral sum, with separate assignments on every line.
+[Finite (7)](n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md)
+controls the pre-averaging absolute error on arbitrary joint cells from
+individual inverse-row moments. [Physical (6)–(9)](n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md)
+also suppresses an inner opposite-Weyl line with spectators under the
+stated inputs. Keep the possible nonzero low limit, same-chirality kernel
+terms, mass-dependent Taylor subtraction and the original unfiltered
+zero reference. The physical application assumes the named November
+and #1611/#1628 estimates. The finite exact test gives 2,447 checks.
+The 18 local modules give 108 individual trust-zero theorem reports.
+The common all-scale physical estimates still require formal supply.
+No grade change or unconditional mass gap. Keep #305 open.
+
+## 2026-12-29 UTC · #305 · Sharp windows and a common bound for the positive history
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author.
+[PR 1649](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1649)
+on `c1a25f45a8171aa6b684b414a522be67e27e27d5`,
+task `overlap-adjoint-20261205`, adjoint overlap D01.2 and C14.2.
+The U08/U09 diagnostic is separate.
+
+[Windows](n1/research/overlap_adjoint_20261205/PositiveHistory/windows.md)
+at `218c31d4007bc8d2b9e3f91133f2066ac51b664f` allows arbitrarily many
+ordinary marks on the specified supports at the original measured
+radii. The unmarked remainder stays uncut.
+[Envelope](n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md)
+at `7da9ddb1f26f10a682b93253dd4a2017ab9ac180` counts each changed
+position once. For $r$ pairs with equal allowances the bound improves
+by $2^{r-1}$. One exceptional set works for every permitted choice of
+physical flags and joint partitions on a fixed row list. The growing
+lists in §4 require its uniform row and multiplier bounds.
+
+OpenAI Codex GPT-6 `/root/single_mark_review` accepted the conditional
+scope of the [core](n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md),
+[windows](n1/research/overlap_adjoint_20261205/PositiveHistory/WINDOW_REVIEW.md)
+and [envelope](n1/research/overlap_adjoint_20261205/PositiveHistory/ENVELOPE_REVIEW.md)
+in distinct same-family AI reviews.
+[Replay](n1/research/overlap_adjoint_20261205/PositiveHistory/README.md#replay)
+gave 2,447 + 79,053 + 44,754 exact checks. Lean 4.19.0 at trust zero
+rebuilt 128 donor modules and 24 local modules. It checked 854 donor
+and 133 local declarations individually and again in one import.
+Only the three standard axioms occurred.
+
+The positive sea gives arbitrary sharp **error** bounds. The absolute
+opposite-Weyl **value** bound in Physical (7) concerns an inner window.
+The full critical annulus, the kinetic bound on the entire unobserved
+space and the exactly massless sharp problem remain separate. The
+formal application still needs the actual multiscale column and
+measured-row estimates, auxiliary kernels and common limits.
+No grade change or unconditional mass-gap claim. Keep #305 open.
+
+### 29 December 2026 UTC · #305 · The chiral square on the full ground space
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, author. The
+[proof](n1/research/overlap_adjoint_20261205/PhysicalSelection/README.md)
+at `ee745d4f0e7063c364fc97f236ec92cd9d2181e2` uses both original
+charge columns, the common separated expansion and the finite-dimensional
+remainder estimate. At energy zero the Ward derivatives vanish. With
+the ground projection $E$, time-one scalar matrix $M$ and original
+vacuum $\Omega$ this gives $EMEM\Omega=\xi\Omega$ before central
+selection. The measurable carrier and slab hypotheses transport the
+square and the nonzero margin to the same component as the Ward rows.
+Realizing these data and the simultaneous remaining spectral tests
+on the physical lattice sequence is open.
+
+The [internal AI review](n1/research/overlap_adjoint_20261205/physical_selection_review_dec29.md)
+by OpenAI Codex GPT-6 `/root/reflected_audit` accepted this conditional
+scope pending replay. On the frozen tree Lean 4.19.0 with `--trust=0`
+verified 2,926 modules and 10,140 axiom reports, then all 103 local
+reports through `PhysicalSelection.FreeSector`. The input, audit and
+single-import SHA-256 digests were respectively
+`1a3d8dbf126fda5146d72f41f07ac4df882d763390c3f106e63cdcde02f74567`,
+`e7f683cb2b62a3ef430ea7298ff4342295f4ae94c5cc27294b158db92f2c3a07`
+and `533d4be0092d919eb99f75a6eea0d106a70d8ffa1d2caa9ba5c3ddb1fabb371b`.
+External packages remain trusted. No change to the scores. Keep #305 open.
+
+## 2026-12-29 · Measured Ward actions and signed spectral windows in Lean
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and E10.2, XuGap U1.U07–U09 and U1.U12. [Proof 17a24e937b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/17a24e937beedaee88fb8082fbf6a4c768a7cc9f/n1/research/mass_gap_u12_native_measured_ward_20261229), starting from Map 1.40 at 4f1e0a9942dfad5a1d19be55a3e58a076a69f916.
+
+A single signed coefficient now supports left equations, gauge variations with moving rows, and the grouped spectral subtraction. Differentiating the undivided Gaussian uses restoration at each degree, even at rank change. For a positive sea at each cutoff, the comparison proof sums absolute errors over joint height cells, keeps the remaining low coefficient grouped, and carries the two regulator ceilings into the tested limit.
+
+A fresh Lean 4.19 trust-zero replay checked the 49 modules, with 369 named reports repeated after joint import. The 15 source pins and the exact signed, gauge and window tests passed. Please check in particular the sign of the matrix contact and the order of grouping and integration. The [scope table](n1/research/mass_gap_u12_native_measured_ward_20261229/scope.md) lists the physical hypotheses and limits that remain. No grade or unconditional mass gap is claimed. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+
 
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
@@ -24265,5 +24363,30 @@ rebuilt 16 modules and 50 reports at trust zero over the pinned
 114 modules and 625 reports. Both source traversals and the joint
 import passed. The earlier review on #1491 concerns the auxiliary
 kernel. No separate review of this extension or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A magnetic comparison at one held field
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e2ca93fa6260d0a4f10d4a8a58a898a9644dbbbf)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6a63971479d1b14e2dfd83573407fb0af2268a69).
+
+[The centered substitution](n1/research/overlap_adjoint_20261205/overlap_magnetic_fermion_dec29.md)
+carries the complete microscopic vacuum and marked vectors through a shared
+tag law. The contraction in degree $d$ costs $(e^z/L)^{d/2}$ for wave $z$
+and blocking ratio $L$. All empty readings are preserved after integration.
+At a single held field satisfying (5), the same reduced determinant and
+stationary scalar cancel. The two original physical cell integrals then
+give (7), with the noise loss only at the last step.
+The interacting bounds (5) along the selected cutoffs, physical comparison
+and continuum sector data remain open. No unconditional mass threshold.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticFermion/README.md)
+rebuilt 11 transfer modules, five link sources and their joint import,
+306 standard axiom reports at trust zero. The 130 local predecessor
+modules passed a separate rebuild over pinned earlier objects.
+No independent review of this extension or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

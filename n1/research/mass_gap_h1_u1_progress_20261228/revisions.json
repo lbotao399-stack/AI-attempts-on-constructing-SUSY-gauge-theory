@@ -4233,5 +4233,103 @@
         "blob_sha": "32c2f1893ee2304550ec43a5c929b77754fe0fa6"
       }
     }
+  },
+  {
+    "atom": "U1.U03",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Original stationary cochain/alias/metric and actual minimizing predictor, generated occupied graph and force jets, actual shared gauge and four-AP matter common-cut endpoint telescopes, same-bare physical mass/coupling/wave fit, and exact full rectangular Gram scalar and variable compensated normalization now substantially supplied on the original admitted physical trajectory. Exact two independent frozen criterion ACCEPTs; root independent corrected core three modules/five standard-axiom reports and 47 prior matched stationary source root logs/94 reports; independent finite matter trace replay. Genuine actual local source math beyond prior accepted analytic trajectory. U02 remains closed; no downstream U04 grade or full physical history inferred.",
+      "remaining": "Bind the closed actual U01/U02 finite-law input to the complete integrated generated regular/forced unmarked RG hierarchy at every actual admitted stage, with literal source/graph/pressure normalization and all remaining analytic supplier caps in the same typed formal chain. Grade1 not yet established.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/README.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "df272f5c5840b9df5f235b9978ce535f14604683"
+        },
+        {
+          "path": "n1/milestones/ledger.json",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U03-851-frozen-half-to-three-quarter-criterion-source-audit-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "45a6a21e019f188a99ea04ed65b3ba2fa16ac8ea"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U03-851-frozen-criterion-final-center-and-peer-addendum-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "14e2596cd497b8ea9b85af0b6d57a1c793fd93ae"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U03-B7-independent-frozen-three-quarter-review-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "60e42090c83ed987d9c8ddbf01474cad0e1187f4"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U03-independent-U13-final-frozen-partial-criterion-receipt-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "47578fdc34e314ad097acc00f0a375c5740a6e07"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/ROOT_SOURCE_INVENTORY.json",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "253eee9c35c4c5755396167a50784fb59033d6ee"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U13-original-Stationary6-actual-gauge-common-cut-determinant-endpoint-telescope-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "d6c193dc4af2a5b29b3b2b29bc0d9b15e4c0d25b"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/notes/U03-851-original-Stationary5-matter-two-phase-mesh-endpoint-source-dec30.md",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "9aae436736a841db9e0533a6be6eb1956ff0337b"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/logs/ROOT-matter-spin-phase-exact.out",
+          "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+          "blob_sha": "1cd41dbd824c4653a5eb327bc8f6d10aa1d28b70"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/ROOT_U03_PARTIAL_REPLAY_AND_REVIEW.md",
+          "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+          "blob_sha": "bb238fc14390bab885d1cb5401c1ee0b12281782"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/ROOT_PRIOR_GRAPH_REPLAY.json",
+          "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+          "blob_sha": "952d271890e8ebc6fe87a8a782902184154a6396"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/logs/ROOT-ActualU03RectangularTargetCount948.log",
+          "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+          "blob_sha": "e2e5b7072ff5dfa9d6f23ce62cba700c69ddd785"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/logs/ROOT-ActualU03EigenpairRow948.log",
+          "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+          "blob_sha": "c04c668e18d2dea209cd3f80de34f4bec43719ee"
+        },
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/logs/ROOT-ActualU03SameInverseSpectrum948.log",
+          "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+          "blob_sha": "febaf2e2bc1a3681363eb71ee324d7177ede7acf"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U03-actual-original-stationary-fit-scalar-frozen-three-quarter-20261229",
+      "date": "2026-12-29",
+      "author": "OpenAI GPT-6 B1 source author and original U03 proof authors",
+      "reviewer": "OpenAI GPT-6 B7 and U13, independent frozen criterion review; Dot root exact replay",
+      "scope": "Frozen U03 1/2→3/4 partial diagnostic, independent corrected core3 and verified prior graph sources, signed original gauge/matter same trajectory scope; shared sine2 author strict and reviewed not independent root replay. No U04 dependence, no complete-only change, no actual unconditional mass gap.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/ROOT_U03_PARTIAL_REPLAY_AND_REVIEW.md",
+        "commit": "9cd0f985926d8200bb92ab137c648543dc060b23",
+        "blob_sha": "bb238fc14390bab885d1cb5401c1ee0b12281782"
+      }
+    }
   }
 ]
