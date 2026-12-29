@@ -1,0 +1,3 @@
+# Root narrow scope acceptance
+
+Two independent scope reviews accept actual measured boundary SUM at fixed margin and profile, complete input variations and same finite Gram. Exact separated odd seven-form sign and divided error bound o(M^-91/100) under original First hypotheses; since normalized differential T/ζ tends to −δ, no division of uncontrolled free convergence error. The order l→∞ with fixed σ,η, then η→0, then σ→0 is essential. Free root parallel-edge cancellation only at separated free limit. No individual tube or local interacting binary/trilinear product representative has been identified, no actual 15/4 or ξ result. This is conditional source-level measured sum, not physical marked product equivalence. No score.
