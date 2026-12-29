@@ -1,0 +1,3 @@
+'XuGap.ActualU03ScalarOriginalOffset948.original_offset_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

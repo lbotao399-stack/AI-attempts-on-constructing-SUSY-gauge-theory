@@ -1,0 +1,3 @@
+'XuGap.originalMixedSchurEnergy944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCutoffRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCutoffEnergy944' depends on axioms: [propext, Classical.choice, Quot.sound]

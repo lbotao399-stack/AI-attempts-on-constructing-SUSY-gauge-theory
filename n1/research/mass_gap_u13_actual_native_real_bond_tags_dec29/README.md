@@ -1,0 +1,2 @@
+# Original native real bond/tag source
+Six original exact modules, independently replayed with 21 ordinary reports; original actual finite SU2 overlap and Haar donors independently strict replayed 9+9 reports from byte-identical main files. Exact native Config/linkMeasure and normalized conditional bond/tag local scalar, original finite eligibility. U10 narrow source ACCEPT. Not actual full interacting Marked/Unmarked histories or all-history Q enumeration, no U13 score.

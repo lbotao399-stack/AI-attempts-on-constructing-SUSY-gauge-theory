@@ -1,0 +1,4 @@
+'XuGap.actualRNGram_add_right_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGram_smul_right_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGram_roster_add_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGram_roster_ratSmul_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

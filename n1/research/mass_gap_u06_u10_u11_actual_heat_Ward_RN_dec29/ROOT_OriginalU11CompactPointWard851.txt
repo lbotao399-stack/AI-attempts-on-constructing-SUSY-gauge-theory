@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU11PointRead_integrable851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11CompactPointWard851' depends on axioms: [propext, Classical.choice, Quot.sound]

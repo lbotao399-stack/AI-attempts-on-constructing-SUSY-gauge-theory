@@ -1,0 +1,3 @@
+'XuGap.ActualRNFullFieldRegister.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNFullFieldRegister.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNFullFieldRegister.core' depends on axioms: [propext, Classical.choice, Quot.sound]

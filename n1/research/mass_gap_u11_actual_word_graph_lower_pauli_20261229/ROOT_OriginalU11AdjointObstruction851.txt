@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU11AdjointKernelIntegral851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11AdjointMasslessFloor851' depends on axioms: [propext, Classical.choice, Quot.sound]

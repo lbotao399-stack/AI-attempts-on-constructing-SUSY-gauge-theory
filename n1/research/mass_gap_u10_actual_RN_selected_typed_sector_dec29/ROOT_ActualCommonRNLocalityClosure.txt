@@ -1,0 +1,2 @@
+'XuGap.actualRNGraphLaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGraphLaw_local' depends on axioms: [propext, Classical.choice, Quot.sound]

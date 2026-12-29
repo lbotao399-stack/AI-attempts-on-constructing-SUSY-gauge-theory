@@ -1,0 +1,5 @@
+'XuGap.profile_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernel_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelProfile.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelProfile.norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelProfile.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

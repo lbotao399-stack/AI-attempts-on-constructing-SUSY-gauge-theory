@@ -1,0 +1,3 @@
+'XuGap.originalPPartitionMarkUnique944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPPartitionMarkerCost944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPPartitionMarkerBound944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryScalarRecurrence948.graph_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScalarRecurrence948.unprojected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScalarRecurrence948.scalar_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

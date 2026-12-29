@@ -1,0 +1,3 @@
+'XuGap.originalFrameChangePair944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFrameFunctionalCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFrameMinimumCov944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryTrialHistory948.actual_array_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_delta_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_physical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_fitted_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_array_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_delta_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTrialHistory948.actual_increment_scalar_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.originalComplexRosterUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexRosterSplit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexRosterFiberRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexRosterMarginal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexRosterCommonMarginal944' depends on axioms: [propext, Classical.choice, Quot.sound]

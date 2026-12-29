@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU05ConeWordBootstrap851' does not depend on any axioms
+'XuGap.NativeSchwartz.originalU05ConeWordSplit851' depends on axioms: [propext, Quot.sound]

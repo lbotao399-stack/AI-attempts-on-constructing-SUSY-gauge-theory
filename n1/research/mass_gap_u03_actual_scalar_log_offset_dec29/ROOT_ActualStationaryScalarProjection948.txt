@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryScalarProjection948.moment_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScalarProjection948.projection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryScalarProjection948.projection_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

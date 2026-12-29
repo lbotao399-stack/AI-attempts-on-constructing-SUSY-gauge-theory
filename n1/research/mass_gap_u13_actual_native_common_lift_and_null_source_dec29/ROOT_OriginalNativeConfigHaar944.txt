@@ -1,0 +1,4 @@
+'XuGap.originalNativeConfigHaarLeft944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeLinkInsertAt944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeLinkInsertElse944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeConfigLinkIntegral944' depends on axioms: [propext, Classical.choice, Quot.sound]

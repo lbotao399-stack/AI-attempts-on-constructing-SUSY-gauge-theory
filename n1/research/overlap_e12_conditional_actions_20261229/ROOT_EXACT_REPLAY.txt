@@ -1,0 +1,19 @@
+PASS 22 pinned inputs
+roots PASS 344 row pairs, 4128 band estimates, 16660 retained terms, 40 sharp depths, 12288 sign sums, 400 endpoint pairings
+graphs PASS 13824 pivot assignments, 576 densities, 100 tensor moments, low-degree negative control
+filter PASS 108 restrictions (48 singular), 324 probes, 27216 polynomial moments (14364 with outside rows), 3 negative controls
+split PASS 1028 words, 5748 single marks (1079 nonzero), 104240 masks, 3084 separations, 6708 splits (590 internal hits with nonempty complement)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+ShiftForm 6 checked
+ScaleForm 4 checked
+GramRows 4 checked
+RootAverages 4 checked
+SignedProfiles 11 checked
+GramFilter 7 checked
+CaptureStep 7 checked
+CaptureTail 7 checked
+ProbeSpace 3 checked
+ConditionalSplit 6 checked
+InternalContact 5 checked
+PublicCheck 64 checked
+PASS 11 modules, 64 public reports repeated

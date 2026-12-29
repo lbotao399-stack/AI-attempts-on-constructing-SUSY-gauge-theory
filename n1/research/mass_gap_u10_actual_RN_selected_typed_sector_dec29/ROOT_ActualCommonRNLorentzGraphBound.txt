@@ -1,0 +1,2 @@
+'XuGap.actualRNLorentzCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNLorentzCore_graphBound' depends on axioms: [propext, Classical.choice, Quot.sound]

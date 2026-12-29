@@ -1,0 +1,8 @@
+'XuGap.PairedProfiles.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.PairedProfiles.real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.finePair_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.SmoothPair.left_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.SmoothPair.right_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.SmoothPair.minimum_f_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.SmoothPair.minimum_g_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.SmoothPair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.originalU05SameOSExtension_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameOSExtension_norm851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameOSUnitary851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameOSUnitary_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameOSUnitary_intertwine851' depends on axioms: [propext, Classical.choice, Quot.sound]

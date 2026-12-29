@@ -1,0 +1,4 @@
+'XuGap.ActualU03ResetTwoReads948.short_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetTwoReads948.both_scalar_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetTwoReads948.preserve_fermion_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetTwoReads948.coupling_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

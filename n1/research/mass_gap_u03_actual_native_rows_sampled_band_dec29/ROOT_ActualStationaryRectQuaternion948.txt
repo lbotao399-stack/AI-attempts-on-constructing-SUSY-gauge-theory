@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryRectQuaternion948.real_rect_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRectQuaternion948.real_rect_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRectQuaternion948.actual_gram_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRectQuaternion948.actual_rect_output_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

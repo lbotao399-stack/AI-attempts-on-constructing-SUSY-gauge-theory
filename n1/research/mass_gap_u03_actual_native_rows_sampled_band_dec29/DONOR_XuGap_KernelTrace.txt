@@ -1,0 +1,7 @@
+'XuGap.kernel_trace_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernel_trace_mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernelLine_dagger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernelLine_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernelLine_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.otherLines_dagger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.otherLines_square' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU11ChargePhaseBudget851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11ChargeVacuumBudget851' depends on axioms: [propext, Classical.choice, Quot.sound]

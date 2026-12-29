@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU11EnergyBandRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11EnergyGraphStep851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11EnergyGraphPowers851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11GraphFromSeminorm851' depends on axioms: [propext, Classical.choice, Quot.sound]

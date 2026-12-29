@@ -1,0 +1,3 @@
+'XuGap.actualRNMomentumCol_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNMomentumCol_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNMomentumRegister_generator' depends on axioms: [propext, Classical.choice, Quot.sound]

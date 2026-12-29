@@ -1,0 +1,5 @@
+'XuGap.originalEligibleWeightNonneg944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalEligibleWeightUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalEligibleWeightMeasurable944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSharedBranchUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSharedBranchMeasurable944' depends on axioms: [propext, Classical.choice, Quot.sound]

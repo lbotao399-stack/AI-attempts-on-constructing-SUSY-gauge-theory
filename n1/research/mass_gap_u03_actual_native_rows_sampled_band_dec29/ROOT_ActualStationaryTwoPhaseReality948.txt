@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryTwoPhaseReality948.first_lower_matching' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryTwoPhaseReality948.second_projected' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryTwoPhaseReality948.real_two_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.originalNativeRightHaar944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeEndpointHaar944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeCommonLiftRosterHaar944' depends on axioms: [propext, Classical.choice, Quot.sound]

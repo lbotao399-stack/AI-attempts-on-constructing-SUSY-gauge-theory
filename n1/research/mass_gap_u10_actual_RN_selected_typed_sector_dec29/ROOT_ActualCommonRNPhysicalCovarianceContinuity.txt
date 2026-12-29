@@ -1,0 +1,1 @@
+'XuGap.actualTranslationJoint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]

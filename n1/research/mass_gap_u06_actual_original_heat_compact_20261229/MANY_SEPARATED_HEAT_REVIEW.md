@@ -1,0 +1,2 @@
+# Original many-separated to actual heat column
+Four exact frozen author modules independently strict-root-replayed, 13 ordinary reports. Actual threshold/cover and same original word quotient CoreField, chessboard moment, matching original raw Gram, positive energy heat-column/point density. U13 narrow independent ACCEPT original Prop1/2 source and sharp-time density. Original actual lattice mark/reflection, upstream U03/U04 and full physical source remain. No score.

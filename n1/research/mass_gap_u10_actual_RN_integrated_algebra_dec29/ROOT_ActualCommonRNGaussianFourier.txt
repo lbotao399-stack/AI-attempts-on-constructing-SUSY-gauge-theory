@@ -1,0 +1,2 @@
+'XuGap.actualGaussianB_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGaussianTimeWeight_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

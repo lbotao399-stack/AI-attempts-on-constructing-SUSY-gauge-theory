@@ -1,0 +1,66 @@
+{
+  "original_manifest_sha256": "344b917ed1194ecb0d077bdfd9e56cba4951ef5e4dcb17982ec8050f851411e1",
+  "modules": [
+    {
+      "module": "XuGap.ActualMicroscopicRowsU01",
+      "source_sha256": "dcd67ef718d6e41290053407f009fdd8ca5ee21fca9db258e93e905890e81b0e",
+      "replay_log_sha256": "b4c0596dfcf934947aa2e8eefbd22ee6636b5924d038453e4bed59ddeeb6be23",
+      "ordinary_reports": 10
+    },
+    {
+      "module": "XuGap.ActualU1BlockShiftU01",
+      "source_sha256": "50e278965b1492f3bd2ed8167c4b4f59a6cebfe1d3ecd36a2b77356a39c7e56c",
+      "replay_log_sha256": "e00fc1a1c17e2f290ec362144f85a46d6666b96ab7f2504127af118de90ad882",
+      "ordinary_reports": 8
+    },
+    {
+      "module": "XuGap.ActualU1MatrixSpectralU01",
+      "source_sha256": "e2d650e69f37d429058b5c8a7f53592c266a704662e4e01b2952fc24b86c0ac1",
+      "replay_log_sha256": "e4b9db3772ba399b34ec19cbf3239bd13a5fd87133557e265d2df142dcac8a2b",
+      "ordinary_reports": 6
+    },
+    {
+      "module": "XuGap.ActualU1WilsonGapAlgebraU01",
+      "source_sha256": "90dd32541a553a726538a4bc16775916e969b813040c5e4705d5b37abe2f5e80",
+      "replay_log_sha256": "b319a2a68061aba5da1983d9d21a5151253e1f62b2ba3c9e01b69f53e8f74ecf",
+      "ordinary_reports": 38
+    },
+    {
+      "module": "XuGap.ActualU1WilsonFrameU01",
+      "source_sha256": "b4959b5c0d61647f6289f5a84e20e99a582aff46e0c25f10f7b572e4273cfe90",
+      "replay_log_sha256": "8ba69eb7280c46fa78d9c54ff25c2665045dce048e8a5c17e90ecae121bf6b7d",
+      "ordinary_reports": 34
+    },
+    {
+      "module": "XuGap.ActualU1AdjointChordU01",
+      "source_sha256": "9c53b5a7d7be4257bdce64dc7bd0c6e30a2e90a7fa09515a7118cae481792d84",
+      "replay_log_sha256": "9bd56bba4f546b3c65e47cb43c5e915797b4a1dffdcf0bc686181866ee736c29",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualU1PolarityConvergenceU01",
+      "source_sha256": "99f3be994311eb32bb870f92acdfa45337d7bfd149a8bfd0380a3d268e2baece",
+      "replay_log_sha256": "9ba2bb60eb83f54658949732db28d239a2b9c8947a7431610b359c4d5001af48",
+      "ordinary_reports": 7
+    },
+    {
+      "module": "XuGap.ActualU1AdmittedPolarityU01",
+      "source_sha256": "7cadc8bd5d1b64bd34695872a584aa9afcbb9ccc6d4b7e2e58699c9ab8884ab7",
+      "replay_log_sha256": "71bd99a0ff5af421a288c83cecc9ff964a9cc539d1bc74bce5360d38aa68de80",
+      "ordinary_reports": 5
+    },
+    {
+      "module": "XuGap.ActualU1GaugeContinuityU01",
+      "source_sha256": "c2c9c5da9a2dbb4986715f0ea10d6bad691a0d2307dc5cd3f2370729bee61a7a",
+      "replay_log_sha256": "e3057f090ce36ddf40da5f7d883146b49798d451b3bb4c60d2b26e2d42f18f48",
+      "ordinary_reports": 6
+    },
+    {
+      "module": "XuGap.ActualU1SourceWellDefinedU01",
+      "source_sha256": "5477f28d216ac33db041849f978f89669a2a366efe3756f25e832f639890e146",
+      "replay_log_sha256": "33f9f4b417a1c7ee46c3678711cba5e5cd176c812ef21a5f86c7a9ccaabf843c",
+      "ordinary_reports": 14
+    }
+  ],
+  "reports": 130
+}

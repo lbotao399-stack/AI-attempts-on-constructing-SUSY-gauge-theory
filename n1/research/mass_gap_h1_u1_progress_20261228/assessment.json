@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 62.75,
-      "graded_exact": "251/4",
+      "graded": 64.0,
+      "graded_exact": "64",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -3411,9 +3411,9 @@
             "U1.U17",
             "H1.E4"
           ],
-          "grade": "1/4",
-          "basis": "Conditional lattice-to-Xu application and exact spectral target available; H1 and physical input discharge still incomplete.",
-          "remaining": "Produce a single exact application with no unproved physical premise or parameter.",
+          "grade": "1/2",
+          "basis": "Substantial checked U1-specific conditional reduction: the selected registry has no independently supplied ContinuumSector; constructs the actual selected sector on the same finite original field/charge register, spectrum S, vacuum Ω, true compact-word and Eq12 selection. The literal same physical point read v is linked to the original FZ scalar and actual U17 compensated numerator/denominator ratio and same physical ξP=ξA, v²=ξA, deriving v≠0 instead of assuming standalone hv. The κ=2 original tagged normalized chart and actual source packet are derived on this same selected sector, and the published exact E4 terminal returns the same physical gap/spectrum and Ω. Root independent exact 3/12 strict replay on #1544 actual main, distinct B1/U13 frozen criterion ACCEPT 1/4→1/2; not H1 double counting.",
+          "remaining": "Complete all actual original U05/U09/U10/U11/U12/U13/U17 physical source suppliers, actual U03/U04/e0 and finite SNAG/registry instantiation, same selected physical P/A compensated ratio and Eq12 scalar-square identity, actual tagged stress/circles and both odd-shell estimates. Then remove all unproved physical premises from this exact selected application. No unconditional U18/U19, no official Xu score increase.",
           "evidence": [
             {
               "path": "n1/research/overlap_adjoint_20261205/overlap_gap_application_dec27.md",
@@ -3424,6 +3424,46 @@
               "path": "n1/research/mass_gap_formal_20261227/XuGap/GapFromCollisionTensors.lean",
               "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
               "blob_sha": "46ea3d8f88d1c2da5603f9a645e9d4c09101a1a1"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/README.md",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "d45580edf05137012d802e32086fb1270ace7c7a"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/SOURCE.md",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "936c7c6108acdd800bc2bfa6234b50affef74de2"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/PEER_REVIEW.md",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "b25bfa760d2b452ead8384cb73ccbdc591711c84"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ROOT_LOCK.SHA256",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "3ce0a4c330a268a523fed1f9bcaa7c88311ac3d9"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ActualCommonRNU18Carrier.lean",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "e158ed634952622dba429d9e764b821d8547724c"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ActualCommonRNU18Registry.lean",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "2b26d60c43a3343fb28250ba073c69c62123004a"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ActualCommonRNU18Terminal.lean",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "37953b9676d84032f0a08467b48d5655c275bdcf"
+            },
+            {
+              "path": "n1/research/mass_gap_u18_actual_selected_E4_application_dec29/ROOT_ActualCommonRNU18Terminal.txt",
+              "commit": "b7b673a396d8fbca3f0730d80d3be5dfc02cc774",
+              "blob_sha": "b221391941aeda556162a527d3c3737ae89c03e2"
             }
           ],
           "open_dependencies": [

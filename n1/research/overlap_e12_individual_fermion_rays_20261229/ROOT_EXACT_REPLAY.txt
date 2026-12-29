@@ -1,0 +1,16 @@
+PASS 33 pinned inputs
+layers PASS 11522 layer systems, 9 sharp cardinalities, 14769 generator entries (90 nonzero projection weights)
+paths PASS 3000 ball counts, 44800 signed runs, 1396 strip counts, 14318 cycle and variation prices
+incidences PASS 432 marked products (232 inverse uses), 1022 incidence masks, 1024 compensated charges
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Generator 7 checked
+Layers 4 checked
+Cuts 4 checked
+Common 5 checked
+Geometry 5 checked
+Cycles 5 checked
+Mass 4 checked
+Anchor 6 checked
+Signal 3 checked
+PublicCheck 43 checked
+PASS 9 modules, 43 public reports repeated

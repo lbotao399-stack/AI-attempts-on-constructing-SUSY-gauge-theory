@@ -1,0 +1,6 @@
+'XuGap.ActualRNGraphBound.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNGraphBound.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNGraphBound.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNFullFieldRegister.graphBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNDiagonalRegister.graphBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNWardGraph_fromBands' depends on axioms: [propext, Classical.choice, Quot.sound]

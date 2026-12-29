@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU11LocalizedWordIdentity851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11LocalizedGraphRate851' depends on axioms: [propext, Classical.choice, Quot.sound]

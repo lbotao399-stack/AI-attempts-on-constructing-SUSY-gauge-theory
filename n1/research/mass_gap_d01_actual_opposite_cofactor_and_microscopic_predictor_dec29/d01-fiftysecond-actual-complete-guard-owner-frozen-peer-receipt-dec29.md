@@ -1,0 +1,5 @@
+# Packet52 frozen actual complete remote guard typed owner
+
+Exact /tmp/d01-actual-complete-guard-failure-typed-owner-registration-dec29.md 6769 bytes SHA256 66b4d399429f6579d23b9191b99a256cfb3ac4f87d0e869a3c789dd526d6266d.
+
+Independent U13 narrow ACCEPT exact primary freeze/remote owner geometry: p119 F non-tree links within10r either projected endpoint to Σ, p129–130 sufficient 100r whole stencil no seed/frozen, enlarge 110r+fixed margin, same trees. §11 B unique 500r overlapping halos, numerical through312r plus30r queries. Caveat p138 q-eligible/q-suppressed query can depend actual selected K list whose supports arbitrarily large: cannot infer local Σ if including optional K suppression. Here only actual Lemma10.8 deterministic mean remote guarded stencil (seed/frozen/direct complete dependencies), not general K optional guard. Actual auxiliary nondefault physical seed source at bare requires exact raw third-list plus unique required B first integration, not Sites Bad alone, as source states. No new positivity, no gate/score.

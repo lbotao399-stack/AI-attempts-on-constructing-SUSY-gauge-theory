@@ -1,0 +1,4 @@
+'XuGap.originalAxialRootFrameCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalAxialEligibilityCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonEligibleWeights944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalFrameTestsCov944' depends on axioms: [propext, Classical.choice, Quot.sound]

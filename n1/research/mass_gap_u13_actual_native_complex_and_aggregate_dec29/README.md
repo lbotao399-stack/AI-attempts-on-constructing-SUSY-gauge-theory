@@ -1,0 +1,2 @@
+# Actual native complex raw Haar and bond aggregate tail
+Five exact frozen author modules root independently strict-replayed (19 ordinary reports, complex raw3/12 and aggregate2/7). Actual nonzero complex radial normalization/unit, finite retained marginal and absolute strip product; original true conditional aggregate chord-square MGF and tail. B7 narrow ACCEPT complex raw, D01 accepts actual conditional aggregate. Not integrated signed interacting physical measure or coherent mean, no U13/U09 score.

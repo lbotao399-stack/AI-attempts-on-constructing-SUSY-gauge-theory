@@ -1,0 +1,5 @@
+'XuGap.originalNativeBondTiltPoint944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondAggregateTilt944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondAggregateMoment944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondAggregatePointTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondAggregateTail944' depends on axioms: [propext, Classical.choice, Quot.sound]

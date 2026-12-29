@@ -1,0 +1,5 @@
+'XuGap.originalNativeComplexRawContinuous944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeComplexUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeComplexAbsRaw944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeComplexAbsMass944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeComplexStrip944' depends on axioms: [propext, Classical.choice, Quot.sound]

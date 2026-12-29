@@ -1,0 +1,2523 @@
+{
+  "exact_matched_parent_pins": 153,
+  "modules": {
+    "AbsorbShift": {
+      "imports": [
+        "SignalBound"
+      ],
+      "logsha": "dcd5048e280494a6fba14fbc3a448eacd0d15debf3e8d00b787a0ec397766430",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "AbsorbShift.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "2e3005cfe2f8efe9b57f35cd8c52f4a809cd402ff7104b2a22400be3ce3eae29"
+    },
+    "BandData": {
+      "imports": [
+        "ShiftCapture",
+        "GraphReality",
+        "SmoothTransfer",
+        "MatrixSchur",
+        "WordPrice",
+        "EdgePrice"
+      ],
+      "logsha": "2d7a421e063fd2cd48d5afb08a49cc1be9cb85f98d4f049c67d3908725b9c7f2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "BandData.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "bff52bf333faaca5ba705ed3b79328e6ff272a6a9643415b772db8b602bd41a9"
+    },
+    "BothTransform": {
+      "imports": [
+        "OneTransform"
+      ],
+      "logsha": "9a3522170bae41256f39527ed2328a37834f5ee9bc2fe4e9a9860244d821beb2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "BothTransform.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "e764ead2c41d344b3efe5eb7e09b433f16c07f7f32d451c62e750505a6cfb8aa"
+    },
+    "BothTrials": {
+      "imports": [
+        "TrialFamily"
+      ],
+      "logsha": "6f7c8d5a62f748c5df98a89c3809ffda14a06516fd53a9ebfbb41e33c21d3786",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "BothTrials.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "508670f8ffa81ad2dfb02806df6948b351d4ba1c0895e1a07901223dc33f301f"
+    },
+    "BoxSteps": {
+      "imports": [
+        "BothTransform"
+      ],
+      "logsha": "2e1d183dc42495f31a870ddae860327d07fdbd7e0414d1e7121f5e1c2ccca15d",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "BoxSteps.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "7a19e09f1d4a403f363c14d36e58d2665b4f8371f66c31c303c68cb7f2bd802c"
+    },
+    "CayleyLink": {
+      "imports": [
+        "CoverSeam",
+        "SphereChord"
+      ],
+      "logsha": "c2249f7758b43c3dc75d7ad6eb486fb72d2b915b186149f03472c7d9f5570960",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CayleyLink.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "7d979cc5ab48916b12d4e6bc63bb35bb7c50e32ec03d0e35898fe729e95d408a"
+    },
+    "CellTaylor": {
+      "imports": [
+        "SmoothEdge"
+      ],
+      "logsha": "cc6eebb8a50cde1b252981273fa2686a0fea01184433c5f6474ac82eee91e144",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CellTaylor.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "0cd311bf3b04e5494ebf13480e68d9e58b32b19f294d34942e9a346df10b8148"
+    },
+    "CenteredCost": {
+      "imports": [
+        "ReflectedPath"
+      ],
+      "logsha": "d9cd15836dd78794d90e96c23495a3af04c3b67ea5861e9fba7a9fbd5904b947",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CenteredCost.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "4b24e86d206c76fe5d0c842b566c8f408c761d0f20683b14b01b83943ff4fb7e"
+    },
+    "ChainBoundary": {
+      "imports": [
+        "ChainLine"
+      ],
+      "logsha": "0f43666239f96f5867b1fdaf202f1797338985c79fd48b17f8fc4cffdf9a06da",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainBoundary.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "1ac44f0189f5514f4ba03b8075d252af84df2008fb1f5a5caf868634a5d5d954"
+    },
+    "ChainDiagonal": {
+      "imports": [
+        "ChainHigh",
+        "XuGap.NativeSmoothBandAlias947"
+      ],
+      "logsha": "c925e010d047eea69dce7a0fe613075255cb17b58874350dbb7f7b1fba9f75f5",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainDiagonal.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "edfd42acfea0378563b42f84f28fb1809e94626bf1e8497373684a1cb8127abc"
+    },
+    "ChainHigh": {
+      "imports": [
+        "ChainBoundary"
+      ],
+      "logsha": "2a60693d1e2b3463cc3ea83109409bcdac91b0d92e77b2f4a0c653c3e34c32bd",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainHigh.lean"
+        }
+      ],
+      "reports": 1,
+      "sha256": "31f6eaa767456ae02e0a2024bb6b8bcb02ea2a4d91ea8c50d12c995ba952a880"
+    },
+    "ChainLine": {
+      "imports": [
+        "ChainRatio",
+        "PairedGrid"
+      ],
+      "logsha": "68fc1064f2a0f22637ea7c0c8d8b5338b288de89d4b1e6e9e7550c3bb47f068d",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainLine.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "d0a4424bd1695aa0d3095f81ad9baca647f8455ad2529054760f03e511c2cd5e"
+    },
+    "ChainRatio": {
+      "imports": [
+        "Mathlib"
+      ],
+      "logsha": "6a6ee46db7a740d42da4827f1bde7220daf071a4c6b556c6b49afebb2acf83b3",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainRatio.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "13b673e2914e3694fd769320358ef5bdbd3d6c2e857dcc5ea22b85b41a159689"
+    },
+    "ChainSpin": {
+      "imports": [
+        "ChainDiagonal"
+      ],
+      "logsha": "957fce3061ce3ba8732c27c3ac068ab89eaddc1e3b6e4fc201d9a6d802facf0c",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ChainSpin.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "73ae7269b8bf5d1cd59df38a72c6e5ea8953e6232c1459e82f19f6d76efe3ea7"
+    },
+    "CharacterBound": {
+      "imports": [
+        "LevelPhase"
+      ],
+      "logsha": "b755c2cfa6f18381200df53086ae1e50bcefbdb80c4f1a57886b3e4627646938",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CharacterBound.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "3da5ef10cdf09b2a622950a29b7091600e6ce27cfaf93839c40b0cab79987997"
+    },
+    "ColorColumn": {
+      "imports": [
+        "SampledWord"
+      ],
+      "logsha": "d065a59b1d87473fc170936ae3837ddc59942038c1aa1b0c48d157a1b5c1a7a0",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColorColumn.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "2a60bac534d97d116b6be82fb99b3b49b5812fcaf21b7dbcaba1e7a1a697644d"
+    },
+    "ColorDerivative": {
+      "imports": [
+        "ColorModes"
+      ],
+      "logsha": "ae721f197f017c285199d85a999d0572096cf00859efc42cc8b51b42599d89f3",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColorDerivative.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "3028a2652c2d6f938901f9106d7a129ffeb4e79192dfe37108527224d965e58a"
+    },
+    "ColorModes": {
+      "imports": [
+        "ColorColumn"
+      ],
+      "logsha": "6c9c61e0bc3a38c13af016b5440e32f2f6de22d4fe596c50cf8c43772fc28e06",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColorModes.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "543049596f63ec1421e604ecc5976921a907af5fa74b71fd7b12985ddb903400"
+    },
+    "ColorRead": {
+      "imports": [
+        "SpinRead"
+      ],
+      "logsha": "8e616f523b96a0ca02728a749fc819ec0be09fe1e97494efc6c908e9a8b9b22b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColorRead.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "04a9396d52b5ecbecc4fad4b877839a5f9d2197327c4f4e93ca6553b2ac87453"
+    },
+    "ColorSites": {
+      "imports": [
+        "FlattenBox",
+        "BoxSteps"
+      ],
+      "logsha": "c400e68e055e2c12465cab992a85fa5fb2bebb41d06bd721fb500a2950ccdca6",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColorSites.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "ffce751c52c1b738636e77eb60646be3e496ca576a6e47a3c9e7f95851f8d3d8"
+    },
+    "ColumnRank": {
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "logsha": "36b0beaabf89b309d886170746060ceb017c8a56f9bad54e8c8b5e91e8d1e330",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ColumnRank.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "5ccdbbe1607cd746aff6424cae0ec56c0d3e7a4f7a801611fec0791accbba44d"
+    },
+    "Compression": {
+      "imports": [
+        "RegulatorProfile",
+        "XuGap.MagneticPairAlgebra947"
+      ],
+      "logsha": "6ed3e2420c23c87e1b464de50f86a2a8ab11e44f52c920b716075f5279e059e0",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "Compression.lean"
+        }
+      ],
+      "reports": 11,
+      "sha256": "c878cd6d796464689f0e2ba73c6f8e91719b11c32c7c8c425f3b7789afb2ec41"
+    },
+    "CovariantEdge": {
+      "imports": [
+        "FiberAction"
+      ],
+      "logsha": "27cb85512b3e300af4211d61157987a48bd3a3716b8b8c230a31bc7b2f21b92f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CovariantEdge.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "27b834e9c14e72919ccf5f8757b475d62c3764ca19363fe7d8f9a29a6f7b9b80"
+    },
+    "CovariantSeam": {
+      "imports": [
+        "CovariantEdge"
+      ],
+      "logsha": "9d5635958f6ae6d80aa922e253890d4248de6f76f9608f8d89139b6dc1f4ef78",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CovariantSeam.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "5f64ec4366de8ad9c9e4cb3e62e76d0c433c4b6e31919c8beea5f3ccf020af47"
+    },
+    "CoverSeam": {
+      "imports": [
+        "PhysicalMatrix",
+        "XuGap.NativePActualLift947"
+      ],
+      "logsha": "9480098f442a3435db539ea985dad3e69e684bda2ebc6dbc854e6bc43fcb93bf",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "CoverSeam.lean"
+        }
+      ],
+      "reports": 15,
+      "sha256": "8dc1dcd4d830de372e188a37efedc068b71b4783646cfa299b292dc1c996769f"
+    },
+    "DifferenceForm": {
+      "imports": [
+        "Resolvent"
+      ],
+      "logsha": "67372f0f30ab2a0f201432a041982048a91f6af1d87a4b61453dd83e226fac5e",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "DifferenceForm.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "0f5f6ea66d843df3f38e8919d88ddeb770969f311ffa5dd86a9eebe50db86d5a"
+    },
+    "EdgeDerivative": {
+      "imports": [
+        "CellTaylor"
+      ],
+      "logsha": "19354d2be9d6092ccd7b3bdbed985fb6a1322f21f8d9386dbf1645cefed5b724",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "EdgeDerivative.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "29d5c289dc97bff410909ba5087f87c4572ff0204e8b4613b6a753597be19587"
+    },
+    "EdgeEstimates": {
+      "imports": [
+        "CovariantSeam"
+      ],
+      "logsha": "cf80bd97e0ef8214eea71ee1028b2c672317154cd14c1e64a63bf60d956d6c25",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "EdgeEstimates.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "b93f83b3213ab5b5774ad3a74f508bde4240cb03624388f0e3738481bbd45b6b"
+    },
+    "EdgePrice": {
+      "imports": [
+        "PermutationPrice"
+      ],
+      "logsha": "b92915c7d5d3a28064237c6bf3040114a3bbf74d7c6d1d9a0040bf386d88f6dd",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "EdgePrice.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "88368cc5811d84782b3412c58d0b38a2c9555fcab66b4b1351dcb3fba623d881"
+    },
+    "FiberAction": {
+      "imports": [
+        "GridPatch"
+      ],
+      "logsha": "4d03dd4db1c68b561db4cdea678fa81069ebfb23d326ec99189c8fba39f35bb2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "FiberAction.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "a891416a25346865248a81680c58af120f12f61f21f945e9bd462629f795e3f4"
+    },
+    "FlatSteps": {
+      "imports": [
+        "GridShifts",
+        "XuGap.NativeSmoothBandGradient947"
+      ],
+      "logsha": "348fe624e037fb05cca1949c6ebe5e2243517a1fd0d9e9948118295ecab83774",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "FlatSteps.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "fab379e24a1a9ebf4fbfcc68bad919ccf53c5e06eee1fa92d11a0157349246cd"
+    },
+    "FlattenBox": {
+      "imports": [
+        "SquareWindows",
+        "FlatSteps"
+      ],
+      "logsha": "5f7f62acb4bb950fc8f9b8fd0959fdf292175d027e5ba478b64a94a18576fdb1",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "FlattenBox.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "1244079974d211ccd17c04f00e876bdc20a5c9d583451629a155892081dcb075"
+    },
+    "FourMissing": {
+      "imports": [
+        "ColumnRank"
+      ],
+      "logsha": "22ee04470cb8b07c8dd72d4cf12194253de06258c8e9a8b89e55a24927cabe0d",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "FourMissing.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "80bfcb4354164ccd714bb986944d200231affb7f4ef7a93329de3bece0cc22ba"
+    },
+    "GramEstimate": {
+      "imports": [
+        "GroundGram"
+      ],
+      "logsha": "afb9866ea4b681201c2d5d7320ae1b2df37f548022614935c0447f0690b1a13a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GramEstimate.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "600e2c6807fd9391d5a61a24eccd9de1dbe13a5a399d2432f2ffd7faf74dc03a"
+    },
+    "GraphReality": {
+      "imports": [
+        "MatrixBand"
+      ],
+      "logsha": "f9036385831bff59b8e412c2ef6790aa61ca37d631f5f7f0763b1cfcfc62d074",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GraphReality.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "e9e905b74bf50b0e90cd9d0aa12721f5cf64fc8961439a7e7d081b5e7e7e05ba"
+    },
+    "GridLift": {
+      "imports": [
+        "SmoothSquare"
+      ],
+      "logsha": "730c567b3edfa22eeb0d033ecedcd14d63627f0c4ba7e1e02e65ea2adab003ea",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GridLift.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "24e1cbcdb06338590a4fe0753a4af0ce14a2619b33a8dfa3df3ad17fe1efa1b7"
+    },
+    "GridPatch": {
+      "imports": [
+        "GridSquare",
+        "HaarVolume"
+      ],
+      "logsha": "60c0fa156b895690c1aa3ba67d1307611508a259caee8dd7e76104c91be9893b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GridPatch.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "eb4da9571b8c2e3f2f169fd4840ef5ac89ca2fdb216574a3dfb5af39efe35544"
+    },
+    "GridReads": {
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "logsha": "bb408c72059235a60fcad557a84fbe2f5b41665886e226644dd48911d86bc303",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GridReads.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "ec558256b531385f64b1b4c16f860bb55b3d7c473649fd60eb9cdc801299f773"
+    },
+    "GridShifts": {
+      "imports": [
+        "PlaneSpin",
+        "XuGap.MagneticGammaHermitian947"
+      ],
+      "logsha": "c771ae419552f2b15b14c5ea9443e748be98b674df340a84a3bf654724cea00b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GridShifts.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "762405ec720dd8de764f100c68f6553894dc96379651887d62862bb1e2618fc1"
+    },
+    "GridSquare": {
+      "imports": [
+        "GridLift"
+      ],
+      "logsha": "3bfcb3f506b40ad2bfebadf98fe5575f54a5180fb9576b3cee6a3b59640d242c",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GridSquare.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "9acc7facdae9fc1f6ed44b196bdae1f6146b0b36f9064bd959a4680368a24951"
+    },
+    "GroundColumns": {
+      "imports": [
+        "ColorDerivative"
+      ],
+      "logsha": "dbcfad01be1aecde1ec36d4895851437270eb7226a5dbbd09d35231d2b156c63",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GroundColumns.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "f3ecb790821e97b350843a111838da45e97f881587c49479578ab07f22c8b1c0"
+    },
+    "GroundCount": {
+      "imports": [
+        "PlaneSpin",
+        "OrbitFibers"
+      ],
+      "logsha": "2c48e52e84b5fe5d3a609ee691fb928e2072e13cdf14b9df7bdb313f36e94746",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GroundCount.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "b4b27fdb39afc8a87df95dafe0f1e2972d00320666665b0ae1c659c5fbd3b462"
+    },
+    "GroundGrade": {
+      "imports": [
+        "GroundGram"
+      ],
+      "logsha": "baa544cd94f5f511acf224d5c9c44f8df7f11694c06ea71d48ea579379597ff2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GroundGrade.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "98344796c839e258fe177733805ba469f506d098d8d8fb2665f250e030f16af7"
+    },
+    "GroundGram": {
+      "imports": [
+        "ReflectedGram"
+      ],
+      "logsha": "3ea4c3c46578b344cf5b48b469f0bf9848b70218a903730e36254479f5ae647f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GroundGram.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "ef052c54a0d8a8ad1f95739b64413294a6d0b144f0d3e3fb1e6eeaed96c0fe77"
+    },
+    "GroundPeriod": {
+      "imports": [
+        "GroundColumns"
+      ],
+      "logsha": "bb591517f4e1f28b5e123325534b207376147d4fcfd3747b1350fbf7389fb6b5",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "GroundPeriod.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "c7f5c39c928f765f48a8da4760b21790fba7e06c9dca16b6088672e229f13dba"
+    },
+    "HaarPatch": {
+      "imports": [
+        "MatrixBand"
+      ],
+      "logsha": "2656e84e6b67b7bae584f9bd17c0ef5da286e29b49403f403544a466378785c7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "HaarPatch.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "b1fe697712e3fbd842faea80f0a72a71610f093da7654618879ae34763f6ec8a"
+    },
+    "HaarVolume": {
+      "imports": [
+        "SphereCover",
+        "XuGap.MagneticScales"
+      ],
+      "logsha": "83a63479fcdfb416d3c557c3f2a87e3da17660ef96d84f70629fea23e9a814a3",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "HaarVolume.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "694cce0239601d9cf2fa37aef2c7ef1a17c1978faf6f470044d4d4e5e271d034"
+    },
+    "KernelSum": {
+      "imports": [
+        "TaylorWalk"
+      ],
+      "logsha": "faa5f3c6eead3c8e2026ad3586718da26c5f2a05e7dfb3b4552b233b041ff37a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "KernelSum.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "b4c45f54a5db945046197bb46516e20bd7edc0a06f6000a52cc73fd47e5e058a"
+    },
+    "KernelTest": {
+      "imports": [
+        "XuGap.ActualNativeBandOperatorMoments"
+      ],
+      "logsha": "27fbedc2e88443e27596050d1628f95bbf7af7af25df17059672c4879fd92567",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "KernelTest.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "d5e82ff89f1cbf25593f161a8dc8cfdffed3c3d06beda55aadaee9ab2b0a2eae"
+    },
+    "LevelPhase": {
+      "imports": [
+        "MagneticLevel",
+        "OrbitSteps",
+        "XuGap.NativeFourier947"
+      ],
+      "logsha": "79b6a1965c6661a380154a380101cf37c43923633ece1ff5122984998cefd7f7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "LevelPhase.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "e65b256264e04664692ab7290f3654878c3d1435f34f5c2cf219eab33f8bcc82"
+    },
+    "LinkChange": {
+      "imports": [
+        "SampledWord"
+      ],
+      "logsha": "af84fcccd696dcf2815dc1babc997c40b1c59e6d200a498d20e80a9f9365a27b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "LinkChange.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "9c1b38df59f8affa8aeab558cd6d36c7b30bf9184a9e745b8e61193dbc31d099"
+    },
+    "LocalizedWord": {
+      "imports": [
+        "MovePrice",
+        "KernelSum",
+        "SpinFree"
+      ],
+      "logsha": "6874149288e0397e02df192dd334ca63f17372831e4fdc5884cb4b6cf65e9a06",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "LocalizedWord.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "e1b49eca3f96ca1b3dcbf07985a954460cb3ef6998facb6b297adbc86a6b33c0"
+    },
+    "MagneticLevel": {
+      "imports": [
+        "OrbitFibers"
+      ],
+      "logsha": "dadc03148371d10a43c0cfe45bbc317b3402c9e5fff85aa7d42821763c9814b4",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "MagneticLevel.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "a80e44610a25583224ebf6eab620fbf6238a65ce34aa1c11fd6983bb31e38afa"
+    },
+    "MaskShift": {
+      "imports": [
+        "SeamMask",
+        "BoxSteps"
+      ],
+      "logsha": "160a17ddfb72a588e0667c44a383bf46f932a66fc8ea477086894f633fa734c7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "MaskShift.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "76d025f369097b90f9956efe12739ef238ffa6ba429f74b19c50a0f6d07b0ba1"
+    },
+    "MatrixBand": {
+      "imports": [
+        "PhysicalMatrix"
+      ],
+      "logsha": "03173b215ec8915b4d64beae6f56af3acea92170c2bf0835a66c227b1386e3a2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "MatrixBand.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "0d898ded6c7735b1fda2f51dd8e48bdb4b13dfd285c38d647c75092050856908"
+    },
+    "MatrixSchur": {
+      "imports": [
+        "MatrixBand"
+      ],
+      "logsha": "2b47d033d773a82889c2c72d1f362019e1156458349be8cd6087cb2da0e52f15",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "MatrixSchur.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "0c8cda959b0e7dd1103829001bf3f511cf0879afa423b405d04cdcf178b8ca96"
+    },
+    "MovePrice": {
+      "imports": [
+        "ReflectedPath"
+      ],
+      "logsha": "f9509f066befd06847683a741011073e74c4b8960c8bbde7c0976f7f99ce39a6",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "MovePrice.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "eda09913af23454b6455ad9a7da5902dc86af5a267e6f37c9b17e3aa55ef59c0"
+    },
+    "NativeAverage": {
+      "imports": [
+        "NativeFrame",
+        "KernelSum"
+      ],
+      "logsha": "8c2d3e990b6d6328b15d61db64ba0a6d71d9a510d6a99e16f371241cc4d3a7c2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeAverage.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "97251609942e1d805ed66a37db125774faa0530e9db411c24c05895cd4afa322"
+    },
+    "NativeCharge": {
+      "imports": [
+        "NativeReality"
+      ],
+      "logsha": "50df8b834cb7f075ebebc65aa7f915ae8a0cc63ef77087188d71a3d92b940738",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeCharge.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "4b94a9a96ae43a36896d81142d915bb25681eb3c290571ad7ea7b6b84bd7cc9c"
+    },
+    "NativeCompare": {
+      "imports": [
+        "NativeSign"
+      ],
+      "logsha": "c410622767eeaffce41083931a2b1f095a2304cb5b8c6c1a36ff6ad29e4e1909",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeCompare.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "e8cb160b8893759cb73307e6875ca1b5b7f964681369fa9eda94f9235f446ef3"
+    },
+    "NativeConjugate": {
+      "imports": [
+        "NativeSlots"
+      ],
+      "logsha": "34026ed7f6733d1f6fcd6abc1f7cbcae9f2bcea4eef981d89ddef04cbc5fa32b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeConjugate.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "735d830c27da0f5c9d8fe3ebc6eb2a984e52472e5f9b016821f51c8ba66cedd4"
+    },
+    "NativeFrame": {
+      "imports": [
+        "NativeLoops",
+        "WordPrice"
+      ],
+      "logsha": "4a312e0e28340c5693bba2f2b3f5a40f9f84ddb2317a1336130bea062bd53130",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeFrame.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "cfb4e52869a7acaee1d3dd84078333804ea6ec0ae99894f9a9780154cf7a85e1"
+    },
+    "NativeGrade": {
+      "imports": [
+        "NativeConjugate",
+        "BothTrials",
+        "MatrixBand"
+      ],
+      "logsha": "c3c6d51dc4fc4a50b968792a145934db5ca4fbec373801115cd132d73ac884b4",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeGrade.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "fc0ad51f3b305f4dd9f9ec1486f42027befe464d5edd3724a91970f30975849f"
+    },
+    "NativeKernel": {
+      "imports": [
+        "NativeAverage",
+        "XuGap.ActualNativeHalfOverlapComparator"
+      ],
+      "logsha": "b593ecbf188463a340a5cca082952107fb39847b6bcced94a1c95fb7ef7520c3",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeKernel.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "11a1b0186a7ead3b34887ce95180ce0ffd97461b4d6261cb11acc3a3f053e153"
+    },
+    "NativeLink": {
+      "imports": [
+        "NativeStep"
+      ],
+      "logsha": "76cb975f30564a556a64040af86e881a5b125d72756f114240e8fca425ce4241",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeLink.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "a535075b4f6a20f03205329f2223b08cc279f1f5e7aeb9f427e2f1541d984fe8"
+    },
+    "NativeLoops": {
+      "imports": [
+        "NativeSquare",
+        "XuGap.ActualNativeOrderedTransport"
+      ],
+      "logsha": "e946fa7b12f64a5d1363145d4996f384ac26d1305d90d02fe555f6d57f39d02f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeLoops.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "be146f66299608f610c26bd2a0450e0bcf774361fc6a838d810d76137a5bd5d3"
+    },
+    "NativeRates": {
+      "imports": [
+        "NativeCompare",
+        "XuGap.ActualNativePositiveBandBound",
+        "XuGap.ActualNativeStationaryGraph"
+      ],
+      "logsha": "a2337460ca27f0734e5996259b616f0ab4993e7d98794d16ad8d82656c56116e",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeRates.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "f975c8151eb8710b8f0cb724b59ec6c487973754175e6675f38c6ee765b948e9"
+    },
+    "NativeReality": {
+      "imports": [
+        "NativeSign",
+        "XuGap.ActualNativeQuaternionicGraph"
+      ],
+      "logsha": "1b0202b598c2a85808fd3356e6abeefad708c6dd24f4d01d1ebb57bc409ac880",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeReality.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "6b227308f6b7c288b9842e0bbf6e6d7c698ed75ab2f81fd17c87523b6a086113"
+    },
+    "NativeSign": {
+      "imports": [
+        "NativeGrade",
+        "XuGap.ActualNativeHalfOverlapEnergy"
+      ],
+      "logsha": "14fbcb165e5bbf7e3ebec275bdd4c1b774b5170491e967d926565df16ccd667d",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeSign.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "44ac03ac6deff57b715f52be050ac124dbe7270fb342a108b798abf8971a2dc5"
+    },
+    "NativeSlots": {
+      "imports": [
+        "NativeKernel"
+      ],
+      "logsha": "b9fac82701602957a50acfe81ed4d31d052a13276c21f5ad6553d6e948dd0ad7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeSlots.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "34180922162acc3014f5962a7827c45d75a584063c2599c44272237e38b7df7b"
+    },
+    "NativeSmall": {
+      "imports": [
+        "NativeRates"
+      ],
+      "logsha": "4d70326bbb69bf176020380e458b023217c4cb4aac43636fce5e39190ea04228",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeSmall.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "0cd40501e0a5ce5e520790a95170d44ed5a1c682f0478931c42b4a9fdf9128fc"
+    },
+    "NativeSquare": {
+      "imports": [
+        "NativeLink",
+        "LinkChange",
+        "XuGap.ActualNativeFinitePath"
+      ],
+      "logsha": "31ae8520e437dd9256389102a62d5bd8887ed67c19c7655794758fbb8892d245",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeSquare.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "fa9f330d17fbce9bbd0b5754c56af44c7f3ae8335990e7fe07555cec85299635"
+    },
+    "NativeStep": {
+      "imports": [
+        "ColorSites",
+        "ReflectedPath",
+        "XuGap.ActualNativeTorusWeight",
+        "XuGap.ActualNativeSpinColorLift"
+      ],
+      "logsha": "9a203520983e1bd1f5f0da9d9160d2c11df41acccb9425e9944806295068a131",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "NativeStep.lean"
+        }
+      ],
+      "reports": 10,
+      "sha256": "1efbf55fd077444c25c600f53815d06eb9627e8e4e2a9db51fbe49742e396790"
+    },
+    "NeutralDerivative": {
+      "imports": [
+        "TrialDelay"
+      ],
+      "logsha": "3360ae076b9efbba5eb2a1ea6e0046b12d997ac5e98f8f28d09a5b204f5988cf",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "NeutralDerivative.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "a81eb962eacfd134da1974102b7d3e04e25415e3c19789d353d54a0809d8e1ef"
+    },
+    "NeutralError": {
+      "imports": [
+        "NeutralTaylor"
+      ],
+      "logsha": "fa3ad5d1040b8be36e08fc1d3785cdc0aee553587a7bc4ed556cff47a0236e8f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "NeutralError.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "1114548c146f79d4a47f3cd68c9f4fd06639fc868a021a8135c24e869db44201"
+    },
+    "NeutralRead": {
+      "imports": [
+        "NeutralDerivative"
+      ],
+      "logsha": "5ca086952b00a2bfefd3d051f59d867d264c76dd934260c83d4054345432dbb2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "NeutralRead.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "92fa00aad1c95b77a5c5a01dfea7e44cb4f335d3c049721ec2ad9dd88b2999fc"
+    },
+    "NeutralTaylor": {
+      "imports": [
+        "NeutralRead"
+      ],
+      "logsha": "ae7de1892a55a6707f9c599ce282710fa085c29b7bc6d45db3cf333d8ce6bdbd",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "NeutralTaylor.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "031b9167ac1531fb26ac63f10d18b282f95e8bef5c5a8f7c323fd65fb4ea3617"
+    },
+    "OffsetPrice": {
+      "imports": [
+        "PermutationPrice"
+      ],
+      "logsha": "db70f235e9b9fae9a236276e0e7d5df8bfae25213d082d03bc0b3ea087bcf217",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "OffsetPrice.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "52f401aa3eb93060822454589f34ccd56084c735d8e6fa30530038dea0679659"
+    },
+    "OneTransform": {
+      "imports": [
+        "LevelPhase"
+      ],
+      "logsha": "e9df34860356cba8674f4f3b0775443c385830a655bda961b3caf1c525840b65",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "OneTransform.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "3a5b78929c6a2df65a71e9f57e40325d2ceaec54e1379db19695ddb2b8a872b7"
+    },
+    "OppositeGap": {
+      "imports": [
+        "AbsorbShift"
+      ],
+      "logsha": "21ed4ddf54ebfaa635c00aa8f43cfae8c811c6eb450b4489984b1d8331ae43d5",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "OppositeGap.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "196f88fa34480132cbb1fb2613cdae18c1d637a3cbbbf57e7f14b5aff32f91be"
+    },
+    "OrbitFibers": {
+      "imports": [
+        "PlaneEnergy"
+      ],
+      "logsha": "a316e13b2632a7d679b69c3c0c41823bd6658bedff282cba806174f9e5ebd490",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "OrbitFibers.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "8c5dc0680f567660b190ad5a773f024a8562b4c06f17c3db2b6ee242a7b545a1"
+    },
+    "OrbitSteps": {
+      "imports": [
+        "GridShifts",
+        "GroundCount"
+      ],
+      "logsha": "e353e7a292cfd18411977cda9d7778360b21180740f024b2f83aae5128422bbb",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "OrbitSteps.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "fbe5dc8a07fc8f0ed233b6e8ebb2fef47c726d808d5fc3e2fd5444673af020ac"
+    },
+    "PairedBlock": {
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+        "Mathlib.Topology.Instances.Matrix",
+        "Mathlib.Analysis.Complex.Basic"
+      ],
+      "logsha": "6e15a3510c909f2fa4d665c6c991e26ba315b65f847a75d6595ffe53d54c2bb4",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PairedBlock.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "33ba409ebbfcda487dc792df5def96919476d74390bf926bd82cc660bea38acd"
+    },
+    "PairedGrid": {
+      "imports": [
+        "SlotPair",
+        "FourMissing"
+      ],
+      "logsha": "f0219fcab6d854c59192d6a04ba68f187127eeac6fb5514dc546f3b3cac5a476",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PairedGrid.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "47606c014693de4a96909c1c70cfa798d9dacdcd37f748a4aad387af411efa16"
+    },
+    "PathTaylor": {
+      "imports": [
+        "SignedSteps"
+      ],
+      "logsha": "9ba955424d2a5dcc389216933149d175fbc8632b5ff467795ad8e45d44329111",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PathTaylor.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "cc90fa0cdadb98251fe12070985246dfb683e9823dd62e49eab10d126d6dd333"
+    },
+    "PermutationPrice": {
+      "imports": [
+        "LinkChange"
+      ],
+      "logsha": "7f2787fb94c6a58474f3957437bfe8e329093fe74d0838163dd11dfe01cbcfa9",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PermutationPrice.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "13f9bb2227b6c5180764c5861c207de0c10bce52136e8aa25021a48b0915862c"
+    },
+    "PhysicalGrid": {
+      "imports": [
+        "PairedGrid",
+        "ColorRead"
+      ],
+      "logsha": "2952796a1e2e806f838b2cba9b398787ae2adc0b40afe87eec558dc7e738eee6",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PhysicalGrid.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "88aefc837c785d7584bdccd9c82227fd22cc0a235aca84fbb244db4b2d753460"
+    },
+    "PhysicalMatrix": {
+      "imports": [
+        "PhysicalGrid",
+        "XuGap.ActualMagneticGraphClosure",
+        "XuGap.ActualU1AdjointAlgebraU01"
+      ],
+      "logsha": "2c0ec4860aa90d9fb4f4185cb3170de454d5be55b6978ecf2e79d79d2437ad34",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PhysicalMatrix.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "dcbc0bdeaeae8a0cd73909087228b151cbfe80c6fbc4344623cb05856f123aa7"
+    },
+    "PlaneAdjoint": {
+      "imports": [
+        "PlaneEnergy"
+      ],
+      "logsha": "b034721ae5eb830025c8855965f85d80dd4d89bcf4f3b4ff39e453fb4cc311d9",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PlaneAdjoint.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "a27a2bf26511ec119369407a7239e3bafa48a849bdd5e631407d610ac7383b22"
+    },
+    "PlaneEnergy": {
+      "imports": [
+        "TwoPlanes"
+      ],
+      "logsha": "9c6d1ac05ad659efb1bceee4ba94233e35ac6ac256110f7796db0d88f0fb07d4",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PlaneEnergy.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "4f18e44026a03ef6cb820ae38e7371fbae4cd5d6781f0c83534893cf0c6d46c8"
+    },
+    "PlaneSpin": {
+      "imports": [
+        "PlaneAdjoint",
+        "XuGap.MagneticSpin947"
+      ],
+      "logsha": "d9098482e75a317f7680d58598ccdbb88bf3a3e481e1a148030ec48affb3389e",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "PlaneSpin.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "90110c73ce711711d5b613fd14aaac18e7a3cac01319b9b11f7dbec2ce7e3e21"
+    },
+    "Profiles": {
+      "imports": [
+        "GridReads",
+        "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Topology.Algebra.Support"
+      ],
+      "logsha": "095987dd8b47815a3f400666e299305406e8ec06fac99e55fab8a0c2ee946857",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "Profiles.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "0521e9042c276489534052900e4b6644813a7b68eda6a096ed49252dd062d6f3"
+    },
+    "ReflectedGram": {
+      "imports": [
+        "GroundPeriod"
+      ],
+      "logsha": "26bab25fb111abbb0b0de334eca1cf02476890c2ce4f5fb60538a0a951bbe487",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ReflectedGram.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "c30a811e88d99e89f1d90afe1e643c4fb5e6a1c4ca679f10b7f77eec8641ce5e"
+    },
+    "ReflectedPath": {
+      "imports": [
+        "RegularDifference",
+        "Shortest"
+      ],
+      "logsha": "dfa23aaa104b1ff19eb075fa34c1d942cdf20f3eabbc56f2a4fdd340a8b4336a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ReflectedPath.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "c2229120e9f1c0ae62189778135b7d051d746bed87cc95b979b7d5315c7cf91f"
+    },
+    "RegularDifference": {
+      "imports": [
+        "DifferenceForm"
+      ],
+      "logsha": "8b8c2af4bbbd9a5fa5a65eb1b13ebe61df332bdf1ee0b52a3ec807efd3df7b6e",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "RegularDifference.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "842f0c4cc1e1f8e91fc012a193b2b7dec4af06c6fce36354d7882a308a95819b"
+    },
+    "RegulatorProfile": {
+      "imports": [
+        "Profiles",
+        "XuGap.ActualFiniteSU2OverlapU01"
+      ],
+      "logsha": "a7c8e3ef99e350da5ae06a1998ebceeadda89926f875527a8b29457843ebc6c8",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "RegulatorProfile.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "6b88ec6105b3b64f55415919edb13320cce23d20a974f58cd02c936348d05111"
+    },
+    "Resolvent": {
+      "imports": [
+        "GridShifts"
+      ],
+      "logsha": "d1eb713c5708ed83d54fcc0a382e79677110fdf85c249542be6aab72b8650769",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "Resolvent.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "b8b5275f351b3d96ec560c29dbad1ed68bf6226fd183f24f85efb4170d437ed2"
+    },
+    "SampledBand": {
+      "imports": [
+        "NativeCharge",
+        "NativeSmall",
+        "BandData"
+      ],
+      "logsha": "77c668698c32b18528104b30106510f145b2c38fbf80545c54eb7e4beb6a2b96",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "SampledBand.lean"
+        }
+      ],
+      "reports": 1,
+      "sha256": "19663741bd9b575f962a2ae4d543ee84f51ade3f0c964c1f2dc3c8933ca21c98"
+    },
+    "SampledWord": {
+      "imports": [
+        "WordMoment"
+      ],
+      "logsha": "509e2c0107557732308628a4434f4852bd379aae54c48b6e06e4a78ce27f2c21",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SampledWord.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "ed45b2c3d5cf35b7efb0d7647fd67f6ae7e62678280ed670096a8972fd190d9d"
+    },
+    "SeamMask": {
+      "imports": [
+        "CharacterBound"
+      ],
+      "logsha": "9cc56092b913d02670774a1fb11b479037687df6ac974500eeb59f0c74fc3732",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SeamMask.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "fa66ddc72becb289b693517eaf5e30c75cf586b6cde5b8144694ef415ce1fb39"
+    },
+    "ShiftCapture": {
+      "imports": [
+        "TrialCapture",
+        "OppositeGap"
+      ],
+      "logsha": "da7459f320912d15790d007767ba2207c86af4fddf4875d514d2455d24ac72d1",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ShiftCapture.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "39abfccb8b859b618c7f8712e939f9c0b209db78cd9e65308c1eceb9c6167c60"
+    },
+    "Shortest": {
+      "imports": [
+        "PathTaylor",
+        "KernelTest"
+      ],
+      "logsha": "8eff50439b1a4885fbc6d59299592c217328011fc20a5f5d0467beb80fbe17e9",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "Shortest.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "2525a24acc1a0a767da6baa90ede7fc074ac45f0c413703a2b62dd6430e58bb1"
+    },
+    "SignalBound": {
+      "imports": [
+        "NeutralError"
+      ],
+      "logsha": "ee4b52d40d0f177cbf207bab92790fd9d252ab1ccc521fe8fa12397932d76c7f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SignalBound.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "c3f0fbd43849faac1ff21e4f9afb68c17d61167df610b874f6333fd51172b667"
+    },
+    "SignedSteps": {
+      "imports": [
+        "EdgeEstimates",
+        "XuGap.ActualMagneticPathTransport"
+      ],
+      "logsha": "1749412bfe31e0b25f0388c1cc5a82061ba3cc3045146414630739d0c362b2eb",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SignedSteps.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "50a7ad0564968e763303237bff3b590cbadfa52fac063c4c123f69b88dd5da18"
+    },
+    "SlotPair": {
+      "imports": [
+        "Compression"
+      ],
+      "logsha": "863b01e837577790cf725645c6a736107db6237c33566480e6aac793bf0355ec",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SlotPair.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "ada9d066b0171a9db6f9a42f082478e273d3c8f7c07538188ec6c46e849795cf"
+    },
+    "SmoothEdge": {
+      "imports": [
+        "ThetaEdge"
+      ],
+      "logsha": "1fb52f5417a972a612d95fd31dd3933e52c818eef0858958af1c6ad0589a1df3",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SmoothEdge.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "c18c284f9fa3f7d666de6682ffa1819c3a5e0d172c858c6a80bc6a869c9bac26"
+    },
+    "SmoothSquare": {
+      "imports": [
+        "EdgeDerivative"
+      ],
+      "logsha": "2ebf2c9a74f71e9b82bb4591b0625e7723ab6da2c4c77734d6f021dd9e60d804",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SmoothSquare.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "d2995ab030f74604a0d920d14383f704c79f76b101c101743c3c82ec3154eac8"
+    },
+    "SmoothTransfer": {
+      "imports": [
+        "MatrixBand",
+        "XuGap.NativeMagneticActualCoercivity947"
+      ],
+      "logsha": "56996c150335106de7e375e55322961fcde3679bf89f4231f4c70140ac776045",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SmoothTransfer.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "77a1c551d7c8ec2654e8429720d240517cc624c5e4559cc2a3b2d7919d5655f7"
+    },
+    "SphereChord": {
+      "imports": [
+        "HaarPatch",
+        "PairedBlock"
+      ],
+      "logsha": "a330def9d09ae4dca7c719d0ef3b8daf4c4365f85f32c4e55e04b34c9cab991d",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SphereChord.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "1ca0a926cadc6f84e1775e34a072d8d19d185a5040c7d82a1e404025df3caf31"
+    },
+    "SphereCover": {
+      "imports": [
+        "SphereChord"
+      ],
+      "logsha": "6b4d21321bec899742b5ec60fe47e87366e39832dbacb142d8075c67a81af174",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SphereCover.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "6206124271f6beaa68f9e6bb1d3b4fbb565b06a027280b237a4600f7eb8b7b9d"
+    },
+    "SpinFree": {
+      "imports": [
+        "TurnSpin"
+      ],
+      "logsha": "d8fa2e02e6d3d9cf0dcef7aa0c96d636e5ea9aa00a8342f3b96c7b9e4a6dc50f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SpinFree.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "d8e7b7928d17d1719c8722f2ba078a3904580ab86ac344ca2d020b2103a22fca"
+    },
+    "SpinRead": {
+      "imports": [
+        "XuGap.MagneticSpin947",
+        "XuGap.ActualFiniteSU2OverlapU01"
+      ],
+      "logsha": "b133994314c3b9c1367460ceeb2fb15e15ca3590d0357754bd88bdf238ba9cd9",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SpinRead.lean"
+        }
+      ],
+      "reports": 18,
+      "sha256": "bd81c716f8958004773000ff4efe29aff7f1e6484ebb658cc871feeea13395a1"
+    },
+    "SquareWindows": {
+      "imports": [
+        "MaskShift",
+        "WeightedView"
+      ],
+      "logsha": "97d229007048bb80b32e3386b197c3ec5c8c9242e7f9a6773176a70324e1145a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "SquareWindows.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "2ff01d14caf2d0b0ee39610c2b4c275e1c46d33e7ded6ef6952029a87b0a41d6"
+    },
+    "TaylorWalk": {
+      "imports": [
+        "CenteredCost"
+      ],
+      "logsha": "fddbfb9e04aecbca363850a8fd47bd69cd792c679c935d937557eeaf91e6b229",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TaylorWalk.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "cdb0bdc30fe9497bc5c99030528c5b1e7e7adc066608e840f8a13772d69cc49b"
+    },
+    "ThetaEdge": {
+      "imports": [
+        "CayleyLink",
+        "XuGap.NativeMagneticNeutralLift947"
+      ],
+      "logsha": "7598e906a67cffcfe7d44faf66a55f550eae7bf98b644713b83647dea12a4b84",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "ThetaEdge.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "3ab835be83295d7474ececc4c47c5dcde0ef0fee6c61534f2c2bb24aab98fa1a"
+    },
+    "TrialBond": {
+      "imports": [
+        "TrialDelay"
+      ],
+      "logsha": "89aea1fd18cffa79a07d6d757f445549b17696265e8fc3a83878786fb256609f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TrialBond.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "36e451a6a5fbc7eb6ca71eee86b9b0abdda7049639341cc56754583939ede013"
+    },
+    "TrialCapture": {
+      "imports": [
+        "TrialBond"
+      ],
+      "logsha": "7c603977f9dbb4e3fe1a8dea4c1dae55ed8f7b547c376b9a7dec77d50432cb2a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TrialCapture.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "1b7b6c0c2b9cbb6f3f0a46c1aeb2e152efb015a55c46d49a2284eac1cb2d97ff"
+    },
+    "TrialDelay": {
+      "imports": [
+        "BothTrials"
+      ],
+      "logsha": "a39236200a65b506d5a670f91a68f816b766ce8354dd9c0b29779666e951a77a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TrialDelay.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "f200cfaab52a19f4031e2393686f649e27eaaa11d21c56d91f628944d393d709"
+    },
+    "TrialFamily": {
+      "imports": [
+        "GramEstimate",
+        "GroundGrade"
+      ],
+      "logsha": "9913a4b27576ab3315fb9253b3064011aa64604d3cac5b4f8e2d54294ca38edc",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TrialFamily.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "f53e971ec5d99ab71d8de8a8a0c8996e75dcd021b9b87166d85796624fba56a7"
+    },
+    "TurnSpin": {
+      "imports": [
+        "GridShifts"
+      ],
+      "logsha": "bde083a14001e93f402f0860c5e31544d062939924ed8ea46815e4992fbaff29",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TurnSpin.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "4ca42a26034bae8c7f4775795fdf747193c3a804179c8149ca3e1494f1a035f2"
+    },
+    "TwoPlanes": {
+      "imports": [
+        "ChainSpin"
+      ],
+      "logsha": "672b7b4b432a06a276f990ccd2545679b35b64fbcfc78f785a44fcebd493fb6b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "TwoPlanes.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "d6643da042ba6e9f49daf009346af5b1f1e1c94931b84a2cb165d75a1345a431"
+    },
+    "WeightedView": {
+      "imports": [
+        "LocalizedWord"
+      ],
+      "logsha": "9cab08a79776cb9e7f6fb3695cab3cad52759c3a74c5b2fa486bb3b990f72554",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "WeightedView.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "01245d95c1a1e3bfc7a9c39c3062156b240c8f4e7250239f590aa37670d3bcb1"
+    },
+    "WordMoment": {
+      "imports": [
+        "Shortest"
+      ],
+      "logsha": "56ed5378e1df826aed5af058481f58bc873f291c425571dcf4d0cde6352d7985",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "WordMoment.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "ceaea088e81638b04c84a7a1789356f746d3de9f49f20f32d7122da01334c8c3"
+    },
+    "WordPrice": {
+      "imports": [
+        "OffsetPrice"
+      ],
+      "logsha": "548ed65cddb84f2cd64ff754f711caf64f9c293b1f3d97fac1b7e1815d4f9464",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "WordPrice.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "71a59b577474943d3ea2539cf7bb0532a090bcd721aaa4d40515f210db93d280"
+    },
+    "XuGap.ActualFiniteSU2OverlapU01": {
+      "imports": [
+        "XuGap.ActualSU2HaarU01",
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Analysis.Matrix",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.GroupTheory.Perm.Sign",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "logsha": "2ee49836bf74fef360937d8da53dc755d8bac4cad6104ea904978f5adf3361c0",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean"
+        }
+      ],
+      "reports": 9,
+      "sha256": "e07dc06169c8050165ab9497b5288218a9c832e4d59d9122d36ee9c39674acc0"
+    },
+    "XuGap.ActualNativeHalfOverlapEnergy": {
+      "imports": [
+        "XuGap.ActualNativeHalfOverlapComparator",
+        "XuGap.ActualNativeSignSchur"
+      ],
+      "logsha": "b87919ba1692aa8d4066b7ebb5e61351a384284eaef07534a1aebed4ca5ee50a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228/ActualNativeHalfOverlapEnergy.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "0ed9c0fb2c0aba81629bf9b76d6faa4d4c78a740b80cd474e50624b913614aff"
+    },
+    "XuGap.ActualNativePositiveBandBound": {
+      "imports": [
+        "XuGap.ActualNativePhysicalSignMatrix",
+        "XuGap.ActualNativeSpectralProjection",
+        "XuGap.ActualMagneticGraphBound"
+      ],
+      "logsha": "e7e8e0056fbb0ec3a226b192caf45d4b1f9ede59de82383943a8484fc6a3999b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "NativeGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_actual_half_overlap_stationary_graph_20261228/ActualNativePositiveBandBound.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "4cadde397088f48b2029dd98cf9e3297d08df7359dfa83d566483771dac72ec7"
+    },
+    "XuGap.ActualSU2HaarU01": {
+      "imports": [
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Topology.Instances.Matrix",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "logsha": "58b557cc2184e37926393889c369218fde73b183739c3e338fd0c9e0a95e38f6",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean"
+        }
+      ],
+      "reports": 9,
+      "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85"
+    },
+    "XuGap.ActualU1AdjointAlgebraU01": {
+      "imports": [
+        "XuGap.ActualU1GaugeAdmissionU01",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NoncommRing",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "logsha": "6684ca6bece968036ff7a94726b1a41abe53f6f7d3b3931d3105e87371785e12",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointAlgebraU01.lean"
+        }
+      ],
+      "reports": 17,
+      "sha256": "013e20c839bf19650686a5af80b22ee94c281f348e278693d99b3add56a8d436"
+    },
+    "XuGap.ActualU1GaugeAdmissionU01": {
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.LinearAlgebra.Matrix.Adjugate",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "logsha": "6d1687dd88cdfcabcd3baa0bcc0ebd6754923b887e110cb75a665a238040b2c7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean"
+        }
+      ],
+      "reports": 17,
+      "sha256": "84e7022de757f355fd635baf6eaae87026e105e3c9792353a17d8be8d86e6fd3"
+    },
+    "XuGap.CompressedPair": {
+      "imports": [
+        "XuGap.KernelFloor"
+      ],
+      "independent_log": "DONOR_XuGap_CompressedPair.txt",
+      "logsha": "1228d9389e02d867fc642ace354224c566ee488c6e59b08ad74c8e1e17f9132e",
+      "matched_parent_manifest": [],
+      "reports": 5,
+      "sha256": "a65b636e29fb441f44585c0933d5f78c2c50b5ff804f0c1524449f018deae07a",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/CompressedPair.lean"
+    },
+    "XuGap.KernelFloor": {
+      "imports": [
+        "XuGap.KernelPairing"
+      ],
+      "independent_log": "DONOR_XuGap_KernelFloor.txt",
+      "logsha": "14be886c1c558930e275c00cbf85c99dd44d8f4fdd6cdcb7aacf49583da97e70",
+      "matched_parent_manifest": [],
+      "reports": 4,
+      "sha256": "5559e8e37e35c9fe8bfd11ebfc540870458a44c2569024820cc588f6edad25a8",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/KernelFloor.lean"
+    },
+    "XuGap.KernelPairing": {
+      "imports": [
+        "XuGap.KernelTrace"
+      ],
+      "independent_log": "DONOR_XuGap_KernelPairing.txt",
+      "logsha": "f81e9ee67f5d7d205268ed66892b6198dfc0341420c962454322a38f917a2002",
+      "matched_parent_manifest": [],
+      "reports": 5,
+      "sha256": "1a3dd3ee65afe3cb8616f7f36817866fb3acc3252ec64c00283e17cbfc16fcd8",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/KernelPairing.lean"
+    },
+    "XuGap.KernelProfile": {
+      "imports": [
+        "XuGap.CompressedPair"
+      ],
+      "independent_log": "DONOR_XuGap_KernelProfile.txt",
+      "logsha": "5faaef3e0ddf4bf8d167ff7c17cd43fc2efea7bffa3c6892cca8ba95277262b5",
+      "matched_parent_manifest": [],
+      "reports": 5,
+      "sha256": "390ae56ef7a781a66eed64639240e1fe14a9dd6407612b8dd3c765bb0d3262c6",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/KernelProfile.lean"
+    },
+    "XuGap.KernelSection": {
+      "imports": [
+        "XuGap.KernelProfile"
+      ],
+      "independent_log": "DONOR_XuGap_KernelSection.txt",
+      "logsha": "db0dc8728673f0951738dd523ee666a965e1906189d23c7619505e22f322e074",
+      "matched_parent_manifest": [],
+      "reports": 3,
+      "sha256": "c6792004e30d1b3fe9ae6b9995de0393863fec2b959b7829f813bfe6ed226f9b",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/KernelSection.lean"
+    },
+    "XuGap.KernelTrace": {
+      "imports": [
+        "XuGap.VacuumGram"
+      ],
+      "independent_log": "DONOR_XuGap_KernelTrace.txt",
+      "logsha": "dcac9800a174ebddd1097012aeb160aeefeef2cc962c3b6810a1d0037606e871",
+      "matched_parent_manifest": [],
+      "reports": 7,
+      "sha256": "e922035d71eeb850405f600ff7d6e769bd80d472f673038360c82d5396041339",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/KernelTrace.lean"
+    },
+    "XuGap.MagneticNeutralCircle947": {
+      "imports": [
+        "XuGap.MagneticCovariantFourier947",
+        "XuGap.MagneticLandauUnwrappedMoments947"
+      ],
+      "logsha": "d5f20412db99cd9719f0609d77563ddd99d7d1f86682a218747722c129d67b5b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticNeutralCircle947.lean"
+        }
+      ],
+      "reports": 1,
+      "sha256": "ce750c491a258d3e56c556be6083ad4126fdb557228a997db2b30185b74fa174"
+    },
+    "XuGap.MagneticNeutralEnergy947": {
+      "imports": [
+        "XuGap.MagneticPhysicalEnergy947"
+      ],
+      "logsha": "b62166ddefec38e00f35b01d5817bc69d56f0aa5568cffb1a165f03bd3718cda",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_neutral_full_20261228/MagneticNeutralEnergy947.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "dda7a30e7c8a65985913216cddfce0f4fddf46cc5b9ccb782d3874c6e5297ede"
+    },
+    "XuGap.MagneticNeutralInterval947": {
+      "imports": [
+        "XuGap.MagneticNeutralCircle947",
+        "XuGap.NativeGridHaar947"
+      ],
+      "logsha": "0f0144598c7b9fa83b18b60945aca4704a1b27fd9f30a10b2c00ea611d595dad",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_smooth_grid_20261228/MagneticNeutralInterval947.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "2723f1ece2956a9b5dea4019e9c4ab054b308ca5a3027f534d7dc20fe5d982b1"
+    },
+    "XuGap.MagneticNeutralPhysicalFloor947": {
+      "imports": [
+        "XuGap.MagneticNeutralEnergy947",
+        "XuGap.MagneticNeutralPhysicalSlot947",
+        "XuGap.MagneticSpinComponentEnergy947"
+      ],
+      "logsha": "3b3802157a394dd60b414fd1e1f0ccfc9da4bb798c50ab72cd40ec012ccbd22b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_neutral_full_20261228/MagneticNeutralPhysicalFloor947.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "0eb0f418813fb8d3a8f1f227574285f01614646e864bc04e454b03c242e9b0d1"
+    },
+    "XuGap.MagneticNeutralPhysicalSlot947": {
+      "imports": [
+        "XuGap.MagneticNeutralRectangle947",
+        "XuGap.MagneticPhysicalScalarSlices947"
+      ],
+      "logsha": "57068fead169e8554949cce5cbcf70a6d16b1c840394a4adcbe49731f279ff95",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_neutral_full_20261228/MagneticNeutralPhysicalSlot947.lean"
+        }
+      ],
+      "reports": 1,
+      "sha256": "d6cb66a1967309194f4edcee4c2b5b4cee458ab22f6dda91d83ff69f96f36f53"
+    },
+    "XuGap.MagneticNeutralRectangle947": {
+      "imports": [
+        "XuGap.MagneticNeutralInterval947",
+        "XuGap.NeutralProductMean947",
+        "XuGap.MagneticMeasureBounds947",
+        "XuGap.MagneticSmoothResidueGraph947"
+      ],
+      "logsha": "9952af26815d07e44a5184b3d5cc56f67d344ebbe0198bd9cb329759ea5ee863",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_neutral_full_20261228/MagneticNeutralRectangle947.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "822075e3dddd43c73dffbae3b4bb5976e2b48392e4d8c76733255bdf20f5947a"
+    },
+    "XuGap.MagneticPairAlgebra947": {
+      "imports": [
+        "Mathlib"
+      ],
+      "logsha": "36784d4413da655e63abbae883760547376fe6375eb8a806b27d8a927a7e1422",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_formal_20261228/MagneticPairAlgebra947.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "1bcaa5de3a98a82ee4d1a32d2b307b41d7ed17c8aafbba959b31a58047857e0b"
+    },
+    "XuGap.MagneticScales": {
+      "imports": [
+        "XuGap.PairedProfiles"
+      ],
+      "independent_log": "DONOR_XuGap_MagneticScales.txt",
+      "logsha": "ab6999f08bc726c8e5cb77f57e8064e45d9d36581e6b1c0d1cb8e26bc2506991",
+      "matched_parent_manifest": [],
+      "reports": 9,
+      "sha256": "3bc31975833f5417e7fcee4546ae1329afd98f19223eee6fdda29260f95935fc",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/MagneticScales.lean"
+    },
+    "XuGap.NativeFourier947": {
+      "imports": [
+        "Mathlib"
+      ],
+      "logsha": "750d10c8195960c8838e63ebb520b4bea52cb15748bf008d19adb4600744d340",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_free_gradient_20261228/NativeFourier947.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "f74493579ac6c2d48dd33cac5a3c0696e1aa235332e49b85d4c2d4f0c56e29c9"
+    },
+    "XuGap.NativeFourierGradient947": {
+      "imports": [
+        "XuGap.NativeFourierParseval947",
+        "XuGap.NativeOverlapGradientSymbol947"
+      ],
+      "logsha": "f243b25b3dba405873f000ec8d3184228ad0472dbf81bb5e6365fb2f0c08d394",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_free_gradient_20261228/NativeFourierGradient947.lean"
+        }
+      ],
+      "reports": 6,
+      "sha256": "10857e8cfcc550feaa720e611b4853e4dba83e555beffa24cc0df8822acccd8b"
+    },
+    "XuGap.NativeFourierInverse947": {
+      "imports": [
+        "XuGap.NativeFourierParseval947"
+      ],
+      "logsha": "8040f5436ddfdbdd71c26d82fd0f624731260f8785bbb234850181fca45a34d7",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_free_gradient_20261228/NativeFourierInverse947.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "666aa9375ee39c2ba2f4214b8686330eda3d2c350805fd5a963b47f82504725b"
+    },
+    "XuGap.NativeFourierParseval947": {
+      "imports": [
+        "XuGap.NativeFourier947"
+      ],
+      "logsha": "01fcb1547e13536f0c1975eb96513fcf84214583abc41a9bfc067290c2b35d61",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_free_gradient_20261228/NativeFourierParseval947.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "3863237b3122fa78cc5711118fe731c6f5ba2811c88740e62ce45973cb9fc6ab"
+    },
+    "XuGap.NativeMagneticActualCoercivity947": {
+      "imports": [
+        "XuGap.NativeMagneticSmoothCoercivity947"
+      ],
+      "logsha": "1284f7dd62d7166c00393e5ac392af2e352b8fab10f3492bfb196f4a2bbe687a",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticActualCoercivity947.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "0ebb632d21c4c7ca406c71f00ec072942ee6ea6cdf4f3ecaede0a6084a99c92b"
+    },
+    "XuGap.NativeMagneticColorL2947": {
+      "imports": [
+        "XuGap.NativeGridChargedGram947"
+      ],
+      "logsha": "0c95141ccd6497114cc2210db2ec4cdf0b57805f839b7e715a6aeb987069362f",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticColorL2947.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "18a2c3f1ef50c80087a6f125b839315f9220eacec14eb0e5bde443087ab6b4eb"
+    },
+    "XuGap.NativeMagneticColorPerturbL2947": {
+      "imports": [
+        "XuGap.NativeMagneticColorL2947",
+        "XuGap.NativeMagneticPerturbBound947"
+      ],
+      "logsha": "92df50dcd2e044e166471bc4eb6410ebff71f1da0858cddbc64ed9a1d8b09aa4",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticColorPerturbL2947.lean"
+        }
+      ],
+      "reports": 8,
+      "sha256": "3dd8fa47ad0bdf7b6b678f50367844eab479176bc13ef4b2c59351f6fa834bb3"
+    },
+    "XuGap.NativeMagneticGroundReaders947": {
+      "imports": [
+        "XuGap.NativeMagneticNeutralLift947",
+        "XuGap.MagneticDiracGreen947"
+      ],
+      "logsha": "0a90ec3379a690daa1c8b3db0d958f80500b7ea50a19ffc38ef247816e6b86f9",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_coercivity_20261228/NativeMagneticGroundReaders947.lean"
+        }
+      ],
+      "reports": 2,
+      "sha256": "45414e8d0c0f30e95c906dc0cb4ec9e7d674bb342bd99f868609af4f142496ca"
+    },
+    "XuGap.NativeMagneticOppositeFloor947": {
+      "imports": [
+        "Mathlib"
+      ],
+      "logsha": "78e4b9b5909d24305e07c036a999b62c69eb390a8497d19dad0701cea68de36e",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_alternative_20261228/NativeMagneticOppositeFloor947.lean"
+        }
+      ],
+      "reports": 3,
+      "sha256": "f38c76d937ebe89bf3add3a6ce7773b1592f51889d957712c55e510e1f7a5a08"
+    },
+    "XuGap.NativeMagneticPhysicalFloor947": {
+      "imports": [
+        "XuGap.NativeMagneticPhysicalRows947",
+        "XuGap.NativeMagneticPhysicalPerturb947",
+        "XuGap.NativeMagneticOppositeFloor947"
+      ],
+      "logsha": "434e977ac5355b57108ed3dba211fe9e8c8b56d0a27f4c6df3ac986e5307e8fc",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticPhysicalFloor947.lean"
+        }
+      ],
+      "reports": 10,
+      "sha256": "ede076b0a3e7e273030655d521ee96e30e63950fe657677dce705e46b1dcfd57"
+    },
+    "XuGap.NativeMagneticPhysicalPerturb947": {
+      "imports": [
+        "XuGap.NativeMagneticColorPerturbL2947",
+        "XuGap.MagneticPhysicalScalarSlices947",
+        "XuGap.MagneticNeutralRectangle947"
+      ],
+      "logsha": "db188fbffc133e5ab4f6703194306dbcd1f9f2cdb6df55a3aa85006d04dda465",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticPhysicalPerturb947.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "a3db575226cb226c6e86f381508dc74f431576331c1d3eae4f9b91cba2e1523b"
+    },
+    "XuGap.NativeMagneticPhysicalRows947": {
+      "imports": [
+        "XuGap.NativeMagneticColorPerturbL2947",
+        "XuGap.NativeMagneticUnperturbedOpposite947",
+        "XuGap.NativeMagneticGroundReaders947",
+        "XuGap.MagneticCoverCov947"
+      ],
+      "logsha": "dd7c418a68107ea45a754bc10a101ad80c248d15c2e857fb0a6936173241e297",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticPhysicalRows947.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "395859d74c0fda90a34980a902903ec0f91b9bb5e29021aaa878aff5f7c2aa3a"
+    },
+    "XuGap.NativeMagneticSmoothCoercivity947": {
+      "imports": [
+        "XuGap.NativeMagneticPhysicalFloor947"
+      ],
+      "logsha": "a5cdb5df624ccfa41911a02cefc1e5e69aae4d332eef8d9e025ea5ecef3bf368",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticSmoothCoercivity947.lean"
+        }
+      ],
+      "reports": 4,
+      "sha256": "fcf1216be7d750900f0917ee6a9deba5efb06d99d9d41b4f97da93bc1288c410"
+    },
+    "XuGap.NativeMagneticUnperturbedOpposite947": {
+      "imports": [
+        "XuGap.NativeMagneticNeutralLift947",
+        "XuGap.MagneticNeutralPhysicalFloor947"
+      ],
+      "logsha": "fef3f57e4aede5016c880322b34e9594a63b53d694a9684591369b4f43ccedf2",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_p_coercivity_20261228/NativeMagneticUnperturbedOpposite947.lean"
+        }
+      ],
+      "reports": 7,
+      "sha256": "74b547d47896380477f8cf065257f5bee1f8c87597f160fe12d1a693cfd5a02c"
+    },
+    "XuGap.NativeSmoothBandGradient947": {
+      "imports": [
+        "XuGap.NativeFourierGradient947",
+        "XuGap.NativeFourierInverse947",
+        "XuGap.NativeActualSmoothBand947"
+      ],
+      "logsha": "f988706764dbdcd9587913f040fce8a9fa624d4e9246cf944028d5b6ef554f8b",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_native_smooth_band_gradient_20261228/NativeSmoothBandGradient947.lean"
+        }
+      ],
+      "reports": 5,
+      "sha256": "1c8194c55ca06616f77b17bc662c0a36cd3baa13bf35b568fb8bb0929d9b54fd"
+    },
+    "XuGap.NeutralProductMean947": {
+      "imports": [
+        "XuGap.MagneticProductKernelBound947",
+        "XuGap.MagneticTensorKernel947"
+      ],
+      "logsha": "608932c6e3e95117f08796e08a29db89ff75c76d2b987ebf4491c0b742a3ae70",
+      "matched_parent_manifest": [
+        {
+          "manifest": "MagneticGrid/PINNED_AUDIT.json",
+          "source": "n1/research/mass_gap_magnetic_smooth_grid_20261228/NeutralProductMean947.lean"
+        }
+      ],
+      "reports": 9,
+      "sha256": "7219c66b1e10a0a453aa9444dbbab38813f85f856cdbc4c11ac52465075cc833"
+    },
+    "XuGap.PairedProfiles": {
+      "imports": [
+        "XuGap.KernelSection"
+      ],
+      "independent_log": "DONOR_XuGap_PairedProfiles.txt",
+      "logsha": "ebf4ef3fee974916c6186eb018179e99aa12ea39333ffcd71a4b47a9e24604b6",
+      "matched_parent_manifest": [],
+      "reports": 8,
+      "sha256": "eee564def00d63d9286fddc20f4b0ebcdd68f5f8b087426056ca183a1c95b1c8",
+      "source_in_main": "n1/research/mass_gap_formal_20261227/XuGap/PairedProfiles.lean"
+    }
+  },
+  "native_parent_proof_commit": "77bf96e6c42484dbd306731409c9aebd5c081540",
+  "num_modules": 161,
+  "order": [
+    "ChainRatio",
+    "GridReads",
+    "XuGap.ActualSU2HaarU01",
+    "XuGap.MagneticPairAlgebra947",
+    "ColumnRank",
+    "XuGap.NativeFourier947",
+    "PairedBlock",
+    "XuGap.KernelTrace",
+    "KernelTest",
+    "XuGap.ActualNativeHalfOverlapEnergy",
+    "XuGap.ActualNativePositiveBandBound",
+    "XuGap.NativeMagneticColorL2947",
+    "XuGap.MagneticNeutralEnergy947",
+    "XuGap.MagneticNeutralCircle947",
+    "XuGap.NeutralProductMean947",
+    "XuGap.NativeMagneticGroundReaders947",
+    "XuGap.NativeMagneticOppositeFloor947",
+    "Profiles",
+    "XuGap.ActualFiniteSU2OverlapU01",
+    "FourMissing",
+    "XuGap.NativeFourierParseval947",
+    "XuGap.KernelPairing",
+    "XuGap.NativeMagneticColorPerturbL2947",
+    "XuGap.MagneticNeutralInterval947",
+    "RegulatorProfile",
+    "SpinRead",
+    "XuGap.ActualU1GaugeAdmissionU01",
+    "XuGap.NativeFourierGradient947",
+    "XuGap.NativeFourierInverse947",
+    "XuGap.KernelFloor",
+    "XuGap.MagneticNeutralRectangle947",
+    "Compression",
+    "ColorRead",
+    "XuGap.ActualU1AdjointAlgebraU01",
+    "XuGap.NativeSmoothBandGradient947",
+    "XuGap.CompressedPair",
+    "XuGap.MagneticNeutralPhysicalSlot947",
+    "XuGap.NativeMagneticPhysicalPerturb947",
+    "SlotPair",
+    "XuGap.KernelProfile",
+    "XuGap.MagneticNeutralPhysicalFloor947",
+    "PairedGrid",
+    "XuGap.KernelSection",
+    "XuGap.NativeMagneticUnperturbedOpposite947",
+    "ChainLine",
+    "PhysicalGrid",
+    "XuGap.PairedProfiles",
+    "XuGap.NativeMagneticPhysicalRows947",
+    "ChainBoundary",
+    "PhysicalMatrix",
+    "XuGap.MagneticScales",
+    "XuGap.NativeMagneticPhysicalFloor947",
+    "ChainHigh",
+    "CoverSeam",
+    "MatrixBand",
+    "XuGap.NativeMagneticSmoothCoercivity947",
+    "ChainDiagonal",
+    "HaarPatch",
+    "GraphReality",
+    "MatrixSchur",
+    "XuGap.NativeMagneticActualCoercivity947",
+    "ChainSpin",
+    "SphereChord",
+    "SmoothTransfer",
+    "TwoPlanes",
+    "CayleyLink",
+    "SphereCover",
+    "PlaneEnergy",
+    "ThetaEdge",
+    "HaarVolume",
+    "OrbitFibers",
+    "PlaneAdjoint",
+    "SmoothEdge",
+    "MagneticLevel",
+    "PlaneSpin",
+    "CellTaylor",
+    "GridShifts",
+    "GroundCount",
+    "EdgeDerivative",
+    "Resolvent",
+    "TurnSpin",
+    "FlatSteps",
+    "OrbitSteps",
+    "SmoothSquare",
+    "DifferenceForm",
+    "SpinFree",
+    "LevelPhase",
+    "GridLift",
+    "RegularDifference",
+    "CharacterBound",
+    "OneTransform",
+    "GridSquare",
+    "SeamMask",
+    "BothTransform",
+    "GridPatch",
+    "BoxSteps",
+    "FiberAction",
+    "MaskShift",
+    "CovariantEdge",
+    "CovariantSeam",
+    "EdgeEstimates",
+    "SignedSteps",
+    "PathTaylor",
+    "Shortest",
+    "ReflectedPath",
+    "WordMoment",
+    "MovePrice",
+    "CenteredCost",
+    "SampledWord",
+    "TaylorWalk",
+    "LinkChange",
+    "ColorColumn",
+    "KernelSum",
+    "PermutationPrice",
+    "ColorModes",
+    "LocalizedWord",
+    "OffsetPrice",
+    "EdgePrice",
+    "ColorDerivative",
+    "WeightedView",
+    "WordPrice",
+    "GroundColumns",
+    "SquareWindows",
+    "GroundPeriod",
+    "FlattenBox",
+    "ReflectedGram",
+    "ColorSites",
+    "GroundGram",
+    "NativeStep",
+    "GramEstimate",
+    "GroundGrade",
+    "NativeLink",
+    "TrialFamily",
+    "NativeSquare",
+    "BothTrials",
+    "NativeLoops",
+    "TrialDelay",
+    "NativeFrame",
+    "TrialBond",
+    "NeutralDerivative",
+    "NativeAverage",
+    "TrialCapture",
+    "NeutralRead",
+    "NativeKernel",
+    "NeutralTaylor",
+    "NativeSlots",
+    "NeutralError",
+    "NativeConjugate",
+    "SignalBound",
+    "NativeGrade",
+    "AbsorbShift",
+    "NativeSign",
+    "OppositeGap",
+    "NativeReality",
+    "NativeCompare",
+    "ShiftCapture",
+    "NativeCharge",
+    "NativeRates",
+    "BandData",
+    "NativeSmall",
+    "SampledBand"
+  ],
+  "ordinary_reports": 913,
+  "original_replay_manifest_sha256": "b3143f435ec1936e4dd7ad9df5b7049c3cd8b878850b60cebcd749c3625c00d4",
+  "parent_repo_directory": "n1/research/overlap_adjoint_20261205"
+}

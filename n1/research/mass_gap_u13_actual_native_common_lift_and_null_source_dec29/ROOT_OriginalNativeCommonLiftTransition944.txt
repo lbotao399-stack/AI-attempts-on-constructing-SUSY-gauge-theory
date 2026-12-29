@@ -1,0 +1,7 @@
+'XuGap.originalGamma1Special944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGamma2Special944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGamma1Read944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGamma2Read944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRotationSpecial944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRotationRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRotationSU2Add944' depends on axioms: [propext, Classical.choice, Quot.sound]

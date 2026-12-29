@@ -1,0 +1,3 @@
+'XuGap.originalCommonRetainedAffine944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonWindowAffine944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonWindowStationaryMean944' depends on axioms: [propext, Classical.choice, Quot.sound]

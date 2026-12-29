@@ -1,0 +1,4 @@
+'XuGap.originalNativeBondPriceInv944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondPriceConj944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondGauge944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondReverse944' depends on axioms: [propext, Classical.choice, Quot.sound]

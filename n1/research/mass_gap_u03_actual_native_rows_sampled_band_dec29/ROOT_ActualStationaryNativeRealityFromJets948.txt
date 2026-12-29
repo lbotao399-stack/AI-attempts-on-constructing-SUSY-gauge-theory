@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryNativeRealityFromJets948.raw_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryNativeRealityFromJets948.projected_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.NativeSchwartz.originalMomentumBilinear_nondegenerate851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalMomentumCharCoincides851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameSNAGMeasure851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05SameSNAGRead851' depends on axioms: [propext, Classical.choice, Quot.sound]

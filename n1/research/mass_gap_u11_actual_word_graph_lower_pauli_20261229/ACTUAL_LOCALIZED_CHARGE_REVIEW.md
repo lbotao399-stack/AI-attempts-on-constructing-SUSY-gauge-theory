@@ -1,0 +1,2 @@
+# Literal original complex one-sided local charge profile and current spin trace
+Four frozen author modules independently strict root replay, 11 ordinary reports (profile/phase 2/6 and null/rest trace 2/5). Same original positive spectral measure of current, localized compact complex time profile and high/low phase estimate, exact spinor null trace and boosted trace. U10 narrow scientific ACCEPT original current source and alternate compact construction. Does not give strong localized adjoints, equal-radius products, or actual unconstrained raw Ward/source and e=0. No score.

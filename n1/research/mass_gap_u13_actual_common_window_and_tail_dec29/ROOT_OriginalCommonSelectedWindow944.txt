@@ -1,0 +1,3 @@
+'XuGap.originalCommonRetainedColumn944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonWindowGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonWindowInverse944' depends on axioms: [propext, Classical.choice, Quot.sound]

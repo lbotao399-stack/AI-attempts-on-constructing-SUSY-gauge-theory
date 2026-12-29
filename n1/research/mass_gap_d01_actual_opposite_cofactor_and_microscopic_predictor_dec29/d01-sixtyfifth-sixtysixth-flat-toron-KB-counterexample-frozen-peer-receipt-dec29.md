@@ -1,0 +1,6 @@
+# Packets65–66 frozen actual flat toron raw-drift and alias obstructions
+
+Exact packet65 /tmp/d01-actual-flat-toron-coherent-raw-drift-KB-counterexample-dec29.md 7985 bytes SHA256 414f951bd19f21974a377d7bbf0fe6ed64f5c717f35ddbc409555fd42a7d0d9a.
+Exact packet66 /tmp/d01-actual-flat-toron-single-innovation-alias-dark-counterexample-dec29.md 4733 bytes SHA256 43ce2c9381a07bb4a44ec7783d1e1d17da17b90ebb2d0282c7dfc0e98f340709.
+
+Independent U13 narrow ACCEPT both actual deterministic support obstructions: verified N1 spinSeam all four AP signs; constant commuting flat shifted covariant momentum, actual local contractible lifted path independence, Q=U^L consistent root gauge; fourfold centered row h(s)^4 exact primary 118.12 and N1 same direct-link row convention. Native θ means phase for actual matter one-step transport (primary QCD factor2 irrelevant). Packet65 subthreshold raw O(x^-1/2), raw magnetic aggregate O(S^-2), no clipping when actual histories as specified; polynomial loss actual Bhat, K_B→2. Packet66 one O(x^-1/2) coherent innovation then exact zero raw, local flat proper frames even at larger global toron phase, s grows L to exact alias; Bhat zero. No all-Gaussian-mark claim, no lower source-weighted probability, no physical U09 contradiction or score. Weak raw guards alone cannot supply deterministic polynomial observer lower.

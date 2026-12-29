@@ -1,0 +1,5 @@
+'XuGap.originalCrossFrameSample944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPredictorCostCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPredictorMinimumCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPredictorBranchSame944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPredictorFallbackBond944' depends on axioms: [propext, Classical.choice, Quot.sound]

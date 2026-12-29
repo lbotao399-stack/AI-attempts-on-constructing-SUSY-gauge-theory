@@ -1,0 +1,3 @@
+'XuGap.ActualU03ScalarBetaBand948.beta_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ScalarBetaBand948.bond_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ScalarBetaBand948.chart_price' depends on axioms: [propext, Classical.choice, Quot.sound]

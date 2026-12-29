@@ -1940,7 +1940,10 @@ def render(project, assessment, task_document):
             audit = assessment["physical_supplier_audit"]
             decisions = assessment["scoring_revision"]["proof_decisions"]
             if incremental:
-                if assessment["map_version"] == "1.35.0":
+                if assessment["map_version"] == "1.36.0":
+                    phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
+                    title = "**" + phase + " D01.2 partial-grade reassessment, no new completed gates**"
+                elif assessment["map_version"] == "1.35.0":
                     phase = "Proposed" if assessment.get("assessment_state") == "proposed" else "Reviewed"
                     title = "**" + phase + " E15.2 and E16.2 completion; E07.2 partial reassessment**"
                 elif mixed_128:
@@ -2076,7 +2079,7 @@ def render(project, assessment, task_document):
                         grade_label = "1 (complete)" if completion else "3/4"
                     lines.append("| {} | {} | {} | {} |".format(
                         decision["atom"], prior_label, grade_label,
-                        ("[Cross-family signed issue comment]("+decision["review_receipt"]["url"]+")" if assessment["map_version"]=="1.35.0" else file_link(project,path,commit,"Cross-family review"))))
+                        ("[Cross-family signed issue comment]("+decision["review_receipt"]["url"]+")" if assessment["map_version"] in {"1.35.0", "1.36.0"} else file_link(project,path,commit,"Cross-family review"))))
                 lines += ["", ("The previous " + predecessor + " assessment, proof decisions and review history stay frozen."
                                 if incremental else "The previous 1.12.0 spin, proof decisions and review history stay frozen."), ""]
             else:

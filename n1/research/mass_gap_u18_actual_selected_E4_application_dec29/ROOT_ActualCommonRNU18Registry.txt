@@ -1,0 +1,5 @@
+'XuGap.ActualRNU18Registry.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNU18Registry.sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNU18Registry.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNU18Registry.sameVacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNU18Registry.sameScalar' depends on axioms: [propext, Classical.choice, Quot.sound]

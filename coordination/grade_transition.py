@@ -9,6 +9,7 @@ read a 1.14 ledger.
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import re
 import runpy
@@ -1129,6 +1130,20 @@ AUTH_135 = {'rows': [{'atom': 'E07.2',
                  'tree': 'b68c7f7236f3a1258e1f8b10d795ba6328db8d93'},
  'refused': ['D01.2', 'E08.2', 'E10.2', 'E12.2']}
 REASON_135 = 'Cross-family reviewed completion of existing adjoint overlap E15.2 and E16.2, and reviewed E07.2 partial-grade increase; unchanged criteria, weights, routes and scoring rules.'
+# Map 1.36 records one existing signed decision and nothing else: overlap D01.2 moves from
+# 1/2 to 3/4. The plan blob fixes every source, section and limit; the rest is stated for reading.
+AUTH_136 = {
+    'plan_blob': 'a64ce91ee17593e724eba47f7e7d557cd0253cb1',
+    'row': ('adjoint_overlap', 'D01.2', '8/5', '1/2', '3/4', 'partial'),
+    'families': ('Google Gemini', 'OpenAI GPT-6'),
+    'scope': ('window_physical_scope_dec28.md', '6b8f6b09b8dcd8c7216acd75ae0647e31b507072', 1305),
+    'receipt': {'kind': 'signed_issue_comment', 'id': 8175491898, 'author_id': 256404220,
+                'author_login': 'lbotao399-stack', 'created_at': '2026-12-29T05:29:10Z',
+                'updated_at': '2026-12-29T05:29:10Z',
+                'comment_record_blob': 'c7955e50b66426d62dbbb22bb651dcbdf5d0b0fe',
+                'body_sha256': 'c01c425bf8473a0555aa7ad3e6326530b907b6624ed4f399d80293e7b1e37a8d'},
+    'refused': ['E07.2', 'E08.2', 'E10.2', 'E12.2'],
+}
 AUTH_134 = {'row': {'atom': 'E13.2',
          'route': 'adjoint_overlap',
          'weight': '8/5',
@@ -2261,6 +2276,28 @@ def model_family(value):
     return recognized[0]
 
 
+def authorize_136(root, require, blob, raw, descriptor):
+    """Independent copy of the Map 1.36 authorization: pinned plan plus archived signed comment."""
+    rows = descriptor['decisions']
+    require(blob(raw) == AUTH_136['plan_blob'] and len(rows) == 1
+            and tuple(rows[0][k] for k in ('route', 'atom', 'weight', 'prior_grade', 'grade', 'status')) == AUTH_136['row']
+            and (rows[0]['reviewer_family'], rows[0]['author_family']) == AUTH_136['families']
+            and (rows[0]['review'], *(descriptor['sources'][rows[0]['review']][k] for k in ('blob_sha', 'pull_request')))
+            == AUTH_136['scope']
+            and all(rows[0]['review_receipt'].get(k) == v for k, v in AUTH_136['receipt'].items())
+            and descriptor['refused'] == AUTH_136['refused'],
+            'Map 1.36 exact cross-family D01.2 issue-comment authorization or held frontier changed')
+    rr = rows[0]['review_receipt']
+    data = (root / rr['comment_record_path']).read_bytes()
+    item = json.loads(data)
+    require(blob(data) == rr['comment_record_blob']
+            and hashlib.sha256(item['body'].encode()).hexdigest() == rr['body_sha256']
+            and (item['id'], item['html_url'], item['user']['id'], item['user']['login'],
+                 item['created_at'], item['updated_at'])
+            == tuple(rr[k] for k in ('id', 'url', 'author_id', 'author_login', 'created_at', 'updated_at')),
+            'Map 1.36 exact external comment record changed')
+
+
 def validate_transition(api, assessment, route_ids, project, *, candidate=False, published=False):
     root = api["ROOT"]
     require, same, blob = api["require"], api["grade_same"], api["git_blob_sha"]
@@ -2288,6 +2325,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
     completion = version in {"1.20.0", "1.21.0", "1.22.0", "1.24.0", "1.29.0", "1.30.0", "1.31.0", "1.32.0", "1.33.0", "1.34.0"}
     completion134 = version == "1.34.0"
     mixed135 = version == "1.35.0"
+    partial136 = version == "1.36.0"
+    if partial136:
+        authorize_136(root, require, blob, raw_plan, plan)
     if mixed135:
         require(plan["sources"] == AUTH_135["sources"] and plan["decisions"] == AUTH_135["rows"]
                 and plan["source_main"] == AUTH_135["source_main"] and plan["refused"] == AUTH_135["refused"],
@@ -2545,11 +2585,16 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and set(row["proof_sections"]) == set(row["proofs"])
                 and all(plan["sources"][p]["kind"] == "proof_note" for p in row["proofs"]),
                 "incremental grade lacks cross-family scope or proof evidence: " + atom)
-        if completion or partial123 or partial125 or partial126 or partial127 or mixed128 or mixed135:
+        if completion or partial123 or partial125 or partial126 or partial127 or mixed128 or mixed135 or partial136:
             frozen_ids = {x["id"] for x in before["evidence"]}
             receipt = row["review_receipt"]
             scope_source = plan["sources"][row["review"]]
-            if mixed135:
+            if partial136:
+                require(receipt["commit"] == scope_source["commit"] == plan["source_main"]["commit"]
+                        and receipt["url"] == ("https://github.com/" + before["repository"] + "/pull/"
+                            + str(scope_source["pull_request"]) + "#issuecomment-" + str(receipt["id"])),
+                        "Map 1.36 requires exact signed issue-comment receipt")
+            elif mixed135:
                 require(ids[row["review"]] not in frozen_ids and isinstance(receipt, dict)
                         and receipt == next(d["review_receipt"] for d in AUTH_135["rows"] if d["atom"]==atom)
                         and receipt["kind"] == "signed_issue_comment" and type(receipt["id"]) is int
@@ -2638,6 +2683,9 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                         and scope_source["pull_request"] == 941
                         and receipt["id"] == 6515458380,
                         "1.27 requires the exact independently reviewed E15.2 scope receipt (#941)")
+            elif partial136:
+                fresh_proof = frozen_ids.isdisjoint(ids.values())
+                require(fresh_proof, "Map 1.36 evidence must be new to the frozen ledger")
             elif mixed135:
                 fresh_proof = row in AUTH_135["rows"] and any(ids[p] not in frozen_ids for p in row["proofs"])
                 require(fresh_proof, "Map 1.35 exact new proof set changed")
@@ -2720,7 +2768,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                                " completion requires new direct proof with exact sections"))
         used.update((row["review"], *row["proofs"]))
         scope_ref = dict(source=ids[row["review"]], sections=row["review_sections"],
-                         scope=("Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for " if mixed135 else "Independent cross-family grade scope review for ") + atom)
+                         scope=("Contextual original-scope note; independent cross-family signed issue-comment review bound in this decision for " if mixed135 or partial136 else "Independent cross-family grade scope review for ") + atom)
         closure = [dict(source=ids[p], sections=row["proof_sections"][p],
                         scope="Proof support within the independently reviewed " + atom + " scope only")
                    for p in row["proofs"]] + [scope_ref]
@@ -2746,7 +2794,7 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                              scope_review=ids[row["review"]], review_receipt=row["review_receipt"],
                              status="partial", prior_status="partial"))
         gains[route] += weight * (F(row["grade"])-F(row["prior_grade"]))
-    if completion or partial123 or partial125 or partial126 or partial127 or mixed128 or mixed135:
+    if completion or partial123 or partial125 or partial126 or partial127 or mixed128 or mixed135 or partial136:
         require(used == set(ids), version + " has unused scoped sources")
 
     rev = dict(from_map_version=plan["predecessor"], to_map_version=version, kind="graded_scope_reassessment",
@@ -2900,6 +2948,15 @@ def validate_transition(api, assessment, route_ids, project, *, candidate=False,
                 and actual["categories"]["E"]["adjoint_overlap"] == F(83,5)
                 and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
                 "1.27 incorrect authorized E15.2 arithmetic")
+    if partial136:
+        require(gains["adjoint_overlap"] == F(2,5) and completion_gains["adjoint_overlap"] == 0
+                and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(1963,20)
+                and actual["complete"]["adjoint_overlap"] == F(463,5) and actual["explicit"] == 5
+                and actual["grade_counts"]["adjoint_overlap"] == {"0":0,"1":98,"3/4":5,"1/2":0,"1/4":0}
+                and actual["coverage"] == actual["main_coverage"] == F(1963,20)
+                and actual["categories"]["D"]["adjoint_overlap"] == F(98,5)
+                and all(gains[r] == completion_gains[r] == 0 for r in route_ids if r != "adjoint_overlap"),
+                "Map 1.36 incorrect authorized D01.2 arithmetic")
     if mixed135:
         require(gains["adjoint_overlap"] == F(17,20) and completion_gains["adjoint_overlap"] == F(8,5)
                 and actual["scores"]["adjoint_overlap"] == actual["main"]["adjoint_overlap"] == F(391,4)

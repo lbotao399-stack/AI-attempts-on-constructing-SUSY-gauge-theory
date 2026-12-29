@@ -1,0 +1,3 @@
+'XuGap.KernelProfile.commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelProfile.square_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelProfile.definite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+# Packet49 frozen conditional actual mean magnetic energy transport
+
+Exact file /tmp/d01-actual-guarded-mean-coherent-energy-contraction-dec29.md 8605 bytes SHA256 5341679507db405c276bb1c5e1eaf6e3451acf9d6b7ef5c234095325231562ec.
+
+Independent U13 narrow ACCEPT: actual full weak/no-seed stencils and local scalar J transport. Lemma10.8 proof (10.31) extends to patch ℓ by held local axial gauge and same full 15r selection dependency/no frozen inner, poly(ℓ+r)(t²+t e^-cr); no exterior smallness. J_U adjoint path telescope against actual weak curvature; local different gauges okay for stacked Minkowski and pointwise norm, Schur on scalar |F_V|. Fine parent vs physical offsets may add O(1) to distance, same exponential moment/ℓ. All crossing paths retained. Geometric descent variable volumes valid. No weighted guard-failure rarity or gate. Coherent magnetic-scale O(1) initial energy is impossible on an entire actually guarded O(log x) chain with no aggregate innovation excess; the latter has actual source coefficient donor packet48, not general interacting probability. No score.

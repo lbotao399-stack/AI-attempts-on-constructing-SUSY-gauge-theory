@@ -1,0 +1,3 @@
+'XuGap.actualRNGrade_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGrading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNFieldTotal_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]

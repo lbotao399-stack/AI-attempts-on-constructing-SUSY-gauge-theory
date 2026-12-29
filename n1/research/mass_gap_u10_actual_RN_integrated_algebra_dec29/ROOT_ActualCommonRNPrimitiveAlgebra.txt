@@ -1,0 +1,2 @@
+'XuGap.actualRNGramBasis_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNPrimitiveAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]

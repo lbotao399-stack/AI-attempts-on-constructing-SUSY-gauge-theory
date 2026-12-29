@@ -1,0 +1,2 @@
+'XuGap.actualRNFieldRegister_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNFieldRegister_translate' depends on axioms: [propext, Classical.choice, Quot.sound]

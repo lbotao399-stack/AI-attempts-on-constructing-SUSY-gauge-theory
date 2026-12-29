@@ -1,0 +1,2 @@
+# Localized physical charge graph and separated radii
+Five frozen author modules independently strict-root-replayed, 13 ordinary reports (localized graph1/2, radii/adjoint/energy3/7, reverse graph1/4). Exact two parities (Q_R−Q)AΩ from literal graded local equality, actual weighted vacuum rate and same energy band graph topology; explicit quantitative obstruction to simultaneous strong adjoints if massless trace nonzero. No equal-radius product shortcut, no independent actual current or e=0 proof, no U11 grade.

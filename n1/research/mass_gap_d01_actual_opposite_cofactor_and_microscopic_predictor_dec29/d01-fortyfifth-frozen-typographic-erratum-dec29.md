@@ -1,0 +1,3 @@
+# Packet45 immutable source typographic erratum
+
+The original frozen packet45 /tmp/d01-actual-stopped-partial-dual-rare-mixed-birth-source-dec29.md has one literal carriage-return before ho^{2h} at byte 5094, caused by escaped TeX rho during source materialization. Read the symbol in that formula as rho, the same fixed marked contraction rho=L^(-3+epsilon) defined in adjacent source. The formula is L^(4h) rho^(2h) / L^(lh) = L^((-2+2epsilon-l)h), as already explicitly supplied and peer checked. Preserve original bytes and all prior source scope; this erratum changes no mathematical assumption, result or score.

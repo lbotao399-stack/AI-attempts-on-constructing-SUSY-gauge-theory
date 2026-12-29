@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryLocalTaylor948.local_real_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLocalTaylor948.actual_local_taylor_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

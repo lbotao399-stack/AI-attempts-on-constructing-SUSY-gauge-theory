@@ -1,0 +1,8 @@
+'XuGap.NativeSchwartz.originalU05OSCompletedSemigroup_coe851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05OSCompletedSemigroup_zero851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU05OSCompletedSemigroup_add851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05OSCompletedSemigroup_symm851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

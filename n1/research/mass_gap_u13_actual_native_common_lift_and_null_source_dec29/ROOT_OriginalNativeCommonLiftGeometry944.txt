@@ -1,0 +1,4 @@
+'XuGap.originalLiftNonzeroPeriod944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalLiftCommonInjective944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalLiftCoordinateChain944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalLiftSupportDiameter944' depends on axioms: [propext, Classical.choice, Quot.sound]

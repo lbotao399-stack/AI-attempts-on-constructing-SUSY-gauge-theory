@@ -1,0 +1,2 @@
+# Same actual RN word action and physical field source
+Three exact author modules, 3 ordinary reports, independently strict-root-replayed: actual full-output input cut, true compact-word totality, separated point band gap. Source notes accepted narrowly by U13 (same spectral/graph inputs); original true fields and charge/local source and full hBare typed record still being registered. The final source manifest cites prior source proofs and replays; it does not constitute a full formal proof. No score.

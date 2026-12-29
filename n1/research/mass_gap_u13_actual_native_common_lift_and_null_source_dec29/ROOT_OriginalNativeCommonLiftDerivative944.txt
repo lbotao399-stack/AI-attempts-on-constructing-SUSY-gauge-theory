@@ -1,0 +1,3 @@
+'XuGap.originalNativeLeftCurveCov944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeDerivativeCompar944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeDerivativeWeighted944' depends on axioms: [propext, Classical.choice, Quot.sound]

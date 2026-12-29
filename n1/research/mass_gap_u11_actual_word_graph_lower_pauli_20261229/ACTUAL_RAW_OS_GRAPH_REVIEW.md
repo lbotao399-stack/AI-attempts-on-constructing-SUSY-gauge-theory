@@ -1,0 +1,2 @@
+# Original raw OS graph and physical lower generators
+Five exact frozen author modules independently strict root replayed, 16 ordinary reports; original dense raw weak derivative identifies p0=H, raw mixed plus adjoint gives q/bar power estimates; exact Pauli inverse, raw word strong derivative and density yield lower four generators on the same smooth graph. Removes independent graph regular assumptions; no existing global operators assumed. U13 accepts original source math; raw physical hierarchy U03/U04/e=0 and actual carrier still named. No grade.
