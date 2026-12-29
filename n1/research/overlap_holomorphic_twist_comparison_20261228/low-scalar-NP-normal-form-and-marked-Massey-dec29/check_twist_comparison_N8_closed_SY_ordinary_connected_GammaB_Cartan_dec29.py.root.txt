@@ -1,0 +1,3 @@
+PASS connected ordinary chain (ΓB): extreme1/72, mixed1/24; IR terms cancel; exact harmonic inverse
+PASS normalized g²/(18432π⁴)=t²/18, g²/(6144π⁴)=t²/6 after independent calculation
+Scope: ordinary cross-root chain only, not original actual normalized closed SY receiver.

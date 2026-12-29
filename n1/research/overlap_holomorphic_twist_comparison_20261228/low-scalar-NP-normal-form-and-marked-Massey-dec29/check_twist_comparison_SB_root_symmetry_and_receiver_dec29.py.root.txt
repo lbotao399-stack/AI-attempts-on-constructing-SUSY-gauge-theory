@@ -1,0 +1,1 @@
+PASS: 15 reflection zeros; six-pair orbit; null selfdual F++; anisotropic correlated example; exact closure and candidate tolerance.
