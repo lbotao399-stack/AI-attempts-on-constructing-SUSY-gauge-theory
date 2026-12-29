@@ -1,0 +1,3 @@
+{"upstream": "2fe8bed38db0e3e624a39f4ed6d27b4beaff69e35dbb7bd4026ee7c2dee50e60", "result": "2b982e1fe8cd56b0517630a0c7533e3c0f8b0b6fe284feecae8425b4b3c70c37", "edits": [[30, 103, 103, "change acts (1:Op SU.Aux) _ = dove b (acts (1:Op SU.Aux) _); "],
+ [30, 107, 116, "act_one"],
+ [30, 117, 163, "act_one"]]}
