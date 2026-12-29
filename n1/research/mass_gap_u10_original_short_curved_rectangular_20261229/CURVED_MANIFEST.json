@@ -1,0 +1,107 @@
+{
+  "scope": "Actual fixed-target rectangular compressed inverse and same physical weighted row bounds, actual curved P M (1-P) versus flat M0-P0. Curved path-lift comparison and actual physical selected inputs remain named. No grade.",
+  "modules": [
+    {
+      "module": "OriginalShortRectGram851",
+      "source_sha256": "ea438681c1b4a80bf97b4c3cf35f1f2c26e769d7d776c965730c4f85898e9b65",
+      "log_sha256": "1f6bab3a33c528aac52ac53ab3f4066077a6a4659b2914e9a02750b5ddd2f783",
+      "reports": 4,
+      "imports": [
+        "Mathlib.Data.Matrix.ConjTranspose",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Tactic.Abel",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Tactic.NoncommRing"
+      ]
+    },
+    {
+      "module": "OriginalShortWeightedRect851",
+      "source_sha256": "54a465555c18916461b1ec3e0b6cc4766dcb0c6fcfc2e4cdfdb9fc4d305e30bf",
+      "log_sha256": "5f5e488e99395945fd0fbc68c48c61da0ec345ff7bd63ee891e2919900e52443",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortRectGram851",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    {
+      "module": "OriginalShortRectGramBound851",
+      "source_sha256": "34876aeb740fa844a2181b679119f03853fa2adaaf5043c63690805562372dd1",
+      "log_sha256": "89744fc27324d9d8db3ec14264748f1c0a949cdb98f3ff1c5433ba763bf6163e",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortWeightedRect851"
+      ]
+    },
+    {
+      "module": "OriginalShortRectAmbient851",
+      "source_sha256": "578de9e5d4e0fa677b4ecc712268cbabf70fb016a97b87bf724db8760c813341",
+      "log_sha256": "99f56d7fdbcce8a965af4dfe024ac7d70cfdecf53af24cca844c55724d1bc8dc",
+      "reports": 5,
+      "imports": [
+        "XuGap.OriginalShortRectGram851"
+      ]
+    },
+    {
+      "module": "OriginalShortRectRestrict851",
+      "source_sha256": "bfbe11f8da279e16a0193067010aa18194ec410149dcd42c57354c7ba05f865a",
+      "log_sha256": "ab9c404d5c651284de15377cc868e4d0e089c23d29388b8a91472106c95a4244",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortRectGramBound851"
+      ]
+    },
+    {
+      "module": "OriginalShortRectProductDiff851",
+      "source_sha256": "eb53c18f2de8d52d6e16bb43e6f11f45071cd20860c2a962a139bbf0c763c32f",
+      "log_sha256": "18a798e09e6b316c5cb781c2db19edc4b1fcdb631702d38d8ff3688ee0335e45",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortRectRestrict851"
+      ]
+    },
+    {
+      "module": "OriginalShortCurvedProjected851",
+      "source_sha256": "daccd18a5aee233b4f71326601237fe121660a4a7a5018a9c0c69b746682c4c6",
+      "log_sha256": "37a5722f0c07eca65f57050b5371f03e6799d41616421de6e76273fbfef6f501",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortRectProductDiff851"
+      ]
+    },
+    {
+      "module": "OriginalShortRectEndsBound851",
+      "source_sha256": "258d961b3e410fb91ee9d8ffd481ec80f82f3c194c051a54e09a661d15894505",
+      "log_sha256": "5fcba76cd8e2493603fb2b6290a35e9d8819d8ffd3245a0fcd57806017e79f7c",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortRectProductDiff851"
+      ]
+    },
+    {
+      "module": "OriginalShortLiftInverse851",
+      "source_sha256": "ce59da21645d6cda03eb4deb5989be2b1634bfc99bcf77c196e7de727a5d8b48",
+      "log_sha256": "8613be0f15baa79ea4c7ca3e10d2da85e602ad05b038c5a361a3fa853e2c49c9",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortRectGramBound851"
+      ]
+    },
+    {
+      "module": "OriginalShortCurvedPairCounter851",
+      "source_sha256": "b333dd49e87fd6341b1d0d876f8aa808dabd5b226ed083b99e624bd1739dd79b",
+      "log_sha256": "2fa619e0cfc2acac114528870cf0ebe4a804cbcace9e8586f21e93ab7898d913",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortCurvedProjected851",
+        "Mathlib.Data.Matrix.Notation",
+        "Mathlib.Tactic.FinCases"
+      ]
+    }
+  ],
+  "total_reports": 25
+}

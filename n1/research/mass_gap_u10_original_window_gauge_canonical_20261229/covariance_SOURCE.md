@@ -1,0 +1,13 @@
+# Literal original Window step (2)–(4) gauge flat pair donor to Short Lemma3
+
+Primary Window step immutable blob 9e55a3f76dc47e8cf526a6654bcbbbbf7bc9cd5c, §1: same tree slice and folded coarse momentum cut ρ>0, actual classical fine Hessian K_f, actual rooted predictor Q_r, stiffness α>0, coarse gradient d_c. No independent Gaussian fit. Quadratic joint action (2):
+  1/2[ u^* K_f u + α ||B−Q_r u||² + ||d_c^* B||² ].
+Set A=K_f+α Q_r^*Q_r, invertible on actual tree restricted fine block by tree gap (8.37). Actual stationary minimizing lift T=A^{-1}αQ_r^*, actual classical coarse K_c=α I−α² Q_r A^{-1} Q_r^* from primary Theorem8.1 fixed-output minimization. Exact noncommuting block completion
+ u^*A u−2α Re⟨Q_r u,B⟩+α||B||²
+ =(u−T B)^*A(u−T B)+B^* K_c B
+ with A T=α Q_r^*, selfadjoint A. Triangular change Z=u−TB, determinant1, actual normalized Gaussian factors B and Z independently. Coarse precision C=K_c+d_c d_c^*, actual fixed-output covariance A^{-1}=C_id(0); hence fine u covariance =T C^{-1}T^*+A^{-1} on same cut/tree slice (actual common unit β normalization). This is exact original (3), not an unrelated marginal.
+
+Curl restriction removes tree/gauge longitudinal ambiguity without needing uniform gauge coordinate bounds as cut→0. Original rooted-gradient identity Q_r d_f φ=d_c f (f root values); fine transverse v and root f chart reconstruct actual u=v+d_fφ at fixed cut. Then Q_r u=Q_r v+d_c f. Actual linear map (B,f)→(B−Q_r v−d_c f, d_c^* B) invertible on cut: solve d_c^*d_c f=d_c^*(B−Q_r v−d_c f) expression using given transformed variables, more explicitly if new variables (r,s), B=r+Q_r v+d_c f, so d_c^*d_c f=s−d_c^*r−d_c^*Q_r v, then B determined. Determinant constant independent v; normalized Gaussian marginal v has inverse K_f transverse by actual gauge invariance K_f d_f=0. Adjoin independent longitudinal d_fψ precision d_f d_f^*, giving u'=v+d_fψ with covariance (K_f+d_f d_f^*)^{-1}. Actual curls satisfy d_1 u=d_1 v=d_1 u' by d_1 d_f=0, so comparing both exact descriptions yields original
+ C_f^curl = d_1 T C^{-1}T^*d_1^* + d_1 A^{-1}d_1^*
+ (actual open coarse covariance plus actual step contraction).
+This is the literal gauge pair identity needed by Short Lemma3(a) fixed F12·X Wick composition. Cut can be removed on curls using actual stationary analytic H_s bounded symbol (5) and dominated removal on common cover, NOT uniformly bounding φ−ψ and not summing marginal r^-4 images. Actual source inputs: original tree gap, true same-root Q_r and rooted-gradient identity, exact classical K_c from Theorem8.1 and actual cover/cut ordering, actual stationary H_s, all kept. Fermionic M−P pair identity is separate (B1 lane). No interacting Gaussian fit, no score.

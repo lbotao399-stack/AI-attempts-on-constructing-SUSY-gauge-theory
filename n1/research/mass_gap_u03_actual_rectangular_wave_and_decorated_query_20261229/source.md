@@ -1,0 +1,29 @@
+# Actual rectangular common-cover complete-support comparison
+
+Original source Curvature (2)–(6): 
+overlap_occupied_curvature_dec24.md SHA256 70895793d7e38c8bdd87afa1a9a83a3c38d05a68c81b69f509865a3726917812.
+Rectangular (3)–(8):
+overlap_occupied_determinant_dec24.md SHA256 4651a84c744094b4efd94f3e27561e9a5be26a5244a7a6f820fb92e5a7b1c9a7.
+Use the literal original R=(A_F B,A_G), B=1+C_gr, Pbar=P⊕(1−H), A=R Pbar. Same actual two Gram matrices Z=R Pbar R†, Z'=Pbar R†R Pbar+1−Pbar. This note concerns actual held fine/coarse data and short-chart comparison, not independently regenerated interacting histories.
+
+## 1. Complete-support inverse rather than grouped-entry inverse
+
+For either target or padded-source Gram, let Z0 be the actual free cell symbol with full alias roster and Q0=Z0^-1. V transports each free coefficient on the prescribed lifted path, retaining all slots, coarse/fine comparison stencils, spin and deck signs. The literal residual E=1-Z V(Q0) has the exact ordered decomposition
+E=−(Z−V(Z0)) V(Q0)−(V(Z0)V(Q0)−V(Z0 Q0)).
+V(1)=identity, with zero displacement. The first difference is expanded by the original Curvature (3),(5) telescoping through actual band P,H and rectangular maps A_F,A_G, including input graph C_gr. The second difference is the same original transport comparison between a concatenated and direct path with the same displacement. Its color bound uses the actual fine plaquette and coarse fundamental link comparison. Every summand records the connected union of its endpoint paths and ALL read links, including the direct comparison path even if only the filling is used for a bound. The norm is a majorant of this complete ordered roster, not an assertion that |sum coefficients| controls sum absolute coefficient. Each actual product is joined at the true intermediate endpoint, so row and column root sums are multiplicative with no volume factor. Actual Curvature (5) pays weighted support mass CδL^54 for Z−VZ0, CL^14 for the free inverse seed; Curvature (3) pays second term. Thus rho=CδL^68≤1/2 is a true complete-support majorant of E.
+
+Define Q=VQ0+sum_{m≥1} VQ0 E^m on the ordered label roster (seed, m residual terms). The total support remains connected and length is bounded by the sum of all original read lengths. Absolute weighted row and column masses are at most CL^14/(1−rho), and inverse difference at most CL^14 rho/(1−rho). The true character periodization (including actual deck covariant multiplication) is an algebra homomorphism by the absolute sums. Therefore its Q equals the actual inverse on the finite Gram, for every admitted character at held field. No independent seed inverse at curved links has been chosen. Both target and padded-source inverses are now fixed by the one R,Pbar.
+
+At each fixed derivative order k, marks act on the actual products and do not remove any tested link. In m residual factors at most k are differentiated. With a strict reserve in the connected length weight, the polynomial factor in length and m is bounded by the corresponding product of finite marked coefficient prices times (m+1)^k rho^{max(m−k,0)}. Its m sum converges. Derivative prices follow from actual finite link-path products, clipping and smooth admitted branch only. Off cap no projection identity is inferred. This is the source-level marked inverse construction of the actual Curvature §4 argument.
+
+## 2. Common short-chart difference bound
+
+On a common local fundamental chart, use the exact root lift, deck corrections and all complete comparison paths. When corresponding actual fine/coarse links have maximum fundamental operator difference d, an adjoint path of length ell differs by at most 2 ell d by telescoping a product of unitary factors. Endpoint spin/deck phases agree under the same chart. For reduced rate a'<a, ell exp(a' ell)≤[e(a−a')]^-1 exp(a ell). So each lifted path row has weighted difference C_L d. The incoming graph is the actual C_gr=(1−P)G P, hence its row difference costs C_L(d+||ΔG||), where ΔG is the inherited difference for the original complete marked coefficients. The earlier path comparison plus ordinary ordered product telescoping yields same bound on both Z and E. Matching is label by label including complete query supports; genuinely missing whole labels are extended by zero, and no omitted branch tests are removed.
+
+For actual same ordered residual rosters, both prices at most rho, product difference gives
+||E_P^m−E_A^m||≤m rho^{m−1}||E_P−E_A||.
+Thus for each of the two actual inverse rosters
+||Q_P−Q_A||≤||Qseed_P−Qseed_A||/(1−rho)+C_Q||E_P−E_A||/(1−rho)^2.
+Each expression refers to the complete support-labeled row difference, not just the finite matrix absolute norm. For labels lacking common short chart (full read set including guards/repair/tree/halos), restrict to those with total length ≥R. Their absolute sum at a' costs C_L exp(−(a−a')R). The actual finite K,T, internal M, graph Y, particle/hole ends formed from the same inverse by Rectangular (5)–(7) obey the same C_L(d+||ΔG||+e^{−cR}) bound, by product telescoping. The scalar real branch uses the same fixed positive Gram contour of Curvature (5); resolvent identity yields a localized trace difference bounded by C L^28(1+log L)||ΔZ|| at a' with literal root trace over actual local target slots. The L-dependent slot factor is counted in C_L at fixed L, not torus volume.
+
+For short *actually matched* Pair occurrences held arguments coincide on a common chart, so d=0 exactly; inherited G and long label error remain. This shows which true occupied row differences enter the original fixed-A full-array comparison. It does NOT prove exact common charts for independently generated A/P histories, common actual tags/guards/margins or integrated component generation. Those require literal joined query and actual source conditions reviewed by U13. No score.

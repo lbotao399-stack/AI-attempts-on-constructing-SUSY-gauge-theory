@@ -1,0 +1,104 @@
+{
+  "scope": "Same actual positive no-hole precision Q, true C inverse, actual whitening M, normalized original Gaussian ratio; arbitrary finite ordered coordinate and affine words, all repeated occurrences and exact physical fourth. No signed nonlinear source or U10 grade.",
+  "modules": [
+    {
+      "module": "OriginalShortGaussianOneWick851",
+      "source_sha256": "520075cb697e591830c17f5ce9c815ee3dd20139c8fab922935879e1c4c22e2e",
+      "log_sha256": "3bcda884290c04bbf099631693f4c86123117aa8078d5e49a577d72f2935586a",
+      "reports": 3,
+      "imports": [
+        "XuGap.ActualOriginalWindowGaugeOneMoment",
+        "XuGap.ActualOriginalWindowGaugeOneMean"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianDiagWick851",
+      "source_sha256": "ce78b9dd537f6de05b18b920e85c7eeacd577e83af2b8e9ed57a268db92584ba",
+      "log_sha256": "ea95defd2fbd9985de6762878258b2ac507f947c13679de3556959e275bea4ac",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortGaussianOneWick851",
+        "Mathlib.MeasureTheory.Integral.Pi"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianDiagRec851",
+      "source_sha256": "989ff16631621e97a7fcbd18cb886af00ab5257e5d03cb720f3a1b11a7ee1bc7",
+      "log_sha256": "a53feac217c487cc67148d05daf62b0de599ed70ac9f651c77c3bb21c6052068",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortGaussianDiagWick851",
+        "Mathlib.Tactic.FieldSimp"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianPairChoices851",
+      "source_sha256": "57d22555f84a3933661f31bf922608fa8774f2d250556ef511ddabdb28e89caf",
+      "log_sha256": "00af35d1c42ce58f677c853e0b0f0d02462202c463c09166c361ad457107eaab",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortGaussianDiagRec851",
+        "XuGap.OriginalShortOrderedWick851"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianLinearWick851",
+      "source_sha256": "c84994850caa4433e6a20cfdff7182279e0c7522ccb0efffab544823b94fac40",
+      "log_sha256": "a53eed88425262056d72ae6dc4c96aa5f7fe836351373ff64fe45cf79fbbd931",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortGaussianDiagRec851"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianFourCoord851",
+      "source_sha256": "ced630a04f7a594efae4019bcccd093f4933f06262879b7c5a8f29064e9003d0",
+      "log_sha256": "48a977de2d4afe92ad030d3e6e8794e0d9d8dacd91845a983937345971d12fb6",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortGaussianPairChoices851"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianAffine851",
+      "source_sha256": "887532430d3227e2e0bb291e5034440ae1a46960e59d2223948199ff1946f626",
+      "log_sha256": "32b9ff6efbe88ab5002fa986d06ef5a42b64dc6fdcd6c8971c0f87fa06ec4188",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortGaussianLinearWick851"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianFourLinear851",
+      "source_sha256": "a70e2784c6ef59cc1f4bc6f7395b4ad145c4e478cc27fbbb3f927ca94218d446",
+      "log_sha256": "94de1c5675cac3a4517441ab4aa6e09ab26faccc1dd6d66ddf52321df3abc593",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortGaussianFourCoord851",
+        "XuGap.OriginalShortGaussianLinearWick851"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianPhysicalFour851",
+      "source_sha256": "9fd6e32461ec996963e17a2e9143eadd51e7600e396fec69c55f5d3e4c5ee49b",
+      "log_sha256": "a82884c2cda6740868ce766a0e6e12724c89f10bb756dc2564998cd630013f72",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortGaussianFourLinear851",
+        "XuGap.OriginalMarkedGaussianChange944",
+        "XuGap.OriginalMarkedGaussianPhysical944"
+      ]
+    },
+    {
+      "module": "OriginalShortGaussianPhysicalAffine851",
+      "source_sha256": "edeedcd14ffbcf900bf449b8c53dd17ff9cf26308472bf84182e9d0e59962179",
+      "log_sha256": "9548a71523bc55819f39b6489015f5433d6fb13e3a51da088e5a0deb790ddba9",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortGaussianPhysicalFour851",
+        "XuGap.OriginalShortGaussianAffine851"
+      ]
+    }
+  ],
+  "total_reports": 26
+}

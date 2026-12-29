@@ -1,0 +1,51 @@
+{
+  "scope": "Actual Short same-cover connected weight, tree summation and actual full/window tail; original kernel source and curved/seed/normalization obligations retained. No score.",
+  "modules": [
+    {
+      "module": "OriginalShortCoverBudget851",
+      "source_sha256": "01f4db0863f5a3392f737bd8785e607d1a3a363629ba54548ceb6fc81650d0c0",
+      "log_sha256": "0c96b200bb308a1b6c37377b7ba889273eb44a68eda457feefbfa583f1e36523",
+      "reports": 2,
+      "imports": [
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Data.Real.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortTreeSum851",
+      "source_sha256": "173a29aa496380bbc4a1553e00d2b76119d3ee2ea1d15972d80c095f7d2e0174",
+      "log_sha256": "6bdae0180c81241b9ce7e7fe8d2b11103ab8d5220585ffb55047d46e2969bf9d",
+      "reports": 1,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Data.Real.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortTailRow851",
+      "source_sha256": "417c1abe2d0997fdab65f3de6a57ee28de606756a32821e859b4b536eed43a61",
+      "log_sha256": "fd88760a939346d3e0be6878a7b6509e5d155418662662695bf5854bc39d2eae",
+      "reports": 1,
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "OriginalShortKernelTelescoping851",
+      "source_sha256": "924687b0f2c58fb6c7856d2ae4b0c70aa245094e97d3f13dd6fc2cbfddee20f7",
+      "log_sha256": "074c4202e8a22f9aec42cf6e05f0b1457d9dc007809931155a747b12166c7118",
+      "reports": 2,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.List.Basic",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.Ring"
+      ]
+    }
+  ],
+  "total_reports": 6
+}

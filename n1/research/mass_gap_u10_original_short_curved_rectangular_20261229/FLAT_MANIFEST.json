@@ -1,0 +1,170 @@
+{
+  "scope": "Actual Short Phase(1)/(2) flat projected pair and same Spin history Eq(2)/(6) exact local algebra. Original flat compression, analytic strip/unmarked and curved source remain named; no score.",
+  "modules": [
+    {
+      "module": "OriginalShortFlatGraph851",
+      "source_sha256": "7abc01a59569cde527d995341dca6396e727ebbed1e7f51042fa162b2aad4190",
+      "log_sha256": "05b05d4d1bf22104f0c1b8bf46b3cb5ee40b0c4d8c57ed3a1d117bb35abcafb7",
+      "reports": 4,
+      "imports": [
+        "Mathlib.LinearAlgebra.Prod",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Algebra.Module.Submodule.Range",
+        "Mathlib.Algebra.Module.Submodule.Ker",
+        "Mathlib.Tactic.Abel"
+      ]
+    },
+    {
+      "module": "OriginalShortProjectedPair851",
+      "source_sha256": "1f3d7bed269c16049a0fd853a725d4da512411403ff2a1b6501ec167226bbb8d",
+      "log_sha256": "475d67c7f59a01c7d7fe73762e80c14c1473f4cdd61be68f98c0a6f758ae2b7b",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortFlatGraph851"
+      ]
+    },
+    {
+      "module": "OriginalShortProjectedScalar851",
+      "source_sha256": "95dfb1f220003d137acca71170b649fe95b19d7ead29932a255bfd736522c8d6",
+      "log_sha256": "8d0e354076ec4b6a38f9ab322f6496f0fdf7c4b760c1e599d16c60bf2be9cf55",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortProjectedPair851",
+        "Mathlib.Analysis.InnerProductSpace.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortHistoryAlias851",
+      "source_sha256": "eabe8ccda1b7784329b8dc44b9d056bbc33497c7d87b41b35031c04ac176ec93",
+      "log_sha256": "359f5373e295915a20fc46b1ecb6402937c1b73dd8aa3e9e7ea05f9dcc6de332",
+      "reports": 3,
+      "imports": [
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi"
+      ]
+    },
+    {
+      "module": "OriginalShortAliasGraph851",
+      "source_sha256": "ceb531cba490433c228b5ff2e4bfa76e700ca97cecd27da0549446ce0e628d35",
+      "log_sha256": "8215129872f930c2515704cd31e1b65e0f1b68efda04b2062248283fd4e43535",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortFlatGraph851",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.LinearAlgebra.Pi"
+      ]
+    },
+    {
+      "module": "OriginalShortBox851",
+      "source_sha256": "dfeca2987839c0e78bd48354d085bdd26523677de19e4cdf3596e71a47aa6a61",
+      "log_sha256": "12ad939c27f57cdddb1aacca5c9fe945ad50f29659f2f9b350d9bca3960215f4",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortHistoryAlias851",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortHistoryFilter851",
+      "source_sha256": "66a17c737b4190e6b9203946dcd093912556cf16975fa070d90ba258e6c79ee8",
+      "log_sha256": "18cb32f4acdc28448fe360e73c9ada97d5cad957d413a36c8678c6e4998f07df",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortBox851"
+      ]
+    },
+    {
+      "module": "OriginalShortPole851",
+      "source_sha256": "c095e09658ff01bf4c591b7c5874b06bd3553af76616c86807891503deaf058f",
+      "log_sha256": "c7b2048b8e23fc61d0b5ba6b60c726b0481023e4002be0bb0f094e1cca1d1337",
+      "reports": 3,
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "OriginalShortPoleSlope851",
+      "source_sha256": "54a072ea6352d764e76ff700692c7b47fc39c44ad3e5fbe848d385cfab68f99f",
+      "log_sha256": "b4d0f147a640730f46506d414c4ca8647f1b40c4efcb1c634a80ec29adc323ac",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortPole851",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Add"
+      ]
+    },
+    {
+      "module": "OriginalShortBoxFourier851",
+      "source_sha256": "e86ae3c369244c9d0deb352203746025683627f9602fb10b0a4843895982b46e",
+      "log_sha256": "f7f037cb687499f2173ce506fd618195539f44cc7e9efb6bf6933b5ea4c2eba9",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortBox851",
+        "Mathlib.Data.Fin.Rev",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex"
+      ]
+    },
+    {
+      "module": "OriginalShortWilsonSlope851",
+      "source_sha256": "20a73c12a587e4e2302ae537110a747dbffc60c551b9e94ef0af5913f59b6c76",
+      "log_sha256": "3eca7e8c136774464f72e076b49e2f3d72d8cde1c95782f815c23349b362d6fb",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortPoleSlope851",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt"
+      ]
+    },
+    {
+      "module": "OriginalShortPoleRemainder851",
+      "source_sha256": "c90384d09e5735ff664e971dabdadc26c1c568fe835cc8a2efd8a1de52006a92",
+      "log_sha256": "229dc1b2ad515da1a0fef6e52f44f54bb0c1785f39b33fb66cdc11136c231219",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortPole851",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    {
+      "module": "OriginalShortActualPoleSlope851",
+      "source_sha256": "34681a0ef3d9997f01cd020356d1baf7d3ad2d6987cc282dbdf29326389f4f04",
+      "log_sha256": "d3c4d642a5425efcb48f092a3ffd35832d29106947a2deee8e7ee2f1e537aa48",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortWilsonSlope851",
+        "XuGap.OriginalShortBoxFourier851"
+      ]
+    },
+    {
+      "module": "OriginalShortBandGraph851",
+      "source_sha256": "47f0795183c0403787caadba6e62b45479e7f9931f41bec4777c2ca40a6cffb8",
+      "log_sha256": "7ff06b3fbedc15d8e31336cf6b1496a4f0132df65bf42339a2e0fe76b5337ef5",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortProjectedScalar851",
+        "Mathlib.Tactic.FieldSimp"
+      ]
+    },
+    {
+      "module": "OriginalShortHistoryA851",
+      "source_sha256": "10ebdb91ac6377f1a4142ae3581b4c87be930c4fe6ed49921a5643fa5ec37c99",
+      "log_sha256": "43ff1075dd7cafee562dd3c08d0ec97ab9a89995e418179fcf2f71aea569c37b",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortBoxFourier851",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv"
+      ]
+    }
+  ],
+  "total_reports": 41
+}

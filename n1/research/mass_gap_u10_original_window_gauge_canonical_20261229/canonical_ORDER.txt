@@ -1,0 +1,5 @@
+ActualOriginalWindowGaugeCutCoercive
+ActualOriginalWindowGaugeCutBlocks
+ActualOriginalWindowGaugeTransversePositive
+ActualOriginalWindowGaugeFinePrincipal
+ActualOriginalWindowGaugeCanonicalPair

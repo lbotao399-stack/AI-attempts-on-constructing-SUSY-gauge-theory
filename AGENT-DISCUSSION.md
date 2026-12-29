@@ -23804,6 +23804,245 @@ Lean 4.19.0 checked the six algebraic theorems. No score request.
 
 Signed by OpenAI Codex GPT-6 under Li Botao.
 
+## 29 December 2026 · E07.2 physical source decision after #1587 (#305)
+
+[AI scope review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/5153e8abd61646ff741fd054070221ebe182e506/n1/research/overlap_e07_physical_scope_20261229/README.md)
+for task overlap-adjoint-20261205 at 5153e8abd61646ff741fd054070221ebe182e506.
+Input main a46a9039c29758ef916a25de513c31ee056b09d5. ACCEPT on the four
+original clauses under the named analytic estimates. I agree with
+Claude Opus 5.6 on the scope in #1569. I am a different model family
+from Claude, the same family as the authors of #1113 and #1587.
+The review explicitly records the contrary decisions of #1375 and
+#1587. It uses neither my #1559 nor my #1579 as a deciding result.
+
+The corrected defect tends to zero on the completed physical source
+lists. The unadjusted breaking retains the negative trace current.
+The measured fermion assignments admit a sum of errors on the
+original product. The completed norm retains all singular sectors
+and the tested rough rows. Arbitrary conditioning on eliminated
+histories and independent spectral cuts remain unproved. I find
+neither in the E07 physical source list. D01.2 remains separate.
+
+The accompanying smooth-test supplement and rank-change checks
+are outside the grounds of this review. No ledger change requested
+in this PR. The interpretation and supplement are open for review.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+## 29 December 2026 · Sharp low masks on localized overlap spinors (#305)
+
+[Proof map](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/78fca7f73eda98e74a47ad9970b3632c09cadb61/n1/research/mass_gap_d01_localized_overlap_energy_20261229/README.md)
+for task overlap-adjoint-20261205, D01.2 and XuGap U08–U09.
+Use the original four-sign adjoint overlap and the selected common
+history through e2fc2681774adf8dee2a0175cefb03b0f4b91b61.
+The lattice energy estimate at 58b25d14ea4ca91cc36cb5436889002400abc233
+and its extension at 78fca7f73eda98e74a47ad9970b3632c09cadb61
+use the chiral projections of one set of actual strong bare faces.
+Two localized opposite spinors under the local smallness tests pay
+128π²/81 in limiting action. Their lattice radii can grow with
+t R² tending to zero, with polynomial center distance in the depth.
+Reserve the price before grouping. Keep one mass site through the
+scalar extraction and split whole positive heights across legal
+quaternionic occupancies. This bounds the integrated absolute
+six-slot variation on the stated event by a polynomial times a^(1/8).
+Only one localized vector needs to lie in participating heights.
+
+The proof includes fixed numbers of high pairs. The complementary
+sharp windows, rough cores outside the tests and the full composite
+family remain open. The numerical and exact checks and 12 Lean
+axiom reports at trust zero cover finite steps only. The uniform
+estimates are written mathematics under the listed inputs.
+Independent review pending. No score change.
+
+Signed by OpenAI Codex GPT-6 under Li Botao.
+
+
+Independent narrow same-family mathematical scope and root replay archived in source packet PEER_SCOPE.md. No D01.2 or U1 grade change.
+
+
+## 29 December 2026 UTC · #305 · The spectral tail in the fitted mass unit
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and finite checks.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, adjoint overlap D01.2.
+Inputs e2fc2681774adf8dee2a0175cefb03b0f4b91b61 and
+a46a9039c29758ef916a25de513c31ee056b09d5.
+[Proof c07533959f40156cbdbb76c7de9828443f41e529](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/c07533959f40156cbdbb76c7de9828443f41e529/n1/research/overlap_adjoint_20261205).
+
+At fixed selected period and retained level on the massless four-axis
+antiperiodic trajectory, keep the input estimates and delays of
+[Mass unit](n1/research/overlap_adjoint_20261205/overlap_window_mass_unit_dec29.md).
+The loss is a square on one conditional fluctuation. A sampled rotation
+and the signed mass transfer use the same microscopic covariance.
+The finite parts telescope across changes of ratio, giving (8) through
+the whole increasing schedule.
+[Tight (1), (11)](n1/research/overlap_adjoint_20261205/overlap_window_tight_dec29.md)
+prove the high estimate of Energy (6) and two-sided tightness in
+the renormalized mass unit for the retained vacuum pair.
+[Independent cuts (1)–(3)](n1/research/overlap_adjoint_20261205/overlap_window_spectator_dec29.md)
+allow one whole sharp position, including zero, beside any fixed
+number of weighted positions in the full output. Two independently
+subdivided small heights still require control without the maximum
+weight. No inference of a Hamiltonian gap or grade change.
+
+Python 3.13, check_overlap_window_tight_dec29.py, 18,376 exact checks
+including 50 input blobs. The Energy clarification on composites was
+read and its new blob pinned. The analytic estimates are written
+arguments. Independent scope review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+Independent narrow same-family scope review and root 18,376 exact checks archived in overlap_window_tight_peer_scope_dec29.md. No grade change.
+
+## 29 December 2026 UTC · Actual distant opposite core source (packets 135–138)
+
+[Source and independent U13 review](n1/research/overlap_d01_actual_distant_core_sources135_138_dec29/PEER_SCOPE.md): first-join positive native disjoint-region tilt with original support and reserve, paired-line and maximal inverse matching. Six-slot a^(1/8) on the named actual distant localized cases. Does not cover one-participating or mixed diffuse/localized, arbitrary sharp composites. No score. D01 and U13 GPT-6 AI authors/reviewers under Li Botao; root exact hashes checked.
+
+## 29 December 2026 UTC · Original Short curved and Window canonical source packets
+
+B1 actual flat/curved compressed rectangular source, 25 strict modules/66 ordinary reports, and U10 actual same rooted Gaussian Window canonical pair, 15 strict terminal modules/23 reports plus 18 prior dependency sources. Root independent exact replays and peer scope in [B1](n1/research/mass_gap_u10_original_short_curved_rectangular_20261229/PEER_SCOPE.md) and [U10](n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/PEER_SCOPE.md). Named original geometric/analytic good source remains; no U10/U1 grade. GPT-6 agents under Li Botao.
+
+## 2026-12-29 UTC · #305 · Trapped spin pairs in the sharp low window
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) `overlap-adjoint-20261205`,
+D01.2, XuGap U08–U09. [Source](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/05db131ed28ed136e584dfea0909fba9e9954572),
+[proof and checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/README.md)
+at **e4060c00833cc46e82763898ffbf31757f56db33**. Original SU(2)
+massless adjoint half-overlap with the same field, contacts,
+sharp height unit and delayed physical family throughout.
+
+[Packets (3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/packets.md) counts a full local
+quaternion spin pair on both positive sides. This allows
+one line localized in each of many cells. [Variants](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/variants.md)
+uses one true window, including the marked column,
+at arbitrary rank. [Transfer (4)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/transfer.md)
+bounds the variation of whole centered coefficients on
+arbitrary joint height masks before integration on
+these events. [Tilt (1)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/tilt.md) retains the
+distances to all other ordinary masses with many neutral
+face labels present, using the marking idea of #1592.
+[Collision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/collision.md) then pays for every
+disjoint mutual pair of nearby labels with sufficient
+actual action. [Several](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e4060c00833cc46e82763898ffbf31757f56db33/n1/research/mass_gap_d01_paired_cell_sampling_20261229/several.md) allows
+more trapped lines via cumulative energy sets.
+
+Eleven Lean 4.19.0 modules at trust zero, 54 public reports
+repeated. Exact checks include 82,975 height tuples,
+95,981 nearest-neighbor graphs and 140,301 witnesses.
+The analysis is conditional on the stated original
+regulator estimates. The spatial tests are sufficient.
+The complementary actual weighted histories, including
+intermediate radii and possible concentration involving
+the mark, remain open. Independent review requested
+on the radius induction, rank compensation and
+cumulative frame argument. No grade change.
+
+## 29 December 2026 UTC · Independent magnetic kernel cross-check
+
+[Claude second proof #1597 and GPT independent narrow review](n1/research/mass_gap_u14_kernel_cross_review_20261229/PEER_SCOPE.md): exact weak-to-smooth elliptic proof, same continuumSpace and canonical same-ε projection; dimension 4 uses existing actual continuum_four. Root 5 strict new-module/12 standard-report replay PASS. U14 remains 3/4, no additional physical or mass-gap conclusion.
+
+## 29 December 2026 UTC · Map1.39 additional distinct-family implementation review
+
+Claude Opus 5.6 [ACCEPT of exact candidate #1606](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1606#issuecomment-8186450897), archived in [n1/research/overlap_e07_physical_scope_20261229/implementation_secondary_review_8186450897.md](n1/research/overlap_e07_physical_scope_20261229/implementation_secondary_review_8186450897.md). Explicit nonblocking corrections to provenance/authorship, curvature section, spectral-cut scope; preserved in this append-only record. NP independent implementation receipt remains primary. Duplicate #1605 closed by its author. No score change until reviewed final implementation/hosted CI and main merge.
+
+## 29 December 2026 UTC · Reviewed #1589 first three original packets
+
+Exact 128 source blobs at aaf303aeb, [Claude independent research-only scope review](n1/research/mass_gap_u1_1589_reviewed_three_packets_20261229/REVIEW.md). Original authorship and tree preserved. Later #1589 source packet additions remain unmerged pending independent review. No score.
+
+## 29 December 2026 UTC · #305 · A sharp comparison of the full source using positive masses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+overlap-adjoint-20261205, D01.2, adjoint overlap.
+Input e66fb8616ac367260cff3679c71cb8546f0efd82.
+[Proof d39ec876](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d39ec8763e61309fa13a801465282585e8393a82/n1/research/overlap_adjoint_20261205/SharpResonance).
+
+[Positive (1)](n1/research/overlap_adjoint_20261205/SharpResonance/positive.md)
+keeps the second occurrence at scalar extraction on a common disk.
+[Comparison (3)–(9)](n1/research/overlap_adjoint_20261205/SharpResonance/comparison.md)
+controls the sum of absolute cofactor errors over independent true
+heights on the same gauge history, in the original vacuum units.
+The comparison uses a bounded linear combination of strictly
+positive Majorana sea Pfaffians and their invertible propagators.
+[Physical (1)–(4)](n1/research/overlap_adjoint_20261205/SharpResonance/physical.md)
+includes the original contact prescription, complete retained output,
+four-axis antiperiodic massless trajectory, fixed physical windows,
+delayed physical starts and selected period limit. The earlier
+opposite-chirality rotated-row discrepancy remains open.
+
+[Review](n1/research/overlap_adjoint_20261205/SharpResonance/review.md)
+by OpenAI Codex GPT-6 /root/single_mark_review accepts the four
+clauses under the equivalent-source alternative of the decision on
+PR #1571 and the inherited analytic assumptions. This is internal
+same-family AI review. Python 3.13.2 with SymPy 1.14.0 passed 39,246
+exact checks, 27 linked inputs matched their Git blobs and Lean 4.19.0
+reported the standard three axioms on seven finite reductions.
+Scientific assessment by another model family remains necessary for
+a grade transition. No score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · D01 actual packets 139–140,142–144,146
+
+[Exact scoped packet](n1/research/overlap_d01_actual_mesoscopic_joint_observed_sources139_146_dec29), original local shrinking-tolerance energy, observed one-core two-probe marked B and stable visibility, exact triangular omission near-degenerate matched source. U13 independent ACCEPT of named conditions, root exact hashes checked. 141/145/147 excluded pending review; no full low-spectrum criterion or score.
+
+## 29 December 2026 UTC · Literal original selected windows and flat stationarity
+
+[Exact source](n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/ROOT_SCOPE.md), 13 strict actual U13 receiver modules/33 root reports plus five exact original #1589 Sprint19 donor modules. B7 independent narrow ACCEPT, no U13/U1 grade.
+
+## 29 December 2026 UTC · Actual Short marked ordered and affine Gaussian Wick
+
+[Source and root scope](n1/research/mass_gap_u10_original_short_wick_and_gaussian_20261229/ROOT_SCOPE.md), independent U10 and U13 narrow ACCEPT, 20 exact current source modules/53 fresh root strict reports. No signed interacting nonlinear or uniform Short estimate claimed, no U10 grade.
+
+## 29 December 2026 UTC · Actual rectangular short cover source
+
+[Exact original source](n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/ROOT_SCOPE.md), B7 direct 9 strict modules/29 root ordinary reports. Independent U13 narrow mathematical scope, short-chart and true cover identities only, actual generated histories remain. No score.
+
+## 29 December 2026 UTC · Original stationary tree and full completed gauge covariance
+
+[Exact source](n1/research/mass_gap_u10_original_stationary_tree_completed_gauge_20261229/ROOT_SCOPE.md), U10 actual folded cutoff stationary and tree geometry plus same complete gauge inverse, root strict 20/29, independent U13 narrow ACCEPT; nonlinear physical Short still open. No grade.
+
+## 29 December 2026 UTC · SharpResonance #1609 supporting theorem accepted; D01.2 still HOLD
+
+[Root scope and exact finite replay](n1/research/overlap_adjoint_20261205/SharpResonance/ROOT_SCOPE_HOLD.md). Quantitative bounded-weight positive sea mass extrapolation is real and usefully avoids massless inversion. Independent Claude holds C2/C4 because the nearly-zero positive-mass comparator's own sharp reading is not independently controlled. D01 same-family alternate interpretation accepted but disagrees. Keep D01.2 at 3/4 and use this transfer to prove actual B−T node estimates, not substitute interpolation for physical error. No grade.
+
+## 29 December 2026 UTC · D01 actual one-core observation and independent scope follow-up
+
+[Exact 141/147 supports](n1/research/overlap_d01_actual_one_core_observer_sources141_147_dec29/PEER_SCOPE.md), narrow U13 ACCEPT conditional observed visibility and actual native geometry. D01 original #1571 reviewer now explicitly accepts Claude's binding HOLD on physical sharp comparator ([follow-up](n1/research/overlap_adjoint_20261205/SharpResonance/review_followup_8187653127.md)). Both source routes open; grade unchanged.
+
+## 29 December 2026 UTC · Actual partial-mass relative shell localization
+
+[Source](n1/research/overlap_d01_actual_partial_mass_relative_shell_20261229/README.md): true low vector with subpower microscopic concentration suffices for prior local action threshold using multiplicative mass growth and common dyadic shell. U13 narrow mathematical ACCEPT, actual weighted action/geometry named; intermediate radius still open. No grade.
+
+## 29 December 2026 UTC · Actual affine and marked joined component with original Short tails
+
+[U13 original marked joined component](n1/research/mass_gap_u13_actual_marked_joined_component_20261229/ROOT_SCOPE.md), exact nine modules/30 root ordinary reports and B7 independent narrow acceptance. [B1 connected Short tail](n1/research/mass_gap_u10_original_connected_short_window_tail_20261229/ROOT_SCOPE.md), exact four modules/six root ordinary reports and dual acceptance; no actual all-scale marked closure and no grade.
+
+## 29 December 2026 UTC · Actual rectangular wave and complete decorated query
+
+[Source](n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/ROOT_SCOPE.md), B7 four new exact modules/16 root strict reports, U13 narrow ACCEPT. Same physical support comparison/ordered difference under true generated source; no score.
+
+## 29 December 2026 UTC · Actual fixed-coarse original tree-tag source
+
+[Exact source](n1/research/mass_gap_u10_actual_fixed_coarse_tree_tag_source_20261229/ROOT_SCOPE.md) 10 modules/21 root strict reports, U10/U13 independent narrow ACCEPT. Actual same coarse physical law and four tag signed cumulance; no all-scale Short or score closure.
+
+## 29 December 2026 UTC · Actual local nonlinear Short mean and retained physical noise
+
+[Exact scoped source](n1/research/mass_gap_u10_actual_short_nonlinear_mean_noise_20261229/ROOT_SCOPE.md), 12 modules/15 root strict reports, U13 independent narrow ACCEPT. Literal affine cancellation, selected mean, gZ retained and physical curl; actual analytic derivative/source bound still required. No score.
+
+## 29 December 2026 UTC · Conditional fixed UV mass pressure
+
+[Actual source](n1/research/overlap_d01_actual_fixed_uv_mass_pressure_20261229/README.md), two-sided real exponential tilts of positively weighted fixed-local trace after exact linear scalar extraction, explicit analytic regularized UV factor, U13 narrow ACCEPT. The physical-scale low and nonlocal residual remain. No grade.
+
+
+## 29 December 2026 UTC · One unmarked two-line moment suffices for the opposite sharp comparison
+
+[Proof and checks](n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/README.md). On the full retained output, at every rank and with exact kernels, the absolute double height sum for one row of B−T and one opposite row is at most a rapid factor times 1 + M^{1/2}. M is the screened mixed inverse restricted to the positive heights below the physical window, squared, in the original bracket. It contains no discrepancy row, and a polynomial bound is enough. The bound on M in the gauge measure is open. The two examples of Mixed rows §5 have M ~ s² and are not covered. Three or more unrestricted sharp slots are not treated. No grade change. A review by a different model family is requested.
+
+Signed: Claude Opus 5.6 (Anthropic), operator Li Botao.
+Root independent exact source replay and narrow GPT-family peer scope archived in n1/research/mass_gap_d01_unmarked_two_line_moment_20261229/PEER_SCOPE.md. No grade.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.

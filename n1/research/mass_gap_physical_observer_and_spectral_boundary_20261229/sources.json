@@ -1,0 +1,286 @@
+{
+  "XuGap.ActualFiniteSU2OverlapU01": {
+    "imports": [
+      "XuGap.ActualSU2HaarU01"
+    ],
+    "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean",
+    "prints": 9,
+    "sha256": "e07dc06169c8050165ab9497b5288218a9c832e4d59d9122d36ee9c39674acc0"
+  },
+  "XuGap.ActualSU2HaarU01": {
+    "imports": [],
+    "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean",
+    "prints": 9,
+    "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85"
+  },
+  "XuGap.OverlapObserverBoundary": {
+    "imports": [
+      "XuGap.Sprint07PhysicalObserver",
+      "XuGap.Sprint09NativeBudget",
+      "XuGap.Sprint10SignedProbe"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/OverlapObserverBoundary.lean",
+    "prints": 0,
+    "sha256": "756020e43d72e37aeae92f16d571cd83a3b33b9bde818d68007ff5a2c0664b3a"
+  },
+  "XuGap.Sprint07ActualOverlap": {
+    "imports": [
+      "XuGap.Sprint07RegularEnergy",
+      "XuGap.ActualFiniteSU2OverlapU01"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07ActualOverlap.lean",
+    "prints": 11,
+    "sha256": "9cb0597da5cbab0aa52c36f2942c1e5113754b4658238e02e92959ba8c7c697d"
+  },
+  "XuGap.Sprint07ActualWindow": {
+    "imports": [
+      "XuGap.Sprint07PathObserver",
+      "XuGap.Sprint07SingularGram",
+      "XuGap.Sprint07ProjectedMass"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07ActualWindow.lean",
+    "prints": 4,
+    "sha256": "011ded41fb5631e84770482ae765e9093ce6c2da0bb09c7b10018af9e9c8f6a3"
+  },
+  "XuGap.Sprint07AliasObstruction": {
+    "imports": [
+      "XuGap.Sprint07ActualWindow"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07AliasObstruction.lean",
+    "prints": 2,
+    "sha256": "89b8554a0e468a3aa379459c9a581610d37ac78eadfc0f6eee921e2b23a49039"
+  },
+  "XuGap.Sprint07BufferedSchur": {
+    "imports": [
+      "XuGap.Sprint07SpectralRows"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07BufferedSchur.lean",
+    "prints": 10,
+    "sha256": "64e116c7bbcfd76c02676cdaaf971a55e0389903396fcc7f2145d2cd1509e0fe"
+  },
+  "XuGap.Sprint07ComposePaths": {
+    "imports": [
+      "XuGap.Sprint07EndpointWeights"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07ComposePaths.lean",
+    "prints": 7,
+    "sha256": "b1d6bbada44ce647e6174eb75eee2429323063f9fafed0a736d4671b8f0489ac"
+  },
+  "XuGap.Sprint07EndpointWeights": {
+    "imports": [
+      "XuGap.Sprint07PathObserver"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07EndpointWeights.lean",
+    "prints": 4,
+    "sha256": "094f2268eb1d269f20d18ec00916a970677443109772f6efe5a0ee67b6c0ef84"
+  },
+  "XuGap.Sprint07FailureBorel": {
+    "imports": [
+      "XuGap.Sprint07ActualWindow"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07FailureBorel.lean",
+    "prints": 9,
+    "sha256": "be33aa2ef85b880e71426b71bb70ea823cfd8c7344e129b6a218c4eba8fc067c"
+  },
+  "XuGap.Sprint07OptimalDual": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07OptimalDual.lean",
+    "prints": 3,
+    "sha256": "2249ee6b31629e36af7c1d889b29e53f0bf58e85f6a6283cba752c6bb9aaf4ec"
+  },
+  "XuGap.Sprint07PathObserver": {
+    "imports": [
+      "XuGap.Sprint07ActualOverlap"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07PathObserver.lean",
+    "prints": 10,
+    "sha256": "0f3dffa8eddafdbf8b282fefc4a4794c8f910a77405b92c8b660e3853ee97b1a"
+  },
+  "XuGap.Sprint07PhysicalObserver": {
+    "imports": [
+      "XuGap.Sprint07WeightedHistory",
+      "XuGap.Sprint07ComposePaths"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07PhysicalObserver.lean",
+    "prints": 6,
+    "sha256": "a8b73443efa422877058ce7c11b2aa5286ffc45597e4505eea14b8f6d529014e"
+  },
+  "XuGap.Sprint07ProjectedMass": {
+    "imports": [
+      "XuGap.Sprint07RegularEnergy"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07ProjectedMass.lean",
+    "prints": 6,
+    "sha256": "c748fc80b8781df36ceea891f809061f5aa8ac27434a2df13749dc7d1855bbbc"
+  },
+  "XuGap.Sprint07RegularEnergy": {
+    "imports": [
+      "XuGap.Sprint07BufferedSchur"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07RegularEnergy.lean",
+    "prints": 13,
+    "sha256": "65d52eb5f5bde21e5e8e81579b38225d837d23c4b161b7c59b48cc135e992fc7"
+  },
+  "XuGap.Sprint07SingularGram": {
+    "imports": [
+      "XuGap.Sprint07SpectralRows"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07SingularGram.lean",
+    "prints": 8,
+    "sha256": "0c85d960b07c0448e90f627bf9ca337445b9f85a665b2223d92a87f8a6ad7571"
+  },
+  "XuGap.Sprint07SpectralRows": {
+    "imports": [
+      "XuGap.Sprint07OptimalDual"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07SpectralRows.lean",
+    "prints": 12,
+    "sha256": "443bce6aa239f037e3641dc29f8fa50a69cc464c68fe59e7e2721756d4331ba9"
+  },
+  "XuGap.Sprint07WeightedHistory": {
+    "imports": [
+      "XuGap.Sprint07FailureBorel",
+      "XuGap.Sprint07AliasObstruction"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint07WeightedHistory.lean",
+    "prints": 1,
+    "sha256": "0ac667602751e58168f48e63b97bc85dffdbcf82dea03958ba1d7df2c181e0bd"
+  },
+  "XuGap.Sprint09Cofactor": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09Cofactor.lean",
+    "prints": 18,
+    "sha256": "0858cc89eb70ac2d73b1d7476b3944e11b5400346f90806aae00254dde1d6f25"
+  },
+  "XuGap.Sprint09Native": {
+    "imports": [
+      "XuGap.Sprint09Orbit",
+      "XuGap.ActualFiniteSU2OverlapU01"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09Native.lean",
+    "prints": 13,
+    "sha256": "6e66ef3586cc2c8df4c45aae1df8f82ada99f22444195eb4f7976f204875426a"
+  },
+  "XuGap.Sprint09NativeBudget": {
+    "imports": [
+      "XuGap.Sprint09NativePuncture"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09NativeBudget.lean",
+    "prints": 5,
+    "sha256": "b0c683ef3b66c671bfa8ee225b04613a26ba5602c802e754cf9ef1bd150111bf"
+  },
+  "XuGap.Sprint09NativeNear": {
+    "imports": [
+      "XuGap.Sprint09Native"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09NativeNear.lean",
+    "prints": 3,
+    "sha256": "89ca02075459437b6c191587aad6f479b4d763a3b6f59ec3d95b839702764bc0"
+  },
+  "XuGap.Sprint09NativePuncture": {
+    "imports": [
+      "XuGap.Sprint09NativeNear",
+      "XuGap.Sprint09Puncture"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09NativePuncture.lean",
+    "prints": 11,
+    "sha256": "1d478232709c1ee64dae64d0bef63d90890960f680bbdfdc17291b617ffea338"
+  },
+  "XuGap.Sprint09Near": {
+    "imports": [
+      "XuGap.Sprint09Cofactor"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09Near.lean",
+    "prints": 10,
+    "sha256": "b16957a96d89f828b27faafbdc9cf6e0f05d97f933bcbe8439b0df1eaa7cba1d"
+  },
+  "XuGap.Sprint09Orbit": {
+    "imports": [
+      "XuGap.Sprint09Near"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09Orbit.lean",
+    "prints": 10,
+    "sha256": "38a47de16672bea1be76effab0ed479863425a24963e0ae1bc4ff0326406ab9b"
+  },
+  "XuGap.Sprint09Puncture": {
+    "imports": [
+      "XuGap.Sprint09Orbit"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint09Puncture.lean",
+    "prints": 13,
+    "sha256": "619b619dc39362bb8eeb7266aca097b72e639e8abbb8fb1e4cae1b35726b562d"
+  },
+  "XuGap.Sprint10APExchange": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10APExchange.lean",
+    "prints": 5,
+    "sha256": "6dfe6262e5c0258ecbac036221a038b0534fdd094d1ec56f4469ac28bc887d38"
+  },
+  "XuGap.Sprint10APSeam": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10APSeam.lean",
+    "prints": 14,
+    "sha256": "7da813e7edc90cbe10e89ed0c1d51236f2e4758fb4edbe120c11511924d7be56"
+  },
+  "XuGap.Sprint10Duhamel": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10Duhamel.lean",
+    "prints": 4,
+    "sha256": "a3e3fe2f525c72dd877eeac7192df91a6106161256ec6b5d7c54a762df0dc07a"
+  },
+  "XuGap.Sprint10EndpointCollar": {
+    "imports": [
+      "XuGap.Sprint10SignedCofactor"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10EndpointCollar.lean",
+    "prints": 4,
+    "sha256": "e5a0e0501ec94b549e4bbbb7541feefba1a7772ec89b6b2bdaed05412c81896c"
+  },
+  "XuGap.Sprint10FourierDefect": {
+    "imports": [
+      "XuGap.Sprint10Duhamel"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10FourierDefect.lean",
+    "prints": 2,
+    "sha256": "44389e6f3f7db531cd60d8e349897ee09fca429fbb7e40ccefd3b534ddb1db4b"
+  },
+  "XuGap.Sprint10LabelTransport": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10LabelTransport.lean",
+    "prints": 4,
+    "sha256": "8e0bebea5e5efb8d84e1e0bc53da7369151ad78b16028aaab9d0d8efc055b974"
+  },
+  "XuGap.Sprint10SignedCofactor": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10SignedCofactor.lean",
+    "prints": 2,
+    "sha256": "01384d173946d13251e45b1c3f51ff78f76326cd8819163d2da2c7225fac4e63"
+  },
+  "XuGap.Sprint10SignedProbe": {
+    "imports": [
+      "XuGap.Sprint10APExchange",
+      "XuGap.Sprint10WilsonProbe",
+      "XuGap.Sprint10FourierDefect",
+      "XuGap.Sprint10EndpointCollar",
+      "XuGap.Sprint10LabelTransport"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10SignedProbe.lean",
+    "prints": 2,
+    "sha256": "bc11ac555c760c6f342e0a32347767542ce55ec207eec13cff17cde2db6e92e9"
+  },
+  "XuGap.Sprint10TwistCancellation": {
+    "imports": [],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10TwistCancellation.lean",
+    "prints": 3,
+    "sha256": "6a858dcef81dbd51a1c8af408046e3a8ecfcb5587648561e85e3738afe3e13e8"
+  },
+  "XuGap.Sprint10WilsonProbe": {
+    "imports": [
+      "XuGap.Sprint10APSeam",
+      "XuGap.Sprint10TwistCancellation"
+    ],
+    "path": "n1/research/mass_gap_physical_observer_and_spectral_boundary_20261229/XuGap/Sprint10WilsonProbe.lean",
+    "prints": 10,
+    "sha256": "ed93e0d844201ebe62cf8e549b61082164f8f7d377df793507b0c446c199b55f"
+  }
+}

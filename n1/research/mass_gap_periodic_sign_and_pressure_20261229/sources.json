@@ -1,0 +1,318 @@
+{
+  "XuGap.ActualSU2HaarU01": {
+    "imports": [],
+    "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean",
+    "prints": 9,
+    "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85"
+  },
+  "XuGap.NativeHistoryBounds": {
+    "imports": [
+      "XuGap.Sprint02SameHistory",
+      "XuGap.Sprint04CorrectedPressure",
+      "XuGap.Sprint18NativePair",
+      "XuGap.Sprint18RepeatedRead",
+      "XuGap.Sprint18Undivided"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/NativeHistoryBounds.lean",
+    "prints": 0,
+    "sha256": "d1b7a059b790863b19fb3d8e0bf8df1b6ec510c3ccbb5196b9aa4d2bf9658495"
+  },
+  "XuGap.NativePTransitionCocycle947": {
+    "imports": [
+      "XuGap.NativePTransitions947"
+    ],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePTransitionCocycle947.lean",
+    "prints": 3,
+    "sha256": "28099fe36603839312c33e5294de8bffcd1e8818bbc4dad01ece85a19de56f6a"
+  },
+  "XuGap.NativePTransitions947": {
+    "imports": [],
+    "path": "n1/research/mass_gap_native_p_alternative_20261228/NativePTransitions947.lean",
+    "prints": 17,
+    "sha256": "e65768c25d40d23b386a93bbbe8153c4042e9e9234a29b75305f33839ab77c4b"
+  },
+  "XuGap.Sprint02Comparison": {
+    "imports": [
+      "XuGap.Sprint02Regeneration"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02Comparison.lean",
+    "prints": 5,
+    "sha256": "5ffa3b457b71efd077a0a3fa78fd30ceb6ed904292553d36f9009cbf163f5844"
+  },
+  "XuGap.Sprint02EvenSlice": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02EvenSlice.lean",
+    "prints": 3,
+    "sha256": "891c6b4c8a829c876240e10c1773bdae7d58998e3516c8de55092419b61c329c"
+  },
+  "XuGap.Sprint02FullChild": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02FullChild.lean",
+    "prints": 8,
+    "sha256": "420dff261a078c25123e42eb55cb05bcb9d5314d1976f32407284a9a07c2ff10"
+  },
+  "XuGap.Sprint02MaskedWindow": {
+    "imports": [
+      "XuGap.Sprint02MovingCut",
+      "XuGap.Sprint02EvenSlice"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02MaskedWindow.lean",
+    "prints": 2,
+    "sha256": "76deb9d6419e5e482a0a1534afda05973561b1f2a3c02ba606e1d3e5a0d035e2"
+  },
+  "XuGap.Sprint02MovingCut": {
+    "imports": [
+      "XuGap.Sprint02Readback"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02MovingCut.lean",
+    "prints": 3,
+    "sha256": "8ad8fef5bdf31a53bcd194e81652fcbeacc641c98ae968114a05104110b5dc2b"
+  },
+  "XuGap.Sprint02OffsetWeight": {
+    "imports": [
+      "XuGap.Sprint02MaskedWindow",
+      "XuGap.Sprint02Sublattice"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02OffsetWeight.lean",
+    "prints": 4,
+    "sha256": "c5fc6795dc99f2d0b281cc0b15aff956da9ac2a1aad8bf1b535f3a66dec9a2bb"
+  },
+  "XuGap.Sprint02Readback": {
+    "imports": [
+      "XuGap.Sprint02SignedJoin",
+      "XuGap.Sprint02Window",
+      "XuGap.Sprint02Comparison"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02Readback.lean",
+    "prints": 2,
+    "sha256": "2a174159e1ae8200f173d270786138e4bdc20bf2828303d0eae11191fca8dcbc"
+  },
+  "XuGap.Sprint02Regeneration": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02Regeneration.lean",
+    "prints": 8,
+    "sha256": "e449fa4f18d904189c3bd749d263e763b82996e528d52146db6f78415d76c263"
+  },
+  "XuGap.Sprint02SameHistory": {
+    "imports": [
+      "XuGap.Sprint02UniformOffset"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02SameHistory.lean",
+    "prints": 2,
+    "sha256": "895134fe496e417bc5bc4939f276da06a15bf120312d0c156f53ba7e5769b17a"
+  },
+  "XuGap.Sprint02SignedJoin": {
+    "imports": [
+      "XuGap.Sprint02StationaryDelta"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02SignedJoin.lean",
+    "prints": 5,
+    "sha256": "206dd5c53ef973d93f6621a904a4839796cd966b1afa319accf9abb29d6c1c5f"
+  },
+  "XuGap.Sprint02StationaryDelta": {
+    "imports": [
+      "XuGap.Sprint02FullChild"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02StationaryDelta.lean",
+    "prints": 9,
+    "sha256": "957a3a3c08809b6b0d1f425524a0b947bfca630c399618b6a4f6120c34e8c5b7"
+  },
+  "XuGap.Sprint02Sublattice": {
+    "imports": [
+      "XuGap.Sprint02StationaryDelta"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02Sublattice.lean",
+    "prints": 3,
+    "sha256": "6ae9aaf59fb281ecf1a238a219cf6211441f667ba6d555714a5934cde5238401"
+  },
+  "XuGap.Sprint02UniformOffset": {
+    "imports": [
+      "XuGap.Sprint02OffsetWeight"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02UniformOffset.lean",
+    "prints": 5,
+    "sha256": "837fdc815155209a9d7353402bbc0c75d86d2b27d5a6f1b8de720cb7ed3e37e8"
+  },
+  "XuGap.Sprint02Window": {
+    "imports": [
+      "XuGap.Sprint02Regeneration"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint02Window.lean",
+    "prints": 5,
+    "sha256": "6b0ae3df838b5c29de88372155c65d208603fe0dffac61ab4f075ad814201717"
+  },
+  "XuGap.Sprint04CapInverse": {
+    "imports": [
+      "XuGap.Sprint04PairedComparison"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04CapInverse.lean",
+    "prints": 4,
+    "sha256": "f2f8c517f6186e6844eef88e1086f0fafcf390e3da9d297783577bae20ba9bfa"
+  },
+  "XuGap.Sprint04CorrectedPressure": {
+    "imports": [
+      "XuGap.Sprint04QuadraticPressure"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04CorrectedPressure.lean",
+    "prints": 3,
+    "sha256": "bd8c3a3a2ba1f7de539b32ed710edabc45d68da46ad5a3c86ec0b850cd8ae84d"
+  },
+  "XuGap.Sprint04DressedDefect": {
+    "imports": [
+      "XuGap.Sprint04MinorPressure"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04DressedDefect.lean",
+    "prints": 7,
+    "sha256": "63d3a81e860766672598e44bf15bf5c3fd4f8b22801815d383b3dcdd525f6a43"
+  },
+  "XuGap.Sprint04FermionSlots": {
+    "imports": [
+      "XuGap.Sprint04OccupiedRows"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04FermionSlots.lean",
+    "prints": 13,
+    "sha256": "abfe74ed72580aff4406a306cabf7d0f1185ac9e6cc27048720d6ef27414dd22"
+  },
+  "XuGap.Sprint04Jacobi": {
+    "imports": [
+      "XuGap.Sprint04DressedDefect"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04Jacobi.lean",
+    "prints": 5,
+    "sha256": "2c0606ece174796e535a1377fc34f9483dc2192a14b59ee0eb89eda2fe97ab87"
+  },
+  "XuGap.Sprint04MinorPressure": {
+    "imports": [
+      "XuGap.Sprint04CapInverse"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04MinorPressure.lean",
+    "prints": 3,
+    "sha256": "a8643b1f9992a7a06c615630f72e00939404eb4bf8413e3e05ef8d7fe80f9a98"
+  },
+  "XuGap.Sprint04OccupiedRows": {
+    "imports": [
+      "XuGap.Sprint04TraceIdeal"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04OccupiedRows.lean",
+    "prints": 9,
+    "sha256": "245c033d9019dc568dd4da3d2b3a8d530ba2a9ab018cb96a6ed12e5c120e2f03"
+  },
+  "XuGap.Sprint04PairedComparison": {
+    "imports": [
+      "XuGap.Sprint04RelativeFloor",
+      "XuGap.Sprint04WickResponse"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04PairedComparison.lean",
+    "prints": 4,
+    "sha256": "3db371aff9b8f3d0eb9bae3bfdd58d1212acd40c08efeeca2d770286c8cb90e6"
+  },
+  "XuGap.Sprint04Pressure": {
+    "imports": [
+      "XuGap.Sprint04FermionSlots"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04Pressure.lean",
+    "prints": 3,
+    "sha256": "1af082b3840c83f1484d02c241b70625f32a21d6406b0f9130d1cc257ad79a18"
+  },
+  "XuGap.Sprint04QuadraticPressure": {
+    "imports": [
+      "XuGap.Sprint04Jacobi"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04QuadraticPressure.lean",
+    "prints": 8,
+    "sha256": "4cd89b789e4236351dd889169f175c61e44e0eedd7b55f0843e19c0385b59c2c"
+  },
+  "XuGap.Sprint04RelativeFloor": {
+    "imports": [
+      "XuGap.Sprint04FermionSlots"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04RelativeFloor.lean",
+    "prints": 4,
+    "sha256": "e50aeca4c644f6278d482fd327057474962f1d88ed446a71981e45d14f0c41c2"
+  },
+  "XuGap.Sprint04TraceIdeal": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04TraceIdeal.lean",
+    "prints": 9,
+    "sha256": "e21bfaa862bf25c347ded670348f7b7dbab0575e3525a694a865db3bbca862c7"
+  },
+  "XuGap.Sprint04WickResponse": {
+    "imports": [
+      "XuGap.Sprint04Pressure"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint04WickResponse.lean",
+    "prints": 4,
+    "sha256": "713226b5f1eb0a86a822257d4f7daa9a0ca7e1222be3cc7cd2a91aa15297c326"
+  },
+  "XuGap.Sprint18AgeBudget": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18AgeBudget.lean",
+    "prints": 10,
+    "sha256": "54f228d73358e9b004c497af5af9c371b0c3fc7153654c16e8a04859b2eeb3d2"
+  },
+  "XuGap.Sprint18CornerThreshold": {
+    "imports": [
+      "XuGap.Sprint18OrbitLaw"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18CornerThreshold.lean",
+    "prints": 9,
+    "sha256": "dce405dace2eb0cdef68b5b3ebc3f8c5d50d91ca2e723c1fbf2991be8e2d63e4"
+  },
+  "XuGap.Sprint18DeckSigns": {
+    "imports": [
+      "XuGap.Sprint18SharedLift"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18DeckSigns.lean",
+    "prints": 7,
+    "sha256": "115e57ca128bdbf85da20269d2fa5e292460108bd398b213fc52033f13499903"
+  },
+  "XuGap.Sprint18FundamentalWalk": {
+    "imports": [],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18FundamentalWalk.lean",
+    "prints": 15,
+    "sha256": "af40713440ce95285b647ff9b92aa802dab39aeedbe92fda33136e6c31b724ff"
+  },
+  "XuGap.Sprint18NativePair": {
+    "imports": [
+      "XuGap.Sprint18CornerThreshold",
+      "XuGap.ActualSU2HaarU01",
+      "XuGap.NativePTransitionCocycle947"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18NativePair.lean",
+    "prints": 15,
+    "sha256": "f489c116d82b2d97f4cc65c4faa3093d9361df9408b4b1ae37d1b86121c0595d"
+  },
+  "XuGap.Sprint18OrbitLaw": {
+    "imports": [
+      "XuGap.Sprint18DeckSigns"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18OrbitLaw.lean",
+    "prints": 9,
+    "sha256": "06109bbdbbd5e6ff118eb1deb4d15587d4b190646b566050a7a8377038659ae1"
+  },
+  "XuGap.Sprint18RepeatedRead": {
+    "imports": [
+      "XuGap.Sprint18FundamentalWalk"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18RepeatedRead.lean",
+    "prints": 8,
+    "sha256": "85937c7a28b5fd52cc2d7c936d3db290e0fb44b628bc50bcdd469b64d4a7ef60"
+  },
+  "XuGap.Sprint18SharedLift": {
+    "imports": [
+      "XuGap.Sprint18FundamentalWalk"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18SharedLift.lean",
+    "prints": 12,
+    "sha256": "ba40451c31ab541479d1256c9edf67e61155d5c7042d6fb82daf334c9ed22d76"
+  },
+  "XuGap.Sprint18Undivided": {
+    "imports": [
+      "XuGap.Sprint18FundamentalWalk",
+      "XuGap.Sprint18AgeBudget"
+    ],
+    "path": "n1/research/mass_gap_periodic_sign_and_pressure_20261229/XuGap/Sprint18Undivided.lean",
+    "prints": 8,
+    "sha256": "2c6da8b36e37c883500cc91b756b74182805d9247529b8edad3717bdceff6bec"
+  }
+}

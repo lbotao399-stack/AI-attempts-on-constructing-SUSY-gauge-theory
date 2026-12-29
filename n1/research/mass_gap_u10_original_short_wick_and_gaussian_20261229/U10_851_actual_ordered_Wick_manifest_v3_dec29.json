@@ -1,0 +1,106 @@
+{
+  "scope": "Actual projected ordered Wick words for original displaced occupied wedge and same physical compressed determinant/outward ends. Original CAR and augmented exterior intertwining source named. No grade.",
+  "modules": [
+    {
+      "module": "OriginalShortOrderedWick851",
+      "source_sha256": "d3dbd81bec23359dc2b2088decb04b60da2f842e887e512817f6da72110e3ae8",
+      "log_sha256": "bd27dcfd85fb30e6472b3185fbe2bdd0f62119bd997f2305745e175752b2f158",
+      "reports": 4,
+      "imports": [
+        "Mathlib.Algebra.Module.LinearMap.Basic",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Algebra.BigOperators.Group.List.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortActualLetters851",
+      "source_sha256": "103c9781676774cf36195ca56ccac5934c0259f9fa12173edd4df1bf8acbe55b",
+      "log_sha256": "23f80652667141f914c1b65407d776825dabd59928b4c26a730bf971fa0766ed",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortOrderedWick851",
+        "XuGap.OriginalShortProjectedScalar851"
+      ]
+    },
+    {
+      "module": "OriginalShortOccupiedKill851",
+      "source_sha256": "efb4c4e0adeff55e73d4a242e46db6cbcf390938b0e17c7aadfd5b344369984e",
+      "log_sha256": "770adb1c1ae569a21ca7a57ff71dd3c7e3df7596b538ce22cc1f49e166f6c615",
+      "reports": 5,
+      "imports": [
+        "XuGap.OriginalShortOrderedWick851",
+        "XuGap.OriginalShortProjectedScalar851",
+        "Mathlib.LinearAlgebra.Span.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortDisplacedGraph851",
+      "source_sha256": "975766532878fd7e76bb99ecaba025139956e75f8cb4eb49aaacc2efb2536310",
+      "log_sha256": "f16e943a2047c04414911c83fcc0cbbc28578d198da4bb3beb2085e5698b0f82",
+      "reports": 4,
+      "imports": [
+        "XuGap.OriginalShortFlatGraph851"
+      ]
+    },
+    {
+      "module": "OriginalShortWickUnfold851",
+      "source_sha256": "f2becfb55a9993f7876e6e85310472396e9177a7134930185509c443845e908a",
+      "log_sha256": "5788498753fceb78ef5b8a33aac7f26410588873129ba95cbcbf457eeee43eee",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortActualLetters851",
+        "XuGap.OriginalShortOccupiedKill851",
+        "XuGap.OriginalShortDisplacedGraph851"
+      ]
+    },
+    {
+      "module": "OriginalShortDisplacedEnds851",
+      "source_sha256": "38af99e9e5bcda8926a52ac9c5cd951116e33072847440f4528d7331ea7416d7",
+      "log_sha256": "2e495466a9dbab8d63ef50ef4d546f5946eb5223c3d54e7a3bc3c3893928133c",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortDisplacedGraph851"
+      ]
+    },
+    {
+      "module": "OriginalShortLiteralWick851",
+      "source_sha256": "6012697a282070eaf48775dd0e99c34f83e3bba3db7d6e6c61278f35d110e6e4",
+      "log_sha256": "23f906ef8164a999c544646d919f0c4a8a5de8a29382ae173b1c86ccd511ac0a",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortWickUnfold851",
+        "XuGap.OriginalShortDisplacedEnds851"
+      ]
+    },
+    {
+      "module": "OriginalShortConnectedCumulant851",
+      "source_sha256": "035628cf1730ac2b51a60f3f311451229ecb291d1e914c6acb64d59427606859",
+      "log_sha256": "5939ebd9ffc8b9673a8d1924ab993b9b600521268f1e34631220e6c5ad188cee",
+      "reports": 2,
+      "imports": [
+        "Mathlib.Data.Nat.Factorial.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "OriginalShortRawWick851",
+      "source_sha256": "06565c32e08d4fb38aa0ff95ecfe301ee467858254b129a69a401ae934060bf7",
+      "log_sha256": "7135b9673d2c561ec0af10342b25533943ac4d8c307985975fccda00bcca9d81",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortLiteralWick851"
+      ]
+    },
+    {
+      "module": "OriginalShortLiteralRawWick851",
+      "source_sha256": "b4f56f6d37db6f78fffa075d2317b0321181bc22b6a2d46426dc30ee20492a83",
+      "log_sha256": "ae37052f27848f351a596c8404601e65b32d6aaf4101f6db13953ef36c6e8e47",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortRawWick851"
+      ]
+    }
+  ],
+  "total_reports": 27
+}

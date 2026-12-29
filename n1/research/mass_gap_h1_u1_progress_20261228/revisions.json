@@ -4140,5 +4140,98 @@
         "blob_sha": "b25bfa760d2b452ead8384cb73ccbdc591711c84"
       }
     }
+  },
+  {
+    "atom": "U1.U12",
+    "previous": "1/2",
+    "new": {
+      "grade": "3/4",
+      "basis": "Actual original local normalized current line and two-current contact/anomaly sources supplemented by the now completed E08.2 full measured six-part breaking coefficient and original physical assignment, E10.2 separately resolved gauge and gluino equations and complete renormalized mixed contacts, and E12.2 independently linked actual two-generator marked detector prescription with bounded local contact scheme freedom preserving full normalization. Exact 15 actual main source pins, distinct model-family frozen U12 clause-by-clause acceptance and root replay; most original local physical mathematics paid, not automatic parent gate inference or formal H1 credit.",
+      "remaining": "Complete E07.2 actual full original physical Ward defect on the unchanged prescribed source hierarchy, actual local physical field/anomaly Lean binding and U04/U06/U11 physical suppliers. No unconditional U12 or U1 terminal claim.",
+      "evidence": [
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_joint_currents_ordered_dec28.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_gap_ward_lift_dec27.md",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "2bfc7e92992d2c84b69b37cf0fcae96265a36942"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
+          "blob_sha": "aa7455530b486e0cf62566c908dddc4699cd3b34"
+        },
+        {
+          "path": "n1/research/mass_gap_u12_ward_contact_clause_map_20261229/README.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "a11db850c3390625c7608938cc83d085b5e9f398"
+        },
+        {
+          "path": "n1/research/mass_gap_u12_ward_contact_clause_map_20261229/PEER_SCOPE.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "32c2f1893ee2304550ec43a5c929b77754fe0fa6"
+        },
+        {
+          "path": "n1/research/mass_gap_u12_ward_contact_clause_map_20261229/ROOT_REPLAY.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "445417bb78def9f0507431c02bffcd05649c8baa"
+        },
+        {
+          "path": "n1/research/mass_gap_u12_ward_contact_clause_map_20261229/sources.txt",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "d5f5134e327ff6c238921ab97c747e745dc6854e"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_breaking_measured_coefficients_dec29.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "918f20d0c59f4498e67df3d7b5778da994357b0c"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_separate_mixed_contacts_dec29.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "0b9257a8250b34cade9d12c29f7f027567246eb6"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_two_generator_degrees_dec29.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "1a09b25d3dfb72e26d6d4ff852e377031148b4a9"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/scope-review-pr1583-E12-2-degree-generator-prescription-dec29.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "3a323187a471f08c2770e50830d13b1323bb55b7"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_schedule_axial_anomaly_dec27.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "d517f1289ea54951a6948ee0fa24ee3da62a02f3"
+        },
+        {
+          "path": "n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md",
+          "commit": "65b8033ee026840fce40cf189948a016af45174a",
+          "blob_sha": "fde0603d4a872a79d59330396ea202445539385f"
+        },
+        {
+          "path": "n1/milestones/assessment.json",
+          "commit": "1e15721c90ef0c259f897a8938c835cbc40f2ac0",
+          "blob_sha": "13824476ccff29685aeadd080595466c2540d603"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U12-actual-original-local-Ward-contact-frozen-three-quarter-20261229",
+      "date": "2026-12-29",
+      "author": "Anthropic Claude Opus 5.6 #1594 with prior actual Claude/OpenAI source proofs",
+      "reviewer": "OpenAI GPT-6 /root/np_twist independent frozen criterion review",
+      "scope": "Frozen U12 1/2→3/4; existing actual local Ward/contact/mixing and anomaly sources now substantially paid, E07 and physical supplier/Lean binding remain. No complete-only increment.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u12_ward_contact_clause_map_20261229/PEER_SCOPE.md",
+        "commit": "65b8033ee026840fce40cf189948a016af45174a",
+        "blob_sha": "32c2f1893ee2304550ec43a5c929b77754fe0fa6"
+      }
+    }
   }
 ]

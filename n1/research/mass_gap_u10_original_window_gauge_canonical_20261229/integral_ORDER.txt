@@ -1,0 +1,5 @@
+ActualOriginalWindowGaussianLinearMoment
+ActualOriginalWindowGaussianLinearCovariance
+ActualOriginalWindowGaugeCurlIntegral
+ActualOriginalWindowGaugePositive
+ActualOriginalWindowGaugeFinal

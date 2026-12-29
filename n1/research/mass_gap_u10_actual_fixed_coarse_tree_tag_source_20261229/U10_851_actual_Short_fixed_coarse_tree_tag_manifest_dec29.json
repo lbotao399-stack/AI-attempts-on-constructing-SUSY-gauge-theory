@@ -1,0 +1,108 @@
+{
+  "scope": "Actual Short original complete forest fixed-coarse normalized full curl law, literal complete slice path linear chart and determinant, exact fixed four signed total tag cumulance with quadratic pair errors; original no-seed physical predictor and root/nullity laws only. No window or actual nonlinear source claim/score.",
+  "modules": [
+    {
+      "module": "OriginalShortTagCumulant851",
+      "source_sha256": "23e1e9302e73fd270311835be14de80c6ff587f523cac0c6c6722b79533c249b",
+      "log_sha256": "59e23c04c38091dc99c4bef15ec563862d25641dcae5b34846cc25c8f22b6aca",
+      "reports": 2,
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "OriginalShortTagFour851",
+      "source_sha256": "6e2fb3e5529fd034bef0df42385943f5a80c79958f78c92c1be0d604139cb719",
+      "log_sha256": "7a576b1cb57cfd0744e228bc130dd95d190fdb4a45ca8aacaf104224aca64ed8",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortTagCumulant851",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    {
+      "module": "OriginalShortTagFourError851",
+      "source_sha256": "810ec49644e60687083a8c080bed48c6e3c36eecaba0863ac12dee5c05899bab",
+      "log_sha256": "4fccfdf2f64d29c93dea1f379b6c1792c0ff66b792a04957631e7735e3cad78b",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortTagFour851",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    {
+      "module": "OriginalShortTagFixedCoarse851",
+      "source_sha256": "5333a80ce103459d4427975788f6d2ed821d97cc0f76f0c069ecd4b85cd87c21",
+      "log_sha256": "a066a0c380d17735e045781c85cdf2126586a0b69a42c67cd16e8e9b3ea8a798",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalMarkedGaussianChange944",
+        "XuGap.OriginalMarkedGaussianPhysical944"
+      ]
+    },
+    {
+      "module": "OriginalShortTagFixedIntegral851",
+      "source_sha256": "14b44364a159155ba01acbee8024d315b752afc57d3b0b8cc735c87a29a19954",
+      "log_sha256": "2667c29dbbc5e4d81b9d9c4f631386936536a1951b1996f64849cd6ee62ec888",
+      "reports": 2,
+      "imports": [
+        "XuGap.OriginalShortTagFixedCoarse851"
+      ]
+    },
+    {
+      "module": "OriginalShortTagPathSlice851",
+      "source_sha256": "7fd7557d7b401c270a70b9ac4e5cfefed5126930807e924e4f6daebdc90bc793",
+      "log_sha256": "86190cb62427232a636f2aff69a8940b1e83fa7ff138990a6f29d3be3e088096",
+      "reports": 3,
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.List.Basic",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Logic.Relation",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    {
+      "module": "OriginalShortTagSliceBijection851",
+      "source_sha256": "73293971ebbe8f8c27c14ceb1e9bf26e2b1b66f3a3c81ad84f7a6b7608ed728e",
+      "log_sha256": "3642fc2a3518a1b2e12a4f2685b77da7970ac2c7b2665d92487e415663f25b8b",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortTagPathSlice851"
+      ]
+    },
+    {
+      "module": "OriginalShortTagSliceLinear851",
+      "source_sha256": "0ca342d22fd29942a1d5cac3528df56d2f14ca51b062be6ecd48b5b35021a869",
+      "log_sha256": "127d3c52033f6e54257461aa820575bdefc823b81095d097006da5066cd5d184",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortTagSliceBijection851",
+        "Mathlib.Algebra.Module.Pi",
+        "Mathlib.LinearAlgebra.Span.Basic"
+      ]
+    },
+    {
+      "module": "OriginalShortTagActualChart851",
+      "source_sha256": "756dd9d0e7828b3be7072f74a405b8f4b564b4bf4d739c23beece136320465fa",
+      "log_sha256": "3bb321f0c12930b8b1cbfd3cef97bdbd4348eaa304c1a62b1a3cfa15333d5ba7",
+      "reports": 3,
+      "imports": [
+        "XuGap.OriginalShortTagSliceLinear851",
+        "XuGap.OriginalShortTagFixedIntegral851"
+      ]
+    },
+    {
+      "module": "OriginalShortTagActualLaw851",
+      "source_sha256": "5364c76ee264cc4e8a4f145c53ff712279ba3caa00d477f10b677d0bf95f0860",
+      "log_sha256": "69f2eb400730e5930e9cc29e5ee2d2d5bacc276e04ccfe1a397a70b485ed613a",
+      "reports": 1,
+      "imports": [
+        "XuGap.OriginalShortTagActualChart851"
+      ]
+    }
+  ],
+  "total_reports": 21
+}
