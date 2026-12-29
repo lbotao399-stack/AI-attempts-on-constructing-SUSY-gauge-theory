@@ -1,0 +1,29 @@
+# True smooth-profile Euler difference at positive sea: pairwise commutator identity and precise screened bounds
+Signed /root/u10_sector. Companion blockwise actual E1 eff377…, native coarse profile ce411…, free individual affine moment b9c77…, genuine same raw generated B_s (Chain/Variation actual), exact D_m and GW from primary massive Source. This refines the *individual* mixed moment bound: full Euler action on a fixed raw ordered source changes both ends of every actual pairing. Exact finite positive-sea algebra, not massless inverse or proof of uniform screened susceptibility.
+
+## 1. Exact native massive line
+On actual admitted fine U, D normal, D+D†=2D†D, D†=ΓDΓ, and D_m=m+(1−m)D with 0<m<1. Define
+  T=(1−D)D_m^-1=(D_m^-1−1)/(1−m).
+It is normal and Γ-hermitian (T^dagger=Γ T Γ). For each actual eigenvalue d, |d|²=Re d, |1−d|²=1−Re d, hence
+  Re[(1−d)/(m+(1−m)d)] = m |1−d|²/|m+(1−m)d|² .
+By spectral calculus (T+T^dagger=2m T^dagger T) and (Γ T+T Γ=2m Γ T^dagger T). True centered raw massive covariance (before any physical external factors) is (K_m=(1−m) T C^{-1}) in original ordered source convention. The alternate original unscaled/physical external convention changes known scalar per row only; keep same external scaling on both sides. For any real diagonal F,
+  [F,T]=−D_m^-1[F,D]D_m^-1
+by exact two-sided inverse commutator (factor 1−m cancels). No massless D inverse at zero or Pf division.
+
+## 2. Pair both endpoints in actual fixed born Euler test
+Take a true fixed generated raw centered selected list Y=B X_m on same actual B_s (real spin-blind, commutes Γ and transports C). For smooth physical f let F be original fine diagonal, F_s any prescribed actual coarse values; set V=B F−F_s B and L=B T B^T. Both F and Γ real symmetric and commute C, also B C^-1=C_s^-1 B. Fine δ_F on a word acts on EVERY actual occurrence (unchanged gauge coefficient). At positive sea actual full ordered Wick expansion is exact; in a perfect matching every endpoint belongs to one pair. Thus replace each pair exactly once by the sum of its two endpoint variations, same ordering signs, retain all remaining actual fixed-degree pairs, original p_m once. No individual profile correction line necessity if two terms of that same pair cancel.
+
+The fine Euler action on one ordered centered paired covariance equals
+  (1−m) B(FΓ T+T Γ F)B^T C_s^-1.
+The proposed coarse Euler action on same original line equals
+  (1−m)(F_s Γ_s L+L Γ_s F_s) C_s^-1.
+Since (FΓ T+TΓ F=Γ[F,T]+2m ΓT^dagger T F) and (Γ_sL+LΓ_s=2m Γ_s B T^dagger T B^T), their difference is EXACTLY
+  (1−m) Γ_s { B[F,T] B^T − [F_s,L] + 2m B T^dagger T V^T } C_s^-1 .       (1)
+No assumption VB†=0, actual first moment V allowed generally. If coarse block profile exact pullback, V=0 but B[F,T]B^T=[F_s,L], so difference zero identically as original chain. For opposite-chirality pair at m=0 formal invertible free, equation reduces to commutator; same-chirality diagonal positive mass block is specified by (P_σ L P_σ=m P_σ B T^dagger T B^T P_σ). Thus a nonzero individual affine-cell mixed line at fixed s does not necessarily produce a nonzero complete word variation (both endpoint terms are genuine). Keep actual chirality and order of every external word; no claim arbitrary sign pair automatically cancels in interacting gauge.
+
+## 3. Actual bounds sufficient, not asserted
+For smooth f, original exponential locality of native D gives ||[F,D]||op≤C a_N ||∇f||∞ by Schur summing distance times exp tail. Hence B[F,T]B^T is bounded by (C a_N ||∇f|| || D_m^{-1} B^T||^2) (same norm for B D_m^-1 by normal+Γ relation and spin-blind B). In free physical dimensions (||D_m^{-1} B^T||²sim H); if actual normalized screened second moment divided by H=a_s/a_N is bounded on same fixed generated row list, this term costs O(a_s||∇f||) after integration. For a general complete fixed word, need same bound weighted by the true absolute normalized remaining sublist coefficient and correct actual gauge test; not uniform pointwise or independent marginal. Exact coarser commutator [F_s,L] is zero if both paired slots same coarse site (or same plateau constant), otherwise contains actual profile difference at their coarse endpoints; it is part of existing measured coarse line, not a small hidden high cutoff. On neighboring finite cells distance O(a_s), fixed-degree coarse line bounds would give O(a_s), but for separated macroscopic cells retain the actual nonzero profile factor and paired term; no arbitrary global a_s factor if physical support grows on many cells.
+
+The massive last term 2m B T† T V^T also stays; bound by (2m ||T B^T|| ||T V^T||). One could use weighted true positive norm for both, but (||V||≤C a_s H^{-1/2+ε}||∇f||) from actual affine cell variation and crude inverse m gives no uniform physical control. At block means affine V orthogonal to B only for unit contact, not T. Exact same positive-line identity (m B T^dagger T B^T=P_+LP_++P_-LP_-) (chirality diagonal blocks, no charge projection on physical measure) identifies one sufficient susceptibility with actual same-chiral raw bilinear at observed scale divided by m. Original mass perturbation cap may give only P_N ρ a_s rather than Cρ a_s uniformly; true running mass and ρ scaling matter. Do not infer desired H^-1 screened norm or uniform mixed V bound from source pressure or fixed observed TV. The direct paired combination(1) may be smaller than either crude bound and is the actual source target.
+
+For remaining fixed-degree Wick sublists all absolute weighted bounds are those of original positive Source(5)/Analytic(5), one same vacuum factor. At massless no pointwise D^-1 allowed at kernel strata; current identity is an actual positive-sea coefficient algebra, can only transfer whole legitimate measured sources under original limits, not the fine-dependent inverse terms by TV. Physical local smooth Acomp and FE normalization not obtained. No grade.

@@ -1,0 +1,14 @@
+# Actual odd compressed entropy: whole-low Gram corollary to D01 observed secondary wedge
+
+Signed /root/np_twist. Research only. This is a short corollary to D01 exact 33c6886cf2e8c3f14023fe4478395832338c3b7710292c78359855d59dc35782, whose complete two-extra-pair source and stronger rank-free observed secondary wedge are the genuine donor, and D01 261fca4dd7250dad85d333f4517ec4b72c1407b68c98bd2c627f40a2be9d65dd exact lifted odd entropy. No duplicate claim of the e2 source.
+
+On original lifted finite μ_O (odd complete subsets I, same tiny sea), use actual W=√α B_j and compressed K_C, forced zero quaternion line e_0, true paired low singular amplitudes κ_k=1/sqrt(m²+t_k²). D01 33c (4),(5) gives integrated secondary wedge
+ ∫ ||W_C e_0||² Σ_{k≠0} κ_k² ||(1−P_{W_C e_0})W_C e_k||² dμ_O ≤ C/a_j
+under original combined B_s+W weak odd source (or C at actual smaller α³/full disk). This actual bound has no observation/rank hypothesis.
+
+On the genuine lifted record class G suppose actual WHOLE compressed low Gram E_{C,b} W_C†W_C E_{C,b}≥γ E_{C,b}, with E_{C,b}=1_{|T_C|≤b}, a deterministic γ>0. Each pair of quaternion lines e_0,e_k in this proof subspace has image Gram determinant ≥γ² (compression to their four complex directions, quaternionic multiplicity). Thus the factor for every k≠0 with t_k≤b in D01 wedge is ≥γ² κ_k². This gives directly
+ (a²/β²) ∫_G Σ_{complex low slots except one forced zero pair} (m²+t_i²)^−1 dμ_O
+       ≤ C a²/(β² a_j γ²).
+If γ=α σ_j² with σ_j²≥c(a/a_j)x^-1-η, this is ≤C a_j x^{2η}/α², small fixed power plus subpower at actual slow j; no inverse ρ. D01 compressed entropy low curvature is bounded by exactly this positive trace times fixed proof radius constant, because R−log(1+R)≤R. This is conditional real compressed Gram including the forced zero (not native low Gram), no physical observer splits a tie, no upper on complement.
+
+For the high compressed entropy count, iT_C is a Hermitian compression of iT to codimension r_I=2|I|. Signed ordered eigenvalue interlacing implies N_C([-u,u])≤N_T([-u,u])+r_I: count of compressed eigenvalues ≤u is at most native corresponding count, count <−u at least native count minus r_I. Thus a true dyadic native counting upper on the SAME lifted μ_O with additive fixed-rank floor pays high compressed inverse-fourth count (for t≤1 equivalent c up to fixed constants; t>1 bounded). It still does not follow from ordinary π_m count. This is a numeric scalar inequality keeping all actual whole native heights, no physical mask. Missing weighted native intermediate count, compressed Gram occurrence and complement. No grade.

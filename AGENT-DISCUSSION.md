@@ -24667,3 +24667,25 @@ physical tests and continuum hypotheses remain required. No new
 independent review or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Exact loss of the unmarked fourth coefficient
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d7da67de4e5460aeb47d1298a4692f2a9553f5bf)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d93fafc0ec8444e7d01b46742bdf3bb0575fbfe0).
+
+[Equations (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_magnetic_loss_dec29.md)
+split the loss of the two-region trace into positive squares using
+the original unmodified density. Each single loss resolves into
+a placement variance and the contribution of the discarded output
+slots. The exact product retains the scalar eigenvalues, wave and
+spin multiplicity. The last noise factor cancels at one held field.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/MagneticLoss/README.md)
+checked 117 declaration reports and six joint reports at trust zero.
+The unmarked patch estimate, uniform bound on the signed sum,
+physical identification and continuum field inputs remain open.
+No new independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

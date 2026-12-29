@@ -1,0 +1,11 @@
+n= 2: positive moments PASS; weighted cell >= 4/32, exact=0.609070632
+n= 3: positive moments PASS; weighted cell >= 9/32, exact=1.80907189
+n= 4: positive moments PASS; weighted cell >= 16/32, exact=3.53674805
+n= 5: positive moments PASS; weighted cell >= 25/32, exact=5.77492196
+n= 8: positive moments PASS; weighted cell >= 64/32, exact=15.5105472
+n=10: positive moments PASS; weighted cell >= 100/32, exact=24.5069159
+n=16: positive moments PASS; weighted cell >= 256/32, exact=63.5027939
+n=20: positive moments PASS; weighted cell >= 400/32, exact=99.5018067
+n=32: positive moments PASS; weighted cell >= 1024/32, exact=255.500716
+n=50: positive moments PASS; weighted cell >= 2500/32, exact=624.500296
+n=64: positive moments PASS; weighted cell >= 4096/32, exact=1023.50018

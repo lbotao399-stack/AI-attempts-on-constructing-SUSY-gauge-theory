@@ -1,0 +1,5 @@
+'LocalCharge.fieldWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCharge.globalRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCharge.currentRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCharge.SingleData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCharge.UniformConclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

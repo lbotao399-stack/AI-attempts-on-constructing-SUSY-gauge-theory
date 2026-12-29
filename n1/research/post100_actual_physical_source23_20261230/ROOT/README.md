@@ -1,0 +1,10 @@
+# Post-Overlap-100 actual physical source research, packet 23
+
+Main donor 8056191a037cfd2c2f358d55cadba4628fac0b29. Independent signed same-family mathematical scope; no assessment change.
+
+* D01 establishes the actual original direct-profile complete-subset inverse decomposition, with the entire odd-I part of the independently resolved direct cells paid by the same tiny physical sea odd complete source. It uses the separate already archived direct-profile external comparator sewing bdcbdbb1 (source14), not ordinary Sharp alone. Additional two-complete-pair compressed wedge moments and odd lifted finite-measure entropy remove the compulsory compressed zero pair without dividing by total odd weight. Even-I, true compressed visibility, and weighted entropy/counting remain.
+* B1 actual coarse retained weighted two-mass comparison and even subset native fixed-hole rank receiver under true slow Gram; combined same-law detector transfer. B7 actual low-only likelihood and native quartet rank support reduce the even-rank vacancy; actual high likelihood or source-specific direct control still required. NP translates actual compressed wedge to weighted entropy under true compressed Gram.
+* U13 actual logarithmic-depth weak native/comparator detector and deep-opposite balanced full exterior source (arbitrary same-Weyl ultrasoft lines with only deep opposite-Weyl occurrences). Remaining nondeep opposite and actual visibility are open.
+* U10 actual pure scalar supplementary influence cancellation on true same principal projective source, and selective non-scalar existing exterior/owner gain. The simultaneous selected integrated generator/normalizer, physical contact field matching and coefficient still require actual proof.
+
+Root fresh finite corroboration: 1,325 exact rational complete-subset inverse/Pf/compression/rank identities, 1,063 exact rational lifted odd-measure polynomial/derivative checks, and 240 high-precision (70-digit) generalized entropy identities. These algebraic tests do not pay interacting physical probability, uniform geometry, or unconditional mass gap.

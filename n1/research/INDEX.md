@@ -459,7 +459,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7127 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7145 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_current_conservation_20261230`](overlap_current_conservation_20261230) | 32 | Recovering current dimensions, conservation and the full stress action |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
@@ -551,10 +551,25 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_np_undivided_finite_assay_20261228`](overlap_np_undivided_finite_assay_20261228) | 3 | Original undivided finite lower Ward assay |  |
 | [`n1/research/overlap_np_unexpanded_scalar_wave_20261228`](overlap_np_unexpanded_scalar_wave_20261228) | 2 | Original unexpanded scalar and wave fit |  |
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
+| [`n1/research/overlap_ordered_charge_products_20261230`](overlap_ordered_charge_products_20261230) | 60 | Ordered products of localized charges on the original local domain |  |
 | [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 32 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
 | [`n1/research/overlap_stress_translation_20261230`](overlap_stress_translation_20261230) | 34 | Translating every field with the localized stress tensor |  |
 | [`n1/research/overlap_stress_translation_independent_scope_20261230`](overlap_stress_translation_independent_scope_20261230) | 2 | Exact independent conditional stress translation intake |  |
+| [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
+| [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
+| [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
+| [`n1/research/post100_actual_physical_source21_20261230`](post100_actual_physical_source21_20261230) | 20 | Exact original quadratic scalar vs same-positive-sea trace: the positive missing intermediate pressure |  |
+| [`n1/research/post100_actual_physical_source22_20261230`](post100_actual_physical_source22_20261230) | 18 | Actual slow coarse positive-law two-mass likelihood after the true fine scalar |  |
+| [`n1/research/post100_actual_physical_source23_20261230`](post100_actual_physical_source23_20261230) | 22 | Exact combined lower and moving weak comparator complete F/O transfer addendum |  |
+| [`n1/research/post100_actual_physical_source24_20261230`](post100_actual_physical_source24_20261230) | 22 | Source packet 24 — corrections, read before using the original notes |  |
+| [`n1/research/post100_actual_physical_source25_20261230`](post100_actual_physical_source25_20261230) | 15 | Source packet 25 — affine-profile scope correction |  |
+| [`n1/research/post100_actual_physical_source26_20261230`](post100_actual_physical_source26_20261230) | 22 | Charge convention clarification, exact prior logical example retained |  |
+| [`n1/research/post100_actual_physical_source27_20261230`](post100_actual_physical_source27_20261230) | 19 | Actual physical-source audit 27: filled cells, rectangular gap, eigenphase and fitted profiles |  |
+| [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
+| [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
+| [`n1/research/post100_pr1749_review`](post100_pr1749_review) | 3 | PR #1749 exact independent scope |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |

@@ -1,0 +1,11 @@
+# Exact combined lower and moving weak comparator complete F/O transfer addendum
+
+Signed /root/b1_source. Clarification donor to 4664526c even fixed-hole low-pressure note. Research only. U13 daf51a02 explicitly writes the W-alone vs V-alone Pf polynomial in its displayed formulas, while 4664 needs combined lower B_s + V. This is not an assumed prior identical statement. The following exact same proof supplies the combined extension.
+
+Let W=sqrt(alpha) B_j, V=sqrt(alpha) T_j on identical original real raw history, fixed physical B_s. Define combined rectangular row matrices R=[B_s;W] and R'=[B_s;V] in the actual complete paired label order. Their difference is [0;sqrt(alpha)(T_j-B_j)]. Every row has original chirality/quaternionic partner. Use original K_m unscaled, normal, and full H_R=R K_m R†, H_R'=R' K_m R'†. Exact
+ H_R'−H_R = (R'−R) K_m R'† + R K_m (R'−R)† .
+Consequently
+ E_m ||H_R'−H_R||_HS ≤ (||R'||_sup+||R||_sup) sqrt(alpha) [E_m ||(T_j−B_j) K_m||_HS²]^{1/2}.
+Normal K_m gives same bound on reverse endpoint. Actual fixed lower B_s norm≤sqrt(a) P_N, true moving W,V same sqrt(a) times actual fixed polynomial at the admitted slow (or c688 small logarithmic) j. D01 stopped inverse-square a1c392 and E_A dominates ordinary E_m up to fixed E F_s≤C as in daf51; explicit e^-cu times rho^-fixed and polynomial bounds cancels sqrt(a), yields E_m delta H ≤e^-c'u. Cross blocks are included (sqrt(alpha), not alpha). Full rosters have only the same additional fixed number of actual lower row slots, so actual uniform ||H||≤P_N/rho and finite Pf subset polynomial Lipschitz bound of daf51 is unchanged in exponential order: log constant O((n_j+n_s)(log(n_j+n_s)+sqrt u+log P_N))=o(u) on same slow or c688 admitted logarithmic range.
+
+Native combined B_s+W entire F/O bound is literally B1 560b(1),(2) (not W-alone). Apply the exact finite coefficientwise matching sum of daf51 §3 to combined matrices and integrate. Thus E_m F_{B_s+V}≤C, E_m O_{B_s+V}≤C β_N rho/a_j + rapid, with comparator rapid e^-c''u even divided by βρ. Strength/degree and same physical denominator unchanged; all actual complete-line signs and identical lower rows retained. No arbitrary independently filtered sublist or unattenuated growing profile. This supplies the precise combined donor of 4664; no actual whole-low Gram or odd compressed-kernel visibility inferred. No grade.

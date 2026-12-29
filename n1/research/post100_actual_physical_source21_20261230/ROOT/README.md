@@ -1,0 +1,9 @@
+# Post-Overlap-100 actual physical source research, packet 21
+
+Main donor 665b50a7c9825f7f5271627577a9da311764f148. Same original positive sea, no assessment change.
+
+* Actual mass pressure: B1 02d0 identifies the original quadratic scalar with the physical native trace mean; 8995 pays the slow rank-penalty trace deficit on a true whole-low Gram event using the odd complete-line detector. NP c04 and 086af give a deterministic all-draw microscopic guard deficit and stronger full-law mean likelihood obstruction without concentration or proof-mass Taylor expansion. The slow complementary event and actual weighted pressure lower match remain open. This rules out micro-only matching, not other penalties.
+* Actual full exterior: U13 678/7c and B7 dd3f give independent rank-free bounds for the two designated external whole-height sums with a fixed spectator roster. U13 cac reduces ultrasoft compressed energy without previous angle leakage. B7 6bb pays the genuine all-ultrasoft nested ordinary subword when total pair count is even or one via the original odd detector, without full low visibility. Moderate and remaining odd pair cases, and same-history coarse ellipticity, are open.
+* U10: primary variable Tangent and Limits donors, exact raw charged weight-three detector and iterated cutoff-then-period null representative selection. Local finite independent anomaly normalization and actual complete charged source still required. No raw contact coefficient value is inferred.
+
+Independent root finite corroboration: 756 exact rational compressed accretive ultrasoft PSD checks, and 1,202 exact rational paired-principal odd-detector coefficient tests. See signed same-family NP receipt for exact scope; these calculations are not substitutes for analytic hypotheses. No unconditional mass-gap proof or new scoring claim.

@@ -1,0 +1,20 @@
+# Source27 interim signed narrow independent scope
+
+Same-family independent NP scientific review, Dec 30. Restricted to exact listed scientific source bodies. Not a kernel replay, actual physical U1 completion or score recommendation.
+
+## Native proof reducing projection
+- 7f565de4a3ecb2079c5bfe296cc601cb557db395b7a7458263563c6c8f8dd58a (NP, B7 independent narrow ACCEPT): given actual Borel reducing paired Q with each whole native height support participation bound, legitimate algebraic splitting inside original physical E_c only, rank completion and physical column trace cost. No new physical heights or proof of Q existence.
+- 7dc6db3dae42adadf4d5a632ed53330dff4534a3f888f62ed7e3de6fe4a51d18 (NP, independently accepted by D01 and U13): actual scalar site core P_S from native leverage, threshold E_lambda P_S E_lambda independently on true T eigenphase. Partner phase symmetry transports via functional calculus, Q reduces T,K and native whole heights without changing physical E_c. Sum trace leakage ||(1-P_S)Q||HS² ≤ δ Tr Q, NOT global op norm. Actual original row column cap and core size bound pay E||f Q||² ≤ P a^(1+ε−2δ_col); second term a^-1 δ = a^(1+ε). Rapid fixed-degree rho-budget with real physical row factors. Q can vanish, complement need not diffuse or visible.
+
+## B1 actual original rectangular source
+- 7caec4b8e21e117db30989d36324c2f22078982dcff03fb46d8a976447a211fd: narrow ACCEPT. Actual D†D commutes occupied P; low x=u+v with occupied plus and complement minus chirality leaks ≤b. True A and A† singular gap at same P yields corresponding S dominant lower in both opposite chirality blocks; crossed error ≤||S||b. True graph normalization with B†B on its own projection, not raw P. Optional rank transfer uses literal invertible pure-state centered Gaussian K0 (skew) and singular minmax, not actual iterated interacting graph.
+- 925daa1a7e32ddd3180fad10ac2b3bf164d649c012337ff21d63c6bf4a350b4c: narrow ACCEPT. Actual first bare physical P and compatible Wilson P0 share true original S, Curvature reference A0 gap. Endpoint resolvent difference Δ localized on actual changed-link halo, even if ranks differ. Exact K/T augmented inverse reconstruction of BOTH P parts, correct signs and same physical native low b error. Collective S-missed vectors lie near J halo; NOT each native height and not later dressed/reference equality. Both literal endpoint admissibility gaps, common gauge/AP and actual changed-link support essential. A per-phase S-Gram weak subspace could apply this localization separately, but inter-height cancellations still obstruct whole-low sum lower.
+
+## U10 actual overlapping fitted profile
+- 19e49cf544715908b5d578478600aa07fd19acf1c22ff7f5c98caab5a0291d98: narrow ACCEPT. Actual old B observer Moore-Penrose Q/P decomposition holds through singular Gram; induced F^B need not Euclidean symmetric/local, proper transpose on second paired endpoint. Perpendicular unit contact zero, NOT mixed inverse; parallel true coarse correction remains.
+- 8a3eefe269a153a5fc1a0f7e47f298f7f923dbe21364b92d04e5bdcb71f14a8a: narrow ACCEPT. Actual positive path weights, deterministic scalar barycenter, multiple transports to same endpoint retained. Exact scalar profile mean cancellation and root-frame inverse-column variance CS with actual remaining complete sublist weight before normalization. No claimed variance bound or fixed-s zero; coarse transport path not native nearest-neighbor gradient without comparison.
+- cd3a58f69c5c07f632204160ddb193598feff55e41e3b9e3e47efe5cf74733fe: narrow ACCEPT. First actual uniform residue boxes mixed-radix H^4 endpoint, remaining convolution probability has max H^-4. Exact local weighted column-square minus actual coarse line-square identity, no assumption overlapping rows disjoint. Missing actual weighted inverse oscillation estimate.
+
+Clarification to source26 receipt: the fitted four-box example explicitly contradicts V B†=0, which is generically nonzero. Historical signed source and charge correction unchanged.
+
+Signed NP. No grade.

@@ -1,0 +1,21 @@
+R= 2 box=1 kappa=0.5 derivative/R² min=0.0723752 max=0.406907
+R= 2 box=1 kappa=1 derivative/R² min=0.170131 max=0.694709
+R= 2 box=2 kappa=0.5 derivative/R² min=0.01931 max=0.346113
+R= 2 box=2 kappa=1 derivative/R² min=0.0658726 max=0.662928
+R= 4 box=1 kappa=0.25 derivative/R² min=0.0300356 max=0.62939
+R= 4 box=1 kappa=1 derivative/R² min=0.148814 max=1.17269
+R= 4 box=2 kappa=0.25 derivative/R² min=0.00720662 max=0.558426
+R= 4 box=2 kappa=1 derivative/R² min=0.0780513 max=1.17774
+R= 8 box=1 kappa=0.125 derivative/R² min=0.0229753 max=0.639682
+R= 8 box=1 kappa=1 derivative/R² min=0.175246 max=1.24872
+R= 8 box=2 kappa=0.125 derivative/R² min=0.00541213 max=0.56253
+R= 8 box=2 kappa=1 derivative/R² min=0.140702 max=1.26369
+R=16 box=1 kappa=0.0625 derivative/R² min=0.0233282 max=1.39744
+R=16 box=1 kappa=1 derivative/R² min=0.196935 max=2.14346
+R=16 box=2 kappa=0.0625 derivative/R² min=0.00542828 max=1.32452
+R=16 box=2 kappa=1 derivative/R² min=0.202033 max=2.15487
+R=24 box=1 kappa=0.04167 derivative/R² min=0.0201151 max=1.39778
+R=24 box=1 kappa=1 derivative/R² min=0.194552 max=2.14664
+R=24 box=2 kappa=0.04167 derivative/R² min=0.00481654 max=1.32459
+R=24 box=2 kappa=1 derivative/R² min=0.217737 max=2.1583
+PASS: 848 floating-point actual flat symbol annulus cases
