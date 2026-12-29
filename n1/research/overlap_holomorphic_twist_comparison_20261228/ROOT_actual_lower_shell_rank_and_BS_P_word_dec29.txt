@@ -1,0 +1,14 @@
+Root independent exact replay, 29 December 2026 UTC: both scripts exit 0; formal exterior rank 3,6 and exact shell P/δP. Actual physical source hypotheses and fixed-scheme first positive response are not proved; peer source review still pending.
+PASS three common-axis source polynomials and six independent translation images; rank 3,6
+0 2 [(((0, 1), (1, 0), (1, 1), (3, 0)), Fraction(2, 1)), (((0, 1), (1, 0), (2, 0), (2, 1)), Fraction(-2, 1))]
+1 3 [(((0, 1), (1, 0), (1, 1), (2, 1)), Fraction(2, 1)), (((0, 1), (1, 0), (1, 2), (2, 0)), Fraction(2, 1)), (((0, 2), (1, 0), (1, 1), (2, 0)), Fraction(2, 1))]
+2 3 [(((0, 1), (0, 2), (1, 0), (3, 0)), Fraction(-1, 1)), (((0, 1), (1, 0), (1, 2), (2, 0)), Fraction(1, 1)), (((0, 2), (1, 0), (1, 1), (2, 0)), Fraction(-1, 1))]
+3 3 [(((0, 1), (0, 2), (1, 0), (2, 1)), Fraction(-1, 1)), (((0, 1), (0, 2), (1, 1), (2, 0)), Fraction(-1, 1)), (((0, 1), (0, 3), (1, 0), (2, 0)), Fraction(-1, 1))]
+4 3 [(((0, 1), (0, 2), (1, 0), (2, 1)), Fraction(-2, 1)), (((0, 1), (0, 2), (1, 1), (2, 0)), Fraction(2, 1)), (((0, 1), (1, 0), (1, 1), (1, 2)), Fraction(-2, 1))]
+5 2 [(((0, 1), (0, 2), (1, 0), (1, 2)), Fraction(-2, 1)), (((0, 1), (0, 3), (1, 0), (1, 1)), Fraction(-2, 1))]
+PASS exact M+N=delta B=-delta A, unique spin1/2 weight6 two-spin vector dim1 (highest weight basis size 5 raising rank 4 )
+PASS delta W selected (2,-4), invariant 2A+B
+partial held GF1/GF0 fails necessary exact-combination monitor -1/8,-1/12; formal 0
+PASS exact U,V derivative expressions and projected translation combination -W1/4
+PASS deterministic First interpolation construction through N6, number of distinct triple words 18
+PASS spin1 V0,V1 and scalar quadratic shells (20/3) PA and -4 PB, exact P and delta P=SC

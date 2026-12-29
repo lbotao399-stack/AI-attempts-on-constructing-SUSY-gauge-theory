@@ -1,0 +1,11 @@
+# New operation-rank and BS P source follow-on packet (Dec29 03:57 UTC)
+
+Companion to frozen seven-file lower physical nilpotence/shell follow-on manifest, 3207B, and earlier 15-file actual E/z force diagnostics manifest. Branch ce6baa76264a0fbe21254e6db9efebf64afd5f55 original read; source only, no score. All exact materialized and verified current lane. Peer source review pending for all new sources; existing peer receipts not extended to these claims.
+
+- twist-comparison-actual-lower-shell-six-derivative-rank-physical-and-formal-dec29.md | 6451 b8a562318e2faf400593f522cbbc9d0ae8f1df80dc442d0f70774719bc802b78 | conditional six matching first obstruction columns N7,r4 under original First/Product/Scale; peer pending
+- check_twist_comparison_actual_lower_shell_closed_product_rank_dec29.py | 1653 772947591c42aa3c5d9cb33799e88e93d5d3bd2db5f39d768b6dbaa806844131 | exact author EXIT0
+- twist-comparison-BS-actual-P-quadratic-shell-word-marked-reduction-dec29.md | 8740 8da5658a054db053e94e32a5df407a6a6ba50125fcf4fec4a72cf6e10f6ed99e | explicit physical moving Pcal word, exact conditional shell Ward reduction, Bmark free zero, high fixed source scheme open; peer pending
+- check_twist_comparison_BS_actual_P_quadratic_shell_word_dec29.py | 2412 c8fcd887da760b627977fc7935319b7b40ee813f6a5947d64842bfcfc1a19a1f | exact author EXIT0; companion requires earlier exact 5590B operation-defined exterior checker beside it
+- twist-comparison-BS-actual-P-shell-minimal-first-positive-read-roster-dec29.md | 4936 087703939411fe81ecf04ebb053d5e75791ca2d22a93c2fa8262103a2a312d9f | exact generated table 2 seeds+16 interpolation nodes; finite conditional first-positive supplier, peer pending
+
+The first pair gives matching relative first-loop action on six classes, not full rank saturation of that grade. The last three provide a literal free P from actual same normalized low shell word, then a finite first-positive assay for the fixed-source correction using the physical charge identity and obligatory P_1 and Z_1 coordinate terms. The actual lower Gram/source weak coefficient remains unsupplied; no physical raw Q2, full ring or score. Preserve previous source limitations and no numerical fitting.
