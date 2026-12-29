@@ -1,0 +1,8 @@
+first-homotopy-only W axis ratio 15/4
+PASS alternative first-homotopy U1 verified against primary m2 full U2; W1 classes equal 15/4 X0
+PASS formal receiver: S Lref=1/4, S W0=6, S L_j=0, residual Y8/16, correction W0 coefficient -1/16, 2 S L=-1/4
+PASS formal commutative gauge: m1(S,C)=δhSC/2, K1=hSC/2; symmetric m1SC=K1=0, symmetric direct V1 axis zero, V1 axis invariant
+Actual moved-reader residue/t and normalized curved U remain unproved.
+PASS classical tree rank12 includes BZ and Lref; W coordinates H_B=2/3, Vprim0=-1/16
+PASS direct closed SY receiver target Λ(S⋆Y)/(b t)=13/48, b=2t, in specified primary moving tree gauge
+Scope: formal target, not actual measured receiver; gauge-dependent diagnostic with exact curved W acceptance.
