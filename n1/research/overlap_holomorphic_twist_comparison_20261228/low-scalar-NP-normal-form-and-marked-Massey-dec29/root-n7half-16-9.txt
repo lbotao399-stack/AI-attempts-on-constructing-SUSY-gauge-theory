@@ -1,0 +1,5 @@
+N r b 16 9 0 partitions cartan max singlet_blocks adjoint_tests 15 8027 3096 7 7 dim rank(D*) rank(D) rank(pair) 78 71 7 78
+N r b 16 9 1 partitions cartan max singlet_blocks adjoint_tests 19 1728 806 7 7 dim rank(D*) rank(D) rank(pair) 26 26 0 26
+N r b 16 9 2 partitions cartan max singlet_blocks adjoint_tests 9 34 34 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 16 9 3 partitions cartan max singlet_blocks adjoint_tests 2 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+PASS independent fresh grade 16 9

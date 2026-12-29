@@ -1,0 +1,1 @@
+PASS symbolic strict unit, grading, 11 nonzero operator entries, 1364 Stasheff identities; n>5 identically zero.

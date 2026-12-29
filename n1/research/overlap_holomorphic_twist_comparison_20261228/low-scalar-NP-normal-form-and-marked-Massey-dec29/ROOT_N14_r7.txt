@@ -1,0 +1,4 @@
+N r b 14 7 0 partitions cartan max singlet_blocks adjoint_tests 15 14324 4474 11 11 dim rank(D*) rank(D) rank(pair) 127 91 36 127
+N r b 14 7 1 partitions cartan max singlet_blocks adjoint_tests 19 9001 2462 13 13 dim rank(D*) rank(D) rank(pair) 119 105 14 119
+N r b 14 7 2 partitions cartan max singlet_blocks adjoint_tests 9 880 392 4 4 dim rank(D*) rank(D) rank(pair) 15 15 0 15
+N r b 14 7 3 partitions cartan max singlet_blocks adjoint_tests 2 6 6 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
