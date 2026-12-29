@@ -1,0 +1,1 @@
+PASS bare clover centered current normalized local second-order coefficient 7/96
