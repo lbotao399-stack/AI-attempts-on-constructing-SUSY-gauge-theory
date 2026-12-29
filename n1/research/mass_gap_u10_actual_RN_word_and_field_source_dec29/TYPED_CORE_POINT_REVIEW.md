@@ -1,0 +1,2 @@
+# Exact actual typed CoreField and PointForm
+Six independently strict-root-replayed modules 13 ordinary reports in frozen CoreField2/5, PointForm2/5 and rectangle/sample2/3. Literal actual full-output field columns and same rapid domain; exact actual PointForm absolute bands and joint sample; formal dagger on same domain, no independent carrier. U13 narrow ACCEPT core/point source. Full actual hBare and original all-field charges/short local sources remain; no U10 score.

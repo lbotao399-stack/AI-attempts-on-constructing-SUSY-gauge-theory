@@ -1,0 +1,3 @@
+'XuGap.actualPointAssemblyMajor_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointAssemblyTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPointAssemblyTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

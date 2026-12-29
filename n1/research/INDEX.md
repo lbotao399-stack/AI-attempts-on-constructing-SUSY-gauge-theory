@@ -68,7 +68,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_actual_joint_borel_and_history_telescope_20261229`](mass_gap_d01_actual_joint_borel_and_history_telescope_20261229) | 7 | Actual joint Borel spectral masks and original high-window telescoping |  |
 | [`n1/research/mass_gap_d01_actual_low_height_variation_20261228`](mass_gap_d01_actual_low_height_variation_20261228) | 20 | D01.2 actual native low-height physical spectral variation |  |
 | [`n1/research/mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229`](mass_gap_d01_actual_low_limit_and_distinct_height_bins_20261229) | 7 | Actual original low-limit identity and distinct spectral-height bin sums |  |
-| [`n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29`](mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29) | 101 | Original opposite low cofactor and microscopic predictor source |  |
+| [`n1/research/mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29`](mass_gap_d01_actual_opposite_cofactor_and_microscopic_predictor_dec29) | 107 | Original opposite low cofactor and microscopic predictor source |  |
 | [`n1/research/mass_gap_d01_actual_physical_window_history_20261228`](mass_gap_d01_actual_physical_window_history_20261228) | 12 | Actual finite physical cutoff, source history, and height read |  |
 | [`n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29`](mass_gap_d01_actual_positive_masks_and_source_column_dec29) | 9 | Actual positive spectral masks and complete-coordinate source discrepancy |  |
 | [`n1/research/mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229`](mass_gap_d01_actual_rational_masks_and_all_rank_edges_20261229) | 11 | Actual rational spectral masks and all-rank native edge identities |  |
@@ -276,23 +276,25 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u02_sector_source_contact_20261228`](mass_gap_u02_sector_source_contact_20261228) | 18 | Original finite sector, flags, all-rank source law and contact |  |
 | [`n1/research/mass_gap_u02_weighted_occupation_polynomial_20261228`](mass_gap_u02_weighted_occupation_polynomial_20261228) | 14 | Actual U02 weighted occupation polynomial |  |
 | [`n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229`](mass_gap_u03_actual_curved_stationary_countable_roster_20261229) | 76 | Actual curved primitive and countable stationary graph roster |  |
+| [`n1/research/mass_gap_u03_actual_native_rows_sampled_band_dec29`](mass_gap_u03_actual_native_rows_sampled_band_dec29) | 22 | Actual generated NativeRows and literal SampledBand receiver |  |
 | [`n1/research/mass_gap_u03_actual_overlap_fitted_trajectory_20261229`](mass_gap_u03_actual_overlap_fitted_trajectory_20261229) | 61 | Actual original adjoint-overlap fitted trajectory and compensated scalar |  |
 | [`n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229`](mass_gap_u03_actual_stationary_primary_hessian_20261229) | 57 | Actual primary stationary Hessian: exact source and root replay |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 63 | Actual forward cone from original Pauli spectral rows |  |
 | [`n1/research/mass_gap_u05_actual_sign_log_ratio_trace_20261229`](mass_gap_u05_actual_sign_log_ratio_trace_20261229) | 37 | Original vacuum energy sign, shifted positive ratio and trace |  |
-| [`n1/research/mass_gap_u06_actual_original_heat_compact_20261229`](mass_gap_u06_actual_original_heat_compact_20261229) | 28 | U06: literal original heat source to graph-regular physical field |  |
+| [`n1/research/mass_gap_u06_actual_original_heat_compact_20261229`](mass_gap_u06_actual_original_heat_compact_20261229) | 39 | U06: literal original heat source to graph-regular physical field |  |
 | [`n1/research/mass_gap_u08_spectral_20261228`](mass_gap_u08_spectral_20261228) | 112 | Joint spectral windows in the original finite overlap measure |  |
 | [`n1/research/mass_gap_u10_actual_RN_groundcut_primitive_20261229`](mass_gap_u10_actual_RN_groundcut_primitive_20261229) | 30 | Actual RN primitive and ground spectral cut, odd word variance |  |
 | [`n1/research/mass_gap_u10_actual_RN_integrated_algebra_dec29`](mass_gap_u10_actual_RN_integrated_algebra_dec29) | 30 | Actual integrated Gaussian and original countable *-algebra norm closure |  |
 | [`n1/research/mass_gap_u10_actual_RN_physical_spectral_20261229`](mass_gap_u10_actual_RN_physical_spectral_20261229) | 26 | Actual same-fiber physical spectral family, cofinal Gaussian cut limit |  |
 | [`n1/research/mass_gap_u10_actual_RN_projected_roster_20261229`](mass_gap_u10_actual_RN_projected_roster_20261229) | 74 | Literal central RN fiber and projected word scalar rank-one |  |
 | [`n1/research/mass_gap_u10_actual_RN_short_slab_detection_dec29`](mass_gap_u10_actual_RN_short_slab_detection_dec29) | 18 | Actual positive-time bounded slab and odd Short source |  |
-| [`n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29`](mass_gap_u10_actual_RN_word_and_field_source_dec29) | 15 | Same actual RN word action and physical field source |  |
+| [`n1/research/mass_gap_u10_actual_RN_word_and_field_source_dec29`](mass_gap_u10_actual_RN_word_and_field_source_dec29) | 39 | Same actual RN word action and physical field source |  |
 | [`n1/research/mass_gap_u10_actual_common_central_diagonal_20261229`](mass_gap_u10_actual_common_central_diagonal_20261229) | 160 | U10 actual common central W*, ground cyclicity and diagonal physical source |  |
-| [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 40 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
+| [`n1/research/mass_gap_u11_actual_word_graph_lower_pauli_20261229`](mass_gap_u11_actual_word_graph_lower_pauli_20261229) | 51 | Original U11 actual raw OS word graph, physical charges and lower Pauli source |  |
 | [`n1/research/mass_gap_u13_actual_P_winding_and_mixed_hit_20261229`](mass_gap_u13_actual_P_winding_and_mixed_hit_20261229) | 12 | Actual P/A physical winding and mixed connected hit source |  |
+| [`n1/research/mass_gap_u13_actual_common_window_and_tail_dec29`](mass_gap_u13_actual_common_window_and_tail_dec29) | 28 | Original common selected window and conditional actual native link tail |  |
 | [`n1/research/mass_gap_u13_actual_compact_noise_P_scalar_dec29`](mass_gap_u13_actual_compact_noise_P_scalar_dec29) | 21 | Actual compact noise and P scalar (corrected) |  |
 | [`n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229`](mass_gap_u13_actual_marked_gaussian_source_20261229) | 34 | U13 exact marked support, finite correlated Gaussian and original selected covariance |  |
 | [`n1/research/mass_gap_u13_actual_native_common_lift_and_null_source_dec29`](mass_gap_u13_actual_native_common_lift_and_null_source_dec29) | 36 | Actual local P/A common lift, original signed Haar numerator and null quotient |  |

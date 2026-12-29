@@ -1,0 +1,4 @@
+'XuGap.actualRNDiagonalCharge_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNDiagonalCharge_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNDiagonalCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNDiagonalCharge_apply_band' depends on axioms: [propext, Classical.choice, Quot.sound]

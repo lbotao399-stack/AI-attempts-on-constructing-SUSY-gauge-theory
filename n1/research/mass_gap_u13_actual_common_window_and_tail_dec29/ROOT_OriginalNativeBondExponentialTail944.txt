@@ -1,0 +1,6 @@
+'XuGap.originalNativeBondRawTailPoint944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondRawTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondNormalizedTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseZUpper944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeBondPredictorTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseZHalfRatio944' depends on axioms: [propext, Classical.choice, Quot.sound]

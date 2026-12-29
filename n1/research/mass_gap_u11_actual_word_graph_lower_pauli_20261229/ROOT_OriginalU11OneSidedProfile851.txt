@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU11CoshInv851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11ProfileLow851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11ProfileHigh851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11ProfileDerivativeBudget851' depends on axioms: [propext, Classical.choice, Quot.sound]

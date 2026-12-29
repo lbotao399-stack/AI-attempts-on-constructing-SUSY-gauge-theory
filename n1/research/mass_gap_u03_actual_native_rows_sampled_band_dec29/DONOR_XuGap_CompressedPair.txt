@@ -1,0 +1,5 @@
+'XuGap.KernelPairing.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.compressed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelPairing.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelPairing.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.compressed_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

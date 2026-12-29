@@ -1,0 +1,5 @@
+'XuGap.originalColorGapTotal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalColorGapNormalized944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalColorCycleTotal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalColorCycleNormalized944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalColorOpenNormalizer944' depends on axioms: [propext, Classical.choice, Quot.sound]

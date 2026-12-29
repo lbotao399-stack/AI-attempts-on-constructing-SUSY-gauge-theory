@@ -1,0 +1,2 @@
+'XuGap.actualRNFieldTotal_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNCoreField' depends on axioms: [propext, Classical.choice, Quot.sound]

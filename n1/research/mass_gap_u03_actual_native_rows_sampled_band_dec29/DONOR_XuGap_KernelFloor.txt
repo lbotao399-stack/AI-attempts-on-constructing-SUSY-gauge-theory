@@ -1,0 +1,4 @@
+'XuGap.KernelPairing.real_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.KernelPairing.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernel_spectral_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.kernel_least_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

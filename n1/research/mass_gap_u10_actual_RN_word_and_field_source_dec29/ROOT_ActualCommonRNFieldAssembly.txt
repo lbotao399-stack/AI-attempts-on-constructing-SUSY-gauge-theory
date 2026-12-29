@@ -1,0 +1,3 @@
+'XuGap.actualRNFieldColumn_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNFieldTotal_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNFieldAct' depends on axioms: [propext, Classical.choice, Quot.sound]

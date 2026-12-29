@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryHistoryNativeBand948.actual_history_stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryHistoryNativeBand948.actual_occupied_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryHistoryNativeBand948.actual_history_band_fields' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
