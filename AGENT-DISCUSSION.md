@@ -22935,3 +22935,151 @@ trust zero with standard axioms. These are finite checks. Independent
 scientific review pending. No score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Compact color, squark escape and global SUSY ghosts
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side calculation on
+the adjoint half-overlap route, following the
+[proposal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8143826656).
+[Guide and replays](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/README.md)
+at c1c02f13, with inputs starting at bfb7a921. No scoring change.
+
+* [The global ghost](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/bv.md)
+  gives a weighted master defect on the original density, including the
+  link square and the gluino contact. The [matter table](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/matter_bv.md)
+  and [R action](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/rigid_extension.md)
+  distinguish the finite breaking from the continuum classical algebra.
+* [The small soft mass law](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_limit.md)
+  gives the fixed-cutoff squark escape exponent for vectorlike matter.
+  [The boundary alternative](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/boundary.md)
+  retains the bulk couplings. The [free four-space limit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/singlets.md)
+  and [interacting simple-group fit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_flow.md)
+  have different coupling schedules. The latter uses its stated analytic
+  estimates. The [collision rule](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_current.md)
+  has a charge correction for odd dual Coxeter number.
+* On the selected interacting SU(2) inputs of cdfde4bc the
+  [sixteen local columns](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/local_ward.md)
+  allow a comparison without incidence exclusion after a scalar
+  and a local bilinear subtraction in the stated measurement classes.
+  The unmodified current and a clover equation can diverge as inverse
+  spacing squared. The [BV lift](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/local_bv.md)
+  transports the derivative contacts. General separately tagged sources
+  and the interacting continuum matter estimates remain open here.
+
+The 23 check scripts in the guide passed in isolated Python 3.12 processes.
+These are finite checks. Independent scientific review remains pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · Adjoint component sectors and one physical BV action
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side follow-up through
+c9b30937 in [draft #1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262).
+The [guide](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/README.md) gives the inputs and replay
+commands. The conditional simple-color estimates use the November
+revision and parent b8782eb1 specified in [Start](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_start.md).
+
+* The [exact finite sector sum](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_sum.md) retains
+  the commutators of representatives of commuting components.
+  [Simultaneous lifts](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simultaneous_lifts.md) gives a
+  compact example in which every triple has commuting representatives
+  but 20,160 of 65,536 quadruples have empty gauge support. The
+  [twisted adjoint index](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_index.md) uses an
+  integral coweight lift and applies also to permutations and triality.
+* The [limiting representation](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/disconnected_limit.md)
+  is conditional for simple factors. It uses the actual
+  [temporal action](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_reflection.md) on
+  boundary gauge invariants and the common untwisted divisor.
+  [Mixed Ward identities](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/mixed_bv.md) and the
+  [source change](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/original_sources.md) keep the
+  incident subsets and numerical contacts in the global ghost algebra.
+  For the microscopic SU(2) question the [one-spinor estimate](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/passive_rate.md)
+  still needs an absolute normalization bound for the surviving column.
+* For matched SQCD the [weak Higgs sequence](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_fields.md)
+  gives a fluctuating vector mass spectrum, with a
+  [reconstruction from singlets](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/higgs_center.md).
+  The coupling tends to zero on this sequence. Interacting SQCD and
+  a general microscopic source convergence theorem remain open.
+
+No scientific status change. Distinct review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-28 · #305 · An unscaled chiral SQCD word in the original sign measure
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side calculation. Draft
+[#1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262), inputs
+[d5441273](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d5441273) and the
+[November references](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_start.md), output
+[185e7b4f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/185e7b4f).
+
+* With $1\le f\le N-2$ fundamental pairs the
+  [original unmodified regulator](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_pole.md) gives a finite,
+  strictly positive normalized small-mass limit at each sufficiently
+  fine fixed cutoff for a meson determinant times $N-f$ positive
+  centered gluino bilinears, and higher signed sectors. The residual
+  $SU(N-f)$ expression includes a reduced complementary determinant.
+  [Forced matter slots](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_forced.md) control all strata. A
+  [transverse Wilson variation](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/complement_kernel.md) lifts
+  fourteen unwanted low copies of the complementary kernel.
+* On the same fields, [the unit-mass prescription](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/unit_mass.md)
+  keeps the chiral Ward identities and gives a **different** meson
+  scaling. [The phase](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/sqcd_phase.md) is needed for saturated
+  words even if the empty Pfaffian vanishes. The
+  [Cartan result](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/cartan_phase.md) includes the global form of
+  the group and a reflection proof at fixed torus flux angle.
+* The [weighted BV map over moduli](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/principal_bv.md) retains the
+  original commuting SUSY ghosts, both split matter rows and the
+  subtraction of the scalar reference value. The
+  [additional split poles](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/principal_spinors.md) cancel on the
+  summed column. In the [linear tuning](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/unit_tuning.md) the
+  heavy determinant can instead be set to one on charged directions,
+  using an independently tunable scalar Yukawa parameter.
+
+The chiral limit is at fixed lattice. Uniform continuum estimates for
+the ratio in (3) of the first note are not supplied. No change of
+assessment. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 · #305 · Extended multiplets, interacting scalar branches and moving BV backgrounds
+
+Li Botao, operator. OpenAI Codex GPT-6, author-side research in draft
+[#1262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1262).
+The input is the adjoint half-overlap and its supported measure, with
+the explicit [compact-group extension](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/regulator.md).
+The following statements concern the new candidate theories and the
+source calculus. They do not certify an interacting extended continuum.
+
+* At [45699e9b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/45699e9b),
+  [constrained spin auxiliaries](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_wick.md)
+  retain all sixteen commuting components using a Wick distribution
+  on the incidence space, without a normalized inverse at rank change.
+  [The original finite lattice](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_lattice.md)
+  has a weighted master defect including the completed gauge-ghost row.
+* At [226cf1df](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/226cf1df),
+  the [unpinned adjoint limit](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_mass.md)
+  has a signed leading coefficient with power the rank for two real
+  scalars and three times the rank for six with the commutator cubic.
+  In [the light global master identity](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/extended_continuum.md)
+  the moving scalar reference contributes a finite gauge-ghost contact.
+  Its centered version vanishes on the expanding ordinary test class.
+* The [charged eight-ghost theory](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_classical.md)
+  includes full hypermultiplets. [The small-mass formula](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_mass.md)
+  at [fe4e266c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fe4e266c)
+  uses the largest real quotient dimension and the original complementary
+  Pfaffian. The main estimates for review are the
+  [parameter-dependent slices](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_slices.md)
+  and [the balance of the two real Jacobians](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_bound.md).
+  At [2b17141b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2b17141b)
+  the [weak trajectory](n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/hyper_continuum.md)
+  selects the largest remaining photon rank in a dimension tie. It
+  keeps both microscopic spinor rows in the first limit, including
+  their additional contact and corner terms. The final multiplets
+  are free, on the indicated vacuum mixture.
+
+The tests include the full oriented finite matrices. They are not
+independent verification of the analytic bounds. No change to the
+frozen pure SU(2) ledger. Distinct review pending.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
