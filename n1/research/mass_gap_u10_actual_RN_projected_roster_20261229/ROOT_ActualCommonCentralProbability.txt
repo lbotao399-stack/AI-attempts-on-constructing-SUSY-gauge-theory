@@ -1,0 +1,3 @@
+'XuGap.actualCommonCentralMass_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCenterMeasure_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCenterMeasure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

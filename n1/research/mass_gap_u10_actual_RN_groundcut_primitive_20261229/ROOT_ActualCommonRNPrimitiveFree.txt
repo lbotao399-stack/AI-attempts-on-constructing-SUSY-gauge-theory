@@ -1,0 +1,2 @@
+'XuGap.actualFreeGramPair_mapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNPrimitiveFree_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

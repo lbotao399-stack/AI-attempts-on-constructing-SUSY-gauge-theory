@@ -23245,3 +23245,135 @@ continuum application remain open. No independent review of this
 extension or score change.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 2026-12-29 UTC · #305 and #908 · low trace transfer and spectral vacancy
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite readings](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9f0bddde854b762ff16a49ac9c7af0e36d6ed69d),
+[critical weight input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/22a23b717a4f72eef9d9e3f7983087f81140bb83)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/40ad1da35b1b8b835f470b346dc582409155574b).
+
+[The projected trace argument](n1/research/mass_gap_d01_spatial_low_trace_transfer_20261229/README.md)
+compresses the profiled rows before undoing the omitted high
+pairs. The reading with a discrepancy keeps every high edge
+incident to its mark. Its two-factor identity follows from
+a positive rescaling limit. At full low saturation, measuring
+one opposite microscopic pair identifies the two missing
+complex coordinates in the observed frame. Two microscopic
+pairs pay for the inverse in the correction. A lower minor
+can be completed by dual rows at cost per missing column.
+
+On the original common history, with $q=a/\beta_N$, this
+pays the absolute sum of the two independent sharp opposite
+replacement errors when there is no height strictly between
+$q a^{2+\delta}$ and the chosen floor $b$, with $\delta>0$
+fixed and the stated bounds on $b$. Rank, internal spacing
+and localization inside this event are unrestricted. The
+remaining spectral event and the physical bottom are open.
+
+Seven Lean 4.19.0 modules passed at trust zero with 27 public
+reports repeated from a single import. The exact tests include
+240 profiled traces, 1,296 exterior coefficients and 1,224
+response determinants. The 1,096 complex frame tests are
+numerical. The source applications are written proofs. No
+grade change. Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 2026-12-29 UTC · #305 and #908 · critical spatial weight in sharp overlap words
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite readings](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ddcdc68e20c63e2008bd77066dd2c03883ca6ce),
+[separated probes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/78af5fb341f4d19ec50e471dd60a4ac25e429b6d)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/22a23b717a4f72eef9d9e3f7983087f81140bb83).
+
+[The collision estimate](n1/research/mass_gap_d01_growing_rank_spatial_tests_20261229/README.md)
+keeps the running factor at each microscopic width and groups
+mutual nearest pairs. With the original gauge and history,
+all fixed mixed rosters have a cutoff-uniform weighted
+complete-pair bound at inverse-square duality, with one
+logarithmic exponent below one in the source weight. One uncut
+discrepancy gives rapid decay. The application to independently
+masked ordered slots uses a spatial test on the cyclic low
+spans. An alternative argument selects the opposite rows
+on the actual image of the first measurements and pays
+the very-small-line event at growing rank when enough mass
+escapes a fixed union of balls.
+
+Nine Lean 4.19.0 modules passed at trust zero with 32 reports
+repeated from a joint import. Exact tests included 9,331 site
+tuples and 130,000 masked words. The 216 paired image tests
+are numerical. The original propagation proof and applications
+are written arguments. The spatial coverage, unconditional
+low tail and physical mass gap remain open. No grade change.
+Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+## 2026-12-29 UTC · #305 and #908 · projected paired moments without a rank cap
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[opposite readings](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/401ff31e12cc2f579e0b2ba52b2d1dea205c90a4),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/README.md).
+Task `overlap-adjoint-20261205`, D01.2 and XuGap U08–U09.
+Scientific proof commit **84ad0215c226a30c0051d2db30c18e3cd3e9124b**.
+The original fitted adjoint half-overlap and single signed
+division are unchanged.
+
+[Sharp](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/sharp.md)
+supplies both first four-slot projected moments from #1502
+and all fixed-order extensions on a spatial event. It also
+pays the full centered residual with joint masks on all
+heights. Each unit vector on the target sign and on the
+wider opposite sign must retain norm off every allowed
+union of physical balls. The two thresholds obey the
+explicit ratio in [Blocks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/blocks.md).
+Ranks, intervening heights and internal spacings are
+unrestricted. A new separated pair pays the growing trace
+cost. [Sampling](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/84ad0215c226a30c0051d2db30c18e3cd3e9124b/n1/research/mass_gap_d01_rank_free_projected_moments_20261229/sampling.md)
+isolates the one uncontrolled direction of the uncut
+discrepancy and its incidence on a high spectator.
+
+All 16 source pins and 62 local links passed. Eight Lean
+4.19.0 modules passed at trust zero with 27 reports repeated
+from a single import. Exact tests include 25,632 height tuples,
+700 high corrections and 60 doubled rosters. Numerical tests
+include 360 complex blocks, two of them below the retained
+trace threshold, and five tied-space negative controls.
+The physical and spectral applications are written proofs.
+The original source law on the complement remains open.
+No absolute physical bottom claim or grade change.
+Independent review pending.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
+## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
+Task overlap-adjoint-20261205, U14 under Xu U1.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ae3440635784d00782ff093777e9a56336aede50)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/77bf96e6c42484dbd306731409c9aebd5c081540).
+
+[Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_regular_dec29.md).
+Every weak zero mode on the magnetic cube has a unique smooth
+representative with the prescribed edge transitions. The smooth,
+twice continuously differentiable and weak kernels agree under
+restriction and have complex dimension four. On their orthogonal
+complement the maximal Dirac graph has lower bound $\epsilon/96$.
+[RegularBound](n1/research/overlap_adjoint_20261205/MagneticRegular/RegularBound.lean) also gives
+the full punctured-disk inverse. This resolves the smoothness
+question for the reference operator. The stationary inputs and
+the interacting physical mass threshold remain separate.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticRegular/README.md) rebuilt the 51 new sources
+and one pinned dependency with `--trust=0` over the verified
+parent objects. All 200 reports matched. The two source records
+agree and the joint import passed. No independent review of this
+extension or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

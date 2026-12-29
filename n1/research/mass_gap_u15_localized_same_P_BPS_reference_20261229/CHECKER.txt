@@ -1,0 +1,1 @@
+PASS exact Pauli skew/Hermitian, Euclidean quaternion norm, symbolic mixed Pfaffian and determinant, two radial integrals and normalized coefficient

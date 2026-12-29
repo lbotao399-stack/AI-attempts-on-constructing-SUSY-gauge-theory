@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryAxialLocalBound948.loop_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialLocalBound948.actual_local_axial' depends on axioms: [propext, Classical.choice, Quot.sound]

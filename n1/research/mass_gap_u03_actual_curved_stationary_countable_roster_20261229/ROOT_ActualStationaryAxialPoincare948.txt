@@ -1,0 +1,1 @@
+'XuGap.ActualStationaryAxialPoincare948.global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

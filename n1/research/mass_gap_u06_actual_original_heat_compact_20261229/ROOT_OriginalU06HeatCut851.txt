@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.originalU06InverseCost851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06InverseBounded851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Inverse_norm851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Inverse_heat851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Inverse_heatComm851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Inverse_cut851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Inverse_cutComm851' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryRootGaugeLeading948.linear_whole_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRootGaugeLeading948.bilinear_whole_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRootGaugeLeading948.actual_positive_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

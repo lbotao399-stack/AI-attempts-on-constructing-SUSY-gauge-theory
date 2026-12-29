@@ -1,0 +1,3 @@
+# Actual same-fiber physical spectral family, cofinal Gaussian cut limit
+
+11 exact combined author source modules independently recompiled 16 root standard reports. Actual true PVM graph commute with literal joint reads/charges, simultaneous measurable primitive coefficients and exact countable roster closure; actual H norm convergence of Gaussian spectral reads to S.cut0 implies exact same-μ fiber norm convergence (one cofinal sequence, all roster basis and all vectors by contraction+density), to same true Ωλ rank-one. U13 narrow ACCEPT. Integrating fiber time translations to identify the literal spectral representation is separate source-level argument; full actual selected hBare and original Short odd slab remain. No U10 grade or unconditional theorem.

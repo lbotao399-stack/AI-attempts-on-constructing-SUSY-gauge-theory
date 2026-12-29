@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryForceMarked948.markSum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceMarked948.br_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceMarked948.commJet_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

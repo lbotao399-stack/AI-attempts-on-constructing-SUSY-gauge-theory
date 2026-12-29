@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryWordCommutator948.second_zero_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWordCommutator948.coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'XuGap.NativeStationaryGaugeLeading947.leading_covariance_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryGaugeLeading947.linear_gradient_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryGaugeLeading947.bilinear_gradient_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

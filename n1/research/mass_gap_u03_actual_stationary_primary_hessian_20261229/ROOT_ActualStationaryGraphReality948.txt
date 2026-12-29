@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryGraphReality948.nativeJ_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGraphReality948.average_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGraphReality948.transform_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGraphReality948.transform_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGraphReality948.average_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

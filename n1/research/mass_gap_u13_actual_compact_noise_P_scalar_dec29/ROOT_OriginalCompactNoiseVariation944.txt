@@ -1,0 +1,3 @@
+'XuGap.originalNoiseBetaDensityNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseBetaVariation944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseBetaActualStrip944' depends on axioms: [propext, Classical.choice, Quot.sound]

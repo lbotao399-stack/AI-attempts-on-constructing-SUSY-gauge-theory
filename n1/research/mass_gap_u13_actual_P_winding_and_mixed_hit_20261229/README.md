@@ -1,0 +1,3 @@
+# Actual P/A physical winding and mixed connected hit source
+
+4 exact frozen author source modules recompiled independently with 13 root standard reports; exact author source/replay locks verified. Positive connected tree majorant on original physical supports uses literal weighted hit, and variable winding recursion on actual normalizing scalar/whole marked array preserves sign and explicit original scale cost. Independent U10 narrow ACCEPT fixed/variable recurrence. Same P/A selected fixed-period Held supplier and original common local scalar null quotient are explicitly named; no integrated common positive lower or source occurrence assumed. No U13/U15/U17 score.

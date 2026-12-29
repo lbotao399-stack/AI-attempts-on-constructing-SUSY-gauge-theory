@@ -1,0 +1,4 @@
+'XuGap.NativeStationaryWindingReserve947.winding_polynomial_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryWindingReserve947.winding_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

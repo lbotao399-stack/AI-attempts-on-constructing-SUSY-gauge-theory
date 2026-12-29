@@ -1,0 +1,2 @@
+'XuGap.actualCommonGraph_cutCharges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_physicalCutCharges' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryPrimaryInverse948.cx_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPrimaryInverse948.primary_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPrimaryInverse948.inverse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPrimaryInverse948.primary_literal_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

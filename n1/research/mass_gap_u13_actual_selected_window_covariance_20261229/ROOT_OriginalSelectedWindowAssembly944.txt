@@ -1,0 +1,3 @@
+'XuGap.originalSelectedLiteralSolve944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedAssembledEntry944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedAssembledWeights944' depends on axioms: [propext, Classical.choice, Quot.sound]

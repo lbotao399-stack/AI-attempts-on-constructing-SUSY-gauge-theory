@@ -1,0 +1,14 @@
+PASS 19 pinned inputs
+compression PASS 240 compressed traces (219 nonzero, 52 strict payments), 1296 exterior coefficients (82 changed and nonzero), 100 cancellations
+top PASS 629 dual minors (570 positive strict), 272 completions, 165 pivots (162 nonzero), 1224 response borders (853 nonzero at positive error price), 309 inverse costs above one
+quaternion PASS 1096 paired numerical borders (822 positive lower bounds)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+ProfileRange 5 checked
+Star 4 checked
+Completed 4 checked
+Pivot 3 checked
+Prices 4 checked
+Border 3 checked
+Response 4 checked
+PublicCheck 27 checked
+PASS 7 modules, 27 public reports repeated

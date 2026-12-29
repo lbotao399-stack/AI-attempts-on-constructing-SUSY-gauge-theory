@@ -1,0 +1,1 @@
+'XuGap.NativeSchwartz.originalU05Energy_abs_from_signed851' depends on axioms: [propext, Classical.choice, Quot.sound]

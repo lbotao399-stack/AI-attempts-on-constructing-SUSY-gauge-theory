@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryMarkedHistory948.jet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryMarkedHistory948.actual_series_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

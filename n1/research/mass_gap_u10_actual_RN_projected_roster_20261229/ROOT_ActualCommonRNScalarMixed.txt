@@ -1,0 +1,2 @@
+'XuGap.actualRNScalarGroundMap_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGround_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

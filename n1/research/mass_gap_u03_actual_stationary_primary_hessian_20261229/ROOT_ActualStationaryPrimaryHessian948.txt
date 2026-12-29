@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryPrimaryHessian948.euc_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPrimaryHessian948.hessian_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPrimaryHessian948.hessian_complex_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

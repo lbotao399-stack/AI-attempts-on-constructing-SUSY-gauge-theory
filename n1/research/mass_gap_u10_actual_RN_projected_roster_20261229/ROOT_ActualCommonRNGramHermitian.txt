@@ -1,0 +1,3 @@
+'XuGap.actualCommonRNGram_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonRNGram_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonRNGram_vacuum_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

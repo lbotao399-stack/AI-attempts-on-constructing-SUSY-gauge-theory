@@ -1,0 +1,3 @@
+'XuGap.originalNoiseZConstantPositive944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseMomentConstantNonneg944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseNormalizedMoment944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.actualCommonCentralRN_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentralRN_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentralRN_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]

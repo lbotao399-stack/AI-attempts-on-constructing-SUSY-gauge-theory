@@ -1,0 +1,2 @@
+# Actual positive-time bounded slab and odd Short source
+Seven frozen author modules (12 ordinary axiom reports); independent root strict replay with trust=0 and warningAsError. Actual compact positive-time slab and original point/heat source; nonzero point block detects compact real smear. Under explicit Short hmean/hheat and existing common-sector inputs; no claim of full integrated-time PVM, odd hBare or unconditional U10. Author archive SHA256 d948cb081def436f88e3b1f82895d67ba6d1ee8fcc1cd84d132870ec39becd31; U13 narrow peer accepted. No score change.

@@ -1,0 +1,2 @@
+'XuGap.ActualU03ScalarTransport948.normalized_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ScalarTransport948.actual_ratio_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

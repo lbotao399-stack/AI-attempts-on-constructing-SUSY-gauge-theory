@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryCountableCurvature948.finite_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableCurvature948.countable_read' depends on axioms: [propext, Classical.choice, Quot.sound]

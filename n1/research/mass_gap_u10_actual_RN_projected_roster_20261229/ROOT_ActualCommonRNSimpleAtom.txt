@@ -1,0 +1,3 @@
+'XuGap.actualRNSimpleAtom_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimplePair_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimplePair_read' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,32 @@
+# Actual regular single native positive low pair: opposite two-slot residual for ALL its heights (no vacancy)
+
+Continuation after #1507; genuinely covers intermediate heights with one low quaternion pair on regular stratum (no kernel), no low detector stable or spatial condition. Inputs original Edges, Probe(1), Retained(1), actual B,T,F norm, full-height Mixed high result as cited #1507. Same original gauge/history and original Z. Only one external opposite slot each with full original retained B ket, not arbitrary additional external spectators. No rank occurrence/grade.
+
+Fix original physical low E=[0,b) (or inclusive endpoint) with b≤Ca, q/b≤C_*=P_NY^C, log Y=o(u). On event S, original massless D has no exact kernel and E has exactly ONE native positive quaternion pair (one quaternion line of each chirality), height c>0; no lower bound on c and no intra-vacancy gap. Set λ=(1−c²)/c² and z=q√λ. Take f a definite-chirality coordinate of F=B−T, w opposite row B,T or F, normalized f^0=f/√q,w^0=w/√q,B^0=B/√q. Actual row caps ≤C_* (B polynomial). Every external sharp mask in low rectangle necessarily acts on this entire unique height (including full multiplicity); there is no hidden zero term here. The other external height configurations with at least one ≥b paid by original Mixed high as in #1507, independent of S.
+
+1. Actual positive unmarked low B covariance moment, no observer inversion. Let
+    A=B K_D C^-1 B^T (positive centered covariance in retained output order on regular field),
+    A_L=B E K_D C^-1 B^T,  A_H=A−A_L.
+Here K_D=D^-1−1. Full retained ket is p0 exp(A) under original coefficient isometry, so Λ=P_s(∅)=||W_s(∅)|| integrates ≤C by Probe(1), and its regular quaternionic SVD formula gives
+    Λ=p0 ∏_{quat singulars of A_{+-}}(1+s_i²).
+Each complex singular value of opposite block duplicated by quaternion structure. Therefore p0||A||²_HS≤C_s Λ (fixed retained roster), up to fixed full-block factor. Equivalently signed complete output-pair square positivity supplies these two-row covariance squares with original p0; no Pfaffian ratio changes expectation. High block satisfies ||A_H||HS≤C_s ||B||²/b≤C_* because c_H≥b and original B norm. Thus
+    [1_S p0||A_L||²_HS]≤C_* ([Λ]+[p0])≤C_* .                (1)
+This is a positive moment on the exact low compressed covariance without projecting the positive source before high subtraction. It holds for any low rank, although below single-pair factorization is essential.
+
+2. Single native low line factor. In aligned quaternion singular coordinates, restriction of B^0 on the plus/minus native lines is a quaternion-linear column map (two complex columns with equal singular value). Let s_+,s_- be their sole quaternion singular values, possibly zero. The low mixed block is product of these two maps and the native scalar-unit quaternion block z, hence its singular values both equal z s_+ s_- and no other nonzero ones:
+      ||A_L||²_HS ≥ z² s_+² s_-²
+(with equality up to fixed two-complex/full-skew multiplicity). No inversion or stable detector. If one s vanishes the top external pair below vanishes.
+
+3. Actual marked two-row positive source. For regular rows original P_s(f,e) contains the complete f pair and opposite microscopic pair without retained output, which equals p0 times squared quaternion propagation. Summing paired e (both complex partner coordinates) and restricting to actual E via positive trace invariant basis yields
+    [1_S p0 z²||f^0 E||²]
+       =[1_S q p0 λ||f E||²] ≤ C (q/a)[aΣ_e P_s(f,e)]
+       ≤ ε_N .                                                  (2)
+No output geometry; exact Probe rate and q/a polynomial. This is actual original marked inverse moment, same gauge/history.
+
+4. Full opposite retained word on low rectangle. Expand ONLY high output pairings (external f,w both in E, hence cannot pair high output). Each high pair cost C_* pointwise; fixed output roster/degree. In remaining low factor, no kernel, positive low block rank two complex per chirality, so j=1 or 2 mixed complex propagating pairs; j=0 impossible since both external ordinary slots remain. For j=1 the only low rows are f,w: absolute coefficient p0|A_c(f,w)| ≤ p0 z||f^0E||||w^0E||. Its bracket is rapid by Cauchy between (2) and [p0||w^0E||²]≤C_*[p0]. For j=2 top low word has precisely one additional retained B of each chirality alongside f and w; regroup low determinant without separating monomials. Its modulus bounded by
+       p0 z² ||f^0E|| ||w^0E|| s_+ s_- .
+This is Cauchy product of sqrt(p0 z²||f^0E||²) and sqrt(p0 z²||w^0E||² s_+² s_-²). First integrated square rapid by (2); second bounded C_* by actual w norm and (1), (2nd factor low covariance). Thus top rapid, including arbitrarily small c. Sum finite output choices and high matchings (polynomial costs). No double use of same inverse height beyond exact full low determinant. Singular B restrictions not an exception, top bound zero if rank absent.
+
+This proves [1_S Σ_{c,d}||W_s(fE_c,wE_d)||]≤ε_N for actual opposite two external slots, no vacancy, even if B jointly misses the low mode, no spatial assumptions. Unitary coefficient norm ≤sum over fixed output coefficients. Unit raw fine contacts if needed expanded in original order: opposite external direct G zero, other unit contacts cost qC_* and unmarked remainder on this one-line regular class controlled by [Λ] plus actual high pair cap and low top moment (1), The unmarked one-external remainder top is, e.g. with minus w, p0 z²||w^0E|| s_- s_+²; Cauchy between p0 z²||w^0E||² s_+² and p0 z² s_+²s_-² works because s_+≤P and T or B one-row inverse moment polynomial by f=B−T plus original Probe unmarked. If f remains alone the analogous first factor is rapid by (2). No external remainder all B costs (1), and lower one-pair remainders use the same elementary CS. No arbitrary divergent physical contact normalization.
+
+This is genuinely different from #1507 vacancy method: eliminates its Δ/a and Δ/a² penalties for this regular one-native-positive-pair sector by exploiting exact rank-one quaternion relation between low top and retained low B covariance, and existing marked first inverse moment. It does not prove anything about probability of this spectrum; multiple native low pairs and nonempty kernel with one pair remain separate challenges, as do arbitrary additional external fermionic slots. It does not assert the comparison word's absolute low mass vanishes; only difference f mark. No score.

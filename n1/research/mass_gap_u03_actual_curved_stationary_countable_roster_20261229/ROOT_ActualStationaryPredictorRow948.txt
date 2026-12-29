@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryPredictorRow948.frameRow_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPredictorRow948.reverseRow_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPredictorRow948.composeRow_read' depends on axioms: [propext, Classical.choice, Quot.sound]

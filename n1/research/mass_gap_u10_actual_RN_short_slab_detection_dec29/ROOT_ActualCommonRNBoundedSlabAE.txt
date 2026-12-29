@@ -1,0 +1,2 @@
+'XuGap.actualRNSlabVariance_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSlabVariance_nonzeroAE' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.originalComplexMarginalUnnormalized944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexBlockIntegrable944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexPartitionFactor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexMarginalNormalized944' depends on axioms: [propext, Classical.choice, Quot.sound]

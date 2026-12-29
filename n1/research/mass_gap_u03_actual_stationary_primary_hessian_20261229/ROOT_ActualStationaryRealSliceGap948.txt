@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryRealSliceGap948.split_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRealSliceGap948.realPart_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRealSliceGap948.imagPart_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRealSliceGap948.real_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRealSliceGap948.same_complex_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

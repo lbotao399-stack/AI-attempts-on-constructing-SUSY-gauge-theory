@@ -1,0 +1,2 @@
+'XuGap.actualRNScalarL2_normsq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNWordVariance' depends on axioms: [propext, Classical.choice, Quot.sound]

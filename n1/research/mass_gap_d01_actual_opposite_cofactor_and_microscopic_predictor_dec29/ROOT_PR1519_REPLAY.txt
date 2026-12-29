@@ -1,0 +1,17 @@
+PASS 16 pinned inputs
+PASS 16 pinned inputs
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Blocks 4 checked
+Trim 4 checked
+OffDiagonal 3 checked
+Extension 4 checked
+Exception 3 checked
+Slices 3 checked
+Transfer 3 checked
+Duplicate 3 checked
+PublicCheck 27 checked
+PASS 8 modules, 27 public reports repeated
+PASS 16 pinned inputs
+exterior PASS 128 variations, 60 doubled rosters (19 positive), 700 high-row identities (56 with both terms), 25632 height tuples
+sampling PASS 240 sign averages, 69632 grid points, 54 extra-direction tensors (52 strict restrictions), 240 rank and price tests
+blocks PASS 360 complex block tests (358 with retained trace, 2 small-rank exceptions), 5 tied-space negative controls

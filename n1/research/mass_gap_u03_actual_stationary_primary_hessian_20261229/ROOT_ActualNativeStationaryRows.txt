@@ -1,0 +1,4 @@
+'XuGap.ActualNativeStationaryRows.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.term_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.stationaryRows_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryRows.stationaryRows_col' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryCurvedPath948.edgeJet_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedPath948.positive_negative_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCurvedPath948.literal_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedPath948.curved_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCurvedPath948.curved_second' depends on axioms: [propext, Classical.choice, Quot.sound]

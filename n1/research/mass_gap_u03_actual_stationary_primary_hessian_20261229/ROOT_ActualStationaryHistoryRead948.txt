@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryHistoryRead948.average_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHistoryRead948.average_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHistoryRead948.average_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHistoryRead948.wind_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHistoryRead948.read_at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

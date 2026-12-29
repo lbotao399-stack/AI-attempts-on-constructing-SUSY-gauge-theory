@@ -1,0 +1,8 @@
+'XuGap.ActualStationaryGeneratedJets948.triple1' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.triple2' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.inv1' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.inv2' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.projected_leading1' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.projected_leading2' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.actual_unmatched_leading1' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryGeneratedJets948.actual_unmatched_leading2' depends on axioms: [propext, Quot.sound]

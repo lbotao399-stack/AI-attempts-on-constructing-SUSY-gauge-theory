@@ -1,0 +1,12 @@
+'XuGap.NativeStationaryMarkedGeometry947.marked_radius_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryMarkedGeometry947.marked_product_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryMarkedGeometry947.marked_reverse_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryMarkedGeometry947.marked_product_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

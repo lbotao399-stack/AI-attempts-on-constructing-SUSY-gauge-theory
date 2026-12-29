@@ -1,0 +1,3 @@
+'XuGap.ActualU03WaveFit948.fitted_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03WaveFit948.fitted_wave_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03WaveFit948.fitted_wave_real' depends on axioms: [propext, Classical.choice, Quot.sound]

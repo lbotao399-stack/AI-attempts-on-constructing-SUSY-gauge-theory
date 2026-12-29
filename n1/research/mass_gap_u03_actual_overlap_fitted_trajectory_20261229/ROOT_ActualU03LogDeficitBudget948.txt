@@ -1,0 +1,2 @@
+'XuGap.ActualU03LogDeficitBudget948.factor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03LogDeficitBudget948.exact_factor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

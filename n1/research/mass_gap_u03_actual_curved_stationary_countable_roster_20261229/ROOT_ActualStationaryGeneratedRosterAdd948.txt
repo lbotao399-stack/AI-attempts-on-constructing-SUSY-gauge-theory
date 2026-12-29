@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryGeneratedRosterAdd948.add_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGeneratedRosterAdd948.neg_read' depends on axioms: [propext, Classical.choice, Quot.sound]

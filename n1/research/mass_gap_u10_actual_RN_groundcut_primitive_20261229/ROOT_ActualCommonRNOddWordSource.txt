@@ -1,0 +1,2 @@
+'XuGap.actualRNWordPair_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNWordNorm_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

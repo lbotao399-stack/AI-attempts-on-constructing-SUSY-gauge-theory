@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryCountableRows948.term_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableRows948.countable_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableRows948.countable_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableRows948.countable_col' depends on axioms: [propext, Classical.choice, Quot.sound]

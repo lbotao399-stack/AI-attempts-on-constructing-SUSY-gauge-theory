@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryPathForceJets948.signed_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.true_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.exact_path_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.word_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.first_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.second_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPathForceJets948.actual_first' depends on axioms: [propext, Classical.choice, Quot.sound]

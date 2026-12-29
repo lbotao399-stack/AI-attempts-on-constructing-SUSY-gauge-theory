@@ -1,0 +1,6 @@
+'XuGap.ActualU03MassSelection948.same_type_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03MassSelection948.opposite_remove' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualU03MassSelection948.neutral_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03MassSelection948.product_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03MassSelection948.contraction_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03MassSelection948.indexed_transfer_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Try this: ring_nf
+'XuGap.NativeStationaryConjugatedHessian947.exp_chord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryConjugatedHessian947.originWeight_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryConjugatedHessian947.conjugated_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryConjugatedHessian947.conjugated_error_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryConjugatedHessian947.conjugated_error_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

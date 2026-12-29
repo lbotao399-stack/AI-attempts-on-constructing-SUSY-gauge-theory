@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryInverseRoster948.inverse_roster_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryInverseRoster948.inverse_one_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryInverseRoster948.inverse_two_read' depends on axioms: [propext, Classical.choice, Quot.sound]

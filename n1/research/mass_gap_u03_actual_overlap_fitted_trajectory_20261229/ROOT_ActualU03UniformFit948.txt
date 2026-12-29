@@ -1,0 +1,2 @@
+'XuGap.ActualU03UniformFit948.solved_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03UniformFit948.uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]

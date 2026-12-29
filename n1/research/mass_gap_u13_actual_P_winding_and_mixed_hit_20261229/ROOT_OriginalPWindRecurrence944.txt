@@ -1,0 +1,4 @@
+'XuGap.originalWindBernoulli944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalHalfGeom944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPWindRecurrence944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPWindCharged944' depends on axioms: [propext, Classical.choice, Quot.sound]

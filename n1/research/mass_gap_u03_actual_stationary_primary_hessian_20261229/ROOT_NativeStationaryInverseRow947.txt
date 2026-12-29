@@ -1,0 +1,5 @@
+'XuGap.NativeStationaryInverseRow947.inverseEnvelope_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryInverseRow947.inverse_row_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryInverseRow947.inverse_col_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

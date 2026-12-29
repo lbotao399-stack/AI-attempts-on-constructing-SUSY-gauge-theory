@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryTreePath948.route_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTreePath948.tree_edge_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryTreePath948.tree_pred_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

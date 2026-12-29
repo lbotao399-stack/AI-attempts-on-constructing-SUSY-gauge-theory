@@ -1,0 +1,3 @@
+'XuGap.actualGramFiberPrimitive_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGramFiberPrimitive_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGramFiberPrimitive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

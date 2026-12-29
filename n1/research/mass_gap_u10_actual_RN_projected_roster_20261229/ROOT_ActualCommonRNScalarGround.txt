@@ -1,0 +1,4 @@
+'XuGap.actualRNGroundEval_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGroundMap_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGround_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGround_projectedWord' depends on axioms: [propext, Classical.choice, Quot.sound]

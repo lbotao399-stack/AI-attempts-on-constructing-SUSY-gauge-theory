@@ -1,0 +1,3 @@
+'XuGap.ActualStationarySliceGeometry948.sliceLift_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySliceGeometry948.sliceLift_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySliceGeometry948.slice_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

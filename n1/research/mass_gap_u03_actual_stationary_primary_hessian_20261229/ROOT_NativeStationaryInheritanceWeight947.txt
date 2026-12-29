@@ -1,0 +1,14 @@
+'XuGap.NativeStationaryInheritanceWeight947.rootedWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryInheritanceWeight947.rootedWeight_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryInheritanceWeight947.rootedWeight_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryInheritanceWeight947.rootedWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryInheritanceWeight947.inherited_weight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryInheritanceWeight947.reverse_inherited_weight_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryQuaternionMean948.squareNorm_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryQuaternionMean948.normalizer_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryQuaternionMean948.mean1_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryQuaternionMean948.mean2_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryQuaternionMean948.squareNorm_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

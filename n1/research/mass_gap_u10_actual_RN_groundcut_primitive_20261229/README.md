@@ -1,0 +1,3 @@
+# Actual RN primitive and ground spectral cut, odd word variance
+
+13 exact author source modules recompiled independently, 24 root standard-axiom reports. Original literal PVM commuting compact word and adjoint yields same-μ odd variance identity, conditional Short variance supplier. True bounded operator on actual roster induces free Gram map and unique continuous extension to actual completed fiber with same adjoint, true cut E=S.cut0 acts as Ωλ rank-one on same conull set by literal original projected roster. U13 independent narrow ACCEPT; actual PVM/physical original hGround/hBare, integrated spectral field family and Short variance source are not automatically supplied. No score.

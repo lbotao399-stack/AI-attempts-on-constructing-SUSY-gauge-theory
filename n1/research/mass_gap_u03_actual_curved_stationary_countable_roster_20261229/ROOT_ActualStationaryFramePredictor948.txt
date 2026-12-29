@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryFramePredictor948.pairMean_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFramePredictor948.pairForce_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFramePredictor948.frameFirst_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFramePredictor948.rooted_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryFramePredictor948.rooted_frame_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

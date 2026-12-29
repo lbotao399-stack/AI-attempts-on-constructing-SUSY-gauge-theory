@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryAntiHermitianChord948.cross_square_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

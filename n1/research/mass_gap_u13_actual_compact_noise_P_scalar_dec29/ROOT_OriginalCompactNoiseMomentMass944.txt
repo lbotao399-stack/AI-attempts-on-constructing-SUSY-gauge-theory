@@ -1,0 +1,3 @@
+'XuGap.originalNoiseGaussianIntegrable944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseGaussianNonneg944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseMUpper944' depends on axioms: [propext, Classical.choice, Quot.sound]

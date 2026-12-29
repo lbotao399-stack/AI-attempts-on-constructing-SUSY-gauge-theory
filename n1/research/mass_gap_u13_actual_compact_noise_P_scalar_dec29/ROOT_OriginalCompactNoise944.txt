@@ -1,0 +1,6 @@
+'XuGap.originalCompactNoiseChord944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseHaarLower944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseHaarUpper944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoisePhaseRe944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseReRatio944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCompactNoiseReciprocal944' depends on axioms: [propext, Classical.choice, Quot.sound]

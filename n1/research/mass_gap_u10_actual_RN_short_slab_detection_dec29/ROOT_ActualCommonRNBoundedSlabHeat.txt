@@ -1,0 +1,3 @@
+'XuGap.actualPhysicalHeat_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPhysicalHeat_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualPhysicalHeat_cut_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

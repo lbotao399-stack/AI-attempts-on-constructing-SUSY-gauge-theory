@@ -1,0 +1,4 @@
+'XuGap.originalRealRowsMul944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRealColsMul944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRealSymRow944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalActualSelectedCovarianceBudget944' depends on axioms: [propext, Classical.choice, Quot.sound]

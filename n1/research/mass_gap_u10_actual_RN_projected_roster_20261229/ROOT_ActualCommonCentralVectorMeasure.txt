@@ -1,0 +1,5 @@
+'XuGap.actualCommonCentralVectorMeasure_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentralVectorMeasure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCenterMeasure_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentralVectorMeasure_ac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonCentralVectorMeasure_rn' depends on axioms: [propext, Classical.choice, Quot.sound]

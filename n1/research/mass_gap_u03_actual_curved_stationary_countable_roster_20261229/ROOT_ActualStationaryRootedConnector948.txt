@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryRootedConnector948.rootedConnector_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

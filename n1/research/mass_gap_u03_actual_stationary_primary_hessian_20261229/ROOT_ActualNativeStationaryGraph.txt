@@ -1,0 +1,2 @@
+'XuGap.ActualNativeStationaryGraph.native_graphC_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryGraph.native_stationary_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

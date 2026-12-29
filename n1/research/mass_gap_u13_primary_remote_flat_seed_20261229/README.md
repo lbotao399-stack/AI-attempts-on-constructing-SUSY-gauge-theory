@@ -1,0 +1,3 @@
+# Original primary remote flat + seed energy conditional source
+
+Seven exact source modules independently recompiled 17 standard reports, no warning/error/sorryAx. Author source/replay/notes hashes verified. Exact original November pp116–133, Lemmas10.3,10.5–10.8 audit, with raw E0=(A Rtilde−I) distinguished from symmetrized AC−I; C−B=(BE+E*B)/2 and absolute row/col budget gives positive C, actual remote mean error reads local O_i only, exact flat row source and rooted mismatch, distinct seed allocation with witness fiber cap. B7 narrow independent source ACCEPT. The exact original curved residual and actual physical witness incidence, branch geometry and held history normalizations remain. No U13 or score change.

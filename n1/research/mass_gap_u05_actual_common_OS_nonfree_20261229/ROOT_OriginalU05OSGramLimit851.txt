@@ -1,0 +1,3 @@
+'XuGap.NativeSchwartz.originalU05OSGramTendsto851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05OSGramPositive851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05OSGramIterated851' depends on axioms: [propext, Classical.choice, Quot.sound]

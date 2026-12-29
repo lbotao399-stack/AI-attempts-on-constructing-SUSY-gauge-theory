@@ -1,0 +1,3 @@
+'XuGap.NativeSchwartz.originalU05Deficit_integrable851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05ZeroEnergy_oneCoupling851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU05Energy_density_zero851' depends on axioms: [propext, Classical.choice, Quot.sound]

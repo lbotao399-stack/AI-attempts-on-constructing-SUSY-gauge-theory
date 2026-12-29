@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryHistoryProvider948.OriginalHistory.terminal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryHistoryProvider948.raiseCeiling_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHistoryProvider948.OriginalHistory.native_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

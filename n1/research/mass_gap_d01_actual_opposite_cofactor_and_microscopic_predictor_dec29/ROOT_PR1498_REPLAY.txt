@@ -1,0 +1,16 @@
+PASS 19 pinned inputs
+hierarchy PASS 9331 tuples including 8094 coincidences, 271453 splits, 14914 mutual pairs, 89 eligible grid cases, 8160 width cases
+masks PASS 130000 masked words (1219 nonzero), 432 charge transfers, 114 nonzero direct-price cases, 235 tied words, 64 weighted tensors
+image PASS 216 numerical images, 108 ties, 144 unbalanced kernels, up to 73 low pairs
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Nearest 3 checked
+Widths 5 checked
+RetainedTrace 3 checked
+Slicing 4 checked
+Peeling 4 checked
+ImageBlock 4 checked
+Spare 3 checked
+Trees 2 checked
+Summation 4 checked
+PublicCheck 32 checked
+PASS 9 modules, 32 public reports repeated

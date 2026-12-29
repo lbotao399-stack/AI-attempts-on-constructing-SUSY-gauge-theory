@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryHessianRows948.row_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHessianRows948.row_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHessianRows948.col_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHessianRows948.moment_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryHessianRows948.hessian_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

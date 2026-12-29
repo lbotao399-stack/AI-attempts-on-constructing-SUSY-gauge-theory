@@ -1,0 +1,2 @@
+'XuGap.originalQuadraticReindex944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPartitionReindex944' depends on axioms: [propext, Classical.choice, Quot.sound]

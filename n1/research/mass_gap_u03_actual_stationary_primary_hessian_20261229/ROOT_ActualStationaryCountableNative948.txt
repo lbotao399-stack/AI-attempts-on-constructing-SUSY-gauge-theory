@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCountableNative948.rooted_eval_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableNative948.root_cost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableNative948.root_cost_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableNative948.NativeRows.raw_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

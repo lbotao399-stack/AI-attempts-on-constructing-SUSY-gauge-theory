@@ -1,0 +1,5 @@
+'XuGap.actualGramFiberInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGramFiber_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGramFiber_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGramGood_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNGramFiber' depends on axioms: [propext, Classical.choice, Quot.sound]

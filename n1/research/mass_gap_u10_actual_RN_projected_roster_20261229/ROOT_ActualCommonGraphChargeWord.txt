@@ -1,0 +1,2 @@
+'XuGap.actualCommonGraph_chargeAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_chargeWord' depends on axioms: [propext, Classical.choice, Quot.sound]

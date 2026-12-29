@@ -1,0 +1,4 @@
+Try this: ring_nf
+'XuGap.originalNoiseComplexNumeratorRe944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseComplexReBound944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseComplexStrip944' depends on axioms: [propext, Classical.choice, Quot.sound]

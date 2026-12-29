@@ -1,0 +1,5 @@
+'XuGap.actualRNSimpleQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimpleQuotient_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimpleCompletedEval_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimpleCompletedEval_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNSimpleCompletedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

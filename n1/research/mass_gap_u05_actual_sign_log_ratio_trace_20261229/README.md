@@ -1,0 +1,3 @@
+# Original vacuum energy sign, shifted positive ratio and trace
+
+17 exact author source modules/23 root standard reports, exact pinned all module SHA and counts matched, no warning/error/sorryAx. Original narrow U13 sign/near/trace acceptance and U10 ratio recurrence/positivity acceptance. Actual Lemma7 uniform negative via bounded-deficit fixed-word compactness and original flux sign, no automatic HΩ; exact analytic real log positivity incl finite excluded endpoints, proper period/shift denominator, same-volume trace ratio Eq17 with Σχ=V and independent four original t. Actual finite regulator/source compactness, original normalized trace/wave and all-word common RP/OS/physical limit remain required. Frozen U05 half HOLD; no score.

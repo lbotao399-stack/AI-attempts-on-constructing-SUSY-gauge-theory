@@ -1,0 +1,2 @@
+'XuGap.actualPrimitiveFree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualGramFiberPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]

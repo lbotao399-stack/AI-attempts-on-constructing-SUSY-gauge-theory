@@ -1,0 +1,3 @@
+'XuGap.NativeStationaryInverseJets947.inverse_first_jet' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeStationaryInverseJets947.inverse_second_jet' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeStationaryInverseJets947.inverse_same_mark_jet' depends on axioms: [propext, Quot.sound]

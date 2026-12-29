@@ -1,0 +1,6 @@
+'XuGap.originalComplexDensityMagnitude944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexCoverFactor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonComplexChange944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexDiagonal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexDiagonalNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexPartitionCompare944' depends on axioms: [propext, Classical.choice, Quot.sound]

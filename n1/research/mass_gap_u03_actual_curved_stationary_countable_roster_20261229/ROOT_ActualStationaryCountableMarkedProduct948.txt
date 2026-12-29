@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCountableMarkedProduct948.positive_product_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCountableMarkedProduct948.countable_marked_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

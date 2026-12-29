@@ -1,0 +1,2 @@
+'XuGap.ActualU03ReferenceCenters948.exact_group_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ReferenceCenters948.centers_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

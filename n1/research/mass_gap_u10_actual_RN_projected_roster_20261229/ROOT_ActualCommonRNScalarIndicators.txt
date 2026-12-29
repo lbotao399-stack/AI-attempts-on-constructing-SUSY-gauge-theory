@@ -1,0 +1,3 @@
+'XuGap.actualRNScalarIndicator_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGround_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNScalarGround_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

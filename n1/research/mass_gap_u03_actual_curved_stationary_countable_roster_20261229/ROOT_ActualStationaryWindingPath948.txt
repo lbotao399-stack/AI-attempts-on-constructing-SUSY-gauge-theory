@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryWindingPath948.disp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryWindingPath948.winding_length' depends on axioms: [propext, Classical.choice, Quot.sound]

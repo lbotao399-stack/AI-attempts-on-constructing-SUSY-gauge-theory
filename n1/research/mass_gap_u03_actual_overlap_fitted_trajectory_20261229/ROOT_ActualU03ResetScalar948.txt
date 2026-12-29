@@ -1,0 +1,4 @@
+'XuGap.ActualU03ResetScalar948.split_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetScalar948.finite_short_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetScalar948.exact_density_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03ResetScalar948.clipped_gauge_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

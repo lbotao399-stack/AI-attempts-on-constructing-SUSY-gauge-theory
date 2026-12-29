@@ -1,0 +1,3 @@
+'XuGap.originalSchurInverse944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSchurPositive944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSchurSquare944' depends on axioms: [propext, Classical.choice, Quot.sound]

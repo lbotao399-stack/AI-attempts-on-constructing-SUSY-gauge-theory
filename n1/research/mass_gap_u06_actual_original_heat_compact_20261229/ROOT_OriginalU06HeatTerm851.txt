@@ -1,0 +1,1 @@
+'XuGap.NativeSchwartz.originalU06HeatTerm851_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

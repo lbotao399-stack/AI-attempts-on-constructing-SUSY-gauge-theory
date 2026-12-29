@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU06Term_big851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Terms_partial851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Origin_limit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06Origin_cut851' depends on axioms: [propext, Classical.choice, Quot.sound]

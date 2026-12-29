@@ -1,0 +1,5 @@
+'XuGap.NativeStationaryGraphHistory947.degree_one_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryGraphHistory947.degree_two_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryGraphHistory947.combined_majorant_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

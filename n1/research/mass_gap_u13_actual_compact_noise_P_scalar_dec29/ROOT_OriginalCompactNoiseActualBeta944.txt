@@ -1,0 +1,2 @@
+'XuGap.originalNoiseBetaPartitionIdentity944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNoiseBetaStrip944' depends on axioms: [propext, Classical.choice, Quot.sound]

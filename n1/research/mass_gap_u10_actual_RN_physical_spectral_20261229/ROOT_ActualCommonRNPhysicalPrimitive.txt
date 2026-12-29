@@ -1,0 +1,2 @@
+'XuGap.actualRNCentralPhysicalPrimitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNCentralPhysicalCutCharges' depends on axioms: [propext, Classical.choice, Quot.sound]

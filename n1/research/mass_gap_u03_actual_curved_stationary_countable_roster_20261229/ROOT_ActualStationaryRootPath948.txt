@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryRootPath948.path_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRootPath948.logs_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRootPath948.root_connector' depends on axioms: [propext, Classical.choice, Quot.sound]

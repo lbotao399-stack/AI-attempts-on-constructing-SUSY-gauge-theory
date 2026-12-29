@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryCountableMarkedEval948.eval_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCountableMarkedEval948.actual_product_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

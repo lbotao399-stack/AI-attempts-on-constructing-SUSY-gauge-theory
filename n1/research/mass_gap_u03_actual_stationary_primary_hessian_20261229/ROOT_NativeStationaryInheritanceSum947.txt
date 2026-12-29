@@ -1,0 +1,3 @@
+'XuGap.NativeStationaryInheritanceSum947.curl_slot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryInheritanceSum947.inherited_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeStationaryInheritanceSum947.inheritance_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

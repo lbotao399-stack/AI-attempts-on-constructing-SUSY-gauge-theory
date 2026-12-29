@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryAxialEvaluation948.eval_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialEvaluation948.corner_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialEvaluation948.actual_loop_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialEvaluation948.exact_axial_roster' depends on axioms: [propext, Classical.choice, Quot.sound]

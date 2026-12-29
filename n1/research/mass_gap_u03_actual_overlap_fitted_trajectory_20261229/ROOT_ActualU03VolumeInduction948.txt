@@ -1,0 +1,2 @@
+'XuGap.ActualU03VolumeInduction948.deficit_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03VolumeInduction948.all_period_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

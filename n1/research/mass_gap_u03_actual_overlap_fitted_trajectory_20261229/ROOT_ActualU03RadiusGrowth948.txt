@@ -1,0 +1,2 @@
+'XuGap.ActualU03RadiusGrowth948.radius_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03RadiusGrowth948.radius_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

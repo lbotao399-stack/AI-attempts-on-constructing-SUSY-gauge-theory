@@ -1,0 +1,1 @@
+'XuGap.ActualU03StrideVolume948.stride_period_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

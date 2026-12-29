@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryAxialChain948.edge_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialChain948.path_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialChain948.move_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialChain948.perm_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryAxialChain948.same_endpoint_corners' depends on axioms: [propext, Classical.choice, Quot.sound]

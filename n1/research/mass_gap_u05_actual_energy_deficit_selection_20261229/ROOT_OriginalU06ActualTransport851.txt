@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU06Read_translate851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06ActualSmear_shift851' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.actualCommonGraph_gradeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCommonGraph_gradeFull' depends on axioms: [propext, Classical.choice, Quot.sound]

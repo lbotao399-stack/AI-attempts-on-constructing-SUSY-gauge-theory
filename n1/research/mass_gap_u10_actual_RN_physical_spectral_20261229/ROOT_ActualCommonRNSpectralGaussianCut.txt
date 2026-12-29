@@ -1,0 +1,3 @@
+'XuGap.actualEnergyGaussian_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEnergyZero_isCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualEnergyGaussian_strongCut' depends on axioms: [propext, Classical.choice, Quot.sound]

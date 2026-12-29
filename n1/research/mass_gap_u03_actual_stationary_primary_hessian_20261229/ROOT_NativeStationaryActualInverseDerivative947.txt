@@ -1,0 +1,6 @@
+'XuGap.NativeStationaryActualInverseDerivative947.actual_inverse_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeStationaryActualInverseDerivative947.actual_inverse_mixed_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
