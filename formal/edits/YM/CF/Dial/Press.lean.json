@@ -1,0 +1,3 @@
+{"upstream": "d898c833e8df09370cd594a1ccc4dc67e7318f7e86fb5b09db3df518dbd5d7b3", "result": "269aa7007d97712b888f6c98157d30910927f49207787b9360ebcba27979eddb", "edits": [[75, 0, 170, ""],
+ [79, 0, 0, "omit G in\n/-- The pairing of the adjoint does not depend on the auxiliary field. -/\nlemma palt_const (x:Stun N): palt x=palt (vacuumW N):=rfl\n"],
+ [82, 117, 125, "aux_one"]]}
