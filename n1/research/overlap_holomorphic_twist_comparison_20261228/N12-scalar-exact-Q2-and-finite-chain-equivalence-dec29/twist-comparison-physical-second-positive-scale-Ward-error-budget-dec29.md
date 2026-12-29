@@ -1,0 +1,11 @@
+# Physical separated Ward error budget at second and fixed higher positive scales (Dec29)
+
+The original pinned First.md blob7e2782608c928f42c08c2967ecef9a8501b63f94 (equations3,4,6) gives ζ_l→0, |T_lB|≥c M^−4ε, normalized finite separated product/shell/translation chain-rule error O(M^−1+5ε), ε=1/100. Product and Scale.md blob a8e936ba958e9a57c6089f5ed8b5c42708b9c89d give T_lB=γ_lC, γ_l/α_l→2, α_l/ζ_l→0; hence |α_l|≥c' M^−4ε eventually and |ζ_l|≤1. Define the natural k-th relative positive scale s_{k,l}=|α_l|^k/|ζ_l|^{k−1} (k≥1). For every fixed k,
+  O(M^−1+5ε)/s_{k,l} = O(M^−1+(5+4k)ε).
+Thus the existing *separated Ward chain-rule error* is o(s_{k,l}) for every fixed k≤23, in particular at second scale α²/ζ. A fixed finite operation word only changes constants, and separately varied matrices acting on bounded or o(1) sources remain bounded as in original First. This does not claim coefficient expansions exist at these scales or a common all-order uniform estimate: the comparison of actual matrix limits and input source corrections is still required.
+
+For the newly explicit formal N12 P0+tP1+t²P2 benchmark, choose a pinned finite physical field section F_l and t_l=α_l/ζ_l (sign convention T_l/−ζ_l→δ, formal Q1bar=-D1 on the elementary B,J). A fixed-section candidate Q2 monitor is
+   [(T_l/−ζ_l) F_l P0 − t_l F_l(Q1bar P0)]/t_l²
+with the appropriate primary first-order scheme mixing corrections included, since δP0=0. A formal-to-physical second-order chain comparison would require the numerator's lower terms controlled at o(t_l²) and the residual limit F_l(Q2bar P0), modulo the precisely chosen Hom δ-exact/contact/EOM scheme rows. First's separated chain-rule error is not by itself the bottleneck: pair-source mixing, actual physical first-positive and second-positive coefficient measurements, and fixed section mark transport are the missing data. The actual exact moving P cycle and formal P completion do not supply these raw measurements automatically.
+
+No score and no new physical coefficient. This gives a concrete quantitative target for using the existing actual finite source estimates without conflating the already small Ward remainder with the unproved coefficient matching.

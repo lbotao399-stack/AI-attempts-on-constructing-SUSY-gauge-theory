@@ -1,0 +1,13 @@
+N r b 14 8 0 partitions cartan max singlet_blocks adjoint_tests 11 4228 1434 7 7 dim rank(D*) rank(D) rank(pair) 46 36 10 46
+N r b 14 8 1 partitions cartan max singlet_blocks adjoint_tests 12 975 382 4 4 dim rank(D*) rank(D) rank(pair) 15 14 1 15
+N r b 14 8 2 partitions cartan max singlet_blocks adjoint_tests 5 16 16 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 14 8 3 partitions cartan max singlet_blocks adjoint_tests 1 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 16 10 0 partitions cartan max singlet_blocks adjoint_tests 11 686 424 3 3 dim rank(D*) rank(D) rank(pair) 8 7 1 8
+N r b 16 10 1 partitions cartan max singlet_blocks adjoint_tests 12 26 26 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 16 10 2 partitions cartan max singlet_blocks adjoint_tests 5 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 16 10 3 partitions cartan max singlet_blocks adjoint_tests 1 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 18 12 0 partitions cartan max singlet_blocks adjoint_tests 11 8 8 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 18 12 1 partitions cartan max singlet_blocks adjoint_tests 12 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 18 12 2 partitions cartan max singlet_blocks adjoint_tests 5 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 18 12 3 partitions cartan max singlet_blocks adjoint_tests 1 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+PASS exact full Hodge acyclicity of all high n=3 scalar roster grades
