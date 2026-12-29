@@ -89,6 +89,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_d01_local_integer_charge_bare_startup_dec29`](mass_gap_d01_local_integer_charge_bare_startup_dec29) | 4 | Actual integer-charge projection and strong bare failed-action mark |  |
 | [`n1/research/mass_gap_d01_localized_overlap_energy_20261229`](mass_gap_d01_localized_overlap_energy_20261229) | 16 | Localized overlap spinors and the six-slot sharp comparison |  |
 | [`n1/research/mass_gap_d01_low_mode_moment_20261229`](mass_gap_d01_low_mode_moment_20261229) | 6 | At exactly zero mass the sharp comparison reduces to one scalar moment |  |
+| [`n1/research/mass_gap_d01_massive_source_radius_20261229`](mass_gap_d01_massive_source_radius_20261229) | 3 | The all-degree radius of the currents and pairs survives the vanishing sea mass |  |
 | [`n1/research/mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29`](mass_gap_d01_mixed_distinct_probe_conditional_recursion_dec29) | 4 | Conditional original mixed distinct-probe recursion |  |
 | [`n1/research/mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29`](mass_gap_d01_mixed_geometry_unbalanced_power_ultrasoft_dec29) | 14 | Actual mixed lost-bulk geometry, strong flag action, power-ultrasoft and unbalanced native kernel source |  |
 | [`n1/research/mass_gap_d01_native_directional_loss_20261229`](mass_gap_d01_native_directional_loss_20261229) | 24 | Low modes missed by two stable observations |  |
@@ -163,7 +164,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_h1_borel_spectral_20261228`](mass_gap_h1_borel_spectral_20261228) | 32 | Actual finite-band Hilbert ultralimit and Borel joint spectrum |  |
 | [`n1/research/mass_gap_h1_compact_smooth_20261228`](mass_gap_h1_compact_smooth_20261228) | 6 | Xu-gap D3 actual compact time-average smooth domain and remote commutation |  |
 | [`n1/research/mass_gap_h1_complex_uniqueness_20261228`](mass_gap_h1_complex_uniqueness_20261228) | 15 | Xu-gap actual spectral complex semigroup and ordinary analytic uniqueness |  |
-| [`n1/research/mass_gap_h1_energy_pair_identification_20261229`](mass_gap_h1_energy_pair_identification_20261229) | 52 | Conditional finite Euclidean source registration of signed surface estimates |  |
+| [`n1/research/mass_gap_h1_energy_pair_identification_20261229`](mass_gap_h1_energy_pair_identification_20261229) | 52 | XuGap signed surface estimates from finite Euclidean word measurements |  |
 | [`n1/research/mass_gap_h1_eq18_20261228`](mass_gap_h1_eq18_20261228) | 11 | Xu-gap actual translated field, graded local roster and Eq. (18) |  |
 | [`n1/research/mass_gap_h1_formal_supplement_20261228`](mass_gap_h1_formal_supplement_20261228) | 7 | XuGap H1 actual-sector interface helpers in Lean |  |
 | [`n1/research/mass_gap_h1_graph_remote_20261228`](mass_gap_h1_graph_remote_20261228) | 13 | Xu-gap D3 actual closed graph effect and remote operator stability |  |
