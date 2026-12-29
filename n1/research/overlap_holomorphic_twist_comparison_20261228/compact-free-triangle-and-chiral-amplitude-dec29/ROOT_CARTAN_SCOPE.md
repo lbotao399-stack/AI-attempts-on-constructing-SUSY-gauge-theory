@@ -1,0 +1,3 @@
+# Root formal Cartan scope
+
+Root replay of both exact pinned scripts and exact split passed: formal W1=15/4 in the axis target; H contribution +4 corrected U1 contribution −1/4, other Cartan terms exactly zero. Unadjusted −7/2 plus 13/4 delta-cycle correction is essential. Alternate first-homotopy primitive V1 axis has only S K1−H(S,S,C). This does not provide actual physical U1 correction or marked local multiplication. In actual work, target those normalized source terms rather than treat free H alone as complete. Scripts depend on the prior exact benchmark in `../low-scalar-NP-normal-form-and-marked-Massey-dec29` (same-directory replay by copying the dependencies). No score.

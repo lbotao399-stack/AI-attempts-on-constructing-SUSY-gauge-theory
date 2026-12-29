@@ -1,0 +1,12 @@
+# Independent first-marked-product/homotopy reduction of the formal 15/4 benchmark (Dec29)
+
+The explicit primary m2 benchmark computed the full U(t) primitive and oriented W1=(15/4)X0 mod δ. A second algebraic route computes the same leading coefficient using only first marked product/homotopy and Q1 information for its candidate U1, then independently checks it against the full primary m2 primitive equation. This reduces the important target for a prospective actual geometric comparison, but does not assert actual unclosed product or associator exists.
+
+Let Q B=−2t C, Q S=0, Q Z=S², and choose K=P+tK1 with QK=S⋆C (δP=SC; K1 exact 6 monomials). Then Y=S⋆B+2tK is the prior corrected Y. Under the standard full chain associator homotopy identity QH(S,S,B)+H(S,S,QB)=S⋆(S⋆B)−(S⋆S)⋆B for even S,S (the actual physical extension of this identity is not established), use the product derivation and odd Z:
+ S⋆Y = Q[Z⋆B+H(S,S,B)] + 2t V,
+ V=S⋆K−Z⋆C−H(S,S,C).
+The V leading V0=SP−ZC is δ-exact in N8,h1,r4. First correction V1 uses only m1,H1,K1. Solve V1−Q1 Vprim0=δVprim1, allowing δ-closed adjustment to Vprim0; exact Q closure passes. Then candidate U1h=m1(Z,B)+H1(S,S,B)+2 Vprim0.
+
+Odd C orientation: LLC eq-A-28 bracket sign for three augmented insertions Aa1,Da2,b1b2B is (-1)^{2|A|+|D|}=(-1)^|D|, since auxiliaries a_i even, b_i odd. This cancels external (-1)^|D| in eq-ring-common-root-homotopy, so the raw normalized n0 triangle h generalizes the prior even sign with derivative-count parity only, no extra D-parity. Initial odd diagnostic with uncancelled extra sign failed exact V closure; corrected primary cancellation passes. U10 independent narrow parity ACCEPT; actual unclosed identity not sourced by this alone.
+
+Exact candidate U1h has 378 monomials and gives oriented W1h with signed Cartan axis ratio15/4. Crucially verify U1h against the independently computed literal primary m2 full primitive equation: exact U2h exists, and W1h−W1 is literally δ-exact in the full N10 basis. Thus the alternate leading coefficient is not assumed from unproved general identity; standalone checker replays earlier exact primary benchmark and verifies alternative using it. EXIT0. No actual first-positive physical chain product/homotopy or prefactor, but this identifies a smaller potential actual source target: first-positive product and n0 geometric marked homotopy with compatible chain identities, rather than all raw Q2/m2 coefficients.

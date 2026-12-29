@@ -1,0 +1,18 @@
+RU size 291
+U1 adjust,U2 183 105 coords {0: Fraction(-7, 960), 1: Fraction(-53, 1440), 4: Fraction(-13, 12), 2: Fraction(-11, 180)}
+full U primitive through all t, leading Massey candidate W size 942 axis ratio 15/4
+PASS exact Massey W1 = 15/4 X0 modulo delta, not just Cartan signal
+K1 size 6
+V0,V1,Vprim0,adj,Vprim1,U1h sizes 84 273 333 183 105 378
+first-homotopy-only W axis ratio 15/4
+PASS alternative first-homotopy U1 verified against primary m2 full U2; W1 classes equal 15/4 X0
+S U1 unadjusted -7/2
+S delta-closed adjustment 13/4
+minus ZY1 0
+m1(S,U0) 0
+minus m1(Z,Y0) 0
+minus H from 2h1 4
+minus H from h2 0
+corrected S U1 -1/4 marked H contribution 4
+alternate U1 axis comes entirely from 2 S Vprim0; V1 axis only S K1-HSSC
+PASS exact split 15/4=4-1/4; formal only, not actual corrected U or NP prefactor
