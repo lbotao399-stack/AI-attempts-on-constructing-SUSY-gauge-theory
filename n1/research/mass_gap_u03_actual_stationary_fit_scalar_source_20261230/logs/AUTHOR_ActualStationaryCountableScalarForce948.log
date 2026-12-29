@@ -1,0 +1,12 @@
+'XuGap.ActualStationaryCountableScalarForce948.marked_force_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCountableScalarForce948.marked_force_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCountableScalarForce948.marked_word_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCountableScalarForce948.countable_force_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

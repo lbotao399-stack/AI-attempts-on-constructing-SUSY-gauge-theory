@@ -1,0 +1,75 @@
+{
+  "scope": "Original (119.9)-(119.10) actual fixed-degree scalar occurrence force and native root budget, source-level primary gauge/predictor and generated stationary graph map; no U03 score",
+  "modules": [
+    {
+      "name": "ActualStationaryScalarForceOccurrence948",
+      "source": {
+        "path": "XuGap/ActualStationaryScalarForceOccurrence948.lean",
+        "size": 1821,
+        "sha256": "f20495170c322e415ceed3fc3fa767f5ff8c0f3dffe8460f2d1eecc2cecb997a"
+      },
+      "log": {
+        "path": "ActualStationaryScalarForceOccurrence948.log",
+        "size": 129,
+        "sha256": "82015b2e292a6f572fa852139b631be783162e068fa63224dbe5275e5572c593"
+      },
+      "ordinary_reports": 1
+    },
+    {
+      "name": "ActualStationaryCountableScalarForce948",
+      "source": {
+        "path": "XuGap/ActualStationaryCountableScalarForce948.lean",
+        "size": 4507,
+        "sha256": "e870e729ccabaa7cd6b914574c915dfb28be59103435fa1d5d0b800907a8d237"
+      },
+      "log": {
+        "path": "ActualStationaryCountableScalarForce948.log",
+        "size": 507,
+        "sha256": "21a87db11df1e52132d42d61e8b0c179a28b94cc98d3f894c0a5adac318c8436"
+      },
+      "ordinary_reports": 4
+    },
+    {
+      "name": "ActualStationaryForceReroot948",
+      "source": {
+        "path": "XuGap/ActualStationaryForceReroot948.lean",
+        "size": 4320,
+        "sha256": "74474e5f2075f06c86f3625f91f3e8ea9511880f3bf6d94523d11262f46ca7a1"
+      },
+      "log": {
+        "path": "ActualStationaryForceReroot948.log",
+        "size": 233,
+        "sha256": "ac8eb11512244425ce376972879b33c61266e1b820b60d30e144ab2973ea4704"
+      },
+      "ordinary_reports": 2
+    },
+    {
+      "name": "ActualStationaryForceNativeRoot948",
+      "source": {
+        "path": "XuGap/ActualStationaryForceNativeRoot948.lean",
+        "size": 2374,
+        "sha256": "dd70ea3702317d02456a43b1072074e952ba9884d07107f11b3e64b05e076336"
+      },
+      "log": {
+        "path": "ActualStationaryForceNativeRoot948.log",
+        "size": 358,
+        "sha256": "f2ea79f8a59aaa8f30bad68f0c0255f785988df010a2517d31f01c154181070b"
+      },
+      "ordinary_reports": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "path": "U03_actual_stationary_scalar_force_root_source.md",
+      "size": 13500,
+      "sha256": "6fe047ddd3c1af8fbad7eb183c5f32445ee3a7d2d05ee3492fc313d8765971c4"
+    },
+    {
+      "path": "U03_actual_stationary_generated_graph_jet_source.md",
+      "size": 11821,
+      "sha256": "9cdbebab2ee037d755efbc90910e0b8f2cfea4f790ae69d0af83e34981ef3ee8"
+    }
+  ],
+  "strict_command": "bash lean-audit/drafts/b7_group_author/run_fast.sh <module>",
+  "status": "4/10 strict, separate coordinate-root/second-response specializations pending; source notes peer ACCEPT at stated conditional scope"
+}

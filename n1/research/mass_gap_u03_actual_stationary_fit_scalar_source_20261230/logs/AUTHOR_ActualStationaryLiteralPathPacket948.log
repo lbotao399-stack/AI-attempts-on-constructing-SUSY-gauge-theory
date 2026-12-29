@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryLiteralPathPacket948.plus_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathPacket948.minus_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathPacket948.mul_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathPacket948.add_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathPacket948.neg_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathPacket948.full_graph_base' depends on axioms: [propext, Classical.choice, Quot.sound]

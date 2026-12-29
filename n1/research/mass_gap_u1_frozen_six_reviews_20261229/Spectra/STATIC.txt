@@ -1,0 +1,18 @@
+Tree 3ba56ce0e5ea3d41e99109b671833fb1422d6593 58 verified blobs
+Verifier 05d5524fec740b85e9db7ef1f236cea2fba475885397842b81591a4277fe2580
+Source lock 70794fb40f80929077a48d312fe1831f9fdd9ecf438b69c2a3f65f068567366b
+Lake manifest ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936
+Reachable 849 query sites 4469 local modules incl entry 38 indexed 247
+Local query counts [('XuGap.Sprint25', 37), ('XuGap.Sprint26', 116), ('XuGap.Sprint27', 94)]
+Local queried names {'theorem': 238, 'def': 9}
+25/SOURCES.tsv 20 records
+26/SOURCES.tsv 22 records
+27/SOURCES.tsv 45 records
+Band/SOURCES.tsv 33 records
+History/SOURCES.tsv 44 records
+Quartet/SOURCES.tsv 50 records
+Historical references compared at reviewed commit 214 rows 138 paths
+Different bytes at reviewed commit vs historical table {'n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md': 6, 'n1/milestones/ledger.json': 2}
+Reader, four-draw, graph endpoint and split scalar checks passed
+Review inventory 132 rows verified
+Review references within recorded ranges 124

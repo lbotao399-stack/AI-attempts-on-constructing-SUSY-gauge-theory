@@ -1,0 +1,72 @@
+{
+  "scope": "Actual physical forward-query and recursive all-branch query equality/weighted complete path source; no actual all-history generation or grade",
+  "modules": [
+    {
+      "module": "XuGap.ActualStationaryNativePhysicalStep948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativePhysicalStep948.lean",
+      "sha256": "519a9717b1cde7bb46c756ea6d731c6b44ba0f25f9574b1e560d1b1fc2a8d8f3",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativePhysicalStep948.log",
+      "report_sha256": "643c6f5ae4ffb43bf1c2f963875e1f9c1254333286bf3c8e92de6d4303135fb6",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryPathQueryRead948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryPathQueryRead948.lean",
+      "sha256": "f2f3b3ce3fc3fe5df6c90b8610b357b831b095c4eb99dfddaedaefef8881906e",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryPathQueryRead948.log",
+      "report_sha256": "791ca9e77b07f1c40e64933ab3a2b957096333eccf290223ec18235a51aa5ae0",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryNativePhysicalPath948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativePhysicalPath948.lean",
+      "sha256": "8f87b9992e9f59a6f511aa10aaa7935f03504de0bee5d452044ddb83f73556ad",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativePhysicalPath948.log",
+      "report_sha256": "db8301b0542ddfb3f5ed2127141278be0b61fc111a258b89a7c8085a8cda9ad2",
+      "ordinary_reports": 3
+    },
+    {
+      "module": "XuGap.ActualStationaryNativePhysicalQueries948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativePhysicalQueries948.lean",
+      "sha256": "82e599eac5535938d8897e1df0b3d94ff799fff66f0bb1c8523c3d02b97d5a4d",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativePhysicalQueries948.log",
+      "report_sha256": "e3350ef9b81876eae918e52b62995ee1e9a7962db80902307611a84216c23630",
+      "ordinary_reports": 4
+    },
+    {
+      "module": "XuGap.ActualStationaryCompleteCompareWeight948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryCompleteCompareWeight948.lean",
+      "sha256": "cb4f4a00ffc8e553477ea9cfe7d8bf14acbea4f2cbf08a517312fa68973e7d52",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryCompleteCompareWeight948.log",
+      "report_sha256": "daa03b415349da017a5d7ec5818ef6da6d73e6997052b3351aacf61f5203a4b6",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryRecursiveQueries948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRecursiveQueries948.lean",
+      "sha256": "61a9f205d8a4c57290bcb7c98e5eba733db995b27d6ca2f2487b09f068737646",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryRecursiveQueries948.log",
+      "report_sha256": "56abda7ad2f61535cc9dfdc8651616728cf8c3bf85b196d9860cdce2b9ab1058",
+      "ordinary_reports": 3
+    },
+    {
+      "module": "XuGap.ActualStationaryBranchQueries948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryBranchQueries948.lean",
+      "sha256": "9807851a190d7978dd215441db21d7c3d5ca9e0d12035f0ffbdaf23972c45310",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryBranchQueries948.log",
+      "report_sha256": "4ab8ab18033b9a9e72d2039ddc0213d6d939287a041c9f8430176bbefc872a4c",
+      "ordinary_reports": 6
+    }
+  ],
+  "ordinary_reports": 21,
+  "notes": [
+    {
+      "name": "U03_actual_native_forward_query_source.md",
+      "sha256": "5656d55b46eb96610a300642d650ad333cd2b2267b67a81f2b87f9452d122285"
+    },
+    {
+      "name": "U03_actual_recursive_held_query_closure.md",
+      "sha256": "ec5e3b9f3ab077a046a7dd66e947bf28b9278b10462e3d51006054b4f36d1dbf"
+    }
+  ]
+}

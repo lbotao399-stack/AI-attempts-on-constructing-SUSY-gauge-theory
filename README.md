@@ -6,16 +6,18 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 ## Status
 
-[Milestone map 1.39.0](n1/milestones/README.md) · 2026-12-29 · 75 milestones · 103 atomic gates · [Assessment PR #1606](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1606)
+[Milestone map 1.40.0](n1/milestones/README.md) · 2026-12-29 · 75 milestones · 103 atomic gates · [Assessment PR #1634](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1634)
 
 | Route | Status | Score / 100 | Gates complete | Points from complete gates | Partial credit |
 |---|---|---:|---:|---:|---:|
-| **Adjoint overlap** | Active parallel | **99.60** | 102/103 | 98.40 | 1.20 |
+| **Adjoint overlap** | Active parallel | **100.00** | 103/103 | 100.00 | 0.00 |
 | **Wilson–Majorana** | Active core | **72.70** | 61/103 | 45.68 | 27.02 |
 | [Native four-corner](archive/dormant_routes/native_25_26) | Archived | 37.80 | 25/103 | 26.00 | 11.80 |
 | [Native original](archive/dormant_routes/native_25_26) | Archived | 39.80 | 24/103 | 25.00 | 14.80 |
 
-**Adjoint overlap** has one remaining gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), on low-spectrum propagation in the opposite-Weyl sector. It earns ¾ of 1.60 points. The other 102 gates contribute 98.40 points, giving **98.40 + 1.20 = 99.60**. The construction remains open.
+**What the 100 means.** Every listed proof obligation on the adjoint overlap route has a written argument that AI review has accepted. Those arguments are conditional on the inputs they cite, including the November 2026 manuscript. It is not a refereed or fully formalized proof that the theory has been constructed.
+
+The last gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), was completed on a sequence of positive gluino masses that tend to zero. The sharp comparison at exactly zero mass is not proved. The subtraction on this sequence depends on the mass; a reader who does not accept that would keep the gate at ¾ and the score at 99.60. The score includes no mass gap; that is tracked separately. [Decision and its limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1628#issuecomment-8190365586).
 
 Each route is scored separately. Scores measure weighted proof obligations under the project's internal review criteria. They do not estimate the work remaining or certify a full formal proof.
 
@@ -55,6 +57,16 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 2. **C14–C18 multiscale gauge–fermion RG:** adapt the November gauge–fermion RG induction (generated fermion interactions, signed Pfaffian normalization with zero-mode saturation, source insertions, and uniform bounds) onto one adjoint Majorana field, building on the October pure Yang–Mills base ([#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), [#85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/85), [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123)).
 3. **D / E continuum limit, positivity, and Ginsparg–Wilson Majorana assessment:** evaluate the November chiral overlap/refinement-phase and auxiliary positive-comparison machinery for continuum/volume limits and graded observables, and assess whether an anomaly-compatible discrete-chiral Ginsparg–Wilson Majorana regulator can forbid additive mass renormalization.
 4. **Foundational Lean 4 formalization (`lean/`):** kernel-check the algebraic, spinor/Pfaffian, Hilbert-space, and RG-step foundations in [`lean/`](lean/README.md) (`PR #267`).
+
+## Related repositories
+
+Look here before starting a calculation, and link the existing result instead of repeating it.
+
+| Repository | Question it answers | Where to look |
+|---|---|---|
+| [quantum-lifts-results](https://github.com/lbotao399-stack/quantum-lifts-results) | which BPS classes of $\mathcal N=4$ super Yang–Mills pair up, at which order and rank | [differentials and ranks by gauge group](https://github.com/lbotao399-stack/quantum-lifts-results/blob/main/guide/README.md), [every calculation](https://github.com/lbotao399-stack/quantum-lifts-results/blob/main/algorithms/README.md), [instantons](https://github.com/lbotao399-stack/quantum-lifts-results/blob/main/nonperturbative-lift/README.md) |
+| [holomorphic-topological-feynman-diagrams](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams) | the value of a graph kernel, in any dimension | [result index](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/main/catalogue/results.tsv), [open problems](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/main/catalogue/open_problems.tsv), [four-dimensional BPS kernels](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/main/subject/physics/bps/BPS.md), [loop bound for multi-gravitons](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/main/subject/physics/gravitons/README.md) |
+| [holomorphic-twist-quantization](https://github.com/lbotao399-stack/holomorphic-twist-quantization) | whether a twisted result holds for the physical supercharge, and with which normalization | [one-loop charge for general $\mathcal N=1$ matter](https://github.com/lbotao399-stack/holomorphic-twist-quantization/blob/main/stage26/chiral/README.md), [scheme changes and the Konishi normalization](https://github.com/lbotao399-stack/holomorphic-twist-quantization/blob/main/stage27/README.md), [superconformal generators at one loop](https://github.com/lbotao399-stack/holomorphic-twist-quantization/blob/main/n4/README.md) |
 
 ## Reproduce
 

@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryScalarForceOccurrence948.marked_force_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

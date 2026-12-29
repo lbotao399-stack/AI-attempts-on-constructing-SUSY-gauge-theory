@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryForceNativeRoot948.root_lift_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceNativeRoot948.native_root_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceNativeRoot948.native_force_rooted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

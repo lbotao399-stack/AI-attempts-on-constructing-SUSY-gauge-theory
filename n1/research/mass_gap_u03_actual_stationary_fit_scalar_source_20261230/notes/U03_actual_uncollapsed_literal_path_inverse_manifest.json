@@ -1,0 +1,64 @@
+{
+  "scope": "Actual countable decorated-word source, physical rectangular graph padded exact, actual full-read/path degree-zero Neumann inverse and uncollapsed original Taylor packet through same actual Gram read. First unpaid original primitive residual roster and actual stationary complete all-stage generated source. No score.",
+  "base_manifest_sha256": "dda38e82b724cf39ca64965da98f4de0d6efccbe6c3edfa3ec695c3e4e7d480c",
+  "source_note_sha256": "6a3a7b9efd1ae47446873f4041a822ec35b0c312a42a1ea4029be9dec9945369",
+  "modules": [
+    {
+      "module": "ActualStationaryCountableDecoratedDifference948",
+      "source_sha256": "b26a5fcd04e1b74bdf12ea2a84abcd8e7aac3b15d12e52684b46f161494eba90",
+      "reports": 4,
+      "observed_exit": 0,
+      "verification": "strict read-only Lean stdout; no fresh disk log"
+    },
+    {
+      "module": "ActualStationaryRectangularGraphRegister948",
+      "source_sha256": "472338bec82e9eec411c3541367a5fdcb6c7ba4dbdba6dc5c3e3c50957bb2d55",
+      "reports": 6,
+      "observed_exit": 0,
+      "verification": "strict read-only Lean stdout; no fresh disk log"
+    },
+    {
+      "module": "ActualStationaryUncollapsedInverseRoster948",
+      "source_sha256": "546fb334e44436ab2090072e15d9fef98aefd7152d4de8d9aeeb6738d08ea76c",
+      "reports": 4,
+      "observed_exit": 0,
+      "log_sha256": "fd4c31d9e3b6fa26fde65d7c6075cc0d46e5eb383851452e18c6a7e51d4a7905"
+    },
+    {
+      "module": "ActualStationaryLiteralPathFamily948",
+      "source_sha256": "b1c75b03812efc0cb0ebf81ff3690722cd51f416f8f37d4a552097914d7f38ae",
+      "reports": 1,
+      "observed_exit": 0,
+      "log_sha256": "3e6161c014179062e3b72efca0b9fe746e4ea747e10f6dd7babf595d257089af"
+    },
+    {
+      "module": "ActualStationaryLiteralPathNeumann948",
+      "source_sha256": "8430b6930bbaba6b3eb292a62350726854c1e28264c1595abaa197f012c9e15f",
+      "reports": 5,
+      "observed_exit": 0,
+      "log_sha256": "c3471b4943125893a8cbfb150c3a58ad5a2a17aefee6e2e65a50c645018baafd"
+    },
+    {
+      "module": "ActualStationaryLiteralPathInverseRead948",
+      "source_sha256": "a502479511fb2c9963a3cc21213f9e201e6e92f40702dc6e2023c9bf7717720f",
+      "reports": 5,
+      "observed_exit": 0,
+      "log_sha256": "a32a09f68b7135f315ba0ee5dd7c97aab4909971114d0fb6647800dbb38bc4df"
+    },
+    {
+      "module": "ActualStationaryLiteralPathPacket948",
+      "source_sha256": "5080f3a42f0b411d4a3f46f6d0e75f3e71d40c602b2dff42fcf5ec9c69b63d43",
+      "reports": 6,
+      "observed_exit": 0,
+      "log_sha256": "e3eedb5bb80acb202fcaa74061f5d4d4ac06f8ab6802ddfef6bb4e5829b4a632"
+    },
+    {
+      "module": "ActualStationaryLiteralPathInversePacket948",
+      "source_sha256": "102ef5b0dcea2458f0712eea80a1b14179626598c4a53cf40b09387c6064b6d6",
+      "reports": 5,
+      "observed_exit": 0,
+      "verification": "strict read-only Lean stdout; no fresh disk log"
+    }
+  ],
+  "total_reports": 36
+}

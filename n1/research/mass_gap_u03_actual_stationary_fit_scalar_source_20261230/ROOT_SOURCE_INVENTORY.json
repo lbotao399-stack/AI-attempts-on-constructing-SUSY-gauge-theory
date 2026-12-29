@@ -1,0 +1,1589 @@
+{
+  "baseline": "c1a25f45a8171aa6b684b414a522be67e27e27d5",
+  "files": {
+    "notes/U03-851-original-Step5-wave-scalar-gauge-actual-reset-dec30.md": {
+      "sha256": "0078c92b780229bf5f29841fb911404675b8aa00983cc2fb2447edba59c8748b",
+      "git_blob": "8c6ef1ec0e81c406c28bf6a4271f9d62bd1d0318",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-complex-trial-wave-two-variable-normalization-source-dec30.md": {
+      "sha256": "255914b4e6f80902a7e33e208b7c17387c68c3ed061e6baeab469ef14e0144ee",
+      "git_blob": "02c8ed69d2942debbf814568a451631218b8c2ae",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-Common-same-bare-fit-and-physical-ratio-receiver-dec30.md": {
+      "sha256": "9e2795f8ed304453d48f040b453306f79a0014fc9d81397bd0a341029b5a9db5",
+      "git_blob": "33e2fd694afe6c33771a2c151919519245c2f621",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-Tangent-one-pole-common-cut-response-dec30.md": {
+      "sha256": "06b02ba0f227cf2c7fe0359116d19663ed3fa5307a23454c4f1599a00f3b21b0",
+      "git_blob": "aa7a3c15f453ed8c1f6d46df9d35f5c7a0a0c854",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-fixed-level-fitted-physical-density-transfer-dec30.md": {
+      "sha256": "5ed470ec5ffbcc80a886f725be9e7954999c9ef4986fe557fc39a2975cf3891c",
+      "git_blob": "e43159e32bda963697acce77ccbc7207613e35af",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-actual-same-bare-unmarked-fit-normalization-source-receipt-dec30.md": {
+      "sha256": "9abb9fc3d56c09fd6f8474001adff5279cda492d2d124c6397c2159ffec49356",
+      "git_blob": "a8f0cce6b647e77f57185eedb50b99fcf25e9b65",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-variable-all-scale-scalar-normalization-short-cost-dec30.md": {
+      "sha256": "5fd01919aff2603dd610237ab0e338e59aa04f4505837e9bdc68c7f63fd29add",
+      "git_blob": "8ba7e5c60857690add89df445b445e00deb885ec",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-variable-all-scale-compensated-upper-addendum-dec30.md": {
+      "sha256": "104a1c7907b29fb0d39697f1dedb8304ba03be908670eb285664b76e1bcc0879",
+      "git_blob": "d5e910a26b60bfdd05463dab1b1e9de6c2c618b2",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-occupied-F0-sharp-no-old-cap-dec30.md": {
+      "sha256": "a12d46e21fcc2def158f4fc34f34c1f0d02e7e38343eb2cdfbad7516f8bd68cd",
+      "git_blob": "327fd48009449ae00aee75e86e65683f315cd701",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-original-Stationary5-matter-two-phase-mesh-endpoint-source-dec30.md": {
+      "sha256": "eb04ef6e298973fe771314f03b9af3620169f747bcda922f335d4d2295385a51",
+      "git_blob": "9aae436736a841db9e0533a6be6eb1956ff0337b",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-matter-two-phase-and-physical-pair-exact-check-dec30.py": {
+      "sha256": "cd8cdd9760ac426a3bf5836c51886de6419f7b16066e3187421feb6028f9fa6f",
+      "git_blob": "cb500c37c3e688be1ebc94c05c02a7c60fe57cfa",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-matter-two-phase-and-physical-pair-exact-check-dec30.out": {
+      "sha256": "4b06cbbcfe4b89b485de879d797cbcbbad391076d1827634717b0e68e1a55818",
+      "git_blob": "d200230aa5e1883f08a8a38c8747e6c81edbfdc4",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-frozen-half-to-three-quarter-criterion-source-audit-dec30.md": {
+      "sha256": "3b02c2bf8111014091f34040844dae4fd826cccb1cbcf859c538b181a2af5a06",
+      "git_blob": "45a6a21e019f188a99ea04ed65b3ba2fa16ac8ea",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-frozen-criterion-final-center-and-peer-addendum-dec30.md": {
+      "sha256": "17db4646c2c1e26cf9a2c5f7641da05775196879afb8d19ab3d1a9709f87a256",
+      "git_blob": "14e2596cd497b8ea9b85af0b6d57a1c793fd93ae",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-851-frozen-source-packet.manifest": {
+      "sha256": "8030e4b8ca06f5f57c233ba68a0daf50c9a18cfc6c258ebf7120c1ce9024a13b",
+      "git_blob": "8f44aa991dd69a6182f64b57f37e8fccd5b2b7d5",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-B7-independent-frozen-three-quarter-review-dec30.md": {
+      "sha256": "47b8221958f1d0c9e1a77b03dc042b324aa78d3e94671f8c9fa588a46cbf6a9d",
+      "git_blob": "60e42090c83ed987d9c8ddbf01474cad0e1187f4",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03-independent-U13-final-frozen-partial-criterion-receipt-dec30.md": {
+      "sha256": "1a3e5c749c53fe401a75c91427d945b65993373216e6b7e324c2fc29f11484b4",
+      "git_blob": "47578fdc34e314ad097acc00f0a375c5740a6e07",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Wilson-cumulative-metric-Psi-row-source-dec30.md": {
+      "sha256": "fad09ca00fb655892c697d7fada2424cceba5bc3f86265f8f684c6658e488794",
+      "git_blob": "7e3d98661fbd6e58ed796c906d9b1ee84e42832d",
+      "already_main": [
+        "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/notes/U13-original-Wilson-cumulative-metric-Psi-row-source-dec30.md"
+      ],
+      "archived_here": true
+    },
+    "notes/U13-original-flat-stationarity-alias-tree-source-dec30.md": {
+      "sha256": "2ed3b3dfe8f8de86fde89e86a672f449c6f144dbb7b2016cd5336bffe3876011",
+      "git_blob": "8d3dedbb97a53ddad6bbf534ef2e8e906deb7961",
+      "already_main": [
+        "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/U13-original-flat-stationarity-alias-tree-source-dec30.md"
+      ],
+      "archived_here": true
+    },
+    "notes/U13-original-positive-complete-two-three-form-row-source-dec30.md": {
+      "sha256": "aa9fd69335e5fb1864d088821748a5748c5a21a34a6bd2cba9123f8be4096067",
+      "git_blob": "3b97a20ccc35735939ea09084a2bb249c4a24f3f",
+      "already_main": [
+        "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/notes/U13-original-positive-complete-two-three-form-row-source-dec30.md"
+      ],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem8-1-actual-rooted-predictor-cochain-linear-stationary-source-dec30.md": {
+      "sha256": "5a52b1f02a2fb84237a4a7758b788dbe3b47b324e8cc4446a402f1cecb10bed2",
+      "git_blob": "00080abef9c3db3d83a4f31e870ef7dc06ec76d7",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem9-1-actual-frame-joint-weighted-gap-vertex-dec30.md": {
+      "sha256": "6b81c95a6c7cac2d9c4a1bb4267efcd7b81bb3b7fc8cee9b23d7f1590b1b2078",
+      "git_blob": "8c263b3c827612cc147f7750a92d39e36c1c128e",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem9-1-actual-gauge-classical-curvature-radius-dec30.md": {
+      "sha256": "f631d6769dd5bf38ea38dce586cc30bdf2973f3f59a479bf8a492adb53edae01",
+      "git_blob": "2844e547dd8dd2c5648900cadcef62e776b91b18",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem9-1-actual-gauge-loop-finite-mesh-normalization-dec30.md": {
+      "sha256": "ea2d22cb410b76af4e4aeed33387d666f2fbe753f8a6cffa7e175ed39d744d8f",
+      "git_blob": "9e635252162f3853106d53c2691248799508d3e4",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem9-1-actual-gauge-annulus-kinetic-coefficient-dec30.md": {
+      "sha256": "f4ff41f65910345ad280224b680366eee4f1d28277b2ad5b0ca0739bb7c4e147",
+      "git_blob": "c964326ab0d0055abdeb48c378b159813c5074d3",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Lemma14-1-actual-gauge-two-cumulant-stationary-comparison-dec30.md": {
+      "sha256": "3c1ce81531eb334912e84cdf429c160a54b6725b73ef2e11bee3bd15efc0a0fd",
+      "git_blob": "067b0fd1a6a0737acd35333422589edcd2675254",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Step6-gauge-curvature-elimination-actual-root-remainder-dec30.md": {
+      "sha256": "cb928dd953392c82e2f28b0348153251802f09f105fdb93ddd5f9b62790d50a3",
+      "git_blob": "02fdf4c9d588069ea1f640bc9b157358c7ec0f8c",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Theorem9-6-actual-common-kappa-history-derivative-dec30.md": {
+      "sha256": "ee73b1b2edcffac7d4082630995b0aa9c1c4af638796ac2a8f541db89c4c8ee9",
+      "git_blob": "bf15c3eb4294633b60e469806650ae553b687308",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/u10-actual-occupied-stationary-graph-derivative-end-binding-dec30.md": {
+      "sha256": "a3d8c58adf00d1b939ccb79b9b456071cb3bcdfac6cdde8ed11b6fc570f4ebbd",
+      "git_blob": "e45b662c6e52f528c182bf3f0308cdb1b82f3f49",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/u10-actual-November-9-12-minimizing-frame-analytic-branch-dec30.md": {
+      "sha256": "a897c251bca764c82ffcfd3d28225203e818d26b74b1ec0918abe74a842294eb",
+      "git_blob": "e99fdb5e3bd5e830891e3ee83b132b99f60f04ca",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/u10-actual-WindowStep-gauge-flat-covariance-dec29.md": {
+      "sha256": "71d201a84024a405dcd8eec98ab54a925f207e04eb3e1a40d9390ac447f277ef",
+      "git_blob": "b02f4e7aa16767af6f44b519dc88f9a28ceeceab",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/covariance_SOURCE.md"
+      ],
+      "archived_here": true
+    },
+    "notes/U13-original-Stationary6-actual-gauge-common-cut-determinant-endpoint-telescope-dec30.md": {
+      "sha256": "97bb8dd029a57b28ba98d63004248cc83a8dab8c9ce018c2534663a73d6c28f4",
+      "git_blob": "d6c193dc4af2a5b29b3b2b29bc0d9b15e4c0d25b",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U13-original-Stationary5-actual-four-AP-matter-screening-endpoint-telescope-dec30.md": {
+      "sha256": "2e85ff987c4720325cb481b738f979be902c03d0b78070015c4f0557fd6e2a7c",
+      "git_blob": "bf7157031d689883886228847b7388bd70f06e57",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_stationary_generated_graph_jet_source.md": {
+      "sha256": "9cdbebab2ee037d755efbc90910e0b8f2cfea4f790ae69d0af83e34981ef3ee8",
+      "git_blob": "1c864f00af71c5b2fca4a91ce2cd2bc358b70be0",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_stationary_scalar_force_root_source.md": {
+      "sha256": "6fe047ddd3c1af8fbad7eb183c5f32445ee3a7d2d05ee3492fc313d8765971c4",
+      "git_blob": "0a70762f80bdb2bbc3102d7858a7c3c3ecaf69be",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_single_box_open_end_inherited_source.md": {
+      "sha256": "6d26c6fe959f16a2d8444717b9e9a0f19428c6b9c7ad2c2ce3df446b48dbed9f",
+      "git_blob": "0538fded4ee0b54a99de1d280216ee230e7b771a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_rectangular_scalar_offset_erratum.md": {
+      "sha256": "fe0a757224baef85cfbc47472ad63950c0052fde26d01e3cbf6cf6205e02722f",
+      "git_blob": "85762ed723635d2227e414937e1c49dc57b27f53",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_entropy_normalized_scalar_source.md": {
+      "sha256": "3359312bed7bd58d2b52ed3f2e42c4a7ae4125a6b35c5b9c55ef167088d0cdf5",
+      "git_blob": "90c99eaab88cfdf0d7923a44ec4297efc653b16c",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_force_root_jets_manifest.json": {
+      "sha256": "53ba030bd080bff7c10c3173e56dc1d2388b947ef6903576f8d5d86bcf36da20",
+      "git_blob": "5b33eae2d676cad670131bb21e154f99fdec6c0c",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/U03_actual_force_root_jets_manifest.json"
+      ],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryForceChain948.lean": {
+      "sha256": "18bcb8793dcc2aaabcbdd4c76bf006352e723e92fc448287d5e55ec19e354403",
+      "git_blob": "9104ee4b51ae2d3c19a3c878b0c8e39b5e10ffab",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryForceChain948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryForceChain948.log": {
+      "sha256": "3e6a5c8e7bdcd944dbdfd21a3e524a739e9fa3c81b100b11eb074493a217c497",
+      "git_blob": "554a684c499deb3d202f7183ed84ec75576c7a2e",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryForceChain948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryForceSecondChain948.lean": {
+      "sha256": "c98ab31ea881383d3e4fdade40fa85aa25a4499658e0987f00fef906b652137f",
+      "git_blob": "7a6e814be687fef30bb8a06b3c0e20d43c8646ef",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryForceSecondChain948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryForceSecondChain948.log": {
+      "sha256": "24c509bd437402df61e06f690c0307c87a704317e0a9e214da932c4bedfc1f5d",
+      "git_blob": "d65fc5d9665eb46e6118ae2701672b629ba85333",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryForceSecondChain948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryRealBranchSmooth948.lean": {
+      "sha256": "51476564b61f4b2df46f024e31d23789099467514ae5f985f465a8e861cac798",
+      "git_blob": "30d9e1402e2821f5bd7f0113074374096add05f6",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryRealBranchSmooth948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryRealBranchSmooth948.log": {
+      "sha256": "40478a8ccdc09dfd531e406c2ecf2fe92b780ce965fde815a255071bda404cbf",
+      "git_blob": "f475e75f71c1ec7c392e6d8387c8b45278d9fa30",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryRealBranchSmooth948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryRealBranchJets948.lean": {
+      "sha256": "7af4481d7adc6da67b3e9a49d9aacd540eb83fe1ab92bbc9db16b3f124d136ae",
+      "git_blob": "380452c74b6e36b5bb6e71a720bef6ea04e06d35",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryRealBranchJets948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryRealBranchJets948.log": {
+      "sha256": "e7ad0515e65117e68b078d84720cd5501b1af3ea220b8716bc55a462666eedab",
+      "git_blob": "fa09fb0a8119d7179e93e7aa94f9b1ed0012ab44",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryRealBranchJets948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryForceHessianChain948.lean": {
+      "sha256": "51ccb344292a158a3c4c704b81c63de5c49635f5aacec3fe33f96704238154b4",
+      "git_blob": "eecdf5394eb651636878cd14efb02f7e2264d949",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryForceHessianChain948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryForceHessianChain948.log": {
+      "sha256": "e208e26d638f89b53ec4d5f2364cafda08eea83e24e76b9faf6a75aac0acc528",
+      "git_blob": "28a1ac26cebe855d5017270b364f2cb00c5fb3d2",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryForceHessianChain948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryForceRootJets948.lean": {
+      "sha256": "d30c4d3bc61a32157c4bde6df63a6a2516cc4354e0305cc286ed471693730bc4",
+      "git_blob": "04b40751da94d66157031f972ded9a0581558677",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryForceRootJets948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryForceRootJets948.log": {
+      "sha256": "a35abee40ef34ec1193595e3f0d69bb950f2f542e50f6736994c3bb8be11b61b",
+      "git_blob": "5bbadd62fdc788a0ab198fe21cae2382b26255ab",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryForceRootJets948.txt"
+      ],
+      "archived_here": false
+    },
+    "notes/U03_actual_scalar_force_root_jet_manifest.json": {
+      "sha256": "5bb87a552466bdd2b05be2d4ba1ff2811dc0d58e0f7d2a791474fe397b644c7a",
+      "git_blob": "fb90df4c79d5ca69cde14bc5b46ac1fc8492fc1a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryScalarForceOccurrence948.lean": {
+      "sha256": "f20495170c322e415ceed3fc3fa767f5ff8c0f3dffe8460f2d1eecc2cecb997a",
+      "git_blob": "286f6b1c72df99ef6c22e4fb15b1bcb32e42af41",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryScalarForceOccurrence948.log": {
+      "sha256": "82015b2e292a6f572fa852139b631be783162e068fa63224dbe5275e5572c593",
+      "git_blob": "8d2018b56765e2c8dc03f762dbbb4ec7fa127f36",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryCountableScalarForce948.lean": {
+      "sha256": "e870e729ccabaa7cd6b914574c915dfb28be59103435fa1d5d0b800907a8d237",
+      "git_blob": "b7b0c389591d9c090ba71b329c3d5b2507eb7f63",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryCountableScalarForce948.log": {
+      "sha256": "21a87db11df1e52132d42d61e8b0c179a28b94cc98d3f894c0a5adac318c8436",
+      "git_blob": "9459c4b72be77cf9762d37da5e630ffe684dec53",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryForceReroot948.lean": {
+      "sha256": "74474e5f2075f06c86f3625f91f3e8ea9511880f3bf6d94523d11262f46ca7a1",
+      "git_blob": "97f3c8a3d43156e6ea24f57f457eaf6bb9d8fd68",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryForceReroot948.log": {
+      "sha256": "ac8eb11512244425ce376972879b33c61266e1b820b60d30e144ab2973ea4704",
+      "git_blob": "aa89cea60bc8087233c2e82fb04fb09a56b49b13",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryForceNativeRoot948.lean": {
+      "sha256": "dd70ea3702317d02456a43b1072074e952ba9884d07107f11b3e64b05e076336",
+      "git_blob": "38275d3760dd2051fe6f6e719791d558a2641ed2",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryForceNativeRoot948.log": {
+      "sha256": "f2ea79f8a59aaa8f30bad68f0c0255f785988df010a2517d31f01c154181070b",
+      "git_blob": "a7ff1210a0bb361e7820cd157206af0397da7fa7",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_single_box_open_end_inherited_source_manifest.json": {
+      "sha256": "193e20f33982330bd378b31ccc53d48f90eac7b841c8517426f4f50dd451a2ca",
+      "git_blob": "016362716c651994cd0a69373a49dab9f728f156",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationarySingleBoxAlias948.lean": {
+      "sha256": "9941d8c7f964f96f2d8bddaef6d60ce1d0c6dfa81a878454529032dcf288bd55",
+      "git_blob": "f7a38cec4447ec48592f49d19de25ac7f3fa39a0",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationarySingleBoxAlias948.log": {
+      "sha256": "f8da5a000360ebb994e0d60f743bd61fc46b49dbae9853cde585370670ab798b",
+      "git_blob": "56e4d8a3f69172b139c12a53e092d2fcb7cbb992",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationarySingleBoxEndMass948.lean": {
+      "sha256": "ae7bf7ccb6e0a03bf3e44460ae45848577cf95d9142639353fcff3cdef9949cb",
+      "git_blob": "8d1f49b2243937aa7ee26d5bd3b8a288a8c09c0a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationarySingleBoxEndMass948.log": {
+      "sha256": "4a15f522e0a79bcaff2e065fef818148c3b3525df3f1ae1c649dc52807064d3a",
+      "git_blob": "33e753039303a88fda2de6f4053d57f086b3ebd2",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_actual_complete_native_held_query_manifest.json": {
+      "sha256": "b9f050c60eb05f0ec855664c99749df030ce08812575ef4cc5d3be56269ac2a3",
+      "git_blob": "06dfb8c6d58f460cc958760015531fb1cdf4a6be",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryNativePhysicalStep948.lean": {
+      "sha256": "519a9717b1cde7bb46c756ea6d731c6b44ba0f25f9574b1e560d1b1fc2a8d8f3",
+      "git_blob": "19001fc2d6b37fe0cc50b86ab668bbd7fbf7f48a",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryNativePhysicalStep948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryNativePhysicalStep948.log": {
+      "sha256": "643c6f5ae4ffb43bf1c2f963875e1f9c1254333286bf3c8e92de6d4303135fb6",
+      "git_blob": "23447f1a6e2fb7f296759dafb23d3260a86bc024",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryNativePhysicalStep948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryPathQueryRead948.lean": {
+      "sha256": "f2f3b3ce3fc3fe5df6c90b8610b357b831b095c4eb99dfddaedaefef8881906e",
+      "git_blob": "5ef0fecc07a8622fcc2bdaff996c4c8930e8f895",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryPathQueryRead948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryPathQueryRead948.log": {
+      "sha256": "791ca9e77b07f1c40e64933ab3a2b957096333eccf290223ec18235a51aa5ae0",
+      "git_blob": "0c6b1c5133fd9884d4e9b41ad6c2e82fa5931944",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryPathQueryRead948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryNativePhysicalPath948.lean": {
+      "sha256": "8f87b9992e9f59a6f511aa10aaa7935f03504de0bee5d452044ddb83f73556ad",
+      "git_blob": "941a3ed01887205c185a9817957e5c78cb07ffeb",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryNativePhysicalPath948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryNativePhysicalPath948.log": {
+      "sha256": "db8301b0542ddfb3f5ed2127141278be0b61fc111a258b89a7c8085a8cda9ad2",
+      "git_blob": "9364ed9ad7fb87d3494c904e8b2ea1f6783e2d59",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryNativePhysicalPath948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryNativePhysicalQueries948.lean": {
+      "sha256": "82e599eac5535938d8897e1df0b3d94ff799fff66f0bb1c8523c3d02b97d5a4d",
+      "git_blob": "b0735cdadfb29b4fb430e792da8891a8734b0177",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryNativePhysicalQueries948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryNativePhysicalQueries948.log": {
+      "sha256": "e3350ef9b81876eae918e52b62995ee1e9a7962db80902307611a84216c23630",
+      "git_blob": "e60f7bae372a77241489f1080ee92909bcde69c5",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryNativePhysicalQueries948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteCompareWeight948.lean": {
+      "sha256": "cb4f4a00ffc8e553477ea9cfe7d8bf14acbea4f2cbf08a517312fa68973e7d52",
+      "git_blob": "7487c37ad20687228b3b2c43aa2c8c259db401f7",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryCompleteCompareWeight948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteCompareWeight948.log": {
+      "sha256": "daa03b415349da017a5d7ec5818ef6da6d73e6997052b3351aacf61f5203a4b6",
+      "git_blob": "a6f21304394418eb3778a7b1def44b14de958e38",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryCompleteCompareWeight948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryRecursiveQueries948.lean": {
+      "sha256": "61a9f205d8a4c57290bcb7c98e5eba733db995b27d6ca2f2487b09f068737646",
+      "git_blob": "136553596a954e509be3fdfbdcaa7ce4717d187a",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryRecursiveQueries948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryRecursiveQueries948.log": {
+      "sha256": "56abda7ad2f61535cc9dfdc8651616728cf8c3bf85b196d9860cdce2b9ab1058",
+      "git_blob": "cc8ef6465f79176d06459b998acbad1a42083003",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryRecursiveQueries948.log"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryBranchQueries948.lean": {
+      "sha256": "9807851a190d7978dd215441db21d7c3d5ca9e0d12035f0ffbdaf23972c45310",
+      "git_blob": "2a49f56f9b0978cea8bd29dacea69dd499293238",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryBranchQueries948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryBranchQueries948.log": {
+      "sha256": "4ab8ab18033b9a9e72d2039ddc0213d6d939287a041c9f8430176bbefc872a4c",
+      "git_blob": "c26da6f8731b14d5b2a7084e790c19e1e4960060",
+      "already_main": [
+        "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/replay_logs/root-ActualStationaryBranchQueries948.log"
+      ],
+      "archived_here": false
+    },
+    "notes/U03_actual_variable_rate_original_physical_native_band_manifest.json": {
+      "sha256": "238093f4cc2b9bfe1e06783477783a63df56e28d2ff657554210435f36e7be01",
+      "git_blob": "00ce264bd4e1e936c5cc2df24c1da07d143e781c",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/U03_actual_variable_rate_original_physical_native_band_manifest.json"
+      ],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryVariableRoster948.lean": {
+      "sha256": "ea24e0a4092475d6223b782536633baa2ee3abfa78b3bd78b863ff6c323b7436",
+      "git_blob": "bdc99a6c5b6a7418cd54ab3214a8b7da690e549c",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableRoster948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableRoster948.log": {
+      "sha256": "0292263a2d506fa2431d1756be797e236ad2e099460cdf186d4e132774cd792b",
+      "git_blob": "a3d83fab536cb4779aec1fb7148995a049ec3f2f",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableRoster948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableRate948.lean": {
+      "sha256": "025e23ae40095dad8ab57f7db3d12ce1d2d24fa60136049c729dc00345dcddd1",
+      "git_blob": "082e523d8dab61817b0fcb8a01cc483257a90157",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableRate948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableRate948.log": {
+      "sha256": "3f12536b7ceb1f9c42f54c6574f65bb73e361a91bc593a69f85163f77b27ca44",
+      "git_blob": "b6e0976096e6d395c6fdc33bf62200cfe96ad403",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableRate948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableTerminalRegister948.lean": {
+      "sha256": "90d10e3f3d0b9741fda8c1423429c526f9cd2ef601134ebb4527edef42cdfbb5",
+      "git_blob": "8a1cb33f81f17f097e5240e57606bcab14cc4892",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableTerminalRegister948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableTerminalRegister948.log": {
+      "sha256": "1bf025b4e46fc27950c0c7c43db7ee4f212e6053ce2fc98fa4d28d697911e6e6",
+      "git_blob": "6b3dfc35df5dc0a69fbb081a2226aef08ac3871e",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableTerminalRegister948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableTerminalBoth948.lean": {
+      "sha256": "1114d60c9e3792d17554dbe7d3f146e6d8a8e3d956c199bb36c9a7ce2115ab8a",
+      "git_blob": "6f236ec0a4321e868d28d8ed60525e7473ae8532",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableTerminalBoth948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableTerminalBoth948.log": {
+      "sha256": "c23f8d3788fa40ea684ef6b96fd8727de98c320039b0d4e62b7bf56412bf1775",
+      "git_blob": "fc85a883a21f189380620a91bbe740332c3faf0a",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableTerminalBoth948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableRecovery948.lean": {
+      "sha256": "b486f4bf8e6102bf8786e0c7d1c7e21f5ca7f08aaf0c7ec0b3a1f5e18cb9bed1",
+      "git_blob": "1b12501ce835d6790bc92daa079e99345986a967",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableRecovery948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableRecovery948.log": {
+      "sha256": "9783153de498f943a54ea67db194cb9e7991f64af19560fe232244f37bf576d0",
+      "git_blob": "909817697b5a72f8e4813f0b27e251ab810b0a60",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableRecovery948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryTerminalBoundBand948.lean": {
+      "sha256": "e382e167b3ab4bba943cb5ac9e8bc67a6a93d200876e6e27afea64b507fdbe6b",
+      "git_blob": "e2a9c7e1c931cf931ec28f09579def63b282d5be",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryTerminalBoundBand948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryTerminalBoundBand948.log": {
+      "sha256": "774ae67401601348b65d464861adf261c430bef11ef8b9df51fc7602b5e34cf8",
+      "git_blob": "89125f7ce75544d84a0366922e55a4967f6a915e",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryTerminalBoundBand948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableReflectedRegister948.lean": {
+      "sha256": "26ca503b889c66327f5323e7ce79fb4d918bde26326f5567f592b0e6521a1f7e",
+      "git_blob": "3264feeaf5841d78de56b69655d679c7b4115876",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableReflectedRegister948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableReflectedRegister948.log": {
+      "sha256": "1b214e2b979029e5d453d0bfb211d63ee7b71b5148fa72c6e960760ad2ac39d2",
+      "git_blob": "8b19041ac5497dcf115087caaaeac4b137e6a56f",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableReflectedRegister948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariableReflectedPacket948.lean": {
+      "sha256": "8641021369745e3a04e8022dbafe6e21e8daf5b618180337ce968d68cd0e3a6e",
+      "git_blob": "2c971f4d6aed1f34af25000f4e9edbf745a46159",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariableReflectedPacket948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariableReflectedPacket948.log": {
+      "sha256": "b455b235329c31af798d6cbd40f581f3333f2a70e13392d206f6300022ea08af",
+      "git_blob": "ac4a929dd791ac8730fb990e60c937dc0aab4581",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariableReflectedPacket948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryVariablePhysicalBand948.lean": {
+      "sha256": "cc7eae96011ad09af41c4bcbd04198c0c2a875b8ebbb951d157881a99f95f172",
+      "git_blob": "b18c9cd8ee93fcaad7f61d63a3e3e83f34594332",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryVariablePhysicalBand948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryVariablePhysicalBand948.log": {
+      "sha256": "7cb33a9707bada1a09a82c268c3809684a3314dd126646ec04612b66384cb6ce",
+      "git_blob": "f79676266be6072ded01f23d7fadd470ab9cb42b",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryVariablePhysicalBand948.txt"
+      ],
+      "archived_here": false
+    },
+    "notes/U03_actual_uncollapsed_literal_path_inverse_manifest.json": {
+      "sha256": "335d38176714d0d0757855663980caa7237e1f25746fe37d2576434942ce135c",
+      "git_blob": "61f99b7bb71b9c2e172aaa6c1ea14ef24c142511",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryCountableDecoratedDifference948.lean": {
+      "sha256": "b26a5fcd04e1b74bdf12ea2a84abcd8e7aac3b15d12e52684b46f161494eba90",
+      "git_blob": "2d2c96c21fda6bd5a5d482a468ca29b3d78b84e8",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_rectangular_wave_and_decorated_query_20261229/XuGap/ActualStationaryCountableDecoratedDifference948.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryRectangularGraphRegister948.lean": {
+      "sha256": "472338bec82e9eec411c3541367a5fdcb6c7ba4dbdba6dc5c3e3c50957bb2d55",
+      "git_blob": "770c2f1c264c58eb413abefb640874c490a034c4",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryUncollapsedInverseRoster948.lean": {
+      "sha256": "546fb334e44436ab2090072e15d9fef98aefd7152d4de8d9aeeb6738d08ea76c",
+      "git_blob": "d7d1676ac17fc61c491a9241db4388b4e881314e",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryUncollapsedInverseRoster948.log": {
+      "sha256": "fd4c31d9e3b6fa26fde65d7c6075cc0d46e5eb383851452e18c6a7e51d4a7905",
+      "git_blob": "f5a7c3a01ed47b4881936f5c220f55414dad769b",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryLiteralPathFamily948.lean": {
+      "sha256": "b1c75b03812efc0cb0ebf81ff3690722cd51f416f8f37d4a552097914d7f38ae",
+      "git_blob": "1b57f429a4de26addcbe1e8544606c86503916af",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryLiteralPathFamily948.log": {
+      "sha256": "3e6161c014179062e3b72efca0b9fe746e4ea747e10f6dd7babf595d257089af",
+      "git_blob": "ca077ad5f0fe1387023a0f70221bdfaa65c6f3ad",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryLiteralPathNeumann948.lean": {
+      "sha256": "8430b6930bbaba6b3eb292a62350726854c1e28264c1595abaa197f012c9e15f",
+      "git_blob": "b54c86ae128b5e3d5ffeb608945ad8e7753f755f",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryLiteralPathNeumann948.log": {
+      "sha256": "c3471b4943125893a8cbfb150c3a58ad5a2a17aefee6e2e65a50c645018baafd",
+      "git_blob": "f8afd064c6d7120708727791cfa5f2de8b348646",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryLiteralPathInverseRead948.lean": {
+      "sha256": "a502479511fb2c9963a3cc21213f9e201e6e92f40702dc6e2023c9bf7717720f",
+      "git_blob": "8d21128e23756840e12828ae4541c60994ebf9c7",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryLiteralPathInverseRead948.log": {
+      "sha256": "a32a09f68b7135f315ba0ee5dd7c97aab4909971114d0fb6647800dbb38bc4df",
+      "git_blob": "5f2665f0079619df416cf2fb5d1fbbf21e527708",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryLiteralPathPacket948.lean": {
+      "sha256": "5080f3a42f0b411d4a3f46f6d0e75f3e71d40c602b2dff42fcf5ec9c69b63d43",
+      "git_blob": "927d9a328d8782428cebf61d54b24406c9240b5a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualStationaryLiteralPathPacket948.log": {
+      "sha256": "e3eedb5bb80acb202fcaa74061f5d4d4ac06f8ab6802ddfef6bb4e5829b4a632",
+      "git_blob": "4c06380be0fde5f091b5394d27dd6063d2626fcf",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryLiteralPathInversePacket948.lean": {
+      "sha256": "102ef5b0dcea2458f0712eea80a1b14179626598c4a53cf40b09387c6064b6d6",
+      "git_blob": "31067ebefd566eb574afc2d334c736e569a7d15e",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/U03_complete_path_generated_history_manifest.json": {
+      "sha256": "8f3fd03b641121ae0cd0c375eb4bdb9440578ba583e160951b566dc347fbd292",
+      "git_blob": "b99bd97ee3604cd5a098c45711efeda99e51f529",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/U03_complete_path_generated_history_manifest.json"
+      ],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryCompleteRadius948.lean": {
+      "sha256": "eb013ad107478af6d70e72fa566539c54b9d0b54f6a6755ec0aeedc93d39a25b",
+      "git_blob": "2810978497381d41439889df28e362a820298958",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteRadius948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteRadius948.log": {
+      "sha256": "0b3ce791c846425cb04a8a2173616648c0a107c52dc66cec1a76014f560a16b3",
+      "git_blob": "629bd970e1315373a9e17bcabfaac563f01a1180",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteRadius948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompletePathBudget948.lean": {
+      "sha256": "0ba227b7fc57ef04251a2711f5465ab39fcf9e781b14255c193c7cda963fcdeb",
+      "git_blob": "b12d6d46516bbd82a4b36440743f22c935fcce4a",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePathBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompletePathBudget948.log": {
+      "sha256": "b0beaa1fe7d8570eee62058ee73190bf002ea1cf9d7a67f765fe1e82bd903817",
+      "git_blob": "9a84ef3b01ebbe7106327272c2f5a9321a45ff69",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompletePathBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompletePathRows948.lean": {
+      "sha256": "4c3bc3f811fb7e1c948becc213c8dede6219bf5cd1f300074878c21da328bc1c",
+      "git_blob": "91503e5521088ed6e602232d8e603be8267a8eb5",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePathRows948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompletePathRows948.log": {
+      "sha256": "c947244465a6c69a0acabb9149d8297342d4fb86a6466582bd495b25f4765fec",
+      "git_blob": "1a1c4359b8438c5051d2a25f767b2c7e30cfdf05",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompletePathRows948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteFamilyBudget948.lean": {
+      "sha256": "a58e839df119fa456dd0f82f5d0fc7ececb8519fbb90117f0b1872a62b39385d",
+      "git_blob": "ff7740465ab19394f48153943fb77fbe71f07df1",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteFamilyBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteFamilyBudget948.log": {
+      "sha256": "5e98b0db1bc08e7d53bb299d0650413a18053d191a7685942cc1fda2b088ff9d",
+      "git_blob": "4bfc9af3e4741eb3ee5522397a6e951f11dfeee6",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteFamilyBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteFamilyAdd948.lean": {
+      "sha256": "c610702f857a975c72aaf47dea370705304465cb9fb5ec02fcc77fb3bc74f548",
+      "git_blob": "def0324383b02eedd2c23f08b1a9f2a05cf8f6be",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteFamilyAdd948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteFamilyAdd948.log": {
+      "sha256": "5197437e4edc70964b78562b265961b3a7047a1db6484d61b4cc7b767ee88cb2",
+      "git_blob": "2ba4c778432cbc1e946f241337d7b361e25f4320",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteFamilyAdd948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompletePacketBudget948.lean": {
+      "sha256": "8a44daa27e4930db77869ec99f5b786089a2d57666f66f4a423d55bdfb88f393",
+      "git_blob": "3ebef13959b375f9601c61f1680541c3132424d0",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePacketBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompletePacketBudget948.log": {
+      "sha256": "877d8b28fc434989ce45991b071d0ca56311a762d5038f26ebc467ed6678d8cd",
+      "git_blob": "caf2656626ba5ab019df4315a91115c7d9101185",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompletePacketBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompletePacketRate948.lean": {
+      "sha256": "89041e1cc7fa715cf79ed90d2843ba15e599e1c7b6de5fc6ecf7c759e075162f",
+      "git_blob": "ea3dff22dd3e9ab74b2ff8998bd77c0ee3d449ab",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePacketRate948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompletePacketRate948.log": {
+      "sha256": "c2d8925c3e3b5756b2eda9c0526df5cc11ac0b17308573155320502935fcdee4",
+      "git_blob": "4750a4f0b80d708fe204345637c8f77ee4dad6ca",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompletePacketRate948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteFamilyCert948.lean": {
+      "sha256": "ff46d74540c40208e88dfcbb72e61035cbc4276043e8e90b224db53bb3a0cd2e",
+      "git_blob": "bd0f2dbec7b72602a51de48a3c8229c0f7504798",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteFamilyCert948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteFamilyCert948.log": {
+      "sha256": "52fff426a658ffb32e820752ae81f1d7ce37de2cb9f6a10978815ec2437b22a1",
+      "git_blob": "4e1773a2d83b06a0e7a6067fab8bd456b48504ec",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteFamilyCert948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteGraphBudget948.lean": {
+      "sha256": "0dc153e3d5c6cadb53f259f1fdad9be65f55dd0144a3b914dae7efc623c65638",
+      "git_blob": "e1d40a9d39ecd71aa9f7b67ec8851dd2f81ed2ef",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteGraphBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteGraphBudget948.log": {
+      "sha256": "0bac52380a09ac03a9d457b853ceaf1596ecce229ea1f441ee2886b38e0cfca2",
+      "git_blob": "41fe1a1cdf1463d8b1e158545487f343284c89b9",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteGraphBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteInverseBudget948.lean": {
+      "sha256": "daf29a1334a8b4c19a0d3637532f4b81bc0c25740ea77fcc0fd521debb3e7c39",
+      "git_blob": "f5272e9b2953fed0295d5c0eb5f4158f86fdb4a2",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteInverseBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteInverseBudget948.log": {
+      "sha256": "a4c4f8e70e27f61fe0c964c27b1a271f4af9bc3024898bc781a8b7b4ec79357e",
+      "git_blob": "85203850dd06a46a49b4fb585768c6aa7a6b2527",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteInverseBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteGeneratedGraph948.lean": {
+      "sha256": "fca7fec714fb3556c252bc39809d9937a34ff0948bf1b70aaec34c6b505e433e",
+      "git_blob": "c64fbd5dcc690014dd957232648fae84899f5511",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteGeneratedGraph948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteGeneratedGraph948.log": {
+      "sha256": "e08c3a3920134a61ffb104fb7d2c244e5bcf2b718b78ab827e13206cda3bdfb3",
+      "git_blob": "df71eda3f915df8601d78013deeaf2a09e6c4efc",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteGeneratedGraph948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteGramBudget948.lean": {
+      "sha256": "36ba4542c058a1a83c9696de010bb573a2a03586a32734aa113debe746485e69",
+      "git_blob": "5b9912bfbb754d76fe2c20fe50c1ff6dcdb634d2",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteGramBudget948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteGramBudget948.log": {
+      "sha256": "0ed9dcbcc8585e8189c2e7c5147b0e48eb62098a8fb5048593ecf9fab1e00db5",
+      "git_blob": "feb2b20917bbd039299de98c1a1481002c654425",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteGramBudget948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryGramCompletion948.lean": {
+      "sha256": "f9b20a0bfb1b6a1ec716b8c6bd757a3629a32ad19ba33d01b730f27946bcd1d1",
+      "git_blob": "a20cc0fe6a311051b4ca450ddc68b11069b4e1be",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryGramCompletion948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryGramCompletion948.log": {
+      "sha256": "5447895dc6c0d434893ccc0c7ab3dcefa51761aeeba7882585bb75d4ba9b7646",
+      "git_blob": "14537071ba974f248727708642fd89e2d30d717f",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryGramCompletion948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteBudgetRead948.lean": {
+      "sha256": "19751e589cdd6e4f7157f033f92e4734796e83efc0775a14bbfc1702be09ebf5",
+      "git_blob": "75b05ab4e576376110844f005705af83dadbdc0b",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteBudgetRead948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteBudgetRead948.log": {
+      "sha256": "acbef5ceb6fb168ef8dfb06503ea4340da614e7428c30dcaef3608eca2d649ed",
+      "git_blob": "428d053367a864ee54a7b72a102fb4072086f772",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteBudgetRead948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteGeneratedRead948.lean": {
+      "sha256": "e64c92558486f66c2d3dae3091dbfc15003a45e3352f6e0c95b22658fc700b7d",
+      "git_blob": "d76e0b5ae42655c52ea518337bc830a97dc0fe12",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteGeneratedRead948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteGeneratedRead948.log": {
+      "sha256": "ac48f1c832c2a3a80e0ede356a722b6c67eca4fe56a7665b835c3931fc47894c",
+      "git_blob": "c56f7a030be821852467c4767134394f3ecbd407",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteGeneratedRead948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteCanonicalMass948.lean": {
+      "sha256": "3bf27d122674b768da574f838ff2ce304e5e120868cbeb9e0563b347f9aef3af",
+      "git_blob": "5f7de22203ec64e0bc24177788d85e4e3656a900",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteCanonicalMass948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteCanonicalMass948.log": {
+      "sha256": "abb08684aabcf2fd061a45eb0aecc02062bb6b92f538629b7bdd03ec2b0c3bc8",
+      "git_blob": "dc8564b2a6e67284863f02c5e582213feeb5575b",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteCanonicalMass948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteRosterHistory948.lean": {
+      "sha256": "d3f5d6d6ed2691f36fd2cca15e971c871ca68dc2901b25574630647611d2f860",
+      "git_blob": "4ca4069a2174871c51180c7bfd3c7635ac9942f1",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteRosterHistory948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteRosterHistory948.log": {
+      "sha256": "2a4b6f659f80b4445f3358e8481e5983b5c52fd5b06fd4422b4e1b8175b1ee6f",
+      "git_blob": "cc9c8ebcbaeca6596fce2b43a6aa2af178076401",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteRosterHistory948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteHistoryCtor948.lean": {
+      "sha256": "37de5a75bcc55cc2fcecfc8dd1dd57c6577d53973933fdd47ceb0619ee03ce6a",
+      "git_blob": "ad9c830e4233a378b25aeb281cad9d3a18d01ef1",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteHistoryCtor948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteHistoryCtor948.log": {
+      "sha256": "49abd2088a4c917178de2bc25b5561f951fc2325a3810c48b0cf1dd74e7a0afe",
+      "git_blob": "007ca188e80b26f4e5e34c2eb8b31b977d7c47e9",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteHistoryCtor948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteTerminalRegister948.lean": {
+      "sha256": "f28009ff8f5688c69dbea661078463c7097f163c16bbdf46f0454c98406b28b8",
+      "git_blob": "83c5999d1166bbf120637eeae217790ad4f283b0",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteTerminalRegister948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteTerminalRegister948.log": {
+      "sha256": "4711f3f4ae104acc3dfe9340feb6c34e834b39b9459e75877461377369cf2887",
+      "git_blob": "0a38e118c28ecbf08512658844b5f6905b613200",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteTerminalRegister948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteCombinedTerminal948.lean": {
+      "sha256": "b35f9ab8999cff751b648416f78a94d15049d22f57f72d5a276de50b306d259c",
+      "git_blob": "cc97499a4a3b1acbd1fd056f18fe532b3176e71d",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteCombinedTerminal948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteCombinedTerminal948.log": {
+      "sha256": "0bfd95ace1d63aece10f75b564111cd830fb30d9f8dd800f6e61fc16f7046d28",
+      "git_blob": "327cf6a4e9003d0a4580ec9de0aa0c7ef3ef745c",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteCombinedTerminal948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteTerminalPacket948.lean": {
+      "sha256": "4de9288326cd268f9f527a34c4aa0d6d6d585c2eca8d46a5306d6916a87aea49",
+      "git_blob": "4ef54f157621c732c2ef12557919f27ca7b13435",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteTerminalPacket948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteTerminalPacket948.log": {
+      "sha256": "4602358d2820cd75c0e4775cc72aa7fd7da0d8a37a65fafebf3f665ba5a52647",
+      "git_blob": "c8262a6fa585f463363433bb674247d456f41ccc",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteTerminalPacket948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteNativeBand948.lean": {
+      "sha256": "fb9a45f8cf0f14c507febbf3491dbc2927bd91262f3dea286a884965c8cc3268",
+      "git_blob": "5e0e13e1df4c67dca1ef1cfbd0bee60de46cc73a",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteNativeBand948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteNativeBand948.log": {
+      "sha256": "79ddb8f566f0b0781c5bfe0e1a6574cba5c91d9f2880c2a25868a418c46fd3a6",
+      "git_blob": "1e981d727061d12db66977742c24e805755cd8ac",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteNativeBand948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryCompleteUpdateCtor948.lean": {
+      "sha256": "3faee516cd87b8cf0d46a1ceaa016da45ee799bfc679584b9419f08372993011",
+      "git_blob": "b0b1e76c5b1c6c954478688c4c622dab0500ff58",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteUpdateCtor948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryCompleteUpdateCtor948.log": {
+      "sha256": "77bad9de7764f1714d67a745ed6e12e5c0abda5cf73dd3c2ecbb4304bc2f0d1c",
+      "git_blob": "3e072825fcf02eb77859b00a64b1e8847ea50a94",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ROOT_ActualStationaryCompleteUpdateCtor948.txt"
+      ],
+      "archived_here": false
+    },
+    "notes/U03_exact_plateau_and_triangular_recovery_dependency_manifest.json": {
+      "sha256": "e2b35743d02c45a045f033cc78f1366405ac4b414b401918366879fffb072f9a",
+      "git_blob": "7de3712961ec5cc77fa2a548fd595b326a469a90",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/U03_exact_plateau_and_triangular_recovery_dependency_manifest.json"
+      ],
+      "archived_here": true
+    },
+    "XuGap/ActualStationaryPlateauRecovery948.lean": {
+      "sha256": "2e8a2b3f951ce9ac8af8e1af760257bc1758d6357eca2fa52c702f515aeb8c82",
+      "git_blob": "20a68bef112e851b3ca9c646771cfc227f6a2115",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryPlateauRecovery948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryPlateauRecovery948.log": {
+      "sha256": "0969b9420630dd34793ebb10337e2fd250bae6a203b674c16eb55dfbd91c7495",
+      "git_blob": "1f258066fdb09b49ac2a89b76fd38b7148abedb1",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryPlateauRecovery948.txt"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualStationaryThreeRecovery948.lean": {
+      "sha256": "a446957948a0ffc3b9c3dd56697804e165be429e950d96bd3e58c4bc0f390c6a",
+      "git_blob": "5de3dc7d3ba09acfd8253b438ff3da9340241936",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ActualStationaryThreeRecovery948.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualStationaryThreeRecovery948.log": {
+      "sha256": "c88165386bec8c634a0cd7bcc917d7561cafce74c4697165930c74b8c7f15877",
+      "git_blob": "06ff505a37179282831a17651068aa2bfcbc445c",
+      "already_main": [
+        "n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29/ROOT_ActualStationaryThreeRecovery948.txt"
+      ],
+      "archived_here": false
+    },
+    "notes/U03_actual_corrected_scalar_core_manifest.json": {
+      "sha256": "566bc9fc2be411ae292729e6f4a3831c4abfb9bd7a2053ca2b8e7557a9f91d4a",
+      "git_blob": "1a766c596a239cd05932d10db41d03356d7c70f8",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualU03RectangularTargetCount948.lean": {
+      "sha256": "923c08f5192db26b0d06df57d4cac05725b425c868573c26b80b14d883f8889d",
+      "git_blob": "516377595c03adb39401407839ab16b162ddaba2",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualU03RectangularTargetCount948.log": {
+      "sha256": "76aefdfc9a286af3d96cfeadb887b9a94d7f2dd5b65ce873ace1a953a266d2db",
+      "git_blob": "e2e5b7072ff5dfa9d6f23ce62cba700c69ddd785",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualU03EigenpairRow948.lean": {
+      "sha256": "a35e6e4a00ed8070aad342e2d62ec5c35650e01a6016d8205ecd744658cc5937",
+      "git_blob": "e1e07c2907c63e8e0769d86547a2d49e87f487fd",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualU03EigenpairRow948.log": {
+      "sha256": "29ee354fea5b94dabf81da10b7974225f99365dde2af2710e63401ba17e35e0f",
+      "git_blob": "c04c668e18d2dea209cd3f80de34f4bec43719ee",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualU03SameInverseSpectrum948.lean": {
+      "sha256": "14454eb46cb96f295c9336dc14f6568716270c6b1b85abc1df59cc36e139a90d",
+      "git_blob": "f3607c3da8bc4506cc4bf23ecf40d8597188091c",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualU03SameInverseSpectrum948.log": {
+      "sha256": "d2f9789c1a82db429d327904a45790c162c6f62b044971386d5461e6f974bdf5",
+      "git_blob": "febaf2e2bc1a3681363eb71ee324d7177ede7acf",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualOriginalFrameAnalyticBranch.lean": {
+      "sha256": "a8d4f09e2c27145371f45a45cfa084d20b480e44f76e574746a258e85ec471c8",
+      "git_blob": "0ce1b805c6d92f513d19d373a7e33dd20cd35b47",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualOriginalFrameDerivativeContraction.lean": {
+      "sha256": "f7435941e6ba291eb5d93e8cb7248c23cf2feece61b0381baa7d457f8496a3c9",
+      "git_blob": "71aa133be6083d39cf13204c73761d0e9c134460",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualOriginalFrameForceBranch.lean": {
+      "sha256": "488a3c11785ad9862d506254019de61c6d29490a1dc80cfa8256bc117024f4ac",
+      "git_blob": "cbe179a84c088b8c121379a2e665be5446ab7f3c",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualOriginalFrameNeumannQuarter.lean": {
+      "sha256": "ec8e6a6808d6ec673424b0121c592e0f08297e34739277bdeb7baea8be40a314",
+      "git_blob": "fc4cff86a432037077669792b405e5753292785a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "XuGap/ActualOriginalFramePicardBall.lean": {
+      "sha256": "952073609ca17ca47a9a8cfb8410c1e2bc62f39be00d1a01d7297fecfc817e30",
+      "git_blob": "b0c51e44e1c28dc1bd648c94b5baa0a268266ea4",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalFrameAnalyticBranch-continuation.log": {
+      "sha256": "720aa7022ea89370c827c7379925ccdef67226d3f76d56632c029f06cbf51df1",
+      "git_blob": "cba43694b509cdcce4b7a49eebdb916dfc8c1aba",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalFrameDerivativeContraction-continuation.log": {
+      "sha256": "ae05da8578b4ea193dfd7779ce45d004094477b623f59fc05a9b00772d99063d",
+      "git_blob": "fc5a429faefa09b9afac5e504d64b810672cb474",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalFrameForceBranch-continuation.log": {
+      "sha256": "62714ff7998f2bd984a865f85ff86ea2d095c004737ee19636ee289f09564a0a",
+      "git_blob": "6ab65a0d544ebae17db85ddcbe14ba016102a8ab",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalFrameNeumannQuarter-continuation.log": {
+      "sha256": "d4c46f9c9f5789d4824c527c2cbf77943f7a855e39d710440cc2e5073944befc",
+      "git_blob": "a9f8501d7a2852509c2b1a3451b95301996b861a",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalFramePicardBall-continuation.log": {
+      "sha256": "169e66a8778ccfb73584d5a59259226608b808a587c9eb5898cddce4b2dbdf02",
+      "git_blob": "e7b1944b4c2d3c61cbb684f8071560282e9e8cff",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/ORDER.txt": {
+      "sha256": "2c08948419b06485d2365b9fa9490e1a938e190548dc253ba2df51911d58fa95",
+      "git_blob": "852163ccc035464058d27fa161ab63e4cf2aa719",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/covariance_ORDER.txt"
+      ],
+      "archived_here": false
+    },
+    "notes/MANIFEST.sha256": {
+      "sha256": "df1839b0910219b5dc9bcd93e515083f15c9113643d5e616e906cb7ac917e0e4",
+      "git_blob": "e92ce8d1775d60dec6a9017d5c24d8a63b0dd423",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/covariance_MANIFEST.sha256"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeChartSquare.lean": {
+      "sha256": "86a905ca69564cf39abd06e0658bfaed3295d754c8c0fccc6366263769345222",
+      "git_blob": "e7298d08143a10cef61055d3f6ede79c9325c0b0",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeChartSquare.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeCurl.lean": {
+      "sha256": "aa181b9ab2f2df2653189a2244ce33cf3eda5fec8244bbcfae274aae8288d68c",
+      "git_blob": "0a07b77ce466ae660d2535eb42cf80becae2b6e6",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeCurl.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeIndependent.lean": {
+      "sha256": "045ca8de036d00245a5cc6e8aba1ddde18b1ad49e5175a46bad4219e441de880",
+      "git_blob": "1affe158e2ff1e45a25786e1741e54045f26fcbb",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeIndependent.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeInverse.lean": {
+      "sha256": "6ac5422b071482c2db8140505cae77e068bfc7325af14b0959282d9a6cbfcc6c",
+      "git_blob": "255666bdc1f1a2466e55a304e25c98a313f2fbe7",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeInverse.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeNormalized.lean": {
+      "sha256": "4b292279524ad60b3a0e8a2f243f120aaab235cf7cf4d210a4481da28d5c6a52",
+      "git_blob": "36a855313ea8b1cc2175908cb4e5086317978221",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeNormalized.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeOneMean.lean": {
+      "sha256": "99c0b1a4149b8d94049a60b33a894a3079796489512be97e5a434dbfc6415779",
+      "git_blob": "9ec9cc6e9496a04fd44d67c34294cd833a33c0aa",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeOneMean.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeOneMoment.lean": {
+      "sha256": "4f63439e58a367a15e5a7baacd23c10d16c936d971fa429fb75771445f02ec6c",
+      "git_blob": "92a7c85f99c820e7ff516ceeaf6a442c9194092b",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeOneMoment.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeRootChart.lean": {
+      "sha256": "39213ac4f909ae4e2f47b1c1253fecd47fa71de6d97a1ac2a5b9281719ed04ef",
+      "git_blob": "f8db57162cd8ecf17075daec2cf7866963570af0",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeRootChart.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaugeSchur.lean": {
+      "sha256": "e1175acd9d8e34773304eb2b96430c1f2287633135240da4668da819cbb9efe2",
+      "git_blob": "8b742f833f5692d2fc309eaf13bc5f148c13d99f",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaugeSchur.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaussianCovariance.lean": {
+      "sha256": "702cd6f390bdcfff800993b7ef27fba6532231b3f615f16c49e604239b6bb643",
+      "git_blob": "54ecbb582f8fb75c1cf050ce3e81b3ba80bcd055",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaussianCovariance.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaussianDiagIntegrable.lean": {
+      "sha256": "1cdc1b132bf2d1d771a87809465029aa6eb3a0324665b66b7ff51d7030f4c810",
+      "git_blob": "891da15039e0f0ecdce5750007eb5923c13c8f0e",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaussianDiagIntegrable.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaussianDiagonalMoment.lean": {
+      "sha256": "feafee7fd0442a0072966cb7c94f8625af2c1d1f48775fff72925a0cb1783000",
+      "git_blob": "55c09b559933386912fa9f492425f6d54de9ba21",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaussianDiagonalMoment.lean"
+      ],
+      "archived_here": false
+    },
+    "XuGap/ActualOriginalWindowGaussianTransformedMoment.lean": {
+      "sha256": "d535b299b0906f7d516f8266d8bc1974154e85d20e83966e6703b6c9ef7bf082",
+      "git_blob": "885268882b52e2ee1bc2eddaf41985978defe538",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/XuGap/ActualOriginalWindowGaussianTransformedMoment.lean"
+      ],
+      "archived_here": false
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeChartSquare-continuation.log": {
+      "sha256": "31f96402ed76866282f4fa3689c7ac96443dc3cef64fdc947088a83e754770fb",
+      "git_blob": "7c6d40a44985a0020d151643013f51186aa836f2",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeCurl-continuation.log": {
+      "sha256": "978f973907be70a0f48dd2dc98af071880ce131b109f85f122cbfaea6a0715f5",
+      "git_blob": "957c5c14d8e48ab57050438b88c627cc062c3dbd",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeIndependent-continuation.log": {
+      "sha256": "9bdaf1c3b120ed2cb8de6be7abd3bc285a85de5638f16bd71de74c902acd1982",
+      "git_blob": "adfb117b5a3856331981a9166af344aa4de90aa9",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeInverse-continuation.log": {
+      "sha256": "75e34a486fdf8a534c4e9fe00c18f3b2776a33dd48b749c0ce925dc9fa1fa314",
+      "git_blob": "f216d047080bcddecf2f197a7a7e6f208f3c8dd6",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeNormalized-continuation.log": {
+      "sha256": "c29606daab59b90464b113f8e1575d61c35ce65c48a72f244a44f3143d1dc27e",
+      "git_blob": "89a4155d5175e1fe1ec8b5a644ff0dda4e383667",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeOneMean-continuation.log": {
+      "sha256": "2bdaa4d9126b7388f72854e926599227e70840b91849cbd21b786e52a1e1de27",
+      "git_blob": "e52acfb6a98146311381f76a07aff4424870366d",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeOneMoment-continuation.log": {
+      "sha256": "db8395136d982540d8d8abbc0f97bbfcdffed93c8fb9a3971e4e1975d8e2f72a",
+      "git_blob": "f8d3be4f0ff6041476c4bfaa6afb3730343fa090",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeRootChart-continuation.log": {
+      "sha256": "357b1ebbbb134cd1151452d562657fda6090887ef66269e1d01800128d18f628",
+      "git_blob": "fc4dc4557f28ce524d46cfc6524a546aebbf75d7",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaugeSchur-continuation.log": {
+      "sha256": "edcd3bd756a8aca2616d85cbaef056e11a13d39f5d33346c35b0c629bd3b40dd",
+      "git_blob": "1d6433e4bb0717ce185ab58bb5494e52549d7c6d",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaussianCovariance-continuation.log": {
+      "sha256": "e7b693c0245efac0e0521d16f285e483afb2835068354c6bf59267e736f1a69c",
+      "git_blob": "1b4324d4f74f582636eb8f35a6a761b08bb24cd6",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaussianDiagIntegrable-continuation.log": {
+      "sha256": "5f5d8ac5b5c8a81ee3154395a96222ac8a6de2bfcb1f78639ce2a8d37905cea2",
+      "git_blob": "36a29cc06f0613bb7cffb0fc00b60ab831541c43",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaussianDiagonalMoment-continuation.log": {
+      "sha256": "4e638ad6a8338c8a93ce28c40f9e7b0c0e32adebb6987aafbeaf8a97f9e663ae",
+      "git_blob": "f95624ffe3e0a52a8564a9b838b8d5db1d3e0693",
+      "already_main": [],
+      "archived_here": true
+    },
+    "logs/AUTHOR_ActualOriginalWindowGaussianTransformedMoment-continuation.log": {
+      "sha256": "4baf0603b03edc92ad62587808d8d21f69aed0c6d8849d51a3faef4d094b578e",
+      "git_blob": "3b07c9bf62e78c7e3e0abd7e278154d9cb832717",
+      "already_main": [],
+      "archived_here": true
+    },
+    "notes/SOURCE.md": {
+      "sha256": "71d201a84024a405dcd8eec98ab54a925f207e04eb3e1a40d9390ac447f277ef",
+      "git_blob": "b02f4e7aa16767af6f44b519dc88f9a28ceeceab",
+      "already_main": [
+        "n1/research/mass_gap_u10_original_window_gauge_canonical_20261229/covariance_SOURCE.md"
+      ],
+      "archived_here": false
+    }
+  },
+  "unique_author_log_reports": {
+    "ActualStationaryForceChain948": 3,
+    "ActualStationaryForceSecondChain948": 2,
+    "ActualStationaryRealBranchSmooth948": 1,
+    "ActualStationaryRealBranchJets948": 1,
+    "ActualStationaryForceHessianChain948": 2,
+    "ActualStationaryForceRootJets948": 1,
+    "ActualStationaryScalarForceOccurrence948": 1,
+    "ActualStationaryCountableScalarForce948": 4,
+    "ActualStationaryForceReroot948": 2,
+    "ActualStationaryForceNativeRoot948": 3,
+    "ActualStationarySingleBoxAlias948": 5,
+    "ActualStationarySingleBoxEndMass948": 3,
+    "ActualStationaryNativePhysicalStep948": 1,
+    "ActualStationaryPathQueryRead948": 2,
+    "ActualStationaryNativePhysicalPath948": 3,
+    "ActualStationaryNativePhysicalQueries948": 4,
+    "ActualStationaryCompleteCompareWeight948": 2,
+    "ActualStationaryRecursiveQueries948": 3,
+    "ActualStationaryBranchQueries948": 6,
+    "ActualStationaryVariableRoster948": 1,
+    "ActualStationaryVariableRate948": 2,
+    "ActualStationaryVariableTerminalRegister948": 1,
+    "ActualStationaryVariableTerminalBoth948": 1,
+    "ActualStationaryVariableRecovery948": 1,
+    "ActualStationaryTerminalBoundBand948": 2,
+    "ActualStationaryVariableReflectedRegister948": 1,
+    "ActualStationaryVariableReflectedPacket948": 1,
+    "ActualStationaryVariablePhysicalBand948": 3,
+    "ActualStationaryUncollapsedInverseRoster948": 4,
+    "ActualStationaryLiteralPathFamily948": 1,
+    "ActualStationaryLiteralPathNeumann948": 5,
+    "ActualStationaryLiteralPathInverseRead948": 5,
+    "ActualStationaryLiteralPathPacket948": 6,
+    "ActualStationaryCompleteRadius948": 4,
+    "ActualStationaryCompletePathBudget948": 2,
+    "ActualStationaryCompletePathRows948": 1,
+    "ActualStationaryCompleteFamilyBudget948": 1,
+    "ActualStationaryCompleteFamilyAdd948": 2,
+    "ActualStationaryCompletePacketBudget948": 3,
+    "ActualStationaryCompletePacketRate948": 2,
+    "ActualStationaryCompleteFamilyCert948": 1,
+    "ActualStationaryCompleteGraphBudget948": 2,
+    "ActualStationaryCompleteInverseBudget948": 2,
+    "ActualStationaryCompleteGeneratedGraph948": 1,
+    "ActualStationaryCompleteGramBudget948": 1,
+    "ActualStationaryGramCompletion948": 3,
+    "ActualStationaryCompleteBudgetRead948": 3,
+    "ActualStationaryCompleteGeneratedRead948": 1,
+    "ActualStationaryCompleteCanonicalMass948": 3,
+    "ActualStationaryCompleteRosterHistory948": 2,
+    "ActualStationaryCompleteHistoryCtor948": 2,
+    "ActualStationaryCompleteTerminalRegister948": 1,
+    "ActualStationaryCompleteCombinedTerminal948": 1,
+    "ActualStationaryCompleteTerminalPacket948": 2,
+    "ActualStationaryCompleteNativeBand948": 2,
+    "ActualStationaryCompleteUpdateCtor948": 2,
+    "ActualStationaryPlateauRecovery948": 4,
+    "ActualStationaryThreeRecovery948": 2,
+    "ActualU03RectangularTargetCount948": 1,
+    "ActualU03EigenpairRow948": 2,
+    "ActualU03SameInverseSpectrum948": 2
+  },
+  "exact_log_scope_exceptions": [
+    {
+      "name": "ActualStationaryCountableDecoratedDifference948",
+      "log_issue": "manifest reports read-only/other receipt, or missing local log",
+      "status": "source+manifest only; no exact disk log claim"
+    },
+    {
+      "name": "ActualStationaryRectangularGraphRegister948",
+      "log_issue": "manifest reports read-only/other receipt, or missing local log",
+      "status": "source+manifest only; no exact disk log claim"
+    },
+    {
+      "name": "ActualStationaryLiteralPathInversePacket948",
+      "log_issue": "manifest reports read-only/other receipt, or missing local log",
+      "status": "source+manifest only; no exact disk log claim"
+    }
+  ]
+}

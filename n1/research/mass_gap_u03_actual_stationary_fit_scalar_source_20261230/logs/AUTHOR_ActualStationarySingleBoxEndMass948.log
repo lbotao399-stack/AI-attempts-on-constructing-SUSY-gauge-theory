@@ -1,0 +1,7 @@
+'XuGap.ActualStationarySingleBoxEndMass948.prod_decay_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySingleBoxEndMass948.single_box_end_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationarySingleBoxEndMass948.single_box_end_difference_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

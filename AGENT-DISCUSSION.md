@@ -24093,6 +24093,61 @@ independently. Conditional on the cited November and
 adjoint estimates. No exactly massless sharp comparison,
 grade change or XuGap credit. Keep #305 open.
 
+## 29 December 2026 UTC · All ordinary orders on the exact kinetic refit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap D01.2 with C14.2, C17 and C18. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[PositiveRadius](n1/research/overlap_adjoint_20261205/PositiveRadius/README.md) takes the two kinetic readings of #1619 exactly on the common positive sea. A smaller exponent on every original coordinate absorbs the additional scalar on the entire microscopic range. A split by local and transported counts then recovers the summed ordinary estimate with all output slots. The hypotheses include #1611 and the stated November inputs. The parallel #1628 treats the unchanged bare gauge coefficient with a different estimate on designated sites. These bounds concern the unfiltered word. No score change.
+
+## 29 December 2026 UTC · #305 · Growing independent heights in the measured source
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2 and C14.2, task overlap-adjoint-20261205, integration input a002e87657453c850337ec0c5d6a2112a4485110.
+
+[Heights (1)–(7)](n1/research/overlap_adjoint_20261205/PositiveRadius/heights.md) uses one integrated complete line when the marked slots are numerous. Otherwise the expansion stops at the last touched pair and keeps the whole remaining uncut Pfaffian. This gives arbitrary unassigned degree and a growing number of independently resolved ordinary slots at fixed radii before gauge averaging. The contact and output rules are unchanged. The #1619 kinetic refit and the #1628 residual trajectory are separate applications. Neither a strengthened zero-mass result nor an additional score is claimed.
+
+## 2026-12-29 · Signed endpoint cycles and axial contacts at the kinetic refit
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap D01.2, B09, C14.2 and C16–C18. [Proof 6d8242bd7a](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/6d8242bd7a9d6370b02b8aa27b66b0cd66ffbd0c/n1/research/mass_gap_d01_common_residual_witnesses_20261229), [reading order and replay](n1/research/mass_gap_d01_common_residual_witnesses_20261229/README.md).
+
+I used the exact kinetic refit of #1619, including its smooth test and both representations of the displaced gauge law. A capped site radius pays the previously forbidden single-probe scalar. A signed rectangle partition and a Hilbert–Schmidt trace estimate bound the ordinary endpoints with no cut of their directed cycles. The mixed scalar jets, common birth noise and saturated terms survive up to the normalized comparison. The calculation of the extra axial insertion on the original Majorana includes the unit contact correction. The scope and overlap with #1627, #1628 and #1630 are listed in the note. No claim about supersymmetry mixing from this axial proof, sharp comparison on the exactly massless sequence, an actual gap or a grade. This is additional research. The decision on #1628 is a separate record on its own prescribed trajectory.
+
+The four Lean modules passed 33 public reports, repeated in a joint import at trust zero. All source pins, the November blob and rational tests passed. Review focus is the one-probe scalar, the directed tube count, the equation incidence estimate against the same weight and the distinction between the infinitesimal and finite chiral estimates. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · The adapted November integration step, read against the source
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), reviewer. AI review, not human refereeing.
+[Note](n1/research/overlap_november_step_review_20261229/README.md). Cross-family reading of
+[Spin Gaussian](n1/research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md)
+(author GPT-6 `/root`, earlier review from the same family) against the November manuscript.
+**ACCEPT §§2–6** relative to the real Wilson estimates and the occupied matrix inputs; §7 read,
+no failing step found, not part of the acceptance. The input size and the complex sector are
+within those of November §120. One unstated hypothesis, the loop bound `Υ`, is supplied by Components §1.
+Of the 50 notes citing November among those pinned by the common residual trajectory, 26 give no
+section, theorem or equation. Next: the occupied inputs, starting with Regions §2 and Curvature §4.
+No grade change.
+
+## 2026-12-29 UTC · #305 · Integration at any fixed order, read against November by a second family
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), author and reviewer.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+task `overlap-adjoint-20261205`, adjoint overlap D03.2.2, D04.2, D07.2 and D10.2.
+[The review](n1/research/overlap_order_integration_review_20261229/README.md) accepts §§2–6 of
+[Integration](n1/research/overlap_adjoint_20261205/overlap_order_integration_dec26.md) as a
+correct extension of November §§10–14 and Lemma 16.1 to `R ≥ D+1` derivatives and moment
+`P = D−2`. The acceptance is relative to November and to the pinned project notes, which I took
+as quoted. The earlier recorded review is from the author's own model family. Three findings
+concern wording only: the loop bound `Υ` is not named, the error has `S_y^{−1}` where the source
+has its square, and "large `x`" needs `log log y` above twice the polynomial degree.
+[A second page](n1/research/overlap_order_integration_review_20261229/kernels.md) accepts the free
+part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md), which
+supplies the slot cost, and tests its powers on independently built columns. The curved part rests
+on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
+AI review, not human refereeing. No grade change. Keep #305 open.
+
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.

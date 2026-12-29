@@ -1,0 +1,13 @@
+'XuGap.ActualStationaryLiteralPathInverseRead948.bounded_abs_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryLiteralPathInverseRead948.power_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathInverseRead948.sum_paths_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryLiteralPathInverseRead948.actual_neumann_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryLiteralPathInverseRead948.actual_same_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

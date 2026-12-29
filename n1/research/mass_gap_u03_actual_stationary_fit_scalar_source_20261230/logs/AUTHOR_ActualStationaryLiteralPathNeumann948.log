@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryLiteralPathNeumann948.ident_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathNeumann948.power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathNeumann948.term_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathNeumann948.sum_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryLiteralPathNeumann948.actual_neumann_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

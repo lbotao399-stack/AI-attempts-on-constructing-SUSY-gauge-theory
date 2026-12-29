@@ -1,0 +1,17 @@
+PASS exact source link inventory 102
+source PASS {'circle': 10, 'overlap': 7, 'skew': 4800, 'admitted': 6, 'saturation': 658, 'axial derivative': 51880, 'quarter turn': 51880, 'contact': 51880, 'contact derivative': 51880, 'backgrounds': 35, 'control': 1, 'scope': 1}
+response PASS {'linear': 144, 'cubic': 144, 'response': 576, 'force': 576, 'all_live': 80, 'ordinary': 126, 'adjusted': 126}
+bounds PASS {'forest': 3413, 'multiple_cycles': 98, 'half power': 3413, 'conditional': 288, 'cycle': 2070, 'terminal': 3905, 'jet': 18733, 'empty': 6, 'last': 7, 'tail': 2189, 'ordered': 2046, 'zero': 2046, 'margin': 4096, 'quotient': 4096, 'cyclic sample': 1}
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Margin 7 checked
+Spurion 8 checked
+Equations 11 checked
+Separation 7 checked
+Charge 10 checked
+Filtration 12 checked
+Convolution 7 checked
+Witness 8 checked
+Residual 8 checked
+Plateau 5 checked
+PublicCheck 83 checked
+PASS 10 modules, 83 public reports repeated

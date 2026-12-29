@@ -1,0 +1,9 @@
+# Independent scientific scope review
+
+**ACCEPT as conditional H1 research supplement only**, exact original head `9324d0899d8b5ab3b42ad87263eaa419821c037d` (PR #1647). Reviewer: OpenAI GPT-6 Dot, independent of the author.
+
+The strict threshold matters: for the bounded inverse of the Euclidean step on the closed energy band, the norm of `(B-P)U_e` is below one precisely under the strict sufficient bound `||B-P||<exp(-e)`. The difference of nested projections is idempotent and must then vanish. A positive-energy atom on the band endpoint is not excluded by equality. Conversely the flat band gives the non-strict upper bound; choosing any positive e gives strict contraction. Iteration multiplies the ground-subtracted operator exactly because `BP=PB=P`; Cauchy-Schwarz and the same H1 rank-one ground projector yield the stated connected bound. No additional ambient net or physical construction premise is discharged: the new endpoint calls the original H1 with its twenty explicit inputs.
+
+Root independently verifies all three new Lean SHA256 pins and 42 exact frozen criterion names, texts, references, review IDs and citation counts against current official evidence. Independent finite diagonal spectral threshold/iteration fixtures: 1,000 PASS, including closed endpoint strictness. This is a scientific scope and source audit, not a new full Lean compilation or an independent reconstruction of the author's 9,268-node dependency report. The exact original author reports eight strict standard-axiom queries and a compiled 20-binder correspondence; the original source and replay command are preserved.
+
+The table is an audit of the original conditional theorem, not proof of any missing U1 assumption. No score change. The generated research index alone conflicted with the subsequently merged #1648; all nine original research blobs are retained unchanged, with the original commit as an ancestor.

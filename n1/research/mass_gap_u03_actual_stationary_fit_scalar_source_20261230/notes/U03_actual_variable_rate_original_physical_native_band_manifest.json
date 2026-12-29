@@ -1,0 +1,56 @@
+[
+  {
+    "module": "ActualStationaryVariableRoster948",
+    "source_sha256": "ea24e0a4092475d6223b782536633baa2ee3abfa78b3bd78b863ff6c323b7436",
+    "log_sha256": "0292263a2d506fa2431d1756be797e236ad2e099460cdf186d4e132774cd792b",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryVariableRate948",
+    "source_sha256": "025e23ae40095dad8ab57f7db3d12ce1d2d24fa60136049c729dc00345dcddd1",
+    "log_sha256": "3f12536b7ceb1f9c42f54c6574f65bb73e361a91bc593a69f85163f77b27ca44",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryVariableTerminalRegister948",
+    "source_sha256": "90d10e3f3d0b9741fda8c1423429c526f9cd2ef601134ebb4527edef42cdfbb5",
+    "log_sha256": "1bf025b4e46fc27950c0c7c43db7ee4f212e6053ce2fc98fa4d28d697911e6e6",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryVariableTerminalBoth948",
+    "source_sha256": "1114d60c9e3792d17554dbe7d3f146e6d8a8e3d956c199bb36c9a7ce2115ab8a",
+    "log_sha256": "c23f8d3788fa40ea684ef6b96fd8727de98c320039b0d4e62b7bf56412bf1775",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryVariableRecovery948",
+    "source_sha256": "b486f4bf8e6102bf8786e0c7d1c7e21f5ca7f08aaf0c7ec0b3a1f5e18cb9bed1",
+    "log_sha256": "9783153de498f943a54ea67db194cb9e7991f64af19560fe232244f37bf576d0",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryTerminalBoundBand948",
+    "source_sha256": "e382e167b3ab4bba943cb5ac9e8bc67a6a93d200876e6e27afea64b507fdbe6b",
+    "log_sha256": "774ae67401601348b65d464861adf261c430bef11ef8b9df51fc7602b5e34cf8",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryVariableReflectedRegister948",
+    "source_sha256": "26ca503b889c66327f5323e7ce79fb4d918bde26326f5567f592b0e6521a1f7e",
+    "log_sha256": "1b214e2b979029e5d453d0bfb211d63ee7b71b5148fa72c6e960760ad2ac39d2",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryVariableReflectedPacket948",
+    "source_sha256": "8641021369745e3a04e8022dbafe6e21e8daf5b618180337ce968d68cd0e3a6e",
+    "log_sha256": "b455b235329c31af798d6cbd40f581f3333f2a70e13392d206f6300022ea08af",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryVariablePhysicalBand948",
+    "source_sha256": "cc7eae96011ad09af41c4bcbd04198c0c2a875b8ebbb951d157881a99f95f172",
+    "log_sha256": "7cb33a9707bada1a09a82c268c3809684a3314dd126646ec04612b66384cb6ce",
+    "reports": 3
+  }
+]

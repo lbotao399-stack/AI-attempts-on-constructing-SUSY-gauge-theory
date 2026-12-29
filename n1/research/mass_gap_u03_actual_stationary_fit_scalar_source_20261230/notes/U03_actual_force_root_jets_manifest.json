@@ -1,0 +1,59 @@
+[
+  {
+    "name": "ActualStationaryForceChain948",
+    "source": "18bcb8793dcc2aaabcbdd4c76bf006352e723e92fc448287d5e55ec19e354403",
+    "log": "3e6a5c8e7bdcd944dbdfd21a3e524a739e9fa3c81b100b11eb074493a217c497",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryForceJets948",
+      "Mathlib"
+    ]
+  },
+  {
+    "name": "ActualStationaryForceSecondChain948",
+    "source": "c98ab31ea881383d3e4fdade40fa85aa25a4499658e0987f00fef906b652137f",
+    "log": "24c509bd437402df61e06f690c0307c87a704317e0a9e214da932c4bedfc1f5d",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryForceChain948"
+    ]
+  },
+  {
+    "name": "ActualStationaryRealBranchSmooth948",
+    "source": "51476564b61f4b2df46f024e31d23789099467514ae5f985f465a8e861cac798",
+    "log": "40478a8ccdc09dfd531e406c2ecf2fe92b780ce965fde815a255071bda404cbf",
+    "reports": 1,
+    "imports": [
+      "Mathlib.Analysis.Complex.CauchyIntegral",
+      "Mathlib.Analysis.Complex.RealDeriv"
+    ]
+  },
+  {
+    "name": "ActualStationaryRealBranchJets948",
+    "source": "7af4481d7adc6da67b3e9a49d9aacd540eb83fe1ab92bbc9db16b3f124d136ae",
+    "log": "e7ad0515e65117e68b078d84720cd5501b1af3ea220b8716bc55a462666eedab",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryRealBranchSmooth948"
+    ]
+  },
+  {
+    "name": "ActualStationaryForceHessianChain948",
+    "source": "51ccb344292a158a3c4c704b81c63de5c49635f5aacec3fe33f96704238154b4",
+    "log": "e208e26d638f89b53ec4d5f2364cafda08eea83e24e76b9faf6a75aac0acc528",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryForceSecondChain948"
+    ]
+  },
+  {
+    "name": "ActualStationaryForceRootJets948",
+    "source": "d30c4d3bc61a32157c4bde6df63a6a2516cc4354e0305cc286ed471693730bc4",
+    "log": "a35abee40ef34ec1193595e3f0d69bb950f2f542e50f6736994c3bb8be11b61b",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryRealBranchJets948",
+      "XuGap.ActualStationaryForceHessianChain948"
+    ]
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "main": "c1a25f45a8171aa6b684b414a522be67e27e27d5",
+  "files": {
+    "notes/U04-851-frozen-half-to-three-quarter-source-assessment-dec30.md": {
+      "sha256": "ac9cbb28518c01a917ce77a73b2b406770d72ae861620c08fae39c7c6ff51b82",
+      "git_blob": "0ca064e89475b90109749ba048477751ffb8ae92",
+      "existing_main_paths": []
+    },
+    "notes/U04-frozen-criterion-independent-partial-three-quarter-source-review-dec30.md": {
+      "sha256": "c8087831dc06acc834d2f8e68a05e8730c0a058d7ad32a4f98adacf9ebd6c5d2",
+      "git_blob": "e2ecb878bf6222ca3b37903ab56ffe813c68ae15",
+      "existing_main_paths": []
+    },
+    "notes/U04-frozen-criterion-independent-partial-three-quarter-source-review-dec30.superseded-pin.md": {
+      "sha256": "cfd950d15ead51a680f0e08c390e8ba1f582fe4ddd81cbf1e24b3effed8ba3ec",
+      "git_blob": "2e6634994f01bf7bc4f89ef9d5408c116bbb91c6",
+      "historical_pin_only_superseded": true
+    },
+    "notes/U04-B7-independent-frozen-three-quarter-review-dec30.md": {
+      "sha256": "1df1f04955ae564f526d621fad78af040157eede5893d73e3c80c4ac5bc3f2a0",
+      "git_blob": "31d99f3e080f821af3da507f25eb76d35857ec7b",
+      "existing_main_paths": []
+    },
+    "notes/U04-B7-independent-frozen-three-quarter-review-pin-erratum-dec30.md": {
+      "sha256": "e7960a7f3457430ba2dd73f7356e241e11132a91e19f2a34e8d8bae470de00ce",
+      "git_blob": "31c313b9a0483346177ece5e073288313110795c",
+      "existing_main_paths": []
+    },
+    "notes/U04-851-frozen-partial-criterion-pin-erratum-dec30.md": {
+      "sha256": "de907b29b66e8aaba3cc0ce5753cedd7b43c2f43fc2a5bb36ecdc82f92143385",
+      "git_blob": "93dd8c6e7af7cd41cb00503d00dec0082ffbcd41",
+      "existing_main_paths": []
+    },
+    "notes/U04-851-original-raw-Ward-rough-one-group-source-replacement-dec30.md": {
+      "sha256": "330b1dcdf0e610d5242a571f5099b314b2f2430c748744cd344752ccf3a5dab2",
+      "git_blob": "9229efd7827513a19a2778adf8eb4e875b17106a",
+      "existing_main_paths": []
+    },
+    "notes/U04-851-original-Regions2-P1-single-lattice-weighted-source-dec30.md": {
+      "sha256": "b97813762f9947db42d3d7aed909f2a203afcda82a27b793bc317dbdfb856ba4",
+      "git_blob": "52cb7143d0d85752bc80f0dfa69c9e44ab7ee580",
+      "existing_main_paths": []
+    },
+    "notes/U04-851-original-Repair2-compatible-pair-generated-cap-source-dec30.md": {
+      "sha256": "186d2f82c5c8db29f2b2404fe3954844d88f098ca93b0bb746cb0bf5cc74e469",
+      "git_blob": "68d9504769355b6c9a01b4518d00022438bbf54e",
+      "existing_main_paths": []
+    },
+    "notes/u10-actual-occupied-Curvature-Regions-weighted-source-dec30.md": {
+      "sha256": "c08f89da7340ee0208b373e3eaad3e2885391ccb4fd80ca00ae68a2953b91296",
+      "git_blob": "86d8e129dc1eeca3a025fef59bd2d15be773c861",
+      "existing_main_paths": []
+    },
+    "notes/u10-actual-occupied-single-lattice-band-normalization-dec30.md": {
+      "sha256": "6a46a2060e34eed9a6c71a494f85b2f16b0e67bce463625b3751dd6f26ab6db5",
+      "git_blob": "af059108dc658a6b90012ce60cd2120560bc97c8",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-M1-actual-Wilson-contour-weak-pair-and-full-collar-source-dec30.md": {
+      "sha256": "d02b8fd2b6ae4be46ce3ec42901d1c71b80f14d6e83911894c97cdb9db9af850",
+      "git_blob": "69e60d125510568e58b6bb6935253dac65d84fda",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-10-3-active-patch-selected-precision-actual-local-source-closure-dec30.md": {
+      "sha256": "eb7ba8862103b8866b5b1baa395dfac03c018d843073cebc89eeef8008112c78",
+      "git_blob": "e9c39e0ecdb2076e79b66c798c43757846b57c11",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-Components3-curved-occupied-real-jet-complete-read-source-dec30.md": {
+      "sha256": "5f5c32fc525b3f2ba6f01f4f1798f543e6c3568482308e845f44dc36d9098826",
+      "git_blob": "14d459eb9dc003e6659a6c90452f98a9e5e10147",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-Products7-actual-complete-multiroot-integrated-primitive-source-dec30.md": {
+      "sha256": "1c391ed59e8efcea44a4977e4f34edcdd40e2c12710b18a0acd2faa472e93310",
+      "git_blob": "15229b9fd32208906531c65687d94e762a1f8f55",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-Startup16-1-actual-high-order-Wilson-collar-source-dec30.md": {
+      "sha256": "a34d1658a1d018743cd704bea161a25b48eaeb98e4a243bde18075403a92ce32",
+      "git_blob": "25b455d31ba45201e8978864c31f023004991857",
+      "existing_main_paths": []
+    },
+    "notes/U13-original-Rotation3-actual-all-rank-rough-changed-region-word-price-dec30.md": {
+      "sha256": "a88de0d0670ea8a7c8d1338073351028eb223dea97622980d00a1ecc03d74d42",
+      "git_blob": "485b26f60fd7afc423a66f750e0e5678edce46b5",
+      "existing_main_paths": []
+    },
+    "notes/U03-851-original-Step5-wave-scalar-gauge-actual-reset-dec30.md": {
+      "sha256": "0078c92b780229bf5f29841fb911404675b8aa00983cc2fb2447edba59c8748b",
+      "git_blob": "8c6ef1ec0e81c406c28bf6a4271f9d62bd1d0318",
+      "existing_main_paths": []
+    },
+    "notes/U03_actual_stationary_generated_graph_jet_source.md": {
+      "sha256": "9cdbebab2ee037d755efbc90910e0b8f2cfea4f790ae69d0af83e34981ef3ee8",
+      "git_blob": "1c864f00af71c5b2fca4a91ce2cd2bc358b70be0",
+      "existing_main_paths": []
+    },
+    "notes/U03_actual_stationary_scalar_force_root_source.md": {
+      "sha256": "6fe047ddd3c1af8fbad7eb183c5f32445ee3a7d2d05ee3492fc313d8765971c4",
+      "git_blob": "0a70762f80bdb2bbc3102d7858a7c3c3ecaf69be",
+      "existing_main_paths": []
+    },
+    "notes/U10-851-original-Fixed-marks-integrated-generator-all-history-dec30.md": {
+      "sha256": "d91dacd07cd53ca50e43732ed5ca6087d96a4c4b7ac6dab88c1515db7fbf99c1",
+      "git_blob": "2b0ada35244ef3a1fb283b539e57996946f701fe",
+      "existing_main_paths": [
+        "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/notes/U10-851-original-Fixed-marks-integrated-generator-all-history-dec30.md"
+      ]
+    },
+    "notes/U10-851-original-November-positive-tree-seed-hit-dec30.md": {
+      "sha256": "84c576853626d58479c49bb2edd220640afdf98b7c749277d60aca59df2fa14d",
+      "git_blob": "9cf85b8f5880c674fcb7415c134ad0406bc138f4",
+      "existing_main_paths": [
+        "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/notes/U10-851-original-November-positive-tree-seed-hit-dec30.md"
+      ]
+    },
+    "notes/U10-851-original-10-25-actual-selected-ratio-residual-dec30.md": {
+      "sha256": "2fe42e18dc44c6920b2205d4555776bb4f72b12f76e7f1e7df7469120bf5a0b9",
+      "git_blob": "c99787aafc9def945b0abf7181ecbd089df1e664",
+      "existing_main_paths": []
+    },
+    "notes/U10-851-original-remote-E-principal-ordered-derivative-source-dec30.md": {
+      "sha256": "0c739178578425b50ebc31e7dabb569ee18f92994b51e23320c417d0f6fb6406",
+      "git_blob": "19014196fb59181d4b403caae01b8da8d0e2b261",
+      "existing_main_paths": []
+    },
+    "notes/U10-851-original-sharp-E-singleton-constant-affine-cancellation-dec30.md": {
+      "sha256": "1000ead2a668d771335c2cc379cc805fd180a7253437e60684b0a9349449995a",
+      "git_blob": "8d2537dc0c05883c023ed21f7a3d7e4edbc0256f",
+      "existing_main_paths": []
+    },
+    "XuGap/ActualOccupiedCellExponential.lean": {
+      "sha256": "10c52ab76d1a8f35aea8828508b20739761d1220754b4e77813ee2496d3ffd8e",
+      "git_blob": "e4329189736070e5738e6c91e17582538c1869cc",
+      "existing_main_paths": []
+    },
+    "XuGap/ActualOccupiedCellMoment.lean": {
+      "sha256": "c38cc37d6b27075c18cb3e43f370afcb789f51ebbeac80448807b1a49c524e56",
+      "git_blob": "6a3a5cf71053d451681af4299b942988d96ba87a",
+      "existing_main_paths": []
+    },
+    "XuGap/ActualOccupiedCellRowScale.lean": {
+      "sha256": "12782e70c5270f5a9b5ca460623deb67d458ebf55d1ca7e43ba800849815ed7d",
+      "git_blob": "dc2add95758560ec2721bbe1591451eede8685f7",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortResetSineFloor851.lean": {
+      "sha256": "11439a24991eec97ae573220f30a64fab66dfa942dbc3d7dbf151677d0673784",
+      "git_blob": "9534ac0d4bb77576891c6a8771cd2670efee75da",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortResetSineMesh851.lean": {
+      "sha256": "9561b82b9403f02a790f726befacabf40bd61a6ab930e13d1b5944e6c96dd4e9",
+      "git_blob": "22e36dd6bc49d6ed7fe2f9e12039dacdf75eddfe",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalRawComparisonCAR944.lean": {
+      "sha256": "8776c930dbce1cdfc2cb6c53ebda1bb5d9f55bb1452a8c3ebac77bb3815afee3",
+      "git_blob": "b9e5bdee9291e639a5dd27336a6190cba5b0f22f",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalRawComparisonNormal944.lean": {
+      "sha256": "8b8707bf74402058e5e10e64cf8beea8c10a6fc7c509c7a15ffadc3983d172b6",
+      "git_blob": "a94298996e652d402767de121d40f54ade7532c1",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalRawComparisonGroup944.lean": {
+      "sha256": "6512c83471185d6c99e29164fc1398cbb5338307c8e929a09603c00d91599386",
+      "git_blob": "5f9f604f85a0daedb7b04b16d69feb3622ea0fb0",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalRawComparisonPrice944.lean": {
+      "sha256": "db14461bf93f2c885f1bf399f13ddddeca665c84bd983778b48c4b79b445e71f",
+      "git_blob": "9f3d2f2722e8a080a29a94d5e2884e4f477bf93f",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortSelectedRatioResidual851.lean": {
+      "sha256": "63cffbea9434ed8423cc55432b3ad5fc85746c622dbf42a8709d34781ac4a393",
+      "git_blob": "e6c130a0a70a0931b351d6bae8796fa77a722298",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortSelectedCovRatioBudget851.lean": {
+      "sha256": "df4689e09cedae18ceba295190cbc2b211bb1e7bbf1013de2dbffab33b3da050",
+      "git_blob": "c1b366e4140dbee4f7372fb5cba3b8c113a0d748",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortSelectedRatioJets851.lean": {
+      "sha256": "d9a222195cc72132aced85948d3d3f85e0bfe561bbfd5c2b17b8314fdfaafa46",
+      "git_blob": "f89535406540a72d82f52faf3b94ccbd34d46f27",
+      "existing_main_paths": []
+    },
+    "XuGap/OriginalShortSelectedRatioLocalRate851.lean": {
+      "sha256": "b4b8de07c3786f3c1f3573d32fc50a3a8d7186198e0a8faa99dea6a407137411",
+      "git_blob": "21348182c9e394a08e75014d263477f23303880d",
+      "existing_main_paths": []
+    },
+    "notes/frozen_u03_actual_reset_sine_mesh_2.manifest": {
+      "sha256": "052c0d21acca9d546245dadef65f3dc6275e95fd40e4c9dadd95438df64996a8",
+      "git_blob": "0b24f92e251448fdda46a666565f599f76f0ba92",
+      "existing_main_paths": []
+    },
+    "notes/occupied-cell-MANIFEST.sha256": {
+      "sha256": "1fd844f9683c41f24477049a2ba255bc760df7b36c3880068b544c61a19a6ab0",
+      "git_blob": "fafe66cd201599606f13e84714383c9ecce8e869",
+      "existing_main_paths": []
+    },
+    "notes/occupied-cell-ORDER.txt": {
+      "sha256": "40d8c810d5d5d8d345f4597aa1f36faae8a2b904a5f49bd1a70cab9a0a6bf13c",
+      "git_blob": "bcc09b7a0b4908b04dc0826b4700016cc7f0ff93",
+      "existing_main_paths": []
+    }
+  },
+  "git_objects": [
+    "0992360b2935d173f30409d694a615f25f76e188 blob 34277",
+    "0af3494e8e99bbc22130965f8848da43fbe0af50 blob 27819",
+    "0b5c0f5b8866befacdf4454b1467a008cdf697c7 blob 8541",
+    "0b67192d241375244337a3e386cc60c5669e796a blob 13327",
+    "12b8fbc35cb90ba60fa0fa61975948fdc33c61af blob 15549",
+    "1ef67351493cd6eb3b4f2c9c4fcc570035972204 blob 20339",
+    "23f311b25a13055655190bd1f424938a5f5b4290 blob 20248",
+    "2aed01970a66f66d323d33ed362d1e66aabe5280 blob 21696",
+    "2d7533f6e81eb64d8a9b608248764072445d4367 blob 14064",
+    "2defd13a61842e148cf526e84dd05a93ce149c19 blob 29337",
+    "405ee400d23b32b4ea4bdf69bd671c8a1e94a5e2 blob 59071",
+    "410a60374454c009fc491f795d845805283f7f17 blob 10808",
+    "4f1e0a9942dfad5a1d19be55a3e58a076a69f916 commit 1232",
+    "5f5045f046215936ef2077bd1f3862057f91c112 blob 27146",
+    "5fa31f37472214c21bc8ca203415ab587ebfae4b commit 413",
+    "6733e4b85872a5f19ef58c725d7b51242c4d2bd8 blob 28070",
+    "675aca93ccc4f06c717cfcd21657901feff34368 blob 13061",
+    "6b5b14e9c0e6589d5c0e25181db3a5b9460f3299 blob 25551",
+    "6e9b4c707fe61b3e652d119cd70eb058fc749b41 blob 27604",
+    "702d2bc52d65bc6a58f90f4540b00a5fa5a1c3b1 blob 57240",
+    "71c4234fcddd2237c65bbe7ace0651e1700e4e4d blob 15770",
+    "78e89b5f5123d3c7a9104642d7f2c4751a5217e4 blob 26985",
+    "8f15ec7cbb92f9f578b34d0b69d17cec24aed34b blob 46573",
+    "9b74dea22bc3b6cf0aa8807c834afbf127780494 blob 12336",
+    "a2106e98cc36c0c0179f8c95f14cdcdd39bf1bb8 blob 26270",
+    "b02b1eb09ca4622023ba5ec0ac1bf3cbfb7130e9 blob 35683",
+    "b48862a87ad76d1e70707bb647f582671a73238f blob 10494",
+    "b6916fe451b79e9b3055ce184e9b7e9196dbba6a blob 14006",
+    "c538a7143c6f641ae5ad171ee5424b01d4a746b8 blob 14508",
+    "f7332454fb005e30cec2a97a8cb97eaced2631b5 blob 11118"
+  ],
+  "external_exact_sources": [
+    {
+      "git_blob": "693327be07b624cd7c98344da10f6c6bab533fbb",
+      "sha256": "1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24",
+      "source": "exact external November manuscript PDF; independently hashed, not copied into repository"
+    }
+  ]
+}

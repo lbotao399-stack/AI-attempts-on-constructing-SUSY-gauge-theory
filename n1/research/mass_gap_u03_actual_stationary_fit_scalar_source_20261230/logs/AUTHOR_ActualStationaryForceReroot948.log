@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryForceReroot948.reroot_force_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryForceReroot948.force_row_reroot' depends on axioms: [propext, Classical.choice, Quot.sound]

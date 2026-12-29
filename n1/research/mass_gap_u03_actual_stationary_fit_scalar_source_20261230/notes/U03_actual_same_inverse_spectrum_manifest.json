@@ -1,0 +1,34 @@
+{
+  "scope": "Exact actual PSD real and complex same-inverse spectral interval on same matrix/row caps, supplemental to corrected original rectangular dimension core. No independent eigenvalue numbers, no U03 grade. No pending full offset/entropy modules included.",
+  "base_manifest_sha256": "566bc9fc2be411ae292729e6f4a3831c4abfb9bd7a2053ca2b8e7557a9f91d4a",
+  "modules": [
+    {
+      "name": "ActualU03SameInverseSpectrum948",
+      "source": {
+        "path": "XuGap/ActualU03SameInverseSpectrum948.lean",
+        "size": 1437,
+        "sha256": "14454eb46cb96f295c9336dc14f6568716270c6b1b85abc1df59cc36e139a90d"
+      },
+      "log": {
+        "path": "ActualU03SameInverseSpectrum948.log",
+        "size": 273,
+        "sha256": "d2f9789c1a82db429d327904a45790c162c6f62b044971386d5461e6f974bdf5"
+      },
+      "ordinary_reports": 2
+    }
+  ],
+  "notes": [
+    {
+      "path": "U03_actual_rectangular_scalar_offset_erratum.md",
+      "size": 7647,
+      "sha256": "fe0a757224baef85cfbc47472ad63950c0052fde26d01e3cbf6cf6205e02722f"
+    },
+    {
+      "path": "U03_actual_entropy_normalized_scalar_source.md",
+      "size": 5177,
+      "sha256": "3359312bed7bd58d2b52ed3f2e42c4a7ae4125a6b35c5b9c55ef167088d0cdf5"
+    }
+  ],
+  "strict": "bash lean-audit/drafts/b7_group_author/run_fast.sh ActualU03SameInverseSpectrum948",
+  "peer": "B1 narrow mathematical ACCEPT full dimension and same inverse source; root exact code replay required."
+}

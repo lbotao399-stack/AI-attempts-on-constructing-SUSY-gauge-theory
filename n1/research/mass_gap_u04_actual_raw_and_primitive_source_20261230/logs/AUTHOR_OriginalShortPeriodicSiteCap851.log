@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalShortPeriodicDisplacement_injective851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalShortPeriodicSiteCap851' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.occupiedCellNorm_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOccupiedCellExpMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOccupiedCellMoment' depends on axioms: [propext, Classical.choice, Quot.sound]

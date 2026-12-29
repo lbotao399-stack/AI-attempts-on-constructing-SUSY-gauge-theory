@@ -1,0 +1,47 @@
+{
+  "scope": "Correct original full rectangular Gram target cardinal 6(L^4+1)V and same literal inverse/eigenpair rooted row bound. Old conditional hJ=12V cannot instantiate full \u03bb. No U03 grade. PSD wrappers, fitted wave/offset and entropy formal assembly pending.",
+  "modules": [
+    {
+      "name": "ActualU03RectangularTargetCount948",
+      "source": {
+        "path": "XuGap/ActualU03RectangularTargetCount948.lean",
+        "size": 748,
+        "sha256": "923c08f5192db26b0d06df57d4cac05725b425c868573c26b80b14d883f8889d"
+      },
+      "log": {
+        "path": "ActualU03RectangularTargetCount948.log",
+        "size": 129,
+        "sha256": "76aefdfc9a286af3d96cfeadb887b9a94d7f2dd5b65ce873ace1a953a266d2db"
+      },
+      "ordinary_reports": 1
+    },
+    {
+      "name": "ActualU03EigenpairRow948",
+      "source": {
+        "path": "XuGap/ActualU03EigenpairRow948.lean",
+        "size": 2997,
+        "sha256": "a35e6e4a00ed8070aad342e2d62ec5c35650e01a6016d8205ecd744658cc5937"
+      },
+      "log": {
+        "path": "ActualU03EigenpairRow948.log",
+        "size": 250,
+        "sha256": "29ee354fea5b94dabf81da10b7974225f99365dde2af2710e63401ba17e35e0f"
+      },
+      "ordinary_reports": 2
+    }
+  ],
+  "notes": [
+    {
+      "path": "U03_actual_rectangular_scalar_offset_erratum.md",
+      "size": 7647,
+      "sha256": "fe0a757224baef85cfbc47472ad63950c0052fde26d01e3cbf6cf6205e02722f"
+    },
+    {
+      "path": "U03_actual_entropy_normalized_scalar_source.md",
+      "size": 5177,
+      "sha256": "3359312bed7bd58d2b52ed3f2e42c4a7ae4125a6b35c5b9c55ef167088d0cdf5"
+    }
+  ],
+  "strict": "bash lean-audit/drafts/b7_group_author/run_fast.sh <module>",
+  "peer": "B1 independent narrow mathematical ACCEPT full target dimension and same fitted source, corrected affine parameter \u03b6=e^(wave/2)\u22121. B1 ACCEPT fixed-plateau entropy source. Actual variable schedule full-flat residual addendum pending peer. Exact code replay by root still required."
+}

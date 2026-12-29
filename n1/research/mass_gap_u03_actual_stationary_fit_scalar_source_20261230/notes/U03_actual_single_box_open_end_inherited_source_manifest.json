@@ -1,0 +1,40 @@
+{
+  "scope": "Original Ends(7)-(8), Stationary(2)-(3), single-box actual flat reference source only; no U03 score",
+  "modules": [
+    {
+      "name": "ActualStationarySingleBoxAlias948",
+      "source": {
+        "path": "XuGap/ActualStationarySingleBoxAlias948.lean",
+        "size": 4158,
+        "sha256": "9941d8c7f964f96f2d8bddaef6d60ce1d0c6dfa81a878454529032dcf288bd55"
+      },
+      "log": {
+        "path": "ActualStationarySingleBoxAlias948.log",
+        "size": 597,
+        "sha256": "f8da5a000360ebb994e0d60f743bd61fc46b49dbae9853cde585370670ab798b"
+      },
+      "ordinary_reports": 5
+    },
+    {
+      "name": "ActualStationarySingleBoxEndMass948",
+      "source": {
+        "path": "XuGap/ActualStationarySingleBoxEndMass948.lean",
+        "size": 3495,
+        "sha256": "ae7bf7ccb6e0a03bf3e44460ae45848577cf95d9142639353fcff3cdef9949cb"
+      },
+      "log": {
+        "path": "ActualStationarySingleBoxEndMass948.log",
+        "size": 382,
+        "sha256": "4a15f522e0a79bcaff2e065fef818148c3b3525df3f1ae1c649dc52807064d3a"
+      },
+      "ordinary_reports": 3
+    }
+  ],
+  "source_note": {
+    "path": "U03_actual_single_box_open_end_inherited_source.md",
+    "size": 9257,
+    "sha256": "6d26c6fe959f16a2d8444717b9e9a0f19428c6b9c7ad2c2ce3df446b48dbed9f"
+  },
+  "strict_command": "bash lean-audit/drafts/b7_group_author/run_fast.sh <module>",
+  "dependency": "ActualStationaryOpenAliasMajorant948 (prior archived exact)"
+}

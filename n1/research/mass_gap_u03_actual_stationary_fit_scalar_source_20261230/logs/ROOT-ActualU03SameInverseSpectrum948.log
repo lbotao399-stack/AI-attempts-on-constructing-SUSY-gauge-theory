@@ -1,0 +1,6 @@
+'XuGap.ActualU03SameInverseSpectrum948.actual_same_inverse_spectrum_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03SameInverseSpectrum948.actual_same_inverse_spectrum_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

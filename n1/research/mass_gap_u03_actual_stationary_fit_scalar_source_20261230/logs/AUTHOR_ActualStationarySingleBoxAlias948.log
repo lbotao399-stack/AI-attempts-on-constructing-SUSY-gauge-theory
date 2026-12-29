@@ -1,0 +1,7 @@
+'XuGap.ActualStationarySingleBoxAlias948.decay5_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySingleBoxAlias948.product5_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySingleBoxAlias948.alias_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationarySingleBoxAlias948.single_box_alias_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationarySingleBoxAlias948.box_alias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

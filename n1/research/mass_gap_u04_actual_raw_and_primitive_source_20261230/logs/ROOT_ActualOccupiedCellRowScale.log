@@ -1,0 +1,2 @@
+'XuGap.actualOccupiedCellScaleArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOccupiedCellRowScale' depends on axioms: [propext, Classical.choice, Quot.sound]

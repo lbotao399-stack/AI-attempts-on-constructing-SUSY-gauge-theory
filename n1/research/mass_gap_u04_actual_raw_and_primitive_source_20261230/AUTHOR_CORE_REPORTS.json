@@ -1,0 +1,54 @@
+{
+  "OriginalShortSelectedRatioResidual851.log": {
+    "sha256": "377078ba18d72123b2e90f5587066c71e0e9c21a1702e49769e4f51168629ddb",
+    "reports": 3
+  },
+  "OriginalShortSelectedCovRatioBudget851.log": {
+    "sha256": "2f20e2b7844fbc5bb417aeff6d0dfd589872d4b7d1634f606062f252f47d967b",
+    "reports": 1
+  },
+  "OriginalShortSelectedRatioJets851.log": {
+    "sha256": "6de09e817b943c24524f499606e31314e64bf2eb7f65e6d5d3f8b5cb338202d8",
+    "reports": 3
+  },
+  "OriginalShortSelectedRatioLocalRate851.log": {
+    "sha256": "9eca5df6ef3c8a659976a1ea66e91516650fc4e692eded3b229408e8885da298",
+    "reports": 1
+  },
+  "OriginalShortResetSineMesh851.log": {
+    "sha256": "e45d6c431f6f9014398778bd9c5158c0584ddd7d5ba631e36bfc3aa48951a7a3",
+    "reports": 3
+  },
+  "OriginalShortResetSineFloor851.log": {
+    "sha256": "fa8f9c1c16de4392731f850625aee29e7124b6033495f713770f882e1f29b081",
+    "reports": 1
+  },
+  "ActualOccupiedCellExponential-continuation.log": {
+    "sha256": "0a917292d4c11b3d0c86e04ab4ae42c32bbfa1a8107ea230c5d54fd0ec936e29",
+    "reports": 1
+  },
+  "ActualOccupiedCellMoment-continuation.log": {
+    "sha256": "5a3459f55190b36434450550914d8cd1fbc8721985cc60bf5bb21dfff30779e4",
+    "reports": 3
+  },
+  "ActualOccupiedCellRowScale-continuation.log": {
+    "sha256": "30e0601a1a478cdb144eb8fe3009286c92ddd8244c384967efa412a38939a8db",
+    "reports": 2
+  },
+  "u13-raw-comparison-car-strict-v4.log": {
+    "sha256": "edf83361f4cb6c256f33f59b800d6d22bd95d8754ff31442f7bfd8b9403d68bb",
+    "reports": 5
+  },
+  "u13-raw-comparison-normal-strict-v1.log": {
+    "sha256": "e5ddaf542dad31fec0eecf51161900c28ab3d07758d56ec2ac1d3933194f19d4",
+    "reports": 4
+  },
+  "u13-raw-comparison-group-strict-v6.log": {
+    "sha256": "5ab070e42913b3fe048cc5878bc413ce384afcea36518fe17dd3ae22c438b81f",
+    "reports": 4
+  },
+  "u13-raw-comparison-price-strict-v1.log": {
+    "sha256": "e465a656b00e62398dcd0d1714e6b4d514fa53a3c1fd49ffb4c1ba9639d8941c",
+    "reports": 7
+  }
+}

@@ -1,0 +1,5 @@
+Actual embedded compressed inverse gives target Gram floor and direct relative determinant. strict trust0 warningsAsError 2 modules/3 reports; original actual inverse adjoint Euclidean norm and row/col budget.
+c0657c86d84e1ddab1450adf2b879a2bb2e153afcae55f5567abb69b55d06fb4  XuGap/OriginalShortRectInverseFloor851.lean
+074643c0f02c8e5476664d21d8d468a254eaabf43ac26a66aa0585d0a78ee152  OriginalShortRectInverseFloor851.log
+cc40dde7fd4115cf59553968070990cf358412190cd361e9283233983bbda0ef  XuGap/OriginalShortRectRelativeInverse851.lean
+269593300034b99f6f1e0446cb3261525714a70bf66262e71da61e129e530056  OriginalShortRectRelativeInverse851.log

@@ -1,0 +1,14 @@
+# Original U04 local source and frozen partial-criterion evidence
+
+Author and independent reviewers: B1, B7 and U13, OpenAI GPT-6 working with Li Botao. Original U1.U04 weight8 criterion is unchanged. This is a research source archive only, not a scoring transition and not a claim of the full actual physical result. The final independent criterion recommendations support 1/2→3/4 *after complete exact root adoption and replay*, HOLD grade1. At this archive build the official U04 remains 1/2 and U1 remains 65/10.
+
+The mathematical evidence is the original same P1 strict half-cap, actual compatible repaired P0/H generated graph source and selected root geometry, complete local multiroot source and all-rank grouped raw sign, and original charge-paired raw Ward deletion. These are genuine source estimates under named original admitted trajectory/primitive conditions. The complete typed finite-law→all-history unmarked and marked regular/forced source, full physical normalized current and Short limit are still open; this archive does not discharge U03 or any other gate.
+
+## Exact evidence and replay status
+
+- Three signed criterion notes and pin-only errata: authors and two independent scope reviewers. The initial U13 typo is retained as superseded historical receipt, with corrected exact force-root pin and final Products7 addendum. Root independently verifies all exact primary source hashes, 30 local Git object refs and exact November PDF Git/SHA256 (external manuscript not copied here). The actual original rubric/assessment names and weights are untouched.
+- Prior main has byte-identical 12 generator +2 packing +3 seed modules with exact root logs; 8 additional relative/jet/intersection modules also on main. Original archive hashes rechecked. Do not double-count.
+- New source modules are preserved with exact author receipts: 13 core sources, 38 standard axiom reports (4+8+20+6) and 17 additional author-only modules/35 reports. The exact report inventory gives the counts; no independent root replay claimed for all of them. The core includes one shared U03 sine reset pair, counted once. No unfinished P1 Lean specialization is claimed.
+- Root independent fresh strict Lean 4.19 replay currently succeeded for the three occupied-cell modules (six standard reports) before this snapshot. Remaining sine2, CAR4 and ratio4 sessions are running; later exact root receipts are required before score review. This archive is not the final replay/adoption gate. Author-only and root-verified logs are separated by filenames.
+
+All mathematical sources and formal code are preserved unchanged, except the separate signed errata and this root scope. The two companion source inventories specify exact bytes. No score files modified; use the existing frozen diagnostic verifier for any later transition.
