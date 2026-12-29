@@ -1,0 +1,27 @@
+allocation 1/6 0 0 1 2 color -1 f/r,fprime [0, 0]
+allocation 1/6 0 0 2 1 color -1 f/r,fprime [0, 0]
+allocation -1/12 0 0 1 2 color -1 f/r,fprime [0, 0]
+allocation -1/12 0 0 2 1 color -1 f/r,fprime [0, 0]
+allocation -1/12 1 0 1 2 color -1 f/r,fprime [0, 0]
+allocation -1/12 1 0 2 1 color -1 f/r,fprime [0, 0]
+allocation -1/6 0 1 0 2 color -1 f/r,fprime [0, 0]
+allocation -1/6 0 1 2 0 color -1 f/r,fprime [0, 0]
+allocation 1/6 1 0 1 2 color -1 f/r,fprime [0, 0]
+allocation 1/6 1 0 2 1 color -1 f/r,fprime [0, 0]
+allocation -1/6 1 0 1 2 color -1 f/r,fprime [0, 0]
+allocation -1/6 1 0 2 1 color -1 f/r,fprime [0, 0]
+totals gauge cubic local-current f/r,fprime [0, 0]
+heat moments {} {}
+punctured coefficients 0 0
+heat radial differences A 0 Bconst 0 Blog 0 finite total 0
+coeff count 14 {(3, 2, 1): 1/6, (3, 2, 0): -1/9, (3, 1, 1): -1/2, (3, 1, 0): 2/9, (3, 2, 2): -1/18, (3, 1, 2): 2/9, (2, 2, 0): -1/9, (2, 2, 2): -5/18, (2, 2, 1): 4/9, (2, 1, 1): 2/3, (2, 1, 0): -4/9, (2, 3, 1): -1/6, (2, 3, 0): 1/9, (2, 3, 2): 1/18}
+group {(3, 2): -theta**2/18 + theta/6 - 1/9, (3, 1): 2*theta**2/9 - theta/2 + 2/9, (2, 2): -5*theta**2/18 + 4*theta/9 - 1/9, (2, 1): 2*theta/3 - 4/9, (2, 3): theta**2/18 - theta/6 + 1/9}
+left (-6*z**3 + 27*z**2 - 10*z + 1)/(9*(z**5 + 5*z**4 + 10*z**3 + 10*z**2 + 5*z + 1))
+right 2*(4*z - 1)/(9*(z**5 + 5*z**4 + 10*z**3 + 10*z**2 + 5*z + 1))
+numerical 0.0432098765432098765432098765432
+exactL 5/486
+exactR 8/243
+-8*t**2*(t*th**2 - 2*t*th - 2*t + th + 1)/3
+-8*th**2/3 + 8*th/3 + 8/3
+-20/81 - 2*log(3)/9 + 2*log(2)/9 -0.337016937604283443
+PASS exact covariant gauge-domain difference
