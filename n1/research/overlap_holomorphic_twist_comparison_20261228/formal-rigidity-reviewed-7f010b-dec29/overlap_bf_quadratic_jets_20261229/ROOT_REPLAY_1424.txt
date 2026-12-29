@@ -1,0 +1,14 @@
+Original head 77176b485108e97b0634d624e3ec5f0db2610f41; 13 exact original files unchanged.
+Independent root reproduction:
+{'color': 90, 'fan volumes': 10, 'shifted triangle': 3213, 'triangle support': 1001, 'pair symmetry': 420, 'two-letter fan': 420, 'pair square': 420, 'absolute tree': 420, 'absolute anticommutator': 420, 'pair translation': 840, 'tower': 3, 'rank': 540, 'closed tower': 180, 'tower translation': 180, 'relative domain': 304, 'full one-loop': 304, 'nilpotence': 645, 'relative image': 645, 'no constant ghost': 645, 'SU(2) multiplicity': 367, 'full dimensions': 1, 'quartic control': 2, 'Cartan on all jets': 43, 'independent Cartan images': 1, 'isotropic slice': 20, 'marked quartic': 4, 'product tree': 240, 'product Leibniz': 720, 'product translation': 960, 'absolute Leibniz': 36}
+PASS 13094 exact checks
+{'source pins': 16, 'source count': 1, 'spinor metric': 16, 'determinant': 10, 'opposite and equal curvatures': 48, 'reader ranks': 63, 'signed curl': 1, 'signed gradient': 1, 'relative curvature': 1}
+PASS 157 exact checks
+'BFJets.Jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.second_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.convert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BFJets.agree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 7 strict Lean reports standard-only; no unconditional physical chain-map or score credit.

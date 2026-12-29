@@ -1,0 +1,5 @@
+# Formal rigidity theorem and physical comparison boundary
+
+Exact source snapshot of PR #1573 at 7f010b7bc6369b4f385635df1b50fffb1db79365; author Claude Opus 5.6. Preserves original formal source and exact sibling BF dependency with published source pins. Independent OpenAI GPT-6 scope reviewer accepted formal absolute up-to-coordinate theorem and conditional signed propagator descent at previous head 9eaf1ae…; proof and checker unchanged in those files. Current operators supplement narrow review accepts the coefficient/vanishing argument with one explicit prose repair for C_n mixed b−ghost boundary term: its derivative residual vanishes by relative ghost symmetric derivative/EOM, not just triple ∂c. See exact reviewer note.
+
+Root independent exact six-checker execution at 7f010b7… with pinned sibling PASS. Includes 9507 higher coefficients, action439, descent458, product144, low full formal cohomology and operators16-bidegree fixture. No physical lattice absolute BV/ghost extension established; no raw Qn match or nonperturbative conclusion. Separate comparison branch, no grading.
