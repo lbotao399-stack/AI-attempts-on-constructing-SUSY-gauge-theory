@@ -1,0 +1,33 @@
+Independent root exact 8 checker runs (all EXIT0). Conditional ordinary prescription only.
+check_twist_comparison_BS_qP_ordinary_covariant_current_Weyl_contact_residual_dec29.py
+2 1 0 -1/9
+total 1/9 factor -2*(k0**4 + 2*k0**2*k1**2 - 3*k0**2 + k1**4 - 3*k1**2 + 1)/3
+PASS exact covariant current residual angular contact
+check_twist_comparison_BS_qP_ordinary_covariant_gauge_residue_split_dec29.py
+2 0 1/18
+total gauge sphere residue 0
+PASS exact split clover Wilson force gauge-fix residues
+check_twist_comparison_BS_qP_ordinary_covariant_force_common_scale_square_cancellation_dec29.py 0
+held UV -1/9 soft -1/9 UV finite 11/108 pos finite 49/216 mass shift -17/54
+force residual combined common mass finite 1/72
+PASS covariant force Gaussian common-total-scale cancellation with square; GF= 0
+check_twist_comparison_BS_qP_ordinary_covariant_force_common_scale_square_cancellation_dec29.py 1
+held UV -1/9 soft -1/9 UV finite 1/9 pos finite 47/216 mass shift -17/54
+force residual combined common mass finite 1/72
+PASS covariant force Gaussian common-total-scale cancellation with square; GF= 1
+check_twist_comparison_BS_qP_ordinary_Maxwell_longitudinal_lower_Ward_gradient_dec29.py 0
+unexpected power UV 3 -2 0
+lower uv,soft,finiteUV,posFinite,shift,finite 0 0 7/108 -7/108 0 0
+PASS exact ordinary lower gradient Schwinger Ward ledger
+check_twist_comparison_BS_qP_ordinary_Maxwell_longitudinal_lower_Ward_gradient_dec29.py 1
+unexpected power UV 2 -2 0
+lower uv,soft,finiteUV,posFinite,shift,finite 1/72 0 -11/432 7/432 0 -1/108
+PASS exact ordinary lower gradient Schwinger Ward ledger
+check_twist_comparison_BS_qP_ordinary_Maxwell_longitudinal_direct_high_gradient_dec29.py 0
+UV finite 3 31/540
+finite alpha-positive with pole removed -11/108 UVfinite 11/108 sum 0
+PASS exact ordinary direct gradient Schwinger ledger
+check_twist_comparison_BS_qP_ordinary_Maxwell_longitudinal_direct_high_gradient_dec29.py 1
+UV finite 2 -1/90
+finite alpha-positive with pole removed 503/12960 UVfinite -119/3240 sum 1/480
+PASS exact ordinary direct gradient Schwinger ledger
