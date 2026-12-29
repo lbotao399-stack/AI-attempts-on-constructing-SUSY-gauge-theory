@@ -1,0 +1,58 @@
+{
+  "scope": "Exact strict literal cyclic weight, independent original repair instruction sample and uniform marks, actual physical Haar frames/product priority measure, whole raw tag/tree/link followed by complete auxiliary read unit. Given actual displacement cycle roster and positive normalizers (proved source-level; separate strict positivity pending). Deterministic repair and actual source occurrence remain conditional. No independent root replay or grade.",
+  "complete_raw_lock": {
+    "path": "U03_actual_complete_raw_read_strict_manifest.json",
+    "size": 909,
+    "sha256": "304d7fe392d7e32ab3a903f86e6145ac2ae65a6ad9fffce056f91aab4a58cce5"
+  },
+  "source_note_lock": {
+    "path": "U03_actual_complete_raw_tree_repair_source_manifest.json",
+    "size": 2479,
+    "sha256": "3aeb23bc8888d32efbccee716e89b28df7102fabad8e6440c33cb0cbbf51541f"
+  },
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionCycleWeight948.lean",
+        "size": 2266,
+        "sha256": "8f223ce4c42b9fb86b19ffcb804a29c84eb05c1333ca3b80cbbebb1accd5f3e2"
+      },
+      "log": {
+        "path": "ActualRepairInstructionCycleWeight948.log",
+        "size": 262,
+        "sha256": "0e40cd4e3f5f827e2fc0a17e2b37877fdab43f28c584cf199ffd4faa2a5334f0"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionJoint948.lean",
+        "size": 3320,
+        "sha256": "0e96f31ec00ef98380b7796471b8d4bf5ed229f2cb0328abc4300ba255558820"
+      },
+      "log": {
+        "path": "ActualRepairInstructionJoint948.log",
+        "size": 349,
+        "sha256": "ba49d141293a88f03b46a5768e31629d258280f03b8f72761737ae83489cb38f"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRepairRead944.lean",
+        "size": 1820,
+        "sha256": "e2f4d009567801a29d033f147b7f85718e179325eb91896ce52cd032cbf78194"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRepairRead944.log",
+        "size": 133,
+        "sha256": "2d8facbea3943a65dae41533b2a937b9cf6c0feefac80ca99e4b7f7a9ea51a16"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0
+    }
+  ],
+  "total_ordinary_author_reports": 6
+}

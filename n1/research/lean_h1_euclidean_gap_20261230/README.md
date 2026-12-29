@@ -212,6 +212,49 @@ nontrivial path filter. It holds precisely when $Pw=w$.
    failure on that finer filter. No rate or uniformity over all unit
    vectors follows.
 
+## What one probe can determine
+
+Fix the resolution. Choose a vector $v$ for which $(P_q-P)v\ne0$ whenever
+$P_q\ne P$, simultaneously for rational $q$. Such vectors form a dense
+$G_\delta$ by [GenericProbe](GenericProbe.lean), including when the
+Hilbert space is nonseparable. This is an existence assertion. It gives
+no guarantee about a preselected local word.
+
+For $d>0$, one bound on this vector's even readings, with some finite
+prefactor and at arbitrarily late good times, is equivalent to the full
+word criterion and the invariant-mass bound at $d$. Indeed, if
+$\|D\|>\exp(-d)$, choose a rational cut strictly between
+$-\log\|D\|$ and $d$. The bound kills the vector component in that band.
+The choice of probe forces the whole band to vanish, contradicting
+the step norm. See [SingleBound](SingleBound.lean) and
+[ProbeRate](ProbeRate.lean).
+
+Assume now $\|D\|>0$. Write $a_n=\|D^{n+1}v\|^2$ for the absolute
+ground-subtracted reading at time $2(n+1)$. Define
+
+$$
+r_n=a_{n+1}/a_n,\qquad m_n=-\tfrac12\log r_n.
+$$
+
+All denominators are positive. Symmetry and Cauchy–Schwarz give
+log-convexity. The consecutive norm ratios are bounded by $\|D\|$,
+and a smaller common upper bound would, by multiplication of the
+ratios and the single-probe criterion, lower the operator norm.
+Thus $r_n$ increases weakly to $\|D\|^2$ and $m_n$ decreases weakly to
+$-\log\|D\|$. These limits require no prior gap.
+[EffectiveMass](EffectiveMass.lean) gives a gap exactly when some
+fixed positive lower bound on $m_n$ holds at arbitrarily late times.
+
+Under the original continuum hypotheses the nonzero case has a largest
+admissible mass $e=-\log\|D\|>0$. Every finite $m_n$ is **strictly
+above** $e$. Otherwise the scaled readings $\exp(2(n+1)e)a_n$ would
+be nondecreasing from that time on and positive. They converge to zero
+by the closed-threshold result. See [StrictFinite](StrictFinite.lean)
+and [ProbeOutput](ProbeOutput.lean). The entry
+[probe_from_continuum](ContinuumProbe.lean) keeps the other case
+$D=0$ separate. In that case all positive rates are admissible
+and there is no logarithmic estimator.
+
 ## Inputs still needed for a physical application
 
 The [input table](INPUTS.md) tracks the original argument types.
@@ -254,10 +297,10 @@ Use the [pinned H1 environment](../mass_gap_formal_20261227/README.md#5-reproduc
 In that Lake directory build the existing target **XuGap.ContinuumGap**
 once. Run **lake env bash ../lean_h1_euclidean_gap_20261230/check.sh**.
 The script writes new objects only into a temporary directory.
-The 42 proof modules query 102 theorems and 11 definitions.
+The 53 proof modules query 130 theorems and 17 definitions.
 [Inspect.lean](Inspect.lean) is a separate read-only client. It checks the
 declaration owners and kinds, recursively collects axioms, checks the upstream terminal
-is used by both chart implications, and compares their leading binders, including implicit and instance
+is used by all three chart implications, and compares their leading binders, including implicit and instance
 arguments, by binder information and domain expressions. It counts 20
 explicit inputs.
 
@@ -265,9 +308,9 @@ The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and the commands
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order
 with the checked upstream objects on LEAN_PATH. The client used the same flags.
-All 113 reports had exactly the standard axioms **propext**,
+All 147 reports had exactly the standard axioms **propext**,
 **Classical.choice**, **Quot.sound**. The client recorded **TELESCOPE identical 20**
-twice. It visited 61,248 names for **gap_and_euclidean_decay** and
+three times. It visited 61,248 names for **gap_and_euclidean_decay** and
 61,270 for **word_readout_from_continuum**, including library
 and generated declarations. The **optimal_mass** query visited 31,846 names.
 The **energy_ac** and **word_cluster** queries visited 37,594 and
@@ -275,6 +318,9 @@ The **energy_ac** and **word_cluster** queries visited 37,594 and
 the orbit and null-set steps, polarization and Riemann–Lebesgue.
 The **spacetime_words** query visited 39,773 names and requires the
 line marginal, uniform boost estimate, drift, closed subspace and compactness steps.
+The **probe_from_continuum** query visited 61,360 names and requires
+the original theorem, recovery of the step norm, strict finite-time
+comparison and exclusion of positive energy atoms.
 [SHA256SUMS](SHA256SUMS) binds the exact sources.
 This is a kernel check and author-side scope audit. No grading or independent
 physical sign-off is claimed.

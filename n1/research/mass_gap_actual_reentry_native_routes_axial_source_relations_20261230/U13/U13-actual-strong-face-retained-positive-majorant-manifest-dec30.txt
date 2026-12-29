@@ -1,0 +1,2 @@
+ae62f4f02b5cd0298cb86aaaa2fce360ae0836aba347db256e781d64dd688b11  U13-actual-strong-face-tilt-positive-retained-majorant-and-full-local-rare-source-dec30.md
+a767b948464fbd4977ed5ae8d78220aac4c161a9b9a1ec98dfad23a3d827d838  U13-actual-strong-face-retained-positive-majorant-peer-scope-dec30.md

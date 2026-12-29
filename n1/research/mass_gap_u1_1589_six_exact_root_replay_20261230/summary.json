@@ -1,0 +1,37 @@
+{
+  "original_scientific_head": "5fa31f37472214c21bc8ca203415ab587ebfae4b",
+  "source_locks": 1228,
+  "fresh_target_modules": 256,
+  "fresh_non_target_donors": 218,
+  "cached_exact_source_donors": 754,
+  "fresh_target_reports": 1688,
+  "fresh_donor_reports": 1010,
+  "failed": 0,
+  "blocked": 0,
+  "packets": {
+    "mass_gap_signed_transport_and_local_variation_20261229": {
+      "target_modules": 39,
+      "reports": 323
+    },
+    "mass_gap_charged_comparison_and_connected_expansion_20261229": {
+      "target_modules": 54,
+      "reports": 255
+    },
+    "mass_gap_coincident_and_separated_ward_measurements_20261229": {
+      "target_modules": 58,
+      "reports": 478
+    },
+    "mass_gap_local_insertions_and_contact_bounds_20261229": {
+      "target_modules": 44,
+      "reports": 274
+    },
+    "mass_gap_physical_pair_slots_and_boundary_spectra_20261229": {
+      "target_modules": 38,
+      "reports": 247
+    },
+    "mass_gap_mass_flux_and_sharp_magnetic_readings_20261229": {
+      "target_modules": 23,
+      "reports": 111
+    }
+  }
+}

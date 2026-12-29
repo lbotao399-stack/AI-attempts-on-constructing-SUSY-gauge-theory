@@ -1,0 +1,17 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "exact finite H read-coordinate source only; math-only, no grade",
+  "files": [
+    {
+      "name": "u10-actual-even-gauge-H-isolated-E2-read-coordinate-source-dec30.md",
+      "bytes": 8756,
+      "sha256": "dd2f1aafdd44f05baa7b503be2d62c58294be53e99536f55b32af369f94ded65",
+      "peer": "B1/B7/U13 narrow ACCEPT finite H E plane, -I and D,K transitive exclusion of lower/profile/spin read coordinates, complete actual H-averaged maps only; full exterior arrays/forced/source remain"
+    }
+  ],
+  "prior_manifest_peer_addendum": {
+    "source": "u10-actual-rank-changing-region-fixed-hard-threshold-bare-vs-later-energy-dec30.md",
+    "sha256": "70f7c4f72192fbc59c709be99535514173f5a92f6d658e122d566e7537448ca0",
+    "B1": "Narrow ACCEPT fixed actual hard threshold, bare sharp residual e^-c y but c not UV threshold, later fine-only clipped price βtτ ≠β, hard noise/outgoing coarse flag distinct. Charge §1 explicitly allows integer-change compulsory seed in regular logarithm; phase-blind charged scalar HOLD. No grade."
+  }
+}

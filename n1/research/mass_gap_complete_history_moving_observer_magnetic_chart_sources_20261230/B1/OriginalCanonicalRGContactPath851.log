@@ -1,0 +1,7 @@
+'XuGap.OriginalCanonicalRGSource851.contactWord_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.ContactPath.eval_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.ContactPath.eval_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.ContactPath.read_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.ContactPath.history_read' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryRawHaarGaugeChart944.gaugeEquiv_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRawHaarGaugeChart944.rawGaugeDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryRawHaarGaugeChart944.rawGaugeRead' depends on axioms: [propext, Classical.choice, Quot.sound]

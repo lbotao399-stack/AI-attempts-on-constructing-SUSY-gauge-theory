@@ -1,0 +1,2 @@
+'XuGap.ActualU03StartupGaugeDensity948.literal_startup_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03StartupGaugeDensity948.literal_startup_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

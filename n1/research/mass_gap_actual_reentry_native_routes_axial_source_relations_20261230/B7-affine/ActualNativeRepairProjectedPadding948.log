@@ -1,0 +1,18 @@
+'XuGap.ActualNativeRepairProjectedPadding948.actual_ball_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairProjectedPadding948.actual_lift_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairProjectedPadding948.actual_projected_padding_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairProjectedPadding948.actual_projected_padding_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairProjectedPadding948.actual_ball_overlap_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairProjectedPadding948.actual_separated_component_pads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

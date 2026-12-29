@@ -1,0 +1,9 @@
+'XuGap.OriginalCanonicalRGSource851.original_U02_retained_blade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.original_U02_retained_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.original_U02_weighted_retained_blade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

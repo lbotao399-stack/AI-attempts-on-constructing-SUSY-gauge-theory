@@ -1,0 +1,42 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "actual local gauge primitives and pure-gauge scalar source refinements; charged energy obstruction separate, math-only no strict Lean, no grade",
+  "remaining": "Actual original complete normalized interacting fixed gauge-only 2/4: physical-vs-flat nonlinear R(22); true N-start vs t-start (26) full marked array and signed generated history/primitive caps. Original actual U05/U06 OS/RP source contracts remain upstream. Charged phase scalar later fine-only topology has no hard beta energy proof from current geometry.",
+  "files": [
+    {
+      "name": "u10-actual-gauge-loop-signed-Laurent-division-variable-plateau-source-dec30.md",
+      "sha256": "780f467dae84140c773e6a41cab46065a5e4b5d096d20ea514d1b65db1d2a65b",
+      "bytes": 10783,
+      "peer": "B7/U13 ACCEPT exact loop Laurent division, actual A0 inherited L^-2Υ/zero kinetic, finite truncated plateau/delay",
+      "class": "gauge unmarked primitive"
+    },
+    {
+      "name": "u10-actual-gauge-Lid-fid-Lcut-fcut-one-tag-primitive-coefficient-source-dec30.md",
+      "sha256": "e9f2fc57bb60c25623ab42511f4595206bed5c7405381d79586f29b7bbd1a1ce",
+      "bytes": 14354,
+      "peer": "B7/U13 ACCEPT literal no-hole ΔL/f and ordinary plus one-tag coefficient tail before Gram; actual local path/frame source retained",
+      "class": "gauge local cut primitive"
+    },
+    {
+      "name": "u10-actual-even-gauge-raw-t-scalar-insertion-complete-signed-history-source-dec30.md",
+      "sha256": "20d40773a4746124325c8c5f57a3e96b889707a7fbc43a036bedee23fa518933",
+      "bytes": 8807,
+      "peer": "B1/B7 ACCEPT literal gauge-only scalar at raw t on original carried signed history, one physical Z; no projected birth/contact, true mixed step later",
+      "class": "pure gauge scalar routing"
+    },
+    {
+      "name": "u10-actual-even-gauge-Short27-exact-zero-raw-coordinate-remainder-dec30.md",
+      "sha256": "c6b5e577e64f1c0afc3ac2f1480727162aea4dfcc091b73c914c553fa8d9e25a",
+      "bytes": 5035,
+      "peer": "B1 ACCEPT exact same fixed raw Fields choice and complete column lift, Q_s=z_s=0; (26) and physical-flat (22) remain",
+      "class": "pure gauge exact raw coordinate"
+    },
+    {
+      "name": "u10-actual-rank-changing-region-fixed-hard-threshold-bare-vs-later-energy-dec30.md",
+      "sha256": "70f7c4f72192fbc59c709be99535514173f5a92f6d658e122d566e7537448ca0",
+      "bytes": 5823,
+      "peer": "deterministic/energy scope peer requested from B1 (pending); source analysis only, not accepted strong phase claim",
+      "class": "separate charged topological energy obstruction"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "New exact local axial density, near-sharp raw index action, finite local relative rank and RG divergence accounting; source-only independent review; no phase-pressure or grade",
+  "sources": [
+    {
+      "name": "u10-actual-local-overlap-axial-density-rank-and-divergence-source-dec30.md",
+      "bytes": 7875,
+      "sha256": "922f4c4e55f246a081d0412b8c91689a0eeb0e718d5ffabb0834db1eddf70c9e",
+      "peer": "NP ACCEPT pointwise spin trace, actual changed block owner and weighted local q, exact scalar test divergence signs"
+    },
+    {
+      "name": "u10-actual-gapped-overlap-local-axial-density-variation-pair-current-source-dec30.md",
+      "bytes": 6245,
+      "sha256": "0c6fb6167828425ebda1092e53f3442f9ff46e9e5d81a1941bb3673cc079ec64",
+      "peer": "NP ACCEPT actual gapped path dotP identity, localized true link derivative and real antisym pair divergence, no arbitrary rank path"
+    },
+    {
+      "name": "u10-actual-bare-trisection-energy-near-sharp-index-action-source-dec30.md",
+      "bytes": 12972,
+      "sha256": "833f5d930e3d5ceadeb49c710cba87f697ed76362bd386b9b8d7563ad1d2cf34",
+      "peer": "NP ACCEPT scientific deterministic raw bound using original index bridge/Yuan real interpolation + external Uhlenbeck p8; exact energy e and Chern-Weil factor, no normalized probability"
+    },
+    {
+      "name": "u10-actual-hybrid-finite-local-topological-rank-and-sharp-relative-action-source-dec30.md",
+      "bytes": 10639,
+      "sha256": "11c5d24f4068b8d6a75a795db3e4324de7d5d69b59a209a86296c3c5b647730e",
+      "peer": "NP ACCEPT actual fixed r12 finite local rank label, localized near-sharp combined endpoint bound, not raw-only or summed sharp overlapping halos"
+    },
+    {
+      "name": "u10-actual-RG-compatible-rank-density-local-divergence-transport-source-dec30.md",
+      "bytes": 11194,
+      "sha256": "db11b1c271fb898b256632d29ac4ea18abe8ee33b4f3071d46b839f57fd51f60",
+      "peer": "NP ACCEPT original actual copied child matrix path, clip cap, embedded divergence, exact physical raw qN local rank-density RG ledger, restricted weak jets only"
+    }
+  ]
+}

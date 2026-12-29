@@ -3,6 +3,8 @@ import MultiplierTests
 import PeriodicAssignment
 import SupportedLimit
 import PointwiseLift
+import VectorLift
+import IndicatorWeight
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -118,8 +120,46 @@ namespace Query
     (`Representatives, `E07.Review.sum_representatives, true),
     (`Representatives, `E07.Review.series_representatives, true),
     (`RetainedReading, `E07.Review.retained_reading, true),
-    (`PointwiseLift, `E07.Review.lift_identified, true)]
-  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests, `PeriodicModes, `TorusPartial, `JetDecay, `JetModes, `WindowSeries, `PeriodicAssignment, `SmoothWindow, `JetProduct, `SmoothSupport, `SmoothDomain, `BoxTests, `FiniteGlue, `SignedGlue, `CutoffEstimates, `AtlasTransfer, `SupportedAtlas, `SupportedLimit, `BorelModes, `DensityAction, `PartitionBound, `SimplePartition, `VariationNorm, `BorelAssignment, `BorelReading, `MeasuredLift, `Representatives, `RetainedReading, `PointwiseLift]
+    (`PointwiseLift, `E07.Review.lift_identified, true),
+    (`MeasureBound, `E07.Review.VariationBound, false),
+    (`MeasureBound, `E07.Review.VariationBound.nonneg, true),
+    (`MeasureBound, `E07.Review.VariationBound.cell, true),
+    (`MeasureBound, `E07.Review.VariationBound.variation, true),
+    (`MeasureBound, `E07.Review.sum_cells, true),
+    (`ScalarNet, `E07.Review.simple_net, true),
+    (`VectorLimit, `E07.Review.vector_limit, true),
+    (`VariationLimits, `E07.Review.bound_limit, true),
+    (`VariationLimits, `E07.Review.bound_sum, true),
+    (`VariationLimits, `E07.Review.measure_sum_apply, true),
+    (`SimpleAction, `E07.Review.simpleAction, false),
+    (`SimpleAction, `E07.Review.simpleAction_apply, true),
+    (`SimpleAction, `E07.Review.sum_fibres, true),
+    (`SimpleDiff, `E07.Review.simple_refine, true),
+    (`SimpleDiff, `E07.Review.simple_diff, true),
+    (`ProductBudget, `E07.Review.VariationBound.refine, true),
+    (`ProductBudget, `E07.Review.fibres_disjoint, true),
+    (`ProductBudget, `E07.Review.VariationBound.simple, true),
+    (`SimpleBound, `E07.Review.VariationBound.simple_dist, true),
+    (`SeriesMeasure, `E07.Review.series_measure, true),
+    (`Weight, `E07.Review.HasWeight, false),
+    (`Weight, `E07.Review.HasWeight.simple, true),
+    (`Weight, `E07.Review.HasWeight.unique, true),
+    (`SimpleLimit, `E07.Review.simple_limit, true),
+    (`WeightExists, `E07.Review.weight_exists, true),
+    (`IndicatorWeight, `E07.Review.weight_indicator, true),
+    (`ModeBudget, `E07.Review.mode_budget, true),
+    (`LeastBudget, `E07.Review.budget, false),
+    (`LeastBudget, `E07.Review.VariationBound.budget_le, true),
+    (`LeastBudget, `E07.Review.VariationBound.least, true),
+    (`LeastBudget, `E07.Review.VariationBound.mono, true),
+    (`VectorBox, `E07.Review.VectorBoxBound, false),
+    (`VectorBox, `E07.Review.VectorBoxBound.cutoff, true),
+    (`WeightedSeries, `E07.Review.WeightedSum, false),
+    (`WeightedSeries, `E07.Review.WeightedSum.unique, true),
+    (`WeightedSeries, `E07.Review.weighted_sum, true),
+    (`VectorAssignment, `E07.Review.vector_assignment, true),
+    (`VectorLift, `E07.Review.vector_lift, true)]
+  let localNames := [`SummableTests, `AssignmentLimit, `DyadicWeights, `SharpTests, `MultiplierTests, `PeriodicModes, `TorusPartial, `JetDecay, `JetModes, `WindowSeries, `PeriodicAssignment, `SmoothWindow, `JetProduct, `SmoothSupport, `SmoothDomain, `BoxTests, `FiniteGlue, `SignedGlue, `CutoffEstimates, `AtlasTransfer, `SupportedAtlas, `SupportedLimit, `BorelModes, `DensityAction, `PartitionBound, `SimplePartition, `VariationNorm, `BorelAssignment, `BorelReading, `MeasuredLift, `Representatives, `RetainedReading, `PointwiseLift, `MeasureBound, `ScalarNet, `VectorLimit, `VariationLimits, `SimpleAction, `SimpleDiff, `ProductBudget, `SimpleBound, `SeriesMeasure, `Weight, `SimpleLimit, `WeightExists, `IndicatorWeight, `ModeBudget, `LeastBudget, `VectorBox, `WeightedSeries, `VectorAssignment, `VectorLift]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -223,5 +263,47 @@ namespace Query
     if n == `E07.Review.retained_series then
       unless state.visited.contains `E07.Review.retainedMode_mass do
         throwError "missing dependency E07.Review.retainedMode_mass"
-  unless thms == 75 && defs == 33 do throwError "incomplete selection"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.VectorBoxBound.cutoff do
+        throwError "missing dependency E07.Review.VectorBoxBound.cutoff"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.vector_assignment do
+        throwError "missing dependency E07.Review.vector_assignment"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.weight_exists do
+        throwError "missing dependency E07.Review.weight_exists"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.simple_net do
+        throwError "missing dependency E07.Review.simple_net"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.simple_limit do
+        throwError "missing dependency E07.Review.simple_limit"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.vector_limit do
+        throwError "missing dependency E07.Review.vector_limit"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.series_measure do
+        throwError "missing dependency E07.Review.series_measure"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.VariationBound.simple_dist do
+        throwError "missing dependency E07.Review.VariationBound.simple_dist"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.jet_envelope do
+        throwError "missing dependency E07.Review.jet_envelope"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.borel_coefficient do
+        throwError "missing dependency E07.Review.borel_coefficient"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.dyadic_cost do
+        throwError "missing dependency E07.Review.dyadic_cost"
+    if n == `E07.Review.vector_lift then
+      unless state.visited.contains `E07.Review.product_bound do
+        throwError "missing dependency E07.Review.product_bound"
+    if n == `E07.Review.WeightedSum.unique then
+      unless state.visited.contains `E07.Review.HasWeight.unique do
+        throwError "missing dependency E07.Review.HasWeight.unique"
+    if n == `E07.Review.weight_indicator then
+      unless state.visited.contains `E07.Review.HasWeight.simple do
+        throwError "missing dependency E07.Review.HasWeight.simple"
+  unless thms == 107 && defs == 39 do throwError "incomplete selection"
 end Query

@@ -1,0 +1,211 @@
+{
+  "scope": "Five new exact strict modules, 18 ordinary author reports; source-level actual wide affine minimum and native repair geometry. No new grade, root independent replay not claimed. The actual path through each original B_C is constructed in native torus; physical repair chart/occurrence remains separate.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualSelectedNoiseAffineMinimum948.lean",
+        "size": 3238,
+        "sha256": "4de5ceb2fe391410a487e06fe215c187ebfe8bdc90c7719cde9e956267a1bdba"
+      },
+      "log": {
+        "path": "ActualSelectedNoiseAffineMinimum948.log",
+        "size": 412,
+        "sha256": "9cde309f42cc5416442bca94777a6134cfcbaa5327cc68da52fd5bb7d645dcd2"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "B1 narrow exact ACCEPT",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairProjectedPadding948.lean",
+        "size": 4754,
+        "sha256": "4e31768f621867f97e2fc75db179a8558a6ff476005117caae1342f1b2b4a49a"
+      },
+      "log": {
+        "path": "ActualNativeRepairProjectedPadding948.log",
+        "size": 804,
+        "sha256": "a16a95dd65f2e778fb019ac3bf095c8042d694efc6361513244406d98b11352f"
+      },
+      "ordinary_author_reports": 6,
+      "observed_exit": 0,
+      "peer_scope": "B1 narrow exact ACCEPT",
+      "imports": [
+        "XuGap.ActualU03NativeConnectedCoverCard948",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairBallIntersection948.lean",
+        "size": 2739,
+        "sha256": "482191bf45ea135fe4e64acc526314e19edb9444743cc96145991d08d9b836b0"
+      },
+      "log": {
+        "path": "ActualNativeRepairBallIntersection948.log",
+        "size": 402,
+        "sha256": "4a2b092aaa9fee5905b23fada60f78b1789f6a402cb1223011eaba0ea367e05f"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "B1 narrow exact ACCEPT",
+      "imports": [
+        "XuGap.ActualNativeRepairProjectedPadding948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairBallRoutes948.lean",
+        "size": 3787,
+        "sha256": "27a6a64ee70b8dad3cbda5df059c3e4a5e90b7b4975d7a2ecfb6c289f12ad3f1"
+      },
+      "log": {
+        "path": "ActualNativeRepairBallRoutes948.log",
+        "size": 365,
+        "sha256": "b726cf0ba79d6169b955e74bb26eaefa743ea48222715a476a2fda1d0ad1ee61"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "D01 narrow peer requested; author strict scope",
+      "imports": [
+        "XuGap.ActualNativeRepairBallIntersection948",
+        "Mathlib.Logic.Relation"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairComponentRoutes948.lean",
+        "size": 3058,
+        "sha256": "64dd5f69605d48d8e679cf40532b4d256d359aaf7e46f6c51166496019e0aa6f"
+      },
+      "log": {
+        "path": "ActualNativeRepairComponentRoutes948.log",
+        "size": 394,
+        "sha256": "13c1f47a795003200157ff9d28283cf4722eece0de7626fe6d31d3b1af8ae033"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "peer_scope": "D01 narrow peer requested; author strict scope",
+      "imports": [
+        "XuGap.ActualNativeRepairBallRoutes948"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 18,
+  "source_peer_receipts": [
+    {
+      "file": {
+        "path": "U03_actual_raw_trial_affine_minimum_and_quadratic_base_subtraction_source.md",
+        "size": 14029,
+        "sha256": "d8a2205591ff9a854482a8efbbbbd7e9721fac95fd92bc16433a85f9845d09fc"
+      },
+      "peer_scope": "B1 and U13 narrow mathematical ACCEPT, actual selected and uncut affine base kept distinct."
+    },
+    {
+      "file": {
+        "path": "U03_actual_full_beta_vs_raw_y_directional_affine_consistency_addendum.md",
+        "size": 4331,
+        "sha256": "a5fb53f0c87e67f0e04133920f54fceeaa87f14979aabc29ef1648ea337a4d52"
+      },
+      "peer_scope": "B1 narrow mathematical ACCEPT; fixed-\u03ba full \u03b2 direction not y-only shift."
+    },
+    {
+      "file": {
+        "path": "U03_actual_native_repair_component_route_geometry_source.md",
+        "size": 3220,
+        "sha256": "0554402ea05947f3fe5ee8be7d36115106307ca8d22e530d25b4e84d772fe3eb"
+      },
+      "peer_scope": "Author source binding; native route proofs strict and peer requested; no new physical occurrence."
+    }
+  ],
+  "published_donor_locks": [
+    {
+      "path": "XuGap/ActualU03NativeConnectedCoverCard948.lean",
+      "size": 1520,
+      "sha256": "9ffaac317df17fda6b244627229c2b9cdc0f83f011a5afa88a00e8e2a5ee5cc3"
+    }
+  ],
+  "previous_packet_locks": [
+    {
+      "path": "U03_actual_noise_stiffness_cut_and_wide_window_combined_manifest.json",
+      "size": 5961,
+      "sha256": "dfe20bfed6aefb27fc660fcd8c3aa5d5b98668ccd29797762f04bb4cd46d886b"
+    },
+    {
+      "path": "U03_actual_complete_raw_repair_startup_cover_combined_manifest.json",
+      "size": 23499,
+      "sha256": "29159b09ae07fd5d2da331dc471338cce983bf3ecac9721adf7d31346bd1d1d4"
+    }
+  ],
+  "exact_files": [
+    {
+      "path": "XuGap/ActualSelectedNoiseAffineMinimum948.lean",
+      "size": 3238,
+      "sha256": "4de5ceb2fe391410a487e06fe215c187ebfe8bdc90c7719cde9e956267a1bdba"
+    },
+    {
+      "path": "ActualSelectedNoiseAffineMinimum948.log",
+      "size": 412,
+      "sha256": "9cde309f42cc5416442bca94777a6134cfcbaa5327cc68da52fd5bb7d645dcd2"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairProjectedPadding948.lean",
+      "size": 4754,
+      "sha256": "4e31768f621867f97e2fc75db179a8558a6ff476005117caae1342f1b2b4a49a"
+    },
+    {
+      "path": "ActualNativeRepairProjectedPadding948.log",
+      "size": 804,
+      "sha256": "a16a95dd65f2e778fb019ac3bf095c8042d694efc6361513244406d98b11352f"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairBallIntersection948.lean",
+      "size": 2739,
+      "sha256": "482191bf45ea135fe4e64acc526314e19edb9444743cc96145991d08d9b836b0"
+    },
+    {
+      "path": "ActualNativeRepairBallIntersection948.log",
+      "size": 402,
+      "sha256": "4a2b092aaa9fee5905b23fada60f78b1789f6a402cb1223011eaba0ea367e05f"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairBallRoutes948.lean",
+      "size": 3787,
+      "sha256": "27a6a64ee70b8dad3cbda5df059c3e4a5e90b7b4975d7a2ecfb6c289f12ad3f1"
+    },
+    {
+      "path": "ActualNativeRepairBallRoutes948.log",
+      "size": 365,
+      "sha256": "b726cf0ba79d6169b955e74bb26eaefa743ea48222715a476a2fda1d0ad1ee61"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairComponentRoutes948.lean",
+      "size": 3058,
+      "sha256": "64dd5f69605d48d8e679cf40532b4d256d359aaf7e46f6c51166496019e0aa6f"
+    },
+    {
+      "path": "ActualNativeRepairComponentRoutes948.log",
+      "size": 394,
+      "sha256": "13c1f47a795003200157ff9d28283cf4722eece0de7626fe6d31d3b1af8ae033"
+    },
+    {
+      "path": "U03_actual_raw_trial_affine_minimum_and_quadratic_base_subtraction_source.md",
+      "size": 14029,
+      "sha256": "d8a2205591ff9a854482a8efbbbbd7e9721fac95fd92bc16433a85f9845d09fc"
+    },
+    {
+      "path": "U03_actual_full_beta_vs_raw_y_directional_affine_consistency_addendum.md",
+      "size": 4331,
+      "sha256": "a5fb53f0c87e67f0e04133920f54fceeaa87f14979aabc29ef1648ea337a4d52"
+    },
+    {
+      "path": "U03_actual_native_repair_component_route_geometry_source.md",
+      "size": 3220,
+      "sha256": "0554402ea05947f3fe5ee8be7d36115106307ca8d22e530d25b4e84d772fe3eb"
+    }
+  ]
+}

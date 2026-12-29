@@ -1,0 +1,58 @@
+{
+  "scope": "Exact actual compact bounded Borel complete raw source integrability, literal original normalized forward V|U to unnormalized held blocked coefficient Fubini, and exact previous factor-through retained observer embedding. Actual full source boundedness/occurrence and integrability of weighted joint coefficients remain required. No normalized backward law, independent root replay or grade.",
+  "source_lock": {
+    "path": "U03_actual_complete_raw_forward_held_source_manifest.json",
+    "size": 1499,
+    "sha256": "7f63aaeefe0f1359eba5c0cf7380ed7a4de823bf14d243b5b8fad9f1ea127944"
+  },
+  "complete_raw_lock": {
+    "path": "U03_actual_complete_raw_read_strict_manifest.json",
+    "size": 909,
+    "sha256": "304d7fe392d7e32ab3a903f86e6145ac2ae65a6ad9fffce056f91aab4a58cce5"
+  },
+  "modules": [
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawBoundedRead944.lean",
+        "size": 3577,
+        "sha256": "7341c9cb3ece47ff35892702c4bf5075de126fc0cb6d1e48f82b787df2a22d31"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawBoundedRead944.log",
+        "size": 411,
+        "sha256": "04e9ad10f2f7b6660f9f1144cc1bd01f9790388d9c5b3f49a60f2d3a5325c719"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawPushforward944.lean",
+        "size": 3457,
+        "sha256": "77e674797431a3bf9a79ff404981e5f0e75f3942bf19bcf67b36cf2a6435c4de"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawPushforward944.log",
+        "size": 140,
+        "sha256": "7a7ae242f280516d083c3fe33dad318e55b4fdd7b4446683b4a8f88a9a24f838"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawRestriction944.lean",
+        "size": 1598,
+        "sha256": "e0507d61bf045cc7dcc80e440857f3c8a475dec62e960244d1a1418d5400bf99"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawRestriction944.log",
+        "size": 131,
+        "sha256": "bda0add929b6c97131c92bb3611b2eeef9ab9c2d9b0bdc58156cf51eb7d50cfe"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0
+    }
+  ],
+  "total_ordinary_author_reports": 5
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Exact actual same RawStep signed complex finite Haar/tag coordinate read and actual NativeStepMatch chart transport, no new conditional law. True complete source observers with declared Adm and chart relation; no full integrated generated coefficient or U03 grade.",
+  "prior_manifest_sha256": "51e2bbdcbca0c56a5134aed599cb7954f11a6e47e459cf4105ee21ca14ef0daf",
+  "modules": [
+    {
+      "name": "ActualStationaryNativeSignedRead944",
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignedRead944.lean",
+        "size": 2710,
+        "sha256": "b9c436d12a1164f11aac620d705a31d6aa362a18ab955a8fc9434367c6adf807"
+      },
+      "log": {
+        "path": "ActualStationaryNativeSignedRead944.log",
+        "size": 390,
+        "sha256": "84c4fa946aa4057f637ea9f16d91730e068e9613ef73a5c3b1c83a441e1435b1"
+      },
+      "ordinary_reports": 3
+    },
+    {
+      "name": "ActualStationaryNativeSignedChartRead944",
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignedChartRead944.lean",
+        "size": 2030,
+        "sha256": "f3e1c946c994523e21cf93d090b9383d954331fe56597167a475663790b81452"
+      },
+      "log": {
+        "path": "ActualStationaryNativeSignedChartRead944.log",
+        "size": 135,
+        "sha256": "310f1ca207ff3095ce1f3f3d5b9de33118d5934d7f616931343ce58ad463f148"
+      },
+      "ordinary_reports": 1
+    }
+  ],
+  "strict": "bash lean-audit/drafts/b7_group_author/run_fast.sh <module> ordered as below"
+}

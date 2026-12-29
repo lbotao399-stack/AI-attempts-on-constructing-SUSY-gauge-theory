@@ -1,0 +1,27 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "two new actual source reductions, math-only; conditional original source; no grade, no strict Lean in this archive",
+  "files": [
+    {
+      "name": "u10-actual-even-chiral-gauge-slab-SUSY-odd-alternative-dec30.md",
+      "sha256": "e4c5a52c028673c1273503bff94e8e2be0c78f119f7ac141438fbf5f9304d76c",
+      "bytes": 10183,
+      "peer": {
+        "prior_sha": "ab94e7d4ffb860fef5f8da460c7aa92fb2e8a88b7488b83b41820ccdeddb04e9",
+        "B7": "ACCEPT free 768, same-sector variance/charge, requires actual fiberwise rotation and fixed Ω",
+        "B1": "ACCEPT free 768, rotation antisymmetry, nontrivial even band yields odd; raw k=0 two clovers exact, scalar omitted, keep full evolving column/mixing; actual interacting cap still named",
+        "addendum": "Exact Columns(4)(6)(7) physical raw-start identity is source math; no separate strict Lean"
+      }
+    },
+    {
+      "name": "u10-actual-covariant-projected-stencil-positive-weight-dilation-dec30.md",
+      "sha256": "353ea014a6456d65414c95202871cace976b587594f85ea0258039f5bb6bdb14",
+      "bytes": 11194,
+      "peer": {
+        "formal_prior_sha": "08e0a29a46aaeddaedd4c9583c90faa06bfa0c2ca77e801ef537c445559bdeaf",
+        "B7_formal": "ACCEPT conditional literal translation-covariant good-chart full row Taylor (deterministic P/repair inactive or equivariant complete held roster, not arbitrary fixed asymmetric tags). q-slow link test and spin factor give P(0) matching actual slot, positive q gap; whole-output centered difference kills q^0 identically in z (transport T±=1), smooth formal quotient adds q even on derivative of P; clover oriented linear loop cancels adds q². r2,l1 corrected term ≥15/2, not 13/2. No real weak/all-depth or cross-alias leakage claim.",
+        "B7_final": "ACCEPT §3 final SHA353ea014… restricted direct curved regular-projector correction: actual linear ad A insertion carries g a_t, invariant FψA color tensor and local A–F contraction leave single adjoint (f_{aab}=0); any same P2 pair likewise single adjoint or Wick removed. Only cross lines at free Gaussian order, all genuinely separated for retained offsets; whole-output derivative shifts all incident arguments, yields physical a_t powers by product telescope. Extra A dimension1 yields a_t/a_q conditional true weighted long tail/source. Separate flat projection × action cubic near source explicitly OPEN; no full shell claim."
+      }
+    }
+  ]
+}

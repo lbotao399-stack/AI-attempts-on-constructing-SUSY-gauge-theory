@@ -1,0 +1,112 @@
+{
+  "scope": "Exact native mark-count root radius, short complete owner chart, ordered path winding price. Eleven ordinary strict author reports. Mathematical primary bad-face count separate; no new physical coefficient occurrence or grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairMarkRadius948.lean",
+        "size": 3864,
+        "sha256": "f34cd2f7b6fa7df3044951f5e4cdc017c03a90a0e89ce612ed3f71130916bb7c"
+      },
+      "log": {
+        "path": "ActualNativeRepairMarkRadius948.log",
+        "size": 351,
+        "sha256": "647ede9ce72799929b82389c85820df9de8168cc4fb382bbea52b1bee036d009"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeRepairSimpleRoutes948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairShortChart948.lean",
+        "size": 3597,
+        "sha256": "da33aa2ed837213c15f49e774e833151c2f0b2997232481c1382d5b0ece79bf1"
+      },
+      "log": {
+        "path": "ActualNativeRepairShortChart948.log",
+        "size": 598,
+        "sha256": "850502d40355d23c715354d2cc5cec90a88edf7aeddec2d18c2f6262f515fbee"
+      },
+      "ordinary_author_reports": 5,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeRepairMarkRadius948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairOwnerPathWinding948.lean",
+        "size": 2396,
+        "sha256": "5ee331b1de0947c16e0e21ad6c41b9848c05aab98c8b011f1e1061cc19a79ee7"
+      },
+      "log": {
+        "path": "ActualNativeRepairOwnerPathWinding948.log",
+        "size": 393,
+        "sha256": "36d8bee3000d4eaf7b1a99c89e0cfaff51aaeb33dfa9c18bea223495f39f9de1"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeRepairShortChart948"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 11,
+  "source_note": {
+    "path": "U03_actual_native_repair_owner_short_chart_winding_price_source.md",
+    "size": 4179,
+    "sha256": "372570eda41a7141dbc2f486e17dcc1b82e4a814347c0162e78bbcf144896727"
+  },
+  "prior_packet_locks": [
+    {
+      "path": "U03_actual_affine_minimum_native_repair_routes_combined_manifest.json",
+      "size": 7591,
+      "sha256": "77c79e4366fb8447b11390d69ace2d13f187e636852495618b5cb115a2cc9977"
+    },
+    {
+      "path": "U03_actual_native_repair_tree_distinct_support_combined_manifest.json",
+      "size": 2902,
+      "sha256": "9bb41aea6fffe585f8b08be789de34da4f8745ee6bd52b054a59bb7ee4588974"
+    }
+  ],
+  "peer_scope": "D01 exact narrow ACCEPT prior route 27a6a64e and component64dd5f69; D01 exact narrow ACCEPT SimpleRoutes696bc88c and SpanningTreebf14056b. New code peer requested; source-only. NP exact narrow ACCEPT separate prior affine minimum and full-beta vs y directional note d8a22055/a5fb53f0.",
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeRepairMarkRadius948.lean",
+      "size": 3864,
+      "sha256": "f34cd2f7b6fa7df3044951f5e4cdc017c03a90a0e89ce612ed3f71130916bb7c"
+    },
+    {
+      "path": "ActualNativeRepairMarkRadius948.log",
+      "size": 351,
+      "sha256": "647ede9ce72799929b82389c85820df9de8168cc4fb382bbea52b1bee036d009"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairShortChart948.lean",
+      "size": 3597,
+      "sha256": "da33aa2ed837213c15f49e774e833151c2f0b2997232481c1382d5b0ece79bf1"
+    },
+    {
+      "path": "ActualNativeRepairShortChart948.log",
+      "size": 598,
+      "sha256": "850502d40355d23c715354d2cc5cec90a88edf7aeddec2d18c2f6262f515fbee"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairOwnerPathWinding948.lean",
+      "size": 2396,
+      "sha256": "5ee331b1de0947c16e0e21ad6c41b9848c05aab98c8b011f1e1061cc19a79ee7"
+    },
+    {
+      "path": "ActualNativeRepairOwnerPathWinding948.log",
+      "size": 393,
+      "sha256": "36d8bee3000d4eaf7b1a99c89e0cfaff51aaeb33dfa9c18bea223495f39f9de1"
+    },
+    {
+      "path": "U03_actual_native_repair_owner_short_chart_winding_price_source.md",
+      "size": 4179,
+      "sha256": "372570eda41a7141dbc2f486e17dcc1b82e4a814347c0162e78bbcf144896727"
+    }
+  ]
+}

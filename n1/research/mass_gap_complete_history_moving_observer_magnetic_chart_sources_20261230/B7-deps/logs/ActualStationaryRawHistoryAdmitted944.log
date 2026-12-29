@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryRawHistoryAdmitted944.rawHistory_admitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRawHistoryAdmitted944.relatedRawHistory_admitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.ActualRepairInstructionCyclePositive948.positive_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionCyclePositive948.cycle_total_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualSelectedNoiseAffineMinimum948.inverse_current_noise_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedNoiseAffineMinimum948.actual_affine_noise_dual_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedNoiseAffineMinimum948.actual_added_affine_square_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "NP/np-twist-U10-axial-kinetic-massive-occupied-independent-scope.md",
+    "original_sha256": "f45fff03bf2af58127796e9e4bd4b3771e0698a91d23887083efb20b5dd62d72",
+    "public_sha256": "051874132a7d07e633b422b457a42448d1c9a349b3a73c31695422782142f85d",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-B1-startup-D01-first-join-B7-bad-face-frozen-U1-scope.md",
+    "original_sha256": "3e3114fb38eef81c7b792d22314cdb97a7181bd9d9c0f1ec24bd436118af2893",
+    "public_sha256": "3aa206691a9938e4b845b4f22fd8d86d5fad072b7ecc0a9cc801f10537343d91",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-U13-valence-B7-affine-B1-occupied-D01-tadpole-independent-scope.md",
+    "original_sha256": "4388100d8f7be442f287066c8a2dbe4258b7adeeb261fb73d68ddfadba573741",
+    "public_sha256": "bd7550b49727a3356cbb78c5239df48e8b787bd4dd7986aa1c2cb6fddb991644",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-B1-residual-D01-reentry-U10-axial-Ward-B7-winding-independent-scope.md",
+    "original_sha256": "df7c32cc624ae67d4dd8410a5212082c9fa8d23fdd13f6f543fda14154ab22fc",
+    "public_sha256": "f15876c070a32ee721651bd4539274210df8c18428d9df11655f528b1772c679",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "NP/np-twist-D01-nohole-U10-axial-B1-mask-scalar-independent-scope.md",
+    "original_sha256": "50287e37ba0c1f74bbf34ae67a1ae9722cabb2091690770f196d903206bbe86f",
+    "public_sha256": "5964ebc9f77a4920e5590a3bd7a08f560b839ce6433d1ad32a2b1d6ba1be10f6",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "D01/U15-actual-P-latest-fresh-ideal-thick-and-tree-gauge-manifest-dec30.json",
+    "original_sha256": "972964c5276548a941a2df32dc0b9ced609cec94c5ea2dd69bcf60b17463bbcd",
+    "public_sha256": "db46963c2a14e1ec1f8f4d2e896214f8efa48202e757ab3fd9ba2d67a5869a63",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  },
+  {
+    "file": "U13/U13-actual-strong-face-retained-positive-majorant-manifest-dec30.txt",
+    "original_sha256": "d9aadf32692246f264047a3752a16862231c6510eef6b9482cc6f9dbcbfa0d40",
+    "public_sha256": "9bdb180b7ae73d6955238d397910fd6f94a416b57d645982459649f19a39a70c",
+    "change": "Private staging path prefix removed; scientific contents, source hashes and reviewer scope unchanged"
+  }
+]

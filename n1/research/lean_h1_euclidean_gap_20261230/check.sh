@@ -58,7 +58,18 @@ compile "$here" Fading
 compile "$here" Trajectory
 compile "$here" Directions
 compile "$here" Spacetime
+compile "$here" GenericProbe
+compile "$here" LogConvex
+compile "$here" IterRatio
+compile "$here" SingleBound
+compile "$here" ReadRatio
+compile "$here" ProbeLimit
+compile "$here" EffectiveMass
+compile "$here" StrictFinite
+compile "$here" ProbeRate
+compile "$here" ProbeOutput
+compile "$here" ContinuumProbe
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 102
-test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 11
-test "$(grep -c '^TELESCOPE[[:space:]]identical[[:space:]]20[[:space:]]' "$tmp/Inspect.report")" -eq 2
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 130
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 17
+test "$(grep -c '^TELESCOPE[[:space:]]identical[[:space:]]20[[:space:]]' "$tmp/Inspect.report")" -eq 3

@@ -1,0 +1,6 @@
+# Exact final marker/threshold scope reviews
+Signed /root/b1_source, no grade. Source-only supplementary to archive0a4bdbb3, no double count.
+
+9012fe24d7f8c64c4b363123d76d5215e4630bc94e759f207a024309032cf4ac: U10 independent exact narrow ACCEPT. Actual marked numerical B distinct marker-free fitted u, true χf and one rare correction, old B passes unchanged outside fixed-fit linear transfer, full R(0) original physical vacuum divisor, finite even nilpotent log B+log residual. Nuance: bare conditional transfer is coefficientwise η-independent; a composite map that includes new real births at a step can depend on η by actual left source multiplication but is still Λ-linear over previously extracted even scalar, so the same commutation holds. No artificial B as extra vertex, no derivative of fit, no quantitative two-start proof.
+
+a3dcd0dcdc2e259b6245d600747628919940a2fc755a9f6d01301bbcc5522592: U10 independent exact narrow ACCEPT. Original same-Bad generated masks distinct raw open r<t at equality, literal actual large period Haar plaquette fixing all but one edge; raw coarse conditional Haar density and integrable signed/positive weights preserve level-set null on complete history; fixed-level L1 on same reference preserves. No arbitrary repaired Haar or pointwise hard sup/seed equality, fine raw failure >=t genuinely nondefault if 2δ<t. No grade.

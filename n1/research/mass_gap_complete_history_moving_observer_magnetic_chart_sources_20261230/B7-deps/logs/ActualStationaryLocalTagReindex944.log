@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryLocalTagReindex944.localTagValue_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

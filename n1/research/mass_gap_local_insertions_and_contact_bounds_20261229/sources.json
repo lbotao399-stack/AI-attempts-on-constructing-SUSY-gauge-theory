@@ -1,0 +1,348 @@
+{
+  "XuGap.ContactClover": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactClover.lean",
+    "prints": 9,
+    "sha256": "76d2b76b905ce1517236c50eeb298f04bf820fd49b9605f51eacf8564947625c"
+  },
+  "XuGap.ContactDesignations": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactDesignations.lean",
+    "prints": 6,
+    "sha256": "17e9c456a91f9fe3320c6c8715bd7613d7c2275dc39325f5b709dbbd4805726b"
+  },
+  "XuGap.ContactLimit": {
+    "imports": [
+      "XuGap.ContactWitness"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactLimit.lean",
+    "prints": 3,
+    "sha256": "da755e3670fa434ef63809974d32a329a45af75a1e69cca2f9f12f6f0208f030"
+  },
+  "XuGap.ContactLocal": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactLocal.lean",
+    "prints": 21,
+    "sha256": "509187a5b5bbd879d7a3259f10c412267a9ad54f7c472ccd9bf545e4a864d0fa"
+  },
+  "XuGap.ContactPairing": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactPairing.lean",
+    "prints": 3,
+    "sha256": "648e6293e7941c4b0f523472612033a84c6d8c6d7cc60d962fc07fde5e906c6b"
+  },
+  "XuGap.ContactRoots": {
+    "imports": [
+      "XuGap.ContactClover"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactRoots.lean",
+    "prints": 3,
+    "sha256": "54d2ebb5bf57b14b9ff6cc517d4fdd30b17f0eb8d178cf8ffabe023fea7b102a"
+  },
+  "XuGap.ContactSymbol": {
+    "imports": [
+      "XuGap.ContactRoots"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactSymbol.lean",
+    "prints": 11,
+    "sha256": "9b13cc548c4d44159d2ee1b7050e25e4255d139db0aa669a19e43790196724ba"
+  },
+  "XuGap.ContactTail": {
+    "imports": [
+      "XuGap.ContactWitness"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactTail.lean",
+    "prints": 5,
+    "sha256": "e83cabaa2b0d1a8c3118a6557a9a9d82f947a81c257060311511af3374e976bd"
+  },
+  "XuGap.ContactWidth": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactWidth.lean",
+    "prints": 5,
+    "sha256": "d419ae39752080fa26a7218254f9cb7da88165b5cf94f4cc499e784cb2092ced"
+  },
+  "XuGap.ContactWitness": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/ContactWitness.lean",
+    "prints": 15,
+    "sha256": "cbc12aab0624fd4cadea2f2eda5e6704f610443c1ea69bdbd1fd07e1dfd348d4"
+  },
+  "XuGap.LocalInsertionBounds": {
+    "imports": [
+      "XuGap.ContactDesignations",
+      "XuGap.ContactLimit",
+      "XuGap.ContactLocal",
+      "XuGap.ContactPairing",
+      "XuGap.ContactSymbol",
+      "XuGap.ContactTail",
+      "XuGap.ContactWidth",
+      "XuGap.Sprint03Stencil",
+      "XuGap.Sprint13OrderedContact",
+      "XuGap.Sprint14Distinct"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/LocalInsertionBounds.lean",
+    "prints": 0,
+    "sha256": "817737eb37362893bd13c12b0a7239feeea44ce67b9940e50de281ed67db0760"
+  },
+  "XuGap.Sprint03Fisher": {
+    "imports": [
+      "XuGap.Sprint03Haar"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Fisher.lean",
+    "prints": 2,
+    "sha256": "e52b2acb579b6462fefd42026e86fa6081553f1a0cc875c3e80a9b156936ecc4"
+  },
+  "XuGap.Sprint03Haar": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Haar.lean",
+    "prints": 8,
+    "sha256": "9946e094a90e2afd2a3b52ef6c59b9dddf6077309505992196c720e649a898e9"
+  },
+  "XuGap.Sprint03Inverse": {
+    "imports": [
+      "XuGap.Sprint03Tube"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Inverse.lean",
+    "prints": 3,
+    "sha256": "d1ca9d492daa3c42d35d1a4c319dca91ed554499eb270037b9cd0366d1f42c5b"
+  },
+  "XuGap.Sprint03Kato": {
+    "imports": [
+      "XuGap.Sprint03Inverse"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Kato.lean",
+    "prints": 15,
+    "sha256": "a77d81f759d328be13a7155f29cfd6b1cd3a9575258e328f1ed6e1569b85e389"
+  },
+  "XuGap.Sprint03Marked": {
+    "imports": [
+      "XuGap.Sprint03Private"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Marked.lean",
+    "prints": 3,
+    "sha256": "f18122a1dd8abdbec5ce370fead7298204c86e4a67d5a7e0e55afdb0048a95ad"
+  },
+  "XuGap.Sprint03Normal": {
+    "imports": [
+      "XuGap.Sprint03Haar"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Normal.lean",
+    "prints": 12,
+    "sha256": "2ac9c68d1671c037475520866d6124fdb8882e7166d118c5ecd0ac694fcb3b80"
+  },
+  "XuGap.Sprint03Private": {
+    "imports": [
+      "XuGap.Sprint03Quaternion"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Private.lean",
+    "prints": 14,
+    "sha256": "831eb2917a50ba3a19a4d35f199f757f9332277f4eacbdc11d3f87e6a86ac127"
+  },
+  "XuGap.Sprint03Quaternion": {
+    "imports": [
+      "XuGap.Sprint03RawScore"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Quaternion.lean",
+    "prints": 19,
+    "sha256": "31123056d1380cae4b990d578a3b085ac6960318a5a09071a79dde2da33e0417"
+  },
+  "XuGap.Sprint03RawScore": {
+    "imports": [
+      "XuGap.Sprint03Signed"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03RawScore.lean",
+    "prints": 4,
+    "sha256": "45c3885498358765ce633ac37733472fb7ebc586eb7f97c1175e23868969279d"
+  },
+  "XuGap.Sprint03Signed": {
+    "imports": [
+      "XuGap.Sprint03Kato",
+      "XuGap.Sprint03Fisher"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Signed.lean",
+    "prints": 5,
+    "sha256": "5a3260aa363ce447c3a13724ee611d7c3ff72b85568e3bc3f8701c5654d5a1a3"
+  },
+  "XuGap.Sprint03Stencil": {
+    "imports": [
+      "XuGap.Sprint03Marked"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Stencil.lean",
+    "prints": 5,
+    "sha256": "15607b33fcf5ed7de5e5d349f42e7af23aec2812c1ead897722a22672bf0e0a8"
+  },
+  "XuGap.Sprint03Tube": {
+    "imports": [
+      "XuGap.Sprint03Normal"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint03Tube.lean",
+    "prints": 3,
+    "sha256": "e1b7f1ec76d1c090e7664c81b60d6ed808cf0c593e8e73922a78c4e9c96fdbb0"
+  },
+  "XuGap.Sprint13CloverPair": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13CloverPair.lean",
+    "prints": 10,
+    "sha256": "a85d8e94e4c058d49335c6b2014eb51f0c47d371fb47cf101f19e1f165beb69a"
+  },
+  "XuGap.Sprint13HistoryTV": {
+    "imports": [
+      "XuGap.Sprint13Original"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13HistoryTV.lean",
+    "prints": 6,
+    "sha256": "e284547a6902b88862c64e5fb6cc8d892d979c564697647a8b4130f85acb5e19"
+  },
+  "XuGap.Sprint13LocalIncidence": {
+    "imports": [
+      "XuGap.Sprint13HistoryTV"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13LocalIncidence.lean",
+    "prints": 6,
+    "sha256": "92636d3d439b4ec29188cefdcb8f0af451df4fc7ce11d7b980aed6312287df9e"
+  },
+  "XuGap.Sprint13OrderedContact": {
+    "imports": [
+      "XuGap.Sprint13RawShift"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13OrderedContact.lean",
+    "prints": 3,
+    "sha256": "6ef5e44cd28c14f9ddf7135a524eda75925cbd888c0286267df39ce974220226"
+  },
+  "XuGap.Sprint13Original": {
+    "imports": [
+      "XuGap.Sprint13RawTerms"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13Original.lean",
+    "prints": 4,
+    "sha256": "a74e5b5be36420842f76201e886e94f16fc189416978f478f08381af0cea9c6d"
+  },
+  "XuGap.Sprint13RawShift": {
+    "imports": [
+      "XuGap.Sprint13LocalIncidence"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13RawShift.lean",
+    "prints": 4,
+    "sha256": "4de597cef5f2becc1b082437894dcd154b403548386199d71b643b2cf97d3596"
+  },
+  "XuGap.Sprint13RawTerms": {
+    "imports": [
+      "XuGap.Sprint13Retained"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13RawTerms.lean",
+    "prints": 7,
+    "sha256": "2723437c20f70bdf2871064a8036663adc33dc5b57a800dce5b6788b35f72214"
+  },
+  "XuGap.Sprint13Retained": {
+    "imports": [
+      "XuGap.Sprint13CloverPair"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint13Retained.lean",
+    "prints": 6,
+    "sha256": "72fcbe801db9a08b6567c120b1d18ba3d9b3611efae682092adc80b4bc03985e"
+  },
+  "XuGap.Sprint14AllRadii": {
+    "imports": [
+      "XuGap.Sprint14Masks"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14AllRadii.lean",
+    "prints": 5,
+    "sha256": "d4e8688fa5779b5f1b4491e98e2cd47188824fa484af254150e63729717054bb"
+  },
+  "XuGap.Sprint14Centered": {
+    "imports": [
+      "XuGap.Sprint14Torus"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Centered.lean",
+    "prints": 6,
+    "sha256": "fc7bf61356c23674433966fcffc05a02f727c4880de38a3111fe56ce92f39b2e"
+  },
+  "XuGap.Sprint14Distinct": {
+    "imports": [
+      "XuGap.Sprint14Registration",
+      "XuGap.Sprint14RawPair",
+      "XuGap.Sprint14RawNear"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Distinct.lean",
+    "prints": 4,
+    "sha256": "fb5a4d82a4155de06dbd05e8c994202888b2f409d15d57ffc6fa711f725210b1"
+  },
+  "XuGap.Sprint14Frame": {
+    "imports": [
+      "XuGap.Sprint14Shift"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Frame.lean",
+    "prints": 4,
+    "sha256": "d839c64e6be6ae157e5d7978fd9ea8d632ecf5aaa10158fd0dcec07208792ca6"
+  },
+  "XuGap.Sprint14Masks": {
+    "imports": [
+      "XuGap.Sprint14Centered"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Masks.lean",
+    "prints": 6,
+    "sha256": "7517d8fb53b4ada46385198b4ef6334306dfd2292d7f6bcf32c753fd2dcb0eea"
+  },
+  "XuGap.Sprint14OpenSlots": {
+    "imports": [
+      "XuGap.Sprint14Uniform",
+      "XuGap.Sprint14Shift"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14OpenSlots.lean",
+    "prints": 5,
+    "sha256": "b184566e6eb594ebdec79cbed930e9902d01a0978ff9f1b9c25d8aaafdb21aca"
+  },
+  "XuGap.Sprint14Raw": {
+    "imports": [
+      "XuGap.Sprint14Torus"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Raw.lean",
+    "prints": 5,
+    "sha256": "7abc5ea0ef4996d6f184e2098d648e23f569a608145f749afaae4447df36ed75"
+  },
+  "XuGap.Sprint14RawNear": {
+    "imports": [
+      "XuGap.Sprint14Raw"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14RawNear.lean",
+    "prints": 1,
+    "sha256": "6fda3e9c1b550d3f8ab8ff6eb87c48de59fd848e818e72ac99601a253a9b2f0f"
+  },
+  "XuGap.Sprint14RawPair": {
+    "imports": [
+      "XuGap.Sprint14Raw"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14RawPair.lean",
+    "prints": 2,
+    "sha256": "c3a18f59981e82c932e19e21ddea4878b64410db594957f804c3ed7a159f2959"
+  },
+  "XuGap.Sprint14Registration": {
+    "imports": [
+      "XuGap.Sprint14Frame",
+      "XuGap.Sprint14OpenSlots"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Registration.lean",
+    "prints": 3,
+    "sha256": "10ed0c2247f9141641eef85c909641ea63a577f922429f7bc5837a6b880777a2"
+  },
+  "XuGap.Sprint14Shift": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Shift.lean",
+    "prints": 5,
+    "sha256": "05a794823c79cabbbcd584b6631d020418f517cc32b835674c5ee8c81039b6bf"
+  },
+  "XuGap.Sprint14Torus": {
+    "imports": [],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Torus.lean",
+    "prints": 6,
+    "sha256": "80264be700b7303b9bc3d21b72c64be7d5d073136b198c861fb5a59c307d43d8"
+  },
+  "XuGap.Sprint14Uniform": {
+    "imports": [
+      "XuGap.Sprint14AllRadii"
+    ],
+    "path": "n1/research/mass_gap_local_insertions_and_contact_bounds_20261229/XuGap/Sprint14Uniform.lean",
+    "prints": 2,
+    "sha256": "d7c7ee134162195c4119cd5381e3cdfc51b6e86944a330716497f63592a619c6"
+  }
+}

@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryTagRestriction944.restrictRead_same' depends on axioms: [propext]
+'XuGap.ActualStationaryTagRestriction944.restrictRead_from_queries' depends on axioms: [propext, Quot.sound]

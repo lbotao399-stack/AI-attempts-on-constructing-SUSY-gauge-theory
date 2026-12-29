@@ -1,0 +1,11 @@
+'XuGap.ActualStationaryCompleteRawRead944.complete_raw_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteRawRead944.complete_raw_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawRead944.complete_raw_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCompleteRawRead944.complete_raw_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawRead944.complete_raw_link_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

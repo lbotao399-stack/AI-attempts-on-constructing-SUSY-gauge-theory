@@ -1,0 +1,7 @@
+'XuGap.OriginalCompleteRepairMeasure851.finite_weight_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCompleteRepairMeasure851.actual_repair_measure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCompleteRepairMeasure851.actual_append_repair_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

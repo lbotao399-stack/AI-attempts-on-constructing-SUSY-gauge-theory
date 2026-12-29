@@ -2,6 +2,7 @@ import Lean
 import OptimalMass
 import StrongBoundary
 import Spacetime
+import ContinuumProbe
 
 /-! Read-only client. Run after the proof modules have been compiled. -/
 open Lean
@@ -131,8 +132,42 @@ def sameBinders : Expr → Expr → Option Nat
     (`Spacetime, `XuGap.LorentzAction.spacetime_mixing, true),
     (`Spacetime, `XuGap.JointSpectrum.strong_path_iff, true),
     (`Spacetime, `XuGap.ContinuumSector.spacetime_cluster, true),
-    (`Spacetime, `XuGap.ContinuumSector.spacetime_words, true)]
-  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass, `NullRapidity, `NullFubini, `OrbitNull, `EnergyDensity, `PhaseDecay, `TimeMarginal, `TimePolarization, `TimeClustering, `StrongBoundary, `LineAxis, `ShiftNull, `LineFrequency, `NullEvent, `LineDensity, `LineMarginal, `LineClustering, `UniformParameter, `BoostChain, `UniformOrbit, `BoostEntries, `Drift, `BoostShift, `Fading, `Trajectory, `Directions, `Spacetime]
+    (`Spacetime, `XuGap.ContinuumSector.spacetime_words, true),
+    (`GenericProbe, `XuGap.dense_off_kernel, true),
+    (`GenericProbe, `XuGap.JointSpectrum.bottomProbes, false),
+    (`GenericProbe, `XuGap.JointSpectrum.bottom_dense, true),
+    (`LogConvex, `XuGap.iter_logConvex, true),
+    (`LogConvex, `XuGap.iter_pos, true),
+    (`LogConvex, `XuGap.JointSpectrum.reduced_symm, true),
+    (`IterRatio, `XuGap.iterRatio, false),
+    (`IterRatio, `XuGap.iterRatio_le, true),
+    (`IterRatio, `XuGap.iterRatio_mono, true),
+    (`IterRatio, `XuGap.iterRatio_bound, true),
+    (`SingleBound, `XuGap.JointSpectrum.single_bound, true),
+    (`SingleBound, `XuGap.JointSpectrum.bound_from_ratio, true),
+    (`SingleBound, `XuGap.JointSpectrum.single_rate, true),
+    (`ReadRatio, `XuGap.JointSpectrum.evenReading, false),
+    (`ReadRatio, `XuGap.JointSpectrum.readRatio, false),
+    (`ReadRatio, `XuGap.JointSpectrum.readRatio_eq, true),
+    (`ReadRatio, `XuGap.JointSpectrum.ratio_monotone, true),
+    (`ReadRatio, `XuGap.JointSpectrum.reading_pos, true),
+    (`ProbeLimit, `XuGap.JointSpectrum.probe_active, true),
+    (`ProbeLimit, `XuGap.JointSpectrum.probe_norm_limit, true),
+    (`ProbeLimit, `XuGap.JointSpectrum.probe_ratio_limit, true),
+    (`EffectiveMass, `XuGap.JointSpectrum.effectiveMass, false),
+    (`EffectiveMass, `XuGap.JointSpectrum.ratio_pos, true),
+    (`EffectiveMass, `XuGap.JointSpectrum.mass_antitone, true),
+    (`EffectiveMass, `XuGap.JointSpectrum.mass_limit, true),
+    (`EffectiveMass, `XuGap.JointSpectrum.mass_upper, true),
+    (`EffectiveMass, `XuGap.JointSpectrum.mass_gap_iff, true),
+    (`StrictFinite, `XuGap.JointSpectrum.edgeReading_step, true),
+    (`StrictFinite, `XuGap.JointSpectrum.strict_finite_mass, true),
+    (`ProbeRate, `XuGap.ContinuumSector.one_probe_iff, true),
+    (`ProbeRate, `XuGap.ContinuumSector.one_probe_mass_iff, true),
+    (`ProbeOutput, `XuGap.ContinuumSector.probeOutput, false),
+    (`ProbeOutput, `XuGap.ContinuumSector.probe_output, true),
+    (`ContinuumProbe, `XuGap.MultipletChart.probe_from_continuum, true)]
+  let localNames := [`BufferGap, `SectorDecay, `BandRead, `DenseDecay, `WordGap, `ExactRate, `ExactStep, `EdgeSymbol, `Endpoint, `EdgeReading, `WordEdge, `BoostFibres, `OrbitTriple, `NoEnergyAtom, `ClosedThreshold, `OptimalMass, `NullRapidity, `NullFubini, `OrbitNull, `EnergyDensity, `PhaseDecay, `TimeMarginal, `TimePolarization, `TimeClustering, `StrongBoundary, `LineAxis, `ShiftNull, `LineFrequency, `NullEvent, `LineDensity, `LineMarginal, `LineClustering, `UniformParameter, `BoostChain, `UniformOrbit, `BoostEntries, `Drift, `BoostShift, `Fading, `Trajectory, `Directions, `Spacetime, `GenericProbe, `LogConvex, `IterRatio, `SingleBound, `ReadRatio, `ProbeLimit, `EffectiveMass, `StrictFinite, `ProbeRate, `ProbeOutput, `ContinuumProbe]
   let mut thms := 0
   let mut defs := 0
   for (expected, n, kind) in wanted do
@@ -245,10 +280,41 @@ def sameBinders : Expr → Expr → Option Nat
     if n == `XuGap.ContinuumSector.spacetime_words then
       unless state.visited.contains `XuGap.escaping_directions do
         throwError "missing dependency XuGap.escaping_directions"
-  unless thms == 102 && defs == 11 do throwError "incomplete selection"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.MultipletChart.gap_from_continuum do
+        throwError "missing dependency XuGap.MultipletChart.gap_from_continuum"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.ContinuumSector.optimal_mass do
+        throwError "missing dependency XuGap.ContinuumSector.optimal_mass"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.JointSpectrum.bottom_dense do
+        throwError "missing dependency XuGap.JointSpectrum.bottom_dense"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.JointSpectrum.single_bound do
+        throwError "missing dependency XuGap.JointSpectrum.single_bound"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.JointSpectrum.strict_finite_mass do
+        throwError "missing dependency XuGap.JointSpectrum.strict_finite_mass"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.JointSpectrum.mass_limit do
+        throwError "missing dependency XuGap.JointSpectrum.mass_limit"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.JointSpectrum.probe_ratio_limit do
+        throwError "missing dependency XuGap.JointSpectrum.probe_ratio_limit"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.iter_logConvex do
+        throwError "missing dependency XuGap.iter_logConvex"
+    if n == `XuGap.MultipletChart.probe_from_continuum then
+      unless state.visited.contains `XuGap.LorentzAction.no_positive_energy do
+        throwError "missing dependency XuGap.LorentzAction.no_positive_energy"
+    if n == `XuGap.ContinuumSector.one_probe_mass_iff then
+      unless state.visited.contains `XuGap.JointSpectrum.single_rate do
+        throwError "missing dependency XuGap.JointSpectrum.single_rate"
+  unless thms == 130 && defs == 17 do throwError "incomplete selection"
   let some old := env.find? `XuGap.MultipletChart.gap_from_continuum | throwError "old"
   for n in [`XuGap.MultipletChart.gap_and_euclidean_decay,
-      `XuGap.MultipletChart.word_readout_from_continuum] do
+      `XuGap.MultipletChart.word_readout_from_continuum,
+      `XuGap.MultipletChart.probe_from_continuum] do
     let some result := env.find? n | throwError "new"
     unless sameBinders old.type result.type == some 20 do throwError "binder mismatch {n}"
     IO.println s!"TELESCOPE\tidentical\t20\t{n}"

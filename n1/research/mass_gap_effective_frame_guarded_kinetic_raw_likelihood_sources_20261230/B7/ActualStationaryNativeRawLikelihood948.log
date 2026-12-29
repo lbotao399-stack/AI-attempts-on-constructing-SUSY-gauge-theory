@@ -1,0 +1,12 @@
+'XuGap.ActualStationaryNativeRawLikelihood948.density_likelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeRawLikelihood948.density_likelihood_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeRawLikelihood948.likelihood_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeRawLikelihood948.likelihood_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

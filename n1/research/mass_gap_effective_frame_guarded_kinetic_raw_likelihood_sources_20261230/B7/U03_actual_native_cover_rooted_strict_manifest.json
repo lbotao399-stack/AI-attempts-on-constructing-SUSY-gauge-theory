@@ -1,0 +1,71 @@
+{
+  "scope": "Exact author strict native physical connected cover cardinal applied to prior actual original positive rooted tree majorant. Genuine complete actual integrated hHit and small condition supplied; no actual generated coefficient cap, independent root replay or grade. Initial attempts failed casts/import; only final bytes/report claim PASS.",
+  "source": {
+    "path": "XuGap/ActualU03NativeCoverRooted948.lean",
+    "size": 1586,
+    "sha256": "a5199a8266996ad022ac041b54c13769805e2284297b0f7f28c5c906b968831b"
+  },
+  "log": {
+    "path": "ActualU03NativeCoverRooted948.log",
+    "size": 124,
+    "sha256": "19e6a3558b8bbd15793c9edf89ad73dfc30cfde9c99b26e4e704dc3cfd182db6"
+  },
+  "ordinary_author_reports": 1,
+  "observed_exit": 0,
+  "source_prior": {
+    "path": "U03_actual_startup_gauge_cover_strict_manifest.json",
+    "size": 2084,
+    "sha256": "76a53e1ebc25820bcdea809996d285110e7162e19b364d614138020c80e43821"
+  },
+  "published_donor_baseline": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+  "published_donors": [
+    {
+      "module": "OriginalMixedPackingComponents944",
+      "path": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMixedPackingComponents944.lean",
+      "blob": "ab88d32ccfe19bf30b5d30de5dd847e19c65dfdc",
+      "sha256": "2154f9613199ad4ee9735e9fce162db371b29e74ebecd9be42aa681da43407a5",
+      "size": 2682,
+      "cached_olean_link": "XuGap/OriginalMixedPackingComponents944.olean\u2192preexisting source donor overlay"
+    },
+    {
+      "module": "OriginalShortMandatoryHalo851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortMandatoryHalo851.lean",
+      "blob": "e6a3db457ca4b0176791b48a07c6a40d3fba41ad",
+      "sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8",
+      "size": 3923,
+      "cached_olean_link": "XuGap/OriginalShortMandatoryHalo851.olean\u2192preexisting source donor overlay"
+    },
+    {
+      "module": "OriginalShortRawCoverage851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortRawCoverage851.lean",
+      "blob": "37f7ce1a8cf83630b22571d9e85b036cd16c2c56",
+      "sha256": "cf835ff85a5d8c89d8205ad3f4e8f45032ea0a1e80c6626aee236917e8882892",
+      "size": 4055,
+      "cached_olean_link": "XuGap/OriginalShortRawCoverage851.olean\u2192preexisting source donor overlay"
+    },
+    {
+      "module": "OriginalShortMandatoryGenerator851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortMandatoryGenerator851.lean",
+      "blob": "e97d708aa1a86023829346fec7b0e3cf219f23ec",
+      "sha256": "94cc9ca436944847a4ace1ebffdb081722afc26fa9833b1f3896fa648483bc40",
+      "size": 5011,
+      "cached_olean_link": "XuGap/OriginalShortMandatoryGenerator851.olean\u2192preexisting source donor overlay"
+    },
+    {
+      "module": "OriginalShortCountablePacking851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortCountablePacking851.lean",
+      "blob": "4bbf3413459e302f605a6e0873611bca7dbf1425",
+      "sha256": "d72ccf62950491739e74d95e28349eecb3d94cee3511604678e0be25e3efc62a",
+      "size": 3381,
+      "cached_olean_link": "XuGap/OriginalShortCountablePacking851.olean\u2192preexisting source donor overlay"
+    },
+    {
+      "module": "OriginalShortRootedPacking851",
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortRootedPacking851.lean",
+      "blob": "dd2c54562e7aa6f2166dfe612055003a370007f7",
+      "sha256": "30e9b3d0ff675de54b867473ece717ace3270255d327459d652e981193af9e15",
+      "size": 4196,
+      "cached_olean_link": "XuGap/OriginalShortRootedPacking851.olean\u2192preexisting source donor overlay"
+    }
+  ]
+}

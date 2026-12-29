@@ -1,0 +1,12 @@
+# Actual generated history, native repair and local axial source relations
+
+This is source-only research on the adjoint-overlap construction and the actual U1 lattice-to-gap branch. All source hypotheses remain as explicitly stated; there is no change to the frozen U1, H1, Xu-gap or construction scores.
+
+* **B1:** actual complete window query repair/projectivity, threshold read, mask flag extra operation root and marked scalar transport. The unmarked P bare startup uses one real magnetic deck, exact original M1 rotation, common old-A chart and genuine Startup source. The occupied common-cover ideal jet uses the same numerical A G/I curvature data and complete ordered grouped path residual (not just a matrix norm).
+* **D01:** actual finite bare ratio/positive gauge-orbit floor, quantitative thick-patch spectrum and spanning-tree orbit, fresh rooted terminal cumulant, exact no-hole ideal jet and residual color half-turn tadpole. Inherited fixed-A same-roster reentry gives a conditional depth-uniform relative error with scalar factor emitted once. The actual all-depth A source cap and joint marked normalization remain.
+* **B7:** the original affine minimum and full-beta versus raw-y directional split; genuine native short route, component spanning tree, Borel selection, winding length and mark price. These are exact finite geometry and algebra, not stochastic independence of disjoint owners.
+* **U10:** signed index-density local pair divergence, actual fixed-radius localized rank/relative action bound and RG compatible local transport; finite positive raw axial local chiral mass phase variation with exact unit contacts, source Jacobian and mixed coefficient chain rule. The physical current/index and external counterterm limits remain, and no phase-blind pressure probability is inferred.
+* **U13:** positive retained majorant for actual full local rare source; exact coherent same-sea critical-valence pencil/trace reduction. The low determinant and high random trace expectation still require control. Original physical source/normalizer, not a newly selected fit.
+* **NP:** exact independent scientific source-scope receipts. The written hypotheses delimit each result; source checks are not a complete Lean replay of the analytic construction.
+
+Original packet manifests are preserved. Duplicate source bytes are mapped rather than redundantly republished. The mathematical claims here leave the frozen score and the pending U07 distinct-family review unchanged.

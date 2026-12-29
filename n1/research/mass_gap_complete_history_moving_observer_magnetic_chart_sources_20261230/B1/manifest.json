@@ -1,0 +1,31 @@
+{
+  "scope": "Actual ordered finite complete source, exact primary mathematical occupiedPhi binding and literal actual U02 original bare donor, conditional full generated hierarchy; author replay and B7 narrow ACCEPT, no grade/root replay",
+  "modules": [
+    {
+      "module": "OriginalCanonicalRGActualBare851",
+      "source_sha256": "c92c36060875223a4be45cb9a1451e650c3dfbc8ced1f5f11559544341eb86bf",
+      "log_sha256": "82da2cbaae4a2275c38718f064d76afccd9f42e3cfdb6d7a564312b2c675fa18",
+      "reports": 3,
+      "exit": 0
+    },
+    {
+      "module": "OriginalCanonicalRGCompleteRepairRead851",
+      "source_sha256": "97212c459aa32aed60d56e02c71b58e4a7a6d5cfe08df91de7d105e4eb3e74c5",
+      "log_sha256": "dbba77ffd081ffd4e63cb58d8c33bbd3a0ed67cdfa228aa7fced9dd0dd1c2dfb",
+      "reports": 1,
+      "exit": 0
+    },
+    {
+      "module": "OriginalCanonicalRGContactPath851",
+      "source_sha256": "7fc657918ab181e51d0aa4596c0dc7e508a6692ec3b6c6864d51b1bec6240565",
+      "log_sha256": "a0f7ad7051e24f0ff90d9df8f2bbe64085764507ba512f997e26f13fd147004e",
+      "reports": 5,
+      "exit": 0
+    }
+  ],
+  "order": [
+    "OriginalCanonicalRGContactPath851",
+    "OriginalCanonicalRGActualBare851",
+    "OriginalCanonicalRGCompleteRepairRead851"
+  ]
+}

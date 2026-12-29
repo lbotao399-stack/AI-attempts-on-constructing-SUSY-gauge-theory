@@ -1,0 +1,25 @@
+{
+  "scope": "Literal original independent per-cell tree reference and actual retained tree/link/tag marginal, after true complete dependency closure. Source-level only; drafts unverified and not a complete physical source or grade.",
+  "note": {
+    "path": "U03_actual_retained_tree_and_true_link_marginal_source.md",
+    "size": 5341,
+    "sha256": "33597cb96708f41fa9f5305a1a498c881ee3d27aa308ef079a2032a7af0521c4"
+  },
+  "draft_source_pins_not_strict": [
+    {
+      "path": "XuGap/ActualStationaryWholeTagTreeMarginal944.lean",
+      "size": 3792,
+      "sha256": "abac15f4f80c1d62b132bce93b7ac35e19b7f4ff33e6e445ad5cf2d3a7680264"
+    },
+    {
+      "path": "XuGap/ActualStationaryCompleteTreeCylinder944.lean",
+      "size": 2809,
+      "sha256": "e8320288a3612561514662daa16b7d474ec6386ac64a92a9ffd4e76c7222bd6f"
+    }
+  ],
+  "peer_receipt": {
+    "reviewer": "/root/d01_low",
+    "sha256": "33597cb96708f41fa9f5305a1a498c881ee3d27aa308ef079a2032a7af0521c4",
+    "decision": "Narrow ACCEPT true nonuniform product tree reference law, held selection remains in observer not reweighted tree marginal. Omit raw links at full R, unused trees by true w then unused bond conditional on full site and site last. Full likelihood/repair/selector and Q/F dependency binding; same A/P conditional actual local common-chart/repair source. Drafts not strict."
+  }
+}

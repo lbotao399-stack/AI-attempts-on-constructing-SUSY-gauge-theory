@@ -1,0 +1,5 @@
+'XuGap.ActualNativeRepairBallRoutes948.actual_ball_route_of_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairBallRoutes948.native_step_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeRepairBallRoutes948.actual_ball_route' depends on axioms: [propext, Classical.choice, Quot.sound]

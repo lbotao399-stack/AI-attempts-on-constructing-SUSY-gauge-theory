@@ -1,0 +1,572 @@
+{
+  "scope": "New strict author-only complete raw/tree/repair signed finite source, true retained marginals and forward/held Fubini, old API restriction, actual Startup positive collar density and native cover cardinal; NOT full selected generated physical coefficient occurrence, full U03 or grade. Source notes separately scoped, not new independent proof replay. Historical draft pins retained as metadata, superseded by exact strict module pins here. No unverified NativeCoverRooted948 included.",
+  "publication_comparison": {
+    "exact_local_baseline": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+    "latest_parent_reported_main": "4c59fff96f1ffeb2a18e2f7fea2a0486ed87d493",
+    "note": "All 17 source basenames absent in exact local baseline. Parent confirms later #1672 restores old distinct 23-module closure and #1678 U04; no B7 complete raw archive at latest main. Parent to verify exact current bytes before staging."
+  },
+  "strict_command": "bash lean-audit/drafts/b7_group_author/run_fast.sh <module> (Lean 4.19 -j1 --trust=0 -DwarningAsError=true; actual cached donor environments, not independent root replay)",
+  "module_count": 17,
+  "ordinary_author_reports": 38,
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignedRead944.lean",
+        "size": 2710,
+        "sha256": "b9c436d12a1164f11aac620d705a31d6aa362a18ab955a8fc9434367c6adf807"
+      },
+      "log": {
+        "path": "ActualStationaryNativeSignedRead944.log",
+        "size": 390,
+        "sha256": "84c4fa946aa4057f637ea9f16d91730e068e9613ef73a5c3b1c83a441e1435b1"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryNativeRawStepObserver944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignedChartRead944.lean",
+        "size": 2030,
+        "sha256": "f3e1c946c994523e21cf93d090b9383d954331fe56597167a475663790b81452"
+      },
+      "log": {
+        "path": "ActualStationaryNativeSignedChartRead944.log",
+        "size": 135,
+        "sha256": "310f1ca207ff3095ce1f3f3d5b9de33118d5934d7f616931343ce58ad463f148"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryNativeSignedRead944",
+        "XuGap.ActualStationaryNativeRawPairedStep944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignedMatrixStep944.lean",
+        "size": 1694,
+        "sha256": "dfb30571624914904f50783346c635607ba92872def00c466a7261eb1c885d86"
+      },
+      "log": {
+        "path": "ActualStationaryNativeSignedMatrixStep944.log",
+        "size": 134,
+        "sha256": "bcaf171a2da909e31afbc51730a72b4cadddbc688e3825907e3edb79fb5882a3"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryNativeSignedRead944",
+        "XuGap.ActualStationarySignedHistoryScalar944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawRead944.lean",
+        "size": 5422,
+        "sha256": "d43e843ce37eac80ae4b3bf1211852022efc640807c559fecc7b78658f452e74"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawRead944.log",
+        "size": 625,
+        "sha256": "4973297cdc0e4295c9467b98fa2c0075241b8a7bdba12493efca30f5a59755a8"
+      },
+      "ordinary_author_reports": 5,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.OriginalNativeWholePredictorRoster944",
+        "XuGap.OriginalNativeRawLinkMarginal944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionCycleWeight948.lean",
+        "size": 2266,
+        "sha256": "8f223ce4c42b9fb86b19ffcb804a29c84eb05c1333ca3b80cbbebb1accd5f3e2"
+      },
+      "log": {
+        "path": "ActualRepairInstructionCycleWeight948.log",
+        "size": 262,
+        "sha256": "0e40cd4e3f5f827e2fc0a17e2b37877fdab43f28c584cf199ffd4faa2a5334f0"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Data.List.GetD",
+        "Mathlib.Data.List.Basic",
+        "Mathlib.Data.Real.Basic"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionJoint948.lean",
+        "size": 3320,
+        "sha256": "0e96f31ec00ef98380b7796471b8d4bf5ed229f2cb0328abc4300ba255558820"
+      },
+      "log": {
+        "path": "ActualRepairInstructionJoint948.log",
+        "size": 349,
+        "sha256": "ba49d141293a88f03b46a5768e31629d258280f03b8f72761737ae83489cb38f"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualRepairInstructionCycleWeight948",
+        "XuGap.ActualSU2HaarU01",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+        "Mathlib.Data.Fintype.Pi"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRepairRead944.lean",
+        "size": 1820,
+        "sha256": "e2f4d009567801a29d033f147b7f85718e179325eb91896ce52cd032cbf78194"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRepairRead944.log",
+        "size": 133,
+        "sha256": "2d8facbea3943a65dae41533b2a937b9cf6c0feefac80ca99e4b7f7a9ea51a16"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRawRead944",
+        "XuGap.ActualRepairInstructionJoint948"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionCyclePositive948.lean",
+        "size": 4054,
+        "sha256": "8500c1b339c483aead3e190e8f2f43ab7caa34ede045633627fc2f8cb43c821e"
+      },
+      "log": {
+        "path": "ActualRepairInstructionCyclePositive948.log",
+        "size": 251,
+        "sha256": "c0c2c6bb9fa1400307d24b2adf9cc480025910740dd0411cbef4464199177e66"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualRepairInstructionCycleWeight948",
+        "Mathlib.Data.List.OfFn",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRepairSigned944.lean",
+        "size": 6323,
+        "sha256": "2cc18680981d5bb0ddb6640031a14c90f4015c242d178880459ad3d18240958a"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRepairSigned944.log",
+        "size": 806,
+        "sha256": "3f5b488cf20d853974f365a779703f66e50ca1a5b50392626b3da10318571b36"
+      },
+      "ordinary_author_reports": 6,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRepairRead944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryWholeTagTreeMarginal944.lean",
+        "size": 3789,
+        "sha256": "6e5c2bc13bec45a8d4e8dce83fe8c24cb4adaa38e1a4d0c33a203512a26185cd"
+      },
+      "log": {
+        "path": "ActualStationaryWholeTagTreeMarginal944.log",
+        "size": 147,
+        "sha256": "c1167861714c9f71465a8eb8e9f5450f29f715b07b301082e5f891ded0d9f054"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryNativeWholeTagMarginal944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteTreeCylinder944.lean",
+        "size": 2809,
+        "sha256": "e8320288a3612561514662daa16b7d474ec6386ac64a92a9ffd4e76c7222bd6f"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteTreeCylinder944.log",
+        "size": 145,
+        "sha256": "ffdd6578b282bb72e8ff1b8d5b379a9eaa63aae6c4ba3bfa791aabf7fc079dc9"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRawRead944",
+        "XuGap.ActualStationaryWholeTagTreeMarginal944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawBoundedRead944.lean",
+        "size": 3577,
+        "sha256": "7341c9cb3ece47ff35892702c4bf5075de126fc0cb6d1e48f82b787df2a22d31"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawBoundedRead944.log",
+        "size": 411,
+        "sha256": "04e9ad10f2f7b6660f9f1144cc1bd01f9790388d9c5b3f49a60f2d3a5325c719"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRawRead944",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawPushforward944.lean",
+        "size": 3457,
+        "sha256": "77e674797431a3bf9a79ff404981e5f0e75f3942bf19bcf67b36cf2a6435c4de"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawPushforward944.log",
+        "size": 140,
+        "sha256": "7a7ae242f280516d083c3fe33dad318e55b4fdd7b4446683b4a8f88a9a24f838"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRawRead944",
+        "Mathlib.MeasureTheory.Integral.Prod"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRawRestriction944.lean",
+        "size": 1598,
+        "sha256": "e0507d61bf045cc7dcc80e440857f3c8a475dec62e960244d1a1418d5400bf99"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRawRestriction944.log",
+        "size": 131,
+        "sha256": "bda0add929b6c97131c92bb3611b2eeef9ab9c2d9b0bdc58156cf51eb7d50cfe"
+      },
+      "ordinary_author_reports": 1,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualStationaryCompleteRawRead944",
+        "XuGap.ActualStationaryNativeRawStepObserver944"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualU03NativeConnectedCoverCard948.lean",
+        "size": 1520,
+        "sha256": "9ffaac317df17fda6b244627229c2b9cdc0f83f011a5afa88a00e8e2a5ee5cc3"
+      },
+      "log": {
+        "path": "ActualU03NativeConnectedCoverCard948.log",
+        "size": 245,
+        "sha256": "2e87a80d04afa41c9133502910bb64efa7da81ced8e83a8a24bcdf8ad30a5cd2"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualNativeTorusWeight",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Finset.Card"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualU03StartupGaugeDensity948.lean",
+        "size": 2737,
+        "sha256": "af5e3955174e662e37df9e6b932dab3d906e47e5fadfd12a6d6163f2795fd650"
+      },
+      "log": {
+        "path": "ActualU03StartupGaugeDensity948.log",
+        "size": 241,
+        "sha256": "7d0a82eb3fc59b0760e3e05e00c2136e4b43782a06fb7be87b4c0e816daac47d"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Algebra.BigOperators.Fin"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualU03StartupCollarPos948.lean",
+        "size": 2564,
+        "sha256": "882a2055772deb1e240e7ce6768c4ce28f43c5a6473783f0c97a358aa80d139f"
+      },
+      "log": {
+        "path": "ActualU03StartupCollarPos948.log",
+        "size": 373,
+        "sha256": "12f36339b06902a903437d13b5b4336733fb953eed9baad5937d86bd713f64ba"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "published_baseline_paths": [],
+      "imports": [
+        "XuGap.ActualU1GaugeContinuityU01",
+        "XuGap.ActualU03StartupGaugeDensity948",
+        "Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ]
+    }
+  ],
+  "historical_manifests": [
+    {
+      "path": "U03_actual_native_signed_read_chart_manifest.json",
+      "size": 1469,
+      "sha256": "75dc85a8d494418fa993638bda16e986fc22ad405107197e6543b3d6c93af5e9"
+    },
+    {
+      "path": "U03_actual_native_signed_matrix_step_manifest.json",
+      "size": 899,
+      "sha256": "fa18d992e0e2dd0d76851ed3f82ae61c32ee6d9ea6459e4dc5ff501bc49379c6"
+    },
+    {
+      "path": "U03_actual_complete_raw_read_strict_manifest.json",
+      "size": 909,
+      "sha256": "304d7fe392d7e32ab3a903f86e6145ac2ae65a6ad9fffce056f91aab4a58cce5"
+    },
+    {
+      "path": "U03_actual_complete_raw_repair_strict_manifest.json",
+      "size": 2317,
+      "sha256": "d1350061a7d9da8b5f95a6725ba0561ba14c6eefba4741bda996d7b7a5cef1c2"
+    },
+    {
+      "path": "U03_actual_repair_cycle_positive_signed_linearity_manifest.json",
+      "size": 1501,
+      "sha256": "18f06ab76296527ddf4906ef5c7493fe2a69f8add0ba758bdafaf361b858eabd"
+    },
+    {
+      "path": "U03_actual_complete_tree_retained_link_strict_manifest.json",
+      "size": 1766,
+      "sha256": "67538cf1661d8143ceb6c50b169fd16515bdc3ac926fdd72a979466119522487"
+    },
+    {
+      "path": "U03_actual_complete_raw_bound_and_forward_strict_manifest.json",
+      "size": 2280,
+      "sha256": "5c534ebb5ec52c8377f5b5cda33b86e4b94682ef256a138f622eeaf4b54f8d2a"
+    },
+    {
+      "path": "U03_actual_startup_gauge_cover_strict_manifest.json",
+      "size": 2084,
+      "sha256": "76a53e1ebc25820bcdea809996d285110e7162e19b364d614138020c80e43821"
+    }
+  ],
+  "source_only_notes": [
+    {
+      "source_only_manifest": {
+        "path": "U03_actual_complete_raw_tree_repair_source_manifest.json",
+        "size": 2479,
+        "sha256": "3aeb23bc8888d32efbccee716e89b28df7102fabad8e6440c33cb0cbbf51541f"
+      },
+      "peer_receipts": [
+        {
+          "reviewer": "/root/u13_probe",
+          "notes_sha256": [
+            "c33019ceefc20c23fd39dc90540c8e1ee7d98ea7aa9c7a54051cd33c1445223c",
+            "7987bde1a78cfa3b240c83c9eb63acb3a17b0df71f8a0b7d91e6287395fc328c"
+          ],
+          "decision": "Narrow ACCEPT exact old RawStep tree-drop boundary, actual complete held R,V and per-R marginal, original Integrand priority functions once/min group, actual full physical coordinate plus query read inside same integral; right-hand original nonzero displacement cycles, positive normalizer, exact actual \u03be/augmented mark product once per lattice, Haar g\u2192gh^-1 and actual priority distribution retained, disjoint cut law only, no signed/gauge independence. Drafts not strict and no occurrence/grade."
+        }
+      ],
+      "historical_draft_pins_metadata_only": true,
+      "files": [
+        {
+          "path": "U03_actual_complete_history_tree_and_raw_coordinate_registration.md",
+          "size": 9426,
+          "sha256": "c33019ceefc20c23fd39dc90540c8e1ee7d98ea7aa9c7a54051cd33c1445223c"
+        },
+        {
+          "path": "U03_actual_full_repair_instruction_record_measure_source.md",
+          "size": 7358,
+          "sha256": "7987bde1a78cfa3b240c83c9eb63acb3a17b0df71f8a0b7d91e6287395fc328c"
+        }
+      ]
+    },
+    {
+      "source_only_manifest": {
+        "path": "U03_actual_retained_tree_true_link_marginal_source_manifest.json",
+        "size": 1361,
+        "sha256": "b0cd922cf75696526fcce9191486e9a879c1480d210038e944caf7b2d8c12f58"
+      },
+      "peer_receipts": [
+        {
+          "reviewer": "/root/d01_low",
+          "sha256": "33597cb96708f41fa9f5305a1a498c881ee3d27aa308ef079a2032a7af0521c4",
+          "decision": "Narrow ACCEPT true nonuniform product tree reference law, held selection remains in observer not reweighted tree marginal. Omit raw links at full R, unused trees by true w then unused bond conditional on full site and site last. Full likelihood/repair/selector and Q/F dependency binding; same A/P conditional actual local common-chart/repair source. Drafts not strict."
+        }
+      ],
+      "historical_draft_pins_metadata_only": true,
+      "files": [
+        {
+          "path": "U03_actual_retained_tree_and_true_link_marginal_source.md",
+          "size": 5341,
+          "sha256": "33597cb96708f41fa9f5305a1a498c881ee3d27aa308ef079a2032a7af0521c4"
+        }
+      ]
+    },
+    {
+      "source_only_manifest": {
+        "path": "U03_actual_complete_raw_forward_held_source_manifest.json",
+        "size": 1499,
+        "sha256": "7f63aaeefe0f1359eba5c0cf7380ed7a4de823bf14d243b5b8fad9f1ea127944"
+      },
+      "peer_receipts": [
+        {
+          "reviewer": "/root/d01_low",
+          "sha256": "478116e117402a45d0aba6d0435105a82ed31a81fbca2a3695bea808b54dc330",
+          "decision": "Narrow ACCEPT literal normalized V|U complete R, unnormalized held fine U-integral F_B(V) one physical weight/scalar and genuine Fubini, detector of R inside source before projection. Original full tree/selected Gaussian factor and physical P cover. Draft pending, no backward normalized law or grade."
+        }
+      ],
+      "historical_draft_pins_metadata_only": true,
+      "files": [
+        {
+          "path": "U03_actual_complete_raw_forward_held_density_source.md",
+          "size": 5077,
+          "sha256": "478116e117402a45d0aba6d0435105a82ed31a81fbca2a3695bea808b54dc330"
+        }
+      ]
+    },
+    {
+      "source_only_manifest": {
+        "path": "U03_actual_startup_graph_repair_source_packet_manifest.json",
+        "size": 4266,
+        "sha256": "328449fa12f1f70aa5270a9c6f70262d84a517449e8e31962ce0d7e83065c65c"
+      },
+      "peer_receipts": [
+        {
+          "reviewer": "/root/b1_source",
+          "path": "U03_actual_U02_startup_and_pointwise_rectangular_graph_source.md",
+          "sha256": "8f545989a26714c4c0671acd799bcb0fc79d1cd8427526fced8604216f9e4f1e",
+          "verdict": "Narrow ACCEPT literal original f,w,W\u03b2, six faces per site, raw \u03b2 vs startup z_N; zero gauge branch; same AP, actual compatible augmented inverse and oriented \u03bb; C_s,Y square/cross zero, same D and output v_s once. No singular division or independent \u03bb."
+        },
+        {
+          "reviewer": "/root/u10_sector",
+          "path": "U03_actual_connected_cover_parent_and_path_cost_source.md",
+          "sha256": "fffda9373d021af55e04746787cf0b289cb7193dc2acb2dcf29e9016debc7ab3",
+          "verdict": "Narrow ACCEPT actual parent floor on lift, DFS cover compression C(1+n/L), full root paths and guards, true one-step geometry and farthest moment once. No primitive coefficient."
+        },
+        {
+          "reviewer": "/root/b1_source",
+          "path": "U03_actual_two_tree_cover_and_restored_seed_price_source.md",
+          "sha256": "b8a357804094c48daf452947e56af64f8c05e1fc5827feab85b0143664937d15",
+          "verdict": "Narrow ACCEPT actual support \u03bc_b n, per-child \u03bc_b n B, separate exponential reserves, tree count and exact log cancellation/restored clusters, actual once rare owner. Primary primitive hit and true factorization still named."
+        },
+        {
+          "reviewer": "/root/u13_probe",
+          "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+          "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0",
+          "verdict": "Narrow ACCEPT endpoint exclusion recurrence, cyclic 2/3 base, actual observed separated run factorization, auxiliary orbit mark excludes nonzero displacement, fixed U,g repaired link law only; retained priorities separate."
+        },
+        {
+          "reviewer": "/root/u10_sector",
+          "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+          "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0",
+          "verdict": "Narrow ACCEPT exact position-deletion and cyclic recurrence, separated unions, proper quotient symmetry and finite native window law. Not arbitrary priority or interacting signed independence."
+        }
+      ],
+      "historical_draft_pins_metadata_only": false,
+      "files": [
+        {
+          "path": "U03_actual_U02_startup_and_pointwise_rectangular_graph_source.md",
+          "size": 12661,
+          "sha256": "8f545989a26714c4c0671acd799bcb0fc79d1cd8427526fced8604216f9e4f1e"
+        },
+        {
+          "path": "U03_actual_connected_cover_parent_and_path_cost_source.md",
+          "size": 10710,
+          "sha256": "fffda9373d021af55e04746787cf0b289cb7193dc2acb2dcf29e9016debc7ab3"
+        },
+        {
+          "path": "U03_actual_two_tree_cover_and_restored_seed_price_source.md",
+          "size": 11004,
+          "sha256": "b8a357804094c48daf452947e56af64f8c05e1fc5827feab85b0143664937d15"
+        },
+        {
+          "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+          "size": 11768,
+          "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0"
+        },
+        {
+          "path": "U03_actual_repair_cyclic_instruction_check.py",
+          "size": 1481,
+          "sha256": "bf92a815c3cb11d867c6e1eadc4f65fb00f1d6bb84007d9766ba26347603215a"
+        },
+        {
+          "path": "U03_actual_repair_cyclic_instruction_check.out",
+          "size": 190,
+          "sha256": "5af4717c18954af8a27892d1292aece329b00f564c09c2000cc19bb985ad3647"
+        }
+      ]
+    }
+  ],
+  "exact_narrow_peer_scopes": [
+    {
+      "reviewer": "/root/b1_source",
+      "modules": [
+        "ActualStationaryNativeSignedRead944",
+        "ActualStationaryNativeSignedChartRead944"
+      ],
+      "scope": "Exact same retained RawStep finite signed add and finite sum under D.Adm; chart uses supplied constant matrix and same observer relation, no new law."
+    },
+    {
+      "reviewer": "/root/u13_probe",
+      "modules": [
+        "ActualStationaryCompleteRawRead944",
+        "ActualRepairInstructionCycleWeight948",
+        "ActualRepairInstructionJoint948",
+        "ActualStationaryCompleteRepairRead944"
+      ],
+      "scope": "Full physical R incl tree, correct per-R unused link marginal, original dependent cycle/mark, Haar frame and priority normalized joints. Unit from actual conditional unit; positivity separate; no arbitrary integrability/physical occurrence."
+    },
+    {
+      "reviewer": "/root/u13_probe",
+      "modules": [
+        "ActualRepairInstructionCyclePositive948",
+        "ActualStationaryCompleteRepairSigned944"
+      ],
+      "scope": "Explicit positive alternating cycle word and deletion recurrence; actual inner/outer auxiliary integrability plus D.Adm on repaired observer give exact nested finite sums; no joint Fubini not already proved or signed probability."
+    },
+    {
+      "reviewer": "/root/d01_low",
+      "modules": [
+        "ActualStationaryCompleteRawPushforward944",
+        "ActualStationaryWholeTagTreeMarginal944",
+        "ActualStationaryCompleteTreeCylinder944"
+      ],
+      "scope": "Actual normalized forward vs unnormalized held same joint via supplied actual integrability; omit links at full tree, true tree product before sites/bonds; genuine hRead/hQ factor-through required."
+    }
+  ],
+  "not_included": "ActualU03NativeCoverRooted948 stopped missing transitive OriginalShortRootedPacking851.olean; not strict. Prior published dependencies not repackaged."
+}

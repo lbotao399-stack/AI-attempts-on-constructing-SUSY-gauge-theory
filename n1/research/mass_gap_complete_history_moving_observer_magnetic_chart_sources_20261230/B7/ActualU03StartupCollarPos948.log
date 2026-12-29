@@ -1,0 +1,7 @@
+'XuGap.ActualU03StartupCollarPos948.literal_bump_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03StartupCollarPos948.literal_collar_one_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03StartupCollarPos948.literal_startup_gauge_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

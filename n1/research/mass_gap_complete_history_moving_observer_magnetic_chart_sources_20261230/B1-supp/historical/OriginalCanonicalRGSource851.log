@@ -1,0 +1,8 @@
+'XuGap.OriginalCanonicalRGSource851.canonical_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.canonical_blade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.canonical_composed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.canonical_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.right_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.contactWord_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.contactWord_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCanonicalRGSource851.weighted_contact_read' depends on axioms: [propext, Classical.choice, Quot.sound]

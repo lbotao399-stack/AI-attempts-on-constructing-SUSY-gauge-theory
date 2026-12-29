@@ -1,0 +1,20 @@
+{
+  "scope": "Exact actual retained RawStep signed matrix coefficient homogeneous read. Same finite raw conditional law, source scalar homogeneity; ONLY factor-through retained observer (tree/repair-free unless genuinely factored). New complete-law drafts separate. No grade.",
+  "source": {
+    "path": "XuGap/ActualStationaryNativeSignedMatrixStep944.lean",
+    "size": 1694,
+    "sha256": "dfb30571624914904f50783346c635607ba92872def00c466a7261eb1c885d86"
+  },
+  "log": {
+    "path": "ActualStationaryNativeSignedMatrixStep944.log",
+    "size": 134,
+    "sha256": "bcaf171a2da909e31afbc51730a72b4cadddbc688e3825907e3edb79fb5882a3"
+  },
+  "observed_exit": 0,
+  "ordinary_author_reports": 1,
+  "prior_retained_read_manifest": {
+    "path": "U03_actual_native_signed_read_chart_manifest.json",
+    "size": 1469,
+    "sha256": "75dc85a8d494418fa993638bda16e986fc22ad405107197e6543b3d6c93af5e9"
+  }
+}

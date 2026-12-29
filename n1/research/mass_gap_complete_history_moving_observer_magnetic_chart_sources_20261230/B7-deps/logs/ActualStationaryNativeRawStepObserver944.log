@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNativeRawStepObserver944.RawStep.read_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeRawStepObserver944.nativeRawStep_related' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+61025610d4583229157420176c40ff2e187083679c8cfdb0236107eb64be12b8  /tmp/U13-1669-independent-critical-heights-source-review-dec30.md
+c3f9641b17b978ae749bb2812de1471d1730de94915be3f7d4ce2a3b3050ade9  /tmp/U13-1669-actual-two-exemption-chiral-saturation-ultrasoft-localization-dec30.md
+b7b8e85d09fc222fe5041d2d965de06e178e881f831d299a46b27458f366654c  /tmp/U13-1669-actual-two-exemption-deep-opposite-sea-band-addendum-dec30.md
+2d4c46273fdf8b7f64a0ffd42b6011badd3cd93bd0e5d00b122b66db19d3ae2b  /tmp/U13-1669-actual-fractional-height-exemption-rare-source-Hölder-dec30.md
+bdaf32fffe1dd7f7a15399a508f2ddc4b45ffd906462b570deb21fe7d488925d  /tmp/U13-1669-actual-extended-row-local-rough-patch-fraction-source-dec30.md
+08c1aaac025d963a7ed8ddf5b1c6e1737a6c67d2579601b9ba09241b90e0c5e4  /tmp/U13-1669-actual-source-aligned-low-core-rare-extended-row-dec30.md
+0ec927bcfc4f7b04719788f5e8a4d3165495d7c97068da1c39196b1cbba57428  /tmp/U13-critical-annulus-actual-positive-sea-source-norm-logical-gap-dec30.md
+eb7337c64fd4a61c37914cf2332bbe8dae7f257675de9f35f60d7fec8a1f3217  /tmp/U13-actual-moving-observer-regular-supported-kinetic-gap-and-raw-history-rarity-dec30.md
+d49253345a16b334b9f257143e568e07f5d6d653ac60414bd901e3f578852ed0  /tmp/U13-actual-moving-observer-diffuse-low-vector-stable-angle-rare-source-dec30.md
+9acf5e54c5155f2734b54e077beab5fcc7a81f3b9c8ef58f2f6fba7034b8e56d  /tmp/U13-actual-moving-observer-participation-moment-stable-angle-addendum-dec30.md
+20d68acdc331d9a39f8d2bcda89feb9b024a83c74a51c7720a44ddd3d8831e6e  /tmp/U13-actual-moving-observer-fixed-physical-source-chain-registration-dec30.md
+7a1528140b0217db49e4dc7ae8dea309455adc7cb429c6405564a7dc1aab642c  /tmp/U13-actual-local-Wilson-linear-curvature-form-moving-angle-improvement-dec30.md
+a2fa69382a11cea86253a4bb898795fb337c3146bc1d3fd7ab73ad1d20116789  /tmp/U13-actual-moving-observer-direct-covariant-weighted-Poincare-improvement-dec30.md
+4d097edf2338ddc374590321772dd73d5f58668ccc226ecb8bf923e05fbd5a25  /tmp/U13-actual-guard-augmented-moving-observer-full-low-angle-and-kinetic-split-dec30.md
+ac53039d3dbe62ad9068ce20ae2827c15745b59957467820a72795ec53405dc2  /tmp/U13-actual-logarithmic-width-moving-observer-stronger-bad-fraction-participation-dec30.md

@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryWholeTagTreeMarginal944.nativeWholeTag_retained_tree_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

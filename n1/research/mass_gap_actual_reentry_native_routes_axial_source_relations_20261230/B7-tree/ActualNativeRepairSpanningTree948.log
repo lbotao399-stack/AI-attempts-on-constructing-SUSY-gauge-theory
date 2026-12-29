@@ -1,0 +1,7 @@
+'XuGap.ActualNativeRepairSpanningTree948.padded_component_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairSpanningTree948.actual_component_spanning_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairSpanningTree948.true_tree_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+{
+  "scope": "Exact original raw tag + retained Haar cylinder; actual common local matches conditional, no signed law/grade",
+  "modules": [
+    {
+      "module": "XuGap.ActualStationaryNativeTagHaarCylinder944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeTagHaarCylinder944.lean",
+      "sha256": "3858c82b47705fdca64fb921c3aab1af7d834b761727c1e89f47c0e8bd149cca",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeTagHaarCylinder944.log",
+      "report_sha256": "8553db52c66c0f296647c7cd22748eac600346312257e9fbc07423ab6334bba7",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryNativeCommonTagHaarCylinder944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeCommonTagHaarCylinder944.lean",
+      "sha256": "dd8597660ad4c938d202ed8f408e0f1221e5e500aeb7109a6d14aceebe70ec97",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeCommonTagHaarCylinder944.log",
+      "report_sha256": "b710ff2c12a435d39eec36209aed117e69baf5d45e4c539153c640b2542e3874",
+      "ordinary_reports": 2
+    }
+  ],
+  "ordinary_reports": 4,
+  "notes": [
+    {
+      "name": "U03_actual_native_raw_tag_haar_cylinder.md",
+      "sha256": "15ce1f52f2628c47e33435ab09f20f037e318d4c1236ac703f18a8605c01761a"
+    }
+  ]
+}

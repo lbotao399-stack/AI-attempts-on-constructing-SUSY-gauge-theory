@@ -1,0 +1,44 @@
+{
+  "scope": "Exact strict original independently sampled per-cell tree law retaining genuine queried portion, followed by actual full native link/tag marginal with actual Q/observer/conditional likelihood dependency hypotheses. No old whole-tree disappearance or independently normalized source. Physical complete query occurrence and root replay required, no grade.",
+  "source_lock": {
+    "path": "U03_actual_retained_tree_true_link_marginal_source_manifest.json",
+    "size": 1361,
+    "sha256": "b0cd922cf75696526fcce9191486e9a879c1480d210038e944caf7b2d8c12f58"
+  },
+  "complete_raw_lock": {
+    "path": "U03_actual_complete_raw_read_strict_manifest.json",
+    "size": 909,
+    "sha256": "304d7fe392d7e32ab3a903f86e6145ac2ae65a6ad9fffce056f91aab4a58cce5"
+  },
+  "modules": [
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryWholeTagTreeMarginal944.lean",
+        "size": 3789,
+        "sha256": "6e5c2bc13bec45a8d4e8dce83fe8c24cb4adaa38e1a4d0c33a203512a26185cd"
+      },
+      "log": {
+        "path": "ActualStationaryWholeTagTreeMarginal944.log",
+        "size": 147,
+        "sha256": "c1167861714c9f71465a8eb8e9f5450f29f715b07b301082e5f891ded0d9f054"
+      },
+      "observed_exit": 0,
+      "ordinary_author_reports": 1
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteTreeCylinder944.lean",
+        "size": 2809,
+        "sha256": "e8320288a3612561514662daa16b7d474ec6386ac64a92a9ffd4e76c7222bd6f"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteTreeCylinder944.log",
+        "size": 145,
+        "sha256": "ffdd6578b282bb72e8ff1b8d5b379a9eaa63aae6c4ba3bfa791aabf7fc079dc9"
+      },
+      "observed_exit": 0,
+      "ordinary_author_reports": 1
+    }
+  ],
+  "total_ordinary_author_reports": 2
+}

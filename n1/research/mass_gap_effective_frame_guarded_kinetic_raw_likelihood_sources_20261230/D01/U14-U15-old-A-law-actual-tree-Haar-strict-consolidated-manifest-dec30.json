@@ -1,0 +1,56 @@
+{
+  "scope": "New old-A law preservation/source support and actual finite tree effective Haar donor; excludes prior chart/gamma archive except exact combined replay input. No grade.",
+  "files": [
+    {
+      "path": "/agent_notes/lattice/U14-U15-old-A-repair-law-preserving-source-manifest-dec30.json",
+      "bytes": 914,
+      "sha256": "6efed9dc6e3f95464a09012a59a97f9ee73dd82bd4f01d02825d3dddba07878b"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-P-literal-old-A-component-lift-long-fallback-source-dec30.md",
+      "bytes": 10521,
+      "sha256": "843b695f1718bd8e476ed86ea03002eeca46db86f03e75fcdcf90fb28ab4dcc3"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-actual-old-A-repair-law-center-orbit-symmetrization-dec30.md",
+      "bytes": 9248,
+      "sha256": "08cffc2fdc6b8aae9b3ebb9edcd66c55ff911f4eac5793e1535941009b331d02"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-old-A-repair-orbit-source-peer-receipts-dec30.md",
+      "bytes": 2636,
+      "sha256": "e104db15f187bbdfa8b0ae2eeec991aa628a770a6a954e540e4e3c3eb83630dc"
+    },
+    {
+      "path": "/agent_notes/lattice/ActualRepairInvariantPartitionDec30.lean",
+      "bytes": 2783,
+      "sha256": "b9628061487570228b3bf655c9ddb1c63127d002e4cd24530a55d9eaf945292c"
+    },
+    {
+      "path": "/agent_notes/lattice/ActualRepairInvariantPartitionDec30.strict.log",
+      "bytes": 130,
+      "sha256": "3324c2e93d3c794c13c3d9bf2b57056f1e16c55f928c778124954748dfc2f7c2"
+    },
+    {
+      "path": "/agent_notes/lattice/ActualRepairTreeEffectiveFrameDec30.lean",
+      "bytes": 6323,
+      "sha256": "01eb29ddf8312fd226d6850cea1438fa5e8b0274a38a5949212e4b426befc932"
+    },
+    {
+      "path": "/agent_notes/lattice/ActualRepairTreeEffectiveFrameDec30.combined.lean",
+      "bytes": 22389,
+      "sha256": "70afb51cfec280854e3c63a243e1d4cb181345651f19b5f06d8c5ae00c5b088f",
+      "role": "exact combined replay input only (12 old + 8 new)"
+    },
+    {
+      "path": "/agent_notes/lattice/ActualRepairTreeEffectiveFrameDec30.combined.strict.log",
+      "bytes": 2295,
+      "sha256": "23750744cda4a1154a41cb0fc3e163cbc059aecc19481ad40b68da23b3b2faf2"
+    },
+    {
+      "path": "/agent_notes/lattice/U14-U15-actual-tree-effective-frame-strict-receipt-dec30.md",
+      "bytes": 2188,
+      "sha256": "107604f36a314a465b4a1bfb9acf7658a7197e6d404ced2ab90e5dd9b0f2bced"
+    }
+  ]
+}

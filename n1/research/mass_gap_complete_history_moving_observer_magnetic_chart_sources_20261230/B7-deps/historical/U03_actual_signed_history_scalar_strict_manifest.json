@@ -1,0 +1,22 @@
+{
+  "scope": "Exact single actual scalar telescope on same original backward signed raw history read, conditional stage homogeneity; not apply to already compensated kernels. Signed source-level registration and complete physical source assumptions in prior immutable manifest. No U03 grade.",
+  "prior_manifest_sha256": "1876e9fb557fc5301ba3d89f8dfdb95abc48160cfb56ddfa9c69766f80d4ec09",
+  "modules": [
+    {
+      "name": "ActualStationarySignedHistoryScalar944",
+      "source": {
+        "path": "XuGap/ActualStationarySignedHistoryScalar944.lean",
+        "size": 1595,
+        "sha256": "301f1d4e7744649f071c027f1e579fd03f3fd70161ffb244e9bf547ee79c7738"
+      },
+      "log": {
+        "path": "ActualStationarySignedHistoryScalar944.log",
+        "size": 145,
+        "sha256": "69e29f68814a28649b6a594a379ae5bd55e26f5c8f1c6c81282c07214c73b1aa"
+      },
+      "ordinary_reports": 1
+    }
+  ],
+  "strict": "bash lean-audit/drafts/b7_group_author/run_fast.sh ActualStationarySignedHistoryScalar944",
+  "log_note": "EXIT:0 with standard axioms and info Try this: ring_nf, no warnings under warningAsError. Pending NativeSignedRead/ChartRead not counted."
+}

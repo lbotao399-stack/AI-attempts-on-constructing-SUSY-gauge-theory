@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryCompleteRawBoundedRead944.raw_density_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawBoundedRead944.bounded_complete_raw_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRawBoundedRead944.boundedCompleteRawStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

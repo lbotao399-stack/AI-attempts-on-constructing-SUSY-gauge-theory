@@ -1,0 +1,9 @@
+# Independent scope addendum: U13 actual halo rank and complete fixed ordinary source
+
+Exact disk source /tmp/U13-actual-halo-guard-rank-and-complete-source-criterion-addendum-dec30.md SHA256 2667dcc45c53ebcffc2c2320e15104590240966af3167f3b8a4951f496474b5a. Conditional ACCEPT mathematical alternative, not frozen U07 grade. Companion previous review 9b7db85770faa95c17c4cb3ca885f3d8c3455afe02e7798df041c810c14e2354.
+
+Rank ≤12V/R⁴+12VF_halo, same actual positive sea E F_halo rapid; Markov threshold R^-4 pays R⁴, and fixed extra ρ^-r factors only under original actual same selection/mass schedule. On overwhelming-probability event rank≤24V/R⁴, fraction tends zero. Independent high gap/strict low Gram hold every history; not a trivial identity observer, not fixed finite rank either.
+
+Appending actual r fixed measured ordinary rows with verified cap ||x_i||≤sqrt(a)P_N and X normalized by that scalar yields norm bound sqrt(2+r), rank+r and stronger mixed inequality. Physical row coefficients restored exactly, mode pairing end insertion P^T on h^T valid algebraically without assuming P commutes C; original non-spectral contacts separately retained. Actual reducing R_act must arise from THIS complete paid roster, no assumed discarded source. Appended rows can nonlocalize observer; prior local high kernel comparison cannot automatically extend. Countable catalog diagonal requires actual permission/common onset and fixed roster constants, no uniform arbitrary r.
+
+The alternative still grows rank and includes halo and measured rows. No literal B_s uncut coercivity on full fine space or source quotient; #1692 untouched. Fixed criterion reading concerning original B_s remains HOLD pending independent criterion/scope decision. Mathematical alternative is substantive, preserving actual source normalization and independent kinetic inequality, but not itself complete U07 or sharp U08/U09. No grade. Signed /root/np_twist.

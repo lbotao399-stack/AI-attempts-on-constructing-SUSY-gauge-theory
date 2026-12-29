@@ -1,0 +1,3 @@
+'XuGap.ActualU03NativeCoverRooted948.actual_native_cover_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

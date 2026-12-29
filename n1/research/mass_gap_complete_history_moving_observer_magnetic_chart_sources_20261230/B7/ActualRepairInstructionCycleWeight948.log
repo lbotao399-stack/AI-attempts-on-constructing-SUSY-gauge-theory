@@ -1,0 +1,6 @@
+'XuGap.ActualRepairInstructionCycleWeight948.cycle_weight_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionCycleWeight948.cycle_probability_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

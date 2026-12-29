@@ -1,0 +1,5 @@
+# Independent scope and exact root local replay for PR #1696
+
+Original Guo Shaoyang and GPT-6.3 Astra author, exact f48e142f25eaae52f79a2f029b22a70fb63b313c. Original entire package directory tree is preserved, including previous compatible source and root scope. Independent GPT-6 signed narrow ACCEPT: density-free vector measure bounded variation, uniform simple approximation/setwise convergence, least budget, independent total summable mode and finite assignment bound. Original physical common source estimate and Ward limits remain inputs, no score.
+
+Root fresh exact local author check.sh on Lean4.19.0 with pinned cached Mathlib library, original AssignmentTests source: EXIT0, 151 axiom reports (146 local plus 5 original AssignmentTests), all standard or none; Inspector 107 theorems, 39 definitions, vector_lift audit passed. Root exact original SHA256SUMS matched. Log SHA 270c84ef94493f41e4824eeaca999d71ffe63753c8b9bdce8b9611aea189ff64; compressed copy preserves exact log. No fresh Mathlib transitive rebuild, no unconditional E07/Ward result. The same independent note also reads #1695; its replay separately tracked.

@@ -1,0 +1,9 @@
+'XuGap.ActualNativeRepairComponentRoutes948.mark_join_native_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairComponentRoutes948.mark_path_native_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeRepairComponentRoutes948.padded_component_native_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

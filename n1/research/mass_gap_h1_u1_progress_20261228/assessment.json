@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 68.75,
-      "graded_exact": "275/4",
+      "graded": 71.25,
+      "graded_exact": "285/4",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2647,64 +2647,134 @@
             "U1.U04",
             "U1.U07"
           ],
-          "grade": "1/2",
-          "basis": "Reviewed actual original p0 source-weighted simple opposite-Weyl family: unmarked Probe mass running gives C beta/a second moment, quantitative C beta q/a absolute ultrasoft control at all sharp positive-height subbands, singular opposite contribution zero without division. Permitted strengthened Common original bare schedule gives critical-log annulus and fixed Holder concentration; 20 strict finite-source Lean reports supply Borel/history bindings. Substantial analytic scope, not full supplier.",
-          "remaining": "Control the original critical-annulus interior and full rough/contact/saturating multislot source family, original U04/U07 dependencies, and actual all-scale formal Probe/limit registration; no change of original U09 physical cutoff.",
+          "grade": "3/4",
+          "basis": "Source-weighted control of the singular modes on the actual positive sea law, over all admitted gauge fields, rough ones included. One retained row has second inverse moment E||f D_m^-1||^2 <= P_N/a. The error between the actual and the comparison words is rapid in absolute value over all joint sharp heights before the gauge average, at every rank, for every fixed list with contacts and saturation. The absolute opposite-Weyl value in c <= a kappa costs kappa P_N, kernel included. CriticalHeights (#1669) sharpens the second moment to C beta_N/a and bounds the absolute value of one or two unrestricted lines by x_N^sigma for every sigma > 0, eventually, at fixed degree. Lean at trust zero proves the finite implications for the actual overlap operator, Haar measure and Pfaffian weight; the reviewer replayed all 152 modules of PositiveHistory, one by one and in a joint import, and the five of CriticalHeights. All of it holds on the common sequence m = a rho of Map 1.40, with m and m/a tending to zero and a mass-dependent local subtraction, and is conditional on the row estimates of #1611 and the November manuscript.",
+          "remaining": "A bound, uniform in N, for the absolute value on the critical heights, where one or two unrestricted lines cost at most x_N^sigma; three or more unrestricted lines, where only the grouped value is controlled. U04 and U07. Lean statements of the multiscale row estimates, the auxiliary kernels and the common limit on this law. No sharp comparison at exactly zero mass at each cutoff is proved.",
           "evidence": [
             {
-              "path": "n1/milestones/ledger.json",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/README.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "8f32a04ed74f62db99a5082bf5e28e0d509f901f"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-isometric-comparator-critical-log-and-first-inverse-gap-dec28.md",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "a936b0fa2a1386f6c0620e27d443c6e25f32bb11"
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "4800628271a2e86a377744027eb4ec6a9d252129"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-actual-probe-sharp-unmarked-mass-and-Holder-height-concentration-dec28.md",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "757f8847f90e2da77cedea5cb080487a1c22673c"
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "7d1df98a654f4af1b02285675e8f4f872ebf264f"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-common-original-bare-trajectory-all-Holder-height-diagonal-dec28.md",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "dabe7e1ee8fe6b747bb9f8aa7e4e69a5977d0a20"
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "0577a5ad8bde050bcfd14c49f9688f2c32714db3"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "24b35e2b6c9c69fccc1a2ffe0069187536e30c5f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaStage.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "9308e371c90dded6c6a02006ce078101d8ab5ff4"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaBound.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "f0b03b130a52021d555c100ab1d88bbb0639e6e1"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaChoice.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "0104496ec2bcef1af10e83ea402af71b9ba2a4e0"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sharp.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "ea7fb6bb5871b683f5a3a603c3a2602d8e0e20d4"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "6479672ca8aa51fca852f510f41868e4f1c445a8"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/selection.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "34cdf9a4d347f7fbaf7b17aa69fb7e13fa238ae0"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_common_residual_trajectory_20261229/limits.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "5d190d946f525ee1dacea313d1352155faa1e392"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_common_residual_trajectory_20261229/D01_COMMON_SCOPE_RECEIPT.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "eb975542fb5671f29b238205e7522931f4e4cd4e"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/D01-independent-frozen-criteria-review.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "8eab16b8af8c3537c4a81ddc0213e3ad648a5902"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U13-independent-frozen-criteria-review.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "38dc8e1bc4506798654f9e2250fac4ffc5c73f65"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09_ADDENDUM.md",
+              "commit": "393e3636f2a28c21fcf4d0f80382683fa295ceab",
+              "blob_sha": "88d84f5efcf3a7a3be98ae1e67c7119072fd46ca"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaOpposite.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "db01218649a87d7fead8b86032b50a197c2e0cb1"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaMoment.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "a99a63a4f29cd86aa6baf78c97f670ea372867ed"
             },
             {
               "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/D01-original-opposite-source-ultrasoft-tail-and-critical-log-annulus-dec28.md",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
               "blob_sha": "44d0d6d020496f5f303b593eb8a4d24b8e7c1c2e"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01SourceOrderHeightEdge.lean",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "dad00e30ec5b1e11b4a297193c34ec0d11b69d3d"
+              "path": "n1/research/overlap_adjoint_20261205/CriticalHeights/README.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "f98870d000e6ae92acc945b516d149608ecd1381"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01HistorySourceMeasurable.lean",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "f570a9e8e00dd9c321feb44701f8aa90d76468a3"
+              "path": "n1/research/overlap_adjoint_20261205/CriticalHeights/response.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "6014b0459e16e90e079ed976fdca5f8d77939318"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01FixedBorelMask.lean",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "8984b21f28eef4f3105b11b48a05a87c117c6eb7"
+              "path": "n1/research/overlap_adjoint_20261205/CriticalHeights/values.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "c82e8a7302aa8ec3689e49be4850180a83d0cb0c"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ActualD01HistoryMaskMeasurable.lean",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "c23f0b09a4a53439157e0d8320666998a281ec3f"
+              "path": "n1/research/overlap_adjoint_20261205/CriticalHeights/REVIEW.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "a9bfafe4d653f5ea5a635738fcec8de9d5a469c3"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/ROOT_AUDIT.txt",
-              "commit": "6237b54e068349a9f5dafd62e010545b0eccd329",
-              "blob_sha": "366d1764e8ca852ea8767e319e0ff8817872bc36"
+              "path": "n1/research/overlap_adjoint_20261205/CriticalHeights/CriticalStage.lean",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "aa1f46c7359e31d76c26cf43adf447dc398a84d4"
             },
             {
-              "path": "n1/research/mass_gap_d01_original_critical_log_source_and_borel_20261229/U08-frozen-criterion-independent-half-grade-scope-dec28.md",
-              "commit": "eb6bb2ed91933dedaca68eca0df9f9485b03c3c8",
-              "blob_sha": "5a3e09bea816497b7a8f378707e0fb89f294c99a"
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09.md",
+              "commit": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+              "blob_sha": "0d7a19d452ba385968959906add78e7fc1c9750c"
             }
           ],
           "open_dependencies": [
@@ -2721,14 +2791,109 @@
             "U1.U07",
             "U1.U08"
           ],
-          "grade": "1/2",
-          "basis": "Actual D01.2 frozen partial plus narrow native spectral/source controls; unrestricted low family not paid.",
-          "remaining": "Prove original full low-window family uniform tail and contact propagation.",
+          "grade": "3/4",
+          "basis": "The estimate named in the hold of 28 December is proved: the comparison error in total variation over arbitrary joint sharp cells, inside and outside the low window and before the gauge average, for every fixed list of ordinary rows of both chiralities with literal contacts. One bound serves every window and every partition. The grouped low value has the uncut limit, which may be nonzero, on one common selected sequence. All of it holds on the common sequence m = a rho of Map 1.40, with m and m/a tending to zero and a mass-dependent local subtraction, and is conditional on the row estimates of #1611 and the November manuscript.",
+          "remaining": "U06, U07 and U08. Lean statements of the multiscale row estimates, the auxiliary kernels, the physical operator expansion and the common cutoff and period limit on this law. No sharp comparison at exactly zero mass at each cutoff is proved.",
           "evidence": [
             {
-              "path": "n1/milestones/ledger.json",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/README.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "8f32a04ed74f62db99a5082bf5e28e0d509f901f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/finite.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "4800628271a2e86a377744027eb4ec6a9d252129"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/physical.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "7d1df98a654f4af1b02285675e8f4f872ebf264f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/envelope.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "0577a5ad8bde050bcfd14c49f9688f2c32714db3"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/REVIEW.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "24b35e2b6c9c69fccc1a2ffe0069187536e30c5f"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaStage.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "9308e371c90dded6c6a02006ce078101d8ab5ff4"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaBound.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "f0b03b130a52021d555c100ab1d88bbb0639e6e1"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaChoice.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "0104496ec2bcef1af10e83ea402af71b9ba2a4e0"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/sharp.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "ea7fb6bb5871b683f5a3a603c3a2602d8e0e20d4"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "6479672ca8aa51fca852f510f41868e4f1c445a8"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_vanishing_sea_mass_20261229/selection.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "34cdf9a4d347f7fbaf7b17aa69fb7e13fa238ae0"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_common_residual_trajectory_20261229/limits.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "5d190d946f525ee1dacea313d1352155faa1e392"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_common_residual_trajectory_20261229/D01_COMMON_SCOPE_RECEIPT.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "eb975542fb5671f29b238205e7522931f4e4cd4e"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/D01-independent-frozen-criteria-review.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "8eab16b8af8c3537c4a81ddc0213e3ad648a5902"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U13-independent-frozen-criteria-review.md",
+              "commit": "ab6f956e4e049d0fdbacd2a656864ab6772d9540",
+              "blob_sha": "38dc8e1bc4506798654f9e2250fac4ffc5c73f65"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09_ADDENDUM.md",
+              "commit": "393e3636f2a28c21fcf4d0f80382683fa295ceab",
+              "blob_sha": "88d84f5efcf3a7a3be98ae1e67c7119072fd46ca"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaVariation.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "c2cd2043e36efc83f1528846317c5542b3bcc634"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/PositiveHistory/SeaLimit.lean",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "369f2a1d753a1e89c4df93c1a1743aea804fa400"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_actual_positive_masks_and_source_column_dec29/U09-original-low-window-control-versus-absolute-vanishing-dec28.md",
+              "commit": "abb2ada654d849314c5832525421a34c9da5738a",
+              "blob_sha": "4a634f7f971cddd3bdc3380c9e60b61dcde5c88e"
+            },
+            {
+              "path": "n1/research/mass_gap_u1_cross_family_decisions_20261229/U08_U09.md",
+              "commit": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+              "blob_sha": "0d7a19d452ba385968959906add78e7fc1c9750c"
             }
           ],
           "open_dependencies": [

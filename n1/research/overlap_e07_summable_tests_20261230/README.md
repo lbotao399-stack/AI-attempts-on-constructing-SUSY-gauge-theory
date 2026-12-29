@@ -184,6 +184,30 @@ on the pointwise functionals, or finite total mass of $\mu$ is used.
 The density and pointwise representation assumptions are separate. The
 norm estimate alone does not require pointwise functionals.
 
+## Retaining a variable without a density
+
+[VectorBox](VectorBox.lean) starts with a common supported-test
+bound whose outputs are countably additive complex Banach-valued
+measures on an arbitrary measurable space. For each common test one
+may choose one budget per assignment. Each budget bounds the sum of
+the norms on **every** finite disjoint measurable family. Only their
+sum is charged against the common test norm. The empty family is
+allowed. [LeastBudget](LeastBudget.lean) takes the infimum and proves
+it is a valid budget whenever a finite bound is given.
+
+| Step | Lean result and role |
+|---|---|
+| Measurable weighting | [ScalarNet](ScalarNet.lean) gives simple approximants in the same closed scalar ball. [SimpleBound](SimpleBound.lean) refines the two value partitions to bound the distance of the weighted measures on each set by the uniform error times the input budget. |
+| Construction of the output | [SimpleLimit](SimpleLimit.lean) and [VectorLimit](VectorLimit.lean) supply countable additivity of the limit. [WeightExists](WeightExists.lean) proves existence with the sharp product budget. [Weight](Weight.lean) characterizes it by comparison with every simple approximant and proves uniqueness across input budgets. [IndicatorWeight](IndicatorWeight.lean) recovers ordinary restriction. |
+| Summation | [SeriesMeasure](SeriesMeasure.lean) bounds the difference of finite sums by the omitted budget uniformly over measurable sets. [WeightedSeries](WeightedSeries.lean) constructs the vector measure with the absolutely convergent reading on each set and proves its uniqueness for bounded measurable weights. |
+| Common estimate | [ModeBudget](ModeBudget.lean) and [VectorAssignment](VectorAssignment.lean) sum over modes before taking the independent suprema. [VectorLift](VectorLift.lean) supplies the supported estimate with the same **liftCost** and $h+p+1$ derivatives. |
+
+The weights are the Fourier coefficients in the periodic variables,
+measurable in the retained variable. The theorem constructs the
+weighted reading. It does not infer a pointwise Banach-valued density,
+a sampling functional at every retained point, or a Radon–Nikodym
+property of the target space.
+
 ## Remaining analytic inputs
 
 For the physical application one must supply the actual partition,
@@ -195,8 +219,9 @@ on physical tests in place.
 The common estimate itself, the identification of the
 physical list, total-variation and spin conventions, the estimates
 for the original Ward insertions and the common continuum comparison
-remain inputs. For the Borel application one must give the common reference
-measure and integrable representatives. To invoke pointwise identification
+remain inputs. The density formulation requires a common reference measure and
+integrable representatives. The vector formulation takes countably additive
+measure outputs and the common variation bound. To invoke pointwise identification
 one must also give the fixed-resolution sampling functionals with their
 mode identities. A general vector measure has not been shown here to admit
 this representation. This supplement does not change the physical trajectory, the
@@ -209,7 +234,7 @@ In the [pinned Lean environment](../mass_gap_formal_20261227/README.md#5-reprodu
 run **lake env bash ../overlap_e07_summable_tests_20261230/check.sh**.
 The script builds the original finite module and the new modules into
 an isolated temporary directory. [Inspect.lean](Inspect.lean) is a
-read-only client. It checks owners and kinds for 75 theorems and 33
+read-only client. It checks owners and kinds for 107 theorems and 39
 definitions. It recursively collects their axioms and checks that the
 limits and multiplier bound use the indicated summation lemmas and that
 the periodic estimate uses the derivative and Fourier arguments.
@@ -217,12 +242,16 @@ the periodic estimate uses the derivative and Fourier arguments.
 The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order.
-All 108 packet declaration reports contain only **propext**, **Classical.choice**
+All 146 packet declaration reports contain only **propext**, **Classical.choice**
 and **Quot.sound**. The **periodic_assignment_limit** query visited 35,225 names, including
 library and generated declarations. The **supported_limit** query visited 35,287
 and checks for the product, support, gluing and Fourier dependencies.
 The **lift_identified** query visited 35,576 names. It checks the
 pointwise identification, partition argument and multiplier estimates.
+The **vector_lift** query visited 28,701 names. It checks the cutoff
+pullback, measurable modes, simple-function refinement, completeness
+and countable summation. The indicator and uniqueness results are
+checked separately.
 [SHA256SUMS](SHA256SUMS) binds the
 new source files. The upstream AssignmentTests Git blob is
 **8fc8a4dcc85240810a81ee3abc3c36f977265b53**.

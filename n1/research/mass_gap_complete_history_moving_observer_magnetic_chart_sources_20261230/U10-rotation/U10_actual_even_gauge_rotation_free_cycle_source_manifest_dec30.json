@@ -1,0 +1,18 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "actual pure gauge even slab alternate same-sector odd source, two new source refinements only; math-only, no grade",
+  "files": [
+    {
+      "name": "u10-actual-even-slab-finite-spatial-signed-rotation-dec30.md",
+      "sha256": "54b7ceca9139d0a0025d9d861960b300f35eb139dc74d2e9196b0d430478da9b",
+      "bytes": 4567,
+      "peer": "B1/B7 ACCEPT exact proper signed H rotation, original Cubic rotations and Symmetry actual word action, same selected W fixed Ω, finite label identity; actual interacting Short still named"
+    },
+    {
+      "name": "u10-actual-even-gauge-free-four-cycle-long-time-source-dec30.md",
+      "sha256": "5f6902b354b8b5e07269f4ea536171d9201075078466e3bfda0d5d5c6db3d838",
+      "bytes": 5045,
+      "peer": "B1 ACCEPT exact 2-regular multigraph cycle/paired count 48, cross pair O(T^-16), cycle O(T^-8), actual two-sided heat geometry, no free rank-one needed; interacting fixed-T original source remains"
+    }
+  ]
+}

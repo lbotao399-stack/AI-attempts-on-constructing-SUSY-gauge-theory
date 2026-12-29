@@ -1,0 +1,35 @@
+{
+  "scope": "Independent minimal mathlib formal exterior/contact naturality and actual primary finite-law source-level registration; not import of U02 OccupiedLaws.lean or quantitative U03 full-history generator. No grade.",
+  "strict": {
+    "lean": "4.19.0",
+    "trust": 0,
+    "warningAsError": true,
+    "modules": [
+      "OriginalCanonicalRGSource851"
+    ],
+    "exit": 0,
+    "ordinary_reports": 8
+  },
+  "files": [
+    {
+      "path": "XuGap/OriginalCanonicalRGSource851.lean",
+      "sha256": "59531d2a923b5ebee66fdb9d2a6921f0c188bd035013645fc07e89274ceaa42a"
+    },
+    {
+      "path": "OriginalCanonicalRGSource851.log",
+      "sha256": "48200076bd6c2170310a7eea9955fe8b05eff31d981787a60a8f82166d40fdf0"
+    },
+    {
+      "path": "U03-851-original-U02-dual-exterior-RG-state-contact-registration-dec30.md",
+      "sha256": "8c8e64228e30840262b9d4b014ff288f084093ea07304c9e526469ab40428fa5"
+    },
+    {
+      "path": "U03-851-original-U02-retained-Square-positive-observer-source-dec30.md",
+      "sha256": "7e6941b86463c97da94a1ef0fb7359b18c43ec3ceff1b9bf271990d1e539c5ae"
+    },
+    {
+      "path": "U03-851-original-complete-signed-regular-forced-source-log-registration-dec30.md",
+      "sha256": "b3d5fb528690b84724614ed41fa9dfe2ddfd2de35df50ba2e193d6a9dd99a635"
+    }
+  ]
+}

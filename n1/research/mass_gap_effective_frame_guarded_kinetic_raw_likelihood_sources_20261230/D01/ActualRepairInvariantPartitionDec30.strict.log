@@ -1,0 +1,3 @@
+'XuGap.ActualRepairOrbitMeasureDec30.invariant_partition_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,80 @@
+{
+  "scope": "Actual native simple routes and one spanning tree per original held marked component. Five ordinary author reports exact. No global common chart or new physical occurrence; no grade.",
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairSimpleRoutes948.lean",
+        "size": 2349,
+        "sha256": "696bc88c175f6935056cbcf7255622a047d7262919d20642b3a3fa8ae33204a3"
+      },
+      "log": {
+        "path": "ActualNativeRepairSimpleRoutes948.log",
+        "size": 249,
+        "sha256": "d001d4a6121b5d3b7f51293c58f50731e8cee56033b057f881dd980c4705fb90"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeRepairComponentRoutes948",
+        "Mathlib.Combinatorics.SimpleGraph.Path"
+      ]
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualNativeRepairSpanningTree948.lean",
+        "size": 2427,
+        "sha256": "bf14056b6080938d79d0bb4977eba982b20eb371b982243e44c8fde38f84eec5"
+      },
+      "log": {
+        "path": "ActualNativeRepairSpanningTree948.log",
+        "size": 380,
+        "sha256": "84ec2c3853fb592fddfca1c21de66c046142d2c5891d0177fb7054d34ece93bb"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0,
+      "imports": [
+        "XuGap.ActualNativeRepairSimpleRoutes948",
+        "Mathlib.Combinatorics.SimpleGraph.Acyclic"
+      ]
+    }
+  ],
+  "ordinary_author_reports": 5,
+  "source_note": {
+    "path": "U03_actual_native_repair_tree_distinct_support_and_joint_Borel_source.md",
+    "size": 4130,
+    "sha256": "448f000bccc4345898b5e9c074cb273c9cdff51b26095cc3338dfd1da22609f1"
+  },
+  "peer_scope": "D01 exact review requested; prior actual ball/component routes independently narrow accepted",
+  "prior_packet_lock": {
+    "path": "U03_actual_affine_minimum_native_repair_routes_combined_manifest.json",
+    "size": 7591,
+    "sha256": "77c79e4366fb8447b11390d69ace2d13f187e636852495618b5cb115a2cc9977"
+  },
+  "exact_files": [
+    {
+      "path": "XuGap/ActualNativeRepairSimpleRoutes948.lean",
+      "size": 2349,
+      "sha256": "696bc88c175f6935056cbcf7255622a047d7262919d20642b3a3fa8ae33204a3"
+    },
+    {
+      "path": "ActualNativeRepairSimpleRoutes948.log",
+      "size": 249,
+      "sha256": "d001d4a6121b5d3b7f51293c58f50731e8cee56033b057f881dd980c4705fb90"
+    },
+    {
+      "path": "XuGap/ActualNativeRepairSpanningTree948.lean",
+      "size": 2427,
+      "sha256": "bf14056b6080938d79d0bb4977eba982b20eb371b982243e44c8fde38f84eec5"
+    },
+    {
+      "path": "ActualNativeRepairSpanningTree948.log",
+      "size": 380,
+      "sha256": "84ec2c3853fb592fddfca1c21de66c046142d2c5891d0177fb7054d34ece93bb"
+    },
+    {
+      "path": "U03_actual_native_repair_tree_distinct_support_and_joint_Borel_source.md",
+      "size": 4130,
+      "sha256": "448f000bccc4345898b5e9c074cb273c9cdff51b26095cc3338dfd1da22609f1"
+    }
+  ]
+}
