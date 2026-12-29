@@ -1,0 +1,317 @@
+{
+  "input": "ae3440635784d00782ff093777e9a56336aede50",
+  "modules": {
+    "RegularBound": {
+      "log": "2bafe698e336f0a4b3e25781c51a7009c7cf5eb90b54984a53aa16b067e41977",
+      "reports": 4,
+      "sha256": "729788a762d1ee8bcb3a53a72d0213600c8a078173e7f54973b5c10de6e4cc6f",
+      "source": "RegularBound.lean"
+    },
+    "RegularChain": {
+      "log": "c1d8978eaef40b1ea7f802c744c43259a9b98595463a3b1958ede76819f5b90a",
+      "reports": 4,
+      "sha256": "62eb6f22e6a14cd9dd4b8111b6e414cdd54f5a52eb66bac7e30417b8d789bba6",
+      "source": "RegularChain.lean"
+    },
+    "RegularClosure": {
+      "log": "e02266ce00b16197508bffa6d696d896b64953d1000c64a901c74059922468ef",
+      "reports": 6,
+      "sha256": "3407415d24f9ca1b30f54745d93168849a5218fbe22ef814123e88c31e01bfd0",
+      "source": "RegularClosure.lean"
+    },
+    "RegularCover": {
+      "log": "561b69b96dfcfa7def2e91c123bd7512dc6b127e05e73138b74ab0ffccee51bd",
+      "reports": 2,
+      "sha256": "972f65d6f2d15b0e3e7c7ba74b812cdde6c18f23852e2081a0ab52b4eccbe222",
+      "source": "RegularCover.lean"
+    },
+    "RegularCutoff": {
+      "log": "af73bab482ad85fe0e286d992606402c4ca024f0555ccb88b61561e1495aca7a",
+      "reports": 3,
+      "sha256": "691e237f78273c1e8589aaa72e92b92091730e08f6d890c8d81aa77cc740ea99",
+      "source": "RegularCutoff.lean"
+    },
+    "RegularDecay": {
+      "log": "42057d731636f5fe3dfb92a26361d80f57cdcbb8b29705769ca7c0799710487e",
+      "reports": 2,
+      "sha256": "813fcf0ea5c154907ca40df14cacf677e6b18fb94981d23724c71c526b13f55e",
+      "source": "RegularDecay.lean"
+    },
+    "RegularDescent": {
+      "log": "c324872520f3085392865a039e7376104f13991eb149abe87762b4ba4983b1c7",
+      "reports": 4,
+      "sha256": "63fc2ceb859caa1cd7150642c3706b29916830826a35d3aaf4d49c9926b3c899",
+      "source": "RegularDescent.lean"
+    },
+    "RegularDisk": {
+      "log": "875e0d077b58ffc3fab0bc2b4853026134f95e46e1ec033342ae8b6808c920dc",
+      "reports": 5,
+      "sha256": "d43dbfb0cd3cd6c350d664a30e3029c6bfe356a17de34939ead37f47d29a5478",
+      "source": "RegularDisk.lean"
+    },
+    "RegularDivergence": {
+      "log": "417a6fe5e711a7972f97a3b7f3ddf2022eb94150636f28c6f9e79d1ac8b3741a",
+      "reports": 2,
+      "sha256": "70bea4a85192dbebeaa7dd6b9cf47684171bd2b3c124491acdf81945e03ddfcd",
+      "source": "RegularDivergence.lean"
+    },
+    "RegularDual": {
+      "log": "dccd1a8810ee4c11a440bae97b2f11ce9e91761305716c27c38c5caf21984a8d",
+      "reports": 4,
+      "sha256": "382750ac94ff687b7ffe9e3cc854c7ed71d50d872d8f289807becc30c43f0ad9",
+      "source": "RegularDual.lean"
+    },
+    "RegularEdge": {
+      "log": "cfb05ab957873cff0bec181c0d79ab8d5d55d9353aa6f4ab417bab13230d8067",
+      "reports": 6,
+      "sha256": "ea7124a0bdaeab50b7281ea8a9484d7d6c5934e844deaa4822e6571b4f491194",
+      "source": "RegularEdge.lean"
+    },
+    "RegularEquation": {
+      "log": "77c0f59668fc108e8754d3b668bed213e0c4ad183d6a6f6a8b49a0bea06da253",
+      "reports": 2,
+      "sha256": "45b63853f364c04eb6b5f5dc59fb0b3a8a9b6cdc5dcaa3394f20653c54eb7905",
+      "source": "RegularEquation.lean"
+    },
+    "RegularFinite": {
+      "log": "a2a7b34cffab65b8e9f43779265efe31c4c2c619f70c3a2482bef145c89bd7e0",
+      "reports": 3,
+      "sha256": "88d3d4cdc4307be299adddf50db93da467ef04978424dcc01319d955d2b8d295",
+      "source": "RegularFinite.lean"
+    },
+    "RegularFiniteDirac": {
+      "log": "892068af9e529e19634532b83b2195d56b0e60ac2ddfe4d6bca0b46af20c2d16",
+      "reports": 3,
+      "sha256": "2ec55028ccb9d7e5c1418aec39b09e59a7a7e18f49fe675ba22173f45228cb2c",
+      "source": "RegularFiniteDirac.lean"
+    },
+    "RegularFlux": {
+      "log": "18cf38e6f09731eaaa5dceae9a6177efe58ab88f85eaa8a9bcfec4085d3922e0",
+      "reports": 4,
+      "sha256": "88ee06976002f2a73fabaa9bcc1d20a8dc37794fd31c2a7087e7448ced14b4f7",
+      "source": "RegularFlux.lean"
+    },
+    "RegularFour": {
+      "log": "04ba95db34ff8b9439f218a9490439dc0eccdc780c32d2a84ea4e0ac3fd65e6e",
+      "reports": 5,
+      "sha256": "582b98cca5e824bd5204172d4c8d8afb6b86f4db6ece4361a39651816484a4ed",
+      "source": "RegularFour.lean"
+    },
+    "RegularInteger": {
+      "log": "b4b0056dd0aa1db167b761e8b62d9bb24f3333a8f196a1c155fad482240fdb92",
+      "reports": 4,
+      "sha256": "29bb53386dd24dd33592c73c4affdbfbde0212dc30d17573588cec4f4cd9a9ad",
+      "source": "RegularInteger.lean"
+    },
+    "RegularInverse": {
+      "log": "1f783cfe0b42d740e78138661173fdc8fa4cc027a9f7a29df4c103babf7b92f5",
+      "reports": 4,
+      "sha256": "20495120118a4171da4c5755d829c3d9ecac9dc1b62c9dc36576881c2c64ea73",
+      "source": "RegularInverse.lean"
+    },
+    "RegularKernel": {
+      "log": "eee1d0ffd4b0477462d25cbc811e611a7763ffb0712c76acc27e3780cc9a0a31",
+      "reports": 4,
+      "sha256": "5e0fe5c27bf6ca331f36a8a7999a1605f62ed76ef837c86c08a82c3303f75f04",
+      "source": "RegularKernel.lean"
+    },
+    "RegularLattice": {
+      "log": "1937bb1ae807a9b6761098c05980243bf480bc478835d3312755678956aeb221",
+      "reports": 10,
+      "sha256": "744db715f6b068917c38cb216e92ebc7218fc57c4abc43dbf1cb5326178df335",
+      "source": "RegularLattice.lean"
+    },
+    "RegularLift": {
+      "log": "26305cd992c9ebf50ba950284137eaf7c70c6421ecd5ae7df673cf5093daa27a",
+      "reports": 5,
+      "sha256": "fb2461347a817dfa108b1d06e141039f9429c029b9fa9e6b94a1f3a45e29f1e4",
+      "source": "RegularLift.lean"
+    },
+    "RegularLinear": {
+      "log": "d273a1fc95ead8956c4bf469db71d06df8ef383a8a034886246b0f4b4796dbe4",
+      "reports": 4,
+      "sha256": "788b8eba628198088994e49466d52b6dd5705f7f1014544907dee9e4298bde76",
+      "source": "RegularLinear.lean"
+    },
+    "RegularLocal": {
+      "log": "fa06348b69e226b2bd903dd79c2cb797e1beae2636291dcedcb1a9b656833b3b",
+      "reports": 4,
+      "sha256": "60241dfa4dbec623a9a0344908d6eecfff744ad46e648a31ada27d9356a9dab4",
+      "source": "RegularLocal.lean"
+    },
+    "RegularMoment": {
+      "log": "852f29171448e2e34aa2b2c8f8d09f7e81a0a064d6c90c8852e8e0b58cc11527",
+      "reports": 2,
+      "sha256": "6ac921df6f89b164ecd62f485a2ab6e210c07411b6c579af5638658345c8bbfb",
+      "source": "RegularMoment.lean"
+    },
+    "RegularOperations": {
+      "log": "76c6c99d8f0cb663650f734beb327841b62b53d2a53c937c32f7fc6e5f1a6718",
+      "reports": 6,
+      "sha256": "6581a8354531c2b6b117e2a359895f3b47c85313d7f93738bfefd7066b336fbf",
+      "source": "RegularOperations.lean"
+    },
+    "RegularOrthogonal": {
+      "log": "6e6344fa7178ff3f15a61383da9015be8d9175a2d8aef1272f83bb7d2115bafa",
+      "reports": 5,
+      "sha256": "64c754ba26ec3de12ad1fce78056415da75c5c45dfb33413f430df62183201b7",
+      "source": "RegularOrthogonal.lean"
+    },
+    "RegularPairSum": {
+      "log": "2908eb69c03e535f68601cf7dfcba18ad0c83b8915f8d68a1928bd24d198b239",
+      "reports": 2,
+      "sha256": "cee3e57e2f9a4a40fd941aff81921820f1a155c734f8d2f9e89260cf843715b1",
+      "source": "RegularPairSum.lean"
+    },
+    "RegularPairing": {
+      "log": "067b5a41c0f4def0984972a3d2985938766d6c79d80d863c695ce83e996475ba",
+      "reports": 4,
+      "sha256": "c26b5846d6821061244612e9761facdafa233ad6a5084173a65280541c5eafbf",
+      "source": "RegularPairing.lean"
+    },
+    "RegularPeriod": {
+      "log": "9cb920ebd59ffc8182751835c99b84539e3eceba2216627d6b25b79efd874dcc",
+      "reports": 4,
+      "sha256": "506558402c93e7da3854c14f761af7dcf56f62fbe62c4378c35257126f2eabba",
+      "source": "RegularPeriod.lean"
+    },
+    "RegularPeriodTest": {
+      "log": "264cedd6be03962077e915f6025f849dd215d531cd1223bad91369c2bda6ee35",
+      "reports": 2,
+      "sha256": "6cd10c8185f713b69a85625f62b56226421102c40976c762b94e9b638b51799c",
+      "source": "RegularPeriodTest.lean"
+    },
+    "RegularPhase": {
+      "log": "1730d6a9b41a98b2a2f28a33dc596ee8b5a583893eb8f39f9fbb6858e9503c38",
+      "reports": 3,
+      "sha256": "385354054305dafb367aef5c63e73a17485f8d1a1c0194f4c721deb865de3e15",
+      "source": "RegularPhase.lean"
+    },
+    "RegularProduct": {
+      "log": "624cdacd223098a877b5c75eed54bc20e001700faf8995f6002970990d4d4ca4",
+      "reports": 4,
+      "sha256": "2113192aa66097f74af0f8d002eb750c0e7ef85b03aba60cccc2bfa8e279492a",
+      "source": "RegularProduct.lean"
+    },
+    "RegularPull": {
+      "log": "9e6027422f5ed5470569185009a63bf2b74a11ec6fe1bdb60ea333742e62f40f",
+      "reports": 7,
+      "sha256": "2a7631b338f068e50a51bf764a6aff53df58623d5d644e71f72e35061276c1e2",
+      "source": "RegularPull.lean"
+    },
+    "RegularRange": {
+      "log": "b5371071fcad7ffdc97aa2a1fbc39728f0cb8b1ded3a05b4c50465f8332aa412",
+      "reports": 2,
+      "sha256": "012f736940c3231061fe80c04eefde4934dfd38b8054097881645415d6f4b158",
+      "source": "RegularRange.lean"
+    },
+    "RegularReduced": {
+      "log": "f13bd85e2f92757afcea1234c5f8ef3e576d3d33fa752f8995b814c4f56dafba",
+      "reports": 5,
+      "sha256": "00b13f17763e1f0b5c4f49d7e5b3239b7674565fb8a0ea9065ec1d3930db7c22",
+      "source": "RegularReduced.lean"
+    },
+    "RegularReflection": {
+      "log": "f70d84908017592c3b5ac2364b5335e4bd8a0d109f7573b3883564020fdeaf5a",
+      "reports": 2,
+      "sha256": "fbd2d37baac5a2346c1266afaff895fc3149107c0b492871dd80545f60bc7a52",
+      "source": "RegularReflection.lean"
+    },
+    "RegularResolvent": {
+      "log": "06bc59f2c6cc0586edc4e7fb18b4e3ca6ba0c5f5e057018833ae8bdf4a6d20c1",
+      "reports": 4,
+      "sha256": "727443c271991bd3c59bc5bb1d5bdc9668ba0b5b3e89371bccca04a54f39ff81",
+      "source": "RegularResolvent.lean"
+    },
+    "RegularScalar": {
+      "log": "6e0250d470768896b9b4d0c17b288e28534ded45bffca7660c364630869485ee",
+      "reports": 2,
+      "sha256": "678f34e78ee66f1255947604530ce8af60e773df0d56b8387f74e3157ab37a6b",
+      "source": "RegularScalar.lean"
+    },
+    "RegularScaled": {
+      "log": "6a591ac20083b6cbd4bd8988313bc0515e121ac83a1bd31624db45fa194193f2",
+      "reports": 3,
+      "sha256": "33c86a86eec4ccbea82a91e4b6f2b525c7b996e31b9a8cc17fc8199dd341e88c",
+      "source": "RegularScaled.lean"
+    },
+    "RegularSpin": {
+      "log": "209cd9e8bfd3a102218a754c3d27755da737482085e4570b4140caff5c2e8651",
+      "reports": 5,
+      "sha256": "722b3305eed76c13255def9f982754602f9fa301b83fd0aec65d41b5b88674df",
+      "source": "RegularSpin.lean"
+    },
+    "RegularSplit": {
+      "log": "dcc0fb4483e55e5ba627c519903f5d4f4358a2d257151170445d39e936bd8455",
+      "reports": 7,
+      "sha256": "125db4e0bca7c78526ade9f8d817dc1ae38d225158953f27d058b6d2af68ab05",
+      "source": "RegularSplit.lean"
+    },
+    "RegularSquare": {
+      "log": "c8b217994803869caffc6325859cf90c2d8696034637fdc9b946f547a4259eae",
+      "reports": 2,
+      "sha256": "4bfccbd1859f15e08a444b0811db7c35ff394020d0741a9feb9576e795fb92b3",
+      "source": "RegularSquare.lean"
+    },
+    "RegularStrong": {
+      "log": "d8e993cf0360e2e8b484a536a633b88a196142e10327207d29312cdd7c3878e4",
+      "reports": 3,
+      "sha256": "ee5a751010f962d84b6903d9f980903ef4c5a6b7ceb82b7e317aac4edd80b8f3",
+      "source": "RegularStrong.lean"
+    },
+    "RegularSymbol": {
+      "log": "640c91d52ccaf0b90a0494036053df05decd65636141998cae8e8e6a4bdcc3ca",
+      "reports": 2,
+      "sha256": "00959b205ec9ee62bc99dd75d250600a89bcc48977b14747e3b5436f49b1047b",
+      "source": "RegularSymbol.lean"
+    },
+    "RegularTileIntegral": {
+      "log": "6a6cb936379cb9b7bad68417309c838ff63391fc75788a16297195f664f2ca13",
+      "reports": 4,
+      "sha256": "7205ee2aba63af1a4110f5d1d579a208b5e7b0c872fb354c5f90c3a1bab0578d",
+      "source": "RegularTileIntegral.lean"
+    },
+    "RegularTilePair": {
+      "log": "5ec688da40c2bc690c296f524e7058a17fc47b281471fb511a29ce81a2922d9a",
+      "reports": 3,
+      "sha256": "8c56bdca1926510395d3a3f4b6629a4a3233e6b5883547c58c8f3699f46d94cb",
+      "source": "RegularTilePair.lean"
+    },
+    "RegularTotal": {
+      "log": "f1865993a9f268af6a8b017f285ddb7a165dd3cce0e6efe8e55c7c1f10a87d98",
+      "reports": 1,
+      "sha256": "c514d18ab2ec0dc6d47c143d4a411d574140e9daaf53e1d4c663a85686954358",
+      "source": "RegularTotal.lean"
+    },
+    "RegularTransport": {
+      "log": "95c58dfb7e7e426339b959f697a37793ba83d5afe367617c6a65adc20ba2aa62",
+      "reports": 5,
+      "sha256": "a4728cb8996510436a58596d158f11aafe5ba2e97afa6ea0b6e2d64e7f25ef3e",
+      "source": "RegularTransport.lean"
+    },
+    "RegularTwist": {
+      "log": "4b02d08b86741d2155f916d67997bde77eb82028a7a7586daa0e93f6f1b8b6c5",
+      "reports": 5,
+      "sha256": "8d3987476fd602a8e46122e08c6ee01b8a7d11b995de55e0a123665d7eb767eb",
+      "source": "RegularTwist.lean"
+    },
+    "RegularWeak": {
+      "log": "64a705879899d4d9a656e24f0fab64305ec9b7f4e43a063d5a55345a4a867677",
+      "reports": 4,
+      "sha256": "a9d501e055df48eb927b172714b2b81829cbe5e36afbe9f42f2bf8a6c2e3bcca",
+      "source": "RegularWeak.lean"
+    },
+    "RegularWeakGraph": {
+      "log": "457fb5b81048fa0ff31b6a13302fba40fd911f4ed25c4829a67e57a0d9392923",
+      "reports": 4,
+      "sha256": "74fdd832ab5dced32a5db791416cdf7a8a883f2b3cc321b2a1fed11da0eb7046",
+      "source": "RegularWeakGraph.lean"
+    },
+    "XuGap.NativeMagneticSmoothPerturb947": {
+      "log": "9bce146b2de1ecdc84e8548ed3ca0fea26ec35a43c63e3fb841a785faa0ac584",
+      "reports": 4,
+      "sha256": "e9db3147f9dcd682f400143cd8d21bdd59c11a50d2cf89b3dfce6c9b87017376",
+      "source": "n1/research/mass_gap_native_actual_reference_plaquette_fundamental_20261228/NativeMagneticSmoothPerturb947.lean"
+    }
+  }
+}
