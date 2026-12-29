@@ -1,0 +1,7 @@
+# Exact formal S B²S module action manifest
+Pinned primary tex blob03cf6561b8a6c42e03b77ed6a5c686c1da0d7363. B1 and U10 scope/sign receipt. Author final concise kernel quotient checker PASS; optional giant raw δ primitive solve not part of certificate.
+5efc073256b8145e04c9b20efb249fec2d7a06be4465d45b8d0f757b307506f8  check_twist_comparison_N10_formal_marked_Massey_benchmark_dec29.py
+9246 f8d1fdf89c0060341471c29d37325cc5c965d2f1841786bbea35a9850a78cb41  check_twist_comparison_formal_S_B2S_module_action_cartan_final_dec29.py
+1034 46c3059168fb854fd793c629659208e49169907d6d61047179cf11571a10fbf2  formal_S_B2S_module_action_cartan_final.out
+6680 bb681022eb20b4b3a4e2546379057d6b01fc3dea70a3225e2a9253de868094cd  twist-comparison-formal-S-times-B2S-N12-module-action-dec29.md
+932 e5f20bf2367743a42250afe5a627646aae5a6ec30c548aec5ffa748c994b496c  twist-comparison-formal-S-times-B2S-N12-module-peer-receipt-dec29.md

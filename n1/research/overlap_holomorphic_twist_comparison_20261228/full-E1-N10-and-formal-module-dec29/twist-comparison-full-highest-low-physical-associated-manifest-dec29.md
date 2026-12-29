@@ -1,0 +1,6 @@
+# Exact non-scalar full highest physical associated rank through N=8
+
+- check_twist_comparison_full_highest_physical_rank_N4_N8_dec29.py 4372 bytes SHA256 0d87b51089369a009a7d0a4bbd78a5f2041d09a242ee54e32595222fc64ed09f
+- full_highest_physical_rank_N4_N8.out 3314 bytes SHA256 49a7bc2ee5aa66a11a5a21eed37cbb0a3d6a85166ac43df1aad5667a007b9e48
+- twist-comparison-full-highest-low-physical-associated-cohomology-N8-dec29.md 6851 bytes SHA256 248adeb45bdf734596cdb8f420747df87e851446be479084a26987d0331d4535
+- twist-comparison-full-highest-low-physical-associated-peer-receipt-dec29.md 759 bytes SHA256 0a4565f24001fc84528ea1b3caf32416b3c9a799c0621dacfe69b27846922fe3

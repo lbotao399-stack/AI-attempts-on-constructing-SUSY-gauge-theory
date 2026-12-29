@@ -1,0 +1,28 @@
+PA/B/C sizes [12, 24, 9] SC 12
+delta ranks (2, [[Fraction(1, 1), Fraction(0, 1), Fraction(1, 2), Fraction(-1, 12)], [Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(-1, 6)]])
+d PC 24
+scalar incoming size 6 delta size 36
+PASS primitive/raising
+m1(S,B) = -2/3 PC in g/(32pi²); Leibniz PASS
+sizes m1SC,Q1P,resid 36 0 36
+m1SC/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+Q1P/dr (1, [[Fraction(1, 1), Fraction(0, 1)]])
+R/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+PASS corrected BS
+K/delta-r, Q1K 45 (1, [[Fraction(1, 1), Fraction(-1, 6)]])
+PASS K
+L delta/K (1, [[Fraction(1, 1), Fraction(-2, 1)]])
+q1 L/R (1, [[Fraction(1, 1), Fraction(-1, 3)]])
+w 0 basis dimension [0, 15, 49, 61, 55, 47, 21, 2, 0, 0, 0]
+w 2 basis dimension [8, 32, 84, 157, 169, 98, 33, 8, 1, 0, 0]
+w 4 basis dimension [3, 33, 99, 153, 157, 108, 40, 5, 0, 0, 0]
+w 6 basis dimension [4, 16, 51, 104, 111, 63, 20, 3, 0, 0, 0]
+w 8 basis dimension [0, 8, 21, 34, 42, 28, 7, 0, 0, 0, 0]
+w 10 basis dimension [0, 0, 4, 8, 8, 5, 1, 0, 0, 0, 0]
+N 10 highest 0 rank lower [0, 15, 33, 28, 27, 19, 2, 0, 0, 0, 0] rank saturation True H upper [(2, 1), (5, 1)]
+N 10 highest 2 rank lower [8, 24, 60, 97, 72, 26, 7, 1, 0, 0, 0] rank saturation True H upper []
+N 10 highest 4 rank lower [3, 30, 69, 84, 73, 35, 5, 0, 0, 0, 0] rank saturation True H upper []
+N 10 highest 6 rank lower [4, 12, 39, 65, 46, 17, 3, 0, 0, 0, 0] rank saturation True H upper []
+N 10 highest 8 rank lower [0, 8, 13, 21, 21, 7, 0, 0, 0, 0, 0] rank saturation True H upper []
+N 10 highest 10 rank lower [0, 0, 4, 4, 4, 1, 0, 0, 0, 0, 0] rank saturation True H upper []
+PASS modular independent rank lower
