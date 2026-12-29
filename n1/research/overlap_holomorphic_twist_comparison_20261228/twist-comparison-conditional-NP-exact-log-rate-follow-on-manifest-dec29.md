@@ -1,0 +1,8 @@
+# Conditional physical NP arrow: exact weak-coupling log-rate follow-on (Dec29 04:38 UTC)
+
+Companion to the earlier exact nonzero conditional theorem (two independent narrow reviews) and accepted coarse normalization power/log bounds. This upgrades those bounds on the original actual increasing-ratio schedule, with an independent narrow source review. No score.
+
+- twist-comparison-conditional-NP-arrow-exact-log-rate-increasing-schedule-dec29.md | 7705 eda1ae2bd6e13ef31c01d71a5b03683af24ac8a25540a8bc9601dd99ae627e3b | arbitrary-loss direct/inverse top I_l on SAME selected increasing-ratio schedule, exact κ=M^-6+o(1), lim g² log|κ|=−8pi² conditional nonzero ξ and original matched running; independent narrow ACCEPT
+- twist-comparison-conditional-NP-arrow-exact-log-rate-independent-peer-receipt-dec29.md | 1165 dc571c02c3b9b86cd0c3e86260a3ed5c492f79f12ddf73c4d83bba9026089e28 | independent B1 source narrow ACCEPT pinned Symmetry and Columns argument, original ratio growth and derivative placement, no retune. Terminal trailing space preserved as part of hash.
+
+The earlier accepted coarse note explicitly did not assert the exact log-rate from Ring(5) fixed epsilon bounds; this new source supplies arbitrary-small-loss refinement directly from primary Columns(8),(10) and Symmetry Lemma3(a) on the same schedule. It does not replace the previous nonzero theorem's conditional ξ or physical analytic premises. This is a precise exponential order for the nonzero induced physical filtration arrow (not a raw Q_n), not an instanton prefactor, numerical coefficient/sign, proof ξ>0, or full ring equivalence.

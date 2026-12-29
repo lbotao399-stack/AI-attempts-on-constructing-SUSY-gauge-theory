@@ -1,0 +1,10 @@
+# Conditional NP lift quantitative flatness and follow-on selection manifest (Dec29 04:32 UTC)
+
+Companion to the five-file conditional N10→N6 physical nonzero theorem manifest; no score or unconditional physical claim. These are exact source notes. The central estimate builds on the twice-reviewed prior theorem and original Ring(5) normalization and canonical running law, with a separate independent review.
+
+- twist-comparison-conditional-NP-arrow-UV-flatness-original-normalization-dec29.md | 7025 e9ec4d82a05e409db9c1f36914c979fdaf738fac120421ec84debb8979d3afee | quantitative lower/upper bound for induced physical coefficient when ξ≠0 and same actual inputs; peer narrow ACCEPT. Final notation renamed only.
+- twist-comparison-conditional-NP-arrow-flatness-independent-peer-receipt-dec29.md | 1116 e2ca1ec6a1e57a706b7a4d4277d46a6849a41fb268d3c9cddbc1743d59dfe03f | B1 source review; trailing space before final newline retained in exact bytes
+- twist-comparison-general-chiral-invertibility-NP-selection-principle-dec29.md | 2780 d1b0869dd4bebedf803cdae631142985962012f1ff24f74fab46ad0d4efc8e8b | general finite search strategy for induced strict lower arrows; no additional proved sectors, peer pending
+- np-1450-antifield-centered-Hodge-and-ordered-Ward-scope-review-dec29.md | 2262 5a409d96ab98128edf676bb2eff74eb1b710381b49bad58dc0818c6a3eed6ccd | separate contributor PR #1450 finite BV/source scope review; source only, no renormalized gate upgrade
+
+Under the original conditional physical nonzero extension theorem, the exact normalized induced map satisfies c M^{-6−4epsilon}≤|kappa_l|≤C M^{-6+4epsilon} using original top quotient I_l bounds. On the same canonical weak trajectory g² log M→4pi²/3, log-rate bracket −8pi²±(16epsilon/3)pi² is enough for flatness beyond every perturbative g power. The exact log rate −8pi² needs stronger high-field subpower normalization bounds and is NOT claimed. No physical coefficient magnitude or sign, no actual proof ξ>0, no raw Q_n or full ring comparison. All previous source caveats preserved.
