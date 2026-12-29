@@ -1,0 +1,27 @@
+# Moved V primitive from a single quadratic B-shell on low derivatives
+
+A finite exact source redesign. Same selected physical inputs, fixed finite reduced quotient, source gauges, First/Product/Ring and signed-rate hypotheses as the constant B-shell and curved Massey notes. No claimed measured first-positive coefficient.
+
+## Exact search and construction
+
+Let Z_v=c_v.c_vv, the even spin3/2 bilinear of First §1, distinct from the odd scalar Z with delta Z=S². Make all translations of S and the four polarizations of Z_v through N<=6. Their products of total N8 and highest weight +2 span 35 independent weight vectors, 11 independent highest spin1 parents. The deterministic exact checker constructs these using rational row elimination; no target fit to actual data. For a spin1 highest vector U define
+
+  A^(2) U = A_{z1²} U + A_{z1 z2} F U + (1/2) A_{z2²} F² U,
+
+where F is the exact opposite spin lowering operator, and A_g(c_A)=p^A(g b)|_0, A_g(b_A)=0, with odd insertion signs. Direct [raising,A] or exact checker verifies scalar projection (A^(2) U is scalar). With V0=SP−ZC, delta A^(2) of the 11 parents has rank7 and contains V0. The checker solves the exact graded identity using a fixed parent U0, 180 monomials, six nonzero rational coefficients among the 11 basis parents. Then Lnew=A^(2) U0 has 249 nonzero monomials, delta Lnew=V0.
+
+The previous fixed Lref had Cartan(S Lref)=Xaxis/4. All 11 shell columns here have Cartan(S A^(2) U)=0. This zero also has a direct explanation: to obtain the sole Cartan axis b_0 c_1 c_2 c_11 c_12 c_22 after multiplying S=c1.c2, the quadratic substitution must delete one of the three degree-two c letters and send it to b_0, requiring four degree-two odd letters of the same color in the original U. There are only three, so this is zero. In particular Cartan(S Lnew)=0. The exact checker computes Cartan(Q1bar(Lnew−Lref))=Y8_axis/24, using the pinned formal first-positive kernel, whereas prior exact V1−Q1bar Lref has +Y8_axis/16. Thus the same formal residual with this new source is +Y8_axis/48, or −1/48 measured against the actual moving normalized first column D W/t -> −Y8 modulo tree images. Correction of Lnew by −W0/48 gives Cartan(S L)=−Xaxis/8; b/t→2 recovers the prior −1/4 contribution. This is a recalibration in the new source gauge, not a new physical coefficient.
+
+## Actual source and reduction
+
+Let U_l be the same finite linear combination of actual normalized same-history products of exact translated low S_l,Z_v,l, with the compact exact spin1 projection. These are bounded moving sources tending U0 assuming the ordinary free product/translation limits in First/Product/Ring. The physical normalized D_l commutes exact rotations/translations, and D S=0, D Z_v=−X_v are exact in the original low unique columns (First (7)). With the exact local binary chain-map representative in the common chosen gauge, D U_l is therefore an explicit finite combination replacing each one Z_v by −X_v, using translations/products and the even Leibniz rule. There is no unknown high raw q column in D U_l.
+
+Use original First (5),(6) quadratic B shell with A_g normalized to c->g b (fixed common free kernel), on the above finite assignment and actual same-history source. Let Lnew_l=A^(2)_l U_l. Here w_U=10, w_B=4, m=2, output w=19/2 then 10 upon variation, grade N8. The three separate assigned matrices satisfy D A_g U = −A_g(D U)+b_l C_g U+O(M^(-1+5epsilon)/|sigma|). For the scalar projection of the C variation, the free C_g is the corresponding spin rotation by Ring Lemma4(b). Thus acting on the spin1 highest source and its rotated partners yields elements in the spin1 submodule; projection onto scalar is exactly zero in the limit (independent of the signed proportionality factor). That entire term is o(t) since b_l=O(t) and t is subpower. If the compact scalar projection is built explicitly in the three assignments this argument does not require bounding the free convergence error divided by t. Therefore in the actual scalar N8 top quotient
+
+  Vcurv,l − D Lnew_l = Vcurv,l + A^(2)_l(D U_l) + o(t),
+
+where A^(2) means the same scalar contraction of spin components. This gives a source experiment on **low S,Z_v,X_v and B quadratic shell**, plus the actual K/Z/C/H_C in Vcurv, instead of the literal high qLref.
+
+For the original bounded moved reader (annihilating exact independent tree columns, normalized to D W_l/t), a difference of two moving L references tending the same Lnew contributes o(t) after reader: the adapted source basis (tree columns, W_l and remaining exact kernel columns) has stable inverse, and the reader on D is zero on tree and kernel, equal t on W_l. Thus ordinary convergence of the shell construction is enough for its own input-coordinate gauge; it does not give a first-positive estimate of Vcurv. Alternatively choose exact tree complement including Lnew_l, which makes reader D Lnew_l identically zero; in that gauge the desired test is reader(Vcurv)/t -> −1/48. The actual tree complement/reader must still match its formal counterpart, and all other hypotheses of the χ-gauge curved comparison remain. In particular this does not establish any coefficient for the H_C geometric associator or exact products, and using raw fixed Cartan on moving output before dividing by t remains invalid.
+
+Exact checker f660a392fdacfaee3bbc0a77805095bda791bf5f9f6c44f0b3ced2d520c1e008, source pinned N10 formal benchmark; EXIT0 output d83b89078467d74d778612f446312d59fee9a4655826b0872d516c37a26dfd32. No raw Q2, physical 15/4, NP-ξ or score.
