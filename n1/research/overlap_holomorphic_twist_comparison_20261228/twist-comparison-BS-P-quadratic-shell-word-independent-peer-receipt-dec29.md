@@ -1,0 +1,5 @@
+# Independent narrow peer receipt: actual moving P quadratic-shell word
+
+Dec29 03:59 UTC; independent B7 group lane reviewed the exact 8740B source SHA256 8da5658a054db053e94e32a5df407a6a6ba50125fcf4fec4a72cf6e10f6ed99e. The lane reports narrow ACCEPT conditional on pinned First/Product/Ring lower-shell hypotheses. It checked the super-Leibniz identity
+  T(UV+VU) as supercommutator with the even operator equals [T,U]_+ V - U[T,V]_+ + [T,V]_+ U - V[T,U]_+
+which gives exactly zeta(UV^X−V^XU)+gamma(VU^C−U^CV). Interior B marks vanish on free pure-odd input because V only reads b and U^C rotation preserves pure odd; the final scalar projection annihilates the rotation on the spin1 input. Bounded fixed word products preserve the error, and o(|gamma|) uses the explicitly stated original lower bound M^{-1+5epsilon}=o(|gamma|). No physical weak rate, literal fixed P matching, raw Q2 or d2 result follows. No independent numerical rerun by this peer (root and author independently ran exact checker EXIT0). The word source may be archived with this narrow ACCEPT, not as unconditional physical matching. Other companion sources remain peer pending.
