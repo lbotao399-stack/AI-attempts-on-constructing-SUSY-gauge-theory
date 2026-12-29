@@ -1,0 +1,2 @@
+{"upstream": "fd011d814fd5fa7960ec405e5731ccaa4bb167ec67e98abec0bebd5262c7f070", "result": "bdd331b0f0bdc98be9b8a9894465200b2320569bf7a34c2ed38751e355bce288", "edits": [[94, 23, 28, "SU.adjoint"],
+ [97, 56, 75, "norm_num"]]}
