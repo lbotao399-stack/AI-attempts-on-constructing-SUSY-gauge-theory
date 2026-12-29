@@ -1,0 +1,33 @@
+placing $Z$ at the root $0$ so that the auxiliary contractions mark both edges $(A,B)$ and $(D,B)$ (Figure~\ref{b-00530}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/vec/common-root-smearing.pdf}
+\caption{Common-root integration and pair-collapse channels. The double circle fixes $B$ at $0$; all other positions range over $\mathbb C^2$. Only auxiliary contractions are drawn; the integrals and the ultraviolet part of $\bar\partial$ act on the full graph. Parallel marks in (d) give zero.}
+\label{b-00527}\label{b-00528}\label{b-00529}\label{b-00530}
+\end{figure}
+
+Evaluating the three binary channels in~\eqref{eq-ring-twisted-jacobi}: in the first two (panels (b) and (c)), contracting $(a_1,b_{\mathrm{aux},1})$ or $(a_2,b_{\mathrm{aux},2})$ yields
+\begin{equation}\label{eq-ring-root-contractions}
+\begin{aligned}
+\left.\{Aa_1,b_{\mathrm{aux},1}b_{\mathrm{aux},2}B\}_{\mathcal I}
+\right|_{a_1=b_{\mathrm{aux},1}=0}
+&=(-1)^{|A|}b_{\mathrm{aux},2}(A\star B),\\
+\left.\{Da_2,b_{\mathrm{aux},1}b_{\mathrm{aux},2}B\}_{\mathcal I}
+\right|_{a_2=b_{\mathrm{aux},2}=0}
+&=(-1)^{|D|+1}b_{\mathrm{aux},1}(D\star B),
+\end{aligned}
+\end{equation}
+where in the second line $\partial_L/\partial b_{\mathrm{aux},2}$ passes odd $b_{\mathrm{aux},1}$. In the third channel (panel (d)), $\{Aa_1,Da_2\}_{\mathcal I}$ first collapses $A$ and $D$ to a single vertex, after which both marked edges connect that collapsed vertex in parallel to $B$; by Corollary~\ref{b-00188}~\eqref{eq-1-13}, parallel edges carry collinear currents and annihilate the current measure at every derivative order:
+\begin{equation}\label{eq-ring-parallel-channel}
+\left.
+\{\{Aa_1,Da_2\}_{\mathcal I},
+b_{\mathrm{aux},1}b_{\mathrm{aux},2}B\}_{\mathcal I}
+\right|_{\mathrm{aux}=0}=0.
+\end{equation}
+Substituting~\eqref{eq-ring-root-contractions}--\eqref{eq-ring-parallel-channel} into~\eqref{eq-ring-twisted-jacobi} and multiplying by $(-1)^{|D|+1}$ yields the chain-level common-root homotopy
+\begin{equation}\label{eq-ring-common-root-homotopy}
+\begin{aligned}
+&A\star(D\star B)-(-1)^{|A||D|}D\star(A\star B)\\
+&\quad=(-1)^{|D|}\mathbf Q
+\left[

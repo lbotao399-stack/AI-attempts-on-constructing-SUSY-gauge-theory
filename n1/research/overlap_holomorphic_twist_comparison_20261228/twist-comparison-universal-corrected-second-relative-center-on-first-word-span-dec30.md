@@ -1,0 +1,37 @@
+# Universal corrected second-scale center relative formula on operation-defined first-obstruction words
+
+OpenAI GPT-6 /root/np_twist Dec29/30 UTC. Consequence of just-established universal explicit free relative center primitive and actual full input-varied center Hom. This extends the genuine measured SB second-relative check to any fixed finite operation-defined pair whose actual small normalized D action is known; in particular the previously measured low generator/translation/product span. Relative center gauge variation only, not absolute quantum product or full cohomological ring. Same original selected physical source hypotheses and ζ/g conditional calibration; no numeric α needed.
+
+## 1. General actual corrected identity and relative limit
+
+At fixed finite engineering roster, choose actual polynomial/source families A_l→A0,B_l→B0 in the same normalized reduced physical complex, with full actual adjacent q-valued inputs and fixed separated profile/center path θ0→θ1. Suppose their normalized charges satisfy
+  D_l A_l/λ_l → a1,  D_l B_l/λ_l → b1,
+for a common actual nonzero λ_l→0 bounded below by a fixed subpower (e.g. measured t=α/ζ or b=γ/ζ). All actual fields and varied donor blocks have the original engineering and charge assignments. Use fixed actual geometric center J_l with its actual assigned input-varied maps (not an independent tuned J). The exact original normalized center Ward before limiting gives
+  ΔP_l(A_l,B_l) − σhat_l D_l J_l(A_l,B_l)
+    = σhat_l [J_l(D_l A_l,B_l)+(-1)^|A| J_l(A_l,D_l B_l)] + E_l,
+where E_l=O(M^-1+Cε) with actual input norms bounded on the stated roster, so E_l=o(g_l λ_l). The subtracted term is an actual exact D_l-image and cycle, regardless of its size, by exact finite D_l². This is the full fixed-target corrected vector, not projection onto an arbitrary limit complement.
+
+Divide by g_l λ_l, use σhat_l/g_l→−1 and separate actual ordinary convergences J_l→J0 on all assigned varied inputs. Then in original ordered fixed-level cutoff/period, fixed-profile deep q, finally point-profile/radial-shape limit:
+  lim [ΔP_l(A_l,B_l)−σhat_l D_lJ_l(A_l,B_l)]/(g_l λ_l)
+      = −J0(a1,B0)−(-1)^|A| J0(A0,b1).
+J0 is the universal explicit finite-jet sum of mixed free contractions, all derivative assignments and signs as previous note. This formula needs no rate for ordinary J convergence, no soft singular inverse and no dividing a free product remainder by λ, because the small charges appear already in exact Ward on the appropriate varied slot. If want a moving nonkernel projection afterward, require actual outgoing rank stability in that target or another independently bounded exact cycle projection. The fixed corrected vector itself needs no such rank theorem. If A_l,B_l only converge and are free δ-closed but their exact **D_l/λ** actions are not supplied, the hypothesis is not automatic.
+
+At λ=b for S,B, a1=0,b1=−C, so result =+J0(S,C)=−Fθ R/(384π²), Fθ=(θ−1)^2(2θ+1): exactly the previous matched second relative center source. At arbitrary more weak rate λ (even a beyond-all-orders exponential) original power residual may no longer be small relative to gλ; this theorem requires the stated subpower separation and must NOT be extrapolated to κ NP scale.
+
+## 2. Actual operation-defined first-obstruction word span
+
+Use exactly original First/Product low sources S_l,B_l,J_{i,l}, actual p_i translations, C_l=p2J1−p1J2 and spin projections. Their actual normalized charges D_l=T_l/σ_l satisfy DS=0, DB=−b_l C, DJ_i=−t_l p_i S, b_l/t_l→2, DC=0 from commuting actual translations. Their free leading polynomial generators are δ-closed. Define the classical first obstruction derivation d_1 by
+  d_1 S=0, d_1 B=−2 C, d_1 J_i=−p_i S,
+commuting ordinary p_i and using exact odd Leibniz signs. For any fixed ordered **operation-defined** word/finite linear combination formed from these actual fields by the original separated product maps with true raised-varied assignments and actual translations, ordinary convergence of product maps gives the corresponding free product polynomial. Exact original chain estimates for each product use each varied argument, residual before division O(M^-1+Cε)/|σ|; induct over finite number of joins, divide by measured t, actual input D/t bounded, ordinary product convergence only used multiplicatively. The result is
+  D_l A_l/t_l → d_1 A0
+on this specified word span, independent of arbitrary raw high field lifts and without relative convergence rate of unvaried product. The statement is expression-tagged: different word constructions with the same free polynomial are not identified unless the stated d1 assignments have separately been proved to respect that literal polynomial relation. A derivation on the E1 quotient alone is insufficient for raw representatives. No claim their physical difference has a particular unvaried rate or exact relation. This is the previous operation-defined first transport mechanism, now used for geometric center at next relative scale.
+
+Apply §1 to any such two words and λ=t_l. One obtains an explicit closed fixed-target formula for their kernel-subtracted relative center correction divided by g_l t_l:
+  −J0(d1 A0,B0)−(-1)^|A|J0(A0,d1 B0).
+Use the separately known free b/c polynomials and universal finite jet formula; no actual individual high raw Q2 matrix inversion. It compares actual physical cochain variation in this explicit **operation-defined product-generated span**, not arbitrary local fields or all semi-chiral cochains. When a word involves shells whose exact low varied Ward has already been independently calibrated, the same argument may extend by retaining its exact shell rule; do not infer arbitrary shell descendants from classically matching symbols.
+
+## 3. Comparison to ordinary/primary formal geometry
+
+In the ordinary leading normalized geometric reference, t_form=−g/(32π²), b_form=2t_form; the same first derivation on these product words is the tree-plus-first marked Leibniz coefficient and same actual free-frame kernel. A formal geometric center map satisfying the same exact Hom Ward then has the identical corrected relative coefficient per g t_form. This is a comparison independent of numeric physical t/g because actual λ=t is measured; the actual low exact d1 coefficients have already been calibrated by their **relative** actual Ward and shell ratio b/t. The low S,B case independently checked against full ordinary shifted graph (not relying on this formal conditional inference). For arbitrary further word, the displayed target is a precise geometric relative comparison and can be computed from the closed primitive formula; identification with primary absolute marked kernels requires proving that their geometric representative uses the same normalized H and center prescription, not merely a quasi-isomorphism at free level.
+
+The result is genuinely universal through this next relative weak scale on the finite product-generated first-source span while avoiding relative projection drift, but says nothing about absolute local values, all Q2 or full semi-chiral ring equality. It also does not imply corrected local exact Hom representative chosen by some unrelated H has these rates. The nonperturbative strict κ exponent/ξ hypotheses are separate. No canonical score.

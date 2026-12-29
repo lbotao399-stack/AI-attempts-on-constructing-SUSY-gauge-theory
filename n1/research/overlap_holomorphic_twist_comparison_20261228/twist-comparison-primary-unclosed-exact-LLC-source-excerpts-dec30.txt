@@ -1,0 +1,95 @@
+# label{eq-A-28} original lines 1914–1936
+\Needspace{8\baselineskip}
+\rthm{Definition}{b-00151}{Brackets and the full quantum differential} Let $\mathcal O_1,\ldots,\mathcal O_k$ be local operators of fermion numbers $|\mathcal O_i|$, with $\mathcal O_k$ placed at the origin. Their higher bracket is
+\begin{equation}\label{eq-A-28}
+\begin{aligned}
+\{\mathcal O_1,\ldots,\mathcal O_k\}
+={}&(-1)^{\sum_{i=1}^{k}(k-i)|\mathcal O_i|}
+\sum_\Gamma\lim_{\varepsilon\downarrow0}
+\sum_{j=1}^{|I|}(-1)^{j-1}
+\int_{(\mathbb C^2)^{k-1}}
+\left(\bigwedge_{v<k}\Omega_v\right)\\
+&\times W_\Gamma\!\left[
+\left(\bigwedge_{a<j}[P_{\varepsilon,L;e_a}]_\Omega\right)
+\wedge[K_{\varepsilon;e_j}]_\Omega
+\wedge\left(\bigwedge_{a>j}[P_{\varepsilon,L;e_a}]_\Omega\right);\right.\\
+&\hspace{7em}\left.
+\mathcal O_1(x_1),\ldots,\mathcal O_k(0)
+\right]\Big|_{H(\bar\partial)}.
+\end{aligned}
+\end{equation}
+Here $\Gamma$ runs over connected graphs on $\{1,\ldots,k\}$ with ordered edges $I=(e_1,\ldots,e_{|I|})$, $\Omega_v=2\,dx_v^{+\dot+}\wedge dx_v^{+\dot-}$, $e_j$ is the \emph{heat (cut) edge} carrying $[K_{\varepsilon;e_j}]_\Omega$ (Figure~\ref{b-00153}), all remaining edges carry $[P_{\varepsilon,L;e_a}]_\Omega$, and the final projection onto $H(\bar\partial)$ uses~\eqref{eq-B-20}.
+
+For operators without input holomorphic derivatives and spacetime form $F$, the ordered Wick operator acts from right to left by
+
+# label{eq-2-52} original lines 2951–2973
+\rthm{Theorem}{thm-leibniz-rule}{Leibniz rule}
+\emph{Suppose that the interaction satisfies the QME~\eqref{eq-2-40} (for~\eqref{eq-B-10}, under the anomaly-cancellation condition~\eqref{eq-2-41} of Theorem~\ref{b-00465}). For homogeneous local operators $X,Y$, with $|X|$ the fermion number of $X$,}
+\begin{equation}\label{eq-2-52}
+\mathbf Q\{X,Y\}_{\mathcal I}
+-\{\mathbf QX,Y\}_{\mathcal I}
++(-1)^{|X|}\{X,\mathbf QY\}_{\mathcal I}=0,
+\end{equation}
+\emph{and the marked quantum product~\eqref{b-00504} obeys the exact graded Leibniz rule}
+\begin{equation}\label{eq-chain}
+\mathbf Q(A\star B)
+=(\mathbf QA)\star B+(-1)^{|A|}A\star(\mathbf QB).
+\end{equation}
+\emph{In particular, $\star$ maps quantum cocycles to quantum cocycles and descends to $\mathbf Q$-cohomology.}
+
+\begin{proofbox}
+\textbf{Proof.} Partitioning the quadratic $L_\infty$ identity~\cite[Section 3.2]{operatope}, \cite[Theorem 7]{Wang}, \cite[Eq.~(4.19)]{higher} on $N$ copies of $\mathcal I$ and two operators $X,Y$ according to whether the inner bracket contains both $X$ and $Y$, only $X$, only $Y$, or only interactions, and multiplying by
+\begin{equation}\label{eq-quadratic-two}
+\frac{\hbar^{N-1}}{N!}\binom Nr
+=\frac{\hbar^{N-r-1}}{(N-r)!}\frac{\hbar^r}{r!},
+\end{equation}
+summing over $N\ge1$ gives
+\begin{equation}\label{eq-quadratic-two-summed}
+
+# label{eq-ring-twisted-jacobi} original lines 3052–3074
+
+\emph{(ii) Common-root homotopy and vanishing of parallel marks.} For any three $\mathbf Q$-closed insertions $X,Y,Z$, summing the quadratic $L_\infty$ identities over all interaction insertions as in~\cite[Sections 4.3 and 4.5]{higher} (where pure-interaction inner brackets vanish by~\eqref{eq-2-40} and single-operator inner brackets vanish by $\mathbf Q$-closure, while a ternary graph with $n$ interactions has $|V|=n+3$, $|I|=2n+3$, and loop order $n+1$) gives, with the sign conventions of~\eqref{eq-A-28},
+\begin{equation}\label{eq-ring-twisted-jacobi}
+\begin{aligned}
+0={}&\{X,\{Y,Z\}_{\mathcal I}\}_{\mathcal I}
+-\{\{X,Y\}_{\mathcal I},Z\}_{\mathcal I}\\
+&-(-1)^{(|X|+1)(|Y|+1)}
+\{Y,\{X,Z\}_{\mathcal I}\}_{\mathcal I}\\
+&+\mathbf Q\sum_{n\ge0}\frac{\hbar^{n+1}}{n!}
+\bigl\{\underbrace{\mathcal I,\ldots,\mathcal I}_{n},X,Y,Z\bigr\}.
+\end{aligned}
+\end{equation}
+Introduce two independent decoupled auxiliary pairs $(a_1,b_{\mathrm{aux},1})$ and $(a_2,b_{\mathrm{aux},2})$ ($|a_i|=0$, $|b_{\mathrm{aux},i}|=1$) and set
+\begin{equation*}
+X=Aa_1,\qquad Y=Da_2,\qquad
+Z=b_{\mathrm{aux},1}b_{\mathrm{aux},2}B,
+\end{equation*}
+placing $Z$ at the root $0$ so that the auxiliary contractions mark both edges $(A,B)$ and $(D,B)$ (Figure~\ref{b-00530}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/vec/common-root-smearing.pdf}
+
+# label{eq-ring-common-root-homotopy} original lines 3095–3117
+\end{equation}
+Substituting~\eqref{eq-ring-root-contractions}--\eqref{eq-ring-parallel-channel} into~\eqref{eq-ring-twisted-jacobi} and multiplying by $(-1)^{|D|+1}$ yields the chain-level common-root homotopy
+\begin{equation}\label{eq-ring-common-root-homotopy}
+\begin{aligned}
+&A\star(D\star B)-(-1)^{|A||D|}D\star(A\star B)\\
+&\quad=(-1)^{|D|}\mathbf Q
+\left[
+\left.\sum_{n\ge0}\frac{\hbar^{n+1}}{n!}
+\bigl\{\underbrace{\mathcal I,\ldots,\mathcal I}_{n},Aa_1,Da_2,
+ b_{\mathrm{aux},1}b_{\mathrm{aux},2}B\bigr\}
+\right|_{\mathrm{aux}=0}\right]\\
+&\quad=(-1)^{|D|}\mathbf Q\sum_{n\ge0}\frac{\hbar^{n+1}}{n!}
+\bigl\{\underbrace{\mathcal I,\ldots,\mathcal I}_{n},A,D,B\bigr\}^{\gamma,\gamma^{\prime}},
+\end{aligned}
+\end{equation}
+where $\gamma=\{(A,B)\}$ and $\gamma'=\{(D,B)\}$ have zero marked displacements (note that the $n$-interaction term has $2n+1$ physical contractions while $\mathcal I_1,\ldots,\mathcal I_n$ supply at most $n$ antifields $b,\beta$, so the sum terminates finitely on polynomial inputs).
+
+\emph{(iii) Graded commutativity and associativity.} Setting $B=1$ in~\eqref{eq-ring-common-root-homotopy} and using $D\star1=D$, $A\star1=A$ immediately proves graded commutativity~\eqref{eq-ring-commutativity} on $H(\mathbf Q)$. Combining~\eqref{eq-ring-commutativity} with~\eqref{eq-ring-common-root-homotopy} on $H(\mathbf Q)$ then gives associativity~\eqref{eq-ring-associativity}:
+\begin{equation}\label{eq-ring-associativity-proof}
+\begin{aligned}
+[(A\star B)\star D]_{\mathbf Q}
+&\underset{\eqref{eq-ring-commutativity}}{=}(-1)^{(|A|+|B|)|D|}[D\star(A\star B)]_{\mathbf Q}\\
