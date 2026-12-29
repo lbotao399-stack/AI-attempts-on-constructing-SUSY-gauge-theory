@@ -1,0 +1,7 @@
+{
+ "repository": "https://github.com/yang-mills-group/OpenAI-chiral-20261115",
+ "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+ "lean": "leanprover/lean4:v4.32.0",
+ "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+ "removed": ["YM/CF/Matter/North.lean", "YM/CF/Matter/PairGauge.lean"]
+}

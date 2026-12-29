@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""The Lean project is a pinned upstream proof plus the changes kept here.
+
+  port.py assemble UPSTREAM NEW_DIRECTORY   build the project tree
+  port.py save     UPSTREAM PROJECT         record the changes of a project tree
+
+Upstream has no licence for redistribution, so its text is not copied:
+  overlay/F       a file that is mostly new; `--@upstream A B` stands for lines A..B of upstream F
+  edits/F.json    a file that is mostly upstream; each edit is [line, start, end, new text],
+                  replacing the characters start..end counted from the start of that line
+To review the changes, assemble the tree and diff it against upstream.
+"""
+import difflib, hashlib, json, re, shutil, subprocess, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+OVERLAY, EDITS = HERE / "overlay", HERE / "edits"
+PIN = json.loads((HERE / "upstream.json").read_text())
+
+
+def git(root, *args):
+    return subprocess.run(["git", "-C", root, *args], check=True, capture_output=True, text=True).stdout
+
+
+def check_upstream(root):
+    if git(root, "rev-parse", "HEAD").strip() != PIN["commit"] or git(root, "status", "--porcelain", "-uno"):
+        sys.exit(f"upstream checkout must be a clean {PIN['commit']}")
+
+
+def digest(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def starts(text):
+    at, out = 0, [0]
+    for line in text.splitlines(keepends=True):
+        at += len(line)
+        out.append(at)
+    return out
+
+
+def assemble(upstream, target):
+    check_upstream(upstream)
+    shutil.copytree(upstream, target, ignore=shutil.ignore_patterns(".git", ".lake"))
+    for name in PIN["removed"]:
+        (target / name).unlink()
+    for f in sorted(OVERLAY.rglob("*.lean")):
+        name = f.relative_to(OVERLAY)
+        old = (upstream / name).read_text().splitlines(keepends=True) if (upstream / name).exists() else []
+        out = []
+        for line in f.read_text().splitlines(keepends=True):
+            m = re.fullmatch(r"--@upstream (\d+) (\d+)\n", line)
+            out += old[int(m[1]) - 1:int(m[2])] if m else [line]
+        (target / name).parent.mkdir(parents=True, exist_ok=True)
+        (target / name).write_text("".join(out))
+    for f in sorted(EDITS.rglob("*.json")):
+        name, rec = f.relative_to(EDITS).with_suffix(""), json.loads(f.read_text())
+        old = (upstream / name).read_text()
+        if digest(old) != rec["upstream"]:
+            sys.exit(f"{name}: unexpected upstream text")
+        at, new, pos = starts(old), [], 0
+        for line, a, b, text in rec["edits"]:
+            new += [old[pos:at[line - 1] + a], text]
+            pos = at[line - 1] + b
+        new = "".join(new) + old[pos:]
+        if digest(new) != rec["result"]:
+            sys.exit(f"{name}: edits do not give the recorded text")
+        (target / name).write_text(new)
+
+
+def token_edits(old, new):
+    a, b = old.splitlines(keepends=True), new.splitlines(keepends=True)
+    at = starts(old)
+    for op, i, j, k, l in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        s, t = "".join(a[i:j]), "".join(b[k:l])
+        x, y = re.findall(r"\w+|\s+|[^\w\s]", s), re.findall(r"\w+|\s+|[^\w\s]", t)
+        offs = [0]
+        for w in x:
+            offs.append(offs[-1] + len(w))
+        for op2, p, q, r, u in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes():
+            if op2 != "equal":
+                line = s[:offs[p]].count("\n") + i + 1
+                base = at[i] + offs[p] - at[line - 1]
+                yield [line, base, base + offs[q] - offs[p], "".join(y[r:u])]
+
+
+def save(upstream, project):
+    check_upstream(upstream)
+    for d in (OVERLAY, EDITS):
+        shutil.rmtree(d, ignore_errors=True)
+    names = set(git(project, "diff", "--name-only", PIN["commit"]).split())
+    names |= set(git(project, "ls-files", "--others", "--exclude-standard").split())
+    names = {n for n in names if n.endswith(".lean") and not n.startswith(".lake/")}
+    removed = sorted(n for n in names if not (project / n).exists())
+    if removed != sorted(PIN["removed"]):
+        sys.exit(f"update `removed` in upstream.json: {removed}")
+    for name in sorted(names - set(removed)):
+        new = (project / name).read_text()
+        old = (upstream / name).read_text() if (upstream / name).exists() else ""
+        a, b = old.splitlines(keepends=True), new.splitlines(keepends=True)
+        blocks = difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()
+        if sum(m.size for m in blocks) >= 0.6 * len(b):
+            dest = EDITS / (name + ".json")
+            rec = {"upstream": digest(old), "result": digest(new), "edits": list(token_edits(old, new))}
+            text = json.dumps(rec, ensure_ascii=False, indent=None).replace("], [", "],\n [")
+        else:
+            out, pos = [], 0
+            for m in blocks:
+                if m.size >= 4:
+                    out += b[pos:m.b] + [f"--@upstream {m.a + 1} {m.a + m.size}\n"]
+                    pos = m.b + m.size
+            dest, text = OVERLAY / name, "".join(out + b[pos:])
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(text)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 4 or sys.argv[1] not in ("assemble", "save"):
+        sys.exit(__doc__)
+    {"assemble": assemble, "save": save}[sys.argv[1]](Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve())

@@ -1,0 +1,223 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{definition}{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hil}{\mathcal H}
+\newcommand{\Dom}{\mathcal D}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\SU}{\mathrm{SU}}
+% \step{NN}: a numbered step of the proof. The numbers are those of claims.json.
+\newcommand{\step}[1]{\medskip\noindent\textbf{Step #1.}\label{step#1}\ }
+\title{Four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory\\ with gauge group $\SU(2)$ from the lattice}
+\author{Project draft. Not yet reviewed by a human expert.}
+\date{\today}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a lattice construction of four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory
+with gauge group $\SU(2)$. The lattice theory has the overlap operator for one adjoint Majorana field.
+The claimed result is a continuum theory on Minkowski space with positive energy, local gauge-invariant fields,
+and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
+The proof has thirty steps. This article states each of them, explains the idea, and says how it has been checked.
+At present the steps have written proofs that only AI systems have reviewed. The formal proof in Lean is
+in progress; Table~\ref{tab:status} lists the steps that it covers.
+\end{abstract}
+
+\section{The result}
+
+The fields are an $\SU(2)$ gauge field and one Majorana field $\lambda$ in the adjoint representation, the gluino.
+The Lagrangian has a single coupling $g$, and no gluino mass. The classical theory has four real supercharges.
+
+\begin{theorem}[Claimed]\label{thm:main}
+There are a sequence of lattice spacings $a_n\to0$, periods $L_n\to\infty$ and bare couplings $g_n\to0$ such that the
+correlations of the renormalized gauge-invariant local fields of the lattice theory of Section~\ref{sec:lattice} converge.
+The limits determine a Hilbert space $\Hil$, a unit vector $\Omega$, a unitary representation of the
+universal cover of the Poincar\'e group with generators $P_\mu$, and a dense domain $\Dom\subset\Hil$, with these properties.
+\begin{enumerate}
+\item[(a)] The joint spectrum of $P$ lies in the closed forward cone, and $\Omega$ is invariant.
+\item[(b)] The renormalized gauge-invariant local fields are operator-valued distributions on $\Dom$. Their polynomials applied to
+$\Omega$ are dense, and they commute or anticommute at spacelike separation.
+\item[(c)] The theory is not a generalized free theory.
+\item[(d)] There are closed operators $Q_\alpha$, $\alpha=1,2$, whose domains contain $\Dom$, with
+\[
+\{Q_\alpha,Q_{\dot\beta}^{*}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0\quad\text{on }\Dom,\qquad
+Q_\alpha\Omega=Q_\alpha^{*}\Omega=0 .
+\]
+\item[(e)] The $Q_\alpha$ are the integrals of a conserved local current, transform as a Weyl spinor, and act on the local fields
+by the $\mathcal N=1$ transformation laws.
+\end{enumerate}
+\end{theorem}
+
+The theorem does not claim uniqueness of the limit, a mass gap, confinement, or a value for the gluino condensate.
+The limit is taken along subsequences. The vacuum $\Omega$ is chosen in one clustering sector, and other sectors may exist.
+
+\paragraph{How to read the proof.}
+Section~\ref{sec:lattice} defines the lattice theory. Section~\ref{sec:flow} integrates out one momentum scale after another
+and keeps the coupling small. Section~\ref{sec:continuum} takes the limits and passes to Minkowski space.
+Section~\ref{sec:susy} obtains the supercharges. Section~\ref{sec:check} says what has been checked and how.
+
+\paragraph{What is taken from earlier work.}
+The multiscale analysis follows the 2026 construction of chiral $\SU(5)$ gauge theory \cite{chiral}, which has a complete Lean proof.
+That theory has Weyl fermions in the representation $\mathbf{10}\oplus\bar{\mathbf 5}$. Here the representation is the
+adjoint of $\SU(2)$. The change matters at one place in particular. In the $\SU(5)$ theory
+the center of the gauge group forbids every fermion mass term. The center of $\SU(2)$ acts trivially on the adjoint, so
+the gluino mass must be excluded by another argument (Step~11).
+
+\section{The lattice theory}\label{sec:lattice}
+
+\paragraph{Lattice and gauge field.}
+Let $\Lambda=(\mathbb Z/N\mathbb Z)^4$ with $N$ even. A gauge field assigns $U_\mu(x)\in\SU(2)$ to each link and is periodic.
+Write $U_p$ for the product of links around a plaquette $p$. The weight of a gauge field is
+\[
+\prod_p W_\beta(U_p)\prod_{x,\mu}dU_\mu(x),\qquad W_\beta(U)=e^{\frac\beta2\Tr U}\,w(U),\qquad \beta=4/g^2 .
+\]
+Here $w\ge0$ is a fixed smooth class function of positive type with $w(1)>0$ that vanishes unless $\|1-U\|<1/120$.
+The cutoff $w$ keeps every plaquette close to $1$ and has no effect in perturbation theory.
+
+\paragraph{Gluino.}
+Let $V=\Ad U$ act on $\C^3$. Let $H$ be the Hermitian Wilson operator of mass $-1$ in the field $V$, with antiperiodic
+boundary conditions in all four directions, and let
+\[
+D=\tfrac12\bigl(1+\gamma_5\operatorname{sign}H\bigr),\qquad D_m=m+(1-m)D .
+\]
+The gluino $\lambda$ has twelve Grassmann components at each site, and its weight is $\exp(\frac12\lambda^{T}CD_m\lambda)$,
+with $C$ the charge conjugation matrix. Integration over $\lambda$ gives $\Pf(CD_m)$. The theory of interest has $m=0$.
+
+\step{01} \emph{Group and matter.} The adjoint representation of $\SU(2)$ is unitary and real. If $X\in\mathfrak{su}(2)$, then
+$\Tr\Ad(X)^2=4\Tr X^2$ and $\Tr\Ad(X)^3=0$. The first equality fixes the gluino's share of the coupling flow. The second says that the
+matter has no gauge anomaly. \emph{Idea:} direct computation in the symmetric square of the doublet.
+
+\step{02} \emph{Overlap operator.} On the support of the weight, $H^2\ge\frac12$ and $\|H\|\le13$ for every gauge field and every volume.
+Hence $D$ exists, satisfies $\gamma_5D+D\gamma_5=2D\gamma_5D$, and has a kernel that decays exponentially in the distance.
+\emph{Idea:} plaquettes near $1$ make the covariant shifts nearly commute, which bounds $H^2$ from below. A polynomial approximation of the
+sign function then gives the decay.
+
+\step{03} \emph{Finite functional.} The matrix $CD_m$ is antisymmetric. With the orientation fixed at $m=1$, $\Pf(CD_m)>0$ for $0<m\le1$ and
+$\Pf(CD_0)\ge0$ for every gauge field, and the partition function at $m=0$ is positive. All source coefficients are finite, also
+at gauge fields where $D$ has zero modes. \emph{Idea:} reality of the adjoint pairs the eigenvalues, so the Pfaffian cannot change sign
+while $m$ decreases from $1$ to $0$.
+
+\step{04} \emph{Exact identities.} The finite functional is gauge invariant. The rotation $\lambda\to e^{i\alpha\gamma_5}\lambda$, in its lattice form, gives an exact
+identity whose anomaly is the index $\nu=\Tr\gamma_5(1-D)$. For $U$ in the support of the weight, $\nu\in4\mathbb Z$.
+\emph{Idea:} change variables in the finite integral and keep every contact term.
+
+\step{05} \emph{Reflection positivity at finite cutoff.} For a fixed finite family of observables supported at positive time, the reflected
+quadratic form is bounded below by $-\varepsilon(a)$, with $\varepsilon(a)\to0$. \emph{Idea:} the gauge weight is of positive type.
+The overlap operator is not strictly local, so the crossing terms are compared with a positive form and the difference is estimated.
+
+\step{06} \emph{Block transformation.} Averaging over cells of side three defines a gauge covariant map from fields at spacing $a$ to
+fields at spacing $3a$. The effective weights obtained in this way compose exactly, together with their sources.
+\emph{Idea:} insert a delta function or a Gaussian that ties the coarse field to the block average, and integrate the fine field.
+
+\section{The flow of the coupling}\label{sec:flow}
+
+One step replaces the weight at spacing $a$ by the weight at spacing $3a$. The new weight is written as the lattice weight with a new coupling,
+times $\exp(\text{interaction})$. The interaction is measured by a norm that penalizes size, distance and number of fields.
+
+\step{07} \emph{Fluctuation integral.} The fine fields with a given coarse field form a Gaussian integral to leading order. Its quadratic form has a gap that does
+not depend on the volume. Its propagator decays exponentially, and its determinant is the exponential of a local functional.
+\emph{Idea:} the block constraint removes the low momenta.
+
+\step{08} \emph{Small fields.} If all plaquettes are within a power of $g$ of $1$, the new interaction is a local functional. Its norm contracts by a fixed
+factor once the terms of dimension at most four are absorbed in the coupling and in the normalization of $\lambda$. \emph{Idea:} a convergent cluster expansion;
+terms of dimension above four gain a power of $3$.
+
+\step{09} \emph{Large fields.} The remaining gauge fields contribute less than every power of $g$ per block, in the same norm and with sources.
+\emph{Idea:} the Wilson weight is $e^{-c/g^{\delta}}$ there, which outweighs the growth of the fermion determinant.
+
+\step{10} \emph{One complete step.} Steps 07 to 09 combine to a map of a ball of interactions into itself, with explicit constants.
+
+\step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it. The chiral rotation of
+Step~04 does so in every region of index zero. Regions with nonzero index belong to the large fields of Step~09. The bare mass can therefore be set to zero at every cutoff.
+
+\step{12} \emph{Coupling flow.} Per step of ratio $3$ the inverse coupling $1/g^2$ grows by $\frac{6}{8\pi^2}\log3$ plus a summable error. The gauge field contributes
+$\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.
+
+\step{13} \emph{All scales.} The step can be iterated from any cutoff to a fixed physical scale with bounds independent of the cutoff.
+\emph{Idea:} by Step~12 the coupling at depth $k$ is of order $1/\sqrt k$ towards the ultraviolet, and the errors are summable.
+
+\section{The continuum theory}\label{sec:continuum}
+
+\step{14} \emph{Cutoff limit.} At fixed period, a subsequence of cutoffs gives convergent correlations of all renormalized gauge-invariant local fields.
+\emph{Idea:} the bounds of Step~13 are uniform, so a diagonal sequence converges.
+
+\step{15} \emph{Infinite volume.} A further subsequence of periods gives correlations on $\R^4$.
+
+\step{16} \emph{Regularity.} The limits are tempered distributions with a prescribed extension to coincident points.
+
+\step{17} \emph{Euclidean invariance.} The limits are covariant under translations and $\mathrm{Spin}(4)$. \emph{Idea:} the lattice symmetries exclude every
+operator of dimension at most four that breaks rotations.
+
+\step{18} \emph{Reflection positivity.} The limits are reflection positive, because $\varepsilon(a)\to0$ in Step~05.
+
+\step{19} \emph{Reconstruction.} Steps 15 to 18 give the Hilbert space, the vacuum, the representation of the Poincar\'e group and the spectrum in (a).
+\emph{Idea:} the theorem of Osterwalder and Schrader \cite{OS}, in a form adapted to the bounds of Step~16.
+
+\step{20} \emph{Local fields.} The fields satisfy energy bounds. They act on a common invariant domain $\Dom$ and have the locality in (b).
+
+\step{21} \emph{Vacuum sector.} The vacuum functional is an integral of clustering functionals. Almost every one of them carries the same local fields, and one is selected.
+
+\step{22} \emph{Interaction.} A connected correlation of composite fields, at separated points, differs from the value that every generalized free theory
+with the same two-point functions would give. \emph{Idea:} at short distance the difference is given by its leading perturbative term, which is nonzero.
+
+\step{23} \emph{Stress tensor.} There is a symmetric conserved local field $T_{\mu\nu}$ whose integrals generate the translations of Step~19.
+
+\section{Supersymmetry}\label{sec:susy}
+
+The lattice breaks supersymmetry. The breaking is an operator of dimension above that of the divergence of the supercurrent, so it vanishes with the lattice spacing
+unless it mixes with operators of lower dimension. The steps below control this mixing.
+
+\step{24} \emph{Lattice identity.} Vary the lattice fields by the supersymmetry transformation with a parameter that depends on position. The finite integral gives an exact identity between the divergence
+of a lattice supercurrent, contact terms, and an explicit breaking term.
+
+\step{25} \emph{The breaking vanishes.} After a finite renormalization of the current, the breaking term tends to zero in every correlation at separated points.
+\emph{Idea:} by lattice symmetry and by Step~11, the only operators of low enough dimension with the right quantum numbers are total derivatives and the
+equations of motion.
+
+\step{26} \emph{Supercurrent.} The renormalized current converges to a conserved current $S^\mu_\alpha$ of spin $3/2$. The stress tensor fixes its normalization.
+
+\step{27} \emph{Contact terms.} The products of $S^\mu_\alpha$ with local fields and with a second supercurrent extend to coincident points so that
+the supersymmetry identities hold with one consistent set of contact terms.
+
+\step{28} \emph{Supercharges.} The integrals of $S^0_\alpha$ over balls of growing radius converge strongly on $\Dom$ to closable operators. Their closures $Q_\alpha$ and the
+corresponding operators for $\bar S$ are adjoint to each other. \emph{Idea:} smearing in time and the energy bounds of Step~20 suppress the surface terms. No mass gap is used.
+
+\step{29} \emph{Action on fields.} The charges act on the local fields by the $\mathcal N=1$ transformation laws and transform as a Weyl spinor.
+
+\step{30} \emph{Algebra and vacuum.} The contact term of two supercurrents is the stress tensor, which gives the anticommutators in (d). The conserved current has no expectation value
+in the vacuum, so the charges annihilate $\Omega$.
+
+\section{What has been checked}\label{sec:check}
+
+There are three kinds of support, and they should not be confused.
+
+\emph{Proved in Lean.} The step is a theorem in Lean~4 without \texttt{sorry}, with the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
+only, and without hypotheses that earlier steps do not prove.
+
+\emph{Written proof.} The step has a proof in the project's notes. AI systems wrote and reviewed these notes. No human expert has checked them. The numbers in the last column
+name the entries of the project's ledger, which link to the notes.
+
+\emph{Not claimed.} Uniqueness, a mass gap, and the condensate.
+
+\begin{table}[ht]\centering\small
+\input{status_table}
+\caption{Status of the steps. A script writes this table.}\label{tab:status}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{chiral} OpenAI, \emph{Three-generation chiral $\SU(5)$}, Lean proof, November 2026,
+\url{https://github.com/yang-mills-group/OpenAI-chiral-20261115}, and the accompanying manuscript,
+\url{https://github.com/yang-mills-group/OpenAI-informal-20261115}.
+\bibitem{OS} K.~Osterwalder and R.~Schrader, \emph{Axioms for Euclidean Green's functions}, Commun.\ Math.\ Phys.\ \textbf{31} (1973) 83; \textbf{42} (1975) 281.
+\bibitem{neuberger} H.~Neuberger, \emph{Exactly massless quarks on the lattice}, Phys.\ Lett.\ B \textbf{417} (1998) 141.
+\bibitem{luescher} M.~L\"uscher, \emph{Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation}, Phys.\ Lett.\ B \textbf{428} (1998) 342.
+\bibitem{cv} G.~Curci and G.~Veneziano, \emph{Supersymmetry and the lattice: a reconciliation?}, Nucl.\ Phys.\ B \textbf{292} (1987) 555.
+\end{thebibliography}
+\end{document}

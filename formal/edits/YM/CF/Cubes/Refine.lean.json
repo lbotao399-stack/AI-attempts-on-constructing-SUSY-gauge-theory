@@ -1,0 +1,3 @@
+{"upstream": "a8a2cfd73777b6e50c1d54c18734b07b7c5bd1d91fbb53011517f824fc858fc8", "result": "da6cbc9e3d13223efa7e4212f6b038a37d66bc6db47b8457ca328c25cb0ba2db", "edits": [[68, 65, 65, "by\n  unfold turn; rw [aux_mul,"],
+ [68, 72, 75, "]"],
+ [69, 93, 101, "aux_one"]]}
