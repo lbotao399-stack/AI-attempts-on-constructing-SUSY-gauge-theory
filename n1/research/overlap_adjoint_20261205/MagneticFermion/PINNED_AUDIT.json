@@ -1,0 +1,113 @@
+{
+  "input": "e2ca93fa6260d0a4f10d4a8a58a898a9644dbbbf",
+  "modules": {
+    "FermionDraw": {
+      "log": "3f9fedcd129e23334290c10adb7d0b1620395317b035c388b1fa719946df52ba",
+      "reports": 21,
+      "sha256": "170abdc1f37ca6828130b98f18aacca7de035a1f33cc0bdb4110ca4d6529d1b2",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionDraw.lean"
+    },
+    "FermionEstimates": {
+      "log": "f555ca990980bffdcbc4e5b1448d5555afa1a56245531572a2740abb4badc23f",
+      "reports": 20,
+      "sha256": "60ae631e43c8df8a64f95a9be9f1370596ed5d16badb23d4eff9e52700bbcaec",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionEstimates.lean"
+    },
+    "FermionExterior": {
+      "log": "211233316320e797a2bc1111d0b8dd3e028c2a01763407b36fa20d77c3a14566",
+      "reports": 55,
+      "sha256": "21620c29a1bb29ec804e0c6f22eeb32b076a1d4cfacb4b9afd1f31cf2a0bc36d",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionExterior.lean"
+    },
+    "FermionGraph": {
+      "log": "bf910dfce8edcf0621cb84b934520df319231f3d8047acdc4668f78e06a6240c",
+      "reports": 42,
+      "sha256": "003f6cc3c4cf63974baa52bf8324eb7f2a1ce4a6bf32959bb27f64a6f62db670",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionGraph.lean"
+    },
+    "FermionIntegrated": {
+      "log": "978ba760278692d8d364efebd93b314aa37d74dd056141adf0b861e7bd88018c",
+      "reports": 38,
+      "sha256": "5324290908532eab71aa0e80b1614235dd84b398e992d397ac27bf77159dcad2",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionIntegrated.lean"
+    },
+    "FermionNoise": {
+      "log": "c964372a1eb1da72617f69a6c3e8772d9f982eebb2d4e47674bd797b92c1f822",
+      "reports": 13,
+      "sha256": "1ac7f8e2d239c1a166a7a6d83220640e5591254d48c3215e7e26d11bda7a5e84",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionNoise.lean"
+    },
+    "FermionRecovery": {
+      "log": "38c299bf419f2ecfb0e4357fe9b94654f37ce6005eb04cd6e60aba40a277a060",
+      "reports": 9,
+      "sha256": "a9084ea03774c2d0099227520031d044454bbbf719a790ae6a61be87a75488bf",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionRecovery.lean"
+    },
+    "FermionSector": {
+      "log": "b2900f8e5e0fe948a55728585d342d918a21230b6816c445b8f5f43ce4759168",
+      "reports": 1,
+      "sha256": "668b75eb5fbc0abbca332762f9ab5fb664f69e834a590cc207ec9212a105c1b0",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionSector.lean"
+    },
+    "FermionSmooth": {
+      "log": "76d72655ecf0bb3bfed14ee44a11c12dcc66e7bc773267c425c11a8dfa9b428b",
+      "reports": 12,
+      "sha256": "fbe262e2bd90dcba47c80de0c62b4aa20145b3f0654387305ce164c775a17b08",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionSmooth.lean"
+    },
+    "FermionTransfer": {
+      "log": "b6f4b205779a8f9e1992d38dc3718a49491895b3dd5a86318bd84b170dfb8501",
+      "reports": 49,
+      "sha256": "77fcd74c1e06ecccd2776f23a57bee1f6d072736e3a564603e16dc5628cc7410",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionTransfer.lean"
+    },
+    "FermionWords": {
+      "log": "524f3d78f06b88985fe7e5016ea3cfda4c4682d6b7c499f8ad6df75558083948",
+      "reports": 27,
+      "sha256": "ce5c53d2e2d6ad8e55f23b60ac74094f8cd65a590a22b682e995c417606d0aaa",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticFermion/FermionWords.lean"
+    },
+    "XuGap.OriginalNativeBondCoordinateMeas944": {
+      "log": "6381c742a06c25ef47b7dc2f2a3ca93169cf9c41d7744877db087cfa453a3690",
+      "reports": 2,
+      "sha256": "4ff74c53e0e3e9c081a3f1341e5349f34c4a1c67d6274b32e8ef3fd4d5f4724d",
+      "source": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondCoordinateMeas944.lean"
+    },
+    "XuGap.OriginalNativeBondNoise944": {
+      "log": "780b075a77c2e31d2c962453fef22a546f7f818a13bf56ecdd79e29f70db4ff0",
+      "reports": 6,
+      "sha256": "2b27059838c17f5112c4caf20f25ba7f9a9d5bd5075f4ebbaec6d7bc85ac5a93",
+      "source": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondNoise944.lean"
+    },
+    "XuGap.OriginalNativeBondTagsMass944": {
+      "log": "5c69da0c343c2dfd4d1e2817cc5babb49d12ce55569e9a5ac28551d436dd5ca2",
+      "reports": 3,
+      "sha256": "8743372d210c72038836b7e65d5a9a388733e67c05b8290cf45400c5ee0a7645",
+      "source": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondTagsMass944.lean"
+    },
+    "XuGap.OriginalNativeBondTagsMeas944": {
+      "log": "62c55aeb1dc67ed78bec5a4328c90e0ff3a726bb8397f9022d53a30b36d6aa3c",
+      "reports": 1,
+      "sha256": "ddf923dfe88cbaa068027d1cb78c5db6883a3c9c58e50dd818b8119499db2127",
+      "source": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondTagsMeas944.lean"
+    },
+    "XuGap.OriginalNativeEligibleTags944": {
+      "log": "659767e9bf06efd63a54a7c9fddd156178c3bcf4e58737f3abb40e315612a666",
+      "reports": 5,
+      "sha256": "1ff67fca04280af7ab7b69f8c0e56cb15f0434179e4dbb919ce64096177058ef",
+      "source": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeEligibleTags944.lean"
+    }
+  },
+  "parent": {
+    "audit": "e31c676d1e628d4a371dd16dca680917fc250e01204bed3b9cf488d360116c2e",
+    "driver": "3abf17a97266a57817ecd1169d6e77387d4a44a144000d7a316c20cc17165001",
+    "inputs": "44e9a860e654c9e5c0653f659c3aa63bd3bb8cf10a097e3940a117250c93d45d",
+    "joint": "93c8661e3f3c77f45ed5df8538a36fcb769781df4094649b8fddb486993fed3e",
+    "limit_audit": "79f587b49df8f700bc8404b329eb04947897d0393e2256bf65b202215309237c",
+    "manifest": "187d0e7cbe83d2d04868deac8a85eee71c912390bb2657b72540cb3374c757ac",
+    "modules": 130,
+    "reports": 675,
+    "revision": "bce718c60d71b846f010c6109ba862bd52e1c756",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}
