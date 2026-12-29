@@ -1,0 +1,5 @@
+N6 r 1 dims [0, 1, 1, 0] delta rank [0, 1, 1, 0]
+N6 r 2 dims [1, 3, 2, 0] delta rank [1, 2, 0, 0]
+PASS nonzero P2, independent K/deltaP2/R, exact shell correction and raw commutator cancellation
+Scope: finite algebra/rank only; actual shell source and exact Hom required
+EXIT 0

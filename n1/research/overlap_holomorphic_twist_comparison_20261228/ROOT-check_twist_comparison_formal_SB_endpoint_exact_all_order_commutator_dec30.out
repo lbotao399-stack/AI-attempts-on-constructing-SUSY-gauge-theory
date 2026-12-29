@@ -1,0 +1,18 @@
+PA/B/C sizes [12, 24, 9] SC 12
+delta ranks (2, [[Fraction(1, 1), Fraction(0, 1), Fraction(1, 2), Fraction(-1, 12)], [Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(-1, 6)]])
+d PC 24
+scalar incoming size 6 delta size 36
+PASS primitive/raising
+m1(S,B) = -2/3 PC in g/(32pi²); Leibniz PASS
+sizes m1SC,Q1P,resid 36 0 36
+m1SC/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+Q1P/dr (1, [[Fraction(1, 1), Fraction(0, 1)]])
+R/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+PASS corrected BS
+K/delta-r, Q1K 45 (1, [[Fraction(1, 1), Fraction(-1, 6)]])
+PASS K
+L delta/K (1, [[Fraction(1, 1), Fraction(-2, 1)]])
+q1 L/R (1, [[Fraction(1, 1), Fraction(-1, 3)]])
+PASS formal exact endpoint comm(S,B) = (2/3)t K - (1/18)t^2 R after edge/color truncation
+Scope: literal formal primary polynomial, not actual physical absolute commutator
+EXIT 0

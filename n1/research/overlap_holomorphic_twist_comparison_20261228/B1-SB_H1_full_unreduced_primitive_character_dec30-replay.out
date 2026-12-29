@@ -1,0 +1,13 @@
+candidate 13 1 (('lam', 5),) multiplicity 0
+candidate 13 2 (('lam', 0), ('barF', 3)) multiplicity 0
+candidate 13 2 (('lam', 1), ('barF', 2)) multiplicity 1
+candidate 13 2 (('lam', 2), ('barF', 1)) multiplicity 0
+candidate 13 2 (('lam', 3), ('barF', 0)) multiplicity 0
+candidate 13 3 (('lam', 0), ('barF', 0), ('barF', 1)) multiplicity 1
+candidate 13 3 (('lam', 1), ('barF', 0), ('barF', 0)) multiplicity 0
+candidate 13 3 (('barlam', 0), ('barlam', 0), ('barlam', 2)) multiplicity 0
+candidate 13 3 (('barlam', 0), ('barlam', 1), ('barlam', 1)) multiplicity 0
+candidate 13 4 (('barlam', 0), ('barlam', 0), ('barlam', 0), ('barF', 0)) multiplicity 0
+PASS 10 candidate input multisets, exactly L and P2; no lower-weight or free q0 paired extra directions on target
+Scope: free full raw EOM invariant character; actual physical multiplicity uses original Symmetry theorem
+EXIT0

@@ -1,0 +1,4 @@
+w2,right2,charge 6 0 2 roster [(6, 2, (('lam', 0), ('lam', 0)), 1), (6, 2, (('barlam', 0), ('barlam', 0)), 1)]
+w2,right2,charge 8 4 0 roster [(8, 2, (('barF', 0), ('barF', 0)), 1)]
+PASS full low physical S/B input sectors exclusively two-field; no odd count or lower nonidentity direction
+EXIT0

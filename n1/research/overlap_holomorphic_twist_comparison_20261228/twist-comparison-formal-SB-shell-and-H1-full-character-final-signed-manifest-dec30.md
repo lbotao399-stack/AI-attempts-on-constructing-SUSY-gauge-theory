@@ -1,0 +1,29 @@
+# Formal SB exact all-order endpoint, actual moving shell receiver and H1 assay signed final manifest
+24 frozen exact files. Independent B1 exact formal edge/color truncation ACCEPT and rational replay; actual moving shell receiver cancellation ACCEPT with independently exact N6 rank; complete unreduced physical primitive and low input character independently replayed and exact Symmetry/Ring source scope ACCEPT; ordinary conditional geometric H1 projected tree criterion, exact ordinary Ward and detector-local same-source Schur reduction ACCEPT; actual separated odd flux/Gram combined relative source itself remains unproved. Full primitive multiplicity supersedes earlier generic moving HPL output concern in the chosen calibrated exact target; prior HPL parity lemma retained for scope/provenance, not a new necessary bound here. All paths under /agent_notes/lattice. Prior universal signed e0cdf912… and primary unclosed signed80671d24… unchanged. No actual absolute raw Q2, J1, full ring or score. Candidate subsequent integrated odd Schur source contract 65924c8… separate author-only, NOT included pending applicability review.
+
+cc4deda3e555bfbea04154aff252f459fa51e5f88de830017c8d0159989f7a94 4191 twist-comparison-formal-SB-endpoint-exact-all-order-Hom-commutator-dec30.md
+3f0fe185fa105573ab8626b8a7f1175aef8b05f186cf2966b6166208b42b2833 1275 check_twist_comparison_formal_SB_endpoint_exact_all_order_commutator_dec30.py
+7ca4de24a78fad76d0797d82c2303f33d48c2b686f54a5269f5fd8a1c6d4253a 178 check_twist_comparison_formal_SB_endpoint_exact_all_order_commutator_dec30.out
+0fe4b207452887303a11f9e6aab1a79adae22eed449d92cf20b337e1b20aab5a 2607 NP-851-formal-SB-exact-all-order-endpoint-commutator-peer-dec30.md
+867db74b229386221362f22f0bd28ab614892e5808ae9531d8df1cb99767c1e7 833 B1-formal-SB-endpoint-all-order-commutator-replay.out
+284cda086eb856fa96d8bb088073f86180222b80d2e62c204819f3f8f0a390af 5515 twist-comparison-actual-SB-endpoint-shell-gauge-raw-receiver-cancellation-dec30.md
+33c8414ebf9877b2ed41852f3cd894e87f887cfce95174bcd89315b57074c647 1504 check_twist_comparison_actual_SB_shell_receiver_N6_primitive_rank_dec30.py
+12c3209ea6045355bbc51667a65bc0a5dbe95b5dfa9d04462d9690ab14afa276 277 check_twist_comparison_actual_SB_shell_receiver_N6_primitive_rank_dec30.out
+9cadc878d13b534d6b219857b3263c1295c7091343b0001b93803051ecbb25b7 932 B1-actual-SB-shell-receiver-N6-primitive-rank-replay.out
+b04145570d6b84586568eb07b593e90b2f9d3e0bebffe25b6bd30e3831148156 7599 twist-comparison-SB-ordinary-first-weak-geometric-H1-tree-structural-test-dec30.md
+3ab3049c9fb19a7c0f285ec838dfc79d8ff4ad3434d989e586dcf833bda9518b 6158 twist-comparison-SB-H1-P2-actual-separated-odd-flux-Gram-assay-dec30.md
+4ca3ff74498d6d133db6018fcf3e92d5b285b0807b1523ecea327040a1d9eda0 7010 NP-851-actual-SB-shell-raw-receiver-and-ordinary-H1-assay-peer-dec30.md
+108b83f31c546b030b83afd93c1ff1e196e20f77a64742fa2dd6f61319a917e1 5134 twist-comparison-SB-H1-P2-canonical-HPL-parity-projection-bound-dec30.md
+d015e9d4ce83cd9e06f70e841874cb15efbda2d5dd0c35a21de3e7ffbe3bdbd4 3487 NP-851-SB-H1-canonical-HPL-parity-reduction-peer-dec30.md
+4b462955b7a6a5a8f3fb8dbdf4feb7f489afb825bb0869fa4babeeb0def5cc48 6305 twist-comparison-SB-H1-full-unreduced-primitive-multiplicity-and-actual-binding-dec30.md
+5062ca7d0122acaeae8c477591e1fe3cc1cc2b04b97eb706ab0e13878776c33b 2079 check_twist_comparison_SB_H1_full_unreduced_primitive_character_dec30.py
+c5e2d7b3f40c6abc97b8886f5d47c268cc653580ff09fdb0d4244ca4e7c1b8e3 873 check_twist_comparison_SB_H1_full_unreduced_primitive_character_dec30.out
+c23481a23948d12710a62215b2fc8c0b24551d5c2d4ba6019529c801eca77034 1977 check_twist_comparison_SB_H1_full_low_input_character_dec30.py
+2a18d281ad475675a379105ce5cf904e8975b76c44dc15b8a10b71196842bd0e 295 check_twist_comparison_SB_H1_full_low_input_character_dec30.out
+8af649d588340a2b79d93eb7f997b804a822f5947340260014be5e268198a090 873 B1-SB_H1_full_unreduced_primitive_character_dec30-replay.out
+192e04e70d61c8ef65712e62ad6e0b585bf465b991ddd02ddb15c88d36f9e2c9 295 B1-SB_H1_full_low_input_character_dec30-replay.out
+487087af43be94c95771821db4898f48879c41c1da28e6d29c989e90cdb3fc0a 5726 twist-comparison-SB-H1-ordinary-opposite-total-classical-tree-Ward-dec30.md
+be450f660079390cb79fbbee387938296c6aa51df3a25da9d1b2c6f56a7321ee 7444 twist-comparison-SB-H1-P2-detector-local-double-hit-exact-Schur-source-dec30.md
+f1e8868ae0a40b78b9148f4be28c8f06f59297a181fc393b6bfd970df5577c48 7467 NP-851-SB-H1-full-physical-character-and-ordinary-tree-Ward-peer-dec30.md
+
+Dependencies: original primary LLC main.tex immutable blob03cf6561b8a6c42e03b77ed6a5c686c1da0d7363; benchmark5efc073256b8145e04c9b20efb249fec2d7a06be4465d45b8d0f757b307506f8; hnorma699bbad01c420fcb09ead1e21937cab2f3b4f0b7c85f7954040d814598a39eb; original Symmetry3d37f7dc1b91786a7556e9a66f32785911267f97; Ring4629843c811d36c8e112872260f01e1b62331204; prior actual shell K source exact on f84f789f69d6bbb3b4b7688f563df64771eb4063. Original physical fixed-order analytic contracts remain conditional, no score.
