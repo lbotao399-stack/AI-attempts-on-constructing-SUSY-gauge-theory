@@ -1,0 +1,196 @@
+from collections import defaultdict
+from itertools import product
+from fractions import Fraction as F
+from math import comb, factorial
+# even tuple sorted labels (a,b,color), odd tuple sorted labels, coefficients
+colors=tuple(range(3))
+def eps(a,b,c):
+ if len({a,b,c})<3:return 0
+ t=(a,b,c);return (-1)**sum(t[i]>t[j] for i in range(3) for j in range(i+1,3))
+def clean(d):return {k:v for k,v in d.items() if v}
+def add(*L):
+ d=defaultdict(F)
+ for w in L:
+  for k,v in w.items():d[k]+=v
+ return clean(d)
+def sc(w,c):return clean({k:v*c for k,v in w.items()})
+def mono(e=(),o=(),c=1):
+ if len(set(o))!=len(o):return {}
+ return { (tuple(sorted(e)),tuple(sorted(o))):F(c)*(-1)**sum(a>b for i,a in enumerate(o) for b in o[i+1:])}
+def mul(a,b):return add(*(mono(e+f,o+p,v*w) for (e,o),v in a.items() for(f,p),w in b.items()))
+def dot(U,V,evenV=False):
+ return add(*(mono(e=(V+(a,),) if evenV else (),o=(U+(a,),) if evenV else (U+(a,),V+(a,))) for a in colors))
+def tri(U,V,B):
+ return add(*(mono(e=(B+(c,),),o=(U+(a,),V+(b,)),c=eps(a,b,c)) for a,b,c in product(colors,repeat=3)))
+x=(1,0);y=(0,1);u=(2,0);z=(1,1);v=(0,2);zero=(0,0)
+S=dot(x,y);C=add(dot(x,y,True),sc(dot(y,x,True),-1));SC=mul(S,C)
+PA=add(tri(x,x,v),sc(tri(x,y,z),-2),tri(y,y,u))
+PB=add(tri(x,v,x),sc(tri(x,z,y),-1),sc(tri(y,z,x),-1),tri(y,u,y))
+PC=add(tri(u,v,zero),sc(tri(z,z,zero),-1))
+def split(A):
+ for i in range(A[0]+1):
+  for j in range(A[1]+1):
+   if i+j:yield (i,j),(A[0]-i,A[1]-j),comb(A[0],i)*comb(A[1],j)
+def dg(t,odd):
+ A=t[:2];a=t[2];terms=[]
+ for B,C,k in split(A):
+  if odd and C==zero:continue
+  for i,j in product(colors,repeat=2):
+   coef=F(k*eps(a,i,j),2 if odd else 1)
+   if coef: terms.append(mono(e=() if odd else (C+(j,),),o=(B+(i,),C+(j,)) if odd else (B+(i,),),c=coef))
+ return add(*terms)
+def delta(P):
+ terms=[]
+ for(e,o),v in P.items():
+  for k,t in enumerate(e):terms.append(sc(mul(mono(e=e[:k]+e[k+1:]),mul(dg(t,False),mono(o=o))),v))
+  for k,t in enumerate(o):terms.append(sc(mul(mono(e=e,o=o[:k]),mul(dg(t,True),mono(o=o[k+1:]))),v*(-1)**k))
+ return add(*terms)
+def solve(cols,b):
+ keys=sorted(set(b).union(*(set(c) for c in cols)))
+ rows=[[c.get(k,0) for c in cols]+[b.get(k,0)] for k in keys]
+ n=len(cols);p=0
+ for j in range(n):
+  i=next((i for i in range(p,len(rows)) if rows[i][j]),None)
+  if i is None:continue
+  rows[p],rows[i]=rows[i],rows[p];a=rows[p][j];rows[p]=[F(x,a) for x in rows[p]]
+  for i in range(len(rows)):
+   if i!=p and rows[i][j]:
+    a=rows[i][j];rows[i]=[v-a*w for v,w in zip(rows[i],rows[p])]
+  p+=1
+ assert all(any(row[:-1]) or not row[-1] for row in rows)
+ return p,rows[:p]
+print("PA/B/C sizes",list(map(len,[PA,PB,PC])),"SC",len(SC))
+print("delta ranks",solve([delta(P) for P in [PA,PB,PC]],SC))
+print("d PC",len(delta(PC)))
+# ordinary scalar incoming r2,h0,j6.
+r=add(dot((3,0),(0,3)),sc(dot((2,1),(1,2)),-3))
+dr=delta(r)
+print("scalar incoming size",len(r),"delta size",len(dr))
+assert dr
+# check scalar raising on r2/h0 and each P via raising of derivative indices.
+def raise_(w):
+ arr=[]
+ for(e,o),v in w.items():
+  for k,t in enumerate(e):
+   if t[1]:
+    a=(t[0]+1,t[1]-1,t[2])
+    arr.append(mono(e[:k]+(a,)+e[k+1:],o,v*t[1]))
+  for k,t in enumerate(o):
+   if t[1]:
+    a=(t[0]+1,t[1]-1,t[2])
+    arr.append(mono(e,o[:k]+(a,)+o[k+1:],v*t[1]))
+ return add(*arr)
+assert all(not raise_(P) for P in [PA,PB,PC,r,SC])
+print("PASS primitive/raising")
+# first-positive pure BF shifted kernels with common normalization.
+def plus(a,b):return tuple(x+y for x,y in zip(a,b))
+def sumA(a):return sum(a)
+def simp(i,j,u=0,v=0):
+ z=F(0)
+ for a in range(u+1):
+  for b in range(v+1):
+   m=i+a;n=j+b
+   z+=(-1)**(a+b)*comb(u,a)*comb(v,b)*F(factorial(m)*factorial(n),factorial(m+n+2))
+ return z
+def splall(A):
+ for i in range(A[0]+1):
+  for j in range(A[1]+1):
+   yield (i,j),(A[0]-i,A[1]-j),comb(A[0],i)*comb(A[1],j)
+def q1mixed(P):
+ # output normalized by g²/(32π²); one b and one c spoke.
+ terms=[]
+ for (ev,od),v in P.items():
+  for a,A in enumerate(ev):
+   for b,B in enumerate(od):
+    ac,bc=A[2],B[2]
+    e=ev[:a]+ev[a+1:];o=od[:b]+od[b+1:]
+    sg=(-1)**b
+    for d,f in product(colors,repeat=2):
+     col=int(ac==bc and d==f)-int(ac==f and d==bc)
+     if not col:continue
+     for AD,AE,k in splall(A[:2]):
+      for BD,BE,l in splall(B[:2]):
+       # z1=(1-r1)p_D+r2 p_E; z2=r1 p_D+(1-r2)p_E
+       m=simp(sumA(BD),sumA(AE),sumA(AD),sumA(BE))
+       D=plus(AD,BD);E=plus(AE,BE)
+       for i,j,zsg in [(x,y,1),(y,x,-1)]:
+        terms.append(mono(e=e,o=(plus(D,i)+(d,),plus(E,j)+(f,))+o,
+                          c=-sg*col*v*k*l*m*zsg))
+ return add(*terms)
+def m1Sb(Bfield):
+ # output normalized by g/(32π²), S first, b-containing Bfield second.
+ terms=[]
+ for (ev,od),v in S.items():
+  assert not ev
+  for a,A in enumerate(od):
+   Y=od[1-a]
+   for (e2,o2),w in Bfield.items():
+    for b,B in enumerate(e2):
+     e=e2[:b]+e2[b+1:]
+     for d in colors:
+      col=eps(d,A[2],B[2])
+      if not col:continue
+      for AX,AY,k in splall(A[:2]):
+       for BX,BY,l in splall(B[:2]):
+        # z1=r1 p_X-r2 p_Y; z2=(1-r1)p_X+r2 p_Y
+        m=simp(sumA(AX),sumA(AY)+sumA(BY),sumA(BX),0)
+        sg=(-1)**(a+sumA(AY))
+        X=plus(AX,BX);Y0=plus(Y[:2],plus(AY,BY))
+        for i,j,zsg in [(x,y,1),(y,x,-1)]:
+         terms.append(mono(e=e,o=(plus(X,i)+(d,),plus(Y0,j)+(Y[2],))+o2,
+                           c=-sg*col*v*w*k*l*m*zsg))
+ return add(*terms)
+B=add(*(mono(e=(zero+(a,),zero+(a,))) for a in colors))
+M=m1Sb(B)
+assert M==sc(PC,-F(2,3))
+# Check exact one-loop Leibniz identity, independent shifted kernels.
+qbs=q1mixed(mul(S,B))
+assert qbs==delta(M)
+assert add(sc(SC,-2),qbs,sc(delta(M),-1))==sc(SC,-2)
+print("m1(S,B) = -2/3 PC in g/(32pi²); Leibniz PASS")
+P=add(sc(PA,-F(1,12)),sc(PB,-F(1,6)))
+assert delta(P)==SC
+MC=m1Sb(C);QP=q1mixed(P)
+R=add(MC,QP)
+print("sizes m1SC,Q1P,resid",len(MC),len(QP),len(R))
+print("m1SC/dr",solve([dr],MC))
+print("Q1P/dr",solve([dr],QP))
+print("R/dr",solve([dr],R))
+assert not delta(R)
+print("PASS corrected BS")
+K=add(PC,sc(PA,-F(1,2)),PB)
+assert not delta(K)
+QK=q1mixed(K)
+print("K/delta-r, Q1K",len(K),solve([dr],QK))
+assert not delta(QK)
+print("PASS K")
+
+L=add(dot(u,v,True),sc(dot(z,z,True),-2),dot(v,u,True))
+print("L delta/K",solve([K],delta(L))); print("q1 L/R",solve([r],q1mixed(L)))
+assert not raise_(L)
+
+
+M1=add(tri(x,x,y),sc(tri(x,y,x),-1));M2=add(tri(x,y,y),sc(tri(y,y,x),-1))
+N1=add(tri(x,z,zero),sc(tri(y,u,zero),-1));N2=add(tri(x,v,zero),sc(tri(y,z,zero),-1))
+def d(P,ix):
+ arr=[]
+ for (e,o),v in P.items():
+  for k,t in enumerate(e):
+   a=list(t);a[ix]+=1;arr.append(mono(e[:k]+(tuple(a),)+e[k+1:],o,v))
+  for k,t in enumerate(o):
+   a=list(t);a[ix]+=1;arr.append(mono(e,o[:k]+(tuple(a),)+o[k+1:],v))
+ return add(*arr)
+def div(A,B):return add(d(A,1),sc(d(B,0),-1))
+assert div(M1,M2)==add(PA,sc(PB,-1))
+assert div(N1,N2)==add(sc(PB,-1),sc(PC,-2))
+for label,v in [('QA',q1mixed(PA)),('QB',q1mixed(PB)),('QC',q1mixed(PC)),('divQM',div(q1mixed(M1),q1mixed(M2))),('divQN',div(q1mixed(N1),q1mixed(N2)))]:print(label,solve([dr],v))
+assert div(q1mixed(M1),q1mixed(M2))==q1mixed(div(M1,M2))
+assert div(q1mixed(N1),q1mixed(N2))==q1mixed(div(N1,N2))
+print('PASS formal lower vector total derivative target')
+
+ka=next(iter(mono(o=((0,1,0),(0,1,1),(3,0,2)))))
+kb=next(iter(mono(o=((0,1,0),(0,2,1),(2,0,2)))))
+kc=next(iter(mono(o=((0,1,0),(0,2,1),(3,0,2)))))
+assert [q1mixed(M1).get(ka,F(0)),q1mixed(M2).get(kb,F(0)),q1mixed(N1).get(ka,F(0)),q1mixed(N2).get(kb,F(0)),q1mixed(PC).get(kc,F(0))]==[F(0),F(1,2),-F(1,3),F(1,6),F(1,6)]
+assert dr.get(kc)==-3
+print('PASS exact selected lower monitor targets 0,1/2,-1/3,1/6,PC=1/6')
