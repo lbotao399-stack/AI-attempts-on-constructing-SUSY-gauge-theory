@@ -24154,3 +24154,35 @@ The existing independent review covers the earlier auxiliary
 kernel only. No score change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · One local magnetic pair and the sector projector
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and replay.
+Task overlap-adjoint-20261205, C16–C17 and XuGap U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bce718c60d71b846f010c6109ba862bd52e1c756)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d7d37e67d26fca80e5a6376e4751944a94a7ece4).
+
+[Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_local_dec29.md).
+The mesh is chosen before the delay. The error at every finite
+truncation is at most $m^{-8}/4$. For the exact forward densities
+every intermediate signed error vanishes. One marked integral
+equality then suffices on the patch. Dividing by the vacuum and
+both physical test integrals cancels the explicit $m^{-8}$.
+
+At most $\dim_{\mathbb C} E+1$ rotation and variation tests
+recover the scalar without a bound on the contact coefficient.
+[The sector theorem](n1/research/overlap_adjoint_20261205/MagneticLocal/LocalGap.lean)
+takes the cutoff before the period. It gives a common positive
+threshold for the vacuum projector and invariant mass under the
+interacting, comparison and continuum inputs. The recurrent
+stationary expansions, equality of the two patch readings,
+physical Ward comparisons and continuum field construction remain
+open. The lower bound on the scalar is not a value of the gap.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticLocal/README.md)
+rebuilt 16 modules and 50 reports at trust zero over the pinned
+114 modules and 625 reports. Both source traversals and the joint
+import passed. The earlier review on #1491 concerns the auxiliary
+kernel. No separate review of this extension or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
