@@ -1,0 +1,66 @@
+{
+  "scope": "Original pre-average actual path sorting, exact native read, gauge-aligned response and actual local physical radius receivers. Full all-depth physical \u03b7 bound and actual generated support remain. No native monolithic norm wrapper or grade.",
+  "modules": [
+    {
+      "module": "XuGap.ActualStationaryOrderedCompareSource948",
+      "source": "XuGap/ActualStationaryOrderedCompareSource948.lean",
+      "sha256": "cdd7939a2ed9dd2988a7e2266ac173f16028b69c0aa75faaea24206a7b4bc550",
+      "report": "replay_logs/root-ActualStationaryOrderedCompareSource948.log",
+      "report_sha256": "59a722e22f8c1e8558f08cfbed785f48f75626f6b23ffac19b72264effaec24c",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryNativeCompareRead948",
+      "source": "XuGap/ActualStationaryNativeCompareRead948.lean",
+      "sha256": "9a1e8f2e117762f6a73abdf896fb73dbaef0d2131c9fae8e56bba193948e92e7",
+      "report": "replay_logs/root-ActualStationaryNativeCompareRead948.log",
+      "report_sha256": "b89034a83d946e64d16df5f7551d86098ccb7edbb6ea4221e747ee95f2dec889",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryGaugePathVariation948",
+      "source": "XuGap/ActualStationaryGaugePathVariation948.lean",
+      "sha256": "55303ac427730bdf52877e05092286b735e0c63eeaaad5371a70a343579777dd",
+      "report": "replay_logs/root-ActualStationaryGaugePathVariation948.log",
+      "report_sha256": "798574d0d3a3ffdd12ba7190b580f33ad7503356404589de3e24f867e1eff05b",
+      "ordinary_reports": 4
+    },
+    {
+      "module": "XuGap.ActualStationaryResponseProduct948",
+      "source": "XuGap/ActualStationaryResponseProduct948.lean",
+      "sha256": "23736190883395206bde54c3baee8136d9e86b0241ca3bbeca6a991bd3a2d9e8",
+      "report": "replay_logs/root-ActualStationaryResponseProduct948.log",
+      "report_sha256": "17ec6af4e88d36420c01be3f41eb10aa50430b2498f0f4c1c2e3aeadd2523fe5",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryResponsePolynomial948",
+      "source": "XuGap/ActualStationaryResponsePolynomial948.lean",
+      "sha256": "29adc78566fab9f4eb47c6f0c4d4eccaa9e1990268781a1534c59f921144af11",
+      "report": "replay_logs/root-ActualStationaryResponsePolynomial948.log",
+      "report_sha256": "e718d0ab9776414717543d35541051a28ae17683f1380aca1a7fbd14ad078048",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryRecursivePlateauRadius948",
+      "source": "XuGap/ActualStationaryRecursivePlateauRadius948.lean",
+      "sha256": "d0afbfb036ebbfdf272cdd99676231bb04cfe265fb6faca80c884dbb7a298438",
+      "report": "replay_logs/root-ActualStationaryRecursivePlateauRadius948.log",
+      "report_sha256": "dad3edcba8f356d1c8033bddcab2fec28d7af92aa2204d5d0ce439d6c1035df2",
+      "ordinary_reports": 2
+    }
+  ],
+  "ordinary_reports": 13,
+  "notes": [
+    {
+      "name": "U03_actual_complete_ordered_comparison_and_plateau_radius.md",
+      "sha256": "13cec90796c9bcb226975edc90c1384796f2dd21606b1858ae2a5e6b553ed85f"
+    },
+    {
+      "name": "U03_U10_actual_aligned_response_rate_scope.md",
+      "sha256": "f15d6440d6e35dcc5bf32e3b9f276561eb4cdd72e5255f37bd71b590cb933797",
+      "exported_sha256": "ad386185b5de406b6e8387cbe00769f45d3c7b058a121168866b0b005407d3fe",
+      "export_note": "Only temporary path prefixes removed; mathematical text unchanged."
+    }
+  ]
+}

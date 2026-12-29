@@ -1,0 +1,8 @@
+'XuGap.EnergyPair.Sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.Sampled.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.pair_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.sample_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.sample_together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.spaced_family' depends on axioms: [propext, Classical.choice, Quot.sound]

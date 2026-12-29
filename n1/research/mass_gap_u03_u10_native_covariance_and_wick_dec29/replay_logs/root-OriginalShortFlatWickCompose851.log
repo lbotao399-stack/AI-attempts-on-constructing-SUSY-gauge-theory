@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalShortComposeMatching851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortWickTransferMatching851' depends on axioms: [propext, Classical.choice, Quot.sound]

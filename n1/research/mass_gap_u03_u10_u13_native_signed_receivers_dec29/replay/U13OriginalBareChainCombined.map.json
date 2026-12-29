@@ -1,0 +1,235 @@
+{
+  "imports": [
+    "U13OriginalSeriesCapsCombined",
+    "U13OriginalMarkedLimitCombined",
+    "U13OriginalTwistDensityCombined"
+  ],
+  "modules": [
+    {
+      "name": "BareDegree",
+      "sha256": "9160fc50cab18dab6ba924a5590dc44eb7a7337714dcb40977783067ff9de612",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 5,
+      "end_line": 57
+    },
+    {
+      "name": "BareProject",
+      "sha256": "40ca5b233604f9d5a1b8e4b14f132367a0f8d090c72d5c6ef55257a8d1210c92",
+      "folder": "MagneticSource",
+      "reports": 3,
+      "start_line": 58,
+      "end_line": 113
+    },
+    {
+      "name": "BareDet",
+      "sha256": "0a5092d0f532951ea926e8edb9f74b14eaeab5e752816e815850522e025dbfae",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 114,
+      "end_line": 184
+    },
+    {
+      "name": "BareOrder",
+      "sha256": "e3b5234c70470d09d1edf852a5c9400a975d6a524a8d855439e35148dbfd01b0",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 185,
+      "end_line": 266
+    },
+    {
+      "name": "BareBasis",
+      "sha256": "626462cd88acb0821cfa3a31a6f8cd5061c9a37407074beefc27029ef80d9111",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 267,
+      "end_line": 353
+    },
+    {
+      "name": "BareSlot",
+      "sha256": "5c1f10b35aa0d60af7abfa21e120f57d4357811e9223683b3dc55f3d35856ed0",
+      "folder": "MagneticSource",
+      "reports": 6,
+      "start_line": 354,
+      "end_line": 433
+    },
+    {
+      "name": "BareMass",
+      "sha256": "37ae9f274d4dd30e4ba25c89a6546b1fa90de48be5ef1d75818fbd2f41c5fdf7",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 434,
+      "end_line": 503
+    },
+    {
+      "name": "BareWeights",
+      "sha256": "afad24dde29f8829723de601cb60d035fb7c5c3cd78a7ad1cfe5ea5b6050cd57",
+      "folder": "MagneticSource",
+      "reports": 3,
+      "start_line": 504,
+      "end_line": 574
+    },
+    {
+      "name": "BareKernel",
+      "sha256": "84294bab5b318111f1835048eaf1aa730a0df92d252d70007c1de95dad016f8f",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 575,
+      "end_line": 653
+    },
+    {
+      "name": "BareSector",
+      "sha256": "0a9ea420d4b6dd009d76256597f98912ae84bb2b1d97a0c70bb7c279bd6c8bf7",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 654,
+      "end_line": 732
+    },
+    {
+      "name": "BareSeries",
+      "sha256": "df1f69c020e5c0bcb0ce90a59608c12e28ad36681b052da79d8c8a404a3f120e",
+      "folder": "MagneticSource",
+      "reports": 6,
+      "start_line": 733,
+      "end_line": 820
+    },
+    {
+      "name": "BareSpin",
+      "sha256": "0fa5c9741f4cf18d68d84330973d966d6d08e2fc8e2101deb65655e247213b8c",
+      "folder": "MagneticSource",
+      "reports": 6,
+      "start_line": 821,
+      "end_line": 906
+    },
+    {
+      "name": "BareWilson",
+      "sha256": "339d19ad14832dec7a889e8f0279cc7cf8b54ea1899f985f584da066c8aa7afb",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 907,
+      "end_line": 982
+    },
+    {
+      "name": "BareOccupation",
+      "sha256": "c27e136c2dc6975d5879f2c7ba02d429c88b1de0e7de177e1db1d689c4a1e20c",
+      "folder": "MagneticSource",
+      "reports": 6,
+      "start_line": 983,
+      "end_line": 1061
+    },
+    {
+      "name": "BareContinuity",
+      "sha256": "40be3461398ca293edd9173a3012181d6685cb8f403d8e4a15fe77a456e8f49c",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 1062,
+      "end_line": 1136
+    },
+    {
+      "name": "BareGraph",
+      "sha256": "de7561a9f148acec0af4474ec1ff297e08994d97d14caa2ea81e3f2369c886a5",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 1137,
+      "end_line": 1230
+    },
+    {
+      "name": "BareClosed",
+      "sha256": "d915e30eb2388d35ac46421da974189e4a2c1497ae3d8a764ce7c8abf5552b70",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 1231,
+      "end_line": 1316
+    },
+    {
+      "name": "BareBorel",
+      "sha256": "8a381e7f1af4a49bfa07171735481f2836e08f057b64d5a0aa6f5340188351fd",
+      "folder": "MagneticSource",
+      "reports": 2,
+      "start_line": 1317,
+      "end_line": 1388
+    },
+    {
+      "name": "BareLinks",
+      "sha256": "c110ed3194e8a81f835aaf64da6fdd6cf7bbcced72bec7212739a87308bf2c99",
+      "folder": "MagneticSource",
+      "reports": 6,
+      "start_line": 1389,
+      "end_line": 1468
+    },
+    {
+      "name": "BareMatrix",
+      "sha256": "d9496864cb8a51c3c5f55afcbec5ca451a5b4c852eaa91e7ffc9f0ba4b6c0c88",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 1469,
+      "end_line": 1552
+    },
+    {
+      "name": "BareCollar",
+      "sha256": "4d16cb0b1350c7fb98cf501964993c5eb041373caab77d8f4dd55e88f0f24ee5",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 1553,
+      "end_line": 1629
+    },
+    {
+      "name": "BareSquare",
+      "sha256": "8953eee7c895946ed2cc218e8d62ad789afb81bdb85442b6445c32f3aee3f3e3",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 1630,
+      "end_line": 1709
+    },
+    {
+      "name": "BareGauge",
+      "sha256": "a04c9ebf0cad0d1a41c809eed732b9d49969a2000bfbad63a4248790dea3a4e5",
+      "folder": "MagneticSource",
+      "reports": 3,
+      "start_line": 1710,
+      "end_line": 1796
+    },
+    {
+      "name": "BareReadings",
+      "sha256": "7776fe74708a1b25ce06e3561c0c2d0af07711c43db60a4495df2a4693bc8119",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 1797,
+      "end_line": 1882
+    },
+    {
+      "name": "BareParameters",
+      "sha256": "be25baa9aba47f55fca182bbc7da4bd5277095c82937b38104b0f8216eae620c",
+      "folder": "MagneticSource",
+      "reports": 4,
+      "start_line": 1883,
+      "end_line": 1972
+    },
+    {
+      "name": "BareLaw",
+      "sha256": "354e9dbe0fad8c27f2f4bf577b011eccad571e31cdf93503e404e6ecaf1c56aa",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 1973,
+      "end_line": 2064
+    },
+    {
+      "name": "BareBond",
+      "sha256": "a0914c19c9ddf2c553299f586f042e25206a1fcff5ecfb2ab3f3a2083e6c33a9",
+      "folder": "MagneticSource",
+      "reports": 7,
+      "start_line": 2065,
+      "end_line": 2160
+    },
+    {
+      "name": "BareChain",
+      "sha256": "6cbe48170211956a445b2587d79088b7179f15c687ca87af894d4365fe2c4fa4",
+      "folder": "MagneticSource",
+      "reports": 5,
+      "start_line": 2161,
+      "end_line": 2248
+    }
+  ],
+  "expected_reports": 117,
+  "combined_sha256": "17c20db4723908d5c40614aa671d9f215a16f883456b7a1bfdca0d0f7ea795e8"
+}

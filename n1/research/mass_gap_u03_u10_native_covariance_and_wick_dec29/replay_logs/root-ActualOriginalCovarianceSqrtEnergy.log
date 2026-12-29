@@ -1,0 +1,4 @@
+'XuGap.actualCovarianceSqrtSylvester' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCovarianceFrobLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCovarianceFrobRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCovarianceSqrtEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]

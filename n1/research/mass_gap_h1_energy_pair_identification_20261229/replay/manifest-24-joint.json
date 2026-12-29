@@ -1,0 +1,470 @@
+{
+  "head": "870a278aacdf6363d8317ecec298c8d8436c359d",
+  "donor_source_tree": "64842e009d2e15e917b1382bfa2d96f841995282",
+  "all_pinned_donor_hash_checks": 1243,
+  "mismatch": 0,
+  "compiler": "Lean 4.19.0 -j1 -t0 -DwarningAsError=true",
+  "scope": "Incremental exact target replay complete: all 24 local modules incl Application, 209 standard individual reports; sole import EnergyPair.Application joint exact all 209 local declarations standard. 51 matching original donors rebuilt, 122 standard reports. Previously compiled remaining donor oleans reused; not standalone rebuild of all 1243. Scientific conclusion conditional original source premise equivalence, no U1/H1 score.",
+  "local": [
+    {
+      "module": "Application",
+      "source_sha256": "57f34b39c976f9799fc3559def93359325a257e6065b0d4d2ff3472d9939c617",
+      "report_sha256": "08475a3f882404e1b0a5a8e1c7b4e0e7cbb655f6f9960fd8a39366f43f6c3204",
+      "reports": 1
+    },
+    {
+      "module": "Buffer",
+      "source_sha256": "e81f5bbcc2f54b9c6093efd7691f5613a149515bb66e69eacd28b9e660c4fa01",
+      "report_sha256": "53ff1553e23f7c256b53053d303f0efed60aecfc79c71ad8f174dbb608c5d14f",
+      "reports": 17
+    },
+    {
+      "module": "Bumps",
+      "source_sha256": "d6bb81f0486bbcb7e463a51fab0d2d16188d83ec421414bae17cd32e2208e30f",
+      "report_sha256": "198d262feaf9a0e0b5186288b39ff70831d5d31bbc8af7c737619ff250a9b256",
+      "reports": 9
+    },
+    {
+      "module": "Control",
+      "source_sha256": "14d72f653f5986dd5de3ec95060f5498074af6e8d5290bfdd3757987b5c9449a",
+      "report_sha256": "b806d3ef5bfc5386ae7d72ebb0a2eb65fbf9916e54f283867ea8f6fac62c3365",
+      "reports": 8
+    },
+    {
+      "module": "Convergence",
+      "source_sha256": "d2411d0c4c3f414d8cb971ff58b5ff9beed22f4ee971662505542fbc8c4cae28",
+      "report_sha256": "453b5c437fef4adaacd5ccc0dbe9222e5fb30286ec2092db18b3d8541c03995e",
+      "reports": 5
+    },
+    {
+      "module": "Criterion",
+      "source_sha256": "e9432889a6564b5f07d86b0b188d7fed9849bc1c31bc1d11efc73b4f2e88e3cb",
+      "report_sha256": "93bd9b3034eede9891aeff43b921ebf617c70d35a997ddfb443623193a94cf2a",
+      "reports": 4
+    },
+    {
+      "module": "Density",
+      "source_sha256": "305303200681364756b5f7db9cbbd8722e113c9340abd40593d9176e9d031a31",
+      "report_sha256": "7ce6f0ec679488658465115f8dd7cd3b5bedf25cbeb01a06db2bd2e16c67db7c",
+      "reports": 14
+    },
+    {
+      "module": "Experiments",
+      "source_sha256": "87123c2572035f56dbcfacffe164bd6e43a26cdc5b5fddc22f243e67d4197f03",
+      "report_sha256": "b44395e36e019d01b0156374c843c737d39f66113fb5473fd0e7d01a1fa87096",
+      "reports": 12
+    },
+    {
+      "module": "ExplicitTimes",
+      "source_sha256": "1619db53fe436263813204957e976c1d16c0923e1aee4329ea76c86905a88fff",
+      "report_sha256": "750e9b67b57c7d443f16f1bb41f537879fc628b97bea44d0ff84594316de63ea",
+      "reports": 10
+    },
+    {
+      "module": "FiniteWords",
+      "source_sha256": "aaa3d47a0b911f04539937ebf8a79ca50cea9f64b6bfa216797db0baf1cb9f26",
+      "report_sha256": "88f488c42ceb012b25b580bf8184edb552ef9a600c0c5bb4a1f9b7bcc97e538e",
+      "reports": 4
+    },
+    {
+      "module": "Moments",
+      "source_sha256": "d3422a75c881d9dff63ca77d5e872684861676e0fa9ef2d57eeb216f5e4fb454",
+      "report_sha256": "082e2bcd1671f36e3109e59f465f3ffe6e0a22f5d523242ebca69ca9fd8542f9",
+      "reports": 10
+    },
+    {
+      "module": "OrderedSamples",
+      "source_sha256": "e9cd6fa51c92dd86c8b886e116f86af8fde66dafaf50167b32c1d31285c89658",
+      "report_sha256": "fadd3f650d40b04dd3ef769471fe8d96d086233d17def6363029e60c2ca36438",
+      "reports": 12
+    },
+    {
+      "module": "Pair",
+      "source_sha256": "8a7f9e3a2005a8de54c27f2726129219f993bcb5a527e4a0a4b4593c4861a172",
+      "report_sha256": "f7402d102cdec1f405b15df7ad71f08410ee46897e81ac0deaf09c3c01ab19f8",
+      "reports": 10
+    },
+    {
+      "module": "Panel",
+      "source_sha256": "3d1603057fb4ebafc04dd27c61e26a11be23b2f7ccb774120022262399f6c7d1",
+      "report_sha256": "b8c2bef72d789568db2e949452c0bb53adc6e8bcc3259d3ea6c3781603e9e3bb",
+      "reports": 7
+    },
+    {
+      "module": "Physical",
+      "source_sha256": "19146332f5045629f707338e767b142ab73754b8df1a820bd667fb8ade299e28",
+      "report_sha256": "c23b4361ad7ca308a7b1877dc734dbfefcb6d5f15fc13bb39fa881480fab3208",
+      "reports": 8
+    },
+    {
+      "module": "RegulatedSurface",
+      "source_sha256": "f98c9a0729b9885fbdb756d0d8fe223df18bbe1c9fa8eb74f258484ae8d9b792",
+      "report_sha256": "3380d8e767faedc4572edf85ad832b2629f54ad7e3306d41bfce9d13ff7da78a",
+      "reports": 5
+    },
+    {
+      "module": "Remainder",
+      "source_sha256": "da5d415c956b865861ac858340446c2eac4db0a642de99a8684b568d82ad10ef",
+      "report_sha256": "68066415f1e70183826a5ee00b43149469f5c3e1c4155238a50141ec7e803d84",
+      "reports": 13
+    },
+    {
+      "module": "Samples",
+      "source_sha256": "f3d6812ed787f9cad55f18b9ee4cefaca95da3051e2a8daacdf449dd000c85a8",
+      "report_sha256": "360a856252eee19de4acbfca56fdfb54d005299c33f109bedd4e2dee040e5b61",
+      "reports": 8
+    },
+    {
+      "module": "ScalarRegulators",
+      "source_sha256": "587c16012b86d2208b9650fe45efd7283678e055d8c0270cd3bf176608d4e8ff",
+      "report_sha256": "38b01e0586287296175e76ae8e94385ec678b09f5028b2d7cf22d0baee703766",
+      "reports": 6
+    },
+    {
+      "module": "SignedBounds",
+      "source_sha256": "97e69b318e9f1be9d1cec8206ce37ca4f29fe9a419fc8babc02780157fc19475",
+      "report_sha256": "ebe87ad2f74dc4a0a147e6a29edec1e32c21414b33ca1e6fcd74dfdf68c784c7",
+      "reports": 5
+    },
+    {
+      "module": "SignedSurface",
+      "source_sha256": "2b16368c9f6415e1f9c9753bec3c6c8b6e448466797d1a1970705c6387f2b99c",
+      "report_sha256": "935e727fbb658ad5f8e27c0605f157e82927c92eea144f3e80c54fad9391df0c",
+      "reports": 3
+    },
+    {
+      "module": "Surface",
+      "source_sha256": "fd78472ec8e1e5bd8949d2815a8f5005089afc481305025073a0a93ea21eda1c",
+      "report_sha256": "88918275d16812e04c3cc27a4ad9b4ae30ead5e7af868382b1afbbc4a92e7080",
+      "reports": 6
+    },
+    {
+      "module": "TagTables",
+      "source_sha256": "0b868bdc804504f659bceb4a5e483b46e9072d1867501074ca7cc233c9c5ef25",
+      "report_sha256": "2f6866d0ba60c45acf391b7077a2e1768624766ac907d2c68b3ef28d90e0f329",
+      "reports": 19
+    },
+    {
+      "module": "WordGram",
+      "source_sha256": "eddc2f08d4b6a4c1f6a775c496deb2aea24469945cb2884508fcb3e0ba0966b3",
+      "report_sha256": "d6c9c75ab35491ceb26c1e0f04d42e10ab35548e3a78813cd4a13d1b75e15053",
+      "reports": 13
+    }
+  ],
+  "fresh_donors": [
+    {
+      "module": "AmbientCausality",
+      "source_sha256": "03b1e304b9a1e64ceb33845c693d9bb792995772a4324782aec49b236af79d8d",
+      "report_sha256": "8593c3e37e0737f9aa0f1c9bdec18b7ae2c0241edcb99acb2cb6a8f9bd5974dc",
+      "reports": 4
+    },
+    {
+      "module": "AmbientGap",
+      "source_sha256": "d6fd0965f9ebe952c92865a69f6b7e62a9fa871f7fd3406d717415aaf2988d14",
+      "report_sha256": "63a2b88f454ff374bbda9d9b7bcbd927891c02860c930e35f77bc918e9fcdd22",
+      "reports": 1
+    },
+    {
+      "module": "AmbientNet",
+      "source_sha256": "64cca3f10571d0f8860647eb9084bfaa5a5bf4e9aab17ce510ad77c73418fc4b",
+      "report_sha256": "88b7c73a7af5dcb44c08c17cfd7d9e99983f9b4b82a5a7aef35bf63886c99bfb",
+      "reports": 3
+    },
+    {
+      "module": "AmbientSmear",
+      "source_sha256": "7ad6a338aa40f84270d1f48ad2f936d908142afd988e800785b7e274e3174d06",
+      "report_sha256": "250501a9d014c2d3c190d3741c631a980be98feeb02fd5c33e7c71388fd48f6f",
+      "reports": 3
+    },
+    {
+      "module": "AmbientTwist",
+      "source_sha256": "a540ef5f1d9187a20bd16b956be8518cc3c323203d88d8faab8c30ab355db8ab",
+      "report_sha256": "d1cdf7c9d41378bbbc77ec4ae9407ead44edb36e6aae6acf6bfe5f29a2186cb9",
+      "reports": 2
+    },
+    {
+      "module": "BoundedParity",
+      "source_sha256": "13c67ef988d9054318df9ff9e23ad9d7a5f83eb66f9cab9ef6a6e1efdb9d4bc2",
+      "report_sha256": "932b8ca61330eee77c08af16ef1db9fb307581194df80dc3f33037c0dbcd6a31",
+      "reports": 5
+    },
+    {
+      "module": "BufferClock",
+      "source_sha256": "17c391e5d7279d63ac20c2942a498c6df06d81135a0f3ae8a01ca6cb4f6b3968",
+      "report_sha256": "b53012121c1dd0a5d59aa04d712bae910f530203a782813cab5de35b33afc02b",
+      "reports": 2
+    },
+    {
+      "module": "BufferLog",
+      "source_sha256": "7179184393d2447e64108ca6763b2d7b7d5a0cc80d9b8ee157490fae5f091847",
+      "report_sha256": "7d8de9e7efdc1c44d3553ec12fdd709ce8d19dc572ea8d8b4ea2715204118768",
+      "reports": 4
+    },
+    {
+      "module": "BufferPolynomial",
+      "source_sha256": "10f95027ca9e7edf98e627abf19fdad267d0ea1b76ed0359027bbc3f65be5d25",
+      "report_sha256": "b3ac5722a70e94fdf036afeb9e474314edbfee6d333db631ed8c65ab6979ee19",
+      "reports": 4
+    },
+    {
+      "module": "BufferRamp",
+      "source_sha256": "a227fb20ecf93676bdce9a27bf9001cd8fa6091fcaeae9a3dfd0703637ae1191",
+      "report_sha256": "dd20179672ac43923af05cd8842258832900917d84582a7178d651720aad4733",
+      "reports": 4
+    },
+    {
+      "module": "CartesianGap",
+      "source_sha256": "0d5eedc53fca5e9ea14a80a10d2ead428af4d768b5f8c7bc88de7127d5d921b9",
+      "report_sha256": "19e98dc4e1496748874d5d3609e9f38d29511cb2270493637466727b4475c290",
+      "reports": 2
+    },
+    {
+      "module": "ContinuumGap",
+      "source_sha256": "e12965e0a7af653584e82fb3458e8344a40d3ab16433bf18e2696f4c7ddce668",
+      "report_sha256": "bf73d71a55ec0f612675a314fbe058f51e5608a21eda8e2612c091803baf81c1",
+      "reports": 1
+    },
+    {
+      "module": "EuclideanGap",
+      "source_sha256": "4687a63932a6057262af90952050373f96fdc5665949d45b405ec882c1725125",
+      "report_sha256": "0d821d1aa8a2822124007748b7c9779e34c649b5607a95d98697206291d61d0f",
+      "reports": 1
+    },
+    {
+      "module": "EuclideanInsert",
+      "source_sha256": "5a0b6531ba114150823573b3163c5952b6b22c5f573a5281814af9106a989615",
+      "report_sha256": "e3db338c09fa67e371c04a6d40b49cc10d5cf0e55fe227b170cbe5da08095e4f",
+      "reports": 2
+    },
+    {
+      "module": "EuclideanSmear",
+      "source_sha256": "62c5ae2931eaf337b977f341c3023e62e20639a95204d33ab64374c53a6efb32",
+      "report_sha256": "37caf8ddc120750fd40388e2152dbaec2f13cd62623e23b292fb057ea571be8e",
+      "reports": 2
+    },
+    {
+      "module": "EuclideanSpectators",
+      "source_sha256": "272e3733baa03a3ad4aa32a115a46d1e06cd14f1b387f130ad7b3d93388042c5",
+      "report_sha256": "4df2a8958731a88c2e0564e28367a83c864932a549ac792741ab74326729cfaa",
+      "reports": 1
+    },
+    {
+      "module": "EuclideanTotal",
+      "source_sha256": "315967c8bed76ced0fd22976b33c3fc363638ce0f6865bae0f2fec07c1c0c320",
+      "report_sha256": "eda8fe0c3a07bd7d318ade1fd29b7c1463edf092c7d7ffd4bd93e8378197f56d",
+      "reports": 2
+    },
+    {
+      "module": "EuclideanTranslate",
+      "source_sha256": "2d6a7958b053cd24a3bd16212ebee922e8d4d13114870f10f9d8709fd992879f",
+      "report_sha256": "1693167df9bbf2ef7e763a73a1121a7b312eae5b8ccfdfe68d70c6997c821db8",
+      "reports": 2
+    },
+    {
+      "module": "EuclideanWord",
+      "source_sha256": "2b6436934088cc9d464431c9926f277ba8b44c73c7531de9bf573d2c3f88942f",
+      "report_sha256": "68b01bd7e904c66c159c28758436af735690e73cfa88b3f358d0b64701d09c61",
+      "reports": 4
+    },
+    {
+      "module": "ExponentCover",
+      "source_sha256": "50f2d63d068a5939b4399f56b482d2ea5b97615845ca30ee580a63eb574cbd47",
+      "report_sha256": "f5848fd4da9f9022f0005e3c356cd4991cee9c82591a15558cf30d1cb81cfe32",
+      "reports": 2
+    },
+    {
+      "module": "ExteriorGap",
+      "source_sha256": "aa071c819f1ef7d56cb69c37471f379e789b4d34c745d3513fdb7e802cd2aa9b",
+      "report_sha256": "4931a5b1f1a35c7bbfa084f011027975b375e8ef3c92a61e4fce051bc045aec8",
+      "reports": 2
+    },
+    {
+      "module": "ExteriorSpace",
+      "source_sha256": "d9d2b7443d8c9d90fe7755235c61e3fc464e65d5a4f4cf461eaae779e985ece5",
+      "report_sha256": "6be11e893df569191cc9f1d5bbe142a4014a07e58c3a1538eb28ab8ffe63384e",
+      "reports": 1
+    },
+    {
+      "module": "ExteriorStates",
+      "source_sha256": "42716ea42b46e3862ecc90341f6a37b93a12af464570a45b3939522c2900703c",
+      "report_sha256": "0aa439cbfc2f4542c77f35a7172a3c7f7e99732e7a04a779987e3893e2c65c0d",
+      "reports": 2
+    },
+    {
+      "module": "ExteriorTurns",
+      "source_sha256": "170fb519e088face705ded01fdb4794920fff33cf6eefc119e5b38d020c3b050",
+      "report_sha256": "72698ce2b1e764f4bcf112e5bc3dcd9bb1ea9cd1deef8368711cad5c044e9508",
+      "reports": 2
+    },
+    {
+      "module": "FixedShape",
+      "source_sha256": "cb7a3c162a553421dd8507e0ead100053b7d4246e8e0f7e9cafbc01de2d7147e",
+      "report_sha256": "a0e013cae8009ba0e3ae86457019e5b79c68dd25ce532e7caa1e320fefa4105b",
+      "reports": 2
+    },
+    {
+      "module": "IntegralGap",
+      "source_sha256": "b46d20e81b471be21a59113ba287fecf2050602aed8823f2959593ff8f7e8f3d",
+      "report_sha256": "7cee6122daff625e29a7348e29e7d691cd1e579323dfc410fc7d82688f1ff701",
+      "reports": 1
+    },
+    {
+      "module": "MomentGap",
+      "source_sha256": "edda34c1ba72dd47ce322b9a6898656c03e9d4f584087a6deeca5edd8cbbae80",
+      "report_sha256": "fd78b4234e160ac131d326e553b23778c463706aa44004d96c38a4700235858f",
+      "reports": 1
+    },
+    {
+      "module": "OrbitControl",
+      "source_sha256": "5f3df79180de20ebbfd111cd24d77f56522278be94d8a1005266aa38c14b2e6e",
+      "report_sha256": "e03fa1d6e0a18e0d8656012b533de548ff563f99507fd4587c972ac6ddc47c7a",
+      "reports": 1
+    },
+    {
+      "module": "OrbitFamilies",
+      "source_sha256": "dc7753cde34c7450c01907a0594c74a6e333b274b98c2aa5b58283e96741a659",
+      "report_sha256": "a6ea4c2c93654ee42089aa90bec7ab680bf13fdbf44295a04c9a29076b6519f2",
+      "reports": 3
+    },
+    {
+      "module": "OrbitLinear",
+      "source_sha256": "efdab42822cfe7a825bc91c53e97c3a6f7faa2b4cceb2940beb292dea84db96d",
+      "report_sha256": "277556464c5e018cb34eaaa1367668712dae0196240afd155da09a11a5158abe",
+      "reports": 6
+    },
+    {
+      "module": "OrbitPower",
+      "source_sha256": "e2ffc3be0ba99275ad5081dcd833b6bad35f3798ee8b9201dc57918329620b34",
+      "report_sha256": "83da4b237fab8008694dfbe45bd5819232f5be743dd34b573f6b6cd2f0c60ab0",
+      "reports": 2
+    },
+    {
+      "module": "OrbitSamples",
+      "source_sha256": "4d16d7b94f4fa697540a41a5334c5aae4ea4057f6f4e2350b660ac0f43776935",
+      "report_sha256": "bdcc285c0bb1756c1f9c6bfe188dd8afda713b0f410159f187cd261ff7b80e2a",
+      "reports": 1
+    },
+    {
+      "module": "PairedOrbit",
+      "source_sha256": "8ab099f096fa7337cf78e574d7d1d8c80370d021c59b48a2bcf168f2dd5d922f",
+      "report_sha256": "7690a11909d1f17d35c41cf0819c8fb7e1bdb4c72b1ced9d558967debbfbb552",
+      "reports": 2
+    },
+    {
+      "module": "PoleAction",
+      "source_sha256": "328f4093fbbad6c68862fe71d196b4bf7acf9cc9122ff77d79c9fe48bf03e602",
+      "report_sha256": "b5ec3f1ed5af2a0c8e43a57118b18d521b0835d767babe225cc0f0473661b052",
+      "reports": 5
+    },
+    {
+      "module": "PoleDifference",
+      "source_sha256": "aaaa22382573c6f2e9e7b1b149fdd26444a4f03d7e9af738a9ead5b7feb5a88d",
+      "report_sha256": "1fe879178a335af30b6464f775937ae3313405d99c02cc9d6f051d74dd128bff",
+      "reports": 3
+    },
+    {
+      "module": "PoleDirections",
+      "source_sha256": "c0050a2742340e60700c949a2070a8f2843fd144e8abbb3a5d596794a319fbd7",
+      "report_sha256": "14df3cb05d78aaae626181816e59bd861c68017777c42d45b4d641bb0bdcd686",
+      "reports": 4
+    },
+    {
+      "module": "PoleEstimate",
+      "source_sha256": "7181eac44156d7335a10742f0a2ac20b75a9aa98b16d4678f6a5c8d9fb5654cc",
+      "report_sha256": "394261a5f3063a81a4933e635f06d1541092e9276b9abbc00b688b73b7157167",
+      "reports": 1
+    },
+    {
+      "module": "PoleFrame",
+      "source_sha256": "69cb65661c58c8d573b15f4d07d7cee63f4e1c94da165bb874aab473744c35a9",
+      "report_sha256": "597874f3d7adedb1566fbd8d21d0a3ad469f1784b08243e2ff018f00c5ec1581",
+      "reports": 4
+    },
+    {
+      "module": "PoleOrbit",
+      "source_sha256": "df4cc70b3432118c1c1f7a9eae939033aa423491550f54d07f79536fc5bbda85",
+      "report_sha256": "4d069c5be7d85a951db36e015fc1cb89a5b7a64666f073941dc4bf98389e20cb",
+      "reports": 1
+    },
+    {
+      "module": "PolePower",
+      "source_sha256": "c4a52de0e8c50b11c59f831b404799bea7a98c092cba76b493ef8cb4fb359f6b",
+      "report_sha256": "605214a109a10fd878db11e8d70031c87628bf03232e41ae5fb1a16691bc8dd5",
+      "reports": 1
+    },
+    {
+      "module": "PoleSpin",
+      "source_sha256": "f30ece2b5c60d7b190f699a2e931044b6d16657a637a1d821dcb8e1d1af710a4",
+      "report_sha256": "49db650ac0fcfc91cbe70032b5376cc7743beb20a82a9f18a64ffc9f2384a11e",
+      "reports": 4
+    },
+    {
+      "module": "PowerTuple",
+      "source_sha256": "e34bca70aa1723244915624745fc913f9484068a1b9a8c7155a4341889de4f0c",
+      "report_sha256": "7879993359613c6f0a4b92a52fdca17af60cab6c1ddef92ccff32f468b52cce2",
+      "reports": 3
+    },
+    {
+      "module": "ProbeSpan",
+      "source_sha256": "9272c858213da5db47925c5aa423a979c0564ecddd5926c8185d7852c965b48e",
+      "report_sha256": "2d6a268e98adfc3042449a9eeecdd165043ba1a8db6aaa6ef99e74f64a50a12c",
+      "reports": 1
+    },
+    {
+      "module": "RealAngularGap",
+      "source_sha256": "06c062f072721d5fa60cfccc03a777f236bd389dc717204ceba5222891a91bb0",
+      "report_sha256": "b43c48b6376e266ed6c43056de56f8156ce539526e58ecd2d63121049732079a",
+      "reports": 1
+    },
+    {
+      "module": "SmoothPoleGap",
+      "source_sha256": "b7b2accc986abf9fb68690510fde203b8dfd907de330b41b563f29c1c0ffce4d",
+      "report_sha256": "bb9f88712f39476b75c991ed110b7e1e7d25ab92f808f7bff29a71bd47c1a2a0",
+      "reports": 1
+    },
+    {
+      "module": "SmoothSpectators",
+      "source_sha256": "9bae7ef8399ff6a7403c9e1bb9028ab5834cd55924459355ba3d4ec078f085f0",
+      "report_sha256": "9b6bd82aab01c5badedb87c205159e95d561377f391c441d36ea1d68462146b9",
+      "reports": 1
+    },
+    {
+      "module": "StableSymbol",
+      "source_sha256": "b6a5973877e31178941920b51ad5a0fdda518f29dfab37597c7d8cd893d0eb0b",
+      "report_sha256": "a47bb0812d6ef3be10fde69b7d9b1bd0d30a0dd163d05584ed1444f4de1aa7e6",
+      "reports": 4
+    },
+    {
+      "module": "TensorOrbit",
+      "source_sha256": "e8f1b941a233dc6a93c83a105d2df765740ac1cd1df6a11899a602189511735f",
+      "report_sha256": "dfa35029a8f23cf4876131d0e5dfab5a595ab5dea9226ddfa7b964a6b780ba56",
+      "reports": 2
+    },
+    {
+      "module": "UniformPowers",
+      "source_sha256": "510285e5a8fc32690501006073a66e3ee88111d0b02664b809b7af83fbd38122",
+      "report_sha256": "f458f43384ba500ea50dfd305e0a964f874309ece3fc6119e6b1e4eb29f46073",
+      "reports": 3
+    },
+    {
+      "module": "WindowPowers",
+      "source_sha256": "c3132997881149fc40cc42895d3eb14536d181169f0d86b7ddcf8cb2d5c5eaa0",
+      "report_sha256": "961134cf4daf25d908a2245e588e2cc88fc749add871d18ad9abe173f202d76c",
+      "reports": 3
+    },
+    {
+      "module": "WordBump",
+      "source_sha256": "fcf68a3c27eb9ecfc40171af4df34028e074a688277c805b16e96868ebd9513b",
+      "report_sha256": "a4dbcb1715e919addd7e8e5e6e2c65d853ad1bc10f2c65a067d72b58056c7689",
+      "reports": 3
+    }
+  ],
+  "joint_audit": {
+    "source_sha256": "0139e5884bf11688af1bc3ba5857fb878e1a681fdca4d3bd2e5d7e9756cb5d28",
+    "log_sha256": "34bc88d4bb0e2fbfc91496aac1cab6a09a8796898d52438acf6403143e41b7d8",
+    "reports": 209,
+    "distinct": 209,
+    "standard_only": true,
+    "exit": 0
+  }
+}

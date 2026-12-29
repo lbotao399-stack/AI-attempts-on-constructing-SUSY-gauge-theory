@@ -1,0 +1,5 @@
+'XuGap.EnergyPair.finite_matrix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.often_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.measuredBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.varying_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.regulator_test' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryRecursiveQueries948.originalHistory_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRecursiveQueries948.completeQueries_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRecursiveQueries948.completeQueries_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

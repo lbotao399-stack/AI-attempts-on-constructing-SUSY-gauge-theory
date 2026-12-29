@@ -1,0 +1,4 @@
+'XuGap.actualMasslessSquaredContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualMasslessInverseGramContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualMasslessFilterFourthFactor' depends on axioms: [propext]
+'XuGap.actualMasslessHighContactPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

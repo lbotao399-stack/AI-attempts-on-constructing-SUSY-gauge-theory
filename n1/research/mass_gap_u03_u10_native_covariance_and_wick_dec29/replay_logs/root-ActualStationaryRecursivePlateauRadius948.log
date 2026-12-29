@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryRecursivePlateauRadius948.geometric_query_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryRecursivePlateauRadius948.complete_plateau_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

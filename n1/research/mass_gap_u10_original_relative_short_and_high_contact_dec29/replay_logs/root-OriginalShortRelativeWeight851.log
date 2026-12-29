@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalShortExpRelative851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalShortRelativeProfile851' depends on axioms: [propext, Classical.choice, Quot.sound]

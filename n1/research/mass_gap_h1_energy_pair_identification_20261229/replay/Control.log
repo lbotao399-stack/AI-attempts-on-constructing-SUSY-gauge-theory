@@ -1,0 +1,8 @@
+'XuGap.EnergyPair.wordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.controlled_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.controlled_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.sampled_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.common_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.scalarData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.scalar_identification' depends on axioms: [propext, Classical.choice, Quot.sound]

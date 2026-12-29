@@ -1,0 +1,6 @@
+'XuGap.EnergyPair.bothOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.SurfaceSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.surface' depends on axioms: [propext, Classical.choice, Quot.sound]

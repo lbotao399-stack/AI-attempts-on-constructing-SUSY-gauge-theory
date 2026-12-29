@@ -1,0 +1,8 @@
+'XuGap.ActualStationaryGaugePathVariation948.rotate_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGaugePathVariation948.path_product_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryGaugePathVariation948.path_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryGaugePathVariation948.gauge_path_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

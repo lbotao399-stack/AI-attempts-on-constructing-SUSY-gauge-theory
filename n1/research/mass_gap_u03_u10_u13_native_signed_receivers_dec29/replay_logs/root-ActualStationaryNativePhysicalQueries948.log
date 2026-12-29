@@ -1,0 +1,12 @@
+'XuGap.ActualStationaryNativePhysicalQueries948.order_query_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativePhysicalQueries948.actual_order_query_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativePhysicalQueries948.compare_query_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativePhysicalQueries948.compare_query_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

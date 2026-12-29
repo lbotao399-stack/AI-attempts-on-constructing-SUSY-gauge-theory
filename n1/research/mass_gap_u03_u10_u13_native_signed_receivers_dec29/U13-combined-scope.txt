@@ -1,0 +1,1 @@
+Original exact 28 source bodies, 117/117 reports, strict EXIT0 -j1 -t0 -DwarningAsError=true. Original body bytes retained by map with header imports combined, section wrappers, not separate original per-module replay. No physical source supplier nor U13 score.

@@ -1,0 +1,8 @@
+'XuGap.EnergyPair.cast_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.compact_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.compactField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.ordered_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.spacelikeData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.from_spacelike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryResponsePolynomial948.response_one_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryResponsePolynomial948.response_product_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

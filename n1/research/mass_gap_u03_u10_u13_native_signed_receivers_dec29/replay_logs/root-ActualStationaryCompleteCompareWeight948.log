@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCompleteCompareWeight948.complete_compare_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteCompareWeight948.complete_compare_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

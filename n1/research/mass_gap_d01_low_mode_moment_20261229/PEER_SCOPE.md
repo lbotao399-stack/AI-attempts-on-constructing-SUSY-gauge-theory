@@ -1,0 +1,5 @@
+# Independent cross-family scope review
+
+Dot root and D01 independent ACCEPT exact conditional source; 3 source blobs preserved, exact author checker independently rerun 3235 PASS, including 412 exact pointwise tests. [Full review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1622#issuecomment-8189487044).
+
+Clarifications: use mass-zero unitary skew basis separately within each E_c for tensor (3); massive singular values d_c alone enter p_m and do not require same canonical skew frame. Equation (7) pre-Pf hybrid identity is valid including kernel. The probability expectation with massless p0 density is only the p0>0 contribution; true-kernel strata have an additional nonnegative hybrid contribution. Both clarifications leave (2)–(6) intact. Actual scalar bound (S) HOLD, including extensive high pressure cancellation and low spectral source; #1621/#1623 fixed-degree observed rare classes are not the all-degree hybrid expectation. No grade change.

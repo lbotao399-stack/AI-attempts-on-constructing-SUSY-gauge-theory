@@ -1,0 +1,2 @@
+'XuGap.actualOriginalShortNoiseProductNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalShortNoiseProductDifference' depends on axioms: [propext, Classical.choice, Quot.sound]

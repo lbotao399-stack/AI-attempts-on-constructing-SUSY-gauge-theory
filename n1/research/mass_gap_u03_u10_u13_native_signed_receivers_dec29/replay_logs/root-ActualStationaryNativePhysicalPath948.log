@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryNativePhysicalPath948.matrixGridPath_query_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativePhysicalPath948.actual_path_query_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativePhysicalPath948.pathQueries_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

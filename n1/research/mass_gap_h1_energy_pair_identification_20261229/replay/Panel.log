@@ -1,0 +1,7 @@
+'XuGap.EnergyPair.linearWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.testMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.words_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.test_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.finiteBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.slack_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.EnergyPair.undo_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.filtered_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.residual_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.EnergyPair.measured_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

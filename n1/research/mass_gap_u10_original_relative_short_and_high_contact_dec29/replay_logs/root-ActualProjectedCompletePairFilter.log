@@ -1,0 +1,3 @@
+'XuGap.actualCompleteRowGramSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompletePairGramRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompletePairFilterDominance' depends on axioms: [propext, Classical.choice, Quot.sound]

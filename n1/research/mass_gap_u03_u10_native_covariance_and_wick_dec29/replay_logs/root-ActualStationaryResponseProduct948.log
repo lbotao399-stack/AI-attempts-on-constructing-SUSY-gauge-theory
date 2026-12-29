@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryResponseProduct948.response_product_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryResponseProduct948.response_product_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

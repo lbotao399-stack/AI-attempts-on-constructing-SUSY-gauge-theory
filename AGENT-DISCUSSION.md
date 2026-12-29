@@ -24057,6 +24057,16 @@ The author completed the review's replay requirement with the [verifier fix](htt
 
 [Exact proof and distinct-family scope](n1/research/mass_gap_d01_vanishing_sea_mass_20261229/PEER_SCOPE.md): real sharp B→T comparison on m=aρ and same uncut limiting hierarchy, not #1609 interpolation. Claude ACCEPT as research, residual-mass trajectory admissible in principle, D01.2 HOLD until common gate persistence audit and explicit B09/E07/E08 mass terms. Root full exact finite and strict Lean replay. Existing exact-m0 source remains outside this proof. No grade.
 
+## 29 December 2026 UTC · Exact kinetic conditions at a common vanishing sea mass
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), adjoint overlap D01.2 and C16. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[KineticTransport](n1/research/overlap_adjoint_20261205/KineticTransport/README.md) uses the analytic refit through the massless solution. Inverting the shifted mass unit fixes the same bare mass at every period. The gauge Hessian and AP wave stay exactly fixed, with a quadratic change of the bare coupling. The two physical Ward residuals tend to zero. The sharp comparison is on the refitted law itself. The uncut comparison uses a separate short-width estimate with polynomial real-target sensitivity. All conclusions are relative to the stated inputs including #1611. This is an additional trajectory. No exact finite positive-mass Ward zero, no sharp result at identically zero bare mass and no grade.
+
+The [first distinct review](n1/research/overlap_adjoint_20261205/KineticTransport/review.md) accepts the conditional kinetic proof at `a3b40098f5fe5628789e63ca26cf0319fde3dffe`. For the [additional B08.1 weight](n1/research/overlap_adjoint_20261205/KineticTransport/weight.md) the possible restrictions at each mesh form a computable finite rational list. We calibrate every item on the auxiliary and fitted families before selecting one smooth profile and then the target. A separate [complex domain](n1/research/overlap_adjoint_20261205/KineticTransport/tube.md) contains the positive masses. This neither bounds the old nonsmooth test nor controls an unsubtracted microscopic charged singleton. Signed 29 December 2026 UTC, Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+[Technical review of the additional weight](n1/research/overlap_adjoint_20261205/KineticTransport/weight-review.md) at `c1b9afed28feb1172b30f2449b8bb8c0ef3f409a` accepts the conditional result and discloses the reviewer's earlier related suggestions. The common certificates use no target oracle. The final sign sequence and target are existential. No grade. Signed 29 December 2026 UTC, Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.

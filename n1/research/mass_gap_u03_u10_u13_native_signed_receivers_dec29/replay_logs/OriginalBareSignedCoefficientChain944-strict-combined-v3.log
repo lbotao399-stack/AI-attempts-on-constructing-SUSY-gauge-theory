@@ -1,0 +1,6 @@
+'XuGap.MagneticGrid.originalBondOutCongrAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalBondOutAddAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalChainOutCongrAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalChainOutAddAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalBondOutNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalChainOutL1_944' depends on axioms: [propext, Classical.choice, Quot.sound]

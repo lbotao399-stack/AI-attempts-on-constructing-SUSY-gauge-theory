@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryOrderedCompareSource948.orderCompare_term_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryOrderedCompareSource948.orderCompare_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
