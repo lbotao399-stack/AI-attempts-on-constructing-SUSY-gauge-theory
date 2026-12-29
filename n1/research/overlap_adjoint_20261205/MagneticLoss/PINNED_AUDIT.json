@@ -1,0 +1,102 @@
+{
+  "input": "d7da67de4e5460aeb47d1298a4692f2a9553f5bf",
+  "modules": {
+    "LossBare": {
+      "log": "bc14802763113ae64216809d52a4c116f450ab85df3fe57ddc18ac0358d86fd6",
+      "reports": 15,
+      "sha256": "f4a0b3f4affcb939443960808a8703ad453c5cfa9c9f48263292d863df0cd3e3",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossBare.lean"
+    },
+    "LossColumn": {
+      "log": "1b2b5f45b77b75740745507e6a03404f305823365ba98707369b1186b5935921",
+      "reports": 8,
+      "sha256": "60f23cee5e81615e654f2edc398f39a60faf38d5cacae3618085735fb7f56851",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossColumn.lean"
+    },
+    "LossDraw": {
+      "log": "a93df2435a57a2e146621c3a475e9e75133430d43e7390bad272f0445f9e7632",
+      "reports": 11,
+      "sha256": "4e8afd391c52bdc1a3515b3c4a5bcf87007e5fb5d6e22e684d1124730ac23b72",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossDraw.lean"
+    },
+    "LossFlow": {
+      "log": "b6a2c4657007b50ef1dc178208939cc12e7ea84b24baabcba5c5dcfbc6ce4bf0",
+      "reports": 7,
+      "sha256": "9a7f2c37ea329c56cf0bd4bc32ea4b97856af771f4410d78d9599705262eca91",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossFlow.lean"
+    },
+    "LossFrame": {
+      "log": "8c31b0934aba58928467b7da84719570853e71ba6f73eaeb43732eeb9a5f4e06",
+      "reports": 8,
+      "sha256": "bf12b36ee13eeaf0c6d63bcc9b362e64a81e70f5e7a5034f3d2f8c78eb8bcb68",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossFrame.lean"
+    },
+    "LossLimit": {
+      "log": "d5f9001a07d2a089ce98e5913d2c0969d61584b30887e18506c39e3996ae4a6f",
+      "reports": 4,
+      "sha256": "988adf0f11463f379d994a0175ea89ea9fc1c4ae7bd5f047af81dd6cfc8dda5d",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossLimit.lean"
+    },
+    "LossMean": {
+      "log": "1be719f888d71f20ff1626af2e90f94e9402a9f1ee7e09b33b760331d3b3442c",
+      "reports": 12,
+      "sha256": "9826c35c325badf3b8ad421bebaa31b652e72cac3b5337f0aab883f76d9e32f3",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossMean.lean"
+    },
+    "LossPlacement": {
+      "log": "c7331bf8b8a9e63340ff694aaa0e0e2735f8463ac58e89c91e69da32a733a06d",
+      "reports": 7,
+      "sha256": "6a10b90af94c4e327032b286f47452d80d77fcecf0e143782ce0666b871b1f93",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossPlacement.lean"
+    },
+    "LossRate": {
+      "log": "cd2077c6b7d72d3373dc69d4e428d08c3e0cba36bb076cf0f259d3a7719e2443",
+      "reports": 6,
+      "sha256": "3ac8b1d473d38a38095ad6b843ce46a575b57fede2842c69065ac7f1031c1d5e",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossRate.lean"
+    },
+    "LossReturn": {
+      "log": "a2baadfbbed2f810a5f24f4f4b2d770f3a728049c836a25cd458d658c1a0dd11",
+      "reports": 6,
+      "sha256": "7cb7fb326b5dc7e641843e293d57b1b9d5b42600374fa619565256e7debc1fc0",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossReturn.lean"
+    },
+    "LossSector": {
+      "log": "36bd5b947c663f1c313f278796bdc1c6f36e9f55055d58392047074a70f42e0c",
+      "reports": 1,
+      "sha256": "4f379b1237f56f7e7a12c26339aceb2bafc57c4d011a635f83beac1f6a959922",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossSector.lean"
+    },
+    "LossSquare": {
+      "log": "61ccca37998b80d172a486fcc7180c60a48b051491816d76b3536307a5656410",
+      "reports": 13,
+      "sha256": "46bf325e3bfc55aff1b7a17ba790353e88af180807e39728fcf5b57fd75520af",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossSquare.lean"
+    },
+    "LossTrace": {
+      "log": "239ce51744e9164150815d4780323feaa3d24db8114e8b18cda09b2927451bc7",
+      "reports": 12,
+      "sha256": "97b30c05becc651be63e5a92599c8f7481935d19800c6461e270da8a3e88170a",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossTrace.lean"
+    },
+    "LossWeight": {
+      "log": "1fa00535d592b930ae0787a7e490d514692a75bad7ba48a50c402957903f03ad",
+      "reports": 7,
+      "sha256": "a836805e872aac37a8914a98562aed8dbc0b60622f549f892ca11630b5c6d810",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLoss/LossWeight.lean"
+    }
+  },
+  "parent": {
+    "audit": "5fbf7a588678755fc71f9c346631d13b32154a35dba73b2a654b7f96c4253eaa",
+    "cache": "5f0009b4c7429b749524229e046edfea89a63990e50834df2924cf71f05fa8e7",
+    "driver": "13dd3ccb76cca450d55e1e415125d388bd16d5245c717598e078b21cc03fbcad",
+    "inputs": "f919c80a2f958318081bde156b44acb4dcfe4abc73a242fc68d67f0bf4d626a1",
+    "joint": "2f3c6920a78e751c27798a1b8f7aebfe656f64f18be3761a37aa5e9d50f9b576",
+    "localization_audit": "f6d20b9e26d981312fa56c5a601c7dc9d15d518505132200488e7d7e339ef394",
+    "manifest": "d5c921c8761d1be590d6d1591abcb0842b1f2bb64f7365c6680d0e43e65ad0f1",
+    "modules": 15,
+    "reports": 106,
+    "revision": "94d69593422238b784a8203087e6c1f363996e33",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}
