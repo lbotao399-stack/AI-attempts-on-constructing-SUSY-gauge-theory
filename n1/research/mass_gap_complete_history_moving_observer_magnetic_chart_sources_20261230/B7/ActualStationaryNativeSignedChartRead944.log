@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryNativeSignedChartRead944.actual_signed_chart_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+[
+  {
+    "module": "ActualStationaryOpenAliasMajorant948",
+    "source_sha256": "a8e3a4b169f4c93363dbb6e00924ef1e168bd8e7ed10b81e62506aa880f85e6a",
+    "log_sha256": "b761b3cc851d8ac952da9e195bc5046961feffc5e7aa9dacbdf46159e10877e0",
+    "reports": 3
+  },
+  {
+    "module": "ActualStationaryOpenAliasSum948",
+    "source_sha256": "0f20b25dbfc35d7ccf473d93eb29343cd46fc335041ef9e948d73f31e97bf513",
+    "log_sha256": "257db77ecbf2708e5a83fe0f923d0abe9515e4e90415f564b5aac0e6cb3d5bc8",
+    "reports": 2
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "scope": "Source-only two mathematical deterministic variable-order physical spin reference primitives. No new Lean reports/grade. Previous B7 strict Gram and source wrappers not duplicated.",
+  "notes": [
+    {
+      "file": "u10-actual-variable-spin-filter-uniform-pole-strip-rank-source-dec30.md",
+      "sha256": "517042c849d723f9fa318e380a59e2f3447825bd1b42c6553957ced9dd59edff",
+      "bytes": 9956,
+      "review": "B7 ACCEPT actual variable-order factorization with geometric extra width factors, nonprincipal complex cone, actual pole-removal uniform Hden floor and derivatives, real rank homotopy and true transported curvature error, adjacent projected end source. No arbitrary physical kernel/grade."
+    },
+    {
+      "file": "u10-actual-variable-spin-augmented-free-Gram-inverse-source-dec30.md",
+      "sha256": "ee890fd89e0db30b9b46a94e2ae91af384cecbe17857bac606e8dcb5d8ef5437",
+      "bytes": 5513,
+      "review": "B7 ACCEPT genuine augmented graph solve with pole cancellation, principal minus retained lower equation, same actual Z target and completed-source gap by fixed target continuity, uniform variable symbol contour strip cL^-2; no independently fitted inverse, no complex positivity."
+    }
+  ]
+}

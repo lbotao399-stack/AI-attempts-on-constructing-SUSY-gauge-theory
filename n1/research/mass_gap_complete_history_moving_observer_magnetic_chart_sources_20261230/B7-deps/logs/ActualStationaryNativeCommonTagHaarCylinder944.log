@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNativeCommonTagHaarCylinder944.NativeTagHaarData.full_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeCommonTagHaarCylinder944.nativeCommonTagHaarCylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

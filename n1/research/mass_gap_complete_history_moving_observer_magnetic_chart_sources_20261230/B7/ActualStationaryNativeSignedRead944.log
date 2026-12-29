@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryNativeSignedRead944.actual_read_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeSignedRead944.actual_signed_read_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeSignedRead944.actual_signed_read_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

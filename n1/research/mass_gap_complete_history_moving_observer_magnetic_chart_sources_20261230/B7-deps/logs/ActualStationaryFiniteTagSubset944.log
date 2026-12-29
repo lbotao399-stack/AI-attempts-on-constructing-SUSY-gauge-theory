@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryFiniteTagSubset944.finite_tag_subset_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCoverFlattenSign948.flatten_sign_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

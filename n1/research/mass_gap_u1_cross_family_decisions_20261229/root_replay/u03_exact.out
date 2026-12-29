@@ -1,0 +1,14 @@
+Clifford basis ok
+Weyl loop trace -> (4p1^2+q^2+4 delta p1 q)/2 minus tadpoles: 200 exact cases
+S3 moments 1/4 1/24 1/8 matter mean 2/3 gauge -11/12 mass 3
+first gauge elimination: exact cases 20
+second gauge elimination det=detK kappa^nw det(M*M)^2: exact cases 20
+sum_j T_j^2 = 8 I
+one-pole test annihilates U K+K V+B for mass and axial: 50 random
+mass integrand = 8(2+4w0^2)/r^4 and axial = 0 pointwise: 50 random momenta
+charge matrices found 1
+pair/u2 3 same chirality 0 axial/u2 -12 ratio -4 pair/axial 1
+pair/u2 3 same chirality 0 axial/u2 -12 ratio -4 pair/axial 1
+pair/u2 3 same chirality 0 axial/u2 -12 ratio -4 pair/axial 1
+pair/u2 3 same chirality 0 axial/u2 -12 ratio -4 pair/axial 1
+pair/u2 3 same chirality 0 axial/u2 -12 ratio -4 pair/axial 1

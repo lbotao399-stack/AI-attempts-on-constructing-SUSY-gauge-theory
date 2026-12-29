@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryCoverTaylor948.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCoverTaylor948.cover_taylor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

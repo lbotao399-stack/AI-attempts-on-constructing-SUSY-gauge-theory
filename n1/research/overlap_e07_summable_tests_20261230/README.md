@@ -24,8 +24,8 @@ The supremum is taken separately for each retained assignment.
 The bound includes no factor depending on the cardinality of $S$.
 With the same basis data, a varying finite $S_N$ and $b_N\to0$,
 this sum tends to zero. The cutoff can run along any filter.
-All convergence assertions about basis expansions are explicit **HasSum**
-hypotheses, so no completeness assumption on the target space is needed.
+In this abstract step the expansion is supplied as **HasSum**. No
+completeness assumption on the target space is needed.
 
 ## Correspondence
 
@@ -87,17 +87,119 @@ summation step, decay of order **$h+p+1$** already suffices.
   derivative of the multiplier. It assumes a nontrivially normed field.
   The constant is a uniform upper bound, with no optimality claim.
 
+## From coordinate derivatives to the periodic estimate
+
+The next step after [#1652](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1652)
+uses **abb2ada654d849314c5832525421a34c9da5738a**. It addresses a single normalized
+periodic box in the proof of [§1](../overlap_e07_physical_scope_20261229/assignment-tests.md#L43).
+
+Write $m=h+p+1$. A jet $J$ gives one continuous complex function on
+the unit $p$-torus for each ordered list of coordinates. Through order
+$m$ each successor is the ordinary partial derivative along the given
+translated coordinate line. Entries beyond $m$ play no role. Suppose
+all entries of all test jets through order $m$ have sup norm at most $C$.
+The norm on the space of tests is the maximum of the sup norms through
+order $h$. The linear maps in (1) act on the span of realized order-$h$
+arrays with this norm. Then **periodic_assignment** gives
+
+$
+  \sum_{i\in S}\sup_u \|T_i f_u\|
+       \le b C (2\pi)^h (2\cdot 4^p).
+$
+
+Neither Fourier convergence nor a coefficient bound is an input to this
+statement. The target need not be complete. The following table traces the
+argument through the actual normed space.
+
+| Part | Lean proof |
+|---|---|
+| [PeriodicModes](PeriodicModes.lean) and [TorusPartial](TorusPartial.lean) | Identify the mass-one measure and differentiate the translated Haar integral using a constant integrable majorant. **coefficient_partial** gives the multiplier $2\pi i v_j$, with the sign fixed by translation. |
+| [JetDecay](JetDecay.lean) | In a largest coordinate take $m$ derivatives. For $r\ge1$ use $2\pi r\ge 1+r$. Handle the zero frequency by the integral estimate. **jet_envelope** gives the required decay already at order $h+p+1$. |
+| [JetModes](JetModes.lean) | Realize the derivatives of the character and identify the coefficients of every entry. **window_growth** bounds its finite array norm by $(2\pi)^h(1+r)^h$. |
+| [WindowSeries](WindowSeries.lean) | The dyadic estimate gives absolute convergence in the finite product norm. Apply uniqueness of the absolutely summable Fourier series to each derivative to prove **window_series**. |
+| [PeriodicAssignment](PeriodicAssignment.lean) | Pass the series to the subspace containing both the modes and the given jet. This avoids extending a vector-valued map to arbitrary arrays. **periodic_assignment_limit** allows changing finite lists and yields convergence as $b_N\to0$. |
+
+## Smooth tests in a fixed finite cover
+
+On **c71cc37834fbd5d21cac8547e1f9204c8b18dc3b** we implement the cutoff and domain steps
+of the [same proof](../overlap_e07_physical_scope_20261229/assignment-tests.md#L43).
+These steps were also discussed in the
+[Claude Opus 5.6 AI review of #1661](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1661#issuecomment-8195794409).
+That review concerns the earlier version.
+
+For each lift $j$ use a normalized unit torus, an allowed set $K_j$ and
+a smooth cutoff $\chi_j$ vanishing off $K_j$. Here smooth means continuous
+ordered coordinate derivatives of every order. The inputs $f_{ju}$ are
+smooth, vanish off $K_j$ and have derivatives through $h+p+1$ bounded by
+$C_j$. The cutoff equals one wherever such an input is nonzero.
+Each $T_{ji}$ is linear on **smooth functions vanishing off $K_j$ only**.
+Assume the common bound (1) with constant $b_j$ on that domain. Allow
+arbitrary factors $|d_{jiu}|\le1$, including fixed spin signs. Then
+
+$$
+ \sum_{i\in S}\sup_u\left\|\sum_j d_{jiu} T_{ji}(f_{ju})\right\|
+ \le \sum_j b_j 2^h\|\chi_j\|_{C^h} C_j (2\pi)^h (2\cdot4^p).
+$$
+
+There is no cost proportional to the number of assignments.
+
+| Source step | Checked implementation |
+|---|---|
+| Smooth domain | [SmoothWindow](SmoothWindow.lean) and [SmoothSupport](SmoothSupport.lean) show that the series converges in the subspace spanned by smooth arrays and that every element of this subspace has a smooth representative. [SmoothDomain](SmoothDomain.lean) applies the common bound there. |
+| Multiplication | [JetProduct](JetProduct.lean) splits each ordered derivative between the two factors. [SmoothSupport](SmoothSupport.lean) bounds the product by $2^h$ times the two window norms. |
+| Larger box | [BoxTests](BoxTests.lean) maps the smooth window to a function on the allowed domain by multiplying its zeroth entry by the cutoff. **cutoff_recovers** uses the plateau pointwise. [CutoffEstimates](CutoffEstimates.lean) transfers (1) with the displayed loss. |
+| Independent suprema | [FiniteGlue](FiniteGlue.lean) and [SignedGlue](SignedGlue.lean) control the finite sum using bounded ranges on each lift. [AtlasTransfer](AtlasTransfer.lean) and [SupportedAtlas](SupportedAtlas.lean) prove the displayed estimate. |
+| Limit | [SupportedLimit](SupportedLimit.lean) allows varying assignments, maps, signs and test families. The finite cover, cutoffs and jet bounds are fixed. If every $b_j$ tends to zero, so does the left hand side. |
+
+## Retaining a measurable variable
+
+At **eec0a08a37de6edfbca0d5e28da539c31ce22388** we take the
+[retained-variable paragraph](../overlap_e07_physical_scope_20261229/assignment-tests.md#L74)
+on one fixed lift. The [review of #1668](ROOT_PR1668_SCOPE.md)
+covers the earlier finite cover argument.
+
+Let $\mu$ be a reference measure on the retained space $W$ and let $V$
+be a complex Banach space. Assume the measured outputs after the
+prescribed variations take values in $L^1(\mu;V)$. Use the common
+summed estimate on supported smooth functions. For a test $J(x,w)$
+the only measurability hypothesis is measurability in $w$ of the
+values at each $x$. Take the same uniform derivative bounds in $x$.
+For each assignment, apply the cutoff to each Fourier mode **before**
+measurement. Multiply the resulting density by that mode's scalar
+coefficient at $w$. The series converges absolutely in $L^1$. The
+sum of independent suprema of total variation is bounded by the same
+single-lift cost as for the supported smooth tests.
+
+| Step | Declaration and scope |
+|---|---|
+| Measurability and multiplication | [borel_coefficient](BorelModes.lean) obtains joint measurability and integrates in the periodic variable. [densityAction](DensityAction.lean) acts on $L^1$ by the bounded coefficient, with its essential bound. |
+| Total variation | [partition_bound](PartitionBound.lean) works for any finite disjoint measurable family. [simple_partition](SimplePartition.lean) attains the norm for simple densities using value fibers. Approximation in $L^1$ gives [variation_eq_norm](VariationNorm.lean). Families indexed by finitely many values of $V$ suffice for the supremum. |
+| Summed bound | [borel_assignment](BorelAssignment.lean) uses the common bound on modes. [measured_lift](MeasuredLift.lean) applies it to the supported tests and converts the norm to total variation. |
+| Set readings | [retained_series](BorelReading.lean) passes the series through integration over every measurable set. The vector measure determines the density up to almost everywhere equality. |
+| Distributional identification | [lift_identified](PointwiseLift.lean) assumes that the countable measured mode samples agree almost everywhere with pointwise continuous linear functionals on the order-$h$ smooth arrays, including the cutoff action. It identifies the sum with evaluation on the varying test. [series_representatives](Representatives.lean) extracts an almost everywhere convergent subsequence of finite sums. [retained_reading](RetainedReading.lean) identifies this limit using the smooth Fourier expansion at each point. |
+
+The identification is almost everywhere for **each** test. The null set
+can depend on the test. No differentiation in $w$, bound uniform in $w$
+on the pointwise functionals, or finite total mass of $\mu$ is used.
+The density and pointwise representation assumptions are separate. The
+norm estimate alone does not require pointwise functionals.
+
 ## Remaining analytic inputs
 
-One still has to supply the local Fourier decomposition, its convergence
-in the specified test norm, and the uniform estimates on individual
-coefficients and basis functions. The summability conclusion alone does
-not establish a differentiability statement on the original test space. The common estimate itself, the identification of the
+For the physical application one must supply the actual partition,
+lifted tests, cutoff functions, affine changes of scale and spin frames.
+The displayed estimate applies to those pieces once the local bounds
+and the formula for gluing their measured readings have been verified.
+The sharper periodic estimate leaves the source's $h+p+2$ assumption
+on physical tests in place.
+The common estimate itself, the identification of the
 physical list, total-variation and spin conventions, the estimates
 for the original Ward insertions and the common continuum comparison
-remain inputs. To apply the operator version to Borel multipliers one must
-still prove measurability, the total-variation operator bound and
-agreement with the fixed-cutoff distributional reading. This supplement does not change the physical trajectory, the
+remain inputs. For the Borel application one must give the common reference
+measure and integrable representatives. To invoke pointwise identification
+one must also give the fixed-resolution sampling functionals with their
+mode identities. A general vector measure has not been shown here to admit
+this representation. This supplement does not change the physical trajectory, the
 four antiperiodic axes, the order of limits, the normalization or any
 score. The source supplement lies outside the original scope decision.
 
@@ -107,16 +209,21 @@ In the [pinned Lean environment](../mass_gap_formal_20261227/README.md#5-reprodu
 run **lake env bash ../overlap_e07_summable_tests_20261230/check.sh**.
 The script builds the original finite module and the new modules into
 an isolated temporary directory. [Inspect.lean](Inspect.lean) is a
-read-only client. It checks owners and kinds for 11 theorems and three
+read-only client. It checks owners and kinds for 75 theorems and 33
 definitions. It recursively collects their axioms and checks that the
-limit and multiplier bounds use the indicated summation lemmas.
+limits and multiplier bound use the indicated summation lemmas and that
+the periodic estimate uses the derivative and Fourier arguments.
 
 The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order.
-All 14 new declaration reports contain only **propext**, **Classical.choice**
-and **Quot.sound**. The final query visited 13,595 names, including
-library and generated declarations. [SHA256SUMS](SHA256SUMS) binds the
+All 108 packet declaration reports contain only **propext**, **Classical.choice**
+and **Quot.sound**. The **periodic_assignment_limit** query visited 35,225 names, including
+library and generated declarations. The **supported_limit** query visited 35,287
+and checks for the product, support, gluing and Fourier dependencies.
+The **lift_identified** query visited 35,576 names. It checks the
+pointwise identification, partition argument and multiplier estimates.
+[SHA256SUMS](SHA256SUMS) binds the
 new source files. The upstream AssignmentTests Git blob is
 **8fc8a4dcc85240810a81ee3abc3c36f977265b53**.
 These checks do not constitute a separate scientific scope review.

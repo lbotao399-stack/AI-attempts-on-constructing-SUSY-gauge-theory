@@ -1,0 +1,43 @@
+{
+  "scope": "Exact true deck Taylor matrix evaluation, de-absorbed same terminal deck and covariant composition, common rooted short lift, true diagonal full-side reserve, transport CONCAT actual free convolution square and weighted moments. Actual NativeSign specialization pending. No grade.",
+  "base_manifest": "61c2d6bf4cd8640ed5dd0de09c2ac916485184ef28ce44f84cadac981a5c6641",
+  "modules": [
+    {
+      "module": "ActualStationaryCoverTaylorRead948",
+      "source_sha256": "988a455a25ad3caf06a24657b4ef66d9eb1ab01b3d9456fe6d16f2abf736548e",
+      "log_sha256": "024a029d2a63471d5a803b7af70c8dc560b22767f6397f7510394bed3efe564e",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCovariantDeabsorb948",
+      "source_sha256": "6fbd71d5254dc158fcac6145cc4bb802af9d520bf79694930eb8316bc565fa3e",
+      "log_sha256": "7521d2d73186ae70fa47caa5fb131755bb7be8f3050defad28bb0ae2438d4e68",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryGenericShortChart948",
+      "source_sha256": "d314eb6eb0bb8b57f7902bea53f6ef74856d1333e3d955563cc38725aa82c79b",
+      "log_sha256": "6fd2addfeea3cb6c49e75299428bcbfafe56a65b547327e7dec54d6b9c5e5bd7",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryCoverGenericDiagonal948",
+      "source_sha256": "0b9ca610dedf028cf09ef5f80ef54ac4b9c96f88f6cc050c7e876318ce911526",
+      "log_sha256": "44dc49f4dfb4037b53c4dc5ef9183331a7d02dc9999fd2718da9ea6fa8f4b048",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverTransportDefect948",
+      "source_sha256": "03a69a0c4858bab1bb207325c2eefc3d86c9e7294035fe8341a7ef2ed1c12a33",
+      "log_sha256": "443fbeabf02395402d83124e1bda0d2470630d14aff9c97f681cb0fa3862196e",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverTransportSource948",
+      "source_sha256": "d8838aa5e71613f9ca7a71b13814e6638b189d46a94692573421fbba1602a11a",
+      "log_sha256": "61c1064c30b588ab6d5c78c9fef3fec7fff92b7823044f0e2fbda0e23a79234e",
+      "reports": 2
+    }
+  ],
+  "total_reports": 11
+}

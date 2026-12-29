@@ -1,0 +1,30 @@
+{
+  "scope": "Actual original normalized forward predictor law versus unnormalized held blocked density, exact same joint Fubini source. Source-level only; drafts unverified, full actual source occurrence and grade remain open.",
+  "note": {
+    "path": "U03_actual_complete_raw_forward_held_density_source.md",
+    "size": 5077,
+    "sha256": "478116e117402a45d0aba6d0435105a82ed31a81fbca2a3695bea808b54dc330"
+  },
+  "draft_source_pins_not_strict": [
+    {
+      "path": "XuGap/ActualStationaryCompleteRawPushforward944.lean",
+      "size": 3273,
+      "sha256": "0e9607509c6c982e2b48a4e7732fe959eaf8957590e50580644a100771f11ebb"
+    },
+    {
+      "path": "XuGap/ActualStationaryCompleteRawBoundedRead944.lean",
+      "size": 3577,
+      "sha256": "7341c9cb3ece47ff35892702c4bf5075de126fc0cb6d1e48f82b787df2a22d31"
+    }
+  ],
+  "prior_complete_source_lock": {
+    "path": "U03_actual_complete_raw_tree_repair_source_manifest.json",
+    "size": 2479,
+    "sha256": "3aeb23bc8888d32efbccee716e89b28df7102fabad8e6440c33cb0cbbf51541f"
+  },
+  "peer_receipt": {
+    "reviewer": "/root/d01_low",
+    "sha256": "478116e117402a45d0aba6d0435105a82ed31a81fbca2a3695bea808b54dc330",
+    "decision": "Narrow ACCEPT literal normalized V|U complete R, unnormalized held fine U-integral F_B(V) one physical weight/scalar and genuine Fubini, detector of R inside source before projection. Original full tree/selected Gaussian factor and physical P cover. Draft pending, no backward normalized law or grade."
+  }
+}

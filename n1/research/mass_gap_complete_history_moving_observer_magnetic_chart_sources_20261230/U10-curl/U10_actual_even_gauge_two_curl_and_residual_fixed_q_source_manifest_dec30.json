@@ -1,0 +1,24 @@
+{
+  "author": "/root/u10_sector",
+  "scope": "actual even gauge principal raw normalization and same positive residual source registration; source-only math; no new strict Lean, no grade",
+  "files": [
+    {
+      "name": "u10-actual-even-gauge-two-curl-open-row-zero-reading-source-dec30.md",
+      "sha256": "3d20a6b4bf861483b8d4fdd206fe8b78e68c27655c809882dc2db07e3572d941",
+      "bytes": 10174,
+      "peer": "B7 and U13 ACCEPT exact actual two-curl zero-reading telescope, affine principal, signed offsets/profile and L4 child sum, uniform compact recurrence and raw top read; conditional actual full R"
+    },
+    {
+      "name": "u10-actual-even-gauge-S3-physical-A0-second-difference-source-dec30.md",
+      "sha256": "ac53e01647479e94f34e7ef89d4ffd1ddf1f7a2af2c82ac66ce2be3fc3ec660e",
+      "bytes": 4924,
+      "peer": "U13 confirms existing exact Theorem8.1 actual A0 proof SHA5a52b1f0 and Ψ source fad09ca0 cover v=2/first alias zeros; this note is primary source linkage only and no new independent proof"
+    },
+    {
+      "name": "u10-actual-even-gauge-Short-fixed-q-residual-sea-same-Iq-source-dec30.md",
+      "sha256": "27001e032bc20a65bf7919917ecce0faed806c8e94a3a63c8e1449e602b564e2",
+      "bytes": 4569,
+      "peer": "D01 ACCEPT same bounded massless fixed q reference I on both laws, exact complete TV, finite q/T operator costs, cutoff then period then q then T; no moving q or new physical normalization"
+    }
+  ]
+}

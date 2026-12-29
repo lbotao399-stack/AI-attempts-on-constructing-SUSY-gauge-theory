@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryCoverNativeSpectral948.native_cover_binomial_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCoverNativeSpectral948.native_cover_spectral_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

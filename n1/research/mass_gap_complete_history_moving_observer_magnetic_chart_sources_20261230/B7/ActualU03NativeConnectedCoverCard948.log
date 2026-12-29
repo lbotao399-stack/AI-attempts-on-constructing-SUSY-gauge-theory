@@ -1,0 +1,4 @@
+'XuGap.ActualU03NativeConnectedCoverCard948.actual_ball_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03NativeConnectedCoverCard948.actual_cover_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

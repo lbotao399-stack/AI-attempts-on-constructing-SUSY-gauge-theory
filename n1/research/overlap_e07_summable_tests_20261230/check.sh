@@ -22,6 +22,34 @@ compile "$here" AssignmentLimit
 compile "$here" DyadicWeights
 compile "$here" SharpTests
 compile "$here" MultiplierTests
+compile "$here" PeriodicModes
+compile "$here" TorusPartial
+compile "$here" JetDecay
+compile "$here" JetModes
+compile "$here" WindowSeries
+compile "$here" PeriodicAssignment
+compile "$here" SmoothWindow
+compile "$here" JetProduct
+compile "$here" SmoothSupport
+compile "$here" SmoothDomain
+compile "$here" BoxTests
+compile "$here" FiniteGlue
+compile "$here" SignedGlue
+compile "$here" CutoffEstimates
+compile "$here" AtlasTransfer
+compile "$here" SupportedAtlas
+compile "$here" SupportedLimit
+compile "$here" BorelModes
+compile "$here" DensityAction
+compile "$here" PartitionBound
+compile "$here" SimplePartition
+compile "$here" VariationNorm
+compile "$here" BorelAssignment
+compile "$here" BorelReading
+compile "$here" MeasuredLift
+compile "$here" Representatives
+compile "$here" RetainedReading
+compile "$here" PointwiseLift
 compile "$here" Inspect
-test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 11
-test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 3
+test "$(grep -c '^THEOREM' "$tmp/Inspect.report")" -eq 75
+test "$(grep -c '^DEFINITION' "$tmp/Inspect.report")" -eq 33

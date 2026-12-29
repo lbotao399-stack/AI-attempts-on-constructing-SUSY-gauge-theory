@@ -1,0 +1,54 @@
+     1  A0 enough admissible samples
+  1791  A1 column change <= K^2 eps
+  1791  A2 row control 2Ld, Lf+dt, Lt
+   400  A3 covariance and mean difference
+   400  A4 joint entropy identity
+   400  A5 budget k^2 c/2 + a k m
+   800  A6 residual is Q-orthogonal to free increments
+  1600  A7 square completion on a slice
+  1600  A8 residual <= uk |completion|^2
+   400  A9 difference of normal equations
+   400  A10 paper forms of both normal equations
+   400  A11 held covariance and drift
+   400  A12 held entropy <= Gamma and <= Gamma_*
+   400  A13 log mass <= Lambda and <= Lambda_*
+   120  B1 normalization
+   120  B2 L1 <= sqrt(J)
+   120  B3 hypotheses of the boxed bound
+   120  B4 boxed bound with phase
+   120  B4a p_beta = (beta/b)^(1/2) p_b exp(lambda t)
+   120  B5 second-moment comparison with disagreements
+     1  B6 missing sqrt(y) costs a constant
+     1  B7 same marginals, different joint law
+     7  C1 X kills the filled-plus ket and D dies on its bra
+    40  C2 incoming sign (-1)^(m-r)
+    40  C3 block swap (-1)^(m|O|)
+    40  C4 marked mixed generator
+    40  C5 frame generator equals D X order on both chiralities
+    40  C6 commuting it past a word varies the rows
+    40  C7 retained residual, arbitrary tangents
+    40  C8 defect of a composition
+     1  C9 three-slot example is -1 twice
+    20  C10 no contact for one projection
+    40  C11 graph exponential, order p h and plus sign
+    16  D1 Clifford
+     1  D2 charge matrix exists and preserves chirality
+     4  D3 axial spin matrices are skew
+     4  D4 sum over nu of g A g = 2A
+     3  D5 R^2 = 1 + 2 sum >= 1, R <= 7
+     3  D6 mean of s^2 is 2 and lambda >= 1/98
+     3  D7 1-D and D^-1 - 1
+     3  D8 G is O(n)
+     3  D9 nearest-neighbour kernels
+     3  D10 G^T = -G in position space
+     3  D11 formula (C), opposite chirality entries
+     1  D12 formula (C1) = lambda A K / 2 by position sum
+     3  D13 formula (C1) in momentum space
+     3  D14 same-site reading vanishes, same-site variation does not
+     1  E1 powers of a
+     1  E2 one- and two-slot steps are neutral
+     1  E3 powers of M in the repair table
+  3600  E4 pair recursion
+     4  E5 S^{3/2} beats log y and loses to log M
+   200  E6 diagonal sum squared <= p J
+PASS 15713 checks in 53 groups

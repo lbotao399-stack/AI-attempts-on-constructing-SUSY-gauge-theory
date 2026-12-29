@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCoverCharacterPowers948.phase_period_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

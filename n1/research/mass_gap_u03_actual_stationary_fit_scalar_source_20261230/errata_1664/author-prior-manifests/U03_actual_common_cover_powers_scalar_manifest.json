@@ -1,0 +1,46 @@
+{
+  "scope": "Exact ordered fixed-A source difference, actual per-level volume scalar sum, true periodized absolute series and native-winding-compatible cover powers, geometric Taylor budget. Actual native QColor/curvature specialization still separate. No score.",
+  "base_manifests": [
+    "8f89343adf71ac318c696cf64e16417effc17f672a666d3a3321878df0909a11",
+    "f26330de5c6ca892196920dd8c18c5572bdc3db1c568c9f3cdeb239435180e84"
+  ],
+  "modules": [
+    {
+      "module": "ActualStationaryFixedPeriodOrderedDifference948",
+      "source_sha256": "9804438b6169d4f7db0ee81ae08d6de669697406baffc10a83963dc50df990cd",
+      "log_sha256": "1a8678a7f3179077cb5416338660cbbe474c97e6ae39a29a8a7554dc8565230b",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryFixedPeriodScalarSum948",
+      "source_sha256": "c44b114dcb1ead5446a684ee9fc1c84210ffc027e5afe1b2f1fdbc212b79e3a7",
+      "log_sha256": "7150631763e46119a03c2cb1e171b11c1424c75a56a41da25976c53ef36a03aa",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverPeriodSeries948",
+      "source_sha256": "63bb392284e69d1d35eebc944191d8e0321e5662aa9279f2d14c91fd271104ae",
+      "log_sha256": "a3d8469c8d31a7976441d05f9c2eb3675b9912b0faaa39a4551dfe3a060f226f",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverPowers948",
+      "source_sha256": "86e2a951c16e983e32c6334ed94299552031c897630b4f5bdb5602f67513580e",
+      "log_sha256": "a76723d3457a3e0b61dd1a23ec9eb651e825fe9f38939cc6cb45196c24b626dc",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryCoverCharacterPowers948",
+      "source_sha256": "44e85e17743c30539fb10abeea7965454c97a01f369c091034e993217a3e3c6b",
+      "log_sha256": "65a222b470241cd101bfb7a5db2e7c119a67b98c69362e860f212250311852d1",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryCoverTaylor948",
+      "source_sha256": "cb87abc853c867679d70ad13584456a62a01462d68260ad9fb86d08e62145647",
+      "log_sha256": "335f90d0ce0d14169f7e2bc4576f022f72cc53bd545e782bea0735c0d687c695",
+      "reports": 2
+    }
+  ],
+  "total_reports": 10
+}

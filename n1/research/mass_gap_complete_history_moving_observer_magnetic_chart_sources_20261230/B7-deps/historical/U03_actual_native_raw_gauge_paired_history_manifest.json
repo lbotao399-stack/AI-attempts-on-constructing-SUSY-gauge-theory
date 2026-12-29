@@ -1,0 +1,80 @@
+{
+  "note": "lean-audit/drafts/b7_group_author/U03_actual_native_raw_gauge_paired_history.md",
+  "note_sha256": "127f2c7439f09dee391c88c3f5c84c0400936880cfdf6b41435747d6745b7fe5",
+  "modules": [
+    {
+      "module": "ActualStationaryRawHaarGaugeChart944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHaarGaugeChart944.lean",
+      "sha256": "440b065cdd58724efb5da851c6049b6de2c766e192015ad1ef53c5939d4656d2",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryRawHaarGaugeChart944.log",
+      "log_sha256": "5a02b84e3b05f541f4975a468f8ba0ee0b3ecee738554124fb7245137dae3f1e",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryNativeTagHaarGaugeCylinder944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeTagHaarGaugeCylinder944.lean",
+      "sha256": "fa668c9ed91d8a4f8bba63d28f45283484ff70f7f08ed2dff55b17259b08bb56",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryNativeTagHaarGaugeCylinder944.log",
+      "log_sha256": "9c7e8911c28693d26939b3606a25af72d73f0edc98a94150af8e9a9fd5f55ea5",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryRawHistoryRead944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHistoryRead944.lean",
+      "sha256": "37c170390b5882f7121ce8ac481a9e48a06350532e876e5dcb35d3e26157cb93",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryRawHistoryRead944.log",
+      "log_sha256": "0f596ad1115d5c7a95554a7356ebad564cc9b4b2d18d2ce193f8c38b398e5863",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryRawHistoryAdmitted944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHistoryAdmitted944.lean",
+      "sha256": "834a44a2a5e3acf30a88b690faa8b95e2e403454d104161f993dd7704d3182e2",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryRawHistoryAdmitted944.log",
+      "log_sha256": "448de32968c39dc69d6842439912aa66c5f4d8ca259cbdf5e0cfb6ea9c2136ac",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryNativeRawStepObserver944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeRawStepObserver944.lean",
+      "sha256": "de2f813b59e97e526f262a8a9d5b210a105840096cb41a5583c826914105f2b3",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryNativeRawStepObserver944.log",
+      "log_sha256": "761f45dd7dda820184acb764c3b411b5745aae0e1c9f601bc3caafab331f5dcc",
+      "reports": 2
+    },
+    {
+      "module": "ActualStationaryRawPairedHistory944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawPairedHistory944.lean",
+      "sha256": "769725dedd594f784ca01976255e18218b059434ce7f7fd8e45c1fdd61397963",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryRawPairedHistory944.log",
+      "log_sha256": "d79825892618ddd63e6b3ab49be0e10ee047588df77d16e23d79c020559732b0",
+      "reports": 1
+    },
+    {
+      "module": "ActualStationaryNativeRawPairedStep944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeRawPairedStep944.lean",
+      "sha256": "d69c3399f06ebd0a97c14018b8dfe406dc3104ed081aa467ca4a27a568a75fde",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryNativeRawPairedStep944.log",
+      "log_sha256": "72ac6133741d2904f172d0cb477767bc6b354c08168ce69e2c2c3425e943f5a9",
+      "reports": 3
+    },
+    {
+      "module": "ActualStationaryInitialPhysicalHaar944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryInitialPhysicalHaar944.lean",
+      "sha256": "0bb6adfbf5f2c258191682663be421bb05311c3d9877de311e323d0cd16c4098",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryInitialPhysicalHaar944.log",
+      "log_sha256": "4527d80f2d85e7d0a1aa5f8fbe5948826fc497c01311d966d626bb98bd2f3ab2",
+      "reports": 4
+    },
+    {
+      "module": "ActualStationaryRawHistoryInitialHaar944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHistoryInitialHaar944.lean",
+      "sha256": "3c0bed5ff6506c445cb60292b10b1b634a8684ccef27f19926317a04926c7bcb",
+      "log": "lean-audit/drafts/b7_group_author/ActualStationaryRawHistoryInitialHaar944.log",
+      "log_sha256": "2c692cb9604a30c07601986b1a7af526f37f49fcc3ca525131d65c66bfbe5b74",
+      "reports": 1
+    }
+  ],
+  "reports": 19,
+  "scope": "true original raw conditional step gauge chart and all-depth actual relation-preserving finite history, admitted integrability/physical complete query and chart source remain, no signed all-history or grade"
+}

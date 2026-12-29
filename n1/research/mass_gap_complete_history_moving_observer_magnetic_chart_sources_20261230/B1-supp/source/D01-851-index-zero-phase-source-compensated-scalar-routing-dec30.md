@@ -1,0 +1,51 @@
+# Index-zero Fourier source at the same positive sea; exact compatible charge and missing charged scalar routing
+
+B1 source lane, OpenAI GPT-6, 2026-12-30. Input main fc6153ae448ef87632e3ca4d61661b96d6bc9e9e (#1669). Exact primary paths:
+- n1/research/mass_gap_d01_vanishing_sea_mass_20261229/analytic.md blob6479672ca8aa51fca852f510f41868e4f1c445a8 and source.md blob74fb77bf805a2f4a52abec18c636b0a808baaa30.
+- n1/research/mass_gap_d01_common_residual_trajectory_20261229/chirality.md blob57e1635e551400400ed8a058d42c704e083e63fb, (1)–(3), §2.
+- n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md blob99ccc444c8cc938df7160bc6f07061d8c77ef898, (2),(4)–(7); overlap_occupied_integrand_dec24.md blob2d7533f6e81eb64d8a9b608248764072445d4367; overlap_occupied_regions_dec24.md blob12b8fbc35cb90ba60fa0fa61975948fdc33c61af.
+- overlap_occupied_components_dec24.md blob78e89b5f5123d3c7a9104642d7f2c4751a5217e4 §5; overlap_occupied_reset_dec24.md blob24c9d1a2838b102f244d857bf10b0a29ab61f043 (7); overlap_division_local_dec24.md blob4eaabd8fabdb19f3d377fe7701b94e11e091efe7.
+- cubical_index_action.md blob6a75ba42ed36c7816789e5a38dad2c99fc919022.
+
+Companion to exact positive-height source algebra 1e0c6e11fa36ed387f11a0c376a08b4d68431c53f6a2dba3f35ce3045bbb80d6. This note gives an exact INDEX0 selection by the actual phase source, no arbitrary new local mask. It does not close the higher moment or absolute critical annulus and changes no score.
+
+## 1. Exact Fourier projection without changing the real sea
+
+Use unscaled original centered source; its bare mass coefficient with p_+,p_- true signed microscopic mass pairs has charge equation Q+2p_+−2p_-=ι by Chirality(1), with ι∈4Z. Let r full same-plus signed output pairs (Q=2r), preserving complete actual paired rows and same B/H records. Define W_r(z,θ;H) at formal m_+=az e^{iθ}, m_-=az e^{-iθ}; these variables are exactly the original two mass markers in Chirality(2), not a different real physical ensemble. On each admitted H the undivided polynomial satisfies
+
+    e^{irθ} W_r(z,θ;H)= e^{iιθ/2} W_r(z,0;H).
+
+Consequently for real ρ=m/a>0,
+
+    (1/Z_m)(1/2π)∫_0^{2π} e^{irθ} ∫ W_r(ρ,θ;H) dμ(H) dθ
+      = E_m[1_{ι=0} W_r(ρ,0;H)/p_m(H)].
+
+Here dμ precedes Pf exactly; p_m>0 on the admitted real positive sea division, and all finite θ values under integral are proof-only polynomial coefficient evaluations. For r=0 same formula gives P_m(ι=0) in the real sea. This is an exact way of selecting topology via a physical mass phase, not an independent index-dependent gauge choice or an insertion of an arbitrary nonlocal spectral test in the local mass generator. It works even when chirality-balanced kernel occurs.
+
+The native line polynomial from companion §1 proves on index0 the **unfiltered** r complete same-type source vanishes to order at least r in the single radial z. Indeed k_+=k_- are the kernel quaternion counts. With t selected same-plus kernel lines and r−t positive lines, surviving mass power is at least
+
+    k_+ + k_- − t + (r−t) = r+2(k_+−t) ≥ r.
+
+All unused positive-height factors contribute nonnegative even powers. Thus Fourier-projected undivided source has no lower Taylor orders on every fixed finite cutoff. No assumption of zero kernel on index0, which would be unnecessarily strong.
+
+## 2. Exact ordinary compatible degree and scalar extraction scope
+
+For compatible Rectangular actual fine P and coarse H with invertible (3), the raw C_S shifts exterior degree by −dim F_++dim G_+. The equality of base ranks in (4) means *relative* exterior degree is preserved exactly. The stationary occupied wedges B=1+C_gr and Y output graph are degree-preserving; graph exponent D_z is one particle and one hole. Each projected open receives the same creation/removal type; mixed contraction removes one of each. The actual analytic wave on both columns changes coefficient not number. Thus on the genuine compatible regular subbranch the integer relative charge is preserved, not only its parity or mod4. The two original mass parameters carry relative ±2 by the original raw source. If incoming unmarked regular arrays contain only neutral terms and every contribution to a generated regular component has that exact relative assignment, its products, Wick contractions, and logarithm retain charge 2(p_+−p_-). Hence scalar extraction of a short regular label, being degree0, has p_+=p_-.
+
+On such a restricted source class the extracted numerical scalar is a series B_N(z_+z_-) (with z_±=m_±/a), and therefore the same B_N(z²) for every θ. This is not a claim that every actual unmarked coefficient is neutral in this stronger integer sense. Regions explicitly guarantees modulo-four degree for all projected changes; the stronger claim here concerns exactly the compatible rank-preserving part. Homogeneous projection on a genuine rank-fixed vector equality removes only coefficients of other exterior degree. It cannot remove a genuine rank-changing physical contribution from the full source.
+
+## 3. Conditional index-zero compensated bound and exact analytic requirements
+
+If the **whole actual extracted scalar** b_N(z_+,z_-) is phase-blind (or a separately justified phase-blind extraction gives the same genuine normalized joint source with the same absolute Taylor bounds), define Y_{0,r}(z) by averaging e^{irθ} e^{-B_N(z²)} W_r(z,θ)/Z_0 over θ and same dμ. Chirality's exact phase projection then makes its lower coefficients 0 through r−1. Analytic §1–3 absolute named mass majorant is order-uniform in number of commuting square-zero names; the two-sign extension costs at most 2 per mass occurrence, as Chirality §2 states for normalized connected derivatives. To deploy the full compensated two-spurion analytic Taylor estimate here, use same fixed unmarked fit, signed occurrence labels, compensate the same numerical scalar series and shrink the common mass disk by a fixed factor; that extension and the phase-blind scalar are explicit requirements, not consequences of the phase projection alone.
+
+On that enlarged radius c√ρ, if actual uniform absolute norm bound is P_N√ρ at fixed output for positive-degree coefficient, then the tail beyond r at ρ is bounded by P_N √ρ (ρ/(c√ρ))^{r+1}=C_r P_N ρ^{(r+2)/2}. This does not suffice after division by ρ^r for r≥2 (at r=2 the bound still has P_N). Choose instead a larger proof-only analytic radius R=c ρ^α with α<1/(r+1); the original smallness induction requires P_NR→0 (which holds for original superpolynomial ρ and fixed α). Same bound P_NR yields remainder ≤C_r P_N ρ^{r+1−α r}=o(ρ^r) for fixed r. Nothing changes physical m= aρ or original fit. Thus once the whole phase-blind compensation and actual sharp leading derivative Y_{0,r}^{[r]}≤C_r β_N^r are established, real positive compensated empty normalizer near1 yields the desired index-zero same-type exterior Gram bound
+    E_m[1_{ι=0} det_H Gram(f_i K_m)]≤ C_r (β_N/a)^r.
+Filtering to nonzero heights with the same E_{>0} only decreases that determinant by native source positivity. This remains exterior distinct-line estimate and still doesn't bound repeated low line product. The r-th coefficient on index0 requires p_+=0,p_-=r by 2r+2p_+−2p_-=0. Therefore a sharp pure opposite mass r-marked source (β_N^r) is the exact required supplier; no arbitrary mixed degree pressure. This sharp r source is not furnished by #1669's single Probe derivative.
+
+## 4. Why the proposed phase-blind proof does not yet close the actual scalar
+
+The original Components §5 explicitly includes a **regular component containing a seed, tail event, long occupied term or other exception**, and excludes incoming K only from leading formula (4). Thus a genuine fine rank-changing repair/seed can in principle be integrated away into a regular coarse output (no output flag). The exact two-tree restoration ensures components retaining output flags stay K, but it does not show all fine charged components retain a flag forever. A regular output scalar short label with that fine history may be extracted numerically by Reset(7)/Analytic §1, and higher even coefficients allowed mod4 may then depend on phase. This is precisely the first unpaid compatibility in §2's unrestricted extension. No phase-blind b_N can be inferred simply from compatible graph degree or from the exact global anomalous Chirality(2). The latter explicitly lets the pure numerical exponent cancel as a FUNCTION before differentiating normalized readings. It does not assert phase independence of that exponent.
+
+One possible actual targeted input: show every charge-changing seed contributing to a short numerical scalar, on its complete identity-output filled stencil, carries true topological action cost. Original cubical_index_action(1) gives E≥9π²/5·|ν|/4 with β≈3 log(1/a)/π²: a one-charge action price e^{-βE}≤a^{27/5+o(1)}. Half this exponent still beats the order-two global scalar volume/mass cost a^−2. Short regular supports have n_b(X)<m_L fixed at plateau, thus site count O_{L}(b^4)=polylog x=o(β); on a true same-width local Gaussian component a fixed positive precision loss could cost exp(o(β)). But this is NOT yet a theorem: the original charge-rank-changing comparison may involve wider transported P_M projections, actual inherited fine support, complete conditional mean/couplings and history. Need show true rank/index local change implies the physical action lower on that complete same-history identity-output source, and extract a definite β fraction from the genuine original signed integrated seed bound with all other primitive costs. Generic e^{-c S_y²} flag gain only beats powers of x, not a^−2. A chart norm or global action bound alone doesn't supply a conditional relative occurrence estimate. No assertion that all phase-dependent coefficients are merely perturbatively small suffices either: finite powers of g cannot offset a^−2. Without this supplier (or exact topological charge routing in the original normalization), retain HOLD on actual phase-blind compensation and hence the positive-sea r bound.
+
+The exact Fourier index-zero identity and integer compatible degree are usable source algebra independent of the missing application. Nonzero-index sea contributions, distinct vs repeated low line majorants, sharp pure-sign r derivative, and all-family U08/U09 remain open. No score.

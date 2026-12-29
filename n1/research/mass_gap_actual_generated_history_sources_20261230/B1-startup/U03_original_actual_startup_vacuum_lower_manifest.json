@@ -1,0 +1,13 @@
+{
+  "scope": "Actual complete bare occupied startup and same-source selected compensated vacuum lower under original concrete analytical source/cap/fit/matched comparison; no full formal U03 or grade.",
+  "notes": [
+    {
+      "path": "U03-851-original-actual-complete-bare-startup-regular-forced-cap-dec30.md",
+      "sha256": "4097f7b00cdf99299cf0ac150bdc2860437b0efb25f6278ced6f509ceedffa28"
+    },
+    {
+      "path": "U03-851-original-actual-compensated-first-box-and-selected-period-vacuum-lower-dec30.md",
+      "sha256": "6fff94660c80b63d406c3e7003156c1ed8084f17de33b10eb8d584a582108fd1"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+  m=1 n=1 N=300 min floor 1.2e-03 max lhs/rhs Gram 1.0000 rect 0.9990
+  m=1 n=3 N=300 min floor 6.1e-01 max lhs/rhs Gram 1.0000 rect 0.9983
+  m=2 n=3 N=300 min floor 4.7e-07 max lhs/rhs Gram 0.7383 rect 0.6226
+  m=3 n=3 N=200 min floor 1.0e-07 max lhs/rhs Gram 0.4239 rect 0.1335
+  m=3 n=6 N=200 min floor 2.0e-06 max lhs/rhs Gram 0.3338 rect 0.2284
+  m=5 n=8 N=60 min floor 4.8e-06 max lhs/rhs Gram 0.1106 rect 0.0530
+  m=8 n=12 N=25 min floor 3.6e-06 max lhs/rhs Gram 0.0293 rect 0.0168
+random pairs 1385 worst [0.9999964375827521, 0.9989748794963826]
+  hill climb m=1 n=1 Gram: max ratio 0.999973
+  hill climb m=1 n=1 rect: max ratio 0.998731
+  hill climb m=1 n=2 Gram: max ratio 0.999995
+  hill climb m=1 n=2 rect: max ratio 0.982867
+  hill climb m=2 n=2 Gram: max ratio 0.697357
+  hill climb m=2 n=2 rect: max ratio 0.476208
+  hill climb m=2 n=3 Gram: max ratio 0.807943
+  hill climb m=2 n=3 rect: max ratio 0.444957
+volume: single-entry change in banded frames
+  m=  4 |half log ratio|=0.000663 floor=0.6195 rect bound=0.23407
+  m=  8 |half log ratio|=0.001444 floor=0.6078 rect bound=0.23857
+  m= 16 |half log ratio|=0.001445 floor=0.6028 rect bound=0.24053
+  m= 32 |half log ratio|=0.001445 floor=0.6028 rect bound=0.24054
+  m= 64 |half log ratio|=0.001445 floor=0.6028 rect bound=0.24055
+  floor from G=1 only, H=0.01: lhs 2.30 vs (1/2)|H-G|=0.49
+  floor from G=1 only, H=1e-06: lhs 6.91 vs (1/2)|H-G|=0.50
+  floor from G=1 only, H=1e-12: lhs 13.82 vs (1/2)|H-G|=0.50
+time 12.9

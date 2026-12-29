@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryCoverNativeTaylor948.native_cover_taylor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,60 @@
+{
+  "scope": "Strict actual native physical box/cover cardinal and exact original U01 Startup normalized gauge density with literal positive Haar collar normalizer, including actual zero branch. No complete current-step generator, root replay or grade.",
+  "source_locks": [
+    {
+      "path": "U03_actual_startup_graph_repair_source_packet_manifest.json",
+      "size": 4266,
+      "sha256": "328449fa12f1f70aa5270a9c6f70262d84a517449e8e31962ce0d7e83065c65c"
+    },
+    {
+      "path": "U03_actual_weighted_Wilson_current_EK_manifest.json",
+      "size": 2064,
+      "sha256": "87db855a8906f8e1c32a763548b9da361d5a7da6f916cbfd5f2abb5be78a9f76"
+    }
+  ],
+  "modules": [
+    {
+      "source": {
+        "path": "XuGap/ActualU03NativeConnectedCoverCard948.lean",
+        "size": 1520,
+        "sha256": "9ffaac317df17fda6b244627229c2b9cdc0f83f011a5afa88a00e8e2a5ee5cc3"
+      },
+      "log": {
+        "path": "ActualU03NativeConnectedCoverCard948.log",
+        "size": 245,
+        "sha256": "2e87a80d04afa41c9133502910bb64efa7da81ced8e83a8a24bcdf8ad30a5cd2"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualU03StartupGaugeDensity948.lean",
+        "size": 2737,
+        "sha256": "af5e3955174e662e37df9e6b932dab3d906e47e5fadfd12a6d6163f2795fd650"
+      },
+      "log": {
+        "path": "ActualU03StartupGaugeDensity948.log",
+        "size": 241,
+        "sha256": "7d0a82eb3fc59b0760e3e05e00c2136e4b43782a06fb7be87b4c0e816daac47d"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualU03StartupCollarPos948.lean",
+        "size": 2564,
+        "sha256": "882a2055772deb1e240e7ce6768c4ce28f43c5a6473783f0c97a358aa80d139f"
+      },
+      "log": {
+        "path": "ActualU03StartupCollarPos948.log",
+        "size": 373,
+        "sha256": "12f36339b06902a903437d13b5b4336733fb953eed9baad5937d86bd713f64ba"
+      },
+      "ordinary_author_reports": 3,
+      "observed_exit": 0
+    }
+  ],
+  "total_ordinary_author_reports": 7
+}

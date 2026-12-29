@@ -1,0 +1,2 @@
+'XuGap.ActualStationaryCoverPowers948.powCover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryCoverPowers948.period_pow' depends on axioms: [propext, Classical.choice, Quot.sound]

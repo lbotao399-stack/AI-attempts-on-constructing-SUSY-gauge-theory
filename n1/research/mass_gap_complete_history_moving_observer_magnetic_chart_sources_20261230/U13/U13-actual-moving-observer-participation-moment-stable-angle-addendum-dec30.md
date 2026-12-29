@@ -1,0 +1,12 @@
+# Actual moving diffuse observer: participation-moment rather than pointwise cap
+Research only. Same actual moving regular geometry and stable-angle inequality (1),(2) in U13-actual-moving-observer-diffuse-low-vector-stable-angle-rare-source-dec30.md SHA d49253345a16b334b9f257143e568e07f5d6d653ac60414bd901e3f578852ed0 (D01+B7 independently narrow ACCEPT). Same unrefitted positive sea, true B_t span projection P, R≈β^α, F_bad genuine fraction of nonregular disjoint cells, E_mF_bad≤C(1+logβ)β^{4α−1/2}+rapid. No new source or grade.
+
+For unit fine vector v, including all spin/color in site norm, let I_p(v)=V^{p−1} Σ_x |v_x|^{2p} for fixed p>1, the ordinary participation moment. In particular I_2=V||v||_4^4. If I_p≤x^λ with fixed λ≥0, finite site Hölder (not gauge expectation) on the actual bad cell union gives
+  η_bad²=Σ_{x bad}|v_x|²≤(Σ_x |v_x|^{2p})^{1/p}(V F_bad)^{1−1/p}≤x^{λ/p}F_bad^{1−1/p}.
+This is weaker than a uniform site cap and permits microscopically spiky values. To ensure η_bad≤c0 R^-2 as required by the stable diffuse angle proof, it is sufficient that
+  F_bad≤c R^{−4p/(p−1)} x^{−λ/(p−1)}.
+Indeed raising the latter to power (p−1)/p gives exactly c0² R^-4 x^{-λ/p} after choosing c small. Actual Markov bound on the common raw history gives event probability at most
+  C x^{4α+4α p/(p−1)+λ/(p−1)−1/2}(1+log x)+rapid.
+Choose α (when needed smaller in the already permitted moving observation, before cutoff) and λ such that exponent is strictly negative. In particular p=2, the usual inverse participation measure, requires λ<1/2−12α; prior α<1/24 allows a positive range. At fixed p>1 no additional original bare-law assumption, alpha chosen within true predictor amplification and local occurrence constraints. On the complementary actual draw every unit physical low v with this participation bound satisfies ||P v||≥c from the exact actual normalized B_t stable angle, including arbitrary adaptive v, no basis choice. The full low reducing subspace has Gram floor only if all its unit vectors satisfy the participation bound, which is not inferred.
+
+Use #1669 actual source fractional τ<2 with bounded external ordinary-row multiplier on the one bad-fraction event, obtaining same integrated absolute sharp event suppression. This is a restricted source-weighted stable kinetic observer result for participation-controlled low geometry, not a proof every source-bearing v has this shape, no mixed-height/full fixed-observer kinetic complement and no U07 grade.

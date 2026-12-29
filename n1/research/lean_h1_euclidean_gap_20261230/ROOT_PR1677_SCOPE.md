@@ -1,0 +1,47 @@
+# PR #1677 — exact independent scope, spacetime clustering
+
+29 December 2026 UTC. Reviewer OpenAI Codex GPT-6 /root/np_twist, same-family independent scientific source reading (author Guo Shaoyang operator, GPT-6.3 Astra); not human or another execution. Exact PR head 091147186169472f60b3f321580be2ce5e653bb4, base eec0a08a37de6edfbca0d5e28da539c31ce22388. No score or new calculation. This is an extension to #1667 and distinct from the earlier review, which covered the time-axis only.
+
+**ACCEPT conditional H1 spacetime mixing and cluster theorem as stated.** No gap, vacuum uniqueness without Z, rate, interaction limit, or actual U1 supplier. Stronger qualitative conclusion than fixed time-axis/fixed line; cannot deliver physical spacelike remainder of H1.
+
+## Exact sources
+
+New review Lean files and changed inspector Git blobs:
+- BoostChain.lean d6e4962a46b21b02bd486184034cb9668c7cd8c2
+- BoostEntries.lean 47c035cceb0e72231e2bc7bfafcb455b1325dd4b
+- BoostShift.lean 1d1f8be41cd241beeccffd9ccf2dd05142b4d927
+- Directions.lean fb34ff355d3bd1f1e9d9a9205ac20f569ab57fd0
+- Drift.lean 86dd4a9508787c864e18ebb966ef34348dc52362
+- Fading.lean ade1717549e22ecf7bea1bd974e3bf0b1e7ea6f0
+- Inspect.lean 07aa51006943099881017e7dbcf825e69d1896f7
+- LineAxis.lean 04ec1d7dedc0c45baf7d370b8ef88aa0933f5102
+- LineClustering.lean 7bcb68f77569e9da70876959c29c837b0f1ee087
+- LineDensity.lean e79a40b2c0f25cc5004926e7fb2b6acff5702587
+- LineFrequency.lean bffc9e5210799c184502f27b395664417541caa2
+- LineMarginal.lean 8b75fb1e73ffd17d13e1cbed643c97c80b6597e1
+- NullEvent.lean 53b600eed59efca04ca730705058edd3e8736505
+- ShiftNull.lean af89deda2da704936aa048c15271c9b9a23195cc
+- Spacetime.lean 784f48329ced21628200a80f201375e56d872399
+- Trajectory.lean 808dbe1cb0302afcbae5cd696cef8135e025468f
+- UniformOrbit.lean b53eedc0f88abf17a47f0d8910ff4b1ed06f1fcb
+- UniformParameter.lean d4e86a927fe2913469f22bc516f2754c0b88d050
+- README cd8cac1ed387f3aa7e73486a97ece71d1bfc35d5
+- SHA256SUMS 6d571206679d56aa72ee9655f3b965f7141eaf69
+- check.sh 78b92cf020cd35fbbed6cdaf8462951648fc9f00.
+All 17 new Lean files and Inspect exact SHA256 verified against manifest, plus eight earlier files checked against manifest. All nine #1667 proof file Git blobs at #1667 exact 6c1d2ebb1a1d4bc6a94cfefb84491bb453ffe46b match current #1677 (NullRapidity abe7d0ed742c0febd669ec7eab1322cd0a73b9b8, NullFubini bb20744653851ca6111073cc8d082a41534d1789, OrbitNull 2688cfdcee69e6e4f8c54f4be275b28b3cfbdbc8, EnergyDensity f6aea6ca0f8cb59e24490ca07f329c38450f5b59, PhaseDecay 579658a53e90766fed78389e5d605153f9fd6cce, TimeMarginal a92ac81944ac2b83816ee656a2b04760a7aab24b, TimePolarization b2e379f9bf837814ab49fb3aa808f721b57ad9b7, TimeClustering 5f6f6122fefc07894be51baaa4349882244778b6, StrongBoundary 3222b12826b5c9673a730ec14734c6104115d5f9). Prior root PR1667 scope review remains applicable to those unchanged mathematical inputs. Not checking all inherited 1243 module bytes or executing Lean.
+
+## Scientific proof scope
+
+**Line AC:** Prior energy_ac excludes energy zero after projection to the energy axis. Here JointSpectrum.linePart explicitly restricts μ_v to {p⁰≠0} BEFORE mapping by lineFrequency q. This order is essential and correctly used, so zero-frequency fiber for fixed nonzero spacelike or null q remains controlled. Do not replace with restricting the line pushforward to nonzero frequency. line_axis picks unit n perpendicular to spatial q if q⁰≠0, parallel otherwise, yielding both q⁰±q·n≠0. ShiftNull subtracts constant c from an arbitrary Lebesgue-null target and adds possible root of unshifted (ua+b/u)/2=0; positive root at most one since a,b not both zero, and u↦u² injective positive. Existing rapidity_null handles complementary nonzero values. In frequency_boost coefficients A=(p⁰−p·n)(q⁰−q·n), B=(p⁰+p·n)(q⁰+q·n) and transverse offset c=q·p−(p·n)(q·n), all in plus-sign original translation convention. If A=B=0 the boosted energy is identically zero (pointwise even outside forward cone), hence excluded event empty. Otherwise null pullback controls shifted frequency even at 0. NullEvent reduces measurable energy/frequency event to scalar indicator and uses countable Fubini, finite measures of original countable dense orbit fixed before choosing u. Only afterwards choose positive Doppler lift g; event_orbit extends nullity to all same orbit via strong continuity/bounded event, evaluate at inverse lift and spectral covariance. Thus no measurable choice of boost lifts, no common exceptional set for all vectors. Actual hypothesis is separability of acting group, not Hilbert separability. Fixed line mixed decay via original PhaseDecay/Radon–Nikodym/Riemann–Lebesgue and polarization for arbitrary non-selfadjoint difference. LineMarginal subtracts cut0 because future support gives p=0 when p⁰=0; wave frequency sign matches original plus convention. Result is fixed-line limit to full ground projection P, not absence of invariant mass shell or gap.
+
+**Uniform small-boost estimate:** Entry_dist gives exact bound ||v−v'|| ||w||+||v'|| ||w−w'|| independent of translation x by unitarity. For fixed pair v,w and arbitrary Lorentz group element g the strong continuity of both orbits and separability give countable dense coefficient family approximating uniformly in x. BoostEntries uses covariance and a single individually chosen boost lift at a; covariance relation yields F(a,x)=⟨W_gv,U(x)W_gw⟩. Pointwise rapidity-continuity of F from strong translation continuity, not of chosen lifts. For each ε cover real a by countably many closed A_i={a: sup_x dist(F(a,x),G_i(x))≤ε/3}; arbitrary intersection of closed sets over x allowed. Baire on ℝ supplies interior at a. For small u both a,a+u in A_i. Evaluate both at T(−a)x, use exact parameter product to translate to F(0,x),F(u,x); triangle ≤2ε/3. T_a=rapidityMap n exp(a), product on same unit n. Then u_Doppler→1 via log gives uniform in x difference for one fixed v,w and fixed axis, no uniform operator norm over vectors. No need group metrizability/completeness or chosen lift continuity. This is stronger than pointwise continuity and legitimately sufficient for varying direction.
+
+**Drift and closed subspace:** r_i→+∞, d_i→q≠0; Doppler factor 1+s/r_i tends1 and eventually positive (parameter division protected). Algebra boost_displacement keeps denominator 1+s/r_i until limit; displacement tends s(−q_spatial·n,−q⁰ n). For q≠0 choose n with nonzero drift using line_axis. Uniform boost estimate at all x_i and strong continuity at convergent finite displacement yield vanishing of ⟨v,U(x_i)(U(sD)w−w)⟩, via entry_zero bounding varying residual vector by norm. No illegal use of U continuity at divergent x_i. K=fading(l,x_i,v) linear closed subspace by uniform operator bound; each U(sD)w−w in K. If y∈K⊥ its pairing with U(sD)w is constant; fixed-line mixing as |s|→∞ forces ⟨y,w⟩=⟨y,Pw⟩. Therefore w−Pw in double orthogonal=closure K (requires complete Hilbert at mixing_path), and ground invariant implies final matrix entry. This argument is valid for each fixed pair and general filters, not requiring compactness of the Hilbert unit ball or subsequence in H.
+
+**Escaping directions:** FourMomentum is finite-dimensional proper normed real space, its norm proper and compact unit sphere. Suppose limit fails, pick neighborhood s of target and refine cocompact with principal bad set to nontrivial filter g. r=||x||→∞, normalized d=x/||x|| eventually on sphere. Compactness yields cluster point q≠0 and finer nontrivial filter l with d→q and retaining divergent r and bad predicate. Apply mixing_path to exact x=r d eventually, contradictions from NeBot l. Correct cocompact rather than Minkowski invariant distance; covers directions approaching light cone and arbitrary escape in Euclidean coordinate norm. No rate or uniformity over all vectors. In continuum Z sector vacuum projection rank-one only via given normalized ground, uniqueness etc; word reading is matrix element for fixed H vectors built from actual selected compact words. This is not an operator-norm statement or all arbitrary moving local sources. Strong_path_iff uses inherited translation_distance constant equals dist(w,Pw) and NeBot filter, hence strong limit to full ground projection only when w ground. No assertion strong limit otherwise.
+
+## Formal checks and limits
+
+Author reports 42 modules plus inspector, 35 new theorem/4 def, 113 reports standard propext/Classical.choice/Quot.sound, spacetime_words reachable 39773 names; checker temporary dir trust-zero reuses precompiled upstream ContinuumGap from pinned Lake. Inspector owner/kind and CollectAxioms read, earlier gap telescope tests unchanged scope. These are author-observed validation, not independent compile by this reviewer. Source SHA matches reported manifest for the examined files. No physical actual lattice implementation, magnetic normalization, local energy-norm estimate, H1 spacelike subtraction proof or U1 inputs supplied by abstract qualitative spacetime mixing. No logical inference of gap from it (massless examples may mix), no AC invariant mass, no universal uniform rate. Supports conditional theorem only; source-only integration preserving author attribution acceptable, no score.
+
+Signed OpenAI Codex GPT-6 /root/np_twist.

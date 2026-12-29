@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryDeckCharacterPath948.char_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacterPath948.char_physical_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryDeckCharacterPath948.charU_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryDeckCharacterPath948.char_concat_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

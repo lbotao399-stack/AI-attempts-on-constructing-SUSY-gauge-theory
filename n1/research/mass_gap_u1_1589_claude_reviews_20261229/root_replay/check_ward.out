@@ -1,0 +1,84 @@
+     2  A1 the bra ket is killed by X, and X dagger dies on the bra
+   208  A2 mixed bracket {X_i, Y_j - X_j} = N_ij
+   208  A3 all X and all Y anticommute
+    20  A4 brackets with the mark and the generator
+     6  A5 real structure and index
+     6  A6 DX = (D-1) C^-1 X^dagger on the filled ket
+     4  A7 singular strata are present
+   174  A8 Berezin word = i^k operator word, all strata
+     6  B1 L G = L M
+   144  B2 mass derivative of the integral = i^k L Y G v
+   144  B3 L X_l G v = L X_l M v - (k/2) L X_l v
+     6  B4 a real tangent: A skew, Gamma B Hermitian
+     6  B5 link derivative of the ket is -Y^T A Y / 2
+    60  B6 link derivative appends two fields on the right
+    72  B7 single contacts give -S-R, double contacts -D
+    72  B8 uncentered quartet
+    72  B9 value of the Haar integrand
+    72  B10 the marked identity (1)
+    18  B11 the double contact and the marked vacuum vanish at index 0 mod 4
+   126  B12 charge selection: a nonzero word has charge equal to the index
+     6  C1 K is skew, K C = B, B^T C = C B
+    24  C2 deletion form (2) at fixed links, spectator X_w
+    24  C2 deletion form (2) at fixed links, spectator X_w M
+    24  C3 the three deletion lines
+    24  C4 marked first row with the empty mark
+    24  C5 one deletion: L (DX)_i W v
+     6  C6 sink first field derivative is + L X_w X_i M v when the unmarked pair vanishes
+     1  D1 kernel of the two mixed blocks
+     1  D2 displayed readings
+     1  D3 fixed values
+     1  D4 half weighted checker value
+     1  D5 the test tangent is not Hermitian on the plus block
+    30  D6 centered minus physical profile derivative is [F0, D]/2
+    30  D7 C[F0, D] is symmetric
+    30  D8 trace of one entry
+     1  D9 entry 6/25
+     1  D10 spin parities
+     1  D11 conjugation of gamma matrices
+    41  D12 chord and collar
+    16  D13 AP summation by parts
+     4  D14 shifted current and profile error
+    40  D15 calibrated identity (3)
+    40  D16 slope of the mass quotient
+    40  D17 defect form
+     6  E1 kernel identities
+     6  E2 deletion on three letters, all index strata
+     6  E3 the subtracted insertion vanishes on the empty word
+    84  E4 constant trace on a mass pair is 4F + 2Z + internal
+    70  E5 internal terms vanish at index 0 mod 4
+    35  E6 equal chiralities: exactly 4F
+    84  E7 profiled trace
+     2  E8 index four: the like-chirality quartet survives with zero vacuum
+     1  E9 block values
+     3  F1 vacuum weight is positive
+     3  F2 a singlet current has no single source response
+    18  F3 the raw source pair is the contact
+    18  F4 entry formula s U_i = <P_i>
+     3  F5 trace plus the prescribed number is the full reading
+    20  F6 inverse Jacobian and U = -A V A
+    20  F7 full space evaluation (4b)
+    20  F8 two source Legendre coefficient
+     4  F9 inversion with the chirality lift is a symmetry
+     6  H1 center average (7)
+     3  H2 l^p sums with three colors
+     1  H3 comparison Gram
+     3  H4 three point modulus (11) and the two point constant
+     2  H5 powers of (8)-(10)
+    24  H6 exact shift and full interval recurrence
+    12  H7 signed trace on the narrow interval
+     4  H8 the narrow recurrence and the wide trace both fail
+    30  H9 absolute from signed trace
+    40  K1 centered triple (1)
+    40  K2 plateau reads L
+    40  K3 response formula (4)
+    40  K4 endpoint compensation
+    40  K5 telescoped one-hit map
+    40  K6 matched scheme difference
+    10  K7 triple exponent with subtraction signs
+     3  K8 invariant jets
+     1  K9 seven germ tests give the coordinate vectors
+    80  K10 finite probe table
+    20  K11 five readings recover the contacts
+    20  K12 reflected form
+PASS 2699 checks in 83 groups

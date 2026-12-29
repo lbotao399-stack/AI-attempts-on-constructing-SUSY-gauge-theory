@@ -1,0 +1,4 @@
+'XuGap.MagneticFock947.originalRawComparisonAppend944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawComparisonCross944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawGroupSignNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawGroupMode944' depends on axioms: [propext, Classical.choice, Quot.sound]

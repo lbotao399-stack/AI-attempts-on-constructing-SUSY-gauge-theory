@@ -1,0 +1,7 @@
+'XuGap.MagneticFock947.originalRawNormalStepDegree944' does not depend on any axioms
+'XuGap.MagneticFock947.originalRawNormalWordDegree944' does not depend on any axioms
+'XuGap.MagneticFock947.originalRawNormalPriceDegree944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawNormalWordPrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawModeLengthPartition944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawTotalModePrice944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.originalRawTotalComparisonPrice944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'XuGap.OriginalCompleteRawJointMeasure851.append_density_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCompleteRawJointMeasure851.whole_tag_weight_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalCompleteRawJointMeasure851.whole_joint_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalCompleteRawJointMeasure851.actual_whole_raw_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

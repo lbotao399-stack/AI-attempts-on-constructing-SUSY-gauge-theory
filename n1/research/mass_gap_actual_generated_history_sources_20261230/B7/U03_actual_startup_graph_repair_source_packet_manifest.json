@@ -1,0 +1,84 @@
+{
+  "scope": "New exact source-only Startup literal gauge/graph, connected cover, two-tree restoration and repair cyclic instruction finite range. No full primary integrated cap, no independent history occurrence, no Lean claim or grade. Excludes earlier #1654 archive and pending supplemental strict replays.",
+  "prior_locks": [
+    {
+      "path": "U03_actual_startup_graph_and_two_tree_source_manifest.json",
+      "size": 1155,
+      "sha256": "e63766bff77025eafc0019173ee0f27ae98a424267107ef0c60ddeccfad45248"
+    },
+    {
+      "path": "U03_actual_repair_instruction_finite_range_manifest.json",
+      "size": 1201,
+      "sha256": "4019bab001ead4157d019e6062d82096bcbfaa68d3f0c09fb33ad4062c761b50"
+    }
+  ],
+  "files": [
+    {
+      "path": "U03_actual_U02_startup_and_pointwise_rectangular_graph_source.md",
+      "size": 12661,
+      "sha256": "8f545989a26714c4c0671acd799bcb0fc79d1cd8427526fced8604216f9e4f1e"
+    },
+    {
+      "path": "U03_actual_connected_cover_parent_and_path_cost_source.md",
+      "size": 10710,
+      "sha256": "fffda9373d021af55e04746787cf0b289cb7193dc2acb2dcf29e9016debc7ab3"
+    },
+    {
+      "path": "U03_actual_two_tree_cover_and_restored_seed_price_source.md",
+      "size": 11004,
+      "sha256": "b8a357804094c48daf452947e56af64f8c05e1fc5827feab85b0143664937d15"
+    },
+    {
+      "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+      "size": 11768,
+      "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0"
+    },
+    {
+      "path": "U03_actual_repair_cyclic_instruction_check.py",
+      "size": 1481,
+      "sha256": "bf92a815c3cb11d867c6e1eadc4f65fb00f1d6bb84007d9766ba26347603215a"
+    },
+    {
+      "path": "U03_actual_repair_cyclic_instruction_check.out",
+      "size": 190,
+      "sha256": "5af4717c18954af8a27892d1292aece329b00f564c09c2000cc19bb985ad3647"
+    }
+  ],
+  "peer_receipts": [
+    {
+      "reviewer": "/root/b1_source",
+      "path": "U03_actual_U02_startup_and_pointwise_rectangular_graph_source.md",
+      "sha256": "8f545989a26714c4c0671acd799bcb0fc79d1cd8427526fced8604216f9e4f1e",
+      "verdict": "Narrow ACCEPT literal original f,w,W\u03b2, six faces per site, raw \u03b2 vs startup z_N; zero gauge branch; same AP, actual compatible augmented inverse and oriented \u03bb; C_s,Y square/cross zero, same D and output v_s once. No singular division or independent \u03bb."
+    },
+    {
+      "reviewer": "/root/u10_sector",
+      "path": "U03_actual_connected_cover_parent_and_path_cost_source.md",
+      "sha256": "fffda9373d021af55e04746787cf0b289cb7193dc2acb2dcf29e9016debc7ab3",
+      "verdict": "Narrow ACCEPT actual parent floor on lift, DFS cover compression C(1+n/L), full root paths and guards, true one-step geometry and farthest moment once. No primitive coefficient."
+    },
+    {
+      "reviewer": "/root/b1_source",
+      "path": "U03_actual_two_tree_cover_and_restored_seed_price_source.md",
+      "sha256": "b8a357804094c48daf452947e56af64f8c05e1fc5827feab85b0143664937d15",
+      "verdict": "Narrow ACCEPT actual support \u03bc_b n, per-child \u03bc_b n B, separate exponential reserves, tree count and exact log cancellation/restored clusters, actual once rare owner. Primary primitive hit and true factorization still named."
+    },
+    {
+      "reviewer": "/root/u13_probe",
+      "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+      "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0",
+      "verdict": "Narrow ACCEPT endpoint exclusion recurrence, cyclic 2/3 base, actual observed separated run factorization, auxiliary orbit mark excludes nonzero displacement, fixed U,g repaired link law only; retained priorities separate."
+    },
+    {
+      "reviewer": "/root/u10_sector",
+      "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+      "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0",
+      "verdict": "Narrow ACCEPT exact position-deletion and cyclic recurrence, separated unions, proper quotient symmetry and finite native window law. Not arbitrary priority or interacting signed independence."
+    }
+  ],
+  "finite_checker": {
+    "identity_checks": 41869,
+    "separated_union_joint_checks": 256,
+    "exit": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Strict actual original normalized complete site/bond/TREE and full sampled link law. Unit, signed linearity, finite sums and per-R unused link marginal retaining whole tree. No complete physical repair/generator or grade. Exact previous source note peer ACCEPT, root independent replay separate.",
+  "source": {
+    "path": "XuGap/ActualStationaryCompleteRawRead944.lean",
+    "size": 5422,
+    "sha256": "d43e843ce37eac80ae4b3bf1211852022efc640807c559fecc7b78658f452e74"
+  },
+  "log": {
+    "path": "ActualStationaryCompleteRawRead944.log",
+    "size": 625,
+    "sha256": "4973297cdc0e4295c9467b98fa2c0075241b8a7bdba12493efca30f5a59755a8"
+  },
+  "ordinary_author_reports": 5,
+  "observed_exit": 0,
+  "source_lock": {
+    "path": "U03_actual_complete_raw_tree_repair_source_manifest.json",
+    "size": 2479,
+    "sha256": "3aeb23bc8888d32efbccee716e89b28df7102fabad8e6440c33cb0cbbf51541f"
+  }
+}

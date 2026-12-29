@@ -1,0 +1,1371 @@
+{
+  "scope": "Missing source-only dependency closure for #1664 reference roots, exact local author source and prior frozen strict logs. Existing exact published source can be reused. No independent root replay or grade. External original XuGap roots already published, no recursive original donor replay claimed.",
+  "inventory_commit": "c71cc37834fbd5d21cac8547e1f9204c8b18dc3b",
+  "root_reported_current_main": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+  "roots": [
+    "ActualStationaryCoverNativeSpectral948",
+    "ActualStationaryOpenAliasMajorant948",
+    "ActualStationaryLiteralPathInversePacket948",
+    "ActualStationaryRectangularGraphRegister948"
+  ],
+  "author_closure_count": 66,
+  "missing_count": 23,
+  "missing_ordinary_author_reports": 41,
+  "missing_topological_order": [
+    {
+      "module": "ActualStationaryCoverTransportDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverTransportDefect948.lean",
+        "size": 2090,
+        "sha256": "03a69a0c4858bab1bb207325c2eefc3d86c9e7294035fe8341a7ef2ed1c12a33",
+        "git_blob": "527939cad14800a4cd2aeca183d94c64988fd430"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericDefect948",
+        "ActualStationaryCoverProduct948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverTransportDefect948.log",
+        "size": 132,
+        "sha256": "443fbeabf02395402d83124e1bda0d2470630d14aff9c97f681cb0fa3862196e",
+        "git_blob": "563aea5b6a6c45bf9707cabe9e38337d17a4e950"
+      },
+      "manifest": "U03_actual_common_cover_transport_read_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverPowers948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverPowers948.lean",
+        "size": 3118,
+        "sha256": "86e2a951c16e983e32c6334ed94299552031c897630b4f5bdb5602f67513580e",
+        "git_blob": "ea7d8f3957652763ebcddddceaf18bfb30d522e2"
+      },
+      "imports": [
+        "ActualStationaryCoverProduct948",
+        "ActualStationaryCoverPeriodization948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverPowers948.log",
+        "size": 222,
+        "sha256": "a76723d3457a3e0b61dd1a23ec9eb651e825fe9f38939cc6cb45196c24b626dc",
+        "git_blob": "5f81ac20a5a987539e07a78f0bf562125b0b047c"
+      },
+      "manifest": "U03_actual_common_cover_powers_scalar_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverTransportSource948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverTransportSource948.lean",
+        "size": 3987,
+        "sha256": "d8838aa5e71613f9ca7a71b13814e6638b189d46a94692573421fbba1602a11a",
+        "git_blob": "b9dd2cf8d62ac139ec4c7fb4c2b37c70571a0c05"
+      },
+      "imports": [
+        "ActualStationaryCoverTransportDefect948",
+        "ActualStationaryCoverPowers948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverTransportSource948.log",
+        "size": 262,
+        "sha256": "61c1064c30b588ab6d5c78c9fef3fec7fff92b7823044f0e2fbda0e23a79234e",
+        "git_blob": "34dbef8ec21ec70f5f17bc4c404029cd40f6ece4"
+      },
+      "manifest": "U03_actual_common_cover_transport_read_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryUnperiodizedDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryUnperiodizedDefect948.lean",
+        "size": 2560,
+        "sha256": "3276a091eaf87cd85bb972c7a62d1196059be54eaff059c8cba4b5923297e9ce",
+        "git_blob": "cb78a4bf8df433b49346f4d559f3e946bcefa106"
+      },
+      "imports": [
+        "ActualStationaryCoverTransportDefect948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryUnperiodizedDefect948.log",
+        "size": 131,
+        "sha256": "0767bfec7c8636bca670a805c2cf4bf521255d43feb4a9a9a2d09877e1b93c94",
+        "git_blob": "dfa33357ab33f5b7c3a580a6c68df247b6943d5d"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverSignSource948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverSignSource948.lean",
+        "size": 2390,
+        "sha256": "c428cb6c82547bb7344709604ab1c7363d4ddca5e8cd6359f6086e11c41eac88",
+        "git_blob": "3c261efca3d0bec3489164e52db1d2bfe896101e"
+      },
+      "imports": [
+        "ActualStationaryCoverTransportSource948",
+        "ActualStationaryUnperiodizedDefect948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverSignSource948.log",
+        "size": 258,
+        "sha256": "b9c22b20e7030f95d87a522ca735adafc5d6b76db46a512b3f288be7de43faf0",
+        "git_blob": "6a4ce384526311a3825cea2e9081e46334e7e1af"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryDeckCharacter948",
+      "source": {
+        "path": "XuGap/ActualStationaryDeckCharacter948.lean",
+        "size": 2053,
+        "sha256": "9d6d31ce30b885f8ee5be2869e6280263c010036a44008eb800ea881fcc73ac2",
+        "git_blob": "9dc17188c7bcfc1a8e057f1f1665312901b8ca06"
+      },
+      "imports": [
+        "ActualStationaryAPNativeDefect948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryDeckCharacter948.log",
+        "size": 340,
+        "sha256": "d93d15ed4369fcee6babc5cb96b91d77f84c18fe1f96bdb2ff01ce6b0393d955",
+        "git_blob": "28aa6866de8fd95f29cf996d485f8efe6ee6eff8"
+      },
+      "manifest": "U03_actual_complex_deck_character_source_manifest.json",
+      "ordinary_axiom_reports": 3,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryDeckCharacterPath948",
+      "source": {
+        "path": "XuGap/ActualStationaryDeckCharacterPath948.lean",
+        "size": 3891,
+        "sha256": "f495c299bd8e7a3de04e2059187eccd9911924db8298de0667d67506b9766f59",
+        "git_blob": "99019b0af17676c4099d18890bcfcbb4820ef2fc"
+      },
+      "imports": [
+        "ActualStationaryDeckCharacter948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryDeckCharacterPath948.log",
+        "size": 476,
+        "sha256": "f484b40bca1cf81233a1fafeb7c79f932817baabc57f26c2c894e837fdb255a1",
+        "git_blob": "87309f7b25254a425b283bb564e19e329764ec06"
+      },
+      "manifest": "U03_actual_complex_deck_character_source_manifest.json",
+      "ordinary_axiom_reports": 4,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverCharacterAlgebra948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverCharacterAlgebra948.lean",
+        "size": 1537,
+        "sha256": "e736c87d2f2f96cee06dcdd21a03e7fa21f3b3dceddadd3130988d633c252fd4",
+        "git_blob": "7abcc51afae167ea9eafb7e29e6e19084a454ba1"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericCharacter948",
+        "ActualStationaryDeckCharacterPath948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverCharacterAlgebra948.log",
+        "size": 137,
+        "sha256": "03272e58897b8b4cd206659229a1161a323d1c92718b5e8e9142667971cd3e97",
+        "git_blob": "26c0d0635c4247bf46ab0642a4370014984a8195"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverNativeRead948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverNativeRead948.lean",
+        "size": 2092,
+        "sha256": "a63d81befb4aa066f5739fed7c8a44ffb474dd60f97ff1ee2fd6c8ff425b0e03",
+        "git_blob": "6ff58d45f64177682f7a843aeea13cd68543c920"
+      },
+      "imports": [
+        "ActualStationaryCoverSignSource948",
+        "ActualStationaryCoverCharacterAlgebra948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverNativeRead948.log",
+        "size": 243,
+        "sha256": "91a5212bf4b4a746cef0b8fc0194f9ef53209aeabafebcaa7a3840d3defb730c",
+        "git_blob": "6b9e3a71a77248bc5dc41d5b3b78a139c29f56f9"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverTaylor948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverTaylor948.lean",
+        "size": 2810,
+        "sha256": "cb87abc853c867679d70ad13584456a62a01462d68260ad9fb86d08e62145647",
+        "git_blob": "f6b4c9b90e76bc65973fb1d0e2272eef5c15bc7c"
+      },
+      "imports": [
+        "ActualStationaryCoverPowers948",
+        "ActualStationaryCoverSeries948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverTaylor948.log",
+        "size": 226,
+        "sha256": "335f90d0ce0d14169f7e2bc4576f022f72cc53bd545e782bea0735c0d687c695",
+        "git_blob": "c77f54471252fdde8da9fa5886097ec32c520f40"
+      },
+      "manifest": "U03_actual_common_cover_powers_scalar_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverCharacterPowers948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverCharacterPowers948.lean",
+        "size": 2265,
+        "sha256": "44e85e17743c30539fb10abeea7965454c97a01f369c091034e993217a3e3c6b",
+        "git_blob": "fb7c0ccf92ba7833fcb7c7e308a3c793fc2867cf"
+      },
+      "imports": [
+        "ActualStationaryCoverPowers948",
+        "ActualStationaryCoverGenericCharacter948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverCharacterPowers948.log",
+        "size": 126,
+        "sha256": "65a222b470241cd101bfb7a5db2e7c119a67b98c69362e860f212250311852d1",
+        "git_blob": "3e41588b63827bd82993f6cdab7d8472dcbb9f1c"
+      },
+      "manifest": "U03_actual_common_cover_powers_scalar_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverPeriodSeries948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverPeriodSeries948.lean",
+        "size": 2016,
+        "sha256": "63bb392284e69d1d35eebc944191d8e0321e5662aa9279f2d14c91fd271104ae",
+        "git_blob": "6567608966dceca85507b9e08c563530eef0a93f"
+      },
+      "imports": [
+        "ActualStationaryCoverSeries948",
+        "ActualStationaryCoverPeriodization948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverPeriodSeries948.log",
+        "size": 118,
+        "sha256": "a3d8469c8d31a7976441d05f9c2eb3675b9912b0faaa39a4551dfe3a060f226f",
+        "git_blob": "791606e6bb99b017ae8fafdd213b7e896ef70e5b"
+      },
+      "manifest": "U03_actual_common_cover_powers_scalar_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverTaylorRead948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverTaylorRead948.lean",
+        "size": 3395,
+        "sha256": "988a455a25ad3caf06a24657b4ef66d9eb1ab01b3d9456fe6d16f2abf736548e",
+        "git_blob": "686313f7820a2681e27f3aa926982f9545340668"
+      },
+      "imports": [
+        "ActualStationaryCoverTaylor948",
+        "ActualStationaryCoverCharacterPowers948",
+        "ActualStationaryCoverPeriodSeries948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverTaylorRead948.log",
+        "size": 120,
+        "sha256": "024a029d2a63471d5a803b7af70c8dc560b22767f6397f7510394bed3efe564e",
+        "git_blob": "792752ca76e63468f00ce9e19bbe62f720ba64bb"
+      },
+      "manifest": "U03_actual_common_cover_transport_read_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverFlatten948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverFlatten948.lean",
+        "size": 1862,
+        "sha256": "29b6d6e6c158eec43742ad3a8707b329c53630951ccabe5f7e1c30c150ef9d8f",
+        "git_blob": "7da07567e3551337ec477de481a65004a0ca4c7d"
+      },
+      "imports": [
+        "ActualStationaryCoverNativeRead948",
+        "ActualStationaryCoverTaylorRead948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverFlatten948.log",
+        "size": 338,
+        "sha256": "47b0e83107fe863ef69d92ee703d0cbebecd4598ca05d262a6a1ec73c8aa73af",
+        "git_blob": "ab44d8fbd1c2d67aed9a1f9f66b66bd8fc347446"
+      },
+      "manifest": "U03_actual_common_cover_native_spectral_manifest.json",
+      "ordinary_axiom_reports": 3,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverTaylorSign948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverTaylorSign948.lean",
+        "size": 2543,
+        "sha256": "59469cad86316d28694c66a8a542c52de174e80f64c514c7c29416f292c83516",
+        "git_blob": "0f136b78a53d9eba84c4ae89d05f55ac6b634daf"
+      },
+      "imports": [
+        "ActualStationaryCoverTaylor948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverTaylorSign948.log",
+        "size": 237,
+        "sha256": "ca4b4168bff5f9daca210075b4bd703b0c60f6ff743f60a8d66e52ef930fb41d",
+        "git_blob": "6fcc99dcbde332c252b80d3fe62a7b9be819079c"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverDefectRead948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverDefectRead948.lean",
+        "size": 3488,
+        "sha256": "a01de7e739aad3356dc3141471b00db58dedd2df767c17ca99edd8c4eec8f366",
+        "git_blob": "1f5c72b823b93dbabaf28581fc98f5cf3f439bca"
+      },
+      "imports": [
+        "ActualStationaryCoverCharacterPowers948",
+        "ActualStationaryCoverTaylorSign948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverDefectRead948.log",
+        "size": 120,
+        "sha256": "2a9e51d2f4c7f8edfa3c3b361ad99ded7fd147404d0ab8a8d64bb5b2be9127bf",
+        "git_blob": "e8862b0f2625747b8124da43f59c1bdde36f044e"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverSignRead948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverSignRead948.lean",
+        "size": 5011,
+        "sha256": "a49f137052b45bc7429dabdc7720d51639161d5ee8ea9386d90e855acb446a01",
+        "git_blob": "d006fd75fb225092da1933e5aa50994206379ad5"
+      },
+      "imports": [
+        "ActualStationaryCoverTaylorRead948",
+        "ActualStationaryCoverTaylorSign948",
+        "ActualStationaryCoverDefectRead948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverSignRead948.log",
+        "size": 116,
+        "sha256": "550284449ede288f7c8aa4cba58a4d10b12b910310833804a959855b83524ff4",
+        "git_blob": "aad366a6117c809f91cd1ef4578c9ea3e09d96d0"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverSignSummable948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverSignSummable948.lean",
+        "size": 2098,
+        "sha256": "9a752cf94a960de9c98c89cb337caa6c81b9913b7a13ac46119f54169d76ec06",
+        "git_blob": "bc224e482079fc593dea5261b7adffe7c4b017ae"
+      },
+      "imports": [
+        "ActualStationaryCoverSignRead948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverSignSummable948.log",
+        "size": 132,
+        "sha256": "75d1e8838195b611983141927d0455d419765b41605af5727c004df47884231c",
+        "git_blob": "73ec82731bc2a5319cad07638d11223666bb2015"
+      },
+      "manifest": "U03_actual_common_cover_native_spectral_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverFlattenSign948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverFlattenSign948.lean",
+        "size": 2769,
+        "sha256": "af722f751613fddf001d5dbb7c31654d4d27df7ff2e7c893008a477ef947e159",
+        "git_blob": "604385bf5f071fbdf872ebfdb30e93690a4d2519"
+      },
+      "imports": [
+        "ActualStationaryCoverFlatten948",
+        "ActualStationaryCoverSignSummable948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverFlattenSign948.log",
+        "size": 125,
+        "sha256": "7199f8ec0bb241dbe616cf4fd1b57745d0339df9270fa0d7fec96125ce298cff",
+        "git_blob": "e896cd97798c0827989ce456e10bab2ca002b03c"
+      },
+      "manifest": "U03_actual_common_cover_native_spectral_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverNativeTaylor948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverNativeTaylor948.lean",
+        "size": 2454,
+        "sha256": "f8481d5fd19313e1ce37027a0bb1c16cab4807c088e752b946d10f12e5da6635",
+        "git_blob": "80c7fed6e6f0a0be975c159beaf30060dd1c3e61"
+      },
+      "imports": [
+        "ActualStationaryCoverSignSource948",
+        "ActualStationaryCoverTaylorSign948",
+        "ActualStationaryCoverTaylorRead948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverNativeTaylor948.log",
+        "size": 132,
+        "sha256": "41309a2cd2d59d0c50f4680fdf6adc43204638a41bf0bd537bd1fcaa16141c25",
+        "git_blob": "e8bd2c843c333e57b5fbebe766010d9154850048"
+      },
+      "manifest": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "ordinary_axiom_reports": 1,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryDeckCharacterDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryDeckCharacterDefect948.lean",
+        "size": 3393,
+        "sha256": "ec4a48e5e4fd186d3d66258cb3f514dd42c8d2f78bb16e29a0b0c440f112c49f",
+        "git_blob": "e458e282ea281fef0e67d9958cd62908be848037"
+      },
+      "imports": [
+        "ActualStationaryDeckCharacterPath948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryDeckCharacterDefect948.log",
+        "size": 367,
+        "sha256": "0b3144bfdbf3df79c2db8e72b685e5c1211574baeb266170bb817098bad6f20e",
+        "git_blob": "7d968a47171fbb7a53748a984460759ffaa4187f"
+      },
+      "manifest": "U03_actual_complex_deck_character_source_manifest.json",
+      "ordinary_axiom_reports": 3,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryCoverNativeSpectral948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverNativeSpectral948.lean",
+        "size": 5438,
+        "sha256": "072e47a804502f890ebcfd00080c79e206f8f5cd9b9e7a4c6269a805d25d6aef",
+        "git_blob": "a5f010e666b67612da18ef11f4856bdefe562c62"
+      },
+      "imports": [
+        "ActualStationaryCoverFlattenSign948",
+        "ActualStationaryCoverNativeTaylor948",
+        "ActualStationaryDeckCharacterDefect948"
+      ],
+      "author_log": {
+        "path": "ActualStationaryCoverNativeSpectral948.log",
+        "size": 270,
+        "sha256": "0df8bf377590893d3f01857a25041e242f0135ac32ac49eb696c8d58bdb2a887",
+        "git_blob": "7b4c28eab57c35b04993c6ad875c725c5f634f67"
+      },
+      "manifest": "U03_actual_common_cover_native_spectral_manifest.json",
+      "ordinary_axiom_reports": 2,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    },
+    {
+      "module": "ActualStationaryOpenAliasMajorant948",
+      "source": {
+        "path": "XuGap/ActualStationaryOpenAliasMajorant948.lean",
+        "size": 3835,
+        "sha256": "a8e3a4b169f4c93363dbb6e00924ef1e168bd8e7ed10b81e62506aa880f85e6a",
+        "git_blob": "915f132a516fdc7226fdd2ac6fc17bd9de99454d"
+      },
+      "imports": [],
+      "author_log": {
+        "path": "ActualStationaryOpenAliasMajorant948.log",
+        "size": 367,
+        "sha256": "b761b3cc851d8ac952da9e195bc5046961feffc5e7aa9dacbdf46159e10877e0",
+        "git_blob": "f12679e496f2263f329791bc66c54abaf8d08191"
+      },
+      "manifest": "U03_actual_open_end_alias_majorant_manifest.json",
+      "ordinary_axiom_reports": 3,
+      "scope": "Exact author strict observed EXIT0 from frozen prior batch; matching log bytes and report count. No independent root replay claim."
+    }
+  ],
+  "exact_already_published_count": 43,
+  "exact_already_published": [
+    {
+      "module": "ActualStationaryCoverGenericGroup948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverGenericGroup948.lean",
+        "size": 2323,
+        "sha256": "06ca8c9cd1551470648fd09860f5299d38e6e7d9a92753970af6c5dea4812e9a",
+        "git_blob": "7978236fc78231e2208c950d4db21b085dba45a7"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverGenericGroup948.lean",
+          "git_blob": "7978236fc78231e2208c950d4db21b085dba45a7"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverGenericDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverGenericDefect948.lean",
+        "size": 2856,
+        "sha256": "bd63df786804236bb14245b41652d69fa41c4bdc7578dacea769ab5bed579e2e",
+        "git_blob": "e1dcf38988894581ae66ed6d0dfa2e718758dc89"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericGroup948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverGenericDefect948.lean",
+          "git_blob": "e1dcf38988894581ae66ed6d0dfa2e718758dc89"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverMajorant948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverMajorant948.lean",
+        "size": 1705,
+        "sha256": "252ad2cc56bd20a7ad6a561db996cd7e911bf30d3f88ab220ec525764a46ae7e",
+        "git_blob": "7a3c19add2ac473bf4bd5680a13974b52fd15cba"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverMajorant948.lean",
+          "git_blob": "7a3c19add2ac473bf4bd5680a13974b52fd15cba"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverProduct948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverProduct948.lean",
+        "size": 2335,
+        "sha256": "92863972181eb18de0cdea2091c246bcee0ae65dd4d67ee800d2a0d103882f04",
+        "git_blob": "14e95aa14c09fa0da08aa745ad1647dad0871a31"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericGroup948",
+        "ActualStationaryCoverMajorant948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverProduct948.lean",
+          "git_blob": "14e95aa14c09fa0da08aa745ad1647dad0871a31"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverPeriodization948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverPeriodization948.lean",
+        "size": 3131,
+        "sha256": "a2fd13dbb9202333eac2582328f32466d8f86d7b35bb9ed962815b394c782969",
+        "git_blob": "d205c2383ad0b38de720170e71440ac7c22d934a"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericGroup948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverPeriodization948.lean",
+          "git_blob": "d205c2383ad0b38de720170e71440ac7c22d934a"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverGenericCharacter948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverGenericCharacter948.lean",
+        "size": 2322,
+        "sha256": "3094b7a22363afd5d417ba5a5ca79dd371b99242bab9fe79c178ac0ed97a819c",
+        "git_blob": "1c01c8a3b2c801e0afaa856c804f5b6c1bff9e78"
+      },
+      "imports": [
+        "ActualStationaryCoverPeriodization948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverGenericCharacter948.lean",
+          "git_blob": "1c01c8a3b2c801e0afaa856c804f5b6c1bff9e78"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryAPSpinCocycle948",
+      "source": {
+        "path": "XuGap/ActualStationaryAPSpinCocycle948.lean",
+        "size": 2761,
+        "sha256": "4bbeb1fac5c22814469b13b191c863855c94d31b83a6bb65783811c5b969a31f",
+        "git_blob": "008025ace3f0f139a2ecc75480f2264603dce34f"
+      },
+      "imports": [
+        "ActualNativeTorusWeight"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_ap_full_physical_geometry_dec29/ActualStationaryAPSpinCocycle948.lean",
+          "git_blob": "008025ace3f0f139a2ecc75480f2264603dce34f"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryAPNativePath948",
+      "source": {
+        "path": "XuGap/ActualStationaryAPNativePath948.lean",
+        "size": 4405,
+        "sha256": "4c30f4b1c943d44d5a477af9ee5f3218e2a7f28d8d8de4237b87d499bfcc84e4",
+        "git_blob": "62676ee8dbd15291d992fc3b0c6ffb7f5980a172"
+      },
+      "imports": [
+        "ActualStationaryAPSpinCocycle948",
+        "ActualNativePhysicalSignPath"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_ap_full_physical_geometry_dec29/ActualStationaryAPNativePath948.lean",
+          "git_blob": "62676ee8dbd15291d992fc3b0c6ffb7f5980a172"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryNativeProjectorSource948",
+      "source": {
+        "path": "XuGap/ActualStationaryNativeProjectorSource948.lean",
+        "size": 2072,
+        "sha256": "7018c9d2a12c3850e3ff21b02ef2b7e6780a7e0864dcd7cba0990d71355cf995",
+        "git_blob": "46182fbdb44dd8e17f0e1115e18f0eee378bb6e4"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_reflected_positive_native_orientation_dec29/ActualStationaryNativeProjectorSource948.lean",
+          "git_blob": "46182fbdb44dd8e17f0e1115e18f0eee378bb6e4"
+        }
+      ]
+    },
+    {
+      "module": "NativeStationaryInheritanceWeight947",
+      "source": {
+        "path": "XuGap/NativeStationaryInheritanceWeight947.lean",
+        "size": 4905,
+        "sha256": "ef13a6d618100c766b649fbbd5dcc16141e4f7843d201dc3a67dce8a5e46d594",
+        "git_blob": "afa9e7aaf5a2a2957488ccb78d5ee1d89cf22922"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229/NativeStationaryInheritanceWeight947.lean",
+          "git_blob": "afa9e7aaf5a2a2957488ccb78d5ee1d89cf22922"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryWeightedGramProduct948",
+      "source": {
+        "path": "XuGap/ActualStationaryWeightedGramProduct948.lean",
+        "size": 3230,
+        "sha256": "6a023b14d230ed098c4d6a3964accba75f1252282b9eda319cd908405b04a398",
+        "git_blob": "fd4e4680ef832afecb4988a8b2c872f4d0ee2338"
+      },
+      "imports": [
+        "NativeStationaryInheritanceWeight947"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_occupied_Gram_inverse_dec29/ActualStationaryWeightedGramProduct948.lean",
+          "git_blob": "fd4e4680ef832afecb4988a8b2c872f4d0ee2338"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryNativeSignDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryNativeSignDefect948.lean",
+        "size": 2237,
+        "sha256": "98985af0cb421a3d7c8175692e4546d9ec1748a064b3f423a3c358526d25e30c",
+        "git_blob": "8ec416598eed697a1a4bca210facf1bea1412bba"
+      },
+      "imports": [
+        "ActualStationaryNativeProjectorSource948",
+        "ActualStationaryWeightedGramProduct948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_reflected_positive_native_orientation_dec29/ActualStationaryNativeSignDefect948.lean",
+          "git_blob": "8ec416598eed697a1a4bca210facf1bea1412bba"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryAPNativeDefect948",
+      "source": {
+        "path": "XuGap/ActualStationaryAPNativeDefect948.lean",
+        "size": 4135,
+        "sha256": "ab87a11ac3df2945096001e7d9e22ad47759d257b5aec9a011aa9b74faf407a9",
+        "git_blob": "ba76d9014197e05b868343bd7048e41729b5e099"
+      },
+      "imports": [
+        "ActualStationaryAPNativePath948",
+        "ActualStationaryNativeSignDefect948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_ap_full_physical_geometry_dec29/ActualStationaryAPNativeDefect948.lean",
+          "git_blob": "ba76d9014197e05b868343bd7048e41729b5e099"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCoverSeries948",
+      "source": {
+        "path": "XuGap/ActualStationaryCoverSeries948.lean",
+        "size": 2395,
+        "sha256": "673cf71d7f5cde7d65e26d5628f72aff58eb8d2ba09b8f65817f7cc6a1e6d340",
+        "git_blob": "a0a9c00ccb58c3b20993940783239b17251d9334"
+      },
+      "imports": [
+        "ActualStationaryCoverGenericGroup948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_common_cover_fixed_A_dec29/ActualStationaryCoverSeries948.lean",
+          "git_blob": "a0a9c00ccb58c3b20993940783239b17251d9334"
+        }
+      ]
+    },
+    {
+      "module": "NativeStationaryMarkedGeometry947",
+      "source": {
+        "path": "XuGap/NativeStationaryMarkedGeometry947.lean",
+        "size": 4177,
+        "sha256": "29fd603916c979899595af29f5eb29bda22cb257cfc04bf68a6d87100a58e9cc",
+        "git_blob": "05e7b04692d4d6e151e3a37360c2180cd8a0bf9d"
+      },
+      "imports": [
+        "NativeStationaryInheritanceWeight947"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229/NativeStationaryMarkedGeometry947.lean",
+          "git_blob": "05e7b04692d4d6e151e3a37360c2180cd8a0bf9d"
+        }
+      ]
+    },
+    {
+      "module": "NativeStationaryMarkedRows947",
+      "source": {
+        "path": "XuGap/NativeStationaryMarkedRows947.lean",
+        "size": 3384,
+        "sha256": "68264297f35876a9eeb9c4260aea56f6a48cd84890b7b01099567b7abcc0feb1",
+        "git_blob": "dea4ce509f89012c763a60939a579aa879abdcd9"
+      },
+      "imports": [
+        "NativeStationaryMarkedGeometry947"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229/NativeStationaryMarkedRows947.lean",
+          "git_blob": "dea4ce509f89012c763a60939a579aa879abdcd9"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCountableMarkedProduct948",
+      "source": {
+        "path": "XuGap/ActualStationaryCountableMarkedProduct948.lean",
+        "size": 3176,
+        "sha256": "a5f8c96673b0182ea00abf0637e5fb1d73b22889ada689810c57d785aae3e7b4",
+        "git_blob": "974124dfbe219cf4b45b4f08a2c121cf1579768d"
+      },
+      "imports": [
+        "NativeStationaryMarkedRows947"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryCountableMarkedProduct948.lean",
+          "git_blob": "974124dfbe219cf4b45b4f08a2c121cf1579768d"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCountableMarkedRow948",
+      "source": {
+        "path": "XuGap/ActualStationaryCountableMarkedRow948.lean",
+        "size": 3455,
+        "sha256": "22311673c61c30f095cf3458f2a5f945f108346062d6b71c3e9c429759dcc3d6",
+        "git_blob": "00fff12c40dc55ecc56c5d6935212ebcc73189b1"
+      },
+      "imports": [
+        "ActualStationaryCountableMarkedProduct948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryCountableMarkedRow948.lean",
+          "git_blob": "00fff12c40dc55ecc56c5d6935212ebcc73189b1"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCountableMarkedEval948",
+      "source": {
+        "path": "XuGap/ActualStationaryCountableMarkedEval948.lean",
+        "size": 1606,
+        "sha256": "2aba866dd1cf0d30ace5f0283f79dc2f86e53aa6c589b4390a2139ba6accc049",
+        "git_blob": "1c31a6353924e33926ae6adeff70394eb6be4fad"
+      },
+      "imports": [
+        "ActualStationaryCountableMarkedRow948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryCountableMarkedEval948.lean",
+          "git_blob": "1c31a6353924e33926ae6adeff70394eb6be4fad"
+        }
+      ]
+    },
+    {
+      "module": "NativeStationaryInverseJets947",
+      "source": {
+        "path": "XuGap/NativeStationaryInverseJets947.lean",
+        "size": 2181,
+        "sha256": "4473aa4090126db9f2500a10152787ff4d915b77e19f60b05c4b92c8a21e83b3",
+        "git_blob": "7093b4900922ccc1feac332f047eea04f28a3bf3"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229/NativeStationaryInverseJets947.lean",
+          "git_blob": "7093b4900922ccc1feac332f047eea04f28a3bf3"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryGeneratedJets948",
+      "source": {
+        "path": "XuGap/ActualStationaryGeneratedJets948.lean",
+        "size": 5880,
+        "sha256": "8ddf61eb7bf0d5aa97af5cc6eeb907da01c6652ebe3957d7212995dbd1317986",
+        "git_blob": "611e3e0b10c04273828867246354e1b95fa23199"
+      },
+      "imports": [
+        "NativeStationaryInverseJets947"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229/ActualStationaryGeneratedJets948.lean",
+          "git_blob": "611e3e0b10c04273828867246354e1b95fa23199"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryGeneratedRoster948",
+      "source": {
+        "path": "XuGap/ActualStationaryGeneratedRoster948.lean",
+        "size": 2126,
+        "sha256": "8d199bbc2cc699178e3384b24ee67422967733367af2d5afce1d74b10db8d94c",
+        "git_blob": "031bfcbf9078a966269955da6afc70f1f64ce3ad"
+      },
+      "imports": [
+        "ActualStationaryCountableMarkedEval948",
+        "ActualStationaryGeneratedJets948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryGeneratedRoster948.lean",
+          "git_blob": "031bfcbf9078a966269955da6afc70f1f64ce3ad"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCompletePathBudget948",
+      "source": {
+        "path": "XuGap/ActualStationaryCompletePathBudget948.lean",
+        "size": 2843,
+        "sha256": "0ba227b7fc57ef04251a2711f5465ab39fcf9e781b14255c193c7cda963fcdeb",
+        "git_blob": "b12d6d46516bbd82a4b36440743f22c935fcce4a"
+      },
+      "imports": [
+        "ActualStationaryCountableMarkedProduct948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePathBudget948.lean",
+          "git_blob": "b12d6d46516bbd82a4b36440743f22c935fcce4a"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCompleteRadius948",
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRadius948.lean",
+        "size": 2391,
+        "sha256": "eb013ad107478af6d70e72fa566539c54b9d0b54f6a6755ec0aeedc93d39a25b",
+        "git_blob": "2810978497381d41439889df28e362a820298958"
+      },
+      "imports": [],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteRadius948.lean",
+          "git_blob": "2810978497381d41439889df28e362a820298958"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCompletePathRows948",
+      "source": {
+        "path": "XuGap/ActualStationaryCompletePathRows948.lean",
+        "size": 4046,
+        "sha256": "4c3bc3f811fb7e1c948becc213c8dede6219bf5cd1f300074878c21da328bc1c",
+        "git_blob": "91503e5521088ed6e602232d8e603be8267a8eb5"
+      },
+      "imports": [
+        "ActualStationaryCompletePathBudget948",
+        "ActualStationaryCompleteRadius948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompletePathRows948.lean",
+          "git_blob": "91503e5521088ed6e602232d8e603be8267a8eb5"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryCompleteFamilyBudget948",
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteFamilyBudget948.lean",
+        "size": 2960,
+        "sha256": "a58e839df119fa456dd0f82f5d0fc7ececb8519fbb90117f0b1872a62b39385d",
+        "git_blob": "ff7740465ab19394f48153943fb77fbe71f07df1"
+      },
+      "imports": [
+        "ActualStationaryGeneratedRoster948",
+        "ActualStationaryCompletePathRows948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_complete_intrinsic_native_history_dec29/ActualStationaryCompleteFamilyBudget948.lean",
+          "git_blob": "ff7740465ab19394f48153943fb77fbe71f07df1"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryGeneratedRosterAdd948",
+      "source": {
+        "path": "XuGap/ActualStationaryGeneratedRosterAdd948.lean",
+        "size": 2263,
+        "sha256": "59d212df4fd8066385f628a087c2b00450e3dbeb4b5c3be6d9523b8b4cde1010",
+        "git_blob": "dcd743ff0be41b797b9a0c837b6d44a87820f49b"
+      },
+      "imports": [
+        "ActualStationaryGeneratedRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryGeneratedRosterAdd948.lean",
+          "git_blob": "dcd743ff0be41b797b9a0c837b6d44a87820f49b"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryLiteralPathFamily948",
+      "source": {
+        "path": "XuGap/ActualStationaryLiteralPathFamily948.lean",
+        "size": 5020,
+        "sha256": "b1c75b03812efc0cb0ebf81ff3690722cd51f416f8f37d4a552097914d7f38ae",
+        "git_blob": "1b57f429a4de26addcbe1e8544606c86503916af"
+      },
+      "imports": [
+        "ActualStationaryCompleteFamilyBudget948",
+        "ActualStationaryGeneratedRosterAdd948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryLiteralPathFamily948.lean",
+          "git_blob": "1b57f429a4de26addcbe1e8544606c86503916af"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryGeneratedJetRoster948",
+      "source": {
+        "path": "XuGap/ActualStationaryGeneratedJetRoster948.lean",
+        "size": 3077,
+        "sha256": "ef92eaa8476ad3b7ae70e7cea14c3dd99d4012060b0106d74b98487804394c59",
+        "git_blob": "5727b41cb808eaf0b797b7317783bc213c7f3f9a"
+      },
+      "imports": [
+        "ActualStationaryGeneratedRosterAdd948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryGeneratedJetRoster948.lean",
+          "git_blob": "5727b41cb808eaf0b797b7317783bc213c7f3f9a"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryGraphRoster948",
+      "source": {
+        "path": "XuGap/ActualStationaryGraphRoster948.lean",
+        "size": 2368,
+        "sha256": "d58ab860ea73f00e312503115289e46a7850cf201344d535c8bbc1010b49e46f",
+        "git_blob": "ea4bcd6b115b4e81ff2796ac2c4b9425eaa1ae0e"
+      },
+      "imports": [
+        "ActualStationaryGeneratedJetRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryGraphRoster948.lean",
+          "git_blob": "ea4bcd6b115b4e81ff2796ac2c4b9425eaa1ae0e"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryLiteralPathPacket948",
+      "source": {
+        "path": "XuGap/ActualStationaryLiteralPathPacket948.lean",
+        "size": 5169,
+        "sha256": "5080f3a42f0b411d4a3f46f6d0e75f3e71d40c602b2dff42fcf5ec9c69b63d43",
+        "git_blob": "927d9a328d8782428cebf61d54b24406c9240b5a"
+      },
+      "imports": [
+        "ActualStationaryLiteralPathFamily948",
+        "ActualStationaryGraphRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryLiteralPathPacket948.lean",
+          "git_blob": "927d9a328d8782428cebf61d54b24406c9240b5a"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryLiteralPathNeumann948",
+      "source": {
+        "path": "XuGap/ActualStationaryLiteralPathNeumann948.lean",
+        "size": 5121,
+        "sha256": "8430b6930bbaba6b3eb292a62350726854c1e28264c1595abaa197f012c9e15f",
+        "git_blob": "b54c86ae128b5e3d5ffeb608945ad8e7753f755f"
+      },
+      "imports": [
+        "ActualStationaryLiteralPathFamily948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryLiteralPathNeumann948.lean",
+          "git_blob": "b54c86ae128b5e3d5ffeb608945ad8e7753f755f"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryWeightedGramSeries948",
+      "source": {
+        "path": "XuGap/ActualStationaryWeightedGramSeries948.lean",
+        "size": 4680,
+        "sha256": "cdbe31341cb2d55856dc6654e48be92067e82a85e16b2d0ab330da7e6b95f215",
+        "git_blob": "368959fb48cb4688cd98a0b59846985c67a96eeb"
+      },
+      "imports": [
+        "ActualStationaryWeightedGramProduct948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_occupied_Gram_inverse_dec29/ActualStationaryWeightedGramSeries948.lean",
+          "git_blob": "368959fb48cb4688cd98a0b59846985c67a96eeb"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryWeightedGramNeumann948",
+      "source": {
+        "path": "XuGap/ActualStationaryWeightedGramNeumann948.lean",
+        "size": 4270,
+        "sha256": "37e2e52399fa9cf370c351f0112ab81b8966ddbb52e7432685267d0b69d257d6",
+        "git_blob": "b6f411ba279729e441cbea3b0d915447329150f6"
+      },
+      "imports": [
+        "ActualStationaryWeightedGramSeries948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_occupied_Gram_inverse_dec29/ActualStationaryWeightedGramNeumann948.lean",
+          "git_blob": "b6f411ba279729e441cbea3b0d915447329150f6"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryLiteralPathInverseRead948",
+      "source": {
+        "path": "XuGap/ActualStationaryLiteralPathInverseRead948.lean",
+        "size": 6647,
+        "sha256": "a502479511fb2c9963a3cc21213f9e201e6e92f40702dc6e2023c9bf7717720f",
+        "git_blob": "8d21128e23756840e12828ae4541c60994ebf9c7"
+      },
+      "imports": [
+        "ActualStationaryLiteralPathNeumann948",
+        "ActualStationaryWeightedGramNeumann948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryLiteralPathInverseRead948.lean",
+          "git_blob": "8d21128e23756840e12828ae4541c60994ebf9c7"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryInverseRoster948",
+      "source": {
+        "path": "XuGap/ActualStationaryInverseRoster948.lean",
+        "size": 4138,
+        "sha256": "8ff67e30c88d74c9811adc7e6daa8020057db7836cab72dd8faffc34652c6d29",
+        "git_blob": "e0b19d58e516d0a73ac4e9d7ef6c4802aaf02019"
+      },
+      "imports": [
+        "ActualStationaryGraphRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_curved_stationary_countable_roster_20261229/ActualStationaryInverseRoster948.lean",
+          "git_blob": "e0b19d58e516d0a73ac4e9d7ef6c4802aaf02019"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryUncollapsedInverseRoster948",
+      "source": {
+        "path": "XuGap/ActualStationaryUncollapsedInverseRoster948.lean",
+        "size": 4647,
+        "sha256": "546fb334e44436ab2090072e15d9fef98aefd7152d4de8d9aeeb6738d08ea76c",
+        "git_blob": "d7d1676ac17fc61c491a9241db4388b4e881314e"
+      },
+      "imports": [
+        "ActualStationaryInverseRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryUncollapsedInverseRoster948.lean",
+          "git_blob": "d7d1676ac17fc61c491a9241db4388b4e881314e"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryLiteralPathInversePacket948",
+      "source": {
+        "path": "XuGap/ActualStationaryLiteralPathInversePacket948.lean",
+        "size": 5781,
+        "sha256": "102ef5b0dcea2458f0712eea80a1b14179626598c4a53cf40b09387c6064b6d6",
+        "git_blob": "31067ebefd566eb574afc2d334c736e569a7d15e"
+      },
+      "imports": [
+        "ActualStationaryLiteralPathPacket948",
+        "ActualStationaryLiteralPathInverseRead948",
+        "ActualStationaryUncollapsedInverseRoster948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryLiteralPathInversePacket948.lean",
+          "git_blob": "31067ebefd566eb574afc2d334c736e569a7d15e"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryRectQuaternion948",
+      "source": {
+        "path": "XuGap/ActualStationaryRectQuaternion948.lean",
+        "size": 2658,
+        "sha256": "74eee229799f29ffca8c362ac2ce6a6621c0bf650fa715a7619d32dc1ceaaf75",
+        "git_blob": "cc410601ce998fa41d3086148f0592a8498f3429"
+      },
+      "imports": [
+        "ActualNativeQuaternionicMatrix"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_native_rows_sampled_band_dec29/ActualStationaryRectQuaternion948.lean",
+          "git_blob": "cc410601ce998fa41d3086148f0592a8498f3429"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryRectangularCompression948",
+      "source": {
+        "path": "XuGap/ActualStationaryRectangularCompression948.lean",
+        "size": 3405,
+        "sha256": "7fef4ed7d9fd3e1914c266f2009a4b6943cee46c4c0dfb1a233382ea465def64",
+        "git_blob": "6f37ede1ba4e35443c88bc62f3d3d2ef215c3aa4"
+      },
+      "imports": [
+        "ActualStationaryRectQuaternion948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/XuGap/ActualStationaryRectangularCompression948.lean",
+          "git_blob": "6f37ede1ba4e35443c88bc62f3d3d2ef215c3aa4"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryRectangularRows948",
+      "source": {
+        "path": "XuGap/ActualStationaryRectangularRows948.lean",
+        "size": 4284,
+        "sha256": "85adbded9fec96e052dff131d21d051c9e7d188cbca6cedd29cc006afb134f1a",
+        "git_blob": "bdfad53eb25b33bcf49815b8bf1fb3bc33b6c552"
+      },
+      "imports": [
+        "ActualStationaryRectangularCompression948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/XuGap/ActualStationaryRectangularRows948.lean",
+          "git_blob": "bdfad53eb25b33bcf49815b8bf1fb3bc33b6c552"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryRectangularEnds948",
+      "source": {
+        "path": "XuGap/ActualStationaryRectangularEnds948.lean",
+        "size": 4058,
+        "sha256": "5b636668b6642668fc7aaf4cfafaa3615da47766333e9cc49174e2a9609c3eb5",
+        "git_blob": "6208e2fc9fa970c53fd0b38f49e35e8b53990738"
+      },
+      "imports": [
+        "ActualStationaryRectangularRows948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_rectangular_short_cover_20261229/XuGap/ActualStationaryRectangularEnds948.lean",
+          "git_blob": "6208e2fc9fa970c53fd0b38f49e35e8b53990738"
+        }
+      ]
+    },
+    {
+      "module": "ActualStationaryRectangularGraphRegister948",
+      "source": {
+        "path": "XuGap/ActualStationaryRectangularGraphRegister948.lean",
+        "size": 4070,
+        "sha256": "472338bec82e9eec411c3541367a5fdcb6c7ba4dbdba6dc5c3e3c50957bb2d55",
+        "git_blob": "770c2f1c264c58eb413abefb640874c490a034c4"
+      },
+      "imports": [
+        "ActualStationaryRectangularEnds948"
+      ],
+      "published": [
+        {
+          "path": "n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230/XuGap/ActualStationaryRectangularGraphRegister948.lean",
+          "git_blob": "770c2f1c264c58eb413abefb640874c490a034c4"
+        }
+      ]
+    }
+  ],
+  "external_original_published": [
+    {
+      "module": "ActualNativeTorusWeight",
+      "published": [
+        {
+          "git_blob": "dabf2fd52d85a7becd04377cbef162d04fe612a6",
+          "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeTorusWeight.lean"
+        }
+      ]
+    },
+    {
+      "module": "ActualNativePhysicalSignPath",
+      "published": [
+        {
+          "git_blob": "25aff3ac7f9f7116d95f277a1e3b44afb0db08be",
+          "path": "n1/research/mass_gap_native_color_reality_flat_twist_20261228/ActualNativePhysicalSignPath.lean"
+        }
+      ]
+    },
+    {
+      "module": "ActualNativeQuaternionicMatrix",
+      "published": [
+        {
+          "git_blob": "2faa100d42b54f904628d4aa094eb811acf4ff88",
+          "path": "n1/research/mass_gap_native_actual_quaternionic_occupied_energy_20261228/ActualNativeQuaternionicMatrix.lean"
+        }
+      ]
+    }
+  ],
+  "prior_author_manifest_pins": [
+    {
+      "path": "U03_actual_common_cover_transport_read_manifest.json",
+      "size": 2036,
+      "sha256": "f26d2d370a5cc86798a0f5ac799801f19feaaf33542c4446c864c68f4729e0ca",
+      "git_blob": "d3b3644c160c32209a82703780529a9dce9e0195"
+    },
+    {
+      "path": "U03_actual_common_cover_powers_scalar_manifest.json",
+      "size": 2086,
+      "sha256": "61c2d6bf4cd8640ed5dd0de09c2ac916485184ef28ce44f84cadac981a5c6641",
+      "git_blob": "262d203ecb1c334b652715b5a81238d7ede2e41c"
+    },
+    {
+      "path": "U03_actual_common_cover_native_sign_specialization_manifest.json",
+      "size": 2514,
+      "sha256": "2bb8d01550dfc3be4351c51c62d98fab5ac75c803aeac6a7ddce9c9434cf56ed",
+      "git_blob": "2dc8492630e9b26778f91f5bbcf080957bcfc480"
+    },
+    {
+      "path": "U03_actual_complex_deck_character_source_manifest.json",
+      "size": 1010,
+      "sha256": "2ead24e722e17de8ffa04548d41f247dc0296edc39739ad200c10f1e708fea9d",
+      "git_blob": "757841e364ac126a52f09fe3bbc6e865baa2e5cc"
+    },
+    {
+      "path": "U03_actual_common_cover_native_spectral_manifest.json",
+      "size": 2027,
+      "sha256": "12117d5bfddfe1855a1665a6c002ff13391a716295bc41640b56bbdba8b340a9",
+      "git_blob": "21edf02aecc3881d22ccfaf0afb64693559e5530"
+    },
+    {
+      "path": "U03_actual_open_end_alias_majorant_manifest.json",
+      "size": 508,
+      "sha256": "f768a927830ed6db85a93c028bec947c0b94f6b70982b2020d04d1acfe083a03",
+      "git_blob": "ea5dc7d1f53cb91429e0cfa3e608bc21281946c5"
+    }
+  ],
+  "stdout_only_existing": {
+    "ActualStationaryRectangularGraphRegister948": "6 ordinary reports observed strict author stdout; no fresh disk log; source already exact published",
+    "ActualStationaryLiteralPathInversePacket948": "5 ordinary reports observed strict author stdout; no fresh disk log; source already exact published",
+    "lock": {
+      "path": "U03_actual_uncollapsed_literal_path_inverse_manifest.json",
+      "size": 2900,
+      "sha256": "335d38176714d0d0757855663980caa7237e1f25746fe37d2576434942ce135c",
+      "git_blob": "61f99b7bb71b9c2e172aaa6c1ea14ef24c142511"
+    }
+  }
+}

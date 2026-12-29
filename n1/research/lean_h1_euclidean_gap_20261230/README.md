@@ -27,7 +27,7 @@ its norm and one and take its negative logarithm.
 
 The strict reverse bound matters. On a two-level space with energies
 $0$ and $e>0$, $\|B-P\|=\exp(-e)$ and $P_e=1\ne P$. Thus equality at
-the threshold cannot eliminate the upper atom. The argument also
+the threshold cannot eliminate the upper atom by norm information alone. The argument also
 explains why convergence on each fixed vector would be insufficient.
 On a diagonal sum with positive energies $1/j$ tending to zero,
 $B^n$ converges strongly to the ground projection but $\|B-P\|=1$.
@@ -96,6 +96,122 @@ The readings are defined in its spectral calculus. Identifying them with
 a family of regulated Euclidean observables and deriving a common rate
 from the selected interacting functional are further physical tasks.
 
+## The closed threshold in a Lorentz sector
+
+This extension to [#1651](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1651)
+uses **abb2ada654d849314c5832525421a34c9da5738a**. Earlier reviews apply to their stated versions.
+
+At $e>0$ add separability of the acting group. The original H1 terminal
+already assumes second countability. Then the three conditions above are
+also equivalent to $P_e=P$, and to convergence of every word's rescaled
+reading to zero. Neither Hilbert space separability nor a continuous or
+measurable selection of boost lifts is needed.
+
+Write $D=B-P$. For $m=2(n+1)$ let
+$R_n(v)=\exp(em)|\langle v,B^m v\rangle-\langle v,Pv\rangle|$.
+The following steps separate the spectral limit from the group argument.
+
+| Step | Proof and scope |
+|---|---|
+| [EdgeSymbol](EdgeSymbol.lean) and [Endpoint](Endpoint.lean) | The powers of $1_{p^0\ge e}\exp(e-p^0)$ have a common bound of one on the whole symbol space and converge pointwise to $1_{p^0=e}$. Under the invariant mass bound, the two operators are $\exp(e)D$ and $P_e-P$. Use the strong calculus on each vector. |
+| [EdgeReading](EdgeReading.lean) and [WordEdge](WordEdge.lean) | Under this bound, $\lim_n R_n(v)=\inf_n R_n(v)=\|(P_e-P)v\|^2$. Even without assuming the bound, $P_e=P$ iff for each word and each $\epsilon>0$ some $n$ has $R_n(v)<\epsilon$. The band inverse gives the lower estimate at **every** $n$. |
+| [BoostFibres](BoostFibres.lean) | Fix a unit direction and put $a=p^0-\langle\mathbf p,n\rangle$, $b=p^0+\langle\mathbf p,n\rangle$. Three different positive boost parameters cannot all solve $au^2-2eu+b=0$ at one momentum. The three pulled back projections have zero product. For contractions $P_i$ with this property and $P_i x_i=x_i$, telescoping gives $\|x_1\|\le d(x_1,x_2)+d(x_2,x_3)$. |
+| [OrbitTriple](OrbitTriple.lean) and [NoEnergyAtom](NoEnergyAtom.lean) | A nonzero vector $v$ at energy $e$ would give such fixed vectors of norm $\|v\|$ by inverse boosts. Cover the orbit by countably many balls of radius $\|v\|/4$ using strong continuity and separability of the acting group. Three distinct parameters in one ball contradict the inequality. Hence **no_positive_energy** holds even without a gap hypothesis. |
+| [ClosedThreshold](ClosedThreshold.lean) | The vanishing projection removes the endpoint term. Under the bound, $(\exp(e)D)^n v\to0$ for every vector. This is a strong limit. It gives no decay in operator norm at the critical exponent. |
+| [OptimalMass](OptimalMass.lean) | If $0<r=\|D\|<1$, **optimal_mass** identifies $-\log r$ as the greatest admissible positive invariant mass bound and proves both the closed cut and the strong limit there. If $D=0$, **admissible_rates** gives every positive exponent. |
+
+The absence of a fixed **energy** atom is compatible with a sharp invariant
+mass shell. The three-boost argument by itself supplies no absolute continuity,
+measured value of $r$ or strict contraction for a particular physical model.
+
+## Absolute continuity and real-time clustering
+
+This further step uses **c71cc37834fbd5d21cac8547e1f9204c8b18dc3b**. The
+[AI review of #1660](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1660#issuecomment-8195793972)
+by Claude Opus 5.6 pointed out why separability matters. Give the Lorentz
+group the discrete topology and take its permutation action on the Hilbert
+space of square summable functions on the positive mass hyperboloid with
+**counting** measure. Adjoin an invariant vacuum. Use diagonal spectral
+multipliers on the hyperboloid and evaluation at zero on the vacuum.
+Every orbit map is continuous for the discrete group. A unit point mass
+at rest is an energy eigenvector at $m>0$, even though the invariant mass
+bound $m$ holds. This example tests the separability assumption of the
+Lorentz argument. It does not satisfy the H1 group hypotheses.
+
+Keep the separable acting group. For **every** vector $v$, push its scalar
+spectral measure to the energy axis and restrict it to $\mathbb R\setminus\{0\}$. Then **energy_ac** proves absolute continuity with respect to
+Lebesgue measure. Therefore
+
+$$
+ \langle v,U(t,0)w\rangle \longrightarrow \langle v,Pw\rangle
+ \qquad (|t|\to\infty).
+$$
+
+This uses neither a gap nor uniqueness of the ground state. In a continuum
+sector, $P$ has rank one and the limit is exactly the product of vacuum
+readings. This applies to arbitrary fixed vectors including compact field
+words. It says nothing about decay rates, uniformity on the unit ball, or
+absolute continuity of invariant **mass**.
+
+| Step | Lean argument |
+|---|---|
+| [NullRapidity](NullRapidity.lean) | The positive parameters that carry $(ua+b/u)/2$ into any null set missing zero form a null set. Use differentiable inverse branches off the turning value, a linear image at that value and a reciprocal map if $a=0$. This covers both null rays, including the constant-zero case. |
+| [NullFubini](NullFubini.lean) | For countably many finite measures, the same positive parameter works by Fubini and countable intersection. Apply this to the images of a single vector by a countable dense sequence in the group. |
+| [OrbitNull](OrbitNull.lean) and [EnergyDensity](EnergyDensity.lean) | Only after selecting the parameter choose a boost lift. The pulled back event kills a dense subset of the orbit, hence the whole orbit by strong continuity. Apply this to the inverse lift of the initial vector and use covariance. No measurable choice of lifts or common exceptional set for all vectors is required. |
+| [TimeMarginal](TimeMarginal.lean) and [PhaseDecay](PhaseDecay.lean) | On joint support, zero energy forces zero momentum. Subtracting $P$ leaves exactly the off-zero integral. Apply Radon–Nikodym and Riemann–Lebesgue at frequency $-t/(2\pi)$ in the supplied translation convention. |
+| [TimePolarization](TimePolarization.lean) and [TimeClustering](TimeClustering.lean) | Complex polarization recovers mixed entries with no self-adjointness assumption on the oscillatory difference. **word_cluster** uses the same vacuum normalization and the same words as the Euclidean test. |
+| [StrongBoundary](StrongBoundary.lean) | Unitarity and ground invariance give $\|U(x)w-Pw\|=\|w-Pw\|$ at every translation. Thus convergence in norm to the displayed projection occurs exactly for ground vectors. |
+
+## Leaving compact sets in spacetime
+
+This extension uses **eec0a08a37de6edfbca0d5e28da539c31ce22388**.
+The [scope review of #1667](ROOT_PR1667_SCOPE.md) applies to the
+previous time-axis result only.
+
+For a complete Hilbert space, the same separable acting group and every
+fixed pair of vectors, [spacetime_mixing](Spacetime.lean) gives
+
+$
+ \langle v,U(x)w\rangle \longrightarrow \langle v,Pw\rangle
+ \quad\text{as }x\text{ leaves every compact subset of }\mathbb R^4.
+$
+
+The direction can vary arbitrarily, even close to the light cone.
+**spacetime_words** subtracts the vacuum product in a continuum sector.
+**strong_path_iff** characterizes norm convergence to $Pw$ on any
+nontrivial path filter. It holds precisely when $Pw=w$.
+
+1. [LineAxis](LineAxis.lean) chooses a unit spatial direction $n$ such
+   that both $q^0\pm\mathbf q\cdot n$ are nonzero for a given $q\ne0$.
+   Use a perpendicular axis when $q^0\ne0$ and a parallel one otherwise.
+   Along a boost the line frequency $q^0p^0+\mathbf q\cdot\mathbf p$
+   has the form $(ua+b/u)/2+c$. The preimage of a null set is null
+   unless $a=b=0$, when the boosted energy vanishes.
+   [LineDensity](LineDensity.lean) restricts to nonzero energy **before**
+   taking the marginal. The resulting measure is absolutely continuous
+   even at frequency zero. [LineClustering](LineClustering.lean) then
+   applies the Fourier argument to each nonzero line.
+2. For one fixed pair the boosted coefficients are uniformly approximated
+   in $x$ by a countable set of orbit coefficients. At fixed $x$ they
+   depend continuously on rapidity. [UniformParameter](UniformParameter.lean)
+   uses Baire on the countable cover by closed uniform error sets. An
+   interval in one such set translates to a neighborhood of the identity
+   by the boost product law. Thus [BoostEntries](BoostEntries.lean) gets
+   control uniform in $x$ without choosing continuous lifts.
+3. If $x_i=r_i d_i$, $r_i\to+\infty$ and $d_i\to q\ne0$, the boost with
+   factor $1+s/r_i$ has displacement tending to
+   $sD$, where $D=(-\mathbf q\cdot n,-q^0 n)$ can be chosen nonzero.
+   [BoostShift](BoostShift.lean) shows that the matrix entry with right
+   vector $U(sD)w-w$ tends to zero. The space of such vanishing right
+   vectors is closed by unitarity. Every vector in its orthogonal
+   complement pairs equally with $w$ and $Pw$ by fixed-line mixing.
+   Taking the double orthogonal complement gives the desired limit in
+   [Trajectory](Trajectory.lean).
+4. [Directions](Directions.lean) restricts a hypothetical failing filter
+   to a cluster direction on the compact unit sphere. Step 3 contradicts
+   failure on that finer filter. No rate or uniformity over all unit
+   vectors follows.
+
 ## Inputs still needed for a physical application
 
 The [input table](INPUTS.md) tracks the original argument types.
@@ -138,7 +254,7 @@ Use the [pinned H1 environment](../mass_gap_formal_20261227/README.md#5-reproduc
 In that Lake directory build the existing target **XuGap.ContinuumGap**
 once. Run **lake env bash ../lean_h1_euclidean_gap_20261230/check.sh**.
 The script writes new objects only into a temporary directory.
-The seven proof modules query 23 theorems and two predicate definitions.
+The 42 proof modules query 102 theorems and 11 definitions.
 [Inspect.lean](Inspect.lean) is a separate read-only client. It checks the
 declaration owners and kinds, recursively collects axioms, checks the upstream terminal
 is used by both chart implications, and compares their leading binders, including implicit and instance
@@ -149,10 +265,16 @@ The remote CPU run used Lean 4.19.0, mathlib
 **c44e0c8ee63ca166450922a373c7409c5d26b00b**, and the commands
 **lean -j1 --trust=0 -o MODULE.olean MODULE.lean** in dependency order
 with the checked upstream objects on LEAN_PATH. The client used the same flags.
-All 25 reports had exactly the standard axioms **propext**,
+All 113 reports had exactly the standard axioms **propext**,
 **Classical.choice**, **Quot.sound**. The client recorded **TELESCOPE identical 20**
 twice. It visited 61,248 names for **gap_and_euclidean_decay** and
 61,270 for **word_readout_from_continuum**, including library
-and generated declarations. [SHA256SUMS](SHA256SUMS) binds the exact sources.
+and generated declarations. The **optimal_mass** query visited 31,846 names.
+The **energy_ac** and **word_cluster** queries visited 37,594 and
+39,365 names respectively. The inspector requires the latter to use
+the orbit and null-set steps, polarization and Riemann–Lebesgue.
+The **spacetime_words** query visited 39,773 names and requires the
+line marginal, uniform boost estimate, drift, closed subspace and compactness steps.
+[SHA256SUMS](SHA256SUMS) binds the exact sources.
 This is a kernel check and author-side scope audit. No grading or independent
 physical sign-off is claimed.

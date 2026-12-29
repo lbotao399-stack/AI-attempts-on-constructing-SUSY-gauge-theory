@@ -1,0 +1,21 @@
+mask term int mu_j' * density * <Om+,W Psi>  (what the smooth identity adds)
+  charge -2 word, index 0    widths .2,.05,.0125: +0.000000 +0.000000 +0.000000  sharp boundary value +0.000000
+  charge  0 word, index 0    widths .2,.05,.0125: +0.000000 +0.000000 +0.000000  sharp boundary value +0.000000
+  charge  0 word (0,3)       widths .2,.05,.0125: +0.779504 +0.782906 +0.783183  sharp boundary value +0.783132
+  charge -2 word, index 2    widths .2,.05,.0125: -0.694415 -0.695901 -0.695977  sharp boundary value -0.695994
+  width 0.2: ||mu-chi||_1=0.0750  sup|mu'|=7.5
+  width 0.05: ||mu-chi||_1=0.0187  sup|mu'|=30.0
+  width 0.0125: ||mu-chi||_1=0.0047  sup|mu'|=120.0
+clip: max plaquette/(eta+8d0)=1.000000  max straight path/(2 L d0)=1.000000  (must be <=1)
+  |y| exponent ['-2', '2', '2']
+  relevant: M0s ['-3/2', '3', '2']  MsN ['-1', '4', '2']
+  unread:   M0s ['1/2', '1', '0']  MsN ['-1', '2', '0']
+  at eps=eps1=1/100: relevant MsN -47/50 unread MsN -49/50 both < -1/20: True  relevant M0s -29/20
+  a_N^(1/20) with a_N=a0 exp(-(3pi^2/11)(x_N-x)): rate 3pi^2/ 220
+  rare price wins for loss const 10 from loglog x=2.09 (log x=8.1); S^2/x there = 1.92e+00
+  rare price wins for loss const 1000 from loglog x=2.63 (log x=13.9); S^2/x there = 9.61e-01
+  loglog x=3: S^2/x_N = exp(-2.1)
+  loglog x=4: S^2/x_N = exp(-22.6)
+  loglog x=5: S^2/x_N = exp(-98.4)
+  loglog x=6: S^2/x_N = exp(-331.4)
+time 7.9

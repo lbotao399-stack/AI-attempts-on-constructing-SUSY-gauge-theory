@@ -1,0 +1,76 @@
+{
+  "scope": "Original raw native whole tag law exact complete query/local marginal/reindex; no signed all-history comparison or grade",
+  "modules": [
+    {
+      "module": "XuGap.ActualStationaryNativeTagQueryRead948",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeTagQueryRead948.lean",
+      "sha256": "5811f74abbec535f1bdc20edc82ffa5a5eaa79409a9980fefe8135277a5137d3",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeTagQueryRead948.log",
+      "report_sha256": "6ccce8acf084466a1ff929612545595041d9713792040e0c2e518a76f0552784",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryFiniteTagSubset944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFiniteTagSubset944.lean",
+      "sha256": "4e8d895f5fbbfb0ae9fa90af2acfa7cd8fceb05f19576b3a5b49b24368f5bc69",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryFiniteTagSubset944.log",
+      "report_sha256": "8d301c380088e034b068965e557ac28fa2600254367618d378c019fa1c7b0020",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryTwoStageTagMarginal944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryTwoStageTagMarginal944.lean",
+      "sha256": "f4368ecde9b8f916720d4116e355f80e9dccfc1a15e3993a15a997ce8320eee9",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryTwoStageTagMarginal944.log",
+      "report_sha256": "3efbb5a573a4b60acfc83fa6cf8411ae10edcaccef994fe5066913f129acdcf3",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryNativeWholeTagMarginal944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeWholeTagMarginal944.lean",
+      "sha256": "b81968ff89fa2864769fc38c6f94beb5c3d0976082919e2b5c4136d695f4bb6e",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeWholeTagMarginal944.log",
+      "report_sha256": "9fadbe64463c9797afb3405166f7f6ef6b7db4cef602ee2ee38e742566a470b4",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryTagRestriction944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryTagRestriction944.lean",
+      "sha256": "e089f96313d0a9cb0500eb79d9e3ea5379491cb326bb42c4460db9035d468421",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryTagRestriction944.log",
+      "report_sha256": "8c53510fbfd566474c8a4993bd378518dc20baef1d6c5700d47a5ce8c6caf51f",
+      "ordinary_reports": 2
+    },
+    {
+      "module": "XuGap.ActualStationaryNativeLocalTagLaw944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeLocalTagLaw944.lean",
+      "sha256": "bfc02505cd53ae0277060fd2c5ef8de18491cfa7c0c1b4634d5cb58e3e1041d1",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeLocalTagLaw944.log",
+      "report_sha256": "d66a5e4715af01937f71b53771a533aafb61a83a8f29bc55a3511edf9f7d1213",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryLocalTagReindex944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryLocalTagReindex944.lean",
+      "sha256": "6067dbf86fa8581067d2f00f6d1ad355d205c7e4aeb72233ec7a9ac85290ce49",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryLocalTagReindex944.log",
+      "report_sha256": "24f2d2f9fa24e7e5b17b11f9bb0b87b2280ef61d423d6713ddde74bfacc9d227",
+      "ordinary_reports": 1
+    },
+    {
+      "module": "XuGap.ActualStationaryNativeCommonTagCylinder944",
+      "source": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeCommonTagCylinder944.lean",
+      "sha256": "841123e9a3a09252b5ceec8f8472f3c45162984d39b1dc9289e89cc836eee7fc",
+      "report": "lean-audit/drafts/b7_group_author/ActualStationaryNativeCommonTagCylinder944.log",
+      "report_sha256": "f67a33fb58db1899068d64f6b373e508896da6f020609566a86e8a5bb209442d",
+      "ordinary_reports": 2
+    }
+  ],
+  "ordinary_reports": 11,
+  "notes": [
+    {
+      "name": "U03_actual_native_raw_common_tag_cylinder.md",
+      "sha256": "732d809670d341539587772b322eff49ec258d729f9b2c8899d59a6bc91b03c6"
+    }
+  ]
+}

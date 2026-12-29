@@ -1,0 +1,26 @@
+{
+  "scope": "Actual original four-color cyclic instruction law and genuine fixed-U/g repaired link conditional finite range. Exact endpoint deletion all-length math; finite checker is supplemental diagnostics only. No independent signed interacting factor law, physical cap geometry separate, no U03 grade.",
+  "notes": [
+    {
+      "path": "U03_actual_repair_cyclic_instruction_finite_range_source.md",
+      "size": 11768,
+      "sha256": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0"
+    }
+  ],
+  "finite_check": {
+    "script": {
+      "path": "U03_actual_repair_cyclic_instruction_check.py",
+      "size": 1481,
+      "sha256": "bf92a815c3cb11d867c6e1eadc4f65fb00f1d6bb84007d9766ba26347603215a"
+    },
+    "output": {
+      "path": "U03_actual_repair_cyclic_instruction_check.out",
+      "size": 190,
+      "sha256": "5af4717c18954af8a27892d1292aece329b00f564c09c2000cc19bb985ad3647"
+    },
+    "identity_checks": 41869,
+    "separated_union_joint_checks": 256,
+    "exit": 0
+  },
+  "peer": "U13 and U10 independent narrow exact source ACCEPT. Actual component-selected vs global repair only on actual relevant windows, not arbitrary retained priorities. No Lean claim."
+}

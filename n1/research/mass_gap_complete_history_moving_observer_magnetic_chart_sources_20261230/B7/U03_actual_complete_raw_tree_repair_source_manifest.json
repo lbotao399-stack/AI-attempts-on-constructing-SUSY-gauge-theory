@@ -1,0 +1,50 @@
+{
+  "scope": "Actual source-level complete raw tree / true one-global repair instruction and full physical coordinate read. Existing strict retained observer remains conditional factor-through. New draft Lean modules explicitly NOT strict, not included as verified evidence. Actual selected full generated source and auxiliary occurrence/grade remain open.",
+  "notes": [
+    {
+      "path": "U03_actual_complete_history_tree_and_raw_coordinate_registration.md",
+      "size": 9426,
+      "sha256": "c33019ceefc20c23fd39dc90540c8e1ee7d98ea7aa9c7a54051cd33c1445223c"
+    },
+    {
+      "path": "U03_actual_full_repair_instruction_record_measure_source.md",
+      "size": 7358,
+      "sha256": "7987bde1a78cfa3b240c83c9eb63acb3a17b0df71f8a0b7d91e6287395fc328c"
+    }
+  ],
+  "draft_source_pins_not_strict": [
+    {
+      "path": "XuGap/ActualStationaryCompleteRawRead944.lean",
+      "size": 5422,
+      "sha256": "d43e843ce37eac80ae4b3bf1211852022efc640807c559fecc7b78658f452e74"
+    },
+    {
+      "path": "XuGap/ActualStationaryCompleteRawRestriction944.lean",
+      "size": 1598,
+      "sha256": "e0507d61bf045cc7dcc80e440857f3c8a475dec62e960244d1a1418d5400bf99"
+    },
+    {
+      "path": "XuGap/ActualRepairInstructionCycleWeight948.lean",
+      "size": 2163,
+      "sha256": "f51515db2a0b62864d861b1c8ee42e75be4380fb1b62994d3f26ab54f849301f"
+    },
+    {
+      "path": "XuGap/ActualRepairInstructionJoint948.lean",
+      "size": 3185,
+      "sha256": "866e3df7721167a2cfd1cc3f2331b10a21c0a12f7ee539d7d4c8c6cb52477f8f"
+    },
+    {
+      "path": "XuGap/ActualStationaryCompleteRepairRead944.lean",
+      "size": 1788,
+      "sha256": "aa78f1147b63664e3a8f8633e622ed3542e47fa0986f572fa5418cdb2b94e8cf"
+    }
+  ],
+  "peer_receipt": {
+    "reviewer": "/root/u13_probe",
+    "notes_sha256": [
+      "c33019ceefc20c23fd39dc90540c8e1ee7d98ea7aa9c7a54051cd33c1445223c",
+      "7987bde1a78cfa3b240c83c9eb63acb3a17b0df71f8a0b7d91e6287395fc328c"
+    ],
+    "decision": "Narrow ACCEPT exact old RawStep tree-drop boundary, actual complete held R,V and per-R marginal, original Integrand priority functions once/min group, actual full physical coordinate plus query read inside same integral; right-hand original nonzero displacement cycles, positive normalizer, exact actual \u03be/augmented mark product once per lattice, Haar g\u2192gh^-1 and actual priority distribution retained, disjoint cut law only, no signed/gauge independence. Drafts not strict and no occurrence/grade."
+  }
+}

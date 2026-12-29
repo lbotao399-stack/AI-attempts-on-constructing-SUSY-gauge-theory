@@ -1,0 +1,38 @@
+{
+  "scope": "Author strict same original cyclic normalizer positive at every n\u22652 and literal full raw/tree/link+repair sample finite signed linearity. The latter requires actual auxiliary nested integrability and D.Adm after auxiliary read. No generated coefficient occurrence, full all-history source, independent root replay or grade.",
+  "parent": {
+    "path": "U03_actual_complete_raw_repair_strict_manifest.json",
+    "size": 2317,
+    "sha256": "d1350061a7d9da8b5f95a6725ba0561ba14c6eefba4741bda996d7b7a5cef1c2"
+  },
+  "modules_in_order": [
+    {
+      "source": {
+        "path": "XuGap/ActualRepairInstructionCyclePositive948.lean",
+        "size": 4054,
+        "sha256": "8500c1b339c483aead3e190e8f2f43ab7caa34ede045633627fc2f8cb43c821e"
+      },
+      "log": {
+        "path": "ActualRepairInstructionCyclePositive948.log",
+        "size": 251,
+        "sha256": "c0c2c6bb9fa1400307d24b2adf9cc480025910740dd0411cbef4464199177e66"
+      },
+      "ordinary_author_reports": 2,
+      "observed_exit": 0
+    },
+    {
+      "source": {
+        "path": "XuGap/ActualStationaryCompleteRepairSigned944.lean",
+        "size": 6323,
+        "sha256": "2cc18680981d5bb0ddb6640031a14c90f4015c242d178880459ad3d18240958a"
+      },
+      "log": {
+        "path": "ActualStationaryCompleteRepairSigned944.log",
+        "size": 806,
+        "sha256": "3f5b488cf20d853974f365a779703f66e50ca1a5b50392626b3da10318571b36"
+      },
+      "ordinary_author_reports": 6,
+      "observed_exit": 0
+    }
+  ]
+}

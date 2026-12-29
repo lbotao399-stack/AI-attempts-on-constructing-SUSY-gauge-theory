@@ -1,0 +1,138 @@
+   200  A1 telescoping polynomial P(k) - P(k+1)/2 = (1+k)^4
+     1  A2 shell sum below 300, two shells need two maxima
+     5  A3 C_sigma <= 24 (1 - e^(-sigma/2))^-5
+   399  A4 bins of width four
+   180  A5 anchors that hit a site
+    59  A6 marked coefficient is the insertion sum
+    59  A7 mixed logarithm (4), transport plus birth
+    59  A8 change at a selected support
+   354  A9 recursion at a site
+     3  A10 one bridge gives t/(1+t)^2
+     8  A11 long mark against a short one
+    12  A12 only connected monomials
+    23  A13 anchor bound (1)
+    23  A14 one source
+    48  A15 exclusion cost (2) per site
+    12  A16 deletion removes the monomials that hit D, once
+    14  A17 changed coefficients (5)
+    29  A18 rooted budget controls hits
+   203  A19 exclusion ratio at most (1+u)^|D|
+    29  A20 profile hypotheses of the separated bound
+    29  A21 separated birth, absolute in both rosters
+    50  A22 separated insertion before the root counts
+   145  A23 change of the ratio, two radii
+    39  A24 polarization m^m/m! <= e^m
+    25  A25 one and two marked directions
+    50  A26 masked extraction
+   144  B1 periodic root count
+   400  B2 (1+n)^8 e^(-2n) <= 8^8 e^(-n)
+     1  B3 scalar exponent and degree factor
+    15  B4 scalar tail
+  2000  B5 separated pair needs a large cover
+     3  B6 scale sum converges
+  4168  B7 a run grows to 2 min(k, m)
+     6  B8 empty reading is one
+    24  B9 elementary cut inequality and count
+    12  B10 four-axis bound h <= F^(n/M), every mask
+    18  B11 return to the physical reading
+    28  B12 birth level
+   280  B13 delay budget
+     3  B14 comparison delay
+    64  B15 tile exponent is free of the period
+   197  B16 division of the two heat densities
+   200  B17 joint insertion bound
+    59  B18 selected coefficient and degree sum
+    18  B19 microscopic return
+     3  B20 the factor 2 (1 + U/d) of the division is attained
+   120  C1 exponential moment of the deficit (1)
+   120  C2 pointwise majorant and number of zeros
+   222  C3 factor: 2/3 at the center, modulus one on the circle, 2/|z - Re a| on the interval
+     1  C4 integral of sqrt(2/|x|) on [-1, 1]
+    50  C5 one constant for every depth (2)
+    50  C6 sampled depths by Markov
+    18  C7 lower steps cost 1/(L^4 - 1)
+   300  C8 degree-two majorant (3), also when the exponent depends on the packing
+    20  C9 the bound (3) is attained by the regular exponential
+   200  C10 vector bound as an operator bound
+   200  C11 selected quotient (4)
+     5  C12 sampler density between e^(-2 theta) and e^(2 theta)
+   100  C13 conditional density of two bonds
+     9  C14 tails with local growth below two
+     9  C15 larger of two shells
+   100  C16 diagonal choice of depths
+   835  D1 tight sets partition the vertices
+  3570  D2 an edge may be added iff it joins two blocks
+  1296  D3 a full sparse set is two disjoint trees with at most V-1 critical cuts
+  2702  D4 even cuts, and the two forms of the cut test
+  1077  D5 masked and damped minors obey the Gram bound
+   369  D6 the extraction never stops early, total weight one
+ 12200  D7 extraction with one pair excluded
+    12  D8 signed extraction formula (4)
+     1  D9 one occurrence gives the full determinant
+    41  D10 two cycles pass the cut test
+     3  D11 (n!)^2 different matchings
+    80  D12 factorial envelopes
+    80  D13 exponents of the two lower tests
+   217  D14 degree reserve
+     1  D15 sum of (d+1) 2^-d from four on
+    30  D16 logarithm at two sites
+     1  D17 the primitive coefficient of that entry is empty
+   780  D18 trees at one placement
+    43  D19 trees after summing placements
+     6  D20 squared tree sum (7) and its second constant
+    15  D21 dyadic sum without a logarithm
+    15  D22 constants 1+3bK and 7K
+    39  D23 power of D
+    60  D24 the norm nu
+    60  D25 column identity
+    60  D26 row identity
+     5  D27 transform of the flat pole
+     5  D28 leading block M theta r/(pi^2 r^4)
+   160  E1 inverse on the graph
+   160  E2 reference-only test is the Hilbert-Schmidt norm
+   160  E3 complementary test
+   160  E4 split B - T = J Y B, |Y| <= B* D
+   160  E5 corrected mode
+   160  E6 change of the inverse column
+   160  E7 trace norm and log determinant
+   120  E8 excess is pure minus
+   120  E9 triangular determinant
+   480  E10 local mass of the excess
+   120  E11 both transitions fix their planes and reproduce their reads
+   120  E12 pointwise bound for the charged transition
+   120  E13 difference of the transitions
+   120  E14 local trace comparison and rows
+   120  E15 dressed identity
+   120  E16 dressed trace bound
+   120  E17 dressed rows from the reversed resolvent
+    80  E18 one dressed row when K^2 = 0
+   120  E19 quadratic determinant
+   120  E20 Gram factors of two displacements
+   111  E21 sparse roots detect the excess
+   100  E22 best paired minor
+   175  E23 row exchange multiplies the minor by a squared quaternion norm
+   100  E24 inverse of the full detector
+     4  E25 example: localized change, bounded weighted inverse
+     4  E26 example: unbounded difference of the transitions
+   200  E27 matched exteriors: factor p b eta
+    40  E28 change of R
+  1200  E29 trace norm of each term of the sign series
+    40  E30 the series is the sign, its difference has integral trace
+   120  E31 the factor 1/2 of the Gram cost is sharp
+    16  F1 Clifford relations
+     8  F2 lower bound d >= c l, also uniform in the width
+   272  F3 half-rank graph projection with top block d
+   272  F4 inverse column has squared norm 1/d
+    26  F5 slope at zero, with M theta = 1 in the smooth column
+     4  F6 lattice points of an antiperiodic ball
+     1  F7 inverse rows: bounded at n^-2, growing like n^2 at n^-3
+     1  F8 resonant column has squared norm of order delta^2
+    20  F9 a corner is controlled by the interpolation
+    12  F10 one duality in both frames of the ball
+    12  F11 r f' = 2 f (1 - f)
+    12  F12 density 96 rho^4/(r^2+rho^2)^4, unit charge
+    12  F13 one Weyl half does not see a single duality
+     1  F14 wrong duality after the cutoff is of order rho^2
+     1  F15 adjoint index: four per unit of charge, eight for two balls
+     2  F16 scaling of the cell extension
+PASS 40594 checks in 137 groups

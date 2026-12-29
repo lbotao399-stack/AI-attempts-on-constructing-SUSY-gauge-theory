@@ -1,0 +1,44 @@
+   250  A1 projector, index four, rank of L
+   250  A2 pairing of the projected response
+   250  A3 zero Schur value equals h
+   250  A4 bounds (1) on the squared gap
+   250  A5 bracket (7)
+   250  A6 D*D = PFP + Q(1-F)Q and D = (2P-1)(F-Q)
+   250  A7 four plus zero modes, same reduced gap
+   250  A8 floor of P on the regular occupied part
+   500  A9 both endpoints attained
+    59  A10 price (6)
+     1  B0 enough samples
+  4000  B1 cross term as a resolvent pairing
+  4000  B2 neutral part of y
+  4000  B2a with the constant of the note
+  4000  B3 cross term bound
+  4000  B4 half of the squared projection
+  4000  B5 crude two-sided bound
+     6  C1 plane mean is H_m(n)^2
+     1  C2 the correction is visible at n = 4, m = 2
+     1  C3 n >= 32
+     1  D1 f = 96 t / 253
+     1  D2 d <= 213/129331
+     1  D3 limit 157/129379
+   399  D4 the two numerators increase
+     2  D5 table of the Response note
+     1  D6 ratio of measured endpoints
+     1  D7 late tail
+     1  D8 floor 16/25
+     1  D9 diagonal floor
+     1  D10 window [0.701, 0.714]
+   500  D11 small shift consequence
+   300  E1 inner trace (B)
+   300  E2 inner cost (C)
+   300  E3 full-interval cost and bound on v
+   300  E4 one-sided full trace (6)
+   300  E5 recursion (A) uses the full interval
+     1  E6 growth condition
+    59  E7 shift identity
+    59  E8 full-interval recursion holds
+    59  E9 inner trace holds
+     4  E10 lower bound u_(i+k) >= rho^(j+1)
+     1  E11 inner interval for both fails, increasingly
+     1  E12 full interval for both fails, increasingly
+PASS 29161 checks in 43 groups

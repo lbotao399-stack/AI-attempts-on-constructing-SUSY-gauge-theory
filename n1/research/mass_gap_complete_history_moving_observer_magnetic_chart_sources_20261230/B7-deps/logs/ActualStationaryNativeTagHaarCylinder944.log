@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNativeTagHaarCylinder944.localQCompletion_same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeTagHaarCylinder944.nativeTagHaarCylinder_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,31 @@
+{
+  "scope": "Actual source-level mathematical refinements only. No new Lean modules or strict axiom reports. No U03/U04/U10 score. No duplicated B7/B1/U13 source files; their prior exact notes are references only.",
+  "notes": [
+    {
+      "file": "u10-actual-SU2-repair-cell-boundary-net-uniform-source-dec30.md",
+      "sha256": "10548b7ac8f30e5af033341401176a9cbe27d548db6ffecc1ed62d8fd09d032e",
+      "bytes": 15266,
+      "peer": "B7 and U13",
+      "review_scope": "ACCEPT quantitative fixed-color/cell geometry, finite face Lipschitz extension into S\u00b3 for dimensions <=3, finite Borel net selection, true pass-cell identity and all-array repair cap, complete failed-read and compatible cap ordered before delay. Conditional actual cell incidence, \u03be instruction source, predictor and deterministic weighted stationary radii."
+    },
+    {
+      "file": "u10-actual-generated-history-locality-noncircular-primitive-cap-source-dec30.md",
+      "sha256": "31de82db752ea61833f3d291dadad51a396cdbb67f480d82fc3ba0d8744bc295",
+      "bytes": 11946,
+      "peer": "B7",
+      "review_scope": "ACCEPT deterministic numerical stationary graph/scalar/gauge rows and triangular rate recovery; current-state integrated E/K functions from exact original 11.9. No all-depth raw map derivative or tiny curvature of weighted physical draws. Separate held marked histories retain complete source premise. Conditional current primitive bounds."
+    },
+    {
+      "file": "u10-actual-unmarked-complete-factor-root-Step5-return-source-dec30.md",
+      "sha256": "cc1293f3fa6dd1d5d95e0f48f5572a8f8823aaab3d13f5e14a83824beca75538",
+      "bytes": 12309,
+      "peer": "B7 and U13",
+      "review_scope": "ACCEPT complete literal class-by-class physical weights, shared Gaussian and one seed/tail, fixed total derivatives/one component scale polynomial, true rooted log/restoration, inherited sharp C_A/L, grade Cauchy and low cumulant reset. Conditional true current primitive weighted row/branch and complete integrated source."
+    }
+  ],
+  "external_refs": {
+    "B7 actual repair \u03be law": "72d6646a39d8e736d3cf745b944e50664d6ac15f3d4835eabf6648f8547ab1e0",
+    "B1 actual complete window ratio/guard": "c7d6cbb0f4869ac10b4b1d738e13b0ba3613f45fee0088bf7df2ca155fe87076",
+    "B7 connected-cover": "fffda9373d021af55e04746787cf0b289cb7193dc2acb2dcf29e9016debc7ab3"
+  }
+}

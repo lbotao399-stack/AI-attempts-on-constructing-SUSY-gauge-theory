@@ -1,0 +1,18 @@
+'XuGap.ActualStationaryCompleteRepairSigned944.repair_aux_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRepairSigned944.repair_aux_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRepairSigned944.repair_aux_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRepairSigned944.complete_repair_signed_const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRepairSigned944.complete_repair_signed_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryCompleteRepairSigned944.complete_repair_signed_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

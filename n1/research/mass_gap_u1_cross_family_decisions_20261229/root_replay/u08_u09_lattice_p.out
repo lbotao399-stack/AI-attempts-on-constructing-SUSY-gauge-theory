@@ -1,0 +1,16 @@
+field strength, seam, Wilson gap, heights number 1 and 12, distinct heights:
+  (0.0, 1, 1.0, 0.0, 0.0, 2)
+  (0.02, 1, 0.931, 0.00228, 0.0165, 48)
+  (0.15, 1, 0.514, 0.0274, 0.185, 48)
+  (0.4, 1, 0.294, 0.828, 0.902, 48)
+gw        2.220e-15
+skew      8.882e-16
+energy    8.882e-16
+recover   5.469e-16
+window    8.145e-01
+whole     4.868e-01
+envelope  6.877e-01
+finite7   3.438e-01
+read      2.480e-11
+zero      3.694e-14
+PASS 30s

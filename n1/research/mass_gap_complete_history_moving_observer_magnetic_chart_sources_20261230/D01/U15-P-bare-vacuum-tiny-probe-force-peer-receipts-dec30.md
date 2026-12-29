@@ -1,0 +1,5 @@
+# Independent B7 narrow peer receipts: P bare vacuum and tiny probe source
+
+B7 on 5054B actual P raw vacuum/force note: Narrow ACCEPT. One-plane adjoint characters each at least one half-shift with periodic spin, cmin≥c/n; SU2 representative ball ε/n retains true lifted central-corrected squares, Wilson perturbation Weyl gap, continuous positive m Pf gives actual p0≥0 and ball determinant lower. Original peak factor only, crude exp−CVlog n doesn't infer compensated Pair lower. Collar tail and fixed log moments valid; conditional complete P(I) requires actual bounded same-denominator total and true positive pair (not all signed raw marks). No grade.
+
+B7 on 4062B tiny probe: Narrow ACCEPT conditional actual same-P complete mass order/compensated margin. ρ*=a² yields actual A scalar increment O(P_N a²) and same selected compensated ratio→1 only under prior actual source, no independent refit. Literal positive subset mass polynomial gives sum degree r ≤2 a^-3r, no vacuum (1−m) factor; combine raw crude denom and bounded coordinate pair for log-force polynomial moments. No physical residual mass trajectory replacement or grade.

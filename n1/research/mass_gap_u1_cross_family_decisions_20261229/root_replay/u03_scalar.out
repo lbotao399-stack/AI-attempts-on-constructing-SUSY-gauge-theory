@@ -1,0 +1,16 @@
+200 random |log det A| <= d/2(|log l|+|log u|), worst ratio 0.6277
+L 3 target 6(L^4+1)V = 492 vs old 12V = 12
+L 9 target 6(L^4+1)V = 39372 vs old 12V = 12
+A=e*I: log lam 492.0 bound d=6(L^4+1): 984.0 bound d=12V: 24.0
+2000 random variable-L sums sum w_l V_l <= w_i V_s/(Lmin^4-1), worst ratio 0.9984000000000001
+entropy coefficient 6-(3/2)(3L^4+1) = -(9/2)(L^4-1) ok
+500 random full-scalar sums, worst ratio 0.9999999995094727
+log(w) at x=1e2,1e3,1e6,1e12,1e24: [-2.273, -3.173, -6.921, -16.616, -39.165]
+log w increasing anywhere for log x>1.2? last such log x: None
+5/4*1/4+1/100= 129/400 <1/3 True ; 11/30+1/40= 47/120 ; 5/400+1/100<1/40 True ; 9/11-3/4= 3/44
+mesh sum 1/(1-3^-.5)= 2.3660254037844384 max over n>=3 of (1+log n)/sqrt n= 1.21163436978719
+log x=100  log[(log X)^51 S^-1/2]=224.3
+log x=1e+10  log[(log X)^51 S^-1/2]=909.2
+log x=1e+30  log[(log X)^51 S^-1/2]=1137.1
+log x=1e+45  log[(log X)^51 S^-1/2]=-83.7
+log x=1e+50  log[(log X)^51 S^-1/2]=-755.8

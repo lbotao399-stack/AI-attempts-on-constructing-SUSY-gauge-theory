@@ -1,0 +1,40 @@
+A. rotation (1),(2), n=8 modes
+  0->4             |<Psi0,Psi1>|=8.68e-17 filled err 3.5e-16 ||QPsi0-Psi1||=6.7e-16 ||P4QPsi0-Psi1||=6.6e-16 ||P4QPsi0||=1.0e+00
+  4->8             |<Psi0,Psi1>|=1.75e-17 filled err 3.8e-16 ||QPsi0-Psi1||=7.4e-16 ||P4QPsi0-Psi1||=7.9e-16 ||P4QPsi0||=1.0e+00
+  0->8             |<Psi0,Psi1>|=2.41e-16 filled err 7.4e-16 ||QPsi0-Psi1||=5.1e-16 ||P4QPsi0-Psi1||=9.4e-16 ||P4QPsi0||=1.0e+00
+  2->6             |<Psi0,Psi1>|=1.39e-17 filled err 3.7e-16 ||QPsi0-Psi1||=6.8e-16 ||P4QPsi0-Psi1||=6.6e-16 ||P4QPsi0||=1.0e+00
+  4->4 generic     |<Psi0,Psi1>|=6.02e-02 filled err 3.3e-16 ||QPsi0-Psi1||=8.6e-16 ||P4QPsi0-Psi1||=7.7e-16 ||P4QPsi0||=1.0e+00
+  4->4 P1P0=0      |<Psi0,Psi1>|=5.05e-32 filled err 5.0e-16 ||QPsi0-Psi1||=7.9e-16 ||P4QPsi0-Psi1||=8.4e-16 ||P4QPsi0||=1.0e+00
+  4->4 P1P0 rank2  |<Psi0,Psi1>|=1.92e-31 filled err 4.4e-16 ||QPsi0-Psi1||=8.8e-16 ||P4QPsi0-Psi1||=1.0e-15 ||P4QPsi0||=1.0e+00
+  2->4             |<Psi0,Psi1>|=7.71e-17 filled err 2.9e-16 ||QPsi0-Psi1||=6.3e-16 ||P4QPsi0-Psi1||=1.0e+00 ||P4QPsi0||=5.0e-16
+  0->2             |<Psi0,Psi1>|=3.78e-17 filled err 1.9e-16 ||QPsi0-Psi1||=3.9e-16 ||P4QPsi0-Psi1||=1.0e+00 ||P4QPsi0||=2.4e-16
+  time 8.6
+B. deletion identity <Om+,(DX)_i W Psi> = sum_j [(1-D)C^-1]_ij <Om+,(d_j W)Psi>, no division
+  rk4 generic                    <Om+,Psi>=1.08e-01 |det D|=1.17e-02 words 240 max|side|=0.138 max err=1.0e-16
+  rk4, P+Pi singular             <Om+,Psi>=0.00e+00 |det D|=0.00e+00 words 240 max|side|=0.000 max err=3.5e-16
+  rk4 = P-                       <Om+,Psi>=0.00e+00 |det D|=0.00e+00 words 240 max|side|=0.000 max err=2.4e-16
+  rk4 one line mixed one in P-   <Om+,Psi>=7.25e-18 |det D|=0.00e+00 words 240 max|side|=0.215 max err=1.4e-16
+  rk8 (index 4)                  <Om+,Psi>=2.98e-17 |det D|=0.00e+00 words 240 max|side|=0.000 max err=2.3e-16
+  rk0 (index -4)                 <Om+,Psi>=0.00e+00 |det D|=0.00e+00 words 240 max|side|=0.000 max err=0.0e+00
+  time 2.5
+C. variation Psi' = -1/2 lam^T C D' lam Psi (lam=a+J a+), central difference
+  rk4 generic                    vacuum coeff 1.1e-01 ||Psi'||=2.886 ||difference||=1.2e-07
+  rk4, P+Pi singular             vacuum coeff 0.0e+00 ||Psi'||=3.623 ||difference||=2.9e-07
+  rk4 = P-                       vacuum coeff 0.0e+00 ||Psi'||=2.921 ||difference||=1.3e-07
+  rk4 one line mixed one in P-   vacuum coeff 7.2e-18 ||Psi'||=4.172 ||difference||=4.0e-07
+  time 0.7
+D. charge n+ - n- of nonzero words; needed index=0 mod 4 for charge -2 term to vanish
+  rk4 generic                    nonzero charges [0]  max at charge -2: 5.8e-17
+  rk4, P+Pi singular             nonzero charges [0]  max at charge -2: 0.0e+00
+  rk4 = P-                       nonzero charges []  max at charge -2: 0.0e+00
+  rk4 one line mixed one in P-   nonzero charges [0]  max at charge -2: 7.2e-17
+  rk8 (index 4)                  nonzero charges [-4]  max at charge -2: 5.6e-16
+  rk0 (index -4)                 nonzero charges []  max at charge -2: 0.0e+00
+  rk6 (index 2)                  nonzero charges [-2]  max at charge -2: 4.7e-01
+  time 1.6
+E. one-mode raw word reduction, exact, all words length<=12
+  contact 1/2 identity True closed under six classes True max price/(2(1+v))^q = 1
+F. grouping by mode with swap sign; antisymmetrised Pfaffian kernel at arbitrary rank
+  grouped-word mismatches 0 of 3000
+  symbol words vs Pf[(K-K^T)/2]: max err 2.7e-16 max value 0.130
+  time 1.1

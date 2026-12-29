@@ -1,0 +1,547 @@
+{
+  "scope": "Exact missing-only recursive native donor source closure for 17 complete raw repair/startup/cover staged sources. Source-only restoration, historical author reports (including U13 native predictor exact frozen strict), no new Lean rebuild or root replay. Recursion stops only at Mathlib/core; all XuGap imports followed. Prior 17 source roots not duplicated. Existing baseline sources by exact Git path/blob (do not reupload). Latest parent reported4c59fff9; parent must verify current main before staging to exclude intervening exact bytes.",
+  "root_bundle_manifest": {
+    "path": "lean-audit/drafts/b7_group_author/U03_actual_complete_raw_repair_startup_cover_combined_manifest.json",
+    "sha256": "29159b09ae07fd5d2da331dc471338cce983bf3ecac9721adf7d31346bd1d1d4",
+    "size": 23499
+  },
+  "publication_baseline": "eff30944aa6fef3079e4a38de644e357e3a6649d",
+  "parent_reported_main": "4c59fff96f1ffeb2a18e2f7fea2a0486ed87d493",
+  "root_modules": [
+    "ActualRepairInstructionCyclePositive948",
+    "ActualRepairInstructionCycleWeight948",
+    "ActualRepairInstructionJoint948",
+    "ActualStationaryCompleteRawBoundedRead944",
+    "ActualStationaryCompleteRawPushforward944",
+    "ActualStationaryCompleteRawRead944",
+    "ActualStationaryCompleteRawRestriction944",
+    "ActualStationaryCompleteRepairRead944",
+    "ActualStationaryCompleteRepairSigned944",
+    "ActualStationaryCompleteTreeCylinder944",
+    "ActualStationaryNativeSignedChartRead944",
+    "ActualStationaryNativeSignedMatrixStep944",
+    "ActualStationaryNativeSignedRead944",
+    "ActualStationaryWholeTagTreeMarginal944",
+    "ActualU03NativeConnectedCoverCard948",
+    "ActualU03StartupCollarPos948",
+    "ActualU03StartupGaugeDensity948"
+  ],
+  "missing_modules_in_dependency_order": [
+    {
+      "module": "OriginalNativeWholePredictorRoster944",
+      "source": {
+        "path": "lean-audit/drafts/u13_probe_author/XuGap/OriginalNativeWholePredictorRoster944.lean",
+        "sha256": "1c37525ef9903ac8f356276e0218b9457450b852fc4603005b62fd63c0cdfc3f",
+        "size": 4693
+      },
+      "log": {
+        "path": "lean-audit/drafts/u13_probe_author/frozen-original-native-whole-predictor-roster-944/OriginalNativeWholePredictorRoster944.log",
+        "sha256": "aba2f0d2ad66f925c44b8f9af3adf79df2deed6c19684757290dbddfe5476e71",
+        "size": 380
+      },
+      "imports": [
+        "XuGap.OriginalNativeBondTagsMeas944",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "ordinary_historical_author_reports": 4,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryRawHaarGaugeChart944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHaarGaugeChart944.lean",
+        "sha256": "440b065cdd58724efb5da851c6049b6de2c766e192015ad1ef53c5939d4656d2",
+        "size": 2476
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryRawHaarGaugeChart944.log",
+        "sha256": "5a02b84e3b05f541f4975a468f8ba0ee0b3ecee738554124fb7245137dae3f1e",
+        "size": 365
+      },
+      "imports": [
+        "XuGap.OriginalNativeCommonLiftHaar944",
+        "XuGap.OriginalNativeRawLinkMarginal944"
+      ],
+      "ordinary_historical_author_reports": 3,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryFiniteTagSubset944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryFiniteTagSubset944.lean",
+        "sha256": "4e8d895f5fbbfb0ae9fa90af2acfa7cd8fceb05f19576b3a5b49b24368f5bc69",
+        "size": 1809
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryFiniteTagSubset944.log",
+        "sha256": "8d301c380088e034b068965e557ac28fa2600254367618d378c019fa1c7b0020",
+        "size": 131
+      },
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Logic.Equiv.Prod",
+        "Mathlib.Data.Complex.Basic"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryTwoStageTagMarginal944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryTwoStageTagMarginal944.lean",
+        "sha256": "f4368ecde9b8f916720d4116e355f80e9dccfc1a15e3993a15a997ce8320eee9",
+        "size": 2210
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryTwoStageTagMarginal944.log",
+        "sha256": "3efbb5a573a4b60acfc83fa6cf8411ae10edcaccef994fe5066913f129acdcf3",
+        "size": 135
+      },
+      "imports": [
+        "XuGap.ActualStationaryFiniteTagSubset944"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeWholeTagMarginal944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeWholeTagMarginal944.lean",
+        "sha256": "b81968ff89fa2864769fc38c6f94beb5c3d0976082919e2b5c4136d695f4bb6e",
+        "size": 2773
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeWholeTagMarginal944.log",
+        "sha256": "9fadbe64463c9797afb3405166f7f6ef6b7db4cef602ee2ee38e742566a470b4",
+        "size": 144
+      },
+      "imports": [
+        "XuGap.ActualStationaryTwoStageTagMarginal944",
+        "XuGap.OriginalNativeWholePredictorRoster944"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryTagRestriction944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryTagRestriction944.lean",
+        "sha256": "e089f96313d0a9cb0500eb79d9e3ea5379491cb326bb42c4460db9035d468421",
+        "size": 1418
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryTagRestriction944.log",
+        "sha256": "8c53510fbfd566474c8a4993bd378518dc20baef1d6c5700d47a5ce8c6caf51f",
+        "size": 198
+      },
+      "imports": [
+        "XuGap.ActualStationaryBranchQueries948"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeLocalTagLaw944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeLocalTagLaw944.lean",
+        "sha256": "bfc02505cd53ae0277060fd2c5ef8de18491cfa7c0c1b4634d5cb58e3e1041d1",
+        "size": 2199
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeLocalTagLaw944.log",
+        "sha256": "d66a5e4715af01937f71b53771a533aafb61a83a8f29bc55a3511edf9f7d1213",
+        "size": 142
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeWholeTagMarginal944",
+        "XuGap.ActualStationaryTagRestriction944"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryLocalTagReindex944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryLocalTagReindex944.lean",
+        "sha256": "6067dbf86fa8581067d2f00f6d1ad355d205c7e4aeb72233ec7a9ac85290ce49",
+        "size": 2326
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryLocalTagReindex944.log",
+        "sha256": "24f2d2f9fa24e7e5b17b11f9bb0b87b2280ef61d423d6713ddde74bfacc9d227",
+        "size": 126
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeLocalTagLaw944",
+        "Mathlib.Logic.Equiv.Fintype"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeCommonTagCylinder944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeCommonTagCylinder944.lean",
+        "sha256": "841123e9a3a09252b5ceec8f8472f3c45162984d39b1dc9289e89cc836eee7fc",
+        "size": 3265
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeCommonTagCylinder944.log",
+        "sha256": "f67a33fb58db1899068d64f6b373e508896da6f020609566a86e8a5bb209442d",
+        "size": 274
+      },
+      "imports": [
+        "XuGap.ActualStationaryLocalTagReindex944"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeTagHaarCylinder944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeTagHaarCylinder944.lean",
+        "sha256": "3858c82b47705fdca64fb921c3aab1af7d834b761727c1e89f47c0e8bd149cca",
+        "size": 3496
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeTagHaarCylinder944.log",
+        "sha256": "8553db52c66c0f296647c7cd22748eac600346312257e9fbc07423ab6334bba7",
+        "size": 269
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeCommonTagCylinder944",
+        "XuGap.OriginalNativeRawLinkMarginal944"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeCommonTagHaarCylinder944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeCommonTagHaarCylinder944.lean",
+        "sha256": "dd8597660ad4c938d202ed8f408e0f1221e5e500aeb7109a6d14aceebe70ec97",
+        "size": 4094
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeCommonTagHaarCylinder944.log",
+        "sha256": "b710ff2c12a435d39eec36209aed117e69baf5d45e4c539153c640b2542e3874",
+        "size": 286
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeTagHaarCylinder944"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeTagHaarGaugeCylinder944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeTagHaarGaugeCylinder944.lean",
+        "sha256": "fa668c9ed91d8a4f8bba63d28f45283484ff70f7f08ed2dff55b17259b08bb56",
+        "size": 2406
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeTagHaarGaugeCylinder944.log",
+        "sha256": "9c7e8911c28693d26939b3606a25af72d73f0edc98a94150af8e9a9fd5f55ea5",
+        "size": 148
+      },
+      "imports": [
+        "XuGap.ActualStationaryRawHaarGaugeChart944",
+        "XuGap.ActualStationaryNativeCommonTagHaarCylinder944"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryRawHistoryRead944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHistoryRead944.lean",
+        "sha256": "37c170390b5882f7121ce8ac481a9e48a06350532e876e5dcb35d3e26157cb93",
+        "size": 1976
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryRawHistoryRead944.log",
+        "sha256": "0f596ad1115d5c7a95554a7356ebad564cc9b4b2d18d2ce193f8c38b398e5863",
+        "size": 237
+      },
+      "imports": [
+        "Mathlib.Data.Complex.Basic"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryRawHistoryAdmitted944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawHistoryAdmitted944.lean",
+        "sha256": "834a44a2a5e3acf30a88b690faa8b95e2e403454d104161f993dd7704d3182e2",
+        "size": 1797
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryRawHistoryAdmitted944.log",
+        "sha256": "448de32968c39dc69d6842439912aa66c5f4d8ca259cbdf5e0cfb6ea9c2136ac",
+        "size": 261
+      },
+      "imports": [
+        "XuGap.ActualStationaryRawHistoryRead944"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeRawStepObserver944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeRawStepObserver944.lean",
+        "sha256": "de2f813b59e97e526f262a8a9d5b210a105840096cb41a5583c826914105f2b3",
+        "size": 3963
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeRawStepObserver944.log",
+        "sha256": "761f45dd7dda820184acb764c3b411b5745aae0e1c9f601bc3caafab331f5dcc",
+        "size": 260
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeTagHaarGaugeCylinder944",
+        "XuGap.ActualStationaryRawHistoryAdmitted944"
+      ],
+      "ordinary_historical_author_reports": 2,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryRawPairedHistory944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryRawPairedHistory944.lean",
+        "sha256": "769725dedd594f784ca01976255e18218b059434ce7f7fd8e45c1fdd61397963",
+        "size": 1600
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryRawPairedHistory944.log",
+        "sha256": "d79825892618ddd63e6b3ab49be0e10ee047588df77d16e23d79c020559732b0",
+        "size": 125
+      },
+      "imports": [
+        "XuGap.ActualStationaryRawHistoryAdmitted944"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationaryNativeRawPairedStep944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationaryNativeRawPairedStep944.lean",
+        "sha256": "d69c3399f06ebd0a97c14018b8dfe406dc3104ed081aa467ca4a27a568a75fde",
+        "size": 3472
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationaryNativeRawPairedStep944.log",
+        "sha256": "72ac6133741d2904f172d0cb477767bc6b354c08168ce69e2c2c3425e943f5a9",
+        "size": 386
+      },
+      "imports": [
+        "XuGap.ActualStationaryNativeRawStepObserver944",
+        "XuGap.ActualStationaryRawPairedHistory944"
+      ],
+      "ordinary_historical_author_reports": 3,
+      "scope": "historical author strict source/log; no new replay"
+    },
+    {
+      "module": "ActualStationarySignedHistoryScalar944",
+      "source": {
+        "path": "lean-audit/drafts/b7_group_author/XuGap/ActualStationarySignedHistoryScalar944.lean",
+        "sha256": "301f1d4e7744649f071c027f1e579fd03f3fd70161ffb244e9bf547ee79c7738",
+        "size": 1595
+      },
+      "log": {
+        "path": "lean-audit/drafts/b7_group_author/ActualStationarySignedHistoryScalar944.log",
+        "sha256": "69e29f68814a28649b6a594a379ae5bd55e26f5c8f1c6c81282c07214c73b1aa",
+        "size": 145
+      },
+      "imports": [
+        "XuGap.ActualStationaryRawHistoryRead944",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Tactic.Ring"
+      ],
+      "ordinary_historical_author_reports": 1,
+      "scope": "historical author strict source/log; no new replay"
+    }
+  ],
+  "published_full_recursive_donors": [
+    {
+      "module": "ActualSU2HaarU01",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean",
+      "blob": "0c82236f8882a90f1f14326ab4ca026fc9b0116d",
+      "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85",
+      "size": 4866,
+      "local_source_matches": null
+    },
+    {
+      "module": "OriginalNativeBondTagsMeas944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondTagsMeas944.lean",
+      "blob": "208f6f1e2d57c4ccd41fea9777ee3a6c6b8bce8c",
+      "sha256": "ddf923dfe88cbaa068027d1cb78c5db6883a3c9c58e50dd818b8119499db2127",
+      "size": 1187,
+      "local_source_matches": true
+    },
+    {
+      "module": "OriginalNativeBondCoordinateMeas944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondCoordinateMeas944.lean",
+      "blob": "f7cc750e6a0be4c1d8f6e24d4cf920a669b5b48f",
+      "sha256": "4ff74c53e0e3e9c081a3f1341e5349f34c4a1c67d6274b32e8ef3fd4d5f4724d",
+      "size": 1858,
+      "local_source_matches": true
+    },
+    {
+      "module": "OriginalNativeBondTagsMass944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondTagsMass944.lean",
+      "blob": "50fc806c7c88ec346530af3c8b03c2df9b8d8392",
+      "sha256": "8743372d210c72038836b7e65d5a9a388733e67c05b8290cf45400c5ee0a7645",
+      "size": 2462,
+      "local_source_matches": true
+    },
+    {
+      "module": "OriginalNativeBondNoise944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondNoise944.lean",
+      "blob": "00f40431eca7e0f1e6d7d35fe12537773d03cfed",
+      "sha256": "2b27059838c17f5112c4caf20f25ba7f9a9d5bd5075f4ebbaec6d7bc85ac5a93",
+      "size": 4694,
+      "local_source_matches": true
+    },
+    {
+      "module": "ActualFiniteSU2OverlapU01",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean",
+      "blob": "9287938d111acdb9cd5f71a1e66870e27af6f243",
+      "sha256": "e07dc06169c8050165ab9497b5288218a9c832e4d59d9122d36ee9c39674acc0",
+      "size": 11550,
+      "local_source_matches": null
+    },
+    {
+      "module": "OriginalNativeRawLinkMarginal944",
+      "path": "n1/research/mass_gap_u13_actual_common_window_and_tail_dec29/OriginalNativeRawLinkMarginal944.lean",
+      "blob": "96f21f5b23b8e1d0bc0eb736ee16e65e1f598360",
+      "sha256": "6fd15b3a104c4e13651ce7c8cb98ef9f5685f91beb0b312fc542de80313aac41",
+      "size": 4934,
+      "local_source_matches": true
+    },
+    {
+      "module": "OriginalNativeCommonLiftHaar944",
+      "path": "n1/research/mass_gap_u13_actual_native_common_lift_and_null_source_dec29/OriginalNativeCommonLiftHaar944.lean",
+      "blob": "1fb5dc5d6e23664b5775d825ebf7f5860f873bbc",
+      "sha256": "7f8479fa51164952048863e974f19aab5b7cfc7929f28cc966dc208dda0a03d6",
+      "size": 2038,
+      "local_source_matches": true
+    },
+    {
+      "module": "OriginalNativeBondCovariance944",
+      "path": "n1/research/mass_gap_u13_actual_native_real_bond_tags_dec29/OriginalNativeBondCovariance944.lean",
+      "blob": "da1760c66e6906fba05b3c8063848484bc5dbac6",
+      "sha256": "af0f196812617e426ffba99527ac474d9212c4c76fc40a72a30c600106209543",
+      "size": 1635,
+      "local_source_matches": true
+    },
+    {
+      "module": "ActualStationaryBranchQueries948",
+      "path": "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryBranchQueries948.lean",
+      "blob": "2a49f56f9b0978cea8bd29dacea69dd499293238",
+      "sha256": "9807851a190d7978dd215441db21d7c3d5ca9e0d12035f0ffbdaf23972c45310",
+      "size": 3696,
+      "local_source_matches": true
+    },
+    {
+      "module": "ActualStationaryRecursiveQueries948",
+      "path": "n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29/XuGap/ActualStationaryRecursiveQueries948.lean",
+      "blob": "136553596a954e509be3fdfbdcaa7ce4717d187a",
+      "sha256": "61a9f205d8a4c57290bcb7c98e5eba733db995b27d6ca2f2487b09f068737646",
+      "size": 3102,
+      "local_source_matches": true
+    },
+    {
+      "module": "ActualNativeTorusWeight",
+      "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeTorusWeight.lean",
+      "blob": "dabf2fd52d85a7becd04377cbef162d04fe612a6",
+      "sha256": "378568877a3785b7c74958bbb0fb89bcadf8ed022969fa07610050c67bf8effe",
+      "size": 4404,
+      "local_source_matches": null
+    },
+    {
+      "module": "ActualNativeHaarWeights",
+      "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeHaarWeights.lean",
+      "blob": "18fef48834795aad4ffd456a47f929b61a802122",
+      "sha256": "bd411645c6afa8dd11de06502526220e2b1dd6ae09235de87e6c487f62eded2c",
+      "size": 3018,
+      "local_source_matches": null
+    },
+    {
+      "module": "ActualMagneticStripMoments",
+      "path": "n1/research/mass_gap_native_strip_convolution_20261228/ActualMagneticStripMoments.lean",
+      "blob": "6896591faca3dfc237ec898619456932a8fcca17",
+      "sha256": "d0f3de6015e791c059ee4034a67bc8f85c1eb40b121f59ad8e46b7a14ddd1deb",
+      "size": 6051,
+      "local_source_matches": null
+    },
+    {
+      "module": "ActualU1GaugeContinuityU01",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeContinuityU01.lean",
+      "blob": "ed814e92c8dce8be78114c099f737009266702ff",
+      "sha256": "c2c9c5da9a2dbb4986715f0ea10d6bad691a0d2307dc5cd3f2370729bee61a7a",
+      "size": 2727,
+      "local_source_matches": true
+    },
+    {
+      "module": "ActualU1GaugeAdmissionU01",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean",
+      "blob": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01",
+      "sha256": "84e7022de757f355fd635baf6eaae87026e105e3c9792353a17d8be8d86e6fd3",
+      "size": 7773,
+      "local_source_matches": null
+    }
+  ],
+  "total_missing": 18,
+  "ordinary_historical_author_reports": 32,
+  "published_donor_count": 16,
+  "historical_metadata": [
+    {
+      "archive_path": "U13_predictor_peer_review.md",
+      "path": "lean-audit/drafts/u13_probe_author/frozen-original-native-whole-predictor-roster-944/REVIEW.md",
+      "sha256": "9060233b430ad89741b4967a9429a3007d79c0e10c797bf54862b845d7b47deb",
+      "size": 618
+    },
+    {
+      "archive_path": "U13_predictor_source_note.md",
+      "path": "lean-audit/drafts/u13_probe_author/frozen-original-native-whole-predictor-roster-944/SOURCE.md",
+      "sha256": "d62055c1189d774a6eb831954be0437d3dd8d2e4a12f9fbb7c6cb44246d45762",
+      "size": 8525
+    },
+    {
+      "archive_path": "U13_predictor_historical_manifest.sha256",
+      "path": "lean-audit/drafts/u13_probe_author/frozen-original-native-whole-predictor-roster-944/MANIFEST.sha256",
+      "sha256": "c68ab5948e2421a4a12f0bc908e4cab9d5562e31adf1417a8b815cd4b5cb995e",
+      "size": 534
+    },
+    {
+      "archive_path": "historical/U03_actual_native_raw_common_tag_cylinder_manifest.json",
+      "path": "lean-audit/drafts/b7_group_author/U03_actual_native_raw_common_tag_cylinder_manifest.json",
+      "sha256": "192f52f3dba513807bf0c49ec7fbe802f284887461fd65f33c70bc91157bf503",
+      "size": 4163
+    },
+    {
+      "archive_path": "historical/U03_actual_native_raw_tag_haar_cylinder_manifest.json",
+      "path": "lean-audit/drafts/b7_group_author/U03_actual_native_raw_tag_haar_cylinder_manifest.json",
+      "sha256": "b2efb6b632f7c24455ae4e27bc33baf1256263dbbed4f06748df677b62adab63",
+      "size": 1332
+    },
+    {
+      "archive_path": "historical/U03_actual_native_raw_gauge_paired_history_manifest.json",
+      "path": "lean-audit/drafts/b7_group_author/U03_actual_native_raw_gauge_paired_history_manifest.json",
+      "sha256": "7dfce69450064ec42ce0dcedfd782f63e605ca3622a1e376442c1fb7fcbefa79",
+      "size": 4560
+    },
+    {
+      "archive_path": "historical/U03_actual_signed_history_scalar_strict_manifest.json",
+      "path": "lean-audit/drafts/b7_group_author/U03_actual_signed_history_scalar_strict_manifest.json",
+      "sha256": "51e2bbdcbca0c56a5134aed599cb7954f11a6e47e459cf4105ee21ca14ef0daf",
+      "size": 1161
+    }
+  ]
+}

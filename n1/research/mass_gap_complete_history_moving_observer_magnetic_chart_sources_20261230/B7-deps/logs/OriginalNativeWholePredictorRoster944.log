@@ -1,0 +1,4 @@
+'XuGap.originalWholeWeightNonneg944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalWholeWeightUnit944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalWholeWeightMeas944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalWholePredictorLaw944' depends on axioms: [propext, Classical.choice, Quot.sound]

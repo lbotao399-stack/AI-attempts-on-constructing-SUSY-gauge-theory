@@ -1,0 +1,4 @@
+Try this: ring_nf
+'XuGap.ActualStationarySignedHistoryScalar944.actual_scalar_once' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

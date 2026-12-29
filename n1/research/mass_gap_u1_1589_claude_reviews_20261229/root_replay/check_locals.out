@@ -1,0 +1,125 @@
+   180  A1 near-end kernel (-t)^(k-1-j)/(k-1-j)!
+   465  A2 Taylor identity with integral remainder
+    44  A3 absolute values before cancellation leave a nonzero end value
+    81  A4 area element du dv dphi is Haar
+    40  A5 two-sided multiplication is the plane rotation
+    12  A6 double divergence identity (10)
+    12  A7 integrated Kato defect
+   150  A8 signed tube bound (11)
+     1  A9 left factor at least 1/64, cutoffs at most pi h/2
+    18  A10 two Haar integrations (7)
+    18  A11 bracket of two left fields is a unit first derivative
+   400  A12 sigma <= min(r1, r2) <= sqrt2 sigma, |x| r2 = |z| r1
+   400  A13 frame derivative at most C/sigma, sigma is Lipschitz
+     1  A14 dyadic shells give 4CAs
+     5  A15 inverse moment p: shell ratio 2^(p-2)
+    20  A16 event split at the square root
+    24  A17 (8) with the mass of the word itself
+  1200  A18 one-sided growth of the density (9)
+    10  A19 repeated-color row vanishes for every bounded column
+    20  A20 the remainder is linear in the row error
+     1  A21 polarization 2YX
+    48  B1 partner: K^2 = -1, K(ix) = -iKx
+    48  B2 q(Ku) = q(u), q(u)q(Ku) = 0, X(u)^2 = 0
+    48  B3 four-phase polarization
+    48  B4 complete-pair readings are nonnegative
+    48  B5 partner square with full outputs
+    48  B6 readings are quadratic
+    48  B7 pair bound (1) for each spectator choice
+    48  B8 one-row square
+    48  B9 deleted rows
+   144  B10 four costs (2)
+   144  B11 mixed-chirality word at most the sum of paired roots
+     4  B12 a like-chirality pair has no number at index 0
+    12  B13 a coordinate and its partner read the same number
+   144  B14 the spin entry of the column is 0 or +-B
+   144  B15 row energy E_k <= D R
+  1728  B16 absolute one-hit bound (3)
+   432  B17 absolute two-hit bound (4)
+  1296  B18 signed bound (5), zero diagonal
+   576  B19 mixed coefficient M|H| <= D(V+R)
+    10  B20 ordered expansion of the local block
+     1  B21 only F lambda is an odd singlet up to weight 7/2
+     1  B22 powers of the two column bounds
+    16  B23 without spectators the norm of q(u) is P(u), and |T_x|^2 = p P(x)
+    16  B24 two-row square
+    16  B25 scaled form |T_xy| <= 2 sqrt(P(x)P(y))
+    12  C1 shifted bilinear = B + L + r
+    12  C2 two-label coefficient r1 B2 + r2 B1 + S
+    12  C3 the exchange of the two fields swaps the assignments
+    12  C4 inverse of a sublist subtraction, repeated labels vanish
+    12  C5 the mixed part loses the factor 1/2
+    12  C6 open slots (x+r)(y+s)-xy = ry-sx+rs
+     8  C7 completeness and the surviving minor M_ji - M_ij
+ 14070  C8 packet's periodic test is the circular distance
+  5740  C9 box formula from five order terms
+  8330  C10 every pair is close when 2R >= n
+   143  C11 at most 2R+1 neighbours per axis
+    40  C12 agreeing predicates cost one
+    40  C13 equal tags cost one
+    40  C14 a k-bit order costs k
+    40  C15 binary recursion of the order
+    40  C16 all values are k-bit integers
+   180  C17 one periodic axis costs at most 1+4k
+     1  C18 masks are not free: a sign array gains by a mask
+    18  C19 logarithm absorbed in any loss
+   200  C20 near count (2R+1)^4 <= 81 a^(4d-1)
+     1  C21 near sum and its balance
+     1  C22 split Eq/raw
+     1  C23 near box of the split
+     1  C24 one-field double hit
+     1  C25 open letters
+     1  C26 two raw hits with an untouched field
+     4  C27 thresholds of an independent gain
+     1  C28 (E) is the gain 4/5
+     1  C29 external half forms
+     3  C30 four-generator counterexample
+     3  C31 setting the other species to zero recovers the wedge
+     3  C32 one-output column example
+  2401  D1 subadditivity, three powers on joining odd and odd
+   196  D2 thresholds 2h+j >= 9 and >= 7
+ 22050  D3 terminal exponent (L3)
+  2932  D4 first line of (L4), an even number of marked ordinary labels
+  5484  D5 second line of (L4)
+     1  D6 ordinary pair costs one power
+    96  D7 odd blocks
+     1  D8 four equations and one ordinary label
+   209  D9 vacuum reading pays D(A)
+   209  D10 first line of (L1)
+   209  D11 second line of (L1)
+   209  D12 third line of (L1)
+   483  D13 after a^3 only a single marked equation survives
+     5  D14 one-dimensional moments 2 and 6
+    40  D15 Wilson 1/2 and clover 1/8 on every torus, both faces
+    20  D16 the difference sees neither face nor any centered clover
+     5  D17 orientation: exchanging the axes reverses the face
+    15  D18 general weight: <q><x w>/2
+     5  D19 central factor
+     2  D20 rank of the curl
+     8  D21 position space: gradient of the action and central clover divergence
+     6  D22 the 1/8 clover linearizes to the mean of four faces
+     2  D23 E|X| = 2/sqrt(pi) and the perpendicular mean
+     6  D24 table of Gamma: X, e, f, n
+     1  D25 leading row (1, 0, -3/4, 1/4) from the three identities
+     1  D26 root prices (36, 24, 12, 16)
+    10  D27 price of a hit pattern
+     1  D28 path credits
+     1  D29 examples 3/8 and 1/4, open grid case
+   324  D30 count tables
+   648  D31 worst assignment at fixed k
+   162  D32 three inequalities
+     1  D33 leaf with a given target
+  5628  D34 cycles pay 3/8 per path, 1/2 without rays
+     5  D35 forward and inverse sums
+     5  D36 Near (5) inverts Near (4) on the insertion array
+    62  D37 inverse term expands into designations containing D
+     5  D38 an inverse term missing a consumed label vanishes on the plateau, a forward term need not
+     1  D39 broad-leg thresholds
+    60  D40 supremum of a broad leg
+   300  D41 partial counting budgets
+   300  D42 leader sum (10) within the stated bound
+   125  D43 one leader for every width triple
+     3  D44 weight 1/j at side 3^-j/32 leaves every positive weighted norm
+     1  D45 critical average of a fixed square-summable row
+   100  D46 Hoelder with one supremum and at exponent three
+PASS 79539 checks in 124 groups

@@ -1,0 +1,64 @@
+{
+  "scope": "Actual P common A pretransport/primitive/marked source research, all mathematical notes narrow peer ACCEPT. No score adoption. Prior packet excluded except separate parameter-order erratum.",
+  "files": [
+    {
+      "file": "U14-U15-actual-A-pretransport-row-quotient-P-spin-average-receiver-dec30.md",
+      "bytes": 10024,
+      "sha256": "eee3d5d1f2081323005b1e9a1f3be1b38e6729ca36f3f08fcbb77d2f0af86b78",
+      "peer": "B7 narrow ACCEPT"
+    },
+    {
+      "file": "U14-U15-actual-fundamental-P-predictor-cover-normalized-raw-chain-dec30.md",
+      "bytes": 7162,
+      "sha256": "343fd6168fd4d271b15ee8f07520c40725c0ba515c154cc83c8a3cba33cdc927",
+      "peer": "U13 narrow ACCEPT"
+    },
+    {
+      "file": "U14-U15-actual-P-selected-precision-window-seed-local-primitive-transfer-dec30.md",
+      "bytes": 9094,
+      "sha256": "955c80f070e44c6d9d1f4107279f1c6a9c9cd2018fb7156fd00c85afd133e880",
+      "peer": "U13 narrow ACCEPT"
+    },
+    {
+      "file": "U14-U15-actual-P-flat-local-system-stationary-jet-comparison-dec30.md",
+      "bytes": 7696,
+      "sha256": "ace47625469633bf1f89a6523ea2128d0525f972c99ecbb441817d6a18f760db",
+      "peer": "U13 narrow ACCEPT"
+    },
+    {
+      "file": "U14-U15-actual-same-A-stationary-scalar-P-zero-moment-tail-dec30.md",
+      "bytes": 4091,
+      "sha256": "dc02624d0b722889644f75cc1d3852992b6bb471680d2844349f7b6a12ad7056",
+      "peer": "B7 narrow ACCEPT"
+    },
+    {
+      "file": "U14-U15-actual-P-interacting-marked-regions-path-step-comparison-dec30.md",
+      "bytes": 11792,
+      "sha256": "5885a3bfbd087a5b63e3d94780afcbfe5e7ab7788579e03c8b2f916b62efb2d1",
+      "peer": "B7 narrow ACCEPT"
+    },
+    {
+      "file": "ActualPStationaryAverageDec30.pending.lean",
+      "bytes": 3029,
+      "sha256": "ec095b6d4cb98994533be06e9c061c33397071402929ddab34e30fe4bbf47aad",
+      "peer": "pending Lean, canceled exit130 no stdout/reports"
+    },
+    {
+      "file": "U14-U15-actual-P-curved-rectangular-two-compression-transfer-dec30.md",
+      "bytes": 4076,
+      "sha256": "1ba0ea5826fb73d2ae95b48ed74d47c5cb52cb915b762b5d28cc263ed8f3e578",
+      "peer": "B7 narrow ACCEPT"
+    },
+    {
+      "file": "U15-Pair-normalTerms-letter-weight-order-erratum-dec30.md",
+      "bytes": 1385,
+      "sha256": "1efcd9058bc9a8f721ce88df1e8432bb1bb666ce4fb5584aa5fd31fb6c56ea98",
+      "peer": "B7 narrow ACCEPT"
+    }
+  ],
+  "receipt": {
+    "file": "U14-U15-actual-P-primitive-graph-interacting-source-peer-receipts-dec30.md",
+    "bytes": 4775,
+    "sha256": "8050542621c5057e8cf8ea1cb81fa69b4c340f0865d7a9358988b6f0c2f13827"
+  }
+}

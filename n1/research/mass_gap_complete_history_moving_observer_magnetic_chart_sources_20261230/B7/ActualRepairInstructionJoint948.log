@@ -1,0 +1,3 @@
+'XuGap.ActualRepairInstructionJoint948.colour_weight_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionJoint948.mark_weight_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionJoint948.repair_aux_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
