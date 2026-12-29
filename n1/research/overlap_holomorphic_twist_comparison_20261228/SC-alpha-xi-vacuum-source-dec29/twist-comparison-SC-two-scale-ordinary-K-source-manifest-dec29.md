@@ -1,0 +1,12 @@
+# Exact SC two-scale ordinary first and actual moving-K source manifest
+
+Relative actual source and ordinary benchmark are distinct.
+
+- twist-comparison-actual-SC-center-two-scale-low-product-constraint-dec29.md 6775 bytes SHA256 99f9f2c2fc06ee8bdc08d293a91455f832ac9b2ae9d9f7350bc7e9d79b042fb4
+- check_twist_comparison_N6_K_kernel_linear_B_shell_low_Z_derivative_dec29.py 1123 bytes SHA256 604b2f16163fae5572afd46525d46e268d47621376d3b2ae2cf346e532a06b69
+- N6_K_kernel_linear_shell_low_Z.out 823 bytes SHA256 253b85ff6e1f5fcc1b045cd937e5de62cdf07eff736a94e17aae7b6fc5d62979
+- twist-comparison-N6-K-kernel-linear-B-shell-and-actual-relative-correction-dec29.md 4061 bytes SHA256 63cda867925677613e0875755a1b05a1c8887f7f4bedc945071d6f85b9521ca7
+- check_twist_comparison_SC_center_low_products_ordinary_first_dec29.py 6875 bytes SHA256 3a908f2d6a8d076a79e8627aea589815df7a932f07d416cec8699ba8cac02889
+- SC_center_low_products_ordinary_first.out 1872 bytes SHA256 50bd93647de460f8b105fc2ff7e837dba3b1d6d8a4221418a445ed6b3dc3de19
+- twist-comparison-SC-center-low-products-ordinary-first-positive-kernel-check-dec29.md 6188 bytes SHA256 b38cda1f3285c440fc48f2ab927a3d7de99dd913f7a60a13c02d17dc3656b598
+- twist-comparison-SC-two-scale-ordinary-K-source-peer-receipt-dec29.md 2033 bytes SHA256 0f648fb1ad2afcfd48c8ab32249bbfe7651aa0559537d54d3db95b6479a16e7c
