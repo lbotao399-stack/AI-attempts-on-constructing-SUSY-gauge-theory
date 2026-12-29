@@ -1,0 +1,23 @@
+PA/B/C sizes [12, 24, 9] SC 12
+delta ranks (2, [[Fraction(1, 1), Fraction(0, 1), Fraction(1, 2), Fraction(-1, 12)], [Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(-1, 6)]])
+d PC 24
+scalar incoming size 6 delta size 36
+PASS primitive/raising
+m1(S,B) = -2/3 PC in g/(32pi²); Leibniz PASS
+sizes m1SC,Q1P,resid 36 0 36
+m1SC/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+Q1P/dr (1, [[Fraction(1, 1), Fraction(0, 1)]])
+R/dr (1, [[Fraction(1, 1), Fraction(-1, 24)]])
+PASS corrected BS
+K/delta-r, Q1K 45 (1, [[Fraction(1, 1), Fraction(-1, 6)]])
+PASS K
+L delta/K (1, [[Fraction(1, 1), Fraction(-2, 1)]])
+q1 L/R (1, [[Fraction(1, 1), Fraction(-1, 3)]])
+center parameter 0 factor -1 terms 36 IR 0
+center parameter 1/4 factor -11/16 terms 36 IR 0
+center parameter 1/2 factor 0 terms 0 IR 0
+center parameter 3/4 factor 11/16 terms 36 IR 0
+center parameter 1 factor 1 terms 36 IR 0
+PASS entire degree<=3 family m1_SC(theta)=(-1+6theta²-4theta³)*m1_SC(1)
+PASS symmetric midpoint and exchange-averaged endpoints zero; all IR terms cancel
+PASS symbolic expansion coefficient-by-coefficient
