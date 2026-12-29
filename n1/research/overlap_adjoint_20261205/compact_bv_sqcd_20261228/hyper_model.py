@@ -166,3 +166,42 @@ class FullHyper:
     def restrict(self, spin):
         return np.hstack((spin[:4, :self.d], spin[4:8, :self.d],
                           (spin[8:12, self.d:]+spin[12:, self.d:]@self.J)/np.sqrt(2)))
+
+
+def branches(colors, flavors, unitary=False):
+    """Real dimensions of the compact SQCD vacuum branches.
+
+    Keys are the generic hyper ranks, with key N also for the SU(N)
+    baryonic branch. An SU(N) rank N-1 point belongs to full breaking.
+    """
+    if colors < 1 or (colors < 2 and not unitary) or flavors < 0:
+        raise ValueError("invalid colors or flavors")
+    cap = min(colors if unitary else colors-2, flavors//2)
+    out = {p: 2*(colors-p-int(not unitary))+4*p*(flavors-p) for p in range(cap+1)}
+    if not unitary and flavors >= colors:
+        out[colors] = 4*(colors*(flavors-colors)+1)
+    return out
+
+
+def flat_pair(colors, flavors, p, unitary=False):
+    """A zero of the moment equations with the indicated generic stabilizer."""
+    if p not in branches(colors, flavors, unitary) or not flavors:
+        raise ValueError("expected a branch of a theory with at least one pair")
+    h = FullHyper.sqcd(colors, flavors, unitary)
+    Q = np.zeros((colors, flavors), complex)
+    P = np.zeros_like(Q)
+    Q[:p, :p] = np.eye(p)
+    if unitary or p < colors:
+        P[:p, p:2*p] = np.eye(p)
+    # A regular diagonal in the residual algebra.
+    roots = np.arange(colors-p, dtype=float)+1
+    if not unitary and len(roots):
+        roots = roots**2-.37*roots
+        roots -= roots.mean()
+    x = np.diag(np.r_[np.zeros(p), roots])*1j
+    if p < colors and np.min(abs(roots)) < 1.e-8:
+        raise ArithmeticError("choice of residual Cartan element is not regular")
+    d = colors*flavors
+    axes = h.t[:, :colors, :colors]+1j*h.t[:, d:d+colors, :colors]
+    a = 2*np.einsum("aij,ij->a", axes.conj(), x).real
+    return h, h.from_pair(a/np.sqrt(2), Q.T.ravel(), P.T.conj().ravel())
