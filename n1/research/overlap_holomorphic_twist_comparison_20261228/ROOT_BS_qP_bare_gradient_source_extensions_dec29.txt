@@ -1,0 +1,18 @@
+Independent root exact six script checks (EXIT0); full 255-mode checker author-only and not rerun.
+check_twist_comparison_BS_qP_bare_complete_gradient_reduction_color_dec29.py
+1 2 1 0 -2 -1 2 -1
+PASS full P source per-row color Ward 12
+check_twist_comparison_BS_qP_bare_complete_gradient_reduction_directed_axis_dec29.py
+directed lower source and translation [iv.mpc(mpi('-0.000335529091791620961851277553241255', '-0.000335529091791620961851277547391194'), mpi('-2.92446180213390969982107665653466e-30', '2.92448850936556038219325770622879e-30')), iv.mpc(mpi('0.000539149420329845423863803693901902', '0.000539149420329845423863803695680691'), mpi('-8.88826449447708187617400120390934e-31', '8.8876475950417703396898192109746e-31'))] total ([0.00020362032853822446201252614066064759, 0.00020362032853822446201252614828949684] + [-3.8132882515816178874384767769255966e-30, 3.8132532688697374161622396273262489e-30]*j)
+PASS exact independent combined source Ward reduction
+check_twist_comparison_BS_qP_R_covariant_divergence_commutator_dec29.py
+PASS covariant R divergence correction 39 terms
+check_twist_comparison_BS_qP_ordinary_Gaussian_held_source_soft_endpoint_dec29.py
+finite alpha-positive with pole removed 13/432 UVfinite 7/54 sum 23/144
+PASS exact Gaussian held-source UV cancellation and soft endpoint ledger
+check_twist_comparison_BS_qP_bare_Maxwell_a2_constant_complete_held_axis_dec29.py
+directed Maxwell a2 artifact lower and translation [iv.mpc(mpi('-0.00000112342280288812070678173450148723', '-0.00000112342280288812070678173448323133'), mpi('-9.12823085164942430588074545560712e-33', '9.12935932622621370188839544268285e-33')), iv.mpc(mpi('-0.0000295643106185456846258627597080117', '-0.0000295643106185456846258627596969827'), mpi('-5.46597820166258757480414677389121e-33', '5.46588416211452179180350927496823e-33'))] total ([-0.000030687733421433805332644494209501003, -0.000030687733421433805332644494180208813] + [-1.4594209053312011880684892229498325e-32, 1.459524348834073549369190471765108e-32]*j)
+PASS exact full held Maxwell a2 constant gradient Ward
+check_twist_comparison_BS_qP_full_gradient_main_translation_flux_dec29.py
+plane swap rem 0
+PASS exact combined translation zero flux and plane-swap leading kernel
