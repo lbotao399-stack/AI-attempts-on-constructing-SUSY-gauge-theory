@@ -1,0 +1,1 @@
+{"upstream": "34fe684d140881f06ec76edf7e68372e6863e54aca782e294e7d6f03d40bc474", "result": "d11150d5056ec898a88ab441b95268302856c9e94896b8ac4150bd09d56b99bb", "edits": [[151, 127, 127, "fun i=>(he'.numberV i).sub (by unfold StatM; rw [hv,←thim_v]; exact Neutral.one.smul _),"]]}

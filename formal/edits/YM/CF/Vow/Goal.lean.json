@@ -1,0 +1,7 @@
+{"upstream": "3bb83057a37e04554296b3fb35c226031b11757148d267cc815c9e5312cd2dee", "result": "af68ebf95fbb455d0e8a197694f441e5c4570b0347af7f3cd7803e3d1a00ff73", "edits": [[30, 122, 122, ",fun _=>Neutral.zero"],
+ [32, 89, 89, ",fun _=>Neutral.one"],
+ [35, 251, 251, ",fun i=>(Z.numberX i).add (W.numberX i)"],
+ [37, 195, 195, ",fun i=>(Z.numberX i).rsmul k"],
+ [40, 252, 252, ",fun o=>(t.numberX o).mul (l.numberX o)"],
+ [46, 191, 191, ",V.numberX"],
+ [50, 142, 142, ",fun i=>(v.numberX i).exp.sub Neutral.one"]]}

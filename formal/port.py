@@ -8,6 +8,8 @@ Upstream has no licence for redistribution, so its text is not copied:
   overlay/F       a file that is mostly new; `--@upstream A B` stands for lines A..B of upstream F
   edits/F.json    a file that is mostly upstream; each edit is [line, start, end, new text],
                   replacing the characters start..end counted from the start of that line
+A new file under a directory listed in `adapted` of upstream.json is recorded against the upstream
+file of the same name in the directory given there.
 To review the changes, assemble the tree and diff it against upstream.
 """
 import difflib, hashlib, json, re, shutil, subprocess, sys
@@ -25,6 +27,14 @@ def git(root, *args):
 def check_upstream(root):
     if git(root, "rev-parse", "HEAD").strip() != PIN["commit"] or git(root, "status", "--porcelain", "-uno"):
         sys.exit(f"upstream checkout must be a clean {PIN['commit']}")
+
+
+def source(name):
+    """The upstream file that `name` is recorded against."""
+    for new, old in PIN["adapted"].items():
+        if str(name).startswith(new):
+            return Path(old + str(name)[len(new):])
+    return name
 
 
 def digest(text):
@@ -46,7 +56,8 @@ def assemble(upstream, target):
         (target / name).unlink()
     for f in sorted(OVERLAY.rglob("*.lean")):
         name = f.relative_to(OVERLAY)
-        old = (upstream / name).read_text().splitlines(keepends=True) if (upstream / name).exists() else []
+        base = upstream / source(name)
+        old = base.read_text().splitlines(keepends=True) if base.exists() else []
         out = []
         for line in f.read_text().splitlines(keepends=True):
             m = re.fullmatch(r"--@upstream (\d+) (\d+)\n", line)
@@ -55,7 +66,7 @@ def assemble(upstream, target):
         (target / name).write_text("".join(out))
     for f in sorted(EDITS.rglob("*.json")):
         name, rec = f.relative_to(EDITS).with_suffix(""), json.loads(f.read_text())
-        old = (upstream / name).read_text()
+        old = (upstream / source(name)).read_text()
         if digest(old) != rec["upstream"]:
             sys.exit(f"{name}: unexpected upstream text")
         at, new, pos = starts(old), [], 0
@@ -65,6 +76,7 @@ def assemble(upstream, target):
         new = "".join(new) + old[pos:]
         if digest(new) != rec["result"]:
             sys.exit(f"{name}: edits do not give the recorded text")
+        (target / name).parent.mkdir(parents=True, exist_ok=True)
         (target / name).write_text(new)
 
 
@@ -98,7 +110,8 @@ def save(upstream, project):
         sys.exit(f"update `removed` in upstream.json: {removed}")
     for name in sorted(names - set(removed)):
         new = (project / name).read_text()
-        old = (upstream / name).read_text() if (upstream / name).exists() else ""
+        base = upstream / source(name)
+        old = base.read_text() if base.exists() else ""
         a, b = old.splitlines(keepends=True), new.splitlines(keepends=True)
         blocks = difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()
         if sum(m.size for m in blocks) >= 0.6 * len(b):

@@ -1,0 +1,3 @@
+{"upstream": "c42126b1e6bafd64cdc53ae756642c5216ba3b27f009343b77ab22807b710613", "result": "d7d7f289531ddb0d8556d0d05cfc3681f0e928e6263f8e50454dec9db3ebb576", "edits": [[2, 0, 0, "import YM.CF.Scree.Neutral\n"],
+ [59, 0, 0, " numberV (V:Pane n): Neutral (F V)\n"],
+ [71, 0, 0, " numberV (x:Orbit n): Neutral (F x)\n"]]}

@@ -1,0 +1,2 @@
+{"upstream": "bb96925be326803840ef849b2f221a791dec794fd03fc086e0c9a6eaab1da9d2", "result": "78a661cc40187885376f4a810373607f68f8a415b021a5fd178bdc5910e5072e", "edits": [[111, 207, 207, "fun V=>(t.numberV _).suit s⁻¹,"],
+ [131, 298, 298, ",fun V=>(p.numberX _).suit s⁻¹"]]}

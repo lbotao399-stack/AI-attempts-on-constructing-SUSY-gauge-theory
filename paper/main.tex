@@ -106,7 +106,13 @@ while $m$ decreases from $1$ to $0$.
 
 \step{04} \emph{Exact identities.} The finite functional is gauge invariant. The rotation $\lambda\to e^{i\alpha\gamma_5}\lambda$, in its lattice form, gives an exact
 identity whose anomaly is the index $\nu=\Tr\gamma_5(1-D)$. For $U$ in the support of the weight, $\nu\in4\mathbb Z$.
-\emph{Idea:} change variables in the finite integral and keep every contact term.
+\emph{Idea:} change variables in the finite integral and keep every contact term. The statement on $\nu$ compares two operators.
+Every $U$ in the support of the weight has a unit vector field $p$ in two copies of the doublet that varies slowly under parallel transport. The field $p$ defines a unitary map that turns
+the operator for $\Ad\oplus5\cdot\mathbf1$ into the operator for four doublets, up to an error smaller than the gap of $H$. With $r_R$ the number of positive
+eigenvalues of $H$ in the representation $R$, this gives
+\[
+r_{\Ad}(U)+5\,r_{\mathbf 1}=4\,r_{\mathbf 2}(U).
+\]
 
 \step{05} \emph{Reflection positivity at finite cutoff.} For a fixed finite family of observables supported at positive time, the reflected
 quadratic form is bounded below by $-\varepsilon(a)$, with $\varepsilon(a)\to0$. \emph{Idea:} the gauge weight is of positive type.
@@ -134,8 +140,9 @@ terms of dimension above four gain a power of $3$.
 
 \step{10} \emph{One complete step.} Steps 07 to 09 combine to a map of a ball of interactions into itself, with explicit constants.
 
-\step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it. The chiral rotation of
-Step~04 does so in every region of index zero. Regions with nonzero index belong to the large fields of Step~09. The bare mass can therefore be set to zero at every cutoff.
+\step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it.
+The rotation $\lambda\to e^{i\alpha\gamma_5}\lambda$ is anomalous, but the anomaly enters only through $e^{i\alpha\nu}$. Since $\nu\in4\mathbb Z$ by Step~04, the rotation with $\alpha=\pi/2$ is a symmetry at every
+gauge field. It reverses the sign of the bilinear, and the block transformation commutes with it. A gluino mass term is therefore absent at every scale.
 
 \step{12} \emph{Coupling flow.} Per step of ratio $3$ the inverse coupling $1/g^2$ grows by $\frac{6}{8\pi^2}\log3$ plus a summable error. The gauge field contributes
 $\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.

@@ -1,0 +1,5 @@
+{"upstream": "65ab7a8cf19dca3ca5931b6c1924ec423b746746515c49095766c3f6b847b167", "result": "a85ffca9ca6f3845634359b6bcbaeb30978e3378ba79a97e76db4d4b4070ed9a", "edits": [[15, 207, 207, "(u.numberV i).smul z,fun i=>"],
+ [18, 84, 84, "q,"],
+ [18, 112, 112, "q,"],
+ [21, 312, 312, "fun i=>(k.numberV i).add (v.numberV i),"],
+ [25, 301, 301, "(k.numberV i).smul z,fun i=>"]]}

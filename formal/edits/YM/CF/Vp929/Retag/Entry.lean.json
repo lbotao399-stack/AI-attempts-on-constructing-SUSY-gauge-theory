@@ -1,0 +1,1 @@
+{"upstream": "1200a7cac4218d75316ac80b0bd8491f4cb90702a27707add941dd7d35940d94", "result": "08f487abe589d0d24fee4a8c5d2aeb5124e022374fd8878932d3cd1e2a201ac6", "edits": [[67, 270, 270, "fun V=>by rw [hvid]; exact Neutral.one.smul _,"]]}

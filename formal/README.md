@@ -6,8 +6,15 @@ proof treats SU(5) with one left-handed Weyl fermion in three copies of
 10 ⊕ 5̄. The two have the same structure, so this directory changes the group and
 the matter in that proof and repairs what breaks.
 
-**State: incomplete.** The representation, the pairing, the group constants and
-the lattice matter field compile. The full theorem does not yet.
+**State: incomplete.** The representation, the pairing, the group constants, the
+lattice matter field and the index theorem below compile. The full theorem does
+not yet.
+
+`YM.CF.Index.Section.index_mod_four` (in `overlay/YM/CF/Index/`) proves that the
+rank of the adjoint chiral projector is the same modulo four for every
+admissible gauge field. It uses only Lean's three standard axioms. It makes the
+rotation λ → iλ an exact symmetry of the lattice measure, and that symmetry
+forbids the gluino mass.
 
 ## What is here
 
@@ -17,16 +24,16 @@ the lattice matter field compile. The full theorem does not yet.
 | `overlay/` | files that are mostly new |
 | `edits/` | changes inside files that are mostly upstream |
 | `port.py` | assembles the project, or records the changes of a project tree |
+| `setup.sh` | installs the pinned Lean and assembles the project in one command |
+| `check.sh` | compiles chosen modules of that project and prints the errors |
 
 The upstream repository has no licence, so its text is not copied here. To read
 the changes, assemble the project and compare:
 
 ```sh
-git clone https://github.com/yang-mills-group/OpenAI-chiral-20261115 upstream
-git -C upstream checkout 986dd35e0c0c930b90b0cd5886fb066ff7126be0
-python3 -I formal/port.py assemble upstream project
-diff -r upstream project
-cd project && lake exe cache get && lake build SU5RelativisticProof
+sh formal/setup.sh /tmp/work
+diff -r /tmp/work/upstream /tmp/work/project
+sh formal/check.sh /tmp/work YM.CF.Index.Mod4
 ```
 
 ## What changes
@@ -42,7 +49,8 @@ The last line is the real difference. Three arguments use the faithful action of
 the center and need a new proof here:
 
 1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
-   field. Here the invariant mass exists, and only the chiral phase excludes it.
+   field. Here the invariant mass exists, and only the order-four chiral
+   rotation excludes it.
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
    from fermion zero modes. Here it cannot.
 3. **Center sectors.** For SU(5) the matter suppresses the sectors with a

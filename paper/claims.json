@@ -144,7 +144,7 @@
    "id": "11",
    "part": "Flow",
    "title": "The gluino mass stays zero",
-   "statement": "Fermion number excludes a gluino mass term from the flow, up to terms from nonzero index that are smaller than every power of the coupling.",
+   "statement": "The rotation of the gluino by i is an exact symmetry at every gauge field, because the lattice index is a multiple of four. It excludes a gluino mass term at every scale.",
    "gates": [
     "B08",
     "C08"

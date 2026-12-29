@@ -1,0 +1,2 @@
+{"upstream": "b34ee78d4151816efeaf1f819cb1d923e018931b94095f756a303aadebe0e9d8", "result": "96c0708628921adc0b50ccc0bc8048d07b22617c7a5074f4da59e8a38d8b5a67", "edits": [[59, 16, 16, ",nz"],
+ [59, 147, 147, "fun i=>(nz i).wage 2,"]]}
