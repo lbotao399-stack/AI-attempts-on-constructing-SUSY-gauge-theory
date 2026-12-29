@@ -1,0 +1,21 @@
+Independent root actual exact replay, 29 December 2026 UTC. N10 rank table and odd source correction exact rational; original N14 r9 modular Hodge and independent Fraction Hodge agree. Two same-family independent source peers ACCEPT the conditional lower-filtration theorem. Physical selected-input hypotheses, actual associative directed BM and xi != 0 remain required; no raw coefficient or unconditional mass-gap claim.
+PASS N10 exact h 0 rank and delta squared
+PASS N10 exact h 1 rank and delta squared
+PASS N10 exact h 2 rank and delta squared
+PASS N10 exact h 3 rank and delta squared
+PASS N10 exact h 4 rank and delta squared
+PASS N10 exact h 5 rank and delta squared
+PASS N10 product rank increments 2+2; top B^2 S independent; exact physical rank upper/lower adjacent {0: 0, 1: 15, 2: 49, 3: 61, 4: 55, 5: 47, 6: 21, 7: 2, 8: 0, 9: 0, 10: 0} {0: 0, 1: 15, 2: 33, 3: 28, 4: 27, 5: 19, 6: 2, 7: 0, 8: 0, 9: 0, 10: 0} {0: 0, 1: 0, 2: 1, 3: 0, 4: 0, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0}
+q1 L/R (1, [[Fraction(1, 1), Fraction(-1, 3)]])
+x0 231 axis {(((0, 0, 0),), ((0, 1, 0), (0, 2, 0), (1, 0, 0), (1, 1, 0), (2, 0, 0))): Fraction(-1, 1)}
+PASS exact shifted Q1 is a delta-boundary 741
+PASS exact all-order odd corrected lift, x0=231 and x1=981 monomials [(0, Fraction(-53, 1080)), (1, Fraction(161, 540)), (2, Fraction(2, 15)), (3, Fraction(19, 120)), (4, Fraction(-34, 45)), (5, Fraction(-5, 9)), (6, Fraction(427, 3240)), (7, Fraction(251, 1080)), (8, Fraction(-41, 27)), (9, Fraction(1, 2)), (10, Fraction(-1081, 3240)), (11, Fraction(-2009, 3240)), (12, Fraction(19, 180))]
+PASS same odd relative class from actual separated low product source, axis bx y u z v
+single-letter checks 630
+N r b 14 9 0 partitions cartan max singlet_blocks adjoint_tests 7 476 298 4 4 dim rank(D*) rank(D) rank(pair) 11 10 1 11
+N r b 14 9 1 partitions cartan max singlet_blocks adjoint_tests 7 20 20 1 1 dim rank(D*) rank(D) rank(pair) 1 1 0 1
+N r b 14 9 2 partitions cartan max singlet_blocks adjoint_tests 2 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+N r b 14 9 0 partitions cartan max singlet_blocks adjoint_tests 7 476 298 4 4 dim rank(D*) rank(D) rank(pair) 11 10 1 11
+N r b 14 9 1 partitions cartan max singlet_blocks adjoint_tests 7 20 20 1 1 dim rank(D*) rank(D) rank(pair) 1 1 0 1
+N r b 14 9 2 partitions cartan max singlet_blocks adjoint_tests 2 0 0 0 0 dim rank(D*) rank(D) rank(pair) 0 0 0 0
+PASS N14 r9 opposite-spin scalar Hodge joint injectivity over exact Q, all h
