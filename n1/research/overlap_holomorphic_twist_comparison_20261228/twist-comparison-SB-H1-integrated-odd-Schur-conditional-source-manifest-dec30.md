@@ -1,0 +1,7 @@
+# Integrated actual odd Schur source candidate: signed conditional scope, actual coefficient HOLD
+Companion to signed main H1 formal/shell/full character packet manifest b0768f793d40eb02087ae7d87d289205790e568b104533a6d0c2214a8c74a63e. B1 narrow conditional scope ACCEPT for explicit fixed-order original source registration, marks/Schur combined grade disk and precise L first odd normalization falsifier; actual local detector/read and complete L first odd source matching still pending. No actual H1 coefficient. New proposed L projection shortcut782aec55… author-only, not included pending exact scope review. All paths under /agent_notes/lattice.
+
+65924c8bae94ebe33ca61ac07713ea816443091e12a7069ffa564026a86a1681 9749 twist-comparison-SB-H1-P2-integrated-actual-odd-Schur-source-contract-candidate-dec30.md
+7dcccf33719668ff45624c316652a3fc56a7d64cfea03b96911920bfed28e5a7 5676 twist-comparison-SB-H1-P2-original-single-label-marked-source-registration-dec30.md
+2a92005a1bcaeff2682cd9244068e1941ddc53432854758355e208e91220711d 3162 twist-comparison-SB-H1-P2-falsifiable-L-source-first-odd-normalization-condition-dec30.md
+ecf0959303bbda4260f6e38bdc21f40fba550b1f40a99b14a534d3669504c33b 3498 NP-851-SB-H1-integrated-odd-Schur-conditional-scope-peer-dec30.md

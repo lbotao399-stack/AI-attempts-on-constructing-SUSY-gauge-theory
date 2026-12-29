@@ -1,0 +1,3 @@
+PASS formal exact endpoint SC and SB Ward coefficient
+Scope: formal only, no higher physical commutator
+EXIT 0

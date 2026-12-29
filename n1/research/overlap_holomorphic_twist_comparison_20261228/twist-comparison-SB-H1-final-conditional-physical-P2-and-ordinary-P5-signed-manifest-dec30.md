@@ -1,0 +1,14 @@
+# Final conditional H1 P2 source theorem and raw-t ordinary P5 signed companion
+11 exact files. Independent B1 ACCEPT deduction c_P,l/g→0 only conditional on original-contract application to genuine full actual odd Schur roster; actual independent application HOLD. Not an actual verified numerical coefficient or new score. U10 literal covariant high-L dilation and direct curved correction independently B7 narrow ACCEPT, flat projection×cubic then independently B1 ordinary conditional P5 ACCEPT under same actual source. The earlier positive-weight e_q column shortcut is retained solely as superseded proposed route; raw t physical same q-read avoids need of that independent column zero-read and its possible leakage. Prior signed main formal/SB/shell/full character b0768f79…, integrated scope8f9ac840… unchanged. Last three paths are simple formal-only SC exact corollary and author replay, separate from B1 H1 receipt. All files under /agent_notes/lattice. No raw physical Q2, absolute L amplitude, fixed raw m2, full ring.
+
+782aec55b0b9fc61e9b792417e6e2fc7bfe6f1f9ab45d23b29b345a24a311417 5775 twist-comparison-SB-H1-L-first-odd-read-positive-weight-projection-shortcut-dec30.md
+08e0a29a46aaeddaedd4c9583c90faa06bfa0c2ca77e801ef537c445559bdeaf 7292 u10-actual-covariant-projected-stencil-positive-weight-dilation-dec30.md
+353ea014a6456d65414c95202871cace976b587594f85ea0258039f5bb6bdb14 11194 u10-actual-covariant-projected-stencil-positive-weight-dilation-and-direct-mixed-correction-dec30.md
+6463975d4e66247a008405b0109500f225ef488834c87ddc77dac49e5eea2900 1551 NP-851-U10-B7-direct-curved-and-positive-dilation-relayed-receipts-dec30.md
+ac98b6feeaf69900fbd380267d1264c8afa3894141ef540d3b0df6331b51a584 9161 twist-comparison-SB-H1-L-raw-t-projected-physical-source-after-Schur-dec30.md
+e7ba0399c3003ad0b983e0a8c1073f9072ccad0cdb3a7d62b153d6d5ea20df32 3328 twist-comparison-SB-H1-L-direct-curved-and-smooth-Phase-contact-P5-addendum-dec30.md
+efcaa14a12413fb521ec4fe88f3f195870b40f5367852eed15a3926887e526b1 6392 twist-comparison-SB-H1-final-conditional-actual-P2-physical-theorem-candidate-dec30.md
+a88b831f1b37e168ac6f435f8dac538a16ec08a160a186abd08a85a6e1040416 2802 B1-SB-H1-final-conditional-ordinary-raw-t-P5-source-scope-dec30.md
+77572c9bb4f37203e305c533fe948a04f856472d1cabba33faab1f315c14c8a8 1034 twist-comparison-formal-SC-exact-all-order-commutator-and-SB-Ward-corollary-dec30.md
+50d27489a14561ab52c18e0e07040d8a64d12c7d4febbfa6863d715e940ec203 1226 check_twist_comparison_formal_SC_SB_exact_endpoint_Ward_corollary_dec30.py
+d3955544ec2943ea0d177d57225e4696ca43469e96328d2d36f9d8cc1d2d495f 110 check_twist_comparison_formal_SC_SB_exact_endpoint_Ward_corollary_dec30.out
