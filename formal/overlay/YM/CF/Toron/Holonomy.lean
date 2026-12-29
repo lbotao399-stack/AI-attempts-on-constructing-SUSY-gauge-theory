@@ -141,7 +141,7 @@ theorem loop_average (h0 : ∀ x, 0 ≤ w x) (hb : ∀ x, w x ≤ b) (hm : Measu
     ∫ x, w x ∂wheel m B ≤ ∫ x, w x*‖(fund (loop i x.1)).trace‖^2 ∂wheel m B := by
   let μ := wheel m B
   let k (x y : Pack m B) : ℝ := Real.sqrt (w (tiedK m B i x y y))
-  have hT : Measurable fun p : Pack m B×Pack m B×Pack m B ↦ tiedK m B i p.1 p.2.1 p.2.2 := (tiedC i).measurable
+  have hT : Measurable fun p : Pack m B×Pack m B×Pack m B ↦ tiedK m B i p.1 p.2.1 p.2.2 := (spun m B i).measurable
   have hk (x) : Measurable (k x) :=
     (hm.comp (hT.comp (measurable_const.prodMk (measurable_id.prodMk measurable_id)))).sqrt
   have hw (x y z) : w (tiedK m B i x y z)=k x y*k x z := by
@@ -156,20 +156,22 @@ theorem loop_average (h0 : ∀ x, 0 ≤ w x) (hb : ∀ x, w x ≤ b) (hm : Measu
       exact (continuous_apply a.2).comp ((continuous_apply a.1).comp this)
     exact hc.measurable.aestronglyMeasurable
   have ht (x : Pack m B) : ‖(fund (loop i x.1)).trace‖^2 ≤ 4 := by
-    have h := Matrix.mem_unitaryGroup_iff
     have he (j : F) : ‖fund (loop i x.1) j j‖ ≤ 1 := entry_norm_bound_of_unitary (fund_U _) j j
     have : ‖(fund (loop i x.1)).trace‖ ≤ 2 := by
       refine (norm_sum_le _ _).trans ((sum_le_sum fun j _ ↦ he j).trans ?_); simp [F]
     nlinarith [norm_nonneg (fund (loop i x.1)).trace]
-  have hb0 : 0 ≤ b := (h0 1).trans (hb 1)
+  rcases isEmpty_or_nonempty (Pack m B) with hE|⟨⟨o⟩⟩
+  · simp [integral_of_isEmpty]
+  have hb0 : 0 ≤ b := (h0 o).trans (hb o)
   have hI1 : Integrable w μ := Integrable.of_bound hm.aestronglyMeasurable b
     (Filter.Eventually.of_forall fun x ↦ by rw [Real.norm_eq_abs,abs_of_nonneg (h0 x)]; exact hb x)
   have hL : Measurable fun x : Pack m B ↦ ‖(fund (loop i x.1)).trace‖^2 := by
     have : Continuous fun x : Pack m B ↦ (fund (loop i x.1)).trace :=
       (Continuous.matrix_trace continuous_id).comp ((fund_cont.comp (loop_cont i)).comp continuous_fst)
     exact (this.norm.pow 2).measurable
+  have hwL : Measurable fun x ↦ w x*‖(fund (loop i x.1)).trace‖^2 := hm.mul hL
   have hI2 : Integrable (fun x ↦ w x*‖(fund (loop i x.1)).trace‖^2) μ :=
-    Integrable.of_bound (hm.mul hL).aestronglyMeasurable (b*4) (Filter.Eventually.of_forall fun x ↦ by
+    Integrable.of_bound hwL.aestronglyMeasurable (b*4) (Filter.Eventually.of_forall fun x ↦ by
       rw [Real.norm_eq_abs,abs_of_nonneg (mul_nonneg (h0 x) (sq_nonneg _))]
       exact mul_le_mul (hb x) (ht x) (sq_nonneg _) hb0)
   have hq := spun m B i
@@ -183,7 +185,7 @@ theorem loop_average (h0 : ∀ x, 0 ≤ w x) (hb : ∀ x, w x ≤ b) (hm : Measu
     Integrable.of_bound (hf.comp (hT.comp (measurable_const.prodMk measurable_id))).aestronglyMeasurable c
       (Filter.Eventually.of_forall fun v ↦ hc _)
   have hA := hC hm (c:=b) fun x ↦ by rw [abs_of_nonneg (h0 x)]; exact hb x
-  have hB := hC (hm.mul hL) (c:=b*4) fun x ↦ by
+  have hB := hC hwL (c:=b*4) fun x ↦ by
     rw [abs_of_nonneg (mul_nonneg (h0 x) (sq_nonneg _))]; exact mul_le_mul (hb x) (ht x) (sq_nonneg _) hb0
   dsimp only
   rw [integral_prod _ hA,integral_prod _ hB]
@@ -196,7 +198,7 @@ theorem loop_average (h0 : ∀ x, 0 ≤ w x) (hb : ∀ x, w x ≤ b) (hm : Measu
     simp_rw [hw,trace_glue]
   rw [e1]; refine le_of_le_of_eq ?_ e2.symm
   have := (hS x).overlap_average
-  rw [show (Fintype.card (F×F):ℝ)=4 by simp [F]; norm_num] at this
+  rw [show (Fintype.card (F×F):ℝ)=4 by simp [F]] at this
   linarith
 end YM.CF.Toron
 end
