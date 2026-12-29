@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.OriginalU11RawFlux851.physicalGenerators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11RawFlux851.realVacuum' depends on axioms: [propext, Classical.choice, Quot.sound]

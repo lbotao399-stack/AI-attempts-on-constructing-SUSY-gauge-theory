@@ -1,0 +1,6 @@
+'XuGap.NativeSchwartz.originalRegularZero851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRegularSub851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRegularBispinor851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11WordFlux851.superalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11WordFlux851.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11WordFlux851.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalU11WordMap_diff851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11WordMap_Hdiff851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11WordMap_cauchy851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11WordMap_limit851' depends on axioms: [propext, Classical.choice, Quot.sound]

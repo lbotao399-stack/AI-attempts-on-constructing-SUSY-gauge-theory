@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalGraphDense_matrixEq851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalGradedRegular851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawWord_qWard851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawWord_barWard851' depends on axioms: [propext, Classical.choice, Quot.sound]

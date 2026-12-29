@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.originalRawWord_imageRegular851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawWord_extend851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawWord_extendRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawWord_extendRegular851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRawBispinor_read851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11RawFlux851.wordFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.OriginalU11RawFlux851.physicalLower' depends on axioms: [propext, Classical.choice, Quot.sound]

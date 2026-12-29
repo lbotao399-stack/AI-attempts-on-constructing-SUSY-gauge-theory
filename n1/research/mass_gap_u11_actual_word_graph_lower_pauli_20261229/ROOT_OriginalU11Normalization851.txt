@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalChargeScale_real851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalChargeScale_square851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalChargeScale_ne_zero851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalNormalizeMixed851' depends on axioms: [propext, Classical.choice, Quot.sound]

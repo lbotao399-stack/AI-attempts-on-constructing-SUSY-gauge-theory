@@ -1,0 +1,4 @@
+Try this: ring_nf
+'XuGap.originalMixedOneGroupFine944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedOneGroupCoarse944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMixedCoarseBootstrap944' depends on axioms: [propext, Classical.choice, Quot.sound]

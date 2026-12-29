@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalU11RegularFromBands851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU11ChargeRegularFromBands851' depends on axioms: [propext, Classical.choice, Quot.sound]

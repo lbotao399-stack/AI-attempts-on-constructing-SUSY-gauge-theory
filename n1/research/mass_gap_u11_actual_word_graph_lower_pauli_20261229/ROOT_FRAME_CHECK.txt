@@ -1,0 +1,1 @@
+EXACT primary gamma/S/Pauli, lower translation dual, inverse charge frame, FZ cX, wrong-orientation null counterexample: PASS

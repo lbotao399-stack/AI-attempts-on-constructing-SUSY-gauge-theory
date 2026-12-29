@@ -1,0 +1,1 @@
+PASS 640 exact all-flag signed comparisons; 45 broken clump counterexamples; 5732 odd-source/field terms; missing-cross-sign control passes

@@ -1,0 +1,5 @@
+'XuGap.originalSelectedEndpointGaussian944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedCovariancePD944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedCovarianceCap944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPositiveCovarianceScale944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedRealCovariance944' depends on axioms: [propext, Classical.choice, Quot.sound]
