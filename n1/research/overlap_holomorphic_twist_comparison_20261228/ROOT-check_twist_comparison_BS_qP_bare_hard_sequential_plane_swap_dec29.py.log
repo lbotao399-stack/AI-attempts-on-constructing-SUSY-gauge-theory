@@ -1,0 +1,8 @@
+1 2 0
+2 1 0
+0 2 -1/18
+2 0 1/18
+sphere residue 0
+terms 43
+signed-permutation orbit sums {(0, 0, 2, 6): 160/3, (0, 0, 0, 6): -8/3, (0, 2, 2, 4): 800/3, (0, 0, 2, 4): -88, (0, 0, 4, 4): 160/3, (0, 0, 0, 4): 8/3, (2, 2, 2, 2): 160/3, (0, 2, 2, 2): -80, (0, 0, 2, 2): 40/3}
+PASS exact zero-offset H antisymmetric under two-plane exchange

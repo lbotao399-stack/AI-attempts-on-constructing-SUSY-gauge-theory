@@ -1,0 +1,3 @@
+PASS directed clover 24 linear and 24 moving-link second Ward
+PASS directed Wilson cubic 16 and gauge-fixed Hessian 16 moving-link Ward
+PASS directed complete clover-to-link mixed gauge response Ward 24
