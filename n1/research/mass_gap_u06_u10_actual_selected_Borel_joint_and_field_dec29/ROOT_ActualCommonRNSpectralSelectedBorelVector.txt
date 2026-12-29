@@ -1,0 +1,3 @@
+'XuGap.actualSelectedSpectralLp_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBoundedMemLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelVector_square' depends on axioms: [propext, Classical.choice, Quot.sound]

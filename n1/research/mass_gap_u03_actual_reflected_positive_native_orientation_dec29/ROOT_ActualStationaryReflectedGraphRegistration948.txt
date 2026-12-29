@@ -1,0 +1,15 @@
+'XuGap.ActualStationaryReflectedGraphRegistration948.pull_push' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedGraphRegistration948.push_pull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedGraphRegistration948.push_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedGraphRegistration948.pull_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedGraphRegistration948.original_positive_graph_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

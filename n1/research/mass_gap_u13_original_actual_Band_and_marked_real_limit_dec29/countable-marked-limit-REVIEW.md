@@ -1,0 +1,5 @@
+Independent B7 peer ACCEPT (message in root lane):
+
+ACCEPT both exact OriginalMarkedRealLimit944 and OriginalMarkedTagLimit944 narrow scalar/measure source: real norm bound under A≥0 and limit; if r=0, b=0 and err=0; r>0 embed real quotient error into ℂ exact. Finite witness bound from 1/32 minus 1/64 leaves r/64, multiplication by actual nonnegative A and floors valid. Integrate pointwise a.e. lower for each cutoff using probability and actual integrable reads, then real limit lower; no measurable frame choice, no pointwise convergence or tag independence. Ordered telescoping countable cutoff source math correct conditional literal finite physical truncations/actual NormalTerms. No source occurrence or grade.
+
+Earlier B7 peer ACCEPT actual Band→Reading source map: original NativeInput.band literal NativeGrid Band, actual H and same graph/width; price Raise only numeric. Original native_pair/commute and reading_exists on d.H + native occupied reality, original MarkedLimit.full_expansion and TwistGap.flat_gap accept actual d. Exact NormalTerms/Represents/signed BareChain remain explicit.

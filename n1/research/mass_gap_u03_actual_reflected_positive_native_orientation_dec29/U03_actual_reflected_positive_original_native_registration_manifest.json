@@ -1,0 +1,115 @@
+[
+  {
+    "name": "ActualStationaryReflectedBandWidth948",
+    "source": "ab91b7728d7cd3074ddd485311cb4c6b8b8b32962ec1259f4c059bccf867d12b",
+    "log": "e30866588e122efd7259688c8e68dbbfc8543309959f51fae3128ccd80a2ca4f",
+    "reports": 6,
+    "imports": [
+      "XuGap.NativeBandNegation947"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedSpinSign948",
+    "source": "abaad9e853e4a86a05de3fcd7197e1f7b2dc2857810cba433f8b7eb50d1dcee1",
+    "log": "e17140ac258e69029ff894b7f6d4307c7bf537e86f4b47578908325392032847",
+    "reports": 6,
+    "imports": [
+      "SpinRead",
+      "XuGap.ActualNativeBandInvolution",
+      "XuGap.ActualStationaryReflectedBandWidth948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedPath948",
+    "source": "5fa09f891d0f014974fd605e22d1dd015bb30ee4c48db9936b1a974e1138e2ed",
+    "log": "cbe562bce8a60928278d967cfe02be3dd06607793c60f48e73cb1bd1c10cc1f2",
+    "reports": 4,
+    "imports": [
+      "NativeStep",
+      "XuGap.ActualNativePhysicalSignPath",
+      "XuGap.ActualStationaryReflectedBandWidth948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedFourier948",
+    "source": "50a620232264f89e666076354a4d3bac222960dfba223942c0ca3f2c30996e69",
+    "log": "ecb35acfab4690c9da86fc911899c0a0d9c1b72722adc140888f3ac261ec0c46",
+    "reports": 4,
+    "imports": [
+      "XuGap.ActualNativeHaarReality",
+      "XuGap.ActualStationaryReflectedBandWidth948"
+    ]
+  },
+  {
+    "name": "ActualStationaryPhysicalBandHaar948",
+    "source": "b95395e6104bdd3001773ce644cb4bd28cf30d6a05d289dd4309665f30c1fd41",
+    "log": "d3aeae23b7b21ccbdb5833cc905ee30786045b5e51eb9c6b5fe7080fe9150c1a",
+    "reports": 6,
+    "imports": [
+      "NativeSlots",
+      "XuGap.ActualStationaryReflectedSpinSign948",
+      "XuGap.ActualStationaryReflectedFourier948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedPullSeries948",
+    "source": "c559a2e9cba5d2ce728889543c4addade919b3cbd2b4aa5686ba2960f7877b81",
+    "log": "3a85d5a78b5588fbee08927a9fd4e4b47afa568893aafae043b6cd511a78fbd7",
+    "reports": 7,
+    "imports": [
+      "NativeConjugate",
+      "XuGap.ActualStationaryNativeProjectorSource948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedPositive948",
+    "source": "66ff52b55b351ffe460c538b7fb386052ef669595b9a45d86c101306950a8de8",
+    "log": "2d8ba98b2abcd11002127e159cca11ac4b30ea72d974fae2fd04ba766c3d58e4",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryReflectedPullSeries948",
+      "XuGap.ActualStationaryNativeSignDefect948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedKernelEntries948",
+    "source": "7361f77d245fd630cdaf0c1dac3e4c1d92b7647db3df4d075b2ee0d2497d4e9c",
+    "log": "fa4c59af71b94c04e3e897a1acf21da9a52bed6f438fe6ee15125aaa23cac031",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryReflectedPath948",
+      "XuGap.ActualStationaryPhysicalBandHaar948",
+      "XuGap.ActualNativeColorMatrix"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedEndpoint948",
+    "source": "e577593ab9380cd2aff5e896b6d241b814742c2689534280efb05e92a82a2689",
+    "log": "ac1beef54d2b8e660f377d8f562f2d9fb5685902830e056873c361de2d4b57a0",
+    "reports": 4,
+    "imports": [
+      "XuGap.ActualStationaryReflectedPath948"
+    ]
+  },
+  {
+    "name": "ActualStationaryPhysicalCurvedSign948",
+    "source": "ab89c3bfe886d6248d310f65d9ad69bceb5c4ef2970be29eee327fbc9bd13bcc",
+    "log": "7510310f33ebcd5805381ffd6f8184bdebcc69590d46806078c365578a541a21",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryReflectedKernelEntries948",
+      "XuGap.ActualStationaryReflectedEndpoint948",
+      "XuGap.ActualStationaryReflectedPositive948"
+    ]
+  },
+  {
+    "name": "ActualStationaryReflectedGraphRegistration948",
+    "source": "acaf12eda8b1f56bf6100c346f63e6e687c6ed474aa7d46e48e6e16422e60804",
+    "log": "4a711f1e041358c9697d16c9ca3444d21106934eff81df0e42b4df95a6a2c01c",
+    "reports": 5,
+    "imports": [
+      "XuGap.ActualStationaryReflectedPositive948",
+      "XuGap.ActualMagneticGraphProjector"
+    ]
+  }
+]

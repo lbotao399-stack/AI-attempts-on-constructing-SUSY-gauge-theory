@@ -1,0 +1,3 @@
+'XuGap.originalNativeRelativeTaggedRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeRelativeTagIndependent944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeRelativeJointIndependent944' depends on axioms: [propext, Classical.choice, Quot.sound]

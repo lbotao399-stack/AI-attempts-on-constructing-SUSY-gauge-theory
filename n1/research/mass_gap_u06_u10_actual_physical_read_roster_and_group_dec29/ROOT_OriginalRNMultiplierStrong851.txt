@@ -1,0 +1,4 @@
+'XuGap.originalRNMultiplierApproxContinuous851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNMultiplierUniform851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNMultiplierStrong851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNMultiplierRegistered851' depends on axioms: [propext, Classical.choice, Quot.sound]

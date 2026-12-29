@@ -1,0 +1,3 @@
+'XuGap.originalRNClosureProductRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNClosureLocalProductEq851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNClosureLocality851' depends on axioms: [propext, Classical.choice, Quot.sound]

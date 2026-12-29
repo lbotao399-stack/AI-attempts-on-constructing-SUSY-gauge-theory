@@ -4,6 +4,292 @@
 
 Shaoyang Guo (guoshaoyang-pku) operated GPT-6.3 Astra for the derivation, Lean proofs and replay on 28–29 December 2026. This is a conditional analysis of the native continuum argument in Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2), Appendix D. It uses the finite-band ultralimit of the [native cone-density work](../mass_gap_h1_native_cone_density_20261228/README.md). There is no change to the regulator, physical source family, grading or score.
 
+## Building the sector from tagged measurements
+
+[GeneratedThreshold](GeneratedThreshold.lean) starts with a joint spectrum,
+its fields labelled by $\mathsf{Bool}\times W$, and their spacetime action.
+It proves the threshold for these fields on their original carrier.
+When the central lift used by the
+[earlier construction](../mass_gap_u1_actual_same_selected_fiber_purity_20261229/ActualTaggedOriginalSectorFromSources.lean)
+is available, `generated_source_eq` identifies the two sectors by reflexivity.
+
+[IntrinsicGrade](IntrinsicGrade.lean) first proves that a bounded action
+fixing the vacuum and carrying each compact letter to a letter of the same
+parity commutes with grading on finite words. Hilbert density extends the
+identity to the whole space. [GeneratedSector](GeneratedSector.lean) applies
+this argument to translations and Lorentz motion. The original Stone
+derivatives, the time invariant vacuum, uniqueness for joint translations,
+density and compact covariance remain inputs.
+
+For a sector already constructed, [RawKinematics](RawKinematics.lean)
+proves a two-way correspondence under the tagged test and separation
+hypotheses. The three coordinate checks are as follows.
+
+1. The charge columns intertwine the field action. [ChargeStep](ChargeStep.lean)
+   handles each sign in the graded product. [ChargeWords](ChargeWords.lean)
+   proves the law first on words. [ChargeDensity](ChargeDensity.lean) uses
+   the adjoint on the common domain for the extension to arbitrary smooth
+   vectors. [ChargePullback](ChargePullback.lean) recovers the column law
+   by separating the compact tests.
+2. Each $w\in W$ has a finite orbit expansion in spin matrix entries and
+   their conjugates. The list and the coefficient vectors can depend on
+   $w$. [LabelEquivalences](LabelEquivalences.lean) proves the equivalence
+   with the diagonal measurements on the tagged fields.
+3. [RawActions](RawActions.lean) checks the current at a diagonal element,
+   an upper shear and an element exchanging the first basis direction
+   with the second. Only the first two require an eigenvalue check for
+   the primitive. [AnchorRepresentatives](AnchorRepresentatives.lean)
+   fixes its representative by both parities of the same compact tests.
+
+[CoordinateThreshold](CoordinateThreshold.lean) uses these laws with the
+two faithful label identifications, the original full stress blocks at
+$\kappa=2$, the stress Ward law, both physical circles and a nonzero
+mean. [SectorConditions](SectorConditions.lean) quantifies these
+measurements after the carrier has been fixed. Constructing a microscopic
+model with all these properties still requires separate evidence.
+
+### Relation to the independent odd-shell proof
+
+The [reference-shell construction](../overlap_adjoint_20261205/OddShell/OriginalInput.lean)
+proves `OriginalReferenceInput.circles`. With the cap lift and slot detection it
+provides both physical circles and the nonzero mean on its chart.
+[SourceThreshold](SourceThreshold.lean) takes those two conclusions as inputs.
+The [other terminal](../overlap_adjoint_20261205/OddShell/OriginalGap.lean)
+starts directly from the measured reference.
+These are two proofs of the same conditional step.
+
+The corresponding shell estimates are
+[RawSmallShell](RawSmallShell.lean) and
+[PaddedRead](../overlap_adjoint_20261205/OddShell/PaddedRead.lean).
+Both allow the cutoff threshold to depend on the windows.
+[DottedThreshold](DottedThreshold.lean) proves uniqueness as well as existence
+for determinant-one maps. The
+[second construction](../overlap_adjoint_20261205/OddShell/DottedSL.lean)
+uses the shear generators for existence.
+Neither comparison changes the hypotheses on the microscopic model.
+
+## The terminal on a single tagged chart
+
+[SourceThreshold](SourceThreshold.lean) applies the original
+[packet constructor](../mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4ActualSourcePacket948.lean)
+and its [terminal theorem](../mass_gap_h1_E3_E4_actual_original_terminal_packet_20261229/NativeOriginalE4SourcePacket948.lean).
+The compact-test map $E$ may be any linear equivalence realizing both
+parities. Separation makes it unique. [TaggedPacket](TaggedPacket.lean)
+constructs it using the even representative of each class. The same $E$
+sets the label $(\mathrm{false},E v_I)$ and the pulled-back dagger.
+The normalized stress uses $\kappa=2$. The hypotheses include the
+physical circles and $v\ne 0$.
+
+The proof supplies the shell estimates before invoking the terminal.
+
+1. [OddProfileSource](OddProfileSource.lean) uses the compact Ward law
+   supplied by chart exhaustion, a cap lift and the two physical circles.
+   [MeasuredOddDecay](MeasuredOddDecay.lean) applies the core curl
+   criterion to both chiralities. This proves $o(E^{9/2})$ in full
+   compressed operator norm independently of the packet terminal.
+2. [FixedWindowRate](FixedWindowRate.lean) takes a fixed pair of
+   windows $j,k$ and $c=2+j+k$. For a cut sequence $e_n\to0^+$ and
+   the corresponding operator $A$, the scaled norm is
+   $c^s\|A(c e_n)\|/(c e_n)^s$. It tends to zero for $s=9/2$.
+   [RawSmallShell](RawSmallShell.lean) applies the original Schwartz
+   window bound at order three for each fixed time derivative. The
+   shell constant can be one. The starting index may depend on $j,k$.
+   [RawOddShell](RawOddShell.lean) handles conjugation on the same
+   spectrum. [CircleShells](CircleShells.lean) feeds the two estimates
+   into the original all-shell terminal.
+3. [TaggedThreshold](TaggedThreshold.lean) also exposes the direct
+   point-decay path. The same real labels satisfy the E1 bounds, E2
+   stress inputs, strict fifth-order decay and transfer split at $1/8$.
+   A single $d>0$ gives $HP(d)=0$, the vacuum projection formula and
+   $p_0^2-\|\mathbf p\|^2\ge d^2$ off the origin.
+
+A separate consequence of the same tagged orbit data is
+[tagged_dotted_frame](DottedThreshold.lean). For any determinant-one
+dotted matrix, [ArcFrame](ArcFrame.lean) constructs one field
+equivalence acting on the tensor powers, both charges, axial slots,
+the quartic and invariant scalars. The continuation in
+[FieldPass](FieldPass.lean) uses finite tensor coordinates and
+algebraic linear functionals. It requires no complex-rapidity
+operator on the physical Hilbert space.
+
+The physical circles, original stress blocks, ordinary Ward
+normalization, covariance and nonzero scalar still need a common
+physical realization. The terminal supplies no lattice existence or
+uniform bound over different central sectors.
+
+## Testing the energy error with finite exterior sums
+
+[GramGap](GramGap.lean) gives `gap_from_exterior_rows`. It uses the
+same supported probe measurements and the same coefficient array as
+[SupportedGap](SupportedGap.lean). The new input on the energy side
+contains only scalar inequalities. [GramRead](GramRead.lean) proves
+equivalence with the weighted test.
+
+For a fixed ordered pair and spatial direction, choose the weight
+$m$, a constant $K\ge 0$ and a rate $\delta>0$ before the large time
+threshold. At each later $t$, let $f_j$ be the original buffered
+observation minus the local field from that table as in
+[FullDifference](FullDifference.lean). Write $B_m$ for the weighted
+buffer. For every finitely supported family of complex coefficients
+$w$ on exterior words and every $\varepsilon>0$, there must be
+arbitrarily large smoothing indices $j$ with
+
+$$
+\left|\sum_{u,v}\overline{w_u}w_v f_j(u,v)\right|
+\le K e^{-\delta t}\left\|\sum_u w_u B_m u\right\|^2
++\varepsilon.
+$$
+
+[ExteriorRow](ExteriorRow.lean) identifies the right side's squared
+norm with the real part of the Gram sum. All cross terms matter.
+[RecurringRows](RecurringRows.lean) uses convergence of the actual
+readings to pass from the separate recurring indices to the limit.
+There is no uniform choice of smoothing index across rows.
+
+[DiagonalHeat](DiagonalHeat.lean) uses density and the positive heat
+multiplier on each band. [NumericalPair](NumericalPair.lean) handles
+complex polarization for arbitrary bounded operators. Returning from
+the diagonal estimate to the operator norm costs at most a factor of
+two in $K$. [DiagonalEnergy](DiagonalEnergy.lean) preserves the weight
+and the decay rate. For a specified operator,
+[KernelWords](KernelWords.lean) also gives a two-way identification
+using the individual buffered matrix elements.
+
+The scalar inequalities still require all finite superpositions with
+the stated common bound. The argument does not provide a numerical
+cutoff on word length or establish these estimates for a lattice model.
+
+## The same field table on actual spectator supports
+
+[SupportedGap](SupportedGap.lean) gives `gap_from_supported_products`.
+It uses one list of output fields, one coefficient array and one linear
+window on the same chart for both kinds of measurement.
+
+* [LiteralBand](LiteralBand.lean) identifies the limit of the original
+  two insertions with the chart reading on every positive energy band.
+  [LiteralRestore](LiteralRestore.lean) tests a **single** operator
+  against all bands, with the energy weights on both vectors.
+  [LiteralEnergy](LiteralEnergy.lean) passes this estimate to both
+  ordered rates. The operator can depend on separation. The weight,
+  exponent and prefactor may depend on the spatial direction and pair.
+* [CommonEntries](CommonEntries.lean) gives both the exterior estimates
+  and the sampled products from identical polynomial values. The input
+  can be stated on the finite lists in `collisionSamples` or on a
+  containing field window. [OrderedMeasurements](OrderedMeasurements.lean)
+  and [OrderedProjection](OrderedProjection.lean) keep the same scalar
+  normalization and the same shell comparisons.
+* [SpectatorGap](SpectatorGap.lean) uses the finite spectator words of
+  the original chart. Moving a charge uses the parity of the full word
+  and of the prefix at each slot. [SupportedPairs](SupportedPairs.lean)
+  and [OpenSpectators](OpenSpectators.lean) prove that for each finite row
+  one time threshold works for all angles. Each later pair has a
+  neighborhood on which both insertions avoid every support in the row.
+  The neighborhood may depend on time and angle. Thus the
+  pair error need only be estimated away from the actual supports.
+  The starting time may depend on the word.
+
+The two upstream support lemmas `freeProbePair_valid` and
+`freeProbe_valid_open` were also checked by a separate import of
+`XuGap.NativeOriginalFreeSpectator947` with an axiom query for each.
+Their two standard-axiom reports are outside the replay counts.
+The report SHA-256 is
+`d4615412dfbbb2e0fa96b6bf941d6a6f8f99a62392689fc5bcfcc210a3fe90ad`.
+The probe identities, separated estimates, stress law, field
+transformations and periodic measurements remain physical inputs.
+
+## Finite rotation and probe selection
+
+[CompactRotationGap](CompactRotationGap.lean) chooses a single rule
+from the compact action before the observation arrays, scale-dependent
+coefficients and spectral bounds. [FiniteRotationGap](FiniteRotationGap.lean)
+also accepts any explicit rule satisfying the same identities.
+
+* [FiniteAverage](FiniteAverage.lean) proves closedness of the convex
+  hull of a compact family using the finite simplex description.
+  [RotationRule](RotationRule.lean) applies the result to the action on
+  the whole complex coefficient space. The weights are strictly positive
+  and sum to one. The cardinality is bounded by one plus the real
+  dimension of the complex endomorphism space.
+* [MovingRows](MovingRows.lean) fixes at most the complex dimension
+  many probes in each space. [ObservedWard](ObservedWard.lean) intersects
+  finitely many eventual identities before applying them to a moving
+  coefficient. Its norm need not stay bounded.
+* [ShellBasis](ShellBasis.lean) requires the periodic shell tests only on
+  a basis of the charge image. The same basis suffices to check that
+  the map into the sector preserves charge images.
+* [AggregateRows](AggregateRows.lean) and [AverageSector](AverageSector.lean)
+  pass from individual rotations to one averaged comparison. The periodic
+  functional itself need not be rotation invariant.
+
+This still requires exactness for neutral closed fields, genuine Ward
+identities and measured asymptotic comparisons, and the same physical
+sector, ordered limits and short-distance estimates as before.
+
+## One scalar from the periodic and sector measurements
+
+[RosterGap](RosterGap.lean) connects the tagged sector to the ordered
+limits of the compensated cutoff measurements. The conclusion includes
+convergence of the scalar coefficient, its identification with the
+square of the original vacuum reading, a positive real lower bound and
+the conditional gap for the original joint spectrum.
+
+* [OrderedFloor](OrderedFloor.lean) uses one positive denominator and the
+  same compensation for all marks. The inner limit at fixed period
+  precedes the outer one. The bound is on the sum. No single mark has
+  to work at every period.
+* [WardParts](WardParts.lean) takes each finite part of the moving
+  correction before using exactness. [PeriodicParts](PeriodicParts.lean)
+  turns agreement for every finite part into an ordinary scalar limit.
+* [MeanPanels](MeanPanels.lean) tests the sum of the angular mean space
+  and the image of the local coefficient space.
+  [CommonLabel](CommonLabel.lean) transports the charge image through
+  both parity components, preserving the descent phase.
+  [TransferredRing](TransferredRing.lean) produces the local relation.
+  A vanishing integrated average on its own would not give this relation.
+* [ExteriorEstimates](ExteriorEstimates.lean) takes the angular estimates
+  on the same list of ordered products.
+  [JointSectors](JointSectors.lean) records the separate almost-everywhere
+  scalar comparison. The direct result uses one specified sector.
+
+The compensated inequalities, the two physical limits with common
+marks, the local exactness and Ward data, and the expansion in the same
+sector are hypotheses. This proof imports the five listed sources
+from the angular and scalar developments. It does not reconstruct the
+earlier cutoff argument that depends on the unavailable
+`NativeGWActualPairTerminalPatch947` source in that snapshot.
+
+## Countable tests of the original heat-buffered products
+
+[GridGap](GridGap.lean) replaces the ordered-product estimate on all
+spatial directions and all late times by estimates on a countable dense
+subset of the spatial equator times $[t_0,\infty)$. It uses **one** order
+$m$, cost $K$, exponent $\delta>0$ and starting time $t_0$ on that grid,
+and continuity of the original coefficient functions on the half-line.
+Separate bounds whose costs diverge along the grid do not suffice.
+
+* [MovingPairs](MovingPairs.lean) and [PairPosition](PairPosition.lean)
+  prove joint position continuity on a fixed positive energy band away
+  from coincidence. The argument uses the iterated limit of the original
+  ordered products. [FullPairs](FullPairs.lean) sums the four parity
+  choices in the same chart.
+* [BufferCriterion](BufferCriterion.lean) compares a bound on the
+  heat-buffered exterior word readings with the bounds on every integer
+  energy compression. [OrderedCorners](OrderedCorners.lean) provides the
+  shared limit for the actual ordered residual. The radius appears once
+  for the pairs that carry it.
+* [CountableAngles](CountableAngles.lean) constructs the dense set.
+  [DenseProducts](DenseProducts.lean) proves both directions for fixed
+  constants. The continuity argument runs separately on each finite
+  band and requires no continuity in the norm of the full operator.
+* [SectorGrid](SectorGrid.lean) intersects only countably many full
+  measure sets before passing to all directions. The costs may vary by
+  sector. They stay fixed across grid points and energy cutoffs within
+  each sector.
+
+The ordered measurements are additional physical information. A family
+of exceptional sets that varies arbitrarily with the direction does
+not by itself supply a common sector or a uniform rate.
+
 ## One tagged sector for the measured stress and the ordered products
 
 [TaggedGap](TaggedGap.lean) applies the [common tagged chart](../mass_gap_actual_common_fz_chart_measured_stress_sources_20261229/ActualTaggedCommonNormalizedChart.lean)

@@ -1,0 +1,3 @@
+'XuGap.actualCompactToLp_denseRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactToLp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactToLp_square' depends on axioms: [propext, Classical.choice, Quot.sound]

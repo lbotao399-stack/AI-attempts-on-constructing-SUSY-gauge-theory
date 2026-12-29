@@ -1,0 +1,2 @@
+'XuGap.actualCompactToLp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactToLp_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

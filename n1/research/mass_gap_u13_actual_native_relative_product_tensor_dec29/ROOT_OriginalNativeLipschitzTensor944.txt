@@ -1,0 +1,3 @@
+'XuGap.originalNativeProductProbability944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeFinSplitIntegral944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeFiniteLipschitzMgf944' depends on axioms: [propext, Classical.choice, Quot.sound]

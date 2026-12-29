@@ -1,0 +1,5 @@
+'XuGap.originalRNSelectedGradeComm851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNSelectedGradeInv851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNSelectedFieldGrade851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNSelectedChargeGrade851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNSelectedSpinScalar851' depends on axioms: [propext, Classical.choice, Quot.sound]

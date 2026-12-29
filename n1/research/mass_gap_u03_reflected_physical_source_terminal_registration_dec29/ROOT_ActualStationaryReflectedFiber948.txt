@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryReflectedFiber948.readFiber_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiber948.fiberPush_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiber948.fiberPush_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiber948.fiberPush_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiber948.fiberPush_one' depends on axioms: [propext, Classical.choice, Quot.sound]

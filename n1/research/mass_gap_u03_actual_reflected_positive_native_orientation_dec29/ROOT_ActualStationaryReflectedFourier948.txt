@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryReflectedFourier948.turnTorus_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFourier948.turnTorus_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedFourier948.mFourier_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFourier948.coeff_turn' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'XuGap.ActualStationaryPhysicalBandHaar948.S_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPhysicalBandHaar948.S_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPhysicalBandHaar948.physicalBandSign_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalBandHaar948.circleMap_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryPhysicalBandHaar948.actual_physicalHaar_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryPhysicalBandHaar948.actual_physical_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

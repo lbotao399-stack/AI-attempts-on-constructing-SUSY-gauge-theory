@@ -1,0 +1,4 @@
+'XuGap.actualSelectedBorelOp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

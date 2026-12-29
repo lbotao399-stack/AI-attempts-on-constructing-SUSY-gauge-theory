@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryReflectedPath948.axisRun_turn' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryReflectedPath948.orderWord_turn' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStationaryReflectedPath948.native_path_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPath948.native_order_turn' depends on axioms: [propext, Classical.choice, Quot.sound]

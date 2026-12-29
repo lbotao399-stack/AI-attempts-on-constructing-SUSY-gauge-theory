@@ -1,0 +1,10 @@
+Independent B1 source receipt:
+Narrow ACCEPT relative-volume math. Orthogonal padded Q1+M Gram cross block diag(R*L,I4) yields squared volume compressed det; actual inverse coordinate rows via FlatControl on P and marked point_complement plus missing split orthogonal give C0 and sqrt(C1²+1). Convex positive path inverse order 2 endpoint inverse on each half, rank-one trace bound full ℓ1 matrix (both inverse coord norms), integral halves cancel2 and volume square yields stated (C0²+C1²+1)/2. No small X required; rank4 alone insufficient for ℓ1. HC0=0 and HL=L gives actual preimage Gram I+L*C0*C0L, eigenvalues [1,1+b²], Band.small gives b≤B/(2n²), m≤6n⁴ ⇒ log sqrt det ≤3B²/4. No missing Gram exponent if actual Reading matrix uses same normalized L as stated. Stationary scalar normalization and actual global graph ℓ1/padded missing localization remain. No score.
+
+Narrow ACCEPT OriginalNativeGraphCorrection944 exact source. Uses actual Band d.small denominator positive from hb,hb′, all residual summands nonnegative ⇒2b bound. True row/col ∑|C0| ≤ weighted sums via hw≥1, scalar_row square plus sum comm and col bound gives correct b²||v||², no ideal C0. Extensive bound squares 2b, m real≤6n⁴ and n positive gives exactly m b²/2≤3B²/4. Original same graph/Gram correction source accepted; global surgery ℓ1 and normalization remain.
+
+Independent D01 source receipt:
+ACCEPT both final addenda: M split gives local norm price sqrt(C1²+1), convex path inverse quadratic form ≤2 endpoint half each, integrate exact coefficient (C0²+C1²+1)/2. Graph T* T=I+L*C0*C0L from HC0=0; Schur ||C0||≤b, b≤B/(2n²), m≤6n⁴ gives log sqrt det G≤3B²/4. Endpoint exact determinant ratio bounded Gram; independent scalar and whole-entry graph difference open.
+
+B1 further exact Gram code receipt:
+Narrow ACCEPT exact Gram module: flatten injectivity proves onFields add, occupied range idempotent H yields H u=u and H v=v, inner star identity with HC0=0 annihilates both mixed terms, norm squared follows exact real cast. No replacement of actual H,C0. Combined source supports true preimage Gram factor math, still global difference/normalization separate.

@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryReflectedPhysicalInput948.reflected_realJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedPhysicalInput948.physicalInput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.MagneticGrid.originalGraphCorrectionSmall944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalGraphCorrectionSchur944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalGraphCorrectionExtensive944' depends on axioms: [propext, Classical.choice, Quot.sound]

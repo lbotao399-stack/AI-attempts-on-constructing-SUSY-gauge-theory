@@ -1,0 +1,9 @@
+'XuGap.NativeSchwartz.originalU06RNActualRationalRead_eq851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNActualRationalRead_comp851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNActualRationalRead_bound851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNActualHeat851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalU06RNActualHeatRead851' depends on axioms: [propext, Classical.choice, Quot.sound]

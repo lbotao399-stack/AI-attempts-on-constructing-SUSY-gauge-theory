@@ -1,0 +1,11 @@
+'XuGap.ActualStationaryReflectedPullSeries948.pull_one'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_smul'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_sub'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_neg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_pow'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_weightedSignTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedPullSeries948.pull_unweighted_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

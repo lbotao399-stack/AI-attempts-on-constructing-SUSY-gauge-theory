@@ -1,0 +1,2 @@
+'XuGap.actualSelectedBorelOp_mulCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

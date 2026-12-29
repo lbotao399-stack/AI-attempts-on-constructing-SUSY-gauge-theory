@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryReflectedTwoPhase948.push_zeroJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedTwoPhase948.push_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedTwoPhase948.push_degreeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedTwoPhase948.push_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedTwoPhase948.actual_reflected_reg1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedTwoPhase948.actual_reflected_reg2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,86 @@
+[
+  {
+    "module": "ActualStationaryReflectedRoster948",
+    "source_sha256": "8b05072317a1cf2976c5fc966d129baa09a35f27357fa2e0629f3822f4e2248f",
+    "log_sha256": "735ec181c1162b1028499d6c18098bff2f2c33524b9a2ddaa7f55d132676e223",
+    "reports": 5
+  },
+  {
+    "module": "ActualStationaryReflectedJet948",
+    "source_sha256": "cb9019bd14ba87d63e1b00d41ec2a2e9fe81704f7e033f213f11e36112fb5f7d",
+    "log_sha256": "c1db6638e74e4563e8aea09c3a64945eefafa3974fa3618f4aeb8e611f7aa9b6",
+    "reports": 12
+  },
+  {
+    "module": "ActualStationaryReflectedDistance948",
+    "source_sha256": "638fc528a1f2db4db4c277391d049b4f59ec23c43e309a040356107e2813a6d6",
+    "log_sha256": "c9206b39e0d1e7e5b19cfbd77eb42219c6109bbab6d37ae0fc21bdf93491409d",
+    "reports": 3
+  },
+  {
+    "module": "ActualStationaryReflectedPair948",
+    "source_sha256": "0d97769db75b2be61c7bb8a2f80e40a227d868752f436a65e643de9f1b28e101",
+    "log_sha256": "382749a9b3267cb76f9abdae2c4ab94b5dd8bb0274306fde90e4f35653c659ac",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryReflectedFiber948",
+    "source_sha256": "c6edb55103c738e67a22c78b5868f5c9361d0c66355177cf5b3dd6aae78a23e9",
+    "log_sha256": "48608ee2c04cd8657f547464a3de1e0eee41424c7ef3f70ef55a300320e609c6",
+    "reports": 5
+  },
+  {
+    "module": "ActualStationaryReflectedTwoPhase948",
+    "source_sha256": "9e4e018a3233748a1d87e7d29038d5d22399d2699324a7ba17e0f7633cc03f57",
+    "log_sha256": "ce05c2fcfe2d48124aa217d0ee4e6dbf0dd9bccf4faecabd35dec7d78a41f74d",
+    "reports": 6
+  },
+  {
+    "module": "ActualStationaryReflectedNativeInput948",
+    "source_sha256": "72d7c6f9f6358bc7d25e6ac07a9ece728178713fac84bd0d8b9fa206477f4700",
+    "log_sha256": "0e69e3f187cab42f5c601beaf7cdcae8f107f998d59b90671a4b2b1634272648",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryReflectedPairReality948",
+    "source_sha256": "041a9ec28342891cfa25ee6e86a6690f9e83f9c71a117fb527b67fe046ba086a",
+    "log_sha256": "9a8a51d5a1c4fb19b71de662ddda1eb6cc3eb96b143eed7ad109c3ceab18d3eb",
+    "reports": 3
+  },
+  {
+    "module": "ActualStationaryReflectedFiberEntry948",
+    "source_sha256": "46ff495d70cdf9ebd4a6292921dde9be13e7fac45e2d76e6d4bc942cf1703c77",
+    "log_sha256": "2a19c089967c2a3cb341b4986442b09d9c024a19ba2ebae2b0c92a16a487f358",
+    "reports": 3
+  },
+  {
+    "module": "ActualStationaryReflectedPhysicalInput948",
+    "source_sha256": "621b6000ebc9a947b0ec4166d5fef6017a477d2f120aa98e8af4e1089a6e20e9",
+    "log_sha256": "e01fef255fecdfc5391cf5192db07711d6d71e03cccc64e69c8959fbd5f4065c",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryReflectedTerminalReg948",
+    "source_sha256": "de783d5fe83da1bd7f49f45964e28f45aa1f5aa5e861facbf77dadffe3468782",
+    "log_sha256": "955986c9c9fe8f50285030d8c4384c3aaf984bf0d92cbe6a22554f9dc5b049e6",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryReflectedBlockCost948",
+    "source_sha256": "a82e43313ddc243731342b1a16b34c537ac4dfd76e076b6e178054ce973ec51b",
+    "log_sha256": "3e4a3831fded50c06b69c5a419174923298d9ce2475a096143ae239c809f707c",
+    "reports": 1
+  },
+  {
+    "module": "ActualStationaryReflectedTerminalCtor948",
+    "source_sha256": "91f705df4d4ac18d445e86482bc86357e5357c6781a512cd80641d2e6024ba1d",
+    "log_sha256": "bab4af30255f84104eb2f8517270b187bfab8a1aa08f0f42400962f500673cd0",
+    "reports": 2
+  },
+  {
+    "module": "ActualStationaryReflectedBandFields948",
+    "source_sha256": "0c0421e2be5aef608a3ca8076b57ba3d9d1f8517e7d7811930848b68aeff02fe",
+    "log_sha256": "2391308aef998829bdb253a7030146b4a3d67e49957de5ff10e28a28be3cac1c",
+    "reports": 1
+  }
+]

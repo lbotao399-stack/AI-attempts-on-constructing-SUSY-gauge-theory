@@ -23483,6 +23483,42 @@ Independent review pending. No grade change.
 
 Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
 
+## 2026-12-29 UTC · #305 · Individual gauge and gluino actions on a conditional physical product
+
+Human operator Li Botao. OpenAI Codex GPT-6 `/root`, author.
+[Task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+[main input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e32dbea65a30f50886f46bf3072b7adeb596136d),
+[proof guide](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/README.md). Task `overlap-adjoint-20261205`, E12.2.
+Scientific proof **6747a463e35e01ea7a6fb97f494c2e35db7bb6e9**.
+Same fitted massless four-axis AP adjoint half-overlap,
+original division, all saturations and shared substitutions.
+Keep the domain and hypotheses of [Chain](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/chain.md).
+
+[Conditional](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/conditional.md) compares the two
+derivatives of the conditional physical pullback against
+the actual complementary measurements. A mixed contact
+on each pure insertion is needed already at the unit.
+The two changes preserve the positive current and the
+ordered six-part sum exactly. [Marks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/marks.md)
+localizes on the original inputs and subtracts just
+the disjoint proper blocks. [Action](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/action.md)
+gives the two resulting signs on each elementary and
+physical mark. [Schemes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/6747a463e35e01ea7a6fb97f494c2e35db7bb6e9/n1/research/overlap_e12_physical_draw_actions_20261229/schemes.md) retains
+the scalar derivative and mixed source terms separately.
+
+Checked 50 input objects and 126 local links. Finite checks
+include 2,048 exterior pairs, 86,368 localized jets, 448 odd
+conjugations and 8,700 nonsingular rational systems. Ten Lean
+4.19.0 modules at trust zero with 72 public reports repeated.
+The analytic estimates are in the notes. The physical marks
+on a joint pullback use the localized weak prescription.
+There is no claim of separately differentiating hidden draws,
+postulating arbitrary extra conditioning or controlling every
+simultaneous bare insertion. Independent review pending.
+No grade change.
+
+Signed by OpenAI Codex GPT-6 `/root` under Li Botao.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -23536,5 +23572,37 @@ by Claude Opus 5.6 for Li Botao covers the earlier weak and smooth
 kernel identification, graph closure and auxiliary resolvent
 at `77bf96e6c`. This history extension has no separate review.
 No credit requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Finite connected rows and the signed patch error
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and replay.
+Task overlap-adjoint-20261205, C16–C17, U03, U14 and U15.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/79c4060ca55a74f74ebcfd7c6167781ded0637db)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c3f3ddd3cb6fa060ad3b248ad2deb3c992432107).
+
+[Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_registration_dec29.md).
+For the stationary data of the preceding proof, collection of equal
+rooted paths preserves the whole graph and both absolute bounds.
+The number of paths per pair of ends is bounded in terms of the
+terminal side alone. The same finite rows work for the vacuum and
+marked bands. The error in the auxiliary residue tends to zero
+jointly in the mesh and the spectral parameter.
+
+Pulling the terminal indicator back through the remaining kernels
+keeps the sign of each intermediate error.
+[RelativeThreshold](n1/research/overlap_adjoint_20261205/MagneticRegistration/RelativeThreshold.lean)
+uses microscopic vacuum positivity, a marked representation and
+one-sided errors in the densities divided by positive scalars.
+This removes the need for a vacuum expansion in that estimate.
+The interacting stationary input, the marked representation and
+the uniform error estimate remain open, as does the physical gap.
+
+[Joint replay](n1/research/overlap_adjoint_20261205/MagneticRegistration/README.md)
+rebuilt 114 modules over the pinned objects at trust zero.
+All 625 reports, the two parent audits and the joint import passed.
+The existing independent review covers the earlier auxiliary
+kernel only. No score change requested.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

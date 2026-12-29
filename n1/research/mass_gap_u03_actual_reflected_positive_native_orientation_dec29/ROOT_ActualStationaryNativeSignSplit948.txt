@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryNativeSignSplit948.actual_binomial_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

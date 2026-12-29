@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryReflectedDistance948.length_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedDistance948.originalDist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedDistance948.reflected_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

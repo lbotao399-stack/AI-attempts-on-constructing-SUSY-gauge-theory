@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryReflectedTerminalReg948.pushBlocks_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedTerminalReg948.reflected_terminal_reg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

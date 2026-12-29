@@ -1,0 +1,3 @@
+'XuGap.actualSelectedBorelOp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelOp_square' depends on axioms: [propext, Classical.choice, Quot.sound]

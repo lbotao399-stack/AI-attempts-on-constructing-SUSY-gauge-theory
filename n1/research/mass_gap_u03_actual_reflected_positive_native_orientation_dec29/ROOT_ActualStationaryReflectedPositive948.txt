@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryReflectedPositive948.physicalRaw_hermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedPositive948.physicalRaw_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedPositive948.physical_positive_eq_sampled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

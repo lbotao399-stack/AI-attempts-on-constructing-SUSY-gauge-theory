@@ -1,0 +1,71 @@
+[
+  {
+    "name": "ActualStationaryNativeProjectorJets948",
+    "source": "af858c6330c91a00b61cf48e590c5ca38b15912f13cb1f81b8426a14b317d2f0",
+    "log": "8bffffdf32b74ea159e040f4a8eaab66f4cc1178c2e2ca41165841dd63526eb0",
+    "reports": 5,
+    "imports": [
+      "XuGap.ActualStationaryGeneratedJets948",
+      "Mathlib"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeProjectorSource948",
+    "source": "7018c9d2a12c3850e3ff21b02ef2b7e6780a7e0864dcd7cba0990d71355cf995",
+    "log": "c6425a47afe499960743c4f4cff4e46ef7e419af2dc95725b8b13bb6c0c22a9f",
+    "reports": 2,
+    "imports": [
+      "NativeSign"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeSignDefect948",
+    "source": "98985af0cb421a3d7c8175692e4546d9ec1748a064b3f423a3c358526d25e30c",
+    "log": "3efc521fc2d47c1fa34f428ac03fedb3abf238da7de0c6af08d373b3fb158373",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryNativeProjectorSource948",
+      "XuGap.ActualStationaryWeightedGramProduct948"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeSignTail948",
+    "source": "b21d301e1920cc2ff3d6808fb3582b7567fa5b4e1348a1f3067719c08bc2e7b9",
+    "log": "b7291bc62000ebb791ac7de864e9a7e2647561a00d24a8024a7ad28d05c37ca7",
+    "reports": 3,
+    "imports": [
+      "XuGap.ActualStationaryWeightedGramSeries948",
+      "XuGap.ActualMagneticWeightedSign"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeSignSplit948",
+    "source": "102961035b5dc9749c0886ab15945261872f5e66090e1d509583e6e1a93e4113",
+    "log": "e7aa4f3b6407a78020e5c9a047da19bb8324cec00d89cf28c1bf4da4cf34fc83",
+    "reports": 1,
+    "imports": [
+      "XuGap.ActualStationaryNativeSignTail948"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeProjectorRemainder948",
+    "source": "3917b0d231242693f56cb0220ebe04b01ed3ba2960afb97cb1173a15a0cddad1",
+    "log": "7417d6e799c9a9a57be70b95e98de0f973d425e69c47dfbc4e62e7c342652564",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryNativeSignDefect948",
+      "XuGap.ActualStationaryNativeSignSplit948",
+      "XuGap.ActualStationaryCurvedGramError948"
+    ]
+  },
+  {
+    "name": "ActualStationaryNativeProjectorRegister948",
+    "source": "d52fc831bcd05063a2af5757de0c10c961993c04c9540f23e4a763bff6d847db",
+    "log": "8efa726d35b47b7d5baf88251d15051cf8f755b1b6ce35c13623c0f962f05156",
+    "reports": 2,
+    "imports": [
+      "XuGap.ActualStationaryNativeProjectorJets948",
+      "XuGap.ActualStationaryNativeProjectorSource948"
+    ]
+  }
+]

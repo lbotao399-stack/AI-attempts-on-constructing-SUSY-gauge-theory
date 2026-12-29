@@ -1,0 +1,5 @@
+'XuGap.actualEnergyRamp_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuousCompact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCutContinuousCompact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualContinuousCompact_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCutContinuousCompact_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'XuGap.ActualStationaryReflectedEndpoint948.native_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedEndpoint948.native_order_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedEndpoint948.physicalEndpoint_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedEndpoint948.physicalEndpoint_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

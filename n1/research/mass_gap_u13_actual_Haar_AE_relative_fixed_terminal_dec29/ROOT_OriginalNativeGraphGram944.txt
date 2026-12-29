@@ -1,0 +1,3 @@
+'XuGap.MagneticGrid.originalGraphOnFieldsAdd944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalGraphReadGram944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalGraphReadNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]

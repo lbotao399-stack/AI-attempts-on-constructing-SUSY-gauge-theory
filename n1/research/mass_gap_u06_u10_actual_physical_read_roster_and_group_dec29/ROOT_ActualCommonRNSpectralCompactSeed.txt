@@ -1,0 +1,3 @@
+'XuGap.actualCompactSeedProfile_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSeed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactSeed_center' depends on axioms: [propext, Classical.choice, Quot.sound]

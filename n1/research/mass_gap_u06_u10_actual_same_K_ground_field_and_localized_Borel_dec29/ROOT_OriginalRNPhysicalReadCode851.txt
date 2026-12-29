@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.originalRNPhysicalReadCode851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadBand851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadInverse851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadHeat851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadWave851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadMove851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalRNPhysicalReadMoved851' depends on axioms: [propext, Classical.choice, Quot.sound]

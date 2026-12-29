@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNativeProjectorRegister948.actual_native_flat_projector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeProjectorRegister948.actual_native_packet_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.originalMarkedFiniteLower944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalMarkedTagLimitLower944' depends on axioms: [propext, Classical.choice, Quot.sound]

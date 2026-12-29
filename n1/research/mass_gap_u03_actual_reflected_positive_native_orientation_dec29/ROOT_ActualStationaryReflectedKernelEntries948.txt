@@ -1,0 +1,9 @@
+'XuGap.ActualStationaryReflectedKernelEntries948.entryRead_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedKernelEntries948.colorEntry_tsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedKernelEntries948.spin_color_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

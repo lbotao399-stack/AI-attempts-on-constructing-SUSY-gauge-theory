@@ -1,0 +1,2 @@
+'XuGap.actualCompactComplex_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualCompactComplex_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

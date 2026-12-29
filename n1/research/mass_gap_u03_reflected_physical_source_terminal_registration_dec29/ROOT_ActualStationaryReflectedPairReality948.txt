@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryReflectedPairReality948.left_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPairReality948.right_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedPairReality948.reflected_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

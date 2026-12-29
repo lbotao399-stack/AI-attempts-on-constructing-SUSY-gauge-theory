@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryReflectedRoster948.pushFamily_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedRoster948.pushFamily_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedRoster948.pushFamily_abs_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedRoster948.pushFamily_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedRoster948.pushFamily_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

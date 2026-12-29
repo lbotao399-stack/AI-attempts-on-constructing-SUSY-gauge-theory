@@ -1,0 +1,2 @@
+Independent U10 sector exact mathematical/code receipt:
+Narrow ACCEPT NativeHaarPatchAE944. Actual original native patch positive lower under a.e. restricted physical Haar density, integrable global positive density ensures set integral lower than full. Ratio uses positive original full denominator Z≤D, no patch normalization; independent positive marked/vacuum patches each pay own full integral positivity. Fixed n/b/upper as named; no uniform interacting ratio or score.

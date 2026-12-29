@@ -1,0 +1,2 @@
+'XuGap.actualRNChosenMeasure_compact_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNChosenMeasure_borelMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]

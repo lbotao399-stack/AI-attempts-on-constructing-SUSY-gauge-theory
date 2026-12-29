@@ -1,0 +1,2 @@
+'XuGap.actualOriginalRapid_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualRNTrueWordRapid_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

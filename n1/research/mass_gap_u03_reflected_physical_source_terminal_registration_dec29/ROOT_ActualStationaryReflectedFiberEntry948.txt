@@ -1,0 +1,5 @@
+'XuGap.ActualStationaryReflectedFiberEntry948.physical_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiberEntry948.symm_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedFiberEntry948.reflected_fiber_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

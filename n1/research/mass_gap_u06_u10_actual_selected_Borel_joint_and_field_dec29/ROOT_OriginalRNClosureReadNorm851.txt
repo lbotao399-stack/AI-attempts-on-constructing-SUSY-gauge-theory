@@ -1,0 +1,6 @@
+'XuGap.originalRNReadEq_add851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNReadEq_smul851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNReadEq_sub851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNReadEq_sum851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNReadEq_norm851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNReadEq_limitZero851' depends on axioms: [propext, Classical.choice, Quot.sound]

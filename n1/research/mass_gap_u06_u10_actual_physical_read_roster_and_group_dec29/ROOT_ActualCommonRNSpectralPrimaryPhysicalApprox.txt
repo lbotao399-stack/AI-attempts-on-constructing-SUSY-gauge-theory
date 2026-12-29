@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.originalHeatCompactApprox851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalInverseCompactApprox851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualWindowCompactApprox851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualWindowWaveCompactApprox851' depends on axioms: [propext, Classical.choice, Quot.sound]

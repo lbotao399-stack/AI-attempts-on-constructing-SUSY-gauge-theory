@@ -1,0 +1,3 @@
+'XuGap.MagneticGrid.originalNativePatchIntegralAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalNativePatchQuotientAE944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticGrid.originalNativeTwoPatchRatioAE944' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.ActualRNClosureSpectrum.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRNClosureSpectrum.compact' depends on axioms: [propext, Classical.choice, Quot.sound]

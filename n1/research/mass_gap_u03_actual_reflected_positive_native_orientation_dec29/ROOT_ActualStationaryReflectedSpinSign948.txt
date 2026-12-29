@@ -1,0 +1,16 @@
+'XuGap.ActualStationaryReflectedSpinSign948.reflected_grading_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedSpinSign948.reflected_slash_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedSpinSign948.graphEnergy_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedSpinSign948.reflected_signGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedSpinSign948.reflected_literal_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryReflectedSpinSign948.reflected_occupied_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.originalNativeRelativeEquiv_read944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeRelativePreserving944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeRelativeDensitySame944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeProductRead944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalNativeRelativeRead944' depends on axioms: [propext, Classical.choice, Quot.sound]

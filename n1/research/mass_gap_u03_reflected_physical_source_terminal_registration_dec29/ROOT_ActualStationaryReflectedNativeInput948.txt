@@ -1,0 +1,3 @@
+'XuGap.ActualStationaryReflectedNativeInput948.reflectedInput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

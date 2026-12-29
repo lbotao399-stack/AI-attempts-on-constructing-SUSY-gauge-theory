@@ -1,0 +1,3 @@
+'XuGap.actualSelectedBorelVector_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelVector_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSelectedBorelVector_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

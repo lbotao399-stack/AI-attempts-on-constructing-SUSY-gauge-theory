@@ -1,0 +1,8 @@
+'XuGap.ActualStationaryReflectedBandWidth948.alias_mem_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedBandWidth948.aliasArg_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedBandWidth948.boxProduct_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedBandWidth948.wilson_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedBandWidth948.graphTerm_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedBandWidth948.actual_width_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.originalRNFieldProduct_normSummable851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNFieldProduct_onBand851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRNFieldProduct_local851' depends on axioms: [propext, Classical.choice, Quot.sound]

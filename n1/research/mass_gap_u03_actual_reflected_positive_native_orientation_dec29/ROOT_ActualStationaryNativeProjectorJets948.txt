@@ -1,0 +1,13 @@
+'XuGap.ActualStationaryNativeProjectorJets948.defect_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryNativeProjectorJets948.correction_coeffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeProjectorJets948.normalized_coeffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeProjectorJets948.occupied_coeffs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeProjectorJets948.jpow_from_zero3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

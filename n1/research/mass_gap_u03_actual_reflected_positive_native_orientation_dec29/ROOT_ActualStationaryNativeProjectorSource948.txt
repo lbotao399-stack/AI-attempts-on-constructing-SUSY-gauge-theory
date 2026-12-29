@@ -1,0 +1,6 @@
+'XuGap.ActualStationaryNativeProjectorSource948.native_flat_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryNativeProjectorSource948.native_occupied_exact_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

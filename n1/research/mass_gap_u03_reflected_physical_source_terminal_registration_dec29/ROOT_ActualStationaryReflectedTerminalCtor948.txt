@@ -1,0 +1,4 @@
+'XuGap.ActualStationaryReflectedTerminalCtor948.term_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryReflectedTerminalCtor948.reflectedTerminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
