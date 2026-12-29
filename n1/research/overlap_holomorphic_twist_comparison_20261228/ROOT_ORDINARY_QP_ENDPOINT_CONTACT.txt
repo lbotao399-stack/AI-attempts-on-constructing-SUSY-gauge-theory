@@ -1,0 +1,23 @@
+=====check_twist_comparison_BS_qP_ordinary_explicit_P_local_endpoint_dec29.py
+grade1 source monomials 528
+nonzero 5 groups [((1, 1, 0, 1, 0, 2), 1/18), ((2, 0, 0, 2, 0, 1), 1/6), ((0, 1, 0, 0, 1, 2), -1/18), ((1, 0, 1, 1, 0, 2), -1/9)]
+total LOCAL P explicit source endpoint angular 1/18
+PASS explicit P local endpoint source polynomial, stripped angular 1/18
+=====check_twist_comparison_BS_qP_ordinary_factorized_local_P_mixed_response_dec29.py
+totals factorized lower local {1: 0, 2: 0}
+PASS factorized lower local mixed/response angular both zero in every allocation
+=====check_twist_comparison_BS_qP_ordinary_typeII_curvature_distribution_contact_log_dec29.py
+allocation 1/6 0 0 1 2 color -1 contact log amp 0
+allocation 1/6 0 0 2 1 color -1 contact log amp -2/3
+allocation -1/12 0 0 1 2 color -1 contact log amp 2
+allocation -1/12 0 0 2 1 color -1 contact log amp 0
+allocation -1/12 1 0 1 2 color -1 contact log amp 2
+allocation -1/12 1 0 2 1 color -1 contact log amp 0
+allocation -1/6 0 1 0 2 color -1 contact log amp 0
+allocation -1/6 0 1 2 0 color -1 contact log amp -2/3
+allocation 1/6 1 0 1 2 color -1 contact log amp 0
+allocation 1/6 1 0 2 1 color -1 contact log amp 0
+allocation -1/6 1 0 1 2 color -1 contact log amp 0
+allocation -1/6 1 0 2 1 color -1 contact log amp -4/3
+total typeII P curvature contact log amplitude normalized 1/9
+PASS independently derived typeII point-contact log cancels both punctured UV and common IR dependence; finite remainder still open

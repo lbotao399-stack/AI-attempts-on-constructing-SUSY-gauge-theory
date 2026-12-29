@@ -1,0 +1,37 @@
+coeff count 19 {(3, 1, 1): -5/18, (3, 1, 0): 5/9, (4, 1, 1): 1/6, (4, 1, 0): -1/9, (3, 2, 1): -1/6, (3, 2, 0): 1/9, (3, 1, 2): -1/18, (3, 0, 2): -8/9, (3, 0, 1): 22/9, (4, 1, 2): -1/18, (4, 0, 2): 2/9, (4, 0, 1): -4/9, (3, 2, 2): 1/18, (2, 2, 0): -4/9, (2, 1, 2): 8/9, (2, 1, 1): -14/9, (2, 0, 1): -2, (2, 2, 2): -2/9, (2, 2, 1): 2/3}
+group {(3, 1): -theta**2/18 - 5*theta/18 + 5/9, (4, 1): -theta**2/18 + theta/6 - 1/9, (3, 2): theta**2/18 - theta/6 + 1/9, (3, 0): -8*theta**2/9 + 22*theta/9, (4, 0): 2*theta**2/9 - 4*theta/9, (2, 2): -2*theta**2/9 + 2*theta/3 - 4/9, (2, 1): 8*theta**2/9 - 14*theta/9, (2, 0): -2*theta}
+heat moments {3: -37/81, 4: 4/81, 2: 2/3} {3: 25/27, 4: -4/27, 2: -1}
+punctured coefficients -2/9 0
+heat radial differences A 5/18 - EulerGamma/9 Bconst 1/9 Blog 17/54 - EulerGamma/9 finite total 16/27 - 2*EulerGamma/9
+allocation 1/6 0 0 1 2 color -1 f/r,fprime [4/5, 0]
+allocation 1/6 0 0 2 1 color -1 f/r,fprime [8/15, C_IR/3 + logR/3 - 13/36]
+allocation -1/12 0 0 1 2 color -1 f/r,fprime [-16/5, -C_IR/2 - logR/2 + 1/2]
+allocation -1/12 0 0 2 1 color -1 f/r,fprime [-4/5, 0]
+allocation -1/12 1 0 1 2 color -1 f/r,fprime [-16/5, -C_IR/2 - logR/2 + 1/2]
+allocation -1/12 1 0 2 1 color -1 f/r,fprime [-4/5, 0]
+allocation -1/6 0 1 0 2 color -1 f/r,fprime [4/3, 0]
+allocation -1/6 0 1 2 0 color -1 f/r,fprime [0, 4*C_IR/9 + 4*logR/9 - 13/27]
+allocation 1/6 1 0 1 2 color -1 f/r,fprime [8/15, 1/6]
+allocation 1/6 1 0 2 1 color -1 f/r,fprime [-8/15, -1/9]
+allocation -1/6 1 0 1 2 color -1 f/r,fprime [8/15, 0]
+allocation -1/6 1 0 2 1 color -1 f/r,fprime [32/15, 4*C_IR/9 + 4*logR/9 - 23/54]
+totals gauge cubic local-current f/r,fprime [-2/9, C_IR/108 + logR/108 - 11/648]
+allocation 1/6 0 0 1 2 color [-1, 1] sphere -7/10
+allocation 1/6 0 0 2 1 color [-1, 1] sphere -C_IR/3 - logR/3 - 19/180
+allocation -1/12 0 0 1 2 color [-1, 1] sphere 3*C_IR/2 + 3*logR/2 + 3/10
+allocation -1/12 0 0 2 1 color [-1, 1] sphere 8/15
+allocation -1/12 1 0 1 2 color [-1, 1] sphere 3*C_IR/2 + 3*logR/2 + 3/10
+allocation -1/12 1 0 2 1 color [-1, 1] sphere 8/15
+allocation -1/6 0 1 0 2 color [-1, 1] sphere -5/3
+allocation -1/6 0 1 2 0 color [-1, 1] sphere -2*C_IR/9 - 2*logR/9 - 5/54
+allocation 1/6 1 0 1 2 color [-1, 1] sphere -11/15
+allocation 1/6 1 0 2 1 color [-1, 1] sphere 13/45
+allocation -1/6 1 0 1 2 color [-1, 1] sphere -7/30
+allocation -1/6 1 0 2 1 color [-1, 1] sphere -8*C_IR/9 - 8*logR/9 - 11/135
+total stripped -13*C_IR/108 - 13*logR/108 - 1/648
+outer {1: 1/3, 2: -1/6}
+inner group {(1, 4): theta**2/9 - theta/3 + 2/9, (1, 3): -10*theta**2/9 + 2*theta - 8/9, (1, 2): 20*theta**2/9 - 4*theta/3 - 4/9, (2, 3): -theta**2/9 + theta/3 - 2/9, (2, 2): 2*theta**2/3 - 5*theta/3 + 8/9, (2, 1): -4*theta**2/9 + 4*theta/9}
+tot {}
+grade1 source monomials 528
+heat endpoint {(0, 1): 1/6, (0, 2): -1/18}
+PASS common scalar heat primitive finite residual -2*log(2)/9 + 2*log(3)/9 + 20/81

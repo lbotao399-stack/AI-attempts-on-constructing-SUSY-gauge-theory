@@ -1,0 +1,33 @@
+# Type-II point-supported curvature derivative: independent UV/IR logarithm cancellation in ordinary qP
+
+This is a distributional contact calculation required to reconcile the previously computed punctured type-II/nonlinear-current/square and local P endpoint terms. It is not a finite local-source fit to the desired formal zero. It determines the coefficient of the common local log polynomial by the exact free curvature derivative distribution; the finite local extension and actual fixed physical receiver remain open.
+
+## 1. Exact contact functional of differentiated free line
+
+Use type-II local-current program as before: P curvature line at u has ordinary scalar derivative D_{v1}...D_{vm} R^-1 (with fixed y derivative signs and one possible cubic u derivative), multiplied by the remaining mixed spin line W and current soft polynomial. In the previous punctured angular calculation this differentiated free kernel was evaluated only at R=|u|²>0. Its actual canonical distribution is the derivative of the locally integrable R^-1. For example D_iD_j R^-1 contains the point-supported -π² δ_ij δ(u) in addition to its ordinary punctured Hessian. Higher derivatives also have definite delta-derivative parts against smooth local Taylor polynomials. These cannot be discarded in the actual proper/contact forest.
+
+The coefficient of the logR+C_IR factor in the remaining mixed spin line, times the actual current soft polynomial and any cubic derivative on it, is a homogeneous polynomial P of degree m−2 whenever it is nonzero in the marginal radial coefficient. The exact derivative distribution contact on P is independent of a compact smoothing window equal1 near0. To compute it rigorously choose the entire test P(u)e^-|u|² (same Taylor jets of degree m−2 at0, higher derivatives irrelevant to this local contact). For punctured D^m R^-1, the angular integral against this P is zero: the derivative is harmonic away0 with pure angular harmonic rank m, orthogonal to lower polynomial degree m−2. This is the usual harmonic derivative tensor identity, not an assumption about the full nonlocal loop. Thus this smooth test integral equals JUST the point-supported contact functional, computed by distributional integration by parts:
+ C(D,P)=(-1)^m ∫ R^-1 D^m[P(u)e^-R] d^4u.
+The checker uses exact polynomial recursion on the Gaussian factor: after removing e^-R, each directional derivative replaces Q by ∂_v Q−2(v·u)Q. Exact normalized sphere moments for each even monomial of degree2j and radial integral ∫_0∞r^(2j+1)e^-r² dr=j!/2 determine C/(2π²) as a rational number. This calculation fixes the canonical free derivative contact; it does not choose a counterterm to hit an expected qP answer. The m=2 test recovers the familiar distribution contact coefficient with the stated signs.
+
+For typeII cubic, evaluate this functional for EVERY nonzero log polynomial in each of the six true cubic derivative assignments. If derivative acts on B, f constant near the P contact so only ordinary current jet derivative contributes; if it acts on W, retain its true derivative of the log polynomial coefficient. If it acts on P curvature line, include the extra u derivative in D^m and its actual contact. Keep exact original y derivative signs, n/m contraction, gamma and color factors. A term with no log polynomial gives zero in this specific log-contact computation; its possible finite contact is not declared zero.
+
+## 2. Exact log coefficient and cancellation
+
+The standalone integer/rational Clifford checker yields the twelve color-stripped contact log amplitudes in the usual P allocation order:
+ 0, -2/3; 2,0;2,0;0,-2/3;0,0;0,-4/3.
+After actual P coefficients and the canonical cubic color factor -1, total contact log amplitude in the common radial bracket units (sphere normalized 2π²) is +1/9. This is computed from the distributional derivative on the explicit polynomial, independently of the known punctured residual.
+
+In a common localized UV extension of the log polynomial with smoothing scale ε, its leading local constant is log ε²+C_IR plus a finite regulator-dependent term. The contact derivative has order m−2, and the coefficient P is homogeneous of that degree; when all derivatives act on the smooth product, every differentiation of the smoothed log leaving fewer derivatives on P vanishes at0. Consequently the log and common IR part of this contact is exactly
+ +(1/9)(log ε²+C_IR)
+inside the same type-II common coefficient bracket -g²/(256π²). This statement fixes the logarithmic coefficient for a common radial UV scale and the common IR polynomial, not the finite extension of the remaining singular products. Any finite scale multiplier of ε changes the unresolved finite constant; a different common gauge-covariant extension also retains actual extra contact terms.
+
+The previously computed punctured typeII/nonlinear-current/square bracket was (2/9)logε+C_IR/9−7/54. The independently computed explicit P local endpoint adds +(4/9)log(Λ/ε) in those units. Under the SAME radial Feynman-parameter IR convention C_IR=1−2logΛ, the sum before the present free derivative contact is
+ -(2/9)logε−C_IR/9+5/54.
+Adding the independently calculated log contact cancels BOTH logε and C_IR coefficients identically. Thus the explicit proper distributional contact resolves the apparent earlier mismatch of the divergent ordinary terms; this was not obtained by choosing a remainder proportional to the formal target. The finite 5/54 left by this bookkeeping is NOT yet a renormalized qP coefficient: finite local contact on the nonlog homogeneous terms, the coincident regulator-boundary correction of the remaining products, full EOM/source/relative anchor and the chosen physical high receiver still matter. In particular the ordinary smooth UV regulator must be specified consistently if computing finite terms; setting the finite remainder to zero by decree would violate the original comparison task.
+
+## 3. Scope
+
+This proves an ordinary contact/log cancellation for the canonical derivative distribution and specified common radial IR relation. It is not a direct evaluation of the exact selected lattice discretized contact at grade2: that requires the actual proper-source/finite inverse identities, not just canonical ordinary distributions. The ordinary finite local completion remains unresolved, as do the actual normalized high qP and full physical Q2/source matching. No score claim.
+
+Companion check_twist_comparison_BS_qP_ordinary_typeII_curvature_distribution_contact_log_dec29.py, exact rational/Clifford/derivative Gaussian test. The final log cancellation is checked independently from the computed contact amplitude.
