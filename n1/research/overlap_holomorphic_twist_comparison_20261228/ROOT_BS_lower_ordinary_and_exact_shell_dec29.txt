@@ -1,0 +1,52 @@
+Independent replay: exact lower ordinary diagnostics and lower shell algebra (29 December 2026 UTC).
+All eight ordinary test invocations and both exact exterior-algebra scripts exited zero. GF=0/1 held-force tests and the four gradient combinations are diagnostic only. No raw Q2 or full physical match is asserted. The moving-shell sign uses the original Ward hypotheses; independent source review is pending as marked in the manifests.
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_force_held_partial_dec29.py-0.log ===
+assignment 2 1 0 lambda integrands []
+RESULT PC UV -4/3 soft -4/3 UVfinite -29/18 posfinite 35/18 shift -4/3 COMMON -1
+PASS held lower partial ledger; GF= 0 not full gauge-restored result
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_force_held_partial_dec29.py-1.log ===
+assignment 2 1 0 lambda integrands []
+RESULT PC UV -4/3 soft -4/3 UVfinite -14/9 posfinite 37/18 shift -4/3 COMMON -5/6
+PASS held lower partial ledger; GF= 1 not full gauge-restored result
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_gradient_Ward_defect_dec29.py-0-0.log ===
+RESULT N2 uv 0 soft 0 uvfinite -4/9 posfinite 4/9 shift 0 TOTAL 0
+RESULT PC uv 0 soft 0 uvfinite -7/18 posfinite 7/18 shift 0 TOTAL 0
+PASS lower direct/lower common-parameter gradient comparison 0 0
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_gradient_Ward_defect_dec29.py-0-1.log ===
+RESULT N2 uv 0 soft 0 uvfinite -10/9 posfinite 23/18 shift 0 TOTAL 1/6
+RESULT PC uv 0 soft 0 uvfinite -11/18 posfinite 5/18 shift 0 TOTAL -1/3
+PASS lower direct/lower common-parameter gradient comparison 0 1
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_gradient_Ward_defect_dec29.py-1-0.log ===
+RESULT N2 uv -1/9 soft 0 uvfinite 4/27 posfinite -1/9 shift 0 TOTAL 1/27
+RESULT PC uv -1/12 soft 0 uvfinite 11/72 posfinite -7/72 shift 0 TOTAL 1/18
+PASS lower direct/lower common-parameter gradient comparison 1 0
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_gradient_Ward_defect_dec29.py-1-1.log ===
+RESULT N2 uv -1/9 soft 0 uvfinite 37/108 posfinite -17/36 shift 0 TOTAL -7/54
+RESULT PC uv -1/12 soft 0 uvfinite 5/24 posfinite -11/72 shift 0 TOTAL 1/18
+PASS lower direct/lower common-parameter gradient comparison 1 1
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_local_Weyl_residue_dec29.py.log ===
+N2 [0, 0, 0, 0, 2, 0] 2
+PC [0, 0, 0, 0, 4/3, 0] 4/3
+PASS lower exact local Weyl residues cancel held UV/soft
+
+=== root-check_twist_comparison_BS_lower_MN_PC_ordinary_square_mixed_loop_dec29.py.log ===
+total stripped g²/(8π²)^2 16/3
+normalized in g^2/(32pi^2) 1/6
+PASS five exact lower square tests, independently of formal full targets
+
+=== root-twist-nilpotence.log ===
+PASS exact M+N=delta B=-delta A, unique spin1/2 weight6 two-spin vector dim1 (highest weight basis size 5 raising rank 4 )
+PASS delta W selected (2,-4), invariant 2A+B
+partial held GF1/GF0 fails necessary exact-combination monitor -1/8,-1/12; formal 0
+
+=== root-twist-shell.log ===
+PASS delta W selected (2,-4), invariant 2A+B
+partial held GF1/GF0 fails necessary exact-combination monitor -1/8,-1/12; formal 0
+PASS exact U,V derivative expressions and projected translation combination -W1/4
