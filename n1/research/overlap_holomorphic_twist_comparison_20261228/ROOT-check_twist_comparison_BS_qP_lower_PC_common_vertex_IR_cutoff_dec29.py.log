@@ -1,0 +1,12 @@
+P vertex IR independent -2*log(2)/9 + 2*log(3)/9 + 20/81
+IR shift P 0
+PC vertex IR independent -8*log(2)/3 - 31/27 + 8*log(3)/3
+IR shift PC 0
+M1 vertex IR independent -8*log(3)/3 - 62/27 + 8*log(2)/3
+IR shift M1 0
+M2 vertex IR independent -12*log(2) + 8/9 + 12*log(3)
+IR shift M2 0
+N1 vertex IR independent -16*log(3)/3 + 62/27 + 16*log(2)/3
+IR shift N1 0
+N2 vertex IR independent -4*log(2) - 8/27 + 4*log(3)
+IR shift N2 0

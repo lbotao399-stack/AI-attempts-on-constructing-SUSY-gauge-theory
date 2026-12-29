@@ -1,0 +1,7 @@
+P old -5/108 extra gauge 1/18 - 2*log(2)/9 extra endpoint -1/18 + 2*log(2)/9 new seq domain -8/81 kinetic variant -1/18
+PC old -17/9 extra gauge -7/3 - 8*log(2)/3 extra endpoint 8*log(2)/3 + 7/3 new seq domain -2/27 kinetic variant -7/3
+M1 old 5/9 extra gauge -2/3 + 8*log(2)/3 extra endpoint 2/3 - 8*log(2)/3 new seq domain -4/27 kinetic variant 2/3
+M2 old -13/2 extra gauge -12*log(2) - 6 extra endpoint 6 + 12*log(2) new seq domain -16/9 kinetic variant -8
+N1 old 34/9 extra gauge 16*log(2)/3 + 14/3 extra endpoint -14/3 - 16*log(2)/3 new seq domain 4/27 kinetic variant 14/3
+N2 old -13/6 extra gauge -4*log(2) - 2 extra endpoint 2 + 4*log(2) new seq domain 16/27 kinetic variant -8/3
+PASS covariant kinetic on-shell variant exact derivative consistency
