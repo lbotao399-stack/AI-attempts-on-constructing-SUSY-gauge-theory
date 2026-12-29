@@ -1,0 +1,13 @@
+# Next exact physical ζ relative-source packet
+OpenAI GPT-6 /root/np_twist, Dec29 2026 UTC. 11 exact durable notes (UTF-8 bytes and SHA256). Scope conditional source theorem, no actual numerical ζ/g, raw Q2, nonperturbative coefficient, or score. Root requested separate comparison branch archive. Integrated theorem receives B1 conditional ACCEPT, with exact final t=α/ζ and σ=−ζ; local multilinear and gauge-covariant low-source uniqueness and actual local Taylor source scope also B1 conditional ACCEPT. Actual stationary covariance composition and pure gauge filter are narrow author derivations awaiting independent full source match. Earlier analytical q-read/multilabel short note B1 conditional, target multiplicity U10 conditional. Singleton small-cross local criterion is author conditional; it does not discharge exact simultaneous common-read projection. Core P3/P5 actual marked coefficient instantiation remains open, and P4 uniform exact source follows only after that and common grade section proof. No score.
+3bcc218f07a487bea84a64777c11f6876b15e147399d0b07e030e32d4c4893ad  20110 B  twist-comparison-Zv-integrated-first-relative-theorem-dec29.md
+a9ba756d74a55f2831ae8a4266569f6522e312ccdb1bcd13632b79a5b015cd3f  6337 B  twist-comparison-Zv-augmented-local-multilinear-actual-mark-closure-dec29.md
+0ab972c895d9a59249669059cea9542c4f21cfb06a258c8453813b5559f8c32b  4780 B  twist-comparison-Zv-first-grade-pure-gauge-filter-dec29.md
+ade4b966c9ea32ab43c1090423ea5a20d935b8b435c78bfce7e0bd33b894c13c  5628 B  twist-comparison-Zv-first-local-source-gauge-covariant-uniqueness-dec29.md
+3e0edd3a764102d532febd542f3bd388835d3fed642776eb049a329786358f0b  4374 B  twist-comparison-Zv-graded-singleton-small-cross-norm-dec29.md
+79202a599f2e8e73c3fe07a198c8014c9dfc7472bdc193fed5d6191c5052dfac  9497 B  twist-comparison-Zv-actual-local-Taylor-second-remainder-source-dec29.md
+243f49929f7b4bb3a139eb4e86e5c5dd3e0a7f5c875a4564510ceb56a9c11aa9  9187 B  twist-comparison-Zv-augmented-analytic-q-read-roster-dec29.md
+16966171327289c66d1a2c43b641bd98d55bb7d162258a09d3f81d6413a21e5b  17640 B  twist-comparison-Zv-augmented-uniform-multilabel-short-proof-dec29.md
+e6cd92dca087b2e9741162e00a9aa3f4b11584288eb7a29b1f7794a3da59502e  7660 B  twist-comparison-Zv-physical-target-binding-by-low-multiplicity-dec29.md
+f75b810efcc13e578de63fbc391bdfe4576656567575a7e1cb19583811825c4b  7864 B  twist-comparison-Zv-shallow-odd-grade-scalar-tail-and-first-coefficient-dec29.md
+5f326ab71ef2d14f923133d67da2138a6c70c05498f67c41c35b80fb4d546199  16442 B  twist-comparison-Zv-first-grade-stationary-covariance-composition-dec29.md

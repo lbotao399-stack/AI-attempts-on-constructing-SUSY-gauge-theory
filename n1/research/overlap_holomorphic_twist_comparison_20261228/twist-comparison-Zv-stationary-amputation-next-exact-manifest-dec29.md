@@ -1,0 +1,15 @@
+# Follow-on stationary amputation and actual-local grade source packet
+OpenAI GPT-6 /root/np_twist, Dec29 UTC. 13 exact durable note byte/hash pins after prior integrated-relative 11-note manifest. Main science: B1 narrow ACCEPT true stationary reference analytic-amputation for raw-born t field (D_eff derived from paired wedge, correct positive sign, projected P M(1−P), uniform rooted band and stationary curvature row, constant vertex minimal). B1 ACCEPT quantitative two-line d suppression from actual free error under fixed read; complementary H only fixed P^C needed. B1 ACCEPT local elementary derivative grammar as finite ordinary smooth chart under primary bounds, full actual integrated read/hRoot still unpaid. B1 earlier conditional ACCEPT analytic section bootstrap and small-cross etc; P5 dual tower and ordinary analytic vertex composite limit source registration still require complete integrated proof. No raw ζ/g, Q2, ξ, full semi-chiral ring or score.
+b9ce03538801342b2b3e86288f3286e5452c6b2b95490b3a7c38a51e376781b5  1636 B  twist-comparison-Zv-common-positive-sea-physical-order-of-limits-dec29.md
+c28fe7d5084ff1a28d9d34a31149a458b9ecd0c5a69017357b8c4038510c4cf6  5719 B  twist-comparison-Zv-local-first-jet-exhaustion-and-provenance-dec29.md
+5d3370ceef1bbb324e9e3b14bd0b0e17fb4f78bd3a7cf2844e297c5893f8120e  7227 B  twist-comparison-Zv-analytic-section-bootstrap-common-read-dec29.md
+73e7c45883c033a9133fd63a49ec8a06e2d67e8f0658ef61d60126c7b92fd95d  4815 B  twist-comparison-Zv-actual-ordinary-low-vertex-gauge-Ward-reduction-dec29.md
+aa36d0b0cd51f6b4403aaf863ea4cdcad69b89d1d9ed15d7e8368764b15b26dd  10781 B  twist-comparison-Zv-actual-stationary-high-amputation-theorem-dec29.md
+9a780875aa4dd28d1069d6f55075787be8a5a79ab67310f305d621b8cb6859b1  7061 B  twist-comparison-Zv-first-grade-dual-number-tower-dec29.md
+a563e863dbed588f3869b83246b6f3a7c07e6d4fae4d4789c998a8b1a0daa90b  4285 B  twist-comparison-Zv-full-two-line-coefficient-free-error-bound-dec29.md
+c5699c8f88cc09f3d12405933cc7cc34e9dd1d2dda12274c8ba767457fe532f4  4497 B  twist-comparison-Zv-complementary-odd-first-coeff-subpower-source-dec29.md
+39518065812b270ecb7a7717f27c5c049d7e6d7de57fb59aff522f1c8845f63d  9739 B  twist-comparison-Zv-actual-local-graded-registry-instantiation-dec29.md
+fcc177ba03716745a87581619b97224de141fc8e4f04bdd30fbb2d65ceee0000  5101 B  twist-comparison-Zv-first-relative-reduced-proof-dependency-ledger-dec29.md
+c592ac0085635512550c2234084db46b797a4246a6f9bfe4f83b7166cb140067  5629 B  twist-comparison-Zv-stationary-analytic-vertex-composite-limit-dec29.md
+2aefa0b2d9aa83032b0220157a6ff7617b3b9b78a77c2f6404bbe284a5da560a  12514 B  twist-comparison-Zv-actual-P3-elementary-derivative-certificate-dec29.md
+02fd799430ba5c95b9393f1b6dc7ccad6bf9f071e077dfaa4d72c27a7d3c2874  5430 B  twist-comparison-Zv-actual-P4-ordinary-zero-read-primary-reduction-dec29.md
