@@ -1,0 +1,78 @@
+{
+  "input": "2d385d748e198a5185106a8f8ba2905b2cb6c203",
+  "modules": {
+    "RootCalendar": {
+      "log": "cdd7ba344df905515eebd61e9c54594ea19c2cc47f0e2b2cc971e4ac7bdb307b",
+      "reports": 12,
+      "sha256": "fe8a41de599e413feb8c39c1c3f65eab448ced66789a6654c2a5cfd6deaebc30",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootCalendar.lean"
+    },
+    "RootCeiling": {
+      "log": "e0fb1f1db693f17e4963cef7222de7651085c93a589e234f87f5eb45fdbad146",
+      "reports": 14,
+      "sha256": "434f06f53dd2904a5574ab4b0a8dcd61c8b36c3f1d32f56c2e340cb73bf0bfd0",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootCeiling.lean"
+    },
+    "RootFilter": {
+      "log": "a32cfb72d459aee736161ab1ca22fbd53f923a88985848782b2103c847d9ec49",
+      "reports": 13,
+      "sha256": "f533d8cfd1dfb80b9163470614f7a7b9e8f7a6eae241691a0d590d5bc0580bb1",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootFilter.lean"
+    },
+    "RootGreen": {
+      "log": "13a1fd0f0f14ca259884ecad6f3f83b563ecd5abdce8caf8aebe6a02152ee708",
+      "reports": 8,
+      "sha256": "d501e022369f323da856af5f535cedbf26162d94d121da537123880c27dde95b",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootGreen.lean"
+    },
+    "RootLocal": {
+      "log": "7d588727549ff0d8d672e8ae5dc56bcdbadf2d3150b65e4186ab590c88422ce2",
+      "reports": 5,
+      "sha256": "618ba5850f187139b3c6e8bea34a4465e6cfaff7069aeee94203e1d28208a360",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootLocal.lean"
+    },
+    "RootModes": {
+      "log": "9e0de7e65a50eb58785afb3fbf3c8cbd0c26297fe2696337ddb7fb87e74986b8",
+      "reports": 19,
+      "sha256": "db4b1af129b0cc8ff754a5347a688b1d3b65d96c7c6fd1a7789eb0067695d616",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootModes.lean"
+    },
+    "RootResponse": {
+      "log": "64eb85e683931a280879392cc1c461bd4b8b491ec50abf6759acdb9555402870",
+      "reports": 14,
+      "sha256": "0673d9bba093380cfd5d0cab07d6f54b9bef6bfd84197fa44cdcc48f10b8f34e",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootResponse.lean"
+    },
+    "RootShell": {
+      "log": "a9cf19b91e94a4c91be9a5f1c40ed3ea11aad2a45a3c9560eaeb2d671823a995",
+      "reports": 7,
+      "sha256": "804d49e374402a65acb3ce3bd6a0355e1adc976a2e8ace543a3483d6e8c7609a",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootShell.lean"
+    },
+    "RootSite": {
+      "log": "1ede8e36ed125585b7333ad6f6378a2fc384481e11f89802895edf4468b1197c",
+      "reports": 14,
+      "sha256": "9d446dcefc84ba77fd32f5a226176fac19455c4efcc7d7ddead6fa85f1b9773f",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootSite.lean"
+    },
+    "RootVariance": {
+      "log": "331919a89140deb95737071154cbb12f2a744e6f4ac8c55fabc4230d2278fbe8",
+      "reports": 9,
+      "sha256": "26470d78bd718318f7a3589e6b03c424b5a40609539b79cafdebb9e3d9ae66ca",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticRootNoise/RootVariance.lean"
+    }
+  },
+  "parent": {
+    "audit": "88201899b9f1bba532f38c5a236ae4d235f9daddbccec39a04e4ca82026bfd26",
+    "cache": "138275864cc2bba2cddce166cdbb6063812b3c7db1092811016f2008c2675a17",
+    "driver": "7918dc4248c282f4d2a965f977df0b3893b2fa4c47f465629db7a36fe5dac54c",
+    "inputs": "d1c9596dfa3b35290bc8e50b048b768f416e260251bf59cba15ff2dacebe6fd7",
+    "joint": "189436a31664ec3bf058b421ee94362477279f4601721a97d0dee04e4d2a4912",
+    "loss_audit": "a79dd0e9541d2e692ec4b5b85aed5996603fe5ff8012f6d81a5f954e682ab541",
+    "manifest": "1f5e9f56a459429ab038d83ee584d377a37fde01241a5e53bfb03b16b7c0d9bc",
+    "modules": 15,
+    "reports": 128,
+    "revision": "35f2eb7f3fb264aafb2dac161aec0d4f4ce51ab1",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}
