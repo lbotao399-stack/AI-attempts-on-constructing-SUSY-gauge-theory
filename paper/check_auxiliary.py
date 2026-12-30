@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact tests of auxiliary.md. No cutoffs or floating point tolerances."""
-from itertools import combinations, product
+from functools import lru_cache
+from itertools import product
 from math import factorial, prod
 from pathlib import Path
 import sys
@@ -53,6 +54,31 @@ def check_mass():
     print(f"{total} paired occupations, 15 massive Pfaffians and the full half-wedge")
 
 
+@lru_cache(maxsize=None)
+def simplex(powers):
+    """Integrate exp(sum powers[i] s[i]) at 0 < s[0] < ... < s[-1] < log(2)."""
+    # The primitive at t is a linear combination of t^k exp(h t).
+    # Integrate exactly from zero. No cube or symmetry factor in this calculation.
+    terms = {(0, 0): sp.S.One}
+    for power in powers:
+        nxt = {}
+
+        def add(k, h, coeff):
+            nxt[k, h] = nxt.get((k, h), 0) + coeff
+        for (k, h), coeff in terms.items():
+            h += power
+            if h == 0:
+                add(k + 1, 0, coeff / (k + 1))
+            else:
+                for j in range(k, -1, -1):
+                    add(j, h, coeff / h)
+                    if j == 0:
+                        add(0, 0, -coeff / h)
+                    coeff *= -sp.Rational(j, h)
+        terms = nxt
+    return sum(c * sp.log(2)**k * sp.Integer(2)**h for (k, h), c in terms.items())
+
+
 def check_ordered_integral():
     """Four slots, two channels. Integrate the expanded determinants independently."""
     I = sp.I
@@ -83,11 +109,16 @@ def check_ordered_integral():
             if a:
                 yield signs, a
 
-    cube = 0
+    cube = ordered = 0
+    assert simplex((0, 0, 0, 0)) == sp.log(2)**4/factorial(4)
+    assert simplex((2, -2)) != simplex((-2, 2))
     for js in product(range(2), repeat=4):
         for (s, a), (t, b) in product(terms(L, js), terms(R, js)):
-            cube += a*sp.conjugate(b)*prod(moment[x+y] for x, y in zip(s, t))
-    assert sp.expand(cube/factorial(4)-K.det(method="berkowitz")) == 0
+            powers = tuple(x + y for x, y in zip(s, t))
+            cube += a*sp.conjugate(b)*prod(moment[p] for p in powers)
+            ordered += a*sp.conjugate(b)*simplex(powers)
+    assert sp.expand(cube/factorial(4)-ordered) == 0
+    assert sp.expand(ordered-K.det(method="berkowitz")) == 0
     print("16 channel lists, ordered integral, non-Hermitian mixed determinant and sign")
 
 

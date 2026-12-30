@@ -61,6 +61,9 @@ $$
 Indeed $S$ contains whole pairs, so the squared Pfaffian is
 $\det E_{S,S}>0$, also for $S$ empty, whose determinant is one.
 At $u=0$ every Pfaffian is one. Continuity fixes each root.
+In the [permutation formula](../formal/overlay/Paper/MixedDet.lean)
+the same assertion uses the ratio to the Pfaffian at the identity.
+This cancels the normalization for that particular number of pairs.
 The entire polynomial then equals $(1+m)^{6N^4}$ at $u=0$.
 
 For a check in the original variables, the scalar in the finite-time
@@ -222,6 +225,9 @@ $(1-t)1+tM$ preserves the skew symmetry of the numerator matrix.
 For $0\le t<1$ the squared ratio equals
 $\det((1-t)1+tM)>0$. The ratio starts at one. Continuity gives
 $\det K\ge0$ at $t=1$.
+[The algebraic proof](../formal/overlay/Paper/MixedDet.lean) and
+[the integral proof](../formal/overlay/Paper/EntryIntegral.lean)
+allow different matrices on the two sides.
 
 ## Why the entry reaches every spin
 
@@ -255,6 +261,16 @@ Here $T_j$ is the spatial shift with its antiperiodic sign. On a
 free momentum $p$ the eigenvalue is
 $\sum_{\substack{j=0,1,2\\\text{spatial axes}}}(1-\cos p_j)>0$,
 since each $p_j$ is an odd multiple of $\pi/N$ modulo $2\pi$.
+There is also a [proof without Fourier coordinates](../formal/overlay/Paper/Spatial.lean).
+For a unitary free shift $T$ one has
+
+$$
+1-\tfrac12(T+T^\dagger)=\tfrac12(1-T)^\dagger(1-T).
+$$
+
+A vector fixed by $T$ is fixed by $T^N=-1$, hence zero. This gives
+strict positivity on the full space and on every injectively
+embedded slice and spin space.
 Thus every successive lower off-diagonal block is invertible.
 For $N=2$ there is one matter slice and just this spatial block.
 Both temporal hops cross a boundary.
@@ -265,6 +281,13 @@ block $k+1$ is the ordered product of the first $k$ lower
 off-diagonal blocks, the last on the left. For $k=0,\ldots,N-1$
 these columns form a block upper triangular matrix with invertible
 diagonal. They span the half, so $w=0$.
+
+The [Lean proof](../formal/overlay/Paper/Entry.lean) works with
+the adjoint rows. At an interior time $t$ the first block of
+$H_+(1)^k e^{tH_+(1)} w$ vanishes for each $k$. The equation on
+block one for power $k+1$ then kills block two for power $k$.
+Repeating through all $N$ blocks gives $e^{tH_+(1)}w=0$.
+This exponential is invertible.
 
 Continuity gives $\det K(V,W)>0$ throughout a neighborhood of the
 identity pair. All plaquette weights are positive on a possibly
@@ -278,6 +301,15 @@ the cutoff. This proof gives no uniform lower bound on a
 finite positive time after choosing a real mass. It does not
 construct the [mass fit](reflection.md#inputs-still-needed-in-step-5)
 or compare the normalized auxiliary and massless physical readings.
+
+[The gauge integral theorem](../formal/overlay/Paper/EntryGauge.lean)
+uses the article's Wilson weight. Its two row maps read the boundary
+from the half, so in the notation above they are
+$D_0(V)^\dagger e^{sH_+(V)}$ and $D_0(W)^\dagger e^{sH_+(W)}$.
+The theorem requires their continuity, the two pairing identities
+and the stated agreement and block conditions at identity links.
+Identifying these maps in the Wilson spin basis and extracting
+the determinant from the ordered exterior evolution are written steps.
 
 [Exact checks](check_auxiliary.py) compare 48 pair occupations
 and 15 massive Pfaffians. A four-slot example with a non-Hermitian

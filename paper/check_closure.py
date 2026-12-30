@@ -125,6 +125,12 @@ SUPPLEMENT = {
     "WaveVertex": "Wave.linear_shift Wave.vertex Wave.spin_trace Wave.adjoint_trace",
     "Bubble": "Wave.denominator_bounds Wave.even Wave.cancellation Wave.angular",
     "BubbleError": "Wave.product_error Wave.error",
+    "MixedDet": "Entry.pair_laws Entry.coefficient Entry.mixed_det",
+    "Entry": "Entry.first_block Entry.first_exp",
+    "EntryIntegral": ("Entry.integral_nonsingular Entry.exp_pair Entry.channel "
+                      "Entry.integral_pair Entry.integral_sign"),
+    "Spatial": "Entry.spatial_direction Entry.spatial_block",
+    "EntryGauge": "Entry.evolution Entry.continuous_evolution Entry.gauge_integral",
     "Vacuum": "Vacuum.divide Vacuum.recursion Vacuum.energy_bound Vacuum.select Vacuum.negative Vacuum.limit",
     "Spectral": ("Interaction.Spectrum.diagonal Interaction.Spectrum.norm_int "
                  "Interaction.Spectrum.compare Interaction.Spectrum.one_pair"),
