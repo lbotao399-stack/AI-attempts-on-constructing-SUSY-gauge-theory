@@ -269,7 +269,14 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "27e9295f6",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "6bd1efd2c",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
     }
    ],
    "written": "notes"
