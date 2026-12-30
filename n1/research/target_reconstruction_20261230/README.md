@@ -8,7 +8,7 @@ still prove.
 The field labels form a general type `V` with an action of two copies of `SL(2,ℂ)`. The 18 labels of `Paper.Field` are one instance
 (`TargetOps`, `TargetWightman`), so that the same theorems also serve theories with more local fields.
 
-Texts: `TargetReconstruction/Statements.lean`.
+Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Charges}.lean`.
 
 | Statement | Says | Used in step | Proof here |
 |---|---|---|---|
@@ -20,6 +20,10 @@ Texts: `TargetReconstruction/Statements.lean`.
 | `TargetOps`, `TargetWightman` | the 18 labels are an instance; the general clauses give `Paper.IsWightman` | 20 | no |
 | `InteractionFromEuclidean` | the logarithm of the two-point function and one Euclidean Wick defect give `Paper.Interacting` | 22 | no |
 | `OneSequence` | from limits of cutoff and period one diagonal sequence | 16, 30 | `TargetReconstruction/OneSequence.lean` |
+| `Sectors` | a theory with several vacua is an average of theories with one vacuum; linear equations between fields pass to almost every one | 21 | no |
+| `SectorCharges` | so do supercharges (needed only if Steps 28–30 are done before the decomposition) | 21 | no |
+| `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | no |
+| `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
 
 ## Compiling
 
