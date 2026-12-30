@@ -149,6 +149,51 @@ Antiperiodic momenta satisfy $e^{\mathrm iNp_\mu}=-1$, excluding zero
 for every finite $N$. This is the free background used in the
 [positivity proof](sources.md#why-the-denominator-is-nonzero).
 
+## Checking the November release
+
+The [release commit](https://github.com/yang-mills-group/OpenAI-chiral-20261115/tree/986dd35e0c0c930b90b0cd5886fb066ff7126be0)
+contains two entry points. The challenge states the proposition with
+a placeholder. The solution has to prove the same proposition without
+importing the challenge.
+
+I checked the committed manifest against the Git tree and all 16,543
+listed files. I recomputed the sorted source roster from their bytes.
+Its SHA-256 equals the published
+`cdf16ce9d48a838d0696eb8865025015fe019ed99f3aed993100838b60724d2a`.
+[Lean's header parser](Release.lean) then read all 16,523 source files.
+Tracing imports from each entry point **before consulting its list**
+gave these counts, excluding Lean and Mathlib.
+
+| Entry point | Reachable project modules | Difference from the published list |
+|---|---:|---:|
+| `SU5ExactJointChallenge` | 16,451 | 0 |
+| `SU5ExactJointSolution` | 16,522 | 0 |
+| Common to both | 16,450 | |
+
+Both reach `SU5ExactJointTarget`. The only file exclusive to the reference
+is the challenge. The 72 files exclusive to the proof include the solution.
+In particular, the reference placeholder cannot be imported through an
+intermediate file of the solution.
+
+The [archived log](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/verification/comparison.log)
+matches the digest in the acceptance record. It starts with a warning
+that sandboxing was disabled and ends with both kernels accepting.
+The [release README](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/README.md#verification-record)
+attributes the warning to the inner sandbox and describes an outer one.
+The files alone cannot verify those runtime conditions. Neither proof
+export was regenerated here. These checks establish the identity and
+dependency structure of the inputs. They do not transfer the theorem
+to adjoint matter or validate the informal manuscript.
+
+The two commands below reproduce the checks from a directory prepared
+by `formal/setup.sh`. Use a fresh destination for the optional staging run.
+The [first command](check_release.py) is independent of the upstream driver.
+
+```sh
+python3 -I -B paper/check_release.py /tmp/susy-step02
+python3 -I -B /tmp/susy-step02/upstream/tools/verify --stage-only /tmp/su5-staging
+```
+
 ## Which declarations does Step 2 use?
 
 The formal argument starts with [the two consecutive links in

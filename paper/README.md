@@ -45,7 +45,8 @@ arithmetic. Uniformity in volume is proved in the corresponding calculations.
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
 
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
-[Replay the proof inputs of Step 2](november.md#how-to-replay-the-proof).
+[Check the November archive and the two import lists](november.md#checking-the-november-release),
+then [replay the proof inputs of Step 2](november.md#how-to-replay-the-proof).
 The [Lean source](../formal/upstream.json) and the informal manuscript
 have distinct revisions.
 
@@ -84,6 +85,10 @@ Rules.
 - All reviews counted here are by AI models. Human review comes after 100.
 
 ## Comparison with the earlier formal proofs
+
+The November column reports the projects' own claims. The [replay log and
+its limits](november.md#checking-the-november-release) distinguish the
+SU(5) archive check from the proof modules replayed for this project.
 
 | | YM, QCD, SU(5) proofs (November 2026) | Required here |
 |---|---|---|
