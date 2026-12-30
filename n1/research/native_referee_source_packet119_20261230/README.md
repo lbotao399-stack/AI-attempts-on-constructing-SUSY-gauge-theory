@@ -1,0 +1,16 @@
+# Native referee source packet 119 — actual selected window, protected Hessian and sector Ward transfer
+
+This supplements the original finite and marked constructions of packets 117–118. It adds actual native source identities, separate analytic source derivations and the exact local-to-sector Ward argument. No score, ledger revision or complete-history theorem is introduced.
+
+## Source mathematics
+
+- The protected site frame uses the actual normalized row average, global compact minimum, exact common quaternion mean and imaginary mean-zero coordinates. The scaled projected two-endpoint Hessian and inverse row norm are derived on that same slice. Seven new native roots are in the immutable portable bundle.
+- The selected window covariance and affine mean: actual same-window inverse derivative, normalized exponential shell transfer, differentiated interior-zero exterior defect, and the rare mean residual. These are the original (10.20)–(10.23) expressions, not independent fitted matrices. The all fixed-order mathematical source uses ordered marks on the same Gram and inverse; generated complete all-depth return remains distinct.
+- Actual paired quaternionic Gram in the original Pfaffian normalization: a real-structure-preserving positive square root gives the nonnegative Pfaffian and square determinant, arbitrary quaternionic polar map has nonnegative determinant, and complete paired minor. This is the algebraic source feeding the retained grouped estimate.
+- Actual native doubled Flow forced top constructor with filled ket, Regions/ForceBudget, original hard ownership and scalar source; native arbitrary-start `Branch.run_bound` and `Branch.limsup` give same fixed observing-level law under the common fitted history. Equality of common bounded final reads is distinct from approximation of arbitrary microscopic prescribed fields.
+- The arbitrary-D sector short-distance profile has an exact inverse Fourier Schwartz and dilation receiver. The local current Ward identity descends by the positive finite polynomial `A*B*BA` on a single conull compact graph core, with the physical contact retained. Both B7 and U10 reviewed this exact source. The selected sector's actual charge and its fixed-profile/complex-profile limits use the separately stated common physical inputs.
+- The original fixed-reference W/current residual has an explicit finite rooted scalar table formula and cutoff error. A higher multi-current induction isolates the actual Orders inner output categories and the outer transverse restrictions; this is a structural mathematical handoff, not evaluation of the fixed-reference dynamical tables or complete higher-order class.
+
+## Native replay inventory
+
+16 new native root files and 70 new standard-axiom reports: B1 seven roots/26, U13 seven roots/15, B7 one paired Gram root/21, Cold2 one Schwartz Laplace root/8. Each author receipt is Lean 4.32 trust zero, as specified. Seven B1 roots freshly independently replayed against the immutable previously replayed exact chain, complete manifest/ordered topology 225 roots and cumulative 935 reported standard declarations; separate exact logs in `independent-frame/`. This is source-delta replay, not a complete fresh Mathlib or target build. All native source bytes are preserved.

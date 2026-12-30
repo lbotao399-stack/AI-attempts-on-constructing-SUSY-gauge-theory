@@ -1,0 +1,15 @@
+'XuGap.OriginalActualSelectedWeightedCovariance432.selected_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedWeightedCovariance432.actual_selected_weighted_rc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedWeightedCovariance432.actual_selected_root_radius_rc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedWeightedCovariance432.actual_selected_entryMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedWeightedCovariance432.actual_selected_inverse_entry_rc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

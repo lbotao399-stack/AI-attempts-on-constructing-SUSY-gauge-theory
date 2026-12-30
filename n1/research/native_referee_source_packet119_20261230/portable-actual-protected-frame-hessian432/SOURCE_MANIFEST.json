@@ -1,0 +1,182 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact component b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curvature 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    },
+    "exact Repair1 0c74eb20": {
+      "manifest_sha256": "0c74eb20b13fa08db0545f7062ac5f67dc954df89b18a4ec39c91905ff25c4e6",
+      "environment": "REFERENCE_BUNDLE"
+    },
+    "exact Repair1 Borel 98f3319b": {
+      "manifest_sha256": "98f3319bb97e3c76ba2c5e1429fededbb12d863e06f982dd56b6a9298f4f6519",
+      "environment": "BOREL_BUNDLE"
+    },
+    "exact Repair1 Open color d2abfe7a": {
+      "manifest_sha256": "d2abfe7a849e215b2fbac140569ce72d28fb22ce88e7a4a86f1b1ae72f5c40a2",
+      "environment": "OPEN_COLOR_BUNDLE"
+    },
+    "exact Repair1 normalized color 7dde9d5a": {
+      "manifest_sha256": "7dde9d5a328d446257611bed09df4b1be0095159ee829bebd726f1ca6c21779a",
+      "environment": "CYCLIC_BUNDLE"
+    },
+    "exact actual component generator 4ff3ef77": {
+      "manifest_sha256": "4ff3ef777ea993ba14988a1f8a0258551c607dc2cf96d87327391b4364eb1ccb",
+      "environment": "INSTRUCTION_BUNDLE"
+    },
+    "exact displacement-row-minimum c7dab298": {
+      "manifest_sha256": "c7dab298f4d9f12eefa7226e3552e0e9506e49283a2e359e34196466a46590ba",
+      "environment": "DISPLACEMENT_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualFrameClusterPrice851",
+    "OriginalActualFrameSupCluster851",
+    "OriginalActualFrameMinimumExistence851",
+    "OriginalActualFrameProjectedHessian851",
+    "OriginalActualFrameQuaternionCenter851",
+    "OriginalActualFrameSqrtChart851",
+    "OriginalActualFrameInverse851"
+  ],
+  "all_sources": {
+    "OriginalActualFrameClusterPrice851": {
+      "source": "OriginalActualFrameClusterPrice851.lean",
+      "sha256": "56bc07304f63abc0937921a80892c1467475f2803ead60abf844192fc3e7fc59",
+      "log": "logs/OriginalActualFrameClusterPrice851.log",
+      "log_sha256": "9db443d188ab52d3be378348fe097061789677190a12fcecd04a1ab1b1abeaa7",
+      "imports": [
+        "OriginalActualFrameRowMinimizer851",
+        "Mathlib.Algebra.Order.Chebyshev",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "fcced9d58d86f405e8a72d75f596f216bcf8362f0d0ed3cac6f3fa2784c88332",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameSupCluster851": {
+      "source": "OriginalActualFrameSupCluster851.lean",
+      "sha256": "d567fdeb142e575f106864d47eb31d35488f6286a0e0ebe78b9ae55cdf9c8fd5",
+      "log": "logs/OriginalActualFrameSupCluster851.log",
+      "log_sha256": "a9c8f696531c76eefab2cd0452fbd572fc9c31cc3bd4d3b969173d24bdc5dbba",
+      "imports": [
+        "OriginalActualFrameClusterPrice851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "ae91e15c7e1737082953e28a9fb8a8020988488dc2fdf986d85e0de0a6489802",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameMinimumExistence851": {
+      "source": "OriginalActualFrameMinimumExistence851.lean",
+      "sha256": "e2ca1d8db4b4b81302ce3d8f5c4809b47597bf127e44efdf17f71998bce75810",
+      "log": "logs/OriginalActualFrameMinimumExistence851.log",
+      "log_sha256": "1cd107267338ef6b6872e321315be1c348c67120f9c74016919e0ebca9358fcb",
+      "imports": [
+        "OriginalActualFrameRowMinimizer851",
+        "OriginalActualRepairReferenceMeasurable851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "bcebefae576142874aec483a0f243cae94c41a0a6a3b5609c6fc64477f4454e4",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameProjectedHessian851": {
+      "source": "OriginalActualFrameProjectedHessian851.lean",
+      "sha256": "c7477654d3b03f4005226484195a5edff3ebc7099d0ead4967ae1ce53bda7761",
+      "log": "logs/OriginalActualFrameProjectedHessian851.log",
+      "log_sha256": "a09451089372808db3b81f2163a8f93d77300892fc509395cd103ad6af20d6c0",
+      "imports": [
+        "OriginalActualFrameHessianPrice851",
+        "OriginalActualRowColQuadratic851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "f52cd76559d6297c4cf0285cd7ac1be03b925b26f48ca7f29cac7a082e38c66f",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameQuaternionCenter851": {
+      "source": "OriginalActualFrameQuaternionCenter851.lean",
+      "sha256": "c12ff133a7e39d967be48dcca070d742605d56626985d7f208871becc5f9e5f8",
+      "log": "logs/OriginalActualFrameQuaternionCenter851.log",
+      "log_sha256": "b855c252b9ca86de2f49e1f81e233c4d06249f044b5f24c046c63bfad2c3b351",
+      "imports": [
+        "OriginalActualFrameSupCluster851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "12ff8747f424ff03b2b14a24c863ffc1fc4de5bcdf608c260841ce6ad5c67842",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameSqrtChart851": {
+      "source": "OriginalActualFrameSqrtChart851.lean",
+      "sha256": "4b8dc243c354b8612418a7f31e707cba96c5e57c9842f9649b8397327b1e9eb5",
+      "log": "logs/OriginalActualFrameSqrtChart851.log",
+      "log_sha256": "7b4d5177ab0195320a5f46dde2d5e6a094d6dae984eee55dbfdada318a240f27",
+      "imports": [
+        "OriginalActualFrameProjectedHessian851",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "76eeba0aa00c606b42bc4cc9ecabeff580c4e3a196120471f428ff73dcd0c3c6",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    },
+    "OriginalActualFrameInverse851": {
+      "source": "OriginalActualFrameInverse851.lean",
+      "sha256": "ea0c405002b1904859cff1ab2b8c8af70a8ac511688ed74ab1e5e824108b9582",
+      "log": "logs/OriginalActualFrameInverse851.log",
+      "log_sha256": "e5afcdb9804541962549cd0ce90571278935f5fdf6f7da12840b07a07ac5fc4f",
+      "imports": [
+        "OriginalActualFrameProjectedHessian851",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "e7e73c7b756adc1e8d7bc400b78c663bd3bc063408cbe2084af81f93b0ce5cee",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "Actual original protected frame compact global minimizing branch, exact quaternion mean and native chart, mean-zero completed Hessian or inverse. New strict source; no full native all-history producer or grade."
+    }
+  }
+}

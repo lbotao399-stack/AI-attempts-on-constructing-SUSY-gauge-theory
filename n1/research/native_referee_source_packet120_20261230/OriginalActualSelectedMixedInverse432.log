@@ -1,0 +1,12 @@
+'XuGap.OriginalActualSelectedMixedInverse432.actual_local_jet_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedMixedInverse432.actual_local_mixed_precision_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedMixedInverse432.actual_local_inverse_word_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedMixedInverse432.actual_local_inverse_words_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

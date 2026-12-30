@@ -1,0 +1,9 @@
+'XuGap.OriginalActualHeldCoordinateScoreBinding432.heldZ_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldCoordinateScoreBinding432.held_velocity_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldCoordinateScoreBinding432.actual_full_score_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

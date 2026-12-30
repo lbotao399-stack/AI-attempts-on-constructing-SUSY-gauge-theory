@@ -1,0 +1,23 @@
+# Actual native one-color open transport: exact scalar projection and quadratic weak trace price
+
+This is a particular fixed-degree numerical source factor in the true native doubled selected hierarchy. It uses the actual deterministic mosaic/cloth path row, not an independent gauge average or a bare conditional Pfaffian quotient. It supplements the constant-curvature jet identity 21:04:11.
+
+## 1. Exact residual-color projection
+
+On a fixed local passage with flat retained background, take the actual complete restored selected gauge/tag/forest integral, with the residual simultaneous global SU(2) color action on all fine/coarse links and chart/tag frames. Require the true registered primitive to have only a single incoming and single outgoing color slot, and the remaining coefficient A to be scalar and invariant under this action (complex allowed). This condition is for the complete restored record family, not an individual noncovariant selected chart or separate independently averaged pieces. The actual selected law, held root frame chosen compatibly with global conjugation, and true support predicate must transform together; no averaging over a different microscopic regulator.
+
+Each native color transport entry is a finite linear combination T(U)=sum_π c_π Ad(U_π), with actual endpoint labels, native coefficients c_π, and true complete path names (including AP spin signs, which are scalar here). Under global conjugation h each U_π becomes h U_π h^-1, so T transforms by the actual adjoint frame. Therefore the unnormalized matrix I=∫ A T dμ commutes with the actual adjoint rotations. In the Pauli color basis from the earlier exact native-to-target color intertwiner, diagonal half-turns induce R_x=diag(1,−1,−1), R_y=diag(−1,1,−1), R_z=diag(−1,−1,1). Commutation with these makes I diagonal (every offdiagonal is flipped by one); a cyclic 120-degree coordinate rotation, realized by SU(2), then makes the diagonal entries equal. This is an explicit finite proof, valid for complex I. Consequently I=(tr I/3)1. No continuity assumption is needed for this averaging identity, only true equivariant integration and finite absolute integrability. In particular no division by a local conditional vacuum.
+
+## 2. Actual trace coefficient bound on passing weak reads
+
+For g=cos θ·1+i sin θ n·σ, trace of the actual three-dimensional adjoint is 1+2 cos(2θ)=3−4 sin²θ. Thus
+ |tr Ad(g)/3−1|=(4/3)sin²θ ≤(4/3)||g−1||_op².
+This also follows from the native traceless first derivative of the adjoint; the exact formula shows no linear remainder. On a true fixed-radius weak cap of actual complete paths, put the same local tree frame fixing the retained anchor. Each path transport then has ||U_π−1||≤C_R t, by true path loop count and unitary product telescoping as in the preceding local chart source. More generally the same trace estimate holds for the actual relative transporter to the chosen endpoint comparison frame (with all coefficients expressed in that frame). The bound is pointwise on the real passing chart only.
+
+With T_0=(sum_π c_π)1, this gives
+ |tr(T−T_0)/3|≤ C_R t² sum_π |c_π|
+on the actual weak chart. On the genuine bad complement the same modulus is ≤2 sum_π |c_π| because all exact transporters are unitary. Hence for the actual invariant scalar coefficient A the unnormalized projected row satisfies
+ ||I−T_0∫A||≤ C_R t² ∫_{good} |A| sum_π|c_π| + 2∫_{bad}|A| sum_π|c_π|.
+This is a bound on the exact same original marked component and same denominator at the final normalized stage. All native path coefficient absolute majorants are summed before collapse. The bad term is assigned to its genuine actual existing selected owner/flag, using the original hard source reserve only under that existing complete support proof. It cannot be replaced by an independent probability factor or divided by an arbitrary conditional Pfaffian. The good-side bound is quadratic t², not a proof of summability over infinitely many scales.
+
+This applies when the rest of the actual restored one-color row is a scalar invariant coefficient, or to an explicit scalar trace projection of that factor. For multiple open color slots, or correlated matrix-valued external coefficients, the full covariant tensor need not factor into these independent color projections; only total equivariance is automatic. In particular this does not compute the full Fλ or bilinear renormalization/mixing matrix or identify every interacting field normalization with the native wave. It gives a true fixed one-particle transport price with its first local color jet exactly absent, suitable for the remaining marked-source projection rather than for a claim of all-depth closure.

@@ -1,0 +1,5 @@
+'XuGap.ActualFramePhysicalPair851.actualProtectedCenterSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualGroupImagChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualProtectedCenteredChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
