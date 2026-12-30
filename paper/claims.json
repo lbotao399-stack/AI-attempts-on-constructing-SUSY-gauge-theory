@@ -426,9 +426,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "dc75842b0",
+     "manuscript_sha256": "9dac4343875723628be9f366f174e4b44f3d4dd93dcb2d16f56530c80168f342",
+     "scope": "Scoped written reduction of actual fixed-ratio endpoint and fitted trajectory; actual mixed return inputs and full Lean theorem remain",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229938778"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "13",
@@ -446,9 +454,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "dc75842b0",
+     "manuscript_sha256": "9dac4343875723628be9f366f174e4b44f3d4dd93dcb2d16f56530c80168f342",
+     "scope": "Scoped written reduction of actual fixed-ratio endpoint and fitted trajectory; actual mixed return inputs and full Lean theorem remain",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229938778"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "14",
