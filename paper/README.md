@@ -25,8 +25,23 @@ same two-link hops and positive Berezin exponent as the article.
    stronger than the cap needed to define the overlap operator.
 5. [Integrate the discarded gluino](fluctuation.md) and
    [bound the constrained gauge Hessian](gauge-fluctuation.md).
-   These are first-step estimates for the deterministic ratio-three maps
-   in Lean. The article's large-ratio flow also includes Gaussian noise.
+   These two calculations use the centered maps of Step 6. To compare
+   with Step 7, first identify the average in each statement.
+
+| Statement | Where the transport ends | What is controlled |
+|---|---|---|
+| [06](../formal/overlay/Paper/Step06.lean) | Center of a cell of side three | Exact composition of deterministic maps. The site Gaussian in part 6 belongs to the initial field. |
+| [07](../formal/overlay/Paper/Step07.lean) | Corner of a cell of any integral side dividing the period | Two quadratic forms with penalties, their inverses and determinants at a fixed background. |
+| [08–10](main.tex) | The average prescribed at each step of the flow | The joint interacting estimate must include the independent noise of each block step. |
+
+Even at ratio three the gluino coefficients differ. The
+[centered row](../formal/overlay/Paper/Transport.lean) has 81 entries
+in color blocks, each an orthogonal transport times $1/9$. The
+[corner row](../formal/overlay/Paper/GluinoGap.lean) uses $1/81$
+and includes the antiperiodic signs on the path. For a fixed spin and
+output color the squared norms are $81/9^2=1$ and $81/81^2=1/81$.
+Moving the base point by a unitary matrix preserves row norms.
+It cannot identify these two averages.
 
 For the continuum statement, [check the two conditions in Step 22](interaction.md).
 The theorem scales two Minkowski test functions. The argument in the
@@ -68,8 +83,8 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
-The [cold read](reviews/afae13933-cold-read.md) records what a new reader
-could recover from the article and where the argument needs more detail.
+The [cold read](reviews/27e9295f6-cold-read.md) records what a new reader
+could recover. Run `python3 -I -B paper/check_read.py` to check its inputs.
 
 ## The parts
 
