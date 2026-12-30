@@ -73,10 +73,10 @@
  },
  {
   "question": "Which steps have a Lean proof at present?",
-  "answer": "01-04, 06-13 and 24 (as listed in the status table); 08, 09, 10, 12, 13 for a lattice theory with a slightly different gauge weight"
+  "answer": "current verified receipt and table: 01–04, 06, 07, 11, 24; new flow port statements 08, 09, 10, 12, 13 concern the original different gauge weight and await current-source replay"
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
-  "answer": "a proof in the project's notes, from Step 05 on for a slightly different lattice theory, written and reviewed by AI systems; no human expert"
+  "answer": "yes: written proof for the article lattice; notes: proof for the other regulator under stated conditions; gaps: missing/unsupported proof; counted reviews are AI, no human expert review yet"
  }
 ]
