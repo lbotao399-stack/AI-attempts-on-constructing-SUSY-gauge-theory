@@ -1,0 +1,29 @@
+# Actual original three-current, single W exceptional outer restrictions
+
+Source pins: original Orders blob 5abf7d1955d0baebcec3ca7903501f2fb9090f2a equation (5); Ward blob 607f2d52319db1f4cb2e03dc23d88e2f89852852; Algebra blob 5d6e73239bb2937d3225e85794f27910c7446791 equations (16)–(18), (22). Continuation of the actual higher multi-current outer residual structure note. Same original selected law and Spin/derivative-compatible completed finite scheme only; no numerical values assigned in its fixed reference.
+
+Consider r=3 odd current slots and k=1 same-side W of dimension 7/2. A single B partner has dimension 3. The scalar divergence order cap is 3 without B and 2 with B. In both cases the own-momentum-zero restriction is polynomial in independent spectator-current momenta p1,p2 and, if B exists, its momentum pB. By the actual Orders comparison after the proper lower H numeric arrays have been paid, it must be transverse in both spectator current indices. The total degree therefore is at least 2. The degree-3 candidate below is allowed by the actual Spin representation and is sufficient irrespective of whether additional lower-degree restrictions can be proved.
+
+## 1. An active B supplies an actual injective image
+
+If the one B is the active scalar phi for q, q_alpha phi = Lambda_alpha by literal Algebra (14),(16). This map from the two-dimensional q spinor to the physical lowest odd field is injective: q phi is nonzero and the physical Weyl doublet is irreducible. To remove the own restriction M_0 at p0=0 choose the actual lower scalar coefficient for the product Lambda, J1, J2, W with its Lambda momentum pI=p0+pB, using the full inverse on this image. The coefficient is the signed negative proper-sublist contribution M_0, with the exact graded position sign from Ward. At p0=0 this pays M_0, and away from p0=0 it remains transverse in the two unchanged spectator momenta, polynomial identities in all free variables. The physical image of q phi has weight 7/2 and is odd, whereas q on an odd current or W gives weight 4 and is even. Thus the indicated image is separated from those other singleton mergers. This reduces the exceptional active-B own restriction exactly as the earlier opposite-W correction did. It is not a proof of the unpaid proper lower H arrays, and any mirror lower identities must use the same correction.
+
+## 2. Concrete low-spin restriction not excluded by transverse degree count
+
+For no B, with one same-side and one opposite spectator current, there is a polynomial candidate in the actual allowed representation. Let F^+_{rho sigma} denote the projection of q tensor W^+ onto its spin (1,0) summand, identified with a selfdual 2-form by the physical gamma convention. This is only the coefficient tensor in the input label space, not the physical field qW. Let t^sigma_{alpha dot alpha} be Algebra (3), and let mu,nu be the two spectator current vector indices; their actual Weyl labels are alpha,dot alpha. Define
+
+M^{candidate}_{mu alpha,nu dot alpha} =
+ ((p1 dot p2) delta_{mu nu} - p2_mu p1_nu)
+ sum_{rho,sigma} F^+_{rho sigma} p1_rho t^sigma_{alpha dot alpha}.
+
+All indices range over the actual four vector/two Weyl slots; all contractions use invariant physical tensors. This is homogeneous degree 3 and simultaneously p1_mu M=0 and p2_nu M=0, by direct multiplication. At p2=-p1 not zero in general: take real p1=e4, p2=-e4, mu=nu=1, and a complex selfdual form with F^+_{41} nonzero. Then the first factor is -1 and the second is a nonzero vector contracted against an invertible vector-to-bispinor correspondence. Other chiral current order is determined by graded exchange, not required to be equal at the original ordering; the identical same-side diverged and spectator slots are exchanged into the other own restriction.
+
+The candidate vanishes on the spin2 part of q tensor W^+, so the previously paid spin2 correction does not address it. It does not vanish when the merged W momentum pW=-p1-p2 is zero. Consequently no polynomial correction factoring only through the derivative of R in the qW image can represent every such allowed own restriction, because the exact derivative prescription supplies a factor of pW in each output. This is a precise linear-algebra obstruction to that proposed argument, NOT a claim that the completed physical reference coefficient equals this candidate or has a nonzero component on it.
+
+## 3. Why a spectator-current correction needs additional compatibility
+
+Actual Algebra (17) identifies q barJ with the vector tensor Theta - C1/2 + varsigma C3/4. Its antisymmetric 2-form component of one duality is absent, as seen by combining C1 and C3. Transverse vectors constructed with the current momentum can still project nontrivially onto the absent duality: for instance * (p wedge v) is transverse at nonzero real p and has both duality projections for generic v. The fact that a pure selfdual/anti-selfdual transverse form must be zero does not prove that a transverse coefficient functional annihilates the kernel of q barJ. In addition, a correction merging q0 and this spectator removes the spectator current and replaces its momentum by pI=p0+p_s. A polynomial identity in pI alone does not ensure the original p_s divergence remains unchanged off p0=0. Thus the exact spectator image and the actual proper-sublist comparisons are needed together; no automatic lifting from the transverse dimension count.
+
+The remaining supplier is the pairwise compatible lower contact shift for the actual shared q-current and qW images, or an actual fixed-reference rooted scalar detector showing the above quotient component vanishes. The explicit candidate isolates the first obstruction to the single-W derivative-only route. The case of an inactive B remains a separate finite system.
+
+This is source-level mathematics, not native replay, not a proof of all higher Ward coefficients, and not equality of original and altered regulators.

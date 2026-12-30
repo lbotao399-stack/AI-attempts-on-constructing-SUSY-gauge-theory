@@ -1,0 +1,13 @@
+'XuGap.ActualFlaggedCorrectionOwner851.actualCorrectionMeets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRestoredOwnerHasFlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRepeatedCorrectionOneOwner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRestoredSupportsDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualFinalFlagPredicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

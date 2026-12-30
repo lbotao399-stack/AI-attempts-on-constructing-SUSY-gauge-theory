@@ -1,0 +1,9 @@
+'XuGap.OriginalActualMixedExteriorOutside432.actual_mixedColumn_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedExteriorOutside432.actual_mixedExterior_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedExteriorOutside432.actual_mixedExterior_outside_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

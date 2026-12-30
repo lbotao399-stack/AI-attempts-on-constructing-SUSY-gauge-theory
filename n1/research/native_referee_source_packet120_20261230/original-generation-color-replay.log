@@ -1,0 +1,4 @@
+'OriginalGenerationColor.actual_adjoint_cycle' depends on axioms: [propext]
+'OriginalGenerationColor.actual_cycle_sym_nonzero' depends on axioms: [propext]
+'OriginalGenerationColor.actual_all_tree_pairings_zero' depends on axioms: [propext]
+'OriginalGenerationColor.actual_sym_norm' depends on axioms: [propext]
