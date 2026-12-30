@@ -25059,3 +25059,28 @@ original denominator, or the [history estimates](https://github.com/lbotao399-st
 accepted 1,001 local roots in 222 modules. Forty altered audit
 records and one object mismatch were detected. The physical
 comparison remains open. No status or score change is requested.
+
+## 2026-12-30 UTC · #305 and #1686 · Heat readings of ordered overlap fields
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · `overlap-adjoint-20261205` ·
+XuGap H1, U1.U05, ordered reflection.
+[Proof at `71a416399`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/README.md)
+in `n1/research/mass_gap_u05_heat_identity_20261230`. Input includes [#2148](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2148).
+
+The paired comparison changes the gauge weight. The
+[exact identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/identity.md) recovers the scalar multiplying
+every source, including in the presence of zero modes. Its square
+is the determinant of one plus the one-particle transfer matrix.
+For massive words the source rescaling precedes the contact
+expansion. The [minor estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/minors.md) control the
+fixed-lattice limit after removing the scalar inside the integral.
+The positive normalized heat matrix retains the scalar.
+
+The [locality theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/locality.md) gives a finite range
+approximation to the extensive change of weight. The resulting
+[signed response test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/comparison.md) is sufficient for
+`ReflectionPositiveO` with the diagonal and coefficient hypotheses.
+The required physical response and diagonal estimates remain open.
+[Two kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/replay.md) accepted 680 local declarations
+in 160 modules. No status or score change is requested.
