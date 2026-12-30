@@ -1,0 +1,7 @@
+'XuGap.OriginalActualMixedCovDefect432.mixedCovDefect_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedCovDefect432.mixedCovMinusInv_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedCovDefect432.actual_mixed_cov_defect_rare_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
