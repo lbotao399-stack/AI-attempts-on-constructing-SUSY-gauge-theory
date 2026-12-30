@@ -105,7 +105,7 @@ K_W(\chi,\lambda)=\Pf(C\mathsf N^{-1})^{-1}\exp\bigl[\tfrac12(\chi-S_W\lambda)^T
 The corresponding map of states is $\cC_{S_W}$, defined in \eqref{eq:block-CS}.
 \end{definition}
 
-The field $W$ need not be equal to $V$. We only require that it is a measurable function $W(V,U,\tau)$ which transforms like $V$ under gauge transformations and lattice symmetries, where $\tau$ may include further random choices of total probability one. In Section~\ref{sec:step} $W$ equals $V$ where $V$ is smooth and is a repaired field with small curvature elsewhere.
+In the construction $W=V$. The averages of the gauge field and of the gluino then read the fine fields in a bounded neighbourhood only, on every gauge field, and distant averages are independent once the fine fields are given. We use this for reflection positivity in Section~\ref{sec:limits}. The exact statements of this section hold more generally if $W=W(V,U,\tau)$ is a measurable function that transforms like $V$ under gauge transformations and lattice symmetries.
 
 \begin{lemma}\label{block:column}
 $S=S_W$ is real and acts as the identity on spin. Its norm is at most $L^{-1/2}$. With the notation of Proposition~\ref{prop:partitionunity} $S_{W^g}\Ad g=\Ad g_c\,S_W$ and $S_{RW}R=RS_W$.
@@ -294,7 +294,7 @@ by \eqref{eq:block-unity}. At $s=N$ the value is the numerator of \eqref{eq:latt
 (iv) At level $N$ the first statement is \eqref{eq:block-charge} with Theorem~\ref{thm:index}. $S_W^T$ does not mix chiralities, so \eqref{eq:block-CS} preserves both numbers. For the second let $\jmath_\wedge(u_1\wedge\dots\wedge u_k)=\jmath u_1\wedge\dots\wedge\jmath u_k$. Since $\jmath u\wedge\jmath(-\jmath u)=u\wedge(-\jmath u)$, the map $\jmath_\wedge$ fixes $\Omega_+$ and $\Psi$. One checks $\jmath_\wedge(f\cdot X)\jmath_\wedge^{-1}=(\jmath f)\cdot X$. As $S_W$ is real and commutes with $\mathcal J$, $\jmath_\wedge$ commutes with $\cC_{S_W}$. So $\jmath_\wedge v_s=v_s$, and $\ip{\Omega_+}{v_s}$ equals its complex conjugate.
 \end{proof}
 
-The theorem allows two uses of sources. An observable of the original lattice, for example a smeared field, is put into $v_N^O$ and is carried along. Its expectation value does not depend on $W$, on $j$ or on the random choices, because they drop out of (i). An observable of the averaged fields at level $s$ can be evaluated there, or it can be moved back to level $s+1$ by Proposition~\ref{block:map}(ii): each operator $X$ becomes the average $S_WX$.
+The theorem allows two uses of sources. An observable of the original lattice, for example a smeared field, is put into $v_N^O$ and is carried along. Its expectation value does not depend on the averaging, on $j$ or on the random choices, because they drop out of (i). An observable of the averaged fields at level $s$ can be evaluated there, or it can be moved back to level $s+1$ by Proposition~\ref{block:map}(ii): each operator $X$ becomes the average $S_WX$.
 
 For cells of side three and averages without noise, the exact composition of steps for the values of all observables is the Lean theorem \lean{Paper/Step06.lean}{Paper.step06}.
 

@@ -14,13 +14,13 @@ statements on the exact expansion of one renormalization step that the older tex
 
 | old label | here | status |
 |---|---|---|
-| `ext:ch5-gas` | Theorem 6.3, Theorem 6.4 | proved from the hypotheses (P), (L), (F), (A), (E), (C), (G) of §3 |
+| `ext:ch5-gas` | Theorems 6.2 (finite lists), 6.3 (infinite lists), 6.4 (after the logarithm) | proved from the hypotheses (P), (L), (F), (A), (G) of §3 and (C), (E) of §6.3 |
 | `ext:ch5-cov` (i), (ii), (iii) | Propositions 4.2, 4.4, 4.5 | proved from (P), (L), (F), (A); (F) contains a slightly sharper bound of second derivatives than the old text |
 | `lem:ch5-firstsum`, `prop:ch5-tree` ("Lemma 12.1, (12.14)") | Lemmas 1.1–1.6 | proved, no hypothesis |
-| `prop:ch5-activities`, `prop:ch5-large` ("§§11–12") | Theorem 7.4, Corollaries 7.5, 7.6 | proved from the same list as Theorem 6.3 |
+| `prop:ch5-activities`, `prop:ch5-large` ("§§11–12") | Theorem 7.4, Corollaries 7.5, 7.6 | proved from the same hypotheses |
 | `lem:ch5-zeros` ("(13.12)") | Lemma 8.2 | proved, no hypothesis |
 | `ext:ch5-response`, `prop:ch5-scalar` ("Lemma 13.1") | Propositions 8.1, 8.3 | proved from (P), (L), (F), (A) |
-| `ext:ch5-startup`, `prop:ch5-startup` | Theorem 9.1 | proved; the only external facts are kernel bounds of the gluino projection |
+| `ext:ch5-startup`, `prop:ch5-startup` | Theorem 9.1 | proved; the only external facts are kernel bounds and the index theorem for the gluino projection |
 | `inp:ch8-transfer` | Theorems 10.1, 10.2 | proved in a corrected form, see 0.2, item 4 |
 | repaired reference field | Lemma 2.1 | proved, no hypothesis; replaces the older construction |
 
@@ -28,23 +28,27 @@ statements on the exact expansion of one renormalization step that the older tex
 
 1. **Energy.** The old text says: "the classical action is at least $c_Lt^2m'$ on a region with $m'$ seeds". It does not say
    what has been subtracted. What enters the expansion is the *difference* between the fine action (with the noise term) and
-   the coarse comparison action near the seeds. We state this as hypothesis (E) in §3 and use only this form. If the companion
+   the coarse comparison action near the seeds. We state this as hypothesis (E) in §6.3 and use only this form. If the companion
    document `fluctuation.md` proves the bound for the unsubtracted action only, (E) is still open. The unsubtracted bound
    does **not** imply it.
 2. **Local form of the action.** The old text never defines the classical action $S_{\rm cl,s}$ on rough fields. We list what is
-   needed as hypotheses (A) and (C). At the first level (A) is verified here (Lemma 3.1). At lower levels (A) and (C) are
+   needed as hypotheses (A) in §3 and (C) in §6.3. At the first level (A) is verified here (Lemma 3.1). At lower levels (A) and (C) are
    statements about the classical recursion and the low orders. They are not proved in this document.
 3. **Gluino kernels.** Summability of the gluino kernels in a capped background, and the cost of a change of the reference state,
-   are used in the form (G) of §3. Complete proofs are in the project notes linked there. We re-prove the algebra (Lemmas 5.1, 5.2).
+   are used in the form (G) of §3. We prove the algebra, and we derive the cost of a change of state from the kernel bounds (Lemmas 5.1, 5.2). The kernel
+   bounds themselves are taken from the project notes linked there and are not re-proved; the old text (`prop:ch4-transfer`) gives only the main steps.
 4. **Transport.** The sentence "the transfer enlarges supports by a fixed number of sites and factorizes on distant even
-   insertions" is **false** for the forward transfer $T_s$ of `ch08.tex` (fine insertion, conditioned on the coarse field). A
-   counterexample is in §10.3. It is true for the transpose, which evaluates coarse insertions on the fine lattice (Theorem 10.1).
+   insertions" does not hold for the forward transfer $T_s$ of `ch08.tex` (fine insertion, conditioned on the coarse field):
+   it already fails for a Gaussian chain (§10.3). It is true for the transpose, which evaluates coarse insertions on the fine lattice (Theorem 10.1).
    For $T_s$ the correct statement has exponentially decaying supports and an exponentially small joining term (Theorem 10.2).
-   This is all that the later text uses.
+   The places where `ch08.tex` uses the input are covered by this; `ch09.tex` uses exact factorization, but for the transpose.
 5. **Repair.** The reference gluino state needs a gauge field with small plaquettes everywhere. We use a conditional Haar
    measure (Lemma 2.1). Its range is not bounded; it extends over a connected rough region. This is harmless in the
-   expansion, because a rough region lies in one component.
-6. **Start.** With the action of `ch05.tex` ("at the bare level the classical part is $\sum_p\frac12r_p^2$") the difference
+   expansion, because a rough region lies in one component. The repaired fields are used for the reference states only. The gluino column of
+   the step is built with the fine field itself, not with a repaired field as `rem:ch3-aux` announces (Lemma 5.3 and §6.1).
+6. **Derivatives in (F).** For variations of order $k\ge2$ the response `ext:ch5-cov`(iii) needs that derivatives of the fluctuation form
+   in directions of size $t$ are of order $t^k$. The old text states only $K_0t$. We state the sharper form in (F). It must be checked in `fluctuation.md`.
+7. **Start.** With the action of `ch05.tex` ("at the bare level the classical part is $\sum_p\frac12r_p^2$") the difference
    between the Wilson action and the comparison action on good fields is zero, not of fifth order. The regular correction of
    the first density is then only the plaquette cutoff, of order $t^4$.
 
@@ -72,7 +76,7 @@ $y\to\infty$ at fixed (1)–(3),
 p\,g^{\epsilon}\to0,\qquad g^{-n}p\,(e^{-c'b}+e^{-c'S^2})\to0,\qquad \frac{(1+b)^{n}(1+\log y)}{S}\to0 \qquad(\epsilon>0,\ n<\infty). \tag{0.2}
 ```
 
-These hold because $\log(1+b)=O(\log\log y)$, $\log S=(\log\log y)^2$, $b\ge c(\log y)^2$.
+These hold because $\log(1+b)=O(\log\log y)$, $\log S=(\log\log y)^2$, $b\ge c(\log y)^2$. All statements "for $y\ge y_0$" have $y_0$ depending on (1)–(3), hence on the index $j$, and on nothing else. If $j$ grows along the sequence of lattices, a new index has to be introduced late enough; this is the delay of `ch05.tex`.
 
 **Cover number.** $n(X)=n_b(X)$ is the least number of balls of radius $b$ with connected intersection graph whose union contains $X$. We put
 $\mathsf v=(2b+1)^4$. Then $\mathrm{diam}X\le(2b+1)n(X)$, $|X|\le\mathsf v\,n(X)$, and $n(X\cup Y)\le n(X)+n(Y)$ if $X\cap Y\ne\emptyset$.
@@ -282,10 +286,10 @@ where $\mathsf L,\mathsf f$ have rows that read links within distance $b$ of the
 cut changes row sums by at most $C_L(1+b)^Ce^{-c_Lb}$, and it is made in the factor in front of $d_1$, so that gradients vanishing at the roots stay null vectors. If $\mathrm{diam}X>b$, then $T_X$ is defined and the following bounds hold on all fields without flagged site in $X$ (no chart is used). With derivatives up to order $R+2$ in $a/t$ and in $U$ in directions of size $t$,
 
 ```math
-\sup_x\sum_{X\ni x}e^{(A+3)n(X)}\,|T_X|\le p\,(t^3+t\,e^{-c_Lb}),\qquad \sup_x\sum_{X\ni x}e^{(A+3)n(X)}|S_{{\rm loop},X}|\le p\,t^2 , \tag{3.2}
+\sup_x\sum_{X\ni x}e^{(A+3)n(X)}\,|T_X|\le p\,(t^3+t\,e^{-c_Lb}),\qquad \sup_x\sum_{X\ni x}e^{(A+3)n(X)}\big(|S_X|+|S_{{\rm loop},X}|\big)\le p\,t^2 , \tag{3.2}
 ```
 
-the second one on all fields without flagged site in $X$.
+the second one on all fields without flagged site in $X$, and at both levels $s+1$ and $s$. All $S_X$ vanish at the flat field.
 
 **(E)** *Energy near seeds*, and **(C)** *classical comparison*, are formulated in §6.3, when the quantities have been defined. (C) is the classical part of `ext:ch5-lowgauge` (companion files `linear-flow.md`, `loop.md`), (E) is `ext:ch5-energy` (companion file `fluctuation.md`) in the precise form in which it is used.
 
@@ -294,11 +298,11 @@ the second one on all fields without flagged site in $X$.
 1. The matrix $A$ of `prop:ch3-det`, built with $P=H_{s+1}(W)$, $P'=H_s(U_*)$, the column $e^{z/2}S_W$ and the graph $C_{s+1}(W)$, is invertible, and $\varLambda_z>0$ for real $z$. The functions $\log\varLambda_z$, $I_{s+1}(W)$, $I_s(U_*)$ are sums of gauge invariant local terms. The matrices $\mathsf M$, $\mathsf G'$, $C_s$, $C_{s+1}$, $H_s$, $H_{s+1}$ and the open ends $\mathsf E_h,\mathsf E_p$ are sums of terms attached
 to connected read sets ("paths" $\pi$) of length $|\pi|$, covariant under gauge transformations and lattice symmetries, holomorphic in $z$. With weight $e^{c'|\pi|}$ the row and column sums are finite, bounded by constants $C_L$ independent of the volume, also after $R+2$ derivatives in the links. The open ends satisfy, with $P$ moments of the coarse distance, $\sup_i\sum_Y\le C_jL^{-3/2}$ and
 $\sup_Y\sum_i\le C_jL^{5/2}$. At $W=1,U_*=1,z=0$ one has $\mathsf G'=C_s=0$ and $I_{s+1}=I_s=0$.
-2. Let $W',W''$ be capped fields that differ only on links in a set $S$. Then there is an operator $\mathsf Q$ on the fine Fock space with $\mathsf Qv_{s+1}(W')=v_{s+1}(W'')$ which is a sum of ordered words in creation and annihilation operators; each word is attached to a finite set of paths which all meet $S$; the words of each such set change the particle number by a multiple of four; and the sum of the absolute values of the coefficients with weight $h$ per letter and
-$e^{c'|\pi|}$ per path, after the reduction to words with distinct slots, is at most $\exp(C_{L,h}|S|)$.
+2. Let $W',W''$ be capped fields that differ only on links in a set $\mathsf S$. There is an operator $\mathsf Q$ on the fine Fock space with $\mathsf Qv_{s+1}(W')=v_{s+1}(W'')$ of the form $\mathsf Q=\sum_\Pi\mathsf Q_\Pi$, the sum over finite sets $\Pi$ of paths which all meet $\mathsf S$. $\mathsf Q_\Pi$ is a sum of ordered words in the operators $a_i^\dagger,a_i$ at sites on the paths of $\Pi$. All words
+change the particle number by a multiple of four. The sum of the absolute values of their coefficients, with weight $h$ per letter, is at most $\prod_{\pi\in\Pi}\varepsilon_{\mathsf Q}(\pi)$, where $\sum_\pi\varepsilon_{\mathsf Q}(\pi)e^{c'|\pi|}\le C_{L,h}$ if $\pi$ runs over the paths which meet a given site. The same holds for $R+2$ derivatives in the links, with an additional factor $(1+|\Pi|)^{C}$.
 
-*Where (G) is proved.* Item 1: [curved transfer](../../n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md) §§1–4 with the powers for the schedule in [kernels](../../n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md) §3; `prop:ch4-transfer`. Item 2: [change of the reference state](../../n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md) §§1, 3, 4 and
-[simultaneous changes](../../n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md) §2. We recall the algebra of item 2 in Lemma 5.2. These proofs do not depend on the estimates of the present document.
+*Sources for (G).* Item 1: [curved transfer](../../n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md) §§1–4 with the powers for the schedule in [kernels](../../n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md) §3; `prop:ch4-transfer`. Item 2: [change of the reference state](../../n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md) §§1, 3, 4 and
+[simultaneous changes](../../n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md) §2. We derive item 2 from item 1 in Lemma 5.2. These proofs do not depend on the estimates of the present document.
 
 ### Lemma 3.1 (the first level)
 
@@ -395,3 +399,617 @@ $d(o,e)$ in fine units, $|Z|$ the maximum over the links near $e$. Variations of
 ```
 
 Going from $U=1$ to $U$ along $U_\theta$, and from $0$ to $Z$, costs second variations: one in the direction $\xi$ and one of size at most $C(1+d(o',\cdot))t$, respectively $g|Z|\le t(1+|Z|)$. By Proposition 4.2(ii), and since $e^{a}\bar V$ is an analytic function of $a$ and $U$, they are at most $p\,t^2$ times powers of $1+|Z|$ and of $1+d(o',e)\le C(1+b)(1+n(X))$. A variation of order $k\ge2$ is at most $p\,t^k\le p\,t^2$ times such powers for the same reason. ∎
+
+---
+
+## 5. Gluino words
+
+*Slots.* At each level take formal anticommuting letters $\psi^+_i,\psi^-_i$, $i$ a full index (site, spin, colour). For a capped field $W$ with projection $H=H(W)$ let $\mathrm{ev}_W(\psi^+_i)=a^\dagger((1-H)e_i)$, $\mathrm{ev}_W(\psi_i^-)=a(He_i)$. Since $\langle He_i,(1-H)e_k\rangle=0$, all these operators
+anticommute and have square zero. So $\mathrm{ev}_W$ is a homomorphism from the exterior algebra in the $\psi$ into the operators. $\mathbb A$ is the even part of the exterior algebra of the coarse letters, tensored with the functions of the remaining parameters, with the norm $\sum_I h^{|I|}|\cdot|$. It is a commutative Banach algebra.
+
+### Lemma 5.1 (transport of words)
+
+Let $W,U_*$ be as in (G), $S$ the column built with $W$ and wave factor $z$, $B=1+C_{s+1}(W)$, $P=H_{s+1}(W)$, $P'=H_s(U_*)$. Let $w=c_1c_2\cdots c_d$ be an ordered word in letters $c_k=a^\dagger(x_k)$ or $a(y_k)$ on the fine lattice. Then
+
+```math
+\mathcal C_S\,w\,v_{s+1}(W)=e^{I_s(U_*)-I_{s+1}(W)+\log\varLambda_z}\ \mathrm{ev}_{U_*}\big[e^{D_z}\,\mathcal W(w)\big]\,v_s(U_*),\qquad D_z=\sum_{Y,Y'}(\mathsf G'-C_s)_{YY'}\psi_Y^+\psi^-_{Y'}, \tag{5.1}
+```
+
+```math
+\mathcal W(w)=\sum_{\mathcal M}\mathrm{sgn}(\mathcal M)\prod_{(k<l)\in\mathcal M}\langle c_kc_l\rangle\ \prod_{k\notin\mathcal M}c_k', \tag{5.2}
+```
+
+where $\mathcal M$ runs over the partial pairings, $\langle a^\dagger(x)a(y)\rangle=y^\dagger\mathsf Mx$, $\langle a(y)a^\dagger(x)\rangle=y^\dagger(1-\mathsf M)x$, other contractions vanish, $a^\dagger(x)'=\sum_Y(\mathsf E_p^\dagger x)_Y\psi_Y^+$, $a(y)'=\sum_Y\overline{(\mathsf E_h^\dagger y)_Y}\,\psi^-_Y$, and the product over $k\notin\mathcal M$ is in the order of the word. For complex $z$ the
+matrices are the holomorphic continuations of those for real $z$. No scalar product $\langle\Omega_+,\cdot\rangle$ is divided out.
+
+*Proof.* Let first $z$ be real. By `prop:ch3-det` and the rule after it, $\mathcal C_Sw(\bigwedge B)\Psi_P$ equals $\varLambda$ times the sum over pairings, with the open letters replaced by $a^\dagger(\mathsf TA_Fx)$, $a(\mathsf E_h^\dagger y)$, applied to $\bigwedge(1+\mathsf G')\Psi_{P'}$. We recall the induction. Take the last letter $c_d$. If $c_d=a^\dagger(x)$, split $x=\mathsf Mx+(1-\mathsf M)x$. The first part kills the state, the second is moved to the coarse side by `lem:ch3-rect`, after it has been
+anticommuted to the left through $c_{d-1},\dots,c_1$. The anticommutators give the contractions $y_k^\dagger(1-\mathsf M)x$ with the annihilators to the left, with the signs of (5.2). For $c_d=a(y)$ split $y=\mathsf M^\dagger y+(1-\mathsf M^\dagger)y$; the part $(1-\mathsf M^\dagger)y$ is orthogonal to $B\,\mathrm{ran}P$ and kills the state; the anticommutators give $y^\dagger\mathsf Mx_k$. Induction on $d$ gives (5.2).
+Since $\mathsf TA_Fx\in\ker P'$ and $\mathsf E_h^\dagger y\in\mathrm{ran}P'$, the outgoing letters are $\mathrm{ev}_{U_*}$ of the $c_k'$. Next, $\mathsf G'$ and $C_s$ map $\mathrm{ran}P'$ to $\ker P'$. So $1+\mathsf G'=(1+\mathsf G'-C_s)(1+C_s)$, and $\bigwedge(1+\mathsf N)=e^{d\Gamma(\mathsf N)}$ for $\mathsf N=\mathsf G'-C_s$, $\mathsf N^2=0$, with
+$d\Gamma(\mathsf N)=\sum\mathsf N_{YY'}a^\dagger_Ya_{Y'}=\mathrm{ev}_{U_*}(D_z)$. This is even in anticommuting letters and commutes with the other outgoing letters. Insert $v_{s+1}(W)=e^{-I_{s+1}(W)}(\bigwedge B)\Psi_P$ and $v_s(U_*)=e^{-I_s(U_*)}\bigwedge(1+C_s)\Psi_{P'}$.
+
+For complex $z$: $\mathcal C_{\zeta S}$ is by definition a polynomial in $\zeta=e^{z/2}$, and so is the left side of (5.1). The right side is holomorphic for $|z|\le c_L$ by (G). Both agree for real $z$. ∎
+
+**Lines and signs.** Insert in (5.2) the expansions of the kernels into paths. A *line* is a triple $(k,l,\pi)$ with a path of the kernel $\mathsf M$ or $1-\mathsf M$, or $(k,Y,\pi)$ with a path of an open end; for a letter $\mathrm{ev}_{V_*}(\psi_i)$ the path of its projection is included in $\pi$. The support of a line contains its path and both end points. Suppose $w$ is a product of even words $w_1w_2\cdots$, each with a
+support containing its letters. For a set of words and lines call it *valid* if every letter of every word is the end of exactly one line and every line has its fine ends at letters of the set. Validity is checked separately on two sets with disjoint supports, because a line and a word that share a letter have intersecting supports. For a union of two valid sets with disjoint supports the term of (5.2) is the product of the two terms: the words are even, so
+in the exterior algebra one may move all words of the first set to the left of those of the second without a sign, and no line joins the two sets. The product of open letters of a valid set is even, since every pairing removes two letters. A contraction removes one creator and one annihilator, an open line keeps the type of its letter. So the difference of the numbers of $\psi^+$ and $\psi^-$ is preserved.
+
+**Cost of the lines.** Let the word contain at most $\kappa_0$ letters with the same type and coordinate $i$. The sum over all $\mathcal M$ and lines of the absolute values, with weight $h^{-1}$ per incoming and $h$ per outgoing letter and with weight $e^{c'|\pi|/2}$ and $P$ moments per line, is at most
+
+```math
+\Big(C_jL^{-3/2}+2\sqrt{\kappa_0C_L}/h\Big)^{d}. \tag{5.3}
+```
+
+Indeed an open letter costs $C_jL^{-3/2}$ by (G). In a pair call the letter with smaller position the sender, the other one the acceptor. The sender chooses a partner coordinate and a path; the sum is at most $C_L$ by the row sums, times $\kappa_0$ letters per coordinate. Give the acceptor the factor $u$ and the sender $u^{-1}$, $u=\sqrt{\kappa_0C_L}/h$. The pair has the factor $h^{-2}$. If we drop the condition that
+senders and acceptors match, each letter has the three possibilities *open*, *sender*, *acceptor* with total cost as in (5.3). No factorial of $d$ occurs. We also see that *a word with a choice of possibility for each letter*, a **decorated word**, is a label by itself: a valid set of words and lines is the same as a set of decorated words with a matching condition, and dropping the condition gives a majorant of product form.
+
+### Lemma 5.2 (change of the reference state)
+
+(i) For an orthogonal projection $P$ commuting with $\jmath$ let $B^\dagger(P)=\frac12\sum(P\mathcal J)_{ik}a_i^\dagger a_k^\dagger$, $\mathsf K(P)=\frac\pi2(B^\dagger(P)-B^\dagger(P)^*)$, $\mathsf D(P)=\mathsf K(P)-\frac12\mathsf K(1)$. Then $e^{\mathsf K(P)}|\emptyset\rangle=\Psi_P$ up to the common sign convention of the paired bases, and $\mathsf Q_{10}=e^{\mathsf D(P_1)}e^{-\mathsf D(P_0)}$ satisfies $\mathsf Q_{10}\Psi_{P_0}=\Psi_{P_1}$ for any two such projections, whatever their ranks and angle.
+
+(ii) If $\mathrm{rank}P_0\equiv\mathrm{rank}P_1$ mod $4$, then also $(\mathcal P_4\mathsf Q_{10})\Psi_{P_0}=\Psi_{P_1}$, where $\mathcal P_4$ keeps the words that change the particle number by a multiple of four.
+
+(iii) (G) item 2 holds.
+
+*Proof.* (i) In a paired basis $(u,-\jmath u)$ of $\mathrm{ran}P$ the operator $B^\dagger(P)$ is, with a sign that depends only on the convention for $\mathcal J$, the sum of the pair creators $a_1^\dagger a_2^\dagger$. On one pair $\frac\pi2(a_1^\dagger a_2^\dagger-a_2a_1)$ rotates $|\emptyset\rangle$ into $|12\rangle$ by the angle $\frac\pi2$, so its exponential maps $|\emptyset\rangle$ to $|12\rangle$. Different pairs commute. (If the sign is negative, replace $\mathcal J$ by $-\mathcal J$ in $B^\dagger$.)
+$\mathsf K(1)=\mathsf K(P)+\mathsf K(1-P)$ with commuting summands, because the two are built from orthogonal sets of pairs. So $e^{\mathsf D(P)}e^{\mathsf K(1)/2}|\emptyset\rangle=e^{\mathsf K(P)}|\emptyset\rangle=\Psi_P$, hence $e^{-\mathsf D(P_0)}\Psi_{P_0}=e^{\mathsf K(1)/2}|\emptyset\rangle$ for every $P_0$.
+
+(ii) $\Psi_{P_0}$ and $\Psi_{P_1}$ are eigenvectors of the particle number $N$ with eigenvalues congruent mod $4$. $\mathcal P_4\mathsf Q=\frac14\sum_{k=0}^3e^{i\pi kN/2}\mathsf Qe^{-i\pi kN/2}$, and the phases cancel on $\Psi_{P_0}$.
+
+(iii) Let $P_0,P_1$ be the projections at $W',W''$. Their kernels are sums over paths, and paths that do not meet $\mathsf S$ give equal terms. $\mathsf Q(\theta)=e^{\theta\mathsf D(P_1)}e^{-\theta\mathsf D(P_0)}$ satisfies
+
+```math
+\dot{\mathsf Q}(\theta)=\mathsf G(\theta)\mathsf Q(\theta),\qquad \mathsf G(\theta)=e^{\theta\mathsf D(P_1)}\big(\mathsf D(P_1)-\mathsf D(P_0)\big)e^{-\theta\mathsf D(P_1)},\qquad \mathsf Q(0)=1 . \tag{5.4}
+```
+
+The commutator of $\mathsf D(P_1)$ with a letter is a linear combination of letters whose matrix has bounded weighted row and column sums. So conjugation by $e^{\theta\mathsf D(P_1)}$ is, by its exponential series, a linear map of letters with a kernel of the same type; its terms are chains of paths, connected and starting at the letter. Therefore $\mathsf G(\theta)=\sum_\pi\mathsf G_\pi(\theta)$ with even quadratic $\mathsf G_\pi$, every $\pi$ connected and meeting $\mathsf S$,
+and with $x_\pi=\sup_\theta\lVert\mathsf G_\pi(\theta)\rVert_h$ the sum of $x_\pi e^{c'|\pi|}$ over the $\pi$ through a given site is at most $C_Lh^2$. Expand the time ordered exponential and collect the terms by the set $\Pi$ of paths which occur:
+
+```math
+\mathsf Q=\sum_\Pi\mathsf Q_\Pi,\quad \mathsf Q_\Pi=\sum_k\sum_{\{\pi_1,\dots,\pi_k\}=\Pi}\int_{1>\theta_1>\dots>\theta_k>0}\mathsf G_{\pi_1}(\theta_1)\cdots\mathsf G_{\pi_k}(\theta_k)\,d\theta,\quad \lVert\mathsf Q_\Pi\rVert_h\le\sum_k\frac1{k!}\sum_{\{\pi_i\}=\Pi}\prod x_{\pi_i}=\prod_{\pi\in\Pi}(e^{x_\pi}-1). \tag{5.5}
+```
+
+This is the bound with $\varepsilon_{\mathsf Q}(\pi)=e^{x_\pi}-1$. A derivative in the links acts on one of $k$ factors; the factors $k$ are absorbed by $(1+|\Pi|)^{C}$ and by a change of constants, since $\sum_k(1+k)^Cx^k/k!\le C(1+x)^Ce^x$. For the dressed vectors $v=e^{-I}e^{d\Gamma(C)}\Psi_P$ use
+
+```math
+e^{I(W')-I(W'')}\ \big[e^{d\Gamma(C'')}\mathsf Q_{10}e^{-d\Gamma(C'')}\big]\ \big[e^{d\Gamma(C'')}e^{-d\Gamma(C')}\big].
+```
+
+The first bracket is (5.5) with conjugated letters. The second is again of the form (5.4) with $d\Gamma$ in place of $\mathsf D$. The scalar is a product of $1+(e^{\tau_\pi}-1)$ over paths which meet $\mathsf S$. All words in $d\Gamma$ conserve the particle number. At all levels the ranks for capped fields are congruent to $\mathrm{rank}P_+$ modulo four by `prop:ch4-curved`(ii), so (ii) applies and we apply $\mathcal P_4$ to each $\mathsf Q_\Pi$; it does not increase the norm. ∎
+
+**Several regions.** Let $W,V'$ be capped fields and let the links on which they differ fall into classes $\mathsf S_1,\dots,\mathsf S_k$, two links being in one class if a chain of such links, consecutive ones on a common plaquette, joins them. Replace the values of $W$ by those of $V'$ on one class after the other. A plaquette contains links of at most one class. So each plaquette of an intermediate field is a plaquette of $W$ or of $V'$, and all intermediate fields are capped. The order is given by the minima, over each class, of independent uniform
+variables $\omega_e\in[0,1]$, one for each link (*priorities*). Then
+
+```math
+v(V')=\mathsf Q^{(k)}\cdots\mathsf Q^{(1)}v(W). \tag{5.6}
+```
+
+A path of $\mathsf Q^{(i)}$ that reads a link of another class $\mathsf S_{i'}$ sees the old or the new value according to the priorities of both classes. If it reads no link of $\mathsf S_{i'}$, it does not depend on that class.
+
+**Reduction.** Bring a product of the words of (5.6) into the standard form: a sum of products of distinct letters $a_i^\dagger,a_i$, at each coordinate in the order $a_i^\dagger a_i$. This uses $a_i^2=0$ and $a_ia_i^\dagger=1-a_i^\dagger a_i$ at equal coordinates and signs at different coordinates. It costs at most a factor $2$ per letter. For two products of even words with disjoint coordinates the reduction of the product is the product of the reductions. After it each type and coordinate
+occurs once. Together with a word in projected letters $\mathrm{ev}(\psi_i)$, in which each letter also occurs at most once, (5.3) holds with $\kappa_0=2$.
+
+### Lemma 5.3 (change of the column)
+
+Let $S,S':F\to G$ be real matrices which act as the identity on spin, $\delta=S'-S$. With the letters $X_i$ of `eq:ch3-X` on both lattices put $\mathsf L(\mathsf u)=\sum_{k,i}\delta_{ki}X_k^\dagger\,\mathsf u\,X_i$ for a linear map $\mathsf u:\bigwedge F\to\bigwedge G$. Then
+
+```math
+\mathcal C_{S'}=\sum_{n\ge0}\frac1{n!}\mathsf L^n(\mathcal C_S)=\sum_{\mathsf Y}\Big(\prod_{(k,i)\in\mathsf Y}\delta_{ki}\Big)X_{k_n}^\dagger\cdots X_{k_1}^\dagger\ \mathcal C_S\ X_{i_1}\cdots X_{i_n}, \tag{5.7}
+```
+
+a finite sum over the sets $\mathsf Y=\{(k_1,i_1),\dots,(k_n,i_n)\}$ of index pairs.
+
+*Proof.* By definition $\Phi(\mathcal C_{S'}v;\eta)=\Phi(v;S^T\eta+\delta^T\eta)$. By Taylor's formula for polynomials in anticommuting variables this is $\exp\big(\sum_{k,i}\delta_{ki}\eta_k\partial_{\xi_i}\big)\Phi(v;\xi)$ at $\xi=S^T\eta$; the operators $\eta_k\partial_{\xi_i}$ are even and commute. For a vector $v$ the left derivative is $\partial_{\xi_i}\Phi(v;\xi)=\Phi(X_iv;-\xi)$: moving $X_i$ to the right through the $m-1$ other letters of a term of degree $m$ gives $(-1)^{m-1}$. Further $\Phi(X_k^\dagger u;\eta)=\Phi(u;\eta)\eta_k=\eta_k\Phi(u;-\eta)$, from the proof of
+`prop:ch3-map`. So $\eta_k\partial_{\xi_i}\Phi(v;\xi)|_{\xi=S^T\eta}=\eta_k\Phi(\mathcal C_SX_iv;-\eta)=\Phi(X_k^\dagger\mathcal C_SX_iv;\eta)$. For $n=2$, $\eta_{k_1}\partial_{i_1}\eta_{k_2}\partial_{i_2}\Phi(v;\xi)=\eta_{k_1}\eta_{k_2}\Phi(X_{i_1}X_{i_2}v;\xi)$ and $\Phi(X^\dagger_{k_2}X_{k_1}^\dagger u;\eta)=\Phi(u;\eta)\eta_{k_1}\eta_{k_2}=\eta_{k_1}\eta_{k_2}\Phi(u;\eta)$; the general case is the same induction, each new pair giving two signs $(-1)^{n-1}$ that cancel. This is
+$\mathsf L^n$. A pair that occurs twice gives zero, since $X_i^2=0$, and exchanging two pairs changes the sign twice. So the $n!$ orders of a set give equal terms. ∎
+
+Each pair is an even word (one coarse and one fine letter of the same chirality), and it conserves the particle number. The coarse letters stand to the left of the transported word of Lemma 5.1. To write them in the letters $\mathrm{ev}_{U_*}$, apply Lemma 5.1 a second time, on the coarse lattice, with the identity as column and the state $v_s(U_*)$ on both sides. There $A(u,w)=(1+C_s)u+w$ on $\mathrm{ran}P'\oplus\ker P'$, so $\varLambda=1$, $\mathsf G'=C_s$, and all kernels are built from $P'$ and $C_s$, with
+bounded row sums. Signs, validity, multiplicativity and (5.3) are as before, now with $\kappa_0=3$.
+
+---
+
+## 6. The exact form of one step
+
+### 6.1 The integral
+
+Fix $U$ and $U_*\in\mathcal R(U)$. The input density is
+
+```math
+\mathcal A_{s+1}(V)=e^{u_{s+1}-\beta S_{\rm cl,s+1}(V)-S_{\rm loop,s+1}(V)}\ \mathrm{ev}_{V_*}\big[e^{E(V,V_*)}\mathcal P(K)(V,V_*)\big]\,v_{s+1}(V_*)\qquad(V_*\in\mathcal R(V)), \tag{6.1}
+```
+
+and the step is $\mathcal A'(U)=\int dV\sum_\tau p(\tau|V)k_\tau(V,U)\,\mathcal C_{S_V}\mathcal A_{s+1}(V)$, `eq:ch3-step` with the column of the fine field itself, multiplied by the wave factor $e^{z/2}$, and $k_\tau=\prod_bz_\beta^{-1}e^{-\alpha\beta\mathsf s(U_bQ_b^{-1})}$. For $\beta$ in (0.1), $z_\beta\ne0$: $z_\beta$ is a one-dimensional Laplace integral with $|\partial_\beta z_\beta|\le C\beta^{-1}|z_{\mathrm{Re}\beta}|$ on the segment from $\mathrm{Re}\beta$ to $\beta$, so $|z_\beta/z_{\mathrm{Re}\beta}-1|\le C|\mathrm{Im}\beta|/\mathrm{Re}\beta<\frac12$.
+
+The integrand, with $V_*$ transformed together with $V$, is invariant under fine gauge transformations that are $1$ at all roots. By `lem:ch3-tree` we may put the tree links of any slice $\sigma=(\sigma_y)$ equal to $1$. We average over $\sigma$. The *tags* are: the $\sigma_y$, independent and uniform; the priorities $\omega_e$; the choices $\tau$ with law $p(\tau|V)$; and $V_*$ with law $\mathsf P(\cdot|V)$ of Lemma 2.1.
+
+**The reference column.** The column $S_V$ is defined for every $V$ and has finite range. For the reference states we need a capped field. In the slice let $\mathsf u_e=1$ on links inside cells and $\mathsf u_e=(U_*)_b$ on links crossing from the cell of $y$ to that of $y+\hat\mu$. Let $\chi_0$ be smooth, $\chi_0(v)=1$ for $v\le1$, $\chi_0(v)=0$ for $v\geq4$, and $d_0=\eta_L/(20L)$. Put
+
+```math
+W_e=\exp\big\{\chi_0\big(\lVert V_e\mathsf u_e^{-1}-1\rVert^2/d_0^2\big)\log(V_e\mathsf u_e^{-1})\big\}\,\mathsf u_e . \tag{6.2}
+```
+
+Then $W$ is a smooth function of $V$ and $\mathsf u$, $\lVert W_e-\mathsf u_e\rVert\le3d_0$ always, and $W_e=V_e$ if $\lVert V_e\mathsf u_e^{-1}-1\rVert\le d_0$. The plaquettes of $\mathsf u$ are $1$ or plaquettes of $U_*$. So those of $W$ are at most $\eta_{\rm rep}+12d_0$, and $\lVert W(\text{straight path of }b)-U_{*,b}\rVert\le3Ld_0$. If the repair cap is $\eta_{\rm rep}\le\eta_L/3$, $(W,U_*)$ is capped as required in (G), for *all* $V$ and $U$. $W$ is covariant under coarse gauge transformations, and after the average over the slices under the lattice symmetries. We write $\mathcal C_{S_V}$ by (5.7) in terms of $\mathcal C_{S_W}$. A row of $S_V-S_W$ is a sum over the paths of the column that read a link with $V_e\ne W_e$.
+
+In the old text the column of the step itself is built with a repaired field. We do not do this. With $S_V$ the step contains no random choice except $\tau$, and it has finite range. The slices, the repaired fields $U_*,V_*$, $W$ and the priorities occur only in the *representation* of the result. This is needed for Theorem 10.1.
+
+### 6.2 Tests, seeds, and cutoffs before the expansion
+
+Let $\theta:[0,\infty)\to[0,1]$ be smooth, $\theta=1$ on $[0,1]$ and $\theta=0$ on $[2,\infty)$. For a fine plaquette $q$ let $\theta_q=\theta(r_q(V)/\delta t)$. For a coarse link $q$ let $\theta_q=\theta(r(U_qQ_q(V,\tau)^{-1})/\mathsf Wt)$. As $2\delta t=\frac t2$, $\theta_q\ne0$ implies that the plaquette $q$ is good. Each test is assigned to a coarse site near it, and distances to $q$ are distances to this site. *Seeds* are: tests with the factor $1-\theta_q$, and flagged coarse sites. Then
+
+```math
+1=\sum_D\ \prod_{q\in D}(1-\theta_q)\prod_{q\notin D}\theta_q\ , \tag{6.3}
+```
+
+and we add $\mathrm{Bad}(U)$ to $D$ in every term. Radii in coarse units: links within distance $20b$ of $D$ are *frozen*, the other non-tree links are *active*; $X_q=\text{ball}(q,100b)$ is the support of a seed. Fix $D$ and consider the integrand on the support of its product (6.3).
+
+*(a) What is rough is frozen.* Every test $q\notin D$ has $\theta_q\ne0$, so it passes with the thresholds $2\delta t$, $2\mathsf Wt$. By Lemma 4.1 (with $C_1$ increased so that $|\bar a_e|\le\frac14C_1t$) $V_e=e^{a_e}\bar V_e$ with $|a_e|\le C_1t$ for all links further than $\rho_0$ from $D$, in particular for active ones. A random branch of the block map at a site requires a plaquette with $r_p\ge c$ within distance $\rho_0$; this plaquette is in $D$; so all links read by the branch, and by $p(\tau|V)$, are frozen. The same holds for $V_*\neq V$, as $R_0+2\le b$, and for
+$\mathrm{Bad}(V)$: it equals $\mathrm{Bad}_D(V)$, the set of corners of bad plaquettes in $D$. On links further than $2b$ from $D$ one has $V_*=V=W$. We *define* $V_*^D$ to be $V_*$ on links within $2b$ of $D$ and $W$ on the others. On the support considered $V_*^D=V_*$. In general it is capped: near the distance $2b$ all links are frozen and the tests are kept (item (c)), so the two definitions agree there. In the same way let $V^D$ be $V$ within $2b$ of $D$ and $W$ on the other links; on the support $V^D=V$, and $S_{V^D}-S_W$ has only rows near $D$, at most $C_L(1+b)^4$ per seed, with bounded entries.
+
+*(b) The chart.* On active links $dV_e=j(a_e)\,da_e$, $a_e=\bar a_e+gZ_e$. We extend the integration to $a_e\in\mathbb R^3$ and insert the factor $\chi_e=\theta(|a_e|/C_1t)$ for every active link. It is $1$ on the support and excludes the other preimages of the exponential map.
+
+*(c) Protectors.* For a factor $e^{w_\gamma}$ that reads active links let $\pi_\gamma$ be the product of $\theta(|a_e|/C_1t)$ over the active links $e$ it reads and of $\theta(4(r_p/t)-1)$ over the plaquettes $p\notin D$ which contain an active link and have a corner in $X_\gamma$. (So $\pi_\gamma=1$ if all $r_p\le\frac t2$, and $\pi_\gamma\ne0$ implies $r_p\le\frac34t$.) On the support $\pi_\gamma=1$. Hence, *as an identity for all $Z\in\mathbb R^n$*,
+
+```math
+\prod_{q\notin D}\theta_q\prod_e\chi_e\prod_\gamma e^{w_\gamma}=\prod_{q\notin D,\ d(q,D)\le60b}\theta_q\ \prod_{q\notin D,\ d(q,D)>60b}\{1+(\theta_q-1)\}\prod_e\{1+(\chi_e-1)\}\prod_\gamma\{1+\pi_\gamma(e^{w_\gamma}-1)\}. \tag{6.4}
+```
+
+Every bracket on the right is a bounded function on the whole space. This is what makes the expansion and its infinite version (Lemma 1.7) simple: no Hölder inequality and no tilted determinant is needed.
+
+### 6.3 The exponent
+
+The Gaussian measure. Let $\nu_D$ be the normalized, for complex $\beta$ complex, Gaussian measure on the active $Z$ with covariance $y\mathsf C/\beta$, $\mathsf C=\mathsf C^D(U)$ from (4.1) with the active set of $D$. With $\mathsf F\bar a+\mathsf j=-\mathsf e\mathsf j$ and (4.2),
+
+```math
+\tfrac12\lVert\mathsf La+\mathsf f\rVert^2=\tfrac12\lVert\mathsf L\bar a+\mathsf f\rVert^2-g\langle\mathsf e\mathsf j,Z\rangle+\tfrac{g^2}2\langle Z,\mathsf FZ\rangle,\qquad \mathsf F=\mathsf C^{-1}-\sum_{n\ge1}(-\mathsf e)^n\mathsf F .
+```
+
+So, with $n$ active links and $s_\beta=(2\pi/\beta)^{3/2}j(0)$, $\hat\jmath=j/j(0)$,
+
+```math
+e^{-\frac\beta2\lVert\mathsf La+\mathsf f\rVert^2}\prod_e j(a_e)da_e=s_\beta^{\,n}(\det\mathsf C)^{1/2}\,e^{-\frac\beta2\lVert\mathsf L\bar a+\mathsf f\rVert^2}\ e^{\beta g\langle\mathsf e\mathsf j,Z\rangle+\frac1{2}\beta g^2\langle Z,\sum_{n\ge1}(-\mathsf e)^n\mathsf FZ\rangle}\prod_e\hat\jmath(a_e)\ d\nu_D(Z). \tag{6.5}
+```
+
+(The powers of $g$ and $y$ cancel: $g^{3n}(2\pi y/\beta)^{3n/2}=(2\pi/\beta)^{3n/2}$.)
+
+*The extracted scalar.* Let $\mathsf F^\flat$ be the form $\mathsf F$ at $U=1$ with all links active. Its determinant does not depend on the slice: two slices differ by the change of variables $a\mapsto a+d_0u(a)$ with $u=0$ at the roots, which has Jacobian one ($da\,du$ is Lebesgue measure on all links in either slice, and $u$ is determined by the tree links with a triangular matrix with entries $\pm1$), and the form is invariant under it, since $d_1d_0=0$ and $Q_rd_0u=0$. Put
+
+```math
+u'=u_{s+1}-4n_s^4\log z_\beta+(3L^4+1)n_s^4\log s_\beta-\tfrac12\log\det\mathsf F^\flat+\log\varLambda_0(1,1), \tag{6.6}
+```
+
+$\varLambda_0(1,1)$ at the flat pair and $z=0$. There are $4L^4n_s^4-(L^4-1)n_s^4=(3L^4+1)n_s^4$ non-tree links. The logarithms are the branches that are real for real $\beta$. What remains of these constants is a factor $s_\beta^{-1}$ for each frozen link and $\exp\frac12(\log\det\mathsf C+\log\det\mathsf F^\flat)$, which we expand by (4.2), the same formula being used for $\mathsf F^\flat$ in the slice $\sigma$.
+
+*The classical value.* Write $\kappa^D_r=\frac12|(\mathsf L\bar a+\mathsf f)_r|^2$. If $U$ is unflagged within $30b$ of a row $r$, let $\kappa_r^\emptyset(U)$ be the same expression with all links active; $\kappa_r^D=\kappa_r^\emptyset$ if $d(r,D)>40b$. Terms of diameter larger than $b$ are all counted among the $T_X$. The terms of $\mathcal T$ of diameter at most $b$ which read no active link are functions of the frozen links near $D$, since terms that read only tree links vanish. Decompose $D$ into *clusters* $D_1,D_2,\dots$, two seeds being joined if
+$X_q\cap X_{q'}\ne\emptyset$. Now we can state the two remaining hypotheses.
+
+**(C)** For all $U$, with all slices,
+
+```math
+\sum_r\kappa_r^\emptyset(U)1[\text{ball}(r,30b)\cap\mathrm{Bad}(U)=\emptyset]-S_{\rm cl,s}(U)=\sum_Xc_X(U)\,1[X\cap\mathrm{Bad}(U)=\emptyset]+\sum_i\varrho_i(U).
+```
+
+The $c_X$ are gauge invariant, read the links and slices in $X$ only, and $y\sup_x\sum_{X\ni x}e^{(A+3)n(X)}|c_X|\le p\,g$ on unflagged fields, with derivatives up to order $R$. $\varrho_i$ belongs to the $i$-th cluster of $\mathrm{Bad}(U)$ (flagged sites being joined if their balls of radius $100b$ meet) and reads $U$ and the slices only within distance $50b$ of this cluster.
+
+**(E)** For a cluster $D_i$ with $m_i$ seeds put
+
+```math
+\mathcal E_i=\sum_{r:\ d(r,D_i)\le40b}\big(\kappa_r^D-\kappa_r^\emptyset1[\text{ball}(r,30b)\text{ unflagged}]\big)+\{\text{terms of }\mathcal T\text{ without active link near }D_i\}+\sum_{i'}\varrho_{i'}(U),
+```
+
+the last sum over the clusters of $\mathrm{Bad}(U)$ contained in $D_i$. On all real fields for which $\prod_{q\in D_i}(1-\theta_q)\prod_{q\notin D,\,d(q,D_i)\le60b}\theta_q\ne0$ (no condition on $1-\theta_q$ for flagged sites),
+
+```math
+\mathcal E_i\ge c_Lt^2m_i-C_L(1+b)^C(t^3+t\,e^{-c_Lb})\,m_i .
+```
+
+If $U$ has no flagged site within $100b$ of $D_i$, then $\mathcal E_i$, which depends on $U$, the frozen links and the tags only, has $R$ derivatives in $U$ at fixed frozen links and tags, in directions of size $t$, bounded by $C_L[(1+b)m_i]^C$.
+
+By (3.1), (6.5), (C) and the definition of $\mathcal E_i$, on the support of (6.3),
+
+```math
+\mathcal T(U,V)= S_{\rm cl,s}(U)+\sum_i\mathcal E_i+\sum_Xc_X1[\cdot]+\sum_XT_X-g\langle\mathsf e\mathsf j,Z\rangle+\tfrac{g^2}2\langle Z,\mathsf FZ\rangle . \tag{6.7}
+```
+
+*Discussion of (E).* It is an energy bound for a difference. For flagged sites of $U$ the comparison action is masked, so near them $\mathcal E_i$ is essentially the full minimum of $\mathcal T$, and (E) says that a coarse flag, or a failed test, costs energy. For seeds without coarse flag the subtracted term is the classical minimum, and (E) says that a fine field with a failed test has an excess energy above the minimizer. A bound $\mathcal T\ge c_Lt^2m$ without the subtraction would not suffice, because $\sum\kappa_r^\emptyset$ near $D_i$ can be of the order $C_L(1+b)^4t^2$.
+
+### 6.4 The list of labels
+
+All supports are enlarged by $40b$ after projection to the coarse lattice; so they contain everything read by the windows of $\mathsf C$, $\bar a$ near their links. $\mathfrak L$ consists of:
+
+1. seeds $q$, $X_q=\mathrm{ball}(q,100b)$;
+2. tests $\theta_q-1$ and chart factors $\chi_e-1$;
+3. *small scalar factors* $\pi_\gamma(e^{w_\gamma}-1)$, where $w_\gamma$ is: $-\beta T_X$; a chain of the linear or quadratic term in (6.5); $\log\hat\jmath(a_e)$; a term of the determinants (4.2), minus the corresponding term of $\mathsf F^\flat$; $-S_{{\rm loop},X}(V)$; $+S_{{\rm loop},s,X}(U)$; $(u_{g,s}+u_{f,s})S_{{\rm cl},s,X}(U)$; $-\beta c_X(U)$; a slot-free term $E_X(V)$; a path term of $I_s(U_*)-I_{s+1}(W)+\log\varLambda_z-\log\varLambda_0(1,1)$, with its flat value at $z=0$ subtracted; each with its indicator, in which $\mathrm{Bad}(V)$ is replaced by $\mathrm{Bad}_D(V)$;
+4. *slot factors*: $\pi_XE_{X,I}(V)\psi_I$, $|I|>0$ (exactly $e^{E_{X,I}\psi_I}-1$, since $\psi_I^2=0$), and path terms of $D_z$ (again $e^{x\psi^+\psi^-}-1=x\psi^+\psi^-$);
+5. exceptional factors $\kappa=(X,\mathcal F,I)$: $\pi_XK_{X,\mathcal F,I}(V)1[X\cap\mathrm{Bad}_D(V)=\mathcal F]\psi_I$;
+6. paths of the operators $\mathsf Q^{(i)}$ of (5.6), which change the reference field from $W$ to $V_*^D$, and pairs $(k,i)$ of (5.7) with a path of $S_{V^D}-S_W$;
+7. lines.
+
+For a finite set $\mathsf A\subset\mathfrak L$ let $D$ be its set of seeds. $\mathsf A$ is *admissible* if all tests of item 2 are at distance more than $60b$ from $D$; the chart factors and all other labels refer to active links of $D$ where they are defined by active links; the supports of the exceptional factors are disjoint; the paths and pairs of item 6 meet the changed sets determined by $D$; two different slot factors of item 4 or 5 have no common fine letter (otherwise the product is zero, as $\psi_i^2=0$); and the words and lines form a valid set (§5). The weight $w(\mathsf A)=w(\mathsf A;U,U_*)$
+is zero unless $\mathsf A$ is admissible and $X_{\mathsf A}\cap\mathrm{Bad}(U)=D\cap\mathrm{Bad}(U)$, all flagged seeds being flagged. Otherwise
+
+```math
+w(\mathsf A)=\int dV_{\rm fr}\,d(\mathrm{tags})\ \prod_{q\in D}(1-\theta_q)\prod_ie^{-\beta\mathcal E_i}\prod_{e\,\rm frozen}s_\beta^{-1}\ 1\Big[\bigcup_\kappa\mathcal F_\kappa=\mathrm{Bad}_D(V)\Big]\int d\nu_D(Z)\prod_{\substack{q\notin D\\d(q,D)\le60b}}\theta_q\ \Phi_{\mathsf A}(V,Z), \tag{6.8}
+```
+
+where $\Phi_{\mathsf A}\in\mathbb A$ is the product of the factors of items 2–5 and of the value of the valid set of lines on the ordered word (letters $X_i$ of the pairs)·(slot factors)·(product of the $\mathsf Q^{(i)}_{\Pi}$, reduced), with the coarse letters $X_k^\dagger$ of the pairs on the left of the result. (For flagged sites in $D$ the factor $1-\theta_q$ is absent.) If $D=\emptyset$ the outer integral is only over the tags read by $\mathsf A$.
+
+### Lemma 6.1 (multiplicativity)
+
+If $X_{\mathsf A}\cap X_{\mathsf B}=\emptyset$, then $w(\mathsf A\cup\mathsf B)=w(\mathsf A)w(\mathsf B)$, for every complex $\beta$ in (0.1).
+
+*Proof.* Let $D_A,D_B$ be the seeds. Their distance is more than $200b$. So the frozen sets, the clusters $D_i$, the kept tests, the changed sets and the sets $\mathrm{Bad}_D(V)$ of $D_A\cup D_B$ are disjoint unions of those of $D_A$ and $D_B$, and the quantities attached to one of them do not read the other.
+
+A factor of $\mathsf A$ reads links, tags, and entries of $\bar a,\mathsf C,\mathsf e,\mathsf F$ in its support before the enlargement by $40b$; these entries depend on $U$ and on the active set within distance $10b$, that is on $D$ within $30b$. A seed of $D_B$ within $30b$ would have a support that meets $X_{\mathsf A}$. So the factor is the same for $D_A$ and for $D_A\cup D_B$.
+
+Admissibility and the indicator in (6.8) are the conjunction of the conditions for $\mathsf A$ and for $\mathsf B$: a flagged fine site in the support of a $\kappa\in\mathsf A$ is a corner of a plaquette of $D$, whose support meets $X_\kappa$, so it belongs to $D_A$. The same argument gives the condition on $\mathrm{Bad}(U)$. For words and lines see §5. The order of the operators $\mathsf Q^{(i)}$ matters only within one component: operators of different components are even and have no common coordinate, and the
+hybrid field seen by a path of $\mathsf A$ depends only on classes which it reads.
+
+*The integrals.* The integral over frozen links is a product. Given the frozen links, the slices and priorities are independent, $p(\tau|V)$ is a product over sites and links of factors that read only nearby links, and $\mathsf P(\cdot|V)$ is a product over the classes of Lemma 2.1(iii), each lying in the support of one component. The product $\Phi_{\mathsf A}\Phi_{\mathsf B}$ depends on the active variables $Z_{I_A},Z_{I_B}$ with $I_A,I_B$ in the supports. The marginal of $\nu_D$ on $I_A\cup I_B$ is the normalized
+Gaussian with covariance $\frac y\beta\mathsf C[I_A\cup I_B]$. (Both sides are holomorphic in $\mathrm{Re}\beta>0$ and equal for real $\beta$.) $\mathsf C_{ee'}=0$ between $I_A$ and $I_B$, since their distance is larger than $b$. So the density is the product of the two marginals, also for complex $\beta$. The block $\mathsf C[I_A]$ is the same for $D_A$ and for $D_A\cup D_B$. ∎
+
+### Theorem 6.2 (exact first sum, finite lists)
+
+Assume (P), (L), (F), (A), (C), (G) and $y\ge y_0$, $|z|\le c_L$. Replace each of the lists of items 3 and 4 by a finite part, in the integrand (6.4). Then for every $U$ and every $U_*\in\mathcal R(U)$ the truncated integral equals
+
+```math
+e^{\,u'-\mathcal S'(U)}\ \mathrm{ev}_{U_*}\Big[\ \sum_{\substack{\{\Gamma_1,\dots,\Gamma_k\}\\\bigcup\mathcal F(\Gamma_i)=\mathrm{Bad}(U)}}\ \prod_iw(\Gamma_i)\Big]\,v_s(U_*),\qquad \mathcal S'=(\beta+u_{g,s}+u_{f,s})S_{\rm cl,s}+S_{\rm loop,s}, \tag{6.9}
+```
+
+the sum over the families of connected sets of labels with pairwise disjoint supports, $\mathcal F(\Gamma)=\Gamma\cap\mathrm{Bad}(U)$. Every $w(\Gamma)$ is an even element of $\mathbb A$ in which the numbers of $\psi^+$ and $\psi^-$ differ by a multiple of four. If $\mathcal F(\Gamma)=\emptyset$, $w(\Gamma)$ contains the factor $1[X_\Gamma\cap\mathrm{Bad}(U)=\emptyset]$; otherwise the factor $1[X_\Gamma\cap\mathrm{Bad}(U)=\mathcal F(\Gamma)]$. $w(\Gamma)$ reads $U,U_*$ and the auxiliary choices only in $X_\Gamma$.
+
+*Proof.* Insert (6.3) in the integral. For fixed $D$ replace the reference field: by (5.6), $v_{s+1}(V_*)=\mathsf Q^{(k)}\cdots\mathsf Q^{(1)}v_{s+1}(W)$ on the support. Write $\mathcal C_{S_V}$ by (5.7). Apply Lemma 5.1, with the column $S_W$, to the ordered word $X_{i_1}\cdots X_{i_n}\,\mathrm{ev}_{V_*}[e^E\mathcal P(K)]\,\mathsf Q^{(k)}\cdots\mathsf Q^{(1)}$ for each set of pairs, and then treat the coarse letters as described after Lemma 5.3. The product $\mathcal P(K)$ is, by definition, the sum over sets of exceptional labels with disjoint supports whose flags exhaust $\mathrm{Bad}(V)=\mathrm{Bad}_D(V)$. Introduce the charts, (6.5), (6.6), (6.7). The scalar $e^{u'-\mathcal S'(U)}$ is
+common to all $D$: the comparison action $\beta S_{\rm cl,s}(U)$ comes from (6.7), the other terms of $\mathcal S'$ have been added and are compensated by the labels in item 3. Apply (6.4) and multiply out the brackets. These are finitely many factors. The sums over the lines and over the paths of $\mathsf Q$ converge absolutely by (5.3), (5.5). The result is $\sum_{\mathsf A}w(\mathsf A)$ over all $\mathsf A$ with $D\cap\mathrm{Bad}(U)=\mathrm{Bad}(U)$. By Lemma 6.1 and Lemma 1.1 this is the sum over families of connected sets, and
+the condition becomes $\bigcup\mathcal F(\Gamma_i)=\mathrm{Bad}(U)$. The indicator is contained in the definition of $w$; it is automatically satisfied for the components of a set $\mathsf A$ that contains all flagged seeds, because a flagged site in $X_\Gamma$ is a seed whose support meets $X_\Gamma$.
+
+Parity and charge: the words of $E$ and $K$ have these properties by assumption, the words of $\mathsf Q^{(i)}_\Pi$ by Lemma 5.2(ii), those of $D_z$ have one $\psi^+$ and one $\psi^-$, the pairs of (5.7) conserve the particle number, and the lines preserve the charge. Locality was shown in the proof of Lemma 6.1. ∎
+
+### Theorem 6.3 (`ext:ch5-gas`)
+
+Assume in addition (E), $\lVert E\rVert+\lVert K\rVert\le g$ in the norms of level $s+1$ with an exponent $A_{\rm in}\ge1$, $L\ge C(A+4)$, and $|z|\le g$. Then (6.9) holds for the complete, infinite lists, with $\mathcal A'(U)$ on the left side. The sum over the families converges absolutely. The activities of the truncated integrals converge to those of the full one, termwise and in the norms of §7. They are holomorphic in $\beta$, $z$, and in the arrays $E,K$.
+
+*Proof.* On a finite torus the measure (6.8) for given $D$ has finite total variation: the frozen links and tags have a finite measure and $\nu_D$ has a density with finite modulus, $\le(|\beta|/\mathrm{Re}\beta)^{n/2}$ times a probability measure. The number of $D$ is finite. The factors of items 3 and 4 satisfy $\sum_\gamma\sup\lVert\pi_\gamma(e^{w_\gamma}-1)\rVert<\infty$ by the bounds of Theorem 7.4, step 1. So Lemma 1.7 applies for each $D$, and the truncated integrals converge to the full one. By Theorem 7.4 the sums
+over connected sets satisfy the hypothesis of Lemma 1.3 with a majorant that is common to all truncations. So the right side converges, with the same limit. A uniformly convergent sum of holomorphic functions is holomorphic. ∎
+
+### Theorem 6.4 (the density of level $s$)
+
+Under the hypotheses of Theorem 6.3, for $y\ge y_0$,
+
+```math
+\mathcal A'(U)=e^{u'-\mathcal S'(U)}\ \mathrm{ev}_{U_*}\big[e^{E'(U,U_*)}\ \mathcal P(K')(U,U_*)\big]\,v_s(U_*)\qquad\text{for all }U\text{ and all }U_*\in\mathcal R(U), \tag{6.10}
+```
+
+with $E'$, $K'$ given by (1.3)–(1.5) for the activities $w(\Gamma)$. Terms of $E'$ carry the indicator that their support is unflagged, terms $K'_{X,\mathcal F}$ the indicator $X\cap\mathrm{Bad}(U)=\mathcal F$. They are even, have charge divisible by four, commute, and after the average over the tags they are covariant under coarse gauge transformations, translations and signed permutations of the axes. They are holomorphic in $(\beta,z,E,K)$.
+
+*Proof.* Lemma 1.5 with $\mathcal B=\mathrm{Bad}(U)$. Its hypothesis is Theorem 7.4. Symmetry: all laws of the tags are invariant, all constructions (chart, windows, tests, $W$, repair) are covariant, and the assignment of supports uses only distances. Therefore the arrays are covariant, if anchors are assigned covariantly: a term which comes from a single term of $E$ gets the parent of its anchor, the others are divided equally among the sites of their support. ∎
+
+---
+
+## 7. Bounds on the activities
+
+In this section $\Gamma$ is a connected set of labels, $n(\Gamma)=n(X_\Gamma)$.
+
+### Lemma 7.1 (complex coupling)
+
+The modulus of the marginal of $\nu_D$ on a set $I$ of $d_I$ real coordinates is at most $\exp\{9d_I(1+\log y)^{-60}\}$ times the density of the real Gaussian law $\mathbb P$ with covariance $y\mathsf C[I]/\mathrm{Re}\beta$. If $I$ consists of the coordinates in $X_\Gamma$, the factor is at most $e^{n(\Gamma)/8}$ for $y\ge y_0$.
+
+*Proof.* The density is $(\beta/2\pi y)^{d_I/2}(\det\mathsf C[I])^{-1/2}\exp\{-\frac\beta{2y}Z^T\mathsf C[I]^{-1}Z\}$. Its modulus is the real density times $(|\beta|/\mathrm{Re}\beta)^{d_I/2}=\exp\{\frac{d_I}4\log(1+(\mathrm{Im}\beta/\mathrm{Re}\beta)^2)\}$, and $|\mathrm{Im}\beta|/\mathrm{Re}\beta\le6(1+\log y)^{-30}$. Further $d_I\le C_L(1+b)^4n(\Gamma)$ and $b\le C(1+\log y)^2$. ∎
+
+It is essential to take the marginal first. The modulus of the full density would cost a factor exponential in the volume.
+
+### Lemma 7.2 (tails)
+
+Let $\mathsf q$ be a set of labels $\theta_q-1$ and $\chi_e-1$ in $\Gamma$. Then, with $\lVert Z\rVert$ the maximum over the coordinates in $X_\Gamma$,
+
+```math
+\mathbb E\Big[(1+\lVert Z\rVert)^k\prod_{\ell\in\mathsf q}1[\ell\ne0]\Big]\le C_{L,k}(1+b)^{C}n(\Gamma)^{C}\ (C_Le^{-c'S^2})^{|\mathsf q|}.
+```
+
+*Proof.* If $\chi_e\neq1$, then $|a_e|\ge C_1t$, $|\bar a_e|\le\frac14C_1t$, so $|Z_e|\ge\frac34C_1S$. If $\theta_q\ne1$ with $d(q,D)>60b$, then all links within $30b$ of $q$ are active and $U$ is unflagged there. By Proposition 4.4, $|Z_e|>c_LS$ for some $e$ within $\rho_0$ of $q$. Choose such a link for each label; there are at most $C_L$ choices per label, and each link is chosen by at most $C_L$ labels. So at least $|\mathsf q|/C_L$ distinct links have $|Z_e|\ge c_LS$. The covariance is bounded by $4K_0$, so
+$\mathbb E\exp\{c\sum_{e\in q_0}|Z_e|^2\}\le C^{|q_0|}$ for small $c=c(K_0)$, and Chebyshev's inequality bounds the probability for a given set $q_0$ by $C^{|q_0|}e^{-cc_L^2S^2|q_0|}$. Combine this with the moments of $\lVert Z\rVert\le\sum_e|Z_e|$ by the Cauchy–Schwarz inequality. ∎
+
+### Lemma 7.3 (derivatives)
+
+Let $\Gamma$ contain no flagged coarse site, $o\in X_\Gamma$. For $k\le R$ and directions $|\xi_e|\le t'(1+d(o,e))^P$ the derivatives $\partial^kw(\Gamma)$ are bounded by the right side of the estimate for $w(\Gamma)$ in Theorem 7.4, step 2, times $p\,n(\Gamma)^C$, and in addition times $y^{C}$ if $\Gamma$ contains a seed.
+
+*Proof.* On $X_\Gamma$ one has $|\xi_e|\le\lambda t$, $\lambda=2(1+(2b+1)n(\Gamma))^P$. So up to the factor $\lambda^R\leq p\,n(\Gamma)^C$ we may take $|\xi_e|\le t$. The norm $\lVert F\rVert_{(R)}=\sum_{k\le R}\frac1{k!}\sup|\partial^kF|$ is submultiplicative. All factors are smooth in $U$ except the following: the values $K_{X,\mathcal F}$, the indicators in $V$, the law of $\tau$ and of $V_*$. By 6.2(a) the last two and $\mathrm{Bad}_D(V)$ depend on frozen links, which are integration variables that do not move with $U$. The functions $K_{X,\mathcal F}$ may read active links.
+Let $I_K$ be the set of active links read by the exceptional labels of $\Gamma$. For $e\in I_K$ use $V_e$ instead of $Z_e$ as integration variable: $Z_e=g^{-1}(\log(V_e\bar V_e(U)^{-1})-\bar a_e(U))$, on the support of the protector. Hold $V_e$, $e\in I_K$, and $Z_e$, $e\notin I_K$, fixed. The boundary of the chart does not contribute, since $\pi_\kappa$ is smooth and vanishes there. The derivative now acts on:
+
+* the Gaussian density in the variables $Z_I$, as a function of $\mathsf C[I]$ and of $Z_{I_K}(U)$. $\mathsf C[I]^{-1}\le2K_0$, the derivatives of $\mathsf C[I]$ are at most $p\,t\,n(\Gamma)^C$ by Proposition 4.2, and $\partial^kZ_e$ is at most $g^{-1}p\,t\,n(\Gamma)^C\le p\,n(\Gamma)^C$. So the logarithmic derivative $-\frac12\mathrm{tr}\,\mathsf C^{-1}\partial\mathsf C-\frac\beta{2y}\partial(Z^T\mathsf C^{-1}Z)$ and its derivatives are polynomials in $Z$ of degree at most $2$ with coefficients $p\,n(\Gamma)^C$;
+* the Jacobian of $V_e\mapsto Z_e$, similarly;
+* the smooth factors: $\partial^kV_e$ is at most $p\,t(1+|Z|)^C$. Derivatives of $\theta_q$, $\pi_\gamma$, $\chi_e$ in directions of size $t$ are at most $p$, since their arguments are divided by $t$; those of the kernels are bounded by (G), those of the regular coefficients $E_{X,I}$ by the norm (directions of size $pt$ cost $p^R$);
+* $e^{-\beta\mathcal E_i}$ and the seeds: a derivative costs at most $|\beta|[C_L(1+b)n(\Gamma)]^C$ by (E). This gives the powers of $y$.
+
+At most $R$ derivatives occur in all. The Leibniz rule with the submultiplicative norm gives the claim; the polynomial in $Z$ is controlled by Lemma 7.2. ∎
+
+### Theorem 7.4 (activities; `prop:ch5-activities`, first part of `prop:ch5-large`)
+
+Let the hypotheses of Theorem 6.3 hold, $y\ge y_0$. Give $w(\Gamma)$ the norm $\lVert w(\Gamma)\rVert$: the supremum over $U$, $U_*$, with weights $h^{|I|}(1+d_o(I))^P$, and with derivatives up to order $R$ if $\Gamma$ contains no coarse flagged site. Then
+
+```math
+\sup_x\sum_{\substack{\Gamma:\,x\in X_\Gamma\\\text{no seed, no label of item 2}}}e^{(A+1)n(\Gamma)}\lVert w(\Gamma)\rVert\le p\,(g+\lVert E\rVert+|z|),\qquad
+\sup_x\sum_{\substack{\Gamma:\,x\in X_\Gamma\\\text{all others}}}e^{(A+1)n(\Gamma)}\lVert w(\Gamma)\rVert\le C'e^{-c'S^2}. \tag{7.1}
+```
+
+*Proof. Step 1: bounds of the single labels.* We bound the supremum of the factor over all $Z$, all frozen links and tags, with $\lVert\cdot\rVert_{(R)}$, summed over the labels whose support contains a given site, with weight $e^{(A+3)n}$. Consider first labels that do not read a link within $20b$ of $D$.
+
+| label | bound | reason |
+|---|---|---|
+| $-\beta T_X$ | $p\,g$ | (3.2): $3y\,p\,(t^3+te^{-c_Lb})\le p\,g$ |
+| linear, quadratic term of (6.5) | $p\,e^{-c_Lb}\leq p\,g$ | Prop. 4.2(iii); $\lvert Z_e\rvert\le p$ on the protector |
+| $\log\hat\jmath(a_e)$ | $p\,g^2$ | $\hat\jmath(a)=1+O(\lvert a\rvert^2)$ |
+| determinants | $p\,g$ | difference from $U=1$: Prop. 4.2(ii) along $U_\theta$ of Lemma 4.3; chains: $e^{-c_Lb}$ |
+| $S_{\rm loop}$, $(u_g+u_f)S_{\rm cl,s}$ | $p\,g^2$ | (3.2), $\lvert u_g+u_f\rvert\le C_L$ |
+| $-\beta c_X$ | $p\,g$ | (C) |
+| $E_X$, $E_{X,I}\psi_I$ | $p\,\lVert E\rVert$ | norm of $E$, (7.2), (5.3) |
+| $K_{X,\mathcal F,I}\psi_I$ | $p\,\lVert K\rVert$ | value norm, Lemma 7.3 |
+| gluino scalar and $D_z$ paths | $p\,(g+\lvert z\rvert)$ | see below |
+
+*Covers.* Let $X$ be a set of fine sites with $n_{b_{s+1}}(X)=n$. The projection of the balls gives a connected chain of $n$ balls of radius $b_{s+1}/L+1$. Walk along a spanning tree of their intersection graph, at most $2n$ steps, and cut the walk into pieces of $L$ steps. Each piece has diameter at most $C(b+L)$. So the projection, enlarged by $40b$, has
+
+```math
+n(X_\gamma)\le C\,(1+n/L). \tag{7.2}
+```
+
+A path of coarse length $|\pi|$ adds at most $C(1+|\pi|/b)$. The factor $e^{(A+3)Cn/L}\le e^{n/4}$ is paid by a quarter of the weight $e^n$ of the input norm, for $L\ge4C(A+3)$. The constant $e^{C(A+3)}$ of each slot or line is paid by (5.3), first for $L$ large and then for $h$ large. The rest is contained in $p$. Passing from the anchored norm to the hit norm over coarse sites costs $C_L(1+b)^4$ and another quarter of the weight, as in `lem:ch5-anchorhit`: $\sum_oe^{-d(o,o')/4(2b+1)}\le C(1+b)^4$.
+
+*Slots.* A slot factor is decorated as after (5.3): each letter carries the choice open, sender or acceptor, with its line. The support of the decorated label contains its lines. If the given site lies on the line of a letter and not in $X$, sum first over the position of the letter at the cost of a part of $e^{c'|\pi|}$. This multiplies the bound by $C$ times the number of letters, at most $C\,2^{d}$, which is paid by $h$. The moment satisfies $(1+d_{o'}(I'))^P\le2^P(1+d_o(I))^P\prod(1+l_i)^P$.
+
+*Gluino paths.* The value at the flat field for $z=0$ has been subtracted, or is zero for $D_z$. Let $\pi$ be a path that does not wind around the torus. In the axial gauge at a point of $\pi$ all links read on the protector satisfy $|\log|\le p(1+|\pi|)^2t$. By (G) and Cauchy's inequality in $z$ the term is at most $p(g+|z|)(1+|\pi|)^{C}e^{-c'|\pi|}$, summed over $\pi$ through a site. Winding paths have $|\pi|\ge n_s\ge b^2$ and cost at most $C_Le^{-c'|\pi|}\le g\,e^{-c'|\pi|/2}$.
+
+*Labels near $D$.* Determinant terms that read frozen links or see the boundary of the active set number at most $C_L(1+b)^4$ per seed and are bounded by $C_L$, apart from chains, which are small. Gluino terms that read a link near $D$, the paths of $\mathsf Q^{(i)}$ and the pairs of (5.7) are not small, but by (G) their sum over all paths meeting $X_q$ is at most $H=C'(1+b)^{C'}$, with $e^{c'|\pi|}$. They are attachments in the sense of Lemma 1.6. All other labels obey the table also near $D$, because the quoted bounds hold for every active set and every value of the frozen links.
+
+*Step 2: integration.* Fix the labels of $\Gamma$, with $m$ seeds. By (6.8), (E) and Lemma 7.1,
+
+```math
+\lVert w(\Gamma)\rVert\le p\,n(\Gamma)^Cy^{C1[m>0]}e^{n(\Gamma)/8}\ e^{-\mathrm{Re}\beta(c_Lt^2-C_L(1+b)^C(t^3+te^{-c_Lb}))m}\ \big(Cy^{3/2}\big)^{C_L(1+b)^4m}\ \prod_{\ell}\varepsilon(\ell), \tag{7.3}
+```
+
+where $\varepsilon(\ell)$ is the bound of step 1 for the labels of items 3–6 with their lines, and $\varepsilon(\ell)=C_Le^{-c'S^2}$ for item 2 by Lemma 7.2. Here $|s_\beta^{-1}|\le Cy^{3/2}$, there are at most $C_L(1+b)^4$ frozen links per seed, and derivatives are treated by Lemma 7.3. The prefactor $p\,n^C$ occurs once per component, not once per label.
+
+Since $\mathrm{Re}\beta\,t^2\ge\frac12S^2$ and $\mathrm{Re}\beta\,(1+b)^Ct^3\le p\,g$, a seed has the weight
+
+```math
+\exp\{-\tfrac12c_LS^2+C'(1+b)^{C'}(1+\log y)\}\le e^{-c'S^2} \tag{7.4}
+```
+
+by (0.2), even after multiplication by the factor $(1+H)e^H$ of the attachments, by $y^{C}$, and by $(1+b)^4e^{(A+4)n(X_q)}$ from the sum over the position. Decorated seeds satisfy the hypothesis of Lemma 1.6.
+
+*Step 3: summation.* Apply Lemma 1.3(i) with the exponent $A+2$ to the decorated labels. The conditions of admissibility and of matching lines are dropped. $B\le p(g+\lVert E\rVert+\lVert K\rVert+|z|)+C'e^{-c'S^2}$ is small. The factor $p\,n^Ce^{n/8}$ is absorbed in the spare exponent and in $p$. Without seed there is no exceptional label, since $\mathrm{Bad}_D(V)=\emptyset$. This gives the first bound of (7.1). For the second multiply the weights of seeds and of the labels of item 2 by $e^{c'S^2/2}$. The hypothesis of Lemma 1.3 still holds; every
+$\Gamma$ in question contains at least one such label; divide by $e^{c'S^2/2}$. ∎
+
+### Corollary 7.5 (after the second expansion; rest of `prop:ch5-large`)
+
+Under the same hypotheses the arrays of Theorem 6.4 satisfy, in the hit norm with exponent $A$, $R$ derivatives for $E'$ and values for $K'$,
+
+```math
+\lVert E'\rVert\le p\,(g+\lVert E\rVert+|z|),\qquad \lVert K'\rVert\le C'e^{-c'S^2},
+```
+
+and the part of $E'$ made of terms with a seed or a label of item 2 is at most $C'e^{-c'S^2}$. If the regular activities are changed by terms $\rho$ with hit norm at most $c(1+b)^{-4}$, each of which is nonzero only on fields with a flagged site in its support, these terms can be included in $K'$ with the same bound.
+
+*Proof.* $E'$: Lemma 1.3(ii), $4\mathsf vB\le\frac12$ since $(1+b)^4p\,g\to0$; terms with a seed as in step 3. $K'$: in (1.5) the labels are the exceptional polymers $\Gamma_a$, with weights $C'e^{-c'S^2}$ in the hit norm, and $X_c$ with weight $2\lVert E'_{X_c}\rVert$. Multiply the first by $e^{c'S^2/2}$, apply Lemma 1.3(i), divide once. For the last statement note that a term with a flagged site in its support meets the $K'$ which carries this flag; expand $\prod(1+\rho)$ and join the terms to the $K'$ by Lemma 1.1. ∎
+
+### Corollary 7.6 (orders; the size of the scalar)
+
+(i) Let every label of items 3 and 4 have an integer $k_\ell\ge1$ with $\varepsilon(\ell)\le p\,g^{k_\ell}$ in step 1. The sum of all terms of $E'$ with $\sum k_\ell\ge k$ is at most $p\,g^k$, for each fixed $k$. Here a label may first be divided into several, $f=f'+f''$, for instance by a Taylor expansion of $T_X$.
+
+(ii) The sum of all terms of $E'$ which contain a factor $E$ and one more small label, a second $E$, a seed or a tail, is at most $p\,(\lVert E\rVert^2+(g+|z|)\lVert E\rVert)$.
+
+(iii) What remains of the dependence on $E$ is, up to $C'e^{-c'S^2}\lVert E\rVert$, the sum over single terms $f=E_{X,I}\psi_I$ of $\mathcal Tf(U)=\int d\nu(Z)\chi(Z)f(V(U,Z))$, lines included, with $\chi$ even in $Z$ and supported in $|Z_e|\le c_LS$ on the links read by $f$.
+
+(iv) $|u'-u_{s+1}|\le C'(1+\log y)\,n_s^4$.
+
+*Proof.* (i), (ii) Let $\epsilon_*=c\,p_1^{-1}$ with a scale polynomial $p_1$ larger than those in step 1, times $(1+b)^{4}$. Replace $\varepsilon(\ell)$ by $\varepsilon(\ell)(\epsilon_*/g)^{k_\ell}$, for $E$ by $\varepsilon(\ell)\epsilon_*/\lVert E\rVert$, for $z$ by $\varepsilon(\ell)\epsilon_*/|z|$, and multiply seeds and tails by $e^{c'S^2/2}\geq g^{-k}$. The hypothesis of Lemma 1.3 still holds, so the majorant is at most $1$. Every term in question has at least the stated number of multipliers; dividing by them gives $(g/\epsilon_*)^k=p\,g^k$, respectively $p\lVert E\rVert(\lVert E\rVert+g+|z|)$.
+
+(iii) A single label $f$ gives $\int d\nu\,\pi_Xf$. Let $\chi=\prod\theta(2|Z_e|/c_LS)$ over the links within $\rho_0$ of those read by $f$. If $\chi\ne0$, then $\pi_X=1$ by Proposition 4.4 and the choice of $C_1$. So the difference is an integral over $\{\chi\neq1\}$, bounded by Lemma 7.2.
+
+(iv) (6.6): $|\log z_\beta|,|\log s_\beta|\le C(1+\log y)$; $|\log\det\mathsf F^\flat|\le C_Ln_s^4$ by (F), $|\log\varLambda_0(1,1)|\le C_Ln_s^4$ by (G). ∎
+
+---
+
+## 8. Scalars with small support
+
+Let $f=f_X$ be a slot-free term of $E$ with anchor $o$, $n_{b_{s+1}}(X)<L^{1/3}$. Then $\mathrm{diam}X\le(2b_{s+1}+1)L^{1/3}$ in fine units, so $X$ lies within coarse distance $2b$ of the parent $o'$ of $o$, for large $y$. We are in the region of Lemma 4.3. For fine fields $\mathsf u$ on $X$ use $\lVert\mathsf u\rVert=\sup_e|\mathsf u_e|(1+d(o,e))^{-P}$, $P\ge2$, $d$ in fine units.
+
+### Proposition 8.1 (response of the fine field; `ext:ch5-response`)
+
+Write $U=e^{t'\mathsf y}$ in the axial gauge at $o'$, $\lVert\mathsf y\rVert'=\sup_{b'}|\mathsf y_{b'}|(1+d(o',b'))^{-P}\le C$, and let $|Z_e|\le c_LS$. There is a gauge transformation of the fine field, depending on $U$ only, after which $V_e=e^{t\mathsf u_e}$ on $X$ with
+
+```math
+\mathsf u=T\mathsf y+\mathsf e+\tfrac gt\,\mathsf Z,\qquad T\mathsf y=\tfrac{t'}t\mathsf A_0\mathsf y,\qquad \lVert\mathsf e\rVert\le p\,g ,
+```
+
+$\mathsf Z$ linear in $Z$ up to an error at most $p\,t(1+|Z|)^C$. The same holds for the derivatives of order $\le R$ in $\mathsf y$; those of order at least two belong to the error. Moreover
+
+```math
+T\mathsf y=\mathsf c+\mathsf l+\mathsf r,\qquad \lVert\mathsf c\rVert\le\frac{C_j}L\lVert\mathsf y\rVert',\quad\lVert\mathsf l\rVert\le\frac{C_j}{L^2}\lVert\mathsf y\rVert',\quad\lVert\mathsf r\rVert\le\frac{C_j}{L^3}\lVert\mathsf y\rVert' , \tag{8.1}
+```
+
+$\mathsf c$ constant and $\mathsf l$ linear in $x-o$.
+
+*Proof.* By (4.3) the logarithm of the fine field at $Z=0$ is $t'(\mathsf A_0\mathsf y+d_0u)$ up to $p\,t^2$, where $|u|\le p$ on $X$. The gauge transformation $e^{-t'u}$ (with the sign for which it removes $d_0u$) changes the logarithms to $t'\mathsf A_0\mathsf y+O(p\,t^2)$, since commutators are of second order. Divide by $t$. The error is $p\,t\leq p\,g$. The fluctuation $e^{\bar a+gZ}e^{-\bar a}$ adds $g$ times a linear function of $Z$, up to $p\,g\,t(1+|Z|)^C$. Derivatives: Propositions 4.2(ii), 4.5.
+
+Let $\mathsf v=\mathsf A_0\mathsf y$. By (L), with $1+d(o',b')\le(1+d(o',e))(1+d(e,b'))$ and the exponential weight of the rows, $|\nabla^i\mathsf v(x)|\le C_jL^{-1-i}(1+\rho/L)^P\lVert\mathsf y\rVert'$ for $i\le2$, $\rho=|x-o|$. Let $\mathsf c=\mathsf v(o)$, $\mathsf l_\mu(x)=\sum_\nu(\nabla_\nu\mathsf v_\mu)(o)(x-o)_\nu$ and $\mathsf r=\mathsf v-\mathsf c-\mathsf l$. The first two bounds are clear. For $\rho\le L$ telescoping along a lattice path gives $|\mathsf r(x)|\le C\rho^2\sup|\nabla^2\mathsf v|\le C_jL^{-3}(1+\rho)^2$. For $\rho>L$ bound the three
+parts separately:
+
+```math
+|\mathsf r|\le C_j\big\{L^{-1}(2\rho/L)^P+L^{-1}+\rho L^{-2}\big\}\le C_jL^{-3}(1+\rho)^P,
+```
+
+because $P\ge2$, $L^{-1}\le L^{-3}\rho^2$ and $\rho L^{-2}\le L^{-3}\rho^2$. The factor $t'/t\le2$ changes constants. ∎
+
+### Lemma 8.2 (zeros of a short scalar; `lem:ch5-zeros`)
+
+Let $f$ be a $C^5$ gauge invariant function of the links in a box of $\mathbb Z^4$, defined near the identity, with $f(1)=0$ and with Hessian at the identity zero on pairs of affine potentials. Put $\hat f(\mathsf u)=f(e^{t\mathsf u})$. For constant $\mathsf c,\mathsf c_i$, affine $\mathsf l,\mathsf l'$ and arbitrary $\mathsf v$
+
+```math
+\hat f(0)=0,\ \ D\hat f(0)=0,\ \ D^2\hat f(0)[\mathsf c,\mathsf v]=0,\ \ D^2\hat f(0)[\mathsf l,\mathsf l']=0,\ \ D^3\hat f(0)[\mathsf c_1,\mathsf c_2,\mathsf c_3]=0,\ \ D^3\hat f(0)[\mathsf c_1,\mathsf c_2,\mathsf l]=0,\ \ D^4\hat f(0)[\mathsf c_1,\dots,\mathsf c_4]=0 .
+```
+
+*Proof.* The first and fourth are the hypothesis. $D\hat f(0)$ is a linear functional on copies of $\mathfrak{su}(2)$, invariant under simultaneous rotations (constant gauge transformations); its average over rotations is zero, so it vanishes. Differentiate $f(V^\lambda)=f(V)$ in $\lambda$ at $\lambda=0$: $Df(V)[\delta_\lambda V]=0$, where $\delta_\lambda V=\pm d_0\lambda$ at $V=1$. Differentiate in $V$ at $V=1$ in the direction $\mathsf v$. As $Df(1)=0$, we get $D^2\hat f(0)[d_0\lambda,\mathsf v]=0$. A constant field is $d_0\lambda$ with $\lambda$ linear.
+
+Now let $V_\mu(x)=\exp\{t(\sigma\mathsf c_\mu+\sigma^2\mathsf l_\mu(x))\}$ with a small real $\sigma$, and $\lambda(x)=\exp\{\sigma t\sum_\nu\mathsf c_\nu(x-o)_\nu\}$. With $A=\sigma t\sum_\nu\mathsf c_\nu(x-o)_\nu$ the transformed link is $\lambda(x)V_\mu(x)\lambda(x+\hat\mu)^{-1}=e^{A}\,e^{\sigma t\mathsf c_\mu+\sigma^2t\mathsf l_\mu}\,e^{-A-\sigma t\mathsf c_\mu}$. By the Campbell–Hausdorff formula its logarithm is, up to $O(\sigma^3)$,
+
+```math
+\sigma^2t\,\mathsf l_\mu+\tfrac12\big([A,\sigma t\mathsf c_\mu]-[A,\sigma t\mathsf c_\mu]-[\sigma t\mathsf c_\mu,A]\big)=\sigma^2\Big\{t\,\mathsf l_\mu(x)+\tfrac{t^2}2\sum_\nu(x-o)_\nu[\mathsf c_\nu,\mathsf c_\mu]\Big\}=:\sigma^2t\,\mathsf l''_\mu(x),
+```
+
+and $\mathsf l''$ is affine. By invariance and the first four identities $\hat f(\sigma\mathsf c+\sigma^2\mathsf l)=\hat f(\sigma^2\mathsf l''+O(\sigma^3))=\frac{\sigma^4}2D^2\hat f(0)[\mathsf l'',\mathsf l'']+O(\sigma^5)=O(\sigma^5)$. In the Taylor expansion of the left side the coefficient of $\sigma^3$ is $\frac16D^3\hat f(0)[\mathsf c^3]+D^2\hat f(0)[\mathsf c,\mathsf l]$, and the second term is zero. The coefficient of $\sigma^4$ is
+$\frac1{24}D^4\hat f(0)[\mathsf c^4]+\frac12D^3\hat f(0)[\mathsf c,\mathsf c,\mathsf l]+\frac12D^2\hat f(0)[\mathsf l,\mathsf l]$, and the last term is zero. With $\mathsf l=0$ the quartic form vanishes, and then the middle term. Polarize. ∎
+
+### Proposition 8.3 (`prop:ch5-scalar`)
+
+Let $f$ satisfy the hypotheses of Lemma 8.2 (`def:ch5-zeros`(i)). For $\mathcal T$ of Corollary 7.6(iii)
+
+```math
+|\mathcal Tf|_{o'}\le\Big(C_jL^{-5}+C'(1+b)^{C'}S^{-2}+p\,g\Big)|f|_o .
+```
+
+*Proof.* On $X$ the logarithms $t\mathsf u$ are at most $p\,t$. So derivatives in $\mathsf u$ and left derivatives differ by factors $1+O(p\,t)$ and lower derivatives with a factor $p\,t$, and $|D^k\hat f(\theta\mathsf u)[\mathsf v_1,\dots,\mathsf v_k]|\le C_j|f|_o\prod\lVert\mathsf v_i\rVert$, $0\le\theta\le1$, $k\le R$. The fields $e^{\theta t\mathsf u}$ have no flagged site in $X$, because their plaquettes have logarithms $\theta\log V_p+O(p\,t^2)$ and $r_p(V)\le\delta t$ by Proposition 4.4.
+
+Consider the $i$-th derivative in $\mathsf y$ with directions $\lVert\mathsf y_k\rVert'\le1$. Terms in which a derivative acts on the Gaussian law, or a second or higher variation of the fine field occurs, contain a factor $p\,g$ (Propositions 4.2, 8.1). The rest is $\int d\nu\,\chi\,D^i\hat f(\mathsf u)[T\mathsf y_1,\dots,T\mathsf y_i]$. For $i\ge5$ it is at most $C_jL^{-5}|f|_o$. Let $i\le4$. Replace $\mathsf u$ by $T\mathsf y+\frac gt\mathsf Z$, at a cost $p\,g$, and expand in $\frac gt\mathsf Z$ to first order. The term of first order is odd
+in $Z$, the law and $\chi$ are even, so it integrates to zero. The remainder uses at most $i+2\le6\le R$ derivatives and is at most $C_j(g/t)^2\,\mathbb E\lVert\mathsf Z\rVert^2|f|_o\le C'(1+b)^{C'}S^{-2}|f|_o$. The integral of $\chi$ is $1+O(e^{-c'S^2})$. There remains $D^i\hat f(T\mathsf y)[T\mathsf y_1,\dots,T\mathsf y_i]$. Expand it at $0$ to total order four. The remainder has five arguments $T\mathsf y$ or $T\mathsf y_k$ and is at most $C_jL^{-5}|f|_o$. Insert (8.1) in all arguments of the terms of order
+$k\le4$. By Lemma 8.2 the surviving combinations are: order two: $(\mathsf l,\mathsf r)$, $(\mathsf r,\mathsf r)$, at most $L^{-2-3}$; order three: $(\mathsf c,\mathsf c,\mathsf r)$, $(\mathsf c,\mathsf l,\mathsf l)$ or smaller, $L^{-1-1-3}$, $L^{-1-2-2}$; order four: $(\mathsf c,\mathsf c,\mathsf c,\mathsf l)$ or smaller, $L^{-1-1-1-2}$. ∎
+
+The old text has $C'(1+b)^{C'}(t+S^{-2})$; here $t$ is replaced by $p\,g$, which contains a power of $S$. In the use (`thm:ch5-inherited`) the error $\varepsilon$ contains $p\,g$ anyway.
+
+---
+
+## 9. The first density
+
+The bare density is $\prod_pe^{\frac{\beta_{\rm bare}}2\mathrm{Tr}U_p}w(U_p)\,\Psi_{\Pi(U)}$, $w=f*f$ smooth and central with support in $r_p<\frac1{120}$, $w(1)>0$, $\Pi(U)=\frac12(1+\mathrm{sign}H(U))$; it is zero where some $w(U_p)=0$. By `lem:ch5-collar`, $0\le w\le w(1)$ and $\log\frac{w(U_p)}{w(1)}=-\kappa r_p^2+\varrho(r_p^2)$ for small $r_p$, $\kappa\ge0$, $\varrho(0)=\varrho'(0)=0$. (The proof given there is complete and elementary.)
+The reference data at level $N$ are $H_N=\Pi$, $C_N=0$, $I_N=0$, so $v_N(U)=\Psi_{\Pi(U)}$ for capped fields. We take the repair cap at level $N$ smaller than $\frac1{120}$.
+
+### Theorem 9.1 (`ext:ch5-startup`, `prop:ch5-startup`)
+
+Let $\beta_N=\beta_{\rm bare}+2\kappa$ satisfy (0.1) with $y=x_N$, $t=t_N=y^{-1/2}S_N$. Define $S_{\rm cl,N}(U)=\sum_p\frac12r_p^2\,1[X_p\cap\mathrm{Bad}(U)=\emptyset]$, $X_p$ the corners of $p$, and $S_{\rm loop,N}=0$. For every $U$ and $U_*\in\mathcal R(U)$
+
+```math
+\prod_pe^{\frac{\beta_{\rm bare}}2\mathrm{Tr}U_p}w(U_p)\,\Psi_{\Pi(U)}=e^{u_N-\beta_NS_{\rm cl,N}(U)}\ \mathrm{ev}_{U_*}\big[e^{E_N(U)}\mathcal P(K_N)(U,U_*)\big]\,v_N(U_*),\qquad u_N=6n_N^4\big(\beta_{\rm bare}+\log w(1)\big). \tag{9.1}
+```
+
+$E_N$ consists of the terms $\varrho(r_p^2)$ with support $X_p$ and the indicator that $X_p$ is unflagged. It has no slots, $\lVert E_N\rVert\le C't^4$, and each term vanishes at $U=1$ together with its Hessian on *all* directions. Further $\lVert K_N\rVert\le C'e^{-c'S_N^2}$. Both norms are at most $w_N/1000$ for $y\ge y_0$. The arrays are holomorphic in $\beta_N$ and have the symmetries of §6.
+
+*Proof.* $\mathrm{Tr}U_p=2-r_p^2$. If $X_p$ is unflagged, then $r_p\le t$ and the factor of $p$ is $e^{\beta_{\rm bare}}w(1)\,e^{-\frac12\beta_Nr_p^2+\varrho(r_p^2)}$. If $X_p$ contains a flagged site, write the factor as
+
+```math
+e^{\beta_{\rm bare}}w(1)\ \mathsf k_p,\qquad \mathsf k_p=e^{-\frac12\beta_Nr_p^2}\ \frac{w(U_p)}{w(1)}\,e^{\kappa r_p^2},\qquad 0\le\frac{w(U_p)}{w(1)}e^{\kappa r_p^2}\le e^{4\kappa}.
+```
+
+No logarithm of $w$ and no division by it occurs, so the zeros of $w$ are harmless. This gives (9.1) for the scalars, with $\prod\mathsf k_p$ over the plaquettes touching $\mathrm{Bad}(U)$.
+
+*Regular terms.* $r_p^2$ is a smooth function of the links which vanishes to second order at $U_p=1$. Its first derivative in a direction of size $t$ is at most $Cr_pt\le Ct^2$, its derivatives of order $i\ge2$ at most $C_it^i$. A derivative of $\varrho(r_p^2)$ contains either $\varrho'(r_p^2)=O(t^2)$ and one such factor, or at least two such factors. So $|\varrho(r_p^2)|$ and all derivatives up to order $R$ are at most $C_Rt^4$. The support has cover number $1$. $\varrho(r_p^2)=O(r_p^4)$ gives the zeros.
+
+*Gluino state.* On the support of the bare density $U$ is capped, all $r_p<\frac1{120}$, and so is $U_*$. They differ only on $\mathcal N(U)$, within $R_0+1$ of flagged sites. By (5.6), $\Psi_{\Pi(U)}=\mathsf Q^{(k)}\cdots\mathsf Q^{(1)}\Psi_{\Pi(U_*)}$, all intermediate fields are capped, their ranks are congruent to $\mathrm{rank}P_+$ mod $4$ (Theorem `thm:index`), and Lemma 5.2 applies. The kernel of $\Pi$ on capped fields is a sum of exponentially decaying path terms (locality of the overlap operator). To have bounded terms on all fields, also where
+$w$ vanishes, we use the bounded extension of these terms in [change of the reference state](../../n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md) §2; it agrees with the original on the support, and off the support both sides of (9.1) are zero. Turn the ordered words into words in $\mathrm{ev}_{U_*}$ by Lemma 5.1 with the column $S=1$ on one lattice, $P=P'=\Pi(U_*)$, $B=1$. Then $A=1$, $\varLambda=1$, $\mathsf G'=0$, $\mathsf M=P$, $\mathsf E_h=P$, $\mathsf E_p^\dagger=1-P$. The lines are paths of the kernel of $\Pi(U_*)$. (5.3) holds with
+constants depending on $h$ only.
+
+*Components.* Labels are: flagged sites with support of radius $r_1=2(R_0+2)$; the paths of the $\mathsf Q^{(i)}$; lines. A set of labels has the weight $\prod\mathsf k_p\times$(its words and lines), $\prod$ over the plaquettes touching its flagged sites, averaged over the priorities. (1.1) holds as in Lemma 6.1; there is no integration over links. A plaquette or a class of changed links belongs to one component, because the supports of its flagged sites meet. By Lemma 1.1 the density is a sum over families of components whose flags exhaust $\mathrm{Bad}(U)$, times
+$e^{\sum\varrho(r_p^2)}$ over unflagged $X_p$. Each component contains a flag, so this is already of the form (9.1), and $K_{N;X,\mathcal F}$ is the sum of the components with union of supports $X$ and flags $\mathcal F$.
+
+*Size.* Let a component have $m'$ flags. Each is a corner of a bad plaquette, which has four corners; so there are at least $m'/4$ bad plaquettes, and $|e^{-\frac12\beta_Nr_p^2}|\le e^{-\frac12\mathrm{Re}\beta_Nt^2}\le e^{-S_N^2/4}$ for each. All other $\mathsf k_p$ are at most $e^{4\kappa}$. A site lies on $24$ plaquettes. So $\prod|\mathsf k_p|\le\exp\{(-\frac{S_N^2}{16}+96\kappa)m'\}$. By (5.5) and (5.3) the paths and lines are attachments with $H\le C'$, and the changed links number at most $C'm'$. Lemmas 1.6 and 1.3 give the hit norm $C'e^{-c'S_N^2}$ as in
+Theorem 7.4, step 3.
+
+*Comparison with $w_N=x_{N+1}^{-1/2}t_N$.* $t^4/w_N\le2t^3y^{1/2}=2y^{-1}S_N^3\to0$ and $y^{1/2}t^{-1}e^{-c'S_N^2}\to0$. ∎
+
+**Relation to the quoted input.** In the normalization of `ch05.tex` ("at the bare level the classical part is $\sum_p\frac12r_p^2$") the difference between $\beta_N\sum\frac12r_p^2$ and the comparison action on good fields is zero. The terms $y\,t^5$ and $y\,t^3e^{-cb}$ of `prop:ch5-startup` are absent, and no linear term $b_ft\,r_p$ is needed. Three remarks for other normal forms of the first action. (a) With $\mathsf A_p=\frac12(U_p-U_p^\dagger)$ one has the identity $\frac12r_p^2=\frac12|\mathsf A_p|^2+\frac18r_p^4$, so writing the action by the anti-Hermitian part changes it in the
+fourth order. (b) Let $\tilde S$ be another local action whose terms, combined in the same supports, agree with those of $S_{\rm cl,N}$ up to the fourth order in the logarithms. Then $E_N$ gets the additional terms $\beta_N(\tilde S_X-S_{{\rm cl},X})$, of size $p\,y\,t^5$, with zero value and Hessian; $p\,yt^5/w_N\le p\,y^{-1/2}\to0$. (c) If the kernels of $\tilde S$ are cut at distance $b$, the cut costs $p\,y\,t^3e^{-c'b}$ for terms of degree at least three. If quadratic terms are cut, the zeros of the Hessian on affine fields must be checked separately.
+
+The coupling enters (9.1) only through $u_N$ and the factors $e^{-\frac12\beta_Nr_p^2}$. $\mathsf Q$, $\varrho$, $\kappa$ do not depend on it. So holomorphy in $\beta_N$ is clear.
+
+---
+
+## 10. Transport of insertions
+
+There are two maps. The *pull-back* evaluates a coarse insertion on the fine lattice. The *forward transfer* $T_s$ integrates a fine insertion at fixed coarse field. Only the first has finite range.
+
+### Theorem 10.1 (pull-back)
+
+Let the step be `eq:ch3-step` with the column $S_V$, as in §6. For a polynomial $F(U,\chi)$ in the coarse gluino with coefficients bounded measurable in $U$ put
+
+```math
+(\mathsf T^*F)(V,\lambda)=\int dU\sum_\tau p(\tau|V)k_\tau(V,U)\int d\chi\,\mathsf K_{S_V}(\chi,\lambda)\,F(U,\chi),
+```
+
+$\mathsf K$ the normalized Gaussian of `prop:ch3-map`(v). Then: (i) $\mathsf T^*$ is linear, $\mathsf T^*1=1$, and the unnormalized integrals of $F$ against the density of level $s$ and of $\mathsf T^*F$ against that of level $s+1$ agree. (ii) If $F$ reads links and gluinos in a set $Y$ of coarse sites, $\mathsf T^*F$ reads fine links and gluinos within distance $(2j+8)L$ of $\{Ly:y\in Y\}$. (iii) If $F_1,F_2$ are even and the coarse distance of $Y_1,Y_2$ is larger than $4j+16$, then $\mathsf T^*(F_1F_2)=\mathsf T^*F_1\ \mathsf T^*F_2$.
+
+*Proof.* (i) $\int dU\,k_\tau=1$, $\sum_\tau p=1$, $\int d\chi\,\mathsf K=1$ (`prop:ch3-kernel`, `prop:ch3-map`). All functions of the links are bounded and the gluino integrals are finite sums, so Fubini's theorem gives the identity; it is `thm:block`(ii) for the pair of consecutive levels, read as an identity of integrals of polynomials. (ii) $Q_b$, $b=(y,y+\hat\mu)$, reads the cubes $\mathsf D_y,\mathsf D_{y+\hat\mu}$ of side at most $(2j+6)L$ and straight lines of length $L$ between them. A row of $S_V$ with base $y$ reads $\lambda$ and $V$ within distance $jL$ of $Ly$. $\mathsf K$ is a Gaussian of mean $S_V\lambda$ and covariance
+$(1-S_VS_V^T)C^{-1}$, a finite matrix whose entries $(y,y')$ vanish unless the rows overlap. So the integral of a monomial in $\chi$ is a polynomial in entries of these matrices with indices in $Y$. (iii) Given $V$, the choices $\tau$ at different sites and links are independent, and so are the $U_b$ given $V,\tau$. $F_1$ and $F_2$ read disjoint groups of these variables, since the cubes at coarse distance larger than $2j+8$ are disjoint. The Gaussian covariance between $\chi$ on $Y_1$ and on $Y_2$ vanishes. For even factors Wick's rule gives the product. ∎
+
+By iteration the same holds for the map from level $t$ to level $N$, with the ranges added in the units of each level. This is the form in which exact factorization is used for reflection positivity in `ch09.tex` (`eq:ch9-factor`): one step uses at most $4j+16\le b$ coarse units. It is essential there that the column is built with $V$. With a column built from a repaired field, as in `rem:ch3-aux`, the choices on one connected rough region of any size are made together, and (iii) would fail on the fields where such a region reaches both
+supports.
+
+### Definition of the forward transfer
+
+An *insertion* $G$ of level $s+1$ is a triple $(u_G,E_G,K_G)$ of a number, a regular and an exceptional array, with the parity condition below. It acts on densities (6.1) as the derivative
+
+```math
+G\cdot\mathcal A=\partial_\zeta\ e^{u_{s+1}+\zeta u_G-\mathcal S}\,\mathrm{ev}\big[e^{E+\zeta E_G}\mathcal P(K+\zeta K_G)\big]v\Big|_{\zeta=0} . \tag{10.1}
+```
+
+$\zeta$ is a nilpotent parameter, $\zeta^2=0$, commuting for even $G$ and anticommuting for odd $G$, so that $\zeta G$ is even. The parameters $\zeta_1,\dots,\zeta_q$ of several insertions are adjoined to the algebra $\mathbb A$. All results of §§1–7 hold with this larger algebra, since they use only that it is a commutative Banach algebra (even part). Let $u',E',K'$ be the output of Theorem 6.4 for the input perturbed by $\sum\zeta_aG_a$. For a nonempty $I\subset\{1,\dots,q\}$ let $\Gamma_s(I)$ be the coefficient of $\prod_{a\in I}\zeta_a$ in $(u',E',K')$, where a constant contained in $E'$ may be moved to $u'$. Put
+$T_sG=\Gamma_s(\{G\})$.
+
+### Theorem 10.2 (forward transfer; replaces `inp:ch8-transfer`)
+
+Under the hypotheses of Theorem 6.3:
+
+(i) *Exactness.* $T_s$ is linear, $T_s1=1$ for $1=(1,0,0)$, and $\int dV\langle\Omega_+,(\prod_aG_a)\cdot\mathcal A_{s+1}\rangle=\int dU\langle\Omega_+,T_s(\prod_aG_a)\cdot\mathcal A'\rangle$, where $T_s(\prod_aG_a)=\sum_{\{I_1,\dots,I_l\}}\Gamma_s(I_1)\cdots\Gamma_s(I_l)$ is the sum over the partitions of $\{1,\dots,q\}$ (products in the sense of (10.1) with several parameters). In particular normalized expectations are preserved.
+
+(ii) *Composite insertions.* If the input is perturbed by $\sum_I\zeta_I\Gamma_{s+1}(I)$, $\zeta_I=\prod_{a\in I}\zeta_a$, then $\Gamma_s(I)=T_s\Gamma_{s+1}(I)+\mathcal N_s(I)$, where $\mathcal N_s(I)$ is the sum of the terms with at least two factors $\Gamma_{s+1}(I_1),\dots,\Gamma_{s+1}(I_l)$, $I$ the disjoint union of the $I_k$. For one insertion $\mathcal N_s=0$.
+
+(iii) *Size and support.* With the norms of the arrays ($E'$ with $R$ derivatives, $K'$ in value), all with exponent $A$, and for insertions whose supports contain a fixed site, the total weight of $\Gamma_s(I)$, $|I|=q$, is at most $p^{q}\prod_a\lVert G_a\rVert$. The terms of $T_sG$ with support not contained in the $r$-neighbourhood of the projected support $X_G$ sum to at most $p\,e^{-A'r/(2b+1)}\lVert G\rVert$, for each $A'<A$ of the prescribed list.
+
+(iv) *Separated insertions.* Let the projected supports of $G_1$, $G_2$ have distance $d$. Then
+
+```math
+T_s(G_1G_2)=T_sG_1\ T_sG_2+\Gamma_s(\{1,2\}),\qquad \lVert\Gamma_s(\{1,2\})\rVert\le p\,e^{-A'd/(2b+1)}\lVert G_1\rVert\lVert G_2\rVert .
+```
+
+*Proof.* (i) The input $\mathcal A_{s+1}$ with arrays $u_{s+1}+\sum\zeta_au_{G_a}$, etc., is mapped by one step to $e^{u'-\mathcal S'}\mathrm{ev}[e^{E'}\mathcal P(K')]v_s$ with the perturbed output, by Theorem 6.4. The functional $\int\langle\Omega_+,\cdot\rangle$ is preserved for every value of the parameters, `thm:block`(i). Compare the coefficients of $\zeta_1\cdots\zeta_q$. A factor $\exp(\sum_I\zeta_I\Gamma(I))$ and the corresponding expansion of $\mathcal P$ give the sum over partitions, because $\zeta_a^2=0$. Linearity: the coefficient of $\zeta$ is linear in $G$, as a second factor of $G$ has $\zeta^2=0$. For $G=1$
+only $u_{s+1}$ is changed to $u_{s+1}+\zeta$, and $u'=u_{s+1}+\dots$ by (6.6). (ii) is the same expansion in the perturbation $\sum\zeta_I\Gamma_{s+1}(I)$.
+
+(iii) In the expansions of §6 and Lemma 1.5 replace the weight $\varepsilon(\ell)$ of a label of $G_a$ by $\epsilon_*\varepsilon(\ell)/\lVert G_a\rVert$ with $\epsilon_*=p_1^{-1}$ as in Corollary 7.6. The hypothesis of Lemma 1.3 holds, and the majorant is at most one. The coefficient of $\prod_{a\in I}\zeta_a$ contains a label of each $G_a$. Undo the replacement. The derivatives and moments cost $p$, once. For the support: a term of $T_sG$ is made of a connected set of labels, one of which is a label of $G$. If its support contains a point at distance $r$ from $X_G$, then
+$n(X)\ge r/(2b+1)$; use the spare exponent $A-A'$ of the weight.
+
+(iv) In $\Gamma_s(\{1,2\})$ each term contains a label of $G_1$ and one of $G_2$ and has connected support, so $n(X)\ge d/(2b+1)$. ∎
+
+**Bare words.** An observable of the bare lattice is a word $\hat O$ in the letters $Y_i=a_i+(\mathcal Ja^\dagger)_i$ in front of the vector, not a word in the letters $\mathrm{ev}(\psi)$. The $Y_i$ anticommute, since $\{Y_i,Y_k\}=\mathcal J_{ki}+\mathcal J_{ik}=0$. For such insertions use a third list of labels: even (or, with $\zeta$, evenly completed) words in $Y$, always on the left of all other operators. Lemma 5.1 covers ordered words of arbitrary letters. The lines from the letters of $\hat O$ use the kernels $\mathsf M,1-\mathsf M,\mathsf E_p,\mathsf E_h$ without the projections; they have the same bounds. If two bare words are joined, or a bare word
+has been transported once, the result consists of words in $\mathrm{ev}(\psi)$. So the third list occurs only in the first step.
+
+### 10.3 Why finite range fails for $T_s$
+
+Take a real field $\phi_x$, $x\in\mathbb Z/n$, with action $\frac12\sum_x\{(\phi_x-\phi_{x+1})^2+m^2\phi_x^2\}$, $m>0$, and the block map $\Phi_y=\phi_{Ly}+$ independent Gaussian noise with density $\propto e^{-\frac\alpha2\zeta^2}$. The conditional law of $\phi$ given $\Phi$ is Gaussian with precision matrix $\mathsf B=-\Delta+m^2+\alpha\,1_{L\mathbb Z}$ and mean $\alpha\,\mathsf B^{-1}(\sum_y\Phi_y\delta_{Ly})$. $\mathsf B$ is an irreducible positive definite matrix with nonpositive off-diagonal entries, so all entries of $\mathsf B^{-1}=\int_0^\infty e^{-\tau\mathsf B}d\tau$ are strictly positive. Hence
+
+```math
+T(\phi_0)=\alpha\sum_y(\mathsf B^{-1})_{0,Ly}\,\Phi_y\quad\text{with all coefficients}>0,\qquad T(\phi_0\phi_x)-T(\phi_0)\,T(\phi_x)=(\mathsf B^{-1})_{0x}>0\ \text{for all }x .
+```
+
+The support of a one-site insertion becomes the whole lattice, and distant insertions do not factorize exactly. Both effects are exponentially small. In the gauge model the leading order has the same structure, with $\mathsf F^{-1}$ in place of $\mathsf B^{-1}$. So a statement with a fixed range and exact factorization cannot be derived from the properties of the block map, and we do not claim it.
+
+**What the later text uses.** `ch08.tex` uses the identity `eq:ch8-exact`, linearity, $T_s1=1$, the possibility of following products as insertions of their own, and bounds for the joining terms. These are (i)–(iv). Wherever a sentence says "supports are enlarged by a fixed number of sites" it has to be read with the exponential weight of (iii), and "factorizes" with the error in (iv). For $d\ge b^2$ the error is $e^{-cb}$, smaller than any power of $g$. The contraction rates for insertions of given weight (`thm:ch8-linear`) are *not* proved here; the bounds in (iii) contain $p$.
+
+---
+
+## 11. Where the citations of the older text are treated
+
+| place in `ch05.tex`, `ch08.tex` | quoted | what is used | here |
+|---|---|---|---|
+| `ext:ch5-energy` | Lemma 10.3, Cor. 10.4 | lower bound of the exponent near seeds | hypothesis (E); not proved here |
+| `ext:ch5-cov` | Lemmas 10.5, 10.6, 10.8, Prop. 10.7 | windows, guards, variations of the fine field | Props. 4.2, 4.4, 4.5 |
+| `ext:ch5-kernels` | comparison with §119.2 | nothing | – |
+| `ext:ch5-gas` | Lemma 11.1, (11.9) | exact families with flags, infinite lists | Theorems 6.2–6.4 |
+| `prop:ch5-tree` | Lemma 12.1, (12.14) (comparison) | tree bound of the logarithm | Lemmas 1.2–1.4 |
+| `prop:ch5-activities`, `prop:ch5-large` | §§11–12 | hit bounds of the activities | Theorem 7.4, Cors. 7.5, 7.6 |
+| `ext:ch5-lowgauge` | (14.3), (14.4), Lemma 14.1, (15.2)–(15.6) | first two orders of the gauge field | not here (companion file `loop.md`); its classical part is hypothesis (C) |
+| `thm:ch5-inherited`, scalar case | Lemma 13.1 | five powers of $L^{-1}$ | Prop. 8.3 |
+| `ext:ch5-response` | (13.6)–(13.11) | $T\mathsf y=\mathsf c+\mathsf l+\mathsf r$ | Prop. 8.1 |
+| `lem:ch5-zeros` | (13.12) | Taylor zeros | Lemma 8.2 |
+| `ext:ch5-startup` | Lemma 16.1, (16.2)–(16.5) | form of the first density | Theorem 9.1 |
+| `inp:ch8-transfer` | Prop. 118.6, Lemma 118.7, §§126–128 | exact transport, supports, products | Theorems 10.1 (also for `eq:ch9-factor` of `ch09.tex`), 10.2 |
+
+The low orders `prop:ch5-generated`, the contraction of terms with two open slots, and the readings are not among these citations and are not treated here.
+
+## 12. Numerical tests
+
+The following identities were tested on small random examples, with errors at the level of rounding: the first sum with component-dependent weights, the logarithm and the restoration formula (1.5) with flags on six sites, order by order; completing the square with the windowed covariance for complex $\beta$, and (4.2) for the determinants; the independence of $\det\mathsf F^\flat$ of the slice (two dimensions, $L=3$); $\mathcal C_S(\bigwedge B)\Psi_P=\varLambda\bigwedge(1+\mathsf G')\Psi_{P'}$ and the rule (5.2) for random ordered words of six letters ($\dim F=8$, $\dim G=4$); the rotation of Lemma 5.2 between
+projections of ranks $4$ and $8$ with vanishing overlap, also after $\mathcal P_4$; the change of the column (5.7), summed to the end; the formula for $\mathsf l''$ in Lemma 8.2 and $\frac12r^2=\frac12|\mathsf A|^2+\frac18r^4$. Such tests support the algebra. They do not test the estimates.
