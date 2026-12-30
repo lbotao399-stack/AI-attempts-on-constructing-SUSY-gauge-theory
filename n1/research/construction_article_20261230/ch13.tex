@@ -272,7 +272,7 @@ Let $I'=[C_1,R_*]\subset I$ and let $(N_j)$ be a suitable fixed sequence of cuto
 So $e_i\to0$ in $L^1(I')$. A subsequence tends to zero almost everywhere. By Lemma~\ref{lem:ch13-int}(a) and Fatou's lemma the lower limit of the deficits along it is finite for almost every $\delta$. For such $\delta$ pass to a subsequence with bounded deficits. Along it the limits of Theorem~\ref{thm:volume} exist, and $m_i\to m$, $a_i\to a>0$, since these are quotients of values of the functional on fixed words. So $e=\lim e_i=0$.
 
 (b) The sequence $(N_j)$ does not depend on the coupling. Fix it and then the periods of (a). The exceptional sets of the construction are null sets for every prescribed sequence of periods. Every later choice, including the depths at which the index $J_s$ of the common schedule increases, only selects a subsequence. For fixed period the value $e_i$ does not depend on the subsequence of cutoffs, by (\ref{eq:ch13-trace}). So $e=0$ remains true.
-For one field of $\mathfrak M$ the numbers $c_\alpha$ are zero by charge or parity except for those proportional to $m$. For general fields approximate them by products of lower fields, whose total flux is zero by Proposition~\ref{prop:ch13-infinity} below.
+For one field of $\mathfrak M$ the numbers $c_\alpha$ are zero by charge or parity except for those proportional to $m$ (here $r\ne0$ of Input~\ref{in:ch12-anomaly} is used). For general fields approximate them by products of lower fields, whose total flux is zero by Proposition~\ref{prop:ch13-infinity} below.
 \end{proof}
 
 \begin{remark}\label{rem:ch13-limits}
@@ -366,6 +366,8 @@ All statements hold for the charges of $\bar J$ in the same way.
 \end{theorem}
 \src{\raggedright (a) \note{forward_cone_dec26}, Theorem 3, and \note{closed_adjoint_domains_dec26}; (b) \note{schedule_operators_dec26}, Theorem 4; (c) \note{charge_limits_dec26}; (d) \note{norm_charges_dec26} (AI review only). (a), (b), (d) are proved here from the results above and Theorem~\ref{thm:operators}; (c) up to one quoted estimate.\par}
 
+Part (a) uses no rotation. Parts (b)--(d) use Theorems~\ref{thm:rotations} and \ref{thm:operators}(c). In the logical order they come after Chapter~\ref{ch:minkowski}, and so do parts (c) and (d) of Theorem~\ref{thm:algebra}.
+
 \begin{proof}
 \emph{(a)} By Proposition~\ref{prop:ch13-infinity} Lemma~\ref{lem:ch13-cone} applies to all words. $\cD_0$ is dense and invariant under $\ee^{-tH}$ and lies in every $D(H^k)$. So it is a core for each power of $H$. By (\ref{eq:ch13-pos}) and the cone, $\norm{Q_\alpha\Psi}^2+\norm{Q_\alpha^\dagger\Psi}^2\le2a\norm{H^{1/2}\Psi}^2$. By the adjoint relation both operators are closable. Denote their closures by
 $Q_\alpha,Q^\dagger_\alpha$. Then $D(H^{1/2})$ is in both domains and $Q_\alpha^\dagger\subset Q_\alpha^*$.
@@ -434,8 +436,8 @@ Let $e=0$ and normalize the current by $a=2$.
 (b) The flux around the empty word is zero, so $Q_\alpha\Omega=Q_\alpha^*\Omega=0$. If all charges annihilate $\Psi$, then for $\Psi'\in\cD_0$ the last identity of (a) gives $\ip{(H+\mathbf P\cdot\sigma)_{\alpha\beta}\Psi'}{\Psi}=0$. The trace gives $H\Psi=0$, and then $\mathbf P\Psi=0$. The converse is (\ref{eq:ch13-dom}). If both $Q_\alpha$ were zero, $H=0$ by the trace of (a), and all correlations would be constant. But the two-point
 functions are singular at short distance.
 
-(c) By Theorem~\ref{thm:rotations} correlations are $\Spin(4)$-covariant. The commutator of a rotation with the flux of $J_\alpha$ is the flux of a conserved current of dimension $\frac72$ with one more index pair. By Theorem~\ref{thm:current}(b) it is a combination of the $J_\beta$. For the quarter turns, which are symmetries of the lattice, the matrix is that of a plus spinor. The representation $D$ of $\Spin(4)$ on the two-dimensional span of the $\mathsf Q_\alpha$ is continuous and agrees
-with the spinor representation on the lattice group, which acts irreducibly; so it is the spinor representation. The passage to real time is the one of Theorem~\ref{thm:rotations}: rotations of space act on classes by $U$, and rotations in the planes $(k,4)$ are the analytic continuation of boosts.
+(c) By Theorem~\ref{thm:rotations} correlations are $\Spin(4)$-covariant. The commutator of a rotation with the flux of $J_\alpha$ is the flux of a conserved current of dimension $\frac72$ with one more index pair. By \note{physical_current_line_dec26} (see the proof of Theorem~\ref{thm:current}(b)) it is a combination of the $J_\beta$. For the quarter turns, which are symmetries of the lattice, the matrix is that of a plus spinor. The representation $D$ of $\Spin(4)$ on the two-dimensional span of the $\mathsf Q_\alpha$ is continuous and agrees
+with the spinor representation on the lattice group, which acts irreducibly; so it is the spinor representation. The passage to real time is the one of Theorem~\ref{thm:hilbert}: rotations of space act on classes by $U$, and rotations in the planes $(k,4)$ are the analytic continuation of boosts.
 
 (d) The invariance is Proposition~\ref{prop:ch13-flux} and Theorem~\ref{thm:charges}(b). The relations on fields of all dimensions follow from those on $\mathfrak M$, since the fluxes are derivations and words of $\mathfrak M$ approximate all local fields beside other words. The last statement follows from (b).
 \end{proof}

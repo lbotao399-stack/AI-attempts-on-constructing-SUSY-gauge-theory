@@ -21,7 +21,7 @@ Parity $b\in\{0,1\}$ means bosonic or fermionic. The derivative acts by $\overli
 \begin{enumerate}[label=(S\arabic*)]
 \item\label{it:ch10-S1} $\omega$ is invariant under all translations of $\R^4$ and under $\Gamma$.
 \item\label{it:ch10-S2} $\omega$ is reflection positive for each hyperplane $x_\mu=\mathrm{const}$. $\Theta_\mu$ is the reflection at $x_\mu=0$. It is antilinear and reverses the order of the factors. (With one index $\Theta$ is a reflection, with two indices the stress tensor.)
-\item\label{it:ch10-S3} For fields $O_i$ of dimension $w_i$ at different points $x_i$, all in the current multiplet defined below, with $r=\min(1,\min_{i\ne j}\abs{x_i-x_j})$ and each $\varepsilon>0$
+\item\label{it:ch10-S3} For fields $O_i$ of dimension $w_i$ at different points $x_i$, all in the current multiplet defined below, with $r=\min(1,\min_{i\ne j}\abs{x_i-x_j})$ and each $\varepsilon>0$ (Input~\ref{in:ch13-smooth}; the proof of Theorem~\ref{thm:stress} does not use this)
 \begin{equation}\label{eq:ch10-growth}
 \bigl|\partial^\beta\omega(O_1(x_1)\cdots O_n(x_n))\bigr|\le C_{\varepsilon,\beta}\,r^{-\sum_iw_i-\abs\beta-\varepsilon}.
 \end{equation}
@@ -32,7 +32,7 @@ Parity $b\in\{0,1\}$ means bosonic or fermionic. The derivative acts by $\overli
 
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[>=Latex,every node/.style={draw,rounded corners=2pt,align=center,font=\small,inner sep=4pt},node distance=6mm and 9mm]
+\begin{tikzpicture}[>=Latex,every node/.style={draw,rounded corners=2pt,align=center,font=\small,inner sep=4pt},node distance=12mm and 9mm]
 \node (a) {lattice symmetries\\translations, positivity};
 \node[right=of a] (b) {current $J$ conserved\\(Theorem~\ref{thm:current})};
 \node[right=of b] (c) {stress tensor\\(Theorem~\ref{thm:stress})};
@@ -40,13 +40,13 @@ Parity $b\in\{0,1\}$ means bosonic or fermionic. The derivative acts by $\overli
 \node[right=of d] (e2) {charges have no flux\\at infinity; $H\ge\abs{\mathbf P}$};
 \node[right=of e2] (f) {rotations\\(Theorem~\ref{thm:rotations})};
 \node[right=of f] (g) {Minkowski\\(Ch.~\ref{ch:minkowski})};
-\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (b)--(e2);\draw[->] (a)--(d);\draw[->] (d)--(e2);\draw[->] (e2)--(f);\draw[->] (c)--(f);\draw[->] (f)--(g);
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (b)--(e2);\draw[->] (a)--(d);\draw[->] (b)--(d);\draw[->] (c.south west)--(d.north east);\draw[->] (d)--(e2);\draw[->] (e2)--(f);\draw[->] (c)--(f);\draw[->] (f)--(g);
 \end{tikzpicture}
-\caption{Order of the arguments. No arrow leads back from rotations.}\label{fig:ch10-order}
+\caption{Order of the arguments. No arrow leads back from rotations. Part \ref{it:ch10-d} of Theorem~\ref{thm:stress} assumes $e=0$ and is not used for it.}\label{fig:ch10-order}
 \end{figure}
 
 \paragraph{Why there is no circle.}\label{par:ch10-circle}
-It is tempting to say ``the stress tensor is a tensor'' and to use this to construct it. That would assume rotations. In the construction below $\Theta_{\mu\nu}$ is only known to transform as a tensor under the finite group $\Gamma$. The representation theory that is used is that of $\Gamma$, and the numbers that remain open are fixed by the flux condition. A second possible circle is the following. The proof of Theorem~\ref{thm:rotations} uses that energy and momentum satisfy $H\ge\abs{\mathbf P}$. Usually one derives this from Lorentz invariance. Here it comes from the supersymmetry algebra (Lemma~\ref{lem:ch10-cone}), whose input is the vanishing of the \emph{supercharge} flux at infinity (Theorem~\ref{thm:charges}). That vanishing is proved with reflection positivity, translations and $\Gamma$ only. So the logical order is that of Figure~\ref{fig:ch10-order}, although Theorems~\ref{thm:current}, \ref{thm:energyzero} and \ref{thm:charges} are presented in later chapters.
+It is tempting to say ``the stress tensor is a tensor'' and to use this to construct it. That would assume rotations. In the construction below $\Theta_{\mu\nu}$ is only known to transform as a tensor under the finite group $\Gamma$. The representation theory that is used is that of $\Gamma$, and the numbers that remain open are fixed by the flux condition. A second possible circle is the following. The proof of Theorem~\ref{thm:rotations} uses that energy and momentum satisfy $H\ge\abs{\mathbf P}$. Usually one derives this from Lorentz invariance. Here it comes from the supersymmetry algebra (Lemma~\ref{lem:ch10-cone}), whose input is the vanishing of the \emph{supercharge} flux at infinity (Proposition~\ref{prop:ch13-infinity}). That vanishing is proved with reflection positivity, translations and $\Gamma$ only. So the logical order is that of Figure~\ref{fig:ch10-order}, although Theorems~\ref{thm:current}, \ref{thm:energyzero} and Proposition~\ref{prop:ch13-infinity} are presented in later chapters.
 
 \begin{remark}[A different order in the November manuscript]\label{rem:ch10-nov}
 For pure gauge theory the November manuscript finds the stress tensor by counting: the symmetric tensors of dimension at most four with the lattice symmetry, minus the conditions of conservation, leave one line \nov{Corollary 31.1}. For a theory with matter it does the same with several candidates \nov{\S\S131--132}. Rotations then follow without supersymmetry, by comparing the four possible time axes \nov{Theorem 36.1, \S\S36--41 and 133}. Those theorems are stated for hierarchies of bosonic fields, with specific matter content. We do not know a written version for the theory with an adjoint gluino, so we do not use them. The notes use the supercurrent instead. The price is the hypothesis $e=0$.
@@ -161,7 +161,7 @@ Let $\omega$ be the functional of Theorem~\ref{thm:volume}. There is a centred f
 \end{theorem}
 \src{written proofs in \note{supercharge_algebra_dec25} Theorems 2, 5 (construction, multiplet $\mathfrak M$), \note{schedule_older_fields_dec26} \S5 (transfer to the common schedule), \note{schedule_symmetry_dec26} Theorem 1, Lemma 1, \S8 (all dimensions), \note{joint_stress_freedom_dec27} (uniqueness); AI review only. The proof below gives the main steps; the part of \ref{it:ch10-a} on independence of $f$, \ref{it:ch10-b} from the density statement, and the reduction in Step 5 are complete.}
 
-The normalization is the one a physicist expects: by \eqref{eq:ch10-translation} the flux of $\Theta_{\mu\nu}$ out of a small ball around $O(y)$ is $\partial O/\partial y_\nu$ with coefficient one. No constant is adjustable. The tensor in the notes is first built for a functional with a fixed block ratio and then transferred to the common schedule by a linear isomorphism of the lowest fields. We suppress this transfer in the notation.
+The normalization is the one a physicist expects: by \eqref{eq:ch10-translation} the flux of $\Theta_{\mu\nu}$ into a small ball around $O(y)$, that is $\Theta_{\mu\nu}(\partial_\mu f)O(y)$, is $\partial O/\partial y_\nu$ with coefficient one. No constant is adjustable. The tensor in the notes is first built for a functional with a fixed block ratio and then transferred to the common schedule by a linear isomorphism of the lowest fields. We suppress this transfer in the notation.
 
 \begin{remark}[Covariance in \ref{it:ch10-d} is needed]\label{rem:ch10-cov}
 The tensor $\Theta_{\mu\nu}+\delta_{\nu1}(\delta_{\mu1}\partial_2-\delta_{\mu2}\partial_1)R_3$ is conserved and has the same flux, but is not of the form in \ref{it:ch10-d}. This gap in \note{supercharge_algebra_dec25} was found and closed in \note{stress_generators_dec26}, Lemma 1.
@@ -186,7 +186,7 @@ So conservation gives translations, and conservation \emph{together with symmetr
 \[
 \bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}=\sum_\nu t^\nu_{\alpha\dot\alpha}T_{\mu\nu},\qquad t^\nu=\gamma_\nu C^{-1}\ \text{(chiral block)}.
 \]
-The four $2\times2$ matrices $t^\nu$ are a basis, so $T_{\mu\nu}$ is well defined. It is conserved in $\mu$, because $J$ is. Its flux around $E$ is the difference of two nested double fluxes, so it is the anticommutator $\mathsf D_{\alpha\dot\alpha}=\{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha}\}$. On the six bilinears $\mathsf D_{\alpha\dot\alpha}=a\,t^\nu_{\alpha\dot\alpha}\partial_\nu$ with a number $a>0$ (Theorem~\ref{thm:algebra}). All constructions are covariant under $\Gamma$.
+The four $2\times2$ matrices $t^\nu$ are a basis, so $T_{\mu\nu}$ is well defined. It is conserved in $\mu$, because $J$ is. Its flux around $E$ is the difference of two nested double fluxes, so it is the anticommutator $\mathsf D_{\alpha\dot\alpha}=\{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha}\}$. On the six bilinears $\mathsf D_{\alpha\dot\alpha}=a\,t^\nu_{\alpha\dot\alpha}\partial_\nu$ with a number $a>0$ (Theorem~\ref{thm:current}(c)). All constructions are covariant under $\Gamma$.
 
 \emph{Step 2: the symmetric part.} The antisymmetric part of $T_{\mu\nu}$ is a $\Gamma$-covariant map from two-forms to $\mathcal Q_4$. A character count shows that the space of such maps has dimension two. We recall the count. $\mathcal Q_4$ has dimension $6+24+85-40=75$ (bilinears, their derivatives, fields of dimension four, relations). The multiplicity of the two-form representation is an average over the $192$ elements, and its nonzero contributions are
 \begin{equation}\label{eq:ch10-count}
@@ -254,7 +254,7 @@ For an axis direction $a\in\{\pm\hat e_1,\dots,\pm\hat e_4\}$ let $\cH^a$ be the
 Let $e=0$. Then $H_a\ge\abs{\mathbf P_a}$ on the closed span of the words of $\mathfrak M$.
 \end{lemma}
 \begin{proof}
-By $\Gamma$ take $a=\hat e_4$. By Theorem~\ref{thm:charges} the total fluxes of the supercurrents vanish, $\omega(\mathsf q_\alpha F)=\omega(\bar{\mathsf q}_{\dot\alpha}F)=0$. Applied to $F=(\Theta E)E'$ this says that $Q_\alpha[E]=[\mathsf q_\alpha E]$ is a well-defined operator on the span $\cD$ of the classes, with an adjoint of the same form, and
+By $\Gamma$ take $a=\hat e_4$. By Proposition~\ref{prop:ch13-infinity} the total fluxes of the supercurrents vanish, $\omega(\mathsf q_\alpha F)=\omega(\bar{\mathsf q}_{\dot\alpha}F)=0$. Applied to $F=(\Theta E)E'$ this says that $Q_\alpha[E]=[\mathsf q_\alpha E]$ is a well-defined operator on the span $\cD$ of the classes, with an adjoint of the same form, and
 \[
 \{Q_\alpha,Q_\beta^*\}=a\,(H+\mathbf P\cdot\sigma)_{\alpha\beta}\quad\text{on }\cD .
 \]
