@@ -1,0 +1,4 @@
+'XuGap.ActualNativeCurvatureChord851.physicalUnitNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCurvatureChord851.chord_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCurvatureChord851.curvature_chord_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCurvatureChord851.curvature_chord_le' depends on axioms: [propext, Classical.choice, Quot.sound]

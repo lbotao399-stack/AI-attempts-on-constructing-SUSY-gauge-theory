@@ -1,0 +1,12 @@
+Mathlib/Analysis/InnerProductSpace/Positive.lean: OK
+Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean: OK
+Mathlib/Analysis/InnerProductSpace/StarOrder.lean: OK
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMap.lean: OK
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMapZero.lean: OK
+Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean: OK
+EXIT0: Mathlib/Analysis/InnerProductSpace/Positive
+EXIT0: Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap
+EXIT0: Mathlib/Analysis/InnerProductSpace/StarOrder
+EXIT0: Mathlib/MeasureTheory/SpecificCodomains/ContinuousMap
+EXIT0: Mathlib/MeasureTheory/SpecificCodomains/ContinuousMapZero
+EXIT0: Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral

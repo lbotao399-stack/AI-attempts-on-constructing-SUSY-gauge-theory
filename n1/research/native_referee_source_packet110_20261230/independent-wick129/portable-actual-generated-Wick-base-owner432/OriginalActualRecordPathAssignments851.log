@@ -1,0 +1,6 @@
+'XuGap.ActualRecordPathAssignments851.actualMaskedSlotSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRecordPathAssignments851.actualOrderedProductList' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRecordPathAssignments851.actualOrderedProductFinRange' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRecordPathAssignments851.actualWickRecordFullAssignmentExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

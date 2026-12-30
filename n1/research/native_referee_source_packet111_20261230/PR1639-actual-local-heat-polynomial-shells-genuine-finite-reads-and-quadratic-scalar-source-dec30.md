@@ -1,0 +1,37 @@
+# Actual finite-read polynomial shells for heat startup and extracted scalar
+
+This supplements the actual all-order rooted contour sources. It is useful when original owner integration requires literal finite read lists rather than an exponentially local matrix represented as one abstract numerical function. Only one actual linked Wilson H is used. No truncation of H to a Dirichlet box is substituted for its actual sign operator.
+
+Let H be the actual regular hard-two linked Hermitian Wilson operator in the physical AP chart, ||H||<=13 and |H|>=1/2. Fix M=16 and S=I-H²/M², so S is selfadjoint, range two, and ||S||<=q=1-1/(4M²)<1. Choose fixed q<r<1. On |z|<=r the principal sqrt(1-z) has Re sqrt(1-z)>=sqrt(1-r)>0 and its inverse is bounded.
+
+For u>=0 the following power-series functions are analytic on |z|<1:
+ a(z)=M sqrt(1-z);
+ b_u(z)=exp[-2u M sqrt(1-z)];
+ c_u(z)= b_u(z)/(M sqrt(1-z)).
+Cauchy coefficients satisfy |a_n|<=C r^-n and |b_{u,n}|+|c_{u,n}|<=C e^-c u r^-n with fixed c>0. Consequently the exact actual identities are
+  H Pi = (H+a(S))/2;
+  Pi exp(-2u|H|) = [b_u(S)+H c_u(S)]/2;
+  (I-Pi) exp(-2u|H|) = [b_u(S)-H c_u(S)]/2.
+Multiplication by the actual pairing J and reverse adjoint gives the true native creation/removal tensors. At degree n the polynomial range is <=2n+1. Every given entry reads only the actual complete raw hard-two first/second constituents of linked Wilson paths of length <=2n+1; repeated paths retain repeated occurrences. The scalar density at physical site x is
+  s_{u,x}=u * sum_{spin,color} (H Pi)_{xalpha,xalpha}.
+It is gauge invariant, real, and sum_x s_{u,x}=u Tr H Pi. Its degree-n local summand is trace of an actual polynomial on true finite raw read ball B_{2n+1}(x), not a new local sign approximation. A path traversing the AP seam reads its true sign; the formula remains exact on the torus. Gauge-dependent local frames used for estimates below are not changes to the original integration law.
+
+## Uniform local derivative and literal tail
+
+A true raw first-link turn changes only the corresponding coarse transporter; local derivatives of H and of S have bounded fixed-order norms, and S derivatives are range two with support within fixed pads of the physical link. Differentiating S^n with r prescribed derivative occurrences distributes them to n positions (including repeated hits), at most n^r choices. Each unhit S retains ||S||<=q; each hit costs C_r; hence fixed derivatives of the degree-n local scalar summand are bounded by C_r u (n+1)^r r_circle^-n q^max(n-r,0), where r_circle denotes the chosen analytic radius r above (derivative order can be renamed d). For excitation summands the factor u is replaced by e^-c u, and H c_u term has one additional position. Tail n>=B is <=C_d u (B+1)^d exp(-c' B), or C_d e^-cu (B+1)^d exp(-c' B) for excitations, after slightly reducing c'. These operator/entry estimates are uniform in volume and full actual regular exterior. For fixed local derivative directions the norm of a direction is taken before summing; independent full chart coordinates retain their complete true support. This is not a derivative of the selected Borel predicate.
+
+If genuine labelled path occurrence norms are required, the preceding contour source supplies weighted row/column geometric majorants; this polynomial bound alone does not claim absolute sum over every ungrouped signed hopping path, since ||S||<1 is an operator cancellation. The literal polynomial must be grouped as a finite-read numerical entry before absolute bound, which is compatible only with the actual numerical entry convention of the original selected integration. It is not a replacement for an all-array expansion that requires absolute individual bare path coefficients.
+
+## Actual weak local quadratic scalar price, no weak exterior premise
+
+Suppose B_{2n+3}(x) injects in the torus, and linked plaquette chords there are <=δ. A path-based gauge frame makes all actual links read by the local degree-n scalar term within C(n+1)^2δ of identity. Denote eps=C(n+1)^2δ, assume eps below a fixed small constant. The local scalar term is invariant under this frame, because it is a diagonal trace of a gauge-covariant polynomial. Extend the framed read links by identity outside the read ball solely as a finite numerical comparison for this polynomial. The local polynomial is unchanged exactly; no modified gauge is sampled, no normalization is altered. The extension may fail the original collar but its Wilson operator is uniformly close in operator norm to the identity-color AP operator by bounded-incidence link closeness, so along exponential interpolation in the small framed link logs its actual polynomial slack has norm <=q_1<r_circle after decreasing the fixed small eps. Choose the original analytic radius r_circle>q_1 once and for all. This numerical comparison uses no statement of physical regularity of the extended/interpolated gauge.
+
+At the identity-color reference, the first derivative of each diagonal trace polynomial in ANY link Lie turn is zero: all H_*, S_* coefficients are spin-site tensors with identity in color; a single derivative inserts exactly one traceless adjoint Lie generator. This remains true termwise including repeated site paths and AP signs. Take the straight coordinate path that restores the actual small framed link logs on the complete read domain. The joint directional H and S derivatives have operator norm <=C eps and C eps² at orders one and two respectively, because each row has fixed incident link count; no volume or read-ball factor. Product rule then bounds the second directional derivative of the degree-n scalar diagonal trace by C u (n+1)^2 eps² (q_1/r_circle)^n, after absorbing a fixed q_1^-2 and the local spin-color dimension. Taylor from the zero first derivative gives
+ |s_{u,x}^{[n]}(actual)-s_{u,x}^{[n]}(flat)| <= C u (n+1)^6 δ² (q_1/r_circle)^n .
+The same reasoning handles the finite H term separately (its color-spin diagonal trace has no gauge-dependent variation). No global root-frame weak gauge, no common physical interpolation event, and no pointwise division of a heat scalar are needed.
+
+For an actual weak complete read box of radius C B at x with max chord δ, all n<=B satisfy the comparison when B²δ is small. Summing n<=B gives C u δ² by geometric convergence, and the actual/flat tail n>B is <=C u exp(-c'B), since both full reference operators have a gap. Thus the ACTUAL gauge-invariant scalar density satisfies
+ |s_{u,x}(actual)-s_{u,x}(flat)| <= C u [δ²+exp(-c'B)] .
+This improves the cruder local-frame bound u B⁴δ² by performing the small-frame comparison at each genuine polynomial radius. For a bad local read use the uniform complete bound |s_{u,x}-s_{u,x}(flat)|<=C u; the actual original bad-owner event and its price remain necessary.
+
+This proves a local physical scalar source at weak sites with globally regular but arbitrarily rough exterior, together with true finite-read analytic polynomial shells and uniform fixed-jet tails. The original startup choice u=ceil(log x)^2, B a sufficiently large multiple of log² x, δ the actual weak cutoff, gives scalar correction O(u δ²) and superpolynomial tails. Registered shell labels are numerical gauge scalar blocks or actual projected excitation entries on the original held history. The original owner integration must keep complete finite read lists; no independent normalization or physical division by the scalar is authorized. Full all-depth comparison and hard flag processing remain separate.

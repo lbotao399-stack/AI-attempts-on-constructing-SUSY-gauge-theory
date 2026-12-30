@@ -1,0 +1,10 @@
+'XuGap.ActualInnerOwnerRefinement851.actualTwentyRefinesFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerOwnerRefinement851.actualInnerSameFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerOwnerRefinement851.actualInnerMaskMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerOwnerRefinement851.actualInnerMasksDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualInnerOwnerRefinement851.actualInnerFiberInFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerOwnerRefinement851.actualInnerCountPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

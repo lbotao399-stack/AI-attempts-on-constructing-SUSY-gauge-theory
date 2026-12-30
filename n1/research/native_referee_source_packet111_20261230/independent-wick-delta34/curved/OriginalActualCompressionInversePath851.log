@@ -1,0 +1,11 @@
+'OriginalActualCompressionInversePath851.signedEntryPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompressionInversePath851.signedRowOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompressionInversePath851.actualCorrectedInverseResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualCompressionInversePath851.actualCorrectedInversePrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualCompressionInversePath851.actualCorrectedInverseConverges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

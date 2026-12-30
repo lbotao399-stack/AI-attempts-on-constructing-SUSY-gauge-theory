@@ -1,0 +1,6 @@
+'XuGap.ActualOwnerDelayedTaylorAbsorption851.actualUnaffectedDelayedReserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOwnerDelayedTaylorAbsorption851.actualAnnularDelayedReserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+PASS {'tree_edges': 14685, 'free_edges': 44055, 'free_inverse': 176220, 'plaquettes': 375936, 'fields': 20, 'local_haar': 512} wrong-inverse rejections 192

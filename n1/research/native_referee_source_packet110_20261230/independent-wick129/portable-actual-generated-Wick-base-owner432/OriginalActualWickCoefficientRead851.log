@@ -1,0 +1,6 @@
+'XuGap.ActualWickCoefficientRead851.actualRecordTargetCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickCoefficientRead851.actualRecordPathScalarCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

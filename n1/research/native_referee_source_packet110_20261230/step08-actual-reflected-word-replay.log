@@ -1,0 +1,4 @@
+'Paper.actual_fieldStrength_diagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_reflectionFieldRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_reflected_word_subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_reflected_word_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]

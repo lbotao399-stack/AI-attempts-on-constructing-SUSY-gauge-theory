@@ -1,0 +1,37 @@
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+EXIT0: PhaseFTC
+EXIT0: RealTimeDomain
+PASS: 12 standard-axiom reports + 0 axiom-free = 12 new declarations
+PASS: 336 exact oriented FTC/derivative/domain identities; 2 mutations rejected

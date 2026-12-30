@@ -1,0 +1,48 @@
+LiteralRecordBudget.lean: OK
+RectangularRecordBudget.lean: OK
+Audit.lean: OK
+README.md: OK
+check_records.py: OK
+compile.sh: OK
+replay.sh: OK
+ActualMarkedCorrelation.lean: OK
+ActualMarkedProducts.lean: OK
+ActualMarkedRawRoster.lean: OK
+donor/OriginalActualRectangularThreeListContraction948.lean: OK
+donor/OriginalActualThreeListArgumentMatrices948.lean: OK
+donor/OriginalActualWickOrderedRecords851.lean: OK
+donor/OriginalActualWickRecordCoverage851.lean: OK
+donor/OriginalOffcapInheritedThreeListPair948.lean: OK
+donor-original/OriginalActualRectangularThreeListContraction948.lean.txt: OK
+donor-original/OriginalActualThreeListArgumentMatrices948.lean.txt: OK
+donor-original/OriginalActualWickOrderedRecords851.lean.txt: OK
+donor-original/OriginalActualWickRecordCoverage851.lean.txt: OK
+donor-original/OriginalOffcapInheritedThreeListPair948.lean.txt: OK
+DONOR_PINS.json: OK
+DONOR_IMPORT_DIFFS.txt: OK
+lean-here.sh: OK
+replay.sh: OK
+SOURCE_SCOPE.md: OK
+DEPENDENCY_LOCKS.txt: OK
+symbolic_marked_check.py: OK
+symbolic_marked_check.log: OK
+AUDIT.json: OK
+strict-replay.log: OK
+SOURCE_SHA256SUMS: OK
+../occupied-bilinear/SOURCE_SHA256SUMS: OK
+../occupied-bilinear/REPLAY_SHA256SUMS: OK
+../occupied-reference/SOURCE_SHA256SUMS: OK
+../occupied-reference/REPLAY_SHA256SUMS: OK
+../occupied-orientation/SOURCE_SHA256SUMS: OK
+../occupied-orientation/REPLAY_SHA256SUMS: OK
+../occupied-native/SOURCE_SHA256SUMS: OK
+../occupied-native/REPLAY_SHA256SUMS: OK
+../occupied-car/SOURCE_SHA256SUMS: OK
+../occupied-car/REPLAY_SHA256SUMS: OK
+../occupied-integrated/SOURCE_SHA256SUMS: OK
+../occupied-integrated/REPLAY_SHA256SUMS: OK
+OriginalActualRectangularThreeListContraction948.lean 3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d byte-identical PASS
+OriginalActualThreeListArgumentMatrices948.lean bea7b8104edfca554ddd3551b614544a94445170 byte-identical PASS
+OriginalActualWickOrderedRecords851.lean e9d20db98ae41573bad4d99db898122f2754722f header-only PASS
+OriginalActualWickRecordCoverage851.lean d627f83e4e5eb0835bb93a8528c1b3ff029f91e5 header-only PASS
+OriginalOffcapInheritedThreeListPair948.lean 708413938b3b38882347831aaeefa38b1be1f93b header-only PASS

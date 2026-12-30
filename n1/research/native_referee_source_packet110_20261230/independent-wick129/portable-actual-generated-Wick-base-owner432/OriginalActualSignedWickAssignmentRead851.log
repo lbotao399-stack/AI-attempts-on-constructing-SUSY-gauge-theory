@@ -1,0 +1,9 @@
+'XuGap.ActualSignedWickAssignmentRead851.actualAssignedKernelProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSignedWickAssignmentRead851.actualCanonicalCoefficientBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSignedWickAssignmentRead851.actualAssignedCoefficientBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

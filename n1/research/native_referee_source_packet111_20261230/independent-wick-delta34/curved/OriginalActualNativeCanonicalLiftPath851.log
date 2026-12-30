@@ -1,0 +1,8 @@
+'XuGap.ActualNativeCanonicalLiftPath851.axisRoute_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCanonicalLiftPath851.canonicalRoute_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeCanonicalLiftPath851.canonicalRoute_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeCanonicalLiftPath851.actualCanonicalProductSameLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

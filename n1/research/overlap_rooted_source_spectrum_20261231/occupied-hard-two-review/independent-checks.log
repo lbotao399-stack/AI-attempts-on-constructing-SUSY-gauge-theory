@@ -1,0 +1,3 @@
+PASS 61332 literal directed pairs N=1..9, full held/complement counts and wraps
+PASS 32768 exact Q8 two-pair Haar permutation; 12288 wrong right-inverse mutations rejected
+PASS 1000 exact weighted signed mark families, 1000 zero fibers; 7000 separate-marker factorization and 1000 gauge-only denominator mutations rejected

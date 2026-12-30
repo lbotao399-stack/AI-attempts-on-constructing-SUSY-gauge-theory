@@ -1,0 +1,5 @@
+'XuGap.ActualAffectedCoarseBoxPrice851.actualFineBoxSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedCoarseBoxPrice851.actualNoiseBoxSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedCoarseBoxPrice851.actualCoarseBoxTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

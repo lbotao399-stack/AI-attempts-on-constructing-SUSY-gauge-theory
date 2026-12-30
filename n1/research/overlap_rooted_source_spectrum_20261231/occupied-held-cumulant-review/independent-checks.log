@@ -1,0 +1,3 @@
+PASS 303996 oriented actual faces N1..10 incl 67980 wraps; every literal read held
+PASS 4096 Q8 plaquettes, 1536 wrong noncommuting inverse order mutations rejected
+PASS 6300 positional marked words repeated identities incl 2929 constant-factor cancellations and 900 zero fibers; 434 naive independent covariance mutations; exact positive control 1/18

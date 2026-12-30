@@ -1,0 +1,15 @@
+'XuGap.ActualGeneratedAncillaryQueryCounts851.actualRepresentativeNearOwnerBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedAncillaryQueryCounts851.actualFrozenRepresentativeNearOwnerBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedAncillaryQueryCounts851.actualGeneratedFrozenCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedAncillaryQueryCounts851.actualGeneratedDetCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedAncillaryQueryCounts851.actualGeneratedTagCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'Step18Aux.Heat.coefficient_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.all_coefficients_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.coordinate_error_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_ket_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.uniform_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.exponential_paired_error' depends on axioms: [propext, Classical.choice, Quot.sound]

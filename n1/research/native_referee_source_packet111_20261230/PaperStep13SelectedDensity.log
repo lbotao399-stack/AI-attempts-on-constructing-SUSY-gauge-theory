@@ -1,0 +1,4 @@
+'Paper.Step13SelectedDensity.absolute_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13SelectedDensity.real_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13SelectedDensity.same_marginal_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13SelectedDensity.same_chart_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]

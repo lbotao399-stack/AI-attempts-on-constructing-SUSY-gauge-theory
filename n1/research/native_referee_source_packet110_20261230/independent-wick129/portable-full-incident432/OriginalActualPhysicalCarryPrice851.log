@@ -1,0 +1,4 @@
+'XuGap.ActualPhysicalCarryPrice851.clamp_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalCarryPrice851.directClampAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalCarryPrice851.evalCarryAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalCarryPrice851.evalPullAbs' depends on axioms: [propext, Classical.choice, Quot.sound]

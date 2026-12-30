@@ -1,0 +1,5 @@
+'Paper.siteSpinInsert_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.siteSpinInsert_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.reflectionSpin_chiralBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_plainBilinear_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_latticeField_bilinear_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

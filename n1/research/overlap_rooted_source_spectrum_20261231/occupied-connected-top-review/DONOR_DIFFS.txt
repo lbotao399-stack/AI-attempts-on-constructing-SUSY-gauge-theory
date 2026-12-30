@@ -1,0 +1,34 @@
+NativeIndexSlice imports only exact Index and indexLength definitions from archived ActualNativeHaarWeights. NO Haar/Fourier theorem imported or claimed.
+--- donor-original/ActualNativeTorusWeight.lean.txt	2026-12-30 09:52:12.273534046 -0800
++++ donor/XuGap/ActualNativeTorusWeight.lean	2026-12-30 09:52:53.064865830 -0800
+@@ -1,4 +1,4 @@
+-import XuGap.ActualNativeHaarWeights
++import NativeIndexSlice
+ import Mathlib.Data.ZMod.Basic
+ namespace XuGap.ActualNativeTorusWeight
+ noncomputable section
+@@ -29,12 +29,12 @@
+ theorem indexNatLength_cast (r:Index):(indexNatLength r:ℝ)=indexLength r:=by
+   unfold indexNatLength indexLength
+   push_cast
+-  simp [Int.cast_natAbs,Int.cast_abs]
++  simp [Nat.cast_natAbs,Int.cast_abs]
+ 
+ theorem torusShift_onto (n:ℕ) [NeZero n] (x y:Site n):∃ r:Index,torusShift n x r=y:=by
+   refine ⟨fun i=>(y i-x i).val,?_⟩
+   funext i
+-  simp [torusShift,ZMod.natCast_zmod_val]
++  simp [torusShift]
+ 
+ theorem torusLength_exists (n:ℕ) [NeZero n] (x y:Site n):
+     ∃ m:ℕ,∃ r:Index,torusShift n x r=y ∧ indexNatLength r=m:=by
+--- donor-original/OriginalActualReadWindowPathCover948.lean.txt	2026-12-30 09:52:12.281533974 -0800
++++ donor/OriginalActualReadWindowPathCover948.lean	2026-12-30 09:54:06.920545984 -0800
+@@ -1,5 +1,6 @@
+ import Mathlib.Data.Finset.Image
+-import Mathlib.Tactic
++import Mathlib.Data.Finset.Card
++import Mathlib.Tactic.Ring
+ 
+ namespace OriginalActualReadWindowPathCover948
+ 

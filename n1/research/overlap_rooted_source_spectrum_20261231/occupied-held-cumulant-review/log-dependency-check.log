@@ -1,0 +1,8 @@
+NilpotentLog.lean: OK
+ConnectedLogIdentities.lean: OK
+CompactCoefficientLimits.lean: OK
+ActualConnectedAverage.lean: OK
+CellAveragingLimit.lean: OK
+ConnectedSourceLimits.lean: OK
+GridQuadrature.lean: OK
+CanonicalConnectedLimit.lean: OK

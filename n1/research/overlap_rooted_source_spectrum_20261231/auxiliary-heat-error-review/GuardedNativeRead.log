@@ -1,0 +1,4 @@
+'Step18Aux.Heat.nativeRead_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativeRead_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.guarded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.normalized_native_read' depends on axioms: [propext, Classical.choice, Quot.sound]

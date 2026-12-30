@@ -1,0 +1,10 @@
+exact checks {'ball shell tests': 20, 'weighted row products': 320, 'interpolation checks': 5400}
+KILLED forget spin/color multiplicity (1, 0, 12)
+KILLED forget periodic shortest distance (3, (0, 0, 0, 0), (2, 0, 0, 0))
+KILLED forget intermediate spatial weight two nearest-hop matrix entries
+KILLED keep old spatial rate without balancing (0, 1, 1, 2)
+KILLED omit common localization prefactor (0, 4, 0, 2)
+KILLED wrong removal adjoint order exact nonreal quaternionic projector
+KILLED omit conjugation on projected leg exact nonreal quaternionic projector
+KILLED wrong occupied band in creation exact nonreal quaternionic projector
+PASS finite exact local arithmetic diagnostics.

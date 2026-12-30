@@ -1,0 +1,2 @@
+'XuGap.ActualUnaffectedMismatch851.mismatchCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUnaffectedMismatch851.unaffectedMismatchEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Step18Aux.LocalHeat.weight_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_decay_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

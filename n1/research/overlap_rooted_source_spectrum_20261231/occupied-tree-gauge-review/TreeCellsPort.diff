@@ -1,0 +1,16 @@
+--- /dev/fd/63	2026-12-30 10:35:42.771285869 -0800
++++ <workspace>/issue1655-review/step17-source-prep/occupied-tree-gauge/TreeCellsPort.lean	2026-12-30 10:22:35.875847955 -0800
+@@ -1,4 +1,4 @@
+-import Paper.Kernel
++import ActualHardTwoMarks
+ 
+ /-! # Cells of the lattice, transport inside a cell, and a Poincaré inequality
+ 
+@@ -118,4 +118,6 @@
+   unfold corner; simp
+ end
+ 
+-/-! ## Square summable functions -/
++
++end
++end Paper

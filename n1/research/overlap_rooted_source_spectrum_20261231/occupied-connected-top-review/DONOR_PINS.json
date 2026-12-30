@@ -1,0 +1,22 @@
+{
+  "ActualNativeHaarWeights.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/mass_gap_native_global_haar_20261228/ActualNativeHaarWeights.lean",
+    "blob": "18fef48834795aad4ffd456a47f929b61a802122"
+  },
+  "ActualNativeTorusWeight.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/mass_gap_native_q_reality_color_torus_20261228/ActualNativeTorusWeight.lean",
+    "blob": "dabf2fd52d85a7becd04377cbef162d04fe612a6"
+  },
+  "ActualU03NativeConnectedCoverCard948.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/mass_gap_complete_history_moving_observer_magnetic_chart_sources_20261230/B7/XuGap/ActualU03NativeConnectedCoverCard948.lean",
+    "blob": "7250bfb8a27d7aa6cf707e70858eeca692ac3dfe"
+  },
+  "OriginalActualReadWindowPathCover948.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/post100_actual_physical_source71_20261230/B7/OriginalActualReadWindowPathCover948.lean",
+    "blob": "0c2f7c02a72f479e6e1230cc2d1bfdc3edd078ec"
+  }
+}

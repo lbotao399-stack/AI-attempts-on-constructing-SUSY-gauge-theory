@@ -1,0 +1,142 @@
+{
+  "exit": 0,
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "unique": 24,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": {
+    "ActualHeldGaugeCumulant.lean": {
+      "count": 12,
+      "declarations": {
+        "Step17Source.Occupied.HardTwo.scalarGrade_even": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeMoment_unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeConnected_empty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.effectiveWeight_positive_of_ne": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeConnected_zero_fiber": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_gauge_cumulant_reconstruct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_connected_marked_numerator": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_connected_marked_expectation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeConnected_single": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeConnected_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.bilinear_head_connected_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.bilinear_second_gauge_pair_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ActualHeldFineStencil.lean": {
+      "count": 12,
+      "declarations": {
+        "Step17Source.Occupied.HardTwo.fineSite_parity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.transverse_not_second": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_fieldStrength_diagonal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.faceRRead_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_fineFace_held": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_heldGaugeFactor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.markRRead_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldGaugeFactor_agree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.jointRRead_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.actual_heldJointGaugeWord": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.heldJointGaugeWord_agree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Step17Source.Occupied.HardTwo.fineGaugeCoefficient_held_stencil": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

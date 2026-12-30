@@ -1,0 +1,9 @@
+'XuGap.ActualFullGramEnergy851.fullGramHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualGramEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualLocalPatchSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualPatchIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualSelectedGlobalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualSelectedFullGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramEnergy851.actualSelectedFullGapWithError' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

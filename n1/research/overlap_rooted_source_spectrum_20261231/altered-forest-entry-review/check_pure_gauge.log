@@ -1,0 +1,2 @@
+{'coarse_links': 5664, 'plaquettes': 135936, 'gaugefixed_links': 90624, 'pure_gauge_fields': 16}
+exact Wilson product each field: [exp(beta)*c(1)]^[6*(2N)^4] > 0; coarse V=1; held first link=-I, ||U-I||=2

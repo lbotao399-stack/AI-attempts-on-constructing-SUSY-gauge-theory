@@ -1,0 +1,5 @@
+'Step18Aux.Heat.oneFlip_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.oneFlip_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]

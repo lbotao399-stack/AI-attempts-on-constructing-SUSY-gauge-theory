@@ -1,0 +1,219 @@
+{
+  "exit": 0,
+  "lean": "4.32.0",
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "unique": 44,
+  "owner_port": 13,
+  "new": 31,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "Paper.line_map": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.frame_map": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.offset_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.offset_other": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.offset_next": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.offset_prev": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.corner_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.corner_end": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.frame_tree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.frame_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.base_offset": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.base_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relative_root_val": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relative_root_offset": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relative_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.first_rootTree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.tree_ne_second": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeFrame_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.shiftedTree_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeFrame_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeFrame_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.splitTree_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.joinTree_at_tree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.joinTree_at_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeSlice_at_tree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeSlice_at_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeSlice_at_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeShear_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeFrame_fermionLinks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_gauge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_fieldStrength": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_latticeField": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_markGaugeFactor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_jointGaugeWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_rawPhysicalWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_effectiveWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_jointCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_expectation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeSlice_vacuum_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.rootFrame_literalRenormWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_treeCorrelation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.offset_lt": []
+  }
+}

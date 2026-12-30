@@ -1,0 +1,9 @@
+'XuGap.ActualGeneratedMandatorySplit851.actualMandatoryQueriesSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedMandatorySplit851.actualGeneratedEnergyQueryProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedMandatorySplit851.actualGeneratedMandatoryProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'Paper.FreeWardReference851.gammaPolar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FreeWardReference851.nonzeroCurrentPolar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FreeWardReference851.polarizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FreeWardReference851.gammaDiracPolar' depends on axioms: [propext, Classical.choice, Quot.sound]

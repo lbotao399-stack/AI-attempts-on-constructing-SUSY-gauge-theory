@@ -1,0 +1,6 @@
+'Step18Aux.Heat.original_heat_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.occupiedKet_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.extracted_error_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.sum_coordinate_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_ket_norm_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_endword_error' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+'XuGap.ActualSelectedGramWindowBinding851.actualGramPrincipal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedGramWindowBinding851.actualSourceRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedGramWindowBinding851.actualOriginalGramBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedGramWindowBinding851.actualOriginalGramPosDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedGramWindowBinding851.actualOriginalColumnSolve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedGramWindowBinding851.actualOriginalResolventPowers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,53 @@
+Mathlib pin 81a5d257c8e410db227a6665ed08f64fea08e997
+Mathlib/Analysis/InnerProductSpace/Positive.lean: OK
+Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean: OK
+Mathlib/Analysis/InnerProductSpace/StarOrder.lean: OK
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMap.lean: OK
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMapZero.lean: OK
+Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean: OK
+Mathlib/Analysis/InnerProductSpace/Positive.lean exact blob db2e667423e284cb47a67b08b727dbf2d36e5b68
+Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean exact blob cdd6f5eb733e6e51285dcc44468f1b535112ef60
+Mathlib/Analysis/InnerProductSpace/StarOrder.lean exact blob 94f4bd0d837e4e406a33196bc8075e8a4c7d5dc1
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMap.lean exact blob 3f7e457ac04f41b77375b1f833d3604f9de615cb
+Mathlib/MeasureTheory/SpecificCodomains/ContinuousMapZero.lean exact blob 0913017e1daaad4725f10e9b2708bec410d136c8
+Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean exact blob f0b36c1bf86346c8216706dc5357f144a6379e24
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+Pinned owner source f47e06da7d664de3d56de25e3818814b3c7faccb
+860dfdac0be622c520ea61063cb178e7ee117427
+\step{19} \emph{Reconstruction.} (a)~Steps 15, 16 and~18 give the Hilbert space, the vacuum, and the unitary translations, with energy $P_0\ge0$. (b)~The spectrum lies in the forward cone. (c)~The translations extend to a representation of the Poincar\'e group.
+Pinned adopted main 01a6a06991cdd06a54de250f7fea00e4fda47581
+semigroup/CanonicalOSFlow.lean exact blob 3d536b67da58e70273c989d2bb30b7ad35de434f
+100644 blob 3d536b67da58e70273c989d2bb30b7ad35de434f	n1/research/overlap_step18_lean_20261230/semigroup/CanonicalOSFlow.lean
+PhysicalCompactReconstruction.lean exact blob 6d586a545feead4809c1f1c69eeee727f3fe86fa
+100644 blob 6d586a545feead4809c1f1c69eeee727f3fe86fa	n1/research/overlap_step18_lean_20261230/PhysicalCompactReconstruction.lean
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK

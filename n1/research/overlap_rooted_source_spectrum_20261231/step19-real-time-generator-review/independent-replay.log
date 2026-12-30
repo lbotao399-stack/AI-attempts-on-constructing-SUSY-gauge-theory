@@ -1,0 +1,10 @@
+EXIT0: PhaseFTC
+EXIT0: RealTimeDomain
+PASS exact 12 distinct public declarations, 12 standard and 0 axiom-free.
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_ftc.py: OK

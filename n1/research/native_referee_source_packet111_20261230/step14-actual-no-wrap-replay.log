@@ -1,0 +1,4 @@
+'Paper.FixedPeriod.periodize_eq_single_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.actual_position_half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.actual_noWrap_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.periodicNorm_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

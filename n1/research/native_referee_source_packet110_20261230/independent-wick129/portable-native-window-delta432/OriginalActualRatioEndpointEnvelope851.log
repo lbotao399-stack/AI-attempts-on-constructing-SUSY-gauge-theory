@@ -1,0 +1,11 @@
+'XuGap.ActualRatioEndpointEnvelope851.actualEndpointQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRatioEndpointEnvelope851.actualEndpointMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRatioEndpointEnvelope851.actualRatioOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRatioEndpointEnvelope851.actualPhysicalRatioPointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRatioEndpointEnvelope851.actualEndpointColumnSmall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

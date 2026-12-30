@@ -1,0 +1,3 @@
+PASS exact Laurent-symbolic rotated matrix checks: {'weighted_star': 135, 'range': 270, 'unitary': 405, 'phase_product': 675, 'group_product': 675, 'space_time': 280, 'boundary_paths': 8}
+PASS 8 mutants: drop_range_weight, duplicate_range_weight, phase_multiplication_omits_R, wrong_phase_sign, wrong_reciprocal_minus_one, adjoint_without_conjugation, noninverse_positive_time, transverse_noncommuting_energy
+Analytic boundary: ||U(pi/n)e_n-e_n||=2; ||X(pi/n)e_n-X(0)e_n||=2/(n+1).

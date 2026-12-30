@@ -1,0 +1,5 @@
+'Step18Aux.LocalHeat.linkedAbs_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedT_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedCreator_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedRemover_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_fine_heat_tensor_locality' depends on axioms: [propext, Classical.choice, Quot.sound]

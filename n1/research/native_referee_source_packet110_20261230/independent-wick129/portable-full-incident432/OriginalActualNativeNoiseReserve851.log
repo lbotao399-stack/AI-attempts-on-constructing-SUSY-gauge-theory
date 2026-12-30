@@ -1,0 +1,2 @@
+'XuGap.ActualNativeNoiseReserve851.noiseCarryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeNoiseReserve851.actualNoiseReserve' depends on axioms: [propext, Classical.choice, Quot.sound]

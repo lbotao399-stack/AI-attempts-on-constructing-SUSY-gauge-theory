@@ -1,0 +1,10 @@
+EXIT0: WeightedPhase
+EXIT0: RealTimeGroup
+PASS exact 33 distinct public declarations, 33 standard and 0 axiom-free.
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK

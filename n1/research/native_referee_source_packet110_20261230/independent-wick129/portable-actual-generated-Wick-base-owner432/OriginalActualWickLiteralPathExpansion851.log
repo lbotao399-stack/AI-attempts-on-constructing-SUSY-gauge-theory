@@ -1,0 +1,12 @@
+'XuGap.ActualWickLiteralPathExpansion851.actualOpenPathEvalCons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickLiteralPathExpansion851.actualOpenPathSumExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickLiteralPathExpansion851.actualPairPathSumExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickLiteralPathExpansion851.actualWickRecordPathExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,56 @@
+[
+  {
+    "path": "step19-generator-review/dependency-verification.log",
+    "original_sha256": "d42d1bb0a66f03409314d03dbe3b9dae4b06db8bb85eba80d9bd786ceb15feb9",
+    "published_sha256": "b70a30abade135900bacbbb169e54a96b4709e5986d2a2eeb7d88769fa4722a3",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "occupied-held-cumulant-review/REVIEW.md",
+    "original_sha256": "d489c81e175c38f04f18ed7bcc41db9d6c62675c7d9411ad5ab35a05b185b7b6",
+    "published_sha256": "bef7fed51458262655addbea53d0a46de89e292d3a7a00ae624a25c6e065fb0a",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "original-uniform-source/geometry.log",
+    "original_sha256": "0f04f60972a1c59ce3df67ddafe5a8a9dbb5b6cefda3c704caa7ebef1ac24979",
+    "published_sha256": "97a209952869d383887501a2ce04f17aee1b777388d4343f9ae384ffa8b6fb66",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "original-marked-array-review/exact-regression.log",
+    "original_sha256": "cb712cb9adfa2b175e66c8267cb9a8de8b6cfa36193ff6f5f258fc676a5206cb",
+    "published_sha256": "652ba2240bc26f63043ba236bae3c678ec0292a808e88b466c213f23670547d5",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "auxiliary-heat-error-review/REVIEW.md",
+    "original_sha256": "a63564b3db5e0c66ab0007df2ebb10a1df49fd1f8338579187fdbcbad091080e",
+    "published_sha256": "6fc46d7334d6fed41a5be046a759e282dc6b39f0b3022bfbfc3161d51af25f5c",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "auxiliary-local-heat-review/REVIEW.md",
+    "original_sha256": "2c2e30ea05d94b586681acf69a4174fb280139e5fa145a28fa62bf70be770633",
+    "published_sha256": "b476ede7545cc07bc97e3766cbc1b3d79312861b7a4c544a0e85c8877bf07886",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "auxiliary-heat-mark-review/REVIEW.md",
+    "original_sha256": "a4aea2a9ee752fcb6c0920ddb1cd29b1454781e38a0e4be7670e0d4de2739a82",
+    "published_sha256": "bf352f75ce2cbf767e91fbdf0cb8ad3b4f17f9a9c0c8deef143293d791f6b68e",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "occupied-tree-gauge-review/TreeCellsPort.diff",
+    "original_sha256": "5b22977abf18d9cd80b82faeae21bb021099a6373951287ab9e32c0c1a190d36",
+    "published_sha256": "cc77a8a9719d5d8198949e9ea4ba0ab2cf274095059dde2f52a10894e96e7fbd",
+    "change": "runtime location token only"
+  },
+  {
+    "path": "occupied-tree-gauge-review/final-replay.log",
+    "original_sha256": "ceed23393470c8cc4622c011cb6c6cbc7ab83c70649b4610a53338f9add255cc",
+    "published_sha256": "92e505bab7d0927cf9eb7690467cc9ef79a6da30fdba668c60c34bfa0d00dd1e",
+    "change": "runtime location token only"
+  }
+]

@@ -1,0 +1,4 @@
+'XuGap.ActualFullGramWeighted851.actualFullGramWeightedEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramWeighted851.actualFullGramWeightedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramWeighted851.actualFullGramWeightedCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFullGramWeighted851.actualFullGramUpperBound' depends on axioms: [propext, Classical.choice, Quot.sound]

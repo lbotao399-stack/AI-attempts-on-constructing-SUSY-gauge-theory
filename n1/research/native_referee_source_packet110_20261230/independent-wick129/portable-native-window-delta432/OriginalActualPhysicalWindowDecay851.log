@@ -1,0 +1,9 @@
+'XuGap.ActualPhysicalWindowDecay851.actualWeightedResidualEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalWindowDecay851.actualWeightPriceRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalWindowDecay851.actualWeightPriceCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalWindowDecay851.actualWeightedResidualRowCol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalWindowDecay851.actualWeightedToRowCol' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+PASS exact symbolic rotated diagonal matrix/endpoint checks: {'average_graph': 216, 'fraction_power': 216, 'heat_composition': 216, 'semigroup': 216, 'zero_endpoint_samples': 8}
+PASS 7 wrong-formula mutants rejected: drop_edge_in_A, edge_omits_exp_minus_one, edge_wrong_plus, inverse_generator_sign, swap_inverse_profile_sign, incorrect_unweighted_average, fraction_m_n_swapped
+Analytic scope: diag(n) on ell2 gives R_n=1/(n+1), dense injective R, zero in spectrum, and no operator-norm convergence at t=0.

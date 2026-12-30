@@ -1,0 +1,10 @@
+'XuGap.ActualFailedSelectorWitnessPrice851.one_log_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFailedSelectorWitnessPrice851.failed_has_strong_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFailedSelectorWitnessPrice851.failed_count_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFailedSelectorWitnessPrice851.failed_count_t2_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
