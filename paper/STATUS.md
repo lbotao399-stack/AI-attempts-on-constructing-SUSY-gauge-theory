@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**38.37 / 100.** Written by `score.py`; see [README.md](README.md).
+**41.80 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 4.00 | 4 of 30 |
+| T | Steps proved in Lean | 30 | 7.00 | 7 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 272 lines |
@@ -18,11 +18,11 @@
 | A3 | Generated status table | 2 | 2.00 |  |
 | A4 | At most 30 pages | 2 | 2.00 | 30 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
-| O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
+| O1 | At most ten open pull requests | 3 | 0.97 | 71 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 0.50 | 3 of 30 |
+| R1 | Steps accepted by another model family | 5 | 0.83 | 5 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 2.00 |  |
 
@@ -33,12 +33,12 @@
 | 03 | Finite functional | yes | yes |
 | 04 | Exact identities | yes | no |
 | 05 | Finite reflection positivity | no | no |
-| 06 | Block transformation | no | no |
+| 06 | Block transformation | yes | yes |
 | 07 | Fluctuation integral | no | no |
 | 08 | Small fields | no | no |
 | 09 | Large fields | no | no |
 | 10 | One complete step | no | no |
-| 11 | The gluino mass stays zero | no | no |
+| 11 | The gluino mass stays zero | yes | no |
 | 12 | Coupling flow | no | no |
 | 13 | All scales | no | no |
 | 14 | Cutoff limit | no | no |
@@ -51,7 +51,7 @@
 | 21 | Vacuum sector | no | no |
 | 22 | Interaction | no | no |
 | 23 | Stress tensor | no | no |
-| 24 | Lattice identity | no | no |
+| 24 | Lattice identity | yes | yes |
 | 25 | The breaking vanishes | no | no |
 | 26 | Supercurrent | no | no |
 | 27 | Contact terms | no | no |

@@ -1,0 +1,2 @@
+{"upstream": "7423a6e56427e0f0ba1e9f2892f8161c9cf95f05292d65a9444042572825bb33", "result": "c8ef146fb30f3e03831ebc43983f377baace98d2ffd4caf4f61af2aff7257132", "edits": [[33, 0, 0, " calm(c:Rot)(K:Op JS): sauce false false (phaseU _ c) (H K)=H K\n"],
+ [51, 108, 108, ",fun c i=> q.calm c _"]]}

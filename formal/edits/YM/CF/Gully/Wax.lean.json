@@ -1,0 +1,5 @@
+{"upstream": "d31b1b922833ea3736167c00960db4e2517abdb5c4291efee79630320911eef5", "result": "c0cb0f84da716baff5419d207b194b557b18fca0ae96b5ad0e774e66ec1efd0d", "edits": [[34, 182, 182, ",fun x=>by rw [pane_hollow]"],
+ [46, 128, 128, ",fun x=>?_"],
+ [48, 0, 0, " · refine Eq.trans ?_ (scal_add ..).symm; exact congrArg₂ (·+·) ((h i).calm x) ((h' i).calm x)\n"],
+ [50, 97, 97, ",fun x=>?_"],
+ [52, 0, 0, " · refine Eq.trans ?_ (scal_smul ..).symm; exact congrArg (fun X=>c • X) ((h i).calm x)\n"]]}

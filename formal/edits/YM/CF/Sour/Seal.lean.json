@@ -1,0 +1,1 @@
+{"upstream": "3197a492099f2d048d27f6d89b308bc9f79b27c7c022304104e16e17a274a85a", "result": "b9467ec774535f494ef0df76dafac0f1ea750d610d1f09e2bcd0c4282d1b92a1", "edits": [[36, 205, 205, ",fun c i=>by rw [Finset.sum_apply,sauce,singT,win_sum,map_sum]; exact sum_congr rfl fun j u=>(hQ j u).calm c i"]]}

@@ -79,6 +79,9 @@ namespace Dress
 variable {G : Ratio (mid N B) (mid P B)} {e_ : ℝ} {k : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι]
   {X : ι → Palot.leaf (Site (Domain N B))} {M : Monk SU.group S} {R : GramM (mid P B)}
   (U : Dress (r:=r) G S e_ D M R k X) (x : ℝ) (l : ℕ)
+lemma still_song {A : Side} {j : ℕ} {o : Odd A.val} {Y : Pricing j A o (Thread j)} {e : ℝ} {q : Grasp Y B e} {I : Aim (mid P B)} {M' : Male} {K t a d : ℝ} {k' : ℕ} {X : ι → Palot.leaf (Site (Domain N B))} {D : ℕ}
+    (U : Dress (r:=r) G S e D M R k X) (p : Vista q M' I U.pens k' K t a d) (i : Troupe S r ι) : Still (U.songP i) :=
+  still_paint _ _ _ _ _ p _ _
 theorem neutral_blazon (hs : ∀ i, Still (U.songP i)) (hr : ∀ i j, Neutral (U.rare i j)) (hc : ∀ i j, Neutral (U.coin i j))
     (i : Troupe S r ι) (H : Ride S) : Neutral (U.blazon x l i H) := by
   unfold blazon; split

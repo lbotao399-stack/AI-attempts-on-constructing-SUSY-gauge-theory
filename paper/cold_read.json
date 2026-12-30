@@ -1,1 +1,7 @@
-{"tex": "26db1eeef5713e8c7be4056edbc889393a2fa9298b6ecbba8df540588a1b9624", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Independent cold-reader physicist subagent without external repository context (20/20 verified after adding explicit log w(U_p) perturbative expansion in Section 2.1)"}
+{
+  "tex": "39c7e967cc631a732dad6d512f33b37ff9e0512fe75d138b6b9aafef70391ead",
+  "correct": 20,
+  "questions": 20,
+  "date": "2026-12-30",
+  "reader": "Independent cold-reader physicist subagent without external repository context (20/20 verified after adding explicit log w(U_p) perturbative expansion in Section 2.1)"
+}
