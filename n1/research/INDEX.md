@@ -602,7 +602,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
 | [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
 | [`n1/research/overlap_weak_charge_ward_20261230`](overlap_weak_charge_ward_20261230) | 34 | A local Ward identity from charge matrix elements |  |
-| [`n1/research/point_forms_20261230`](point_forms_20261230) | 1 |  |  |
+| [`n1/research/point_forms_20261230`](point_forms_20261230) | 3 |  |  |
 | [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
 | [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
 | [`n1/research/post100_actual_physical_source21_20261230`](post100_actual_physical_source21_20261230) | 20 | Exact original quadratic scalar vs same-positive-sea trace: the positive missing intermediate pressure |  |
@@ -667,12 +667,14 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1785_review`](post100_pr1785_review) | 4 | Exact conditional joint endpoint spectral weights and original-measure intake |  |
 | [`n1/research/post100_pr1788_review`](post100_pr1788_review) | 10 | Exact reviewed center-sector finite supplier intake |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
-| [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 23 | Standalone Schwartz products density and kernel theorem |  |
+| [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 26 | Standalone Schwartz products density and kernel theorem |  |
+| [`n1/research/sector_root_20261230`](sector_root_20261230) | 1 |  |  |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
 | [`n1/research/shaoyang_b08_denominator_20261201`](shaoyang_b08_denominator_20261201) | 16 | B08 denominator: correlated-history correction and inverse-tail boundary |  |
 | [`n1/research/shaoyang_b08_endpoints_20261201`](shaoyang_b08_endpoints_20261201) | 21 | B08 endpoints: the signed transverse gap and a physical essential-supremum obstruction |  |
 | [`n1/research/shaoyang_susy_pro_p02_20261201`](shaoyang_susy_pro_p02_20261201) | 65 | P02 — signed conditional reduction at the original B08 positive endpoint |  |
+| [`n1/research/shell_transfer_20261230`](shell_transfer_20261230) | 2 |  |  |
 | [`n1/research/stage30_20261124`](stage30_20261124) | 63 | From the 25-point assessment to a coherent 30-point route |  |
 | [`n1/research/stage35_20261124`](stage35_20261124) | 47 | Research toward 35: two closures and the actual blocking obstructions |  |
 | [`n1/research/stage35_followup_20261124`](stage35_followup_20261124) | 65 | Wilson construction: 32 + 1 + 2 = 35 |  |
