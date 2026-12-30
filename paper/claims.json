@@ -174,7 +174,7 @@
    "id": "12",
    "part": "Flow",
    "title": "Coupling flow",
-   "statement": "The inverse squared coupling grows by 6 log L /(8 pi^2) per step of ratio L, up to a summable error. The gauge field gives 22/3 and the gluino gives -4/3.",
+   "statement": "One step of ratio L towards longer distances lowers the inverse squared coupling by 6 log L /(8 pi^2), plus a term of order g^2 and a summable error. The gauge field gives 22/3 and the gluino gives -4/3.",
    "gates": [
     "C09",
     "C16"
@@ -186,7 +186,7 @@
    "id": "13",
    "part": "Flow",
    "title": "All scales",
-   "statement": "The step can be iterated from any cutoff down to a fixed physical scale with bounds that do not depend on the cutoff.",
+   "statement": "For every small coupling prescribed at a fixed length, the step can be iterated from any cutoff down to that length with bounds that do not depend on the cutoff.",
    "gates": [
     "C17",
     "C18"
@@ -277,7 +277,7 @@
    "id": "21",
    "part": "Continuum",
    "title": "Vacuum sector",
-   "statement": "The vacuum functional decomposes into clustering sectors, and one such sector carries the same local fields.",
+   "statement": "The vacuum functional is an integral of functionals with a unique vacuum, and almost every one of them carries the same local fields.",
    "gates": [
     "D12"
    ],
@@ -288,7 +288,7 @@
    "id": "22",
    "part": "Continuum",
    "title": "Interaction",
-   "statement": "The connected two-point function of the two chiral gluino bilinears is not a power of the distance. This excludes the free gauge multiplet and every other scale invariant theory.",
+   "statement": "In almost every sector the connected two-point function of the two chiral gluino bilinears is not zero, and no power of the distance describes it at short distance. This excludes free theories and scale invariant theories.",
    "gates": [
     "D05",
     "D11"
@@ -336,7 +336,7 @@
    "id": "26",
    "part": "Supersymmetry",
    "title": "Supercurrent",
-   "statement": "A conserved spin-3/2 current exists, with normalization fixed by the stress tensor.",
+   "statement": "A conserved current of spin 3/2 exists. It is the classical supercurrent plus an anomalous term, and the stress tensor fixes its normalization.",
    "gates": [
     "E01",
     "E09",

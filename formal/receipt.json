@@ -1,5 +1,5 @@
 {
- "source": "bedb656f5a7503179cbca2bd31334838d21d1437f1ba65520d9d95485fd992bd",
+ "source": "a2930049a5727cfeed7261d2bd67c97562ca4ca46f0c6f4b632aae7efd52f8aa",
  "theorems": {
   "Paper.step01": [
    "propext",
@@ -30,9 +30,9 @@
  "statement": {
   "compiled": true,
   "definitions": 60,
-  "lines": 267,
+  "lines": 272,
   "undocumented": [],
-  "tests": 12
+  "tests": 14
  },
  "clean_build": false,
  "axiom_audit": false,

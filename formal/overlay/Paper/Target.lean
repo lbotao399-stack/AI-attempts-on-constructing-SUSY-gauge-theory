@@ -184,14 +184,18 @@ def QuantumTheory.schwinger (T : QuantumTheory) {k : ℕ} (l : Fin k → Field) 
 def QuantumTheory.twoPoint (T : QuantumTheory) (Ω : T.domain) (f g : 𝓢(Space,ℂ)) : ℂ :=
   ⟪(Ω:T.H), T.field (.bilinear false) f (T.field (.bilinear true) g Ω)⟫_ℂ -
     ⟪(Ω:T.H), T.field (.bilinear false) f Ω⟫_ℂ * ⟪(Ω:T.H), T.field (.bilinear true) g Ω⟫_ℂ
-/-- The two-point function does not scale with any power of the distance. This excludes a free theory, also in the form of
-the products `F^a λ^a` of free fields, and every theory without a scale. -/
+/-- The two-point function is not zero, and no power of the distance describes it at short distance. This excludes free
+theories, massless or massive, also for the products `F^a λ^a` of free fields, and scale invariant theories. -/
 def Interacting (T : QuantumTheory) : Prop :=
-  ∀ Ω : T.domain, (Ω:T.H) = T.vacuum → ¬ ∃ d : ℝ, ∀ s > 0, ∀ f g f' g' : 𝓢(Space,ℂ),
-    (∀ x, f' (s • x) = f x) → (∀ x, g' (s • x) = g x) → T.twoPoint Ω f' g' = (s ^ d : ℝ) * T.twoPoint Ω f g
-/-- The supercurrent `S^μ_α = z F_{ρσ} (γ^ρ γ^σ γ^μ λ)_α`, smeared with `f`. -/
-def QuantumTheory.supercurrent (T : QuantumTheory) (z : ℂ) (μ α : Fin 4) (f : 𝓢(Space,ℂ)) : T.domain →ₗ[ℂ] T.domain :=
-  z • ∑ ρ, ∑ σ, ∑ β, (diracGamma ρ * diracGamma σ * diracGamma μ) α β • T.field (.strength ρ σ β) f
+  ∀ Ω : T.domain, (Ω:T.H) = T.vacuum → (∃ f g, T.twoPoint Ω f g ≠ 0) ∧
+    ¬ ∃ (d : ℝ) (L : 𝓢(Space,ℂ) → 𝓢(Space,ℂ) → ℂ), (∃ f g, L f g ≠ 0) ∧ ∀ (f g : 𝓢(Space,ℂ)) (f' g' : ℝ → 𝓢(Space,ℂ)),
+      (∀ s > 0, ∀ x, f' s (s • x) = f x) → (∀ s > 0, ∀ x, g' s (s • x) = g x) →
+        Tendsto (fun s => (s ^ (-d) : ℝ) * T.twoPoint Ω (f' s) (g' s)) (𝓝[>] 0) (𝓝 (L f g))
+/-- The supercurrent `S^μ_α = F_{ρσ} ((z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ)_α`, smeared with `f`. The classical current has `y = 0`.
+Then `γ_μ S^μ = 0`, which holds only in a scale invariant theory. The second term is the anomaly. -/
+def QuantumTheory.supercurrent (T : QuantumTheory) (z y : ℂ) (μ α : Fin 4) (f : 𝓢(Space,ℂ)) : T.domain →ₗ[ℂ] T.domain :=
+  ∑ ρ, ∑ σ, ∑ β, (z • (diracGamma ρ * diracGamma σ * diracGamma μ) + y • (diracGamma μ * diracGamma ρ * diracGamma σ)) α β •
+    T.field (.strength ρ σ β) f
 /-- `h R` averages over a short time and over the ball of radius `R` in space. -/
 def IsChargeSequence (h : ℕ → 𝓢(Space,ℂ)) : Prop :=
   ∃ (t : ℝ → ℝ) (b : (Fin 3 → ℝ) → ℝ), HasCompactSupport t ∧ ∫ τ, t τ = 1 ∧ (∀ᶠ y in 𝓝 0, b y = 1) ∧ HasCompactSupport b ∧
@@ -211,13 +215,14 @@ structure Supersymmetry (T : QuantumTheory) where
   vacuum : ∀ α (Ω : T.domain), (Ω:T.H) = T.vacuum → Q α Ω = 0 ∧ Qstar α Ω = 0
   /-- The charges commute with translations and form a Weyl spinor. -/
   covariant : ∀ a A α (ψ χ : T.domain), T.poincare a A ψ = χ → T.poincare a A (Q α ψ) = ∑ β, (A⁻¹).val α β • Q β χ
-  /-- The normalization of the supercurrent. -/
+  /-- The normalization of the supercurrent and of its anomalous part. -/
   z : ℂ
+  y : ℂ
   conserved : ∀ α (f : 𝓢(Space,ℂ)) (df : Fin 4 → 𝓢(Space,ℂ)),
-    (∀ μ x, df μ x = fderiv ℝ f x (EuclideanSpace.single μ 1)) → ∑ μ, T.supercurrent z μ α (df μ) = 0
+    (∀ μ x, df μ x = fderiv ℝ f x (EuclideanSpace.single μ 1)) → ∑ μ, T.supercurrent z y μ α (df μ) = 0
   /-- The charge is the space integral of the time component of the current, as a limit of matrix elements. -/
   charge : ∀ (α : Fin 2) h, IsChargeSequence h → ∀ ψ χ : T.domain,
-    Tendsto (fun R => ⟪(ψ:T.H), T.supercurrent z 3 (Fin.castAdd 2 α) (h R) χ⟫_ℂ) atTop (𝓝 ⟪(ψ:T.H), Q α χ⟫_ℂ)
+    Tendsto (fun R => ⟪(ψ:T.H), T.supercurrent z y 3 (Fin.castAdd 2 α) (h R) χ⟫_ℂ) atTop (𝓝 ⟪(ψ:T.H), Q α χ⟫_ℂ)
   /-- The coefficient of the transformation law of the bilinear. -/
   w : ℂ
   w_ne : w ≠ 0

@@ -146,14 +146,44 @@ theorem block_mod_four (j : ℕ) (hj : 1≤j) : ∃ d : ℝ, 0<d ∧ ∃ r : ℝ
   rw [show improved (N:=CSide m B) (1 : E →* UNI (Option Pair)) U (tub (bar j M.val))=improved (N:=CSide m B) (1 : E →* UNI (Option Pair)) V (tub (bar j M.val)) from rfl] at x
   unfold Nat.ModEq; omega
 
+/-- The tolerance of the construction, compared with the tolerance of the section used here. -/
+def exchange : ℝ := min 1 (low/Cube.low)
+lemma exchange_pos : 0<exchange := lt_min one_pos (div_pos low_p Cube.low_p)
+lemma enough_exchange {B : Side} {e d : ℝ} (he : 0≤e) (h : Cube.enoughV B e (d*exchange)) (hd : 0<d) :
+    Cube.pot B e*(168/Cube.low)<d*exchange ∧ (d ≤ 12 → enoughV B e d) := by
+  have hc := Cube.low_p
+  have hl := low_p
+  have hw : 0≤1/(Cube.width B:ℝ) := by positivity
+  have hp : 0≤Cube.pot B e := by unfold Cube.pot; positivity
+  have h₂ := h.2
+  have hf : 4/Cube.low*(14*(1/(Cube.width B:ℝ)+3*Cube.pot B e))=56/Cube.low*(1/(Cube.width B:ℝ))+Cube.pot B e*(168/Cube.low) := by ring
+  rw [hf] at h₂
+  have hq : 0≤56/Cube.low*(1/(Cube.width B:ℝ)) := by positivity
+  have h₁ : Cube.pot B e*(168/Cube.low)<d*exchange := by linarith
+  refine ⟨h₁,fun h12=>?_⟩
+  have ht : d*exchange≤d*(low/Cube.low) := mul_le_mul_of_nonneg_left (min_le_right ..) hd.le
+  have hz (x : ℝ) (hx : x/Cube.low<d*(low/Cube.low)) : x<d*low := by
+    rw [← mul_div_assoc] at hx; exact (div_lt_div_iff_of_pos_right hc).mp hx
+  constructor
+  · have := hz (Cube.pot B e*168) (by rw [mul_div_assoc]; exact h₁.trans_le ht)
+    change Cube.pot B e*7≤low/2
+    nlinarith
+  · have := hz (56*(1/(Cube.width B:ℝ))+Cube.pot B e*168) (by
+      refine lt_of_eq_of_lt ?_ (h₂.trans_le ht); ring)
+    change 4/low*(14*(1/(Cube.width B:ℝ)+3*Cube.pot B e))<d
+    rw [div_mul_eq_mul_div,div_lt_iff₀ hl]; linarith
 /-- The slowness of the unit section that the comparison needs. -/
-def fine (j : ℕ) : ℝ := if h : 1≤j then (block_mod_four j h).choose else 1
+def fine (j : ℕ) : ℝ := if h : 1≤j then min 12 (block_mod_four j h).choose*exchange else 1
 lemma fine_pos (j : ℕ) : 0<fine j := by
   unfold fine; split_ifs with h
-  · exact (block_mod_four j h).choose_spec.1
+  · exact mul_pos (lt_min (by norm_num) (block_mod_four j h).choose_spec.1) exchange_pos
   · exact one_pos
 lemma fine_spec (j : ℕ) (hj : 1≤j) : ∃ r : ℝ, 0<r ∧ ∃ v : ℕ, ∀ {m B : Side} {e : ℝ},
-    0≤e → e≤r → v≤(CSide m B).val → enoughV B e (fine j) → ∀ (M : Male) (U V : Bkg (Domain m B)), Guard U e → Guard V e →
+    0≤e → e≤r → v≤(CSide m B).val → Cube.enoughV B e (fine j) → ∀ (M : Male) (U V : Bkg (Domain m B)), Guard U e → Guard V e →
       (Dial.spar (N:=CSide m B) j M U).rank ≡ (Dial.spar (N:=CSide m B) j M V).rank [MOD 4] := by
-  unfold fine; rw [dif_pos hj]; exact (block_mod_four j hj).choose_spec.2
+  unfold fine; rw [dif_pos hj]
+  obtain ⟨r,hr,v,H⟩ := (block_mod_four j hj).choose_spec.2
+  refine ⟨r,hr,v,fun {m B e} h0 he hv hb => H h0 he hv ?_⟩
+  have h := (enough_exchange h0 hb (lt_min (by norm_num) (block_mod_four j hj).choose_spec.1)).2 (min_le_left ..)
+  exact ⟨h.1,h.2.trans_le (min_le_right ..)⟩
 end YM.CF.Index.Section

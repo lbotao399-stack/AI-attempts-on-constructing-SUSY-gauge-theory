@@ -2,7 +2,12 @@ import YM.CF.BPress.Lute.Sums
 import YM.CF.BPress.Magnets
 /-! The reference pairing for the adjoint. It is constant and fixed by the center, so the path
 between a center translate and itself has zero winding. -/
---@upstream 3 8
+set_option autoImplicit false
+noncomputable section
+namespace YM.CF.BPress.Lute
+open Function Finset Filter NormedSpace InnerProductSpace SU SU.Pair Spin Spin.Paint Lattice Fock Complex
+open scoped Topology Matrix MatrixOrder Matrix.Norms.L2Operator BigOperators Kronecker InnerProductSpace ContDiff
+attribute [local instance] opCStarAlgebra
 namespace Music
 def basis : Op Slot := (1 : Op (Fin 1)) ⊗ₖ pairing
 lemma basis_acts : Spin.Sym basis := by
@@ -18,16 +23,8 @@ lemma wave_s (i : Fin 2) : Spin.Sym (wave i) := turn_plan basis_acts _
 lemma matter_center (z : Fin 2) : matter (Mag.center z) = 1 := by
  rcases eq_or_ne z 0 with rfl | h
  · rw [Mag.center_zero, map_one]
- have e : Mag.center z = central := by
-  obtain rfl : z = 1 := by omega
-  apply SU.group.mat_injective
-  rw [Mag.mat_center]; change _ = Matrix.diagonal (fun _ => SU.z)
-  rw [show ((1 : Fin 2)).val = 1 from rfl, pow_one, show Mag.eta = -1 from ?_]
-  · ext i j; by_cases p : i = j <;> simp [p, SU.z]
-  unfold Mag.eta
-  rw [show (2 * (Real.pi:ℂ) * Complex.I / ((2:ℕ):ℂ)) = Real.pi * Complex.I by push_cast; ring]
-  exact Complex.exp_pi_mul_I
- rw [e]; exact Subtype.ext central_matter
+ obtain rfl : z = 1 := by omega
+ change matter (central ^ 1) = 1; rw [pow_one, central_matter]
 lemma wave_eq (z : Fin 2) : wave z = basis := by
  change (matter (Mag.center z)⁻¹).val * basis * (matter (Mag.center z)⁻¹).valᵀ = basis
  rw [map_inv, matter_center, inv_one]; simp

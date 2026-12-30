@@ -190,10 +190,42 @@ theorem test_conjugation (l n : Field) : ∑ m, star (conjugation l m) * conjuga
 /-! ## Quantum theories -/
 variable (T : QuantumTheory)
 
+/-- The part of the supercurrent with coefficient `z` has no gamma trace, so it cannot stand alone in a theory with a scale. -/
+theorem test_classical_trace (ρ σ : Fin 4) (h : ρ ≠ σ) :
+    ∑ μ, (metric μ : ℂ) • (diracGamma μ * (diracGamma ρ * diracGamma σ * diracGamma μ)) = 0 := by
+  have m (μ : Fin 4) : (metric μ : ℂ) * metric μ = 1 := by unfold metric; split_ifs <;> norm_num
+  have c (a b : Fin 4) : diracGamma a * diracGamma b = (if a = b then 2 * metric a else 0 : ℂ) • 1 - diracGamma b * diracGamma a := by
+    rw [eq_sub_iff_add_eq,test_clifford]; congr 1; split_ifs <;> push_cast <;> rfl
+  have q (μ : Fin 4) : diracGamma μ * diracGamma μ = (metric μ : ℂ) • 1 := by
+    have t := test_clifford μ μ
+    rw [if_pos rfl,← two_smul ℂ] at t
+    have u := congrArg (fun X => (1/2 : ℂ) • X) t
+    simpa [smul_smul] using u
+  have e (μ : Fin 4) : (metric μ : ℂ) • (diracGamma μ * (diracGamma ρ * diracGamma σ * diracGamma μ)) =
+      (if σ = μ then 2 else 0 : ℂ) • (diracGamma μ * diracGamma ρ) - (if ρ = μ then 2 else 0 : ℂ) • (diracGamma μ * diracGamma σ) +
+        diracGamma ρ * diracGamma σ := by
+    rw [Matrix.mul_assoc (diracGamma ρ),c σ μ,Matrix.mul_sub,← Matrix.mul_assoc (diracGamma ρ),c ρ μ]
+    simp only [Matrix.sub_mul,Matrix.mul_sub,Matrix.mul_smul,Matrix.smul_mul,Matrix.mul_one,Matrix.one_mul]
+    rw [← Matrix.mul_assoc,← Matrix.mul_assoc,q]
+    simp only [Matrix.smul_mul,Matrix.one_mul,smul_sub,smul_smul,m,one_smul]
+    by_cases a : σ = μ <;> by_cases b : ρ = μ <;> simp [a,b,mul_left_comm _ (2:ℂ),m] <;> abel
+  simp only [e,Finset.sum_add_distrib,Finset.sum_sub_distrib,ite_smul,zero_smul,Finset.sum_ite_eq,Finset.mem_univ,if_true]
+  rw [c σ ρ,if_neg h.symm]; simp only [zero_smul,zero_sub,Finset.sum_const,Finset.card_univ,Fintype.card_fin]
+  module
 /-- A theory whose bilinears vanish is not interacting. -/
 theorem test_zero_rejected (h : IsWightman T) (z : ∀ u f, T.field (.bilinear u) f = 0) : ¬ Interacting T := by
-  intro i; refine i ⟨T.vacuum,h.vacuum_mem⟩ rfl ⟨0,fun s _ f g f' g' _ _ => ?_⟩
-  simp [QuantumTheory.twoPoint,z]
+  intro i; obtain ⟨⟨f,g,e⟩,_⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
+  exact e (by simp [QuantumTheory.twoPoint,z])
+/-- A scale invariant theory is not interacting in this sense. -/
+theorem test_scaling_rejected (h : IsWightman T) (d : ℝ)
+    (z : ∀ s > 0, ∀ f g f' g' : 𝓢(Space,ℂ), (∀ x, f' (s • x) = f x) → (∀ x, g' (s • x) = g x) →
+      T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩ f' g' = (s ^ d : ℝ) * T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩ f g) : ¬ Interacting T := by
+  intro i; obtain ⟨e,n⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
+  refine n ⟨d,T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩,e,fun f g f' g' a b => ?_⟩
+  refine tendsto_const_nhds.congr' ?_
+  filter_upwards [self_mem_nhdsWithin] with s hs
+  rw [z s hs f g _ _ (a s hs) (b s hs),← mul_assoc,← ofReal_mul,← Real.rpow_add hs]
+  simp
 /-- Supercharges make the energy nonnegative. -/
 theorem test_energy (S : Supersymmetry T) (ψ : T.domain) :
     ∑ α, (‖S.Qstar α ψ‖^2 + ‖S.Q α ψ‖^2) = 4 * (⟪(ψ:T.H), T.momentum 3 ψ⟫_ℂ).re := by

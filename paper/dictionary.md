@@ -75,8 +75,8 @@ with the plus sign at index 3. All names below have the prefix `Paper.`
 | Lean | Physics |
 |---|---|
 | `QuantumTheory.twoPoint` | ⟨tr λ̄λ̄ tr λλ⟩ connected |
-| `Interacting` | this function is not a power of the distance |
-| `QuantumTheory.supercurrent` | S^μ = z F_{ρσ} γ^ρ γ^σ γ^μ λ |
+| `Interacting` | this function is not zero, and no power of the distance describes it at short distance |
+| `QuantumTheory.supercurrent` | S^μ = F_{ρσ} (z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ; the second term is the anomaly |
 | `IsChargeSequence` | test functions for ∫ d³x, averaged over a short time |
 | `Supersymmetry` | Q_α with the N = 1 algebra, QΩ = 0, Q = ∫ S⁰ d³x, and [Q, tr λλ] ∝ F_{ρσ} γ^ρ γ^σ λ |
 | `TimeOrdered` | test functions supported at ordered Euclidean times |

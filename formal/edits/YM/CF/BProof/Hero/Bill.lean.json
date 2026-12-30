@@ -1,0 +1,7 @@
+{"upstream": "71c839530b90d579b305502769a3e3d29e44867916581c08e2e7178e9893edfd", "result": "fc9e4dba6a4c089343f43b0c49e3a0a65512a32c1afe21f4fe9a744dce2f5b08", "edits": [[30, 0, 36, ""],
+ [30, 82, 83, "show"],
+ [30, 84, 113, "aux U=aux V from rfl"],
+ [30, 114, 163, "sub_self,norm_zero"],
+ [30, 172, 192, "mul_nonneg xm_p"],
+ [30, 193, 212, "le"],
+ [30, 214, 287, "cd_nonneg"]]}
