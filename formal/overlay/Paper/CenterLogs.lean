@@ -25,7 +25,7 @@ def LocalFactor (K : GaugeField (N*3) → FieldOp (N*3)) (A r : ℝ) : Prop :=
       ‖w U x-w V x‖ ≤ A/2*r^R
 
 lemma real_log {K : GaugeField (N*3) → FieldOp (N*3)} {A r : ℝ}
-    (h : Controlled (fermionLinks '' backgrounds N) K (1/2^58) A r)
+    (h : Controlled (fermionLinks '' backgrounds N) K (1/2^30) A r)
     (positive : ∀ U ∈ backgrounds N,
       let z := berezin (gaussian (onSpin chargeConj*K (fermionLinks U)))/massIntegral (N*3)
       0<z ∧ z^2=(K (fermionLinks U)).det) : LocalFactor K A r := by

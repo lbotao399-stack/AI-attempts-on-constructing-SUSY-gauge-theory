@@ -38,7 +38,7 @@ theorem transverse (N : ℕ+) (q θ t : ℝ) :
     simp only [fermionLinks,wave,if_true,z,e,← arc_add]
     congr 1
     push_cast
-    ring
+    ring_nf
   simp [fermionLinks,wave,h]
 
 def response (S : GaugeField N → ℝ) (q θ t : ℝ) : ℝ :=

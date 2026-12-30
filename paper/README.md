@@ -38,8 +38,10 @@ same two-link hops and positive Berezin exponent as the article.
    subtraction of six and check a coincident product in [Step 11](reviews/b3112c580-step11.md).
    The [left-right bilinear pair](chiral-weights.md) has a strictly
    positive expectation for any two sites, even at coincidence.
-4. [Check the index](index-four.md). The explicit cap in this proof is
-   stronger than the cap needed to define the overlap operator.
+4. [Check the index](index-four.md) and the [one-plane twist](twist.md).
+   The same [plaquette cap](reviews/common-cap.md) $2^{-30}$ works
+   for both and for the two centered estimates below. The overlap
+   operator alone needs only $1/1000$.
 5. [Integrate the discarded gluino](fluctuation.md) and
    [bound the constrained gauge Hessian](gauge-fluctuation.md).
    These two calculations use the centered maps of Step 6. Compare

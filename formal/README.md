@@ -19,11 +19,15 @@ The [attempted build](../paper/reviews/40d-unchanged-closure-revalidation.md)
 did not verify the five ports. Even a successful build would still
 require comparing the two field integrals with sources.
 
-`YM.CF.Index.Section.index_mod_four` (in `overlay/YM/CF/Index/`) proves that the
-rank of the adjoint chiral projector is the same modulo four for every
-admissible gauge field. It uses only Lean's three standard axioms. It makes the
-rotation λ → iλ an exact symmetry of the lattice measure, and that symmetry
-forbids the gluino mass.
+[Step 4](overlay/Paper/Step04.lean) uses a period divisible by $2B$,
+a sufficiently large $B$ and a small plaquette cap depending on $B$.
+The index is a multiple of four. The angle $\pi/2$ in the
+[original field rotation](../paper/sources.md#axial-rotation) has
+generator $\gamma_5(1-D)$. On the doubled field the rotation is
+$\mathrm i^{\gamma_5}$. [Step 11](overlay/Paper/Step11.lean) excludes
+the equal-chirality quadratic coefficient from the weight, and from its
+interaction when a logarithm exists. The [all-period proof](../paper/index-four.md)
+uses a different construction and the explicit cap $2^{-30}$.
 
 ## The target
 

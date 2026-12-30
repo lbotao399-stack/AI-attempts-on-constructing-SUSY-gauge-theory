@@ -29,7 +29,7 @@ private lemma penalty_symmetry (r : Regular (fermionLinks U)) :
   · rw [star_add,e,add_mul,mul_add,w,hermitian _ _ r]
 
 /-- The output kernel of the positive penalty, its contact and index. -/
-theorem penalty_identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) :
+theorem penalty_identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) :
     let F := onSpin (N:=N) chargeConj
     let H := onSpin (N:=N) gammaFive
     let Q := blockGluino U
@@ -44,7 +44,7 @@ theorem penalty_identities (h : ∀ y i j, i≠j → size (plaquette U y i j) �
   intro F H Q D K X L
   let C := onSpin (N:=N*3) chargeConj
   let G := onSpin (N:=N*3) gammaFive
-  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^58) (penalty_gap c U h)
+  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^30) (penalty_gap c U h)
   have r := regular U h
   have a : Q*C=F*Q := (blockGluino_spin U _).symm
   have t : Qᵀ*F=C*Qᵀ := transpose_spin U _
@@ -64,7 +64,7 @@ theorem penalty_identities (h : ∀ y i j, i≠j → size (plaquette U y i j) �
     simpa only [latticeIndex,chiralGenerator,Matrix.one_mul,Matrix.mul_one,q] using z
 
 /-- Integrate every output word in the coupled measure. -/
-theorem penalty_integral (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) :
+theorem penalty_integral (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) :
     let C := onSpin (N:=N*3) chargeConj
     let F := onSpin (N:=N) chargeConj
     let Q := blockGluino U
@@ -78,9 +78,9 @@ theorem penalty_integral (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 
       berezinOn (gaussianOn (fromBlocks C 0 0 F))=z*(berezin (gaussian (F*L)*O)/massIntegral N) := by
   intro C F Q D K L z
   have g := penalty_gap c U h
-  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^58) g
+  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^30) g
   obtain ⟨k,y⟩ := penalty_symmetry c U (regular U h)
-  obtain ⟨p,s⟩ := normalized K (by norm_num : (0:ℝ)<1/2^58) g k y
+  obtain ⟨p,s⟩ := normalized K (by norm_num : (0:ℝ)<1/2^30) g k y
   have a : Q*C=F*Q := (blockGluino_spin U _).symm
   exact ⟨p,s,Split.factor _ D _ _ _ field_unit charge_transpose field_unit charge_transpose rfl k a u,
     Split.observable _ _ _ _ field_unit charge_transpose field_unit charge_transpose k a u⟩

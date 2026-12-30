@@ -6,7 +6,7 @@ The gauge lattice has side $6N$. Hold fixed the polar averages `blockGauge`
 on the lattice of side $2N$. Remove gauge transformations that are one
 at the cell centers. In the coordinates below, the Hessian of the Wilson
 action divided by $\beta>0$ along the constraint has spectrum in
-$[2^{-19},25]$ whenever $\|1-U_p\|\le2^{-67}$ for every fine plaquette.
+$[2^{-19},25]$ whenever $\|1-U_p\|\le2^{-30}$ for every fine plaquette.
 The constants are independent of $N$ and of the large Wilson loops.
 
 This is the quadratic part of the **Wilson action**. The cutoff, the
@@ -41,9 +41,14 @@ the tree links themselves.
 
 ## What the cutoff adds at the identity
 
+Give $a_e\in\mathfrak{su}(2)$ the norm
+$|a_e|^2=-\operatorname{tr}(a_e^2)/2$. At the identity $da$ is the
+oriented sum around a unit square, with one square per base and
+unordered axis pair.
+
 Write the smooth cutoff as $k(s)$ with $s=\operatorname{Re}\operatorname{tr}U_p$,
 $k(2)>0$. For a variation about the identity, $s(0)=2$, $s'(0)=0$,
-$s''(0)=-2|(da)_p|^2$, using the Lie algebra norm below.
+$s''(0)=-2|(da)_p|^2$, in this norm.
 Consequently the actual single-plaquette weight contributes
 
 $$
@@ -78,12 +83,8 @@ multiplication. This proves the product Haar formula after tree fixing.
 The block gauge field is unchanged by these transformations by
 [Step 6](../formal/overlay/Paper/Step06.lean).
 
-Give an infinitesimal link variable $a_e\in\mathfrak{su}(2)$ the norm
-$|a_e|^2=-\operatorname{tr}(a_e^2)/2$. The configuration norm is the
-sum of these squares over free links, followed by the square root. Extend
-$a$ by zero on tree links. At the identity $da$ denotes the oriented
-sum around a unit square, with one square per base and unordered axis
-pair. The derivative $Q_g a$ of the block field there is the average of
+The squared configuration norm is the sum of $|a_e|^2$ over free
+links. Extend $a$ by zero on tree links. The derivative $Q_g a$ of the block field there is the average of
 the oriented sums along its 81 crossing paths. Indeed the derivative
 of quaternionic normalization at one is projection onto the imaginary
 quaternions, which fixes each such sum.
@@ -143,7 +144,7 @@ Its quadratic term at one is $\beta\|da\|^2/2$.
 
 ## A separate frame on each patch
 
-Now let $\delta\le2^{-67}$ bound the doublet plaquette distance. Use
+Now let $\delta\le2^{-30}$ bound the doublet plaquette distance. Use
 left exponential coordinates $e^{a_e}U_e$. Let $d_U a$ be the list
 $\dot U_p U_p^{-1}$ of plaquette derivatives and $Q_g(U)a$ the list
 $\dot H H^{-1}$ for block links $H$, with the dot denoting variation in
@@ -233,33 +234,64 @@ The real part stays positive near zero. The derivative in $b$ is
 $Q_g(U)R$, so the implicit function theorem gives $b(0)=b'(0)=0$,
 taking the solution through the origin. This constructs a chart on
 the fiber, using the same correction for each tangent direction.
-Without the correction the second derivative of a word of length $m$
-has norm bounded by the square of the sum of its $m$ velocity norms.
-Twice differentiating the equations gives
+
+**At most three links can vary in each crossing path.** Both tree
+legs stay fixed at one. A straight step that lies on the tree also
+has zero velocity. For the path with offset $d\in\{-1,0,1\}^4$,
+differentiate the three remaining factors twice along $t a$ with
+the correction set to zero. Each factor contributes a square of its
+velocity norm, and each pair contributes twice the product. The norm
+of the result is bounded by
 
 $$
-|b''(0)(y,i)|\le 2\cdot2\cdot11^2 A^2=484 A^2 .
+\left(\sum_{\substack{0\le r<3\\\text{straight steps}}}
+ |a_{3y+d+r\hat i,i}|\right)^2
+\le 3\sum_{\substack{0\le r<3\\\text{straight steps}}}
+ |a_{3y+d+r\hat i,i}|^2 .
 $$
 
-For a plaquette, $1-\operatorname{Re}\operatorname{tr}U_p/2=|U_p-1|^2/2$.
+In the second derivative of the constraint the other term is
+$Q_g(U)R b''(0)$. The inverse of its coefficient and the scalar
+$1/|F(0)|$ each cost at most two. Averaging the paths gives
+
+$$
+\begin{aligned}
+|b''(0)(y,i)| &\le
+ \tfrac{12}{81}\sum_{\substack{d\in\{-1,0,1\}^4\\\text{cell offsets}}}
+ \sum_{\substack{0\le r<3\\\text{straight steps}}}
+ |a_{3y+d+r\hat i,i}|^2,\\
+\sum_{\substack{y,i\\\text{coarse bonds}}}|b''(0)(y,i)|
+ &\le\tfrac{36}{81}\|a\|^2=\tfrac49\|a\|^2 .
+\end{aligned}
+$$
+
+For fixed $i$ the starts $3y+d$ enumerate the fine torus once.
+Translation by $r\hat i$ preserves that count, even at $N=1$.
+
+For a plaquette,
+$1-\operatorname{Re}\operatorname{tr}U_p/2=|U_p-1|^2/2$.
 Its second derivative contributes $|(d_U a)_p|^2$
-and a remainder bounded by $\delta|\ddot U_p|$. The ordinary second
-derivatives sum in norm to at most $24\|a\|^2$ by the same four and six
-count. The correction enters once per occurrence of a crossing edge,
-six times per link. Sum the patch maxima using the eightfold incidence
-bound. For the constrained Hessian $K$ of the Wilson action divided by
-$\beta$,
+and a remainder of absolute value at most $\delta|\ddot U_p|$.
+For the terms quadratic in $a$, four factors per plaquette and
+six plaquettes per link give $24\|a\|^2$ after summing the norms.
+Each $b''(0)(y,i)$ acts on 27 crossing links, each in six plaquettes.
+For the constrained Hessian $K$ of the Wilson action divided by $\beta$,
 
 $$
 \begin{aligned}
 |\langle a,Ka\rangle-\|d_Ua\|^2|
-&\le(24+6\cdot27\cdot484\cdot8)\delta\|a\|^2
-<2^{20}\delta\|a\|^2\quad(a\ne0,\ \delta>0),\\
+ &\le(24+6\cdot27\cdot\tfrac49)\delta\|a\|^2=96\delta\|a\|^2,\\
+2^{-19}&\le512^{-2}-96\delta,\qquad 24+96\delta\le25,\\
 2^{-19}\|a\|^2&\le\langle a,Ka\rangle\le25\|a\|^2 .
 \end{aligned}
 $$
 
-At $\delta=0$ the remainder is zero. At a constrained critical point
+[The Lean calculation](../formal/overlay/Paper/Straight.lean) checks
+the translated cell partition, the straight-path sum and the scalar
+spectral estimate given the displayed tangent and derivative bounds.
+The differentiation of the nonlinear constraint is a written proof.
+
+At a constrained critical point
 this is the intrinsic second variation. Elsewhere the chart specifies
 which Hessian is meant and there is also a linear term.
 

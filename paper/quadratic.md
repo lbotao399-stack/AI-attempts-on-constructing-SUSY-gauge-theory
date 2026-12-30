@@ -78,8 +78,8 @@ B=1-Q^TQ,\quad K=BDB+Q^TQ,\quad
 X=Q^T-K^{-1}BDQ^T,\quad L=QDX .
 $$
 
-The doublet plaquette bound $2^{-67}$ gives
-$\operatorname{Re}K\ge2^{-58}1$. Since $KB=BK$, $KQ^T=Q^T$,
+The doublet plaquette bound $2^{-30}$ gives
+$\operatorname{Re}K\ge2^{-30}1$. Since $KB=BK$, $KQ^T=Q^T$,
 $QB=0$, the [lift equations](../formal/overlay/Paper/Compression.lean) are
 
 $$
@@ -125,7 +125,7 @@ K=D+Q^TQ,\quad X=K^{-1}Q^T,\quad L=1-QX.
 $$
 
 Here $K$ is the matrix in the penalized integral. For the centered
-map the same $2^{-58}$ gap applies. For the corner map use Step 7.
+map the same $2^{-30}$ gap applies. For the corner map use Step 7.
 In either case
 
 $$

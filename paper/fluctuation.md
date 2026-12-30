@@ -3,20 +3,22 @@
 [Step 7](claims.json) · [Wilson gap](regulator.md) · [Local expansions](locality.md) · [Sources](sources.md) · [Gauge fluctuations](gauge-fluctuation.md)
 
 One blocking step goes from $3N$ matter sites per axis to $N$. Fix the
-fine gauge field with all doublet plaquettes within $2^{-67}$ of the
+fine gauge field with all doublet plaquettes within $2^{-30}$ of the
 identity. Use the massless overlap operator $D$ and the matrix $Q$ of
 [`blockGluino`](../formal/overlay/Paper/Transport.lean). For every period
 and every location of the antiperiodic cuts, the compression of $D$ to
-$\ker Q$ has real part at least $2^{-58}$. This gives an inverse on the
+$\ker Q$ has real part at least $2^{-30}$. This gives an inverse on the
 discarded variables even when the full massless operator is singular.
 
 ## Where the seam enters
 
 The cell of $x$ has center $3x+\mathbf 1$ and offsets
-$r\in\{-1,0,1\}^4$. Transport to the center uses the ordered path
-`toCell 2`, two gauge links for each gluino hop. The 81 transports in
+$r\in\{-1,0,1\}^4$. The path from the center visits axes $0,1,2,3$ in order,
+using two gauge links per gluino hop. Its matrix transports the
+endpoint value back to the center. The 81 transports in
 a cell are real orthogonal on color and act trivially on spin.
-Each has coefficient $1/9$. The cells partition the fine matter sites, so
+Each has coefficient $1/9$. With $C$ the charge-conjugation matrix
+on spin and $\gamma_5$ the chirality matrix, the cell partition gives
 
 $$
 QQ^\dagger=1,\qquad Q^T=Q^\dagger,\qquad
@@ -28,7 +30,13 @@ lattices. The shift $T_i$ in the Wilson operator includes the seam sign.
 **The transport in $Q$ omits that sign.** To compare them, transport
 each value of a fine field $v$ back to its center without signs. Denote
 the resulting array by $w(x,r)$ and the product of the omitted signs
-along the same path by $\sigma(x,r)$. Let $u(x)$ be the center value.
+along the same path by $\sigma(x,r)$. Let $u(x)$ be the center value. Then
+
+$$
+(Qv)(x)=\tfrac19
+ \sum_{\substack{r\in\{-1,0,1\}^4\\\text{cell offsets}}} w(x,r).
+$$
+
 Use the site, spin and color Hilbert norm and set
 
 $$
@@ -60,65 +68,94 @@ $$
 This estimate also covers a seam through the center of a cell. Replacing
 the sum of signs by 81 in that case would be incorrect.
 
-The [Lean proof](../formal/overlay/Paper/CenterGap.lean) works with
-squares. At each center the [odd sum](../formal/overlay/Paper/OddRow.lean)
-gives, by squaring the first triangle inequality before using the path bound,
+The [squared estimate](../formal/overlay/Paper/CenterGap.lean) puts the
+smaller coefficient on the errors that enter twice. Write $e=w-\sigma u$.
+By the [odd sum](../formal/overlay/Paper/OddRow.lean),
+$\|u\|\le9\|Qv\|+9\|e\|$. Use
+$(x+y)^2\le25x^2+(25/24)y^2$, whose difference is $(24x-y)^2/24$.
+The two applications give
 
 $$
 \begin{aligned}
-\|u\|^2&\le162\|Qv\|^2+162\|w-\sigma u\|^2,\\
-\|v\|^2&\le162\|u\|^2+2\|w-\sigma u\|^2\\
-&\le26244\|Qv\|^2+26246\cdot324\|\nabla v\|^2.
+\|u\|^2&\le25\cdot81\|Qv\|^2+\tfrac{25}{24}\cdot81\|e\|^2,\\
+\|v\|^2&\le25\|e\|^2+\tfrac{25}{24}\cdot81\|u\|^2\\
+&\le\tfrac{1366875}{8}\|Qv\|^2+\tfrac{457225}{64}\|e\|^2\\
+&\le180000\|Qv\|^2+2332800\|\nabla v\|^2 .
 \end{aligned}
 $$
 
-The last factor $324$ follows also by fixing the offset. Sum the path
-cost over centers, enlarge to all starting sites, and translate each
-hop back to its origin. The axes on one path are distinct. Sum over
-the 81 offsets and use the factor four from Cauchy–Schwarz.
-[The path calculation](../formal/overlay/Paper/Walk.lean) includes
-the change of origin on a backward step.
+In the last line $7200\cdot18^2=2332800$.
+[The path calculation](../formal/overlay/Paper/Walk.lean) sums first
+over centers at fixed offset. Enlarging to all starting sites permits
+a translation for each hop, including a backward hop. The axes on a
+path are distinct. Sum over 81 offsets and use the factor four from
+Cauchy–Schwarz.
 
 ## Two small norms are incompatible
 
-Take $\|v\|=1$. The polar decomposition of the shifted Wilson operator is
-$D_W-1=(2D-1)|H_W|$, where $|H_W|=\sqrt{H_W^2}$.
-The unitary $2D-1$ makes $D$ normal and gives
-$(D+D^\dagger)/2=D^\dagger D$. By the [shift expansion](regulator.md)
-the real part of $D_W-1$ is the Wilson term minus one. Hence
+In the [Wilson expansion](regulator.md#3-the-lower-bound-without-a-square-root-loss)
+write $A_i=l_i+\mathrm i\gamma_i s_i$ for the increment along axis $i$.
+Unitarity of the signed shifts gives
+
+$$
+A_i^\dagger A_i=l_i^2+s_i^2=2l_i
+=A_i^\dagger+A_i=(1-T_i)^\dagger(1-T_i).
+$$
+
+For the Wilson operator $D_W$, the polar decomposition with
+$|H_W|=\sqrt{H_W^2}$ is
+
+$$
+D_W-1=\gamma_5 H_W=-1+
+ \sum_{\substack{i=0,\ldots,3\\\text{axes}}} A_i=(2D-1)|H_W|.
+$$
+
+The unitary $2D-1$ gives $(D+D^\dagger)/2=D^\dagger D$.
+Multiply the Wilson expansion by $(2D-1)^\dagger$ on the left.
+For $|H_W|\ge c\,1$ this yields
 
 $$
 \begin{aligned}
--1+\tfrac12\|\nabla v\|^2
-&=\operatorname{Re}\langle v,(D_W-1)v\rangle\\
-&=-\langle v,|H_W|v\rangle
-  +2\operatorname{Re}\langle D^\dagger v,|H_W|v\rangle\\
-&\le-\sqrt{1-30\epsilon}+26\|Dv\|.
+c\|v\|^2
+&\le\langle v,|H_W|v\rangle\\
+&=\|v\|^2-\tfrac12\|\nabla v\|^2-2\|Dv\|^2
+  +2\sum_{\substack{i=0,\ldots,3\\\text{axes}}}
+      \operatorname{Re}\langle Dv,A_i v\rangle,\\
+\operatorname{Re}\langle Dv,A_i v\rangle
+&\le4\|Dv\|^2+\tfrac1{16}\|A_i v\|^2,\\
+\tfrac38\|\nabla v\|^2&\le(1-c)\|v\|^2+30\|Dv\|^2 .
 \end{aligned}
 $$
 
-Here $\epsilon\le8\cdot2^{-67}=2^{-64}$ bounds the signed shift
-commutators. Since $\sqrt{1-30\epsilon}\ge1-30\epsilon$,
+Thus [the polar estimate](../formal/overlay/Paper/PolarEnergy.lean)
+costs a **square** of the overlap norm. The signed shift commutators are
+bounded by $\epsilon=8\cdot2^{-30}=2^{-27}$. We can take
+$c=1-31\epsilon/2>0$ since $c^2\le1-30\epsilon$.
+It follows that
 
 $$
-\|\nabla v\|^2\le60\epsilon+52\|Dv\|.
+\|\nabla v\|^2\le\tfrac{124}{3}\epsilon\|v\|^2+80\|Dv\|^2.
 $$
 
-If $\|Dv\|$ and $\|Qv\|$ were both at most $2^{-29}$, then
+Substitute this bound and use $180000\le2332800\cdot80$.
 
 $$
-1\le26244\cdot2^{-58}
-+8503704\left(60\cdot2^{-64}+52\cdot2^{-29}\right)<1.
+\begin{aligned}
+(1-2332800\cdot\tfrac{124}{3}\epsilon)\|v\|^2
+&\le2332800\cdot80(\|Dv\|^2+\|Qv\|^2),\\
+2332800\left(\tfrac{124}{3}2^{-27}+80\cdot2^{-30}\right)
+&=\tfrac{467775}{524288}<1 .
+\end{aligned}
 $$
 
-Rescaling the vector gives the joint estimate
+Using $\|Dv\|^2=\operatorname{Re}\langle v,Dv\rangle$ gives
 
 $$
-2^{-58}\|v\|^2\le\operatorname{Re}\langle v,Dv\rangle+\|Qv\|^2.
+2^{-30}\|v\|^2\le\operatorname{Re}\langle v,Dv\rangle+\|Qv\|^2.
 $$
 
-On $\ker Q$ the second summand vanishes. The argument uses the smaller plaquette
-cap explicitly. The $1/1000$ in `IsCutoff` alone gives a weaker estimate.
+On $\ker Q$ the last term vanishes. The $1/1000$ in
+$\mathrm{IsCutoff}$ alone does not imply the plaquette hypothesis here.
 
 ## Gaussian integration without a full inverse
 
@@ -128,7 +165,7 @@ space. Extend the compressed operator by the identity on its complement,
 $$
 K=BDB+Q^\dagger Q,\qquad
 \|K\|\le1,\qquad
-\operatorname{Re}K\ge 2^{-58}1,\qquad \|K^{-1}\|\le2^{58}.
+\operatorname{Re}K\ge 2^{-30}1,\qquad \|K^{-1}\|\le2^{30}.
 $$
 
 The charge and chirality matrices commute with $B$. The relations
@@ -147,7 +184,7 @@ $$
 $$
 
 Indeed for each $t$ the interpolated matrix has real part at least
-$2^{-58}1$. The Pfaffian ratio squared is its determinant, by the
+$2^{-30}1$. The Pfaffian ratio squared is its determinant, by the
 [finite Pfaffian calculation](sources.md). The determinant is positive
 since it is real by chirality Hermiticity, nonzero and starts at one.
 Differentiating the determinant along the segment gives its logarithmic
@@ -212,7 +249,7 @@ through this average unchanged.
 The [three local sums](locality.md) for $D$ are uniform in the volume.
 The matrices $Q,B$ use bounded stencils. The inverse argument there
 applies to $(1-t)1+tK$ uniformly for $0\le t\le1$ by its singular value
-bounds $[2^{-58},1]$. Thus $K^{-1}$, the lift, $L$ and $\log K$
+bounds $[2^{-30},1]$. Thus $K^{-1}$, the lift, $L$ and $\log K$
 have all three bounds at a positive rate, also for every fixed order of
 link differentiation. Taking the diagonal trace retains the support sum
 per site, with at most the fixed spin and color dimension as a factor.

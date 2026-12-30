@@ -61,7 +61,7 @@ lemma projection_bounds {r : ℝ} (hr : 0 < r) (lr : r < 1) (S : Set (GaugeField
   exact ⟨⟨e.1,e.2⟩,⟨f.1,f.2⟩⟩
 
 def backgrounds (N : ℕ+) : Set (GaugeField (N*3*2)) :=
-  {U | ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67}
+  {U | ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30}
 
 /-- The constrained matrix acts by one on the copied output. -/
 def discarded (cut : Lattice (N*3)) (W : GaugeField (N*3)) : FieldOp (N*3) :=
@@ -79,7 +79,7 @@ lemma fits (cut : Lattice (N*3)) (U : GaugeField (N*3*2)) :
 
 private lemma both_gaps (cut : Lattice (N*3)) (W : GaugeField (N*3))
     (hw : W ∈ fermionLinks '' backgrounds N) :
-    HasGap (1/2^58) (discarded cut W) ∧ HasGap (1/2^58) (penalized cut W) := by
+    HasGap (1/2^30) (discarded cut W) ∧ HasGap (1/2^30) (penalized cut W) := by
   obtain ⟨U,hU,rfl⟩ := hw
   rw [(fits cut U).1,(fits cut U).2]
   have g := penalty_gap cut U hU
@@ -89,8 +89,8 @@ private lemma both_gaps (cut : Lattice (N*3)) (W : GaugeField (N*3))
 and the local determinant terms, uniform in the period and seam. -/
 theorem controlled :
     ∃ C r : ℝ, 0 < C ∧ 0 < r ∧ r < 1 ∧ ∀ (N : ℕ+) (cut : Lattice (N*3)),
-      Controlled (fermionLinks '' backgrounds N) (discarded cut) (1/2^58) C r ∧
-      Controlled (fermionLinks '' backgrounds N) (penalized cut) (1/2^58) C r := by
+      Controlled (fermionLinks '' backgrounds N) (discarded cut) (1/2^30) C r ∧
+      Controlled (fermionLinks '' backgrounds N) (penalized cut) (1/2^30) C r := by
   obtain ⟨r,hr,lr,er⟩ := half_rate
   let s := √r
   let t := √s
@@ -110,7 +110,7 @@ theorem controlled :
   have ha : 0 < a := by unfold a; positivity
   have hb : 0 < b := by unfold b; positivity
   have hp : 0 < p := by unfold p; positivity
-  have gap : (0:ℝ)<1/2^58 := by norm_num
+  have gap : (0:ℝ)<1/2^30 := by norm_num
   obtain ⟨A,x,a0,x0,x1,X⟩ := controlled_of_gap (Fin 4 × Fin 3) gap
     (show 0 < 3*(3*b*a*M)*b*L+p by positivity) ht lt
   obtain ⟨D,y,d0,y0,y1,Y⟩ := controlled_of_gap (Fin 4 × Fin 3) gap (add_pos ha hp) hr lr

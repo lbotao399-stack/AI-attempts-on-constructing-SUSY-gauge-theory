@@ -16,7 +16,7 @@ noncomputable section
 variable {N : ℕ+} (c : Lattice (N*3)) (U : GaugeField (N*3*2))
 
 /-- Coarse chirality, fine index and the full kernel correspondence. -/
-theorem identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) :
+theorem identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) :
     let F := onSpin (N:=N) chargeConj
     let H := onSpin (N:=N) gammaFive
     let Q := blockGluino U
@@ -32,7 +32,7 @@ theorem identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67
   intro F H Q B D K X L
   let C := onSpin (N:=N*3) chargeConj
   let G := onSpin (N:=N*3) gammaFive
-  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^58) (integrate c U h).1
+  have u : IsUnit K.det := unit_of_gap K (by norm_num : (0:ℝ)<1/2^30) (integrate c U h).1
   have q : Q*Qᵀ=1 := orthonormal U
   have r := regular U h
   have a : Q*C=F*Q := (blockGluino_spin U _).symm
@@ -55,7 +55,7 @@ theorem identities (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67
 set_option maxHeartbeats 600000 in
 /-- The actual averaged field, with no auxiliary field in the
 observable, transforms with the fine Jacobian at every angle. -/
-theorem rotation (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) (α : ℝ) :
+theorem rotation (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) (α : ℝ) :
     let C := onSpin (N:=N*3) chargeConj
     let F := onSpin (N:=N) chargeConj
     let H := onSpin (N:=N) gammaFive

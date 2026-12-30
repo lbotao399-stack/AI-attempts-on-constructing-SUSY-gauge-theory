@@ -23,11 +23,28 @@ def check_constants():
     # Bernoulli gives (512/511)^512 > 2. Use exp(1) < 3.
     assert 1 + Q(512, 511) > 2 and k == 512 * 512
     assert 3 * (2 * (8*k+1)**4 + (8*k+1)**8) < 2**(512-332)
-    B = 2**20
-    assert 2**4 * factorial(4) * Q(3, 8**4) < 1
-    assert Q(16, 25 * 8**4)**2 > 5 * Q(64, B)**2
-    assert 32 * B**2 * 4 * Q(1, 2**67) == Q(1, B)
-    assert 8 * Q(3, 63) == Q(8, 21) and Q(8, 21)**2 < Q(1, 2)
+    # Incident ordered simplices on the smallest cover. Every vertex
+    # position is distinct for a given permutation of the four axes.
+    incident = set()
+    for perm in permutations(range(4)):
+        for pos in range(5):
+            base = tuple(-int(i in perm[:pos]) % 3 for i in range(4))
+            corners = tuple(tuple((base[i]+int(i in perm[:r])) % 3 for i in range(4))
+                            for r in range(5))
+            assert corners[pos] == (0,)*4 and len(set(corners)) == 5
+            incident.add(corners)
+    assert len(incident) == 5*factorial(4) == 120
+    assert 5*(len(incident)-1) == 595 < 599
+    t = Q(5, 64)**2
+    assert 5*(3*t**2-2*t**3) < 5*3*t**2 == Q(9375, 64**4)
+    assert 9375*600**600 < 599**599*64**4
+    B = 384
+    doublet = 4*Q(1, 2**30)
+    lower = Q(1, 64)-comb(4, 2)*B**2*doublet
+    change = Q(2, B)+3*B*doublet
+    assert lower == Q(101, 8192) and change == Q(32795, 6291456)
+    assert change/lower == Q(32795, 77568) < Q(3, 7)
+    assert (4*Q(3, 7)/2)**2 < 1-30*2*doublet
     assert sp.Matrix([[1, 2], [2, 1]]).det() == -3
 
 
@@ -132,6 +149,32 @@ def check_twist():
     a, b = (sp.I*x for x in pauli[:2])
     center = a*b*a.H*b.H
     assert center == -sp.eye(2) and sp.kronecker_product(center.conjugate(), center) == sp.eye(4)
+    # Fold noncommuting links onto the base torus. A seam conjugates
+    # the next link, even when every step crosses a seam (N = 1).
+    omega = (a, b, sp.eye(2), sp.eye(2))
+    turns = tuple((3*sp.eye(2)+4*sp.I*p)/5 for p in pauli)
+    for N in (1, 2):
+        def hop(x, i):
+            return tuple((y+(k == i)) % N for k, y in enumerate(x))
+
+        def link(x, i):
+            return turns[(i+sum((k+1)*y for k, y in enumerate(x))) % 3]
+
+        def seam(x, i):
+            return omega[i] if x[i] == N-1 else sp.eye(2)
+
+        checks = 0
+        for x, (i, j) in product(product(range(N), repeat=4), permutations(range(4), 2)):
+            u, v = link(x, i), link(x, j)
+            w, z = link(hop(x, i), j), link(hop(x, j), i)
+            h, k = seam(x, i), seam(x, j)
+            ref = h*k*h.H*k.H
+            assert ref == (-1 if {i, j} == {0, 1} and x[i] == x[j] == N-1 else 1)*sp.eye(2)
+            lifted = u*(h*w*h.H)*(k*z.H*k.H)*v.H
+            folded = (u*h)*(w*k)*(z*h).H*(v*k).H
+            assert (folded-lifted*ref).expand() == sp.zeros(2)
+            checks += 1
+        assert checks == 12*N**4
     shifts = []
     for x in pauli:
         signs = [(m*x*m.H*x).trace()/2 for m in [a, b]]
@@ -402,16 +445,31 @@ def check_cell_paths():
     sums = [sum(prod(1 if x == 0 or x != c else -1 for x, c in zip(r, seam))
                 for r in cell) for seam in cell]
     assert min(sums) == 1 and max(sums) == 81
-    assert 60*Q(1, 2**64)+52*Q(1, 2**32) < Q(1, 2**26)
-    assert 81*Q(1, 2**32)+1476*Q(1, 2**13) < 1
-    cap = Q(1, 2**67)
+    cap = Q(1, 2**30)
+    eps = 8*cap
+    assert 0 < 1-Q(31, 2)*eps and (1-Q(31, 2)*eps)**2 <= 1-30*eps
+    assert 25*81*Q(25, 24)*81 == Q(1366875, 8) < 180000
+    assert 25+(Q(25, 24)*81)**2 == Q(457225, 64) < 7200
+    assert 7200*4*81 == 2332800 and 180000 < 2332800*80
+    assert 2332800*(Q(124, 3)*eps+80*cap) == Q(467775, 524288) < 1
+
+    # The smallest fine gauge torus has two coarse cells per axis.
+    # Count the straight steps of all paths, retaining repeated edges.
+    for i in range(4):
+        shifts = [dict() for _ in range(3)]
+        for y, d in product(product(range(2), repeat=4), cell):
+            for r in range(3):
+                x = tuple((3*y[k]+d[k]+r*(i == k)) % 6 for k in range(4))
+                shifts[r][x] = shifts[r].get(x, 0)+1
+        assert all(len(s) == 6**4 and set(s.values()) == {1} for s in shifts)
     assert 18**2*648 == 209952 and 648 < 26**2
-    assert 2*(9*11**2 + 18*11 + 9*11) <= 3000
+    assert 2*(9*11**2 + 18*11 + 9*11) <= 3000 and 3000*cap < Q(1, 2)
     assert 18*150 + 3000 <= 6000
     assert 26*18 < 512*(1-26*6000*cap)
-    assert 24+6*27*484*8 < 2**20
-    assert Q(1, 512**2)-2**20*cap > Q(1, 2**19)
-    assert 24+2**20*cap < 25
+    assert 2*2*3*Q(3, 81) == Q(4, 9)
+    assert 24+6*27*Q(4, 9) == 96
+    assert Q(1, 512**2)-96*cap > Q(1, 2**19)
+    assert 24+96*cap < 25
 
 
 def check_nonnormal():

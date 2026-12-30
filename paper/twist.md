@@ -20,10 +20,10 @@ bound on the interacting ratio after removal of the cutoff.
 Call the physical ensemble A. In the comparison ensemble P the
 gluino is periodic in spin. On the covering lattice the link field
 is conjugated on going through a period by
-$\Omega_1=\mathrm i\sigma_1$ and $\Omega_2=\mathrm i\sigma_2$ on the
-first two axes, and by one on the other two. Here $\sigma_1,\sigma_2$
+$\Omega_0=\mathrm i\sigma_1$ and $\Omega_1=\mathrm i\sigma_2$ on axes
+$0,1$, with $\Omega_2=\Omega_3=1$. Here $\sigma_1,\sigma_2$
 are the first two Pauli matrices. Their anticommutation makes the two
-conjugations commute. Require $\|U_p-1\|\le 2^{-67}$ for every **lifted**
+conjugations commute. Require $\|U_p-1\|\le 2^{-30}$ for every **lifted**
 fine plaquette. The [cutoff](cutoff.md) allows this choice.
 
 Take the two-link product $V$ starting at the odd fine site. On a matter
@@ -39,11 +39,23 @@ precisely on a square crossing both twisted seams. The two products obey
 
 $$
 g_p=V_p h_p,\qquad
-\|g_ph_p^{-1}-1\|=\|V_p-1\|\le 4\cdot2^{-67}=2^{-65}.
+\|g_ph_p^{-1}-1\|=\|V_p-1\|\le 4\cdot2^{-30}=2^{-28}.
 $$
 
-This remains true at $N=1$. The four fine plaquettes are compared on
-the cover before the endpoints are identified. Bounding $\|g_p-1\|$
+At $N=1$ write $V_i$ for the two-link product at the unique matter
+site in direction $i$. The lifted and folded loops are
+
+$$
+\begin{aligned}
+V_p&=V_i(\Omega_i V_j\Omega_i^\dagger)
+   (\Omega_j V_i^\dagger\Omega_j^\dagger)V_j^\dagger,\\
+g_p&=(V_i\Omega_i)(V_j\Omega_j)(V_i\Omega_i)^\dagger(V_j\Omega_j)^\dagger
+   =V_p(\Omega_i\Omega_j\Omega_i^\dagger\Omega_j^\dagger).
+\end{aligned}
+$$
+
+The four fine plaquettes are compared on the cover before the
+endpoints are identified. Bounding $\|g_p-1\|$
 by this number at the seam would be incorrect.
 
 Use the real four-dimensional space of quaternions represented by
@@ -56,10 +68,10 @@ g_p P h_p^\dagger=V_pP .
 $$
 
 The action is orthogonal. Its complexification acts on all complex
-two-by-two matrices. Its plaquette error is at most $2^{-65}$.
-For conjugation by $g$ the error is at most $2^{-64}$, and for
+two-by-two matrices. Its plaquette error is at most $2^{-28}$.
+For conjugation by $g$ the error is at most $2^{-27}$, and for
 conjugation by $h$ it is zero. All three Wilson kernels therefore
-have squared gap at least $1/2$ by the
+have squared gap at least $1-30\cdot2^{-27}$ by the
 [commutator proof](regulator.md#3-the-lower-bound-without-a-square-root-loss).
 
 ## Compare the ranks before reducing modulo four
@@ -74,16 +86,18 @@ $$
 r_{\mathrm{Ad}\,g}+r_{\mathrm{Ad}\,h}+2r_{\mathbf 1}=2r_{g,h}.
 $$
 
-On the enlarged periodic lattice of side $3BN$, $B=2^{20}$,
+On the enlarged periodic lattice of side $3BN$, $B=384$,
 apply [the simplex construction](index-four.md#a-slowly-varying-pair-of-doublets)
 to **two copies of the mixed transport**. It only uses real dimension
-eight, preservation of the norm, and the plaquette bound $2^{-65}$.
-Indeed the excluded fractions are bounded by $384\cdot3/8^4<1$,
-and transporting the convex combination to the lower corner costs
-at most $32B^2 2^{-65}=1/B$. Its norm is greater than $63/B$.
-The two quaternionic matrices $P_0,P_1$ after normalization form a unit
-pair whose change under mixed transport along any edge has norm at most
-$3/63=1/21$.
+eight, preservation of the norm, and the plaquette bound $2^{-28}$.
+Multiplication on either side preserves the independent uniform
+directions at the vertices of any one simplex. The probability bound
+$9375/64^4$ and the simultaneous choice therefore apply unchanged.
+Transporting a convex combination to the lower corner costs at most
+$6B^2 2^{-28}$, leaving its norm greater than $101/8192$. The
+edge error is at most $2/B+3B\,2^{-28}$. After normalization the
+pair of quaternionic matrices $P_0,P_1$ changes by less than $3/7$
+under mixed transport along any edge.
 
 For the two matrix arguments $v,w$ use the same map as in the
 [periodic calculation](index-four.md#the-eight-dimensional-comparison),
@@ -111,8 +125,11 @@ two equivalent complex mixed actions. On two-by-two matrices the adjugate
 is linear, unitary for the Hilbert–Schmidt norm and satisfies
 $\operatorname{adj}(hw'g^\dagger)=g\operatorname{adj}(w')h^\dagger$.
 
-Conjugation by the sitewise $K$ therefore compares two kernels within
-$8/21<1/\sqrt2$ in norm. The straight segment stays invertible.
+The two spin projections on one axis are orthogonal and commute with
+the mixed transports. Thus conjugation by the sitewise $K$ compares
+the kernels within $4\cdot3/7=12/7$ in norm. The straight segment
+stays invertible since its distance to the nearer endpoint is at most
+$6/7<\sqrt{1-30\cdot2^{-27}}$.
 The ranks agree on the cover. The edge actions used here are periodic
 matrices after folding in the seams. Decomposition into Bloch phases,
 then continuous removal of the phases within the gap, multiplies every
@@ -122,9 +139,16 @@ The flat reference adjoints commute. In the three Pauli directions their
 two seam signs are $(+,-),(-,+),(-,-)$. Each free momentum has two
 positive eigenvalues, hence $r_{\mathrm{Ad}\,h}=6N^4$ and
 $r_{\mathbf 1}=2N^4$. The mixed action has a real orthonormal basis.
-In that basis complex conjugation followed on spin by
-[`realForm`](../formal/overlay/Paper/Symmetry.lean) commutes with
-the Wilson kernel and squares to $-1$. Each eigenspace has even
+In that basis use [the real spin matrix](../formal/overlay/Paper/Symmetry.lean)
+$J=\operatorname{diag}(\mathrm i\sigma_2,\mathrm i\sigma_2)$. It obeys
+
+$$
+J\overline{\gamma_\mu}=\gamma_\mu J,\qquad
+J\overline{\gamma_5}=\gamma_5 J,\qquad J\bar J=-1 .
+$$
+
+Complex conjugation followed by $J$ therefore commutes with the
+Hermitian Wilson kernel and squares to $-1$. Each eigenspace has even
 complex dimension. Indeed a unit vector and its image are orthogonal
 by antiunitarity, and the orthogonal complement of the pair is
 invariant. In particular $r_{g,h}$ is even. This proves
@@ -163,8 +187,9 @@ the ratio of the two fermion integrals there. The partition functions in Step 30
 
 In the notation of the [free Wilson symbol](november.md), put
 $\omega(p)=\sqrt{b(p)^2+S(p)}$ and let
-$u(p)=(1+b(p)/\omega(p))/2$. The two conjugate eigenvalues of $D(p)$
-each occur twice and their product is $u(p)$. Thus the spin determinant
+$u(p)=(1+b(p)/\omega(p))/2$. The eigenvalues of $D(p)$ form
+a conjugate pair counted twice, allowing coincidence at corners.
+The product of the pair is $u(p)$. Thus the spin determinant
 is $u(p)^2$. The mass-one orientation takes the positive square root of
 the **full** determinant. Each color contributes exactly one factor of
 $u(p)$ per momentum.

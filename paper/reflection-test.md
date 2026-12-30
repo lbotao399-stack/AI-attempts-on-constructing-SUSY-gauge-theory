@@ -118,6 +118,30 @@ $$
  < -76969108 .
 $$
 
+[The Lean calculation](../formal/overlay/Paper/ReflectionModes.lean)
+starts from this grouped mode formula. The two positive or zero
+cosines are $\cos((4-j)\pi/16)$ and $\cos((4+j)\pi/16)$ for
+$0\le j\le4$. The other two are their negatives. In both charged
+colors together the spatial multiplicities are $16,48,48,16$.
+[Dyadic intervals](../formal/overlay/Paper/Dyadic.lean) in units
+of $2^{-256}$ enclose each positive factor. Sixteen integer Newton
+iterations propose square-root bounds. Squaring both endpoints
+checks the proposal. [Kernel reduction](../formal/overlay/Paper/ReflectionBounds.lean)
+verifies all four ratios and the strict eigenvalue bounds.
+
+For the eight histories the signed quadratic form is eight times
+the eigenvalue. Even an entrywise error at most $9/10^8$ leaves it
+negative, since
+
+$$
+ -8\cdot76969108+10^{14}\cdot64\cdot9/10^8=-39752864<0.
+$$
+
+[The matrix proof](../formal/overlay/Paper/ReflectionMatrix.lean)
+includes this stability estimate and rescaling by positive slab
+weights. The identification with the lattice Pfaffian above and the
+gauge integration below are separate written arguments.
+
 For [any even $N\ge4$](reflection-modes.md) one can use a finite list
 of rotations about the same axis and real coefficients with a negative
 quadratic form. The rest of the proof only uses that strict inequality.

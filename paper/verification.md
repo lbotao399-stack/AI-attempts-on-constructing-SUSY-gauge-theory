@@ -30,6 +30,15 @@ specified **lattice** bilinears. It supplies no lower bound after
 renormalization. [The interaction criterion](interaction.md) states
 what a control of the short-distance limit would imply.
 
+The [common plaquette bound](reviews/common-cap.md) illustrates the
+distinction. Lean checks the polar estimate for the discarded gluino,
+the straight path count and the local probability implication. The
+derivation of the gauge Hessian and the geometry of the index proof
+also use written arguments. For the [negative norm](reflection-test.md),
+the kernel checks the radical bounds and the signed finite sum at
+period four. The identification with the Pfaffian and the integration
+over the intervening links are separate calculations.
+
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
 members of a mutual inductive definition and rejects unsafe or partial
@@ -47,25 +56,25 @@ therefore count different objects.
 
 | Check on 30 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 317 + 1 = 341 |
-| Declarations replayed from an empty Lean environment | 79,673 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,521 |
-| Project modules among them | 195 |
-| Export bytes | 753,964,399 |
-| Records accepted by con-ron in verified mode | 78,009 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 334 + 1 = 358 |
+| Declarations replayed from an empty Lean environment | 79,799 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,528 |
+| Project modules among them | 202 |
+| Export bytes | 756,529,494 |
+| Records accepted by con-ron in verified mode | 78,134 |
 
 Export SHA-256
-**0ad50b5b7fc95a585a26f0b98664c59780d4617d37f0d3fa003869fd59557cd3**.
+**a8626b1f8766c14d095c82d551f73ee57370217c26cb7e73daa0aab709d0de47**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 195 project modules, 27 equal their November inputs byte for
+Of the 202 project modules, 27 equal their November inputs byte for
 byte. Three modify the corresponding file in place, namely
 **YM.CF.Cubes.Refine**, **YM.CF.Lattice.Slow** and **YM.CF.Matter.Rep**.
 Ten adapt modules of **YM.CF.Cubes** to the index proof. The remaining
-155 have new project paths. The replay prints the classification for
+162 have new project paths. The replay prints the classification for
 each file and the original path of each adaptation.
 
 ## The first unverified inputs
@@ -74,7 +83,7 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,722 project modules. The selected modules reach 211, including
+16,729 project modules. The selected modules reach 218, including
 imports from which no declaration is used.
 
 The files for Steps 08–10, 12 and 13 also avoid that particular import.

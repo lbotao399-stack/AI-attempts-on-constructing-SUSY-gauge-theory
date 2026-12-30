@@ -8,7 +8,7 @@ hops, signs and half-overlap operator $D$ of the
 color, the following implication holds for **every** positive integer $N$.
 
 $$
-\max_{\text{fine plaquettes }p}\|U_p-1\|_{\rm op}\le 2^{-67}
+\max_{\text{fine plaquettes }p}\|U_p-1\|_{\rm op}\le 2^{-30}
 \quad\Longrightarrow\quad
 \nu=\operatorname{Tr}\gamma_5(1-D)\in4\mathbb Z .
 $$
@@ -24,10 +24,11 @@ The all-side result below is an analytic proof.
 For a representation $R$, let $r_R$ count the positive eigenvalues of its
 Hermitian Wilson operator $H_W$, with multiplicity. The
 [plaquette comparison](regulator.md#2-which-plaquettes-enter-the-sign-function)
-bounds every matter plaquette in the doublet by $4\cdot2^{-67}=2^{-65}$
-in distance from one, and in the adjoint by $2^{-64}$. Both kernels
-have $H_W^2\ge1/2$. This bound persists for arbitrary unit complex phases
-on the seams, since those phases cancel around each square.
+bounds every matter plaquette in the doublet by $4\cdot2^{-30}=2^{-28}$
+in distance from one, and in the adjoint by $2^{-27}$. Both kernels
+have $H_W^2\ge(1-30\cdot2^{-27})1$. This bound persists when each
+direction has its own constant unit seam phase. The phases cancel
+around each square.
 
 There are $12N^4$ adjoint spin-color-site slots and
 $\operatorname{Tr}\gamma_5=0$. Hence
@@ -50,7 +51,7 @@ It follows that $\nu=4(4N^4-r_{\mathbf2})$.
 ## Why one may work on a cover
 
 Repeat the matter links with period $N$ on a torus of side $3BN$, where
-$B=2^{20}$. Impose the antiperiodic condition on the large torus by
+$B=384$. Impose the antiperiodic condition on the large torus by
 extending spinors to its cover. The translations by $N$ in the four axes
 commute with one another and with the kernel. Each has $(3B)$-th power
 $-1$. For each tuple of phases $z_\mu^{3B}=-1$, an arbitrary spinor on the
@@ -70,45 +71,78 @@ This argument uses **no** division of a congruence modulo four.
 Work on the enlarged matter lattice. Divide it into cubes of side $B$.
 There are $3N\ge3$ cubes along each direction. In each cube order the
 four relative coordinates and cut along the ties. This gives $4!$ simplices
-whose induced face subdivisions agree. There are at most $2^4 4!=384$
-incident simplices at any grid vertex.
+whose induced face subdivisions agree. Each grid vertex lies in
+**120 simplices**. For each of the $4!$ permutations of the axes and
+each of the five positions in the corresponding chain of corners,
+subtract the steps preceding that position. This recovers the unique
+lower corner. No two positions coincide on this torus.
 
-At each grid vertex choose a unit vector $p$ in two copies of the
-doublet, regarded as the real unit sphere in dimension eight. For each
-simplex transport its five vertex values to the lower corner of its cube,
-using a fixed coordinate order. All transports of these auxiliary vectors
-are periodic and use the two-link doublet transports without spin signs.
+At each grid vertex choose independently a uniform unit vector $p$ in
+two copies of the doublet, regarded as a real space of dimension eight.
+For each simplex transport its five vectors to the lower corner of its
+cube in a fixed coordinate order. These transports are periodic and use
+the two-link doublet matrices without spin signs. They are deterministic
+orthogonal maps, so the five resulting vectors are independent and uniform.
 
-Choose the vertices successively. In each incident simplex exclude the
-vectors that after transport have distance at most $1/8$ from the real
-span of the earlier transported vectors. This span has dimension at most
-four. Enlarge it to a four-plane. For uniform surface measure the squared
-distance to this plane has density $6t(1-t)$ on $[0,1]$. Indeed split a
-standard real Gaussian into two four-dimensional blocks. Their independent
-squared lengths each have density $s e^{-s/2}/4$ for $s>0$ by radial
-integration. Substituting the total squared length and the fraction in the
-orthogonal block leaves $t(1-t)$ with integral $1/6$. Consequently the
-excluded fraction at one vertex is at most
+Call a simplex bad if **some convex combination** of the transported
+vectors has norm at most $1/64$. This is a measurable event since the
+minimum over the compact set of coefficients is continuous in the vectors.
+At least one coefficient is at least $1/5$. Project onto the orthogonal
+complement of the real span of the other four vectors. The corresponding vector must have
+distance at most $5/64$ from that span.
 
-$$
-384\int_0^{1/64}6t(1-t)\,dt
-\le\frac{384\cdot3}{8^4}<1 .
-$$
-
-Thus a choice exists at every stage, uniformly in the number of cubes.
-For each simplex the real matrix with the five transported vectors as
-columns has product of singular values at least $8^{-4}$ by successive
-orthogonal projection. Their squared sum is five, so the largest four
-have product at most $(5/4)^2$. Its smallest singular value is at least
-$16/(25\cdot8^4)$. Every convex combination of these columns has norm at
-least
+Condition on the other four and enlarge their span to a four-plane.
+For a uniform direction the squared distance to this plane has density
+$6t(1-t)$ on $[0,1]$. Indeed split a standard Gaussian into two
+four-dimensional blocks. Each squared length has density $s e^{-s/2}/4$
+for $s>0$ by radial integration. Changing variables to the total squared
+length and the fraction in the orthogonal block leaves a factor $t(1-t)$
+whose integral is $1/6$. The union bound over the five positions gives
 
 $$
-\frac{16}{25\cdot8^4\sqrt5}>\frac1{16384}=\frac{64}{B},
+\Pr(\text{bad simplex})
+\le 5\int_0^{(5/64)^2}6t(1-t)\,dt
+\le \frac{9375}{64^4}
+<\frac1{600}\left(\frac{599}{600}\right)^{599}.
 $$
 
-since five nonnegative coefficients summing to one have Euclidean norm
-at least $1/\sqrt5$.
+The last comparison is the integer inequality
+$9375\cdot600^{600}<599^{599}64^4$.
+
+### A simultaneous choice independent of the volume
+
+Two simplices are neighbors if they are distinct and share a vertex.
+There are at most $5(120-1)=595$ neighbors of a simplex. Its bad event
+is independent of the **joint** event that any collection of
+non-neighbors other than itself is good, since their vertex sets avoid
+all five of its vertices.
+
+For a set $S$ of simplices write $p(S)$ for the probability that all
+of them are good. Put $c=599/600$. For $i\notin S$ we claim
+
+$$
+p(S\cup\{i\})\ge c\,p(S).
+$$
+
+Induct on the size of $S$. Delete the neighbors of $i$ in $S$, leaving
+$T$. Restore the deleted simplices one at a time. The induction
+hypothesis applies at each restoration, so $p(S)\ge c^{599}p(T)$.
+This also holds for the empty set, with no restorations. Therefore
+
+$$
+\begin{aligned}
+p(S)-p(S\cup\{i\})&\le\Pr(T\text{ good and }i\text{ bad})\\
+&=p(T)\Pr(i\text{ bad})\le(1-c)c^{599}p(T)\le(1-c)p(S).
+\end{aligned}
+$$
+
+Starting from $p(\varnothing)=1$ gives probability at least
+$c^{24(3N)^4}>0$ of avoiding every bad simplex.
+[The Lean proof](../formal/overlay/Paper/Simplex.lean) checks this
+finite probability argument and the numerical threshold. The geometric
+probability bound and the construction below are written arguments.
+
+### Interpolation on the matter lattice
 
 At a matter site $x$ take the barycentric combination with each contributing
 vertex first transported to $x$, in fixed coordinate order. Denote this
@@ -117,30 +151,33 @@ contribute, and the coordinate paths lie in that face whenever a coordinate
 is fixed. On a tie inside a cube the same rule uses the same endpoints
 and paths. The result is single valued and periodic.
 
-To compare with the combination at the lower corner with these same
-coefficients, continue the paths from $x$ to that corner. Their lengths
-are at most $8B$. Sort the directed steps by coordinate, preserving order
-within each coordinate, then cancel backtracking. Every intermediate
-path stays in the cube because every one-coordinate projection follows
-the original sequence. Each swap costs at most $2^{-65}$ by unitarity and
-the matter plaquette bound, including reversed orientations. There are
-fewer than $(8B)^2/2$ swaps, hence
+To read the same combination at the lower corner, follow its ordered
+path to $x$ and then the ordered path from $x$ to the vertex. The
+matrices transport vectors back to the path origin. Sort the combined
+word by coordinate, preserving order on each axis, then cancel
+backtracking. Only a step of the second path passing a higher axis
+of the first path costs a swap. There are six such ordered pairs of
+axes and at most $B^2$ swaps per pair. Each intermediate path stays in
+the cube since each one-coordinate projection keeps its original order.
+Each swap costs at most $2^{-28}$, including for reversed orientations.
+Thus
 
 $$
-32 B^2\,2^{-65}=1/B,\qquad \|v(x)\|>63/B .
+\|v(x)\|>\tfrac1{64}-6B^2\,2^{-28}=\tfrac{101}{8192}.
 $$
 
-A unit lattice edge lies in a closed simplex. Along it the one moving
-coordinate never crosses a fixed integer coordinate in its interior.
-The barycentric coefficients are successive differences of the ordered
-coordinates divided by $B$, including the two endpoints $0,B$.
-Their total absolute change is $2/B$. For the vertex transports at the two
-ends, first continue along the edge, then apply the same sorting argument
-to paths of length at most $4B+1$. Writing $V_\mu(x)$ for the two-link
-doublet transport acting on both copies, this gives
+A unit lattice edge lies in a closed simplex. Its moving coordinate
+cannot cross a fixed integer coordinate in the open edge. The barycentric
+coefficients are the successive differences of the ordered coordinates
+including $0,B$, divided by $B$. Their total absolute change is $2/B$.
+To compare a vertex transport at the two ends, prepend the edge to the
+ordered path from its head. Only that one step needs to move, past
+at most $3B$ others. With $V_\mu(x)$ the two-link doublet transport
+acting on both copies,
 
 $$
-\|V_\mu(x)v(x+\hat\mu)-v(x)\|\le 2/B+1/B.
+\|V_\mu(x)v(x+\hat\mu)-v(x)\|
+\le \tfrac2B+3B\,2^{-28}=\tfrac{32795}{6291456}.
 $$
 
 For nonzero vectors $u,w$ the identity
@@ -153,7 +190,7 @@ $$
 gives the unit extension $p(x)=v(x)/\|v(x)\|$ with
 
 $$
-\|V_\mu(x)p(x+\hat\mu)-p(x)\|\le3/63=1/21 .
+\|V_\mu(x)p(x+\hat\mu)-p(x)\|\le\tfrac{32795}{77568}<\tfrac37 .
 $$
 
 ## The eight-dimensional comparison
@@ -196,20 +233,31 @@ form intertwines the doublet with its dual.
 
 Act by $K(p(x))$ at each site and leave spin untouched. The preceding
 transport estimate bounds the difference between the corresponding
-conjugated forward shifts by $1/21$. Taking adjoints gives the same bound
-for the reverse shifts. The seam signs are common to both sides. The
-coefficients of the two shifts in the Wilson operator are
-$-(1-\gamma_\mu)/2$ and $-(1+\gamma_\mu)/2$, each of norm one.
-The Hermitian kernels after identification therefore differ by at most
+conjugated forward shifts by $3/7$. Taking adjoints gives the same
+bound for the reverse shifts. The seam signs are common to both sides.
+
+For each axis write $\Delta$ for the forward shift difference. The
+coefficients of the forward and reverse shifts in the Wilson operator
+are the negatives of the orthogonal projections
+$P_\mp=(1\mp\gamma_\mu)/2$. Both commute with $\Delta$ and
+$\Delta^\dagger$ since all transports act trivially on spin. For any
+spinor $\psi$,
 
 $$
-4\cdot2/21=8/21<1/\sqrt2 .
+\begin{aligned}
+\|(P_-\Delta+P_+\Delta^\dagger)\psi\|^2
+ &=\|\Delta P_-\psi\|^2+\|\Delta^\dagger P_+\psi\|^2\\
+ &\le(3/7)^2(\|P_-\psi\|^2+\|P_+\psi\|^2)=(3/7)^2\|\psi\|^2 .
+\end{aligned}
 $$
 
-Every point on the line segment between them has norm on each unit vector
-at least $1/\sqrt2-8/21>0$. No eigenvalue crosses zero. Equality of
-positive ranks and additivity over the indicated summands give the
-claimed equality on the cover and hence on the original torus.
+Multiplication by $\gamma_5$ is unitary. The two Hermitian kernels
+therefore differ by at most $4\cdot3/7=12/7$ in norm. Every point
+on their segment lies within $6/7$ of **one** endpoint. Both endpoint
+kernels have norm on each unit vector at least
+$\sqrt{1-30\cdot2^{-27}}>6/7$. The segment stays invertible.
+Equality of positive ranks and additivity over the indicated summands
+give the claimed equality on the cover and hence on the original torus.
 
 The argument concerns periodic SU(2) gauge fields with no imposed center
 background. [The one-plane twist](twist.md) instead uses two matrix

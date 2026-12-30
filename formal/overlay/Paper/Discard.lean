@@ -82,7 +82,7 @@ lemma transpose_spin (S : Matrix (Fin 4) (Fin 4) ℂ) :
   have h := congrArg Matrix.transpose (blockGluino_spin U Sᵀ)
   simpa only [transpose_mul,spin_transpose,transpose_transpose] using h
 
-lemma regular (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) :
+lemma regular (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) :
     Regular (fermionLinks U) := fun y i j n => (small U h y i j n).trans (by norm_num)
 
 lemma hermitian (h : Regular (fermionLinks U)) :
@@ -124,7 +124,7 @@ lemma symmetry (h : Regular (fermionLinks U)) :
 
 /-- The exact physical-background integral over all discarded modes.
 The only denominator on the left is the fixed unit-mass integral. -/
-theorem integrate (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67) :
+theorem integrate (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^30) :
     let C := onSpin (N:=N*3) chargeConj
     let F := onSpin (N:=N) chargeConj
     let Q := blockGluino U
@@ -134,15 +134,15 @@ theorem integrate (h : ∀ y i j, i≠j → size (plaquette U y i j) ≤ 1/2^67)
     let X := Qᵀ-K⁻¹*(B*D*Qᵀ)
     let L := Q*D*X
     let z := berezin (gaussian (C*K))/massIntegral (N*3)
-    HasGap (1/2^58) K ∧ 0<z ∧ z^2=K.det ∧
+    HasGap (1/2^30) K ∧ 0<z ∧ z^2=K.det ∧
     ∀ O : Grassmann N, berezin (gaussian (C*D) * subst Q O)/massIntegral (N*3) =
       z * (berezin (gaussian (F*L)*O)/massIntegral N) := by
   intro C F Q B D K X L z
-  have g : HasGap (1/2^58) K := discard_gap Q B D (orthonormal U) (real U) rfl
+  have g : HasGap (1/2^30) K := discard_gap Q B D (orthonormal U) (real U) rfl
     (by norm_num) (penalty_gap c U h)
   have r := regular U h
   obtain ⟨t,a⟩ := symmetry c U r
-  obtain ⟨p,s⟩ := normalized K (by norm_num : (0:ℝ)<1/2^58) g t a
+  obtain ⟨p,s⟩ := normalized K (by norm_num : (0:ℝ)<1/2^30) g t a
   refine ⟨g,p,s,fun O => ?_⟩
   exact Compression.observable Q B D K C F (orthonormal U) rfl rfl (unit_of_gap K (by norm_num) g)
     (blockGluino_spin U _).symm (transpose_spin U _) (overlap_transpose _ _ r)
