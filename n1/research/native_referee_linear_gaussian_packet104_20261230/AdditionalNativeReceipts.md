@@ -1,0 +1,5 @@
+# Additional exact author replay receipts
+
+- OriginalActualPositiveOddFibre851.lean SHA256 f8df4ddd1577919f7ac4f3cbd9200cbf20cf6c33939ccaf6a437d9a986dc9ed4, Lean 4.32.0 standard trust stdin exit 0 reported, 1 standard-axiom theorem. One actual positive reflected source plus conull common predicates selects an odd fibre. No full selected-sector adapter is claimed native.
+- OriginalActualCentralWordGram851.lean SHA256 40ac0bdf79d0fc1cb5599db8935398277dd59cbfa0b7b29623649a4330f82864, same native compiler reported exit 0, 4 standard-axiom theorems. Actual localized pairwise physical inner identities imply the quadratic read, simultaneous PSD and bounded operator norm on the same Gram fibre. Full physical source remains named.
+- ActualFourSlotMagnitude432.lean SHA256 10da6e5aebebd72e6e018bfbcab1b1fa3997e0c4a28ca49f186f66799752693e, strict Lean 4.32.0 exit 0 reported by source author, 3 standard-axiom theorems. Four actual missing creation slots, Boolean masks and exact fixed-prefactor rescaling. No new all-depth producer.

@@ -1,0 +1,11 @@
+<replay>/src/Step18Packet/HierarchyTranslationLaws.lean:15:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step18.Canonical.reflectPoint_sub_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.schwartzTensor_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_translate_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.flip_timeVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.flip_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_time_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_space_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+{
+  "adaptations": [
+    {
+      "path": "review/compact-review-audit.log",
+      "original_sha256": "6e4afdaca82c0ded00ca04a4669b3e26531e8be210c0027281ee8d202c6bc552",
+      "public_sha256": "70e1a41409ccc30f22108a09a8a61fdf03da7e6ce87790c0a9e36f32dae60f12"
+    },
+    {
+      "path": "review/physical-review-audit.log",
+      "original_sha256": "42c7cd0c5c25cfa7a9816eb5e52a345e1039cc9a0f1278bc2365c805bd9f631f",
+      "public_sha256": "0e5097828a0fa334f3b891c45287e94170fe5fb80012663a613f70da58a6d95b"
+    },
+    {
+      "path": "review/target-reflection-sha256.txt",
+      "original_sha256": "364f27b99855461b677a0c12a7de6f86a7cf596fc03019bd0788491b644213ff",
+      "public_sha256": "1c543f9fee68a717727ce268451beaef6f760076c1066c7a51ceafcaaf28a266",
+      "reason": "same exact source copied from review/ to production words/"
+    },
+    {
+      "path": "replay/full-physical-replay.log",
+      "original_sha256": "f5ba98deb4ff23773a264ed1c39dee796b90f0b003011c42436e25675a4c2fc8",
+      "public_sha256": "ae1df0de30eda0bee6ee6db7bdaea240565ffb9d9f9eb629026fe67cb1e9661b",
+      "reason": "redact local replay paths"
+    },
+    {
+      "path": "replay/CanonicalWords.log",
+      "original_sha256": "dbf924fdc4055087d6b2cae5fccb32d565be1d4f3c3eaec97200b14474685e13",
+      "public_sha256": "86f9f2b34b7af3ddbe4abf91482071be354461ac347d792ed422e0cb9c58c999",
+      "reason": "redact local replay paths"
+    },
+    {
+      "path": "replay/GradedPhases.log",
+      "original_sha256": "64fc9e784eb67363ecd31210f93ec2a0f5e5486c857b600c5bf45a9d2284dbbb",
+      "public_sha256": "8857de29b790f7423ba44cfe439ab20b77b46112bf8320fb1790a9b3a1cf5d38",
+      "reason": "redact local replay paths"
+    },
+    {
+      "path": "replay/HierarchyTranslationLaws.log",
+      "original_sha256": "3def9735e1cc265be9adf847eb3f6b093d8447711ed6148acf2320740b0bacb6",
+      "public_sha256": "f87af38f96170dbeb22b5ac302ad71cc86ff086d819cb9072eaef4df75ac8b37",
+      "reason": "redact local replay paths"
+    },
+    {
+      "path": "replay/PhysicalCompactReconstruction.log",
+      "original_sha256": "2bb515f56212196fc1f8355ae290cd9603f598a78fd086620f381fa0c12735f4",
+      "public_sha256": "8bc798e5c23f8c8afa20a924008e93f50d4a729baca065180491198b3a75948f",
+      "reason": "redact local replay paths"
+    }
+  ],
+  "scope": "local replay path renaming and reflection proof path only; no Lean source edits"
+}

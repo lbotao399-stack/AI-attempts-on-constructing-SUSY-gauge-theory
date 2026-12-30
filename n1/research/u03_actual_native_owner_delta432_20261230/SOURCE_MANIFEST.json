@@ -1,0 +1,426 @@
+{
+  "compiler": "Lean4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "base_PR": 2078,
+  "base_merge": "d83732595ab018ba6816b558ce3408834911d12a",
+  "base_SOURCE_MANIFEST_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+  "window_PR": 2085,
+  "window_merge": "1ee876c2b0425eec27c4bc33a4dbda568a5d3201",
+  "window_SOURCE_MANIFEST_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+  "ordered_modules": [
+    "OriginalActualNativeSelectorCut851",
+    "OriginalActualNativeOwnerSupport851",
+    "OriginalActualNativeOwnerSeedCount851",
+    "OriginalActualVeryLargeSeedPrice851",
+    "OriginalActualFlatMismatchSource851",
+    "OriginalActualUnaffectedMismatch851",
+    "OriginalActualUnaffectedDefect851",
+    "OriginalActualOwnerLossPartition851",
+    "OriginalActualOwnerSeedAbsorption851",
+    "OriginalActualAffectedSeedLossAbsorption851",
+    "OriginalActualFlagWitnessShare851",
+    "OriginalActualLocalOwnerRawSeed851",
+    "OriginalActualChosenSeedSector851",
+    "OriginalActualInnerOwnerRefinement851",
+    "OriginalActualInnerUnionReserve851",
+    "OriginalActualAnnularAffineReserve851",
+    "OriginalActualAnnularOwnerReserve851",
+    "OriginalActualOwnerNativeAnchorAffineBind851",
+    "OriginalActualWeightedAnnularNative851",
+    "OriginalActualOwnerDelayedTaylorAbsorption851",
+    "OriginalActualSelectedWindowMean851",
+    "OriginalActualNativeInverseShell851",
+    "OriginalActualAncillaryLikelihood851",
+    "OriginalActualGeneratedSeedGeometry851",
+    "OriginalActualOwnerAnchorCount851",
+    "OriginalActualCenteredCellLabelCount851"
+  ],
+  "new_root_modules": [
+    "OriginalActualChosenSeedSector851",
+    "OriginalActualInnerOwnerRefinement851",
+    "OriginalActualInnerUnionReserve851",
+    "OriginalActualWeightedAnnularNative851",
+    "OriginalActualOwnerDelayedTaylorAbsorption851",
+    "OriginalActualSelectedWindowMean851",
+    "OriginalActualNativeInverseShell851",
+    "OriginalActualAncillaryLikelihood851",
+    "OriginalActualGeneratedSeedGeometry851",
+    "OriginalActualCenteredCellLabelCount851"
+  ],
+  "source_count": 26,
+  "all_sources": {
+    "OriginalActualNativeSelectorCut851": {
+      "source": "OriginalActualNativeSelectorCut851.lean",
+      "sha256": "f1646b3fa5615d70f19404505eb1ffa55d83413f01d9a2bfb338778532c7b73d",
+      "imports": [
+        "OriginalActualNativeOwnerFineCount851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "27bd02af56736073114e0b42381d8d117b902581db57dcde1116cb556ec3d97e",
+      "log": "verification/OriginalActualNativeSelectorCut851.v432-v46.log",
+      "log_sha256": "7745eaac5b1999bcb345bd2233f5cc5d2ae7d826cfc8e930c3da09172adaa795",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualNativeOwnerSupport851": {
+      "source": "OriginalActualNativeOwnerSupport851.lean",
+      "sha256": "9ac0cc332f3e3fc944d0509c67713d4bb9de197c67fea98519cdc674482690f6",
+      "imports": [
+        "OriginalActualNativeSelectorCut851",
+        "OriginalActualOwnerRawFromNative851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "3b06f4bdfacb771f76571d6f259772c3877be4868052b3e700570ed686d42ebc",
+      "log": "verification/OriginalActualNativeOwnerSupport851.v432-v49.log",
+      "log_sha256": "1b42be117ac232dbea2163a163e2530b2d83092d8351cef843e4f48b6160d262",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualNativeOwnerSeedCount851": {
+      "source": "OriginalActualNativeOwnerSeedCount851.lean",
+      "sha256": "b4cac1174801a1cc23d406128bc21ef3fab3e677ab8738f5c6b40d17b63aaba2",
+      "imports": [
+        "OriginalActualOwnerRawFromNative851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "3f6bba2fb6899680e0ff799e732c07570040a5edebc2589a3d8f5035fe413753",
+      "log": "verification/OriginalActualNativeOwnerSeedCount851.v432-v52.log",
+      "log_sha256": "32e878bf75a508b4d2538da1a4a9ec2d3335c628490de9c84f679df92a008b93",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualVeryLargeSeedPrice851": {
+      "source": "OriginalActualVeryLargeSeedPrice851.lean",
+      "sha256": "0cd2062d1b89c2685d8b2d1768647170a73c9fc62c17a24cb6a3725abcbd65dd",
+      "imports": [
+        "OriginalActualNativeOwnerSeedCount851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "9d4bf68dc63423cbe72baad4ebaab7eff30c2595339e0607789f9bd72910b954",
+      "log": "verification/OriginalActualVeryLargeSeedPrice851.v432-v61.log",
+      "log_sha256": "c37635c0eea5bc3250008d43e1ded0a2a5334a27532c0c5f34fe4c5bb0d039bc",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualFlatMismatchSource851": {
+      "source": "OriginalActualFlatMismatchSource851.lean",
+      "sha256": "965ab89070291e0505aa3727365db7ee9c92f7c329392237d6d12e5b41eb5fb6",
+      "imports": [
+        "OriginalActualSixPhysicalRows851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "462a538d9ad92f457ecb08ab5e1dfe43c5582b1fda9c887237f54b08d42d05ac",
+      "log": "verification/OriginalActualFlatMismatchSource851.v432-v44.log",
+      "log_sha256": "bd6309990db44c50513c5cc31908a49c0e05d20f5b1289f0032cce7b9612d2df",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualUnaffectedMismatch851": {
+      "source": "OriginalActualUnaffectedMismatch851.lean",
+      "sha256": "c49dac6c9d44e693c3a9a16f9ff0c4fbe44e10b040a15686aabe217af5d71eab",
+      "imports": [
+        "OriginalActualOwnerMismatchDefectPrice851",
+        "OriginalActualFlatMismatchSource851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "b078eb6c152a7d274784cfac42f6dd9857903ecdbab7b755353bc67e164bd67e",
+      "log": "verification/OriginalActualUnaffectedMismatch851.v432-v54.log",
+      "log_sha256": "21b522596709f9ef0890c889e8635a3cb089566495666fd60eb64adfb9db2528",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualUnaffectedDefect851": {
+      "source": "OriginalActualUnaffectedDefect851.lean",
+      "sha256": "9adb2ef2dd2f70363122aaf55adbe22529d73a73af58c382f64a2285aaeba0bb",
+      "imports": [
+        "OriginalActualOwnerMismatchDefectPrice851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "783dcf7888ad152016bac022960e88f0d3d995eac5437cc526159b16b59e84fb",
+      "log": "verification/OriginalActualUnaffectedDefect851.v432-v56.log",
+      "log_sha256": "fa1674ce91b17f717d54a1de244ecb598a02f70091af2d5c216d75d37a58d3b3",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualOwnerLossPartition851": {
+      "source": "OriginalActualOwnerLossPartition851.lean",
+      "sha256": "e27ed7cee2849a5d45e3434ed1c6c25a61d8b784030b2d52239840970112e838",
+      "imports": [
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualUnaffectedMismatch851",
+        "OriginalActualUnaffectedDefect851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "e5c2f41599c319d7841d3a8799506534476022a469ecb8e6995955914e7bb132",
+      "log": "verification/OriginalActualOwnerLossPartition851.v432-v58.log",
+      "log_sha256": "ffba938063ea53a8df1f90435b11a4d9bc2c8e947a6082c04eff097e78c12bcb",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualOwnerSeedAbsorption851": {
+      "source": "OriginalActualOwnerSeedAbsorption851.lean",
+      "sha256": "d4a16f15a2a1a156af2e85fcff750f67c99dbdc20c321f1f945b888fce57f485",
+      "imports": [
+        "OriginalActualNativeOwnerSeedCount851",
+        "OriginalActualVeryLargeSeedPrice851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "cd6102572d72a4e2fc07bd07a5c51980c01c7feaa04b6ff3d8092d867649428c",
+      "log": "verification/OriginalActualOwnerSeedAbsorption851.v432-v65.log",
+      "log_sha256": "82d4941b63a7c3e4e340fcd4565c15ce1e580ccc2c23d65f79ec10f25b0eaf32",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualAffectedSeedLossAbsorption851": {
+      "source": "OriginalActualAffectedSeedLossAbsorption851.lean",
+      "sha256": "8f297779dd64743e0d46d276100bf6ed0893167bbfea8c7efeded4d253c6267a",
+      "imports": [
+        "OriginalActualVeryLargeSeedPrice851",
+        "OriginalActualOwnerLossPartition851",
+        "OriginalActualOwnerSeedAbsorption851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "ce3032e3b8299e2073d5f63a47132511d8216a3f370b29ab5576365ef47537cf",
+      "log": "verification/OriginalActualAffectedSeedLossAbsorption851.v432-v67.log",
+      "log_sha256": "e23f55aca839a33c5c7c697d3f76e7e88d072d3f3e95762e93ceff0ce76dde52",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualFlagWitnessShare851": {
+      "source": "OriginalActualFlagWitnessShare851.lean",
+      "sha256": "3d9afd44d7be282a0e81f77c72bc78f643071cb33365a1dd523de50734997433",
+      "imports": [
+        "OriginalActualVeryLargeSeedPrice851",
+        "OriginalActualOwnerSeedAbsorption851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "35d7aab5b71a3e3e7bdf9b2175982c50c36c96d5a65946734f21246742616f11",
+      "log": "verification/OriginalActualFlagWitnessShare851.v432-v69.log",
+      "log_sha256": "1892b9b57467aa9f47194aa2834a4664ec39f1b55f216ecefb7d446c272f119f",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualLocalOwnerRawSeed851": {
+      "source": "OriginalActualLocalOwnerRawSeed851.lean",
+      "sha256": "4fee410527665910b52c290a3cd3da4c82c70513976d87b1ada662213befd584",
+      "imports": [
+        "OriginalActualOwnerRawFromNative851",
+        "OriginalActualNativeOwnerSupport851",
+        "OriginalActualAffectedSeedLossAbsorption851",
+        "OriginalActualFlagWitnessShare851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 1,
+      "object_sha256": "f4890932550cf3d3a2b62c5b594c2a0d9c81b5c018d292ae66a0e1afb7e50a79",
+      "log": "verification/OriginalActualLocalOwnerRawSeed851.v432-v70.log",
+      "log_sha256": "35a81509b532e96ee0008045ea4b39faed535f4dfd27c64975b8cf02614e87c8",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualChosenSeedSector851": {
+      "source": "OriginalActualChosenSeedSector851.lean",
+      "sha256": "90e09fd8bcacd0eee7c5eb9d3af4237222a73e2da2258cc0a467654f73ad3e53",
+      "imports": [
+        "OriginalActualLocalOwnerRawSeed851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "d89df3db3f523719b9605a8c05d6a97833e5f400ce5d2322de711e8334da6d85",
+      "log": "verification/OriginalActualChosenSeedSector851.v432-v116.log",
+      "log_sha256": "a75cfccaed35fe058e307008f3c5a49f210fdb5a267bf6c0f1faac826a3697e9",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualInnerOwnerRefinement851": {
+      "source": "OriginalActualInnerOwnerRefinement851.lean",
+      "sha256": "590b70b47f10a9ee1c8dee14363e79848f5a39d8f28b8177848436d986df0ec6",
+      "imports": [
+        "OriginalActualSeedOwnerCardinality851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "a2b14f18480706d8cd4f7800b7acbbcd1ca4147888300a13df728d0b7e4a9980",
+      "log": "verification/OriginalActualInnerOwnerRefinement851.v432-v116.log",
+      "log_sha256": "0046c4de5eed361fa06cff7d594f0af9640aa72cc4909e61ee0e5ff1c10a0c41",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualInnerUnionReserve851": {
+      "source": "OriginalActualInnerUnionReserve851.lean",
+      "sha256": "d35481e57638fa27a18faffb5bacc6cfa7d23eb671268d4e0e8092d14fcb83eb",
+      "imports": [
+        "OriginalActualInnerOwnerRefinement851",
+        "OriginalActualOwnerEnergyBinding851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "57b98e5661e36d1833c6a9cd54e55fa956d2f49eea85e5f68637cfc05b086846",
+      "log": "verification/OriginalActualInnerUnionReserve851.v432-v116.log",
+      "log_sha256": "70fa6d6e9f027bbe8045e7e1d991a01adf81534b6b796efc868ead3480fe2d07",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualAnnularAffineReserve851": {
+      "source": "OriginalActualAnnularAffineReserve851.lean",
+      "sha256": "f6afe43629c9c0c032065b16760e41af87ed507b9f944f20f4cb0429fe5413ae",
+      "imports": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "7b70ada0db578923fe9b36bdefebfd20c0a3f61ef3d7f32cd91562655ecbbc47",
+      "log": "verification/OriginalActualAnnularAffineReserve851.v432-v71.log",
+      "log_sha256": "8ea3ddc0243f1c3ada8f502bddfe25a6e397b12c3aa24e528abd1f53492b87a3",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualAnnularOwnerReserve851": {
+      "source": "OriginalActualAnnularOwnerReserve851.lean",
+      "sha256": "a9bddb8eb7b4aeda18568bf5a6c756a247139dafb1846ecf9d3dcd9b56d80847",
+      "imports": [
+        "OriginalActualAnnularAffineReserve851",
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualOwnerLossPartition851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 1,
+      "object_sha256": "6b6fecc5c8a901de79b9517bada5a6ead99387c50196aa878d6b7476407afc69",
+      "log": "verification/OriginalActualAnnularOwnerReserve851.v432-v75.log",
+      "log_sha256": "cfd3b2cc23b5bf3f3458a8c848b20bb48e0be5b1da2da5a8f74bd8a267275916",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualOwnerNativeAnchorAffineBind851": {
+      "source": "OriginalActualOwnerNativeAnchorAffineBind851.lean",
+      "sha256": "40e59a2fa14b8bedd94b5f28865d0e6ec1ab1f0ab64b3a252c02e34167c98c2f",
+      "imports": [
+        "OriginalActualAnnularOwnerReserve851",
+        "OriginalActualOwnerEnergyBinding851",
+        "OriginalActualCompulsoryOwnerFinal851",
+        "Mathlib.Analysis.Real.Sqrt"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "2f0a96467acac21e3369a4dc0c2a5bc356ad42a19e89819bd0792c1154697fb0",
+      "log": "verification/OriginalActualOwnerNativeAnchorAffineBind851.v432-v94.log",
+      "log_sha256": "04246e1e73c192fe12753335dce20bebbaaebeb109dbd8f2956dc7780614da64",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualWeightedAnnularNative851": {
+      "source": "OriginalActualWeightedAnnularNative851.lean",
+      "sha256": "c8f99e19aa0d0af041cbd0ba91279924f6173c86308d2b8d911f993265044d30",
+      "imports": [
+        "OriginalActualOwnerNativeAnchorAffineBind851",
+        "OriginalActualAnnularOwnerReserve851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 1,
+      "object_sha256": "33cdba6386581e80f99e83b55f7f9ab19bc0aeca39251d2374712c4cf8481fc9",
+      "log": "verification/OriginalActualWeightedAnnularNative851.v432-v116.log",
+      "log_sha256": "2e909ca38afee1c890419c6bef8598273757f5aff76f321898148d2a41093980",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualOwnerDelayedTaylorAbsorption851": {
+      "source": "OriginalActualOwnerDelayedTaylorAbsorption851.lean",
+      "sha256": "ad8d9ee04046b20680cf64d9cf2e8791752f304177ba8c7801c4164d854454f9",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "89faf90f7d9de69f9806174d4cdc3973e8be28a89a676a45fbd8ed2fa13effe7",
+      "log": "verification/OriginalActualOwnerDelayedTaylorAbsorption851.v432-v116.log",
+      "log_sha256": "dfcc65df22cb98f0938a6bff25c60da15b2119165ee907a95e3eaad583a69c5f",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualSelectedWindowMean851": {
+      "source": "OriginalActualSelectedWindowMean851.lean",
+      "sha256": "d7ab0339939e4a76fb2af4b83961984778b5c725989bc0a6fe691d99a296b237",
+      "imports": [
+        "OriginalActualSelectedCovarianceDerived851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "e0389b6040f33cef1e47c6516ebc41e07b638159b1bf5fde68dbe29b34ebecae",
+      "log": "verification/OriginalActualSelectedWindowMean851.v432-v116.log",
+      "log_sha256": "afb3374cf812683a218d48657ba2a8b653c3588dad5bd3ae6f8a01a6167ace21",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualNativeInverseShell851": {
+      "source": "OriginalActualNativeInverseShell851.lean",
+      "sha256": "aa8b200d44c87c110815c1d97318ab3bdecbccf82cfa7c9a16fa3a2b349fdbee",
+      "imports": [
+        "OriginalActualNativeFaceSelectorBall851",
+        "OriginalActualPrincipalPathPower851",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "63d82e317a4d42bafd35d96197596333a401f099c5c69751a56e7a85627230d7",
+      "log": "verification/OriginalActualNativeInverseShell851.v432-v116.log",
+      "log_sha256": "df6d44a776cbc7e0eb4aa7a316fbe3e7767984a44c6fd1943ede5bb345615cef",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualAncillaryLikelihood851": {
+      "source": "OriginalActualAncillaryLikelihood851.lean",
+      "sha256": "bf167a5a46cec25f9615fa2ce29cb31ae7ad8d8e80474eaa235bad15b24763f5",
+      "imports": [
+        "OriginalActualCompulsoryScalarProduct851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "e1e283110881c2957d8054e4164dbc4bb6c72030e2ecd22670d687df817cc199",
+      "log": "verification/OriginalActualAncillaryLikelihood851.v432-v116.log",
+      "log_sha256": "da22da129aa98919eea3f8451edcf4f4bda0a71111f05b4f7d8e22629909e230",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualGeneratedSeedGeometry851": {
+      "source": "OriginalActualGeneratedSeedGeometry851.lean",
+      "sha256": "6fb551207b29982308e57e73a4ab02551efb7d6c94878f3f5299c53cbea3008f",
+      "imports": [
+        "OriginalActualChosenSeedSector851",
+        "OriginalActualInnerOwnerRefinement851",
+        "OriginalActualNativeH2OwnerJoin851",
+        "OriginalActualNativeOwnerFineCount851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "f76ff3275ea06bf282b59719529dcf33810bf0bee01bdeba7a41f6821d3eab4d",
+      "log": "verification/OriginalActualGeneratedSeedGeometry851.v432-v118.log",
+      "log_sha256": "43c772fce1fc8f1a8bab8147d89f038df14c6fd051a79042439b725a562cdf70",
+      "role": "new owner upstream root"
+    },
+    "OriginalActualOwnerAnchorCount851": {
+      "source": "OriginalActualOwnerAnchorCount851.lean",
+      "sha256": "85984fae8fb86f24d0b6412eb42350c05c9e253d107655703a6d71bc8f4802cc",
+      "imports": [
+        "OriginalActualNativeFaceSelectorBall851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "868de0d66168c960e1d326cfe27d3ef6b9027f4d6d5d551bca0b2cde46e1b472",
+      "log": "verification/OriginalActualOwnerAnchorCount851.v432-v101.log",
+      "log_sha256": "6ab02c8d237bb6a23bb8d669086dedf6790306dd76279c406e768fd801c7d0b3",
+      "role": "exact prior reviewed dependency, needed for portable replay"
+    },
+    "OriginalActualCenteredCellLabelCount851": {
+      "source": "OriginalActualCenteredCellLabelCount851.lean",
+      "sha256": "5a159f7912fee065aa56371da3670cbbf24078424b3522460d5ba38f03db89de",
+      "imports": [
+        "OriginalActualGeneratedSeedGeometry851",
+        "OriginalActualOwnerAnchorCount851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "b38097e128d2b947e178feb8eae68a69fca30c354a8467bed479b8eb06ee3d67",
+      "log": "verification/OriginalActualCenteredCellLabelCount851.v432-v119.log",
+      "log_sha256": "9210f6a96099e4da5782c5132dd256590c9db09105e28cf3248bbeff13101955",
+      "role": "new owner upstream root"
+    }
+  }
+}

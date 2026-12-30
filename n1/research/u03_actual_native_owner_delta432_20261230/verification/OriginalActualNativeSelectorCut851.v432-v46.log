@@ -1,0 +1,2 @@
+'XuGap.ActualNativeSelectorCut851.actualCompactChordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSelectorCut851.actualSelectorCut' depends on axioms: [propext, Classical.choice, Quot.sound]

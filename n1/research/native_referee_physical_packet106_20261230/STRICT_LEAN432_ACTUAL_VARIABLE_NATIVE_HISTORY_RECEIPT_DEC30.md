@@ -1,0 +1,7 @@
+# Strict actual original U01 typed variable measured row history
+Exact combined source OriginalActualVariableNativeHistory432.lean SHA256 48751e868d9e1387fd3538b18e07e18630d27a3977f0d531f5b3bedfa7c20ec5 LF newline. Direct actual U01 import, helper roots literal previously strict reset+Gram+native Slot per-step and variable scalar multiplication product. PhysicalHistory uses actual dependent dimensions Slot(n_j), actual E/W/rootF/rootG/band, same tested chirality, reset, fitted wave and β, actual spacing. PhysicalRow is the literal recursive conjugate-column row product. No hStep norm hypothesis: derived from projected native Gram at each level and actual Weyl/whole ambient inverse reset. Exact physicalWeight=(r²)^-1 exp(z) β_(j+1)/β_j. Native theorem proves actual y_N≤D(a_N/a_0)(β_0/β_N)y_0 from true per-step stationary roots/projector and genuine actual scalar weight product budget ∏w≤D. Budget supplied by existing mathematical original Tangent/Return crosswalk17:10:11; no native analytic supplier claimed. Pinned Lean4.32 8c9756b28d64, Mathlib81a5d257, actual compiled U01 SHA545fee8f...; LEAN_PATH B1 native compiled U01 + package libs. lean --stdin -t0 -j1 -DwarningAsError=true. Exact observed strict compiler run exit0:
+'OriginalActualVariableNativeSlot.actual_weight_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualVariableNativeSlot.actual_native_history_upper_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS2. No end-to-end U08 gate claim.

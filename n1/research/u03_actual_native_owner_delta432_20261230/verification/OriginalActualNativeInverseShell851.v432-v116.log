@@ -1,0 +1,3 @@
+'XuGap.ActualNativeInverseShell851.nativeShellSummable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeInverseShell851.actualNativeShellSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeInverseShell851.actualNativeMetricShell' depends on axioms: [propext, Classical.choice, Quot.sound]

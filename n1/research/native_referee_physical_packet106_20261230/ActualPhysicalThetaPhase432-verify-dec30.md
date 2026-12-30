@@ -1,0 +1,6 @@
+ActualPhysicalThetaPhase432 SHA db9a28d3cb0a71eab218e3003cfce9f284351ef5d50074055125c94f7dcb6855, 3141B81 lines, Lean4.32.0 pinned compiler8c9756b28d64dab099da31a4c09229a9e6a2ef35 strict trust0 warningAsError j1, strict compiler run EXIT0 no diagnostics.
+'ActualPhysicalThetaPhase432.one_letter_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualPhysicalThetaPhase432.sign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualPhysicalThetaPhase432.combined_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualPhysicalThetaPhase432.physical_phase_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Corrected actual AP seam relocation + physical reflected-word order: Θ'_p letter i sign(p), native upper input grade v, same parity means final grade false; total physical factor i^v cancels. Original old-chart physical source convention independently B7 accepted17:28:00. This is scalar phase proof, not original4.19 full native or full Step18.

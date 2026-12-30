@@ -1,0 +1,4 @@
+'Step18Prep.CompactRPSourceData.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.empty_translateNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.correctedSourceUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.reconstructOfCompactSourceData' depends on axioms: [propext, Classical.choice, Quot.sound]

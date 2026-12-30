@@ -1,0 +1,2 @@
+'XuGap.ActualU03Ray948.segment_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03Ray948.ray_tail_inside' depends on axioms: [propext, Classical.choice, Quot.sound]

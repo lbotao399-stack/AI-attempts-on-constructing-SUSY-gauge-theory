@@ -1,0 +1,4 @@
+'Paper.form_complex_smul_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.eval_gaussianBerezinAffinePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.gaussian_pfaffian_complex_selfdual_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.gaussian_pfaffian_real_charge_nonnormal' depends on axioms: [propext, Classical.choice, Quot.sound]

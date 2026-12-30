@@ -1,0 +1,2 @@
+'XuGap.ActualU03CauchyLine948.line_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03CauchyLine948.actual_cauchy_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

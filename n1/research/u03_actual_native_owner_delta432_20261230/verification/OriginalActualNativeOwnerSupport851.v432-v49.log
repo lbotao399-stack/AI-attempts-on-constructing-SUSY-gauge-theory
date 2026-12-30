@@ -1,0 +1,4 @@
+'XuGap.ActualNativeOwnerSupport851.actualTransportOwnerClosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOwnerSupport851.actualBothOwnerClosures' depends on axioms: [propext, Classical.choice, Quot.sound]

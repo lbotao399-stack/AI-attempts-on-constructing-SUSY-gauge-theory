@@ -1,0 +1,9 @@
+'XuGap.ActualAffectedSeedLossAbsorption851.actualNoiseReserveSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedSeedLossAbsorption851.affectedPriceAbsorb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedSeedLossAbsorption851.actualOwnerJointLossAbsorb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
