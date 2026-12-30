@@ -1,10 +1,12 @@
 import YM.CF.Scree.Form
 
 /-!
-# Fermion number
+# Fermion number modulo four
 
-A term of the effective action is neutral if multiplying every fermion field by the
-same phase does not change it. The gluino mass term `λλ` is gauge invariant, so gauge
+A term of the effective action is neutral if multiplying every fermion field by `i`
+does not change it. The lattice measure has this symmetry exactly, because the rank of
+the chiral projector is constant modulo four (`Index/BlockMod4.lean`); an arbitrary
+phase is not a symmetry. The gluino mass term `λλ` is gauge invariant, so gauge
 covariance does not exclude it from the effective action. Neutrality does.
 -/
 
@@ -16,19 +18,21 @@ open scoped Matrix.Norms.L2Operator BigOperators
 attribute [local instance] opCStarAlgebra
 variable {n : Type*} [LinearOrder n] [Fintype n]
 
+/-- The fourth roots of unity. -/
+def Rot := {c : unitary ℂ // (c:ℂ)^4=1}
 /-- Multiplication of every one-particle state by the phase `c`. -/
-def phaseU (n : Type*) [LinearOrder n] [Fintype n] (c : unitary ℂ) : UNI n :=
-  ⟨(c:ℂ) • (1:Op n),by
-    have h := Unitary.mem_iff.mp c.property
+def phaseU (n : Type*) [LinearOrder n] [Fintype n] (c : Rot) : UNI n :=
+  ⟨(c.val:ℂ) • (1:Op n),by
+    have h := Unitary.mem_iff.mp c.val.property
     refine Unitary.mem_iff.mpr ⟨?_,?_⟩ <;> rw [star_smul,star_one,smul_mul_smul_comm,mul_one]
     · rw [h.1,one_smul]
     · rw [h.2,one_smul]⟩
 
-lemma phaseU_comm (c : unitary ℂ) (U : UNI n) : phaseU n c*U=U*phaseU n c :=
-  Subtype.ext (by change ((c:ℂ) • (1:Op n))*U.val=U.val*((c:ℂ) • (1:Op n)); simp)
+lemma phaseU_comm (c : Rot) (U : UNI n) : phaseU n c*U=U*phaseU n c :=
+  Subtype.ext (by change ((c.val:ℂ) • (1:Op n))*U.val=U.val*((c.val:ℂ) • (1:Op n)); simp)
 
-/-- `Y` is invariant under a common phase of all fermion fields. -/
-def Neutral (Y : ribbon n) : Prop := ∀ c : unitary ℂ, paintR false false (phaseU n c) Y=Y
+/-- `Y` is invariant under the rotation of all fermion fields by a fourth root of unity. -/
+def Neutral (Y : ribbon n) : Prop := ∀ c : Rot, paintR false false (phaseU n c) Y=Y
 
 namespace Neutral
 variable {X Y : ribbon n}

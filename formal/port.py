@@ -6,7 +6,7 @@
 
 Upstream has no licence for redistribution, so its text is not copied:
   overlay/F       a file that is mostly new; `--@upstream A B` stands for lines A..B of upstream F
-  edits/F.json    a file that is mostly upstream; each edit is [line, start, end, new text],
+  edits/F.json    a file that keeps long upstream lines; each edit is [line, start, end, new text],
                   replacing the characters start..end counted from the start of that line
 A new file under a directory listed in `adapted` of upstream.json is recorded against the upstream
 file of the same name in the directory given there.
@@ -104,7 +104,7 @@ def save(upstream, project):
         shutil.rmtree(d, ignore_errors=True)
     names = set(git(project, "diff", "--name-only", PIN["commit"]).split())
     names |= set(git(project, "ls-files", "--others", "--exclude-standard").split())
-    names = {n for n in names if n.endswith(".lean") and not n.startswith(".lake/")}
+    names = {n for n in names if n.endswith((".lean", "lakefile.toml")) and not n.startswith(".lake/")}
     removed = sorted(n for n in names if not (project / n).exists())
     if removed != sorted(PIN["removed"]):
         sys.exit(f"update `removed` in upstream.json: {removed}")
@@ -114,17 +114,19 @@ def save(upstream, project):
         old = base.read_text() if base.exists() else ""
         a, b = old.splitlines(keepends=True), new.splitlines(keepends=True)
         blocks = difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()
-        if sum(m.size for m in blocks) >= 0.6 * len(b):
+        out, pos = [], 0
+        for m in blocks:
+            if m.size >= 4:
+                out += b[pos:m.b] + [f"--@upstream {m.a + 1} {m.a + m.size}\n"]
+                pos = m.b + m.size
+        out += b[pos:]
+        copied = {line for line in a if len(line) > 60 and not line.startswith(("open ", "import "))}.intersection(out)
+        if sum(m.size for m in blocks) >= 0.6 * len(b) or copied:
             dest = EDITS / (name + ".json")
             rec = {"upstream": digest(old), "result": digest(new), "edits": list(token_edits(old, new))}
             text = json.dumps(rec, ensure_ascii=False, indent=None).replace("], [", "],\n [")
         else:
-            out, pos = [], 0
-            for m in blocks:
-                if m.size >= 4:
-                    out += b[pos:m.b] + [f"--@upstream {m.a + 1} {m.a + m.size}\n"]
-                    pos = m.b + m.size
-            dest, text = OVERLAY / name, "".join(out + b[pos:])
+            dest, text = OVERLAY / name, "".join(out)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text)
 
