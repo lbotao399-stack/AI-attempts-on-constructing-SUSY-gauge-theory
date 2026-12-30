@@ -86,13 +86,21 @@ the center and need a new proof here:
    the limit of a transfer matrix in a fifth direction and stops at a finite length `T`.
    Reflection positivity is exact at finite `T`, and for SU(5) the center protects the
    chiral symmetry. Here the finite length leaves a gluino mass of order `e^(-cT)`, and
-   the fourfold symmetry is exact only at `T = ∞`. **Open.** *Plan:* the flow uses
-   `T = ∞`, where every term is neutral (`YM.CF.Scree.Neutral`). Reflection positivity
-   comes from a second theory with `T` equal to a large multiple of the number of steps.
-   The two differ by `e^(-cT)` at the start, and each step enlarges the difference by at
-   most a fixed factor, so it vanishes in the limit. The energy per unit of `T` has to
-   be subtracted in a way that keeps positivity; upstream has such a subtraction, but
-   its remainder is only small enough for a much shorter `T`.
+   the fourfold symmetry is exact only at `T = ∞`. Each block step multiplies this mass
+   by three. Upstream's `T` grows like the square of the logarithm of the inverse
+   coupling, and `e^(-cT)` is then too large after all steps. **Open in Lean.** *Plan*, as in the
+   project's [notes on the paired integral](../n1/research/overlap_adjoint_20261205/overlap_gram_plane_dec25.md):
+   - the flow of the physical theory uses `T = ∞`, where every term is neutral
+     (`YM.CF.Scree.Neutral`); this part is what `overlay/` and `edits/` contain;
+   - reflection positivity comes from a second theory with finite `T` and an explicit
+     mass term. The term is local in time, so positivity stays exact
+     ([plane note](../n1/research/overlap_adjoint_20261205/overlap_gram_plane_dec25.md));
+   - the block step is extended to interactions that contain the mass term with
+     coefficient `v`. The step multiplies `v` by the scale factor, and it contracts the
+     rest of the non-neutral part, since that part has dimension above four
+     ([pair note](../n1/research/overlap_adjoint_20261205/overlap_gram_pair_dec25.md));
+   - the bare value of `v` is chosen by the intermediate value theorem so that the mass
+     vanishes at the end. The two theories then differ by a power of the running coupling.
 
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
