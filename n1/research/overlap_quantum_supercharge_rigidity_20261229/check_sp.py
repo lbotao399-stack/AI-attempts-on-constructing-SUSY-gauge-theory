@@ -185,7 +185,7 @@ def main():
         ok(words[1:] == ["S^3 exact: 1", "J_1 S^2 exact: 1", "J_2 S^2 exact: 1", "Y closed: 1", "Y exact: 0", words[-1]], "Sp(4): the element (6) is closed and not exact")
         left = {}
         for total, b, r in ((6, 0, 5), (7, 0, 6), (7, 1, 4), (10, 1, 7)):
-            for w in range(1, total//2+1):
+            for w in range(b, total//2+1):
                 rows = [x.split() for x in run(f"{folder}/symplectic", 4, w, total-w, b, b, 1, r-1, total, threads=a.threads).splitlines()]
                 rank = {int(x[1]): int(x[3]) for x in rows}
                 left.update({(total, w, b, int(x[1])): int(x[5].rstrip(","))-int(x[3])-rank.get(int(x[1])-1, 0) for x in rows if int(x[1]) >= r})

@@ -99,7 +99,7 @@ python3 -I -B -W error check_exponents.py --jobs 60    # 20 seconds, 14 minutes 
 python3 -I -B -W error check_ghosts.py --jobs 12      # Theorem J, a few seconds
 python3 -I -B -W error check_bcd.py --jobs 16         # Theorem L from the charge itself, about a minute
 python3 -I -B -W error check_span_bcd.py --jobs 16    # classical.md: bilinears, their products, index; seconds
-python3 -I -B -W error check_sp.py --page --threads 24   # Proposition O; without --page under a minute, needs g++
+python3 -I -B -W error check_sp.py --page --threads 24   # Propositions O and P; without --page about a minute, needs g++
 python3 -I -B -W error check_stable.py --jobs 16      # single-trace input of Propositions K and N, seconds
 python3 -I -B -W error check_lift.py                  # Proposition K for SU(3) and SU(4) in full colour, seconds, needs g++
 python3 -I -B -W error check_span.py --jobs 12        # products of bilinears, seconds; also with --ordered

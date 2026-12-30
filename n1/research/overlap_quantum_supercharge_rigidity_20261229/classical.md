@@ -181,7 +181,7 @@ It gives only `C(n+1,3) Y_2 S'^{n-2}` in this part, because `(n+1)C(n,2) = 3C(n+
 | `(∂_iS)W_j`, derivative of `S_4` | 1 | 7 | 4 |
 | `(∂_iS)W_j`, derivative of `S'` | 1 | 10 | 7 |
 
-The ranks in full colour leave no class of `sp(4)` in any of these places. A computed zero is a true zero. ∎
+The ranks in full colour leave no class of `sp(4)` in any of these places, for every splitting of the total weight into `w_1` and `w_2`. A computed zero is a true zero. ∎
 
 The modular one-loop calculation at `p⁵q⁵` finds `O_{F_6}` and the new class, with no odd class, and index 2. The independently checked characteristic-zero conclusion here is the protected `(6,1)` class: the exact Euler and rational lower counts, together with modular upper bounds on the relevant **tree** cohomology blocks, suffice. A full characteristic-zero one-loop page upper bound requires separately verified tree ranks in the relevant blocks. See [independent protected-witness audit](PR1914_SP_INDEPENDENT_REVIEW.md). For SU(3) the class of this kind, `X_7`, has an odd number of ghosts and no letter `b`. For `n ≥ 3` I do not know whether `Y_n` is the only class of this kind, nor whether it survives the loop corrections. [check_sp.py](check_sp.py) compares (5) with exact counts for `n = 2, 3`, repeats step 1, checks what the proof of Proposition P needs from `Sp(4)`, and runs the full-colour program [symplectic.cpp](symplectic.cpp), which agrees with the one for SU(2) when the matrices have size 2.
 
