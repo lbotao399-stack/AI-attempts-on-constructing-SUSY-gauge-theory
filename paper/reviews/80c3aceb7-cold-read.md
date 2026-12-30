@@ -13,6 +13,14 @@ differs and the current build was not verified.
 OpenAI Codex scored 18/20. The reader did not receive the key or
 the supplement. This tests what a physicist can recover from the article.
 
+[The revised key](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a9f63fbbc74a23a35a162a90a6a23624dff6870f/paper/questions.json)
+differs from [the grading key](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dc62f9bf5f2fb692d38131991e482ffb8202544c/paper/questions.json)
+only in answers 19 and 20. OpenAI Codex regraded both. Answer 19 gives
+the eight steps, the regulator difference and the missing replay.
+Answer 20 distinguishes the three entries in the written column and
+identifies the reviewers. Both still pass. The article, table and all
+twenty prompts are unchanged. The reader did not see either key.
+
 ## Answers before correction
 
 | Item | Reader's answer, condensed | Where |

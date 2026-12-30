@@ -1,0 +1,20 @@
+1. What are the gauge group and the matter field, and in which representation is the matter?
+2. What is proved about the uniqueness of the continuum limit and about a mass gap?
+3. Along what kind of limit are a, L and g taken?
+4. The limit correlations are not claimed to belong to one theory. What are they, and what holds sector by sector?
+5. Which three kinds of local fields does the theorem concern?
+6. Why is a nonzero connected correlation of Tr lambda_L lambda_L not enough to show interaction, and what is used instead?
+7. What does the cutoff eta in the plaquette weight do, and does it change perturbation theory?
+8. Which lattice Dirac operator is used and what are the boundary conditions of the gluino?
+9. What does the integral over the gluino give?
+10. What is known about the sign of the Pfaffian at m>0 and at m=0?
+11. Why can gauge symmetry not exclude a gluino mass, unlike in the SU(5) theory?
+12. Which symmetry excludes the gluino mass and which fact about the index makes it exact?
+13. By how much does 1/g^2 change per block step of ratio b, and how do gauge field and gluino contribute?
+14. What happens to the interaction norm in the small field step, and why?
+15. Is the lattice functional exactly reflection positive?
+16. Does the lattice regulator preserve supersymmetry? How does supersymmetry return?
+17. In which sense do the integrated currents converge to the supercharges, and why not in a stronger sense?
+18. What normalizes the supercurrent?
+19. Which steps have a Lean proof at present?
+20. What does 'written proof' mean in the status table? Has a human expert checked it?

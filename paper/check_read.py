@@ -18,7 +18,8 @@ def check(record):
             raise ValueError(f"cold read predates {name}")
     qs = json.loads((HERE / "questions.json").read_text())
     prompts = "".join(f"{i}. {q['question']}\n" for i, q in enumerate(qs, 1))
-    if hashlib.sha256(prompts.encode()).hexdigest() != record["prompts"]:
+    if (hashlib.sha256(prompts.encode()).hexdigest() != record["prompts"]
+            or prompts.encode() != (HERE / "blind-questions.txt").read_bytes()):
         raise ValueError("different questions given to reader")
     evidence = (HERE / record["evidence"]).read_text()
     rows = re.findall(r"^\| (\d+) \| (.*)$", evidence, re.M)
