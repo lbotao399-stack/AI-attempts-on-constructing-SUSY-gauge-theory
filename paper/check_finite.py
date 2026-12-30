@@ -242,6 +242,34 @@ def check_bilinears():
                 multiply({1 << (6+i): 1}, shifted)
 
 
+def check_four_point():
+    # Tensor entries of gamma^3 C, retaining all Wick signs. Sum each color
+    # independently before comparing with the three Wick products of X.
+    j = sp.Matrix([[0, 1], [-1, 0]])
+    gamma3 = sp.zeros(2).row_join(sp.eye(2)).col_join(sp.eye(2).row_join(sp.zeros(2)))
+    numerator = gamma3*sp.diag(j, -j)
+    assert numerator[0, 3] == numerator[3, 0] == -1
+    times, spins = (3, 2, 1, 0), (0, 3, 0, 3)
+    pairs = [((0, 1), (2, 3)), ((0, 2), (1, 3)), ((0, 3), (1, 2))]
+
+    def sign(pairing):
+        return parity(pairing[0]+pairing[1])
+
+    def gauge(i, j):
+        return Q(1, (times[i]-times[j])**4)
+
+    def spin(i, j):
+        return Q(-int(numerator[spins[i], spins[j]]), (times[i]-times[j])**3)
+
+    four = 0
+    for colors in product(range(3), repeat=4):
+        def pair(fn, pairing):
+            return prod(fn(i, j) if colors[i] == colors[j] else 0 for i, j in pairing)
+        four += sum(pair(gauge, p) for p in pairs) * sum(sign(p)*pair(spin, p) for p in pairs)
+    wick = sum(sign(p)*prod(3*gauge(i, j)*spin(i, j) for i, j in p) for p in pairs)
+    assert four - wick == Q(277, 1728)
+
+
 def check_cell_paths():
     # Each signed step is +/- (axis+1). Reduce the comparison words inside
     # the patch, checking every intermediate vertex, including the end caps.
@@ -363,6 +391,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so all assertions are checked.")
     for check in [check_constants, check_color_and_plaquette, check_pairing,
-                  check_spin_and_index, check_sources, check_bilinears, check_cell_paths, check_schur]:
+                  check_spin_and_index, check_sources, check_bilinears, check_four_point,
+                  check_cell_paths, check_schur]:
         check()
         print(f"PASS {check.__name__}")

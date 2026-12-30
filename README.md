@@ -17,7 +17,7 @@ construct the interacting theory with four real supercharges.
 | When does the axial rotation have unit Jacobian? | [A sufficient bound for every lattice size](paper/index-four.md) |
 | Does a small plaquette cutoff guarantee reflection positivity? | [A counterexample, a positive cutoff and the remaining fermion problem](paper/cutoff.md) |
 | Which modes have a gap after one block step? | [Discarded gluino](paper/fluctuation.md) and [constrained gauge field](paper/gauge-fluctuation.md) |
-| Do the two interaction tests agree? | [How the scaling exponent changes under smearing](paper/interaction.md) |
+| What would establish interaction? | [Scaling under smearing and the four-point test](paper/interaction.md) |
 
 ## What the scores count
 

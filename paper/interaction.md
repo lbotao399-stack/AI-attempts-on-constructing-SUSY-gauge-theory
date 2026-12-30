@@ -2,11 +2,18 @@
 
 [Article, property (c) and Step 22](main.tex) · [`QuantumTheory.twoPoint` and `Interacting`](../formal/overlay/Paper/Target.lean)
 
-The article tests a connected two-point function $G(r)$ at a positive
-Euclidean time separation $r$. Lean tests **two smeared fields** in
-Minkowski space. Each test function is rescaled without a compensating
-Jacobian. In a positive-energy scalar sector the two tests exclude exactly
-the same nonzero limits, with exponents related by
+The theorem and Lean both ask for **two properties in almost every
+sector**. A connected scalar two-point function must be nonzero and
+admit no pure power limit. Some fermionic four-point function must
+violate Wick factorization. The proposed short-distance argument in
+Step 22 uses Euclidean separation for the first property and the free
+composite field for the second.
+
+For the first property the theorem scales two Minkowski test functions
+without compensating Jacobians. In a positive-energy scalar sector the
+corresponding nonzero power limits of the Euclidean two-point function
+$G(r)$ at time separation $r>0$ and of the smeared pair are equivalent,
+with exponents related by
 
 $$
 \boxed{\text{power multiplying }G(r)=8-d}
@@ -150,13 +157,123 @@ Every sequence tending to zero thus has a subsequence with the same
 limits on all Schwartz products. The limits hold along the full approach
 to zero, and the extension of $e^{-q_3/2}$ gives a nonzero one.
 
-## What still needs proof
+## The logarithm in Step 22
 
 If in almost every sector $r^6(\log r)^2 G(r)$ has a strictly positive
 finite limit in the article's fixed units, then $r^\alpha G(r)$ tends
 to zero for $\alpha\ge6$ and to positive infinity for $\alpha<6$.
 The latter follows by writing $r=e^{-t}$ and bounding
 $e^{(6-\alpha)t}$ below by its third Taylor term for $t>0$.
-The two tests would then both pass. Establishing the sector-wise
-short-distance statement is the open dynamical part of Step 22.
-An estimate on a vacuum average alone does not give that assertion.
+This proves the first property given that short-distance estimate.
+It says nothing about fermionic four-point functions.
+
+## A free four-point function that fails Wick factorization
+
+It is the elementary gauge and gluino fields that are Gaussian in the
+free comparison in Step 22. Their color singlet product need not be
+Gaussian. We can check this directly at four separated **Minkowski**
+points, so no interchange of analytic continuation and a scaling limit
+is needed for this example.
+
+Take $F_{12}$ and the gluino components $0,3,0,3$ in the
+[spin ordering of the target](../formal/overlay/Paper/Target.lean).
+All four spatial positions are zero. The times in product order are
+$3,2,1,0$ in the same units. For one fixed color let $G(t)$ denote
+the free massless $F_{12}$ two-point function and $S(t)$ the
+$\lambda_0,\lambda_3$ two-point function at positive time separation
+$t$ along this line.
+
+### Propagator entries
+
+Off the light cone the massless scalar two-point function on this
+timelike region is $\Delta(t,\mathbf x)=\Delta(1,0)/(t^2-|\mathbf x|^2)$.
+Indeed the positive-energy shell integral at $\mathbf x=0$ has radial
+factor $\int_0^\infty p\,e^{-(\epsilon+\mathrm i t)p}dp=(\epsilon+\mathrm i t)^{-2}$
+with $\epsilon\downarrow0$. A boost to
+the rest frame of the separation gives the formula at $\mathbf x\ne0$.
+The two spatial curls of the gauge propagator remove longitudinal terms.
+For the remaining transverse contribution the scalar derivative is
+
+$$
+-(\partial_1^2+\partial_2^2)\Delta(t,0)
+=-4\Delta(1,0)t^{-4}.
+$$
+
+For the massless spinor the spatial derivatives vanish on the line,
+$\partial_t\Delta(t,0)=-2\Delta(1,0)t^{-3}$, and the time numerator
+with two Majorana indices uses
+[the charge matrix $C$](../formal/overlay/Paper/Symmetry.lean).
+In the displayed basis,
+
+$$
+\gamma^3 C=
+\begin{pmatrix}
+0&0&0&-1\\
+0&0&1&0\\
+0&1&0&0\\
+-1&0&0&0
+\end{pmatrix}.
+$$
+
+In particular $03$ and $30$ have the same entry, and $00,33$ vanish.
+The two nonzero propagators obey
+$G(t)=G(1)t^{-4}$ and $S(t)=S(1)t^{-3}$, with $G(1)S(1)\ne0$.
+Retaining their unit-separation values keeps all field factors and the
+Majorana sign in the result.
+
+### Color and fermion signs
+
+At position $j$ let $X_j$ be the color contraction of the indicated
+$F_{12}$ and $\lambda$ component as in the article. Denote by
+$G_\pi$ and $S_\tau$ the products of the two one-color propagators
+for the gauge pairing $\pi$ and the spinor pairing $\tau$, respectively.
+The spin labels remain attached to their original positions. The three
+columns below give the fermion sign and the two ratios.
+
+| Pairing of positions | Sign | $G_\pi/G(1)^2$ | $S_\pi/S(1)^2$ |
+|---|---:|---:|---:|
+| $(12)(34)$ | $+1$ | $1$ | $1$ |
+| $(13)(24)$ | $-1$ | $1/256$ | $0$ |
+| $(14)(23)$ | $+1$ | $1/81$ | $1/27$ |
+
+For equal pairings the color labels on each of two pairs are free,
+giving $3^2=9$. For unequal pairings the union is a single cycle, so
+all four colors coincide and there are only three choices. Wick's rule
+for the elementary fields therefore gives
+
+$$
+\begin{aligned}
+&\langle X_1 X_2 X_3 X_4\rangle
+-\langle X_1 X_2\rangle\langle X_3 X_4\rangle
++\langle X_1 X_3\rangle\langle X_2 X_4\rangle
+-\langle X_1 X_4\rangle\langle X_2 X_3\rangle\\
+&=3\sum_{\substack{\pi\ne\tau\\\text{pairings of four positions}}}
+  \operatorname{sgn}(\tau)\,G_\pi S_\tau\\
+&=3G(1)^2 S(1)^2\left[
+  \frac1{256}+\frac1{81}+\frac{1+1/256}{27}\right]
+=\boxed{\frac{277}{1728}G(1)^2 S(1)^2}\ne0 .
+\end{aligned}
+$$
+
+Every difference of points remains timelike on small disjoint
+neighborhoods. The expressions are smooth there. Choose the neighborhoods
+so that the change of the displayed difference is less than half its
+absolute value at the centers. Smearing each point with a nonnegative
+smooth bump of integral one supported in its neighborhood preserves a
+nonzero result by the triangle inequality. These bumps are Schwartz
+tests as required in `Interacting`.
+
+## What this reduces Step 22 to
+
+Use these same four tests. In a proposed sector scale each field with
+its own factor, using exactly the same factor in its two-point and
+four-point functions. If the six two-point functions and the four-point
+function so obtained converge to their free composite values, the
+displayed difference converges to the nonzero smeared difference.
+If Wick factorization held for all tests in that sector, every scaled
+difference would be zero, since each term uses each factor once.
+Thus this finite set of limits suffices for the second property.
+
+Neither this convergence nor the scalar logarithmic estimate above
+has been derived here for the interacting lattice sequence. Both need
+sector-wise control. A vacuum average does not give it.

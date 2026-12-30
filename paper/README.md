@@ -19,15 +19,18 @@ same two-link hops and positive Berezin exponent as the article.
    [differentiate the local expansion](locality.md).
 3. [Compare the two fermion integrals](sources.md). Follow an ordered
    insertion through a zero mode and the change to a block variable.
+   [Which bilinear is odd?](sources.md#which-bilinear-is-odd) Derive the
+   subtraction of six and check a coincident product in [Step 11](reviews/b3112c580-step11.md).
 4. [Check the index](index-four.md). The explicit cap in this proof is
    stronger than the cap needed to define the overlap operator.
 5. [Integrate the discarded gluino](fluctuation.md) and
    [bound the constrained gauge Hessian](gauge-fluctuation.md).
-   These are first-step Gaussian estimates for the actual block averages.
+   These are first-step estimates for the deterministic ratio-three maps
+   in Lean. The article's large-ratio flow also includes Gaussian noise.
 
-For the continuum statement, [compare the two interaction tests](interaction.md).
-Step 22 uses a Euclidean time separation in the article and two
-Minkowski test functions in Lean.
+For the continuum statement, [check the two conditions in Step 22](interaction.md).
+The theorem scales two Minkowski test functions. The argument in the
+article starts from the two-point function at Euclidean time separation.
 
 The [finite examples](check_finite.py) check factors and signs using exact
 arithmetic. Uniformity in volume is proved in the corresponding calculations.

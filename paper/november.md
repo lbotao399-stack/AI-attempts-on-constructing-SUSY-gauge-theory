@@ -193,9 +193,12 @@ line is a separate assertion of §117. The adjoint calculation instead uses
 
 Pages 927–928 choose a sufficiently large scale ratio $L$ divisible by 15
 with $L=1\bmod16$, and impose minimum periods for repair and phase
-comparisons. The article uses $L$ for the physical period and blocks by
-**three**. Even a string of ternary steps has ratio $3^k$ indivisible by
-five. No large-ratio estimate follows just by composing them.
+comparisons. The article uses $L$ for the physical period, with a large
+power of three $b$ as its block ratio. The deterministic map in Lean
+has ratio three. Neither $b$ nor any string of ternary steps is divisible
+by five. The article also uses independent Gaussian noise in its flow.
+Composing deterministic maps alone gives neither the noise nor the
+November hypotheses.
 The elementary bounds above do not verify the phase construction, the
 large-field or multiscale estimates, the continuum limit or the supercharges.
 
