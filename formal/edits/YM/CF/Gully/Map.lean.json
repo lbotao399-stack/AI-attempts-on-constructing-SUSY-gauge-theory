@@ -1,0 +1,4 @@
+{"upstream": "9d688475f9df4e44706645618d8dbe798a2f7b319a166faf63aaf9525101602f", "result": "d219d7eaf1d009fe0d2c6344d8c5a17ba4cb4c4a6569a7a9e7c48bd5c4a419b0", "edits": [[2, 0, 0, "import YM.CF.Scree.Neutral\n"],
+ [34, 0, 0, " calm(i:Briar m B e): Neutral (F i)\nlemma marsh_hollow(z:ℂ): Marsh m B (hollow z)=hollow z:=by\n apply Subtype.ext; change cisT _ (z • (1:FC _))=z • (1:FC _); rw [coastP,map_one]\n"],
+ [35, 184, 184, ",fun i=>?_"],
+ [38, 0, 0, " swap; · change Neutral (X (T i)); rw [h.calm i]; exact (marsh_hollow (m:=m) (B:=B) _) ▸ Neutral.hollow _\n"]]}

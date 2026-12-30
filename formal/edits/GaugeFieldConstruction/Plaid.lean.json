@@ -1,0 +1,5 @@
+{"upstream": "dc58df4cd64bdede31e8e582227761d0431fd2f98334e61c4163faa6d4404224", "result": "e1094c882de352d279633b8697a0a04a5714ccaba2a7d10c86e0a64604e01e1b", "edits": [[33, 110, 110, "(z:∀ U,Neutral (F U))"],
+ [33, 158, 158, "z,"],
+ [47, 0, 0, "lemma civic_calm(x:Wa n): Neutral (civic_K x):=fun c=>Subtype.ext (by\n change lotY false false (phaseU _ c) (tokenZ x)=tokenZ x; rcases x with _|⟨b,i,j⟩; · exact map_one _\n have h:=(Unitary.mem_iff.mp c.val.property); change lotY false false (phaseU _ c) (put (b,i)*put (!b,j))=put (b,i)*put (!b,j)\n rw [map_mul,Oath.phase_put,Oath.phase_put,smul_mul_assoc,mul_smul_comm,smul_smul]; cases b\n · simp only [Bool.false_eq_true,↓reduceIte,Bool.not_false]; rw [h.1,one_smul]\n · simp only [↓reduceIte,Bool.not_true,Bool.false_eq_true]; rw [h.2,one_smul])\n"],
+ [49, 0, 0, "lemma alpha_calm(A:Paper n)(U:Pane n): Neutral (AlphaY A U):=Neutral.sum _ fun i _=>(civic_calm i).smul _\n"],
+ [97, 46, 46, ") (alpha_calm _"]]}

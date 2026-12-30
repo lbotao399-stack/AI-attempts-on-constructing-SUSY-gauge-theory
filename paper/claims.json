@@ -104,7 +104,12 @@
     "C05",
     "C06"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step06",
+    "theorems": [
+     "Paper.step06"
+    ]
+   },
    "reviews": []
   },
   {
@@ -167,7 +172,12 @@
     "B08",
     "C08"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step11",
+    "theorems": [
+     "Paper.step11"
+    ]
+   },
    "reviews": []
   },
   {
@@ -317,7 +327,12 @@
     "E02",
     "E06"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step24",
+    "theorems": [
+     "Paper.step24"
+    ]
+   },
    "reviews": []
   },
   {
