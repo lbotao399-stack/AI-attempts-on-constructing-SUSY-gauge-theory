@@ -4911,5 +4911,173 @@
         "blob_sha": "f7953b1b75442aceaed0a6c5fe2f97cb0d527c69"
       }
     }
+  },
+  {
+    "atom": "U1.U19",
+    "previous": "1/4",
+    "new": {
+      "grade": "1/2",
+      "basis": "Substantial checked conditional reduction on the actual original all-site four-antiperiodic SU(2) adjoint-overlap law, not just input tests. #2057 PhysicalSector.reduction selects one common first cutoff and almost-everywhere coupling/period subsequences from the exact original massless and residual-mass ordered sources, builds a common physical mixture and subsequently a pure sector, deriving the chiral reading, odd vector, nonfree tests, closed-interval vacuum projection and invariant spectral support conditional on explicit Prices/Supply physical estimates. Shared measured H1 comparison is checked and distinct from actual U18 H1 instantiation. Exact original 73 paths integrated #2064, main 27bf09a9; author 66 strict client modules, 319 local/321 joint standard-axiom reports, empty-kernel audit 97439 constants; independent root historical-source-only verifier reproduced 3345 external inputs, 66 clients, 319 roots and driver digest, exact 128-word Wick residue. Two independent frozen scientific scope ACCEPTs for half only. This is a checked conditional reduction, not an end-to-end actual lattice theorem or independent fresh compiler replay.",
+      "remaining": "Prove all explicit actual Prices/Supply lattice estimates and complete U03–U18 on one original selected interacting history: uniform normalized RG and contact/source, fixed-side signed P/A pair window, original low-tail/field/energy/sector reconstruction, and actual H1 invocation or proved exact comparison without additional premises. Then pin and prove the official unconditional XuGap.ActualLatticeMassGapStatement with complete trust-zero end-to-end replay and independent scientific and implementation acceptance. U18, official Xu and all other grades unchanged.",
+      "evidence": [
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Fields.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "132b8b8628ca65ee2cec4cbad214f3f9ab61d262"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Limit.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "64497c40ba3bd76ddde1b8c1cc9f618e77298e56"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Final.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "6a44b45c93f245183f3893bdad14f5274c507aec"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Expect.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "a3fa37c7569849a19866f52b7832df492406372e"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Mean.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "a5ae06e1516a904d833985fe4f78a4c1e725d40f"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Null.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "dfdc3d30a6023f48cfd0f0eb77ff5dde1a24dfad"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/NotZero.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "db1daab67fc7fa9e067a946f4070aac802d05bdf"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Excited.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "33e3e1bc647f9566dfe3966f0238a6662b70837d"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "b49a5f03d5ef0765dd52b019ed90c1c81a1c1cce"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Root.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "32dcccaed7496b2a84611e80e1a582809799a4c8"
+        },
+        {
+          "path": "n1/research/gap_of_theory_20261227/GoT/Defs.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "471454722e515f2696f53e424a7382ae325f47e6"
+        },
+        {
+          "path": "n1/research/lattice_gap_dag_20261229/LatticeDag/Root.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "5f909bd33cf53efff0ff51aeb0783292ffd362e3"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/COMPLETION.md",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "5aa97dcd67beba39d6b49ddc21175f3de30b691b"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/README.md",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "f7953b1b75442aceaed0a6c5fe2f97cb0d527c69"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/Projection.lean",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "b5acab4bee745cb96b7c8106b4f787171c457ed5"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/replay.py",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "61560b61fb4a8c0270403959c5c183e3586949e7"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Root.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "c0135197bb5f6adae62d39420e0a10c57445be3e"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Sequence.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "9daee0f07f46ad6e1820cce0912289e3b4ede330"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Construction.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "28768914a956b93f09e2d7846fcaf966ec7916a8"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Interval.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "9756f871aaa94ec4ee00d9d1aba2f9c053ac9d07"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Exact.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "88a21591b59b7075fc5d91c30cc379ed25b7929b"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Physical.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "c34b90385ec983fc246fa354c54cc40eb76a8f20"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Comparison.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "9bb97edafc212edf5f10e7ce2dbcb16636969761"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/Measurements.lean",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "b208c8e60064d707bfdd89ecb39ae21cb27c954d"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/replay.md",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "dd2ec0db980abc2b4c294e8aa750d4b895cbfa3d"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/verify.py",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "e0b6bda13caf5f01cf662a35bfa970c7583f7423"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/sources.py",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "efc0124227c764bb34c03b6199fc1c600713420b"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/INDEPENDENT_SOURCE_INTAKE.md",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "62ef2bffcaeeb6a6b4f3f58ea4d92a648e0030ab"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_physical_sector_20261230/INDEPENDENT_SCIENTIFIC_HALF_REVIEW.md",
+          "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+          "blob_sha": "bc42d89f248b5833c5aac2a94a605024530b7b6c"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U19-half-2057-2064-dual-independent-20261230",
+      "date": "2026-12-30",
+      "author": "OpenAI Codex GPT-6, operator Li Botao, original PR #2057 cb55e93d6",
+      "reviewer": "Two distinct OpenAI GPT-family scientific reviewers, independent root source/implementation lock and Wick check; no distinct-family or fresh kernel replay claim.",
+      "scope": "ACCEPT U19 1/4→1/2 under the frozen substantial checked conditional reduction criterion only; both exact independent scientific receipts distinguish U18 and official U1, retain actual Prices/Supply and all U03–U18. Source manifest and original author replay provenance checked. No higher grade or target completion.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u19_physical_sector_20261230/INDEPENDENT_SCIENTIFIC_HALF_REVIEW.md",
+        "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+        "blob_sha": "bc42d89f248b5833c5aac2a94a605024530b7b6c"
+      }
+    }
   }
 ]

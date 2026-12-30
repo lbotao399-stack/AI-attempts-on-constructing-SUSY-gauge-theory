@@ -1,0 +1,209 @@
+{
+  "compiler": "leanprover/lean4:v4.32.0",
+  "lean_commit": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "command": "LEAN_PATH=b1-native432 + pinned mathlib packages .lake/build/lib/lean; lean -j1 --trust=0 -DwarningAsError=true --root=b1-native432 -o module.olean module.lean",
+  "scope": "Actual original local raw owner and compulsory scalar elemental finite assembly; actual numerical row/Box/analytic Taylor/normalizer all-history suppliers still explicit. No U1 score change.",
+  "total_modules": 18,
+  "total_reports": 46,
+  "entries": [
+    {
+      "module": "OriginalActualFlatMismatchSource851",
+      "source": "OriginalActualFlatMismatchSource851.lean",
+      "source_sha256": "965ab89070291e0505aa3727365db7ee9c92f7c329392237d6d12e5b41eb5fb6",
+      "log": "OriginalActualFlatMismatchSource851.v432-v44.log",
+      "log_sha256": "bd6309990db44c50513c5cc31908a49c0e05d20f5b1289f0032cce7b9612d2df",
+      "object_sha256": "462a538d9ad92f457ecb08ab5e1dfe43c5582b1fda9c887237f54b08d42d05ac",
+      "report_count": 3,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualOwnerRawFromNative851",
+      "source": "OriginalActualOwnerRawFromNative851.lean",
+      "source_sha256": "55aaecc4b43b53bd55f284a551d367cac9ec3e7fdde72f312dcced6ace5d6af8",
+      "log": "OriginalActualOwnerRawFromNative851.v432-v45.log",
+      "log_sha256": "9bbf01230bf2e69e970e596d14509485bf92dd657ddfe9326c73a5857547fbb9",
+      "object_sha256": "3256ac9e225ac98857257f1f829280a80285350da25ed747502f1081592ebc55",
+      "report_count": 1,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualNativeSelectorCut851",
+      "source": "OriginalActualNativeSelectorCut851.lean",
+      "source_sha256": "f1646b3fa5615d70f19404505eb1ffa55d83413f01d9a2bfb338778532c7b73d",
+      "log": "OriginalActualNativeSelectorCut851.v432-v46.log",
+      "log_sha256": "7745eaac5b1999bcb345bd2233f5cc5d2ae7d826cfc8e930c3da09172adaa795",
+      "object_sha256": "27bd02af56736073114e0b42381d8d117b902581db57dcde1116cb556ec3d97e",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualNativeOwnerSupport851",
+      "source": "OriginalActualNativeOwnerSupport851.lean",
+      "source_sha256": "9ac0cc332f3e3fc944d0509c67713d4bb9de197c67fea98519cdc674482690f6",
+      "log": "OriginalActualNativeOwnerSupport851.v432-v49.log",
+      "log_sha256": "1b42be117ac232dbea2163a163e2530b2d83092d8351cef843e4f48b6160d262",
+      "object_sha256": "3b06f4bdfacb771f76571d6f259772c3877be4868052b3e700570ed686d42ebc",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualAffectedOwnerTransport851",
+      "source": "OriginalActualAffectedOwnerTransport851.lean",
+      "source_sha256": "97c277fd37d8d7e797045952b44117e19ea441576dff60aee7ba7cb28ddffb7d",
+      "log": "OriginalActualAffectedOwnerTransport851.v432-v51.log",
+      "log_sha256": "083e4dc526fab560b6cf729d4e292828bafe7f298d6147b767ee69c9c89240e0",
+      "object_sha256": "fab3e4f82f9170d142270931c9791b31875258cc350dd6e69e984d0c75654ec7",
+      "report_count": 1,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualNativeOwnerSeedCount851",
+      "source": "OriginalActualNativeOwnerSeedCount851.lean",
+      "source_sha256": "b4cac1174801a1cc23d406128bc21ef3fab3e677ab8738f5c6b40d17b63aaba2",
+      "log": "OriginalActualNativeOwnerSeedCount851.v432-v52.log",
+      "log_sha256": "32e878bf75a508b4d2538da1a4a9ec2d3335c628490de9c84f679df92a008b93",
+      "object_sha256": "3f6bba2fb6899680e0ff799e732c07570040a5edebc2589a3d8f5035fe413753",
+      "report_count": 4,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualUnaffectedMismatch851",
+      "source": "OriginalActualUnaffectedMismatch851.lean",
+      "source_sha256": "c49dac6c9d44e693c3a9a16f9ff0c4fbe44e10b040a15686aabe217af5d71eab",
+      "log": "OriginalActualUnaffectedMismatch851.v432-v54.log",
+      "log_sha256": "21b522596709f9ef0890c889e8635a3cb089566495666fd60eb64adfb9db2528",
+      "object_sha256": "b078eb6c152a7d274784cfac42f6dd9857903ecdbab7b755353bc67e164bd67e",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualUnaffectedDefect851",
+      "source": "OriginalActualUnaffectedDefect851.lean",
+      "source_sha256": "9adb2ef2dd2f70363122aaf55adbe22529d73a73af58c382f64a2285aaeba0bb",
+      "log": "OriginalActualUnaffectedDefect851.v432-v56.log",
+      "log_sha256": "fa1674ce91b17f717d54a1de244ecb598a02f70091af2d5c216d75d37a58d3b3",
+      "object_sha256": "783dcf7888ad152016bac022960e88f0d3d995eac5437cc526159b16b59e84fb",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualOwnerLossPartition851",
+      "source": "OriginalActualOwnerLossPartition851.lean",
+      "source_sha256": "e27ed7cee2849a5d45e3434ed1c6c25a61d8b784030b2d52239840970112e838",
+      "log": "OriginalActualOwnerLossPartition851.v432-v58.log",
+      "log_sha256": "ffba938063ea53a8df1f90435b11a4d9bc2c8e947a6082c04eff097e78c12bcb",
+      "object_sha256": "e5c2f41599c319d7841d3a8799506534476022a469ecb8e6995955914e7bb132",
+      "report_count": 3,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualAffectedComposedTransport851",
+      "source": "OriginalActualAffectedComposedTransport851.lean",
+      "source_sha256": "4999669f052734800465ad28502d7c0d233d36b4f68946dfb3674e87261aaa4a",
+      "log": "OriginalActualAffectedComposedTransport851.v432-v60.log",
+      "log_sha256": "76d9b05fb93a232e64d55059ece16ace1545bc26a4aa421de0cba6e0fabb31bc",
+      "object_sha256": "79652aab21834fc5191712b719d43c1cf03fa52f30628d7944be3ed4f6f1c95d",
+      "report_count": 4,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualVeryLargeSeedPrice851",
+      "source": "OriginalActualVeryLargeSeedPrice851.lean",
+      "source_sha256": "0cd2062d1b89c2685d8b2d1768647170a73c9fc62c17a24cb6a3725abcbd65dd",
+      "log": "OriginalActualVeryLargeSeedPrice851.v432-v61.log",
+      "log_sha256": "c37635c0eea5bc3250008d43e1ded0a2a5334a27532c0c5f34fe4c5bb0d039bc",
+      "object_sha256": "9d4bf68dc63423cbe72baad4ebaab7eff30c2595339e0607789f9bd72910b954",
+      "report_count": 3,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualOwnerEnergyBinding851",
+      "source": "OriginalActualOwnerEnergyBinding851.lean",
+      "source_sha256": "893d8a82645658029da7ac2a36afab7fc6b3eb3441ba741a67e04b25bfc4a914",
+      "log": "OriginalActualOwnerEnergyBinding851.v432-v64.log",
+      "log_sha256": "d55a3eff80e65fa757128ba443906b1ceb908b2578ea96b95e7744422d57bd6b",
+      "object_sha256": "52da67747639600411f831b4c122104cdffe61cdc5b7d07189301bc9830744d2",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "B7 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualOwnerSeedAbsorption851",
+      "source": "OriginalActualOwnerSeedAbsorption851.lean",
+      "source_sha256": "d4a16f15a2a1a156af2e85fcff750f67c99dbdc20c321f1f945b888fce57f485",
+      "log": "OriginalActualOwnerSeedAbsorption851.v432-v65.log",
+      "log_sha256": "82d4941b63a7c3e4e340fcd4565c15ce1e580ccc2c23d65f79ec10f25b0eaf32",
+      "object_sha256": "cd6102572d72a4e2fc07bd07a5c51980c01c7feaa04b6ff3d8092d867649428c",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualAffectedSeedLossAbsorption851",
+      "source": "OriginalActualAffectedSeedLossAbsorption851.lean",
+      "source_sha256": "8f297779dd64743e0d46d276100bf6ed0893167bbfea8c7efeded4d253c6267a",
+      "log": "OriginalActualAffectedSeedLossAbsorption851.v432-v67.log",
+      "log_sha256": "e23f55aca839a33c5c7c697d3f76e7e88d072d3f3e95762e93ceff0ce76dde52",
+      "object_sha256": "ce3032e3b8299e2073d5f63a47132511d8216a3f370b29ab5576365ef47537cf",
+      "report_count": 3,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualFlagWitnessShare851",
+      "source": "OriginalActualFlagWitnessShare851.lean",
+      "source_sha256": "3d9afd44d7be282a0e81f77c72bc78f643071cb33365a1dd523de50734997433",
+      "log": "OriginalActualFlagWitnessShare851.v432-v69.log",
+      "log_sha256": "1892b9b57467aa9f47194aa2834a4664ec39f1b55f216ecefb7d446c272f119f",
+      "object_sha256": "35d7aab5b71a3e3e7bdf9b2175982c50c36c96d5a65946734f21246742616f11",
+      "report_count": 2,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualLocalOwnerRawSeed851",
+      "source": "OriginalActualLocalOwnerRawSeed851.lean",
+      "source_sha256": "4fee410527665910b52c290a3cd3da4c82c70513976d87b1ada662213befd584",
+      "log": "OriginalActualLocalOwnerRawSeed851.v432-v70.log",
+      "log_sha256": "35a81509b532e96ee0008045ea4b39faed535f4dfd27c64975b8cf02614e87c8",
+      "object_sha256": "f4890932550cf3d3a2b62c5b594c2a0d9c81b5c018d292ae66a0e1afb7e50a79",
+      "report_count": 1,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualAnnularAffineReserve851",
+      "source": "OriginalActualAnnularAffineReserve851.lean",
+      "source_sha256": "f6afe43629c9c0c032065b16760e41af87ed507b9f944f20f4cb0429fe5413ae",
+      "log": "OriginalActualAnnularAffineReserve851.v432-v71.log",
+      "log_sha256": "8ea3ddc0243f1c3ada8f502bddfe25a6e397b12c3aa24e528abd1f53492b87a3",
+      "object_sha256": "7b70ada0db578923fe9b36bdefebfd20c0a3f61ef3d7f32cd91562655ecbbc47",
+      "report_count": 5,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    },
+    {
+      "module": "OriginalActualCompulsoryOwnerFinal851",
+      "source": "OriginalActualCompulsoryOwnerFinal851.lean",
+      "source_sha256": "50a8b94ae58baa2f38429bd061c91ee63ac25e8b00f73b15cdadc1554aa0d2cc",
+      "log": "OriginalActualCompulsoryOwnerFinal851.v432-v73.log",
+      "log_sha256": "e64f34c5d863359630b2f88c63cad09f0d70a481e80c54d06da1e46dacde2856",
+      "object_sha256": "496b947de143607ad5d01d91fa40eeebcc301656526646e30d65e5ec0f32070e",
+      "report_count": 4,
+      "author_exit": 0,
+      "independent_static_peer": "U10 ACCEPT; no independent replay claimed"
+    }
+  ]
+}

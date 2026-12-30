@@ -5,7 +5,7 @@ The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with st
 
 - The old texts stay as they are and stay frozen. Whoever proves an old leaf directly may still do so.
 - `ReflectionPositiveO` is mixed and is not split.
-- Counted for `final_of_small`: 80 leaves (one of them, `ReflectedIntegral`, only serves the choice `Renorm`). 39 need physics, 1 is mixed, 40 are routine. Before: 78, with 26, 18 and 34. The number of leaves that need physics does not fall. What falls is what each of them asks.
+- Counted for `final_of_small`: 80 leaves (one of them, `ReflectedIntegral`, only serves the choice `Renorm`). 38 need physics, 1 is mixed, 41 are routine. Before: 78, with 26, 18 and 34. The number of leaves that need physics does not fall. What falls is what each of them asks.
 
 ## Which old leaf follows from what
 
@@ -14,7 +14,7 @@ The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with st
 | `SeparatedWordsO`, `PointFunctions`, `Translations`, `Rotations`, `ReflectionPositivity` | `WordRotationO`, `RotationsOnLabels`, `OrderedKernel`, `LatticeTranslation`; with the bounds of group 1 of `CORE.md` |
 | `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal` | `PeriodicEstimate`, `PeriodicDerivative`, `TorusTranslation` |
 | `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection` | `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `ChargesFromLabels`, `TotalFromCharge` |
-| `PowerDecay`, `LogLower` | `DilationFluxHalf` (it gives `DilationFlux`), `SmallCluster`, `RunningWitness` |
+| `PowerDecay`, `LogLower` | `ExpansionBound`, `StressWard`, `SmallCluster`, `RunningWitness`, `LinearDilation` |
 | `FluxFormula` | `FluxFormulaHalf` |
 | `SpinTable`, `InfinitesimalExact` | `ShortDistanceFrame`, `FreeFacts` (and `SquareNotClosed`, unchanged) |
 | `EuclideanExpansion` | `ExpansionBound`, `RegularKernel` |
@@ -23,7 +23,7 @@ The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with st
 | `OuterDecay` | `OuterDecayHalf` |
 | `EuclideanWardO` | `WardBesideHalf`, `OuterDecayHalf` |
 
-## The 19 that need physics
+## The 18 that need physics
 
 OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261227/`. Quotations are in the docstrings.
 
@@ -39,7 +39,6 @@ OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261
 | `RSquareHalf` | `Q²` is zero on the axial current | Theorem 1 (15) |
 | `HalfMultiplet` | the variations of `φ`, `R`, `J` by one chirality, with two numbers `a`, `r` | Theorems 2 (17), (18) and 4 |
 | `ChargesAct` | some field has a variation that is not zero | OA Supercharge action, Theorem 4 |
-| `DilationFluxHalf` | if the stress tensor has trace zero, the plus bilinear `φ` has dimension 3 up to a nilpotent part. The same for `φ̄` is proved, by the reflection of the time axis | OA Supercharge algebra, Lemma 3 |
 | `FluxFormulaHalf` | on one large lattice the flux of the reflected supercurrent around the supercurrent is `κ` times the energy density | Vacuum energy, Lemma 4; `overlap_flux_fixed_period_dec30.md` |
 | `SmallCluster` | two close bilinears beside the stress tensor are smaller than the free size by a power | Proposition 1 (27) |
 | `RunningWitness` | `⟨φ φ̄⟩` at distance `r` is a constant times `r²/(log r)²` | OA Running witness, Theorem 2 (19) |
@@ -57,6 +56,7 @@ OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261
 | `TorusTranslation` | the same on the small torus: a change of variables in a finite integral |
 | `ChargesFromLabels` | operators from variations of labels. Closed statement about one theory. **Proved by us, PR follows; text frozen** |
 | `TotalFromCharge` | at zero vacuum energy the variation of a whole product of fields by `Q` has vacuum value zero: the charge on the vacuum is `O(n)` for a profile of radius `n`, the mean of `n³` spacelike translates of the product is `O(n^(-3/2))`. Closed statement about one theory. It replaces `TotalVariationHalf`, which asked this of all limit functionals of the lattice words. A proof is in work (#1686) |
+| `LinearDilation` | if the stress tensor has trace zero, the flux of its dilation current around an even field of dimension at most three is again a field, linear in the first one; from the expansion of the two fields (`ExpansionBound`). Closed statement about one theory. It replaces `DilationFluxHalf`, a leaf that needed physics: dimension 3 up to a nilpotent part is not needed, because a flow with a fixed matrix never gives `1/(log r)²` (`Flow.no_log`). A proof is in work (#1686) |
 | `RegularKernel` | make a coefficient continuous and covariant by a mean over `SU(2) × SU(2)`. Closed. **Proved by us, PR follows; text frozen** |
 | `FreeFacts` | finite linear algebra in the free model `freeM` (`Split/Ring/FreeModel.lean`) |
 | `ScalarStep` | the closed scalars of the free model up to dimension six, then a limit of subspaces |
@@ -86,7 +86,7 @@ Then `PartitionSize` follows from
 - `PartitionBound`, physics: `‖F‖, ‖FP‖ ≤ e^(M L⁴)` on the disk, with one `M` for all periods and cutoffs;
 - `CouplingRate`, unchanged: it contains that the bare coupling is holomorphic.
 
-**Count for `final_of_lattices`:** 80 leaves. 39 need physics (`CouplingShift` for `TwoBoxes`, `PartitionBound` for `PartitionSize`), 1 is mixed, 40 are routine (`Grid` is proved, `PartitionHolomorphic` is new).
+**Count for `final_of_lattices`:** 80 leaves. 38 need physics (`CouplingShift` for `TwoBoxes`, `PartitionBound` for `PartitionSize`), 1 is mixed, 41 are routine (`Grid` is proved, `PartitionHolomorphic` is new).
 
 ## The limit theories are constructed
 
@@ -133,7 +133,6 @@ Its three remarks are in the table, marked "upstream". It compared texts and did
 | `LatticeTranslation` | DIFFERENT | all lattice translations, where the note has multiples of `a₀`. This is right: the exact mean is subtracted, and it is invariant |
 | `StressWard` | DIFFERENT | every limit functional of every selection; but only at zero vacuum energy, which the note does not need here |
 | `CurrentSpinHalf` | DIFFERENT | more: every selection, and the action of the complex group on labels, where the note has the flux of the rotation current. Less: only for `J` (the mirror for `J̄` is proved), and only if the vacuum energy is 0 |
-| `DilationFluxHalf` | DIFFERENT | every limit functional of every selection; but only the dilation (`A = 1`, `b = 0`), beside one field, on a space of bilinears that contains `φ` (`φ̄` is no longer asked, that part is a theorem), and only if the vacuum energy is 0 |
 | `RSquareHalf` | DIFFERENT | every selection; but only the field `R` and `Q_0² = 0` (the rest follows by rotation and reflection), and only if the vacuum energy is 0 |
 | `HalfMultiplet` | DIFFERENT | every selection, and the rotations of `φ` and `R` under the complex group (Lemma 2 (13), Theorem 5 (38); Schedule symmetry, Theorem 2 (b)); but one chirality, `a ≠ 0` and `r ≠ 0` are not asked, and only if the vacuum energy is 0. Upstream: the sign `ς = ±1` of the note is fixed to `+1`; a numerical test shows that this is right for our `tm` and `lc` |
 | `ChargesAct` | LEAN WEAKER | some variation of some label is not zero, where the note has the algebra with `a ≠ 0`; `a > 0` is proved from it. Asked only if the vacuum energy is 0, but for every selection |
@@ -147,6 +146,7 @@ Its three remarks are in the table, marked "upstream". It compared texts and did
 | `FluxFormulaHalf` | LEAN WEAKER | the labels of `J̄` are the reflections of those of `J`, with the sign of the axis; the note says this of its fields ("`n.Jb` is the reflection of `n.J`"). Otherwise `FluxFormula`, word for word: only that the flux tends to `κ_i e_i t^μ ∫ g` for some bounded `κ_i`, where the note has `κ_i = -a_i` |
 | `ChargesFromLabels` | DIFFERENT | an abstract theory at real time in place of the reconstructed one with its Euclidean words (OA Schedule operators, Theorem 4 (a)). A reader's proof on paper covers every theory with the premises |
 | `TotalFromCharge` | DIFFERENT | OA Schedule symmetry, Theorem 2 (a), (3) says it for the limits of the lattice words; here it is a statement about products of fields at real time in any theory whose localized charge varies the fields and whose vacuum energy is zero. Only for `Q`, the half for `Q̄` is proved from it |
+| `LinearDilation` | DIFFERENT | OA Supercharge algebra, Lemma 3 (24) computes the flux for bilinears and finds `Δ = 3 + n`, `n² = 0`; here `Δ` is only some linear map, for every even field of dimension at most three, in any theory with the expansion of `u` and `Θ` and the Ward identity of `Θ` |
 | `RegularKernel` | DIFFERENT | not in the notes as a statement; elementary mean over a compact group |
 | `FreeFacts` | DIFFERENT | without the charge, which the notes use, so both parities are in one space; the kernels were computed exactly (also by the second reader, to dimension 12) and it holds. Dimension `≤ 1` where the note has `= 1`; from the brackets only the weight, not all rotations |
 | `ScalarStep` | DIFFERENT | without the charge, so a multiple of `φ` is added to the variation; for any theory with the stated premises; the primitive `Y` has spin 1/2. A proof is sketched in its docstring |

@@ -1,5 +1,6 @@
 import LatticeDag.Split.Charges.All
 import LatticeDag.Split.Charges.List
+import LatticeDag.Split.Charges.Dilation
 
 /-!
 # The leaves of the charges for one chirality
@@ -187,7 +188,7 @@ theorem totalAtRealTime (tc : TotalFromCharge) (l : LatticeFacts P E) (c : Close
     real _ _ _ _ ax B _ _ (fun μ => ((odd s).1 μ α).1) ((cons s e0).1 α) _ r (w α).1 a b ha hb V f g ρ τ R hd m hg
 
 /-- The leaves about the charges, smaller than `Action.CoreLeaves`: `mirror` is a condition on the list, and `spin`, `square` are for one chirality.
-The total variation is not among them, it follows from `TotalFromCharge`. -/
+The total variation is not among them, it follows from `TotalFromCharge`. The flux of the dilation current is not among them, it follows from `Flow.LinearDilation`. -/
 structure CoreLeaves (P : Programme) (n : Names) : Prop where
   -- names and choices
   dims : NameDims n
@@ -200,14 +201,13 @@ structure CoreLeaves (P : Programme) (n : Names) : Prop where
   half : HalfMultiplet P
   act : ChargesAct P
   -- the running of the coupling
-  dilation : DilationFlux P
   small : SmallCluster P
   running : RunningWitness P
 
 theorem chargeLeaves_of_core (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E) {D : BoundsSplit.Notes P.tr} {X : Xi.Auxiliary P}
     (ad : AdjointIsReflection E D) (re : OneMap.Renorm X D) {n : Names}
     (words : SeparatedWords P E) (odd : Energy.OddCurrents P) (ward : EuclideanWard P) (real : ChargeWitness.WardAtRealTime) (named : Named P n)
-    (closed : ChargesFromLabels) (tc : TotalFromCharge) (h : CoreLeaves P n) :
+    (closed : ChargesFromLabels) (tc : TotalFromCharge) (dil : Flow.LinearDilation) (parity : OneMap.ParityOfLabels P) (expand : RingSplit.ExpansionBound P) (h : CoreLeaves P n) :
     ChargeScale P ∧ LabelAlgebra P ∧ ChargeSpin P ∧ ChargeAction P ∧ ChiralLabels P ∧ CurrentVariations P ∧ Reflection P ∧ PowerDecay P ∧ LogLower P := by
   have mir := mirrorNames_of_list l c chosen ad re named h.mirror
   have cons := currentConserved_of_ward l c chosen words ward h.stress
@@ -232,7 +232,8 @@ theorem chargeLeaves_of_core (l : LatticeFacts P E) (c : ClosedLeaves) (chosen :
     exact h.supplied.charges s (closed _ B.fields B.relativity (mixtureInjective_of_leaves l c chosen s)
       (fun α V => ⟨Charges.par_δ (sp s e0) α V, Charges.par_δb (sp s e0) α V⟩) (la s e0).mixed (sv s e0)
       fun α w hw => ⟨t α w hw, total_mirror B.fields ss ps (sv s e0 α) (t α) w hw⟩)
-  exact ⟨chargeScale_of_act l c chosen named h.dims sp ca la h.act, la, sp, ca, ch, cv, rf,
-    powerDecay_of_dilations l c chosen words cons sp ca la cv h.act h.dilation h.small h.running, logLower_of_running h.running⟩
+  have sc := chargeScale_of_act l c chosen named h.dims sp ca la h.act
+  have act := Flow.dilationAct_of_linear dil l c chosen words cons parity sc la sp ch cv expand h.stress
+  exact ⟨sc, la, sp, ca, ch, cv, rf, Flow.powerDecay_of_act l c chosen words cons sp ca la ch cv h.act act h.small h.running, logLower_of_running h.running⟩
 
 end LatticeDag.NameList

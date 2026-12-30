@@ -113,8 +113,8 @@ elab_rules : command | `(check_frozen $[$n:ident $k:num]*) => liftTermElabM do
     let h := (fingerprint env n).toNat
     if h != k then bad := bad.push s!"  {n} {h}"
   let unused := known.filter fun n => !used.contains n && !isTheorem env n && n != ``LatticeGap.Final
-  -- `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends`, `WardBeside` and `OuterDecay` were; they follow from `WardBesideHalf` and `OuterDecayHalf`, as `DilationFlux` from `DilationFluxHalf`. What the final theorems used of `TotalVariationHalf` follows from `TotalFromCharge`. Their texts stay frozen
-  unless unused == [``OneMap.ReflectedIntegral, ``Decay.DilationFlux, ``NameList.TotalVariationHalf, ``Construct.VariationDescends, ``Ordered.WardBeside, ``Ordered.OuterDecay] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
+  -- `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends`, `WardBeside` and `OuterDecay` were; they follow from `WardBesideHalf` and `OuterDecayHalf`, as `DilationFlux` from `DilationFluxHalf`. What the final theorems used of `DilationFluxHalf` follows from `ExpansionBound`, `StressWard` and `LinearDilation`. What the final theorems used of `TotalVariationHalf` follows from `TotalFromCharge`. Their texts stay frozen
+  unless unused == [``OneMap.ReflectedIntegral, ``Decay.DilationFlux, ``NameList.TotalVariationHalf, ``Construct.VariationDescends, ``Ordered.WardBeside, ``Ordered.OuterDecay, ``Decay.DilationFluxHalf] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
   logInfo m!"{tab.length} entries"
   unless bad.isEmpty do throwError "{"\n".intercalate bad.toList}"
 
@@ -218,6 +218,7 @@ check_frozen
   LatticeDag.NameList.TotalVariationHalf 2230727842581162744
   LatticeDag.Action.ChargesFromLabels 16541587398496483216
   LatticeDag.Action.TotalFromCharge 14869783043359807906
+  LatticeDag.Flow.LinearDilation 8271820815164320321
   LatticeDag.WardLabels.StressWard 8667529388913281339
   LatticeDag.NameList.CurrentSpinHalf 8288802848827476331
   LatticeDag.NameList.RSquareHalf 16181240822982143699
@@ -243,10 +244,10 @@ check_frozen
   LatticeDag.Energy.FluxFormulaHalf 2840008884353849024
   LatticeDag.Decay.DilationFluxHalf 18181885533202857566
   LatticeDag.Construct.MirrorList 4841184861627772196
-  LatticeDag.final_of_small 11890081845330303839
+  LatticeDag.final_of_small 10558862672120329580
   LatticeDag.Energy.CouplingShift 15085169622307932650
   LatticeDag.Energy.Lattices 10475094948605131821
   LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
   LatticeDag.Energy.PartitionBound 9033089540372833087
   LatticeDag.Energy.Formulas 5643804498498370556
-  LatticeDag.final_of_lattices 5759433170051720448
+  LatticeDag.final_of_lattices 4343346795803750051

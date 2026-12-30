@@ -14,7 +14,8 @@ Order: the leaves on words (`SmallLattice`) give the functions `G`; with the lea
 theories `l` with `Chosen`, `Named`, `Supplied`; the leaves that mention the limit theories (`SmallLimit`) are asked for every such `l`. So nothing is circular.
 `WardBesideHalf` does not mention the limit theories: it gives the descent of the variation, which their construction needs. `OuterDecayHalf` has the premise of zero energy on them, and it is asked at the end.
 Both speak about the currents `J` only. The same for `J̄` is proved when the limit theories are there (`part_of_facts`).
-`FluxFormulaHalf` and `DilationFluxHalf` also ask nothing about the mirror (`Split/FluxHalf.lean`).
+`FluxFormulaHalf` also asks nothing about the mirror (`Split/FluxHalf.lean`). No leaf speaks about the dimensions of the bilinears: `ExpansionBound` and the closed leaf `LinearDilation` give what is
+needed (`Split/Charges/Dilation.lean`).
 -/
 
 noncomputable section
@@ -45,6 +46,7 @@ structure SmallClosed : Prop where
   kernel : RingSplit.RegularKernel
   charges : Action.ChargesFromLabels
   total : Action.TotalFromCharge
+  dilation : Flow.LinearDilation
 
 /-- The operations of all selections. -/
 abbrev opsOf (op : Selection P.R → Moves) (s : Selection P.R) : Ops := (op s).ops
@@ -99,7 +101,6 @@ structure SmallLimit (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : Na
   square : RSquareHalf P
   half : Action.HalfMultiplet P
   act : Decay.ChargesAct P
-  dilation : Decay.DilationFluxHalf P
   small : Decay.SmallCluster P
   running : Decay.RunningWitness P
   -- the ring relation
@@ -185,9 +186,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have parity := OneMap.parityOfLabels_of_covariant fields cl.closed chosen words l.renorm.fields
   have cons := Ordered.conservedBeside_of_ward (near_of_ordered l.renorm l.contact l.many l.mass) ward
   have odd := Energy.oddCurrents_of_conserved cons l.list.odd named parity words fields cl.closed chosen
-  have dilation := Decay.dilationFlux_of_half fields cl.closed chosen words (mirrorNames_of_list fields cl.closed chosen adj l.renorm named l.list.mirror.toMirrorNames) t.dilation
-  have core : CoreLeaves P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied, t.stress, t.spin, t.square, t.half, t.act, dilation, t.small, t.running⟩
-  obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩ := chargeLeaves_of_core fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named small.charges small.total core
+  have core : CoreLeaves P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied, t.stress, t.spin, t.square, t.half, t.act, t.small, t.running⟩
+  obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩ := chargeLeaves_of_core fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named small.charges small.total small.dilation parity t.expand core
   have c : ChargeLeaves P := ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩
   have tie := tie_of_leaves fields cl.closed chosen
   have fo := fieldOperators_of_leaves fields cl.closed chosen

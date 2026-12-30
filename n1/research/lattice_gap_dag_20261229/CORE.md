@@ -39,7 +39,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 1 | `PeriodicEstimate`, `OrderedKernel` |
 | 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
-| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFluxHalf`, `FluxFormulaHalf` |
+| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
 | 11 | `ShortDistanceFrame` |
 | 12 | `RunningWitness` |
 | 13 | `ExpansionBound`, `SmallCluster` |

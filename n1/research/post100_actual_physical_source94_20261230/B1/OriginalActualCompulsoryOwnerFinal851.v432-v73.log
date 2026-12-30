@@ -1,0 +1,8 @@
+'XuGap.ActualCompulsoryOwnerFinal851.rawOwnerMaskSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCompulsoryOwnerFinal851.affineAnnulusLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCompulsoryOwnerFinal851.compulsoryEnergyFromPhysical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCompulsoryOwnerFinal851.actualCompulsoryOwnerModulus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
