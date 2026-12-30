@@ -570,7 +570,15 @@
         "E08.2"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step25-actual-finite-current-mixing-separated-breaking-review.md",
+          "scope": "Actual bounded current mixing from true selected EOM row; same literal fine-field reading/common physical Z, actual Step24 variation; renormalized breaking tends zero on separated words by genuine conserved limit. Unmodified/coincident breaking and complete charge contacts distinct."
+        }
+      ]
     },
     {
       "id": "26",
