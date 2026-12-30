@@ -26,7 +26,7 @@ Let $t$ count the old covering balls and the attached chain balls. For $\delta\g
 $$
 \delta d_b\le\delta T+t/2.
 $$
-An output hit fixes the [fine anchor](DistancePrice.lean) within distance $L[T(2b+1)+1](t+1)$ of the chosen block corner. At each fine anchor the [regular and forced bounds](Budget.lean) give $\eta=\eta_r+\eta_f$ on the same field, provided the assigned root lies in its support and the cost per slot is at most one. [Summing](HitSum.lean) the shells with the factor $e^{\delta d_b}(1+t)^j$ costs
+An output hit fixes the [fine anchor](DistancePrice.lean) within distance $L\left[T(2b+1)+1\right] (t+1)$ of the chosen block corner. At each fine anchor the [regular and forced bounds](Budget.lean) give $\eta=\eta_r+\eta_f$ on the same field, provided the assigned root lies in its support and the cost per slot is at most one. [Summing](HitSum.lean) the shells with the factor $e^{\delta d_b}(1+t)^j$ costs
 $$
 e^{\delta T}\big(2L[T(2b+1)+1]+1\big)^4\eta
 \sum_{\substack{t\ge0\\\mathrm{cover\ counts}}}(1+t)^{j+4}e^{-t/2}
