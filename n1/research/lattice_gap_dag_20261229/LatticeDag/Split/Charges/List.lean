@@ -19,7 +19,7 @@ $\epsilon_\mu\epsilon_\nu\Theta_{\mu\nu}$ at the reflected point, with $\epsilon
 For `R` no sentence was found. It follows from the notes: the reflection of the first line of (17) of `overlap_supercharge_algebra_dec25.md` is the
 second one with `ε_μ θ R_μ` in place of `R_μ`, and both lines are in the notes for the same `R`. So the difference of the two is a field that no charge
 moves, and it is 0. For the fields of the notes the mean in `mirrored` thus changes `R` and `Θ` by null labels only, and it is harmless: the leaves on the
-lattice, `FluxFormula` and `ConservedBeside`, name `J` and `J̄` only, and all other leaves see `R` and `Θ` as fields of the limit theory.
+lattice, `FluxFormulaHalf` and `ConservedBeside`, name `J` and `J̄` only, and all other leaves see `R` and `Θ` as fields of the limit theory.
 -/
 
 noncomputable section

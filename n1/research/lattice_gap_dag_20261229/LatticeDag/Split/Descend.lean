@@ -80,13 +80,13 @@ theorem listConditions_exists : ∃ n : Names, n.φ = plusLabel ∧ ListConditio
 
 /-! ## The descent of the variation -/
 
-/-- **A theorem now**: it follows from the leaf `Ordered.WardBeside` (`Ordered.descends_of_ward`). The variation of a label whose field is 0 is a label whose field is 0. There is no premise on the vacuum energy. For `δ̄` it is proved (`descends_bar`).
+/-- **A theorem now**: it follows from the leaf `Ordered.WardBesideHalf` (`Ordered.descends_of_half`). The variation of a label whose field is 0 is a label whose field is 0. There is no premise on the vacuum energy. For `δ̄` it is proved (`descends_bar`).
 [OA overlap_schedule_symmetry_dec26.md, Theorem 1, l.92-94: "Nothing is assumed on the vacuum energy. For each `w̄` there are unique linear maps `Q_α, Q̄_α̇ : 𝒬_w̄ → 𝒬_{w̄+1/2}` ..."; §5, l.334-336:
 "*Uniqueness and descent.* The maps are unique by the definition of `𝒩_w̄`. If `V ∈ 𝒩_w̄`, then `Ō(V;g)` vanishes beside the product of `W` and the shell. So the left sides are zero, and the maps are
 defined on `𝒬_w̄`."]
 The note has one pair of sequences, and the list `n` has one `δ` for all selections. This is a remark of ours, not of the note: on a trajectory that is thinned until all words converge, all selections have
 the same functions `G`, so the same null labels and the same `Q_α`, and any lift of `Q_α` to labels serves. `P.tr` may be thinned in the root.
-Not trivial: it is false for a `δ` that takes a null label to the label of `φ`. It says nothing about which `δ` is meant; that is said by `WardBeside` and the leaves about the charges. -/
+Not trivial: it is false for a `δ` that takes a null label to the label of `φ`. It says nothing about which `δ` is meant; that is said by `WardBesideHalf` and the leaves about the charges. -/
 def VariationDescends (E : Euclid P) (n : Names) : Prop := ∀ s α V, V ∈ null (E.G s) → n.δ α V ∈ null (E.G s)
 
 /-! ## The construction -/

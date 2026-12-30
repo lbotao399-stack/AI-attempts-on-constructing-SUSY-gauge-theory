@@ -113,8 +113,8 @@ elab_rules : command | `(check_frozen $[$n:ident $k:num]*) => liftTermElabM do
     let h := (fingerprint env n).toNat
     if h != k then bad := bad.push s!"  {n} {h}"
   let unused := known.filter fun n => !used.contains n && !isTheorem env n && n != ``LatticeGap.Final
-  -- `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends` was one; it follows from `WardBeside`, its text stays frozen
-  unless unused == [``OneMap.ReflectedIntegral, ``Construct.VariationDescends] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
+  -- `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends`, `WardBeside` and `OuterDecay` were; they follow from `WardBesideHalf` and `OuterDecayHalf`, as `DilationFlux` from `DilationFluxHalf`; their texts stay frozen
+  unless unused == [``OneMap.ReflectedIntegral, ``Decay.DilationFlux, ``Construct.VariationDescends, ``Ordered.WardBeside, ``Ordered.OuterDecay] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
   logInfo m!"{tab.length} entries"
   unless bad.isEmpty do throwError "{"\n".intercalate bad.toList}"
 
@@ -237,11 +237,15 @@ check_frozen
   LatticeDag.Construct.VariationDescends 4882038211158087615
   LatticeDag.Ordered.WardBeside 1493689427428231579
   LatticeDag.Ordered.OuterDecay 15093239777725610476
+  LatticeDag.Ordered.WardBesideHalf 10598855081761047874
+  LatticeDag.Ordered.OuterDecayHalf 15339980980478645198
+  LatticeDag.Energy.FluxFormulaHalf 2840008884353849024
+  LatticeDag.Decay.DilationFluxHalf 18181885533202857566
   LatticeDag.Construct.MirrorList 4841184861627772196
-  LatticeDag.final_of_small 17940936134641227564
+  LatticeDag.final_of_small 5583662456502018323
   LatticeDag.Energy.CouplingShift 15085169622307932650
   LatticeDag.Energy.Lattices 10475094948605131821
   LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
   LatticeDag.Energy.PartitionBound 9033089540372833087
   LatticeDag.Energy.Formulas 5643804498498370556
-  LatticeDag.final_of_lattices 1950163448340016795
+  LatticeDag.final_of_lattices 16799934975884734504

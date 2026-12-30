@@ -36,7 +36,7 @@ Anyone may take a free one of the open ones. Please write one line with its name
 
 - `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
 
-- `EuclideanWardO`, `ConservedBeside` and `VariationDescends`: done in `final_of_small`. They follow from two leaves, `WardBeside` and `OuterDecay` (`LatticeDag/Split/Ward.lean`). `ConnectedOnce` of an earlier proposal is `WardBeside`; the number `c` is now a clause of its own.
+- `EuclideanWardO`, `ConservedBeside` and `VariationDescends`: done in `final_of_small`. They follow from two leaves about the currents `J`, `WardBesideHalf` and `OuterDecayHalf` (`LatticeDag/Split/WardHalf.lean`); the halves for `J̄` are proved from them by the reflection of the time axis. `ConnectedOnce` of an earlier proposal is `WardBeside`, now a theorem; the number `c` is now a clause of its own.
 
 ## What `Final` does not say
 
@@ -480,7 +480,7 @@ Steps for `FamilyAnalysis`, checked on paper:
 | `ConservedBeside` | `J̄` is conserved beside words with other supports, without zero energy | Symmetry Lemma 1 (a); Both deletions (7) | `overlap_current_conservation_20261230` (#1737) | it uses the charges, so zero energy | nobody |
 | `FluxAtRealTime` (closed: no lattice) | the vacuum value of `{Q̄, J}` at real time is the Euclidean flux | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; in this geometry Operators Thm 4 (b) (9). Not with the premise `e = 0` | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time | **upstream**: proved in Lean in [#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), not merged |
 
-Proved: `BoxFlux` from `FluxFormula` (`boxFlux_of_formula`), `OddCurrents` from `ConservedBeside` (`oddCurrents_of_conserved`); that the currents are odd is the condition `OddNames` on the list of names.
+Proved: `FluxFormula` from `FluxFormulaHalf`, where `J̄` is the reflection of `J` (`fluxFormula_of_half`), `BoxFlux` from `FluxFormula` (`boxFlux_of_formula`), `OddCurrents` from `ConservedBeside` (`oddCurrents_of_conserved`); that the currents are odd is the condition `OddNames` on the list of names.
 
 Not leaves: `Choice P.tr` is a condition on the trajectory; `choice_of_leaves` gives a trajectory with it. `Xi.SeparatedWords`,
 `LatticeLeaves`, `ClosedLeaves` and `Chosen` are used as they are. Of these, `PointFunctions` and `Rotations` need `Choice P.tr` and

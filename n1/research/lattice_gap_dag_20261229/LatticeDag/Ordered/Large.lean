@@ -240,7 +240,7 @@ determined by the lattice only on labels of lattice fields.
 Source: OA Schedule symmetry, Lemma 1 (a), Theorem 1 (2). Owner: upstream, #1665 (measured Ward words) and #1718
 (ordered local charge products) for parts at a cutoff. Closest merged: `originalU11RawFluxFromActual851`, a construction in one Hilbert
 space without lattice, cutoff function or current.
-In `final_of_small` it is no hypothesis: it follows from the leaves `WardBeside` and `OuterDecay` (`euclideanWardO_of_ward` in `Split/Ward.lean`). -/
+In `final_of_small` it is no hypothesis: it follows from the leaves `WardBesideHalf` and `OuterDecayHalf` (`Split/WardHalf.lean`, `euclideanWardO_of_ward` in `Split/Ward.lean`). -/
 def EuclideanWardO (P : Programme) (R' : Renormalization P.tr) : Prop :=
   ∀ s : Selection P.R, Surjective (P.limit s).read → EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Xi.Word (P.limit s).T.L → ℂ), StrictMono q →
     StrictMono e → IsLimitAO s R' q e ω → ∀ α,

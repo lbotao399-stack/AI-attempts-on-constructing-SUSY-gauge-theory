@@ -7,6 +7,8 @@ import LatticeDag.Energy.Odd
 /-!
 # One leaf for the supercurrents
 
+The hypotheses of `final_of_small` are the halves of the two statements below for the currents `J` (`WardHalf.lean`). The halves for `J̄` follow from them, so the two statements are theorems now.
+
 `WardBeside`: the flux of a supercurrent through a shell around one field, beside a word, is the variation of the field plus a number times the word. Nothing is assumed on the vacuum energy.
 `OuterDecay`: at zero vacuum energy the flux around one field alone is small for a suitable cutoff function. This is a statement about two fields.
 

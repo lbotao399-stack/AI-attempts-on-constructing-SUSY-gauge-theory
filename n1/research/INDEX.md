@@ -52,7 +52,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 138 | The nodes of the lattice gap theorem, split into leaves |  |
+| [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 142 | The nodes of the lattice gap theorem, split into leaves |  |
 | [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
 | [`n1/research/lattice_moves_20261230`](lattice_moves_20261230) | 18 | Translations and reflections of the finite lattice integral |  |
 | [`n1/research/leaf_questions_20261230`](leaf_questions_20261230) | 1 | Three questions about the lattice leaves: residual mass, averaged scalar, reflection planes |  |
@@ -512,7 +512,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 9012 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 9052 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_construction_lean_coverage_20261230`](overlap_construction_lean_coverage_20261230) | 8 | Construction Lean Coverage Map |  |
@@ -592,6 +592,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_invariant_closure_20261230`](overlap_invariant_closure_20261230) | 29 | Weak and strong closure of the compressed local algebra |  |
 | [`n1/research/overlap_invariant_lift_20261230`](overlap_invariant_lift_20261230) | 33 | The isometric lift from the invariant space |  |
 | [`n1/research/overlap_local_commutant_20261230`](overlap_local_commutant_20261230) | 20 | Scalar weak commutant in a vacuum sector |  |
+| [`n1/research/overlap_local_cyclicity_20261230`](overlap_local_cyclicity_20261230) | 88 | Local polynomial density from Euclidean word tests |  |
 | [`n1/research/overlap_mixed_abelian_20261230`](overlap_mixed_abelian_20261230) | 36 | Local compression and the abelian weak commutant |  |
 | [`n1/research/overlap_mixed_weak_forms_20261230`](overlap_mixed_weak_forms_20261230) | 22 | From weak forms to the common smooth domain in a mixed vacuum |  |
 | [`n1/research/overlap_november_step_review_20261229`](overlap_november_step_review_20261229) | 3 | The adapted November integration step, read against the source |  |
@@ -628,6 +629,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_sector_operators_20261230`](overlap_sector_operators_20261230) | 85 | Operators and positive functionals in a mixed vacuum |  |
 | [`n1/research/overlap_sector_spectrum_20261230`](overlap_sector_spectrum_20261230) | 164 | Central spectrum, chiral integrals and the sector rank test |  |
 | [`n1/research/overlap_sector_values_20261230`](overlap_sector_values_20261230) | 107 | Vacuum purity and chiral moments |  |
+| [`n1/research/overlap_smooth_slabs_20261230`](overlap_smooth_slabs_20261230) | 36 | Reconstructing fields with a sequence of smooth slab maps |  |
 | [`n1/research/overlap_spacetime_mixing_20261230`](overlap_spacetime_mixing_20261230) | 45 | Spacetime mixing and clustering of local field products |  |
 | [`n1/research/overlap_spectrum_condition_20261230`](overlap_spectrum_condition_20261230) | 24 | The forward spectrum condition from the mixed charge algebra |  |
 | [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
@@ -708,6 +710,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source86_20261230`](post100_actual_physical_source86_20261230) | 9 | Actual averaged scalar, microscopic translation core and primitive tube |  |
 | [`n1/research/post100_actual_physical_source87_20261230`](post100_actual_physical_source87_20261230) | 25 | Native physical rows, global all-weight Ward identities and complex owner prices |  |
 | [`n1/research/post100_actual_physical_source88_20261230`](post100_actual_physical_source88_20261230) | 21 | Actual upstream translation Ward, mixed-phase canonical history and native carry binding |  |
+| [`n1/research/post100_actual_physical_source89_20261230`](post100_actual_physical_source89_20261230) | 21 | Actual bare field equations, Short source and native altered-Maxwell gauge receivers |  |
+| [`n1/research/post100_actual_physical_source90_20261230`](post100_actual_physical_source90_20261230) | 10 | Actual free lower-test rank and normalized marked EOM/Short source primitives |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
@@ -728,7 +732,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1785_review`](post100_pr1785_review) | 4 | Exact conditional joint endpoint spectral weights and original-measure intake |  |
 | [`n1/research/post100_pr1788_review`](post100_pr1788_review) | 10 | Exact reviewed center-sector finite supplier intake |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
-| [`n1/research/reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 325 | Reconstruction leaves |  |
+| [`n1/research/reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 329 | Reconstruction leaves |  |
 | [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 30 | Three standard facts about Schwartz functions: products are total, the kernel theorem, and pairs with zero der |  |
 | [`n1/research/sector_charges_20261230`](sector_charges_20261230) | 9 | The supersymmetry charges of almost every sector |  |
 | [`n1/research/sector_root_20261230`](sector_root_20261230) | 8 | The square root of the weight of a set of sectors |  |
@@ -789,7 +793,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/torus_ward_sum_20261230`](torus_ward_sum_20261230) | 8 | A conserved odd current has zero total variation on the torus |  |
 | [`n1/research/transport_bounds_20261216`](transport_bounds_20261216) | 86 | Overlap contact bounds at every fixed order and Wilson sources at the one-loop edge |  |
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
+| [`n1/research/u1_owner_entries_20261230`](u1_owner_entries_20261230) | 2 | Three entries of the component estimate (12.9): scalars, retained second components, long base tails |  |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
+| [`n1/research/ward_real_time_20261230`](ward_real_time_20261230) | 19 | The Ward identity at real time |  |
 | [`n1/research/wilson_bare_coupling_window`](wilson_bare_coupling_window) | 3 | A thermal Wilson low-band estimate at a fixed multiple of the squared bare coupling | #61, #64, #66, #76, #81, #86, #89, #97, #100, #105 |
 | [`n1/research/wilson_compact_ward_root`](wilson_compact_ward_root) | 15 | A simple zero of the compact Wilson supercurrent Ward mass | #81, #86, #89, #97, #100, #105 |
 | [`n1/research/wilson_local_gauge_marginal`](wilson_local_gauge_marginal) | 4 | A local positive gauge action for the full Wilson marginal on a bare-mass interval | #66, #76 |

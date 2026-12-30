@@ -1,0 +1,8 @@
+Strict actual omitted secondary native transport verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean 4.32.0 commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35; exact pinned Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997 official cache. 
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualOmittedSecondaryTransportPrice851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v13.log" 2>&1.
+EXIT=0 observed session85848; three #print axioms only [propext, Classical.choice, Quot.sound]. No linter disabled.
+Source SHA256 e8d82c2cb0368e0e4484f7dcdb230c77c088b712e3b71df5a5c9cabdcbb27af3
+Log SHA256 55d8673c7ca16f6762dbc60ce68d8ffa9465574eee97ce64248421999cccaccd
+Object SHA256 d78c174b29b2aeecdab811d4c5d8443c8c81319f49a7921d90bf0146626b0f04
+Actual native curvature coefficient each ≤ chord, transport row split weak cap t and real excess strong r, true restricted omitted set D and all three colors, row/column sums once over actual complete finite matrix. Gives sum abs transported secondary ≤3t C|D|+3C sum strong chord, without replacing complete coefficient bound by unrelated matrix. Actual signed numeric row/col cap supplied as consequence of stronger positive path cap; not formal generated path cap. Actual primary failed selector count binding to native roster and energy reserve are separate pending proofs. No score.

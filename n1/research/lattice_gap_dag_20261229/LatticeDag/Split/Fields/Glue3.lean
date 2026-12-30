@@ -22,7 +22,9 @@ variable {P : Programme}
 Difference from the note: the note speaks about one limit functional, with one subsequence of cutoffs for all periods. `Tiny` asks the same if the subsequence of cutoffs
 may be another one for each period, as `SeparatedWordsO` does. The proof in the note looks at one period after the other (compare l. 459-460 there: "For a fixed period of the
 sequence, a limit of the functional along any subsequence"). "Every selection" needs the same thinning of the trajectory as `VariationDescends`: a `Selection`
-contains the convergence of time-ordered words only, and after the thinning the limits of all separated words exist. -/
+contains the convergence of time-ordered words only, and after the thinning the limits of all separated words exist.
+A proof must not use `OrderedKernel` or anything derived from it, because the proof of `OrderedKernel` uses this statement. The smooth functions and the cone for the
+low multiplet, which the notes use here, have to be proved separately. -/
 def WordRotationO (P : Programme) (R' : Renormalization P.tr) (o : Selection P.R → Ops) : Prop :=
   ∀ (s : Selection P.R) (A B : SL2), A.1 ∈ unitaryGroup (Fin 2) ℂ → B.1 ∈ unitaryGroup (Fin 2) ℂ → ∀ R : E4 ≃ₗᵢ[ℝ] E4,
     (∀ x, euc (R x) = A.1 * euc x * B.1ᵀ) → ∀ (k : ℕ) (V : Fin k → Label) (f : Fin k → Test), Sp f →
@@ -52,7 +54,8 @@ theorem wordRotation_of_ordered {R' : Renormalization P.tr} {o : Selection P.R �
 /-- **Leaf, core.** Words with ordered times have a smooth kernel. In the notes it follows from the bound of one field between states (Operators, Theorem 1; here
 `OperatorBound`) and `H ≥ |𝐏|`. It is about the limit only.
 [OA overlap_schedule_operators_dec26.md, proof of Lemma 2 (b), l.456-461: "the value is the integral of `∏ f_i` with `⟨Ω, φ_{V₁}(0) e^{-(x₂-x₁)₄H-i(𝐱₂-𝐱₁)𝐏} φ_{V₂}(0)
-⋯ Ω⟩`, which is real analytic in the points with `x_{1,4} < x_{2,4} < ⋯`, by (a) and `H ≥ |𝐏|`"] -/
+⋯ Ω⟩`, which is real analytic in the points with `x_{1,4} < x_{2,4} < ⋯`, by (a) and `H ≥ |𝐏|`"]
+Its proof in Lean goes another way and uses `WordRotationO` (through `WordRotation`); so no proof of `WordRotationO` may use this statement. -/
 def OrderedKernel (P : Programme) : Prop :=
   ∀ (s : Selection P.R) (k : ℕ), ∃ K : Kern k, (∀ V, ContDiffOn ℝ ∞ (fun x => K x V) Later) ∧
     ∀ V f, TimeOrdered f → s.S k V f = ∫ x : Fin k → E4, K x V * ∏ j, f j (x j)

@@ -19,7 +19,7 @@ namespace LatticeDag.Energy
 variable (P : Programme) (n : Names)
 
 /-- **Leaf. Core.** `J̄` is conserved beside separated words: `ω(J̄_μ(∂_μ h) W) = 0` for `h` away from `W`. Nothing is assumed on the vacuum energy.
-In `final_of_small` it is no hypothesis: it follows from the leaf `Ordered.WardBeside` (`Ordered.conservedBeside_of_ward`). -/
+In `final_of_small` it is no hypothesis: it follows from the leaf `Ordered.WardBesideHalf` (`Ordered.wardBeside_of_half`, `Ordered.conservedBeside_of_ward`). -/
 def ConservedBeside : Prop :=
   ∀ (s : Selection P.R) (α : Fin 2) (h : Test) (w : Word Label), SepA (h :: tests w) →
     Tiny fun i N => ∑ ν, corrA P.R (s.p i) (s.c N) ((n.Jb ν α, partialT ν h) :: w)
