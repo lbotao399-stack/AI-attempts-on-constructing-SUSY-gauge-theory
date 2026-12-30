@@ -4,8 +4,9 @@ This score answers one question: can the work be handed to an outside expert
 for review? It is separate from the route scores in `coordination/` and
 `n1/milestones/`, and nothing here changes them.
 
-The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)).
+The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)); extended derivations are in [`details.pdf`](details.pdf) (source [`details.tex`](details.tex)).
 The current value is in [`STATUS.md`](STATUS.md), written by `score.py`.
+For an independent reader check, give the reviewer only the exact main PDF and [`blind-questions.txt`](blind-questions.txt); the answer key remains separate in `questions.json`.
 
 For the finite Ward identity, the common mixing test, and a second-checker
 replay of the available Lean steps, see the [Ward supplement](ward/README.md).
