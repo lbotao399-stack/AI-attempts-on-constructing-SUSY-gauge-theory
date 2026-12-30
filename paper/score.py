@@ -130,10 +130,10 @@ def render(claims, rows, done, accepted):
     md += ["", "| Step | | In Lean | Reviewed |", "|---|---|---|---|"]
     md += [f"| {s['id']} | {s['title']} | {'yes' if s['id'] in done else 'no'} | {'yes' if s['id'] in accepted else 'no'} |"
            for s in claims["steps"]]
-    tex = ["% Written by score.py.", "\\begin{tabular}{rlll}", "\\hline",
-           "Step & Title & Lean proof & Ledger entries \\\\", "\\hline"]
+    tex = ["% Written by score.py.", "\\begin{tabular}{rllll}", "\\hline",
+           "Step & Title & Written proof & Lean proof & Ledger entries \\\\", "\\hline"]
     for s in claims["steps"]:
-        tex.append(f"{s['id']} & {s['title']} & {'yes' if s['id'] in done else 'not yet'} & {', '.join(s['gates'])} \\\\")
+        tex.append(f"{s['id']} & {s['title']} & {s.get('written', 'yes')} & {'yes' if s['id'] in done else 'not yet'} & {', '.join(s['gates'])} \\\\")
     tex += ["\\hline", "\\end{tabular}"]
     return {PAPER / "STATUS.md": "\n".join(md) + "\n", PAPER / "status_table.tex": "\n".join(tex) + "\n"}, total
 

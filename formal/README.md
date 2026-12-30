@@ -85,9 +85,14 @@ the center and need a new proof here:
    first; this gives a constant factor, and only the trivial sector remains in the
    expansion.
 
-Three smaller places also use the SU(5) matter: the tests in
-`YM.SU5.Selected.Cor.Rubric`, `YM.SU5.FiniteGaugeData.Pannier.Centrist` and
-`YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
-The replacement is the average over `YM.CF.SU.tetra`.
+Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
+and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
+The replacement is the average over `YM.CF.SU.tetra`. Tests of single terms, such as
+the factorization test in `YM.SU5.Selected.Cor.Rubric`, are not needed for
+`Paper.SuperYangMills` and were removed.
 
-Supersymmetry is a further part; nothing upstream corresponds to it.
+Supersymmetry (steps 24 to 30) is a further part; nothing upstream corresponds to it.
+Its least standard point is the vacuum energy in step 30. The plan is to compare the
+partition function with that of a torus with a center flux and a periodic gluino, on
+the same lattice and at the same bare coupling. The twisted one has vacuum energy zero
+by supersymmetry, and reflection positivity bounds it by the untwisted one.

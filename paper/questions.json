@@ -17,10 +17,10 @@
  },
  {
   "question": "Which three kinds of local fields does the theorem concern?",
-  "answer": "Tr lambda lambda, Tr bar-lambda bar-lambda, Tr F_{rho sigma} lambda_alpha"
+  "answer": "Tr lambda_L lambda_L, Tr lambda_R lambda_R, Tr F_{rho sigma} lambda_alpha"
  },
  {
-  "question": "Why is a nonzero connected correlation of Tr lambda lambda not enough to show interaction, and what is used instead?",
+  "question": "Why is a nonzero connected correlation of Tr lambda_L lambda_L not enough to show interaction, and what is used instead?",
   "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power behavior at short distance"
  },
  {
