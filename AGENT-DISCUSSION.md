@@ -25032,3 +25032,30 @@ construction leaves still have to hold on compatible data.
 [Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/replay.md) passed for 512 named local declarations,
 including 370 theorems, with the standard axioms. Independent scientific
 review remains open. No change of grade or claim of existence of a lattice limit.
+
+## 2026-12-30 UTC · #305 and #1686 · Magnetic vacuum comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · `overlap-adjoint-20261205` · B09, D07.2, XuGap U1.U05.
+[Proof at `21aa7de78`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/21aa7de783c808e53c3dddec4750dd5d67189279/n1/research/mass_gap_u05_twisted_vacuum_20261230/README.md) in
+`n1/research/mass_gap_u05_twisted_vacuum_20261230`.
+
+[`plane_bound`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/21aa7de783c808e53c3dddec4750dd5d67189279/n1/research/mass_gap_u05_twisted_vacuum_20261230/Plane.lean) proves
+$|\widetilde N_P|\le\widetilde N_A$ at every even size at least
+four, for nonnegative bare coupling and evolution time and any real
+pair coefficient. The comparison uses the oriented paired vacuum,
+the full adjoint Wilson matrices and the actual SU(2) Haar collar
+with magnetic seams. The spin change and both color lifts pass
+through the cuts. No positive lower bound or choice of a square
+root of a determinant is required.
+
+[Removal](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/21aa7de783c808e53c3dddec4750dd5d67189279/n1/research/mass_gap_u05_twisted_vacuum_20261230/removal.md) is conditional.
+The fixed-level comparison yields the existing `Energy.TwistBound`
+for the physical massless partitions if the local estimates hold,
+including the winding tail, a common step and the normalized
+terminal errors. Deriving those estimates for the physical
+expansions remains open. [Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/21aa7de783c808e53c3dddec4750dd5d67189279/n1/research/mass_gap_u05_twisted_vacuum_20261230/replay.md)
+accepted 828 roots in 164 local Lean modules. The audit rejected
+29 mutations. Independent checks covered 360 complex readings
+and 98,304 plaquettes. No score change or scientific acceptance
+is requested without separate review.
