@@ -1,0 +1,4 @@
+'XuGap.ActualFrameRowMinimizer851.fundamentalQuat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualQuaternionLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualCenteredMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualMeanZeroCenter' depends on axioms: [propext, Classical.choice, Quot.sound]

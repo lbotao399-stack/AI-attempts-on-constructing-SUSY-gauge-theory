@@ -1,0 +1,1 @@
+Python exact symbolic PASS: literal free group 2×2 boundary word; degree≤2 four generic quaternion imaginary-vector expansion; flat-color contraction. SHA0e1ad48c5a83796f560796d9b6b79e80eb822058e1976337ae9a4d1314a015ab. Mathematical remainder price and scope in corresponding source proof; Python check is not Lean.
