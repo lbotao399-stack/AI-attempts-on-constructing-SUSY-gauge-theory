@@ -36,7 +36,7 @@ theorem twist_iff {g : Grading D} (hy : g.matches Y q) :
   cases q
   · exact inj.eq_iff.symm
   · change X * Y = -(Y * X) ↔ g.sign * (X * Y) = -g.sign * (Y * X)
-    rw [neg_mul, ← mul_neg]
+    rw [neg_mul, ← mul_neg g.sign (Y * X)]
     exact inj.eq_iff.symm
 
 theorem lift_right (k : ∀ (i : ι) (f : SpaceTest), HasCompactSupport ⇑f → tsupport f ⊆ O →

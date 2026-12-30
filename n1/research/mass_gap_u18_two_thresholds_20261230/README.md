@@ -59,6 +59,10 @@ an unconditional lattice limit.
 
 ## Other reductions used in the proof
 
+* [A finite set of periods](matching.md) can cover the magnetic
+  inequality at large cutoffs in each period subsequence. This
+  permits arbitrarily late failures at each individual period.
+  The original pointwise margin implies the new test.
 * [One ordered pair](one-pair.md) at exponential radii suffices for the
   anomaly step. The finite test asks for qualitative decay without a
   prescribed coefficient or phase.

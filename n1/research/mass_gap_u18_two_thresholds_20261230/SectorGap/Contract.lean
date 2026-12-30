@@ -98,8 +98,9 @@ def Data {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
 section
 open GoT.Theory LatticeGap.Xi BoundsSplit FieldNodes Split NameList Construct
 
-/-- The hypotheses of `LatticeDag.SmallLattice` with the four
-translation laws and the ordered kernel proved by LatticeMove and Recon. -/
+/-- Modify `LatticeDag.SmallLattice` by using a finite cover for
+the insertion. LatticeMove and Recon prove the four translation laws
+and the ordered kernel. -/
 structure WordInputs (P : Programme) (op : Selection P.R → Moves) (D : Notes P.tr) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop where
   -- choices
   renorm : OneMap.Renorm X D
@@ -115,7 +116,7 @@ structure WordInputs (P : Programme) (op : Selection P.R → Moves) (D : Notes P
   flux : Energy.FluxFormulaHalf D n
   ward : Ordered.WardBesideHalf P o.R n
   -- the small torus
-  pair : MarkedLower X
+  pair : Covered X
   periodic : PeriodicEstimate X
 
 namespace WordInputs

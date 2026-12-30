@@ -114,6 +114,8 @@ def SmallProfile (X : Auxiliary P) (p : PairPath) (s : Selection P.R) (t : ℝ) 
         Lattices fam j l → Formulas D B → EnergyGrid.Local D l K C → r < l*K →
         X.d = 3 ^ r → Bracket fam P r (c ∘ e) →
         ∃ y U, Identifies X fam r (c ∘ e) y ∧ 0 < U ∧
+          (Covered X ↔ ∃ b > 0, Window.Cover
+            (fun i N => b ≤ Real.exp (-weight D r (c ∘ e) y i N) * inserted X i N)) ∧
           (MarkedLower X ↔ ∃ b > 0, ∀ᶠ i in atTop, ∀ᶠ N in atTop,
             b ≤ Real.exp (-weight D r (c ∘ e) y i N) * inserted X i N) ∧
           Prices.Insert boxes (p.along s (partition X)) (p.along s (inserted X))
@@ -135,7 +137,7 @@ theorem PairPath.small (p : PairPath) (h : p.Reads X s V δ t) :
         Real.exp (-weight D r (c ∘ e) y m N) * partition X m N ≤ U :=
       mem_curry_iff.mp lo
     exact p.cofinal s raw
-  exact ⟨y,U,i,hU,MatchBox.marked_iff form g hr i,(p.prices h _ _).mp w,
+  exact ⟨y,U,i,hU,MatchBox.cover_iff form g hr i,MatchBox.marked_iff form g hr i,(p.prices h _ _).mp w,
     p.register h w⟩
 
 /-- The same cofinal maps price every candidate in every sector. -/

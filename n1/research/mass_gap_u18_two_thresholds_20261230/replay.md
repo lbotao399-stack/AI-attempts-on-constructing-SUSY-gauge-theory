@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations have passed for 151 new Lean modules and
-553 requested reports. The reduced Mathlib imports have been built.
+and finite calculations have passed for 154 new Lean modules and
+568 requested reports. The reduced Mathlib imports have been built.
 The project build and the final empty-kernel replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.

@@ -19,12 +19,65 @@ $$
 The bare coupling here is that of the large antiperiodic box.
 The magnetic boundary condition, geometry, mass zero, marked
 insertions and their renormalization are fixed by $X$.
-[PairEstimate](SectorGap/PairEstimate.lean) imports
+[Magnetic](SectorGap/Magnetic.lean) imports
 `PhysicalSector.magnetic_positive` from [#2057](../mass_gap_u19_physical_sector_20261230/Positive.lean).
-Thus $Z_{iN}>0$ in every finite box. What remains in `WordInputs.pair`
-is a **uniform** inequality $B_{iN}\ge c Z_{iN}$ with $c>0$,
-eventually in the ordered period and cutoff filter. This is exactly
-the remaining part of `TwistedPair`.
+Thus $Z_{iN}>0$ in every finite box. [PeriodicRules](SectorGap/PeriodicRules.lean)
+uses this fact to normalize the empty word in the periodic functional.
+No bound on the marked pair is used in that construction.
+
+### One finite set in each period sequence
+
+The open hypothesis `WordInputs.pair` now has the following form.
+There is one $c>0$ such that, for **every** strictly increasing
+sequence $p$ of period indices, some $k$ satisfies
+
+$$
+ \forall N\gg1,\qquad \max_{j\le k}
+ (B_{p(j),N}-c Z_{p(j),N})\ge0.
+$$
+
+The index $j$ can vary with $N$. The coefficient $c$ precedes the choice
+of $p$. A sufficient test on that finite set is a bound on a weighted
+sum of the signed numerators,
+
+$$
+ \sum_{j\in J} w_j B_{p(j),N}
+ \ \ge\ c\sum_{j\in J} w_j Z_{p(j),N},
+ \qquad \varnothing\ne J\subseteq\{0,\ldots,k\},\quad w_j>0 .
+$$
+
+Both $J$ and the weights may depend on $N$. One may for example
+weight by the exponential of a prescribed subtraction. The one-line
+contradiction if all terms fail is `Window.of_sum` in
+[FiniteCover](SectorGap/FiniteCover.lean).
+
+Why this particular quantifier order? The finite set condition is
+**equivalent** to having arbitrarily late good rows, each with
+arbitrarily many good columns, on every rectangular subsequence.
+To prove necessity, suppose no initial segment works for some $p$.
+Choose strictly increasing cutoffs $e(k)$ such that at cutoff
+$e(k)$ every row through $k$ fails. Then along $p,e$ each fixed row
+eventually fails. Conversely, if after some row each remaining row
+eventually fails along $e$, apply the finite set condition to that
+tail. Intersect the finitely many cutoff tails for its first $k+1$
+rows. This contradicts the condition.
+
+The earlier `TwistedPair` implies this test. The converse fails for
+general arrays. Take $Z=1$, $B=1$ except that $B_{iN}=0$ when the
+first coordinate of the inverse natural-number pairing at $N$ is
+$i$. Every row fails infinitely often, and any two distinct rows
+cover all columns. `Window.strict` proves this separation of predicates.
+Whether there can be such behavior on a given magnetic family is a
+separate question.
+
+For a convergent periodic reading, intersect the recurring rows with
+the cofinite set admitting the inner limits. A closed inequality valid
+arbitrarily far along a convergent sequence holds at its limit. Apply
+this first at the good rows and then at the outer limit. This proves
+`lower_re` in [Calibration](SectorGap/Calibration.lean) and gives
+$\delta=c/(uv)$.
+
+### The selected pair
 
 Fix a convergent selection $s$ and the common field name. The
 [response](SectorGap/Response.lean) gives $t=b^2\xi\in\mathbb R$,
@@ -39,11 +92,12 @@ throughout, with $n$ tending to infinity first. On this path the
 physical integrals satisfy
 
 $$
- B\ge \delta uvZ\quad\text{eventually},\qquad
+ B\ge (\delta/2)uvZ\quad\text{eventually},\qquad
  B/Z\ \longrightarrow\ t u v.
 $$
 
-The marked test in the original theorem has a singleton index and
+The slack of one half converts the closed inequality at the limit
+to an eventual inequality on the path. The marked test in the original theorem has a singleton index and
 masses $u/d^4,v/d^4$ on the unit torus. Thus its expected limit
 $t d^8(u/d^4)(v/d^4)$ is exactly the ratio above. There is no
 residual volume factor. The same maps give the two limiting formulas
@@ -62,7 +116,7 @@ the same path.
 
 | Required estimate, eventually | Consequence in the other column |
 |---|---|
-| $0<a\le e^{-w}Z\le C$ | $0<e^{-w}Z\le C$ and $e^{-w}B\ge\delta uva>0$ |
+| $0<a\le e^{-w}Z\le C$ | $0<e^{-w}Z\le C$ and $e^{-w}B\ge(\delta/2)uva>0$ |
 | $0<e^{-w}Z\le C$ and $e^{-w}B\ge h>0$ | $h/(1+\lvert tuv\rvert)\le e^{-w}Z\le C$ |
 
 For the reverse direction the finite ratio limit gives the eventual
@@ -118,10 +172,11 @@ to the same cofinal maps. This pays the vacuum condition of §2
 without another estimate on that path.
 
 There is a useful equivalent way to state the remaining pair input
-in this case. Before any selection, `MatchBox.marked_iff` reduces it
-to an absolute lower bound on $e^{-w}B$ in the original ordered
-filter. The proof uses only the two vacuum bounds. It does not
-presuppose the ratio limit that the programme derives later.
+in this case. Before any selection, `MatchBox.cover_iff` reduces
+it to the finite set condition for an absolute lower bound on
+$e^{-w}B$. For the stronger all-late-rows condition one has
+`MatchBox.marked_iff`. Both equivalences use only the two vacuum
+bounds. Neither presupposes the ratio limit obtained later.
 
 ## 4. What does and does not imply the endpoint comparison
 
@@ -152,4 +207,4 @@ Thus the basic selected application uses the measured point and
 its square. The compensated version either needs the stated physical
 vacuum comparison or uses the small-box size and endpoint conditions
 above. Neither argument constructs the original shared interacting
-RG estimates or removes the uniform marked insertion input.
+RG estimates or removes the finite set test at a fixed margin.

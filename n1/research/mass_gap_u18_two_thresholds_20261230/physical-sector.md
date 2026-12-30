@@ -173,15 +173,18 @@ Changing this subtraction would change the argument.
 [TwistedReal.lean](../lattice_gap_dag_20261229/LatticeDag/TwistedReal.lean)
 proves reality of the undivided integrals on each finite lattice.
 In particular the complex division reads the inclusion of $N_{iN}/D_{iN}$
-into $\mathbb C$. The margin in `FixedPlus` records both facts
+into $\mathbb C$. Every finite $D_{iN}$ is positive by the
+[magnetic calculation](SectorGap/Magnetic.lean). The open
+[finite set test](matching.md) implies that on every rectangular
+subsequence, arbitrarily late rows contain arbitrarily late
+successes for
 
 $$
-  D_{iN}>0,\qquad N_{iN}\ \ge\ \delta\,u v\,D_{iN}
+  N_{iN}\ \ge\ \delta\,u v\,D_{iN}.
 $$
 
-eventually in $i$ and, for each such $i$, eventually in $N$.
-These inequalities use the open `TwistedPair` estimate. The reality
-argument alone gives neither inequality. On the refinement above,
+The iterated limits suffice to carry this closed inequality into
+the response. On the refinement above,
 the ordered ratio tends to $b^2\xi\,u v$. Use the curried filter,
 in which the cutoff can depend on the period. An iterated limit
 implies this convergence by taking an interior neighborhood at the

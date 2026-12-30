@@ -1,5 +1,4 @@
 import SectorGap.PairPath
-import PhysicalSector.Positive
 
 /-!
 # Remove the finite sign from the remaining pair estimate
@@ -13,9 +12,6 @@ open Filter LatticeGap LatticeGap.Xi
 namespace SectorGap
 
 variable {P : Programme} {X : Auxiliary P}
-
-theorem magnetic (X : Auxiliary P) (i N : ℕ) : 0 < partition X i N :=
-  PhysicalSector.magnetic_positive (X.lattice N) (P.tr.β i N)
 
 def MarkedLower (X : Auxiliary P) : Prop :=
   ∃ c : ℝ, 0 < c ∧ ∀ᶠ i in atTop, ∀ᶠ N in atTop,
@@ -34,6 +30,5 @@ theorem marked_iff : MarkedLower X ↔ LatticeDag.Xi.TwistedPair X := by
 
 end SectorGap
 
-#print axioms SectorGap.magnetic
 #print axioms SectorGap.marked_iff
 #print axioms SectorGap.MarkedLower.pair

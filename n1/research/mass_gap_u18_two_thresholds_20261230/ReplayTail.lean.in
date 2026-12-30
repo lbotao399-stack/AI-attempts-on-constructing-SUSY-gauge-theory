@@ -45,7 +45,9 @@ def needed := [
   `SectorGap.Suppliers.limit, `Recon.smallCluster,
   `LatticeOpen.chargesAct, `LatticeOpen.Massless.massComparison, `LatticeOpen.Massless.contact,
   `PhysicalSector.magnetic_positive, `PhysicalSector.small_iff, `PhysicalSector.shift_iff,
-  `SectorGap.MarkedLower.pair, `SectorGap.magnetic,
+  `SectorGap.magnetic, `SectorGap.rules_of_positive, `SectorGap.periodic_of_positive,
+  `SectorGap.covered_iff, `SectorGap.lower_re, `SectorGap.Window.iff_recurrent,
+  `SectorGap.MatchBox.cover_iff, `SectorGap.Window.absolute,
   `SectorGap.UV.mixed_to_sectors, `SectorGap.UV.Rung.simultaneous, `SectorGap.UV.on_basis,
   `SectorGap.UV.extract, `SectorGap.UV.estimate, `SectorGap.UV.Rule.preserve, `SectorGap.UV.pair_read,
   `LatticeDag.Ordered.wardBeside_of_half, `LatticeDag.Ordered.outerDecay_of_half,
@@ -115,6 +117,7 @@ def otherRoute := [
   `LatticeOpen.final_of_open, `LatticeOpen.final_of_massless,
   `LatticeGap.final_of_nodes, `LatticeDag.final_of_leaves, `LatticeDag.final_of_small,
   `LatticeDag.FieldNodes.freeLimit_of_level, `LatticeDag.FieldNodes.nullFields_of_leaves,
+  `LatticeDag.Xi.periodicFunctional_of_leaves, `LatticeDag.Xi.rulesP, `LatticeDag.Xi.TwistedPair,
   `LatticeDag.Decay.RunningWitness, `LatticeDag.Flow.powerDecay_of_act, `LatticeDag.Flow.no_log,
   `LatticeDag.NameList.chargeLeaves_of_core, `LatticeDag.Charges.currentMultiplet_of_leaves,
   `SectorGap.runningSectors, `SectorGap.collisionSectors, `SectorGap.usual, `SectorGap.named_of_leaves]

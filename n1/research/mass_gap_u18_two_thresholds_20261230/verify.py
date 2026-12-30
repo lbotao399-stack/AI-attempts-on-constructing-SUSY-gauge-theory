@@ -191,7 +191,10 @@ Tagged.on_registry Tagged.original_blocks Tagged.terminal_of_return fixed_margin
 ChargeFacts.from_leaves Probe.Slow.tail Probe.all_paths Probe.cut_iff Probe.no_slow Probe.of_log
 Probe.of_log_lower Probe.of_running Probe.pair_limit Probe.positive Probe.seen_iff Probe.towards
 UV.anomaly UV.charge_facts UV.incompatible UV.multiplet UV.paths agree_of_plain
-NativeWitness.returned""".split()
+NativeWitness.returned
+Covered.of_pair MatchBox.cover_iff Window.Cover.mono Window.Cover.recurrent Window.Recurrent.cover
+Window.absolute Window.cover_of_eventual Window.iff_recurrent Window.of_sum Window.strict covered_iff
+lower_re periodic_of_positive price_at rules_of_positive""".split()
 
 
 def ensure(test, why):

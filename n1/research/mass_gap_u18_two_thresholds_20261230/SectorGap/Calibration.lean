@@ -1,5 +1,4 @@
-import LatticeDag.PlusName
-import LatticeDag.XiPair
+import SectorGap.Magnetic
 
 /-!
 # Reading the same square on the two lattices
@@ -18,28 +17,11 @@ namespace SectorGap
 
 variable {P : Programme} {X : Auxiliary P}
 
-/-- The actual vacuum integral and undivided two-insertion integral.
-No absolute values or changes to the centering are made. -/
-def partition (X : Auxiliary P) (i N : ℕ) : ℝ :=
-  (Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re
-
-def inserted (X : Auxiliary P) (i N : ℕ) : ℝ := (pairInt X i N).re
-
-theorem ratio (X : Auxiliary P) (i N : ℕ) :
-    X.pair i N X.f X.g = ((inserted X i N / partition X i N : ℝ) : ℂ) := by
-  have d : (partition X i N : ℂ) = Magnetic.vacuum (X.size N) (P.tr.β i N) 0 :=
-    Complex.ext rfl (by simp [vacuum_real])
-  have n : (inserted X i N : ℂ) = pairInt X i N :=
-    Complex.ext rfl (by simp [pairInt_real])
-  rw [Complex.ofReal_div,n,d]
-  rfl
-
-/-- The two fixed profiles witness the same quantitative margin at
-finite cutoff as well as in the limit. -/
+/-- On every period sequence a finite set of periods covers all
+sufficiently fine cutoffs at the same margin. -/
 def Margin (X : Auxiliary P) (δ : ℝ) : Prop :=
   ∃ u v : ℝ, 0 < u ∧ 0 < v ∧ (∫ x, X.f x) = (u:ℂ) ∧ (∫ x, X.g x) = (v:ℂ) ∧
-    ∀ᶠ i in atTop, ∀ᶠ N in atTop, 0 < partition X i N ∧
-      δ * (u * v) * partition X i N ≤ inserted X i N
+    Window.Cover (fun i N => δ * (u * v) * partition X i N ≤ inserted X i N)
 
 /-- One refinement for the whole set of pairs on both lattices. -/
 def PairRead (X : Auxiliary P) (s : Selection P.R) (η : ℂ) : Prop :=
@@ -83,11 +65,11 @@ theorem common_name {n : FieldNodes.Names} (named : FieldNodes.Named P n)
     fun s => by rw [eq,map_smul,(named s).φ]⟩
 
 theorem lower_re {F : ℕ → ℕ → ℂ} {z : ℂ} {c : ℝ} (h : IterLim F z)
-    (e : ∀ᶠ i in atTop, ∀ᶠ N in atTop, c ≤ (F i N).re) : c ≤ z.re := by
+    (e : ∃ᶠ i in atTop, ∃ᶠ N in atTop, c ≤ (F i N).re) : c ≤ z.re := by
   obtain ⟨w,u,v⟩ := h
-  apply ge_of_tendsto ((Complex.continuous_re.tendsto _).comp v)
-  filter_upwards [u,e] with i a b
-  exact ge_of_tendsto ((Complex.continuous_re.tendsto _).comp a) b
+  apply ge_of_tendsto_of_frequently ((Complex.continuous_re.tendsto _).comp v)
+  exact (e.and_eventually u).mono fun i a =>
+    ge_of_tendsto_of_frequently ((Complex.continuous_re.tendsto _).comp a.2) a.1
 
 theorem real_integral (f : Test) (p : ∀ x, 0 ≤ (f x).re ∧ (f x).im = 0)
     (nf : (∫ x, f x) ≠ 0) :
@@ -120,22 +102,18 @@ theorem calibrate {n : FieldNodes.Names} (named : FieldNodes.Named P n)
     (name : PlusName n) (renorm : OneMap.PlusClause X) (mass : MassZero X)
     (tie : P.Tie) (clauses : ∀ s, EnergyZero (P.limit s).T →
       LabelClauses (P.limit s).T ∧ Operators (P.limit s).T)
-    (u15 : TwistedPair X) (u16 : PeriodicFunctionalTiny X) (u17 : AuxiliaryTransfer)
+    (u15 : Covered X) (u16 : PeriodicFunctionalTiny X) (u17 : AuxiliaryTransfer)
     (sym : EuclideanSymmetry P) (two : TwoPointIsXi) :
     ∃ b V δ, FixedPlus X b V δ := by
   obtain ⟨b,V,nz,x,read⟩ := common_name named name renorm
   obtain ⟨u,hu,eu⟩ := real_integral X.f X.f_nonneg X.f_int
   obtain ⟨v,hv,ev⟩ := real_integral X.g X.g_nonneg X.g_int
-  obtain ⟨c,hc,low⟩ := pairLower_of_leaves u15
+  obtain ⟨c,hc,low⟩ := covered_iff.mp u15
   refine ⟨b,V,c / (u * v),nz,x,read,mass,div_pos hc (mul_pos hu hv),?_,?_⟩
   · refine ⟨u,v,hu,hv,eu,ev,?_⟩
-    obtain ⟨_,_,vac⟩ := u15
-    filter_upwards [low,vac] with i hi hi'
-    filter_upwards [hi,hi'] with N hN hN'
-    refine ⟨hN'.1,?_⟩
-    rw [ratio,Complex.ofReal_re] at hN
     rw [div_mul_cancel₀ _ (mul_pos hu hv).ne']
-    exact (le_div_iff₀ hN'.1).mp hN
+    have hh := low.cover
+    simpa only [price_at] using hh
   intro s e₀ S ξ hS
   obtain ⟨hl,ho⟩ := clauses s e₀
   obtain ⟨q,e,ω,ν,r,hq,he,hω,hν,rules,per,r₀,rlim,common⟩ := u16 s e₀
@@ -151,8 +129,7 @@ theorem calibrate {n : FieldNodes.Names} (named : FieldNodes.Named P n)
     simpa only [List.map_cons,List.map_nil,z,← pair_of_exact x] using h
   refine ⟨?_,q,e,hq,he,?_,p⟩
   · have r₁ := lower_re (c := c) (p X.f X.g X.sep)
-      (((s.hp.comp hq).tendsto_atTop.eventually low).mono fun _ h =>
-        (s.hc.comp he).tendsto_atTop.eventually h)
+      (low _ _ (s.hp.comp hq) (s.hc.comp he))
     rw [eu,ev,Complex.mul_re,Complex.mul_re,Complex.ofReal_re,Complex.ofReal_re,
       Complex.ofReal_im,Complex.ofReal_im,mul_zero,mul_zero,sub_zero,sub_zero,mul_assoc] at r₁
     exact (div_le_iff₀ (mul_pos hu hv)).mpr r₁
@@ -177,9 +154,9 @@ theorem FixedPlus.periodic (k : FixedPlus X b V δ) (s : Selection P.R)
 
 end SectorGap
 
-#print axioms SectorGap.ratio
 #print axioms SectorGap.common_name
 #print axioms SectorGap.pair_scale
+#print axioms SectorGap.lower_re
 #print axioms SectorGap.calibrate
 #print axioms SectorGap.FixedPlus.nonzero
 #print axioms SectorGap.FixedPlus.periodic

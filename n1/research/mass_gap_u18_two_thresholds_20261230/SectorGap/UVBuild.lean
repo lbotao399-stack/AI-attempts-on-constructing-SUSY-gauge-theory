@@ -19,7 +19,32 @@ open GoT GoT.Theory LatticeGap LatticeGap.Xi Function LatticeDag
 open LatticeDag.BoundsSplit LatticeDag.FieldNodes LatticeDag.Split
 open LatticeDag.NameList LatticeDag.Construct
 
-namespace SectorGap.UV
+namespace SectorGap
+
+/-- LatticeDag.SmallLattice with the finite set test for the pair. -/
+structure WindowLattice (P : Programme) (op : Selection P.R → Moves) (D : Notes P.tr) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop where
+  -- choices
+  renorm : OneMap.Renorm X D
+  list : ListConditions n
+  -- words on the large torus
+  translation : GridTranslation D.raw
+  contact : Ordered.Contact D o
+  filled : Ordered.FilledCellsO (o.notes D)
+  reflection : Ordered.ReflectionPositiveO (o.notes D)
+  many : Ordered.ManyFieldsO (o.notes D)
+  mass : Ordered.MassComparisonO o.R o.z (o.notes D)
+  seam : SeamTranslation D.raw
+  mesh : LatticeTranslation P.R
+  rotation : Energy.Choice P.tr → Energy.BoxFlux P n → WordRotationO P o.R (opsOf op)
+  kernel : Energy.Choice P.tr → Energy.BoxFlux P n → OrderedKernel P
+  flux : Energy.FluxFormulaHalf D n
+  ward : Ordered.WardBesideHalf P o.R n
+  -- the small torus
+  pair : Covered X
+  periodic : PeriodicEstimate X
+  shift : TorusTranslation X
+
+namespace UV
 
 variable {P : Programme}
 
@@ -65,7 +90,7 @@ theorem PointFacts.withLimit {E : Euclid P} {n : Names} (h : PointFacts P E n) (
 
 /-- The functions `G` of the words, and all facts about them. -/
 theorem functions {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr)
-    (g : Grid D) (l : SmallLattice P op D X n o) :
+    (g : Grid D) (l : WindowLattice P op D X n o) :
     ∃ G : Selection P.R → Points, Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩ ∧ SmoothPoints (P := P) ⟨opsOf op, G⟩ ∧ (PointFacts P ⟨opsOf op, G⟩ n → LatticeFacts P ⟨opsOf op, G⟩) := by
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have box := Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux)
@@ -87,7 +112,7 @@ theorem functions {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxili
 
 /-- **The limit theories**, from leaves that do not mention them. -/
 theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr)
-    (c : ClosedLeaves) (g : Grid D) (l : SmallLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩) (p : PointFacts P ⟨opsOf op, G⟩ n) (f : LatticeFacts P ⟨opsOf op, G⟩) :
+    (c : ClosedLeaves) (g : Grid D) (l : WindowLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩) (p : PointFacts P ⟨opsOf op, G⟩ n) (f : LatticeFacts P ⟨opsOf op, G⟩) :
     ∃ t : Selection P.R → Mixture, Chosen (withLimit P t) ⟨opsOf op, G⟩ ∧ Named (withLimit P t) n ∧ Action.Supplied (withLimit P t) :=
   have built : ∀ s : Selection P.R, ∃ M, Built s.S (G s) (opsOf op s) M := fun s =>
     built_of_leaves c.space c.poincare c.fields c.covariant c.tube c.swap ⟨f.points s, f.trans s, f.rot s, f.der s, f.refl s, f.bound s⟩
@@ -100,7 +125,7 @@ theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary
 
 /-- What `final_of_core` asks for one programme, for functions `G` and limit theories that are given. -/
 theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr) (cl : ClosedPart)
-    (small : SmallClosed) (g : Grid D) (l : SmallLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
+    (small : SmallClosed) (g : Grid D) (l : WindowLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (p : PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩) (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n) (supplied : Action.Supplied P)
     (probe : Probe.Paths (zeroRen X) n)
     (t : LimitData P ⟨opsOf op, G⟩ X n o) : SectorPart P ⟨opsOf op, G⟩ D X n o := by
@@ -142,7 +167,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
     cons := cons, charges := c, ring := r
     xi := ⟨l.pair, periodicBound l.periodic, periodicLimits b l.periodic, periodicLocal l.periodic l.shift t.loc, t.null, t.same⟩ }
 
-end SectorGap.UV
+end UV
+end SectorGap
 #print axioms SectorGap.UV.paths
 #print axioms SectorGap.UV.functions
 #print axioms SectorGap.UV.limits

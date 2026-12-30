@@ -96,10 +96,10 @@ theorem kernel {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
 
 theorem words {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}
-    (grid : Grid D) (h : WordInputs P op D X n o) : SmallLattice P op D X n o :=
+    (grid : Grid D) (h : WordInputs P op D X n o) : WindowLattice P op D X n o :=
   ⟨h.renorm, h.list, LatticeMove.gridTranslation_raw D grid, h.contact, h.filled, h.reflection,
     h.many, h.mass, LatticeMove.seamTranslation_raw D grid, Recon.latticeTranslation P.R, h.rotation,
-    kernel grid h, h.flux, h.ward, h.pair.pair, h.periodic, Recon.torusTranslation X⟩
+    kernel grid h, h.flux, h.ward, h.pair, h.periodic, Recon.torusTranslation X⟩
 
 theorem points {P : Programme} {E : Euclid P} {n : Names}
     (h : PointInputs P E n) : UV.PointFacts P E n :=
@@ -107,7 +107,7 @@ theorem points {P : Programme} {E : Euclid P} {n : Names}
 
 theorem limit {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}
-    {E : Euclid P} (l : SmallLattice P op D X n o) (facts : LatticeFacts P E)
+    {E : Euclid P} (l : WindowLattice P op D X n o) (facts : LatticeFacts P E)
     (chosen : Chosen P E) (w : Ordered.SeparatedWordsO P o.R E)
     (choice : Energy.Choice P.tr) (grid : Grid D) (p : UV.PointFacts P E n)
     (named : Named P n) (star : ∀ s, (E.o s).star = ρ)

@@ -22,8 +22,7 @@ allowed profiles. The lower bound precedes any choice of a sector. -/
 def Response (X : Auxiliary P) (s : Selection P.R) (V : Label) (δ t : ℝ) : Prop :=
   0 < δ ∧ δ ≤ t ∧
   ∃ u v : ℝ, 0 < u ∧ 0 < v ∧ (∫ x, X.f x) = (u:ℂ) ∧ (∫ x, X.g x) = (v:ℂ) ∧
-    (∀ᶠ i in atTop, ∀ᶠ N in atTop, 0 < partition X i N ∧
-      δ * (u * v) * partition X i N ≤ inserted X i N) ∧
+    Window.Cover (fun i N => δ * (u * v) * partition X i N ≤ inserted X i N) ∧
     ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧
       Tendsto (fun k : ℕ × ℕ => inserted X (s.p (q k.1)) (s.c (e k.2)) /
         partition X (s.p (q k.1)) (s.c (e k.2))) boxes (𝓝 (t * u * v)) ∧

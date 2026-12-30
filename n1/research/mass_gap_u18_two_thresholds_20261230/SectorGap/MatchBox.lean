@@ -140,6 +140,16 @@ theorem vacuum (form : Formulas S W) (g : EnergyGrid.Local S l K C)
   rw [he.2.2.2.1]
   exact b (k N) _ he.1
 
+/-- The finite-cover input at the subtraction determined by the
+coupling match. No ratio convergence or choice of sector is needed. -/
+theorem cover_iff (form : Formulas S W) (g : EnergyGrid.Local S l K C)
+    (hr : r < l*K) {y} (idn : Identifies X fam r k y) :
+    Covered X ↔ ∃ b > 0, Window.Cover
+      (fun i N => b ≤ Real.exp (-weight S r k y i N) * inserted X i N) := by
+  obtain ⟨U,hU,a,ha,v⟩ := vacuum form g hr idn
+  exact Window.absolute (Z := partition X) (A := inserted X)
+    (w := weight S r k y) ha hU (mem_curry_iff.mp v)
+
 /-- Only the lower bound on the undivided marked integral remains
 when the small-box hypothesis can be applied. -/
 theorem marked_iff (form : Formulas S W) (g : EnergyGrid.Local S l K C)
@@ -174,4 +184,5 @@ end SectorGap
 #print axioms SectorGap.MatchBox.identify
 #print axioms SectorGap.MatchBox.uniform
 #print axioms SectorGap.MatchBox.vacuum
+#print axioms SectorGap.MatchBox.cover_iff
 #print axioms SectorGap.MatchBox.marked_iff

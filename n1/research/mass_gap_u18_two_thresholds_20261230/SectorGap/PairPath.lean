@@ -52,7 +52,7 @@ theorem cofinal (s : Selection P.R) {Y : ℕ → ℕ → Prop}
 def Reads (X : Auxiliary P) (s : Selection P.R) (V : Label) (δ t : ℝ) : Prop :=
   (∫ x, X.f x) = (p.u:ℂ) ∧ (∫ x, X.g x) = (p.v:ℂ) ∧ 0 < δ ∧ δ ≤ t ∧
   (∀ᶠ j in boxes, 0 < p.along s (partition X) j ∧
-    δ * (p.u*p.v) * p.along s (partition X) j ≤ p.along s (inserted X) j) ∧
+    (δ/2) * (p.u*p.v) * p.along s (partition X) j ≤ p.along s (inserted X) j) ∧
   Tendsto (fun j => p.along s (inserted X) j / p.along s (partition X) j)
     boxes (𝓝 (t*p.u*p.v)) ∧
   (∀ f g : Test, TimeOrdered ![f,g] →
@@ -63,15 +63,21 @@ def Reads (X : Auxiliary P) (s : Selection P.R) (V : Label) (δ t : ℝ) : Prop 
       ((t:ℂ) * (∫ x, f x) * ∫ x, g x))
 
 theorem path (h : Response X s V δ t) : ∃ p : PairPath, p.Reads X s V δ t := by
-  obtain ⟨hd,lo,u,v,hu,hv,a,b,finite,q,e,hq,he,lim,ord,sep⟩ := h
+  obtain ⟨hd,lo,u,v,hu,hv,a,b,_,q,e,hq,he,lim,ord,sep⟩ := h
   let k : PairPath := ⟨q,e,hq,he,u,v,hu,hv⟩
-  exact ⟨k,a,b,hd,lo,k.cofinal s finite,lim,ord,sep⟩
+  refine ⟨k,a,b,hd,lo,?_,lim,ord,sep⟩
+  have d : (δ/2)*(u*v) < t*u*v := by
+    rw [mul_assoc t]
+    exact mul_lt_mul_of_pos_right ((half_lt_self hd).trans_le lo) (mul_pos hu hv)
+  filter_upwards [lim.eventually (lt_mem_nhds d)] with j hj
+  have g := magnetic X (s.p (q j.1)) (s.c (e j.2))
+  exact ⟨g,(le_div_iff₀ g).mp (le_of_lt hj)⟩
 
 theorem prices (h : p.Reads X s V δ t) (w : ℕ → ℕ → ℝ) (C : ℝ) :
     Prices.Vacuum boxes (p.along s (partition X)) (p.along s w) C ↔
       Prices.Insert boxes (p.along s (partition X)) (p.along s (inserted X)) (p.along s w) C := by
   obtain ⟨_,_,hd,_,fin,lim,_⟩ := h
-  exact Prices.equivalent (mul_pos hd (mul_pos p.hu p.hv)) (fin.mono fun _ e => e.2) lim
+  exact Prices.equivalent (mul_pos (half_pos hd) (mul_pos p.hu p.hv)) (fin.mono fun _ e => e.2) lim
 
 theorem matches_volume {d : ℝ} (hd : 0 < d) :
     d^8 * (p.u/d^4) * (p.v/d^4) = p.u*p.v := by

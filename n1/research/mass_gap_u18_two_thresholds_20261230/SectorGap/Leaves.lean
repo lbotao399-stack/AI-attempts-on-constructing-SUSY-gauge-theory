@@ -2,6 +2,7 @@ import SectorGap.SectorPart
 import SectorGap.ZeroMass
 import SectorGap.Root
 import SectorGap.Plus
+import SectorGap.PeriodicRules
 
 /-!
 # Keep the actual trajectory of the leaf construction
@@ -111,7 +112,7 @@ theorem named_via {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Not
     cc su inj mu cu r.exact c.spin c.action
   obtain ⟨z,V,δ,plus⟩ := calibrate named name renorm.plus plain.massZero tie
     (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) x.pair
-    (Xi.periodicFunctional_of_leaves fields closed chosen words x.pair plain.massZero
+    (periodic_of_positive fields closed chosen words plain.massZero
       (OneMap.latticeParity_of_covariant X renorm.periodic parity) x.bound x.limits x.loc x.null x.same)
     (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) sy Xi.Pair.twoPointIsXi
   have has := BoundsSplit.selection_of_leaves b
