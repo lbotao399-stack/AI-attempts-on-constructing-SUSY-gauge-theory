@@ -1,0 +1,5 @@
+{"upstream": "3a0cc77158a563dbf37eda212a8e16aa99b0217e883e77b302ea18f91a338ea0", "result": "52ab8c09f32073aaa4797f72debf99281e1f5652bdb7bb16a9224b01ee577c3b", "edits": [[48, 59, 59, "q,"],
+ [48, 87, 87, "q,"],
+ [52, 210, 210, "fun i=>(p.numberV i).mul (q.numberV i),"],
+ [65, 48, 48, ",fun i=>(p.numberV i).pow m"],
+ [70, 140, 140, "fun i=>(p.numberV i).exp.sub Neutral.one,"]]}

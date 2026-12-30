@@ -1,0 +1,3 @@
+{"upstream": "49c8da09cb36ee4c849f4050fd2cca2e9233cfc9955e17cbe3a41bd7dcdf61cd", "result": "394742742f38c8e30193fec22d54266701bbf721b07b2d5f51ccb43827b996e4", "edits": [[124, 0, 0, " have hn(V:Orbit ι): Neutral (W V z).1∧Neutral (W V z).2:=by\n  have hc(c:Rot): W V z= ((hueV (Fock.phaseU _ c)).restrictScalars ℝ (W V z).1,(hueV (Fock.phaseU _ c)).restrictScalars ℝ (W V z).2):= Hh.compare (t _) ((t V).probe ((hueV (Fock.phaseU _ c)).restrictScalars ℝ)) (fun r l=>Prod.ext ((forx r l).1.theme.numberX V c).symm ((forx r l).2.theme.numberX V c).symm) t₀\n  exact ⟨fun c=>(congrArg Prod.fst (hc c)).symm,fun c=>(congrArg Prod.snd (hc c)).symm⟩\n"],
+ [128, 79, 79, ",fun V=>(hn V).1"],
+ [128, 283, 283, ",fun V=>(hn V).2"]]}

@@ -1,0 +1,6 @@
+{"upstream": "b900f9ed30836ad68ecd2791e7016bcaa920854d33095db92082b704eb116c39", "result": "c5f1503e97881083b17028f482b0c61df67411e2cbbf3b528921c0075fdace2d", "edits": [[48, 148, 153, "rw"],
+ [48, 154, 162, "[show (5*Real.pi/N.val:ℝ)=(N.val:ℝ)⁻¹*(5*Real.pi) by ring]"],
+ [48, 163, 163, " exact mul_le_mul_of_nonneg_left (by"],
+ [48, 169, 169, "only "],
+ [48, 171, 171, ",Fintype.card_fin"],
+ [48, 174, 178, "push_cast; linarith [Real.pi_pos]) (by positivity)"]]}

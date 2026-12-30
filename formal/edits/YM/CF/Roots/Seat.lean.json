@@ -1,0 +1,3 @@
+{"upstream": "10395ed975ffedba3a59474885a14892b017ea0749a1583d26729beae08cfc3a", "result": "371317d21c8a814736fbb4f0bdcfc3d6a67d259bec3c3d8ebbfcbdd78a783fe5", "edits": [[25, 148, 148, "fun U=>(p.numberV U).smul a,"],
+ [30, 210, 210, "fun U=>(p.numberV U).smul a,"],
+ [37, 300, 300, "fun i=>(p.numberV i).add (u.numberV i),"]]}

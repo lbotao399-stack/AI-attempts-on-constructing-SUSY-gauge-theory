@@ -1,0 +1,11 @@
+{"upstream": "30ce7a1420e86c45ce78ee20da7054900a3494321e7816921907997b5ab9a52e", "result": "5388c96fda4b144b817cf77c3b25f41150b9105e8cfdb0477a2c18ca352f92fd", "edits": [[1, 0, 0, "import YM.CF.Index.BlockMod4\n"],
+ [27, 0, 0, " fourth:d ≤ Index.Section.fine j\n"],
+ [52, 42, 42, "(min "],
+ [52, 57, 57, ")) (Index.Section.fine j"],
+ [52, 148, 148, "(lt_min "],
+ [52, 166, 166, ")) (Index.Section.fine_pos j"],
+ [53, 22, 22, "("],
+ [53, 36, 36, ").trans (min_le_left ..)"],
+ [53, 60, 60, "(min_le_left ..).trans ("],
+ [53, 75, 75, ")"],
+ [54, 42, 42, ",min_le_right .."]]}

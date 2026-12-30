@@ -1,0 +1,5 @@
+{"upstream": "d9fd285d692ca05429062f8dcb116b6224682c4dc796c51d75cb27764d3cb5a4", "result": "0e7b404019e59da93b6ab1e056199fc549cadd6677f6fec7c1810bfc3b9d53d9", "edits": [[1, 0, 0, "import YM.CF.Matter.Smooth\n"],
+ [35, 4, 9, "exact each_smooth hx"],
+ [35, 12, 22, ""],
+ [35, 23, 328, ""],
+ [36, 173, 174, "1"]]}

@@ -1,0 +1,82 @@
+[
+ {
+  "question": "What are the gauge group and the matter field, and in which representation is the matter?",
+  "answer": "SU(2); one Majorana (gluino) field in the adjoint"
+ },
+ {
+  "question": "What is proved about the uniqueness of the continuum limit and about a mass gap?",
+  "answer": "neither is claimed"
+ },
+ {
+  "question": "Along what kind of limit are a, L and g taken?",
+  "answer": "sequences/subsequences with a_n->0, L_n->infinity, g_n->0"
+ },
+ {
+  "question": "The limit correlations are not claimed to belong to one theory. What are they, and what holds sector by sector?",
+  "answer": "an average over vacuum sectors; almost every sector is a Wightman theory with (a)-(e)"
+ },
+ {
+  "question": "Which three kinds of local fields does the theorem concern?",
+  "answer": "Tr lambda_L lambda_L, Tr lambda_R lambda_R, Tr F_{rho sigma} lambda_alpha"
+ },
+ {
+  "question": "Why is a nonzero connected correlation of Tr lambda_L lambda_L not enough to show interaction, and what is used instead?",
+  "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power behavior at short distance"
+ },
+ {
+  "question": "What does the cutoff eta in the plaquette weight do, and does it change perturbation theory?",
+  "answer": "keeps each plaquette close to 1, vanishes otherwise; shifts beta by a finite amount and changes higher terms, no change of the continuum limit"
+ },
+ {
+  "question": "Which lattice Dirac operator is used and what are the boundary conditions of the gluino?",
+  "answer": "overlap operator of the Wilson operator with mass -1; antiperiodic in all four directions"
+ },
+ {
+  "question": "What does the integral over the gluino give?",
+  "answer": "the Pfaffian Pf(C D_m)"
+ },
+ {
+  "question": "What is known about the sign of the Pfaffian at m>0 and at m=0?",
+  "answer": "positive for 0<m<=1, nonnegative at 0, and the partition function at m=0 is positive"
+ },
+ {
+  "question": "Why can gauge symmetry not exclude a gluino mass, unlike in the SU(5) theory?",
+  "answer": "the center of SU(2) acts trivially on the adjoint; the bilinear is gauge invariant"
+ },
+ {
+  "question": "Which symmetry excludes the gluino mass and which fact about the index makes it exact?",
+  "answer": "rotation by i (alpha=pi/2); the index is a multiple of 4"
+ },
+ {
+  "question": "By how much does 1/g^2 change per block step of ratio 3, and how do gauge field and gluino contribute?",
+  "answer": "decreases by 6/(8 pi^2) log 3 (plus order g^2 and a summable error); 22/3 and -4/3"
+ },
+ {
+  "question": "What happens to the interaction norm in the small field step, and why?",
+  "answer": "contracts by a fixed factor after removing terms of dimension <=4; higher terms gain a power of 3"
+ },
+ {
+  "question": "Is the lattice functional exactly reflection positive?",
+  "answer": "no; up to an error epsilon(a) that tends to 0, because the overlap operator is not strictly local"
+ },
+ {
+  "question": "Does the lattice regulator preserve supersymmetry? How does supersymmetry return?",
+  "answer": "no; the breaking term vanishes after finite renormalization of the current as a->0"
+ },
+ {
+  "question": "In which sense do the integrated currents converge to the supercharges, and why not in a stronger sense?",
+  "answer": "matrix elements on the domain; strong convergence fails since the surface contributes a growing norm"
+ },
+ {
+  "question": "What normalizes the supercurrent?",
+  "answer": "the stress tensor"
+ },
+ {
+  "question": "Which steps have a Lean proof at present?",
+  "answer": "01 to 04"
+ },
+ {
+  "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
+  "answer": "a proof in the project's notes written and reviewed by AI systems; no human expert"
+ }
+]

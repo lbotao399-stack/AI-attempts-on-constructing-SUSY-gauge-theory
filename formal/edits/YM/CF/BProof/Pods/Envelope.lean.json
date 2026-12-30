@@ -1,0 +1,5 @@
+{"upstream": "4d8d9ac89602ff12b83e5dc4432a6e18edd147996e801951b13d5543f6889ba9", "result": "0367027d95d49833d8eb4bc5fb037ed729fd9aa726b44088a96aa24ad9b19fc7", "edits": [[25, 18, 19, "2"],
+ [36, 109, 110, "2"],
+ [38, 202, 236, ""],
+ [38, 245, 245, "(pow_le_pow_left₀ (by norm_num) (by norm_num : (2:ℝ)*2≤10) _).trans ("],
+ [38, 290, 290, ")"]]}

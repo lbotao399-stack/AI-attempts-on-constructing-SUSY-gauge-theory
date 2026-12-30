@@ -1,0 +1,1 @@
+{"upstream": "b85533c2a15bc0afeed986f866791cfe7f9e54607e38f6a15ce99bfb19c26ec7", "result": "237a4e5230daef6604d6918bd12adfc536ca0bcb592ce670fc624efb3ac46c43", "edits": [[34, 0, 0, "lemma _root_.YM.CF.Scree.Neutral.wage {A:ribbon n}(h:Neutral A)(m:ℕ): Neutral (wage_Q m A):=fun c=>by rw [←pose_U,h c]\n"]]}

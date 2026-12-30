@@ -1,0 +1,13 @@
+{"upstream": "fe44c7889607220e7fe80b1dbc4e151530dfdb158df4a6ed91f7c2597cac0891", "result": "0a1e344051a82eeeae4031baaa59bef09353516e32dca0e1bc0b377d57057dfb", "edits": [[1, 13, 18, "Index.Section"],
+ [2, 13, 18, "Index.Section"],
+ [7, 16, 20, "Index.Section"],
+ [8, 17, 17, "Cube "],
+ [23, 29, 30, "\n  apply"],
+ [23, 31, 37, "((acts"],
+ [23, 38, 41, "(double g-double h)).le_opNorm _).trans\n  apply mul_le_mul_of_nonneg_right _ (norm_nonneg _)"],
+ [24, 6, 8, "acts,"],
+ [24, 48, 59, "double_near"],
+ [24, 61, 66, ""],
+ [24, 68, 82, ""],
+ [63, 62, 70, "double_one"],
+ [78, 10, 14, "Index.Section"]]}

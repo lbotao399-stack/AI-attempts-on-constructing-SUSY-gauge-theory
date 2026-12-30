@@ -1,0 +1,4 @@
+{"upstream": "77f97e04e1b6d0327ebae2e8f76e7834862f86af08ab60d7f216872f7c2037a8", "result": "0632a636082dc68191a51fddc75abf7962cb34b823d4d344c3d0ba35b58eda25", "edits": [[17, 0, 0, "import YM.CF.Stake.Calm\n"],
+ [129, 0, 0, "omit L0 hs hT w hp hv ηx K_ B₀ X0p in\n/-- The integrated step is neutral, because every value of the integrand is. -/\nlemma neutral_step : Neutral (Xr (Yc,A₀)):=by\n by_cases h:Rue.Gates (Rue.litres H₁.p.threshold (Stilo.bay C0) (penn S D).flags) (Stilo.bay C0) Yc; swap; · rw [hX.wherep (Yc,A₀) h]; exact Neutral.zero\n obtain ⟨X,g,t⟩:=h; rw [hX.levy (Yc,A₀) (X,A₀) t (fun _ _=>rfl),←hX.visor (X,A₀) g]\n intro c; rw [← warpE]; apply integral_congr_ae; filter_upwards with i\n exact Stake.neutral_group (cort X i) A₀ i.2.2 D_ u U_ w' D C0 c\n"],
+ [134, 152, 152, "fun V=>?_,"],
+ [137, 0, 0, " · exact neutral_step A₀ D_ u U_ w' D C0 V Xr hX\n"]]}

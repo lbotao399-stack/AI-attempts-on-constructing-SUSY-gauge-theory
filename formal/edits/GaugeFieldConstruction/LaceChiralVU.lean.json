@@ -1,0 +1,6 @@
+{"upstream": "b3e51c63311d783a94a29f4d0b6769ae857aacd6f0ab4dcb0b19755ecf6f3381", "result": "ca9a5d8defc105234c547dede1e122adccc155ae3832249c4ddcaef6fc1ace5a", "edits": [[48, 16, 20, "Matter.Species"],
+ [49, 16, 20, "Matter.Species"],
+ [49, 37, 58, "3"],
+ [49, 63, 68, "rw [Subsingleton.elim"],
+ [49, 71, 72, "default]"],
+ [49, 73, 74, ""]]}

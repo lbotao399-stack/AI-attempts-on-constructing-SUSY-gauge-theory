@@ -1,0 +1,4 @@
+{"upstream": "0299887b60aa337936fa87de6bb686a876ee44af1813cbf698e563c50c410809", "result": "52814d0fa91c2099ae00bd137e8dd603ada9e6cb7bbcc161f1fb2bc3a22d18d8", "edits": [[1, 0, 0, "import YM.CF.Matter.Smooth\n"],
+ [34, 194, 199, "exact SU.each_smooth_at he"],
+ [34, 202, 234, ""],
+ [35, 20, 409, ""]]}

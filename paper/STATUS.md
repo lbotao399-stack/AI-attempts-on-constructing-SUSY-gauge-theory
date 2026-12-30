@@ -1,0 +1,60 @@
+# Referee-readiness score
+
+**36.87 / 100.** Written by `score.py`; see [README.md](README.md).
+
+| | Criterion | Points | Earned | |
+|---|---|---:|---:|---|
+| T | Steps proved in Lean | 30 | 6.00 | 6 of 30 |
+| E | Target theorem proved in Lean | 15 | 0.00 |  |
+| S1 | Target file compiles | 2 | 2.00 |  |
+| S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 272 lines |
+| S3 | Docstring and dictionary entry for each | 2 | 2.00 |  |
+| S4 | At least eight tests of the definitions | 3 | 3.00 | 14 tests |
+| V1 | Clean build from pinned sources | 4 | 0.00 |  |
+| V2 | Axiom audit | 3 | 0.00 |  |
+| V3 | Second kernel | 3 | 0.00 |  |
+| A1 | Article compiles | 3 | 3.00 |  |
+| A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
+| A3 | Generated status table | 2 | 2.00 |  |
+| A4 | At most 30 pages | 2 | 2.00 | 8 pages |
+| A5 | Reader without context answers 90% | 4 | 4.00 |  |
+| O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
+| O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
+| O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
+| O4 | One Lean project | 2 | 0.00 | 2 projects |
+| R1 | Steps accepted by another model family | 5 | 0.00 | 0 of 30 |
+| R2 | Target statement accepted by two other families | 3 | 0.00 |  |
+| R3 | No open objection | 2 | 0.00 |  |
+
+| Step | | In Lean | Reviewed |
+|---|---|---|---|
+| 01 | Group and matter | yes | no |
+| 02 | Overlap operator | yes | no |
+| 03 | Finite functional | yes | no |
+| 04 | Exact identities | yes | no |
+| 05 | Finite reflection positivity | no | no |
+| 06 | Block transformation | yes | no |
+| 07 | Fluctuation integral | no | no |
+| 08 | Small fields | no | no |
+| 09 | Large fields | no | no |
+| 10 | One complete step | no | no |
+| 11 | The gluino mass stays zero | yes | no |
+| 12 | Coupling flow | no | no |
+| 13 | All scales | no | no |
+| 14 | Cutoff limit | no | no |
+| 15 | Infinite volume | no | no |
+| 16 | Regularity | no | no |
+| 17 | Euclidean invariance | no | no |
+| 18 | Reflection positivity | no | no |
+| 19 | Reconstruction | no | no |
+| 20 | Local fields | no | no |
+| 21 | Vacuum sector | no | no |
+| 22 | Interaction | no | no |
+| 23 | Stress tensor | no | no |
+| 24 | Lattice identity | no | no |
+| 25 | The breaking vanishes | no | no |
+| 26 | Supercurrent | no | no |
+| 27 | Contact terms | no | no |
+| 28 | Supercharges | no | no |
+| 29 | Action on fields | no | no |
+| 30 | Algebra and vacuum | no | no |

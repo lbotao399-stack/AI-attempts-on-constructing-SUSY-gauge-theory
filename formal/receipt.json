@@ -1,0 +1,50 @@
+{
+ "source": "40f678c98c0a3b955c8969879c0411674e90b03f0cc6e8ea74c66b96a4b0acad",
+ "theorems": {
+  "Paper.step01": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step02": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step03": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step04": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.cutoffWeight": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step06": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step11": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "statement": {
+  "compiled": true,
+  "definitions": 60,
+  "lines": 272,
+  "undocumented": [],
+  "tests": 14
+ },
+ "clean_build": false,
+ "axiom_audit": false,
+ "second_kernel": false
+}

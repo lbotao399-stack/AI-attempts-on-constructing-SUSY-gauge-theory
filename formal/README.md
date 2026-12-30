@@ -1,0 +1,116 @@
+# Lean proof: port of a chiral gauge theory proof to SU(2) with an adjoint fermion
+
+N = 1 supersymmetric SU(2) Yang–Mills theory is SU(2) gauge theory with one
+left-handed Weyl fermion in the adjoint representation. OpenAI's published Lean
+proof treats SU(5) with one left-handed Weyl fermion in three copies of
+10 ⊕ 5̄. The two have the same structure, so this directory changes the group and
+the matter in that proof and repairs what breaks.
+
+**State: incomplete.** The representation, the pairing, the group constants, the
+lattice matter field and the index theorem below compile. The full theorem does
+not yet.
+
+`YM.CF.Index.Section.index_mod_four` (in `overlay/YM/CF/Index/`) proves that the
+rank of the adjoint chiral projector is the same modulo four for every
+admissible gauge field. It uses only Lean's three standard axioms. It makes the
+rotation λ → iλ an exact symmetry of the lattice measure, and that symmetry
+forbids the gluino mass.
+
+## The target
+
+`Paper.SuperYangMills` in [`Target.lean`](overlay/Paper/Target.lean) states the
+final theorem. It is a definition: the theorem is not proved yet. The statement
+uses only Mathlib and the 60 definitions listed in the
+[dictionary](../paper/dictionary.md), none of which come from the ported proof.
+[`TargetTests.lean`](overlay/Paper/TargetTests.lean) tests the definitions.
+
+## What is here
+
+| Path | Content |
+|---|---|
+| `upstream.json` | the pinned upstream commit, Lean and Mathlib versions |
+| `overlay/` | files that are mostly new |
+| `edits/` | changes inside files that are mostly upstream |
+| `port.py` | assembles the project, or records the changes of a project tree |
+| `setup.sh` | installs the pinned Lean and assembles the project in one command |
+| `Statement.lean` | lists every definition that the target theorem uses |
+| `receipt.py` | compiles the finished steps and the target, and records the result |
+| `check.sh` | compiles chosen modules of that project and prints the errors |
+
+The upstream repository has no licence, so its text is not copied here. To read
+the changes, assemble the project and compare:
+
+```sh
+sh formal/setup.sh /tmp/work
+diff -r /tmp/work/upstream /tmp/work/project
+sh formal/check.sh /tmp/work YM.CF.Index.Mod4
+```
+
+## What changes
+
+| | SU(5), three 10 ⊕ 5̄ | SU(2), adjoint |
+|---|---|---|
+| Matter components | 45 | 3 |
+| Tr over matter of X² | 12 Tr X² | 4 Tr X² |
+| Pairing in the Wilson term | depends on a unit vector field | constant, since the adjoint is real |
+| Center | acts faithfully on matter | acts trivially |
+
+The last line is the real difference. Three arguments use the faithful action of
+the center and need a new proof here:
+
+1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
+   field. Here the invariant mass exists, and only the order-four chiral
+   rotation excludes it.
+2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
+   from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
+   background is harmless: one Wilson line around the torus has adjoint trace at
+   least -3/4. A sufficient share of the weight of `YM.RG.PathData.principal`
+   must satisfy this. `YM.CF.Toron.loop_average` proves it for weights that are
+   products over plaquettes. `principal` has a nonlocal term and needs a map.
+   Multiply the links that cross one hyperplane by a rotation of size `δ`
+   along the traceless part of a Wilson line that lies in the hyperplane. Proved in
+   `YM/CF/Toron/`, for weights whose action changes by at most 1 under this map:
+   - the map preserves the Haar measure (`shift_preserves`) and changes the action by
+     at most a constant times `n⁵ β θ² δ` if all plaquettes are smaller than `θ`
+     (`shift_near`, `Near.channels`);
+   - after the map, one of two Wilson lines is at distance `δ/2` from the harmful
+     value (`shift_good`), so such fields carry a quarter of the weight, up to a factor 2 in `θ` (`share`);
+   - a flat background near such a field is itself at distance `δ/2` (`good_medal`),
+     and its fermion factor is at least a power of `δ` (`amplitude`).
+
+   Taking `δ` as a small power of `1/(n β θ²)` costs nothing. The resulting share is
+   not constant, but it is much larger than every error term. The constant share is
+   replaced in the modules that use it. **Still open:** some of these modules do not
+   compile yet.
+3. **No mass term and reflection positivity.** Upstream writes the overlap operator as
+   the limit of a transfer matrix in a fifth direction and stops at a finite length `T`.
+   Reflection positivity is exact at finite `T`, and for SU(5) the center protects the
+   chiral symmetry. Here the finite length leaves a gluino mass of order `e^(-cT)`, and
+   the fourfold symmetry is exact only at `T = ∞`. **Open.** *Plan:* the flow uses
+   `T = ∞`, where every term is neutral (`YM.CF.Scree.Neutral`). Reflection positivity
+   comes from a second theory with `T` equal to a large multiple of the number of steps.
+   The two differ by `e^(-cT)` at the start, and each step enlarges the difference by at
+   most a fixed factor, so it vanishes in the limit. The energy per unit of `T` has to
+   be subtracted in a way that keeps positivity; upstream has such a subtraction, but
+   its remainder is only small enough for a much shorter `T`.
+
+A third place turned out not to matter. Upstream also proves a lower bound for the
+partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
+the center of SU(5) suppresses walls between vacua. That statement is false for the
+adjoint, but the final theorem does not use it: the bound it needs comes from
+`YM.CF.Buffered`. This part is no longer imported, except for some general lemmas.
+
+The target needs less than upstream proves. `unused.txt` lists modules that it does not
+use; only their import lines are kept.
+
+Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
+and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
+The replacement is the average over `YM.CF.SU.tetra`. Tests of single terms, such as
+the factorization test in `YM.SU5.Selected.Cor.Rubric`, are not needed for
+`Paper.SuperYangMills` and were removed.
+
+Supersymmetry (steps 24 to 30) is a further part; nothing upstream corresponds to it.
+Its least standard point is the vacuum energy in step 30. The plan is to compare the
+partition function with that of a torus with a center flux and a periodic gluino, on
+the same lattice and at the same bare coupling. The twisted one has vacuum energy zero
+by supersymmetry, and reflection positivity bounds it by the untwisted one.

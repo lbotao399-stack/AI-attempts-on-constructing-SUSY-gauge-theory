@@ -1,0 +1,5 @@
+{"upstream": "cfafb8c6438aabf1fb60cf2fdf1e7fe5649bfacd1a1fcc2f5e88fe1171a78c82", "result": "e7cceb6404dcea45e6327f26dd706bca01cd58eccbb9b609d121fc0b7ff856ec", "edits": [[1, 0, 0, "import YM.CF.Matter.Smooth\n"],
+ [29, 0, 122, ""],
+ [31, 91, 95, "each_smooth_at"],
+ [31, 96, 305, ""],
+ [35, 70, 71, ""]]}

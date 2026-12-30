@@ -1,0 +1,3 @@
+{"upstream": "749fb6f9180df78603ad27d0c7571d725bcc338b240e62c2c12f4aba3d5b4008", "result": "1d67aed1514516d16773150193d49c8d0ff252708e952d5b2de69e45908c2ccb", "edits": [[42, 149, 149, ",fun c i=>(Sault.flare ..).trans (congrArg₂ (·+·) (p.calm c i) (q.calm c i))"],
+ [45, 149, 149, ",fun c i=>(@singm _ _ _ _ _ _ _).trans (congrArg₂ (·*·) (p.calm c i) (q.calm c i))"],
+ [48, 123, 123, ",fun c i=>(twist_scalar ..).trans (congrArg (t • ·) (p.calm c i))"]]}

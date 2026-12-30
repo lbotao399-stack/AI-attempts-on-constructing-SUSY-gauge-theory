@@ -1,0 +1,8 @@
+{"upstream": "3b4d33fbf86e393b5dad3a59704b7f9c2e7988926c81300c5f5740f52615db00", "result": "86e7d12d4a9141c3a61a88d54191a733e66ef0eced4a5fc1c60097875b9a5628", "edits": [[15, 0, 1360, ""],
+ [38, 34, 34, "goodShare "],
+ [38, 35, 35, " l (CSide m B)"],
+ [38, 36, 36, "2\n -- a flat background within `t` of a good field is good\n reach:"],
+ [38, 37, 38, "Domain m B).val"],
+ [38, 39, 44, "t ≤ (((CSide m B"],
+ [38, 45, 45, ".val:ℝ)^12)⁻¹/4"],
+ [40, 0, 1934, ""]]}

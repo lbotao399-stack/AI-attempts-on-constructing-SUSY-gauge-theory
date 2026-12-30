@@ -1,0 +1,8 @@
+{"upstream": "bd8cd56bb099d42512cdad1e06ca007122a8cdd7c314a67895282fdec8ed16ed", "result": "7d00e4f5ede741c3d5a085de5298219ef5fd4f65376a82d3ee11fe8f04e7bd77", "edits": [[13, 1, 14, "cases"],
+ [13, 16, 17, "\n ·"],
+ [13, 18, 120, ""],
+ [14, 7, 9, "MeasurePreserving"],
+ [14, 10, 114, "id"],
+ [16, 42, 43, "\n ·"],
+ [16, 44, 95, ""],
+ [17, 10, 172, "bar_map"]]}

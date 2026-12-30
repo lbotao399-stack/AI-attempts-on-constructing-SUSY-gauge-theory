@@ -1,0 +1,5 @@
+{"upstream": "29f071b99747f93df2f50108ba18fff6ef360be212e6dd49c27814cadbc1edbb", "result": "d801b5017099a93602ac8a04df4cd07616d7f0d56a32826b3383b42b86a0b780", "edits": [[34, 67, 67, ",fun i c=>?_"],
+ [38, 259, 259, "\n ·"],
+ [38, 260, 262, "have"],
+ [38, 263, 267, "q:sauce false false (phaseU _ c) (K i)=K i:=by\n    unfold coll_T; split\n    · exact h.calm c _\n    ·"],
+ [38, 271, 281, "[sauce,singT,win_z,map_zero]\n   apply Subtype.ext; change sauce false false (phaseU _ c) (Sault.rind (K i*(F i).val))=Sault.rind _; rw [plower,show sauce false false (phaseU _ c) _ = _ from singm ..]; exact congrArg Sault.rind (congrArg₂ (·*·) q (congrArg Subtype.val (f.numberX i c)))"]]}

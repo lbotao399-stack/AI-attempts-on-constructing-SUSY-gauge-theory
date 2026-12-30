@@ -1,0 +1,6 @@
+{"upstream": "059a5069aae9b0d670f74a2ee7dcfbb196b1fe7a2f81c37c40d25287dd50aaae", "result": "191636f219389955af06b642eb47db1be671a1575146ea9817651d05639bbb25", "edits": [[29, 0, 0, "lemma phase_twist {I:Type*}[LinearOrder I][Fintype I](c:Rot)(A:Op I): twist (phaseU I c) A=A:=by\n change ((c.val:ℂ) • (1:Op I))*A*star ((c.val:ℂ) • (1:Op I))=A\n rw [star_smul,star_one,smul_mul_assoc,mul_smul_comm,mul_one,one_mul,smul_smul,show star (c.val:ℂ)*(c.val:ℂ)=1 from (Unitary.mem_iff.mp c.val.property).1,one_smul]\n"],
+ [33, 63, 63, ",fun c K=>(twist_scalar _ _ _).trans (by rw [map_one])"],
+ [39, 322, 322, ",fun c A=>(arm false false (phaseU _ c) A).trans (congrArg _ (phase_twist c A))"],
+ [41, 322, 322, ",fun c A=>(boon false false (phaseU _ c) A).trans (congrArg _ (phase_twist c A))"],
+ [43, 324, 324, ",fun c A=>(dew false false (phaseU _ c) A true).trans (congrArg _ (phase_twist c A))"],
+ [45, 104, 104, ",fun c A=>(dew false false (phaseU _ c) A false).trans (congrArg _ (phase_twist c A))"]]}
