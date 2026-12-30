@@ -27,7 +27,6 @@ GaugeFieldConstruction.ExalterNX
 GaugeFieldConstruction.FamousStockNX
 GaugeFieldConstruction.FestivalNX
 GaugeFieldConstruction.FlorinBowNX
-GaugeFieldConstruction.Gael
 GaugeFieldConstruction.GaspProfileNX
 GaugeFieldConstruction.GenteelNX
 GaugeFieldConstruction.GrassFleetNX
@@ -129,7 +128,6 @@ SatinThinParley
 SatinThinRawAndCenteredNovember5
 SatinThinRefinementReviewNovember5
 SatinThinResearchNovember5
-SatinThinSpan
 SatinThinSweep
 SatinThinWall
 SatinWorldRefinement
@@ -234,7 +232,6 @@ YM.CF.Vp929.Use
 YM.SU5.Aria.Prima
 YM.SU5.Assay.FirstGuarantee
 YM.SU5.Assay.FirstSkies
-YM.SU5.Assay.Garden
 YM.SU5.Assay.Gold
 YM.SU5.Assay.Habit
 YM.SU5.Assay.LeftYarn
@@ -293,7 +290,6 @@ YM.SU5.Relativistic.Consist
 YM.SU5.Relativistic.CorridorRaw
 YM.SU5.Relativistic.Courante
 YM.SU5.Relativistic.DockLinear
-YM.SU5.Relativistic.Harvest
 YM.SU5.Relativistic.MapEase
 YM.SU5.Relativistic.MultiSeparate
 YM.SU5.Relativistic.NoContact
@@ -322,7 +318,6 @@ YM.SU5.Selected.Cairn.Stage
 YM.SU5.Selected.Cor.Vim
 YM.SU5.Selected.Corridor
 YM.SU5.Selected.Crocus
-YM.SU5.Selected.DoubleLimit
 YM.SU5.Selected.Fresnel
 YM.SU5.Selected.Generations
 YM.SU5.Selected.HearthMix
