@@ -20,7 +20,29 @@
 \begin{document}
 \maketitle
 
-\noindent This supplement gives the longer calculations for Steps 08, 12--14, 16--18, 22, 25, 28 and~29 of the article, from the stationary block estimates through the current and charge limits. It records the GPT derivations and reviews against the cited project notes. Steps 08, 12 and~13 distinguish the physical regularization of the notes from that of the Lean gauge-flow proof. Numbers of sections and steps refer to the article.
+\noindent This supplement gives the longer calculations for Steps 03, 08, 12--14, 16--18, 22, 25, 28 and~29 of the article, from the stationary block estimates through the current and charge limits. It records the GPT derivations and reviews against the cited project notes. Steps 08, 12 and~13 distinguish the physical regularization of the notes from that of the Lean gauge-flow proof. Numbers of sections and steps refer to the article.
+
+\step{03} \emph{Finite exterior source.} The occupied-state and Berezin descriptions admit a direct comparison, including configurations on which the vacuum polynomial vanishes. In the real adjoint color frame write $J^T=-J$, $J^2=-1$, and let $Q=(1+\Gamma)/2$, $Q_-=1-Q$. Here $\Gamma$ is the grading and $J$ commutes with it. The gapped Hermitian Wilson kernel defines the projector $P=(1+\operatorname{sgn}H)/2$, with $PJ=J\bar P$. Let $c(f)$ and $b(f)$ be linear exterior creation and annihilation, so that $\{b(f),c(g)\}=f^Tg$. Write $B_\pm=\exp(\pm\tfrac12 c^TJc)\Omega_0$, where $\Omega_0$ is the empty state, and $\Psi_P=L_PB_+$, $\Omega_Q=L_QB_+$, where $L_P$ is the orthogonal rank-one projection onto the top exterior line $\bigwedge^{\operatorname{rank}P}\operatorname{ran}P$ (and similarly for $Q$). A unitary symplectic basis of the image and kernel of $P$ writes $\Psi_P$ as a product of occupied pairs; both states have norm one.
+
+Put $\lambda'(f)=c(f)+b(Jf)$ and $\lambda(f)=\lambda'(Jf)=c(Jf)-b(f)$. Both are isotropic families for the CAR. Write $\theta(v)=\sum_i v_i\theta_i$. For a polynomial $F$ of the external Grassmann variables define $\ell'(F)=\langle\Omega_Q,\lambda'(F)\Psi_P\rangle$. The occupied-state relations give
+\[
+ c(Pf)\Psi_P=b((1-\bar P)f)\Psi_P=0,
+ \qquad \langle\Omega_Q|c(Q_-f)=\langle\Omega_Q|b(Qf)=0.
+\]
+Commuting $b(f)$ through the ordered exterior polynomial and using these four relations yields
+\[
+ \ell'(\partial_f F)=\ell'\big(\theta((P-Q_-)Jf)F\big).
+\]
+Let $A=(P-Q_-)J$. The finite exterior pairing is perfect, so $\ell'(F)=[\mathrm{top}](GF)$ for a unique even $G$. Berezin integration by parts in the preceding identity gives $\partial_fG=\theta(A^Tf)G$ for every $f$. Hence all exterior derivatives of $G\exp(-\frac12\theta^TA\theta)$ vanish, and $G=a\exp(\frac12\theta^TA\theta)$. This argument uses no inverse of $A$.
+
+Under the change of variables for $\lambda(f)$, the matrix is $J(P-Q_-)=CD$, where $C=J\Gamma$ and $D=(1+\Gamma\operatorname{sgn}H)/2$. Since $\det J=1$, the top orientation is unchanged. In one canonical pair the ordered product of its two $\lambda'$ generators is $-|B_-\rangle\langle B_+|$. Taking the product over all pairs gives $a=(-1)^{d/2+\operatorname{rank}(Q)/2}$ in the canonical pair orientation, with $d$ the number of modes. The free reference $P=Q$ fixes the same constant for the target orientation. Thus every ordered finite polynomial has the identity
+\[
+ \langle\Omega_Q,\lambda(F)\Psi_P\rangle
+ =a[\mathrm{top}]\exp(\tfrac12\theta^TCD\theta)F.
+\]
+The common constant cancels against the unmarked vacuum in the gauge integral; no pointwise vacuum division occurs. This also gives the ordered source in different index sectors, including singular $D$.
+
+For the exact occupied projection in the native flow the pair matrix is constant after the determinant-one color change to the Pauli frame. The complex section factor is fixed as follows: at the identity-ratio pairing of the same gauge field the two endpoints have the same constant pair form, and $PJ=J\bar P$ makes its projected lift equal to the same form. The logarithmic interpolation has zero increments, so its integrated phase vanishes and the normalized filled state above is the actual occupied section. Raw exterior insertions are related to the projected source by their exact CAR contacts. The finite color, phase and contact calculations are given in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ad1fa1d2fef8e1e3b09eb80f4c2c5f70e718ecaa/n1/research/native_referee_source_packet118_20261230}{source supplement}. Transporting these raw source readings through the interacting history uses the actual complete marked return of Steps 08--14.
 
 \step{08} \emph{Small fields (reduction).} Use the normalized rooted block kernel with centered-box smoothing and independent auxiliary noise, with a sufficiently large prescribed ratio $b=3^m$. Fix the derivative and support requirements before choosing $b$. Write $x_s$ for the reference inverse Wilson coefficient, $\widehat g=x_{s+1}^{-1/2}$ (at $\beta=x_{s+1}$, the physical $g=2\widehat g$; on fitted boxes $g\asymp\widehat g$), $S_s=\exp[(\log\log x_s)^2]$, $t_s=x_s^{-1/2}S_s$, and $w_s=\widehat g t_s$. The small-field return is obtained from the following estimates in the anchored local coefficient norm, with the affine and wave readings removed:
 \[
