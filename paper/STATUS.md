@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**39.37 / 100.** Written by `score.py`; see [README.md](README.md).
+**42.90 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -18,13 +18,13 @@
 | A3 | Generated status table | 2 | 2.00 |  |
 | A4 | At most 30 pages | 2 | 2.00 | 14 pages |
 | A5 | Reader without context answers 90% | 4 | 0.00 |  |
-| O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
+| O1 | At most ten open pull requests | 3 | 2.07 | 38 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 4.50 | 27 of 30 |
+| R1 | Steps accepted by another model family | 5 | 4.83 | 29 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
-| R3 | No open objection | 2 | 0.00 |  |
+| R3 | No open objection | 2 | 2.00 |  |
 
 | Step | | In Lean | Reviewed |
 |---|---|---|---|
@@ -32,7 +32,7 @@
 | 02 | Overlap operator | yes | yes |
 | 03 | Finite functional | yes | yes |
 | 04 | Exact identities | yes | yes |
-| 05 | Approximate reflection positivity | no | no |
+| 05 | Approximate reflection positivity | no | yes |
 | 06 | Block transformation | yes | yes |
 | 07 | Fluctuation integral | no | yes |
 | 08 | Small fields | no | yes |
@@ -57,4 +57,4 @@
 | 27 | Contact terms | no | yes |
 | 28 | Supercharges | no | yes |
 | 29 | Action on fields | no | yes |
-| 30 | Algebra and vacuum | no | no |
+| 30 | Algebra and vacuum | no | yes |

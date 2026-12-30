@@ -193,7 +193,14 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "8a1c1f64a",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes"
@@ -437,6 +444,12 @@
      "verdict": "accept",
      "commit": "8a1c1f64a",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes"
@@ -471,6 +484,12 @@
      "verdict": "accept",
      "commit": "8a1c1f64a",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes"
@@ -744,6 +763,12 @@
      "verdict": "accept",
      "commit": "8a1c1f64a",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes"
@@ -846,6 +871,12 @@
      "verdict": "accept",
      "commit": "8a1c1f64a",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes, gaps"
@@ -900,7 +931,14 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "8a1c1f64a",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224217085",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "afae13933",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
     }
    ],
    "written": "notes, gaps"
