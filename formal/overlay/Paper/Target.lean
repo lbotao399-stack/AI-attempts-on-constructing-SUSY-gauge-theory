@@ -59,8 +59,8 @@ def Field.fermionic : Field → Prop
 /-- Color component `a` of the field strength at a gluino site, from one plaquette. -/
 def fieldStrength {N : ℕ+} (U : GaugeField (N*2)) (x : Lattice N) (ρ σ : Fin 4) (a : Fin 3) : ℂ :=
   trace (pauli a * (plaquette U (fineSite x) ρ σ).val) / (2*I)
-/-- The lattice version of each field. The constant `6` is subtracted from the bilinear so that it changes sign under
-the lattice rotation `λ → iλ` (`Paper.step11`). -/
+/-- The lattice version of each field. With the constant `6` subtracted, the lattice expectation value of each
+bilinear is zero, so it does not mix with the unit operator (`Paper.step11`). -/
 def latticeField {N : ℕ+} (x : Lattice N) (U : GaugeField (N*2)) : Field → Grassmann N
   | .bilinear u => ∑ α, ∑ β, ∑ a,
       (chargeConj * ((1/2:ℂ) • (1 + (if u then 1 else -1 : ℂ) • gammaFive))) α β • (gluino (x,α,a) * gluino (x,β,a)) - 6 • 1
