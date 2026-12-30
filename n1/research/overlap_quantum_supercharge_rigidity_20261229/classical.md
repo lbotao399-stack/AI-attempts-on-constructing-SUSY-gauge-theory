@@ -185,4 +185,19 @@ The class of `sp(4)` alone need not be a scalar. The ranks in full colour leave 
 
 The modular one-loop calculation at `p⁵q⁵` finds `O_{F_6}` and the new class, with no odd class, and index 2. The independently checked characteristic-zero conclusion here is the protected `(6,1)` class: the exact Euler and rational lower counts, together with modular upper bounds on the relevant **tree** cohomology blocks, suffice. A full characteristic-zero one-loop page upper bound requires separately verified tree ranks in the relevant blocks. See [independent protected-witness audit](PR1914_SP_INDEPENDENT_REVIEW.md). For SU(3) the class of this kind, `X_7`, has an odd number of ghosts and no letter `b`. For `n ≥ 3` I do not know whether `Y_n` is the only class of this kind, nor whether it survives the loop corrections. [check_sp.py](check_sp.py) compares (5) with exact counts for `n = 2, 3`, repeats step 1, checks what the proof of Proposition P needs from `Sp(4)`, and runs the full-colour program [symplectic.cpp](symplectic.cpp), which agrees with the one for SU(2) when the matrices have size 2.
 
+**`Sp(4)` at `p⁶q⁶`.** Here the index is 0, and there are two closed words, both from classes (§4). So odd classes are required. The program `symplectic 4 6 6` gives these scalar classes, as pairs (ghosts, letters `b`), with ranks modulo a prime:
+
+| | |
+|---|---|
+| tree level, `b = 0` | (4,0), (6,0), (8,0) once each |
+| tree level, `b = 1` | (3,1) twice, (5,1) eight times, (7,1) twice |
+| tree level, `b = 2` | (2,2) twice, (4,2) 17 times, (5,2) twice |
+| tree level, `b = 3` | (1,3) twice, (3,3) 16 times, (4,3) once |
+| tree level, `b ≥ 4` | (0,4) once, (2,4) nine times, (4,4) twice, (1,5) five times, (0,6) twice |
+| one-loop page | (4,4) twice, (5,2) once, (7,1) once |
+
+* *At least one class (7,1) survives at every loop order, and this is exact.* For `b = 0` and `b = 1` all computed tree classes have the same parity, and their number is the exact signed number, 3 and -12. Computed numbers can only be too large, so these are exact. The only possible target of (7,1) is (8,0), which has dimension one. The possible sources (6,2) and (6,3) have no tree classes.
+* The class (5,2) can be removed only by a two-loop term from (4,4). I have not computed that term. If it is not zero, one of the two closed words does not survive.
+* The restrictions of (5,2) and (7,1) to the Cartan subalgebra are zero in this calculation.
+
 [check_bcd.py](check_bcd.py) counts the closed words from the charge itself, without a step of these proofs, for `B_n`, `C_n` with `n ≤ 4`, `D_3`, `D_4` and `D_5`. [check_span_bcd.py](check_span_bcd.py) tests (3) against the second derivatives of `F`, computes the ranks of the products, and the table of this section.
