@@ -24,7 +24,6 @@ programme stressWard StressWard
 programme currentSpinHalf CurrentSpinHalf
 programme rSquareHalf RSquareHalf
 programme halfMultiplet HalfMultiplet
-programme squareNotClosed SquareNotClosed
 programme latticeCharge LatticeCharge
 programme twistedPair TwistedPair
 programme periodicEstimate PeriodicEstimate

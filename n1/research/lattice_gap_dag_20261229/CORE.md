@@ -6,7 +6,7 @@ the renormalization group, or a physical input. They are grouped by what a proof
 "In the notes" means a paper proof with the stated conditions. Almost all are conditional on the estimates of the November manuscript, which nobody has checked in Lean. Quotations are in [CONSISTENCY.md](CONSISTENCY.md).
 OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261227/`.
 
-**All leaves of groups 1 to 7 are about one set of fields**: those of the notes, on one trajectory (group 4). Whoever supplies the fields proves these leaves for them ([DATA.md](DATA.md)).
+**All leaves of groups 1 to 7 are about one set of fields**: those of the notes, on one trajectory (group 4). Whoever supplies the fields proves these leaves for them ([DATA.md](DATA.md)), and also the conditions inside the data types (for example `ren_bound`, `β_run`, `rate`), which are in no list of leaves: see the [table of the open package](../lattice_gap_open_20261230/README.md#conditions-inside-the-data-types).
 
 ## The estimates: what has to be shown once
 

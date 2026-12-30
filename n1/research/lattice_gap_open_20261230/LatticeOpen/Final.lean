@@ -35,6 +35,7 @@ import Recon.Proof.LatticeTranslation
 import Recon.Proof.TorusTranslation
 import Recon.Proof.FreeFacts
 import Recon.Proof.ScalarStep
+import Recon.Proof.SquareNotClosed
 import Recon.Proof.Partition
 
 /-!
@@ -46,6 +47,7 @@ import Recon.Proof.Partition
 noncomputable section
 
 open GoT GoT.Theory LatticeGap LatticeDag LatticeDag.BoundsSplit LatticeDag.FieldNodes LatticeDag.Split LatticeDag.NameList LatticeDag.Construct
+open LatticeDag.RingSplit.FreeModel (freeM)
 
 namespace LatticeOpen
 
@@ -123,6 +125,11 @@ theorem cluster_of_expansion {G : Selection P.R → Points} {t : Selection P.R �
   have plain' : Xi.SeparatedWords (withLimit P t) ⟨opsOf op, G⟩ := plain
   exact Recon.smallCluster f c plain' e
 
+/-- `SquareNotClosed` is not among the open leaves: it follows from `ShortDistanceFrame` (`Recon.squareNotClosed`). A proof of `ShortDistanceFrame` must not use the curl identity. -/
+theorem square_of_frame {E : Euclid P} (l : LatticeFacts P E) (c : Chosen P E) (m : Named P n) (d : Action.NameDims n) (h : RingSplit.ShortDistanceFrame freeM P) : Ring.SquareNotClosed P :=
+  Recon.squareNotClosed h (fieldOperators_of_leaves l closed.closed c) (lorentzRestored_of_leaves l closed.closed c)
+    fun s _ => (Action.dims_of_names (built l closed.closed c s) (m s) d).2.2
+
 /-- `ChargesAct` is not among the open leaves: it follows from `ShortDistanceFrame` (`Act.lean`). -/
 theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l : SmallLattice P op D X n o) : AfterWords P op X n o where
   points := h.points
@@ -131,6 +138,7 @@ theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P
     have f := facts_of_words choice g l h.points w s
     have f' : LatticeFacts (withLimit P t) ⟨opsOf op, G⟩ := ⟨f.points, f.trans, f.rot, f.der, f.refl, f.bound⟩
     have act := chargesAct (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' closed.closed c small.facts (h.shortDistanceFrame G t a)
+    have notClosed := square_of_frame (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' c m l.list.dims (h.shortDistanceFrame G t a)
     have cluster : Decay.SmallCluster (withLimit P t) := cluster_of_expansion l w f' c (h.expansionBound G t a)
     -- before the limit theories are used for charges: the flux of `J` vanishes at zero vacuum energy
     have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
@@ -141,7 +149,7 @@ theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P
       { outer := outer, loc := h.periodicDerivative G t a, null := h.nullInP G t a, same := h.sameExpansion G t a, stress := h.stressWard G t a
         spin := h.currentSpinHalf G t a, square := h.rSquareHalf G t a, half := h.halfMultiplet G t a, act := act
         small := cluster, running := h.runningWitness G t a, charge := h.latticeCharge G t a
-        frame := h.shortDistanceFrame G t a, notClosed := h.squareNotClosed G t a, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a }
+        frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a }
 
 /-- **`Final` from the open leaves.** The open leaves are the fields of `est` and of `OpenLeaves`. All other hypotheses fix the data: the lattices (`lat`), the partition functions on the complex disk
 (`S`, `form`), the range of the coupling (`h0`, `hI`), and for almost every coupling a programme on a thinning with the conditions `Renorm` and `ListConditions` on its fields and names. -/
