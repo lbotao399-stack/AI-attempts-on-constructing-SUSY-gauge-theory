@@ -68,14 +68,15 @@ the center and need a new proof here:
    must satisfy this. `YM.CF.Toron.loop_average` proves it for weights that are
    products over plaquettes, which covers `YM.CF.Nova.tab_z` but not
    `YM.CF.Graph.handout`, because `principal` has a nonlocal term.
-   *Plan:* give the gluino a small mass on the coarse lattice, away from the two
-   reflection planes. The fermion factor is then positive and comparable to its
-   value at the trivial background for every flat background (step 3 of the
-   article). The theory with this mass is reflection positive up to an error that
-   vanishes with the cutoff, so the average adjoint trace of a Wilson line is
-   at least minus that error. Since the trace lies between -1 and 3, the share is
-   at least 1/5, up to the two comparison constants. The depth of the flow must be
-   at least of order log N for this.
+   *Plan:* multiply the links that cross one hyperplane by `exp(δh)`, where `h` is
+   the traceless part of a Wilson line that lies in the hyperplane. This map
+   preserves the Haar measure. If all plaquettes are smaller than `θ`, it changes the
+   action by at most a constant times `n⁵ β θ² δ` (`YM.CF.Toron.Near.channels`,
+   proved), so a small power `δ` of `1/(n β θ²)` costs nothing. It moves the
+   harmful backgrounds, where every Wilson line has eigenvalues near ±i, to a
+   distance of order `δ`. The fermion factor there is at least a power of `δ`. This
+   share is not constant, but it is much larger than every error term.
+
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
 the center of SU(5) suppresses walls between vacua. That statement is false for the
