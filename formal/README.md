@@ -55,7 +55,7 @@ sh formal/check.sh /tmp/work YM.CF.Index.Mod4
 | Pairing in the Wilson term | depends on a unit vector field | constant, since the adjoint is real |
 | Center | acts faithfully on matter | acts trivially |
 
-The last line is the real difference. Two arguments use the faithful action of
+The last line is the real difference. Three arguments use the faithful action of
 the center and need a new proof here:
 
 1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
@@ -64,11 +64,10 @@ the center and need a new proof here:
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
    from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
    background is harmless: one Wilson line around the torus has adjoint trace at
-   least -3/4. **Open:** a fixed share of the weight of `YM.RG.PathData.principal`
+   least -3/4. A sufficient share of the weight of `YM.RG.PathData.principal`
    must satisfy this. `YM.CF.Toron.loop_average` proves it for weights that are
-   products over plaquettes, which covers `YM.CF.Nova.tab_z` but not
-   `YM.CF.Graph.handout`, because `principal` has a nonlocal term.
-   *Plan:* multiply the links that cross one hyperplane by a rotation of size `δ`
+   products over plaquettes. `principal` has a nonlocal term and needs a map.
+   Multiply the links that cross one hyperplane by a rotation of size `δ`
    along the traceless part of a Wilson line that lies in the hyperplane. Proved in
    `YM/CF/Toron/`, for weights whose action changes by at most 1 under this map:
    - the map preserves the Haar measure (`shift_preserves`) and changes the action by
@@ -80,8 +79,20 @@ the center and need a new proof here:
      and its fermion factor is at least a power of `δ` (`amplitude`).
 
    Taking `δ` as a small power of `1/(n β θ²)` costs nothing. The resulting share is
-   not constant, but it is much larger than every error term. **Still open:** apply
-   this to `principal` and replace the constant share in the modules that use it.
+   not constant, but it is much larger than every error term. The constant share is
+   replaced in the modules that use it. **Still open:** some of these modules do not
+   compile yet.
+3. **No mass term and reflection positivity.** Upstream writes the overlap operator as
+   the limit of a transfer matrix in a fifth direction and stops at a finite length `T`.
+   Reflection positivity is exact at finite `T`, and for SU(5) the center protects the
+   chiral symmetry. Here the finite length leaves a gluino mass of order `e^(-cT)`, and
+   the fourfold symmetry is exact only at `T = ∞`. **Open.** *Plan:* the flow uses
+   `T = ∞`, where every term is neutral (`YM.CF.Scree.Neutral`). Reflection positivity
+   comes from a second theory with `T` equal to a large multiple of the number of steps.
+   The two differ by `e^(-cT)` at the start, and each step enlarges the difference by at
+   most a fixed factor, so it vanishes in the limit. The energy per unit of `T` has to
+   be subtracted in a way that keeps positivity; upstream has such a subtraction, but
+   its remainder is only small enough for a much shorter `T`.
 
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where

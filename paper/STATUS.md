@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**34.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**36.87 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 4.00 | 4 of 30 |
+| T | Steps proved in Lean | 30 | 6.00 | 6 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 272 lines |
@@ -33,12 +33,12 @@
 | 03 | Finite functional | yes | no |
 | 04 | Exact identities | yes | no |
 | 05 | Finite reflection positivity | no | no |
-| 06 | Block transformation | no | no |
+| 06 | Block transformation | yes | no |
 | 07 | Fluctuation integral | no | no |
 | 08 | Small fields | no | no |
 | 09 | Large fields | no | no |
 | 10 | One complete step | no | no |
-| 11 | The gluino mass stays zero | no | no |
+| 11 | The gluino mass stays zero | yes | no |
 | 12 | Coupling flow | no | no |
 | 13 | All scales | no | no |
 | 14 | Cutoff limit | no | no |
