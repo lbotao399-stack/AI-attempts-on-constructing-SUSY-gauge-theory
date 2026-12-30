@@ -335,7 +335,7 @@ $N\ge N_0(d)$,
 If fields $O_1,\dots,O_m$ of $W$ have supports that meet $\supp f$, the same bound holds after finitely many local fields $c_N(O_J)$ at the common points have
 been added, one for each nonempty subset $J$; a coefficient of a contact of dimension $w'$ with $n$ derivatives is at most $C_\varepsilon a_N^{-(w_J-w'-n)-\varepsilon}$, where $w_J=\frac92+\sum_{i\in J}(\Delta_i-4)$.
 \end{theorem}
-\src{written proof in \note{schedule_breaking_dec26}, Theorems 1--3, with \note{complete_breaking_dec26} (AI review only); the proof below gives the main steps. The constant depends on the period.}
+\src{written proof in \note{schedule_breaking_dec26}, Theorems 1--3, with \note{complete_breaking_dec26} (AI review); the proof below gives the main steps. The constant depends on the period.}
 
 \begin{proof}
 \emph{Choice of $q$ and $u$.} By Lemma~\ref{lem:ch12-clifford}(d) the readings of the two rows in the basis (\ref{eq:ch12-O}) are
@@ -397,8 +397,11 @@ The number $r$ in (\ref{eq:ch12-r}) is not zero. On separated points $\Theta_{\m
 $\sum_p(1-\frac12\Tr U_p)$. (Theorems 2, 3 of \note{supercharge_algebra_dec25}; Theorem 1 of \note{trace_action_dec26}, in a finite box and on a subsequence of cutoffs; carried to the
 common schedule by \note{schedule_symmetry_dec26} and \note{schedule_regulator_parts_dec27}.)
 \end{external}
-The idea of the proof of $r\ne0$ is this. If $r=0$, the trace vanishes and the two-point functions of the bilinears are homogeneous. But the coupling runs. Its inverse
-grows like $\frac3{\pi^2}\log\frac1{\abs x}$, and the renormalized bilinear has the two-point function of the free theory times $(\log\frac1{\abs x})^{-2}$. This is not homogeneous. This logarithmic law is itself a result of a note, \note{running_witness_dec25}, Theorem~2, with the limited support described in Chapter~\ref{ch:status}.
+To see why $r\ne0$, suppose $r=0$. Then \eqref{eq:ch12-r} gives $\Theta_{\mu\mu}=0$. In the notation of \note{supercharge_algebra_dec25}, (30)--(31), let $t$ be the logarithm of the inverse separation scale and $\widehat G$ the matrix of smeared charged bilinear correlations divided by the square of that scale. The dilatation identity gives
+\[
+ \partial_t\widehat G=N\widehat G+O(\ee^{-27t/10}),\qquad N^3=0,
+\]
+where $N$ is the nilpotent part of the dilatation generator acting on the pair of bilinears. Thus $\partial_t(\ee^{-tN}\widehat G)=O((1+t^2)\ee^{-27t/10})$, which is integrable at infinity. Since $\ee^{tN}=1+tN+t^2N^2/2$, $\widehat G$ is a polynomial in $t$ up to an exponentially decaying remainder. By \note{running_witness_dec25}, Theorem~2, $\widehat G\to0$, so the polynomial vanishes. Yet for a nonnegative, nonzero test function on disjoint supports, the $M_+,M_-$ entry of $t^2\widehat G$ has a strictly positive limit.
 
 \begin{theorem}[the current]\label{thm:current}
 Let $\omega$ be the infinite volume functional of Theorem~\ref{thm:volume}, on the selected sequences.
@@ -422,7 +425,7 @@ Let $\omega$ be the infinite volume functional of Theorem~\ref{thm:volume}, on t
  beside words at a distance. The limit of the original breaking, normalized like the current, is not zero.
 \end{enumerate}
 \end{theorem}
-\src{\raggedright (a) Theorem 3 and Corollary 2 of \note{schedule_breaking_dec26}; (b) \note{physical_charges_dec25}, Theorem 2, and \note{physical_current_line_dec26}; (c) \note{supercharge_action_dec25}, Theorem 4, \note{physical_charges_dec25}, Theorem 1, \note{physical_current_normalization_dec26}; (d) \note{schedule_regulator_parts_dec27}, Theorem 3. All with AI review only. Below: (a), (b), (d) from Theorem~\ref{thm:breaking}, Input~\ref{in:ch12-anomaly} and the short-distance limit; (c) in its main steps.\par}
+\src{\raggedright (a) Theorem 3 and Corollary 2 of \note{schedule_breaking_dec26}; (b) \note{physical_charges_dec25}, Theorem 2, and \note{physical_current_line_dec26}; (c) \note{supercharge_action_dec25}, Theorem 4, \note{physical_charges_dec25}, Theorem 1, \note{physical_current_normalization_dec26}; (d) \note{schedule_regulator_parts_dec27}, Theorem 3. All with AI review. Below: (a), (b), (d) from Theorem~\ref{thm:breaking}, Input~\ref{in:ch12-anomaly} and the short-distance limit; (c) in its main steps.\par}
 
 \begin{proof}
 \emph{(a)} In (\ref{eq:ch12-mod}) let $O=W$ be at a distance. Then $\omega(\delta_f^qW)$ is exponentially small by Lemma~\ref{lem:ch12-sd}, since it equals

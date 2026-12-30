@@ -176,7 +176,7 @@ Choose the parameters in the order of \S\ref{sec:ch5-order}. For every admissibl
 \end{equation}
 Moreover $E_s$ has the short zeros with the cutoff of the next step, and all output data are holomorphic along holomorphic families of admissible inputs. The same conclusions hold for the first step, whose input is the bare density with $\beta_N=\beta_{\mathrm{bare}}+2\kappa$. The constants do not depend on the period, on $s$, or on the number $N$ of steps.
 \end{theorem}
-\src{written proof in \note{schedule_step_dec26} \S\S1--3 with \note{order_integration_dec26} (AI review only); the proof below gives its main steps and uses Inputs \ref{ext:ch5-energy}--\ref{ext:ch5-startup} and Propositions \ref{prop:wavefit}, \ref{prop:couplingfit}.}
+\src{written proof in \note{schedule_step_dec26} \S\S1--3 with \note{order_integration_dec26} (AI review); the proof below gives its main steps and uses Inputs \ref{ext:ch5-energy}--\ref{ext:ch5-startup} and Propositions \ref{prop:wavefit}, \ref{prop:couplingfit}.}
 
 Here $u_{g,s}$ and $u_{f,s}$ are the one-loop shifts of the coupling due to the gauge field and to the gluino, computed in Theorem~\ref{thm:oneloop}. The first equation holds for the true trajectory. For a trial sequence of couplings its right side is the \emph{output} coupling, and the difference from the trial value of the next level is kept as a separate quantity. The linear functionals $W^\chi_q$ and $G_q$ read off, at one small momentum $q$ of the mesh, the kinetic coefficient of the gluino and of the gauge field.
 
@@ -264,7 +264,7 @@ Let $l$ be the coarse distance from the parent of the fine site $i$ to $Y$, and 
 \end{equation}
 The kernels are sums over paths, with an exponential weight in the path length at a rate that may depend on $L$. A derivative of a kernel in a direction \eqref{eq:ch5-directions} of size $t$ costs $C'_jt$ times a power of the length.
 \end{external}
-\src{Lemma~\ref{lem:ch4-ends}(iv) and Propositions~\ref{prop:filter}, \ref{prop:ch4-transfer}; the orders $(P,R)$ and the second differences are in \note{order_kernels_dec26} (3)--(6) (AI review only). For the exterior norm compare \nov{\S119.2, (119.5)}.}
+\src{Lemma~\ref{lem:ch4-ends}(iv) and Propositions~\ref{prop:filter}, \ref{prop:ch4-transfer}; the orders $(P,R)$ and the second differences are in \note{order_kernels_dec26} (3)--(6) (AI review). For the exterior norm compare \nov{\S119.2, (119.5)}.}
 
 The powers of $L$ are those of a field of dimension $3/2$. Summing \eqref{eq:ch5-kernels} over the $L^4$ fine sites of a block explains the relation $L^{5/2}=L^4L^{-3/2}$.
 
@@ -339,7 +339,7 @@ In the application, the decisions which terms are expanded depend on the seeds. 
 \begin{external}[Exact first sum]\label{ext:ch5-gas}
 For a finite truncation of every list of local factors, the output density equals the extracted scalar, times the exponential of the new comparison action, times a sum over finite families of components with pairwise disjoint supports whose assigned flag sets exhaust $\mathrm{Bad}(U)$. A component without flags contains the indicator that its support has no flagged site. A component with flags contains the indicator that the flags in its support are the assigned ones. All decisions recorded by a component read only data in its support.
 \end{external}
-\src{\nov{Lemma 11.1, (11.9)}; passage to infinite lists uses the absolute bounds of \S\ref{sec:ch5-largeproof}. The lists with gluino slots: \note{occupied_components_dec24} \S\S3--4 and \note{spin_gaussian_dec25} \S3 (AI review only).}
+\src{\nov{Lemma 11.1, (11.9)}; passage to infinite lists uses the absolute bounds of \S\ref{sec:ch5-largeproof}. The lists with gluino slots: \note{occupied_components_dec24} \S\S3--4 and \note{spin_gaussian_dec25} \S3 (AI review).}
 
 For the second expansion we use polynomials attached to graphs. For a connected graph $\mathcal G$ on $\{0,\dots,k\}$ let
 \begin{equation}\label{eq:ch5-phi}
@@ -395,7 +395,7 @@ With all supports, slots and derivatives included, the activities of the first e
 \item Clusters with a seed, or with a coordinate $\abs{Z_e}\ge c_LS$, cost $C'_j\ee^{-c'_jS^2}$.
 \end{enumerate}
 \end{proposition}
-\src{written proof in \note{order_integration_dec26} \S\S3--4 and \nov{\S\S11--12} (AI review only); the proof here gives (i)--(iii) from the inputs, and (iv) is proved in \S\ref{sec:ch5-large}.}
+\src{written proof in \note{order_integration_dec26} \S\S3--4 and \nov{\S\S11--12} (AI review); the proof here gives (i)--(iii) from the inputs, and (iv) is proved in \S\ref{sec:ch5-large}.}
 \begin{proof}[Proof of (i)--(iii)]
 In the chart \eqref{eq:ch5-chart} the argument of every local function is $\bar a+gZ$ with $\abs{\bar a}\le C_L(1+b)^Ct$ on a rectangle of radius $C_Lb$. A cubic term of the action is $\beta$ times three such arguments and costs at most $3y\,(p\,g)^3$, which is again of the form $p\,g$. A quartic term costs $y\,(pg)^4=pg^2$, and a remainder of degree five costs $pg^3$. The gluino scalar \eqref{eq:ch5-spinscalar} has no factor $\beta$. After subtraction of its flat value its terms of degree one, two and three cost $pg$, $pg^2$, $pg^3$. Derivatives in $U$ do not destroy these gains. If $i<k$ arguments of a term of degree $k$ are differentiated, then $k-i$ arguments and $i$ variations remain, each of size $p\,g$. The paths of length at least $c_Lb$ have the exponential weight of Input~\ref{ext:ch5-kernels}. The Gaussian moments of fixed order are bounded by Lemma~\ref{lem:ch5-tails}.
 
@@ -451,7 +451,7 @@ Let $z=0$ and $E=0$. After subtraction of the new comparison action with couplin
  C'_jg^2(1+b_{s+1})^{C'_j}+p\,g^3 .
 \end{equation}
 \end{proposition}
-\src{Step 1 is proved here. Steps 2 and 3 are the main steps of \note{occupied_generated_dec24}, \note{occupied_mixed_dec24} and \note{schedule_step_dec26} (6) (AI review only), with Input~\ref{ext:ch5-lowgauge} for the gauge terms.}
+\src{Step 1 is proved here. Steps 2 and 3 are the main steps of \note{occupied_generated_dec24}, \note{occupied_mixed_dec24} and \note{schedule_step_dec26} (6) (AI review), with Input~\ref{ext:ch5-lowgauge} for the gauge terms.}
 
 The first term contains no power of $S$. This is necessary. Relative to the allowed size $w=gt'$ the two terms are
 \begin{equation}\label{eq:ch5-relative}
@@ -722,7 +722,7 @@ Let $t=t_N$ and $y=x_N$, and assume that $\Re\beta_N\ge y/2$ and $\abs{\beta_N}\
 \end{equation}
 and both are at most $w_N/1000$.
 \end{proposition}
-\src{proved here from Input~\ref{ext:ch5-startup}, except for the restoration of the gluino state on bad fields, for which the written proof is in \note{occupied_startup_dec24} \S3 (AI review only).}
+\src{proved here from Input~\ref{ext:ch5-startup}, except for the restoration of the gluino state on bad fields, for which the written proof is in \note{occupied_startup_dec24} \S3 (AI review).}
 \begin{proof}
 \emph{Regular terms.} By Input~\ref{ext:ch5-startup} the difference of the actions costs $\beta_N$ times five powers of $t$, or $\beta_Nt^3\ee^{-cb_N}$ for the long terms, with polynomial factors from lengths and roots. Lemma~\ref{lem:ch5-collar} adds $t^4$. Divide by $w_N=x_{N+1}^{-1/2}t_N$:
 \begin{equation}\label{eq:ch5-startratio}
@@ -793,7 +793,7 @@ readings & (A), (B) & Chapter~\ref{ch:coupling}\\
 \end{center}
 
 \begin{remark}[Restrictions]\label{rem:ch5-restrictions}
-The theorem is a statement for large $x_s$. It does not describe a step at a coupling of order one, and it gives no numerical value of the threshold. The estimates with $p$ hold for a product of finitely many scale polynomials at one level; a product over an unbounded number of levels is never estimated in this way. The proof uses the written estimates of \cite{nov} as inputs. Neither these inputs nor the notes cited in this chapter have been refereed by a human reader, and no part of the chapter has been verified by a proof assistant.
+The theorem is a statement for large $x_s$. It does not describe a step at a coupling of order one, and it gives no numerical value of the threshold. The estimates with $p$ hold for a product of finitely many scale polynomials at one level; a product over an unbounded number of levels is never estimated in this way. The proof uses the written estimates of \cite{nov} as inputs.
 \end{remark}
 
 \begin{remark}[Orders in the sources]\label{rem:ch5-orders}

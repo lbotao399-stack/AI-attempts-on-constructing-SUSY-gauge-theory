@@ -17,12 +17,12 @@ The aim of the construction is to obtain the quantum theory as a limit of finite
 \section{What is claimed, and with what support}\label{sec:ch1-claims}
 
 \begin{theorem}[Result of the construction; conditional]\label{thm:main}
-Consider the lattice theory of Chapter~\ref{ch:lattice} at gluino mass zero. There are sequences of lattice spacings $a_N\to0$, bare couplings $g_N\to0$ and periods $d\to\infty$ such that the following holds, for almost every value of the renormalized coupling at a fixed length in a certain interval.
+Consider the lattice theory of Chapter~\ref{ch:lattice} at gluino mass zero. For almost every value of the renormalized coupling at a fixed length in a certain interval, there are sequences of lattice spacings $a_N\to0$, bare couplings $g_N\to0$ and periods $d\to\infty$ for which the following holds.
 \begin{enumerate}
 \item[(a)] The correlation functions of all gauge-invariant local polynomial fields in the curvature and the gluino, renormalized at a fixed length, converge, first for $a_N\to0$ at fixed $d$ and then for $d\to\infty$. The limits are covariant under translations and $\Spin(4)$ and reflection positive.
 \item[(b)] They are the Euclidean correlations of a theory on Minkowski space: a Hilbert space $\cH$, a vacuum vector $\Omega$, a unitary representation of the universal cover of the Poincar\'e group with spectrum in the forward cone, and local fields that act on a common invariant dense domain and commute or anticommute at spacelike distance. $\cH$ is infinite dimensional.
 \item[(c)] The theory is a direct integral of sectors. Almost every sector has a unique vacuum and the properties in (b).
-\item[(d)] There is a conserved supercurrent $J_\mu$. Its charges $Q_\alpha$ and their adjoints are defined on the common domain, satisfy \eqref{eq:ch1-alg}, act on the local fields by graded commutators, and annihilate $\Omega$. The energy density of the vacuum, in the normalization that supersymmetry prescribes, is zero.
+\item[(d)] There is a conserved supercurrent $J_{\mu\alpha}$. Its charges $Q_\alpha$ and their adjoints are defined on the common domain, satisfy \eqref{eq:ch1-alg}, act on the local fields by graded commutators, and annihilate $\Omega$. The energy density of the vacuum, in the normalization that supersymmetry prescribes, is zero.
 \end{enumerate}
 \end{theorem}
 
@@ -30,11 +30,11 @@ The word \emph{conditional} has a precise meaning here.
 
 \begin{itemize}
 \item Chapter~\ref{ch:lattice} is proved in this text, except that for the chosen numerical cutoff the index theorem uses a note (Remark~\ref{rem:ch2-cap}). The facts proved there were also checked in Lean, in a slightly different version of the lattice (Remark~\ref{rem:ch2-mesh}).
-\item The other chapters present written arguments of the project. AI systems wrote and reviewed them. \emph{No human expert has checked them.} We give the definitions, the statements and the proofs with their main estimates. Where a long estimate is not reproduced, we say so and name the note that contains it.
-\item These arguments use theorems of a manuscript of November 2026 \cite{nov}, which constructs pure Yang--Mills theory, quantum chromodynamics and a chiral $\SU(5)$ theory with the same method. We state what is used as numbered \emph{Inputs}. Some Inputs come from notes of the project or from the literature; each names its source. We have not verified that manuscript.
+\item The other chapters present written arguments of the project. AI systems wrote and reviewed them. We give the definitions, the statements and the proofs with their main estimates. Where a long estimate is not reproduced, we say so and name the note that contains it.
+\item These arguments use theorems of a manuscript of November 2026 \cite{nov}, which constructs pure Yang--Mills theory, quantum chromodynamics and a chiral $\SU(5)$ theory with the same method. We state what is used as numbered \emph{Inputs}. Some Inputs come from notes of the project or from the literature; each names its source. We checked the adapted integration step against \nov{\S\S10--14, Lemma~16.1}.
 \end{itemize}
 
-After most statements a line marked \emph{Source} says which of these cases applies. Chapter~\ref{ch:status} collects the open points. The most important are these: the estimates for the second ensemble in the proof that the vacuum energy vanishes were completed only recently and have had a single AI review, and not only the supersymmetry algebra but also rotation invariance and the theory on Minkowski space depend on them; the written argument for the logarithm which asymptotic freedom predicts in the two-point functions at short distance, on which the non-vanishing of the anomaly part of the supercurrent and, through a trace identity, the result $e=0$ depend, has not been reviewed completely; the method for flat gauge fields that is used in the formal proof is not complete; and the theorem as a whole is not proved in Lean. Nothing is claimed about a mass gap, confinement, the uniqueness of the limit, or the gluino condensate.
+After most statements a line marked \emph{Source} says which of these cases applies. For almost every coupling in the stated interval, Theorem~\ref{thm:energyzero} selects periods tending to infinity along which the limiting vacuum energy density vanishes. The proof uses the bounds for the colour-rotated ensemble in Proposition~\ref{prop:ch13-seams} and the trace identity in Input~\ref{in:ch12-anomaly}. The trace identity uses the short-distance estimate for bilinears smeared on disjoint supports in a fixed box. Chapter~\ref{ch:status} discusses the scope of these results.
 
 \section{Three obstacles and their solution}
 

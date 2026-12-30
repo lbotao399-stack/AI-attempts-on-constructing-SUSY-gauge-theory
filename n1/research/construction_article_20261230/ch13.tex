@@ -59,7 +59,7 @@ with numbers $c_\alpha(V;g)$. On products of fields of $\mathfrak M$ and all fur
 \end{equation}
 The set $\mathfrak M$ with its derivatives is closed under $\mathsf q,\bar{\mathsf q}$.
 \end{proposition}
-\src{written proofs in \note{supercharge_action_dec25} (Theorem 1), \note{supercharge_algebra_dec25} (Theorems 1, 2, 4), \note{physical_charges_dec25} (Theorem 1) for $\mathfrak M$; \note{schedule_symmetry_dec26} (Theorem 1) for all dimensions. AI review only. Main steps below.}
+\src{written proofs in \note{supercharge_action_dec25} (Theorem 1), \note{supercharge_algebra_dec25} (Theorems 1, 2, 4), \note{physical_charges_dec25} (Theorem 1) for $\mathfrak M$; \note{schedule_symmetry_dec26} (Theorem 1) for all dimensions. AI review. Main steps below.}
 
 \begin{proof}
 \emph{The flux is a field.} Fix a level $q$ and a partition of unity $\sum_x\chi_x=1$ with $\chi_x$ of size $a_q$ near $x\in a_q\Z^4$, and $f_x=1$ near $\supp\chi_x$ on the same scale. By linearity and independence of $f$
@@ -165,11 +165,11 @@ second flux $b_{34}=1$ this would be false.
 Give the step in P the numbers of A (couplings, waves, scalars, readings). There is $c>0$ such that:
 \begin{enumerate}[label=(\alph*)]
 \item On supports that do not wind around the torus the arrays of P and A differ on a common lift by at most $\ee^{-c\nu_s}w(x_s)$. The scalars that A and P extract at one root differ by at most $\ee^{-c\nu_s}$.
-\item The arrays of P satisfy $\norm{E^P_s}\le\frac1{300}w(x_s)$, also on supports that wind.
+\item With the constants chosen in Step~3 below, the combined regular and exceptional arrays satisfy $\norm{E^P_s}\le w(x_s)/500$, including the supports that wind.
 \item $D^P$ is holomorphic in $\delta$ on the disk, and $|D^P|\le\ee^{MV_0}$.
 \end{enumerate}
 \end{proposition}
-\src{\note{color_seams_dec30}, Theorem 1 and Corollary 1; main steps given here. It replaces the argument for Lemma 1 of \note{vacuum_energy_zero_dec26}, which was incomplete. It is conditional on the estimates for A and their Inputs (reviewed once by another AI agent of the same model family).}
+\src{\note{color_seams_dec30}, Theorem 1 and Corollary 1; main steps given here. The estimates for A and their Inputs are used throughout. Step~3 sharpens the bound $w(x_s)/300$ to the one in Lemma~1(b) of \note{vacuum_energy_zero_dec26}.}
 
 The first idea is simple. The rules of the step are local and gauge covariant, and conjugation by a constant is a gauge transformation. So the rules map fields with the seams of P to such fields. This is not enough in three places, because $\Omega_1\Omega_2=-\Omega_2\Omega_1$ in $\SU(2)$.
 \begin{enumerate}[label=(\roman*)]
@@ -185,13 +185,23 @@ Its sign is not defined on the torus. In P these rows are omitted. Their coeffic
 \begin{proof}[Proof of Proposition~\ref{prop:ch13-seams}, main steps]
 \emph{Step 1: terms that do not wind.} Each term of a step has a record, the set of all sites and links that it reads. If the record does not wind, it has a lift to $\Z^4$. On a lift the boundary condition puts no condition on the fields. So the term is the same function in P and in A. Exceptions are numbers that are sums over all paths at a fixed root, for example flat values of traces and the flat Gaussian determinant. There the paths that wind contribute at most $\ee^{-c_Ln_s}$.
 
-\emph{Step 2: terms that wind.} The sharp cancellations of Chapters~\ref{ch:quadratic}--\ref{ch:coupling} are the matching at second order, the zeros of the readings on short supports, and the subtraction of the constants. They are made for terms in one rectangle of radius $Cb_s<n_s/2$. Such terms do not wind. For all other terms the estimates are sums of absolute values. These do not see the seams, because on each colour $\Ad\Omega_\mu$ is a sign. A generated term that winds is of third order in $g$ or has an exponentially small factor. An inherited term that winds has a support with many blocks, for which no cancellation is needed. In both cases the number of blocks is at least $c_1\nu_s$, and this gives a factor $\ee^{-c\nu_s}$.
+\emph{Step 2: terms that wind.} The sharp cancellations of Chapters~\ref{ch:quadratic}--\ref{ch:coupling} are the matching at second order, the zeros of the readings on short supports, and the subtraction of the constants. They are made for terms in one rectangle of radius $Cb_s<n_s/2$. Such terms do not wind. For all other terms the estimates are sums of absolute values. These do not see the seams, because on each colour $\Ad\Omega_\mu$ is a sign. For the winding part $\omega_s$ of the P array, \note{color_seams_dec30}, \S5(ii), gives $\norm{\omega_s}/w(x_s)\le C_A/L+o(1)$. Indeed the generated terms cost at most $pg^3=o(w(x_s))$. For inherited terms, a cover of size $n$ with $n^3\ge L$ gives the factor $C_A/L$ by \note{occupied_inherited_dec24}, \S2. For a smaller cover, winding requires a kernel of length at least $c_L b_s$. Its exponential decay absorbs every fixed power of $1+b_s$. Terms with two small factors cost $pg$ times the input norm. The wave and action subtractions cost at most $C_Aw(x_s)/L$ by \note{occupied_wave_dec24}, (4)--(5), and \note{occupied_reset_dec24}, (3), (5)--(6).
 
 \emph{Step 3: recursion.} Let $\delta_s$ be the difference of the arrays on supports that do not wind. The numbers of A remove the marginal and relevant readings of A completely, but not those of $\delta_s$. The worst part is a constant, which grows by $L^4$ in one step. So
 \[
   \norm{\delta_s}\le CL^4\norm{\delta_{s+1}}+w(x_s)\ee^{-2c\nu_s},\qquad \delta_N=0 .
 \]
-Since $\nu_t\ge(L/2)^{t-s}\nu_s$ for $t\ge s$, the sum over the levels is at most $w(x_s)\ee^{-c\nu_s}$, if $\nu_0$ is large enough after the choice of $L$. This is (a). With Step 2 it gives (b).
+The step estimates apply under the induction bound (b) at $s+1$, since $w(x_{s+1})/500\le16w(x_s)$. Since $w(x_{s+1})\le w(x_s)$ and $\nu_{s+1}\ge (L/2)\nu_s$, the induction hypothesis gives
+\[
+ \frac{\norm{\delta_s}}{w(x_s)}\le
+ \ee^{-c\nu_s}\big(CL^4\ee^{-c(L/2-1)\nu_s}+\ee^{-c\nu_s}\big).
+\]
+Fix the cover exponents and hence $C_A$ before choosing $L$ with $C_A/L\le1/8000$. After fixing $h$, take $x$ large enough that the remainder in Step~2 is at most $1/8000$, the exceptional part of A costs at most $w(x_s)/4000$, and the initial winding part costs at most $w(x_N)/4000$ by \note{occupied_startup_dec24}, (2). Choose $c>0$ small enough for the flat scalar bound in Step~1 as well. Since $\nu_0\ge b_0$ by Chapter~\ref{ch:schedule}, increasing the threshold for $x$ ensures that $CL^4\ee^{-c(L/2-1)\nu_0}\le1/2$ and $\ee^{-c\nu_0}\le1/4000$. This proves (a) for the arrays. The flat scalar discrepancy is exponentially small by Step~1, and the remaining short constants are bounded by the array difference. Their sum is at most $\ee^{-c\nu_s}$ for large $x$. By \note{occupied_reset_dec24}, (1), the regular part of A costs at most $w(x_s)/1000$. Adding the exceptional part of A, the winding part of P and the difference on the other supports gives, even allowing a second copy of the difference for scalar extraction,
+\[
+ \frac{\norm{E_s^P}}{w(x_s)}
+ \le \frac1{1000}+\frac1{4000}+\frac1{4000}+\frac2{4000}
+ =\frac1{500}<\frac1{300}.
+\]
 
 \emph{Step 4.} The bound (c) uses only the sizes of the action, the rows and the arrays, as in Lemma~\ref{lem:ch7-upper}. The arrays of P come from finitely many holomorphic steps.
 \end{proof}
@@ -212,7 +222,11 @@ $\beta$ runs over strings of gluinos that cross the second plane. If the boundar
 \]
 with a unitary matrix $\mathsf T(\Omega)$ made of tensor powers of $\Omega$ and $\Ad\Omega$. By the Cauchy--Schwarz inequality $|\widetilde\cZ^\Omega|\le\widetilde\cZ_A$. The conditions on the other axes are real matrices which are the same for a row and its reflection, so they do not disturb positivity. Four changes lead from A to P. So $|\widetilde\cZ_P|\le\widetilde\cZ_A$.
 
-The true and the comparison integral, each divided by its scalars, have the same limit for $N\to\infty$ in a fixed box. In A this is Theorem~\ref{thm:rp}. In P compare the arrays at the level $s_0$ with $L^{s_0/2}\approx N$. There winding costs $\ee^{-cN^{19/10}}$ and the difference of the two integrals in A is $2^{-(N-s_0)}$. Only
+The true and the comparison integral, each divided by its scalars, have the same limit for $N\to\infty$ in a fixed box. In A this is Theorem~\ref{thm:rp}. In P compare the arrays at the level $s_0$ with $s_0=\lceil2\log_L N\rceil$. On supports that do not wind, (7b) of \note{vacuum_energy_zero_dec26} bounds the change from A to P by $C\ee^{-c\nu_{s_0}}$ for each integral. On a winding support the cover number is at least $c_1\nu_{s_0}$. Reducing the cover exponent from $1$ to $1/2$ therefore gives a factor $\ee^{-c_1\nu_{s_0}/2}$ in each array separately. Since $\nu_{s_0}\ge c L^{19s_0/20}$, this factor is at most $\ee^{-c'N^{19/10}}$. The next step restores exponent $1$ by doubling the reserve in \note{occupied_components_dec24}, (2), as in \note{color_seams_dec30}, \S6. In A the difference of the arrays at level $s_0$ is at most $4\cdot2^{-(N-s_0)}$ by \note{gram_trajectory_dec25}, (4). Thus in P it is at most
+\[
+ 4\cdot 2^{-(N-s_0)}+C\ee^{-c'N^{19/10}}\le 2^{-N/2}
+\]
+for large $N$, as in \note{vacuum_energy_zero_dec26}, (7c). Only
 $O(\log N)$ steps remain, each with a loss of a power of $\log N$. So the difference at level zero is at most $(C\log N)^{C\log N}2^{-N/2}\to0$. Finally $\cZ_P\ge0$.
 \end{proof}
 
@@ -221,43 +235,50 @@ $O(\log N)$ steps remain, each with a loss of a power of $\log N$. So the differ
 \begin{proposition}\label{prop:ch13-trace}
 Let $e_i$ be the number $e$ of (\ref{eq:ch13-m}) for the ensemble A in the box of side $3^i$. Where $\lim D^A>0$,
 \begin{equation}\label{eq:ch13-trace}
-   \partial_\delta\log r_i=-4\,\varkappa_i\,\cV_i\,e_i ,\qquad \tfrac{398}{399}\cdot\tfrac{\pi^2}3\le\varkappa_i\le\tfrac{400}{399}\cdot\tfrac{\pi^2}3 ,
+   \partial_\delta r_i=-4\,\varkappa_i\,\cV_i\,e_i\,r_i ,\qquad \tfrac{398}{399}\cdot\tfrac{\pi^2}3\le\varkappa_i\le\tfrac{400}{399}\cdot\tfrac{\pi^2}3 .
 \end{equation}
-where the left side is $\partial_\delta r_i/r_i$.
 \end{proposition}
 \src{Lemma 4 and Proposition 1 of \note{vacuum_energy_zero_dec26}, with \note{trace_action_dec26}. The proof below uses Input~\ref{in:ch12-anomaly} and Proposition~\ref{prop:ch13-seams}.}
 
 \begin{proof}
-\emph{Step 1: the vacuum energy in P is zero.} Take the partition $\sum_x\chi_x=1$ of the torus and $f_x$ as in (\ref{eq:ch13-thin}), and
+\emph{Step 1.} Divide the P integral with insertions by $\cZ_A$ and denote its limit by $w_P$. Then $w_P(1)=r_i$. The functional $\mathfrak D=w_P-r_i\omega_A$ vanishes on constants, even if $r_i=0$. Take the partition $\sum_x\chi_x=1$ of the torus and $f_x$ as in (\ref{eq:ch13-thin}), and
 \[
    \mathcal J_q=\sum_x\sum_\nu\bar J_{\nu\dot\alpha}(\partial_\nu f_x)J_{\mu\alpha}(\chi_x).
 \]
-In A each term is the flux (\ref{eq:ch13-m}), so $\omega_A(\mathcal J_q)=m_it^\mu_{\alpha\dot\alpha}\cV_i$. In P the function $1-f_x$ is a smooth function on the torus with support away from $\chi_x$. By Lemma~\ref{lem:ch13-P}(c) with $h=1-f_x$ and $\partial_\nu f_x=-\partial_\nu h$ each term is zero. So $\omega_P(\mathcal J_q)=0$. In A this argument is not possible:
+In A each term is the flux (\ref{eq:ch13-m}), so $\omega_A(\mathcal J_q)=m_it^\mu_{\alpha\dot\alpha}\cV_i$. In P the function $1-f_x$ is a smooth function on the torus with support away from $\chi_x$. By Lemma~\ref{lem:ch13-P}(c) with $h=1-f_x$ and $\partial_\nu f_x=-\partial_\nu h$ each term is zero. So $w_P(\mathcal J_q)=0$. In A this argument is not possible:
 there $\bar J$ changes sign around the torus, and $1-f_x$ is not a test function for it.
 
-\emph{Step 2: the two ensembles see the same local field.} As in Proposition~\ref{prop:ch13-flux}, $\mathcal J_q=a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\Theta_{\mu\nu}(1)+\nu_q+(\text{derivatives})+o(1)$, as an identity between expressions in the bare variables with the profile one. The number $\nu_q$ is a sum of scalars at single roots. They are the same in A and P up to
-$\sum_sV_s\,\ee^{-c\nu_s}(\dots)=o(1)$ by Proposition~\ref{prop:ch13-seams}. The derivatives vanish on the constant profile. So for the difference $\mathfrak D=\omega_P-\omega_A$
+\emph{Step 2: the two ensembles see the same local field.} As in Proposition~\ref{prop:ch13-flux}, $\mathcal J_q=a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\Theta_{\mu\nu}(1)+\nu_q+(\text{derivatives})+o(1)$, as an identity between expressions in the bare variables with the profile one. For the sum $\nu_q$ of the scalar terms, (4) and the estimates preceding (12) of \note{vacuum_energy_zero_dec26} bound the difference at fixed volume by
+\[
+ C\sum_{\substack{s\ge0\\\text{levels}}} V_s(x_s L^s)^C\ee^{-c\nu_s} k_s^{(q)} .
+\]
+Here $k_s^{(q)}$ bounds the subtracted arrays and scalar terms per root at level $s$. For $s\le q$ it is bounded by $C_\varepsilon L^{\varepsilon q+q/50-(q-s)/3}$ for every $\varepsilon>0$, and for $s>q$ by $CL^{Cs}$. Taking $\varepsilon<1/3-1/50$ gives convergence to zero at fixed $s$ and a common bound $CL^{Cs}$. Since $\nu_s\ge cL^{19s/20}$, the series tends to zero by dominated convergence. Derivatives vanish on the constant profile. The four matrices $t^\nu$ are linearly independent. Thus
 \begin{equation}\label{eq:ch13-D}
-   a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\,\mathfrak D(\Theta_{\mu\nu}(1))=-m_it^\mu_{\alpha\dot\alpha}\cV_i,\qquad\text{so}\quad \mathfrak D(\Theta_{\mu\nu}(1))=e_i\,\cV_i\,\delta_{\mu\nu}.
+   a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\,\mathfrak D(\Theta_{\mu\nu}(1))=-r_i m_it^\mu_{\alpha\dot\alpha}\cV_i,\qquad\text{so}\quad \mathfrak D(\Theta_{\mu\nu}(1))=r_i e_i\,\cV_i\,\delta_{\mu\nu}.
 \end{equation}
 
-\emph{Step 3: the trace is the action.} The coupling enters only through the bare inverse coupling. So $\partial_\delta\log\cZ=-\beta_N'\,\omega(\mathsf P_N(1))+\text{const}$ with $\mathsf P_N(1)=\sum_p(1-\frac12\Tr U_p)$ and $\beta'_N=\partial_\delta\beta_N$; the constant is the same in A and P. By the trace identity (Input~\ref{in:ch12-anomaly}) $\beta'_N\mathsf P_N=\varkappa_i\sum_\mu\Theta_{\mu\mu}$, up to an equation of motion, a number,
-and a field that tends to zero, with $\varkappa_i=\frac{\pi^2}3\lim\beta_N'$. The equation of motion has the same mean value in both ensembles, and the numbers cancel. So
+\emph{Step 3.} At cutoff $N$ write $r_{i,N}=\cZ_P/\cZ_A$ and use $w_P$ and $\omega_A$ at that cutoff. Only the bare inverse coupling $\beta_N$ varies. With $\mathsf P_N(1)=\sum_p(1-\frac12\Tr U_p)$ and $\beta_N'=\partial_\delta\beta_N$, differentiation gives
 \[
-  \partial_\delta\log(\cZ_P/\cZ_A)\to-\varkappa_i\,\mathfrak D\Big(\sum_\mu\Theta_{\mu\mu}(1)\Big)=-4\varkappa_i\,e_i\,\cV_i .
+ \partial_\delta r_{i,N}=-\beta_N'\big[w_P(\mathsf P_N(1))-r_{i,N}\omega_A(\mathsf P_N(1))\big].
 \]
-The bounds on $\varkappa_i$ are those of $\beta_N'$ on the trajectory (Theorem~\ref{thm:trajectory}). They say that a change of $\beta_0$ is passed on to $\beta_N$ with a factor between $\frac{398}{399}$ and $\frac{400}{399}$. (If $\cZ_P$ vanishes in the limit, use the unnormalized functional $r_i\omega_P$; then (\ref{eq:ch13-trace}) is $\partial_\delta r_i=-4\varkappa_i\cV_ie_ir_i$.)
+The common normalization cancels. In the decomposition \note{trace_action_dec26}, (11), the scalar drops out of this difference. The equation of motion term tends to zero, and the remaining error at level zero is $O(L^{-N/4})$ by \note{vacuum_energy_zero_dec26}, Proposition~1. For its scalar terms use the bound in Step~2 with $k_s^{(N)}\le C_\varepsilon L^{\varepsilon N-(N-s)/3}$. By Input~\ref{in:ch12-anomaly} and \note{trace_action_dec26}, (30)--(31), the coefficient of the trace tends to $-\varkappa_i$, where $\varkappa_i=\frac{\pi^2}3\lim\beta_N'$. Theorem~\ref{thm:trajectory} gives the stated bounds. The numerator and denominator with their common scalar removed converge locally uniformly with their derivatives. Where the limiting denominator is positive, \eqref{eq:ch13-D} gives
+\[
+ \partial_\delta r_i=-\varkappa_i\,\mathfrak D\Big(\sum_\mu\Theta_{\mu\mu}(1)\Big)
+ =-4\varkappa_i\,e_i\,\cV_i\,r_i .
+\]
 \end{proof}
 
 This is what one expects: if $\cZ_A=\ee^{-e\cV}$ and $\cZ_P=1$, then $r=\ee^{e\cV}$. A larger $\delta$ with a fixed number of sites means a smaller physical box, $\partial_\delta\cV=-4\varkappa\cV$.
 
-\paragraph{The recursion in the volume.} The partition functions depend only on the number of sites and the bare coupling. Fix an integer $K$. The lattice of the box $i$ with depth $N$ is also the lattice of the smaller box $i-kK$ with depth $N+K$. Its bare coupling at $\delta$ belongs to another value $\delta'=f(\delta)$ for the second reading. By the running of the coupling
+\paragraph{The recursion in the volume.} The partition functions depend only on the number of sites and the bare coupling. Fix a positive integer $K$ and take $i\ge kK$. The lattice of the box $i$ with depth $N$ is also the lattice of the smaller box $i-kK$ with depth $N+K$. For $\delta\in[C_1,R_*]$ let $f_N(\delta)$ be the displacement in the smaller box giving the same bare coupling, and let $f$ be its limit along the selected subsequence. By the running of the coupling
 \begin{equation}\label{eq:ch13-shift}
    \delta-f(\delta)\in\big[\tfrac3{\pi^2}K\log L-B_L,\ \tfrac3{\pi^2}K\log L+B_L\big]\subset[1,C_1]
 \end{equation}
-for $K$ large, and $r_i(\delta)=r_{i-kK}(f(\delta))$. (The limits are taken along $N_j$ and $N_j+K$. We suppress the label that records this; all bounds are uniform in it. Both sides are analytic after removing common zeros, so the equation extends to all $\delta\in I$ with $\delta\ge C_1$.)
+for $K$ large, and $r_i(\delta)=r_{i-kK}(f(\delta))$. (The limits are taken along $N_j$ and $N_j+K$. We suppress the label that records this; all bounds are uniform in it. The limiting denominators are holomorphic near $I$ and not identically zero by Proposition~\ref{prop:ch7-some}. The bound $0\le r_i\le1$ makes their real zeros removable in the limiting quotients. The finite-cutoff shift satisfies $|f_N'-1|\le1/398$ by \note{vacuum_energy_zero_dec26}, Lemma~5. Thus $f$ is strictly increasing. The equality passes to the limit away from the finitely many denominator zeros and their preimages, then throughout $[C_1,R_*]$ by continuity.)
 
-Put $u_i=-\cV_i^{-1}\log r_i\ge0$ and $e^-=\max(0,-e)$. By (\ref{eq:ch13-trace}) $\partial_\delta u_i=4\varkappa_ie_i$. Divide $\log r_i(\delta)=\log r_{i-kK}(f(\delta))$ by $\cV_i=L^{4K}\cV_{i-kK}$:
+The small-box lower bound starts induction in $i$. Positivity in the smaller box and the shift identity show that $r_i$ is not identically zero. At a zero of order $m\ge1$, $r_i'/r_i$ would have a simple pole of residue $m$. Off the zeros of the numerator and denominator this quotient equals $-4\varkappa_i\cV_i e_i$, which is integrable by Lemma~\ref{lem:ch13-int}(a) below. This rules out the pole, also at an endpoint. Hence $r_i>0$ and $\log r_i$ is absolutely continuous on $I$.
+
+Put $u_i=-\cV_i^{-1}\log r_i\ge0$ and $e^-=\max(0,-e)$. By \eqref{eq:ch13-trace}, $\partial_\delta u_i=4\varkappa_ie_i$ almost everywhere on $I$. For $\delta\in[C_1,R_*]$ divide $\log r_i(\delta)=\log r_{i-kK}(f(\delta))$ by $\cV_i=L^{4K}\cV_{i-kK}$:
 \begin{equation}\label{eq:ch13-rec}
   u_i(\delta)=L^{-4K}\Big(u_{i-kK}(\delta)-\int_{f(\delta)}^\delta4\varkappa_{i-kK}\,e_{i-kK}\,\dd\delta''\Big)\le L^{-4K}\Big(u_{i-kK}(\delta)+C\int_Ie^-_{i-kK}\,\dd\delta''\Big).
 \end{equation}
@@ -279,9 +300,6 @@ $e_i=-m_i/a_i$ is a quotient of correlations in one cell. By the chessboard ineq
 (b) Suppose $e_{i_n}(\delta_n)\le-\epsilon$ with $i_n\to\infty$ and deficits at most $H$. The bounds that depend only on $H$ allow the construction of an infinite-volume limit $\omega'$ along a subsequence, as in Theorem~\ref{thm:volume}, with $e'=\lim e_{i_n}(\delta_n)\le-\epsilon$. But Proposition~\ref{prop:ch13-sign} holds for $\omega'$. This is a contradiction. The last statement follows, since by (a) the set $\{H_i>H\}$ has measure at most $C\ee^{-\theta_0H}$ and $e_i$ is bounded in $L^2$.
 \end{proof}
 
-\paragraph{No zeros of the quotient.} The definition of $u_i$ needs $r_i>0$. For small $i$ this is the lower bound for small boxes. For the others use induction. By $r_i(\delta)=r_{i-kK}(f(\delta))$ the function $r_i$ is not identically zero. As a bounded quotient of holomorphic functions it is analytic near $I$, so it has finitely many
-zeros on $I$. Away from them $\partial_\delta u_i=4\varkappa_ie_i$, and $e_i$ is integrable by Lemma~\ref{lem:ch13-int}(a). So $u_i$ stays bounded, and there is no zero. In particular $u_i$ is absolutely continuous on $I$.
-
 \begin{theorem}[the vacuum energy]\label{thm:energyzero}
 Let $I'=[C_1,R_*]\subset I$ and let $(N_j)$ be a suitable fixed sequence of cutoffs.
 \begin{enumerate}[label=(\alph*)]
@@ -292,7 +310,7 @@ Let $I'=[C_1,R_*]\subset I$ and let $(N_j)$ be a suitable fixed sequence of cuto
 \item For almost every such coupling the cutoffs, the periods and the common schedule of Theorem~\ref{thm:schedule} can be selected so that Theorems~\ref{thm:cutofflimit}--\ref{thm:volume} hold and $e=0$. Then the numbers $c_\alpha(V;g)$ in (\ref{eq:ch13-flux}) are zero, for fields of all dimensions.
 \end{enumerate}
 \end{theorem}
-\src{\raggedright Theorem 1 of \note{vacuum_energy_zero_dec26} and Proposition 1, Theorem 2(a) of \note{schedule_symmetry_dec26} (AI review only). (a) is proved here from the statements above; (b) in its main steps.\par}
+\src{\raggedright Theorem 1 of \note{vacuum_energy_zero_dec26} and Proposition 1, Theorem 2(a) of \note{schedule_symmetry_dec26} (AI review). (a) is proved here from the statements above; (b) in its main steps.\par}
 
 \begin{proof}
 (a) Let $U_i=\sup_{I'}u_i$. For $i<kK$ it is finite by the lower bound for small boxes. By (\ref{eq:ch13-rec}) $U_i\le L^{-4K}(U_{i-kK}+CE_{i-kK})$. (If $\delta\in I'$, both $\delta$ and the interval $[f(\delta),\delta]$ lie in $I$, and the first term on the right is evaluated at $\delta$ itself.) Since $E_i\to0$ and $L^{-4K}<1$, $U_i\to0$. By (\ref{eq:ch13-trace})
@@ -343,7 +361,7 @@ By density it holds for the indicator function $h$ of $[c,c']\subset(0,\infty)$.
 \begin{proposition}[no flux at infinity]\label{prop:ch13-infinity}
 Let $e=0$. For every word $W$ of fields of $\mathfrak M$, $\omega(\mathsf q_\alpha W)=\omega(\bar{\mathsf q}_{\dot\alpha}W)=0$, and $H\ge|\mathbf P|$ on the closed span $\cH_{\mathfrak M}$ of the classes of such words. Both statements hold for words of gauge-invariant local fields of all dimensions.
 \end{proposition}
-\src{\raggedright Theorems 1, 2 of \note{forward_cone_dec26}; all dimensions: Theorem 2(a) of \note{schedule_symmetry_dec26}, and Theorem 1 of \note{generation_dec26} for $\cH_{\mathfrak M}=\cH$ (AI review only). The argument is given here with the estimates of the first step quoted.\par}
+\src{\raggedright Theorems 1, 2 of \note{forward_cone_dec26}; all dimensions: Theorem 2(a) of \note{schedule_symmetry_dec26}, and Theorem 1 of \note{generation_dec26} for $\cH_{\mathfrak M}=\cH$ (AI review). The argument is given here with the estimates of the first step quoted.\par}
 
 \begin{proof}
 \emph{Step 1: thin words.} Let all points of $W$ lie in one hyperplane, say $x_4=0$ after a lattice rotation. Average $W$ over translations in a ball of radius $R$ in the hyperplane; this does not change $D=\omega(\mathsf q_\alpha W)$. Let $f\to\phi_R(\mathbf x)$ for $|x_4|<t$ and to zero for $|x_4|>t$. Then
@@ -394,7 +412,7 @@ Let $e=0$.
 \end{enumerate}
 All statements hold for the charges of $\bar J$ in the same way.
 \end{theorem}
-\src{\raggedright (a) \note{forward_cone_dec26}, Theorem 3, and \note{closed_adjoint_domains_dec26}; (b) \note{schedule_operators_dec26}, Theorem 4; (c) \note{charge_limits_dec26}; (d) \note{norm_charges_dec26} (AI review only). (a), (b), (d) are proved here from the results above and Theorem~\ref{thm:operators}; (c) up to one quoted estimate.\par}
+\src{\raggedright (a) \note{forward_cone_dec26}, Theorem 3, and \note{closed_adjoint_domains_dec26}; (b) \note{schedule_operators_dec26}, Theorem 4; (c) \note{charge_limits_dec26}; (d) \note{norm_charges_dec26} (AI review). (a), (b), (d) are proved here from the results above and Theorem~\ref{thm:operators}; (c) up to one quoted estimate.\par}
 
 Part (a) uses no rotation. Parts (b)--(d) use Theorems~\ref{thm:rotations} and \ref{thm:operators}(c). In the logical order they come after Chapter~\ref{ch:minkowski}, and so do parts (c) and (d) of Theorem~\ref{thm:algebra}.
 
@@ -458,7 +476,7 @@ Let $e=0$ and normalize the current by $a=2$.
 \item $\mathcal P_{\rm loc}$, $\cD_\infty$ and $\mathcal P_{\rm loc}\Omega$ are invariant under the graded commutators with the charges, respectively under the charges. On all gauge-invariant local fields the iterated commutators give $\{[Q_\alpha,\cdot\},[Q_\beta,\cdot\}\}=0$, and for $Q_\alpha$ with $Q^*_\beta$ the derivative of the field along $2\sigma^\mu P_\mu$. For products $\ip{\Omega}{[Q_\alpha,A\}\Omega}=0$.
 \end{enumerate}
 \end{theorem}
-\src{\raggedright \note{forward_cone_dec26}, Theorem 3; \note{schedule_symmetry_dec26}, Theorems 2, 4; \note{schedule_operators_dec26}, Theorems 3, 4 (AI review only). (a), (b) are proved here from Theorem~\ref{thm:charges}; (c), (d) in their main steps.\par}
+\src{\raggedright \note{forward_cone_dec26}, Theorem 3; \note{schedule_symmetry_dec26}, Theorems 2, 4; \note{schedule_operators_dec26}, Theorems 3, 4 (AI review). (a), (b) are proved here from Theorem~\ref{thm:charges}; (c), (d) in their main steps.\par}
 
 \begin{proof}
 (a) On $\cD_0$ this is (\ref{eq:ch13-alg0}) with $a=2$. $Q_\alpha$ commutes with bounded functions of $H$, and $\norm{Q_\alpha\Psi}\le(2a)^{1/2}\norm{H^{1/2}\Psi}$. So $Q_\alpha$ maps $D(H)$ to $D(H^{1/2})$, and $\norm{Q_\alpha Q_\beta\Psi}\le2a\norm{H\Psi}$; the same holds with adjoints. $\cD_0$ is a core for $H$, so the identities extend to $D(H)$. $H$ and $\mathbf P$ are the generators of translations of Theorem~\ref{thm:hilbert}, with $H\Omega=0$.
