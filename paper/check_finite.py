@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact examples for regulator.md, november.md, index-four.md and sources.md.
+"""Independent exact examples for the regulator, sources and one block step.
 
 Run python3 -I -B paper/check_finite.py.  These tests check signs, factors and
 constants.  They do not check an estimate uniformly in the lattice size.
@@ -190,9 +190,127 @@ def check_sources():
             assert (mask & 3).bit_count() - (mask >> 2).bit_count() == index
 
 
+def check_cell_paths():
+    # Each signed step is +/- (axis+1). Reduce the comparison words inside
+    # the patch, checking every intermediate vertex, including the end caps.
+    cell = list(product((-1, 0, 1), repeat=4))
+    tree = lambda r: [i*x for i, x in enumerate(r, 1) if x]
+    back = lambda w: [-i for i in reversed(w)]
+    for i in range(1, 5):
+        def traverse(word):
+            pos, crossings = [0]*4, []
+            for step in word:
+                j = abs(step)-1
+                if step == i and pos[j] == 1:
+                    crossings.append(tuple(pos))
+                pos[j] += 1 if step > 0 else -1
+                assert -1 <= pos[j] <= (4 if j == i-1 else 1)
+            return tuple(pos), crossings
+
+        def slide(word, start, count, width):
+            # Move the width consecutive i steps to the left across count letters.
+            swaps = 0
+            for p in range(start-1, start-count-1, -1):
+                for j in range(p, p+width):
+                    assert word[j+1] == i and abs(word[j]) != i
+                    word[j], word[j+1] = word[j+1], word[j]
+                    traverse(word)
+                    swaps += 1
+            return swaps
+
+        def reduce_crossing(prefix, middle, suffix):
+            word = prefix + middle + suffix
+            end, bonds = traverse(word)
+            assert end == tuple(3*int(j == i) for j in range(1, 5)) and len(bonds) == 1
+            u = [x for x in prefix if abs(x) < i]
+            v = [x for x in prefix if abs(x) > i]
+            swaps = slide(word, len(prefix), len(v), len(middle))
+            pos = len(prefix) + len(middle) - len(v)
+            assert word[pos:pos+2*len(v)] == v + back(v)
+            del word[pos:pos+2*len(v)]
+            mid = word[len(u):len(word)-len(u)]
+            assert all(abs(x) == i for x in mid) and sum(mid) == 3*i
+            word = u + [i]*3 + back(u)
+            swaps += slide(word, len(u), len(u), 3)
+            assert swaps <= 9 and word == [i]*3 + u + back(u)
+            return bonds[0]
+
+        counts = {}
+        for r in cell:
+            w = tree(r)
+            bond = reduce_crossing(w, [i]*3, back(w))
+            counts[bond] = counts.get(bond, 0)+1
+            if r[i-1] == 1:
+                other = list(r)
+                other[i-1] = -1
+                assert reduce_crossing(w, [i], back(tree(other))) == r
+            else:
+                other = list(r)
+                other[i-1] += 1
+                word = w+[i]
+                n = sum(abs(x) > i for x in w)
+                assert slide(word, len(w), n, 1) <= 3
+                if -i in word:
+                    k = word.index(-i)
+                    assert word[k+1] == i
+                    del word[k:k+2]
+                assert word == tree(other)
+        assert len(counts) == 27 and set(counts.values()) == {3}
+
+    # Each axis may have a minus sign on either internal edge, or neither.
+    sums = [sum(prod(1 if x == 0 or x != c else -1 for x, c in zip(r, seam))
+                for r in cell) for seam in cell]
+    assert min(sums) == 1 and max(sums) == 81
+    assert 60*Q(1, 2**64)+52*Q(1, 2**32) < Q(1, 2**26)
+    assert 81*Q(1, 2**32)+1476*Q(1, 2**13) < 1
+    cap = Q(1, 2**67)
+    assert 18**2*648 == 209952 and 648 < 26**2
+    assert 2*(9*11**2 + 18*11 + 9*11) <= 3000
+    assert 18*150 + 3000 <= 6000
+    assert 26*18 < 512*(1-26*6000*cap)
+    assert 24+6*27*484*8 < 2**20
+    assert Q(1, 512**2)-2**20*cap > Q(1, 2**19)
+    assert 24+2**20*cap < 25
+
+
+def check_schur():
+    # A pair of spin doublets at each of two sites. The first site is retained.
+    j = sp.Matrix([[0, 1], [-1, 0]])
+    C = sp.diag(j, -j, j, -j)
+    chirality = sp.diag(1, 1, -1, -1, 1, 1, -1, -1)
+    E = sp.eye(8)
+    source = sp.Matrix(2, 8, lambda i, k: int(k == 2+i) + (k+1)**i)
+    for rank in [1, 2]:
+        x = sp.Matrix([[1, -3], [2, 1], [3, 1], [4, -1]])[:, :rank]
+        sign = sp.eye(4)-2*x*(x.T*x).inv()*x.T
+        D = (E+chirality*sp.kronecker_product(sign, sp.eye(2)))/2
+        assert D.T*C == C*D and D+D.T == 2*D.T*D
+        assert 8-D.rank() == 2*(2-rank)
+        A = D[4:, 4:]
+        lift = sp.eye(4).col_join(-A.inv()*D[4:, :4])
+        eff = (D*lift)[:4, :]
+        assert D*lift == eff.col_join(sp.zeros(4))
+        assert 4-eff.rank() == 8-D.rank() and eff+eff.T == 2*eff.T*eff
+        g = chirality[:4, :4]
+        assert g*eff+eff*g == 2*eff*g*eff
+        skew = C*D
+        disc = skew[4:, 4:]
+        factor = exponential(disc)[15]
+        assert factor**2 == A.det() and factor/exponential(C[4:, 4:])[15] > 0
+        # Integrate all four discarded variables with two odd sources.
+        full = skew.row_join(-source.T).col_join(source.row_join(sp.zeros(2)))
+        actual = {(mask & 15) | ((mask >> 8) << 4): c
+                  for mask, c in exponential(full).items() if mask & 240 == 240}
+        J = source*lift
+        shift = source[:, 4:]*disc.inv()*source[:, 4:].T
+        reduced = (C[:4, :4]*eff).row_join(-J.T).col_join(J.row_join(shift))
+        assert actual == {mask: factor*c for mask, c in exponential(reduced).items()}
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so all assertions are checked.")
-    for check in [check_constants, check_color_and_plaquette, check_pairing, check_spin_and_index, check_sources]:
+    for check in [check_constants, check_color_and_plaquette, check_pairing,
+                  check_spin_and_index, check_sources, check_cell_paths, check_schur]:
         check()
         print(f"PASS {check.__name__}")

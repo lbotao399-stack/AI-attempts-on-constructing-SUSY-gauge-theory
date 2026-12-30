@@ -21,6 +21,13 @@ same two-link hops and positive Berezin exponent as the article.
    insertion through a zero mode and the change to a block variable.
 4. [Check the index](index-four.md). The explicit cap in this proof is
    stronger than the cap needed to define the overlap operator.
+5. [Integrate the discarded gluino](fluctuation.md) and
+   [bound the constrained gauge Hessian](gauge-fluctuation.md).
+   These are first-step Gaussian estimates for the actual block averages.
+
+For the continuum statement, [compare the two interaction tests](interaction.md).
+Step 22 uses a Euclidean time separation in the article and two
+Minkowski test functions in Lean.
 
 The [finite examples](check_finite.py) check factors and signs using exact
 arithmetic. Uniformity in volume is proved in the corresponding calculations.
