@@ -1,0 +1,10 @@
+'XuGap.ActualChosenSeedSector851.actualLargeProfileLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualChosenSeedSector851.actualSmallProfileUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualChosenSeedSector851.actualStrongMandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualChosenSeedSector851.actualChosenSeedCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualChosenSeedSector851.actualListedCountNativeSuperset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualChosenSeedSector851.actualSeedCountFromChosenProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

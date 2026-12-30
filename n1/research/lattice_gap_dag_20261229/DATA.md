@@ -47,5 +47,6 @@ This is the premise `rest` of `final_of_core`. So only the author of the fields 
 | `Energy.OddNames n` | the definition of `n`: the currents are odd polynomials | a definition; nothing to prove |
 | `Xi.PlusName n` | the definition of `n`: `φ` is the plus bilinear | a definition; nothing to prove |
 | `FieldNodes.AdjointIsReflection` | the definition of `E`: the adjoint is the time reflection of the lattice label | a definition; the leaf `ReflectionPositivity` is then about this adjoint |
+| conditions inside the data types (`Trajectory.β_run`, `CouplingFamily.rate`, `Renormalization.ren_bound`, `Formulas.W_hol`, `Moves`, ...) | the author of the lattices and the fields | **to be proved for these data; they are in no list of leaves.** Table: [`lattice_gap_open_20261230`](../lattice_gap_open_20261230/README.md#conditions-inside-the-data-types) |
 | `OneMap.Renorm` | the author of the fields | the symmetric map is **proved** to exist from the fields of each highest dimension (`exists_levels`: the ordered and the plain map together); the fields themselves and the levels `q_w` are part of the core |
 | `a, r, r̄, Q, Q̄` of `P.limit` | the leaves about the charges | free after `Named`; `ChargeScale`, `ChargeAction` say that the choice is the right one. With `Q = 0` the choices above hold and `ChargeAction` is false |

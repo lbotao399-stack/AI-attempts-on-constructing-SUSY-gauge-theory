@@ -1,0 +1,13 @@
+# Actual original U01 ordered Pfaffian equals normalized paired Pfaffian
+30 Dec. Exact original native source XuGap/ActualFiniteSU2OverlapU01.lean lines144–161 (archived original source SHA545fee8f..., same actual B1 Lean4.32 import). It defines orderedWord N k with full permutation sum divided by 2^r r! for r=(N-k)/2, and pfaffianOrdered N A = orderedWord N 0 A. For even N=2r>0, the exact factor is 2^r r!, and the modular iAt on all 2j,2j+1 never wraps. N=0 coefficient is 1, exactly empty Pfaffian.
+
+Use the literal slot-order bijection e:Fin r×Bool ≃ Fin(2r), e(i,false)=2i, e(i,true)=2i+1. Conjugation of permutations by e preserves sign (Mathlib Perm.sign_permCongr). Therefore
+ pfaffianOrdered (2r) A = Paper.pfaffian e A / (2^r r!)
+with exactly the same physical permutation order. Equivalently replace e in Paper by refl on paired coordinates and conjugate A by its exact submatrix reindexing.
+
+For native J=Paper.pairing e, every nonzero permutation summand of Paper.pfaffian e J must map each source pair to one target pair. Because it is a permutation, the induced map of r mode labels is itself a permutation, and each pair can either keep or reverse its Bool orientation. Conversely every such choice gives a unique actual permutation. Thus there are r!·2^r contributing assignments. The induced whole-pair permutation has even parity (each transposition exchanges two slots with two slots); each individual reversal changes both permutation sign and skew J factor, so every nonzero summand is +1. Consequently Paper.pfaffian e J=2^r r! exactly (including the empty case). No arbitrary basis phase or normalization involved. Hence
+ pfaffianOrdered (2r) A = Paper.pfaffian (refl (Fin r×Bool)) (A.submatrix e e) /
+                           Paper.pfaffian (refl (Fin r×Bool)) (Paper.pairing (refl (Fin r×Bool))).
+This binds native grouped d6a8a321 to the original source reading with no missing factorial. The original physical source prefactor p_m remains separate and occurs once as in Source(1). The transpose/order dictionary is fixed before grouping. For actual paired spectral diagonalization the mode columns and their sign-scaled weights yield A=Bᵀ weightedPair w B exactly; this is the original quaternionic antiunitary structure, not an independent reference law.
+
+Strict native exact U01 normalization proof is currently compiling (not yet PASS); strict d6a8a321 proves the complete grouped algebra with native Paper normalization. The equality here is a mathematical literal-definition proof, not a formal citation until the new replay succeeds.

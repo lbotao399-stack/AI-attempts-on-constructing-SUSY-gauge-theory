@@ -1,0 +1,7 @@
+# Strict finite U15 extensions
+
+Exact same Lean4.32.0 author toolchain commit8c9756b28d64dab099da31a4c09229a9e6a2ef35 and Mathlib cache, `--trust=0 -DwarningAsError=true -j1`.
+
+ActualPairPatchWindows432.lean SHA256 a7d63b040bd45d2bed16bea4e41b4203918cf31ea798f22bb1a1be1a2d0d54ec, 141 lines 6389B, session86001 EXIT0, exactly standard axioms [propext, Classical.choice, Quot.sound] for raw_patch_lower, raw_upper, actual_single_pair_two_patch_ratio, literal_windows_of_compensated_floor. This file supersedes ActualPairPatchRN432.lean rather than importing both (shared namespace). Fourth statement exactly the #2057 PairWindows quantifier/cancellation shape, with actual literal physical scalar functions vacuum and pairInt to substitute in native adapter. Real.exp common compensation cancels by strict positivity; no extra assumption and no arbitrary period changes.
+
+ActualPairGraph432.lean SHA256 b743d968278b2bb17be45105a60032ee5b9e6447427a9a91bcc37183dbf438ac,49 lines 2211B, session81088 EXIT0 two standard reports stationary_shifted_column_norm and stationary_plus_block_singular. Exact actual graph J=(1+C0)W_H: orthogonal displacement and original W_H isometry imply J lower norm, true F range gap on actual ran F and Pplus read yield actual square occupied plus B singular bound. This can replace the hSing argument in ActualPairTerminal432 source fields by literal graph data. Actual graph range, gap and paired determinant orientation remain earlier native inputs. No original4.19 replay or score.

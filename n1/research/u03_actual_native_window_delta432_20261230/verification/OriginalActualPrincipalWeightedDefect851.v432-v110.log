@@ -1,0 +1,9 @@
+'XuGap.ActualPrincipalWeightedDefect851.actualWindowWeightedRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPrincipalWeightedDefect851.actualWeightedDefectRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPrincipalWeightedDefect851.actualAllWindowWeightedDefectRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

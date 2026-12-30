@@ -1,0 +1,5 @@
+'XuGap.ActualResolventExponential851.actualOptimizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualResolventExponential851.actualSplitRatePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualResolventExponential851.actualResolventUniformExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

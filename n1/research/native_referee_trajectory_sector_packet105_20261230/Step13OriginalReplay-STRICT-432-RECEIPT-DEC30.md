@@ -1,0 +1,10 @@
+# Exact original simultaneous shooting source replay, Lean 4.32
+
+Original main4f09814db59708457bc4fed099cb21d7f19f01a0 path n1/research/mass_gap_u03_actual_overlap_fitted_trajectory_20261229/, original Trajectory physical source blob861e6c03a5bd8857304e336f339076d1115f7b58. Lean4.32.0 commit8c9756b28d64dab099da31a4c09229a9e6a2ef35, Mathlib81a5d257c8e410db227a6665ed08f64fea08e997 exact. Isolated u13-step13-native432, LEAN_PATH pinned mathlib package object directories and isolated directory, each command lean -j1 --trust=0 -DwarningAsError=true -o XuGap/NAME.olean XuGap/NAME.lean. Each completed exit0.
+
+- ActualU03FixedTrajectory948 source683423ab943a7b7133a8cb78e92049de7b84ef39d7f5217236bff5318fb0beb3 log071d94c2387841a614d20031adf4cbdf28761cfb2df66f8474155923b914a7f2 olean e7b1123aef6106df08b0b7d8dcfb98982300e6a19c34baf47b9e13c23d2ee7f0 (3 standard reports).
+- ActualU03Ray948 source e070cbffc13bd47331e85765dc28ebada8174de449bfc2c9d4b4bc1225036ff3 log b3d43089beefd108d41f9ca700a22816a69e332e664d9db24beadcb7f8b92bff olean f70cfa4280fcd6854d00dca630d3c7b1b756cea827ddf10e2d888e818f674169 (2 reports).
+- ActualU03CauchyLine948 source91f15cb1e629a22903947111bdd92459c7a1763b533f3b010f6a1758fe7844a3 log f19001080362cf0c6724b316de66a72c4240f56174bfd22621e71a65ff0a774e olean ed69ef74586dbf10e154d8aae3267c51f1c0a86831fdc5d1e305c1710b40e0bb (2 reports).
+- ActualU03TrajectoryResponse948 source5a45e634c82fcbe62fbd2bacd7114226d3630664f914c10fbb468e2b81da9c8b log d15ac27eda41b9f8ad9cde8fe6b451da99df17e4c6f584076935674a81d7ab6a olean58f093ce5c8370b6e4ddf805c3b49754eb2a27374786da84f8488b53c322c9da (3 reports).
+
+Archived exact source and logs under Step13OriginalReplay-NAME.lean and .log. Four original byte-preserved sources, 10 standard axiom reports. They supply native actual (4) closed box, unique fixed point, actual finer-only Cauchy ray, response and adjacent identity. They do not by themselves prove the author altered physical return, uniform actual analytic source suppliers, or all-admissible period mesh. Subsequent old packet replay did not finish and was stopped; not counted.

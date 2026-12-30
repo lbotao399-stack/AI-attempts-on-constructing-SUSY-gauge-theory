@@ -50,7 +50,6 @@ structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : Bound
   currentSpinHalf : ∀ G t, Theories P op n o G t → CurrentSpinHalf (withLimit P t)
   rSquareHalf : ∀ G t, Theories P op n o G t → RSquareHalf (withLimit P t)
   halfMultiplet : ∀ G t, Theories P op n o G t → Action.HalfMultiplet (withLimit P t)
-  squareNotClosed : ∀ G t, Theories P op n o G t → Ring.SquareNotClosed (withLimit P t)
   latticeCharge : ∀ G t, Theories P op n o G t → RingSplit.LatticeCharge (auxOf X t) ⟨opsOf op, G⟩ n
   -- 7. the small torus with 't Hooft flux
   twistedPair : Xi.TwistedPair X

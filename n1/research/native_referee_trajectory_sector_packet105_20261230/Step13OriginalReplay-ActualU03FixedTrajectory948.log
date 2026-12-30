@@ -1,0 +1,3 @@
+'XuGap.ActualU03FixedTrajectory948.phi_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03FixedTrajectory948.phi_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03FixedTrajectory948.fixed_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

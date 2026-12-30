@@ -1,0 +1,5 @@
+# Additional direct perturbed occupied range gap (no rank/inverse premise)
+
+Complement to reviewed actual stationary source16:23:36. At same original raw flat terminal patch let H0 true magnetic flat, F actual shifted stationary projection, and Pplus original plus projection. Complete physical path and graph bound gives operator difference δ. For any z∈ran F, Fz=z and ∥z−H0 z∥≤δ∥z∥. Since H0²=H0, the genuine flat gap g=c0/n holds on H0 z. The plus projection is a contraction. Therefore
+∥Pplus z∥ ≥ ∥Pplus H0 z∥−∥Pplus(z−H0 z)∥ ≥g∥H0 z∥−δ∥z∥ ≥[g(1−δ)−δ]∥z∥.
+For 0<g≤1 and δ≤g/4, bracket ≥g/2. This proves the range gap without needing surjectivity of F|ran H0 or any inverse. On the literal actual shifted W_H graph J=(1+C0)W_H, FJ=J and orthogonal C0 displacement gives ∥Jv∥≥∥v∥; hence actual square plus B=Pplus J lower g/2. Rank equality needed for the square basis still follows separately by two close-projection injections / original stationary graph rank. No actual hCoeff or charged patch inferred.

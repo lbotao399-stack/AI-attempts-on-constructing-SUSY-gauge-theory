@@ -1,0 +1,2 @@
+'Paper.real_charge_selfdual_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.real_charge_selfdual_hermitian_parts' depends on axioms: [propext, Classical.choice, Quot.sound]

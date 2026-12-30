@@ -1,0 +1,7 @@
+'Overlap.SeaMass.JoinedFree.sum_other_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.rooted_transport_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.measuredScale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.measured_exact_root_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.measured_one_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.measured_d_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.JoinedFree.original_joined_free_indices' depends on axioms: [propext, Classical.choice, Quot.sound]

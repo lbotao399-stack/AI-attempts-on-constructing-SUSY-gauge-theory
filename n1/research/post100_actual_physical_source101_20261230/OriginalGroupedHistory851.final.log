@@ -1,0 +1,7 @@
+'Overlap.SeaMass.GroupedCharge.half_index_in_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.sum_all_sectorSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.history_gauge_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.historyPairedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.original_history_grouped_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

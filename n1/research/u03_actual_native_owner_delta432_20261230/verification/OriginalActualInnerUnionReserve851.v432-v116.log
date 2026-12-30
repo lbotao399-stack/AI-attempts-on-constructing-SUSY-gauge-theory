@@ -1,0 +1,4 @@
+'XuGap.ActualInnerUnionReserve851.actualInnerUnionMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerUnionReserve851.actualInnerMaskSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerUnionReserve851.actualInnerRawPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualInnerUnionReserve851.actualFullInnerRawReserve' depends on axioms: [propext, Classical.choice, Quot.sound]

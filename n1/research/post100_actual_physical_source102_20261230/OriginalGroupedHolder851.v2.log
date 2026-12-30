@@ -1,0 +1,6 @@
+'Overlap.SeaMass.GroupedCharge.integrable_sqrt_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.integral_sqrt_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.integrable_four_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.integral_four_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.normalized_root4_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.sector_holder_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]

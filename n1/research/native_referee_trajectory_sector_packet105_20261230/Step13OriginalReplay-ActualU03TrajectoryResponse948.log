@@ -1,0 +1,3 @@
+'XuGap.ActualU03TrajectoryResponse948.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TrajectoryResponse948.actual_fit_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03TrajectoryResponse948.actual_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
