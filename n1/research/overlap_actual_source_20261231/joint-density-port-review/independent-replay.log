@@ -1,0 +1,23 @@
+===== FourierCoefficients =====
+FourierCoefficients EXIT0
+===== TorusReconstruction =====
+TorusReconstruction EXIT0
+===== FlatFourierDensity =====
+'Step17Prep.JointDensity.Port.modeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.mode_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.partial_error_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.partialModes_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlatFourierDensity EXIT0
+===== PhysicalDensity =====
+'Step17Prep.JointDensity.Port.scaledFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.mode_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.scaled_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.compact_product_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.zero_product_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.productDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalDensity EXIT0
+===== DensityConsumers =====
+'Step17Prep.JointDensity.Port.hierarchyTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.jointPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.Port.corrected_jointPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+DensityConsumers EXIT0

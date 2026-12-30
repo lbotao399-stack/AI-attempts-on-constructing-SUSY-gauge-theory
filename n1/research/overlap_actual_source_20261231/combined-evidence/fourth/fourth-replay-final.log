@@ -1,0 +1,66 @@
+/tmp/step17-source-combined/logs distinct 135 overlap with earlier 0
+/tmp/step17-supplement-combined/logs distinct 235 overlap with earlier 0
+/tmp/step17-third-combined/logs distinct 247 overlap with earlier 0
+ActualForwardRaw.log 6
+ActualHeatHalfWord432.log 8
+ActualLinkedQuaternionic.log 10
+ActualLinkedWardMatrix.log 9
+ActualOccupiedIntegral.log 16
+ActualU2ActualParticleHoleWick.log 2
+ActualU2BerezinAnnihilation.log 5
+ActualU2ExteriorBerezin.log 0
+ActualU2ExteriorCAR.log 6
+ActualU2ExteriorDerivation.log 3
+ActualU2ExteriorGaussianExpansion.log 0
+ActualU2FieldColumn.log 6
+ActualU2FieldExteriorRepresentation.log 6
+ActualU2GaussianDifferential.log 5
+ActualU2GaussianExpWard.log 6
+ActualU2GaussianIntegralRead.log 1
+ActualU2GaussianProductRead.log 0
+ActualU2GaussianWardUniqueness.log 3
+ActualU2LinearParticleHole.log 8
+ActualU2OccupiedFunctionalWard.log 2
+ActualU2OccupiedWardOperators.log 7
+ActualU2OccupiedWedgeAnnihilation.log 5
+ActualU2PairParticleHole.log 10
+ActualU2PairVacuumProduct.log 6
+ActualU2PairWardTransfer.log 6
+ActualU2PairedTopRecursion.log 3
+ActualU2PhysicalTopFunctional.log 8
+ActualU2QuaternionicBasis.log 2
+ActualU2ReferenceBra.log 4
+ActualU2TopPairFactorRead.log 4
+ActualU2TopReferenceVacuum.log 5
+ActualU2TopVacuumWord.log 4
+ActualU2WickNormalOrdering.log 2
+AuditJointRealization.log 116
+BlockFubini.log 3
+BoxKernel.log 5
+Combined.log 0
+CommonBox.log 3
+CompactBounds.log 2
+CompactRealization.log 4
+CorrectedConsumer.log 1
+FullCorrectionReceiver.log 4
+HierarchyRealization.log 5
+MidpointComplexGram432.log 4
+MidpointCrossing432.log 9
+MidpointEndcapReceiver432.log 3
+MidpointFlow432.log 4
+NativeAdjoint432.log 4
+NativeCAR432.log 81
+NativeCenteredPair.log 6
+NativeEndcaps432.log 18
+NativeFlow432.log 63
+NativeHalfWordBinding432.log 9
+NativeLinkedRaw.log 4
+NativeLinkedWedge.log 3
+NativeOccupiedCoefficient.log 6
+NativePairIndex.log 4
+NativeTopOrientation.log 2
+PhysicalLocal.log 5
+PhysicalMultilinear.log 4
+ProductAgreement.log 4
+/tmp/step17-fourth-combined/logs distinct 504 overlap with earlier 0
+Union across four combined replays 1121

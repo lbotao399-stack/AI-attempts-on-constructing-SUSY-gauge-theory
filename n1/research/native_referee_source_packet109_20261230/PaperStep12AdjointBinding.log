@@ -1,0 +1,2 @@
+'Paper.Step12AdjointBinding.actual_adjoint_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12AdjointBinding.actual_metric_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

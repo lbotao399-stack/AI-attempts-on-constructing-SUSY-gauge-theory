@@ -1,0 +1,3 @@
+'OriginalActualGroundFullTurn851.oddTurnMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualGroundFullTurn851.evenTurnMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualGroundFullTurn851.evenTurnRead' depends on axioms: [propext, Classical.choice, Quot.sound]

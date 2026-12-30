@@ -1,0 +1,6 @@
+centered representative/uniqueness 1224 signed moves 29700 unit seam 300 hop sign identities 4900
+joint sampled-profile sign checks 105624 wrap two-zero checks 22932 coincident tuples 2678
+four-dimensional monotone paths 131782 intermediate steps 594480
+exact floor checks 244 fixed/growing margin checks 72
+KILLED wrong representative endpoint, closed support relaxation, omitted AP hop sign, dropped floor margin, truncation-toward-zero
+PASS exact finite geometry/sign evidence only

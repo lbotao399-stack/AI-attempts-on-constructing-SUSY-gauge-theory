@@ -1,0 +1,50 @@
+--- historical-slices
++++ compiled-port
+@@ -5,6 +5,7 @@
+ proof. The archived proof slices are from the original 4.19 project at
+ main 79291abed; see PORT_SCOPE.md. No old Ward or Fock machinery is imported
+ or claimed ported. -/
++set_option linter.unnecessarySeqFocus false
+ namespace Step17Source.Occupied.Flat
+ noncomputable section
+ open scoped Matrix BigOperators
+@@ -61,6 +62,7 @@
+     berezin N (ExteriorAlgebra.ιMulti ℂ N f)=Matrix.det f := by
+   rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+   simp [berezinGrades]
++  rfl
+ theorem berezin_other_degree (N d:ℕ) (h:d≠N) (f:Fin d→Fin N→ℂ) :
+     berezin N (ExteriorAlgebra.ιMulti ℂ d f)=0 := by
+   rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+@@ -81,11 +83,11 @@
+     ext i j
+     simp [Pi.single_apply,Matrix.submatrix_apply,Matrix.one_apply,eq_comm]
+   rw [hh,Matrix.det_permute,Matrix.det_one]
+-  simp [Units.smul_def,zsmul_eq_mul]
++  simp
+ theorem berezin_basis_noninjective (N:ℕ) (f:Fin N→Fin N) (h:¬Function.Injective f) :
+     berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single (f j) (1:ℂ)))=0 := by
+   rw [Function.Injective] at h
+-  push_neg at h
++  push Not at h
+   obtain ⟨i,j,hij,hne⟩:=h
+   rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+   exact AlternatingMap.map_eq_zero_of_eq _ _ (by rw [hij]) hne
+@@ -158,7 +160,7 @@
+   simp only [List.map_ofFn]
+   congr 1
+   funext j
+-  simp only [List.ofFn_succ,List.ofFn_zero,List.prod_cons,List.prod_nil,mul_one]
++  simp only [List.ofFn_succ,List.ofFn_zero]
+   simp only [Function.comp_apply,List.prod_cons,List.prod_nil,mul_one]
+   have h0 : choicePair g ⟨j.val*2,by have:=j.isLt; omega⟩=(g j).1 := by
+     rw [show (⟨j.val*2,by have:=j.isLt; omega⟩:Fin (r*2))=finProdFinEquiv (j,0) from by
+@@ -270,7 +272,7 @@
+       berezin N (ExteriorAlgebra.ιMulti ℂ k f*ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair g j)))=0 := by
+     intro g
+     rw [←exterior_concat,berezin_other_degree _ _ h]
+-  simp [mul_smul_comm,map_smul,hz]
++  simp [map_smul,hz]
+ theorem gaussian_read_valid (k r m:ℕ) (hr:r≤m) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+     (f:Fin k→Vec (k+r*2)):
+     gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord (k+r*2) k A f := by

@@ -7,7 +7,7 @@ given. All other modules (LatticeGap, LatticeDag, the packages with the proofs o
 `--trust=0`. Then the script checks that the conclusion of both theorems is `LatticeGap.Final`, that the open leaves are those of `open.txt`,
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
 At gluino mass 0 the leaves must be the same without `MassComparisonO`, with the clause `zero` of `Contact` in place of `Contact`.
-`Weaker.lean` compares its two theorems with these two when it is compiled: they differ only in `WeakEstimates` in place of `FamilyEstimates`, with the same number of fields.
+`Weaker.lean` compares its two theorems with these two when it is compiled: they differ only in `WeakEstimates` in place of `ScalarEstimates`, with the same number of fields.
 `Scalar.lean` does the same for its two theorems: they differ only in `AveragedRenorm` in place of `Renorm`. The conditions are listed for these two.
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile

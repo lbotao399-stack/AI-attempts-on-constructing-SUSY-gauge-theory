@@ -1,0 +1,29 @@
+{
+  "lean": "4.32.0",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "module_audits": {
+    "donor/OriginalOffcapInheritedThreeListPair948.lean": 7,
+    "donor/OriginalActualRectangularThreeListContraction948.lean": 8,
+    "donor/OriginalActualThreeListArgumentMatrices948.lean": 10,
+    "donor/OriginalActualWickOrderedRecords851.lean": 11,
+    "donor/OriginalActualWickRecordCoverage851.lean": 8,
+    "ActualMarkedProducts.lean": 21,
+    "ActualMarkedCorrelation.lean": 8,
+    "ActualMarkedRawRoster.lean": 9
+  },
+  "total_audits": 82,
+  "new_audits": 38,
+  "donor_audits": 44,
+  "unique_audits": 82,
+  "standard_only": true,
+  "exit": 0,
+  "symbolic_checks": 443,
+  "mutations": {
+    "same_site_scalar_residual": -12,
+    "missing_contact_residual": 6,
+    "wrong_sign_contact_residual": 12
+  }
+}

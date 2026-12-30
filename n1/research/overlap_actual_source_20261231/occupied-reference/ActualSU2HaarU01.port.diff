@@ -1,0 +1,21 @@
+--- historical
++++ pinned432
+@@ -45,7 +45,7 @@
+ theorem unitary_entry_norm (u : U2) (i j : Fin 2) : ‖u.val i j‖ ≤ 1 := by
+   have h := congrArg (fun A : Mat2 => (A j j).re) u.property.1
+   change ((u.valᴴ*u.val) j j).re=((1:Mat2) j j).re at h
+-  simp [Matrix.mul_apply,Fin.sum_univ_two,Matrix.one_apply,Complex.add_re,Complex.mul_re,Complex.conj_re,Complex.conj_im] at h
++  simp [Matrix.mul_apply,Fin.sum_univ_two,Complex.add_re,Complex.mul_re,Complex.conj_re,Complex.conj_im] at h
+   have h0 : ‖u.val 0 j‖^2 = (u.val 0 j).re^2 + (u.val 0 j).im^2 := by
+     rw [Complex.sq_norm,Complex.normSq_apply]
+     ring
+@@ -58,8 +58,7 @@
+   let s : Set Mat2 := Set.pi univ (fun _ => Set.pi univ (fun _ => Metric.closedBall (0:ℂ) 1))
+   have hs : IsCompact s := isCompact_univ_pi fun _ => isCompact_univ_pi fun _ => isCompact_closedBall 0 1
+   apply hs.of_isClosed_subset unitary_closed
+-  intro u hu
+-  intro i hi j hj
++  intro u hu i hi j hj
+   simpa [Metric.mem_closedBall,dist_zero_right] using unitary_entry_norm ⟨u,hu⟩ i j
+ instance : CompactSpace U2 := isCompact_iff_compactSpace.mp unitary_compact
+ 

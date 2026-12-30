@@ -1,0 +1,3 @@
+'Paper.Step13PolynomialDelay.literal_correction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13PolynomialDelay.explicit_poly_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13PolynomialDelay.actual_poly_radius_increment' depends on axioms: [propext, Classical.choice, Quot.sound]

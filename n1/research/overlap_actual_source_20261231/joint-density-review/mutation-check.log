@@ -1,0 +1,3 @@
+PASS exact finite algebra: 1512 split weights/signs, 48 exponent+correction independent ordered partitions, 288 rank bounds, 2160 profile-linear identities
+PASS exact finite analogues only: 5180 cropped cells, 80 product span bindings, 80 Gram coefficient identities
+PASS 10 explicit mutation discriminators: unsigned odd shuffle, deduplicate equal positional masks, omit factorial, drop exp vacuum unit, normalize corrected vacuum without Z, complex-linear instead of conjugate-linear left Gram, wrong arity or lost label in product binding, include t=u boundary in support crop, reuse first projection for other slot, vary grade based on profile

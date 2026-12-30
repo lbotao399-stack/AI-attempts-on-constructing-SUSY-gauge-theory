@@ -1,0 +1,181 @@
+{
+  "count": 22,
+  "reports": [
+    {
+      "decl": "Step17Source.Occupied.NativePair.chosenFrames_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockVacuumRead_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockPairRead_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockBilinearRead_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.weighted_fock_vacuum_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.weighted_fock_bilinear_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockVacuumIntegral_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockBilinearIntegral_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fockVacuumIntegral_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.literal_occupied_bilinear_normalized",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.target_constant_integrable",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.target_vacuum_phase",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.target_bilinear_phase",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fock_vacuum_integrable",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.fock_bilinear_integrable",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.actual_finite_occupied_bilinear",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.exterior_move_right",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.reversalPhase_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.reversalPhase_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.exterior_reverse_phase",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.original_raw_forward_matrix_element",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.physical_raw_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

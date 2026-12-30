@@ -1,0 +1,2 @@
+'OriginalActualSpectralDetector851.finiteDetectorKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualSpectralDetector851.finiteDetectorDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,7 +4,7 @@ import LatticeDag.Split.Root
 # The open leaves
 
 Every leaf without a proof is one field here, and nothing else is. The groups are those of `CORE.md` in the DAG package. If a leaf is proved: remove its field, and put its theorem into `Final.lean`.
-The eight leaves about the family of couplings (group 4a) are the fields of `LatticeDag.Energy.FamilyEstimates`; the other ones are the fields of `OpenLeaves`.
+The eight leaves about the family of couplings (group 4a) are the fields of `Recon.ScalarEstimates`; the other ones are the fields of `OpenLeaves`.
 `CommonLeaves` are those that both root theorems use. `OpenLeaves` adds two for a programme with any allowed gluino mass, `MasslessLeaves` adds one for gluino mass 0.
 -/
 
@@ -36,7 +36,7 @@ structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : Bound
   fieldEquations : ∀ G, Words P op o G → FieldNodes.FieldEquations P ⟨opsOf op, G⟩
   wordRotation : Energy.Choice P.tr → Energy.BoxFlux P n → WordRotationO P o.R (opsOf op)
   rotationsOnLabels : ∀ G, Words P op o G → Energy.Choice P.tr → Energy.BoxFlux P n → RotationsOnLabels ⟨opsOf op, G⟩
-  -- 4b. the supercurrent (4a, the vacuum energy: `Energy.FamilyEstimates`)
+  -- 4b. the supercurrent (4a, the vacuum energy: `Recon.ScalarEstimates`)
   fluxFormula : Energy.FluxFormulaHalf D n
   -- 5. short distances
   freeLimitLevel : ∀ G, Words P op o G → FieldNodes.FreeLimitLevel P ⟨opsOf op, G⟩

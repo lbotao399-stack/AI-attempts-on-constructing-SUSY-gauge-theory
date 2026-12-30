@@ -1,0 +1,29 @@
+=== ActualBilinearBasis ===
+'Step17Source.Bilinear.originalCharge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phaseMap_gluino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phase_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.berezin_phaseMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phaseMap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phaseMap_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phaseMap_centeredBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.latticeIntegral_phaseMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.latticeVacuum_phaseMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.expectation_phaseMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualBilinearCorrelation ===
+'Step17Source.Bilinear.phaseMap_renormalizedBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.phaseMap_bilinearWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.latticeCorrelation_bilinear_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.bilinear_comparison_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPairContact ===
+<workspace>/issue1655-review/step17-source-prep/bilinear/ActualPairContact.lean:91:13: warning: This simp argument is unused:
+  Nat.mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [N̵a̵t̵.̵m̵u̵l̵_̵o̵n̵e̵,̵ ̵List.ofFn_succ, List.ofFn_zero, List.prod_cons, List.prod_nil, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Bilinear.original_contact_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.originalCenteredBilinear_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.pairContact_distinct_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.pairSourceRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Bilinear.actual_bilinear_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,38 @@
+--- donor-original/OriginalActualWickOrderedRecords851.lean.txt	2026-12-30 09:46:31.888530956 -0800
++++ donor/OriginalActualWickOrderedRecords851.lean	2026-12-30 09:47:01.840221399 -0800
+@@ -1,6 +1,8 @@
++import Mathlib.Analysis.Complex.Basic
+ import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
+ import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+-import Mathlib.Tactic
++import Mathlib.Tactic.Ring
++import Mathlib.Tactic.Abel
+ 
+ /-! Literal original rectangular (7), Regions §2, fixed-mark third
+ list Wick records. Every ordered open occurrence and contracted pair
+--- donor-original/OriginalActualWickRecordCoverage851.lean.txt	2026-12-30 09:46:31.896530887 -0800
++++ donor/OriginalActualWickRecordCoverage851.lean	2026-12-30 09:46:31.933532509 -0800
+@@ -1,5 +1,6 @@
+ import OriginalActualWickOrderedRecords851
+-import Mathlib.Tactic
++import Mathlib.Tactic.Ring
++import Mathlib.Tactic.Abel
+ 
+ /-! Every actual ordered Wick record contains each original
+ occurrence exactly once as an open or one of the two paired
+--- donor-original/OriginalOffcapInheritedThreeListPair948.lean.txt	2026-12-30 09:46:31.872531093 -0800
++++ donor/OriginalOffcapInheritedThreeListPair948.lean	2026-12-30 09:46:31.933644894 -0800
+@@ -1,6 +1,12 @@
+ import Mathlib.Analysis.Complex.Basic
+ import Mathlib.Data.Matrix.Basic
+-import Mathlib.Tactic
++import Mathlib.Analysis.Real.Sqrt
++import Mathlib.Tactic.LinearCombination
++import Mathlib.Tactic.Linarith
++import Mathlib.Tactic.Ring
++import Mathlib.Tactic.NormNum
++import Mathlib.Tactic.FieldSimp
++import Mathlib.Tactic.Abel
+ 
+ set_option maxRecDepth 8000
+ set_option maxHeartbeats 400000

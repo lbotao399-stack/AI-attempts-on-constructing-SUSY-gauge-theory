@@ -1,0 +1,1235 @@
+--- /dev/null
++++ src/NativeCenteredPair.lean
+@@ -0,0 +1,128 @@
++import NativeOccupiedCoefficient
++
++/-! Degree-two physical centered pair in the same actual occupied ket and
++same reference bra. The local contact is the original reversed charge;
++using the historical Wick identity, its subtraction cancels exactly,
++leaving the actual ordered X row with i². -/
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open Matrix Complex
++open scoped Matrix BigOperators
++open XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2PairParticleHole XuGap.ActualU2LinearParticleHole
++open XuGap.ActualU2FieldExteriorRepresentation XuGap.ActualU2FieldColumn
++open XuGap.ActualU2ActualParticleHoleWick XuGap.ActualU2PhysicalTopFunctional
++open XuGap.ActualU2PairedTopRecursion XuGap.ActualU2QuaternionicBasis
++open XuGap.ActualU2TopReferenceVacuum XuGap.ActualU2ReferenceBra
++open Step17Source.Occupied.Native Step17Source.Occupied.Reindex
++open Step17Source.Occupied.Orientation
++open Step17Source.Bilinear
++open CliffordAlgebra
++variable (N : ℕ+)
++
++/-- Exact physical contact in the historical paired row convention.
++C_o^{-1}(p,q)=C_o(q,p), and the local coefficient is the original one
++used in the actual centered target polynomial. -/
++theorem native_contact_pair (i j : PairSlot (pairCount N.val)) :
++    contactB (nativePlus N.val) (basisVec i) (basisVec j) =
++      (charge : Op N.val) (pairToSlot N.val j) (pairToSlot N.val i) := by
++  rw [charge_eq N,Matrix.neg_apply,Matrix.mul_apply,
++    Finset.sum_eq_single (pairToSlot N.val i)]
++  · rw [native_pair_chir_diagonal,native_pairJ_entry N,contactB_basis_proj,
++      LinearMap.smul_apply,LinearMap.proj_apply]
++    rcases i with ⟨a,b⟩
++    rcases j with ⟨d,e⟩
++    by_cases h:a=d
++    · subst d
++      fin_cases b <;> fin_cases e <;> simp [basisVec,pairMatrix,partner,pairSign]
++    · simp [basisVec,pairMatrix,partner,pairSign,h,Ne.symm h]
++  · intro z _ hz
++    rw [chir_offdiag N _ _ hz,mul_zero]
++  · simp
++
++def targetPairIndex (p : Paper.Component N) : PairSlot (pairCount N.val) :=
++  (pairToSlot N.val).symm ((slotEquiv N (targetCut N)).symm p)
++
++theorem pairRows_eq (p q : Paper.Component N) :
++    pairedRows N (linkedPairRows N p q) =
++      ![basisVec (targetPairIndex N p),basisVec (targetPairIndex N q)] := by
++  funext k i
++  fin_cases k
++  · change (Pi.single ((slotEquiv N (targetCut N)).symm p) (1:ℂ) : SourceSlot N→ℂ) (pairToSlot N.val i) =
++      (Pi.single (targetPairIndex N p) (1:ℂ) : PVec (pairCount N.val)) i
++    simp only [Pi.single_apply]
++    congr 1
++    apply propext
++    exact ⟨fun e=>by unfold targetPairIndex; rw [←e,Equiv.symm_apply_apply],
++      fun e=>by rw [e]; unfold targetPairIndex; rw [Equiv.apply_symm_apply]⟩
++  · change (Pi.single ((slotEquiv N (targetCut N)).symm q) (1:ℂ) : SourceSlot N→ℂ) (pairToSlot N.val i) =
++      (Pi.single (targetPairIndex N q) (1:ℂ) : PVec (pairCount N.val)) i
++    simp only [Pi.single_apply]
++    congr 1
++    apply propext
++    exact ⟨fun e=>by unfold targetPairIndex; rw [←e,Equiv.symm_apply_apply],
++      fun e=>by rw [e]; unfold targetPairIndex; rw [Equiv.apply_symm_apply]⟩
++
++theorem pairContact_eq (p q : Paper.Component N) :
++    pairContact p q =
++      contactB (nativePlus N.val) (basisVec (targetPairIndex N p)) (basisVec (targetPairIndex N q)) := by
++  rw [native_contact_pair N]
++  simpa only [targetPairIndex,Equiv.apply_symm_apply] using contact_reindex N p q
++
++theorem iMulti_pair (v w : PVec (pairCount N.val)) :
++    ExteriorAlgebra.ιMulti ℂ 2 ![v,w] =
++      ExteriorAlgebra.ι ℂ v * ExteriorAlgebra.ι ℂ w := by
++  simp [ExteriorAlgebra.ιMulti_apply]
++
++/-- Exact two-slot normal ordering on any ket, before integrating any gauge
++law. Two physical raw fields read X in reverse order minus B times vacuum. -/
++theorem raw_pair_normal_order {p K : ℕ} (plus : Fin p→Bool)
++    (e : Fin K ≃ PlusSlot plus) (ψ : PFock p) (v w : PVec p) :
++    pairedReferenceBra plus e (fieldExterior plus
++      (reverse (ExteriorAlgebra.ι ℂ v * ExteriorAlgebra.ι ℂ w)) ψ) =
++      pairedReferenceBra plus e (xLinear plus w (xLinear plus v ψ)) -
++      contactB plus v w * pairedReferenceBra plus e ψ := by
++  rw [actual_pair_wick_all_degrees,changeForm_ι_mul_ι]
++  simp only [map_sub,reverse.map_mul,reverse_ι,map_mul,Module.End.mul_apply,
++    reverse.commutes,(xExterior plus).commutes,xExterior_generator,
++    LinearMap.sub_apply]
++  congr 1
++  simp [Algebra.algebraMap_eq_smul_one]
++
++/-- The physical centered X pair has the original ordered p,q convention.
++The reversed algebraic read contributes i² = −1 by the exact CAR. -/
++theorem centered_pair_order_phase {p K : ℕ} (plus : Fin p→Bool)
++    (e : Fin K ≃ PlusSlot plus) (ψ : PFock p) (v w : PVec p) :
++    pairedReferenceBra plus e (xLinear plus w (xLinear plus v ψ)) =
++      Complex.I^2 * pairedReferenceBra plus e (xLinear plus v (xLinear plus w ψ)) := by
++  have h:=congrArg (fun a:PEnd p=>a ψ) (xx_linear_anti plus v w)
++  change xLinear plus v (xLinear plus w ψ)+xLinear plus w (xLinear plus v ψ)=0 at h
++  rw [eq_neg_of_add_eq_zero_right h,map_neg,Complex.I_sq,neg_one_mul]
++
++/-- Actual local centered pair is the original physical X-insertion
++matrix element, with exact i² sign and SAME gauge-independent reference
++and paired occupied ket as the vacuum. All occupied ranks, any p,q,
++including repeated slots, no D inverse and no sectorwise division. -/
++theorem original_centered_pair_matrix_element (hEven : Even N.val)
++    (β : ℝ) {c : Paper.SU2 → ℝ} (hc : Paper.IsCutoff c)
++    (U : Paper.GaugeField (N*2)) (hw : Paper.wilsonWeight β c U ≠ 0)
++    (L : List (Euc N×Euc N)) (hL : GoodPairs (antiunitary N) (occupiedRange N U) L)
++    (p q : Paper.Component N) :
++    linkedCenteredPairRead N U p q =
++      Complex.I^2 * pairedReferenceBra (nativePlus N.val)
++        (pairedPlusEquiv (nativePlus N.val) (nativePlusEquiv N.val))
++        (xLinear (nativePlus N.val) (basisVec (targetPairIndex N p))
++          (xLinear (nativePlus N.val) (basisVec (targetPairIndex N q)) (pairWedge (pairedColumns N L)))) := by
++  unfold linkedCenteredPairRead linkedRead linkedVacuumRead
++  rw [original_raw_matrix_element N hEven β hc U hw L hL,
++    original_vacuum_matrix_element N hEven β hc U hw L hL,pairRows_eq,iMulti_pair,
++    raw_pair_normal_order,pairContact_eq,sub_add_cancel,centered_pair_order_phase]
++
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.native_contact_pair
++#print axioms Step17Source.Occupied.NativePair.pairRows_eq
++#print axioms Step17Source.Occupied.NativePair.pairContact_eq
++#print axioms Step17Source.Occupied.NativePair.raw_pair_normal_order
++#print axioms Step17Source.Occupied.NativePair.centered_pair_order_phase
++#print axioms Step17Source.Occupied.NativePair.original_centered_pair_matrix_element
+--- /dev/null
++++ src/NativeLinkedRaw.lean
+@@ -0,0 +1,131 @@
++import NativeLinkedWedge
++import NativeTopOrientation
++import XuGap.ActualU2PairWardTransfer
++
++/-! Historical all-rank native occupied raw functional, attached to the
++actual owner's already checked linked source, Ward matrix and paired
++basis. The common top coefficient fixes the scale without a D inverse. -/
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open scoped Matrix BigOperators
++open Matrix XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2ExteriorBerezin XuGap.ActualU2BerezinAnnihilation
++open XuGap.ActualU2PairParticleHole XuGap.ActualU2PhysicalTopFunctional
++open XuGap.ActualU2LinearParticleHole XuGap.ActualU2FieldExteriorRepresentation
++open XuGap.ActualU2OccupiedWardOperators XuGap.ActualU2ExteriorCAR
++open XuGap.ActualU2PairedTopRecursion XuGap.ActualU2OccupiedWedgeAnnihilation
++open XuGap.ActualU2PairWardTransfer XuGap.ActualU2TopReferenceVacuum
++open XuGap.ActualU2GaussianExpWard XuGap.ActualU2QuaternionicBasis
++open Step17Source.Occupied.Native Step17Source.Occupied.Reindex
++variable (N : ℕ+)
++
++theorem pair_native_complement (P:Op N.val) (v:PVec (pairCount N.val)):
++    pairNative P v+pairNative (1-P) v=v := by
++  rw [pairNative_sub,pairNative_one,LinearMap.sub_apply,LinearMap.id_apply]
++  abel
++
++theorem native_pair_y_field (β : ℝ) {c : Paper.SU2 → ℝ} (hc : Paper.IsCutoff c)
++    (U : Paper.GaugeField (N*2)) (hw : Paper.wilsonWeight β c U ≠ 0)
++    (L:List (Euc N×Euc N)) (hL:GoodPairs (antiunitary N) (occupiedRange N U) L):
++    ∀ v,yDual (nativePlus N.val) (dualOf v) (pairWedge (pairedColumns N L))=
++      fieldLinear (nativePlus N.val) (pairNative (charge*overlap (linkedConfig N U)) v) (pairWedge (pairedColumns N L)) := by
++  let P:=occupiedLinked N U
++  let Q:Op N.val:=1-P
++  let A:Op N.val:=charge*overlap (linkedConfig N U)
++  have hm1:P.map star*A=P.map star*((-J N)*chirPlus N) := by
++    calc
++      _ = -J N*P*chirPlus N := (actual_A_projection_identities N β hc U hw).1
++      _ = P.map star*((-J N)*chirPlus N) := by
++        simp only [neg_mul,mul_neg,←mul_assoc]
++        rw [occupied_bar_intertwine N β hc U hw]
++  have hm2:Q*((-J N)*A)=Q*chirMinus N := by
++    rw [←mul_assoc,mul_neg,←neg_mul]
++    exact (actual_A_projection_identities N β hc U hw).2
++  have h1:∀ v,pairNative (P.map star) (pairNative A v)=
++      pairNative (P.map star) (-(pairJ (plusProjection (nativePlus N.val) v))) := by
++    intro v
++    have hh:=congrArg (fun M:Op N.val=>pairNative M v) hm1
++    simpa only [pairNative_mul,LinearMap.comp_apply,pairNative_neg,LinearMap.neg_apply,pairNative_J,pairNative_plus] using hh
++  have h2:∀v,pairNative Q (-(pairJ (pairNative A v)))=pairNative Q (minusProjection (nativePlus N.val) v) := by
++    intro v
++    have hh:=congrArg (fun M:Op N.val=>pairNative M v) hm2
++    simpa only [pairNative_mul,LinearMap.comp_apply,pairNative_neg,LinearMap.neg_apply,pairNative_J,pairNative_minus] using hh
++  have hQ: (Q.map star)=1-P.map star := by
++    unfold Q
++    ext i j
++    simp [Matrix.map_apply,Matrix.sub_apply,Matrix.one_apply]
++  apply occupied_y_field (nativePlus N.val) (pairNative P) (pairNative (P.map star)) (pairNative Q) (pairNative (Q.map star))
++  · exact pair_native_creation N U L hL
++  · exact pair_native_annihilation N U ((Paper.wilsonFamily N β hc).regular U hw) L hL
++  · exact pair_native_complement N P
++  · intro v
++    rw [hQ]
++    exact pair_native_complement N _ v
++  · exact h1
++  · exact h2
++
++def nativeFlatOrder : Fin (pairCount N.val*2) ≃ Slot N.val :=
++  (finProdFinEquiv (m:=pairCount N.val) (n:=2)).symm.trans (pairToSlot N.val)
++
++def nativeFlatMatrix (A:Op N.val):Matrix (Fin (pairCount N.val*2)) (Fin (pairCount N.val*2)) ℂ :=
++  Matrix.reindex (nativeFlatOrder N).symm (nativeFlatOrder N).symm A
++
++theorem nativeFlatMatrix_skew (A:Op N.val) (h:Aᵀ= -A):
++    (nativeFlatMatrix N A)ᵀ= -nativeFlatMatrix N A := by
++  ext i j
++  change A (nativeFlatOrder N j) (nativeFlatOrder N i)= -A (nativeFlatOrder N i) (nativeFlatOrder N j)
++  exact congrArg (fun B:Op N.val=>B (nativeFlatOrder N i) (nativeFlatOrder N j)) h
++
++theorem native_flat_to_pair (A:Op N.val) (v:Fin (pairCount N.val*2)→ℂ):
++    flattenToPair (pairCount N.val) (nativeFlatMatrix N A *ᵥ v)=pairNative A (flattenToPair (pairCount N.val) v) := by
++  funext i
++  rw [pairNative_apply]
++  change (∑ j:Fin (pairCount N.val*2),nativeFlatMatrix N A (finProdFinEquiv i) j*v j)=
++    ∑ j:PairSlot (pairCount N.val),A (pairToSlot N.val i) (pairToSlot N.val j)*v (finProdFinEquiv j)
++  apply (Fintype.sum_equiv (finProdFinEquiv (m:=pairCount N.val) (n:=2)) _ _ ?_).symm
++  intro j
++  change A (pairToSlot N.val i) (pairToSlot N.val j)*v (finProdFinEquiv j)=
++    A (nativeFlatOrder N (finProdFinEquiv i)) (nativeFlatOrder N (finProdFinEquiv j))*v (finProdFinEquiv j)
++  simp [nativeFlatOrder]
++
++theorem actual_linked_skew (U : Paper.GaugeField (N*2)) (h : Paper.Regular (Paper.fermionLinks U)) :
++    ((charge:Op N.val)*overlap (linkedConfig N U))ᵀ =
++      -((charge:Op N.val)*overlap (linkedConfig N U)) := by
++  have he : (charge:Op N.val)*overlap (linkedConfig N U) =
++      majoranaMatrix (linkedConfig N U) masslessTuning := by rw [majoranaMatrix,massive_zero]
++  rw [he]
++  apply (reindexOp N (targetCut N)).injective
++  rw [reindex_transpose,map_neg,linked_kernel_equal N U h]
++  rw [Step17Source.Bilinear.originalKernel_eq,Matrix.transpose_neg,Matrix.transpose_mul,
++    Paper.spin_transpose,Paper.charge_skew,Paper.spin_neg,mul_neg,neg_neg,neg_neg]
++  exact Paper.overlap_transpose _ _ h
++
++def nativeGeometry (h : Even N.val) : Geometry where
++  n := N.val
++  lower := by have hn := N.pos; obtain ⟨a,ha⟩:=h; omega
++  even := h
++
++/-- Actual paired-order occupied raw functional equals the literal Gaussian
++functional, with EXACT unit top coefficient. Applies at every occupied rank
++on nonzero owner fine support and even physical side. -/
++theorem actual_raw_occupied_equals_gaussian (hEven : Even N.val)
++    (β : ℝ) {c : Paper.SU2 → ℝ} (hc : Paper.IsCutoff c)
++    (U : Paper.GaugeField (N*2)) (hw : Paper.wilsonWeight β c U ≠ 0)
++    (L:List (Euc N×Euc N)) (hL:GoodPairs (antiunitary N) (occupiedRange N U) L) :
++    rawFunctionalFlat (nativePlus N.val) (pairedPlusEquiv (nativePlus N.val) (nativePlusEquiv N.val))
++      (pairWedge (pairedColumns N L)) =
++      XuGap.ActualU2GaussianIntegralRead.gaussianIntegralAt
++        (nativeFlatMatrix N (charge*overlap (linkedConfig N U))) (pairCount N.val) := by
++  refine occupied_raw_equals_gaussian_flat _ _ _ _ ?_ (pairNative (charge*overlap (linkedConfig N U))) ?_ ?_ ?_
++  · exact nativeFlatMatrix_skew N _ (actual_linked_skew N U ((Paper.wilsonFamily N β hc).regular U hw))
++  · exact native_flat_to_pair N _
++  · exact native_pair_y_field N β hc U hw L hL
++  · rw [native_pair_top_recursion N U L hL]
++    exact native_reference_top_vacuum (nativeGeometry N hEven)
++
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.native_pair_y_field
++#print axioms Step17Source.Occupied.NativePair.native_flat_to_pair
++#print axioms Step17Source.Occupied.NativePair.actual_linked_skew
++#print axioms Step17Source.Occupied.NativePair.actual_raw_occupied_equals_gaussian
+--- /dev/null
++++ src/NativeLinkedWedge.lean
+@@ -0,0 +1,144 @@
++import NativePairIndex
++import XuGap.ActualU2OccupiedWedgeAnnihilation
++import XuGap.ActualU2PairedTopRecursion
++set_option linter.unusedSectionVars false
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open scoped Matrix BigOperators InnerProductSpace
++open Matrix XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2PairParticleHole XuGap.ActualU2PhysicalTopFunctional
++open XuGap.ActualU2QuaternionicBasis XuGap.ActualU2ExteriorCAR
++open XuGap.ActualU2OccupiedWedgeAnnihilation XuGap.ActualU2PairedTopRecursion
++open Step17Source.Occupied.Native Step17Source.Occupied.Reindex
++variable (N : ℕ+)
++def pairedVec (N:ℕ+):Euc N→ₗ[ℂ]PVec (pairCount N.val) where
++  toFun x i:=x (pairToSlot N.val i)
++  map_add' _ _:=rfl
++  map_smul' _ _:=rfl
++def pairedVecInv (v:PVec (pairCount N.val)):Euc N :=
++  (WithLp.equiv 2 (Slot N.val→ℂ)).symm (fun i=>v ((pairToSlot N.val).symm i))
++theorem pairedVec_inverse (v:PVec (pairCount N.val)):pairedVec N (pairedVecInv N v)=v := by
++  funext i
++  change v ((pairToSlot N.val).symm (pairToSlot N.val i))=v i
++  rw [Equiv.symm_apply_apply]
++theorem pairedVec_operator (A:Op N.val) (x:Euc N):
++    pairedVec N (Matrix.toEuclideanLin A x)=pairNative A (pairedVec N x) := by
++  funext i
++  rw [pairNative_apply]
++  change (∑ j:Slot N.val,A (pairToSlot N.val i) j*x j)=
++    ∑ j:PairSlot (pairCount N.val),A (pairToSlot N.val i) (pairToSlot N.val j)*x (pairToSlot N.val j)
++  exact (Fintype.sum_equiv (pairToSlot N.val) _ _ (fun _=>rfl)).symm
++theorem pairedVec_dual_inner (x y:Euc N):
++    dualOf (pairedVec N (cvec N x)) (pairedVec N y)=⟪x,y⟫_ℂ := by
++  rw [EuclideanSpace.inner_eq_star_dotProduct]
++  simp only [dualOf,LinearMap.coe_mk,AddHom.coe_mk,LinearMap.sum_apply,LinearMap.smul_apply,LinearMap.proj_apply]
++  change (∑ i, cvec N x (pairToSlot N.val i)*y (pairToSlot N.val i))= ∑ i:Slot N.val,y i*star (x i)
++  exact Fintype.sum_equiv (pairToSlot N.val) _ _ (fun i=>by rw [cvec_apply,mul_comm])
++theorem pairedVec_J (x:Euc N):
++    pairJ (pairedVec N x)=pairedVec N (Matrix.toEuclideanLin (J N) x) := by
++  rw [pairedVec_operator N,pairNative_J N]
++theorem pairJ_dual_partner (x y z:Euc N) (h:y= -antiunitary N x):
++    dualOf (pairJ (pairedVec N x)) (pairedVec N z)= -⟪y,z⟫_ℂ := by
++  rw [pairedVec_J N]
++  have hc:cvec N y= -(Matrix.toEuclideanLin (J N) x) := by
++    rw [h,cvec_neg,antiunitary,conjugate_matrix_vector,J_real,cvec_square]
++  have hh:pairedVec N (Matrix.toEuclideanLin (J N) x)= -(pairedVec N (cvec N y)) := by rw [hc,map_neg,neg_neg]
++  rw [hh,map_neg,LinearMap.neg_apply,pairedVec_dual_inner N]
++
++def pairedColumns (L:List (Euc N×Euc N)):List (PVec (pairCount N.val)×PVec (pairCount N.val)) :=
++  L.map (fun z=>(pairedVec N z.1,pairedVec N z.2))
++theorem dual_pairwise (L:List (Euc N×Euc N))
++    (hpair:∀ v∈L,v.2= -antiunitary N v.1)
++    (hcross:L.Pairwise (fun u v=>⟪u.1,v.1⟫_ℂ=0 ∧ ⟪u.1,v.2⟫_ℂ=0 ∧ ⟪u.2,v.1⟫_ℂ=0 ∧ ⟪u.2,v.2⟫_ℂ=0)):
++    (pairedColumns N L).Pairwise fun u v=>dualOf (pairJ u.1) v.1=0 ∧ dualOf (pairJ u.1) v.2=0 := by
++  induction L with
++  | nil => simp [pairedColumns]
++  | cons u L ih =>
++    have hc:=List.pairwise_cons.mp hcross
++    change ((pairedVec N u.1,pairedVec N u.2)::pairedColumns N L).Pairwise _
++    rw [List.pairwise_cons]
++    refine ⟨?_,ih (fun v hv=>hpair v (List.mem_cons_of_mem _ hv)) hc.2⟩
++    intro z hz
++    obtain ⟨v,hv,rfl⟩:=List.mem_map.mp hz
++    have hh:=hc.1 v hv
++    have hu:=hpair u List.mem_cons_self
++    constructor
++    · rw [pairJ_dual_partner N u.1 u.2 v.1 hu,hh.2.2.1,neg_zero]
++    · rw [pairJ_dual_partner N u.1 u.2 v.2 hu,hh.2.2.2,neg_zero]
++theorem native_pair_top_recursion {K:ℕ} (U:Paper.GaugeField (N*2)) (L:List (Euc N×Euc N))
++    (hL:GoodPairs (antiunitary N) (occupiedRange N U) L)
++    (e:Fin K≃XuGap.ActualU2ReferenceBra.PlusSlot (nativePlus N.val)):
++    topFunctional (nativePlus N.val) e (pairWedge (pairedColumns N L))=topFunctional (nativePlus N.val) e 1 := by
++  apply paired_top_recursion _ (dualOf.comp pairJ)
++  · exact topFunctional_pair_recursion _ _
++  · intro z hz
++    obtain ⟨v,hv,rfl⟩:=List.mem_map.mp hz
++    have hh:=hL.1 v hv
++    change dualOf (pairJ (pairedVec N v.1)) (pairedVec N v.2)= -1
++    rw [pairJ_dual_partner N v.1 v.2 v.2 hh.2.2.1,hh.2.2.2.2.1]
++  · exact dual_pairwise N L (fun v hv=>(hL.1 v hv).2.2.1) hL.2.1
++theorem occupied_vec_fixed (U:Paper.GaugeField (N*2)) (h:Paper.Regular (Paper.fermionLinks U))
++    (z:Euc N) (hz:z∈occupiedRange N U):Matrix.toEuclideanLin (occupiedLinked N U) z=z := by
++  obtain ⟨x,rfl⟩:=hz
++  ext j
++  change (occupiedLinked N U *ᵥ (occupiedLinked N U *ᵥ fun i=>x i)) j=(occupiedLinked N U *ᵥ fun i=>x i) j
++  rw [Matrix.mulVec_mulVec]
++  exact congrArg (fun A : Op N.val => (A *ᵥ fun i=>x i) j) (occupied_projection N U h).1
++theorem pair_native_creation (U:Paper.GaugeField (N*2)) (L:List (Euc N×Euc N))
++    (hL:GoodPairs (antiunitary N) (occupiedRange N U) L) (v:PVec (pairCount N.val)):
++    creation (pairNative (occupiedLinked N U) v) (pairWedge (pairedColumns N L))=0 := by
++  apply occupied_pair_creation_zero
++  intro x
++  rw [←pairedVec_inverse N x,←pairedVec_operator N]
++  have hx:Matrix.toEuclideanLin (occupiedLinked N U) (pairedVecInv N x)∈occupiedRange N U:=⟨_,rfl⟩
++  rw [←hL.2.2] at hx
++  have hh (z:Euc N) (hz:z∈Submodule.span ℂ {u:Euc N|u∈pairFlat L}) :
++      pairedVec N z∈Submodule.span ℂ {u:PVec (pairCount N.val)|u∈flatPairs (pairedColumns N L)} := by
++    induction hz using Submodule.span_induction with
++    | mem z hz =>
++      apply Submodule.subset_span
++      obtain ⟨w,hw,hm⟩:=List.mem_flatMap.mp hz
++      have hw':(pairedVec N w.1,pairedVec N w.2)∈pairedColumns N L:=List.mem_map.mpr ⟨w,hw,rfl⟩
++      rcases List.mem_cons.mp hm with h|h
++      · subst z
++        exact List.mem_flatMap.mpr ⟨_,hw',by simp⟩
++      · have h':z=w.2:=by simpa using h
++        subst z
++        exact List.mem_flatMap.mpr ⟨_,hw',by simp⟩
++    | zero => rw [map_zero]; exact Submodule.zero_mem _
++    | add u v _ _ hu hv => rw [map_add]; exact Submodule.add_mem _ hu hv
++    | smul t u _ hu => rw [map_smul]; exact Submodule.smul_mem _ t hu
++  exact hh _ hx
++theorem pair_native_dual_zero (U:Paper.GaugeField (N*2)) (h:Paper.Regular (Paper.fermionLinks U))
++    (x:PVec (pairCount N.val)) (z:Euc N) (hz:z∈occupiedRange N U):
++    dualOf (pairNative ((1-occupiedLinked N U).map star) x) (pairedVec N z)=0 := by
++  rw [←pairedVec_inverse N x,←pairedVec_operator N]
++  have hc:=conjugate_matrix_vector N (1-occupiedLinked N U) (cvec N (pairedVecInv N x))
++  rw [cvec_square] at hc
++  rw [←hc,pairedVec_dual_inner N]
++  have hs:(1-occupiedLinked N U:Op N.val).conjTranspose=1-occupiedLinked N U := by
++    change star (1-occupiedLinked N U:Op N.val)=_
++    rw [star_sub,star_one,(occupied_projection N U h).2]
++  have hq:Matrix.toEuclideanLin (1-occupiedLinked N U) z=0 := by
++    ext j
++    change ((1-occupiedLinked N U)*ᵥ fun i=>z i) j=0
++    rw [Matrix.sub_mulVec,Matrix.one_mulVec]
++    have hp:=congrArg (fun x:Euc N=>x j) (occupied_vec_fixed N U h z hz)
++    change (occupiedLinked N U *ᵥ fun i=>z i) j=z j at hp
++    change z j-(occupiedLinked N U *ᵥ fun i=>z i) j=0
++    rw [hp,sub_self]
++  rw [←LinearMap.adjoint_inner_right,←Matrix.toEuclideanLin_conjTranspose_eq_adjoint,hs,hq,inner_zero_right]
++theorem pair_native_annihilation (U:Paper.GaugeField (N*2)) (h:Paper.Regular (Paper.fermionLinks U))
++    (L:List (Euc N×Euc N)) (hL:GoodPairs (antiunitary N) (occupiedRange N U) L)
++    (v:PVec (pairCount N.val)):
++    annihilation (dualOf (pairNative ((1-occupiedLinked N U).map star) v)) (pairWedge (pairedColumns N L))=0 := by
++  apply occupied_pair_annihilation_zero (pairedColumns N L) (dualOf.comp (pairNative ((1-occupiedLinked N U).map star)))
++  intro x z hz
++  obtain ⟨w,hw,rfl⟩:=List.mem_map.mp hz
++  exact ⟨pair_native_dual_zero N U h x w.1 (hL.1 w hw).1,pair_native_dual_zero N U h x w.2 (hL.1 w hw).2.1⟩
++
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.native_pair_top_recursion
++#print axioms Step17Source.Occupied.NativePair.pair_native_creation
++#print axioms Step17Source.Occupied.NativePair.pair_native_annihilation
+--- /dev/null
++++ src/NativeOccupiedCoefficient.lean
+@@ -0,0 +1,143 @@
++import NativeLinkedRaw
++import ActualLinkedIntegral
++
++/-! The historical paired-order raw occupied functional is a genuine
++matrix element on the actual paired wedge, and equals the original
++lex-ordered source coefficient, with exact fixed orientation. -/
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open Matrix Complex
++open scoped Matrix BigOperators
++open Equiv Equiv.Perm
++open XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2ExteriorBerezin XuGap.ActualU2GaussianIntegralRead
++open XuGap.ActualU2PairParticleHole XuGap.ActualU2PairWardTransfer
++open XuGap.ActualU2OccupiedFunctionalWard XuGap.ActualU2ActualParticleHoleWick
++open XuGap.ActualU2FieldExteriorRepresentation XuGap.ActualU2ReferenceBra
++open XuGap.ActualU2PhysicalTopFunctional XuGap.ActualU2TopReferenceVacuum
++open XuGap.ActualU2PairedTopRecursion XuGap.ActualU2QuaternionicBasis
++open Step17Source.Occupied.Native Step17Source.Occupied.Reindex
++
++/-- Original literal permutation formula is invariant under an even
++slot reorder, for every possible degree (including invalid ones). -/
++theorem orderedWord_even_reindex {n k : ℕ} (A : Matrix (Fin n) (Fin n) ℂ)
++    (f : Fin k → Fin n → ℂ) (π : Equiv.Perm (Fin n)) (hp : sign π=1) :
++    orderedWord n k (A.submatrix π π) (fun j i=>f j (π i))=orderedWord n k A f := by
++  by_cases h:k≤n ∧ (n-k)%2=0
++  · obtain ⟨r,hr⟩ : ∃ r:ℕ,n=k+r*2 := ⟨(n-k)/2,by omega⟩
++    subst n
++    rw [Flat.orderedWord_sum,Flat.orderedWord_sum]
++    congr 1
++    apply Fintype.sum_equiv (Equiv.mulLeft π)
++    intro σ
++    rw [show (Equiv.mulLeft π) σ = π * σ from rfl]
++    simp only [Matrix.submatrix_apply,Equiv.Perm.mul_apply,Equiv.Perm.sign_mul,hp,one_mul]
++  · rw [Flat.source_word_invalid _ _ _ _ h,Flat.source_word_invalid _ _ _ _ h]
++
++theorem orderedWord_cast_even {n m k : ℕ} (h:n=m) (A : Matrix (Fin m) (Fin m) ℂ)
++    (f : Fin k → Fin m → ℂ) (π : Equiv.Perm (Fin m)) (hp : sign π=1) :
++    orderedWord n k (A.submatrix (fun i=>π (finCongr h i)) (fun i=>π (finCongr h i)))
++      (fun j i=>f j (π (finCongr h i))) = orderedWord m k A f := by
++  subst m
++  exact orderedWord_even_reindex A f π hp
++
++variable (N : ℕ+)
++
++theorem nativeFlatOrder_lex (i : Fin (pairCount N.val*2)) :
++    slotOrder N.val (nativeFlatOrder N i) =
++      chargePairPerm N.val (finCongr (pairCount_twice N.val) i) := by
++  simp [chargePairPerm,pairCanonical,nativeFlatOrder]
++
++def pairedRows {k : ℕ} (f : Fin k → Slot N.val → ℂ) : Fin k → PVec (pairCount N.val) :=
++  fun j i => f j (pairToSlot N.val i)
++
++theorem paired_matrix_orderedWord (A : Op N.val) {k : ℕ} (f : Fin k → Slot N.val → ℂ) :
++    orderedWord (pairCount N.val*2) k (nativeFlatMatrix N A) (fun j i=>f j (nativeFlatOrder N i)) =
++      orderedWord (slotCount N.val) k (orderedMatrix A) (fun j i=>f j ((slotOrder N.val).symm i)) := by
++  have h := orderedWord_cast_even (pairCount_twice N.val) (orderedMatrix A)
++    (fun j i=>f j ((slotOrder N.val).symm i)) (chargePairPerm N.val) (chargePairPerm_even N.val)
++  have hm : nativeFlatMatrix N A = (orderedMatrix A).submatrix
++      (fun i=>chargePairPerm N.val (finCongr (pairCount_twice N.val) i))
++      (fun i=>chargePairPerm N.val (finCongr (pairCount_twice N.val) i)) := by
++    ext i j
++    simp only [nativeFlatMatrix,Matrix.reindex_apply,Matrix.submatrix_apply,Equiv.symm_symm,orderedMatrix,
++      ←nativeFlatOrder_lex,Equiv.symm_apply_apply]
++  have hf : (fun j i=>f j (nativeFlatOrder N i)) = fun j i =>
++      f j ((slotOrder N.val).symm (chargePairPerm N.val (finCongr (pairCount_twice N.val) i))) := by
++    funext j i
++    rw [← nativeFlatOrder_lex,Equiv.symm_apply_apply]
++  rw [hm,hf,h]
++
++/-- m is the complete half-dimension Gaussian truncation in the
++historical native Ward theorem, still sufficient for every source degree. -/
++theorem gaussian_read_half {m k : ℕ} (A : Matrix (Fin (m*2)) (Fin (m*2)) ℂ)
++    (f : Fin k → Fin (m*2) → ℂ) :
++    gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord (m*2) k A f := by
++  by_cases h:k≤m*2 ∧ (m*2-k)%2=0
++  · let r := (m*2-k)/2
++    have e : k+r*2=m*2 := by dsimp [r]; omega
++    have hr : r≤m := by dsimp [r]; omega
++    have general (n : ℕ) (hn:n=k+r*2) (B : Matrix (Fin n) (Fin n) ℂ)
++        (g : Fin k → Fin n → ℂ) :
++        gaussianIntegralAt B m (ExteriorAlgebra.ιMulti ℂ k g)=orderedWord n k B g := by
++      subst n
++      exact gaussian_read_valid k r m hr B g
++    exact general (m*2) e.symm A f
++  · exact gaussian_read_invalid A f h
++
++/-- Exact original lex-ordered fieldWord read as the historical occupied
++paired bra applied to the raw field exterior representation, in the
++historical reversal convention. Unit top normalization of this functional
++is proved, not assumed or fitted per source. -/
++theorem original_raw_matrix_element (hEven : Even N.val)
++    (β : ℝ) {c : Paper.SU2 → ℝ} (hc : Paper.IsCutoff c)
++    (U : Paper.GaugeField (N*2)) (hw : Paper.wilsonWeight β c U ≠ 0)
++    (L:List (Euc N×Euc N)) (hL:GoodPairs (antiunitary N) (occupiedRange N U) L)
++    {k : ℕ} (f : Fin k → Slot N.val → ℂ) :
++    fieldWord (linkedConfig N U) masslessTuning k f =
++      pairedReferenceBra (nativePlus N.val) (pairedPlusEquiv (nativePlus N.val) (nativePlusEquiv N.val))
++        (fieldExterior (nativePlus N.val) (CliffordAlgebra.reverse (ExteriorAlgebra.ιMulti ℂ k (pairedRows N f)))
++          (pairWedge (pairedColumns N L))) := by
++  let A : Op N.val := charge * overlap (linkedConfig N U)
++  let w : Ext (pairCount N.val*2) := ExteriorAlgebra.ιMulti ℂ k (fun j i=>f j (nativeFlatOrder N i))
++  let R := rawFunctionalFlat (nativePlus N.val) (pairedPlusEquiv (nativePlus N.val) (nativePlusEquiv N.val))
++    (pairWedge (pairedColumns N L))
++  have e : R w = fieldWord (linkedConfig N U) masslessTuning k f := by
++    change rawFunctionalFlat _ _ _ w = _
++    rw [actual_raw_occupied_equals_gaussian N hEven β hc U hw L hL]
++    change gaussianIntegralAt (nativeFlatMatrix N A) (pairCount N.val) w = _
++    rw [gaussian_read_half,paired_matrix_orderedWord]
++    unfold fieldWord A
++    rw [majoranaMatrix,massive_zero]
++  rw [←e]
++  change rawFunctionalFlat _ _ _ w = _
++  unfold rawFunctionalFlat w
++  rw [LinearMap.comp_apply,AlgHom.toLinearMap_apply,ExteriorAlgebra.map_apply_ιMulti]
++  have hrows : (flattenToPair (pairCount N.val)) ∘ (fun j i=>f j (nativeFlatOrder N i)) = pairedRows N f := by
++    funext j i
++    change f j (nativeFlatOrder N (finProdFinEquiv i))=f j (pairToSlot N.val i)
++    simp [nativeFlatOrder]
++  rw [hrows]
++  rfl
++
++/-- Same paired reference and paired ket realize the exact vacuum as
++well, not a separately normalized raw insertion. -/
++theorem original_vacuum_matrix_element (hEven : Even N.val)
++    (β : ℝ) {c : Paper.SU2 → ℝ} (hc : Paper.IsCutoff c)
++    (U : Paper.GaugeField (N*2)) (hw : Paper.wilsonWeight β c U ≠ 0)
++    (L:List (Euc N×Euc N)) (hL:GoodPairs (antiunitary N) (occupiedRange N U) L) :
++    vacuum (linkedConfig N U) masslessTuning =
++      pairedReferenceBra (nativePlus N.val) (pairedPlusEquiv (nativePlus N.val) (nativePlusEquiv N.val))
++        (pairWedge (pairedColumns N L)) := by
++  have e := original_raw_matrix_element N hEven β hc U hw L hL (k:=0) (fun j=>Fin.elim0 j)
++  rw [fieldWord_empty] at e
++  simpa [ExteriorAlgebra.ιMulti_apply] using e
++
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.orderedWord_even_reindex
++#print axioms Step17Source.Occupied.NativePair.nativeFlatOrder_lex
++#print axioms Step17Source.Occupied.NativePair.paired_matrix_orderedWord
++#print axioms Step17Source.Occupied.NativePair.gaussian_read_half
++#print axioms Step17Source.Occupied.NativePair.original_raw_matrix_element
++#print axioms Step17Source.Occupied.NativePair.original_vacuum_matrix_element
+--- /dev/null
++++ src/NativePairIndex.lean
+@@ -0,0 +1,209 @@
++import XuGap.ActualU2OccupiedWardOperators
++import ActualLinkedWardMatrix
++import Mathlib.Data.List.NodupEquivFin
++set_option linter.unnecessarySeqFocus false
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open scoped Matrix BigOperators
++open Equiv Equiv.Perm XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2PairParticleHole XuGap.ActualU2FieldExteriorRepresentation
++open XuGap.ActualU2PhysicalTopFunctional XuGap.ActualU2OccupiedWardOperators
++open Step17Source.Occupied.Native Step17Source.Occupied.Reindex
++abbrev PairIndex (p:ℕ):=Fin p × Fin 2
++def pairMatrix (b:Fin r→ℂ) : Matrix (PairIndex r) (PairIndex r) ℂ :=
++  fun i j => if i.1=j.1 then
++    if i.2=0 ∧ j.2=1 then b i.1 else if i.2=1 ∧ j.2=0 then -b i.1 else 0
++    else 0
++
++/-- A permutation mapping entire prescribed pairs to prescribed pairs has a
++base permutation and one internal two-slot permutation per pair. -/
++def pairSlot : Fin 6 × Fin 2 ≃ Fin 4 × Fin 3 :=
++  (Equiv.prodCongr ((finProdFinEquiv (m:=2) (n:=3)).symm : Fin 6 ≃ Fin 2×Fin 3) (Equiv.refl _)).trans
++    ((Equiv.prodAssoc (Fin 2) (Fin 3) (Fin 2)).trans
++      ((Equiv.prodCongr (Equiv.refl _) (Equiv.prodComm (Fin 3) (Fin 2))).trans
++        ((Equiv.prodAssoc (Fin 2) (Fin 2) (Fin 3)).symm.trans
++          (Equiv.prodCongr (finProdFinEquiv (m:=2) (n:=2)) (Equiv.refl _)))))
++
++def localPairPerm : Equiv.Perm (Fin 12) :=
++  ((finProdFinEquiv (m:=6) (n:=2)).symm : Fin 12 ≃ Fin 6 × Fin 2).trans (pairSlot.trans (finProdFinEquiv (m:=4) (n:=3)))
++
++theorem localPairPerm_explicit : localPairPerm =
++    (Equiv.swap 1 2 * Equiv.swap 1 4 * Equiv.swap 1 3) *
++    (Equiv.swap 7 8 * Equiv.swap 7 10 * Equiv.swap 7 9) := by
++  ext i
++  fin_cases i <;> decide
++
++theorem localPairPerm_even : sign localPairPerm=1 := by
++  rw [localPairPerm_explicit]
++  simp only [map_mul,sign_swap (by decide : (1:Fin 12)≠2),sign_swap (by decide : (1:Fin 12)≠4),
++    sign_swap (by decide : (1:Fin 12)≠3),sign_swap (by decide : (7:Fin 12)≠8),
++    sign_swap (by decide : (7:Fin 12)≠10),sign_swap (by decide : (7:Fin 12)≠9)]
++  simp
++
++def localPairWeight (c:Fin 6) : ℂ := if c.val<3 then -1 else 1
++
++theorem localPairWeight_prod : (∏ c:Fin 6, localPairWeight c)= -1 := by
++  simp [Fin.prod_univ_succ,localPairWeight]
++
++abbrev Vcount (n:ℕ) := n*(n*(n*n))
++abbrev pairCount (n:ℕ) := Vcount n*6
++
++theorem pairCount_twice (n:ℕ) : pairCount n*2=slotCount n := by
++  unfold pairCount Vcount slotCount
++  ring
++
++def pairCanonical (n:ℕ) : PairIndex (pairCount n) ≃ Fin (slotCount n) :=
++  (finProdFinEquiv (m:=pairCount n) (n:=2)).trans (finCongr (pairCount_twice n))
++
++def pairToSlot (n:ℕ) : PairIndex (pairCount n) ≃ Slot n :=
++  (Equiv.prodCongr (finProdFinEquiv (m:=Vcount n) (n:=6)).symm (Equiv.refl _)).trans
++    ((Equiv.prodAssoc (Fin (Vcount n)) (Fin 6) (Fin 2)).trans
++      (Equiv.prodCongr (siteOrder n).symm pairSlot))
++
++def pairWeight (n:ℕ) (j:Fin (pairCount n)) : ℂ :=
++  localPairWeight ((finProdFinEquiv (m:=Vcount n) (n:=6)).symm j).2
++
++def chargePairPerm (n:ℕ) : Equiv.Perm (Fin (slotCount n)) :=
++  (pairCanonical n).symm.trans ((pairToSlot n).trans (slotOrder n))
++
++theorem chargePairPerm_block (n:ℕ) : chargePairPerm n =
++    (finProdFinEquiv (m:=Vcount n) (n:=12)).permCongr (prodCongrRight (fun _ : Fin (Vcount n)=>localPairPerm)) := by
++  apply Equiv.ext
++  intro i
++  obtain ⟨⟨j,k⟩,rfl⟩ := (pairCanonical n).surjective i
++  obtain ⟨⟨s,c⟩,rfl⟩ := (finProdFinEquiv (m:=Vcount n) (n:=6)).surjective j
++  have he : pairCanonical n (finProdFinEquiv (s,c),k) =
++      finProdFinEquiv (m:=Vcount n) (n:=12) (s,finProdFinEquiv (c,k)) := by
++    apply Fin.ext
++    simp [pairCanonical,finProdFinEquiv]
++    ring
++  unfold chargePairPerm
++  simp only [Equiv.trans_apply,Equiv.symm_apply_apply]
++  rw [he]
++  change slotOrder n (pairToSlot n (finProdFinEquiv (s,c),k)) = _
++  simp [pairToSlot,slotOrder,localPairPerm,Equiv.permCongr_apply]
++  change _ = (finProdFinEquiv (m:=Vcount n) (n:=12))
++    ((prodCongrRight (fun _ : Fin (Vcount n)=>localPairPerm))
++      ((finProdFinEquiv (m:=Vcount n) (n:=12)).symm (finProdFinEquiv (s,finProdFinEquiv (c,k)))))
++  rw [Equiv.symm_apply_apply]
++  simp [localPairPerm]
++  rfl
++
++theorem chargePairPerm_even (n:ℕ) : sign (chargePairPerm n)=1 := by
++  rw [chargePairPerm_block]
++  calc
++    _ = sign (prodCongrRight (fun _ : Fin (Vcount n)=>localPairPerm)) := sign_permCongr _ _
++    _ = _ := by rw [sign_prodCongrRight]; simp [localPairPerm_even]
++
++def nativePlus (n:ℕ) (a:Fin (pairCount n)):Bool := decide (pairWeight n a=(-1:ℂ))
++theorem native_chir_sign (n:ℕ) (a:Fin (pairCount n)):
++    chirSign (nativePlus n a)= -pairWeight n a := by
++  unfold nativePlus chirSign pairWeight localPairWeight
++  split_ifs <;> norm_num at *
++theorem local_pair_chir (c:Fin 6) (k:Fin 2) :
++    gradingSpin (pairSlot (c,k)).1 (pairSlot (c,k)).1= -localPairWeight c := by
++  fin_cases c <;> fin_cases k <;> norm_num [pairSlot,finProdFinEquiv,Equiv.prodAssoc,Equiv.prodComm,gradingSpin,localPairWeight]
++theorem native_pair_chir_diagonal (n:ℕ) (i:PairIndex (pairCount n)) :
++    (chir:Op n) ((pairToSlot n) i) ((pairToSlot n) i)=chirSign (nativePlus n i.1) := by
++  rcases i with ⟨a,k⟩
++  obtain ⟨⟨s,c⟩,rfl⟩:=(finProdFinEquiv (m:=Vcount n) (n:=6)).surjective a
++  rw [native_chir_sign]
++  simp only [chir,liftSpin,pairToSlot,Equiv.trans_apply,Equiv.prodCongr_apply,
++    Equiv.symm_apply_apply,Equiv.prodAssoc_apply,pairWeight]
++  simpa [Prod.map] using local_pair_chir c k
++
++variable {n:ℕ}
++def pairNative (A:Op n):PVec (pairCount n)→ₗ[ℂ]PVec (pairCount n) :=
++  Matrix.mulVecLin (Matrix.reindex (pairToSlot n).symm (pairToSlot n).symm A)
++theorem pairNative_apply (A:Op n) (v:PVec (pairCount n)) (i:PairSlot (pairCount n)):
++    pairNative A v i = ∑ j,A (pairToSlot n i) (pairToSlot n j)*v j := rfl
++theorem pairNative_one : pairNative (1:Op n)=LinearMap.id := by
++  apply LinearMap.ext
++  intro v
++  funext i
++  rw [pairNative_apply]
++  simp [Matrix.one_apply] 
++theorem pairNative_sub (A B:Op n):pairNative (A-B)=pairNative A-pairNative B := by
++  apply LinearMap.ext
++  intro v
++  funext i
++  simp [pairNative_apply,sub_mul,Finset.sum_sub_distrib]
++theorem pairNative_neg (A:Op n):pairNative (-A)= -pairNative A := by
++  apply LinearMap.ext
++  intro v
++  funext i
++  simp [pairNative_apply]
++theorem pairNative_mul (A B:Op n):pairNative (A*B)=(pairNative A).comp (pairNative B) := by
++  apply LinearMap.ext
++  intro v
++  change (Matrix.reindex (pairToSlot n).symm (pairToSlot n).symm (A*B)) *ᵥ v =
++    (Matrix.reindex (pairToSlot n).symm (pairToSlot n).symm A) *ᵥ ((Matrix.reindex (pairToSlot n).symm (pairToSlot n).symm B) *ᵥ v)
++  rw [Matrix.mulVec_mulVec]
++  change ((A*B).submatrix (pairToSlot n) (pairToSlot n)) *ᵥ v=
++    (A.submatrix (pairToSlot n) (pairToSlot n)*B.submatrix (pairToSlot n) (pairToSlot n))*ᵥ v
++  rw [Matrix.submatrix_mul_equiv A B (pairToSlot n) (pairToSlot n) (pairToSlot n)]
++theorem localJ_entry (c d:Fin 6) (k l:Fin 2):
++    (if (pairSlot (c,k)).2=(pairSlot (d,l)).2 then spinJ (pairSlot (c,k)).1 (pairSlot (d,l)).1 else 0)=
++      pairMatrix (fun _ : Fin 6 => (1:ℂ)) (c,k) (d,l) := by
++  fin_cases c <;> fin_cases d <;> fin_cases k <;> fin_cases l <;>
++    norm_num [pairSlot,finProdFinEquiv,Equiv.prodAssoc,Equiv.prodComm,pairMatrix,spinJ] <;> (first | rfl | decide)
++
++variable (N : ℕ+)
++theorem native_pairJ_entry (i j:PairSlot (pairCount N.val)):
++    (J N) (pairToSlot N.val i) (pairToSlot N.val j)=pairMatrix (fun _=>1) i j := by
++  rcases i with ⟨a,k⟩
++  rcases j with ⟨b,l⟩
++  obtain ⟨⟨s,c⟩,rfl⟩:=(finProdFinEquiv (m:=Vcount N.val) (n:=6)).surjective a
++  obtain ⟨⟨t,d⟩,rfl⟩:=(finProdFinEquiv (m:=Vcount N.val) (n:=6)).surjective b
++  by_cases h:s=t
++  · subst t
++    simp only [J,liftSpin,pairToSlot,Equiv.trans_apply,Equiv.prodCongr_apply,
++      Equiv.symm_apply_apply,Equiv.prodAssoc_apply,Prod.map]
++    simpa [pairMatrix] using localJ_entry c d k l
++  · have hst:(siteOrder N.val).symm s≠(siteOrder N.val).symm t:=fun e=>h ((siteOrder N.val).symm.injective e)
++    have hab:finProdFinEquiv (s,c)≠finProdFinEquiv (t,d):=fun e=>h (congrArg Prod.fst (finProdFinEquiv.injective e))
++    simp [J,liftSpin,pairToSlot,Prod.map,hst,pairMatrix,hab]
++theorem pairNative_J : pairNative (J N)=pairJ := by
++  apply LinearMap.ext
++  intro v
++  funext i
++  rw [pairNative_apply]
++  simp only [native_pairJ_entry N]
++  change (∑ j, pairMatrix (fun _ : Fin (pairCount N.val)=>1) i j*v j)=pairSign i.2*v (partner i)
++  rcases i with ⟨a,b⟩
++  fin_cases b <;>
++    simp [pairMatrix,partner,pairSign,Fintype.sum_prod_type,Fin.sum_univ_two]
++theorem chir_offdiag (i j:Slot N.val) (h:i≠j):(chir:Op N.val) i j=0 := by
++  rcases i with ⟨x,a,b⟩
++  rcases j with ⟨y,c,d⟩
++  by_cases hx:x=y <;> by_cases hb:b=d
++  · subst y; subst d
++    have hne:a≠c:=fun he=>h (by subst c; rfl)
++    fin_cases a <;> fin_cases c <;> simp [chir,liftSpin,gradingSpin] at *
++  · simp [chir,liftSpin,hb]
++  · simp [chir,liftSpin,hx]
++  · simp [chir,liftSpin,hx]
++theorem pairNative_plus : pairNative (chirPlus N)=plusProjection (nativePlus N.val) := by
++  apply LinearMap.ext
++  intro v
++  funext i
++  rw [pairNative_apply]
++  rw [Finset.sum_eq_single i]
++  · unfold chirPlus
++    simp only [Matrix.smul_apply,Matrix.add_apply,Matrix.one_apply_eq]
++    rw [native_pair_chir_diagonal]
++    change ((1/2:ℂ) • (1+chirSign (nativePlus N.val i.1)))*v i=(if nativePlus N.val i.1 then v i else 0)
++    by_cases h:nativePlus N.val i.1=true <;> simp [chirSign,h] <;> ring
++  · intro j _ hij
++    have hh:(pairToSlot N.val i)≠(pairToSlot N.val j):=fun he=>hij.symm ((pairToSlot N.val).injective he)
++    simp [chirPlus,Matrix.one_apply,hh,chir_offdiag N _ _ hh]
++  · simp
++theorem pairNative_minus : pairNative (chirMinus N)=minusProjection (nativePlus N.val) := by
++  rw [chirMinus_eq_compl,pairNative_sub,pairNative_one,pairNative_plus]
++  rfl
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.chargePairPerm_even
++#print axioms Step17Source.Occupied.NativePair.pairNative_J
++#print axioms Step17Source.Occupied.NativePair.pairNative_plus
++#print axioms Step17Source.Occupied.NativePair.pairNative_minus
+--- /dev/null
++++ src/NativeTopOrientation.lean
+@@ -0,0 +1,68 @@
++import NativePairIndex
++import XuGap.ActualU2TopReferenceVacuum
++import XuGap.ActualU2TopVacuumWord
++import Mathlib.Data.List.NodupEquivFin
++set_option maxHeartbeats 1000000
++namespace Step17Source.Occupied.NativePair
++noncomputable section
++open scoped BigOperators Matrix
++open XuGap.ActualFiniteSU2OverlapU01
++open XuGap.ActualU2ReferenceBra XuGap.ActualU2TopReferenceVacuum XuGap.ActualU2TopVacuumWord
++open XuGap.ActualU2PhysicalTopFunctional XuGap.ActualU2PairParticleHole
++def nativePairList (n:ℕ):List (Fin (pairCount n)) := (List.ofFn fun a:Fin (pairCount n)=>a).reverse
++def nativePlusList (n:ℕ):List (Fin (pairCount n)) := (nativePairList n).filter (nativePlus n)
++theorem nativePlusList_nodup (n:ℕ):(nativePlusList n).Nodup := by
++  apply List.Nodup.filter
++  rw [nativePairList,List.nodup_reverse,List.nodup_ofFn]
++  exact Function.injective_id
++theorem nativePlusList_mem (n:ℕ) (a:Fin (pairCount n)): a∈nativePlusList n ↔ nativePlus n a=true := by
++  simp [nativePlusList,nativePairList]
++def nativePlusEquiv (n:ℕ):Fin (nativePlusList n).length≃PlusPair (nativePlus n) :=
++  (List.Nodup.getEquiv (nativePlusList n) (nativePlusList_nodup n)).trans
++    (Equiv.subtypeEquivRight (nativePlusList_mem n))
++theorem nativePlusList_eq (n:ℕ):nativePlusList n=List.ofFn (fun j=>(nativePlusEquiv n j).val) := by
++  change nativePlusList n=List.ofFn (nativePlusList n).get
++  exact (List.ofFn_get _).symm
++
++def nativePlusSiteEquiv (n:ℕ): PlusPair (nativePlus n) ≃ (Fin (Vcount n) × Fin 3) where
++  toFun a := let x:Fin (Vcount n)×Fin 6 := finProdFinEquiv.symm a.val
++             (x.1,⟨x.2.val,by
++                have h:=a.property
++                simp [nativePlus,pairWeight,localPairWeight] at h
++                change a.val.val % 6 < 3
++                rcases h with hh|hh
++                · exact hh
++                · norm_num at hh⟩)
++  invFun x:=⟨finProdFinEquiv (x.1,⟨x.2.val,by omega⟩),by
++    simp [nativePlus,pairWeight,localPairWeight]⟩
++  left_inv a:=by
++    apply Subtype.ext
++    change finProdFinEquiv ((finProdFinEquiv.symm a.val).1,⟨(finProdFinEquiv.symm a.val).2.val,_⟩)=a.val
++    have h:( (finProdFinEquiv.symm a.val).1, (⟨(finProdFinEquiv.symm a.val).2.val,by omega⟩:Fin 6))=finProdFinEquiv.symm a.val := rfl
++    rw [h,Equiv.apply_symm_apply]
++  right_inv x:=by
++    rcases x with ⟨a,b⟩
++    simp
++
++theorem nativePlusList_length (n:ℕ):(nativePlusList n).length=Vcount n*3 := by
++  have h:=Fintype.card_congr ((nativePlusEquiv n).trans (nativePlusSiteEquiv n))
++  simpa using h
++theorem native_reference_top_vacuum (g:Geometry):
++    topFunctional (nativePlus g.n) (pairedPlusEquiv (nativePlus g.n) (nativePlusEquiv g.n)) (1:PFock (pairCount g.n))=1 := by
++  rw [topFunctional_vacuum_product]
++  change referenceBra _ _ ((nativePairList g.n).map XuGap.ActualU2PairVacuumProduct.vacuumFactor).prod=1
++  rw [top_reference_vacuum_read (nativePlus g.n) (nativePlusEquiv g.n) (nativePairList g.n) (nativePlusList_eq g.n),nativePlusList_length]
++  have he:Even (Vcount g.n) := by
++    rcases g.even with ⟨a,ha⟩
++    unfold Vcount
++    rw [ha]
++    use a*((a+a)*((a+a)*(a+a)))
++    ring
++  have hh:Even (Vcount g.n*3):=he.mul_right 3
++  rw [hh.neg_pow]
++  simp
++
++end
++end Step17Source.Occupied.NativePair
++#print axioms Step17Source.Occupied.NativePair.nativePlusList_length
++#print axioms Step17Source.Occupied.NativePair.native_reference_top_vacuum
+--- historical/ActualU2ExteriorBerezin.lean.txt
++++ src/XuGap/ActualU2ExteriorBerezin.lean
+@@ -1,87 +1,7 @@
+-import XuGap.ActualU2SourceRank
+-import Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating
++import ActualLinkedWardMatrix
+ namespace XuGap.ActualU2ExteriorBerezin
+ noncomputable section
+-open scoped Matrix BigOperators
+-open ActualFiniteSU2OverlapU01 ActualU2OrderedSourceCongruence
+-abbrev Ext (N:ℕ):=ExteriorAlgebra ℂ (Fin N→ℂ)
+-def berezinGrades (N:ℕ) (d:ℕ) : (Fin N→ℂ) [⋀^Fin d]→ₗ[ℂ] ℂ :=
+-  if h:d=N then h.symm ▸ (Matrix.detRowAlternating : (Fin N→ℂ) [⋀^Fin N]→ₗ[ℂ] ℂ) else 0
+-def berezin (N:ℕ) : Ext N→ₗ[ℂ]ℂ:= ExteriorAlgebra.liftAlternating (berezinGrades N)
+-theorem berezin_top (N:ℕ) (f:Fin N→Fin N→ℂ) :
+-    berezin N (ExteriorAlgebra.ιMulti ℂ N f)=Matrix.det f := by
+-  rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+-  simp [berezinGrades]
+-theorem berezin_other_degree (N d:ℕ) (h:d≠N) (f:Fin d→Fin N→ℂ) :
+-    berezin N (ExteriorAlgebra.ιMulti ℂ d f)=0 := by
+-  rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+-  simp [berezinGrades,h]
+-theorem exterior_concat {N a b:ℕ} (f:Fin a→Fin N→ℂ) (g:Fin b→Fin N→ℂ) :
+-    ExteriorAlgebra.ιMulti ℂ (a+b) (Fin.append f g)=
+-      ExteriorAlgebra.ιMulti ℂ a f*ExteriorAlgebra.ιMulti ℂ b g := by
+-  simp only [ExteriorAlgebra.ιMulti_apply,←List.prod_append]
+-  congr 1
+-  rw [←List.ofFn_fin_append]
+-  congr 1
+-  funext i
+-  refine Fin.addCases (fun j=>?_) (fun j=>?_) i <;> simp [Fin.append_left,Fin.append_right]
+-theorem berezin_basis_perm (N:ℕ) (π:Equiv.Perm (Fin N)) :
+-    berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single (π j) (1:ℂ)))=((Equiv.Perm.sign π:ℤ):ℂ) := by
+-  rw [berezin_top]
+-  have hh : (fun j=>Pi.single (π j) (1:ℂ)) = (1:Matrix (Fin N) (Fin N) ℂ).submatrix π id := by
+-    ext i j
+-    simp [Pi.single_apply,Matrix.submatrix_apply,Matrix.one_apply,eq_comm]
+-  rw [hh,Matrix.det_permute,Matrix.det_one]
+-  simp [Units.smul_def,zsmul_eq_mul]
+-theorem berezin_basis_noninjective (N:ℕ) (f:Fin N→Fin N) (h:¬Function.Injective f) :
+-    berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single (f j) (1:ℂ)))=0 := by
+-  rw [Function.Injective] at h
+-  push_neg at h
+-  obtain ⟨i,j,hij,hne⟩:=h
+-  rw [berezin,ExteriorAlgebra.liftAlternating_apply_ιMulti]
+-  exact AlternatingMap.map_eq_zero_of_eq _ _ (by rw [hij]) hne
+-def exteriorExpandedGaussian (k r:ℕ) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+-    (f:Fin k→Fin (k+r*2)→ℂ) : Ext (k+r*2) :=
+-  ((2:ℂ)^r*(Nat.factorial r:ℂ))⁻¹ •
+-    ∑ g : Fin (k+r*2)→Fin (k+r*2),
+-      ((∏ j:Fin k,f j (g (wordSlots k r (.inl j))))*
+-      ∏ j:Fin r,A (g (wordSlots k r (.inr (j,0)))) (g (wordSlots k r (.inr (j,1))))) •
+-        ExteriorAlgebra.ιMulti ℂ (k+r*2) (fun j=>Pi.single (g j) (1:ℂ))
+-theorem berezin_expansion_agrees (k r:ℕ) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+-    (f:Fin k→Fin (k+r*2)→ℂ) :
+-    berezin _ (exteriorExpandedGaussian k r A f)=orderedWord (k+r*2) k A f := by
+-  rw [orderedWord_alternating,wordAlternating_apply]
+-  simp only [exteriorExpandedGaussian,map_smul,map_sum,Pi.basisFun_apply,rowLin_single,Matrix.toBilin'_single,smul_eq_mul]
+-  congr 1
+-  let N:=k+r*2
+-  let w : (Fin N→Fin N)→ℂ := fun g=>((∏ j:Fin k,f j (g (wordSlots k r (.inl j))))*
+-      ∏ j:Fin r,A (g (wordSlots k r (.inr (j,0)))) (g (wordSlots k r (.inr (j,1)))))
+-  change (∑ g:Fin N→Fin N,w g*berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single (g j) (1:ℂ))))=
+-    ∑ π:Equiv.Perm (Fin N), ((Equiv.Perm.sign π:ℤ):ℂ)*w π
+-  let v : (Fin N→Fin N)→ℂ := fun g=>w g*berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single (g j) (1:ℂ)))
+-  let e : {g : Fin N→Fin N // Function.Injective g} ≃ Equiv.Perm (Fin N) :=
+-    ⟨fun g=>Equiv.ofBijective g.val ((Finite.injective_iff_bijective).mp g.property),
+-      fun π=>⟨π,π.injective⟩,fun g=>Subtype.ext rfl,fun π=>Equiv.ext (fun _=>rfl)⟩
+-  change (∑ g,v g)=_
+-  calc
+-    _ = ∑ g ∈ Finset.univ.filter Function.Injective,v g := by
+-      symm
+-      apply Finset.sum_subset (Finset.filter_subset _ _)
+-      intro g _ hg
+-      have h : ¬Function.Injective g := by simpa using hg
+-      simp [v,berezin_basis_noninjective N g h]
+-    _ = ∑ g : {g : Fin N→Fin N // Function.Injective g},v g.val := by
+-      exact Finset.sum_subtype _ (by simp) _
+-    _ = _ := by
+-      apply Fintype.sum_equiv e
+-      intro g
+-      change w (e g) * berezin N (ExteriorAlgebra.ιMulti ℂ N (fun j=>Pi.single ((e g) j) (1:ℂ)))=_
+-      rw [berezin_basis_perm,mul_comm]
+-#print axioms berezin_top
+-#print axioms berezin_other_degree
+-#print axioms exterior_concat
+-#print axioms berezin_basis_perm
+-#print axioms berezin_basis_noninjective
+-#print axioms berezin_expansion_agrees
++export Step17Source.Occupied.Flat (Ext berezinGrades berezin berezin_top berezin_other_degree exterior_concat berezin_basis_perm berezin_basis_noninjective exteriorExpandedGaussian berezin_expansion_agrees)
++
+ end
+ end XuGap.ActualU2ExteriorBerezin
+--- historical/ActualU2ExteriorGaussianExpansion.lean.txt
++++ src/XuGap/ActualU2ExteriorGaussianExpansion.lean
+@@ -1,73 +1,7 @@
+ import XuGap.ActualU2BerezinAnnihilation
+ namespace XuGap.ActualU2ExteriorGaussianExpansion
+ noncomputable section
+-open scoped Matrix BigOperators
+-open ActualU2ExteriorBerezin ActualU2BerezinAnnihilation ActualU2ExteriorCAR
+-open ActualU2OrderedSourceCongruence
+-open ExteriorAlgebra
+-def basisV {N:ℕ} (i:Fin N):Vec N:=Pi.single i 1
+-def letter {N:ℕ} (i:Fin N):Ext N:=ExteriorAlgebra.ι ℂ (basisV i)
+-theorem basisV_expand {N:ℕ} (v:Vec N) : (∑ i,v i • basisV i)=v := by
+-  funext j
+-  simp [basisV,Pi.single_apply,mul_ite]
+-theorem exterior_wedge_expand {N k:ℕ} (f:Fin k→Vec N):
+-    ExteriorAlgebra.ιMulti ℂ k f =
+-      ∑ g:Fin k→Fin N,(∏ j,f j (g j)) • ExteriorAlgebra.ιMulti ℂ k (fun j=>basisV (g j)) := by
+-  let F:MultilinearMap ℂ (fun _:Fin k=>Vec N) (Ext N):=(ExteriorAlgebra.ιMulti ℂ k).toMultilinearMap
+-  change F f=_
+-  have hf:f=fun j=>∑ i,(f j i)•basisV i := funext (fun j=>(basisV_expand (f j)).symm)
+-  calc
+-    _ = F (fun j=>∑ i,(f j i)•basisV i) := congrArg F hf
+-    _ = ∑ g:Fin k→Fin N,F (fun j=>(f j (g j)) • basisV (g j)) := F.map_sum _
+-    _ = _ := by
+-      apply Finset.sum_congr rfl
+-      intro g _
+-      exact F.map_smul_univ _ _
+-def quadraticSum {N:ℕ} (A:Matrix (Fin N) (Fin N) ℂ):Ext N :=
+-  ∑ j:Fin N×Fin N,(A j.1 j.2) • (letter j.1*letter j.2)
+-def choicePair {N r:ℕ} (g:Fin r→Fin N×Fin N) (j:Fin (r*2)) : Fin N :=
+-  let p:Fin r×Fin 2:=finProdFinEquiv.symm j
+-  if p.2=0 then (g p.1).1 else (g p.1).2
+-theorem pair_flatten {N r:ℕ} (g:Fin r→Fin N×Fin N):
+-    (List.ofFn (fun j=>letter (g j).1 * letter (g j).2)).prod=
+-      ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair g j)) := by
+-  rw [ExteriorAlgebra.ιMulti_apply,List.ofFn_mul]
+-  rw [List.prod_flatten]
+-  congr 1
+-  simp only [List.map_ofFn]
+-  congr 1
+-  funext j
+-  simp only [List.ofFn_succ,List.ofFn_zero,List.prod_cons,List.prod_nil,mul_one]
+-  simp only [Function.comp_apply,List.prod_cons,List.prod_nil,mul_one]
+-  have h0 : choicePair g ⟨j.val*2,by have:=j.isLt; omega⟩=(g j).1 := by
+-    rw [show (⟨j.val*2,by have:=j.isLt; omega⟩:Fin (r*2))=finProdFinEquiv (j,0) from by
+-      apply Fin.ext
+-      simp [finProdFinEquiv]; omega]
+-    simp [choicePair]
+-  have h1 : choicePair g ⟨j.val*2+1,by have:=j.isLt; omega⟩=(g j).2 := by
+-    rw [show (⟨j.val*2+1,by have:=j.isLt; omega⟩:Fin (r*2))=finProdFinEquiv (j,1) from by
+-      apply Fin.ext
+-      simp [finProdFinEquiv]; omega]
+-    simp [choicePair]
+-  simp [letter,h0,h1]
+-theorem quadratic_power_expand {N r:ℕ} (A:Matrix (Fin N) (Fin N) ℂ):
+-    quadraticSum A^r =
+-      ∑ g:Fin r→Fin N×Fin N,(∏ j,A (g j).1 (g j).2) •
+-        ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair g j)) := by
+-  let F:=MultilinearMap.mkPiAlgebraFin ℂ r (Ext N)
+-  have h1:F (fun _=>quadraticSum A)=quadraticSum A^r := by
+-    simp [F,MultilinearMap.mkPiAlgebraFin_apply,List.ofFn_const,List.prod_replicate]
+-  rw [←h1]
+-  unfold quadraticSum
+-  rw [F.map_sum]
+-  apply Finset.sum_congr rfl
+-  intro g _
+-  rw [F.map_smul_univ]
+-  congr 1
+-  exact pair_flatten g
+-#print axioms basisV_expand
+-#print axioms exterior_wedge_expand
+-#print axioms pair_flatten
+-#print axioms quadratic_power_expand
++export Step17Source.Occupied.Flat (basisV letter basisV_expand exterior_wedge_expand quadraticSum choicePair pair_flatten quadratic_power_expand)
++
+ end
+ end XuGap.ActualU2ExteriorGaussianExpansion
+--- historical/ActualU2GaussianDifferential.lean.txt
++++ src/XuGap/ActualU2GaussianDifferential.lean
+@@ -6,7 +6,7 @@
+ open CliffordAlgebra ExteriorAlgebra ActualU2ExteriorBerezin ActualU2BerezinAnnihilation
+ open ActualU2ExteriorCAR ActualU2ExteriorGaussianExpansion ActualU2ExteriorDerivation
+ variable {N:ℕ}
+-def gaussianQ (A:Matrix (Fin N) (Fin N) ℂ):Ext N := (1/2:ℂ) • quadraticSum A
++export Step17Source.Occupied.Flat (gaussianQ)
+ theorem ann_pair (i j k:Fin N) :
+     annihilation (LinearMap.proj i) (letter j*letter k)=
+         (if i=j then letter k else 0)-(if i=k then letter j else 0) := by
+--- historical/ActualU2GaussianExpWard.lean.txt
++++ src/XuGap/ActualU2GaussianExpWard.lean
+@@ -6,8 +6,7 @@
+ open ActualU2ExteriorGaussianExpansion ActualU2ExteriorDerivation ActualU2GaussianDifferential
+ open ActualFiniteSU2OverlapU01
+ variable {N:ℕ}
+-def gaussianExp (A:Matrix (Fin N) (Fin N) ℂ) (m:ℕ):Ext N :=
+-    ∑ r ∈ Finset.range (m+1), (r.factorial:ℂ)⁻¹ • gaussianQ A^r
++export Step17Source.Occupied.Flat (gaussianExp)
+ theorem gaussianExp_zero (A:Matrix (Fin N) (Fin N) ℂ):gaussianExp A 0=1 := by simp [gaussianExp]
+ theorem gaussianExp_succ (A:Matrix (Fin N) (Fin N) ℂ) (m:ℕ):
+     gaussianExp A (m+1)=gaussianExp A m+((m+1).factorial:ℂ)⁻¹ • gaussianQ A^(m+1) := by
+@@ -30,6 +29,7 @@
+     have he : (((m+1)+1).factorial:ℂ)⁻¹ * -((m+1:ℂ)+1)= -((m+1).factorial:ℂ)⁻¹ := by
+       rw [Nat.factorial_succ,Nat.cast_mul,Nat.cast_add,Nat.cast_one]
+       field_simp [hn,hh]
++      push_cast
+       ring
+     push_cast
+     rw [←neg_add,he,neg_smul,neg_add]
+--- historical/ActualU2GaussianIntegralRead.lean.txt
++++ src/XuGap/ActualU2GaussianIntegralRead.lean
+@@ -1,64 +1,27 @@
+ import XuGap.ActualU2GaussianExpWard
+-import XuGap.ActualU2GaussianProductRead
+-import XuGap.ActualU2SourceRank
+ namespace XuGap.ActualU2GaussianIntegralRead
+ noncomputable section
++export Step17Source.Occupied.Flat (gaussianIntegralAt gaussian_read_other_degree gaussian_read_valid gaussian_read_invalid gaussian_read_full)
++
+ open scoped Matrix BigOperators
+-open ActualU2ExteriorBerezin ActualU2BerezinAnnihilation ActualU2ExteriorGaussianExpansion
+-open ActualU2GaussianDifferential ActualU2GaussianExpWard ActualU2GaussianProductRead ActualFiniteSU2OverlapU01 ActualU2SourceRank
+-def gaussianIntegralAt {N:ℕ} (A:Matrix (Fin N) (Fin N) ℂ) (m:ℕ):Ext N→ₗ[ℂ]ℂ :=
+-    (berezin N).comp (LinearMap.mulRight ℂ (gaussianExp A m))
+-theorem gaussian_read_other_degree {N k r:ℕ} (A:Matrix (Fin N) (Fin N) ℂ) (f:Fin k→Vec N) (h:k+r*2≠N) :
+-    berezin N (ExteriorAlgebra.ιMulti ℂ k f*gaussianQ A^r)=0 := by
+-  rw [gaussianQ,smul_pow,mul_smul_comm,map_smul,quadratic_power_expand,Finset.mul_sum,map_sum]
+-  have hz : ∀ g:Fin r→Fin N×Fin N,
+-      berezin N (ExteriorAlgebra.ιMulti ℂ k f*ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair g j)))=0 := by
+-    intro g
+-    rw [←exterior_concat,berezin_other_degree _ _ h]
+-  simp [mul_smul_comm,map_smul,hz]
+-theorem gaussian_read_valid (k r m:ℕ) (hr:r≤m) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+-    (f:Fin k→Vec (k+r*2)):
+-    gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord (k+r*2) k A f := by
+-  change berezin _ (ExteriorAlgebra.ιMulti ℂ k f*gaussianExp A m)=_
+-  unfold gaussianExp
+-  rw [Finset.mul_sum,map_sum,Finset.sum_eq_single r]
+-  · rw [ordered_word_gaussian_product]
+-    rw [gaussianQ,smul_pow,mul_smul_comm,mul_smul_comm,smul_smul]
+-    congr 1
+-    congr 1
+-    rw [div_eq_mul_inv,one_mul,inv_pow,mul_inv]
+-    ring
+-  · intro j hj hjr
+-    rw [mul_smul_comm,map_smul,gaussian_read_other_degree A f (by omega),smul_zero]
+-  · intro h
+-    exact False.elim (h (Finset.mem_range.mpr (by omega)))
+-theorem gaussian_read_invalid {N k m:ℕ} (A:Matrix (Fin N) (Fin N) ℂ) (f:Fin k→Vec N)
+-    (h:¬(k≤N ∧ (N-k)%2=0)):
+-    gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord N k A f := by
+-  rw [source_word_invalid N k A f h]
+-  change berezin _ (ExteriorAlgebra.ιMulti ℂ k f*gaussianExp A m)=0
+-  unfold gaussianExp
+-  rw [Finset.mul_sum,map_sum]
+-  apply Finset.sum_eq_zero
+-  intro j _
+-  rw [mul_smul_comm,map_smul,gaussian_read_other_degree A f (by omega),smul_zero]
++open ActualU2ExteriorBerezin ActualU2ExteriorGaussianExpansion ActualU2GaussianExpWard
++open XuGap.ActualFiniteSU2OverlapU01
+ theorem gaussian_integral_top {m:ℕ} (A:Matrix (Fin (2*m)) (Fin (2*m)) ℂ):
+     gaussianIntegral A (ExteriorAlgebra.ιMulti ℂ (2*m) (Pi.basisFun ℂ (Fin (2*m))))=1 := by
+-  have h:=gaussian_read_valid (2*m) 0 m (by omega) A (Pi.basisFun ℂ (Fin (2*m)))
+-  change gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ (2*m) (Pi.basisFun ℂ (Fin (2*m))))=
+-    orderedWord (2*m) (2*m) A (Pi.basisFun ℂ (Fin (2*m))) at h
+-  rw [full_saturation_determinant] at h
+-  have he : (fun i=>Pi.basisFun ℂ (Fin (2*m)) i)=(1:Matrix (Fin (2*m)) (Fin (2*m)) ℂ) := by
+-    ext i j
+-    simp [Pi.basisFun_apply,Matrix.one_apply,Pi.single_apply,eq_comm]
+-  have hp : Matrix.det ((Pi.basisFun ℂ (Fin (2*m))):Fin (2*m)→Fin (2*m)→ℂ)=1 := by
+-    change Matrix.det (fun j=>Pi.basisFun ℂ (Fin (2*m)) j)=1
+-    rw [he,Matrix.det_one]
+-  rw [hp] at h
+-  exact h
+-#print axioms gaussian_read_other_degree
+-#print axioms gaussian_read_valid
+-#print axioms gaussian_read_invalid
++  change berezin _ (ExteriorAlgebra.ιMulti ℂ (2*m) (Pi.basisFun ℂ (Fin (2*m))) * gaussianExp A m)=1
++  unfold gaussianExp
++  rw [Finset.mul_sum,map_sum,Finset.sum_eq_single 0]
++  · simp only [Nat.factorial_zero,Nat.cast_one,inv_one,pow_zero,one_smul,mul_one,berezin_top]
++    have e : (fun i=>Pi.basisFun ℂ (Fin (2*m)) i)=(1:Matrix (Fin (2*m)) (Fin (2*m)) ℂ) := by
++      ext i j
++      simp [Pi.basisFun_apply,Matrix.one_apply,Pi.single_apply,eq_comm]
++    change Matrix.det (fun i=>Pi.basisFun ℂ (Fin (2*m)) i)=1
++    rw [e,Matrix.det_one]
++  · intro j hj hj0
++    rw [mul_smul_comm,map_smul,gaussian_read_other_degree A _ (by omega),smul_zero]
++  · intro hn
++    exact False.elim (hn (Finset.mem_range.mpr (by omega)))
+ #print axioms gaussian_integral_top
++
+ end
+ end XuGap.ActualU2GaussianIntegralRead
+--- historical/ActualU2GaussianProductRead.lean.txt
++++ src/XuGap/ActualU2GaussianProductRead.lean
+@@ -1,74 +1,7 @@
+ import XuGap.ActualU2ExteriorGaussianExpansion
+ namespace XuGap.ActualU2GaussianProductRead
+ noncomputable section
+-open scoped Matrix BigOperators
+-open ActualU2ExteriorBerezin ActualU2BerezinAnnihilation ActualU2ExteriorGaussianExpansion ActualU2OrderedSourceCongruence
+-open ActualFiniteSU2OverlapU01
+-def choiceEquiv (N k r:ℕ) :
+-    ((Fin k→Fin N) × (Fin r→Fin N×Fin N)) ≃ (Fin (k+r*2)→Fin N) where
+-  toFun g:=Fin.append g.1 (choicePair g.2)
+-  invFun g:=(fun j=>g (wordSlots k r (.inl j)),fun j=>(g (wordSlots k r (.inr (j,0))),g (wordSlots k r (.inr (j,1)))))
+-  left_inv g:=by
+-    apply Prod.ext
+-    · funext j
+-      change Fin.append g.1 (choicePair g.2) (wordSlots k r (.inl j))=_
+-      rw [show wordSlots k r (.inl j)=Fin.castAdd (r*2) j from rfl,Fin.append_left]
+-    · funext j
+-      apply Prod.ext
+-      · change Fin.append g.1 (choicePair g.2) (wordSlots k r (.inr (j,0)))=_
+-        rw [show wordSlots k r (.inr (j,0))=Fin.natAdd k (finProdFinEquiv (j,0)) from rfl,Fin.append_right]
+-        simp [choicePair]
+-      · change Fin.append g.1 (choicePair g.2) (wordSlots k r (.inr (j,1)))=_
+-        rw [show wordSlots k r (.inr (j,1))=Fin.natAdd k (finProdFinEquiv (j,1)) from rfl,Fin.append_right]
+-        simp [choicePair]
+-  right_inv g:=by
+-    funext j
+-    obtain ⟨a,rfl⟩:=(wordSlots k r).surjective j
+-    rcases a with a|⟨a,b⟩
+-    · change Fin.append _ _ (wordSlots k r (.inl a))=_
+-      rw [show wordSlots k r (.inl a)=Fin.castAdd (r*2) a from rfl,Fin.append_left]
+-      rfl
+-    · change Fin.append _ _ (wordSlots k r (.inr (a,b)))=_
+-      rw [show wordSlots k r (.inr (a,b))=Fin.natAdd k (finProdFinEquiv (a,b)) from rfl,Fin.append_right]
+-      fin_cases b <;> simp [choicePair] <;> rfl
++export Step17Source.Occupied.Flat (choiceEquiv expanded_gaussian_is_product ordered_word_gaussian_product)
+ 
+-theorem expanded_gaussian_is_product (k r:ℕ) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+-    (f:Fin k→Vec (k+r*2)) :
+-    exteriorExpandedGaussian k r A f=
+-      ((2:ℂ)^r*(r.factorial:ℂ))⁻¹ • (ExteriorAlgebra.ιMulti ℂ k f*quadraticSum A^r) := by
+-  unfold exteriorExpandedGaussian
+-  apply congrArg (fun x:Ext (k+r*2)=>((2:ℂ)^r*(r.factorial:ℂ))⁻¹ • x)
+-  rw [exterior_wedge_expand,quadratic_power_expand]
+-  simp only [Finset.sum_mul,Finset.mul_sum,smul_mul_assoc,mul_smul_comm,smul_smul,Finset.smul_sum]
+-  let H : ((Fin r→Fin (k+r*2)×Fin (k+r*2))×(Fin k→Fin (k+r*2)))→Ext (k+r*2) := fun h=>
+-    ((∏ j,A (h.1 j).1 (h.1 j).2)*(∏ j,f j (h.2 j))) • (ExteriorAlgebra.ιMulti ℂ k (fun j=>basisV (h.2 j))*ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair h.1 j)))
+-  change _ = ∑ x,∑ y,H (x,y)
+-  rw [←Fintype.sum_prod_type H]
+-  let e:=choiceEquiv (k+r*2) k r
+-  let E:= (Equiv.prodComm (Fin r→Fin (k+r*2)×Fin (k+r*2)) (Fin k→Fin (k+r*2))).trans e
+-  apply Fintype.sum_equiv E.symm
+-  intro g
+-  let h:=e.symm g
+-  change ((∏ j,f j (g (wordSlots k r (.inl j))))*∏ j,A (g (wordSlots k r (.inr (j,0)))) (g (wordSlots k r (.inr (j,1))))) •
+-    ExteriorAlgebra.ιMulti ℂ (k+r*2) (fun j=>basisV (g j))=
+-      ((∏ j,A (h.2 j).1 (h.2 j).2)*(∏ j,f j (h.1 j))) •
+-        (ExteriorAlgebra.ιMulti ℂ k (fun j=>basisV (h.1 j)) *
+-          ExteriorAlgebra.ιMulti ℂ (r*2) (fun j=>basisV (choicePair h.2 j)))
+-  have hh : g=Fin.append h.1 (choicePair h.2) := (e.apply_symm_apply g).symm
+-  rw [←exterior_concat,mul_comm (∏ j,A (h.2 j).1 (h.2 j).2)]
+-  congr 1
+-  have he : (fun j=>basisV (g j))=Fin.append (fun j=>basisV (h.1 j)) (fun j=>basisV (choicePair h.2 j)) := by
+-    funext j
+-    rw [hh]
+-    refine Fin.addCases (fun a=>?_) (fun a=>?_) j <;> simp [Fin.append_left,Fin.append_right]
+-  rw [he]
+-theorem ordered_word_gaussian_product (k r:ℕ) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+-    (f:Fin k→Vec (k+r*2)) :
+-    orderedWord (k+r*2) k A f =
+-      berezin _ (((2:ℂ)^r*(r.factorial:ℂ))⁻¹ • (ExteriorAlgebra.ιMulti ℂ k f*quadraticSum A^r)) := by
+-  rw [←expanded_gaussian_is_product,berezin_expansion_agrees]
+-#print axioms choiceEquiv
+-#print axioms expanded_gaussian_is_product
+-#print axioms ordered_word_gaussian_product
+ end
+ end XuGap.ActualU2GaussianProductRead
+--- historical/ActualU2GaussianWardUniqueness.lean.txt
++++ src/XuGap/ActualU2GaussianWardUniqueness.lean
+@@ -46,7 +46,7 @@
+       let g:=G.compAlternatingMap (ExteriorAlgebra.ιMulti ℂ d)
+       have hfg:f=g := by
+         apply AlternatingMap.coe_multilinearMap_injective
+-        apply Basis.ext_multilinear (Pi.basisFun ℂ (Fin N))
++        apply Module.Basis.ext_multilinear (fun _ => Pi.basisFun ℂ (Fin N))
+         intro a
+         simp only [AlternatingMap.coe_multilinearMap,LinearMap.compAlternatingMap_apply,Pi.basisFun_apply,f,g]
+         change F (ExteriorAlgebra.ιMulti ℂ d (fun j=>Pi.single (a j) (1:ℂ)))=
+@@ -58,7 +58,7 @@
+             simp at hcard
+             omega
+           rw [Function.Surjective] at hnot
+-          push_neg at hnot
++          push Not at hnot
+           obtain ⟨i,hi⟩:=hnot
+           let x:=ExteriorAlgebra.ιMulti ℂ d (fun j=>(Pi.single (a j) (1:ℂ):Vec N))
+           have hx:annihilation (LinearMap.proj i) x=0 := by
+@@ -79,7 +79,7 @@
+             (Fin.cons (A (Pi.basisFun ℂ (Fin N) i)) (Fin.cons (Pi.basisFun ℂ (Fin N) i) (fun j=>Pi.single (a j) (1:ℂ))))
+           simpa [ExteriorAlgebra.ιMulti_succ_apply,Matrix.vecTail,Function.comp_def,creation_apply,x] using hh
+         · rw [Function.Injective] at ha
+-          push_neg at ha
++          push Not at ha
+           obtain ⟨i,j,hij,hne⟩:=ha
+           have hz : ExteriorAlgebra.ιMulti ℂ d (fun j=>(Pi.single (a j) (1:ℂ):Vec N))=0 :=
+             AlternatingMap.map_eq_zero_of_eq _ _ (by rw [hij]) hne

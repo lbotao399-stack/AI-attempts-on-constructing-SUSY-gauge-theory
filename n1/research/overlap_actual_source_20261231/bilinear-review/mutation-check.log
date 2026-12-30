@@ -1,0 +1,6 @@
+both-chiral contact False correct -6 index/charge mutations 6 6
+both-chiral contact True correct -6 index/charge mutations 6 6
+rank 12 vacuum 720 same-source numerator/denominator checks 5
+rank 10 vacuum 0 same-source numerator/denominator checks 5
+rank 0 vacuum 0 same-source numerator/denominator checks 5
+PASS: exact finite polynomial checks; no physical claim or inverse used

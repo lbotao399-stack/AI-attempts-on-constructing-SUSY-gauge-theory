@@ -1,0 +1,35 @@
+/tmp/step17-source-combined/logs distinct 135 overlap with earlier 0
+/tmp/step17-supplement-combined/logs distinct 235 overlap with earlier 0
+/tmp/step17-third-combined/logs distinct 247 overlap with earlier 0
+/tmp/step17-fourth-combined/logs distinct 504 overlap with earlier 0
+ActualCorrectedHierarchy.log 0
+ActualMarkedCorrelation.log 8
+ActualMarkedProducts.log 21
+ActualMarkedRawRoster.log 9
+AuditCorrectedUniform.log 77
+AuditUniform.log 40
+BoxWords.log 0
+Combined.log 0
+CorrectedLinearity.log 0
+FineBoundaryTopology.log 4
+FineCoarseCrossing.log 12
+FineHaarSplit.log 7
+FineReflection.log 7
+FineReflectionWeight.log 6
+FineWilsonFactor.log 6
+LocalFromUniform.log 0
+LogBound.log 0
+MeanCorrection.log 0
+MidpointColorBinding.log 6
+OriginalActualRectangularThreeListContraction948.log 8
+OriginalActualThreeListArgumentMatrices948.log 10
+OriginalActualWickOrderedRecords851.log 11
+OriginalActualWickRecordCoverage851.log 8
+OriginalOffcapInheritedThreeListPair948.log 7
+RankBounds.log 0
+ReflectedFineHaar.log 9
+TranslatedJoint.log 5
+TranslatedModes.log 4
+UniformLocalized.log 4
+/tmp/step17-fifth-combined/logs distinct 256 overlap with earlier 0
+Union 1377

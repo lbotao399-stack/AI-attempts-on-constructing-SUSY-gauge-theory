@@ -1,0 +1,4 @@
+PASS 680 exact DFT coefficient factors, 512 rectangular partials, 32 product source matches, 32 arbitrary joint kernel matches, 96 multilinear laws, 32 product norm bounds.
+PASS 2520 cofinal containment, 7560 block reindexes, 560 strict scale inverses, 4000 crop cells, 40 glued linearity checks; 32 weighted shell identities.
+KILLED 8 mutations: wrong source phase sign, omit Fourier normalization, drop coupled source term, wrong position/source order, complex conjugate profile instead of linear, replace rectangle by diagonal frequencies, vacuum normalized by fiat, infer global constant from fixed compact box
+PASS finite support-only cutoff analogues: 640 tagged-product cases, 2560 Gram entries (eventual exact on finite grid), rank zero fixed.

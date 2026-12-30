@@ -1,0 +1,7 @@
+'Paper.Step12ActualAnnularTrace.unit_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.color_commutators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.native_casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.plane_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.sphere_moment_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.actual_angular_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAnnularTrace.actual_annular_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

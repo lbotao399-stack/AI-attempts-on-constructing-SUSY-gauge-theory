@@ -1,0 +1,11 @@
+--- historical
++++ native432
+@@ -1,6 +1,5 @@
+-import Mathlib.Analysis.InnerProductSpace.Projection
+-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+-import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
++import ActualLinkedIntegral
++import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+ namespace XuGap.ActualU2QuaternionicBasis
+ noncomputable section
+ open scoped InnerProductSpace

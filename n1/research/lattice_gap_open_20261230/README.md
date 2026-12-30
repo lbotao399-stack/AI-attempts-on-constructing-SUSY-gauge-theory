@@ -8,7 +8,7 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 
 **33 leaves are open.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
 
-- 8 about the family of couplings, the fields of `LatticeDag.Energy.FamilyEstimates`;
+- 8 about the family of couplings, the fields of `Recon.ScalarEstimates`;
 - 25 about one programme, the fields of `LatticeOpen.MasslessLeaves` (24 of them in `CommonLeaves`, `LatticeOpen/Leaves.lean`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
 
 | Group | Open leaves |
@@ -16,7 +16,7 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 | 1. Size of correlation functions on the large torus | `FilledCellsO`, `ManyFieldsO`, `ReflectionPositiveO` |
 | 2. Ordinary polynomials | the clause `zero` of `Contact` (`contactZero`) |
 | 3. Derivatives, field equations, rotations | `Derivatives`, `FieldEquations`, `WordRotationO`, `RotationsOnLabels` |
-| 4. The vacuum energy is zero | `PartitionBound`, `OnePoint`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `CouplingShift`, `EnergyGrowth`, `EnergyNonneg`, `FluxFormulaHalf` |
+| 4. The vacuum energy is zero | `PartitionBound`, `ScalarShift`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `CouplingShift`, `EnergyGrowth`, `EnergyNonneg`, `FluxFormulaHalf` |
 | 5. Short distances | `FreeLimitLevel`, `SectorFreeLimit`, `ShortDistanceFrame`, `RunningWitness`, `ExpansionBound` |
 | 6. Charges | `WardBesideHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `LatticeCharge` |
 | 7. The small torus | `TwistedPair`, `PeriodicEstimate`, `PeriodicDerivative`, `NullInP`, `SameExpansion` |
@@ -34,7 +34,11 @@ The gluino mass is exactly 0 on each lattice here, as in the notes and in the ar
 `FreeLimitLevel` stays in the list on purpose: its only use, the node `NullFields`, would also follow from `ShortDistanceFrame` and a finite statement that is not proved here (`LabelCount`: modulo the free null labels there are, up to each dimension, at most as many labels as free invariant polynomials).
 The note goes the other way and proves the frame FROM the free limit (Field equations, Theorem 1; Symmetry, Theorem 3), so that exchange would shorten the list and hide what has to be proved first.
 
-**Three leaves in a weaker form.** `final_of_open_weak` and `final_of_massless_weak` (`LatticeOpen/Weaker.lean`) are the same theorems with `WeakEstimates` in place of `FamilyEstimates`.
+**One leaf is exchanged.** `OnePoint`, a leaf of the DAG package, is no hypothesis here. In its place stands `ScalarShift`: one lattice at one bare coupling, read as two boxes of the family, has two scalars `u₀`,
+and the first exceeds the second by at most a constant times the volume. `OnePoint` follows by induction in the period (`Recon.OnePt.onePoint`). The number of leaves does not change. The exchange needs a longer range of the
+coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` below). A proof of `ScalarShift`, `CouplingShift` or `TwistBound` must not use `OnePoint` or the lower bound of the target note.
+
+**Three leaves in a weaker form.** `final_of_open_weak` and `final_of_massless_weak` (`LatticeOpen/Weaker.lean`) are the same theorems with `WeakEstimates` in place of `ScalarEstimates`.
 The number of open leaves is the same, 34 and 33. Three of them ask for less, by lemmas of [`mass_gap_u19_physical_sector_20261230`](../mass_gap_u19_physical_sector_20261230) (#2057):
 
 | Leaf | Weaker form | What is no longer asked |
@@ -75,7 +79,7 @@ OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are pap
 | `Trajectory.β_run` | the bare coupling grows like `(3/π²) log (1/a)` | OA Occupied running (4) |
 | `Trajectory.β_nonneg` | the bare coupling is not negative | OA Occupied trajectory §2, after (6) |
 | `CouplingFamily.rate` | the bare coupling grows with the parameter, at a rate between two positive constants. The upper bound follows from the leaf `CouplingRate`, the lower one is new | OA Occupied trajectory (6) |
-| `hI` with `Disk.hi` | the range of the coupling is longer than the shift `C₁` of the leaf `CouplingShift`, inside the disk on which that leaf's family is holomorphic | OA Vacuum energy (15): `C₁ < R/100` |
+| `hI` with `Disk.hi` | the range of the coupling is at least four times the shift `C₁` of the leaf `CouplingShift` (`lo + 4 C₁ ≤ hi`), inside the disk on which that leaf's family is holomorphic | OA Vacuum energy (15): `lo = 0`, `hi = R/8`, `C₁ < R/100` |
 | `Formulas.W_hol` | the subtracted scalar `u₀` is holomorphic in the parameter | OA Division small, after (1) |
 | `Renormalization.ren_bound` | the coefficients have canonical size up to `a^(-ε)`, uniformly in the period | #1905, from OA Schedule short distance |
 | `Renormalization.ren_dim` | a field contains only polynomials up to its own dimension | #1905 |

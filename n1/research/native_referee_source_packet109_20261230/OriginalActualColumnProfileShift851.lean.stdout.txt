@@ -1,0 +1,5 @@
+'OriginalActualColumnProfileShift851.total_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnProfileShift851.total_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnProfileShift851.profileRead_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnProfileShift851.profileRead_shift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnProfileShift851.shifted_total_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

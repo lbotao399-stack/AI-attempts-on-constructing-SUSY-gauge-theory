@@ -37,6 +37,7 @@ import Recon.Proof.FreeFacts
 import Recon.Proof.ScalarStep
 import Recon.Proof.SquareNotClosed
 import Recon.Proof.Partition
+import Recon.Compose.ScalarFamily
 
 /-!
 # `Final` from the open leaves
@@ -152,15 +153,16 @@ theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P
         frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a }
 
 /-- **`Final` from the open leaves.** The open leaves are the fields of `est` and of `OpenLeaves`. All other hypotheses fix the data: the lattices (`lat`), the partition functions on the complex disk
-(`S`, `form`), the range of the coupling (`h0`, `hI`), and for almost every coupling a programme on a thinning with the conditions `Renorm` and `ListConditions` on its fields and names. -/
+(`S`, `form`), the range of the coupling (`h0`, `hI`), and for almost every coupling a programme on a thinning with the conditions `Renorm` and `ListConditions` on its fields and names.
+The leaf `OnePoint` of `final_of_lattices` is replaced by `ScalarShift` (`Recon.OnePt.onePoint`), which needs `4 C₁` in `hI` instead of `C₁`. -/
 theorem final_of_open {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
-    (hI : fam.lo + C₁ < fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : Energy.FamilyEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
-    (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict (Energy.cut fam h0 hI).I, Q n δ)
-    (rest : ∀ δ ∈ (Energy.cut fam h0 hI).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
+    (hI : fam.lo + 4 * C₁ ≤ fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : Recon.ScalarEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
+    (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict (Energy.cut fam h0 (Recon.room h0 hI)).I, Q n δ)
+    (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
         ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ OpenLeaves P op D X n o) : Final := by
-  refine final_of_lattices lat hK S h0 hI form est Recon.partitionHolomorphic family closed small cond fun δ hδ hQ p c hp hc ch lower => ?_
+  refine final_of_lattices lat hK S h0 (Recon.room h0 hI) form (est.strong lat hK h0 hI form) Recon.partitionHolomorphic family closed small cond fun δ hδ hQ p c hp hc ch lower => ?_
   obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, h⟩ := rest δ hδ hQ p c hp hc ch lower
   have ex : ExplicitLattice P.tr j _ := ExplicitLattice.of_massless e (((lat.explicit δ).sub hp hc).sub hp' hc')
   have g := ex.grid a

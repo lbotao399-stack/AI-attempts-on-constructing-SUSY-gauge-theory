@@ -1,0 +1,5 @@
+'Paper.Step12ActualMeasuredSlope.actual_measured_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.Step12ActualMeasuredSlope.radial_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualMeasuredSlope.actual_measured_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]

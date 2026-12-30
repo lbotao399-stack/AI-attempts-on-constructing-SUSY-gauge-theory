@@ -1,0 +1,47 @@
+[
+  {
+    "module": "Mathlib.RingTheory.Nilpotent.Exp",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/.lake/packages/mathlib/Mathlib/RingTheory/Nilpotent/Exp.lean",
+    "sha256": "1cd3144ed1e739b410ca3c482ddf5e3a15ba692f56d2f20ba370e03be66e35b0"
+  },
+  {
+    "module": "Paper.Charge",
+    "source": "<workspace>/issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Charge.lean",
+    "sha256": "407441fd15452e1bff585e1fa05c34fb8e983a327fe9539f0c5b3b9863fcb48f"
+  },
+  {
+    "module": "Paper.Average",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Average.lean",
+    "sha256": "7181330677eff23d77206eb0265415087a8f13458b75e661b8c8b95b0f1c7b5d"
+  },
+  {
+    "module": "Paper.Wilson",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Wilson.lean",
+    "sha256": "4193cc1fd232d1f82b976106f38fbe8d772b0e5d4754e1e20bbabc23ef7ff57c"
+  },
+  {
+    "module": "Paper.Partition",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Partition.lean",
+    "sha256": "329640b3f69148bb47383557017f68d2de96cf6c9178c32f921bc9f1285d35f2"
+  },
+  {
+    "module": "Paper.Slope",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Slope.lean",
+    "sha256": "cc0981b2dea4cf666b8daf0a74906330bcb871a398584ff3e156cd42ac2c43f1"
+  },
+  {
+    "module": "Paper.Vary",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Vary.lean",
+    "sha256": "ab3c24b2e10b8f3c0e22fdf2958c192f87997bcf5c6261cd901f789fd7851c8b"
+  },
+  {
+    "module": "Paper.Invariance",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Invariance.lean",
+    "sha256": "571b04282fc16b7a857ecd8064913cc5e019a57bf37e287590bf5b184bb32c16"
+  },
+  {
+    "module": "Paper.Bilinear",
+    "source": "<workspace>/issue1655-review/step16-prep/owner/project/Paper/Bilinear.lean",
+    "sha256": "7ef81b5a9b3cab167d6c1e16adb8f5f49fb80ed091f452342b01f2477d724d3c"
+  }
+]

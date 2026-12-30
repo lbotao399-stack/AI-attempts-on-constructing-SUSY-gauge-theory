@@ -9,7 +9,7 @@ data that no hypothesis uses. A field that is itself such a structure is replace
 open Lean Elab Command Meta in
 elab "#conditions" : command => do
   let env ← getEnv
-  let skip : List Name := [``LatticeGap.Final, ``LatticeDag.Energy.FamilyEstimates, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+  let skip : List Name := [``LatticeGap.Final, ``Recon.ScalarEstimates, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
     ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
   let own (c : Name) : Bool := [`LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT].contains c.getRoot && !skip.contains c
   let mut todo : Array Name := #[]
