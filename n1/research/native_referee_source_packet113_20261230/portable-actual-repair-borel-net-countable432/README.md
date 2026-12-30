@@ -1,0 +1,7 @@
+# Actual original Repair1 Borel compact net and countable endpoint paths
+
+Four new native roots, 15 standard author reports. Exact prior topology/manifest/source-only delta, no objects. Lean4.32 trust0 warningsAsError, independent static ACCEPT U10 for all exact four source bytes. No grade.
+
+Actual original auxiliary one site-frame input: use inverse frame raw law, generated cell reference then undo same frame. Exact passing raw equality and plaquette cap, gauge invariance of full passing-cell fit. Compact actual finite frame space and closed original fit, raw passes closed by projection, finite first-fit Borel at fixed instruction record. True compact SU2 group net from finite open cover, finite product only actual cell vertices (card≤|net|^|vertices|), local boundary fit margin 2ε yields an actual net member using two-endpoint group triangle. No new global weak raw hypothesis or per-cell unrelated normalizer. Continuous boundary extension and complete joint schedule Borel separate.
+
+Complete countable actual endpoint A E^k B path products, each real physical path occurrence kept, exact signed regroup and positive row/column q^k geometric bound on all countable powers; genuine actual path coefficient weights≥1 needed for signed sum. No signed numerical cancellation treated as independent positive occurrence bound. All-depth original physical source instantiation remains separate.

@@ -1,0 +1,7 @@
+'Paper.axisSitePull_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSitePull_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualLinearAxisSwap_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualLinearAxisSwap_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualWilson_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualHermitianWilson_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualOverlap_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]

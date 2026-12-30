@@ -1,0 +1,5 @@
+'OriginalQuarter.original_magnetic_spinJ_antilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.original_magnetic_charge_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.magnetic_site_matching_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.magnetic_site_unique_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.magnetic_site_pairs_cover' depends on axioms: [propext]

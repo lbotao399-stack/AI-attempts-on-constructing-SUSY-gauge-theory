@@ -1,0 +1,22 @@
+# Actual original completed bilinear divergence contact equals the separated flux
+
+Important existing upstream source found at original immutable main4f1e0a9942dfad5a1d19be55a3e58a076a69f916: overlap_full_action_contacts_dec26.md blob8bfeb1bac0f827d795692e19a75b7237e6197959 (Contacts(1)–(7)), Projection blob477ac56aa43fbedf84ab6a8dc4b367103c7b766b, original schedule Derivative convention(8) blobfbdcb76d2c635202ced943ba9b9ca62f88abf29e, and full-action Fields/Pair/Return (same common growing original source). This binds the independently derived low/one-read local action to the existing actual *completed* polynomial contact prescription. It is stronger than the bare deletion estimate, not a claim that the standalone breaking counterterm is zero.
+
+Let J be the true conserved current of physical dimension7/2 on the original selected massless hierarchy, normalized by the actual reflected two-flux number a>0, so J_phys=a^-1/2 J. Let V denote its divergence as the **chosen profile derivative label**, using actual Derivative convention(8), of top9/2 and odd parity, not an independently renormalized polynomial column equal to it merely at separated points. Conservation makes V a null of the separated quotient of the actual full field/equation hierarchy; it has zero mean by odd parity. For one physical centered bilinear B of weight3, apply Contacts Theorem on A={0,B} with exterior W at a positive distance from both active profiles. The only nonempty incident set is {B}, and
+\[
+ w_A=9/2+3-4=7/2.
+\]
+The output parity is odd, lowest positive field weight7/2. Thus no scalar, no normal derivative |β|>0, no higher independent polynomial, and in the fixed output spin/charge line exactly one actual R^+ field by the earlier five-read rank. The full contact theorem, including its finite simultaneous detectors (6)(7), yields one fixed physical coefficient field C(B) in that line and identity
+\[
+ \omega(T(V(f),B(g))W)=\omega(O(C(B);fg)W)
+\]
+in the same completed scalar/field prescription, all W separated from active positions, with no spectator-dependent coefficient. The exterior word may itself have the genuine completed internal contacts. B is centered; odd output means no numerical mean term remains. The theorem applies to null labels **including profile derivatives** with the exact sublist prescription, not a replacement by an arbitrary independent polynomial.
+
+Choose f compact supported equal to 1 near supp g and zero near W. Actual derivative convention gives *exactly* T(V(f),B(g))=−Σ_μ T(J_phys,μ(∂_μ f),B(g)) by differentiating its own test before restriction/other products. Since the latter supports are disjoint, actual Products(§4) factorization gives the ordinary separated product for these two labels, with ordered physical sign and the existing exterior W. Consequently
+\[
+ \omega(O(C(B);g)W)=-\omega(J^{phys}_\mu(\partial_\mu f)B(g)W)
+ =-\omega(O(\mathsf q^{phys}B;g)W).
+\]
+The finite output weight7/2 quotient has no null direction (actual Short rank). Thus the genuine normalized completed divergence contact is exactly C(B)=−q_phys B in the original derivative sign convention. The reflected current gives the conjugate statement. No arbitrary contact counterterm may be added while preserving this derivative prescription and exact disjoint factorization. Equivalently, a different complete coincident convention would need to be separately related to this actual one, and the raw c_N(G;B) of Breaking(18) is not identified individually by this argument.
+
+The actual separated pair-to-field receiver19:40:53 and actual scalar/unit/chiral kernels19:37:00,19:37:32 give the coefficient field noncircularly on this same selected hierarchy. Full-action Fields/Flux provide independent existing actual all-weight source receipts (for higher input weights Pair subtracts its genuine lower second-label component and Return uses dimensional filtered inverse, not the low-weight direct q error). Contacts(6)(7) bounds and determines the *total assembled* physical contact by the same finite actual detector matrix even if bare components grew. Hence the fixed-unit original B Ward action extends to this specified completed divergence contact, not only separated points. This source is conditional on actual selected Columns, Products, full equations/null hierarchy, complete marked estimates and their limits as explicitly required by Contacts. It does not prove these primitive sources, or transfer them to the altered paper hard-two law. No appeal to constructed global Q or a guessed bare vanishing counterterm.

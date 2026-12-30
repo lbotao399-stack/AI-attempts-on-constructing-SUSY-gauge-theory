@@ -1,0 +1,12 @@
+'XuGap.OriginalActualSelectedRowsScoreJets432.actual_selected_covariance_rows_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedRowsScoreJets432.actual_selected_mean_rows_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedRowsScoreJets432.actual_source_incident_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedRowsScoreJets432.actual_selected_rows_cov_mean_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

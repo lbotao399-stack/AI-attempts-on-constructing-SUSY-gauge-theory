@@ -1,0 +1,4 @@
+'XuGap.originalPosSemidefScalar944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalDiagonalHalfPrecision944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalActualEndpointGaussian944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCovariancePrecisionFloor944' depends on axioms: [propext, Classical.choice, Quot.sound]

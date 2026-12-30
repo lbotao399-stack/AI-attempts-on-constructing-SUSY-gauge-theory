@@ -21,8 +21,13 @@ PROOFS = [HERE.parent / f"{x}_20261230" for x in (
     "schwartz_kernel", "reconstruction_leaves", "lattice_moves", "point_forms", "sector_root", "limit_form_bounded", "sector_vacuum", "sector_charges",
     "flux_real_time", "torus_ward_sum", "shell_transfer", "chessboard", "ward_real_time")]
 PHYSICAL = HERE.parent / "mass_gap_u19_physical_sector_20261230"  # upstream's: the weaker forms of three leaves
+SECTOR = HERE.parent / "mass_gap_u18_normalized_sector_20261230"  # upstream's: the count of free polynomials. Only the files below FreeRank: others have the names of files in PHYSICAL
+COUNT = """CentralPolynomial ColourAction ColourMean ColourVolume FiniteSeparation FreeDimensions FreeRank GaugeSolutions GradedRead InvariantLift JetCoefficient JetPolynomial
+    JetRows JetSymbols LeadingJet LinearRead MaxwellWave NameJets PolarBases PolarImage Polarization RadialWave ScaleJets SectorKernel SuperInterpolation SuperValues SymbolNull
+    WavePower WavePrimitive WaveProjection WeylWave WordBlocks WordLift""".split()
+LIFT = HERE.parent / "mass_gap_d01_residual_plus_transfer_20261230"  # upstream's: used by the count
 ORDERED = HERE.parent / "mass_gap_d01_ordered_mass_comparison_20261230"  # upstream's: strictly positive masses
-THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -44,6 +49,8 @@ def sources(gap):
             files[top + Path(x).stem] = HERE.parent / x
     files.update(("XuGap." + p.stem, p) for p in (DAG / "Shims").glob("*.lean"))
     files.update(("PhysicalSector." + p.stem, p) for p in PHYSICAL.glob("*.lean"))
+    files.update(("PhysicalSector." + x, SECTOR / f"{x}.lean") for x in COUNT)
+    files.update(("MassLift." + p.stem, p) for p in LIFT.glob("*.lean"))
     files.update((f"{top}.{p.stem}", p) for top, d in (("OrderedMass", ORDERED), ("PositiveMass", ORDERED / "positive")) for p in d.glob("*.lean"))
     for root in (GAP, DAG, *PROOFS, HERE):
         for p in root.rglob("*.lean"):
@@ -66,7 +73,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "OrderedMass", "PositiveMass"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()

@@ -1,0 +1,4 @@
+'XuGap.ActualNativeQuaternionChord851.relativeTraceDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionChord851.relativeChordEuclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionChord851.chordEuclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeQuaternionChord851.nativeChordMul' depends on axioms: [propext, Classical.choice, Quot.sound]

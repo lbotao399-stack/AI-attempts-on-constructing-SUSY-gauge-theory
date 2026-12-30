@@ -1,0 +1,5 @@
+'OriginalQuarter.tensorMat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.tensorMat_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.tensorRot_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.tensorMat_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.tensorRot_central' depends on axioms: [propext, Classical.choice, Quot.sound]

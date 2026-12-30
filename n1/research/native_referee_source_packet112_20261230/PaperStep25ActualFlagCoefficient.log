@@ -1,0 +1,8 @@
+'Paper.Step25ActualFlagCoefficient.exponents_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualFlagCoefficient.exponents_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualFlagCoefficient.flagMonomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualFlagCoefficient.actual_flag_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualFlagCoefficient.actual_full_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualFlagCoefficient.actual_full_coefficient_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

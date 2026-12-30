@@ -1,0 +1,4 @@
+'OriginalQuarter.standardLeft_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.standardLeft_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.trivialBlock_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.trivialBlock_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

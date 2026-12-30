@@ -1,0 +1,4 @@
+'XuGap.ActualRepairColorWord851.cycLeftCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.cycRightCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.cycRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualCyclicGapDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Paper.actual_weighted_axisSwap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_latticeIntegral_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_expectation_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwapPairFrame_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwap_pair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwap_contact_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_original_contact_axisSwap' depends on axioms: [propext, Classical.choice, Quot.sound]

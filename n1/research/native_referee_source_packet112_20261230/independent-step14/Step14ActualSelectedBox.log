@@ -1,0 +1,2 @@
+'Paper.FixedPeriod.actual_fixedPeriod_selected_uniform_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.actual_growingPeriod_eventually_noWrap' depends on axioms: [propext, Classical.choice, Quot.sound]

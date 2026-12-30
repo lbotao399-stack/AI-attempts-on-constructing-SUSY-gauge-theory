@@ -1,0 +1,18 @@
+'OriginalActualMeasuredEndOrderedPairs432.actualAggregateProduct_coef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMeasuredEndOrderedPairs432.actualAggregateProduct_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMeasuredEndOrderedPairs432.actualAggregateProduct_absPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMeasuredEndOrderedPairs432.actualSwapDerivative_coef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMeasuredEndOrderedPairs432.actualSwapDerivative_absPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMeasuredEndOrderedPairs432.actualMeasuredMixedAE_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

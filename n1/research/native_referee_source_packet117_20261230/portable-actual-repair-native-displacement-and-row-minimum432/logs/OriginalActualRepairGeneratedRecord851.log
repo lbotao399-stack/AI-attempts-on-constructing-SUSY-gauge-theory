@@ -1,0 +1,6 @@
+'XuGap.ActualRepairInstructionOrbit851.generatedInstructionExists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualGeneratedNearbyRecordDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

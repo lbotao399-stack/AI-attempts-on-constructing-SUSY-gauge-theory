@@ -1,0 +1,31 @@
+# Equal-chirality two-current/two-W lower H compatibility by actual grading and Spin symmetry
+
+This is the complementary case to the mixed-current K=0 construction. Work on SAME original selected law, actual Spin-covariant derivative-compatible finite prescription, original FullAction Ward(5), Orders(5), actual e=0 and previously paid singleton/W/B/R-W contacts. No claim for original fixed signed-axis numeric values or all current-containing words.
+
+Take both q currents of left chirality, with two external W. Scalar charge allows only two W+ or two W−; mixed W charge is forbidden. Mirror applies to both right chirality. In either case let \(r_{\alpha\beta}(U,V)\) be the current-momentum-zero numerical residual of the lower product with outer q_α current, actual even inner singleton field \(I_\beta(U)=C(V_\beta,U)=-q_\beta U\), and surviving W=V in that order. It is a polynomial of the SINGLE remaining independent relative vector p of the two external positions, of even order ≤4. The actual same-law inner derivative/profile fields, when present, are retained.
+
+A numerical pair correction on the actual two inner output fields shifts
+\[
+ r_{\alpha\beta}(U,V)\quad\hbox{and}\quad
+ r_{\beta\alpha}(V,U)
+\]
+by the same scalar (with p→−p on the switched order), because both outputs are EVEN and the proper singleton contribution to the lower integrated contact has the same sign in both words. Define their measured invariant difference
+\[
+ \Delta_{\alpha\beta}(U,V;p)
+   =r_{\alpha\beta}(U,V;p)-r_{\beta\alpha}(V,U;-p).
+\]
+Actual equal-chirality Ward(5) on the original completed two-W list, in the current-plateau coefficient form, states that the sum of both odd action orders is zero. Its proper singleton nested numeric terms give exactly
+\[
+ \Delta_{\alpha\beta}(U,V;p)+\Delta_{\beta\alpha}(U,V;p)=0 .
+\]
+This is the same signed singleton expansion as in the mixed case, but right side is zero directly by the actual equal-chirality full local algebra (not translation). Joint inner W,W action has odd top7/2 output with its already paid singleton numerical divergence, so contributes zero. The identity holds on the genuine field/profile coefficient arrays in original Ward(5), not just on separated matrix elements.
+
+By definition \(\Delta_{\beta\alpha}(V,U;-p)=-\Delta_{\alpha\beta}(U,V;p)\). With the just-proved antisymmetry in current indices this means \(\Delta_{\alpha\beta}(V,U;-p)=\Delta_{\alpha\beta}(U,V;p)\). The antisymmetric current spinor indices fuse to SU(2)_L singlet. Since both W have the SAME spin3/2 chirality, the remaining field-spin tensor has only one nontrivial SU(2) factor, decomposing as spin0,1,2,3. A Spin-covariant scalar polynomial in one relative vector can pair that tensor only in the spin0 summand: symmetric powers of the vector contain only equal left/right spins. This forces even derivative degree, as already dictated by inversion. But the spin0 component of two spin3/2 fields is antisymmetric under their interchange (the SU(2) invariant pairs three epsilon factors; exchange sign (−1)^3). The momentum reflection p→−p is + on every even-degree polynomial. Thus this only possible coefficient is antisymmetric under the same W exchange under which Δ was just proved symmetric. Hence \(\Delta=0\) exactly, for BOTH allowed W charge patterns. This is a concrete same-law scalar compatibility identity, not assuming qαqβ U independently vanishes or replacing any sequential separated equation inside products.
+
+For two opposite W−, the actual I_-(q,W−) has the injective physical spin-(1/2,3/2) image already proved by original free nonzero and same-law Short, with no lower derivative normal contact in the Spin prescription. Thus every lower residual r can be removed by a single numerical pair correction on the two actual I_- images, via their true inverse input tensor. The just-proved Δ=0 is exactly the required even pair swap consistency, including the actual relative momentum reversal. The correction has degree≤4 allowed by weight-four pair cap4. Invariant extension by zero onto genuine physical complement and nil derivative labels is the same actual finite prescription as before.
+
+For two same-side W+, each inner contact has spin-two actual I2 image and spin-one actual top-four/lower-normal derivative R terms. The full W/R numerical divergence source with this q and W+ was already paid by actual transverse traceless current-W correction and full current momentum homotopy in the mixed K note20:45:45, so its literal derivative/profile versions vanish also. At the two-position residual with a spin-two I2 inner field, the outer q⊗W+ component of spin1 cannot pair to a scalar polynomial: both are undotted spin only and spin2⊗spin1 has no singlet, while the single relative vector symmetric powers only have equal left/right spin. Thus the remaining lower residual factors through the actual spin-two image on BOTH slots. This image is injective by the exact original free pure-curvature amplitude and actual Short; assign its one even-even pair scalar correction by the same Δ=0 compatibility. Reflection defines the right-chirality mirror. No separate choice of simultaneous same pair values.
+
+The remaining current-momentum ideal parts on the actual lower three-label current/I/W words are eliminated by the one-current polynomial homotopy with actual image types and derivative R version; these words contain only one current. The even inner images and W type are now fixed genuine physical fields, so the local scalar correction on their lower product is one tensor on all actual q input labels, not an independent fitted coefficient. Use literal profile derivative extension for the actual same-side R normal terms. By original Orders one-block reduction all four composed scalar H terms are then zero, and the last joint inner W,W terms give paid singleton numbers. Hence actual \(\mathcal K=0\) also in these two equal-chirality outer cases in the chosen Spin/derivative scheme.
+
+The remaining outer own-current-momentum restrictions can then be treated by a transverse lower sublist correction as in the mixed case; the joint high-spin projection rather than single-slot inverse is needed when both W have the same spin side as q. That next step is not claimed here. No all-field number closure or fixed original numerical equality follows.

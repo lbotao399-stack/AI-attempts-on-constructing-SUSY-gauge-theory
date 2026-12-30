@@ -1,0 +1,7 @@
+'XuGap.ActualRepairColorWord851.actualProperCyclicFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualCycleProductMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualPhysicalProperShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

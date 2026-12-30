@@ -1,0 +1,109 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact component b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curvature 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    },
+    "exact Repair1 0c74eb20": {
+      "manifest_sha256": "0c74eb20b13fa08db0545f7062ac5f67dc954df89b18a4ec39c91905ff25c4e6",
+      "environment": "REFERENCE_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualRepairFramedReference851",
+    "OriginalActualRepairReferenceMeasurable851",
+    "OriginalActualRepairLocalNet851",
+    "OriginalActualCountableSandwichPath851"
+  ],
+  "all_sources": {
+    "OriginalActualRepairFramedReference851": {
+      "source": "OriginalActualRepairFramedReference851.lean",
+      "sha256": "ce1324373d89c9ecc4479e90bdcc2e8e09efa5c1e806992ca3e2599b01610346",
+      "log": "logs/OriginalActualRepairFramedReference851.log",
+      "log_sha256": "ee2efccebbb50784d87302c7bd1e44272f4bd43cf4670ca7ffe5eb9527c64d82",
+      "imports": [
+        "OriginalActualRepairReferenceGenerated851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "2aba813d0e77678fc92eaf4fd4b7b2e78610c6e2097327d7016ae20ad533c4d8",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New actual original native Repair(1) compact local proof or actual countable endpoint complete path source Dec30. True original source identities, exact prior manifests."
+    },
+    "OriginalActualRepairReferenceMeasurable851": {
+      "source": "OriginalActualRepairReferenceMeasurable851.lean",
+      "sha256": "5c0dd4fbbf12712f99e3820632203524e13b7e51cc1bf0c938e402596b358446",
+      "log": "logs/OriginalActualRepairReferenceMeasurable851.log",
+      "log_sha256": "103fe45b89f764e14789ba272eb80e92d50d7b9f05608eca07e6c36c1f572291",
+      "imports": [
+        "OriginalActualRepairReferenceSchedule851",
+        "Mathlib.Topology.Maps.Proper.Basic",
+        "Mathlib.Tactic.FunProp"
+      ],
+      "object_sha256": "e3b65b218fb29ab0b965cda1d924becaef90b73b3f626de3d855756ce783bbf2",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New actual original native Repair(1) compact local proof or actual countable endpoint complete path source Dec30. True original source identities, exact prior manifests."
+    },
+    "OriginalActualRepairLocalNet851": {
+      "source": "OriginalActualRepairLocalNet851.lean",
+      "sha256": "6758f657f77cbac0fb2cbec8a300a4240707c1b7de838ab49805ace67872a17a",
+      "log": "logs/OriginalActualRepairLocalNet851.log",
+      "log_sha256": "6b564ee099a2e828ff9987b5aa2f86a39eaedba9db19b62aef05bbf3daecb17a",
+      "imports": [
+        "OriginalActualRepairReferenceMeasurable851",
+        "OriginalActualRepairFramedReference851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "3002e030b7683392d98a77229e803dc4222c44829f79b3f66f684c951a0b622f",
+      "author_exit": 0,
+      "reports": 5,
+      "provenance": "New actual original native Repair(1) compact local proof or actual countable endpoint complete path source Dec30. True original source identities, exact prior manifests."
+    },
+    "OriginalActualCountableSandwichPath851": {
+      "source": "OriginalActualCountableSandwichPath851.lean",
+      "sha256": "cee3514870c251158a27486afa5acf134a9fdcd96d7aea6c94879737e24d1c75",
+      "log": "logs/OriginalActualCountableSandwichPath851.log",
+      "log_sha256": "39e1788aa98c1671b3cbdb55e59f83de1709d0dca1f1f064339f37fcb82f1477",
+      "imports": [
+        "OriginalActualCountableColumnPath948",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "f20ae3e32a354553396bb8131d39e8ca1f0e34c316023f794424e886974d682d",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New actual original native Repair(1) compact local proof or actual countable endpoint complete path source Dec30. True original source identities, exact prior manifests."
+    }
+  }
+}

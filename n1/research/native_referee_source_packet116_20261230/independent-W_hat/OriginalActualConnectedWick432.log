@@ -1,0 +1,11 @@
+'OriginalActualConnectedWick432.actualExtendSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.actualConnectedRecordValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.actualFirstContract_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.connectedTwo_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.connectedTwo_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.connectedFour_openThree_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualConnectedWick432.connectedFour_openOne_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.connectedFour_total_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedWick432.actualNativeSlotConnected' depends on axioms: [propext, Classical.choice, Quot.sound]

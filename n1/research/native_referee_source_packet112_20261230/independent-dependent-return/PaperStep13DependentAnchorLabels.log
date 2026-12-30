@@ -1,0 +1,6 @@
+'Paper.Step13DependentAnchorLabels.anchor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13DependentAnchorLabels.label_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13DependentAnchorLabels.label_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13DependentAnchorLabels.disk_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13DependentAnchorLabels.bounded_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13DependentAnchorLabels.anchor_label_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]

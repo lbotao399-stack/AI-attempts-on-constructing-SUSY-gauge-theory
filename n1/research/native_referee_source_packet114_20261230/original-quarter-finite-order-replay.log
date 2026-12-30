@@ -1,0 +1,3 @@
+'OriginalQuarter.finiteOrder_eq_one_of_geom_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.eventually_eq_one_of_finiteOrder_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.finiteOrder_similarity_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

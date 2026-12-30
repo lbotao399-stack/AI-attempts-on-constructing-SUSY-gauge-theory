@@ -1,0 +1,4 @@
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFramePlaquetteChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameRootRoute' depends on axioms: [propext, Classical.choice, Quot.sound]

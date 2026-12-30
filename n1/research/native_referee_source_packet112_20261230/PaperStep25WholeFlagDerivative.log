@@ -1,0 +1,10 @@
+'Paper.Step25WholeFlagDerivative.collar_zero_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.wilsonCollar_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.real_collar_zero_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.wholeFlag_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.wholeFlag_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.wholeFlagMark_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.coefficient_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25WholeFlagDerivative.coefficient_external_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

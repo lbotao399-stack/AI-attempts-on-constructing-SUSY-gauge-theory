@@ -1,0 +1,3 @@
+'XuGap.ActualRepairInstructionOrbit851.recordOffsetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.signedBallEquiv' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.signedDisplacementRead' depends on axioms: [propext, Quot.sound]

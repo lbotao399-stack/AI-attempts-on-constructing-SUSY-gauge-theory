@@ -1,0 +1,15 @@
+'XuGap.OriginalActualSelectedHigherScoreSource432.term_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedHigherScoreSource432.terms_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedHigherScoreSource432.protectedBell_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedHigherScoreSource432.protectedBell_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedHigherScoreSource432.actual_higher_score_supplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

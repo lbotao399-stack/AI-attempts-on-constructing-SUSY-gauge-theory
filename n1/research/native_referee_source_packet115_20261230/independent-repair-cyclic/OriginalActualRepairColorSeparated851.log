@@ -1,0 +1,6 @@
+'XuGap.ActualRepairColorWord851.openLawMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.cycLawMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualGapExpectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualCyclicCutExpectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualSeparatedRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualCyclicSeparatedRuns' depends on axioms: [propext, Classical.choice, Quot.sound]

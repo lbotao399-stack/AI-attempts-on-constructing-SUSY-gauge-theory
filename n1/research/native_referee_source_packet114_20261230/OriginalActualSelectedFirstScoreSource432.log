@@ -1,0 +1,9 @@
+'XuGap.OriginalActualSelectedFirstScoreSource432.protectedScore_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedFirstScoreSource432.protectedScore_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedFirstScoreSource432.actual_first_score_supplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

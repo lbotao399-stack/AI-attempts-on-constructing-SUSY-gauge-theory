@@ -1,0 +1,4 @@
+'XuGap.ActualRepairColorWord851.cyclicProperReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.CReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualCyclicLawRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualCyclicLawReverse' depends on axioms: [propext, Classical.choice, Quot.sound]

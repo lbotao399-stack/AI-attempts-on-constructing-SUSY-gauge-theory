@@ -1,0 +1,5 @@
+'XuGap.ActualRepairFramedReference851.framedReferenceCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairFramedReference851.framedReferencePassingRaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairFramedReference851.passGaugeInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]

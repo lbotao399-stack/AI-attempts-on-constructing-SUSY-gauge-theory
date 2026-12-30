@@ -1,0 +1,4 @@
+'Paper.actual_axis_permutation_Haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axis_swap_WilsonFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.orientedWilsonProduct_eq_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axis_permutation_wilsonWeight' depends on axioms: [propext, Classical.choice, Quot.sound]

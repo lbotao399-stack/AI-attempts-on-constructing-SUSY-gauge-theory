@@ -1,0 +1,7 @@
+'Paper.permuteSite_step' depends on axioms: [propext, Quot.sound]
+'Paper.actual_ap_permuted_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.permuteSite_constantCut' depends on axioms: [Quot.sound]
+'Paper.permuteSite_fineSite' depends on axioms: [propext, Quot.sound]
+'Paper.actual_fermionLinks_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_plaquette_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_plaquette_swap_axes' depends on axioms: [propext, Classical.choice, Quot.sound]

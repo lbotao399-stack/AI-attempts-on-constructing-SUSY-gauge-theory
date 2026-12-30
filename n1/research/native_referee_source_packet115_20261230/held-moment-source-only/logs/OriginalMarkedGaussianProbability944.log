@@ -1,0 +1,6 @@
+'XuGap.originalGaussianProbability944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianDistinctPhysicalTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianPartitionPositive944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianIntegrable944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianLIntegral944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianMomentBound944' depends on axioms: [propext, Classical.choice, Quot.sound]

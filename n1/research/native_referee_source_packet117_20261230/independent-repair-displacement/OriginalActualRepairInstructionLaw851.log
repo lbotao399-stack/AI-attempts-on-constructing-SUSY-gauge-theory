@@ -1,0 +1,7 @@
+'XuGap.ActualRepairInstructionOrbit851.allDisplacementMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.physicalLiftProper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.scaledMarkMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.instructionMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.positiveInstructionProper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

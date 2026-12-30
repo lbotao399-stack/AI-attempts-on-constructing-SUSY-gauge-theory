@@ -1,0 +1,15 @@
+# Exact convergence of the separate same-law forward and clover reading fits
+Use actual finite terminal graph 7a563090, Fields/Columns true low + higher block estimates on the SAME physical selected source. The earlier caveat was that raw forward and clover need not have equal numerical Z; a small near-top reading difference can be amplified by a long prefix product. We can prove equal limiting NORMALIZED field insertions without proving equality of these raw matrices.
+
+At each soft stage use the same exact decomposition G_s(V)⊕ker P_s and same true normalized blocks A_s,B_s,C_s,D_s, with A_s−I,B_s,D_s=O(C_j/L_s), C_s=O(C_j), scalar ell_s separated. The two actual top source spaces (literal forward and symmetric clover) each admit their own normalized right inverse graph G_N+R_N^f and G_N+R_N^c, with bounded true marked norm and P_N R_N^*=0. The individual physical top raw read matrices are inverted separately. Transport each by the same actual linear T_s and its exact scalar, then normalize the read at each step: 
+ M_s^a=A_s+B_s R_{s+1}^a, R_s^a=(C_s+D_sR_{s+1}^a)(M_s^a)^{-1}, a=f,c.
+Both graphs have the previously proven fixed neighboring cap K_j, with inverse M_s^a uniformly bounded by 4/3 under actual pre-L choices.
+
+Exact subtraction, preserving multiplication order:
+ (R_s^f−R_s^c) M_s^c = (D_s−R_s^f B_s)(R_{s+1}^f−R_{s+1}^c).
+Proof: subtract equations R_s^a M_s^a=C_s+D_s R_{s+1}^a and use M_s^f−M_s^c=B_s(R_{s+1}^f−R_{s+1}^c). Thus
+ ||R_s^f−R_s^c|| ≤ (4/3)||D_s−R_s^f B_s||||R_{s+1}^f−R_{s+1}^c||
+ ≤ C'_j L_s^{-1} ||R_{s+1}^f−R_{s+1}^c||.
+Take true finite neighboring ratio demands C'_j≤L_s^ε in the same schedule, not a fit per source. For each fixed reference r, terminal graph difference tends to zero at least M_{r,N}^{-1+ε} times the actual bounded/subpower top graph norm. This avoids any conjugation by a long relevant prefix: we are comparing the exactly normalized graph after re-reading, not relative products M_f M_c^{-1}.
+
+At a fixed reference level r choose both numerical normalizers to give P_r=I; they have respective raw matrices Z_N^f,Z_N^c with no assumed equality. The actual one-field arrays at r then differ only by the decaying zero-read graph, and their physical continuum insertion agrees by true marked source/product continuity below r. For a finite separated word use one distinguished difference at a time; any connected multi-input origin above r is suppressed by actual source distance cover/higher terms, as in the original Columns/Products same-law comparison. This requires the complete same-law marked products with genuine external support and same vacuum, not generic factorization of a physical conditional field product. At fixed period take the same cutoff subsequence; selected volume limit afterward. Thus the auxiliary clover current normalized equivariantly and literal forward external fields can share a fixed physical continuum read dictionary without asserting their bare Z equal. This is a precise receiver of the actual source hypotheses; no independent regulator or new full Step25.

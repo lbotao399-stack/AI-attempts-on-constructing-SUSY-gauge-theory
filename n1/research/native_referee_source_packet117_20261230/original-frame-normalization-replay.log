@@ -1,0 +1,2 @@
+'OriginalQuarter.physical_model_derivatives' depends on axioms: [propext]
+'OriginalQuarter.frame_letter_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

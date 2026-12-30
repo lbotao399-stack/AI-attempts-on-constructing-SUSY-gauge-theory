@@ -1,0 +1,6 @@
+'XuGap.ActualRepairColorWord851.actualLeafMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualJointLeafMarginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualArbitraryLeafTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualArbitraryCyclicLeafTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
