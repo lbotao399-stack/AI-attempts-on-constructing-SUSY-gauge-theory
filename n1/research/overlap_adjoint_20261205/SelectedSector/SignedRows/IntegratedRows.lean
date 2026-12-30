@@ -17,7 +17,7 @@ variable {Y Seed F B C K A H Fr De Tag Pr : Type}
     [Fintype K] [Fintype A] [Fintype H] [Fintype De] [Fintype Tag] [Fintype Pr]
     [DecidableEq C]
     {γ ι κ χ : Type} [Fintype γ] [Fintype ι] [DecidableEq ι] [Fintype κ] [Fintype χ]
-local instance (sites : Seed → Finset Y) (r : ℝ) :
+local instance integratedRowsSeedDecidableEq (sites : Seed → Finset Y) (r : ℝ) :
     DecidableEq (originalFullSeedComponent851 sites r) := Classical.decEq _
 variable (G1 : ActualOwnerGeometry (Y := Y) (Seed := Seed) (F := F) (B := B) (C := C)
       (K := K) (A := A) (H := H) (Fr := Fr) (De := De) (Tag := Tag) (Pr := Pr))
