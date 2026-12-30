@@ -63,7 +63,7 @@ local notation "Zt"=> H.trot
 local notation "Yt"=> H.room
 theorem neutral_group (i : Eire.Troupe S r (Words S)) (C : Eire.Ride S) :
     Neutral ((GroupD Mk A₀ T₁ (H₁:=H₁) D_ u U_ w').blazon x H.post i C) := by
-  refine Eire.Dress.neutral_blazon _ _ _ (fun i => still_paint _ _ _ _ _ _ _ w' _ _) (fun i j => ?_) (fun i j => ?_) i C
+  refine Eire.Dress.neutral_blazon _ _ _ (Eire.Dress.still_song (GroupD Mk A₀ T₁ (H₁:=H₁) D_ u U_ w') w') (fun i j => ?_) (fun i j => ?_) i C
   · exact Neutral.mul (Neutral.hollow _) (Neutral.exp (neutral_boat _))
   · rcases j with j|j
     · exact Neutral.sub (Neutral.hollow _) Neutral.one

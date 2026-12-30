@@ -1,1 +1,1 @@
-{"upstream": "81d67d413756fb6a77b6ba63226929cf5103d30abd4c8e644d44b35bab2ce2d9", "result": "33c6c1ba435323598506ab50e7b8b85dfd20c7dc4c2df7e16f78f7fd3e542246", "edits": [[57, 109, 109, "fun i=>Neutral.one.smul _,"]]}
+{"upstream": "81d67d413756fb6a77b6ba63226929cf5103d30abd4c8e644d44b35bab2ce2d9", "result": "8e35f03590cebc4c025bcdd01f189716e8030327204b2e9a02cfd94407aa6287", "edits": [[57, 109, 109, "fun i=>Neutral.one.rsmul _,"]]}

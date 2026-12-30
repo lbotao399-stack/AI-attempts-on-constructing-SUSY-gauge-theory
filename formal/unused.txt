@@ -200,7 +200,6 @@ YM.CF.Hype.Quiet
 YM.CF.Iva.King
 YM.CF.Liss.Sir
 YM.CF.Lor.Haven
-YM.CF.Oath.Sum
 YM.CF.Paxos.Luz
 YM.CF.Pith.Cose
 YM.CF.Pith.Vis
@@ -217,7 +216,6 @@ YM.CF.Robin.Rook
 YM.CF.Robin.She
 YM.CF.Robin.Tint
 YM.CF.Robin.Um
-YM.CF.Salt.Laws
 YM.CF.Sere.Mast
 YM.CF.Sere.Ward
 YM.CF.SharedProbes.Inputs
