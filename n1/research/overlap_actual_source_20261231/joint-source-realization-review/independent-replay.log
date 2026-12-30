@@ -1,0 +1,72 @@
+===== BoxKernel =====
+'Step17Prep.JointRealization.BoxTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.mode_source_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.kernelTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.boxKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.boxKernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BoxKernel EXIT0
+===== BlockFubini =====
+'Step17Prep.JointRealization.blockEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.block_measurePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.cubeCoeff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+BlockFubini EXIT0
+===== ProductAgreement =====
+<workspace>/issue1655-review/step17-source-prep/joint-source-realization/ProductAgreement.lean:32:21: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Prep.JointRealization.box_product_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.rectangle_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.rectangular_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.boxKernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProductAgreement EXIT0
+===== PhysicalMultilinear =====
+'Step17Prep.JointRealization.physicalMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.flatMulti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.liftFlat_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.flatMulti_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalMultilinear EXIT0
+===== PhysicalLocal =====
+'Step17Prep.JointRealization.exists_strict_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.in_physicalBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.physicalKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.physicalKernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.physicalKernel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalLocal EXIT0
+===== CommonBox =====
+'Step17Prep.JointRealization.common_span_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.common_product_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.physicalKernel_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CommonBox EXIT0
+===== CompactRealization =====
+'Step17Prep.JointRealization.compactValue_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.compactKernelPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.compactKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.compactKernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompactRealization EXIT0
+===== HierarchyRealization =====
+<workspace>/issue1655-review/step17-source-prep/joint-source-realization/HierarchyRealization.lean:94:8: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Prep.JointRealization.compactKernel_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.realizedHierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.realized_word_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.hierarchy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.realizedHierarchy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+HierarchyRealization EXIT0
+===== CompactBounds =====
+'Step17Prep.JointRealization.flattenTest_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.compactKernel_localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompactBounds EXIT0
+===== CorrectedConsumer =====
+'Step17Prep.JointRealization.constructedCompactConnectedPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+CorrectedConsumer EXIT0
+===== FullCorrectionReceiver =====
+'Step17Prep.JointRealization.productPSD_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.fullPSD_of_compact_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.constructedConnectedJointPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointRealization.hierarchyTranslation_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+FullCorrectionReceiver EXIT0

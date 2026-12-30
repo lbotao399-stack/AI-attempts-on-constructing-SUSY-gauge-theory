@@ -1,0 +1,13 @@
+# Independent occupied-orientation technical review — scoped PASS
+
+Scope: exact four locked source modules, with locked owner/reference/bilinear dependencies. No original proof edits or remote action.
+
+- Verified all four source SHA256 pins against the independently compiled copies under <independent-replay>. The earlier independent replay produced four module objects there, and its output was observed directly in the tool return, but console output was not saved to disk at that time. See prior-fresh-source-check.log and prior-fresh-objects.sha256. The separate repeat replay captured below is new evidence, not a reconstruction of that console.
+- Fresh strict replay: Lean 4.32, -j1 --trust=0 -DwarningAsError=true, fresh new module output directory first in LEAN_PATH; actual owner/reference and bilinear locked deps. Expected 51 named axiom reports, only propext, Classical.choice, Quot.sound.
+- Original main 79291abedfb9487f0611b92140a3ba7b2ec7365b: all eight historical source OIDs verified, exact erratum 53e2e6e1f8998d8885494506148a3c045ac32ca4 checked. X, not X†, annihilates Omega+; no other formula altered. Reexecuted extractor read-only by intercepting Path.write_text: historical diagnostic bytes and exact API diff both match.
+- The fixed orientationSign relates the entire Berezin linear functionals by permutation covariance, including all grades. Actual original slot order is slotEquiv inverse composed with original slotOrder. Finite Gaussian coefficient proof is arbitrary matrix/rank, valid and invalid degrees, repeats, singular and zero-dimensional cases without inverse or vacuum quotient. Owner Gaussian evenness moves it past ordered words. The target phase i^k is distinct from historical occupied Fock phase.
+- Actual fine Wilson weight and fine gaugeMeasure(N*2) are used in linked raw and bilinear integrals. Original coarse gauge density supplies nonzero support only; no equality of gauge measures asserted. Arbitrary f totalized integrals do not prove integrability. Normalized denominator nonzero follows from actual admitted vacua. Owner bilinear and vacuum share exactly kappa_N * orientationSign. Reversed local q,p contact gives -6 for both chiral labels.
+- IsCutoff and nonzero fine support explicit. Even N≥2 derived only under N=M*2*B, not from positivity or cutoff alone.
+- Independent rational tests: 210 arbitrary/singular/repeated ordered word cases n=0..6, explicit alternating formula versus full exterior exponential; reversed pair -6 and wrong-order +6 mutation both chiralities.
+
+Boundary: this is a narrow source and integrated finite coefficient bridge, not a port of the complete historical all-degree occupied X/Psi theorem and not Step17 or physical marked trajectory closure.

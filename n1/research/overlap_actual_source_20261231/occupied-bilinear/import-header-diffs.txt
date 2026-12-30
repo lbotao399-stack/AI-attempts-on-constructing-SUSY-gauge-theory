@@ -1,0 +1,54 @@
+### Charge.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Charge.lean	2026-12-30 05:42:04.125084157 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Charge.lean	2026-12-30 08:53:27.437804560 -0800
+@@ -1,3 +1,4 @@
++import Mathlib.RingTheory.Nilpotent.Exp
+ import Paper.Duality
+ 
+ /-! # Coefficients, logarithms and rotations of Grassmann elements -/
+### Chiral.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Chiral.lean	2026-12-30 05:42:04.125372131 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Chiral.lean	2026-12-30 08:42:09.685774378 -0800
+@@ -1,3 +1,4 @@
++import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+ import Paper.Gauge
+ 
+ /-! # The lattice chiral rotation -/
+### Duality.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Duality.lean	2026-12-30 05:42:04.125578426 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Duality.lean	2026-12-30 08:52:46.940167175 -0800
+@@ -1,3 +1,4 @@
++import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
+ import Paper.Tame
+ 
+ /-! # Duality of the Berezin integral
+### Grassmann.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Grassmann.lean	2026-12-30 05:42:04.126466745 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Grassmann.lean	2026-12-30 08:40:00.326881810 -0800
+@@ -1,4 +1,6 @@
+-import Mathlib
++import Paper.Target
++import Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating
++import Mathlib.Data.Matrix.ColumnRowPartitioned
+ 
+ /-! # Grassmann integrals
+ 
+### Pushdown.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Pushdown.lean	2026-12-30 05:42:04.128494073 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Pushdown.lean	2026-12-30 08:39:37.828483569 -0800
+@@ -1,4 +1,6 @@
+-import Mathlib
++import Paper.Target
++import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
++import Mathlib.MeasureTheory.Function.FactorsThrough
+ 
+ /-! # Integration over the fiber of a map, and functions with values in a finite-dimensional algebra -/
+ namespace Paper
+### Tame.lean
+--- issue1655-review/step16-prep/owner/project/Paper/Tame.lean	2026-12-30 05:42:04.130914721 -0800
++++ issue1655-review/step17-source-prep/occupied-bilinear/replay-src/Paper/Tame.lean	2026-12-30 08:51:11.782560516 -0800
+@@ -1,3 +1,4 @@
++import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
+ import Paper.Grassmann
+ import Paper.Pushdown
+ 

@@ -1,0 +1,38 @@
+=== ResidueAverage ===
+'Step17Prep.TranslationAverage.residue_representative' depends on axioms: [propext, Quot.sound]
+'Step17Prep.TranslationAverage.representative_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.representative_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.mesh_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.same_residue_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.residue_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.coefficient_residue_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.avgWith_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.avg_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.averaged_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== CoefficientTransport ===
+'Step17Prep.TranslationAverage.oddCount_map' depends on axioms: [propext]
+'Step17Prep.TranslationAverage.splits_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.pullback_conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.pullback_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.pullback_actualExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ProductAverage ===
+'Step17Prep.TranslationAverage.translateLetter_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.productTranslation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.product_toWord_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.product_wordEval_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.averagedScalar_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.averagedScalar_reps_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Prep.TranslationAverage.averagedScalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.averagedScalar_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.product_conv_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.product_actualExp_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.TranslationAverage.averagedFiniteSource_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Prep.TranslationAverage.averagedFiniteSource_identity_and_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Prep.TranslationAverage.product_averaged_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]

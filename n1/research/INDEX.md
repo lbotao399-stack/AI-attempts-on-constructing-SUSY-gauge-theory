@@ -522,6 +522,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
+| [`n1/research/overlap_actual_source_20261231`](overlap_actual_source_20261231) | 364 | Actual source reconstruction and finite auxiliary suppliers (Steps 16–18) |  |
 | [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8974 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
@@ -649,6 +650,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_spectrum_condition_20261230`](overlap_spectrum_condition_20261230) | 24 | The forward spectrum condition from the mixed charge algebra |  |
 | [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
 | [`n1/research/overlap_step16_lean_20261230`](overlap_step16_lean_20261230) | 56 | Step16: native Lean Fourier/Schwartz and prescribed-contact interface |  |
+| [`n1/research/overlap_step18_lean_20261230`](overlap_step18_lean_20261230) | 91 | Step16 → Step18 → Step19(a): canonical joint-source reflection positivity and bounded OS reconstruction |  |
 | [`n1/research/overlap_stress_translation_20261230`](overlap_stress_translation_20261230) | 34 | Translating every field with the localized stress tensor |  |
 | [`n1/research/overlap_stress_translation_independent_scope_20261230`](overlap_stress_translation_independent_scope_20261230) | 2 | Exact independent conditional stress translation intake |  |
 | [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
@@ -823,6 +825,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/two_cut_massive`](two_cut_massive) | 4 | Two local cuts in a uniformly massive Majorana integral | #40 |
 | [`n1/research/u03_actual_native_owner_delta432_20261230`](u03_actual_native_owner_delta432_20261230) | 56 | Native original owner-source delta (Lean4.32.0) |  |
 | [`n1/research/u03_actual_native_window_delta432_20261230`](u03_actual_native_window_delta432_20261230) | 33 | Original actual selected Gram/window covariance: native numerical delta |  |
+| [`n1/research/u04_actual_wick_owner_source_delta432_20261230`](u04_actual_wick_owner_source_delta432_20261230) | 30 | Actual original signed Wick and owner-source delta (Lean4.32.0) |  |
 | [`n1/research/u04_original_full_incident_native432_20261230`](u04_original_full_incident_native432_20261230) | 61 | Actual native compulsory-owner / original selected signed full-incident component |  |
 | [`n1/research/u1_owner_entries_20261230`](u1_owner_entries_20261230) | 2 | Three entries of the component estimate (12.9): scalars, retained second components, long base tails |  |
 | [`n1/research/ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |

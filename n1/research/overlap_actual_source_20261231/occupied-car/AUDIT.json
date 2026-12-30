@@ -1,0 +1,1142 @@
+{
+  "count": 142,
+  "unique": 142,
+  "reports": [
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.creation_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.annihilation_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.creation_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.annihilation_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.mixed_car",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorCAR.creation_annihilation_sum_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2BerezinAnnihilation.creation_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2BerezinAnnihilation.contraction_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2BerezinAnnihilation.berezin_degree_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2BerezinAnnihilation.exterior_above_dimension_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2BerezinAnnihilation.berezin_annihilation_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.anti_symm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.anti_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.ca_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.cc_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.aa_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.partner_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.pairSign_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.xx_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.yy_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairParticleHole.xy_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.linearOps_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.anti_linearOps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.xx_linear_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.yy_linear_anti",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.vec_basis_expand",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.xy_linear_car",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.xLinear_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2LinearParticleHole.xExterior_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.contactB_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.contactB_alt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.contactB_zeroQuadratic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.yDual_square_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.fieldLinear_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldExteriorRepresentation.fieldExterior_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2WickNormalOrdering.reverse_move_annihilation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2WickNormalOrdering.exterior_wick_normal_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ReferenceBra.exterior_contraction_natural",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ReferenceBra.refBra_kill_ann",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ReferenceBra.refBra_kill_create",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ReferenceBra.actual_refBra_y_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ActualParticleHoleWick.refBra_yDual_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ActualParticleHoleWick.actual_pair_wick_all_degrees",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.partner_partner",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.pairSign_partner",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.contactB_basis_proj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.dualVector_proj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.yDual_proj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2FieldColumn.field_column_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.pairJ_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.pairJ_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.dualOf_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.field_linear_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.field_linear_J",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.top_wedge_generator_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.topFunctional_ann_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PhysicalTopFunctional.topFunctional_pair_recursion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.plusProjection_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.minusProjection_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.dualVector_dualOf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.yDual_dualOf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.y_linear_basis_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.y_linear_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWardOperators.occupied_y_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedFunctionalWard.field_y_car",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedFunctionalWard.raw_functional_ward",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairedTopRecursion.pairWedge_cons",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairedTopRecursion.ann_pairWedge_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairedTopRecursion.paired_top_recursion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWedgeAnnihilation.pairWedge_flat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWedgeAnnihilation.creation_vector_mem_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWedgeAnnihilation.creation_span_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWedgeAnnihilation.occupied_pair_creation_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2OccupiedWedgeAnnihilation.occupied_pair_annihilation_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorDerivation.contract_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorDerivation.graded_commute_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2ExteriorDerivation.even_pair_commute_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.field_zero_bit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.field_one_bit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.pair_word_on_empty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.annihilation_other_vacuumFactor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.annihilation_outside_vacuum_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairVacuumProduct.actual_pair_vacuum_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopPairFactorRead.pairWedge_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopPairFactorRead.prefix_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopPairFactorRead.prefix_pairWedge_low",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopPairFactorRead.top_factor_read",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopReferenceVacuum.pairedPlusEquiv_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopReferenceVacuum.restriction_vacuumFactor_false",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopReferenceVacuum.restriction_vacuumFactor_true",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopReferenceVacuum.restricted_product_filter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopReferenceVacuum.top_reference_vacuum_read",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopVacuumWord.topPairExterior_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopVacuumWord.reverse_pair_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopVacuumWord.field_top_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2TopVacuumWord.topFunctional_vacuum_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianDifferential.ann_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianDifferential.ann_gaussianQ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianDifferential.gaussianQ_involute",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianDifferential.gaussianQ_commute_letter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianDifferential.ann_gaussian_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.gaussianExp_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.gaussianExp_succ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.ann_gaussianExp_succ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.gaussian_top_extra_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.ann_gaussianExp_full",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianExpWard.gaussian_integral_ward",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianIntegralRead.gaussian_integral_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianWardUniqueness.annihilation_word_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianWardUniqueness.top_form_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2GaussianWardUniqueness.gaussian_ward_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.flatten_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.flatten_projection",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.exterior_contr_map_general",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.rawFunctionalFlat_ward",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.rawFunctionalFlat_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "XuGap.ActualU2PairWardTransfer.occupied_raw_equals_gaussian_flat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.chargePairPerm_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pairNative_J",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pairNative_plus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pairNative_minus",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.nativePlusList_length",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.native_reference_top_vacuum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.native_pair_top_recursion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pair_native_creation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pair_native_annihilation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.native_pair_y_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.native_flat_to_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.actual_linked_skew",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.actual_raw_occupied_equals_gaussian",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.orderedWord_even_reindex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.nativeFlatOrder_lex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.paired_matrix_orderedWord",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.gaussian_read_half",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.original_raw_matrix_element",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.original_vacuum_matrix_element",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.native_contact_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pairRows_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.pairContact_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.raw_pair_normal_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.centered_pair_order_phase",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "decl": "Step17Source.Occupied.NativePair.original_centered_pair_matrix_element",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

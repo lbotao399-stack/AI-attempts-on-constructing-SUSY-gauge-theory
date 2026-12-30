@@ -1,0 +1,19 @@
+===== TranslatedModes =====
+'Step17Prep.JointUniform.movedFlat_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.movedFlat_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.movedMulti_boxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uniformKernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TranslatedModes EXIT0
+===== TranslatedJoint =====
+'Step17Prep.JointUniform.centerFlat_in_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uncenter_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uncenterMode_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.centerFlat_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.localize_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+TranslatedJoint EXIT0
+===== UniformLocalized =====
+'Step17Prep.JointUniform.compactKernel_center_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uniform_localized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uniformControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointUniform.uniformHierarchy_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformLocalized EXIT0

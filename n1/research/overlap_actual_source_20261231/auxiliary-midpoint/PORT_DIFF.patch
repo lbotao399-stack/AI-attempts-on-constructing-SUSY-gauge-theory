@@ -1,0 +1,580 @@
+--- source-body/NativeCAR432.lean
++++ port/NativeCAR432.lean
+@@ -18,7 +18,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ 
+ 
+@@ -53,7 +53,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q A : Type} [NormedRing A] [NormedAlgebra ℂ A]
+ 
+ structure Fermions (Q A : Type) [NormedRing A] [NormedAlgebra ℂ A] where
+@@ -126,7 +126,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ abbrev State (Q : Type) := Q → Bool
+@@ -203,7 +203,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ omit [DecidableEq Q] in
+@@ -215,8 +215,8 @@
+   split <;> simp [sign_inv]
+ 
+ omit [DecidableEq Q] in
+-theorem string_real (i : Q) (r : State Q) : conj (stringSign i r) = stringSign i r := by
+-  simp only [stringSign,map_prod]
++theorem string_real (i : Q) (r : State Q) : star (stringSign i r) = stringSign i r := by
++  simp only [stringSign,star_prod]
+   refine Finset.prod_congr rfl ?_
+   intro j _
+   unfold factors signBit
+@@ -262,7 +262,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ def act (b : Bool) (i : Q) : Mat (State Q) :=
+@@ -293,11 +293,12 @@
+   ext r s
+   have e : r = toggle i s ↔ s = toggle i r := by
+     constructor <;> rintro rfl <;> rw [toggle_twice]
++  rw [Matrix.conjTranspose_apply]
+   by_cases h : s = toggle i r
+   · subst s
+-    simp [act,string_real,toggle_twice,toggle_same,no_change,Bool.not_eq_eq_eq_not]
+-    split <;> simp [string_real]
+-  · simp [Matrix.conjTranspose_apply,act,mt e.mp h,h]
++    cases p <;> cases hr : r i <;>
++      simp [act,toggle_twice,toggle_same,hr,no_change,string_real]
++  · simp [act,mt e.mp h,h]
+ 
+ def bitFermions (r : State Q) : Fermions Q (Mat (State Q)) where
+   creation := act true
+@@ -326,7 +327,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ theorem bit_letter (r : State Q) (p : Bool) (i : Q) :
+@@ -384,7 +385,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ def totalSign (r : State Q) : ℂ := ∏ i, signBit (r i)
+@@ -409,7 +410,7 @@
+ theorem klein_unit : klein Q * klein Q = 1 := by
+   ext r s
+   by_cases h : r = s <;>
+-    simp [klein,Matrix.diagonal_mul,Matrix.diagonal_apply,h,Matrix.one_apply,total_unit]
++    simp [klein,h,Matrix.one_apply,total_unit]
+ 
+ theorem klein_odd (p : Bool) (i : Q) : klein Q * act p i = -(act p i * klein Q) := by
+   ext r s
+@@ -437,7 +438,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ abbrev Carrier (Q : Type) := Mat (State Q)
+@@ -508,7 +509,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ theorem odd_cancel (p : Bool) (i : Q) : klein Q * act p i * klein Q = -act p i := by
+@@ -516,32 +517,32 @@
+ 
+ theorem first_first (p q : Bool) (i j : Q) (X : Carrier Q) :
+     (first p i * first q j) X = act p i * act q j * X := by
+-  rw [ContinuousLinearMap.mul_apply,first_apply,first_apply,mul_smul_comm,smul_smul,
++  rw [mul_apply_eq_comp,first_apply,first_apply,mul_smul_comm,smul_smul,
+     ← Matrix.mul_assoc,← Matrix.mul_assoc,odd_cancel,neg_mul_neg,Complex.I_mul_I,
+     neg_mul,neg_mul,neg_smul,one_smul,neg_neg]
+ 
+ theorem second_second (p q : Bool) (i j : Q) (X : Carrier Q) :
+     (secondSide p i * secondSide q j) X = (holePhase p * holePhase q) • (X * (act q j * act p i)) := by
+-  rw [ContinuousLinearMap.mul_apply,second_apply,second_apply,mul_smul_comm,smul_mul_assoc,
++  rw [mul_apply_eq_comp,second_apply,second_apply,mul_smul_comm,smul_mul_assoc,
+     smul_smul,← Matrix.mul_assoc,← Matrix.mul_assoc,klein_unit,one_mul,Matrix.mul_assoc]
+ 
+ theorem first_second (p q : Bool) (i j : Q) (X : Carrier Q) :
+     (first p i * secondSide q j) X = (Complex.I * holePhase q) • (act p i * X * act q j) := by
+-  rw [ContinuousLinearMap.mul_apply,first_apply,second_apply,mul_smul_comm,smul_smul,
++  rw [mul_apply_eq_comp,first_apply,second_apply,mul_smul_comm,smul_smul,
+     ← Matrix.mul_assoc,← Matrix.mul_assoc,odd_cancel,neg_mul,neg_mul,neg_mul,
+     neg_smul,smul_neg,neg_neg]
+ 
+ theorem second_first (p q : Bool) (i j : Q) (X : Carrier Q) :
+     (secondSide p i * first q j) X = -(Complex.I * holePhase p) • (act q j * X * act p i) := by
+-  rw [ContinuousLinearMap.mul_apply,second_apply,first_apply,mul_smul_comm,smul_mul_assoc,
++  rw [mul_apply_eq_comp,second_apply,first_apply,mul_smul_comm,smul_mul_assoc,
+     smul_smul,← Matrix.mul_assoc,← Matrix.mul_assoc,klein_unit,one_mul,mul_neg,
+     mul_comm (holePhase p)]
+ 
+ theorem opposite_add (p q : Bool) (i j : Q) : first p i * secondSide q j +
+     secondSide q j * first p i = 0 := by
+   ext1 X
+-  rw [ContinuousLinearMap.add_apply,first_second,second_first,neg_smul,
+-    add_neg_cancel,ContinuousLinearMap.zero_apply]
++  rw [add_apply,first_second,second_first,neg_smul,
++    add_neg_cancel,zero_apply]
+ 
+ #print axioms TwistedVacuum.odd_cancel
+ #print axioms TwistedVacuum.first_first
+@@ -561,7 +562,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ def many (H : Mat Q) : Carrier Q := ∑ i, ∑ j, H i j • (act true i * act false j)
+@@ -623,10 +624,10 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
+-variable {Q : Type} [Fintype Q] [DecidableEq Q]
+-
+-def component (b : Bool) (z : ℂ) := if b then z else conj z
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
++variable {Q : Type} [Fintype Q] [DecidableEq Q]
++
++def component (b : Bool) (z : ℂ) := if b then z else star z
+ 
+ def emit (p : Bool) (v : Q → ℂ) : Carrier Q := ∑ i, component p (v i) • act p i
+ 
+@@ -649,13 +650,13 @@
+ 
+ theorem emit_create (v : Q → ℂ) (X : Carrier Q) :
+     both (emit true v) (emit true v) X =
+-      ∑ i, ∑ j, (v i * conj (v j)) • (act true i * X * act false j) := by
++      ∑ i, ∑ j, (v i * star (v j)) • (act true i * X * act false j) := by
+   rw [emit_square]
+   rfl
+ 
+ theorem emit_remove (v : Q → ℂ) (X : Carrier Q) :
+     both (emit false v) (emit false v) X =
+-      ∑ i, ∑ j, (v i * conj (v j)) • (act false j * X * act true i) := by
++      ∑ i, ∑ j, (v i * star (v j)) • (act false j * X * act true i) := by
+   rw [emit_square,Finset.sum_comm]
+   exact Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => by
+     rw [mul_comm]
+@@ -671,3 +672,10 @@
+ 
+ end TwistedVacuum
+ end
++
++#print axioms TwistedVacuum.Mat
++#print axioms TwistedVacuum.Map
++#print axioms TwistedVacuum.both
++#print axioms TwistedVacuum.both_apply
++#print axioms TwistedVacuum.combine
++#print axioms TwistedVacuum.quantize
+--- source-body/NativeFlow432.lean
++++ port/NativeFlow432.lean
+@@ -133,7 +133,7 @@
+ variable [NormedAlgebra ℝ A] [CompleteSpace A]
+ 
+ 
+-def exactStep (B : A) (n : ℕ) : A := NormedSpace.exp ℝ ((n : ℝ)⁻¹ • B)
++def exactStep (B : A) (n : ℕ) : A := NormedSpace.exp ((n : ℝ)⁻¹ • B)
+ 
+ omit [NormOneClass A] in
+ theorem step_limit (B : A) : Tendsto (speed (exactStep B)) atTop (𝓝 B) := by
+@@ -143,18 +143,20 @@
+     filter_upwards [eventually_gt_atTop (0 : ℕ)] with n hn
+     exact inv_ne_zero (by positivity)
+   have e := (hasDerivAt_exp_smul_const B (0 : ℝ)).tendsto_slope_zero.comp h
+-  simpa only [speed,exactStep,Function.comp_def,inv_inv,zero_add,zero_smul,
++  change Tendsto (fun n : ℕ => (n : ℝ) • (NormedSpace.exp ((n : ℝ)⁻¹ • B) - 1)) atTop (𝓝 B)
++  simpa only [Function.comp_def,inv_inv,zero_add,zero_smul,
+     NormedSpace.exp_zero,one_mul] using e
+ 
+ omit [NormOneClass A] in
+-theorem exact_power (B : A) {n : ℕ} (hn : 0 < n) : exactStep B n ^ n = NormedSpace.exp ℝ B := by
++theorem exact_power (B : A) {n : ℕ} (hn : 0 < n) : exactStep B n ^ n = NormedSpace.exp B := by
++  let _ : NormedAlgebra ℚ A := NormedAlgebra.restrictScalars ℚ ℝ A
+   unfold exactStep
+   rw [← NormedSpace.exp_nsmul,← Nat.cast_smul_eq_nsmul ℝ,smul_smul,
+     mul_inv_cancel₀ (by positivity),one_smul]
+ 
+ theorem generated {P : ℕ → A} {B : A} (h : Tendsto (speed P) atTop (𝓝 B)) :
+-    Tendsto (fun n => P n ^ n) atTop (𝓝 (NormedSpace.exp ℝ B)) := by
+-  have e : Tendsto (fun n => exactStep B n ^ n) atTop (𝓝 (NormedSpace.exp ℝ B)) := by
++    Tendsto (fun n => P n ^ n) atTop (𝓝 (NormedSpace.exp B)) := by
++  have e : Tendsto (fun n => exactStep B n ^ n) atTop (𝓝 (NormedSpace.exp B)) := by
+     refine tendsto_const_nhds.congr' ?_
+     filter_upwards [eventually_gt_atTop (0 : ℕ)] with n hn
+     exact (exact_power _ hn).symm
+@@ -184,7 +186,7 @@
+   1 + (n : ℝ)⁻¹ • (B + (n : ℝ)⁻¹ • C)
+ 
+ theorem corrected_limit (B C : A) :
+-    Tendsto (fun n => corrected B C n ^ n) atTop (𝓝 (NormedSpace.exp ℝ B)) := by
++    Tendsto (fun n => corrected B C n ^ n) atTop (𝓝 (NormedSpace.exp B)) := by
+   apply generated
+   have ht : Tendsto (fun n : ℕ => (n : ℝ)⁻¹) atTop (𝓝 0) :=
+     tendsto_inv_atTop_zero.comp tendsto_natCast_atTop_atTop
+@@ -213,7 +215,7 @@
+ variable [NormedAlgebra ℝ A] [CompleteSpace A]
+ 
+ 
+-def exponential (B : A) := NormedSpace.exp ℝ B
++def exponential (B : A) := NormedSpace.exp B
+ 
+ theorem exponential_limit (B C : A) :
+     Tendsto (fun n => corrected B C n ^ n) atTop (𝓝 (exponential B)) := corrected_limit B C
+@@ -231,7 +233,7 @@
+ set_option maxHeartbeats 850000
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+-open Filter Topology MeasureTheory
++open Filter Topology
+ open scoped ComplexConjugate
+ variable {ι : Type} [Fintype ι] {A B : ι → ι → ℝ}
+ 
+@@ -321,7 +323,7 @@
+ set_option maxHeartbeats 850000
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+-open Filter Topology MeasureTheory
++open Filter Topology
+ open scoped ComplexConjugate
+ variable {ι : Type} [Fintype ι] {A B : ι → ι → ℝ}
+ 
+@@ -330,7 +332,7 @@
+     (h : ∀ i j, Tendsto (fun n => K n i j) atTop (𝓝 (A i j))) :
+     Tendsto (fun n => form (K n) c) atTop (𝓝 (form A c)) := by
+   unfold form
+-  exact tendsto_finset_sum _ fun i _ => tendsto_finset_sum _ fun j _ =>
++  exact tendsto_finsetSum _ fun i _ => tendsto_finsetSum _ fun j _ =>
+     tendsto_const_nhds.mul (h i j)
+ 
+ theorem multiplier_limit {K : ℕ → ι → ι → ℝ} (hK : ∀ n, Multiplier (K n))
+@@ -350,7 +352,7 @@
+     (fun n => multiplier_sum _ seq fun k _ => p k)
+   intro i j
+   rw [Real.exp_eq_exp_ℝ, NormedSpace.exp_eq_tsum_div]
+-  exact (NormedSpace.expSeries_div_summable ℝ (A i j)).hasSum.tendsto_sum_nat
++  exact (NormedSpace.expSeries_div_summable (A i j)).hasSum.tendsto_sum_nat
+ 
+ theorem Multiplier.scale (h : Multiplier A) {r : ℝ} (hr : 0 ≤ r) :
+     Multiplier (fun i j => r * A i j) :=
+@@ -426,7 +428,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ 
+ 
+@@ -464,7 +466,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ variable {U V : Z → Z → Mat I}
+ 
+@@ -525,7 +527,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ variable [DecidableEq I] {J : Type} [Fintype J]
+ 
+@@ -550,9 +552,9 @@
+       r • ∑ j, both (D j x) (D j y) X := by
+   dsimp only
+   rw [completed_pair]
+-  simp only [layer,corrected,generator,ContinuousLinearMap.add_apply,
+-    ContinuousLinearMap.one_apply,ContinuousLinearMap.smul_apply,
+-    ContinuousLinearMap.sum_apply,smul_add]
++  simp only [layer,corrected,generator,add_apply,
++    one_apply_eq_self,smul_apply,
++    sum_apply,smul_add]
+   abel
+ 
+ theorem preserves (A : Z → Mat I) (D : J → Z → Mat I) (n : ℕ)
+@@ -568,9 +570,9 @@
+     {U : Z → Z → Mat I} (h : Squares U) :
+     Squares (fun x y => (layer A D n x y ^ m) (U x y)) := by
+   induction m with
+-  | zero => simpa only [pow_zero,ContinuousLinearMap.one_apply] using h
++  | zero => simpa only [pow_zero,one_apply_eq_self] using h
+   | succ m ih =>
+-    simp only [pow_succ',ContinuousLinearMap.mul_apply]
++    simp only [pow_succ',mul_apply_eq_comp]
+     exact preserves A D n ih
+ 
+ #print axioms TwistedVacuum.generator
+@@ -591,7 +593,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ variable [DecidableEq I] {J : Type} [Fintype J]
+ variable [Nonempty I]
+@@ -632,7 +634,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I : Type} [Fintype I] [DecidableEq I] [Nonempty I]
+ 
+ omit [DecidableEq I] [Nonempty I] in
+@@ -640,8 +642,8 @@
+     (m : ℕ) (X : Mat I) : (C ^ m) X = (R ^ m) X := by
+   induction m with
+   | zero => simp
+-  | succ m ih => rw [pow_succ',pow_succ',ContinuousLinearMap.mul_apply,
+-      ContinuousLinearMap.mul_apply,ih,h]
++  | succ m ih => rw [pow_succ',pow_succ',mul_apply_eq_comp,
++      mul_apply_eq_comp,ih,h]
+ 
+ theorem compare_exp (C : Mat I →L[ℂ] Mat I) (R : Map I) (h : ∀ X, C X = R X)
+     (X : Mat I) : exponential C X = exponential R X := by
+@@ -653,8 +655,8 @@
+   filter_upwards with n
+   refine compare_iterates (corrected C 0 n) (corrected R 0 n) ?_ n X
+   intro Y
+-  simp only [corrected,ContinuousLinearMap.add_apply,ContinuousLinearMap.one_apply,
+-    ContinuousLinearMap.smul_apply,ContinuousLinearMap.zero_apply,h]
++  simp only [corrected,add_apply,one_apply_eq_self,
++    smul_apply,zero_apply,h]
+ 
+ #print axioms TwistedVacuum.compare_iterates
+ #print axioms TwistedVacuum.compare_exp
+@@ -670,7 +672,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ variable [DecidableEq I] {J : Type} [Fintype J]
+ 
+@@ -690,7 +692,7 @@
+     both (a • P) (b • Q) = (a * b) • both P Q := by
+   ext1 X
+   simp only [both_apply,Matrix.conjTranspose_smul,star_trivial,Matrix.smul_mul,
+-    Matrix.mul_smul,ContinuousLinearMap.smul_apply,smul_smul,mul_comm b a]
++    Matrix.mul_smul,smul_apply,smul_smul,mul_comm b a]
+ 
+ omit [DecidableEq I] in
+ theorem lift_coefficient (c d : Bool) (P Q : Mat I) {t : ℝ} (h : t * t = 1) :
+--- source-body/NativeAdjoint432.lean
++++ port/NativeAdjoint432.lean
+@@ -8,7 +8,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I Z : Type} [Fintype I]
+ variable [DecidableEq I] {J : Type} [Fintype J]
+ 
+@@ -20,8 +20,8 @@
+ 
+ theorem signed_flip (A : Z → Mat I) (D : J → Z → Mat I) (s : J → ℝ) (x y : Z)
+     (X : Mat I) : (signed A D s x y X)ᴴ = signed A D s y x Xᴴ := by
+-  simp only [signed,ContinuousLinearMap.add_apply,ContinuousLinearMap.sum_apply,
+-    ContinuousLinearMap.smul_apply,Matrix.conjTranspose_add,Matrix.conjTranspose_sum,
++  simp only [signed,add_apply,sum_apply,
++    smul_apply,Matrix.conjTranspose_add,Matrix.conjTranspose_sum,
+     Matrix.conjTranspose_smul,star_trivial,both_flip]
+   rw [add_comm (both 1 _ Xᴴ)]
+ 
+@@ -31,8 +31,8 @@
+   induction k with
+   | zero => simp
+   | succ k ih =>
+-    rw [pow_succ',pow_succ',ContinuousLinearMap.mul_apply,
+-      ContinuousLinearMap.mul_apply,h,ih]
++    rw [pow_succ',pow_succ',mul_apply_eq_comp,
++      mul_apply_eq_comp,h,ih]
+ 
+ theorem star_exp [Nonempty I] (P R : Map I) (h : ∀ X, (P X)ᴴ = R Xᴴ) (X : Mat I) :
+     (exponential P X)ᴴ = exponential R Xᴴ := by
+@@ -44,8 +44,8 @@
+   filter_upwards with n
+   refine star_power (corrected P 0 n) (corrected R 0 n) ?_ X n
+   intro W
+-  simp only [corrected,ContinuousLinearMap.zero_apply,Matrix.conjTranspose_zero,smul_zero,add_zero,ContinuousLinearMap.add_apply,
+-    ContinuousLinearMap.one_apply,ContinuousLinearMap.smul_apply,Matrix.conjTranspose_add,
++  simp only [corrected,zero_apply,smul_zero,add_zero,add_apply,
++    one_apply_eq_self,smul_apply,Matrix.conjTranspose_add,
+     Matrix.conjTranspose_smul,star_trivial,h]
+ 
+ #print axioms TwistedVacuum.both_flip
+--- source-body/NativeEndcaps432.lean
++++ port/NativeEndcaps432.lean
+@@ -9,7 +9,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {I : Type} [Fintype I] [DecidableEq I] [Nonempty I]
+ 
+ omit [Nonempty I] in
+@@ -18,15 +18,15 @@
+   induction m with
+   | zero => simp [both_apply]
+   | succ m ih =>
+-    rw [pow_succ',pow_succ',pow_succ',ContinuousLinearMap.mul_apply,ih,combine]
++    rw [pow_succ',pow_succ',pow_succ',mul_apply_eq_comp,ih,combine]
+ 
+ omit [Nonempty I] in
+ theorem Euler_pair (A B : Mat I) (n : ℕ) :
+     corrected (both A 1 + both 1 B) (both A B) n =
+       both (corrected A 0 n) (corrected B 0 n) := by
+   ext1 X
+-  simp only [corrected,smul_zero,add_zero,completed_pair,ContinuousLinearMap.add_apply,
+-    ContinuousLinearMap.smul_apply,ContinuousLinearMap.one_apply]
++  simp only [corrected,smul_zero,add_zero,completed_pair,add_apply,
++    smul_apply,one_apply_eq_self]
+ 
+ theorem separate (A B X : Mat I) :
+     exponential (both A 1 + both 1 B) X = both (exponential A) (exponential B) X := by
+@@ -47,7 +47,7 @@
+   rw [← separate]
+   apply compare_exp
+   intro Y
+-  simp only [ContinuousLinearMap.add_apply,ContinuousLinearMap.smul_apply,h,
++  simp only [add_apply,smul_apply,h,
+     both_apply,Matrix.conjTranspose_smul,Matrix.conjTranspose_one,star_trivial,
+     mul_one,one_mul,mul_smul_comm,smul_mul_assoc,smul_add]
+ 
+@@ -68,17 +68,17 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ theorem first_car (p q : Bool) (i j : Q) :
+     first p i * first q j + first q j * first p i =
+       contraction (p,i) (q,j) • (1 : Super Q) := by
+   ext1 X
+-  rw [ContinuousLinearMap.add_apply,first_first,first_first,← add_mul]
++  rw [add_apply,first_first,first_first,← add_mul]
+   have e : act p i * act q j + act q j * act p i =
+       contraction (p,i) (q,j) • (1 : Carrier Q) := act_car (p,i) (q,j)
+-  rw [e,smul_mul_assoc,one_mul,ContinuousLinearMap.smul_apply,ContinuousLinearMap.one_apply]
++  rw [e,smul_mul_assoc,one_mul,smul_apply,one_apply_eq_self]
+ 
+ theorem second_car (p q : Bool) (i j : Q) :
+     secondSide p i * secondSide q j + secondSide q j * secondSide p i =
+@@ -86,9 +86,9 @@
+   ext1 X
+   have e : act p i * act q j + act q j * act p i =
+       contraction (p,i) (q,j) • (1 : Carrier Q) := act_car (p,i) (q,j)
+-  rw [ContinuousLinearMap.add_apply,second_second,second_second,
++  rw [add_apply,second_second,second_second,
+     mul_comm (holePhase q),← smul_add,← mul_add,add_comm,e,mul_smul_comm,mul_one,
+-    ContinuousLinearMap.smul_apply,ContinuousLinearMap.one_apply]
++    smul_apply,one_apply_eq_self]
+   cases p <;> cases q <;> simp [holePhase,contraction]
+ 
+ theorem sides_letter (r : State Q) (p : Bool) (i : Bool × Q) :
+@@ -104,14 +104,14 @@
+   · simpa [sideAct,contraction] using first_car p q i j
+   · simp only [sideAct,Bool.false_eq_true,ite_false,ite_true,opposite_add]
+     ext1 X
+-    rw [ContinuousLinearMap.zero_apply,ContinuousLinearMap.smul_apply]
+-    simp only [contraction,Prod.mk.injEq,Bool.false_eq_true,Bool.true_eq_false,not_true_eq_false,
++    rw [zero_apply,smul_apply]
++    simp only [contraction,Prod.mk.injEq,Bool.false_eq_true,
+       false_and,and_false,ite_false,zero_smul,Ne]
+   · rw [add_comm]
+     simp only [sideAct,Bool.false_eq_true,ite_false,ite_true,opposite_add]
+     ext1 X
+-    rw [ContinuousLinearMap.zero_apply,ContinuousLinearMap.smul_apply]
+-    simp only [contraction,Prod.mk.injEq,Bool.false_eq_true,Bool.true_eq_false,not_true_eq_false,
++    rw [zero_apply,smul_apply]
++    simp only [contraction,Prod.mk.injEq,Bool.true_eq_false,
+       false_and,and_false,ite_false,zero_smul,Ne]
+   · simpa [sideAct,contraction] using second_car p q i j
+ 
+@@ -132,7 +132,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ omit [DecidableEq Q] in
+@@ -193,7 +193,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ theorem two_filled (r : State Q) : Filled (twoSides r) (splitOcc r) := by
+@@ -217,7 +217,7 @@
+ theorem projector_square (r : State Q) : projectorAt r * projectorAt r = projectorAt r := by
+   ext i j
+   by_cases h : i = r <;>
+-    simp [Matrix.mul_apply,projectorAt,h,ite_mul,Finset.sum_ite_eq']
++    simp [Matrix.mul_apply,projectorAt,h,Finset.sum_ite_eq']
+ 
+ #print axioms TwistedVacuum.two_filled
+ #print axioms TwistedVacuum.projector_star'
+@@ -235,7 +235,7 @@
+ set_option maxRecDepth 4500
+ set_option synthInstance.maxHeartbeats 160000
+ open Filter Topology
+-open scoped Matrix Matrix.L2OpNorm ComplexConjugate
++open scoped Matrix Matrix.Norms.L2Operator ComplexConjugate
+ variable {Q : Type} [Fintype Q] [DecidableEq Q]
+ 
+ def initialVector (r : State Q) (A : Carrier Q) := exponential A * projectorAt r

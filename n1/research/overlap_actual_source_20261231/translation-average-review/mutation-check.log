@@ -1,0 +1,4 @@
+4D residue/Euclidean lift checks 12005 shift and representative-system checks 3125
+actual-exp source/correction/invariance 1020 noninvariant convolution transport 1020 coboundary 1020 joint-profile common-shift checks 93
+KILLED nonperiodic C, noninvariant Zns, average-entire-source, omit fourth axis, M^-3 normalization, wrong coboundary sign, parity-changing map, drop Koszul signs, independent per-letter average, translate only one test
+PASS exact finite geometry and algebra only
