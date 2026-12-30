@@ -1,5 +1,9 @@
 # A finite inequality for the interaction test
 
+This alternative has its own transfer proof using reflection. The
+[two-point argument](two-points.md) uses the sharp expansion to
+remove the four-insertion estimate from the running test.
+
 Use the conventions, references and hypotheses of
 [Seven moment tests, §1](sector-cumulant.md). We give a smaller test
 for the main application. The independent [Ward argument](ward-obstruction.md)
@@ -20,7 +24,7 @@ use its single map. The normalized functional is the ordered
 boundary conditions. In particular no absolute value is taken on a
 fermion weight. Write $W_j$ for this functional with $j$ insertions.
 At each spacetime argument use the normalized smooth bump of
-[Limits.lean](SectorGap/Limits.lean) with outer radius $1/(n+1)$,
+[Bumps.lean](SectorGap/Bumps.lean) with outer radius $1/(n+1)$,
 inner radius $1/(2n+2)$ and the indicated center. The bump is real,
 nonnegative, and has integral one in four-space.
 

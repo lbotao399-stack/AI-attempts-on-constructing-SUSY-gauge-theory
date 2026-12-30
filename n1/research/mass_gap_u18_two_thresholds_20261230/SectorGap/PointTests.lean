@@ -50,9 +50,8 @@ def price (G : Profiles.Table) (o : Label → Label) (V : Fin 6 → Label) (L : 
     (r s : ℝ) (t : ℕ) : ℝ :=
   ∑ i, term G o V L r s t i
 
-/-- The separation need only be chosen once for all 144 entries
-at each pair of scales. No rate or upper bound on it is used. -/
-structure Tests (G : Profiles.Table) (o : Label → Label) where
+/-- The two scales and the common normalization of all six fields. -/
+structure Scales where
   V : Fin 6 → Label
   dim : ∀ i, V i ∈ Label.dim 6
   r : ℕ → ℝ
@@ -65,6 +64,10 @@ structure Tests (G : Profiles.Table) (o : Label → Label) where
   L : Six
   det : L.det ≠ 0
   block : ∀ b, twoFour b * L = L * twoFour b
+
+/-- The reflection height need only be chosen once for all 144 entries
+at each pair of scales. No rate or upper bound on it is used. -/
+structure Tests (G : Profiles.Table) (o : Label → Label) extends Scales where
   t : ℕ → ℕ
   bound : ∀ q, price G o V L (r q) (s q) (t q) ≤ Profiles.width q
 
@@ -83,7 +86,11 @@ theorem tag_bound {d : ℝ} (p : 0 < d) (h : d < 1) (a : Fin 6) :
   have l : |Real.log (1 / d)| ≤ 1 / d := by
     rw [abs_of_nonneg (Real.log_nonneg h1)]
     linarith [Real.log_le_sub_one_of_pos (by positivity : 0 < 1 / d)]
-  fin_cases a <;> simp [tag, Complex.norm_real, Real.norm_eq_abs, h1, l]
+  have u : ‖(Real.log (1 / d) : ℂ)‖ ≤ 1 / d := by
+    rw [Complex.norm_real,Real.norm_eq_abs]
+    exact l
+  have v : ‖(1 : ℂ)‖ ≤ 1 / d := by rw [norm_one]; exact h1
+  fin_cases a <;> first | exact u | exact v
 
 theorem weight_bound {d : ℝ} (p : 0 < d) (h : d < 1) (a b : Fin 6) :
     ‖weight d a b‖ ≤ d^4 := by
@@ -93,11 +100,11 @@ theorem weight_bound {d : ℝ} (p : 0 < d) (h : d < 1) (a b : Fin 6) :
       gcongr
       · exact tag_bound p h a
       · exact tag_bound p h b
-    _ = d ^ 4 := by field_simp
+    _ = d ^ 4 := by field_simp; ring
 
-variable {G : Profiles.Table} {o : Label → Label} (w : Tests G o)
+variable (w : Scales)
 
-theorem Tests.vanish (i : Index) :
+theorem Scales.vanish (i : Index) :
     Tendsto (fun n => coefficient i (w.r n) (w.s n)) atTop (𝓝 0) := by
   let d := fun n => mesh (w.r n) (w.s n) i.1
   have p (n) : 0 < d n ∧ d n < 1 := by
@@ -122,5 +129,5 @@ theorem entry (H : TwoKernels) (i : Index) (r s : ℝ) :
 end SectorGap.Point
 
 #print axioms SectorGap.Point.weight_bound
-#print axioms SectorGap.Point.Tests.vanish
+#print axioms SectorGap.Point.Scales.vanish
 #print axioms SectorGap.Point.entry

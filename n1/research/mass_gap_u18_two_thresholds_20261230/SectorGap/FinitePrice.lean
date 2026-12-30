@@ -92,14 +92,10 @@ theorem price_limit (l : LimitIs R S) (p : PointClauses S G o)
     ((Complex.continuous_re.tendsto _).comp g).const_mul _
   exact (tendsto_const_nhds.sub ((tendsto_const_nhds.inner f).const_mul (2 : ℝ))).add h
 
-/-- At ordered points the fixed-width estimates pass to the cutoff
-and then period limit. The order of these limits is encoded in layers. -/
-theorem extract (u : Regulator R) (a : Selection R) (p : PointClauses a.S G o)
-    (e : o.star = NameList.ρ) : Nonempty (Tests (Profiles.evaluate G) o.star) := by
-  obtain ⟨V,L,⟨dim,det,block⟩,h⟩ := u a.p a.c a.hp a.hc
-  choose r s t fit small using fun q => h (Profiles.width q) (Profiles.width_pos q)
+def scales {V : Fin 6 → Label} {L : Six} {r s : ℕ → ℝ}
+    (h : valid V L) (fit : ∀ q, fit (r q) (s q) (Profiles.width q)) : Scales := by
   have w : Tendsto Profiles.width atTop (𝓝 0) := tendsto_one_div_add_atTop_nhds_zero_nat
-  refine ⟨⟨V,dim,r,s,fun q => (fit q).1,fun q => (fit q).2.1,?_,?_,?_,L,det,block,t,?_⟩⟩
+  refine ⟨V,h.1,r,s,fun q => (fit q).1,fun q => (fit q).2.1,?_,?_,?_,L,h.2.1,h.2.2⟩
   · exact tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds w
       (fun q => (fit q).1.1.le) (fun q => (fit q).2.2.1)
   · exact tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds w
@@ -107,6 +103,14 @@ theorem extract (u : Regulator R) (a : Selection R) (p : PointClauses a.S G o)
   · refine Metric.tendsto_nhds.2 fun ε hε => ?_
     filter_upwards [w.eventually_lt_const hε] with q hq
     exact lt_of_le_of_lt (fit q).2.2.2.2 hq
+
+/-- At ordered points the fixed-width estimates pass to the cutoff
+and then period limit. The order of these limits is encoded in layers. -/
+theorem extract (u : Regulator R) (a : Selection R) (p : PointClauses a.S G o)
+    (e : o.star = NameList.ρ) : Nonempty (Tests (Profiles.evaluate G) o.star) := by
+  obtain ⟨V,L,valid,h⟩ := u a.p a.c a.hp a.hc
+  choose r s t fit small using fun q => h (Profiles.width q) (Profiles.width_pos q)
+  refine ⟨⟨scales valid fit,t,?_⟩⟩
   · intro q
     rw [e]
     exact le_of_tendsto_of_frequently

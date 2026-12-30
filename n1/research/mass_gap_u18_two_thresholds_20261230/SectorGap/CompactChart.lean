@@ -65,8 +65,8 @@ theorem detection : slotDetection M.C := by
   refine LinearMap.ext fun v => Subtype.ext ?_
   change (M.F.smear t p (lab T V z) v : T.H) = 0
   rw [M.smear t p V z v (low M v) rfl]
-  apply congrArg Subtype.val
-  apply extended_zero h
+  refine congrArg (fun x : T.U.smooth => (x : T.H))
+    (extended_zero h (part T p V) (if p then 0 else z) (low M v) ?_ t.val)
   intro f hf
   refine Subtype.ext ?_
   rw [← smear_pinned M p V z f hf v (low M v) rfl, ← M.label, ← M.C.sample f hf]

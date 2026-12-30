@@ -42,6 +42,7 @@ LOCAL = {
                                "Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "GoT.Proof.TransferSupport": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
+    "LatticeDag.Compact": ["Mathlib.LinearAlgebra.Multilinear.FiniteDimensional"],
     "WardLib.Sl2Highest": ["Mathlib.Topology.Algebra.MvPolynomial"],
     "WardLib.PolyFin": ["Mathlib.Topology.Algebra.MvPolynomial", "Mathlib.Algebra.MvPolynomial.Funext"],
 }
@@ -51,6 +52,8 @@ THROUGH = {
     "GoT.Proof.StaticField": ["GoT.Compat"],
     "GoT.Proof.VacuumValue": ["GoT.Compat"],
     "GoT.Proof.TransferSupport": ["GoT.Compat"],
+    "LatticeDag.Compact": ["LatticeGap.Checks.Dim", "LatticeGap.Final", "LatticeGap.Limit",
+                           "LatticeGap.Fields"],
     "WardLib.Sl2Highest": ["WardLib.Sl2Weight", "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
     "WardLib.PolyFin": ["WardLib.Tens"],
 }
@@ -141,6 +144,15 @@ def compact(texts):
         m: re.sub(HEADER, redirect, t, flags=re.M)
         for m, t in sorted(texts.items()) if m not in mapping
     }
+    # Lean needs the SMul projection on both sides of norm_smul_le
+    # to match before it can infer the operator space. Limit the
+    # priority change to one declaration, including no later imports.
+    name = "WardLib.FieldsForm"
+    head = b"theorem bl_growth (PB : Stmt.PointBlocks)"
+    check(out[name].count(head) == 1, "unexpected bl_growth declaration")
+    out[name] = out[name].replace(
+        head, b"attribute [local instance 2000] SMulZeroClass.toSMul in\n" + head
+    )
     for group, chunk in groups.items():
         header, done, body = {}, set(), []
         for name in chunk:

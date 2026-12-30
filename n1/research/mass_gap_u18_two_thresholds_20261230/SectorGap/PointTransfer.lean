@@ -17,7 +17,7 @@ namespace SectorGap.Point
 
 variable {S : Schwinger} {G : Points} {o : Ops} {M : Mixture}
 
-theorem Tests.transfer (w : Tests (Profiles.evaluate G) o.star) (B : Built S G o M) (F : Sector M.T) (h : Wightman F.theory)
+theorem Scales.transfer (w : Scales) (B : Built S G o M) (F : Sector M.T) (h : Wightman F.theory)
     (Y : Family M.T.L) (hY : ∀ k V, Continues F.theory V (Y k V))
     {ns : ℕ → ℕ} (hn : StrictMono ns)
     (t : ∀ i, Tendsto (fun q => read M Y w.V i (w.r (ns q)) (w.s (ns q)))
@@ -59,22 +59,28 @@ theorem Tests.sectors (w : Tests (Profiles.evaluate G) o.star) (B : Built S G o 
   have refl := w.reflect B ops hD (Y := Y) (laws.mono fun _ h => h.2)
   obtain ⟨ns,hn,good⟩ := refl
   filter_upwards [laws,good] with a ha hg
-  exact w.transfer B (D.F a) ha.1 (Y a) ha.2 hn hg
+  exact w.toScales.transfer B (D.F a) ha.1 (Y a) ha.2 hn hg
 
 def All {P : Programme} (E : Euclid P) := ∀ s, Nonempty (Tests (Profiles.evaluate (E.G s)) (E.o s).star)
 
-theorem built_at {P : Programme} {E : Euclid P} {D : BoundsSplit.Notes P.tr}
+theorem facts_at {P : Programme} {E : Euclid P} {D : BoundsSplit.Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : LatticeDag.Ordered.Fields P}
-    (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o) (cl : ClosedLeaves)
-    (s : Selection P.R) : Built s.S (E.G s) (E.o s) (P.limit s) := by
+    (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o) :
+    LatticeFacts P E ∧ LatticeDag.Xi.SeparatedWords P E := by
   have plain := LatticeDag.Ordered.plain_of_ordered l.renorm l.bounds.grid.pos l.contact l.ordered
   have b : BoundsSplit.Leaves P.R (BoundsSplit.tiedScalar P.R D) D :=
     ⟨l.bounds.grid, l.renorm.conventions,
       BoundsSplit.gridTranslation_of_raw l.bounds.translation l.renorm.shift.translation,
       plain.reflection, plain.filled, plain.mass⟩
   have box := Energy.boxFlux_of_formula b l.flux
-  exact FieldNodes.built
-    ((l.fields.lattice choice box plain.many).facts b l.renorm.shift.translation l.adjoint) cl l.chosen s
+  exact ⟨(l.fields.lattice choice box plain.many).facts b l.renorm.shift.translation l.adjoint,
+    plain.words choice box⟩
+
+theorem built_at {P : Programme} {E : Euclid P} {D : BoundsSplit.Notes P.tr}
+    {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : LatticeDag.Ordered.Fields P}
+    (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o) (cl : ClosedLeaves)
+    (s : Selection P.R) : Built s.S (E.G s) (E.o s) (P.limit s) :=
+  FieldNodes.built (facts_at choice l).1 cl l.chosen s
 
 theorem extra {P : Programme} {E : Euclid P} {D : BoundsSplit.Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : LatticeDag.Ordered.Fields P}
@@ -89,7 +95,8 @@ theorem extra {P : Programme} {E : Euclid P} {D : BoundsSplit.Notes P.tr}
 
 end SectorGap.Point
 
-#print axioms SectorGap.Point.Tests.transfer
+#print axioms SectorGap.Point.Scales.transfer
+#print axioms SectorGap.Point.facts_at
 #print axioms SectorGap.Point.Tests.sectors
 #print axioms SectorGap.Point.built_at
 #print axioms SectorGap.Point.extra

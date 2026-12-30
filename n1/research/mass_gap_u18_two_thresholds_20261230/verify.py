@@ -152,8 +152,8 @@ Windows.translated Frequency.normal_hole Frequency.Silent.union Frequency.punctu
 extreme excitation Agrees.sub Agrees.inner Agrees.limit Agrees.equiv Agrees.transport
 Agrees.same Agrees.trans mass_interval fixed_period back_at_zero ae_coupling ae_choice Application.zero
 Completed.zero on_interval of_smeared Point.universal Point.smear_average Point.average_at
-Point.mirror_order Point.reflected Point.square Point.weight_bound Point.Tests.vanish
-Point.entry Point.bounds Point.mixed Point.Tests.reflect Point.Tests.transfer
+Point.mirror_order Point.reflected Point.square Point.weight_bound Point.Scales.vanish
+Point.entry Point.bounds Point.mixed Point.Tests.reflect Point.Scales.transfer
 Point.Tests.sectors Point.built_at Point.extra Profiles.unit Profiles.time Profiles.value Profiles.fromBoxes_eq
 boxes_nonempty real_from_response real_values real_pin
 Point.aggregate Point.loss Point.Stable.test Point.successive Point.sample_limit
@@ -271,7 +271,25 @@ WordRange.moments_of_vacuum WordRange.outside
 Defect.Failure.sparse Defect.Growth.sparse Defect.block_nonneg Defect.buffer_nonneg Defect.buffer_product
 Defect.buffer_sum Defect.buffer_summable Defect.cyclic_sparse Defect.double_block Defect.dyad_impossible
 Defect.finite_product Defect.halve Defect.harmonic Defect.logarithmic Defect.read_iff Defect.root_le
-Defect.size_next Defect.size_pos WordRange.factorial_vacuum""".split()
+Defect.size_next Defect.size_pos WordRange.factorial_vacuum
+Micro.compare Micro.diagonal_limit Micro.difference Micro.dist_space Micro.exists_mean
+Micro.label_rotations Micro.label_spaces Micro.localize Micro.mean_limit Micro.normalized Micro.pairs
+Micro.points Micro.residue_limit Micro.seed_mem Micro.seed_val Micro.shape Micro.sharp Micro.transfer
+Micro.vac_energy Micro.vanish Micro.zero_time Point.Scales.coefficient_gap Point.Scales.gap_limit
+Point.Steps.row Point.Steps.sectors Point.TwoStable.test Point.extra_two Point.extract_two Point.facts_at
+Point.mesh_gap Point.two Profiles.continuous_integral Profiles.near Profiles.shrinks Profiles.small_prod
+Turn.Regular.same Turn.at_axis Turn.at_pair Turn.axis_mem Turn.back_mem Turn.boost_axis Turn.boost_cont
+Turn.clock_eq Turn.continued Turn.coord Turn.diagonal Turn.evaluate Turn.moved Turn.moved_pair Turn.pair
+Turn.quarter_mem Turn.shifted_shrinks Turn.shifted_start Turn.slide_apply Turn.two_strict Turn.undo
+Turn.wedge
+Profiles.close_integral
+AxisTest.Ray.extract AxisTest.Ray.probe AxisTest.Ray.running AxisTest.Trace.limits AxisTest.Trace.scalar
+AxisTest.Trace.steps AxisTest.big_limit AxisTest.big_small AxisTest.bump AxisTest.cancel AxisTest.change
+AxisTest.cont AxisTest.continuous_length AxisTest.dimension AxisTest.distinct AxisTest.independent
+AxisTest.length_smul AxisTest.log_limit AxisTest.log_ratio AxisTest.ordered AxisTest.radial
+AxisTest.radius_eq AxisTest.ratio_limit AxisTest.scalar_weight AxisTest.scale_limit
+AxisTest.scaled_integral AxisTest.slow AxisTest.switch_limit AxisTest.tag_cancel AxisTest.tiny_limit
+AxisTest.tiny_small AxisTest.uniform AxisTest.unit AxisTest.vector""".split()
 
 
 def ensure(test, why):
@@ -843,7 +861,7 @@ def main():
             texts, deps, rename = compact.compact(texts)
             files = dict.fromkeys(rename(n) for n in files)
         for test in ("check_four_point.py", "check_collision.py", "check_price.py",
-                     "check_free.py", "check_moments.py", "check_paired.py"):
+                     "check_free.py", "check_moments.py", "check_paired.py", "check_axis.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")

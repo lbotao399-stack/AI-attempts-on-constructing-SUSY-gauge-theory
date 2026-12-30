@@ -25054,7 +25054,15 @@ Its last example shows why the one-loop slope and an exact shift
 alone need not imply the endpoint comparison. Another test is to
 replace the logarithmic asymptotic in the dilation argument by
 [one slowly decaying component](n1/research/mass_gap_u18_two_thresholds_20261230/one-pair.md).
-This still leaves the separate matrix test for nonfreeness.
+A [single time-axis matrix](n1/research/mass_gap_u18_two_thresholds_20261230/two-points.md)
+can also serve both tests. The scalar entry gives a fixed bump pair.
+For nonfreeness, use the coefficient estimate at output weight twelve
+before its regularization in the ring proof. A sector mean is a
+linear functional, so the last empty filtration step gives a bound
+by a constant times the separation to the power −4+δ. The scalar
+term cancels when comparing two vacua. This avoids a separate
+reflected four-point estimate for the running test. Both the matrix
+and the sharp expansion are still needed on the actual law.
 
 The new [reference moment construction](n1/research/mass_gap_u18_two_thresholds_20261230/plaquette-moments.md)
 also allows a different subtraction in the source client. It uses a finite

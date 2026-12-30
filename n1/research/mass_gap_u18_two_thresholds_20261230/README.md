@@ -86,11 +86,13 @@ an unconditional lattice limit.
   inequality at large cutoffs in each period subsequence. This
   permits arbitrarily late failures at each individual period.
   The original pointwise margin implies the new test.
-* [One ordered pair](one-pair.md) at exponential radii suffices for the
-  anomaly step. The finite test asks for qualitative decay without a
-  prescribed coefficient or phase.
-* [A scalar inequality](finite-price.md) on 144 entries of the
-  massless regulator controls the exclusion of free bilinear models.
+* [One matrix of time-axis readings](two-points.md) at zero mass
+  supplies both the anomaly probe and the four running limits.
+  The order-twelve expansion transfers the two-point values from
+  the mixture to the sectors.
+* Alternatively combine [one ordered pair](one-pair.md) with
+  [two-point tests at four positions](two-points.md) or the
+  [reflected scalar inequality](finite-price.md).
   The [Ward obstruction](ward-obstruction.md) separately excludes a
   Gaussian field theory without an additional collision estimate.
 * [Mixed ranks](mixed-ranks.md) and the [energy grid](energy-grid.md)

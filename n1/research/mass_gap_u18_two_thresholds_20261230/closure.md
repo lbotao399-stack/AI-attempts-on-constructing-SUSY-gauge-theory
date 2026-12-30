@@ -53,8 +53,7 @@ one renormalization as required by `OneMap.Renorm`. The statements in
 | Large torus symmetries | `rotation, flux, ward` | Rotations with the indicated choice and box flux, the half flux formula and the half Ward identity beside other insertions |
 | Small torus | `pair, periodic` | [Three finite lists of moments](plaquette-moments.md) at gauge coupling zero on a [cover by periods](matching.md) with a common margin. Also [four signs per fixed word](period-words.md) for a countable spanning set of labels in the same scheme. The vacuum sign and the compensated price bounds follow from the construction |
 | Joint word tests | [`paired : Fit.Paired X`](paired-words.md) | A calibration and two lists of scalar errors for each weight, then determinant inequalities on $d+1$ rows drawn from the two lattices and the coordinate bounds, with $d$ the free count at the output weight |
-| Anomaly | [`Probe.Paths (zeroRen X) n`](one-pair.md) | One ordered pair per convergent subgrid. Its rescaled values on exponential radii go to zero more slowly than a geometric bound |
-| Sector running | [`Point.Regulator (zeroRen X)`](SectorGap/FinitePrice.lean) | One inequality on the mass-zero two- and four-letter words at arbitrarily small tolerances on every subselection |
+| Anomaly and sector running | [`AxisTest.Ray (zeroRen X) n`](two-points.md) | One normalized time-axis matrix, with the named scalar entry nonzero. Alternatively use [`Probe.Paths`](one-pair.md) with [`Point.Two`](SectorGap/Two.lean) at four positions or the [reflected price](finite-price.md) |
 | Separated functions | `PointInputs.labels, der` | Rotation of labels and derivative estimates for the resulting functions |
 | Charges | `stress, spin, square, half` | Stress Ward, current spin, R-square and half multiplet. The nontrivial action follows from the frame |
 | Ring | `charge, frame, expand` | Lattice charge, short-distance frame and the expansion estimate. The proof of the frame must be independent of the curl identity |
@@ -94,7 +93,7 @@ always means under the inputs in §1.
 | Transfer to P | `Handoff.of_joint`, `Fit.scalar_iff`, `Fit.all_iff`, `Fit.one_pair`, `Fit.paired_iff` | Null fields and derivatives at successive weights and a common field and number in the two expansions. Uses the frame and ordinary word limits |
 | Periodic reading | `rules_of_positive`, `periodic_of_positive`, `Window.iff_recurrent`, `calibrate` | Empty word from magnetic positivity, lower margin from the finite set test through both limits |
 | Common mass prescription | `fixed_period`, `Agrees.transport`, `mass_interval` | Same limiting words and vacua at zero mass and throughout a permitted positive interval, with the original order of limits |
-| Interaction | `Point.regulator`, `Point.extra`, `direct` | Running test in almost every sector and Ward obstruction to the four-point Gaussian identity |
+| Interaction | `Ray.probe`, `Ray.running`, `Point.extra_two`, `direct` | One fixed smeared probe for the dilation contradiction, running in almost every sector and Ward obstruction to the four-point Gaussian identity |
 | Registry | `Register.registry`, `Register.attach`, `Continuum.bundle` | Exact selected sector, all field and charge columns, original tags, compact stresses, circles and both raw odd shells |
 | Application | `registered_of_leaves`, `NamedLimit.apply`, `here`, `of_programme` | Scalar on the named plus field, two distinguishable signs, the original U18 physical cut and the conull and massless conclusions |
 
@@ -115,7 +114,7 @@ They locate the relevant mathematics. They assign no credit.
 |---|---|---|
 | U01–U02 | Retains the ordered overlap functional and the signed normalized insertion convention | No new finite-law grade |
 | U03–U04 | Common disk, explicit grids, cofinal order and a comparison at mass zero | Produce the interacting estimates for this law through all scales, with the required subtractions and contact errors |
-| U05–U06 | A single reconstruction through the pinned leaves, physical nonfreeness test, operator rank transfer and compact chart | Supply §1 for the actual limit, including the normalized two- and four-point bounds |
+| U05–U06 | A single reconstruction through the pinned leaves, physical nonfreeness test, operator rank transfer and compact chart | Supply §1 for the actual limit, including one of the interaction tests and the sharp expansion bound |
 | U07–U09 | The new proof can consume the resulting ordered estimates directly | Does not prove the original high-complement, rough-field or opposite-Weyl bounds. Any route using them still has to prove them on the chosen history |
 | U10–U11 | [Sector selection](physical-sector.md), [distinct representations](phases.md), [real charges](supercharges.md), odd excitation and joint support | Actual sector construction and Ward data as in §1 |
 | U12–U13 | Half identities, closed leaves and the physical-circle consumption of the multiplet | Physical Ward and contact restoration, field identification, anomaly and expansion estimates |

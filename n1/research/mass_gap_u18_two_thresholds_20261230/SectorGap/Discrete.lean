@@ -1,5 +1,6 @@
 import LatticeDag.Split.Charges.MatrixFlow
 import SectorGap.Slow
+import SectorGap.ProbeRadii
 
 /-!
 # Exponential grid for finite dilation systems
@@ -15,15 +16,6 @@ open Filter Topology Polynomial LatticeDag.Flow
 namespace SectorGap.Probe
 
 variable {V : Type*} [NormedAddCommGroup V] [NormedSpace ℂ V]
-
-def radius (m : ℕ) := Real.exp (-(m : ℝ))
-
-theorem positive (m : ℕ) : 0 < radius m := Real.exp_pos _
-
-theorem towards : Tendsto radius atTop (𝓝[>] 0) :=
-  tendsto_nhdsWithin_iff.2
-    ⟨Real.tendsto_exp_atBot.comp (tendsto_neg_atTop_atBot.comp tendsto_natCast_atTop_atTop),
-      Eventually.of_forall positive⟩
 
 theorem no_slow [FiniteDimensional ℂ V] (M : V →L[ℂ] V) (ℓ : V →L[ℂ] ℂ) {F E : ℝ → V} {γ C : ℝ} (γ0 : 0 < γ)
     (hE : ∀ᶠ r in 𝓝[>] (0 : ℝ), ‖E r‖ ≤ C * r ^ γ) (hF : ∀ᶠ r in 𝓝[>] (0 : ℝ), HasDerivAt F ((r⁻¹ : ℝ) • (M (F r) + E r)) r)
@@ -71,6 +63,4 @@ theorem no_slow [FiniteDimensional ℂ V] (M : V →L[ℂ] V) (ℓ : V →L[ℂ]
 
 end SectorGap.Probe
 
-#print axioms SectorGap.Probe.positive
-#print axioms SectorGap.Probe.towards
 #print axioms SectorGap.Probe.no_slow

@@ -125,8 +125,11 @@ theorem of_smeared {P : Programme} {E : FieldNodes.Euclid P}
 
 theorem registered_of_data {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
     (choice : Energy.Choice P.tr) (h : Data X) : Conclusion X := by
-  obtain ⟨E,D,n,o,l,tests,_⟩ := h
-  exact registered_of_leaves choice l (Point.extra choice l Suppliers.fields tests)
+  obtain ⟨E,D,n,o,l,observed⟩ := h
+  refine registered_of_leaves choice l ?_
+  rcases observed with ⟨tests,_,expand⟩ | ⟨tests,_⟩
+  · exact Point.extra_two choice l Suppliers.fields Suppliers.vacua expand tests
+  · exact Point.extra choice l Suppliers.fields tests
 
 theorem Application.zero {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
     {s : Selection P.R} {b : ℂ} {V : Label} {δ : ℝ}
@@ -207,7 +210,7 @@ theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
   intro fam j l K lat hK S C h₀ hI W form h G cond rest
   refine of_programme lat hK S h₀ hI form h cond ?_
   intro a ha g p c hp hc ch lower
-  obtain ⟨P,⟨q,e,hq,he,eq⟩,X,⟨op,D,n,o,a₀,word,after,probe⟩,tests⟩ := rest a ha g p c hp hc ch lower
+  obtain ⟨P,⟨q,e,hq,he,eq⟩,X,op,D,n,o,a₀,word,after,tests⟩ := rest a ha g p c hp hc ch lower
   have lat' := ExplicitLattice.of_massless eq (((lat.explicit a).sub hp hc).sub hq he)
   have choice := choice_of_massless eq (ch.sub hq he)
   have grid : BoundsSplit.Grid D := lat'.grid a₀
@@ -216,15 +219,20 @@ theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
   have pt := Suppliers.points (after.points G' sw sm)
   have f := facts pt
   obtain ⟨t,chosen,named,supplied⟩ := UV.limits choice Suppliers.fields grid u sw pt f
+  have remaining := after.limit G' sw sm t chosen named supplied
   have part := UV.part_of_facts (P := NameList.withLimit P t) choice Suppliers.discharge Suppliers.small grid
     (u.withLimit t) sw (pt.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩
-    chosen named supplied probe samples
+    chosen named supplied (tests.imp id And.left) samples
     (Suppliers.limit (u.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩ chosen sw
-      choice grid (pt.withLimit t) named (fun _ => rfl)
-      (after.limit G' sw sm t chosen named supplied))
-  have running := Point.regulator part f.points (fun _ => rfl) tests
-  exact ⟨NameList.withLimit P t,⟨q,e,hq,he,eq⟩,auxOf X t,
-    ⟨opsOf op,G'⟩,D,n,fieldsOf o t,part,running,tests⟩
+      choice grid (pt.withLimit t) named (fun _ => rfl) remaining)
+  refine ⟨NameList.withLimit P t,⟨q,e,hq,he,eq⟩,auxOf X t,
+    ⟨opsOf (P := P) op,G'⟩,D,n,fieldsOf o t,part,?_⟩
+  rcases tests with axis | ⟨_,two | price⟩
+  · have steps := axis.running (E := ⟨opsOf (P := P) op,G'⟩) (fixed_period part)
+      ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩
+    exact Or.inl ⟨steps,Or.inl axis,remaining.expand⟩
+  · exact Or.inl ⟨Point.two part f.points two,Or.inr two,remaining.expand⟩
+  · exact Or.inr ⟨Point.regulator part f.points (fun _ => rfl) price,price⟩
 
 /-- No free-rank hypothesis is needed. -/
 theorem conditional : Claim := from_samples FreeSamples.samples

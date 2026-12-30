@@ -9,7 +9,7 @@ import SectorGap.Exhaustion
 import SectorGap.Particles
 import SectorGap.Disjoint
 import LatticeDag.Split.Root
-import SectorGap.Regulator
+import SectorGap.TwoTransfer
 import SectorGap.Sea
 import SectorGap.Couplings
 import SectorGap.GridEnergy
@@ -93,7 +93,10 @@ def Conclusion {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
 /-- The outstanding programme estimates and the running test.
 No additional continuum or spectral hypothesis enters here. -/
 def Data {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
-  ∃ E D n o, SectorPart P E D X n o ∧ Point.All E ∧ Point.Regulator (zeroRen X)
+  ∃ E D n o, SectorPart P E D X n o ∧
+    ((Point.Only E ∧ (AxisTest.Ray (zeroRen X) n ∨ Point.Two (zeroRen X)) ∧
+      RingSplit.ExpansionBound P) ∨
+      (Point.All E ∧ Point.Regulator (zeroRen X)))
 
 section
 open GoT.Theory LatticeGap.Xi BoundsSplit FieldNodes Split NameList Construct
@@ -169,12 +172,14 @@ structure Remaining (P : Programme) (op : Selection P.R → Moves) (X : Xi.Auxil
 
 end
 
-/-- The two interaction tests concern only exact zero-mass ordered words.
-One probe is used for the anomaly, and the matrix price for nonfreeness.
-No point functions, reconstructed theories or sectors enter either test. -/
+/-- The time-axis matrix serves both the anomaly and running.
+Alternatively combine an independent anomaly probe with one of two
+running tests. All three options concern exact mass-zero ordered words. -/
 def Blueprint {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
   (∃ op D n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ WordInputs P op D X n o ∧
-    Remaining P op X n o ∧ Probe.Paths (zeroRen X) n) ∧ Point.Regulator (zeroRen X)
+    Remaining P op X n o ∧
+      (AxisTest.Ray (zeroRen X) n ∨ (Probe.Paths (zeroRen X) n ∧
+        (Point.Two (zeroRen X) ∨ Point.Regulator (zeroRen X)))))
 
 /-- One actual family with the strengthened properties. -/
 def At (tr : Trajectory) : Prop :=

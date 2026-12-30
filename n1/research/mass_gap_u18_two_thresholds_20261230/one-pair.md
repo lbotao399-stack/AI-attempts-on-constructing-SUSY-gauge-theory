@@ -2,9 +2,10 @@
 
 The regulator has two separate jobs in this argument. This note
 concerns **anomaly nonvanishing in the mixture**. For the exclusion
-of the free Majorana models in almost every sector see
-[finite-price.md](finite-price.md). That second job still uses a
-matrix of two-point values and reflected four-point values.
+of the free Majorana models in almost every sector see the
+[two-point argument](two-points.md) or the [reflected price](finite-price.md).
+The time-axis option of the two-point argument also derives the
+probe in this note.
 
 ## 1. A finite test with no prescribed coefficient
 

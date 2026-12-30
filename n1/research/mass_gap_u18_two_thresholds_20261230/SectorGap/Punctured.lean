@@ -180,7 +180,7 @@ theorem one_piece (h : SYM T) (gap : T.U.SpectrumIn (gapped m)) (c : CCR T V) (j
     (Metric.isOpen_ball.inter (isOpen_lt continuous_const L.continuous_of_finiteDimensional)) f k
   intro p hp
   have b : p ∈ B := by simpa [B,Metric.mem_ball] using (a hp).1
-  exact ((a hp).2.lt_or_gt).imp (fun e => ⟨b,e⟩) (fun e => ⟨b,e⟩)
+  exact (lt_or_gt_of_ne (a hp).2).imp (fun e => ⟨b,e⟩) (fun e => ⟨b,e⟩)
 
 theorem puncture (h : SYM T) (gap : T.U.SpectrumIn (gapped m)) (c : CCR T V) :
     Silent (T := T) V (punctured m) := by

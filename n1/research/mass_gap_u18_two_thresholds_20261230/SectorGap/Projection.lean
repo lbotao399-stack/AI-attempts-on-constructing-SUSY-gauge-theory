@@ -137,9 +137,9 @@ theorem null_off_closed (K : T.U.Calculus) {S : Set E4} (cl : IsClosed S)
     sp _ (by rw [Band.symbol_ofSym, disjoint_left]; exact fun q hq => sub hq) v
   rw [CalculusLaws.smear_read c, Band.symbol_ofSym,
     CalculusLaws.read_eq_zero c (CalculusLaws.test_bdd χ), ae_iff] at z
-  have on := eventually_nhdsSet_iff_forall.mp one p (mem_singleton p)
+  have hlocal := eventually_nhdsSet_iff_forall.mp one p (mem_singleton p)
   exact ⟨{q | χ q ≠ 0}, mem_nhdsWithin_of_mem_nhds
-    (on.mono fun q hq => show χ q ≠ 0 by rw [hq]; exact one_ne_zero), z⟩
+    (hlocal.mono fun q hq => show χ q ≠ 0 by rw [hq]; exact one_ne_zero), z⟩
 
 theorem closed_mass_set (m : ℝ) : IsClosed (gapped m) := by
   have ht : Continuous fun p : E4 => p 0 := by fun_prop

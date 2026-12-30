@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 221 new Lean modules and
-882 requested reports. The project build and the final empty-kernel
+and finite calculations cover 255 new Lean modules and
+974 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -43,7 +43,7 @@ files. The statement and DAG tree IDs are checked again at that pin.
 ## Commands
 
 The source check runs the signed four-point, collision, matrix
-price, free-jet, signed plaquette moment and joint word calculations. It does
+price, free-jet, signed plaquette moment, joint word and time-axis checks. It does
 not compile Lean.
 
 ```sh
@@ -62,6 +62,7 @@ the following suffices once the packages are present.
 here=$PWD
 (cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") \
     Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
+    Mathlib.LinearAlgebra.Multilinear.FiniteDimensional \
     Mathlib.Analysis.CStarAlgebra.Module.Constructions \
     Mathlib.Analysis.Calculus.ParametricIntervalIntegral \
     Mathlib.Topology.Algebra.MvPolynomial Mathlib.Algebra.MvPolynomial.Funext \
@@ -109,7 +110,8 @@ partition, preserves intra-group order, wraps each member in a section
 and checks the redirected import graph. Whole-Mathlib imports use
 [the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
-polynomials for `MatrixFlow`, continuity of polynomial evaluation
+polynomials for `MatrixFlow`, finite dimensionality of multilinear
+maps for `LatticeDag.Compact`, continuity of polynomial evaluation
 for `WardLib.Sl2Highest` and `WardLib.PolyFin`, polynomial extensionality
 for `WardLib.PolyFin`, Hilbert module simplifications for
 `GoT.Lib.Point`, `GoT.Proof.TransferSupport`, `GoT.Proof.StaticField`
@@ -128,7 +130,11 @@ up to 256 in the `XuGap.RadialDirection` section. The trace for
 lemma `inner_smul_left` locally. In the restricted imports the final
 `simp [mul_comm]` in `even_scalar` applied the rule on the right but
 missed the conjugation on the left after rewriting the field adjoint.
-The section closes before the next member. The theorem statements,
+The section closes before the next member. For the single declaration
+`GoT.WardLib.FieldsForm.bl_growth`, the instance projection
+`SMulZeroClass.toSMul` receives local priority 2000 so that Lean
+can infer both arguments of `norm_smul_le` on operators.
+The theorem statements,
 proof commands and input files are unchanged. The source and dependency
 checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing

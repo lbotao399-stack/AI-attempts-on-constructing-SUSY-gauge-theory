@@ -33,7 +33,7 @@ structure ChargeGrid (P : Programme) (n : Names) : Prop where
   act : ChargesAct P
   -- the running of the coupling
   small : SmallCluster P
-  probe : Probe.Paths P.R n
+  probe : ChiralLabels P → Probe.Paths P.R n
 
 theorem charge_facts (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E) {D : BoundsSplit.Notes P.tr} {X : Xi.Auxiliary P}
     (ad : AdjointIsReflection E D) (re : OneMap.Renorm X D) {n : Names}
@@ -65,7 +65,7 @@ theorem charge_facts (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen 
       fun α w hw => ⟨t α w hw, total_mirror B.fields ss ps (sv s e0 α) (t α) w hw⟩)
   have sc := chargeScale_of_act l c chosen named h.dims sp ca la h.act
   have act := Flow.dilationAct_of_linear dil l c chosen words cons parity sc la sp ch cv expand h.stress
-  have no := incompatible l c chosen words cons sp ca la ch cv h.act act h.small named parity h.probe
+  have no := incompatible l c chosen words cons sp ca la ch cv h.act act h.small named parity (h.probe ch)
   refine ⟨sc,la,sp,ca,ch,cv,rf,fun _ mi s e => ?_⟩
   exact ⟨fun x => no s e x ((mi s e).mp x), fun y => no s e ((mi s e).mpr y) y⟩
 

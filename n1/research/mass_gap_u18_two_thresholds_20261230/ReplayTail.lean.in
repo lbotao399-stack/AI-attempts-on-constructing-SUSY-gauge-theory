@@ -130,7 +130,13 @@ def needed := [
   `SectorGap.Intertwiner.Weak.vacuum, `SectorGap.Intertwiner.opposed, `SectorGap.Intertwiner.Weak.zero,
   `SectorGap.extreme, `SectorGap.excitation, `DominatedState.representation,
   `SectorGap.Point.regulator, `SectorGap.Point.price_limit, `SectorGap.Point.aggregate, `SectorGap.Profiles.value,
-  `SectorGap.Point.extra, `SectorGap.Point.Tests.reflect, `SectorGap.Point.Tests.transfer,
+  `SectorGap.Point.extra, `SectorGap.Point.Tests.reflect, `SectorGap.Point.Scales.transfer,
+  `SectorGap.Point.Two, `SectorGap.Point.extract_two, `SectorGap.Point.extra_two,
+  `SectorGap.Point.Steps.row, `SectorGap.Micro.pairs, `SectorGap.Micro.sharp,
+  `SectorGap.Micro.difference, `SectorGap.Micro.localize, `SectorGap.Micro.vanish,
+  `SectorGap.Turn.at_pair, `SectorGap.Turn.diagonal, `Recon.Fixed.stripWord,
+  `SectorGap.AxisTest.Ray, `SectorGap.AxisTest.Ray.running, `SectorGap.AxisTest.Ray.probe,
+  `SectorGap.AxisTest.radial, `SectorGap.AxisTest.bump, `SectorGap.AxisTest.Trace.steps,
   `SectorGap.Point.average_at, `SectorGap.Point.square, `Recon.pointPairing, `SectorGap.mixture_obstruction]
 def otherRoute := [
   `GlueLemma.gap_of_spacelike_tensors, `GoT.gapOfTheory, `GoT.WardProof.Goal,

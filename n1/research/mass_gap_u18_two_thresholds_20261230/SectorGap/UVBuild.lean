@@ -4,6 +4,7 @@ import SectorGap.ChargeGrid
 import SectorGap.FreeSamples
 import SectorGap.PeriodWords
 import SectorGap.FitExpansion
+import SectorGap.RayUse
 import LatticeDag.Split.Root
 
 /-!
@@ -138,7 +139,7 @@ theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary
 theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr) (cl : ClosedPart)
     (small : SmallClosed) (g : Grid D) (l : WindowLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (p : PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩) (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n) (supplied : Action.Supplied P)
-    (probe : Probe.Paths (zeroRen X) n) (samples : FreeSamples.Samples)
+    (probe : AxisTest.Ray (zeroRen X) n ∨ Probe.Paths (zeroRen X) n) (samples : FreeSamples.Samples)
     (t : LimitData P ⟨opsOf op, G⟩ X n o) : SectorPart P ⟨opsOf op, G⟩ D X n o := by
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
@@ -159,7 +160,11 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   obtain ⟨np,dv,same⟩ := (Fit.paired_iff fields cl.closed chosen words plain.massZero
     t.frame energy limP parity).mp l.paired
   have eqs := FreeSamples.equations fields cl.closed chosen energy t.frame samples
-  have test := paths (agree_of_plain l.renorm plain).symm probe
+  have mass := agree_of_plain l.renorm plain
+  have test : Charges.ChiralLabels P → Probe.Paths P.R n := by
+    rcases probe with axis | one
+    · exact axis.probe mass fields cl.closed chosen named energy
+    · exact fun _ => paths mass.symm one
   have core : ChargeGrid P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied,
     t.stress, t.spin, t.square, t.half, t.act, t.small, test⟩
   have c := charge_facts fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named
