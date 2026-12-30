@@ -16,18 +16,19 @@ RESEARCH = HERE.parents[1]
 ROOT = RESEARCH.parents[1]
 PROJECT = RESEARCH / "mass_gap_formal_20261227"
 DONOR = "ef083efa9c08d5c0c2d8f20c0bf998b4bed200af"
-ROSTER = "1fd58487427f768aeb451aa8f3c9bfcb042509a8c196dc90f864f4e9f934fadc"
-LOCAL = "103cd8bab0643be4257aa2a0abeb75774b37efd74d2ea9d3b6ad575105e8b684"
+ROSTER = "f687604407277130d4df6f0cdd202b785987d886ada6a8c5893c053d6817ba6b"
+LOCAL = "8abdcbc6eb609753be8d7e2aa4c39403510ca26d975804b3520c1a7c73196b5a"
 CHECKER = RESEARCH / "mass_gap_h1_native_point_transfer_20261228/verify.py"
 AUDITOR = "b28a57f1b7c5b5129cc742301b12580613c143301178e5212132a6f553992da1"
 LOCK = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-ROOTS = ("DensePanel", "LargeHistory", "PrimaryHistory", "ScalarLimit", "SiteSigns", "TransferTail")
-COUNTS = (307, 1411, 3065, 11280)
+ROOTS = ("LargeHistory", "LatticeLetter", "NestedLimits", "PhysicalSchedule", "PrimaryHistory", "ScalarLimit", "SiteSigns")
+COUNTS = (330, 1567, 3215, 12290)
 EXTERNAL = {"Mathlib", "Lean", "Init", "Batteries", "Std", "Qq", "Aesop"}
 DECL = re.compile(r"(?m)^(?:noncomputable )?(?:theorem|lemma|def|abbrev|structure|inductive|class|instance) ([\w.']+)")
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|opaque)\b")
 # Exact historical information messages on the unchanged donor sources.
 INFO = {
+    "XuGap.ActualU2GWAlgebra": ("d648fd4882b4ecd0b2ba3d5630724783ed12e7c8bad6d7fcff081899f4b26bf3", 1),
     "XuGap.ActualFarGridScalarLimit": ("815405fe11fefba0f04fce04fc68af751f2c82088ccfcd03720d41ac81c42ec0", 1),
     "XuGap.ActualSectorsPolarization": ("74a9965cd2d518124d2c908fe02185a65b4f93537fed5efdd23c675de4c27d93", 1),
     "XuGap.NativeOriginalB7PhysicalParts948": ("f2b4ca5f8494e3b3dc4d86535c9ea3c14005397f6519d2266d0594e677441115", 2),
@@ -117,7 +118,7 @@ def sources():
 def check(audit, m, data, expected):
     if m in INFO:
         pin, count = INFO[m]
-        line = b"Try this: ring_nf\n"
+        line = b"Try this: abel_nf\n" if m == "XuGap.ActualU2GWAlgebra" else b"Try this: ring_nf\n"
         require(digest(data) == pin and data.count(line) == count, "unexpected output " + m)
         data = data.replace(line, b"")
     audit["check_report"](data.decode(), expected, m)
