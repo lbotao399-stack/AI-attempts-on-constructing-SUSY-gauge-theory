@@ -33,4 +33,10 @@ def check(record):
 
 
 if __name__ == "__main__":
-    check(json.loads((HERE / "cold_read.json").read_text()))
+    local = json.loads((HERE / "reviews/663efb847-cold-read.json").read_text())
+    check(local)
+    parent = json.loads((HERE / "cold_read.json").read_text())
+    if parent["tex"] != local["tex"] or parent["questions"] != local["questions"]:
+        raise ValueError("the two readers did not receive the same article and question count")
+    print(f'Parent record for this source: {parent["correct"]}/{parent["questions"]}. '
+          'The external report is not checked by this script.')

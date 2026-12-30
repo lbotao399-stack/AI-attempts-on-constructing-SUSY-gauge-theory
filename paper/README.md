@@ -123,8 +123,14 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
-The [cold read](reviews/663efb847-cold-read.md) records what a new reader
-could recover from the exact PDF. The reader scored 19/20. Run `python3 -I -B paper/check_read.py` to check its inputs.
+Two readers used the same PDF and twenty prompts. The
+[parent report](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8235969380)
+records 20/20. The [separate reading](reviews/663efb847-cold-read.md)
+records 19/20, deducting one point because answer 15 omitted the
+coupling between distant time slices. Both pass the 90% threshold.
+Run `python3 -I -B paper/check_read.py` to check the files and the
+second grading record. Neither reader saw the subsequent
+[finite counterexample](reflection-test.md).
 
 ## The parts
 
