@@ -62,7 +62,9 @@ Q_\alpha\Omega=Q_\alpha^{*}\Omega=0 ;
 S^\mu=\Tr F_{\rho\sigma}\,(z\,\gamma^\rho\gamma^\sigma\gamma^\mu+y\,\gamma^\mu\gamma^\rho\gamma^\sigma)\lambda
 \]
 is conserved, $Q_\alpha$ is the space integral of $S^0_\alpha$, the $Q_\alpha$ form a Weyl spinor, and
-$[Q_\alpha,\Tr\lambda\lambda]=k\Tr F_{\rho\sigma}(\gamma^\rho\gamma^\sigma\lambda)_\alpha$, $[Q_\alpha,\Tr\bar\lambda\bar\lambda]=0$.
+\[
+[Q_\alpha,\Tr\lambda\lambda]=k\Tr F_{\rho\sigma}(\gamma^\rho\gamma^\sigma\lambda)_\alpha,\qquad [Q_\alpha,\Tr\bar\lambda\bar\lambda]=0 .
+\]
 \end{enumerate}
 \end{theorem}
 
@@ -114,8 +116,8 @@ boundary conditions in all four directions. The overlap operator \cite{neuberger
 \[
 D=\tfrac12\bigl(1+\gamma_5\operatorname{sign}H\bigr),\qquad D_m=m+(1-m)D .
 \]
-The gluino $\lambda$ has twelve Grassmann components at each site, and its weight is $\exp(\frac12\lambda^{T}CD_m\lambda)$,
-with $C$ the charge conjugation matrix; the use of this lattice theory for supersymmetry goes back to \cite{cv}. Integration over $\lambda$ gives $\Pf(CD_m)$. The theory of interest has $m=0$.
+The gluino $\lambda$ has twelve Grassmann components at each site. Its weight is $\exp(\frac12\lambda^{T}CD_m\lambda)$,
+where $C$ is the charge conjugation matrix. Integration over $\lambda$ gives $\Pf(CD_m)$. The theory of interest has $m=0$.
 
 \step{01} \emph{Group and matter.} The adjoint representation of $\SU(2)$ is unitary and real. If $X\in\mathfrak{su}(2)$, then
 $\Tr\Ad(X)^2=4\Tr X^2$ and $\Tr\Ad(X)^3=0$. The first equality fixes the gluino's share of the coupling flow. The second says that the
@@ -220,7 +222,7 @@ The symmetries leave finitely many candidates for the remainder, all of them div
 
 \section{Supersymmetry}\label{sec:susy}
 
-The lattice breaks supersymmetry. The breaking is an operator of dimension above that of the divergence of the supercurrent, so it vanishes with the lattice spacing
+The lattice breaks supersymmetry. Curci and Veneziano \cite{cv} proposed to recover it in the continuum limit of a gauge field with one adjoint Majorana field. The breaking is an operator of dimension above that of the divergence of the supercurrent, so it vanishes with the lattice spacing
 unless it mixes with operators of lower dimension. The steps below control this mixing.
 
 \step{24} \emph{Lattice identity.} Vary the lattice fields by the supersymmetry transformation with a parameter that depends on position. The finite integral gives an exact identity between the divergence

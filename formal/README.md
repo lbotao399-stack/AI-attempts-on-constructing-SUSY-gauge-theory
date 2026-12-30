@@ -64,19 +64,30 @@ the center and need a new proof here:
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
    from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
    background is harmless: one Wilson line around the torus has adjoint trace at
-   least -3/4. **Open:** a fixed share of the gauge weight must satisfy this.
-   `YM.CF.Toron.loop_average` proves it for weights that are products over
-   plaquettes. The blocked action also has a nonlocal quadratic term of order
-   1/g², so that theorem does not apply to it.
-3. **Center sectors.** For SU(5) the matter suppresses the sectors with a
-   center twist. Here the center symmetry is exact and the sectors have equal
-   weight.
+   least -3/4. **Open:** a fixed share of the weight of `YM.RG.PathData.principal`
+   must satisfy this. `YM.CF.Toron.loop_average` proves it for weights that are
+   products over plaquettes, which covers `YM.CF.Nova.tab_z` but not
+   `YM.CF.Graph.handout`, because `principal` has a nonlocal term.
+   *Plan:* give the gluino a small mass on the coarse lattice, away from the two
+   reflection planes. The fermion factor is then positive and comparable to its
+   value at the trivial background for every flat background (step 3 of the
+   article). The theory with this mass is reflection positive up to an error that
+   vanishes with the cutoff, so the average adjoint trace of a Wilson line is
+   at least minus that error. Since the trace lies between -1 and 3, the share is
+   at least 1/5, up to the two comparison constants. The depth of the flow must be
+   at least of order log N for this.
+3. **Center sectors.** The reference pairing of SU(5) changes when the frame is
+   multiplied by a center element, and `YM.CF.BPress.Lilac.Supply.supplyZ` uses
+   this to suppress walls between such frames. The adjoint pairing does not change
+   (`YM.CF.BPress.Lute.wave_eq`), so `supplyZ` is false here. **Open.**
+   *Plan:* the sectors have equal weight, because a gauge transformation with
+   values in the center removes a wall and fixes all matter. Sum over the sectors
+   first; this gives a constant factor, and only the trivial sector remains in the
+   expansion.
 
 Three smaller places also use the SU(5) matter: the tests in
 `YM.SU5.Selected.Cor.Rubric`, `YM.SU5.FiniteGaugeData.Pannier.Centrist` and
-`YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge
-(replacement: the average over `YM.CF.SU.tetra`), and
-`YM.CF.Continuum.Needle` uses a background with one light fermion mode, where
-the adjoint has two.
+`YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
+The replacement is the average over `YM.CF.SU.tetra`.
 
 Supersymmetry is a further part; nothing upstream corresponds to it.
