@@ -20,6 +20,16 @@ Spectrum in the forward cone; one invariant unit vacuum, unique up to a factor; 
 Source: `IsWightman` and `Supersymmetry` in `Target.lean`. The target states the relations of the charges as forms on a domain; the list asks for operators on all smooth vectors.
 That step is not written.
 
+**Coordinates.** The two theories use different conventions, and a translation has to convert them (worked out in the review of #2158, not in Lean):
+
+- `Paper`: time has index 3, `x̂ = x₃ I - Σ xᵢ σᵢ`. `GoT`: time has index 0, `mink x = x₀ I + Σ x_k σ_k`.
+- So `x_GoT = (x₃, -x₀, -x₁, -x₂)` in terms of the coordinates of `Paper`, with the same matrix in `SL(2,ℂ)`. The momenta then agree without a further sign, and the
+  forward cone is preserved.
+- With `Q̄ = -Q*` and `a = 2` the signs of the adjoints and of the algebra agree.
+
+What remains to be proved is that the charges, given as forms, are operators on all smooth vectors, and that their relations hold there. The 18 labels of the target do not
+give the larger set of labels used here.
+
 ## 2. `Steps`: in the text of the steps, not in the target
 
 Lines are those of `paper/main.tex` at `a63d94fa7`.
