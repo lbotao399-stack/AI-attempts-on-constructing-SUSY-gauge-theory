@@ -158,15 +158,15 @@ So the number of classes with an even number of ghosts is at least `(P_n-2)-(P_n
 
 *Proof of (b).* Ranks modulo a prime in full colour give, for one letter `b`, two classes with three ghosts, four with five, one with six, and no others. Such numbers can only be too large. With the exact counts of (a), at least 6 with an odd number and the signed number `-5`, they are exact. A term with `m` loops maps `(r,b)` to `(r+1,b-m)`. The targets `(7,1)`, `(7,0)` and the sources `(5,1+m)`, `m ≥ 1`, have no classes at `p⁵q⁵`. ∎
 
-**Proposition P (a representative).** *Let `n ≥ 2` and `S^{n+1} = dX`, with `d` the tree charge, and let `W_j` satisfy `dW_j = J_jS^n`. Then*
+**Proposition P (a representative).** *Let `n ≥ 2` and `S^{n+1} = dX`, with `d` the tree charge, and let `W_j` satisfy `dW_j = J_jS^n`. `X` is chosen as a rotation scalar and `W_j` as a doublet. Then*
 
     Y_n = (n+1) ε^{ij}(∂_iS) W_j - ε^{ij}J_i ∂_jX                                                                     (6)
 
 *is closed and not exact at tree level. It is a rotation scalar with `2n+2` ghosts and one letter `b`, at `p^{n+3}q^{n+3}`. So it is a class as in Proposition O (a), and for `Sp(4)` it is the class of (b).*
 
-*Proof.* `X` exists by [hep-th/0302194](https://arxiv.org/abs/hep-th/0302194). The derivation `i_f` of localization.md §6 replaces `c` by `f·b`. It anticommutes with `d`, and `i_{x_k}S = ±2ε^{kj}J_j`. So a multiple of `ε^{jk}i_{x_k}X` can be taken for `W_j`. The charge of the first term in (6) is `(n+1)S^nε^{ij}(∂_iS)J_j`. That of the second is `ε^{ij}J_i∂_jS^{n+1} = (n+1)S^nε^{ij}J_i∂_jS`, which is minus the first. So `Y_n` is closed.
+*Proof.* `X` exists by [hep-th/0302194](https://arxiv.org/abs/hep-th/0302194), and it can be a scalar because the rotations act completely reducibly. The derivation `i_f` of localization.md §6 replaces `c` by `f·b`. With `dc = -c²` and `db = -[c,b]` it anticommutes with `d`: on `c` one gets `-f[c,b]-f[b,c] = 0`, and on `b` one gets `-f[b,b] = 0`. Also `i_{x_k}S = 2ε^{kj}J_j`. So a multiple of `ε^{jk}i_{x_k}X` can be taken for `W_j`. The charge of the first term in (6) is `(n+1)S^nε^{ij}(∂_iS)J_j`. That of the second is `ε^{ij}J_i∂_jS^{n+1} = (n+1)S^nε^{ij}J_i∂_jS`, which is minus the first. So `Y_n` is closed.
 
-*`n = 2`.* [secondary.cpp](secondary.cpp) solves for `X` and `W_j` and finds that `Y_2` is not in the image of `d`. This is modulo a prime. It holds over the rational numbers, because all ranks that enter are the exact ones: the computed cohomology is zero next to `X` and `W_j`, and it has the exact dimension four at `(5,1)`.
+*`n = 2`.* [secondary.cpp](secondary.cpp) solves for `X` and `W_j` and finds that `Y_2` is not in the image of `d`. This is modulo a prime. It holds over the rational numbers, because all ranks that enter are the exact ones. The computed cohomology is zero at `X` and `W_j`, so these can be taken with denominators prime to `p`, and they are unique up to exact terms. The computed scalar cohomology at `(5,1)` has the exact dimension four, by (b). So a rational primitive of the scalar `Y_2` would give one modulo `p`.
 
 *`n > 2`.* Restrict to the subalgebra `sp(4) ⊕ h'`, where `h'` is the Cartan subalgebra of `sp(2n-4)`. On `h'` the charge is zero, so the cohomology is `H(sp(4)) ⊗ A(h')`, and the weights of the two factors are separately conserved. Let `S = S_4 + S'`. Then `S'^{n-2}` is a nonzero multiple of the product of the `S_a` over the `n-2` copies, and `S'^{n-1} = 0`. Consider the part of `Y_n` with `b` in `sp(4)` and the weight `(pq)^{n-2}` in `h'`. One choice of `X` and `W_j` on the subalgebra is
 
@@ -181,7 +181,7 @@ It gives only `C(n+1,3) Y_2 S'^{n-2}` in this part, because `(n+1)C(n,2) = 3C(n+
 | `(∂_iS)W_j`, derivative of `S_4` | 1 | 7 | 4 |
 | `(∂_iS)W_j`, derivative of `S'` | 1 | 10 | 7 |
 
-The ranks in full colour leave no class of `sp(4)` in any of these places, for every splitting of the total weight into `w_1` and `w_2`. A computed zero is a true zero. ∎
+The class of `sp(4)` alone need not be a scalar. The ranks in full colour leave none in any of these places, for every splitting of the total weight into `w_1` and `w_2`. A computed zero is a true zero. ∎
 
 The modular one-loop calculation at `p⁵q⁵` finds `O_{F_6}` and the new class, with no odd class, and index 2. The independently checked characteristic-zero conclusion here is the protected `(6,1)` class: the exact Euler and rational lower counts, together with modular upper bounds on the relevant **tree** cohomology blocks, suffice. A full characteristic-zero one-loop page upper bound requires separately verified tree ranks in the relevant blocks. See [independent protected-witness audit](PR1914_SP_INDEPENDENT_REVIEW.md). For SU(3) the class of this kind, `X_7`, has an odd number of ghosts and no letter `b`. For `n ≥ 3` I do not know whether `Y_n` is the only class of this kind, nor whether it survives the loop corrections. [check_sp.py](check_sp.py) compares (5) with exact counts for `n = 2, 3`, repeats step 1, checks what the proof of Proposition P needs from `Sp(4)`, and runs the full-colour program [symplectic.cpp](symplectic.cpp), which agrees with the one for SU(2) when the matrices have size 2.
 

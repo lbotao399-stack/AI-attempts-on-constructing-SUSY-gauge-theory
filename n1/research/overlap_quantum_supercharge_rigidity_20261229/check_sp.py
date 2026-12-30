@@ -183,6 +183,10 @@ def main():
         ok(all(formula(n, n+3)[1]+formula(n, n+3)[2] == 3 for n in range(2, 12)), "signed number = 3 - free products at w = n+3, n <= 11")
         words = run(f"{folder}/secondary", threads=a.threads).splitlines()
         ok(words[1:] == ["S^3 exact: 1", "J_1 S^2 exact: 1", "J_2 S^2 exact: 1", "Y closed: 1", "Y exact: 0", words[-1]], "Sp(4): the element (6) is closed and not exact")
+        rows = [x.split() for x in run(f"{folder}/symplectic", 4, 5, 5, 1, 1, 1, 0, 10, threads=a.threads).splitlines()]
+        rank = {int(x[1]): int(x[3]) for x in rows}
+        tree = {int(x[1]): int(x[5].rstrip(","))-int(x[3])-rank.get(int(x[1])-1, 0) for x in rows}
+        ok({r: t for r, t in tree.items() if t} == {3: 2, 5: 4, 6: 1}, "Sp(4) at p^5 q^5, one letter b: scalar tree classes with 3, 5, 6 ghosts: 2, 4, 1")
         left = {}
         for total, b, r in ((6, 0, 5), (7, 0, 6), (7, 1, 4), (10, 1, 7)):
             for w in range(b, total//2+1):
