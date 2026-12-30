@@ -1,0 +1,220 @@
+--- a/formal/overlay/Paper/Target.lean
++++ b/formal/overlay/Paper/Target.lean
+@@ -2,8 +2,9 @@
+ 
+ /-! # The target theorem
+ 
+-`SuperYangMills` says that four-dimensional N = 1 supersymmetric Yang–Mills theory with gauge group `SU(2)` exists
+-as a limit of lattice theories. This file contains definitions only. Section 1 uses the lattice operators of steps
++`SuperYangMills` states a lattice-limit Wightman realization of the specified gauge-invariant local fields of
++four-dimensional N = 1 Yang–Mills theory with gauge group `SU(2)`, with the supercharge algebra on a common
++domain in sesquilinear form. This file contains definitions only. Section 1 uses the lattice operators of steps
+ 1 to 3; sections 2 to 5 use only Mathlib. The tests of the definitions are in `Paper.TargetTests`.
+ 
+ Conventions. Index `3` is time and `0,1,2` are space. The Minkowski form is `x₃y₃ - x₀y₀ - x₁y₁ - x₂y₂`. -/
+@@ -46,8 +47,8 @@
+ def expectation {N : ℕ+} (β : ℝ) (c : SU2 → ℝ) (F : GaugeField (N*2) → Grassmann N) : ℂ :=
+   latticeIntegral β c F / latticeIntegral (N:=N) β c fun _ => 1
+ 
+-/-- The local fields of the theorem: the two chiral gluino bilinears `λᵀ C P λ`, with `P = (1 ± γ₅)/2`, and the products
+-`F_{ρσ} λ_α` of field strength and gluino. The supercurrent is a combination of the latter. -/
++/-- The local fields: the two chiral gluino bilinears `λᵀ C P λ`, with `P = (1 ± γ₅)/2`, and the products
++`F_{ρσ} λ_α`. The latter are labelled by ordered pairs for covariance; their antisymmetry is specified below. -/
+ inductive Field
+   | bilinear (upper : Bool)
+   | strength (ρ σ α : Fin 4)
+@@ -143,6 +144,8 @@
+   /-- The products of fields applied to the vacuum span a dense subspace. -/
+   cyclic : Dense (Submodule.span ℂ {ψ : T.H | ∃ w, ψ = T.word w ⟨T.vacuum,vacuum_mem⟩} : Set T.H)
+   linear : ∀ l (z : ℂ) f g ψ, T.field l (z • f + g) ψ = z • T.field l f ψ + T.field l g ψ
++  /-- Field strength has antisymmetric vector indices (so the diagonal components vanish). -/
++  strength_antisymm : ∀ ρ σ α f, T.field (.strength ρ σ α) f = -T.field (.strength σ ρ α) f
+   tempered : ∀ l (ψ χ : T.domain), Continuous fun f => ⟪(ψ:T.H), T.field l f χ⟫_ℂ
+   adjoint : ∀ l f g (ψ χ : T.domain), (∀ x, g x = star (f x)) →
+     ⟪(T.field l f ψ : T.H), χ⟫_ℂ = ∑ m, conjugation l m * ⟪(ψ:T.H), T.field m g χ⟫_ℂ
+@@ -184,15 +187,16 @@
+ def QuantumTheory.twoPoint (T : QuantumTheory) (Ω : T.domain) (f g : 𝓢(Space,ℂ)) : ℂ :=
+   ⟪(Ω:T.H), T.field (.bilinear false) f (T.field (.bilinear true) g Ω)⟫_ℂ -
+     ⟪(Ω:T.H), T.field (.bilinear false) f Ω⟫_ℂ * ⟪(Ω:T.H), T.field (.bilinear true) g Ω⟫_ℂ
+-/-- The two-point function is not zero, and no power of the distance describes it at short distance. This excludes free
+-theories, massless or massive, also for the products `F^a λ^a` of free fields, and scale invariant theories. -/
++/-- The connected bilinear two-point function is nonzero and has no nonzero short-distance limit under pure
++power rescaling. This is the ultraviolet scaling criterion used in the target. -/
+ def Interacting (T : QuantumTheory) : Prop :=
+   ∀ Ω : T.domain, (Ω:T.H) = T.vacuum → (∃ f g, T.twoPoint Ω f g ≠ 0) ∧
+     ¬ ∃ (d : ℝ) (L : 𝓢(Space,ℂ) → 𝓢(Space,ℂ) → ℂ), (∃ f g, L f g ≠ 0) ∧ ∀ (f g : 𝓢(Space,ℂ)) (f' g' : ℝ → 𝓢(Space,ℂ)),
+       (∀ s > 0, ∀ x, f' s (s • x) = f x) → (∀ s > 0, ∀ x, g' s (s • x) = g x) →
+         Tendsto (fun s => (s ^ (-d) : ℝ) * T.twoPoint Ω (f' s) (g' s)) (𝓝[>] 0) (𝓝 (L f g))
+-/-- The supercurrent `S^μ_α = F_{ρσ} ((z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ)_α`, smeared with `f`. The classical current has `y = 0`.
+-Then `γ_μ S^μ = 0`, which holds only in a scale invariant theory. The second term is the anomaly. -/
++/-- The supercurrent `S^μ_α = F_{ρσ} ((z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ)_α`, smeared with `f`.
++For antisymmetric field strength the classical `z` term has zero gamma trace. The second tensor structure is
++allowed in the quantum current. -/
+ def QuantumTheory.supercurrent (T : QuantumTheory) (z y : ℂ) (μ α : Fin 4) (f : 𝓢(Space,ℂ)) : T.domain →ₗ[ℂ] T.domain :=
+   ∑ ρ, ∑ σ, ∑ β, (z • (diracGamma ρ * diracGamma σ * diracGamma μ) + y • (diracGamma μ * diracGamma ρ * diracGamma σ)) α β •
+     T.field (.strength ρ σ β) f
+@@ -200,7 +204,9 @@
+ def IsChargeSequence (h : ℕ → 𝓢(Space,ℂ)) : Prop :=
+   ∃ (t : ℝ → ℝ) (b : (Fin 3 → ℝ) → ℝ), HasCompactSupport t ∧ ∫ τ, t τ = 1 ∧ (∀ᶠ y in 𝓝 0, b y = 1) ∧ HasCompactSupport b ∧
+     ∀ R x, h R x = t (x 3) * b fun i => x i.castSucc / (R+1)
+-/-- Supercharges that satisfy the N = 1 algebra, are the integrals of the supercurrent, and act on the fields. -/
++/-- Supercharges as linear maps from the common dense domain into the Hilbert space. Their adjoint relations
++and N = 1 algebra are sesquilinear identities on that domain. The current integrals converge in matrix elements,
++and the transformation identity specifies their action on the two chiral bilinears. -/
+ structure Supersymmetry (T : QuantumTheory) where
+   /-- The supercharges `Q_α`. -/
+   Q : Fin 2 → T.domain →ₗ[ℂ] T.H
+@@ -236,13 +242,16 @@
+ /-- Smooth test functions of `k` points with compact support in `y₁⁰ > y₂⁰ > … > y_k⁰` (Euclidean times). -/
+ def TimeOrdered {k : ℕ} (f : 𝓢(Fin k → Space, ℂ)) : Prop :=
+   HasCompactSupport f ∧ tsupport f ⊆ {y | ∀ i j, i < j → y j 3 < y i 3}
+-/-- **Target.** There are lattice spacings `a → 0`, periods `N a → ∞`, couplings `4/β → 0` and renormalization matrices `Z` for
+-which the lattice correlations converge. The limit is an average over vacuum sectors `s`. In almost every sector it is the
+-Euclidean correlation of a Wightman theory that is interacting and supersymmetric. -/
++/-- **Target.** There are lattice spacings `a → 0`, periods `N a → ∞`, positive inverse couplings `β → ∞`,
++nonzero finite partition functions and renormalization matrices `Z` for which the correlations of the specified
++local fields converge on compactly supported strictly time-ordered Euclidean tests. Their limit is an average
++over vacuum sectors with the stated Wightman, ultraviolet scaling and weak-domain supersymmetry properties. -/
+ def SuperYangMills : Prop :=
+   ∃ (c : SU2 → ℝ) (N : ℕ → ℕ+) (a β : ℕ → ℝ) (Z : ℕ → Matrix Field Field ℂ)
+     (S : Type) (_ : MeasurableSpace S) (P : Measure S) (T : S → QuantumTheory),
+-    IsCutoff c ∧ (∀ n, 0 < a n) ∧ Tendsto a atTop (𝓝 0) ∧ Tendsto (fun n => (N n : ℝ) * a n) atTop atTop ∧ Tendsto β atTop atTop ∧
++    IsCutoff c ∧ (∀ n, 0 < a n) ∧ Tendsto a atTop (𝓝 0) ∧ Tendsto (fun n => (N n : ℝ) * a n) atTop atTop ∧
++    (∀ n, 0 < β n) ∧ Tendsto β atTop atTop ∧
++    (∀ n, latticeIntegral (N:=N n) (β n) c (fun _ => 1) ≠ 0) ∧
+     (∀ n l m, ¬ (l.fermionic ↔ m.fermionic) → Z n l m = 0) ∧ IsProbabilityMeasure P ∧
+     (∀ᵐ s ∂P, IsWightman (T s) ∧ Interacting (T s) ∧ Nonempty (Supersymmetry (T s))) ∧
+     ∀ {k : ℕ} (l : Fin k → Field) (f : 𝓢(Fin k → Space, ℂ)), TimeOrdered f →
+--- a/formal/overlay/Paper/TargetTests.lean
++++ b/formal/overlay/Paper/TargetTests.lean
+@@ -34,6 +34,46 @@
+       (Pi.basisFun ℂ (Component N)).det.domDomCongr ((Fintype.equivFin (Component N)).trans (finCongr h)) else 0)
+   refine h.trans ?_
+   rw [dif_neg Fintype.card_ne_zero]; rfl
++
++
++/-- A nonzero finite partition function gives a normalized expectation of one. -/
++theorem test_expectation_one (β : ℝ) (c : SU2 → ℝ)
++    (h : latticeIntegral (N:=N) β c (fun _ => 1) ≠ 0) :
++    expectation (N:=N) β c (fun _ => 1) = 1 := by
++  unfold expectation
++  exact div_self h
++
++private lemma pauli_trace_adjugate (a : Fin 3) (U : Matrix (Fin 2) (Fin 2) ℂ) :
++    trace (pauli a * adjugate U) = -trace (pauli a * U) := by
++  fin_cases a <;>
++    simp [pauli, adjugate_fin_two, trace_fin_two, Matrix.mul_apply, Fin.sum_univ_two] <;>
++    ring
++
++/-- The actual plaquette definition gives an antisymmetric lattice field strength. -/
++theorem test_fieldStrength_antisymm (U : GaugeField (N*2)) (x : Lattice N)
++    (ρ σ : Fin 4) (a : Fin 3) :
++    fieldStrength U x σ ρ a = -fieldStrength U x ρ σ a := by
++  let g := plaquette U (fineSite x) ρ σ
++  have p : plaquette U (fineSite x) σ ρ = g⁻¹ := by
++    dsimp [g, plaquette]
++    group
++  have hdet : det g.val = 1 := (mem_specialUnitaryGroup_iff.mp g.property).2
++  have hmul : g.val * (g⁻¹).val = 1 := congrArg Subtype.val (mul_inv_cancel g)
++  have hadj : adjugate g.val = (g⁻¹).val := by
++    calc
++      adjugate g.val = adjugate g.val * (g.val * (g⁻¹).val) := by rw [hmul, mul_one]
++      _ = (adjugate g.val * g.val) * (g⁻¹).val := by rw [mul_assoc]
++      _ = (g⁻¹).val := by rw [adjugate_mul, hdet, one_smul, one_mul]
++  unfold fieldStrength
++  rw [p, ← hadj, pauli_trace_adjugate, neg_div]
++
++/-- The diagonal lattice field strengths vanish. -/
++theorem test_fieldStrength_diagonal (U : GaugeField (N*2)) (x : Lattice N)
++    (ρ : Fin 4) (a : Fin 3) : fieldStrength U x ρ ρ a = 0 := by
++  unfold fieldStrength
++  have e : plaquette U (fineSite x) ρ ρ = 1 := by unfold plaquette; group
++  rw [e]
++  fin_cases a <;> simp [pauli, trace_fin_two]
+ 
+ /-! ## Minkowski space -/
+ 
+@@ -212,6 +252,41 @@
+   simp only [e,Finset.sum_add_distrib,Finset.sum_sub_distrib,ite_smul,zero_smul,Finset.sum_ite_eq,Finset.mem_univ,if_true]
+   rw [c σ ρ,if_neg h.symm]; simp only [zero_smul,zero_sub,Finset.sum_const,Finset.card_univ,Fintype.card_fin]
+   module
++
++/-- The antisymmetry axiom rules out diagonal continuum field strengths. -/
++theorem test_strength_diagonal_zero (h : IsWightman T) (ρ α : Fin 4) (f : 𝓢(Space,ℂ))
++    (ψ : T.domain) : T.field (.strength ρ ρ α) f ψ = 0 := by
++  let v := T.field (.strength ρ ρ α) f ψ
++  have hv : v = -v := by
++    simpa [v] using congrArg (fun A : T.domain →ₗ[ℂ] T.domain => A ψ)
++      (h.strength_antisymm ρ ρ α f)
++  have htwo : (2 : ℂ) • v = 0 := by
++    rw [two_smul]
++    exact eq_neg_iff_add_eq_zero.mp hv
++  change v = 0
++  calc
++    v = (1/2 : ℂ) • ((2 : ℂ) • v) := by rw [smul_smul]; norm_num
++    _ = 0 := by rw [htwo, smul_zero]
++
++/-- A one-dimensional vacuum representation cannot satisfy the interaction criterion. -/
++theorem test_one_dimensional_rejected (h : IsWightman T)
++    (one : ∀ ψ : T.H, ∃ z : ℂ, ψ = z • T.vacuum) : ¬ Interacting T := by
++  intro i
++  let Ω : T.domain := ⟨T.vacuum,h.vacuum_mem⟩
++  obtain ⟨⟨f,g,hfg⟩,_⟩ := i Ω rfl
++  obtain ⟨z,hz⟩ := one (T.field (.bilinear true) g Ω : T.H)
++  have hdom : T.field (.bilinear true) g Ω = z • Ω := by
++    apply Subtype.ext
++    exact hz
++  have hnorm : ⟪(Ω:T.H), (Ω:T.H)⟫_ℂ = 1 := by
++    rw [inner_self_eq_norm_sq_to_K]
++    change ((‖T.vacuum‖ : ℝ) : ℂ)^2 = 1
++    simp [h.vacuum_unit]
++  apply hfg
++  unfold QuantumTheory.twoPoint
++  simp only [hdom, map_smul, Submodule.coe_smul, inner_smul_right, hnorm, mul_one]
++  ring
++
+ /-- A theory whose bilinears vanish is not interacting. -/
+ theorem test_zero_rejected (h : IsWightman T) (z : ∀ u f, T.field (.bilinear u) f = 0) : ¬ Interacting T := by
+   intro i; obtain ⟨⟨f,g,e⟩,_⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
+--- a/paper/dictionary.md
++++ b/paper/dictionary.md
+@@ -1,6 +1,6 @@
+ # Dictionary: the target theorem in Lean and in physics
+ 
+-The theorem is `Paper.SuperYangMills` in
++The target proposition is `Paper.SuperYangMills` in
+ [`Target.lean`](../formal/overlay/Paper/Target.lean). It uses the 60 definitions
+ below and Mathlib, nothing else. `formal/receipt.py` checks that this list is
+ complete. The tests are in
+@@ -42,7 +42,7 @@
+ 
+ | Lean | Physics |
+ |---|---|
+-| `Field` | labels of tr λλ, tr λ̄λ̄ and tr F_{ρσ} λ_α |
++| `Field` | labels of tr λλ, tr λ̄λ̄ and tr F_{ρσ} λ_α, with antisymmetric vector indices |
+ | `Field.fermionic` | whether a field is fermionic |
+ | `fieldStrength` | F^a_{ρσ}, read off from one plaquette |
+ | `latticeField` | the lattice fields λᵀ C P_± λ and F^a_{ρσ} λ^a_α |
+@@ -66,7 +66,7 @@
+ | `QuantumTheory.word` | φ₁(f₁) … φ_k(f_k) ψ |
+ | `tube` | the domain where the Wightman functions are analytic |
+ | `shifted` | real points moved slightly into the tube |
+-| `IsWightman` | the Wightman axioms with a unique vacuum |
++| `IsWightman` | the Wightman axioms with a unique vacuum and antisymmetric strength fields |
+ | `euclidean` | the point (−iτ, x) |
+ | `QuantumTheory.schwinger` | Schwinger functions: Wightman functions at Euclidean points |
+ 
+@@ -75,9 +75,9 @@
+ | Lean | Physics |
+ |---|---|
+ | `QuantumTheory.twoPoint` | ⟨tr λ̄λ̄ tr λλ⟩ connected |
+-| `Interacting` | this function is not zero, and no power of the distance describes it at short distance |
+-| `QuantumTheory.supercurrent` | S^μ = F_{ρσ} (z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ; the second term is the anomaly |
++| `Interacting` | nonzero connected bilinear two-point function without a nonzero pure-power short-distance scaling limit |
++| `QuantumTheory.supercurrent` | S^μ = F_{ρσ} (z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ; the classical z term is gamma-traceless for antisymmetric F; the second structure is allowed in the quantum current |
+ | `IsChargeSequence` | test functions for ∫ d³x, averaged over a short time |
+-| `Supersymmetry` | Q_α with the N = 1 algebra, QΩ = 0, Q = ∫ S⁰ d³x, and [Q, tr λλ] ∝ F_{ρσ} γ^ρ γ^σ λ |
++| `Supersymmetry` | Q_α on the common domain, with the N = 1 sesquilinear algebra, QΩ = 0, the current-integral limit in matrix elements, and the bilinear transformation law |
+ | `TimeOrdered` | test functions supported at ordered Euclidean times |
+-| `SuperYangMills` | the theorem |
++| `SuperYangMills` | positive bare inverse couplings, nonzero finite partition functions, and the stated selected-field Wightman/SUSY lattice limit on ordered Euclidean tests |

@@ -1,0 +1,5 @@
+# Proposed target statement refinements (unapplied)
+
+The accompanying patch against the original 865909d source makes the actual partition nonzero at every cutoff, requires positive bare inverse coupling, and expresses the continuum field-strength antisymmetry, without putting an unnecessarily restrictive literal condition on the chosen renormalization rows. The documentation distinguishes the selected-field Wightman theory, weak-domain supersymmetry form, and UV non-power diagnostic. It proposes tests of denominator normalization, antisymmetric curvature, and one-dimensional trivial-theory rejection.
+
+The change is a strengthening/clarification of the target statement, not a proven result. Exact original git apply check passed, but the proposed tests were not compiled against the pinned Lean 4.32 target. No scoring, target or receipt changes have been made here; the author must assess compatibility and regenerate the receipt if applying it. Patch SHA256 aca1734c032431a8557014777f7793a3d3319b3adc3f4c381f19c0335e46975c.

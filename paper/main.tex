@@ -248,9 +248,15 @@ r_{\Ad}(U)+5\,r_{\mathbf 1}=4\,r_{\mathbf 2}(U).
 \]
 Here $r_{\mathbf1}=2N^4$, and the definition of $\nu$ gives $\nu=6N^4-r_{\Ad}(U)$. Hence $\nu=4\,(4N^4-r_{\mathbf2}(U))$.
 
-\step{05} \emph{Reflection positivity at finite cutoff.} Fix a period, a coupling at the length $\ell$, and a finite family of observables supported at positive time. Their reflected
-quadratic form is bounded below by $-\varepsilon(a)$, with $\varepsilon(a)\to0$ as $a\to0$. The error may depend on everything that has been fixed. \emph{Idea:} the gauge weight is of positive type.
-The overlap operator is not strictly local, so the crossing terms are compared with an auxiliary integral that is exactly reflection positive, and the difference is estimated.
+\step{05} \emph{Reflection positivity at finite cutoff.} The desired estimate is a reflected quadratic form bounded below by $-\varepsilon(a)$ at fixed period, fixed physical coupling and for a fixed finite family of positive-half observables, with $\varepsilon(a)\to0$. 
+The free-window estimates B02/B03 do not establish this statement for the fitted interacting law.
+For that law the later comparison D07.2 uses the common schedule and the original massless functional. At a fixed period $d$, with auxiliary observations through a fixed level $s$, its reflected matrix is within
+\[
+ C_{d,t}2^{-(N-t)}+C_{d,s}M_{s,t-1}^{-1/20}
+\]
+entrywise of a positive semidefinite matrix. Here $N$ denotes the depth, $t>s$ is an intermediate comparison level, and $M_{s,t-1}$ is the scale-separation factor of that comparison, tending to infinity as $t\to\infty$.
+First let $N\to\infty$ for fixed $t$, then let $t\to\infty$. In particular, the first constant need not be uniform in $t$.
+The comparison identifies the reflected halves and their normalizations on the actual fitted trajectory, including the retained fermionic signs. The identification with the physical readings uses D03.2.2 (\path{overlap_schedule_reflection_dec26.md}).
 
 \step{06} \emph{Block transformation.} Averaging over cells of side $b$ defines a gauge covariant map from fields at spacing $a$ to
 fields at spacing $ba$. The effective weights obtained in this way compose exactly, together with their sources.
@@ -305,14 +311,10 @@ to $S^2$, an unused positive fraction gives suppression faster than any fixed po
 The argument is componentwise on the same original measure, with the complete selection and
 read tests, rather than an independent estimate of the probability of a large plaquette.
 
-\step{10} \emph{One complete step.} Steps 07 to 09 combine to a map of a ball of interactions into itself, with explicit constants.
-This step requires the same support and derivative conventions on input and output: regular arrays,
-forced exceptional entries and excluded-support corrections are returned together, with the marginal
-readings removed and the numerical scalar retained outside the arrays. The Gaussian ratio,
-occupied-state changes and the regular and exceptional sums use one original normalization.
-The coupling and wave parameters produced by the step are determined from their prescribed readings.
-It is this complete bounded map, not an estimate on just the Gaussian or just the weak fields,
-that is iterated in Step~13.
+\step{10} \emph{One complete step.} The desired estimate is a bounded map of the interaction ball into itself, with the same support and derivative conventions at its input and output and with explicit constants. The hard two-step displaced-log-coupling estimate C15 illustrates the local bounds, but it is not an arbitrary-step induction on a fitted trajectory.
+The occupied-state soft step uses the actual selected Gaussian, its stationary center, and the complete incoming arrays including forced exceptional terms. The marginal readings are removed together with the retained numerical scalar, in the same normalization. The gauge and wave coordinates are determined simultaneously from their prescribed integrated readings (C16); the odd and even marked sources return in their prescribed support and weight classes (C17).
+These are the fitted-step arguments in \path{overlap_spin_gaussian_dec25.md} and Section~4 of \path{overlap_spin_blocking_dec25.md}. The later C14.2/C18 bounds concern the fitted integrated source radii and continuation classes, not just the hard two-step estimate (\path{overlap_ap_radius_dec25.md}, \path{overlap_ap_continuation_dec25.md}).
+The scope of the iteration is the selected hierarchy with these fitted steps and retained source classes; a uniform map for arbitrary cutoffs and arbitrary input interaction data is not asserted.
 
 \step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it.
 The substitution of Step~04 is anomalous, but the anomaly enters only through $e^{-i\alpha\nu}$. Since $\nu\in4\mathbb Z$, the substitution with $\alpha=\pi/2$ is a symmetry at every
@@ -328,12 +330,15 @@ without dividing by a vanishing vacuum coefficient; a spectral reference project
 but is not the singular propagator $S$. The simple centered-letter substitution is then propagated
 through the ordered occupied-state comparisons and the later block steps in its precise modulo-four form. Hence every term of the interaction has a chirality divisible by four. A mass term has chirality $\pm2$ and is absent at every scale.
 
-\step{12} \emph{Coupling flow.} A block step of ratio $b$ lowers the inverse coupling $1/g^2$ by $\frac{6}{8\pi^2}\log b$, plus a term of order $g^2$, plus an error that is summable over the scales.
-In particular, for ratio $3$ the leading decrement is $\frac{6}{8\pi^2}\log3$. The gauge field contributes
-$\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.
+\step{12} \emph{Coupling flow.} The intended running estimate is that a step of ratio $b$ lowers $1/g^2$ by $\frac{6}{8\pi^2}\log b$, plus a correction of order $g^2$ and a summable remainder.
+The one-loop coefficient is $22/3-4/3=6$, from the gauge and gluino contributions. The fitted massless construction proves the leading bare asymptotic
+\[
+ \beta_{\rm bare}=\frac{3}{\pi^2}\log(1/a_N)+o(\log(1/a_N)),
+\]
+with the collar shift in the actual bare coefficient retained. The stronger absolute summability of the running-coordinate remainder in the intended estimate is not supplied by this asymptotic. Section~4 of \path{overlap_spin_blocking_dec25.md} instead proves summability of the marked physical comparison errors along its chosen sequence of cutoffs, where the intermediate comparison levels increase strictly. This distinction is important for the fixed-period limit in Step~14.
 
 \step{13} \emph{All scales.} For every small coupling prescribed at the length $\ell$ and every $k$ there is a bare coupling from which the $k$ steps lead to it, with bounds independent of $k$.
-\emph{Idea:} by Step~12, $1/g^2$ at the length $b^{-j}\ell$ is of order $j$ for fixed ratio (or of order the accumulated logarithmic dilation for varying ratios). The terms of order $g^2$ then add up to order $\log j$, which is small compared with $j$. The bare coupling is found by a contraction argument.
+\emph{Idea:} the fitted-coordinate estimates have the leading growth in Step~12, and the simultaneous gauge and wave fit is made by a contraction on the prescribed coordinate bands. This is an assertion about the selected hierarchy; the marked convergence estimate in Step~14 does not require absolute summability of the running-coordinate remainder.
 
 \section{The continuum theory}\label{sec:continuum}
 
@@ -367,7 +372,7 @@ The stress-tensor construction of Step~23 is used here at the level of its latti
 not as an appeal to rotational covariance already proved.
 The periodic box also breaks rotations, and this effect is contained in the same flux. Reflection positivity in each of the four directions bounds the flux and shows that it tends to zero as the ball grows.
 
-\step{18} \emph{Reflection positivity.} The limits are reflection positive, because $\varepsilon(a)\to0$ in Step~05.
+\step{18} \emph{Reflection positivity.} Apply the fitted fixed-period comparison in Step~05 to each finite family of physical positive-half words, including both fermionic parities. Taking the cutoff limit first at fixed $t$ and the intermediate-level limit next gives a positive semidefinite reflected matrix. The later volume comparison takes the prescribed sequence of periods and retains the physical half-space support. Positivity of finite matrices passes to their limits, and yields reflection positivity for the constructed continuum functional.
 
 \step{19} \emph{Reconstruction.} Steps 15 to 18 give the Hilbert space, the vacuum, the representation of the Poincar\'e group and the spectrum in (a).
 \emph{Idea:} the theorem of Osterwalder and Schrader \cite{OS}, in a form adapted to the bounds of Step~16.

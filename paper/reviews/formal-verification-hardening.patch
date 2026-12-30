@@ -291,7 +291,25 @@
  
  
  def statement(root, env):
-@@ -59,20 +99,33 @@
+@@ -56,33 +96,72 @@
+             "tests": sum(set(re.split(r",\s*", ax)) <= score.AXIOMS | {""} for ax in tests.values())}
+ 
+ 
++def audit_plan(modules, named, target):
++    audited = list(named)
++    target_check = ""
++    if target["theorem"]:
++        # Audit the actual closed target proof, including any implicit arguments
++        # synthesized while elaborating the wrapper.
++        target_check = ("namespace RefereeReceipt\n"
++                        f"theorem target_check : {target['definition']} := {target['theorem']}\n"
++                        "end RefereeReceipt\n")
++        audited.append("RefereeReceipt.target_check")
++    source = ("".join(f"import {m}\n" for m in modules) + target_check +
++              "".join(f"#print axioms {t}\n" for t in audited))
++    return source, audited
++
++
  def main():
      root = Path(sys.argv[1]).resolve()
      project = root / "project"
@@ -321,18 +339,20 @@
 +        sys.exit((built.stdout + built.stderr)[-3000:])
      audit = root / "Audit.lean"
 -    audit.write_text("".join(f"import {m}\n" for m in modules) + "".join(f"#print axioms {t}\n" for t in named))
-+    target_check = (f"example : {target['definition']} := {target['theorem']}\n"
-+                    if target["theorem"] else "")
-+    audit.write_text("".join(f"import {m}\n" for m in modules) + target_check +
-+                     "".join(f"#print axioms {t}\n" for t in named))
++    audit_source, audited = audit_plan(modules, named, target)
++    audit.write_text(audit_source)
      out = subprocess.run(["lake", "env", "lean", str(audit)], cwd=project, env=env, capture_output=True, text=True)
      text = re.sub(r"\s+", " ", out.stdout)
      found = {t: re.split(r",\s*", ax) for t, ax in re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", text)}
-@@ -82,7 +135,18 @@
+     found |= {t: [] for t in re.findall(r"'([^']+)' does not depend on any axioms", text)}
+-    if out.returncode or set(found) != set(named):
++    if out.returncode or set(found) != set(audited):
+         sys.exit("audit failed: " + out.stdout[-2000:])
      bad = {t: ax for t, ax in found.items() if not set(ax) <= score.AXIOMS}
      if bad:
          sys.exit(f"unexpected axioms: {bad}")
 -    receipt = {"source": score.formal_digest(), "theorems": found, "statement": statement(root, env),
++    target_check_axioms = found.pop("RefereeReceipt.target_check", None)
 +    st = statement(root, env)
 +    # A build is not allowed to rewrite any verified source or its manifest.
 +    differ = same_tree(root)
@@ -345,6 +365,7 @@
 +        sys.exit("formal sources or statement metadata changed during verification")
 +    receipt = {"source": source_digest, "claims_sha256": claims_digest,
 +               "dictionary_sha256": dictionary_digest, "theorems": found, "statement": st,
++               "target_check_axioms": target_check_axioms,
                 "clean_build": False, "axiom_audit": False, "second_kernel": False}
      (HERE / "receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
      print(json.dumps({k: receipt[k] for k in ("theorems", "statement")}, indent=1))
@@ -382,7 +403,7 @@
  lake exe cache get
 --- /dev/null
 +++ b/formal/test_tools.py
-@@ -0,0 +1,191 @@
+@@ -0,0 +1,203 @@
 +#!/usr/bin/env python3
 +"""Run isolated verification-tool regressions; fake tools test control flow, not Lean theorems."""
 +import json
@@ -555,6 +576,18 @@
 +        self.assertFalse(self.dest.exists())
 +        self.assertEqual(self.one(FAKE_LEAN="empty").returncode, 1)
 +        self.assertFalse(self.dest.exists())
++
++    def test_audit_plan_checks_closed_target_when_named(self):
++        named = {"Paper.step": "Paper.Step", "Paper.solution": "Paper.Target"}
++        target = {"definition": "Paper.SuperYangMills", "theorem": "Paper.solution"}
++        source, audited = receipt.audit_plan(["Paper.Step", "Paper.Target"], named, target)
++        self.assertIn("theorem target_check : Paper.SuperYangMills := Paper.solution", source)
++        self.assertIn("#print axioms RefereeReceipt.target_check", source)
++        self.assertIn("RefereeReceipt.target_check", audited)
++        source, audited = receipt.audit_plan(["Paper.Step"], {"Paper.step": "Paper.Step"},
++                                              {"theorem": None})
++        self.assertNotIn("RefereeReceipt.target_check", source)
++        self.assertEqual(audited, ["Paper.step"])
 +
 +    def test_binary_and_manifest_pins(self):
 +        pin = {"lean": "leanprover/lean4:v4.32.0", "mathlib": "fixture-revision", "lean_githash": "fixture-hash"}
