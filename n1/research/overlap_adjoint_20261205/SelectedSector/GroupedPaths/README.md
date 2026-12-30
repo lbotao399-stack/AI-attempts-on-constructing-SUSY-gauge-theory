@@ -51,3 +51,7 @@ python3 -I -B -u -W error "$p/verify.py" --lean "$LEAN" --project "$PROJECT" --o
 ~~~
 
 The [driver](verify.py) checks [96 upstream modules](sources.tsv), 92 local modules and the import closure, then compiles with `-j1 --trust=0 -DwarningAsError=true`. [Kernel replay](kernel.lean.in) imports the library base separately and checks that every queried root is present in the replayed environment.
+
+On 30 December 2026 UTC the author first audited the separately built modules, then built all 188 project modules again in an empty stage. In each run the 949 individual and joint queries (465 local) agreed, with report SHA-256 `b5f9240b1b4651301907ce4fedbc6871edfdba6f9bf841e889a5910af854885c`. Only `propext`, `Classical.choice` and `Quot.sound` occurred. Replay accepted 3,350 constants and found all 949 roots. The 29 skipped declarations were partial compiler helpers ending in `._unsafe_rec`, including those of `orderedAxes`, `crossings` and `Paths.power` locally. None was an unsafe declaration. The [distinct reviewer](REVIEW.md) inspected the earlier staged evidence.
+
+[Signed words](../SignedRows/SignedWords.md) gives a separate analytic estimate for the internal square sums and the length grouping at the wider cap.
