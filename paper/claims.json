@@ -149,7 +149,15 @@
         "B09"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "evidence": "paper/reviews/step05-actual-doubled-target-half-reflection-two-fit-binding.md",
+          "scope": "Full stated selected fixed-period/coupling asymptotic finite reflected bound: exact auxiliary half Gram; actual negative-decision and whole-mark half source, odd-root/fine parity signs, normalized two-fit on same physical gauge law, fixed t then cutoff limit then t\u2192\u221e. Not exact microscopic physical overlap RP."
+        }
+      ]
     },
     {
       "id": "06",

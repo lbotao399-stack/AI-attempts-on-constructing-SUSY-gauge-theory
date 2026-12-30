@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**41.03 / 100.** Written by `score.py`; see [README.md](README.md).
+**41.20 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -22,7 +22,7 @@
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 2.17 | 13 of 30 |
+| R1 | Steps accepted by another model family | 5 | 2.33 | 14 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 0.00 |  |
 
@@ -32,7 +32,7 @@
 | 02 | Overlap operator | yes | yes |
 | 03 | Finite functional | yes | yes |
 | 04 | Exact identities | yes | yes |
-| 05 | Finite reflection positivity | no | no |
+| 05 | Finite reflection positivity | no | yes |
 | 06 | Block transformation | yes | yes |
 | 07 | Fluctuation integral | no | yes |
 | 08 | Small fields | no | yes |
