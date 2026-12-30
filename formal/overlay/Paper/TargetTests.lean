@@ -220,12 +220,19 @@ theorem test_zero_rejected (h : IsWightman T) (z : ∀ u f, T.field (.bilinear u
 theorem test_scaling_rejected (h : IsWightman T) (d : ℝ)
     (z : ∀ s > 0, ∀ f g f' g' : 𝓢(Space,ℂ), (∀ x, f' (s • x) = f x) → (∀ x, g' (s • x) = g x) →
       T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩ f' g' = (s ^ d : ℝ) * T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩ f g) : ¬ Interacting T := by
-  intro i; obtain ⟨e,n⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
+  intro i; obtain ⟨e,n,_⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
   refine n ⟨d,T.twoPoint ⟨T.vacuum,h.vacuum_mem⟩,e,fun f g f' g' a b => ?_⟩
   refine tendsto_const_nhds.congr' ?_
   filter_upwards [self_mem_nhdsWithin] with s hs
   rw [z s hs f g _ _ (a s hs) (b s hs),← mul_assoc,← ofReal_mul,← Real.rpow_add hs]
   simp
+/-- A theory in which the four-point functions of the fermionic fields are given by the two-point functions is not interacting. -/
+theorem test_gaussian_rejected (h : IsWightman T)
+    (z : ∀ (l : Fin 4 → Field) (f : Fin 4 → 𝓢(Space,ℂ)), (∀ j, (l j).fermionic) →
+      let v := fun s : List (Fin 4) => ⟪T.vacuum, (T.word (s.map fun j => (l j,f j)) ⟨T.vacuum,h.vacuum_mem⟩ : T.H)⟫_ℂ
+      v [0,1,2,3] = v [0,1] * v [2,3] - v [0,2] * v [1,3] + v [0,3] * v [1,2]) : ¬ Interacting T := by
+  intro i; obtain ⟨_,_,l,f,a,b⟩ := i ⟨T.vacuum,h.vacuum_mem⟩ rfl
+  exact b (z l f a)
 /-- Supercharges make the energy nonnegative. -/
 theorem test_energy (S : Supersymmetry T) (ψ : T.domain) :
     ∑ α, (‖S.Qstar α ψ‖^2 + ‖S.Q α ψ‖^2) = 4 * (⟪(ψ:T.H), T.momentum 3 ψ⟫_ℂ).re := by

@@ -56,6 +56,17 @@ lemma loop_size (U : GaugeField (N*2)) {e : ℝ} (h : ∀ x i j, i ≠ j → siz
 lemma plaquette_flip {M : ℕ+} (U : GaugeField M) (x : Lattice M) (i j) : plaquette U x j i=(plaquette U x i j)⁻¹ := by simp [plaquette]
 lemma plaquette_trivial {M : ℕ+} (x : Lattice M) (i j) : plaquette (trivialField M) x i j=1 := by simp [plaquette,trivialField]
 lemma plaquette_continuous {M : ℕ+} (x : Lattice M) (i j) : Continuous fun U : GaugeField M => plaquette U x i j := by unfold plaquette; fun_prop
+lemma IsCutoff.continuous {c : SU2 → ℝ} (h : IsCutoff c) : Continuous c := by
+  obtain ⟨k,s,e⟩ := h.smooth
+  rw [funext e]
+  exact s.continuous.comp (continuous_re.comp (Continuous.matrix_trace continuous_subtype_val))
+lemma IsCutoff.classFunction {c : SU2 → ℝ} (h : IsCutoff c) (g k : SU2) : c (k*g*k⁻¹)=c g := by
+  obtain ⟨f,_,e⟩ := h.smooth
+  have t : trace (k*g*k⁻¹).val=trace g.val := by
+    change trace (k.val*g.val*(k⁻¹).val)=_
+    have q : (k⁻¹).val*k.val=1 := congrArg Subtype.val (inv_mul_cancel k)
+    rw [trace_mul_comm,← mul_assoc,q,one_mul]
+  rw [e,e,t]
 lemma wilson_small {β : ℝ} {c : SU2 → ℝ} (h : IsCutoff c) {M : ℕ+} {U : GaugeField M} (n : wilsonWeight β c U ≠ 0) (x i j) (ij : i ≠ j) :
     size (plaquette U x i j) ≤ 1/1000 := by
   have k : ∀ a b : Fin 4, a<b → size (plaquette U x a b) ≤ 1/1000 := fun a b ab => by
@@ -65,6 +76,8 @@ lemma wilson_small {β : ℝ} {c : SU2 → ℝ} (h : IsCutoff c) {M : ℕ+} {U :
   rcases lt_or_gt_of_ne ij with q | q
   · exact k i j q
   · rw [plaquette_flip,size_inv]; exact k j i q
+/-- The sign convention of the gluino in the target theorem. -/
+def opposite (N : ℕ+) : Lattice N := fun _ => ((N.val/2 : ℕ) : ZMod N.val)
 /-- The Wilson weight with a cutoff satisfies the conditions of `Weight`. -/
 def wilsonFamily (N : ℕ+) (β : ℝ) {c : SU2 → ℝ} (h : IsCutoff c) : Weight N where
   density := wilsonWeight β c

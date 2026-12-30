@@ -21,7 +21,7 @@
  },
  {
   "question": "Why is a nonzero connected correlation of Tr lambda_L lambda_L not enough to show interaction, and what is used instead?",
-  "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power behavior at short distance"
+  "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power-like scaling limit at short distance, and some four-point function of F lambda does not factorize"
  },
  {
   "question": "What does the cutoff eta in the plaquette weight do, and does it change perturbation theory?",
@@ -37,7 +37,7 @@
  },
  {
   "question": "What is known about the sign of the Pfaffian at m>0 and at m=0?",
-  "answer": "positive for 0<m<=1, nonnegative at 0, and the partition function at m=0 is positive"
+  "answer": "positive for 0<m<=1, nonnegative at 0, and the partition function at m=0 is positive; for gauge fields in the support of the weight"
  },
  {
   "question": "Why can gauge symmetry not exclude a gluino mass, unlike in the SU(5) theory?",
@@ -73,7 +73,7 @@
  },
  {
   "question": "Which steps have a Lean proof at present?",
-  "answer": "01 to 04"
+  "answer": "01, 02, 03, 04, 06, 11, 24 (as listed in the status table)"
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",

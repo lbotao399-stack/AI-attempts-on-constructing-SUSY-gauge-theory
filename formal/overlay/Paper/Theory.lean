@@ -1,6 +1,6 @@
 import Paper.Transport
 import Paper.Tame
-import Paper.Step04
+import Paper.Identities
 
 /-! # Lattice theories and their block averages
 
