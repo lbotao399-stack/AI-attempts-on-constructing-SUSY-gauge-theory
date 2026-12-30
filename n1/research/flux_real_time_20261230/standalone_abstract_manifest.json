@@ -1,0 +1,52 @@
+{
+  "OneVacuum.Gram": {
+    "git_blob": "04da976adad9c67cb4ba5acdf0660b79cb57d24d",
+    "imports": [
+      "Mathlib.Analysis.InnerProductSpace.Projection",
+      "Mathlib.MeasureTheory.Function.L2Space"
+    ],
+    "path": "n1/research/sector_vacuum_20261230/OneVacuum/Gram.lean",
+    "sha256": "7086e18d2279c75375c9ba8ca2e80c3ade66e03145e4c2696597ecca54130877"
+  },
+  "RealFlux.Core": {
+    "git_blob": "3336b87b46f70915c1f178aefb74583c412c48b7",
+    "imports": [
+      "RealFlux.Holo",
+      "RealFlux.Slices"
+    ],
+    "path": "n1/research/flux_real_time_20261230/RealFlux/Core.lean",
+    "sha256": "0dffea10dcf5bd0383d3d17ecb75f4b89e321d4ff5c2a3c11e05ab4a0287f069"
+  },
+  "RealFlux.Holo": {
+    "git_blob": "5dd96704047cf450de046ed3451c1e2759912138",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "n1/research/flux_real_time_20261230/RealFlux/Holo.lean",
+    "sha256": "24d68d2ee497a548471c384ee41ba6b6fad7578bdf05abed36f0849f3547f824"
+  },
+  "RealFlux.Slices": {
+    "git_blob": "deb44f14d06630f0dd5139745901a91e3abe8018",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "n1/research/flux_real_time_20261230/RealFlux/Slices.lean",
+    "sha256": "4e214e0c4f0923b6bc9e520ad3a6c4e2082b6a9a9589867f9947119d8eccdb57"
+  },
+  "RealFlux.Smear": {
+    "git_blob": "6cf827df50b8cbed22c92c1c92a7ba18bf8edfee",
+    "imports": [
+      "RealFlux.Uniform"
+    ],
+    "path": "n1/research/flux_real_time_20261230/RealFlux/Smear.lean",
+    "sha256": "373fcf66b80362611afaf7285a0254f96db06ef20bcc8dd33bf3d9d688c0ba03"
+  },
+  "RealFlux.Uniform": {
+    "git_blob": "0b07a43e43ffbe0f681e56f3153092d90fd9cc5f",
+    "imports": [
+      "RealFlux.Core"
+    ],
+    "path": "n1/research/flux_real_time_20261230/RealFlux/Uniform.lean",
+    "sha256": "f4e1bfd54199c1a6eabaa0530f595c6999858e56b56977ca4a9a472cd83403c0"
+  }
+}
