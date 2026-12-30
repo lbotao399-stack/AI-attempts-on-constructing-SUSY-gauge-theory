@@ -20,7 +20,7 @@
 \begin{document}
 \maketitle
 
-\noindent This supplement gives the longer calculations for Steps 03, 08, 12--14, 16--18, 22, 25, 28 and~29 of the article, from the stationary block estimates through the current and charge limits. It records the GPT derivations and reviews against the cited project notes. Steps 08, 12 and~13 distinguish the physical regularization of the notes from that of the Lean gauge-flow proof. Numbers of sections and steps refer to the article.
+\noindent This supplement gives the longer calculations for Steps 03, 08, 12--14, 16--18, 21--22, 25, 28 and~29 of the article, from the stationary block estimates through the current and charge limits. It records the GPT derivations and reviews against the cited project notes. Steps 08, 12 and~13 distinguish the physical regularization of the notes from that of the Lean gauge-flow proof. Numbers of sections and steps refer to the article.
 
 \step{03} \emph{Finite exterior source.} The occupied-state and Berezin descriptions admit a direct comparison, including configurations on which the vacuum polynomial vanishes. In the real adjoint color frame write $J^T=-J$, $J^2=-1$, and let $Q=(1+\Gamma)/2$, $Q_-=1-Q$. Here $\Gamma$ is the grading and $J$ commutes with it. The gapped Hermitian Wilson kernel defines the projector $P=(1+\operatorname{sgn}H)/2$, with $PJ=J\bar P$. Let $c(f)$ and $b(f)$ be linear exterior creation and annihilation, so that $\{b(f),c(g)\}=f^Tg$. Write $B_\pm=\exp(\pm\tfrac12 c^TJc)\Omega_0$, where $\Omega_0$ is the empty state, and $\Psi_P=L_PB_+$, $\Omega_Q=L_QB_+$, where $L_P$ is the orthogonal rank-one projection onto the top exterior line $\bigwedge^{\operatorname{rank}P}\operatorname{ran}P$ (and similarly for $Q$). A unitary symplectic basis of the image and kernel of $P$ writes $\Psi_P$ as a product of occupied pairs; both states have norm one.
 
@@ -511,6 +511,21 @@ Let $P_{ij},H_{ij}$ be the compensated marked numerators of the physical and aux
 \]
 The real part of the normalized physical reflected form is therefore bounded below by
 $-\eta(\sum_i|c_i|)^2$ for any complex coefficients $c_i$. The common marked-history estimate in Step~05 at each fixed word order in the selected hierarchy of Step~14 makes $\eta\to0$ along the fixed-period cutoff sequence. Entrywise limits in Step~14 preserve positivity at that period (a). For the period sequence in Step~15 every fixed compact positive-half family lies in the half for all sufficiently large periods; entrywise convergence preserves the same form in infinite volume (b). The contact completion of Step~16 uses the same prescribed readings, after which continuity extends positivity to the completed positive-half test space.
+
+\step{21} \emph{A common sector Ward identity.} Use the mixture-level local field flux identity established from Step~27, before selecting a sector. For a homogeneous label $V$ of parity $b$ and a compact field test $h$ supported in a double cone of radius $\rho$, set $C_{\alpha,R}=S^0_\alpha(\eta\otimes\chi_R)$, where $\int\eta=1$, the time support is in $[-\tau,\tau]$, and $\chi_R$ has a plateau containing the ball of radius $R>2\rho+\tau$. The local flux identity reads
+\[
+ B=C_{\alpha,R}\phi_V(h)-(-1)^b\phi_V(h)C_{\alpha,R}-\phi_{Q_\alpha V}(h)=0.
+\]
+For the chiral bilinear this is the finite nonzero variation to its odd field in the current multiplet. In the derivation, the derivative of each ordered current-field product is an integral over the spatial shell of $\chi_R$; the two shell integrals agree by spacelike locality. The crossing term is exactly the registered flux on the right. Thus $B$ is a finite polynomial in compact real-time smeared fields, including its contact term.
+
+Let $\omega=\int\omega_s\,d\mu(s)$ be the decomposition on compact real-time words. For any compact local word $A$, the equality
+\[
+ \int\|B_s A_s\Omega_s\|^2\,d\mu(s)
+ =\int\omega_s(A^*B^*BA)\,d\mu(s)=0
+\]
+uses only the at most nine finite words of the expanded square and their actual adjoints. Hence $B_s A_s\Omega_s=0$ almost everywhere. Choose countable dense compact tests on a rational exhaustion of open regions, a countable rational-complex linear label set, dense in each finite homogeneous filtration and closed under the required variations and adjoints, and a countable dense set of time profiles of integral one and cutoff radii with strict support margin. Intersect the corresponding conull sets. The energy bounds give continuity of each product in its finitely many test seminorms and an estimate $\|B_s\psi\|\le C\|(1+H_s)^M\psi\|$ for fixed data. Compact local word vectors form a core for every such power: time convolution with smooth compact profiles regularizes a dense cyclic span, and its graph approximations are finite sums of commonly translated compact words. By continuity the local identity therefore holds on the smooth energy domain of each sector in that common conull set, for every admissible compact smearing. The dotted and reflected identities use the same construction.
+
+For the chosen sector, Step~28 uses the actual current norm estimates, not a decomposition of arbitrary unbounded flux operators. The special complex time profiles give norm convergence on compact-word vectors and the conjugate current is treated with its own charge using the same profile. This is the compact graph input to Step~28's separately established Schwartz extension and target cyclic subspace restriction. (See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ba9f22f6d49686e78674f2828e16cf2225e2ef7f/n1/research/native_referee_source_packet119_20261230/PR1639-actual-Step21-28-local-supercurrent-finite-word-sector-transfer-and-one-conull-graph-core-dec30.md}{physical conull transfer} for the explicit local identity and graph estimates.)
 
 \step{22} \emph{Interaction (reduction).} Let $r_j=a_{q_j}\downarrow0$ be a common sequence of interior scales. Two short-distance estimates suffice for (c). First, the coordinate map from the normalized charged bilinears at scale $q$ to the fixed physical bilinears has the form
 \[
