@@ -1,0 +1,5 @@
+'LatticeGap.FilledWeightThreeMean.berezin_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeMean.berezin_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeMean.actual_expect_add_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeMean.shifted_weight_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeMean.actual_mean_centered' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.gram_degree_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.gram_degree_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.lower_graph_degree_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.lower_graph_degree_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.inverse_left_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.inverse_left_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.inverse_right_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualStationaryDegreeTwoNumerator948.inverse_right_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

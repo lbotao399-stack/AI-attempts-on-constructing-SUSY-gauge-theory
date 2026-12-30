@@ -1,0 +1,99 @@
+import Bank
+import Orbit
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.PNat.Basic
+import Mathlib.Algebra.Order.Field.Basic
+import Mathlib.Tactic.Ring
+-- INPUTS
+set_option autoImplicit false
+open YM YM.Lattice YM.CF YM.CF.Cube YM.CF.SU YM.CF.Sods YM.CF.BPress YM.CF.BPress.Locale YM.CF.BPress.House
+namespace Port1655.Pinned
+
+theorem map_center {G V : Type} [Monoid G] [Monoid V] (m : G →* V) (a : G)
+    (neutral : m a = 1) (z : Fin 2) : m (a ^ z.val) = 1 := by
+  rw [map_pow,neutral,one_pow]
+
+theorem charge_obstruction (i j : Slot) : 2 ∣ charge i + charge j := by simp [charge]
+
+theorem zp_constant (i : Slot) (k : Key) : zp i k = 1 := by simp [zp,charge]
+
+theorem zp_counter (i : Slot) : ¬ Function.Injective (zp i) := by
+  intro h
+  exact (by decide : (0 : Key) ≠ 1) (h ((zp_constant i 0).trans (zp_constant i 1).symm))
+
+theorem stripe_counter (d : ℂ → ℝ) (zero : d 0 = 0) :
+    ¬ ∃ r : ℝ, 0 < r ∧ r ≤ 2 ∧ ∀ i : Slot, ∀ x y : Key, x ≠ y →
+      2*r ≤ d (zp i x - zp i y) := by
+  rintro ⟨r,hr,_,h⟩
+  have e := h (0,0) 0 1 (by decide)
+  rw [zp_constant,zp_constant,sub_self,zero] at e
+  exact not_le_of_gt (mul_pos zero_lt_two hr) e
+
+theorem toron_counter (d : Int → ℝ) (zero : d 0 = 0) (r : ℝ) (hr : 0 < r) :
+    ¬ (∀ h : YM.Axis → Int, ∃ u : Sods.Hat, Margin d r (shifted h u)) :=
+  no_clearing d r (by rw [zero]; exact not_le_of_gt hr)
+
+variable {N : Side} (R : Hangar (More N))
+theorem bank_size_exact : Fintype.card (House.Bank R) = 4 ^ (R.L.val ^ 3) := by
+  classical
+  simp [House.Bank, House.Emblem, Patio]
+
+theorem bankC_wrong : (Fintype.card (House.Bank R) : ℝ) ≠ (10 : ℝ)^(R.L.val^3) := by
+  rw [bank_size_exact]
+  intro h
+  have bad : (4 : ℕ) ^ (R.L.val ^ 3) = 10 ^ (R.L.val ^ 3) := by exact_mod_cast h
+  exact (Nat.ne_of_lt (bankC_obstruction R.L.val R.L.2)) bad
+
+theorem bank_recovery (p : Patio R) (b : House.Bank R) :
+    join (split p b) = b := reassemble p b
+
+theorem pure_recovery (p : Patio R) (b : House.Bank R) :
+    (∃ z, b = House.background R z) ↔ (split p b).2.val = House.background R 0 :=
+  uniform_iff p b
+
+def bankEquiv (p : Patio R) : House.Bank R ≃ Label × Residual p where
+  toFun := split p
+  invFun := join
+  left_inv := reassemble p
+  right_inv := recover p
+
+theorem bank_sum (p : Patio R) {V : Type} [AddCommMonoid V] (f : House.Bank R → V) :
+    letI := Fintype.ofEquiv (House.Bank R) (bankEquiv R p)
+    ∑ b, f b = ∑ x : Label × Residual p, f (join x) := by
+  letI := Fintype.ofEquiv (House.Bank R) (bankEquiv R p)
+  exact Fintype.sum_equiv (bankEquiv R p) f (fun x => f (join x)) (fun b => congrArg f (reassemble p b).symm)
+
+theorem cost_floor {c : ℝ} (pos : 0 < c) (prob : c ≤ 1) :
+    1 ≤ (2-c)/c ∧ 1 ≤ 1/c := by
+  refine ⟨(one_le_div pos).mpr ?_,(one_le_div pos).mpr prob⟩
+  apply le_sub_iff_add_le.mpr
+  simpa only [one_add_one_eq_two] using add_le_add prob prob
+
+theorem regroup_price (c : ℝ) :
+    (2 - 2*c)/(2*c) = (1-c)/c := by
+  rw [← mul_div_mul_left (1-c) c (two_ne_zero : (2 : ℝ) ≠ 0),mul_sub,mul_one]
+
+theorem weighted_good_set {W I G : ℝ} (lower : W ≤ I)
+    (upper : 4*I ≤ W + 15*G) : W ≤ 5*G := by
+  apply le_of_mul_le_mul_left _ (show (0 : ℝ) < 3 by norm_num)
+  calc
+    3*W = 4*W - W := by ring
+    _ ≤ (W + 15*G) - W := sub_le_sub ((mul_le_mul_of_nonneg_left lower (by norm_num : (0:ℝ) ≤ 4)).trans upper) le_rfl
+    _ = 3*(5*G) := by ring
+
+#print axioms map_center
+#print axioms charge_obstruction
+#print axioms zp_constant
+#print axioms zp_counter
+#print axioms stripe_counter
+#print axioms toron_counter
+#print axioms bank_size_exact
+#print axioms bankC_wrong
+#print axioms bank_recovery
+#print axioms pure_recovery
+#print axioms bank_sum
+#print axioms cost_floor
+#print axioms regroup_price
+#print axioms weighted_good_set
+end Port1655.Pinned

@@ -1,0 +1,12 @@
+LatticeGap/FilledWeightThreeDictionary.lean:25:0: warning: automatically included section variable(s) unused in theorem 'LatticeGap.FilledWeightThree.unitContact':
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'LatticeGap.FilledWeightThree.unitContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.pairRaw_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.pairRaw_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.singletRaw_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.selectedRaw_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.selectedCoeff_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThree.smear_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

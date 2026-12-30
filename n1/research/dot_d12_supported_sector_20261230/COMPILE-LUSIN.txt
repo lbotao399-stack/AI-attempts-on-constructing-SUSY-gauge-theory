@@ -1,0 +1,13 @@
+2026-12-30; authorized isolated remote CPU nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o LusinCore.olean LusinCore.lean; EXIT=0.
+Source SHA256 8758bb3a84d6e9a88d545393a6f5e4c9536e323ba090b76f790a809a3cf60fe5
+Olean SHA256 45f408471b7ed664069254719e252e1d9b0f3f7b3375e8ce005203848c68d375
+Mathlib/MeasureTheory/Measure/Regular.olean SHA256 c9c902328b843329ff3e19b27942c71d299b5a62922cf191a41293dbfdc9cd2b
+Mathlib/Topology/Bases.olean SHA256 4eada4b76b91bb0eeed500db2b517c92a8bb8c28967afb73c2a07666945a935d
+Mathlib/Analysis/SpecificLimits/Basic.olean SHA256 55228cbca781de5d79c04b4d59a4eed10d4a273475f96925d7760b05ee111a03
+'DotD12Lusin.lusin_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Lusin.lusin_countable_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Lusin.exists_loss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Lusin.lusin_family_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Lusin.simultaneous_lusin' depends on axioms: [propext, Classical.choice, Quot.sound]

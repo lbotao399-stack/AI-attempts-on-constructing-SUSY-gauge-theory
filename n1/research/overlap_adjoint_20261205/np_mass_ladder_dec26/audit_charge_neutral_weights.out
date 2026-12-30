@@ -1,0 +1,4 @@
+independent Decimal swap logratio 0.0970364744721213056911951401508751937252318407214723 identity probability 0.4757598989532471931738322588883919510368095730712883880
+mass 0.2 Decimal-derived weights [0.42199391 0.57800609] cov norm 8.527509717761717e-13 connected norm 0.006698067289684542 full norm 0.006698067289688351
+mass 0.25 Decimal-derived weights [0.44582426 0.55417574] cov norm 8.637634655093381e-13 connected norm 0.006713191045417816 full norm 0.006713191045421744
+PASS independent archive/Decimal spectral weights, all raw Wick full/disconnected, profile-level reweight, exact two-state covariance formula; no equilibrium inference

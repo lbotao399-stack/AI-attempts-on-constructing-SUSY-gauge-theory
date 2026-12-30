@@ -1,0 +1,53 @@
+Frozen port build checkpoint for issue 1655
+Stopped at the agreed handoff time on 2026-12-29 18:22:19 UTC
+Neither target has produced its olean in this build. Its dependent smoke test and axiom audit have not run.
+
+Working directory /tmp/ftboot
+git init -q donor
+git -C donor fetch -q --depth 1 https://github.com/yang-mills-group/OpenAI-chiral-20261115.git 986dd35e0c0c930b90b0cd5886fb066ff7126be0
+git -C donor checkout -q --detach FETCH_HEAD
+git -C /workspace/AI-attempts-on-constructing-SUSY-gauge-theory archive f16318c1a7f9c442db24e901d70bd5e6a54a14a5 formal | tar -xf -
+python3 -I formal/port.py assemble donor project
+The donor passed port.py's tracked-clean and revision checks. All nine packages were shallow-fetched from their manifest URLs and checked out detached at the listed revisions. Their HEADs matched the manifest, with no tracked differences. The donor and project manifests have the same SHA-256.
+
+Git trees
+91795db484ac3175bc4de69403ee9ddd356db381  donor
+e8df6fc3b0e18f4d3445a6c61b0649a72366b286  port head
+d7234c93ce511c2a3f3563679b4645db3e9b932a  formal subtree
+c7e69ac4ebaedb01cbee8e89bdcf4886e12ee671  assembled source only, excluding .lake, 16547 files
+I computed the tree in an isolated Git index.
+git init -q --bare ./assembled.git
+export GIT_DIR="$PWD/assembled.git" GIT_WORK_TREE="$PWD/project"
+(cd project && git -c core.autocrlf=false add --force --all -- . ':(exclude).lake' && git write-tree)
+unset GIT_DIR GIT_WORK_TREE
+
+Official Linux 4.32.0 toolchain, Lean commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35
+Mathlib revision 81a5d257c8e410db227a6665ed08f64fea08e997
+Manifest SHA-256 357c14078b3355546494d9a1b9a48fc3759fd2ccc15d0adb9ca59a1ac7a83826
+The 4.19.0 standalone toolchain is separate from the port.
+
+Attempted in project/
+lake exe cache get Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Calculus.Deriv.Star Mathlib.Analysis.Matrix.Order Mathlib.Analysis.SpecialFunctions.Exp Mathlib.Analysis.SpecialFunctions.Sqrt Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv Mathlib.Analysis.SpecificLimits.Normed Mathlib.LinearAlgebra.Matrix.Trace Mathlib.LinearAlgebra.UnitaryGroup Mathlib.MeasureTheory.Measure.Haar.Basic Mathlib.RingTheory.RootsOfUnity.Complex Mathlib.Tactic.Abel Mathlib.Tactic.Group Mathlib.Tactic.Module Mathlib.Tactic.NoncommRing Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Star.Unitary
+Requests for both default containers hit HTTP 403 at the CONNECT tunnel. The cache tool reported 3,011 failed downloads and zero decompressions. The cache request included extra modules, so its count is not the number of jobs for the two build targets. Read-only checks of Azure and Reservoir also hit HTTP 403 after escalation.
+
+Source-build fallback
+export PATH=/tmp/ftboot/lean-4.32.0-linux/bin:$PATH
+export MATHLIB_CACHE_DIR=/tmp/ftboot/mathcache LEAN_NUM_THREADS=4 XDG_CACHE_HOME=/tmp/ftboot/cache
+cd /tmp/ftboot/project
+lake build YM.CF.Matter.Rep YM.CF.Lattice.Overlap > ../direct.log 2>&1
+Start time 2026-12-29 17:57:56 UTC
+Elapsed 1463 seconds
+Recorded successful build lines 860
+Recorded error lines 0
+Final Lake progress line at snapshot
+✔ [881/893] Built Mathlib.Algebra.Module.Submodule.Defs (9.4s)
+The displayed denominator grows as Lake schedules tasks.
+Captured stdout and stderr SHA-256 7af45f6450a662525ba909d36990183eebb8dee7aa88aad3f38977691f21e93c (46919 bytes)
+
+Resume in this disposable checkout after the first build has stopped. Lake reuses completed objects.
+cd /tmp/ftboot
+source env32
+cd project
+lake build YM.CF.Matter.Rep YM.CF.Lattice.Overlap && lake env lean ../Smoke.lean
+
+For a new checkout use the assembly commands above with your own local repository path. With Lean 4.32.0 on PATH, run the same lake build in the assembled project using the original lake-manifest.json. A working Mathlib cache is optional. Once both imports compile, use lake env lean with the absolute path to your own standalone client.

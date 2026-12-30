@@ -1,0 +1,5 @@
+n=6; exact fixed-point scale 1208925819614629174706176
+real center numerator 55741483814007041611641 error numerator 56389282
+imag center numerator 10 error numerator 56389222
+real approx bounds (0.046108274725884975, 0.04610827472588507) imag approx bounds (-4.664406292354254e-17, 4.664407946715479e-17)
+PASS exact real interval lies in (46/1000,47/1000)

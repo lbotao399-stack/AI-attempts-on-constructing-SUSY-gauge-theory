@@ -1,0 +1,11 @@
+# Actual selected grid arithmetic: draft even-cell side is a primary permitted dyadic side
+
+Signed /root/b7_group. Exact #1766 LatticeDag/Bounds.lean Grid D and FilledNumerator, original Limits §3 and Common schedule actual periods d=3^i, actual a0^{-1}=32·3^{j0} (nonnegative integers i,j0 of selected physical trajectory). Companion ffcf no-Y wall argument. This checks the side lengths when taking the common actual trajectory, not arbitrary draft Grid.
+
+Suppose m>0,H>0 are integers and the D.R actual reference obeys a0=1/(32·3^{j0}), d=3^i, with d=2H(2m a0), the exact draft premise. Multiplying by 8·3^{j0} gives
+                   Hm=8·3^{i+j0}.
+Consequently m=2^h 3^j with integers 0≤h≤3, 0≤j≤i+j0 (every prime divisor of m divides RHS; unique factorization). Hence its cell side is exactly
+                   ℓ=2m a0 = 3^{j−j0}/2^{4−h}.
+Here the exponent q=4−h lies in {1,2,3,4}; k=j−j0 is an integer ≤i. These are among the actual primary permitted ℓ=3^k/2^q,1≤q≤5, k≤i. If a fixed m has another prime divisor or h>3, no H obeys the premise at any selected i; the implication is vacuous there. The actual number of cells per axis is 2H. Original requirement ℓ>4δ0 can always be met for the purpose of the no-Y direct separated proof by decreasing the positive separation parameter δ0, e.g. min(δ/8,ℓ/8), without changing the physical word. The primary extra requirement ℓ>4 B_s a_s concerns auxiliary observation Y; none in draft no-Y numerator. If using a fixed s with this condition anyway, choose a sufficiently fine fixed observation since b_s a_s→0, before period/word. No need to enlarge physical cell or redefine m.
+
+For actual half-link shift: ℓ/a0=2m is an integer, so shifting every cell boundary by a0/2 places the actual planes on common original link planes, since all fine-to-coarse ratios odd and a0 integer multiple of finer a_l. This side arithmetic does NOT preserve a margin δ<a0/2 from ideal walls; no literal shifted-cell auxiliary Y conclusion. But ffcf supplies direct no-Y support separation and ideal-cell count independently. This resolves side-parameter mapping on actual trajectory alone; arbitrary D.a0 or tr.side need not satisfy these arithmetic identities, and generation of actual common trajectory still genuine prior premise. No grade.

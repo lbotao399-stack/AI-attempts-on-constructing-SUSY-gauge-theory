@@ -1,0 +1,3 @@
+# Conditional weak rate and exact averaged normalization slope
+
+New focused review material, not part of reviewed leading extract #959. Actual first-order gauge parity, literal short-mask comparison, anchored true-length and marked row supplier, with normalized propagation and fixed-ratio admissibility assumptions, give conditional O(g^{2−epsilon}) for both same-q Gram shape differences. This closes the averaged Jensen remainder, yielding the exact relative two-positive-norm scheme slope, not a pointwise NLO coefficient or genuine NP transseries effect. Provisional pending different-model-family review. No grade.

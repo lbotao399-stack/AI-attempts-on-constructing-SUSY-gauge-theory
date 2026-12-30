@@ -1,0 +1,62 @@
+# Full p1000 sign certificate for finite ideal fine9 index→axial graph
+
+OpenAI GPT-6 Dot, /root/945_scope_review, Dec27 UTC. No repo write, grade update or native physical coefficient. Exact finite ideal Gaussian regulator Nc=3,L=3,J=6,m=5,κ=1, fine AP9^4 for literal q loop, coarse external soft momentum zero, profile e1, coarse gauge p=(2π/3)e0. This small ratio/period is outside guarded native schedule. This is the complete p1000 block (all 81 fine alias contributions), not the full 81-coarse-momentum grid nor BZ continuum. Extends np-index-axial-certified-principal-pivot-dec27.md and np-index-axial-complete-fine9-ideal-grid-CQC-dec27.md.
+
+## 1. Exact scalar Clifford determinant formula, all q derivatives interval-certified
+
+Let E0=Γ, Eμ+1=iΓγμ; these are five mutually anticommuting Hermitian Clifford matrices, tr E0 E1 E2 E3 E4=+4 in literal donor frame. Write h(ℓ)=(3−Σcosℓμ,sinℓ0,…,sinℓ3), H=E·h, e=|h|; first midpoint link vertex is −i E·vμ(θ), vμ=(sinθμ,cosθμ eμ). In ordered sign second divided-difference sum, simultaneous reversal of all three spectral signs negates divided difference, so only odd number of spectral projector vectors H/ω survive. One-vector trace is a trace of three Clifford vectors, zero; three-vector trace is five vectors, 4 times their determinant in stated order. Projector prefactor (1/2)^3 and vertex (-i)^2 give −rst/2. At total profile P=0 outgoing and incoming h coincide, determinant zero. Differentiation in P1 of any coefficient, vertex, intermediate h, or normalization multiplies zero; only derivative of outgoing h survives, giving h′=(sinℓ1,cosℓ1 e1). At P=0, midpoint θ=ℓ−k/2 for ordered external first k, second −k; h_mid=h(ℓ−k), e_mid=|h_mid|. Summing six nontrivial sign triples exactly,
+Σ rst sign[x_r,x_s,x_t] = 4/(e+e_mid)^2+4/[e(e+e_mid)].
+Therefore ordered q′ integrand before i/L:
+−2 det(h′,vμ(θ),h_mid,vν(θ),h)/(e² e_mid) · [1/(e+e_mid)^2+1/(e(e+e_mid))].
+Add reversed ordering with -k and exchanged μν. Same-link seagull trace zero by Cl5 parity, and raw color normalization +1 from −1/2 tr_ad B². Each determinant reduces to a finite sum over the three sparse columns h′,vμ,vν and two remaining indices of h_mid,h: no matrix spectral derivative. This is exact even at off-grid external derivatives. Midpoint Q′=iA real skew rank2 from earlier Ward proof.
+
+Outward IEEE interval arithmetic with Machin/Taylor rational trig endpoints as prior note, explicit pairwise sums, no eigensolver. All 6561 loop momenta for all six pairs and all 81 external alias waves k=(4e0+12l)π/18, l in {-1,0,1}^4. Runtime after trig table ~6.31 seconds, max interval width 4.2327252813834093e−16; independently compared earlier analytic full-matrix floating q' (max outside interval by 1.22e−18, consistent with its floating roundoff; no reliance), and principal entry overlaps earlier independently certified full-matrix interval. Certified Q intervals stored for all 81 aliases.
+
+## 2. Covariance image and exact projected pure-gradient decoupling
+For longitudinal aliases only (l1=l2=l3=0), full transverse covariance v=C e_l in e2,e3 is exact three-mode Sherman-Morrison column from prior principal note. All three targets use exact full longitudinal graph, including S2 shared order and H2. For nonlongitudinal literal rank-two source, coarse transverse reader A=PrQr vanishes on alias (because b_3(k_j)^J at nonzero transverse alias root is zero) and bare Gt acts as 1/Δ on the transverse range of Q'^T, where Δ=Σ(2−2cos kμ). The chosen quotient covariance C=T Gc T† + rr†/(κ dp) does not literally equal 1/Δ on this range: input x supported on this alias has r†x=0, so T†x=x and Gc x=x/Δ, followed by T subtracting explicit principal longitudinal gradient r (gp†Qr x)/(dp Δ). This gradient is generally nonzero and not necessarily root-fixed. It is safe to omit **for this projected axial response** by the following separate argument.
+
+Fine link waves in a single Cartan channel commute, so addition of an arbitrary longitudinal gauge gradient dλ is exactly a finite gauge transformation, phase λ at coarse roots, with no [λ,a] cross term. The underlying coarse occupied projector \(P_c\) from rectangular spin construction is gauge-covariant (independent of reference graph coordinate), so differentiating mixed a and dλ at flat gives P_c,2(dλ,a)=[Λ_c,P_c,1(a)] with Λ_c scalar spin and coarse mode ±p; pure gradient mixed bracket is built only from Λ and flat coarse H. Graph Y=Q_flat P_c H (H P_c H)^−1 has at flat Y1=Q_flat P1 H and Y2=Q_flat P2 H, since H P1 H=0 by projector differentiation. For a nonlongitudinal alias at ±p, coarse first-order projector between external modes 0 and ±p has no Wilson P1_f contribution: flat S0[0] and external M0/N0 pick only fine central alias, Wilson perturbation sends it to the selected nonlongitude fine alias; flat S0[±p], AG0 and rectangular Z0 coupling to coarse at that alias vanish exactly by transverse W roots. Thus Wilson fine P1 contribution to coarse Y1 vanishes in both directions (and P_c,1=Y1+Y1†). The remaining S1 terms are scalar-spin transports between the surviving longitudinal flat core. Their spin matrices all lie in span{I,Γ,γ0,Γγ0}, because all surviving flat fine/coarse momenta along e0. Pure gauge P1 in these fibers also lies in this algebra. Multiplication by scalar-spin Λ preserves it. At external zero, Y2 projected upper-lower block is therefore proportional to γ0,+−; its raw axial γ1,+−† trace is identically zero by Clifford orthogonality. Pure-gradient square likewise vanishes. This establishes exactly that Cx and x/Δ yield identical raw axial mixed polarization for nonlongitudinal sources, including the principal gradient correction. Do not claim gauge representative equality or full unprojected graph invariance under arbitrary coarse gauge transformations.
+The complete dense direction calculation previously used actual C (including gradient). Its exact 81 numeric trace comparison is independent regression of this projected reduction.
+
+## 3. Exact sparse Schur graph projected identity
+Notation as previous full graph: R=(A_F,A_G), Q=diag(P_f,1−H), Z=R Q R†, G=Z^-1, Y=−M G N, M=(1−H)A_G†, N=A_G H. Derivatives in formal +p/-p mixed pair use prior response convention f(v) equal real simultaneous directional second derivative (twice mixed). At external coarse0 with flat S0=s I only central fine alias, s=1/√3, H0=P_−=(I−Γ)/2, P_+=(I+Γ)/2. Set U=M0 G0, V=G0 N0. U acts only top principal 2 rows with coefficient √3; V only bottom coarse 2 rows with coefficient 3. U R0=[√3 P_+^fine0,P_+^coarse], R0† V=[√3 P_-^fine0,3 P_-^coarse], U R0 Q0=[0,P_+^coarse], Q0 R0† V=[√3 P_-^fine0,0].
+
+Exact differentiation of inverse produces 
+Y2=−M2 V−U N2+ U Z2 V−2Σ_b (M1[0,b]−U Z1[b,0]†) G_b (N1[b,0]−Z1[b,0] V).
+Here b=±1. Because S derivatives are scalar-spin, M2 V=U N2=0 and N1[b,0]=0. In U Z2 V, S2 terms vanish (top/bottom fine vs coarse selection), as do R1 Q1 R0† and R1 Q R1† terms; surviving pieces give 3 P2_{+-}+6√3 Σ_b P_+ P1[0,b] S1[0,b]† P_- . H2 same-link second Wilson vertex at external central output is scalar×Γ and cannot connect opposite spectral signs of H_f(0)=−Γ, so its contribution to P2_{+-} is exactly zero (not omitted prior to projection).
+
+Let λ_b=S1[b,0] evaluated central fine0, η_b=S1[0,b] evaluated selected fine wave bk. Then M1−U Z1†=−T_b R_b† with
+T_b=√3 [P_+ P1[0,b], conj(λ_b) P_+(1−H_b)].
+Also Z1V = bottom coarse √3 λ_b P_- plus R_b acting on fine vector √3 P1[b,0]P_- +3 P_b S1[0,b]†P_-, no coarse component. Thus
+Y2=3 P2_{+-}+6√3 Σ_b P_+ P1[0,b] S1[0,b]† P_-−2 Σ_b T_b R_b† G_b (Z1V).
+For pure single gauge alias wave, Wilson H1 maps central fine0 only to selected intermediate alias bk. Let Pm,Pp be spectral projections there, e Wilson energy. Projected P1 blocks are Pin=Pm H1 P_-/(1+e), Pout=P_+ H1† Pp/(1+e); each b contribution P2_{+-}=P_+H1†(Pm−Pp)H1P_-/(1+e) using exact signed divided differences and factor 2. For nonlongitude selected alias, flat Z_b splits into longitudinal 8×8 core and uncoupled upper fine Pp,++ blocks for every other alias; selected scalar fine+ inverse 1/Pp[0,0]. T_b connects only selected fine alias and longitudinal core, so no other spin alias can contribute even though S1 tails exist there. Compute selected term T_sel=√3 Pout[:,upper], Z_sel=(√3 Pin+3 conj(η_b) Pp P_-)_{upper,:}, G_sel=1/Pp[0,0]; core term T_long=√3 conj(λ_b) P_+(1−H_b) A_G,b†, Z_long=R_b acting on longitudinal fine 3 conj(η_{b,l}) P_{b,l} P_- plus bottom √3 λ_b P_- . This captures all relevant intermediate pieces without dense inverse or numerical support truncation.
+
+Exact path derivative S1(q,k,a)=i/√3 Σ_μ a_μ (1/24) Σ_coordinate_order [∏_{j≺μ}W(q_j+k_j)] [W(q_μ+k_μ)−W(q_μ)]/(exp(ik_μ)−1) [∏_{j≻μ}W(q_j)], W=b_3^5. At kμ=0 divided difference is −i W′(qμ), including exact root zeros through derivative order. Earlier path derivation with signed backward links confirms same factor. All phase and path-order shared moments retained, and S2 cancellation proved after projection, not numerical approximation.
+
+## 4. Certified complete p1000 result
+Nonlongitudinal set has 15 representatives (l0=-1,0,1; l1=0,1; 0≤l2≤l3≤1 except all-zero other axes). Reflections of profile axis and signed swaps of remaining transverse axes preserve p and transformation signs cancel between axial and pseudoscalar; weights (1 or2 for profile sign) times (1 or4 for transverse pair orbit). Total 78 aliases. Each rank-two Q'^T midpoint skew pivot implemented by interval u,v divided by Δ and link phase D, f(x±iy) two interval responses; trace −[f(x+iy)−f(x−iy)]/(2 pivot). Every interval strictly negative. Exact outward sum [-0.006703651730069219,-0.006703651730067588]. All 15 independent dense covariance/graph pivot results agree.
+All three remaining longitudinal aliases use prior exact three-mode interval graph with actual C column, newly interval-certified scalar q23. Their trace intervals:
+l0=-1 [-0.016411310414346278,-0.01641131041434575]
+l0=0 [-0.2563437873890816,-0.2563437873890732] (refine earlier principal by scalar q interval, same f certificate)
+l0=+1 [-0.00017524065394407848,-0.0001752406539440651].
+Total exact rational sum then round outward:
+full p1000 trace [-0.279633990187441228,-0.279633990187430570]; hex [-0x1.1e585f6ad1f75p-2,-0x1.1e585f6ad1eb5p-2].
+Individual coarse p per-color contribution (divide by 4 N_f^4):
+[-1.06551589006036131e-5,-1.06551589006032065e-5]; hex [-0x1.65871e36ca9e9p-17,-0x1.65871e36ca8f9p-17].
+This is a strict sign certificate for all literal aliases at selected p, not a bound dominated by unverified residual. Every nonzero interval strictly negative, no eigensolver or truncation. No infinite momentum numerical sign or physical source normalization conclusion.
+
+## 5. Reproducibility
+Local scratch the calculation directory. Run previously certified q/graph principal scripts then scalar q script, nonlong graph script, and longitudinal script with ALIAS=-1,1. All exit0. SHA256:
+eb96f1116a4574b3a0365f332fbc4e602104ce6bed9d2e4cfe949e538fbc4d65 cert_q_scalar_clifford_p1000_dec27.py
+a0d0f69f6cb79ebc684a5b3158907f90e7b580c096b8005455cc0b21bc0ecbaf cert_q_scalar_clifford_p1000_dec27.log
+3cc760eeeef275e1afbf72f4cb3acb4d0c6164948ccc983ea140b03daa4df95f cert_q_scalar_clifford_p1000_bounds_dec27.npz
+447a0c3a0769313dc1e6e272a4d4b01dd147194d1f9bf1ab043afd1bb4a4460e cert_graph_nonlong_p1000_dec27.py
+de86f44a146f30cf672c1fd2f99e6204541c92d13b6da20c4d9170d84a62fbdd cert_graph_nonlong_p1000_dec27.log
+8b84a11a41544d92291dc0687ad07f1e683c0ad876e0fb23bfdd88471c815307 cert_graph_nonlong_p1000_bounds_dec27.npz
+a9badffb4ccdbd3c443ab783e3bee26699686368930a4d1221e5593d1e3523f7 cert_graph_long_alias_fine9_dec27.py
+0acbaccad5d2d80b365c84e84df64b422b9960d15773acd2c70cef0d91c4e6ac cert_graph_long_alias_-1_fine9.log
+8d4306fcdeabe52dcbb9313eb4cfcbd3772cf8c59e85b18ea6e73d7beadfba6c cert_graph_long_alias_1_fine9.log
+4f701692c316a260f18362c75a347d4497fae1af8e06e10b681b38de4d0debf6 cert_graph_long_alias_-1_fine9_bounds_dec27.npz
+53e9704b7f0861c05cafa299b8c9bb2872459a49206ec7399f0b2b3fe0af0593 cert_graph_long_alias_1_fine9_bounds_dec27.npz
+Previous rigorous arithmetic and literal donor constants exact pins in np-index-axial-certified-principal-pivot-dec27.md. No grade change.
+Repository copies use the adjacent helper lookup instead of the original scratch path; original SHA receipts precede only that relocation. Run from this research directory with prior q-profile and skew-pivot check artifacts generated as documented.

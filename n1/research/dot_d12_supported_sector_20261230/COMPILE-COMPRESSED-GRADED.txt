@@ -1,0 +1,7 @@
+2026-12-30; authorized existing isolated remote CPU, nice 15, M2 lightweight control after M5 disconnected.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CompressedGraded.olean CompressedGraded.lean; EXIT=0.
+Source SHA256 fbc33d5810b5c576b285aec1c3d5990263c6d0bb9aea17538f8724cfe7a61cb4
+Output olean SHA256 21ff08e9f9e3ff0b357aa321f39bfe7ad3aadc5f42b80a11e064ec92181ba463
+'DotD12Compressed.odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Compressed.graded_compressed_commutative' depends on axioms: [propext, Classical.choice, Quot.sound]

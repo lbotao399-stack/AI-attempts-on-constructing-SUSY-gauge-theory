@@ -1,0 +1,16 @@
+S_old=2.37184e+06 S_old^2=5.6256e+12 | S'=0.5000 S'^2=0.2500 | ratio S^2/S'^2=2.2503e+13
+alpha_0 (Prop L)                              alpha=0.06062  2coth(alpha/2)^4=2.3718e+06  (squared 5.626e+12)
+CT, per-direction unitary bound, margin 1/2   alpha=0.08470  2coth(alpha/2)^4=6.2330e+05  (squared 3.885e+11)
+HJL Chebyshev/Bernstein theta                 alpha=0.10136  2coth(alpha/2)^4=3.0420e+05  (squared 9.254e+10)
+CT supremum log(1+mu/d)                       alpha=0.16278  2coth(alpha/2)^4=4.5982e+04  (squared 2.114e+09)
+HJL: sqrt(u/v)=mu/||H||=0.101015 rho=(1+r)/(1-r)=1.224732 theta=(1/2)log rho=0.101361
+old route1 (check: 96.5): smallest log(beta)=96.5 (beta=8.12e+41) 2H+1=1.845e+19 ell=3^40=1.216e+19 a=17.13
+old route2 (check: 92.5): smallest log(beta)=92.3 (beta=1.22e+40) 2H+1=2.306e+18 ell=3^38=1.351e+18 a=19.72
+new: l_1 = 2.3418e+04 (1+th) sG^2 a/(eps(1-del)eta^2); l_2 = 1.5192e+03 (hier f2) / 1.7252e+03 (canon f2); l_3 = 6.4512e+02 kappa(...)
+new: t_lambda^(1) prefactor 256S'=128.0, t_lambda^(2) 128S'=64.0; Z1-as-stated t_A prefactor (4*1.58e8*S'^2)^(1/6)=23.25; old 1486S -> 1486S'=743
+new route1, repo convention (eps=eta=sG=1, th,del->0, K0=0, remainders ignored): smallest log(beta)=33.4 (beta=3.20e+14) 2H+1=1.049e+06 ell=3^12=5.314e+05 a=13.99
+new route2, repo convention: smallest log(beta)=27.5 (beta=8.77e+11) 2H+1=6.554e+04 ell=3^10=5.905e+04 a=13.18
+new route1, all constraints (theta=1, half shares, range 4kK n Ln^2<=1, delta-remainder): smallest log(beta)=34.9 (beta=1.44e+15) 2H+1=2.097e+06 ell=3^13=1.594e+06 a=12.19
+new route1, repo convention + ell<=(beta/log beta)^(1/4) (c_max=1): smallest log(beta)=61.3 (beta=4.19e+26) 2H+1=5.498e+11 ell=3^13=1.594e+06 a=64.30
+old route1, repo convention + ell<=(beta/log beta)^(1/4) (c_max=1): smallest log(beta)=189.9 (beta=2.97e+82) 2H+1=1.361e+39 ell=3^42=1.094e+20 a=192.94
+collar proxy: l_1 beta/lambda = 0.0991 a beta (old 2.231e+12 a beta)

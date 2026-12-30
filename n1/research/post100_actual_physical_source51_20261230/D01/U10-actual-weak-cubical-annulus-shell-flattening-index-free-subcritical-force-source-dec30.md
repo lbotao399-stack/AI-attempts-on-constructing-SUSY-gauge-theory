@@ -1,0 +1,41 @@
+# Actual cubical annulus flattening on a sufficiently small total shell; index-free subcritical local force receiver
+
+Signed /root/d01_low. Research only. Provides a genuine deterministic admitted comparator for the earlier 8a8363f local relative surgery force receiver on a narrower class with explicit polynomial small TOTAL annular action. Also removes its independent index-neutrality assumption in this subcritical class via actual U10 15f01a29 Chern localization and the native integer. No stochastic adaptive core claim.
+
+## 1. Complete true cubical shell gauge
+
+Work in the original common lift of a ball of radius C R, R→∞, R≤small n fraction, with actual periodic SU2 gauge and four AP spin signs. Choose inner cube [-R,R]^4 and outer cube [-2R,2R]^4 (round to integer sites). All plaquettes of the thick shell between them and a fixed padding are actual FUNDAMENTAL near identity, no adjoint modulo-center ambiguity. Let T_shell be sum of squared fundamental chord over a still larger padded annular region (from inner core radius R−fixed pad through all actual relative Chern and force hulls of radius C R). Require R⁸ T_shell→0; this is stronger than a weak pointwise cap.
+
+For each actual shell vertex x choose one witness coordinate i with |x_i|≥R. Take path P_i(x) to anchor (2R,2R,2R,2R): first raise all other coordinates to +2R, in numerical coordinate order, then raise coordinate i. The path remains in the genuine shell and has length O(R). Define its actual gauge frame by true parallel transport to the anchor. No need consistent tree across every x; each frame is a single actual path.
+
+We prove every shell edge in these frames is a product of O(R²) literal plaquette conjugates, with repeated incidences retained. For two witnesses i,j both valid at x, choose a coordinate l different from both (four dimensions). In P_i and P_j bring l to first by interchanging adjacent unit moves while holding their respective witness coordinate fixed. Those swaps stay in the true shell. Once l has reached +2R it is a fixed witness, so the remaining positive coordinate moves can be reordered to the same canonical path, again staying in shell. A word length O(R) requires at most O(R²) adjacent swaps. This compares P_i(x),P_j(x) on the true shell with bounded area. For adjacent shell vertices x,y there is a common witness k: only one coordinate changes, and if no unchanged coordinate is valid the sole changing coordinate must remain valid at both endpoints (its sign cannot jump from ≥R to ≤−R). Compare actual chosen paths first to P_k of each. For edge parallel to k, move the single unit edge through earlier other-coordinate moves, holding k at the two genuine valid endpoint values; for another axis commute the unit edge through earlier moves with the same k fixed. Afterward the two path orders coincide. Reverse orientation handles negative edge. All swaps are true elementary shell squares; no plaquette filling across the inner cube. Actual edge transport in the chosen frames is therefore a unitary product of conjugates of these signed true plaquettes.
+
+Let V_e be the actual fundamental link in those frames. Exact product telescope and Cauchy show
+    ||V_e−1||² ≤ C R² Σ_{occurrences in its fill} ||U_p−1||²
+                 ≤ C R⁴ T_shell.
+The last inequality permits every true face to repeat O(R²) times; no sharpened incidence needed. There are O(R⁴) shell edges, hence
+    Σ_shell ||V_e−1||² ≤ C R⁸ T_shell=o(1).             (1)
+Every actual framed shell link is consequently uniformly near 1. This crude polynomial cost permits near-micro polylog R; it is NOT an all-scale Uhlenbeck lemma or a bound under a weak cap alone.
+
+## 2. Genuine actual comparator
+
+Extend the chosen site frames arbitrarily inside the inner cube and outside the outer cube (this is a proof gauge transform of actual U, not an integration change). In these frames define a comparison link array: all links in the inner cube and in a padded inner strip are identity, all links in and beyond a padded outer strip are the TRUE U links, and intermediate shell links take exp(χ_e log V_e) for a prescribed scalar 0≤χ_e≤1 equal to zero on the inner strip and one on the outer strip. Use actual principal SU2 log only on the small framed V_e of (1). Choose fixed-width strip padding so every changed transition face has all its nontrivial links in the actual framed shell. This defines a genuine periodic SU2 array in the original frames, transforming back at all sites. Outside the outer cube its links equal U exactly. The untouched AP spin signs are restored on native fermion shifts and never enter gauge plaquette curvature.
+
+Identity interior has zero actual curvature. Each changed transition face is a product of four framed shell links or identities: exact norm telescope and (1) give sum of squared fundamental chords on transition faces ≤C Σ_shell ||V_e−1||², by fixed lattice face incidence. Thus all changed plaquettes of U' are uniformly near identity, and their total action o(1). All unchanged plaquettes exactly U, so U' is genuinely admitted for sufficiently late members (true original strict weak fundamental cap and common native gap; no hypothetical raw nonadmitted array). On the surrounding true H of relative Chern15f01, its total T'_H=o(1), as unchanged annular energy was included in the original T_shell. Likewise gradients on H with actual padding are ≤C sqrt(T'_H including padding). The changed link count O(R⁴) is explicit.
+
+## 3. Sharp relative index conclusion in the force-failure proof
+
+Assume original U is weak throughout the padded core and shell hull, actual total fundamental energy E≤π²−ε, and core squared half-chord energy ≥t_*>0. All regions have true margins ∼R; choose I beyond the outer changed-face hull, H further out, χ=1 on H and supported in the still larger annular region as in8a8363f. Shell smallness above supplies its total o(1) condition, and comparator is now actually constructed.
+
+If sum of original true force on the cutoff hull were o(R^-2), the NONsharp uncentered Hodge argument of8a8363f yields G_X→0 for X=χB, and G_H→0 by the true shell padding. Apply 15f01 actual relative native Chern with U' just constructed. It gives
+    |ν(U)−ν(U')| ≤ (1/(8π²)) |Σ_I Tr(B∧B)|+o(1)
+                    ≤ T_hull/(4π²)+o(1) ≤ 2E/π²+o(1)<2.
+Here actual p_* SU2 adjoint trivial-center native index is in 4Z by the original native index theorem (even integer would already suffice). Therefore relative index is exactly zero eventually. No assumption relative index of the *constructed* comparator was made, and no local index assigned to the nonclosed raw core. The same Chern relation gives chiral norm balance on the actual cutoff hull up to o(1). Both measured chirality norms strictly below2π follow from E<π²−margin. By57de local coercivity and compact zero-extension Poincaré exactly as8a8363f this contradicts small force on the hull. Thus actual deterministic force sum≥c/R² for this weak subcritical strong-total-shell class, regardless exterior and without an independent topological assumption. This does NOT assert global native index zero or exclude a charged core above energy threshold.
+
+## 4. Fixed deterministic shell coefficient check, not adaptive occurrence
+
+For a prescribed anchor and R, the actual finite Πσ charged law has genuine fixed plaquette neutral local-mark comparison (U10 relative local gauge source (C)): for H_p=s(U_p) the actual Wilson plaquette action,
+    ∫ H_p dΠσ ≤ Mσ ω0(H_p)+P_N m².
+The original same-bare massless action-density bound (actual vacuum pressure comparison, U10 fd5) and translation symmetry give ω0(H_p)≤C logβ/β on the selected true hierarchy. Using the exact ordinary chord/action identity and summing O(R⁴) fixed shell faces gives
+    ∫ R⁸ T_shell dΠσ ≤ C R^12 (Mσ logβ/β+P_N m²).
+Markov on this ONE true finite measure pays the deterministic shell class for near-micro polylog R, with slowly vanishing threshold if needed and actual polynomial P_N absorbed by m². This does not show nontrivial core energy at a fixed site (indeed ordinary action there is small), does not select an adaptive zero-mode core, and must not be multiplied by a random zero-leverage density. A global union over all microscopic anchors would incur V. No relative stochastic force/charged pressure suppression, no score.

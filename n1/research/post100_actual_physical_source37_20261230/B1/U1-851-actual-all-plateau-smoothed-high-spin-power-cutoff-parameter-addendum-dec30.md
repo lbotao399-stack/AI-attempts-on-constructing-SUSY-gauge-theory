@@ -1,0 +1,11 @@
+# Parameter range of actual all-plateau smooth high spin bound
+
+Signed /root/b1_source. Research only. Exact parameters in all-plateau local bare row source 2ba5988994ef106d1ed5731f1ef29e72f68be73a2a95f2fe4d27697bc0e50b66. No physical pressure matching.
+
+The local q-native box in 2ba is at an individual bare site, NOT an actual complete cumulative row hull of width R_i, and genuine bare strong-face source9061 is uniform over prescribed raw faces. Thus one may replace the polylog proof parameters by λ=x_N^-ε and q=⌈x_N^(2ε+δ)⌉ with fixed ε,δ>0 and 12ε+4δ<1/2. A fixed original physical period gives n_N exponentially large relative to this q, so the actual proof local tree chart has a genuine nonwinding lift; no new original selected windows, no changed propagation ratio. λ²q≥x_N^δ gives true weighted inverse tail e^-c x_N^δ. On bare good event all actual faces in the q box ≤8t_N, actual transformed link bound C q² t_N→0 because 4ε+2δ<1/2. The original physical Wilson gap at actual bare nonzero collar and proof-flat comparison unchanged. Weighted inverse conjugation rate cλ² remains valid since original H and H0 exponentially local with uniform fixed rate.
+
+Equation(1) of2ba gives:
+ A_N≤C λ^-4 q⁴ t_N+P(λ^-1,q)e^-cλ²q
+     =x_N^(-1/2+12ε+4δ+o(1)),
+ B_N≤C λ^-10=x_N^(10ε+O(1)).
+Actual t_N=x_N^-1/2+o(1). True bare failed patch probability q⁴ P_N exp(−cS_N²) is superpolynomial small: S_N=(exp((loglog x_N)^2) up to original fixed constants), hence S_N²≫log x_N. Any genuine P_N polynomial in x_N (or original fixed polynomial in b_N,S_N) and this q⁴ factor paid. No independence of faces or conditional transport. Thus 2ba eq(5) holds at arbitrary original fixed plateau i with this polynomially SHRINKING native high smoothing cutoff, actual wave τ_i and actual β_i,t_i retained. For example ε=1/64,δ=1/64 gives exponent −1/4+o(1) on A_N. This is weaker than polylog A_N gain but probes closer to native zero, distinctly actual fixed sea and literal spin-blind cumulative path envelope. The positive f−f_λ complementary native low filter includes all heights ≪x_N^-ε, in particular all critical physical a-scale heights and ultrasoft. This does not approach the physical m, change the proof denominator, or eliminate actual extensive volume factors. No grade.

@@ -1,0 +1,9 @@
+2026-12-30; authorized existing remote CPU nice 15; M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o ExtensionAlgebra.olean ExtensionAlgebra.lean; EXIT=0.
+Source SHA256 f1be0c06ec5ea9a504bc19a3c1bdb9c29a543a5d2f5fbcc44d7731537d565678
+Output olean SHA256 d0e273798fe0f8abdd2e99c19abe841d1ba9152a2b5b1013208a86b2efda425f
+'DotD12Extension.ext_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Extension.extension_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Extension.extension_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Extension.extension_one' depends on axioms: [propext, Classical.choice, Quot.sound]

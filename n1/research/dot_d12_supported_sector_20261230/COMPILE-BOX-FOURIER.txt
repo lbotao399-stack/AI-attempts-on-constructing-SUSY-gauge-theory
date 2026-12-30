@@ -1,0 +1,12 @@
+2026-12-30; authorized existing isolated remote CPU nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o BoxFourier.olean BoxFourier.lean, EXIT=0. Linter warnings and a tactic suggestion only; all six axiom checks clean.
+Source SHA256 fc5f9bd2a33cf2933c403b2d7519e9d59aeff71b87452ee9be77a697f3d5931a
+Output olean SHA256 ff4c421c16f468c68627af65db96d048cb5017112a38d6c9a1636fee406a8e51
+Imported SpectralAverage.olean SHA256 7be00fef2b6780f481407515ad7fde2542c215386588dc88c5cb6bf68d656e4e
+'DotD12Box.centered_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Box.shifted_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Box.coefficient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Box.coefficient_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Box.coefficient_product_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Box.actual_coefficient_spectral_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

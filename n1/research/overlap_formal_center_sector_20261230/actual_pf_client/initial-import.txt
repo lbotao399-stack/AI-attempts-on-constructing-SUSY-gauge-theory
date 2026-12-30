@@ -1,0 +1,16 @@
+Direct.lean:1:0: error: unknown module prefix 'YM'
+
+No directory 'YM' or file 'YM.olean' in the search path entries:
+/tmp/pfobj
+/tmp/assembled1655/.lake/packages/Cli/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/batteries/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/Qq/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/aesop/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/proofwidgets/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/importGraph/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/plausible/.lake/build/lib/lean
+/tmp/assembled1655/.lake/packages/mathlib/.lake/build/lib/lean
+/tmp/assembled1655/.lake/build/lib/lean
+/tmp/lean-4.32.0-linux/lib/lean
+/tmp/lean-4.32.0-linux/lib/lean

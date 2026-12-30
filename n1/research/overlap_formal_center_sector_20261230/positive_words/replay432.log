@@ -1,0 +1,30 @@
+Python 3.12.14 SymPy 1.14.0
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 80 blobs
+907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+D11 historical input, unchanged #914/#936 blobs and donor pins match
+first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+second 74586ba7cadf0ff1af43efab241b58d87b858a72 c53bfce0866b62cc97178ebe7a6ba2a2bafb8248 8 blobs
+1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 8c9756b28d64dab099da31a4c09229a9e6a2ef35
+lean -o <temp>/Scale.olean Scale.lean OK
+lean Audit.lean OK
+lean -o <temp>/Mask.olean Mask.lean OK
+lean MaskAudit.lean OK
+lean -o <temp>/Trace.olean Trace.lean OK
+lean TraceAudit.lean OK
+74 public declarations ['Classical.choice', 'Quot.sound', 'propext'] byte match axioms432.txt
+python3 -I -B check_cover.py
+256 deck choices 6144 wrap products 576 corrections, 28 gapped, 7 periodic color, 28 odd
+64 projective tree-sign rephasings OK
+2955 rational disk-factor tests, three-lines constants OK
+AP mesh shells N=4,6,8 OK
+python3 -I -B check_words.py
+direct occupied words 1344 polar traces 420 opposite-sign controls 16 invisible strata [(0, 2, -1), (0, 2, 1), (0, 4, -1), (0, 4, 1), (1, 3, -1), (1, 3, 1)]
+commuting copies and odd extraction signs OK
+python3 -I -B scale_check.py
+Neutral charges 431 adaptive transitions 528 rational sums 384 triadic scale/degree checks 2160
+Finite replay complete

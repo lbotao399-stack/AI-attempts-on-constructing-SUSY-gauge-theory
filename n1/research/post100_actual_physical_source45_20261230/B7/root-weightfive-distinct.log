@@ -1,0 +1,9 @@
+'LatticeGap.FilledWeightFive.advance_coord_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.diff_coordinate_same_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.diff_other_coordinate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.mixed_diff_same_site_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.mixed_diff_charge_same_site_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightFive.different_dir_contact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.mixed_unit_contact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

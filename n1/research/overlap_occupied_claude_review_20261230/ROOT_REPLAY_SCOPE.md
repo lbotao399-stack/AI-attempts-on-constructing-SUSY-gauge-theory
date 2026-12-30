@@ -1,0 +1,7 @@
+# Integration verification, exact PR #1844
+
+Independent GPT-family scientific review is in INDEPENDENT_REVIEW.md, signed source SHA a2dc42775294f70760b8f7944d573e700771509481f150a7818b4a75852bb4cb. The exact author head 2900721c59d84dc8b976e03dd9f5b1fcb7ca1c51 is preserved as a parent. All eight cited immutable occupied-state input note blobs were checked at both the exact author head and actual main. Stationary normalization u_f=2m and real scalar reversal scope independently reviewed; proper signed invariants and the extra reversal were also checked by an independent exact six-plane rational linear system (dimensions 2 and 1).
+
+The exact author checker scripts were independently rerun on Linux using Python and NumPy, -I -B -W error, exterior 228, free_and_counts 12,104, mixed_and_cancellation 12,496, lattice_transfer 46 and default screening 5 checks PASS. The exact repaired prior Slots checker ran A/C/D/E/F separately (33,534 checks, 65 groups PASS) and the previously timed-out B separately, two BLAS threads (86 checks in 17 groups PASS, 662 seconds). Total 33,620 checks in 82 groups, as the repaired author's receipt states. See the preserved output logs. This is a finite numerical replay, not a formal Lean check or a proof of uniform estimates; no claim that we independently ran the screening table at n=16 or n=24. No grade, especially no unconditional U1 claim.
+
+All original review notes, checker modifications and exact discussion increment retained; generated index regenerated against the actual main.

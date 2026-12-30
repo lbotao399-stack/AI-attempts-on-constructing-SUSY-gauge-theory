@@ -1,0 +1,5 @@
+# Exact conditional joint endpoint spectral weights and original-measure intake
+
+Original PR #1785 exact head 325f78bbb5c0111adf72752672d81164a7a673cc. All 52 source blobs verified by Git hash. Independent D01 signed narrow scientific ACCEPT: ordered partner signs, original forgotten heights summed before norm and original uncut rows restored, anchor-face-specific free positions, adjacent terminal subtraction sign, actual original Pfaffian and normalization retained. Root independently fetched the exact pinned analytic donor commit bc4676a300f5040ee56d31d37c930ac216a631a7, materialized every selected 167 input path, ran original source audit (25 donor modules/137 reports, 68 total/295 reports), and independently ran 11,831 exact finite checks in 45 groups. Author clean Lean trust-zero replay of 68 modules and individual/joint reports; no root full kernel claim.
+
+Moment, actual physical source and trajectory assumptions are retained. The controlled weighted-prefix change and a single two-position scalar subtraction do not establish general unweighted variation or uniform all-height/period/degree bound. No U08/U09 closure or score, no physical gap.

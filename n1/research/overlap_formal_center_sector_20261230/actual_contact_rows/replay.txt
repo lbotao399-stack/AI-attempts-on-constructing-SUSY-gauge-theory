@@ -1,0 +1,81 @@
+Python 3.12.14 SymPy 1.14.0
+pins d143d59b8e459fa42404806bf715965778d560a261ce7249ab61a42f0f5735d5
+matched 21 original files against {'commit': '2132234d97c878a75827fbc268fe8642d228f42d', 'tree': '967f700802ecee881992ac170871f40dbf43e6eb'}
+previous client e3e62d0e2ee696eaca6c353433b8f178c23ff52a b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+base SHA256 verified 13
+donor SHA256 verified 42
+port SHA256 verified 2
+frozen SHA256 verified 42
+manifest pins verified 9 mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+supplier ZIP SHA256 ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+compiled Moving 546b9179a97d2ddd5c44c80a48bafebc7e1430f5e23b6fc1732a8bf42753c5e1
+Audited 5 local theorems
+none => alt_change normal_change alt_fixed mixed_change
+Quot.sound => identify
+lean flags ['-j1', '-DwarningAsError=true']
+compiled Majorana d8e6458c2a95b08ce34835db61d3c88901fbe85b786d7d5870bffc95c8a67d48
+compiled Ordered 0494a94f68961ac07eb5ab61f15ba485da41e314dd5e9ec53dec1145d8911297
+compiled Laplace ea98bc29c09f2b8d2ed088a611ae0c1f3b38a9ae2aeb0e3fb2afdc829b0f4f62
+compiled Signs 89c7b1c61d25a83a7debc34457561ec9eee35e961201d668d56b242298043018
+ prior theorems 7 axiom checks 7
+compiled PFCore 30b6b9cc7624cfb4476b75de8648483b583d78f36a8729e8aa0a34e50db78b1c
+ prior theorems 6 axiom checks 7
+compiled Coordinate a443e97cc6a6978d66dcddda946c9dcfec29eac747ee2be0f3f9fa086d390448
+ prior theorems 8 axiom checks 8
+compiled Charge ac78db160f39a23fdab65fec8c1ca5d5490e0f88dcb1c5573c169d46635bda47
+ prior theorems 13 axiom checks 13
+compiled Orientation 780905a4febe955c86148152d40d0cf9a97ef4008dc20bbe6848a1468722b5db
+ prior theorems 7 axiom checks 7
+compiled Flow 1450bbb5f2e6498a049608000ae90ab5cbb5c5a2ff5a3b463fe0d3d8286f7931
+ prior theorems 9 axiom checks 9
+compiled Exponential aff345f3837114e55b3166d7f1d620cf089f5bae1dcef5aa79c236ebbb132a59
+ prior theorems 9 axiom checks 9
+compiled Action 0609f2d507c9eca0cd8eea6e352878c95d3de58fc7b9deee0bf2b54182bfc16e
+ prior theorems 11 axiom checks 11
+compiled Unique b495a87c89ae87f9cadeda81c183d23c7aad8097a1757ae49039aae7b4003961
+ prior theorems 4 axiom checks 4
+compiled Source cc75d8ab72f14156193b716d1e25022db3afeed84ccb7d006ce02fa862efdafa
+ prior theorems 6 axiom checks 6
+compiled Polynomial 41d4645ad523661c882a94ef30f1a887adefdfdeb2af1b3afa508479c8ed81eb
+ prior theorems 8 axiom checks 8
+compiled Flat f640ea7a791e1d73dd7887cc679679b9eba3272b6fb1cfeb8ddca855d4bcf8de
+ prior theorems 6 axiom checks 6
+compiled FullSlots 9cc7bef71a162c0ee05165eeda323b28a80b1ac904394ce84738fffebbd33c77
+ prior theorems 23 axiom checks 23
+compiled PFSlice f12d42f59b934c483e733feb48a6508909c91b9b675cda4d72d248cc4faecb79
+ prior theorems 20 axiom checks 20
+compiled Moving 546b9179a97d2ddd5c44c80a48bafebc7e1430f5e23b6fc1732a8bf42753c5e1
+compiled Contacts c61f2549c8e0aa71c852d3e474dadcd9836295fdf5c00e613fefb996374d79dd
+compiled Normal 5362eaff0c7f8e7e6de51f8766f8501f95739f59cc0b7323ad8db9ae50c11cf6
+compiled Vary 072e821aff2cfd4b60b3b4c2035b0fc27e6e83327942a76df4fc6832ad02378a
+compiled Inverse 06efe5ca29bc53035b656c8b4817b87b9742c4c077420d7a9e12039781f517c9
+compiled Bands 7eb0e0eb75d3a53cab3b85b5d36d5bd6fdf0bde9f2bbf8f0b7203a1613a45552
+compiled Derivative bd84048656a4a8e734bf84cf1c2bcee4a8405ae994476d233ba76e4d5c7185f5
+compiled Physical 225edb5e72cd60ccd7fc33347857c8ed46a5b2b2dfb409af46297eebd0704e74
+compiled Client f0cf44a7c3a48f40a172387288acc79b04432427772d3a11deb0d87856abff4c
+compiled Kernel 6aefb8af892a75b09c2f2407febc546a7e1edcd637db9c121ab7e0a65912e33f
+compiled AllOrders 636beb5bf8688bc608caa5ab383da0489e24b42533868967e88a43636728575d
+compiled PinnedContact 548a55bf5a48770d6c3471b915bf775fef49479dfc7eb6f6fc60c4c7819d57ae
+compiled Jets 358d55455177e085b3ee7920147513244d98c0898427cb5848184c758842f66d
+compiled Concrete 429fb2ad3128489fced27860b0d8898b3ffddd5e90056d80809e061f6f547a30
+Audited 110 local theorems
+none => alt_change normal_change alt_fixed mixed_change
+Quot.sound => identify
+Classical.choice, Quot.sound, propext => alt_factor row_skew ann_apply ann_emit ann_ann ann_end equation stack_step gate_ann move_left subtract_contacts gate_emit mixed_one finish identity16 alt_congr alt_zero normal_eval expanded_eq full_formula pair_sub pair_vanish surplus matched balanced_field sign_cancel balanced at0 recenter recenter_skew vary_force vary_contact row_scale row_assoc mass_op real_equation real_contact mixed_scale vary_row spin1 spin3 port_partner inverse_charge alt_sum pair_sum retain_kernel split_lists high_column jet_mass jet_fixed jet_L fixed_formula jet_ordinary jet_rows jet_contact jet_expanded differentiated16 jet_source jet_balanced odd_balanced as_prescribed alt_map normal_map physical_eq det_map minor_physical compile callback scaled_balance anywhere erase_cover row_step zero_wave jet_sum wave_pair cover_rows kernel_derivative kernel_constant reflection bernstein basis_diff powerTerm_eval powerTerm_coeff coeff_powerTerm altP_map mixedP_map ordP_eval fullP_eval fullP_coeff port_field port_skew port_inverse port_read port_orientation jetRule jet_var jet_shift jet_power polynomialCalculus polynomial_at coefficient_eq actual_read actual_linear actual_odd actual_polynomial
+Source declarations checked separately. YMHook and full YM imports NOT checked.
+contact_checks.py 283eb450bc84e99618534eb0a8b519e95521d3b0d6faf0f89c5218e0bb4d5a67
+q=0: 1024 subsets, 172 nonzero, active p_m=m**4/25 + 8*m**2/25 + 16/25
+q=2: 1024 subsets, 110 nonzero, active p_m=m**3/5 + 4*m/5
+q=4: 1024 subsets, 100 nonzero, active p_m=m**2
+N=2 cut: 192 slots, 4 exact zero slots, [m^2] vacuum positive
+N=2 moving [m^2] pair / double: a^4*p_rest(0), -a^8*p_rest(0)
+N=2 frozen force / frozen contact: both zero on the indicated tests
+q=6: 1024 subsets, 95 nonzero, active p_m=m**3
+action: [m] moving=-4*h**8/5, frozen rows+contact=-4*h**8/5
+force: [m] moving=4*h**8/5, frozen rows+contact=0
+subtraction: [m] moving=-4*h**16/5, frozen rows+contact=0
+omitted correction gives 0, wrong sign gives 4*h**16/5
+PASS: 4096 subsets, all mass powers, repeated rows and derivative controls
+PASS polynomial and moving rows

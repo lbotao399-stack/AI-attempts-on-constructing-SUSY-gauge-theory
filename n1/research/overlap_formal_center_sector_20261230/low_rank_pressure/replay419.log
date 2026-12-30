@@ -1,0 +1,8 @@
+Python 3.12.14 SymPy 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+lean -DwarningAsError=true -o <temp>/Pressure.olean Pressure.lean OK
+lean -DwarningAsError=true Audit.lean 11 theorems ['Quot.sound', 'propext'] byte match axioms419.txt
+python3 -I -B -W error check_depth.py byte match SHA256 e460c593b95692f7c94b5625e9294183b72561856afbfe0ab21d535d108d1bb9
+python3 -I -B -W error check_counts.py byte match SHA256 754e47b7aeb08bf070be57f0c4d9775235d46f44de7634a292023a50d454cf19
+python3 -I -B -W error check_minor.py byte match SHA256 bcd00afb3e87435406b37f4eb5139b008061832b1055fef744efda068a132a99
+PASS finite proof and exact tests. Analytic bounds require separate review.

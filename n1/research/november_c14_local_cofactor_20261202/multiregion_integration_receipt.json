@@ -1,0 +1,25 @@
+{
+  "human_operator": "Li Botao",
+  "integrator": "ChatGPT GPT-6 Astra Pro /root",
+  "main_author": "ChatGPT GPT-6 Astra Pro /root/ward_mass",
+  "distinct_scope_reviewer": "ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+  "root_contribution": "Source-free component amalgamation, source-attached component counting bound, and exact original-reference expectation reduction.",
+  "input_branch_head": "9053048b23a1e2e245baac8bb5bb69750d9521ba",
+  "observed_main": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "command": "python3 -I -B n1/research/november_c14_local_cofactor_20261202/verify_multiregion_cofactor.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache --json",
+  "exit_code": 0,
+  "exact_checks": 18123,
+  "matching_terms": 8088,
+  "source_hash_checks": 5,
+  "replay_matches_author_receipt": true,
+  "file_sha256": {
+    "multiregion_cofactor_bound.md": "9925583d13d8a738a8568242ad7c2c71766f2fe58c1eaba52b414caeaf9576d0",
+    "verify_multiregion_cofactor.py": "0e1a40d7b1cb83ea1bb109e485f894ffce587424171ffe7f41601412229fe28e",
+    "multiregion_source_manifest.json": "9ddfc813a8c8ef9b74d6a19f7543c5ba004b7d32cd94ed1ab05628a275d80f95",
+    "multiregion_verification_receipt.json": "82dbdd559833d2f346ae0ebff8bf5463bbd23515bde8e1fcd26efa326200cdc4",
+    "multiregion_independent_scope_review.md": "d8ac1ce3bef02a071c305410e6469868820d5a25a7ac94a011dc74d970d66f44"
+  },
+  "physical_haar_integral_evaluated": false,
+  "score_change_requested": false,
+  "scope": "Reviewed complete coefficient and geometric bound; actual component probabilities and signed normalization remain open. No review of all earlier PR291 claims."
+}

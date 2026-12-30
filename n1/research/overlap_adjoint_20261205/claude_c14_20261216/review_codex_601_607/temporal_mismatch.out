@@ -1,0 +1,7 @@
+theta0=0.0000 vs 0.1963: Mirsky=5.0122e-01  sigma_min 0.032734 0.028640
+theta0=0.0000 vs 0.3927: Mirsky=6.4124e-01  sigma_min 0.032734 0.024547
+theta0=0.0000 vs 0.7854: Mirsky=7.8586e-01  sigma_min 0.032734 0.016364
+theta0=0.3927 vs 0.7854: Mirsky=2.6754e-01  sigma_min 0.024547 0.016364
+theta0=0.0000 vs 0.0010: Mirsky=1.3290e-04  sigma_min 0.032734 0.032713
+theta0=0.0000 vs 0.0100: Mirsky=6.9656e-03  sigma_min 0.032734 0.032525
+theta0=0.0000 vs 0.0300: Mirsky=3.0935e-02  sigma_min 0.032734 0.032108

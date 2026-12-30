@@ -1,0 +1,49 @@
+import Bank
+import Orbit
+import Mathlib.Data.PNat.Notation
+-- INPUTS
+set_option autoImplicit false
+open YM YM.Lattice YM.CF YM.CF.SU YM.CF.Sods YM.CF.BPress YM.CF.BPress.Locale
+namespace Port1655.PinnedCore
+
+theorem charge_obstruction (i j : Slot) : 2 ∣ charge i + charge j := by
+  exact ⟨0,rfl⟩
+
+theorem power_collapse {K : Type} [Pow K Nat] [OfNat K 1] (z : K)
+    (pow0 : z ^ (0 : Nat) = 1) (onePow : ∀ n : Nat, (1 : K)^n = 1)
+    (i : Slot) (k : Key) : (z ^ charge i) ^ k.val = 1 := by
+  change (z ^ (0 : Nat)) ^ k.val = 1
+  rw [pow0,onePow]
+
+theorem hat_obstruction (d : Int → Nat) (hd : d 0 = 0) (r : Nat) (hr : 0 < r) :
+    ¬ (∀ h : YM.Axis → Int, ∃ u : Sods.Hat, Margin d r (shifted h u)) :=
+  no_clearing d r (by rw [hd]; omega)
+
+variable {s : Side} (R : Hangar s)
+theorem bank_enumeration :
+    ∃ bs : List (House.Bank R), bs.Nodup ∧ (∀ b, b ∈ bs) ∧
+      bs.length = 4^(R.L.val^3) ∧ bs.length < 10^(R.L.val^3) :=
+  bank_size R.L.val R.L.2
+
+theorem bank_recovery (p : Patio R) (b : House.Bank R) :
+    join (split p b) = b := reassemble p b
+
+theorem pure_recovery (p : Patio R) (b : House.Bank R) :
+    (∃ z, b = House.background R z) ↔ (split p b).2.val = House.background R 0 :=
+  uniform_iff p b
+
+def paired : Hangar (⟨4,by decide⟩ : Side) :=
+  ⟨⟨2,by decide⟩, ⟨2,by decide⟩, rfl⟩
+
+theorem concrete :
+    ∃ bs : List (House.Bank paired), bs.Nodup ∧ (∀ b, b ∈ bs) ∧
+      bs.length = 65536 ∧ bs.length < 100000000 := bank_enumeration paired
+
+#print axioms charge_obstruction
+#print axioms power_collapse
+#print axioms hat_obstruction
+#print axioms bank_enumeration
+#print axioms bank_recovery
+#print axioms pure_recovery
+#print axioms concrete
+end Port1655.PinnedCore

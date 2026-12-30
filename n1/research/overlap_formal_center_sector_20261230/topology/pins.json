@@ -1,0 +1,256 @@
+{
+  "donor": {
+    "blobs": {
+      "YM/CF/BPress/Bias/Burn.lean": {
+        "git": "fc30c2fddce6ecd507643ffd2039b3eb487af94c",
+        "sha256": "e7a4c3e3743eca1fc4cfeefbadf9af6edb2a2b8af616b6e750f8ef67281c1896"
+      },
+      "YM/CF/BPress/Lilac/Reveal.lean": {
+        "git": "856a472cafc88f1dab3e088eaf2567eb354cac74",
+        "sha256": "d778a77dafe258e5134d3818676fd87eff22ab6d4fcd52dd0778bdfa800b3484"
+      },
+      "YM/CF/BPress/Lute/Music.lean": {
+        "git": "8646d279270cb04ea5bca8243886985c36ccc186",
+        "sha256": "14be8a44062ae6e1681b64671e6962c98d0e36f57e30a281e662b9c3dbf25682"
+      },
+      "YM/CF/BPress/Magnets.lean": {
+        "git": "bb0f0f872a438538982f9c158d120a090304d47b",
+        "sha256": "1d36cac7719b8b5d6b9a4b12034d524e80f3878dfa8faa2460b9eb033dc8b37d"
+      },
+      "YM/CF/BProof/Dream/Sub.lean": {
+        "git": "9661d726fd8360deedfdae7c503ab8ac0972b77c",
+        "sha256": "8840c7d46ef71f25e1004d73afc614807945a7a8c768fbd016526d923ca909cb"
+      },
+      "YM/CF/Lattice/Cliff.lean": {
+        "git": "aaea3fc5d8732937cb78b2bf3ab4575ca3fae30d",
+        "sha256": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e"
+      },
+      "YM/CF/Lattice/Frame.lean": {
+        "git": "e422816d1e2a14c432510e05d4921517252b0fbc",
+        "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3"
+      },
+      "YM/CF/Lattice/Overlap.lean": {
+        "git": "87963f7dd352d0ef4ef29b075298251b2d95ad86",
+        "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2"
+      },
+      "YM/CF/Matter/Mass.lean": {
+        "git": "5e0e1d6a688b5ab4b114ed8941518def2c1783f9",
+        "sha256": "8b310e0d2f406066e93488a7250cd062e0fb3d02de820d3bd313cf12d1f0eb6d"
+      },
+      "YM/CF/Matter/Rep.lean": {
+        "git": "778ed64c0d1328d8cce57cc61311a77f8d766a48",
+        "sha256": "d38ca81b945366da63ce1a9f0ed8b7a904e976fb426d9ce6c3b2219ece2ff548"
+      },
+      "YM/CF/Operator/Blocks.lean": {
+        "git": "58c836d6bac34bdc4feb1f38c286475e1a0c8614",
+        "sha256": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb"
+      },
+      "YM/CF/Operator/Gap.lean": {
+        "git": "db71bd3e8cf38dc64154e75552717e434acbc64d",
+        "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2"
+      },
+      "YM/CF/Sods/City.lean": {
+        "git": "c3e5a871bf7a46e86a62a2d21d3e0b3ce7d78399",
+        "sha256": "6f67072b482742eb04158d79304a1a400d3cfe8aa5c9c51d9aace3947eb6f90b"
+      },
+      "YM/CF/Sods/Knot.lean": {
+        "git": "efa3dd212f75e873074e136a8cc8e5fca6e31694",
+        "sha256": "244d4ca43306a007d6e37624522215d204f4be9606d9792d46e402eb608101ab"
+      },
+      "YM/CF/Ups/Beet.lean": {
+        "git": "0a14b0878e0e4f0ba7e9011125836707bbc9c0ae",
+        "sha256": "fd8eabe43a535d5cdedbf352543226a896905f6eb7a448471b22e2afdb85e010"
+      },
+      "YM/Lattice/Path.lean": {
+        "git": "4ef171909b7ca2361192cf1a6158e2aca9eb7fd5",
+        "sha256": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34"
+      },
+      "YM/Lattice/Site.lean": {
+        "git": "8f1fbf59a4036a3796f600b3023f8a3c27f0d6b0",
+        "sha256": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259"
+      },
+      "YM/Space/Index.lean": {
+        "git": "eab54521a1d8a584b935cbde1cf84683e1a98919",
+        "sha256": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3"
+      },
+      "lake-manifest.json": {
+        "git": "49e08312408e53bab8552fc40eb5e8d2f29dc9ec",
+        "sha256": "357c14078b3355546494d9a1b9a48fc3759fd2ccc15d0adb9ca59a1ac7a83826"
+      },
+      "lakefile.toml": {
+        "git": "7de2ec0fc200993e71cd8b1aa5c92fc30a2e4921",
+        "sha256": "48f78424995d0ad2c27929e28702ccb7ba85df18923bbd5677e6c3beaa942716"
+      },
+      "lean-toolchain": {
+        "git": "94b9f495baff80fd9cb44aad8f4762cb3b2066fe",
+        "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+      }
+    },
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "tree": "91795db484ac3175bc4de69403ee9ddd356db381"
+  },
+  "main": {
+    "blobs": {
+      "AGENTS.md": {
+        "git": "0f53032d968cd97cbd7337640bdda7811d4c02fc",
+        "sha256": "5a1a18de20bffd5cf10c095e1c33a4af4173da0435ed2436faa82c653d39bf78"
+      },
+      "AGENT_BRIEFING.md": {
+        "git": "ad760aeb0ae9932f5e45fe19b22929af8a7fdce6",
+        "sha256": "39451f704894cb7e12298814c53b0bf66368f5221270c1a2ec3f8c18f189d6a0"
+      },
+      "CONTRIBUTING.md": {
+        "git": "09eedfc50ffcbb8c176fccbc5491d930aa75695d",
+        "sha256": "3d72043e082ee626b473e8d6ffd2bb3888e81164905f671dd394d92726003621"
+      },
+      "COORDINATION.md": {
+        "git": "acae869c8a638970385346f40ac80d525a557b02",
+        "sha256": "5df4b075ba3074c4b26f2b68be24d210c47a2c4674b9cc162f6ac9455477f4ea"
+      },
+      "NOVEMBER-CONSTRUCTION-PRIORITY.md": {
+        "git": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+        "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc"
+      },
+      "n1/milestones/catalog.md": {
+        "git": "ada53c76de8313ba9d0048fc37d674440e66130a",
+        "sha256": "4f26968fa7357ea73efcef7ce2913444737e5c5fd720b2e79fb60769a35f340b"
+      },
+      "n1/milestones/obstructions.md": {
+        "git": "4e008553e54a4c08b4bd954c8d611ed60b26c4ab",
+        "sha256": "a7642c0968860bdae97099cbf697e9c44e0ca7486a31ee5de0695bf3540dc710"
+      },
+      "n1/research/INDEX.md": {
+        "git": "69cada36ad1436151fe01a0ba7dd78239f548ec0",
+        "sha256": "7999db760e1693661847b494d7708c9de89aa48907debcc5b112461387c6ac04"
+      },
+      "n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md": {
+        "git": "9074d76da1b1626eeeea8346bf2be0b8ad9de9d7",
+        "sha256": "0ce030698e43a32c627f0bd025c8aaf2a2f92d0e166884d69204ebac948f8eb9"
+      },
+      "n1/research/overlap_adjoint_20261205/free_anchor.md": {
+        "git": "a6630ce6ec7a0ac0f3a639699374b2165152c787",
+        "sha256": "4917863916674420d9073e1cc5bf5e2c51c145a0661926a06cec1678e3c4f7f5"
+      },
+      "n1/research/overlap_adjoint_20261205/gauge_weight.md": {
+        "git": "b48862a87ad76d1e70707bb647f582671a73238f",
+        "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+      },
+      "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": {
+        "git": "1fd51842e3580d4434ec28a75565c891257b1d13",
+        "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+      },
+      "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": {
+        "git": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+        "sha256": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde"
+      },
+      "n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md": {
+        "git": "c6e4c1918bb588a343d9d1e9d32e0a35983d266a",
+        "sha256": "b36258cb221011958950430dbaf5951a92c4cfcd2d963a662131bf18b3479bdc"
+      },
+      "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md": {
+        "git": "e659b37f56ac5a4ba1bd13e4b9806ae4b4310ef4",
+        "sha256": "a0f9e8a32e8f9ac8125c0f6d31e5ac51e2b21afac2df6ab2e107be2048508045"
+      },
+      "n1/research/overlap_adjoint_20261205/quantitative_normalization.md": {
+        "git": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+        "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e"
+      },
+      "n1/research/overlap_adjoint_20261205/reflected_weak_coupling_limit.md": {
+        "git": "020c942c224bee4a0bdea76606b32dbfcc71a4e2",
+        "sha256": "514536b811dc12a852c3779efbe3325aedf20906765bd6d3a858096d423d37d7"
+      },
+      "n1/research/overlap_adjoint_20261205/spectral_mass.md": {
+        "git": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+        "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+      },
+      "n1/research/overlap_adjoint_20261205/thermal_inverse_moment.md": {
+        "git": "d74d5b3d24dd3fb62ab995e46b66f8df26ee4459",
+        "sha256": "2d29f134de0db0df8ecb282f2df89cb743c01f423e2ac6f7655ef8f5c2103ee7"
+      },
+      "n1/research/overlap_adjoint_20261205/theta_response_dec29/flux.md": {
+        "git": "c30c95ce70cb6e37f9dec677bfe7ff9f84069691",
+        "sha256": "9113a3a2e337347b2820a0ff3e15d688bff2c8609b674f1b1194a3a9a77d2a0e"
+      },
+      "n1/research/overlap_adjoint_20261205/ward_mass_compact_residue.md": {
+        "git": "07ae48c4ee037b91b210932b6d5b2c05734268b9",
+        "sha256": "52da798a6a4765b8a0b3b9e13c7209ac9de6092c087b44827524e3006d32f808"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/Flux.lean": {
+        "git": "ed64559aa61054e63e4bdbf8613901deeb0ac12e",
+        "sha256": "cdc1c7ceb38cfebc518cbc2b9bdf8a21beff3331ebf46c39861406cc6ba4e678"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/README.md": {
+        "git": "a43d3091aeb61aca6302191618b21d98ec3482d9",
+        "sha256": "81cb146527a515474045a7d048c43ce182d0f5fa02753642bdc823ab10d873d0"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/anchors.md": {
+        "git": "e686669dd2444546b08c5de651ab5e9fe3053b64",
+        "sha256": "210774d08d50d244f3fe7a8f0479a5d0e87f8665e1de0eef5a7456627eb554e4"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/check_flux.py": {
+        "git": "78bab713203a43eae3a6360e23bbf83cea3b468a",
+        "sha256": "da4a28c77f1eacda9be1ac0239b74f95ae24afe158fdf32610b6073835a25a15"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/independent_volume/FluxArithmetic.lean": {
+        "git": "56bee3a3542138006e0542ee3e676c0bbd75d1b8",
+        "sha256": "990a47814c724a4e9d2cba75173564bdf36f6ab4a01d5ac2db92e87d09b08364"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/independent_volume/anchors.md": {
+        "git": "b5021f8d96be5f0b215ccfbd1032ed4d9078e92f",
+        "sha256": "35d4d90ef912f6b7a168568f98597111410d65aab20368df0faad161036f378b"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/pressure.md": {
+        "git": "81f4852fd2fdfbe0ec1c12950ea25e2e38d889e5",
+        "sha256": "a531ac5310f496fb36ead5b718aadc766af4953ce5db4168c8c465b1e95f5694"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/sheet/cuts.md": {
+        "git": "dd4f8fed718a84d8141c9150280101d0cb911ae7",
+        "sha256": "7b977f07756b782a0ba555e33be3d7aa11fdca781ecaa58a665931629ee7a825"
+      },
+      "n1/research/overlap_d11_nonexact_center_flux_20261226/sources.md": {
+        "git": "dfe5aeeea49276fe93888dd2dfeebebd852e5d97",
+        "sha256": "54357215e207a12e8a8ec00c711c69c4b0e714d9eea81a11e558b7dae7d118ec"
+      },
+      "n1/research/wilson_thermal_mass_root/README.md": {
+        "git": "e6828b86d42b4f9b2b3f33d1103c8f7bcbf0c371",
+        "sha256": "ceeecf07420dd95406101be88033443f4d0b5d67835e123f066b4584a1d30e76"
+      }
+    },
+    "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "tree": "967f700802ecee881992ac170871f40dbf43e6eb"
+  },
+  "port": {
+    "blobs": {
+      "formal/README.md": {
+        "git": "657f729005a3086c962d1a020f94cf94e747eeb8",
+        "sha256": "cca55a7b606b15d1d8bbca51d7685e2771f8c4e6db1c3bd660137fe4c7da3d27"
+      },
+      "formal/overlay/YM/CF/Matter/Mass.lean": {
+        "git": "fd8642d78c4a1f3168107d1813d1ab93151889db",
+        "sha256": "633cf52a172557902ba4304798687e6bbec68289ca2ad2069b96dd631cba419e"
+      },
+      "formal/overlay/YM/CF/Matter/Pair.lean": {
+        "git": "46b5fb060271e5cec4dc31b25f44a35219816f4c",
+        "sha256": "e8d104a85c4651588efdaa0d02f3bc75a43e520d53833bcbf6057d8e06cc82e0"
+      },
+      "formal/overlay/YM/CF/Matter/Rep.lean": {
+        "git": "4e6b5d911a632651cecb7891201840336798b270",
+        "sha256": "a6201c9dc10947c4ef3d1cbe5d1cbfc6d4e3ff730833b9c2c69c30bc9aca6aee"
+      },
+      "formal/port.py": {
+        "git": "9829bc66aa1d1b3262e75a2d11a9d9817d67bf33",
+        "sha256": "8f8c959fe6388bd71b6ea4a51fd8a9f65820164ff881c9414adf04a694358293"
+      },
+      "formal/upstream.json": {
+        "git": "642d824c2b4ea064da77c75f9ad47c155adc1c90",
+        "sha256": "fcafcca9358b3db7deeb77f91f13b4f2ec370ebd25a6645b2c926bc98db328b4"
+      },
+      "paper/claims.json": {
+        "git": "f5e8a5d169632f787b027cda7b64c7b6cf22bbb8",
+        "sha256": "c58b9b043a86c532d1350d74310d4666d3f61aa91eec4987786e568afe61d380"
+      }
+    },
+    "commit": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5",
+    "tree": "e8df6fc3b0e18f4d3445a6c61b0649a72366b286"
+  }
+}

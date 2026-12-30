@@ -1,0 +1,8 @@
+2026-12-30; authorized existing isolated remote CPU, nice 15; M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CompressedAverage.olean CompressedAverage.lean, EXIT=0.
+Source SHA256 264d863ac2597c819adbf21d1d78fc3eadc70d29ea5cc59ae7c73071b31e1998
+Output olean SHA256 28fd61bd63d67b48bb2306a08cdefb955921c83b5e85877d8c00f3f504c4bd18
+Imported CompressedGraded.olean SHA256 21ff08e9f9e3ff0b357aa321f39bfe7ad3aadc5f42b80a11e064ec92181ba463
+'DotD12AverageCompression.compressed_graded_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12AverageCompression.compressed_commutativity_from_averages' depends on axioms: [propext, Classical.choice, Quot.sound]

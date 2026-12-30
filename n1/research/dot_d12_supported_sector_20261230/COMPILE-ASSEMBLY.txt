@@ -1,0 +1,12 @@
+2026-12-30; authorized isolated remote CPU nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o SectorAssembly.olean SectorAssembly.lean, using exact predecessor oleans from actual verified 4.32 builds. EXIT=0.
+Source SHA256 661728b45db2c842a5839f7eb58a4b15ef39ea7aecdc45d5a66fdb92c64e98d4
+Output olean SHA256 e499eb684d64ddcf6af7df67460f6925265cda712ed655d38066b7354372523f
+SupportedCore.olean SHA256 1d41f955717361f1fca75bc7e5b56b364157be24d1da7d059928b16142b40239
+LocalAverage.olean SHA256 4a2be3751ecea2f88e30ccd3a95f7cac09e3257ab8c3d8fce6e348f983c8ff40
+LusinCore.olean SHA256 45f408471b7ed664069254719e252e1d9b0f3f7b3375e8ce005203848c68d375
+BorelSelection.olean SHA256 446314359eca4ba58cd0671b94d9b23b2291b165d18de4e0bf316acb2ea33225
+Mathlib/MeasureTheory/Function/LocallyIntegrable.olean SHA256 38f939bf22b1d5fd6db542a6db35d30b92a6fc8b2e4632fdee53e168399f62e8
+Mathlib/Analysis/SpecificLimits/Basic.olean SHA256 55228cbca781de5d79c04b4d59a4eed10d4a273475f96925d7760b05ee111a03
+'DotD12Assembly.selected_sector' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,241 @@
+{
+  "mathlib_direct": [
+    ".lake/packages/mathlib/Mathlib/Algebra/Group/Pi/Basic.lean",
+    ".lake/packages/mathlib/Mathlib/Algebra/Group/Subgroup/Defs.lean",
+    ".lake/packages/mathlib/Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+    ".lake/packages/mathlib/Mathlib/Analysis/Matrix/Normed.lean",
+    ".lake/packages/mathlib/Mathlib/Analysis/Matrix/Order.lean",
+    ".lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Normed.lean",
+    ".lake/packages/mathlib/Mathlib/Data/Fintype/Perm.lean",
+    ".lake/packages/mathlib/Mathlib/Data/Fintype/Pi.lean",
+    ".lake/packages/mathlib/Mathlib/Data/Fintype/Prod.lean",
+    ".lake/packages/mathlib/Mathlib/Data/PNat/Basic.lean",
+    ".lake/packages/mathlib/Mathlib/Data/ZMod/ValMinAbs.lean",
+    ".lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Trace.lean",
+    ".lake/packages/mathlib/Mathlib/LinearAlgebra/UnitaryGroup.lean",
+    ".lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+    ".lake/packages/mathlib/Mathlib/Tactic/Abel.lean",
+    ".lake/packages/mathlib/Mathlib/Tactic/Group.lean",
+    ".lake/packages/mathlib/Mathlib/Tactic/Module.lean",
+    ".lake/packages/mathlib/Mathlib/Tactic/NoncommRing.lean",
+    ".lake/packages/mathlib/Mathlib/Tactic/Ring.lean",
+    ".lake/packages/mathlib/Mathlib/Topology/Algebra/Star/Unitary.lean"
+  ],
+  "modules": {
+    "YM/CF/Fock/CAR.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Coord.lean"
+      ],
+      "sha256": "6f095ae7b26319ec43b6cc6fea93d9027e6b777f16501d5459b6a9fef1925790"
+    },
+    "YM/CF/Fock/Compressed.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/InjectC.lean"
+      ],
+      "sha256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636"
+    },
+    "YM/CF/Fock/Coord.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Ket.lean"
+      ],
+      "sha256": "bae8a109e7f438e0de325dc8224223429c1f61de9323598f36a8cc21d531bff4"
+    },
+    "YM/CF/Fock/Grade.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Quant.lean"
+      ],
+      "sha256": "13258f583a6e04f82efd0eb448df72bdb959f2331572229125110df862ef972b"
+    },
+    "YM/CF/Fock/InjectC.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Pairs.lean",
+        "YM/CF/Operator/Commute.lean"
+      ],
+      "sha256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489"
+    },
+    "YM/CF/Fock/Ket.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Blocks.lean",
+        "YM/CF/Operator/Spectral.lean"
+      ],
+      "sha256": "ca15ce5d2c4fa29c8eb937ef5c43b3fdae053a7ee3c0b1da134bda3e9692c455"
+    },
+    "YM/CF/Fock/Laplace.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Volume.lean"
+      ],
+      "sha256": "dde498d9d596708e07ec1f509cbe259eb9cdba29835f74c091a260b29c2dcbfa"
+    },
+    "YM/CF/Fock/Line.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Grade.lean"
+      ],
+      "sha256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a"
+    },
+    "YM/CF/Fock/Pairs.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Rows.lean"
+      ],
+      "sha256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b"
+    },
+    "YM/CF/Fock/Quant.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/CAR.lean"
+      ],
+      "sha256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459"
+    },
+    "YM/CF/Fock/Rows.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Line.lean"
+      ],
+      "sha256": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540"
+    },
+    "YM/CF/Fock/Volume.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Fock/Compressed.lean"
+      ],
+      "sha256": "a24560905eacc90ddccbcbdb095907c5b66612ec0a91df1db5fd4a3fdd1bbef9"
+    },
+    "YM/CF/Lattice/Cliff.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Blocks.lean"
+      ],
+      "sha256": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e"
+    },
+    "YM/CF/Lattice/Frame.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Lattice/Cliff.lean",
+        "YM/CF/Operator/Commute.lean",
+        "YM/CF/Operator/Gap.lean",
+        "YM/Lattice/Path.lean"
+      ],
+      "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3"
+    },
+    "YM/CF/Lattice/Overlap.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Lattice/Frame.lean"
+      ],
+      "sha256": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2"
+    },
+    "YM/CF/Matter/Det.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Matter/Wedge.lean"
+      ],
+      "sha256": "60575397d98bdcdb00636ca6604b598393c60eefce17aea376b309d5064bbd8e"
+    },
+    "YM/CF/Matter/Form.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Matter/Rep.lean"
+      ],
+      "sha256": "d54d77816086af9c8d864f5e4756356ff1cee2005d222af4415aa9537b267d22"
+    },
+    "YM/CF/Matter/Pair.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Matter/Form.lean"
+      ],
+      "sha256": "5cf24fe1b61480d602ee633ae06fb8367e551d63a6adf55b28552f1c6e7b0ea3"
+    },
+    "YM/CF/Matter/Rep.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Matter/Det.lean",
+        "YM/CF/Operator/Commute.lean",
+        "YM/Gauge/MatrixGroup.lean"
+      ],
+      "sha256": "4433138827fe428d13425c301da2ff00a125324fe80f96a44be34db337882cab"
+    },
+    "YM/CF/Matter/Wedge.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Blocks.lean"
+      ],
+      "sha256": "949a46939b3549113b141dafff4768052ba081fe303fbbfb66d8994fddb995a8"
+    },
+    "YM/CF/Operator/Basic.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+        ".lake/packages/mathlib/Mathlib/Analysis/Matrix/Order.lean",
+        ".lake/packages/mathlib/Mathlib/Tactic/Module.lean",
+        ".lake/packages/mathlib/Mathlib/Tactic/NoncommRing.lean"
+      ],
+      "sha256": "b4a0c9a3c4b5069cf17d16368846dbb24b852db23273ff8a32a74b44fb4d4c0e"
+    },
+    "YM/CF/Operator/Blocks.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Basic.lean"
+      ],
+      "sha256": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb"
+    },
+    "YM/CF/Operator/Commute.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Series.lean"
+      ],
+      "sha256": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc"
+    },
+    "YM/CF/Operator/Gap.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Basic.lean"
+      ],
+      "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2"
+    },
+    "YM/CF/Operator/Series.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/SignScalar.lean",
+        "YM/CF/Operator/Spectral.lean"
+      ],
+      "sha256": "06f25891747d0a9b30de8b0bb73bb784c199347e32d870ec3ba0e4ba626f2703"
+    },
+    "YM/CF/Operator/SignScalar.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Analysis/SpecificLimits/Normed.lean",
+        ".lake/packages/mathlib/Mathlib/Tactic/Ring.lean"
+      ],
+      "sha256": "72c378d88afa48f40973e002f956a52f24049a4bf68a877434af2b906f8fc7c7"
+    },
+    "YM/CF/Operator/Spectral.lean": {
+      "imports_excl_Init": [
+        "YM/CF/Operator/Basic.lean"
+      ],
+      "sha256": "3ed81b3b42be24a6c5e92b8946f8033ac6a77e82088c469ec9adc10f681df4a9"
+    },
+    "YM/Gauge/MatrixGroup.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Analysis/Matrix/Normed.lean",
+        ".lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Trace.lean",
+        ".lake/packages/mathlib/Mathlib/LinearAlgebra/UnitaryGroup.lean",
+        ".lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Haar/Basic.lean",
+        ".lake/packages/mathlib/Mathlib/Topology/Algebra/Star/Unitary.lean"
+      ],
+      "sha256": "dfa5f7411b6482cfe2544a58677ecabf9e484b390520736ca0a18daf8dd006cb"
+    },
+    "YM/Lattice/Path.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Tactic/Abel.lean",
+        ".lake/packages/mathlib/Mathlib/Tactic/Group.lean",
+        "YM/Lattice/Site.lean"
+      ],
+      "sha256": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34"
+    },
+    "YM/Lattice/Site.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Data/PNat/Basic.lean",
+        ".lake/packages/mathlib/Mathlib/Data/ZMod/ValMinAbs.lean",
+        "YM/Space/Index.lean"
+      ],
+      "sha256": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259"
+    },
+    "YM/Space/Index.lean": {
+      "imports_excl_Init": [
+        ".lake/packages/mathlib/Mathlib/Algebra/Group/Pi/Basic.lean",
+        ".lake/packages/mathlib/Mathlib/Algebra/Group/Subgroup/Defs.lean",
+        ".lake/packages/mathlib/Mathlib/Data/Fintype/Perm.lean",
+        ".lake/packages/mathlib/Mathlib/Data/Fintype/Pi.lean",
+        ".lake/packages/mathlib/Mathlib/Data/Fintype/Prod.lean"
+      ],
+      "sha256": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3"
+    }
+  },
+  "roots": [
+    "YM/CF/Fock/Laplace.lean",
+    "YM/CF/Lattice/Overlap.lean",
+    "YM/CF/Matter/Pair.lean"
+  ]
+}

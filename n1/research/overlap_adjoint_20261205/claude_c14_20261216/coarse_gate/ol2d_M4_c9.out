@@ -1,0 +1,6 @@
+M=4 c=9 N=36 free: x||Y0||=4.34558 s||Kbo0||=4.34558 ||R0||=0.13846 smin(A0)=0.22426 smin(Abar0)=0.22426
+sample 0: xdY=47.4733 sdK=31.0799 sdR=38.3038 dA=10.3692 dAmAb=9.0393 rms_phi=1.1309 gap|Hbar|=0.992
+sample 1: xdY=24.5342 sdK=16.8651 sdR=23.0569 dA=5.9428 dAmAb=4.9146 rms_phi=0.9964 gap|Hbar|=0.996
+sample 2: xdY=33.8328 sdK=33.5338 sdR=38.9270 dA=7.6615 dAmAb=7.7184 rms_phi=1.0233 gap|Hbar|=0.999
+mean: xdY=35.2801 sdK=27.1596 sdR=33.4292 dA=7.9912 dAmAb=7.2241 rms_phi=1.0502
+[time 42.1 s]

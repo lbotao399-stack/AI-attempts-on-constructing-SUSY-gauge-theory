@@ -1,0 +1,11 @@
+2026-12-30; isolated remote CPU nice 15.
+Lean 4.32.0 x86_64 compiler commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o LocalAverage.olean LocalAverage.lean; EXIT=0
+Source SHA256 01ed230f6b3acf1ea69f4d99adebd260896dfb71bf5f5f768e638bf1e1a7696e
+Olean SHA256 4a2be3751ecea2f88e30ccd3a95f7cac09e3257ab8c3d8fce6e348f983c8ff40
+Mathlib/MeasureTheory/Integral/Average.olean SHA256 6830927d288c1e021e19dd07deea5665afea5ff825c61dbd077ac77be6963daf
+Mathlib/Topology/MetricSpace/Pseudo/Defs.olean SHA256 fb21fbb040783f3ed52ccfc0095af890299407d62e4b8ca9e6448c889b08a955
+'DotD12Average.localLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Average.localLaw_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Average.probability_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Average.local_average_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

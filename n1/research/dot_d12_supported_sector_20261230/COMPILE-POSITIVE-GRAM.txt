@@ -1,0 +1,12 @@
+2026-12-30; authorized isolated remote CPU, nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o PositiveGram.olean PositiveGram.lean; EXIT=0.
+Source SHA256 3c2b231379b291923a698981b597c1fe8214737bf4e599913a26d14ba64cf72a
+Output olean SHA256 8145d76482c57256ea521c080fe3abb88b3158d08d77f7d701bb6ea080378c3e
+Imported BoundedMultiplier.olean SHA256 efd7e2d645c6748957d1820728d6b610d82049033a91dc120b74ab33abbeeb26
+'DotD12Gram.gram_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Gram.root_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Gram.root_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Gram.root_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Gram.root_gram_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Gram.extension_from_compressed_grams' depends on axioms: [propext, Classical.choice, Quot.sound]

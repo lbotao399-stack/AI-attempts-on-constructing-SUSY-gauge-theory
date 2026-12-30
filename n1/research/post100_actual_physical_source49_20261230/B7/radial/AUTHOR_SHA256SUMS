@@ -1,0 +1,8 @@
+e285c21f9ddc7ebfad43fd5848906946c4198c7f48ffbccf6707bca69ba80bcc  ./LatticeGap/FilledClosedSmoothJetCoordinates.lean
+5a5990eab2df6d25ee926eed426eae4310e9aedb95166e5de0eee2d9730f58dc  ./LatticeGap/FilledRadialTwoStepSmoothRead.lean
+944552d6b4b67d8c15b33ea2e10865d074509d0dc3110b55aa75099104c5df80  ./PEER.md
+f1dbcb4491c572e02221f4a04e3998dcc3546a4afb8da2ecc8fbb4ba1ef26f3a  ./SCOPE.md
+b16e76dfdd596c35a0a8d314454037d2ae08d58b49e0df56a976d26812a23db2  ./U04-actual-fixed-weight-five-radial-stencil-cross-block-vanishing-and-closed-jet-coordinates-dec30.md
+d0ca1f4e8096885de179bec60da34a9329c5cfb59e786637bb6982603c0646aa  ./U04-actual-weight-three-through-five-centered-raw-stencil-source-norm-binding-dec30.md
+585be9c2a32cb0671a6ef0a306cfc9d560c53c41b20e9ed73df011eafe331339  ./logs/closed-smooth-jet-final.log
+e9f083fdbfba91662cbeeca2046335acf6a308cb04c523bad25a74f287561ad0  ./logs/radial-two-step-smooth.log

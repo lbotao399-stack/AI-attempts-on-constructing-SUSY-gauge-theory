@@ -1,0 +1,15 @@
+# Actual local smooth-core suppression tolerates a small fixed fraction of rough faces
+
+Adjacent addendum to NP23542c3fb65ce3c73d5c1f6a8dd30a887e5797a97acad2e55f14f06a90fa9fb4. Same physical pressure, not another topology claim.
+
+Fix 0<alpha<3/5, choose k with max(1,2alpha)<k<3(1−alpha), and fix epsilon>0 sufficiently small. In the same enlarged cube C_R^+, R comparable a^{-(1−alpha)}, let E_epsilon be the event that all except at most epsilon V_R of its unoriented fundamental plaquettes have chord ≤delta=C R^-2. Here count epsilon V_R, not epsilon times the face count. The exceptional plaquettes are allowed arbitrary values in the original admitted support.
+
+For a fixed prescribed set S of at most epsilon V_R exceptions, condition on all original links outside the interior cube plus every internal link incident to at least one face in S. There are at most 4|S| additionally conditioned internal links. Now only the remaining actual internal links are integrated. On this event every plaquette incident to one of those variable links lies in C_R^+ and satisfies the weak cap, exactly as in the buffered all-good proof. Hence an eta product perturbation of the remaining links preserves global admission and yields the same Wilson/collar density loss ≤C(1+beta eta²)V_R; all fixed exceptional plaquettes are exactly unchanged. The same true overlap endpoint localization and enlarged cube rank estimate ≤12V_R(1+o) hold, with no dependence on the exceptional pattern or exterior. The volume of the eta box is at least c_eta^(E_R), since the number of variable links is no larger than E_R.
+
+Use the identical triangular axial-tree ordering of §1 in23542. Expose variable tree edges unconstrained, leave all already conditioned edges fixed. Each variable non-tree edge's assigned (i,j) face is good: it is incident to this edge, which by construction touches no face of S. All other edges of that assigned face are either conditioned or earlier in the same original ordering. Therefore the product Haar upper bound is (C1 delta³)^q, where
+ q≥E_R−(V_R−1)−4|S| ≥(3−4epsilon−o(1))V_R.
+No new independence of the physical event and no division by a conditional probability of S is used. The event is merely all prescribed non-S faces weak; the S faces may or may not actually be rough.
+
+The previous sup-density over conditional normalizer bound therefore yields
+ Pr_m(E_S)≤exp[-{6(1−alpha)(3−4epsilon)−6k−C eta²−o(1)}V_R log(1/a)].
+Choose epsilon strictly small enough that (1−alpha)(3−4epsilon)>k, then eta small. Uniformly in S and exterior the exponent has fixed strictly positive margin. Union over all subsets S of the actual C_R^+ face set costs at most 2^(6V_R(1+o(1))), negligible versus V_R log(1/a). The exact actual common scalar transfer p_m≥m²p_* and log Z_m/Z0≤P_N m²a^-4+O(1) from23542 is unchanged. Thus Pi(E_epsilon)≤exp(-c V_R log(1/a)), also after union over all cube positions. This is genuine robustness to a small density of arbitrary admitted rough faces, but still a mostly tiny-cap event on an actual local cube. No argument that typical charged zero-space localization supplies this hypothesis. No grade. Signed /root/np_twist.

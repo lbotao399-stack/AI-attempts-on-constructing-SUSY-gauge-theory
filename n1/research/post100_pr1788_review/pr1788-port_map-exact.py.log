@@ -1,0 +1,31 @@
+{
+  "sympy": "1.14.0",
+  "representation": {
+    "bilinear_rank": 3,
+    "oriented_intertwiner_det": 1,
+    "generic_polynomial_tests": true,
+    "frozen_City_zCore_trace_in_units_of_pi": "-6/5",
+    "new_City_zCore_trace_in_units_of_pi": "0"
+  },
+  "toron": {
+    "common_even_side": 2,
+    "four_axis_sign_changes": 16,
+    "kernel_dimension": 8,
+    "vacuum_mass_order_at_this_field": 4,
+    "neutral_squared_singular_value": "3*sqrt(13)/26 + 1/2"
+  },
+  "bank": {
+    "points": 8,
+    "actual": 65536,
+    "claimed": 100000000,
+    "uniform": 2,
+    "residual_fibers": 32768
+  },
+  "prices": {
+    "BProof_zero_bias": "(2-c)/c",
+    "BPress_zero_pay": "1/c",
+    "grouped_uniform_tag_residual": "(1-c)/c",
+    "recombination": "exact"
+  }
+}
+EXIT 0

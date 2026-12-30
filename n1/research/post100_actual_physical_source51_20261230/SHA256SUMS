@@ -1,0 +1,16 @@
+ce592968ef6f754989b871e63c9be6a1f815b2e1c406246dfe2eae062b745f1c  ./B7/AUTHOR_SHA256SUMS
+74ffb701af7c15e5882a98e9aeda7f8d6b785366a2196071f4d2c574491a2318  ./B7/PEER.md
+9802be5cd2254e21caf6c24bc5beab3f72ef873da912902bbb03367d836378c1  ./B7/SCOPE.md
+c494371019d58e24ac1fd398de98f6b0aae30b53a0864d30c60ebc48626554ae  ./B7/U03-U04-actual-all-depth-generated-marked-forced-hierarchy-two-support-and-current-owner-source-dec30.md
+da65e8d4205b9cc1540059ecaf5bc5ab0a03bf664dd5dc278df23e435edc20d6  ./D01/U10-actual-weak-cubical-annulus-shell-flattening-index-free-subcritical-force-source-dec30.md
+5c0ee7de30abb143ca3176c966860a66a5fe7bbac46edc360855f2960ceef32a  ./README.md
+7054440d150a5bba24c2465c0a7632b56dcd34dcbf8d9c6c51b442bb6d6a9b42  ./U10/AUTHOR_SHA256SUMS
+29f0e4e7838eb64217dacd1d6663732ba7554c8049abf6ff204d7149903bc817  ./U10/PEER_RECEIPT.md
+6db6322bcc9f1d57e52ab85612ec65ce3daf29c97348b0d99d99cece66d919b7  ./U10/u10-exact-paired-GW-adaptive-low-leverage-obstruction-to-fixed-site-and-two-source-bounds-dec30.md
+6c788347969000429e912ad3764a0e20e573c5e16b3e4fe9271360d9434057b0  ./U13/U12-actual-finite-native-predictor-tag-and-raw-gauge-far-Ward-separable-extension-dec30.md
+3fc34e5442747bf04c94f6e3e79354cf39343f0c1fd27d2cbebc2031a698fac5  ./U13/U12-actual-fixed-finite-raw-native-gauge-history-far-Ward-mixed-Borel-separable-source-dec30.md
+db05da50a38bdb291ad12c9046cec5d39c21bdb48a33b19182fbd6c46c3fc259  ./U13/U12-actual-positive-reference-contact-transport-full-vector-fixed-observation-dec30.md
+c23e8161ebb683182242a18db2670866e7f5efdaaf683eb9d308b5d538779213  ./checks/paired-gw-countermodel.log
+d219d8449908b98616fbd0651933f26da3cb4e9269c64602e67d13d60b00d0a8  ./checks/shell-path.log
+bb11e4c18fa14039640f232c2f6076988fd97ceb6a04fca1d53dc33ddc0585b0  ./checks/source51-paired-gw-countermodel-check.py
+3e355b26b2051f80d8cd0bf4f1c8fd6406e61e90fd8769948d1269370289d611  ./checks/source51-shell-path-check.py

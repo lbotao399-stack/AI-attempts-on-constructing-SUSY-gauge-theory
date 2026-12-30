@@ -1,0 +1,12 @@
+2026-12-30; isolated remote CPU, nice 15; Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o SupportedCore.olean SupportedCore.lean
+Exit: 0
+Source SHA256 26db3b256ff6ea88fe8df653286e4143b20270e74920dc4ecf3aa88f40c1c2ca
+Olean SHA256 1d41f955717361f1fca75bc7e5b56b364157be24d1da7d059928b16142b40239
+Mathlib MeasureTheory/Measure/Support.olean 29c10b3010ca990f1ca66e7d1fee1028e836a4f2c00b8698ae8915ed9b66f9c0
+Mathlib MeasureTheory/Measure/Typeclasses/Probability.olean a53bc43a75b5894d7fba339863d94af7c9203426a7656df0a42d368e153941a3
+Mathlib Topology/Order/Compact.olean 6d89fd9e1899d9f34f679db60ad635a068b15ddf5ff5a573df053287b0fe3213
+'DotD12.supported_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12.simultaneous_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12.core_local_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Selection.lex_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

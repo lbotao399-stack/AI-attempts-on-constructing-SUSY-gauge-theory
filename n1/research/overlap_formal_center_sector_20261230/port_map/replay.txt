@@ -1,0 +1,160 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+lean -DwarningAsError=true -o OBJECTS/SectorClient.olean SectorClient.lean
+'Port1655.products_sign' depends on axioms: [Quot.sound]
+'Port1655.symSquare_client' depends on axioms: [Quot.sound]
+'Port1655.phase_fixed' depends on axioms: [propext, Quot.sound]
+'Port1655.no_injection' depends on axioms: [propext, Quot.sound]
+'Port1655.no_clearing' depends on axioms: [propext, Quot.sound]
+'Port1655.same_rows' does not depend on any axioms
+'Port1655.neutral_cost' does not depend on any axioms
+'Port1655.no_strict_window' does not depend on any axioms
+'Port1655.reassemble' depends on axioms: [propext, Quot.sound]
+'Port1655.recover' depends on axioms: [propext, Quot.sound]
+'Port1655.uniform_iff' depends on axioms: [propext, Quot.sound]
+'Port1655.tags_distinct' depends on axioms: [propext]
+'Port1655.bankC_obstruction' depends on axioms: [propext]
+'Port1655.regroup' depends on axioms: [propext]
+'Port1655.price_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.no_discount' depends on axioms: [propext, Quot.sound]
+PASS SectorClient 16 axiom reports
+lean -DwarningAsError=true -o OBJECTS/Bank.olean Bank.lean
+'Port1655.size' depends on axioms: [propext, Quot.sound]
+'Port1655.untouched' depends on axioms: [propext, Quot.sound]
+'Port1655.complete' depends on axioms: [propext, Quot.sound]
+'Port1655.exhaustive' depends on axioms: [propext, Quot.sound]
+'Port1655.unique' depends on axioms: [propext, Quot.sound]
+'Port1655.in_indices' depends on axioms: [propext]
+'Port1655.unique_indices' depends on axioms: [propext, Quot.sound]
+'Port1655.bank_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bank 8 axiom reports
+lean -DwarningAsError=true -o OBJECTS/Orbit.olean Orbit.lean
+'Port1655.two_seats' depends on axioms: [propext]
+'Port1655.two_orbits' depends on axioms: [propext]
+'Port1655.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.scalar_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Orbit 4 axiom reports
+Python 3.12.14
+{
+  "sympy": "1.14.0",
+  "representation": {
+    "bilinear_rank": 3,
+    "oriented_intertwiner_det": 1,
+    "generic_polynomial_tests": true,
+    "frozen_City_zCore_trace_in_units_of_pi": "-6/5",
+    "new_City_zCore_trace_in_units_of_pi": "0"
+  },
+  "toron": {
+    "common_even_side": 2,
+    "four_axis_sign_changes": 16,
+    "kernel_dimension": 8,
+    "vacuum_mass_order_at_this_field": 4,
+    "neutral_squared_singular_value": "3*sqrt(13)/26 + 1/2"
+  },
+  "bank": {
+    "points": 8,
+    "actual": 65536,
+    "claimed": 100000000,
+    "uniform": 2,
+    "residual_fibers": 32768
+  },
+  "prices": {
+    "BProof_zero_bias": "(2-c)/c",
+    "BPress_zero_pay": "1/c",
+    "grouped_uniform_tag_residual": "(1-c)/c",
+    "recombination": "exact"
+  }
+}
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+lean -DwarningAsError=true -o OBJECTS/SectorClient.olean SectorClient.lean
+'Port1655.products_sign' depends on axioms: [Quot.sound]
+'Port1655.symSquare_client' depends on axioms: [Quot.sound]
+'Port1655.phase_fixed' depends on axioms: [propext, Quot.sound]
+'Port1655.no_injection' depends on axioms: [propext, Quot.sound]
+'Port1655.no_clearing' depends on axioms: [propext, Quot.sound]
+'Port1655.same_rows' does not depend on any axioms
+'Port1655.neutral_cost' does not depend on any axioms
+'Port1655.no_strict_window' does not depend on any axioms
+'Port1655.reassemble' depends on axioms: [propext, Quot.sound]
+'Port1655.recover' depends on axioms: [propext, Quot.sound]
+'Port1655.uniform_iff' depends on axioms: [propext, Quot.sound]
+'Port1655.tags_distinct' depends on axioms: [propext]
+'Port1655.bankC_obstruction' depends on axioms: [propext]
+'Port1655.regroup' depends on axioms: [propext]
+'Port1655.price_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.no_discount' depends on axioms: [propext, Quot.sound]
+PASS SectorClient 16 axiom reports
+lean -DwarningAsError=true -o OBJECTS/Bank.olean Bank.lean
+'Port1655.size' depends on axioms: [propext, Quot.sound]
+'Port1655.untouched' depends on axioms: [propext, Quot.sound]
+'Port1655.complete' depends on axioms: [propext, Quot.sound]
+'Port1655.exhaustive' depends on axioms: [propext, Quot.sound]
+'Port1655.unique' depends on axioms: [propext, Quot.sound]
+'Port1655.in_indices' depends on axioms: [propext]
+'Port1655.unique_indices' depends on axioms: [propext, Quot.sound]
+'Port1655.bank_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bank 8 axiom reports
+lean -DwarningAsError=true -o OBJECTS/Orbit.olean Orbit.lean
+'Port1655.two_seats' depends on axioms: [propext]
+'Port1655.two_orbits' depends on axioms: [propext]
+'Port1655.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.scalar_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Orbit 4 axiom reports
+PASS source pin checks 91 selected donor/port paths
+package check manifest and local checkouts
+{"delta": {"count": 16548, "path_sha256": "f9963ba20f2dda9c4addfc29adc61f4b5296aa73cc7a221f65936ef0249e18d2"}, "donor": {"count": 16544, "path_sha256": "0fd519f6e49f359c9318ea77d8623f5746cbcde8256c233bff8fb6c0fb99326e"}, "frozen": {"count": 16547, "path_sha256": "7c08bd458c2278e04f87362be9f33f30723707fa502d9037bbb5d81297ad8278"}}
+lexical import closure {"YM.CF.BPress.Lilac.Reveal": {"direct_external_names": 212, "external_non_mathlib": [], "local_including_self": 5988, "umbrella_mathlib": true}, "YM.CF.BPress.Lute.Music": {"direct_external_names": 160, "external_non_mathlib": [], "loads_fifth": false, "loads_pebbles": false, "local_including_self": 1487, "tile_namespace_candidates": [], "umbrella_mathlib": false}, "YM.CF.BPress.Manna.Leaves": {"direct_external_names": 212, "external_non_mathlib": [], "local_including_self": 6004, "umbrella_mathlib": true}, "YM.CF.BPress.SheetSum": {"direct_external_names": 167, "external_non_mathlib": [], "local_including_self": 1736, "umbrella_mathlib": false}, "YM.CF.BProof.Bias.Leather": {"direct_external_names": 187, "external_non_mathlib": [], "local_including_self": 2211, "umbrella_mathlib": false}, "YM.CF.Matter.Mass": {"direct_external_names": 12, "external_non_mathlib": [], "local_including_self": 13, "umbrella_mathlib": false}, "YM.CF.Prism.Gale": {"direct_external_names": 180, "external_non_mathlib": [], "local_including_self": 2989, "umbrella_mathlib": true}, "YM.CF.Sods.Knot": {"direct_external_names": 158, "external_non_mathlib": [], "local_including_self": 1427, "umbrella_mathlib": false}}
+delta in selected paths ['YM/CF/Sods/City.lean', 'YM/CF/Kea/Cool.lean', 'YM/CF/Toron/Holonomy.lean', 'YM/CF/Scree/Neutral.lean', 'YM/CF/BPress/SheetSum.lean']
+PASS published schema validation in memory, 43 -> 44 tasks
+PASS 12 pinned source blobs and git apply --check
+PASS coordination unchanged, no render or scientific certification
+base sha256 9dc1758185dd6bd86ae7b4ee915fa2b754eff5fa3da658a48c739f8b9a816544
+candidate sha256 c17a34c16efa235620c33a9ae2af64815f6aa46ebc7cda977edcbb9ce1375ef6
+proposal.json sha256 6c48fccbc61f2e480a6d126597273064bc56d5ade7db718bddb626bdbe51dcc3
+proposal.patch sha256 ae3fb218f49eb3383cc190a58efc8dd2e43a33bdcb7d62638de6f32e1971adf3
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+mode declaration slice
+PinCore.lean.in frozen
+'Port1655.PinnedCore.charge_obstruction' does not depend on any axioms
+'Port1655.PinnedCore.power_collapse' does not depend on any axioms
+'Port1655.PinnedCore.hat_obstruction' depends on axioms: [propext, Quot.sound]
+'Port1655.PinnedCore.bank_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.PinnedCore.bank_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.PinnedCore.pure_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.PinnedCore.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 7 pinned client theorems
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+mode declaration slice
+PinClient.lean.in frozen
+'Port1655.Pinned.map_center' does not depend on any axioms
+'Port1655.Pinned.charge_obstruction' depends on axioms: [propext]
+'Port1655.Pinned.zp_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.zp_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.stripe_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.toron_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bank_size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bankC_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bank_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.Pinned.pure_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.Pinned.bank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.cost_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.regroup_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.weighted_good_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 14 pinned client theorems
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+mode declaration slice
+PinClient.lean.in delta
+'Port1655.Pinned.map_center' does not depend on any axioms
+'Port1655.Pinned.charge_obstruction' depends on axioms: [propext]
+'Port1655.Pinned.zp_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.zp_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.stripe_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.toron_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bank_size_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bankC_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.bank_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.Pinned.pure_recovery' depends on axioms: [propext, Quot.sound]
+'Port1655.Pinned.bank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.cost_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.regroup_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port1655.Pinned.weighted_good_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 14 pinned client theorems

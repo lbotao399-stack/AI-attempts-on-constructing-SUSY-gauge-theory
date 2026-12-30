@@ -1,0 +1,11 @@
+q_N = P_delta(|smin(t0+delta)-smin(t0)| > g_h/2), t0 = pi/8;  c used for smin = min(N/32, 27) (slope saturates, s1_flat.out)
+  N=96     s_N=0.00919  q_N=0.0000   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.0000)
+  N=288    s_N=0.01729  q_N=0.0000   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.0000)
+  N=864    s_N=0.03030  q_N=0.0004   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.0004)
+  N=2592   s_N=0.05261  q_N=0.0426   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.0424)
+  N=7776   s_N=0.09119  q_N=0.2420   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.2416)
+  N=23328  s_N=0.15797  q_N=0.4981   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.4991)
+  N=69984  s_N=0.27364  q_N=0.6924   (linear-slope value 2Phi(-g_h/2/(slope s_N)) = 0.6964)
+sigma_N -> infinity (theta_P uniform, independent of A):  T_inf >= inf_S (1/pi) int_0^pi f(t) 1{|smin(t)-S| > g_h/2} dt
+  c=27: (1/pi) int f = 0.58333 (7/12 = 0.58333);  T_inf >= 0.44722  (vs 1/4 >= p/4)
+  c=81: (1/pi) int f = 0.58333 (7/12 = 0.58333);  T_inf >= 0.44389  (vs 1/4 >= p/4)

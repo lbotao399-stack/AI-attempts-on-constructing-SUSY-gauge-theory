@@ -1,0 +1,3 @@
+## fb2d N=16 n=2 L=2 r=0.05 delta=0.0 seed=1 S=5 x0=7; box links M=4; adjoint plaquette angle 4 pi n/N^2 = 0.0982
+z=0: min|H|=0.9505; log f=-295.2221; lowest singular values of D: 1.35e-16 8.19e-16 1.17e-15 1.45e-15 2.16e-15 2.22e-15 2.76e-15 2.85e-15 9.80e-02 9.80e-02 9.80e-02 9.80e-02 2.20e-01 2.20e-01 2.20e-01 2.20e-01  [t=1.6s]
+S=5: min|H| over samples=0.9477; log f: mean -226.8059 sd 1.9710 min -229.7994 max -224.1107; log||rho||_2=0.5289 log||rho||_4=0.8928 log(max/mean)=1.2896  [t=9.2s]

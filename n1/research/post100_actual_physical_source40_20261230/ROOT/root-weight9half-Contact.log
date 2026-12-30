@@ -1,0 +1,8 @@
+'LatticeGap.FilledWeightNineHalves.unit_contact_different_color' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightNineHalves.triple_contact_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.cubic_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.fd_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.df_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0

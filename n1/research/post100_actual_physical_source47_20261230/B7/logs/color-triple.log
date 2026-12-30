@@ -1,0 +1,2 @@
+'LatticeGap.FilledAdjointOrientation.triple_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledAdjointOrientation.triple_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

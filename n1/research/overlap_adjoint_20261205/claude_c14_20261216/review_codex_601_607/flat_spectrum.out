@@ -1,0 +1,7 @@
+c=3 N=96 x=0.500000 n_c/4=3145728 (distinct values 3145728)
+sigma_min(A_free) = 0.032734   #601 bound (b+1)/(65b-1) = 0.020619   1/97=0.010309
+(5b) ceiling p g_h^2/16 < 1/(16*97^2) = 6.6426e-06
+theta=[0, 0.001, 0, 0]: sigma_min(A(U))=0.032734 sigma_min(A_flat(H))=0.032734 Mirsky 4*sum(sorted diff^2)=1.2501e-04  ratio to ceiling=18.82
+theta=[0, 0.01, 0, 0]: sigma_min(A(U))=0.032734 sigma_min(A_flat(H))=0.032734 Mirsky 4*sum(sorted diff^2)=5.7941e-03  ratio to ceiling=872.26
+theta=[0, 0.1, 0, 0]: sigma_min(A(U))=0.032734 sigma_min(A_flat(H))=0.032734 Mirsky 4*sum(sorted diff^2)=2.0617e-01  ratio to ceiling=31038.26
+theta=[0.39269908169872414, 0.1, 0, 0]: sigma_min(A(U))=0.024636 sigma_min(A_flat(H))=0.024547 Mirsky 4*sum(sorted diff^2)=4.7149e-02  ratio to ceiling=7098.03

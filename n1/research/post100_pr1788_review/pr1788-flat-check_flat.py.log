@@ -1,0 +1,42 @@
+{
+  "classes": {
+    "cuts_12_13_14_23_24_34": [
+      "001011",
+      "010101",
+      "011110",
+      "100110",
+      "101101",
+      "110011",
+      "111000"
+    ],
+    "period_labels_by_flat_Q8_nullities": {
+      "[0, 8]": 1,
+      "[0]": 28,
+      "[4]": 7,
+      "[]": 28
+    },
+    "signed_lifts": 4096
+  },
+  "quadratic": {
+    "adjoint_rotation_per_g": "1/1048576",
+    "corrected_faces": 16320,
+    "gap_per_inverse_side": "1/422212465065984",
+    "ordered_splits": 10,
+    "site_sign_patterns": 626,
+    "tested_sides": [
+      2,
+      4
+    ]
+  },
+  "representation": {
+    "intertwiner_det": "1",
+    "pf_C_spin": -1
+  },
+  "spectrum": {
+    "all_one_color_Wilson_blocks": 16,
+    "side": 2,
+    "states": 1024,
+    "zero_states": 4
+  }
+}
+EXIT 0

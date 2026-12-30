@@ -1,0 +1,8 @@
+
+per sample: s = sd of iid phi(x_1);  b=phi(0) (base point = root), m=mean(phi)
+n1=||A-A_flat(t0+b)||  n2=||A-A_flat(t0+m)||  n3=|smin(A)-smin(A_flat(t0+b))|  n4=|smin(A)-smin(A_flat(t0+m))|  (block K0 lowest, K2=K3=0)
+c=9 t0=0.3927 s=0.01 b-m=-0.0077: n1=3.428e-04 n2=2.894e-04 n3=1.339e-04 n4=2.699e-08 smin(A)=2.04545e-02
+c=9 t0=0.3927 s=0.05 b-m=+0.0064: n1=2.352e-03 n2=2.350e-03 n3=1.097e-04 n4=8.097e-07 smin(A)=2.04524e-02
+c=9 t0=0.3927 s=0.10 b-m=-0.0621: n1=3.742e-03 n2=3.280e-03 n3=1.080e-03 n4=8.520e-07 smin(A)=2.05110e-02
+c=9 t0=0.3927 s=0.30 b-m=+0.3076: n1=1.328e-02 n2=1.135e-02 n3=5.336e-03 n4=8.028e-06 smin(A)=2.02631e-02
+time 102.5 s

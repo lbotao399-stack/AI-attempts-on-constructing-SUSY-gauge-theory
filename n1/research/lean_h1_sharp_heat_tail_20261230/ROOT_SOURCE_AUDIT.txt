@@ -1,0 +1,4 @@
+source closure 2178, declarations 75, kernel client f5fa8e08fc24ac1c87ab9e0403eab86af16de28c6003455fd962c58113cb50be
+source closure 2204, declarations 130, kernel client 8df15930bf9ecf25254407c0fac66482c24bf41c836d073a894c8dedfb07a532
+combined closure 2221, 38 new declarations, kernel client 2923a86efea5c5dc8b191d310514eab4d7069ed57c033301f707aa4dcdd20f79
+Root ran canonical --sources-only at immutable inputs: PASS. D01 independent mathematical review of all late time quantifiers, exact measure class, inherited spectral realization, and decay. Author full strict 2221 project modules and 10 statement recompiles; root source-only, no claim of an independent full Lean rebuild. Conditional supplied sector/spectrum, no actual local rate or score.

@@ -1,0 +1,7 @@
+2026-12-30; authorized isolated remote CPU nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CountableCore.olean CountableCore.lean; EXIT=0.
+Source SHA256 98cd549e594f5e593a31a102bde3ce901b93a0e6d5542aa601eeb8c14d900288
+Olean SHA256 3786aba0b369b0b45e6fd67ea2bd96b3c073a4d61b81f510edd843066f616314
+Mathlib/MeasureTheory/Measure/Support.olean SHA256 29c10b3010ca990f1ca66e7d1fee1028e836a4f2c00b8698ae8915ed9b66f9c0
+'DotD12Common.countable_compact_core' depends on axioms: [propext, Classical.choice, Quot.sound]

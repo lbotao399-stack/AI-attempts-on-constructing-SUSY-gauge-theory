@@ -1,0 +1,6 @@
+logb=69.50 l=3^23 tau=7.614e-05 fine chord^2 (V_1(dp)=0.5, tau_G^2=6): b=1.966e-30 L=100.1  C_max(tau^2 c rho)=3.174e+26  C_max(c rho)=1.840e+18  l^2=8.86e+21 l^4=7.86e+43
+logb=69.50 l=3^23 tau=7.614e-05 box-gauge a^2 (v=9.48/lam, box_gauge): b=6.214e-30 L=101.3  C_max(tau^2 c rho)=9.930e+25  C_max(c rho)=5.757e+17  l^2=8.86e+21 l^4=7.86e+43
+logb=79.00 l=3^26 tau=1.779e-05 fine chord^2 (V_1(dp)=0.5, tau_G^2=6): b=1.472e-34 L=112.7  C_max(tau^2 c rho)=3.769e+30  C_max(c rho)=1.192e+21  l^2=6.46e+24 l^4=4.17e+49
+logb=79.00 l=3^26 tau=1.779e-05 box-gauge a^2 (v=9.48/lam, box_gauge): b=4.651e-34 L=113.8  C_max(tau^2 c rho)=1.181e+30  C_max(c rho)=3.735e+20  l^2=6.46e+24 l^4=4.17e+49
+logb=90.25 l=3^30 tau=5.196e-06 fine chord^2 (V_1(dp)=0.5, tau_G^2=6): b=1.914e-39 L=126.5  C_max(tau^2 c rho)=2.581e+35  C_max(c rho)=6.968e+24  l^2=4.24e+28 l^4=1.80e+57
+logb=90.25 l=3^30 tau=5.196e-06 box-gauge a^2 (v=9.48/lam, box_gauge): b=6.050e-39 L=127.6  C_max(tau^2 c rho)=8.094e+34  C_max(c rho)=2.185e+24  l^2=4.24e+28 l^4=1.80e+57

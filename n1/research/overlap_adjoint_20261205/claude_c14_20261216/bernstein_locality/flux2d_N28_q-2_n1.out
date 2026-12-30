@@ -1,0 +1,2 @@
+## flux.py 2d N=28 q=-2 n=1: plaquette angle (charge 1) min/max 0.008014/0.008014 = 2 pi n/N^2 = 0.008014; SU(2) chord 2 sin(|F|/2) = 0.008014 (admitted iff < 1/120 = 0.008333)
+min|H| = 0.99197; index n_+ - n_- = -tr sign(H)/2 = +2; dim ker D = 2 (v<1e-11); chiralities of kernel: [1, 1]; next v = [0.00801367 0.00801367]  [t=2.0s]

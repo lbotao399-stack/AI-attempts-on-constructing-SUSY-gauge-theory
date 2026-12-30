@@ -1,0 +1,11 @@
+2026-12-30; authorized isolated remote CPU, nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CentralLaw.olean CentralLaw.lean; EXIT=0.
+Source SHA256 4a220e39fa46a8d46d56a60b9fa37aeb587a203097b286212f72a32796489ee9
+Output olean SHA256 3c868105184efb13a19d879de91217f8bc64f5e1030b6429d828d26a9e25586d
+Imported SectorAssembly.olean SHA256 e499eb684d64ddcf6af7df67460f6925265cda712ed655d38066b7354372523f
+Only unused section variable linter warnings.
+'DotD12CentralLaw.central_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralLaw.pushforward_central_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralLaw.original_word_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralLaw.selected_original_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

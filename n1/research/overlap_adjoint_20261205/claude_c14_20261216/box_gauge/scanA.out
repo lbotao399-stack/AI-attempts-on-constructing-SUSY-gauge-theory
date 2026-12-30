@@ -1,0 +1,18 @@
+L= 1: #classes 1; max_e v = 0.069790 at e0=0 x=(0, 0, 0) (v/G0 = 0.4505; bounds <u,L1^-1 u> = 0.100260, (L1^-1)_ee = 0.234375; max|d^T u| = 4.4e-16)
+       mean_e v = 0.069790 (/G0 = 0.4505);  central link v = 0.069790 (/G0 = 0.4505), e0=0 x=(0, 0, 0);  max_e (L1^-1)_ee over classes = 0.234375;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.06979), 0, (0, 0, 0))]
+L= 2: #classes 4; max_e v = 0.095080 at e0=0 x=(1, 1, 1) (v/G0 = 0.6137; bounds <u,L1^-1 u> = 0.096357, (L1^-1)_ee = 0.154586; max|d^T u| = 2.0e-15)
+       mean_e v = 0.088430 (/G0 = 0.5708);  central link v = 0.095080 (/G0 = 0.6137), e0=0 x=(1, 1, 1);  max_e (L1^-1)_ee over classes = 0.246914;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.09508), 0, (1, 1, 1)), (np.float64(0.0921), 0, (0, 1, 1)), (np.float64(0.08862), 0, (0, 0, 1)), (np.float64(0.08457), 0, (0, 0, 0))]
+L= 3: #classes 8; max_e v = 0.106471 at e0=1 x=(1, 1, 1) (v/G0 = 0.6872; bounds <u,L1^-1 u> = 0.108219, (L1^-1)_ee = 0.160099; max|d^T u| = 4.6e-15)
+       mean_e v = 0.096568 (/G0 = 0.6233);  central link v = 0.106471 (/G0 = 0.6872), e0=1 x=(1, 1, 1);  max_e (L1^-1)_ee over classes = 0.271547;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.10647), 1, (1, 1, 1)), (np.float64(0.10426), 1, (0, 1, 1)), (np.float64(0.10157), 1, (0, 0, 1)), (np.float64(0.0992), 0, (1, 1, 1)), (np.float64(0.09837), 1, (0, 0, 0))]
+L= 4: #classes 20; max_e v = 0.110506 at e0=1 x=(2, 2, 2) (v/G0 = 0.7132; bounds <u,L1^-1 u> = 0.110712, (L1^-1)_ee = 0.155548; max|d^T u| = 1.0e-15)
+       mean_e v = 0.101060 (/G0 = 0.6523);  central link v = 0.110506 (/G0 = 0.7132), e0=1 x=(2, 2, 2);  max_e (L1^-1)_ee over classes = 0.276143;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.11051), 1, (2, 2, 2)), (np.float64(0.10997), 1, (1, 2, 2)), (np.float64(0.10938), 1, (1, 1, 2)), (np.float64(0.10874), 1, (1, 1, 1)), (np.float64(0.1079), 1, (0, 2, 2))]
+L= 5: #classes 30; max_e v = 0.112458 at e0=2 x=(2, 2, 2) (v/G0 = 0.7258; bounds <u,L1^-1 u> = 0.112745, (L1^-1)_ee = 0.156142; max|d^T u| = 1.6e-15)
+       mean_e v = 0.103896 (/G0 = 0.6706);  central link v = 0.112458 (/G0 = 0.7258), e0=2 x=(2, 2, 2);  max_e (L1^-1)_ee over classes = 0.281793;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.11246), 2, (2, 2, 2)), (np.float64(0.11191), 2, (1, 2, 2)), (np.float64(0.11165), 1, (2, 2, 2)), (np.float64(0.1113), 2, (1, 1, 2)), (np.float64(0.11102), 1, (1, 2, 2))]
+L= 6: #classes 60; max_e v = 0.113535 at e0=2 x=(3, 3, 3) (v/G0 = 0.7328; bounds <u,L1^-1 u> = 0.113607, (L1^-1)_ee = 0.155322; max|d^T u| = 1.6e-15)
+       mean_e v = 0.105845 (/G0 = 0.6832);  central link v = 0.113535 (/G0 = 0.7328), e0=2 x=(3, 3, 3);  max_e (L1^-1)_ee over classes = 0.283568;  all v <= <u,L1^-1u> <= (L1^-1)_ee: True
+       top 5: [(np.float64(0.11353), 2, (3, 3, 3)), (np.float64(0.11342), 2, (2, 3, 3)), (np.float64(0.11331), 2, (2, 2, 3)), (np.float64(0.11318), 2, (2, 2, 2)), (np.float64(0.11292), 2, (1, 3, 3))]

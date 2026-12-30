@@ -1,0 +1,81 @@
+{
+  "check_counts.py": {
+    "mixture": [
+      {
+        "first_mean_square": "163717421/939759872",
+        "fixtures": 35,
+        "parity": 0,
+        "z": "163717421/16777216"
+      },
+      {
+        "first_mean_square": "104137/322496",
+        "fixtures": 15,
+        "parity": 1,
+        "z": "312411/16384"
+      }
+    ],
+    "shell": {
+      "cuts": 24452,
+      "spectra": 3431,
+      "surplus": 3003,
+      "ties": 1155
+    }
+  },
+  "check_depth.py": {
+    "all_first": "-8725141/15000000",
+    "alpha": "400003/600000",
+    "block": 666,
+    "cost": "600003/200000",
+    "depth": 12000,
+    "enlarged": "300001/100000",
+    "mixed": "-394009/1200000",
+    "prefixes": 12001,
+    "smooth": "-162389/7500000",
+    "terminal": "-575991/100000"
+  },
+  "check_minor.py": {
+    "magnetic_block": {
+      "coefficient": "sqrt(3)/6 + 1/3",
+      "gram": "1",
+      "nullity": 0,
+      "pseudo": "sqrt(3)/6 + 1/3",
+      "rank_P": 0
+    },
+    "paired": {
+      "aligned": {
+        "coefficient": "16/25",
+        "gram": "1",
+        "nullity": 2,
+        "pseudo": "16/25",
+        "rank_P": 2
+      },
+      "orthogonal": {
+        "coefficient": "0",
+        "gram": "0",
+        "nullity": 2,
+        "pseudo": "16/25",
+        "rank_P": 2
+      },
+      "surplus": {
+        "det": "0",
+        "nullity": 6,
+        "rank_P": 2
+      },
+      "tilted": {
+        "coefficient": "1296/15625",
+        "gram": "81/625",
+        "nullity": 2,
+        "pseudo": "16/25",
+        "rank_P": 2
+      }
+    },
+    "signed": {
+      "coefficient": "-54/5",
+      "gram": "9/25",
+      "nullity": 2,
+      "pseudo": "-30",
+      "rank_P": 2
+    },
+    "symbolic": "u^2*c^2*d^2*(a*b-x^2-y^2)"
+  }
+}

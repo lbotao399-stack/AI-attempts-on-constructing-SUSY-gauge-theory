@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [Signed transport and local variation](Transport/REVIEW.md) | Accept in its scope | [15,713 checks](Transport/check_transport.py) |
 | [Mass flux and sharp magnetic readings](Endpoints/REVIEW.md) | Accept in its scope | [29,161 checks](Endpoints/check_endpoints.py) |
-| [Pair slots and boundary spectra](Slots/REVIEW.md) | Accept in its scope | [33,644 checks](Slots/check_slots.py) |
+| [Pair slots and boundary spectra](Slots/REVIEW.md) | Accept in its scope | [33,620 checks](Slots/check_slots.py) |
 | [Coincident and separated Ward measurements](Ward/REVIEW.md) | Accept in its scope | [2,699 checks](Ward/check_ward.py) |
 | [Local insertions and contact bounds](Locals/REVIEW.md) | Accept in its scope | [79,539 checks](Locals/check_locals.py) |
 | [Charged comparison and connected expansion](Connected/REVIEW.md) | Accept in its scope | [40,594 checks](Connected/check_connected.py) |

@@ -1,0 +1,1 @@
+PASS exact signed-permutation forms: proper invariant dimension 2 (I,*), full including reversal dimension 1 (I)

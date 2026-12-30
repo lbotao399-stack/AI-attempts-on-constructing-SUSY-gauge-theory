@@ -1,0 +1,13 @@
+2026-12-30; authorized existing remote CPU, nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o GroundRestriction.olean GroundRestriction.lean; EXIT=0.
+Source SHA256 e2abb3a9c744edd032bc6f30cf5082d41cb7e9511460bdd479641e896130cc31
+Output olean SHA256 81ebbccd117a666ca18ade6dadefbb8ecb49ec3f1dcd11123d441d75940c77ef
+Imported BoxFourier.olean SHA256 ff4c421c16f468c68627af65db96d048cb5017112a38d6c9a1636fee406a8e51
+Imported CompressedAverage.olean SHA256 28fd61bd63d67b48bb2306a08cdefb955921c83b5e85877d8c00f3f504c4bd18
+'DotD12Ground.restrictWord_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Ground.restrictWord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Ground.strong_ground_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Ground.compressed_words_from_spectral_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Ground.compressed_adjoint_from_word_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Ground.ground_commutative_from_word_domain' depends on axioms: [propext, Classical.choice, Quot.sound]

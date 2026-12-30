@@ -1,0 +1,70 @@
+'Majorana1655.Expansion' does not depend on any axioms
+'Majorana1655.Laws' does not depend on any axioms
+'Majorana1655.up' does not depend on any axioms
+'Majorana1655.delta' does not depend on any axioms
+'Majorana1655.diffs' does not depend on any axioms
+'Majorana1655.up_diffs' does not depend on any axioms
+'Majorana1655.mass' does not depend on any axioms
+'Majorana1655.saturation' does not depend on any axioms
+'Majorana1655.sat_bound' depends on axioms: [propext, Quot.sound]
+'Majorana1655.mass_delta' does not depend on any axioms
+'Majorana1655.mass_transform' depends on axioms: [propext, Quot.sound]
+'Majorana1655.unitAt' does not depend on any axioms
+'Majorana1655.copies' does not depend on any axioms
+'Majorana1655.delta_zero_test' depends on axioms: [propext, Quot.sound]
+'Majorana1655.zero_test' depends on axioms: [propext, Quot.sound]
+'Majorana1655.diffs_succ' does not depend on any axioms
+'Majorana1655.first_test_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.sat_add' does not depend on any axioms
+'Majorana1655.sat_copies' does not depend on any axioms
+'Majorana1655.first_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.odd_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.weights_above' depends on axioms: [propext, Quot.sound]
+'Majorana1655.below_threshold' depends on axioms: [propext, Quot.sound]
+'Majorana1655.Choice' does not depend on any axioms
+'Majorana1655.choices' does not depend on any axioms
+'Majorana1655.signed' does not depend on any axioms
+'Majorana1655.empty' does not depend on any axioms
+'Majorana1655.combine' does not depend on any axioms
+'Majorana1655.minor' does not depend on any axioms
+'Majorana1655.ordered' does not depend on any axioms
+'Majorana1655.numerator' does not depend on any axioms
+'Majorana1655.ordered_transform' depends on axioms: [propext, Quot.sound]
+'Majorana1655.ordered_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.transported' depends on axioms: [Quot.sound]
+'Majorana1655.jPair' does not depend on any axioms
+'Majorana1655.oneMissing' does not depend on any axioms
+'Majorana1655.slot' does not depend on any axioms
+'Majorana1655.model' does not depend on any axioms
+'Majorana1655.pole_example' does not depend on any axioms
+'Majorana1655.extra_pairs' does not depend on any axioms
+'Majorana1655.lag2' does not depend on any axioms
+'Majorana1655.coeff' does not depend on any axioms
+'Majorana1655.leading' does not depend on any axioms
+'Majorana1655.coeff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.coeff_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.odd_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.pole_obstruction' does not depend on any axioms
+'Majorana1655.Axis' does not depend on any axioms
+'Majorana1655.Site' does not depend on any axioms
+'Majorana1655.Bond' does not depend on any axioms
+'Majorana1655.Fundamental' does not depend on any axioms
+'Majorana1655.Color' does not depend on any axioms
+'Majorana1655.Slot' does not depend on any axioms
+'Majorana1655.sym2' depends on axioms: [propext]
+'Majorana1655.flipLift' does not depend on any axioms
+'Majorana1655.hops' depends on axioms: [propext]
+'Majorana1655.sym2_neg' depends on axioms: [propext, Quot.sound]
+'Majorana1655.hops_same' depends on axioms: [propext, Quot.sound]
+'Majorana1655.lift_invariant' depends on axioms: [propext, Quot.sound]
+'Majorana1655.EvalLaws' does not depend on any axioms
+'Majorana1655.powers' does not depend on any axioms
+'Majorana1655.sumOver' does not depend on any axioms
+'Majorana1655.rest_size' depends on axioms: [propext, Quot.sound]
+'Majorana1655.mass_scale' does not depend on any axioms
+'Majorana1655.eval_edge' does not depend on any axioms
+'Majorana1655.eval_sum' depends on axioms: [propext]
+'Majorana1655.LaplaceInput' does not depend on any axioms
+'Majorana1655.laplace_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Majorana1655.laplace_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

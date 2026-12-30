@@ -1,0 +1,15 @@
+'LatticeGap.FilledWeightNineHalves.cubicSinglet_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.fdSinglet_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.dfSinglet_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.threeSlot_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.berezin_three_generators_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightNineHalves.threeRow_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.cubic_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.fd_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.df_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.cubicSinglet_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.fdSinglet_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightNineHalves.dfSinglet_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0

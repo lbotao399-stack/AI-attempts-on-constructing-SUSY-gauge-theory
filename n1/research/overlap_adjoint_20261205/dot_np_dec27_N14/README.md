@@ -1,0 +1,3 @@
+# Full N14 bare adjoint-overlap Pfaffian orbit archive
+
+Finite Gaussian closed fermion loop, not full interacting MOM. 329 distinct signed-permutation orbit tensors, all rows included. Final half-period raw A14=0.0013101159361725335, explicit running-subtracted S14=0.09044092004837463, free N^8G0=1236.876282318319. Root independently parsed all 329 JSON rows; maximum symmetry defect zero and ||Π(k)hat k||∞=7.953360192658465e−14, max imaginary entry 9.433069822901809e−20. Direct orbit replay error 9.48e−15 and explicit log subtraction identity error 8.67e−19 are author-reported. See included code and results; no interval certification, full interacting continuum or score change.

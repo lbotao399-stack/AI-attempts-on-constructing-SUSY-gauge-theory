@@ -1,0 +1,81 @@
+{
+  "YM.CF.Fock.Laplace": {
+    "errors": 0,
+    "exit": 0,
+    "final": "Build completed successfully (3036 jobs).",
+    "log_bytes": 139410,
+    "sha256": "055765e25d84501b4e58712e01410c889afc8354021a5bd4fd1066964acb6533",
+    "warnings": 11,
+    "ym_built": [
+      "YM.CF.Operator.SignScalar",
+      "YM.CF.Operator.Basic",
+      "YM.CF.Operator.Spectral",
+      "YM.CF.Operator.Blocks",
+      "YM.CF.Fock.Ket",
+      "YM.CF.Operator.Series",
+      "YM.CF.Operator.Commute",
+      "YM.CF.Fock.Coord",
+      "YM.CF.Fock.CAR",
+      "YM.CF.Fock.Quant",
+      "YM.CF.Fock.Grade",
+      "YM.CF.Fock.Line",
+      "YM.CF.Fock.Rows",
+      "YM.CF.Fock.Pairs",
+      "YM.CF.Fock.InjectC",
+      "YM.CF.Fock.Compressed",
+      "YM.CF.Fock.Volume",
+      "YM.CF.Fock.Laplace"
+    ]
+  },
+  "YM.CF.Lattice.Anti": {
+    "errors": 0,
+    "exit": 0,
+    "final": "Build completed successfully (3045 jobs).",
+    "log_bytes": 2076,
+    "sha256": "363dade02202d840215a5d82a93572fa06e59e560755382490514542ff5b35de",
+    "warnings": 7,
+    "ym_built": [
+      "YM.CF.Matter.Indices",
+      "YM.CF.Lattice.Symbol",
+      "YM.CF.Matter.Anomaly",
+      "YM.CF.Lattice.Linearized",
+      "YM.CF.Lattice.Anti"
+    ]
+  },
+  "YM.CF.Lattice.Slow YM.CF.Lattice.Overlap": {
+    "errors": 0,
+    "exit": 0,
+    "final": "Build completed successfully (3041 jobs).",
+    "log_bytes": 2759,
+    "sha256": "400d78f786e94e77ccb7a0d7bd18192c882c607d9abada8be707b4a7c423b14f",
+    "warnings": 8,
+    "ym_built": [
+      "YM.Space.Index",
+      "YM.CF.Matter.Wedge",
+      "YM.Gauge.MatrixGroup",
+      "YM.CF.Matter.Det",
+      "YM.Lattice.Site",
+      "YM.CF.Operator.Gap",
+      "YM.CF.Matter.Rep",
+      "YM.Lattice.Path",
+      "YM.CF.Matter.Form",
+      "YM.CF.Matter.Pair",
+      "YM.CF.Lattice.Cliff",
+      "YM.CF.Lattice.Frame",
+      "YM.CF.Lattice.Overlap",
+      "YM.CF.Lattice.Covariant",
+      "YM.CF.Lattice.Slow"
+    ]
+  },
+  "YM.CF.Matter.Mass": {
+    "errors": 0,
+    "exit": 0,
+    "final": "Build completed successfully (3036 jobs).",
+    "log_bytes": 990,
+    "sha256": "90a50a9335f33eb86625cdf7afdd1fde52a4b0c6a3c2f74e7db62bf09e0c403c",
+    "warnings": 2,
+    "ym_built": [
+      "YM.CF.Matter.Mass"
+    ]
+  }
+}

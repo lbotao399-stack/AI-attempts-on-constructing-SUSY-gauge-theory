@@ -1,0 +1,29 @@
+Python 3.12.14 SymPy 1.14.0
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 94 blobs
+907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+D11 historical input, unchanged #914/#936 blobs and donor pins match
+first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+second 74586ba7cadf0ff1af43efab241b58d87b858a72 c53bfce0866b62cc97178ebe7a6ba2a2bafb8248 8 blobs
+third 8c24cb1ead6a933d3448a19077527f4b9e2f6d6b 916eb86cb18b65685e81aa30d7b672b917ad6a6d 22 blobs
+1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+November manuscript 6ca21d98b4022263fd7f2a3de5b5913b8495ee02 693327be07b624cd7c98344da10f6c6bab533fbb 1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+lean -o <temp>/Tail.olean Tail.lean OK
+lean -o <temp>/Cover.olean Cover.lean OK
+lean -o <temp>/Connected.olean Connected.lean OK
+lean -o <temp>/Root.olean Root.lean OK
+lean -o <temp>/Ownership.olean Ownership.lean OK
+lean Audit.lean OK
+45 public declarations ['Classical.choice', 'Quot.sound', 'propext'] byte match axioms.txt
+python3 -I -B check_frames.py
+rank-two classes 28 with nonconstant direct sign 28 exact covariant frame checks 458752 adjoint witness OK
+python3 -I -B check_windows.py
+window, crossing, inverse order, marginal, trace and resolvent checks n=7,8,10
+exact refined flag components 36432 and adjacent no-halo failure
+signed reset all nested masks, endpoint discrepancy and covariance checks
+guarded startup and downward induction comparisons 180
+Finite replay complete

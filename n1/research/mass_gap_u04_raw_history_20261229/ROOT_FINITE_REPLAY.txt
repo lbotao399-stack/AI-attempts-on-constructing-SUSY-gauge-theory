@@ -1,0 +1,4 @@
+PASS 231 direct and transitive input modules, 1341 input reports, 42 new modules, 157 theorems, 215 new reports
+PASS 44167 exact chronology, normalization, signed and flag checks
+PASS 5400 exact Pauli, AP, frame, chirality and transport checks
+Root exact command: verify.py --git --finite-only; both historical source commits retrieved and all pinned file/Git identities checked. Independent D01 scientific acceptance, author staged full strict replay; root does not claim a second 277-output Lean replay. Original actual regular/forced estimates and reference full-list flag rarity remain open. No score.

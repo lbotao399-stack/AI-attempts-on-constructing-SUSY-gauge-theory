@@ -1,0 +1,11 @@
+2026-12-30; authorized isolated remote CPU, nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CentralVectors.olean CentralVectors.lean; EXIT=0.
+Source SHA256 df692336a04532e811d28fd0262158a09f640f6847178c660608ebb14e8671a9
+Output olean SHA256 c2480d4fa98d4c95c450d151590f13271f39f58030dcc29fb12a1b905fb30df1
+Imported CentralLaw.olean SHA256 3c868105184efb13a19d879de91217f8bc64f5e1030b6429d828d26a9e25586d
+Only unused section variable linter warning.
+'DotD12CentralVectors.vector_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralVectors.vector_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralVectors.vector_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12CentralVectors.selected_vector_expectations' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,203 @@
+actual_pf_client ZIP SHA256 b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+base SHA256 verified 13
+donor SHA256 verified 42
+port SHA256 verified 2
+later SHA256 verified 42
+frozen SHA256 verified 42
+manifest pins verified 9 mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+supplier ZIP SHA256 ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd
+supplier Majorana d8e6458c2a95b08ce34835db61d3c88901fbe85b786d7d5870bffc95c8a67d48
+supplier Ordered 0494a94f68961ac07eb5ab61f15ba485da41e314dd5e9ec53dec1145d8911297
+supplier Laplace ea98bc29c09f2b8d2ed088a611ae0c1f3b38a9ae2aeb0e3fb2afdc829b0f4f62
+prior Signs audits 7 output SHA256 353a6750c4eaf70de9077f3decf058b31d3c2bcffa5ab0102a2f655e79497e7b
+prior PFCore audits 7 output SHA256 e31489d30cbe781ac3c47309f57f9fea062cc54e84b6e9dfae7ec3317c9554cc
+prior Coordinate audits 8 output SHA256 ef7b90a5e5b14aac8a43bf15faccf9f743a4a115aa0f0e451c16b31bc493d5f3
+prior Charge audits 13 output SHA256 72f23489ee506e1089fb7060914e28f4d443ce9afed6615c45a3083371923335
+prior Orientation audits 7 output SHA256 a34c633c39b2ab55bf648df4286597594ea6caafb0811dadccee09e81758efd0
+prior Flow audits 9 output SHA256 790c97c566b17cfba2d79fc4061781ba1c4b24008e66e13a9c5448bed222747d
+prior Exponential audits 9 output SHA256 d8ae6fba333de653c4c88e77dfe9176096259b1ffe9bf3471ebc09b50386d9e3
+prior Action audits 11 output SHA256 f95827863fdf31109569f72472e59cb871f7a9da8afdec570d2451f0ad45849c
+prior Unique audits 4 output SHA256 645c54b2f2878804107ce079862281ea4234641128e99da8b574cd8f67f8fd63
+prior Source audits 6 output SHA256 da6188e8ae980a5598e29bea460654128737995d5f04d7bed330b3a40f9ff5c4
+prior Polynomial audits 8 output SHA256 7cc8d39b7471fc85c6ab3bc068db02f4437d7836bcd7f947091afacfcc4c3144
+prior Flat audits 6 output SHA256 73a5a5fd9d52220e4ca4b436ccb3865615d13e92bd02934175f109f861a3c55b
+prior FullSlots audits 23 output SHA256 c723f4e878908bdfe896a6011b8c6e65aa88ffcb0727c9a31a826ecca76994c3
+prior Direct audits 16 output SHA256 d03224f3d457b29b10d1c675c3240758ff6cb0fb004626fa06e3a528de47b388
+prior Wilson audits 12 output SHA256 f0d69ec548fc60e275d3442d89ecf3b582f5a7e68a3c8150c7c5839fa168a2d8
+prior LatticeClient audits 14 output SHA256 8c3821ac83b6e123f1b0af86493bedb260a711634bce0f844340a7bd369d82a8
+prior LinkSigns audits 8 output SHA256 26c39e0031513cb464275b8e033dab71eec95901d47c0cce3d581758e4252a98
+prior modules 20 audits 168
+TensorBound theorems 8 audited declarations 8
+'Actual1655.Transport.embedding_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.embedding_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.compression_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.compression_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.symmetric_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.represented_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pauli theorems 19 audited declarations 22
+'Actual1655.Transport.B_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.B_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.B_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.B_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.generator_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.generator_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.coeff_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.B_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.ad_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Pauli.0.Actual1655.Transport.rtPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Pauli.0.Actual1655.Transport.conjRt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Pauli.0.Actual1655.Transport.adjugate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rotate theorems 8 audited declarations 8
+'Actual1655.Transport.rotate_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.field_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.local_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+FieldBasis theorems 15 audited declarations 15
+'Actual1655.Transport.port_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.transpose_kron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.charge_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.charge_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.field_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.dirac_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mass_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.pull_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.pull_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.transport_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+FockTransport theorems 18 audited declarations 18
+'Actual1655.Transport.signed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.row_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.volume_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.top_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.top_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mix_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mix_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mix_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.all_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.congruence_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.saturation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mass_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.orientation_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.lattice_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Collar theorems 35 audited declarations 35
+'Actual1655.Transport.witness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.fund_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.corrected_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.all_faces_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.travel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.corrected_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.witness_closure_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.fund_adjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.fund_add_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.fund_trace_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.fund_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.bump_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.face_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_support_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.taper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.taper_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.bump_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.bump_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.bump_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.witness_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.faceWeight_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gaugeDensity_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.witness_density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_closed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_integral_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.trivial_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.untwisted_gauge_integral_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_neighborhood_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.corrected_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.opposite_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.gauge_support_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate theorems 12 audited declarations 12
+'Actual1655.Transport.axes_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_matter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.axes_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Support theorems 10 audited declarations 10
+'Actual1655.Transport.corrected_matter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.corrected_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.rotate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_client' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.support_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+Integral theorems 9 audited declarations 9
+'Actual1655.Transport.shift_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.kernel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.overlap_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mass_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.inserted_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.top_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.weighted_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.weighted_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.integral_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extract theorems 4 audited declarations 4
+'Actual1655.Transport.mixLinear_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mixLinear_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.saturation_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.mass_test_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+Coefficients theorems 5 audited declarations 5
+'Actual1655.Transport.same_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.polynomial_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.coefficient_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.integrated_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Transport.integrated_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+transport modules 11 theorems incl. private 146 audits 146
+{
+  "checks": {
+    "massless_sources_first": "-9/25 - 12*I/25",
+    "massless_two_fields": "9/25 + 12*I/25",
+    "one_site_pf": -1,
+    "side_two_charge_pf": 1,
+    "singular_rank": 10,
+    "wrong_pullback": "-9/25 + 12*I/25"
+  },
+  "det_B": "-1",
+  "norm_squared_at_cap": "57599/207360000",
+  "ratio_of_Lie_trace_forms": 4,
+  "sympy": "1.14.0"
+}
+PASS original YM import, support, Pauli transport, fixed-row coefficient integrals

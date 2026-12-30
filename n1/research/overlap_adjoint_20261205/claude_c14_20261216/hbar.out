@@ -1,0 +1,5 @@
+ell=3: [sqrtG_Th Mq_Th + 2 sqrtG_Om Mq_Om]/l^6 = 1.1513; [sqrtG Mh]/l^8 = 0.3217; (G_Th+2G_Om)/l^2 = 16.00; M_Th/l^5=0.6420 M_Om/l^6=0.0000
+ell=9: [sqrtG_Th Mq_Th + 2 sqrtG_Om Mq_Om]/l^6 = 0.8523; [sqrtG Mh]/l^8 = 0.2072; (G_Th+2G_Om)/l^2 = 39.11; M_Th/l^5=0.5221 M_Om/l^6=0.0227
+ell=27: [sqrtG_Th Mq_Th + 2 sqrtG_Om Mq_Om]/l^6 = 0.7995; [sqrtG Mh]/l^8 = 0.1182; (G_Th+2G_Om)/l^2 = 63.01; M_Th/l^5=0.5026 M_Om/l^6=0.0224
+ell=81: [sqrtG_Th Mq_Th + 2 sqrtG_Om Mq_Om]/l^6 = 0.8392; [sqrtG Mh]/l^8 = 0.0867; (G_Th+2G_Om)/l^2 = 80.70; M_Th/l^5=0.5003 M_Om/l^6=0.0222
+ell=243: [sqrtG_Th Mq_Th + 2 sqrtG_Om Mq_Om]/l^6 = 0.8880; [sqrtG Mh]/l^8 = 0.0785; (G_Th+2G_Om)/l^2 = 92.21; M_Th/l^5=0.5000 M_Om/l^6=0.0222

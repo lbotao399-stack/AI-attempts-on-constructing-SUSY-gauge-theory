@@ -1,0 +1,10 @@
+a_h(pi/3) = 0.1752437040
+(a) min over scans of N*sigma_min/a_h = 2.985699  (>=1 required)
+(b) c=3 Delta=0.5: N*smin(D)=0.25000, x|u|=191.99609, 64/(N smin)=256.00029, ratio=0.74998
+(b) c=3 Delta=0.2: N*smin(D)=0.10000, x|u|=479.99844, 64/(N smin)=640.00012, ratio=0.75000
+(b) c=3 Delta=0.05: N*smin(D)=0.02500, x|u|=1919.99961, 64/(N smin)=2560.00003, ratio=0.75000
+(b) c=3 Delta=0.01: N*smin(D)=0.00500, x|u|=9599.99992, 64/(N smin)=12800.00006, ratio=0.75000
+(b) c=9 Delta=0.5: N*smin(D)=0.25000, x|u|=230.39531, 64/(N smin)=256.00003, ratio=0.89998
+(b) c=9 Delta=0.2: N*smin(D)=0.10000, x|u|=575.99812, 64/(N smin)=640.00001, ratio=0.90000
+(b) c=9 Delta=0.05: N*smin(D)=0.02500, x|u|=2303.99953, 64/(N smin)=2560.00000, ratio=0.90000
+(b) c=9 Delta=0.01: N*smin(D)=0.00500, x|u|=11519.99991, 64/(N smin)=12800.00006, ratio=0.90000

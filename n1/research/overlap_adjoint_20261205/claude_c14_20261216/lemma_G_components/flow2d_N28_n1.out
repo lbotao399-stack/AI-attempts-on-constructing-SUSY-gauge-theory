@@ -1,0 +1,13 @@
+## lg_flow.py 2d N=28 n=1 noise=2e-05 seed=1 eps=0.05 tmax=2400.0
+t=     0.00 S=2.517934e-02 maxchord=8.141541e-03  [t=0.0s]
+t=   240.00 S=2.517739e-02 maxchord=8.014241e-03  [t=8.7s]
+t=   480.00 S=2.509289e-02 maxchord=8.005191e-03  [t=17.4s]
+t=   720.00 S=2.082127e-03 maxchord=3.093937e-03  [t=26.2s]
+t=   960.00 S=1.761556e-06 maxchord=9.130328e-05  [t=34.9s]
+t=  1200.00 S=1.773542e-09 maxchord=2.872517e-06  [t=43.7s]
+t=  1440.00 S=-2.824032e-10 maxchord=9.527325e-08  [t=52.4s]
+t=  1680.00 S=-2.851288e-10 maxchord=3.284739e-09  [t=61.2s]
+t=  1920.00 S=-2.839582e-10 maxchord=1.162733e-10  [t=70.0s]
+t=  2160.00 S=-2.926036e-10 maxchord=4.186948e-12  [t=78.7s]
+t=  2400.00 S=-6.469191e-10 maxchord=1.536252e-13  [t=87.5s]
+largest one-step change of max chord while max chord > 1e-6: -9.724e-13 at t=166.30 (positive = increase)  [t=87.5s]

@@ -1,0 +1,75 @@
+{
+  "task": "C14/C18 all-field multiple-region source locality and exact integrated signed conversion",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "author_agent": "/root/ward_mass",
+  "base_main": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "base_pr_291": "f9b86c00db02c463a7e0a8752ebb57c4b0ba2754",
+  "domain": "N>=36, 3 divides N, beta=4 log N, m=-d with fixed 0<d0<=d<=1/2592; original thermal Wilson-Majorana fields",
+  "score_change_requested": false,
+  "distinct_gain": "The regular-reference analytic source envelope gains h for 2h odd support regions on every field; the exact damped-to-signed normalization factor is retained.",
+  "not_claimed": [
+    "critical-trajectory domain",
+    "physical Ward determinant sign",
+    "normalization-ratio upper bound",
+    "C14 or C18 completion",
+    "Haar integration replay",
+    "Lean build"
+  ],
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/sparse_wilson_majorana_endpoint.md",
+      "git_blob_sha": "440bac935b578fab96dcc602dd2b8859c48f36cc",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "uniform regular gap; complete native skew source shear and charge orientation"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/regular_reference_ward_moments.md",
+      "git_blob_sha": "4af039023067850ad9e10fc76eeb8254ca5bb20c",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "unchanged curvature mask and positive regular-reference measure"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/saturated_odd_source_locality.md",
+      "git_blob_sha": "8c61231e1e4aa380d4eea57afd739e385654e0a9",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "entire active continuation, paired spectrum, saturated outer source envelope and weighted inner covariance"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_clipped_source_locality.md",
+      "git_blob_sha": "9dfaaa25763ff113572a6b07f9fa001aa4af29e6",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "antecedent multiple-region parity method; its clipped weight is not substituted for the regular-reference law"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/curvature_reference_normalization_cost.md",
+      "git_blob_sha": "6bcceea26079f187dac91e23e4f632191be7244c",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "exact damped reference partition and known normalization obstruction"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+      "git_blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da",
+      "status": "pinned_open_pr_268_input",
+      "read_scope": "complete file",
+      "used_for": "positive original transfer trace and signed comparison at equations (4)-(6)"
+    }
+  ]
+}

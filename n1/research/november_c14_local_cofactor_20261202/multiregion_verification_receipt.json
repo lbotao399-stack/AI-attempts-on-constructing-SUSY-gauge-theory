@@ -1,0 +1,111 @@
+{
+  "human_operator": "Li Botao",
+  "author": "ChatGPT GPT-6 Astra Pro /root/ward_mass",
+  "run_at_utc": "2026-12-02T07:12:14.918674+00:00",
+  "working_directory": "/workspace/scratch/5efe8a5d4b15/susy-lattice",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "n1/research/november_c14_local_cofactor_20261202/verify_multiregion_cofactor.py",
+    "--source-cache",
+    "/workspace/scratch/5efe8a5d4b15/source-cache",
+    "--json"
+  ],
+  "exit_code": 0,
+  "output": {
+    "sharp_orders": [
+      {
+        "h": 1,
+        "singular": true,
+        "coefficient_absolute": "1/512"
+      },
+      {
+        "h": 1,
+        "singular": false,
+        "coefficient_absolute": "1/512"
+      },
+      {
+        "h": 2,
+        "singular": true,
+        "coefficient_absolute": "1/262144"
+      },
+      {
+        "h": 2,
+        "singular": false,
+        "coefficient_absolute": "1/262144"
+      },
+      {
+        "h": 3,
+        "singular": true,
+        "coefficient_absolute": "1/134217728"
+      },
+      {
+        "h": 3,
+        "singular": false,
+        "coefficient_absolute": "1/134217728"
+      }
+    ],
+    "matching_terms": 8088,
+    "checks_by_group": {
+      "sharp_h1_mass_0": 32,
+      "sharp_h1_mass_1/4": 32,
+      "sharp_h2_mass_0": 44,
+      "sharp_h2_mass_1/4": 44,
+      "sharp_h3_mass_0": 56,
+      "sharp_h3_mass_1/4": 56,
+      "source_leakage": 44,
+      "cross_contacts": 43,
+      "same_region_contact": 35,
+      "even_region_control": 32,
+      "separate_free_groups": 47,
+      "merged_free_group": 49,
+      "marked_cluster_geometry": 233,
+      "dense_00": 4076,
+      "dense_01": 6644,
+      "dense_02": 5558,
+      "dense_03": 39,
+      "dense_04": 39,
+      "dense_05": 39,
+      "dense_06": 39,
+      "dense_07": 39,
+      "dense_08": 39,
+      "dense_09": 39,
+      "dense_10": 39,
+      "dense_11": 39,
+      "dense_12": 39,
+      "dense_13": 39,
+      "dense_14": 39,
+      "dense_15": 39,
+      "dense_16": 39,
+      "dense_17": 39,
+      "dense_18": 39,
+      "dense_19": 39,
+      "dense_20": 39,
+      "dense_21": 39,
+      "dense_22": 39,
+      "dense_23": 39,
+      "geometric_constants": 274,
+      "source_pins": 5
+    },
+    "total_exact_checks": 18123,
+    "rational_arithmetic_only": true,
+    "physical_haar_integral_evaluated": false,
+    "lean_proof": false,
+    "score_change_requested": false
+  },
+  "sha256": {
+    "multiregion_cofactor_bound.md": "9925583d13d8a738a8568242ad7c2c71766f2fe58c1eaba52b414caeaf9576d0",
+    "verify_multiregion_cofactor.py": "0e1a40d7b1cb83ea1bb109e485f894ffce587424171ffe7f41601412229fe28e",
+    "multiregion_source_manifest.json": "9ddfc813a8c8ef9b74d6a19f7543c5ba004b7d32cd94ed1ab05628a275d80f95"
+  },
+  "status": "proof and finite replay; separate internal AI scope review pending",
+  "source_transport_note": "Five cached source files had one extra patch-transport terminal newline; each was restored only when deleting that newline reproduced the exact immutable Git blob SHA. The final source-pin replay passed all five hashes.",
+  "claims": {
+    "whole_C14_or_C18_completion": false,
+    "B08_negative_endpoint": false,
+    "interacting_haar_integral": false,
+    "lean_build": false,
+    "score_change_requested": false
+  }
+}

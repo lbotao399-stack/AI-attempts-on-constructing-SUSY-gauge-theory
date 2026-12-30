@@ -1,0 +1,12 @@
+'LatticeGap.ActualNonemptyWaveOccurrenceRoster948.exact_changed_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualNonemptyWaveOccurrenceRoster948.uniform_changed_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualNonemptyWaveOccurrenceRoster948.changed_pow_succ_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualNonemptyWaveOccurrenceRoster948.payload_changed_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

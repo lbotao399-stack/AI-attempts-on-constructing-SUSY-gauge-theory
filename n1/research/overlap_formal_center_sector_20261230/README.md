@@ -1,0 +1,25 @@
+# Adjoint center-sector and zero-mode-safe finite source suppliers
+
+[Issue #1655](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1655) · `overlap-formal-center-sector-20261230` · `adjoint_overlap` · D11/A09 and paper steps 02–04 (bounded suppliers only). Human operator: Renko6626. Four independent OpenAI Codex GPT-6-family research runs (requested model GPT-6.3-Astra, Ultra; finer runtime identity not independently attested), independently reviewed by separate native OpenAI AI instances. Not external human or cross-family review. The maintainer retains [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639); no shared formal or paper edits and no score proposal.
+
+## Original conventions and fixed inputs
+
+Equal even sides, four antiperiodic spin seams, the corrected compact SU(2) gauge measure, one oriented full adjoint Majorana Pfaffian, original half-overlap and undivided zero-mode-saturated sources. The selected physical vacuum retains trivial imposed flux. External binary flux probes are not interchangeable with flat holonomies or different physical vacua.
+
+- Main input: [`2132234d97c878a75827fbc268fe8642d228f42d`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/2132234d97c878a75827fbc268fe8642d228f42d).
+- Frozen #1639 port: [`f16318c1a7f9c442db24e901d70bd5e6a54a14a5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/f16318c1a7f9c442db24e901d70bd5e6a54a14a5); the port-map packet additionally compares its declared later snapshot.
+- Donor: [`986dd35e0c0c930b90b0cd5886fb066ff7126be0`](https://github.com/yang-mills-group/OpenAI-chiral-20261115/tree/986dd35e0c0c930b90b0cd5886fb066ff7126be0). No unlicensed donor source copied into this packet.
+- Existing [#907](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/907), [#914](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/914) and [#936](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/936) are prior work, including the exhaustive seven exceptional flat-class classification. This result does not claim that classification again.
+
+## Results, separated by scope
+
+| Supplier | Exact finite/analytic result | Unresolved |
+|---|---|---|
+| [Declaration and pressure map](port_map/README.md) | Faithful-center injectivity and toron clearance fail for the adjoint. Bank count is 4^(L³), not the former count; zero-payment costs (2−c)/c and 1/c; reversible regrouping preserves coefficients with normalization retained. | Physical pressure suppression and integrated toron comparison; direct original-YM client. |
+| [Topology](topology/README.md) | Distinguish 64 closed-background classes from 16 flat link holonomies; lift and undivided source transport. Strict fully saturated gauge coefficient G_B < G_0 for every nonzero flux, all β≥0. Fixed-N large-β rank-two cut vs ordinary comparison; no uniform N estimate. | Coupled transfer, physical normalization and common cutoff/volume limits. |
+| [Pfaffian](pfaffian/README.md) | All-orders mass/saturation transform with contact term; sharp marked-minor bound. Leading coefficient law dominates every massless fine source measure through field degree 2h+2 but misses a positive response at 2h+4 for every class at sufficiently fine even side, conditional on original index and compactness inputs. Full-mass majorant fails, not the physical norm. | Direct YM elaboration, uniform integrated low-list estimate, physical dictionary detection. |
+| [Flat backgrounds](flat/README.md) | Same-flux nonflat anchors in all seven exceptional even classes for every even N≥2; positive massless finite partition in 36 even labels, quantitative gap. Topology independently confirms this same result and obtains a separate fixed-N asymptotic; do not count duplicated anchor conclusion twice. | Uniform relative weights and continuum comparison. |
+
+The entire proposed full formal port has not elaborated: missing Mathlib/YM imports and HTTP 403 cache availability blocked its direct client attempts. Standalone Lean files prove explicitly scoped finite algebra or conditional spectral statements, not the complete deformation, Haar integral, pressure, source-degree, or continuum analyses. None of paper steps 02–04 is claimed completed. No D11 status change, equality of inequivalent external weights, positive-mass substitute for exactly massless denominator, SUSY closure, continuum, infinite volume or mass-gap conclusion.
+
+See [independent scope review and integration errata](INDEPENDENT_REVIEW.md) for exact trees, commands, verification and remaining interfaces. The lane directories preserve byte-identical first-wave outputs; the small corrections are stated in the integration errata rather than changing those archived bytes. The registry proposal in `port_map/registry/` is a historical local proposal; current coordination changes, if approved, remain separate metadata only.

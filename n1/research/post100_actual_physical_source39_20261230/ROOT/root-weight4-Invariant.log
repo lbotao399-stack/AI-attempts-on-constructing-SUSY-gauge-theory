@@ -1,0 +1,13 @@
+'LatticeGap.FilledWeightFour.colorPair_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.spinSinglet_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.gaugeSinglet_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.spinPair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.gaugePair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.spinSinglet_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.gaugeSinglet_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.gauge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.spin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.top_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.top_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.top_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0

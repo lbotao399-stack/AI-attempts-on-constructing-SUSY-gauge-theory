@@ -1,0 +1,19 @@
+    18  B1 defining series is the sign
+     1  B2 full lattice at the static root, one zero quartet
+     2  B3 two zero slots per charge, normal operator
+     1  B4 all temporal links together have speed above 1/3, tending to 1/2
+     1  B5 some single link has speed at least 1/(3V)
+     1  B6 the low slots move as one height
+     1  B7 curvature of the squared height
+     2  B8 detuned height is even in the link angle
+     2  B9 detuned height has a positive interior minimum
+     1  B10 one link keeps both quartets degenerate
+     1  B11 one-link displacement of the heights is at most C R/V
+     1  B12 blocks reproduce the full lattice
+    10  B13 diagonal links: a zero in every direction b, |b| near 3d/2, fifth height positive
+     4  B14 sampled boundary of the ball stays invertible along the homotopy
+    32  B15 zero on a non-Abelian slice: one quartet, two of each chirality, fifth height positive
+     4  B16 zeros found in the ball, signed count two
+     4  B17 isolated and nondegenerate
+part B done in 662 s
+PASS 86 checks in 17 groups

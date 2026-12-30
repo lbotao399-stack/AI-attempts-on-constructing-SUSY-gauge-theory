@@ -1,0 +1,13 @@
+d=4 L=4 model=smooth amp=0.005 seed=5: max chord=2.011e-05  max m=2.011e-05  W=30*max m=0.0006033 (admitted iff <=1/2)  |S|=6.7482  index=0
+identity S^2-1 = P+R_A+R_B1+K residual 1.65e-13; chi-parities (R_A even, R_B1 odd, K even) residuals 0.0e+00 0.0e+00 0.0e+00
+lambda_min(1+R) = 0.9999; lambda_min(W - R), lambda_min(W + R) = 0.0005, 0.0005; lambda_min(W^2 - R^2) = 0.0000
+gauge given : plaquette invariance 0.0e+00  A_g^2: mean 16.19 max 26.31
+gauge landau: plaquette invariance 2.3e-15  A_g^2: mean 0.0002078 max 0.0002083
+gauge axial : plaquette invariance 2.6e-15  A_g^2: mean 0.0008307 max 0.001664
+eta=0.1  PG: given 488/488  landau 0.0747/0.0747  axial 0.103/0.103  | R_A: 0.0577/0.0577
+eta=0.5  PG: given 111/111  landau 0.292/0.292  axial 0.302/0.302  | R_A: 0.288/0.288
+lambda_min(cd D*D - R_A - K + c0(R^2 + chi R^2 chi) - (-Delta)) = 3.462   (cd=28)
+(F2-op) eta1=0.25 eta2=0.25 C1=322.8: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 224  landau 3.76  axial 3.78  
+(F2-op) eta1=0.10 eta2=0.40 C1=343.8: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 152  landau 3.75  axial 3.77  
+t=0.40 k=8: <-Delta>=0.5859 4<D*D>=0.5859 off=-1.32e-05 | -<K>_G=6.01e-11 -<R_A>_G=7.39e-11 | <m^2>_rho=4.04e-10 | <A_g^2>_rho: given 16.2 landau 0.000208 axial 0.000831
+t=0.45 k=8: <-Delta>=0.5859 4<D*D>=0.5859 off=-1.32e-05 | -<K>_G=6.01e-11 -<R_A>_G=7.39e-11 | <m^2>_rho=4.04e-10 | <A_g^2>_rho: given 16.2 landau 0.000208 axial 0.000831

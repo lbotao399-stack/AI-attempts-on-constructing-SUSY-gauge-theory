@@ -1,0 +1,46 @@
+    6 GW
+  658 adjacent exchange
+    6 all anchored cells
+   18 all paid
+   78 arbitrary free position
+   28 bare mass sweep
+    6 charge
+   24 complete sign
+   28 continuous sublinear divergence
+   28 critical Lipschitz lower
+   28 critical Lipschitz upper
+   28 diagonal contribution
+   28 diagonal free multiplier
+  658 direct full Pfaffian
+  658 direct modified Pfaffian
+   46 dressed correction
+ 3180 forgotten positions before norm
+   26 free endpoint budget
+   46 intrinsic projection
+    6 joint recovery
+    6 massive mirror
+ 3106 mixed face
+    1 multiline axiom report
+   68 one face
+  866 one height per free contraction
+    6 ordered skew
+   78 paid column by energy
+   84 physical linear gain
+    3 plain origin modulus
+    7 reject malformed replay
+    2 repeated uncut endpoint
+  658 scalar removed once
+   78 single denominator
+   28 six independent
+    7 true height gap
+  866 true height kinetic price
+   18 two free reduced
+   46 two free terminal
+    6 uncut domination
+   28 uncut shrinks
+  252 unit block
+   15 unitary
+    6 vacuum covariance
+    6 whole original word
+    6 zero face
+PASS 11831 exact checks in 45 groups

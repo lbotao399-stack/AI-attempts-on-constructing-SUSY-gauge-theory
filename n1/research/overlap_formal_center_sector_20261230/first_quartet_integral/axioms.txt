@@ -1,0 +1,40 @@
+'QuartetMax.Row' does not depend on any axioms
+'QuartetMax.values' does not depend on any axioms
+'QuartetMax.Cross' does not depend on any axioms
+'QuartetMax.Correct' does not depend on any axioms
+'QuartetMax.bank' does not depend on any axioms
+'QuartetMax.prefixBound' depends on axioms: [propext, Quot.sound]
+'QuartetMax.reach' depends on axioms: [propext, Quot.sound]
+'QuartetMax.crossing' depends on axioms: [propext, Quot.sound]
+'QuartetMax.total' does not depend on any axioms
+'QuartetMax.bill' does not depend on any axioms
+'QuartetMax.cash' does not depend on any axioms
+'QuartetMax.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetMax.layers' does not depend on any axioms
+'QuartetMax.advance' depends on axioms: [propext, Quot.sound]
+'QuartetMax.layerCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetMax.layerId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetMax.young' depends on axioms: [propext, Quot.sound]
+'QuartetMax.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetMax.element' depends on axioms: [propext]
+'QuartetMax.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.best' does not depend on any axioms
+'QuartetOrbit.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.certify' does not depend on any axioms
+'QuartetOrbit.same' depends on axioms: [propext]
+'QuartetOrbit.crossEq' depends on axioms: [propext, Quot.sound]
+'QuartetOrbit.makesCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.Trial' does not depend on any axioms
+'QuartetOrbit.load' does not depend on any axioms
+'QuartetOrbit.fuel' does not depend on any axioms
+'QuartetOrbit.unchanged' does not depend on any axioms
+'QuartetOrbit.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.allMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.strata' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetOrbit.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuartetChecks.sample' does not depend on any axioms
+'QuartetChecks.rounded' does not depend on any axioms
+'QuartetChecks.samplePass' depends on axioms: [propext, Quot.sound]
+'QuartetChecks.sampleReject' depends on axioms: [propext, Quot.sound]
+'QuartetChecks.sampleBound' depends on axioms: [propext, Classical.choice, Quot.sound]

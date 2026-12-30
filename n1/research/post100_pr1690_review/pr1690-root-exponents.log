@@ -1,0 +1,36 @@
+PASS A1: solutions of (1) of degree d <= 14 are at d-1 = 1 modulo 2
+PASS A2: solutions of (1) of degree d <= 16 are at d-1 = 1, 2 modulo 3
+PASS A3: solutions of (1) of degree d <= 16 are at d-1 = 1, 2, 3 modulo 4
+PASS A4: solutions of (1) of degree d <= 14 are at d-1 = 1, 2, 3, 4 modulo 5
+PASS A5: solutions of (1) of degree d <= 14 are at d-1 = 1, 2, 3, 4, 5 modulo 6
+PASS B2: solutions of (1) of degree d <= 18 are at d-1 = 1, 3 modulo 4
+PASS B3: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 5 modulo 6
+PASS B4: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 5, 7 modulo 8
+PASS C3: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 5 modulo 6
+PASS C4: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 5, 7 modulo 8
+PASS D4: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 3, 5 modulo 6
+PASS D5: solutions of (1) of degree d <= 16 are at d-1 = 1, 3, 4, 5, 7 modulo 8
+PASS D6: solutions of (1) of degree d <= 14 are at d-1 = 1, 3, 5, 5, 7, 9 modulo 10
+PASS G2: solutions of (1) of degree d <= 26 are at d-1 = 1, 5 modulo 6
+PASS F4: solutions of (1) of degree d <= 20 are at d-1 = 1, 5, 7, 11 modulo 12
+PASS E6: solutions of (1) of degree d <= 18 are at d-1 = 1, 4, 5, 7, 8, 11 modulo 12
+PASS E7: solutions of (1) of degree d <= 20 are at d-1 = 1, 5, 7, 9, 11, 13, 17 modulo 18
+PASS E8: solutions of (1) of degree d <= 20 are at d-1 = 1, 7, 11, 13, 17, 19, 23, 29 modulo 30
+PASS SU(2), 2 ghosts, b = 0, 1, ...: closed words [1, 0, 1, 0, 1, 0, 1, 0, 1], formula (5)
+PASS SU(2), 2 ghosts: they are the span of the products of (4)
+PASS SU(3), 2 ghosts, b = 0, 1, ...: closed words [1, 1, 0, 1, 1, 0, 1, 1, 0, 1], formula (5)
+PASS SU(3), 2 ghosts: they are the span of the products of (4)
+PASS SU(3), 4 ghosts, b = 0, 1, ...: closed words [1, 0, 1, 1, 1, 1, 2, 1, 2, 2], formula (5)
+PASS SU(3), 4 ghosts: they are the span of the products of (4)
+PASS SU(4), 2 ghosts, b = 0, 1, ...: closed words [1, 1, 1, 0, 1, 1, 1, 0, 1], formula (5)
+PASS SU(4), 2 ghosts: they are the span of the products of (4)
+PASS SU(4), 4 ghosts, b = 0, 1, ...: closed words [1, 1, 1, 1, 2, 2], formula (5)
+PASS SU(4), 4 ghosts: they are the span of the products of (4)
+PASS SU(4), 6 ghosts, b = 0, 1, ...: closed words [1, 0, 1, 1, 2], formula (5)
+PASS SU(4), 6 ghosts: they are the span of the products of (4)
+PASS SU(2): index = number of N-cores through w = 8
+PASS SU(3): index = number of N-cores through w = 8
+PASS SU(4): index = number of N-cores through w = 6
+PASS SU(5): index = number of N-cores through w = 4
+PASS formula (5) minus the index: 0 for w <= N+1, 1 at N+2 for N >= 3, 2 at N+3 for N >= 4, N <= 24
+PASS all

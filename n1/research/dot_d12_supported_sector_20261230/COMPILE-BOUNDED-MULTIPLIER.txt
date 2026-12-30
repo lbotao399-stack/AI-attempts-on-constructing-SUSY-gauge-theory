@@ -1,0 +1,11 @@
+2026-12-30; authorized isolated remote CPU, nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o BoundedMultiplier.olean BoundedMultiplier.lean; EXIT=0.
+Source SHA256 b19321758269a5f0c55e42f09ee74f7bfcb781cd860eab2100d1d2e95edd9cba
+Output olean SHA256 efd7e2d645c6748957d1820728d6b610d82049033a91dc120b74ab33abbeeb26
+Only unused section variable linter warnings.
+'DotD12Multiplier.word_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Multiplier.word_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Multiplier.bounded_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Multiplier.extension_norm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Multiplier.original_bounded_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,71 @@
+    17  A1 Clifford and chirality
+    10  A2 low heights of the lattice equal the pair formula, two per charge
+    10  A3 all other heights stay above c/N
+    40  A4 phase at zero amplitude
+    40  A5 first order phase p + 3d/2
+    40  A6 two by two polar formula
+    40  A7 determinant and norm at p = 0
+     4  A8 root and the other branch
+     4  A9 defect derivative 3(1+i)/2
+     2  A10 exactly one zero quartet at the static root
+     8  A11 one zero of the flat symbol
+     1  A12 column norm of the flat inverse is bounded in N
+part A done in 21 s
+   116  C1 derivative of the regularized flux
+   300  C2 closed strip
+   300  C3 steep part costs twice the transport
+   300  C4 finite union charges the derivative once
+   300  C5 buffer version
+   299  C6 cut segment with endpoint charge
+     1  C7 a zero atom sits in the untransported term
+     4  C8 ball average of an exponential
+     3  C9 norm to mean ratio grows as tau^(2(1-1/q))
+    18  C10 growth exponents
+     1  C11 base heights Ah and 10Ah
+part C done in 17 s
+   200  D1 overlap as two reflections
+   200  D2 energy identity
+   200  D3 kernel split and index
+   200  D4 reduced minus floor passes to the full reduced space
+   200  D5 interior eigenvalues pair
+   200  D6 constructed old floor
+   200  D7 graph slope is the chord
+   200  D8 new opposite floor
+   200  D9 four and zero, Gram floor 1 - d^2/c^2
+    60  D10 angular floor attained
+    60  D11 Gram floor attained with two unit eigenvalues
+    60  D12 at chord c one sign gives six and two, the other four and zero
+   120  D13 old columns stay independent at the endpoint
+    60  D14 no uniform Gram floor at the endpoint
+    60  D15 beyond the chord a column is lost at four and zero
+   200  D16 graph from six and two, effective rank gives the counts
+   200  D17 trial data, counts and the kernel as a complement
+part D done in 1 s
+  1065  E1 compressed response gives e/(64n), opposite and reduced
+  1065  E2 six trials lose exactly two, others keep 1/(1+36t^2)
+   852  E3 two readers give 3e/(5n)
+     1  E4 enough instances satisfied the hypotheses
+ 20000  E5 scalar price (2)
+     1  E6 rational constants
+     1  E7 the clause t <= 1/1024 is needed for 3/5
+  2000  E8 price equals the split of the response
+     1  E9 control parameters
+     3  E10 the compressed response alone cannot give 3/5
+   300  E11 projected sample Gram
+    50  E12 equality of the general threshold fails
+    50  E13 paired Gram bound 1 - (1+sqrt2) r
+    50  E14 paired bound is sharp
+part E done in 5 s
+     6  F1 vacuum of the word formula
+   456  F2 joint table is one substitution, total-length sign
+     6  F3 empty terminal word returns the measured scalar
+    36  F4 the mixed coefficient keeps the fine contact
+     6  F5 the two mixed halves add
+   144  F6 order signs
+    80  F7 blocks keep the charge inverse
+  2880  F8 shared births
+     1  F9 box counts
+     1  F10 unit mass coefficient 625/(729 sqrt 3)
+     1  F11 normalized bonds can have a divergent held value
+part F done in 12 s
+PASS 33534 checks in 65 groups

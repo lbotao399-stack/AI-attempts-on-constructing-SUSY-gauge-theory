@@ -1,0 +1,2 @@
+'XuGap.NativeSchwartz.originalSelectedRareVariantZero851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedRareProductSupport851' depends on axioms: [propext, Classical.choice, Quot.sound]

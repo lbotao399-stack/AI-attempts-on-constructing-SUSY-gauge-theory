@@ -1,0 +1,235 @@
+transport SHA256 b5ea2d467741379f8e76b71ce89d47064429ef5ec0c16d2612636dde871c9d65
+actual_pf_client ZIP SHA256 b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+base SHA256 verified 13
+donor SHA256 verified 42
+port SHA256 verified 2
+later SHA256 verified 42
+frozen SHA256 verified 42
+manifest pins verified 9 mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+supplier ZIP SHA256 ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd
+frozen additional original files 3
+donor additional original files 3
+later additional original files 3
+supplier Majorana d8e6458c2a95b08ce34835db61d3c88901fbe85b786d7d5870bffc95c8a67d48
+supplier Ordered 0494a94f68961ac07eb5ab61f15ba485da41e314dd5e9ec53dec1145d8911297
+supplier Laplace ea98bc29c09f2b8d2ed088a611ae0c1f3b38a9ae2aeb0e3fb2afdc829b0f4f62
+dependency Signs audits 7 output SHA256 353a6750c4eaf70de9077f3decf058b31d3c2bcffa5ab0102a2f655e79497e7b
+dependency PFCore audits 7 output SHA256 e31489d30cbe781ac3c47309f57f9fea062cc54e84b6e9dfae7ec3317c9554cc
+dependency Coordinate audits 8 output SHA256 ef7b90a5e5b14aac8a43bf15faccf9f743a4a115aa0f0e451c16b31bc493d5f3
+dependency Charge audits 13 output SHA256 72f23489ee506e1089fb7060914e28f4d443ce9afed6615c45a3083371923335
+dependency Orientation audits 7 output SHA256 a34c633c39b2ab55bf648df4286597594ea6caafb0811dadccee09e81758efd0
+dependency Flow audits 9 output SHA256 790c97c566b17cfba2d79fc4061781ba1c4b24008e66e13a9c5448bed222747d
+dependency Exponential audits 9 output SHA256 d8ae6fba333de653c4c88e77dfe9176096259b1ffe9bf3471ebc09b50386d9e3
+dependency Action audits 11 output SHA256 f95827863fdf31109569f72472e59cb871f7a9da8afdec570d2451f0ad45849c
+dependency Unique audits 4 output SHA256 645c54b2f2878804107ce079862281ea4234641128e99da8b574cd8f67f8fd63
+dependency Source audits 6 output SHA256 da6188e8ae980a5598e29bea460654128737995d5f04d7bed330b3a40f9ff5c4
+dependency Polynomial audits 8 output SHA256 7cc8d39b7471fc85c6ab3bc068db02f4437d7836bcd7f947091afacfcc4c3144
+dependency Flat audits 6 output SHA256 73a5a5fd9d52220e4ca4b436ccb3865615d13e92bd02934175f109f861a3c55b
+dependency FullSlots audits 23 output SHA256 c723f4e878908bdfe896a6011b8c6e65aa88ffcb0727c9a31a826ecca76994c3
+dependency Direct audits 16 output SHA256 d03224f3d457b29b10d1c675c3240758ff6cb0fb004626fa06e3a528de47b388
+dependency Wilson audits 12 output SHA256 f0d69ec548fc60e275d3442d89ecf3b582f5a7e68a3c8150c7c5839fa168a2d8
+dependency LatticeClient audits 14 output SHA256 8c3821ac83b6e123f1b0af86493bedb260a711634bce0f844340a7bd369d82a8
+dependency LinkSigns audits 8 output SHA256 26c39e0031513cb464275b8e033dab71eec95901d47c0cce3d581758e4252a98
+dependency modules 17 audits 168
+dependency TensorBound audits 8 output SHA256 282d0378927b296514697e36b1d54847c5d73598bbb4460dd5a581c15761eefe
+dependency Pauli audits 22 output SHA256 51f0a939bf8837bcd8360f615af60a1020829397e3b97fc0619520bd749990dc
+dependency Rotate audits 8 output SHA256 5ff4ba9cb2460e5cb5db08003b30629bdd5c776e7c97d4048bc314e3ff2b8579
+dependency FieldBasis audits 15 output SHA256 86255028f12f38c8fb960c679a0ad11c25af7546075235a2b0c54386509517e0
+dependency FockTransport audits 18 output SHA256 c8f94bb424a8e714ef3ed0ec05ffad08256bee497f7f929084358dde5e7516c2
+dependency Collar audits 35 output SHA256 d7b884d6ecb9b012f6eefb12658c158fd27b979d137aa773b790c9783ae3ee1b
+dependency Gate audits 12 output SHA256 ec38d3fe7c77152a823e7241d723ac707ceb5678ce76c31085b89f9859520da0
+dependency Support audits 10 output SHA256 ce02ae51ff91c3b614f220f092d947a0ab9d75dc699324778c4310750e3f5344
+dependency Integral audits 9 output SHA256 6606376a49a2ab4b3683d9d792c9e55caf5fec19bfef9353c431119f4f129cbb
+dependency Extract audits 4 output SHA256 33d70075ab47870316f3a65892c1f9bf317497f2df5834fe29f453d96b60bd99
+dependency Coefficients audits 5 output SHA256 a3429c45689bd21dbacad20db8c847cd842cdfb9eecee26d86889b300745fc73
+dependency modules 11 audits 146
+original YM theorems 0 audited declarations 6
+'YM.CF.Fock.pf_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fock.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Lat.periodic_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.WilsonFrame.gw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Lat.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Safe.polar_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Modes theorems 8 audited declarations 8
+'Actual1655.Spectral.pf_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pf_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.star_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mode_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.star_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mode_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mode_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mode_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Diagonal theorems 5 audited declarations 5
+'Actual1655.Spectral.commuting_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.normal_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.normal_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.normal_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.normal_diag_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pair theorems 12 audited declarations 12
+'Actual1655.Spectral.multiplicity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mem_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.upper_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.upper_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.upper_q_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.upper_half_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.circle_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.product_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.product_paired_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Power theorems 12 audited declarations 12
+'Actual1655.Spectral.spectralPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_lead_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_lead_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_pos_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExpansionPoly theorems 4 audited declarations 4
+'Actual1655.Spectral.expansion_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.weight_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.expansion_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.oriented_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kramers theorems 17 audited declarations 17
+'Actual1655.Spectral.kramers_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_cc_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_selfdual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_inter_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partner_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kramers_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+LatticeModes theorems 17 audited declarations 17
+'Actual1655.Spectral.gamma_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.star_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.gw_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.frame_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pauli_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pull_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pull_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.pull_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_gw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_chir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.charge_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.real_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.real_skews' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.dim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Factor theorems 13 audited declarations 13
+'Actual1655.Spectral.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.degeneracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.kernel_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.massive_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.factor_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Supported theorems 4 audited declarations 4
+'Actual1655.Spectral.weighted_re_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.supported_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.supported_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.supported_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Vacuum theorems 14 audited declarations 14
+'Actual1655.Spectral.nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.massive_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.physical_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.constant_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counting theorems 8 audited declarations 8
+'Actual1655.Spectral.spectral_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_quartets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_half_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.spectral_degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.paired_order_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Free theorems 3 audited declarations 3
+'Actual1655.Spectral.full_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.free_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.free_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Partition theorems 8 audited declarations 8
+'Actual1655.Spectral.partition_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.vacuum_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_coeff_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leading theorems 8 audited declarations 8
+'Actual1655.Spectral.zero_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.partition_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.leading_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.sector_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.massless_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.identity_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.untwisted_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.untwisted_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bounds theorems 6 audited declarations 6
+'Actual1655.Spectral.actual_quartets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.half_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.coeff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.stripped_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chiral theorems 12 audited declarations 12
+'Actual1655.Spectral.gram_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.gram_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.gram_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.gamma_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.adjoint_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_difference_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.chiral_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+TraceIndex theorems 3 audited declarations 3
+'Actual1655.Spectral.trace_kernel_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.trace_chiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.trace_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sector theorems 7 audited declarations 7
+'Actual1655.Spectral.residue_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.residue_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.residue_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.odd_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.adjoint_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.actual_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.Spectral.massive_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+spectral modules 18 theorem audits 161
+{"adversaries": {"negative_mass_branch": 1, "odd_pair_multiplicity": 1, "off_circle": 1, "orientation_reversal": 1, "unpaired_nonreal": 1}, "identity_link_N2": {"ap_shifts": 4, "nonreal_multiplicity_each": 96, "paired_pfaffians": 8, "slots": 192, "vacuum_factor_exponent": 48}, "sympy": "1.14.0", "synthetic": {"complex_mixed_tests": 1, "indices": [-6, -4, -2, 0, 2, 4, 6], "kernel_dimensions": [0, 2, 4, 6, 8, 10, 12], "ordered_site_tests": 84}}
+PASS spectral mass and corrected Haar positivity with original YM imports

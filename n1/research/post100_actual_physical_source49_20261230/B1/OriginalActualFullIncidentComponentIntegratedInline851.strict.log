@@ -1,0 +1,22 @@
+'XuGap.NativeSchwartz.originalFullFrozenGeneratorProduct851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalFullMandatoryReadInside851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalFullMandatoryOwnerJoin851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalFullMandatoryQueriesDisjoint851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalFullMandatoryGeneratorProduct851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalFullSelectedActualPayloadEnvelope851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalFullCompulsoryOwnerProductNorm851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalFullCompulsoryOwnerPrice851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedSignedIntegrable851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedSignedComponentBound851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalSelectedSignedL1_851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalActualFullIncidentComponentIntegrated851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

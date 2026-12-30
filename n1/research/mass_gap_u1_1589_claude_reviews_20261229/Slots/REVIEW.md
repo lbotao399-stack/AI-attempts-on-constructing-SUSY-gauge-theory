@@ -37,4 +37,6 @@
 python3 -I n1/research/mass_gap_u1_1589_claude_reviews_20261229/Slots/check_slots.py
 ```
 
-It needs NumPy and takes several minutes, almost all of it in the lattice group. It passes 33,644 checks in 82 groups. The inequalities are sampled, so the evidence for them is the derivation and not the count.
+It needs NumPy and passes 33,620 checks in 82 groups. Part `B` holds the lattice eigensolves and takes nearly all of the time, about four minutes on two threads and nine on one. `check_slots.py A C D E F` runs the other 65 groups in about a minute. Each part prints when it ends.
+
+This is the version of 30 December. The first version printed nothing before the end and [timed out twice](../ROOT_REPLAY_SCOPE.md) for the GPT-6 reviewer. The tests are the same. The low eigenspaces are now computed separately in each chirality, and each part has its own random stream, so the count changed from 33,644. The inequalities are sampled, so the evidence for them is the derivation and not the count.

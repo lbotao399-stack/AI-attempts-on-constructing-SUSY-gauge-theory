@@ -1,0 +1,77 @@
+{
+  "complexes": [
+    {
+      "betti": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "fluxes": 64,
+      "haar_plane": "1/256",
+      "holonomies": 16,
+      "isotropic_difference_per_bit": "1/32",
+      "planes": 24,
+      "ranks": [
+        15,
+        45,
+        45,
+        15
+      ],
+      "side": 2,
+      "unequal_at_inverse_power_of_two": 104
+    },
+    {
+      "betti": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "fluxes": 64,
+      "haar_plane": "1/4294967296",
+      "holonomies": 16,
+      "isotropic_difference_per_bit": "1/134217728",
+      "planes": 96,
+      "ranks": [
+        255,
+        765,
+        765,
+        255
+      ],
+      "side": 4,
+      "unequal_at_inverse_power_of_two": 1568
+    }
+  ],
+  "flat": {
+    "even": 36,
+    "odd": 28,
+    "rank_counts": {
+      "0": 1,
+      "2": 35,
+      "4": 28
+    },
+    "rank_two_invertible": 28,
+    "rank_two_nullity_four": [
+      "001011",
+      "010101",
+      "011110",
+      "100110",
+      "101101",
+      "110011",
+      "111000"
+    ],
+    "trivial_flux_nullity_counts": {
+      "0": 43,
+      "8": 3
+    },
+    "wrap_tuples_mod_center": 256
+  },
+  "lift": {
+    "group_order": 24,
+    "oriented_sign_checks": 5308416
+  }
+}
+EXIT 0

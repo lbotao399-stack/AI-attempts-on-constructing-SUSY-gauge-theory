@@ -1,0 +1,5 @@
+'LatticeGap.FilledWeightFour.advance_ne_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.diff_same_site_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.one_derivative_contact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.spinPair_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFour.gaugePair_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

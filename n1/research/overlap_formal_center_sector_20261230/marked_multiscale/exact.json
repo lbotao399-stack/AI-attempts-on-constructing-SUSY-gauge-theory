@@ -1,0 +1,32 @@
+{
+  "check_budget.py": {
+    "neutral_products": 3691,
+    "scale_pairs": 1722,
+    "site_profiles": 5460
+  },
+  "check_held.py": {
+    "cdf_orders": 6,
+    "duplicate_rank": 2,
+    "score_degrees": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "check_stencil.py": {
+    "ap_shifts": 224,
+    "changed_direction": 28,
+    "corrected_leaves": 1344,
+    "face_chord_lt": "1/1024",
+    "ranks": [
+      2,
+      3
+    ],
+    "sectors": 28,
+    "side": 32
+  }
+}

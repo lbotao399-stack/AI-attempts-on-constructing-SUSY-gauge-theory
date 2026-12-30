@@ -1,0 +1,11 @@
+source closure 2213, declarations 188, kernel client d0da2e648df4a0997453d5b2fb928ddc6cbd581adc59b18c9644775b8e176228
+combined closure 2248, 86 new declarations, kernel client 6864f9bb34184eee8b86423ab7bc1439a52bb3ba35d3a2a1d5073214572081ee
+combined closure 2265, 45 new declarations, kernel client b5a2f201b1823ab831a9ea4f221f10b092cdb8c97ab4dc33b5de167117122152
+combined closure 2308, 115 new declarations, kernel client 617f6c2260bc35be6a1f87a1b359a85b69f8eba0364884501678ecf52c12c7a8
+combined closure 2328, 41 new declarations, kernel client 8b47f6cdb255b9c163554cdb6f8b12fe4449480497a4407f0e9126b60fc34a23
+combined closure 2348, 40 new declarations, kernel client 847d9f27bb6d1a2ae9fb3899a1a3b7f86ea6d4a58f80bf832d8ff869ba680391
+combined closure 2378, 57 new declarations, kernel client b326d03747fd63a446184d07ecece3114dcf79a130532c621604bbe0fd4a45b7
+combined closure 2418, 98 new declarations, kernel client 6f1b49f5791ba65b51212104e404ed3b972267527c7a368d6e9d2bdf75e756fe
+combined closure 2432, 37 new declarations, kernel client 68e8544e8ec36a5cc851c56236c595f264ebc533a8529656924c2050f6547b2b
+combined closure 2448, 38 new declarations, kernel client 966a5f1fc8a99dd8b31850a010bca50805e586e8078dc9ab392fc67f201cc6c2
+Root canonical --sources-only exact2448 recursive pinned modules, 38 new declarations, PASS. U13 independent exact review: forward spectrum and invariant marked vacuum, translation commutation on norm-dense local words extends boundedly, then smooth-domain preservation and adjoint reverse-order weak tests. No vacuum uniqueness or graph density imposed. Author full kernel replay and40 separate statement modules, root no independent whole historical replay. Conditional supplied representation laws only; no mixture decomposition, construction, score or gap.

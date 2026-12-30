@@ -1,0 +1,17 @@
+A_free_link 4 3 adj free 0 link 0.5 1 12,48
+B_r02_link10 4 3 adj rand 0.2 link 1.0 2 12,48
+C_r02_all01 4 3 adj rand 0.2 all 0.1 3 12,48
+C_r02_all03 4 3 adj rand 0.2 all 0.3 4 12,48
+C_free_all01 4 3 adj free 0 all 0.1 5 12,48
+D_r02_cube03 4 3 adj rand 0.2 cube 0.3 6 12,48
+D_r04_link05 4 3 adj rand 0.4 link 0.5 7 12,48
+E_u1_free_link 4 4 u1 free 0 link 0.5 1 4,16
+E_u1_r03_link 4 4 u1 rand 0.3 link 0.5 2 4,16
+E_u1_r03_all01 4 4 u1 rand 0.3 all 0.1 3 4,16
+E_u1_r03_all03 4 4 u1 rand 0.3 all 0.3 4 4,16
+F2_L6_link 2 6 adj rand 0.2 link 0.5 1 12,48
+F2_L10_link 2 10 adj rand 0.2 link 0.5 1 12,48
+F2_L10_all 2 10 adj rand 0.2 all 0.2 2 12,48
+F3_L4_link 3 4 adj rand 0.2 link 0.5 1 12,48
+F3_L5_link 3 5 adj rand 0.2 link 0.5 1 12,48
+F3_L5_all 3 5 adj rand 0.2 all 0.2 2 12,48

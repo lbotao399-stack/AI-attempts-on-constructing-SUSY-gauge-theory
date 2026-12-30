@@ -1,0 +1,7 @@
+# Exact reviewed center-sector finite supplier intake
+
+Original PR #1788 exact head 318271cab45f2f42d7246e23ff65cd4c8a3f5e8c. All 87 research blobs fetched at the exact head and Git hashes matched. Original independently reviewed four lanes and recorded original source/port/donor pins, exact-version Lean checks, the failed/conditional integration steps and explicit errata. Root separately re-ran eight standalone exact checks (flat, Pfaffian source and degree, port-map, topology hessian/perturb/basis/diagnostics), all EXIT0; regenerated flat/exact.json, pfaffian/source.json and pfaffian/degree.json match original JSON objects exactly. U10 independently reviewed exact immutable Pfaffian finite source, row saturation/minors and actual four independent AP-boundary/center adapter scope, ACCEPT. No root clean full Lean recompilation or direct original port-client build. Donor source not redistributed.
+
+The two coordination files have the same prior Git blobs on current main as the original PR base: tasks.json adds exactly one task (no prior 43 entries changed), and COORDINATION.md adds exactly the matching #1655 row. This is provisional metadata, not distinct proof credit. Preserve exact original files; root index regenerated.
+
+Finite source algebra, fixed-background/fixed-N comparisons and explicit obstructions are not an actual equality of inequivalent flux laws, uniform interacting continuum result, direct faithful-center port implementation, or paper steps 02–04 closed. Do not infer a score change.

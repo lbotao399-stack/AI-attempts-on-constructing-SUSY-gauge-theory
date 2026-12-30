@@ -1,0 +1,29 @@
+# Actual charged dimension3 filled: direct massless clipped local trace payment and smaller soft radius
+Signed /root/b7_group. Uses source37 actual selected bare bilinears, D01 exact accepted ff3591 uniform Tangent for charge2 block, fc603b77 undivided low-label composite and dba3c812 higher commutator locality (dual peer ACCEPT). Independent stronger charged-only variant of D01 2c27dc Fejér trace: no local polynomial needed, direct massless clipped centered trace and genuinely smaller physical threshold b_N. Conditional actual soft pressure only; no grade.
+
+At m=0 take actual A=C D, normal GW half-overlap D+D†=2D†D and ΓDΓ=D†. J=C^-1 intertwines Γ with its transpose, as original site-local spin charge. At actual massless charge2 two same-chirality color bilinear block, exact ff3591 selected coefficient gives ||B_i^loc||op≤L a/β_N for fixed true reference and allowed physical periods, actual unit-profile normalization; L fixed absorbs β_r and finite spin/color basis. Write t=a/β_N, assume β_N≥1. Choose clip A_t in actual paired skew frame and K_t=A_t^-1. The pointwise fc603b labelled source-stack proof is unchanged with a replaced by t wherever it was the *clipping and source amplitude* (not physical geometry): use R_i=√t restriction, J_i=B_i^loc/t; low R_j=√t U_j^T. Its exact undivided bound is
+ |N(U)|≤|Pf A_t| r^-V exp[rΣ_i |1/2Tr(K_t B_i)−d_i|
+                     +r²L² t²/4 Σ_{i≠j}||(K_t)_{S_i,S_j}||HS² + c(r,L) l_t].
+Here l_t counts σ<t low skew pairs, and actual physical support distances are measured with unchanged a,ℓ; no change of physical source or vacuum.
+
+## Exact direct clipped local trace for same-chirality at m0
+
+Let S=D†D; P_0 projection onto ker D, P_+=1−P_0, and R=D^-1 on P_+, zero on ker. On P_+, exact GW and normality imply R+R†=2P_+, and Γ R Γ=R†; P_+ commutes Γ. Consequently R−P_+ is exactly Γ-odd on full space. Let g(σ)=min(1,σ/t) incl g(0)=0 and let g(S^1/2) commute Γ. Original inverse orientation on nonzero singular subspace gives K_t= R g(S^1/2) J + K_ker where K_ker is the actual arbitrary chosen unitary paired clipped kernel block, norm≤1/t supported on true kernel (right/left lifted by charge), as follows immediately from skew Takagi A=C D. Then
+ K_t−J = (R−P_+)g J + (g−1)J +K_ker.
+The first term is Γ-exchanging (Γ times matrix equals its negative times Γ^T), and has trace pairing with each same-chirality B_i exactly zero (B_i preserves that chiral form, even for sum of both same-chiral signs). This includes the actual selected mass block mixing M_+,M_− and no opposite-chiral components. The remaining two terms have rank ≤C l_t, op norm≤1+1/t, supported on true low singular sector <t (at exactly σ=t, g=1). Disjoint cell supports imply
+ Σ_i |Tr(((g−1)J+K_ker) B_i)| ≤ L t ||(g−1)J+K_ker||_1 ≤ C L l_t.
+Proof trace duality: align each complex block trace by a unit phase then sum, block-diagonal combined B has op norm≤L t. No number-of-cells factor. For the actual original charge2 prescribed scalar, residual Z4 makes centered singleton scalar zero (or exact original massless centered mean zero); source37 ordinary contact conversion d_i=1/2Tr(J B_i) because B=f^Tg−g^Tf gives 1/2Tr(JB)=−fJg^T, centered ordinary reads rowf rowg+fJg^T. Thus local centered trace in pointwise bound is ≤C l_t. This is a direct clip identity, not a statement that the clipped inverse itself obeys ordinary massless chiral covariance on its entire kernel.
+
+## Smaller soft radius, actual spatial separation preserved
+
+Use dba3 actual fourth-commutator high reciprocal dyadic expansion at physical scale a (not t). Low remainder from singular σ≤2a has singular magnitude ≤C/max(t,σ), including arbitrary clipped kernel unitary. Thus the offdiagonal HS after t² scaling is bounded by C Σ_{σ≤2a} min(1,(t/σ)²). For high shells t_q=2^q a, actual K_t is inverse there, same smooth high reciprocal as dba3; their estimates and dyadic Cauchy, with overall factor (t/a)², give
+ t² crossHS² ≤ C_ℓ [
+    Σ_{σ≤2a} min(1,(t/σ)²)
+       +(t/a)² Σ_{σ≥a}(a/σ)^9 ].
+Sum counts true skew pairs with only fixed multiplicity constants. In particular no dimension loss or implicit change of true physical support separation.
+
+For any integer p∈{2,3,4}, put b=a (t/a)^{1/p}=a β_N^{-1/p}, so b^(2p)=t² a^{2p−2}. For σ≤b all terms from low window bounded by O(1). For b≤σ≤2a,
+ (t/σ)² / (b/σ)^{2p}=(σ/a)^{2p−2}≤2^{2p−2}.
+For σ≥a, (t/a)²(a/σ)^9≤(b/σ)^{2p}. Therefore t² crossHS² + l_t ≤ C Σ_j min(1,(b/σ_j)^{2p}) pointwise. Combine with direct same-chiral trace bound. For B large fixed constant, the p-th soft determinant rho_{Bb}=det((A†A)^p+(Bb)^{2p}I)^(1/(4p)) pays this entire exponential COST relative to |Pf A_t|: for σ≤b, each clip pair factor max(t,σ)≤b and soft factor≥B b, ratio≥B. For σ≥b, concavity log(1+B^{2p}x)≥x log(1+B^{2p}) where x=(b/σ)^{2p}. Choose B independent cutoff, allowed period, U, once actual L,r,ℓ fixed. Result exact undivided pointwise receiver
+                    |N(U)|≤rho_{B a β_N^{-1/p}}(U) r^-V.
+No local centered exponential moment required for this charged class and genuinely weaker soft threshold than fixed B a. Exact original physical expectation bound follows if original #1787 endpoint soft pressure Z_{B a β_N^{-1/p}}/Z0≤exp(CV) on same physical massless gauge law, or its stronger radial PowerProfile with that actual cutoff-dependent radius. This profile is NOT established here. For p=2 the free continuum scale of spectral count is b^4 log(1/b), so b=aβ_N^-1/2 with original β_N∼log(1/a) suppresses the usual p2 marginal logarithm (this is a scaling diagnostic, not proof of interacting profile or uniform period free formula). For p3/4 no free logarithmic issue. General neutral (opposite-chiral axial) trace not paid by this identity; actual uniform physical separation and allowed Tangent period condition remain. No U04 score.

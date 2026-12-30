@@ -1,0 +1,5 @@
+PASS 40 pairs of words, closed or not: the commutator of P_1 is the variation of J; 32 not zero
+PASS 32 pairs of words: the product about the midpoint is graded commutative; 29 not zero
+PASS 12 triples: a*(d*b) -+ d*(a*b) is the variation of J(a,d) b at first order; 12 not zero
+PASS 64 pairs of closed bilinears: the commutator of P_2 is the variation of J under d_1; 42 not zero
+EXIT 0

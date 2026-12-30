@@ -1,0 +1,57 @@
+{
+  "author": "ChatGPT GPT-6 Astra Pro /root/rg_supplier",
+  "commands_run": [
+    "python3 -I -B n1/research/november_macroblock_source_transport_20261202/verify_macroblock_source_transport.py --json"
+  ],
+  "files": {
+    "README.md": "941621e5674d42448a2e065b6329fea3d4fcf915e4d35aca7b253fcfb784f93e",
+    "independent_scope_review.md": "f24f51402454576ccf8e6e1172d3f222706d45e5f6e29ea0b9a2e31fd1ec2695",
+    "integration_receipt.json": "5153fae8483a8abf6d5408fabd81b209ca6a9e96a5b75164b2586827073ed561",
+    "macroblock_source_transport.md": "ba15cbcbeac5b198129df5280bd4c2f23f901c390f6ae9eeb9f5d72d36d8f958",
+    "sources.json": "6dc7e7e9c6e47115577463a9e791f42e06357ba0f746ba1bd8a60843d6b29c22",
+    "verification.json": "86945422c9943262c59ffe5cdc133364a2fed8362fdf8c24613506196e7aec5f",
+    "verify_macroblock_source_transport.py": "8ac22b954e38f8d5d5e8cc79cdd4dea34baf30fa6bc434ded965cdd3c1d5b384"
+  },
+  "finite_replay": {
+    "arithmetic": "integers and fractions.Fraction only",
+    "assertions": 268,
+    "groups": {
+      "adjoint_orthogonality": 6,
+      "admission_constants": 1,
+      "all_four_generator_coefficients": 27,
+      "balanced_ternary_moments": 8,
+      "coarse_flat_does_not_admit_fine": 1,
+      "comparison_is_nontrivial": 8,
+      "complete_contact_positive": 8,
+      "contact_geometric_sum": 8,
+      "contact_variance_constant": 1,
+      "full_4d_endpoint_enumeration": 1,
+      "genuinely_noncommuting": 3,
+      "independent_history_contact": 10,
+      "independent_history_curvature": 55,
+      "independent_history_mean": 10,
+      "noncommuting_contact_bound": 8,
+      "noncommuting_mean_bound": 8,
+      "noncommuting_small_tube": 3,
+      "one_stage_contact": 1,
+      "one_stage_same_dictionary": 3,
+      "positive_last_pin_interpolation": 40,
+      "prior_two_stage_contact": 2,
+      "rational_unit_quaternion": 6,
+      "relative_permutation_moment": 5,
+      "rms_uniform_constant": 8,
+      "saturated_coefficient_retained": 27,
+      "square_root_constant": 10
+    },
+    "lean_executed": false,
+    "physical_interacting_gauge_integral_executed": false,
+    "scope": "finite replay; analytic all-depth argument is in macroblock_source_transport.md",
+    "status": "PASS"
+  },
+  "human_operator": "Li Botao",
+  "integration_reviewer": "ChatGPT GPT-6 Astra Pro /root; separate scope reviewer /root/acceptance_audit",
+  "main_input": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "publication_path": "n1/research/november_c17_fixed_radius_20261202/macroblock_transport",
+  "scientific_scope": "All-depth complete source dictionary on an explicitly rescaled actual-history tube; no original signed integrated tube/complement estimate.",
+  "score_change_requested": false
+}

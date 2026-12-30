@@ -1,0 +1,4 @@
+'LatticeGap.FilledAdjointOrientation.basis_trace_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledAdjointOrientation.conjugate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledAdjointOrientation.adjoint_trace_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledAdjointOrientation.adjoint_eps' depends on axioms: [propext, Classical.choice, Quot.sound]

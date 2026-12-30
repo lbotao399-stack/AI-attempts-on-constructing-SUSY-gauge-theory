@@ -1,0 +1,28 @@
+# Exact local anomaly versus curvature-square descent: independent algebraic audit
+Input Algebra exact blob 5d6e73239bb2937d3225e85794f27910c7446791, §§4,6,7, Theorems 2–4; #946 spin2 blob 5e5d406f551f0750448c130d11b67620af3e2341, §§1–3. Same separated-field null quotient, Ward normalization, Spin(4) construction and selected trajectory hypotheses. No independent NP coefficient or grade.
+
+## 1. Actual anomaly data and Jacobi
+Algebra (17) defines r from the gamma-trace spinor J_[β|dotβ|α]=r ε_{αβ} barΛ_dotβ, with barΛ=bar q barφ, and fixes
+q_α R_{β dotβ}=J_{β dotβ α}−(4r/3) ε_{αβ} barΛ_dotβ.
+Equation (18) gives X=Θ_μμ+(3/2)∂·R=−bar r F/a and bar X=Θ_μμ−(3/2)∂·R=−r bar F/a. Here F,bar F are scalar top components of charged bilinear multiplets, not curvature tensors F_{ab}. Algebra Theorem 3 proves all r,bar r,F,bar F,X,bar X nonzero from charged bilinear logarithmic running and a contradiction of simultaneous conservation/tracelessness. It does not evaluate r. Corollary 2 determines short-distance anomaly pair in terms of 96 r bar r b_witness, with scalar cross pairing only. This is the actual FZ-type scalar descendant anomaly.
+
+Define U_{++}=∂_+^{dotα}R_{+dotα}, B_{+++}=∂_+^{dotα}J_{+dotα+}. With ε_{+-}=1, the highest projection removes the gamma trace exactly: q_+ U_{++}=B_{+++}. Algebra (33) gives
+q_γ J_{+dotα+}=(2ra/3) ε_{γ+} ∂_{+dotα} barφ,
+since ε_{++}=0. Thus q_+ J highest =0 while q_- J highest=−(2ra/3)∂_+ barφ. But q_γ B_{+++}=0 for either γ exactly, because ∂_+^{dotα}∂_{+dotα}=0 by the antisymmetric dotted invariant form and commuting derivatives. No equations of motion or contact removal are used in this cancellation. Therefore the full same-handed q± Jacobi constraints on q_-O=κ B, q_+O=0 hold for every κ independently of nonzero r.
+
+Explicitly #946 has q_a K_{bcd}=u O_{abcd}+v(ε_ab U_cd+ε_ac U_bd+ε_ad U_bc), u≠0. The difference q_-K+++−q_+K-++=−4vU++, so q_-O++++=4v B/u. All anomaly terms disappear in this projection. Applying q± again is consistent for arbitrary v (including zero). Mixed-handed {q,bar q} on K,O does not close this coefficient: it expresses combinations of new bar-q descendants of K,O (outside the explicit Algebra table 𝔐) and known current descendants. There is no independent equation for those new spin2 multiplet descendants in the pinned inputs. Exact chiral Jacobi therefore cannot turn r≠0 into κ≠0.
+
+## 2. Fixed-scheme underdetermination, not only scheme ambiguity
+The actual two-point Ward identity of #946 (4) uses K (odd), R (even) and a SUSY-invariant selected vacuum. Its terms are qK–R and K–qR. At each nonzero Euclidean separation the stabilizer is diagonal SU(2): O spin2 cannot pair with R spin0⊕1; K spin3/2 cannot pair with barΛ spin1/2. Hence
+<K_{bcd}(x) J_{e dot e a}(0)>=v[ε_ab<U_cd R>+ε_ac<U_bd R>+ε_ad<U_bc R>].
+The r-dependent term vanishes independently of its value; this projects out the spinor gamma trace rather than showing r=0. Current conservation is compatible with the right side because the divergence of a rotational R two-point is a gradient and its curl vanishes. Thus the measured mixed KJ correlator and nonzero curl norm are the independent data needed for v.
+
+One can make the underdetermination of scalar anomaly data explicit. For separated points write C_{μν}(x)=A(s)δ_{μν}+B(s)x_μx_ν, s=x². Then
+∂^μ C_{μν}=x_ν[2 A′+2s B′+5B],
+∂_ρ C_{μν}−∂_μ C_{ρν}=(2A′−B)(x_ρδ_{μν}−x_μδ_{ρν}).
+Algebra (18) fixes the longitudinal divergence by scalar anomaly correlators, not the transverse curl. Indeed δC_{μν}=(δ_{μν}∂²−∂_μ∂_ν)f(s) has identically zero divergence but generally nonzero curl: its curl equals (δ_{μν}∂_ρ−δ_{ρν}∂_μ)∂²f. This is a tensor-level underdetermination demonstration, not a claim an arbitrary added f preserves every positivity/correlation constraint of the interacting theory. To infer v in the fixed scheme one needs a dynamical input beyond longitudinal anomaly data even if R itself is perfectly normalized. E.g. the transverse denominator and KJ numerator must be measured on the same normalized history as in #946. The FZ top anomaly scalar does not transform as the (2,0) curvature square. No Lorentz-covariant same-dimension linear relation identifies them; a derivative of the scalar top would increase dimension and has vector indices.
+
+## 3. Scheme argument and exact invariant candidates
+For any finite nonzero constant or analytic coupling-dependent normalization f, scale both K and O by f, keeping R,J,φ and Ward charges fixed. u remains unchanged, v↦fv, κ↦fκ, r and anomaly table unchanged. This preserves all pinned algebraic hypotheses and (2),(4) with appropriate transformed correlators. In particular there is no normalization-independent value of κ/r or exact scaling relative to r. At a fixed declared normalization this argument alone does not prove numerical values can be chosen arbitrarily; it proves Ward identities do not select that normalization. The independent transverse/curl and KJ measurements explain the fixed-scheme missing input.
+
+A scale-independent invariant check instead compares ||q_-O(h)Ω||²/||O(h)Ω||² = |κ|² ||B(h)Ω||²/||O(h)Ω||² in the selected Hilbert domain, where O finite scaling cancels. Comparing this with a scalar anomaly norm ratio may be meaningful once both have defined nonzero denominators, but there is no equality forced by the actual pinned algebra; the two belong to distinct Spin(4) channels. No claim of κ nonzero, actual all-orders equality, or NP correction follows from the nonzero r and scalar trace anomaly alone.

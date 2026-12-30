@@ -1,0 +1,9 @@
+2026-12-30; authorized isolated remote CPU, nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o SupportedVersions.olean SupportedVersions.lean; EXIT=0.
+Source SHA256 8392ebcb15c3515335b60deb45bbc2f61bc2ff8513c9d235246fd59fe49e206f
+Olean SHA256 b97a09d70e6b6304f81001890c1884895f462adc87e77e21f47a73b234faff72
+Imported SectorAssembly.olean SHA256 e499eb684d64ddcf6af7df67460f6925265cda712ed655d38066b7354372523f
+Compiler emitted only unused section variable linter warning.
+'DotD12Version.eqOn_restricted_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Version.selected_word_versions' depends on axioms: [propext, Classical.choice, Quot.sound]

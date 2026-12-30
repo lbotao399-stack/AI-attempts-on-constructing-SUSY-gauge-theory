@@ -1,0 +1,265 @@
+{
+  "scope": "Exact immutable suppliers for the original regular reference, complete native Majorana integration and actual forward source transport",
+  "sources": [
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Fixed negative mass, curvature-only mask, positive Z_* and nu_*",
+          "lines": [
+            3,
+            10
+          ]
+        },
+        {
+          "declaration": "Translation of the original thermal seam and rows",
+          "lines": [
+            54,
+            64
+          ]
+        }
+      ],
+      "git_blob": "4af039023067850ad9e10fc76eeb8254ca5bb20c",
+      "line_count": 83,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/regular_reference_ward_moments.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Actual curvature-only regular reference, translation and fixed-mass domain",
+      "sha256": "36f8449f16bb0722e91d4cfd5cfbc9df332c2c2e0a9e17c3029c6f7cc53496d4",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/regular_reference_ward_moments.md"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Original Wilson square, complete onsite mask and uniform singular floor",
+          "lines": [
+            5,
+            24
+          ]
+        },
+        {
+          "declaration": "Equation (2), native complete bordered source coefficient and orientation",
+          "lines": [
+            38,
+            52
+          ]
+        }
+      ],
+      "git_blob": "440bac935b578fab96dcc602dd2b8859c48f36cc",
+      "line_count": 84,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/sparse_wilson_majorana_endpoint.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "All-field regular gap, complete skew border and physical charge orientation",
+      "sha256": "a1b528a94aa3e17b0df2a59a2c5c84dc498b4f10e47709ef5ba52df8337adbcd",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/sparse_wilson_majorana_endpoint.md"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Entire native source border, paired spectrum, equation (2) and complete outer-circle bound",
+          "lines": [
+            14,
+            38
+          ]
+        }
+      ],
+      "git_blob": "8c61231e1e4aa380d4eea57afd739e385654e0a9",
+      "line_count": 64,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/saturated_odd_source_locality.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Outer-circle bound for arbitrary rows with full regular contacts and saturation",
+      "sha256": "711bf45cc5eb9492f64f88e9eb5b9ebe68f6393ba6a1137080aca71d72ff8f66",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/saturated_odd_source_locality.md"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Exact native negative Gaussian, original top-coefficient order, charge normalization and equation (1)",
+          "lines": [
+            3,
+            36
+          ]
+        }
+      ],
+      "git_blob": "b48691c45e93b881f849d6f21be696a7762afe6e",
+      "line_count": 69,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/november_qcd_spectator_saturation.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Original negative Majorana Gaussian, packet order and charge normalization",
+      "sha256": "86a852cf8b067e9afeba98b1c3c957138a7c0aa49847aafe669bf5cd96de7d49",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/november_qcd_spectator_saturation.md"
+    },
+    {
+      "commit": "e06f7e5fc21501a25af30fe8ba3a90ac63f25271",
+      "declarations": [
+        {
+          "declaration": "Equation (1), compact-lambda uniformity and N>=2ceil((log beta)^2)",
+          "lines": [
+            3,
+            9
+          ]
+        },
+        {
+          "declaration": "Two-sided periodic pressure comparison and same-box cancellation",
+          "lines": [
+            41,
+            60
+          ]
+        }
+      ],
+      "git_blob": "322314c45a169ae2df0b9dc7c80bd7716947bbef",
+      "line_count": 75,
+      "path": "n1/research/october_ym_majorana_20261124/wilson/signed_window/pure_su2_pressure_ratio.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Actual periodic pure two-stiffness pressure with inherited eventual threshold",
+      "sha256": "20084c79c9d32bdaf786bb1e3f007b392cac325a3d97d5e0fbb76c4dfb60ce09",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e06f7e5fc21501a25af30fe8ba3a90ac63f25271/n1/research/october_ym_majorana_20261124/wilson/signed_window/pure_su2_pressure_ratio.md"
+    },
+    {
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "declarations": [
+        {
+          "declaration": "shift_u",
+          "lines": [
+            97,
+            98
+          ]
+        },
+        {
+          "declaration": "singleHop, hop_u and bareD",
+          "lines": [
+            129,
+            150
+          ]
+        }
+      ],
+      "git_blob": "44930e4ba24788119949e6a52a8a2cb117323f99",
+      "line_count": 183,
+      "path": "proof/YM/QCD/Lattice/Stencil.lean",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "role": "Exact Wilson hopping coefficients and unitary shifts; recipient seam compatibility supplied separately",
+      "sha256": "a2a716763f37f2ccb383cc21d3cebbcbab1e3e2c08bc49bcb57888c872cbbc63",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/QCD/Lattice/Stencil.lean"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Finite Gaussian identity and exact Wilson stencil matching at adjoint image links, same mass and spin seam",
+          "lines": [
+            7,
+            15
+          ]
+        }
+      ],
+      "git_blob": "16e8df85a8cf3c6a30cb9577a6145cc75a379214",
+      "line_count": 33,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/november_qcd_source_review.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Exact adjoint recipient Wilson stencil after matching mass, spin and original seam",
+      "sha256": "032988394c3bce6f33606d0496ecc6fdad7e0c7f0d0a7fae2d5773f41c2ae373",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/november_qcd_source_review.md"
+    },
+    {
+      "commit": "c66d4af9e075bc516e8b88b4318e7d1a9bca5c34",
+      "declarations": [
+        {
+          "declaration": "Actual Branches-normalized forward kernel and SU(2) noise tail",
+          "lines": [
+            1,
+            50
+          ]
+        },
+        {
+          "declaration": "All-tag predictor, exact cap/noise recursion and full finite dependency footprint",
+          "lines": [
+            121,
+            215
+          ]
+        },
+        {
+          "declaration": "Complete source norm, terminal-Haar interpretation and physical scope",
+          "lines": [
+            217,
+            291
+          ]
+        }
+      ],
+      "git_blob": "7461cd8c3a97a8bba920a3cd017b03261053ee49",
+      "line_count": 291,
+      "path": "n1/research/november_c17_fixed_radius_20261202/macroblock_transport/forward_noise_source_transport.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Actual tagged forward law, finite dependency footprint and normalized SU2 noise tail",
+      "sha256": "28495f40c296a0f190d3b85ae83051fa3c793b279fcd040b4d114f1b63d77519",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c66d4af9e075bc516e8b88b4318e7d1a9bca5c34/n1/research/november_c17_fixed_radius_20261202/macroblock_transport/forward_noise_source_transport.md"
+    },
+    {
+      "commit": "f58bb8492022d9c07403c394197209f084f2117a",
+      "declarations": [
+        {
+          "declaration": "Original means, contact recurrence, complete generating polynomial and normalized interpolation",
+          "lines": [
+            16,
+            75
+          ]
+        },
+        {
+          "declaration": "Full history tube, uniform mean/contact error and exterior decomposition norm",
+          "lines": [
+            230,
+            274
+          ]
+        }
+      ],
+      "git_blob": "a42955e6b16c0d0dc97080ec853e35206350986d",
+      "line_count": 329,
+      "path": "n1/research/november_c17_fixed_radius_20261202/macroblock_transport/macroblock_source_transport.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Complete source dictionary, positive contact, all-depth tube bounds and exterior norm",
+      "sha256": "ba15cbcbeac5b198129df5280bd4c2f23f901c390f6ae9eeb9f5d72d36d8f958",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f58bb8492022d9c07403c394197209f084f2117a/n1/research/november_c17_fixed_radius_20261202/macroblock_transport/macroblock_source_transport.md"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Signed/absolute/clipped intensive pressure costs; audit context only",
+          "lines": [
+            39,
+            62
+          ]
+        }
+      ],
+      "git_blob": "9fa5b85622e8323bf8e9eb9612ac14a36bea2e0b",
+      "line_count": 80,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/endpoint_pfaffian_pressure.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Audited comparison only: signed/absolute pressure costs; not used to remove Z_*/|Z_N|",
+      "sha256": "4e5b816884c7c6ad49b8ce31a6f21ebd86fb5d3dadd49ff71beb9eb558624d83",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/endpoint_pfaffian_pressure.md"
+    },
+    {
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "declarations": [
+        {
+          "declaration": "Adjoint curvature proxy and full onsite weights; only the curvature argument is imported",
+          "lines": [
+            12,
+            18
+          ]
+        }
+      ],
+      "git_blob": "77f6a24d472232ea575879f91d0e46cfab7728f2",
+      "line_count": 83,
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/anchored_wilson_majorana_phase.md",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "role": "Adjoint curvature proxy only; beta-dependent box anchors and moving mass-path mask are not used",
+      "sha256": "6099f716573a9e3847bb080bc3b096f548fcdfe35120ea45fca443ec8b58e0d7",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/34fc34ff52a87cc1167109fe04b976ed222040a9/n1/research/openai_november_reproduction_20261201/majorana_elimination/anchored_wilson_majorana_phase.md"
+    }
+  ],
+  "supplier_status": "PR268 sources retain their pinned unmerged status; donor source inspection is not a new Lean build",
+  "verified_git_blob_count": 11
+}

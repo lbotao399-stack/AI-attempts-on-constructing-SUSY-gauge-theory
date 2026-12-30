@@ -1,0 +1,13 @@
+2026-12-30; isolated remote CPU nice 15.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o BorelSelection.olean BorelSelection.lean; EXIT=0.
+Source SHA256 9457b7ae788bf1ae064728055cfc2297e46b0855826f3d6361c1b04ee8694f0a
+Olean SHA256 446314359eca4ba58cd0671b94d9b23b2291b165d18de4e0bf316acb2ea33225
+Mathlib/MeasureTheory/Constructions/Polish/Basic.olean SHA256 7c6bd2ae617eebc394fc118a6c98d38475a4066d7d44a5203e9373fe53a5cace
+Mathlib/MeasureTheory/Measure/Regular.olean SHA256 c9c902328b843329ff3e19b27942c71d299b5a62922cf191a41293dbfdc9cd2b
+Mathlib/MeasureTheory/Measure/Typeclasses/Probability.olean SHA256 a53bc43a75b5894d7fba339863d94af7c9203426a7656df0a42d368e153941a3
+'DotD12Borel.restricted_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Borel.good_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Borel.good_equiv_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Borel.good_image_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Borel.good_image_compact' depends on axioms: [propext, Classical.choice, Quot.sound]

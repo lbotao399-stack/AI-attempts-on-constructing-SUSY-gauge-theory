@@ -1,0 +1,59 @@
+'Resonant.Space.za' does not depend on any axioms
+'Resonant.Space.sz' does not depend on any axioms
+'Resonant.Space.move' does not depend on any axioms
+'Resonant.Hom.map_sub' does not depend on any axioms
+'Resonant.Block.triangular_right' depends on axioms: [propext]
+'Resonant.Block.triangular_left' depends on axioms: [propext]
+'Resonant.Block.schur_reduce' does not depend on any axioms
+'Resonant.Block.schur_reconstruct' depends on axioms: [propext]
+'Resonant.Block.solve_iff' depends on axioms: [propext]
+'Resonant.Block.kernel_iff' depends on axioms: [propext]
+'Resonant.Block.lift_inverse' depends on axioms: [propext]
+'Resonant.Block.restrict_inverse' depends on axioms: [propext]
+'Resonant.Block.invertible_iff' depends on axioms: [propext]
+'Resonant.Block.schur_intertwines' does not depend on any axioms
+'Resonant.Coord.neg_mul' does not depend on any axioms
+'Resonant.Complex.real_zero' does not depend on any axioms
+'Resonant.Complex.zero_re' does not depend on any axioms
+'Resonant.Complex.neg_zero' does not depend on any axioms
+'Resonant.Complex.conj_zero' does not depend on any axioms
+'Resonant.Complex.real_add' does not depend on any axioms
+'Resonant.Complex.conj_conj' depends on axioms: [propext]
+'Resonant.Complex.conj_neg' does not depend on any axioms
+'Resonant.Complex.neg_neg' depends on axioms: [propext]
+'Resonant.Complex.add_neg' does not depend on any axioms
+'Resonant.Complex.add_comm' does not depend on any axioms
+'Resonant.Complex.mul_comm' does not depend on any axioms
+'Resonant.Complex.mul_neg' depends on axioms: [propext]
+'Resonant.Complex.neg_mul' depends on axioms: [propext]
+'Resonant.Complex.mul_conj' does not depend on any axioms
+'Resonant.Complex.conj_mul' does not depend on any axioms
+'Resonant.Complex.sq_nn' does not depend on any axioms
+'Resonant.Complex.sq_zero_iff' does not depend on any axioms
+'Resonant.Spin.J_sq' depends on axioms: [propext]
+'Resonant.Spin.J_zero' does not depend on any axioms
+'Resonant.Spin.normSq_nn' does not depend on any axioms
+'Resonant.Spin.normSq_zero_iff' depends on axioms: [propext]
+'Resonant.Mat.paired_det' depends on axioms: [propext]
+'Resonant.Mat.paired_det_nn' depends on axioms: [propext]
+'Resonant.Mat.paired_det_zero_iff' depends on axioms: [propext]
+'Resonant.Mat.paired_adjoint' depends on axioms: [propext]
+'Resonant.Mat.gram' depends on axioms: [propext]
+'Resonant.Mat.cogram' depends on axioms: [propext]
+'Resonant.Block.resonant_pair' depends on axioms: [propext]
+'Resonant.Difference.sum_one' depends on axioms: [propext]
+'Resonant.Difference.forward' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.anti' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.unique_inverse' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.ordered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resonant.Difference.put_swap' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.delta_swap' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.mixed_perm' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.factor_out' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.split_mixed' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.misses_mul' does not depend on any axioms
+'Resonant.Difference.triangle' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.cube_bound' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.missing_cost' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.signal_difference' depends on axioms: [propext, Quot.sound]
+'Resonant.Difference.signal_margin' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,10 @@
+R3 ed=0.50 log beta= 38.4: max ell_S1(beta^-1/2)=2.666e+04 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 2.148e+04
+R3 ed=0.50 log beta= 40.0: max ell_S1(beta^-1/2)=5.887e+04 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 4.744e+04
+R3 ed=0.50 log beta= 50.0: max ell_S1(beta^-1/2)=8.346e+06 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 6.726e+06
+R3 ed=0.50 log beta= 60.0: max ell_S1(beta^-1/2)=1.187e+09 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 9.573e+08
+R3 ed=0.50 log beta= 80.0: max ell_S1(beta^-1/2)=2.416e+13 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 1.957e+13
+R3 ed=0.50 log beta=100.0: max ell_S1(beta^-1/2)=4.968e+17 at (eta1,eta2)=(0.05,0.05); (eta1,eta2)=(.25,.25): 4.042e+17
+R3 ed=0.50 log beta=150.0: max ell_S1(beta^-1/2)=3.128e+28 at (eta1,eta2)=(0.10,0.10); (eta1,eta2)=(.25,.25): 2.55e+28
+R3 ed=0.50 log beta=200.0: max ell_S1(beta^-1/2)=2.029e+39 at (eta1,eta2)=(0.10,0.10); (eta1,eta2)=(.25,.25): 1.654e+39
+R3 ed=0.50 log beta=300.0: max ell_S1(beta^-1/2)=8.962e+60 at (eta1,eta2)=(0.10,0.10); (eta1,eta2)=(.25,.25): 7.308e+60
+R3 ed=0.50 log beta=400.0: max ell_S1(beta^-1/2)=4.117e+82 at (eta1,eta2)=(0.10,0.10); (eta1,eta2)=(.25,.25): 3.358e+82

@@ -1,0 +1,12 @@
+# Integration review of the exact #1796 source
+
+Reviewed author head `da735ea434fec71625b17698cd4207d193b18f38` against current main after source audit 42. The exact 64 new source files are preserved. This is an independent integration replay, not an unconditional physical result or new score claim.
+
+- Every one of the 217 cited source table entries matches its stated SHA-256. 211 rows were checked from exact Git blobs already present in the author commit's shallow immutable object pack; the six rows sharing historical SCORE blob `7a93fad7416e4272ccd6da1adb7e3537932176ab` were fetched at pinned revision `efbafbcb5022c49b38caa9f1a00ebfb419678dd5` and independently checked against SHA-256 `831f56f52473832e93e44ce8428a13bbb3fd59f20d633668d48f500d1f959bd4`.
+- Exact source lock for 34 modules (including two previously published period/cover modules) matches `d0c0c859b3653529347e36b9745f5f1421e6952375d0fda6b900fac72273e12d`. The all-new module replay is run from the locked Lean 4.19.0 library roots without using the author's object files.
+- Independently checked the rational reserve factors `(151/150)^8 (17/18)<1`, `(12/17)(1+12/5)=12/5`, the fair-sign cumulants `-2 ξ²` and `16 ξ³`, and the sharp finite perturbation polynomials `7t+3t²` and `91t+105t²+30t³` by exact triangular subset inversion. The tenth-radius lower coefficients are `127/100` and `291/50`.
+- The UV claim deletes only the named collected numerical scalar in the same fixed normalized fit, with actual original signed pair/diagonal transport and conditional short-child and higher-degree analytic estimates; spatial root count depends on fixed physical support, not a full growing period box. The mixed chiral claim uses the same selected vacuum, all fixed sublist limits and common almost-everywhere square, and a bounded scalar shell fee. It proves growth in ordered *fixed window first* limits, not a quantitative growing-window rate or physical nonzero condensate. The unconditioned selected interacting trajectory and same-state normalization are not supplied by these formal hypotheses.
+
+No assessment files or original gate definitions are changed. Original branch history retained and the research index regenerated from current main.
+
+Result: fresh replay PASS 34 sources, 145 distinct checks, 133 package axiom queries rechecked from one import; standard axioms only. Elapsed 352.0 s. See ROOT_LEAN_REPLAY.txt.

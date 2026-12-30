@@ -1,0 +1,11 @@
+2026-12-30; isolated authorized remote CPU nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CyclicCommutant.olean CyclicCommutant.lean; EXIT=0.
+Source SHA256 763a61708dbb6c9af8e4c6f4d176b99fd87938d5cbae29d48a24795a0b4492b0
+Output olean SHA256 c21f2269bf879a039b930000dcca1be5d9a34c8ad7818f04b0f66aa48c9ff8de
+'DotD12Cyclic.commutant_separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cyclic.conjugation_on_commutant_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cyclic.conjugation_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cyclic.commutant_commutes_from_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cyclic.commutant_adjoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cyclic.cyclic_commutant_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]

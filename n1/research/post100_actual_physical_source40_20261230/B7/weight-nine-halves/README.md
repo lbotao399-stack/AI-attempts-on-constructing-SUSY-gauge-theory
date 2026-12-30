@@ -1,0 +1,9 @@
+# Source40: actual weight-nine-halves selected mixed-profile odd dictionary
+Signed /root/b7_group. Narrow strict --trust=0 author replay, 5+12+12 standard axiom reports, no sorryAx. Not full actual #1766 generator proof, no score.
+- Contact: actual original charge color-diagonal fine pair contact zero for different colors, triple centered product under actual three pair zeros, FD/DF one-slot and all distinct cubic colors exact physical Raw equality.
+- OddRead: actual signed six-term epsilon carrier, all three types odd, original U01 ordered_odd_zero at finite 3 spin slots and exact free algebra linear-three-row extension; all three singlet carrier reads vanish pointwise.
+- Mixed: actual smooth closed curvature jet chart omits one independent coordinate in each distinct Bianchi equation, DF right inverse J supplied on ALL 96 raw DF stencils, not a lattice Bianchi identity. Actual FD96+DF80+cubic20=196, lower120, full316. Actual reverse supplied numerical inverse list, top rho/physical engineering coefficient and lower profile factors as in corrected primary note, mixed ordinary/centered equality and original finite odd mean zero. No certificate of actual M or right-inverse numerical construction, actual invariance mathematical note not all formalized.
+- Corrected mathematical note exact3fc24a replaces historical b0c3: primary bare coefficient a_N^-1/2 versus ordinary ren power a_N^+1/2. B1/NP narrow ACCEPT exact corrected note + Contact, NP ACCEPT OddRead; final peer receipts separately transmitted to root.
+- Donors already source35–39: original donor minimized-import Fields and actual contact/charge, ordered matching and previous selected dictionaries and mean. Standard Lean4.19.0, proof source and logs only; no full #1766 replay or conditional bound upgrade.
+
+Publication normalization: temporary source path prefixes removed from logs; original log hashes retained in original-author-manifest.sha256. Exact code bytes unchanged.

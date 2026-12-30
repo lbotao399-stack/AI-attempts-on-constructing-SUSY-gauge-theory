@@ -1,0 +1,36 @@
+A. torus Hodge identity  curl^T curl + d d^T = -Delta_1 (integer matrices)
+  n=3: max|entry of difference| = 0
+  n=4: max|entry of difference| = 0
+  n=5: max|entry of difference| = 0
+B. Dirichlet box: M = curl^T curl + d_I d_I^T (gauge at interior vertices), A = P(-Delta)P; defect A - M = P d_bd d_bd^T P
+   L  #links  defect=bd-vertex-term  lam_min(M,A)  lam_min(A)   lam_min(curl^T curl|W_axial)
+   2      8   max|res|=0   0.857143   7.000000   8.377e-01
+   3     96   max|res|=0   0.782609   3.585786   3.004e-01
+   4    432   max|res|=0   0.705423   2.139325   1.471e-01
+   5   1280   max|res|=0   0.636035   1.413847   8.483e-02
+   6   3000   max|res|=0   0.576145   1.001910   5.407e-02
+   L=6: segments q (direction 0, start (c-m/2, c, c, c)): <q,X q>/|q| for X = M^-1, Landau Pi M^-1 Pi, A^-1, axial K_W^-1; G(Z^4)
+     m=1: M 0.1533  Landau 0.1162  A 0.1529  axial 1.0968  G 0.1549
+     m=2: M 0.1817  Landau 0.1546  A 0.1810  axial 0.7600  G 0.1849
+     m=3: M 0.1967  Landau 0.1778  A 0.1943  axial 0.5901  G 0.2003
+     m=4: M 0.2053  Landau 0.1918  A 0.2020  axial 0.4945  G 0.2097
+     square d=1: M 0.49916  Landau 0.49916  axial 0.49916  A 0.49902  V1(Z^4) 0.5  |d^T j|=0.0e+00
+     square d=2: M 1.35841  Landau 1.35841  axial 1.35841  A 1.35726  V1(Z^4) 1.369312  |d^T j|=0.0e+00
+   7   6048   max|res|=0   0.525022   0.746428   3.688e-02
+   8  10976   max|res|=0   0.481364   0.577338   2.643e-02
+   L=8: segments q (direction 0, start (c-m/2, c, c, c)): <q,X q>/|q| for X = M^-1, Landau Pi M^-1 Pi, A^-1, axial K_W^-1; G(Z^4)
+     m=1: M 0.1540  Landau 0.1161  A 0.1538  axial 1.4334  G 0.1549
+     m=2: M 0.1831  Landau 0.1547  A 0.1827  axial 0.9755  G 0.1849
+     m=3: M 0.1979  Landau 0.1764  A 0.1971  axial 0.7548  G 0.2003
+     m=4: M 0.2066  Landau 0.1899  A 0.2054  axial 0.6304  G 0.2097
+     m=5: M 0.2132  Landau 0.2006  A 0.2105  axial 0.5424  G 0.2160
+     m=6: M 0.2178  Landau 0.2083  A 0.2139  axial 0.4819  G 0.2206
+     square d=1: M 0.49978  Landau 0.49978  axial 0.49978  A 0.49976  V1(Z^4) 0.5  |d^T j|=0.0e+00
+     square d=2: M 1.36620  Landau 1.36620  axial 1.36620  A 1.36590  V1(Z^4) 1.369312  |d^T j|=0.0e+00
+     square d=3: M 2.28577  Landau 2.28577  axial 2.28577  A 2.28332  V1(Z^4) 2.305193  |d^T j|=0.0e+00
+C. large L: lam_min(M,A) = 1/(1+lam_max(dB^T M^-1 dB)) (CG inner solves, rtol 1e-11)
+  L=8: #bd vertices used 2744, lam_max(B,M) = 1.077430, lam_min(M,A) = 0.481364
+  L=10: #bd vertices used 5832, lam_max(B,M) = 1.430035, lam_min(M,A) = 0.411517
+  L=12: #bd vertices used 10648, lam_max(B,M) = 1.788420, lam_min(M,A) = 0.358626
+G(0)=0.1549333902, G(e1)=0.0299333902, G(0)-G(e1)=0.1250000000 (=1/8)
+time 6.1s

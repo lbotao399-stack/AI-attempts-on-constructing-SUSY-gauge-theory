@@ -1,0 +1,42 @@
+# Actual charged coefficient relative local gauge observable; true regularized opposite inverse lower comparison
+
+Source-only, adjacent to97a78394 two-local connected degree bound,03886099 joint leverage, NP d70 and original #1611/1628. Uses same bare pure-sign finite index coefficient and actual neutral local scalar mark in genuine rooted Fixed/Local/Connected source. No full conditional gauge distribution, no arbitrary Borel mark, no unregularized local inverse convergence.
+
+## 1. Exact coefficient relation for one actual neutral local scalar mark
+
+Let H_x be a real/complex bounded gauge-invariant **actual bare local scalar** at a fixed microscopic anchor x, for which the original complete path/read and required fixed derivative root bound are available (finite local stencil or the explicit exponentially local fixed-parameter spectral example below). Use the actual positive raw gauge and same unrefitted pure plus global mass z. Denote
+ Z(z)=Z0^-1∫p_{A=azP_+} dmu,  N_H(z)=Z0^-1∫H_x p_A dmu,
+ L_H(z)=N_H(z)/Z(z) (formal at zero, Z(0)=1).
+The actual neutral root tag for H can be inserted by one distinct square-zero variable u in the exponent at the bare step. Then L_H is EXACT ∂_u log partition at u=0. No need H itself to be positive; it is a true fixed gauge scalar. The first global degree vanishes by mod4 charge for neutral H, and
+  [z²]N_H(z)=a²/Z0∫_{nu=4,ker4} H_x p_* dmu,
+  [z²]Z=Z_{2,+},
+valid at fixed N by original positive sector selection (linearity extends to signed H). Thus exact identity
+   ∫ H_x dPi_+ − M_+ ω_0(H_x)=rho² [z²] L_H(z).          (A)
+Here omega_0 is ordinary true same massless normalized bare functional, no conditioned measure on the charged zero sector.
+
+Apply direct one-local **neutral** version of the rescaled distinguished-root proof97a: at formal global radius R_j=epsilon/(P_N a_j) chosen sufficiently small at fixed plateau and output stop, local H mark radius r_H small polynomial, original raw complete first transfer total absolute bound P_N r_H, actual Local(2) contraction at most L^-2 for the propagated nonconstant part and emitted scalar combined. All ordinary global degree coefficients remain in the actual complete lists. Neutral H can emit numerical scalar at z=0 and at even mass degrees; keep all those scalar terms outside subsequent nonconstant propagation, and in ∂_u log at final output. A constant scalar of H at bare entry is harmless and has no global degree2. There is no second local mark. Hence same total distinguished-root bound P_N r_H(a/a_j)^2 at formal radius R_j, with actual first-step and fixed finite output generator assumptions. Multiplying its degree2 scalar/retained costs by (2rho/R_j)^2 gives P_N r_H rho² a² per step; sum actual step count and terminal connected evaluation as97a, undo r_H only once. Therefore
+   |rho²[z²] L_H(z)| ≤P_N rho² a²                  (B)
+for each such fixed actual local gauge scalar and its allowed actual complete rooted label, uniform anchor. Constants may depend on the actual finite stencil/derivative test, or fixed spectral parameter b. This uses the original same normalized complete coefficient generator, not inference of locality from a matrix operator norm or changed gauge law. If the original Local source class is not established for a new H, (B) remains conditional on that H registration.
+
+Combining (A),(B) gives actual relative local comparison
+  |∫ H_x dPi_+ − M_+ ω_0(H_x)| ≤P_N m².             (C)
+This is a fixed local mark estimate, stronger than merely relative O(P_N(1+M)). If M_+≥c it gives convergence of expectation of that fixed H in the normalized charged coefficient sector to the same ordinary vacuum expectation. It does not claim total variation on arbitrary adaptive gauge neighborhoods: indicator derivatives are not admitted automatically. The mirror same-sign sector follows identically.
+
+## 2. Actual localized regularized opposite inverse observable
+
+Let original H_D=D*D, choose fixed b>0 (not a moving physical mass), define exact matrix
+   G_b=(1−D)D* (H_D+b²)^−1.
+It is bounded and analytic in the literal D,D* on admitted real charts, with original C/Γ orientation. On nonzero height c,
+ G_b= [(c²)/(c²+b²)] G0,  G0=(1−D)D^+,
+and G_b=0 on exact kernel or unit height. All commute the true spectral heights. Thus both G_b and G0 anticommute Γ on the nonzero support, and |G_b|²≤|G0|² as positive matrices. Exact real adjoint, not complex Hermitian continuation by fiat (continue real-coordinate analytic germs/adjoints as original). Use
+   H_{y,b}=Tr(P_y P_- G_b*G_b).
+This is gauge invariant, real nonnegative, bounded by fixed C_b, and has an actual complete exponentially localized path source at y with fixed rate c_b>0. Here is the source binding: D,D* have true absolute weighted row/column kernels from original sign contour. H_D positive bounded, so on real admitted chart (H_D+b²)^−1 has weighted inverse bound at fixed sufficiently small rate via norm perturbation, since minimum b² fixed. For ordered derivatives the inverse derivative is a finite sum of actual inverse-resolvent factors with inserted true derivatives of D,D*, each with complete gauge-link path support; all fixed path/derivative orders and first moments within a fixed smaller rate. To see a literal expansion with complete support rather than only an entry bound, use the Neumann polynomial in I−c_b'(H_D+b²) with spectral norm ≤q_b<1, grouping sufficiently long fixed blocks of its native exponentially local coefficient expansion BEFORE absolute values, then choose smaller weighted rate so grouped row/column sum <1 (same grouped actual P1/H proof). More precisely truncate each native D path with uniform exponential coefficient tail; the resulting fixed-block product has uniformly bounded row/column tail outside a fixed larger radius, and the actual q_b^k sup norm bounds near matrix entries; choose k large and local truncation distance proportional k plus fixed b factors, pay near site count polynomial in k. Then restore tail with original absolute weighted sum, decreasing rate. Each block is a literal fixed-range smooth real function of all its actual read links plus controlled long tail, with original fixed derivative caps by finite product/contour. This is the same actual grouped locality mechanism as original Rotation and earlier P1 selected gap, now with fixed b. No new artificial primitive read or arbitrary pointwise functional calculus. Summing true products yields H_{y,b} as scalar root with fixed b-dependent pre-ratio constants, all actual path read lists and mask corrections; admitting these fixed constants in original Fixed/Sites is the stated source registration (not a uniform b→0 or moving b estimate). Its upper and derivative bounds depend on b and fixed orders only. If needed choose the original delayed plateau allowing these constants before ratio as per existing fixed-observable class; no refit of the selected physical bare theory.
+
+Apply (C) for H_{y,b}. On actual plus index4, opposite chirality has no zero, and j_y=Tr(P_y P_- |G0|²). Positive operator comparison yields
+  ∫ j_y dPi_+ ≥ ∫ H_{y,b} dPi_+
+                   ≥ M_+ ω_0(H_{y,b}) − P_{N,b} m².          (D)
+This is a true relative LOWER comparison for the sector nonzero inverse-square against the massless fixed high/regularized local source, complementing NP d70's upper bound. For the whole spatial sum at any fixed y it is not an arbitrary full propagator sign comparison. Fixed b must be chosen before the cutoff; no exchanging b→0 with a, no relative error divided by M unless explicitly M bounded below.
+
+## 3. Why this does not yet solve the leverage product or raw Ward
+
+In 97a (C), the dangerous scalar feedback is M_+Y_{xy}(0), and the positive sector cross term is ||P_x P_+ G0 P_y P_-||². Whole-column norms can be compared below by (D), but individual cross elements of G0 vs G_b do NOT satisfy a positive termwise comparison; interference of higher and lower heights possible. A fixed local regularized cross observable itself also satisfies (C), but converting it to a lower bound for the full sharp cross contribution on a restricted pair roster would need an actual low remainder estimate. Summing all x removes interference by orthogonality, but then loses needed rooted zero-leverage factor and/or incurs full microscopic volume. Thus (D) is a concrete same-source neutral relative piece, not the wished-for mixed adaptive estimate, not the full local phase Hessian covariance, and not the small exact raw chiral Ward defect in f5c. No grade.

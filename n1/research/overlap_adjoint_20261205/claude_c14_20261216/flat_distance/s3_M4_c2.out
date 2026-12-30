@@ -1,0 +1,6 @@
+M=4 c=2 N=8 x=0.6667: sigma_min(A0)=2.966739e-01 sigma_max=9.989326e-01 ; quad nodes 21
+  s=0 sqrt(lam)||dA||op: root 0.7846/0.7846/0.7846(steps 16/20/24) ; mean 0.5750/0.5750/0.5750(steps 16/20/24) | sup|a|=2.828 [16s]
+  s=1 sqrt(lam)||dA||op: root 0.7791/0.7791/0.7791(steps 16/20/24) ; mean 0.5499/0.5499/0.5499(steps 16/20/24) | sup|a|=2.537 [31s]
+  s=2 sqrt(lam)||dA||op: root 0.9863/0.9863/0.9863(steps 16/20/24) ; mean 0.5752/0.5752/0.5752(steps 16/20/24) | sup|a|=2.846 [46s]
+  s=3 sqrt(lam)||dA||op: root 0.7762/0.7762/0.7762(steps 16/20/24) ; mean 0.5793/0.5793/0.5793(steps 16/20/24) | sup|a|=2.690 [60s]
+time 60.5 s

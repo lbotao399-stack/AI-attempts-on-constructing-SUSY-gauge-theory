@@ -1,0 +1,267 @@
+== 2D U(1) N=18 amp=0.0 c=3 (M=6)
+  ReDinv-1               3.68e-14
+  A-(1+ixY)^-1           2.74e-15
+  Dfl^-1-(1+iK/c)        6.73e-14
+  Dhat^-1-(1+iY/c)       6.45e-14
+  (I-a)                  3.23e-14
+  (I-b)                  4.74e-14
+  A-s_c D_c              2.11e-15
+  R-R*                   9.26e-14
+  Y/c-Kbo-R              5.10e-14
+  A^-1-(1+is(Kbo+R))     7.55e-14
+  Abar-g_sc(Dbar)        2.78e-15
+  c              3.000000
+  x              0.500000
+  s              1.500000
+  normR          0.111748
+  normKbo        3.732051
+  normY_over_c   3.732051
+  xnormY         5.598076
+  sminA          0.175849
+  sminAbar       0.175849
+  sminDbar       0.258819
+  sminD          0.087156
+  bound1         5.686691  5.854314
+  bound2         32.338457  32.338457  5.795555
+  bound3         5.598076  5.765699
+  normA_Abar     0.158100
+  normZ          0.458041
+  gap|Hbar|      1.000000
+== 2D U(1) N=18 amp=0.0 c=9 composite 3x3 (M=2)
+  ReDinv-1               3.68e-14
+  A-(1+ixY)^-1           2.01e-15
+  Dfl^-1-(1+iK/c)        9.33e-15
+  Dhat^-1-(1+iY/c)       4.01e-15
+  (I-a)                  1.65e-15
+  (I-b)                  2.28e-15
+  A-s_c D_c              1.38e-15
+  R-R*                   5.37e-15
+  Y/c-Kbo-R              3.02e-15
+  A^-1-(1+is(Kbo+R))     3.84e-15
+  Abar-g_sc(Dbar)        7.47e-16
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          0.081593
+  normKbo        1.000000
+  normY_over_c   1.000000
+  xnormY         1.800000
+  sminA          0.485643
+  sminAbar       0.485643
+  sminDbar       0.707107
+  sminD          0.087156
+  bound1         2.059126  2.205993
+  bound2         4.240000  4.240000  2.545584
+  bound3         1.800000  1.946867
+  normA_Abar     0.130229
+  normZ          0.391502
+  gap|Hbar|      1.000000
+  telescope ||R - sum_j (c_j/c) Q R_j Q*|| = 1.10e-14   ||R_j|| = 0.111748 0.068882
+== 2D U(1) N=18 amp=0.0 c=9 one-step tree (M=2)
+  ReDinv-1               3.68e-14
+  A-(1+ixY)^-1           2.01e-15
+  Dfl^-1-(1+iK/c)        9.33e-15
+  Dhat^-1-(1+iY/c)       4.01e-15
+  (I-a)                  1.65e-15
+  (I-b)                  2.28e-15
+  A-s_c D_c              1.38e-15
+  R-R*                   5.37e-15
+  Y/c-Kbo-R              3.02e-15
+  A^-1-(1+is(Kbo+R))     3.84e-15
+  Abar-g_sc(Dbar)        7.47e-16
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          0.081593
+  normKbo        1.000000
+  normY_over_c   1.000000
+  xnormY         1.800000
+  sminA          0.485643
+  sminAbar       0.485643
+  sminDbar       0.707107
+  sminD          0.087156
+  bound1         2.059126  2.205993
+  bound2         4.240000  4.240000  2.545584
+  bound3         1.800000  1.946867
+  normA_Abar     0.130229
+  normZ          0.391502
+  gap|Hbar|      1.000000
+== 2D U(1) N=18 amp=0.1 c=3 (M=6)
+  ReDinv-1               1.17e-13
+  A-(1+ixY)^-1           3.00e-15
+  Dfl^-1-(1+iK/c)        4.52e-14
+  Dhat^-1-(1+iY/c)       4.04e-14
+  (I-a)                  1.36e-14
+  (I-b)                  1.09e-14
+  A-s_c D_c              1.90e-15
+  R-R*                   7.91e-14
+  Y/c-Kbo-R              3.99e-14
+  A^-1-(1+is(Kbo+R))     2.49e-14
+  Abar-g_sc(Dbar)        2.53e-15
+  c              3.000000
+  x              0.500000
+  s              1.500000
+  normR          1.068307
+  normKbo        5.665999
+  normY_over_c   5.715903
+  xnormY         8.573854
+  sminA          0.115848
+  sminAbar       0.116855
+  sminDbar       0.173805
+  sminD          0.056665
+  bound1         8.631974  10.160086
+  bound2         73.232963  73.232963  8.630351
+  bound3         8.573854  10.101458
+  normA_Abar     0.198966
+  normZ          0.468696
+  gap|Hbar|      0.744801
+== 2D U(1) N=18 amp=0.1 c=9 composite 3x3 (M=2)
+  ReDinv-1               1.17e-13
+  A-(1+ixY)^-1           2.18e-15
+  Dfl^-1-(1+iK/c)        1.74e-14
+  Dhat^-1-(1+iY/c)       9.88e-15
+  (I-a)                  5.75e+00
+  (I-b)                  5.75e+00
+  A-s_c D_c              1.02e-15
+  R-R*                   9.10e+15
+  Y/c-Kbo-R              4.55e+15
+  A^-1-(1+is(Kbo+R))     8.19e+15
+  Abar-g_sc(Dbar)        1.69e-01
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          4563287255756078.000000
+  normKbo        358733560303431.812500
+  normY_over_c   1.420207
+  xnormY         2.556372
+  sminA          0.364298
+  sminAbar       0.000000
+  sminDbar       0.000000
+  sminD          0.056665
+  bound1         2.745003  8842125319976734.000000
+  bound2         394645617449503854012957458432.000000  78522199300672414751449726058496.000000  8861275263790896.000000
+  bound3         2.556372  8859637468907118.000000
+  normA_Abar     1.000000
+  normZ          0.895684
+  gap|Hbar|      0.103863
+  telescope ||R - sum_j (c_j/c) Q R_j Q*|| = 6.31e+00   ||R_j|| = 1.068307 4563287255756071.000000
+== 2D U(1) N=18 amp=0.1 c=9 one-step tree (M=2)
+  ReDinv-1               1.17e-13
+  A-(1+ixY)^-1           2.29e-15
+  Dfl^-1-(1+iK/c)        1.74e-14
+  Dhat^-1-(1+iY/c)       9.84e-15
+  (I-a)                  2.64e+01
+  (I-b)                  2.64e+01
+  A-s_c D_c              1.04e-15
+  R-R*                   3.71e+16
+  Y/c-Kbo-R              1.86e+16
+  A^-1-(1+is(Kbo+R))     3.34e+16
+  Abar-g_sc(Dbar)        5.11e-01
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          18814915355517264.000000
+  normKbo        3114230606454217.000000
+  normY_over_c   1.462364
+  xnormY         2.632256
+  sminA          0.355138
+  sminAbar       0.000000
+  sminDbar       0.000000
+  sminD          0.056665
+  bound1         2.815807  39280883977348976.000000
+  bound2         29311789462881422017563193245696.000000  171972627076277160155013326045184.000000  13113833424147082.000000
+  bound3         2.632256  39472462731548664.000000
+  normA_Abar     0.998927
+  normZ          0.909634
+  gap|Hbar|      0.103863
+== 2D U(1) N=18 amp=0.3 c=3 (M=6)
+  ReDinv-1               8.70e-13
+  A-(1+ixY)^-1           6.27e-15
+  Dfl^-1-(1+iK/c)        3.22e-13
+  Dhat^-1-(1+iY/c)       2.95e-13
+  (I-a)                  4.67e-14
+  (I-b)                  7.04e-14
+  A-s_c D_c              6.02e-15
+  R-R*                   7.93e-13
+  Y/c-Kbo-R              3.98e-13
+  A^-1-(1+is(Kbo+R))     2.94e-13
+  Abar-g_sc(Dbar)        5.07e-15
+  c              3.000000
+  x              0.500000
+  s              1.500000
+  normR          11.043909
+  normKbo        17.382229
+  normY_over_c   17.824622
+  xnormY         26.736933
+  sminA          0.037375
+  sminAbar       0.038325
+  sminDbar       0.057435
+  sminD          0.017179
+  bound1         26.755627  42.658376
+  bound2         680.819219  680.819219  26.116455
+  bound3         26.736933  42.639206
+  normA_Abar     0.376130
+  normZ          0.539735
+  gap|Hbar|      0.218982
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 4.12e-15  ||R(U^g)-Gc R Gc*|| = 3.97e-13  ||Kbo(U^g)-Gc Kbo Gc*|| = 5.50e-14
+== 2D U(1) N=18 amp=0.3 c=9 composite 3x3 (M=2)
+  ReDinv-1               8.70e-13
+  A-(1+ixY)^-1           7.44e-15
+  Dfl^-1-(1+iK/c)        1.07e-13
+  Dhat^-1-(1+iY/c)       4.55e-14
+  (I-a)                  6.73e-15
+  (I-b)                  7.88e-15
+  A-s_c D_c              2.61e-15
+  R-R*                   8.94e-14
+  Y/c-Kbo-R              4.49e-14
+  A^-1-(1+is(Kbo+R))     1.95e-14
+  Abar-g_sc(Dbar)        9.23e-16
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          4.037925
+  normKbo        2.811594
+  normY_over_c   2.457779
+  xnormY         4.424003
+  sminA          0.220477
+  sminAbar       0.193847
+  sminDbar       0.335106
+  sminD          0.017179
+  bound1         4.535615  12.426985
+  bound2         26.612389  26.612389  5.371442
+  bound3         4.424003  12.329133
+  normA_Abar     0.996034
+  normZ          0.718049
+  gap|Hbar|      0.303402
+  telescope ||R - sum_j (c_j/c) Q R_j Q*|| = 1.20e-14   ||R_j|| = 11.043909 4.237240
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 8.21e-15  ||R(U^g)-Gc R Gc*|| = 4.40e-14  ||Kbo(U^g)-Gc Kbo Gc*|| = 6.86e-15
+== 2D U(1) N=18 amp=0.3 c=9 one-step tree (M=2)
+  ReDinv-1               8.70e-13
+  A-(1+ixY)^-1           6.97e-15
+  Dfl^-1-(1+iK/c)        1.07e-13
+  Dhat^-1-(1+iY/c)       4.36e-14
+  (I-a)                  6.32e-15
+  (I-b)                  7.64e-15
+  A-s_c D_c              2.28e-15
+  R-R*                   8.43e-14
+  Y/c-Kbo-R              4.23e-14
+  A^-1-(1+is(Kbo+R))     2.15e-14
+  Abar-g_sc(Dbar)        7.41e-16
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          4.113963
+  normKbo        2.811594
+  normY_over_c   2.427898
+  xnormY         4.370217
+  sminA          0.223057
+  sminAbar       0.193847
+  sminDbar       0.335106
+  sminD          0.017179
+  bound1         4.483168  12.563853
+  bound2         26.612389  26.612389  5.371442
+  bound3         4.370217  12.466002
+  normA_Abar     0.995438
+  normZ          0.733610
+  gap|Hbar|      0.303402
+[time 3.7 s]

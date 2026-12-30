@@ -1,0 +1,2 @@
+N=96  min_sigma max(tree, Fourier) = 0.2373 at sigma=0.55 (tree 0.2367, Fourier 0.2373); sigma>=1.5: Fourier >= 0.5766
+N=2592  min_sigma max(tree, Fourier) = 0.2373 at sigma=0.55 (tree 0.2367, Fourier 0.2373); sigma>=1.5: Fourier >= 0.5766

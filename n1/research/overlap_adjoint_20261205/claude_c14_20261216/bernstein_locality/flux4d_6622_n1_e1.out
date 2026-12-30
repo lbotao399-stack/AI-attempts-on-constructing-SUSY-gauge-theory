@@ -1,0 +1,8 @@
+## flux.py 4d dims=(6, 6, 2, 2) n=1 s=[0.004, 0.008] link e = (origin, direction 1) amp=0.0  dim=1728; max SU(2) plaquette chord = 0.174311 (2 sin(pi n/N^2) = 0.174311; admitted iff < 0.008333)
+U_e^0: min|H| = 0.82142; index n_+ - n_- = -tr sign(H)/2 = -0; dim ker D = 8 = 4k, k = 2; chirality counts (+,-) = (4,4); next v = 1.6971e-01  [t=2.7s]
+kernel colour weights (e1,e2,e3) = [4.0, 4.0, 0.0]; weight in the (x3,x4)-constant sector = 8.000000 of 8
+fibre z = 0.004*generic: min|H| = 0.82139; dim ker = 8; lowest 4k+4 eigenvalues of D*D: -2.791e-15 6.213e-16 1.697e-01 (every 4th);  sum_{4k lowest} log v /4 = -724.8431  [t=4.8s]
+fibre z = 0.004*e3: min|H| = 0.82136; dim ker = 8; lowest 4k+4 eigenvalues of D*D: -2.666e-15 8.951e-16 1.697e-01 (every 4th);  sum_{4k lowest} log v /4 = -561.5648  [t=6.5s]
+fibre z = 0.008*generic: min|H| = 0.82135; dim ker = 8; lowest 4k+4 eigenvalues of D*D: -1.052e-16 1.014e-15 1.697e-01 (every 4th);  sum_{4k lowest} log v /4 = -233.2581  [t=8.2s]
+fibre z = 0.008*e3: min|H| = 0.82130; dim ker = 8; lowest 4k+4 eigenvalues of D*D: -2.831e-15 9.761e-16 1.697e-01 (every 4th);  sum_{4k lowest} log v /4 = -232.9201  [t=10.0s]
+[t=10.0s]

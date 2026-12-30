@@ -1,0 +1,5 @@
+Exact original head 6de6e0e10e23be60d5b09622b52902da101cf775.
+PASS root immutable source verifier, 11 modules /39 theorems /57 declarations, three parent pins.
+PASS parent source lock 3908 entries independently SHA256 checked against actual source bytes at integration base 8e76a09aafa779c5f47828d5d1c6a19b46b5b558 (unchanged in subsequent exact source snapshot). Errors 0.
+PASS local source list SHA256 3b7e9f4fc6d6c9712cc12be1d1f1c78a73dfd34bdd2da10b8757aaaf85dda993.
+Independent D01 scientific acceptance. Author staged Lean strict replay on 2003 matched upstream sources/reports plus new 57 declarations checked from one import, standard axioms only. Root did not rebuild entire historical closure. Conditional equivalence and countable diagnostic, no physical realization, gate or score change.

@@ -1,0 +1,5 @@
+'LatticeGap.FilledWeightFive.pair_contact_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.second_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.grad_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.fdf_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.fll_no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

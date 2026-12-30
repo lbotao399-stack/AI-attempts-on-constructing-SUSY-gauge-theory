@@ -3,12 +3,14 @@
 
 The lattice operator is built from the U01 definition (gamma matrices, spin
 seams on all four axes, real adjoint links). No file of the packet is imported.
-Needs NumPy. Deterministic. Prints one line per group.
+Needs NumPy. Deterministic. Prints one line per group, as each part ends.
+With arguments, runs only those parts, for example `check_slots.py A C D E F`.
+Part B holds the lattice eigensolves and takes nearly all of the time.
 """
 from __future__ import annotations
 from fractions import Fraction as Q
 from itertools import combinations, permutations, product
-import math, os, sys
+import math, os, sys, time
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ.setdefault(_v, "2")   # small matrices, many threads are slower
 import numpy as np
 
@@ -130,7 +132,12 @@ class Half:
         s.n = S.shape[1]; s.c = S.shape[2]; s.H = signed_wilson(S, fwd); s.w, s.Z = np.linalg.eigh(s.H)
         s.g = np.kron(np.kron(np.ones(s.n), np.diag(CHI).real), np.ones(s.c)); T = s.g[:, None] * ((s.Z * np.sign(s.w)) @ herm(s.Z)); s.Dm = (np.eye(len(T)) + T) / 2
     def low(s, k):
-        v, W = np.linalg.eigh((s.Dm + herm(s.Dm)) / 2); _, h, vh = np.linalg.svd(s.Dm @ W[:, :k], full_matrices=False)
+        # D + D* commutes with the chirality, so each half is diagonalized alone.
+        A = (s.Dm + herm(s.Dm)) / 2; v, W = [], []
+        for sign in (1, -1):
+            j = np.flatnonzero(s.g == sign); a, B = np.linalg.eigh(A[np.ix_(j, j)]); m = min(k + 1, len(j)); C = np.zeros((len(A), m), complex); C[j] = B[:, :m]; v.append(a[:m]); W.append(C)
+        v, W = np.concatenate(v), np.hstack(W); i = np.argsort(v, kind="stable"); v, W = v[i], W[:, i]
+        _, h, vh = np.linalg.svd(s.Dm @ W[:, :k], full_matrices=False)
         return h[::-1], W[:, :k] @ herm(vh)[:, ::-1], np.sqrt(max(v[k], 0))
 def angles(u, alpha):
     x3 = SITES[:, 2]; th = np.array([u * np.cos(np.pi * x3 / 2), u * np.sin(np.pi * x3 / 2), 0. * x3, 0. * x3]); return th + np.pi / N + np.array(alpha)[:, None]
@@ -470,7 +477,12 @@ def group_F():
     val = Q(1) * Q(cnt[0] + cnt[1] + cnt[2], 81) ** 4 * 9; ok("F10 unit mass coefficient 625/(729 sqrt 3)", val == Q(625, 729))
     x = (np.arange(200000) + .5) / 200000; ok("F11 normalized bonds can have a divergent held value", (1 / x).mean() > 12 and abs((2 * x).mean() - 1) < 1e-9)
 
-for f in (group_A, group_B, group_C, group_D, group_E, group_F): f()
-for name in sorted(COUNT, key=lambda s: (s[0], int("".join(ch for ch in s.split()[0][1:] if ch.isdigit())), s)):
-    print(f"{COUNT[name]:6d}  {name}")
+PARTS = {"A": group_A, "B": group_B, "C": group_C, "D": group_D, "E": group_E, "F": group_F}
+want = sys.argv[1:] or list(PARTS)
+if any(p not in PARTS for p in want): sys.exit("parts are " + " ".join(PARTS))
+for p in want:
+    rng = np.random.default_rng([15892, ord(p)])             # each part has its own stream, so it can run alone
+    seen, start = set(COUNT), time.time(); PARTS[p]()
+    for name in sorted(set(COUNT) - seen, key=lambda s: int("".join(ch for ch in s.split()[0][1:] if ch.isdigit()))): print(f"{COUNT[name]:6d}  {name}")
+    print(f"part {p} done in {time.time() - start:.0f} s", flush=True)
 print("PASS", sum(COUNT.values()), "checks in", len(COUNT), "groups")

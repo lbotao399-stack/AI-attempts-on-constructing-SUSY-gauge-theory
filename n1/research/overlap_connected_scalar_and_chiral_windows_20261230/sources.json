@@ -1,0 +1,274 @@
+{
+  "XuGap.ConnectedChiralWindows": {
+    "imports": [
+      "XuGap.Sprint103CloverTransport",
+      "XuGap.Sprint103ConnectedTail",
+      "XuGap.Sprint103Jet",
+      "XuGap.Sprint170Perturbation",
+      "XuGap.Sprint170TaylorPair",
+      "XuGap.Sprint171TerminalWindow"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/ConnectedChiralWindows.lean",
+    "prints": 0,
+    "sha256": "080f7b825637d460b4f2005b6f83d90405ec03f815a98d23b4cb36804bc686d1"
+  },
+  "XuGap.Sprint103CloverTransport": {
+    "imports": [],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103CloverTransport.lean",
+    "prints": 6,
+    "sha256": "ff06cda10bc5b9aaa3484852e478fd36efc9a397583abebc38062bf8fabcfbc5"
+  },
+  "XuGap.Sprint103Collision": {
+    "imports": [],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103Collision.lean",
+    "prints": 7,
+    "sha256": "ffc4d32d7d8f4c3a06a02c1157ecf1e40132e2cef568948ad927a28908491def"
+  },
+  "XuGap.Sprint103CommonVacuum": {
+    "imports": [
+      "XuGap.Sprint103PhysicalTail"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103CommonVacuum.lean",
+    "prints": 4,
+    "sha256": "268a320442cbbe12b5db42b39b9948062bb40f324b1e585e905b12a45d4b53b9"
+  },
+  "XuGap.Sprint103ConnectedTail": {
+    "imports": [
+      "XuGap.Sprint103CommonVacuum"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103ConnectedTail.lean",
+    "prints": 1,
+    "sha256": "0b5e9636ad2f494a2c26ddc174d9f2949ea012d12fc2fa13af2e40a6815a2fe3"
+  },
+  "XuGap.Sprint103Jet": {
+    "imports": [],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103Jet.lean",
+    "prints": 3,
+    "sha256": "8259482ce291c33ebf37da7f54748454886046ad573721df472046f873f4e775"
+  },
+  "XuGap.Sprint103PhysicalTail": {
+    "imports": [
+      "XuGap.Sprint103Collision"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint103PhysicalTail.lean",
+    "prints": 4,
+    "sha256": "c85a016fa6589cbf1af20898fa6445ecc9aa0369480d6912f6c52e21ee4b2a4d"
+  },
+  "XuGap.Sprint110ChiralWindow": {
+    "imports": [
+      "XuGap.Sprint110Exchange",
+      "XuGap.Sprint110ScalarShell"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110ChiralWindow.lean",
+    "prints": 3,
+    "sha256": "f796482e7c91847548f345c0828a22b4f2bfc4ead7d18fc684be3e07ffc74504"
+  },
+  "XuGap.Sprint110Exchange": {
+    "imports": [
+      "XuGap.Sprint110OrderedLimit"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110Exchange.lean",
+    "prints": 3,
+    "sha256": "e1daa63759ecdf43b1a9d2ffda41f40ffdb391253c16d981542a35c3a4c27505"
+  },
+  "XuGap.Sprint110OrderedLimit": {
+    "imports": [
+      "XuGap.Sprint110SamePeriod"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110OrderedLimit.lean",
+    "prints": 5,
+    "sha256": "47a94ccfbe98c4bca2cd7cb04b1b3e8fa0245f2f3b5f7ff2b34ce38307459b3c"
+  },
+  "XuGap.Sprint110RootedJet": {
+    "imports": [],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110RootedJet.lean",
+    "prints": 6,
+    "sha256": "5ed33934b3b15d8ccb93b173c5ceeea48fa4cc5144f29edc760bc8020041822f"
+  },
+  "XuGap.Sprint110SamePeriod": {
+    "imports": [
+      "XuGap.Sprint110RootedJet"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110SamePeriod.lean",
+    "prints": 5,
+    "sha256": "2c8507c01a1f049f29b4768781174ab80163de3ecb24916f78f1ca70fce954df"
+  },
+  "XuGap.Sprint110ScalarShell": {
+    "imports": [],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110ScalarShell.lean",
+    "prints": 3,
+    "sha256": "273ff47dabc526335aee58869b25196a24e3e7b592bf9203da96e9883114620d"
+  },
+  "XuGap.Sprint110Terminal": {
+    "imports": [
+      "XuGap.Sprint110ChiralWindow"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint110Terminal.lean",
+    "prints": 2,
+    "sha256": "5a7a000b5a643af667d57fa12a8f8a99d0e1c482cfd943a644268010e431c702"
+  },
+  "XuGap.Sprint170ConnectedScalar": {
+    "imports": [
+      "XuGap.Sprint170SignedPair",
+      "XuGap.Sprint170SpatialSum",
+      "XuGap.Sprint170FiniteLog"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170ConnectedScalar.lean",
+    "prints": 2,
+    "sha256": "1a8a7c2f7a7539353b4e6ac9d54d989774018e1570808fddaa86fb0045f52428"
+  },
+  "XuGap.Sprint170FiniteLog": {
+    "imports": [
+      "XuGap.Sprint103CommonVacuum"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170FiniteLog.lean",
+    "prints": 3,
+    "sha256": "fd00caeec87c5fe5865d4e286cb94f3fd175f9bbb162b206c8831ad4241e3261"
+  },
+  "XuGap.Sprint170Localization": {
+    "imports": [
+      "XuGap.Sprint170Quadratic",
+      "XuGap.Sprint22LocalizedCover",
+      "XuGap.Sprint103PhysicalTail"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170Localization.lean",
+    "prints": 5,
+    "sha256": "a9b80c2d278997efa042ec227d51788c79950fccaa283af6fabd9d9a0f48ec66"
+  },
+  "XuGap.Sprint170Perturbation": {
+    "imports": [
+      "XuGap.Sprint170ConnectedScalar"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170Perturbation.lean",
+    "prints": 2,
+    "sha256": "8c33d6d685ac340b96cc762c43453b0b8cfe680e570fe1a1e355e96e73cd6111"
+  },
+  "XuGap.Sprint170Quadratic": {
+    "imports": [
+      "XuGap.Sprint103Collision"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170Quadratic.lean",
+    "prints": 4,
+    "sha256": "5ed3ccd4be86564c7dae1aae0f322dd41b9a27ce95f67c94b66d1018394f5275"
+  },
+  "XuGap.Sprint170SignedPair": {
+    "imports": [
+      "XuGap.Sprint170Quadratic"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170SignedPair.lean",
+    "prints": 4,
+    "sha256": "e263a01de4d9a609536b9f70cac6147fe205ffe01b5906ba53e83df41f09a05a"
+  },
+  "XuGap.Sprint170SpatialSum": {
+    "imports": [
+      "XuGap.Sprint170Localization"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170SpatialSum.lean",
+    "prints": 2,
+    "sha256": "302c73c6784ad6a728e01f6e66be0fa18ff728bdc3af2cca065b2861f908149b"
+  },
+  "XuGap.Sprint170TaylorPair": {
+    "imports": [
+      "XuGap.Sprint170Localization"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint170TaylorPair.lean",
+    "prints": 3,
+    "sha256": "5eb36b59077104be1eda8ed11fa9c5461c505c6a6f17a57163f56a67cfd2b124"
+  },
+  "XuGap.Sprint171Extraction": {
+    "imports": [
+      "XuGap.Sprint110Terminal"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Extraction.lean",
+    "prints": 4,
+    "sha256": "836b9c88cc53f88766258ecb27e935725236468f143193f3938442bbbc427059"
+  },
+  "XuGap.Sprint171Finite": {
+    "imports": [
+      "XuGap.Sprint171Perturbation",
+      "XuGap.Sprint171Window"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Finite.lean",
+    "prints": 4,
+    "sha256": "e4847e50ff26ff93680c2d17265600027116a559b9e13030a4c0f8655a41bcc4"
+  },
+  "XuGap.Sprint171Grid": {
+    "imports": [
+      "XuGap.Sprint171MixedJet"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Grid.lean",
+    "prints": 8,
+    "sha256": "fc94066317c1dd8d740c18382ced6da7d1f13c1d42f1e6df0af98228190e915e"
+  },
+  "XuGap.Sprint171Margin": {
+    "imports": [
+      "XuGap.Sprint171Window"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Margin.lean",
+    "prints": 2,
+    "sha256": "ebbdbaecdd48d47d553e37f9d8110513ad509455390f36955d8bf9c24a6b13fc"
+  },
+  "XuGap.Sprint171MixedJet": {
+    "imports": [
+      "XuGap.Sprint171Extraction"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171MixedJet.lean",
+    "prints": 6,
+    "sha256": "d25b48a6a413454f9c79b47734fa1475a00d410c9104db9d4ead07f08694ac75"
+  },
+  "XuGap.Sprint171NoVolume": {
+    "imports": [
+      "XuGap.Sprint171Truncation"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171NoVolume.lean",
+    "prints": 6,
+    "sha256": "838c6ea10930d2f4584c01793dc722d7ad40f8cc82d6f894c003812bb78ad60c"
+  },
+  "XuGap.Sprint171Perturbation": {
+    "imports": [
+      "XuGap.Sprint171MixedJet"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Perturbation.lean",
+    "prints": 7,
+    "sha256": "6b656fe8b39fbc91346c45e3de69c8b80e0a80bf37f70ce493aed906bb098221"
+  },
+  "XuGap.Sprint171TerminalWindow": {
+    "imports": [
+      "XuGap.Sprint171Finite",
+      "XuGap.Sprint171NoVolume"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171TerminalWindow.lean",
+    "prints": 6,
+    "sha256": "b5969b7300cc3adc793b5f2ddfdc1f7329a31911d5968b4ee0fc364094cb9ffd"
+  },
+  "XuGap.Sprint171Truncation": {
+    "imports": [
+      "XuGap.Sprint171Margin"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Truncation.lean",
+    "prints": 8,
+    "sha256": "a7ea7ba4cf4e1a978df1eb45dd0cc9d7ed77395d45fad538607e1f8d77649000"
+  },
+  "XuGap.Sprint171Window": {
+    "imports": [
+      "XuGap.Sprint171Grid"
+    ],
+    "path": "n1/research/overlap_connected_scalar_and_chiral_windows_20261230/XuGap/Sprint171Window.lean",
+    "prints": 5,
+    "sha256": "841f417920253236c494868d760813d564a775490c25df5ec2c5cca5677a82dc"
+  },
+  "XuGap.Sprint22LocalizedCover": {
+    "imports": [
+      "XuGap.Sprint22PeriodMesh"
+    ],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22LocalizedCover.lean",
+    "prints": 7,
+    "sha256": "1bb177c3622d39394ecfcc7d36a51c60f184d17e2e3de7487c036ed43ffd613e"
+  },
+  "XuGap.Sprint22PeriodMesh": {
+    "imports": [],
+    "path": "n1/research/mass_gap_charged_comparison_and_connected_expansion_20261229/XuGap/Sprint22PeriodMesh.lean",
+    "prints": 5,
+    "sha256": "b559a26571e7283ac0d7d5a1f058d378220d9dca6681653c6e348f44951af148"
+  }
+}

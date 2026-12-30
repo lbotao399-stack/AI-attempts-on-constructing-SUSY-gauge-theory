@@ -1,0 +1,83 @@
+{
+  "id": "overlap-formal-center-sector-20261230",
+  "title": "Adjoint overlap formal port: center-sector and zero-mode-safe source interfaces",
+  "milestone": "D11",
+  "route": "adjoint_overlap",
+  "priority": 2,
+  "entry_level": false,
+  "summary": "Supply a standalone adjoint replacement or exact obstruction for the faithful-center arguments in #1639. Relate the finite construction to D11, the existing A09 law and the source conventions in #907. Identify which hypotheses of paper steps 02–04 remain open.",
+  "prerequisites": [
+    "Read the current November priority, #268 handoff, repository instructions, #1655, #907 with merged packet #936, and the frozen #1639 port.",
+    "Inspect yang-mills-group/OpenAI-chiral-20261115 at 986dd35e0c0c930b90b0cd5886fb066ff7126be0. Trace the original declarations and the port assembled from the pinned edits without redistributing donor text."
+  ],
+  "deliverables": [
+    "Map the exact donor declarations, dependencies and failures under adjoint SU(2). Separate repairs already in the port from new proofs, counterexamples and open estimates.",
+    "Give typed finite center, flux and zero-mode source results with a minimal standalone client or explicit integration instructions for #1639.",
+    "Supply Lean 4.19 checks, exact symbolic replay and a separately attributed technical review. Record actual tools, build pins, commands and any failed targets, distinguishing the port's Lean 4.32.0 environment."
+  ],
+  "acceptance": [
+    "Keep equal even periods, four antiperiodic fermion seams, the admissible gauge weight, the original half overlap and one oriented Majorana Pfaffian. Retain all undivided saturation coefficients and state every normalization hypothesis.",
+    "Distinguish link sign changes, flat holonomies and nonexact external flux. Identify the first missing estimate for the physical comparison and separate fixed backgrounds from integrated laws.",
+    "Reproduce the exact finite claims with original source pins and axiom audits. New Lean proofs use no sorry or added axioms."
+  ],
+  "excluded_claims": [
+    "No equality of inequivalent flux weights from local invariance, division by a zero vacuum, or replacement of a massless denominator by a positive-mass one.",
+    "No change to ownership of #305, #907, #908 or #1639, shared port or article edits, regrading, continuum or mass-gap claim."
+  ],
+  "depends_on": [],
+  "source_commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+  "sources": [
+    {
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/milestones/catalog.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_adjoint_20261205/four_space_center_surfaces.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_d11_nonexact_center_flux_20261226/README.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_d11_nonexact_center_flux_20261226/sources.md",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "n1/research/overlap_d11_nonexact_center_flux_20261226/Flux.lean",
+      "ref": "2132234d97c878a75827fbc268fe8642d228f42d"
+    },
+    {
+      "path": "formal/README.md",
+      "ref": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5"
+    },
+    {
+      "path": "formal/upstream.json",
+      "ref": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5"
+    },
+    {
+      "path": "formal/port.py",
+      "ref": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5"
+    },
+    {
+      "path": "paper/claims.json",
+      "ref": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5"
+    }
+  ],
+  "file_scope": [
+    "n1/research/overlap_formal_center_sector_20261230/"
+  ],
+  "issue_number": 1655
+}

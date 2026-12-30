@@ -1,0 +1,17 @@
+'LatticeGap.FilledClosedSmoothJetCoordinates.restrict_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.complete_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.complete_bianchi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.complete_isClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.complete_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.selector_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledClosedSmoothJetCoordinates.selector_row_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

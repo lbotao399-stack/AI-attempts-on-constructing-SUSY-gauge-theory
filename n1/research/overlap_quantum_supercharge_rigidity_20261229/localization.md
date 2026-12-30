@@ -64,7 +64,7 @@ An instanton-type term lowers `N` by 4 and `r` by 3 and raises `b` by 1. So it k
 
     (5,8;b) → (2,2;b+1),    (7,14;b) → (4,8;b+1),    (7,18;b) → (4,12;b+1),    (8,22;b) → (5,16;b+1),    ….
 
-In the table of §4 each class that is a first member has its source at `N+4` in the table, or on a line above if `N+4 > 22`, with the one exception `(2,2;0) = S`. The first of these elements is the number `κ` of physical.md §6.
+In the table of §4 each class that is a first member has its source at `N+4` in the table, or on a line above if `N+4 > 25`, with the one exception `(2,2;0) = S`. The first of these elements is the number `κ` of physical.md §6.
 
 ## 4. Where the lines begin
 
@@ -81,13 +81,14 @@ Since `ρ` maps everything to colourless letters, the classes for small `b` can 
 | 18 | (2,8), (5,5) |
 | 20 | (4,6), (7,3), **(4,4)** |
 | 22 | (2,10), (5,7) |
-| other `N ≤ 22` | none |
+| 24 | (4,6), (4,8), (7,3), (7,5) |
+| other `N ≤ 25` | none |
 
 All are scalars. The line `(4,8)` begins at `b = 2` and `(4,12)` at `b = 4`. The other lines that occur here begin at the smallest `b` of the right parity. The class `(4,4)` at `N = 20` is the first one of the line `(4,12)`. It is new, and it was required by the index: the signed number of classes is the coefficient of
 
     I(p,q) = Σ_{k≥0} (pq)^{k(k+1)/2},
 
-formula (146) of [arXiv:2306.01039](https://arxiv.org/abs/2306.01039). So it is one at `N = 0, 2, 6, 12, 20, …` and zero elsewhere, which the table satisfies.
+formula (146) of [arXiv:2306.01039](https://arxiv.org/abs/2306.01039). So it is one at `N = 0, 2, 6, 12, 20, …` and zero elsewhere, which the table satisfies. The rows 24 and 25 were computed once, in two hours, and are not part of the commands in the README.
 
 *What was known.* The classes through `N = 14` were found on the one-loop page by Budzik et al. In §8.2 they conjecture the lines `(2,2)` and `(5,8)` for all `b`, their (8.12) and (8.13), with the instanton pairing between them. They also conjecture a class with seven ghosts at `p⁸q⁸` as a partner of the one at `p⁶q⁶`. The calculation confirms this class. §§2–3 prove the two lines for all but finitely many `b` on the one-loop page. The further lines, the class at `p¹⁰q¹⁰`, and the reason for the lines are what this note adds.
 
@@ -112,7 +113,7 @@ Let `g` be simple with Cartan subalgebra `h`, positive roots `α` (real, as func
 
 Since `D` is a page differential, `D² = 0`. For rank two or more this is an identity between different roots. It was checked independently on random jets for `A_2, A_3, B_2, C_3, G_2`, and it fails if the roots get random weights.
 
-The coupling matrix `Σ_α α_aα_b log β_α` in `W` is that of a one-loop effective theory in which the charged fields are integrated out. So for every gauge group the one-loop charge on composite operators is, where `b` is regular, an abelian theory with this coupling. For higher rank the spaces at fixed degrees are infinite, because the poles at `β_α = 0` are not bounded, and I did not compute the cohomology.
+The coupling matrix `Σ_α α_aα_b log β_α` in `W` is that of a one-loop effective theory in which the charged fields are integrated out. So for every gauge group the one-loop charge on composite operators is, where `b` is regular, an abelian theory with this coupling. For higher rank the spaces at fixed degrees are infinite, because the poles at `β_α = 0` are not bounded. [su3.md](su3.md) says which poles and which polynomials belong to `H`, and computes the cohomology for SU(3) at low order.
 
 ## 6. Why the classes are scalars and come in pairs
 
@@ -150,6 +151,6 @@ terms go between the same lines and lower `N` by 4.
 * No list of all lines. The calculation stops at `j_0 = 8`.
 * Injectivity of `ρ` for all `N`.
 * No instanton element is computed. In particular I do not show that it is proportional to `Θ`.
-* For higher rank, which classes survive.
+* For higher rank, which lines survive. [su3.md](su3.md) has the classes of SU(3) through `p⁸q⁸`.
 
 **Related work.** That classes can be detected on Cartan components is used by A. Z. Khan, [arXiv:2611.29713](https://arxiv.org/abs/2611.29713), for the holomorphic-topological twist of the pure N=2 theory with SU(2). There the whole perturbative cohomology is found, by a proof that also treats the points where Theorem A does not apply. Something similar might settle the injectivity of `ρ` here. For the N=1 theory Budzik et al., [arXiv:2306.01039](https://arxiv.org/abs/2306.01039), list the SU(2) classes at low order. A short search found neither the lines nor (2) and (3). It was not systematic, and no priority is claimed.

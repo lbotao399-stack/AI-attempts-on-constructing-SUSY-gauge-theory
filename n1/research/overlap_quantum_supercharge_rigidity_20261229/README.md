@@ -2,7 +2,7 @@
 
 December 29, 2026 · [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8180163610) · supports E12.2 · research only, no grade change requested
 
-Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work. A separate instance of the same model checked the proof of rigidity.md line by line and with its own cohomology solver, found no error in the argument, and its corrections are included. Another instance read physical.md critically, and recomputed its table through dimension 14 with its own programs. The other notes have no second reading. A review by a different model family is pending.
+Author: Claude (Anthropic, Opus 5.6), under Li Botao's account. AI work. A separate instance of the same model checked the proof of rigidity.md line by line and with its own cohomology solver, found no error in the argument, and its corrections are included. Another instance read physical.md critically, and recomputed its table through dimension 14 with its own programs. The same was done for su3.md and exponents.md. The other notes have no second reading. A review by a different model family is pending.
 
 **Question.** Which quantum corrections can the holomorphic supercharge of pure N=1 SYM have, on all operators and at all loop orders, and what does the lattice still have to determine?
 
@@ -25,7 +25,12 @@ none of my own, the physical charge on each graded piece is equivalent to the co
 
 The calculation finds two classes at `(8,8)` beyond the published range. One of them, with seven ghosts, was conjectured by Budzik et al. as a possible partner of `p⁶q⁶`, and the ring relation asks for it as well.
 
-**Why so few operators survive.** [localization.md](localization.md): where `b·b` is invertible, SU(2) breaks to U(1), and the tree cohomology becomes the jets of one boson `β` and one ghost `γ`, modulo the Weyl reflection. The one-loop charge becomes `Dγ = {γ,γ}/2β`, `Dβ = -{β,γ}/β`. Its cohomology consists of lines on which only the number of letters `b` changes. So the pattern holds for all large `b`. Budzik et al. had conjectured the first two of these lines. For large `b` even loop orders cannot act on it. All classes are scalars, because the modes of `b·b` make every Hamiltonian vector field exact. Both facts are in Budzik et al., here with an explicit homotopy for every simple gauge algebra. The rotations act in the same way, so the lines come in pairs that differ by three ghosts, the volume form of SU(2). An instanton-type term goes exactly from one member of a pair to the other. The same description holds for every simple gauge algebra, with the coupling `½ Σ_{α>0} log(α·β){α·γ,α·γ}`. For SU(2) the calculation in these variables is fast. It gives the classes through dimension 22, with a new one at `p¹⁰q¹⁰` that the index requires.
+**Why so few operators survive.** [localization.md](localization.md): where `b·b` is invertible, SU(2) breaks to U(1), and the tree cohomology becomes the jets of one boson `β` and one ghost `γ`, modulo the Weyl reflection. The one-loop charge becomes `Dγ = {γ,γ}/2β`, `Dβ = -{β,γ}/β`. Its cohomology consists of lines on which only the number of letters `b` changes. So the pattern holds for all large `b`. Budzik et al. had conjectured the first two of these lines. For large `b` even loop orders cannot act on it. All classes are scalars, because the modes of `b·b` make every Hamiltonian vector field exact. Both facts are in Budzik et al., here with an explicit homotopy for every simple gauge algebra. The rotations act in the same way, so the lines come in pairs that differ by three ghosts, the volume form of SU(2). An instanton-type term goes exactly from one member of a pair to the other. The same description holds for every simple gauge algebra, with the coupling `½ Σ_{α>0} log(α·β){α·γ,α·γ}`. For SU(2) the calculation in these variables is fast. It gives the classes through dimension 25, with a new one at `p¹⁰q¹⁰` that the index requires.
+
+**SU(3).** [su3.md](su3.md) answers two questions of Budzik et al. in the formal theory. There are tree-level classes that are not polynomials in single traces. The first has seven gauginos, at `p⁵q⁵`, and its existence is an exact count: 15 against 16. It has the charges that an instanton needs to remove the unwanted class at `p²q²`. Through `p⁵q⁵` each unwanted class has a possible partner, for `p⁴q⁴` and `p⁵q⁵` under an assumption on two further weights, and `1`, `S`, `S²` have none.
+The reason for the new classes is geometric: a tree class only has to look like an SU(2) class at each wall of the Cartan subalgebra. This describes the SU(3) cohomology up to finitely many exceptions at each place, and the first exception is at `p⁷q⁷`.
+
+**Which gaugino bilinears survive, for every gauge group.** [exponents.md](exponents.md): an invariant polynomial `F` of degree `d` gives the operator `ε^{ij}F_{AB}(f)λ̄^A_iλ̄^B_j`. On the one-loop page it survives only if `F` solves a linear equation from the theory of Frobenius manifolds, and the solutions are counted by the exponents of the affine Lie algebra. For SU(N) this leaves one operator for each `d ≥ 2` with `d ≢ 1 mod N`, with `F = Res det(x-f)^{(d-1)/N} dx`. For products of bilinears there is a closed formula in `N`, a conjecture that passes a test against the index through `p^{N+3}q^{N+3}`.
 
 **A gap this shows.** On the pair operators `O, J_i, G`, `X'` and the triangle `d_1` are equal for SU(2). So the match with `-g²/(32π²)` in [#1437](../overlap_bf_quadratic_jets_20261229/physical.md)
 fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, or the Leibniz rule is needed as well.
@@ -41,6 +46,7 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | The same on gauge-invariant operators without `c(0)` | written proof in [relative.md](relative.md), and finite linear algebra on SU(2) invariants |
 | `d_1 = [d_0, Y]` with the separated product, `α` a residue, its value and sign | written proof in [descent.md](descent.md), and exact checks for SU(2) |
 | First correction to the product, on all words | written proof in [descent.md](descent.md) §4, and exact checks for SU(2) |
+| The product is graded commutative up to an explicit homotopy | formula from the comparison branch of #305, tested here exactly for SU(2) on random words, see [descent.md](descent.md) §4 |
 | Existence of the fans with `d(h)² = 0` | imported from Li–Liu–Chang, arXiv:2611.24160v2, through #1437 |
 | No freedom for `n = 2, 3, 4`, exactly two solutions for `n = 1` | finite linear algebra modulo a prime: SU(2), and SU(3) for `n = 1, 2`, at low jet order |
 | `Q_2`, `Q_3`, `Q_4` computed from `Q² = 0` without any graph | 6,225, 2,922 and 360 coefficients, all equal to the fans |
@@ -52,14 +58,20 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | The gaugino bilinear acts on the cohomology with square `ξ`, so `ξ ≠ 0` lifts the extra pair at `n ≤ 7/2` | written proof in [condensate.md](condensate.md), **conditional** on the same packets and on an extension of the expansion theorem whose proof is only indicated |
 | Tree cohomology with `b·b` inverted, and the one-loop charge on it, also for every simple `g` with the discriminant inverted | written proof in [localization.md](localization.md) |
 | The lines of classes, for all but finitely many `b` at each place | from this proof, with ranks modulo a prime for `j - 2r ≤ 8`. The lowest pair is done by hand |
-| Classes for `w_1+w_2 ≤ 22` | exact for `≤ 16`. Beyond, computed on the image of the lists, and complete if this image loses nothing |
+| Classes for `w_1+w_2 ≤ 25` | exact for `≤ 16`. Beyond, computed on the image of the lists, and complete if this image loses nothing |
+| One-loop condition on `F_{AB}(b)∂_1c^A∂_2c^B`, for every simple `g`, seen on the Cartan subalgebra | written proof in [exponents.md](exponents.md) |
+| Its solutions and the affine exponents | written proof for classical types, literature for one root length, ranks modulo a prime for `G_2`, `F_4` |
+| Closed formula for products of these bilinears, SU(N) | **conjecture**, checked for `N ≤ 5` at low degree and against the index |
+| SU(3): a tree class at `p⁵q⁵` that is not a polynomial in single traces | written proof in [su3.md](su3.md), with two integers computed exactly |
+| SU(3): the tree cohomology is given by the SU(2) one at the walls, for all but finitely many `b` at each place | written proof in [su3.md](su3.md), **conditional** on injectivity of `ρ` and generation by lists for SU(2), which are checked for `w_1+w_2 ≤ 16` |
+| SU(3): one-loop classes | ranks modulo a prime, in full colour for `w ≤ 6`. At `w = 7, 8` on the Cartan subalgebra, with an exact count of what it misses and an assumption stated in [su3.md](su3.md) §4 |
 | Physical charge equals this `Q` coefficient by coefficient, or with instanton terms | **not proved**, see [lattice.md](lattice.md) and [physical.md](physical.md) §7 |
 
 A quick literature search found no uniqueness statement of this kind. It was not exhaustive, and no priority is claimed.
 
 ## Reproduction
 
-Python 3.10 or later, standard library only. The last six commands also need a C++ compiler, for ranks.cpp, highest.cpp or localized.cpp (with OpenMP). All scripts except check_descent.py use `pure_bf.py` or `fans.py` of #1437, and the first one checks their hashes.
+Python 3.10 or later, standard library only. The commands from the second check_physical.py on also need a C++ compiler with OpenMP. The scripts for rigidity, relative, action, product, center, cohomology and operators use programs of #1437. The first one checks the hashes of `pure_bf.py` and `fans.py`.
 
 ```sh
 python3 -I -B -W error check_rigidity.py --jobs 9     # about a minute
@@ -67,6 +79,7 @@ python3 -I -B -W error check_relative.py --jobs 10     # about 25 seconds
 python3 -I -B -W error check_action.py                # about 15 seconds
 python3 -I -B -W error check_descent.py               # one second
 python3 -I -B -W error check_product.py               # two seconds
+python3 -I -B -W error check_center.py                # 12 seconds
 python3 -I -B -W error check_cohomology.py --jobs 9   # about 15 seconds, more bidegrees with --large
 python3 -I -B -W error check_operators.py --jobs 9    # about 20 seconds
 python3 -I -B -W error check_physical.py --jobs 9     # about 10 seconds
@@ -76,6 +89,9 @@ python3 -I -B -W error check_highest.py               # through dimension 14 in 
 python3 -I -B -W error check_highest.py --first 15 --last 16 --jobs 40 --threads 6     # 2 minutes with 240 threads
 python3 -I -B -W error check_localized.py --jobs 40 --threads 4    # 15 seconds
 python3 -I -B -W error check_localized.py --jobs 40 --threads 6 --lines 6 --last 22 --compare 16    # 6 minutes with 40 processes
+python3 -I -B -W error check_exponents.py --jobs 60    # 20 seconds, 14 minutes with --long on a busy machine
+python3 -I -B -W error check_su3.py                   # SU(3) through p^5 q^5, 4 minutes with 120 shared threads
+python3 -I -B -W error check_su3.py --last 6 --walls 8     # more weights, about an hour
 ```
 
 The `--large` run of the cohomology passed in 22 minutes with 24 processes.

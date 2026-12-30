@@ -1,0 +1,34 @@
+Python 3.12.14 SymPy 1.14.0
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 53 blobs
+907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+D11 historical input, unchanged #914/#936 blobs and donor pins match
+first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+lean -o <temp>/Clip.olean Clip.lean OK
+lean -o <temp>/Powers.olean Powers.lean OK
+lean -o <temp>/Square.olean Square.lean OK
+lean -o <temp>/Bridge.olean Bridge.lean OK
+lean Audit.lean 71 declarations ['Quot.sound', 'propext'] byte match axioms419.txt
+python3 -I -B check_scalar.py
+Rational paired lists 525 Graeffe rounds 489 threshold/rank checks 31500
+Exact cutoff powers and factorial checks through r=128 pass
+Symbolic polynomial identities for 4 kernel counts, 3 independent squared heights, q=1,2,4,8
+python3 -I -B challenge.py
+Brute subset spectra/degree checks 432 2160
+Dropping q growth or sorting fails
+python3 -I -B private.py
+24 oriented leaves, 6 private positive bonds, derivative I_6/4
+3^4 open curl: 216 faces, 216 links, max incidence 4 x 6
+F = 10000/100000001 [I_3 | 0], det(F_12,F_13,F_14) = 1000000000000/1000000030000000300000001
+The three-column determinant for Y=F/g is nonzero for every g>0.
+python3 -I -B check_rows.py
+R1-R3 passed on 32 paired block fixtures, 192 positive word tests.
+python3 -I -B complex_rows.py
+R1-R3 on 24 Gaussian-integer fixtures, 144 positive word tests.
+Chiral source-order Pfaffian matches all marked paired minors in 18 tests.
+Finite replay complete

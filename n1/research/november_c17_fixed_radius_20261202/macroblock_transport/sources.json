@@ -1,0 +1,45 @@
+{
+  "main_input": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "7ba7c2edc219d81a596c3af83bd25cc4ccea89ed",
+      "path": "n1/research/november_c17_fixed_radius_20261202/fine_history_compensator.md",
+      "git_blob_sha": "287d1415602dcea957ff14acc17aad2446906031",
+      "sha256": "11adb415f2cd4d9a91ddf660b60eeeb8a6c00efad66179c6521831401f6022fb",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7ba7c2edc219d81a596c3af83bd25cc4ccea89ed/n1/research/november_c17_fixed_radius_20261202/fine_history_compensator.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "dcca26f87e9dd50114da3be53f0aa06591ec14cc",
+      "path": "n1/research/cliff40_20261126/01/composed_kernel_and_gap.md",
+      "git_blob_sha": "46b6cabb52ad06fee881aea3240013379db37a42",
+      "sha256": "cf499425d5d6dd4baca0a8da7b4c04ff2bce82573a92d4e2b7e35c8927984441",
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/dcca26f87e9dd50114da3be53f0aa06591ec14cc/n1/research/cliff40_20261126/01/composed_kernel_and_gap.md"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/RG/Exact.lean",
+      "git_blob_sha": "1600e262e2933e5b028545b8460e167e0bb2053a",
+      "sha256": "58a6b52cc08047b06c41f39f65979d43bb94d45468a979c913275bc8f8fc636c",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/RG/Exact.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/RG/History.lean",
+      "git_blob_sha": "dd885283de368873118646d2e0c336fc61895ea8",
+      "sha256": "faad7543f725cf719b1108c10f2512f662b639794b719bcf6ddcaa78702d0b03",
+      "url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/RG/History.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Vp929/Ledger/Economy.lean",
+      "git_blob_sha": "649b3f81244a456d3be4211b2323cf51c6f96395",
+      "sha256": "00a563f76b0579c4c7d471bc71912abaf5f8714a74e5d60fa882849be265ccbe",
+      "url": "https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Ledger/Economy.lean"
+    }
+  ]
+}

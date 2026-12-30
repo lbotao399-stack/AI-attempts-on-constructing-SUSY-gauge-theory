@@ -1,0 +1,30 @@
+(a) Wilson, constant abelian flux
+ L=3: mu(L)=3.00000; theta_c=1.04720; theta_c*L^2=9.4248; theta_c*(L+1)^2=16.7552; theta_c/mu=0.3491
+     th=0.02: lam_hor=+2.94633 (kappa 200: +2.94633), c=+0.9860
+     th=0.05: lam_hor=+2.86466 (kappa 200: +2.86466), c=+0.9642
+     th=0.1: lam_hor=+2.72575 (kappa 200: +2.72575), c=+0.9258
+     th=0.2: lam_hor=+2.43963 (kappa 200: +2.43963), c=+0.8416
+ L=4: mu(L)=1.75736; theta_c=0.60340; theta_c*L^2=9.6544; theta_c*(L+1)^2=15.0850; theta_c/mu=0.3434
+     th=0.02: lam_hor=+1.69879 (kappa 200: +1.69879), c=+0.9756
+     th=0.05: lam_hor=+1.61006 (kappa 200: +1.61006), c=+0.9374
+     th=0.1: lam_hor=+1.46073 (kappa 200: +1.46073), c=+0.8692
+     th=0.2: lam_hor=+1.16064 (kappa 200: +1.16064), c=+0.7168
+ L=5: mu(L)=1.14590; theta_c=0.39608; theta_c*L^2=9.9020; theta_c*(L+1)^2=14.2589; theta_c/mu=0.3457
+     th=0.02: lam_hor=+1.08505 (kappa 200: +1.08505), c=+0.9635
+     th=0.05: lam_hor=+0.99338 (kappa 200: +0.99338), c=+0.9051
+     th=0.1: lam_hor=+0.84122 (kappa 200: +0.84122), c=+0.7978
+     th=0.2: lam_hor=+0.54450 (kappa 200: +0.54450), c=+0.5491
+ L=6: mu(L)=0.80385; theta_c=0.28008; theta_c*L^2=10.0830; theta_c*(L+1)^2=13.7241; theta_c/mu=0.3484
+     th=0.02: lam_hor=+0.74180 (kappa 200: +0.74180), c=+0.9490
+     th=0.05: lam_hor=+0.64906 (kappa 200: +0.64906), c=+0.8649
+     th=0.1: lam_hor=+0.49792 (kappa 200: +0.49792), c=+0.7050
+     th=0.2: lam_hor=+0.21298 (kappa 200: +0.21298), c=+0.3248
+(b) collar only (beta = 0), L = 4, one interior link (centre, direction 0) rotated by phi about sigma_3; units 2 kappa_w = 240^2 Phi_w''(0)
+   flat: lam_hor/(2kappa_w) = +1.75736
+   v=240*chord=0.5: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.75377
+   v=240*chord=1.0: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.75744
+   v=240*chord=1.5: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.76107
+   v=240*chord=1.8: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.76468
+   v=240*chord=1.9: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.76541
+   v=240*chord=1.95: #rough plaquettes 6, lam_hor/(2kappa_w) = +1.76202
+time 68.2s

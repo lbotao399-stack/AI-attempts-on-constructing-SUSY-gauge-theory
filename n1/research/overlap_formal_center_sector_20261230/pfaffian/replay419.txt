@@ -1,0 +1,17 @@
+Python 3.12.14 SymPy 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 36 blobs
+907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+historical D11 pins and donor references match
+lean -o <temp>/Majorana.olean Majorana.lean OK
+lean -o <temp>/Ordered.olean Ordered.lean OK
+lean -o <temp>/Spectral.olean Spectral.lean OK
+lean -o <temp>/Lift.olean Lift.lean OK
+lean -o <temp>/Laplace.olean Laplace.lean OK
+lean Audit.lean 70 declarations ['Classical.choice', 'Quot.sound', 'propext'] byte match axioms.txt
+python3 -I -B check_source.py byte match 6c0e8b0e8080ea1558a157f614a160431339f1fd3a39a9ba4332b82cf0915a61
+python3 -I -B check_degree.py byte match 89dfc229dac1d77a35984428833badc2049dcfc99ecc4a72e8f6513f167ded60
+PASS

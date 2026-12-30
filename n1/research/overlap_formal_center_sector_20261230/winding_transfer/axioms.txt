@@ -1,0 +1,45 @@
+'WindingTail.loss' does not depend on any axioms
+'WindingTail.load' does not depend on any axioms
+'WindingTail.absorption' depends on axioms: [propext, Quot.sound]
+'WindingTail.oneStep' depends on axioms: [propext, Quot.sound]
+'WindingTail.guarded' depends on axioms: [propext, Quot.sound]
+'WindingTail.transfer' depends on axioms: [propext, Quot.sound]
+'WindingTail.floor_double' depends on axioms: [propext, Quot.sound]
+'WindingTail.gapFromStart' depends on axioms: [propext, Quot.sound]
+'WindingTail.fromRatios' depends on axioms: [propext, Quot.sound]
+'WindingCover.coverRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingCover.capacity' depends on axioms: [propext, Quot.sound]
+'WindingCover.rotate' does not depend on any axioms
+'WindingCover.rotate_offset' depends on axioms: [propext, Quot.sound]
+'WindingCover.covered_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingCover.hit' depends on axioms: [propext, Quot.sound]
+'WindingCover.pathCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingCover.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingCover.cycleDist' does not depend on any axioms
+'WindingCover.adjacent' does not depend on any axioms
+'WindingCover.distanceStep' depends on axioms: [propext, Quot.sound]
+'WindingCover.Joins' does not depend on any axioms
+'WindingCover.Connected' does not depend on any axioms
+'WindingCover.joinCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingCover.connectedDiameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingRoot.Record' does not depend on any axioms
+'WindingRoot.Valid' does not depend on any axioms
+'WindingRoot.exponent' does not depend on any axioms
+'WindingRoot.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingRoot.sum_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingRoot.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingTests.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindingTests.wrap' depends on axioms: [propext, Quot.sound]
+'WindingTests.tight' depends on axioms: [propext, Quot.sound]
+'WindingTests.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagHalo.Packing' does not depend on any axioms
+'FlagHalo.Chain' does not depend on any axioms
+'FlagHalo.endpoint' does not depend on any axioms
+'FlagHalo.mono' does not depend on any axioms
+'FlagHalo.exactOn' does not depend on any axioms
+'FlagHalo.oneOwner' does not depend on any axioms
+'FlagHalo.localCluster' does not depend on any axioms
+'FlagHalo.refined' does not depend on any axioms
+'FlagHalo.allReads' does not depend on any axioms
+'FlagHalo.merge' depends on axioms: [propext]
+'FlagHalo.frameChange' does not depend on any axioms

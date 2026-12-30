@@ -1,0 +1,13 @@
+mu=0  F(T_c U)-F(U)=0.00e+00   F(T_1 U)-F(U)=-9.89e-03
+mu=1  F(T_c U)-F(U)=0.00e+00   F(T_1 U)-F(U)=-3.27e-03
+DF[neutral A0, p1=pi/2 (non-alias)] = -4.441e-13 (eps=2e-3: -1.110e-13)
+DF[neutral A0, p1=pi   (alias)] = -8.758e-02 (eps=2e-3: -8.758e-02)
+DF[neutral A2, p1=pi/2 (non-alias)] = 8.882e-13 (eps=2e-3: 1.110e-13)
+DF[neutral A2, p1=pi   (alias)] = -5.547e-02 (eps=2e-3: -5.547e-02)
+DF[charged A0 sigma1, p1=pi (alias)] = 0.000e+00 (eps=2e-3: 0.000e+00)
+dF_flat/dtheta_0 = 3.091424e-01
+theta_P(H)=1.050000  avg(H)=1.050000
+D theta_P[B] = 9.553365e-01   D theta_bar[B] = 0.000e+00
+Dz[B] with base-point comparator = DF[B] - dF/dth0 * Dth_P = -2.953350e-01
+Dz[B] with averaged comparator   = -4.441e-13
+alias mode: DF[T_-s B] over 16 origins: min -8.7580e-02 max 8.7580e-02 mean 0.000e+00

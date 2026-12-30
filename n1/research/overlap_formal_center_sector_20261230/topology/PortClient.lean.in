@@ -1,0 +1,66 @@
+import YM.CF.Matter.Mass
+import YM.CF.Lattice.Overlap
+
+/- Standalone integration candidate for the assembled PR #1639 only. -/
+set_option autoImplicit false
+noncomputable section
+namespace YM.CF.TwistSupplier
+open YM.Lattice
+open scoped Matrix.Norms.L2Operator Matrix Kronecker
+attribute [local instance] opCStarAlgebra
+
+def choose (p : Bool) (u : SU.E) : SU.E := if p then SU.central * u else u
+
+theorem matterChoose (p : Bool) (u : SU.E) :
+    SU.matter (choose p u) = SU.matter u := by
+  cases p <;> simp [choose,map_mul,SU.central_matter]
+
+variable {N : Side} (U : Lat.RLink N SU.E) (a : Edge (Site N) → Bool) (cut : Site N)
+def moved : Lat.RLink N SU.E := fun e => choose (a e) (U e)
+
+theorem hops (i : Axis) (x : Site N) :
+    Lat.hop SU.matter (moved U a) cut i x = Lat.hop SU.matter U cut i x := by
+  simp only [Lat.hop,Lat.color,moved,matterChoose]
+
+theorem shifted (i : Axis) :
+    Lat.shift SU.matter (moved U a) cut i = Lat.shift SU.matter U cut i := by
+  unfold Lat.shift
+  rw [funext (hops U a cut i)]
+
+theorem kernels :
+    (Lat.frame SU.matter (moved U a) cut).H = (Lat.frame SU.matter U cut).H := by
+  simp only [WilsonFrame.H, WilsonFrame.H0, WilsonFrame.inc, WilsonFrame.lap,
+    WilsonFrame.diff, Lat.frame, shifted]
+
+theorem kinetic :
+    (Lat.frame SU.matter (moved U a) cut).overlap =
+    (Lat.frame SU.matter U cut).overlap := by
+  unfold WilsonFrame.overlap
+  rw [kernels] <;> rfl
+
+abbrev Full (N : Side) := Lat.Tx N SU.Slot
+def C (N : Side) : Op (Full N) :=
+  jump (Equiv.refl (Site N)) (fun _ => (star spinJ * grading) ⊗ₖ SU.massForm)
+def skewInput (m : ℝ) : Op (Full N) :=
+  let d := (Lat.frame SU.matter U cut).overlap
+  C N * (d + m • (1 - d))
+
+theorem unchanged (m : ℝ) :
+    skewInput (moved U a) cut m = skewInput U cut m := by
+  unfold skewInput
+  rw [kinetic]
+
+theorem source {Y : Type} (m : ℝ) (rows : List (Full N → ℂ))
+    (ordered : Op (Full N) → List (Full N → ℂ) → Y) :
+    ordered (skewInput (moved U a) cut m) rows =
+    ordered (skewInput U cut m) rows := by
+  rw [unchanged]
+
+end YM.CF.TwistSupplier
+#print axioms YM.CF.TwistSupplier.matterChoose
+#print axioms YM.CF.TwistSupplier.hops
+#print axioms YM.CF.TwistSupplier.shifted
+#print axioms YM.CF.TwistSupplier.kernels
+#print axioms YM.CF.TwistSupplier.kinetic
+#print axioms YM.CF.TwistSupplier.unchanged
+#print axioms YM.CF.TwistSupplier.source

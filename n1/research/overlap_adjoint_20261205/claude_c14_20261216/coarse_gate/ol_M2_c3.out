@@ -1,0 +1,11 @@
+M=2 c=3 N=6 x=0.500000 s=1.500000
+free: x||Y0||=1.500000 s||Kbo0||=1.500000 ||R0||=0.068882 smin(A0)=0.554700 smin(Abar0)=0.554700 ||A0-Abar0||=0.094472
+kernel: 55 distinct S in [1.0000,6.8842], rank 12, max err 1.1e-15
+check coarse free Kbo (dense vs symbol): 1.9e-15
+sample 0: xdY=1.9770 sdK=1.6852 sdR=2.3134 sdR_mean=2.3204 dA=1.1007 dA_mean=0.7155 dAb=0.7748 dAmAb=1.1116 dAmAb_mean=1.1144 rms_phit=1.9181 rms_phib=1.0331 herm=2.3e-16
+sample 1: xdY=1.5547 sdK=1.9689 sdR=2.3046 sdR_mean=2.2906 dA=0.8738 dA_mean=0.6773 dAb=0.9838 dAmAb=1.1062 dAmAb_mean=1.0844 rms_phit=1.8046 rms_phib=1.2368 herm=3.3e-16
+sample 2: xdY=1.7855 sdK=2.0653 sdR=2.8972 sdR_mean=2.8754 dA=0.9270 dA_mean=0.5910 dAb=0.9905 dAmAb=1.3347 dAmAb_mean=1.3243 rms_phit=1.7557 rms_phib=1.5716 herm=4.4e-16
+sample 3: xdY=1.7587 sdK=1.3908 sdR=2.1645 sdR_mean=2.1772 dA=0.9456 dA_mean=0.5430 dAb=0.8343 dAmAb=1.1658 dAmAb_mean=1.1678 rms_phit=1.8147 rms_phib=1.2851 herm=2.5e-16
+sample 4: xdY=1.7813 sdK=1.7905 sdR=2.2726 sdR_mean=2.2539 dA=0.8208 dA_mean=0.5245 dAb=0.9179 dAmAb=1.0799 dAmAb_mean=1.0707 rms_phit=1.7266 rms_phib=1.3878 herm=3.2e-16
+mean: xdY=1.7715 sdK=1.7801 sdR=2.3904 sdR_mean=2.3835 dA=0.9336 dA_mean=0.6103 dAb=0.9002 dAmAb=1.1596 dAmAb_mean=1.1523 rms_phit=1.8040 rms_phib=1.3029
+[time 5.1 s]

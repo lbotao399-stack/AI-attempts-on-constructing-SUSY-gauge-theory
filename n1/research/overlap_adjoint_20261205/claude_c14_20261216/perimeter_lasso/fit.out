@@ -1,0 +1,25 @@
+F1 canon mu=0 fit ell>=4: c1=1.2643 c0=-0.4418 c=-1.2414  max|res|=4.4e-02
+F1 canon mu=0 fit ell>=8: c1=1.2613 c0=-0.3859 c=-1.3442  max|res|=3.8e-02
+F1 canon mu=1 fit ell>=4: c1=1.5204 c0=-0.7212 c=-1.5512  max|res|=3.2e-02
+F1 canon mu=1 fit ell>=8: c1=1.5171 c0=-0.6597 c=-1.6637  max|res|=3.3e-02
+F1 canon mu=2 fit ell>=4: c1=1.5206 c0=-0.7190 c=-1.5565  max|res|=4.2e-02
+F1 canon mu=2 fit ell>=8: c1=1.5163 c0=-0.6408 c=-1.6997  max|res|=4.3e-02
+F1 canon mu=3 fit ell>=4: c1=1.2634 c0=-0.4406 c=-1.2375  max|res|=4.4e-02
+F1 canon mu=3 fit ell>=8: c1=1.2616 c0=-0.4068 c=-1.2997  max|res|=4.4e-02
+F2 canon mu=0 fit ell>=4: c1=0.1668 c0=0.1651 c=-0.1425  max|res|=1.6e-03
+F2 canon mu=0 fit ell>=8: c1=0.1674 c0=0.1548 c=-0.1240  max|res|=4.2e-04
+F2 canon mu=1 fit ell>=4: c1=0.4220 c0=-0.0989 c=-0.4221  max|res|=7.1e-04
+F2 canon mu=1 fit ell>=8: c1=0.4217 c0=-0.0942 c=-0.4306  max|res|=2.0e-04
+F2 canon mu=2 fit ell>=4: c1=0.4207 c0=0.0388 c=-0.4891  max|res|=5.1e-04
+F2 canon mu=2 fit ell>=8: c1=0.4206 c0=0.0398 c=-0.4907  max|res|=1.1e-04
+F2 canon mu=3 fit ell>=4: c1=0.4201 c0=0.0423 c=-0.4504  max|res|=1.1e-03
+F2 canon mu=3 fit ell>=8: c1=0.4205 c0=0.0353 c=-0.4377  max|res|=2.8e-04
+F1 hier  mu=0 ell=(3, 9, 27, 81): c1=1.3371 c0=-0.8322 c=-1.0005  max|res|=5.3e-02
+F1 hier  mu=1 ell=(3, 9, 27, 81): c1=1.4492 c0=-0.8855 c=-1.1129  max|res|=5.5e-02
+F1 hier  mu=2 ell=(3, 9, 27, 81): c1=1.4883 c0=-0.9527 c=-1.1554  max|res|=5.7e-02
+F1 hier  mu=3 ell=(3, 9, 27, 81): c1=1.5017 c0=-1.0495 c=-1.2601  max|res|=4.2e-02
+F2 hier  mu=0 ell=(3, 9, 27): c1=0.2199 c0=0.0406 c=-0.1702  max|res|=5.3e-15
+F2 hier  mu=1 ell=(3, 9, 27): c1=0.3335 c0=-0.0018 c=-0.2614  max|res|=7.1e-15
+F2 hier  mu=2 ell=(3, 9, 27): c1=0.3714 c0=-0.0186 c=-0.2749  max|res|=5.3e-15
+F2 hier  mu=3 ell=(3, 9, 27): c1=0.3841 c0=-0.0262 c=-0.2703  max|res|=8.9e-15
+G3(0)*5=1.2637  G3(0)*6=1.5164  G3(0)=0.2527

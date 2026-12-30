@@ -1,0 +1,15 @@
+## lg_path.py dims=(6, 6, 2, 2) n=2 dim=1728; 2 sin(pi n/(N1 N2)) = 0.347296
+check: max link difference between stage-A endpoint and stage-B start = 2.054e-15
+stage A par=0.000000: max chord=3.472964e-01 index=-0 min|H|=0.62815 dimker=16 sigma_min=0.000000e+00 log p0=-inf  [t=1.6s]
+stage A par=-0.392699: max chord=3.472964e-01 index=-0 min|H|=0.68690 dimker=0 sigma_min=2.806667e-01 log p0=-48.488782  [t=3.3s]
+stage A par=-0.785398: max chord=3.472964e-01 index=-0 min|H|=0.79860 dimker=0 sigma_min=5.113791e-01 log p0=-43.048138  [t=5.0s]
+stage A par=-1.178097: max chord=3.472964e-01 index=-0 min|H|=0.92545 dimker=0 sigma_min=6.833456e-01 log p0=-40.335382  [t=6.8s]
+stage A par=-1.570796: max chord=3.472964e-01 index=-0 min|H|=1.00000 dimker=0 sigma_min=7.071068e-01 log p0=-39.466777  [t=8.4s]
+stage B par=1.570796: max chord=3.472964e-01 (2 sin r |sin(pi n/(N1N2))| = 3.472964e-01) index=-0 min|H|=1.00000 dimker=0 sigma_min=7.071068e-01 log p0=-39.466777  [t=9.9s]
+stage B par=1.569796: max chord=3.472962e-01 (2 sin r |sin(pi n/(N1N2))| = 3.472962e-01) index=-0 min|H|=1.00000 dimker=0 sigma_min=7.071071e-01 log p0=-39.466778  [t=11.7s]
+stage B par=1.400000: max chord=3.422431e-01 (2 sin r |sin(pi n/(N1N2))| = 3.422431e-01) index=-0 min|H|=1.00567 dimker=0 sigma_min=7.166709e-01 log p0=-39.484636  [t=13.4s]
+stage B par=1.200000: max chord=3.236938e-01 (2 sin r |sin(pi n/(N1N2))| = 3.236938e-01) index=-0 min|H|=1.03015 dimker=0 sigma_min=7.395352e-01 log p0=-39.566888  [t=15.1s]
+stage B par=0.900000: max chord=2.720466e-01 (2 sin r |sin(pi n/(N1N2))| = 2.720466e-01) index=-0 min|H|=1.01121 dimker=0 sigma_min=7.439985e-01 log p0=-39.769026  [t=16.9s]
+stage B par=0.600000: max chord=1.960983e-01 (2 sin r |sin(pi n/(N1N2))| = 1.960983e-01) index=-0 min|H|=1.00193 dimker=0 sigma_min=7.234001e-01 log p0=-40.003739  [t=18.6s]
+stage B par=0.300000: max chord=1.026331e-01 (2 sin r |sin(pi n/(N1N2))| = 1.026331e-01) index=-0 min|H|=1.00006 dimker=0 sigma_min=7.095378e-01 log p0=-40.190244  [t=20.4s]
+stage B par=0.000000: max chord=0.000000e+00 (2 sin r |sin(pi n/(N1N2))| = 0.000000e+00) index=-0 min|H|=1.00000 dimker=0 sigma_min=7.071068e-01 log p0=-40.253941  [t=22.1s]

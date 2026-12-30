@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 71.25,
-      "graded_exact": "285/4",
+      "graded": 72.5,
+      "graded_exact": "145/2",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -2619,19 +2619,84 @@
             "U1.U04",
             "U1.U05"
           ],
-          "grade": "1/2",
-          "basis": "Reviewed partial D01.2 and native reference/analytic estimates; regular physical observer matching not complete.",
-          "remaining": "Transfer native spectrum/observer high complement to actual selected physical measure and source family.",
+          "grade": "3/4",
+          "basis": "The kinetic bound on the space that the observer does not see, named as missing in the holds of 28 December, is proved for the original observer B_{t,N} at a level t that moves with the cutoff. Outside an event of probability at most a^(1/256) every vector in its kernel has kinetic energy at least (1-o(1)) a^(-1/256) in physical units, and its Gram matrix on the low space is at least 1-o(1). Both hold on one positive sea measure and one gauge history, rough fields included, with no added rows. Earlier retained source rows are reproduced exactly and other ordinary rows of fixed degree change by a vanishing absolute error, contacts kept. The grade uses the reading that the criterion allows a moving level; with one fixed physical level it would stay at 1/2. Conditional on the cited analytic inputs and the November manuscript.",
+          "remaining": "U04 and U05. Formal identification of the path weights, the geometric data and the tilted moment with the original product. A refereed proof of the analytic inputs. No kinetic bound for the levels between t and a fixed physical level, and no statement at exactly zero mass at each cutoff.",
           "evidence": [
             {
-              "path": "n1/milestones/ledger.json",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "a153a8402ec12376b1d7a91bffa40a8e2e0154c2"
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/README.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "4e3478b9feb27fa4346a22bdbc57de75ae535b92"
             },
             {
-              "path": "n1/research/mass_gap_native_p_smooth_floor_20261228/NativeMagneticActualCoercivity947.lean",
-              "commit": "c11a72f5ba37056614954bc72c7d1ebf4438714e",
-              "blob_sha": "d40ef1dc72f6384228d44dc2ef1f80a7ee3c7ae3"
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/tilt.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "41c95fb57c71ef04db01ec7f7464f1463e13109c"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/concentration.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "abc90d7e76b96a7aad4162833109a6eb2e48e321"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/history.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "c26dbc421d62d55680b444919292767dfb3888b2"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/angle.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "3a56b9356cd11e1d5cac94a2577b4ffa50fd912a"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/sources.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "c991d6d672ea6f1319ab55386fd1247edf86cc8b"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/formal.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "bfae9b4d5a7657ac25d6eabb3269a277afb282c6"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/REVIEW.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "ae72548f9812bea4389e3ff862e1da8e3838b9f4"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/MovingData.lean",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "c56eeed262d89d2a916ed1f3f511a876478c6581"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/MovingObserver/MovingTheorem.lean",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "a40225c4fc92d3a64fe97b76644cc33c41dee6c6"
+            },
+            {
+              "path": "n1/research/overlap_adjoint_20261205/ObserverRank/rank.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "c258a3b5fc429c773b74d05450d224c0f46310f1"
+            },
+            {
+              "path": "n1/research/mass_gap_d01_rough_overlap_concentration_20261229/concentration.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "7b29407ba661d124a0502f8879117ae15b86f8d1"
+            },
+            {
+              "path": "n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230/U07-1699-exact-moving-unguarded-observer-independent-scope-dec30.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "e1e6f9600bcb033dc6647528b11c726758b589c1"
+            },
+            {
+              "path": "n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230/U07-1699-independent-original-moving-observer-scientific-and-frozen-scope-receipt-dec30.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "a4b9809f9796220ba8ac4380d5c40a0e13ce9d1a"
+            },
+            {
+              "path": "n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230/np-twist-pr1699-original-moving-observer-independent-scientific-and-U07-scope.md",
+              "commit": "153494e14427f21ab7653e78b3577474f62b329a",
+              "blob_sha": "b77a41ea147668694edc16c410ec10e5b75e31a2"
             }
           ],
           "open_dependencies": [

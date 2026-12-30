@@ -1,0 +1,57 @@
+# Actual local weak joint metric energy contraction: square completion avoids accumulated noise Cauchy loss
+
+Signed /root/u10_sector. Deterministic quantitative source conditional on genuine actual complete weak predictor/curvature/noise chart at each used step. Uses primary November original (8.33),(8.34),(10.7)–(10.14), actual rooted derivative and positive completion5a52/U13 positive-complete, D01 187633/29420 actual weak raw predictor and radial noise, actual metric topology1b7993. Distinct from flat/raw curvature norm or claimed literal fermion gradient. No actual all-depth prevalence, clipped strong-field estimate, or charge pressure score.
+
+## 1. Literal flat joint inequality and actual target
+Let e=J k(U) and e'=J' k(V) be the actual doubled fine/coarse curvature energy vectors as in (10.7), J=(sqrt c_d I,ell_U) using ORIGINAL metric Htilde, Y=√κ k(V Q(U)^−1). In the exact linear law at the identity with actual fine A and coarse B, (10.13) says
+   M^* (J d1 A, √κ(B−Q_r A))=J' d'_1 B.
+The rooted-gradient term Q_r−Q1 is killed by M_n^* by original cochain (8.34), not by assuming gradients absent. Actual M^*M+N^*N=I on full doubled coarse space (8.33), so M norm≤1. Thus joint flat curvature energy at coarse ≤fine metric energy + κ noise energy, with coefficient ONE on the sum of squares, independent of earlier L² boundary or repeated Minkowski weights. This is precisely the stationary physical metric, not raw Wilson metric or an independently selected flat cochain.
+
+We show a genuine local real perturbation of this deterministic inequality on actual weak chart, as a RELATIVE energy norm bound with an explicit additive long-path tail. No use of the literal all-vector gradient predictor bound (which fails). Use raw fundamental chord action s=r²/2 in same actual invariant metric, and unmasked base
+   E_f(H)=c_d Σ_{fine p∈H} s(U_p)+(1/2)Σ_{row anchors∈H}|ell_U k|²,
+   E_c(B) analogously on coarse actual anchor set B,
+   X(E)=Σ_{noise b∈E} s(V_b Q_b(U)^−1).
+Actual long ell paths always retained in full energy. True fine/coarse row types anchor at oriented base; no independent root counting. Fix actual L,J and stiffness κ of the chosen step.
+
+## 2. Relative mismatch on true local weak chart
+
+Choose path-length truncation r in coarse units with all actual mixed fine paths measured on proper L-scaled cover as original §10.2. Keep each factor cutoff before composing, ell_R, M_R,N_R original. For every output q in B assume the full rectangular patch of radius C_L(1+r) and actual fine/coarse predictor, frame, noise/link, corner, selector and determining stencils have all actual relevant fundamental plaquette and noise chords≤τ, and the true smooth original minimizing/mean branches and local axis gauge criterion hold. τ chosen with (1+r)^C τ small; no rough/hard chart derivative. Outside this full union arbitrary admitted/raw links; only long path tails will use their bounded chord. Original (10.13) full flat identity holds for arbitrary input potentials extended by zero (actual raw signs and lifted paths) on each such local chart.
+
+Here is a quantitative refinement of the original unaffected-anchor mismatch/defect argument in §10.2, replacing an absolute t factor per row by one actual local energy norm. Root the local gauge at q on actual coarse lifted patch, use the original coarse axial/cell tree chart and extend constantly through each fine cell as in the actual (10.6)/(10.13) proof. For each coarse link in the patch its log is bounded by the sum of true coarse curvature chord reads along the axial swapping surface, with finite cardinal poly(1+r) and fixed L. Similarly actual fine link relative to copied coarse root field is bounded by C_L times the complete nearby fine curvature and raw noise discrepancy reads, from original fine path sorting, actual predictor branch, Repair(3)/(10.6) max estimate (replace max by its complete finite read sum). The latter is a bound on real links in the common root chart, not a global frame fit; true common gauge acts on noise by conjugation. Consequently both local logs A,B have max≤C_L (1+r)^C τ and ALSO max≤C_L (1+r)^C times
+   D_q=(Σ_{true fine faces∈P_q} r_f²+Σ_{true coarse faces∈P_q} r_c²+
+                         Σ_{true noises∈P_q} n²)^{1/2},
+where P_q is their genuine enlarged determining patch. The second assertion uses finite path count and Cauchy (not a curvature-only norm of arbitrary potential); include actual coarse curvatures and noise. All constituent coordinates counted in their actual physical cells. Near the identity principal logs are bounded by the chord. This estimate holds for the fixed chosen local root gauge, then invariant row norms undo it.
+
+For truncated original rows the mismatch r_q=(M_R^{̄V,*}(e_R,Y)−e'_R)_q has flat linear jet equal to the truncated identity error. By full exact (10.13), extend local logs by zero and the latter is bounded by C_L (1+r)^C e^{-c_L r} D_q, using omitted weighted row/path/difference moments. Every true nonlinear curvature, predictor mean, frame and path product Taylor remainder costs C_L (1+r)^C times max-log² with the actual local fixed derivative bounds (original §10.2 unaffected proof and U13 actual frame gap). One max factor bounded by τ times power of r, the other by D_q times power of r. Transport-vs-flat terms multiply an already first-order energy vector; same product bound. Truncation before composition retains all true endpoints and actual derivatives, no evaluation of a long nonlinear term on the zero-extended chart. Hence
+   |r_q| ≤ C_L(1+r)^C (τ+e^{-c_L r}) D_q .
+This is the real fixed-order Taylor estimate in the true common root chart. Sum squares over B: every actual fine,coarse,noise coordinate appears in at most C_L(1+r)^4 patches P_q, by actual parent-cell counting (fixed L). Spend this fixed power in C to get
+   ||r_B||₂ ≤ ε_L(τ,r) [Σ_{true H_B} r_f²+Σ_{true B^+}r_c²+Σ_{true E_B} n²]^{1/2},
+   ε_L(τ,r)=C_L(1+r)^C(τ+e^{-c_Lr}).
+The larger B^+ coarse face hull is part of the original complete local reads. Use actual deterministic predictor+noise bound187633/29420 on that expanded B^+ (same genuine weak chart), enlarging H_B,E_B by their real parent/boundary footprints, to bound Σ r_c² therein by C_L (Σ r_f²+Σ n²). No sharp constant needed inside this SMALL error. Original c_d>0 and κ>0 give
+   ||r_B||₂≤ ε'_L(τ,r) sqrt(E_f(H)+κ X(E)).
+The energy here is full unmasked base, direct floor pays actual raw r_f; no inverse of small physical covariance and no volume loss outside the true enlarged hull.
+
+## 3. Local row contraction and full energy, with tails retained
+
+For w supported on actual coarse row set B, M_R w has support in the true fine/coarse enlarged energy hull H,E. Original (8.33),(10.9) give the actual transported defect I−M_R^*M_R−N_R^*N_R. On the complete weak halo, compare its row products to flat (8.33) in common root gauges as original §10.2: paths differ from flat by ≤C_L(1+r)^C τ in absolute weighted rows and corresponding columns, omitted tails ≤C_L e^-c_Lr. Equivalently true path swaps on same lifted displacement give curvature-controlled product defect; all actual transport labels retained. Thus compressed quadratic form on w bounded by ε'_L||w||² by row+column Schur (no outside weak chart needed on paths that cannot read w after truncation). Since ||N_R w||²≥0,
+   ||M_R w||²≤(1+ε'_L)||w||².
+Take adjoint of the row restricted to energy hull H,E, with actual physical counting; no L^4 added. Together with the actual relative mismatch §2,
+   ||e'_R||_{2,B} ≤ sqrt(1+ε'_L)|| (e_R,Y)||_{2,H,E}
+                         + ε'_L sqrt(E_f(H)+κ X(E)).
+Here e_R contains direct and truncated ell actual fine coordinates, Y literal noise. Tail differences with FULL ell must be kept: per active row ||(ell−ell_R)k||≤Ce^-cr using global bounded links, irrespective exterior. Hence the 2-norm on containing actual H or B ≤C e^-cr sqrt|H∪B|; all actual long reads accounted by their absolute tails. The same bound applies to direct output metric comparison because on weak B, r²−|k|²≤Cτ² r² and c'_d>0 gives
+ sqrt(2 E_c(B))≤(1+Cτ²)||e'||_{2,B}.
+Fine direct r²≥|k|² and noise n²≥|k_noise|², so full input doubled norm ≤sqrt(2(E_f(H)+κ X(E))). These are actual fundamental chord units, same as original primary.
+
+It follows after fixed L constants absorbed that
+  sqrt E_c(B) ≤ (1+C_L ε_L) sqrt(E_f(H)+κ X(E)) + C_L e^{-c_L r} sqrt|H∪B|,       (A)
+for sufficiently small ε_L, on the stated true local weak charts. Young with a further small ε_* gives
+  E_c(B) ≤ (1+C_L ε_L+ε_*) (E_f(H)+κ X(E))
+              + C_L(1+ε_*^-1)e^{-2c_Lr}|H∪B|.                                  (B)
+All H,E are the same actual complete unmasked base row/actual boundary noise and coarse mismatch footprints, not arbitrary synthetic non-overlapping subsets. This avoids the growing prefix Cauchy sum of sqrt-noise factors: energy squares already contract jointly. If all true actions are unmasked classical incl C3,C4, their higher degree local contributions are O(τ) relative to sum of r² on their complete hull (two factors by Cauchy rest ≤τ, original path norm) plus actual exponential tails outside that hull; this can be included with a further same-type ε and tail when using their specific local action. For clipped action below thresholds with active selectors the unmasked base equals that portion IF every required selector witness passes; arbitrary strong clipped rows are not controlled by (A) as a paid physical price.
+
+## 4. Fixed/log-length weak prefix implication and unpaid occurrence
+For a genuine actual weak prefix of k=O(log x_N) steps at fixed L, suppose the complete local hull weak tests have τ_i≤x_N^-c for fixed c>0, actual r_i comparable to (log x_i)^2 (original eligible delay), and all hull volumes in this prefix bounded by a fixed polynomial in x_N (the physical region starts polylog and expands by at most fixed powers of L^k with its actual collars). This is a named event and deterministic size condition, not verified prevalence. Choose ε_* of the same small inverse-power order. Then Σ_i ε_i→0 and summed additive errors in (B) are o(1) because exp[-c log²x_N] beats the true polynomial size/count. Iterate (B) using each actual parent's assigned hull as the previous input:
+   E_i(B_i) ≤ (1+o(1)) [E_N(H_N)+κ Σ_{steps} X_i] + o(1).
+Positive noise energy coefficients only geometric product of (1+small), not k or sqrt energy Cauchy loss. At near-bare fixed-ratio prefix β_i/β_N→1. Thus D01 95fee's genuine chronological p_* bare action/noise tilt could pay any actual local final metric threshold under this weak event if the deterministic roster entropy ∑ |E_i| log[1/(1−θ_i)] is o(β_N), and any bare weak action not included in its strong tilt is controlled by the true actual |H_N| t_N² error. No automatic entropy improvement or zero-space trace occurrence inferred. Longer prefixes can have huge hull sizes or nonlinear loss, so not asserted here.
+
+Actual supercritical metric topology threshold from1b7993 may apply to tiny-cap repaired endpoints but cannot substitute their artificial energy for raw effective action. A rank jump requires genuine hard comparison; this proof concerns only its protected weak ancestral stages where the stated charts and physical energy identification are verified. Need actual location of such ancestor, active repair topology/action source and complete physical marked owner cap. In particular the large-field clipped β t r price is not upgraded by this unmasked identity. No unrestricted pressure or score.

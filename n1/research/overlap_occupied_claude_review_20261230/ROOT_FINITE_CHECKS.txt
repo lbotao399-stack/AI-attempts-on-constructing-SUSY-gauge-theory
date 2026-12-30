@@ -1,0 +1,74 @@
+=== exterior.py
+228 checks passed
+=== free_and_counts.py
+L 3 row L^{3/2} 3.265  difference L^{5/2} 3.450  column L^{-5/2} 3.248
+L 5 row L^{3/2} 3.207  difference L^{5/2} 3.345  column L^{-5/2} 3.170
+L 7 row L^{3/2} 3.195  difference L^{5/2} 3.322  column L^{-5/2} 3.150
+L 9 row L^{3/2} 3.190  difference L^{5/2} 3.314  column L^{-5/2} 3.142
+seam differences ['8.8e-04', '2.0e-04', '4.7e-05', '2.7e-06', '1.6e-07'] rates per site ['0.37', '0.36', '0.36', '0.36']
+12104 checks passed
+=== mixed_and_cancellation.py
+average power 1 order 2 ['380.1', '234.5', '172.2', '136.9']
+average power 1 order 1 ['448.8', '468.2', '481.3', '490.3']
+average power 4 order 2 ['162.1', '88', '60.86', '46.65']
+average power 4 order 1 ['514.2', '511.1', '510.4', '510.1']
+12496 checks passed
+=== lattice_transfer.py
+gaps 0.8804374856701005 0.9689222040899937 ranks 486 6
+Wilson matrix Hermitian                                    0.00e+00
+P commutes with J K                                        1.22e-15
+C respects J K                                             1.25e-16
+log|det A| -24.49154144387035 smallest singular value 0.4482324030569975
+Y is particle-hole                                         1.25e-16
+projection gauge covariance                                1.67e-15
+scalar gauge invariance                                    4.26e-14
+graph gauge covariance                                     4.11e-15
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 spin lift unitary         2.24e-16
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 grading sign              2.24e-16
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 column                    4.16e-17
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 band kept                 1.33e-15
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 scalar                    1.10e-13
+(1, 0, 2, 3)(-1, 1, 1, 1) det +1 graph                     3.62e-15
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 spin lift unitary         3.33e-16
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 grading sign              3.33e-16
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 column                    5.56e-17
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 band kept                 1.00e-15
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 scalar                    4.41e-13
+(1, 2, 3, 0)(-1, 1, 1, 1) det +1 graph                     3.39e-15
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 spin lift unitary         2.22e-16
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 grading sign              2.22e-16
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 column                    2.08e-17
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 bands exchanged           1.11e-15
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 scalar                    7.82e-14
+(0, 1, 2, 3)(-1, 1, 1, 1) det -1 graph                     4.12e-15
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 spin lift unitary          6.66e-16
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 grading sign               6.66e-16
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 column                     6.94e-17
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 bands exchanged            8.62e-16
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 scalar                     7.11e-14
+(1, 0, 2, 3)(1, 1, 1, 1) det -1 graph                      3.81e-15
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 spin lift unitary       5.55e-17
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 grading sign            1.36e-16
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 column                  3.47e-17
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 bands exchanged         7.77e-16
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 scalar                  8.88e-14
+(3, 1, 0, 2)(1, -1, -1, -1) det -1 graph                   3.62e-15
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 spin lift unitary       3.15e-17
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 grading sign            8.48e-17
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 column                  1.43e-17
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 bands exchanged         1.67e-15
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 scalar                  1.31e-13
+(0, 1, 2, 3)(-1, -1, -1, 1) det -1 graph                   3.76e-15
+order average omitted, defect 0.008778471834730794
+d log lambda = Re Tr M D                                   3.93e-10
+d Y = E_p^+ D E_h                                          1.68e-10
+46 checks passed
+=== screening.py
+n   4  J -0.037810  J - (2/3pi^2) log n -0.131451  longitudinal 6.1e-13
+n   6  J -0.027420  J - (2/3pi^2) log n -0.148449  longitudinal -1.0e-12
+n   8  J -0.013653  J - (2/3pi^2) log n -0.154114  longitudinal -6.7e-13
+n  12  J 0.010979  J - (2/3pi^2) log n -0.156870  longitudinal -6.7e-14
+slope 4-6: 0.02563  expected 0.06755
+slope 6-8: 0.04786  expected 0.06755
+slope 8-12: 0.06075  expected 0.06755
+5 checks passed

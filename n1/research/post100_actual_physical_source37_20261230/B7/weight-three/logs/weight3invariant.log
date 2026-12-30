@@ -1,0 +1,9 @@
+'LatticeGap.FilledWeightThreeInvariant.adjoint_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.turn_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.singlet_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.pairRaw_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.singlet_mem_polyDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightThreeInvariant.selectedRaw_mem_polyDim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

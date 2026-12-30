@@ -1,0 +1,9 @@
+# Exact #1787 integration review
+
+Reviewed immutable ready head `0948ad8246e96826a751991b877dc949919f262a` against current main. Preserve all 76 original research files and exact append-only discussion entry. Independent B7 review compared all 78 current changed-file patches against the previously reviewed original proof revision; the 77 non-discussion patches were byte-identical. The new discussion correctly limits the finite result to ordinary linear rows with the interacting weighted estimate and renormalized composite dictionary open. Narrow research-only acceptance, no U04 or score action.
+
+Root reran the immutable source verifier with its pinned historical Git tree: PASS 54 direct/transitive finite input modules with 441 input reports, 63 new modules, 206 theorems, 258 new reports. The author separately staged strict Lean 4.19 trust-zero proof replay and joint check, 124 outputs / 957 ordinary axiom reports; root does not claim a second full Lean recompile.
+
+Root independently executed the three author finite checkers: 8,798 exact Gaussian-integer assertions and witnesses; 18,216 rational profile checks; 1,362 numerical checks on actual small AP backgrounds and free mesh through 32. All PASS; worst scaled numerical error 1.9754807430312333e-13. Singular nonzero words and ordinary transpose versus adjoint are explicitly tested. The exact bordered determinant handles zero vacuum without division. Soft spectral pressure predicate is additional, not established by these tests or by the free AP scale.
+
+Subsequent independent composite squarefree, smaller charged clipping and direct source proofs are separate conditional sources in audits 41–44; neither they nor this linear-row proof establish the full FilledNumerator, all-rank interacting source or uniform spectral pressure. The original frozen gates and assessment remain unchanged.

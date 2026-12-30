@@ -1,0 +1,10 @@
+2026-12-30; authorized remote CPU nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o SpectralAverage.olean SpectralAverage.lean, EXIT=0.
+Source SHA256 41d535a65ab7b37d84dd6aaa0f7f51c76d56f7786b7f866216f03f511cad83c9
+Output olean SHA256 7be00fef2b6780f481407515ad7fde2542c215386588dc88c5cb6bf68d656e4e
+'DotD12Spectral.abs_sinc_scaled_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Spectral.amplitude_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Spectral.amplitude_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Spectral.spectral_l2_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Spectral.strong_from_spectral_read' depends on axioms: [propext, Classical.choice, Quot.sound]

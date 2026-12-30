@@ -1,0 +1,45 @@
+{
+  "check_bare.py": {
+    "cuts": [
+      1,
+      2
+    ],
+    "m2_correction": "1/16",
+    "m2_sharper": "361/800",
+    "quartic_lower": [
+      "1",
+      "1/8"
+    ],
+    "vertex_blocks": 2
+  },
+  "check_difference.py": {
+    "assignments": 496,
+    "hidden_read": 1,
+    "power_gains": [
+      "8/5",
+      "2/5",
+      "4/5",
+      "3/5"
+    ],
+    "signal": "4/17"
+  },
+  "check_sheets.py": {
+    "axial_sign": -1,
+    "centers": [
+      12,
+      36,
+      60,
+      84
+    ],
+    "chiral_difference_units": 4,
+    "collinear": 0,
+    "forward_inverse": true,
+    "interlaced_chiral": 0,
+    "mixed_color": 0,
+    "post_mass": "1/32",
+    "radius": 3,
+    "sectors": 7,
+    "side": 96,
+    "squared_difference_units": 196
+  }
+}

@@ -1,0 +1,10 @@
+'LatticeGap.FilledRadialTwoStepSmoothRead.radial_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledRadialTwoStepSmoothRead.radial_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledRadialTwoStepSmoothRead.twoPath_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledRadialTwoStepSmoothRead.sym_path_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledRadialTwoStepSmoothRead.centered_sym_read_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledRadialTwoStepSmoothRead.gradient_pair_first_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

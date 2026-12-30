@@ -1,0 +1,22 @@
+{
+  "arithmetic": "exact rational matrices and polynomials",
+  "checks_by_suite": {
+    "complete_oriented_source_borders": 24,
+    "empty_low_complete_borders": 3,
+    "full_spin_orientation_checks": 3,
+    "heat_count_rational_constants": 4,
+    "high_compression_constants": 4,
+    "immutable_source_blobs": 7,
+    "neumann_endpoint_eigenvectors": 3,
+    "orthogonal_noncommuting_fixtures": 3,
+    "overlap_constant_identities": 32,
+    "overlap_reverse_triangle_cases": 400,
+    "singular_saturation_contact_negative_controls": 1,
+    "walk_block_frobenius_bounds": 630,
+    "walk_diagonal_trace_bounds": 84,
+    "witness_lowmode_overlap_bounds": 6
+  },
+  "counted_exact_assertions": 1204,
+  "scope": "Finite uniformization-walk, constant, overlap and complete oriented source-border replay; no physical Haar integration, arbitrary-depth induction or Lean proof.",
+  "status": "passed"
+}

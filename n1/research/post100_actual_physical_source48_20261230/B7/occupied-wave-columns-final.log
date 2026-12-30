@@ -1,0 +1,7 @@
+'LatticeGap.ActualOccupiedWaveColumns948.fine_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.coarse_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.relativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.relativeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.relativeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.relativeWick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.ActualOccupiedWaveColumns948.relativeHole' depends on axioms: [propext, Classical.choice, Quot.sound]

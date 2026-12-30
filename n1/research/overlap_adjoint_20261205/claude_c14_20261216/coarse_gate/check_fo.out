@@ -1,0 +1,3 @@
+eps=1e-03  ||dY_fd - dY||/||dY|| = 2.02e-06   ||dK_fd - dK||/||dK|| = 3.84e-06
+eps=1e-04  ||dY_fd - dY||/||dY|| = 2.02e-08   ||dK_fd - dK||/||dK|| = 3.84e-08
+[time 2.6 s]

@@ -1,0 +1,32 @@
+N=12 vac       m=0.01 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-1.2405 <= Weyl 3.7446 <= tr/2 4.6271 <= HS 52.2226 <= CT 412.72  ok=True
+N=12 vac       m=0.10 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.2354 <= Weyl 3.3827 <= tr/2 4.0867 <= HS 46.0838 <= CT 366.77  ok=True
+N=12 vac       m=0.50 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.0178 <= Weyl 1.7157 <= tr/2 1.8804 <= HS 21.3366 <= CT 177.07  ok=True
+N=12 pair_near m=0.01 |Delta|=2.252 g=0.567 alpha=0.1325 J=13.729  logratio=-1.4210 <= Weyl 3.8162 <= tr/2 4.6952 <= HS 55.8591 <= CT 659.46  ok=True
+N=12 pair_near m=0.10 |Delta|=2.252 g=0.567 alpha=0.1325 J=13.729  logratio=-0.4235 <= Weyl 3.4041 <= tr/2 4.0792 <= HS 47.8891 <= CT 576.58  ok=True
+N=12 pair_near m=0.50 |Delta|=2.252 g=0.567 alpha=0.1325 J=13.729  logratio=-0.0498 <= Weyl 1.7054 <= tr/2 1.8648 <= HS 21.5019 <= CT 274.76  ok=True
+[t=0.9s]
+           124682240  maximum resident set size
+N=16 vac       m=0.01 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-1.1790 <= Weyl 3.7602 <= tr/2 4.6573 <= HS 52.5954 <= CT 493.82  ok=True
+N=16 vac       m=0.10 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.2220 <= Weyl 3.3858 <= tr/2 4.0923 <= HS 46.1515 <= CT 436.96  ok=True
+N=16 vac       m=0.50 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.0178 <= Weyl 1.7157 <= tr/2 1.8804 <= HS 21.3366 <= CT 210.72  ok=True
+N=16 pair_near m=0.01 |Delta|=2.273 g=0.662 alpha=0.1532 J=11.751  logratio=-1.2988 <= Weyl 3.8493 <= tr/2 4.7754 <= HS 57.8050 <= CT 680.66  ok=True
+N=16 pair_near m=0.10 |Delta|=2.273 g=0.662 alpha=0.1532 J=11.751  logratio=-0.3699 <= Weyl 3.4068 <= tr/2 4.1018 <= HS 48.2288 <= CT 587.11  ok=True
+N=16 pair_near m=0.50 |Delta|=2.273 g=0.662 alpha=0.1532 J=11.751  logratio=-0.0374 <= Weyl 1.7118 <= tr/2 1.8748 <= HS 21.6024 <= CT 279.94  ok=True
+[t=3.3s]
+           229392384  maximum resident set size
+N=20 vac       m=0.01 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-1.1366 <= Weyl 3.7693 <= tr/2 4.6752 <= HS 52.8175 <= CT 535.82  ok=True
+N=20 vac       m=0.10 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.2179 <= Weyl 3.3866 <= tr/2 4.0937 <= HS 46.1690 <= CT 472.75  ok=True
+N=20 vac       m=0.50 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-0.0178 <= Weyl 1.7157 <= tr/2 1.8804 <= HS 21.3366 <= CT 227.92  ok=True
+N=20 pair_near m=0.01 |Delta|=2.275 g=0.784 alpha=0.1789 J=9.929  logratio=-1.0542 <= Weyl 3.8461 <= tr/2 4.8028 <= HS 56.2606 <= CT 575.59  ok=True
+N=20 pair_near m=0.10 |Delta|=2.275 g=0.784 alpha=0.1789 J=9.929  logratio=-0.2580 <= Weyl 3.3992 <= tr/2 4.1083 <= HS 47.0265 <= CT 492.02  ok=True
+N=20 pair_near m=0.50 |Delta|=2.275 g=0.784 alpha=0.1789 J=9.929  logratio=-0.0218 <= Weyl 1.7155 <= tr/2 1.8800 <= HS 21.4163 <= CT 235.03  ok=True
+[t=8.0s]
+           445235200  maximum resident set size
+N=24 vac       m=0.01 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-1.1049 <= Weyl 3.7752 <= tr/2 4.6869 <= HS 52.9636 <= CT 557.02  ok=True
+N=24 pair_near m=0.01 |Delta|=2.276 g=0.798 alpha=0.1818 J=9.756  logratio=-0.8700 <= Weyl 3.8405 <= tr/2 4.8181 <= HS 54.8857 <= CT 579.92  ok=True
+[t=18.5s]
+           829964288  maximum resident set size
+N=28 vac       m=0.01 |Delta|=2.276 g=0.798 alpha=0.1820 J=9.749  logratio=-1.0802 <= Weyl 3.7793 <= tr/2 4.6951 <= HS 53.0661 <= CT 567.68  ok=True
+N=28 pair_near m=0.01 |Delta|=2.276 g=0.799 alpha=0.1820 J=9.746  logratio=-0.7446 <= Weyl 3.8431 <= tr/2 4.8377 <= HS 54.7425 <= CT 588.66  ok=True
+[t=40.5s]
+          1433960448  maximum resident set size

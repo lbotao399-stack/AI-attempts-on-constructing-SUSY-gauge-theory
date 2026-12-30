@@ -1,0 +1,71 @@
+'LowList.Row' does not depend on any axioms
+'LowList.product' does not depend on any axioms
+'LowList.clip' does not depend on any axioms
+'LowList.split' does not depend on any axioms
+'LowList.Sorted' does not depend on any axioms
+'LowList.Crossing' does not depend on any axioms
+'LowList.sorted_crossing' does not depend on any axioms
+'LowList.split_zero' depends on axioms: [propext]
+'LowList.split_succ' depends on axioms: [propext]
+'LowList.sigma_le_clip' depends on axioms: [propext]
+'LowList.sigma_eq_clip' depends on axioms: [propext]
+'LowList.clip_pos' depends on axioms: [propext]
+'LowList.split_le' depends on axioms: [propext]
+'LowList.cut' does not depend on any axioms
+'LowList.cut_le' does not depend on any axioms
+'LowList.cut_eq' depends on axioms: [propext]
+'LowList.clip_is_max' depends on axioms: [propext]
+'LowList.sumTo' does not depend on any axioms
+'LowList.sumTo_mono' does not depend on any axioms
+'LowList.term_le_sumTo' depends on axioms: [propext, Quot.sound]
+'LowList.sumTo_mul' depends on axioms: [propext]
+'LowList.weight' does not depend on any axioms
+'LowList.geom' does not depend on any axioms
+'LowList.weighted' does not depend on any axioms
+'LowList.geom_succ' depends on axioms: [propext, Quot.sound]
+'LowList.geometric' depends on axioms: [propext, Quot.sound]
+'LowList.upper' depends on axioms: [propext]
+'LowList.lower' depends on axioms: [propext, Quot.sound]
+'LowList.upper_sharp' depends on axioms: [propext, Quot.sound]
+'LowList.squeeze' depends on axioms: [propext, Quot.sound]
+'LowList.scale' does not depend on any axioms
+'LowList.scale_sorted' depends on axioms: [propext, Quot.sound]
+'LowList.scale_sigma' depends on axioms: [propext, Quot.sound]
+'LowList.scale_split' depends on axioms: [propext, Quot.sound]
+'LowList.scaled_lower' depends on axioms: [propext, Quot.sound]
+'LowList.common_scale' depends on axioms: [propext, Quot.sound]
+'LowList.dropProd' does not depend on any axioms
+'LowList.coeff' does not depend on any axioms
+'LowList.coeff_zero' depends on axioms: [propext]
+'LowList.coeff_over' depends on axioms: [propext, Quot.sound]
+'LowList.coeff_lower' depends on axioms: [propext]
+'LowList.drop_step' depends on axioms: [propext]
+'LowList.coeff_upper' depends on axioms: [propext, Quot.sound]
+'LowList.massTerm' does not depend on any axioms
+'LowList.massPower' does not depend on any axioms
+'LowList.massTerm_lower' depends on axioms: [propext]
+'LowList.massTerm_upper' depends on axioms: [propext, Quot.sound]
+'LowList.sumTo_const' depends on axioms: [propext]
+'LowList.mass_squeeze' depends on axioms: [propext, Quot.sound]
+'LowList.G' does not depend on any axioms
+'LowList.parts' does not depend on any axioms
+'LowList.E' does not depend on any axioms
+'LowList.O' does not depend on any axioms
+'LowList.intSquare' does not depend on any axioms
+'LowList.intDoublePow' depends on axioms: [propext, Quot.sound]
+'LowList.diffSquares' depends on axioms: [propext, Quot.sound]
+'LowList.graeffe' depends on axioms: [propext, Quot.sound]
+'LowList.parts_eval' depends on axioms: [propext, Quot.sound]
+'LowList.stepNorm' depends on axioms: [propext, Quot.sound]
+'LowList.graeffe_parts' depends on axioms: [propext, Quot.sound]
+'LowList.intProduct' does not depend on any axioms
+'LowList.G_zero' depends on axioms: [propext, Quot.sound]
+'LowList.G_one_zero' depends on axioms: [propext, Quot.sound]
+'LowList.evalThrough' does not depend on any axioms
+'LowList.eval_zero_idx' depends on axioms: [propext]
+'LowList.eval_next' does not depend on any axioms
+'LowList.eval_cons' depends on axioms: [propext, Quot.sound]
+'LowList.eval_to_G' depends on axioms: [propext, Quot.sound]
+'LowList.eval_doubled' depends on axioms: [propext, Quot.sound]
+'LowList.fixture' does not depend on any axioms
+'LowList.no_crossing_example' does not depend on any axioms

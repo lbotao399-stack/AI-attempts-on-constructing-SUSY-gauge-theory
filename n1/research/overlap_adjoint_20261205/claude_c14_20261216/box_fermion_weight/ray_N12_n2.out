@@ -1,0 +1,5 @@
+## fb2d N=12 n=2 L=2 r=0.05 delta=0.0 seed=1 S=-3 x0=5; box links M=4; adjoint plaquette angle 4 pi n/N^2 = 0.1745
+z=0: min|H|=0.9116; log f=-223.7909; lowest singular values of D: 4.12e-17 2.84e-16 1.01e-15 1.26e-15 1.80e-15 2.03e-15 2.07e-15 2.35e-15 1.31e-01 1.31e-01 1.31e-01 1.31e-01 2.93e-01 2.93e-01 2.93e-01 2.93e-01  [t=0.3s]
+ray 0: log f(r/4,r/2,r) = -163.7638 -158.1987 -152.6143; exponents 8.029 8.057; lowest sv at r: 3.10e-09 7.36e-07 1.31e-01  [t=1.9s]
+ray 1: log f(r/4,r/2,r) = -162.8293 -157.2787 -151.7222; exponents 8.008 8.016; lowest sv at r: 1.79e-09 1.99e-06 1.31e-01  [t=3.5s]
+ray 2: log f(r/4,r/2,r) = -163.9137 -158.3747 -152.8423; exponents 7.991 7.982; lowest sv at r: 2.85e-09 7.16e-07 1.31e-01  [t=5.0s]

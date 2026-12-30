@@ -1,0 +1,124 @@
+{
+  "human_operator": "Li Botao",
+  "author": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "client_date": "2026-12-05",
+  "input_commit": "959d2f934e23b7d6f068c6b246a52325e4cc9261",
+  "current_main_instructions": "496b64b7c802cf87e13431a8b22630ea45a352a2",
+  "file_sha256": {
+    "coherent_gap_sharpness.md": "d60cdc39cb7778dba63a28264b76f8c178ef8568047c2b31fdd5398e4882ba41",
+    "coherent_curvature_gap.md": "31ad3e23626466e6d22a7fe39f4ed592914d469c9a093c3b27ea2f712d797a8b",
+    "verify_sharp_native_accretivity.py": "efc72556900e0f94e62d0dc0c2f45930c924b2034f5c665374680fe61ec649bd",
+    "verify_curvature_gap.py": "a563281d1d96754ce1f5ccc1c47a41474c5021403548fdaba7d1d5fd1a3ae2b9",
+    "sharp_native_sources.json": "6df4d4b0db9a0c3047335699764c4d865bdf7a3dfee309d57e46a563c29ccf4b"
+  },
+  "executed": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/12455162c24c/susy-lattice/n1/research/november_nested_source_relay_20261202/verify_sharp_native_accretivity.py",
+        "--source-root",
+        "/workspace/scratch/12455162c24c/rg-work/source_cache",
+        "--json"
+      ],
+      "exit_code": 0,
+      "result": {
+        "arithmetic": "integers and fractions; cyclotomic polynomial identities",
+        "checks_by_suite": {
+          "full_temporal_mean_pairs": 756,
+          "full_wilson_polynomial_identities": 40,
+          "fundamental_plaquettes": 39852,
+          "hard_gauge_products": 24,
+          "immutable_source_blobs": 4,
+          "larger_phase_classes": 12,
+          "literal_paths": 6642,
+          "normalization_identities": 10,
+          "original_mass_cap_checks": 3,
+          "plaquette_counts": 4,
+          "thermal_plaquette_cases": 6804,
+          "thermal_shift_cases": 2268
+        },
+        "counted_exact_assertions": 56419,
+        "literal_edge_traversals": {
+          "3": 324,
+          "9": 104976
+        },
+        "literal_path_counts": {
+          "3": 81,
+          "9": 6561
+        },
+        "scope": "Finite native-path, full Wilson trial-vector, Haar-fiber-product and thermal-seam replay. No physical Haar integral, all-depth induction, or Lean proof.",
+        "status": "passed"
+      }
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/12455162c24c/susy-lattice/n1/research/november_nested_source_relay_20261202/verify_curvature_gap.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "reviewer": "OpenAI ChatGPT GPT-6 Astra Pro /root/acceptance_audit",
+        "kind": "exact finite internal AI verification",
+        "native_geometry": [
+          {
+            "b": 3,
+            "all_paths": 81,
+            "all_internal_edges": 216,
+            "max_path_swap_area": 0,
+            "max_edge_swap_area": 6
+          },
+          {
+            "b": 9,
+            "all_paths": 6561,
+            "all_internal_edges": 23328,
+            "max_path_swap_area": 72,
+            "max_edge_swap_area": 24
+          }
+        ],
+        "constant_checks": [
+          {
+            "b": 3,
+            "curvature_cap": "1/162",
+            "zero_mass_gap": "1/36"
+          },
+          {
+            "b": 9,
+            "curvature_cap": "1/1458",
+            "zero_mass_gap": "1/324"
+          },
+          {
+            "b": 27,
+            "curvature_cap": "1/13122",
+            "zero_mass_gap": "1/2916"
+          },
+          {
+            "b": 81,
+            "curvature_cap": "1/118098",
+            "zero_mass_gap": "1/26244"
+          }
+        ],
+        "noncommuting_rational_su2_fixture": {
+          "b": 3,
+          "sites": 81,
+          "internal_links": 216,
+          "internal_plaquettes": 216,
+          "colour_fields": 3,
+          "nonzero_curvature_inside_cap": true,
+          "all_tree_edge_and_path_chord_bounds": true,
+          "all_rayleigh_form_bounds": true
+        },
+        "excluded": [
+          "physical gauge integration",
+          "all-cutoff induction",
+          "formal kernel proof",
+          "score credit"
+        ]
+      }
+    }
+  ],
+  "scientific_scope": "Two proved deterministic all-size operator estimates with exact finite replays. No integrated physical complement estimate, no new scientific credit, no Lean or CI claim."
+}

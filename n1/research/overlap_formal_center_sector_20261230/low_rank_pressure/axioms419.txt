@@ -1,0 +1,11 @@
+'RankPressure.mul_append' depends on axioms: [propext]
+'RankPressure.mul_mono' depends on axioms: [propext]
+'RankPressure.mul_eq' depends on axioms: [propext]
+'RankPressure.mul_const' does not depend on any axioms
+'RankPressure.shell' depends on axioms: [propext]
+'RankPressure.amplify' depends on axioms: [propext]
+'RankPressure.deletion' depends on axioms: [propext]
+'RankPressure.clipped' depends on axioms: [propext]
+'RankPressure.restore' depends on axioms: [propext, Quot.sound]
+'RankPressure.split_price' depends on axioms: [propext]
+'RankPressure.split_exact' depends on axioms: [propext]

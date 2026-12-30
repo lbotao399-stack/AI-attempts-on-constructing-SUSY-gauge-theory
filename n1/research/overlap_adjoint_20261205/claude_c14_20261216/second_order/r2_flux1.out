@@ -1,0 +1,15 @@
+d=2 L=16 model=flux:1 amp=0 seed=3: max chord=0.02454  max m=0.02454  W=5*max m=0.1227 (admitted iff <=1/2)  |S|=2.9959  index=-1
+identity S^2-1 = P+R_A+R_B1+K residual 2.49e-14; chi-parities (R_A even, R_B1 odd, K even) residuals 0.0e+00 0.0e+00 0.0e+00
+lambda_min(1+R) = 0.9270; lambda_min(W - R), lambda_min(W + R) = 0.0497, 0.0497; lambda_min(W^2 - R^2) = 0.0097
+gauge given : plaquette invariance 0.0e+00  A_g^2: mean 8.363 max 14.43
+gauge landau: plaquette invariance 1.9e-15  A_g^2: mean 0.1501 max 5.06
+gauge axial : plaquette invariance 4.6e-15  A_g^2: mean 0.3427 max 4.268
+eta=0.1  PG: given 163/163  landau 0.239/0.239  axial 0.247/0.247  | R_A: 0.00365/0.00425
+eta=0.5  PG: given 37.8/37.8  landau 0.192/0.192  axial 0.279/0.279  | R_A: 0.0122/0.0128
+lambda_min(cd D*D - R_A - K + c0(R^2 + chi R^2 chi) - (-Delta)) = 0.0002803   (cd=12)
+(F2-op) eta1=0.25 eta2=0.25 C1=9.6: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 74.5  landau 0.515  axial 0.864  
+(F2-op) eta1=0.10 eta2=0.40 C1=11.1: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 50.6  landau 0.386  axial 0.688  
+t=0.05 k=1: <-Delta>=0.02447 4<D*D>=2.217e-16 off=0.0245 | -<K>_G=0.0242 -<R_A>_G=0.000299 | <m^2>_rho=0.000602 | <A_g^2>_rho: given 8.4 landau 0.183 axial 0.48
+t=0.10 k=1: <-Delta>=0.02447 4<D*D>=2.217e-16 off=0.0245 | -<K>_G=0.0242 -<R_A>_G=0.000299 | <m^2>_rho=0.000602 | <A_g^2>_rho: given 8.4 landau 0.183 axial 0.48
+t=0.20 k=7: <-Delta>=0.08699 4<D*D>=0.08409 off=0.00289 | -<K>_G=0.00322 -<R_A>_G=0.000282 | <m^2>_rho=0.000602 | <A_g^2>_rho: given 8.4 landau 0.153 axial 0.273
+t=0.30 k=15: <-Delta>=0.1821 4<D*D>=0.1828 off=-0.000703 | -<K>_G=0.00137 -<R_A>_G=0.000262 | <m^2>_rho=0.000602 | <A_g^2>_rho: given 8.37 landau 0.153 axial 0.358

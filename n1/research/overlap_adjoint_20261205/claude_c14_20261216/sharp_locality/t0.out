@@ -1,0 +1,12 @@
+d=2 L=4 rep=adj bg=rand s=0.3 pert=link p=0.5 seed=1 n=192
+gaps |H|>=0.5199 |H'|>=0.5075  admissible(>=2^-1/2): False  ||H||max=2.9687  eps_inf=4.9481e-01  sum_b eps_b^2=2.4483e-01
+C_op = ||dD||^2/eps_inf^2 = 0.0712   proved <= d*maxE/(4 mu mu..)/eps^2: 1.8496 ; <= d^2/(4mu^2)*2 at mu^2=1/2: 4.0
+PropL-form alpha=0.1178: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0736 (proved 4dS(alpha)=4.624e+03) ; S_b(finite lattice)=13.48
+PropL-form alpha=0.5000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0849 (proved 4dS(alpha)=2.667e+02) ; S_b(finite lattice)=8.29
+PropL-form alpha=1.0000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.1157 (proved 4dS(alpha)=7.492e+01) ; S_b(finite lattice)=5.12
+PropL-form alpha=2.0000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.4142 (proved 4dS(alpha)=2.758e+01) ; S_b(finite lattice)=2.93
+operator form (mu=2^-1/2): sup_phi |dD phi|^2 / [(d/4pi mu) sum_b eps_b^2 <phi,N_b phi>] = 0.2092 0.2092 0.2092 (eta=1e-6,1e-9,1e-12; proved <= 1)
+operator form (mu=|H| actual): sup_phi |dD phi|^2 / [(d/4pi mu) sum_b eps_b^2 <phi,N_b phi>] = 0.1538 0.1538 0.1538 (eta=1e-6,1e-9,1e-12; proved <= 1)
+k=    4 (sigma_k=2.014e-08): |dD P|_HS^2=5.4595e-03  new RHS(mu=2^-1/2)=1.1199e-01 ratio=0.0487  new RHS(mu act)=1.5231e-01 ratio=0.0358 | c_unif=|dD P|^2/(eps^2 k)=0.0056 (proved<=d^2=4; old 4d^2S^2=5.35e+06) | tr(P|H'|^-1)/k=1.2082
+k=   12 (sigma_k=5.109e-02): |dD P|_HS^2=1.6600e-02  new RHS(mu=2^-1/2)=3.0917e-01 ratio=0.0537  new RHS(mu act)=4.2048e-01 ratio=0.0395 | c_unif=|dD P|^2/(eps^2 k)=0.0057 (proved<=d^2=4; old 4d^2S^2=5.35e+06) | tr(P|H'|^-1)/k=1.1597
+k=  192 (sigma_k=1.000e+00): |dD P|_HS^2=1.5647e-01  new RHS(mu=2^-1/2)=3.2972e+00 ratio=0.0475  new RHS(mu act)=4.4842e+00 ratio=0.0349 | c_unif=|dD P|^2/(eps^2 k)=0.0033 (proved<=d^2=4; old 4d^2S^2=5.35e+06) | tr(P|H'|^-1)/k=0.7691

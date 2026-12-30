@@ -1,0 +1,13 @@
+'LatticeGap.FilledWeightSevenHalvesOddRead.oneSlot_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightSevenHalvesOddRead.berezin_generator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightSevenHalvesOddRead.bareRow_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightSevenHalvesOddRead.pair_read_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightSevenHalvesOddRead.selected_read_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightSevenHalvesOddRead.actual_odd_mean_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT 0

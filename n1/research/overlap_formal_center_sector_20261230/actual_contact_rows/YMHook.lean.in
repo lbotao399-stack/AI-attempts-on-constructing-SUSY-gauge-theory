@@ -1,0 +1,38 @@
+import Jets
+import LatticeClient
+
+/-! Optional full-import path. Keep separate from PFSlice. -/
+set_option autoImplicit false
+set_option maxRecDepth 6000
+noncomputable section
+open YM YM.Lattice YM.CF YM.CF.SU YM.CF.SU.Pair YM.CF.Lat YM.CF.Fock
+open Actual1655 Actual1655.Physical
+open scoped Matrix MatrixOrder Matrix.Norms.L2Operator Kronecker
+attribute [local instance] opCStarAlgebra
+namespace Contact1655
+variable {N : Side} {b : ℕ}
+
+theorem lattice_contact (U : Bkg N) (h : PlaqBound matter U (1/60)) (e : Site N ≃ Fin b)
+    (u v : ℂ) (V W : Rows (Slots b)) :
+    Reading Jet (layout b) (startMatrix e U) (endMatrix e U)
+      (dualRows (-(endMatrix e U)) u V) (ordinaryRows v W)
+      (fun m => physical (pull e (physicalFrame U).overlap) (-(endMatrix e U)) u v m V W
+        (fun rs => (inserted false (massMatrix e U m) rs).ofLp Finset.univ)) := by
+  have prod : endMatrix e U * pull e (physicalFrame U).overlap = startMatrix e U :=
+    Matrix.submatrix_mul_equiv (actualCharge U) (physicalFrame U).overlap
+      (index e) (index e) (index e)
+  have a : (startMatrix e U)ᵀ = -(startMatrix e U) :=
+    pull_skew e (actual_skew U h)
+  have c := end_skew e U
+  have inv : -(endMatrix e U) * endMatrix e U = 1 := by
+    rw [endMatrix,pull_charge U e]
+    exact inverse_charge b
+  rw [← prod]
+  refine callback polynomialCalculus (layout b) (endMatrix e U) (pull e (physicalFrame U).overlap)
+    inv (by rw [prod]; exact a) c _ ?_ u v V W
+  intro m rs
+  rw [prod,pencil,insertion_coefficient,original_column _ (affine_skew _ _ a c m),
+    ordinary,actRows_at]
+
+#print axioms lattice_contact
+end Contact1655

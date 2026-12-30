@@ -1,0 +1,30 @@
+{
+  "Lean_executed": false,
+  "actual_noise_partition_coefficients_checked": 25,
+  "arithmetic": "integers and fractions.Fraction only",
+  "assertions": 844,
+  "geometry_cases": 157464,
+  "groups": {
+    "Haar_cap_polynomial_constants": 101,
+    "actual_Haar_normalization": 1,
+    "actual_adjoint_mismatch_price": 168,
+    "actual_curvature_recurrence": 168,
+    "actual_history_tube": 48,
+    "actual_partition_coefficients": 25,
+    "all_radius_one_patch_loops": 1,
+    "all_tag_frame_factor": 5,
+    "complete_frozen_source_contract": 1,
+    "connector_loop_length": 5,
+    "displayed_patch_constants": 1,
+    "displayed_two_step_denominator": 1,
+    "full_prediction_dependency_footprint": 168,
+    "global_contact_source_price": 48,
+    "noise_threshold": 48,
+    "predictor_and_curvature_constants": 5,
+    "tag_weights_preserve_uniform_bound": 49,
+    "tail_normalizer_factor": 1
+  },
+  "multi_link_Haar_integral_executed": false,
+  "scope": "finite constants and identities; forward probability bound follows from the analytic proof",
+  "status": "PASS"
+}

@@ -1,0 +1,2 @@
+PASS exact rational bounds: kappa >= .9198; mu <= 1.0588; k_eff <= .2530
+strict energy lower > 7.0568524523677745 ; strong threshold < 7.018385351885766 ; margin after .01 loss > 0.011852452367774597

@@ -1,0 +1,12 @@
+2026-12-30, isolated remote CPU, nice 15; no local compiler.
+Lean 4.32.0 x86_64-unknown-linux-gnu Release commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35
+Command: lean -o FiniteMoment432.olean FiniteMoment432.lean
+Exit: 0
+Source SHA256: a17c340e42d06993bff08397eb88ff270b625ec255e93f8e542fc0196e460ae3
+Output olean SHA256: c29bd791d7cd8bd02db391d0892d1efd5b3f717ffb33f82279a2cc841da1c320
+Pre-existing Mathlib cache checksum manifest SHA256: 26f652785cb6cc4d0fa2c8d5b52499e205a2cf1497b06c7cc7612d89332cedaa
+Mathlib/Data/Real/Basic.olean SHA256: 8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e
+Mathlib/Tactic/Ring.olean SHA256: cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4
+Cache checkout lacks Git metadata; no specific Mathlib commit claimed from toolchain alone.
+'DotG2201.moment_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotG2201.ordered_contact' depends on axioms: [propext]

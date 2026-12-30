@@ -1,0 +1,32 @@
+## sl.py 3x3x3x4 env=j5 alpha=0.0 noise=0.0 seed=1 rF=0.008333 m=2 ndir=14 nc=8 kappa0=6.0  n=1296
+grid h=0.004167 nodes=33  min|H| on grid=0.9992  log f range [-173.173234,-66.363371]  z*=[-2, 0, 0]  [t=34.5s]
+log Phi_unif = 2.357055
+  sublevel: Haar fraction{f < 1e-01 sup f} = 0.93939
+  sublevel: Haar fraction{f < 1e-02 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-03 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-04 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-06 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-08 sup f} = 0.39394
+U*: log f=-66.363371 v_min=5.9528e-09 min|H|=0.9992 G1=2.40479e+02 G2=2.48868e+07  [t=36.8s]
+check Newton sign at U*: |log f_Newton - log f_eigh| = 1.92e-12 (its=7)
+dir  0 th=[1.0, 0.0, 0.0] rho=0.01667 R=0.10001: B_th=10.22101  Jensen mean=9.93990  [t=43.9s]
+dir  1 th=[-1.0, -0.0, -0.0] rho=0 (U* on the boundary, outward ray): B_th=0
+dir  2 th=[0.0, 1.0, 0.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=50.2s]
+dir  3 th=[-0.0, -1.0, -0.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=56.5s]
+dir  4 th=[0.0, 0.0, 1.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=62.8s]
+dir  5 th=[-0.0, -0.0, -1.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=69.2s]
+dir  6 th=[0.577, 0.577, 0.577] rho=0.00962 R=0.05774: B_th=6.42476  Jensen mean=5.54526  [t=75.5s]
+dir  7 th=[0.577, 0.577, -0.577] rho=0.00962 R=0.05774: B_th=6.42476  Jensen mean=5.54526  [t=81.9s]
+dir  8 th=[0.577, -0.577, 0.577] rho=0.00962 R=0.05774: B_th=6.42476  Jensen mean=5.54526  [t=88.2s]
+dir  9 th=[0.577, -0.577, -0.577] rho=0.00962 R=0.05774: B_th=6.42476  Jensen mean=5.54526  [t=94.6s]
+dir 10 th=[-0.577, 0.577, 0.577] rho=0 (U* on the boundary, outward ray): B_th=0
+dir 11 th=[-0.577, 0.577, -0.577] rho=0 (U* on the boundary, outward ray): B_th=0
+dir 12 th=[-0.577, -0.577, 0.577] rho=0 (U* on the boundary, outward ray): B_th=0
+dir 13 th=[-0.577, -0.577, -0.577] rho=0 (U* on the boundary, outward ray): B_th=0
+dir 14 th=[1.0, 0.0, 0.0] rho=0.01667 R=0.10001: B_th=10.22101  Jensen mean=9.93990  [direction to U_e^0: tau0=0.00833, Jensen lower bound for a zero of order q at tau0: q*log(R/tau0)=2.4850*q]  [t=100.9s]
+B_e=10.22101  eps*=0.22224 (g=0.9992)  Newton its max=7
+Carleman bound c1*G1+c2*G2 = 0.8574*2.4048e+02 + 0.0043*2.4887e+07 = 106460.93679  >= B_e: True
+Theorem A (s_F=1, kappa=2.0): log Phi_unif <= log 8 + 9.1707*B_e = 95.8136   (observed 2.3571)
+Theorem A (s_F=1, kappa=3.0): log Phi_unif <= log 8 + 7.7861*B_e = 81.6611   (observed 2.3571)
+Theorem A (s_F=1, kappa=4.0): log Phi_unif <= log 8 + 8.8778*B_e = 92.8200   (observed 2.3571)
+[t=101.1s]

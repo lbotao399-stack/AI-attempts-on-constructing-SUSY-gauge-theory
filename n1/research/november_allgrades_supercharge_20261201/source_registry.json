@@ -1,0 +1,215 @@
+{
+  "task": "november-allgrades-supercharge-20261201",
+  "issue": 134,
+  "workstreams": [
+    "Workstream 4 (D01-D12: Continuum and local reconstruction)",
+    "Workstream 5 (E01-E16: Supersymmetry restoration and currents)",
+    "Workstream 6 (F01-F10: Supercharges and supersymmetric vacuum)"
+  ],
+  "branch": "work/134-november-allgrades-supercharge-closure",
+  "input_main": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "score_change_requested": false,
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/Reconstruction/AllGrades/Crown.lean",
+      "git_blob": "ad439349b4029d04b2492c35d03057ef646de373",
+      "role": "Both-parity cluster asymptotics and axis-independence (story_beacon, Crown, story_lives, singles, asym_equal)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/Reconstruction/AllGrades/Ceremony.lean",
+      "git_blob": "3b51aa8288d73ef03161de1dd30db32b1a668077",
+      "role": "Extremal character barycenter decomposition and all-grades parity assembly (satin_recital_for_parity)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/Reconstruction/SewGNS.lean",
+      "git_blob": "05de024a19131fedc736e3642ba162c129810359",
+      "role": "Unitary GNS presentation identification intertwining vacuum, fields, space, and time semigroup (matchGNS)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/Aria/Legion.lean",
+      "git_blob": "3fb06e9964912d7013746fd286cd88cd894fbdf6",
+      "role": "Positive-slab word space Posy, order-reversing joinHeight, and Gram PSD theorem (duo, duo_positive)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/FiniteGaugeData/Tower/Reflect.lean",
+      "git_blob": "969986006b0d49a55316b9e825e022c982be5f26",
+      "role": "Axial reflection involution, sesquilinear polarization halfSpaceSymm, and positive kernel boson_allRP"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "YM/SU5/FiniteGaugeData/Marked/Journey/Smokestack.lean",
+      "git_blob": "466da2a6ee3658581eb78247be2232defc31cde0",
+      "role": "Auxiliary donor positivity hypothesis Metered.fund and dyadic Cauchy-Schwarz doublings (twiceX, funnel, brush)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "SU5ExactJointTarget.lean",
+      "git_blob": "bd7aad2e32fc325ec1784f47dc3df30312eada5b",
+      "role": "Spacelike-separated matter-current / gauge-clover connected interaction witness specification"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "SU5ExactJointSolution.lean",
+      "git_blob": "b1a7bae07d5f612cca46fe5131db59f47d495900",
+      "role": "Common history and vacuum witness extraction (common_witness_season_st)"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "ref_status": "pinned_upstream",
+      "path": "SU5RelativisticProof.lean",
+      "git_blob": "4d31727fcda5bdaa766ca18e98358291d4e4d8db",
+      "role": "Relativistic clauses wiring reflectionPositive to process.duo_positive"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261104",
+      "commit": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "ref_status": "pinned_upstream",
+      "path": "lean/YangMills/Existence.lean",
+      "git_blob": "021fb2cd40c8f045fd6eff053f0f7b3a738e22ba",
+      "role": "Quantifier order for fixed-volume UV tables followed by diagonal volume extraction (ContinuumLimit, Realizes)"
+    },
+    {
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "ref_status": "pinned_upstream",
+      "path": "docs/mass-current-normalization.md",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "role": "Current mixing, Ward contact normalization uniqueness, and mass-rescaling audit"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "role": "Workstreams 4, 5, 6 scope definitions (D01-D12, E01-E16, F01-F10)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "AGENTS.md",
+      "git_blob": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "role": "Canonical score discipline (25/26/40), 7-bit ASCII rule, and honest non-claim gates"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "role": "Acceptance specifications for D01-D12, E01-E16, and F01-F10"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "role": "Native positive self-adjoint one-Majorana transfer operator and Euclidean Clifford/C conventions"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "role": "Active Wilson-Majorana bare clover-gluino current S_mu and exact finite-cutoff 4-spinor divergence identity (Eqs. (4)-(5), (10))"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "n1/research/stage30_20261124/wilson/ward/thermal_channels.md",
+      "git_blob": "859c4c4cf6fb587c2f460033ff953eb385533e9f",
+      "role": "Active antiperiodic thermal 96-element channel classification (2 dim-7/2 electric/magnetic spinors, 12 dim-9/2 derivative channels, 1 cubic gluino O_T)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "ref_status": "main",
+      "path": "n1/research/november_majorana_transfer_20261201/graded_pair_transfer.md",
+      "git_blob": "5cbe45f5ff525637b58e04eddb7384cef6aec638",
+      "role": "Both-parity pair bounds and separated graded commutation interface on main"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/finite_interfaces/original_graded_clover_reflection.md",
+      "git_blob": "560c8d8fe7d5332b5ffcfe84473f8570f5d771b9",
+      "role": "Open PR #268 branch interface: native positive-slab AP Gram identity (L49-58) and R_0 = -C * gamma_0 spinor reflection (L37-42)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/finite_interfaces/near_cut_electric_clover_gram.md",
+      "git_blob": "b1cfa38a416eb22c129f49cebf277a4b63e522f5",
+      "role": "Open PR #268 branch interface: near-cut gauge-endpoint Gram extension keeping fermion pins at t > 0"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/finite_interfaces/literal_fixed_slice_contact_obstruction.md",
+      "git_blob": "63316acf901b0f5a31891e4d082da50428be8aad",
+      "role": "Open PR #268 branch interface: literal t = 0 Grassmann collision obstruction (-w_AP(B)^2 < 0)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/finite_interfaces/wilson_majorana_os_port.md",
+      "git_blob": "0c8f143c045adbccc010aed157a343b4ab64c20e",
+      "role": "Open PR #268 branch interface: same-source OS port (L68-87), HS defect Cauchy-Schwarz (L95), and gap-free operator null-descent interface"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/finite_interfaces/NATIVE_MAJORANA_COINCIDENT_STRESS_SOURCE.md",
+      "git_blob": "b23fa0be733c97935d8107109b2fb54587ab6f42",
+      "role": "Open PR #268 branch interface: native blocked Majorana coincident supercurrent and stress contact formulas (L80-97)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/chiral/TRUST_AND_RP.md",
+      "git_blob": "e611811415999406214a2fe96217ad640c87248d",
+      "role": "Open PR #268 branch interface: audit of SU5ExactJointTarget interaction witness vs factorized and Gaussian composites (L10)"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "48ed625eb0fe0118b40b3aeebffea6a0dbdc54dc",
+      "ref_status": "open_pr_268_branch",
+      "path": "n1/research/openai_november_reproduction_20261201/ward_mass/su2_signed_Ward_transport.md",
+      "git_blob": "f4587b04399596122644ecfb688e465300af35d6",
+      "role": "Open PR #268 branch interface: Wronskian 2*tau / 7/2-mixing Ward system (P, delta, W = (2 - A)*delta, L8-18)"
+    }
+  ],
+  "formal_status": "Standalone pure-core Lean 4.19.0 module AllGradesSuperchargeClosure.lean verified with `lean -t 0` (23 public theorems, 0 sorry, 0 custom axioms); exact zero-float finite models and negative controls NC1-NC4 verified in verify_allgrades_supercharge_closure.py (`--json` CLI)."
+}

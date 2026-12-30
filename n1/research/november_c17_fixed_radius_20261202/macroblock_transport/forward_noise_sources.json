@@ -1,0 +1,178 @@
+{
+  "recipient_input": "f58bb8492022d9c07403c394197209f084f2117a",
+  "actual_kernel_source": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "sources": [
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Block.lean",
+      "git_blob_sha": "b5b53828c5fb3fe94e1a69a4b0a24625371290ad",
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341",
+      "declarations": [
+        {
+          "lines": [
+            36,
+            74
+          ],
+          "declarations": [
+            "StepData.frames",
+            "StepData.connector",
+            "StepData.prediction",
+            "StepData.likelihood",
+            "StepData.noise"
+          ]
+        },
+        {
+          "lines": [
+            123,
+            155
+          ],
+          "declarations": [
+            "StepData.chosen",
+            "StepData.noise_mass"
+          ]
+        },
+        {
+          "lines": [
+            197,
+            210
+          ],
+          "declarations": [
+            "StepData.density_total",
+            "StepData.isKernel"
+          ]
+        }
+      ],
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Block.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/RG/Patch.lean",
+      "git_blob_sha": "1ba0ee683120d9355e9501b8139a31e8b8b752b8",
+      "sha256": "c85cca3ad0fe6c6394a1396f076121f38e254a45b1573126c9560d4c39577e2a",
+      "declarations": [
+        {
+          "lines": [
+            51,
+            55
+          ],
+          "declarations": [
+            "Patch.radius",
+            "Patch.sites"
+          ]
+        },
+        {
+          "lines": [
+            114,
+            131
+          ],
+          "declarations": [
+            "Patch.score",
+            "Patch.minimizing",
+            "Patch.selected"
+          ]
+        },
+        {
+          "lines": [
+            148,
+            180
+          ],
+          "declarations": [
+            "Patch.frameMass",
+            "Patch.frame",
+            "Patch.bondCost",
+            "Patch.best",
+            "Patch.predict",
+            "Patch.predictorMass"
+          ]
+        }
+      ],
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/RG/Patch.lean"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "path": "YM/Gauge/MatrixGroup.lean",
+      "git_blob_sha": "9db6c958d7502f354bb0562cec862ac6b7fd2364",
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8",
+      "declarations": [
+        {
+          "lines": [
+            112,
+            125
+          ],
+          "declarations": [
+            "Gauge.price",
+            "Gauge.chord",
+            "Gauge.chord_price"
+          ]
+        },
+        {
+          "lines": [
+            143,
+            158
+          ],
+          "declarations": [
+            "Gauge.chord_triangle"
+          ]
+        },
+        {
+          "lines": [
+            187,
+            194
+          ],
+          "declarations": [
+            "Gauge.probHaar",
+            "Gauge.probHaar_isProbability"
+          ]
+        }
+      ],
+      "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+      "path": "n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md",
+      "git_blob_sha": "b87daed94a7e569aea587fe8b4033055e2efeb62",
+      "sha256": "ad394411bc2e334aed377ffabb34707208dfafb8fd9a3330aae46d8ab9c529a2",
+      "declarations": [
+        {
+          "section": "1, equation (3)",
+          "declarations": [
+            "actual normalized SU(2) tagged gauge kernel"
+          ]
+        },
+        {
+          "section": "4, equations (13)-(18)",
+          "declarations": [
+            "fixed-terminal posterior normalization retained; distinct scope"
+          ]
+        }
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3e6e980e15db69fdbd3c2ebe2d620229217efa3a/n1/research/october_route_20261125/w5_soul_step/conditional_measure/body_gauge/normalized_conditional_gauge_derivatives.md"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "f58bb8492022d9c07403c394197209f084f2117a",
+      "path": "n1/research/november_c17_fixed_radius_20261202/macroblock_transport/macroblock_source_transport.md",
+      "git_blob_sha": "a42955e6b16c0d0dc97080ec853e35206350986d",
+      "sha256": "ba15cbcbeac5b198129df5280bd4c2f23f901c390f6ae9eeb9f5d72d36d8f958",
+      "declarations": [
+        {
+          "section": "1-2, equations (1)-(6)",
+          "declarations": [
+            "complete source identity and positive contact interpolation"
+          ]
+        },
+        {
+          "section": "4-6, equations (15)-(24)",
+          "declarations": [
+            "actual-history tube and complete source bound"
+          ]
+        }
+      ],
+      "url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f58bb8492022d9c07403c394197209f084f2117a/n1/research/november_c17_fixed_radius_20261202/macroblock_transport/macroblock_source_transport.md"
+    }
+  ]
+}

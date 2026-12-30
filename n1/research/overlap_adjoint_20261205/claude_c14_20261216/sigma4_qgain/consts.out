@@ -1,0 +1,9 @@
+C1=322.83 omega=0.50  A_H=28(1+th)+pi^2 eta2+pi^2 wmax/8=117.69
+commutator coeff 28(1+1/th) d/(4 pi mu)=25.209 ; /omega=50.418
+weight coeffs /omega: 4d C1=1.033e+04, 4d(2+8/eta2)=1088
+Hess t^2D2 coeff=235.37 -> t^4k: 3043 ; t^2 m2: 1.52e+05 ; t^2 a2: 1.601e+04 ; t^4 w: 581.4
+sigma^2 <= 6d(d-1) Hess + 16 d^2 (d-1) sum wf# rho : 6d(d-1)=72, c_4=2.191e+05, 16d^2(d-1)=768
+E5 k-term coefficient C'_0 = d/4 * a*12.93 * (1-1/l)^2 = 3043 (1-1/l)^2
+ logbeta 69.50: k-margin (tau^2/16)/(C'_0 tau^4) = 3.52e+03
+ logbeta 79.00: k-margin (tau^2/16)/(C'_0 tau^4) = 6.31e+04
+ logbeta 90.25: k-margin (tau^2/16)/(C'_0 tau^4) = 7.36e+05

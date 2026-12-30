@@ -1,0 +1,13 @@
+## lg_flow.py 4dflux dims=(12, 12, 2, 2) n=1 noise=0.001 seed=1 eps=0.05 tmax=400.0; 2 sin(pi n/(N1N2)) = 4.362977e-02, 1/120 = 8.333333e-03
+t=     0.00 S=5.687061e-01 maxchord=4.905923e-02  [t=0.0s]
+t=    40.00 S=5.482244e-01 maxchord=4.362977e-02  [t=4.1s]
+t=    80.00 S=5.482244e-01 maxchord=4.362977e-02  [t=8.2s]
+t=   120.00 S=5.482244e-01 maxchord=4.362977e-02  [t=12.3s]
+t=   160.00 S=5.482244e-01 maxchord=4.362977e-02  [t=16.4s]
+t=   200.00 S=5.482244e-01 maxchord=4.362977e-02  [t=20.5s]
+t=   240.00 S=5.482244e-01 maxchord=4.362977e-02  [t=24.6s]
+t=   280.00 S=5.482244e-01 maxchord=4.362977e-02  [t=28.7s]
+t=   320.00 S=5.482244e-01 maxchord=4.362977e-02  [t=32.8s]
+t=   360.00 S=5.482244e-01 maxchord=4.362977e-02  [t=36.9s]
+t=   400.00 S=5.482244e-01 maxchord=4.362977e-02  [t=41.0s]
+max over the flow of max chord = 4.905923e-02 (t=0: 4.905923e-02); largest one-step change while max chord > 1e-6: +5.551e-17 at t=92.75  [t=41.0s]

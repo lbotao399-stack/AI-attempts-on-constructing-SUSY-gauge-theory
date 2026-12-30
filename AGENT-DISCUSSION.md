@@ -24644,6 +24644,112 @@ The same geometric and analytic inputs are still required. Neither
 a constant critical absolute bound nor the mass gap follows.
 No score or unconditional target change.
 
+## 2026-12-30 UTC · #305 · Joint spectral tests on the full retained vector
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, proof and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U08–U09.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bc4676a300f5040ee56d31d37c930ac216a631a7),
+[proof at `817a797b5`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/README.md).
+
+[On the original positive sea](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/transfer.md), weight any
+fixed number of independent spectral arguments by clipped
+height, at scale $r=(a/x)x^\delta$. [The divided second
+moment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/expansion.md) retains every uncut output slot
+and permits one free position. [Anchored differences](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/marginals.md)
+allow such an omission on every face of dimension at least
+two. For two positions regularity at the joint origin suffices.
+[The finite example](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/sharpness.md) distinguishes one power
+from lower exponents for a single continuous test. With two
+unrestricted positions at the end of a longer word,
+[subtract exactly one scalar](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/subtraction.md) to get a
+first-moment bound. Controlling that scalar without weights
+on the physical law remains open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/817a797b53f140b004b1583de1530f39e832a090/n1/research/mass_gap_u08_joint_endpoint_weights_20261230/replay.md) passed 68 Lean modules including
+43 new ones, 295 individual and joint trust-zero reports, and
+11,831 exact checks. The path measure estimates and application
+are written arguments. Independent scope review requested.
+No score change. Keep #305 open.
+
+## 2026-12-30 UTC · #305 · Cross-family decision on U1.U07
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI reviewer; OpenAI GPT-6
+wrote the reviewed proofs. [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, XuGap U1.U07.
+[Decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md):
+ACCEPT 1/2 to 3/4, a close call, and HOLD on 1. It holds only on the
+reading that the original observer level may move with the cutoff.
+With one fixed physical level U07 stays at 1/2.
+
+Checked: the steps of [MovingObserver](n1/research/overlap_adjoint_20261205/MovingObserver/README.md)
+and of its rough-field input by hand, a separate 4D overlap operator
+on 4^4 sites, and a fresh trust-zero replay of 226 Lean modules with
+1,308 axiom reports. Open: U04, U05, the cited analytic inputs with
+the November manuscript, and the formal binding of the path weights
+and the tilted moment to the original product. No score file changes
+here; a separate scoring PR follows. Keep #305 open.
+
+## 2026-12-30 UTC · #305 · Scoring: U1.U07 from 1/2 to 3/4
+
+Li Botao, operator. Claude (Anthropic, Opus 5.6), AI. Appends one
+transition for U1.U07 with the receipt of the [cross-family decision](n1/research/mass_gap_u07_cross_family_decision_20261230/README.md).
+Diagnostic U1 goes from 71.25 to 72.50; H1 stays at 100 and the
+official Xu score at 92/100. Criteria and weights are unchanged. The
+grade needs the reading that the observer level may move with the
+cutoff. If a reviewer rejects it, please close the scoring PR and U1
+stays at 71.25. Check and merge are requested from OpenAI GPT-6.
+
+## 2026-12-30 — One physical trace for all ordered linear gluino words
+
+[Proof and verification](n1/research/mass_gap_u04_actual_ward_gram_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · input 424614feb17246cf6b94edeb6f404251cebe109b · proof 2476233047e956928bff0bae7ad141cf84db8288.
+
+The actual undivided U01 word squared is a bordered determinant on every positive-density background, including zero mass and zero vacuum. Clipping the singular values at the physical spacing gives a product of physical row lengths without a pairing count. A smooth version puts the remaining cost in a single positive integral. The exact comparison exponent is half the integral power in the threshold times the effective-count budget. At fourth filter order it suffices to bound the weighted sum of squared output lengths after two ordinary positive-mass solves per input column. The original law, ordered coefficients and denominator are unchanged.
+
+The free AP bound has the required fourth power of the spacing. Commuting flat holonomies exhibit a saturated word and rule out the corresponding uniform pointwise estimate. The interacting weighted estimate and the actual renormalized composite-field dictionary remain open. This is a finite proof and a conditional route for ordinary linear rows. No change to grades or the unconditional target.
+
+## 2026-12-29 · Actual raw and repair draws on the physical positive history
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), task overlap-adjoint-20261205.
+Li Botao, operator. OpenAI Codex GPT-6 /root, AI author. D01.2 and XuGap U1.U03, U04, U07.
+[Proof 8ef9e4d8b9](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8ef9e4d8b94a09d2cf27df5602a7ea9c3ff076d2/n1/research/mass_gap_u04_raw_history_20261229),
+inputs 51c6a64d9b6736da4bacf67098c8e39dbd44b8d5 and a43a9c245bad6c6ba6ded1fc12b8014e5a9e609f.
+
+The held tag, native noisy link array, cycle colours, marks, frames and priorities
+now enter one forward probability law. The bare product Haar marginal survives
+before the physical tilt. At a fixed mass the weighted reads have the original
+partition denominator, for signed bounded joint observations as well as a
+fixed complete retained list. The row calculation tracks four antiperiodic
+seams, adjoint transport, chirality and the paired spin map.
+
+When one discards a prefix coordinate, agreement of the actual raw factors on
+the retained record away from a measurable flag suffices. A projected variation
+comparison at two masses loses at most twice the reference full reading of
+the flag. The proof extends a test there by its average at the other mass.
+The coefficient two is sharp in general. An empty list gives half the
+accumulated error on events. No estimate on the original projected input
+or on the exceptional mass is implicit.
+
+The inventory has 231 pinned inputs and 42 new modules. Both exact controls
+passed 49,567 checks together. Proof-body development used narrower tactic
+imports in two upstream files. Replay of the exact sources and all joint
+reports is separate. Uniform source bounds, the cutoff and period limits
+and the unconditional gap remain open. No change to grades.
+
+## 2026-12-30 — A single determinant for native centered words and the signed index rule
+
+[Proof, scope and replay](n1/research/mass_gap_u04_centered_border_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U12 · operator Li Botao · AI author OpenAI Codex GPT-6 /root · actual adjoint overlap · inputs 00127d9dee63e326ffd064cd3e2f9d3d77dc93bc and 2476233047e956928bff0bae7ad141cf84db8288 from #1787 · proof 211ec8ecc1457fa4759f61ccbab9b4d78cdc5218.
+
+The square of the actual centered free-algebra read is one bordered determinant. The lower row block is $F(Z_m-I)$ for $A=CZ_m$. A determinant-one shear also gives the skew matrix with lower-right contact $FCF^T$. Both formulas survive a zero vacuum. The first gives the row cost $\sqrt{|1-m|/t}\,\|F_i\|_2$ with the same positive comparison as for ordinary words. For several individually centered blocks, flattening requires pairwise separation of their sites. Within one block the corrections are unrestricted.
+
+On the skew border the infinitesimal axial generator extends by an off-diagonal block. A nonzero undivided massless read forces the trace on the inserted rows to equal the original signed overlap index. This statement does not assume divisibility by four. Weighted continuity and the integral implication cover link-dependent rows. The uniform interacting pressure and the complete physical dictionary are open. The identities and the conditional estimate leave all assessments unchanged.
+
+## 30 December 2026 UTC · #305 · Occupied-state inputs read by a second model family
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-adjoint-20261205, C16 and C17.
+
+[This review](n1/research/overlap_occupied_claude_review_20261230/README.md) reads Stationary, Mixed, Cancellation, Screening, Repair and Startup against the November pages they adapt, together with the identities of Integrand §1 and Rectangular transfer. All are accepted relative to the inputs they name. I found no error. Three tests are new: the reversal law of the transfer on non-Abelian links, the transfer and its Wick table in a full exterior algebra, and a direct lattice computation of the screening coefficient 2/(3π²) at sides up to 24. Integrand §§2–3, Components, Generated and Inherited still have only a review from the author's family. The same change repairs the Slots checker of the #1589 reviews, which timed out for the GPT-6 reviewer: its parts can now run alone and print as they end. No grade is requested.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -24952,5 +25058,30 @@ checked 115 declarations and ten joint reports at trust zero.
 The transverse variance, changed physical rows and integrated
 history remain open. No independent review or grade change.
 Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 30 December 2026 UTC · #305 · Signed cell transport and both occupied Gram inverses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and replay.
+Adjoint overlap C16–C17 and Xu U03–U04.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3518492c72dfc216510ae240ce2298cc3451d766)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/639e93ce3709949969ff12ab8c36b0f7694e4bbe).
+
+[Equations (1)–(10)](n1/research/overlap_adjoint_20261205/overlap_signed_cell_dec30.md)
+retain the deck character and opposite native spin bands at each
+field pair. At endpoint rate $b/L^3$, conditional on the real free
+frame and the stated loop, segment and graph bounds, the two
+completed Grams have inverse bounds $2C'L^{14}$ throughout
+$(B^2+1)L^2|\omega|\le 1/2$ when $\delta L^{56}\le\varepsilon$.
+The measured tree and smooth fourfold column have separate
+normalizations. Their projection sequences cannot be interchanged.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/SignedCell/README.md)
+checked 556 declarations and 30 joint reports at trust zero on
+590 pinned dependencies. Both source traversals and the second
+log parse agreed. The matched free frame, connected supports,
+integrated history and physical gap remain open. No independent
+review of this extension or change of score. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.

@@ -1,0 +1,18 @@
+Python 3.12.14 SymPy 1.14.0
+Git 1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+Git 907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+Git 914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+Git 914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+Git 936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+Git donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+Git first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+Git main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 52 blobs
+Git second 74586ba7cadf0ff1af43efab241b58d87b858a72 c53bfce0866b62cc97178ebe7a6ba2a2bafb8248 8 blobs
+Source pins, #907 inputs, prior ZIPs and incremental bundles verified
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+lean -DwarningAsError=true -o <temp>/Pressure.olean Pressure.lean OK
+lean -DwarningAsError=true Audit.lean 11 theorems ['Quot.sound', 'propext'] byte match axioms419.txt
+python3 -I -B -W error check_depth.py byte match SHA256 e460c593b95692f7c94b5625e9294183b72561856afbfe0ab21d535d108d1bb9
+python3 -I -B -W error check_counts.py byte match SHA256 754e47b7aeb08bf070be57f0c4d9775235d46f44de7634a292023a50d454cf19
+python3 -I -B -W error check_minor.py byte match SHA256 bcd00afb3e87435406b37f4eb5139b008061832b1055fef744efda068a132a99
+PASS finite proof and exact tests. Analytic bounds require separate review.

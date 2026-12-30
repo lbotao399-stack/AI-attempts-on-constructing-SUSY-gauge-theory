@@ -1,0 +1,51 @@
+{
+  "task": "C14/C18 multiregion cofactor supplier",
+  "human_operator": "Li Botao",
+  "ai_system": "ChatGPT GPT-6 Astra Pro",
+  "author_agent": "/root/ward_mass",
+  "base_main": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "base_pr_291": "9053048b23a1e2e245baac8bb5bb69750d9521ba",
+  "score_change_requested": false,
+  "sources": [
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/sparse_wilson_majorana_endpoint.md",
+      "git_blob_sha": "440bac935b578fab96dcc602dd2b8859c48f36cc",
+      "status": "open_pr_input",
+      "read_scope": "complete file"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/regular_reference_ward_moments.md",
+      "git_blob_sha": "4af039023067850ad9e10fc76eeb8254ca5bb20c",
+      "status": "open_pr_input",
+      "read_scope": "complete file"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/saturated_active_cut.md",
+      "git_blob_sha": "8eac3d2620452410f7739ad231d5dfd54d58fb70",
+      "status": "open_pr_input",
+      "read_scope": "complete file"
+    },
+    {
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "34fc34ff52a87cc1167109fe04b976ed222040a9",
+      "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/higher_odd_saturated_active_cut.md",
+      "git_blob_sha": "2d1803696ee5f9e11da3832c183e513fce12d839",
+      "status": "open_pr_input",
+      "read_scope": "complete file"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/QCD/Grass/Schur.lean",
+      "git_blob_sha": "d594e0c14a2ec012e747d3d4870b409f4f225ea2",
+      "status": "pinned_november_donor",
+      "read_scope": "complete file; push and its shear proof, explicit IsUnit H.det hypothesis"
+    }
+  ]
+}

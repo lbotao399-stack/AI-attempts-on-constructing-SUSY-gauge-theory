@@ -1,0 +1,266 @@
+{
+  "packet_id": "november_semichiral_supercurrent_contacts_20261201",
+  "workstream": "Workstream 5 (Supersymmetry restoration, supercurrent contacts, and semi-chiral composite Ward algebra)",
+  "issue": 16,
+  "related_gates": [
+    "E01",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16"
+  ],
+  "route": "wilson_majorana",
+  "branch": "work/16-november-supercurrent-semichiral-contacts",
+  "base_commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+  "operator": "Li Botao (lbotao399-stack)",
+  "author": "Google Antigravity (Gemini)",
+  "score_change_requested": false,
+  "scores_unchanged": {
+    "ultraviolet": 25,
+    "continuum": 26,
+    "supersymmetry": 40
+  },
+  "conditional_scope_boundary": "Conditional Workstream 5 supplier packet. All finite-lattice identities, Clifford/Weyl/Majorana intertwiners, four-supercharge variations of O_{++++} = Tr_2(f_{++} f_{++}) and S_ch, 384-element W(B_4) / 192-element H_4^+ / 48-element G_48^+ character projections, discrete cube Gauss surface-flux decompositions, and Q_+-cohomological anomaly invariance hold unconditionally. Continuum limit statements for T1s, T2b, and collared continuum operator variations are explicitly conditioned on H-B08 (B08 critical soft-mass trajectory), H-C18 (C14/C18 transported source and signed Pfaffian normalization bounds), H-OPE-T (short-distance thermal condensate decay), and D01-D12 continuum correlation convergence.",
+  "lean_formalization": {
+    "file": "SupercurrentSemiChiralContacts.lean",
+    "toolchain": "Lean 4.19.0",
+    "trust_level": 0,
+    "sorry_count": 0,
+    "custom_axiom_count": 0,
+    "public_theorems": [
+      "SupercurrentSemiChiralContacts.chiral_clifford_anticommutator",
+      "SupercurrentSemiChiralContacts.chiral_charge_conjugation_identities",
+      "SupercurrentSemiChiralContacts.transfer_to_chiral_intertwiner",
+      "SupercurrentSemiChiralContacts.majorana_bilinear_antisymmetry_classification",
+      "SupercurrentSemiChiralContacts.lemma_1_1_supercurrent_improvement_identity",
+      "SupercurrentSemiChiralContacts.self_dual_two_form_projectors",
+      "SupercurrentSemiChiralContacts.su2_killing_trace_and_gauge_invariance",
+      "SupercurrentSemiChiralContacts.prop_1B_hypercubic_coset_eb_cancellation",
+      "SupercurrentSemiChiralContacts.thm_2_chiral_variations_of_self_dual_curvature",
+      "SupercurrentSemiChiralContacts.thm_2_semichiral_composite_qplus_closed_and_qminus_eom",
+      "SupercurrentSemiChiralContacts.thm_2_antichiral_gluinoball_and_fpp_formulas",
+      "SupercurrentSemiChiralContacts.thm_2_four_supercharge_anticommutator_closure",
+      "SupercurrentSemiChiralContacts.prop_4_1A_hypercubic_branching_and_invertible_mixing",
+      "SupercurrentSemiChiralContacts.cor_1A_1_discrete_cube_surface_flux_ward",
+      "SupercurrentSemiChiralContacts.thm_1A_ward_eb_channel_decomposition",
+      "SupercurrentSemiChiralContacts.lemma_4_1_lattice_dw_split_and_separated_eom_vanishing",
+      "SupercurrentSemiChiralContacts.thm_3_qplus_cohomology_anomaly_invariance",
+      "SupercurrentSemiChiralContacts.nc1_weak_t1w_diverges_in_physical_units",
+      "SupercurrentSemiChiralContacts.nc1_macroscopic_slice_thermal_residual",
+      "SupercurrentSemiChiralContacts.nc2_antichiral_fpp_not_dirac_eom",
+      "SupercurrentSemiChiralContacts.nc3_omitted_contact_and_improvement_obstructions",
+      "SupercurrentSemiChiralContacts.nc3_confusing_e_plus_and_t2_plus_breaks_spin_2_0",
+      "SupercurrentSemiChiralContacts.nc4_cohomological_anomaly_irremovable"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "label": "AGENTS",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "AGENTS.md",
+      "git_blob": "c213b7184d68cad5eeba65358e50b3eeffebd4c9",
+      "sha256": "53f610b0a7bb72a425e32f600f630fd167dceeede9222bc4c14bf40f6a9ecc68",
+      "use": "Repository rules, 7-bit ASCII requirement, score discipline (25/26/40), and evidence gates."
+    },
+    {
+      "id": "S02",
+      "label": "Priority-Roadmap",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "NOVEMBER-CONSTRUCTION-PRIORITY.md",
+      "git_blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+      "use": "Row 5 specification for Workstream 5 (E01-E16, Issue #16 supercurrent renormalization and contacts)."
+    },
+    {
+      "id": "S03",
+      "label": "Milestone-Catalog",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/milestones/catalog.md",
+      "git_blob": "d2a6927ba4f102cfe3b3c1ca5ecd786b27b08886",
+      "sha256": "2b9a5235787ae99521939758ab8a42bb307901bae7d0b9dec92973d30d625c88",
+      "use": "Frozen acceptance criteria for E01-E16 and conditional interfaces B08, C14-C18, and D01-D12."
+    },
+    {
+      "id": "S04",
+      "label": "CW-Current-And-Ward",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/stage30_20261124/wilson/ward/current_and_ward.md",
+      "git_blob": "05529a8a27a14f7d99d927dc5f1daac5a51e85f5",
+      "sha256": "9c63317279d75f739fbdd8c7ade92a0da6f30ab1b3fe16a0d9f10f2d4573cbd9",
+      "use": "Exact SU(2) clover curvature Eq. (4), bare lattice supercurrent Eq. (5), Berezin EOM identity Eq. (13), and undivided lattice Ward identity Eqs. (15)-(21)."
+    },
+    {
+      "id": "S05",
+      "label": "SLD-Source-Link-Derivative",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/stage30_20261124/wilson/ward/source_link_derivative.md",
+      "git_blob": "8261e7faf6e091ec349537aafd12b888e89cb17b",
+      "sha256": "2596485c502986323b703267e1dd90e0053a6be8c09a3d4edcea6ba0fdf8154f",
+      "use": "Undivided Pfaffian source-link derivative across zero strata Eq. (7) and pinned transfer spinor basis lines 200-205."
+    },
+    {
+      "id": "S06",
+      "label": "E01-Thermal-Channels",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/stage30_20261124/wilson/ward/thermal_channels.md",
+      "git_blob": "859c4c4cf6fb587c2f460033ff953eb385533e9f",
+      "sha256": "5b22f71b6819e04486ec174fab6ef6a33907c8a2b2c3cbd83bbad6310ba40397",
+      "use": "Order-96 antiperiodic thermal hypercubic group G_96, electric/magnetic dim-7/2 spinors chi^E and chi^B Eqs. (1)-(3), and dim-9/2 total-derivative channels Eq. (8)."
+    },
+    {
+      "id": "S07",
+      "label": "All-Slab-Majorana-Transfer",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/continuum_20261124/all_slab_majorana_transfer.md",
+      "git_blob": "e43f6139774cd87ca54f764fa8f9705667c8726c",
+      "sha256": "f8501a10badae173cfc3708bfc841ac4042108e7fca0bc33caf35f2a36cd6656",
+      "use": "Pinned Euclidean transfer gamma matrices and Majorana charge matrix Eq. (2) (Section 2, lines 36-45)."
+    },
+    {
+      "id": "S08",
+      "label": "W1-Body-Soul",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_route_20261125/w1_body_soul/README.md",
+      "git_blob": "e8aff9d1c45e01d043204311b113a3693a4e0356",
+      "sha256": "4bf4b88ee6715cfa2fbb7bbca57bc7fa27282d4fef09b8d04a364466a3c397de",
+      "use": "Majorana reality involution Lemma R.0 and Grassmann Berezin orientation conventions."
+    },
+    {
+      "id": "S09",
+      "label": "B08-Mass-Tuning",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/team_20261124/b08/README.md",
+      "git_blob": "d816ea77ee0583dfcd8c400ff978b31adf7b27d1",
+      "sha256": "4a4ef4451d67302acd0459a3a5a7083e6d8e35c72a7d69c22b1edf696b361f38",
+      "use": "Positive partition bound Z_N(m_N) > 0 on |m_N| <= 1/2592, temporal mixing current T_0 Eq. (18), and bulk defect B_{0,N} Eq. (24)."
+    },
+    {
+      "id": "S10",
+      "label": "E07-Defect-Inventory",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/team_20261124/e07/README.md",
+      "git_blob": "29a60a774e43822d1496a150a08aeb08b7684d2f",
+      "sha256": "8c2a3dbf086ffcb30488d34104187ece07eebc4fc8115d612beb41732d6c2ee4",
+      "use": "Physical lattice rescaling Section 0 and finite-N linear subsystem defining hat_mu_{E,N}, hat_mu_{B,N}, and T1s in Section 4."
+    },
+    {
+      "id": "S11",
+      "label": "Local-High-Energy-Subtraction",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/stage35_20261124/currents/local_high_energy_subtraction.md",
+      "git_blob": "7032492d1fb2953d9f0cfa8f50549fb7228238e2",
+      "sha256": "04d1cad5ced52fe528f872761d3af3f20744ebf2643619ba99e5c3bd680eca38",
+      "use": "Short-distance propagator high-energy split D_W^{-1} = C_b + L_b Eqs. (3)-(4) for local contact subtraction."
+    },
+    {
+      "id": "S12",
+      "label": "October-10-OPE-Contacts",
+      "repository": "lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory",
+      "commit": "2bc49aaff6fcbe8e9540c05a3938772989327073",
+      "path": "n1/research/october_recovery_20261125/10_ope_contacts.md",
+      "git_blob": "6324fc45cca363b844296d7b78e14aa8ad1d2666",
+      "sha256": "ca6124dfd7728afcff6ad0f7c78f82e28e090e9170aefbde4c1a47b987792f1f",
+      "use": "Collared short-distance contact isolation architecture Section 7.4."
+    },
+    {
+      "id": "U01",
+      "label": "OpenAI-QCD-Calibration",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Target/Calibration.lean",
+      "git_blob": "8302b0a7d1e41c3c48877bc86c54815501490b69",
+      "sha256": "847cf32f30bbff346e5a2209d9ec85651006b9247ced9f709e3795ffce2364d7",
+      "use": "Unrenormalized symmetry transforms UV.RawSym (L128-140), Transported (L167-171), SectionLaws.mesons (L189-191), and Mixing (L197-206)."
+    },
+    {
+      "id": "U02",
+      "label": "OpenAI-QCD-Aperture-Mass",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Aperture/Mass.lean",
+      "git_blob": "441fe1616e473dae79d808371dcaebb2098040e0",
+      "sha256": "742b0675e5aa7bdf5c5e31e4e2bdd6bdeba9d5d2847ae13528bfe4bd59ddddc5",
+      "use": "Exact Grassmann bilinear source factorization flux (L44), panelised (L59-65), and prized (L72-77)."
+    },
+    {
+      "id": "U03",
+      "label": "OpenAI-QCD-Kindred-Studio",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "path": "proof/YM/Massive/Kindred/Studio.lean",
+      "git_blob": "e0ed9e79f979cb2bf90eccbc5f9307318680858b",
+      "sha256": "6ebb892137b86931eb83b59a42bd2338bdee68886735c3825057ce2089700091",
+      "use": "Multi-scale source aperture transport Camera (L59-62) and Launch (L71-72)."
+    },
+    {
+      "id": "U04",
+      "label": "QCD-Mass-Current-Normalization",
+      "repository": "yang-mills-group/QCD",
+      "commit": "9b2971888b9d525431bdb398ae2cb3ac33bf28e5",
+      "path": "docs/mass-current-normalization.md",
+      "git_blob": "fb46c40a8b539c0feafbc8a2d1775696719f7e69",
+      "sha256": "7741681729aa251caec1dce7273e94b207d1db03d91beaf41cce8033bbecd613",
+      "use": "Distinction between raw divergence equations and collared contact-driven current normalization (L19-55)."
+    },
+    {
+      "id": "U05",
+      "label": "OpenAI-Chiral-Matter-Indices",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Matter/Indices.lean",
+      "git_blob": "91e62371365fc9f8a1efae64863e9a9a6910f1ee",
+      "sha256": "c13187ed3f26b41f4f3c1ef46e1def8af9efcbbb873f1820aab55b6e29e2619b",
+      "use": "Exact representation trace polynomials trace_gen, quad_gen, and cubic_gen (L13, L39-50)."
+    },
+    {
+      "id": "U06",
+      "label": "OpenAI-Chiral-Matter-Anomaly",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "YM/CF/Matter/Anomaly.lean",
+      "git_blob": "d149ddc6b89c62bd00530b0522a3084842af70a1",
+      "sha256": "1286d685b781a2262be2abcd84345123c62611dba4473a189cfdf8b8644a2f59",
+      "use": "Local Lie-algebra anomaly trace polynomials det_one_deriv (L21-50) and SU.local_polynomial (L104-111)."
+    },
+    {
+      "id": "U07",
+      "label": "OpenAI-Chiral-Continuum-Ingredients",
+      "repository": "yang-mills-group/OpenAI-chiral-20261115",
+      "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+      "path": "GaugeFieldConstruction/ContinuumIngredients.lean",
+      "git_blob": "945292c07d2f59a1e20000480b39327016a38b59",
+      "sha256": "ef4558dec00f8edf6cecd5222bb387af382e7056950eeb03e94036e78f1e4fa1",
+      "use": "Chiral projection/phase algebra WilsonProjectionAndPhase (L112-121) and terminal vacuum screen BareMeasurementsOnOnePath.on_elected (L157-167)."
+    },
+    {
+      "id": "U08",
+      "label": "OpenAI-YM-Existence",
+      "repository": "yang-mills-group/OpenAI-YM-20261104",
+      "commit": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "path": "lean/YangMills/Existence.lean",
+      "git_blob": "021fb2cd40c8f045fd6eff053f0f7b3a738e22ba",
+      "sha256": "19ac8b8e3f682dcd423b1b6215a4b30adfa25ab0d010ca66e4b94ad7fe635480",
+      "use": "Pure-gauge continuum baseline scope boundary Wilson.ContinuumLimit (L20-38) and Wilson.Construction.Realizes (L41-46; L20-47, no supersymmetry or Majorana gluino currents)."
+    }
+  ]
+}

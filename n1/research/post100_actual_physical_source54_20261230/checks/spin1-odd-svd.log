@@ -1,0 +1,2 @@
+exact characteristic (-t**3 + t*x**2 + t*y**2 + t*z**2 - 2*x*y*z)**2
+PASS exact paired cubic and 64 AM-GM norm-bound fixtures; equality at equal singulars

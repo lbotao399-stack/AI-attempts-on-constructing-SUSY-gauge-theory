@@ -1,0 +1,8 @@
+'LatticeGap.FilledWeightFive.profile1_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.profile2_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.lowerFour_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.lowerThree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.mixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.topPolynomial_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledWeightFive.mixed_centered' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+R_F=2asin(1/120)=0.0166669 tan R_F=0.0166684 j0=cos^4 R_F=0.999445 g=2^-1/2 zeta0=0.267400
+kappa0 max: kappa0*tanR_F <= tanh(zeta0) -> kappa0 <= 15.6706
+kappa0= 3: x=kappa0 tanR_F=0.050005 artanh x=0.050047 eps*=2x/(1-x)=0.10527  J=5.46257 c1=0.37107 c2=0.001204
+    s_F=    1.0: min_kappa a1 = 11.1707 at kappa=2.00 (h=5.0000); a0=log(8 s_F)=2.0794
+    s_F=  226.2: min_kappa a1 = 18.9922 at kappa=2.00 (h=5.0000); a0=log(8 s_F)=7.5009
+    Prop T: xi0=14.0711; B_theta <= d*[2 log xi0 + log((1+tan^2R_F)/(1-x^2))] = d*5.2910
+kappa0= 4: x=kappa0 tanR_F=0.066674 artanh x=0.066773 eps*=2x/(1-x)=0.14287  J=5.93793 c1=0.53715 c2=0.002411
+    s_F=    1.0: min_kappa a1 = 9.3306 at kappa=2.25 (h=3.5714); a0=log(8 s_F)=2.0794
+    s_F=  226.2: min_kappa a1 = 15.4310 at kappa=2.50 (h=4.3333); a0=log(8 s_F)=7.5009
+    Prop T: xi0=18.0554; B_theta <= d*[2 log xi0 + log((1+tan^2R_F)/(1-x^2))] = d*5.7916
+kappa0= 6: x=kappa0 tanR_F=0.100010 artanh x=0.100346 eps*=2x/(1-x)=0.22225  J=7.23653 c1=0.97236 c2=0.007111
+    s_F=    1.0: min_kappa a1 = 7.7861 at kappa=3.00 (h=3.0000); a0=log(8 s_F)=2.0794
+    s_F=  226.2: min_kappa a1 = 12.3798 at kappa=3.50 (h=3.8000); a0=log(8 s_F)=7.5009
+    Prop T: xi0=26.0384; B_theta <= d*[2 log xi0 + log((1+tan^2R_F)/(1-x^2))] = d*6.5295
+kappa0= 8: x=kappa0 tanR_F=0.133347 artanh x=0.134146 eps*=2x/(1-x)=0.30773  J=9.35115 c1=1.63452 c2=0.017617
+    s_F=    1.0: min_kappa a1 = 7.0325 at kappa=3.75 (h=2.7647); a0=log(8 s_F)=2.0794
+    s_F=  226.2: min_kappa a1 = 10.9411 at kappa=4.25 (h=3.2667); a0=log(8 s_F)=7.5009
+    Prop T: xi0=34.0294; B_theta <= d*[2 log xi0 + log((1+tan^2R_F)/(1-x^2))] = d*7.0727
+kappa0=15: x=kappa0 tanR_F=0.250026 artanh x=0.255441 eps*=2x/(1-x)=0.66676  J=238.76547 c1=35.05570 c2=2.111737
+    s_F=    1.0: min_kappa a1 = 5.8956 at kappa=5.75 (h=2.2432); a0=log(8 s_F)=2.0794
+    s_F=  226.2: min_kappa a1 = 8.8373 at kappa=6.75 (h=2.6364); a0=log(8 s_F)=7.5009
+    Prop T: xi0=62.0161; B_theta <= d*[2 log xi0 + log((1+tan^2R_F)/(1-x^2))] = d*8.3196
+Jensen: zero of order q on a ray at gnomonic distance <= rho: B_theta >= q*log(kappa0); log 6=1.7918, log 15=2.7081
+round fibre s_F = (4pi/3) * R^3 sup p^w = (4pi/3)*54.0 = 226.2

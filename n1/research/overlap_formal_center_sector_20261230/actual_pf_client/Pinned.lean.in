@@ -1,0 +1,163 @@
+import Flat
+import FullSlots
+import Polynomial
+import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.Tactic.FinCases
+
+/-! In-memory elaboration of the selected source declarations with their
+    original names. The loader checks all source hashes first. -/
+set_option autoImplicit false
+noncomputable section
+open scoped Matrix
+namespace YM.CF
+-- @Op
+-- @Cliff
+namespace SU
+-- @Sheet
+namespace Pair
+-- @PairMetric
+end Pair
+end SU
+namespace Fock
+open Finset
+variable {n : Type*} [LinearOrder n]
+-- @Coord
+variable [Fintype n]
+-- @Pairs
+end Fock
+end YM.CF
+
+open Majorana1655 YM.CF YM.CF.Fock
+namespace Actual1655
+namespace Slice
+variable {I : Type} [LinearOrder I] [Fintype I]
+
+omit [Fintype I] in
+theorem pinned_put : IsPut (put (n := I)) := fun _ _ _ => rfl
+
+theorem pinned_coupl : IsCoupling put (coupl (n := I)) := fun _ => rfl
+
+theorem pinned_input (A C : Op I) (hA : Aᵀ = -A) (hC : Cᵀ = -C) (m : ℂ) :
+    LaplaceInput A C m increasing (onWave (raw coupl (affine A C m))) :=
+  raw_input put coupl pinned_put pinned_coupl A C hA hC m
+
+theorem pinned_physical {K Γ S : Op I} (sk : Kᵀ = -K)
+    (g : Γᵀ * K = K * Γ) (s : Sᵀ * K = K * S) (sq : Γ * Γ = 1) (m : ℂ)
+    (left : Bool) (d : ℕ) (rs : List (I → ℂ)) (xs : List I)
+    (h : increasing xs) (size : xs.length = 2*d + rs.length) :
+    insertRows put left (raw coupl (chargedMass K Γ S m)) rs xs.toFinset =
+      saturation (numerator left (majoranaCharge K Γ * halfDirac Γ S) (majoranaCharge K Γ)
+        d rs xs) (fun j => diffs (d-j) (powers m) j) :=
+  raw_physical put coupl pinned_put pinned_coupl sk g s sq m left d rs xs h size
+
+theorem pinned_orientation {Site : Type} {port : Bool} {C : Op I}
+    (sk : Cᵀ = -C) (point : Site → Fin 12 → I) (sites : List Site)
+    (rows : ∀ x ∈ sites, ChargeRows port C (point x))
+    (h : increasing (chargeSlots point sites))
+    (n : ℕ) (size : sites.length = (2*n)^4)
+    (full : (chargeSlots point sites).toFinset = Finset.univ) :
+    raw coupl C Finset.univ = 1 :=
+  raw_orientation put coupl pinned_put pinned_coupl sk point sites rows h n size full
+
+#print axioms pinned_put
+#print axioms pinned_coupl
+#print axioms pinned_input
+#print axioms pinned_physical
+#print axioms pinned_orientation
+
+open YM.CF.SU.Pair
+theorem spin_skew : spinJᵀ = -spinJ := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [spinJ]
+theorem pair_symm : pairingᵀ = pairing := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> rfl
+theorem spin_real : chargeCC spinJ = spinJ := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [spinJ,chargeCC]
+theorem pair_real : chargeCC pairing = pairing := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [pairing,chargeCC]
+theorem grade_inter : ∀ a b, grading a a * spinJ a b = spinJ a b * grading b b := by
+  intro i j
+  fin_cases i <;> fin_cases j <;> simp [spinJ,grading]
+theorem grade_square : ∀ a, grading a a * grading a a = 1 := by
+  intro i
+  fin_cases i <;> simp [grading]
+theorem grade_diag : grading = Matrix.diagonal (fun i => grading i i) := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [grading]
+
+abbrev K (v : ℕ) := flatK v spinJ pairing
+abbrev G (v : ℕ) := flatGamma v grading
+abbrev C (v : ℕ) := majoranaCharge (K v) (G v)
+
+theorem projector_bridge {v : ℕ} {S P : Folded v} (sa : Sᵀ = chargeCC S)
+    (hp : P + P = 1 + S) (pi : P * K v = K v * chargeCC P) :
+    Sᵀ * K v = K v * S :=
+  chargeTranspose (flat_real v spin_real pair_real) sa (chargePolarity hp pi)
+
+theorem pinned_mass {v : ℕ} (S : Folded v) (s : Sᵀ * K v = K v * S)
+    (m : ℂ) (left : Bool) (d : ℕ) (rs : List (Slots v → ℂ)) (xs : List (Slots v))
+    (h : increasing xs) (size : xs.length = 2*d + rs.length) :
+    insertRows put left (raw coupl (chargedMass (K v) (G v) S m)) rs xs.toFinset =
+      saturation (numerator left (C v * halfDirac (G v) S) (C v) d rs xs)
+        (fun a => diffs (d-a) (powers m) a) :=
+  flat_physical spin_skew pair_symm grade_inter grade_square put coupl pinned_put pinned_coupl
+    S s m left d rs xs h size
+
+#print axioms spin_skew
+#print axioms pair_symm
+#print axioms spin_real
+#print axioms pair_real
+#print axioms grade_inter
+#print axioms grade_square
+#print axioms grade_diag
+#print axioms projector_bridge
+#print axioms pinned_mass
+
+theorem spin_match (a b : Fin 4) :
+    -(spinJ a b * grading b b) = spinCharge a.val b.val := by
+  fin_cases a <;> fin_cases b <;> simp +decide [spinJ,grading,spinCharge,spinUpper]
+
+theorem color_match (a b : Fin 3) :
+    pairing a b = colorCharge true a.val b.val := by
+  fin_cases a <;> fin_cases b <;> simp +decide [pairing,colorCharge]
+
+theorem pairing_match (v : ℕ) : C v = blockCharge true v := by
+  ext x y
+  unfold C K G
+  rw [flat_entry,spin_match,color_match]
+  rfl
+
+theorem pinned_top (n : ℕ) (S : Folded ((2*n)^4)) :
+    raw coupl (chargedMass (K ((2*n)^4)) (G ((2*n)^4)) S 1) Finset.univ = 1 := by
+  rw [chargedMassOne,raw_eq put coupl pinned_put pinned_coupl]
+  change exponential (C ((2*n)^4)) Finset.univ = 1
+  rw [pairing_match]
+  exact blockOrientationFull true n
+
+#print axioms spin_match
+#print axioms color_match
+#print axioms pairing_match
+#print axioms pinned_top
+
+def word (v : ℕ) := chargeSlots slotAt (List.finRange v)
+theorem word_length (v : ℕ) : (word v).length = 12*v := by
+  have nd : (word v).Nodup := (slotAt_increasing v).imp (fun h => ne_of_lt h)
+  rw [← List.toFinset_card_of_nodup nd,word,slotAt_full,Finset.card_univ,Fintype.card_fin]
+
+/-- An explicit polynomial for the full undivided coefficient. Each row
+is a fixed covector. Left-source and field order are both available. -/
+theorem pinned_ordered {v : ℕ} (S : Folded v) (s : Sᵀ * K v = K v * S)
+    (left : Bool) (d : ℕ) (rs : List (Slots v → ℂ)) (size : 12*v = 2*d + rs.length)
+    (m : ℂ) :
+    insertRows put left (raw coupl (chargedMass (K v) (G v) S m)) rs Finset.univ =
+      rawPolynomial (numerator left (C v * halfDirac (G v) S) (C v) d rs (word v)) m := by
+  rw [← asPolynomial, ← pinned_mass S s m left d rs (word v) (slotAt_increasing v)
+    ((word_length v).trans size), word,slotAt_full]
+
+#print axioms word_length
+#print axioms pinned_ordered
+end Slice
+end Actual1655

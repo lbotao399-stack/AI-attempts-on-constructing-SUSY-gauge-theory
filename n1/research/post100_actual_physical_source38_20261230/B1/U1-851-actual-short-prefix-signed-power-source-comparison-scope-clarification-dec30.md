@@ -1,0 +1,5 @@
+# Scope clarification for actual short-prefix signed source 82038639
+
+Signed /root/b1_source. Original exact 8203863997823c1c9c744e09100b4b9399b03352a9c5add57fd6b93babcc6593 remains unchanged.
+
+The proved low-filter kinetic estimate E_i^low≤x_N^(-1/64+o), and the full signed local expected bound x_N^(-1-1/64+o), improve the *a742 physical-gradient receiver with only crude O(x_N^o) site/gradient trace*. They are NOT a stronger numerical bound than the direct absolute curvature-factor bound already in aab89 §5 on genuine near-N weak charts, namely β_i^-1 t_earlier = x_N^-3/2+o (the flat expected term canceled there too). The latter remains available and numerically smaller in that regime, so one may take the better local bound. The distinct content of 8203 is a quantitative actual fixed native low-filter physical kinetic trace on a true polynomial-width short prefix, combined with the separate stronger spin-traceless smooth-high source; it provides geometric information absent from the direct curvature estimate, not a new global pressure gain. Same original chart hypotheses, no extensive V_i bound, all-depth kinetic reset or grade.

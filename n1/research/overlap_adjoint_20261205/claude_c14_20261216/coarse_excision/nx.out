@@ -1,0 +1,33 @@
+reference: num0 all-constraints (G_c assumed)                log beta_0= 34.85 ell=3^13 a=12.09 p=1.42  failures above: 9, last failure log beta=37.75
+excision, 2kw=0, thX=0.01, F2 num                            log beta_0= 35.60 ell=3^13 a=14.29 p=3.13  failures above: 18, last failure log beta=37.75
+excision, 2kw=0, thX=0.01, F2 rig                            log beta_0= 38.40 ell=3^14 a=14.40 p=3.09  failures above: 0, last failure log beta=-
+excision, 2kw=0, thX=0.1, F2 num                             log beta_0= 35.55 ell=3^13 a=14.28 p=3.07  failures above: 33, last failure log beta=37.75
+excision, 2kw=0, thX=0.1, F2 rig                             log beta_0= 38.35 ell=3^14 a=14.39 p=3.04  failures above: 0, last failure log beta=-
+excision, 2kw=0, thX=1, F2 num                               log beta_0= 37.80 ell=3^14 a=13.88 p=2.99  failures above: 0, last failure log beta=-
+excision, 2kw=0, thX=1, F2 rig                               log beta_0= 38.30 ell=3^14 a=14.88 p=2.99  failures above: 0, last failure log beta=-
+excision, 2kw=236193, thX=0.01, F2 num                       log beta_0= 35.60 ell=3^13 a=14.29 p=3.13  failures above: 18, last failure log beta=37.75
+excision, 2kw=236193, thX=0.01, F2 rig                       log beta_0= 38.40 ell=3^14 a=14.40 p=3.09  failures above: 0, last failure log beta=-
+excision, 2kw=236193, thX=0.1, F2 num                        log beta_0= 35.55 ell=3^13 a=14.28 p=3.07  failures above: 33, last failure log beta=37.75
+excision, 2kw=236193, thX=0.1, F2 rig                        log beta_0= 38.35 ell=3^14 a=14.39 p=3.04  failures above: 0, last failure log beta=-
+excision, 2kw=236193, thX=1, F2 num                          log beta_0= 37.80 ell=3^14 a=13.88 p=2.99  failures above: 0, last failure log beta=-
+excision, 2kw=236193, thX=1, F2 rig                          log beta_0= 38.30 ell=3^14 a=14.88 p=2.99  failures above: 0, last failure log beta=-
+--- margins: log(preq/2) vs log(gauss part), log(remainder part)
+log beta=35.60: no window
+log beta=37.75: no window
+log beta= 38.40 ell=3^14 (2H+1=8.39e+06) p=3.09: log(preq/2)=-32.8  log(gauss)=-33.65  log(rem)=-32.8  exponent_eps=lam*re^2/(6F2)=4.801e+01  exponent_sq=4.937e+03
+log beta= 40.00 ell=3^14 (2H+1=1.68e+07) p=3.09: log(preq/2)=-37.6  log(gauss)=-222.7  log(rem)=-37.6  exponent_eps=lam*re^2/(6F2)=2.378e+02  exponent_sq=2.445e+04
+log beta= 50.00 ell=3^14 (2H+1=2.15e+09) p=3.07: log(preq/2)=-67.6  log(gauss)=-5.238e+06  log(rem)=-67.6  exponent_eps=lam*re^2/(6F2)=5.238e+06  exponent_sq=5.387e+08
+log beta= 80.00 ell=3^15 (2H+1=4.50e+15) p=3.03: log(preq/2)=-151.0  log(gauss)=-1.866e+19  log(rem)=-151.0  exponent_eps=lam*re^2/(6F2)=1.866e+19  exponent_sq=1.919e+21
+log beta=150.00 ell=3^16 (2H+1=2.54e+30) p=3.01: log(preq/2)=-354.4  log(gauss)=-1.564e+49  log(rem)=-354.4  exponent_eps=lam*re^2/(6F2)=1.564e+49  exponent_sq=1.609e+51
+log beta=400.00 ell=3^17 (2H+1=1.94e+84) p=3.00: log(preq/2)=-1097.8  log(gauss)=-1.954e+157  log(rem)=-1097.8  exponent_eps=lam*re^2/(6F2)=1.954e+157  exponent_sq=2.009e+159
+--- area route (RM (1), C=c=1), plaquette part only: smallest log beta with some ell=3^j<=2H, t=thi
+first log beta (bisection) = 20576, ell=3^9356
+  log beta=1000: smallest admissible j = None
+  log beta=5000: smallest admissible j = None
+  log beta=10000: smallest admissible j = None
+  log beta=15000: smallest admissible j = None
+  log beta=18000: smallest admissible j = None
+  log beta=20000: smallest admissible j = None
+  log beta=25000: smallest admissible j = 11365
+  log beta=30000: smallest admissible j = 13635
+  log beta=100000: smallest admissible j = 45421

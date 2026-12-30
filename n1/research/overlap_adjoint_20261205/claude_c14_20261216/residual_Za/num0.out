@@ -1,0 +1,38 @@
+repo convention, no collar (lambda=beta)                               log beta_0= 33.40 beta_0=3.202e+14 ell=3^12 a=13.99  log N_0~(pi^2/3)beta_0=1.053e+15  failures above beta_0: 0, last failure log beta=-
+all constraints (theta=1, halves, range, delta-rem), no collar (lambda=beta) log beta_0= 34.85 beta_0=1.365e+15 ell=3^13 a=12.09  log N_0~(pi^2/3)beta_0=4.491e+15  failures above beta_0: 9, last failure log beta=37.75
+repo convention + ell<=(beta/log beta)^(1/4), no collar (lambda=beta)  log beta_0= 61.25 beta_0=3.986e+26 ell=3^13 a=64.20  log N_0~(pi^2/3)beta_0=1.311e+27  failures above beta_0: 51, last failure log beta=65.70
+all constraints + ell<=(beta/log beta)^(1/4), no collar (lambda=beta)  log beta_0= 70.20 beta_0=3.072e+30 ell=3^15 a=71.81  log N_0~(pi^2/3)beta_0=1.011e+31  failures above beta_0: 0, last failure log beta=-
+repo convention, 2kw=57597 (RL lower bound)                            log beta_0= 33.40 beta_0=3.202e+14 ell=3^12 a=13.99  log N_0~(pi^2/3)beta_0=1.053e+15  failures above beta_0: 0, last failure log beta=-
+all constraints (theta=1, halves, range, delta-rem), 2kw=57597 (RL lower bound) log beta_0= 34.85 beta_0=1.365e+15 ell=3^13 a=12.09  log N_0~(pi^2/3)beta_0=4.491e+15  failures above beta_0: 9, last failure log beta=37.75
+repo convention + ell<=(beta/log beta)^(1/4), 2kw=57597 (RL lower bound) log beta_0= 61.25 beta_0=3.986e+26 ell=3^13 a=64.20  log N_0~(pi^2/3)beta_0=1.311e+27  failures above beta_0: 51, last failure log beta=65.70
+all constraints + ell<=(beta/log beta)^(1/4), 2kw=57597 (RL lower bound) log beta_0= 70.20 beta_0=3.072e+30 ell=3^15 a=71.81  log N_0~(pi^2/3)beta_0=1.011e+31  failures above beta_0: 0, last failure log beta=-
+repo convention, 2kw=236193.3 (RL)                                     log beta_0= 33.40 beta_0=3.202e+14 ell=3^12 a=13.99  log N_0~(pi^2/3)beta_0=1.053e+15  failures above beta_0: 0, last failure log beta=-
+all constraints (theta=1, halves, range, delta-rem), 2kw=236193.3 (RL) log beta_0= 34.85 beta_0=1.365e+15 ell=3^13 a=12.09  log N_0~(pi^2/3)beta_0=4.491e+15  failures above beta_0: 9, last failure log beta=37.75
+repo convention + ell<=(beta/log beta)^(1/4), 2kw=236193.3 (RL)        log beta_0= 61.25 beta_0=3.986e+26 ell=3^13 a=64.20  log N_0~(pi^2/3)beta_0=1.311e+27  failures above beta_0: 51, last failure log beta=65.70
+all constraints + ell<=(beta/log beta)^(1/4), 2kw=236193.3 (RL)        log beta_0= 70.20 beta_0=3.072e+30 ell=3^15 a=71.81  log N_0~(pi^2/3)beta_0=1.011e+31  failures above beta_0: 0, last failure log beta=-
+--- small beta, 2kw=236193.3, repo convention: required ell > 0.0991 a beta vs 2H+1
+beta=       1 2H+1=    1  a(ell=3)=0.00  ell_1 a beta/lam=0.000  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.373
+beta=       3 2H+1=    3  a(ell=3)=0.00  ell_1 a beta/lam=0.000  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.373
+beta=      10 2H+1=    3  a(ell=3)=2.15  ell_1 a beta/lam=2.132  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.373
+beta=      30 2H+1=    3  a(ell=3)=5.45  ell_1 a beta/lam=16.197  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.372
+beta=     100 2H+1=    5  a(ell=3)=9.06  ell_1 a beta/lam=89.768  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.372
+beta=     300 2H+1=    5  a(ell=3)=12.35  ell_1 a beta/lam=366.957  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.371
+beta=    1000 2H+1=    9  a(ell=3)=15.96  ell_1 a beta/lam=1575.887  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.367
+beta=    3000 2H+1=    9  a(ell=3)=19.25  ell_1 a beta/lam=5653.679  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.357
+beta=   10000 2H+1=   17  a(ell=3)=22.83  ell_1 a beta/lam=21717.944  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.321
+beta=   30000 2H+1=   33  a(ell=3)=26.05  ell_1 a beta/lam=68750.746  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 1.230
+beta=  100000 2H+1=   33  a(ell=3)=29.43  ell_1 a beta/lam=204985.766  range: 40K log(lam) ell Ln^2 / lam (p=1, ell=3) = 0.992
+LMC t_lo: K=2.390e+12 K^(1/4)=1243.4; need ell>=3 => log beta >= 1760*log(3 K^(1/4)) = 14475
+with ell > 2.34e4 a (beta>>2kw), a~2 log beta: log beta >~ 30249 (iterate)
+fixed point log beta = 50530, a=101073.9
+--- binding constraints, full mode, 2kw=236193.3: log beta: [ell=3^j: t_lambda ok, range ok, delta-rem ok]
+log beta=  5.0 2H+1=5.00e+00  1:000
+log beta= 10.0 2H+1=1.70e+01  1:000 2:000
+log beta= 15.0 2H+1=1.29e+02  1:010 2:000 3:000 4:000
+log beta= 20.0 2H+1=2.05e+03  1:010 2:010 3:010 4:010 5:000 6:000
+log beta= 25.0 2H+1=1.64e+04  1:010 2:010 3:010 4:010 5:010 6:010 7:010 8:010
+log beta= 30.0 2H+1=1.31e+05  1:010 2:010 3:010 4:010 5:010 6:010 7:010 8:010 9:010 10:010
+log beta= 33.0 2H+1=5.24e+05  1:011 2:011 3:011 4:011 5:011 6:011 7:011 8:011 9:011 10:011 11:011
+log beta= 34.8 2H+1=1.05e+06  1:011 2:011 3:011 4:011 5:011 6:011 7:011 8:011 9:011 10:011 11:011 12:011
+log beta= 35.0 2H+1=2.10e+06  1:011 2:011 3:011 4:011 5:011 6:011 7:011 8:011 9:011 10:011 11:011 12:011 13:111
+log beta= 38.0 2H+1=8.39e+06  1:011 2:011 3:011 4:011 5:011 6:011 7:011 8:011 9:011 10:011 11:011 12:011 13:011 14:111

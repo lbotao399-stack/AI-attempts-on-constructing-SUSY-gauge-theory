@@ -1,0 +1,73 @@
+PASS index of SU(3) through p^6 q^6: [1, 1, 2, 0, 2, 1, 2]
+PASS at p^5 q^5 without letters b: signed number of classes 15, but 16 independent products of jets of S, so an odd class exists
+PASS at p^4 q^4 the two numbers agree
+PASS SU(2) at p^2 q^2: one-loop classes {}
+PASS SU(2) at p^3 q^3: one-loop classes {(2, 2): 1}
+PASS SU(2) at p^4 q^4: one-loop classes {}
+PASS SU(2) at p^5 q^5: one-loop classes {(5, 1): 1, (2, 4): 1}
+PASS SU(2) at p^6 q^6: one-loop classes {(4, 2): 1}
+PASS SU(3) at p^1 q^1: tree classes are those of the lists
+PASS SU(3) at p^1 q^1: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^1 q^1: one-loop classes {(2, 0): 1}
+PASS SU(3) at p^1 q^1: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^1 q^1: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^1 q^1: agrees with the index
+PASS SU(3) at p^1 q^2: tree classes are those of the lists
+PASS SU(3) at p^1 q^2: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^1 q^2: one-loop classes {}
+PASS SU(3) at p^1 q^2: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^1 q^2: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^2 q^2: tree classes are those of the lists
+PASS SU(3) at p^2 q^2: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^2 q^2: one-loop classes {(4, 0): 1, (2, 1): 1}
+PASS SU(3) at p^2 q^2: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^2 q^2: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^2 q^2: agrees with the index
+PASS SU(3) at p^1 q^3: tree classes are those of the lists
+PASS SU(3) at p^1 q^3: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^1 q^3: one-loop classes {}
+PASS SU(3) at p^1 q^3: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^1 q^3: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^2 q^3: tree classes are those of the lists
+PASS SU(3) at p^2 q^3: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^2 q^3: one-loop classes {}
+PASS SU(3) at p^2 q^3: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^2 q^3: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^3 q^3: tree classes are those of the lists
+PASS SU(3) at p^3 q^3: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^3 q^3: one-loop classes {}
+PASS SU(3) at p^3 q^3: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^3 q^3: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^3 q^3: agrees with the index
+PASS SU(3) at p^2 q^4: tree classes are those of the lists
+PASS SU(3) at p^2 q^4: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^2 q^4: one-loop classes {}
+PASS SU(3) at p^2 q^4: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^2 q^4: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^3 q^4: tree classes are those of the lists
+PASS SU(3) at p^3 q^4: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^3 q^4: one-loop classes {}
+PASS SU(3) at p^3 q^4: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^3 q^4: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^4 q^4: tree classes are those of the lists
+PASS SU(3) at p^4 q^4: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^4 q^4: one-loop classes {(4, 2): 1, (2, 3): 1}
+PASS SU(3) at p^4 q^4: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^4 q^4: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^4 q^4: agrees with the index
+PASS SU(3) at p^3 q^5: tree classes are those of the lists
+PASS SU(3) at p^3 q^5: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^3 q^5: one-loop classes {}
+PASS SU(3) at p^3 q^5: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^3 q^5: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^4 q^5: tree classes are those of the lists
+PASS SU(3) at p^4 q^5: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^4 q^5: one-loop classes {}
+PASS SU(3) at p^4 q^5: the same from formula (3) of localization.md on the lists
+PASS SU(3) at p^4 q^5: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^5 q^5: tree classes are those of the lists and {(7, 0): 1}
+PASS SU(3) at p^5 q^5: the restriction to the Cartan subalgebra is injective
+PASS SU(3) at p^5 q^5: one-loop classes {(7, 0): 1, (4, 3): 1, (2, 4): 1}
+PASS SU(3) at p^5 q^5: the same tree classes and one-loop classes from the walls
+PASS SU(3) at p^5 q^5: agrees with the index
+PASS all

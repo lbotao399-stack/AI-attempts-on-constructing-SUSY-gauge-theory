@@ -1,0 +1,74 @@
+'trajectory' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.scalarDegree' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.neutral' does not depend on any axioms
+'ExteriorScale.degree' does not depend on any axioms
+'ExteriorScale.mixedOdd' does not depend on any axioms
+'ExteriorScale.halfLinear' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.radius5' does not depend on any axioms
+'ExteriorScale.radiusFloor' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.radiusStep' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.fourthCost' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.degreeCost' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.step' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.total' does not depend on any axioms
+'ExteriorScale.budget' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.paid' does not depend on any axioms
+'ExteriorScale.geometric' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.paidTotal' depends on axioms: [propext]
+'ExteriorScale.triadic' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.triadicExact' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.chargedCost' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.transfer' depends on axioms: [propext, Quot.sound]
+'ExteriorScale.separate' depends on axioms: [propext, Quot.sound]
+'PeriodMask.bit' does not depend on any axioms
+'PeriodMask.minor' does not depend on any axioms
+'PeriodMask.wedge' does not depend on any axioms
+'PeriodMask.pf' does not depend on any axioms
+'PeriodMask.independent' does not depend on any axioms
+'PeriodMask.containsAP' depends on axioms: [propext]
+'PeriodMask.image' depends on axioms: [propext]
+'PeriodMask.pack' depends on axioms: [propext]
+'PeriodMask.labels' depends on axioms: [propext]
+'PeriodMask.sector' does not depend on any axioms
+'PeriodMask.mem_pack' depends on axioms: [propext, Quot.sound]
+'PeriodMask.mem_image' depends on axioms: [propext, Quot.sound]
+'PeriodMask.Generated' depends on axioms: [propext]
+'PeriodMask.gapMask' does not depend on any axioms
+'PeriodMask.hitMask' does not depend on any axioms
+'PeriodMask.evenMask' does not depend on any axioms
+'PeriodMask.oddMask' does not depend on any axioms
+'PeriodMask.gap_image' depends on axioms: [propext]
+'PeriodMask.hit_image' depends on axioms: [propext]
+'PeriodMask.even_image' depends on axioms: [propext]
+'PeriodMask.odd_image' depends on axioms: [propext]
+'PeriodMask.gap_iff' depends on axioms: [propext, Quot.sound]
+'PeriodMask.hit_iff' depends on axioms: [propext, Quot.sound]
+'PeriodMask.even_iff' depends on axioms: [propext, Quot.sound]
+'PeriodMask.odd_iff' depends on axioms: [propext, Quot.sound]
+'PeriodMask.zero_excluded' depends on axioms: [propext, Quot.sound]
+'PeriodMask.disjoint' depends on axioms: [propext, Quot.sound]
+'PeriodMask.even_partition' depends on axioms: [propext, Quot.sound]
+'PeriodMask.rank_two' depends on axioms: [propext, Quot.sound]
+'PeriodMask.all_classes' depends on axioms: [propext, Quot.sound]
+'PeriodMask.distinct_labels' depends on axioms: [propext]
+'PeriodMask.counts' depends on axioms: [propext]
+'PeriodMask.hit_list' depends on axioms: [propext]
+'PeriodMask.gap_list' depends on axioms: [propext]
+'PeriodMask.mem_gap' depends on axioms: [propext, Quot.sound]
+'PeriodMask.mem_hit' depends on axioms: [propext, Quot.sound]
+'PeriodMask.labels_sector' depends on axioms: [propext, Quot.sound]
+'PeriodMask.parity_counts' depends on axioms: [propext, Quot.sound]
+'PolarTrace.Quartet' does not depend on any axioms
+'PolarTrace.mass' does not depend on any axioms
+'PolarTrace.word' does not depend on any axioms
+'PolarTrace.mass_below' depends on axioms: [propext, Quot.sound]
+'PolarTrace.mass_above' depends on axioms: [propext, Quot.sound]
+'PolarTrace.trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarTrace.trace_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarTrace.word_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarTrace.leading' does not depend on any axioms
+'PolarTrace.single' does not depend on any axioms
+'PolarTrace.mass_leading' depends on axioms: [propext, Quot.sound]
+'PolarTrace.mass_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarTrace.zero_left' depends on axioms: [propext]
+'PolarTrace.one_left' depends on axioms: [propext, Classical.choice, Quot.sound]

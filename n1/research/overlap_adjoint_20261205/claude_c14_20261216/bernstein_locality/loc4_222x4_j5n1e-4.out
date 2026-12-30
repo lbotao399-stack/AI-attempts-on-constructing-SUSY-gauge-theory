@@ -1,0 +1,27 @@
+## loc.py 2x2x2x4 env=j5 noise=0.0001 seed=1 rF=0.008333 m=2 ndir=14 nc=8 kappa0=6.0 n=384
+U*: z*/h=[-2, 0, 0] log f(U*)=-41.273129 gap g=min|H(U*)|=0.998117  [t=1.2s]
+|D0| eigenspaces: 22 clusters, multiplicities [4, 8, 16, 24, 120]; sigma_min=2.6852e-04  ||Om*Om-1||=1.7e-08
+check tr Q_e = tr(P_e|H|^-1): 10.687307 vs 10.687307  (<= 24/g = 24.045)
+G1(U*)=2.33339e+02  sum_sigma W/sigma=1.87349e+03  (>= G1)
+locality b=0.25g alpha=0.0605 J(b)/pi=1.4514: max_sigma W/((J/pi)m^alpha)=0.0545 (<=1 required)
+locality b=0.5g alpha=0.1176 J(b)/pi=2.4819: max_sigma W/((J/pi)m^alpha)=0.0392 (<=1 required)
+dir  0 rho=0.01667 R=0.10001: B_th=10.09728  [t=1.6s]
+dir  2 rho=0.00000 R=0.00000: B_th=0.00000  [t=1.9s]
+dir  3 rho=0.00000 R=0.00000: B_th=0.00000  [t=2.3s]
+dir  4 rho=0.00000 R=0.00000: B_th=0.00000  [t=2.6s]
+dir  5 rho=0.00000 R=0.00000: B_th=0.00000  [t=2.9s]
+dir  6 rho=0.00962 R=0.05774: B_th=6.31891  [t=3.3s]
+dir  7 rho=0.00962 R=0.05774: B_th=6.31788  [t=3.6s]
+dir  8 rho=0.00962 R=0.05774: B_th=6.31920  [t=4.0s]
+dir  9 rho=0.00962 R=0.05774: B_th=6.31817  [t=4.3s]
+B_e=10.09728  eps(measured)=0.22224  eps*(theory, kappa0)=0.22225  max_tau||Y_tau||=11.9895
+check log|g/m| = (1/2)log|det(1+Y)|: max dev 7.39e-09;  (1/2)log|det(1+Y)| - (1/2)sum log(1+s_j(Y)) <= -1.37e-06 (<=0 required)
+[theory] eps=0.22225 c_g=0.28591 ||Y||<= c_g G1/2 = 33.357 Lambda=3.5368
+[theory]   Lemma L: B_e <= sum_sigma min(dim*Lambda, 3 c_g W/sigma) = 38.1867  [N_e=2 quartet-equivalents saturated; saturated part 28.2945, linear rest 9.8923]
+[theory]   Lemma L with W -> (J/pi) m^alpha (b=g/2): bound 573.7357  [N_e^loc=4]
+[theory]   worst point (dir 0, k=4): log|g/m|=10.0973 <= (1/2)sum log(1+s_j)=10.2194 <= r log(1+||Y||)+(1/2)||Q'YQ'||_1 = 8*2.5265+0.1781 = 20.3902
+[measured] eps=0.22224 c_g=0.28589 ||Y||<= c_g G1/2 = 33.355 Lambda=3.5367
+[measured]   Lemma L: B_e <= sum_sigma min(dim*Lambda, 3 c_g W/sigma) = 38.1854  [N_e=2 quartet-equivalents saturated; saturated part 28.2939, linear rest 9.8915]
+[measured]   Lemma L with W -> (J/pi) m^alpha (b=g/2): bound 573.6965  [N_e^loc=4]
+lowest |D0| eigenspaces: sigma=2.685e-04 dim=4 W=2.500e-01 W/sigma=930.991 m^a=2.569e+00; sigma=2.685e-04 dim=4 W=2.500e-01 W/sigma=930.965 m^a=2.569e+00; sigma=3.827e-01 dim=8 W=5.000e-01 W/sigma=1.307 m^a=5.138e+00; sigma=7.071e-01 dim=8 W=5.000e-01 W/sigma=0.707 m^a=5.138e+00; sigma=7.071e-01 dim=8 W=5.000e-01 W/sigma=0.707 m^a=5.138e+00; sigma=9.239e-01 dim=8 W=5.000e-01 W/sigma=0.541 m^a=5.138e+00
+[t=4.3s]

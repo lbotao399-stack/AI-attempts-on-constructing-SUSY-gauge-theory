@@ -1,0 +1,3 @@
+A= [[Fraction(7, 5), Fraction(11, 10)], [Fraction(14, 25), Fraction(11, 25)]] B= [[Fraction(-3, 10), Fraction(-3, 5)], [Fraction(29, 100), Fraction(29, 50)]] C= [[Fraction(11, 10), Fraction(1, 2)], [Fraction(17, 20), Fraction(51, 50)]] ordered= -51/100 naive_A= 0 all_B= 0
+direct Fock action= -51/100
+conditional exact-rational mixture checks: 24 all pass; synthetic finite sanity check only

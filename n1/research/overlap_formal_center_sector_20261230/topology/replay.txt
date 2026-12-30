@@ -1,0 +1,128 @@
+Python 3.12.14 SymPy 1.14.0
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 31 verified blobs
+port f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 7 verified blobs
+donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 21 verified blobs
+D11 original Flux.lean cdc1c7ceb38cfebc518cbc2b9bdf8a21beff3331ebf46c39861406cc6ba4e678
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ lean -o Flux.olean Flux.lean
+$ lean -o Cubical.olean Cubical.lean
+$ lean -o Flat.olean Flat.lean
+$ lean -o Classes.olean Classes.lean
+$ lean -o Transport.olean Transport.lean
+$ lean -o Operator.olean Operator.lean
+$ lean -o Audit.olean Audit.lean
+axioms []
+   TorusFlat.realize TorusFlat.plucker TorusFlat.even_iff_flat TorusFlat.classify TorusFlat.nonzero_criterion TorusFlat.same_zero_flux TorusFlat.counts TorusFlat.Pauli.special_unitary TorusFlat.Pauli.face TorusFlat.Pauli.seam
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+   TorusFlat.no_periodic_iff TorusFlat.noncut_AP
+axioms ['Quot.sound', 'propext']
+   CenterFlux.massOrder Torus.samePut Torus.twice Torus.swap Torus.slide Torus.commute Torus.distribution Torus.factor Torus.zeros Torus.wrapSum Torus.telescope Torus.roundSum Torus.DK Torus.KD Torus.SD Torus.KDoff Torus.SDoff Torus.Dcomm Torus.curlGrad Torus.DD Torus.SS Torus.closedCurl Torus.changeClosed Torus.shiftTwice Torus.loopGrad Torus.fluxCurl Torus.changeFlux Torus.pNormal Torus.pPreserve Torus.Kzero Torus.projectShift Torus.moveList Torus.finalSite Torus.normalized Torus.panelFlux Torus.explicitPrimitive Torus.reduceClosed Torus.classify Torus.transversal Torus.modifyFlat Torus.modifyLoops Torus.moveEdge Torus.moveFlat Torus.seamLoops Torus.seamFlat Torus.reduceFlat Torus.classifyFlat Torus.constantFlat Torus.evenUniform Torus.seamClasses TorusFlat.mem_labels Torus.offPanel Torus.ofSymmetric Torus.representativeClosed Torus.recover Torus.ordered Torus.sameClass Torus.normalForm Torus.preservesParity Torus.separateEven Torus.kernelOrder Torus.oddSaturation Torus.Transport.compose Torus.Transport.mulNeg Torus.Transport.reverseNeg Torus.Transport.keepsSU Torus.Transport.involutive Torus.Transport.readChange Torus.Transport.wordChange Torus.Transport.squareSign Torus.Transport.samePlaquettes Torus.Transport.insensitive Torus.Transport.wordMatter Torus.Transport.conjugation Torus.Transport.allShifts Torus.Transport.sameInputs Torus.Transport.bijection Torus.Transport.exactOperator Torus.Transport.orderedSource
+axioms ['propext']
+   Torus.atPut Torus.offPut Torus.shuffle Torus.cancel Torus.prodCancel Torus.allAxes Torus.axisCases
+97 local theorems and the imported massOrder verified
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+$ lean -Dlinter.unusedSimpArgs=false -o Flux.olean Flux.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Cubical.olean Cubical.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Flat.olean Flat.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Classes.olean Classes.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Transport.olean Transport.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Operator.olean Operator.lean
+$ lean -Dlinter.unusedSimpArgs=false -o Audit.olean Audit.lean
+axioms []
+   TorusFlat.realize TorusFlat.plucker TorusFlat.even_iff_flat TorusFlat.classify TorusFlat.nonzero_criterion TorusFlat.same_zero_flux TorusFlat.counts TorusFlat.Pauli.special_unitary TorusFlat.Pauli.face TorusFlat.Pauli.seam
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+   TorusFlat.no_periodic_iff TorusFlat.noncut_AP
+axioms ['Quot.sound', 'propext']
+   CenterFlux.massOrder Torus.samePut Torus.twice Torus.swap Torus.slide Torus.commute Torus.distribution Torus.factor Torus.zeros Torus.wrapSum Torus.telescope Torus.roundSum Torus.DK Torus.KD Torus.SD Torus.KDoff Torus.SDoff Torus.Dcomm Torus.curlGrad Torus.DD Torus.SS Torus.closedCurl Torus.changeClosed Torus.shiftTwice Torus.loopGrad Torus.fluxCurl Torus.changeFlux Torus.pNormal Torus.pPreserve Torus.Kzero Torus.projectShift Torus.moveList Torus.finalSite Torus.normalized Torus.panelFlux Torus.explicitPrimitive Torus.reduceClosed Torus.classify Torus.transversal Torus.modifyFlat Torus.modifyLoops Torus.moveEdge Torus.moveFlat Torus.seamLoops Torus.seamFlat Torus.reduceFlat Torus.classifyFlat Torus.constantFlat Torus.evenUniform Torus.seamClasses TorusFlat.mem_labels Torus.offPanel Torus.ofSymmetric Torus.representativeClosed Torus.recover Torus.ordered Torus.sameClass Torus.normalForm Torus.preservesParity Torus.separateEven Torus.kernelOrder Torus.oddSaturation Torus.Transport.compose Torus.Transport.mulNeg Torus.Transport.reverseNeg Torus.Transport.keepsSU Torus.Transport.involutive Torus.Transport.readChange Torus.Transport.wordChange Torus.Transport.squareSign Torus.Transport.samePlaquettes Torus.Transport.insensitive Torus.Transport.wordMatter Torus.Transport.conjugation Torus.Transport.allShifts Torus.Transport.sameInputs Torus.Transport.bijection Torus.Transport.exactOperator Torus.Transport.orderedSource
+axioms ['propext']
+   Torus.atPut Torus.offPut Torus.shuffle Torus.cancel Torus.prodCancel Torus.allAxes Torus.axisCases
+97 local theorems and the imported massOrder verified
+$ python3 -I -B diagnostics.py
+{
+  "complexes": [
+    {
+      "betti": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "fluxes": 64,
+      "haar_plane": "1/256",
+      "holonomies": 16,
+      "isotropic_difference_per_bit": "1/32",
+      "planes": 24,
+      "ranks": [
+        15,
+        45,
+        45,
+        15
+      ],
+      "side": 2,
+      "unequal_at_inverse_power_of_two": 104
+    },
+    {
+      "betti": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "fluxes": 64,
+      "haar_plane": "1/4294967296",
+      "holonomies": 16,
+      "isotropic_difference_per_bit": "1/134217728",
+      "planes": 96,
+      "ranks": [
+        255,
+        765,
+        765,
+        255
+      ],
+      "side": 4,
+      "unequal_at_inverse_power_of_two": 1568
+    }
+  ],
+  "flat": {
+    "even": 36,
+    "odd": 28,
+    "rank_counts": {
+      "0": 1,
+      "2": 35,
+      "4": 28
+    },
+    "rank_two_invertible": 28,
+    "rank_two_nullity_four": [
+      "001011",
+      "010101",
+      "011110",
+      "100110",
+      "101101",
+      "110011",
+      "111000"
+    ],
+    "trivial_flux_nullity_counts": {
+      "0": 43,
+      "8": 3
+    },
+    "wrap_tuples_mod_center": 256
+  },
+  "lift": {
+    "group_order": 24,
+    "oriented_sign_checks": 5308416
+  }
+}
+$ python3 -I -B basis.py /tmp/ftboot/project
+Port f16318c1a7f9c442db24e901d70bd5e6a54a14a5 checked 27 modules, manifest, each and pairing
+Symbolic quaternion: adjoint, arbitrary signs, charge form, det(Q)=-1, det(1_spin ⊗ Q)=1
+Ordered exterior and both bordered bases agree on 28 cases including vacuum zero
+$ python3 -I -B perturb.py
+N=2 direct signed Wilson columns through second order: 7/7 cuts
+Generic polar and half-overlap Schur coefficient modulo r²=b²+m a²: m=1,2
+$ python3 -I -B hessian.py
+N=2, 15/15 nontrivial adjoint-character Hessians and mode determinants
+N=2, untwisted rooted basis, Hessian determinant, six harmonic sheets
+All eight electric characters orthogonal, four negative signs per nonzero twist
+PASS

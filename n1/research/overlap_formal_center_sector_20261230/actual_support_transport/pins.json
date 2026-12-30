@@ -1,0 +1,113 @@
+{
+  "actual": {
+    "commit": "e3e62d0e2ee696eaca6c353433b8f178c23ff52a",
+    "lane_tree": "d1a5c4b42af495e04ef8d6f9eb4520ed3ac68207",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_pf_client",
+    "tree": "f5989d6302e7c8907ecfb4755ef3afe4f1668192"
+  },
+  "actual_sha256": "b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d",
+  "base": {
+    "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "tree": "967f700802ecee881992ac170871f40dbf43e6eb"
+  },
+  "base_files": {
+    "AGENTS.md": "5a1a18de20bffd5cf10c095e1c33a4af4173da0435ed2436faa82c653d39bf78",
+    "CONTRIBUTING.md": "3d72043e082ee626b473e8d6ffd2bb3888e81164905f671dd394d92726003621",
+    "COORDINATION.md": "5df4b075ba3074c4b26f2b68be24d210c47a2c4674b9cc162f6ac9455477f4ea",
+    "NOVEMBER-CONSTRUCTION-PRIORITY.md": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc",
+    "n1/research/INDEX.md": "7999db760e1693661847b494d7708c9de89aa48907debcc5b112461387c6ac04",
+    "n1/research/overlap_adjoint_20261205/gauge_weight.md": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b",
+    "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0",
+    "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde",
+    "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md": "a0f9e8a32e8f9ac8125c0f6d31e5ac51e2b21afac2df6ab2e107be2048508045",
+    "n1/research/overlap_adjoint_20261205/spectral_mass.md": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7",
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/anchors.md": "210774d08d50d244f3fe7a8f0479a5d0e87f8665e1de0eef5a7456627eb554e4",
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/pressure.md": "a531ac5310f496fb36ead5b718aadc766af4953ce5db4168c8c465b1e95f5694",
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/sources.md": "54357215e207a12e8a8ec00c711c69c4b0e714d9eea81a11e558b7dae7d118ec"
+  },
+  "donor": {
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "tree": "91795db484ac3175bc4de69403ee9ddd356db381"
+  },
+  "frozen": {
+    "commit": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5",
+    "tree": "e8df6fc3b0e18f4d3445a6c61b0649a72366b286"
+  },
+  "frozen_files": {
+    "YM/CF/Fock/CAR.lean": "6f095ae7b26319ec43b6cc6fea93d9027e6b777f16501d5459b6a9fef1925790",
+    "YM/CF/Fock/Compressed.lean": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+    "YM/CF/Fock/Coord.lean": "bae8a109e7f438e0de325dc8224223429c1f61de9323598f36a8cc21d531bff4",
+    "YM/CF/Fock/Grade.lean": "13258f583a6e04f82efd0eb448df72bdb959f2331572229125110df862ef972b",
+    "YM/CF/Fock/InjectC.lean": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+    "YM/CF/Fock/Ket.lean": "ca15ce5d2c4fa29c8eb937ef5c43b3fdae053a7ee3c0b1da134bda3e9692c455",
+    "YM/CF/Fock/Laplace.lean": "dde498d9d596708e07ec1f509cbe259eb9cdba29835f74c091a260b29c2dcbfa",
+    "YM/CF/Fock/Line.lean": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+    "YM/CF/Fock/Pairs.lean": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+    "YM/CF/Fock/Quant.lean": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+    "YM/CF/Fock/Rows.lean": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+    "YM/CF/Fock/Volume.lean": "a24560905eacc90ddccbcbdb095907c5b66612ec0a91df1db5fd4a3fdd1bbef9",
+    "YM/CF/Lattice/Anti.lean": "b4b5af87f95b362852d85872241a21dccc13ef2c8273faffe013accf7cb63686",
+    "YM/CF/Lattice/Cliff.lean": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e",
+    "YM/CF/Lattice/Covariant.lean": "5fa332c91545833101fb7a46154bbc567c2b2acb55ce574c72aeabec7cb05a63",
+    "YM/CF/Lattice/Frame.lean": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+    "YM/CF/Lattice/Linearized.lean": "5cafd3ec1fa0b40924f75a3310032473e57775361adf54150c82dc341da80322",
+    "YM/CF/Lattice/Overlap.lean": "80559b4027fc19f5b84d9a7ec61434aa5a715866504678de9f69508a8e3f06e2",
+    "YM/CF/Lattice/Slow.lean": "a5be03a36afa4f817d173e16a957045f31154a60ac2618a0521e1bd13fa2d2f7",
+    "YM/CF/Lattice/Symbol.lean": "5490e825b5b574127c2d0b535ed57c44c8faa60a572d25491f11557708281d4c",
+    "YM/CF/Matter/Anomaly.lean": "c7aee7cf9515ee01aa2bbc8be9d3747ecbd24b117881d0b17991f348598bae59",
+    "YM/CF/Matter/Det.lean": "60575397d98bdcdb00636ca6604b598393c60eefce17aea376b309d5064bbd8e",
+    "YM/CF/Matter/Form.lean": "d54d77816086af9c8d864f5e4756356ff1cee2005d222af4415aa9537b267d22",
+    "YM/CF/Matter/Indices.lean": "c13187ed3f26b41f4f3c1ef46e1def8af9efcbbb873f1820aab55b6e29e2619b",
+    "YM/CF/Matter/Mass.lean": "e6190bc1ec944d427c4fe787c5cfe578b0825dcf9c406f40f2aeb6ac22ca2204",
+    "YM/CF/Matter/Pair.lean": "5cf24fe1b61480d602ee633ae06fb8367e551d63a6adf55b28552f1c6e7b0ea3",
+    "YM/CF/Matter/Rep.lean": "4433138827fe428d13425c301da2ff00a125324fe80f96a44be34db337882cab",
+    "YM/CF/Matter/Wedge.lean": "949a46939b3549113b141dafff4768052ba081fe303fbbfb66d8994fddb995a8",
+    "YM/CF/Operator/Basic.lean": "b4a0c9a3c4b5069cf17d16368846dbb24b852db23273ff8a32a74b44fb4d4c0e",
+    "YM/CF/Operator/Blocks.lean": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb",
+    "YM/CF/Operator/Commute.lean": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc",
+    "YM/CF/Operator/Gap.lean": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2",
+    "YM/CF/Operator/Series.lean": "06f25891747d0a9b30de8b0bb73bb784c199347e32d870ec3ba0e4ba626f2703",
+    "YM/CF/Operator/SignScalar.lean": "72c378d88afa48f40973e002f956a52f24049a4bf68a877434af2b906f8fc7c7",
+    "YM/CF/Operator/Spectral.lean": "3ed81b3b42be24a6c5e92b8946f8033ac6a77e82088c469ec9adc10f681df4a9",
+    "YM/Gauge/MatrixGroup.lean": "dfa5f7411b6482cfe2544a58677ecabf9e484b390520736ca0a18daf8dd006cb",
+    "YM/Lattice/Path.lean": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34",
+    "YM/Lattice/Site.lean": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259",
+    "YM/Space/Index.lean": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3",
+    "lake-manifest.json": "357c14078b3355546494d9a1b9a48fc3759fd2ccc15d0adb9ca59a1ac7a83826",
+    "lakefile.toml": "48f78424995d0ad2c27929e28702ccb7ba85df18923bbd5677e6c3beaa942716",
+    "lean-toolchain": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+  },
+  "later": {
+    "commit": "8757e63716e14272c5301d99d98d2c37ea8e71e3",
+    "tree": "f8e7acfc19cf385c5b570c43f77910f548869e8c"
+  },
+  "lean": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "packages": {
+    "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93"
+  },
+  "readback": {
+    "final": {
+      "commit": "65625ed4d8b970d8d785778065b49f3aa0ce8c2f",
+      "tree": "d598feecef223632c113954c63b271fdd2a9fb92"
+    },
+    "initial": {
+      "commit": "00127d9dee63e326ffd064cd3e2f9d3d77dc93bc",
+      "tree": "ac077b0e979d8e562a91e6155739dbbddb76b7c5"
+    }
+  },
+  "supplier": {
+    "commit": "b052ad2d600422a39d28ff89a068b74c13c8c0de",
+    "lane_tree": "32c76aa8c37427a9606dbdf83c8e3dfc2ae71874",
+    "path": "n1/research/overlap_formal_center_sector_20261230/pfaffian",
+    "tree": "107c3cb5267cb9b1d944ebf92c5cbbdc157573cf"
+  },
+  "supplier_zip_sha256": "ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd"
+}

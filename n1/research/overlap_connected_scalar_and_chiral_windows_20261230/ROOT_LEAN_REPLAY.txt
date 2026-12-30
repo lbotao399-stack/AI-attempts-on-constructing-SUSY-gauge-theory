@@ -1,0 +1,6 @@
+Sources verified, 34 modules. SHA-256 d0c0c859b3653529347e36b9745f5f1421e6952375d0fda6b900fac72273e12d
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+20 XuGap.Sprint170SpatialSum
+34 XuGap.ConnectedChiralWindows
+PASS 34 sources, 145 distinct checks, 133 package axiom queries rechecked from one import, standard axioms only.
+Elapsed 352.0s

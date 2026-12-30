@@ -1,0 +1,12 @@
+d=4 L=3 rep=adj bg=rand s=0.2 pert=all p=0.1 seed=3 n=972
+gaps |H|>=0.7075 |H'|>=0.6701  admissible(>=2^-1/2): False  ||H||max=5.5818  eps_inf=3.4328e-01  sum_b eps_b^2=9.2121e+00
+C_op = ||dD||^2/eps_inf^2 = 0.0808   proved <= d*maxE/(4 mu mu..)/eps^2: 6.5906 ; <= d^2/(4mu^2)*2 at mu^2=1/2: 16.0
+PropL-form alpha=0.0606: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0012 (proved 4dS(alpha)=3.795e+07) ; S_b(finite lattice)=70.43
+PropL-form alpha=0.5000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0029 (proved 4dS(alpha)=8.893e+03) ; S_b(finite lattice)=28.25
+PropL-form alpha=1.0000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0066 (proved 4dS(alpha)=7.017e+02) ; S_b(finite lattice)=12.38
+PropL-form alpha=2.0000: C_PL = sup|dD phi|^2/sum eps^2 rho_b = 0.0185 (proved 4dS(alpha)=9.512e+01) ; S_b(finite lattice)=4.38
+operator form (mu=2^-1/2): sup_phi |dD phi|^2 / [(d/4pi mu) sum_b eps_b^2 <phi,N_b phi>] = 0.0481 0.0481 0.0481 (eta=1e-6,1e-9,1e-12; proved <= 1)
+operator form (mu=|H| actual): sup_phi |dD phi|^2 / [(d/4pi mu) sum_b eps_b^2 <phi,N_b phi>] = 0.0482 0.0482 0.0482 (eta=1e-6,1e-9,1e-12; proved <= 1)
+k=   12 (sigma_k=4.689e-02): |dD P|_HS^2=4.2471e-02  new RHS(mu=2^-1/2)=4.9353e+00 ratio=0.0086  new RHS(mu act)=4.9329e+00 ratio=0.0086 | c_unif=|dD P|^2/(eps^2 k)=0.0300 (proved<=d^2=16; old 4d^2S^2=3.60e+14) | c_tail=|dD P|^2/sum eps_b^2=0.0046 (proved<=6d/mu^2=48; old 48dS^2=1.08e+15) | tr(P|H'|^-1)/k=1.2776
+k=   48 (sigma_k=8.738e-01): |dD P|_HS^2=1.4100e-01  new RHS(mu=2^-1/2)=1.5712e+01 ratio=0.0090  new RHS(mu act)=1.5704e+01 ratio=0.0090 | c_unif=|dD P|^2/(eps^2 k)=0.0249 (proved<=d^2=16; old 4d^2S^2=3.60e+14) | c_tail=|dD P|^2/sum eps_b^2=0.0153 (proved<=6d/mu^2=48; old 48dS^2=1.08e+15) | tr(P|H'|^-1)/k=1.0179
+k=  972 (sigma_k=9.929e-01): |dD P|_HS^2=1.1730e+00  new RHS(mu=2^-1/2)=1.2078e+02 ratio=0.0097  new RHS(mu act)=1.2073e+02 ratio=0.0097 | c_unif=|dD P|^2/(eps^2 k)=0.0102 (proved<=d^2=16; old 4d^2S^2=3.60e+14) | c_tail=|dD P|^2/sum eps_b^2=0.1273 (proved<=6d/mu^2=48; old 48dS^2=1.08e+15) | tr(P|H'|^-1)/k=0.3863
