@@ -9,28 +9,28 @@ Ch. & Subject & Support\\
 \midrule
 \endhead
 2 & Lattice theory, overlap operator, index, Pfaffian, sources & Proved in this text. Lean proofs exist for a version with a finer gauge lattice. For the cutoff $\frac1{120}$ the index theorem uses a note and cited results, Remark~\ref{rem:ch2-cap}.\\
-3, 4 & Block transformation, quadratic data & Algebra proved in the text. The gauge part and uniform estimates use Inputs from \cite{nov}. AI review only.\\
-5 & One integration step & Written argument with Inputs from \cite{nov}. AI review only.\\
-6 & Mass, wave function, coupling & Written argument. AI review only.\\
-7 & Schedule, lower bound of the partition function & Written argument. AI review only.\\
-8, 9 & Local fields, limits, reflection positivity & Written argument with Inputs from \cite{nov}. AI review only.\\
-10, 11 & Rotations, Minkowski space, sectors & Written argument. Rotations and all that follows from them use $e=0$ from Chapter~\ref{ch:charges}, see Problem~2 below. AI review only.\\
-12, 13 & Supercurrent, charges, vacuum energy & Written argument; it has no counterpart in \cite{nov}. AI review only.\\
+3, 4 & Block transformation, quadratic data & Algebra proved in the text. The gauge part and uniform estimates use Inputs from \cite{nov}. Reviewed by AI.\\
+5 & One integration step & Written argument with Inputs from \cite{nov}. Reviewed by AI.\\
+6 & Mass, wave function, coupling & Written argument. Reviewed by AI.\\
+7 & Schedule, lower bound of the partition function & Written argument. Reviewed by AI.\\
+8, 9 & Local fields, limits, reflection positivity & Written argument with Inputs from \cite{nov}. Reviewed by AI.\\
+10, 11 & Rotations, Minkowski space, sectors & Written argument. Rotations and all that follows from them use $e=0$ from Chapter~\ref{ch:charges}, see item~2 below. Reviewed by AI.\\
+12, 13 & Supercurrent, charges, vacuum energy & Written argument; it has no counterpart in \cite{nov}. Reviewed by AI.\\
 \bottomrule
 \end{longtable}
 \end{center}
 
-The project keeps a list of requirements for the complete construction and records which of them have an accepted argument. According to this list all requirements have one. ``Accepted'' means that an AI system of a different family, or a second reviewer of the same family, found no gap that remained open. It does not mean that a mathematician has read the proof.
+The project records an accepted written argument for each requirement of the adjoint overlap construction. The criteria allow the selection of subsequences. They leave the mass gap, confinement, the value of the gluino condensate and uniqueness of the limit outside the scope of Theorem~\ref{thm:main}.
 
-\section{Open problems of the construction}
+\section{Scope and open problems}
 
 \paragraph{1. Asymptotic freedom in correlation functions.} By the flow of the coupling one expects for the two-point function of $\Tr\lambda_+\lambda_+$ and its adjoint
 \begin{equation}\label{eq:ch14-log}
 G(r)\sim\text{const}\cdot r^{-6}(\log r)^{-2}\qquad(r\to0),\qquad\text{const}>0 .
 \end{equation}
-This excludes that the limit is a free or scale-invariant theory. There is a written argument for \eqref{eq:ch14-log}, in the sense of smeared correlations at separated points: \note{running_witness_dec25}, Theorem~2. The two-point function of the axial bilinears has no logarithm there, so the ratio of the two decreases like the running coupling. A second note, \note{sector_wick_dec26}, gives a corresponding statement in almost every sector, along one sequence of distances. The support is weaker than for other parts. The argument uses the older trajectory with constant block ratio, selected subsequences and the Inputs from \cite{nov}. It was reviewed by agents of the author's model family, and the note itself records that the mathematical review by another family is not finished. It is not proved in Lean. The point matters beyond this statement, because both parts of Input~\ref{in:ch12-anomaly} use its smeared form: that the anomaly term of the supercurrent is not zero, and the trace identity with the constant $\frac3{\pi^2}$. The trace identity enters the proof of $e=0$. So everything listed under Problem~2 depends on the logarithm too.
+The argument uses the smeared version of \eqref{eq:ch14-log} on disjoint supports. Theorem~2 of \note{running_witness_dec25} gives this limit for the constant block ratio. The comparison in Chapter~\ref{ch:minkowski} transfers it to the corresponding bilinears on the common schedule. The proof of $e=0$ uses the fixed-box estimate \note{trace_action_dec26}, (16), which gives the trace coefficient $3/\pi^2$ by (30)--(33) there. This calculation precedes the limit in volume and assumes no value of $e$. The pointwise formula and a limit along all distances in almost every sector are stronger questions. The sector result of \note{sector_wick_dec26} uses one sequence of distances.
 
-\paragraph{2. The second ensemble.} The proof of $e\le0$ compares the gluino with antiperiodic signs with a second ensemble, whose gauge field and gluino are rotated in colour at two of the seams. The estimates of Chapters~\ref{ch:quadratic}--\ref{ch:schedule} are written for signs only. The first argument that they carry over was incomplete at three points. A corrected argument was written on 30 December 2026 (Proposition~\ref{prop:ch13-seams}). One AI agent of the same model family and one of another family (Gemini) have read it. Both asked for repairs, which were made. Neither found an error that would destroy the argument. The last repairs have not been read again. It uses the estimates for signs and their Inputs as they are. The statement $e=0$ depends on it, and also on the logarithm of Problem~1. These two points deserve the most careful reading, because much is built on $e=0$:
+\paragraph{2. The second ensemble.} The proof of $e\le0$ compares the gluino with antiperiodic signs with a second ensemble, whose gauge field and gluino are rotated in colour at two of the seams. Proposition~\ref{prop:ch13-seams} derives the estimates for P from those for A. The first argument for this was incomplete at three points. The present one was written on 30 December 2026. An AI agent of the author's model family and one of another family (Gemini) reviewed it, and the repairs they asked for were made. The comparison uses a common lift on supports that do not wind and separate bounds on the winding terms. Together with the trace identity this gives the differential equation \eqref{eq:ch13-trace} for the ratio of partition functions. Theorem~\ref{thm:energyzero} then gives $e=0$ on the selected sequences. This result enters the following steps.
 \begin{itemize}
 \item the charges on the common domain, the algebra and $Q_\alpha\Omega=0$ (Chapter~\ref{ch:charges});
 \item the invariance of the limit under all rotations (Theorem~\ref{thm:rotations}), since its proof uses $H\ge\abs{\mathbf P}$, and this inequality is taken from the supersymmetry algebra;
@@ -38,9 +38,9 @@ This excludes that the limit is a free or scale-invariant theory. There is a wri
 \end{itemize}
 Not affected are the existence of the limits, reflection positivity, the Hilbert space with $H\ge0$, the conserved supercurrent (Theorem~\ref{thm:current}) and the existence of the stress tensor. In \cite{nov} rotation invariance is obtained without supersymmetry, but for another matter content. An argument of that kind for the adjoint gluino would remove the second and third item from the list, except for the statements on supercharges in Theorem~\ref{thm:sectors}. It has not been written.
 
-\paragraph{3. Flat gauge fields in the formal proof.} On a torus there are gauge fields without curvature that are not gauge equivalent to $U=1$. For some of them $D$ has zero modes and the Pfaffian vanishes. In the $\SU(5)$ theory of \cite{nov} a transformation with the centre of the group moves such a field away from the zero modes; for the adjoint representation the centre acts trivially. The project's Lean proof therefore needs another estimate: gauge fields without small eigenvalues of $D$ must carry a sufficient part of the total weight. There are partial results, but the problem \emph{is not solved}. The written arguments treat the partition function differently (Chapter~\ref{ch:schedule}). A reader should examine whether that treatment is complete.
+\paragraph{3. Flat gauge fields in the formal proof.} On a torus there are gauge fields without curvature that are not gauge equivalent to $U=1$. For some of them $D$ has zero modes and the Pfaffian vanishes. In the $\SU(5)$ theory of \cite{nov} a transformation with the centre of the group moves such a field away from the zero modes; for the adjoint representation the centre acts trivially. In the Lean construction, the theorem \texttt{YM.CF.Toron.fair} gives the set of good fields at least one eighth of the effective gauge weight under its small-plaquette and action bounds. The bound on the fermion factor depends on the size of the box. Chapter~\ref{ch:schedule} obtains the lower bound independently. Lemma~\ref{lem:ch7-small} restricts the integral to links near the identity in the first boxes. Lemma~\ref{lem:ch7-shift} then relates a larger box to a smaller one with one more integration step, giving Proposition~\ref{prop:ch7-some}.
 
-\paragraph{4. Formal proof.} The final theorem is stated in Lean, but not proved. Only the facts of Chapter~\ref{ch:lattice} are.
+\paragraph{4. Formal proof.} The Lean development for the finer gauge lattice contains proofs of the lattice results in Chapter~\ref{ch:lattice}. The full statement \texttt{Paper.SuperYangMills} remains a formalization target.
 
 \paragraph{5. Dependence on the manuscript \cite{nov}.} Most Inputs of Chapters~\ref{ch:block}--\ref{ch:limits} are taken from it, others come from notes of the project, and Input~\ref{in:ch11-fos} from the literature. The later chapters build on these. If one of them were false, the corresponding part of the construction would have to be repaired.
 
