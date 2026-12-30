@@ -1,0 +1,7 @@
+'Step19Prep.Canonical.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.vacuum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.inner_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.finite_word_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.null_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.quotient_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.vacuum_norm_from_target_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

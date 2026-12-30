@@ -1,0 +1,14 @@
+<replay>/src/Step18Packet/GradedPhases.lean:36:36: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  simp [reversalSign, oddCount, L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵c̵o̵n̵s̵,̵ ̵h, ih, oddCount, Nat.choose_succ_succ, Nat.choose_one_right,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲pow_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step18.Canonical.reversalSign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.source_phase_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.word_source_phase_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.even_removed_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.internal_phase_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.even_reversal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

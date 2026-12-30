@@ -1,0 +1,14 @@
+=== words/CompactTensor.lean ===
+'Step18.Canonical.compact_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactTensor_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactSourceGram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== words/SchwartzTensor.lean ===
+'Step18.Canonical.tensor_weighted_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.actualJointTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== words/CompactCutoff.lean ===
+'Step18.Canonical.compactCutoff_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_support_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]

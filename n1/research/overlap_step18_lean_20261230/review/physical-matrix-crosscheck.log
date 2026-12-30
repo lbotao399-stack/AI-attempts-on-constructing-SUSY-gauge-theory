@@ -1,0 +1,5 @@
+axis 0 : source phase adapter, literal spin entries, both bilinears, all 66-label anti-linear involution and grade blocks PASS
+axis 1 : source phase adapter, literal spin entries, both bilinears, all 66-label anti-linear involution and grade blocks PASS
+axis 2 : source phase adapter, literal spin entries, both bilinears, all 66-label anti-linear involution and grade blocks PASS
+axis 3 : source phase adapter, literal spin entries, both bilinears, all 66-label anti-linear involution and grade blocks PASS
+All checks exact symbolic Gaussian-rational arithmetic; no floating-point tolerances.
