@@ -212,6 +212,8 @@ positive ranks and additivity over the indicated summands give the
 claimed equality on the cover and hence on the original torus.
 
 The argument concerns periodic SU(2) gauge fields with no imposed center
-background. It gives an exact finite selection rule. It supplies no bound
+background. [The one-plane twist](twist.md) instead uses two matrix
+transports with the same central sign. The periodic result gives an exact
+finite selection rule. It supplies no bound
 on the running mass in a multiscale decomposition without control of that
 decomposition and its sources.

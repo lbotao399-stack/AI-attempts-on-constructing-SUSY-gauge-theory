@@ -35,7 +35,8 @@ article starts from the two-point function at Euclidean time separation.
 [Step 28 on Schwartz words](charges.md) derives the matrix-element limit
 and the restriction to the target fields from the local charge identity,
 the energy bounds and the vacuum equations. The argument does not require
-a mass gap.
+a mass gap. For [the one-plane twist in Step 30](twist.md), compare
+the finite index, the free Pfaffian ratio and the interacting ratio.
 
 The [finite examples](check_finite.py) check factors and signs using exact
 arithmetic. Uniformity in volume is proved in the corresponding calculations.

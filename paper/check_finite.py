@@ -6,7 +6,7 @@ constants.  They do not check an estimate uniformly in the lattice size.
 """
 from fractions import Fraction as Q
 from itertools import combinations, permutations, product
-from math import factorial, prod
+from math import comb, factorial, isqrt, prod
 
 import sympy as sp
 
@@ -15,6 +15,10 @@ def check_constants():
     assert 1 - 30 * Q(8, 1000) == Q(19, 25)
     assert 1 - 30 * Q(1, 60) == Q(1, 2)
     assert Q(13, 32) / (1 - Q(511, 512)) == 208
+    q = 1 - Q(19, 25)/256
+    assert q == Q(6381, 6400)
+    assert Q(13, 32)/(1-q) == Q(2600, 19)
+    assert 2*Q(13, 32)/(1-q) == Q(5200, 19)
     k = 2**18
     # Bernoulli gives (512/511)^512 > 2. Use exp(1) < 3.
     assert 1 + Q(512, 511) > 2 and k == 512 * 512
@@ -108,6 +112,55 @@ def check_spin_and_index():
     right = sp.diag(sp.kronecker_product(sp.eye(2), g), sp.kronecker_product(g.conjugate(), sp.eye(2)))
     assert clutch(p, q).H * clutch(p, q) == sp.eye(8)
     assert clutch(g*p, g*q) * left == right * clutch(p, q)
+
+    # Two independent transports. Vectorize matrices by columns.
+    h = quaternion(4, 3*sp.I)/5
+    assert g*h != h*g and h.H*h == sp.eye(2)
+    mixed = sp.kronecker_product(h.conjugate(), g)
+    opposite = sp.kronecker_product(g.conjugate(), h)
+    left = sp.diag(sp.kronecker_product(g.conjugate(), g), sp.kronecker_product(h.conjugate(), h))
+    right = sp.diag(mixed, opposite)
+    assert clutch(g*p*h.H, g*q*h.H) * left == right * clutch(p, q)
+    adjugate = sp.Matrix([[0, 0, 0, 1], [0, -1, 0, 0], [0, 0, -1, 0], [1, 0, 0, 0]])
+    assert adjugate*opposite == mixed*adjugate
+    assert real*real.conjugate() == -sp.eye(4)
+
+
+def check_twist():
+    # One twisted plane. The central commutator disappears in the mixed action.
+    pauli = [sp.Matrix([[0, 1], [1, 0]]), sp.Matrix([[0, -sp.I], [sp.I, 0]]), sp.diag(1, -1)]
+    a, b = (sp.I*x for x in pauli[:2])
+    center = a*b*a.H*b.H
+    assert center == -sp.eye(2) and sp.kronecker_product(center.conjugate(), center) == sp.eye(4)
+    shifts = []
+    for x in pauli:
+        signs = [(m*x*m.H*x).trace()/2 for m in [a, b]]
+        assert all(s in [-1, 1] for s in signs)
+        shifts.append(signs.count(-1))
+    assert shifts == [1, 1, 2]
+
+    # Side two: shifted momenta are ±pi/2, unshifted ones are zero or pi.
+    # Enclose each square root by adjacent rationals, then bound the full ratio.
+    def factor(m, lower):
+        count = 0
+        scale = 10**9
+        value = Q(1)
+        for k in range(5-m):
+            w = m + 2*k - 1
+            n = (w*w + m)*scale**2
+            r = isqrt(n)
+            assert r*r <= n < (r+1)**2 and w >= 0
+            u = (1+Q(w*scale, r+int(lower)))/2
+            multiplicity = 2**m * comb(4-m, k)
+            value *= u**multiplicity
+            count += multiplicity
+        assert count == 16
+        return value
+
+    def ratio(lower):
+        return prod(factor(m, lower) for m in shifts) / factor(4, not lower)**3
+
+    assert Q(4325, 10000) < ratio(True) <= ratio(False) < Q(4326, 10000)
 
 
 def parity(order):
@@ -391,7 +444,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so all assertions are checked.")
     for check in [check_constants, check_color_and_plaquette, check_pairing,
-                  check_spin_and_index, check_sources, check_bilinears, check_four_point,
+                  check_spin_and_index, check_twist, check_sources, check_bilinears, check_four_point,
                   check_cell_paths, check_schur]:
         check()
         print(f"PASS {check.__name__}")
