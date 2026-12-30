@@ -1,0 +1,6 @@
+'XuGap.ActualPhysicalRowPriceBinding851.fineRowActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.noiseRowActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.coarseRowActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.evalFineRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.evalNoiseRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.evalCoarseRow' depends on axioms: [propext, Classical.choice, Quot.sound]
