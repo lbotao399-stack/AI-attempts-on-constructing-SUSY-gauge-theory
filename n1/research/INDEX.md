@@ -21,7 +21,7 @@ The written proofs of the construction. The notes `overlap_*.md` in this directo
 
 | directory | files | title | PRs |
 |---|---:|---|---|
-| [`overlap_adjoint_20261205`](overlap_adjoint_20261205) | 9671 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`overlap_adjoint_20261205`](overlap_adjoint_20261205) | 9917 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 
 ## Adjoint overlap construction: supplements and reviews by milestone
 
@@ -192,7 +192,7 @@ Short statements about sectors, charges, rotations, locality and limits, mostly 
 | [`overlap_weak_charge_ward_20261230`](overlap_weak_charge_ward_20261230) | 34 | A local Ward identity from charge matrix elements |  |
 | [`overlap_word_fields_20261230`](overlap_word_fields_20261230) | 161 | Constructing sharp-time forms and smeared fields from Euclidean words |  |
 | [`point_forms_20261230`](point_forms_20261230) | 11 | Fields at points, one and two at a time |  |
-| [`reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 410 | Reconstruction leaves |  |
+| [`reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 414 | Reconstruction leaves |  |
 | [`schwartz_kernel_20261230`](schwartz_kernel_20261230) | 30 | Three standard facts about Schwartz functions: products are total, the kernel theorem, and pairs with zero der |  |
 | [`sector_charges_20261230`](sector_charges_20261230) | 9 | The supersymmetry charges of almost every sector |  |
 | [`sector_root_20261230`](sector_root_20261230) | 8 | The square root of the weight of a set of sectors |  |
@@ -938,7 +938,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`gap_from_target_20261230`](gap_from_target_20261230) | 5 | From the theory of `Paper.SuperYangMills` to the mass gap: what has to be added |  |
 | [`quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
-| [`referee_physical_math_packet122_20261230`](referee_physical_math_packet122_20261230) | 27 | Referee source packet 122 — complex neutral-regulator jets and actual marked coefficient reductions |  |
+| [`referee_physical_math_packet122_20261230`](referee_physical_math_packet122_20261230) | 29 | Referee source packet 122 — complex neutral-regulator jets and actual marked coefficient reductions |  |
 | [`target_reconstruction_20261230`](target_reconstruction_20261230) | 13 | Closed statements for Steps 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
 | [`ultraviolet_20261123`](ultraviolet_20261123) | 13 | Further ultraviolet and positivity estimates | #5 |
 | [`research`](../../research) | 361 | October pure Yang–Mills: reproduction and understanding first | #3, #113, #114, #127 |
