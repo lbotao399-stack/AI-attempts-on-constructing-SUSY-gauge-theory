@@ -21,7 +21,7 @@
 
 \begin{abstract}
 The project tries to construct four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory with gauge group $\SU(2)$ as a limit of lattice theories.
-The argument has thirty steps, and \emph{it is not complete}. The first four steps are proved in Lean. One step (22, interaction) has no proof.
+The argument has thirty steps, and \emph{it is not complete}. The first four steps are proved in Lean. One step (22, interaction) is marked open in the project's main article; the notes contain a written argument for a large part of it.
 The other twenty-five have written arguments that only AI systems have reviewed. These arguments rely on results cited from other work, among them a manuscript of November 2026.
 This guide explains the main ideas. It proves the exact lattice facts on which the rest is built (for one of them, the divisibility of the index by four, it gives only the idea). It then describes the later steps and lists what is missing.
 The precise statements are in the main article, \texttt{paper/main.tex}, whose step numbers we use.
@@ -60,7 +60,7 @@ if the gluino is massless, supersymmetry should return by itself in the limit (S
 \node[b,below=8mm of c](f){Steps 24--30\\ supersymmetry};
 \draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(f);\draw[->](e)--(f);\draw[->](b)--(d);\draw[->](c)--(e);
 \end{tikzpicture}
-\caption{The plan. Thick frame: proved in Lean. Thin frame: written argument, reviewed only by AI systems. Dashed frame: open. Arrows show the main dependencies only. In addition, Step~17 (rotations) uses the lattice construction of the stress tensor in Step~23, which rests on the lattice symmetries alone.}\label{fig:map}
+\caption{The plan. Thick frame: proved in Lean. Thin frame: written argument, reviewed only by AI systems. Dashed frame: listed as open, see Section~\ref{sec:open}. Arrows show the main dependencies only. In addition, Step~17 (rotations) uses the lattice construction of the stress tensor in Step~23, which rests on the lattice symmetries alone.}\label{fig:map}
 \end{figure}
 
 \paragraph{What is not claimed.} The project does not claim that the limit is unique. It does not claim a mass gap, confinement, or a value of the gluino condensate.
@@ -211,7 +211,7 @@ Together they bound the correlation functions independently of the size of the b
 
 \paragraph{Minkowski space (19, 20).} The theorem of Osterwalder and Schrader \cite{OS} turns reflection-positive, Euclidean-invariant correlations into a Hilbert space with a representation of the Poincar\'e group, positive energy, and local fields.
 
-\paragraph{Vacuum sectors (21).} The limit may be a mixture of several theories. Standard nonperturbative arguments (the Witten index and gluino condensation) suggest two vacua for $\SU(2)$, which the symmetry $\lambda\to e^{i\pi\gamma_5/2}\lambda$ exchanges. The construction does not decide this. Instead, it decomposes the limit into sectors. The argument is that almost every sector has a unique vacuum and inherits positivity, covariance, locality and the conservation laws. The interaction property (Step~22) is open in every case.
+\paragraph{Vacuum sectors (21).} The limit may be a mixture of several theories. Standard nonperturbative arguments (the Witten index and gluino condensation) suggest two vacua for $\SU(2)$, which the symmetry $\lambda\to e^{i\pi\gamma_5/2}\lambda$ exchanges. The construction does not decide this. Instead, it decomposes the limit into sectors. The argument is that almost every sector has a unique vacuum and inherits positivity, covariance, locality and the conservation laws. For the interaction property (Step~22) see Section~\ref{sec:open}.
 
 \section{Supersymmetry}\label{sec:susy}
 
@@ -246,7 +246,7 @@ Steps & Subject & State\\
 1--4 & exact lattice facts & proved in Lean\\
 5--13 & reflection positivity on the lattice, all scales, mass & written argument, AI review only\\
 14--21 & limits, reconstruction, vacuum sectors & written argument, AI review only\\
-22 & interaction & \textbf{open}\\
+22 & interaction & \textbf{open}; partial argument, see below\\
 23--30 & stress tensor, supersymmetry & written argument, AI review only\\
 \bottomrule
 \end{tabular}
@@ -255,10 +255,11 @@ Steps & Subject & State\\
 ``Proved in Lean'' means that a computer has checked the proof down to the axioms of the system. ``AI review only'' is much weaker. Such arguments can contain errors, and no human expert has examined them. The main open points are these.
 
 \begin{enumerate}
-\item \textbf{Interaction (Step 22).} One must show that the limit is not a free theory. The proposed test is the two-point function $G(r)$ of $\Tr\lambda_L\lambda_L$ and its adjoint. In a free or scale-invariant theory it is a pure power of $r$ at short distance. By \eqref{eq:flow} one expects $G(r)\sim r^{-6}(\log r)^{-2}$ instead. The project's notes argue for a different property, which does not imply this one.
+\item \textbf{Interaction (Step 22).} One must show that the limit is not a free theory. The proposed test is the two-point function $G(r)$ of $\Tr\lambda_L\lambda_L$ and its adjoint. In a free or scale-invariant theory it is a pure power of $r$ at short distance. By \eqref{eq:flow} one expects $G(r)\sim r^{-6}(\log r)^{-2}$ instead. A note of 25 December (\texttt{overlap\_running\_witness\_dec25}, Theorem~2) gives a written argument for this law, for the infinite-volume limit before it is decomposed into sectors, and another note (\texttt{overlap\_sector\_wick\_dec26}) a corresponding statement for almost every sector along one sequence of distances. Both are conditional on the cited works. The first was reviewed only by agents of the author's model family, and it records that the review by another family is not finished. The step as the main article states it, the limit $r\to0$ in almost every sector, remains open.
 \item \textbf{Flat backgrounds.} On a torus there are gauge fields with zero curvature that are not trivial. For some of them the gluino has zero modes and its Pfaffian vanishes. For $\SU(5)$ a transformation by the center moves such a field away from the zero modes. The center of $\SU(2)$ acts trivially on the adjoint, so this does not work here. The Lean proof needs a replacement, namely that harmless fields carry enough of the total weight. Partial results exist, but the problem \emph{is not solved}. The gap was found in the Lean work on the later steps. The written notes contain separate arguments about such fields; we have not checked for this guide whether they are complete.
 \item \textbf{The final theorem in Lean.} The claimed theorem is formulated in Lean, under the name \texttt{Paper.SuperYangMills}, but it is not proved.
 \item \textbf{Cited results.} The written arguments for the later steps are conditional on the works that they cite, including the November 2026 manuscript behind \cite{chiral}.
+\item \textbf{The second partition function.} The estimates of Section~4 are written for boundary conditions with signs. For $Z_P$, with rotated boundary conditions, a note argues that they carry over, but the proofs were not written again. Step~30, and with it the algebra and $Q_\alpha\Omega=0$, depends on this.
 \end{enumerate}
 
 A reader who wants to test the construction should probably begin with three points: the survival of the discrete chiral symmetry under averaging (Step~11), the disappearance of the breaking term $X$ (Step~25), and the inequality $e\le0$ (Step~30). They are specific to this theory and have no counterpart in \cite{chiral}.
