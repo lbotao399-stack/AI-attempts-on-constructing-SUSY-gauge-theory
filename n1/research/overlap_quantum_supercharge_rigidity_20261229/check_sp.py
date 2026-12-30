@@ -1,4 +1,4 @@
-"""Sp(4) and Sp(6): a class at p^(n+3) q^(n+3) with one letter b that is not a polynomial in the single-trace classes. See classical.md, §5.
+"""Sp(2n): a class at p^(n+3) q^(n+3) with one letter b that is not a polynomial in the single-trace classes. See classical.md, §5.
 
     python3 -I -B check_sp.py               # about a minute, needs g++
     python3 -I -B check_sp.py --page        # also the one-loop page of Sp(4) at w = 5 in full colour, minutes with --threads 24
@@ -6,7 +6,8 @@
 1. Exact: the signed number of tree classes with one letter b, from characters (signed_sp.cpp).
 2. Exact: the products of jets of S and J_i on the Cartan subalgebra, ranks over the rational numbers. All have an odd number of
    ghosts. Their number exceeds minus the signed number by one, so there is a class with an even number of ghosts.
-3. The full-colour program symplectic.cpp, ranks modulo a prime: Sp(2) against SU(2), and the pages of Sp(4).
+3. For all n: the matrix of step 1 of Proposition O, and formula (5) against the exact signed numbers for w <= 2n+1.
+4. The full-colour program symplectic.cpp, ranks modulo a prime: Sp(2) against SU(2), and the pages of Sp(4).
 """
 import argparse
 import subprocess
@@ -86,6 +87,65 @@ def dimension(task):
     return rank(rows)
 
 
+def reduced_rank(u, v):
+    """Rank of the products with n+1 factors on the component of step 1, divided by (n-l)!; independent of n >= 4."""
+    jets, rows = [(p, q) for p in range(u+1) for q in range(v+1) if p+q], []
+    for t in (0, 1):
+        for p in range(u):
+            for q in range(v):
+                x, y = u-(p+1+(t == 0)), v-(q+1+(t == 1))
+                for size in range(x+y+1) if x >= 0 and y >= 0 else ():
+                    for c in combinations_with_replacement(jets, size):
+                        if sum(i for i, _ in c) == x and sum(j for _, j in c) == y:
+                            row = {}
+                            for own, rest in [(c[i], c[:i]+c[i+1:]) for i in range(size)]+[((0, 0), c)]:
+                                terms = {(): 1}
+                                for z in rest:
+                                    new = {}
+                                    for m, f in terms.items():
+                                        for (g, _), d in jet_s(1, *z).items():
+                                            key = tuple(sorted(m+(g,)))
+                                            new[key] = new.get(key, 0)+f*d
+                                    terms = new
+                                for a, f in times(jet_j(1, t, p, q), jet_s(1, *own)).items():
+                                    for m, d in terms.items():
+                                        row[a, m] = row.get((a, m), 0)+f*d
+                            rows.append({k: f for k, f in row.items() if f})
+    return len(rows), rank(rows)
+
+
+def formula(n, w):
+    """Signed numbers of scalars with 0 and 1 letters b at p^w q^w by (5), and the free products with one letter b."""
+    top = w+1
+
+    def mul(a, b):
+        out = {}
+        for (i, j), c in a.items():
+            for (k, m), d in b.items():
+                if i+k <= top and j+m <= top:
+                    out[i+k, j+m] = out.get((i+k, j+m), 0)+c*d
+        return out
+
+    def plus(a, b, f=1):
+        out = dict(a)
+        for k, c in b.items():
+            out[k] = out.get(k, 0)+f*c
+        return out
+
+    def scalar(a):
+        return a.get((w, w), 0)-a.get((w+1, w-1), 0)
+    geometric = {(i, j): 1 for i in range(top+1) for j in range(top+1)}
+    stable = {(0, 0): 1}
+    for i in range(1, top+1):
+        for j in range(1, top+1):
+            stable = mul(stable, {(k*i, k*j): 1 for k in range(top+1)})
+    free = mul({(2, 1): 1, (1, 2): 1}, geometric)
+    first = mul(mul(mul({(n+1, n+1): 1}, geometric), {(0, 0): 1, (2, 1): -1}), {(0, 0): 1, (1, 2): -1})
+    bracket = plus({(1, 0): 1, (0, 1): 1, (1, 1): 1, (2, 1): -1, (1, 2): -1, (3, 3): -1}, free)
+    products = mul(stable, free)
+    return scalar(plus(stable, mul(stable, first), -1)), scalar(plus(mul(mul(stable, first), bracket), products, -1)), scalar(products)
+
+
 def run(program, *args, threads=8):
     return subprocess.run([str(program), *map(str, args)], check=True, capture_output=True, text=True,
                           env={"OMP_NUM_THREADS": str(threads), "OMP_WAIT_POLICY": "passive"}).stdout
@@ -113,6 +173,13 @@ def main():
             seen = [ranks[n, s, 0].result()-ranks[n, s, 1].result() for s in range(n+3)]
             ok(sum(seen)+number == 1, f"Sp({2*n}) at p^{n+3} q^{n+3}, one letter b: signed number {number}, products with 1, 3, 5, ... "
                f"ghosts on the Cartan subalgebra {seen}")
+        (products, r), (above, s) = reduced_rank(3, 3), reduced_rank(4, 2)
+        ok(products-above == r-s == 4, f"products with n+1 factors, all n >= 4: {products-above} scalars, rank {r-s}")
+        cases = [(n, w) for n in (2, 3) for w in range(1, min(2*n+1, 6)+1)]
+        exact = [pool.submit(run, f"{folder}/signed_sp", n, w, 1) for n, w in cases]
+        ok(all(tuple(map(int, x.result().split())) == formula(n, w)[:2] for (n, w), x in zip(cases, exact)),
+           "formula (5) against the exact signed numbers, n = 2, 3 and w <= 2n+1, 6")
+        ok(all(formula(n, n+3)[1]+formula(n, n+3)[2] == 3 for n in range(2, 12)), "signed number = 3 - free products at w = n+3, n <= 11")
         table = {}
         for w in (3, 4):
             ok(run(f"{folder}/symplectic", 2, w, w) == run(f"{folder}/colour", 2, w, w), f"Sp(2) = SU(2) in full colour at w = {w}")
