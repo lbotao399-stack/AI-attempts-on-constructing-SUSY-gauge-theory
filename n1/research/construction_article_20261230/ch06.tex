@@ -93,7 +93,7 @@ killed by the product.
 \emph{Counting.} Since $C^{-1}P_b^{\mathsf T}=P_bC^{-1}$, the part of the exponent with types $a,b$ has kernel
 $P_a(D^+-1_{\mathcal K^\perp})P_bC^{-1}$. By the first step it vanishes for $a=b$. So the exponential has charge $0$. The product has
 charge $n_+-n_-$, which is the index up to sign. For the periodic links of Chapter~\ref{ch:lattice}, that is for trivial centre background, it is $0$ modulo $4$ by
-Theorem~\ref{thm:index}. (With centre fluxes $b_{\mu\nu}$ it is $2(b_{12}b_{34}-b_{13}b_{24}+b_{14}b_{23})$ modulo $4$, by the note
+Theorem~\ref{thm:index} and Remark~\ref{rem:ch2-cap}. (With centre fluxes $b_{\mu\nu}$ it is $2(b_{12}b_{34}-b_{13}b_{24}+b_{14}b_{23})$ modulo $4$, by the note
 \note{nonabelian_center_index}; this is used only in Chapter~\ref{ch:charges}.)
 \end{proof}
 
@@ -167,7 +167,7 @@ potentials, (iii) $\mathsf P_<(0)=0$, and (iv) $\partial_\mu\mathsf P_<(0)=0$.
 \end{definition}
 
 The inherited part of a step contracts with factor $C_j/L$ only if the incoming array has these zeros
-(Theorem~\ref{thm:onestep}). Zero (iii) is free. Zero (i) is obtained by moving constants into $u_s$. Zeros (ii) and (iv)
+(Theorem~\ref{thm:ch5-inherited}). Zero (iii) is free. Zero (i) is obtained by moving constants into $u_s$. Zeros (ii) and (iv)
 are produced below by shifting the coupling and the kinetic parameter. The first derivative of a scalar coefficient at flat links is an invariant linear
 form on the adjoint representation, so it vanishes without any fit.
 
@@ -227,8 +227,8 @@ Let $\cD$ also denote the transported array with symbol \eqref{eq:ch6-D}. With $
 \end{gathered}
 \end{equation}
 \end{external}
-\src{\note{schedule_step_dec26} \S3, eq.~(7); \note{occupied_wave_dec24} \S2; \note{order_normalization_dec26} \S2, eq.~(5). The first bound is the output estimate of
-Theorem~\ref{thm:onestep}. The last one is a statement about the whole cluster expansion and is only quoted.}
+\src{\note{schedule_step_dec26} \S3, eq.~(7); \note{occupied_wave_dec24} \S2; \note{order_normalization_dec26} \S2, eq.~(5). The first bound is
+\eqref{eq:ch5-F0}, which is proved before the fit is used. The last one is a statement about the whole cluster expansion and is only quoted.}
 
 The meaning of the last line is this. The term linear in $z$ at flat links is exactly $z\cD$. A curved link gives one weak factor, hence $g\abs z$; the term quadratic in $z$ is bounded by
 $p_s\abs z^2\le p_sg\abs z$; a long path gives an exponentially small factor.
@@ -314,7 +314,7 @@ Let $\kappa_q=G_q(S_{\rm cl})$. There is $c>0$, independent of $L$ and $s$, with
   \abs{G_q(E_1)}\le C\,t_s^{-2}\bigl(q+\ee^{-Am}\bigr)\norm{E_1}_A .
 \end{equation}
 Put $d_q=-G_q(E_1)/\kappa_q$, add $d_qS_{\rm cl}$ to the correction, with its short terms placed on supports of cover $m$, and change the coupling by $+d_q$. The final array has the four short zeros, satisfies
-$W^\chi=0$, $G_q=0$, and its norm is at most $\widehat C_jw_s/L$ with $\widehat C_j$ fixed before $L$. The couplings are related by
+$W^\chi=0$, $G_q=0$, and its norm is at most $\widehat C_jw_s/L$ with $\widehat C_j$ fixed before $L$. The terms moved to the exceptional part have, before the factor of the failed test, hit at most $C'_j(1+b_{s+1})^{C'_j}(\alpha+\abs{d_{\rm loc}}+\abs{d_q})$, where $\alpha$ is the norm of the array before the fit (\note{schedule_step_dec26} \S3). The couplings are related by
 \begin{equation}\label{eq:ch6-beta}
   \beta_s=\beta_{s+1}+u_{g,s}+u_{f,s}-\Delta_s,\qquad \Delta_s=d_{\rm loc}-d_q,
 \end{equation}
@@ -439,11 +439,11 @@ $\frac1{4g^2}F^aF^a$, the change of $1/g^2$ is $-\frac{8}{16\pi^2}C_A\bigl(\frac
 The continuum computation fixes the singular part of the integrands at $p=0$. On the lattice everything else is bounded, but the bound must be used only at the two ends of the interval.
 
 \begin{external}[the gauge endpoints]\label{inp:ch6-end}
-For the stationary Wilson history put a cut $\abs{p_3}>d$ on the loop momentum and let $P_s(d)$ be the coefficient of $\tau^2$ in the transverse response of $\frac12\log\det(\text{action Hessian}+\text{gauge square})-\log\det(\text{ghost})$ at
+For the stationary Wilson history put a cut $\abs{p_3}>d$ on the loop momentum and let $\mathsf P^{\rm g}_s(d)$ be the coefficient of $\tau^2$ in the transverse response of $\frac12\log\det(\text{action Hessian}+\text{gauge square})-\log\det(\text{ghost})$ at
 level $s$, in infinite period.
 \begin{enumerate}[label=(\roman*)]
 \item For small $r$ the integrand is \eqref{eq:ch6-gaugeint} with an error at most $C_gr^{-3}$; on the rest of the zone it is bounded, uniformly in $s$ and $N$.
-\item One step satisfies $u_{g,s}=\lim_{d\downarrow0}\bigl\{P_{s+1}(d)-P_s(Ld)\bigr\}$.
+\item One step satisfies $u_{g,s}=\lim_{d\downarrow0}\bigl\{\mathsf P^{\rm g}_{s+1}(d)-\mathsf P^{\rm g}_s(Ld)\bigr\}$.
 \end{enumerate}
 \end{external}
 \src{\nov{\S122.2, eq.~(122.6)--(122.7), pp.~991--994}, which uses \nov{Lemma 9.5, eq.~(9.44)}, \nov{Theorem 8.1}, \nov{Theorem 9.1}. The text there treats general $C_A$ and a fixed index; the use at adjacent, different indices is argued in \note{schedule_stationary_dec26} \S4.}
@@ -452,7 +452,7 @@ Part (ii) is an exact identity for determinants. The joint fluctuation determina
 Eliminating with the block constraint first gives the fine endpoint. The two evaluations use backgrounds that differ by $O(\tau^2)$, and the Ward identity shows that this difference does not reach the order $\tau^2$. A fine cut at $d$ is a coarse cut at $Ld$.
 
 \begin{proof}[Proof of \eqref{eq:ch6-two}, gauge part]
-Put $H_s(d)=P_s(d)+\frac{11}{3\pi^2}\log\frac1d$. We claim $\abs{H_s(d)}\le C_g$ for $0<d\le1$, after increasing $C_g$. The error $C_gr^{-3}$ is integrable against $r^3\dd r$. Points with $r\le d$ are removed by the cut, since $\abs{p_3}\le r$. On a shell of radius $r\ge d$ the cut removes a fraction at most $Cd/r$ of the volume. The
+Put $H_s(d)=\mathsf P^{\rm g}_s(d)+\frac{11}{3\pi^2}\log\frac1d$. We claim $\abs{H_s(d)}\le C_g$ for $0<d\le1$, after increasing $C_g$. The error $C_gr^{-3}$ is integrable against $r^3\dd r$. Points with $r\le d$ are removed by the cut, since $\abs{p_3}\le r$. On a shell of radius $r\ge d$ the cut removes a fraction at most $Cd/r$ of the volume. The
 homogeneous integrand on that shell integrates to $O(1)$, so the loss is $Cd/r$, and the sum over dyadic shells is bounded. What remains is the integral over $d<r<1$, which is \eqref{eq:ch6-11} times $\log\frac1d$. This proves the claim. By (ii),
 \begin{equation}\label{eq:ch6-tele}
    u_{g,s}+\frac{11}{3\pi^2}\log L=\lim_{d\downarrow0}\bigl\{H_{s+1}(d)-H_s(Ld)\bigr\}.

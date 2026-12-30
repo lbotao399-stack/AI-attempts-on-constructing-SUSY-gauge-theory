@@ -199,7 +199,7 @@ The formula is well defined and correct when $D$ has zero modes. Then $\ip{\Omeg
 In every nonzero monomial of $\Phi(\Psi;\eta)$ the number of sources of positive chirality minus the number of negative chirality equals $\nu$, the index of Proposition~\ref{prop:chiral}. On the support of the weight it is divisible by four.
 \end{lemma}
 \begin{proof}
-$X_i$ raises the particle number by one for positive chirality and lowers it by one for negative chirality. $\Psi$ has $\rank\Pi$ particles, $\Omega_+$ has $\rank P_+$. So the difference is $\rank P_+-\rank\Pi=-\frac12\Tr\sign H=\nu$. Theorem~\ref{thm:index} gives the last statement.
+$X_i$ raises the particle number by one for positive chirality and lowers it by one for negative chirality. $\Psi$ has $\rank\Pi$ particles, $\Omega_+$ has $\rank P_+$. So the difference is $\rank P_+-\rank\Pi=-\frac12\Tr\sign H=\nu$. The last statement is Theorem~\ref{thm:index} if the cutoff is at most $\varepsilon_*$. For the cutoff $\frac1{120}$ it is quoted from the note in Remark~\ref{rem:ch2-cap}.
 \end{proof}
 
 \section{Blocking the gluino}\label{sec:ch3-map}
@@ -336,7 +336,7 @@ Let $v_N^O$ be given by \eqref{eq:ch3-obs} with bounded $O$, and let $v_s^O=\mat
 \int\ip{\Omega_+}{v_s^O(U)}\,\dd U=Z[O].
 \]
 In particular $Z=Z[1]$ has the same value at all levels, and so has every quotient $Z[O]/Z$.
-\item \emph{(All coefficients)} The full source polynomial of the averaged field is transported. For Grassmann sources $\eta$ at level $s$, and for the gluino variables $\chi$ obtained from $\lambda$ by the averages \eqref{eq:ch3-noise},
+\item \emph{(All coefficients)} Let $O$ be even in $\lambda$. The full source polynomial of the averaged field is transported. For Grassmann sources $\eta$ at level $s$, and for the gluino variables $\chi$ obtained from $\lambda$ by the averages \eqref{eq:ch3-noise},
 \[
 \int\dd U\int\dd\chi\ \ee^{\eta^T\chi}\,\rho_s(U,\chi)=\int\dd U\ \ee^{\frac12\eta^TC^{-1}\eta}\,\Phi(v_s(U);\eta),
 \]
@@ -357,7 +357,7 @@ All integrands are bounded functions on compact groups with values in finite-dim
 \]
 by \eqref{eq:ch3-unity}. If $\tau$ contains further variables, their total probability is one, and the same holds.
 
-(ii) follows from \eqref{eq:ch3-fock} at level $N$ and Proposition~\ref{prop:ch3-map}(v) at each step, inside the integral over $V$. (iii) is Proposition~\ref{prop:ch3-map}(ii).
+(ii) follows from \eqref{eq:ch3-fock}, \eqref{eq:ch3-words} and \eqref{eq:ch3-wick} at level $N$ and Proposition~\ref{prop:ch3-map}(v) at each step, inside the integral over $V$. (iii) is Proposition~\ref{prop:ch3-map}(ii).
 
 (iv) At level $N$, $H(U^g)=\Ad g\,H(U)\Ad g^{-1}$. $\Ad g$ is real, so it maps paired bases to paired bases and $\Psi(U^g)=\bigwedge(\Ad g)\Psi(U)$. One step: for $V\to V^g$, $U\to U^{g_c}$, Lemma~\ref{lem:ch3-column}(iv) gives $S\,\Ad g=\Ad g_c\,S$ for the transformed $S$ on the left. Since $\bigwedge(\Ad g)$ transforms $X$ by the matrix $\Ad g$ and fixes $\Omega_+$, \eqref{eq:ch3-map} implies $\mathcal C_{S_{W^g}}\bigwedge(\Ad g)=\bigwedge(\Ad g_c)\,\mathcal C_{S_W}$. Haar measure and $k$ are invariant, and every coarse $g_c$ extends to a fine $g$.
 
@@ -367,7 +367,7 @@ by \eqref{eq:ch3-unity}. If $\tau$ contains further variables, their total proba
 
 (vii) A direct calculation with $\mathcal J^2=-1$ gives $\jmath_\wedge(f\cdot X)\jmath_\wedge^{-1}=(\jmath f)\cdot X$. For a paired basis, $\jmath u\wedge\jmath(-\jmath u)=\jmath u\wedge u=u\wedge(-\jmath u)$, so $\jmath_\wedge$ fixes $\Omega_+$ and $\Psi$. $S_W$ is real and commutes with $\mathcal J$. By uniqueness in \eqref{eq:ch3-map}, $\jmath_\wedge$ commutes with $\mathcal C_{S_W}$. The factors $W_\beta$, $p$, $k_\tau$ are real. Finally $\overline{\ip{\Omega_+}v}=\ip{\jmath_\wedge\Omega_+}{\jmath_\wedge v}$.
 \end{proof}
-\src{proved here. The parts of the argument are in three notes: \note{occupied_chain_dec24}, \note{occupied_determinant_dec24}, \note{spin_repair_dec25}. For (v) the notes use a map that exchanges particles and holes; the direct argument with $T$ is given here.}
+\src{proved here; (vi) for the cutoff $\frac1{120}$ with Remark~\ref{rem:ch2-cap}. The parts of the argument are in three notes: \note{occupied_chain_dec24}, \note{occupied_determinant_dec24}, \note{spin_repair_dec25}. For (v) the notes use a map that exchanges particles and holes; the direct argument with $T$ is given here.}
 
 Statements (iv)--(vii) are stated for $O=1$ or invariant $O$; for a general $O$ the observable has to be transformed too.
 

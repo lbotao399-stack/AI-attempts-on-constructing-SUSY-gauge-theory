@@ -12,7 +12,7 @@ On a step $s+1\to s$ we write $V$ for the fine links and $U$ for the coarse link
 \[
  h=h_{s+1},\qquad j=J_{s+1},\qquad D=J_s,\qquad R=J_s+1,\qquad P=J_s-2,\qquad w=w_s=g\,t' .
 \]
-Thus $D\ge5$, $P\ge3$ and $R\ge6$. Distances are periodic maximum distances. The letter $\beta$ without index is $\beta_{s+1}$.
+Thus $D\ge5$, $P\ge3$ and $R\ge6$. Distances are periodic maximum distances. The letter $\beta$ without index is $\beta_{s+1}$. In this chapter and the next the axes are numbered $0,\dots,3$.
 \end{convention}
 
 \section{The density that is transported}\label{sec:ch5-density}
@@ -21,13 +21,13 @@ Thus $D\ge5$, $P\ge3$ and $R\ge6$. Distances are periodic maximum distances. The
 
 At level $s$ the state of the calculation is a function of the links $U$ with values in the Fock space of the gluino slots. A \emph{slot} is a triple (site, spin, colour) together with a sign that says whether it creates or removes a particle. The function has the form
 \begin{equation}\label{eq:ch5-density}
- \cA_s(U)=\ee^{\,u_s-S_s(U)}\;\mathrm{ev}_{U}\!\left[\ee^{E_s(U)}\,\mathcal P(K_s)(U)\right]v_s(U).
+ \cA_s(U)=\ee^{\,u_s-\mathcal S_s(U)}\;\mathrm{ev}_{U}\!\left[\ee^{E_s(U)}\,\mathcal P(K_s)(U)\right]v_s(U).
 \end{equation}
 Its parts are the following.
 
 \begin{enumerate}[label=(\alph*)]
 \item The number $u_s$ is the \emph{extracted scalar}. It does not depend on $U$. It is the total logarithm, not a logarithm per site.
-\item The gauge action is $S_s=\beta_sS_{\mathrm{cl},s}+S_{\mathrm{loop},s}$. The classical part $S_{\mathrm{cl},s}$ is the action obtained from the Wilson action by the blocking of Chapter~\ref{ch:block}, with unit coefficient. Near the identity it begins with a positive quadratic form in the plaquette curvature. The loop row $S_{\mathrm{loop},s}$ carries no factor $\beta_s$, and its norm is bounded uniformly in $s$. At the bare level the classical part is $\sum_p\frac12 r_p(U)^2$, with
+\item The gauge action is $\mathcal S_s=\beta_sS_{\mathrm{cl},s}+S_{\mathrm{loop},s}$. The classical part $S_{\mathrm{cl},s}$ is the action obtained from the Wilson action by the blocking of Chapter~\ref{ch:block}, with unit coefficient. Near the identity it begins with a positive quadratic form in the plaquette curvature. The loop row $S_{\mathrm{loop},s}$ carries no factor $\beta_s$, and its norm is bounded uniformly in $s$. At the bare level the classical part is $\sum_p\frac12 r_p(U)^2$, with
 \begin{equation}\label{eq:ch5-chord}
  r_p(U)=\norm{1-U_p},\qquad r_p(U)^2=2-\Tr U_p .
 \end{equation}
@@ -35,7 +35,7 @@ Its parts are the following.
 \begin{equation}\label{eq:ch5-vector}
  v_s(U)=\ee^{-I_s(U)}\,\textstyle\bigwedge(1+C_s(U))\,\Psi_{H_s(U)} .
 \end{equation}
-Here $H_s(U)$ is the projection, $\Psi_{H}$ the unit vector filling its range, $C_s$ maps $\operatorname{ran}H_s$ to $\ker H_s$, and $I_s$ is the stationary logarithm.
+Here $H_s(U)$ is the projection, $\Psi_{H}$ the unit vector filling its range, $C_s$ maps $\operatorname{ran}H_s$ to $\ker H_s$, and $I_s$ is the stationary logarithm. (This $v_s$ is only a factor of the density. The full density, called $v_s$ in Theorem~\ref{thm:block}, is $\cA_s$ here.)
 \item The arrays $E_s$ and $K_s$ are the corrections. They are families of exterior polynomials in the slots, with coefficients that are local functions of $U$. The map $\mathrm{ev}_U$ evaluates a monomial as an operator: a creating slot is first projected to $\ker H_s$, a removing slot to $\operatorname{ran}H_s$. All coefficients are even, commute with one another, are gauge covariant together with their slots, and change the number $\#\lambda_+-\#\lambda_-$ by a multiple of four.
 \end{enumerate}
 
@@ -264,7 +264,7 @@ Let $l$ be the coarse distance from the parent of the fine site $i$ to $Y$, and 
 \end{equation}
 The kernels are sums over paths, with an exponential weight in the path length at a rate that may depend on $L$. A derivative of a kernel in a direction \eqref{eq:ch5-directions} of size $t$ costs $C'_jt$ times a power of the length.
 \end{external}
-\src{Theorem~\ref{thm:block} and Propositions~\ref{prop:filter}, \ref{prop:ch4-transfer}; the orders $(P,R)$ and the second differences are in \note{order_kernels_dec26} (3)--(6) (AI review only). For the exterior norm compare \nov{\S119.2, (119.5)}.}
+\src{Lemma~\ref{lem:ch4-ends}(iv) and Propositions~\ref{prop:filter}, \ref{prop:ch4-transfer}; the orders $(P,R)$ and the second differences are in \note{order_kernels_dec26} (3)--(6) (AI review only). For the exterior norm compare \nov{\S119.2, (119.5)}.}
 
 The powers of $L$ are those of a field of dimension $3/2$. Summing \eqref{eq:ch5-kernels} over the $L^4$ fine sites of a block explains the relation $L^{5/2}=L^4L^{-3/2}$.
 
@@ -415,7 +415,7 @@ because an outgoing slot is at distance at most $1+d_o(I)+l_i$. The factor $(1+l
 A bad region has no small expansion parameter. Its contribution is small because the action is large there. Three effects compete: the gain from the action, the losses from replacing the measure and the reference states on the region, and the number of possible regions.
 
 \begin{proposition}\label{prop:ch5-large}
-The sum in the hit norm of all components that contain at least one seed or a coordinate $\abs{Z_e}\ge c_LS$ is at most $C'_j\exp(-c'_jS^2)$. The same holds after the second expansion, after changes of indicators whose hit is at most $p\,g$ or $C'_j(1+b)^{C'_j}\norm E$, and for derivatives up to order $R$ of integrated regular terms.
+The sum in the hit norm of all components that contain at least one seed or a coordinate $\abs{Z_e}\ge c_LS$ is at most $C'_j\exp(-c'_jS^2)$. The same holds after the second expansion, after changes of indicators whose hit is at most $p\,g$ or $C'_j(1+b)^{C'_j}(\norm E+S_s^{-1})$, and for derivatives up to order $R$ of integrated regular terms.
 \end{proposition}
 \src{proved here from Inputs \ref{ext:ch5-energy}--\ref{ext:ch5-gas}; details are in \S3 of \note{spin_gaussian_dec25}, in \S3 of \note{order_integration_dec26} and in \S4 of \note{occupied_regions_dec24}.}
 \begin{proof}
@@ -711,7 +711,7 @@ By \eqref{eq:ch5-chord} the exponent on a good plaquette is, up to a constant,
 The smooth weight thus shifts the bare coupling by a fixed number and adds a regular term of order $t^4$. The shift is essential. If one kept $\beta_{\mathrm{bare}}$ as the coupling, a term $\kappa r_p^2$ with a nonzero Hessian would remain in the correction, in conflict with Definition~\ref{def:ch5-zeros}(i).
 
 \begin{external}[Wilson density in the required form]\label{ext:ch5-startup}
-For the plaquette density with coupling $\beta_N$ and without the factor $w$, the difference between $\beta_N\sum_p\frac12r_p^2$ and the action $S_N$ of the form used in the induction is a sum of local gauge invariant terms on good fields, which begin at the fifth order after the prescribed cubic and quartic parts are matched, and of long terms with weight $\ee^{-cb}$. On bad plaquettes the prescribed linear part of the action is at most $b_ft\,r_p$ with $b_f<1/8$.
+For the plaquette density with coupling $\beta_N$ and without the factor $w$, the difference between $\beta_N\sum_p\frac12r_p^2$ and the action $\mathcal S_N$ of the form used in the induction is a sum of local gauge invariant terms on good fields, which begin at the fifth order after the prescribed cubic and quartic parts are matched, and of long terms with weight $\ee^{-cb}$. On bad plaquettes the prescribed linear part of the action is at most $b_ft\,r_p$ with $b_f<1/8$.
 \end{external}
 \src{\nov{Lemma 16.1 and (16.2)--(16.5)}. The hypotheses there include the choice of the top index before $L$ and the delay.}
 

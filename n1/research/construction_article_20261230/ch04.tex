@@ -368,9 +368,9 @@ The number $u_{f,s}$ is fixed by the condition that $\mathsf I_s$ has no part pr
 For the gauge field there is an analogous one-loop scalar.
 
 \begin{external}[\nov{Theorem 9.1}]\label{in:ch4-loop}
-Let $u_{g,s}$ be the coefficient of the action in the quadratic part of $\frac12\log\det$ of the fluctuation operator minus the logarithm of the Haar Jacobian, evaluated at the stationary field, together with the remainder from the previous step. For $L\ge L(j)$ the loop recursion has solutions with remainders $\mathsf r_s$ that satisfy $\norm{\mathsf r_s}\le C_jL^4+C_jL^{-2}\norm{\mathsf r_{s+1}}$ and have no part proportional to the action. In the normalization $\ip XY=-\frac12\Tr XY$, with adjoint Casimir $C_A=8$,
+Let $u_{g,s}$ be the coefficient of the action in the quadratic part of $\frac12\log\det$ of the fluctuation operator minus the logarithm of the Haar Jacobian, evaluated at the stationary field, together with the remainder from the previous step. For $L\ge L(j)$ the loop recursion has solutions with remainders $\mathsf r_s$ that satisfy $\norm{\mathsf r_s}\le C_jL^4+C_jL^{-2}\norm{\mathsf r_{s+1}}$ and have no part proportional to the action. In the normalization $\ip XY=-\frac12\Tr XY$, with adjoint Casimir $C_{\rm ad}=8$ (four times the usual $C_A=2$),
 \begin{equation}\label{eq:ch4-ug}
-\Bigl|u_{g,s}+\frac{11C_A}{24\pi^2}\log L\Bigr|\le C_j,\qquad\frac{11C_A}{24\pi^2}=\frac{11}{3\pi^2}.
+\Bigl|u_{g,s}+\frac{11C_{\rm ad}}{24\pi^2}\log L\Bigr|\le C_j,\qquad\frac{11C_{\rm ad}}{24\pi^2}=\frac{11}{3\pi^2}.
 \end{equation}
 \end{external}
 
@@ -431,7 +431,7 @@ For the gauge field let $\mathsf P_s(\theta)$ be the corresponding response at o
 \begin{equation}\label{eq:ch4-gaugelog}
 \mathsf P_s(\theta)=-\frac{11}{3\pi^2}\log\frac1\theta+O(C_j'),\qquad u_{g,s}=\lim_{\theta\to0}\bigl[\mathsf P_{s+1}(\theta)-\mathsf P_s(L\theta)\bigr].
 \end{equation}
-The coefficient is $\frac{2\pi^2}{(2\pi)^4}\cdot4C_A\bigl(\frac14-\frac4{24}-1\bigr)=-\frac{11}{3\pi^2}$. Now sum over $i\le s<t$. The gauge responses cancel except at the two ends, if the cutoff at level $s$ is $M_{s,t}\theta$. The gluino terms cancel except $\mathsf J_t-\mathsf J_i$. So
+The coefficient is $\frac{2\pi^2}{(2\pi)^4}\cdot4C_{\rm ad}\bigl(\frac14-\frac4{24}-1\bigr)=-\frac{11}{3\pi^2}$. Now sum over $i\le s<t$. The gauge responses cancel except at the two ends, if the cutoff at level $s$ is $M_{s,t}\theta$. The gluino terms cancel except $\mathsf J_t-\mathsf J_i$. So
 \[
 \sum_{s=i}^{t-1}(u_{g,s}+u_{f,s})=\Bigl(-\frac{11}{3\pi^2}+\frac2{3\pi^2}\Bigr)\log M_{i,t}+O(C'_{J_i}+C'_{J_t})+O\Bigl(\sum_sC'_{J_{s+1}}\frac{1+\log n_s}{n_s}\Bigr).
 \]

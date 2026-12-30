@@ -56,7 +56,7 @@ Step 6 is possible because $x_s$ increases by at least $\frac{11\log3}{3\pi^2}$ 
    p_s\le\exp\bigl(C(1+\log\log x_s)^3\bigr),\qquad\text{so}\qquad p_s\,S_s^{C}\,x_s^{-\epsilon}\to0\quad(\epsilon>0).
 \end{equation}
 
-We also need two monotonicity facts. The radius $b_s=\lceil(\log x_s)^2\rceil$ satisfies $b_{s+1}\le2b_s$, and the condition $n_s\ge b_s^2$ is inherited by finer levels because $n_{s+1}=L_{s+1}n_s$.
+We also need two monotonicity facts. The radius $b_s=\lceil(\log x_s)^2\rceil$ satisfies $b_{s+1}\le2b_s$, and the condition $n_s\ge b_s^2$ is inherited by finer levels because $n_{s+1}\ge3n_s$ and, for large $x_s$, $b_{s+1}^2\le3b_s^2$.
 
 \section{The statement}\label{sec:ch7-statement}
 
@@ -80,7 +80,7 @@ The terminal coupling $\beta_0^2$ may depend on the period and on the cutoff ins
 
 \section{The lower bound on the original trajectory}\label{sec:ch7-lower}
 
-In this section the schedule is the original one, and $L=L_1=3^k$. The superscript is omitted. Periods are labelled by $i\ge0$: the side at level $s$ is $n_0(i)L^s$ with $n_0(i)=3^in_0$, where $n_0=32\cdot3^{j_0}$ is comparable with $(\log x)^2$. So $V_0=n_0(i)^4$ depends on $i$. Let $R_x=\frac{x}{8(1+\log x)^{30}}$ and write the terminal displacement as
+In this section the schedule is the original one, and $L=L_1=3^k$. The superscript is omitted. Periods are labelled by $i\ge0$: the side at level $s$ is $n_0(i)L^s$ with $n_0(i)=3^in_0$, where $n_0=32\cdot3^{j_0}$ is the least such number with $n_0\ge b_0^2$. It is comparable with $(\log x)^4$. (The note \note{division_small_dec24} takes $n_0$ comparable with $b_0$, before the condition $n_s\ge b_s^2$ was introduced. The argument is the same with the larger $n_0$.) So $V_0=n_0(i)^4$ depends on $i$. Let $R_x=\frac{x}{8(1+\log x)^{30}}$ and write the terminal displacement as
 $\delta=R_xz$ with $\abs z<1$. By Theorem~\ref{thm:trajectory} the history exists and is holomorphic in $z$. Put
 \begin{equation}\label{eq:ch7-Ddef}
    D_{i,N}(z)=\ee^{-u_0}\cZ ,
@@ -109,7 +109,7 @@ There is $A_0<\infty$ depending on $x$ and the fixed choices such that $D_{i,N}(
 \end{lemma}
 \src{\note{division_small_dec24} \S\S2--3, eq.~(2)--(5); proved here up to the perturbation bound for the projection, which is quoted.}
 \begin{proof}
-By Lemma~\ref{lem:ch7-upper} the integrand over level-$0$ links is nonnegative, so we may restrict it to the set where all $4V_0$ links are within distance $x^{-1}$ of the identity. On this set all tests are passed and there is no exceptional part. Write $n=n_0(i)\le C(\log x)^2$.
+By Lemma~\ref{lem:ch7-upper} the integrand over level-$0$ links is nonnegative, so we may restrict it to the set where all $4V_0$ links are within distance $x^{-1}$ of the identity. On this set all tests are passed and there is no exceptional part. Write $n=n_0(i)\le C(\log x)^4$.
 
 \emph{Reference overlap at flat links.} The square of the singular value of the projection from the filled space to the plus space at momentum $p$ is, by \eqref{eq:ch4-Pv}, $(1+v\cdot v)^{-1}\ge c\abs p^2$. On the antiperiodic mesh $\abs p\ge2\pi/n$. So the smallest singular value is at least $c'/n$. There are $6V_0$ singular values. The graph $X$ of the filled space over
 the plus space has norm at most $C/\abs p$ at momentum $p$. For a unit vector $\mathbf e$ at one site
@@ -118,13 +118,13 @@ the plus space has norm at most $C/\abs p$ at momentum $p$. For a unit vector $\
 \end{equation}
 because a dyadic shell of radius $r$ contains at most $C(nr)^4$ momenta and contributes $Cr^2$. This is where the dimension $4$ enters: the pole of $X$ is square summable.
 
-\emph{Perturbation.} For links within $x^{-1}$ of the identity the reference projection moves by at most $C_L/x$ in norm. As $n\le C(\log x)^2$, this is much smaller than $c'/n$. So the singular values stay above $c'/(2n)$ and the overlap is at least $(c'/(2n))^{6V_0}$, with positive phase. The graph changes by at most $C_Ln^2/x$.
+\emph{Perturbation.} For links within $x^{-1}$ of the identity the reference projection moves by at most $C_L/x$ in norm. As $n\le C(\log x)^4$, this is much smaller than $c'/n$. So the singular values stay above $c'/(2n)$ and the overlap is at least $(c'/(2n))^{6V_0}$, with positive phase. The graph changes by at most $C_Ln^2/x$.
 
 \emph{Interaction.} Conjugate the exponential of the regular part with the exterior exponential of the graph. A slot becomes a sum of slots with norm bounded by \eqref{eq:ch7-col}, independently of $L$ and $N$; the weight $h$ was chosen above this constant. Therefore the ratio of the full pairing to the reference overlap differs from $1$ by at most
 \begin{equation}\label{eq:ch7-rel}
    \exp\Bigl\{V_0\Bigl(\frac{w_0}{1000}+\frac{C_{L,h}}x\Bigr)\Bigr\}-1\le\frac12 .
 \end{equation}
-The last step holds for large $x$, since $V_0\le C(\log x)^8$ while $w_0\le S_0/x$.
+The last step holds for large $x$, since $V_0\le C(\log x)^{16}$ while $w_0\le S_0/x$.
 
 \emph{Collecting.} The gauge weight on this set is at least $\ee^{-MV_0}$ after enlarging $M$, and the Haar measure of a ball of radius $x^{-1}$ in $\SU(2)$ is at least $c_1x^{-3}$. So
 \[
