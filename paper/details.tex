@@ -204,6 +204,15 @@ plaquette matrix (with the sign set by the order of subtraction). This has
 one additional derivative in the covariant jet projection. The reflection signs consequently
 apply to the local operators of the signed-coordinate-equivariant rooted extraction. (The exact finite reflection and source identity are in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d96f08a2075db0a83eaa74177f7f10fee358ac15/n1/research/native_referee_source_packet109_20261230}{finite-source supplement}.)
 
+For an axis permutation $p$ write $r_p(x)_j=x_{p^{-1}j}$ and $U'(x,i)=U(r_p(x),p(i))$. It transports the antiperiodic cut and fixes the constant cut $N/2$; on the doubled lattice $r_p(2x+1)=2r_p(x)+1$, so the two-hop gluino links intertwine exactly. Ordered plaquettes are permuted, and interchanging their two axes takes the inverse at the same base. The product of both face orientations is the square of the Wilson--cutoff weight. Its invariance by reindexing and the nonnegativity of the weight prove invariance of the weight itself even where it vanishes; positive stored links are permuted in product Haar.
+For the transposition $(i,j)$ the spin matrix $S_{ij}=\mathrm{i}\gamma_5(\gamma_i-\gamma_j)/\sqrt2$ is a unitary involution with $S_{ij}^{T}CS_{ij}=C$, exchanges the two gamma matrices, and changes the sign of $\gamma_5$. Thus the site and spin conjugation intertwines the Wilson operator, changes the sign of the Hermitian Wilson operator, and intertwines the overlap operator (the two sign changes cancel). Charge congruence and the nonzero fixed reference Pfaffian give determinant one on the full source frame, so the actual undivided exterior integral, also with the original negative contact fibre, is covariant on the same Haar law.
+In particular the composition of the preceding cut-preserving reflection in $\sigma$ and the transposition of $\rho,\sigma$ gives the affine quarter turn $x_\rho\mapsto2c+1-x_\sigma$, $x_\sigma\mapsto x_\rho$ at cut $c=N/2$. The chosen inverse source spin lift is exactly
+\[
+ (\mathrm{i}\gamma_5\gamma_\sigma)S_{\sigma\rho}
+   =\frac{1-\gamma_\sigma\gamma_\rho}{\sqrt2},
+\]
+not its negative. On the fine lattice the corresponding normal coordinate is $4c+4-y_\sigma$. The reversed normal plaquette is therefore the actual backward transported face at the permuted odd root from the preceding reflection identity, not the forward face there. These are exact finite linear signed-coordinate identities; passing to a rotation action on the limiting fields still requires the common marked-stencil comparison.
+
 Finally, the relevant local projection can be identified before continuum rotation invariance. In covariant jets the weights of $F,D,\lambda$ are $2,1,3/2$. Color invariance and parity leave only constants, $F^2$, $\lambda^2$ and $\lambda D\lambda$ at weight at most four, modulo total covariant differences. For an even signed axis flip, a pair of two-form components transforms by the character of its symmetric-difference subset; only the empty and full subsets have the trivial character for all such flips. Oriented permutations give the scalar and epsilon contractions. The same argument using the sixteen Clifford monomials and zero or one derivative leaves scalar/pseudoscalar and vector/axial spin covariants. An orientation reversal removes the epsilon and axial terms. Both mass covariants are odd under the centered quarter rotation of Step~11, while the vector kinetic term is neutral. The constant is divided out, the gauge action changes the coupling, and the gluino kinetic term changes its normalization.
 
 \step{12} \emph{Coupling flow (reduction).} Use the inverse Wilson coefficient $\beta=4/g^2$. Fix the large blocking ratio $b$ and the pure-gauge reference schedule $x_s=x+\frac{11}{3\pi^2}s\log b$, with $\widehat g_s=x_s^{-1/2}$. Write $m_{j,N}$ for the actual stationary gauge-plus-matter increment at level $j$ of a finite history of depth $N$, counted from the terminal physical scale. The fixed-ratio endpoint integrals give the respective increments $-\frac{11}{3\pi^2}\log b$ and $+\frac{2}{3\pi^2}\log b$ in $\beta$. These are the coefficients $22/3$ and $-4/3$ in the usual $1/g^2$ normalization.
@@ -259,6 +268,73 @@ For $|\delta|\le \rho_0/8$ set $\Phi_s(\mathcal B)=c_s+\delta+\sum_{j<s}D_j(\mat
  \le\frac{d_j}{\rho_{j+1}}\|\mathcal B-\mathcal B'\|_\infty.
 \]
 Consequently $\Phi$ contracts by $1/400$. Its unique fixed point is real for real $\delta$, by conjugation, and positive because $\rho_s<c_s$. Subtracting adjacent fixed-point equations gives $R_j(\mathcal B)=\beta_j$ exactly. Taking $x$ equal to the prescribed terminal inverse coupling and $\delta=0$ produces one consecutive physical integration at each admissible depth. The complete returned arrays of Steps~08--10 must satisfy their uniform estimates on the same prepared trial law. (See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-all-array-mixed-integration-direct-hypothesis-crosswalk.md}{mixed return} and the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230}{native shooting and mesh calculations}.)
+
+\paragraph{A common marked source and its scalar.}
+Keep the fitted massless couplings, wave adjustments and
+complete reference changes. For the two signed homogeneous
+mass pairs use the two actual microscopic coefficients
+\(a_N z_\pm\), with their original order and sign.
+Independent square-zero names, followed by the usual
+factorial read, give the absolute two-variable coefficient
+norm. The marks never change the unmarked fit. In particular
+the extraction of a marked short scalar records its constant
+in the scalar and retains the negative indicator correction
+on its actual flag.
+
+Put
+\[
+ P_s=\exp((1+\log\log x_s)^4),\qquad
+ \alpha_s=c\,a_s/x_s,\qquad |z_+|+|z_-|\le c/\beta_N .
+\]
+For a fixed finite demand choose the ratios before the
+entrance thresholds. The latter give
+\(p_s\le P_s\), \(P_{s+1}^7/P_s^7\le2\);
+also \(\alpha_{s+1}\le\alpha_s/L_{s+1}\).
+The actual signed linear pair product, after converting
+the letter weights once, has size \(C\beta_N/\beta_s\);
+hence the degree-one anchored size is at most \(P_s\alpha_s\).
+This is not the product of rough local transfer constants.
+
+For higher degrees use the complete marked coefficient
+expansion on the actual joint selected marginal.
+Its single-occurrence bound, including the child sum,
+is \(C_j L_{s+1}\); its \(k\)-occurrence bound is
+\(p_s^{k-1}\prod_i d_i\). Both count the same actual
+ordered entries and compulsory owners. The pre-ratio
+requirements make \(C_j/L_{s+1}\) small.
+Writing \(G_{k,s}\) for the carried coefficient
+size and \(B_{k,s}\) for the emitted scalar size,
+backward induction gives
+\[
+ G_{2,s}+B_{2,s}\le P_s^3\alpha_s^2,\quad
+ G_{3,s}+B_{3,s}\le P_s^5\alpha_s^3,\quad
+ G_{\ge4,s}+B_{\ge4,s}\le P_s^7\alpha_s^4 .
+\]
+Indeed the new degree-two and degree-three terms are
+respectively quadratic and binary-plus-ternary.
+For degrees at least four, use a distinguished high-degree
+occurrence in its convergent geometric sum; the remaining
+terms have sizes \(H_1G_3,G_2^2,H_1^2G_2,H_1^4\).
+Their respective ratio prices give the displayed powers of
+\(P_s\). The scalar is not reinserted. Odd scalar degrees
+are absent by charge.
+
+At a fixed physical period \(d\), the same actual emitted
+scalar \(b_N\) therefore satisfies
+\[
+ \|b_{N,\ge4}\|_r
+ \le c^4d^4\sum_{s\ge s_0}P_s^7/x_s^4<\infty ,
+\]
+uniformly in the finer cutoff. Its three quadratic
+coefficients are extracted, not estimated by this argument.
+The proof uses the complete physical per-step marked
+bounds and the actual fixed retained terminal read and
+positive massless compensated vacuum. With those bounds,
+the same scalar compensates every retained source;
+shrinking \(c\) at that period gives an analytic residual
+near one for the empty source. No division at a complex
+vacuum zero is used, and no independent massive fit or
+uniform lower bound in arbitrary periods is implied.
 
 \step{14} \emph{Cutoff limit (reduction).} In the fixed-order flow, divide the undivided partition function by the product of the scalar factors extracted at all block steps. On one common subsequence of cutoff depths these compensated functions converge, for every admissible fixed period, locally uniformly in the complexified prescribed inverse-coupling coordinate, to a holomorphic function $\Delta$ depending on the period. The complex vacuum upper bound and Cauchy's estimate give the common normal-family subsequence. (The actual prepared scalar and mesh calculus is recorded in \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230}{the associated source supplement}.)
 
@@ -361,6 +437,24 @@ The physical fine-force derivative replaces just one incident factor by
 It is inserted before conditional integration. Differentiating the whole assigned collar, not fractional powers, retains the existing flag's exponential reserve. On a regular read the local center contraction bounds the normalized classical force uniformly in the rooted marked norm: the fine curvature is \(O(t)+O(g|z|)\) on the fixed fluctuation stencil, and normalized derivatives use the weighted center derivative sums. The unscaled loop and measure terms cost \(O(g^2P_j/t)\to0\).
 
 The original generator is \(T_a=-i\sigma_a/2\); the paper uses \(i\sigma_a=-2T_a\). The original curvature coefficient is minus twice the Pauli component, while the affine reading of the fine clover is one quarter of the coarse curvature. In the synchronized spin/source convention the two paper equation rows, divided by \(\beta/4\), thus have tree factors \(-1/4,-2\) relative to the original ones. Rescaling gives the reading vectors \((0,0;1,0,1)\), \((0,0;0,0,1)\); their last coordinate gives the nondegenerate pivot. For the current basis use \(T-S=4F_{\mu\nu}\gamma_\nu\lambda\). The remaining transport is the original five-reading inverse recurrence and opposite-charge zero-reading estimate, with the actual altered complete marked return, selected normalization and all required fixed-order demands. For the opposite-charge raw clover mark, \(c_N=a_N^4h_Nt_Nt_N^{\mathrm{cur}}=O(M^{-1/2+2\delta})\), \(M=a_0/a_N\), by the finite normalizer. A fixed nonzero reflected Short test on this law therefore gives the raw lower bound \(c_d M^{1-4\delta}\), without a different regulator. (The actual two-link variation, centered contact and marked force are recorded in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bda7ea8b776786ac8ea654d938eb7bdda11b9c3a/n1/research/native_referee_source_packet111_20261230}{source supplement}.)
+
+\paragraph{Reading transport.}
+In the charge \(-1\) channel use the two profile-derivative and three dimension-\(9/2\) readings of the original current calculation. On the complete marked return of the chosen altered soft hierarchy, the reading matrix is
+\(
+\mathcal M_s=L_{s+1}^{-1/2}(H_s I+O(C_j/L_{s+1}))
+\),
+\(H_s\in[1/2,2]\), and the zero-reading row contracts by \(C_jL_{s+1}^{-3/2}\), including the sum over children. If \(c_N(E)\) is an equation's bare reading and \(z_s\) the reading leaked from its transported zero-reading remainder, set
+\[
+ w(E)=c_N(E)+\sum_{s<N}(\mathcal M_s\cdots\mathcal M_{N-1})^{-1}z_s .
+\]
+The fixed pre-ratio constants give summands at most \(C_{J_N}\prod_{i>s}(4C_{J_i}/L_i)\); the prescribed ratios make their sum \(O(L_N^{-9/10})\). Cancel the last of the three readings by one linear combination of the equations. The tree pivot leaves a nonzero classical current coefficient; the four remaining readings are total derivatives of the two currents. All coefficients are independent of the external probes.
+
+For charge \(+1\) the only lower reading is the actual \(\mathcal R_N\) clover column. The charge-\(+1\) zero-reading estimates give \(y_N\mathcal R_N+G'_N\) for the same equation combination, with the true same-law separated bound \(|\omega(G'_N\mathcal R'_N)|\le C_{d,\epsilon}M^{-1+2\epsilon}\). The centered equation deletion is exponentially small, and the preceding lower bound gives \(|y_N|\le C_{d,\epsilon}M^{-2+4\delta+2\epsilon}\). After current normalization the marked remainder at level \(s\) is at most
+\[
+ C_\epsilon M_{0,s}^{1/2+\epsilon} M_{s,N}^{-1+2\epsilon},
+ \qquad M_{i,s}=a_i/a_s.
+\]
+Every term of the fixed-word marked recursion has exactly one factor carrying this remainder; at separation the complete cover and scalar estimates on the same hierarchy give an error \(O(M_{0,N}^{-1/20})\). This transports the full separated breaking estimate provided the actual altered marked return supplies the stated low- and zero-reading multipliers and the separated upper estimates. The cutoff and period limits are those of Step~14; coincidence terms are treated in Step~27.
 
 \step{28} \emph{Supercharges (reduction).} The spatial integrals of $S^0_\alpha$ converge in matrix elements on the Schwartz word domain to the charges of Step~19. For a fixed smooth compact time profile and a cutoff $b(\mathbf x/(R+1))$, equal to one near zero in the rescaled coordinates, denote the current integral by $Q_R$. The two factors are smooth because their product is Schwartz and each is nonzero at some point. The real spatial cutoff may have either sign: the spectral Fourier formula only requires compact smoothness, and the local commutator requires its plateau near zero. Its graph-bound seminorm grows at most polynomially in $R$. The exact local commutator on compact fields follows from conservation and spacelike locality: once the outer shell is outside the localization region, $[Q_R,A\}=[Q,A\}$, with the actual charge normalization.
 
