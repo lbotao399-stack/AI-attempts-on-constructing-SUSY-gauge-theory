@@ -279,7 +279,12 @@ The middle line follows by expanding the product in its indicated
 order. At $u=0$ the defect is exactly $\gamma_5/2$. At finite $u$
 one cannot use the Step 11 symmetry of $D$ for this auxiliary operator.
 
-The scalar removed in the last paragraph is
+With the [mass insertion](auxiliary.md#every-coefficient-at-finite-time)
+the vacuum can be computed two ways, by positive principal minors
+at positive evolution time and by the Pfaffian of $C[m+(1-m)D_u]$.
+Here $m$ denotes the real comparison mass, as in Step 5.
+
+The scalar removed in the finite-time identity is
 
 $$
 \det(1+e^{2uH_W})^{1/2}

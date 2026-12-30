@@ -40,6 +40,13 @@ the kernel checks the radical bounds and the signed finite sum at
 period four. The identification with the Pfaffian and the integration
 over the intervening links are separate calculations.
 
+The [auxiliary vacuum](auxiliary.md) is strictly positive for every
+real mass at positive time. The [exact tests](check_auxiliary.py)
+compare the pair coefficients,
+the determinant after the ordered integral and sample momenta at
+periods two, four and six. The proof for all even periods uses the
+entire spatial spectrum.
+
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
 members of a mutual inductive definition and rejects unsafe or partial

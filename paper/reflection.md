@@ -224,6 +224,11 @@ commutes with the limit. Opposite parities give zero in the original
 integral. The resulting form is nonnegative for every finite sum of
 positive-half words.
 
+For $u>0$ the [vacuum is strictly positive](auxiliary.md) after
+gauge integration, at **every real** $m$. Thus the same conclusion
+holds after dividing by $\widetilde N(1)$. At $u=0$ the value
+$m=-1$ must be excluded.
+
 The [pure gauge link-plane proof](cutoff.md#the-two-reflection-planes)
 uses positive type. The present planes pass through **gauge sites**.
 Their common plaquettes have nonnegative weight and require no
@@ -297,8 +302,8 @@ must [integrate the intervening links](reflection-test.md#integrating-the-two-ga
 ## Inputs still needed in Step 5
 
 * Control the gauge-dependent scalar in the fit and bound the relevant
-  mass perturbation of the auxiliary flow. The preceding identity holds
-  for every real comparison coefficient and does not select it.
+  mass perturbation of the auxiliary flow. Positivity holds for
+  every real comparison mass and does not select it.
 * Compare the two **normalized** integrals with insertions, using the
   [two separate vacuum constants](reviews/afae13933-steps05-30.md).
 * Reflect the actual plaquette used by

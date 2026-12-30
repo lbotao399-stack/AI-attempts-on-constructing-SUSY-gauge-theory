@@ -12,7 +12,7 @@ matters even for the vacuum.
 |---|---|---|
 | [Color](#color-and-pairing) | The center forbids a gauge-invariant mass. | Gauge invariance permits it. [The chiral rotation](sources.md#axial-rotation) acts on the weight. |
 | [Occupied line](#three-different-nonvanishing-statements) | A continuous unit vector on the moving line. | The [reference overlap](flat-modes.md) can vanish. |
-| [Positive form](#the-integral-before-division) | Positivity before division, and strict positivity of the vacuum at selected parameters. | [A positive auxiliary form](reflection.md) and [a negative physical test](reflection-test.md) at finite cutoff. |
+| [Positive form](#the-integral-before-division) | Positivity before division, and strict positivity of the vacuum at selected parameters. | [Positive auxiliary form](reflection.md) with [strictly positive vacuum](auxiliary.md) for every real mass at positive time. [Negative physical test](reflection-test.md) at finite cutoff. |
 | [Changing the measure](#the-estimate-needed-after-division) | The argument in §125.2 requires estimates on **two** histories. | The two interacting estimates remain open. |
 
 ## Color and pairing
@@ -340,8 +340,8 @@ If the physical entries converge on this sequence, the limiting
 matrix is positive semidefinite as in (125.11). This deduction
 does not extend the odd bare inequality to an odd limiting field.
 
-For the adjoint integral the [finite Gram argument](reflection.md)
-and [separate vacuum constants](reviews/afae13933-steps05-30.md)
+For the adjoint integral the [finite Gram argument](reflection.md),
+[finite-time vacuum sign](auxiliary.md) and [separate vacuum constants](reviews/afae13933-steps05-30.md)
 still leave the physical histories, the mass fit and the estimates
 on the actual renormalized insertions to prove.
 

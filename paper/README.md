@@ -23,8 +23,10 @@ same two-link hops and positive Berezin exponent as the article.
 1. [Choose a cutoff](cutoff.md). Its positive type proves the pure-gauge
    part of reflection positivity. The overlap operator couples arbitrarily
    separated times. [An auxiliary integral](reflection.md) has a local
-   generator, but [passing to the filled state](fock.md) also changes the
-   gauge weight. A [negative reflected norm](reflection-test.md)
+   generator. Its [vacuum is strictly positive](auxiliary.md) at
+   every positive evolution time for every real comparison mass.
+   [Passing to the filled state](fock.md) changes the gauge weight.
+   A [negative reflected norm](reflection-test.md)
    rules out exact positivity on all gauge-invariant link polynomials
    at each fixed even period $N\ge4$ and sufficiently large $\beta$.
    Step 5 instead fixes physical fields as the cutoff is removed.
@@ -184,6 +186,7 @@ python3 -I -B paper/check_conditional.py  # cell gauge, derivatives and constant
 python3 -I -B paper/check_large.py   # tree variables, free phases and interpolation
 python3 -I -B paper/check_fock.py    # projection and finite-time coefficients
 python3 -I -B paper/check_reflection.py  # crossing channels and scalar obstruction
+python3 -I -B paper/check_auxiliary.py  # pair coefficients, mixed determinant and entry rank
 python3 -I -B paper/check_holonomy.py  # exact negative direction at period four
 python3 -I -B paper/check_screening.py  # spin trace and longitudinal cancellation
 python3 -I -B paper/check_transfer.py  # finite November identities
