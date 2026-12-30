@@ -1,0 +1,1 @@
+PASS exact standard scheme projected q-barJ-barJ trace: all 64 entries, nonzero 16 epsilon_plus coefficient -1/2; raw (0,1) component +1/2

@@ -1,0 +1,15 @@
+'OriginalActualMetricContourJets432.aggregate_absPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.negativePathBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.invJet1_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.invJet2_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.actualInverse_first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.actualInverse_second_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.invJet1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.invJetOrdered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.invJet2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMetricContourJets432.actualEntireInverseJet1_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualMetricContourJets432.actualEntireInverseJet2_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

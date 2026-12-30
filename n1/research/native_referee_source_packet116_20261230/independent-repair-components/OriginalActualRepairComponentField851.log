@@ -1,0 +1,7 @@
+'XuGap.ActualRepairMarkComponents851.faceMarksSameOwner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.componentFieldAtSeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.selectedFaceSameRecord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.actualUnmarkedFaceWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.actualComponentRepairCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

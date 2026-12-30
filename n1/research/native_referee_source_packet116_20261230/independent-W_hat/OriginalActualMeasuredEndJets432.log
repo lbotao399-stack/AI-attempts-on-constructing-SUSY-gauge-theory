@@ -1,0 +1,6 @@
+'OriginalActualMeasuredEndJets432.scaledBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMeasuredEndJets432.tripleBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMeasuredEndJets432.actualMeasuredZero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMeasuredEndJets432.actualMeasuredOne_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMeasuredEndJets432.actualMeasuredTwo_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualMeasuredEndJets432.measuredOne_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

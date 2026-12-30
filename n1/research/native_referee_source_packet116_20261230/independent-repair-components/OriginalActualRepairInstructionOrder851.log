@@ -1,0 +1,5 @@
+'XuGap.ActualRepairInstructionOrbit851.linOrbitRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.doublePermutationPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualSignedPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]

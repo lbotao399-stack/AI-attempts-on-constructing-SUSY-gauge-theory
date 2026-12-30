@@ -1,0 +1,12 @@
+# Actual generated W_hat local source native receiver index
+
+Mathematical theorem `U08-actual-generated-nonlinear-W_hat-local-vertex-complete-marked-Ends-curvature-jet-and-root-price-dec30.md` final20:03:26, B1/U13 narrow ACCEPT (factor λ and entire common exp(Dout), cover guard separate from numerical path length). Generated literal original 2/4-slot W_hat from ScheduleTangent(4), actual stationary graph, true positive metric floor and local contour/End products; exact one-cross connected Wick and root bound through actual finite first/second curvature jets. No local arbitrary W_hat/mark derivative assumption. Original global selected integration/vacuum native theorem remains.
+
+All exact Lean4.32 warningAsError actual EXIT0 source and captured stdout, no duplicate prior declarations:
+- `strict/OriginalActualConnectedWick432.lean` SHA15fa7bcd1019e534a5d69faa18ee11d355852feacccd005b2828f2105dadbc4b (PASS9,20:04:54), receipt `STRICT_LEAN432_ACTUAL_CONNECTED_WICK_RECEIPT_DEC30.md`. Original exact signed no-cross subtraction and degree counts.
+- `strict/OriginalActualConnectedRoot432.lean` SHAa76a278c73a5977b04671d68bb8dcb30bf5f441fbdd87b79b7b95cb95a318ca9 (PASS6,20:07:10), receipt `STRICT_LEAN432_ACTUAL_CONNECTED_ROOT_RECEIPT_DEC30.md`. True physical tagged Slot rooted path Fubini and actual W2/W4 strike price.
+- `strict/OriginalActualMetricContourJets432.lean` SHA43f9d0535c45f8810c8ef222d05837e5acf3546a2fdddb2a01421e085f428bf8 (PASS11,20:09:13), receipt `STRICT_LEAN432_ACTUAL_METRIC_CONTOUR_JETS_RECEIPT_DEC30.md`. Actual aggregated curvature input path inverse signed equations, complete row/column prices.
+- `strict/OriginalActualMeasuredEndJets432.lean` SHA488fa6117bfa53d2ded57ae364f58d8939f2b11134f417f61eff87c0a383bba3 (PASS6,20:11:01), receipt `STRICT_LEAN432_ACTUAL_MEASURED_END_JETS_RECEIPT_DEC30.md`. Complete actual ordered k A E B first/second jet product bounds, fine/coarse physical Slots.
+- `strict/OriginalActualMeasuredEndOrderedPairs432.lean` SHAab5a03dd746cd66015961044b1b36d91a28a8dbc45c59bfa3d9624934848145e (PASS6,20:12:25), receipt `STRICT_LEAN432_ACTUAL_MEASURED_END_ORDERED_PAIRS_RECEIPT_DEC30.md`. Exact occurrence relabel equivalence preserving independent derivative pair and physical intermediate coordinate; actual swapped input order before aggregate.
+
+Total 38 new strict reports. All original source names, analytic data and scope as in mathematical note. No full native U08 or score claim.

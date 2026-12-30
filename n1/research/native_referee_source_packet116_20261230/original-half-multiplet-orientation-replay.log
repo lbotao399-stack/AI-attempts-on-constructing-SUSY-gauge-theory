@@ -1,0 +1,2 @@
+'OriginalQuarter.half_orientation_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.half_orientation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

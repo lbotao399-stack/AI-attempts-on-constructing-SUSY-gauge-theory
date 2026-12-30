@@ -1,0 +1,9 @@
+'XuGap.OriginalActualHeldMixedBellBudget432.move_to_front' does not depend on any axioms
+'XuGap.OriginalActualHeldMixedBellBudget432.strike_preserves' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualHeldMixedBellBudget432.partition_preserves' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualHeldMixedBellBudget432.blocks_le_marks' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualHeldMixedBellBudget432.blockTerm_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBellBudget432.blockSum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBellBudget432.actual_mixed_score_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
