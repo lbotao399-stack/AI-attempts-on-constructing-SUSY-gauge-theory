@@ -1,0 +1,4 @@
+'XuGap.ActualOwnerFineAbsorption851.directSeedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerFineAbsorption851.directSeedSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerFineAbsorption851.absorbActualOwnerFine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerFineAbsorption851.carryAbsorptionPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

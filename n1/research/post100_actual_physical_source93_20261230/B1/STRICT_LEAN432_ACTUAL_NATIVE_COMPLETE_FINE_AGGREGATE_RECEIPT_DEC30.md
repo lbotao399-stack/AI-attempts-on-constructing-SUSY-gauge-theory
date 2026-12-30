@@ -1,0 +1,8 @@
+Strict actual complete native fine-row reserve aggregate verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean4.32.0 commit8c9756b28d64dab099da31a4c09229a9e6a2ef35; pinned Mathlib81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualCompleteFineReserve851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v25.log" 2>&1.
+Observed EXIT=0 session80886, four standard axiom reports [propext, Classical.choice, Quot.sound]. Explicit omit unused section instances, no linter disabled.
+Source SHA256 ada6bd4a576f4bed0696c8e0da327918bfa197c274fc745b80a2ccd2e8e2e8da
+Log SHA256 29540fd5298a782f3cabda11664cf7b62d88b428dd1aaa18da13577a19dfbbaf
+Object SHA256 08e4755c97711f1008ab904a3e598379ae627b613d5a89927558b56ea5e390ab
+Actual physical mask false iff literal failed selector set; exact omitted sum equals actual set-filtered transport loss. On complete native fine list, combine actual directSeed and transport row/col with actual stored face geometry native count, obtaining direct reserve sum minus 3Vcap Cpath (256²(max(1,rsel))⁴+1) times true strong chord sum ≤ actual fine energy sum. The final theorem removes independent witness count assumption by native physical Input's injective face roster and exact native anchor distance. Complete GLOBAL fine roster, not yet local H2 owner restriction or complete six-row energy. Actual amplitude/row bounds must be supplied and local same-owner support established separately. No score.
