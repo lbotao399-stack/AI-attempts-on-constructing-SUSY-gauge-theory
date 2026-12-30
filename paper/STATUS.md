@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**36.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**39.37 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -22,8 +22,8 @@
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 3.00 | 18 of 30 |
-| R2 | Target statement accepted by two other families | 3 | 0.00 |  |
+| R1 | Steps accepted by another model family | 5 | 4.50 | 27 of 30 |
+| R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 0.00 |  |
 
 | Step | | In Lean | Reviewed |
@@ -36,25 +36,25 @@
 | 06 | Block transformation | yes | yes |
 | 07 | Fluctuation integral | no | yes |
 | 08 | Small fields | no | yes |
-| 09 | Large fields | no | no |
+| 09 | Large fields | no | yes |
 | 10 | One complete step | no | yes |
 | 11 | The gluino mass stays zero | yes | yes |
 | 12 | Coupling flow | no | yes |
 | 13 | All scales | no | yes |
-| 14 | Cutoff limit | no | no |
-| 15 | Infinite volume | no | no |
+| 14 | Cutoff limit | no | yes |
+| 15 | Infinite volume | no | yes |
 | 16 | Regularity | no | yes |
-| 17 | Euclidean invariance | no | no |
+| 17 | Euclidean invariance | no | yes |
 | 18 | Reflection positivity | no | yes |
-| 19 | Reconstruction | no | no |
-| 20 | Local fields | no | no |
+| 19 | Reconstruction | no | yes |
+| 20 | Local fields | no | yes |
 | 21 | Vacuum sectors | no | yes |
 | 22 | Interaction | no | no |
 | 23 | Stress tensor | no | yes |
 | 24 | Lattice identity | yes | yes |
-| 25 | The breaking vanishes | no | no |
+| 25 | The breaking vanishes | no | yes |
 | 26 | Supercurrent | no | yes |
-| 27 | Contact terms | no | no |
-| 28 | Supercharges | no | no |
+| 27 | Contact terms | no | yes |
+| 28 | Supercharges | no | yes |
 | 29 | Action on fields | no | yes |
 | 30 | Algebra and vacuum | no | no |
