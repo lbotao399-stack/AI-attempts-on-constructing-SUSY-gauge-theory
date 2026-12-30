@@ -1,0 +1,2 @@
+'XuGap.ActualTypedSeedBall851.actualSeedBoundNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualHitSeedCount' depends on axioms: [propext, Classical.choice, Quot.sound]

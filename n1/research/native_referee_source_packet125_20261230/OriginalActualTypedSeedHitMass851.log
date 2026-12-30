@@ -1,0 +1,2 @@
+'XuGap.ActualTypedSeedBall851.actualHitFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualRootedSeedMass' depends on axioms: [propext, Classical.choice, Quot.sound]

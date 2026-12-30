@@ -1,0 +1,7 @@
+PASS exact real-space/Fourier constrained stationary field, ordered tile flux and differentiated covariance Ward
+external actual tile first jets: [Fraction(463, 1344), Fraction(463, 1344), Fraction(209, 1344), Fraction(209, 1344)]
+C: [[Fraction(4231, 10752), Fraction(-555, 3584), Fraction(-555, 3584), Fraction(-901, 10752)], [Fraction(-555, 3584), Fraction(4231, 10752), Fraction(-901, 10752), Fraction(-555, 3584)], [Fraction(-555, 3584), Fraction(-901, 10752), Fraction(4231, 10752), Fraction(-555, 3584)], [Fraction(-901, 10752), Fraction(-555, 3584), Fraction(-555, 3584), Fraction(4231, 10752)]]
+kappa: [[Fraction(0, 1), Fraction(2215542211, 15173222400), Fraction(902328131, 5057740800), Fraction(349323299, 3793305600)], [Fraction(-2215542211, 15173222400), Fraction(0, 1), Fraction(370252201, 3793305600), Fraction(184110223, 1685913600)], [Fraction(-902328131, 5057740800), Fraction(-370252201, 3793305600), Fraction(0, 1), Fraction(1489312597, 15173222400)], [Fraction(-349323299, 3793305600), Fraction(-184110223, 1685913600), Fraction(-1489312597, 15173222400), Fraction(0, 1)]]
+intrinsic cubic: -14495/21504 -0.6740606398809523
+quadratic nonflat covariance: 1368391651/948326400 1.4429542940067892
+complete regular PURE GUAGE defect coefficient: 729162151/948326400 0.7688936541258369

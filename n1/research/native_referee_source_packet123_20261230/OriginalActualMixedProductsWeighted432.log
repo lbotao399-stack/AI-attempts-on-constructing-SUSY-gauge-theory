@@ -1,0 +1,6 @@
+'XuGap.OriginalActualMixedProductsWeighted432.actual_mixed_matrix_product_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedProductsWeighted432.actual_mixed_vector_product_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

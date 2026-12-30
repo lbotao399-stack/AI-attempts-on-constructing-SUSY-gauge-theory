@@ -1,0 +1,7 @@
+'XuGap.OriginalActualMixedHeldRatio432.ratioJet_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedHeldRatio432.actual_ratioJet_nonempty_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedHeldRatio432.actual_ratioJet_empty_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

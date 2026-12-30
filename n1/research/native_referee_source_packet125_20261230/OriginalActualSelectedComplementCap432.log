@@ -1,0 +1,12 @@
+'OriginalActualPairedGram432.actualLabelEmbedding_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualLabelSumIsWeightedGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualSelectedPhysicalGram_interpol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualSelectedPhysicalGram_sqrt_interpol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalGroupedSelectedComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualU08RosterHeightCap432.actualPickedSelectedComplement' depends on axioms: [propext, Classical.choice, Quot.sound]

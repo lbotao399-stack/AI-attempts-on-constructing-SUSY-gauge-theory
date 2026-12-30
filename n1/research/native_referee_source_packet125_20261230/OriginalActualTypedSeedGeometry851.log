@@ -1,0 +1,5 @@
+'XuGap.ActualTypedSeedBall851.parentAdvanceNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.coarseAdvanceNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualPossibleIncidentNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualSeedHaloAnchorNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualSeedOverlapNeighborNear' depends on axioms: [propext, Classical.choice, Quot.sound]
