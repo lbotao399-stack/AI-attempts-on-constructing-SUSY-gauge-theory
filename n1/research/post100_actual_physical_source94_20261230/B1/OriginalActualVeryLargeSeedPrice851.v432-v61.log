@@ -1,0 +1,3 @@
+'XuGap.ActualVeryLargeSeedPrice851.veryFineCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualVeryLargeSeedPrice851.veryNoiseCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualVeryLargeSeedPrice851.noiseLinearToSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
