@@ -1,0 +1,40 @@
+\paragraph{Weak limits with a fixed time profile.}
+Write $Q_R=J^0(\eta\otimes b_R)$, where $\int\eta=1$, $\eta$ and $b$ are smooth and compactly supported, $b=1$ near the origin, and $b_R(\mathbf x)=b(\mathbf x/(R+1))$. Work in any of the selected sectors of the original construction, with the current and the charges normalized in the same field coordinates. For every two finite products $A,B$ of fields smeared with Schwartz functions,
+\[
+  \lim_{R\to\infty}\langle B\Omega,Q_R A\Omega\rangle
+    =\langle B\Omega, Q A\Omega\rangle.
+\]
+Here $QA\Omega$ is the graded variation of the word, since $Q\Omega=0$.
+
+\emph{Proof.} First suppose that $C$ is an odd compactly supported polynomial of the fields, with all supports inside $|t|+|\mathbf x|<\rho$. Denote by $\mu_C$ the spatial momentum spectral measure of $C\Omega$. With spatial translations $U(\mathbf x)=\exp(-i\mathbf x\cdot\mathbf P)$, the vacuum expectation of the anticommutator is
+\begin{align*}
+ f_C(\mathbf x)
+ &=\langle\Omega,\{C^*,\tau_{\mathbf x}(C)\}\Omega\rangle\\
+ &=\langle C\Omega,U(\mathbf x)C\Omega\rangle
+   +\langle C^*\Omega,U(-\mathbf x)C^*\Omega\rangle.
+\end{align*}
+Both terms are Fourier transforms of positive finite measures, the second with reversed momentum. Graded locality makes $f_C$ vanish for $|\mathbf x|>4\rho$, and its absolute value is bounded by $\|C\Omega\|^2+\|C^*\Omega\|^2$. Fourier inversion and positivity therefore give
+\[
+  d\mu_C(\mathbf p)\le L_C\,d^3\mathbf p,
+  \qquad L_C\le c\rho^3(\|C\Omega\|^2+\|C^*\Omega\|^2).
+\]
+The time-smeared current spectral measure, obtained from the conserved vector--spinor two-point function, satisfies for every spatial Schwartz function $g$
+\[
+ d\mu_{J^0(\eta\otimes g)\Omega}(\mathbf p)
+  \le C_\eta |\widehat g(\mathbf p)|^2|\mathbf p|^2\,d^3\mathbf p.
+\]
+Indeed, its coefficient is bounded by $\sup_{\mathbf p}\int|\widehat\eta(\sqrt{m^2+|\mathbf p|^2})|^2\,d\nu(m)$, finite by the polynomial bound on the positive mass measure $\nu$. The atom at zero mass obeys the same formula. Fix a Gaussian $g_0$ with strictly positive Fourier transform. The $2\times2$ matrix of spatial spectral measures of $C\Omega$ and $J^0(\eta\otimes g_0)\Omega$ is positive, so the absolute value of its off-diagonal density is bounded by $\sqrt{L_C C_\eta}|\mathbf p||\widehat g_0(\mathbf p)|$. Applying a smooth compact-momentum multiplier proportional to $\widehat b_R/\widehat g_0$ and then removing the multiplier by Schwartz continuity gives
+\[
+ |\langle C\Omega,Q_R\Omega\rangle|
+ \le \sqrt{L_C C_\eta}\int |\mathbf p|\,(R+1)^3
+       |\widehat b((R+1)\mathbf p)|\,d^3\mathbf p
+ = O(\sqrt{L_C}/R).
+\]
+For even $C$ the pairing vanishes by parity.
+
+Now replace each Schwartz test in $A,B$ by its product with a fixed smooth compact cutoff at radius $R^\alpha$, where $0<\alpha<2/3$. Denote the resulting words by $A_R,B_R$. In every fixed energy norm these truncations have uniformly bounded norms and differ from the original vectors by $O(R^{-K})$ for every $K$, by the field energy bounds. The same holds for finite products and their adjoints. For large $R$, all supports of $A_R$ lie inside the causal shadow of the plateau of $b_R$; the exact localized Ward commutator gives, on the vacuum,
+\[
+ \langle B_R\Omega,Q_R A_R\Omega\rangle-\langle B_R\Omega, QA_R\Omega\rangle
+ =(-1)^{|A|}\langle A_R^*B_R\Omega,Q_R\Omega\rangle.
+\]
+When the product on the right is odd, its density bound is $L_{A_R^*B_R}=O(R^{3\alpha})$, and the right side is $O(R^{-1+3\alpha/2})$. Otherwise it is zero. The energy bound for $Q_R$ grows at most as a fixed power of $R$, since $\eta$ is fixed and the Schwartz seminorms of $b_R$ grow polynomially. The rapid truncation errors thus also vanish in its matrix elements. Linearity handles words of mixed parity. This proves the stated weak limit on all Schwartz-word vectors. \qed
