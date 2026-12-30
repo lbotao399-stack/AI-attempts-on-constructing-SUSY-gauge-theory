@@ -117,7 +117,7 @@ structure WordInputs (P : Programme) (op : Selection P.R → Moves) (D : Notes P
   ward : Ordered.WardBesideHalf P o.R n
   -- the small torus
   pair : MomentTest.Moments X
-  periodic : PeriodicEstimate X
+  periodic : PeriodBaire.Moments X
 
 namespace WordInputs
 

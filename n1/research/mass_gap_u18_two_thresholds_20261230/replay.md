@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 167 new Lean modules and
-686 requested reports. The project build and the final empty-kernel
+and finite calculations cover 177 new Lean modules and
+721 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -102,6 +102,8 @@ and checks the redirected import graph. Whole-Mathlib imports use
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
 polynomials for `MatrixFlow` and Hilbert module simplifications
 for `GoT.Lib.Point`, where the blanket import is via `GoT.Compat`.
+`compact.DIRECT` also tracks the three direct Mathlib imports used by
+the new period modules outside the shared manifest.
 The blanket tactic import
 is narrowed. `compact.BUDGET` gives selected grouped sections extra
 elaboration heartbeats. The source and dependency checks precede grouping.

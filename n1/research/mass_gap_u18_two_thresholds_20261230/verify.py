@@ -223,7 +223,16 @@ MomentTest.absolute MomentTest.exact_pair MomentTest.good MomentTest.iff_covered
 MomentTest.marked_integrable MomentTest.price MomentTest.sound MomentTest.witness PairPath.moments
 ProfileTest.paid
 ExpCut.Tilt.discount_eq ExpCut.Tilt.entry_integrable ExpCut.Tilt.series_eq ExpCut.oriented
-ExpCut.term_shift MomentTest.integral_iff""".split()
+ExpCut.term_shift MomentTest.integral_iff
+ExpCut.Tilt.sign PeriodBaire.Boxes.sub PeriodBaire.array PeriodBaire.bound PeriodBaire.boxes
+PeriodBaire.by_span PeriodBaire.certified_iff PeriodBaire.choose_limits PeriodBaire.continuous_sample
+PeriodBaire.continuous_word PeriodBaire.convergence PeriodBaire.factor PeriodBaire.fixed_iff
+PeriodBaire.fixed_of_bound PeriodBaire.fixed_of_estimate PeriodBaire.four PeriodBaire.four_iff
+PeriodBaire.limitsP PeriodBaire.locality PeriodBaire.moments_iff PeriodBaire.norm_to_parts
+PeriodBaire.on_set PeriodBaire.one_set PeriodBaire.open_limits PeriodBaire.parts_to_norm
+PeriodBaire.patterns PeriodBaire.same_field PeriodBaire.scale_eventually PeriodBaire.separated
+PeriodBaire.shift_at PeriodBaire.shifted_good PeriodBaire.shifted_mean PeriodBaire.translate_at
+PeriodBaire.uniform PeriodBaire.word_shift""".split()
 
 
 def ensure(test, why):

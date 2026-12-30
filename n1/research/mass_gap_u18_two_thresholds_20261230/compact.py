@@ -23,6 +23,12 @@ HERE = Path(__file__).resolve().parent
 HEADER = rb"^import ([\w.]+)[ \t]*$"
 GROUP = "Batch.B"
 SUBSET = "SectorImports"
+# Direct imports of our own period modules only.
+DIRECT = {
+    "Mathlib.Analysis.NormedSpace.Multilinear.Basic",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.Topology.Baire.BaireMeasurable",
+}
 # Submodules needed only to narrow a particular whole-Mathlib import.
 LOCAL = {
     "GoT.Defs": ["Mathlib.Data.Fintype.Parity"],
@@ -85,7 +91,7 @@ def narrow(texts):
         check(all(re.fullmatch(r"Mathlib(\.\w+)+", m) for m in extra), "invalid local import")
         changed[name] = "".join(f"import {m}\n" for m in extra).encode() + changed[name]
     required = {m for t in changed.values() for m in imports(t) if m.split(".")[0] == "Mathlib"}
-    expected = set(modules).union(*LOCAL.values())
+    expected = set(modules).union(DIRECT, *LOCAL.values())
     check(required == expected, f"unlisted imports {required - expected}")
     return changed
 
@@ -157,7 +163,7 @@ def libraries(got, texts):
         lib = directory / ".lake/build/lib/lean"
         if lib.is_dir():
             paths.append(lib.resolve())
-    for m in sorted(set(imports(texts[SUBSET])).union(*LOCAL.values())):
+    for m in sorted(set(imports(texts[SUBSET])).union(DIRECT, *LOCAL.values())):
         obj = Path(*m.split(".")).with_suffix(".olean")
         check(sum((d / obj).is_file() for d in paths) == 1, f"missing or ambiguous {m}")
     return paths

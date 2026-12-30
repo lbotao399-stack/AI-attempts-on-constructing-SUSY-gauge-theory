@@ -66,7 +66,11 @@ an unconditional lattice limit.
   The residual sign test for the marked pair uses one additional
   absolute moment list to control cancellations. These moments
   leave the actual A contact terms and renormalization unchanged.
-
+* [Four real sign tests per fixed periodic word](period-words.md)
+  suffice for joint extraction and the passage from mesh shifts to
+  translations. The two limits use different uniformity arguments.
+  Neither a cutoff uniform over tests nor a derivative order uniform
+  over periods is imposed on the input.
 * [Finite free samples](free-jets.md) replace the field-equation
   count on the interacting theory. The note gives a paper proof
   in all dimensions. The Lean application retains the sample

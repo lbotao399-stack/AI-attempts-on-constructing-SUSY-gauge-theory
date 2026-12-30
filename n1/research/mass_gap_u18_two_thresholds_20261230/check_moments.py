@@ -5,7 +5,7 @@ are enclosed by rational partial sums with a geometric tail. These
 finite examples do not estimate the interacting marked integral.
 """
 from fractions import Fraction as Q
-from math import ceil, factorial
+from math import ceil, comb, factorial
 
 
 def require(condition):
@@ -51,6 +51,32 @@ def test(M, t, r, support, weights):
     return p, p - r * a, lo, hi
 
 
+def complex_word():
+    """Check all four directions. Only the imaginary part spoils the small box."""
+    sites = (Q(-1), Q(1))
+    vacuum = (Q(3), Q(1))
+    real, imag = (Q(-7), Q(1)), (Q(9), Q(-1))
+    neg = lambda row: tuple(-x for x in row)
+    for radius, expected in [(Q(1, 10), [1, 1, -1, 1]), (Q(1, 4), [1, 1, 1, 1])]:
+        for row, sign in zip([real, neg(real), neg(imag), imag], expected):
+            shifted = [radius * z + w for z, w in zip(vacuum, row)]
+            _, lower, lo, hi = test(Q(1), Q(1), Q(1, 64), sites, shifted)
+            if sign == 1:
+                require(0 < lower <= lo)
+            else:
+                require(lower <= lo <= hi < 0)
+
+
+def changing_order():
+    """The alternating mesh samples of §4 of period-words.md."""
+    for m in range(9):
+        i = m + 2
+        for n in (32, 64, 128):
+            delta = sum((-1)**(i-j) * comb(i, j) * Q((-1)**j, n**m)
+                        for j in range(i + 1))
+            require(abs(delta) * n**(i-1) == 2**i * n)
+
+
 def main():
     count = 0
     for M in map(Q, [0, 1, 4]):
@@ -77,6 +103,9 @@ def main():
     require(0 < z / 100 < fine < lo and lo > zh / 100)
     print("PASS", count, "rational signed and positive moment checks, both signs of beta")
     print("PASS false positive 1/5 rejected, refined margin 1/100 certified")
+    complex_word()
+    changing_order()
+    print("PASS four complex directions at two radii and 27 changing-order samples")
 
 
 if __name__ == "__main__":

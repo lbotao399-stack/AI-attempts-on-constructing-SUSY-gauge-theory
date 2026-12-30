@@ -2,6 +2,7 @@ import SectorGap.SectorPart
 import SectorGap.ZeroLift
 import SectorGap.ChargeGrid
 import SectorGap.FreeSamples
+import SectorGap.PeriodWords
 import LatticeDag.Split.Root
 
 /-!
@@ -42,7 +43,7 @@ structure WindowLattice (P : Programme) (op : Selection P.R → Moves) (D : Note
   ward : Ordered.WardBesideHalf P o.R n
   -- the small torus
   pair : Covered X
-  periodic : PeriodicEstimate X
+  periodic : PeriodBaire.Fixed X
   shift : TorusTranslation X
 
 /-- As in LatticeDag.SmallLattice.withLimit. The finite set test uses
@@ -178,7 +179,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj
     equations := eqs, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux
     cons := cons, charges := c, ring := r
-    xi := ⟨l.pair, periodicBound l.periodic, periodicLimits b l.periodic, periodicLocal l.periodic l.shift t.loc, t.null, t.same⟩ }
+    xi := ⟨l.pair, PeriodBaire.bound l.periodic, PeriodBaire.limitsP b l.periodic,
+      PeriodBaire.locality l.periodic l.shift t.loc, t.null, t.same⟩ }
 
 end UV
 end SectorGap

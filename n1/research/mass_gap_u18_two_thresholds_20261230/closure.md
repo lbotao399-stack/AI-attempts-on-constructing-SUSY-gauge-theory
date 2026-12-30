@@ -56,7 +56,7 @@ one renormalization as required by `OneMap.Renorm`. The statements in
 | Labels | `WordInputs.renorm, list` | Renormalization, subtractions, involutions, dimensions and identification of the microscopic labels |
 | Large torus | `prescription, filled, reflection, many` | Contact and mass comparison, or exact mass zero with the lower contact test. Filled cells, reflection positivity and many-field bounds |
 | Large torus symmetries | `rotation, flux, ward` | Rotations with the indicated choice and box flux, the half flux formula and the half Ward identity beside other insertions |
-| Small torus | `pair, periodic` | [Three finite lists of moments](plaquette-moments.md) at gauge coupling zero on a [cover by periods](matching.md) with a common margin. Also the periodic estimate in the same scheme. The vacuum sign and the compensated price bounds follow from the construction |
+| Small torus | `pair, periodic` | [Three finite lists of moments](plaquette-moments.md) at gauge coupling zero on a [cover by periods](matching.md) with a common margin. Also [four signs per fixed word](period-words.md) for a countable spanning set of labels in the same scheme. The vacuum sign and the compensated price bounds follow from the construction |
 | Anomaly | [`Probe.Paths (zeroRen X) n`](one-pair.md) | One ordered pair per convergent subgrid. Its rescaled values on exponential radii go to zero more slowly than a geometric bound |
 | Sector running | [`Point.Regulator (zeroRen X)`](SectorGap/FinitePrice.lean) | One inequality on the mass-zero two- and four-letter words at arbitrarily small tolerances on every subselection |
 | Separated functions | `PointInputs.labels, der` | Rotation of labels and derivative estimates for the resulting functions |
@@ -95,6 +95,7 @@ always means under the inputs in §1.
 | Square obstruction | `LatticeOpen.square_of_frame`, `Recon.squareNotClosed` (#2090) | Obtained from the same frame, label dimensions, field and Lorentz facts |
 | Charges and ring | `Suppliers.small`, `Suppliers.limit`, `UV.part_of_facts` | Free facts, scalar step, regular kernel, charges from labels, total from charge, linear dilation, outer decay and small cluster on the constructed limit |
 | Mixture to sectors | `Suppliers.vacua`, `Suppliers.discharge`, `UV.mixed_to_sectors`, `UV.null_of_sectors` | Disintegration, point products, smearing and continuation, sector rank control including the mixed null-field test |
+| Periodic estimates | `PeriodBaire.moments_iff`, `boxes`, `limitsP`, `locality` | Common distributional bound on support boxes, simultaneous extraction and passage to real translations without any seminorm order prescribed on P |
 | Periodic reading | `rules_of_positive`, `periodic_of_positive`, `Window.iff_recurrent`, `calibrate` | Empty word from magnetic positivity, lower margin from the finite set test through both limits |
 | Common mass prescription | `fixed_period`, `Agrees.transport`, `mass_interval` | Same limiting words and vacua at zero mass and throughout a permitted positive interval, with the original order of limits |
 | Interaction | `Point.regulator`, `Point.extra`, `direct` | Running test in almost every sector and Ward obstruction to the four-point Gaussian identity |
