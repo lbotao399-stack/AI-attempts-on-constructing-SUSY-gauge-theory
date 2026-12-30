@@ -50,7 +50,7 @@ highest vector `χ` of type `(0,3/2)` in dimension `7/2` with `Q̄_+ χ ≠ 0` (
 Source: [OA Curl identity §1, proof of (c); OA Schedule symmetry, Theorem 3 (a), (c); the checker of Curl].
 Owner: nobody. Closest theorem: the fields `mult`, `first`, `top` of `CurlLine` in `CommonRing.CurlLine`
 (merged), which are assumed there. -/
-def SpinTable : Prop := ∀ s, EnergyZero (P.limit s).T →
+def SpinTable : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T →
   (∃ E₀ : (P.limit s).T.L, ∀ E ∈ (P.limit s).T.dim 8, (P.limit s).T.LeftScalar 2 E → Highest _ E →
     ∃ c : ℂ, E = c • E₀) ∧
   ∃ χ ∈ (P.limit s).T.dim 7, (P.limit s).T.LeftScalar 3 χ ∧ Highest _ χ ∧ (P.limit s).T.δb 1 χ ≠ 0
@@ -60,15 +60,18 @@ analytic part of the curl identity (two thin fields, a shell around `φ`). It us
 Source: [OA Curl identity, Theorem 1 (a), (b), §§2-5]. Owner: nobody.
 Closest theorem: `ThinShell`, `ThinSignal`, `ThinScale` of `CommonRing` (merged). There the detector, the change of
 frame and the nonzero coefficient are assumptions. -/
-def SquareNotClosed : Prop := ∀ s, EnergyZero (P.limit s).T → Anomaly (P.limit s).T →
+def SquareNotClosed : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T → LabelRules (P.limit s).T →
+  Multiplet (P.limit s).T → Anomaly (P.limit s).T →
   ∀ B ∈ (P.limit s).T.dim 8, (P.limit s).T.LeftScalar 4 B → B ≠ 0 → (P.limit s).T.δb 0 B ≠ 0
 
 /-- **Leaf.** The infinitesimal left rotations of a closed label are exact, with a primitive one half lower in
 dimension. `up` and `lo` are the two one-parameter groups that generate `SL(2)`.
+`CurlExact` does not say that the curl is not zero (`B = 0` is allowed), but the proof in the notes starts from `q B_* ≠ 0`. So a proof for the fields of the notes
+needs `Anomaly` and `curl ≠ 0` too.
 Source: [OA Chiral ring relation, Theorem 1 (a), §§2-4]. The proof uses the curl identity, therefore the premise.
 Owner: nobody. Closest theorem: `XuGap.RotationCollision.RotationShell.point_rotation` (merged). It assumes the shell
 with its Ward identities and remainder as data. Missing is this shell for the fields of `(P.limit s).T`. -/
-def InfinitesimalExact : Prop := ∀ s, EnergyZero (P.limit s).T → CurlExact (P.limit s).T →
+def InfinitesimalExact : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T → CurlExact (P.limit s).T →
   ∀ u : ℂ → SL2, u = Sl2.up ∨ u = Sl2.lo →
     ∀ n, ∀ V ∈ (P.limit s).T.dim (n + 1), (P.limit s).T.δb 0 V = 0 →
       ∃ W ∈ (P.limit s).T.dim n, ∀ ℓ : (P.limit s).T.L →ₗ[ℂ] ℂ,
@@ -132,19 +135,17 @@ def Kernel.Energy {T : Theory} {n m : ℕ} (K : Kernel T n m) : Prop :=
           C * dist x y ^ δ * ‖(T.U.energy weight w : T.H)‖ * ‖(T.U.energy weight v : T.H)‖
 
 /-- **Leaf.** The product of two fields at short Euclidean distance is a number plus one field, beside all
-separated words, with covariant and continuous coefficients.
-Source: [OA Schedule expansion, Theorem 1 (2), (26), Proposition 3; OA Energy norm (20) for the covariance; OA Schedule
+separated words and in energy norm on the time-zero plane, with covariant and continuous coefficients. For each order `q/2` in the parity of the pair
+there is such a kernel, if `q/2 + 1` is larger than the sum of the two dimensions. The bound in energy norm belongs to
+this kernel: the note proves it from the lattice bounds. It does not follow from the smallness beside each single word
+(a direct sum of free theories with growing masses has the second and not the first; argument by hand).
+Source: [OA Schedule expansion, Theorem 1 (2), (26), Proposition 3; OA Energy norm, Theorem 2 (4), (5), (6), for every order, and (20) for the covariance; OA Schedule
 symmetry (4) and OA Schedule operators, Lemma 2 (b) for `ω`]. Owner: nobody.
 Closest theorem: `ShortExpansion`, `WindowExpansion` of `CommonRing` (merged). They start from an assumed expansion
 at points and have no covariance. -/
 def EuclideanExpansion : Prop := ∀ s, EnergyZero (P.limit s).T →
-  ∃ ω : Word (P.limit s).T.L → ℂ, Separated _ ω ∧ ∀ n m, ∃ K : Kernel (P.limit s).T n m, K.Euclidean ω
-
-/-- **Leaf.** An expansion that holds beside separated words holds in energy norm on the time-zero plane.
-Source: [OA Energy norm, Theorem 2 (4), (5), (6), and the uniqueness in OA Schedule expansion, Theorem 1].
-Owner: nobody. Closest theorem: none in Lean. -/
-def EnergyRemainder : Prop := ∀ s, EnergyZero (P.limit s).T →
-  ∀ ω : Word (P.limit s).T.L → ℂ, Separated _ ω → ∀ n m (K : Kernel (P.limit s).T n m), K.Euclidean ω → K.Energy
+  ∃ ω : Word (P.limit s).T.L → ℂ, Separated _ ω ∧
+    ∀ n m q, Even (n + m + q) → n + m < q + 2 → ∃ K : Kernel (P.limit s).T n m, K.order = q ∧ K.Euclidean ω ∧ K.Energy
 
 /-- **Not a leaf**, proved in `PointProducts.lean` from two leaves about an arbitrary theory. The field at a point and the product of
 two fields at two points of time zero exist as limits of densities that shrink in space **and real time**, between
@@ -186,17 +187,18 @@ def neutral (T : Theory) (ch : Module.End ℂ T.L) : Submodule ℂ T.L where
 `Q̄_-` is a variation. The primitive is a left scalar of right weight one half.
 Source: [OA Schedule charge equivariance §4; OA Chiral ring relation, Theorem 1 (b), §5, and Theorem 2 for the sector
 of the primitive]. The proof uses the curl identity. Owner: nobody.
+As for `InfinitesimalExact`, a proof needs `Anomaly` and `curl ≠ 0` too: `CurlExact` allows `B = 0`.
 Closest theorem: `NeutralShell.exactness` of `CommonRing` (merged). Its ranks and coefficients are assumptions.
 `Xi.ChargeFour` has the same statement for the Euclidean functional, without the sector of the primitive. -/
-def NeutralExact : Prop := ∀ s, EnergyZero (P.limit s).T → CurlExact (P.limit s).T →
+def NeutralExact : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T → CurlExact (P.limit s).T →
   ∃ ch, ChargeSymmetry (P.limit s).T ch ∧ ∀ V ∈ neutral _ ch, (P.limit s).T.δb 0 V = 0 →
     ∃ Y ∈ (P.limit s).T.dim 11, (P.limit s).T.LeftScalar 1 Y ∧ V = (P.limit s).T.δb 0 Y
 
-/-- **Leaf.** The expansion of two fields of dimension three to the order six, for the pair `φφ`. The number is the
+/-- **Not a leaf**, proved in `Neutral/Root.lean` from `EuclideanExpansion` at the order six. The expansion of two fields of dimension three to the order six, for the pair `φφ`. The number is the
 two-point function. The invariant part `A` of the coefficient is a neutral scalar with a power bound. (For distances
 beyond the radius of the expansion take `D = 0`.)
 Source: [OA Chiral ring relation §6, "The expansion"; OA Schedule expansion, Theorem 1 with order 6; OA Energy norm (5),
-(20); OA Schedule symmetry (4); OA Schedule charge equivariance §4]. Owner: nobody. Closest theorem: none in Lean. -/
+(20); OA Schedule symmetry (4); OA Schedule charge equivariance §4]. -/
 def NeutralExpansion : Prop := ∀ s, EnergyZero (P.limit s).T → ∀ ch, ChargeSymmetry (P.limit s).T ch →
   ∃ S : (P.limit s).T.ShortDistance 6 6,
     (∀ G, Continues (P.limit s).T ![(P.limit s).T.φ, (P.limit s).T.φ] G → ∀ x y : E4, x 0 < y 0 →
@@ -205,17 +207,18 @@ def NeutralExpansion : Prop := ∀ s, EnergyZero (P.limit s).T → ∀ ch, Charg
       (∀ t, 0 < t → S.D (pair t) (-pair t) (P.limit s).T.φ (P.limit s).T.φ - A t ∈ (P.limit s).T.nonscalar) ∧
       ∀ ℓ : (P.limit s).T.L →ₗ[ℂ] ℂ, ∃ C, ∀ t, 0 < t → t ≤ 1 → ‖ℓ (A t)‖ ≤ C / t ^ K
 
-/-- **Leaf.** The invariant part of the coefficient of `φφ` is closed under `Q̄_-` up to a power of the distance,
+/-- **Leaf about an arbitrary theory.** The invariant part of the coefficient of `φφ` is closed under `Q̄_-` up to a power of the distance,
 because `φ` is closed. This holds for each expansion if a label with zero field is zero (`FieldInjective`, the
 leaf `MixtureInjective` of `Charges.lean`). Without this premise the coefficients could contain any amount of such a label.
 Source: [OA Chiral ring relation §6, "Variation"; OA Schedule symmetry (3)]. Owner: nobody.
 Closest theorem: `GoT.Proof.ExpansionCompatible` (merged): the product rule for coefficients, under `SYM T` and without
 the average over rotations. -/
-def AverageClosed : Prop := ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T →
-  ∀ (S : (P.limit s).T.ShortDistance 6 6) (A : ℝ → (P.limit s).T.L), (∀ t g, (P.limit s).T.rot g (A t) = A t) →
-    (∀ t, 0 < t → S.D (pair t) (-pair t) (P.limit s).T.φ (P.limit s).T.φ - A t ∈ (P.limit s).T.nonscalar) →
-    ∃ δ r : ℝ, 0 < δ ∧ 0 < r ∧ ∀ ℓ : (P.limit s).T.L →ₗ[ℂ] ℂ, ∃ C, ∀ t, 0 < t → t ≤ r →
-      ‖ℓ ((P.limit s).T.δb 0 (A t))‖ ≤ C * t ^ δ
+def AverageClosed : Prop := ∀ T : Theory, LabelSpaces T → LabelRotations T → LabelCharges T → LabelRules T →
+  Fields T → Relativity T → Charges T → Multiplet T → FieldInjective T →
+  ∀ (S : T.ShortDistance 6 6) (A : ℝ → T.L), (∀ t g, T.rot g (A t) = A t) →
+    (∀ t, 0 < t → S.D (pair t) (-pair t) T.φ T.φ - A t ∈ T.nonscalar) →
+    ∃ δ r : ℝ, 0 < δ ∧ 0 < r ∧ ∀ ℓ : T.L →ₗ[ℂ] ℂ, ∃ C, ∀ t, 0 < t → t ≤ r →
+      ‖ℓ (T.δb 0 (A t))‖ ≤ C * t ^ δ
 
 /-- The rules follow from the supersymmetry algebra on labels and from the spin of the charges. -/
 theorem labelRules {T : Theory} (a0 : T.a ≠ 0)
@@ -393,13 +396,14 @@ end Curl
 
 /-- **Glue for `Curl`.** -/
 theorem curl_of_leaves (hF : P.FieldOperators) (hL : P.LorentzRestored) (hQ : P.Supercharges) (hM : P.CurrentMultiplet)
-    (hA : P.AnomalyNonzero) (h1 : LabelAlgebra P) (h2 : SpinTable P) (h3 : SquareNotClosed P) : P.Curl := by
+    (hA : P.AnomalyNonzero) (inj : ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T)
+    (h1 : LabelAlgebra P) (h2 : SpinTable P) (h3 : SquareNotClosed P) : P.Curl := by
   intro s e
-  obtain ⟨⟨E₀, one⟩, χ, hd, hs, hh, hn⟩ := h2 s e
+  obtain ⟨⟨E₀, one⟩, χ, hd, hs, hh, hn⟩ := h2 s e (inj s e)
   have lr := h1 s e
   have wχ (z : ℂˣ) : (P.limit s).T.rot (1, Sl2.dg z) χ = (z : ℂ) ^ 3 • χ := hs.2 _ _ (by simp [Sl2.dg])
   refine curlExact (hF s).1 (hL s e).1 (hQ s e).1 (hM s e) lr one hd hs hh
-    (h3 s e (hA s e) _ (((hQ s e).1.δ_dim 1 7 χ hd).2) ⟨fun A => ?_, weight_iff fun z => ?_⟩ hn)
+    (h3 s e (inj s e) lr (hM s e) (hA s e) _ (((hQ s e).1.δ_dim 1 7 χ hd).2) ⟨fun A => ?_, weight_iff fun z => ?_⟩ hn)
   · rw [lr.rot_δb, hs.1, inv_one]; simp [Fin.sum_univ_two]
   · rw [lr.rot_δb, wχ, inv_dg]
     simp [Fin.sum_univ_two, smul_smul]
@@ -486,9 +490,10 @@ theorem rotationTrivial (ro : LabelRotations T) (lr : LabelRules T)
 end Rotations
 
 /-- **Glue for `RotationsOnCohomology`.** -/
-theorem rotations_of_leaves (hL : P.LorentzRestored) (hC : P.Curl) (h1 : LabelAlgebra P)
+theorem rotations_of_leaves (hL : P.LorentzRestored) (hC : P.Curl) (inj : ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T)
+    (h1 : LabelAlgebra P)
     (h2 : InfinitesimalExact P) : P.RotationsOnCohomology :=
-  fun s e => rotationTrivial (hL s e).1 (h1 s e) (h2 s e (hC s e))
+  fun s e => rotationTrivial (hL s e).1 (h1 s e) (h2 s e (inj s e) (hC s e))
 
 /-! ## Expansion -/
 
@@ -523,12 +528,12 @@ theorem shortDistance (K : Kernel T n m) (hK : K.Energy) (h1 : ∀ V, ∃ b, IsP
 end Expansion
 
 /-- **Glue for `Expansion`.** -/
-theorem expansion_of_leaves (h1 : EuclideanExpansion P) (h2 : EnergyRemainder P) (h3 : PointProducts P) :
+theorem expansion_of_leaves (h1 : EuclideanExpansion P) (h3 : PointProducts P) :
     P.Expansion := by
   intro s e n m
-  obtain ⟨ω, hω, h⟩ := h1 s e
-  obtain ⟨K, hK⟩ := h n m
-  exact shortDistance K (h2 s e ω hω n m K hK) (h3 s e).1 (h3 s e).2
+  obtain ⟨ω, _, h⟩ := h1 s e
+  obtain ⟨K, _, _, hK⟩ := h n m (n + m) ⟨n + m, rfl⟩ (by omega)
+  exact shortDistance K hK (h3 s e).1 (h3 s e).2
 
 /-! ## Ring -/
 
@@ -638,14 +643,14 @@ theorem ringAt (S : T.ShortDistance 6 6) {ξ : ℂ} (hd : T.φ ∈ T.dim 6) (hφ
 end Ring
 
 /-- **Glue for `Ring`.** -/
-theorem ring_of_leaves (hM : P.CurrentMultiplet) (hC : P.Curl)
+theorem ring_of_leaves (fo : P.FieldOperators) (lr : P.LorentzRestored) (su : P.Supercharges) (la : LabelAlgebra P) (hM : P.CurrentMultiplet) (hC : P.Curl)
     (hI : ∀ s, EnergyZero (P.limit s).T → FieldInjective (P.limit s).T) (h1 : PairConstant P)
-    (h2 : NeutralExact P) (h3 : NeutralExpansion P) (h4 : AverageClosed P) : P.Ring := by
+    (h2 : NeutralExact P) (h3 : NeutralExpansion P) (h4 : AverageClosed) : P.Ring := by
   intro s e
   obtain ⟨ξ, G, hG, hξ⟩ := h1 s e
-  obtain ⟨ch, hch, ex⟩ := h2 s e (hC s e)
+  obtain ⟨ch, hch, ex⟩ := h2 s e (hI s e) (hC s e)
   obtain ⟨S, num, A, K, hA, hD, gr⟩ := h3 s e ch hch
-  obtain ⟨δ, r, δ0, r0, sm⟩ := h4 s e (hI s e) S A (fun t => (hA t).2.1) hD
+  obtain ⟨δ, r, δ0, r0, sm⟩ := h4 _ (fo s).1 (lr s e).1 (su s e).1 (la s e) (fo s).2 (lr s e).2 (su s e).2 (hM s e) (hI s e) S A (fun t => (hA t).2.1) hD
   exact ⟨S, ξ, ringAt S (hM s e).φ_dim.1 (fun g => ((hM s e).φ_scalar g).1)
     (fun x y h => (num G hG x y h).trans (hξ x y h)) ex hA hD gr δ0 r0 sm⟩
 

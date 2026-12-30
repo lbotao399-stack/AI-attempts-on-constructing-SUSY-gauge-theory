@@ -1,0 +1,9 @@
+'XuGap.OriginalActualNativeFreeBandSource948.nativeTransport_reverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.dressed_native_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.nativeProjection_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

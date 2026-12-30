@@ -1,59 +1,87 @@
-# Open leaves
+# The leaves
 
-Each row is one Lean proposition that is **not proved on `main`**; nine have a Lean proof in open PRs, as the last column says. Anyone may take a free one. Please write one line with its name on
-[#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
+This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 are open.
+
+| proved leaves | package |
+|---|---|
+| `WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic`, `Swap`, `PoincareAction`, `CentralMeasure`, `SectorFibres`, `LorentzFixed` | `reconstruction_leaves_20261230` |
+| `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral` | `lattice_moves_20261230` |
+| `ProductsDense`, `JointSmearing`, `ConstantPair` | `schwartz_kernel_20261230` |
+| `FieldAtPoint`, `ProductsConverge` | `point_forms_20261230` |
+| `Localization` | `sector_root_20261230` |
+| `LimitFormBounded` | `limit_form_bounded_20261230` |
+| `SectorVacuum` | `sector_vacuum_20261230` |
+| `SectorCharges` | `sector_charges_20261230` |
+| `FluxAtRealTime` | `flux_real_time_20261230` |
+| `TorusSum` | `torus_ward_sum_20261230` |
+| `LocalWard`, `ShellLimit` | `shell_transfer_20261230` |
+| `Chessboard` | `chessboard_20261230` |
+
+They are still written as hypotheses of `final_of_leaves`. With them the nodes `SectorExpansion`, `AuxiliaryTransfer` and `Disintegration` of #1713 have no open leaf left.
+Rows below that name a branch or a pull request for one of these 27 were written before the merge.
+
+Anyone may take a free one of the open ones. Please write one line with its name on [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) before you start.
+
+`CONSISTENCY.md` compares the text of every leaf with the sentence of the notes that it stands for. `CORE.md` lists the leaves that need physics input and leaves out the rest. `STATEMENTS.md` gives the exact Lean proposition and the premises of each leaf.
+77 of the leaves are hypotheses of `final_of_leaves` or `final_of_core`. The other one, `ReflectedIntegral`, helps to choose the maps of `Renorm` (`null_refl`).
 
 ## Leaves without a paper proof
 
-- **Three leaves have none in the notes:** `FluxAtRealTime`, `JointSmearing`, `ProductsDense`. The last two are standard facts about Schwartz functions; upstream proved them in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged.
-- **For three more a part is not written:** `MassZero` (the clause for the plus bilinear), `PhiIsPlus` (the notes take it as the definition of `φ`; that the renormalized
-  field allows this is not shown), `ReflectionPositive` (the step from the reflection plane of the note to ours).
-- **For 21 leaves the paper proof does not cover labels of dimension 7 and more:** see `ContactIsLower` below, with the list. `MassZero` and `ReflectionPositive` are among them.
+- **`JointSmearing`, `ProductsDense`** are standard facts about Schwartz functions and are not in the notes; upstream proved both in Lean ([#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833)).
+- `ReflectionPositiveO` (the step from the plane of the note to ours) has only the short argument of [#1913](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1913) (merged, accepted conditionally in #1920).
+- The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `Contact` below joins the two.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
+
+## Possible weaker texts
+
+- `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
+
+- `EuclideanWardO` with `VariationDescends`: both follow from two estimates, `ConnectedOnce` (the flux through one shell around a field, compared with the varied field) and `OuterDecay` (at zero vacuum energy the flux around a whole word goes to 0; words of two fields are enough). The reduction is compiled, but it is not in this package. It also uses `SeparatedWordsO`, `Named` and the conservation of the currents beside all words; for `J` that is on paper only (the mirror of `ConservedBeside`). No text changes for now.
+
+## What `Final` does not say
+
+`Final` says less than Gap application (7) in `mass_gap_20261227`, in two ways: it speaks about one trajectory, the note about almost every coupling; and the gap may depend on the vacuum.
 
 ## Leaves that need no lattice estimate and have a paper proof
 
 Closed statements about one theory, or about Euclidean functions with stated properties. No link field and no renormalization group occurs.
-The order is by our estimate of the size of the Lean proof, smallest first. It comes from reading the paper proofs; nobody has tried them in Lean.
+The six about Euclidean functions (`WordSpace`, `TubeFunction`, `TubeContinuation`, `RealTimeFields`, `CovariantCyclic`, `Swap`) are proved.
 
-| # | leaf | paper proof | size | what helps | what is hard |
-|---|---|---|---|---|---|
-| 1 | `ShellLimit` | MG Nonvanishing §3 (8)-(10) | medium | finite-dimensional linear algebra; `LocalWard` uses the same separating words | the action of rotations on the expansion |
-| 2 | `LocalWard` | MG Nonvanishing §1 (2)-(4) | medium | same method as `ShellLimit`: one person could take both | replacing a small sphere by a large one, in `ν` |
-| 3 | `TubeFunction` | SECTORS §4.1, Lemma 5 | medium to large | `JointSmearing` is its input; uniqueness is proved (`Checks/Tube.lean`) | support of the Fourier transform of a distribution, and its Laplace transform |
-| 4 | `TubeContinuation` | OA Operators §6 (26), Thm 3 (c) | large | the Laplace transform of `TubeFunction` | equality with the Euclidean functions |
-| 5 | `RealTimeFields` | OA Operators Thms 1, 2, §4 | large | the paper proof is complete and explicit | unbounded operators, fields at a sharp time |
-| 6 | `CovariantCyclic` | OA Operators Thm 3 (a), (c), §6 | large | `RealTimeFields` first | analytic continuation of boosts |
-| 7 | `Swap` | OA Operators Thm 3 (b), §6 | large | `TubeContinuation` first | the theorem of Bargmann, Hall and Wightman is not in Mathlib |
+| leaf | paper proof | size | who |
+|---|---|---|---|
+| `PoincareAction` | OA Schedule rotations Thm 3; Schedule symmetry Thm 4 (b) | large | proved on `main` |
+| `SectorFibres`, `CentralMeasure` | OA Sectors Thm 3 (a) | large, Mathlib has no direct integral of Hilbert spaces | both proved on `main` |
+| `SectorVacuum` | OA Sectors Thm 3 (c) | | proved in Lean, [#1941](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1941) |
+| `SectorCharges` | OA Sectors Thm 3 (b) | | proved in Lean by upstream, #1951 |
 
-**The same kind, but the table names an upstream packet as owner; ask there first:** `WordSpace` (U05; small), `PoincareAction` (U05, U06; large),
-`SectorVacuum`, `SectorCharges`, `CentralMeasure`, `SectorFibres` (U10; large, Mathlib has no direct integral of Hilbert spaces).
+For `CentralMeasure` and `SectorFibres`, `dot_d12_supported_sector_20261230` (Lean 4.32) has the closest theorems: the normalization of the vacuum vectors in the fibres and the ground space of the fibre. It proves none of the leaves.
+**Claimed by us, text frozen:** `AverageClosed` (Ring §6): closed, about every theory with nine stated properties; `AnalyticMoment` (Vacuum energy, Lemma 6 (a)): closed, about one holomorphic function.
 
 **Not in the list:**
-- `ProductsConverge` and `Localization` are [claimed by upstream](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010). `ConstantPair`, `TorusSum`, `LimitFormBounded`, `FieldAtPoint`, `ProductsDense`, `JointSmearing` are proved in open PRs.
-- `LorentzFixed` (U10): the paper proof starts from Euclidean words, the leaf from real time. That step has one paragraph only.
-- `FluxAtRealTime`: closed, but without a paper proof.
-- `Chessboard`: needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
-- `EnergyRemainder`, `AverageClosed`: no lattice estimate of their own, but they are stated for `P.limit s`, and `P.limit` is free data. To be provable alone they must first get the needed properties of the theory as premises.
+- `LorentzFixed` (U10; proved on `main` with unchanged text, by an argument in real time): the paper proof of the notes starts from Euclidean words, the leaf from real time. The first step is the continuation to Euclidean points (theorem of Bargmann, Hall and Wightman); the paper has one paragraph on it.
+- `FluxAtRealTime` and `WardAtRealTime`: closed; one argument for both, OA `overlap_locality_dec26.md` Theorem 2. The first is proved in Lean by upstream ([#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), without the premise `e = 0`). `WardAtRealTime` is proved in Lean by upstream too, with this text (branch `claude/ward-real-time-20261230`, PR to follow).
+- `Chessboard` (proved on `main` by upstream, text unchanged): needs no new estimate, because all of them are among its premises, but it is about the torus and the lattice. The note uses cells of side 1/2, the leaf cells of side `2 m a₀`.
 
 ## For which data does a leaf hold?
 
 `final_of_leaves` takes data (`P`, `D`, `X`, `E`, `n`) and all leaves about **these** data. A leaf is not claimed for all data. An AI review asked for each leaf
 whether it holds for every choice of the data that satisfies the stated conditions.
 
-- **Closed statements.** `ConstantPair`, `LocalWard`, `TorusSum`, `ShellLimit`, `FluxAtRealTime`, the leaves about sectors and the leaves about one limit theory do not mention the lattice data.
-- **Every admissible data:** `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral` (finite lattices, exact; the first two use only `Grid D`).
-- **The renormalized fields have the right size.** `Renormalization` allows a factor `1 + |log a|`, which would break `FilledCells`, `PeriodicBound`, `PeriodicLimits`, `TwistedPair` and what follows from them.
+- **Closed statements.** `ConstantPair`, `LocalWard`, `TorusSum`, `ShellLimit`, `FluxAtRealTime`, `WardAtRealTime`, `AverageClosed`, `AnalyticMoment`, `FamilyAnalysis`, the leaves about sectors and the leaves about one limit theory do not mention the lattice data.
+- **Every admissible data:** `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral`, `FluxNonneg` (finite lattices, exact; the first two use only `Grid D`).
+- **The renormalized fields have the right size.** `Renormalization` allows a factor `1 + |log a|`, which would break `FilledCellsO`, `PeriodicBound`, `PeriodicLimits`, `TwistedPair` and what follows from them.
   This is the content of these leaves: prove them for the fields of the notes, not for a general `P.R`, `D.R`, `X.R0`, `X.Z`.
   The same holds for the subtraction of lower fields and for completeness: `P.R` could send all fields above dimension 3 to 0, or treat the axes differently.
-  Then `Derivatives`, `FieldEquations`, `FreeLimit` or `Rotations` is false.
+  Then `Derivatives`, `FieldEquations`, `FreeLimitLevel` or `Rotations` is false.
+- **Thinner selections.** The leaves speak of any `Selection P.R`. The notes pass to a further subsequence, on which the matrices and all fields of bounded dimension converge.
+  This does not change the limits of the selection, so a proof may do the same.
 - **The averaged scalar of the notes** satisfies the conditions on `D.z` only if the average is taken on the periodic lattice. A test function that is moved over the edge of the box must come back on the other side.
-- **The lattices.** `Grid` is about the periods and about `D.a₀`. `MassComparison` ties `D.R` to `P.R` at positive mass; at mass 0 the choice `Renorm` already gives them the same coefficients. For unrelated data both leaves are false.
+- **The lattices.** `Grid` is about the periods and about `D.a₀`. `MassComparisonO` ties `D.R` to `P.R` at positive mass; at mass 0 the choice `Renorm` already gives them the same coefficients. For unrelated data both leaves are false.
 - **The Euclidean functions and label operations.** `E` is chosen by whoever proves the leaves; `PointFunctions`, `Rotations`, `Derivatives`, `FieldEquations` say that it is the limit of the lattice functions with the operations of the notes.
-  For renormalized fields that are all 0, every leaf about the fields of A holds except `FreeLimit` and `SectorFreeLimit`: these two carry the statement that the limit is not trivial.
-- **The names.** `n` and the constants of `P.limit` are chosen by whoever proves the leaves. The leaves of `Charges.lean`, `OddCurrents`, `BoxFlux`, `PhiIsPlus` and `EuclideanWard` say that the choice
-  is the multiplet of the notes; `EuclideanWard` fixes the relative factor of currents and charges. Most of them are false for other names. The leaves of `Ring.lean` need no further condition once these hold.
-- **The numbers of the energy.** `BoxLimits`, `LargeDeficits`, `EnergySign`, `RatioVolume` are about one `Boxes`. Alone each is false for a wrong `Boxes`. The task is to give one `B` and prove all four for it.
+  For renormalized fields that are all 0, every leaf about the fields of A holds except `FreeLimitLevel` and `SectorFreeLimit`: these two carry the statement that the limit is not trivial.
+- **The names.** `n` and the constants of `P.limit` are chosen by whoever proves the leaves. The leaves of `Charges.lean`, `ConservedBeside`, `FluxFormula` and `EuclideanWardO` say that the choice
+  is the multiplet of the notes; `EuclideanWardO` fixes the relative factor of currents and charges. Most of them are false for other names. The leaves of `Ring.lean` need no further condition once these hold.
+- **The partition functions.** The eight core leaves of `Energy/Family.lean` are about one `Disk`: the scalar and the continuations of the notes. With another scalar `EnergyGrowth` asks for more than the notes prove (`Checks/FamilyModel.lean`).
 - **The small torus.** `TwistedPair` needs the side `X.d` in the window of MG Twisted pair (1), and profiles fixed before the coupling.
 - **The coupling.** `LogLower` and `TwistedPair` need one renormalized coupling for all periods. The **bare** coupling and the constants `X.Z` of the notes do depend on the period
   (OA Antiperiodic common §1: "one bare coupling for each pair `(d,N)`"), so equality of the bare numbers is not the condition.
@@ -69,11 +97,15 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 
 | leaf | file | attacked | verdict | satisfiable because | trivial witness? |
 |---|---|---|---|---|---|
-| `Grid` | `Bounds` | yes | survived | model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
+| `Grid` | `Bounds` | yes | **proved** for the lattices of the notes (`Split/Lattice.lean`, `ExplicitLattice.grid`); model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
 | `GridTranslation` | `Bounds` | yes | the attack missed an error that upstream found: false for a scalar `D.z` that is not translation invariant. The leaf is now `GridTranslation D.raw`, without the scalar | Lean model (`model_translation`); supports stay away from the seam, so no sign and no wrapping occurs | none: No existential. |
-| `ReflectionPositive` | `Bounds` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | no: Vectors and times are given by the caller; the positivity of the actual lattice integral is the content. |
-| `MassComparison` | `Bounds` | yes | survived | `m = 0` in Lean (`model_mass`); for `m > 0` one more derivative makes the test functions precompact | none: Only r. It ties D.R to P.R. |
-| `FilledCells` | `Bounds` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | none: Numbers K and r, uniform in the period. The factor u is only in the proved steps FilledNumerator and VacuumLower. |
+| `FilledCellsO` | `Ordered/Bridge` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | not checked |
+| `ReflectionPositiveO` | `Ordered/Bridge` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | not checked |
+| `MassComparisonO` | `Ordered/Bridge` | yes | survived | `m = 0` in Lean (`model_mass`); for `m > 0` one more derivative makes the test functions precompact | not checked |
+| `ManyFieldsO` | `Ordered/Large` | yes | repaired 2026-12-30 (stated for the fields of the notes at mass 0; for `P.R` it was of no use, see `Chessboard`); attacked again, survived | the statement of Operators Prop. 1; free massless fields: separated supports in the box limit the number of factors | not checked |
+| `SeparatedWordsO` | `Ordered/Large` | yes | survived | free fields; separated words are obtained from ordered ones by rotations and exchange | not checked |
+| `EuclideanWardO` | `Ordered/Large` | yes | survived; the review had also the clause that total variations vanish, which is now proved (`total_of_chargeAction`); needs zero vacuum energy | on paper: three free vector multiplets, where the current is nonzero and its flux around a field is one unit; a cutoff function exists for every separated word (Lean) | not checked |
+| `Contact` | `Ordered/Root` | yes | **refuted, then repaired 2026-12-30**: for labels outside `D.G` the scalar `D.z` is free, so no bound can hold there. It now speaks about labels in `D.G` only, which is all that `plain_of_ordered` needs; the scalar condition holds in the whole box. Second attack: the leaf fails for other scalars `D.z` that satisfy `Renorm`, so `D` and `o` must be the two sets of fields of the notes, chosen together; for them the order of the quantifiers is that of #1910 Theorem 2 A | with equal scalars both sides agree up to dimension 6, where a field has no contact inside | not checked |
 | `SeamTranslation` | `Seam` | yes | true: proved in Lean from `Grid D` alone, by upstream (#1832) and again by the reviewer; it is the only step that was missing for `Chessboard` | Lean model with nonzero fields (`Checks/SeamModel.lean`) | none: No existential. |
 | `ReflectedIntegral` | `SameLimit` | yes | survived; numerical test of the full integrand for `n = 2, 3, 4`, all axes, words of 2 and 4 gluinos across the seam | true for every trajectory: change of variables in the links and in the gluino with determinant 1 | none: No existential. |
 | `PointFunctions` | `FieldNodes` | yes | survived; the note assumes zero vacuum energy, now a premise (`Energy.Choice`) | nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: The point functions G are data of Euclid, fixed almost everywhere by the limit s.S. |
@@ -81,8 +113,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `Rotations` | `FieldNodes` | yes | survived; same premise as `PointFunctions` | `spinor_rot_poly`, `spinor_star_rot` (Lean): rotations and adjoint of spinors fit together; free theory | none: The rotations o.rot are data of Euclid, tied to s.S. |
 | `Derivatives` | `FieldNodes` | yes | survived; condition on `P.R`: no note chooses it for all dimensions at once | free theory; fields normalized at a small scale (Field equations, Corollary 1) | none: The derivatives o.der are data of Euclid, tied to s.S. |
 | `ReflectionPositivity` | `FieldNodes` | yes | survived; signs of odd fields checked | `form_hermitian` (Lean); nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: Only C; the adjoint o.star is tied to s.S. |
-| `FreeLimit` | `FieldNodes` | yes | survived, again with `CanonicalSize`: logarithms and mixing with lower fields by powers of a mass are allowed (Lean, `canonicalSize_of_graded_log`) | free massless theory on a graded complement; `Label.dim n = ⊥` for `n < 6` (Lean) | no more: `CanonicalSize` fixes the scale of `T q` up to a small power. Without it the leaf followed from its conclusion. `Γ` is still not the free form. |
-| `FieldEquations` | `FieldNodes` | yes | survived; excludes nothing alone, with `FreeLimit` the dimensions are equal | ranks 0, 2, 17, 50 up to dimension 4.5 agree with the free count | none: An inequality of dimensions. |
+| `FieldEquations` | `FieldNodes` | yes | survived; excludes nothing alone, with `FreeLimitLevel` the dimensions are equal | ranks 0, 0, 16, 40 in dimensions 3, 7/2, 4, 9/2 agree with the free count | none: An inequality of dimensions. |
 | `WordSpace` | `FieldNodes` | yes | survived | `form_hermitian` (Lean) and the space of the model | no: The Hilbert space must carry vectors of words with the inner products s.S; unique up to a unitary map. |
 | `PoincareAction` | `FieldNodes` | yes | survived | standard: `bounded` gives a contraction semigroup, rotations give the cone; model | no: The representation must move the word vectors in the given way; these span the space. |
 | `RealTimeFields` | `FieldNodes` | yes | survived; the added clause `field_bound` is sufficient | `OperatorBound` is uniform in the length of words; model | no: Vacuum and fields are tied to the Euclidean vectors by Quantized. |
@@ -90,7 +121,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `TubeContinuation` | `FieldNodes` | yes | survived | only strictly ordered times are asked, these points are inside the tube; model | no: The function W is unique: it is fixed at Euclidean points and must have the operators as boundary values. |
 | `Swap` | `FieldNodes` | yes | survived | edge of the wedge with covariance; model | none: No existential. |
 | `SectorFreeLimit` | `FieldNodes` | yes | survived, again with `CanonicalSize` | one null set, since each `Label.dim n` is finite-dimensional; averages over boxes; two steps are ours, not in a note | no more: As `FreeLimit`. |
-| `ManyFields` | `Chessboard` | yes | repaired 2026-12-30 (stated for the fields of the notes at mass 0; for `P.R` it was of no use, see `Chessboard`); attacked again, survived | the statement of Operators Prop. 1; free massless fields: separated supports in the box limit the number of factors | none: Numbers C, K, r for actual lattice correlation functions. |
+| `FreeLimitLevel` | `FreeLevel` | yes | as `FreeLimit`, to which it is equivalent (`freeLimit_iff`): survived, again with `CanonicalSize`: logarithms and mixing with lower fields by powers of a mass are allowed (Lean, `canonicalSize_of_graded_log`) | free massless theory on a graded complement; `Label.dim n = ⊥` for `n < 6` (Lean) | no more: `CanonicalSize` fixes the scale of `T q` up to a small power. Without it the leaf followed from its conclusion. `Γ` is still not the free form. |
 | `Chessboard` | `Chessboard` | yes | the third attack found a gap for positive mass: `ManyFields` was about `P.R`, reflection positivity is about `D.R`, and `MassComparison` compares only words of a fixed length (abstract counterexample in Lean). `ManyFields` is now about `D`; attacked again: not refuted, but the proof needs cyclic translations, which no premise gave (abstract counterexample in Lean). They are now the leaf `SeamTranslation`; the review of that leaf found nothing else missing, and proved the abstract chessboard inequality in one direction, for any even number of cells | holds with `OperatorBound` of the free theory | none: Numbers N, C, s. All facts that its proof uses are premises. |
 | `ChargeScale` | `Charges` | yes | survived | Lean model with 11 nonzero fields (`modelT`) | none: No free data; numbers of the theory are nonzero. |
 | `LabelAlgebra` | `Charges` | yes | survived | `modelT` (Lean) | none: Identities for the given variations. |
@@ -101,19 +132,17 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `Reflection` | `Charges` | yes | survived | `modelT` (Lean), with constant -1 for the currents | none: Only numbers; the clauses repeat clauses of the multiplet, so little is gained, but no witness is free. |
 | `PowerDecay` | `Charges` | yes | survived; it is an argument by contradiction: its premises are false in the theory we want | its premise excludes every theory with an anomaly; needs asymptotic freedom, a free massless theory violates it | none: Numbers c, C. Doubt: vacuous when the anomaly is nonzero, so given LogLower it is equivalent to AnomalyNonzero. |
 | `LogLower` | `Charges` | yes | survived; needs one renormalized coupling for all periods, see above | scaling checked: `r⁸ · r⁻⁶ / log²`; positive test functions | no: Tests f, g may be chosen, but the limit b must be nonzero for the actual two-point function. |
-| `ChargeWitness` | `Charges` | yes | survived | signs agree with the constant -1 in `Reflection` | no: The cutoff g must equal the given profile inside the ball and give the exact commutator with every field. |
+| `WardAtRealTime` | `Witness/Root` | yes | survived; signs, factors `i`, parity and locality recomputed | free multiplet; any generalized free field with a tensor current | not checked |
 | `SpinTable` | `Ring` | yes | survived | count of labels 6, 24, 85 by spin; one type (0,1) is left after the field equations | no: Labels must have given spin and dimension and span the actual space. |
-| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false only without the anomaly, which is assumed | none: No existential over data. |
+| `SquareNotClosed` | `Ring` | yes | survived | the only highest left scalar of dimension 4 is the square of the plus field; false without the anomaly, which is assumed. Not a consequence of the other premises: `SU(2)` times a free `U(1)` violates it (on paper), and a theory with the premises can be extended by labels that violate it. So it is a statement about the fields of this lattice theory | none: No existential over data. |
 | `InfinitesimalExact` | `Ring` | yes | survived | boundary cases of dimension 3 and 3.5 checked by weights | no: W must be a primitive of the infinitesimal rotation. Doubt: elementary to pass to RotationTrivial, so little smaller. |
 | `EuclideanExpansion` | `Ring` | yes | survived | free composite fields; separated words reduce to time order by rotations and exchange | no: One coefficient D for all words, with an error of a power of the distance, for functions fixed by the theory. |
-| `EnergyRemainder` | `Ring` | yes | survived | the spaces of labels are finite dimensional, so finitely many words fix the coefficients | none: Numbers weight, δ, r, C; the expansion is given. |
 | `NeutralExact` | `Ring` | yes | survived; same content as `Xi.ChargeFour` | the charge acts by powers of `i`; weights of `Q̄_-` agree | no: The charge ch must act on φ and the variations with prescribed signs. |
-| `NeutralExpansion` | `Ring` | yes | survived | average of an expansion over the charge of order four | no: Must be an expansion of the theory; c is the two-point function and A is fixed modulo nonscalar labels. |
 | `AverageClosed` | `Ring` | yes | survived | average over rotations; uses `Q̄ φ = 0` | none: Numbers δ, r, C. |
 | `JointSmearing` | `SectorNodes` | yes | survived; stronger than the usual kernel theorem because the values are vectors | `two_jointSmearing` (Lean, all `k`); Schwartz space is nuclear, or expand in Hermite functions | no: Φ must agree with products of fields on product tests; unique by density. |
 | `ProductsDense` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; `k ≥ 1` by Hermite functions and a cutoff | none: No existential over data. |
 | `TubeFunction` | `SectorNodes` | yes | survived | `k = 0` proved in Lean; the time gaps of `f` give one kernel for all theories | no: One function for all theories; its boundary values fix it. |
-| `Localization` | `SectorNodes` | yes | survived | `two_localization` (Lean) | no: The operator must agree with the fields and have the stated bound. |
+| `Localization` | `SectorNodes` | yes | survived | `two_localization` (Lean) | no: The operator must commute with the energy and the fields and give the stated scalar products. |
 | `ProductsConverge` | `SectorNodes` | yes | survived | `two_productsConverge` (Lean); different points of one time are spacelike | no: The limit is unique, and convergence is required. |
 | `FieldAtPoint` | `SectorNodes` | yes | survived | `two_fieldAtPoint` (Lean) | no: The form is a limit of smeared fields, hence unique. |
 | `LimitFormBounded` | `SectorNodes` | yes | survived | proved in Lean for energy 0 and every Hilbert space | none: Numbers C and M. |
@@ -126,24 +155,28 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `LocalWard` | `XiTransfer` | yes | survived; the exponent `9/10` checked for all dimensions | `Pair` forces nonzero fields and zero energy (Lean); true consequence on paper | none: No existential over data. |
 | `TorusSum` | `XiTransfer` | yes | survived; signs, overlaps across the seam and one-field words checked; paper proof given | true for every theory; `par² = 1` (Lean) | none: No existential over data. |
 | `ShellLimit` | `XiTransfer` | yes | survived; the missing evenness of `D j` follows from the first conclusion at `A = B = -1` (Lean) | `χ₁ = 0, D = 0`; on paper the expansion (6,6,12) | none: No existential over data. |
-| `SeparatedWords` | `XiSymmetry` | yes | survived | free fields; separated words are obtained from ordered ones by rotations and exchange | none: No existential over data. |
-| `EuclideanWard` | `XiSymmetry` | yes | survived; the review had also the clause that total variations vanish, which is now proved (`total_of_chargeAction`); needs zero vacuum energy | on paper: three free vector multiplets, where the current is nonzero and its flux around a field is one unit; a cutoff function exists for every separated word (Lean) | none: No existential over data. |
 | `TwistedPair` | `Xi` | yes | survived, again in the weaker form without the upper bound (zero modes, signs and a vanishing vacuum checked); needs the side, the profiles and the scalar of the notes, see above | four zero modes give a nonzero positive pair; signs of the plus bilinear square to +1 | no more: The free scalar was removed. The leaf is: vacuum positive, pair at least `c` times the vacuum. |
-| `PhiIsPlus` | `Xi` | yes | survived; a condition on the names of `P.limit` | `φ` and its mirror are independent, so the names can be chosen | none: One number z; a condition on the names, as the docstring says. |
-| `MassZero` | `Xi` | yes | survived; a later round found a wrong case: `X.R0` was free data at positive mass, now tied by `Renorm.atZero` | a theorem for a massless trajectory (Lean); the mass vanishes faster than every power of the spacing | none: No existential over data. |
 | `PeriodicBound` | `Xi` | yes | survived twice; the cutoff may depend on the tests, which is weaker than the note and enough for our proof | nonempty premise (Lean); note Main gap §3 | none: Numbers C and seminorms. The lower bound of the vacuum relative to the numerators is part of the leaf. |
 | `PeriodicLimits` | `Xi` | yes | survived twice; it does not follow from `PeriodicBound`: that says nothing about the words of A, and its cutoff depends on the tests | countable dense set of tests and a diagonal sequence | no: Only subsequences may be chosen, and along them all correlation functions must converge. |
-| `PeriodicLocal` | `Xi` | yes | survived twice | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | none: No existential. |
+| `PeriodicLocal` | `Xi` | yes | survived twice, **then repaired 2026-12-30**: the clause `der` did not tie `E` and `X.R0` to `P` (counterexample with `E = 0`, in Lean). It has now the premises `SeparatedWords`, `Derivatives`, `MassZero`, `NullInP` | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | none: No existential. |
 | `NullInP` | `Xi` | yes | survived twice; true only because the mean value of A is subtracted | a field that is 0 in A is a multiple of the field equations | none: No existential. |
 | `SameExpansion` | `Xi` | yes | survived | a mean value that differs between A and P is absorbed by the nonzero one-point values | no: The same coefficients must serve the two functionals ω and ν. It is a clause of the parent, taken verbatim. |
-| `PlusCarried` | `Xi` | yes | survived, again in the weaker form (closeness only); a later round found a wrong case: `X.R0` was free data at positive mass, now tied by `Renorm.atZero` | contact term cancels on the zero modes; shifts by null labels vanish by `NullInP` | none: No existential. |
-| `BoxLimits` | `Energy` | yes | survived; the end points of the interval are not fixed by the almost-everywhere clause, harmless because `slope` closes it | four coupling leaves hold together in a nonzero Lean model (`abstract_family_sat`); on the lattice both partition functions are analytic in the coupling and positive | YES: Clause vacuum only: w = log of the vacuum integral, H = 0. The other clauses fix e and u as lattice limits. |
-| `LargeDeficits` | `Energy` | yes | survived | `abstract_family_sat` (Lean); the fixed first volume goes into the constants | YES: Clauses meas and rare hold with H = 0; then growth says that e is bounded, which is stronger than the note. |
-| `EnergySign` | `Energy` | yes | survived; the null set may depend on the bound and on the period, countably many are enough | `abstract_family_sat` (Lean); note Lemma 7 and Theorem 2 | none: No existential; its strength depends on the free H of Boxes. |
-| `RatioVolume` | `Energy` | yes | survived; it is the corollary of the note, the one-step recursion is inside its proof | `abstract_family_sat` (Lean); continuous functions on a compact interval | none: No existential; u is fixed by BoxLimits.ratio. |
-| `BoxFlux` | `Energy` | yes | survived two attacks; sign, order of indices, seam and contact terms checked | a programme with nonzero vacuum integral satisfies it with the other energy leaves (Lean, `programme_energy_sat`) | YES: With Choice P.tr the energy tends to 0 and κ is bounded, so κ = 0 works: the leaf is zero lattice flux. |
-| `OddCurrents` | `Energy` | yes | survived; cannot be derived from the other leaves (Lean: `built_and_oddConserved_independence`) | an identity of labels in the limit, true in a mixture and without zero energy | none: No existential. |
-| `FluxAtRealTime` | `Energy` | yes | survived; sign and factor checked for the free Weyl fermion | the review gives a paper argument that needs no Lorentz covariance of the currents: the jump of the smeared function has derivative 0, so it is constant; offered to upstream | none: No existential. |
+| `PartitionHolomorphic` | `Split/Partition` | yes | routine, closed; not proved here | the coupling occurs only in the exponent of the Wilson weight, link space is compact | none |
+| `PartitionBound` | `Split/Partition` | yes | the bound of `PartitionSize`, same place in the notes. The part for the twisted boundary condition is claimed by upstream on #1686, paper | as `PartitionSize` | not checked |
+| `PartitionSize` | `Energy/Family` | yes | survived; in `final_of_lattices` it follows from the two rows above | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
+| `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
+| `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
+| `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
+| `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
+| `TwoBoxes` | `Energy/Family` | yes | survived | for the lattices of the notes `side` and `size` are proved, and `coupling` is the leaf `CouplingShift`; the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
+| `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
+| `EnergyNonneg` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
+| `FluxNonneg` | `Energy/Family` | yes | survived | the Pfaffian is nonnegative at mass 0 | not checked |
+| `AnalyticMoment` | `Energy/Family` | yes | survived | constant function 1; the attack gives a complete proof on paper (see the energy table) | not checked |
+| `FamilyAnalysis` | `Energy/Family` | yes | survived | model `e = 1/(i+1)`; the attack checked the seven steps on paper | not checked |
+| `FluxFormula` | `Energy/Flux` | yes | **refuted, then repaired 2026-12-30** (Lean proof of the failure by the reviewer): if `h = 1` on the whole box, its derivative vanishes there and the flux is 0. Now `h` and `g` are fixed before the period, as in `BoxFlux`. A version with the support of `h` inside the box survived the second attack; the present text is weaker | Vacuum energy (9)-(14) with `κ_i = ± a_i`; `overlap_flux_fixed_period_dec30.md` (2) with `κ_i = -a_i` | not checked |
+| `ConservedBeside` | `Energy/Odd` | yes | survived; for the empty word it is exact | free massless fermion: Weyl equation | not checked |
+| `FluxAtRealTime` | `Energy` | yes | survived; sign and factor checked for the free Weyl fermion | the review gives a paper argument that needs no Lorentz covariance of the currents: the jump of the smeared function has derivative 0, so it is constant; now proved in Lean by upstream (#1933) | none: No existential. |
 
 ## Wanted for `FixedPeriodBound` and `LimitBound`
 
@@ -156,15 +189,18 @@ smeared fields minus the scalar of the notes, gluino mass 0. No leaf has a Lean 
 | `Grid` (B1) | On the chosen trajectory the first spacing `a₀` is a multiple of every `a N`, and the periods are `2H` cells of side `2 m a₀` with `m` as large as we want. | OA `overlap_schedule_common_dec26.md` (1), (4), blob `c07cdcd69795530093b3566ba10ce8640ca61923`; OA `overlap_schedule_limits_dec26.md` §3, blob `6cb1cb6755310124994ad9b99596bf95b2c66336`; same trajectory for the other nodes: OA `overlap_gap_application_dec27.md` §1, blob `73c0755ff6ccb44c5aed0196ce2dcff814558b8f` | none | one trajectory of our type with the selected periods; elementary | nobody |
 | `GridTranslation D.raw` (B3) | The expectation of a word of fields **without subtraction** does not change under a translation by a vector of `a₀ ℤ⁴`, exactly, if no support crosses the seam. The scalar is a separate condition, `ScalarTranslation D` in the choice `Renorm`; `gridTranslation_of_raw` joins them (`Shift.lean`). | OA `overlap_schedule_translations_dec26.md` (3), blob `5f988c639db34254db83b538ce41e709b3d2a66e` | none found | invariance of the Haar measure, the action and the Berezin integral of U01 under a lattice shift, with the spin sign at the seam; true for every `D` with `Grid D` | **upstream**: proved in Lean in [#1832](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832), not merged; its `verify.py --objects` passed here |
 | `SeamTranslation D.raw` (B3') | As B3, but each field may also go back into the box by its own number of periods, with one sign for each odd field and each passage through the seam. `Chessboard` needs it for the reflections in all cell walls. It contains B3 (`gridTranslation_of_seam`); `seamTranslation_of_raw` adds the scalar (`Seam.lean`). | OA `overlap_schedule_translations_dec26.md` (3) for the shift; the notes use the cyclic form without a proof (Operators, Lemma 1 (17)) | none found | the same change of variables as for B3, with the sign of the gluino; true for every `D` with `Grid D` | **upstream**: proved in Lean in [#1832](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832), not merged; its `verify.py --objects` passed here |
-| `ReflectionPositive` (B4) | For words in the positive half of any axis the matrix of `W0 (Θ F_i · F_j)` is positive up to an error that vanishes with the cutoff. | OA `overlap_schedule_reflection_dec26.md` §1 Claim (1), §5 (13), (14), blob `beb174559c379ad9e4ffc9b8e89671e49aeee1ba`; conditional | none for the overlap action | the step from the plane `(k+1/2) a₀` of the note to the coordinate plane 0 (lattice shift with the averaged scalar, then a shift by `a/2`) is not written | nobody |
-| `FilledCells` (B6) | The expectation of a word with at most `k` fields in each cell of the torus is at most `K^(number of cells)`, `K` independent of period and cutoff. Two steps with one scalar `u`: `VacuumLower u` (`\|Z\| ≥ exp(u - C side⁴)`) and `FilledNumerator D u` (the undivided integral is at most `e^u K^(number of cells)`); `filledCells` puts them together. **Not split further:** #1766 (merged, `ef87d570d`) proves in Lean the steps after the renormalization group estimates (recursion, sums, extraction) and ends in this statement (`XuGap.Filled.cell_bound`). Its hypothesis "there is a representation" is equivalent to `FilledNumerator`, by a trivial choice of the expansion, so it is not a smaller leaf. **Missing:** (i) the actual expansion, with entries, sheets and terms fixed by definitions (on paper: `post100_actual_physical_source33_20261230/B7`); (ii) its identity with the numerator; (iii) **the field dictionary**, a separate obligation about the chosen `D.R`: the single field of the notes is `D.R.smear` minus the scalar `D.z`; (iv) the estimates `Sources` and `Account` of #1766. Cell walls: the unshifted cells of that note are ours. | OA `overlap_schedule_operators_dec26.md` Prop. 1 (11), blob `5fdc4007b02847b5bae766d53876d553a19fee4e` (shortest: density at level 0, no observation); or OA `overlap_schedule_limits_dec26.md` §3 (2)-(7), §2 (1); conditional; first step: OA `overlap_schedule_common_dec26.md` §1 (3), conditional | Lean `XuGap.Filled.cell_bound` (#1766), conditional on `CellSources` and `VacuumLower`; scalar recursion: Lean `OriginalMixedScaleVolume944`, `OriginalMixedScaleBootstrap944`; #1721 `B1` (empty word only, paper); #1724 rough packing; #1726 rare flags; #1731 `NP/U1-actual-canonical-fixed-resolution-…` (paper: period-uniform bound at one fixed resolution, canonical fields only) | the estimates of U03 and U04 for the actual integral. From them the notes prove the bound with fields in every cell, constant uniform in the period, already divided by `Z` (audit in #1757, on paper). For the first step #1721 `B1` takes the Common lower bound as an input, so it is no independent proof | upstream (Dot), claimed on #1686, 2026-12-29 23:49 UTC; needs `VacuumLower` with the same `u` |
-| `MassComparison` (B7) | At a fixed period the words with mass `m = a ρ` and their own subtractions have the same cutoff limit as the massless words, uniformly on bounded test functions. The scalar of `P.R` is `tiedScalar`: each single field has the mean value that it has in the notes (`scalar_unique`: there is no other choice, up to an error that tends to 0). | #1628 `mass_gap_d01_common_residual_trajectory_20261229/products.md` §4 (4), blob `66517c580bb313e7e39b2dd7e772f139223d7f7b`; `limits.md` §1, blob `5d190d946f525ee1dacea313d1352155faa1e392`; conditional | that packet (paper) | (4) is for retained vectors at a fixed stop; `limits.md` §1 goes to the microscopic words. No Lean. Not needed if the trajectory has mass 0 | D01 |
+| `ReflectionPositiveO` (B4) | For words in the positive half of any axis the matrix of `W0 (Θ F_i · F_j)` is positive up to an error that vanishes with the cutoff. | OA `overlap_schedule_reflection_dec26.md` §1 Claim (1), §5 (13), (14), blob `beb174559c379ad9e4ffc9b8e89671e49aeee1ba`; conditional | none for the overlap action | the step from the plane `(k+1/2) a₀` of the note to the coordinate plane 0: the limit at a fixed period is invariant under real translations (#1913 §2, merged, accepted conditionally in #1920) | nobody |
+| `FilledCellsO` (B6) | The expectation of a word with at most `k` fields in each cell of the torus is at most `K^(number of cells)`, `K` independent of period and cutoff. Two steps with one scalar `u`: `VacuumLower u` (`\|Z\| ≥ exp(u - C side⁴)`) and `FilledNumerator D u` (the undivided integral is at most `e^u K^(number of cells)`); `filledCells` puts them together. **Not split further:** #1766 (merged, `ef87d570d`) proves in Lean the steps after the renormalization group estimates (recursion, sums, extraction) and ends in this statement (`XuGap.Filled.cell_bound`). Its hypothesis "there is a representation" is equivalent to `FilledNumerator`, by a trivial choice of the expansion, so it is not a smaller leaf. **Missing:** (i) the actual expansion, with entries, sheets and terms fixed by definitions (on paper: `post100_actual_physical_source33_20261230/B7`); (ii) its identity with the numerator; (iii) **the field dictionary**, a separate obligation about the chosen `D.R`: the single field of the notes is `D.R.smear` minus the scalar `D.z`; (iv) the estimates `Sources` and `Account` of #1766. Cell walls: the unshifted cells of that note are ours. | OA `overlap_schedule_operators_dec26.md` Prop. 1 (11), blob `5fdc4007b02847b5bae766d53876d553a19fee4e` (shortest: density at level 0, no observation); or OA `overlap_schedule_limits_dec26.md` §3 (2)-(7), §2 (1); conditional; first step: OA `overlap_schedule_common_dec26.md` §1 (3), conditional | Lean `XuGap.Filled.cell_bound` (#1766), conditional on `CellSources` and `VacuumLower`; scalar recursion: Lean `OriginalMixedScaleVolume944`, `OriginalMixedScaleBootstrap944`; #1721 `B1` (empty word only, paper); #1724 rough packing; #1726 rare flags; #1731 `NP/U1-actual-canonical-fixed-resolution-…` (paper: period-uniform bound at one fixed resolution, canonical fields only) | the estimates of U03 and U04 for the actual integral. From them the notes prove the bound with fields in every cell, constant uniform in the period, already divided by `Z` (audit in #1757, on paper). For the first step #1721 `B1` takes the Common lower bound as an input, so it is no independent proof | upstream (Dot), claimed on #1686, 2026-12-29 23:49 UTC; needs `VacuumLower` with the same `u` |
+| `MassComparisonO` (B7) | At a fixed period the words with mass `m = a ρ` and their own subtractions have the same cutoff limit as the massless words, uniformly on bounded test functions. The scalar of `P.R` is `tiedScalar`: each single field has the mean value that it has in the notes (`scalar_unique`: there is no other choice, up to an error that tends to 0). | #1628 `mass_gap_d01_common_residual_trajectory_20261229/products.md` §4 (4), blob `66517c580bb313e7e39b2dd7e772f139223d7f7b`; `limits.md` §1, blob `5d190d946f525ee1dacea313d1352155faa1e392`; conditional | that packet (paper) | (4) is for retained vectors at a fixed stop; `limits.md` §1 goes to the microscopic words. No Lean. Not needed if the trajectory has mass 0 | D01 |
 
 **#1787 against `FilledCells`** (draft, head `c649356c5`, `mass_gap_u04_actual_ward_gram_20261230`; upstream U04 owns it; read, not compiled by us). It proves in Lean
 an exact square of the undivided integral of ordered gluino rows as a determinant, also when the vacuum of a link field is 0. From **one open input**, the trace
 estimate `PowerProfile` (or `SlotSource`) with constants uniform in cutoff and period, `many_rows` bounds every ordered word of at most `k₀` rows per cell, each of
 physical length at most `L`, by a constant to the power of the number of cells, divided by the vacuum.
-- *What would follow from the trace estimate:* the vacuum integral is positive on each lattice; and the bound of `FilledCells` for words of **linear** gluino rows.
+- **This route is closed.** `mass_gap_u04_spectral_pressure_obstruction_20261230` (merged, conditional) shows that the uniform trace estimate fails on this trajectory. The
+  tests of that argument read the whole link field. The test functions of `FilledCells` and `FilledNumerator` are fixed smooth functions with bounded derivatives and separated
+  supports and cannot see the link field, so the leaf itself is not refuted.
+- *What would have followed from the trace estimate:* the vacuum integral is positive on each lattice; and the bound of `FilledCells` for words of **linear** gluino rows.
   Take `u = log` of the vacuum: then `VacuumLower u` is trivial and the bound is `FilledNumerator` for such words.
 - *No label of ours is such a word.* One gluino is not gauge invariant, so each label in `D.G` has at least two gluinos, or clovers, or both. No instance of `FilledNumerator`
   follows directly, except the empty word, which is trivial for this `u`.
@@ -174,49 +210,41 @@ physical length at most `L`, by a constant to the power of the number of cells, 
 - *What stays of `VacuumLower`* for the scalar `u` of the notes: the trace estimate compares the vacuum with the positive integral `Z_a`; a lower bound
   `Z_a ≥ exp(u - C cells)` is a separate statement. It is easier in one point: the integrand of `Z_a` is positive and has no zero modes.
 
+The names with `O` are about the ordered fields of the notes; the plain versions without `O` follow from them and `Ordered.Contact` (`Ordered/Root.lean`, `plain_of_ordered`).
+
 The estimates behind B4 to B7, one by one: `INPUTS.md`. B5 is no longer a leaf: for a free `u` it is empty (`Model.vacuumLower_free`), and the two steps for some `u` say the same as `FilledCells` (`Model.filled_iff`).
 
 Not wanted for these two bounds: upstream's U09, and any estimate of the difference of two flag histories.
 
 ## Leaves of the one renormalization `P.R`
 
-Lean: `LatticeDag/SameLimit.lean`, `LatticeDag/Prescriptions.lean`, namespace `LatticeDag.OneMap`. Notes are in `n1/research/overlap_adjoint_20261205/`.
-Proved: from `Prescriptions` and `ReflectedIntegral` there is one map `P.R` that commutes exactly with the four lattice reflections and with fermion
-parity, has all fields of the prescriptions modulo fields that are 0 in the limit, and sends the label of `φ` to the plus bilinear (`exists_one`).
+Lean: `LatticeDag/SameLimit.lean`, `LatticeDag/Renorm.lean`, namespace `LatticeDag.OneMap`. Notes are in `n1/research/overlap_adjoint_20261205/`.
+Proved: a map can be made to commute exactly with the four lattice reflections and with fermion parity, for all dimensions, and the plain and the ordered map can be made together (`exists_levels`).
 
 | leaf | what to show | paper proof | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
 | `ReflectedIntegral` | On each finite lattice the reflected word in the opposite order has the complex conjugate correlation function, for the overlap operator with the antiperiodic seam | `overlap_schedule_reflection_dec26.md` §5 before (13); `overlap_antiperiodic_hierarchy_dec25.md` §4 | none | a finite change of variables in the links (Haar measure) and in the gluino (Berezin integral); no estimate | **upstream**: proved in Lean in [#1832](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1832), not merged; its `verify.py --objects` passed here |
 
-**`Prescriptions` is not a leaf.** It lists the properties that the fields of the notes have (one map for each highest dimension, exact symmetry only modulo
-fields that are 0 in the limit). Its data are free, so "some data have these properties" is equivalent to the conclusion of `exists_one`
-(`Checks/Trivial.lean`, `prescriptions_iff`). **Missing first is a definition:** the prescriptions of the notes as polynomials `Raw` in Lean. Then the
-properties are a leaf: `overlap_fields_all_dimensions_dec25.md` Theorem 4 (b); `overlap_schedule_older_fields_dec26.md` Theorem 2 (b), (c), (9), only up to dimension 9/2;
-`overlap_schedule_reflection_dec26.md` §5 (13), (14), conditional on the RG estimates. Owner: nobody. `ReflectedIntegral` is used for `exists_one` only.
+**`Renorm` is a choice, not a leaf.** It lists what is asked of the maps: covariant (proved possible, `exists_levels`), the same coefficients in `X.R0` and `D.R`, a scalar `D.z` that respects lattice translations,
+and `plus`: at mass zero the label of the plus bilinear goes to `X.Z` times the bare bilinear (MG Twisted pair (2), "the exact identity"). The older route by one prescription for each highest dimension is no longer used, so
+no leaf depends on a definition of these prescriptions. `ReflectedIntegral` is used only to show that the reflection of a null field is null.
 
-### `ContactIsLower`: contact terms from dimension 7 on
+### `Contact`: from the ordered fields of the notes to ordinary polynomials
 
-**The gap.** The notes order each field by itself: they remove the contractions between two gluinos of one field. For dimension
-at most 5 this changes a field of type `Raw` by a number only, which the subtraction of the mean value removes. For dimension 7 it does not
-(`post100_actual_physical_source34_20261230/NP`, the note on low weights and the one on the alternating link field): there is a link field on which
-every clover vanishes, but the contraction is not constant. So the ordered field of the notes is not a polynomial `Raw` plus a number, as a function of the link field.
-- *Does this contradict a leaf?* No. The leaves ask for a map `P.R` with values in `Raw` whose correlation functions have a limit. The example compares two
-  functions before the integration, and the authors say so. Two fields may differ there and have equal limits; `null` in `SameLimit.lean` is this relation.
-- *What it takes away:* the notes prove the estimates for the ordered fields. For labels of dimension 7 and more they are therefore no proof for a field
-  of type `Raw`. This concerns every leaf about all labels at once, first `FilledCells` and `Prescriptions`; not the plus bilinear (dimension 3).
-- *Leaves touched* (they speak about all labels, so also about dimension 7 and more): `FilledCells`, `ReflectionPositive`, `MassComparison`; `PointFunctions`,
-  `Translations`, `Rotations`, `Derivatives`, `ReflectionPositivity`, `ManyFields`, `FreeLimit`, `SectorFreeLimit`, `FieldEquations`; `SeparatedWords`, `EuclideanWard`,
-  `MassZero`, `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal`, `NullInP`, `SameExpansion`, `PlusCarried`; and the step `Prescriptions`. Not touched: exact statements on one
-  lattice (`GridTranslation`, `ReflectedIntegral`), the leaves about the multiplet (dimension at most 4), and the leaves about a limit theory.
-- *Smallest statement that would close it,* **`ContactIsLower`** (no paper proof found; not in Lean, because the ordered fields are not defined there). Let `P` be a gauge
-  invariant polynomial `Raw` of dimension `n/2` and `:P:` the same polynomial without contractions inside. There are finitely many `Raw` polynomials `Q_j` of lower
-  dimension and numbers `b_j`, `b_0`, which depend on the cutoff but **not on the link field**, with `|b_j|` at most the power of `1/a` given by the dimensions (up to
-  logarithms), so that the rest `ρ = P - :P: - Σ b_j :Q_j: - b_0` is negligible: if one field of a filled word is replaced by the smeared `ρ`, the undivided integral is at
-  most `η e^u K^(number of cells)`, where `η → 0` with the cutoff at a fixed period.
-  Then the estimates pass from ordered to ordinary fields by a change of the lower subtractions in `P.R`, by induction on the dimension.
-- *First case to try:* two gluinos and four differences (dimension 7). There the contraction is an average of traces of closed loops of four links.
-- *The other way out:* `smear` reads the ordered field. That changes the definition in `LatticeGap/Limit.lean` (#1713) and needs a review of the final statement.
-- Separately, `overlap_fields_all_dimensions_dec25.md` §1 says that the estimates on marked arrays are used for order 5 and are not yet read for higher order.
+**The gap.** The notes order each field by itself: they remove the contractions between two gluinos of one field. `Final` uses the plain polynomial. The two differ by
+contractions, which depend on the link field from dimension 7 on.
+
+**How the leaves treat it.** Six leaves about the large torus are stated for the ordered fields, as in the notes: `FilledCellsO`, `ReflectionPositiveO`, `MassComparisonO`, `ManyFieldsO`, `SeparatedWordsO`,
+`EuclideanWardO`. One leaf, `Contact`, says that plain and ordered words have the same cutoff limit at each fixed period, at both masses. `plain_of_ordered` proves the plain versions from
+these seven. The leaves about limits speak about the limit functions only, so they do not see the difference.
+
+| Lean name | wanted | paper source | closest merged theorem | what is missing | who |
+|---|---|---|---|---|---|
+| `Contact` | words of the plain fields `P.R`, `D.R` minus words of the ordered fields tend to 0 with the cutoff, at a fixed period, uniformly in the tests, for labels in `D.G` | #1884 Theorem 3 (12), merged with [#1896](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1896), accepted conditionally on the marked estimates of November; without cells: [#1910](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1910) Theorem 2, part A (merged, accepted conditionally in #1916); positive mass: #1884 §5, conditional on D01 | `plus_contact` (one identity for the inverse of the overlap operator) | Lean; the estimates | upstream |
+
+- *The small torus.* `PeriodicBound`, `PeriodicLimits`, `NullInP` stay about plain fields. #1910 Theorem 2 (merged, accepted conditionally in #1916) proves that there plain and ordered words have the same limits as well.
+- *One choice.* `OneMap.exists_levels` proves that the plain and the ordered map can be made together: covariant, for all dimensions, with the same splitting of the labels.
+- *Marked arrays:* `overlap_order_marks_dec26.md`, Propositions 1 and 2, cover arrays of each fixed order.
 
 ## Leaves of Tie, NullFields, FieldOperators, GradedLocality, LorentzRestored, FieldsInSectors
 
@@ -249,27 +277,27 @@ Notes are in `n1/research/overlap_adjoint_20261205/`. Short names:
 | `Rotations` | covariance under Spin(4), also of the adjoint | Symmetry Prop. 1, Thm 2 (b), §9; Rotations | `originalRNMultiplierRep851` (dab7a7357) | the representation is a hypothesis there | nobody |
 | `Derivatives` | the derivative of a renormalized field is a renormalized field | Field equations Cor. 1 | none | all; the note needs fields normalized at a small scale (§5), which depends on the dimension; one `P.R` for all dimensions is in **no note** | nobody |
 | `ReflectionPositivity` | positivity, reality and boundedness for words of fields, with an adjoint on labels | Limits Thm in §1, §5 (11); Translations (10); Operators §1; Reflection | `OriginalU05OSGramLimit851` | words of links and gluinos there, not `P.R.field` | upstream U05 |
-| `ManyFields` | k separated fields of the notes, at mass 0, are bounded by one factor for each field and one for the volume, in norms without weight. Stronger than `FilledCells` in the power of the distance | Operators Prop. 1 (11) | none | all | nobody |
-| `Chessboard` | `ManyFields`, with reflection positivity on the torus and the grid, all at mass 0, gives the bound of one field between two states; `MassComparison` carries it to `P.R`. The cyclic translations of cells are the leaf `SeamTranslation`. All premises are in the statement, so it can be proved for every programme; no renormalization group | Operators Lemma 1 (17), Prop. 2 (18), Thm 1 (1); Limits §4 | `OriginalU05OSContractionScalar851`; `Chess.one_cell` here has the step for one cell | the step for one abstract contraction only | nobody |
-| `FreeLimit` | at short distance fields, rescaled by their canonical dimension up to a small power, have independent two-point functions, as in the free theory | Short distance Thm 1 (9); Field equations Lemma 1 | none | all; same condition on `P.R` as `Derivatives` | nobody |
-| `FieldEquations` | up to each dimension there are at least as many null fields as in the free theory | Field equations Thm 1 | none | all | nobody |
+| `ManyFieldsO` | k separated fields of the notes, at mass 0, are bounded by one factor for each field and one for the volume, in norms without weight. Stronger than `FilledCells` in the power of the distance | Operators Prop. 1 (11) | none | all | nobody |
+| `Chessboard` | `ManyFields`, with reflection positivity on the torus and the grid, all at mass 0, gives the bound of one field between two states; `MassComparison` carries it to `P.R`. The cyclic translations of cells are the leaf `SeamTranslation`. All premises are in the statement, so it can be proved for every programme; no renormalization group | Operators Lemma 1 (17), Prop. 2 (18), Thm 1 (1); Limits §4 | `OriginalU05OSContractionScalar851`; `Chess.one_cell` here has the step for one cell | the step for one abstract contraction only | claimed by upstream on #1686 |
+| `FreeLimitLevel` | at short distance the fields of the notes at a small scale (sums of labels on derivatives of the test function), rescaled by their canonical dimension up to a small power, have independent two-point functions, as in the free theory | Short distance Thm 1 (9); Field equations Lemma 1 | none | all; `freeLimit_of_level` turns it into the form that the nodes use | nobody |
+| `FieldEquations` | up to each dimension there are at least as many null fields as in the free theory | Field equations Thm 1 | `free_rank_seven` (#1957) | proved there for dimensions 3 and 7/2: the free theory has no null field there. Open from dimension 4 (weight 8) on, by the estimate of the note | nobody |
 
 ### Closed: from Euclidean functions to operators (no lattice)
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `WordSpace` | the Hilbert space of words at positive times | Operators §1; Generation §1 | `originalU05OSCompletion851` (3341582b6) | the form on words of fields as input; short | upstream U05 |
-| `PoincareAction` | the Poincaré group acts, invariant vacuum, spectrum in the forward cone | Generation Cor. 2; Forward cone Thm 2; Symmetry Thm 4 (b) | `originalU05ConeBandsAssemble851` (ae5e567dc), `originalRNMultiplierRep851` | cone bands and multiplier are hypotheses; no Euclidean rotations | upstream U05, U06 |
-| `RealTimeFields` | fields as operators at real time with energy bounds; null labels give zero | Operators Thms 1, 2, (1)-(5) | `originalU06ActualSmear_adjoint851` (59425a255) | one bounded observable only | nobody |
-| `CovariantCyclic` | the Lorentz group moves the fields; local vectors are dense in the norm (all powers of the energy follow, #1762) | Operators Thm 3 (a) (6), (c) | `originalRNMultiplierRep851` | no fields there | nobody |
-| `TubeContinuation` | vacuum expectation values continue to the tube, with values `G` at Euclidean points | Operators §6 (26), Thm 3 (c) | `LatticeGap.continues_unique` (ours) | existence | nobody |
-| `Swap` | two neighbours at spacelike distance can be exchanged in vacuum expectation values | Operators Thm 3 (b), set (27) | `actualRNGraphLaw_local` (66d5dbeea) | it assumes that the bounded operators commute | nobody |
+| `WordSpace` | the Hilbert space of words at positive times | Operators §1; Generation §1 | `originalU05OSCompletion851` (3341582b6) | the form on words of fields as input; short | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
+| `PoincareAction` | the Poincaré group acts, invariant vacuum, spectrum in the forward cone | Generation Cor. 2; Forward cone Thm 2; Symmetry Thm 4 (b) | `originalU05ConeBandsAssemble851` (ae5e567dc), `originalRNMultiplierRep851` | cone bands and multiplier are hypotheses; no Euclidean rotations | proved on `main` |
+| `RealTimeFields` | fields as operators at real time with energy bounds; null labels give zero | Operators Thms 1, 2, (1)-(5) | `originalU06ActualSmear_adjoint851` (59425a255) | one bounded observable only | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
+| `CovariantCyclic` | the Lorentz group moves the fields; local vectors are dense in the norm (all powers of the energy follow, #1762) | Operators Thm 3 (a) (6), (c) | `originalRNMultiplierRep851` | no fields there | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
+| `TubeContinuation` | vacuum expectation values continue to the tube, with values `G` at Euclidean points | Operators §6 (26), Thm 3 (c) | `LatticeGap.continues_unique` (ours) | existence | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
+| `Swap` | two neighbours at spacelike distance can be exchanged in vacuum expectation values | Operators Thm 3 (b), set (27) | `actualRNGraphLaw_local` (66d5dbeea) | it assumes that the bounded operators commute | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
 
 ### About the sectors
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `SectorFreeLimit` | the same in almost every sector | Sectors §6, proof of Thm 5, (14); two steps are ours, see the docstring | `mass_gap_h1_native_point_transfer_20261228/SelectedSectors.lean` | no statement there that fields are not zero | upstream, `SelectedSector` (Issue 305, comment 8200807858); do not start without them |
+| `SectorFreeLimit` | the same in almost every sector | Sectors §6, proof of Thm 5, (14); two steps are ours, see the docstring | `mass_gap_h1_native_point_transfer_20261228/SelectedSectors.lean` | no statement there that fields are not zero | **upstream**: writes the reduction to two limits (the mean and the variance of the averaged product) in Lean ([#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686)); the two limits are the core |
 
 For the owner of `SelectedSector`: `LatticeGap/ValueSquared.lean` (proved, ours) may be useful for the scalar square.
 
@@ -294,9 +322,9 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 | `Reflection` | the adjoint exchanges φ, φ̄ and the spin-3/2 parts of J, J̄; Θ is real | `overlap_stress_generators_dec26.md` (fab02bb685) Lemma 1 (b); Operators Thm 2; `overlap_schedule_sectors_dec26.md` (6796a97586) after Thm 4; `mass_gap_20261227/gap_sector_dec27.md` (83446d92ef) §1 | none | all | nobody |
 | `PowerDecay` | without an anomaly `⟨φφ̄⟩` at distance r is `O(r^{2+c})` smeared, `c > 0` | Algebra Lemma 3 (24), Prop 1 (27), proof of Thm 3 (30), (31) | `MultipletChart.anomaly_nonzero` | it reads the conclusion off a structure field | nobody |
 | `LogLower` | `⟨φφ̄⟩` smeared at distance r is `b r²/(log r)²`, `b ≠ 0` | `overlap_running_witness_dec25.md` (fc25eb5e0e) Thm 2 (19), first line | none | all | nobody |
-| `ChargeWitness` | one localized current per region whose commutator with every field is the varied field | Operators Thm 4 (b), (9) with (8); `overlap_norm_charges_dec26.md` (1e98715c10) (1) | `LocalStress.stress_from_one` (#1725) uses it | nothing produces it | nobody; user of it: #1725 |
+| `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | proved in Lean by upstream, PR to follow |
 
-Not leaves any more: `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
+Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
 ## Wanted: leaves of `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring`
 
@@ -311,13 +339,11 @@ Ring = `overlap_chiral_ring_relation_dec27.md` (4629843c), Charge = `overlap_sch
 | `SpinTable` | Type (0,1) occurs at most once up to dimension 4, and a highest (0,3/2) vector of dimension 7/2 has nonzero `Q̄_+` variation. | Curl §1, proof of (c); Symmetry, Theorem 3 (a), (c); checker of Curl | `CommonRing.CurlLine` | its fields `mult`, `first`, `top` are assumptions; needs the count of labels modulo null fields | nobody |
 | `SquareNotClosed` | If the anomaly is not zero, `Q̄_- B ≠ 0` for each nonzero left scalar `B` of dimension 4 and right weight 2. | Curl, Theorem 1 (a), (b), §§2-5 | `CommonRing.ThinShell`, `ThinSignal`, `ThinScale` | detector, change of frame and nonzero coefficient for the fields of `T` | nobody |
 | `InfinitesimalExact` | The derivative at zero of the left rotations `up t`, `lo t` of a closed label is `Q̄_-` of a label one half lower in dimension. | Ring, Theorem 1 (a), §§2-4 | `XuGap.RotationCollision.RotationShell.point_rotation` | the shell, its Ward identities and its remainder for the fields of `T` | nobody |
-| `EuclideanExpansion` | Two fields at short Euclidean distance are a number plus one field beside all separated words, with covariant, continuous, power-bounded coefficients. | Expansion, Theorem 1 (2), (26), Proposition 3; Energy (20) | `CommonRing.ShortExpansion`, `WindowExpansion` | expansion at points from the actual theory; covariance | nobody |
-| `EnergyRemainder` | Such an expansion holds on the time-zero plane between powers of `1+H`. | Energy, Theorem 2 (4)-(6); uniqueness in Expansion, Theorem 1 | none | all | nobody |
+| `EuclideanExpansion` | Two fields at short Euclidean distance are, to each order, a number plus one field beside all separated words, with covariant, continuous, power-bounded coefficients; and the remainder is bounded between powers of `1+H` on the time-zero plane. | Expansion, Theorem 1 (2), (26), Proposition 3; Energy (20), Theorem 2 (4)-(6) | `CommonRing.ShortExpansion`, `WindowExpansion` | expansion at points from the actual theory; covariance | nobody |
 | `NeutralExact` | There is a charge modulo four, and a closed neutral scalar of dimension at most 6 is `Q̄_-` of a left scalar of right weight one half. | Charge §4; Ring, Theorem 1 (b), §5, and Theorem 2 | `CommonRing.NeutralShell.exactness` | ranks and coefficients are assumptions there | nobody; same content as `Xi.ChargeFour`, prove once |
-| `NeutralExpansion` | The pair `φφ` has an expansion whose number is the two-point function and whose invariant part is neutral, of dimension at most 6, with a power bound. | Ring §6 "The expansion"; Expansion, Theorem 1 at order 6; Energy (5), (20); Charge §4 | none | after the three leaves of `Expansion`: order 6, centered number, average over the charge | nobody |
-| `AverageClosed` | The invariant part of the `φφ` coefficient has a `Q̄_-` variation that is small like a power of the distance. | Ring §6 "Variation"; Symmetry (3) | `GoT.Proof.ExpansionCompatible` | assumes `SYM T`; average over rotations | nobody |
+| `AverageClosed` | In every theory with nine stated properties the invariant part of the `φφ` coefficient has a `Q̄_-` variation that is small like a power of the distance. | Ring §6 "Variation"; Symmetry (3) | `GoT.Proof.ExpansionCompatible` | closed; average over rotations | claimed by us |
 
-Not leaves: `PairConstant` is proved (`PairConstant.lean`). `Ring.LabelAlgebra` follows from `ChargeScale`, `Charges.LabelAlgebra`, `ChargeSpin` (`labelRules`). `MixtureInjective` (used for `AverageClosed`) follows from the field
+Not leaves: `NeutralExpansion` is proved from `EuclideanExpansion` (`Neutral/Root.lean`). `PairConstant` is proved (`PairConstant.lean`). `Ring.LabelAlgebra` follows from `ChargeScale`, `Charges.LabelAlgebra`, `ChargeSpin` (`labelRules`). `MixtureInjective` (used for `AverageClosed`) follows from the field
 leaves (`FieldNodes.mixtureInjective_of_leaves`).
 
 ## Wanted: 12 lemmas for `Disintegration`, `SectorExpansion`, `SectorContinuation`
@@ -330,18 +356,18 @@ it is not a published source.
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `LorentzFixed` | A vector fixed by the translations is fixed by the Lorentz group. | OA Theorem 1, §2; from real time to Euclidean words: R3 step 2 only | `actualCommonLorentz_extension` | it assumes this (`hFix`); the OA proof starts from Euclidean words, we have a real-time `Theory`. The reviewer gives the step in outline: continue to Euclidean points, rotate by 2π | U10 |
-| `CentralMeasure` | The projections of the commutant form a measure on a standard space, and `Ω` generates all vacua under them. | OA Theorem 2 (a), (b); §4 (12); R3 steps 1, 3, 4 | `actualCommonGraph_exactAbelian`, `actualCommonCenterPVM_exists` | both are for upstream's selected graph; needed for each `Theory` | U10 |
-| `SectorFibres` | For almost every point a sector with fields, energy bounds and covariance, with the right mean values. Not asked: the cone, the Lorentz invariance of the vacuum, density in the energy norms. | OA Theorem 3 (4), (a); R3 steps 4 to 6 | `mass_gap_u10_actual_RN_selected_typed_sector_dec29` | the relations of the sector are its inputs | U10 |
-| `SectorCharges` | Almost every sector has the supercharges. That they annihilate the vacuum is not asked. | OA Theorem 3 (b); R3 step 6 | `mass_gap_supercharge_domains_and_uniform_sectors_20261229` | done there for noninteracting shells only | U10 |
-| `SectorVacuum` | Almost every sector has one vacuum. The Lorentz invariance of the vacuum is not a premise; it is proved from this leaf. | OA Theorem 3 (c), §4 (12); R3 steps 4, 6 | `mass_gap_u10_actual_RN_groundcut_primitive_20261229` | the vacuum projection of the fibre is an input | U10, U18 |
-| `Localization` | The scalar product over a set of sectors comes from one operator that commutes with energy and fields. | SECTORS Lemma 2 | `actualCommonGraph_exactAbelian` | it does not start from a given decomposition | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010)) |
-| `ProductsConverge` | The product of two fields has a limit at two different points of one time, as a form, continuous in the points. | SECTORS Lemma 4 (a) | `GoT.Proof.PointField` | products; use of locality | **upstream** ([claimed](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8209282010)) |
-| `FieldAtPoint` | One field at a point is a form on smooth vectors. | SECTORS Lemma 4 (b) | `GoT.Proof.PointField` | it is stated for `SYM T`; only bound, spectrum and translations are used | **upstream**: proved in Lean in [#1861](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1861), not merged |
+| `LorentzFixed` | A vector fixed by the translations is fixed by the Lorentz group. | OA Theorem 1, §2; from real time to Euclidean words: R3 step 2 only | `actualCommonLorentz_extension` | it assumes this (`hFix`); the OA proof starts from Euclidean words, we have a real-time `Theory`. The reviewer gives the step in outline: continue to Euclidean points, rotate by 2π | U10; announced by us on #1686 |
+| `CentralMeasure` | The projections of the commutant form a measure on a standard space, and `Ω` generates all vacua under them. | OA Theorem 2 (a), (b); §4 (12); R3 steps 1, 3, 4 | `actualCommonGraph_exactAbelian`, `actualCommonCenterPVM_exists` | both are for upstream's selected graph; needed for each `Theory` | U10; proved in Lean by us, branch `work/central-measure-20261230` |
+| `SectorFibres` | For almost every point a sector with fields, energy bounds and covariance, with the right mean values. Not asked: the cone, the Lorentz invariance of the vacuum, density in the energy norms. | OA Theorem 3 (4), (a); R3 steps 4 to 6 | `mass_gap_u10_actual_RN_selected_typed_sector_dec29` | the relations of the sector are its inputs | U10; proved in Lean by us, branch `work/sector-fibres-20261230` |
+| `SectorCharges` | Almost every sector has the supercharges. That they annihilate the vacuum is not asked. | OA Theorem 3 (b); R3 step 6 | `mass_gap_supercharge_domains_and_uniform_sectors_20261229` | done there for noninteracting shells only | proved in Lean by upstream, #1951 |
+| `SectorVacuum` | Almost every sector has one vacuum. The Lorentz invariance of the vacuum is not a premise; it is proved from this leaf. | OA Theorem 3 (c), §4 (12); R3 steps 4, 6 | `mass_gap_u10_actual_RN_groundcut_primitive_20261229` | the vacuum projection of the fibre is an input | **upstream**: proved in Lean in [#1941](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1941), not merged |
+| `Localization` | The scalar product over a set of sectors comes from one operator that commutes with energy and fields. | SECTORS Lemma 2 | `actualCommonGraph_exactAbelian` | it does not start from a given decomposition | **upstream**: proved in Lean in [#1869](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1869), not merged |
+| `ProductsConverge` | The product of two fields has a limit at two different points of one time, as a form, continuous in the points. | SECTORS Lemma 4 (a) | `GoT.Proof.PointField` | products; use of locality | **upstream**: proved in Lean in [#1876](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1876), not merged; its `verify.py --objects` passed here |
+| `FieldAtPoint` | One field at a point is a form on smooth vectors. | SECTORS Lemma 4 (b) | `GoT.Proof.PointField` | it is stated for `SYM T`; only bound, spectrum and translations are used | **upstream**: proved in Lean in [#1861](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1861), not merged; its `verify.py --objects` passed here |
 | `LimitFormBounded` | A limit of energy-bounded forms is energy-bounded. | SECTORS §3.3, step 1 | `banach_steinhaus` (Mathlib) | the Fréchet space of smooth vectors; from continuity in each variable to joint continuity (Baire) | **upstream**: proved in Lean in [#1857](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1857), not merged; its `verify.py --objects` passed here |
 | `JointSmearing` | A product of smeared fields on `Ω` is one continuous map of a test function of all points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (kernel theorem, quoted in SECTORS §4.1) | `Fields.field_bound` | the kernel theorem for Schwartz functions | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged; its `verify.py --objects` passed here |
 | `ProductsDense` | Products of compactly supported test functions are total in the Schwartz functions of `k` points. | **no paper proof in the notes**; upstream wrote a [proof plan](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686#issuecomment-8207695077) (quoted in SECTORS §4.1) | none | all of it | **upstream**: proved in Lean in [#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833), not merged; its `verify.py --objects` passed here |
-| `TubeFunction` | The vacuum function in the tube, and its Euclidean integral as the distribution at a test function `Ψ f` that is the same for all theories. | SECTORS §4.1, Lemma 5 | `GoT.Lib.Lorentz` | the function in the tube | nobody |
+| `TubeFunction` | The vacuum function in the tube, and its Euclidean integral as the distribution at a test function `Ψ f` that is the same for all theories. | SECTORS §4.1, Lemma 5 | `GoT.Lib.Lorentz` | the function in the tube | **proved in Lean by us** in [#1908](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1908), not merged |
 
 For the author of `SelectedSector` (U18): `LatticeGap.ValueSquared` is proved in `LatticeGap/ValueSquared.lean` and may replace the scalar square step.
 
@@ -352,35 +378,31 @@ A is the large antiperiodic torus with the mass and the renormalization `P.R`. P
 flux, mass 0 and the renormalization `X.R0`. `X.Z` is the scalar in front of the bare plus bilinear.
 `OA` is `n1/research/overlap_adjoint_20261205`, `MG` is `n1/research/mass_gap_20261227`. Notes: MG Twisted pair (`gap_twisted_pair_dec27.md`,
 blob 0f4334c0), MG Periodic functional (`gap_periodic_functional_dec27.md`, blob 5b97cfa5), MG Nonvanishing.
-`TwoPointIsXi` is proved (`Pair.twoPointIsXi` in `XiPair.lean`) and has no leaf. `PlusRenormalized` is proved from the choice of `P.R` and `X.Z` (`Renorm.plus`).
+`TwoPointIsXi` is proved (`Pair.twoPointIsXi` in `XiPair.lean`) and has no leaf. No leaf compares the masses of A here: `MassZero` is proved from `MassComparisonO` and `Contact`
+(`Ordered.near_massZero`, `Ordered.massZero_of_near`). No leaf speaks about the bare plus bilinear beside renormalized fields: by MG Twisted pair (2) the bilinear times `X.Z` **is** the field of one label, exactly, on each lattice.
+This is the clause `plus` of the choice `OneMap.Renorm`, and `Xi.pair_of_exact` proves that the pair of bilinears is the pair of this field in P.
 
 ### About the lattices (`Xi.lean`, `XiSymmetry.lean`)
 
 | Lean name | Task | Paper source | Closest merged theorem | What is missing | Who |
 |---|---|---|---|---|---|
 | `TwistedPair` | Show that the vacuum integral of P has positive real part and that the integral of the pair of plus bilinears is at least `c > 0` times it, `c` independent of period and cutoff. No upper bound is needed | MG Twisted pair (4); conditional on the November estimates | `physical_response` (#1700): positive vacuum and a positive floor of the pair for fixed physical tests; `held_ratio` (25f786f01) | one constant for all periods and cutoffs (the floor of #1700 may tend to 0); the identification of their P, tests and scalar with ours; `held_ratio` assumes its inputs | upstream U14, U15: #1700, #1687, #1491 |
-| `PhiIsPlus` | Show that `φ` of the multiplet is the field of the plus bilinear, up to a factor | OA Supercharge algebra (13)-(16) | none | all | nobody |
-| `MassZero` | Show that the limits of A at the residual mass with `P.R` are those at mass 0 with `X.R0`, for words and for the plus bilinear | #1628 `products.md` §4 (4), `limits.md` §1; conditional | none; `massZero_of_massless` proves the massless case | Lean; the clause for the plus bilinear is not written | D01 |
-| `PeriodicBound` | Bound the separated correlation functions of P with finitely many derivatives of the tests | MG Periodic functional §3 with (1), (4), (5) | `actual_ordered_centered_quotient` (3b47cb135) | it takes the bound as a hypothesis | upstream U16 |
-| `PeriodicLimits` | Choose cutoffs and periods along which all separated words of A and of P converge | MG Periodic functional §1 assertion 1, §3 | `bounded_complex_tests` (2b7858abb), applied in `Map/PeriodicExtraction.lean` | from countably many words to all; for P from `PeriodicBound`, `Periodic.corr_label`, `Periodic.corr_test` | upstream U16 |
-| `PeriodicLocal` | Show for the limit of P: derivative of a field, translations, moving a test by a period | MG Periodic functional §1, §3; OA Field equations Corollary 1 | `PeriodicRows.descend` | it assumes the rows; the approximation of translations by lattice steps | upstream U16 |
+| `PeriodicBound` | Bound the separated correlation functions of P with finitely many derivatives of the tests, uniformly in the period | OA Schedule limits §4 (8); MG Periodic functional §3 with (1), (4), (5) | `actual_ordered_centered_quotient` (3b47cb135) | it takes the bound as a hypothesis | upstream U16 |
+| `PeriodicLimits` | Choose cutoffs and periods along which all separated words of A and of P converge | OA Schedule limits §4 (8) for the words of A that are not ordered in time; MG Periodic functional §1 assertion 1, §3 | `bounded_complex_tests` (2b7858abb), applied in `Map/PeriodicExtraction.lean` | from countably many words to all; for P from `PeriodicBound`, `Periodic.corr_label`, `Periodic.corr_test` | upstream U16 |
+| `PeriodicLocal` | Show for the limit of P: derivative of a field, translations, moving a test by a period; the first has the premises `SeparatedWords`, `Derivatives`, `MassZero`, `NullInP` | OA Field equations Corollary 1 with the choice of #1905, then MG Periodic functional §4; the others: §1, §3 | `PeriodicRows.descend` | it assumes the rows; the approximation of translations by lattice steps | upstream U16 |
 | `NullInP` | Show that a label with zero limit in A has zero limit in P | MG Periodic functional §1 assertion 2, §4 (7); assumed in `periodic.md` (`b5088c37`, #1767) | `PeriodicRows.descend`, `actual_ordered_centered_quotient` | field equations with small remainders are assumed | upstream U16 |
 | `SameExpansion` | Show that A and P have the same expansion of a pair at short distance, with the same field and number | MG Periodic functional §1 assertion 3, §5 (9)-(11) | none for (9) | all | upstream U16 |
-| `PlusCarried` | Show that a field equal to `Z` times the plus bilinear in A equals it in P, in the pair | MG Periodic functional §4 (7), (8); OA Older fields (9), Theorem 2 | `actual_ordered_centered_quotient` | as in `NullInP` | upstream U16 |
-| `SeparatedWords` | Show that words of A with disjoint supports converge to the integrals of the point functions, also if not ordered in time | OA Schedule operators Lemma 2 (b) (24), (25); OA Schedule limits §1 | `actualNativeRow_locality` | the limit | nobody |
-| `EuclideanWard` | Show in A that the flux of a supercurrent around a field is its variation. (That the total variation of a word is zero is proved: `total_of_chargeAction`.) | OA Schedule symmetry Lemma 1 (a), Theorem 1 | `originalU11RawFluxFromActual851` | the limit of the raw fluxes | upstream #1665, #1718, parts at a cutoff |
+| `SeparatedWordsO` | Show that words of A with disjoint supports converge to the integrals of the point functions, also if not ordered in time. Premises: `Choice`, `BoxFlux` | OA Schedule operators Lemma 2 (b) (24), (25); OA Schedule limits §1 | `actualNativeRow_locality` | the limit | nobody |
+| `EuclideanWardO` | Show in A that the flux of a supercurrent around a field is its variation. (That the total variation of a word is zero is proved: `total_of_chargeAction`.) | OA Schedule symmetry Lemma 1 (a), Theorem 1 | `originalU11RawFluxFromActual851` | the limit of the raw fluxes | upstream #1665, #1718, parts at a cutoff |
 
 Satisfiable because:
 
 - `TwistedPair`: the note proves more, with an upper bound, for the intended `Z`. `c` comes before the period and the cutoff. The four plus zero modes give a pair of positive sign, and the vacuum is positive. The tests `X.f`, `X.g` are fixed.
-- `PhiIsPlus`: there is one label `V` with this class, and in the notes `φ` is defined as its field, so the factor is one.
-- `MassZero`: for a massless trajectory proved in Lean. With a residual mass: smaller than every power of the cutoff logarithm at each fixed period. The second clause has the premise `PlusInA`, which excludes an arbitrary `Z`.
 - `PeriodicBound`: the words are divided by the vacuum, so its lower bound relative to the numerators is a part of this leaf. The constants depend on the labels and on the compact sets, not on the period or the tests. The premise makes the supports disjoint on the torus, also across a period. No test in contact.
-- `PeriodicLimits`: compactness, for a countable dense set of tests and a countable spanning set of labels, with a diagonal choice. It is a statement "there are `q`, `e`". The pair of plus bilinears need not converge; `PlusCarried` says that it is close to the pair of the field.
+- `PeriodicLimits`: compactness, for a countable dense set of tests and a countable spanning set of labels, with a diagonal choice. It is a statement "there are `q`, `e`". The pair of plus bilinears is one of these words.
 - `PeriodicLocal`: `v` in `period` is a multiple of `d`, a symmetry of P for gauge-invariant fields (the spin structure of P is periodic). `translate` moves all tests together. All tests stay disjoint in the cube.
-- `NullInP`: the zero label satisfies it. For others the field equation holds in A and P with the same coefficients and remainders that go to zero. It includes the one-point function: the mean of a null field is the same in A and P in the limit.
+- `NullInP`: true for large periods only (#1910), as `Tiny` says. the zero label satisfies it. For others the field equation holds in A and P with the same coefficients and remainders that go to zero. It includes the one-point function: the mean of a null field is the same in A and P in the limit.
 - `SameExpansion`: a free field satisfies it with `D = 0` or a Wick product. `r` is the sequence of spacings; `D` is chosen after the profiles and before the words, as in the node. `ω`, `ν` are determined by the premises on the words that occur, since `read` is onto.
-- `PlusCarried`: the note proves it for the intended field; the counterterms of the bilinear are the same in A and P because both use `X.Z` and `X.R0`. The mean of A at mass 0 is subtracted in both terms.
 - `SeparatedWords`: a Gaussian field has these kernels. Only disjoint supports. See the doubt about equal times in `REPORT.md`.
 - `EuclideanWard`: the free supersymmetric multiplet satisfies it. `F = 1` near `g` and its support avoids the other tests, so no other contact term enters. Zero energy removes the constant contact of `J̄` around `J`.
 
@@ -391,9 +413,9 @@ They do not mention the lattice. All follow MG Nonvanishing; nobody owns them.
 | Lean name | Task | Paper source | Closest merged theorem | What is missing | Who |
 |---|---|---|---|---|---|
 | `ConstantPair` | A bilinear functional of tests that is bounded and vanishes on derivatives is a constant times the two integrals | standard; used in §2 (6) | none | Mathlib has no such lemma for distributions | **upstream**: proved in Lean in [#1849](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1849), not merged; its `verify.py --objects` passed here |
-| `LocalWard` | The Ward identity of `Q̄_-` near one field holds in P, from the common expansion | §1 (2)-(4) | `actual_rotated_scalar_equal` (958d1cada) | the identity in the limit | nobody |
-| `TorusSum` | A conserved odd current with local Ward identity has zero total variation on the torus | §1 (5) | `SeparatedVariation.periodic` (871fd006d) | partition of unity on the torus | **upstream**: proved in Lean in [#1852](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852), not merged |
-| `ShellLimit` | With radial profiles the coefficient of `φφ` becomes invariant under rotations and the charge modulo four, and closed under `Q̄_-` | §3 (8), (9) | `PeriodicRows.periodic_from_null` | the limit argument | nobody |
+| `LocalWard` | The Ward identity of `Q̄_-` near one field holds in P, from the common expansion | §1 (2)-(4) | `actual_rotated_scalar_equal` (958d1cada) | the identity in the limit | **upstream**: proved in Lean in [#1898](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1898), not merged; its `verify.py --objects` passed here |
+| `TorusSum` | A conserved odd current with local Ward identity has zero total variation on the torus | §1 (5) | `SeparatedVariation.periodic` (871fd006d) | partition of unity on the torus | **upstream**: proved in Lean in [#1852](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1852), not merged; its `verify.py --objects` passed here |
+| `ShellLimit` | With radial profiles the coefficient of `φφ` becomes invariant under rotations and the charge modulo four, and closed under `Q̄_-` | §3 (8), (9) | `PeriodicRows.periodic_from_null` | the limit argument | **upstream**: proved in Lean in [#1898](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1898), not merged; its `verify.py --objects` passed here |
 
 Satisfiable because:
 
@@ -420,24 +442,45 @@ lattice theory; `Z_P` is the one with periodic spin and a 't Hooft twist (`Latti
 | Stress | `overlap_integrated_stress_generators_dec26.md` | e14c109aed |
 | Gap application | `overlap_gap_application_dec27.md` | 73c0755ff6 |
 
-### About the partition functions, on one interval of couplings
+### About the partition functions: `Energy/Family.lean`
 
-The upstream theorems in this table (names with 851) are about abstract functions of the coupling. None mentions the lattice.
+`familyLeaves_of_core` proves from these eleven leaves what `choice_of_leaves` needs (`BoxLimits`, `LargeDeficits`, `EnergySign`, `RatioVolume`), for almost every coupling of a slightly shorter interval. The first eight are
+about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuations to a complex disk of couplings, those of the notes. They must be proved for one and the same `S`.
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `BoxLimits` | at a fixed period and almost every coupling, `Z_A` (normalized), `Z_P/Z_A` and `e` have limits, the first two positive | Vacuum energy Lemmas 2, 3, 5, Prop. 1 (13), (14) | `originalU05RatioTraceLog851`, `originalU05RatioShiftLimit851` | derivative and convergence are hypotheses there; the local estimates for the twisted ensemble | nobody |
-| `LargeDeficits` | large deficits are rare; `e` is at most a small power of `exp(deficit)` | Vacuum energy Lemma 6 (a), (b) | `originalU05AnalyticDeficitMoment851`, `OriginalU05AdaptiveNormalization851` | the factorization of `Z_A`; the small cells (19)-(21) | nobody |
-| `EnergySign` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |
-| `RatioVolume` | `log(Z_P/Z_A)`/volume tends to 0, uniformly in the coupling | Vacuum energy (15)-(18), Prop. 2, Cor. 2 | `originalU05ActualRatioRecursion851`, `originalU05EnergyUniform_tendsto851` | the identity (16) for our lattices is a hypothesis there | nobody |
+| `PartitionSize` | `Z_A`, `Z_P` are holomorphic in the coupling and at most `e^{M V}`, uniformly | First boxes (1); Vacuum energy Lemma 1 (b) | the division notes of U05 | Lean; for P the note did not go through the packets again (§8) | U05 |
+| `OnePoint` | for each lattice one real coupling with `Z_A >= e^{-A V}` | Division periods (3) | as before | Lean | U05 |
+| `TwistBound` | at a fixed period `Z_P <= Z_A` in the limit | Vacuum energy Lemma 2 | none | Lean | nobody |
+| `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody |
+| `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | none | Lean | U03 |
+| `TwoBoxes` | the lattice `(i + k, N)` at `δ` is the lattice `(i, N + K)` at a coupling `δ'` that is smaller by at most `C₁` | Vacuum energy (15), (16); Division periods §§1, 2 | `originalU05ActualRatioRecursion851` | the identity (16) is a hypothesis there | nobody |
+| `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody |
+| `EnergyNonneg` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |
+| `FluxNonneg` (finite lattice) | `Z_P >= 0` at mass 0 | Vacuum energy §1: "The Pfaffian is nonnegative" | `actualU2_original_denominator_positive` for `Z_A`; `Xi.vacuum_real` | the argument for the twisted boundary condition | nobody |
+| `AnalyticMoment` (closed) | a holomorphic function with an upper bound on a disk and a lower bound at one point is rarely very small | Vacuum energy Lemma 6 (a) | `originalU05DeficitFactorSource851` | the factorization (Jensen, Blaschke, Harnack); about 300 lines | claimed by us |
+| `FamilyAnalysis` (closed) | subsequences, analytic continuation, recursion in the volume | Vacuum energy §§4-7 without the estimates | `originalU05EnergyUniform_tendsto851` | about 600 lines; steps below | nobody |
+
+Steps for `FamilyAnalysis`, checked on paper:
+1. One sequence `c` such that `F`, `FP` and the derivative of `b` converge locally uniformly along `c + l K` for all periods and all `l`. Mathlib has no theorem of Montel; Taylor coefficients on a disk and a countable product of compact disks do it.
+2. The limits `D`, `D^P` are analytic. `D ≠ 0` by `OnePoint`, so it has finitely many zeros on the interval. Since `0 <= D^P <= D` there, the ratio extends to an analytic `ρ`.
+3. `D^P ≠ 0`: for `i < k` by `SmallBoxes`, then by `TwoBoxes` at a coupling that avoids the finitely many zeros.
+4. `e = -(3/4π²) (log ρ)' / (b' V)`, `ϰ = (π²/3) b'`, `u = -V⁻¹ log ρ`.
+5. `AnalyticMoment` and `EnergyGrowth` make `e` integrable, so `ρ` has no zero on the interval; the clause `slope` follows.
+6. The integral of the negative part of `e` tends to 0, uniformly in `l` (`negative_small`, then by contradiction).
+7. `u_{i+k}` at `δ` is `Q⁻¹ u_i` at `δ'`, so the supremum of `u_i` tends to 0.
+
+`AnalyticMoment` is proved in Lean (PR follows), so its steps are no longer listed.
 
 ### About the fields
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `BoxFlux` | on the lattice the flux of the field named `J̄` around the field named `J` is a bounded number times `e ∫ g`. No limit theory occurs | Vacuum energy Lemma 4 (9)-(12); Trace Thm 1 (30); Algebra (23), (23b); Older fields Thm 2; Symmetry §6 | `originalU05CurrentFluxTrace851` | matrix algebra only; flux and trace are hypotheses | nobody |
-| `OddCurrents` | the supercurrents are odd and `J̄` is conserved, without zero energy | Symmetry Lemma 1 (a); Both deletions (7) | `overlap_current_conservation_20261230` (#1737) | it uses the charges, so zero energy | nobody |
-| `FluxAtRealTime` (closed: no lattice) | the vacuum value of `{Q̄, J}` at real time is the Euclidean flux | **no paper proof as one statement**; parts: Algebra (23), Stress Thm 1. Argument below | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time | offered to upstream on #1686; write there first |
+| `FluxFormula` | on the lattice, at one large period, the flux of `J̄` around `J` tends to `κ_i e_i t^μ ∫ g` with the cutoff; labels depend on the period and converge. The test functions are fixed before the period | Vacuum energy Lemma 4 (9)-(12), (8), (13); Trace Thm 1 (30); Algebra (23), (23b); Older fields Thm 2; Symmetry §6; assembled in OA `overlap_flux_fixed_period_dec30.md` (#1999) | `originalU05CurrentFluxTrace851` | matrix algebra only; flux and trace are hypotheses. The limit of labels that also depend on the cutoff, at a fixed period, is now written in #1999 (paper). `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1) | nobody |
+| `ConservedBeside` | `J̄` is conserved beside words with other supports, without zero energy | Symmetry Lemma 1 (a); Both deletions (7) | `overlap_current_conservation_20261230` (#1737) | it uses the charges, so zero energy | nobody |
+| `FluxAtRealTime` (closed: no lattice) | the vacuum value of `{Q̄, J}` at real time is the Euclidean flux | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; in this geometry Operators Thm 4 (b) (9). Not with the premise `e = 0` | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time | **upstream**: proved in Lean in [#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), not merged |
+
+Proved: `BoxFlux` from `FluxFormula` (`boxFlux_of_formula`), `OddCurrents` from `ConservedBeside` (`oddCurrents_of_conserved`); that the currents are odd is the condition `OddNames` on the list of names.
 
 Not leaves: `Choice P.tr` is a condition on the trajectory; `choice_of_leaves` gives a trajectory with it. `Xi.SeparatedWords`,
 `LatticeLeaves`, `ClosedLeaves` and `Chosen` are used as they are. Of these, `PointFunctions` and `Rotations` need `Choice P.tr` and

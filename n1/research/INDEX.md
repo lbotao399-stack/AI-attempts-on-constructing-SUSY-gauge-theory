@@ -52,7 +52,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint60_followup_20261209`](joint60_followup_20261209) | 26 | Complete source bounds and the shrinking Wilson mass-window obstruction |  |
 | [`n1/research/joint65_20261209`](joint65_20261209) | 39 | Joint Wilson and overlap research toward two scores of 65 |  |
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
-| [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 53 | The nodes of the lattice gap theorem, split into leaves |  |
+| [`n1/research/lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 137 | The nodes of the lattice gap theorem, split into leaves |  |
 | [`n1/research/lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
 | [`n1/research/lattice_moves_20261230`](lattice_moves_20261230) | 18 | Translations and reflections of the finite lattice integral |  |
 | [`n1/research/leaf_questions_20261230`](leaf_questions_20261230) | 1 | Three questions about the lattice leaves: residual mass, averaged scalar, reflection planes |  |
@@ -66,6 +66,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_physical_threshold_20261230`](lean_h1_physical_threshold_20261230) | 26 | Sharp energy threshold for a theory satisfying SYM |  |
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
+| [`n1/research/lean_h1_stress_calibration_20261230`](lean_h1_stress_calibration_20261230) | 26 | Calibrating the stress from three positive settings |  |
+| [`n1/research/lean_h1_stress_errors_20261230`](lean_h1_stress_errors_20261230) | 21 | Three noisy stress readings or their three cumulative totals |  |
 | [`n1/research/lean_h1_vacuum_identification_20261230`](lean_h1_vacuum_identification_20261230) | 30 | Vacuum identification of local point fields |  |
 | [`n1/research/lean_h1_vacuum_stress_20261230`](lean_h1_vacuum_stress_20261230) | 21 | One vacuum measurement per radius for the stress normalization |  |
 | [`n1/research/limit_form_bounded_20261230`](limit_form_bounded_20261230) | 5 | A limit of energy-bounded forms is energy-bounded |  |
@@ -508,7 +510,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/one_renormalization_20261230`](one_renormalization_20261230) | 3 | One renormalization for the fields of all dimensions |  |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8966 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8968 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_construction_lean_coverage_20261230`](overlap_construction_lean_coverage_20261230) | 8 | Construction Lean Coverage Map |  |
@@ -632,6 +634,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
 | [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
 | [`n1/research/overlap_weak_charge_ward_20261230`](overlap_weak_charge_ward_20261230) | 34 | A local Ward identity from charge matrix elements |  |
+| [`n1/research/overlap_word_fields_20261230`](overlap_word_fields_20261230) | 161 | Constructing sharp-time forms and smeared fields from Euclidean words |  |
 | [`n1/research/point_forms_20261230`](point_forms_20261230) | 11 | Fields at points, one and two at a time |  |
 | [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
 | [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
@@ -690,6 +693,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source73_20261230`](post100_actual_physical_source73_20261230) | 32 | U1 original physical sources 73: depth-uniform Huber ancestry, charged marks and positive normal Schur |  |
 | [`n1/research/post100_actual_physical_source74_20261230`](post100_actual_physical_source74_20261230) | 56 | U1 original physical sources 74: sparse rank genealogy, exact stopped variance and adaptive soft low-mode prob |  |
 | [`n1/research/post100_actual_physical_source75_20261230`](post100_actual_physical_source75_20261230) | 48 | U1 original physical sources 75: generated curvature inputs, genealogy collars and local spectral leverage |  |
+| [`n1/research/post100_actual_physical_source76_20261230`](post100_actual_physical_source76_20261230) | 45 | U1 original physical sources 76: native stationary frame, Fourier winding, and startup index reference |  |
+| [`n1/research/post100_actual_physical_source77_20261230`](post100_actual_physical_source77_20261230) | 70 | U1 actual physical source 77: native implicit frame, sparse dying components, and full mixed source registrati |  |
+| [`n1/research/post100_actual_physical_source78_20261230`](post100_actual_physical_source78_20261230) | 55 | U1 actual physical source 78: preselected bare full action, corrected long Gram rows, and smooth physical char |  |
+| [`n1/research/post100_actual_physical_source79_20261230`](post100_actual_physical_source79_20261230) | 62 | U1 actual source 79: bounded fixed-point index source components and signed two-color graded extraction |  |
+| [`n1/research/post100_actual_physical_source80_20261230`](post100_actual_physical_source80_20261230) | 23 | U1 actual fixed-stop index and joint thermal source: variable schedule |  |
+| [`n1/research/post100_actual_physical_source81_20261230`](post100_actual_physical_source81_20261230) | 8 | Common variable cutoff: prescribed kernels, fitted vacuum and one marked source column |  |
+| [`n1/research/post100_actual_physical_source82_20261230`](post100_actual_physical_source82_20261230) | 3 | Fixed-period finite-word convergence and canonical quaternionic phase |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
@@ -710,7 +720,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_pr1785_review`](post100_pr1785_review) | 4 | Exact conditional joint endpoint spectral weights and original-measure intake |  |
 | [`n1/research/post100_pr1788_review`](post100_pr1788_review) | 10 | Exact reviewed center-sector finite supplier intake |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
-| [`n1/research/reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 184 | Reconstruction leaves |  |
+| [`n1/research/reconstruction_leaves_20261230`](reconstruction_leaves_20261230) | 218 | Reconstruction leaves |  |
 | [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 30 | Three standard facts about Schwartz functions: products are total, the kernel theorem, and pairs with zero der |  |
 | [`n1/research/sector_charges_20261230`](sector_charges_20261230) | 9 | The supersymmetry charges of almost every sector |  |
 | [`n1/research/sector_root_20261230`](sector_root_20261230) | 8 | The square root of the weight of a set of sectors |  |

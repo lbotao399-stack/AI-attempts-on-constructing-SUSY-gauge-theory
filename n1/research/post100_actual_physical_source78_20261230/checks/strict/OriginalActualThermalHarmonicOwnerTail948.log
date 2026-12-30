@@ -1,0 +1,15 @@
+'XuGap.OriginalActualThermalHarmonicOwnerTail948.ownerTail_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalHarmonicOwnerTail948.ownerTail_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalHarmonicOwnerTail948.harmonicDifference_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalHarmonicOwnerTail948.localizedUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalHarmonicOwnerTail948.weightedOwnerTail_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

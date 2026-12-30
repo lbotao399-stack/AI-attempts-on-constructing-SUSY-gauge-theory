@@ -723,7 +723,7 @@ them. `D.θ` is not asked to be linear; the reflection of the notes is antilinea
 `theta_theta` together with `ReflectionPositive`. The scalar is linear in the test function, and 0 for an odd label. That two fields commute or anticommute inside a word is proved from this
 (`Conventions.perm`, file `Exchange`). It holds only under the integral, not in the free algebra `Obs`.
 Paper: OA `overlap_schedule_products_dec26.md` §§1-3 (the prescription), OA `overlap_antiperiodic_hierarchy_dec25.md`
-§4 (`Θ² = 1`). That one renormalization `D.R` of our type exists: `OneMap.exists_covariant`. -/
+§4 (`Θ² = 1`). That one renormalization `D.R` of our type exists: `OneMap.exists_covariant`, `OneMap.exists_levels`. -/
 structure Conventions (D : Notes tr) : Prop where
   span : Submodule.span ℂ D.G = ⊤
   theta_theta : ∀ μ, ∀ V ∈ D.G, D.θ μ (D.θ μ V) = V
@@ -756,13 +756,8 @@ def GridTranslation (D : Notes tr) : Prop :=
       wordVal D.R D.z i N (w.map (shiftM ((WithLp.equiv 2 (Fin 4 → ℝ)).symm fun μ => D.a₀ * q μ))) =
         wordVal D.R D.z i N w
 
-/-- **Leaf B4, reflection positivity in the cutoff limit, mass 0.** For words in the positive half the matrix of
-the reflected products is positive up to an error that tends to 0 with the cutoff. Nothing is claimed at a
-finite cutoff: the notes say that the overlap action has no such positivity.
-Paper: OA `overlap_schedule_reflection_dec26.md` §1, Claim (1), and §5 (13), (14); conditional on the November manuscript.
-The notes have the plane at `(k + 1/2) a₀`; here it is the coordinate plane 0. One needs a translation by lattice
-vectors, so the averaged scalar of Translations §2, and a shift by `a/2` that vanishes in the limit; this last step is
-**not written in the notes**. Owner: nobody. Closest merged theorem: none for the overlap action. -/
+/-- **Inner node.** Reflection positivity in the cutoff limit for plain fields: `Ordered.ReflectionPositiveO`.
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.reflectionPositive_of_ordered`). -/
 def ReflectionPositive (D : Notes tr) : Prop :=
   ∀ᶠ i in atTop, ∀ (μ : Fin 4) (δ : ℝ), 0 < δ → ∀ (n : ℕ) (w : Fin n → Word),
     (∀ s, (∀ p ∈ w s, p.1 ∈ D.G) ∧ Inside tr i δ (w s) ∧ (∀ p ∈ w s, ∀ x ∈ tsupport p.2, δ ≤ x μ) ∧
@@ -795,13 +790,9 @@ def FilledNumerator (D : Notes tr) (u : ℕ → ℕ → ℝ) : Prop :=
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,
       Filled 𝓥 k r δ (2 * m * D.a₀) δ (grid H) w → ‖wordInt D.R D.z i N w‖ ≤ Real.exp (u i N) * K ^ (2 * H) ^ 4
 
-/-- **Leaf B7, comparison of the masses.** At a fixed period the words of `R`, with the gluino mass of `tr` and the scalar
-`z`, and the words of the notes, with mass 0, have the same limit. The test functions are bounded, the mass
-is `a ρ` with `ρ` smaller than every power of the cutoff logarithm. The two renormalizations differ: the one for `m > 0` has
-additional subtractions of lower dimension.
-Paper: #1628 `mass_gap_d01_common_residual_trajectory_20261229/products.md` §4 (4) and `limits.md` §1; conditional.
-Owner: D01. Closest merged theorem: that packet, on paper. No Lean. It is trivial if `tr` has mass 0 and `R` is the
-renormalization of the notes (`massComparison_zero`). -/
+/-- **Inner node.** The comparison of the masses for plain fields: `Ordered.MassComparisonO`. It is proved if `tr` has mass 0 and `R` is the renormalization of the notes
+(`massComparison_zero`).
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.massComparison_of_ordered`). -/
 def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test → ℂ) (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k : ℕ) (ρ ε : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < ε → ∃ r : ℕ, ∀ᶠ i in atTop, ∀ η : ℝ, 0 < η →
     ∀ᶠ N in atTop, ∀ w : Word, UnitWord 𝓥 k r ε (Metric.closedBall 0 ρ) w →
@@ -809,17 +800,8 @@ def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test 
 
 /-! ## Division by the vacuum -/
 
-/-- **Leaf B6, the filled torus, mass 0.** The expectation of a word with at most `k` fields in each cell of the torus is at most
-`K^(number of cells)`. `K` depends on neither the period nor the cutoff. The notes prove it, conditional on the renormalization group
-estimates of U03 and U04; those are the open part. It follows in two steps with one scalar `u`: `VacuumLower` and `FilledNumerator` give it by `filledCells`. There is such a `u` exactly when the leaf holds
-(`Model.filled_iff`), so the two steps are not two leaves.
-Paper: OA `overlap_schedule_limits_dec26.md` §3 (2)-(7) with OA `overlap_schedule_common_dec26.md` §1 (3), at a finite cutoff as here; or OA
-`overlap_schedule_operators_dec26.md` Proposition 1 (11), after the cutoff limit; conditional on the November manuscript.
-Owner: upstream; Dot claimed it on #1686 on 2026-12-29, so change neither this statement nor what it is made of without a note there.
-Closest merged theorem: the audit of §3 (2)-(7) in #1757, on paper,
-`post100_actual_physical_source27_20261230/B7/U1-1686-1713-actual-filled-every-cell-undivided-source-audit-dec30.md`.
-The shift of the cell walls by `a₀/2` in that audit does not matter: the unshifted cells of the later note
-`post100_actual_physical_source33_20261230/B7` are ours. -/
+/-- **Inner node.** The bound of the filled torus for plain fields: `Ordered.FilledCellsO` with `D.R`, `D.z`, plain.
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.filledCells_of_ordered`). -/
 def FilledCells (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < m → 0 < δ → ∃ (K : ℝ) (r : ℕ), 1 ≤ K ∧
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,

@@ -1,0 +1,2 @@
+PASS 300 adaptive density partitions, 400 signed crossing projections, 1000 principal rank arithmetic trials
+No interacting probability, uniform source estimate, or score closure tested.

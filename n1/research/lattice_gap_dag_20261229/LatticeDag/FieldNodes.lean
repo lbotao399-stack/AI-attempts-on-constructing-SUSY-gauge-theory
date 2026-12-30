@@ -16,7 +16,7 @@ rotations and the derivatives of labels. The labels are those of `P.R`.
 
 **Three kinds of leaves.**
 * About the lattice limit `s.S`: `PointFunctions`, `Translations`, `Rotations`, `Derivatives`,
-  `ReflectionPositivity`, `ManyFields` and `Chessboard` (both in `Chessboard.lean`), `FreeLimit`, `FieldEquations`.
+  `ReflectionPositivity`, `FieldEquations`, `Chessboard` (in `Chessboard.lean`), `FreeLimitLevel` (in `FreeLevel.lean`; it gives `FreeLimit`), `ManyFieldsO` (in `Ordered/Large.lean`).
 * Closed, from Euclidean functions to operators: `WordSpace`, `PoincareAction`, `RealTimeFields`,
   `CovariantCyclic`, `TubeContinuation`, `Swap`. There is no lattice in them. Together they give one theory
   (`built_of_leaves`).
@@ -185,8 +185,8 @@ section lattice
 variable (P : Programme) (E : Euclid P)
 
 /-- **Leaf.** The limits have smooth kernels, and fields have Bose or Fermi statistics. The note assumes that the vacuum energy is zero.
-It needs this for the Euclidean flux of the supercurrents: `Energy.Choice P.tr`, a condition on the couplings, and `Energy.BoxFlux P`. Both are
-premises in `Root.lean`. The node `VacuumEnergyZero` is proved with this leaf, so it must not be used for it.
+It needs this for the Euclidean flux of the supercurrents: `Energy.Choice P.tr`, a condition on the couplings, and `Energy.BoxFlux P n`, which is
+proved from the leaf `Energy.FluxFormula` (`Energy.boxFlux_of_formula`). Both are premises in `Root.lean`. The node `VacuumEnergyZero` is proved with this leaf, so it must not be used for it.
 Source: Operators, Lemma 2 (b) (24), (25). Owner: nobody. Closest merged: `actualNativeRow_locality`; it has commutation of lattice fields,
 not of the limits of renormalized fields. -/
 def PointFunctions : Prop := ∀ s, PointClauses s.S (E.G s) (E.o s)
@@ -196,16 +196,18 @@ Source: Translations note, Theorem (1). Owner: nobody. Closest merged: `original
 def Translations : Prop := ∀ s, TranslationClause (E.G s)
 
 /-- **Leaf.** The limit is covariant under `Spin(4)`. The couplings of `P.tr` must be those with vacuum energy zero. As for
-`PointFunctions`, use `Energy.Choice P.tr` and `Energy.BoxFlux P` for this, not the node `VacuumEnergyZero`.
-Source: Symmetry, Proposition 1 and Theorem 2 (b); Rotations note. Owner: nobody. Closest merged: `originalRNMultiplierRep851`; it takes the
+`PointFunctions`, use `Energy.Choice P.tr` and `Energy.BoxFlux P n` for this, not the node `VacuumEnergyZero`. A rotated field must again be a field of `P.R`, as in
+`Derivatives`.
+Source: Symmetry, Proposition 1, Theorem 1 (the action on the labels), Theorem 2 (b) (covariance; it needs zero vacuum energy) and §9 (`star`); Rotations note. Owner: nobody. Closest merged: `originalRNMultiplierRep851`; it takes the
 representation as a hypothesis. -/
 def Rotations : Prop := ∀ s, RotationClauses (E.G s) (E.o s)
 
 /-- **Leaf.** A derivative of a renormalized field is a renormalized field. This needs that each lower field with a derivative
-on the test function is one of the fields of `P.R`. The note shows it for fields normalized at a small scale, and
-says in §5 that it is not shown for fields normalized at the fixed scale. So this is also a condition on the choice of `P.R`;
-`Names.lean` lists all of them. The small scale of the note depends on the dimension, and **no note** writes one `P.R` for all dimensions.
-Source: Field equations, Corollary 1. Owner: nobody. Closest merged: nothing found. -/
+on the test function is one of the fields of `P.R`. So this is also a condition on the choice of `P.R`; `Names.lean` lists all of them. **This leaf is the one place
+where `Final` uses that `P.R` has all fields.** The label of the derivative may depend on the selection. Field equations §5 says that "all fields" is not shown at the level `r_w` of the
+notes. #1905 shows it for a map whose new labels of dimension `w` are normalized at an interior level `q_w` of large index, chosen before the selections and the same for all of them.
+Source: Schedule derivatives (2), (8) with Schedule limits §1; for `all fields` #1905 `n1/research/one_renormalization_20261230`, Lemmas 1 and 2 (paper, not reviewed; its
+induction is proved there in Lean). Owner: nobody. Closest merged: nothing found. -/
 def Derivatives : Prop := ∀ s, DerivativeClause (E.G s) (E.o s)
 
 /-- **Leaf.** Reflection positivity for the renormalized fields, with an adjoint on labels.
@@ -222,11 +224,12 @@ def CanonicalSize {n : ℕ} (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[�
     (∀ q V, (T q V : Label) = ∑ k ∈ Finset.range (n + 1), ((r q ^ ((k : ℝ) / 2 - 4) : ℝ) : ℂ) • A q k V) ∧
     ∀ ε : ℝ, 0 < ε → ∀ k V (l : Label →ₗ[ℂ] ℂ), ∃ C : ℝ, ∀ q, ‖l (A q k V)‖ ≤ C * r q ^ (-ε)
 
-/-- **Leaf.** At short distance the two-point functions of suitable fields of `P.R` tend to those of the free theory, where
-only the free field equations are zero. One may take `∫ g a = 0`, so that expectation values of single fields play no role. `r q` are the interior scales and `T q` is the normalization at that scale.
+/-- At short distance the two-point functions of suitable fields of `P.R` tend to those of the free theory, where
+only the free field equations are zero. This is not a leaf: `freeLimit_of_level` in `FreeLevel.lean` derives it from `FreeLimitLevel`, which has the form of the notes, and `Derivatives`. One may take `∫ g a = 0`, so that expectation values of single fields play no role. `r q` are the interior scales and `T q` is the normalization at that scale.
 The leaf uses only the rank of the free two-point form, so it does not say that `Γ` is the form of the free theory. `CanonicalSize` says that the fields are
 not smaller than in the free theory, up to `r q ^ (-ε)`. Without it any theory with few enough null fields would do (`Checks/Trivial`).
-Source: Short distance, Theorem 1 (9); Symmetry, Lemma 3 (a), for `CanonicalSize`; Field equations, Lemma 1, for the last clause. As in `Derivatives` the fields of `P.R` must be all fields.
+Source: Short distance, Theorem 1 (9); Symmetry, Lemma 3 (a), for `CanonicalSize`; Field equations, Lemma 1, for the last clause. `T q` may depend on the selection. As in `Derivatives` the fields of `P.R` must be all fields:
+the field of the label `u` at the level `q` is the field of another label at the fixed level, which has lower components.
 Owner: nobody. Closest merged: nothing found. -/
 def FreeLimit : Prop :=
   ∀ (s : Selection P.R) (n : ℕ), ∃ (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[ℂ] Label.dim n) (m : ℕ) (g : Fin m → Test) (h h' : ℕ → Fin m → Test)

@@ -1,0 +1,3 @@
+'XuGap.ActualNativeFullPredictorGauge851.actualPredictorGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

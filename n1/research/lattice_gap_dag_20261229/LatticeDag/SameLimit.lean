@@ -268,7 +268,7 @@ theorem null_par {𝓕 : Submodule ℂ Fam} (hp : ∀ F ∈ 𝓕, fpar F ∈ �
 /-- **Leaf.** The integral over the links and the gluino is reflection symmetric on each lattice: the reflected fields in the opposite order have the
 complex conjugate correlation function. The action of the overlap operator goes to the action of the reflected links; the seam, where the gluino
 changes its sign, moves by one site, and the tests do not touch it. A change of variables in a finite integral.
-It is used for `exists_one` (a covariant `P.R` exists), not in `final_of_leaves`.
+It gives `null_refl`: a reflected null field is null. `final_of_leaves` does not use it.
 Source: OA Schedule reflection §5, before (13); OA Antiperiodic hierarchy §4. Owner: upstream, see `WANTED.md`. Closest merged: nothing found. -/
 def ReflectedIntegral (tr : Trajectory) : Prop :=
   ∀ (μ : Fin 4) (i N k : ℕ) (F : Fin k → Fam) (f f' : Fin k → GoT.Test),

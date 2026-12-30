@@ -1,0 +1,4 @@
+'XuGap.ActualFrameMinimizerImplicit851.frameAugD_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameMinimizerImplicit851.frameAugInv_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameMinimizerImplicit851.frameAugInv_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameMinimizerImplicit851.actualFrameStationary' depends on axioms: [propext, Classical.choice, Quot.sound]

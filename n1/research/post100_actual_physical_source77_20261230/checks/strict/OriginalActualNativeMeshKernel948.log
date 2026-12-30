@@ -1,0 +1,2 @@
+'XuGap.OriginalActualNativeFreeMatrix948.meshDFT_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeFreeMatrix948.meshDFT_inv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

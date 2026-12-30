@@ -1,4 +1,4 @@
-import LatticeDag.Prescriptions
+import LatticeDag.Renorm
 
 /-!
 # The conditions on the scalar can hold together

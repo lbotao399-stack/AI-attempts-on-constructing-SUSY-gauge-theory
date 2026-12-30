@@ -1,0 +1,4 @@
+'XuGap.OriginalActualNativeFreeMatrix948.actualAliasDenominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeMatrix948.boxRatio_nonzeroDen' depends on axioms: [propext, Classical.choice, Quot.sound]

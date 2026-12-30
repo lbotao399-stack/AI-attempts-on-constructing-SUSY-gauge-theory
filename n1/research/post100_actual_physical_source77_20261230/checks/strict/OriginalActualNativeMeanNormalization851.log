@@ -1,0 +1,5 @@
+'XuGap.ActualNativeMeanNormalization851.radius_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeMeanNormalization851.normalize_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeMeanNormalization851.normalizedTangent_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -9,20 +9,17 @@ The leaves about one programme hold only if some of its data are chosen well. No
 `δ, δ̄`: all of them could be 0 (`Checks/Joint.lean`, `blank_choice`), and then `Charges.ChargeScale` is false. `Names` is a list of lattice fields for
 them, the same for all selections, and `Named` says that `P.limit` has these names. Which lattice fields they are is written in the notes: the
 renormalized gluino bilinears, the chiral current, the supercurrents and the stress tensor of OA `overlap_supercharge_algebra_dec25.md` and OA
-`overlap_schedule_symmetry_dec26.md` §1; in Lean only the field of `φ` is written down (`Xi.PhiIsPlus`). The numbers `a, r, r̄` and the operators
+`overlap_schedule_symmetry_dec26.md` §1; in Lean only the field of `φ` is written down (`Xi.PlusName`, a condition on the list). The numbers `a, r, r̄` and the operators
 `Q, Q̄` are fixed by the leaves about the charges.
 
 **The renormalization `P.R`.** One linear map from labels to lattice fields serves all leaves. It has to satisfy at the same time:
 1. for each dimension the fields of the labels up to it are **all** fields up to it, modulo fields that are 0 in the limit
-   (`Derivatives`, `FreeLimit`, `FieldEquations`). One map does this for all dimensions if the dimensions of the graded pieces agree
-   (`Checks/Joint.lean`, `one_map`), and `FieldEquations` with `NullFields` says that they do;
+   (`Derivatives`; also used in `FreeLimitLevel` and `FieldEquations`);
 2. it commutes with fermion parity and with the four lattice reflections, exactly, because `BoundsSplit.ReflectionPositive` is at a fixed period;
-3. in dimension 3 the label of `φ` goes to a multiple of the microscopic plus field (`Xi.PlusRenormalized`, `Xi.PhiIsPlus`).
-No note writes such a map. The notes have one prescription for each highest dimension, with these properties modulo fields that are 0 in the limit
-(`OneMap.Prescriptions`; they are not defined in Lean yet). **From them one map with 2 and 3 is proved to exist** (`OneMap.exists_one`): the mean over the
-finite group of the reflections and parity makes a prescription exactly covariant, and invariant complements of the spaces of labels glue the
-prescriptions. The map changes only by fields that are 0 in the limit, so the limits are the same (`OneMap.limitIs_of_null`). For 1 the leaves are
-kept. The trajectory has to be thinned first until all correlation functions converge; then all selections have the same limit (`Checks/Joint.lean`, `selection_agree`).
+3. in dimension 3 the label of `φ` goes to a multiple of the microscopic plus field, exactly (`Xi.PlusExact`, `Xi.PlusName`).
+#1905 (`n1/research/one_renormalization_20261230`, Lemmas 1 and 2) proves 1 for such a map: the new labels of each dimension are normalized at an own interior level, chosen before
+the selections. `OneMap.exists_levels` makes it covariant (2) and makes the plain and the ordered map together. 3 is MG Twisted pair (2), for the field with the reference
+vector `G_N v_+`; that vector converges to a nonzero one. `OneMap.Renorm` lists 2 and 3 as conditions on the map.
 OA is `n1/research/overlap_adjoint_20261205`.
 -/
 

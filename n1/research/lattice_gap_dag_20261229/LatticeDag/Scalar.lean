@@ -20,17 +20,23 @@ open XuGap.ActualFiniteSU2OverlapU01
 variable {tr : Trajectory}
 
 /-- The scalar of the reflected field is the complex conjugate, in the limit of the cutoff. Without it the matrix in `ReflectionPositive` is not
-hermitian (`mean_reflection_of_positive`). -/
+hermitian (`mean_reflection_of_positive`).
+Source: OA `overlap_schedule_translations_dec26.md` §4 has the identity for the averaged scalar at the planes `(k + 1/2) a₀`, exactly at each cutoff; (4) there has its invariance under
+translations by `a₀`. The reflection at 0 is the reflection at `a₀ / 2` followed by the translation by `-a₀`. Both map the positions `tr.pos` to themselves modulo the period: the origin is a
+site, and `a₀ / 2` lies between two sites, because `a₀ / a N` is odd in the notes. The scalar must read `f` periodically, since the translated support may cross the edge of the box. -/
 def ScalarReflection (D : Notes tr) : Prop :=
   ∀ᶠ i in atTop, ∀ V ∈ D.G, ∀ (μ : Fin 4) (δ : ℝ) (f : Test), 0 < δ → Inside tr i δ [(V, f)] →
     Tendsto (fun N => D.z i N (D.θ μ V) (reflT μ f) - star (D.z i N V f)) atTop (𝓝 0)
 
-/-- The scalar differs from the exact mean value by a bounded amount, for tests in a fixed ball. Without it no bound of a word can hold. -/
+/-- The scalar differs from the exact mean value by a bounded amount, for tests in a ball of fixed radius anywhere inside the box. Without it no bound of a word can hold. The ball may lie anywhere, because
+`FilledCellsO` and `Contact` speak about words in the whole box. A lattice translation moves it to the origin, so this asks no more of the scalar of the notes than a ball at 0.
+The number `r` of derivatives depends on the field only, as in `Contact`. -/
 def ScalarCentred (D : Notes tr) : Prop :=
-  ∀ V ∈ D.G, ∀ ρ : ℝ, ∃ (C : ℝ) (r : ℕ), ∀ᶠ i in atTop, ∀ᶠ N in atTop, ∀ f : Test, tsupport f ⊆ Metric.closedBall 0 ρ →
-    (∀ j ≤ r, SchwartzMap.seminorm ℂ 0 j f ≤ 1) → ‖wordVal D.R D.z i N [(V, f)]‖ ≤ C
+  ∀ V ∈ D.G, ∃ r : ℕ, ∀ ρ δ : ℝ, 0 < δ → ∃ C : ℝ, ∀ᶠ i in atTop, ∀ᶠ N in atTop, ∀ (c : E4) (f : Test), tsupport f ⊆ Metric.closedBall c ρ →
+    Inside tr i δ [(V, f)] → (∀ j ≤ r, SchwartzMap.seminorm ℂ 0 j f ≤ 1) → ‖wordVal D.R D.z i N [(V, f)]‖ ≤ C
 
-/-- All conditions on the scalar that the leaves about `D` need, beside linearity and the value 0 for odd labels (`Conventions`). -/
+/-- All conditions on the scalar that the leaves about `D` need, beside linearity and the value 0 for odd labels (`Conventions`).
+The averaged scalar of the notes has them only if it reads the test function periodically: a support that is moved over the edge of the box comes back on the other side. -/
 structure ScalarConditions (D : Notes tr) : Prop where
   translation : ScalarTranslation D
   reflection : ScalarReflection D
@@ -66,10 +72,10 @@ def meanScalar (R : Renormalization (massless tr)) (i N : ℕ) (V : Label) (f : 
 def Notes.mean (D : Notes tr) : Notes tr := { D with z := meanScalar D.R }
 
 theorem scalarCentred_mean {D : Notes tr} (hv : ∀ᶠ i in atTop, ∀ᶠ N in atTop, vac (massless tr) i N ≠ 0) : ScalarCentred D.mean := by
-  intro V _ ρ
-  refine ⟨0, 0, ?_⟩
+  intro V _
+  refine ⟨0, fun ρ δ _ => ⟨0, ?_⟩⟩
   filter_upwards [hv] with i hv
-  filter_upwards [hv] with N hv f _ _
+  filter_upwards [hv] with N hv _ f _ _ _
   change ‖wordVal D.R (meanScalar D.R) i N [(V, f)]‖ ≤ 0
   rw [wordVal_single D.R _ hv]; simp [meanScalar]
 

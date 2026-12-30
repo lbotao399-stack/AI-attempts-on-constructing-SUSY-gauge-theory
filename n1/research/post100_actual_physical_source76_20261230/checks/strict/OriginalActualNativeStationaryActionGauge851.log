@@ -1,0 +1,13 @@
+'XuGap.ActualNativeStationaryActionGauge851.transportedLoopGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.skewGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.transportedSkewGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.curvatureTermGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.noiseCostGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.treeSliceGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionGauge851.gaugeInverse' depends on axioms: [propext, Classical.choice, Quot.sound]

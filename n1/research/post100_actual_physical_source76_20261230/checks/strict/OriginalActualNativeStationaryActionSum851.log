@@ -1,0 +1,5 @@
+'XuGap.ActualNativeStationaryActionSum851.plaqueSteps_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionSum851.directWilsonGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionSum851.curvRowValueGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionSum851.blockActionGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryActionSum851.actionMinGauge' depends on axioms: [propext, Classical.choice, Quot.sound]

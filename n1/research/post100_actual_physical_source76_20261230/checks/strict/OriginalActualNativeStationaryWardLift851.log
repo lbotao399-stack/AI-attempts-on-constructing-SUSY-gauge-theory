@@ -1,0 +1,7 @@
+'XuGap.ActualNativeStationaryWardLift851.coloredLift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryWardLift851.actualStationaryFirstLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryWardLift851.actualStationarySecondLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

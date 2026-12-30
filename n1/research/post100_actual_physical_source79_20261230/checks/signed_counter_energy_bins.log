@@ -1,0 +1,2 @@
+PASS 1,200 exact signed counter/energy-bin factorizations, including cancellation of nonzero local grades.
+No regular-marker smoothness, common-source bound, or graded extraction is tested.

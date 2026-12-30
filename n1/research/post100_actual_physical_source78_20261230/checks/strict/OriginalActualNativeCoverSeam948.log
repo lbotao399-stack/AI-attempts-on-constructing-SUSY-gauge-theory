@@ -1,0 +1,3 @@
+'XuGap.OriginalActualNativeCoverSeam948.seam_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeCoverSeam948.editSeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeCoverSeam948.sameLiftSeam' depends on axioms: [propext, Classical.choice, Quot.sound]

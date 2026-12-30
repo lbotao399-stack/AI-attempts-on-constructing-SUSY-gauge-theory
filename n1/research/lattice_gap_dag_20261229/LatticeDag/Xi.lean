@@ -4,11 +4,11 @@ import LatticeDag.XiSymmetry
 /-!
 # The nodes for `ξ ≠ 0` that speak of the lattice P
 
-A lower bound of the pair (`pairLower_of_leaves`), `PlusField` and `PeriodicFunctionalTiny` from leaves about the lattices A and P. They give
+A lower bound of the pair (`pairLower_of_leaves`), and `PeriodicFunctionalTiny` from leaves about the lattices A and P. They give
 `XiNonzero` (`xi_of_lower`) without the upper bound in `PairSaturation` and without the convergence in `PlusInP`.
 `EuclideanSymmetry` is in `XiSymmetry.lean`, `AuxiliaryTransfer` in `XiTransfer.lean`; `TwoPointIsXi` is proved in `XiPair.lean`.
 
-The notes have gluino mass zero. Where the trajectory has a residual mass, only the leaf `MassZero` compares the masses. All
+The notes have gluino mass zero. Where the trajectory has a residual mass, only `MassZero` compares the masses; it follows from the leaf `Ordered.MassComparisonO`. All
 other leaves about P compare it with A at mass zero and the renormalization `X.R0`.
 
 `OA` is `n1/research/overlap_adjoint_20261205`, `MG` is `n1/research/mass_gap_20261227`.
@@ -51,31 +51,38 @@ theorem pairLower_of_leaves {X : Auxiliary P} (b : TwistedPair X) :
   rw [ep, Complex.div_ofReal_re, le_div_iff₀ hN.1]
   exact hN.2
 
-/-! ## `PlusField` -/
+/-! ## The plus bilinear -/
 
-/-- The bare plus bilinear times the scalar `Z`, minus its mean value, is a renormalized field of A: a multiple of the field
-whose label is this bilinear. This is the clause that fixes `Z`. Not a leaf: it follows from the choice of `P.R` and `Z` (`OneMap.plusRenormalized_of_carries`).
-Source: OA Running witness (1), (15), (16); OA Schedule older fields (9), Theorem 2; MG Twisted pair (2). Owner: nobody. Closest merged:
-`actualFaithfulScalar_point_label`; it assumes the label. -/
-def PlusRenormalized (X : Auxiliary P) : Prop :=
-  ∀ s : Selection P.R, EnergyZero (P.limit s).T →
-    ∃ (c : ℂ) (V : Label), c ≠ 0 ∧ V.1 = c • classicalZero.mkQ plusRaw ∧ PlusInA X s V
+/-- The label `V` is the plus bilinear on each lattice: at mass zero its polynomial is `Z` times the bare bilinear. A clause of the choice `OneMap.Renorm`. -/
+def PlusExact (X : Auxiliary P) (V : Label) : Prop :=
+  ∀ i N, X.R0.ren i N V = Finsupp.single [] ((X.Z i N : ℂ) • plusRaw)
 
-/-- **Leaf.** The field `φ` of the multiplet is the field of the plus bilinear, up to a factor.
+theorem smear_of_exact {X : Auxiliary P} {V : Label} (h : PlusExact X V) (i N : ℕ) (f : Test) : X.R0.smear i N V f = plusSmear X i N f := by
+  funext U
+  simp only [Renormalization.smear, h i N, plusSmear, Finset.smul_sum]
+  refine Finset.sum_congr rfl fun x _ => ?_
+  rw [Finsupp.sum_single_index (by simp), map_smul, smul_comm (X.Z i N : ℂ), smul_comm (X.Z i N : ℂ)]
+  rfl
+
+theorem plus_of_exact {X : Auxiliary P} {V : Label} (h : PlusExact X V) (i N : ℕ) (f : Test) : X.plus i N f = X.field i N V f := by
+  funext U
+  simp only [Auxiliary.plus, Auxiliary.field, smear_of_exact h, h i N, Finset.smul_sum]
+  congr 1
+  refine Finset.sum_congr rfl fun x _ => ?_
+  rw [Finsupp.sum_single_index (by simp), map_smul, smul_comm (X.Z i N : ℂ), smul_comm (X.Z i N : ℂ)]
+  rfl
+
+/-- The pair of plus bilinears on P is the pair of the field `V`, on each lattice. -/
+theorem pair_of_exact {X : Auxiliary P} {V : Label} (h : PlusExact X V) (i N : ℕ) (f g : Test) : X.pair i N f g = X.corr i N [(V, f), (V, g)] := by
+  simp only [Auxiliary.pair, Auxiliary.corr, plus_of_exact h, List.map_cons, List.map_nil, List.prod_cons, List.prod_nil, mul_one]
+
+/-- The field `φ` of the multiplet is the field of the plus bilinear, up to a factor. Not a leaf: `phiIsPlus_of_name` gives it from the condition `PlusName` on the list of names.
 Source: OA Supercharge algebra (13)-(16); there the factor is one. Owner: nobody. It is a condition on the names of `P.limit` and, with
-`PlusRenormalized`, on `P.R` in dimension 3: the fields normalized at a scale mix the two chiralities (OA Running witness (15), (16)), and the label of `φ`
-has to go to the pure microscopic plus field. See `Names.lean`. Closest merged: nothing found. -/
+`PlusExact`, on the fields in dimension 3: the fields normalized at a scale mix the two chiralities (OA Running witness (15), (16)), and the label of `φ`
+has to go to the pure microscopic plus field (MG Twisted pair (2)). See `Names.lean`. Closest merged: nothing found. -/
 def PhiIsPlus (P : Programme) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ V : Label, V.1 = classicalZero.mkQ plusRaw →
     ∃ z : ℂ, z ≠ 0 ∧ (P.limit s).read V = z • (P.limit s).T.φ
-
-theorem plusField_of_leaves {X : Auxiliary P} (r : PlusRenormalized X) (p : PhiIsPlus P) : PlusField X := by
-  intro s e
-  obtain ⟨c, V, c0, hV, h⟩ := r s e
-  obtain ⟨z, z0, hz⟩ := p s e (c⁻¹ • V) (by
-    rw [Submodule.coe_smul, hV, smul_smul, inv_mul_cancel₀ c0, one_smul])
-  refine ⟨c * z, V, mul_ne_zero c0 z0, ?_, h⟩
-  rw [mul_smul, ← hz, map_smul, smul_smul, mul_inv_cancel₀ c0, one_smul]
 
 /-! ## `PeriodicFunctional`: A at mass zero -/
 
@@ -93,33 +100,17 @@ def IsLimit0 (X : Auxiliary P) (s : Selection P.R) (q e : ℕ → ℕ) (ω : Wor
   ∀ l : Word Label, SepA (tests l) →
     Tiny fun i N => corr0 X (s.p (q i)) (s.c (e N)) l - ω (l.map fun p => ((P.limit s).read p.1, p.2))
 
-/-- `PlusInA` at mass zero, with `Tiny`. -/
-def PlusIn0 (X : Auxiliary P) (s : Selection P.R) (V : Label) : Prop :=
-  ∀ (f : Test) (l : Word Label), SepA (f :: tests l) →
-    Tiny fun i N => LatticeGap.expect (P.tr.β (s.p i) (s.c N)) 0
-        (fun U => (plusSmear X (s.p i) (s.c N) f U - algebraMap ℂ _ (LatticeGap.expect (P.tr.β (s.p i) (s.c N)) 0
-            (plusSmear X (s.p i) (s.c N) f))) * (l.map fun p => field0 X (s.p i) (s.c N) p.1 p.2 U).prod) -
-      corr0 X (s.p i) (s.c N) ((V, f) :: l)
-
-/-- **Leaf.** The limits of A at the residual mass, with `P.R`, are those at mass zero, with `X.R0`. If the trajectory is massless this
-is proved (`massZero_of_massless`). `MassComparison` in `Bounds.lean` compares the same two lattices with bounds uniform in the tests.
-Source: #1628 `mass_gap_d01_common_residual_trajectory_20261229/products.md` §4 (4), `limits.md` §1; conditional. The second clause is not
-written there. Owner: D01. No Lean. -/
-structure MassZero (X : Auxiliary P) : Prop where
-  words : ∀ (s : Selection P.R) (l : Word Label), SepA (tests l) →
+/-- **Inner node.** The limits of A at the residual mass and at mass zero. If the trajectory is massless this is proved (`massZero_of_massless`).
+It follows from `MassComparison`, which compares the same words with other scalars subtracted (`Ordered.near_massZero`, `Ordered.massZero_of_near`). -/
+def MassZero (X : Auxiliary P) : Prop :=
+  ∀ (s : Selection P.R) (l : Word Label), SepA (tests l) →
     Tiny fun i N => corr0 X (s.p i) (s.c N) l - corrA P.R (s.p i) (s.c N) l
-  plus : ∀ (s : Selection P.R) (V : Label), PlusInA X s V → PlusIn0 X s V
 
 theorem corr0_eq {X : Auxiliary P} (h : P.tr.Massless) (i N : ℕ) (l : Word Label) : corr0 X i N l = corrA P.R i N l := by
   simp only [corr0, corrA, field0, Renormalization.field, X.R0_massless h, h i N]
 
-theorem massZero_of_massless {X : Auxiliary P} (h : P.tr.Massless) : MassZero X where
-  words s l _ := by simpa only [corr0_eq h, sub_self] using tiny_of_iterLim (iterLim_const 0)
-  plus s V hV f l hl := by
-    have := tiny_of_iterLim (hV f l hl)
-    simp only [sub_zero] at this
-    simp only [corr0, field0, X.R0_massless h]
-    simpa only [plusA, corrA, Renormalization.field, h _ _] using this
+theorem massZero_of_massless {X : Auxiliary P} (h : P.tr.Massless) : MassZero X := fun s l _ => by
+  simpa only [corr0_eq h, sub_self] using tiny_of_iterLim (iterLim_const 0)
 
 /-! ## The leaves about P -/
 
@@ -145,7 +136,7 @@ structure LatticeParity (X : Auxiliary P) : Prop where
 /-- **Leaf.** The separated correlation functions of P are bounded, with finitely many derivatives of each test function. The words are
 divided by the vacuum integral, so its lower bound relative to the numerators is a part of this leaf (`TwistedPair` gives only that it is positive).
 The cutoff may depend on the tests here. That is all our proof needs; the note's threshold depends only on the compact sets.
-Source: MG Periodic functional §3 with (1), (4), (5). Owner: upstream, U16. Closest merged: `actual_ordered_centered_quotient`; it takes the
+Source: OA Schedule limits §4 (8), uniform in the period; MG Periodic functional §3 with (1), (4), (5). Owner: upstream, U16. Closest merged: `actual_ordered_centered_quotient`; it takes the
 bound as a hypothesis. -/
 def PeriodicBound (X : Auxiliary P) : Prop :=
   ∀ (k : ℕ) (V : Fin k → Label) (K : Fin k → Set E4), (∀ j, IsCompact (K j)) →
@@ -154,19 +145,31 @@ def PeriodicBound (X : Auxiliary P) : Prop :=
       ‖X.corr i N (List.ofFn fun j => (V j, f j))‖ ≤ C * ∏ j, t.sup (schwartzSeminormFamily ℂ E4 ℂ) (f j)
 
 /-- **Leaf.** Along a further choice of cutoffs and periods all separated words of A and of P converge.
-Source: MG Periodic functional §1, assertion 1, and §3. Owner: upstream, U16. Closest merged: `bounded_complex_tests`, applied in
+Source: MG Periodic functional §1, assertion 1, and §3 for P; OA Schedule limits §1 and §4 (8) for A. Owner: upstream, U16. Closest merged: `bounded_complex_tests`, applied in
 `Map/PeriodicExtraction.lean` to countably many words. For the words of P it should follow from `PeriodicBound`, `Periodic.corr_label`
-and `corr_test`, with `Compact.diag`, `extend` and `separable`, once the cutoff in that bound does not depend on the tests. For the words of A with supports that are separated but not ordered in time no leaf
-gives a bound that is uniform in the test functions. -/
+and `corr_test`, with `Compact.diag`, `extend` and `separable`, once the cutoff in that bound does not depend on the tests. For the words of A with supports that are separated but not ordered in time
+no other leaf gives a bound that is uniform in the test functions; the source is Schedule limits (8). -/
 def PeriodicLimits (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧ Converges X s q e
 
+/-- **Leaf.** A label that vanishes in the limit of A vanishes in the limit of P. This is asked for the one renormalization `X.R0`, so it is also a
+condition on its choice: a finite change of a renormalized field that is 0 on A must be 0 on P. The identity is no `Label`, so a nonzero mean value on P of a field that is 0 on
+A is no counterexample: such a field is a multiple of the field equations. `Tiny` speaks of large periods only: at a small fixed period the statement can be false (#1910).
+The premise `read V = 0` is about `P.R`, at the mass of the trajectory, the conclusion about `X.R0`, at mass 0; the note compares both at mass 0. So a proof needs `MassZero X`, which the root has.
+Source: MG Periodic functional §1, assertion 2, and §4 (7); `periodic.md` of #1767 assumes it and draws the descent to the quotient. Owner: upstream, U16. Closest merged: `PeriodicRows.descend` and
+`actual_ordered_centered_quotient`; they assume the field equations with small remainders. -/
+def NullInP (X : Auxiliary P) : Prop :=
+  ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
+    ∀ (l₁ l₂ : Word Label) (V : Label) (f : Test), (P.limit s).read V = 0 → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
+      Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
+
 /-- **Leaf.** The limit of P is local: a derivative of a field is a field, a translation that keeps the supports in the cube does not change the limit, and a
-test function may be moved by a period.
-Source: MG Periodic functional §1, assertion 1, and the end of §3; for `der` OA Field equations, Corollary 1, with the caveat of
-`FieldNodes.Derivatives` about the choice of the fields. Owner: upstream, U16. Closest merged: `PeriodicRows.descend`. -/
+test function may be moved by a period. `der` has four premises, which are leaves or proved from leaves: with `SeparatedWords` and `Derivatives` the label `der μ V` is the derivative of the field in the limit of A;
+`MassZero` ties `X.R0` to `P.R`; `NullInP` is needed because `der μ V` is determined only up to labels that vanish on A. The note on the periodic functional does not say that a derivative of a field is again a field.
+Source: MG Periodic functional §1, assertion 1, and the end of §3; for `der` OA Field equations, Corollary 1 on A, with the choice of the fields of #1905, then
+assertion 2 and §4 there, which carry the relation from A to P (reviewed for ordinary and ordered words with #1910). Owner: upstream, U16. Closest merged: `PeriodicRows.descend`. -/
 structure PeriodicLocal (X : Auxiliary P) (E : Euclid P) : Prop where
-  der : ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
+  der : SeparatedWords P E → FieldNodes.Derivatives P E → MassZero X → NullInP X → ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
     ∀ (l₁ l₂ : Word Label) (V : Label) (μ : Fin 4) (f : Test), SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
       Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ ((E.o s).der μ V, f) :: l₂) +
         X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, partialT μ f) :: l₂)
@@ -180,16 +183,6 @@ structure PeriodicLocal (X : Auxiliary P) (E : Euclid P) : Prop where
       Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f') :: l₂) -
         X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
 
-/-- **Leaf.** A label that vanishes in the limit of A vanishes in the limit of P. This is asked for the one renormalization `X.R0`, so it is also a
-condition on its choice: a finite change of a renormalized field that is 0 on A must be 0 on P. The identity is no `Label`, so a nonzero mean value on P of a field that is 0 on
-A is no counterexample: such a field is a multiple of the field equations.
-Source: MG Periodic functional §1, assertion 2, and §4 (7); `periodic.md` of #1767 assumes it and draws the descent to the quotient. Owner: upstream, U16. Closest merged: `PeriodicRows.descend` and
-`actual_ordered_centered_quotient`; they assume the field equations with small remainders. -/
-def NullInP (X : Auxiliary P) : Prop :=
-  ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
-    ∀ (l₁ l₂ : Word Label) (V : Label) (f : Test), (P.limit s).read V = 0 → SepP X.d (tests (l₁ ++ (V, f) :: l₂)) →
-      Tiny fun i N => X.corr (s.p (q i)) (s.c (e N)) (l₁ ++ (V, f) :: l₂)
-
 /-- **Leaf.** A and P have the same short-distance expansion of a pair, with the same field and the same number. Both have mass zero and
 the renormalization `X.R0`.
 Source: MG Periodic functional §1, assertion 3, and §5 (9)-(11). Owner: upstream, U16. Closest merged: nothing for (9). -/
@@ -197,14 +190,6 @@ def SameExpansion (X : Auxiliary P) : Prop :=
   ∀ (s : Selection P.R) (q e : ℕ → ℕ) (ω ν : Word (P.limit s).T.L → ℂ), EnergyZero (P.limit s).T →
     Surjective (P.limit s).read → StrictMono q → StrictMono e → IsLimit0 X s q e ω → IsLimitP X s q e ν →
     ∃ r : ℕ → ℝ, (∀ j, 0 < r j) ∧ Tendsto r atTop (𝓝 0) ∧ CommonExpansion (P.limit s).T X.d ω ν r
-
-/-- **Leaf.** If the plus bilinear times `Z` is the field `V` in A at mass zero, it is this field in P, for the pair.
-Source: MG Periodic functional §4 (7), (8) with OA Schedule older fields (9), Theorem 2. Owner: upstream, U16. Closest merged:
-`actual_ordered_centered_quotient`. -/
-def PlusCarried (X : Auxiliary P) : Prop :=
-  ∀ (s : Selection P.R) (q e : ℕ → ℕ), EnergyZero (P.limit s).T → StrictMono q → StrictMono e → Converges X s q e →
-    ∀ V : Label, PlusIn0 X s V → ∀ f g : Test, SepP X.d [f, g] →
-      Tiny fun i N => X.pair (s.p (q i)) (s.c (e N)) f g - X.corr (s.p (q i)) (s.c (e N)) [(V, f), (V, g)]
 
 /-! ## More about limits -/
 
@@ -446,7 +431,7 @@ theorem rules_odd (onto : Surjective (P.limit s).read) (e0 : EnergyZero (P.limit
     rw [neg_one_mul]; exact (Periodic.corr_odd pV pW _ _ l₁ l₂ f g).symm))
 
 theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : EnergyZero (P.limit s).T) (hq : StrictMono q)
-    (he : StrictMono e) (pair : TwistedPair X) (al : LatticeParity X) (bd : PeriodicBound X) (lo : PeriodicLocal X E)
+    (he : StrictMono e) (pair : TwistedPair X) (al : LatticeParity X) (bd : PeriodicBound X) (lo : PeriodicLocal X E) (sw : SeparatedWords P E) (dv : FieldNodes.Derivatives P E) (mz : MassZero X) (np : NullInP X)
     (cv : Converges X s q e) {ν : Word (P.limit s).T.L → ℂ} (h : IsLimitP X s q e ν) :
     Rules (P.limit s).T (SepP X.d) ν ∧ Periodic (P.limit s).T X.d ν := by
   have h' : ∀ l, SepP X.d (tests l) → IterLim (fun i N => X.corr (s.p (q i)) (s.c (e N)) l) (ν (rd s l)) := h
@@ -491,7 +476,7 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
     rw [← rd_cons, ← rd_append, tests_rd] at hd
     have a := (h' (l₁ ++ ((E.o s).der μ V, f) :: l₂) (sepP_shrink subset_rfl hd)).add
       (h' (l₁ ++ (V, partialT μ f) :: l₂) (sepP_shrink (tsupport_partialT μ f) hd))
-    exact eq_neg_of_add_eq_zero_left (a.unique (iterLim_of_tiny (lo.der s q e e0 hq he cv l₁ l₂ V μ f hd) a))
+    exact eq_neg_of_add_eq_zero_left (a.unique (iterLim_of_tiny (lo.der sw dv mz np s q e e0 hq he cv l₁ l₂ V μ f hd) a))
   · intro v w w' hw d1 d2
     obtain ⟨l, rfl⟩ := lw w
     obtain ⟨l', rfl, hl⟩ := lift_forall l v w' hw
@@ -517,20 +502,18 @@ theorem rulesP {E : Euclid P} (B : Built s.S (E.G s) (E.o s) (P.limit s)) (e0 : 
 
 end P
 
-/-- The node `PeriodicFunctional`, but the pair of plus bilinears of P is only close to the pair of the field `V`. It need not converge at
-a fixed period. -/
+/-- The node `PeriodicFunctional` without its last clause, on the pair of plus bilinears: that is an equality on each lattice (`pair_of_exact`). -/
 def PeriodicFunctionalTiny (X : Auxiliary P) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T →
     ∃ (q e : ℕ → ℕ) (ω ν : Word (P.limit s).T.L → ℂ) (r : ℕ → ℝ), StrictMono q ∧ StrictMono e ∧
       IsLimitA s q e ω ∧ IsLimitP X s q e ν ∧ Rules (P.limit s).T (SepP X.d) ν ∧
       Periodic (P.limit s).T X.d ν ∧ (∀ j, 0 < r j) ∧ Tendsto r atTop (𝓝 0) ∧
-      CommonExpansion (P.limit s).T X.d ω ν r ∧ ∀ V, PlusInA X s V → ∀ f g : Test, SepP X.d [f, g] →
-        Tiny fun i N => X.pair (s.p (q i)) (s.c (e N)) f g - X.corr (s.p (q i)) (s.c (e N)) [(V, f), (V, g)]
+      CommonExpansion (P.limit s).T X.d ω ν r
 
 /-- `PeriodicFunctionalTiny` from its leaves. -/
 theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E)
     (words : SeparatedWords P E) (pair : TwistedPair X) (mass : MassZero X) (parity : LatticeParity X) (bound : PeriodicBound X)
-    (limits : PeriodicLimits X) (loc : PeriodicLocal X E) (null : NullInP X) (same : SameExpansion X) (plus : PlusCarried X) :
+    (limits : PeriodicLimits X) (loc : PeriodicLocal X E) (null : NullInP X) (same : SameExpansion X) :
     PeriodicFunctionalTiny X := by
   intro s e0
   have B := built l c chosen s
@@ -539,27 +522,28 @@ theorem periodicFunctional_of_leaves {X : Auxiliary P} {E : Euclid P} (l : Latti
     iterLim_of_tiny (null s q e e0 hq he cv l₁ l₂ V f hV hd) (cv.words _ hd).choose_spec
   have hω := limitA words s B hq he cv.wordsA
   have h0 : IsLimit0 X s q e (omegaOf (kernelOf (E.G s) (P.limit s) B.onto)) := fun l hl => by
-    have := ((mass.words s l hl).sub hq he).add (tiny_of_iterLim (hω l hl))
+    have := ((mass s l hl).sub hq he).add (tiny_of_iterLim (hω l hl))
     simpa only [sub_add_sub_cancel] using this
   obtain ⟨r, r0, r1, r2⟩ := same s q e _ ν e0 B.onto hq he h0 hν
-  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair parity bound loc cv hν
-  refine ⟨q, e, _, ν, r, hq, he, hω, hν, h1, h2, r0, r1, r2, fun V hV f g hd => ?_⟩
-  exact plus s q e e0 hq he cv V (mass.plus s V hV) f g hd
+  obtain ⟨h1, h2⟩ := rulesP B e0 hq he pair parity bound loc words l.der mass null cv hν
+  exact ⟨q, e, _, ν, r, hq, he, hω, hν, h1, h2, r0, r1, r2⟩
 
 /-- `LatticeGap.Xi.xi_of_nodes` with only a lower bound of the pair, and without its convergence. -/
 theorem xi_of_lower (X : Auxiliary P) (tie : P.Tie)
     (clauses : ∀ s, EnergyZero (P.limit s).T → LabelClauses (P.limit s).T ∧ Operators (P.limit s).T)
     (u15 : ∃ c : ℝ, 0 < c ∧ ∀ᶠ i in atTop, ∀ᶠ N in atTop, c ≤ (X.pair i N X.f X.g).re)
     (u16 : PeriodicFunctionalTiny X) (u17 : AuxiliaryTransfer)
-    (plus : PlusField X) (sym : EuclideanSymmetry P) (two : TwoPointIsXi) : P.XiNonzero := by
+    (plus : ∃ V, PlusExact X V ∧ ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∃ z : ℂ, (P.limit s).read V = z • (P.limit s).T.φ)
+    (sym : EuclideanSymmetry P) (two : TwoPointIsXi) : P.XiNonzero := by
   rintro s e0 S ξ hS rfl
   obtain ⟨hl, ho⟩ := clauses s e0
-  obtain ⟨q, e, ω, ν, r, hq, he, hω, hν, rules, per, r0, rlim, common, transfer⟩ := u16 s e0
+  obtain ⟨q, e, ω, ν, r, hq, he, hω, hν, rules, per, r0, rlim, common⟩ := u16 s e0
   obtain ⟨ch, hch⟩ := sym s e0
   have vac := hch q e ω hq he hω
   have a := two _ hl ho ω (euclideanOf tie s hq he hω) vac.centered S 0 hS
   have b := u17 _ hl ho ω ν ch X.d r X.d_pos r0 rlim vac rules per common 0 a X.f X.g X.sep
-  obtain ⟨z, V, -, hV, hA⟩ := plus s e0
+  obtain ⟨V, exact', hz⟩ := plus
+  obtain ⟨z, hV⟩ := hz s e0
   have value : ν [((P.limit s).read V, X.f), ((P.limit s).read V, X.g)] = 0 := by
     rw [hV]
     have s1 := rules.smul [] [(z • (P.limit s).T.φ, X.g)] (P.limit s).T.φ z X.f X.sep
@@ -567,8 +551,8 @@ theorem xi_of_lower (X : Auxiliary P) (tie : P.Tie)
     simp only [List.nil_append, List.singleton_append] at s1 s2
     rw [s1, s2, b]
     simp
-  have small := (transfer V hA X.f X.g X.sep).add (tiny_of_iterLim (hν [(V, X.f), (V, X.g)] X.sep))
-  simp only [List.map_cons, List.map_nil, value, sub_zero, sub_add_cancel] at small
+  have small := tiny_of_iterLim (hν [(V, X.f), (V, X.g)] X.sep)
+  simp only [List.map_cons, List.map_nil, value, sub_zero, ← pair_of_exact exact'] at small
   obtain ⟨c, c0, low⟩ := u15
   obtain ⟨i, h1, h2⟩ := ((small c c0).and ((s.hp.comp hq).tendsto_atTop.eventually low)).exists
   obtain ⟨N, h3, h4⟩ := (h1.and ((s.hc.comp he).tendsto_atTop.eventually h2)).exists

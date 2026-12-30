@@ -1,0 +1,3 @@
+'XuGap.OriginalActualNativeHalfPhase948.delta_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeHalfPhase948.half1_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeHalfPhase948.nativeHalf_advance' depends on axioms: [propext, Classical.choice, Quot.sound]

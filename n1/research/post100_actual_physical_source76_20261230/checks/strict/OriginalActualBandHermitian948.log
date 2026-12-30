@@ -1,0 +1,4 @@
+'OriginalActualCompletePathMatrix948.bandCoeff_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandOperator_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandSign_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandProjection_star' depends on axioms: [propext, Classical.choice, Quot.sound]

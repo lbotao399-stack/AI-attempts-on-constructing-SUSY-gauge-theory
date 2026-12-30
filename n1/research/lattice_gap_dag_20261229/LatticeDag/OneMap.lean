@@ -3,7 +3,7 @@ import LatticeDag.Symmetry
 /-!
 # One renormalization for all dimensions
 
-The notes give one map from labels to lattice fields for each highest dimension `n / 2`. Here these maps are glued to one `R` that commutes exactly
+The older notes give one map from labels to lattice fields for each highest dimension `n / 2`. Here these maps are glued to one `R` that commutes exactly
 with the lattice reflections and with fermion parity. The means: a mean over the finite group of the reflections. A reflection has no shift,
 because a lattice polynomial is symmetric about its site.
 -/

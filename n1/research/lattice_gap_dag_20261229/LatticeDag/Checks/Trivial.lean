@@ -1,9 +1,8 @@
 import LatticeDag.Root
-import LatticeDag.Prescriptions
 
 /-! Some leaves ask for data that can always be chosen, for example the logarithm of an integral. Each theorem here takes one such
 leaf and shows what is left of it when the data are chosen in the trivial way. This is no objection to the truth of a leaf. It says what a
-proof of the leaf would give, and which clause carries the content. Section 4 is about `FreeLimit` and `SectorFreeLimit` without a clause on
+proof of the leaf would give, and which clause carries the content. Section 3 is about `FreeLimit` and `SectorFreeLimit` without a clause on
 the size of `T q`: they are then statements about the number of null fields only. -/
 
 noncomputable section
@@ -13,56 +12,7 @@ open MeasureTheory Filter Module LatticeGap
 
 namespace LatticeDag.Trivial
 
-/-! ## 1. `Prescriptions`: all `R n` equal -/
-
-section prescriptions
-open OneMap
-variable {tr : Trajectory}
-
-/-- What the family `R` contributes to `exists_one`: one covariant map with the plus field. -/
-structure Single (tr : Trajectory) (Z : ℕ → ℕ → ℝ) (𝓕 : Submodule ℂ Fam) (R' : Renormalization tr) : Prop where
-  covariant : Covariant R'
-  mem : ∀ V, fam R' V ∈ 𝓕
-  plus : ∃ c : ℂ, c ≠ 0 ∧ ∃ V ∈ Label.dim 6, V.1 = c • classicalZero.mkQ Xi.plusRaw ∧ fam R' V - plusFam Z ∈ null tr 𝓕
-
-/-- `𝓕` is stable under the symmetries and contains the plus bilinear. -/
-structure Stable (Z : ℕ → ℕ → ℝ) (𝓕 : Submodule ℂ Fam) : Prop where
-  plus_mem : plusFam Z ∈ 𝓕
-  frefl_mem : ∀ μ, ∀ F ∈ 𝓕, frefl μ F ∈ 𝓕
-  fpar_mem : ∀ F ∈ 𝓕, fpar F ∈ 𝓕
-
-/-- The constant family satisfies the leaf. -/
-theorem prescriptions_const {Z : ℕ → ℕ → ℝ} {𝓕 : Submodule ℂ Fam} {R' : Renormalization tr} (st : Stable Z 𝓕) (h : Single tr Z 𝓕 R') :
-    Prescriptions tr Z (fun _ => R') 𝓕 where
-  mem _ := h.mem
-  plus_mem := st.plus_mem
-  frefl_mem := st.frefl_mem
-  fpar_mem := st.fpar_mem
-  refl _ _ μ V _ := by rw [h.covariant.refl, sub_self]; exact zero_mem _
-  par _ _ V _ := by rw [h.covariant.par, sub_self]; exact zero_mem _
-  older _ _ V hV := ⟨V, hV, by rw [sub_self]; exact zero_mem _⟩
-  plus := h.plus
-
-/-- **For every `𝓕` the leaf, with `R` free, is the conclusion of `exists_one`.** -/
-theorem prescriptions_iff (r : ReflectedIntegral tr) (Z : ℕ → ℕ → ℝ) (𝓕 : Submodule ℂ Fam) :
-    (∃ R, Prescriptions tr Z R 𝓕) ↔ Stable Z 𝓕 ∧ ∃ R', Single tr Z 𝓕 R' := by
-  constructor
-  · rintro ⟨R, p⟩
-    obtain ⟨R', o⟩ := exists_one r p
-    exact ⟨⟨p.plus_mem, p.frefl_mem, p.fpar_mem⟩, R', o.covariant, o.mem, o.plus⟩
-  · rintro ⟨st, R', h⟩
-    exact ⟨_, prescriptions_const st h⟩
-
-/-- `𝓕` may be the space of all families, so `mem` and the clauses about stability say nothing either. -/
-theorem stable_top (Z : ℕ → ℕ → ℝ) : Stable Z ⊤ := ⟨trivial, fun _ _ _ => trivial, fun _ _ => trivial⟩
-
-/-- `One` with the constant family: `all` holds with the same label. -/
-theorem one_const {Z : ℕ → ℕ → ℝ} {𝓕 : Submodule ℂ Fam} {R' : Renormalization tr} (h : Single tr Z 𝓕 R') : One tr Z (fun _ => R') 𝓕 R' :=
-  ⟨h.covariant, h.mem, fun _ _ V hV => ⟨V, hV, by rw [sub_self]; exact zero_mem _⟩, h.plus⟩
-
-end prescriptions
-
-/-! ## 2. `Energy.BoxFlux`: with `Choice P.tr` one may take `κ = 0` -/
+/-! ## 1. `Energy.BoxFlux`: with `Choice P.tr` one may take `κ = 0` -/
 
 section flux
 open Energy GoT GoT.Theory
@@ -103,7 +53,7 @@ theorem boxFlux_iff {P : Programme} (ch : Choice P.tr) (n : FieldNodes.Names) : 
 
 end flux
 
-/-! ## 3. `Energy.BoxLimits.vacuum`: `w` is the logarithm of the vacuum integral and `H = 0` -/
+/-! ## 2. `Energy.BoxLimits.vacuum`: `w` is the logarithm of the vacuum integral and `H = 0` -/
 
 section boxes
 open Energy BoundsSplit
@@ -148,7 +98,7 @@ theorem sign_trivial {fam : CouplingFamily} (B : Boxes fam) :
 
 end boxes
 
-/-! ## 4. `FreeLimit` and `SectorFreeLimit`: `T q` can be an orthonormalization -/
+/-! ## 3. `FreeLimit` and `SectorFreeLimit`: `T q` can be an orthonormalization -/
 
 section gram
 
@@ -265,7 +215,7 @@ theorem freeLimit_of_bound {P : Programme} {E : Euclid P}
 
 end gram
 
-/-! ## 5. `HasNames`: names exist for every theory whose fields come from the lattice -/
+/-! ## 4. `HasNames`: names exist for every theory whose fields come from the lattice -/
 
 open FieldNodes in
 theorem exists_names {M : Mixture} (h : Function.Surjective M.read) : ∃ n, HasNames n M := by

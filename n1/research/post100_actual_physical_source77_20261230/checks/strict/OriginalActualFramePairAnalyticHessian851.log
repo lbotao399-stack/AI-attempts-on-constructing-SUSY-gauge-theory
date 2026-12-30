@@ -1,0 +1,3 @@
+'XuGap.ActualFramePairAnalyticHessian851.lie_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePairAnalyticHessian851.pairCurve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePairAnalyticHessian851.pairCurve_second' depends on axioms: [propext, Classical.choice, Quot.sound]

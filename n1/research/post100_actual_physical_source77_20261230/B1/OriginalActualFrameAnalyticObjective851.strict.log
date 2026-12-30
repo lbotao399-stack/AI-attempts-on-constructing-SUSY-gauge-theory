@@ -1,0 +1,4 @@
+'XuGap.ActualFrameAnalyticObjective851.chartVector_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameAnalyticObjective851.expSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameAnalyticObjective851.frameObjective_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameAnalyticObjective851.frameForce_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

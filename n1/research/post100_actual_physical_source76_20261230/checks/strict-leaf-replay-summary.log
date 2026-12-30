@@ -1,0 +1,11 @@
+OriginalActualBandHermitian948 EXIT:0 REPORTS:4
+OriginalActualFrameFlatHessian851 EXIT:0 REPORTS:3
+OriginalActualFreeDFT948 EXIT:0 REPORTS:4
+OriginalActualFreeSpinBand948 EXIT:0 REPORTS:3
+OriginalActualNativeBandHermitianSource948 EXIT:0 REPORTS:3
+OriginalActualNativeFullPredictorGauge851 EXIT:0 REPORTS:1
+OriginalActualNativePredictorGaugeCovariance851 EXIT:0 REPORTS:12
+OriginalActualNativeReversePath948 EXIT:0 REPORTS:3
+OriginalActualNativeStationaryActionGauge851 EXIT:0 REPORTS:7
+OriginalActualNativeStationaryActionSum851 EXIT:0 REPORTS:5
+OriginalActualNativeStationaryWardLift851 EXIT:0 REPORTS:3

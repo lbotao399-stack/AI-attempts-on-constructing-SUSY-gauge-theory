@@ -1,0 +1,21 @@
+# Actual installed comparison rank bound linear in true primitive union (overflow weighting)
+
+Signed NP lane. Actual original Repair §3 / Regions §1 from overlap_occupied_repair_dec24.md and overlap_occupied_regions_dec24.md, actual native adjoint Wilson endpoint kernel, D01 sparse original relative-rank group roster. Supplies the linear grade magnitude used in full ordinary axial Q² overflow receiver dbe9, independent of assigning an integer grade to one giant owner root. No arbitrary relative raw unadmitted index or alternate phase.
+
+On a single actual native lattice, two real admitted fields U,U' differing on literal positive link set S have actual Hermitian overlap Wilson endpoint kernels H(U), H(U'). Each changed stored link enters only its fixed finite nearest-neighbor hopping matrix blocks (including its reverse, true adjoint representation, spin and any actual AP sign), and no determinant-wide new support. Thus rank(H(U)−H(U'))≤C |S| with a fixed native color/spin dimension and incidence constant (or same fixed finite range for the specified native kernel). For two finite Hermitian matrices, difference supported in rank r, negative inertia satisfies
+
+    |n_-(H)−n_-(H')|≤r.
+
+Indeed intersect maximal negative subspace of H with ker(H−H'), losing at most r dimensions, and use identical quadratic form there; exchange H,H'. Actual native index ν is the original sign-count invariant (up to its fixed convention), so on the genuine admitted endpoints
+
+    |ν(U)−ν(U')|≤C' |S|.
+
+No interpolation preserving index required; this is a finite inertia bound even if the two endpoints lie in different admitted components. Uniform gap ensures their original sign definitions are the actual ones.
+
+Original Repair §3 expressly controls all real V_f↔V_* changes and complete selecting reads by the genuine fixed stencil of each FAILED actual fine, coarse or predictor-discrepancy test. After literal coarse embeddings and actual original tree/reference choices, union of s such tests has at most C_L s changed sites/reads and fixed link incidence, or their actual prescribed poly(b_i) type/halo bound. The full original Regions §1 orders actual same-lattice relative comparisons joined whenever changed links share a plaquette; each ordered replacement is on an admitted hybrid since its plaquettes agree with the original endpoints. The actual original integer grade is the index difference of that complete relative comparison in its specified fixed units; compatible fine-to-coarse slot mapping has its original equal-index identity and does not insert an extra independent rank source. Startup bare admitted comparison uses its actual original changed-link roster similarly. Long *coefficient* paths which do not change the physical comparison field do not enlarge the rank-difference support or create more integer spectral changes.
+
+For a genuine conservative adjacent-stage component C containing all original complete comparison groups and startup grade roots whose physical primitive stencils cause their changes, sum the absolute original rank differences before sign cancellation. By the union support bound and fixed physical multiplicity of those true primitive tests at actual adjacent transitions, one obtains
+
+    |d_C| ≤ sum_{v∈C} P(β_v),
+
+where P is the actual fixed polynomial bound on the local type/stencil/radius multiplicity on the true plateau (fixed L and original polylog b). This controls EVEN a giant change region with many vertices. Include actual repeated stage occurrences separately only when different true comparisons; within one changed link union count once. For a larger overgroup sum its whole original groups, no fresh physical grade assigned to a coefficient-only edge. If a proposed primitive atlas fails to cover an actual change/read or has an unverified cross-stage test multiplicity, the estimate is conditional on completing that original geometry, not inferred from a generic graph. Do not assign the whole giant owner's grade to a single vertex and claim polynomial magnitude of that vertex. This is the actual local linear native-rank support bound needed for dbe9 per-vertex overflow witness, without any upper bound on total charge, global number of regions, or relative index of unadmitted raw fields. No score.

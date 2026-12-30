@@ -83,7 +83,7 @@ abbrev _root_.LatticeGap.CouplingFamily.I (fam : CouplingFamily) : Set ℝ := Ic
 
 variable {fam : CouplingFamily}
 
-/-- **Leaf.** The limits at one fixed period. For almost every coupling the cutoff can be removed along `c` in the normalized `Z_A`, in
+/-- **Inner node**, proved from the core leaves (`familyLeaves_of_core`). The limits at one fixed period. For almost every coupling the cutoff can be removed along `c` in the normalized `Z_A`, in
 `Z_P / Z_A` and in the energy density. The first two limits are **positive**: `e^{-𝒱 H}` (this is `D_i > 0`) and `e^{-𝒱 u}` (`r_i > 0`).
 So `e i δ` does not change on further cutoff subsequences. `u` is an integral of `4 ϰ e`.
 Source: Vacuum energy §2 Lemma 2, §3 Lemma 3, §4 Proposition 1 (13), (14), §5 Lemma 5. That P obeys the same local estimates
@@ -102,7 +102,7 @@ structure BoxLimits (B : Boxes fam) : Prop where
   rate : ∃ a > 0, ∃ b, ∀ i, ∀ δ ∈ fam.I, a ≤ B.ϰ i δ ∧ B.ϰ i δ ≤ b
   slope : ∀ i, B.u i fam.hi - B.u i fam.lo = 4 * ∫ δ in fam.I, B.ϰ i δ * B.e i δ
 
-/-- **Leaf.** Large deficits are rare, and the energy density grows at most like a small power of `e^H`. The constants do not depend on
+/-- **Inner node**, proved from the core leaves (`familyLeaves_of_core`). Large deficits are rare, and the energy density grows at most like a small power of `e^H`. The constants do not depend on
 the period.
 Source: Vacuum energy §6, Lemma 6 (a) and (b). Owner: nobody. Closest merged: `originalU05AnalyticDeficitMoment851` for (a); it assumes the
 factorization of `Z_A`. For (b) only the last step, `OriginalU05AdaptiveNormalization851`; the small cells (19)-(21) are missing. -/
@@ -111,14 +111,14 @@ structure LargeDeficits (B : Boxes fam) : Prop where
   rare : ∃ θ > 0, ∃ C : ℝ≥0∞, C ≠ ∞ ∧ ∀ i, ∫⁻ δ in fam.I, ENNReal.ofReal (Real.exp (θ * B.H i δ)) ≤ C
   growth : ∀ η > 0, ∃ C, ∀ i, ∀ᵐ δ ∂volume.restrict fam.I, |B.e i δ| ≤ C * Real.exp (η * B.H i δ)
 
-/-- **Leaf.** At bounded deficit the energy density is not negative in the limit of large periods, uniformly in the coupling.
+/-- **Inner node**, proved from the core leaves (`familyLeaves_of_core`). At bounded deficit the energy density is not negative in the limit of large periods, uniformly in the coupling.
 Source: Vacuum energy §6, Lemma 7 (22), with OA `overlap_vacuum_energy_sign_dec25.md` Theorem 2. The proof uses limits in which the
 coupling varies with the period; the note says that the older notes allow this and does not repeat them.
 Owner: nobody. Closest merged: `originalU05BoundedDeficitSign_ae851`; it assumes the compactness and the sign of the limit. -/
 def EnergySign (B : Boxes fam) : Prop :=
   ∀ K : ℝ, ∀ ε > 0, ∀ᶠ i in atTop, ∀ᵐ δ ∂volume.restrict fam.I, B.H i δ ≤ K → -B.e i δ ≤ ε
 
-/-- **Leaf.** `𝒱⁻¹ log (Z_P / Z_A)` tends to 0 with the period, uniformly in the coupling. The lattice of `(i, N)` at one coupling is that
+/-- **Inner node**, proved from the core leaves (`familyLeaves_of_core`). `𝒱⁻¹ log (Z_P / Z_A)` tends to 0 with the period, uniformly in the coupling. The lattice of `(i, N)` at one coupling is that
 of `(i - k, N + K)` at another one, so the volume grows and the logarithm stays, up to the negative part of the energy.
 Source: Vacuum energy §5 (15)-(18), §7 Proposition 2 (23), Corollary 2. The recursion needs the other leaves also for the shifted cutoffs
 `c N + l K`, uniformly in `l`, and on a larger interval of couplings; a proof must carry these.
@@ -295,7 +295,7 @@ def Plateau (h g : Test) : Prop :=
 
 variable (P : Programme)
 
-/-- **Leaf.** At a large fixed period the Euclidean flux of `J̄` around `J` is a bounded number `κ_i` times the energy density times
+/-- **Inner node**, proved (`boxFlux_of_formula`). At a large fixed period the Euclidean flux of `J̄` around `J` is a bounded number `κ_i` times the energy density times
 `t^μ ∫ g`, up to an error that vanishes with the period. In the notes `κ_i` is, up to a sign, the constant `a` of the algebra and the error is
 zero; the error leaves room for the residual mass and for labels that agree with the currents only in the limit of large periods.
 The statement is about the lattices, the fields `P.R` and the lattice names `n.J`, `n.Jb` of the currents. It does not mention the limit theory, so it
@@ -304,8 +304,10 @@ With `Choice P.tr`, as in `final_of_leaves`, the energy tends to 0 and `κ` is b
 tends to 0** (`Checks/Trivial.lean`, `boxFlux_iff`). The number `κ_i` is the route of the notes, not extra content.
 The energy is that of mass 0 at the couplings of `P.tr`; the words have the mass of `P.tr` (`BoundsSplit.MassComparison` joins them).
 The notes need at each large period that the limits of `Z_P / Z_A` and of the normalized `Z_A` are positive (`r_i > 0`, `D_i > 0`). The first is a premise
-here. The second is not in `Choice`, because the scalar that normalizes `Z_A` has no definition in Lean; `choice_of_leaves` has it (`VacuumLower` with
-`B.w`). It fails at finitely many couplings for each period.
+here. The second is not in `Choice`, because the scalar that normalizes `Z_A` has no definition in Lean. A bounded `κ` needs more: deficits that stay
+bounded along the periods (Vacuum energy (19), (21) bound `a_i` only then). `choice_of_leaves` gives both, as `VacuumLower` with `B.w`, and
+`final_of_family` hands it to the leaves about the programme. So prove this leaf there, not for an arbitrary trajectory with `Choice`.
+The notes have the formula with labels that depend on the period and converge; the step to one pair of labels is not written.
 Source: Vacuum energy §4 Lemma 4 (9)-(12), Proposition 1 (13), (14); OA `overlap_trace_action_dec26.md` Theorem 1 (30);
 OA `overlap_supercharge_algebra_dec25.md` (23), (23b); to the fields of `P.R`: OA `overlap_schedule_older_fields_dec26.md` Theorem 2,
 OA `overlap_schedule_symmetry_dec26.md` §6. That one pair of labels serves all periods is in none of them in this form.
@@ -321,7 +323,7 @@ def BoxFlux (n : Names) : Prop :=
 def OddConserved (T : Theory) : Prop :=
   (∀ μ α, T.par (T.J μ α) = -T.J μ α ∧ T.par (T.Jb μ α) = -T.Jb μ α) ∧ ∀ α, ∑ μ, T.der μ (T.Jb μ α) = 0
 
-/-- **Leaf.** The supercurrents are fermions and `J̄` is conserved, without the premise `EnergyZero`. `Charges.conserved_of_leaves` has this
+/-- **Inner node**, proved (`oddCurrents_of_conserved`). The supercurrents are fermions and `J̄` is conserved, without the premise `EnergyZero`. `Charges.conserved_of_leaves` has this
 premise and must not be used here.
 Source: OA `overlap_schedule_symmetry_dec26.md` Lemma 1 (a), by OA "Both deletions" (7); neither assumes zero energy.
 Owner: nobody. Closest merged: `overlap_current_conservation_20261230` (#1737), from the charges and with zero energy. -/
@@ -331,8 +333,9 @@ def OddCurrents : Prop := ∀ s, OddConserved (P.limit s).T
 Euclidean flux of `J̄` around `J`. Both sides are a constant times `∫ g`. The sign is `+` because time grows from left to right in `euclid`.
 Clauses of the reconstruction that are used: `value` and `continues` (the two-point function at Euclidean and at real points), `der`,
 `locality` (the edge of `f` does not matter, as `2ρ + τ < r`), translations, and the exchange of odd labels in `PointClauses`.
-Source: OA `overlap_supercharge_algebra_dec25.md` (23) on the Euclidean side; OA `overlap_integrated_stress_generators_dec26.md` Theorem 1 for profiles.
-As one statement: **no paper proof found**; an argument is in `WANTED.md`. Owner: offered to upstream on #1686; write there before starting. Closest merged: `actualRNGraphLaw_local`. -/
+Source: OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof, at the vacuum and with `O = J`; in this geometry OA
+`overlap_schedule_operators_dec26.md` Theorem 4 (b) (9). Both notes assume zero energy; here the clauses in `Axioms` and `Built` that they get from it are
+premises. The step (6) does not use the value of the energy, and the leaf must not get the premise `e = 0`. Owner: upstream, claimed on #1686 on 2026-12-30. Closest merged: `actualRNGraphLaw_local`. -/
 def FluxAtRealTime : Prop :=
   ∀ S G o M, Axioms S G o → Built S G o M → OddConserved M.T →
     ∀ (V Vb : Fin 4 → Fin 2 → Label), (∀ μ α, M.read (V μ α) = M.T.J μ α ∧ M.read (Vb μ α) = M.T.Jb μ α) →

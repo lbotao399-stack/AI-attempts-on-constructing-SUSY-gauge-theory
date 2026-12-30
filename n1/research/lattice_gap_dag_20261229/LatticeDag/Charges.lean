@@ -106,7 +106,7 @@ variable (P : Programme)
 
 /-- **Leaf.** `a > 0`, and the charges raise the dimension of a label by one half.
 Source: [OA Schedule symmetry, Theorem 1 (dimensions), §1 Currents (`a > 0`); OA Supercharge action,
-Theorem 4 (`a ≠ 0`)]. Owner: nobody. Closest theorem: `originalU11RawFluxFromActual851` (merged), about raw fluxes at
+Theorem 4 (`a ≠ 0`); OA Physical charges, Theorem 1 (a)]. Owner: nobody. Closest theorem: `originalU11RawFluxFromActual851` (merged), about raw fluxes at
 a cutoff and with an open hypothesis. -/
 def ChargeScale : Prop := ∀ s, EnergyZero (P.limit s).T → LabelCharges (P.limit s).T
 
@@ -136,7 +136,7 @@ Source: [OA Supercharge algebra, Lemma 2 (13), Theorem 5; OA Schedule symmetry, 
 Closest theorem: `ActualRawPointMultiplet` (merged), about raw point fields at a cutoff. -/
 def ChiralLabels : Prop := ∀ s, EnergyZero (P.limit s).T → ChiralLabelsT (P.limit s).T
 
-/-- **Leaf.** `Q R ∼ J`, `Q̄ J ∼ Θ` with improvements, and the gamma traces.
+/-- **Leaf.** `Q R ∼ J`, `Q̄ J ∼ Θ` with improvements, and the gamma traces. The sign `ς` of the note is 1 here.
 Source: [OA Supercharge algebra, Theorem 2 (17)]. Owner: nobody.
 Closest theorem: `stressFromCurrent.blocks` (merged). It builds a stress tensor from given currents and does not
 speak about the limit. -/
@@ -148,7 +148,7 @@ def CurrentConserved : Prop := ∀ s, EnergyZero (P.limit s).T →
     ∀ ν, ∑ μ, (P.limit s).T.der μ ((P.limit s).T.Θ μ ν) = 0
 
 /-- **Leaf.** The adjoint exchanges `φ` and `φ̄` and the spin-3/2 parts of `J` and `J̄`, and `Θ` is real.
-Source: [OA Stress generators, Lemma 1 (b); OA Schedule operators, Theorem 2; OA Schedule sectors, after Theorem 4;
+Source: [OA Stress generators, Lemma 1 (b); OA Energy bounds (21); OA Schedule operators, Theorem 2; OA Schedule sectors, after Theorem 4;
 `mass_gap_20261227/gap_sector_dec27.md` §1]. Owner: nobody. Closest theorem: none about these fields. -/
 def Reflection : Prop := ∀ s, EnergyZero (P.limit s).T → ReflectionT (P.limit s).T
 
@@ -184,7 +184,8 @@ def LogLower : Prop := ∀ s, EnergyZero (P.limit s).T → ∃ f g : Test, TimeO
 
 /-! ## Leaves of `StressTranslates` -/
 
-/-- **Leaf.** For each size of the region there is one localized current, equal to a time profile inside a ball,
+/-- **Inner node, not a leaf.** `ChargeWitness.chargeWitness_of_ward` (`Witness/Root.lean`) proves it from `EuclideanWard` and the closed leaf `WardAtRealTime`.
+For each size of the region there is one localized current, equal to a time profile inside a ball,
 whose graded commutator with every field in a smaller diamond is the field of the varied label.
 Source: [OA Schedule operators, Theorem 4 (b), (9) with (8); OA Norm charges (1)]. Owner: nobody. #1725 (merged) uses it
 as a hypothesis. Closest theorem: none that gives it. The multiplet equations alone do not. -/

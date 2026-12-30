@@ -1,0 +1,5 @@
+'XuGap.OriginalActualNativeCoverRoutes948.sameLiftEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeCoverRoutes948.coverPair_endpoint_seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeCoverRoutes948.coverPair_chord' depends on axioms: [propext, Classical.choice, Quot.sound]

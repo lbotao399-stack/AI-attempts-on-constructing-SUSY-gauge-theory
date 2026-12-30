@@ -1,0 +1,6 @@
+'XuGap.ActualFrameFlatAnalyticBind851.chartVector_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameFlatAnalyticBind851.flatCurve_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameFlatAnalyticBind851.flatCurve_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameFlatAnalyticBind851.flatCurve_fderiv_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -22,14 +22,9 @@ variable {P : Programme}
 def AdjointIsReflection (E : Euclid P) (D : BoundsSplit.Notes P.tr) : Prop :=
   ∀ s V, D.θ 0 V - (E.o s).star V ∈ null (E.G s)
 
-/-- **Leaf.** A product of any number of separated fields is bounded by the product of one factor for each field and one factor
-for the volume. The constants depend on the labels, not on the number of fields, their distance `ε` or the period. Small periods do not matter.
-The fields are those of the notes, at mass 0 and with the scalar `D.z` subtracted, as in `FilledCells` and `ReflectionPositive`.
-For the fields of `P.R` the bound would be useless: `Chessboard` needs it for words that fill the torus, and `MassComparison` compares only words
-of a fixed length. The norms have no weight `|x|^a`, as in the note: with a weight the bound would grow when cells are shifted.
-`FilledCells` allows any constant for one filled cell, here the power of `1/ε` is the point; there the cutoff does not depend on the word, here it may.
-The scalar `D.z` must be the one of the notes, averaged as in Translations §2; Proposition 1 is stated in the limit of the cutoff.
-Source: Operators, Proposition 1 (11). Owner: nobody. Closest merged: nothing found. -/
+/-- **Inner node.** The bound of many separated fields, for plain fields: `Ordered.ManyFieldsO`. For the fields of `P.R` it would be useless: `Chessboard` needs it for words that fill the torus, and `MassComparison`
+compares only words of a fixed length. The norms have no weight `|x|^a`, as in the note: with a weight the bound would grow when cells are shifted.
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.manyFields_of_ordered`). -/
 def ManyFields {tr : Trajectory} (D : BoundsSplit.Notes tr) : Prop :=
   ∀ A : Finset Label, (∀ V ∈ A, V ∈ D.G) → ∃ (C : ℝ) (K r : ℕ), ∀ᶠ i in atTop, ∀ (ε : ℝ) (w : BoundsSplit.Word),
     0 < ε → ε ≤ 1 → (∀ p ∈ w, p.1 ∈ A) → BoundsSplit.Inside tr i ε w → w.Pairwise (BoundsSplit.Sep ε) →

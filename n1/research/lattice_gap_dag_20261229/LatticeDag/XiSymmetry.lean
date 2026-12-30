@@ -264,6 +264,12 @@ theorem Tiny.add {F G : ℕ → ℕ → ℂ} (h : Tiny F) (h' : Tiny G) : Tiny f
   filter_upwards [a, b] with N a b
   exact (norm_add_le _ _).trans_lt (by linarith)
 
+theorem Tiny.neg {F : ℕ → ℕ → ℂ} (h : Tiny F) : Tiny fun i N => -F i N := fun ε ε0 =>
+  (h ε ε0).mono fun _ hi => hi.mono fun _ hN => by rwa [norm_neg]
+
+theorem Tiny.congr {F G : ℕ → ℕ → ℂ} (h : Tiny F) (e : ∀ i N, F i N = G i N) : Tiny G := by
+  rwa [show G = F from funext fun i => funext fun N => (e i N).symm]
+
 theorem Tiny.sub {F : ℕ → ℕ → ℂ} (h : Tiny F) {q e : ℕ → ℕ} (hq : StrictMono q) (he : StrictMono e) :
     Tiny fun i N => F (q i) (e N) := fun ε ε0 =>
   (hq.tendsto_atTop.eventually (h ε ε0)).mono fun _ hi => he.tendsto_atTop.eventually hi
@@ -291,13 +297,8 @@ theorem eq_of_tiny {F G : ℕ → ℕ → ℂ} {c c' : ℂ} (h : IterLim F c) (h
 
 /-! ## Leaves -/
 
-/-- **Leaf.** The lattice words with separated supports come close to the integrals of the point functions, also if they are not
-ordered in time. `Selection` gives this for time-ordered words only. The statement says `Tiny`: at a fixed period a word that is not
-ordered in time need not converge along the given cutoffs. The note turns points at equal times into points at
-different times by a rotation, so it assumes zero vacuum energy. As for `FieldNodes.Rotations`, use `Energy.Choice P.tr` and `Energy.BoxFlux P` for this, not the node
-`VacuumEnergyZero`, which is proved with this leaf.
-Source: OA Schedule operators, Lemma 2 (b) (24), (25); OA Schedule limits, Theorem in §1. Owner: nobody. Closest merged:
-`actualNativeRow_locality`; locality of one operator limit, without point functions. -/
+/-- **Inner node.** Lattice words with separated supports and the point functions, for plain fields: `Ordered.SeparatedWordsO`.
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.separatedWords_of_ordered`). -/
 def SeparatedWords (P : Programme) (E : Euclid P) : Prop :=
   ∀ (s : Selection P.R) (k : ℕ) (V : Fin k → Label) (f : Fin k → Test), Sp f →
     Tiny fun i N => P.R.corr (s.p i) (s.c N) V f - ∫ x : Fin k → E4, E.G s k x V * ∏ j, f j (x j)
@@ -309,14 +310,10 @@ def Ward (T : Theory) (ω : Word T.L → ℂ) (J : Fin 4 → T.L) (δ : Module.E
     (∀ f ∈ tests l, Disjoint (tsupport F) (tsupport f)) →
     ∑ μ, ω ((J μ, partialT μ F) :: (V, g) :: l) = ω ((δ V, g) :: l)
 
-/-- **Leaf.** The flux of each supercurrent around one field is the variation of the field. That the total variation of a
-separated word is zero is not part of the leaf; `total_of_chargeAction` proves it. Zero vacuum energy is needed: with energy density
-`e ≠ 0` the flux of `J̄` around `J` alone is a multiple of `e`, and the centered variation has mean zero.
-Source: OA Schedule symmetry, Lemma 1 (a), Theorem 1 (2). Owner: upstream, #1665 (measured Ward words) and #1718
-(ordered local charge products) for parts at a cutoff. Closest merged: `originalU11RawFluxFromActual851`, a construction in one Hilbert
-space without lattice, cutoff function or current. -/
+/-- **Inner node.** The flux of each supercurrent around one field, for the limits of plain words: equivalent to `Ordered.EuclideanWardO`.
+It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.euclideanWard_iff`). -/
 def EuclideanWard (P : Programme) : Prop :=
-  ∀ s : Selection P.R, EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ), StrictMono q →
+  ∀ s : Selection P.R, Surjective (P.limit s).read → EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ), StrictMono q →
     StrictMono e → IsLimitA s q e ω → ∀ α,
       Ward (P.limit s).T ω (fun μ => (P.limit s).T.J μ α) ((P.limit s).T.δ α) ∧
       Ward (P.limit s).T ω (fun μ => (P.limit s).T.Jb μ α) ((P.limit s).T.δb α)
@@ -452,7 +449,7 @@ theorem euclideanSymmetry_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (c
   intro s e0
   have B := built l c chosen s
   have cl := clauses (l.points s) (l.trans s) (l.rot s) (l.der s) B
-  obtain ⟨ch, hc, hx⟩ := exact s e0 (cu s e0)
+  obtain ⟨ch, hc, hx⟩ := exact s e0 (inj s e0) (cu s e0)
   refine ⟨ch, fun q e ω hq he hω => ?_⟩
   have r := rep_of_limit words s B hq he hω
   have seed : LocalStress.Seed (P.limit s).T :=
@@ -471,7 +468,7 @@ theorem euclideanSymmetry_of_leaves (l : LatticeFacts P E) (c : ClosedLeaves) (c
       δbR := (mu s e0).δbR
       δbJ := (mu s e0).δbJ
       δJb := (mu s e0).δJb }
-  have w := ward s e0 q e ω hq he hω
+  have w := ward s B.onto e0 q e ω hq he hω
   have t := total_of_chargeAction l c chosen words spin action s e0 hq he hω
   exact
     { rules := rules cl r

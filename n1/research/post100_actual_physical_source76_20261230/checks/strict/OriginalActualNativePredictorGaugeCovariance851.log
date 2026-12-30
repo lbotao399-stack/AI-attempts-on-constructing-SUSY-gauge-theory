@@ -1,0 +1,26 @@
+'XuGap.ActualNativePredictorGaugeCovariance851.stepGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.transportGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.costConjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.frameGauge_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.frameGauge_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.frameCostGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.frameMinGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.frameUniqueGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.connectorGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.bondCostGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.bondMinGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePredictorGaugeCovariance851.bondUniqueGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

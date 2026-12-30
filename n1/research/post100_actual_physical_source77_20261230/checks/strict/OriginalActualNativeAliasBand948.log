@@ -1,0 +1,3 @@
+'XuGap.OriginalActualNativeFreeMatrix948.actualSampledMatrix_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

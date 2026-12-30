@@ -1,0 +1,2 @@
+'XuGap.ActualFrameImplicit851.actualHess_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameImplicit851.actualHess_nearFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
