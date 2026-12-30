@@ -37,6 +37,8 @@ and the restriction to the target fields from the local charge identity,
 the energy bounds and the vacuum equations. The argument does not require
 a mass gap. For [the one-plane twist in Step 30](twist.md), compare
 the finite index, the free Pfaffian ratio and the interacting ratio.
+[When can we divide?](reviews/afae13933-steps05-30.md) Check the vacuum
+constants in Step 5 and the order of the limits in Step 30.
 
 The [finite examples](check_finite.py) check factors and signs using exact
 arithmetic. Uniformity in volume is proved in the corresponding calculations.
