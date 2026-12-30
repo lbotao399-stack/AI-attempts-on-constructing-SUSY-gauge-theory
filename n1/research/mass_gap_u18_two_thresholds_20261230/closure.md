@@ -145,7 +145,8 @@ The separate call to `XuGap.MultipletChart.gap_from_continuum` is
 lists the measurements. In particular one needs strong locality of
 the bounded entries, and the stated spectator, test, tensor, comparison,
 collision and surface estimates. The [one-field estimate](one-field.md)
-is a sufficient test for the locality part. The equality of the two
+on a weighted subsequence of vacuum moments suffices for the
+locality part. The equality of the two
 physical projections when the measurements exist does not give those
 measurements. No implication from weak locality alone, no inference of
 strong locality from a gap, and no choice of a vacuum-dependent mass

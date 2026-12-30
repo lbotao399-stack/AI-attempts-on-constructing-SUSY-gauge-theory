@@ -79,13 +79,14 @@ def needed := [
   `SectorGap.EnergyGrid.track, `SectorGap.EnergyGrid.high_deficit, `Recon.Family.logDeriv_of_comp,
   `Recon.Family.montel,
   `SectorGap.Defect.Failure.disjoint, `SectorGap.Defect.Failure.factor, `SectorGap.Defect.Failure.recurrence,
-  `SectorGap.Defect.Failure.second, `SectorGap.Defect.budget, `SectorGap.Defect.cyclic,
-  `SectorGap.Defect.impossible, `SectorGap.Defect.increment, `SectorGap.Defect.killed,
-  `SectorGap.Defect.pair_zero, `SectorGap.Defect.Growth.carry, `SectorGap.Defect.value,
+  `SectorGap.Defect.Failure.second, `SectorGap.Defect.budget, `SectorGap.Defect.cyclic_sparse,
+  `SectorGap.Defect.dyad_impossible, `SectorGap.Defect.buffer_summable, `SectorGap.Defect.buffer_product,
+  `SectorGap.Defect.read_iff, `SectorGap.Defect.increment, `SectorGap.Defect.killed,
+  `SectorGap.Defect.pair_zero, `SectorGap.Defect.Sparse.carry, `SectorGap.Defect.value,
   `SectorGap.WordRange.commute, `SectorGap.WordRange.outside, `SectorGap.WordRange.moments_of_vacuum,
   `SectorGap.Exterior.annihilate, `SectorGap.Exterior.dense, `SectorGap.Exterior.remote_word,
   `SectorGap.Exterior.from_open, `SectorGap.Exterior.ray, `SectorGap.Exterior.read_deriv,
-  `XuGap.one_sided_unique, `SectorGap.Defect.shifted, `SectorGap.WordRange.at_vacuum,
+  `XuGap.one_sided_unique, `SectorGap.WordRange.at_vacuum,
   `SectorGap.calibrate_full, `SectorGap.Response.full, `SectorGap.ordered_limit, `SectorGap.Response.value,
   `SectorGap.FixedPlus.response, `SectorGap.ratio, `LatticeDag.Xi.pairInt_real,
   `SectorGap.real_values, `SectorGap.real_pin, `SectorGap.point_signal,
@@ -256,7 +257,8 @@ def main (args : List String) : IO UInt32 := do
   IO.println s!"lattice comparison: {boxes.size} constants, transfer input checks passed"
   let direct ← closure s.info [target]
   let vacuum ← closure s.info [`SectorGap.WordRange.Vacuum]
-  unless vacuum.contains `GoT.Theory.Ω && direct.contains `SectorGap.WordRange.Vacuum do
+  unless vacuum.contains `GoT.Theory.Ω && vacuum.contains `SectorGap.Defect.Read &&
+      direct.contains `SectorGap.WordRange.Vacuum do
     refuse "missing single-vacuum moment test"
   if vacuum.contains `GoT.Theory.localVectors then refuse "vacuum test asks for arbitrary word states"
   for n in needed do unless direct.contains n do refuse s!"missing direct dependency {n}"

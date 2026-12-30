@@ -18,7 +18,7 @@ open scoped InnerProductSpace
 variable {T : Theory} (h : SYM T)
   (S : JointSpectrum T.H) (tr : ∀ x v, S.U (splitPosition x) v = T.U.trans x v)
   {A B : Module.End ℂ T.U.smooth} (a : Denominator A) (b : Denominator B)
-  (ab : Commute A B) (ga : Growth A T.Ω) (gb : Growth B T.Ω)
+  (ab : Commute A B) (ga : Sparse A T.Ω) (gb : Sparse B T.Ω)
   {V : Set Momentum} (hv : IsCompact V) (ca : Outside (T := T) V A) (cb : Outside (T := T) V B)
 
 include h S tr a b ab ga gb hv ca cb

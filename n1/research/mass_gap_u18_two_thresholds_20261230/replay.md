@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 216 new Lean modules and
-863 requested reports. The project build and the final empty-kernel
+and finite calculations cover 221 new Lean modules and
+882 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -64,7 +64,7 @@ here=$PWD
     Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
     Mathlib.Analysis.CStarAlgebra.Module.Constructions \
     Mathlib.Analysis.Calculus.ParametricIntervalIntegral \
-    Mathlib.Topology.Algebra.MvPolynomial \
+    Mathlib.Topology.Algebra.MvPolynomial Mathlib.Algebra.MvPolynomial.Funext \
     Mathlib.Analysis.NormedSpace.Multilinear.Basic Mathlib.LinearAlgebra.Basis.VectorSpace \
     Mathlib.Topology.Baire.BaireMeasurable Mathlib.Analysis.Convex.Radon \
     Mathlib.Analysis.Normed.Module.Convex Mathlib.Data.Complex.FiniteDimensional)
@@ -110,7 +110,8 @@ and checks the redirected import graph. Whole-Mathlib imports use
 [the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
 polynomials for `MatrixFlow`, continuity of polynomial evaluation
-for `WardLib.Sl2Highest`, Hilbert module simplifications for
+for `WardLib.Sl2Highest` and `WardLib.PolyFin`, polynomial extensionality
+for `WardLib.PolyFin`, Hilbert module simplifications for
 `GoT.Lib.Point`, `GoT.Proof.TransferSupport`, `GoT.Proof.StaticField`
 and `GoT.Proof.VacuumValue`, and differentiation under an interval
 integral for the last two. The script checks each step to the original
@@ -122,8 +123,14 @@ is narrowed. `compact.BUDGET` gives selected grouped sections extra
 elaboration heartbeats. `compact.SYNTH_SIZE` allows an instance of size
 up to 256 in the `XuGap.RadialDirection` section. The trace for
 `ballVolume_ae` shows that the volume instance of `NoAtoms` has size
-148 in this environment, above the default of 128. The source and
-dependency checks precede grouping.
+148 in this environment, above the default of 128. The section for
+`GoT.Proof.StaticField` also gives the simplifier the existing Mathlib
+lemma `inner_smul_left` locally. In the restricted imports the final
+`simp [mul_comm]` in `even_scalar` applied the rule on the right but
+missed the conjugation on the left after rewriting the field adjoint.
+The section closes before the next member. The theorem statements,
+proof commands and input files are unchanged. The source and dependency
+checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing
 can decrease it. Successful replay here would certify this build.
 Reproduction in the original ungrouped environments is a separate test.

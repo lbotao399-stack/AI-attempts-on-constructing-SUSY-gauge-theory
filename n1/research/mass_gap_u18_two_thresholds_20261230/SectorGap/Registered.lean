@@ -185,7 +185,7 @@ theorem ready_of_all (f : ∀ (h : SYM T) (A : Continuum T), Nonempty (Inputs h 
     Ready T := fun sy => (continuum sy).elim fun B => ⟨B,f sy B⟩
 
 /-- A sufficient formulation which uses the constructed continuum data.
-Either the three scalar moment readings or the single-field factorial
+Either the three scalar moment readings or the single-field dyadic
 bound at the vacuum supplies the bounded locality hypothesis. -/
 def Measured (T : Theory) : Prop :=
   (WordRange.Moments T ∨ WordRange.Vacuum T) ∧ ∀ h : SYM T, ∃ A : Continuum T, Nonempty (Readings h A)

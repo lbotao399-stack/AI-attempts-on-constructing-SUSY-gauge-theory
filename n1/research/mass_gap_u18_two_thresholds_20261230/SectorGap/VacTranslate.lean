@@ -28,16 +28,16 @@ def Outside (V : Set Momentum) (D : Module.End ℂ T.U.smooth) : Prop :=
     Commute D (T.field W g)
 
 include h in
-theorem grow {D : Module.End ℂ T.U.smooth} (d : Denominator D) (g : Growth D T.Ω)
+theorem grow {D : Module.End ℂ T.U.smooth} (d : Denominator D) (g : Sparse D T.Ω)
     {V : Set Momentum} (c : Outside (T := T) V D)
     (a : E4) (l : List (T.L × Test)) (hl : ∀ p ∈ l, HasCompactSupport ⇑p.2)
     (far : ∀ p ∈ l, apart (translated a (tsupport p.2)) V) :
-    Growth D (offset T a (word T l)) := by
+    Sparse D (offset T a (word T l)) := by
   induction l with
   | nil =>
     have e : offset T a T.Ω = T.Ω := Subtype.ext (h.vacuum_trans _)
     simpa only [word,List.map_nil,List.prod_nil,Module.End.one_apply,e] using
-      (show Growth D T.Ω from g)
+      (show Sparse D T.Ω from g)
   | cons p l ih =>
     obtain ⟨u,hu,sub,shift⟩ := translated_test a p.2 (hl p List.mem_cons_self)
     have eq : offset T a (word T (p::l)) = T.field p.1 u (offset T a (word T l)) := by

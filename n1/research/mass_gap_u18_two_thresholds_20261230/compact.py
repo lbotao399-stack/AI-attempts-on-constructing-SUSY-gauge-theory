@@ -43,6 +43,7 @@ LOCAL = {
     "GoT.Proof.TransferSupport": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
     "WardLib.Sl2Highest": ["Mathlib.Topology.Algebra.MvPolynomial"],
+    "WardLib.PolyFin": ["Mathlib.Topology.Algebra.MvPolynomial", "Mathlib.Algebra.MvPolynomial.Funext"],
 }
 # Intermediate steps to the whole Mathlib import in the original, ungrouped graph.
 THROUGH = {
@@ -51,6 +52,7 @@ THROUGH = {
     "GoT.Proof.VacuumValue": ["GoT.Compat"],
     "GoT.Proof.TransferSupport": ["GoT.Compat"],
     "WardLib.Sl2Highest": ["WardLib.Sl2Weight", "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
+    "WardLib.PolyFin": ["WardLib.Tens"],
 }
 # Only inside the named member's section of a larger group.
 BUDGET = {"SchwartzKernel.Compact": 2_000_000}
@@ -158,6 +160,10 @@ def compact(texts):
                 prefix += f"set_option maxHeartbeats {BUDGET[name]}\n".encode()
             if name in SYNTH_SIZE:
                 prefix += f"set_option synthInstance.maxSize {SYNTH_SIZE[name]}\n".encode()
+            if name == "GoT.Proof.StaticField":
+                # In the restricted environment the final simp in even_scalar
+                # finds the scalar law on the right but misses it on the left.
+                prefix += b"attribute [local simp] inner_smul_left\n"
             body.append(prefix + source + b"\n" + b"end\n" * (extra + 1))
             done.add(name)
         out[group] = b"".join(b"import " + m.encode() + b"\n" for m in header) + b"".join(body)

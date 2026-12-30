@@ -98,6 +98,8 @@ an unconditional lattice limit.
   [supercharges](supercharges.md) explain the conclusions after it.
 * [One-field growth at the vacuum](one-field.md) is sufficient
   for the strong locality part of the additional continuum theorem.
+  It suffices to control moments at powers of two with a divergent
+  series of weights. This allows a logarithmic factor in the base.
   Positive energy removes the estimate on arbitrary word vectors.
   [Cumulants](sector-cumulant.md) and [collisions](collision.md) give
   alternative sufficient tests and explain why testing a mixture

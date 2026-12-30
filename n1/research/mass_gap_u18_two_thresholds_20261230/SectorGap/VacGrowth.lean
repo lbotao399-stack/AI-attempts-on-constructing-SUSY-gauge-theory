@@ -1,11 +1,11 @@
 import SectorGap.Alternating
-import SectorGap.OneLetter
+import SectorGap.DyadMoment
 
 /-!
 # Carrying the growth condition through a commuting letter
 
 The letter need only have an adjoint on the invariant domain. At
-order n the estimate uses the original vector at order 2n. It
+order n the estimate uses the original vector at order 2n and half the next weight. It
 avoids any bound on mixed moments and uses no bounded commutant.
 -/
 
@@ -28,40 +28,57 @@ theorem doubled (a : Denominator D) (c : Commute D W)
     ← Module.End.mul_apply,(c.pow_left _).eq,Module.End.mul_apply,adj]
   exact (Complex.re_le_norm _).trans (norm_inner_le_norm _ _)
 
-theorem Growth.carry (g : Growth D x) (a : Denominator D) (c : Commute D W)
-    (adj : ∀ y v, ⟪y,W v⟫_ℂ = ⟪Z y,v⟫_ℂ) : Growth D (W x) := by
-  obtain ⟨C,hC,b⟩ := g
-  let R := max 1 ‖Z (W x)‖
-  have hr : 1 ≤ R := le_max_left _ _
-  have p := zero_lt_one.trans_le hr
-  obtain ⟨m,e⟩ := eventually_atTop.mp b
-  refine ⟨R*(2*C),by positivity,?_⟩
-  filter_upwards [eventually_ge_atTop (m+1)] with n hn
-  have cost : ‖Z (W x)‖ ≤ R^(2*n*2) :=
-    (show ‖Z (W x)‖ ≤ R from le_max_right _ _).trans
-      (by simpa using pow_le_pow_right₀ hr (show 1 ≤ 2*n*2 by omega))
-  apply le_of_sq_le_sq _ (by positivity)
-  refine (doubled a c adj x n).trans ((mul_le_mul cost (e (2*n) (by omega))
-    (norm_nonneg _) (by positivity)).trans_eq ?_)
-  push_cast
-  rw [← pow_mul,show 2*(2*n) = 2*n*2 by omega,← mul_pow]
-  congr 1
-  ring
+theorem halve {n : ℕ} {t u C : ℝ} (hc : 0 ≤ C)
+    (h : t^2 * u^(2*(2*n)) ≤ C^2 * (2 * (n:ℝ))^(2*(2*n))) :
+    t * (u/2)^(2*n) ≤ C * (n:ℝ)^(2*n) := by
+  apply le_of_sq_le_sq _ (mul_nonneg hc (by positivity))
+  have p (s : ℝ) : (s^(2*n))^2 = s^(2*(2*n)) := by rw [← pow_mul,Nat.mul_comm (2*n) 2]
+  rw [mul_pow t,mul_pow C,p,p,div_pow,← mul_div_assoc,div_le_iff₀ (by positivity)]
+  rw [mul_pow (2:ℝ)] at h
+  exact h.trans_eq (by ring)
+
+theorem Sparse.carry (g : Sparse D x) (a : Denominator D) (c : Commute D W)
+    (adj : ∀ y v, ⟪y,W v⟫_ℂ = ⟪Z y,v⟫_ℂ) : Sparse D (W x) := by
+  obtain ⟨w,hw,div,K,hK,est⟩ := g
+  let L := ‖Z (W x)‖ * K + 1
+  have lk : ‖Z (W x)‖ * K ≤ L^2 := by
+    unfold L
+    nlinarith [mul_nonneg (norm_nonneg (Z (W x))) hK]
+  have lp : 0 ≤ L := by unfold L; positivity
+  refine ⟨fun m => w (m+1) / 2,fun m => div_nonneg (hw _) (by norm_num),?_,L,lp,?_⟩
+  · intro h
+    apply div
+    apply (summable_nat_add_iff 1).mp
+    simpa using h.mul_right 2
+  · have shift : Tendsto (fun n : ℕ => n+1) atTop atTop :=
+      tendsto_atTop_mono (fun n => Nat.le_succ n) tendsto_id
+    filter_upwards [shift.eventually est] with m e
+    have eq : size (m+1) = 2 * size m := by rw [size_next,two_mul]
+    let n := size m
+    rw [eq,Nat.cast_mul,Nat.cast_ofNat] at e
+    apply halve lp
+    have h := mul_le_mul_of_nonneg_right (doubled a c adj x n)
+      (pow_nonneg (hw (m+1)) (2*(2*n)))
+    rw [mul_assoc ‖Z (W x)‖] at h
+    have br := h.trans (mul_le_mul_of_nonneg_left e (norm_nonneg _))
+    rw [← mul_assoc ‖Z (W x)‖] at br
+    exact br.trans (mul_le_mul_of_nonneg_right lk (by positivity))
 
 theorem pair_zero {A B : Module.End ℂ E} (a : Denominator A) (b : Denominator B)
     (ab : Commute A B) (f : E →L[ℂ] ℂ) (zero : ∀ z, f ((A*B) z) = 0)
-    (ga : Growth A x) (gb : Growth B x) : f x = 0 := by
-  apply cyclic b.symm b.pos gb
+    (ga : Sparse A x) (gb : Sparse B x) : f x = 0 := by
+  apply cyclic_sparse b.symm b.pos gb
   intro n
-  have g : Growth A ((B^(n+1)) x) :=
+  have g : Sparse A ((B^(n+1)) x) :=
     ga.carry a (ab.pow_right _) (fun y v => (move_powers b.symm _ y v).symm)
-  apply cyclic a.symm a.pos g
+  apply cyclic_sparse a.symm a.pos g
   intro m
   rw [← Module.End.mul_apply,pow_succ' A,pow_succ' B,← mul_assoc,
     mul_assoc A,(ab.pow_left m).eq,← mul_assoc,mul_assoc (A*B),Module.End.mul_apply]
   exact zero _
 
 #print axioms SectorGap.Defect.doubled
-#print axioms SectorGap.Defect.Growth.carry
+#print axioms SectorGap.Defect.halve
+#print axioms SectorGap.Defect.Sparse.carry
 #print axioms SectorGap.Defect.pair_zero
 end SectorGap.Defect

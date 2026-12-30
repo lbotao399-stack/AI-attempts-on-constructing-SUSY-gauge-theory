@@ -10,40 +10,58 @@ compactly smeared field at a time.
 Fix a parity component $A$ of a compactly smeared label with its
 allowed scalar multiple of the identity. Write $A^\sharp$ for the
 adjoint on the smooth core, $Q=A^\sharp A$ and $D=1+Q$. For
-$x=\Omega$ alone assume there is a constant $C\ge1$ such that
+$x=\Omega$ alone take nonnegative weights $w_m$ with divergent
+sum and a constant $K\ge0$. The required inequality, for all
+sufficiently large $m$ and $n=2^m$, is
 
 $$
- \operatorname{Re}\langle x,Q^{2n}x\rangle
- \le C^{4n}(4n)!,\qquad n\ge1.
+ \operatorname{Re}\langle x,D^{2n}x\rangle\, w_m^{4n}
+ \le K n^{4n}.
 $$
 
-This is [`WordRange.Vacuum`](SectorGap/VacField.lean). One constant
-is used across all orders for the fixed $A$. It may depend on the
-label, the identity coefficient and the test. No bounds for other
-initial states or joint estimates involving two fields are required.
-It is a sufficient input for the bounded graded commutation of all
-entries of the graph projections, hence for the local ambient net.
-The estimate itself remains to be proved for the physical fields.
+This is [`WordRange.Vacuum`](SectorGap/VacField.lean) with
+[`Defect.Read`](SectorGap/DyadMoment.lean). Each label, parity,
+identity coefficient and test may have its own weights and constant.
+One may omit orders by setting their weight to zero. No bounds for
+other initial states or joint estimates involving two fields are
+required. The estimate suffices for bounded graded commutation of
+all entries of the graph projections, hence for the local ambient net.
+It remains to be proved for the physical fields.
 
-This is a Stieltjes moment argument. We give the evidence in detail
-because inferring strong commutation directly from commutation on a
-common invariant core would leave a gap.
+This is a Stieltjes moment argument. Commutation on a common
+invariant core by itself would leave a gap.
 
-## From words to a positive operator
+## Two sufficient bounds and the vector estimate
 
-For every $k\le n$ the factorial estimate, symmetry and $m!\le m^m$
-give
+One explicit choice is $w_m=1/(C(m+1))$ with $C>0$. It suffices
+that the moment be at most $(C n(1+\log_2 n))^{4n}$ at these
+orders. The [harmonic series](SectorGap/DyadLog.lean) is divergent.
+
+A different sufficient condition is the usual alternating word bound
 
 $$
- \|Q^k x\|^2 \le (4 B n)^{4n},\qquad
- B=\max(C,\|x\|),\quad n\ge 1.
+ \operatorname{Re}\langle x,Q^{2k}x\rangle
+ \le C^{4k}(4k)!,\qquad k\ge1,\quad C\ge1.
 $$
 
-For $k=0$ this uses $B\ge1$. Successive insertion of the identity
-costs at most $2^n$ by the triangle inequality. Thus
-$\|D^n x\|\le (8 B n)^{2n}$. The remaining argument needs only
-$\|D^n x\|\le (C' n)^{2n}$ for all sufficiently large $n$.
-See [Alternating](SectorGap/Alternating.lean).
+For $0\le k\le n$, symmetry and $j!\le j^j$ give
+$\|Q^k x\|^2 \le (4 B n)^{4n}$ with $B=\max(C,\|x\|)$ and $n\ge 1$.
+Successive insertion of the identity costs at most $2^n$ by the
+triangle inequality. Thus $\|D^n x\|\le (8 B n)^{2n}$.
+This gives constant weights $1/(8B)$.
+See [Alternating](SectorGap/Alternating.lean) and
+[`factorial_vacuum`](SectorGap/VacField.lean).
+
+In general, moving $n$ powers from right to left identifies the
+moment with $\|D^n x\|^2$. After changing $K$ the condition is
+equivalent to [`Sparse`](SectorGap/DyadLimit.lean),
+
+$$
+ \|D^n x\|\, w_m^{2n}\le K n^{2n},\qquad n=2^m
+$$
+
+for all sufficiently large $m$. This uses symmetry on the invariant
+domain, without a self-adjoint extension.
 
 ## An elementary defect argument on the initial domain
 
@@ -100,21 +118,40 @@ $$
 $$
 
 All $r_n$ are positive by $r_0=|f(x)|>0$ and the recurrence, and
-$\sum a_n<\infty$. Yet $r_n\le 2\|f\| (C'n)^{2n}$ eventually.
+$\sum a_n<\infty$. Also $r_n\le 2\|f\|\,\|D^n x\|$.
+The [all-orders argument](SectorGap/Stieltjes.lean) is enough for
+constant factorial growth. The following strengthening handles
+nonconstant weights and gaps in the observations.
 
-Choose $m$ so the tail of $\sum a_j$ from $m$ is bounded by
-$1/(4 C')$. Applied to $4 C'n a_{m+j}$ for $j<n$, the arithmetic
-and geometric mean inequality gives
+## A summable bound at powers of two
+
+For $n=2^m$ put $B_m=\sum_{n\le i<2n} a_i$, $c_0=a_0$ and
+$c_{m+1}=c_m/2+2B_m$. Telescoping gives
 
 $$
- (2 C'n)^n\prod_{j<n}a_{m+j}\le 2^{-n}.
+ \sum_{j<m}c_j+2c_m\le4\sum_{i<2^m} a_i .
 $$
 
-For sufficiently large $n\ge m$, iteration implies
-$r_m\le2\|f\|(2 C'n)^{2m}4^{-n}$, a contradiction.
-Thus $f$ vanishes on $x$. See
-[DefectGrowth](SectorGap/DefectGrowth.lean) and
-[Stieltjes](SectorGap/Stieltjes.lean).
+In particular [the sequence $c$ is summable](SectorGap/DyadSum.lean).
+We have $n^n\prod_{i<n}a_i\le c_m^n$. Indeed this is an equality
+for $m=0$. The arithmetic and geometric mean inequality applied to
+the next block of $n$ terms gives the [induction step](SectorGap/DyadProduct.lean)
+
+$$
+ (2n)^{2n}\prod_{i<2n} a_i \le (4 c_m B_m)^n \le c_{m+1}^{2n}.
+$$
+
+Iterating $r_i\le a_i^2 r_{i+1}$ from zero to $n$ and using the
+vector estimate yields, eventually,
+
+$$
+ r_0\,w_m^{2n}\le 2\|f\| K c_m^{2n}.
+$$
+
+Consequently $w_m\le \max(1,2\|f\|K/r_0)c_m$ on a tail. This
+contradicts divergence. Thus $f$ must vanish on $x$. See
+[`cyclic_sparse`](SectorGap/DyadLimit.lean). No division by a
+weight occurs.
 
 ## Transporting the vacuum estimate
 
@@ -129,8 +166,9 @@ $$
 
 To check this, move the left $D^n$ to the other side, commute
 $D^{2n}$ through $W$, then take the formal adjoint of $W$. Thus
-the growth condition on $x$ gives the same condition on $W x$
-with an enlarged constant. The calculation works for $D(B)$ as
+the vector estimate on $x$ gives the same condition on $W x$
+with weights $w_{m+1}/2$ and constant $1+\|ZWx\|K$. The shift
+absorbs the doubling of the order and preserves divergence. The calculation works for $D(B)$ as
 well as for a letter. It uses [no bound on the norm of an
 unbounded operator](SectorGap/VacGrowth.lean).
 

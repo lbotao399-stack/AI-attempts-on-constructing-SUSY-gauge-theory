@@ -221,8 +221,9 @@ from weak commutation. There is also no claim that these three
 scalar readings have bounded word length uniformly in $x$ and
 $\epsilon$.
 
-One can alternatively bound the alternating words in a **single**
-smeared field at the vacuum alone. [The one-field argument](one-field.md)
+One can alternatively use the vacuum moments of $1+A^\sharp A$ for a
+**single** smeared field. Only orders $2^{m+1}$ enter, and even these
+may be thinned with divergent weights. [The one-field argument](one-field.md)
 transports this estimate to distant compact words by ordinary
 commutation on the invariant domain. The positive translation
 spectrum then gives the result for all compact words.

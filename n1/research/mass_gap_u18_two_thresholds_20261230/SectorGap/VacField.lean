@@ -1,8 +1,9 @@
 import SectorGap.FieldPowers
 import SectorGap.VacDense
+import SectorGap.DyadLog
 
 /-!
-# The alternating word bound at the vacuum alone
+# A sparse alternating word bound at the vacuum alone
 
 The spacelike test separating the two original smears has a different
 role from the translation used to move the spectator word away from
@@ -19,12 +20,7 @@ variable {T : Theory} (h : SYM T) (M : Model T)
 
 def Vacuum (T : Theory) : Prop :=
   ∀ (p : Bool) (V : T.L) (z : ℂ) (f : Test), HasCompactSupport ⇑f →
-    Defect.Alternating (back T p V z f * act T p V z f) T.Ω
-
-theorem Alternating.vacuum (b : WordRange.Alternating T) : Vacuum T := by
-  intro p V z f hf
-  apply b p V z f hf
-  exact Submodule.subset_span ⟨[],by simp,by simp⟩
+    Defect.Read (positive T p V z f) T.Ω
 
 include h in
 theorem denominator (p : Bool) (V : T.L) (z : ℂ) (f : Test) :
@@ -38,14 +34,30 @@ theorem denominator (p : Bool) (V : T.L) (z : ℂ) (f : Test) :
   exact le_add_of_nonneg_right (sq_nonneg _)
 
 include h in
-theorem at_vacuum (t : Vacuum T) (p : Bool) (V : T.L) (z : ℂ) {f : Test}
-    (hf : HasCompactSupport ⇑f) : Growth (positive T p V z f) T.Ω := by
-  refine shifted ?_ (t p V z f hf)
+/-- The all-orders factorial estimate only has to be supplied at the vacuum. -/
+theorem factorial_vacuum (g : ∀ (p : Bool) (V : T.L) (z : ℂ) (f : Test), HasCompactSupport ⇑f →
+    Defect.Alternating (back T p V z f * act T p V z f) T.Ω) : Vacuum T := by
+  intro p V z f hf
+  apply (read_iff (denominator h p V z f).symm).mpr
+  apply Growth.sparse
+  refine shifted ?_ (g p V z f hf)
   intro x y
   have eq := (denominator h p V z f).symm x y
   simp only [positive,LinearMap.add_apply,Module.End.one_apply,inner_add_left,
     inner_add_right,add_right_inj] at eq
   exact eq
+
+include h in
+theorem Alternating.vacuum (b : WordRange.Alternating T) : Vacuum T := by
+  apply factorial_vacuum h
+  intro p V z f hf
+  apply b p V z f hf
+  exact Submodule.subset_span ⟨[],by simp,by simp⟩
+
+include h in
+theorem at_vacuum (t : Vacuum T) (p : Bool) (V : T.L) (z : ℂ) {f : Test}
+    (hf : HasCompactSupport ⇑f) : Sparse (positive T p V z f) T.Ω :=
+  (read_iff (denominator h p V z f).symm).mp (t p V z f hf)
 
 include h M in
 theorem exchange (p q : Bool) (V W : T.L) (z : ℂ) {f g : Test}
@@ -89,6 +101,7 @@ theorem moments_of_vacuum (v : Vacuum T) : Moments T := by
     (outside h M p V z hf subset_union_left) (outside h M q W w hg subset_union_right)
     (LocalCore.total_of_sym h)
 
+#print axioms SectorGap.WordRange.factorial_vacuum
 #print axioms SectorGap.WordRange.Alternating.vacuum
 #print axioms SectorGap.WordRange.denominator
 #print axioms SectorGap.WordRange.at_vacuum

@@ -262,12 +262,16 @@ Fit.Compatible.finite Fit.Compatible.restrict Fit.Compatible.subsystem Fit.Scree
 Fit.augment_iff Fit.compatible_of_fit Fit.eliminate Fit.error_coord Fit.gap_cont Fit.gap_le Fit.identity
 Fit.interpolated Fit.minor_eq Fit.normalize_error Fit.replace Fit.scalar_iff Fit.screen_iff
 Fit.screen_of_fit Fit.solved
-Defect.Growth.carry Defect.doubled Defect.pair_zero Exterior.annihilate Exterior.bounded Exterior.dense
+Defect.Sparse.carry Defect.doubled Defect.pair_zero Exterior.annihilate Exterior.bounded Exterior.dense
 Exterior.derivative_unique Exterior.from_open Exterior.grow Exterior.prim_deriv Exterior.prim_symbol
 Exterior.raised Exterior.ray Exterior.read_deriv Exterior.real_wave Exterior.remote Exterior.remote_word
 Exterior.short_constant Exterior.slide Exterior.slope_bound Exterior.wave_symbol
 WordRange.Alternating.vacuum WordRange.at_vacuum WordRange.denominator WordRange.exchange
-WordRange.moments_of_vacuum WordRange.outside""".split()
+WordRange.moments_of_vacuum WordRange.outside
+Defect.Failure.sparse Defect.Growth.sparse Defect.block_nonneg Defect.buffer_nonneg Defect.buffer_product
+Defect.buffer_sum Defect.buffer_summable Defect.cyclic_sparse Defect.double_block Defect.dyad_impossible
+Defect.finite_product Defect.halve Defect.harmonic Defect.logarithmic Defect.read_iff Defect.root_le
+Defect.size_next Defect.size_pos WordRange.factorial_vacuum""".split()
 
 
 def ensure(test, why):
