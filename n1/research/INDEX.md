@@ -638,6 +638,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source57_20261230`](post100_actual_physical_source57_20261230) | 13 | Actual physical source audit 57: stricter terminal read, short-prefix propagation and local marked receiver |  |
 | [`n1/research/post100_actual_physical_source58_20261230`](post100_actual_physical_source58_20261230) | 25 | Actual physical source audit 58: native selected geometry, signed branches, and local marginal Fisher |  |
 | [`n1/research/post100_actual_physical_source59_20261230`](post100_actual_physical_source59_20261230) | 29 | Actual physical sources 59 — post-Overlap-100 research |  |
+| [`n1/research/post100_actual_physical_source60_20261230`](post100_actual_physical_source60_20261230) | 50 | Actual physical sources 60 — physical U1 research |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |

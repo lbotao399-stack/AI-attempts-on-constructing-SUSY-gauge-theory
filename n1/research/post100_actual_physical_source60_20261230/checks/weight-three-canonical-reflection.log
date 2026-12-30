@@ -1,0 +1,7 @@
+'LatticeGap.FilledWeightThreeCanonicalReflection.entry_exact' depends on axioms: [propext]
+'LatticeGap.FilledWeightThreeCanonicalReflection.entry_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.FilledWeightThreeCanonicalReflection.contact_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
