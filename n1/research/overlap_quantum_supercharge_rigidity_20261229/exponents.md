@@ -28,7 +28,7 @@ Let `ρ` be the restriction of classes to `h`, and `D` the one-loop charge on th
 
 For `G_2` and `F_4` the statement (b) is checked for `d ≤ 40` and `d ≤ 32`.
 
-So (1) is necessary for `O_F` to survive. It is also sufficient where `ρ` is injective on the tree classes with three ghosts and four derivatives. For SU(2) and SU(3) this was found in all places computed, and for SU(3) it can fail only for finitely many `b` (Theorem H of su3.md, under its assumption). With this proviso the one-loop page of SU(N) has one class of this type for each `b` with `b+1 ≢ 0 mod N`. The first degree in which nothing survives is `d = N+1`, at `p^Nq^N`. In the other degrees one combination of the invariants of degree `d` survives, and the others are lifted, from `d = 4` on. For `N → ∞` one combination survives in every degree, in agreement with the planar rule.
+So (1) is necessary for `O_F` to survive. For SU(N) it is also sufficient, by Proposition K in §4. For the other groups it is sufficient where `ρ` is injective on the tree classes with three ghosts and four derivatives. So the one-loop page of SU(N) has one class of this type for each `b` with `b+1 ≢ 0 mod N`. The first degree in which nothing survives is `d = N+1`, at `p^Nq^N`. In the other degrees one combination of the invariants of degree `d` survives, and the others are lifted, from `d = 4` on. For `N → ∞` one combination survives in every degree, in agreement with the planar rule.
 
 **Examples for SU(3).** `F_2 = tr b²`, `F_3 = tr b³`, `F_5 = tr b² tr b³`, `F_6 = 8(tr b³)² + (tr b²)³`, up to factors. In degree four `(tr b²)²` fails. In degree six there are two invariants, and only this combination survives. For `d = 6` (2) gives `q²-p³/9` with `det(x-b) = x³+px+q`.
 
@@ -93,7 +93,7 @@ Products of the bilinears `O_F` are closed. Consider all words on the Cartan sub
 
     G_{N,k}(t) = (1-t^{N-k}) / ( (1-t^N) (1-t)(1-t²)⋯(1-t^k) ).                                             (5)
 
-The proof is written for the restriction to the Cartan subalgebra. A closed word there is a class of the one-loop page if it comes from a tree class whose variation is zero, with the same proviso as in §1.
+The proof is written for the restriction to the Cartan subalgebra. A closed word there is a class of the one-loop page if it comes from a tree class whose variation is zero, for which see Proposition K below.
 
 *Notation.* `l = N-1`, `λ(x) = Π_a(x-β_a)` with `Σβ_a = 0`, `q_1, …, q_l` the zeros of `λ'`, so `Σq_i = 0`, `c = λ(0)` and `w_i = λ(q_i)`. The invariant polynomials of `β` are the symmetric polynomials of the `q_i` with coefficients in `C[c]`. The degrees are 1 for `q_i` and `N` for `c`. Where the `q_i` are distinct and the `w_i` not zero, the `w_i` are local coordinates on `h`. Polynomials in the `q_i` are always taken modulo `Σq_i = 0`. For a set `I` of `k` indices let `J` be its complement, with `m = l-k` elements.
 
@@ -152,9 +152,9 @@ So `M` is a module over the Weyl algebra of the `p_r` and `E_r = ∂/∂p_r`, an
 
     X̃_b(q_i) = coefficient of ζ^{-b-1} in 1/(x(ζ)-q_i) = q_i^b + ⋯ .                                         (8)
 
-*Where `b+1 ≡ 0 mod N` this coefficient is zero.*
+*The constant is `-(b+1)²/N`. Where `b+1 ≡ 0 mod N` the coefficient is zero.*
 
-*Proof.* Let `[ ]` be the coefficient of `x^{-1}`, `s = (b+1)/N`, `F = [λ^s]`. Then `∂_aF = -s[λ^s/(x-β_a)]`, up to a term that does not depend on `a` and drops out on `h`. Differentiate with respect to `w_i` by step 1, use `sλ^{s-1}λ' = (λ^s)'` and integrate by parts. The result is `∂²F/∂w_i∂β_a = -s[λ^s/(x-q_i)²] ∂β_a/∂w_i`, so `X_i = -s[λ^s/(x-q_i)²]`. Since `λ^s = ζ^{b+1}`, a second integration by parts gives `[ζ^{b+1}/(x-q_i)²] = (b+1)[ζ^bζ'/(x-q_i)]`, which is `b+1` times (8). For the last statement let `x_1, …, x_N` be the zeros of `λ(x) - ζ^N`, that is `x(ωζ)` for the `N`-th roots of unity `ω`. Then `Σ_r 1/(x_r-q_i) = -λ'(q_i)/(λ(q_i)-ζ^N) = 0`. ∎
+*Proof.* Let `[ ]` be the coefficient of `x^{-1}`, `s = (b+1)/N`, `F = [λ^s]`. Then `∂_aF = -s[λ^s/(x-β_a)]`. Differentiate with respect to `w_i` by step 1, use `sλ^{s-1}λ' = (λ^s)'` and integrate by parts. The result is `∂²F/∂w_i∂β_a = -s[λ^s/(x-q_i)²] ∂β_a/∂w_i`, so `X_i = -s[λ^s/(x-q_i)²]`. Since `λ^s = ζ^{b+1}`, a second integration by parts gives `[ζ^{b+1}/(x-q_i)²] = (b+1)[ζ^bζ'/(x-q_i)]`, which is `b+1` times (8). For the last statement let `x_1, …, x_N` be the zeros of `λ(x) - ζ^N`, that is `x(ωζ)` for the `N`-th roots of unity `ω`. Then `Σ_r 1/(x_r-q_i) = -λ'(q_i)/(λ(q_i)-ζ^N) = 0`. ∎
 
 By partial fractions also `Σ_r Π_{i∈I} 1/(x_r-q_i) = 0` for every set `I` of `k ≤ N-1` different critical points. So the products of `k` bilinears satisfy the relations
 
@@ -168,7 +168,23 @@ where `X̃_b` stands for the closed word `Σ_iX̃_b(q_i)θ_i`. For `k = 2` the f
 |---|---|---|---|---|---|
 | `b ≤` | 30 | 24 (`N ≤ 6`), 22 (`N = 7, 8`) | 20 (`N ≤ 6`), 18 (`N = 7, 8`) | 16 | 14 (`N = 7`) |
 
-for all `k ≤ N-1` except `N = 8`, `k = 6, 7`. The operator `∂_c` maps the closed words of degree `b+N` onto those of degree `b`, and products to products, because `∂_cX̃_b = ((b+1)/N-1)X̃_{b-N}`. So if the products span in one degree, they span in all lower degrees that differ from it by a multiple of `N`. In the cases tried (`--ordered`) even the products without symmetrization, `X̃_{b_1}(q_1)⋯X̃_{b_k}(q_k)`, span `C[c,q_1,…,q_k]/(h_{N-k})`.
+for all `k ≤ N-1` except `N = 8`, `k = 6, 7`. The operator `∂_c` maps the closed words of degree `b+N` onto those of degree `b`, and products to combinations of products, because `∂_cX̃_b = ((b+1)/N-1)X̃_{b-N}`. So if the products span in one degree, they span in all lower degrees that differ from it by a multiple of `N`. In the cases tried (`--ordered`) even the products without symmetrization, `X̃_{b_1}(q_1)⋯X̃_{b_k}(q_k)`, span `C[c,q_1,…,q_k]/(h_{N-k})`.
+
+**From the Cartan subalgebra to full colour.** For SU(N) the bilinears need no condition beyond (1).
+
+**Proposition K.** *(a) For every `N ≥ 2` and `d ≥ 2` the operator `O_{F_d}` of (2) has `D O_{F_d} = 0` in the tree cohomology of SU(N), in full colour.*
+*(b) So every product of these operators is a class with zero variation. If it does not vanish on `h`, it is not exact at any loop order. Every closed word of Theorem J that is a combination of such products is the restriction of such a class. This holds for all closed words with `b ≤ N-k`, and wherever [check_span.py](check_span.py) proves that the products span.*
+
+*Proof of (a).* Work first with trace polynomials in the letters of `gl_∞`, relative to `gl_∞`, so without undifferentiated ghosts, and before any trace relation. For SU(N) the letters `x` are replaced by `x - tr x/N`.
+1. *The tree cohomology of the trace polynomials.* By Loday–Quillen and Tsygan it is the free supercommutative algebra on the single-trace classes, and these are dual to the reduced cyclic homology of `A = C[z_1,z_2|ε]`, where `ε` belongs to the letter `b`.
+2. *A combination of single-trace classes that vanishes for `1×1` matrices is zero.* The restriction to `1×1` matrices is dual to the map from (super)symmetric words to cyclic words, `a_0a_1⋯a_n → Σ_σ ±(a_{σ0},…,a_{σn})`. `A` is a free supercommutative algebra. So its reduced cyclic homology is `Ω^n/dΩ^{n-1}`, and `Ω^0/C` for `n = 0`, by Hochschild–Kostant–Rosenberg and the Poincaré lemma. There the symmetrized word is a nonzero multiple of `a_0da_1⋯da_n`, because modulo exact forms an exchange of `a_0` with `a_i` gives only a sign. These forms span, so the map is onto and its dual is injective.
+3. *A class with at most `N` letters that vanishes on diagonal `N×N` matrices is zero.* On diagonal matrices a single-trace class becomes `Σ_a f(x_a)`, with linearly independent `f` by 2. In a relation between products let `m` be the largest number of traces. A trace has at least one letter, so `m ≤ N`. The part that depends on `m` different eigenvalues comes only from the products with `m` traces. It is the symmetrization of `f_1⊗⋯⊗f_m`, and these are linearly independent.
+4. *`d ≤ N`.* `O_{F_d}` is closed as a trace polynomial, because `F_d` is invariant. `D` acts on trace polynomials with `N` as a symbol ([operators.md](operators.md)), and it anticommutes with the tree charge there, since it does so for all large matrices. `D` does not change the number of letters. So `D O_{F_d}` is a class with `d ≤ N` letters. It vanishes on the Cartan subalgebra of SU(N) by Theorem I. It does not see the trace parts, because `F_d` is translation invariant and the letters that `D` contracts or produces are in commutators. By 3 it is exact as a trace polynomial.
+5. *All `N`.* Fix `d` and let `N` be a symbol. By (2) `F_d` is the coefficient of `x^{-1}` in `x^{d-1} exp(-((d-1)/N) Σ_k tr b^k/(kx^k))`. So the coefficients of `D O_{F_d}` are Laurent polynomials in `N`, and so are the components of its class in the cohomology of 1, which has finite dimension for `d` letters with given derivatives and does not depend on `N`. By 4 they vanish for all integers `N ≥ d`. So they vanish identically, and `D O_{F_d}` is exact as a trace polynomial for every `N`. This remains true for `N×N` matrices. ∎
+
+*Proof of (b).* `D` is a derivation of the tree cohomology by Proposition 5 of [descent.md](descent.md). For `2k` ghosts with `2k` derivatives a source has `2k-1` ghosts with at least one derivative each, so `m = 0` in the argument for (c) in §2, and an exact tree class vanishes on `h`. Now let `b ≤ N-k`. For `k = 1` the claim is Theorem I (b). For `k ≥ 2` the first correction to `X̃_b(q_i) = q_i^b` on the locus of the corollary has degree `N-k+1`. So the products of `k` bilinears are the monomial symmetric functions of `q_1, …, q_k`, up to factors, and they span `C[q_1,…,q_k]^{S_k}/(h_{N-k})` in this degree. ∎
+
+The step from `d ≤ N` to all `N` was found by the instance that read the proof. In particular `p^wq^w` with `w = b+k ≤ N` is covered completely. [check_lift.py](check_lift.py) computes the page directly for SU(3) and SU(4) and finds there exactly these classes with an even number of ghosts. With `--long` it does the same for SU(4) at `w = 5 > N`. There the classes are one with two, one with four and one with six ghosts, as (5) says.
 
 [check_ghosts.py](check_ghosts.py) tests (7) from the charge at random rational points, the formula for `∇_jp_r`, and the final count for SU(3) to SU(6). [check_exponents.py](check_exponents.py) found the same numbers earlier with `D` itself on all Weyl-invariant words, for SU(2) with `b ≤ 8`, SU(3) with `b ≤ 9`, SU(4) with `b ≤ 8, 10, 7` for `k = 1, 2, 3` and SU(5) with `b ≤ 7, 6, 4`. For example, SU(4) with four ghosts has `1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3` closed words for `b = 0, …, 10`.
 
@@ -182,7 +198,7 @@ For SU(3) this is the complete list of the classes with even `r ≤ 4` in the ta
 
 ## 5. Comparison with the index
 
-At the weight `p^wq^w` a word of §4 has `b = w-k`. So (5) gives `A_N(w) = Σ_k [t^{w-k}] G_{N,k}(t)` even classes, if closed words on the Cartan subalgebra are closed in `H`, as in §1. The signed number of all classes is the index. It is the number of `N`-cores of size `w`, partitions without a hook of length `N`:
+At the weight `p^wq^w` a word of §4 has `b = w-k`. So (5) gives `A_N(w) = Σ_k [t^{w-k}] G_{N,k}(t)` even classes, provided that the closed words are combinations of products of bilinears (Proposition K (b)). The signed number of all classes is the index. It is the number of `N`-cores of size `w`, partitions without a hook of length `N`:
 
     Σ_w I_N(w) x^w = Π_{n≥1} (1-x^{Nn})^N/(1-x^n),        x = pq.                                               (10)
 
@@ -196,13 +212,55 @@ This follows from the Macdonald identities, Y. Lü, [arXiv:2511.08468](https://a
 | `N+2` | 1 | `N ≥ 3` |
 | `N+3` | 2 | `N ≥ 4` |
 
-So, with the same proviso, the words of §4 account for the index through `w = N+1`, and at `w = N+2` the index requires at least one class with an odd number of ghosts. For SU(3) this is the class `X_7` of su3.md.
+So the words of §4 account for the index through `w = N+1`, for `w ≤ N` without a proviso, and at `w = N+2` the index requires at least one class with an odd number of ghosts. For SU(3) this is the class `X_7` of su3.md.
 
 This is again the place where instantons need it. One instanton lowers `w` by `N`. Apart from the powers of `S` there is one class at `w = 2`, `O_{F_3}`, and there are two at `w = 3`, `O_{F_4}` and `S·O_{F_3}`, for large enough `N`. The index requires one odd class above the first and two above the others. For larger `w` the numbers are no longer equal: for large `N` the difference is 5 at `w = N+4`, with four unwanted classes at `w = 4`.
 
 ## 6. What is not shown
 
-* The analogue of Theorem J for other gauge groups.
-* That products of `k` bilinears span the closed words in all degrees, and that the closed words on the Cartan subalgebra are restrictions of classes with zero variation. For both see the checks in §4 and in su3.md.
+* The analogue of Theorem J for the exceptional groups, and formula (12) for `D_n`.
+* That products of `k` bilinears span the closed words of SU(N) in all degrees. Where they do, all closed words come from classes in full colour.
 * The odd classes for `N ≥ 4`, except through the index and, at `w = N+2`, by Proposition G' of su3.md for the tree cohomology. For SU(4) it has nine ghosts. Their number of ghosts should be `2N+1` at `w = N+2`, by (3) of su3.md for general `N`.
 * Whether the `O_F` stay closed beyond one loop, for general `N`.
+
+## 7. Types B, C and D
+
+**Theorem L.** *Let `g` be of type `B_n`, `C_n` with `n ≥ 2` or `D_n` with `n ≥ 3`, and `1 ≤ k ≤ n`. Count the closed words with `2k` ghosts on the Cartan subalgebra as in §4, by the number of letters `b`.*
+*(a) For `B_n` and `C_n` the generating function is*
+
+    1 / ( (1-t²)(1-t⁴)⋯(1-t^{2k}) ).                                                                         (11)
+
+*(b) For `D_n` this counts the closed words that are also invariant under the reflection `β_n → -β_n`, `γ_n → -γ_n`.*
+
+So for `SO(2n+1)` and `Sp(2n)` the number does not depend on `n ≥ k`. There is no correction at finite `n` like the factor `(1-t^{N-k})/(1-t^N)` of SU(N).
+
+*Proof.* Take the roots `e_a ± e_b` and `√m e_a` with `m = 1` for `B_n`, `m = 4` for `C_n` and `m = 0` for `D_n`. Put `r = m-2`,
+
+    Λ(y) = y^{r/2} Λ_0(y),     Λ_0(y) = Π_a(y-β_a²),     Q(y) = yΛ_0'(y) + (r/2)Λ_0(y).
+
+`Q` has degree `n`. Let `y_1, …, y_n` be its zeros, the critical points of `Λ`, `w_i = Λ(y_i)` and `V_i = y_iΛ''(y_i)`. The steps are those of §4.
+
+*Coordinates.* From `Λ_0(β_a²) = 0` one gets `∂β_a/∂w_i = β_a/(2(y_i-β_a²)V_i)`. These vectors are orthogonal, because `Σ_a 1/(y_i-β_a²) = -r/(2y_i)`. They are eigenvectors of `c_g` with the eigenvalue `-2β_g/(y_i-β_g²)`; for the component `g` this holds only for `r = m-2`. Steps 2 and 3 use only this, with
+
+    A_ij = (y_i+y_j) / (2(y_i-y_j)²V_j),        ∇_j = V_j∂/∂w_j,
+    ∇_jy_i = -y_i/(y_i-y_j)   (i ≠ j),          ∇_jy_j = -r/2 - Σ_{i≠j} y_j/(y_j-y_i).
+
+*Polynomials.* The `y_i` are the eigenvalues of the matrix `diag(β_a²) - ββ^T/(n+r/2)`, with the eigenvectors `(β_a/(y_i-β_a²))_a`. So polynomials `g(y_I; y_J)`, symmetric in both sets, give polynomial words. For `B_n` and `C_n` the numbers `j+r/2`, `0 ≤ j ≤ n`, are not zero, so `Λ_0` is determined by `Q`, and the invariants are all symmetric polynomials in the `y_i`. By the argument of step 4 there are no other words of the required form, and with `m' = n-k`
+
+    M(t) = 1 / ( Π_{i=1}^k(1-t^{2i}) Π_{i=1}^{m'}(1-t^{2i}) ).
+
+For `D_n` the coefficient of `y` in `Q` vanishes, so `e_{n-1}(y) = 0`, and that of `Λ_0` is a free variable of degree `2n-2`. The two changes cancel in `M(t)`. The ring `C[y]/(e_{n-1})` is normal, because the hypersurface is singular only where three `y_i` vanish.
+
+*Counting.* `𝔅_jg = ∇_jg - Σ_{i∈I}(y_i+y_j)(s_ijg-g)/(2(y_i-y_j)²)` is a polynomial, since the poles at `y_i = y_j` cancel. For `p_a = Σ_iy_i^a`
+
+    ∇_jp_a = -a ( (n-a+r/2) y_j^{a-1} + Σ_{s=1}^{a-1} p_s y_j^{a-1-s} ),        a = 1, …, m'.
+
+The first coefficient is at least `k+r/2`. It is positive for `B_n`, `C_n`, and for `D_n` with `k ≥ 2`. Then `M = W ⊗ C[p_1,…,p_{m'}]` as in step 5, and `W(t)` is (11). For `D_n` and `k = 1` the statement is Theorem I (b). ∎
+
+**The other words for `D_n`.** There the words that change sign under the reflection remain, for example those with the Pfaffian. For `k = n` every invariant word is closed, and their generating function is `t^n/Π_{i=1}^n(1-t^{2i})`. For `k = 1` it is `t^{n-2}/(1-t^{2n-2})` by Theorem I. For `k < n` all computed cases agree with
+
+    t^{n-2} / ( (1-t^{2n-2}) (1-t²)(1-t⁴)⋯(1-t^{2k-2}) ),                                                    (12)
+
+the number of products of one bilinear of this kind with `k-1` of the others. I have not proved (12) for `2 ≤ k < n`, except for `n = 3`, where it follows from Theorem J with `D_3 = A_3`. The proof above does not apply, because the `𝔅_j` do not preserve the polynomial words of this kind.
+
+[check_bcd.py](check_bcd.py) counts the closed words from the charge itself, by linear algebra on all invariant words of the scalar form, without a step of this proof. It agrees with (11) and (12) for `B_n`, `C_n` with `n ≤ 4`, `D_3`, `D_4` and `D_5`, for the `k` and `b` listed there. Whether products of bilinears span these words, and whether the words lift to full colour, is not examined here.
