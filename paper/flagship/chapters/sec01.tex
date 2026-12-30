@@ -53,14 +53,14 @@ A lattice discretization of a massless fermion usually breaks chiral symmetry~\c
 \subsubsection*{One step, and all steps}
 
 \begin{figure}[t]\centering
-\begin{tikzpicture}[font=\small,>={Stealth},x=0.94mm,y=0.94mm]
+\begin{tikzpicture}[font=\small,>={Stealth},x=0.9mm,y=0.94mm]
 \foreach \x/\n in {0/{a_N},32/{a_{N-1}},84/{a_1},116/{a_0}}{\draw[thick](\x,-2)--(\x,36);\node[below] at (\x,-3){$\n$};}
 \draw[->](-6,0)--(124,0)node[below]{length};
 \node at (58,18){$\cdots$};
 \foreach \y/\t/\l in {30/{action}/{$\beta_s$, small local terms},20/{local fields}/{normalized at $a_0$},10/{breaking $b$}/{derivatives, equations of motion}}{
  \node[anchor=east] at (-3,\y){\t};
  \draw[->](2,\y)--(30,\y);\draw[->](34,\y)--(50,\y);\draw[->](66,\y)--(82,\y);\draw[->](86,\y)--(114,\y);
- \node[anchor=west,align=left,text width=29mm] at (118,\y){\l};}
+ \node[anchor=west,align=left,text width=28mm] at (117,\y){\l};}
 \end{tikzpicture}
 \caption{The integration over the fields between the lattice spacing $a_N$ and the fixed length $a_0$ is done scale by scale. The action, the local fields and the breaking of supersymmetry are carried through the same steps.}\label{fig:intro-scales}
 \end{figure}

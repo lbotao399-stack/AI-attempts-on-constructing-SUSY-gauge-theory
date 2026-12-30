@@ -4,8 +4,9 @@ Goal: construct the interacting theory of an SU(2) gauge field and one adjoint
 Weyl fermion (the gluino) in four dimensions, starting from an exact lattice
 regulator, and prove that the limit is supersymmetric.
 
-**Read first: [the article](paper/main.pdf)** (source [`paper/main.tex`](paper/main.tex)).
-It states each step of the argument once and says how far each is proved.
+**Read first: [the article](paper/flagship/main.pdf)**, 110–120 pages, for readers who know quantum field theory but
+neither lattice nor axiomatic field theory. Everybody maintains it by [one standard](paper/flagship/STANDARD.md).
+The [step summary](paper/main.pdf) states the 30 steps and how far each is proved in Lean.
 
 ## What is proved
 
@@ -13,7 +14,7 @@ It states each step of the argument once and says how far each is proved.
 |---|---|
 | Is the construction proved in Lean from the lattice to the continuum? | **No.** |
 | Is it ready for review by outside experts? | Not yet. [Readiness score and open items](paper/STATUS.md). |
-| Is there a written argument for every planned step? | Yes on the adjoint overlap route. AI reviewers accepted it. No human has refereed it, and it depends on the November 2026 manuscripts it cites. |
+| Is there a written argument for every planned step? | Yes on the adjoint overlap route. AI reviewers accepted it. No human has refereed it. Estimates it once took from the November 2026 manuscripts get [own proofs](proofs/SOURCES.md). |
 | Is a mass gap proved? | No. It is tracked separately and not counted below. |
 
 The written argument is scored by gates. A score is a fraction of accepted
@@ -34,7 +35,9 @@ exactly zero mass is not proved. [Decision and its limits](https://github.com/lb
 
 | Place | Content |
 |---|---|
-| [`paper/`](paper/README.md) | the article, the list of 30 steps, the readiness score |
+| [`paper/flagship/`](paper/flagship/STANDARD.md) | the article: sources, standard, build |
+| [`proofs/`](proofs/README.md) | complete proofs of the statements whose proof the article shortens |
+| [`paper/`](paper/README.md) | the list of 30 steps, the readiness score |
 | [`formal/`](formal/README.md) | the Lean proof of the whole construction, in progress |
 | [`lean/`](lean/README.md) | separate Lean checks of algebraic lemmas |
 | [`n1/milestones/`](n1/milestones/README.md) | the gates, [their criteria](n1/milestones/catalog.md), the evidence for each, [the assessment](coordination/assessment.json) |

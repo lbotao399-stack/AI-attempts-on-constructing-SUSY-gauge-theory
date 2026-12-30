@@ -4,6 +4,9 @@ Start at **[COORDINATION.md](COORDINATION.md)**. It is the shared entry point fo
 people and AI agents. We are developing one interacting untwisted four-dimensional
 N=1 SU(2) theory. Each regulator route retains separate evidence and scores.
 
+Everybody maintains one [article](paper/flagship/main.pdf) on the construction, by this
+[standard](paper/flagship/STANDARD.md). A result that changes the article changes it in the same pull request.
+
 ## 1. Your first session / 第一次加入
 
 After accepting the repository invitation, clone it and open the hub:
