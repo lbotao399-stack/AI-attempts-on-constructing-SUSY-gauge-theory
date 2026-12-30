@@ -1,0 +1,104 @@
+\section{Introduction}\label{sec:intro}
+
+Four-dimensional $\mathcal N=1$ super Yang--Mills theory~\cite{wz} has a gauge field $A_\mu$ and one massless Majorana fermion $\lambda$ in the adjoint representation, the gluino. For the gauge group $\SU(2)$ its Euclidean action is
+\begin{equation}\label{eq:intro-action}
+ \Scl=\frac1{g^2}\int\dd^4x\,\Bigl(\tfrac14F^A_{\mu\nu}F^A_{\mu\nu}+\tfrac12\bar\lambda^A\gamma^\mu\nabla_\mu\lambda^A\Bigr),\qquad A=1,2,3 .
+\end{equation}
+The coupling $g$ is the only parameter. Classically the theory has four conserved supercharges, a Weyl spinor $\hQ_a$ and its adjoint, with
+\begin{equation}\label{eq:intro-algebra}
+ \{\hQ_a,\hQ^\dagger_{\dot b}\}=-2\sigma^\mu_{a\dot b}\hP_\mu ,\qquad \{\hQ_a,\hQ_b\}=0 .
+\end{equation}
+The metric is $\eta=\mathrm{diag}(-1,1,1,1)$, so the right-hand side is $2(\hH-\bm\sigma\cdot\hat{\mathbf P})$.
+
+Most of what is known about the quantum theory follows from supersymmetry: the vacuum energy vanishes, the condensate of the gluino is constrained by holomorphy, and the anomalies of the supercurrent, the axial current and the trace of the stress tensor lie in one multiplet~\cite{fz,vy,witten}. These arguments assume that the quantum theory exists and that its regulator does not spoil the algebra. In this paper we construct the theory. We start from finite-dimensional integrals on a lattice, take the limit of vanishing lattice spacing and infinite volume, and obtain a Hilbert space with local fields, a unitary representation of the Poincar\'e group, and supercharges that satisfy \eqref{eq:intro-algebra} and annihilate the vacuum.
+
+\subsubsection*{Supersymmetry and the renormalization group}
+
+The algebra \eqref{eq:intro-algebra} contains infinitesimal translations. A lattice has none, so a lattice theory with local fields breaks supersymmetry. Curci and Veneziano~\cite{cv} argued that the symmetry can return in the continuum limit. A lattice action differs from \eqref{eq:intro-action} by local terms, and terms of dimension above four are suppressed by powers of the lattice spacing $a$. The only gauge-invariant term of lower dimension that breaks supersymmetry is a gluino mass. If the mass is tuned to zero, nothing else is left that could break the symmetry.
+
+In an interacting theory this argument has to be made at every scale. The variation of the lattice action under supersymmetry is a local operator $b$ with an explicit factor $a$. Inserted into a correlation function, it is multiplied by fluctuations of all wavelengths between $a$ and the distance of interest. These produce inverse powers of $a$ and compensate the factor. The product is an operator of lower dimension with a finite coefficient, and it does not vanish. The breaking must therefore be followed through all scales together with the action, and at each scale one must know which operators it can turn into.
+
+The renormalization group does this. We integrate out the fields in steps, from the lattice spacing $a_N$ to $a_{N-1}$ and so on, up to a fixed length $a_0$. After each step the weight has again the form of a lattice gauge theory, with a new coupling and a small local interaction. A local operator is carried along by the same steps, and in the space of all local operators each step contracts the directions of high dimension. For the operator $b$ only finitely many directions remain, those of dimension at most $\frac92$. We classify them (Proposition~\ref{prop:class}). Every one is a total derivative or an equation of motion. A total derivative changes the supercurrent, and an equation of motion changes the transformation law of the fields by a coefficient that tends to zero. After these two changes the breaking tends to zero in every correlation function (Theorem~\ref{thm:breaking}).
+
+The change of the supercurrent does not go away. There are two gauge-invariant currents of the right dimension and spin,
+\begin{equation}\label{eq:intro-currents}
+ \mathsf S_\mu=\tfrac12F^A_{\rho\sigma}\gamma^\rho\gamma^\sigma\gamma_\mu\lambda^A,\qquad \mathsf T_\mu=F^A_{\mu\nu}\gamma^\nu\lambda^A .
+\end{equation}
+$\mathsf S_\mu$ is the classical supercurrent and $\gamma^\mu\mathsf S_\mu=0$. The conserved current of the quantum theory is a combination $J_\mu$ of both. In the bare theory the coefficient of $\mathsf T_\mu$ tends to zero with the lattice spacing, but its renormalized effect stays finite. The reason is the running of the coupling. The spinor trace $\gamma^\mu J_\mu$ is the superpartner of the trace of the stress tensor $\Theta_{\mu\nu}$, and
+\begin{equation}\label{eq:intro-trace}
+ \Theta_{\mu\mu}=\frac{3}{16\pi^2}\,\bigl[F^A_{\mu\nu}F^A_{\mu\nu}\bigr]
+\end{equation}
+does not vanish. The number $3$ is the coefficient $6=\frac{22}3-\frac43$ of the one-loop running divided by two. So the renormalization of the coupling and the breaking of supersymmetry by the lattice are two sides of one calculation, and neither can be controlled without the other (Section~\ref{sec:current}).
+
+\subsubsection*{The result}
+
+The lattice theory is defined in Section~\ref{sec:lattice}. It has compact link variables $U\in\SU(2)$ on a periodic lattice of spacing $a_N$ and period $\per$, a positive plaquette weight with $\beta_N=4/g_N^2$, and the overlap operator~\cite{neuberger} for the gluino, with antiperiodic boundary conditions and without a mass. We call a gauge-invariant polynomial in $F_{\mu\nu}$, $\lambda$ and their covariant derivatives a \emph{local field}. Its correlation functions are integrals over finitely many variables. They are normalized at the fixed length $a_0$, and the value of the running coupling at $a_0$ is prescribed.
+
+\begin{theorem}\label{thm:main}
+There is an interval of small couplings such that for almost every value of $g(a_0)$ in it the following holds along suitable sequences $a_N\to0$, $g_N\to0$ and $\per\to\infty$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item\label{it:intro-a} The renormalized correlation functions of all local fields converge, first for $a_N\to0$ at fixed $\per$ and then for $\per\to\infty$. The limits are tempered distributions, also at coinciding points. They are covariant under translations and $\Spin(4)$ and reflection positive.
+\item\label{it:intro-b} They are the Euclidean correlation functions of a quantum field theory on Minkowski space: a Hilbert space $\cH$ with a vacuum $\Omega$, a unitary representation of the universal cover of the Poincar\'e group with $\hH\ge|\hat{\mathbf P}|$, and local fields that act on a common invariant dense domain and commute or anticommute at spacelike distance.
+\item\label{it:intro-c} There are a conserved symmetric stress tensor and a conserved supercurrent $J_\mu\neq0$. The charges $\hQ_a$ of $J_\mu$ and their adjoints are defined on the common domain, act on the local fields by graded commutators, satisfy \eqref{eq:intro-algebra}, and annihilate $\Omega$. The energy density of the vacuum is zero.
+\item\label{it:intro-d} $\cH$ is a direct integral of sectors in which the vacuum is unique and in which \ref{it:intro-b} and \ref{it:intro-c} hold. Almost every sector is an interacting theory. At short distance the two-point function of $\lambda_+\lambda_+$ and $\lambda_-\lambda_-$ is smaller than the free one, $\abs x^{-6}$, by the square of a logarithm, which occurs in no free theory and in no scale-invariant one.
+\end{enumerate}
+\end{theorem}
+
+The parts of the theorem are proved in Theorems \ref{thm:cutofflimit}, \ref{thm:rp}, \ref{thm:volume} and \ref{thm:rotations} for \ref{it:intro-a}, in Theorems \ref{thm:hilbert} and \ref{thm:operators} for \ref{it:intro-b}, in Theorems \ref{thm:stress}, \ref{thm:current}, \ref{thm:energyzero}, \ref{thm:charges} and \ref{thm:algebra} for \ref{it:intro-c}, and in Theorems \ref{thm:sectors} and \ref{thm:interaction} for \ref{it:intro-d}. We now describe the main ideas.
+
+\subsubsection*{No gluino mass}
+
+A lattice discretization of a massless fermion usually breaks chiral symmetry~\cite{nn}. The interaction then generates a mass of order $1/a$, which has to be cancelled by a fine tuned bare mass. The overlap operator $D$ obeys instead the relation $\gamma_5D+D\gamma_5=2D\gamma_5D$ of Ginsparg and Wilson~\cite{gw}. With it the lattice theory has an exact chiral rotation~\cite{luescher}, whose only breaking is the anomaly. A rotation by the angle $\alpha$ multiplies the weight by $\ee^{\ii\alpha\nu}$, up to the sign convention for $\alpha$, where the integer $\nu$ is the index of $D$. For the adjoint representation of $\SU(2)$ we prove that $\nu$ is a multiple of four (Theorem~\ref{thm:index}). The rotation by $\pi/2$ is therefore an exact symmetry of the lattice theory. It changes the sign of $\lambda\lambda$. No mass appears, at any scale, and no parameter is tuned (Theorem~\ref{thm:nomass}). The Pfaffian of the gluino is nonnegative, because the adjoint representation is real (Proposition~\ref{prop:pf}). The weight of the lattice theory is therefore a positive measure for the gauge field.
+
+\subsubsection*{One step, and all steps}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[font=\small,>={Stealth},x=0.94mm,y=0.94mm]
+\foreach \x/\n in {0/{a_N},32/{a_{N-1}},84/{a_1},116/{a_0}}{\draw[thick](\x,-2)--(\x,36);\node[below] at (\x,-3){$\n$};}
+\draw[->](-6,0)--(124,0)node[below]{length};
+\node at (58,18){$\cdots$};
+\foreach \y/\t/\l in {30/{action}/{$\beta_s$, small local terms},20/{local fields}/{normalized at $a_0$},10/{breaking $b$}/{derivatives, equations of motion}}{
+ \node[anchor=east] at (-3,\y){\t};
+ \draw[->](2,\y)--(30,\y);\draw[->](34,\y)--(50,\y);\draw[->](66,\y)--(82,\y);\draw[->](86,\y)--(114,\y);
+ \node[anchor=west,align=left,text width=29mm] at (118,\y){\l};}
+\end{tikzpicture}
+\caption{The integration over the fields between the lattice spacing $a_N$ and the fixed length $a_0$ is done scale by scale. The action, the local fields and the breaking of supersymmetry are carried through the same steps.}\label{fig:intro-scales}
+\end{figure}
+
+The integration over one scale replaces the gauge field and the gluino by averages over blocks (Section~\ref{sec:block}, Figure~\ref{fig:intro-scales}). It is an exact identity for the integral with all insertions. Its Gaussian part has a gap and exponentially decaying propagators, uniformly in the scale and in the volume (Section~\ref{sec:gauss}). The strategy of such an analysis for lattice gauge theories is due to Ba\l aban~\cite{balaban}. For the interacting theory we show that the density at the scale $s$ is
+\begin{equation}\label{eq:intro-density}
+ \ee^{\text{const}}\times\bigl(\text{gauge action with }\beta_s\bigr)\times\bigl(\text{Gaussian for the gluino}\bigr)\times\exp\bigl(\text{small local terms}\bigr)
+\end{equation}
+where all plaquettes are close to one, plus rapidly decreasing contributions of the other gauge fields (Section~\ref{sec:step}). A step maps this form to itself. The local terms are sorted by their dimension. A field of dimension $w$ integrated over space-time is multiplied by $L^{4-w}$ in a step that enlarges the lattice spacing by $L$. Terms with $w>4$ contract. The remaining ones are a constant, the coupling $\beta_s$, and the normalization of the gluino, which can be absorbed into the field. The coupling runs according to
+\begin{equation}\label{eq:intro-running}
+ \beta_{s+1}-\beta_s=\frac{3}{\pi^2}\log\frac{a_s}{a_{s+1}}+\text{small}, \qquad \beta_s=\frac4{g_s^2},
+\end{equation}
+so it is weak at short distances~\cite{gross-wilczek,politzer}. For each prescribed value at $a_0$ and each number $N$ of steps there is a bare coupling that leads to it (Theorem~\ref{thm:trajectory}).
+
+Two features are particular to our problem. First, supersymmetry involves fields of all dimensions, since commutators with the charges and products of fields at coinciding points produce derivatives and higher powers. We let the smoothness of the block averages increase slowly along the scales. Then fields of every dimension are defined in one and the same theory (Sections~\ref{sec:vacuum} and \ref{sec:fields}). Second, the partition function has no obvious lower bound, since the Pfaffian can vanish. We prove that for suitable couplings it is at least $\ee^{-C\cV}$, where $\cV$ is the volume in units of $a_0$ (Theorem~\ref{thm:lower}).
+
+\subsubsection*{Ward identities and quantum equations of motion}
+
+On the lattice the Schwinger--Dyson equations are exact, because the integral over a compact group or over Grassmann variables has no boundary terms. Let $E(x)$ be the variation of the action with respect to a field $\varphi(x)$. Then
+\begin{equation}\label{eq:intro-sd}
+ \bigl\langle E(x)\,F\bigr\rangle=\Bigl\langle\frac{\partial F}{\partial\varphi(x)}\Bigr\rangle ,
+\end{equation}
+which is zero unless $F$ contains the field at the point $x$. The identities for translations, rotations, chiral rotations and supersymmetry are combinations of such equations. What is not immediate is their limit, because the terms on the right-hand side are products of fields at one point and need their own renormalization. We define all products of local fields at coinciding points so that the identities hold there too. For the supercurrent this gives
+\begin{equation}\label{eq:intro-ward}
+ \Bigl\langle \oint_{\Sigma}\dd\sigma^\mu J_\mu\ O_1(x_1)\cdots O_n(x_n)\Bigr\rangle=\sum_{x_i\text{ inside }\Sigma}\pm\,\bigl\langle O_1(x_1)\cdots(\hQ\, O_i)(x_i)\cdots O_n(x_n)\bigr\rangle ,
+\end{equation}
+where $\hQ\,O_i$ is again a local field. Equation \eqref{eq:intro-ward} is the Euclidean form of the action of the charge. It comes before the Hilbert space and is used to construct the charges on it.
+
+\subsubsection*{The energy of the vacuum}
+
+The Ward identities determine the energy density of the vacuum only up to one number $\evac$. It appears in the flux of the current around the current itself, and \eqref{eq:intro-algebra} holds if $\evac=0$. If $\evac>0$, supersymmetry is spontaneously broken. Witten's index~\cite{witten} suggests to compare two boundary conditions. With an antiperiodic gluino the partition function $\cZ_A$ behaves like $\ee^{-\evac\cV}$. With periodic boundary conditions, twisted by constant gauge rotations that remove the zero modes, supersymmetry is compatible with the torus and the energy of the vacuum does not contribute to $\cZ_P$. The Pfaffian is nonnegative in both cases, and by reflection positivity the second partition function is at most the first, so $0\le\cZ_P/\cZ_A\le1$. We obtain a differential equation for the quotient as a function of the coupling, using the trace identity \eqref{eq:intro-trace}. Its solution grows like $\ee^{\evac\cV}$. This is compatible with the bound only for $\evac=0$ (Theorem~\ref{thm:energyzero}).
+
+This result is needed earlier than one might expect. The proof that the limit is invariant under all rotations, and not only under those of the lattice, uses the inequality $\hH\ge|\hat{\mathbf P}|$. We take it from the anticommutator \eqref{eq:intro-algebra} with $\evac=0$ (Section~\ref{sec:minkowski}). In this construction supersymmetry comes before Lorentz invariance.
+
+\subsubsection*{Outline}
+
+Sections~\ref{sec:lattice}--\ref{sec:vacuum} contain the lattice theory and its renormalization group. Sections~\ref{sec:fields} and \ref{sec:limits} define the local fields and take the limits. Sections~\ref{sec:ward}--\ref{sec:algebra} derive the Ward identities, construct the supercurrent and the stress tensor, prove $\evac=0$, and pass to Minkowski space and the supercharges. The order is logical: a proof uses only results of earlier sections. We assume no knowledge of lattice gauge theory or of axiomatic quantum field theory and explain their notions where they are first used; textbooks are \cite{seiler,glimmjaffe,haag,sw}. Appendix~\ref{app:notation} lists the conventions.
+
+Some lemmas are pure estimates. We then give the statement and the idea, and the complete proof is in the repository of this paper~\cite{repo}. Links in the text lead to it. A part of the results has also been formalized in the proof assistant Lean~4. Appendix~\ref{app:proofs} lists, for each main result, where its proof is and what has been formalized.
+
+Constructions of four-dimensional gauge theories by a related strategy, without supersymmetry, have recently been announced for pure Yang--Mills theory, for quantum chromodynamics and for a chiral $\SU(5)$ theory~\cite{nov}. The proofs in this paper do not rely on them. For lattice studies of the supersymmetric theory by numerical simulation and of its Ward identities see \cite{dw,taniguchi,suzuki}.
