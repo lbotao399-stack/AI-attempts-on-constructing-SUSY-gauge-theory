@@ -327,7 +327,12 @@
     "E02",
     "E06"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step24",
+    "theorems": [
+     "Paper.step24"
+    ]
+   },
    "reviews": []
   },
   {

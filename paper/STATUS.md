@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**36.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**37.87 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 6.00 | 6 of 30 |
+| T | Steps proved in Lean | 30 | 7.00 | 7 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 272 lines |
@@ -51,7 +51,7 @@
 | 21 | Vacuum sector | no | no |
 | 22 | Interaction | no | no |
 | 23 | Stress tensor | no | no |
-| 24 | Lattice identity | no | no |
+| 24 | Lattice identity | yes | no |
 | 25 | The breaking vanishes | no | no |
 | 26 | Supercurrent | no | no |
 | 27 | Contact terms | no | no |
