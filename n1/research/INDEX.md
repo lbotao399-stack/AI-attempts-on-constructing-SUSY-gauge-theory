@@ -709,6 +709,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source87_20261230`](post100_actual_physical_source87_20261230) | 25 | Native physical rows, global all-weight Ward identities and complex owner prices |  |
 | [`n1/research/post100_actual_physical_source88_20261230`](post100_actual_physical_source88_20261230) | 21 | Actual upstream translation Ward, mixed-phase canonical history and native carry binding |  |
 | [`n1/research/post100_actual_physical_source89_20261230`](post100_actual_physical_source89_20261230) | 21 | Actual bare field equations, Short source and native altered-Maxwell gauge receivers |  |
+| [`n1/research/post100_actual_physical_source90_20261230`](post100_actual_physical_source90_20261230) | 10 | Actual free lower-test rank and normalized marked EOM/Short source primitives |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
