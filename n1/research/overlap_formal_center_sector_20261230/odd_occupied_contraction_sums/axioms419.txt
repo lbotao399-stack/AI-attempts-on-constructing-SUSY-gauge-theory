@@ -1,0 +1,56 @@
+'Alias.sub_iff' does not depend on any axioms
+'Alias.plus_sub' depends on axioms: [propext]
+'Alias.sub_plus' depends on axioms: [propext]
+'Alias.sub_sub' does not depend on any axioms
+'Alias.swap_sub' depends on axioms: [propext]
+'Alias.map_sub' depends on axioms: [propext]
+'Alias.tail_cons' does not depend on any axioms
+'Alias.diag' does not depend on any axioms
+'Alias.graph_pole' does not depend on any axioms
+'Alias.cut_left' depends on axioms: [propext]
+'Alias.cut_right' depends on axioms: [propext]
+'Alias.pole_cancel' depends on axioms: [propext]
+'Alias.principal_cut' depends on axioms: [propext]
+'Alias.principal_sum' depends on axioms: [propext]
+'Alias.retained_equation' does not depend on any axioms
+'Alias.graph_resum' does not depend on any axioms
+'Alias.graph_update' does not depend on any axioms
+'Alias.old_range' does not depend on any axioms
+'Alias.update_fixes' does not depend on any axioms
+'Alias.update_projection' does not depend on any axioms
+'Alias.graph_secant' depends on axioms: [propext]
+'OddProjection.zero_add' does not depend on any axioms
+'OddProjection.sub_zero' does not depend on any axioms
+'OddProjection.sub_self' does not depend on any axioms
+'OddProjection.sub_vanishes' does not depend on any axioms
+'OddProjection.map_zero' does not depend on any axioms
+'OddProjection.map_sub' does not depend on any axioms
+'OddProjection.order_sum' does not depend on any axioms
+'OddProjection.defect_iff' does not depend on any axioms
+'OddProjection.order_flip' does not depend on any axioms
+'OddProjection.graph_support' does not depend on any axioms
+'OddProjection.pc' does not depend on any axioms
+'OddProjection.cp' does not depend on any axioms
+'OddProjection.square_zero' does not depend on any axioms
+'OddProjection.inverse_left' does not depend on any axioms
+'OddProjection.inverse_right' does not depend on any axioms
+'OddProjection.projection_row' does not depend on any axioms
+'OddProjection.on_graph' does not depend on any axioms
+'OddProjection.idempotent' does not depend on any axioms
+'OddProjection.range_iff' does not depend on any axioms
+'OddProjection.ordered_block' does not depend on any axioms
+'OddProjection.reverse_block' does not depend on any axioms
+'OddProjection.pd' does not depend on any axioms
+'OddProjection.dp' does not depend on any axioms
+'OddProjection.d_square_zero' does not depend on any axioms
+'OddProjection.kernel_iff' does not depend on any axioms
+'OddProjection.complement_idempotent' does not depend on any axioms
+'OddProjection.split_input' does not depend on any axioms
+'OddProjection.conjugate' does not depend on any axioms
+'OddProjection.graph_block' does not depend on any axioms
+'OddProjection.reconstruct' does not depend on any axioms
+'OddProjection.zero_graph' does not depend on any axioms
+'OddProjection.block_right' does not depend on any axioms
+'OddProjection.block_left' does not depend on any axioms
+'OddProjection.diagonal' does not depend on any axioms
+'OddProjection.zero_graph_iff' does not depend on any axioms

@@ -1,0 +1,46 @@
+{
+  "upstream_heads": {
+    "1898": "8c07e30b304ebcff3ed2924d9a081b7198ac0252",
+    "1869": "e57715237f73582b6d82d6c81555c076af7d51e9",
+    "1876": "85c0327f2c3d84d7bbc86c35d0b2fcdff64b5117"
+  },
+  "reported_replay_commits": {
+    "1898": "2073ffd59",
+    "1869": "89a1620c1",
+    "1876": "db30ecb1a"
+  },
+  "prior_wrapper_blob": "0d43e1d01c10232a306ad64c46abf19370a15644",
+  "prior_manifest_blob": "c49a25d70eb58ff69c0de4438168caa52cd107e7",
+  "proof_files": {
+    "Shell.Finite": {
+      "path": "shell_transfer_20261230/Shell/Finite.lean",
+      "blob": "d9a477356c84fadc3850f0955c888632ffe2748a"
+    },
+    "Shell.Smear": {
+      "path": "shell_transfer_20261230/Shell/Smear.lean",
+      "blob": "b5669534530f23751e0ced11fdd9050dc427a68d"
+    },
+    "SectorRoot.Root": {
+      "path": "sector_root_20261230/SectorRoot/Root.lean",
+      "blob": "688a079403012a32cc1ed9e29ad8c9a86892f075"
+    },
+    "PointForm.Limit": {
+      "path": "point_forms_20261230/PointForm/Limit.lean",
+      "blob": "b861466ac50f1e2c7ac31196f23b0c91b06df337"
+    },
+    "PointForm.Rapid": {
+      "path": "point_forms_20261230/PointForm/Rapid.lean",
+      "blob": "176de4dbd788e1d3ced03bf37b3f947a5de1e344"
+    }
+  },
+  "axiom_targets": [
+    "Shell.Loc.conv_bound",
+    "Shell.Loc.conv_limit",
+    "Shell.pair_limit",
+    "Shell.small_of_separating",
+    "SectorRoot.exists_root",
+    "PointForm.limit_bound",
+    "PointForm.limit_tendsto",
+    "PointForm.Rapid.sum"
+  ]
+}

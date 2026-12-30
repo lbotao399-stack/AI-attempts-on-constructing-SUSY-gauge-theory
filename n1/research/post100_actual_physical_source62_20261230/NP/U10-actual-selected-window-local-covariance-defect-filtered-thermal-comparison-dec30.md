@@ -1,0 +1,26 @@
+# Actual selected-window local covariance defect and filtered thermal comparison
+Research contribution (np_twist). Conditional comparison of genuinely different selected Gaussian references using original finite windows, not the common affine Schur conditioning of B1 6b99/U10 3fe. No actual weak completion or forced mark registration asserted.
+
+Assume two true selected data sets in November §10.3–4 on the same finite bare link coordinates, with their actual window covariance as in (10.19), common identity completion. For use in the thermal mark below, C,C' denote these covariances projected onto their own actual active slots and embedded by ZERO into the common full coordinate space; dummy inactive identity slots are not physical random variables. Each completed original covariance satisfies Lemma10.6, hence the zero-completed embeddings retain uniform operator and exponential row/column sums. Any change of active slot status is included in H. Assume every numerical entry or selection decision that can differ is inside a union H of enlarged true seed halos, including every finite window and complete dependence, and that outside H the original actual inputs, trees, samples, geometry, flags and coefficients coincide. Then the two complete window columns agree when their starting coordinate is outside H. Consequently E=C'−C vanishes on H^c×H^c after symmetrization. Its rank≤2 dim H and
+ ||E||_1≤C dim H,      Σ_ij |E_ij|≤C dim H                          (1)
+(trace norm in the first bound, absolute block sum in the second). The latter follows from the two actual uniform row/column sums, not a global error bound. This permits arbitrary dense H.
+
+Let D be the real linearized frozen bare curvature curl amplitude A_tot d_U from actual e07c59, possibly with a bounded local output multiplication, but first take the literal amplitude with no such multiplication. Its op norm is ≤C(R^-1+R³δ). In addition
+ ||D||_{1→1}≤C(R^-3+Rδ).                                             (2)
+Indeed in each true final root gauge the exact flat telescoped row is a signed R-rectangle boundary average. Its scalar absolute column sum is O(R^-3), by the same uniform residue enumeration as the row/column square bound32c66: a fixed bare edge lies on the appropriate rectangle boundary for at most O(R^3) of O(R^4) residue choices per overlapping final root, and each term has coefficient R^-2. Final output root overlap is fixed; equivalent count is total absolute row mass O(R), divided by R^4 true final cell density per edge. The literal curved error before cancellation has column O(R³δ · R^-2)=O(Rδ) by the same scalar envelope as e07c59. Per-output gauge rotations preserve block lengths and no common flattening is needed.
+
+For B= D C D^T, B'=D C'D^T assume θ max(||B||,||B'||)≤1−ε. Exact real Gaussian expectation has determinant factor det(I−θB)^-1/2 and exponent (θβ/2) u^T (I−θB)^-1 u for common mean mark u. Positive interpolation C_s=(1−s)C+sC' remains bounded, B_s similarly. The determinant difference is at most
+ |log det(I−θB')−log det(I−θB)| ≤ C ||D E D^T||_1
+ ≤ C(R^-1+R³δ)^2 dim H.                                             (3)
+There is no monotonic ordering assumption. The actual covariance may be indefinite as a *difference*.
+
+Suppose u is the same bare filtered curvature amplitude, ||u||∞≤CR²δ as in e07c59. Although C is finite-range in original coordinate windows, the final output B_s need not have a fixed range if the original window r grows. If the full numerical window is o(R) in bare units (true here for a fixed-step polylogarithmic window and polynomial R), full C finite range pulls B_s range to O(1) final native cell units: D rows use bare radius CR and row interactions are at most the window enlargement. Thus ||B_s^n u||∞≤C(n+1)^2||B_s||^n||u||∞. Neumann gives ||(I−θB_s)^-1 u||∞≤C_ε||u||∞, uniformly in s and volume. Write v_s=(I−θB_s)^-1u. Differentiate the exponent exactly:
+ d/ds [u^T(I−θB_s)^-1u] = θ (D^T v_s)^T E (D^T v_s).
+Using (1),(2),
+ |difference of positive exponents| ≤ C β dim H [(R^-3+Rδ) R²δ]^2
+ = C β dim H δ² (R^-1+R³δ)^2.                                       (4)
+No factor ||u||² and no volume-wide mean discrepancy is silently charged to H.
+
+In the strict powers of e07c59, R⁴δ=o(1), dim H≤P_loc m, both expenses (3),(4) are o(S² m), by βδ²/R²=o(S²) and R^-2=o(S²), retaining every original selected seed once. If the mean and D vary too, handle their actual differences separately; e07c59 controls the actual bare-dependent mark at true weak endpoints. This note controls just the selected covariance defect at common D,u, not that other dependence. A bounded local Schur output factor may be included if it has uniform ℓ1 and op norms and true final row locality; otherwise keep D as above.
+
+The original finite window identities make (1) available only after checking the actual changed-data supports. They do NOT construct a weak no-hole geometric completion or permit replacing all selected data by independently reselected samples. Most importantly the actual forced-sector Gaussian plus clipped B, frozen Haar integrals, chart cutoffs and normalization remain to be bound as one signed source. This conditional defect receiver is not that proof; no score or charged pressure asserted.

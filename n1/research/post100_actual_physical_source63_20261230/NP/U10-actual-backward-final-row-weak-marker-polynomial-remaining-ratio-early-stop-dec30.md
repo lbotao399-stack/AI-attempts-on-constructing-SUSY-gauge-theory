@@ -1,0 +1,25 @@
+# Actual backward weak marker can stop at polynomial-large REMAINING ratio
+Research contribution (NP). Exact arithmetic/pointwise endpoint receiver for actual B1 f64dc3c9 weak cap and326b final-row budget. Distinct from waiting until the flat marker trace itself becomes tiny after passing its final target. Does not prove that the actual signed/forced marked trajectory supplies the necessary carried envelope.
+
+Fix the original physical short fixed J,L plateau. Write x=1+β_N, total initial forward filter ratio R=x^{r+o(1)}=L^k. Let the true final output test roster B have m≤x^{4h+o(1)} real rows (fixed slot multiplicities included), h<1/4. We may choose initial h+r>1/4, where a whole initial fine input hull no longer has automatically small omitted weak action. This note concerns the separate end of the backward pressure transfer.
+
+Suppose the actual generated single neutral thermal label admits on its SAME physical continuation the common carried final-row upper T(D_j,K_j;W_j) of326b after j steps. Its final output space still consists of these m rows. Here W_j is the actual B1 weak doubled physical marker throughout the true sector law, with pointwise sup≤C_J t_j by actual relaxed selector38c2/f64 on every configuration, no global good event. Assume the exact ambient budget K_j+q D_jD_j^T≤q I and θq<1, or an actual separately bounded strict positive margin. Thus the final determinant costs log≤C m and the positive inverse square-root factor op is bounded uniformly. This is the actual envelope if supplied, not a new normalized probability.
+
+Assume the ACTUAL complete absolute row/path coefficient bound on the carried D_j is
+ ||D_0||row ≤ C R²,     ||D_{i+1}||row ≤ C_J L^-2 ||D_i||row.
+These are the original genuine fine stationary response row factors with pre-L C_J, possibly with the true separately priced small inflation. Literal coordinate masks do not increase this row/path bound; in the saturation representation326b the new factor changes K only, not the good-column D multiplication. Arbitrary weighted/nohole transfer is NOT assumed to preserve the displayed row bound without its actual proof. At fixed L choose ε=log(max(1,C_J))/log L (or keep actual factor explicitly), so
+ ||D_j||row ≤ C C_J^j (R/L^j)² ≤ C R^ε R_rem²,   R_rem=R/L^j.
+Original parameter order permits making ε small only if the genuine uniform C_J is fixed BEFORE L. Do not replace a post-L constant by such a pre-L bound.
+
+Stop at the actual j with R_rem=x^{s+o(1)}, 0<s<r (rounding to the nearest actual L power). No pass through remaining stages has yet been taken. The complete true rank m gives pointwise
+ ||D_j W_j||²₂ ≤ C m R^{2ε} R_rem^4 t_j².
+Thus
+ log T(D_j,K_j;W_j) ≤ C m + C β_N t_j² m R^{2ε} R_rem^4.          (1)
+On a genuine near-micro prefix j=O(log x) with β_j/β_N→1 and original S²=β_j t_j²=x^{o(1)}, this is o(β_N) whenever
+                  4h+4s+2ε r<1.                                 (2)
+It is enough for an exponential charged pressure estimate; the mark need not become 1+o(1). There exist strict h,r,s satisfying h+r>1/4, h+s<1/4, s>0, and (2) with small enough actual ε. This allows ending the marked comparison while the remaining ratio is STILL polynomial-large. In particular the earlier curl attenuation R_rem^-1/R_rem^-3 is not forced to reach R_rem≈1, where it cannot pay an unpriced frozen seed. The stop does not itself make that attenuation survive arbitrary masks.
+
+For a true nonnegative actual continuation measure at the stop, (1) gives a direct uniform bound by exp(oβ_N) times its same total mass. Later actual chronological normalized auxiliary kernels have unit mass for the empty read. No extra sector fit or fictitious final grid. For the original SIGNED connected coefficient source, pointwise upper is insufficient: require the corresponding true TOTAL absolute primitive path weight in (1). In particular if D_j has the displayed actual absolute row bound and the final inverse (I−θK_j)^-1 has genuine complete absolute weighted row/path bound B_inv, then the complete coefficient sum of D_j^T(I−θK_j)^-1 D_j is at most m B_inv ||D_j||row² by literal two-end summation, not a per-site supremum. Include B_inv=x^{o(1)} or adjust strict (2) for its actual exponent. The normalized exponential and prescribed derivative terms can then be stopped in the actual full absolute source before continuing the unmarked trajectory, as in f64. B_inv is a path SOURCE requirement; final OP positivity does not automatically imply it for arbitrary expanded path coefficients. Keep the determinant factor, actual scalar extraction and complete labeled restore, not just its positive real value if analytic derivatives are required.
+
+The usefulness is a true earlier end condition compatible with large initial physical input hull and nonzero remaining filter attenuation. It is conditional on the actual common output envelope, local row/path propagation, true original absolute signed-source/normalizer and all genuine forced-owner corrections up to that stop. No claim that every actual marked component obeys them; no physical pressure or grade.
+

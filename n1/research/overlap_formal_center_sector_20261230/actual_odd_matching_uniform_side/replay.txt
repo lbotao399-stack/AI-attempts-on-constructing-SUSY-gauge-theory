@@ -1,0 +1,219 @@
+PASS pinned prior ZIP, 49 supplier, 20 even and 1 cubical objects
+PASS pinned Cartan ZIP, 30 Cartan and 1 Flux objects
+PASS pinned minimal ZIP, 29 minimal objects
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+lean -j1 -DwarningAsError=true
+UniformConstants d8db428c53a33ede12dc2400dcbcb2923fc463408ff2adf90f5866a04fc8c8ee 4
+'Actual1655.EvenFlux.theta_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_half_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.thetaA_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.thetaB_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+AngleRoot 88188ee33f707779d1dfbb6b0fbbab9af47e5764580ff8d90fd3aad566daeb36 4
+'Actual1655.EvenFlux.chord_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.root_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_lower_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.weighted_lower_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleTests 46cdaa5a372e3fd4cc01cb35e80a91161507ac51816aa89847d1aca4d0d35c6f 3
+'Actual1655.EvenFlux.weaken_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pass_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.gap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformForm 6cdab80779bf43833b8d1f11aa5f8cd9bddb28797800128ee089cc5bd4670783 13
+'Actual1655.EvenFlux.theta_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_shifted_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_anticom_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.thetaZ_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.ithetaZ_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_ruleW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_spin_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformMove 88ea6a27025fb10f656efe5df065fa5ff2e632ef32e5252db2a343f6c37fec41 2
+'Actual1655.EvenFlux.theta_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.theta_spin_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+MatchingSquare 3f268e778c129e493b762e58385ea38d768f6b6a4a73de893b16a8f86709ae8d 5
+'Actual1655.EvenFlux.angle_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.safe_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+HarperBounds f233149fa61fa53d941b557bdc1af224ef876c4fdf1a11e5cb6265fc48dd93c6 11
+'Actual1655.EvenFlux.Harper.trig_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.trig_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.trig_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.hyper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.hyper_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.row_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.weight_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.row_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.row_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.row_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+HarperForm 5b4c187ad372c71d14a9c6c6c7c4617bdd1a9ca4949c742206893a8a9b783a03 9
+'Actual1655.EvenFlux.Harper.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.cycle_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.tested_star_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.plane_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.vector_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.clock_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.shift_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.matrix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+HarperClock 575066ee4a18c6e765fd240692dc1a0b6aa7ac23e54a10a9c1919cb0fb849de4 6
+'Actual1655.EvenFlux.Harper.phase_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.pt_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformTrial 1a1790d32c75cc6049ac019687cc8d7b874952fb60ca30b2cebc906966202395 9
+'Actual1655.EvenFlux.trial_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_cosh_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_sinh_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_skew_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformGround d55952eedcdb6aa1070c90dcacaf1519460fba9e3fe4e8641818cd72dc420c11 4
+'Actual1655.EvenFlux.trial_gauss_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_gauss_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_clock_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.trial_clock_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ClockUpper d3bf1177e7007a5669a1fc79a288f3ebc3c3424db07eb8475e3d3d1161eb4cb9 8
+'Actual1655.EvenFlux.Harper.centered_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.centered_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.centered_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.centered_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.seed_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.seed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.seed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.clock_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleSpin b26d8e0b79b01f70b6acfd379a4a301fb2791b5e0aeccdf0bcdafa74f1a09d2e 5
+'Actual1655.EvenFlux.matching_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_pick_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matchingLow_chir' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleTransfer a9814cc825f4296953abbc3bd0ef22f1e593eee39bed7ad11d125f301976d646 6
+'Actual1655.EvenFlux.scale_relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_plane_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_basis_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_spin_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleGrading d97f08f90dd2190a33a91f88e72d4138c6d4b657ac6248f8fd7e2d2d19b197c9 1
+'Actual1655.EvenFlux.matchingLow_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+AngleShift d1b6241329639eac489198326c5697ee6fadb65c50637da893e96201916a8cd7 5
+'Actual1655.EvenFlux.angle_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.move_scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shift_scale_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+AnglePhase 0553d58341e38450d96efc636b0eaf2073c13fc4b6b574f1718b677b1139a198 6
+'Actual1655.EvenFlux.angle_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformOffset e47d94e289cc1169660557fcdad5d0e1e014caed95f4289d503945a88d9c9ab1 3
+'Actual1655.EvenFlux.angle_spin_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.angle_rephase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+KineticPair a35d906aca1def4456b00d1edf82cba9db223ef2c8683c14236238e6c94faab3 5
+'Actual1655.EvenFlux.kinetic_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kinetic_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kinetic_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kinetic_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kinetic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+KineticBound 97238546e91bbbdcb672062d60ab304bf9d4124e3bb2450f543e4fd186b99405 4
+'Actual1655.EvenFlux.tested_acts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.tested_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.diagonal_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kinetic_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlaneAssembly c2fa8cd5db108b06d9694c16b2e5dc9a1fd0fa071e63d77029e3dcc4710a5d01 3
+'Actual1655.EvenFlux.kinetic_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.two_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointClock 52cc4375e00f21d603881bb32784aa85c64fa869414f038156326570df18ac8c 3
+'Actual1655.EvenFlux.normalize_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.clock_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.paired_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+DoubleClock d7e1fce74a33c175229f4f58001cae87e3aadcec85762c9e3982fcbd6c8e7a9f 1
+'Actual1655.EvenFlux.double_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+DoubleLap fc83e20789ee8d6304819592d95e8d32f41f3e82d6c49c17e599349528335536 5
+'Actual1655.EvenFlux.clock_intertwine_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.clock_intertwine_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.plane_tensor_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.plane_tensor_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.double_laps' depends on axioms: [propext, Classical.choice, Quot.sound]
+SiteWeyl 87f7f400aa714919b7c565f54a2db614cd8a9c9a096f0933c6b2bb4d6473ef96 6
+'Actual1655.EvenFlux.site_tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.site_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.oriented_site_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.site_pair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.site_cross_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.site_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+PeriodPower aaeb430d5d3ed027cec695f96957066e5a5bb2093fb2d73284615c9f0bdff595 6
+'Actual1655.EvenFlux.hop_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.power_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.period_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.winding_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.site_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleInputs b29a3a08caa6b47e40fa260d741d61da05181eda74c8d9e2a15311ca0aa8b9e5 7
+'Actual1655.EvenFlux.twoGround_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twoGround_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_seed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matched_site_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matched_lap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matched_lap_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.scale_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpectralCut 85090df4f1a11a2efd3734d208b14bef1a8387cb8326943c197fbfb14767351e 5
+'Actual1655.EvenFlux.Harper.cut_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.cut_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.cut_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.puncture_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.spectral_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformHarper d46ff036c819afa46a18dc32127ddf2703a620142fbd32b6d72eb5f0ea3eb4ea 4
+'Actual1655.EvenFlux.Harper.hermitian_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.period_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.uniform_harper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.Harper.matching_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformClient 21f585f078cd70f8f30637f85c9b3741a686eb7e3c6c12193cc9895f97995af2 6
+'Actual1655.EvenFlux.scale_at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sign_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.uniform_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.uniform_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.uniform_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalSeed cffd08097bc9638694e88b4a5e670dd26fb6aa45bf26c562ffe2b7f8b30a61dd 4
+'Actual1655.EvenFlux.clock_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.phase_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.phase_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformMatching 33c05baa1d6a6abfe18436f598a145db0604e6144015ed1c2fb044c29ccfc0e8 2
+'Actual1655.EvenFlux.matching_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+MatchingGap bd053c354486da147a8e33ef6ebd9180ca9976f4fe60a8963cae8b0785ede314 3
+'Actual1655.EvenFlux.tested_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.gap_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.matching_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 33 modules 168 audits
+harper cb67929e4ef5607eacf7b000ec7673ac7380cf203ce914bc2f7e6fe7334957de
+Ground comparison >= 493/1000 theta + 27/100 V^2
+Puncture comparison >= 495937/337500 theta > 1.46 theta
+check_uniform_trial 9dc533357406cf470ad105795082fc3eead88a212a4290035694690445db460f
+Gaussian symbol checked through six derivatives and positive interval polynomials
+Exact Weyl skew norm, opposite-sign control and Jensen square checked
+Uniform bound 11 theta^2 / 8 within ScaleTrial; c >= 0.984
+check_physical c6b67dcc74dca4498f60949fce1ded421807c0c319d4a8cfda6936bdf81dbe01
+Three oriented matchings, two spin signs and negative grading passed
+Both phase signs and all AP clock columns passed at sides 20,22,24,26,32,40,64,100
+Scaled trial <= 3/490 < 1/128 < 40203/5000000 <= scaled hyperplane floor
+PASS exact symbolic checks

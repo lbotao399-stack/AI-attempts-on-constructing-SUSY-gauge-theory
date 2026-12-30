@@ -1,0 +1,5 @@
+PASS actual Euclidean gamma Clifford matrix identities
+PASS Q(i) rank 50 in 64 -> 60 correction graph, exact independent pivot minor 50 x 50
+PASS ranks of transpose and chosen minor agree
+w=5 EOM/freeNull dims both142; intersection 92 sum 192
+cumulative through w=5 dims both198; intersection 148

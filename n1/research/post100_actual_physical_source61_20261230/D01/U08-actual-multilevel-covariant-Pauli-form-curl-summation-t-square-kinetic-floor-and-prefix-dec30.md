@@ -1,0 +1,61 @@
+# Actual multilevel covariant Pauli-form summation: t² log kinetic floor and observer approaching β^1/2
+
+Research contribution (d01_low). Research-only deterministic signed kinetic sharpening of f181 and d3a. Rather than transporting a single large block of curvature and bounding its full relative-loop error, retain the signed Pauli quadratic form through ACTUAL one-step covariant curvature identity, using orientation-specific proof spinor face rows and covariant curl summation by parts. Each stage has its true physical R_i^-2 prefactor, which cancels its large-loop gradient comparison loss before summing. No stochastic cancellation/conditional bare independence needed, thus same original genuine local marked event source can apply retained weights. No all-depth physical or absolute pressure claim.
+
+## 1. Fixed-step exact signed quadratic recursion with proof face rows
+
+Use original signed bare Pauli form S_cl of7f84 and genuine admitted D, J_U. For each orientation p=(μ,ν), after fixed true midpoint/endpoint transports as7f84, it is a finite fixed sum of orientation-specific forms
+    S_N(v)=Σ_x <v(x), L_p(F_N(x)) v(x)>,
+up to error bounded by C G(t||v||+b(v))+C[t²||v||²+b(v)²].
+Here G=||∇_U v||, b(v)² actual exponential bare bad pad exposure, F_N true local half-chord in Lie coordinate, L_p fixed spin/color linear action of curvature, gauge equivariant and uniformly bounded by C|F|. Fixed endpoint shifts in clover expansion are treated by original short-path commutator (or use the corresponding true shifted bare spinor arguments with same gradient), no absolute curvature sign yet. Each remaining orientation form is treated separately with its own proof v_i; finite sum only. Same true original signed kinetic inequality7f84:
+ G²≤C||Dv||²+C|<v,S_cl v>|+C[t²||v||²+b(v)²].
+
+On actual raw step i→i−1 use exact f181(1) on each true good fixed local raw stencil:
+ F_{i−1}=C_i^cov F_i + d_{U_{i−1}}^cov ξ_{i−1}+E_i, |E_i|≤C_L t².
+All actual fine/coarse physical weak curvature, raw noise and path comparisons used by this identity separately weak Ct (t_i comparable t for O(log x) actual terminal plateau), complete registered deterministic possible owner roster. Outside true good stencil, define E as the exact residual, bounded C_L since actual chords and principal logs bounded. Replace ξ by ~tilde ξ equal actual log on true weak noise bonds and zero otherwise (scalar proof truncation only, NOT physical raw kernel or marked test derivative). Then sup|~tilde ξ|≤Ct globally, good stencil unchanged (all actually required noise bonds weak), residual E still bounded on bad and O(t²) good. Choose d_cov with ordinary oriented covariant forward differences on ACTUAL coarse raw U_{i−1}; original f181 permits this exact choice (difference from W prior on good fixed stencil O_L(t²)). All matrices use actual group transports even on bad branch; E accounts only exact signed curvature identity discrepancy.
+
+For this orientation write C_i^cov as L² times positive scalar probability samples p_{y,ℓ} with actual fine-to-root path transports (same exact f181 weights w_L and rectangle positions). Row1, column L^-4, scalar coefficient sup≤L^-4. Define proof face spinor row T_i^p v at y = L² Σ_ℓ p_{y,ℓ} P_{y,ℓ} v_{x_ℓ} in the SAME actual path transports (adjoint spinblind, actual AP local lift). This is a normalized contraction, distinct from physical spin B_j; used ONLY to average the signed Pauli form. Set v_N=v, v_{i−1}=T_i^p v_i, ||v_i||≤||v||. Its scalar probability composition is exact mixed-radix f181 with row1,col R_i^-4,sup≤R_i^-4, R_i=a_i/a_N, and normalized scalar R_i². Termwise composed transports retained.
+
+For each good root y define vbar_y=Σ p Pv_i, Fbar_y=L^-2 (C_i^cov F_i)(y). Gauge invariance of curvature-spin bilinear and literal column count reproduce S_i exactly before averaging. The local difference
+ |Σp <Pv_i,L_p(F^{root})Pv_i>−<vbar_y,L_p(Fbar_y)vbar_y>|
+ ≤C t V_y^1/2 (Σp ||v_i(x)||²)^1/2,
+where V_y true transported variance. Actual fixed-step weak paths give L⁴ Σ_good V_y≤C_L,J(G_i²+t²||v_i||²), G_i=||∇_{U_i}v_i||, by a3955 literal per-edge count (fixed L) and actual root/direct loop O_L(t). On bad roots use bounded curvature and contraction Jensen, cost supported on actual bad current endpoints. Define a common proof mask J_pref on original native sites including every possible endpoint of any bad row/edge/stencil needed in these compositions; all true owner types named. Literal column Jensen of composed normalized row gives for actual padded current bad sets B_i, ||P_{B_i} v_i||²≤C||P_Jpref v||². Denote Bv=||P_Jpref v||. No summing number of bad rows times mass. Thus globally
+ |S_i(v_i)− Σ_y <v_{i−1}(y),L_p(Fbar_y)v_{i−1}(y)>|
+ ≤C[t G_i||v||+t²||v||²+Bv²].
+Insert exact curvature equation including ~tilde ξ and residual E with actual good/bad bounds. The L^4 normalization was exactly canceled by v_{i−1}=L² vbar; retain L^-2 from Fbar. Then
+ |S_i−L^-2 S_{i−1}+L^-2 <v_{i−1},L_p(d_cov ~tilde ξ)v_{i−1}>|
+ ≤C[t G_i||v||+t²||v||²+Bv²],                                (1)
+with fixed constants.
+
+## 2. Actual covariant curl integration by parts without bad-mask derivative loss
+
+For each true coarse direction derivative d^cov_μ ξ_ν(y)=Ad(U_{y,y+μ}) ξ_ν(y+μ)−ξ_ν(y), and similarly swapped term. Actual color covariance of L_p and spin factors commute transport. In global torus sum, shift the neighbor term and move U to both spinor arguments. The resulting difference of quadratic bilinear values is at most
+ C |~tilde ξ(y)|·||U_{y−μ,y}† v(y−μ)−v(y)|| (||v(y−μ)||+||v(y)||).
+The AP sign is scalar and cancels in gauge-invariant bilinear, true unitary transports. Sum Cauchy gives |<w,L_p(d_cov ~tilde ξ) w>|≤Ct||∇_{U_{i−1}} w||||w||. This is exact global lattice summation by parts on the truncated proof curl, not differentiation of the hard event. Because the residual E already paid all rows where truncation differs, apply the sum globally and no boundary-mask derivative is inserted. Thus (1) implies
+ |S_i−L^-2 S_{i−1}|≤C[t (G_i+L^-2 G_{i−1})||v||+t²||v||²+Bv²]. (2)
+If complete actual source requires a reversed curl convention, signs alter neither absolute estimate nor same orientation physical L^-2. True raw gauge field U_{i−1}, not arbitrary predicted/repaired field used in derivative.
+
+## 3. Actual composed face-row gradient on each scale
+
+For a current positive edge y→y+μ, compare the two literal composed normalized face rows for v_i at these roots, with original coarse link transport U_i(y,μ). Scalar sample lists are true translations by R_i μ in native units (all fixed coordinate path labels and rectangle offsets translated together, original complete shared tags in genuine transports); aggregate endpoint distribution row1,col R_i^-4. On a genuinely good full edge determining neighborhood, each high actual root link compares to corresponding finer straight path with error O_L(t) as f181/a3955, composed expansion geometric O(R_i) native length. Relative route from each sample endpoint x to x+R_i μ, through two actual root paths and current edge, differs from direct native coordinate line of length R_i by ≤C R_i² t via actual plaquette swaps in complete weak lifted hull, no assumption R_i²t tiny needed for upper triangle. This compares SAME endpoints, true AP sign retained. For bad edge, both complete row supports in J_pref after actual deterministic padding as above.
+
+On good edge use weighted Cauchy over actual path samples with their corresponding translated endpoints. Native line difference square ≤R_i Σ_{r=0}^{R_i−1}|∇_μ v(x+rμ)|². Multiply true squared normalizer R_i⁴ and sum over good roots y, all scalar endpoint weights; for each z,r use Σ_y p_y(z−rμ)≤R_i^-4 (full column count). Total coefficient ≤R_i², NO extra root congestion. Mixed transport difference squared ≤C R_i⁴ t²|v(x)|², same column count gives C R_i⁴t²||v||². On bad edges direct triangle uses actual v_i endpoint norm², true Jensen ≤CBv². Therefore
+    G_i ≤ C(R_i G + R_i² t||v||+Bv).                         (3)
+This is a norm of proof face spinor on ACTUAL raw current links, not the false sharp one-step predictor gradient statement for arbitrary vector. Constants fixed by original L,J, true geometric path lengths and support counting, independent k. The full halo for each needed edge includes actual bare/current fine plaquettes, comparisons and raw weak tests on every involved scale, all genuine possible determining reads. Per native endpoint candidate roots/owners polynomial in largest R and k (original complete fixed local support at each step), as89c. If a particular actual independent comparison used by this row is not a registered weak owner, keep explicit source condition for its bad mask; nothing inferred from spectral adaptivity.
+
+## 4. Sum physical prefactors and recover improved native kinetic
+
+Iterate (2) from N to j with physical factors R_i^-2, R_N=1. Each gradient term weighted t/R_i²; use (3):
+ t R_i^-2 G_i||v||≤C[(t/R_i)G||v||+t²||v||²+(t/R_i²)Bv||v||].
+First and last sums geometric, middle k terms. Young absorbs last by t²||v||²+Bv². The direct bad terms sum geometric too. At final scale, ||v_j||≤||v|| and true weak final F_j on good sites≤Ct; any failed final read included same endpoint mask, bounded curvature and Jensen. Hence
+ |S_N(v)|≤R_j^-2 |S_j(v_j)| + C Σ_i errors
+         ≤C[(t/R_j²+(1+k)t²)||v||² + t G||v||+Bv²].
+Pick genuine raw signed precursor R_j=L^k comparable t^-1/2, k=O(log x); all fixed-step local charts weak, no huge common log chart or all-prefix Taylor. Then t/R_j²≤Ct². Insert finite orientation sum of this bound into original signed bare inequality7f84 and absorb tG||v|| with Young. Obtain exact improved native positive form
+    J_U ≤ C[ H + t²(1+log(1/t)) I + P_Jpref + H_J ],          (4)
+splitting arbitrary native vector by Γ (H commutes Γ and J_U spinblind). All bad masks bounded diagonal genuine local raw weak owner or exponential bare pad. This removes the previous t/R+t²R² or t/R²+t²R² scalar floor by recursive pairing with actual physical R_i^-2; importantly no stochastic radial estimate or future-weight conditioning used. It does NOT say actual signed curvature itself uniformly small on large loops, and does not use the proof orientation face rows as physical measured B_j.
+
+## 5. Actual weighted observer consequence via SAME d3a proof renewal
+
+Use actual original proof-only initializer W0=C(t²(1+log(1/t))I+P_Jpref+H_J) in85c/d3a. It is bounded positive diagonal depending on actual precursor history, not new bare density. Its bad masks all genuine actual weak owner unions across O(log x) steps as above; actual joint local row sources of89c/9ec/4ae1/7403/52263 etc pay trace weighted on their own original measures if the stated actual complete owner roster supplied. In particular no retained F/O noise independence needed. This now replaces signed t^{1+δ} floor in d3a by t² polylog. Actual subsequent physical spin-row full W_i=Evar†Evar+Eedge†Eedge+bad cost remains Ct_i² on true current weak good stencils, actual g_i²=O(k) from true Mesh, same one-step kinetic/variance proof guard. Choose actual observer width R_obs=L^{k_obs} comparable t^-1/(1+log x)² (round to genuine integer step), still O(log x) levels. For physical ultrasoft squared height h≤t²(1+log(1/t)), actual coefficient k_obs R_obs²(h+m²+t² log(1/t)+t²)=o(1). Same exact weighted A_i=C_i(1−D) telescope of d3a, moving local row sum VR_obs^-2 x^o, genuine compressed high-energy error as U13 7429/93a where separately proved. Restore native fixed holes only after trace. Thus under these exact original complete owner/row contracts, ordinary π_m/p0, rank4 ν_*, fixed even and normalized odd retained ultra inverse-trace densities (and actual compressed ultrasoft densities where respective true native H-energy donor supplied) satisfy
+    M_low/V ≤ R_obs^-2 x^o = t² x^o = x^-1+o(1).
+Rank4 physical M≤C ρ² a² V x^-1+o. This approaches observer R_obs=x^1/2-o, beyond original t^-1/2=x^1/4+o. All errors remain same-source weighted and density only. No unchanged proof-guard pressure, actual physical-scale R~a^-1, uniform independent-height cells or U1 score.
