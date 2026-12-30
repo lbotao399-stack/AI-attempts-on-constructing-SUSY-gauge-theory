@@ -18,12 +18,17 @@ open GoT Set Filter
 namespace SectorGap.TestSupport
 
 theorem noncompact : ∃ f : Test, ¬ HasCompactSupport f := by
+  classical
   letI : (𝓤 Test).IsCountablyGenerated := IsUniformAddGroup.uniformity_countably_generated
   letI : CompleteSpace Test := XuGap.NativeSchwartz.test_complete E4
   let x (n : ℕ) : E4 := EuclideanSpace.single 0 (n : ℝ)
   let S (n : ℕ) : Submodule ℂ Test := LinearMap.ker (SchwartzMap.delta ℂ ℂ (x n)).toLinearMap
-  have closed (n) : IsClosed (S n : Set Test) := (SchwartzMap.delta ℂ ℂ (x n)).isClosed_ker
-  by_contra! all
+  have closed (n) : IsClosed (S n : Set Test) :=
+    ContinuousLinearMap.isClosed_ker (SchwartzMap.delta ℂ ℂ (x n))
+  by_contra hall
+  have all (f : Test) : HasCompactSupport f := by
+    by_contra bad
+    exact hall ⟨f,bad⟩
   have cover : (⋃ n, (S n : Set Test)) = univ := by
     refine eq_univ_of_forall fun f => ?_
     obtain ⟨C, hC⟩ := (all f).isCompact.isBounded.exists_norm_le
@@ -87,7 +92,7 @@ Use the canonical zero test there. -/
 def trim (i : RealSlot) : Compact := by
   classical
   exact if h : HasCompactSupport i.val then ⟨i, h⟩
-    else ⟨⟨0, fun x => by simp⟩, by simp⟩
+    else ⟨⟨0, fun x => by simp⟩, HasCompactSupport.zero (α := E4) (β := ℂ)⟩
 
 theorem trim_eq {i : RealSlot} (hi : HasCompactSupport i.val) : (trim i).val = i := by
   simp [trim, hi]

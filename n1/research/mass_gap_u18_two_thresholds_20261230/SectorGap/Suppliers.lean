@@ -103,7 +103,7 @@ theorem words {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
 
 theorem points {P : Programme} {E : Euclid P} {n : Names}
     (h : PointInputs P E n) : UV.PointFacts P E n :=
-  ⟨h.labels,h.der,Board.chessboard P E,h.equations⟩
+  ⟨h.labels,h.der,Board.chessboard P E⟩
 
 theorem limit {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}

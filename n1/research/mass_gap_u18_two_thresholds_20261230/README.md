@@ -20,7 +20,8 @@ acceptance is recorded here.
 
 ## What the statement says
 
-Choose a single family on the stated grids and supply the disk estimates.
+Give the [free-jet comparison](free-jets.md) once. Then choose a single
+family on the stated grids and supply the disk estimates.
 For each good coupling and each cofinal choice from the energy argument,
 supply the fitted programme, the compatible word and reconstruction
 estimates and two tests of the exact mass-zero words. These are universal
@@ -59,6 +60,10 @@ an unconditional lattice limit.
 
 ## Other reductions used in the proof
 
+* [Finite free samples](free-jets.md) replace the field-equation
+  count on the interacting theory. The note gives a paper proof
+  in all dimensions. The Lean application retains the sample
+  condition while the free calculation awaits full formalization.
 * [A finite set of periods](matching.md) can cover the magnetic
   inequality at large cutoffs in each period subsequence. This
   permits arbitrarily late failures at each individual period.

@@ -25,8 +25,12 @@ GROUP = "Batch.B"
 SUBSET = "SectorImports"
 # Submodules needed only to narrow a particular whole-Mathlib import.
 LOCAL = {
+    "GoT.Defs": ["Mathlib.Data.Fintype.Parity"],
+    "GoT.Lib.Point": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
 }
+# Only inside the named member's section of a larger group.
+BUDGET = {"SchwartzKernel.Compact": 2_000_000}
 
 
 def check(condition, message):
@@ -75,7 +79,9 @@ def narrow(texts):
     }
     changed[SUBSET] = "".join(f"import {m}\n" for m in modules).encode()
     for name, extra in LOCAL.items():
-        check(b"import Mathlib\n" in texts[name], f"expected whole Mathlib in {name}")
+        transit = (name == "GoT.Lib.Point" and b"import GoT.Compat\n" in texts[name]
+                   and b"import Mathlib\n" in texts["GoT.Compat"])
+        check(b"import Mathlib\n" in texts[name] or transit, f"expected whole Mathlib in {name}")
         check(all(re.fullmatch(r"Mathlib(\.\w+)+", m) for m in extra), "invalid local import")
         changed[name] = "".join(f"import {m}\n" for m in extra).encode() + changed[name]
     required = {m for t in changed.values() for m in imports(t) if m.split(".")[0] == "Mathlib"}
@@ -123,6 +129,8 @@ def compact(texts):
             check(extra in (0, 1), f"unexpected scopes in {name}")
             source = re.sub(HEADER, rb"-- import \1", text, flags=re.M)
             prefix = b"\n-- " + name.encode() + b"\nsection\n"
+            if name in BUDGET:
+                prefix += f"set_option maxHeartbeats {BUDGET[name]}\n".encode()
             body.append(prefix + source + b"\n" + b"end\n" * (extra + 1))
             done.add(name)
         out[group] = b"".join(b"import " + m.encode() + b"\n" for m in header) + b"".join(body)

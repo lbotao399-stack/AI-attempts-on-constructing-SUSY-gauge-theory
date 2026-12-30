@@ -1,9 +1,10 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations have passed for 154 new Lean modules and
-568 requested reports. The reduced Mathlib imports have been built.
-The project build and the final empty-kernel replay remain pending.
+and finite calculations have passed for 162 new Lean modules and
+635 requested reports. The project build and the final empty-kernel
+replay remain pending. In particular, the narrow imports for
+`GoT.Lib.Point` are still being tested.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
 
@@ -34,8 +35,8 @@ projection and shell dependencies are explicit in the staging code.
 
 ## Commands
 
-The source check runs the signed four-point, collision and matrix
-price calculations. It does not compile Lean.
+The source check runs the signed four-point, collision, matrix
+price and free-jet calculations. It does not compile Lean.
 
 ```sh
 python3 -I -B -W error check_review.py
@@ -51,7 +52,9 @@ the following suffices once the packages are present.
 
 ```sh
 here=$PWD
-(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") Mathlib.LinearAlgebra.Charpoly.Basic)
+(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") \
+    Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
+    Mathlib.Analysis.CStarAlgebra.Module.Constructions)
 python3 -I -B -W error -u verify.py --fresh --compact --jobs 4 --out /tmp/sector-compact
 python3 -I -B -W error -u verify.py --replay-only /tmp/sector-compact --compact --jobs 4
 ```
@@ -91,9 +94,13 @@ python3 -I -B -W error -u verify.py --compact --shared-reports --compiled-reader
 groups older modules by [groups.txt](groups.txt). It validates the
 partition, preserves intra-group order, wraps each member in a section
 and checks the redirected import graph. Whole-Mathlib imports use
-[the submodule manifest](mathlib.txt), with the additional characteristic
-polynomial import for `MatrixFlow` in `compact.LOCAL`. The blanket tactic import
-is narrowed. The source and dependency checks precede grouping.
+[the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
+for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
+polynomials for `MatrixFlow` and Hilbert module simplifications
+for `GoT.Lib.Point`, where the blanket import is via `GoT.Compat`.
+The blanket tactic import
+is narrowed. `compact.BUDGET` gives selected grouped sections extra
+elaboration heartbeats. The source and dependency checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing
 can decrease it. Successful replay here would certify this build.
 Reproduction in the original ungrouped environments is a separate test.

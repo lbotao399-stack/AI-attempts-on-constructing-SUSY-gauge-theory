@@ -37,6 +37,8 @@ def needed := [
   `SectorGap.on_interval, `SectorGap.ae_choice, `SectorGap.ae_coupling,
   `LatticeDag.choice_of_massless, `LatticeDag.ExplicitLattice.grid,
   `SectorGap.UV.functions, `SectorGap.UV.limits, `SectorGap.UV.part_of_facts,
+  `SectorGap.FreeSamples.equations, `SectorGap.FreeSamples.at_selection, `SectorGap.FreeSamples.at_frame,
+  `SectorGap.FiniteRank.count, `SectorGap.FiniteRank.exact_test, `SectorGap.WindowLattice.withLimit,
   `SectorGap.UV.null_of_sectors, `SectorGap.Suppliers.discharge, `SectorGap.Suppliers.familyClosed,
   `SectorGap.Suppliers.kernel, `Recon.orderedKernel,
   `LatticeDag.Energy.fluxFormula_of_half, `Recon.linearDilation, `LatticeDag.Flow.dilationAct_of_linear,

@@ -164,9 +164,9 @@ by a nonvanishing finite minor. Thus $A_q^{-1}(\ker M.\mathrm{read})
 \cap C_0=0$ eventually. The preimage in $E$ has dimension at
 least that of $\ker M.\mathrm{read}\cap E$.
 
-This proves `P.NullFields`. The separate `FieldEquations`
-hypothesis remains responsible for the reverse dimension
-inequality. The original `fieldsInSectors_of_leaves` uses it
+This proves `P.NullFields`. For the reverse inequality, the frame
+and the [free-jet comparison](free-jets.md) supply `FieldEquations`
+at every selection. The original `fieldsInSectors_of_leaves` uses it
 together with the zero integrals in §1 to exclude a nonzero
 label that acts only as a number in a sector. Both uses are on
 the same reconstructed fields. See [UVNull](SectorGap/UVNull.lean),

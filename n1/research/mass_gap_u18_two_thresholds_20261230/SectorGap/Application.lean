@@ -200,7 +200,7 @@ theorem of_programme : Assemble Data := by
 /-- Produce the functions and limit theories before evaluating
 the moment tests. The original programme's placeholder limit drops out. -/
 theorem conditional : Claim := by
-  intro fam j l K lat hK S C h₀ hI W form h G cond rest
+  intro samples fam j l K lat hK S C h₀ hI W form h G cond rest
   refine of_programme lat hK S h₀ hI form h cond ?_
   intro a ha g p c hp hc ch lower
   obtain ⟨P,⟨q,e,hq,he,eq⟩,X,⟨op,D,n,o,a₀,word,after,probe⟩,tests⟩ := rest a ha g p c hp hc ch lower
@@ -214,7 +214,7 @@ theorem conditional : Claim := by
   obtain ⟨t,chosen,named,supplied⟩ := UV.limits choice Suppliers.fields grid u sw pt f
   have part := UV.part_of_facts (P := NameList.withLimit P t) choice Suppliers.discharge Suppliers.small grid
     (u.withLimit t) sw (pt.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩
-    chosen named supplied probe
+    chosen named supplied probe samples
     (Suppliers.limit (u.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩ chosen sw
       choice grid (pt.withLimit t) named (fun _ => rfl)
       (after.limit G' sw sm t chosen named supplied))
@@ -222,7 +222,18 @@ theorem conditional : Claim := by
   exact ⟨NameList.withLimit P t,⟨q,e,hq,he,eq⟩,auxOf X t,
     ⟨opsOf op,G'⟩,D,n,fieldsOf o t,part,running,tests⟩
 
+/-- The same conclusion using a direct separating lift of the free
+polynomials to invariant raw words. -/
+theorem conditional_of_lift (l : FreeSamples.Lift) : Assemble Blueprint :=
+  conditional (FreeSamples.of_lift l)
+
+theorem conditional_of_polynomial (h : FreeSamples.PolynomialTest) : Assemble Blueprint :=
+  conditional_of_lift (FreeSamples.lift_of_polynomial h)
+
 end SectorGap
+
+#print axioms SectorGap.conditional_of_lift
+#print axioms SectorGap.conditional_of_polynomial
 
 #print axioms SectorGap.direct
 #print axioms SectorGap.here

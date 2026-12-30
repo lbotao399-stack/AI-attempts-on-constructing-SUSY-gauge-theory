@@ -1,6 +1,7 @@
 import SectorGap.SectorPart
 import SectorGap.ZeroLift
 import SectorGap.ChargeGrid
+import SectorGap.FreeSamples
 import LatticeDag.Split.Root
 
 /-!
@@ -11,7 +12,7 @@ The three construction proofs are adapted from LatticeDag.Split.Root
 SmallPoints required the free limit even before choosing a theory.
 Delay the null test until disintegration. Use the ordered limit at
 exactly zero mass to supply a single pair to the anomaly argument.
-The separate conditions on field equations, reflection and the ring remain.
+The frame and the free samples recover the field-equation count.
 -/
 
 noncomputable section
@@ -43,6 +44,18 @@ structure WindowLattice (P : Programme) (op : Selection P.R → Moves) (D : Note
   pair : Covered X
   periodic : PeriodicEstimate X
   shift : TorusTranslation X
+
+/-- As in LatticeDag.SmallLattice.withLimit. The finite set test uses
+only the geometry, bare parameters and the prescription of X. -/
+theorem WindowLattice.withLimit {P : Programme} {op : Selection P.R → Moves}
+    {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}
+    (h : WindowLattice P op D X n o) (l : Selection P.R → Mixture) :
+    WindowLattice (NameList.withLimit P l) op D (auxOf X l) n (fieldsOf o l) :=
+  { renorm := renorm_withLimit h.renorm l, list := h.list, translation := h.translation
+    contact := ⟨h.contact.massive, h.contact.zero⟩, filled := h.filled
+    reflection := h.reflection, many := h.many, mass := h.mass, seam := h.seam
+    mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux
+    ward := h.ward, pair := h.pair, periodic := h.periodic, shift := h.shift }
 
 namespace UV
 
@@ -78,13 +91,11 @@ structure PointFacts (P : Programme) (E : Euclid P) (n : Names) : Prop where
   labels : Energy.Choice P.tr → Energy.BoxFlux P n → RotationsOnLabels E
   der : Derivatives P E
   chess : Chessboard P E
-  equations : FieldEquations P E
 
 theorem PointFacts.withLimit {E : Euclid P} {n : Names} (h : PointFacts P E n) (l : Selection P.R → Mixture) :
     PointFacts (NameList.withLimit P l) ⟨E.o, E.G⟩ n :=
   { labels := fun c b => ⟨(h.labels c b).full_turn, (h.labels c b).reflected⟩, der := h.der
-    chess := fun z D a b c d e f g => h.chess z D a b c d e f g
-    equations := h.equations }
+    chess := fun z D a b c d e f g => h.chess z D a b c d e f g }
 
 /-! ## The functions -/
 
@@ -127,7 +138,7 @@ theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary
 theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr) (cl : ClosedPart)
     (small : SmallClosed) (g : Grid D) (l : WindowLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (p : PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩) (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n) (supplied : Action.Supplied P)
-    (probe : Probe.Paths (zeroRen X) n)
+    (probe : Probe.Paths (zeroRen X) n) (samples : FreeSamples.Samples)
     (t : LimitData P ⟨opsOf op, G⟩ X n o) : SectorPart P ⟨opsOf op, G⟩ D X n o := by
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
@@ -143,6 +154,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have parity := OneMap.parityOfLabels_of_covariant fields cl.closed chosen words l.renorm.fields
   have cons := Ordered.conservedBeside_of_ward (near_of_ordered l.renorm l.contact l.many l.mass) ward
   have odd := Energy.oddCurrents_of_conserved cons l.list.odd named parity words fields cl.closed chosen
+  have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd cl.real words fields cl.closed chosen
+  have eqs := FreeSamples.equations fields cl.closed chosen energy t.frame samples
   have test := paths (agree_of_plain l.renorm plain).symm probe
   have core : ChargeGrid P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied,
     t.stress, t.spin, t.square, t.half, t.act, t.small, test⟩
@@ -163,12 +176,13 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have r := RingSplit.ringLeaves t.frame small.facts small.scalar t.notClosed t.charge plain.massZero t.expand small.kernel fields cl.closed chosen words named plain.ward fo lr su mu an la
   exact {
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj
-    equations := p.equations, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux
+    equations := eqs, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux
     cons := cons, charges := c, ring := r
     xi := ⟨l.pair, periodicBound l.periodic, periodicLimits b l.periodic, periodicLocal l.periodic l.shift t.loc, t.null, t.same⟩ }
 
 end UV
 end SectorGap
+#print axioms SectorGap.WindowLattice.withLimit
 #print axioms SectorGap.UV.paths
 #print axioms SectorGap.UV.functions
 #print axioms SectorGap.UV.limits

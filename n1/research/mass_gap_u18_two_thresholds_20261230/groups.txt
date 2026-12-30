@@ -182,7 +182,8 @@ Map.CurlFromLine Map.VacuumNonzero
 LatticeDag.RealWords LatticeDag.TwistedReal LatticeDag.Names LatticeDag.Witness.Baire LatticeDag.Witness.Tests
 LatticeDag.Split.Fields.Abstract LatticeDag.Split.Fields.ABound
 LatticeDag.Split.Fields.PLimits LatticeDag.Split.Fields.Translate LatticeDag.Split.Fields.PLocal LatticeDag.Split.Fields.ATrans
-SchwartzKernel.Basic SchwartzKernel.Wave SchwartzKernel.Atom SchwartzKernel.Jets SchwartzKernel.Integral SchwartzKernel.Amb SchwartzKernel.Reproduce SchwartzKernel.Compact SchwartzKernel.Points SchwartzKernel.Local
+SchwartzKernel.Basic SchwartzKernel.Wave SchwartzKernel.Atom SchwartzKernel.Jets SchwartzKernel.Integral SchwartzKernel.Amb SchwartzKernel.Reproduce
+SchwartzKernel.Compact SchwartzKernel.Points SchwartzKernel.Local
 LatticeDag.Shift LatticeDag.Seam LatticeDag.Chessboard LatticeDag.Scalar LatticeDag.Checks.FieldsModel LatticeDag.Checks.BoundsModel LatticeDag.Checks.CanonicalSize
 LatticeDag.Ordered.Bridge LatticeDag.Ordered.Mean LatticeDag.Ordered.Large
 Recon.Stmt.Tube Recon.Stmt.Points Recon.Stmt.Lorentz Recon.Compose.Points Recon.Compose.Lorentz Recon.Proof.Tools

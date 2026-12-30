@@ -9,7 +9,17 @@ The prior [scope review](REVIEW.md) and the new mathematics are separate.
 
 ## 1. What the theorem consumes
 
-There are two levels of quantifiers. First give the estimates on a
+One [free comparison](free-jets.md) precedes the family. At each
+dimension the smooth solutions in `freeNull` have to separate at least
+`dimF` directions of the labels. The paper proof of this comparison is
+proposed for review. Its full formal proof remains open. The Lean
+contract accepts the finite sample condition. The additional
+`conditional_of_lift` accepts a separating linear lift of the
+invariant free polynomials into the actual raw algebra. With
+`conditional_of_polynomial` the tests for that lift use only the
+finite lists of parameters in [JetData](SectorGap/JetData.lean).
+
+There are then two levels of quantifiers. First give the estimates on a
 family. Then supply a programme whenever the selection procedure has
 produced a good coupling and two cofinal index maps. These are genuine
 obligations on the **same** family.
@@ -49,7 +59,7 @@ one renormalization as required by `OneMap.Renorm`. The statements in
 | Small torus | `pair, periodic` | A [finite set of periods](matching.md) covering the magnetic insertion at a fixed relative margin and the periodic estimate in the same scheme. The finite vacuum sign is proved |
 | Anomaly | [`Probe.Paths (zeroRen X) n`](one-pair.md) | One ordered pair per convergent subgrid. Its rescaled values on exponential radii go to zero more slowly than a geometric bound |
 | Sector running | [`Point.Regulator (zeroRen X)`](SectorGap/FinitePrice.lean) | One inequality on the mass-zero two- and four-letter words at arbitrarily small tolerances on every subselection |
-| Separated functions | `PointInputs.labels, der, equations` | Rotation of labels, derivative estimates and field equations for the resulting functions |
+| Separated functions | `PointInputs.labels, der` | Rotation of labels and derivative estimates for the resulting functions |
 | Change of period | `TheoryInputs.loc, null, same` | Period derivative, null condition and identification of the expansion |
 | Charges | `stress, spin, square, half` | Stress Ward, current spin, R-square and half multiplet. The nontrivial action follows from the frame |
 | Ring | `charge, frame, expand` | Lattice charge, short-distance frame and the expansion estimate. The proof of the frame must be independent of the curl identity |
@@ -81,6 +91,7 @@ always means under the inputs in §1.
 | Words to functions | `UV.functions`, `Suppliers.points` | Separated smooth functions, chessboard input and lattice facts on them |
 | Functions to limits | `Suppliers.fields`, `UV.limits` | Word space, Poincaré action, real time fields, covariance and cyclicity, tube continuation and interchange used in the reconstruction |
 | Anomaly | `UV.paths`, `UV.incompatible`, `UV.charge_facts` | The qualitative finite test excludes simultaneous vanishing of the trace terms. Reflection rules out either one vanishing |
+| Field equations | `FreeSamples.equations`, `FreeSamples.at_frame` | Frame at a single level, the two rank counts, zero energy and label rotations |
 | Square obstruction | `LatticeOpen.square_of_frame`, `Recon.squareNotClosed` (#2090) | Obtained from the same frame, label dimensions, field and Lorentz facts |
 | Charges and ring | `Suppliers.small`, `Suppliers.limit`, `UV.part_of_facts` | Free facts, scalar step, regular kernel, charges from labels, total from charge, linear dilation, outer decay and small cluster on the constructed limit |
 | Mixture to sectors | `Suppliers.vacua`, `Suppliers.discharge`, `UV.mixed_to_sectors`, `UV.null_of_sectors` | Disintegration, point products, smearing and continuation, sector rank control including the mixed null-field test |

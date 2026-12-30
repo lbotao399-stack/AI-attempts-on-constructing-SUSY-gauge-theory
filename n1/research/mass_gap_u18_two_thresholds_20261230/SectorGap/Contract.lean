@@ -143,7 +143,6 @@ open RingSplit.FreeModel (freeM)
 structure PointInputs (P : Programme) (E : Euclid P) (n : Names) : Prop where
   labels : Energy.Choice P.tr → Energy.BoxFlux P n → RotationsOnLabels E
   der : Derivatives P E
-  equations : FieldEquations P E
 
 /-- The other limit inputs. Recon derives OuterDecayHalf from
 the chosen fields and SmallCluster from the expansion bound on exactly this limit. The short-distance test uses
@@ -227,7 +226,8 @@ def Assemble (input : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop) :
         ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, input X) →
     Outcome (Energy.cut fam h₀ hI) G j l
 
-/-- The finite family, word, limit and regulator hypotheses suffice. -/
-def Claim : Prop := Assemble Blueprint
+/-- A single comparison of the two free models, then the family,
+word, limit and regulator hypotheses. -/
+def Claim : Prop := FreeSamples.Samples → Assemble Blueprint
 
 end SectorGap

@@ -95,7 +95,7 @@ variable {A B : CoreField R.smooth}
 
 theorem den_local (h : LocalCorePair F O p A) (b : Bool) :
     LocalPolynomial F O false (den A b) := by
-  have e : p ^^ p = false := by cases p <;> rfl
+  have e : (p ^^ p) = false := by cases p <;> rfl
   cases b
   · exact .add .unit (e ▸ h.2.product h.1)
   · exact .add .unit (e ▸ h.1.product h.2)
@@ -106,7 +106,8 @@ theorem num_local (h : LocalCorePair F O p A) (a : Index) :
   · exact .unit
   · exact h.2
   · exact h.1
-  · have e : p ^^ p = false := by cases p <;> rfl
+  · have e : (p ^^ p) = false := by cases p <;> rfl
+    change LocalPolynomial F O false (A.act * A.back)
     exact e ▸ h.1.product h.2
 
 theorem through_right (ha : LocalCorePair F O p A) (hb : LocalCorePair F W q B)
@@ -153,10 +154,11 @@ theorem graded_of_dense (ha : LocalCorePair F O p A) (hb : LocalCorePair F W q B
   exact DFunLike.coe_injective e
 
 theorem support_cj (f : SpaceTest) : tsupport (GoT.cj f) = tsupport f := by
-  unfold tsupport
-  congr 1
-  ext x
-  simp [Function.mem_support, GoT.cj_apply]
+  apply congrArg (fun s : Set Momentum => closure s)
+  apply Set.ext
+  intro x
+  change conj (f x) ≠ 0 ↔ f x ≠ 0
+  simp
 
 theorem compact_cj {f : SpaceTest} (hf : HasCompactSupport ⇑f) :
     HasCompactSupport ⇑(GoT.cj f) := by

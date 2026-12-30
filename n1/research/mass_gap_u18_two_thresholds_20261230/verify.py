@@ -194,7 +194,19 @@ UV.anomaly UV.charge_facts UV.incompatible UV.multiplet UV.paths agree_of_plain
 NativeWitness.returned
 Covered.of_pair MatchBox.cover_iff Window.Cover.mono Window.Cover.recurrent Window.Recurrent.cover
 Window.absolute Window.cover_of_eventual Window.iff_recurrent Window.of_sum Window.strict covered_iff
-lower_re periodic_of_positive price_at rules_of_positive""".split()
+lower_re periodic_of_positive price_at rules_of_positive
+FiniteRank.count FiniteRank.exact_test FreeSamples.at_frame FreeSamples.at_selection
+FreeSamples.bound_iff FreeSamples.equations FreeSamples.of_equations WindowLattice.withLimit
+FiniteRank.of_lift FreeSamples.lift_mem FreeSamples.of_lift Jet.at_momentum Jet.bianchi Jet.determinant
+Jet.isolate_left Jet.isolate_right Jet.left_inverse Jet.maxwell Jet.null Jet.perp Jet.perp_left
+Jet.perp_right Jet.right_inverse conditional_of_lift
+Jet.expand Jet.left_block Jet.right_block Jet.spin_expand Jet.wave_left Jet.wave_right Jet.weyl_add
+Jet.d_const_mul Jet.d_mul Jet.d_plane Jet.phase_apply Jet.phase_axis Jet.phase_prev Jet.plane_diff
+Jet.plane_formula Jet.plane_smooth Jet.read_plane Jet.read_zero Jet.spinD_plane Jet.succ_ne
+Jet.arm_apply Jet.curl Jet.d_potential Jet.divergence Jet.potential_smooth Jet.radial Jet.read_curl
+Jet.Fermion.derive Jet.Fermion.smooth Jet.Photon.curl Jet.Photon.smooth Jet.derivAt_map Jet.derivAt_sum
+Jet.dirac Jet.gauge_curl Jet.gauge_maxwell Jet.gauge_radial Jet.gauge_smooth Jet.gluino_smooth
+FreeSamples.lift_of_polynomial Jet.Data.free Jet.OddMode.kernel conditional_of_polynomial""".split()
 
 
 def ensure(test, why):
@@ -734,7 +746,7 @@ def main():
             print(f"Aggregate axiom list has {len(deferred)} named constants.", flush=True)
             texts, deps, rename = compact.compact(texts)
             files = dict.fromkeys(rename(n) for n in files)
-        for test in ("check_four_point.py", "check_collision.py", "check_price.py"):
+        for test in ("check_four_point.py", "check_collision.py", "check_price.py", "check_free.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")
