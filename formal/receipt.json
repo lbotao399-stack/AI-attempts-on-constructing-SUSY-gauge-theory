@@ -1,0 +1,18 @@
+{
+ "source": "00123acaddcc6616f61515d7fd0b1915db1da4a75d33f9fc670a814c98d77d47",
+ "theorems": {
+  "Paper.step01": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step02": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "clean_build": false,
+ "axiom_audit": false,
+ "second_kernel": false
+}

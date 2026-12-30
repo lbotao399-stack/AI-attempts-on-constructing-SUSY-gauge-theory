@@ -16,10 +16,9 @@
     "A03"
    ],
    "lean": {
+    "module": "Paper.Step01",
     "theorems": [
-     "YM.CF.SU.matter",
-     "YM.CF.SU.local_polynomial",
-     "YM.CF.SU.mass_invariant"
+     "Paper.step01"
     ]
    },
    "reviews": []
@@ -34,7 +33,12 @@
     "B01",
     "C02"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step02",
+    "theorems": [
+     "Paper.step02"
+    ]
+   },
    "reviews": []
   },
   {
