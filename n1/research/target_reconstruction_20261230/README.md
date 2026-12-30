@@ -27,6 +27,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
 | `ChargeExtension` (`Statements/ChargeExtension.lean`) | charges that are given on words extend to all smooth vectors and satisfy `ChargeLaws`; one vacuum | 28–30, for the gap theorem | `TargetReconstruction/ChargeExtension.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
+| `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 
 ## Compiling
 
@@ -119,3 +120,24 @@ their covariance and the variations of all fields (`ChargeLaws`). The proof does
 
 The hypotheses are clauses of `Wightman`, `Regular`, `Theory.Unique`, `Charges` and the two algebra equations of `LabelLaws`, read in the sector.
 `ChargeAlgebra` is not used and is not a substitute: its hypothesis asks for the limits on all smooth vectors, which the theory of the notes does not satisfy.
+
+## `WardInputs`: the charges from one Ward identity for the average
+
+```lean
+theorem TargetReconstruction.inputsFromWard : InputsFromWard
+theorem TargetReconstruction.superYangMills_of_wardInputs (X : WardInputs) : Paper.SuperYangMills
+```
+
+`WardInputs` is `Inputs` with other conditions on the charges. It has no proof here, so `superYangMills_of_wardInputs` is conditional like `superYangMills_of_inputs`. The table of `Root` holds with one change: the row `charges` becomes
+
+| Field of `WardInputs` | Step | In the paper |
+|---|---|---|
+| `ward` (`WardLaws o G δ`): for the Euclidean correlations of the average, the signed sum over the fields, each once replaced by its variation, is zero; the variation is covariant under rotations | 26(b), 27(a), 28, 29, 30(a) | yes |
+| `currents` (`SectorCurrents`), in almost every sector: the integrals of `S⁰` converge to the varied words, and these stay in the closed subspace of the target fields | 28 | yes |
+
+The operators `Q`, `Q*`, their adjoints, their graded commutators with the fields and their covariance in each sector are then proved. This is less to prove for Steps 27–29 and not less physics: `ward` contains the vacuum energy zero.
+
+1. The Ward identity passes from Euclidean points to real time by continuation, and the covariance from unitary matrices to the Lorentz group.
+2. In the theory of the average a vector that is invariant under translations is invariant under the Lorentz group. The variation is odd under a turn by 2π. With the Ward identity and the mean ergodic theorem the varied words are orthogonal to all invariant vectors.
+3. So the expectation of each varied word is zero in almost every sector, with one null set for all words.
+4. In such a sector the varied word depends only on the vector of the word, so it defines the charge.
