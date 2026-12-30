@@ -40,6 +40,84 @@ The finite constrained Gaussian has the following concrete normalization. (Exact
 \]
 The relative Pfaffian is the exponential of half the relative determinant logarithm, with the branch fixed at the reference matrix. The convergent site logarithm in powers of $1-\kappa K$ supplies that relative sum; the polynomial identity for the real-charge Pfaffian extends from a Hermitian self-dual line to these nonnormal matrices. In the $+\frac12\theta^TM\theta$ convention the normalized auxiliary multiplier is $\exp(\frac12J^TM^{-1}J)$. The projected contact multiplier cancels its opposite exactly by coisometry. This fixes the source convention, including at zero modes; the analytic large-ratio map retains its own rooted kernel.
 
+\paragraph{Uniform stationary flat spin estimates.}
+We give the flat occupied estimate used in the analytic hierarchy (not a replacement of its large-ratio kernel by the three-cell comparison above).  At identity links the two-link fermion transport on the doubled lattice is the identity and its all-four-antiperiodic spin mesh is unchanged.  The flat spin symbols below are consequently the same original symbols; the changed gauge covariance and the interacting return still require the separate estimates cited below.
+
+Index a step from \(j+1\) to \(j\) by \(L_j=3^{r_j}\ge3\).  Write \(m_j=J_j-1\ge1\), with \(0\le m_{j+1}-m_j\le1\), and \(M_{s,u}=\prod_{j=s}^{u-1}L_j\), \(M=M_{s,N}\).  For real centered momentum \(p\) let \(q_r=(p+2\pi r)/M\), \(r\in(\mathbb Z/M)^4\), with the appropriate periodic representatives.  Let \(h_L\) be the centered probability-box Fourier multiplier, and set
+\[
+ H(q)=\prod_{j=s}^{N-1}h_{L_j}(M_{j+1,N}q)^{m_j},
+ \quad k(q)=-1+\sum_\mu(1-\cos q_\mu),
+ \quad \omega(q)=\sqrt{k(q)^2+\sum_\mu\sin^2q_\mu}.
+\]
+Writing \(v_*(q)=\sin q/(\omega+k)(q)\), the actual stationary graph vector and signed mass-metric scalar are
+\[
+ v=M^{-1}\sum_r H(q_r)^2v_*(q_r),\qquad
+ A=M^{-2}\sum_r H(q_r)^2 v_*(q_r)\!\cdot v_*(q_r),
+ \qquad w_{\rm sp}=\frac{A}{1+v\cdot v}.                     \tag{S1}
+\]
+Here the dot is bilinear on the complex continuation.  On real momenta this is the actual positive signed-pair metric \(W=w_{\rm sp}P\) on the occupied or complementary excitation band \(P\).  Indeed the bare graph columns \(F\) have \(F^\dagger F=(1+|v_*|^2)1\), and their opposite-Weyl projected Gram is \(|v_*|^2/(1+|v_*|^2)\).  At a step the actual open end from the coarse graph to fine alias \(\ell\) satisfies
+\[
+ E_\ell^\dagger E_\ell
+ =|t_\ell|^2\frac{1+|v_f(q_\ell)|^2}{1+|v_c(p)|^2}P_c,
+ \qquad t_\ell=L^{-1/2}h_L(q_\ell)^{m_s}.
+\]
+The original uniform-pair transfer is \(W_c=L^{-1}E^\dagger W_f E\) with all aliases retained.  Thus multiplication of its scalar recurrence by \(1+|v_c|^2\) gives \(L^{-2}\sum_\ell h_L(q_\ell)^{2m_s} A_f(q_\ell)\).  The mixed-radix bijection \((\ell,r')\mapsto\ell+Lr'\), and the \(2\pi\)-periodicity of the odd centered box, give precisely (S1) by induction.  In particular the metric is not chosen independently of the stationary spin history.
+
+For uniform analytic bounds, write \(H(q)=\sum_x c_x e^{\mathrm i x\cdot q}\).  These are the actual probability coefficients of all centered-box digit occurrences: \(c_x\ge0\), \(\sum c_x=1\) and
+\[
+ \frac{|x_\mu|}{M}\le D_s:=\frac12
+       \sum_{j=s}^{N-1}\frac{m_j}{M_{s,j}}\le C(m_s+1).
+\]
+One digit at each radix position runs through every residue modulo \(M\) exactly once in each coordinate.  Convolution with the other probability digits preserves this uniform residue law, so \(\sum_{x\equiv u\ (M)}c_x=M^{-4}\).  Discrete character orthogonality, applied to the derivative of the actual Fourier sum, gives for every fixed multiindex \(\alpha\) and \(|\operatorname{Im}p|_1\le\eta\),
+\[
+ \begin{split}
+ \sum_r|\partial_p^\alpha H(q_r)|^2
+ &=M^4\sum_{u\bmod M}
+   \left|\sum_{x\equiv u}c_x
+       (\mathrm ix/M)^\alpha e^{\mathrm i x\cdot p/M}\right|^2\\
+ &\le D_s^{2|\alpha|}e^{2D_s\eta}.
+ \end{split}                                                    \tag{S2}
+\]
+In particular \(\sum_rH(q_r)^2\le1\) for real \(p\); no number-of-aliases loss occurs in products of two differentiated filters, by Cauchy--Schwarz.
+
+The bare denominator \(d(q)=\omega(q)+k(q)\) has a double zero only at the soft real point.  Near that point \(d(q)=\tfrac12\sum_\mu q_\mu^2+O(|q|^4)\); on a sufficiently small complex ball of radius \(c\,|q_{\rm real}|\) about a nonzero real momentum, its modulus is bounded below by \(c'|q_{\rm real}|^2\).  On the remaining real compact torus use a fixed smaller analytic neighbourhood.  Consequently \(u_r=M^{-1}v_*(q_r)\) and its fixed \(p\)-derivatives are uniformly bounded on complex neighbourhoods of fixed radius whenever the real \(p\) is away from the soft point, or for the nonprincipal aliases when \(p\) is near it.  The radius is fixed because the alias perturbation is divided by \(M\) and those aliases are at least \(c/M\) from a bare soft point.  Applying (S2) to the products of differentiated filters now bounds \(v,A\) uniformly away from soft momentum, and bounds their nonprincipal tails \(V,B\) near it, with constants depending only on \(m_s\) and the chosen derivative order.
+
+For the actual principal alias \(q=p/M\), put \(h=H(q)\), \(z=\sin q\), \(e=\omega(q)-k(q)\), \(d=\omega(q)+k(q)\).  Since \(z\cdot z=ed\) exactly,
+\[
+ v=\frac{h^2z}{Md}+V,\qquad A=\frac{h^2e}{M^2d}+B.
+\]
+The original ratio in (S1) is therefore the analytic ratio
+\[
+ w_{\rm sp}=
+ \frac{h^2e+M^2dB}
+ {h^4e+2Mh^2z\cdot V+M^2d(1+V\cdot V)}.                    \tag{S3}
+\]
+Both numerator and denominator have value \(2\) at \(p=0\).  The factors \(M^2d(p/M)\) and \(M\sin(p/M)\) have uniform analytic bounds near this point because of their respective double and simple zeros.  Equation (S3) thus removes the pole on a fixed smaller complex neighbourhood.  The graph projector's rational entries involve \(1,v,v\cdot v\) divided by \(1+v\cdot v\); multiplication by \(M^2d\) gives the same nonvanishing denominator and analytic numerators.  Away from zero the real denominator is at least one, and the preceding uniform bounds preserve it on a smaller uniform complex neighbourhood.  We have obtained an analytic strip for the actual flat \(P,W\), with constants depending on \(m_s\) before the step ratios.  This uses the bilinear complex continuation in (S1), not complex absolute squares.  Periodic Fourier estimates on a smaller strip, followed by the actual signed antiperiodic periodization, give uniform absolute row and column moments of every fixed order.
+
+There is also a uniform positive lower bound for the \emph{nonbare} metric.  By (S2), \(|v|^2\le A\) on real \(p\).  If \(M\ge3\), the actual centered principal alias has \(|q_\mu|\le\pi/3\), \(|\sin q|\ge c|q|\) and \(d(q)\le C|q|^2\), so its contribution to \(A\) is at least \(c H(q)^2\).  The first centered box at the principal alias is at least \((2/\pi)^4\); at subsequent steps its logarithmic losses are bounded by \(C m_j 3^{-2(j-s)}\).  Their sum is bounded in terms of \(m_s\).  Hence \(w_{\rm sp}\ge A/(1+A)\ge c_{m_s}>0\) at every nonbare level (including coarse doubler cancellations).  The value at soft zero is understood by (S3); the actual antiperiodic mesh has no such zero.  At the bare top there are genuine opposite-Weyl Gram zeros, and the separate fixed-regularization endpoint is retained.
+
+For nonbare levels let \(G=W+1-P\) denote the completed positive metric.  Its real spectrum lies in a fixed interval \([c,C]\).  For a real constant \(a_*\ge C\) set \(Q_{\rm sp}=1-G/a_*\); the preceding analytic bound makes its norm at most \(q_*<1\) on a smaller strip.  The same binomial series as in the original overlap sign calculation,
+\[
+ S=\sum_{n\ge0}a_n Q_{\rm sp}^{\,n},\qquad
+ a_0=1,\quad a_{n+1}=\frac{n+1/2}{n+1}a_n ,
+\]
+converges normally there.  To see its identity without an arbitrary branch, put
+\[b_n=\sum_{j=0}^n a_j a_{n-j}.\]
+Reflection of this finite sum and the coefficient recurrence imply
+\[
+(n+1)b_{n+1}=2\sum_{j=0}^n(j+\tfrac12)a_j a_{n-j}=(n+1)b_n.
+\]
+Thus \(b_n=1\).  Absolute Cauchy multiplication gives \(S^2=(1-Q_{\rm sp})^{-1}\); positivity of the real partial sums gives the positive inverse root \(G^{-1/2}=a_*^{-1/2}S\).  The projected \(W^{-1/2}=PG^{-1/2}P\) and \(W^{1/2}=PGG^{-1/2}P\) inherit the same fixed-order Fourier bounds.  No inverse is asserted on a bare zero or the unused excitation complement.
+
+In particular the actual flat measured end
+\[
+ T^\dagger=L^{-1}W_f^{1/2}E W_c^{-1/2}
+ \quad\hbox{satisfies}\quad
+ TT^\dagger=L^{-1}P_c,\qquad
+ E^\dagger W_f^{1/2}T^\dagger=W_c^{1/2}.
+\]
+This uses the original signed stationary identity above in its actual noncommuting order.  The uniform Fourier moments of the roots and the original open-end row and column estimates \(CL^{-3/2}\) and \(CL^{5/2}\) give, in the corresponding weighted fine and coarse norms, the measured estimates \(CL^{-5/2}\) and \(CL^{3/2}\), including the single displayed \(L^{-1}\).  At the lifted soft principal input \(T^\dagger\) has amplitude \(L^{-1/2}\).  These estimates supply the flat stationary spin numerical part of the locality and regular-chart estimates, not the nonlinear selected-field gap, the hard-owner bounds, or the full small-field return. Those use the prepared doubled gauge marginal and the complete occupied/marked integration estimates, not an identification of the two gauge measures.
+
 In the regular component of the analytic hierarchy, the first two occupied link terms $W_1,W_2$ and the classical cubic $R_3$ enter the connected expansion on the same selected Gaussian covariance through
 \[
  \mathbb E(W_1+W_2)-\beta\,\operatorname{Cov}(W_1,R_3)
@@ -169,6 +247,18 @@ Consequently $\Phi$ contracts by $1/400$. Its unique fixed point is real for rea
 
 Fix a real coupling and a compatible family of periods for which $\Delta>0$. At each such period the positive compensated vacuum lower bound and complete marked bounds give joint cutoff limits of normalized correlations. For higher dimensions choose a second flow, with slowly increasing order and block ratio, along a further common subsequence with the same microscopic spacing and physical bare coupling at the selected real target. Its scalar factors are accounted for separately. The auxiliary integrations preserve the same original undivided marked source. The two flows' lower literal fields are related by limiting invertible finite field-coordinate maps: the common-spacing and fit comparison and finite nondegenerate free Gram tests identify their correlations at separated points. The higher hierarchy uses the second flow's single column and subtraction prescription. (For the actual common physical law and fixed-period source limits see \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-altered-target-same-physical-selected-common-history.md}{the common history comparison} and \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-centered-target-fixed-period-all-order-cutoff-limit.md}{the cutoff limit}.) The gluino mass is zero at each microscopic cutoff.
 
+\step{16} \emph{Fixed-period and joint-test realization (reduction).}
+At a fixed physical period $d$, every compact one-position test $f$ has the exact covering read
+\[
+   (\mathcal P_{d,j}f)(x)=\sum_{n\in\mathbb Z^4}
+        (-1)^{|j|\sum_\mu n_\mu} f(x+dn),
+\]
+where $|j|$ is the fermion parity of the field; the renormalization matrix preserves this parity by the target hypothesis. This is a finite sum on the fundamental box; the same bare lattice integral and the same denominator evaluate products of these reads. Translation of any one test by a full period changes the product correlation only by a sign. Thus the fixed-period compact marked estimates also give bounds for products of independently translated tests in boxes of any fixed side: translate the center of each box separately into $[0,d]^4$, and apply the compact estimate to the single enlarged fundamental box. Derivative seminorms do not change. The constant may depend on $d$; this does not give a volume-uniform estimate.
+
+For that last estimate, use the filled-cell bound on the selected periods of Step~15. Group a prescribed finite ordered list of local tests within cells of compatible physical side $\ell$ on the selected reflection mesh, shifting the grid so that each support lies within a cell (fix $\ell$ larger than the sum of their widths). All tests in a cell are grouped into one ordered cell word. In the canonical marked hierarchy the repeated filled-cell estimate bounds the absolute compensated numerator by $C^v$ times the corresponding product of test seminorms, where $v$ is the number of cells. The selected compensated vacuum lower bound is $e^{-Cv}$; the same lower bound, with a changed constant, holds in the increasing-order flow by its scalar comparison. Iterated reflected Cauchy--Schwarz in four directions bounds the modulus of the prescribed product by the product over the occupied cells of the $v$-th roots of their complete reflected fills. The constants are therefore independent of the period and of the independently translated box centers. Here the filling is done on the canonical coarse hierarchy, not on an artificial factorization of the fine two-hop marginal. The equality with the literal fine source at separated points is the fixed-period comparison in Step~14; fine-stencil connected marks are retained in that comparison.
+
+Finally keep the single local subtraction prescription of the increasing-order marked hierarchy. On a fixed product of compact boxes the uniform multilinear derivative bound extends the values on product tests uniquely to a continuous functional on joint tests, by the convergent tensor Fourier expansion on a slightly larger box. A smooth product partition of unity into translated boxes, followed by the same expansion, extends these functionals to Schwartz tests: the rapid decay in the box centers makes the sum absolutely convergent against the preceding center-independent bound. This gives the joint tempered distributions and a common subsequential limit on a countable dense set of tests, extended by the same bound. Compact positive-half product tests are dense in compact positive-half joint tests with support preserved; hence their reflection-positive forms extend by continuity. This construction fixes one extension at the diagonals. If the subtraction prescription is changed within the same scaling-degree bounds, the difference is supported on the diagonals and consists of the allowed finite local counterterms, subject to the symmetry and Ward restrictions.
+
 \step{18} \emph{Reflection positivity (reduction).} Fix a selected period and a finite family $F_i$ of positive-half words supported strictly between the reflecting planes. On the doubled fine lattice retain the shared boundary links $G$. The fine gauge weight factors as $W_0(G)W_+(x,G)W_+(y,G)$, with $W_0\ge0$. Each crossing coarse link is a product of its two fine transports into the shared boundary. In the reflected spin frame its two Wilson blocks are negatives of mixed Gram matrices $\sum_\ell v_\ell(x)v_\ell(y)^\dagger$ and their reverses. The auxiliary exterior evolution on matrices has generator
 \[
  {\cal L}_{xy}M=A_xM+MA_y^\dagger+
@@ -214,6 +304,34 @@ where $G_s$ is the connected Euclidean function and $G_s^0$ is a free bilinear f
 For (c3) take a magnetic curvature component and a spinor component with nonzero free propagators. At four equally spaced times with separation $\epsilon$, the three bosonic pair products, in common units, are $1,1/256,1/81$, and the fermionic ones have signs $+,-,+$ and magnitudes $1,1/64,1/27$. Matching pairings have color factor $9$ and mismatching ones have color factor $3$. The free four-word Wick defect is therefore $\frac{65}{576}c_B^2c_F^2\epsilon^{-14}\ne0$, where $c_B,c_F$ are the corresponding propagator constants. Narrow separated profiles preserve nonvanishing. An exact Wick identity for every literal physical field would continue to the ordered Euclidean profiles, hence also hold in the normalized short-distance basis and its free limit, a contradiction.
 
 The short-distance and charged normalization estimates for the lattice of the section on the lattice must be supplied by the marked flow, the common continuum normalization and the sector construction of Steps 08, 10, 12--15, 18, 20 and~21.
+
+\step{25} \emph{The breaking vanishes (reduction).}
+\paragraph{Current coordinates and a lower bound.}
+Use the oriented four-plaquette average at the gluino site in the current insertion, retaining the single-plaquette fields of the theorem in all the external insertions. Replacing the current in Step~24 in this way subtracts the backward divergence of the difference from the breaking term; the variations, contact terms and normalized lattice integral are unchanged. The average is covariant under the signed coordinate rotations, including at the odd sites of the gauge lattice.
+
+Write the two Euclidean current maps on the \(24\) curvature--gluino coordinates as
+\[
+ S_\mu=F_{\rho\sigma}\gamma_\rho\gamma_\sigma\gamma_\mu\lambda,\qquad
+ T_\mu=F_{\rho\sigma}\gamma_\mu\gamma_\rho\gamma_\sigma\lambda.
+\]
+For either output chirality these span the space of signed-rotation intertwiners. Indeed the six quarter-turns give \(1152\) Gaussian-integer linear equations for \(192\) entries of an intertwiner; reduction modulo \(101\), with \(i=10\), gives rank \(190\). The two displayed independent intertwiners give the opposite rank bound. The gamma-trace projection
+\(
+(\Pi J)_\mu=\frac14\gamma_\mu\sum_\nu\gamma_\nu J_\nu
+\)
+satisfies \(\Pi S=0,\ \Pi T=T\). Hence an invertible equivariant clover normalization \(Z^c_N\) acts by two nonzero scalars on the currents, \(SZ^c_N=s_NS,\ TZ^c_N=t_N^{\mathrm{cur}}T\). It can be chosen using the signed orbit of the marked block charts, with the same field readings as in Step~14. The external fields keep their own normalization \(Z_N\).
+
+For a fixed separated test the calibrated second-current divergence has a nonzero reference value at sufficiently short physical distance. In fact, for free plane waves take \(p=(1,0,0,i)\), \(q=(-1,0,0,i)\), \(A=(0,1,0,0)\), and \(u=(0,0,1,-1)^T\). Then \(p^2=q^2=p\cdot A=q\cdot A=0\), \(\gamma(q)u=0\). For \(F_{\rho\sigma}=p_\rho A_\sigma-p_\sigma A_\rho\), the first divergence vanishes and the first component of the second is \(-8\), with the common derivative factor omitted. The finite gamma calculation and the rank check are given in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/940741fc4eb3152922b31395247ea175e3c2ee2a/n1/research/native_referee_source_packet110_20261230}{current source supplement}. The reflected free two-point form therefore supplies a fixed smooth reference test with nonzero second divergence; Step~14's marked comparison transfers it at a sufficiently small, fixed physical scale. Forward differences divided by the spacing converge to the profile derivatives in every fixed test seminorm.
+
+Write $\omega_{d,N}$ for the normalized lattice functional at period $d$ and cutoff $N$. The same normalization also supplies the lower bound required to eliminate the opposite-charge reading of the breaking term. Set \(M=a_0/a_N\) and let \(\mathcal R_N(f)\) be the sum of the clover \(\gamma(F)\lambda\) insertion against \(f\), divided by the slot weights \(h_N t_N\) of the flow. Since \(\sum_\mu\gamma_\mu T_\mu=4\gamma(F)\lambda\), its normalized smeared field is \(c_N\mathcal R_N(f)\), with \(c_N=a_N^4t_N^{\mathrm{cur}}h_Nt_N\). The finite column bounds of Step~14 give
+\[
+ |c_N|,\ |c'_N|\le C_\delta M^{-1/2+2\delta},
+\]
+where \(c'_N\) is the reflected coefficient. The free reflected Gram of the \(24\) odd fields is nondegenerate. Choose a fixed separated reflected \(\gamma(F)\lambda\) pair at sufficiently short distance and use the same marked comparison, first at the selected periods and then at sufficiently fine cutoffs. Its normalized value stays bounded away from zero. Consequently
+\[
+ \big|\omega_{d,N}(\mathcal R_N(f)\mathcal R'_N(g))\big|
+ \ge C_{d,\delta}M^{1-4\delta}.
+\]
+This is the lower bound in the proof of (16a) of the schedule breaking note, now on the lattice of the theorem itself. In the remaining estimate one must obtain the opposite-charge decomposition \(b^+=y_N\mathcal R_N+G'_N\) and the separated deletion/remainder upper bounds for this lattice's fine-link variation. With the bounds of (16a) for \(G'_N\) and \(b^+\), division by the displayed lower bound gives \(|y_N|\le C_{d,\epsilon}M^{-2+4\delta+2\epsilon}\). The other source estimate is the charge $-1$ decomposition into total derivatives and equations of motion, with the higher-dimensional marked remainder. The common mixing coefficients are tested against the two calibrated current columns using one fixed nonzero reference, rather than fitted separately to each correlation.
 
 \step{28} \emph{Supercharges (reduction).} The spatial integrals of $S^0_\alpha$ converge in matrix elements on the Schwartz word domain to the charges of Step~19. For a fixed smooth compact time profile and a cutoff $b(\mathbf x/(R+1))$, equal to one near zero in the rescaled coordinates, denote the current integral by $Q_R$. The two factors are smooth because their product is Schwartz and each is nonzero at some point. The real spatial cutoff may have either sign: the spectral Fourier formula only requires compact smoothness, and the local commutator requires its plateau near zero. Its graph-bound seminorm grows at most polynomially in $R$. The exact local commutator on compact fields follows from conservation and spacelike locality: once the outer shell is outside the localization region, $[Q_R,A\}=[Q,A\}$, with the actual charge normalization.
 
