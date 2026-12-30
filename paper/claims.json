@@ -93,7 +93,16 @@
      "verdict": "hold",
      "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
      "evidence": "paper/reviews/openai-source-865909d.md",
-     "scope": "Narrow finite normalized Pfaffian/Weight acceptance; target exterior-algebra normalization bridge remains."
+     "scope": "Narrow finite normalized Pfaffian/Weight acceptance; target exterior-algebra normalization bridge remains.",
+     "resolved": true,
+     "resolution": "paper/reviews/openai-finite-steps03-04-followup.md"
+    },
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "49243ccc9ccf1a8eff1eac5bb61312e8dfa7b951",
+     "evidence": "paper/reviews/openai-finite-steps03-04-followup.md",
+     "scope": "Full mathematical finite named statement on chosen Target regulator; actual old-fit transfer and exact Lean proof remain separate."
     }
    ],
    "author_family": "Claude"
@@ -122,7 +131,16 @@
      "verdict": "hold",
      "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
      "evidence": "paper/reviews/openai-source-865909d.md",
-     "scope": "Exact integrated identities and conditional index theorem reviewed; explicit differentiated contacts and actual stronger cutoff support remain."
+     "scope": "Exact integrated identities and conditional index theorem reviewed; explicit differentiated contacts and actual stronger cutoff support remain.",
+     "resolved": true,
+     "resolution": "paper/reviews/openai-finite-steps03-04-followup.md"
+    },
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "49243ccc9ccf1a8eff1eac5bb61312e8dfa7b951",
+     "evidence": "paper/reviews/openai-finite-steps03-04-followup.md",
+     "scope": "Full mathematical finite named statement on chosen Target regulator; actual old-fit transfer and exact Lean proof remain separate."
     }
    ],
    "author_family": "Claude"
