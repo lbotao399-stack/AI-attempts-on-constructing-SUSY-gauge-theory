@@ -1,1 +1,13 @@
-{"tex": "686e1efc614a4cf20efd1cccde6f682a4015066707be263f40664b2a843a4166", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Claude, without other context; the fourth reading, no errors reported"}
+{
+ "tex": "29b3a9814d525df5ef09bbf7e58039f0e7edace70a7543493e3abb58d4e6577d",
+ "correct": 19,
+ "questions": 20,
+ "date": "2026-12-30",
+ "reader": "Claude, without other context; the fourth reading, no errors reported",
+ "status_table": "9a244a3d8f811440046dcd5fa58dc2271edad472a83bff2dd41e20cc9d530445",
+ "key": "031c9847704df078e466e701decd297891578ed593054646b08b4b3ba64e557c",
+ "incomplete": [
+  15
+ ],
+ "evidence": "reviews/afae13933-cold-read.md"
+}

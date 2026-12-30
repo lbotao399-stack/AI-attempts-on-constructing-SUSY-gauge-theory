@@ -60,7 +60,7 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
-The [cold read](reviews/bf41dc2f4-cold-read.md) records what a new reader
+The [cold read](reviews/afae13933-cold-read.md) records what a new reader
 could recover from the article and where the argument needs more detail.
 
 ## The parts
