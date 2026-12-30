@@ -1,0 +1,7 @@
+'Paper.targetFineSite_val' depends on axioms: [propext, Quot.sound]
+'Paper.targetFineSite_injective' depends on axioms: [propext, Quot.sound]
+'Paper.targetFineSite_odd' depends on axioms: [propext, Quot.sound]
+'Paper.targetFineSite_shift_even' depends on axioms: [propext, Quot.sound]
+'Paper.targetHopLink_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.targetHopLink_fermionLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.targetHopPairFamilies_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]

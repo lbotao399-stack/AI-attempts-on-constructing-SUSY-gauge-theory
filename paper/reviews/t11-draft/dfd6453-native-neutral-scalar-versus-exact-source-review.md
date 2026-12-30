@@ -1,0 +1,34 @@
+# Exact author dfd6453 native ultraviolet scalar projection: source audit and compatible adapter
+
+PR #1639 head dfd6453a82d0d19299edf378c5ef909fa289caf2 (author commit "Port: ultraviolet weight keeps only scalar part, so every step neutral"). Reviewed exact edit payloads against pinned upstream assembled sources using author's own formal/port.py original sequential absolute-offset algorithm. All 14 edited module upstream and result SHA256 passed. Isolated copies: t11-receipt/author-dfd6453; no author branch modification or native kernel replay.
+
+## Genuine stronger native neutrality
+- Gully/Ink result 801d247e65cd8ccd10fcfed070ba5519d5e5a8a94da74ea196809935b6508dc3: Chalk.calm requires F i=hollow(pane(F i)) on every UV local atom. elevate now maps the actual CoInk term T to its scalar part, preserving locality, gauge covariance of scalar extraction, growth and norm bound via allows_scalar (operator norm≤1) and positive tier. Chalk sum/dilation/real scale preserve this new scalar condition.
+- Gully/Cove result 74a8422808c0a20c100593be3239cb7916d732b0e5181f1ebcb664c06cbc3b06: Fire_ins.slate now produces TWO functions W,V. W is the scalar part of V and has the PlotQ budget. Exact original ratioRF source integral is written with setD P i (V i), NOT W. The actual lit_ins proof constructs W from hollow(pane(Y)) before CordQ, Marsh; pane_marsh and scal_cord identify the scalar projection of the exact unprojected V. This is a real algebraic scalarization, not a mysterious new gauge fitting.
+- Gully/Map, Edge, Wax preserve the scalar/neutral constructions. Muse/Gates phase_put and line_calm explicitly give conjugate phases for opposite sign creators; the actual lineY product is neutral. Muse/Pure enforces calm on its typed local line arrays. Muse/Plate result 7ed80ff40c04c2073c0cc21ae29e6e39580bbe5d209b7c2333e8faee901e43a6 adds the missing actual regular PressB neutrality by Salt.neutral_step minus the actual KΩ.calm contribution. Sour/Penny and Seal preserve phase neutrality of actual forced coefficient products/sums. These are substantive local RG-algebra additions to the author's earlier native neutral_step.
+
+## Exact source equality has changed, not been proved for W
+Old Chaff/Mite Lives_B field eyes asserted for every good orbit i and every exterior FC test T:
+    <mateK, acts T (denZ [occupied state] i)> = ∫ hoistF(original, i,z) dz.
+New Chaff/Mite result 594ce4278c31217b52340a4d2a5c02b2c5bbdfcacb20e072b37f3f1bfa28dd2a replaces eyes by rest. It stores witnesses q,W,V with W=hollow(pane(V)), separate identities
+    denZ i = cutoff(i) * setD X (polarU q i.1) (W (polarU q i.1)),
+    ∫ ratioRF(original, y.val,z; T) dz = <mateK, acts T (setD X y (V y))>.
+The second is exact and retains the unprojected source. But it is NOT an equality of the occupied W state to the actual V source. In Gully/Fibre.lean, setD P x K = acts (tank (spar j firstM x.val) (exp K)) (changeM P x.val firstM). Thus replacing K=V by scalar W generally changes the entire state, including source-dependent coefficients, and cannot be repaired by asserting W=V or subtracting V-W linearly after exponentiation. Even if both are neutral, degree-four or other neutral terms need not vanish. The scalar/body projection is an exact contraction and useful for local neutrality, but not the original full-source equality.
+
+The genuine typed trajectory now starts from a scalar UV state. Local algebra can therefore exclude forbidden same-chirality quadratic coefficients in that scalarized route, subject to the actual prepared history. Physical full-lattice matching of this trajectory is no longer supplied by Lives_B. The exact integral is intentionally retained in V, but an explicit relation of V-observables to W-observables must be proved (e.g. source remainder tends to zero on same physical scale or a precise transport of the source correction). The finite Paper.Step11 result on its own deterministic averaged block theory does not bind this native altered source.
+
+## Concrete downstream source break
+Chaff/Diet.lean is NOT in the old formal/unused.txt and not edited in dfd6453. It imports Chaff.Mite, and its lit_R theorem at lines59–63 invokes the deleted t'.eyes field:
+    exact (t'.eyes β i h (T i.1)).trans (clock_ix f T Z.top.clip P β u e i.1)
+Its theorem statement is the old exact W denZ occupied numerator = original shireF for arbitrary continuous T. It is actually imported by the native downstream Fallow/Door,Knot,Tope, Robin/Nera,Rook,Bout,Um, Brood/Hara,Sure, Tar/Fleet,Brim,Joust,Dome, Buffered/Microscopic, several Continuum modules, and others (direct import scan). In particular BProof/Solar/Sign line43, Tar/Brim line88, DPress/Chess/Green/Live line28 directly consume Chaff.lit_R. There is no edit to these modules in this commit. If this full native closure is built as-is, missing field and more fundamentally weakened theorem are real issues. The dfd receipt's Paper.step01–04,06,11 list does not test this source chain. This is source-level, not a claimed Lean kernel failure of a run not performed.
+
+## Minimal compatible two-track adapter (mathematical source proposal)
+Do not indiscriminately restore old eyes on the scalar W. In livesB (which still has A,pH,v etc), retain the original proof's cutoff split and Guard witness to additionally export the full-source state
+    D_full(i) := cutoff(i) * setD X (polarU q i.1) (V (polarU q i.1)).
+Then the old proof of eyes, applied to the second identity in rest, gives for every good i,T:
+    <mateK,acts T D_full(i)> = ∫ hoistF(original,i,z;T) dz.
+Indeed if cutoff zero, both sides zero; else the actual Roof and solar guard give Guard i.1 e, and claw identifies polarU q i.1 with that exact accepted y. This guard/cutoff proof is already the old livesB proof and is not an invented law. Keep the existing scalar state D_scalar(i)=denZ i. At each good i one has the exact residual diagram
+    <mateK, acts T D_scalar(i)> +
+    <mateK, acts T [D_full(i)-D_scalar(i)]>
+     = <mateK, acts T D_full(i)> = exact original fine integral.
+Use Diet.feastL and clock_ix on D_full to recover a corrected lit_R_full for arbitrary continuous T (with original integrability). To assert old lit_R for D_scalar, a distinct exact vanishing or asymptotic control of the residual is required. For a finite identity only on T=1 one would still need proof, since setD includes spectator state and exponent, not merely the coefficient pane. For reflection positivity / physical construction consumers, either switch to D_full and prove all necessary state properties there, or transport a quantitative residual to the same normalized continuum limit, without assuming finite exact scalar equality. The adapter exports the full V state and leaves the genuine neutral scalar RG trajectory intact. This is a precise scope repair; not a solved physical full-source/trajectory theorem or score.

@@ -1,0 +1,4 @@
+'UV20MatrixGaussian.shear_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20MatrixGaussian.shear_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20MatrixGaussian.coarseRead_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20MatrixGaussian.fineRead_shear' depends on axioms: [propext, Classical.choice, Quot.sound]

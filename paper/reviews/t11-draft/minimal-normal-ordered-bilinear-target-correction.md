@@ -1,0 +1,29 @@
+# Minimal target correction: renormalize the actual centered chiral bilinear
+
+Actionable review, no author branch edits. Follows exact raw contact theorem SHA76f96c..., same finite target and original ordered source convention. In Paper.Target.lean retain the existing `latticeField` as raw (or rename `rawLatticeField`) and introduce explicitly:
+
+```lean
+/-- Physical local field with the universal overlap contact removed from the
+chiral bilinear. The raw field is retained for exact source identities. -/
+def normalOrderedLatticeField {N : ℕ+} (x : Lattice N)
+    (U : GaugeField (N*2)) : Field → Grassmann N
+  | .bilinear u => latticeField x U (.bilinear u) - 6 • (1 : Grassmann N)
+  | .strength ρ σ α => latticeField x U (.strength ρ σ α)
+```
+Use `(6 : ℂ) • (1 : Grassmann N)` explicitly to fix scalar type if Lean inference requires. In the single defining occurrence inside `latticeCorrelation` replace `latticeField` with `normalOrderedLatticeField` (or define `normalOrderedLatticeCorrelation` and reference that in a renamed version of `SuperYangMills`, leaving old target definition unchanged for comparison). Update docstrings to state subtraction is before multiplying Z. This is a genuine change to the raw observable target, not a proof of the original raw target by definition. Do not change Wilson weight, D, Berezin orientation, gauge Haar law, fermionic parity or continuum Wightman/SUSY definitions. Alternatively enlarge Z to include explicit identity counterterm with coefficient −6∑_{m bilinear} Z_lm for each bilinear row. These two options agree on the corrected observables.
+
+## Exact all higher correlations, not just one point
+At each raw lattice site write B_σ=literal raw chiral bilinear, B^c_σ=B_σ−6. For every complete ordered word of the corrected fields, expand each selected B^c as raw B or −6·1. Identity is even, so no extra odd permutation sign. Thus for a word of unrenormalized fields F_i at given sites,
+  ⟨∏ordered F_i^c⟩=Σ_{S⊆I_B} (−6)^|S| ⟨∏_{i∉S, ordered} F_i⟩,
+with I_B precisely indices of bilinear choices (other fields unchanged). For mixed renormalization Z expand its finite linear sums first; equivalently each bilinear row subtracts 6Σ_{m bilinear} Z_lm from its raw Z-weighted field. Keep test function and ALL original site sums in every term; if an operator was replaced by identity, its position is still integrated/summed with the same test. This exact finite algebra restores every original raw higher correlation if desired by inverse triangular addition of +6. It does not alter the actual gauge scalar or source normalization.
+
+This subtraction is the precise local evaluation of the original contact-Wick conversion: raw ordered same-chirality pair contains −C^-1 and the contraction with C Pσ equals +6. The centered source's R=iΓ quarter rotation sends B^c_σ→−B^c_σ; in raw bilinear notation the transported symmetry is affine B_σ→12−B_σ, NOT bare substitution λ→Rλ on raw physical field. For a complete raw source the rotation is conjugated by its actual contact exponential/Wick transform; all other Ward identities and mixed historic insertions must use that full transformation. In particular no claim that arbitrary product of individually subtracted bilinears equals the fully Wick-ordered coincident product: cross-contractions across factors at the same site remain. For distinct bare sites the original universal C^-1 is site diagonal so cross-contact vanishes; TimeOrdered compact support for k>1 gives strictly separated physical times for sufficiently fine lattice. At later coarse/history scales contacts can be gauge-dependent and have off-diagonal source-time blocks; retain their actual ordered source correction inside fixed-gauge history, as in occupied_chain(4)–(5). Do not subtract an average historic contact or erase raw uncentered field-strength/fermion contacts. This local -6 corrects only the literal microscopic bilinear field definition.
+
+## Tests and review scope
+Existing Paper.TargetTests.lean tests of gluino anticommutation, top Berezin vacuum, Minkowski/spinor and `test_zero_rejected` do not directly reference latticeField/latticeCorrelation; definitions and continuum nontriviality criterion remain same, so no intentional modification required. Re-run exact current baseline and dependency tests after any accepted source change. Add tests:
+1. Definitional `normalOrderedLatticeField x U (.bilinear σ) = latticeField x U (.bilinear σ) − (6:ℂ) • 1` and unchanged .strength.
+2. Exact undivided raw contact identity on admitted ν∈4ℤ: raw bilinear numerator =6 times vacuum numerator (even on vanishing vacuum fibers). For normalized actual nonzero denominator centered one-point expectation =0. Test both σ and actual charge/orientation fixed.
+3. Two or more marked sites raw/corrected identity expansion (e.g. ⟨(B−6)(B'−6)⟩=⟨BB'⟩−6⟨B⟩−6⟨B'⟩+36) and general finite list expansion; no disconnected denominator subtraction beyond this exact algebra.
+4. Ward quarter under the precise contact-conjugated transform, all same-chirality centered quadratic coefficients zero, raw contact restored by inverse transform. Include coincident and distinct-site cases as appropriate; historic mixed response tests check correct actual contact.
+
+Because finite target measure has unbroken mod4 symmetry, centered finite one-point function vanishes; a sector-decomposed limiting mixture may have nonzero individual sector condensates with zero average. This correction does not assert triviality, RP, mass gap, continuum source normalization or exact SUSY field coefficient. It eliminates the exact necessary raw Z row-sum divergence obstruction for ordinary independent multiplicative chiral normalizations; actual nonzero connected limits and same-source matching remain to be proved. No author's source or score changed here.

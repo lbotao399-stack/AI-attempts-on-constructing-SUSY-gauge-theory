@@ -1,0 +1,4 @@
+'Paper.targetHopPair_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.targetHopPair_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.targetHopPair_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.targetHopPair_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

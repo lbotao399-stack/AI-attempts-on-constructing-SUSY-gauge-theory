@@ -1,1 +1,1 @@
-{"tex": "686e1efc614a4cf20efd1cccde6f682a4015066707be263f40664b2a843a4166", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Claude, without other context; the fourth reading, no errors reported"}
+{"tex": "1290717f76f7e21eb2b7e91304d568618d969169ee3f53f0ae39bbde18cc7dec", "correct": 18, "questions": 20, "date": "2026-12-30", "reader": "Fresh independent context-free OpenAI reader; current bf41 question set without key", "evidence": "paper/reviews/article-cold-read-bf41-current.md"}

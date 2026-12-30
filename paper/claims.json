@@ -1,556 +1,659 @@
 {
- "schema": 1,
- "target": {
-  "module": "Paper.Target",
-  "theorem": null,
-  "definition": "Paper.SuperYangMills",
-  "tests": "Paper.TargetTests",
-  "author_family": "Claude",
-  "reviews": [
-   {
-    "family": "GPT",
-    "verdict": "object",
-    "commit": "2603cc8b7",
-    "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
-    "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-   },
-   {
-    "family": "GPT",
-    "verdict": "accept",
-    "commit": "8a0524454",
-    "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-   }
+  "schema": 1,
+  "target": {
+    "module": "Paper.Target",
+    "theorem": null,
+    "definition": "Paper.SuperYangMills",
+    "tests": "Paper.TargetTests",
+    "author_family": "Claude",
+    "reviews": [
+      {
+        "family": "GPT",
+        "verdict": "object",
+        "commit": "2603cc8b7",
+        "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
+        "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+      },
+      {
+        "family": "GPT",
+        "verdict": "accept",
+        "commit": "8a0524454",
+        "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "01",
+      "part": "Regulator",
+      "title": "Group and matter",
+      "statement": "The gauge group is SU(2). The matter field is one Weyl field in the adjoint representation. This representation is unitary and real, has index 4 relative to the doublet, and has no cubic anomaly.",
+      "gates": [
+        "A01",
+        "A03"
+      ],
+      "lean": {
+        "module": "Paper.Step01",
+        "theorems": [
+          "Paper.step01"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "part": "Regulator",
+      "title": "Overlap operator",
+      "statement": "The adjoint overlap operator exists for every lattice gauge field in the support of the weight, satisfies the exact lattice chiral relation, and decays exponentially at a rate that does not depend on the gauge field or the volume.",
+      "gates": [
+        "A05",
+        "B01",
+        "C02"
+      ],
+      "lean": {
+        "module": "Paper.Step02",
+        "theorems": [
+          "Paper.step02"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "part": "Regulator",
+      "title": "Finite functional",
+      "statement": "On the support of the weight, at every volume, the sign of the Pfaffian is fixed globally, the partition function is nonzero, and all source coefficients are finite, including those at zero modes.",
+      "gates": [
+        "A03",
+        "A04",
+        "A06",
+        "A07"
+      ],
+      "lean": {
+        "module": "Paper.Step03",
+        "theorems": [
+          "Paper.step03"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "object",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
+          "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "8a0524454",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "part": "Regulator",
+      "title": "Exact identities",
+      "statement": "The finite functional is gauge invariant and satisfies the exact axial identity, in finite and in infinitesimal form, with explicit contact terms. The index is a multiple of four when the period is a multiple of 2B and the plaquettes are close to one, uniformly in the volume.",
+      "gates": [
+        "A02",
+        "A08",
+        "A09",
+        "B04"
+      ],
+      "lean": {
+        "module": "Paper.Step04",
+        "theorems": [
+          "Paper.step04"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "object",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
+          "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "8a0524454",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "part": "Regulator",
+      "title": "Finite reflection positivity",
+      "statement": "For a fixed period, a fixed coupling at the reference length and a finite family of gauge-invariant observables at positive time, the reflected form of the massless lattice theory is nonnegative up to an error that vanishes with the lattice spacing.",
+      "gates": [
+        "B02",
+        "B03",
+        "B09"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step05-actual-doubled-target-half-reflection-two-fit-binding.md",
+          "scope": "Full stated selected fixed-period/coupling asymptotic finite reflected bound: exact auxiliary half Gram; actual negative-decision and whole-mark half source, odd-root/fine parity signs, normalized two-fit on same physical gauge law, fixed t then cutoff limit then t\u2192\u221e. Not exact microscopic physical overlap RP. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "part": "Regulator",
+      "title": "Block transformation",
+      "statement": "Integrating out one scale defines a functional of the same form on the coarser lattice, and these maps compose exactly, sources included.",
+      "gates": [
+        "C05",
+        "C06"
+      ],
+      "lean": {
+        "module": "Paper.Step06",
+        "theorems": [
+          "Paper.step06"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "8a0524454",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "part": "Flow",
+      "title": "Fluctuation integral",
+      "statement": "The Gaussian integral of one scale has a uniform gap, a determinant controlled in a local norm, and propagators with uniform exponential decay.",
+      "gates": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual selected fluctuation gap and complete local inverse/logdet, at each chosen stage. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "part": "Flow",
+      "title": "Small fields",
+      "statement": "On small gauge fields the interaction after one step is a local functional whose norm contracts once the marginal and relevant terms are removed.",
+      "gates": [
+        "C04",
+        "C07",
+        "C10",
+        "C11",
+        "C13"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual inherited irrelevant contraction and separately controlled generated remainder in admissible small-field ball. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "part": "Flow",
+      "title": "Large fields",
+      "statement": "The contribution of large gauge fields is smaller than every power of the coupling, per block, in the same norm.",
+      "gates": [
+        "C12"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual exp(-c S^2) complete flagged owner and fixed-order marked norm, faster than every power g. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "part": "Flow",
+      "title": "One complete step",
+      "statement": "One blocking step maps the class of admissible interactions into itself with explicit constants.",
+      "gates": [
+        "C14",
+        "C15"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual chosen full admissible class one-step map; displayed primary norm and wave margins, preselected ratios/delays. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "part": "Flow",
+      "title": "The gluino mass stays zero",
+      "statement": "The rotation of the gluino by i is an exact symmetry at every gauge field, because the lattice index is a multiple of four. At every scale the weight of the averaged gluino contains only products of fields with chirality divisible by four, and so does its logarithm wherever the constant term is nonzero. This excludes a gluino mass term. The averaged bilinears are odd under the rotation, so the lattice bilinears minus 6 have expectation value zero.",
+      "gates": [
+        "B08",
+        "C08"
+      ],
+      "lean": {
+        "module": "Paper.Step11",
+        "theorems": [
+          "Paper.step11"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "object",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "GPT",
+          "verdict": "object",
+          "commit": "8a0524454",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual corrected centered bilinear and odd auxiliary quarter; undivided singular source, full finite selected occupied history and nonzero-body logarithm. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "part": "Flow",
+      "title": "Coupling flow",
+      "statement": "One step of ratio L towards longer distances lowers the inverse squared coupling by 6 log L /(8 pi^2), plus a term of order g^2 and a summable error. The gauge field gives 22/3 and the gluino gives -4/3.",
+      "gates": [
+        "C09",
+        "C16"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step12-fixed-ratio-coupling-flow-Og2-separate-summable-error-review.md",
+          "scope": "Actual sufficiently large fixed-ratio fixed-index selected fit; separate gauge/occupied endpoint absolute sum, inherited grade-four model and same-fit residual; physical inverse g\u00b2 decrement 6/(8\u03c0\u00b2) log b with allowed O(g\u00b2) and a distinct absolutely summable residual. No variable-index sum or new Lean."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "part": "Flow",
+      "title": "All scales",
+      "statement": "For every small coupling prescribed at a fixed length, the step can be iterated from any cutoff down to that length with bounds that do not depend on the cutoff.",
+      "gates": [
+        "C17",
+        "C18"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Every compatible finite depth of chosen admissible schedule at prescribed sufficiently weak terminal coupling, actual common physical fit; selected vacuum displacement/period distinct. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "part": "Continuum",
+      "title": "Cutoff limit",
+      "statement": "At fixed volume, a subsequence of cutoffs gives convergent correlations for all gauge-invariant local fields of the hierarchy.",
+      "gates": [
+        "D01.1",
+        "D01.2",
+        "D02",
+        "D04.1",
+        "D04.2"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
+          "scope": "Actual whole declared canonical hierarchy and literal corrected 26 fields, same-law fixed-period mathematical cutoff convergence, no volume/RP claim. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "part": "Continuum",
+      "title": "Infinite volume",
+      "statement": "A further subsequence of volumes gives correlations on four-dimensional Euclidean space.",
+      "gates": [
+        "D10.1",
+        "D10.2"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual canonical V all-cell cutoff-first graded chessboard, new-law compensated volume lower and uniform translated-box bound; selected large periods/same physical source, then literal separated test equality. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "part": "Continuum",
+      "title": "Regularity",
+      "statement": "The limiting correlations are tempered distributions, with a prescribed extension to coincident points.",
+      "gates": [
+        "D03.1",
+        "D03.2.1",
+        "D03.2.2"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual prescribed canonical contact extension and uniform translated-box Schwartz seminorm, tempered joint distributions; no arbitrary coincident literal lattice observable claim. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "part": "Continuum",
+      "title": "Euclidean invariance",
+      "statement": "The limiting correlations are covariant under all rotations and translations.",
+      "gates": [
+        "D06.1",
+        "D06.2"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "18",
+      "part": "Continuum",
+      "title": "Reflection positivity",
+      "statement": "The limiting correlations are reflection positive.",
+      "gates": [
+        "D07.1",
+        "D07.2"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual sharp selected fixed-period physical limiting PSD and same reflected forms on volume subsequence in four lattice-coordinate directions; arbitrary rotation covariance separate. Current bf41 article correction and independently verified current finite source."
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "part": "Continuum",
+      "title": "Reconstruction",
+      "statement": "The correlations define a Hilbert space with a unitary representation of the Poincare group, positive energy, and a cyclic invariant vacuum.",
+      "gates": [
+        "D08"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "20",
+      "part": "Continuum",
+      "title": "Local fields",
+      "statement": "The gauge-invariant fields act on a common dense invariant domain and commute, in the graded sense, at spacelike separation.",
+      "gates": [
+        "D09"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "21",
+      "part": "Continuum",
+      "title": "Vacuum sector",
+      "statement": "The vacuum functional is an integral of functionals with a unique vacuum, and almost every one of them carries the same local fields.",
+      "gates": [
+        "D12"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "22",
+      "part": "Continuum",
+      "title": "Interaction",
+      "statement": "In almost every sector the connected two-point function of the two chiral gluino bilinears is not zero, and no power of the scale describes it at short distance. Some four-point function of the products of field strength and gluino is not the antisymmetrized sum of products of two-point functions.",
+      "gates": [
+        "D05",
+        "D11"
+      ],
+      "lean": null,
+      "reviews": [],
+      "written": "open"
+    },
+    {
+      "id": "23",
+      "part": "Continuum",
+      "title": "Stress tensor",
+      "statement": "A symmetric conserved stress tensor exists whose integrated energy and momentum generate the translations of the reconstruction.",
+      "gates": [
+        "E14.1",
+        "E14.2"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "24",
+      "part": "Supersymmetry",
+      "title": "Lattice identity",
+      "statement": "At finite cutoff the supersymmetry variation gives an exact identity with an explicit breaking term.",
+      "gates": [
+        "E02",
+        "E06"
+      ],
+      "lean": {
+        "module": "Paper.Step24",
+        "theorems": [
+          "Paper.step24"
+        ]
+      },
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "commit": "8a0524454",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "part": "Supersymmetry",
+      "title": "The breaking vanishes",
+      "statement": "After finite renormalization of the current, the breaking term vanishes in the continuum limit inside every correlation at separated points.",
+      "gates": [
+        "E05",
+        "E07.1",
+        "E07.2",
+        "E08.1",
+        "E08.2"
+      ],
+      "lean": null,
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step25-actual-finite-current-mixing-separated-breaking-review.md",
+          "scope": "Actual bounded current mixing from true selected EOM row; same literal fine-field reading/common physical Z, actual Step24 variation; renormalized breaking tends zero on separated words by genuine conserved limit. Unmodified/coincident breaking and complete charge contacts distinct."
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "part": "Supersymmetry",
+      "title": "Supercurrent",
+      "statement": "A conserved current of spin 3/2 exists. It is the classical supercurrent plus an anomalous term, and the stress tensor fixes its normalization.",
+      "gates": [
+        "E01",
+        "E09",
+        "E11"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "27",
+      "part": "Supersymmetry",
+      "title": "Contact terms",
+      "statement": "The products of currents with fields and with each other extend to coincident points so that all supersymmetry identities hold together.",
+      "gates": [
+        "E03",
+        "E04",
+        "E10.1",
+        "E10.2",
+        "E12.1",
+        "E12.2",
+        "E13.1",
+        "E13.2",
+        "E15.1",
+        "E15.2",
+        "E16.1",
+        "E16.2"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "28",
+      "part": "Supersymmetry",
+      "title": "Supercharges",
+      "statement": "The matrix elements of the integrated currents converge to operators on the common domain, and the charges of opposite chirality are adjoint to each other.",
+      "gates": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "29",
+      "part": "Supersymmetry",
+      "title": "Action on fields",
+      "statement": "The charges transform the local fields by the N = 1 transformation laws and transform as spinors under the Poincare group.",
+      "gates": [
+        "F06",
+        "F07"
+      ],
+      "lean": null,
+      "reviews": []
+    },
+    {
+      "id": "30",
+      "part": "Supersymmetry",
+      "title": "Algebra and vacuum",
+      "statement": "On the common domain {Q_a, Q_b^*} = 2 sigma^mu_ab P_mu and {Q_a, Q_b} = 0, and the charges annihilate the vacuum.",
+      "gates": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "lean": null,
+      "reviews": []
+    }
   ]
- },
- "steps": [
-  {
-   "id": "01",
-   "part": "Regulator",
-   "title": "Group and matter",
-   "statement": "The gauge group is SU(2). The matter field is one Weyl field in the adjoint representation. This representation is unitary and real, has index 4 relative to the doublet, and has no cubic anomaly.",
-   "gates": [
-    "A01",
-    "A03"
-   ],
-   "lean": {
-    "module": "Paper.Step01",
-    "theorems": [
-     "Paper.step01"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
-    },
-    {
-     "family": "Gemini",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
-    }
-   ]
-  },
-  {
-   "id": "02",
-   "part": "Regulator",
-   "title": "Overlap operator",
-   "statement": "The adjoint overlap operator exists for every lattice gauge field in the support of the weight, satisfies the exact lattice chiral relation, and decays exponentially at a rate that does not depend on the gauge field or the volume.",
-   "gates": [
-    "A05",
-    "B01",
-    "C02"
-   ],
-   "lean": {
-    "module": "Paper.Step02",
-    "theorems": [
-     "Paper.step02"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
-    },
-    {
-     "family": "Gemini",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
-    }
-   ]
-  },
-  {
-   "id": "03",
-   "part": "Regulator",
-   "title": "Finite functional",
-   "statement": "On the support of the weight, at every volume, the sign of the Pfaffian is fixed globally, the partition function is nonzero, and all source coefficients are finite, including those at zero modes.",
-   "gates": [
-    "A03",
-    "A04",
-    "A06",
-    "A07"
-   ],
-   "lean": {
-    "module": "Paper.Step03",
-    "theorems": [
-     "Paper.step03"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "object",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
-     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    },
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    }
-   ]
-  },
-  {
-   "id": "04",
-   "part": "Regulator",
-   "title": "Exact identities",
-   "statement": "The finite functional is gauge invariant and satisfies the exact axial identity, in finite and in infinitesimal form, with explicit contact terms. The index is a multiple of four when the period is a multiple of 2B and the plaquettes are close to one, uniformly in the volume.",
-   "gates": [
-    "A02",
-    "A08",
-    "A09",
-    "B04"
-   ],
-   "lean": {
-    "module": "Paper.Step04",
-    "theorems": [
-     "Paper.step04"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "object",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
-     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    },
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    }
-   ]
-  },
-  {
-   "id": "05",
-   "part": "Regulator",
-   "title": "Finite reflection positivity",
-   "statement": "For a fixed period, a fixed coupling at the reference length and a finite family of gauge-invariant observables at positive time, the reflected form of the massless lattice theory is nonnegative up to an error that vanishes with the lattice spacing.",
-   "gates": [
-    "B02",
-    "B03",
-    "B09"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "06",
-   "part": "Regulator",
-   "title": "Block transformation",
-   "statement": "Integrating out one scale defines a functional of the same form on the coarser lattice, and these maps compose exactly, sources included.",
-   "gates": [
-    "C05",
-    "C06"
-   ],
-   "lean": {
-    "module": "Paper.Step06",
-    "theorems": [
-     "Paper.step06"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
-    },
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    },
-    {
-     "family": "Gemini",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
-    }
-   ]
-  },
-  {
-   "id": "07",
-   "part": "Flow",
-   "title": "Fluctuation integral",
-   "statement": "The Gaussian integral of one scale has a uniform gap, a determinant controlled in a local norm, and propagators with uniform exponential decay.",
-   "gates": [
-    "C01",
-    "C02",
-    "C03"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "08",
-   "part": "Flow",
-   "title": "Small fields",
-   "statement": "On small gauge fields the interaction after one step is a local functional whose norm contracts once the marginal and relevant terms are removed.",
-   "gates": [
-    "C04",
-    "C07",
-    "C10",
-    "C11",
-    "C13"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "09",
-   "part": "Flow",
-   "title": "Large fields",
-   "statement": "The contribution of large gauge fields is smaller than every power of the coupling, per block, in the same norm.",
-   "gates": [
-    "C12"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "10",
-   "part": "Flow",
-   "title": "One complete step",
-   "statement": "One blocking step maps the class of admissible interactions into itself with explicit constants.",
-   "gates": [
-    "C14",
-    "C15"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "11",
-   "part": "Flow",
-   "title": "The gluino mass stays zero",
-   "statement": "The rotation of the gluino by i is an exact symmetry at every gauge field, because the lattice index is a multiple of four. At every scale the weight of the averaged gluino contains only products of fields with chirality divisible by four, and so does its logarithm wherever the constant term is nonzero. This excludes a gluino mass term. The averaged bilinears are odd under the rotation, so the lattice bilinears minus 6 have expectation value zero.",
-   "gates": [
-    "B08",
-    "C08"
-   ],
-   "lean": {
-    "module": "Paper.Step11",
-    "theorems": [
-     "Paper.step11"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "object",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
-    },
-    {
-     "family": "GPT",
-     "verdict": "object",
-     "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    }
-   ]
-  },
-  {
-   "id": "12",
-   "part": "Flow",
-   "title": "Coupling flow",
-   "statement": "One step of ratio L towards longer distances lowers the inverse squared coupling by 6 log L /(8 pi^2), plus a term of order g^2 and a summable error. The gauge field gives 22/3 and the gluino gives -4/3.",
-   "gates": [
-    "C09",
-    "C16"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "13",
-   "part": "Flow",
-   "title": "All scales",
-   "statement": "For every small coupling prescribed at a fixed length, the step can be iterated from any cutoff down to that length with bounds that do not depend on the cutoff.",
-   "gates": [
-    "C17",
-    "C18"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "14",
-   "part": "Continuum",
-   "title": "Cutoff limit",
-   "statement": "At fixed volume, a subsequence of cutoffs gives convergent correlations for all gauge-invariant local fields of the hierarchy.",
-   "gates": [
-    "D01.1",
-    "D01.2",
-    "D02",
-    "D04.1",
-    "D04.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "15",
-   "part": "Continuum",
-   "title": "Infinite volume",
-   "statement": "A further subsequence of volumes gives correlations on four-dimensional Euclidean space.",
-   "gates": [
-    "D10.1",
-    "D10.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "16",
-   "part": "Continuum",
-   "title": "Regularity",
-   "statement": "The limiting correlations are tempered distributions, with a prescribed extension to coincident points.",
-   "gates": [
-    "D03.1",
-    "D03.2.1",
-    "D03.2.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "17",
-   "part": "Continuum",
-   "title": "Euclidean invariance",
-   "statement": "The limiting correlations are covariant under all rotations and translations.",
-   "gates": [
-    "D06.1",
-    "D06.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "18",
-   "part": "Continuum",
-   "title": "Reflection positivity",
-   "statement": "The limiting correlations are reflection positive.",
-   "gates": [
-    "D07.1",
-    "D07.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "19",
-   "part": "Continuum",
-   "title": "Reconstruction",
-   "statement": "The correlations define a Hilbert space with a unitary representation of the Poincare group, positive energy, and a cyclic invariant vacuum.",
-   "gates": [
-    "D08"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "20",
-   "part": "Continuum",
-   "title": "Local fields",
-   "statement": "The gauge-invariant fields act on a common dense invariant domain and commute, in the graded sense, at spacelike separation.",
-   "gates": [
-    "D09"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "21",
-   "part": "Continuum",
-   "title": "Vacuum sector",
-   "statement": "The vacuum functional is an integral of functionals with a unique vacuum, and almost every one of them carries the same local fields.",
-   "gates": [
-    "D12"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "22",
-   "part": "Continuum",
-   "title": "Interaction",
-   "statement": "In almost every sector the connected two-point function of the two chiral gluino bilinears is not zero, and no power of the scale describes it at short distance. Some four-point function of the products of field strength and gluino is not the antisymmetrized sum of products of two-point functions.",
-   "gates": [
-    "D05",
-    "D11"
-   ],
-   "lean": null,
-   "reviews": [],
-   "written": "open"
-  },
-  {
-   "id": "23",
-   "part": "Continuum",
-   "title": "Stress tensor",
-   "statement": "A symmetric conserved stress tensor exists whose integrated energy and momentum generate the translations of the reconstruction.",
-   "gates": [
-    "E14.1",
-    "E14.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "24",
-   "part": "Supersymmetry",
-   "title": "Lattice identity",
-   "statement": "At finite cutoff the supersymmetry variation gives an exact identity with an explicit breaking term.",
-   "gates": [
-    "E02",
-    "E06"
-   ],
-   "lean": {
-    "module": "Paper.Step24",
-    "theorems": [
-     "Paper.step24"
-    ]
-   },
-   "reviews": [
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
-    },
-    {
-     "family": "GPT",
-     "verdict": "accept",
-     "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
-    },
-    {
-     "family": "Gemini",
-     "verdict": "accept",
-     "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
-    }
-   ]
-  },
-  {
-   "id": "25",
-   "part": "Supersymmetry",
-   "title": "The breaking vanishes",
-   "statement": "After finite renormalization of the current, the breaking term vanishes in the continuum limit inside every correlation at separated points.",
-   "gates": [
-    "E05",
-    "E07.1",
-    "E07.2",
-    "E08.1",
-    "E08.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "26",
-   "part": "Supersymmetry",
-   "title": "Supercurrent",
-   "statement": "A conserved current of spin 3/2 exists. It is the classical supercurrent plus an anomalous term, and the stress tensor fixes its normalization.",
-   "gates": [
-    "E01",
-    "E09",
-    "E11"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "27",
-   "part": "Supersymmetry",
-   "title": "Contact terms",
-   "statement": "The products of currents with fields and with each other extend to coincident points so that all supersymmetry identities hold together.",
-   "gates": [
-    "E03",
-    "E04",
-    "E10.1",
-    "E10.2",
-    "E12.1",
-    "E12.2",
-    "E13.1",
-    "E13.2",
-    "E15.1",
-    "E15.2",
-    "E16.1",
-    "E16.2"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "28",
-   "part": "Supersymmetry",
-   "title": "Supercharges",
-   "statement": "The matrix elements of the integrated currents converge to operators on the common domain, and the charges of opposite chirality are adjoint to each other.",
-   "gates": [
-    "F01",
-    "F02",
-    "F03",
-    "F04",
-    "F05"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "29",
-   "part": "Supersymmetry",
-   "title": "Action on fields",
-   "statement": "The charges transform the local fields by the N = 1 transformation laws and transform as spinors under the Poincare group.",
-   "gates": [
-    "F06",
-    "F07"
-   ],
-   "lean": null,
-   "reviews": []
-  },
-  {
-   "id": "30",
-   "part": "Supersymmetry",
-   "title": "Algebra and vacuum",
-   "statement": "On the common domain {Q_a, Q_b^*} = 2 sigma^mu_ab P_mu and {Q_a, Q_b} = 0, and the charges annihilate the vacuum.",
-   "gates": [
-    "F08",
-    "F09",
-    "F10"
-   ],
-   "lean": null,
-   "reviews": []
-  }
- ]
 }

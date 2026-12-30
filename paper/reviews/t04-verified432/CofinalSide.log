@@ -1,0 +1,3 @@
+'PaperContactDonor.cofinal_divisible' depends on axioms: [propext, Quot.sound]
+'PaperContactDonor.fixed_block_witness' depends on axioms: [propext, Quot.sound]
+'PaperContactDonor.le_ternary_power' depends on axioms: [propext, Quot.sound]

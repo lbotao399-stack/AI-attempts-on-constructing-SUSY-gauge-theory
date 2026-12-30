@@ -1,0 +1,5 @@
+# Research inventory reconciliation for author merge
+
+The author draft at 49243ccc classifies 529 top-level research directories. The current main index (blob abea806b511e3c788cfd54c000e0f8c201ca0ff5) contains 756 distinct top-level n1/research directories (nested bundle rows collapsed). 227 are absent from that draft classification. Eight new directories contain direct evidence paths in the presently frozen H1/U1 assessment. The accompanying inventory lists every new top-level directory, the exact indexed file count/title and those directly referenced diagnostic gates.
+
+This is a handoff, not a scoring file: use the exact canonical ledger and actual paper dependency graph to classify used/superseded/independent before rebasing the draft. Absence of a direct diagnostic evidence path does not imply uselessness or independence; it may be a transitive proof supplier or separate research. The existing scorer and classification are not changed. This prevents a future merge from hiding new work or granting points for merely labeling a directory.

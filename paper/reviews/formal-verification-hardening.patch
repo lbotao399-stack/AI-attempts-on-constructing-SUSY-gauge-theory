@@ -1,0 +1,619 @@
+--- a/formal/README.md
++++ b/formal/README.md
+@@ -38,13 +38,22 @@
+ | `check.sh` | compiles chosen modules of that project and prints the errors |
+ 
+ The upstream repository has no licence, so its text is not copied here. To read
+-the changes, assemble the project and compare:
++the changes, assemble the pinned tracked tree and compare (Python 3.12+):
+ 
+ ```sh
+ sh formal/setup.sh /tmp/work
+ diff -r /tmp/work/upstream /tmp/work/project
+ sh formal/check.sh /tmp/work YM.CF.Index.Mod4
+ ```
++
++The compilation helpers return a nonzero exit status on a failed build, including
++a timeout. A failed single-module compile cannot be mistaken for a stale object.
++Receipt generation checks the exact exported source tree, Lean and Mathlib pins,
++including the Lean source commit pinned by upstream tools/verify, and the axioms of
++the named step theorems. If a target theorem is named it also
++checks that it proves `Paper.SuperYangMills` itself, without extra arguments.
++These partial-step checks do not certify an end-to-end proof or a second kernel;
++the three verification flags remain false until the full target is genuinely verified.
+ 
+ ## What changes
+ 
+--- a/formal/check.sh
++++ b/formal/check.sh
+@@ -1,10 +1,21 @@
+ #!/bin/sh
+ # Compile modules of a tree made by setup.sh and print only the errors.
+-#   sh formal/check.sh DIRECTORY MODULE...
++#   sh formal/check.sh DIRECTORY [MODULE...]
++set -eu
++[ "$#" -ge 1 ] || { echo "usage: $0 DIRECTORY [MODULE...]" >&2; exit 2; }
+ root=$(cd "$1" && pwd); shift
+ export ELAN_HOME="$root/elan" PATH="$root/elan/bin:$PATH" LEAN_NUM_THREADS="${THREADS:-64}"
+-cd "$root/project" && lake build "$@" 2>&1 | awk '
++log=$(mktemp)
++trap 'rm -f "$log"' 0
++status=0
++(cd "$root/project" && lake build "$@") >"$log" 2>&1 || status=$?
++awk '
+   /^(error|info: .*axioms)/ {n=12}
+   /^(✔|⚠|ℹ|warning)/ {n=0}
+   n>0 {print substr($0,1,280); n--}
+-  /Build completed/ {print}'
++  /Build completed/ {print}' "$log"
++if [ "$status" -ne 0 ]; then
++  printf 'lake build failed (exit %s)\n' "$status" >&2
++  tail -n 30 "$log" >&2
++fi
++exit "$status"
+--- a/formal/one.sh
++++ b/formal/one.sh
+@@ -1,11 +1,36 @@
+ #!/bin/sh
+ # Compile one module whose imports are already compiled; faster than check.sh while editing.
+ #   sh formal/one.sh DIRECTORY MODULE
++set -eu
++[ "$#" -eq 2 ] || { echo "usage: $0 DIRECTORY MODULE" >&2; exit 2; }
++case "$2" in
++  ""|.*|*..*|*.|*/*|*\\*) echo "invalid module name: $2" >&2; exit 2 ;;
++esac
+ root=$(cd "$1" && pwd); f=$(echo "$2" | tr . /)
+ export ELAN_HOME="$root/elan" PATH="$root/elan/bin:$PATH"
+-cd "$root/project" && mkdir -p ".lake/build/lib/lean/$(dirname "$f")"
+-LEAN_PATH=$(lake env printenv LEAN_PATH) timeout "${T:-110}" lean -o ".lake/build/lib/lean/$f.olean" "$f.lean" 2>&1 | awk '
++cd "$root/project"
++dest=".lake/build/lib/lean/$f.olean"
++mkdir -p "$(dirname "$dest")"
++# Build artefacts are disposable. Never leave a stale object as apparent
++# evidence that the current source compiled.
++rm -f "$dest" "$dest".*
++lean_path=$(lake env printenv LEAN_PATH)
++log=$(mktemp)
++success=false
++# Lean versions may write companion files next to the main object; compile
++# at the normal module path and remove the whole object family on failure.
++trap 'rm -f "$log"; if [ "$success" = false ]; then rm -f "$dest" "$dest".*; fi' 0
++status=0
++LEAN_PATH="$lean_path" timeout "${T:-110}" lean -o "$dest" "$f.lean" >"$log" 2>&1 || status=$?
++awk '
+   /error|axioms|sorry/ {n=26}
+   /warning/ && !/sorry/ {n=0}
+-  n>0 {print substr($0,1,420); n--}' | head -"${H:-90}"
+-ls ".lake/build/lib/lean/$f.olean"
++  n>0 {print substr($0,1,420); n--}' "$log" | head -"${H:-90}"
++if [ "$status" -ne 0 ]; then
++  printf 'lean failed (exit %s)\n' "$status" >&2
++  tail -n 30 "$log" >&2
++  exit "$status"
++fi
++[ -s "$dest" ] || { echo "lean produced no object" >&2; exit 1; }
++success=true
++ls "$dest"
+--- a/formal/port.py
++++ b/formal/port.py
+@@ -3,6 +3,7 @@
+ 
+   port.py assemble UPSTREAM NEW_DIRECTORY   build the project tree
+   port.py save     UPSTREAM PROJECT         record the changes of a project tree
++  port.py check-upstream UPSTREAM           verify the pinned clean upstream checkout
+ 
+ Upstream has no licence for redistribution, so its text is not copied:
+   overlay/F       a file that is mostly new; `--@upstream A B` stands for lines A..B of upstream F
+@@ -13,7 +14,7 @@
+ file of the same name in the directory given there.
+ To review the changes, assemble the tree and diff it against upstream.
+ """
+-import difflib, hashlib, json, re, shutil, subprocess, sys
++import difflib, hashlib, json, re, shutil, subprocess, sys, tarfile, tempfile
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+@@ -61,26 +62,55 @@
+     return out
+ 
+ 
+-def assemble(upstream, target):
+-    check_upstream(upstream)
+-    shutil.copytree(upstream, target, ignore=shutil.ignore_patterns(".git", ".lake"))
++def populate(upstream, target):
++    # Do not copy the mutable checkout: untracked and ignored files may be
++    # present even when the tracked tree is clean. Export the pinned commit.
++    target.mkdir()
++    with subprocess.Popen(["git", "-C", str(upstream), "archive", "--format=tar", PIN["commit"]],
++                          stdout=subprocess.PIPE) as archive:
++        try:
++            with tarfile.open(fileobj=archive.stdout, mode="r|") as tree:
++                tree.extractall(target, filter="data")
++            archive.stdout.read()
++        except BaseException:
++            archive.kill()
++            archive.wait()
++            raise
++        if archive.wait():
++            sys.exit("git archive failed")
++
++    # Resolve every upstream splice before mutating the exported snapshot.
++    # Adapted files may refer to a path changed by an earlier overlay.
++    unused_names = unused()
++    overlays = sorted(OVERLAY.rglob("*.lean"))
++    edits = sorted(EDITS.rglob("*.json"))
++    bases = {Path(n) for n in unused_names}
++    bases |= {source(f.relative_to(OVERLAY)) for f in overlays}
++    bases |= {source(f.relative_to(EDITS).with_suffix("")) for f in edits}
++    original = {n: (target / n).read_text() for n in bases if (target / n).is_file()}
++
+     for name in PIN["removed"]:
+         (target / name).unlink()
+-    for name in unused():
+-        (target / name).write_text(imports_only((upstream / name).read_text()))
+-    for f in sorted(OVERLAY.rglob("*.lean")):
++    for name in unused_names:
++        (target / name).write_text(imports_only(original[Path(name)]))
++    for f in overlays:
+         name = f.relative_to(OVERLAY)
+-        base = upstream / source(name)
+-        old = base.read_text().splitlines(keepends=True) if base.exists() else []
++        old = original.get(source(name), "").splitlines(keepends=True)
+         out = []
+         for line in f.read_text().splitlines(keepends=True):
+             m = re.fullmatch(r"--@upstream (\d+) (\d+)\n", line)
+-            out += old[int(m[1]) - 1:int(m[2])] if m else [line]
++            if m:
++                a, b = map(int, m.groups())
++                if not 1 <= a <= b <= len(old):
++                    sys.exit(f"{name}: invalid upstream splice {a}..{b}")
++                out += old[a - 1:b]
++            else:
++                out.append(line)
+         (target / name).parent.mkdir(parents=True, exist_ok=True)
+         (target / name).write_text("".join(out))
+-    for f in sorted(EDITS.rglob("*.json")):
++    for f in edits:
+         name, rec = f.relative_to(EDITS).with_suffix(""), json.loads(f.read_text())
+-        old = (upstream / source(name)).read_text()
++        old = original[source(name)]
+         if digest(old) != rec["upstream"]:
+             sys.exit(f"{name}: unexpected upstream text")
+         at, new, pos = starts(old), [], 0
+@@ -92,6 +122,18 @@
+             sys.exit(f"{name}: edits do not give the recorded text")
+         (target / name).parent.mkdir(parents=True, exist_ok=True)
+         (target / name).write_text(new)
++
++
++def assemble(upstream, target):
++    check_upstream(upstream)
++    if target.exists() or target.is_symlink():
++        sys.exit(f"target already exists: {target}")
++    target.parent.mkdir(parents=True, exist_ok=True)
++    # A failed assembly must not leave a reusable half-assembled project.
++    with tempfile.TemporaryDirectory(prefix=".assemble-", dir=target.parent) as tmp:
++        stage = Path(tmp) / "tree"
++        populate(upstream, stage)
++        stage.rename(target)
+ 
+ 
+ def token_edits(old, new):
+@@ -151,6 +193,9 @@
+ 
+ 
+ if __name__ == "__main__":
++    if len(sys.argv) == 3 and sys.argv[1] == "check-upstream":
++        check_upstream(Path(sys.argv[2]).resolve())
++        sys.exit(0)
+     if len(sys.argv) != 4 or sys.argv[1] not in ("assemble", "save"):
+         sys.exit(__doc__)
+     {"assemble": assemble, "save": save}[sys.argv[1]](Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve())
+--- a/formal/receipt.py
++++ b/formal/receipt.py
+@@ -7,30 +7,70 @@
+ compiled and its axioms are read from Lean. The build, audit and second-kernel fields stay false
+ until the target theorem itself is proved, so partial results earn no verification points.
+ """
+-import filecmp, json, os, re, subprocess, sys, tempfile
++import filecmp, hashlib, json, os, re, subprocess, sys, tempfile
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+ sys.path[:0] = [str(HERE), str(HERE.parent / "paper")]
+ import port, score
+ 
+-LEAN = ("*.lean", "lakefile.toml", "lake-manifest.json", "lean-toolchain")
++GENERATED = {".lake", ".git"}
+ 
+ 
+ def sources(root):
+-    out = subprocess.run(["find", str(root), "-name", ".lake", "-prune", "-o", "-type", "f", "-print"],
+-                         check=True, capture_output=True, text=True).stdout.split("\n")
+-    return {str(Path(p).relative_to(root)) for p in out if p and any(Path(p).match(g) for g in LEAN)}
++    """Every immutable project file, including non-Lean build inputs and symlinks."""
++    result = {}
++    for base, dirs, files in os.walk(root, followlinks=False):
++        base = Path(base)
++        dirs[:] = [d for d in dirs if d not in GENERATED]
++        for d in list(dirs):
++            p = base / d
++            if p.is_symlink():
++                result[str(p.relative_to(root))] = ("link", os.readlink(p))
++                dirs.remove(d)
++        for f in files:
++            if f in GENERATED:
++                continue
++            p = base / f
++            if p.is_symlink():
++                result[str(p.relative_to(root))] = ("link", os.readlink(p))
++            elif p.is_file():
++                result[str(p.relative_to(root))] = ("file", p.stat().st_mode & 0o111)
++            else:
++                result[str(p.relative_to(root))] = ("special",)
++    return result
+ 
+ 
+ def same_tree(root):
+-    """Differences between the project tree and the tree assembled from this repository."""
++    """Differences between the project tree and the tree assembled from the pinned commit."""
+     with tempfile.TemporaryDirectory(dir=root) as tmp:
+         fresh = Path(tmp) / "tree"
+         port.assemble(root / "upstream", fresh)
+-        a, b = sources(fresh), sources(root / "project")
+-        return sorted(a ^ b) + [n for n in sorted(a & b)
+-                                if not filecmp.cmp(fresh / n, root / "project" / n, shallow=False)]
++        project = root / "project"
++        a, b = sources(fresh), sources(project)
++        return sorted(set(a) ^ set(b)) + [
++            n for n in sorted(set(a) & set(b))
++            if a[n] != b[n] or (a[n][0] == "file" and
++                                not filecmp.cmp(fresh / n, project / n, shallow=False))]
++
++
++def check_pins(project, env):
++    """Verify the requested Lean and Mathlib pins, not just a cached build."""
++    if (project / "lean-toolchain").read_text().strip() != port.PIN["lean"]:
++        sys.exit("unexpected Lean toolchain")
++    manifest = json.loads((project / "lake-manifest.json").read_text())
++    mathlib = [p["rev"] for p in manifest["packages"] if p["name"] == "mathlib"]
++    if mathlib != [port.PIN["mathlib"]]:
++        sys.exit("unexpected Mathlib revision")
++    out = subprocess.run(["lake", "env", "lean", "--version"], cwd=project, env=env,
++                         check=True, capture_output=True, text=True)
++    wanted = port.PIN["lean"].rsplit(":", 1)[-1].removeprefix("v")
++    if not re.search(r"\bversion " + re.escape(wanted) + r"(?:,|\s|$)", out.stdout):
++        sys.exit("unexpected Lean binary: " + out.stdout.strip())
++    githash = subprocess.run(["lake", "env", "lean", "--githash"], cwd=project, env=env,
++                             check=True, capture_output=True, text=True).stdout.strip()
++    if githash != port.PIN["lean_githash"]:
++        sys.exit("unexpected Lean source commit")
+ 
+ 
+ def statement(root, env):
+@@ -56,33 +96,72 @@
+             "tests": sum(set(re.split(r",\s*", ax)) <= score.AXIOMS | {""} for ax in tests.values())}
+ 
+ 
++def audit_plan(modules, named, target):
++    audited = list(named)
++    target_check = ""
++    if target["theorem"]:
++        # Audit the actual closed target proof, including any implicit arguments
++        # synthesized while elaborating the wrapper.
++        target_check = ("namespace RefereeReceipt\n"
++                        f"theorem target_check : {target['definition']} := {target['theorem']}\n"
++                        "end RefereeReceipt\n")
++        audited.append("RefereeReceipt.target_check")
++    source = ("".join(f"import {m}\n" for m in modules) + target_check +
++              "".join(f"#print axioms {t}\n" for t in audited))
++    return source, audited
++
++
+ def main():
+     root = Path(sys.argv[1]).resolve()
+     project = root / "project"
++    source_digest = score.formal_digest()
++    claims_path = HERE.parent / "paper/claims.json"
++    dictionary_path = HERE.parent / "paper/dictionary.md"
++    claims_digest = hashlib.sha256(claims_path.read_bytes()).hexdigest()
++    dictionary_digest = hashlib.sha256(dictionary_path.read_bytes()).hexdigest()
+     differ = same_tree(root)
+     if differ:
+         sys.exit("project tree differs from the repository: " + ", ".join(differ[:5]))
+     env = dict(os.environ, ELAN_HOME=str(root / "elan"), LEAN_NUM_THREADS=os.environ.get("THREADS", "64"),
+                PATH=f"{root / 'elan/bin'}:{os.environ['PATH']}")
+-    claims = json.loads((HERE.parent / "paper/claims.json").read_text())
++    check_pins(project, env)
++    claims = json.loads(claims_path.read_text())
+     named = {t: s["lean"]["module"] for s in claims["steps"] if s["lean"] for t in s["lean"]["theorems"]}
+     target = claims["target"]
++    if target["theorem"]:
++        if target["theorem"] in named:
++            sys.exit("target theorem must be audited separately from step receipts")
++        named[target["theorem"]] = target["module"]
+     modules = sorted(set(named.values()) | {target["module"], target["tests"]})
+     built = subprocess.run(["lake", "build", *modules], cwd=project, env=env, capture_output=True, text=True)
+     if built.returncode:
+-        sys.exit(built.stdout[-3000:])
++        sys.exit((built.stdout + built.stderr)[-3000:])
+     audit = root / "Audit.lean"
+-    audit.write_text("".join(f"import {m}\n" for m in modules) + "".join(f"#print axioms {t}\n" for t in named))
++    audit_source, audited = audit_plan(modules, named, target)
++    audit.write_text(audit_source)
+     out = subprocess.run(["lake", "env", "lean", str(audit)], cwd=project, env=env, capture_output=True, text=True)
+     text = re.sub(r"\s+", " ", out.stdout)
+     found = {t: re.split(r",\s*", ax) for t, ax in re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", text)}
+     found |= {t: [] for t in re.findall(r"'([^']+)' does not depend on any axioms", text)}
+-    if out.returncode or set(found) != set(named):
++    if out.returncode or set(found) != set(audited):
+         sys.exit("audit failed: " + out.stdout[-2000:])
+     bad = {t: ax for t, ax in found.items() if not set(ax) <= score.AXIOMS}
+     if bad:
+         sys.exit(f"unexpected axioms: {bad}")
+-    receipt = {"source": score.formal_digest(), "theorems": found, "statement": statement(root, env),
++    target_check_axioms = found.pop("RefereeReceipt.target_check", None)
++    st = statement(root, env)
++    # A build is not allowed to rewrite any verified source or its manifest.
++    differ = same_tree(root)
++    if differ:
++        sys.exit("project tree changed during verification: " + ", ".join(differ[:5]))
++    check_pins(project, env)
++    if (score.formal_digest() != source_digest or
++        hashlib.sha256(claims_path.read_bytes()).hexdigest() != claims_digest or
++        hashlib.sha256(dictionary_path.read_bytes()).hexdigest() != dictionary_digest):
++        sys.exit("formal sources or statement metadata changed during verification")
++    receipt = {"source": source_digest, "claims_sha256": claims_digest,
++               "dictionary_sha256": dictionary_digest, "theorems": found, "statement": st,
++               "target_check_axioms": target_check_axioms,
+                "clean_build": False, "axiom_audit": False, "second_kernel": False}
+     (HERE / "receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
+     print(json.dumps({k: receipt[k] for k in ("theorems", "statement")}, indent=1))
+--- a/formal/setup.sh
++++ b/formal/setup.sh
+@@ -2,8 +2,9 @@
+ # Build the Lean project tree from pinned sources.
+ #   sh formal/setup.sh DIRECTORY
+ # DIRECTORY gets: elan/ (Lean toolchain), upstream/ (pinned proof), project/ (upstream plus our changes).
+-# Mathlib comes from its public binary cache. Needs git, curl, python3 and about 15 GB.
+-set -e
++# Mathlib comes from its public binary cache. Needs git, curl, Python 3.12+ and about 15 GB.
++set -eu
++[ "$#" -eq 1 ] || { echo "usage: $0 DIRECTORY" >&2; exit 2; }
+ here=$(cd "$(dirname "$0")" && pwd)
+ mkdir -p "$1"; root=$(cd "$1" && pwd)
+ pin() { python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])' "$here/upstream.json" "$1"; }
+@@ -16,11 +17,16 @@
+   git clone -q "$(pin repository)" "$root/upstream"
+   git -C "$root/upstream" -c advice.detachedHead=false checkout -q "$(pin commit)"
+ fi
++python3 -I "$here/port.py" check-upstream "$root/upstream"
+ if [ ! -d "$root/project" ]; then
+   python3 -I "$here/port.py" assemble "$root/upstream" "$root/project"
+-  # `port.py save` finds the changes with git
++fi
++# `port.py save` finds changes with git. Do not overwrite a user working tree.
++if [ ! -e "$root/project/.git" ]; then
+   cp -r "$root/upstream/.git" "$root/project/.git"
+ fi
+ cd "$root/project"
++[ "$(cat lean-toolchain)" = "$(pin lean)" ]
++[ "$(lean --githash)" = "$(pin lean_githash)" ]
+ [ "$(python3 -I -c 'import json; print([p["rev"] for p in json.load(open("lake-manifest.json"))["packages"] if p["name"]=="mathlib"][0])')" = "$(pin mathlib)" ]
+ lake exe cache get
+--- /dev/null
++++ b/formal/test_tools.py
+@@ -0,0 +1,203 @@
++#!/usr/bin/env python3
++"""Run isolated verification-tool regressions; fake tools test control flow, not Lean theorems."""
++import json
++import os
++import subprocess
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++from unittest.mock import patch
++
++HERE = Path(__file__).resolve().parent
++sys.path.insert(0, str(HERE))
++import port
++import receipt
++
++
++def run(*args, **kwargs):
++    return subprocess.run(args, capture_output=True, text=True, **kwargs)
++
++
++class PinnedSourceTests(unittest.TestCase):
++    def setUp(self):
++        self.tmp = tempfile.TemporaryDirectory()
++        self.addCleanup(self.tmp.cleanup)
++        self.root = Path(self.tmp.name)
++        self.upstream = self.root / "upstream"
++        self.upstream.mkdir()
++        (self.upstream / "Module.lean").write_text("def fixture : Nat := 1\n")
++        (self.upstream / "build-input.txt").write_text("immutable\n")
++        (self.upstream / ".gitignore").write_text("Ignored.lean\n")
++        (self.upstream / "lean-toolchain").write_text("leanprover/lean4:v4.32.0\n")
++        (self.upstream / "lake-manifest.json").write_text(json.dumps(
++            {"packages": [{"name": "mathlib", "rev": "fixture-revision"}]}))
++        subprocess.run(["git", "init", "-q", self.upstream], check=True)
++        subprocess.run(["git", "-C", self.upstream, "add", "."], check=True)
++        subprocess.run(["git", "-C", self.upstream, "-c", "user.name=Fixture",
++                        "-c", "user.email=fixture@example.invalid", "commit", "-qm", "fixture"], check=True)
++        head = run("git", "-C", self.upstream, "rev-parse", "HEAD", check=True).stdout.strip()
++        pin = {"commit": head, "lean": "leanprover/lean4:v4.32.0",
++               "mathlib": "fixture-revision", "removed": [], "adapted": {}}
++        unused = self.root / "unused.txt"
++        unused.write_text("")
++        for name, value in [("PIN", pin), ("OVERLAY", self.root / "overlay"),
++                            ("EDITS", self.root / "edits"), ("UNUSED", unused)]:
++            p = patch.object(port, name, value)
++            p.start()
++            self.addCleanup(p.stop)
++
++    def test_archive_excludes_mutable_checkout_extras(self):
++        (self.upstream / "Untracked.lean").write_text("axiom untracked : False\n")
++        (self.upstream / "Ignored.lean").write_text("axiom ignored : False\n")
++        project = self.root / "project"
++        port.assemble(self.upstream, project)
++        self.assertFalse((project / "Untracked.lean").exists())
++        self.assertFalse((project / "Ignored.lean").exists())
++        self.assertEqual((project / "Module.lean").read_text(), "def fixture : Nat := 1\n")
++        self.assertEqual(receipt.same_tree(self.root), [])
++
++    def test_splices_use_pinned_snapshot_not_untracked_base(self):
++        port.OVERLAY.mkdir()
++        (port.OVERLAY / "Module.lean").write_text("--@upstream 1 1\ndef extra := fixture\n")
++        project = self.root / "project"
++        port.assemble(self.upstream, project)
++        self.assertEqual((project / "Module.lean").read_text(),
++                         "def fixture : Nat := 1\ndef extra := fixture\n")
++        (self.upstream / "Untracked.lean").write_text("axiom untracked : False\n")
++        (port.OVERLAY / "Untracked.lean").write_text("--@upstream 1 1\n")
++        second = self.root / "second"
++        with self.assertRaises(SystemExit):
++            port.assemble(self.upstream, second)
++        self.assertFalse(second.exists())
++
++    def test_dirty_tracked_checkout_is_rejected(self):
++        (self.upstream / "Module.lean").write_text("axiom changed : False\n")
++        project = self.root / "project"
++        with self.assertRaises(SystemExit):
++            port.assemble(self.upstream, project)
++        self.assertFalse(project.exists())
++
++    def test_failed_overlay_leaves_no_project(self):
++        port.PIN["removed"] = ["missing.lean"]
++        project = self.root / "project"
++        with self.assertRaises(FileNotFoundError):
++            port.assemble(self.upstream, project)
++        self.assertFalse(project.exists())
++
++    def test_audit_compares_non_lean_inputs(self):
++        project = self.root / "project"
++        port.assemble(self.upstream, project)
++        (project / "build-input.txt").write_text("changed\n")
++        self.assertIn("build-input.txt", receipt.same_tree(self.root))
++        (project / "build-input.txt").write_text("immutable\n")
++        (project / "Extra.lean").write_text("axiom extra : False\n")
++        self.assertIn("Extra.lean", receipt.same_tree(self.root))
++        (project / "Extra.lean").unlink()
++        (project / ".lake").mkdir()
++        (project / ".lake" / "generated.olean").write_text("generated")
++        self.assertEqual(receipt.same_tree(self.root), [])
++
++
++class ToolExitTests(unittest.TestCase):
++    def setUp(self):
++        self.tmp = tempfile.TemporaryDirectory()
++        self.addCleanup(self.tmp.cleanup)
++        self.root = Path(self.tmp.name)
++        self.project = self.root / "project"
++        self.project.mkdir()
++        binpath = self.root / "elan/bin"
++        binpath.mkdir(parents=True)
++        self.env = dict(os.environ, FAKE_BUILD="0", FAKE_LEAN="success", FAKE_LEAN_VERSION="4.32.0", FAKE_LEAN_GITHASH="fixture-hash")
++        tools = {
++            "lake": """#!/bin/sh
++if [ "$1" = build ]; then
++  printf 'error: fixture output\\n'
++  exit "$FAKE_BUILD"
++fi
++if [ "$2" = printenv ]; then echo fixture-path; exit 0; fi
++if [ "$2" = lean ] && [ "$3" = --githash ]; then echo "$FAKE_LEAN_GITHASH"; exit 0; fi
++if [ "$2" = lean ]; then printf 'Lean (version %s, fixture)\\n' "$FAKE_LEAN_VERSION"; exit 0; fi
++exit 2
++""",
++            "lean": """#!/bin/sh
++[ "$1" = -o ] || exit 2
++case "$FAKE_LEAN" in
++  fail) exit 9 ;;
++  partial) printf partial > "$2"; printf partial > "$2.private"; exit 9 ;;
++  timeout) sleep 2; exit 0 ;;
++  empty) exit 0 ;;
++  success) printf new > "$2"; printf companion > "$2.private"; exit 0 ;;
++  *) exit 2 ;;
++esac
++"""
++        }
++        for name, script in tools.items():
++            p = binpath / name
++            p.write_text(script)
++            p.chmod(0o755)
++        self.env["PATH"] = f"{binpath}:{self.env['PATH']}"
++        self.dest = self.project / ".lake/build/lib/lean/Module.olean"
++        self.dest.parent.mkdir(parents=True)
++
++    def check(self, **changes):
++        return run("sh", HERE / "check.sh", self.root, "Module",
++                   env=dict(self.env, **changes))
++
++    def one(self, **changes):
++        return run("sh", HERE / "one.sh", self.root, "Module",
++                   env=dict(self.env, **changes))
++
++    def test_check_propagates_lake_failure(self):
++        self.assertEqual(self.check(FAKE_BUILD="17").returncode, 17)
++        self.assertEqual(self.check().returncode, 0)
++
++    def test_one_failure_removes_stale_and_partial_objects(self):
++        self.dest.write_text("stale")
++        self.dest.with_suffix(".olean.private").write_text("stale companion")
++        self.assertEqual(self.one(FAKE_LEAN="partial").returncode, 9)
++        self.assertFalse(self.dest.exists())
++        self.assertFalse(self.dest.with_suffix(".olean.private").exists())
++
++    def test_one_success_keeps_companion(self):
++        self.assertEqual(self.one().returncode, 0)
++        self.assertEqual(self.dest.read_text(), "new")
++        self.assertEqual(self.dest.with_suffix(".olean.private").read_text(), "companion")
++
++    def test_one_timeout_and_empty_success_are_failures(self):
++        self.dest.write_text("stale")
++        self.assertEqual(self.one(FAKE_LEAN="timeout", T=".01").returncode, 124)
++        self.assertFalse(self.dest.exists())
++        self.assertEqual(self.one(FAKE_LEAN="empty").returncode, 1)
++        self.assertFalse(self.dest.exists())
++
++    def test_audit_plan_checks_closed_target_when_named(self):
++        named = {"Paper.step": "Paper.Step", "Paper.solution": "Paper.Target"}
++        target = {"definition": "Paper.SuperYangMills", "theorem": "Paper.solution"}
++        source, audited = receipt.audit_plan(["Paper.Step", "Paper.Target"], named, target)
++        self.assertIn("theorem target_check : Paper.SuperYangMills := Paper.solution", source)
++        self.assertIn("#print axioms RefereeReceipt.target_check", source)
++        self.assertIn("RefereeReceipt.target_check", audited)
++        source, audited = receipt.audit_plan(["Paper.Step"], {"Paper.step": "Paper.Step"},
++                                              {"theorem": None})
++        self.assertNotIn("RefereeReceipt.target_check", source)
++        self.assertEqual(audited, ["Paper.step"])
++
++    def test_binary_and_manifest_pins(self):
++        pin = {"lean": "leanprover/lean4:v4.32.0", "mathlib": "fixture-revision", "lean_githash": "fixture-hash"}
++        (self.project / "lean-toolchain").write_text(pin["lean"] + "\n")
++        manifest = self.project / "lake-manifest.json"
++        manifest.write_text(json.dumps({"packages": [{"name": "mathlib", "rev": pin["mathlib"]}]}))
++        with patch.object(port, "PIN", pin):
++            receipt.check_pins(self.project, self.env)
++            with self.assertRaises(SystemExit):
++                receipt.check_pins(self.project, dict(self.env, FAKE_LEAN_VERSION="4.31.0"))
++            with self.assertRaises(SystemExit):
++                receipt.check_pins(self.project, dict(self.env, FAKE_LEAN_GITHASH="wrong"))
++            manifest.write_text(json.dumps({"packages": [{"name": "mathlib", "rev": "wrong"}]}))
++            with self.assertRaises(SystemExit):
++                receipt.check_pins(self.project, self.env)
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- a/formal/upstream.json
++++ b/formal/upstream.json
+@@ -9,5 +9,6 @@
+   ],
+   "adapted": {
+     "YM/CF/Index/Section/": "YM/CF/Cubes/"
+-  }
++  },
++  "lean_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35"
+ }

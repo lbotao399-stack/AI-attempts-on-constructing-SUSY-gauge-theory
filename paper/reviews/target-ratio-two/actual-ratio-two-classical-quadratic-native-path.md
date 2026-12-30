@@ -1,0 +1,24 @@
+# Actual ratio-two classical quadratic metric on all six curvature components
+
+Purpose: eliminate one exact mathematical obstruction to placing the altered target startup stationary energy into native PathData.row. No assertion about full nonlinear clipped base or fitted trajectory.
+
+On the actual ratio-two odd-root Haar tree chart, linearize at flat identity. Let F=d b be the coarse abelian plaquette curvature (color independent). Let E map any coarse two-form array F into actual fine replica curvature: E F equals F on fine plaquettes crossing in both plane directions, and zero otherwise. Four transverse positions per coarse cell for a given plane. Let D be the fine plaquette linear derivative in the free edge coordinates, with all coarse links held fixed, tree edges fixed. Full fine linear fluctuation is EF+Dz. The retained root-square coarse map A sums the four actual fine plaquettes in each two-hop root square; all such face lists disjoint. Exactly AE=I and AD=0, even on arbitrary input two-form F for first identity and arbitrary free z for second. Thus ||A||=2 (each row sums four unit entries, rows disjoint).
+
+By the actual rooted path-sort linear floor proven earlier, D*D≥c0I, finite range. The constrained minimum of half squared norm is
+  min_z (1/2)||EF+Dz||²=(1/2)<F,MF>,
+  M=E*(I−D(D*D)^−1D*) E .
+For every F, without Bianchi restriction, its minimizing fine remainder x satisfies Ax=F, so ||x||≥||F||/2. Therefore M≥(1/4)I. Also M≤E*E=4I. This gives a positive quadratic extension on the full native six-component plaquette-array Fourier space. M translation invariant and exponentially local by grouped polynomial inverse of D*D. All constants independent of period, with lifted kernels on cover (periodization at finite volume).
+
+## Exact affine normalization M(0)=I
+At constant F across all coarse cells, micro digits a_i∈{0,1}; for each pair μ<ν, at each of four transverse digits the four fine plane positions have replica curvature F_{μν} a_μ a_ν. Coarse-cell translation invariance and uniqueness of free-coordinate minimizer make z a micro-periodic potential. On each fixed transverse micro sheet, sum of its periodic two-dimensional curl D z over four positions vanishes. Hence each sheet has total fine curvature F_{μν}; Cauchy lower bound per sheet ||F_{μν}||²/4, four sheets total >=||F_{μν}||². Sum planes.
+
+This is attained simultaneously for every plane by an explicit periodic link potential variation. For an input only in μν plane with a=a_μ,b=a_ν, set
+  z_ν(a,b)=(a b /2)F_{μν},     z_μ(a,b)=−(b/4)F_{μν},
+all other link components zero. Then with micro forward difference Δa g=g(a+1 mod2,b)−g(a,b),
+  Δμ zν−Δν zμ = [−(a−1/2)b−(b−1/2)/2]F = (1/4−ab)F.
+There are no cross-plane contributions (independent transverse digits). Each actual root two-hop coarse sum of this z vanishes because transverse digits at roots are all zero: along μ, b=0, along ν, a=0. Other directions zero. Hence z obeys all coarse constraints. Root-fixed periodic additive tree gauge sets internal tree links zero without changing curls or coarse sums. The remaining free coordinates are exactly an admitted z. Superpose the plane-specific z for arbitrary constant F; all fine plaquettes now F_{μν}/4, attaining lower bound. Therefore M(0)=I as symmetric matrices on all six components.
+
+## Native PathData row
+Choose a fixed direct clipping coefficient c∈(0,1/4), e.g. c=1/8. The positive square root R=(M−cI)^(1/2) on full 2-form arrays has exponentially local real kernel: choose scalar C bounding spectrum of M−cI, use convergent binomial series in I−(M−cI)/C, grouped high block powers with exponential row summability, or exponentially weighted conjugation analytic functional calculus. This is a true full-matrix square root, not formal inversion of d and not only a Bianchi-restricted extension. R*R=M−cI. Its zero symbol obeys cI+R(0)*R(0)=I. Covariantize each real kernel row entry by native Slot path transporting the actual plaquette color to output base along a fixed path of length O(distance); the absolute exponential path budget finite after reducing rate. Color scalar at identity; gauge-equivariant via adjoint transports. The quadratic term of native ell square plus direct cost is precisely actual linear constrained stationary metric. This construction satisfies the mathematical metric_zero and row summability at flat vacuum (and on lifted affine symbol). Symmetric chart average gives same quadratic metric because actual minimized action invariant; can average full action over channels as native PathData.inChannels.
+
+Nonlinear order 3/4, exact loop normalization, clipping and hard stationary payback, and subsequent coupled gauge-fermion trajectory must still be proved. This is only the genuine native classical quadratic entry with positive metric on full two-form array.

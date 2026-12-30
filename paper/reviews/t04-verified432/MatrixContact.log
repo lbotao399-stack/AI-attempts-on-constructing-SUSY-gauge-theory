@@ -1,0 +1,3 @@
+'PaperContactDonor.entry_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.exp_entry_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.axial_rotation_entry_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'UV20Coordinates.coarseTriple_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20Coordinates.fixed_fiber_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20Coordinates.fiberForward_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20Coordinates.forward_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
