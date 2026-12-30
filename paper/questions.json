@@ -49,15 +49,15 @@
  },
  {
   "question": "By how much does 1/g^2 change per block step of ratio b, and how do gauge field and gluino contribute?",
-  "answer": "decreases by 6/(8 pi^2) log b (plus order g^2 and a summable error); 22/3 and -4/3"
+  "answer": "decreases by 6/(8 pi^2) log b per step on average, up to errors that grow more slowly than the number of steps; 22/3 and -4/3"
  },
  {
   "question": "What happens to the interaction norm in the small field step, and why?",
-  "answer": "contracts by a fixed factor after removing terms of dimension <=4; the others lose a power of the block ratio b"
+  "answer": "the contribution of the old interaction contracts by a fixed factor after removing terms of dimension <=4; higher terms lose a power of the block ratio b"
  },
  {
   "question": "Is the lattice functional exactly reflection positive?",
-  "answer": "no; up to an error epsilon(a) that tends to 0, because the overlap operator is not strictly local"
+  "answer": "exact positivity is not known, because the overlap operator couples all times; it holds up to an error epsilon(a) that tends to 0"
  },
  {
   "question": "Does the lattice regulator preserve supersymmetry? How does supersymmetry return?",
@@ -69,7 +69,7 @@
  },
  {
   "question": "What normalizes the supercurrent?",
-  "answer": "the stress tensor (its flux translates the fields with coefficient one)"
+  "answer": "the stress tensor (its flux translates the fields with a fixed coefficient)"
  },
  {
   "question": "Which steps have a Lean proof at present?",
@@ -77,6 +77,6 @@
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
-  "answer": "a proof in the project's notes written and reviewed by AI systems; no human expert"
+  "answer": "a proof in the project's notes, from Step 05 on for a slightly different lattice theory, written and reviewed by AI systems; no human expert"
  }
 ]

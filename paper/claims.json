@@ -153,15 +153,23 @@
   {
    "id": "05",
    "part": "Regulator",
-   "title": "Finite reflection positivity",
-   "statement": "For a fixed period, a fixed coupling at the reference length and a finite family of gauge-invariant observables at positive time, the reflected form of the massless lattice theory is nonnegative up to an error that vanishes with the lattice spacing.",
+   "title": "Approximate reflection positivity",
+   "statement": "For a fixed period, a fixed coupling at the reference length and a finite family of products of gauge-invariant fields at positive times and at a fixed distance from the reflection planes, the reflected form of the massless lattice theory is nonnegative up to an error that vanishes with the lattice spacing.",
    "gates": [
     "B02",
     "B03",
     "B09"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "06",
@@ -197,7 +205,8 @@
      "commit": "2603cc8b7",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
     }
-   ]
+   ],
+   "written": "notes"
   },
   {
    "id": "07",
@@ -210,13 +219,14 @@
     "C03"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "08",
    "part": "Flow",
    "title": "Small fields",
-   "statement": "On small gauge fields the interaction after one step is a local functional whose norm contracts once the marginal and relevant terms are removed.",
+   "statement": "On small gauge fields the interaction after one step is a sum of exponentially decaying local terms. The contribution of the old interaction contracts in the norm once the marginal and relevant terms are removed, and the new terms are bounded.",
    "gates": [
     "C04",
     "C07",
@@ -225,30 +235,33 @@
     "C13"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "09",
    "part": "Flow",
    "title": "Large fields",
-   "statement": "The contribution of large gauge fields is smaller than every power of the coupling, per block, in the same norm.",
+   "statement": "The regions of large gauge fields contribute less than every power of the coupling, per block, with sources.",
    "gates": [
     "C12"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "10",
    "part": "Flow",
    "title": "One complete step",
-   "statement": "One blocking step maps the class of admissible interactions into itself with explicit constants.",
+   "statement": "One blocking step maps the admissible couplings, interactions and large-field terms of one scale into those of the next.",
    "gates": [
     "C14",
     "C15"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "11",
@@ -270,27 +283,44 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "2603cc8b7",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
     },
     {
      "family": "GPT",
      "verdict": "object",
      "commit": "8a0524454",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
     }
-   ]
+   ],
+   "written": "notes"
   },
   {
    "id": "12",
    "part": "Flow",
    "title": "Coupling flow",
-   "statement": "One step of ratio L towards longer distances lowers the inverse squared coupling by 6 log L /(8 pi^2), plus a term of order g^2 and a summable error. The gauge field gives 22/3 and the gluino gives -4/3.",
+   "statement": "Over m steps of ratio b towards longer distances the inverse squared coupling decreases by m 6 log b /(8 pi^2), up to a bounded term and a sum of errors that grows more slowly than m. The gauge field gives 22/3 and the gluino gives -4/3.",
    "gates": [
     "C09",
     "C16"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "13",
@@ -302,13 +332,14 @@
     "C18"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "14",
    "part": "Continuum",
    "title": "Cutoff limit",
-   "statement": "At fixed volume, a subsequence of cutoffs gives convergent correlations for all gauge-invariant local fields of the hierarchy.",
+   "statement": "At fixed period, a subsequence of cutoffs gives convergent correlations for the renormalized local fields.",
    "gates": [
     "D01.1",
     "D01.2",
@@ -317,7 +348,8 @@
     "D04.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "15",
@@ -329,7 +361,15 @@
     "D10.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "16",
@@ -342,7 +382,8 @@
     "D03.2.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "17",
@@ -354,7 +395,15 @@
     "D06.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "18",
@@ -366,7 +415,8 @@
     "D07.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "19",
@@ -377,29 +427,46 @@
     "D08"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "20",
    "part": "Continuum",
    "title": "Local fields",
-   "statement": "The gauge-invariant fields act on a common dense invariant domain and commute, in the graded sense, at spacelike separation.",
+   "statement": "The gauge-invariant fields act on a common dense invariant domain and commute, in the graded sense, at spacelike separation. The Hilbert space is the closed subspace that the fields of the theorem generate from the vacuum.",
    "gates": [
     "D09"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "21",
    "part": "Continuum",
-   "title": "Vacuum sector",
-   "statement": "The vacuum functional is an integral of functionals with a unique vacuum, and almost every one of them carries the same local fields.",
+   "title": "Vacuum sectors",
+   "statement": "The limit is an average of functionals with a unique vacuum. Almost every one of them satisfies the field equations and conservation laws, and is covariant under rotations and supersymmetry.",
    "gates": [
     "D12"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "22",
@@ -424,7 +491,15 @@
     "E14.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "24",
@@ -460,7 +535,8 @@
      "commit": "2603cc8b7",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
     }
-   ]
+   ],
+   "written": "notes"
   },
   {
    "id": "25",
@@ -475,7 +551,8 @@
     "E08.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "26",
@@ -488,13 +565,14 @@
     "E11"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "27",
    "part": "Supersymmetry",
    "title": "Contact terms",
-   "statement": "The products of currents with fields and with each other extend to coincident points so that all supersymmetry identities hold together.",
+   "statement": "The flux of the supercurrent around a local field is a local field. The products of currents with fields and with each other extend to coincident points so that all supersymmetry identities hold together.",
    "gates": [
     "E03",
     "E04",
@@ -510,7 +588,15 @@
     "E16.2"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "28",
@@ -525,7 +611,15 @@
     "F05"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   },
   {
    "id": "29",
@@ -537,7 +631,8 @@
     "F07"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [],
+   "written": "notes"
   },
   {
    "id": "30",
@@ -550,7 +645,15 @@
     "F10"
    ],
    "lean": null,
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "bf41dc2f4",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    }
+   ],
+   "written": "notes"
   }
  ]
 }

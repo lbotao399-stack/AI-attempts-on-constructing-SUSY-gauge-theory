@@ -36,6 +36,7 @@ uses only Mathlib and the 60 definitions listed in the
 | `Statement.lean` | lists every definition that the target theorem uses |
 | `receipt.py` | compiles the finished steps and the target, and records the result |
 | `check.sh` | compiles chosen modules of that project and prints the errors |
+| `tools/` | a plugin that compiles the ported files about ten times faster |
 
 The upstream repository has no licence, so its text is not copied here. To read
 the changes, assemble the project and compare:
@@ -44,6 +45,20 @@ the changes, assemble the project and compare:
 sh formal/setup.sh /tmp/work
 diff -r /tmp/work/upstream /tmp/work/project
 sh formal/check.sh /tmp/work YM.CF.Index.Mod4
+```
+
+The ported files declare long lists of variables and many local notations. Lean
+elaborates the whole list again for each of them, which takes most of the time.
+`tools/FastVar.lean` is a compiler plugin that checks the list once before each
+declaration. The kernel checks the same theorems: for `YM.CF.Coal.Jet` all
+types and proofs agree with those of the plain compiler (33 seconds instead of
+310). It serves development only. The receipt uses the plain compiler.
+
+```sh
+cd formal/tools
+lean -c FastVar.c -o FastVar.olean FastVar.lean
+leanc -shared -fPIC -DLEAN_EXPORTING -O2 -o FastVar.so FastVar.c
+lean --plugin=./FastVar.so FILE.lean
 ```
 
 ## What changes
