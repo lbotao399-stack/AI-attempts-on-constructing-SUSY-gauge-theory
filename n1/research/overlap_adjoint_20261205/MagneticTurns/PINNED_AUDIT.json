@@ -1,0 +1,108 @@
+{
+  "input": "35f2eb7f3fb264aafb2dac161aec0d4f4ce51ab1",
+  "modules": {
+    "TurnColor": {
+      "log": "7a0fb600d4aa21b267b82010aa2ef11bbe7af4993c855b3914515558302b1745",
+      "reports": 11,
+      "sha256": "57163914acd16552eb09c95247a0709d59e57d9a856d38d174c1681ed6130728",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnColor.lean"
+    },
+    "TurnDraw": {
+      "log": "34054dba4c7ef38ae0364cc01860dd563935f65931af10cacc18206174924428",
+      "reports": 12,
+      "sha256": "3ad8a1e28aaa86427a50da34bbf78d3362c667f023c3741633a8e0bb0dc0ecde",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnDraw.lean"
+    },
+    "TurnHistory": {
+      "log": "55ebaf066fe51e27afa14b41b8e48d0df0521441048f764cfa42fc736f756982",
+      "reports": 7,
+      "sha256": "961425c394d213378f8ecddc37936966422c685e7ce639115d165a19689aa7fc",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnHistory.lean"
+    },
+    "TurnLaw": {
+      "log": "2565abe8ae038398aec31f168bce9fbecbe4a5748c448b224cc9fd94e494a42a",
+      "reports": 4,
+      "sha256": "57f167c9a1e735e064d518cb5f705938e76141cd42eeb5524130a3ac56d8ffb5",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnLaw.lean"
+    },
+    "TurnLimit": {
+      "log": "1b7181056b27cdc670538bcd1b62a45b1cc834b3f27a0d9fc4eeb32e8bceada3",
+      "reports": 3,
+      "sha256": "88e5f8f58f11b6a82ffadf5b055dc74105df858b92d9028ee579a58247cc309e",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnLimit.lean"
+    },
+    "TurnPrice": {
+      "log": "6acbe005c53ccef5f48e78e4ba283e144962dacdd68229a3471e187aa1c22b6e",
+      "reports": 14,
+      "sha256": "f4e4a7c1fd651daee5e30daad983a8d64a54eca62f70db6fa63fe87b20a5dcb7",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnPrice.lean"
+    },
+    "TurnProjection": {
+      "log": "515822dd6a1553ad324db4f76f0c1ae28a292a6a552aa504de2f845889cf1d9d",
+      "reports": 9,
+      "sha256": "b16c2adf69bab462b2b0b4a52f7096d489e6a608e476b0ac8a162145d6649abe",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnProjection.lean"
+    },
+    "TurnRaw": {
+      "log": "e36128295efd7a8823450750dd2bfee81e22fc4de7dd70494f17067b0547f61d",
+      "reports": 9,
+      "sha256": "aded1456ad874e5c213f66cbb742aaf03e87c9e779e9b1236c36347696b51ffe",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnRaw.lean"
+    },
+    "TurnReturn": {
+      "log": "b69cef81145366527869015a786c2bff7019001371d3bd5666798a678183bb5b",
+      "reports": 3,
+      "sha256": "2f2ae8e5460b545b1920fdb8eb6580ad3d8c035b27bd6f35b6a330674bf72abb",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnReturn.lean"
+    },
+    "TurnRows": {
+      "log": "46d1e7642abfde6a0c4cc6627597b74e574be2d36dc5e2521b451e4dd7ff48b9",
+      "reports": 10,
+      "sha256": "c3f9da3c9444b368561fc996ceb3ad72528d6d63d8c30cb256a52b6b161849ca",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnRows.lean"
+    },
+    "TurnSector": {
+      "log": "e966a6c08a1efb2e664ec4a53ea550c6729f33bca69d01f971361b617dcfcd32",
+      "reports": 1,
+      "sha256": "adafbc77c90990f2f22f88e8ac3908d4d0ddc6ae319aba15516f66d9ecae6e8d",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnSector.lean"
+    },
+    "TurnSite": {
+      "log": "6f6690f9602b474604a44469bdfd6217776309a106fb67d68f584bc7aac48380",
+      "reports": 15,
+      "sha256": "7829e347cb37bef53dd97244f6afb6e93017ac46f8611f6703ff762ecaa5273d",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnSite.lean"
+    },
+    "TurnSquare": {
+      "log": "b7b875795e46834a338cdf048dfebbed22e5661f1d31ad7bc3f26123b035691b",
+      "reports": 8,
+      "sha256": "57ef36e54ee6c357b5675d6430367de3f15b2ba9197583dff241ae56f2ae07c6",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnSquare.lean"
+    },
+    "TurnSum": {
+      "log": "15617b59b3d4467d25f063ca3a073b33f1187a3edca1c8bc374a0652a55351da",
+      "reports": 9,
+      "sha256": "f5628e65a46ecdaab741bc2636f9b453be472751229f5840a3f87358a68bf3f2",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnSum.lean"
+    },
+    "TurnTile": {
+      "log": "ec415ac2f603ff294df09eeaba090cc20039eaace74ad6f6fbe0d2a540d8a68f",
+      "reports": 5,
+      "sha256": "627ac4723d2009318d7f2cbde6369a1579936e726735f5f450e0d0aa0479b4c3",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticTurns/TurnTile.lean"
+    }
+  },
+  "parent": {
+    "audit": "a79dd0e9541d2e692ec4b5b85aed5996603fe5ff8012f6d81a5f954e682ab541",
+    "cache": "6a2369a07765947295d96f52d1d7ef4f26dfcdac9ea5cccd2ed32f4462a269a6",
+    "driver": "efec6077d2610de9cf168a3c0a05d45559b5b8a9784ee451589d407daa645475",
+    "inputs": "2b5214186f1003f410b8ab09838502a785c7410badac91d4b9422a557475a09c",
+    "joint": "702db8ba9764f963ef5911c754ad8d1adac75de2822909c180865418ef59ded2",
+    "manifest": "7d568aa00cc768dafc24332df940f0407bd6548b155ddf5e45baf8dc8e28c8cf",
+    "modules": 14,
+    "reports": 123,
+    "revision": "d7da67de4e5460aeb47d1298a4692f2a9553f5bf",
+    "separated_audit": "5fbf7a588678755fc71f9c346631d13b32154a35dba73b2a654b7f96c4253eaa",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}
