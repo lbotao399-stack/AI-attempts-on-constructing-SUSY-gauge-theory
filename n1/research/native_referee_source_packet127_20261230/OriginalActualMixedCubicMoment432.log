@@ -1,0 +1,10 @@
+'XuGap.OriginalActualMixedCubicMoment432.actual_cov_linear_cubic_wick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedCubicMoment432.actual_recombine_cubic_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedCubicMoment432.actual_cov_cubic_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedCubicMoment432.cubicGrad_add' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.OriginalActualMixedSelectedLogDensity432.actualSelectedDensityJet_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedSelectedLogDensity432.actualSelectedDensityJet_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

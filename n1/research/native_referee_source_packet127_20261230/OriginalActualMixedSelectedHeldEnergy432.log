@@ -1,0 +1,6 @@
+'XuGap.OriginalActualMixedSelectedHeldEnergy432.actual_held_coordinate_same_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedSelectedHeldEnergy432.actual_mixed_held_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
