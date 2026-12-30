@@ -1,6 +1,6 @@
 # What survives the change from chiral SU(5) to adjoint SU(2)?
 
-[Regulator](regulator.md) · [Locality](locality.md) · [Fermion integral](sources.md) · [Steps](claims.json)
+[Regulator](regulator.md) · [Locality](locality.md) · [Fermion integral](sources.md) · [Steps](claims.json) · [Running projection](running-band.md) · [Insertion transfer](transfer.md)
 
 The source is [*Continuum Yang–Mills Theory*, §116, pp. 926–933](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=926).
 The [Lean input](../formal/upstream.json) is a separate object. A calculation

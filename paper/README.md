@@ -32,6 +32,19 @@ Minkowski test functions in Lean.
 The [finite examples](check_finite.py) check factors and signs using exact
 arithmetic. Uniformity in volume is proved in the corresponding calculations.
 
+## Which November estimates have been checked?
+
+| Source | Calculation | What remains separate |
+|---|---|---|
+| [§116](november.md) | Color factors, cancellations, Wilson gap, locality, pairing | SU(2) permits a mass term by color alone. |
+| [(118.3)–(118.4)](repair-law.md) | Cyclic coloring and conditional independence | The geometric construction of admissible repaired links. |
+| [(118.5)–(118.7)](running-band.md) | Uniform analytic strip, transported projection and compressed pairing | Identification with a running interacting covariance and the SU(5) phase. |
+| [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
+
+[Exact examples for §118](check_transfer.py) test the signs and multiplicities.
+The [formal proof input](../formal/upstream.json) and the informal manuscript
+have distinct source revisions.
+
 ## What 100 means
 
 A reader who knows quantum field theory, but not this repository, can
@@ -79,6 +92,7 @@ Rules.
 
 ```sh
 python3 -I -B paper/check_finite.py  # exact examples, using SymPy from requirements.txt
+python3 -I -B paper/check_transfer.py  # finite November identities
 python3 -I paper/score.py          # recompute STATUS.md and the article table
 python3 -I paper/score.py --check  # fail if they are stale
 python3 -I paper/score.py --live   # also refresh the open pull request count

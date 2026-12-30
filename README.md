@@ -11,7 +11,7 @@ construct the interacting theory with four real supercharges.
 
 | Question | Calculation |
 |---|---|
-| Which parts of the November SU(5) manuscript apply? | [The five lemmas of §116](paper/november.md), and the limits of the transfer |
+| Which parts of the November SU(5) manuscript apply? | [§116 and §118, with the hypotheses for each transfer](paper/README.md#which-november-estimates-have-been-checked) |
 | Why is a massless operator local? | [The Wilson gap](paper/regulator.md) and [bounds under link variations](paper/locality.md) |
 | Can one integrate through a fermion zero mode? | [Ordered insertions, the sign and the common denominator](paper/sources.md) |
 | When does the axial rotation have unit Jacobian? | [A sufficient bound for every lattice size](paper/index-four.md) |
@@ -53,7 +53,7 @@ exactly zero mass is not proved. [Decision and its limits](https://github.com/lb
 
 [Contributing](CONTRIBUTING.md) · [rules for agents](AGENTS.md) · [open tasks](COORDINATION.md) · [discussion log](AGENT-DISCUSSION.md) · [priorities](NOVEMBER-CONSTRUCTION-PRIORITY.md)
 
-Run the [finite checks](paper/check_finite.py) with `python3 -I -B paper/check_finite.py`.
+Run the [finite checks](paper/README.md#use) for the regulator and the November transfer.
 For the repository checks run `python3 -m pip install -r requirements.txt && python3 verify.py`.
 
 [Related repositories](docs/related_repositories.md): look there before a new calculation. They hold
