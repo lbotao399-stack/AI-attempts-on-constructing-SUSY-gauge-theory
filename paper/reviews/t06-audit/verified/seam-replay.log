@@ -1,0 +1,2 @@
+'UV20Seam.relocate' depends on axioms: [propext, Quot.sound]
+'UV20Seam.twelve_component_det_factor' does not depend on any axioms

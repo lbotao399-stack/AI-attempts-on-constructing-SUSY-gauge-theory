@@ -1,0 +1,5 @@
+'PaperContactDonor.raw_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.rawDifferential_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.normalized_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.normalizedDifferential_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperContactDonor.axial_contact_of_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
