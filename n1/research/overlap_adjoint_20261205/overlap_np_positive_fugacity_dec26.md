@@ -1,0 +1,31 @@
+# Strictly positive beyond-all-orders topological mass coefficient at a fixed admitted regulator
+
+26 December 2026 UTC, Li Botao, operator; OpenAI Dot. Research-only finite-regulator theorem conditional on the pinned overlap index bridge; no claim about the continuum curvature-square coefficient.
+
+Use the trivial external center background, periodic SU(2) links, adjoint Majorana AP spin on all four axes, actual smooth positive convolution collar w times the Wilson weight and literal overlap D. The prior topological-control note supplies an explicit admitted Cartan connection with |ν|=8: unit fundamental flux in each of the 12 and 34 planes, complex adjoint Chern roots 0,±2c1(L), hence ch_2=8. Its exact lattice index follows by fixed-connection exact-edge refinement and the pinned index-comparison theorem, not by mod-four congruence alone. Choose any fixed sufficiently large even extent satisfying the stricter collar margin (e.g. N=80, or a sufficiently large even multiple of three if that extra finite-size condition is imposed). This establishes a nonempty open positive-support set of |ν|=8 at that finite regulator. It is not a statement about a particular continuum subsequence.
+
+Define the actual stripped Wilson action S(U)=Σ_p (2−Tr U_p)/2≥0. With C fixed global Majorana orientation, let
+```
+Z_{8,N}(m,β)=∫_{|ν(U)|=8} dU exp(−β S(U)) ∏_p w(U_p) Pf(C D_m(U)),
+D_m=m+(1−m)D.
+```
+Similarly Z_{0,N}(0,β) is the zero-index part of the full massless vacuum. The full ordinary massless vacuum has only this part, by exact centered index selection. Haar measure is product Haar on the compact finite link space. The collar vanishes off its admitted positive support; all minimizations below are on the positive-weight interior, with boundary points of weight zero not contributing. The normalization removes only the common trivial Wilson factor.
+
+**Theorem.** Let r_*=min_{|ν|=8, w>0} dim_C ker D(U)/2. For every finite β≥0 the mass coefficient
+```
+T_{8,N}(β) = [m^{r_*}] Z_{8,N}(m,β) / Z_{0,N}(0,β)
+```
+is strictly positive. All coefficients of lower powers of m in the numerator vanish. At this fixed N there exist finite positive constants c_N,C_N,δ_N,Δ_N with
+```
+0 < c_N exp(−β Δ_N) ≤ T_{8,N}(β)
+  ≤ C_N (1+β)^{d_N/2} exp(−β δ_N)
+```
+for β sufficiently large, where d_N is the finite real dimension of the link configuration space. Consequently T_{8,N}(β) is nonzero and smaller than every power of g=2/√β as g→0 at fixed N. In particular it is a genuinely beyond-all-orders *finite-regulator mass-saturation observable*. The minimum r_* is an integer at least four; no assumption that it equals four is required.
+
+**Proof.** From the exact global orientation and normal operator argument of measure_and_chiral.md §3, on a fixed U, Pf(CD_m)=m^{r(U)}p_U(m), p_U(0)>0, r(U)=dim_C ker D/2. On the nonempty |ν|=8 positive-support set, r(U)≥4. The integer minimum is attained. At one realizing U_* the maximal nonzero rank minor is continuous and remains nonzero on a small open neighborhood lying inside the admitted region of the same index, since the Wilson-kernel gap prevents any change of index. Rank cannot increase there by minimality of r_*. Thus r=r_* throughout that neighborhood. All lower coefficients vanish in every positive-weight configuration, and [m^{r_*}] is nonnegative everywhere and strictly positive on this neighborhood. The coefficient is a continuous Pfaffian polynomial in D and m, and may be bounded below by a positive constant on a smaller compact neighborhood with positive Haar volume and positive collar. Hence the numerator is positive with no signed cancellation. Its lower bound is c exp(−β Δ_N), with Δ_N the maximum of S on this compact neighborhood.
+
+For the upper exponential bound, all flat periodic gauge configurations in the trivial center background have index zero. Their commuting holonomies can be continuously deformed through commuting flat holonomies to the identity (after parallel transport/gauge choice); the Wilson sign kernel has a uniform gap on the admitted flat set including AP spin. Equivalently a shifted flat Fourier spectrum verifies this. If the infimum of S on the admitted positive |ν|=8 set were zero, compactness would give a subsequential limit that is flat. It lies strictly inside the collar at all plaquettes and has gapped Wilson kernel. Continuity and local constancy of the sign trace would then force the nearby index to be zero, a contradiction. Thus S≥δ_N>0 on the positive |ν|=8 sector. The bounded continuous finite coefficient of the Pfaffian and the bounded collar yield numerator ≤C exp(−βδ_N).
+
+The denominator is positive and bounded above by a finite constant since S≥0 and the positive massless Pfaffian is bounded. More precisely the all-axis AP identity configuration has no massless zero modes. Near it the index remains zero, the collar and massless Pfaffian are strictly positive and smooth, and S=O(||small link logarithms||²). An identity-product Haar ball of radius O((1+β)^{-1/2}) has volume at least c (1+β)^{-d_N/2} and bounded βS. Thus Z_{0,N}(0,β)≥c (1+β)^{-d_N/2}. Combining these estimates proves the two-sided bound. The finite positivity and gap argument uses no inverse of a vanishing massless Pfaffian and no assumption of ergodic sampling. By g²=4/β the exponential upper bound with finite polynomial prefactor is O(g^k) for every k, while strict positivity for every finite β proves nonzero. This proves flatness without fitting a specific exponential or choosing a perturbative resummation.
+
+The mass variable is a source/saturation spurion; the physical ensemble in the denominator is massless. The result does not determine r_*, an index-four observable, a separated charged local profile, an instanton saddle, or an exact coefficient in the nonperturbative Ward action. In particular δ_N,Δ_N,c_N,C_N may depend strongly on N; no uniform continuum or infinite-volume conclusion has been proved. The integer-neutral massless K–J action estimator remains supported only at zero net index, and this nonzero topological spurion coefficient does not prove a nonzero beyond-all-orders component in its ratio. It is a concrete positive diagnostic against which later control of the cutoff/volume limit can be tested.

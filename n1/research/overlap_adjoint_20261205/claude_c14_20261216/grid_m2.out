@@ -1,0 +1,18 @@
+## 4D SU(2) adjoint overlap (3, 3, 3, 4), J5 field alpha=0.0002 seam=True, noise=0.0 seed=1, link (0, 0, 0, 0) mu=1, n=1296
+  grid h=0.00438, admitted points 27
+  log f range [-171.6398,-68.9405], v_min range [1.000e-300,1.641e-09], Wilson sum (1/2)Tr range [5.999828,6.000000] (span*beta/2 <= beta/4800 check: span=1.723e-04 <= 4.167e-04)  [59.7s]
+  beta=        0: log Phi_e=11.7861  log Phi^w=11.7861  |diff|=0.0000 <= beta/4800=0.0000
+  beta=     4800: log Phi_e=12.0617  log Phi^w=11.7861  |diff|=0.2756 <= beta/4800=1.0000
+  beta=    1e+06: log Phi_e=69.2082  log Phi^w=11.7861  |diff|=57.4221 <= beta/4800=208.3333
+## 4D SU(2) adjoint overlap (3, 3, 3, 4), J5 field alpha=0.0 seam=True, noise=0.0003 seed=3, link (0, 0, 0, 0) mu=1, n=1296
+  grid h=0.00438, admitted points 21
+  log f range [-68.6754,-65.2625], v_min range [1.871e-09,1.032e-08], Wilson sum (1/2)Tr range [5.999827,5.999997] (span*beta/2 <= beta/4800 check: span=1.699e-04 <= 4.167e-04)  [46.1s]
+  beta=        0: log Phi_e=1.6804  log Phi^w=1.6804  |diff|=0.0000 <= beta/4800=0.0000
+  beta=     4800: log Phi_e=1.6804  log Phi^w=1.6804  |diff|=0.0000 <= beta/4800=1.0000
+  beta=    1e+06: log Phi_e=1.6804  log Phi^w=1.6804  |diff|=0.0000 <= beta/4800=208.3333
+## 4D SU(2) adjoint overlap (2, 2, 2, 4), J5 field alpha=0.0002 seam=True, noise=0.0 seed=1, link (0, 0, 0, 0) mu=1, n=384
+  grid h=0.00438, admitted points 27
+  log f range [-153.5236,-43.9733], v_min range [1.000e-300,1.869e-08], Wilson sum (1/2)Tr range [5.999828,6.000000] (span*beta/2 <= beta/4800 check: span=1.723e-04 <= 4.167e-04)  [1.7s]
+  beta=        0: log Phi_e=11.7861  log Phi^w=11.7861  |diff|=0.0000 <= beta/4800=0.0000
+  beta=     4800: log Phi_e=12.0617  log Phi^w=11.7861  |diff|=0.2756 <= beta/4800=1.0000
+  beta=    1e+06: log Phi_e=69.2082  log Phi^w=11.7861  |diff|=57.4221 <= beta/4800=208.3333

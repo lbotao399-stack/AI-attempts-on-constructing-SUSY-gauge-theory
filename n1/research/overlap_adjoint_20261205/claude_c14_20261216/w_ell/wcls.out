@@ -1,0 +1,12 @@
+logb=69.50 l=3^23=9.414e+10 tau=7.614e-05 | C^H0_max chord 1.840e+18 box 5.757e+17 | C^H1_max chord 3.174e+26
+   E4: m^2 coeff 7.880e+18 -> margin 2.335e-01 ; a_r^2 coeff 8.303e+17 -> margin 6.933e-01 ; k-term: coeff/tau^2 = 1.785e-05 vs 1/16 -> margin 3.502e+03
+   E3: (H1) coeff on m^2: 3.719e+05 -> margin 8.536e+20
+   numerics-level (W_l) weight c*l*Swf, c=0.2: margin 9.774e+07 ; c*l^2 (inadmissible check): 1.038e-03
+logb=79.00 l=3^26=2.542e+12 tau=1.779e-05 | C^H0_max chord 1.192e+21 box 3.735e+20 | C^H1_max chord 3.769e+30
+   E4: m^2 coeff 2.128e+20 -> margin 5.605e+00 ; a_r^2 coeff 2.242e+19 -> margin 1.666e+01 ; k-term: coeff/tau^2 = 6.609e-07 vs 1/16 -> margin 9.456e+04
+   E3: (H1) coeff on m^2: 3.719e+05 -> margin 1.014e+25
+   numerics-level (W_l) weight c*l*Swf, c=0.2: margin 2.346e+09 ; c*l^2 (inadmissible check): 9.228e-04
+logb=90.25 l=3^30=2.059e+14 tau=5.196e-06 | C^H0_max chord 6.968e+24 box 2.185e+24 | C^H1_max chord 2.581e+35
+   E4: m^2 coeff 1.723e+22 -> margin 4.044e+02 ; a_r^2 coeff 1.816e+21 -> margin 1.203e+03 ; k-term: coeff/tau^2 = 8.160e-09 vs 1/16 -> margin 7.660e+06
+   E3: (H1) coeff on m^2: 3.719e+05 -> margin 6.941e+29
+   numerics-level (W_l) weight c*l*Swf, c=0.2: margin 1.692e+11 ; c*l^2 (inadmissible check): 8.219e-04

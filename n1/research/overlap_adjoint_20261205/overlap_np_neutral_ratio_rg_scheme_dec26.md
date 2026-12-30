@@ -1,0 +1,49 @@
+# Canonical RG normalization of the finite raw neutral Fierz logarithm
+26 December 2026. Independent theory audit. Inputs: overlap_np_toron_neutral_volume_suppression_dec26.md (explicit β-first Gaussian asymptotic); actual Running witness fc25eb5e0e1942bc56f8295f3e91f6762e24fed1 Theorems1–2, Eqs.(3),(8)–(10),(14)–(23); Algebra 5d6e7323 (17)–(18); #946 exact spin2 5e5d406f. Reuse primary Harlander–Kant–Mihaila–Steinhauser hep-ph/0607240 and prior transversity memo overlap_np_transversity_ms_audit_dec26.md. No repo/score edits, no physical NP coefficient claim.
+
+## 1. Sign/factor of ordinary log and counterterm
+Let spacing a_lat, integer separation d along time, physical separation r=a_lat d. Denote canonical loop coupling a_g=g²/(16π²) (avoid confusing with a_lat and Algebra translation coefficient a), β_W=4/g_bare². Raw protected ratio
+ R_B=−Σ_μ⟨A_μ A_μ⟩/(4⟨sym M⟩)
+has central tree1, positive β-scaled discrepancy. Our fixed-N β-first normal coefficient asymptotic after d→∞,d/N→0 is β_W(1−R_B) ~ (6/π²) log d in SU2. Thus the leading ordinary weak-coupling logarithm is
+ R_B=1−[3/(2π²)]g_bare² log(r/a_lat)+...=1−12 C_A a_g log(r/a_lat)+..., C_A=2,
+where this is the coefficient of order g² only, not a uniform asymptotic at g² log d=O(1). Harmonic extra coefficient in β_W units ~(d/N)^4 vanishes relative to normal log in this explicit sequence.
+
+Define canonical renormalized operators A_R(μ)=Z_A A_B, M_±,R(μ)=Z_± M_±,B with physical separated prescriptions, finite parts fixed by chosen common scheme. Use μ dO_R/dμ=−γ_O O_R. The mass spurion Ward m_R M_R=m_B M_B (mod vacuum/EOM) gives γ_M=−γ_mass. Primary Harlander et al., https://arxiv.org/pdf/hep-ph/0607240 Eq.(19),(20) defines μ² d ln m/dμ²=−(3/4) C_F α_s/π+..., hence μ d ln m/dμ=−6 C_F a_g at one loop. Substitute adjoint C_F=C_A; the one-loop self-energy/mass insertion is open fermion line, no extra Majorana half (closed loop factors already accounted by T_R n_D=C_A/2 at higher orders). Scalar/pseudoscalar chiral pair share this leading mass renormalization in a chiral-restored scheme. Therefore γ_+=γ_−=−6 C_A a_g+O(a_g²). Singlet axial bilinear γ_A=0+O(a_g²): at order g² its open-line UV pole is same as Ward vector vertex, canceled by wave normalization; singlet triangle anomaly is finite, not a one-loop multiplicative UV log. For this exact regulator the latter zero is independently obtained from Running (8)–(10): axial insertion equals chirality momentum derivative near pole, and scalar test subtracts wave so leading singular integrand cancels at each k, even before angular average.
+
+Ratio Z factor is Z_A²/(Z_+ Z_−), in perturbative charge-pure convention (common mirror factor). With reference cutoff μ_UV≈1/a_lat,
+ Z_M(μ,a_lat)=1+6 C_A a_g log(μ a_lat)+finite+O(a_g²),
+ Z_A no one-loop log,
+ Z_A²/(Z_M Z_barM)=1−12 C_A a_g log(μ a_lat)+finite+O(a_g²).
+Multiplying raw R_B cancels the bare cutoff logarithm exactly:
+ R_R(μ,r)=1−12 C_A a_g log(μ r)+c_R a_g+O(a_g²).
+At μ=1/r only finite matching remainder c_R a_g; the raw negative log is not new NP physics. RG identity at fixed r,
+ d ln R_R/d ln μ=−2γ_A+γ_++γ_−=−12 C_A a_g+O(a_g²),
+matches sign/factor independently. Using the inverse ratio or μ² derivative without conversion would flip sign or halve coefficient incorrectly. Finite matched c_R is not computed by the logarithm; adding a finite scalar normalization changes c_R. A counterterm log cancels anomalous running only at fixed matching scale, not at all physical scales.
+
+## 2. Actual pinned nonperturbative column theorem and reference-scale witness
+Running Theorem1(3) gives actual fitted bilinear transfer M_j on all-axis AP trajectory:
+ |Σ_{s≤j<t} log λ_j−log(β_t/β_s)|+|Σ log λ_j^a|≤ε_s=C(1/n_s+log x_s/S_s), all t≤N uniformly under theorem hypotheses. λ charged scalar (two eigenvalue difference superpolynomial by (2)), λ^a neutral vector scalar. Running stationary increment β_{j+1}−β_j≈3 log L/π² in SU2 (canonical β function β_g=−3 C_A g³/(16π²)). Hence one-shell leading log λ_j≈3 log L/(π² β_j)=6 C_A a_g log L; axial pole zero by (10). Raw normalization at level N propagated to q carries charged factor ∏λ_j and vector ∏λ_j^a, so inverse ratio amplitudes acquire precisely (β_q/β_N)² up to O(ε_q). When log d=(N−q)log L small relative β_N, expand β_q≈β_N−(3/π²)log d giving 1−(6/π²)log d/β_N. Thus our independent finite-normal-Gaussian logarithm matches the explicit actual RG tangent leading relative normalization.
+
+Do not promote this column-factor equality to an arbitrary finite-bare-source expectation equality: Running's raw paragraph after (23) explicitly states cutoff-first limit points with no finite cutoff volume-uniform bound. Same-history Products mark/collision estimates are still needed for physical bare correlations or β~log N diagonal. The uniform *column* endpoint stability actually is supplied for mass and axial by (3), unlike a generic dimension4 Step matrix; this is useful for the prior axial-current link/site matching. It does not transfer to index density marginal block.
+
+At fixed reference normalization Running (16),(20), with phase-charge diagonalization G∞,
+ M_± physical at observing q has scalar β0/(K_q β_q), A_μ physical scalar 1/K_q^a, times same common a0⁴ L^-q and local column O^[q]. Here K_q=(β0/β_q)∏_{j<q} λ_j→K∞>0, K_q^a=∏λ_j^a→Ka∞>0. Short Distance local Wick reference has W_M,0=3/(π⁴r⁶), trace W_A,0=−12/(π⁴r⁶), with common smearing and h factors. Hence the physical inverse ratio R_phys(r)=−W_A/(4W_M) scales at short r as (K∞ β_q/(β0 Ka∞))², and witness g_w=R_phys^-1/2 scales as β0 Ka∞/(K∞ β_q). Canonical g_R²=4/β_q at leading weak calibration, thus
+ g_w/g_R² → β0 Ka∞/(4K∞).
+This constant is convention/reference-dependent, not universal. Running uses W_+- and asymptotic charge-mirror equality; for arbitrary finite source tests use the symmetric M definition unless actual reflection relates them.
+
+Independent continuum RG solution: with μ_r=1/r and fixed reference μ0, integrate d ln R/d ln μ=(−12 C_A a_g+...). Since β_a=−6 C_A a_g²+..., R(μ0,r)/R(μ_r,r)∼(a_g(μ0)/a_g(μ_r))². Therefore g_w at fixed reference vanishes like the running g_R², while the tree-normalized ratio evaluated at μ=μ_r is near1. These are different normalizations, so there is no contradiction between physical witness ∼1/log(1/r), raw finite cutoff logarithm, and scale-local tree ratio.
+
+## 3. Why this fixes only leading relative anomalous dimension
+General g_w(r) defined from fixed-reference physical scalar/current pair may be expressed as RG transport times a short-scale finite amplitude g_w,short(a_g) at μ=1/r. For γ_M=γ_barM,
+ d ln g_w/d ln(1/r)=γ_M−γ_A+β_a ∂_a ln g_w,short(a).
+Thus at one loop this equals −6 C_A a_g=β_a/a_g; any higher mismatch includes both anomalous dimensions and finite short-scale amplitude. Running (3) proves leading β factor with ε_s∼log x_s/S_s≫1/x_s and ShortDistance(5) error exp[−(log x_s)^u]≫1/x_s for u<1. They cannot resolve the O(g²) finite amplitude or next RG coefficient. The ordinary log can be large when β_N∼log N and separation d grows physically, so extrapolating fixed-β-first coefficient without RG resummation is invalid. Toron harmonic volume suppression of the explicit coefficient (d/N)^4 does not uniformize finite β~log N remainders.
+
+Primary mass two-loop check (optional conditional scheme benchmark): Harlander Eq.(20) in DR, set C_F=C_A, T_R n_D=C_A/2, α_e=α_s as required by SYM. Their coefficients γ20=15/16 C_A², γ11=−6/16 C_A², γ02=3/16 C_A² sum3/4 C_A². Converting α_s/π=4a_g and μ² derivative gives γ_M^DR=−6 C_A a_DR−24 C_A² a_DR²+.... Eq.(22) gives m_DR=m_MS(1−C_A a_MS+...), Eq.(16) a_DR=a_MS+(C_A/3)a_MS²+.... Differentiate the mass conversion using β_a and obtain γ_M^MS=−6 C_A a_MS−32 C_A² a_MS²+.... In DR the mass γ_M−β_a/a differs already by −12 C_A² a² before axial γ_A and finite short-scale amplitude; no all-order identity g_w∝g² follows from the leading cancellation. These are canonical spurion schemes, not holomorphic field normalization: e.g. M_h=g² M_can has γ_Mh=γ_M−β_a/a, so one-loop anomalous coefficient cancels by definition. That is a finite/coupling-weight normalization choice, not a dynamical nonrenormalization theorem.
+
+## 4. Independent relation to exact local anomaly r and spin2 κ (conditional)
+In Algebra (17) the gamma-trace current piece is r ε barΛ, barΛ=bar q barφ. If q,J Ward RG-invariant and barφ matches the canonical mass scalar (no perturbative mixing with other line), then under RG barΛ has γ_M, so d ln r/d ln μ=γ_M. #946 κ under the same physical q,J and canonical spin2 O obeys d ln κ/d ln μ=−γ_O (from independent transversity audit). At one loop γ_M=−γ_O=−6 C_A a, so both r and κ scale like g² if nonzero. This is not a relation between their amplitudes; independent mixed KJ versus scalar trace Ward arguments rule that out.
+
+For the ordinary MS two-loop benchmark γ_O=6 C_A a+16 C_A² a², γ_M=−6 C_A a−32 C_A² a². Thus conditional
+ d ln(κ/r)/d ln μ=−γ_O−γ_M=+16 C_A² a²+O(a³),
+ κ/r=C[1−(8/3) C_A a+O(a²)]
+using β_a=−6 C_A a²+..., assuming nonzero coefficients and a common supersymmetry-restored Ward MS composite matching. DREG breaks SUSY at regulator level; this is an MS composite benchmark with explicit restoration hypothesis, not assertion that actual DRED or lattice defines same finite normalization. Finite O→f(a)O and φ→f_M(a)φ alter ratio independently; DRED spin2 conversion still unknown. The leading scalar-vs-current log and its RG resummation do not settle higher-loop, nonperturbative, or fixed-scheme exactness of κ. Actual physical spin2 comparison still demands matched curvature/current columns with weak-order o(g²) remainder and nonzero mixed reader. No new score or repo result.

@@ -1,0 +1,48 @@
+{
+  "scope": "Explicit native Neumann count and unchanged-block high compression; prior Dirichlet lift credited.",
+  "sources": [
+    {
+      "path": "n1/research/november_nested_source_relay_20261202/README.md",
+      "git_blob_sha": "5123b29c42d55406bdbaed9001a676c39039960d",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/959d2f934e23b7d6f068c6b246a52325e4cc9261/n1/research/november_nested_source_relay_20261202/README.md"
+    },
+    {
+      "path": "n1/research/november_nested_source_relay_20261202/verify_nested.js",
+      "git_blob_sha": "63c3c072329ab3a94d690180b3282e41d8d476eb",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/959d2f934e23b7d6f068c6b246a52325e4cc9261/n1/research/november_nested_source_relay_20261202/verify_nested.js"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/exact_blocking.md",
+      "git_blob_sha": "e002bf79664cbee709479407f7ae9a9728935fc1",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/n1/research/stage30_20261124/wilson/exact_blocking.md"
+    },
+    {
+      "path": "n1/research/stage30_20261124/wilson/fine/gap_and_locality.md",
+      "git_blob_sha": "7c673e29fe984e0714495bbea9691dc089ea9be0",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2bc49aaff6fcbe8e9540c05a3938772989327073/n1/research/stage30_20261124/wilson/fine/gap_and_locality.md"
+    },
+    {
+      "path": "n1/research/stage45_wilson_defect_modes_20261128/defect_island_elimination.md",
+      "git_blob_sha": "f8f28496339f5be048bf1c91c59344aac76b5948",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b8aad8f5efdb52d48aed070e69dc8ea422973635/n1/research/stage45_wilson_defect_modes_20261128/defect_island_elimination.md"
+    },
+    {
+      "path": "n1/research/november_c14_local_cofactor_20261202/local_low_modes_and_gram.md",
+      "git_blob_sha": "73c1f899391babd396821056b9358fcc63ab6b49",
+      "display_url": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/85540dd05d14b644c768c89a50e456609d66831b/n1/research/november_c14_local_cofactor_20261202/local_low_modes_and_gram.md"
+    },
+    {
+      "path": "upstream/OpenAI-QCD-20261104/proof/YM/QCD/Grass/Schur.lean",
+      "git_blob_sha": "d594e0c14a2ec012e747d3d4870b409f4f225ea2",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "source_path": "proof/YM/QCD/Grass/Schur.lean",
+      "commit": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "declaration": "YM.QCD.Grass.push",
+      "line_range": [
+        57,
+        78
+      ],
+      "display_url": "https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/QCD/Grass/Schur.lean"
+    }
+  ]
+}

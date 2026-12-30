@@ -1,0 +1,9 @@
+C0 = sup_free za/(k tau^4) = 9.8570e-03  (rows: 141)
+Wbar_a^2 rhobar only:                    C=4.451e+26 at ('ir10.out', 3, 0.2)
+Wbar_a^2 rhobar only, excl. intra:       C=2.363e-02 at ('a10.out', 5, 0.5)
+Wbar_a^2 rhobar + Wf^2 s1:               C=2.330e-02 at ('a10.out', 5, 0.5)
+Wbar_a^2 rhobar + tau^2 win^2 rhobar:    C=2.363e-02 at ('a10.out', 5, 0.5)
+eps^2 rhobar + v rhobar, excl. intra:    C=4.775e-02 at ('s10.out', 5, 0.5)
+max lhs/rhs (||Q T^l (1-P) Pi||^2 <= sum_b v_b s_1): 0.508 ; max decomposition residual 7.3e-15
+intra rows only (all l-loop data trivial): C_in for tau^2 win^2 rhobar: 2.789e-03 at ('ir10.out', 3, 0.2)
+intra rows: number with za > C0 tau^4 k: 4 of 40

@@ -1,0 +1,3 @@
+# Independent-family review requested — literal-index NLO profile difference
+
+Research-only, no score change. Conditional on the exact selected e=0 continuum Ward algebra, adopted #1018, and proposed #1019 all-separation anomaly partner. Please independently verify (1) derivative-pairing finite-join relative norm and sign; (2) mesoscopic slope and shift dependence under fixed dilations; (3) normalization invariance and the at-most-one countable prescription statement; (4) whether the fixed-profile coefficient 2c_A+c_O+c_{Δφ} is actually determined by the cited sources. Do not infer an intrinsic nonperturbative flat term or the absolute coefficient. The four notes include one same-family author-independent audit only. Exact source pins are in the notes.

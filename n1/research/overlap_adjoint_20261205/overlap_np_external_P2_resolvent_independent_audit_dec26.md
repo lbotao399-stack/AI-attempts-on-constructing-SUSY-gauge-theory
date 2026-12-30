@@ -1,0 +1,14 @@
+# Independent audit: AP FFT ordered external overlap P2
+
+Source overlap_np_external_P2_resolvent_FFT_dec26.md and check_overlap_np_external_P2_resolvent_dec26.py, SHA256 77b133ed2c6eeced1d96d3b562c8a958f888e820817de0d181cdc8e1711f69c9. ACCEPT finite algorithm scope.
+
+For R=(H−it)^−1, dR=−R(dH)R. The ordered second coefficient R H_v R H_u R−R H2(v,u)R has no factorial besides that already in H2. Integrate over t and substitute t=tan θ: R=cosθ M, dt=sec²θ dθ, giving precisely the two stated integrands and signs. M changes sign over a π period, so both integrands are π-periodic. H0²=1+2∑_{μ<ν}(1−cos pμ)(1−cos pν)∈[1,49]. For |Imθ|≤.1 the real scalar denominator components have lower magnitudes e^−.1 and cosh(.1)−7sinh(.1)>.29. Thus in this strip ||M||<4, nearest possible pole at distance ≥atanh(1/7)≈.14384. The Fourier coefficient/periodic midpoint alias sum proves exact-arithmetic error ≤2Mδ/(e^{.2Q}−1). The constants in the source are valid. The half-overlap inverse D0^-1 can grow O(max extent), so the final P2 error must carry the actual inverse and link-direction norms; the uniform sign gap alone does not bound this inverse. Precomputed quadrature arrays use O(Q V) memory, not O(V) with Q varying.
+
+AP FFT removes exp(iπ∑xμ/Nμ), applies momentum blocks at (2nμ+1)π/Nμ and restores the phase. Both forward and backward spins have the correct seam factors; odd backward sign is reversed relative to even H2. Gauge projector removes exactly harmonic zero w=0 and is (I−ww†/|w|²)/|w|² in base-point link convention w=1−exp(ik). Spin field-order Ci is on the right (no Hermitian conjugation of the second source reader). Ordered adjoint color matrices T_b T_a give summed component (a,b)=6; reversed T_a T_b gives 0.
+
+Independent rerun at 2³×4 separation 1:
+Q64 −0.00025936475083319704+5.5904e−20 i, dense residual 4.6624e−18;
+Q128 −0.00025936475083320235+2.4140e−20 i, dense residual 6.5097e−19.
+Independent random u,v and four complex RHS dense scatter/eigendecomposition test (seed1261), audit_np_external_P2_resolvent_dec26.py SHA256 4dfb70a0b296af8b104075a84f5bc3e8efa9f988dd4376dd1b05a5839dd56af1: relative H_AP 2.5378e−16, H1 1.6874e−16, H2 1.5197e−16. Sign derivative S1/S2 ordered relative errors at Q64 5.9634e−13 / 3.5126e−12 (not roundoff for arbitrary directions), Q128 2.1309e−15 / 2.4562e−15. The latter passes 1e−12 test. Dense sign derivatives derived independently from [H,S]=0 and S²=I in the eigenbasis, with ordered H_v S1(u) and S1(v) H_u terms. Each construction agrees at Q128.
+
+This verifies only the fixed trivial-toron Gaussian external P2 contraction, not the internal vacuum contraction, whole Wick coefficient, continuum limit, physical renormalized K–J coefficient, or nonperturbative gauge average. No score.

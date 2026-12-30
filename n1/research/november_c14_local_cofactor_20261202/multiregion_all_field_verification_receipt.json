@@ -1,0 +1,91 @@
+{
+  "arithmetic": "exact rational real and imaginary parts; no floats",
+  "scope": "finite identity checks; analytic theorem proved in the note; no Haar or Lean claim",
+  "gaussian_borders": {
+    "endpoint_borders": 24,
+    "singular_saturations": 8,
+    "complete_contact_controls": 12,
+    "inner_schur_comparisons": 72,
+    "empty_active_borders": 3,
+    "nonzero_vacuum_signs": [
+      -1,
+      1
+    ]
+  },
+  "regions": {
+    "region_fixtures": 8,
+    "bipartitions": 180,
+    "sharp_h": [
+      {
+        "h": 1,
+        "coefficient": "3/35"
+      },
+      {
+        "h": 2,
+        "coefficient": "6/245"
+      },
+      {
+        "h": 3,
+        "coefficient": "18/1715"
+      }
+    ]
+  },
+  "two_histories": {
+    "reference_partition": "52",
+    "damped_partition": "439/12",
+    "signed_partition": "15",
+    "two_history_absolute": "224",
+    "independent_signed": "8/25",
+    "coalesced_control": "2"
+  },
+  "sources": {
+    "status": "exact_cache_verified",
+    "count": 6,
+    "sources": [
+      {
+        "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/sparse_wilson_majorana_endpoint.md",
+        "git_blob_sha": "440bac935b578fab96dcc602dd2b8859c48f36cc"
+      },
+      {
+        "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/regular_reference_ward_moments.md",
+        "git_blob_sha": "4af039023067850ad9e10fc76eeb8254ca5bb20c"
+      },
+      {
+        "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/saturated_odd_source_locality.md",
+        "git_blob_sha": "8c61231e1e4aa380d4eea57afd739e385654e0a9"
+      },
+      {
+        "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/physical_clipped_source_locality.md",
+        "git_blob_sha": "9dfaaa25763ff113572a6b07f9fa001aa4af29e6"
+      },
+      {
+        "path": "n1/research/openai_november_reproduction_20261201/majorana_elimination/curvature_reference_normalization_cost.md",
+        "git_blob_sha": "6bcceea26079f187dac91e23e4f632191be7244c"
+      },
+      {
+        "path": "n1/research/stage35_followup_20261124/sources/signed_mass_transfer_boundary.md",
+        "git_blob_sha": "5505e61ed4326ebadd3e537e5408bbbfdee324da"
+      }
+    ]
+  },
+  "checks_by_group": {
+    "explicit_constants": 43,
+    "native_gaussian_0": 87,
+    "native_gaussian_1": 87,
+    "native_gaussian_2": 83,
+    "native_gaussian_3": 83,
+    "native_controls": 3,
+    "empty_active": 3,
+    "odd_region_and_bipartition": 48,
+    "sharp_orders": 3,
+    "signed_ratio_and_independent_histories": 10,
+    "source_git_blob_hashes": 6
+  },
+  "total_checks": 456,
+  "score_change_requested": false,
+  "artifacts_sha256": {
+    "multiregion_all_field_locality.md": "ff9742dcb52b30392ec1822a3f44077882ada24612b660f8c6ce53c936aab3e0",
+    "verify_multiregion_all_field.py": "0cf022e2338dfe6e2dadf0255d2c210a82f2dcefa70ffcf20b89b6ea6afa6411",
+    "multiregion_all_field_source_manifest.json": "027a74379fb579fec265d5b57833810ff8638ac142e9a693a32f2bf488369c54"
+  }
+}

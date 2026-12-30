@@ -1,0 +1,18 @@
+N=96 check nu(Delta<pi/3)=0.120528
+  a=0.10 Delta_a=0.200000 nu(Delta<Delta_a)=0.020581  uniform Delta_a/pi=0.063662
+  a=0.25 Delta_a=0.500001 nu(Delta<Delta_a)=0.053507  uniform Delta_a/pi=0.159155
+  a=0.50 Delta_a=1.000005 nu(Delta<Delta_a)=0.113276  uniform Delta_a/pi=0.318311
+  a=0.75 Delta_a=1.500015 nu(Delta<Delta_a)=0.185254  uniform Delta_a/pi=0.477470
+  a=1.00 Delta_a=2.000036 nu(Delta<Delta_a)=0.280265  uniform Delta_a/pi=0.636631
+  a=1.20 Delta_a=2.400063 nu(Delta<Delta_a)=0.387659  uniform Delta_a/pi=0.763964
+  a=1.32 Delta_a=2.640083 nu(Delta<Delta_a)=0.483160  uniform Delta_a/pi=0.840365
+  a=1.40 Delta_a=2.800099 nu(Delta<Delta_a)=0.564303  uniform Delta_a/pi=0.891299
+N=2592 check nu(Delta<pi/3)=0.120581
+  a=0.10 Delta_a=0.200000 nu(Delta<Delta_a)=0.020591  uniform Delta_a/pi=0.063662
+  a=0.25 Delta_a=0.500000 nu(Delta<Delta_a)=0.053532  uniform Delta_a/pi=0.159155
+  a=0.50 Delta_a=1.000000 nu(Delta<Delta_a)=0.113326  uniform Delta_a/pi=0.318310
+  a=0.75 Delta_a=1.500000 nu(Delta<Delta_a)=0.185329  uniform Delta_a/pi=0.477465
+  a=1.00 Delta_a=2.000000 nu(Delta<Delta_a)=0.280359  uniform Delta_a/pi=0.636620
+  a=1.20 Delta_a=2.400000 nu(Delta<Delta_a)=0.387762  uniform Delta_a/pi=0.763944
+  a=1.32 Delta_a=2.640000 nu(Delta<Delta_a)=0.483258  uniform Delta_a/pi=0.840338
+  a=1.40 Delta_a=2.800000 nu(Delta<Delta_a)=0.564377  uniform Delta_a/pi=0.891268

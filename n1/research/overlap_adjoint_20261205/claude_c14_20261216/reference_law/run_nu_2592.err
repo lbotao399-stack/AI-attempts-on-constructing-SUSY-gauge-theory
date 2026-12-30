@@ -1,0 +1,22 @@
+/private/tmp/claude-501/s/778581959142/scratchpad/c14/nu/integ2.py:80: RuntimeWarning: overflow encountered in expm1
+  flo = np.where(isr, 1.0, -np.expm1(-4*lam_min*a[mu]*Am)/(4*Am))
+/private/tmp/claude-501/s/778581959142/scratchpad/c14/nu/integ2.py:80: RuntimeWarning: overflow encountered in divide
+  flo = np.where(isr, 1.0, -np.expm1(-4*lam_min*a[mu]*Am)/(4*Am))
+       24.44 real        24.32 user         0.10 sys
+           192249856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               14768  page reclaims
+                  33  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+                 348  involuntary context switches
+        554606471260  instructions retired
+         99247826896  cycles elapsed
+           172688032  peak memory footprint

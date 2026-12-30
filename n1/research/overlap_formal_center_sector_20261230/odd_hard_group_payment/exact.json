@@ -1,0 +1,52 @@
+{
+  "check_chords.py": {
+    "assignments": [
+      16,
+      1
+    ],
+    "cartan": 168,
+    "columns": 6561,
+    "faces": 92160
+  },
+  "check_masks.py": {
+    "cap": "27/64",
+    "mass": "311395/2097152",
+    "mixed": 9240,
+    "packings": 6,
+    "words": 23436
+  },
+  "check_scores.py": {
+    "joint_inverse": true,
+    "scores": [
+      [
+        0,
+        "1/2"
+      ],
+      [
+        2,
+        "3*sqrt(2)/(2*sqrt(pi))"
+      ],
+      [
+        4,
+        "0"
+      ],
+      [
+        6,
+        "-18*sqrt(2)/sqrt(pi)"
+      ],
+      [
+        8,
+        "0"
+      ],
+      [
+        10,
+        "837*sqrt(2)/sqrt(pi)"
+      ],
+      [
+        12,
+        "0"
+      ]
+    ],
+    "singular_repeat": true
+  }
+}

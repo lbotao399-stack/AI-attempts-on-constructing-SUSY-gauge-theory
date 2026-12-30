@@ -1,0 +1,17 @@
+square d=1 n=150 V1=0.500000 tail=1.98e-08
+square d=1 n=250 V1=0.500000 tail=1.98e-08
+square d=2 n=150 V1=1.369312 tail=1.98e-08
+square d=2 n=250 V1=1.369312 tail=1.98e-08
+square d=4 n=150 V1=3.261484 tail=1.98e-08
+square d=4 n=250 V1=3.261484 tail=1.98e-08
+square d=8 n=150 V1=7.167860 tail=1.98e-08
+square d=8 n=250 V1=7.167860 tail=1.98e-08
+square d=32 n=150 V1=31.149865 tail=1.98e-08
+square d=32 n=250 V1=31.149865 tail=1.98e-08
+d=4 Tmax=50*d^2 V1=3.261484
+d=4 Tmax=400*d^2 V1=3.261484
+d=4 Tmax=4000*d^2 V1=3.261484
+closure 0.0
+lasso y=(2,1,0,2) mu=1 ell=3: A=2.864815 B(n=64)=2.864815
+lasso y=(2,1,0,2) mu=1 ell=3: A=2.864815 B(n=96)=2.864815
+time 0.08038616180419922

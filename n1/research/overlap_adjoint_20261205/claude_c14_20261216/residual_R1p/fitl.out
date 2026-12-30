@@ -1,0 +1,8 @@
+za      l=3 C0=9.855e-03 (non-I rows) | win rhobar 6.700e-01 | Fg 1.134e-02 | Wbar^a2 rhobar 9.840e-03 | tau^2 win rhobar 9.882e+00
+za      l=5 C0=3.683e-03 (non-I rows) | win rhobar 1.477e+01 | Fg 2.875e-02 | Wbar^a2 rhobar 2.773e-02 | tau^2 win rhobar 1.377e+02
+wA/4mu  l=3 C0=1.049e-02 (non-I rows) | win rhobar 5.331e+00 | Fg 8.806e-02 | Wbar^a2 rhobar 6.590e-02 | tau^2 win rhobar 1.333e+02
+wA/4mu  l=5 C0=3.682e-03 (non-I rows) | win rhobar 5.091e+01 | Fg 8.421e-02 | Wbar^a2 rhobar 8.225e-02 | tau^2 win rhobar 1.205e+03
+wl      l=3 C0=4.195e-02 (non-I rows) | win rhobar 1.989e+01 | Fg 3.286e-01 | Wbar^a2 rhobar 2.459e-01 | tau^2 win rhobar 4.972e+02
+wl      l=5 C0=1.473e-02 (non-I rows) | win rhobar 1.608e+02 | Fg 2.647e-01 | Wbar^a2 rhobar 2.598e-01 | tau^2 win rhobar 3.891e+03
+wu      l=3 C0=4.352e-02 (non-I rows) | win rhobar 2.011e+01 | Fg 3.321e-01 | Wbar^a2 rhobar 6.362e-01 | tau^2 win rhobar 5.026e+02
+wu      l=5 C0=1.506e-02 (non-I rows) | win rhobar 1.743e+02 | Fg 3.300e-01 | Wbar^a2 rhobar 1.557e+00 | tau^2 win rhobar 4.068e+03

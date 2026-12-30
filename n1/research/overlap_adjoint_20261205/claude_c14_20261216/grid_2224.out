@@ -1,0 +1,52 @@
+## 4D SU(2) adjoint overlap (2, 2, 2, 4), J5 field alpha=0.0002, noise=0.0 seed=3, link (0, 0, 0, 0) mu=1, n=384
+   max chord over 6 plaquettes at z=0: 2.220e-16 (cap 1/120=8.333e-03); w(0)=1, w support theta<0.00833
+  grid h=0.00219, admitted points 251
+  log f range [-153.5236,-42.3515], v_min range [1.000e-300,4.205e-08], Wilson sum (1/2)Tr range [5.999799,6.000000] (span*beta/2 <= beta/4800 check: span=2.010e-04 <= 4.167e-04)  [18.1s]
+  beta=        0: log Phi_e=6.8134  log Phi^w=6.8134  |diff|=0.0000 <= beta/4800=0.0000
+  beta=        8: log Phi_e=6.8135  log Phi^w=6.8134  |diff|=0.0001 <= beta/4800=0.0017
+  beta=      100: log Phi_e=6.8147  log Phi^w=6.8134  |diff|=0.0013 <= beta/4800=0.0208
+  beta=     1000: log Phi_e=6.8267  log Phi^w=6.8134  |diff|=0.0133 <= beta/4800=0.2083
+  beta=     4800: log Phi_e=6.8773  log Phi^w=6.8134  |diff|=0.0639 <= beta/4800=1.0000
+  beta=    28800: log Phi_e=7.2011  log Phi^w=6.8134  |diff|=0.3877 <= beta/4800=6.0000
+  beta=   100000: log Phi_e=8.1904  log Phi^w=6.8134  |diff|=1.3770 <= beta/4800=20.8333
+  beta=    1e+06: log Phi_e=21.0920  log Phi^w=6.8134  |diff|=14.2786 <= beta/4800=208.3333
+   [18.1s]
+## 4D SU(2) adjoint overlap (2, 2, 2, 4), J5 field alpha=0.0002, noise=0.002 seed=3, link (0, 0, 0, 0) mu=1, n=384
+   max chord over 6 plaquettes at z=0: 7.426e-03 (cap 1/120=8.333e-03); w(0)=1, w support theta<0.00833
+  grid h=0.00219, admitted points 11
+  log f range [-37.8852,-37.8249], v_min range [3.913e-07,4.034e-07], Wilson sum (1/2)Tr range [5.999868,5.999918] (span*beta/2 <= beta/4800 check: span=4.960e-05 <= 4.167e-04)  [0.9s]
+  beta=        0: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0000
+  beta=        8: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0017
+  beta=      100: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0208
+  beta=     1000: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.2083
+  beta=     4800: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=1.0000
+  beta=    28800: log Phi_e=0.0595  log Phi^w=0.0596  |diff|=0.0001 <= beta/4800=6.0000
+  beta=   100000: log Phi_e=0.0593  log Phi^w=0.0596  |diff|=0.0002 <= beta/4800=20.8333
+  beta=    1e+06: log Phi_e=0.0135  log Phi^w=0.0596  |diff|=0.0460 <= beta/4800=208.3333
+   [0.9s]
+## 4D SU(2) adjoint overlap (2, 2, 2, 4), J5 field alpha=0.0, noise=0.002 seed=3, link (0, 0, 0, 0) mu=1, n=384
+   max chord over 6 plaquettes at z=0: 7.426e-03 (cap 1/120=8.333e-03); w(0)=1, w support theta<0.00833
+  grid h=0.00219, admitted points 11
+  log f range [-37.8847,-37.8245], v_min range [3.915e-07,4.036e-07], Wilson sum (1/2)Tr range [5.999868,5.999918] (span*beta/2 <= beta/4800 check: span=4.960e-05 <= 4.167e-04)  [0.9s]
+  beta=        0: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0000
+  beta=        8: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0017
+  beta=      100: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.0208
+  beta=     1000: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=0.2083
+  beta=     4800: log Phi_e=0.0596  log Phi^w=0.0596  |diff|=0.0000 <= beta/4800=1.0000
+  beta=    28800: log Phi_e=0.0595  log Phi^w=0.0596  |diff|=0.0001 <= beta/4800=6.0000
+  beta=   100000: log Phi_e=0.0593  log Phi^w=0.0596  |diff|=0.0002 <= beta/4800=20.8333
+  beta=    1e+06: log Phi_e=0.0136  log Phi^w=0.0596  |diff|=0.0460 <= beta/4800=208.3333
+   [0.9s]
+## 4D SU(2) adjoint overlap (2, 2, 2, 4), J5 field alpha=0.0, noise=0.0 seed=3, link (0, 0, 0, 0) mu=1, n=384
+   max chord over 6 plaquettes at z=0: 0.000e+00 (cap 1/120=8.333e-03); w(0)=1, w support theta<0.00833
+  grid h=0.00219, admitted points 251
+  log f range [-154.9648,-42.3515], v_min range [1.000e-300,4.205e-08], Wilson sum (1/2)Tr range [5.999799,6.000000] (span*beta/2 <= beta/4800 check: span=2.010e-04 <= 4.167e-04)  [17.6s]
+  beta=        0: log Phi_e=6.8134  log Phi^w=6.8134  |diff|=0.0000 <= beta/4800=0.0000
+  beta=        8: log Phi_e=6.8135  log Phi^w=6.8134  |diff|=0.0001 <= beta/4800=0.0017
+  beta=      100: log Phi_e=6.8147  log Phi^w=6.8134  |diff|=0.0013 <= beta/4800=0.0208
+  beta=     1000: log Phi_e=6.8267  log Phi^w=6.8134  |diff|=0.0133 <= beta/4800=0.2083
+  beta=     4800: log Phi_e=6.8773  log Phi^w=6.8134  |diff|=0.0639 <= beta/4800=1.0000
+  beta=    28800: log Phi_e=7.2011  log Phi^w=6.8134  |diff|=0.3877 <= beta/4800=6.0000
+  beta=   100000: log Phi_e=8.1904  log Phi^w=6.8134  |diff|=1.3770 <= beta/4800=20.8333
+  beta=    1e+06: log Phi_e=21.0920  log Phi^w=6.8134  |diff|=14.2786 <= beta/4800=208.3333
+   [17.6s]

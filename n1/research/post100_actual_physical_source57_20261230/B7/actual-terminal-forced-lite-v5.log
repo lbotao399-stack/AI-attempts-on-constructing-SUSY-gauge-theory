@@ -1,0 +1,6 @@
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.read_nonzero_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.unmarked_complement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

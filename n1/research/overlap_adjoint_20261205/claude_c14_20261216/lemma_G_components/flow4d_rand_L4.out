@@ -1,0 +1,13 @@
+## lg_flow.py 4d L=4 amp=0.05 nmodes=3 eps=0.01 tmax=2.0
+seed=1: max chord t=0 4.011347e-01 -> t=2.0 1.144200e-04; largest one-step change -3.445e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=0.6s]
+seed=2: max chord t=0 5.275532e-01 -> t=2.0 8.204567e-05; largest one-step change -2.005e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=1.1s]
+seed=3: max chord t=0 5.047188e-01 -> t=2.0 6.138264e-05; largest one-step change -3.570e-08 at t=2.00; steps with increase > 1e-12: 0/200  [t=1.7s]
+seed=4: max chord t=0 5.318865e-01 -> t=2.0 9.427611e-05; largest one-step change -3.015e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=2.3s]
+seed=5: max chord t=0 5.324980e-01 -> t=2.0 1.416834e-04; largest one-step change -2.487e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=2.9s]
+seed=6: max chord t=0 2.398009e-01 -> t=2.0 1.743792e-02; largest one-step change -1.827e-05 at t=2.00; steps with increase > 1e-12: 0/200  [t=3.5s]
+seed=7: max chord t=0 3.276829e-01 -> t=2.0 3.394964e-03; largest one-step change -6.899e-05 at t=2.00; steps with increase > 1e-12: 0/200  [t=4.1s]
+seed=8: max chord t=0 4.345137e-01 -> t=2.0 4.602197e-03; largest one-step change -8.974e-05 at t=2.00; steps with increase > 1e-12: 0/200  [t=4.7s]
+seed=9: max chord t=0 5.166794e-01 -> t=2.0 1.078671e-04; largest one-step change -2.747e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=5.3s]
+seed=10: max chord t=0 4.257665e-01 -> t=2.0 1.196701e-04; largest one-step change -1.628e-06 at t=2.00; steps with increase > 1e-12: 0/200  [t=5.8s]
+seed=11: max chord t=0 3.927836e-01 -> t=2.0 4.089965e-05; largest one-step change -1.630e-07 at t=2.00; steps with increase > 1e-12: 0/200  [t=6.4s]
+seed=12: max chord t=0 6.111208e-01 -> t=2.0 1.977909e-05; largest one-step change -1.777e-07 at t=2.00; steps with increase > 1e-12: 0/200  [t=7.0s]

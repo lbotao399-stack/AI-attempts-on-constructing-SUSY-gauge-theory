@@ -1,0 +1,14 @@
+d=2 L=16 model=noise amp=0.05 seed=3: max chord=0.1491  max m=0.1491  W=5*max m=0.7456 (admitted iff <=1/2)  |S|=2.9872  index=0
+identity S^2-1 = P+R_A+R_B1+K residual 2.04e-14; chi-parities (R_A even, R_B1 odd, K even) residuals 0.0e+00 0.0e+00 0.0e+00
+lambda_min(1+R) = 0.8288; lambda_min(W - R), lambda_min(W + R) = 0.4265, 0.4265; lambda_min(W^2 - R^2) = 0.2628
+gauge given : plaquette invariance 0.0e+00  A_g^2: mean 8.594 max 15.03
+gauge landau: plaquette invariance 1.5e-15  A_g^2: mean 0.001615 max 0.006147
+gauge axial : plaquette invariance 5.3e-15  A_g^2: mean 0.01804 max 0.09814
+eta=0.1  PG: given 94.8/94.8  landau 0.0977/0.0977  axial 0.209/0.209  | R_A: 0.0385/0.0401
+eta=0.5  PG: given 22.7/22.7  landau 0.0471/0.0471  axial 0.195/0.195  | R_A: 0.026/0.0276
+lambda_min(cd D*D - R_A - K + c0(R^2 + chi R^2 chi) - (-Delta)) = 0.07634   (cd=12)
+(F2-op) eta1=0.25 eta2=0.25 C1=9.6: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 46.2  landau 0.297  axial 0.666  
+(F2-op) eta1=0.10 eta2=0.40 C1=11.1: lambda_min(cd D*D + C1 m^2 + (2+8/eta2) A_g^2 - (1-eta1-eta2)(-Delta)) = given 32.4  landau 0.3  axial 0.56  
+t=0.10 k=4: <-Delta>=0.03934 4<D*D>=0.03842 off=0.000921 | -<K>_G=0.000291 -<R_A>_G=0.00078 | <m^2>_rho=0.017 | <A_g^2>_rho: given 8.59 landau 0.00161 axial 0.018
+t=0.20 k=4: <-Delta>=0.03934 4<D*D>=0.03842 off=0.000921 | -<K>_G=0.000291 -<R_A>_G=0.00078 | <m^2>_rho=0.017 | <A_g^2>_rho: given 8.59 landau 0.00161 axial 0.018
+t=0.30 k=16: <-Delta>=0.19 4<D*D>=0.1905 off=-0.000452 | -<K>_G=0.000306 -<R_A>_G=0.000716 | <m^2>_rho=0.017 | <A_g^2>_rho: given 8.59 landau 0.00161 axial 0.018

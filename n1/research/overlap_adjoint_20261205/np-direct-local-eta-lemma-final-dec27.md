@@ -1,0 +1,75 @@
+# Direct real-η local source lemma — final proposed proof and signed consequence
+
+Research-only. No repository or score edits. This is the preferred proof of the one-step (L) supplier from np-conditional-absolute-trace-coefficient-theorem-dec27.md. It supersedes reliance on outside-window conditional Gaussian-score regrouping. Sources and prior calculations: November PDF 693327be07b624cd7c98344da10f6c6bab533fbb, printed §§10.3–10.8 and 11–12; np-local-eta-window-row-derivative-supplier-dec27.md; np-fixed-sector-one-hit-packing-lemma-dec27.md including 14 exact finite checks and donor margin addendum; independent np-adiabatic-output-score-one-hit-derivative-provenance-dec27.md; np-adiabatic-source-word-reset-physical-normalization-dec27.md; np-fixed-box-to-selected-coefficient-K-tail-bypass-dec27.md. The local statement is conditional on the pinned original gauge/marked/trajectory estimates themselves. Independent audit of this new proof is still required; no claim of independent verification or published physical result.
+
+## 1. Exact finite same-window local deformation
+
+For a fixed admissible step and fixed physical output links, freeze the original sector lists, active/tree/frozen projection, predicates, t-thresholds, path and instruction data, predictor likelihood/branches, tag laws, clipping, reference geometry. In the actual normalized probability law vary each bare/input unit action and noise price by η times its **uniform actual** derivative of β times a bounded physical profile at the actual plaquette/bond or unit-row root. Use source profile at physical plaquette corners averaged exactly #880(1), noise physical bond midpoint or its signed orbit, and wave at original fixed coordinate site; any initial-anchor displacement from those roots is a recorded bounded/path relocation. This preserves Pin covariance under profile transformation. The loop action independent of β is unchanged, all β-scaled classical correction atoms marked on original paths. The local wave is fixed chiral P+ centered multiplier exp(η ż Tr(P+F)/2) wedge exp(−η ż (P+−1/2)F), preserving fixed-plus bra on every ket. It is not the occupied band projection. In the centered polynomial S_η=e^(η ż F/2)S; determinant/word derivatives are on literal original ordered pair/open lists. All physical bare W coefficients frozen; no altered measured row inside W.
+
+By November (10.9), weighted six-family completion minus physically weighted input/noise−output base equals
+
+  C_f = ⟨W,(F_c M*−M*F_f)X⟩
+        + 1/2 ⟨W,[M*F_f M−F_c M*M+N*F_n N−F_c N*N]W⟩,
+
+X=(e,Y), W=v⁰, F_f,F_c,F_n diagonal physical profile on fine/noise, coarse, complement roots. Thus **physical negative action derivative** is −β' times weighted six-family expression **plus +β' C_f**. This sign is from subtracting C_f in the action. Each commutator term is a literal profile difference on actual M/N row path and test; independent exact rational check passed. For uniform f=1 each elementary difference vanishes. Add C_f as a new optional output-dependent scalar family with those exact rooted paths/selectors, not a refit. Its regular weak size p g² times physical first-distance moment after multiplying β', rare/long tails retain old compulsory support and decay.
+
+Add/sub selected affine squares with their own row weights as (10.15). At baseline precision A=P L*L P+I−P and j=P L*f. For each original row z let ε_z=(β'/β)f(z), actual physical root/weight. On real η near zero
+
+  A_η=P Σ_z (1+η ε_z)L_z*L_z P+I−P,
+  j_η=P Σ_z (1+η ε_z)L_z*f_z.
+
+All principal compressions retain original Gram rows crossing window. Since |β'/β|≤C g² and |f|≤1, A_η and all compressions have the same finite-L two-sided spectral bounds up to fixed factors uniformly in sector and period. Row-weighted derivatives retain actual support; Lemma10.5 proof gives absolute L row/column decay, native path and direction derivative weights. One marked row δ_zA,δ_zj carries g² and g²t respectively, with bounded first/second rooted distance moments after spare rates. No derivative of predicates, tree, likelihood or geometry.
+
+Use exactly original principal windows (10.18), R̃_η,u=(A_η|O_i+uI)^−1 column, C_η=(R̃_η+R̃_η*)/2, ā_η=−R̃_η* j_η. Derivative δ_zR_O=−R_O δ_zA|O R_O with same exponential estimates from (10.21); E_{η,u}=(A_η+uI)R̃_η,u−I vanishes identically inside column window for all η, so outside derivative retains spanning distance ≥c b and old e^-cb rate (10.22). Mean residual derivative similarly from original identity with R̃*−A⁻¹. Thus (10.24) ordered logdet and ratio series can be differentiated on their literal labels, one marked row. C_η has **the identical finite covariance window range** at all η, and every covariance/mean/precision dependency is within the original Gram/window query list. Uniform profile f=1 simply scales active A,j by β_η/β, leaves mean and inactive identity unchanged, rescales covariance by β/β_η, giving exactly Components §2 original common-β derivative. No extra covariance-score insertion is added.
+
+## 2. Strict chart and predicate margins, verified on source
+
+November (10.28) states L(0)a_lin+f₁=0 **on every original row**, including signed orientation/channel, not just sum. Therefore multiplying row z by any bounded relative weight preserves this flat null identity. Lemma10.8 proof of (10.31) estimates A a_lin+j by original rowwise truncation O(p t e^-cb) and actual affine-vs-flat Taylor O(p t²); bounded (1+η ε_z) weights multiply the same estimates, f deterministic independent of normalized V directions. Hence for A_η,j_η we have exactly the same bound
+
+  max_{|I|≤6,i∈O_e} |∂^I(A_η a_lin+j_η)_i|
+       ≤ C_L b^C t(t+e^-c_L b).
+
+Active/frozen identity completion unchanged; remote no-frozen conditions of donor remain exactly. The inverse-window identity in Lemma10.8 proof then yields (10.29) for ā_η with its same rate, using original boundary distance, weighted gap and derivative row sums. Thus the deterministic copied-field comparison and its weak logarithms remain within the old margin uniformly for small real η.
+
+Lemma10.8(2) states original strict conclusions for every stipulated **full required list**: fine plaquette radius<δ_fine t/2, noise bond radius<W0 t/2, prescribed analytic predictor branch (including larger frame/connector stencils and surrounding plaquettes), and broad chart plateau. The preserved mean estimate and same comparison Gaussian length g=y^-1/2 give these same strict margins, with at most a fixed decrease of δ_L in the auxiliary interior profile. The original actual physical partitions (10.10) remain unchanged; a common choice of smaller auxiliary plateau can be taken before varying η, with its raw companion retained exactly. All fine required rows, nondefault noise seeds and actual output flags use original physical arguments U,V, so their decisions do not depend on the artificial local β except through integration values. Lemma10.8(3) limiting sensitivities and (10.20)/(10.21) higher inverse derivatives have same weak t factors and proper root direction weights. This verifies every type of good-region chart tested in donor table; it says nothing about unused coordinates and no change to that restriction.
+
+At hard arguments use original (12.6) mixed held/free coordinates, holding physical U and all hard predicate arguments fixed, with η-dependent ā and covariance only in the normalized density and unheld smooth map. Mixed derivative is ordinary Gaussian score/mean velocity; δ covariance O(g²), δmean O(pg²t), relative to g gives pg²; six fixed link derivatives products of original inverse/window derivatives, one η hit. No derivative across a hard indicator or contour. On failed remote/default branches use original compulsory seed/large-Z event; score values compact or fixed inverse-t powers absorbed by (12.8) reduced seed rate. Extra profile C_f and local noise score on protected regular rows have p t² times β' by two weak factors and full required stencil. On hard/long paths retain actual flags and true-length reserves. This is the same output-dependent local-factor class treated in Components §3 and independently in one-hit memo. Field-independent normalized bond derivative from e_β=O(β^-1) (Components §2) is exact; no untracked source factor.
+
+## 3. Original factorization, source/root norms, trace scalar
+
+Literal Lemma11.1 pp145–148 direct enumeration: the old chain 20r halo contains r/20 window, r/100 matrix entry range,11r geometry test; every dependency window includes all crossing rows/branch answers. A selected seed/K that changes a decision intersects the affected recorded query. The lemma explicitly permits completion outside support by any agreeing data and reconstructs full sector in both directions. For the η-deformed reference above geometry identical, C_η entries have original finite range and same recorded data, so each component's normal marginal and coefficient derivative are determined by its old complete support. Extra optional C_f family uses original transport path halos and no unrecorded selection. Disjoint components have zero cross entries for every η, and frozen-Haar/tag laws unchanged. Therefore exact finite expanded integrand factorization is the **same** original component construction with added optional marked family; derivative hits exactly one original factor, window row/entry or local wave map, anchored at its original source root. No conditional score trails across unrelated components and no uniform cancellation after deleting different outside tests are required. This is the key simplification.
+
+Uniform f=1 recovers original δ derivative of actual coefficients. Keep baseline flat determinant reference fixed: common β scaling of active A moves the identical scalar −½dim_active log(β_η/β) between determinant and s_β factor, with original frozen deficits completing the count. Local derivatives of these branch-dependent factors remain on their actual active/frozen roots. Do not discard a profile-dependent trace term as globally constant: in the independent fixed-reference check it is exactly Σ_{i,z}[f(z)−f(i)]Tr((B_zΓ)ii), and local-reference determinant derivative retains the corresponding actual row labels. Only genuinely field-independent normalizer/η-alone extracted scalar drops connected; η+W joint source scalar never dropped. This prevents a false local normalization cancellation.
+
+Finite product derivative, δ(e^φ−1)=e^φ δφ, is literal original subset plus one distinguished label (both original h selected/unselected variants), with protected default factor kept intact. If regrouping these alternatives changes root, use exact f(o0)d+f(o1)hd=f(o0)(1+h)d+[f(o1)−f(o0)]hd; second retains old complement rare/flag, so not unprotected weak score. Original tree sums pp.154–159 and Marked §3 distinguished occurrence apply with one cost pg²; unchanged other factors use old absolute weights, not multiplied by p per untouched factor. Full row windows/query closure, including if new path meets actual deciding seed/K, joins existing selected components only. First and second spatial moments cost fixed polynomial in b, old cover and true path length paid by spare rates. Thus one-hit rooted absolute coefficient and output-hit sums in old regular six-derivative norm are ≤p_s g_s² (and p_s|ż| for wave), with matched spectator norms, rare flagged gain upon integrated transport. Raw flagged restoration atom value can be O(t') and must retain seed gain next step.
+
+Differentiate original Reset scalar/affine subtractions on actual label; t'⁻² Hessian reads compensated by t'² literal clover. Actual short clover alignment per root gives uniform derivative d_loc' via translation/signed placement. Unit Scl response corrections, G shift and W short/padded opposite copies are exact local add/sub at same anchor, signed masks/flag discrepancies retained; multiplying both by common f(root) preserves identity. No inhomogeneous kinetic fit and no derivative of source normalizer. Physical bare W installed before auxiliary maps, whose filled-bra normalization holds for arbitrary ket; all marked inverse/word hits carrying W label are joined at their original paths, not independently normalized.
+
+Consequently in the same fixed-history marked representation the exact localized-vs-uniform output difference is
+
+  R_s(f)=Σ_{o,z}[f(z)−f(o)] K_{o,z} + original bounded root-relocation differences,
+
+with every hit z on the actual recorded support and R_s(1)=0 termwise. In old shifted profile norm ρ̃_s=b_q a_q L^(-ν(s−q)),
+
+  ||R_s||_{2,s}≤p_s g_s² a_s/ρ̃_s.
+
+First-gradient neutral V3 read zero by exact linear Pin from #880 §2 on multi-label operations and scalar profile; charged V3 excluded. P3/P4 at constant f zero. Independent finite algebra verified 14 exact rational identities; this analytic proof additionally uses the old packet estimates and exact source labels, not those finite checks alone. The direct deformation establishes the conditional (L) supplier without the previously ambiguous cross-component outside-window score regrouping.
+
+## 4. Strongest signed consequence and residual scope
+
+Under original pinned conditional packet estimates, and if independent audit accepts the new exact deformed-support/source/Reset proof above, the propagation theorem np-conditional-absolute-trace-coefficient-theorem-dec27.md applies in each eligible fixed #880 box. It gives for fixed separated free-normalized curvature scalar reader W_q and r=a_q:
+
+  lim_q g_q^-2 lim_N cov_N(P_N(f_r),W_{N,q})
+     = +1/32 cov_0(B(f),B(g)),
+
+B=Σ_{μ<ν,a}Fraw², g_q²=4/β_q. Sign positive because exact physical source derivative −β_N' P_N and retained unit action derivative −β_{q'}' Scl; derivative ratio positive tends one. Unit coefficient: physical color T_a=−iσ_a/2, prescribed metric |iσ|=1, half clover square =1/8 component square, SD Fraw=√β clover gives g²/32. #880 trace (2) multiplies +3/π². Hence
+
+  b_{d,q}/g_{d,q}² → −3/(16π²),
+
+because actual Algebra trace bosonic part is −b B/2 in same q/phase convention. The K-tail bypass (separate note) gives selected-volume limit of this algebraic coefficient, conditionally to per-box calibration and common #981 eligible fibre; no many-η uniform volume estimate. Then exact compact physical Ward relation gives
+
+  κ_ref/(o_q g_q²) → +1/π²
+
+in native raw-component curvature-square convention (canonical quarter-square accordingly +1/(4π²)). This is a leading physical quantum-action comparison, not formal twist matching.
+
+The strongest current status is a **proposed conditional proof**, with the new direct η lemma and prior normalization/volume steps now explicit. No additional unidentified outside-window regrouping or global d estimate appears necessary if direct construction is accepted. Remaining gap is independent audit that original donor strict-margin extensions and support/Reset/source-label identities apply exactly as claimed, and that old exact compact κ relation uses these same physical normalized fields. No all-order equality, actual higher-order coefficient, or beyond-all-orders difference proved. No grade or repository change.

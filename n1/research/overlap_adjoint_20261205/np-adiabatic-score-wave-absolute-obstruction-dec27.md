@@ -1,0 +1,27 @@
+# Independent adiabatic local score / wave-bra calibration audit
+
+Research-only. The question is matching a specified bare plaquette source of #880, not differentiating an already normalized coarse action. Existing exact covariance composition and source-marked comparison are useful but not a complete derivative supplier.
+
+## Exact normalized-history identity
+
+Let X_s denote the old history states, with normalized transition K_s^η(y|x) and normalized microscopic μ_η. Assume differentiability, common integration domain and ordinary boundary estimates (or exact finite signed integrals). For a final observable F_η, let H_s(y)=E_η[F_η|X_s=y] with later transition parameters held fixed. D_s=∂η log K_s. Then
+∂η E[F]=Cov(F,∂η log μ_η)+Σ_s E[F D_s]+E[∂η F].
+Normalization gives E[D_s|X_{s+1}]=0, not E[F D_s]=0. A massless Pfaffian sign issue is avoided in formal positive Gaussian comparison, but the actual derivative score may need derivative of densities directly at zeros, rather than log there.
+
+For a Gaussian transition with conditional mean m_s(x), covariance C_s(x), holding x fixed, exact
+E[F D_s | x] = (∂η m_s)· E[∇ H_s(Y)|x] + (1/2)(∂η C_s):E[∇² H_s(Y)|x].
+This follows differentiating Gaussian Fourier transform or integration by parts, and survives singular support if derivative is restricted to fixed support. A coordinate wave pushforward Y→Y+δv(Y) contributes E[δv·∇H_s]. If F itself has an η-dependent physical source representation, E[∂ηF] is additional. Sending wave move through the mark normalization may cancel a common scalar but cannot be concluded merely from zero read of the variation row.
+
+## Even a vanishing affine kinetic read is insufficient
+
+For one translation-invariant Gaussian blocking Y=A X+ξ, C=A C0 A*+R (X and ξ independent, here C0 and R unit normalized), the coarse covariance at inverse coupling β is C/β. Differentiating along both β-dependent distributions gives −C/β², while differentiating microscopic law with kernel frozen gives −(C−R)/β². Difference −R/β² is nonzero. If R is bounded analytic at p=0 while C has massless pole, derivative of inverse propagator difference is analytic higher-derivative P R P. Thus affine kinetic read vanishes, yet fixed local separated profiles generically distinguish the two covariance variations. For a centered quadratic profile pair G=2Tr(W C W' C), exact difference proportional to Tr(W R W' C)+Tr(W C W' R); this is not forced to vanish by affine read. The prior exact telescope in np-signed-kinetic-telescoping-same-q-shape-dec27.md concerns relative normalized shape, where common kinetic factor cancels: the present absolute scalar amplitude needs the noncanceling source factor.
+
+For local test θ, even knowing exact constant-η integrated equality only compares Σ_x source_x. An arbitrary root divergence J_x−J_{x−e} sums to zero but has weighted sum Σ_x(θ_x−θ_{x+e})J_x; it therefore survives local profile derivative. Scalar parity and low-dimension vector classification might eliminate dimension-3 even divergence in the continuum, but that elementary algebra alone is no rooted estimate on actual blocked derivative labels, nor on coincident source subtractions. The source transport must preserve actual roots and labels.
+
+## Possible sufficient approach
+
+Stop the microscopic→intermediate derivative comparison at t=q+K, where a_t/a_q=L^{-K}→0 but β_t/β_q→1 (K=o(β_q)). At complete free constant-beta model the accumulated artificial noise R_t is bounded analytic in scale-t coordinates, and the difference of microscopic frozen-kernel versus moving-normalization inverse covariance is P_t R_t P_t. At physical momenta ∼a_q^-1, its relative effect is O((a_t/a_q)^2) on transverse propagator, assuming uniformly bounded derivative of R_t and continuum free norm. This suggests derivative-kernel changes need not contaminate *leading* calibration if stopped before physical observation scale, rather than matching at q directly. To turn this into actual theorem need (i) adiabatic rootwise source θ transport to intermediate t, (ii) local derivative of actual density along selected fit and masks, with exact same-history kernel score/wave/source variation, (iii) tested estimate of the entire score sum after downstream source transport, o(leading physical scalar pairing) uniformly in q,K,N, and (iv) absolute scalar free amplitude transport into #880 #953 common physical source scheme. The existing normalized E hybrid and separated grade2 O relative profile theorem do not establish this new scalar marked derivative. Cauchy small derivative of unmarked residual controls its scalar integrated analytic function in actual parameter, not independently labeled local derivatives unless the theorem supplies a polydisk/rooted norm.
+
+Status: HOLD absolute trace/action calibration. The above identities isolate what positive conditional normalization actually proves and what additionally must be controlled. No absolute κ or beyond-all-orders statement.
+
+Research-only conditional working note under Li Botao; exact raw regulator and source conventions retained. Any conditional +1/π² raw-normalized Born matching requires the still-unverified rootwise derivative label/support-weighted bound and selected-volume trace calibration. A mass-gap-based spectral all-scale obstruction requires an actual mass gap and spectral threshold assumptions, not proved here. No absolute physical coefficient, genuine beyond-all-orders term, different-family certification, or score claim.

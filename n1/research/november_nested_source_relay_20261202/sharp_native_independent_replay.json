@@ -1,0 +1,28 @@
+{
+  "arithmetic": "integers and fractions; cyclotomic polynomial identities",
+  "checks_by_suite": {
+    "full_temporal_mean_pairs": 756,
+    "full_wilson_polynomial_identities": 40,
+    "fundamental_plaquettes": 39852,
+    "hard_gauge_products": 24,
+    "immutable_source_blobs": 4,
+    "larger_phase_classes": 12,
+    "literal_paths": 6642,
+    "normalization_identities": 10,
+    "original_mass_cap_checks": 3,
+    "plaquette_counts": 4,
+    "thermal_plaquette_cases": 6804,
+    "thermal_shift_cases": 2268
+  },
+  "counted_exact_assertions": 56419,
+  "literal_edge_traversals": {
+    "3": 324,
+    "9": 104976
+  },
+  "literal_path_counts": {
+    "3": 81,
+    "9": 6561
+  },
+  "scope": "Finite native-path, full Wilson trial-vector, Haar-fiber-product and thermal-seam replay. No physical Haar integral, all-depth induction, or Lean proof.",
+  "status": "passed"
+}

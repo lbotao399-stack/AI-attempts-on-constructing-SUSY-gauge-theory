@@ -1,0 +1,123 @@
+== 2D SU(2) adjoint N=18 amp=0.1 c=3 (M=6)
+  ReDinv-1               2.02e-13
+  A-(1+ixY)^-1           6.73e-14
+  Dfl^-1-(1+iK/c)        6.81e-14
+  Dhat^-1-(1+iY/c)       1.99e-13
+  (I-a)                  4.26e-13
+  (I-b)                  3.93e-13
+  A-s_c D_c              4.07e-15
+  R-R*                   3.90e-13
+  Y/c-Kbo-R              3.92e-13
+  A^-1-(1+is(Kbo+R))     5.85e-13
+  Abar-g_sc(Dbar)        3.77e-15
+  c              3.000000
+  x              0.500000
+  s              1.500000
+  normR          1.421187
+  normKbo        6.954920
+  normY_over_c   7.123956
+  xnormY         10.685935
+  sminA          0.093174
+  sminAbar       0.095418
+  sminDbar       0.142319
+  sminD          0.045349
+  bound1         10.732623  12.611979
+  bound2         109.834564  109.834564  10.539666
+  bound3         10.685935  12.564161
+  normA_Abar     0.223995
+  normZ          0.474714
+  gap|Hbar|      0.710060
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 2.27e-13  ||R(U^g)-Gc R Gc*|| = 3.74e-13  ||Kbo(U^g)-Gc Kbo Gc*|| = 2.08e-13
+== 2D SU(2) adjoint N=18 amp=0.1 c=9 composite (M=2)
+  ReDinv-1               2.02e-13
+  A-(1+ixY)^-1           3.70e-14
+  Dfl^-1-(1+iK/c)        3.22e-14
+  Dhat^-1-(1+iY/c)       2.58e-13
+  (I-a)                  3.09e-13
+  (I-b)                  2.01e-13
+  A-s_c D_c              2.77e-15
+  R-R*                   1.39e-13
+  Y/c-Kbo-R              2.01e-13
+  A^-1-(1+is(Kbo+R))     3.65e-13
+  Abar-g_sc(Dbar)        1.79e-15
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          1.310615
+  normKbo        1.190515
+  normY_over_c   1.772298
+  xnormY         3.190137
+  sminA          0.299115
+  sminAbar       0.422874
+  sminDbar       0.643180
+  sminD          0.045349
+  bound1         3.343198  4.723876
+  bound2         5.592134  5.592134  2.798595
+  bound3         3.190137  4.502033
+  normA_Abar     0.676709
+  normZ          0.670073
+  gap|Hbar|      0.284865
+  telescope ||R - sum_j (c_j/c) Q R_j Q*|| = 3.50e-14   ||R_j|| = 1.421187 1.291877
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 4.40e-14  ||R(U^g)-Gc R Gc*|| = 9.78e-14  ||Kbo(U^g)-Gc Kbo Gc*|| = 2.76e-14
+== 2D SU(2) adjoint N=18 amp=0.2 c=3 (M=6)
+  ReDinv-1               8.37e-13
+  A-(1+ixY)^-1           7.10e-14
+  Dfl^-1-(1+iK/c)        2.48e-13
+  Dhat^-1-(1+iY/c)       2.08e-13
+  (I-a)                  9.88e-13
+  (I-b)                  9.79e-13
+  A-s_c D_c              3.88e-15
+  R-R*                   1.00e-12
+  Y/c-Kbo-R              1.01e-12
+  A^-1-(1+is(Kbo+R))     1.49e-12
+  Abar-g_sc(Dbar)        1.18e-14
+  c              3.000000
+  x              0.500000
+  s              1.500000
+  normR          7.184465
+  normKbo        16.723889
+  normY_over_c   12.964308
+  xnormY         19.446462
+  sminA          0.051355
+  sminAbar       0.039832
+  sminDbar       0.059688
+  sminD          0.024059
+  bound1         19.472156  35.882455
+  bound2         630.299060  630.299060  25.130640
+  bound3         19.446462  35.862531
+  normA_Abar     0.336700
+  normZ          0.507268
+  gap|Hbar|      0.401244
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 1.66e-13  ||R(U^g)-Gc R Gc*|| = 1.15e-12  ||Kbo(U^g)-Gc Kbo Gc*|| = 7.94e-13
+== 2D SU(2) adjoint N=18 amp=0.2 c=9 composite (M=2)
+  ReDinv-1               8.37e-13
+  A-(1+ixY)^-1           4.20e-14
+  Dfl^-1-(1+iK/c)        9.35e-14
+  Dhat^-1-(1+iY/c)       2.72e-13
+  (I-a)                  5.85e+02
+  (I-b)                  5.85e+02
+  A-s_c D_c              3.56e-15
+  R-R*                   7.81e+15
+  Y/c-Kbo-R              3.91e+15
+  A^-1-(1+is(Kbo+R))     7.03e+15
+  Abar-g_sc(Dbar)        2.68e-01
+  c              9.000000
+  x              0.200000
+  s              1.800000
+  normR          4683921176291324.000000
+  normKbo        2072358812827147.000000
+  normY_over_c   2.214169
+  xnormY         3.985504
+  sminA          0.243366
+  sminAbar       0.000000
+  sminDbar       0.000000
+  sminD          0.024059
+  bound1         4.109044  12773087901272362.000000
+  bound2         18853222644691335509187110109184.000000  87834842085163722918236868575232.000000  9372024438997356.000000
+  bound3         3.985504  12161303980413248.000000
+  normA_Abar     1.004718
+  normZ          0.880448
+  gap|Hbar|      0.142000
+  telescope ||R - sum_j (c_j/c) Q R_j Q*|| = 1.28e+02   ||R_j|| = 7.184465 4683921176291203.000000
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 4.84e-14  ||R(U^g)-Gc R Gc*|| = 6.84e+15  ||Kbo(U^g)-Gc Kbo Gc*|| = 4.56e+15
+[time 71.2 s]

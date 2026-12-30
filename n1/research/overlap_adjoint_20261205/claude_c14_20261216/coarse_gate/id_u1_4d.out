@@ -1,0 +1,60 @@
+== 4D free N=4 c=2 (M=2)
+  ReDinv-1               6.23e-15
+  A-(1+ixY)^-1           2.83e-15
+  Dfl^-1-(1+iK/c)        6.38e-15
+  Dhat^-1-(1+iY/c)       3.99e-15
+  (I-a)                  1.20e-15
+  (I-b)                  3.45e-15
+  A-s_c D_c              2.82e-15
+  R-R*                   7.11e-15
+  Y/c-Kbo-R              4.16e-15
+  A^-1-(1+is(Kbo+R))     5.81e-15
+  Abar-g_sc(Dbar)        1.73e-15
+  c              2.000000
+  x              0.666667
+  s              1.333333
+  normR          0.055242
+  normKbo        1.000000
+  normY_over_c   1.000000
+  xnormY         1.333333
+  sminA          0.600000
+  sminAbar       0.600000
+  sminDbar       0.707107
+  sminD          0.382683
+  bound1         1.666667  1.740323
+  bound2         2.777778  2.777778  1.885618
+  bound3         1.333333  1.406990
+  normA_Abar     0.068301
+  normZ          0.331295
+  gap|Hbar|      1.000000
+== 4D U(1) N=4 amp=0.2 c=2 (M=2)
+  ReDinv-1               8.77e-15
+  A-(1+ixY)^-1           4.63e-15
+  Dfl^-1-(1+iK/c)        6.08e-15
+  Dhat^-1-(1+iY/c)       3.45e-15
+  (I-a)                  9.16e-16
+  (I-b)                  1.29e-15
+  A-s_c D_c              4.49e-15
+  R-R*                   7.53e-15
+  Y/c-Kbo-R              3.90e-15
+  A^-1-(1+is(Kbo+R))     6.09e-15
+  Abar-g_sc(Dbar)        2.20e-15
+  c              2.000000
+  x              0.666667
+  s              1.333333
+  normR          0.326392
+  normKbo        0.959558
+  normY_over_c   1.162906
+  xnormY         1.550541
+  sminA          0.541993
+  sminAbar       0.615820
+  sminDbar       0.721547
+  sminD          0.337154
+  bound1         1.845042  2.059040
+  bound2         2.636892  2.636892  1.847883
+  bound3         1.550541  1.714600
+  normA_Abar     0.222355
+  normZ          0.388912
+  gap|Hbar|      0.823436
+  gauge covariance: ||A(U^g)-Gc A Gc*|| = 5.75e-15  ||R(U^g)-Gc R Gc*|| = 6.15e-15  ||Kbo(U^g)-Gc Kbo Gc*|| = 2.26e-15
+[time 3.9 s]

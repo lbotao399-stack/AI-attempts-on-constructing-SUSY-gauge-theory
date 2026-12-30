@@ -1,0 +1,21 @@
+N=48 beta=20.0 V=5308416 #Lo=702 alpha+Y=0.39096
+  sup n/eps^2=0.9862  sup Y_eps/eps=0.9852 (<= 2 sup n/eps^2 = 1.9725)
+  sup pi/eps=2.5199  pi(1/beta)*beta=0.7740  3/(pi^2 (alpha+Y))=0.7775
+  check n <= eps/(1-eps) Y_eps: max ratio=1.0000
+  IR: N^2 v_min=2.4665  pi(v_min)/v_min=1.2600  n(v_min)/v_min^2=0.4931
+N=64 beta=20.0 V=16777216 #Lo=2150 alpha+Y=0.39091
+  sup n/eps^2=0.9859  sup Y_eps/eps=0.9853 (<= 2 sup n/eps^2 = 1.9719)
+  sup pi/eps=2.5206  pi(1/beta)*beta=0.7600  3/(pi^2 (alpha+Y))=0.7776
+  check n <= eps/(1-eps) Y_eps: max ratio=1.0000
+  IR: N^2 v_min=2.4669  pi(v_min)/v_min=1.2603  n(v_min)/v_min^2=0.4930
+N=64 beta=40.0 V=16777216 #Lo=546 alpha+Y=0.39091
+  sup n/eps^2=0.9859  sup Y_eps/eps=0.9853 (<= 2 sup n/eps^2 = 1.9719)
+  sup pi/eps=2.5206  pi(1/beta)*beta=0.7819  3/(pi^2 (alpha+Y))=0.7776
+  check n <= eps/(1-eps) Y_eps: max ratio=1.0000
+  IR: N^2 v_min=2.4669  pi(v_min)/v_min=1.2603  n(v_min)/v_min^2=0.4930
+N=96 beta=40.0 V=84934656 #Lo=2562 alpha+Y=0.39087
+  sup n/eps^2=0.9857  sup Y_eps/eps=0.9854 (<= 2 sup n/eps^2 = 1.9714)
+  sup pi/eps=2.5212  pi(1/beta)*beta=0.7500  3/(pi^2 (alpha+Y))=0.7777
+  check n <= eps/(1-eps) Y_eps: max ratio=1.0000
+  IR: N^2 v_min=2.4672  pi(v_min)/v_min=1.2606  n(v_min)/v_min^2=0.4929
+time 4.4s

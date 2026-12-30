@@ -1,0 +1,48 @@
+{
+  "operator": "Li Botao",
+  "integrator": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-05 Asia/Shanghai",
+  "publication_parent": "f4b67f9de02348fc877ae50cb2dc4aeb08f2d1b5",
+  "scientific_input": "959d2f934e23b7d6f068c6b246a52325e4cc9261",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/12455162c24c/susy-lattice/n1/research/november_nested_source_relay_20261202/verify_cell_low_modes.py",
+    "--source-root",
+    "/workspace/scratch/12455162c24c/rg-work/source_cache",
+    "--json"
+  ],
+  "exit_code": 0,
+  "matches_independent_replay_bytes": true,
+  "file_sha256": {
+    "cell_low_modes_and_exact_elimination.md": "8dd7a2dfa08dcc28e1cabba48336e99a9e038ac4f1255fa65e656ba18aec8914",
+    "verify_cell_low_modes.py": "4f5d1c0306a03db4179a3717a311bdad793b49153078d99ad2c81611ed919789",
+    "cell_low_modes_sources.json": "7b6597f0a28731ff091d6baa7012408d4818b7b48434ef141af54870c71bae7c",
+    "cell_low_modes_independent_review.md": "b4972303baa57d19992f515f8bd09362f28335bc919435b1eccbf45bb4545303",
+    "cell_low_modes_independent_replay.json": "e7397bfa7d397be29983effc645cfb351c65c47bca9915e468f85f2456ec714a"
+  },
+  "result": {
+    "arithmetic": "exact rational matrices and polynomials",
+    "checks_by_suite": {
+      "complete_oriented_source_borders": 24,
+      "empty_low_complete_borders": 3,
+      "full_spin_orientation_checks": 3,
+      "heat_count_rational_constants": 4,
+      "high_compression_constants": 4,
+      "immutable_source_blobs": 7,
+      "neumann_endpoint_eigenvectors": 3,
+      "orthogonal_noncommuting_fixtures": 3,
+      "overlap_constant_identities": 32,
+      "overlap_reverse_triangle_cases": 400,
+      "singular_saturation_contact_negative_controls": 1,
+      "walk_block_frobenius_bounds": 630,
+      "walk_diagonal_trace_bounds": 84,
+      "witness_lowmode_overlap_bounds": 6
+    },
+    "counted_exact_assertions": 1204,
+    "scope": "Finite uniformization-walk, constant, overlap and complete oriented source-border replay; no physical Haar integration, arbitrary-depth induction or Lean proof.",
+    "status": "passed"
+  },
+  "scope": "All-field low-mode count and pointwise full-source high elimination; no integrated low-sector control or score."
+}

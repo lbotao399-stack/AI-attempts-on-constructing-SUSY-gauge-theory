@@ -1,0 +1,403 @@
+spectral SHA256 1e4ca5cdb67ad560d2e4ff64375edbf1a612a3d4494c71125b78519b574531d7
+transport SHA256 b5ea2d467741379f8e76b71ce89d47064429ef5ec0c16d2612636dde871c9d65
+actual_pf_client ZIP SHA256 b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+base SHA256 verified 13
+donor SHA256 verified 42
+port SHA256 verified 2
+later SHA256 verified 42
+frozen SHA256 verified 42
+manifest pins verified 9 mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+supplier ZIP SHA256 ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd
+frozen additional original files 3
+donor additional original files 3
+later additional original files 3
+supplier Majorana d8e6458c2a95b08ce34835db61d3c88901fbe85b786d7d5870bffc95c8a67d48
+supplier Ordered 0494a94f68961ac07eb5ab61f15ba485da41e314dd5e9ec53dec1145d8911297
+supplier Laplace ea98bc29c09f2b8d2ed088a611ae0c1f3b38a9ae2aeb0e3fb2afdc829b0f4f62
+dependency Signs audits 7 output SHA256 353a6750c4eaf70de9077f3decf058b31d3c2bcffa5ab0102a2f655e79497e7b
+dependency PFCore audits 7 output SHA256 e31489d30cbe781ac3c47309f57f9fea062cc54e84b6e9dfae7ec3317c9554cc
+dependency Coordinate audits 8 output SHA256 ef7b90a5e5b14aac8a43bf15faccf9f743a4a115aa0f0e451c16b31bc493d5f3
+dependency Charge audits 13 output SHA256 72f23489ee506e1089fb7060914e28f4d443ce9afed6615c45a3083371923335
+dependency Orientation audits 7 output SHA256 a34c633c39b2ab55bf648df4286597594ea6caafb0811dadccee09e81758efd0
+dependency Flow audits 9 output SHA256 790c97c566b17cfba2d79fc4061781ba1c4b24008e66e13a9c5448bed222747d
+dependency Exponential audits 9 output SHA256 d8ae6fba333de653c4c88e77dfe9176096259b1ffe9bf3471ebc09b50386d9e3
+dependency Action audits 11 output SHA256 f95827863fdf31109569f72472e59cb871f7a9da8afdec570d2451f0ad45849c
+dependency Unique audits 4 output SHA256 645c54b2f2878804107ce079862281ea4234641128e99da8b574cd8f67f8fd63
+dependency Source audits 6 output SHA256 da6188e8ae980a5598e29bea460654128737995d5f04d7bed330b3a40f9ff5c4
+dependency Polynomial audits 8 output SHA256 7cc8d39b7471fc85c6ab3bc068db02f4437d7836bcd7f947091afacfcc4c3144
+dependency Flat audits 6 output SHA256 73a5a5fd9d52220e4ca4b436ccb3865615d13e92bd02934175f109f861a3c55b
+dependency FullSlots audits 23 output SHA256 c723f4e878908bdfe896a6011b8c6e65aa88ffcb0727c9a31a826ecca76994c3
+dependency Direct audits 16 output SHA256 d03224f3d457b29b10d1c675c3240758ff6cb0fb004626fa06e3a528de47b388
+dependency Wilson audits 12 output SHA256 f0d69ec548fc60e275d3442d89ecf3b582f5a7e68a3c8150c7c5839fa168a2d8
+dependency LatticeClient audits 14 output SHA256 8c3821ac83b6e123f1b0af86493bedb260a711634bce0f844340a7bd369d82a8
+dependency LinkSigns audits 8 output SHA256 26c39e0031513cb464275b8e033dab71eec95901d47c0cce3d581758e4252a98
+dependency modules 17 audits 168
+dependency TensorBound audits 8 output SHA256 282d0378927b296514697e36b1d54847c5d73598bbb4460dd5a581c15761eefe
+dependency Pauli audits 22 output SHA256 51f0a939bf8837bcd8360f615af60a1020829397e3b97fc0619520bd749990dc
+dependency Rotate audits 8 output SHA256 5ff4ba9cb2460e5cb5db08003b30629bdd5c776e7c97d4048bc314e3ff2b8579
+dependency FieldBasis audits 15 output SHA256 86255028f12f38c8fb960c679a0ad11c25af7546075235a2b0c54386509517e0
+dependency FockTransport audits 18 output SHA256 c8f94bb424a8e714ef3ed0ec05ffad08256bee497f7f929084358dde5e7516c2
+dependency Collar audits 35 output SHA256 d7b884d6ecb9b012f6eefb12658c158fd27b979d137aa773b790c9783ae3ee1b
+dependency Gate audits 12 output SHA256 ec38d3fe7c77152a823e7241d723ac707ceb5678ce76c31085b89f9859520da0
+dependency Support audits 10 output SHA256 ce02ae51ff91c3b614f220f092d947a0ab9d75dc699324778c4310750e3f5344
+dependency Integral audits 9 output SHA256 6606376a49a2ab4b3683d9d792c9e55caf5fec19bfef9353c431119f4f129cbb
+dependency Extract audits 4 output SHA256 33d70075ab47870316f3a65892c1f9bf317497f2df5834fe29f453d96b60bd99
+dependency Coefficients audits 5 output SHA256 a3429c45689bd21dbacad20db8c847cd842cdfb9eecee26d86889b300745fc73
+dependency modules 11 audits 146
+dependency Modes audits 8 output SHA256 22c0505666a95eec87b6cd8f70ae72ee652507231b6d8efe7c053625d9e05d9c
+dependency Diagonal audits 5 output SHA256 63335fa2a3de69e394b8b61bfcdc13a8a6ee65232e027cf03bbf24a14fd06a0a
+dependency Pair audits 12 output SHA256 115a9c9e4fb7bdcf816c9c8f6f3ad10246635b028e6bc4781b55e11e388e03f3
+dependency Power audits 12 output SHA256 9bc24d4a7fe2339afd17365f683636510afb046098e387656b3666b9d172b28e
+dependency ExpansionPoly audits 4 output SHA256 b7522c8325e58e74da50fe143ae08d7b889582e3e4840536e4bfa6c670f34505
+dependency Kramers audits 17 output SHA256 3dec45db133cfa42e1e026fc3fb6d7b8862e5c13a9ca4dd0761a0fd2d8491112
+dependency LatticeModes audits 17 output SHA256 2b76e7550ecb102ee49a0f50c2219b87aa2781e0af3278c0e0b76b1251d9fddb
+dependency Factor audits 13 output SHA256 3382d067ab1ffdd4bbe64240cdee5ba06a08f5858f7497e70a0514fa2d7c4808
+dependency Supported audits 4 output SHA256 15b4ebdc0676013e895eebf37cf6ac69b196ea209dee88fe675cafeddc0ddb0e
+dependency Vacuum audits 14 output SHA256 4d69446929a18202e0096199355685256a599c80df6f0ec3d3c4c0c183a17666
+dependency Counting audits 8 output SHA256 a0bfe4a01b5364bbfec043a34ad5dd1a7a0a9457ef7de8c51f5792a0bd1cc9b7
+dependency Free audits 3 output SHA256 1a0658d5aa040505e83f0c2e1e7d112250457e6ff77fb36af28dfe57a90c8d08
+dependency Partition audits 8 output SHA256 080179d38303c2165b62c9e5d2291b8298d4e0b5750004a5e5470baacd3cb019
+dependency Leading audits 8 output SHA256 5c05dc598094b34bea309679adc4f99dd60575fe71498c61add92fd03ebfda93
+dependency Bounds audits 6 output SHA256 178e8aaae13c0147b23d399bfcfdde6f498dac51cf8da1680c5100a3e83c3b67
+dependency Chiral audits 12 output SHA256 7e41a044d92dca92667eaa33ab0640794dfabd3625c3319a02c8d0a201917f68
+dependency TraceIndex audits 3 output SHA256 5ae2ff9b4e45e38b477783e5ed2247914ffa39efa22cbf8ecbc3888dfcba3738
+dependency Sector audits 7 output SHA256 8e8b2b1eea2aaa9d78aa49843d0b2bb17c6e3383784c3bd36a089871a8e9249c
+dependency modules 18 audits 161
+original YM theorems 0 audited declarations 6
+'YM.CF.Fock.pf_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fock.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Lat.periodic_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.WilsonFrame.gw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Lat.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Safe.polar_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 49 newly compiled supplier objects
+Cubical 8b7ecb0adc74d46cc836721b364090b02debab2e607c3b4d2803dc7adc10cc3c 11
+'Torus.explicitPrimitive' depends on axioms: [propext, Quot.sound]
+'Torus.evenUniform' depends on axioms: [propext, Quot.sound]
+'Torus.seamClasses' depends on axioms: [propext, Quot.sound]
+'Torus.closedCurl' depends on axioms: [propext, Quot.sound]
+'Torus.changeClosed' depends on axioms: [propext, Quot.sound]
+'Torus.changeFlux' depends on axioms: [propext, Quot.sound]
+'Torus.reduceClosed' depends on axioms: [propext, Quot.sound]
+'Torus.transversal' depends on axioms: [propext, Quot.sound]
+'Torus.classify' depends on axioms: [propext, Quot.sound]
+'Torus.reduceFlat' depends on axioms: [propext, Quot.sound]
+'Torus.classifyFlat' depends on axioms: [propext, Quot.sound]
+QSeam cc699a853497d59dcafb679fb61a594190ad45f61e6e934cf803a04afcc5dc95 audits 14
+'Actual1655.EvenFlux.hol_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_fund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_pauli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_ad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.hol_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.faces_sym' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.square_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.links_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.links_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.links_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.links_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+SheetPeriods 5df2db33177606560e94e030c75d6f0d6ace33685d6a8b03b3eecebc80176b8e audits 8
+'Actual1655.EvenFlux.sheets_sym' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.sheets_shift' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.sheets_closed' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.sheets_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sheets_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.faces_closed' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.faces_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.faces_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intertwine 09429496086d38393b9af719a1002211c9aeecd7dc7f2af2d2d74d929b01c2f3 audits 6
+'Actual1655.EvenFlux.across_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.across_polarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.across_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.across_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.read_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.symbol_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+MixedFourier 87855cec793f82dd8557264ee3e541a157da50a27b643834cd27bd578c7b671a audits 8
+'Actual1655.EvenFlux.periodic_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.mixed_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.mixed_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.rowPhase_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.rowPhase_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.rowPhase_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.mixed_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.mixed_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaveSlots 668acf2dff35b0e9bd6f03a9249aaad02fa915f7d9336835828017c498847163 audits 4
+'Actual1655.EvenFlux.column_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.column_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.read_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.complete_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+ColorKernel 7ff1d225bce25604c69619f637c8acf59a3499254a94ef7d0dcad196c0232c2e audits 4
+'Actual1655.EvenFlux.fiber_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.no_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.no_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.no_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChangeFaces 914bf3041f124a5bd738e5936166b51c72bb01a7cc944a3f28e557221fede2cf audits 34
+'Actual1655.EvenFlux.central_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sign_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sign_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sign_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.step_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.travel_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.square_parity' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.change_symmetric' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.change_twice' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.corrected_sign_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_eq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flip_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_trace_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_real_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_stripped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cohomologous_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.change_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+TorusBridge 8924f7cdf6f2be4974d87395d3770aa6af4e9cd63de8fdc651c1f2b8ff731ab8 audits 11
+'Actual1655.EvenFlux.reorder_injective' depends on axioms: [Quot.sound]
+'Actual1655.EvenFlux.tick_next' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.tick_last' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.go_step' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.reorder_change' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.reorder_sheets' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.reorder_closed' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.sheet_reduce' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.period_structure' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.sheet_representative' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.same_periods_iff' depends on axioms: [propext, Quot.sound]
+PeriodChange 1fe96b6a0acbe6b6e35090dbf795444da38991cdb2d724560ebae33660ae1075 audits 10
+'Actual1655.EvenFlux.bitZ_xor' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.bitZ_injective' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.slice_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.slice_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.slice_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.period_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.period_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.periods_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sheetBits_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.sheets_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EvenAnchor 9133c709583af3bb6636da0771c6cda8e5b1f80f3717ee8e202d193d49d99ee3 audits 4
+'Actual1655.EvenFlux.effective_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.links_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flat_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.flat_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+SeamChoice 6fe24e46dd79af154aac5a4e4c57a14d7855e9e4997697733925a66bae7eb225 audits 8
+'Actual1655.EvenFlux.form_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.form_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.bits_injective' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.reconstruct' depends on axioms: [propext]
+'Actual1655.EvenFlux.clear_seams' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.resonant_seams' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.reconstruct_faces' depends on axioms: [propext, Quot.sound]
+Resonance 039ae8bdc5e2bf1ed33e1bfb791814e2c970c08cadf3a2c02362df3fef7df30d audits 5
+'Actual1655.EvenFlux.periodic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.zero_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.unit_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.resonance_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.one_resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reduction ab8df2d8981e2e6e60201e35309bca221505aa41dd861e03327a635afa3bfc9f audits 5
+'Actual1655.EvenFlux.regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.det_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.small_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shifted_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.lift_from_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutLabels 5a74766141c995a56d5e37537f49a4c1c2199d5acf122bcb4800de863026e689 audits 8
+'Actual1655.EvenFlux.cut_data_valid' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_assignment' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_faces' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_effective_x' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_effective_y' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_effective_z' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutSpin bb573b13105547a08a4351fde70c61e5054104babea7bc7e6bfffbbb97cbef95 audits 9
+'Actual1655.EvenFlux.cut_sin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_rw_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutLambda_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutG_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutG_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutG_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutS2_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutS2_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutS2_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutPath 1bf7cb52dc41ae1487f6203a9773a0cab4caa0bf0c92628877f4720221b2484c audits 17
+'Actual1655.EvenFlux.turn_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_fund' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_pauli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.turn_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPhase_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPhase_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cutPath_nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalEven 341a89001bf12ccac839fe3225d965a97faa330ff7216152e5164a9a35c0d9d3 audits 11
+'Actual1655.EvenFlux.sheet_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.to_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.every_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.unique_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.from_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.actual_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.regular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.regular_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.exceptional_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.exceptional_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 17 modules 166 audits
+SmallRank 6b4c6c4354967b96c3fa47d8e9b12c1329993d439362b6282a841c25a154e769 audits 3
+'Actual1655.EvenFlux.kernel_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.kernelDim_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ParityNear cc95baf291e6dcd2500fcf0907814cd0ec27d50cfeb025e718d9435aba15a820 audits 4
+'Actual1655.EvenFlux.density_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.parity_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.nullity_le_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.nullity_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+LiftTest bcf7c2c5137b6e2443031f299877264dbbe1b6e24ac6fb3fc0cd10ea679a302a audits 9
+'Actual1655.EvenFlux.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_spec' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_table' depends on axioms: [propext, Quot.sound]
+'Actual1655.EvenFlux.cut_regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_positive_of_frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_positive_of_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_positive_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.cut_positive_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3 modules 16 audits
+{
+  "binary_ranks_d0_d1_d2": [
+    15,
+    45,
+    45
+  ],
+  "charge_pf": 1,
+  "compensated_lift_checks": 2484,
+  "dependent_pairs": 46,
+  "meshes": 16,
+  "nonzero_even_decompositions": 210,
+  "nonzero_even_nullity_four": [
+    "001011",
+    "010101",
+    "011110",
+    "100110",
+    "101101",
+    "110011",
+    "111000"
+  ],
+  "nonzero_even_nullity_zero": [
+    "000001",
+    "000010",
+    "000011",
+    "000100",
+    "000101",
+    "000110",
+    "000111",
+    "001000",
+    "001001",
+    "001010",
+    "010000",
+    "010001",
+    "010100",
+    "011000",
+    "011001",
+    "011111",
+    "100000",
+    "100010",
+    "100100",
+    "101000",
+    "101010",
+    "101111",
+    "110000",
+    "110100",
+    "110111",
+    "111011",
+    "111101",
+    "111110"
+  ],
+  "nonzero_even_pf_order_degree_by_nullity": {
+    "0": [
+      0,
+      96
+    ],
+    "4": [
+      2,
+      66
+    ]
+  },
+  "odd_labels_outside_family": 28,
+  "plane_order": "12 13 14 23 24 34",
+  "side": 2,
+  "spin_pencil_shapes": 15,
+  "sympy": "1.14.0",
+  "trivial_flux_nullities": [
+    0,
+    8
+  ],
+  "wilson_blocks": 256
+}
+{
+  "entry_i_j_t2": {
+    "001011": [
+      0,
+      2,
+      "3*I/8"
+    ],
+    "010101": [
+      0,
+      2,
+      "3/8"
+    ],
+    "011110": [
+      0,
+      2,
+      "I*(-3 + 2*sqrt(3))*(1 - I)/4"
+    ],
+    "100110": [
+      0,
+      2,
+      "-3/8"
+    ],
+    "101101": [
+      0,
+      2,
+      "3/4 - sqrt(3)/2"
+    ],
+    "110011": [
+      0,
+      2,
+      "I*(3 - 2*sqrt(3))/4"
+    ],
+    "111000": [
+      0,
+      2,
+      "3/8"
+    ]
+  },
+  "reversed_sine_checked": true,
+  "side": 2
+}
+PASS exact symbolic checks

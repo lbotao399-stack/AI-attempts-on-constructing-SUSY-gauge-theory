@@ -1,0 +1,24 @@
+R3 (PREF 768, v 0.1549) log beta= 40.0 ed=0.5: ell_S1(beta^-1/2)=4.744e+04 (log3 9.80) lP=9.58e+04 lm=4.74e+04 lh=3.48e+05
+R3 (PREF 768, v 0.1549) log beta= 60.0 ed=0.5: ell_S1(beta^-1/2)=9.573e+08 (log3 18.82) lP=1.91e+09 lm=9.57e+08 lh=6.26e+09
+R3 (PREF 768, v 0.1549) log beta= 70.0 ed=0.5: ell_S1(beta^-1/2)=1.367e+11 (log3 23.34) lP=2.71e+11 lm=1.37e+11 lh=8.6e+11
+R3 (PREF 768, v 0.1549) log beta= 80.0 ed=0.5: ell_S1(beta^-1/2)=1.957e+13 (log3 27.86) lP=3.86e+13 lm=1.96e+13 lh=1.19e+14
+R3 (PREF 768, v 0.1549) log beta=100.0 ed=0.5: ell_S1(beta^-1/2)=4.042e+17 (log3 36.90) lP=7.83e+17 lm=4.04e+17 lh=2.35e+18
+R3 (PREF 768, v 0.1549) log beta=150.0 ed=0.5: ell_S1(beta^-1/2)=2.550e+28 (log3 59.54) lP=4.54e+28 lm=2.55e+28 lh=1.38e+29
+R3 ed=0.50 theta=30: first log beta=69.50, ell=3^23, window [0.917, 1) x beta^-1/2 (t_lam 0.00522, t_def 0.917, t_S1 0.0102)
+R3 ed=0.05 theta=10: first log beta=83.00, ell=3^28, window [0.778, 1) x beta^-1/2 (t_lam 0.000332, t_def 0.778, t_S1 0.000322)
+R3L (PREF 768, v 0.1162) log beta= 40.0 ed=0.5: ell_S1(beta^-1/2)=4.744e+04 (log3 9.80) lP=1.1e+05 lm=4.74e+04 lh=3.48e+05
+R3L (PREF 768, v 0.1162) log beta= 60.0 ed=0.5: ell_S1(beta^-1/2)=9.573e+08 (log3 18.82) lP=2.2e+09 lm=9.57e+08 lh=6.26e+09
+R3L (PREF 768, v 0.1162) log beta= 70.0 ed=0.5: ell_S1(beta^-1/2)=1.367e+11 (log3 23.34) lP=3.11e+11 lm=1.37e+11 lh=8.6e+11
+R3L (PREF 768, v 0.1162) log beta= 80.0 ed=0.5: ell_S1(beta^-1/2)=1.957e+13 (log3 27.86) lP=4.42e+13 lm=1.96e+13 lh=1.19e+14
+R3L (PREF 768, v 0.1162) log beta=100.0 ed=0.5: ell_S1(beta^-1/2)=4.042e+17 (log3 36.90) lP=8.94e+17 lm=4.04e+17 lh=2.35e+18
+R3L (PREF 768, v 0.1162) log beta=150.0 ed=0.5: ell_S1(beta^-1/2)=2.550e+28 (log3 59.54) lP=5.08e+28 lm=2.55e+28 lh=1.38e+29
+R3L ed=0.50 theta=30: first log beta=69.50, ell=3^23, window [0.917, 1) x beta^-1/2 (t_lam 0.00522, t_def 0.917, t_S1 0.0102)
+R3L ed=0.05 theta=10: first log beta=83.00, ell=3^28, window [0.778, 1) x beta^-1/2 (t_lam 0.000332, t_def 0.778, t_S1 0.000322)
+RH1 (PREF 256, v 9.673) log beta= 40.0 ed=0.5: ell_S1(beta^-1/2)=1.206e+04 (log3 8.55) lP=1.21e+04 lm=4.74e+04 lh=3.48e+05
+RH1 (PREF 256, v 9.673) log beta= 60.0 ed=0.5: ell_S1(beta^-1/2)=2.424e+08 (log3 17.57) lP=2.42e+08 lm=9.57e+08 lh=6.26e+09
+RH1 (PREF 256, v 9.673) log beta= 70.0 ed=0.5: ell_S1(beta^-1/2)=3.455e+10 (log3 22.09) lP=3.46e+10 lm=1.37e+11 lh=8.6e+11
+RH1 (PREF 256, v 9.673) log beta= 80.0 ed=0.5: ell_S1(beta^-1/2)=4.940e+12 (log3 26.60) lP=4.94e+12 lm=1.96e+13 lh=1.19e+14
+RH1 (PREF 256, v 9.673) log beta=100.0 ed=0.5: ell_S1(beta^-1/2)=1.017e+17 (log3 35.65) lP=1.02e+17 lm=4.04e+17 lh=2.35e+18
+RH1 (PREF 256, v 9.673) log beta=150.0 ed=0.5: ell_S1(beta^-1/2)=6.383e+27 (log3 58.28) lP=6.38e+27 lm=2.55e+28 lh=1.38e+29
+RH1 ed=0.50 theta=30: first log beta=79.00, ell=3^26, window [0.86, 1) x beta^-1/2 (t_lam 0.00105, t_def 0.86, t_S1 0.000717)
+RH1 ed=0.05 theta=10: first log beta=90.25, ell=3^30, window [0.939, 1) x beta^-1/2 (t_lam 0.000118, t_def 0.939, t_S1 4.59e-05)

@@ -1,0 +1,14 @@
+R1 log beta= 38.4 ed=0.50: ell_S1(t=beta^-1/2)=6.249e+01 (log3 3.8) l1=62.5 lh=1.6e+05 lt=6.81e+06 | th=10: ell_T(beta^-1/2)=3^14 | th=30: ell_T(beta^-1/2)=3^14
+R1 log beta= 38.4 ed=0.05: ell_S1(t=beta^-1/2)=1.976e+01 (log3 2.7) l1=19.8 lh=5.04e+04 lt=2.15e+06 | th=10: ell_T(beta^-1/2)=3^14 | th=30: ell_T(beta^-1/2)=3^14
+R1 log beta= 40.0 ed=0.50: ell_S1(t=beta^-1/2)=9.228e+01 (log3 4.1) l1=92.3 lh=3.48e+05 lt=1.52e+07 | th=10: ell_T(beta^-1/2)=3^15 | th=30: ell_T(beta^-1/2)=3^14
+R1 log beta= 40.0 ed=0.05: ell_S1(t=beta^-1/2)=2.918e+01 (log3 3.1) l1=29.2 lh=1.1e+05 lt=4.79e+06 | th=10: ell_T(beta^-1/2)=3^15 | th=30: ell_T(beta^-1/2)=3^14
+R1 log beta= 50.0 ed=0.50: ell_S1(t=beta^-1/2)=1.063e+03 (log3 6.3) l1=1.06e+03 lh=4.62e+07 lt=2.25e+09 | th=10: ell_T(beta^-1/2)=3^18 | th=30: ell_T(beta^-1/2)=3^17
+R1 log beta= 50.0 ed=0.05: ell_S1(t=beta^-1/2)=3.362e+02 (log3 5.3) l1=336 lh=1.46e+07 lt=7.12e+08 | th=10: ell_T(beta^-1/2)=3^18 | th=30: ell_T(beta^-1/2)=3^17
+R1 log beta= 60.0 ed=0.50: ell_S1(t=beta^-1/2)=1.238e+04 (log3 8.6) l1=1.24e+04 lh=6.26e+09 lt=3.34e+11 | th=10: ell_T(beta^-1/2)=3^21 | th=30: ell_T(beta^-1/2)=3^20
+R1 log beta= 60.0 ed=0.05: ell_S1(t=beta^-1/2)=3.914e+03 (log3 7.5) l1=3.91e+03 lh=1.98e+09 lt=1.06e+11 | th=10: ell_T(beta^-1/2)=3^21 | th=30: ell_T(beta^-1/2)=3^20
+R1 log beta= 80.0 ed=0.50: ell_S1(t=beta^-1/2)=1.709e+06 (log3 13.1) l1=1.71e+06 lh=1.19e+14 lt=7.36e+15 | th=10: ell_T(beta^-1/2)=3^27 | th=30: ell_T(beta^-1/2)=3^27
+R1 log beta= 80.0 ed=0.05: ell_S1(t=beta^-1/2)=5.405e+05 (log3 12.0) l1=5.41e+05 lh=3.77e+13 lt=2.33e+15 | th=10: ell_T(beta^-1/2)=3^27 | th=30: ell_T(beta^-1/2)=3^27
+R1 log beta=150.0 ed=0.50: ell_S1(t=beta^-1/2)=5.817e+13 (log3 28.8) l1=5.82e+13 lh=1.38e+29 lt=1.17e+31 | th=10: ell_T(beta^-1/2)=3^49 | th=30: ell_T(beta^-1/2)=3^48
+R1 log beta=150.0 ed=0.05: ell_S1(t=beta^-1/2)=1.840e+13 (log3 27.8) l1=1.84e+13 lh=4.37e+28 lt=3.69e+30 | th=10: ell_T(beta^-1/2)=3^49 | th=30: ell_T(beta^-1/2)=3^48
+R1 log beta=400.0 ed=0.50: ell_S1(t=beta^-1/2)=6.333e+40 (log3 85.5) l1=6.33e+40 lh=1.64e+83 lt=2.26e+85 | th=10: ell_T(beta^-1/2)=3^125 | th=30: ell_T(beta^-1/2)=3^124
+R1 log beta=400.0 ed=0.05: ell_S1(t=beta^-1/2)=2.003e+40 (log3 84.5) l1=2e+40 lh=5.18e+82 lt=7.14e+84 | th=10: ell_T(beta^-1/2)=3^125 | th=30: ell_T(beta^-1/2)=3^124

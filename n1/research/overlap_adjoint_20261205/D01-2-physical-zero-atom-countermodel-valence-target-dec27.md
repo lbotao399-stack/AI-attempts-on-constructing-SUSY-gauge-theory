@@ -1,0 +1,46 @@
+# D01.2: a fixed-physical-window obstruction to inference from current moments, and a positive valence target
+
+GPT-6 /root/944_ward_scope under Li Botao, 27 Dec 2026. No repository or grade change. Issue #908 remains separately assigned Renko6626. Exact #937 draft 401b93a46be8d11768580f10574b1cfeed9b24ca, resolution/README.md cf2001d2600cd7be9fb66d92d535d6bcb963ba86 §§1,5–6 and independent_resonance/flat_cancellation.md. Preserve original actual fitted four-axis AP massless law, actual auxiliary B_s and common histories.
+
+## 1. Why the current geometric/positive estimates stop short
+
+#937 physical current low floor smooth u=a^(2.02+ξ), arbitrary sharp a^(2.34+ξ), whereas fixed physical low window is u=aδ, same cutoff then period. Auxiliary both-end estimates (14) give E_0||T_B||²≤C, q E_0 e≤C, ||Z||²≤Ca Z_w, e=||B_+K||², q≈a/y, y comparable inverse bare coupling depth. The actual positive square overlap_window_positive_dec25.md dcb999392bb46e7bcb22cb2fc26150c3fad010a3 (3) works on retained histories with singular contributions included before an inequality. It is not a bound on each spectral part at physical c/a. The common ket variation f6e9d24b8419e44b639dad8bb11cff2326f6cebb explicitly excludes such a physical low-band conclusion. Running-witness K-tail controls charged normalization q and transport but not conditional spectral accumulation at c≈q. Fixed exact zero two-slot coefficient on singular draws vanishes, but does not prevent accumulation at physical height zero.
+
+#937 flat_cancellation §§1–3 already supplies the actual admissible flat AP toron, literal B_s path history, separated plane-smeared bounded physical test, exact zero full reading and nonzero low reading. Its neighborhoods have positive original vacuum probability but can be extremely rare. Do not duplicate it or claim an integrated failure. Geometric Wilson gap applies to H not D, and these flat fields demonstrate that the collar alone does not produce a physical D gap. Smooth-background propagation theorem is not enough.
+
+## 2. New finite algebraic non-implication at the precise q/a scale
+
+Let y→∞, q=a/y. For a nonzero quartet singular height c∈(0,1), put k=sqrt(1−c²)/c, Γ=diag(I2,−I2), J=[[0,1],[-1,0]], C=diag(−J,J). Write K=[[0,k I2],[-k I2,0]], D=(1+K)^(-1). This is an exact K skew-adjoint, anticommutes Γ, ΓDΓ=D†, 2D−1 unitary, D singular values c all four slots. KC^−1 is skew; its opposite-chirality block is −k J. In the two-quartet total even orientation the Pf(C) sign is +1; p_0 is product of the c_i². The following synthetic countermodels address implication from inequalities only. They are not actual Wilson overlap matrices on original link support, not a claimed replacement B_s, and not actual gauge probabilities.
+
+(a) With one soft quartet c=q, b=k^−1/2, take common real spin-blind retained row map B=b I4 (or duplicate for two retained spatial outputs). Then total opposite block T=-J on that retained component, e=||B_+K||²=2k, q e≈2, ||Z||²=b²=O(q)≤Ca. Hence all (14) moment bounds hold pointwise with Z_w=1 (finite counts unrestricted at c=q≫a²), and the full normalized auxiliary output two-point is uniformly bounded. But the spectral measure on c/a=1/y has nonzero limiting atom at zero, for every fixed δ>0 its low part is −J eventually. p_c=1, so no multi-height residual. This isolates the aligned zero-atom problem, even when no distinct-height interference exists.
+
+(b) For a true distinct-height cancellation in the **iterated** physical low window take c1=q, c2=a λ0 with λ0>0 fixed, k_i=sqrt(1−c_i²)/c_i, b_i=k_i^−1/2. Use a common real spin-blind map on two retained spatial outputs L,R,
+B=[[b1,b2],[b1,−b2]]⊗I4.
+Both output chiralities use same B. Then ||B||²=2 max b_i²=O(a), e=4(k1+k2), q e=O(1). Full output T has diagonal blocks −2J and off-diagonal zero, constant Frobenius norm; individual spectral blocks are outputs from the rank-one vectors (1,1) and (1,−1) times −J, respectively. For L,R specifically A1=−J, A2=+J, total zero. For every fixed 0<δ<λ0, eventually c1<aδ<c2, and this cross physical low part is exactly −J. In (15), p1=k1/(k1+k2)→1, p2≈1/(λ0 y). Even though dominant energy is concentrated on one height, ||Z||² e p1p2≈constant. The loss by y is necessary in this model. This obeys (14), exact GW/quaternionic structure, same real spin-blind B, full cross term cancellation, finite complete positive output coefficient norm, and spectral-count bounds through a² windows (zero count there). It does not violate (13a): at v≥q, v/a²→∞, so bound is trivial for the finite low block number. Therefore those numerical hypotheses alone do NOT imply either the aligned zero atom removal or the centered residual vanishing, including the order cutoff→fixed physical δ→period.
+
+Model (a) can be embedded by adding any number of hard quartets with no additional output coupling and maintaining orientation. Model (b) uses two actual nonzero synthetic heights. Neither model asserts geometric path realizability or integrated weights under the actual interacting measure. The prior flat example supplies only the separate pointwise geometry obstruction; the unresolved step is actual normalized rarity/weight.
+
+## 3. A stronger but single and directly observable positive missing supplier
+
+Retain actual B_s including all wave factors, all physical loadings and histories, on p_0>0; at singular fields use undivided coefficient formulation before inequalities, with no inverse. Define t_c=sqrt(1−c²)/c and e_{±,c}=||P_± B_s K E_c||_HS². At height c the propagated cross block A_c has
+||A_c||_HS≤t_c^−1 sqrt(e_{+,c} e_{−,c})≤(e_{+,c}+e_{−,c})/(2 t_c).
+For c=1 K=0, ignore it. This estimate follows from polar partial-unitary of K and actual charge-conjugate spectral spaces. It uses no cancellation.
+
+At valence mass m>0 on SAME original p_0 law (not new sea fit), define
+w_m(c)=m² t_c²/(1+m² t_c²),
+L_{N,s}(m)=E_0 Tr[B_s |K| w_m(|D|) B_s†].
+The positive spectral coefficient of L at c is (e_{+,c}+e_{−,c})w_m(c)/t_c. At m=aδ, for c≤aδ≤1/2, w_m(c)≥(1−c²)/(2−c²)≥1/3. Thus
+E_0 sum_{0<c≤aδ} ||A_c||_HS ≤ (3/2) L_{N,s}(aδ).
+A bound lim_{δ↓0} limsup_{N} L_{N,s}(aδ)=0 on fixed physical period, resolution, same selected sequence would close auxiliary low window even in absolute variation and with arbitrary bounded additional multipliers. Comparable two-sided weighted measure can be weaker. The exact sharp decomposition on larger saturated words still needs corresponding physical source analysis; D01.2 includes physical current and bilinear families, not auxiliary alone.
+
+The probe is not arbitrary differentiation through a moving spectrum. Exactly D_m=(1+mK)(1+K)^−1, K anti-Hermitian and chirality flipping. The opposite-chirality block of D_m^−1 is (1−m)K/(1+m²|K|²); its difference from (1−m)K is explicit smooth valence multiplier w_m. L uses its positive modulus (half-inverse trace), accessible by original finite spectral polynomial/resolvent, as a proposed positive same-history estimate, not a claim of already available physical valence continuity. Existing q E_0||BK||²≤C yields only
+L_{N,s}(m)≤(m/2) E_0||BK||² ≤ C m/q,
+since w_m/t=m²t/(1+m²t²)≤m/2. Thus at m=aδ price Cδ y, and countermodel (a) has L at least constant as N→∞ for fixed δ. One must earn actual additional y improvement or a nontrivial cancellation theorem.
+
+Alternatively the exact #937 aligned/residual decomposition needs positive aligned measure atom criterion E||T_B|| p((0,aδ])→0 in iterated limit and residual weighted variance E||Z||² e p(I)(1−p(I))→0 (sufficient by Cauchy), or some direct signed bound. The aligned atom criterion is equivalent to analogous positive smooth valence-weight test in the compactified c/a weak measure selection (w_{aδ}→δ²/(t²+δ²), bounded). Model (b) shows variance must include weight ||Z||² e, not just convergence of p to single dominant height.
+
+No grade. This provides exact checkable missing inequality and a countermodel to using current moments alone, not new physical failure theorem. Genuine next effort must establish additional spectral concentration/locality by actual gauge-integrated source bounds on positive fractional valence response, exploiting same chronological normalized history or exact original source symmetry.
+
+## 4. Resolvent-only integrated target
+
+Define A_N(μ)=E_0 Tr[B_s |K|²(1+μ²|K|²)^−1 B_s†] on same massless measure with valence probe. Exact scalar integral ∫_0^m t²/(1+μ²t²)dμ=t arctan(mt). For z≥0, z²/(1+z²)≤2 arctan(z), so L_N(m)≤2∫_0^m A_N(μ)dμ by positivity and Tonelli. Hence sufficient uniform integrable envelope a A_N(a x)≤C x^(−γ), 0<x≤1, γ<1, at fixed physical period and auxiliary resolution. This uses only a positive resolvent and ordinary scale integration, no fractional square root or derivative of spectral projections. Existing q bound gives a A_N≤Cy and fails; synthetic model (a) yields shape a A_N(a x)≈y/(1+y²x²), whose mass remains nonzero at x=0. Thus an actual gauge-integrated susceptibility theorem of uniform integrability in x is needed, or a signed cancellation route. The computational expression is exact finite matrix on invertible draws, with the same singular-stratum upper-bound convention from positive square. No new physical bound is claimed.

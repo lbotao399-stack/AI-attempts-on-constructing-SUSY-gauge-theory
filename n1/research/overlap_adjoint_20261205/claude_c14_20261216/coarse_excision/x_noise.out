@@ -1,0 +1,7 @@
+L=12 s0=0.050 s1=0.020 df=0.0005 seed=1: f*=3.20158  min|eig H(f*)|=5.72e-10
+low eig H: [-9.0584e-01 -8.9055e-01 -8.5539e-01  1.9000e-04]  H': [-0.90764 -0.88611 -0.84749  0.00842]
+mu=1.928e-04 mu'=8.423e-03  sgn flip of lowest mode: False  N(mu1)=1 N'=1  local bounds 250 262  max eps=0.071  sum eps^2=0.1332  max omega_p=1.999
+P=1                LHS=2.0493e-02 | L'(actual mu): RHS=2.021e+03 ratio=1.014e-05 | L'_X: a=2.639e-01 c_ref=9.878e-01 c_crude=1.0 RHS_ref=2.273e+00 ratio=0.009 RHS_crude=2.291e+00 ratio=0.0089
+P=12 low D(U')     LHS=1.4690e-03 | L'(actual mu): RHS=2.618e+02 ratio=5.610e-06 | L'_X: a=1.590e-02 c_ref=1.900e-01 c_crude=1.0 RHS_ref=3.159e-01 ratio=0.005 RHS_crude=1.268e+00 ratio=0.0012
+P=8 free low       LHS=9.7521e-04 | L'(actual mu): RHS=1.226e+02 ratio=7.951e-06 | L'_X: a=1.053e-02 c_ref=7.842e-02 c_crude=1.0 RHS_ref=1.464e-01 ratio=0.007 RHS_crude=1.216e+00 ratio=0.0008
+[t=1.3s]

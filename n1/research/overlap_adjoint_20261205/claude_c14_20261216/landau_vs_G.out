@@ -1,0 +1,6 @@
+L=2 n=8: sup <s,C s>/<s,G s>  all: 1.0000
+L=3 n=96: sup <s,C s>/<s,G s>  all: 1.0596   dist>=1 (32 links): 0.9691
+L=4 n=432: sup <s,C s>/<s,G s>  all: 1.1460   dist>=1 (216 links): 1.0003
+L=5 n=1280: sup <s,C s>/<s,G s>  all: 1.1928   dist>=1 (768 links): 1.0017   dist>=2 (32 links): 0.9994
+L=6 n=3000: sup <s,C s>/<s,G s>  all: 1.2306   dist>=1 (2000 links): 1.0057   dist>=2 (216 links): 1.0000
+time 6.0s

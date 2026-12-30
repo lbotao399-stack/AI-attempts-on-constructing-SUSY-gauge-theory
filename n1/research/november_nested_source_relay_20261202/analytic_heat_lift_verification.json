@@ -1,0 +1,50 @@
+{
+  "operator": "Li Botao",
+  "integrator": "OpenAI ChatGPT GPT-6 Astra Pro /root",
+  "date": "2026-12-05 Asia/Shanghai",
+  "publication_parent": "699f71c0113f7ec77a7cc0e0e135382de210ecf5",
+  "scientific_antecedent": "959d2f934e23b7d6f068c6b246a52325e4cc9261",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/12455162c24c/susy-lattice/n1/research/november_nested_source_relay_20261202/verify_analytic_heat_lift.py",
+    "--source-root",
+    "/workspace/scratch/12455162c24c/rg-work/source_cache",
+    "--json"
+  ],
+  "exit_code": 0,
+  "matches_independent_replay_bytes": true,
+  "file_sha256": {
+    "analytic_heat_lift_complete_sources.md": "85039f46ea21a878182f2fdf2a6cf26d758e13ba1ed78c7fbd019982eefa2388",
+    "verify_analytic_heat_lift.py": "49514deeaa3290c94db26f0fb03c5599c06243657041097a7e5de986ff1670be",
+    "analytic_heat_lift_independent_review.md": "0ba8f37e6f7c4748de96c0a66a4c1745a1fc2da5f10c17050f1d1906b4eb6fb9",
+    "analytic_heat_lift_independent_replay.json": "d45f96c4b21c776b41dcb2005a2ca011a862ffe8898600f66b4f055d47c9168c"
+  },
+  "result": {
+    "arithmetic": "rational and Gaussian-rational, with no binary floating point",
+    "checks_by_suite": {
+      "coarse_volume_compensator_constants": 4,
+      "complete_compensator_identities": 24,
+      "dependent_original_row_controls": 4,
+      "discarded_compensator_negative_controls": 15,
+      "gap_chart_trace_rational_constants": 35,
+      "immutable_source_blobs": 7,
+      "nontrivial_scope_guards": 3,
+      "original_charge_and_full_spin_rotation": 2,
+      "rational_absolute_envelope_controls": 24,
+      "reference_orientation": 1
+    },
+    "counted_exact_assertions": 119,
+    "enumerated_compensator_terms": 252,
+    "nontrivial_fixture_counts": {
+      "negative_original_vacua": 1,
+      "nonzero_complex_readings": 5,
+      "nonzero_saturated_readings": 4
+    },
+    "scope": "Exact finite full-pair compensator and numerical-margin replay, including singular physical saturation and complex source coefficients; no Haar integral, all-scale induction or Lean proof.",
+    "status": "passed",
+    "terms_zero_by_full_exterior_degree": 132
+  },
+  "scope": "All-field analytic reference, exact full compensator and source bounds priced in coarse volume. Original signed normalization, tuned trajectory and full induction remain open; no score."
+}

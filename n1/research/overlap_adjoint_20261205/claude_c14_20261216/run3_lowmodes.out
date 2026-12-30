@@ -1,0 +1,19 @@
+threshold (1/97)^2/16 = 6.643e-06
+b= 3 N= 96 th0=0.0000 th1=0.1000  t_S=0.0985 k=104  sigma_min H=0.032734 U=0.032734  partial-Mirsky^2 >= 2.3018e-04
+b= 3 N= 96 th0=0.0000 th1=0.5000  t_S=0.0985 k= 84  sigma_min H=0.032734 U=0.032734  partial-Mirsky^2 >= 5.6929e-03
+b= 3 N= 96 th0=0.0000 th1=1.5708  t_S=0.0985 k= 80  sigma_min H=0.032734 U=0.032734  partial-Mirsky^2 >= 3.4328e-02
+b= 3 N= 96 th0=0.3927 th1=0.1000  t_S=0.0985 k= 94  sigma_min H=0.024547 U=0.024636  partial-Mirsky^2 >= 2.4406e-04
+b= 3 N= 96 th0=0.3927 th1=0.5000  t_S=0.0985 k= 94  sigma_min H=0.024547 U=0.026668  partial-Mirsky^2 >= 2.9542e-03
+b= 3 N= 96 th0=0.3927 th1=1.5708  t_S=0.0985 k= 84  sigma_min H=0.024547 U=0.032734  partial-Mirsky^2 >= 1.3919e-02
+b= 9 N=288 th0=0.0000 th1=0.1000  t_S=0.0850 k=120  sigma_min H=0.027283 U=0.027283  partial-Mirsky^2 >= 2.5344e-04
+b= 9 N=288 th0=0.0000 th1=0.5000  t_S=0.0850 k=104  sigma_min H=0.027283 U=0.027283  partial-Mirsky^2 >= 4.0041e-03
+b= 9 N=288 th0=0.0000 th1=1.5708  t_S=0.0850 k= 80  sigma_min H=0.027283 U=0.027283  partial-Mirsky^2 >= 2.3937e-02
+b= 9 N=288 th0=0.3927 th1=0.1000  t_S=0.0850 k=110  sigma_min H=0.020458 U=0.020532  partial-Mirsky^2 >= 2.1080e-04
+b= 9 N=288 th0=0.3927 th1=0.5000  t_S=0.0850 k= 94  sigma_min H=0.020458 U=0.022225  partial-Mirsky^2 >= 2.0576e-03
+b= 9 N=288 th0=0.3927 th1=1.5708  t_S=0.0850 k=104  sigma_min H=0.020458 U=0.027283  partial-Mirsky^2 >= 9.9577e-03
+b=27 N=864 th0=0.0000 th1=0.1000  t_S=0.0803 k=120  sigma_min H=0.025465 U=0.025465  partial-Mirsky^2 >= 2.2143e-04
+b=27 N=864 th0=0.0000 th1=0.5000  t_S=0.0803 k=104  sigma_min H=0.025465 U=0.025465  partial-Mirsky^2 >= 3.4953e-03
+b=27 N=864 th0=0.0000 th1=1.5708  t_S=0.0803 k= 80  sigma_min H=0.025465 U=0.025465  partial-Mirsky^2 >= 2.0880e-02
+b=27 N=864 th0=0.3927 th1=0.1000  t_S=0.0803 k=118  sigma_min H=0.019095 U=0.019163  partial-Mirsky^2 >= 2.2075e-04
+b=27 N=864 th0=0.3927 th1=0.5000  t_S=0.0803 k=102  sigma_min H=0.019095 U=0.020744  partial-Mirsky^2 >= 1.8007e-03
+b=27 N=864 th0=0.3927 th1=1.5708  t_S=0.0803 k=104  sigma_min H=0.019095 U=0.025465  partial-Mirsky^2 >= 8.6863e-03

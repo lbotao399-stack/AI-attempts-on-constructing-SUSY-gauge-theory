@@ -1,0 +1,4 @@
+M_Z(4) on same nodes = 504.598514 (504.596170) ; M_Z(8) = 838.122604 (838.119897)
+chi-weighted mass Mchi = 696.861449 ; (pi^6/2)(log 4 + c_chi) + B_Z check: c_chi = 0.399238
+quadrature nodes 406800 ;  M_Z(8.0) = 838.122604   (consts.py: M_Z(8) = 838.119897)
+histogram mass 696.861449 ; mean zeta0 = 1.432573 ; P(zeta0 < 1) = 0.431643

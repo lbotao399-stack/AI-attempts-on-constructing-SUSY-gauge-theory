@@ -1,0 +1,60 @@
+benchmark h=pi/3, H=pi/2 ; g_h = h/(h+96 pi) = 0.003460 ; a0/2 = 1-(H+h)/(2pi) = 0.583333
+N=   96 top      Z~=6.845573  E_nu f=0.842180  nu(E_H)=0.801604  nu(Delta<h)=0.120528  nu(|X|<8 lam^-1/4)=0.6064 | rig: X=2.1959 Y*=4.7238 p_rig(unif lam>=57597)=0.3173  p_rig(lam)=0.3181
+        smearing sigma_N=sqrt(N G3/lam)=0.01009: E_nu_sig f=0.842165  rig(lam)=0.3181 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8422 0.8422 0.8420 0.8407 0.8360 0.8259 0.7759 0.6750 0.6019 0.5834   min=0.583444  (sig->inf limit a0/2=0.583333)
+N=   96 massless Z~=9.534041  E_nu f=0.854932  nu(E_H)=0.812686  nu(Delta<h)=0.107682  nu(|X|<8 lam^-1/4)=0.5871 | rig: X=3.2422 Y*=7.5981 p_rig(unif lam>=57597)=0.2991  p_rig(lam)=0.2995
+        smearing sigma_N=sqrt(N G3/lam)=0.01009: E_nu_sig f=0.854911  rig(lam)=0.2995 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8549 0.8549 0.8547 0.8528 0.8459 0.8327 0.7783 0.6756 0.6020 0.5834   min=0.583445  (sig->inf limit a0/2=0.583333)
+N=  288 top      Z~=6.847433  E_nu f=0.842121  nu(E_H)=0.801535  nu(Delta<h)=0.120575  nu(|X|<8 lam^-1/4)=0.6063 | rig: X=2.1965 Y*=4.7272 p_rig(unif lam>=57597)=0.3172  p_rig(lam)=0.3180
+        smearing sigma_N=sqrt(N G3/lam)=0.01754: E_nu_sig f=0.842076  rig(lam)=0.3179 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8421 0.8421 0.8420 0.8407 0.8359 0.8258 0.7759 0.6750 0.6019 0.5834   min=0.583444  (sig->inf limit a0/2=0.583333)
+N=  288 massless Z~=9.534963  E_nu f=0.854879  nu(E_H)=0.812624  nu(Delta<h)=0.107726  nu(|X|<8 lam^-1/4)=0.5871 | rig: X=3.2423 Y*=7.6015 p_rig(unif lam>=57597)=0.2990  p_rig(lam)=0.2995
+        smearing sigma_N=sqrt(N G3/lam)=0.01754: E_nu_sig f=0.854813  rig(lam)=0.2994 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8549 0.8549 0.8547 0.8527 0.8459 0.8327 0.7783 0.6756 0.6020 0.5834   min=0.583445  (sig->inf limit a0/2=0.583333)
+N=  864 top      Z~=6.847640  E_nu f=0.842114  nu(E_H)=0.801527  nu(Delta<h)=0.120580  nu(|X|<8 lam^-1/4)=0.6063 | rig: X=2.1965 Y*=4.7276 p_rig(unif lam>=57597)=0.3172  p_rig(lam)=0.3180
+        smearing sigma_N=sqrt(N G3/lam)=0.03040: E_nu_sig f=0.841981  rig(lam)=0.3178 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8421 0.8421 0.8420 0.8406 0.8359 0.8258 0.7759 0.6750 0.6019 0.5834   min=0.583444  (sig->inf limit a0/2=0.583333)
+N=  864 massless Z~=9.535066  E_nu f=0.854873  nu(E_H)=0.812617  nu(Delta<h)=0.107731  nu(|X|<8 lam^-1/4)=0.5871 | rig: X=3.2423 Y*=7.6018 p_rig(unif lam>=57597)=0.2990  p_rig(lam)=0.2994
+        smearing sigma_N=sqrt(N G3/lam)=0.03040: E_nu_sig f=0.854675  rig(lam)=0.2993 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8549 0.8549 0.8547 0.8527 0.8459 0.8327 0.7783 0.6756 0.6020 0.5834   min=0.583445  (sig->inf limit a0/2=0.583333)
+N= 2592 top      Z~=6.847663  E_nu f=0.842114  nu(E_H)=0.801526  nu(Delta<h)=0.120581  nu(|X|<8 lam^-1/4)=0.6063 | rig: X=2.1965 Y*=4.7276 p_rig(unif lam>=57597)=0.3172  p_rig(lam)=0.3180
+        smearing sigma_N=sqrt(N G3/lam)=0.05266: E_nu_sig f=0.841711  rig(lam)=0.3175 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8421 0.8421 0.8420 0.8406 0.8359 0.8258 0.7759 0.6750 0.6019 0.5834   min=0.583444  (sig->inf limit a0/2=0.583333)
+N= 2592 massless Z~=9.535077  E_nu f=0.854872  nu(E_H)=0.812616  nu(Delta<h)=0.107732  nu(|X|<8 lam^-1/4)=0.5871 | rig: X=3.2423 Y*=7.6019 p_rig(unif lam>=57597)=0.2990  p_rig(lam)=0.2994
+        smearing sigma_N=sqrt(N G3/lam)=0.05266: E_nu_sig f=0.854277  rig(lam)=0.2989 ;  E f_sig for sig in [0.003, 0.01, 0.03, 0.1, 0.2, 0.3, 0.5, 0.8, 1.2, 2.0]:
+        0.8549 0.8549 0.8547 0.8527 0.8459 0.8327 0.7783 0.6756 0.6020 0.5834   min=0.583445  (sig->inf limit a0/2=0.583333)
+lambda dependence, top, N=96:
+   lam=5.7597e+04  Z~=6.410326  E_nu f=0.831464  1-E f=0.168536  (1-E f)*log(lam)=1.8474
+   lam=2.3619e+05  Z~=6.845573  E_nu f=0.842180  1-E f=0.157820  (1-E f)*log(lam)=1.9526
+   lam=1.0000e+07  Z~=8.000835  E_nu f=0.864968  1-E f=0.135032  (1-E f)*log(lam)=2.1765
+   lam=1.0000e+10  Z~=10.131330  E_nu f=0.893363  1-E f=0.106637  (1-E f)*log(lam)=2.4554
+N=96  E_nu Tr_adj P^n = 1+2c_n (unsmeared), n=1..60 (every 5th shown) and smeared factor exp(-2 n^2 sigma_N^2):
+   n= 1  c_n=+0.544388  1+2c_n=2.088776   smeared 1+2c_n e^{-2n^2 s^2}=2.088554
+   n= 2  c_n=+0.374093  1+2c_n=1.748187   smeared 1+2c_n e^{-2n^2 s^2}=1.747578
+   n= 3  c_n=+0.291007  1+2c_n=1.582013   smeared 1+2c_n e^{-2n^2 s^2}=1.580948
+   n= 5  c_n=+0.194613  1+2c_n=1.389226   smeared 1+2c_n e^{-2n^2 s^2}=1.387250
+   n=10  c_n=+0.073164  1+2c_n=1.146329   smeared 1+2c_n e^{-2n^2 s^2}=1.143381
+   n=15  c_n=+0.019600  1+2c_n=1.039201   smeared 1+2c_n e^{-2n^2 s^2}=1.037446
+   n=20  c_n=-0.004960  1+2c_n=0.990080   smeared 1+2c_n e^{-2n^2 s^2}=0.990856
+   n=30  c_n=-0.023358  1+2c_n=0.953285   smeared 1+2c_n e^{-2n^2 s^2}=0.961104
+   n=40  c_n=-0.021653  1+2c_n=0.956693   smeared 1+2c_n e^{-2n^2 s^2}=0.968730
+   n=50  c_n=-0.016473  1+2c_n=0.967055   smeared 1+2c_n e^{-2n^2 s^2}=0.980193
+   n=60  c_n=-0.012832  1+2c_n=0.974337   smeared 1+2c_n e^{-2n^2 s^2}=0.987666
+   Fourier check: a0/2 + sum_{n<=60} a_n(-1)^n c_n = 0.842180  vs E f = 0.842180  (tail bound 4/(pi(H-h)60) = 0.0405)
+N=2592  E_nu Tr_adj P^n = 1+2c_n (unsmeared), n=1..60 (every 5th shown) and smeared factor exp(-2 n^2 sigma_N^2):
+   n= 1  c_n=+0.544245  1+2c_n=2.088489   smeared 1+2c_n e^{-2n^2 s^2}=2.082469
+   n= 2  c_n=+0.373983  1+2c_n=1.747966   smeared 1+2c_n e^{-2n^2 s^2}=1.731556
+   n= 3  c_n=+0.290920  1+2c_n=1.581841   smeared 1+2c_n e^{-2n^2 s^2}=1.553511
+   n= 5  c_n=+0.194555  1+2c_n=1.389109   smeared 1+2c_n e^{-2n^2 s^2}=1.338732
+   n=10  c_n=+0.073142  1+2c_n=1.146285   smeared 1+2c_n e^{-2n^2 s^2}=1.084012
+   n=15  c_n=+0.019594  1+2c_n=1.039189   smeared 1+2c_n e^{-2n^2 s^2}=1.011252
+   n=20  c_n=-0.004958  1+2c_n=0.990084   smeared 1+2c_n e^{-2n^2 s^2}=0.998921
+   n=30  c_n=-0.023351  1+2c_n=0.953299   smeared 1+2c_n e^{-2n^2 s^2}=0.999683
+   n=40  c_n=-0.021647  1+2c_n=0.956706   smeared 1+2c_n e^{-2n^2 s^2}=0.999994
+   n=50  c_n=-0.016468  1+2c_n=0.967065   smeared 1+2c_n e^{-2n^2 s^2}=1.000000
+   n=60  c_n=-0.012828  1+2c_n=0.974345   smeared 1+2c_n e^{-2n^2 s^2}=1.000000
+   Fourier check: a0/2 + sum_{n<=60} a_n(-1)^n c_n = 0.842114  vs E f = 0.842114  (tail bound 4/(pi(H-h)60) = 0.0405)
+(5a) one-loop p (min over N, top)           p=0.842114  K0=ceil(64/(pi(H-h)p))=47  sum_{n<=K0}|a_n|=1.228935  uniform tolerance Delta_n <= p/(4 sum|a_n|) = 0.171310
+(5a) smeared one-loop p (min over N, top)   p=0.841711  K0=ceil(64/(pi(H-h)p))=47  sum_{n<=K0}|a_n|=1.228935  uniform tolerance Delta_n <= p/(4 sum|a_n|) = 0.171228
+(5a) rigorous p_rig (min over N, top)       p=0.317227  K0=ceil(64/(pi(H-h)p))=123  sum_{n<=K0}|a_n|=1.241722  uniform tolerance Delta_n <= p/(4 sum|a_n|) = 0.063868
+(5a) sigma->inf floor a0/2                  p=0.583333  K0=ceil(64/(pi(H-h)p))=67  sum_{n<=K0}|a_n|=1.235046  uniform tolerance Delta_n <= p/(4 sum|a_n|) = 0.118079

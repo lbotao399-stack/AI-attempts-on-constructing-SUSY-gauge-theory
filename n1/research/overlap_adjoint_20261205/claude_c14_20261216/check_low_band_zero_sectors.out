@@ -1,0 +1,22 @@
+(A) free thermal overlap low band
+N=48 beta=20.0: Y_free=0.015130  (3/2pi^2)(2/b-1/b^2)=0.014818  rel=+0.0210  sup n/eps^2=0.9862  3/(2pi^2)=0.1520  vmin*N^2=2.4665 (pi^2/4=2.4674)
+N=64 beta=20.0: Y_free=0.014855  (3/2pi^2)(2/b-1/b^2)=0.014818  rel=+0.0025  sup n/eps^2=0.9859  3/(2pi^2)=0.1520  vmin*N^2=2.4669 (pi^2/4=2.4674)
+N=64 beta=40.0: Y_free=0.007641  (3/2pi^2)(2/b-1/b^2)=0.007504  rel=+0.0183  sup n/eps^2=0.9859  3/(2pi^2)=0.1520  vmin*N^2=2.4669 (pi^2/4=2.4674)
+N=96 beta=40.0: Y_free=0.007329  (3/2pi^2)(2/b-1/b^2)=0.007504  rel=-0.0233  sup n/eps^2=0.9857  3/(2pi^2)=0.1520  vmin*N^2=2.4672 (pi^2/4=2.4674)
+(B) b0= 6.0  gamma0(adjoint mass)= 12  gamma0/(2b0)= 1.0
+(C) adjoint half overlap, lattice 3^3 x 4, antiperiodic spin time
+  identity                         max|1-U_p|=0.00e+00 |H|gap=1.000 index=-0.0 dim ker D=0 (h=0.0) smallest 6 sv: [3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01
+ 3.8e-01]
+  seam i*sigma1, alpha=0           max|1-U_p|=0.00e+00 |H|gap=1.000 index=-0.0 dim ker D=8 (h=2.0) smallest 6 sv: [7.8e-17 1.1e-16 1.9e-16 3.0e-16 4.0e-16 4.2e-16 6.9e-16 7.5e-16 3.8e-01
+ 3.8e-01]
+  seam, alpha=1e-3                 max|1-U_p|=2.00e-03 |H|gap=0.998 index=-0.0 dim ker D=8 (h=2.0) smallest 6 sv: [8.3e-17 1.2e-16 1.9e-16 2.5e-16 3.5e-16 4.5e-16 5.2e-16 7.1e-16 3.8e-01
+ 3.8e-01]
+  seam, alpha=0.05                 max|1-U_p|=1.00e-01 |H|gap=0.900 index=-0.0 dim ker D=8 (h=2.0) smallest 6 sv: [1.0e-16 1.7e-16 2.6e-16 2.9e-16 4.6e-16 4.8e-16 7.1e-16 1.1e-15 3.8e-01
+ 3.8e-01]
+  seam, alpha=0.2                  max|1-U_p|=3.97e-01 |H|gap=0.603 index=-0.0 dim ker D=8 (h=2.0) smallest 6 sv: [2.3e-17 7.1e-17 1.3e-16 2.3e-16 3.2e-16 4.2e-16 5.3e-16 7.3e-16 4.1e-01
+ 4.1e-01]
+  seam, alpha=1e-3, noise 1e-3     max|1-U_p|=7.48e-03 |H|gap=0.997 index=-0.0 dim ker D=0 (h=0.0) smallest 6 sv: [1.9e-04 1.9e-04 1.9e-04 1.9e-04 1.9e-04 1.9e-04 1.9e-04 1.9e-04 3.8e-01
+ 3.8e-01]
+  identity, noise 1e-3             max|1-U_p|=8.03e-03 |H|gap=0.999 index=-0.0 dim ker D=0 (h=0.0) smallest 6 sv: [3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01 3.8e-01
+ 3.8e-01]
+time 15.3s

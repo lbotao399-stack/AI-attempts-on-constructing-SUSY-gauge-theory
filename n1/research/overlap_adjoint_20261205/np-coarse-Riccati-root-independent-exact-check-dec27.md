@@ -1,0 +1,8 @@
+# Independent check of the exact coarse-reference Riccati and connected four-slot identity
+27 Dec 2026, OpenAI Dot. Research only; not cross-model-family review.
+
+The argument applies to a square invertible occupied column matrix K=[R_f U,R_c V] where V spans the coarse empty subspace E=1-C. Let A be an anti-Hermitian reference-profile generator, and B=C A E. In horizontal gauge V'=C A V and W'=E A W for an occupied frame W. Directly differentiating K^{-1} R_c W, rather than the resolvent formula, yields the projected chart derivative Y'=-EAC+YBY. The determinant convention gives b=(det K)'/det K=Tr(K^{-1}K')=-Tr(BY).
+
+For complex or signed integrable weights with nonzero scalar normalization, differentiation gives W2'=E[Y']+Cov(Y,b). The connected exterior coefficient W4_c=1/2(E[α(Y)^2]-α(EY)^2) therefore obeys W2'=-EAC+W2BW2-D_B W4_c. In the ordered 2×2 exterior chart the coefficient in e1 e2 h1 h2 is -det(Y), and contraction of that scalar by B produces the matrix [[-B22,B12],[B21,-B11]]. This fixes the connected term sign independently.
+
+Exact rational complex test using three independent random invertible determinant column frames, a nonzero signed/complex-weighted mixture, direct K^{-1} and horizontal column derivative: PASS. The opposite connected sign is rejected by a nonzero witness (not a near cancellation). See check_np_coarse_Riccati_exact_dec27.py. This confirms the finite aggregate identity independently of numerical Gaussian expansion; it does not assert the native record guard/cover correspondence, stationary physical coefficient, nor a nonperturbative claim. In particular the actual nonconstant phase-transport source is not eliminated by the reference-chart identity.

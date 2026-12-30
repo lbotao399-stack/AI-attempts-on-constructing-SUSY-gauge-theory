@@ -1,0 +1,27 @@
+(T2) on the coarse_excision 5.1 window (2kw=236193.3, thX=0.01, rigorous F2), epsT=1, tau=2 ell t
+theta=3: Cbar_W = 5.03(14+theta)^2 = 1454; first log beta with window AND (T2) at t_hi: 42.15
+theta=10: Cbar_W = 5.03(14+theta)^2 = 2897; first log beta with window AND (T2) at t_hi: 38.40
+theta=30: Cbar_W = 5.03(14+theta)^2 = 9738; first log beta with window AND (T2) at t_hi: 38.40
+per (log beta, ell): window [t_lam, t_hi]; t_def(theta) = smallest t with (T2); ratios to t_hi; p used
+log beta= 38.40 ell=3^14 (window ells 3^14..3^14) t_hi=4.587e-09 t_lam/t_hi=0.534 | th=3: fails at t_hi | th=10: t_def/t_hi=0.984 p=3.09 | th=30: t_def/t_hi=0.58 p=3.09
+log beta= 38.40 ell=3^14 (window ells 3^14..3^14) t_hi=4.587e-09 t_lam/t_hi=0.534 | th=3: fails at t_hi | th=10: t_def/t_hi=0.984 p=3.09 | th=30: t_def/t_hi=0.58 p=3.09
+log beta= 40.00 ell=3^14 (window ells 3^14..3^15) t_hi=2.061e-09 t_lam/t_hi=0.59 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: t_def/t_hi=0.853 p=3.09
+log beta= 40.00 ell=3^15 (window ells 3^14..3^15) t_hi=2.061e-09 t_lam/t_hi=0.283 | th=3: fails at t_hi | th=10: t_def/t_hi=0.641 p=3.06 | th=30: t_def/t_hi=0.378 p=3.06
+log beta= 45.00 ell=3^14 (window ells 3^14..3^17) t_hi=1.692e-10 t_lam/t_hi=0.739 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta= 45.00 ell=3^17 (window ells 3^14..3^17) t_hi=1.692e-10 t_lam/t_hi=0.0903 | th=3: t_def/t_hi=0.763 p=3.01 | th=10: t_def/t_hi=0.428 p=3.01 | th=30: t_def/t_hi=0.252 p=3.01
+log beta= 50.00 ell=3^14 (window ells 3^14..3^19) t_hi=1.389e-11 t_lam/t_hi=0.862 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta= 50.00 ell=3^19 (window ells 3^14..3^19) t_hi=1.389e-11 t_lam/t_hi=0.0287 | th=3: t_def/t_hi=0.522 p=2.96 | th=10: t_def/t_hi=0.292 p=2.96 | th=30: t_def/t_hi=0.172 p=2.96
+log beta= 60.00 ell=3^15 (window ells 3^15..3^23) t_hi=9.358e-14 t_lam/t_hi=0.586 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta= 60.00 ell=3^23 (window ells 3^15..3^23) t_hi=9.358e-14 t_lam/t_hi=0.00286 | th=3: t_def/t_hi=0.246 p=2.90 | th=10: t_def/t_hi=0.137 p=2.90 | th=30: t_def/t_hi=0.0805 p=2.90
+log beta= 80.00 ell=3^15 (window ells 3^15..3^32) t_hi=4.248e-18 t_lam/t_hi=0.779 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta= 80.00 ell=3^32 (window ells 3^15..3^32) t_hi=4.248e-18 t_lam/t_hi=0 | th=3: t_def/t_hi=0.0236 p=2.80 | th=10: t_def/t_hi=0.0131 p=2.80 | th=30: t_def/t_hi=0.00765 p=2.80
+log beta=150.00 ell=3^16 (window ells 3^16..3^63) t_hi=2.679e-33 t_lam/t_hi=0.706 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta=150.00 ell=3^63 (window ells 3^16..3^63) t_hi=2.679e-33 t_lam/t_hi=0 | th=3: t_def/t_hi=8.86e-06 p=2.67 | th=10: t_def/t_hi=4.89e-06 p=2.67 | th=30: t_def/t_hi=2.84e-06 p=2.67
+log beta=400.00 ell=3^17 (window ells 3^17..3^176) t_hi=1.384e-87 t_lam/t_hi=0.727 | th=3: fails at t_hi | th=10: fails at t_hi | th=30: fails at t_hi
+log beta=400.00 ell=3^176 (window ells 3^17..3^176) t_hi=1.384e-87 t_lam/t_hi=0 | th=3: t_def/t_hi=5.76e-19 p=2.56 | th=10: t_def/t_hi=3.16e-19 p=2.56 | th=30: t_def/t_hi=1.83e-19 p=2.56
+exponent lam*(theta tau^2/144)^2/(24 G3 ell) at t_hi, largest window ell, theta=10:
+  log beta=38.4 ell=3^14 tau_1=4.388e-02 exponent=2.929e+01  needed log(2*576*6/tau^4)=21.3
+  log beta=40 ell=3^15 tau_1=5.915e-02 exponent=1.597e+02  needed log(2*576*6/tau^4)=20.2
+  log beta=50 ell=3^19 tau_1=3.228e-02 exponent=3.852e+03  needed log(2*576*6/tau^4)=22.6
+  log beta=80 ell=3^32 tau_1=1.574e-02 exponent=1.461e+09  needed log(2*576*6/tau^4)=25.4
+  log beta=150 ell=3^63 tau_1=6.132e-03 exponent=1.369e+23  needed log(2*576*6/tau^4)=29.2

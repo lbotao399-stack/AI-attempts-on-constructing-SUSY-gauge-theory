@@ -1,0 +1,10 @@
+random: min[sigma^2 - sin^2(k0/2)] = -8.153e-02
+grid41^4: min = -8.132e-02
+N=96: N sin(h/2N)=0.523596, h/pi=0.333333, a_h(#609)=0.175244, ratio sharp/a_h=2.9878
+N=288: N sin(h/2N)=0.523598, h/pi=0.333333, a_h(#609)=0.175244, ratio sharp/a_h=2.9878
+violating k samples: [[-2.837 -0.633 -1.068 -0.241]
+ [-3.122 -0.331  1.117  0.806]
+ [ 2.77  -0.692 -0.694 -0.631]] sigma^2: [0.917 0.924 0.906] sin^2(k0/2): [0.977 1.    0.966]
+delta=0.5: min sigma^2 over random |k0|>=delta = 7.2272e-02, sin^2(delta/2) = 6.1209e-02
+delta=0.1: min sigma^2 over random |k0|>=delta = 7.7400e-03, sin^2(delta/2) = 2.4979e-03
+delta=0.01: min sigma^2 over random |k0|>=delta = 1.2771e-03, sin^2(delta/2) = 2.5000e-05

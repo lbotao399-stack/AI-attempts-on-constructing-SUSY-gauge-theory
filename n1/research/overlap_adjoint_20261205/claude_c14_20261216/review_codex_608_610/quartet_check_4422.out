@@ -1,0 +1,13 @@
+eps=0.3: min|e(H)|=5.007e-01, dim=768, interior clusters=192, mult set=[4], non-multiple-of-4=0, v_min=7.5113e-01, dim(v=1)=0
+  ||Re D^-1 - 1|| = 4.75e-14
+  c=3: ||A-(1+ixY)^-1||=3.25e-15, smin(A)^-2-(1+x^2||Y||^2)=6.66e-16, x||Y||=4.0207e-02 <= x/smin(D)=5.7691e-01
+  c=9: ||A-(1+ixY)^-1||=1.22e-15, smin(A)^-2-(1+x^2||Y||^2)=-2.22e-16, x||Y||=1.6083e-02 <= x/smin(D)=2.3077e-01
+eps=1.0: min|e(H)|=6.329e-01, dim=768, interior clusters=192, mult set=[4], non-multiple-of-4=0, v_min=7.8714e-01, dim(v=1)=0
+  ||Re D^-1 - 1|| = 4.59e-14
+  c=3: ||A-(1+ixY)^-1||=3.00e-15, smin(A)^-2-(1+x^2||Y||^2)=6.66e-16, x||Y||=4.2501e-02 <= x/smin(D)=5.6357e-01
+  c=9: ||A-(1+ixY)^-1||=1.16e-15, smin(A)^-2-(1+x^2||Y||^2)=0.00e+00, x||Y||=1.7000e-02 <= x/smin(D)=2.2543e-01
+eps=3.0: min|e(H)|=6.541e-01, dim=768, interior clusters=192, mult set=[4], non-multiple-of-4=0, v_min=7.8633e-01, dim(v=1)=0
+  ||Re D^-1 - 1|| = 4.59e-14
+  c=3: ||A-(1+ixY)^-1||=3.06e-15, smin(A)^-2-(1+x^2||Y||^2)=-2.22e-16, x||Y||=3.6615e-02 <= x/smin(D)=5.6385e-01
+  c=9: ||A-(1+ixY)^-1||=1.34e-15, smin(A)^-2-(1+x^2||Y||^2)=2.22e-16, x||Y||=1.4646e-02 <= x/smin(D)=2.2554e-01
+        1.23 real         1.21 user         0.02 sys

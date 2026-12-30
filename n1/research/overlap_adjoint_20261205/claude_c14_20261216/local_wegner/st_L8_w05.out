@@ -1,0 +1,47 @@
+consts: kappa0=6.0 R_F=0.016667 x=0.100010 eps_*=0.222248 eps'=0.255580
+[noise=0.001 hol-window=0.05] L=8 V=64 nsamp=1300 ESS(mu0)=929.1 min g=0.9971 mult(mode)=4 max|sum W - tr(P|H|^-1)|=7.11e-15
+  sigma_min*V quantiles q(0.01,0.1,0.5): quenched [0.0456 0.1451 0.3168]
+                                     mu0     [0.1431 0.2543 0.383 ]
+  link e=dir1:
+    quenched P(N_e>=1,2,3)=1.000e+00,0.000e+00,0.000e+00  E[G']=46.0729 E[L12]=14.2093 E[L*]=14.2093 max L12=24.346 max L*=24.346 E r_max=34.786
+       t= 0.5: log E e^(t L12)=7.6515  log E e^(t L*)=7.6515
+       t= 1.0: log E e^(t L12)=17.8704  log E e^(t L*)=17.8704
+       t= 2.0: log E e^(t L12)=41.5994  log E e^(t L*)=41.5994
+       t= 8.0: log E e^(t L12)=187.5964  log E e^(t L*)=187.5964
+    mu0      P(N_e>=1,2,3)=1.000e+00,0.000e+00,0.000e+00  E[G']=34.4664 E[L12]=13.4903 E[L*]=13.4903 max L12=24.346 max L*=24.346 E r_max=23.180
+       t= 0.5: log E e^(t L12)=6.8221  log E e^(t L*)=6.8221
+       t= 1.0: log E e^(t L12)=14.1018  log E e^(t L*)=14.1018
+       t= 2.0: log E e^(t L12)=35.4455  log E e^(t L*)=35.4455
+       t= 8.0: log E e^(t L12)=181.2832  log E e^(t L*)=181.2832
+    P(L*-med>   1) (med=13.756): quenched 2.377e-01  mu0 5.436e-02
+    P(L*-med>   2) (med=13.756): quenched 1.123e-01  mu0 1.272e-02
+    P(L*-med>   4) (med=13.756): quenched 3.077e-02  mu0 9.704e-04
+    P(L*-med>   8) (med=13.756): quenched 4.615e-03  mu0 2.389e-05
+    P(L*-med>  16) (med=13.756): quenched 0.000e+00  mu0 0.000e+00
+    P(r_max>    10): quenched 1.000e+00  mu0 1.000e+00
+    P(r_max>    30): quenched 3.654e-01  mu0 1.262e-01
+    P(r_max>   100): quenched 3.000e-02  mu0 9.229e-04
+    P(r_max>   300): quenched 4.615e-03  mu0 2.389e-05
+    P(r_max>  1000): quenched 0.000e+00  mu0 0.000e+00
+  link e=dir2:
+    quenched P(N_e>=1,2,3)=1.000e+00,0.000e+00,0.000e+00  E[G']=46.0729 E[L12]=14.2093 E[L*]=14.2093 max L12=24.346 max L*=24.346 E r_max=34.786
+       t= 0.5: log E e^(t L12)=7.6515  log E e^(t L*)=7.6515
+       t= 1.0: log E e^(t L12)=17.8704  log E e^(t L*)=17.8704
+       t= 2.0: log E e^(t L12)=41.5993  log E e^(t L*)=41.5993
+       t= 8.0: log E e^(t L12)=187.5961  log E e^(t L*)=187.5961
+    mu0      P(N_e>=1,2,3)=1.000e+00,0.000e+00,0.000e+00  E[G']=34.4664 E[L12]=13.4903 E[L*]=13.4903 max L12=24.346 max L*=24.346 E r_max=23.180
+       t= 0.5: log E e^(t L12)=6.8221  log E e^(t L*)=6.8221
+       t= 1.0: log E e^(t L12)=14.1018  log E e^(t L*)=14.1018
+       t= 2.0: log E e^(t L12)=35.4454  log E e^(t L*)=35.4454
+       t= 8.0: log E e^(t L12)=181.2829  log E e^(t L*)=181.2829
+    P(L*-med>   1) (med=13.756): quenched 2.377e-01  mu0 5.436e-02
+    P(L*-med>   2) (med=13.756): quenched 1.123e-01  mu0 1.272e-02
+    P(L*-med>   4) (med=13.756): quenched 3.077e-02  mu0 9.704e-04
+    P(L*-med>   8) (med=13.756): quenched 4.615e-03  mu0 2.389e-05
+    P(L*-med>  16) (med=13.756): quenched 0.000e+00  mu0 0.000e+00
+    P(r_max>    10): quenched 1.000e+00  mu0 1.000e+00
+    P(r_max>    30): quenched 3.654e-01  mu0 1.262e-01
+    P(r_max>   100): quenched 3.000e-02  mu0 9.229e-04
+    P(r_max>   300): quenched 4.615e-03  mu0 2.389e-05
+    P(r_max>  1000): quenched 0.000e+00  mu0 0.000e+00
+[t=105.8s]

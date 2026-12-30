@@ -1,0 +1,11 @@
+threshold for (5) of #607: p g_h^2/16 <= (1/97)^2/16 = 6.643e-06
+theta0=0.0000 theta1=0.001  literal HS^2: q=+1 5.805458e-04 q=-1 5.805458e-04 total 1.161092e-03   Mirsky^2 1.250112e-04
+theta0=0.0000 theta1=0.01  literal HS^2: q=+1 5.805457e-02 q=-1 5.805457e-02 total 1.161091e-01   Mirsky^2 5.794050e-03
+theta0=0.0000 theta1=0.1  literal HS^2: q=+1 5.805437e+00 q=-1 5.805437e+00 total 1.161087e+01   Mirsky^2 2.061740e-01
+theta0=0.0000 theta1=0.5  literal HS^2: q=+1 1.451237e+02 q=-1 1.451237e+02 total 2.902475e+02   Mirsky^2 5.929521e-01
+theta0=0.0000 theta1=1.571  literal HS^2: q=+1 1.431202e+03 q=-1 1.431202e+03 total 2.862405e+03   Mirsky^2 1.226337e+00
+theta0=0.3927 theta1=0.001  literal HS^2: q=+1 5.805458e-04 q=-1 5.805458e-04 total 1.161092e-03   Mirsky^2 1.112015e-04
+theta0=0.3927 theta1=0.01  literal HS^2: q=+1 5.805457e-02 q=-1 5.805457e-02 total 1.161091e-01   Mirsky^2 3.962352e-03
+theta0=0.3927 theta1=0.1  literal HS^2: q=+1 5.805437e+00 q=-1 5.805437e+00 total 1.161087e+01   Mirsky^2 4.714921e-02
+theta0=0.3927 theta1=0.5  literal HS^2: q=+1 1.451237e+02 q=-1 1.451237e+02 total 2.902475e+02   Mirsky^2 1.466025e-01
+theta0=0.3927 theta1=1.571  literal HS^2: q=+1 1.431202e+03 q=-1 1.431202e+03 total 2.862405e+03   Mirsky^2 3.150431e-01

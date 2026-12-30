@@ -1,0 +1,6 @@
+consts: kappa0=6.0 R_F=0.016667 x=0.100010 eps_*=0.222248 eps'=0.255580
+[check] conf 0 th=(0.0000,1.5708) g=0.9978 sigma_min=2.147e-04 max||AdZ-AdU||=0.22225 (eps_*=0.22225) max log|F(Z)/F(U)|=4.8080 bound(1.2)=24.7109 G'=1045.662 r_max=1034.81 ok=True
+[check] conf 1 th=(3.3574,1.4836) g=0.9982 sigma_min=3.866e-02 max||AdZ-AdU||=0.22225 (eps_*=0.22225) max log|F(Z)/F(U)|=0.0237 bound(1.2)=7.1204 G'=16.603 r_max=5.75 ok=True
+[check] conf 2 th=(1.1136,2.3171) g=0.9996 sigma_min=2.245e-01 max||AdZ-AdU||=0.22225 (eps_*=0.22225) max log|F(Z)/F(U)|=0.0093 bound(1.2)=5.1193 G'=11.942 r_max=0.99 ok=True
+[check] conf 3 th=(5.3639,0.0450) g=0.9998 sigma_min=2.588e-01 max||AdZ-AdU||=0.22225 (eps_*=0.22225) max log|F(Z)/F(U)|=0.0005 bound(1.2)=5.0571 G'=11.797 r_max=0.86 ok=True
+[t=0.9s]

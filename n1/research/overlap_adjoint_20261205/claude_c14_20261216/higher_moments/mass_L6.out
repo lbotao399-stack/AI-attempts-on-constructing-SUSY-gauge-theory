@@ -1,0 +1,42 @@
+[mass] L=6 n=216 nconf=4 seed=3 noise=0.001 win=0
+  conf 0 th=(0.5381,1.4879) sig_min=9.087e-02 |K-K*|/|K|=7.1e-15 sum_eig w=6.476667e+02 trK^2=6.476667e+02
+    site  |B|=1 Re tr(D^-1X)=+5.27e-16 Im=-2.141e-17 c2=+1.073155e+00 (fd +1.073155e+00, h-formula +1.073155e+00) trPK^2=1.799398e+01 trPKPK=3.109559e-01 tr P(D*D)^-1=2.399398e+01
+          m=0.001: arg det/pi=-2.21e-17 dlog|det|=+5.3652e-07 pair=1.0e-14 | m=0.1: arg det/pi=-2.60e-17 dlog|det|=+5.3049e-03 pair=6.7e-15 | m=0.3: arg det/pi=-1.61e-17 dlog|det|=+4.6498e-02 pair=7.5e-15 | m=1: arg det/pi=-4.15e-17 dlog|det|=+4.5860e-01 pair=8.7e-15
+    box2  |B|=4 Re tr(D^-1X)=+1.72e-15 Im=-5.107e-17 c2=+1.234737e+01 (fd +1.234736e+01, h-formula +1.234737e+01) trPK^2=7.197603e+01 trPKPK=1.064256e+01 tr P(D*D)^-1=9.597603e+01
+          m=0.001: arg det/pi=+1.99e-17 dlog|det|=+6.1729e-06 pair=8.0e-15 | m=0.1: arg det/pi=+1.41e-17 dlog|det|=+6.0472e-02 pair=1.3e-14 | m=0.3: arg det/pi=-9.36e-18 dlog|det|=+5.0307e-01 pair=8.7e-15 | m=1: arg det/pi=-1.44e-17 dlog|det|=+3.7121e+00 pair=1.1e-14
+    all   |B|=36 Re tr(D^-1X)=+2.43e-14 Im=-6.182e-16 c2=+6.476667e+02 (fd +6.476373e+02, h-formula +6.476667e+02) trPK^2=6.476667e+02 trPKPK=6.476667e+02 tr P(D*D)^-1=8.636667e+02
+          m=0.001: arg det/pi=+1.10e-16 dlog|det|=+3.2382e-04 pair=6.8e-15 | m=0.1: arg det/pi=-7.59e-18 dlog|det|=+2.3906e+00 pair=9.2e-15 | m=0.3: arg det/pi=-2.71e-18 dlog|det|=+1.1184e+01 pair=1.2e-14 | m=1: arg det/pi=+0.00e+00 dlog|det|=+4.8654e+01 pair=0.0e+00
+    random M>=0 #0: arg det/pi=+3.72e-19 pair=8.9e-15 dlog|det|=+2.2403e+01
+    random M>=0 #1: arg det/pi=-3.47e-18 pair=1.1e-14 dlog|det|=+2.2922e+01
+    random M>=0 #2: arg det/pi=-4.21e-18 pair=1.1e-14 dlog|det|=+1.9803e+01
+  conf 1 th=(4.0898,0.3006) sig_min=2.588e-01 |K-K*|/|K|=4.4e-15 sum_eig w=2.348160e+02 trK^2=2.348160e+02
+    site  |B|=1 Re tr(D^-1X)=-9.16e-16 Im=-3.394e-17 c2=+7.714325e-01 (fd +7.714325e-01, h-formula +7.714325e-01) trPK^2=6.522409e+00 trPKPK=7.746765e-03 tr P(D*D)^-1=1.252241e+01
+          m=0.001: arg det/pi=-2.06e-19 dlog|det|=+3.8571e-07 pair=7.0e-15 | m=0.1: arg det/pi=+1.99e-17 dlog|det|=+3.8545e-03 pair=9.5e-15 | m=0.3: arg det/pi=+2.91e-17 dlog|det|=+3.4576e-02 pair=9.5e-15 | m=1: arg det/pi=+8.08e-18 dlog|det|=+3.7247e-01 pair=8.2e-15
+    box2  |B|=4 Re tr(D^-1X)=-6.72e-15 Im=-2.255e-17 c2=+7.442751e+00 (fd +7.442749e+00, h-formula +7.442751e+00) trPK^2=2.608933e+01 trPKPK=5.730848e+00 tr P(D*D)^-1=5.008933e+01
+          m=0.001: arg det/pi=+3.73e-18 dlog|det|=+3.7211e-06 pair=8.7e-15 | m=0.1: arg det/pi=+3.28e-17 dlog|det|=+3.6864e-02 pair=7.4e-15 | m=0.3: arg det/pi=+2.58e-17 dlog|det|=+3.2140e-01 pair=7.9e-15 | m=1: arg det/pi=+1.01e-17 dlog|det|=+2.9097e+00 pair=9.9e-15
+    all   |B|=36 Re tr(D^-1X)=-6.19e-14 Im=+2.255e-17 c2=+2.348160e+02 (fd +2.348151e+02, h-formula +2.348160e+02) trPK^2=2.348160e+02 trPKPK=2.348160e+02 tr P(D*D)^-1=4.508160e+02
+          m=0.001: arg det/pi=+3.72e-17 dlog|det|=+1.1741e-04 pair=9.5e-15 | m=0.1: arg det/pi=-1.04e-17 dlog|det|=+1.1308e+00 pair=1.1e-14 | m=0.3: arg det/pi=-7.40e-18 dlog|det|=+8.2554e+00 pair=1.0e-14 | m=1: arg det/pi=+0.00e+00 dlog|det|=+4.5450e+01 pair=0.0e+00
+    random M>=0 #0: arg det/pi=-1.48e-18 pair=9.9e-15 dlog|det|=+1.5636e+01
+    random M>=0 #1: arg det/pi=-4.30e-18 pair=1.0e-14 dlog|det|=+1.4954e+01
+    random M>=0 #2: arg det/pi=-2.19e-18 pair=9.6e-15 dlog|det|=+1.4150e+01
+  conf 2 th=(5.5144,0.2290) sig_min=2.585e-01 |K-K*|/|K|=4.7e-15 sum_eig w=2.398626e+02 trK^2=2.398626e+02
+    site  |B|=1 Re tr(D^-1X)=-3.33e-16 Im=+5.248e-17 c2=+7.714889e-01 (fd +7.714888e-01, h-formula +7.714889e-01) trPK^2=6.661627e+00 trPKPK=7.934437e-03 tr P(D*D)^-1=1.266163e+01
+          m=0.001: arg det/pi=-1.05e-17 dlog|det|=+3.8574e-07 pair=1.0e-14 | m=0.1: arg det/pi=-6.23e-18 dlog|det|=+3.8548e-03 pair=1.1e-14 | m=0.3: arg det/pi=-5.84e-18 dlog|det|=+3.4578e-02 pair=1.1e-14 | m=1: arg det/pi=-1.69e-17 dlog|det|=+3.7247e-01 pair=1.2e-14
+    box2  |B|=4 Re tr(D^-1X)=-1.05e-15 Im=+3.795e-17 c2=+7.459395e+00 (fd +7.459393e+00, h-formula +7.459395e+00) trPK^2=2.664643e+01 trPKPK=5.748282e+00 tr P(D*D)^-1=5.064643e+01
+          m=0.001: arg det/pi=+4.79e-18 dlog|det|=+3.7294e-06 pair=1.3e-14 | m=0.1: arg det/pi=-1.96e-17 dlog|det|=+3.6944e-02 pair=8.8e-15 | m=0.3: arg det/pi=-9.75e-18 dlog|det|=+3.2205e-01 pair=1.1e-14 | m=1: arg det/pi=-1.52e-17 dlog|det|=+2.9134e+00 pair=9.6e-15
+    all   |B|=36 Re tr(D^-1X)=+3.86e-15 Im=+4.522e-16 c2=+2.398626e+02 (fd +2.398616e+02, h-formula +2.398626e+02) trPK^2=2.398626e+02 trPKPK=2.398626e+02 tr P(D*D)^-1=4.558626e+02
+          m=0.001: arg det/pi=+1.31e-17 dlog|det|=+1.1993e-04 pair=8.2e-15 | m=0.1: arg det/pi=-1.40e-17 dlog|det|=+1.1530e+00 pair=6.6e-15 | m=0.3: arg det/pi=+4.10e-18 dlog|det|=+8.3514e+00 pair=7.7e-15 | m=1: arg det/pi=+0.00e+00 dlog|det|=+4.5572e+01 pair=0.0e+00
+    random M>=0 #0: arg det/pi=-7.94e-19 pair=8.6e-15 dlog|det|=+1.8689e+01
+    random M>=0 #1: arg det/pi=-2.11e-19 pair=9.3e-15 dlog|det|=+1.8415e+01
+    random M>=0 #2: arg det/pi=-1.95e-18 pair=1.0e-14 dlog|det|=+2.2549e+01
+  conf 3 th=(1.1748,3.8155) sig_min=2.478e-01 |K-K*|/|K|=4.2e-15 sum_eig w=2.410807e+02 trK^2=2.410807e+02
+    site  |B|=1 Re tr(D^-1X)=+3.61e-16 Im=+2.505e-17 c2=+7.753189e-01 (fd +7.753189e-01, h-formula +7.753189e-01) trPK^2=6.696001e+00 trPKPK=1.176463e-02 tr P(D*D)^-1=1.269600e+01
+          m=0.001: arg det/pi=-2.06e-17 dlog|det|=+3.8766e-07 pair=6.5e-15 | m=0.1: arg det/pi=-1.33e-17 dlog|det|=+3.8732e-03 pair=1.2e-14 | m=0.3: arg det/pi=-5.05e-19 dlog|det|=+3.4730e-02 pair=1.1e-14 | m=1: arg det/pi=+1.62e-17 dlog|det|=+3.7360e-01 pair=8.8e-15
+    box2  |B|=4 Re tr(D^-1X)=+2.83e-15 Im=+5.779e-17 c2=+7.508175e+00 (fd +7.508174e+00, h-formula +7.508175e+00) trPK^2=2.678316e+01 trPKPK=5.796895e+00 tr P(D*D)^-1=5.078316e+01
+          m=0.001: arg det/pi=-1.80e-17 dlog|det|=+3.7538e-06 pair=9.4e-15 | m=0.1: arg det/pi=-2.51e-17 dlog|det|=+3.7180e-02 pair=9.3e-15 | m=0.3: arg det/pi=-2.62e-17 dlog|det|=+3.2394e-01 pair=1.0e-14 | m=1: arg det/pi=-2.19e-17 dlog|det|=+2.9229e+00 pair=9.8e-15
+    all   |B|=36 Re tr(D^-1X)=+1.42e-14 Im=+4.788e-16 c2=+2.410807e+02 (fd +2.410797e+02, h-formula +2.410807e+02) trPK^2=2.410807e+02 trPKPK=2.410807e+02 tr P(D*D)^-1=4.570807e+02
+          m=0.001: arg det/pi=-8.88e-18 dlog|det|=+1.2054e-04 pair=9.9e-15 | m=0.1: arg det/pi=-1.92e-17 dlog|det|=+1.1575e+00 pair=9.3e-15 | m=0.3: arg det/pi=+6.35e-18 dlog|det|=+8.3582e+00 pair=1.2e-14 | m=1: arg det/pi=+0.00e+00 dlog|det|=+4.5575e+01 pair=0.0e+00
+    random M>=0 #0: arg det/pi=-1.16e-18 pair=9.7e-15 dlog|det|=+1.7372e+01
+    random M>=0 #1: arg det/pi=+2.60e-18 pair=9.0e-15 dlog|det|=+1.8236e+01
+    random M>=0 #2: arg det/pi=-1.44e-18 pair=1.2e-14 dlog|det|=+2.3559e+01
+[t=1.3s]

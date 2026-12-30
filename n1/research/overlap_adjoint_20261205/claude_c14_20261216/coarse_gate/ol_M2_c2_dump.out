@@ -1,0 +1,7 @@
+M=2 c=2 N=4 x=0.666667 s=1.333333
+free: x||Y0||=1.333333 s||Kbo0||=1.333333 ||R0||=0.055242 smin(A0)=0.600000 smin(Abar0)=0.600000 ||A0-Abar0||=0.068301
+kernel: 19 distinct S in [1.0000,6.7443], rank 11, max err 4.4e-16
+check coarse free Kbo (dense vs symbol): 1.9e-15
+sample 0: xdY=1.3408 sdK=1.0705 sdR=1.6239 sdR_mean=1.6386 dA=0.6718 dA_mean=0.4796 dAb=0.7422 dAmAb=0.8856 dAmAb_mean=0.8952 rms_phit=1.3879 rms_phib=1.1340 herm=2.6e-16
+mean: xdY=1.3408 sdK=1.0705 sdR=1.6239 sdR_mean=1.6386 dA=0.6718 dA_mean=0.4796 dAb=0.7422 dAmAb=0.8856 dAmAb_mean=0.8952 rms_phit=1.3879 rms_phib=1.1340
+[time 0.3 s]

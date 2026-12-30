@@ -1,0 +1,5 @@
+topo charge=1 c=3: fine dimker=1 sum chir=1 next|lam|=0.0957 ; coarse dimker=1 sum chir=1 next|lam|=0.2900 ; sigma_min(Q|kerD)=0.9927 gap|H|=0.980 gap|Hbar|=0.858
+topo charge=1 c=9: fine dimker=1 sum chir=1 next|lam|=0.0957 ; coarse dimker=1 sum chir=1 next|lam|=0.8075 ; sigma_min(Q|kerD)=0.9232 gap|H|=0.980 gap|Hbar|=0.049
+topo charge=2 c=3: fine dimker=2 sum chir=2 next|lam|=0.1317 ; coarse dimker=2 sum chir=2 next|lam|=0.3965 ; sigma_min(Q|kerD)=0.6152 gap|H|=0.971 gap|Hbar|=0.772
+topo charge=2 c=9: fine dimker=2 sum chir=2 next|lam|=0.1317 ; coarse dimker=0 sum chir=0 next|lam|=0.8313 ; sigma_min(Q|kerD)=0.5172 gap|H|=0.971 gap|Hbar|=0.465
+[time 3.0 s]

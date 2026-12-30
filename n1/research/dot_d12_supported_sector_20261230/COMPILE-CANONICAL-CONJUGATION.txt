@@ -1,0 +1,13 @@
+2026-12-30; authorized existing isolated remote CPU nice 15; M2 control resumed after intermittent disconnect.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CanonicalConjugation.olean CanonicalConjugation.lean; EXIT=0.
+Source SHA256 d1392da209f4cc14673c62542146cfaa7d3a7c94b1a2142c2062ee36d046439c
+Output olean SHA256 9e4269ff5f58d7e104fdd1a3d82d5b966aa6f363d9ab7dbf6f64eac5728c2cce
+Imported CyclicCommutant.olean SHA256 c21f2269bf879a039b930000dcca1be5d9a34c8ad7818f04b0f66aa48c9ff8de
+'DotD12Canonical.adjEval_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.conjugation_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.conjugation_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.conjugation_fixes_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.conjugation_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.conjugation_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Canonical.canonical_commutant_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]

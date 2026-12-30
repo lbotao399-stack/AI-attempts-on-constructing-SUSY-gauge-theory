@@ -1,0 +1,37 @@
+'CutDefect.loss' does not depend on any axioms
+'CutDefect.weight' does not depend on any axioms
+'CutDefect.bill' does not depend on any axioms
+'CutDefect.cut' does not depend on any axioms
+'CutDefect.split' depends on axioms: [propext, Quot.sound]
+'CutDefect.allOrders' depends on axioms: [propext, Quot.sound]
+'CutDefect.budget' depends on axioms: [propext, Quot.sound]
+'CutDefect.err' does not depend on any axioms
+'CutDefect.step' depends on axioms: [propext, Quot.sound]
+'CutDefect.hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDefect.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDefect.mix' does not depend on any axioms
+'CutDefect.tilted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conditioned.total' does not depend on any axioms
+'Conditioned.swap' depends on axioms: [propext, Quot.sound]
+'Conditioned.scale' depends on axioms: [propext]
+'Conditioned.pairSum' depends on axioms: [propext, Quot.sound]
+'Conditioned.positive' depends on axioms: [propext]
+'Conditioned.sub' depends on axioms: [propext, Quot.sound]
+'Conditioned.crossed' depends on axioms: [propext, Quot.sound]
+'Conditioned.mirrored' depends on axioms: [propext, Quot.sound]
+'Conditioned.rayleigh' depends on axioms: [propext, Quot.sound]
+'SignedSweep.Bin' does not depend on any axioms
+'SignedSweep.Good' does not depend on any axioms
+'SignedSweep.magnitude' does not depend on any axioms
+'SignedSweep.absCost' depends on axioms: [propext, Quot.sound]
+'SignedSweep.pairCost' depends on axioms: [propext, Quot.sound]
+'SignedSweep.surplus' does not depend on any axioms
+'SignedSweep.transported' does not depend on any axioms
+'SignedSweep.difference' does not depend on any axioms
+'SignedSweep.price' does not depend on any axioms
+'SignedSweep.sweep' depends on axioms: [propext, Quot.sound]
+'SignedSweep.goodBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExcessAudit.zeroActivation' does not depend on any axioms
+'ExcessAudit.tiedFloor' does not depend on any axioms
+'ExcessAudit.signedPartial' does not depend on any axioms
+'ExcessAudit.oppositeReadings' does not depend on any axioms

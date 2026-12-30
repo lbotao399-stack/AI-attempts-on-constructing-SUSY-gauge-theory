@@ -1,0 +1,5 @@
+c=9 grid=full-reduced nP=15504  max|sum|q|^2-1|=5.7e-15
+||R0|| = max_P |B/c-k| = 0.173519 at P/(pi/32) = [5. 6. 6. 6.]
+smin(A0) = 0.027283  smin(Abar0) = 0.027283  x||Y0|| = 36.6398  s||Kbo0|| = 36.6398  max_P||A0-Abar0|| = 0.237226
+lowest mode P=(pi/32,0,0,0): |B/c|=20.355468 |k|=20.355468 |B/c-k|=0.000000
+[time 8.0 s]

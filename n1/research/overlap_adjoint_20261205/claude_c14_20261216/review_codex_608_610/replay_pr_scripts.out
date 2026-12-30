@@ -1,0 +1,10 @@
+# python3 -I -B <script>, fresh empty dir, OMP/OPENBLAS/VECLIB threads = 1, scripts from merge commit e4588bf1 (unchanged since their own merges)
+check_overlap_normalization_comparator_repair_dec16.py  (29.1 s, 182 MB RSS)
+c=3: partial Mirsky HS^2=2.30178271e-04, old threshold=6.64257626e-06, low modes=104
+c=9: partial Mirsky HS^2=2.53443414e-04, old threshold=6.64257626e-06, low modes=120
+c=27: partial Mirsky HS^2=2.21433255e-04, old threshold=6.64257626e-06, low modes=120
+overlap normalization comparator-repair checks: PASS
+check_overlap_fine_gap_mark_dec16.py  (2.1 s, 35 MB RSS)
+overlap fine-gap mark checks: PASS
+check_overlap_chiral_quartet_mark_dec16.py  (0.02 s, 17 MB RSS)
+overlap chiral quartet mark checks: PASS

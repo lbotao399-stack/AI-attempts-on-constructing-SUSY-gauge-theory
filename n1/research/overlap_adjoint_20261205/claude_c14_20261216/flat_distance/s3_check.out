@@ -1,0 +1,9 @@
+R range: 1.000000 6.744278 ; quadrature 1/z rel.err on [2,15]: 2.10e-05
+Landau |div a|max = 1.22e-15 ; tree links zero: 0.00e+00
+Q Q^* = 1: 0.00e+00
+Y0 dense vs Fourier pipeline: 7.29e-16 ; min|H0| = 1.0000
+||dY_lin - dY_fd|| / ||dY_fd|| = 3.88e-06 ; ||dA_lin - dA_fd||/||dA_fd|| = 4.58e-06 ; ||dA||_op = 6.5964e-01
+identity A-A' = -ix A(Y-Y')A': 1.13e-15
+lam=236193.3: ||A-A0||_op exact = 1.3576e-03, linear = 1.3573e-03, rel.diff = 3.37e-03
+lam=57597.0: ||A-A0||_op exact = 2.7497e-03, linear = 2.7486e-03, rel.diff = 6.83e-03
+time 4.6 s

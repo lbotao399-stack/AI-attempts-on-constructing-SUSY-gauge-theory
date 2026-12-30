@@ -1,0 +1,2 @@
+PASS exact rational: 35 frames, 385 pairs (212 full-rank, 173 deficient), 39 deficient replacements with nonzero volume; 175 local leverage receivers; 35 horizontal Fisher bounds
+PASS 480 exact restricted quaternion replacement-volume identities, including deficient subsets

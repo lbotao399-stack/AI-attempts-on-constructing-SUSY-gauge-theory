@@ -1,0 +1,15 @@
+{
+  "reviewer": "ChatGPT GPT-6 Astra Pro /root",
+  "human_operator": "Li Botao",
+  "scope": "integration and independent replay of the source-transport supplier; not a review of all earlier PR290 claims",
+  "input_branch_head": "7ba7c2edc219d81a596c3af83bd25cc4ccea89ed",
+  "observed_main": "3e6e980e15db69fdbd3c2ebe2d620229217efa3a",
+  "command": "python3 -I -B n1/research/november_c17_fixed_radius_20261202/macroblock_transport/verify_macroblock_source_transport.py",
+  "exit_code": 0,
+  "exact_assertions": 268,
+  "named_groups": 26,
+  "replay_matches_author_receipt": true,
+  "physical_gauge_integral_executed": false,
+  "score_change_requested": false,
+  "preservation": "All inherited remote tree entries are preserved except the parent README and generated research index. Source and review files were copied without changing their scientific content."
+}

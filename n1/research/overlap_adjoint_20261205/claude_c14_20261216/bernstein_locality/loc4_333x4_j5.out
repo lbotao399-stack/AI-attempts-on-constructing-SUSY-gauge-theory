@@ -1,0 +1,23 @@
+## loc.py 3x3x3x4 env=j5 noise=0.0 seed=1 rF=0.008333 m=2 ndir=6 nc=8 kappa0=6.0 n=1296
+U*: z*/h=[-2, 0, 0] log f(U*)=-66.363371 gap g=min|H(U*)|=0.999227  [t=35.8s]
+|D0| eigenspaces: 40 clusters, multiplicities [8, 16, 32, 48, 56, 64, 80, 96, 112, 160]; sigma_min=7.7154e-05  ||Om*Om-1||=5.3e-07
+check tr Q_e = tr(P_e|H|^-1): 8.861193 vs 8.861193  (<= 24/g = 24.019)
+G1(U*)=2.40479e+02  sum_sigma W/sigma=1.92963e+03  (>= G1)
+locality b=0.25g alpha=0.0606 J(b)/pi=1.4497: max_sigma W/((J/pi)m^alpha)=0.0337 (<=1 required)
+locality b=0.5g alpha=0.1177 J(b)/pi=2.4791: max_sigma W/((J/pi)m^alpha)=0.0246 (<=1 required)
+dir  0 rho=0.01667 R=0.10001: B_th=10.22101  [t=47.0s]
+dir  2 rho=0.00000 R=0.00000: B_th=-0.00000  [t=56.7s]
+dir  3 rho=0.00000 R=0.00000: B_th=-0.00000  [t=66.3s]
+dir  4 rho=0.00000 R=0.00000: B_th=-0.00000  [t=76.0s]
+dir  5 rho=0.00000 R=0.00000: B_th=-0.00000  [t=85.7s]
+B_e=10.22101  eps(measured)=0.22224  eps*(theory, kappa0)=0.22225  max_tau||Y_tau||=12.3222
+check log|g/m| = (1/2)log|det(1+Y)|: max dev 5.88e-07;  (1/2)log|det(1+Y)| - (1/2)sum log(1+s_j(Y)) <= -1.98e-06 (<=0 required)
+[theory] eps=0.22225 c_g=0.28582 ||Y||<= c_g G1/2 = 34.367 Lambda=3.5658
+[theory]   Lemma L: B_e <= sum_sigma min(dim*Lambda, 3 c_g W/sigma) = 36.6787  [N_e=2 quartet-equivalents saturated; saturated part 28.5262, linear rest 8.1525]
+[theory]   Lemma L with W -> (J/pi) m^alpha (b=g/2): bound 1614.1018  [N_e^loc=2]
+[theory]   worst point (dir 0, k=4): log|g/m|=10.2210 <= (1/2)sum log(1+s_j)=10.3157 <= r log(1+||Y||)+(1/2)||Q'YQ'||_1 = 8*2.5566+0.1545 = 20.6070
+[measured] eps=0.22224 c_g=0.28580 ||Y||<= c_g G1/2 = 34.364 Lambda=3.5657
+[measured]   Lemma L: B_e <= sum_sigma min(dim*Lambda, 3 c_g W/sigma) = 36.6775  [N_e=2 quartet-equivalents saturated; saturated part 28.5256, linear rest 8.1519]
+[measured]   Lemma L with W -> (J/pi) m^alpha (b=g/2): bound 1613.9844  [N_e^loc=2]
+lowest |D0| eigenspaces: sigma=7.715e-05 dim=8 W=1.481e-01 W/sigma=1920.120 m^a=4.411e+00; sigma=3.827e-01 dim=8 W=1.481e-01 W/sigma=0.387 m^a=4.411e+00; sigma=7.071e-01 dim=16 W=2.963e-01 W/sigma=0.419 m^a=8.822e+00; sigma=8.660e-01 dim=16 W=4.446e-01 W/sigma=0.513 m^a=8.853e+00; sigma=8.660e-01 dim=16 W=5.190e-18 W/sigma=0.000 m^a=8.764e+00; sigma=8.661e-01 dim=16 W=4.443e-01 W/sigma=0.513 m^a=8.850e+00
+[t=86.0s]

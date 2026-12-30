@@ -1,0 +1,16 @@
+N=8 th0=0.60 Edelta_1 full= 5.0383953316e-02  sym= 5.0383953316e-02
+N=8 th0=0.60 Edelta_0 full= 1.1939728278e-01  sym= 1.1939728278e-01
+N=8 th0=0.60 Vdelta   full= 5.8458789058e-03  sym= 5.8458789058e-03
+N=8 th0=0.60 cov0     full= 7.1580810526e-03  sym= 7.1580810526e-03
+N=8 th0=0.60 trEW0sq  full= 1.8181181198e-33  sym= 2.7868401421e-35
+N=8 th0=0.60 Ekk      full= 3.1380794556e-05  sym= 3.1380794556e-05
+   EW (Feynman) full vs sym max diff 8.3e-17 ; min|r*-r_m| 4.681e-02
+N=8 th0=1.30 Edelta_1 full= 6.3263313305e-03  sym= 6.3263313305e-03
+N=8 th0=1.30 Edelta_0 full= 7.6136892526e-03  sym= 7.6136892526e-03
+N=8 th0=1.30 Vdelta   full= 1.3814617702e-05  sym= 1.3814617702e-05
+N=8 th0=1.30 cov0     full= 8.5856658640e-05  sym= 8.5856658640e-05
+N=8 th0=1.30 trEW0sq  full= 2.8968551742e-34  sym= 2.2524667414e-37
+N=8 th0=1.30 Ekk      full= 2.6586592280e-06  sym= 2.6586592280e-06
+   EW (Feynman) full vs sym max diff 6.9e-17 ; min|r*-r_m| 7.383e-02
+Hermiticity P_{nu mu}^+ = P_{mu nu}: A3 pairs 3.3e-16 (|P| 6.1e-01), B 2.2e-16
+[time 0.4s]

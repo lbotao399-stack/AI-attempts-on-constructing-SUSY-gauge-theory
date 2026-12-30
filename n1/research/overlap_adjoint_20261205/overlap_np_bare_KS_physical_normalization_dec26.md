@@ -1,0 +1,27 @@
+# Raw deterministic finite K–S Taylor versus conditional physical K–J benchmark
+26 Dec 2026. Independent spin/color normalization dictionary. Compare finite code in overlap_np_literal_overlap_KJ_finite_Taylor_dec26.md to actual #946 ref e3c35d03527f23d27e3aa99eebd96aa44810e0c4, n1/research/overlap_adjoint_20261205/overlap_np_physical_KJ_conformal_anomaly_dec26.md §§1–3,6. No continuum extrapolation or NP claim.
+
+## 1. Exact code spin rows
+Use the donor gamma matrices G_i=τ_y⊗σ_i (i=1,2,3), G_4=τ_x⊗I, Γ=τ_z⊗I, ε=iσ₂, Ci=C^-1=diag(ε,−ε). These match actual donor Clifford.lean and spin grading. Slots 0,1,2,3 are +,−,dot+,dot− in the code. Ordered planes are 12,13,14,23,24,34. Define
+f_+(F)=F13+F24+i(F14−F23),
+f_−(F)=F13+F24−i(F14−F23).
+Multiplying 2×2 matrices gives [(G_mG_n Ci)_{00}] = (0,1,i,−i,1,0), [(G_mG_n Ci)_{11}] = (0,1,−i,i,1,0). The code K[4k]=(gg Ci)[0,0] and no other slot, hence Kraw=Σ f_+(F_clover/g)^a λ_0^a.
+
+The code current row J[4k:4k+4]=Σ_u (G_u Ci)_{1,3}(G_mG_nG_u)[1]. The vector (G_u Ci)_{1,3}=(i,−1,0,0), so sum_i t_i G_i=iG1−G2, whose upper-right 2×2 block is σ1+iσ2=[[0,2],[0,0]]. Multiplying by gg and taking row 1 produces only slot 3, coefficients 2(0,1,−i,i,1,0). Thus Sraw=2 Σ f_−(F_clover/g)^a λ_3^a. Both f's are same anti-self-dual block under standard ε1234=+1; donor plus chirality selects it. This is exactly projected bare S_{−dot−−}, not physical fitted Ward current. No complex conjugation of the row is appropriate in this unreflected fermionic word.
+
+Code uses fundamental t(A)=+i A·σ/2. A clover leaf through smooth small connection has P−P†=i g a² Fcan^a σ_a+...; extraction Re i tr[σ_b (P−P†)]/8 gives −g a² Fcan^b/4 per leaf. Four leaves yield F_clover/g=−a² Fcan+O(a³) in this convention. Each K and S has this minus; the product is plus. Changing generator basis to −iσ/2 may change individual component signs, but the product and CA coefficient do not change.
+
+## 2. Spinor normalization and physical dictionary
+Literal half overlap free expansion D_a=(1+Γ sign H)/2=a slash∂/2+O(a²). Centered field-order covariance P=−(D_a^-1−1)Ci, with Ci=C^-1 as verified in occupied source law and pilot. In noncoincident cutoff-first scaling a^-3 P_{xy}→−2 slash∂^-1(x−y) Ci=−γ·(x−y) Ci/[π²|x−y|⁴]. This is *exactly the native X covariance declared in physical benchmark §1*, not an extra factor4. Relative to a canonically normalized full slash∂ spinor contraction there is factor2, equivalently √2 per external spinor. The contact +Ci term makes no separated contribution. At x−y=re4, (G4 Ci)_{0,3}=−1 so X_{+dot−} covariance +1/(π²r³); at x−y=−re4 it is negative.
+
+Canonical gauge S0=½Σ independent planes |curl A|² matches continuum ¼∫F_{μν}², no additional coupling factor. Benchmark's V=2 A and Fraw=2 Fcan; its Knative=Σ f_+(Fraw)^a X_+^a=2 Σ f_+(Fcan)^a X_+^a, Jnative=½ Σ f_−(Fraw)^a X_dot−^a=Σ f_−(Fcan)^a X_dot−^a in phase θ=0, local Ward translation a_charge=1. Code K and S after canonical dilation have ratios Kraw/Knative=−1/2, Sraw/Jnative=−2 in the indicated clover convention; product exactly +1. Equivalently one can reverse both source signs in local gauge convention without altering mixed coefficient. No fundamental trace factor: both benchmark and code use component color dots, not Tr. Comparison to Tr basis would require separate constant normalization but is irrelevant here.
+
+## 3. Conditional extrapolation metric and phase
+Actual benchmark gives C_KJ(re4)=+9 C_A g²/(4π⁶ r⁷), conditional on its renormalized special-conformal Ward/contact and physical restoration assumptions. Independent simple convolution check: A C ∂_3 C B^T=2i p4/p² yields Fourier moment i(A C ∂_3 C B)=−2p4/p² → +2i ∂4Δ=−i/(π²r³), as used in benchmark. Its inverse-upper-dotted epsilon correction affects the later U,R ratio, not this direct KJ sign.
+
+Code evaluates K at x=(0,0,0,0), S at y=(0,0,0,d), i.e. separation x−y=−de4, not benchmark's positive time. Under inversion both curvatures even, slot0 chir+ and slot3 chir−, so the mixed correlator changes sign. Therefore if the literal deterministic coefficient W2=[g²]⟨W⟩ in the canonical gauge-fixed calculation matches the physical restored continuum prescription, then in an isotropic deperiodized large-lattice scaling limit
+d^7 W2 → −9 C_A/(4π⁶) (code ordering K0,S+d),
+d^7 W2 → +9 C_A/(4π⁶) (opposite ordering K+d,S0).
+For SU2 CA=2 this magnitude is 9/(2π⁶)≈0.004680. There is no extra factor of 2 from half-overlap or bare-current projection, since both already canceled in dictionary. The powers follow dimension7/2 each, F_clover/g scales a², raw lattice spinor a^{3/2} to X with covariance above; mixed raw word scales a⁷.
+
+Only a separated continuum tree cross zero allows O(g²) finite multiplicative source renormalizations not to change the leading nonzero coefficient. Finite lattice W0 may be nonzero and its scalar/gauge/Pf/FP/collar subtraction terms must NOT be omitted. Same-dimensional physical irreps unique; gamma-trace current mixing cannot pair with K by separation stabilizer spin. Nonetheless actual fit/current restoration, deperiodization, toron treatment and cutoff-first extrapolation remain unproved; tiny anisotropic finite box/d=1 exact coefficient is not a numerical test of the limiting constant absent scale sequence. This is a normalization target for the direct perturbative calculation, not a verification of the conditional physical conformal argument, nonperturbative coefficient, or one-loop exactness.

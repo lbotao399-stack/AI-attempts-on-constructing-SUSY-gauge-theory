@@ -1,0 +1,18 @@
+(a) R = int F'^2 s^2 / int F^2 s^2 = 12.3017353737
+    kappa_w = 240^2 R/6 = 118096.6596 ;  2 kappa_w = 236193.3192  (Hess_{S^3}(-log w)(1) = 2 kappa_w; repo lower bound 57597)
+    exact SU(2) quadrature: u=2.0e-04  -log(w(u)/w(1))/(2-Tr U) = 117782.5498
+    exact SU(2) quadrature: u=4.0e-04  -log(w(u)/w(1))/(2-Tr U) = 116923.8628
+    exact SU(2) quadrature: u=8.0e-04  -log(w(u)/w(1))/(2-Tr U) = 114270.0825
+(b) max |1/2 Tr[U,V]_grp - (1 - 2 sin^2a sin^2b |n x m|^2)| over 200 samples = 8.88e-16
+(c) int_ordered Delta e^{-sum} = 0.250000000000 (1/4) ;  C = pi^6/that = 3845.556774 ; 4 pi^6 = 3845.556774
+    M_Z(R) - (pi^6/2) log R :
+      R=  4.0  M_Z=504.596170  B_Z(R)=-161.788039
+      R=  8.0  M_Z=838.119897  B_Z(R)=-161.456416
+      R= 16.0  M_Z=1171.338138  B_Z(R)=-161.430280
+      R= 32.0  M_Z=1504.526375  B_Z(R)=-161.434148
+      R= 64.0  M_Z=1837.718237  B_Z(R)=-161.434389
+(d) phi(s)=s g(s)=sqrt(s) D(sqrt s): max 0.6423747198 at s=2.255917 ; phi(inf)=1/2
+(e) N= 24  G3_N(0) = 0.24332646
+(e) N= 48  G3_N(0) = 0.24802755
+(e) N= 96  G3_N(0) = 0.25037913
+(e) N=192  G3_N(0) = 0.25155505

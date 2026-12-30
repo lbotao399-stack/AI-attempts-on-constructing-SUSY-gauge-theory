@@ -1,0 +1,14 @@
+(a1) brute force over all momenta and colours
+   N= 8  40 thetas  max|N sig_brute - N sig_formula| = 2.11e-15
+   N=12  40 thetas  max|N sig_brute - N sig_formula| = 4.08e-15
+   N=16  40 thetas  max|N sig_brute - N sig_formula| = 6.00e-15
+(a2) dense overlap 4x4x4x2 (L_0=4 antiperiodic), flat links exp(i (2 th_mu/L_mu) T^3)
+   th=(0.500,0.300,0.200,0.100)  L0 sig_dense=1.144548620857  formula=1.144548620857  |H_W|min=1.000
+   th=(1.200,0.000,0.000,0.000)  L0 sig_dense=0.370265505377  formula=0.370265505377  |H_W|min=1.000
+   th=(1.571,0.000,0.000,0.000)  L0 sig_dense=0.000000000000  formula=0.000000000000  |H_W|min=1.000
+   th=(0.300,1.100,0.400,0.900)  L0 sig_dense=1.530733729460  formula=1.530733729460  |H_W|min=1.000
+(b) monotonicity: v nondecreasing in |p_mu| along coordinate rays inside {w<0}, grid 41^4 on [0,pi/2]^4
+   decreasing steps inside w<0: 0
+(c) gauge invariance, dense 4x4x4x2, random links (D*D = Re D used)
+   max|spec(D*D)(U) - spec(D*D)(U^g)| = 3.77e-15 ;  lowest 8 v: 0.284624 0.284624 0.284624 0.284624 0.302445 0.302445 0.302445 0.302445
+[time 13.0s]

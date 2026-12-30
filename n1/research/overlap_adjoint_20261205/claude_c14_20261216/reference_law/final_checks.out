@@ -1,0 +1,17 @@
+(i) star bounds at fixed lambda (N=96, top): E_nu f >= X_low/(X_low+Y_up)
+   lam=     1.0  X=2.57594e-01  Y=4.07108e+00  lower bound 0.0595
+   lam=    10.0  X=6.93016e-01  Y=4.65909e+00  lower bound 0.1295
+   lam=   100.0  X=1.14733e+00  Y=4.70275e+00  lower bound 0.1961
+   lam=  1000.0  X=1.55532e+00  Y=4.70699e+00  lower bound 0.2484
+   lam= 10000.0  X=1.92677e+00  Y=4.70742e+00  lower bound 0.2904
+(ii) lambda->0 (n_mu uniform, density prod a_mu B): E f = 0.164132 ;  pure Haar^4 (B=1): E f = 0.202553
+(iii) N=96 rigorous lower bounds for E_{nu_sigma} f, sigma=0,.01,.03,.1,.2,.3,.5,.8,1.2,2,4: 0.3181 0.3181 0.3179 0.3163 0.3107 0.2989 0.2507 0.1806 0.1436 0.1355 0.1354
+(iii) N=2592 rigorous lower bounds for E_{nu_sigma} f, sigma=0,.01,.03,.1,.2,.3,.5,.8,1.2,2,4: 0.3180 0.3180 0.3178 0.3162 0.3106 0.2988 0.2507 0.1806 0.1436 0.1355 0.1354
+(iv) N=96  Z~=6.845573  z_N = Z~-(pi^2/32)log(2kappa_w) = 3.029612   Y_G = Z~(1-E f) = 1.080371
+(iv) N=2592  Z~=6.847663  z_N = Z~-(pi^2/32)log(2kappa_w) = 3.031702   Y_G = Z~(1-E f) = 1.081152
+(v) N=3e+03  sigma_N^2=2.7735e-03  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.0129   vs p/8 = 0.1053
+(v) N=1e+04  sigma_N^2=1.0700e-02  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.0403   vs p/8 = 0.1053
+(v) N=3e+04  sigma_N^2=3.2101e-02  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.0893   vs p/8 = 0.1053
+(v) N=1e+05  sigma_N^2=1.0700e-01  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.1795   vs p/8 = 0.1053
+(v) N=3e+05  sigma_N^2=3.2101e-01  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.2988   vs p/8 = 0.1053
+(v) N=1e+06  sigma_N^2=1.0700e+00  (1/2) sum_{n<=47} |a_n| 2|c_n|(1-e^{-2n^2 s^2}) = 0.4385   vs p/8 = 0.1053

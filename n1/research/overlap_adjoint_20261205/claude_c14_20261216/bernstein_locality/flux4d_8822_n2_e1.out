@@ -1,0 +1,6 @@
+## flux.py 4d dims=(8, 8, 2, 2) n=2 s=[0.008] link e = (origin, direction 1) amp=0.0  dim=3072; max SU(2) plaquette chord = 0.196034 (2 sin(pi n/N^2) = 0.196034; admitted iff < 0.008333)
+U_e^0: min|H| = 0.79869; index n_+ - n_- = -tr sign(H)/2 = -0; dim ker D = 16 = 4k, k = 4; chirality counts (+,-) = (8,8); next v = 1.8971e-01  [t=14.2s]
+kernel colour weights (e1,e2,e3) = [8.0, 8.0, 0.0]; weight in the (x3,x4)-constant sector = 16.000000 of 16
+fibre z = 0.008*generic: min|H| = 0.79861; dim ker = 16; lowest 4k+4 eigenvalues of D*D: -2.041e-15 1.001e-15 3.803e-15 5.248e-15 1.897e-01 (every 4th);  sum_{4k lowest} log v /4 = -626.9577  [t=24.1s]
+fibre z = 0.008*e3: min|H| = 0.79856; dim ker = 16; lowest 4k+4 eigenvalues of D*D: -1.762e-15 -1.867e-16 9.187e-16 2.324e-15 1.897e-01 (every 4th);  sum_{4k lowest} log v /4 = -957.9712  [t=33.7s]
+[t=33.7s]

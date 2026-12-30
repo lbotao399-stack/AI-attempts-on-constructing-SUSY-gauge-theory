@@ -1,0 +1,7 @@
+M=2 c=2 N=4 x=0.6667: sigma_min(A0)=6.000000e-01 sigma_max=9.977077e-01 ; quad nodes 21
+  s=0 sqrt(lam)||dA||op: root 0.5570 ; mean 0.4260 ; opt 0.4256 (HS 1.682->1.681) ; frame-free LB 0.0564 | sup|a|=2.400 [3s]
+  s=1 sqrt(lam)||dA||op: root 0.6183 ; mean 0.4346 ; opt 0.4345 (HS 1.694->1.693) ; frame-free LB 0.0957 | sup|a|=2.076 [5s]
+  s=2 sqrt(lam)||dA||op: root 0.7915 ; mean 0.5637 ; opt 0.5674 (HS 2.098->2.095) ; frame-free LB 0.0839 | sup|a|=2.081 [8s]
+  s=3 sqrt(lam)||dA||op: root 0.6921 ; mean 0.4074 ; opt 0.4048 (HS 1.632->1.630) ; frame-free LB 0.0980 | sup|a|=2.147 [11s]
+  s=4 sqrt(lam)||dA||op: root 0.6348 ; mean 0.3720 ; opt 0.3729 (HS 1.480->1.479) ; frame-free LB 0.0468 | sup|a|=2.140 [13s]
+time 13.4 s

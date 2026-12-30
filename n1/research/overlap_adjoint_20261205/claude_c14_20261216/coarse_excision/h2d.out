@@ -1,0 +1,10 @@
+d=2 L=8 u1 iid:0.02   max_om=0.1161 max_w1=0.2588 | lam_min(H2-1+3W1)=+1.7654e-01  c_min=0.2437 | min eig H2=0.9684  1-30max_om=-2.483 | N(1/2)=0  bound=16
+d=2 L=8 u1 iid:0.1    max_om=0.5670 max_w1=1.7143 | lam_min(H2-1+3W1)=+8.2093e-01  c_min=0.2431 | min eig H2=0.8087  1-30max_om=-16.011 | N(1/2)=0  bound=126
+d=2 L=8 u1 iid:0.3    max_om=1.3817 max_w1=3.2906 | lam_min(H2-1+3W1)=+2.5349e+00  c_min=0.2572 | min eig H2=0.4008  1-30max_om=-40.452 | N(1/2)=1  bound=128
+d=2 L=8 u1 iid:0.6    max_om=1.8880 max_w1=5.8974 | lam_min(H2-1+3W1)=+4.4405e+00  c_min=0.2933 | min eig H2=0.0789  1-30max_om=-55.641 | N(1/2)=13  bound=128
+d=2 L=8 u1 iid:1.0    max_om=1.9964 max_w1=7.3556 | lam_min(H2-1+3W1)=+5.6433e+00  c_min=0.2146 | min eig H2=0.0009  1-30max_om=-58.893 | N(1/2)=29  bound=128
+d=2 L=8 u1 iid:3.0    max_om=1.9995 max_w1=7.1830 | lam_min(H2-1+3W1)=+8.3070e+00  c_min=0.2307 | min eig H2=0.0001  1-30max_om=-58.985 | N(1/2)=26  bound=128
+d=2 L=8 u1 kick:1.0   max_om=0.9660 max_w1=2.2366 | lam_min(H2-1+3W1)=+5.8833e-01  c_min=0.3046 | min eig H2=0.6568  1-30max_om=-27.981 | N(1/2)=0  bound=124
+d=2 L=8 u1 kick:2.0   max_om=1.7318 max_w1=3.6144 | lam_min(H2-1+3W1)=+6.9583e-01  c_min=0.3673 | min eig H2=0.2172  1-30max_om=-50.954 | N(1/2)=2  bound=126
+d=2 L=8 u1 kick:3.0   max_om=1.9995 max_w1=4.3016 | lam_min(H2-1+3W1)=+5.0662e-01  c_min=0.3740 | min eig H2=0.0343  1-30max_om=-58.984 | N(1/2)=2  bound=116
+[t=0.4s]

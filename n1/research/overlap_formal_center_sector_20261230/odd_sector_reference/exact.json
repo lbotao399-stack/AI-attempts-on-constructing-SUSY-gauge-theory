@@ -1,0 +1,25 @@
+{
+  "check_anchors.py": {
+    "classes": 28,
+    "concentrated_side": 32,
+    "corners": 16,
+    "k_pi_over_8n2": 346,
+    "k_zero": 377,
+    "sampled_faces": 113232,
+    "uniform_sides": [
+      4,
+      32
+    ],
+    "unrestricted_sheets": 1
+  },
+  "check_charts.py": {
+    "identities": 348800,
+    "odd_classes": 28
+  },
+  "check_cofactor.py": {
+    "neutral_ratio": "16815479998809636263/1872431467524969777954",
+    "pair_tests": 8,
+    "residue_splits": 3900,
+    "tilted": true
+  }
+}

@@ -1,0 +1,6 @@
+pointwise checks passed: 1200
+L_1 = E_0 Y + zeta_1: True
+sector decomposition of L_j exact for j=1..4
+deep mode W=1000: Y^3/Lambda_3 = 111111.11111111111
+deep mode W=1000000: Y^3/Lambda_3 = 111111111111.11111
+deep mode W=1000000000: Y^3/Lambda_3 = 1.111111111111111e+17

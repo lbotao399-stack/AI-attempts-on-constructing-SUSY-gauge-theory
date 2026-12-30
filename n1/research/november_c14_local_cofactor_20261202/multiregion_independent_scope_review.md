@@ -1,0 +1,49 @@
+# Independent review of the complete multiple-region cofactor bound
+
+Reviewer: ChatGPT, GPT-6 Astra Pro, `/root/acceptance_audit`. Human operator: Li Botao. This is a distinct internal AI mathematical and scope review, not external human refereeing or a Lean certification. The reviewer did not author the main derivation. During review the author incorporated the explicit source-incidence explanation and the correction to the November donor's Dirac scope. The marked-component improvement was proposed by `/root` and independently checked here.
+
+## Verdict and reviewed bytes
+
+**Accept the deterministic bound for the complete original coefficient, with its stated fixed-negative-mass and component-separation hypotheses. No original milestone closure or score increase.** The new result supplies one crossing power for each pair of odd source regions, retains every regular source contraction and every eliminated-source leakage term, and allows arbitrary physical Pfaffian zeros. The original signed integration still needs the stated linking-event estimates and normalization comparison.
+
+Reviewed SHA-256 values before publication-path changes:
+
+| File | SHA-256 |
+|---|---|
+| `multiregion_cofactor_bound.md` | `9925583d13d8a738a8568242ad7c2c71766f2fe58c1eaba52b414caeaf9576d0` |
+| `verify_multiregion_cofactor.py` | `0e1a40d7b1cb83ea1bb109e485f894ffce587424171ffe7f41601412229fe28e` |
+| `multiregion_source_manifest.json` | `9ddfc813a8c8ef9b74d6a19f7543c5ba004b7d32cd94ed1ab05628a275d80f95` |
+
+## Independent mathematical checks
+
+1. **Native elimination and regular hypotheses.** I read the uniform inverse and bordered-coefficient sections of the pinned `sparse_wilson_majorana_endpoint.md` and the reduced-unitary section of `regular_reference_ward_moments.md`. The first supplies the collective set-to-set inverse estimate, not just an entrywise estimate; this distinction is required for the source-leakage term. Its real weights give `||J|| <= 1`, and its local `B` is unitary. For the source formula, independently eliminate the active block and then the physical block of the enlarged skew matrix with diagonal blocks `A_*`, `-B^-1`, and zero, and upper off-diagonal blocks `J`, `R^T`, and zero. The first elimination gives `A_*-JBJ^T`; the second gives exactly the displayed `K`, `u`, and positive-sign contact block `G=RA_*^-1R^T`. Moving the even active block changes no sign. The remaining fixed Pfaffian factor has modulus one. This verifies equation (3) without any inverse of the physical matrix or residual active matrix.
+
+2. **Source restoration is complete.** The comparison splits whole active sites and all original source indices by region. The difference includes active cross entries, the full source-to-active leakage, and every cross-region regular contact. Expanding first in all regular-source pairings and then in every group component of each remaining source column is an exact multiaffine expansion. Each cross contact toggles its two original labels; each leakage changes the label of its unpaired source and toggles the two affected labels. Starting with `2h` odd labels, a term with `l` leakage crossings and `c` cross contacts therefore leaves at least `2 max(h-l-c,0)` odd groups. It requires at least `max(h-l-c,0)` active cross entries. This proves the termwise restoration claim, including terms in which all required crossings come from sources or contacts. Same-region contacts preserve parity. The proof does not assume that eliminated sources retain their original support.
+
+3. **Compression bound and source prefactor.** In a unitary skew singular-value congruence for an added skew matrix, its singular values occur in equal pairs. Expanding the Pfaffian over any subset of these pairs leaves an even compression of the base contraction, whose Pfaffian has magnitude at most one. Thus the product bound and `exp(||E||_1/2)` in equation (7) are valid for complex skew matrices and singular cases. The label sign average keeps the active block a contraction and contracts the nuclear norms of the rectangular source block and source contact block. The sum of the `2r` source-column norms is at most `2r/g`. The Hilbert–Schmidt product bound gives `||G||_1 <= 2r/g`, also for complex rows because transpose preserves the Hilbert–Schmidt norm. Half the nuclear norm of the complete source augmentation is consequently at most `3r/g`. This estimate holds for every even unitary compression, including compressions mixing source and active indices, and introduces no factor exponential in the active dimension.
+
+4. **All derivative orders and the factorial.** Diagonalizing the fixed skew difference by unitary congruence gives the `k`th derivative bound `k! exp(3r/g) e_k(sigma)`, where the elementary symmetric sum chooses `k` distinct skew pairs. Since the distinct-index part of `(sum sigma)^k` is exactly `k! e_k(sigma)`, equation (10) follows with `||Delta||_1/2`, without a physical inverse. Every perfect matching must meet each of the `2h` odd groups in an odd number of crossing edges; one edge meets at most two such groups. Hence derivatives below order `h` vanish. The integral Taylor remainder contributes exactly `1/h!`. The separate `h=0` bound is consistent. No assumed eigenvalue floor for the original matrix enters any of these steps.
+
+5. **All constants in equation (12).** A twelve-dimensional distinct-site block has nuclear norm at most `24/g` times its exponential inverse decay. The exact four-dimensional nearest-neighbor shell count is `(8/3)k^3+(16/3)k`, bounded by `8k^3` for `k>=1`; periodic shells inject into the infinite shell by choosing minimum displacements. The global symmetric count gives coefficient `96|S|/g`. After all source-free components are combined into one retained even block, every unordered cross-group site pair touches `S_mark`. Counting from its marked endpoint gives coefficient `192|S_mark|/g`; marked-to-marked pairs may be counted twice, which only enlarges the bound. The minimum of the two bounds is valid. The collective inverse estimate gives source-leakage price `4r exp(-alpha rho)/g`. Summing all regular contact pairs gives `2r(2r-1) exp(-alpha ell)/g`. The definition of `S_mark` includes complete attached components. The bound by `2r` times a fixed component-size cap is valid only if that cap controls the whole components attached to each actual source support; the text explicitly retains this condition for spatially summed source slices.
+
+6. **Original reference integration.** The complete coefficient equals the complex regular prefactor times its reduced bordered Pfaffian and a unit-modulus factor. Applying the triangle inequality to the unchanged original signed integral therefore produces equation (13) with the actual positive reference density `|p_*|`, without discarding its phase in the original integral. The no-parity estimate bounds the complement of the good event, and the minimum with one is justified on the good event. This is an exact reduction to an unproved event expectation and complement probability, not a proof of their smallness. A physical expectation divided by the original signed partition also needs the stated partition comparison. The gap remains restricted to fixed `d_0>0`.
+
+## Source audit and replay actually run
+
+I independently retrieved all five pinned source files in `multiregion_source_manifest.json`; their returned Git blob hashes agree with the manifest. I read the two inherited regularity/elimination sections specified above and the full previous one-cut and higher-odd-cut notes. The new power for `2h` odd groups is stronger than the previous first-power two-region result; the source restoration and marked-component price are substantive parts of this extension.
+
+I also read the entire pinned QCD `proof/YM/QCD/Grass/Schur.lean`. Its `push` theorem preserves arbitrary insertions and requires `IsUnit H.det` for the eliminated block. It is a **Dirac** Gaussian shear, with a determinant marginal, not a formally verified native Majorana Pfaffian identity. The revised manuscript states this distinction and obtains its native skew formula from the separate local argument. No donor Lean build was run.
+
+I ran:
+
+```sh
+python3 -I -B n1/research/november_c14_local_cofactor_20261202/verify_multiregion_cofactor.py --source-cache /workspace/scratch/5efe8a5d4b15/source-cache --json
+```
+
+Result: exit `0`, **18,123 exact checks**, including **8,088 complete matching terms** and the recomputed Git blob hashes of all five cached sources. Arithmetic in the algebra and geometry checks is integer/Fraction arithmetic. The checks cover sharp first-, second-, and third-order onset, singular active vacua with nonzero saturated source borders, leakage-only and contact-only crossing mechanisms, same-region contacts, an even-region control, merged source-free blocks, dense combined fixtures, and the shell and tail constants.
+
+The finite derivative checks use a rational majorant for the exponential and an entry-pair upper bound on the nuclear norm. They are exact envelope checks on the stated fixtures, not a direct numerical evaluation of arbitrary nuclear norms. They do not evaluate a Haar integral or replace the analytic all-dimension argument.
+
+## Acceptance boundary
+
+This supplies a new deterministic multiple-region estimate for the complete original source polynomial at fixed negative mass. It does not determine the sign of the signed Ward numerator, establish the component-linking probability at the necessary scale, provide a uniform bound as the tuned mass tends to zero, or close C14/C18. The independence of the two histories used in a Ward determinant is explicitly retained. Under the proposed campaign rubric it supports a named finite/conditional frontier, without establishing the physical continuum or common-history induction target. The historical reviewed score remains **40.48** and no ledger entry changes.

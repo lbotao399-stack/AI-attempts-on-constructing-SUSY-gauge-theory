@@ -1,0 +1,3 @@
+M=2 c=6 N=12 x=0.2857: sigma_min(A0)=5.038710e-01 sigma_max=9.976205e-01 ; quad nodes 21
+  s=0 sqrt(lam)||dA||op: mean 0.9596 ; opt 0.9625 (HS 4.132->4.123) ; frame-free LB 0.1550 | sup|a|=2.950 [42s]
+time 42.2 s

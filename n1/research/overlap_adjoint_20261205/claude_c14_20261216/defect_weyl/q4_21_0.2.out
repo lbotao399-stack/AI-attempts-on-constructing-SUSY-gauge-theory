@@ -1,0 +1,7 @@
+L=4 m12=2 m34=1 amp=0.2 seed=5: |S|=6.5766 (<=7)  max plaquette chord=1.2229  w in [5.8744, 10.5400]  index=2 (m12*m34=2)  dim ker D=2
+identity residual 4.35e-14; lambda_min(S^2-1+3W)=20.8517; lambda_min(14D*D + 3 max w - L)=31.0547
+  s=0.00 k_s=2  N_L(14 s^2 + 3 max w)=1024  [bound with Y empty]
+  s=0.05 k_s=2  N_L(14 s^2 + 3 max w)=1024  [bound with Y empty]
+  s=0.10 k_s=2  N_L(14 s^2 + 3 max w)=1024  [bound with Y empty]
+  s=0.20 k_s=2  N_L(14 s^2 + 3 max w)=1024  [bound with Y empty]
+  s=0.30 k_s=2  N_L(14 s^2 + 3 max w)=1024  [bound with Y empty]

@@ -1,0 +1,229 @@
+Independent same-family direct client review by /root/gf2
+Lean 4.32.0, lean -j1 -DwarningAsError=true
+
+inputs.sha256 SHA256 99eabfacf585d91c4ce538528e1fbfc7478bfef58272a9db99c1246759a6130a
+48cc58efee68554d6f3be4e00012e1c29a702310468e9c22d4d5d9b09c3106d4  BochnerLayer.lean
+cc007e987b8a5967f13919c41cb80ae4dd6d90fdd0aa5bea59a688746541de4a  GaugeAverage.lean
+3f0a4e186227603d9c47e06348fcb6bbe93b5eca52de020fd38e47c87ae55a68  GaugeBase.lean
+4929c96ce3bded930e7beaa184365641f3f96e7a22a6b2d9d1feaece54fcd393  GaugeContact.lean
+840e1daee80b2ba2b98f8422f349b36fa0df17356d853b8e8d527a7f679d8c5d  GaugeCuts.lean
+16e87fe4640e0104158c720126fdd1da9626d9f56f609f0b1d5802eb8d9aa765  GaugeHaar.lean
+9824abbf20b0577a6934d4c280692d7ae0e1a3a469c506c451b0eda18ca6033a  GaugeLift.lean
+08b15648bf74c7f5642e68e9d012c5448a66b4261c5495aea0d2336c008b1b37  GaugePolar.lean
+45f785d1de9aa3992c6e7f405001c9bc48a3f5aa476b9699375fafe8758c3d8b  GaugeRows.lean
+a671ac372b091948fa4394ec42ae900653e55aae47c38eb3903438155c0bed6a  GaugeSeries.lean
+cf92bcf574cf952ca8b2ac25941b55d759bba46a28631751a710e4c6919f9ab0  GaugeSum.lean
+7e1c5db1faff1a58807af0df8aa95393c2afaa1111da50250e78df97f8dd291a  GaugeTags.lean
+00670ff37c9c502a1046a50e55b928392dba9101798ca546370058ffbe877f4f  GaugeTrace.lean
+
+PublicCheck.lean SHA256 c6c33d1b861418121efca74d14012abc777934da9152321efdeff1cbef3d6a84
+import GaugeCuts
+import GaugeSum
+set_option autoImplicit false
+set_option maxRecDepth 6500
+noncomputable section
+open YM YM.Lattice YM.CF YM.CF.Lat
+open Actual1655 Actual1655.Physical Actual1655.Transport MeasureTheory Gauge1655
+open scoped Matrix Polynomial
+#print axioms Gauge1655.extendZero_val
+#print axioms Gauge1655.bounded_integrable
+#print axioms Gauge1655.good_integrable
+#print axioms Gauge1655.good_of_bound
+#print axioms Gauge1655.good_precomp
+#print axioms Gauge1655.good_continuous
+#print axioms Gauge1655.integral_bound
+#print axioms Gauge1655.good_restrict
+#print axioms Gauge1655.good_continuousOn
+#print axioms Gauge1655.support_integral
+#print axioms Gauge1655.good_extend
+#print axioms Gauge1655.support_zero
+#print axioms Gauge1655.extendZero_integral
+#print axioms Gauge1655.weighted_collar
+#print axioms Gauge1655.integratedSpectator
+#print axioms Gauge1655.ambient
+#print axioms Gauge1655.actualSource
+#print axioms Gauge1655.evalPoly
+#print axioms Gauge1655.coeffMoving
+#print axioms Gauge1655.coeffMixed
+#print axioms Gauge1655.coeffBalanced
+#print axioms Gauge1655.coeffOdd
+#print axioms Gauge1655.integrateContact
+#print axioms Gauge1655.integrateTerm
+#print axioms Gauge1655.integrateFiltered
+#print axioms Gauge1655.massGate
+#print axioms Gauge1655.reciprocal
+#print axioms Gauge1655.weighedGood
+#print axioms Gauge1655.literalValue
+#print axioms Gauge1655.haarLaw
+#print axioms Gauge1655.originalIntegral
+#print axioms Gauge1655.originalCoefficient
+#print axioms Gauge1655.originalDerivative
+#print axioms Gauge1655.originalOdd
+#print axioms Gauge1655.haarPiece
+#print axioms Gauge1655.originalPieces
+#print axioms Gauge1655.flatInv
+#print axioms Gauge1655.flatSkew
+#print axioms Gauge1655.flatStart
+#print axioms Gauge1655.flatPencil
+#print axioms Gauge1655.flatStartSkew
+#print axioms Gauge1655.flatContinuous
+#print axioms Gauge1655.flatInserted
+#print axioms Gauge1655.gramPos
+#print axioms Gauge1655.rootPos
+#print axioms Gauge1655.rootSquare
+#print axioms Gauge1655.rootAdjoint
+#print axioms Gauge1655.rootUnit
+#print axioms Gauge1655.polarZero
+#print axioms Gauge1655.polarRows
+#print axioms Gauge1655.polarBilinear
+#print axioms Gauge1655.polarTrace
+#print axioms Gauge1655.polarBound
+#print axioms Gauge1655.rootContinuous
+#print axioms Gauge1655.polarMeasurable
+#print axioms Gauge1655.polarGood
+#print axioms Gauge1655.seriesAlt
+#print axioms Gauge1655.seriesNormal
+#print axioms Gauge1655.seriesWave
+#print axioms Gauge1655.seriesInsert
+#print axioms Gauge1655.seriesMassEntry
+#print axioms Gauge1655.seriesBlock
+#print axioms Gauge1655.seriesEquation
+#print axioms Gauge1655.seriesContact
+#print axioms Gauge1655.seriesRaw
+#print axioms Gauge1655.expandValue
+#print axioms Gauge1655.seriesPhysical
+#print axioms Gauge1655.goodSum
+#print axioms Gauge1655.intZero
+#print axioms Gauge1655.intSum
+#print axioms Gauge1655.seriesFixed
+#print axioms Gauge1655.seriesConst
+#print axioms Gauge1655.seriesMass
+#print axioms Gauge1655.seriesAdd
+#print axioms Gauge1655.seriesMul
+#print axioms Gauge1655.seriesNeg
+#print axioms Gauge1655.seriesSub
+#print axioms Gauge1655.seriesSum
+#print axioms Gauge1655.seriesCoeffs
+#print axioms Gauge1655.integrateSeries
+#print axioms Gauge1655.tracePoint
+#print axioms Gauge1655.traceHaar
+#print axioms Gauge1655.traceFactor_eq
+#print axioms Gauge1655.traceAnyRank
+#print axioms Gauge1655.unconditionalTrace
+#print axioms Gauge1655.curlContinuous
+#print axioms Gauge1655.cloverContinuous
+#print axioms Gauge1655.curlStar
+#print axioms Gauge1655.cloverReal
+#print axioms Gauge1655.taggedGood
+#print axioms Gauge1655.sumFlat
+#print axioms Gauge1655.inverseEntry
+#print axioms Gauge1655.tensorEntry
+#print axioms Gauge1655.dualEntry
+#print axioms Gauge1655.mixedTensor
+#print axioms Gauge1655.sixPolar
+#print axioms Gauge1655.sixVariable
+#print axioms Gauge1655.varyingSum
+#print axioms Gauge1655.originalSpectator
+#print axioms Gauge1655.existSix
+
+public.log SHA256 845ef84993a5ee466d70f038bda5e8b552646ea7b6e2a04c06a42584be45a451
+'Gauge1655.extendZero_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.bounded_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_precomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.support_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.support_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.extendZero_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.weighted_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integratedSpectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.actualSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.evalPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.coeffMoving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.coeffMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.coeffBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.coeffOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integrateContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integrateTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integrateFiltered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.massGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.weighedGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.literalValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.haarLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.haarPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatPencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatStartSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.flatInserted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.gramPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.rootPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.rootSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.rootAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.rootUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.rootContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.polarGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesAlt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesMassEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.expandValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.goodSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.intZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.intSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.seriesCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integrateSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.tracePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.traceHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.traceFactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.traceAnyRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.unconditionalTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.curlContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.cloverContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.curlStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.cloverReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.taggedGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.sumFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.inverseEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.tensorEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.dualEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.mixedTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.sixPolar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.sixVariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.varyingSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.originalSpectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.existSix' depends on axioms: [propext, Classical.choice, Quot.sound]

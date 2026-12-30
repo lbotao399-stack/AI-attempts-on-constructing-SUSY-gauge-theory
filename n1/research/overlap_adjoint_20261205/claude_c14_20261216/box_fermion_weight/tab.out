@@ -1,0 +1,14 @@
+lf_N12_n1_L2_r0.05_d0.0_s1.npy: S=150 log||rho||_2 = 0.426 (boot sd 0.040)  log||rho||_4 = 0.934 (boot sd 0.071)
+lf_N12_n2_L2_r0.05_d0.0001_s1.npy: S=150 log||rho||_2 = 0.986 (boot sd 0.130)  log||rho||_4 = 1.880 (boot sd 0.189)
+lf_N12_n2_L2_r0.05_d0.001_s1.npy: S=150 log||rho||_2 = 0.441 (boot sd 0.041)  log||rho||_4 = 0.945 (boot sd 0.093)
+lf_N12_n2_L2_r0.05_d0.01_s1.npy: S=150 log||rho||_2 = 0.313 (boot sd 0.029)  log||rho||_4 = 0.676 (boot sd 0.063)
+lf_N12_n2_L2_r0.05_d0.0_s1.npy: S=150 log||rho||_2 = 1.070 (boot sd 0.160)  log||rho||_4 = 2.060 (boot sd 0.253)
+lf_N12_n2_L2_r0.05_d1e-06_s1.npy: S=150 log||rho||_2 = 1.070 (boot sd 0.164)  log||rho||_4 = 2.059 (boot sd 0.261)
+lf_N12_n3_L2_r0.05_d0.0_s1.npy: S=150 log||rho||_2 = 1.120 (boot sd 0.098)  log||rho||_4 = 2.002 (boot sd 0.161)
+lf_N12_n4_L2_r0.05_d0.0_s1.npy: S=150 log||rho||_2 = 1.984 (boot sd 0.254)  log||rho||_4 = 3.182 (boot sd 0.376)
+lf_N16_n2_L2_r0.05_d0.0_s1.npy: S=5 log||rho||_2 = 0.529 (boot sd 0.162)  log||rho||_4 = 0.893 (boot sd 0.249)
+lf_N8_n1_L2_r0.05_d0.01_s1.npy: S=20 log||rho||_2 = 0.298 (boot sd 0.065)  log||rho||_4 = 0.648 (boot sd 0.127)
+d=12 p=2: q=2: logR=0.032 logR_G=0.269  q=4: logR=0.087 logR_G=0.868  q=8: logR=0.198 logR_G=2.532  q=16: logR=0.376 logR_G=6.679  q=64: logR=0.904 logR_G=36.594  q=256: logR=1.547 logR_G=165.993  q=1024: logR=2.228 logR_G=694.551
+d=12 p=4: q=2: logR=0.076 logR_G=0.703  q=4: logR=0.186 logR_G=2.134  q=8: logR=0.386 logR_G=5.871  q=16: logR=0.685 logR_G=14.758  q=64: logR=1.513 logR_G=76.160  q=256: logR=2.490 logR_G=336.770  q=1024: logR=3.514 logR_G=inf
+d=96 p=2: q=2: logR=0.001 logR_G=0.040  q=4: logR=0.003 logR_G=0.155  q=8: logR=0.010 logR_G=0.579  q=16: logR=0.032 logR_G=2.038  q=64: logR=0.198 logR_G=19.539  q=256: logR=0.617 logR_G=127.064  q=1024: logR=1.218 logR_G=628.753
+d=96 p=4: q=2: logR=0.002 logR_G=0.118  q=4: logR=0.008 logR_G=0.445  q=8: logR=0.026 logR_G=1.597  q=16: logR=0.076 logR_G=5.351  q=64: logR=0.386 logR_G=45.579  q=256: logR=1.069 logR_G=271.834  q=1024: logR=1.992 logR_G=inf

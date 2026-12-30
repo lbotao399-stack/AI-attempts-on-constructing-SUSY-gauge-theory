@@ -1,0 +1,25 @@
+{
+  "arithmetic": "rational and Gaussian-rational, with no binary floating point",
+  "checks_by_suite": {
+    "coarse_volume_compensator_constants": 4,
+    "complete_compensator_identities": 24,
+    "dependent_original_row_controls": 4,
+    "discarded_compensator_negative_controls": 15,
+    "gap_chart_trace_rational_constants": 35,
+    "immutable_source_blobs": 7,
+    "nontrivial_scope_guards": 3,
+    "original_charge_and_full_spin_rotation": 2,
+    "rational_absolute_envelope_controls": 24,
+    "reference_orientation": 1
+  },
+  "counted_exact_assertions": 119,
+  "enumerated_compensator_terms": 252,
+  "nontrivial_fixture_counts": {
+    "negative_original_vacua": 1,
+    "nonzero_complex_readings": 5,
+    "nonzero_saturated_readings": 4
+  },
+  "scope": "Exact finite full-pair compensator and numerical-margin replay, including singular physical saturation and complex source coefficients; no Haar integral, all-scale induction or Lean proof.",
+  "status": "passed",
+  "terms_zero_by_full_exterior_degree": 132
+}

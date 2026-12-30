@@ -1,0 +1,8 @@
+## lg2.py tw dims=(4, 4, 4, 2) c=[1, 1, 0, 0] amp=0.05 seed=1: cube null vectors max||w|-1|=7.8e-16; |d2 d1|_max=0.0e+00; rank d1=384, rank d2=384, dim H^2_w = 0  [t=0.6s]
+plaquettes in T: max|offdiag|=0.0e+00; (d_w theta - F)/2pi integer: max dev=2.1e-16; max|F|=0.339758; |d_w F|_max=3.9e-16
+F = d_w a: residual 1.0e-15
+t=1.00: max plaquette angle=3.397575e-01 (t max|F|=3.397575e-01) index=-0 min|H|=0.99180  [t=0.9s]
+t=0.75: max plaquette angle=2.548182e-01 (t max|F|=2.548182e-01) index=-0 min|H|=0.99536  [t=1.2s]
+t=0.50: max plaquette angle=1.698788e-01 (t max|F|=1.698788e-01) index=-0 min|H|=0.99793  [t=1.5s]
+t=0.25: max plaquette angle=8.493939e-02 (t max|F|=8.493939e-02) index=-0 min|H|=0.99948  [t=1.8s]
+t=0.00: max plaquette angle=1.332268e-15 (t max|F|=0.000000e+00) index=-0 min|H|=1.00000  [t=2.1s]

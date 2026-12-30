@@ -1,0 +1,17 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'DotD12GroundCenter.restrict_from_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.restrict_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.ground_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.ground_projection_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.compressed_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.generated_commutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12GroundCenter.original_extension_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+GroundCenter.lean:154:4: warning: 'change
+  restrict J T ∈
+    Set.centralizer (Set.centralizer (StarAlgebra.adjoin ℂ (Set.range B) : Set (K →L[ℂ] K)))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DotD12GroundCenter.weak_commutant_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+95510e86f626c5ca6aa6091e91cbfad700b6f0ec5ca79cd63a6331f959f5b2c7  GroundCenter.lean
+541829e8da30200766acf635169b274659cc798a68de4c565d74d61700294a33  GroundCenter.olean

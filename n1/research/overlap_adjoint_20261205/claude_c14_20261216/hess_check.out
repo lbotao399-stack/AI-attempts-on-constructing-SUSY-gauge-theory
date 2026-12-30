@@ -1,0 +1,4 @@
+L=2 eps=0.3: #links 8, theta_max=1.610; rel. err FD vs formula: 8.0e-07; min(Hess - crude bound) over 200 xi = 1.603e+02 (>=0)
+L=2 eps=1.0: #links 8, theta_max=2.783; rel. err FD vs formula: 1.6e-06; min(Hess - crude bound) over 200 xi = 1.178e+02 (>=0)
+L=3 eps=0.2: #links 96, theta_max=1.449; rel. err FD vs formula: 2.0e-06; min(Hess - crude bound) over 200 xi = 4.817e+03 (>=0)
+time 0.2s

@@ -1,0 +1,24 @@
+## sl.py 8x8 env=j5 alpha=0.0 noise=0.0 seed=1 rF=0.008333 m=2 ndir=6 nc=8 kappa0=6.0  n=384
+grid h=0.004167 nodes=33  min|H| on grid=0.9982  log f range [-109.811547,-54.992438]  z*=[2, 0, 0]  [t=1.2s]
+log Phi_unif = 1.624702
+  sublevel: Haar fraction{f < 1e-01 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-02 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-03 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-04 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-06 sup f} = 0.39394
+  sublevel: Haar fraction{f < 1e-08 sup f} = 0.39394
+U*: log f=-54.992438 v_min=1.6952e-08 min|H|=0.9982 G1=2.41146e+02 G2=7.37364e+06  [t=1.2s]
+check Newton sign at U*: |log f_Newton - log f_eigh| = 6.68e-13 (its=6)
+dir  0 th=[1.0, 0.0, 0.0] rho=0 (U* on the boundary, outward ray): B_th=0
+dir  1 th=[-1.0, -0.0, -0.0] rho=0.01667 R=0.10001: B_th=5.12039  Jensen mean=4.96995  [t=1.5s]
+dir  2 th=[0.0, 1.0, 0.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=1.7s]
+dir  3 th=[-0.0, -1.0, -0.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=1.9s]
+dir  4 th=[0.0, 0.0, 1.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=2.2s]
+dir  5 th=[-0.0, -0.0, -1.0] rho=0.00000 R=0.00000: B_th=-0.00000  Jensen mean=-0.00000  [t=2.4s]
+dir  6 th=[-1.0, 0.0, 0.0] rho=0.01667 R=0.10001: B_th=5.12039  Jensen mean=4.96995  [direction to U_e^0: tau0=0.00833, Jensen lower bound for a zero of order q at tau0: q*log(R/tau0)=2.4850*q]  [t=2.6s]
+B_e=5.12039  eps*=0.22224 (g=0.9982)  Newton its max=6
+Carleman bound c1*G1+c2*G2 = 0.8576*2.4115e+02 + 0.0043*7.3736e+06 = 31731.03570  >= B_e: True
+Theorem A (s_F=1, kappa=2.0): log Phi_unif <= log 8 + 9.1707*B_e = 49.0371   (observed 1.6247)
+Theorem A (s_F=1, kappa=3.0): log Phi_unif <= log 8 + 7.7861*B_e = 41.9472   (observed 1.6247)
+Theorem A (s_F=1, kappa=4.0): log Phi_unif <= log 8 + 8.8778*B_e = 47.5375   (observed 1.6247)
+[t=2.8s]

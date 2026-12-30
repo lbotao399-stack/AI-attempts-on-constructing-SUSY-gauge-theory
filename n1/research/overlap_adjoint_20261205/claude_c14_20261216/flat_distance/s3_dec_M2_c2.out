@@ -1,0 +1,3 @@
+M=2 c=2 N=4 x=0.6667: sigma_min(A0)=6.000000e-01 sigma_max=9.977077e-01 ; quad nodes 21
+  s=0 sqrt(lam)||dA||op: root 0.5570 ; none 0.2011 ; transport part ||dA_root-dA_none|| 0.5133 | sup|a|=2.400 [3s]
+time 2.8 s
