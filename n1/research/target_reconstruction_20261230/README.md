@@ -8,7 +8,7 @@ still prove.
 The field labels form a general type `V` with an action of two copies of `SL(2,ℂ)`. The 18 labels of `Paper.Field` are one instance
 (`TargetOps`, `TargetWightman`), so that the same theorems also serve theories with more local fields.
 
-Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Identities,Charges}.lean`.
+Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Identities,Charges}.lean`; the inputs of the target `TargetReconstruction/Statements/Root.lean`.
 
 | Statement | Says | Used in step | Proof here |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `SectorIdentities` | a finite combination of products of smeared fields that vanishes on the domain vanishes in almost every sector, with one null set for a separable family of test functions | 21, 28 | `TargetReconstruction/Identities.lean` |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
-| `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | no |
+| `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 
 ## Compiling
 
@@ -81,3 +81,28 @@ labels. That the lattice limit is such a theory is not shown here.
   Lean 4.19, ported in the same way.
 
 To compile it: `compile.py` as above, with the module name `TargetReconstruction.VacuumSectors` after `OUT`.
+
+## `Root`: what is left for the target
+
+```lean
+theorem TargetReconstruction.superYangMills_of_inputs (X : Inputs) : Paper.SuperYangMills
+```
+
+`Inputs` (`TargetReconstruction/Statements/Root.lean`) has no proof here. Each of its fields has to be supplied by other steps:
+
+| Field of `Inputs` | Step | In the paper |
+|---|---|---|
+| `limit` (`LatticeLimit`): choices of the lattices, convergence of the correlations of the target fields, their bounds | 13–16 | yes; the comparison of the lattice of the flow with the lattice of the target is a part of it and is not written |
+| `euclidean` (`Euclidean o G`): positivity, covariance, locality, bounds, for all labels in `V` | 16–18, 20 | yes |
+| `labels` (`TargetLabels`): adjoint, Lorentz action and antisymmetry of the target fields inside `V` | 14, 17, 20 | yes |
+| `laws` (`LabelLaws`): derivatives, conservation of the supercurrent, transformation of the bilinears, algebra of the variations of labels | 23(a), 26(a), 27(a), 29, 30(b) | yes |
+| `charges` (`Charges`), in almost every sector | 28, 29; there 30(a) is used | yes |
+| `interaction`: the logarithm of the two-point function and one Wick defect, in almost every sector | 22 | open; the paper reduces it to two limits |
+
+- The integral of `T₀₀` (Step 23(b)) and the anticommutators of the charges (Step 30(b)) are not inputs. The proof takes the algebra of the charges
+  from the algebra of the variations of labels, and `Q Ω = 0` from covariance and the unique vacuum.
+- `Charges.inside` says that the charges stay in the closed subspace of the target fields. It does not follow from the matrix elements in `charge`.
+- `euclidean` contains the rotations of Step 17. The cone of `Reconstruction` is derived from them, so it must not be used in a proof of Step 17.
+
+To compile it: `compile.py` with the module name `TargetReconstruction.Root` after `OUT`. `LEAN_PATH` then also needs a directory with
+`Step16Prep/DiagonalSequence.olean` (see *Compiling*).
