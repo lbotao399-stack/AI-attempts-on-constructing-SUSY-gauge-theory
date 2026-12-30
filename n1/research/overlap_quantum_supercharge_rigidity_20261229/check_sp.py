@@ -7,7 +7,8 @@
 2. Exact: the products of jets of S and J_i on the Cartan subalgebra, ranks over the rational numbers. All have an odd number of
    ghosts. Their number exceeds minus the signed number by one, so there is a class with an even number of ghosts.
 3. For all n: the matrix of step 1 of Proposition O, and formula (5) against the exact signed numbers for w <= 2n+1.
-4. The full-colour program symplectic.cpp, ranks modulo a prime: Sp(2) against SU(2), and the pages of Sp(4).
+4. Proposition P: secondary.cpp finds that Y_2 is closed and not exact, and Sp(4) has no class in the places that the case n > 2 needs.
+5. The full-colour program symplectic.cpp, ranks modulo a prime: Sp(2) against SU(2), and the pages of Sp(4).
 """
 import argparse
 import subprocess
@@ -164,7 +165,7 @@ def main():
         print("PASS" if value else "FAIL", what, flush=True)
 
     with tempfile.TemporaryDirectory() as folder, ProcessPoolExecutor(6) as pool:
-        for name in ("signed_sp", "symplectic", "colour"):
+        for name in ("signed_sp", "symplectic", "colour", "secondary"):
             subprocess.run(["g++", "-O3", "-march=native", "-fopenmp", "-o", f"{folder}/{name}", str(here/f"{name}.cpp")], check=True)
         signed = {n: pool.submit(run, f"{folder}/signed_sp", n, n+3, 1) for n in (2, 3)}
         ranks = {(n, s, k): pool.submit(dimension, (n, n+3+k, n+3-k, s)) for n in (2, 3) for s in range(n+3) for k in (0, 1)}
@@ -180,6 +181,15 @@ def main():
         ok(all(tuple(map(int, x.result().split())) == formula(n, w)[:2] for (n, w), x in zip(cases, exact)),
            "formula (5) against the exact signed numbers, n = 2, 3 and w <= 2n+1, 6")
         ok(all(formula(n, n+3)[1]+formula(n, n+3)[2] == 3 for n in range(2, 12)), "signed number = 3 - free products at w = n+3, n <= 11")
+        words = run(f"{folder}/secondary", threads=a.threads).splitlines()
+        ok(words[1:] == ["S^3 exact: 1", "J_1 S^2 exact: 1", "J_2 S^2 exact: 1", "Y closed: 1", "Y exact: 0", words[-1]], "Sp(4): the element (6) is closed and not exact")
+        left = {}
+        for total, b, r in ((6, 0, 5), (7, 0, 6), (7, 1, 4), (10, 1, 7)):
+            for w in range(1, total//2+1):
+                rows = [x.split() for x in run(f"{folder}/symplectic", 4, w, total-w, b, b, 1, r-1, total, threads=a.threads).splitlines()]
+                rank = {int(x[1]): int(x[3]) for x in rows}
+                left.update({(total, w, b, int(x[1])): int(x[5].rstrip(","))-int(x[3])-rank.get(int(x[1])-1, 0) for x in rows if int(x[1]) >= r})
+        ok(len(left) > 20 and not any(left.values()), f"Sp(4): no class in the {len(left)} places of the table in Proposition P")
         table = {}
         for w in (3, 4):
             ok(run(f"{folder}/symplectic", 2, w, w) == run(f"{folder}/colour", 2, w, w), f"Sp(2) = SU(2) in full colour at w = {w}")
