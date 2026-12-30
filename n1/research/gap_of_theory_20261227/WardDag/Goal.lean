@@ -9,6 +9,6 @@ namespace GoT
 open Ward
 
 /-- **Goal.** Depends: T1-T3, T5-T11, N16 and the glue lemma (`WardLib/Glue.lean`). -/
-def Ward.Goal : Prop := GapOfTheory
+def Ward.Goal : Prop := ∀ T : Theory, Core T → MassGap T
 
 end GoT

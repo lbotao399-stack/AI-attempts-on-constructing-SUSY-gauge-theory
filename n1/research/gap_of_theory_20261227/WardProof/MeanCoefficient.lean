@@ -72,7 +72,7 @@ theorem cov_at {n m : ℕ} (S : T.ShortDistance n m) {g : SL2 × SL2} (h1 : g.1.
     (by rw [← hR, map_smul]) (by rw [← hR, map_neg, map_smul]) V hV W hW
 
 /-- A bilinear form of two rotated labels is a polynomial in the rotation. -/
-theorem pol₂ (h : SYM T) (B : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) {n m : ℕ} {V W : T.L} (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) :
+theorem pol₂ (h : Core T) (B : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) {n m : ℕ} {V W : T.L} (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) :
     Pol fun g => B (T.rot g V) (T.rot g W) := by
   obtain ⟨d, e, f, -, xe⟩ := Pole.coords h n
   obtain ⟨d', e', f', -, xe'⟩ := Pole.coords h m
@@ -82,7 +82,7 @@ theorem pol₂ (h : SYM T) (B : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) {n m : ℕ}
   exact ⟨p, fun g => (Spread.bilin xe xe' B (h.rot_dim g n V hV) (h.rot_dim g m W hW)).trans (hp g)⟩
 
 /-- The mean at one distance. -/
-theorem one (SP : Ward.ScalarPart) (UD : Ward.UnitaryDense) (h : SYM T) {n m : ℕ} (S : T.ShortDistance n m)
+theorem one (SP : Ward.ScalarPart) (UD : Ward.UnitaryDense) (h : Core T) {n m : ℕ} (S : T.ShortDistance n m)
     {s : ℝ} (s0 : 0 < s) (s1 : s ≤ S.r₀ (1 / 2)) :
     ∃ (c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) (M : T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L),
       (∀ V ∈ T.dim n, ∀ W ∈ T.dim m, c V W = ∫ w : S3, S.cAt V W s w ∂ν) ∧

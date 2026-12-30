@@ -12,7 +12,7 @@ Integration against polynomial tests on `S³` gives the relation of words; its e
 follows by the compiled `ExactTests.motion`.
 Depends: N5, N7, N10. SYM: through them.
 Source: MG Descent (4), (6). Row 13 (`AngularMotion`). -/
-def Ward.AngularDescent : Prop := ∀ T : Theory, SYM T → ∀ (N M : ℕ) (S : T.ShortDistance N M), 10 ≤ N → 10 ≤ M →
+def Ward.AngularDescent : Prop := ∀ T : Theory, Core T → ∀ (N M : ℕ) (S : T.ShortDistance N M), 10 ≤ N → 10 ≤ M →
   ∀ b, T.IsPrimitive b → ∀ (μ : Fin 4) (P : T.Probe),
   ∃ C δ r : ℝ, 0 < δ ∧ 0 < r ∧ ∀ s, 0 < s → s ≤ r → ∀ w η : E4, ‖w‖ = 1 → ‖η‖ = 1 → ⟪w, η⟫_ℝ = 0 →
     ∃ d : ℂ, HasDerivAt (fun t => P.on (Theory.uC S μ s (arc w η t)) (Theory.uD S μ s (arc w η t))) d 0 ∧

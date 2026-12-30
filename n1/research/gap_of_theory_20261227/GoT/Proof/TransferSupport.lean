@@ -435,7 +435,7 @@ theorem exists_band {E : ℝ} (hE : 0 < E) : ∃ b : Test,
 
 section Main
 
-variable {T : Theory} (h : SYM T)
+variable {T : Theory} (h : Core T)
 
 /-- The matrix element as a functional of the test. -/
 def elt (V : T.L) (w v : T.U.smooth) : Test →ₗ[ℂ] ℂ where

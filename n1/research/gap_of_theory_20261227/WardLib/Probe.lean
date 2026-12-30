@@ -37,7 +37,7 @@ theorem shr (x : E4) : ∃ e : ℕ → Test, ShrinksTo x e := by
   choose f hf using key
   exact ⟨f, hf⟩
 
-theorem omega_ne (h : SYM T) : (T.Ω : T.H) ≠ 0 := fun e => by
+theorem omega_ne (h : Core T) : (T.Ω : T.H) ≠ 0 := fun e => by
   have := h.vacuum_norm; rw [e, norm_zero] at this; exact zero_ne_one this
 
 theorem condensate_unique {v v' : ℂ} (a : T.Condensate v) (b : T.Condensate v') : v = v' := by
@@ -45,7 +45,7 @@ theorem condensate_unique {v v' : ℂ} (a : T.Condensate v) (b : T.Condensate v'
   have := (a (f 0)).symm.trans (b (f 0)); simpa [(hf 0).2.1] using this
 
 /-- A probe is a functional blind to numbers plus a multiple of "constant + vacuum value". -/
-theorem probe_split (SF : Stmt.StaticField) (h : SYM T) {vev : T.L →ₗ[ℂ] ℂ}
+theorem probe_split (SF : Stmt.StaticField) (h : Core T) {vev : T.L →ₗ[ℂ] ℂ}
     (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x) (P : T.Probe) :
     ∃ ℓ : T.L →ₗ[ℂ] ℂ, (∀ V, T.Static V → ℓ V = 0) ∧ ∀ z V, P.on z V = P.lam * (z + vev V) + ℓ V := by
   refine ⟨P.ev - P.lam • vev, fun V hV => ?_, fun z V => by simp [Theory.Probe.on]; ring⟩
@@ -59,7 +59,7 @@ theorem probe_split (SF : Stmt.StaticField) (h : SYM T) {vev : T.L →ₗ[ℂ] �
   simp [P.unit V c hc, e]
 
 /-- Rotating a probe gives a probe, so the bound can be moved to a direction of time zero. -/
-theorem probe_rot (SF : Stmt.StaticField) (VV : Stmt.VacuumValue) (RC : Stmt.RotationCovariance) (h : SYM T)
+theorem probe_rot (SF : Stmt.StaticField) (VV : Stmt.VacuumValue) (RC : Stmt.RotationCovariance) (h : Core T)
     (P : T.Probe) (g : SL2 × SL2) (V : T.L) (hV : T.Static V) :
     P.ev (T.rot g V) = P.ev V := by
   obtain ⟨vev, hv, -, -, rt, -⟩ := VV T h
@@ -107,7 +107,7 @@ theorem mean_unique {n m : ℕ} {S : T.ShortDistance n m} {c c' M M'} (a : S.IsM
   rw [map_sub, a.mean s s0 s1 V hV W hW ℓ, b.mean s s0 s1 V hV W hW ℓ, sub_self]
 
 /-- What N9 needs from it. -/
-theorem scalar_nonscalar (SP : Ward.ScalarPart) (h : SYM T) {V : T.L} (hV : V ∈ T.nonscalar)
+theorem scalar_nonscalar (SP : Ward.ScalarPart) (h : Core T) {V : T.L} (hV : V ∈ T.nonscalar)
     (i : ∀ g, T.rot g V = V) : V = 0 := by
   obtain ⟨⟨p, a, -, c, -⟩, -⟩ := SP T h
   rw [← c V i]

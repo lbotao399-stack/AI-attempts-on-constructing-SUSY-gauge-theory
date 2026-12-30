@@ -12,14 +12,14 @@ namespace GoT
 namespace DescentForm
 variable {T : Theory}
 
-theorem dim_dd (h : SYM T) {n V} (hV : V ∈ T.dim n) (α β) : T.dd α β V ∈ T.dim (n+2) := by
+theorem dim_dd (h : Core T) {n V} (hV : V ∈ T.dim n) (α β) : T.dd α β V ∈ T.dim (n+2) := by
   simp only [Theory.dd, LinearMap.sum_apply, LinearMap.smul_apply]
   exact Submodule.sum_mem _ fun μ _ => Submodule.smul_mem _ _ (h.der_dim _ _ _ hV)
 
-theorem dim_bi (h : SYM T) (α β) : T.bi T.R α β ∈ T.dim 6 :=
+theorem dim_bi (h : Core T) (α β) : T.bi T.R α β ∈ T.dim 6 :=
   Submodule.sum_mem _ fun μ _ => Submodule.smul_mem _ _ (h.R_dim μ)
 
-theorem dd_comm (L : Stmt.LabelAlgebra) (h : SYM T) (α β γ δ V) :
+theorem dd_comm (L : Stmt.LabelAlgebra) (h : Core T) (α β γ δ V) :
     T.dd α β (T.dd γ δ V) = T.dd γ δ (T.dd α β V) := by
   have c := (L T h).2.2.2.2.2.2.2
   simp only [Theory.dd, LinearMap.sum_apply, LinearMap.smul_apply, map_sum, map_smul,
@@ -28,12 +28,12 @@ theorem dd_comm (L : Stmt.LabelAlgebra) (h : SYM T) (α β γ δ V) :
   refine Finset.sum_congr rfl fun μ _ => Finset.sum_congr rfl fun ν _ => ?_
   rw [c, smul_comm]
 
-theorem δb_dd (L : Stmt.LabelAlgebra) (h : SYM T) (α β γ V) :
+theorem δb_dd (L : Stmt.LabelAlgebra) (h : Core T) (α β γ V) :
     T.δb α (T.dd β γ V) = T.dd β γ (T.δb α V) := by
   have c := (L T h).2.2.2.2.2.2.1
   simp only [Theory.dd, LinearMap.sum_apply, LinearMap.smul_apply, map_sum, map_smul, (c _ _ _).2]
 
-theorem δ_dd (L : Stmt.LabelAlgebra) (h : SYM T) (α β γ V) :
+theorem δ_dd (L : Stmt.LabelAlgebra) (h : Core T) (α β γ V) :
     T.δ α (T.dd β γ V) = T.dd β γ (T.δ α V) := by
   have c := (L T h).2.2.2.2.2.2.1
   simp only [Theory.dd, LinearMap.sum_apply, LinearMap.smul_apply, map_sum, map_smul, (c _ _ _).1]
@@ -44,10 +44,10 @@ theorem ep : epsd 0 1 = -1 := by simp [epsd, eps]
 def f0 (T : Theory) (α β β' : Fin 2) : T.L :=
   (T.a : ℂ)⁻¹ • T.δ α (T.aform β β') + (3 / (2 * T.rb * T.a * epsd 0 1)) • T.dd β β' (T.bi T.R α 1)
 
-theorem aform_top (h : SYM T) (β) : T.aform β 1 = T.desc β := by
+theorem aform_top (h : Core T) (β) : T.aform β 1 = T.desc β := by
   rw [Theory.aform, h.δbR, Theory.desc]; simp [epsd, eps]
 
-theorem aform_desc (L : Stmt.LabelAlgebra) (h : SYM T) (β β') :
+theorem aform_desc (L : Stmt.LabelAlgebra) (h : Core T) (β β') :
     T.δb 0 (T.aform β β') = T.dd β β' T.φ := by
   have a0 : (T.a : ℂ) ≠ 0 := by exact_mod_cast h.a_pos.ne'
   have r0 := h.rb_ne
@@ -71,7 +71,7 @@ theorem aform_desc (L : Stmt.LabelAlgebra) (h : SYM T) (β β') :
     rw [aform_top h]
     exact h.desc_descends (L T h).2.2.2.2.1 (L T h).2.2.2.2.2.1 β
 
-theorem f0_prim (L : Stmt.LabelAlgebra) (h : SYM T) (α β β') :
+theorem f0_prim (L : Stmt.LabelAlgebra) (h : Core T) (α β β') :
     T.dd α 0 (T.aform β β') - T.dd β β' (T.aform α 0) = T.δb 0 (f0 T α β β') := by
   have a0 : (T.a : ℂ) ≠ 0 := by exact_mod_cast h.a_pos.ne'
   have r0 := h.rb_ne
@@ -89,7 +89,7 @@ theorem f0_prim (L : Stmt.LabelAlgebra) (h : SYM T) (α β β') :
         exact Or.inl (Or.inl (by ring))
 
 /-- the strengthened node: `b` can be chosen antisymmetric -/
-theorem descent (L : Stmt.LabelAlgebra) (h : SYM T) :
+theorem descent (L : Stmt.LabelAlgebra) (h : Core T) :
   (∀ β, T.aform β 1 = T.desc β) ∧
   (∀ β β', T.δb 0 (T.aform β β') = T.dd β β' T.φ) ∧
   ∃ b : Fin 2 → Fin 2 → Fin 2 → Fin 2 → T.L, (∀ α α' β β', b α α' β β' ∈ T.dim 8) ∧
@@ -129,7 +129,7 @@ theorem inv_diag (z : ℂ) (D : SL2) (hD : D.1 = !![z, 0; 0, z⁻¹]) :
     have := D.2
     rw [hD] at this; simp [Matrix.det_fin_two] at this
 
-theorem rot_aform (V : Stmt.RotationCovariance) (h : SYM T) (A D : SL2) (z : ℂ)
+theorem rot_aform (V : Stmt.RotationCovariance) (h : Core T) (A D : SL2) (z : ℂ)
     (hD : D.1 = !![z, 0; 0, z⁻¹]) (β β') :
     T.rot (A, D) (T.aform β β') = ∑ δ, (z * (D⁻¹).1 β' β' * (A⁻¹).1 β δ) • T.aform δ β' := by
   obtain ⟨e, z0⟩ := inv_diag z D hD
@@ -138,7 +138,7 @@ theorem rot_aform (V : Stmt.RotationCovariance) (h : SYM T) (A D : SL2) (z : ℂ
   simp only [Theory.aform, e, Fin.sum_univ_two, map_add, map_smul, ← Matrix.SpecialLinearGroup.coe_inv]
   fin_cases β' <;> simp <;> module
 
-theorem rot_f0 (V : Stmt.RotationCovariance) (h : SYM T) (A D : SL2) (z : ℂ)
+theorem rot_f0 (V : Stmt.RotationCovariance) (h : Core T) (A D : SL2) (z : ℂ)
     (hD : D.1 = !![z, 0; 0, z⁻¹]) (α β β') :
     T.rot (A, D) (f0 T α β β') = ∑ γ, ∑ δ,
       (z * (D⁻¹).1 β' β' * (A⁻¹).1 α γ * (A⁻¹).1 β δ) • f0 T γ δ β' := by
@@ -148,7 +148,7 @@ theorem rot_f0 (V : Stmt.RotationCovariance) (h : SYM T) (A D : SL2) (z : ℂ)
   simp only [f0, e, Fin.sum_univ_two, map_add, map_smul]
   fin_cases β' <;> simp <;> module
 
-theorem descent_strong (L : Stmt.LabelAlgebra) (V : Stmt.RotationCovariance) (h : SYM T) :
+theorem descent_strong (L : Stmt.LabelAlgebra) (V : Stmt.RotationCovariance) (h : Core T) :
   ∃ b : Fin 2 → Fin 2 → Fin 2 → Fin 2 → T.L, (∀ α α' β β', b α α' β β' ∈ T.dim 8) ∧
     (∀ α α' β β', T.dd α α' (T.aform β β') - T.dd β β' (T.aform α α') = T.δb 0 (b α α' β β')) ∧
     (∀ α α' β β', b β β' α α' = -b α α' β β') ∧

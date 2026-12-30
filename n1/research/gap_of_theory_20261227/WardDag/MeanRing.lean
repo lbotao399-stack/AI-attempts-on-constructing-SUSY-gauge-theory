@@ -11,7 +11,7 @@ namespace GoT
 average of it. After upstream's finite part this is the exact relation of `ChiralProduct`.
 Depends: N1, N5, N8, `ScalarPart` (an invariant label in `nonscalar` is zero). SYM: through them.
 Source: OA Ring, Theorem 2; MG Descent (5). Row 10 (`ChiralProduct.relation`, `.nonzero`). -/
-def Ward.MeanRing : Prop := ∀ T : Theory, SYM T → ∀ v : ℂ, T.Condensate v → v ≠ 0 ∧
+def Ward.MeanRing : Prop := ∀ T : Theory, Core T → ∀ v : ℂ, T.Condensate v → v ≠ 0 ∧
   ∀ (n m : ℕ) (S : T.ShortDistance n m) c M, 10 ≤ n → 10 ≤ m → S.IsMean c M → ∃ Y : ℝ → T.L,
     (∀ s, Y s ∈ T.dim 11 ∧ T.RightScalar 1 (Y s)) ∧
     T.Small (fun s _ => c s T.φb T.φb - v ^ 2) fun s _ => M s T.φb T.φb - T.δ 0 (Y s)

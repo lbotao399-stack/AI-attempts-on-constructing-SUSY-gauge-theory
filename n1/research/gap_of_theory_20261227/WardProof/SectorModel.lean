@@ -162,7 +162,7 @@ theorem jcut (E : ℝ) : b.J.cut E = b.K.read ({p : E4 | p 0 ≤ E}.indicator 1)
   · have : ¬ (lowMomentum p).1 ≤ E := h
     simp [XuGap.energySymbol, this, h]
 
-theorem cut_vac (h : SYM T) : b.J.cut 0 (T.Ω : T.H) = T.Ω := by
+theorem cut_vac (h : Core T) : b.J.cut 0 (T.Ω : T.H) = T.Ω := by
   rw [jcut]
   refine (b.K.low 0 _).mp fun f hf => ?_
   have z : PoincareRep.symbol f 0 = 0 := by
@@ -213,7 +213,7 @@ theorem cut_P (E : ℝ) (j : Fin 4) (w : T.U.smooth) :
 
 /-! ## Charges commute with translations -/
 
-theorem Q_move (h : SYM T) (α) (x : E4) (v : T.U.smooth) :
+theorem Q_move (h : Core T) (α) (x : E4) (v : T.U.smooth) :
     T.Q α (T.U.move x v) = T.U.move x (T.Q α v) ∧ T.Qb α (T.U.move x v) = T.U.move x (T.Qb α v) :=
   ⟨Move.comm_smooth h _ (T.Qb α) (fun v w => Move.star_charge h α v w) x
       (Move.comm_local h _ (T.δ α) (h.charge_vacuum α).1 (fun V g => (h.variation α V g).1) x) v,
@@ -263,7 +263,7 @@ theorem local_gen : ∀ w ∈ T.localVectors, up b w ∈ Φ.generated := by
   · intro a c _ _ ha hc; exact Submodule.add_mem _ ha hc
   · intro c a _ ha; exact Submodule.smul_mem _ c ha
 
-theorem cyclic (h : SYM T) : Φ.cyclic := by
+theorem cyclic (h : Core T) : Φ.cyclic := by
   intro v p
   choose w hw e using fun n : ℕ => h.cyclic (low b v) p (1 / ((n : ℝ) + 1)) (by positivity)
   refine ⟨fun n => ⟨up b (w n), local_gen P _ (hw n)⟩, ?_⟩
@@ -273,10 +273,10 @@ theorem cyclic (h : SYM T) : Φ.cyclic := by
 
 /-! ## Rotation of names -/
 
-theorem part_rot (h : SYM T) (g : SL2 × SL2) (p : Bool) (V : T.L) : part T p (T.rot g V) = T.rot g (part T p V) := by
+theorem part_rot (h : Core T) (g : SL2 × SL2) (p : Bool) (V : T.L) : part T p (T.rot g V) = T.rot g (part T p V) := by
   simp only [part, map_smul, map_add, par_rot]
 
-theorem rotate (h : SYM T) {A : XuGap.LorentzAction b.J SL2} (hA : ActionPins b A) (a : SL2) (p : Bool) (l : Lab T)
+theorem rotate (h : Core T) {A : XuGap.LorentzAction b.J SL2} (hA : ActionPins b A) (a : SL2) (p : Bool) (l : Lab T)
     (x : E4) (u v : b.J.resolution.smooth) :
     (Φ.form (p, l)).read x u v = (Φ.form (p, act h a l)).read (A.position a x) (A.transform a u) (A.transform a v) := by
   obtain ⟨⟨V, z⟩, rfl⟩ := Submodule.Quotient.mk_surjective _ l

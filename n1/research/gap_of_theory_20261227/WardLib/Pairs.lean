@@ -30,7 +30,7 @@ theorem pr_act (A B M N : M2) : pr (A * M * Bᵀ) N = pr M (A.adjugate * N * B.a
 variable {T : Theory}
 
 /-- The derivative along a direction is covariant. -/
-theorem der_rot (RC : Stmt.RotationCovariance) (h : SYM T) (g : SL2 × SL2) (η η' : E4)
+theorem der_rot (RC : Stmt.RotationCovariance) (h : Core T) (g : SL2 × SL2) (η η' : E4)
     (e : euc η' = g.1.1 * euc η * g.2.1ᵀ) (X : T.L) :
     T.rot g (∑ μ, (η μ : ℂ) • T.der μ X) = ∑ μ, (η' μ : ℂ) • T.der μ (T.rot g X) := by
   rw [← sub_eq_zero, ← Module.forall_dual_apply_eq_zero_iff ℂ]

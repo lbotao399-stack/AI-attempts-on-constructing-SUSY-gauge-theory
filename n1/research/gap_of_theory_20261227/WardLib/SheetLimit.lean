@@ -26,7 +26,7 @@ def probe {T : Theory} {M : Model T} (Fr : Frame M) {u : XuGap.WeylPair} (hu : X
     change f (lab T (T.rot (gg Fr hu)⁻¹ V) 0) = _
     rw [e, map_smul, smul_eq_mul, mul_comm]
 
-theorem limit {T : Theory} (AD : Ward.AngularDescent) (SD : Ward.StarDescent) (hT : SYM T) {M : Model T} (Fr : Frame M)
+theorem limit {T : Theory} (AD : Ward.AngularDescent) (SD : Ward.StarDescent) (hT : Core T) {M : Model T} (Fr : Frame M)
     {u : XuGap.WeylPair} (hu : XuGap.spinRay u 0 = 1) {n m : ℕ} (hn : 10 ≤ n) (hm : 10 ≤ m) (S : T.ShortDistance n m)
     (b) (hb : T.IsPrimitive b) {D : ℕ} (τ : Table S T.φb D) (R : E4 ≃ₗᵢ[ℝ] E4)
     (hR : ∀ w, euc (R w) = (gg Fr hu).1.1 * euc w * (gg Fr hu).2.1ᵀ) (w η : E4) (hw : ‖w‖ = 1) (hη : ‖η‖ = 1)

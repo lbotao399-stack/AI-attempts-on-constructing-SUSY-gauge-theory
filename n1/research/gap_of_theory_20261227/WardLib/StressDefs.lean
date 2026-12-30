@@ -37,12 +37,12 @@ def comm (T : Theory) (α α' β β' : Fin 2) : T.L :=
 def real (T : Theory) (j k : Fin 4) : T.L :=
   (if j = 0 then (if k = 0 then -1 else I) else (if k = 0 then I else 1) : ℂ) • T.Θ j k
 
-theorem real_density (h : SYM T) (k) : real T k 0 = T.momentumDensity k := by
+theorem real_density (h : Core T) (k) : real T k 0 = T.momentumDensity k := by
   unfold real momentumDensity
   rw [h.Θ_symm]
   fin_cases k <;> simp
 
-theorem lam_var (LA : Stmt.LabelAlgebra) (h : SYM T) (α β) :
+theorem lam_var (LA : Stmt.LabelAlgebra) (h : Core T) (α β) :
     T.δ α (T.lam β) = (eps α β / 2) • T.F ∧ T.δb α (T.lamb β) = (epsd α β / 2) • T.Fb := by
   obtain ⟨dd, bb⟩ : (∀ α β V, T.δ α (T.δ β V) = -T.δ β (T.δ α V)) ∧
       ∀ α β V, T.δb α (T.δb β V) = -T.δb β (T.δb α V) :=

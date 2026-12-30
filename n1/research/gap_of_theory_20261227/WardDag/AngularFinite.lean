@@ -10,7 +10,7 @@ namespace GoT
 /-- **N6.** The dependence on the direction is a finite sum of polynomials on `S³`.
 Depends: nothing proved. SYM: `expansion` (`covariant`, `D_mem`, `growth`, `continuous`), `rot_poly`, `rot_dim`, `dim_finite`.
 Source: MG Descent §2, "each angular coefficient is a finite sum of spherical harmonics". Rows 12, 13. -/
-def Ward.AngularFinite : Prop := ∀ T : Theory, SYM T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
+def Ward.AngularFinite : Prop := ∀ T : Theory, Core T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
   ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, ∃ (K : ℕ) (p : Fin K → MvPolynomial (Fin 4) ℂ) (a : Fin K → ℝ → ℂ)
     (Z : Fin K → ℝ → T.L),
   (∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ w : E4, ‖w‖ = 1 →

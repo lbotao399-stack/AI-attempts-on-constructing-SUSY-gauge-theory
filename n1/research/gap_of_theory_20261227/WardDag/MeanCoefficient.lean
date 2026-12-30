@@ -12,7 +12,7 @@ complex rotations. On invariant labels it is the invariant part of the coefficie
 Depends: N6, `ScalarPart` (projections onto `dim n`), `UnitaryDense`. SYM: `expansion`
 (`covariant`, `continuous`), `rot_poly`, `rot_dim`, `dim_finite`.
 Source: MG Descent §2, line 146; OA Ring, proof of Theorem 2, lines 405-422. Row 9 (`MeanInsertion`). -/
-def Ward.MeanCoefficient : Prop := ∀ T : Theory, SYM T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
+def Ward.MeanCoefficient : Prop := ∀ T : Theory, Core T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
   ∃ c M, S.IsMean c M ∧ (∀ s V W, M s V W ∈ T.dim S.order) ∧
   ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, (∀ g, T.rot g V = V ∧ T.rot g W = W) →
     ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ w : E4, ‖w‖ = 1 →

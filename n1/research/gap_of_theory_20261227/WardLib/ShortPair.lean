@@ -4,6 +4,7 @@ import WardDag.Dictionary
 import XuGap.GradientBasis
 import XuGap.ShortRadial
 import WardLib.LabRot
+import WardProof.Dictionary
 import GoT.Proof.CalculusLaws
 
 /-! Short-distance expansion of upstream's two-point product (`ShortExpansion`) from `ShortOperator` and
@@ -158,7 +159,7 @@ theorem OnBand.pair (x y : XuGap.Spatial) (a b : Lab T) (r E : ℝ) :
   unfold OnBand
   rw [e, u1, ← mul_assoc, ← mul_assoc, idem, mul_assoc _ _ (M.J.cut E), idem]
 
-theorem OnBand.ext (h : SYM T) {E : ℝ} {X Y : T.H →L[ℂ] T.H} (hX : OnBand M E X) (hY : OnBand M E Y)
+theorem OnBand.ext (h : Core T) {E : ℝ} {X Y : T.H →L[ℂ] T.H} (hX : OnBand M E X) (hY : OnBand M E Y)
     (e : ∀ v w : T.U.smooth, (v : T.H) ∈ T.U.low E → (w : T.H) ∈ T.U.low E → ⟪(v : T.H), X w⟫_ℂ = ⟪(v : T.H), Y w⟫_ℂ) :
     X = Y := by
   refine ContinuousLinearMap.ext fun w => ext_inner_left ℂ fun v => ?_
@@ -169,7 +170,7 @@ theorem OnBand.ext (h : SYM T) {E : ℝ} {X Y : T.H →L[ℂ] T.H} (hX : OnBand 
   rw [← (M.J.cut_band E).hermitian, ← (M.J.cut_band E).hermitian]
   exact k
 
-theorem pair_op (h : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {n m : ℕ} (S : T.ShortDistance n m)
+theorem pair_op (h : Core T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {n m : ℕ} (S : T.ShortDistance n m)
     {V W : T.L} (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) :
     ∃ (C δ r : ℝ) (N : ℕ), 0 < δ ∧ 0 < r ∧ ∀ s, 0 < s → s ≤ r → ∃ R : T.H →L[ℂ] T.H, ‖R‖ ≤ C * s ^ δ ∧
       ∀ E, 0 < E → M.C.linePair XuGap.physicalUnit x (-x) (lab T V 0) (lab T W 0) s E =
@@ -206,14 +207,12 @@ theorem pair_op (h : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary)
     rw [P4 N R E hE v u hv hu, P4 0 1 E hE v u hv hu]
     simp [PoincareRep.energy]
 
-/-- The product of two fields without number part at `x` and `-x`, `‖x‖ = 1/2`, has a short-distance expansion. -/
-theorem pair_short (h : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) (V W : T.L)
-    {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) :
+/-- The product of two fields of dimension at most 5 without number part at `x` and `-x`, `‖x‖ = 1/2`, has a short-distance expansion. -/
+theorem pair_short (h : Core T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {V W : T.L}
+    (hV : V ∈ T.dim 10) (hW : W ∈ T.dim 10) {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) :
     Nonempty (XuGap.ShortExpansion M.J fun c t =>
       M.C.linePair XuGap.physicalUnit x (-x) (lab T V 0) (lab T W 0) (Real.exp t) c) := by
-  obtain ⟨n, hV⟩ := h.dim_top V
-  obtain ⟨m, hW⟩ := h.dim_top W
-  obtain ⟨S⟩ := h.expansion n m
+  obtain ⟨S⟩ := h.expansion
   obtain ⟨-, P2, P3, -⟩ := PD T h M
   obtain ⟨C, δ, r, N, d0, r0, H⟩ := pair_op (M := M) h SO PD S hV hW hx
   set w := (2 : ℝ) • XuGap.spaceVector x with hw
@@ -278,49 +277,67 @@ theorem minus {X Y : ℝ → ℝ → T.H →L[ℂ] T.H} (h : Nonempty (XuGap.Sho
   obtain ⟨F⟩ := plus A B'
   exact congr F (Eventually.of_forall fun t c _ => by simp [sub_eq_add_neg])
 
-theorem logN_short (h : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {s d : Lab T}
-    (hs : s ∈ LinearMap.range (LabRot.inl T)) (hd : d ∈ LinearMap.range (LabRot.inl T))
-    {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) : Nonempty (XuGap.ShortExpansion M.J (M.C.logN x s d)) := by
-  obtain ⟨V, rfl⟩ := hs
-  obtain ⟨W, rfl⟩ := hd
-  exact scaled (minus (pair_short h SO PD W V hx) (pair_short h SO PD V W hx))
+/-- Labels of fields up to dimension `n/2`, without number part. -/
+abbrev R₀ (T : Theory) (n : ℕ) : Submodule ℂ (Lab T) := (T.dim n).map (LabRot.inl T)
 
-theorem logM_short (h : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {s a d b : Lab T}
-    (hs : s ∈ LinearMap.range (LabRot.inl T)) (ha : a ∈ LinearMap.range (LabRot.inl T))
-    (hd : d ∈ LinearMap.range (LabRot.inl T)) (hb : b ∈ LinearMap.range (LabRot.inl T))
+theorem logN_short (h : Core T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {s d : Lab T}
+    (hs : s ∈ R₀ T 10) (hd : d ∈ R₀ T 10)
+    {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) : Nonempty (XuGap.ShortExpansion M.J (M.C.logN x s d)) := by
+  obtain ⟨V, v, rfl⟩ := hs
+  obtain ⟨W, w, rfl⟩ := hd
+  exact scaled (minus (pair_short h SO PD w v hx) (pair_short h SO PD v w hx))
+
+theorem logM_short (h : Core T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {s a d b : Lab T}
+    (hs : s ∈ R₀ T 10) (ha : a ∈ R₀ T 10) (hd : d ∈ R₀ T 10) (hb : b ∈ R₀ T 10)
     {x : XuGap.Spatial} (hx : ‖x‖ = 1 / 2) : Nonempty (XuGap.ShortExpansion M.J (M.C.logM x s a d b)) := by
-  obtain ⟨V, rfl⟩ := hs
-  obtain ⟨A, rfl⟩ := ha
-  obtain ⟨D, rfl⟩ := hd
-  obtain ⟨B, rfl⟩ := hb
-  obtain ⟨P⟩ := minus (pair_short (M := M) h SO PD B V hx) (pair_short h SO PD V B hx)
-  obtain ⟨Q⟩ := pair_short (M := M) h SO PD D A hx
-  obtain ⟨R⟩ := pair_short (M := M) h SO PD A D hx
+  obtain ⟨V, v, rfl⟩ := hs
+  obtain ⟨A, a, rfl⟩ := ha
+  obtain ⟨D, d, rfl⟩ := hd
+  obtain ⟨B, b, rfl⟩ := hb
+  obtain ⟨P⟩ := minus (pair_short (M := M) h SO PD b v hx) (pair_short h SO PD v b hx)
+  obtain ⟨Q⟩ := pair_short (M := M) h SO PD d a hx
+  obtain ⟨R⟩ := pair_short (M := M) h SO PD a d hx
   obtain ⟨QR⟩ := plus Q R
   exact scaled (plus P QR)
 
-/-! ## Labels without number part -/
+/-! ## Dimensions of labels -/
+theorem lab_mem {n : ℕ} {V : T.L} (hV : V ∈ T.dim n) : lab T V 0 ∈ R₀ T n := ⟨V, hV, rfl⟩
+theorem R₀_mono (h : Core T) {n m : ℕ} (k : n ≤ m) : R₀ T n ≤ R₀ T m := Submodule.map_mono (h.dim_mono k)
+
 variable (M)
-theorem mem_bar (Di : Ward.Dictionary) (h : SYM T) (i) (v : Lab T) : M.F.bar i v ∈ LinearMap.range (LabRot.inl T) := by
+theorem mem_bar (Di : Ward.Dictionary) (h : Core T) (i) {n} {v : Lab T} (hv : v ∈ R₀ T n) : M.F.bar i v ∈ R₀ T (n + 1) := by
   obtain ⟨k, k', -, -, a, -, -⟩ := Di T h M
-  refine LabRot.lab_ind (p := fun v => M.F.bar i v ∈ LinearMap.range (LabRot.inl T)) (fun V z => ?_) v
+  obtain ⟨V, hV, rfl⟩ := hv
+  rw [LabRot.inl_apply]
   rcases (show i = 0 ∨ i = 1 by omega) with rfl | rfl
-  · rw [(a V z).2]; exact ⟨_, rfl⟩
-  · rw [(a V z).1]; exact ⟨_, rfl⟩
-theorem mem_deriv (Di : Ward.Dictionary) (h : SYM T) (i j) (v : Lab T) :
-    M.F.deriv i j v ∈ LinearMap.range (LabRot.inl T) := by
+  · rw [(a V 0).2]; exact ⟨_, Submodule.smul_mem _ _ (h.δ_dim 1 n V hV).1, rfl⟩
+  · rw [(a V 0).1]; exact ⟨_, Submodule.smul_mem _ _ (h.δ_dim 0 n V hV).1, rfl⟩
+theorem mem_Q (LA : Stmt.LabelAlgebra) (h : Core T) (i) {n} {v : Lab T} (hv : v ∈ R₀ T n) : M.F.Q i v ∈ R₀ T (n + 1) := by
+  obtain ⟨V, hV, rfl⟩ := hv
+  rw [LabRot.inl_apply, GoT.WardProof.Dictionary.Q_lab M LA h]
+  refine ⟨_, ?_, rfl⟩
+  change GoT.WardProof.Dictionary.qq T • (∑ j, eps i j • T.δb j : Module.End ℂ T.L) V ∈ T.dim (n + 1)
+  refine Submodule.smul_mem _ _ ?_
+  rw [LinearMap.sum_apply]
+  exact Submodule.sum_mem _ fun j _ => Submodule.smul_mem _ _ (h.δ_dim j n V hV).2
+theorem mem_deriv (Di : Ward.Dictionary) (h : Core T) (i j) {n} {v : Lab T} (hv : v ∈ R₀ T n) :
+    M.F.deriv i j v ∈ R₀ T (n + 2) := by
   obtain ⟨k, k', -, -, -, a, -⟩ := Di T h M
-  refine LabRot.lab_ind (p := fun v => M.F.deriv i j v ∈ LinearMap.range (LabRot.inl T)) (fun V z => ?_) v
-  beta_reduce; rw [a]; exact ⟨_, rfl⟩
-theorem mem_q (Di : Ward.Dictionary) (h : SYM T) (z) (v : Lab T) :
-    M.F.rightHook.q z v ∈ LinearMap.range (LabRot.inl T) :=
-  Submodule.add_mem _ (Submodule.smul_mem _ _ (mem_bar M Di h 0 v)) (Submodule.smul_mem _ _ (mem_bar M Di h 1 v))
-theorem mem_Qq (Di : Ward.Dictionary) (h : SYM T) (i z) (v : Lab T) :
-    M.F.Q i (M.F.rightHook.q z v) ∈ LinearMap.range (LabRot.inl T) := by
-  have e (j) : M.F.Q i (M.F.bar j v) ∈ LinearMap.range (LabRot.inl T) := by
-    rw [eq_sub_iff_add_eq'.mpr (M.F.mixed i j v)]
-    exact Submodule.sub_mem _ (Submodule.smul_mem _ _ (mem_deriv M Di h i j v)) (mem_bar M Di h j _)
-  change M.F.Q i (z 0 • M.F.bar 0 v + z 1 • M.F.bar 1 v) ∈ _
-  rw [map_add, map_smul, map_smul]
-  exact Submodule.add_mem _ (Submodule.smul_mem _ _ (e 0)) (Submodule.smul_mem _ _ (e 1))
+  obtain ⟨V, hV, rfl⟩ := hv
+  rw [LabRot.inl_apply, a]
+  refine lab_mem ?_
+  refine Submodule.sum_mem _ fun b' _ => ?_
+  refine Submodule.sum_mem _ fun b _ => ?_
+  refine Submodule.smul_mem _ _ ?_
+  exact Submodule.sum_mem _ fun μ _ => Submodule.smul_mem _ _ (h.der_dim μ n V hV)
+theorem mem_J (h : Core T) (i j) : M.F.J i j ∈ R₀ T 6 := by
+  rw [M.current]
+  refine ⟨_, ?_, rfl⟩
+  exact Submodule.smul_mem _ _ <| Submodule.sum_mem _ fun _ _ => Submodule.sum_mem _ fun _ _ =>
+    Submodule.smul_mem _ _ <| Submodule.sum_mem _ fun μ _ => Submodule.smul_mem _ _ (h.R_dim μ)
+theorem mem_q (Di : Ward.Dictionary) (h : Core T) (z) {n} {v : Lab T} (hv : v ∈ R₀ T n) :
+    M.F.rightHook.q z v ∈ R₀ T (n + 1) :=
+  Submodule.add_mem _ (Submodule.smul_mem _ _ (mem_bar M Di h 0 hv)) (Submodule.smul_mem _ _ (mem_bar M Di h 1 hv))
+theorem mem_j (h : Core T) (i z) : M.F.rightHook.j i z ∈ R₀ T 6 :=
+  Submodule.add_mem _ (Submodule.smul_mem _ _ (mem_J M h i 0)) (Submodule.smul_mem _ _ (mem_J M h i 1))
 end GoT.WardLib.ShortPair

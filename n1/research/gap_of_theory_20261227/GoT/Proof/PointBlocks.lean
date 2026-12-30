@@ -137,7 +137,7 @@ theorem isBlock_cut {x y : ℝ} (hxy : x ≤ y) {V : T.L} {X : T.H →L[ℂ] T.H
     rw [← cut_symm, cut_self T.U (Band.trans_mem_low T.U hv _),
       cut_self T.U (Band.trans_mem_low T.U hw _)]
 
-theorem isBlock_star (s : SYM T) {E : ℝ} {V : T.L} {X : T.H →L[ℂ] T.H}
+theorem isBlock_star (s : Core T) {E : ℝ} {V : T.L} {X : T.H →L[ℂ] T.H}
     (hX : T.IsBlock E V X) : T.IsBlock E (T.star V) (ContinuousLinearMap.adjoint X) := by
   refine ⟨?_, fun h v w hv hw => ?_⟩
   · conv_lhs => rw [hX.1]
@@ -151,7 +151,7 @@ theorem isBlock_star (s : SYM T) {E : ℝ} {V : T.L} {X : T.H →L[ℂ] T.H}
 
 /-! ## Existence -/
 
-theorem exists_block (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : SYM T) (V : T.L) :
+theorem exists_block (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : Core T) (V : T.L) :
     ∃ (C : ℝ) (N : ℕ), 0 ≤ C ∧ ∀ E, 0 ≤ E → ∃ X, T.IsBlock E V X ∧ ‖X‖ ≤ C * (1 + E) ^ N := by
   obtain ⟨N, C, Φ, b, r⟩ := pf T s V
   refine ⟨|C|, N + N, abs_nonneg _, fun E hE => ?_⟩
@@ -200,7 +200,7 @@ theorem exists_block (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : SYM T) (
       refine le_of_mul_le_mul_left (a.trans (le_of_eq ?_)) p
       ring
 
-theorem block_spec (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : SYM T) (V : T.L) {E : ℝ}
+theorem block_spec (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : Core T) (V : T.L) {E : ℝ}
     (hE : 0 ≤ E) : T.IsBlock E V (T.block E V) := by
   obtain ⟨_, _, _, k⟩ := exists_block low pf s V
   have e : ∃ X, T.IsBlock E V X := (k E hE).imp fun _ h => h.1
@@ -210,7 +210,7 @@ theorem block_spec (low : Stmt.LowEnergy) (pf : Stmt.PointField) (s : SYM T) (V 
 
 /-! ## The derivative -/
 
-theorem exists_gen (fr : Stmt.BandFrame) (s : SYM T) {E : ℝ} (hE : 0 ≤ E) (e : E4) :
+theorem exists_gen (fr : Stmt.BandFrame) (s : Core T) {E : ℝ} (hE : 0 ≤ E) (e : E4) :
     ∃ G : T.H →L[ℂ] T.H,
       HasDerivAt (fun r : ℝ => (T.U.tr (r • e)).comp (T.U.cut E)) G 0 ∧
       G = (T.U.cut E).comp G ∧ G = G.comp (T.U.cut E) ∧
@@ -249,7 +249,7 @@ theorem exists_gen (fr : Stmt.BandFrame) (s : SYM T) {E : ℝ} (hE : 0 ≤ E) (e
     rw [cut_self T.U hv]
 
 /-- The commutator of a generator with a block is the block of the derivative. -/
-theorem isBlock_der (ft : Stmt.FieldTranslation) (s : SYM T) {E : ℝ} {V : T.L}
+theorem isBlock_der (ft : Stmt.FieldTranslation) (s : Core T) {E : ℝ} {V : T.L}
     {B G : T.H →L[ℂ] T.H} (hB : T.IsBlock E V B) (μ : Fin 4)
     (g1 : G = (T.U.cut E).comp G) (g2 : G = G.comp (T.U.cut E))
     (g3 : ∀ v : T.U.smooth, (v : T.H) ∈ T.U.low E →
@@ -308,7 +308,7 @@ theorem isBlock_der (ft : Stmt.FieldTranslation) (s : SYM T) {E : ℝ} {V : T.L}
     Module.End.mul_apply, Energy.gen_inner]
 
 theorem line (ft : Stmt.FieldTranslation) (fr : Stmt.BandFrame) (low : Stmt.LowEnergy)
-    (pf : Stmt.PointField) (s : SYM T) (V : T.L) {E : ℝ} (hE : 0 ≤ E) (μ : Fin 4) :
+    (pf : Stmt.PointField) (s : Core T) (V : T.L) {E : ℝ} (hE : 0 ≤ E) (μ : Fin 4) :
     HasLineDerivAt ℝ (fun x : E4 => (T.U.tr x).comp ((T.block E V).comp (T.U.tr (-x))))
       ((if μ = 0 then -I else 1 : ℂ) • T.block E (T.der μ V)) 0 (EuclideanSpace.single μ 1) := by
   obtain ⟨G, d, g1, g2, g3⟩ := exists_gen fr s hE (EuclideanSpace.single μ 1)

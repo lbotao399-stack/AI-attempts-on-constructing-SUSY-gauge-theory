@@ -18,7 +18,7 @@ theorem P_read {D : Type*} [AddCommGroup D] [Module ℂ D] {A : Fin 2 → Fin 2 
 
 set_option maxHeartbeats 2000000 in
 /-- Upstream's upper momentum is ours. -/
-theorem raised (h : SYM T) (M : Model T) (j : Fin 4) (v) :
+theorem raised (h : Core T) (M : Model T) (j : Fin 4) (v) :
     (M.Z.fields.raisedP j v : T.H) = T.U.P j (low M v) := by
   let n : ℂ := ((√(2 / T.a) : ℝ) : ℂ)
   have nn : n * n * T.a = 2 := by

@@ -14,7 +14,7 @@ open Tens GoT Theory
 variable {T : Theory}
 
 /-- one pair of fields -/
-theorem tab1 (AF : Ward.AngularFinite) (h : SYM T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ T.dim n)
+theorem tab1 (AF : Ward.AngularFinite) (h : Core T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ T.dim n)
     (hW : W ∈ T.dim m) : ∀ᶠ D in atTop, ∃ (G : ℝ → E D →ₗ[ℂ] T.L) (H : Fin 4 → ℝ → E D →ₗ[ℂ] T.L),
     (∀ s x, G s x ∈ T.dim S.order) ∧ (∀ ν s x, H ν s x ∈ T.dim S.order) ∧
     ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ (w : E4) (η : Fin 4 → ℂ), ‖w‖ = 1 →
@@ -55,7 +55,7 @@ structure Table {n m : ℕ} (S : T.ShortDistance n m) (W : T.L) (D : ℕ) where
   eqH : ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ V ∈ T.dim 7, ∀ (w : E4) (η : Fin 4 → ℂ), ‖w‖ = 1 → ∀ ν,
     H ν s V (ten D (pt (cx w) η)) = η ν • S.dAt V W s w ∧ H' ν s V (ten D (pt (cx w) η)) = η ν • S.dAt W V s w
 
-theorem table (AF : Ward.AngularFinite) (h : SYM T) {n m : ℕ} (hn : 7 ≤ n) (hm : 7 ≤ m) (S : T.ShortDistance n m) {W : T.L}
+theorem table (AF : Ward.AngularFinite) (h : Core T) {n m : ℕ} (hn : 7 ≤ n) (hm : 7 ≤ m) (S : T.ShortDistance n m) {W : T.L}
     (hW : W ∈ T.dim n) (hW' : W ∈ T.dim m) : ∀ᶠ D in atTop, Nonempty (Table S W D) := by
   obtain ⟨d, e, f, he, hf⟩ := WardProof.Pole.coords h 7
   have a : ∀ᶠ D in atTop, ∀ i, _ := eventually_all.mpr fun i =>

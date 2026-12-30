@@ -129,14 +129,14 @@ theorem integral_pb (A : SL2) (f : Test) : ∫ x, pb A f x = ∫ x, f x := by
   rw [← integral_lorentz A]; simp only [pb_apply]
 
 /-! ### The action on labels -/
-theorem ext_lor (h : SYM T) (A : SL2) (V : T.L) (z : ℂ) (f : Test) :
+theorem ext_lor (h : Core T) (A : SL2) (V : T.L) (z : ℂ) (f : Test) :
     lo T A * ext T (V, z) f = ext T (T.rot (A, cA A) V, z) (pb A f) * lo T A := by
   ext v
   have a := congrArg (fun X : Module.End ℂ T.U.smooth => X v) (lor_field h A (cA A) rfl V f)
   simp only [Module.End.mul_apply, ext_apply, map_add, map_smul, integral_pb] at a ⊢
   rw [a]
 
-theorem ker_act (h : SYM T) (A : SL2) :
+theorem ker_act (h : Core T) (A : SL2) :
     LinearMap.ker (ext T) ≤ (LinearMap.ker (ext T)).comap ((T.rot (A, cA A)).prodMap LinearMap.id) := by
   rintro ⟨V, z⟩ hV
   rw [Submodule.mem_comap, LinearMap.mem_ker]
@@ -146,12 +146,12 @@ theorem ker_act (h : SYM T) (A : SL2) :
   refine lo_cancel A (e.symm.trans ?_)
   simp
 
-def act (h : SYM T) (A : SL2) : Module.End ℂ (Lab T) := Submodule.mapQ _ _ _ (ker_act h A)
-theorem act_lab (h : SYM T) (A : SL2) (V : T.L) (z : ℂ) : act h A (lab T V z) = lab T (T.rot (A, cA A) V) z := rfl
+def act (h : Core T) (A : SL2) : Module.End ℂ (Lab T) := Submodule.mapQ _ _ _ (ker_act h A)
+theorem act_lab (h : Core T) (A : SL2) (V : T.L) (z : ℂ) : act h A (lab T V z) = lab T (T.rot (A, cA A) V) z := rfl
 theorem lab_ind {p : Lab T → Prop} (h : ∀ V z, p (lab T V z)) (l) : p l := by
   obtain ⟨⟨V, z⟩, rfl⟩ := Submodule.Quotient.mk_surjective _ l; exact h V z
 
-def actHom (h : SYM T) : SL2 →* Module.End ℂ (Lab T) where
+def actHom (h : Core T) : SL2 →* Module.End ℂ (Lab T) where
   toFun := act h
   map_one' := LinearMap.ext <| lab_ind fun V z => by
     rw [act_lab, map_one]; change lab T (T.rot 1 V) z = _; rw [map_one]; rfl

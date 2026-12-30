@@ -13,7 +13,7 @@ Stronger than the proved `ExpansionCompatible`, which has time zero only and doe
 Depends: `ExpansionCompatible`, `VacuumValue`, `StaticField`, `RotationCovariance` (proved). SYM: `expansion`
 (`covariant`, `remainder` between vacuum vectors), `charge_vacuum`, `charge_star`, `vacuum_trans`, `dim_mono`, `rot_dim`.
 Source: MG Descent §2, before and after (5). Used by N8, N9, N10. -/
-def Ward.RadialRules : Prop := ∀ T : Theory, SYM T → ∀ (n m N M : ℕ) (S : T.ShortDistance N M),
+def Ward.RadialRules : Prop := ∀ T : Theory, Core T → ∀ (n m N M : ℕ) (S : T.ShortDistance N M),
   n + 2 ≤ N → m + 2 ≤ M → ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
   (∀ S' : T.ShortDistance n m, T.Small (fun s w => S.cAt V W s w - S'.cAt V W s w)
     fun s w => S.dAt V W s w - S'.dAt V W s w) ∧

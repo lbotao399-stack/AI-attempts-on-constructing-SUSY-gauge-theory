@@ -14,7 +14,7 @@ the null direction it gives weight 2. Taking `A = B = -1` gives even parity.
 Depends: N6, N10, `UnitaryDense`; `RotationCovariance` (proved). SYM: `expansion` (`covariant`), `R_vector`, `φ_scalar`,
 `rot_poly`, `rot_dim`, `dim_mono`, `dim_finite`.
 Source: MG Descent §2, last paragraph. Row 13 (`AngularStabilizer`). -/
-def Ward.AngularFrame : Prop := ∀ T : Theory, SYM T → ∀ (N M : ℕ) (S : T.ShortDistance N M), 8 ≤ N → 8 ≤ M →
+def Ward.AngularFrame : Prop := ∀ T : Theory, Core T → ∀ (N M : ℕ) (S : T.ShortDistance N M), 8 ≤ N → 8 ≤ M →
   ∀ b, T.IsPrimitive b → ∃ (K : ℕ) (a : Fin K → ℝ → ℂ)
     (F : Fin K → (Fin 4 → ℂ) → (Fin 4 → ℂ) →ₗ[ℂ] (Fin 2 → Fin 2 → T.L)),
   (∀ k β β' (ℓ : T.L →ₗ[ℂ] ℂ), ∃ p : MvPolynomial (Fin 4 ⊕ Fin 4) ℂ, ∀ w η,

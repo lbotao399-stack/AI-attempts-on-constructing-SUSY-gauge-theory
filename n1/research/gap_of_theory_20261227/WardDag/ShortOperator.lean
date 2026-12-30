@@ -13,7 +13,7 @@ for any limit `Pr` of the smeared products between vectors of bounded energy. Up
 (`FieldApprox.pair_limit`, one energy cut at a time) is to be shown to be such a limit in the adapter.
 Depends: `PointBlocks` (proved). SYM: `expansion` (`remainder`).
 Source: OA Energy norm, Theorem 2 (5) and §6. Rows 11, 12 (`ShortRadial`, `ShortGradient`, `SpacelikeTrace`); Q-a. -/
-def Ward.ShortOperator : Prop := ∀ T : Theory, SYM T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
+def Ward.ShortOperator : Prop := ∀ T : Theory, Core T → ∀ (n m : ℕ) (S : T.ShortDistance n m),
   ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, ∃ (C δ r : ℝ) (N : ℕ), 0 < δ ∧ 0 < r ∧
   ∀ s, 0 < s → s ≤ r → ∀ w : E4, ‖w‖ = 1 → w 0 = 0 → ∀ Pr : T.U.smooth → T.U.smooth → ℂ,
     (∃ f g : ℕ → Test, ShrinksTo ((s / 2) • w) f ∧ ShrinksTo (-((s / 2) • w)) g ∧

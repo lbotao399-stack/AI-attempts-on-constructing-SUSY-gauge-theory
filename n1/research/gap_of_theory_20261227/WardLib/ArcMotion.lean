@@ -91,7 +91,7 @@ theorem step {lam : ℂ} {ℓ : T.L →ₗ[ℂ] ℂ} {V W : T.L} (H : Moves S la
   simp only [x0, x1] at k
   exact k
 
-theorem fin1 (AF : Ward.AngularFinite) (h : SYM T) {V W : T.L} (hV : V ∈ T.dim N) (hW : W ∈ T.dim M) :
+theorem fin1 (AF : Ward.AngularFinite) (h : Core T) {V W : T.L} (hV : V ∈ T.dim N) (hW : W ∈ T.dim M) :
     ∃ X : Submodule ℂ (ℝ → ℂ), FiniteDimensional ℂ X ∧ X ≤ Dif ∧ ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ lam ℓ,
       g S lam ℓ V W s ∈ X := by
   obtain ⟨K, p, a, Z, H, -⟩ := AF T h N M S V hV W hW
@@ -109,7 +109,7 @@ theorem fin1 (AF : Ward.AngularFinite) (h : SYM T) {V W : T.L} (hV : V ∈ T.dim
     exact Submodule.sum_mem _ fun k _ => Submodule.smul_mem _ _ (Submodule.subset_span ⟨k, rfl⟩)
 
 /-- One finite-dimensional space for all labels of bounded dimension. -/
-theorem fin2 (AF : Ward.AngularFinite) (h : SYM T) :
+theorem fin2 (AF : Ward.AngularFinite) (h : Core T) :
     ∃ X : Submodule ℂ (ℝ → ℂ), FiniteDimensional ℂ X ∧ X ≤ Dif ∧ ∀ V ∈ T.dim N, ∀ W ∈ T.dim M,
       ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ lam ℓ, g S lam ℓ V W s ∈ X := by
   obtain ⟨d, e, f, me, xe⟩ := Pole.coords h N
@@ -132,7 +132,7 @@ def mulBy (φ : ℝ → ℂ) : (ℝ → ℂ) →ₗ[ℂ] (ℝ → ℂ) where
   map_add' f f' := mul_add _ _ _
   map_smul' c f := by funext t; simp only [Pi.mul_apply, Pi.smul_apply, smul_eq_mul, RingHom.id_apply]; ring
 
-theorem fin3 (AF : Ward.AngularFinite) (h : SYM T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M) :
+theorem fin3 (AF : Ward.AngularFinite) (h : Core T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M) :
     ∃ Y : Submodule ℂ (ℝ → ℂ), FiniteDimensional ℂ Y ∧ Y ≤ Dif ∧ ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
       ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ lam ℓ, F S lam ℓ V W s ∈ Y := by
   obtain ⟨X, fX, dX, hX⟩ := fin2 (S := S) AF h
@@ -157,7 +157,7 @@ theorem F_zero (lam : ℂ) (ℓ : T.L →ₗ[ℂ] ℂ) (V W : T.L) (s : ℝ) : F
   simp [F, dar, Fin.sum_univ_four, e₁', e₂]
 
 /-- The derivative at the start of the circle. -/
-theorem start (AF : Ward.AngularFinite) (h : SYM T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M) {V W : T.L}
+theorem start (AF : Ward.AngularFinite) (h : Core T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M) {V W : T.L}
     (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) {lam : ℂ} {ℓ : T.L →ₗ[ℂ] ℂ} (H : Moves S lam ℓ V W) :
     Pow fun s => deriv (g S lam ℓ V W s) 0 - F S lam ℓ V W s 0 := by
   obtain ⟨X, fX, dX, hX⟩ := fin2 (S := S) AF h

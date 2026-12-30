@@ -10,7 +10,7 @@ namespace GoT
 /-- The coefficients of the short-distance expansion do not depend on the expansion and obey the product
 rule for charges and derivatives, up to a power of the distance.
 [MG Descent §2, "center derivatives, adjoints and charge variations preserve the error"] -/
-def Stmt.ExpansionCompatible : Prop := ∀ T : Theory, SYM T → ∀ (n m : ℕ), ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
+def Stmt.ExpansionCompatible : Prop := ∀ T : Theory, Core T → ∀ (n m : ℕ), ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
   ∀ S : T.ShortDistance n m,
   (∀ S' : T.ShortDistance n m, T.Negligible fun x y => S.D x y V W - S'.D x y V W) ∧
   (∀ (S₁ : T.ShortDistance (n + 1) m) (S₂ : T.ShortDistance n (m + 1)) (α : Fin 2),

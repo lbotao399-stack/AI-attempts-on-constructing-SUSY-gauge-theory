@@ -44,7 +44,7 @@ theorem Pow.unif {ι : Type*} [Fintype ι] {u : ι → ℝ → ℂ} (h : ∀ i, 
         (C0.trans (le_max_left _ _))
 
 /-- The coordinates of a rotated label are bounded over the unitary pairs. -/
-theorem rot_bdd (h : SYM T) (V : T.L) (ℓ : T.L →ₗ[ℂ] ℂ) : ∃ K : ℝ, 0 ≤ K ∧ ∀ g : SL2 × SL2,
+theorem rot_bdd (h : Core T) (V : T.L) (ℓ : T.L →ₗ[ℂ] ℂ) : ∃ K : ℝ, 0 ≤ K ∧ ∀ g : SL2 × SL2,
     g.1.1 ∈ unitary M2 → g.2.1 ∈ unitary M2 → ‖ℓ (T.rot g V)‖ ≤ K := by
   obtain ⟨p, hp⟩ := h.rot_poly V ℓ
   refine ⟨∑ m ∈ p.support, ‖p.coeff m‖, Finset.sum_nonneg fun _ _ => norm_nonneg _, fun g h1 h2 => ?_⟩
@@ -70,7 +70,7 @@ def St (T : Theory) : Submodule ℂ T.L := ⨅ μ, LinearMap.ker (T.der μ)
 theorem mem_St {V : T.L} : V ∈ St T ↔ T.Static V := by simp [St, Theory.Static]
 
 /-- Coordinates modulo static labels. -/
-theorem coords_static (h : SYM T) (n : ℕ) : ∃ (d : ℕ) (X : Fin d → T.L) (f : Fin d → T.L →ₗ[ℂ] ℂ),
+theorem coords_static (h : Core T) (n : ℕ) : ∃ (d : ℕ) (X : Fin d → T.L) (f : Fin d → T.L →ₗ[ℂ] ℂ),
     (∀ i V, T.Static V → f i V = 0) ∧ ∀ V ∈ T.dim n, T.Static (V - ∑ i, f i V • X i) := by
   have := h.dim_finite n
   let q := (St T).mkQ
@@ -93,7 +93,7 @@ theorem coords_static (h : SYM T) (n : ℕ) : ∃ (d : ℕ) (X : Fin d → T.L) 
     exact s.symm
 
 /-- Rotations keep static labels static. -/
-theorem static_rot (RC : Stmt.RotationCovariance) (h : SYM T) (g : SL2 × SL2) {V : T.L} (hV : T.Static V) :
+theorem static_rot (RC : Stmt.RotationCovariance) (h : Core T) (g : SL2 × SL2) {V : T.L} (hV : T.Static V) :
     T.Static (T.rot g V) := by
   have dd0 (α α') : T.dd α α' V = 0 := by simp [Theory.dd, hV _]
   have gg (X : T.L) : T.rot g⁻¹ (T.rot g X) = X := by
@@ -130,7 +130,7 @@ theorem bilin {n m d d' : ℕ} {e : Fin d → T.L} {f : Fin d → T.L →ₗ[ℂ
   exact Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => by ring
 
 /-- Finitely many bilinear estimates at `e₁` give one estimate for all rotated labels. -/
-theorem spread (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : SYM T) {vev : T.L →ₗ[ℂ] ℂ}
+theorem spread (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : Core T) {vev : T.L →ₗ[ℂ] ℂ}
     (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
     (hr : ∀ g V, vev (T.rot g V) = vev V) {ι : Type*} [Fintype ι] {n m K : ℕ}
     (z : ι → ℝ → T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) (Z : ι → ℝ → T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L)

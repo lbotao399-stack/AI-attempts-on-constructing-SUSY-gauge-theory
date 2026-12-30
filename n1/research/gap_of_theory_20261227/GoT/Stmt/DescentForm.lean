@@ -9,7 +9,7 @@ namespace GoT
 
 /-- The one-form `a` descends from `∂φ`, its highest component is `desc`, and its curl is
 `Q̄_-`-exact in all components, with a covariant antisymmetric primitive. [MG Descent (2)] -/
-def Stmt.DescentForm : Prop := ∀ T : Theory, SYM T →
+def Stmt.DescentForm : Prop := ∀ T : Theory, Core T →
   (∀ β, T.aform β 1 = T.desc β) ∧
   (∀ β β', T.δb 0 (T.aform β β') = T.dd β β' T.φ) ∧
   ∃ b : Fin 2 → Fin 2 → Fin 2 → Fin 2 → T.L, (∀ α α' β β', b α α' β β' ∈ T.dim 8) ∧

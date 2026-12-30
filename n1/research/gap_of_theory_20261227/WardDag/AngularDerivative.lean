@@ -13,7 +13,7 @@ Depends: N6; `ExpansionMotion`, `PointField`, `VacuumValue`, `StaticField`, `Rot
 the constants: use the lemma `GoT.ExpansionMotion.forms` of its proof file, between vacuum vectors.
 SYM: `expansion`, `dim_mono`, `der_dim`, `rot_poly`, `dim_finite`.
 Source: MG Descent §2, text before (6). Row 13. -/
-def Ward.AngularDerivative : Prop := ∀ T : Theory, SYM T → ∀ (n m N M : ℕ) (S : T.ShortDistance N M),
+def Ward.AngularDerivative : Prop := ∀ T : Theory, Core T → ∀ (n m N M : ℕ) (S : T.ShortDistance N M),
   n + 2 ≤ N → m + 2 ≤ M → ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, ∀ P : T.Probe,
   ∃ C δ r : ℝ, 0 < δ ∧ 0 < r ∧ ∀ s, 0 < s → s ≤ r → ∀ w η : E4, ‖w‖ = 1 → ‖η‖ = 1 → ⟪w, η⟫_ℝ = 0 →
     ∃ d : ℂ, HasDerivAt (fun t => P.on (S.cAt V W s (arc w η t)) (S.dAt V W s (arc w η t))) d 0 ∧

@@ -1,5 +1,5 @@
 import GoT.Compat
-import GoT.Defs
+import GoT.Core
 
 /-! # Shrinking densities -/
 

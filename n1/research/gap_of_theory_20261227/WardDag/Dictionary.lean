@@ -10,7 +10,7 @@ open Ward
 
 /-- **T4.** Upstream's operators on labels are ours up to fixed factors.
 Depends: `LabelAlgebra` (proved); the definition of `Model`. Used by T8-T11. -/
-def Ward.Dictionary : Prop := ∀ T : Theory, SYM T → ∀ M : Model T, ∃ k k' : ℂ, k ≠ 0 ∧ k' ≠ 0 ∧
+def Ward.Dictionary : Prop := ∀ T : Theory, Core T → ∀ M : Model T, ∃ k k' : ℂ, k ≠ 0 ∧ k' ≠ 0 ∧
   (∀ V z, M.F.bar 1 (lab T V z) = lab T (k • T.δ 0 V) 0 ∧ M.F.bar 0 (lab T V z) = lab T (-k • T.δ 1 V) 0) ∧
   (∀ i j V z, M.F.deriv i j (lab T V z) = lab T (∑ β', ∑ β, (eps i β' * eps j β) •
     ∑ μ, (-I * tm μ β β') • T.der μ V) 0) ∧

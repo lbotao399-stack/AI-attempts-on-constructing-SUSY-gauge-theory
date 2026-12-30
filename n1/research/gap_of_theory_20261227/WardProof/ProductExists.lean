@@ -19,14 +19,14 @@ open GoT.WardLib.ModelLorentz (cA)
 variable {T : Theory}
 
 /-! ### Static labels -/
-theorem lab_static (SF : Stmt.StaticField) (h : SYM T) {V : T.L} (s : T.Static V) : ∃ c, lab T V (-c) = 0 := by
+theorem lab_static (SF : Stmt.StaticField) (h : Core T) {V : T.L} (s : T.Static V) : ∃ c, lab T V (-c) = 0 := by
   obtain ⟨c, hc⟩ := SF T h V s
   exact ⟨c, lab_eq_zero.mpr fun f => by rw [hc, neg_neg]⟩
 
-theorem lab_inj (h : SYM T) {V : T.L} (e : lab T V 0 = 0) : V = 0 :=
+theorem lab_inj (h : Core T) {V : T.L} (e : lab T V 0 = 0) : V = 0 :=
   h.field_injective V fun f _ => by rw [lab_eq_zero.mp e]; simp
 
-theorem static_par (SF : Stmt.StaticField) (h : SYM T) {V : T.L} (s : T.Static V) : T.par V = V := by
+theorem static_par (SF : Stmt.StaticField) (h : Core T) {V : T.L} (s : T.Static V) : T.par V = V := by
   obtain ⟨c, hc⟩ := lab_static SF h s
   have k := congrArg (WardLib.ModelLorentz.act h (-1)) hc
   rw [WardLib.ModelLorentz.act_lab, map_zero] at k
@@ -37,7 +37,7 @@ theorem static_par (SF : Stmt.StaticField) (h : SYM T) {V : T.L} (s : T.Static V
   simp only [lab_sub, sub_self] at this
   exact sub_eq_zero.mp (lab_inj h this)
 
-theorem scalar_moves (SF : Stmt.StaticField) (h : SYM T) : ¬ T.Static T.φb := fun s => by
+theorem scalar_moves (SF : Stmt.StaticField) (h : Core T) : ¬ T.Static T.φb := fun s => by
   obtain ⟨c, hc⟩ := SF T h _ s
   have l (α) : T.lamb α = 0 := h.field_injective _ fun f _ => by
     rw [Theory.lamb, ← (h.variation α _ f).2, show T.par T.φb = T.φb from (h.φ_scalar _).2, hc]
@@ -53,12 +53,12 @@ theorem par_rot (g) (V : T.L) : T.par (T.rot g V) = T.rot g (T.par V) := by
   change (T.rot (-1, -1) * T.rot g) V = (T.rot g * T.rot (-1, -1)) V
   rw [← map_mul, ← map_mul, this]
 
-theorem core_dim (h : SYM T) (ha : ∀ μ, T.abar μ ∈ T.dim 7) : core T ≤ T.dim 7 := by
+theorem core_dim (h : Core T) (ha : ∀ μ, T.abar μ ∈ T.dim 7) : core T ≤ T.dim 7 := by
   refine sup_le ?_ ?_ <;> rw [Submodule.span_le]
   · rintro _ rfl; exact h.dim_mono (by norm_num) h.φ_dim.2
   · rintro _ ⟨g, μ, rfl⟩; exact h.rot_dim _ _ _ (ha μ)
 
-theorem core_rot (h : SYM T) (g) : ∀ V ∈ core T, T.rot g V ∈ core T := by
+theorem core_rot (h : Core T) (g) : ∀ V ∈ core T, T.rot g V ∈ core T := by
   change core T ≤ (core T).comap (T.rot g)
   refine sup_le ?_ ?_ <;> rw [Submodule.span_le]
   · rintro _ rfl
@@ -69,7 +69,7 @@ theorem core_rot (h : SYM T) (g) : ∀ V ∈ core T, T.rot g V ∈ core T := by
     refine Submodule.mem_sup_right (Submodule.subset_span ⟨g * g', μ, ?_⟩)
     rw [map_mul]; rfl
 
-theorem core_static (SF : Stmt.StaticField) (h : SYM T) (ha : ∀ μ, T.par (T.abar μ) = -T.abar μ) :
+theorem core_static (SF : Stmt.StaticField) (h : Core T) (ha : ∀ μ, T.par (T.abar μ) = -T.abar μ) :
     ∀ V ∈ core T, T.Static V → V = 0 := by
   intro V hV s
   obtain ⟨x, hx, o, ho, rfl⟩ := Submodule.mem_sup.mp hV
@@ -156,17 +156,17 @@ def mapL (p : Module.End ℂ T.L) (c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ) (D :
 theorem mapL_apply (p : Module.End ℂ T.L) (c D V) :
     mapL p c D V = lab T (D (p V) T.φb + D T.φb (p V)) (c (p V) T.φb + c T.φb (p V)) := rfl
 
-def coef (h : SYM T) (p : Module.End ℂ T.L) (p0 : ∀ V, T.Static V → p V = 0) (c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ)
+def coef (h : Core T) (p : Module.End ℂ T.L) (p0 : ∀ V, T.Static V → p V = 0) (c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ)
     (D : T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L) : Module.End ℂ (Lab T) :=
   Submodule.liftQ _ ((mapL p c D).comp (LinearMap.fst ℂ T.L ℂ)) fun x hx => by
     have s := static_of h ((Submodule.Quotient.mk_eq_zero _).mpr hx : lab T x.1 x.2 = 0)
     change mapL p c D x.1 = 0
     rw [mapL_apply, p0 _ s]; simp only [map_zero, LinearMap.zero_apply, add_zero]; rfl
 
-theorem coef_lab (h : SYM T) (p : Module.End ℂ T.L) (p0) (c D V z) : coef h p p0 c D (lab T V z) =
+theorem coef_lab (h : Core T) (p : Module.End ℂ T.L) (p0) (c D V z) : coef h p p0 c D (lab T V z) =
     lab T (D (p V) T.φb + D T.φb (p V)) (c (p V) T.φb + c T.φb (p V)) := rfl
 
-theorem coef_rot (h : SYM T) {p : Module.End ℂ T.L} {p0} {c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ} {D : T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L}
+theorem coef_rot (h : Core T) {p : Module.End ℂ T.L} {p0} {c : T.L →ₗ[ℂ] T.L →ₗ[ℂ] ℂ} {D : T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L}
     (pr : ∀ g V, p (T.rot g V) = T.rot g (p V)) (cc : ∀ g V W, c (T.rot g V) (T.rot g W) = c V W)
     (cD : ∀ g V W, D (T.rot g V) (T.rot g W) = T.rot g (D V W)) (g V z) :
     coef h p p0 c D (lab T (T.rot g V) z) =
@@ -184,7 +184,7 @@ theorem ProductExists (SF : Stmt.StaticField) (_ : Stmt.VacuumValue) (SR : Ward.
     Ward.ProductExists := by
   intro T h M Fr Hk
   obtain ⟨-, v, v0, cv, -⟩ := SR T h
-  obtain ⟨S⟩ := h.expansion 10 10
+  obtain ⟨S⟩ := h.expansion
   obtain ⟨c, D, mean, hD, -⟩ := MC T h 10 10 S
   obtain ⟨-, H⟩ := MR T h v cv
   obtain ⟨Y, hY, hs⟩ := H 10 10 S c D le_rfl le_rfl mean

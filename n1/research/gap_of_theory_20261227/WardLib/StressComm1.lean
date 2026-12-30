@@ -9,7 +9,7 @@ open Theory StressPairs
 variable {T : Theory}
 set_option maxHeartbeats 4000000 in
 /-- `[δ̄, δ] R` in terms of `Θ` and first derivatives of `R`. -/
-theorem comm_eq1 (LA : Stmt.LabelAlgebra) (h : SYM T) (α α' β β' : Fin 2) (hα : α = 1) :
+theorem comm_eq1 (LA : Stmt.LabelAlgebra) (h : Core T) (α α' β β' : Fin 2) (hα : α = 1) :
     comm T α α' β β' = (T.a : ℂ) • ((2 : ℂ) • ∑ μ, ∑ ν, (tm μ β β' * tm ν α α') •
         (T.Θ μ ν + (1 / 4 : ℂ) • T.C3 μ ν) + (4 / 3 * eps α β * epsd α' β') • ∑ μ, T.Θ μ μ) := by
   have r1 : T.r • T.Fb = -(T.a : ℂ) • (∑ μ, T.Θ μ μ - (3 / 2 : ℂ) • T.divR) := by

@@ -6,7 +6,7 @@ open Complex Matrix
 namespace GoT.WardLib
 variable {T : Theory}
 
-theorem eq_of_field (h : SYM T) {V W : T.L} (e : ∀ f : Test, T.field V f = T.field W f) : V = W := by
+theorem eq_of_field (h : Core T) {V W : T.L} (e : ∀ f : Test, T.field V f = T.field W f) : V = W := by
   rw [← sub_eq_zero]
   exact h.field_injective _ fun f _ => by rw [map_sub, LinearMap.sub_apply, e, sub_self]
 

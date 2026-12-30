@@ -223,7 +223,7 @@ theorem PolM.co {M : (ι → ℂ) → M2} (hM : PolM M) (μ) : Pol fun x => co (
 end matrices
 
 /-- **Density**: equivariance extends to all complex pairs and directions. -/
-theorem Eqv.extend (hU : Ward.UnitaryDense) (hT : SYM T) {p : J → MvPolynomial (Fin 4) ℂ}
+theorem Eqv.extend (hU : Ward.UnitaryDense) (hT : Core T) {p : J → MvPolynomial (Fin 4) ℂ}
     {c : J × Fin 4 × Fin 2 × Fin 2 → T.L} (h : Eqv p c) (z : ℂ) (A B : SL2) (hA : A.1 = !![z, 0; 0, z⁻¹])
     (w η w' η' : Fin 4 → ℂ) (hw : ∑ μ, w μ ^ 2 = 1) (e : eucC w' = A.1 * eucC w * B.1ᵀ)
     (e' : eucC η' = A.1 * eucC η * B.1ᵀ) (β β') :

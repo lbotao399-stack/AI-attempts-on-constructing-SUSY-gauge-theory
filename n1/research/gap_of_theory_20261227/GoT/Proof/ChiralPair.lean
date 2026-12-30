@@ -19,7 +19,7 @@ open Theory
 variable {T : Theory}
 
 /-- `⟨φ(f) φ_{δ̄V}(k)⟩ = 0`: the Ward identity for two fields, `δ̄φ = 0`. -/
-theorem ward_zero (h : SYM T) (β : Fin 2) (V : T.L) (f k : Test) :
+theorem ward_zero (h : Core T) (β : Fin 2) (V : T.L) (f k : Test) :
     ⟪(T.Ω : T.H), (T.field T.φ f (T.field (T.δb β V) k T.Ω) : T.H)⟫_ℂ = 0 := by
   have q0 := (h.charge_vacuum β).2
   have e1 : T.field (T.δb β V) k T.Ω = T.Qb β (T.field V k T.Ω) := by
@@ -34,7 +34,7 @@ theorem ward_zero (h : SYM T) (β : Fin 2) (V : T.L) (f k : Test) :
   rw [e1, e2, h.charge_star, (h.charge_vacuum β).1]
   simp
 
-theorem der_phi (LA : Stmt.LabelAlgebra) (h : SYM T) (μ : Fin 4) :
+theorem der_phi (LA : Stmt.LabelAlgebra) (h : Core T) (μ : Fin 4) :
     ∃ V W : T.L, T.der μ T.φ = T.δb 0 V + T.δb 1 W := by
   obtain ⟨-, -, -, -, -, mix, -, -⟩ := LA T h
   have a0 : (T.a : ℂ) ≠ 0 := by exact_mod_cast h.a_pos.ne'
@@ -63,12 +63,12 @@ theorem der_phi (LA : Stmt.LabelAlgebra) (h : SYM T) (μ : Fin 4) :
 
 
 /-- Energy and momentum annihilate the vacuum. -/
-theorem P_vac (h : SYM T) (ν) : T.U.P ν T.Ω = 0 := by
+theorem P_vac (h : Core T) (ν) : T.U.P ν T.Ω = 0 := by
   apply Subtype.ext
   change _ • fderiv ℝ (fun x => T.U.trans x (T.Ω : T.H)) 0 _ = 0
   simp [h.vacuum_trans]
 
-theorem field_shift (h : SYM T) (V : T.L) (g : Test) (y : E4) :
+theorem field_shift (h : Core T) (V : T.L) (g : Test) (y : E4) :
     T.U.trans y (T.field V g T.Ω) = (T.field V (g.compSubConstCLM ℂ y) T.Ω : T.H) := by
   rw [h.field_trans V y g (g.compSubConstCLM ℂ y) (fun x => by simp)]
   have : (⟨T.U.trans y (T.Ω : T.H), PoincareRep.trans_mem T.Ω.2 y⟩ : T.U.smooth) = T.Ω :=
@@ -76,7 +76,7 @@ theorem field_shift (h : SYM T) (V : T.L) (g : Test) (y : E4) :
   rw [this]
 
 /-- `⟨φ(f) U(y) φ(g)⟩` does not depend on `y`, for all tests: no locality is used. -/
-theorem pair_const (LA : Stmt.LabelAlgebra) (FT : Stmt.FieldTranslation) (h : SYM T)
+theorem pair_const (LA : Stmt.LabelAlgebra) (FT : Stmt.FieldTranslation) (h : Core T)
     (f f' g : Test) (hf : ∀ x, f' x = conj (f x)) (y : E4) :
     ⟪(T.field (T.star T.φ) f' T.Ω : T.H), T.U.trans y (T.field T.φ g T.Ω)⟫_ℂ =
       ⟪(T.field (T.star T.φ) f' T.Ω : T.H), (T.field T.φ g T.Ω : T.H)⟫_ℂ := by
@@ -137,7 +137,7 @@ theorem pair_const (LA : Stmt.LabelAlgebra) (FT : Stmt.FieldTranslation) (h : SY
 
 /-- S5: the chiral pair is constant and factorizes, for all tests. -/
 theorem chiral_pair (LA : Stmt.LabelAlgebra) (FT : Stmt.FieldTranslation) (VM : Stmt.VacuumMean)
-    (h : SYM T) (v : ℂ)
+    (h : Core T) (v : ℂ)
     (hv : ∀ h : Test, ⟪(T.Ω : T.H), (T.field T.φ h T.Ω : T.H)⟫_ℂ = v * ∫ x, h x) (f g : Test) :
     ⟪(T.Ω : T.H), (T.field T.φ f (T.field T.φ g T.Ω) : T.H)⟫_ℂ =
       v ^ 2 * (∫ x, f x) * ∫ x, g x := by

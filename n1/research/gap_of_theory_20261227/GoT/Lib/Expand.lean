@@ -24,7 +24,7 @@ variable {T : Theory}
 
 /-- Matrix elements at a point control labels, uniformly in a family. The constant `B` may depend on the
 vectors; `c i` may not. -/
-theorem bound_of_forms (Sep : Stmt.Separation) (h : SYM T) (N : ℕ) (ℓ : T.L →ₗ[ℂ] ℂ)
+theorem bound_of_forms (Sep : Stmt.Separation) (h : Core T) (N : ℕ) (ℓ : T.L →ₗ[ℂ] ℂ)
     (hℓ : ∀ V, T.Static V → ℓ V = 0) {ι : Type*} (Z : ι → T.L) (hZ : ∀ i, Z i ∈ T.dim N)
     (ρ : ι → ℝ) (hρ : ∀ i, 0 ≤ ρ i) (c : ι → ℂ)
     (H : ∀ v w : T.U.smooth, ∃ B : ℝ, ∀ i, ∀ e : ℕ → Test, ShrinksTo 0 e → ∀ s > 0, ∀ᶠ j in atTop,
@@ -88,7 +88,7 @@ theorem err_small {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ 
     _ = _ := by ring
 
 /-- A family of labels of bounded dimension with small matrix elements at the origin is negligible. -/
-theorem negligible_of_small (Sep : Stmt.Separation) (h : SYM T) (N : ℕ) (Z : E4 → E4 → T.L)
+theorem negligible_of_small (Sep : Stmt.Separation) (h : Core T) (N : ℕ) (Z : E4 → E4 → T.L)
     (hZ : ∀ x y, Z x y ∈ T.dim N) (c : E4 → E4 → ℂ)
     (H : ∀ κ, ∃ δ r : ℝ, 0 < δ ∧ 0 < r ∧ ∀ v w : T.U.smooth, Small κ δ r fun x y _ _ e =>
       ⟪(w : T.H), (c x y • v + T.field (Z x y) e v : T.U.smooth)⟫_ℂ) : T.Negligible Z := by
@@ -105,7 +105,7 @@ theorem negligible_of_small (Sep : Stmt.Separation) (h : SYM T) (N : ℕ) (Z : E
       exact hB _ _ p.2.1 p.2.2.1 p.2.2.2 f g e hf hg he s hs
   exact ⟨C, δ, r, δ0, r0, fun x y p x0 y0 => hC ⟨(x, y), p, x0, y0⟩⟩
 
-theorem unique (Sep : Stmt.Separation) (h : SYM T) {n m : ℕ} (S S' : T.ShortDistance n m) {V W : T.L}
+theorem unique (Sep : Stmt.Separation) (h : Core T) {n m : ℕ} (S S' : T.ShortDistance n m) {V W : T.L}
     (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) :
     T.Negligible fun x y => S.D x y V W - S'.D x y V W := by
   refine negligible_of_small Sep h (max S.order S'.order) _
@@ -126,7 +126,7 @@ theorem unique (Sep : Stmt.Separation) (h : SYM T) {n m : ℕ} (S S' : T.ShortDi
 
 /-- The product rule for an operator `A` with a formal adjoint that acts on fields as a derivation
 `d`, graded by `p`. -/
-theorem product_rule (Sep : Stmt.Separation) (h : SYM T) {n m n₁ m₂ : ℕ} (S : T.ShortDistance n m)
+theorem product_rule (Sep : Stmt.Separation) (h : Core T) {n m n₁ m₂ : ℕ} (S : T.ShortDistance n m)
     (S₁ : T.ShortDistance n₁ m) (S₂ : T.ShortDistance n m₂) {V W : T.L}
     (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) (A A' : Module.End ℂ T.U.smooth) (d p : Module.End ℂ T.L)
     (adj : ∀ v w : T.U.smooth, ⟪(w : T.H), (A v : T.H)⟫_ℂ = ⟪(A' w : T.H), (v : T.H)⟫_ℂ)

@@ -98,7 +98,7 @@ structure Pt (V : T.L) where
   int : ∀ (w v : T.U.smooth) (h : Test), ⟪(w : T.H), (T.field V h v : T.H)⟫_ℂ =
       ∫ x, h x * Φ (T.U.move (-x) w) (T.U.move (-x) v)
 
-theorem pt_exists (PF : Stmt.PointField) (h : SYM T) (V : T.L) : Nonempty (Pt V) := by
+theorem pt_exists (PF : Stmt.PointField) (h : Core T) (V : T.L) : Nonempty (Pt V) := by
   obtain ⟨N, C, Φ, bd, r⟩ := PF T h V
   exact ⟨⟨N, |C|, Φ, abs_nonneg _, fun w v => (bd w v).trans (by gcongr; exact le_abs_self C),
     fun w v => (r w v).1, fun w v => (r w v).2⟩⟩
@@ -111,7 +111,7 @@ theorem move_zero' (v : T.U.smooth) : T.U.move (-0) v = v := by
   rw [neg_zero]; exact ((T.U.trans 0).injective e).symm
 
 /-- On bounded energy the point field is the block. -/
-theorem Φ_block (PB : Stmt.PointBlocks) (h : SYM T) {V : T.L} (q : Pt V) {E : ℝ} (E0 : 0 ≤ E) (w v : T.U.smooth)
+theorem Φ_block (PB : Stmt.PointBlocks) (h : Core T) {V : T.L} (q : Pt V) {E : ℝ} (E0 : 0 ≤ E) (w v : T.U.smooth)
     (hw : (w : T.H) ∈ T.U.low E) (hv : (v : T.H) ∈ T.U.low E) : q.Φ w v = ⟪(w : T.H), T.block E V v⟫_ℂ := by
   have k := ((PB T h).1 V E E0).1.2
   have e := congrFun (read_unique (q.cont w v)
@@ -221,7 +221,7 @@ theorem tr_norm (x : E4) : ‖T.U.tr x‖ ≤ 1 :=
   ContinuousLinearMap.opNorm_le_bound _ zero_le_one fun v => by
     rw [one_mul]; exact ((T.U.trans x).norm_map v).le
 
-theorem bl_growth (PB : Stmt.PointBlocks) (h : SYM T) (V : T.L) (z : ℂ) :
+theorem bl_growth (PB : Stmt.PointBlocks) (h : Core T) (V : T.L) (z : ℂ) :
     ∃ (m : ℕ) (C : ℝ), 0 ≤ C ∧ ∀ x j k, ‖bl V z x j k‖ ≤ C * (1 + (j : ℝ) + k) ^ m := by
   obtain ⟨C, N, C0, g⟩ := (PB T h).2.2.2.2.1 V
   refine ⟨N, C * 2 ^ N + ‖z‖, by positivity, fun x j k => ?_⟩
@@ -253,7 +253,7 @@ theorem trans_adj (x : E4) (v w : T.H) : ⟪v, T.U.trans x w⟫_ℂ = ⟪T.U.tra
     exact ((T.U.trans 0).injective e).symm
   rw [this]
 
-theorem bl_rd (PB : Stmt.PointBlocks) (h : SYM T) (x : E4) (j k : ℕ) (u v : b.J.resolution.smooth) :
+theorem bl_rd (PB : Stmt.PointBlocks) (h : Core T) (x : E4) (j k : ℕ) (u v : b.J.resolution.smooth) :
     ⟪B b j u, bl V z x j k (B b k v)⟫_ℂ = rd b q z x (sB b j u) (sB b k v) := by
   have j0 := j.cast_nonneg (α := ℝ)
   have k0 := k.cast_nonneg (α := ℝ)
@@ -269,7 +269,7 @@ theorem bl_rd (PB : Stmt.PointBlocks) (h : SYM T) (x : E4) (j k : ℕ) (u v : b.
   rfl
 
 /-- The point form in upstream's type. -/
-def form (PB : Stmt.PointBlocks) (h : SYM T) : XuGap.PointForm b.J.resolution.pieces where
+def form (PB : Stmt.PointBlocks) (h : Core T) : XuGap.PointForm b.J.resolution.pieces where
   read := rd b q z
   continuous := rd_cont b q z
   m := (bl_growth PB h V z).choose

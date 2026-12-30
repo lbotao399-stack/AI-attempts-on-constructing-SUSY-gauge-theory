@@ -54,7 +54,7 @@ variable {T : Theory}
 theorem bi_eq (X : Fin 4 → T.L) (α α') : T.bi X α α' = ∑ ν, tm ν α α' • X ν := rfl
 
 /-- `ā` moves as a vector, with one extra unit `z`. -/
-theorem abar_rot (hR : Stmt.RotationCovariance) (hT : SYM T) (z : ℂ) (A B : SL2) (hA : A.1 = !![z, 0; 0, z⁻¹]) (β β') :
+theorem abar_rot (hR : Stmt.RotationCovariance) (hT : Core T) (z : ℂ) (A B : SL2) (hA : A.1 = !![z, 0; 0, z⁻¹]) (β β') :
     ∑ ν, tm ν β β' • T.rot (A, B) (T.abar ν) =
       (z * (A⁻¹).1 β β) • ∑ γ, (B⁻¹).1 β' γ • ∑ ν, tm ν β γ • T.abar ν := by
   have hi : (A⁻¹).1 = !![z⁻¹, 0; 0, z] := by
@@ -71,7 +71,7 @@ theorem abar_rot (hR : Stmt.RotationCovariance) (hT : SYM T) (z : ℂ) (A B : SL
     module
 
 /-- **N13 for one pair of unitary matrices**: `Z'` is equivariant with the weight claimed. -/
-theorem zD_rot (hR : Stmt.RotationCovariance) (hD : Ward.StarDescent) (hT : SYM T) {N M : ℕ}
+theorem zD_rot (hR : Stmt.RotationCovariance) (hD : Ward.StarDescent) (hT : Core T) {N M : ℕ}
     (S : T.ShortDistance N M) (hN : 8 ≤ N) (hM : 8 ≤ M) (b) (hb : T.IsPrimitive b) (z : ℂ) (A B : SL2)
     (hA : A.1 = !![z, 0; 0, z⁻¹]) (uA : A.1 ∈ unitary M2) (uB : B.1 ∈ unitary M2) (s : ℝ) (w w' η η' : E4)
     (hw : euc w' = A.1 * euc w * B.1ᵀ) (hη : euc η' = A.1 * euc η * B.1ᵀ) (β β') :

@@ -19,13 +19,13 @@ abbrev uQ (T : Theory) := StressMatch.Q T (qq T) 1
 abbrev uB (T : Theory) := StressMatch.bar T (qq T) 1
 abbrev uD (T : Theory) := StressMatch.deriv T (qq T) 1
 
-theorem Q_eq (h : SYM T) (M : Model T) (i V) : M.F.Q i (labL T V) = labL T (uQ T i V) := by
+theorem Q_eq (h : Core T) (M : Model T) (i V) : M.F.Q i (labL T V) = labL T (uQ T i V) := by
   rw [← labL_eq, Q_lab M h, labL_eq]; congr 1
   simp [ModelLabels.UQ, StressMatch.Q]
-theorem B_eq (h : SYM T) (M : Model T) (i V) : M.F.bar i (labL T V) = labL T (uB T i V) := by
+theorem B_eq (h : Core T) (M : Model T) (i V) : M.F.bar i (labL T V) = labL T (uB T i V) := by
   rw [← labL_eq, bar_lab M h, labL_eq]; congr 1
   simp [ModelLabels.Ub, StressMatch.bar]
-theorem D_eq (h : SYM T) (M : Model T) (i j V) : M.F.deriv i j (labL T V) = labL T (uD T i j V) := by
+theorem D_eq (h : Core T) (M : Model T) (i j V) : M.F.deriv i j (labL T V) = labL T (uD T i j V) := by
   apply smul_right_injective _ (two_ne_zero : (2 : ℂ) ≠ 0)
   change (2 : ℂ) • _ = (2 : ℂ) • _
   rw [← M.F.mixed, Q_eq h, B_eq h, B_eq h, Q_eq h, ← map_add, ← map_smul]
@@ -39,16 +39,16 @@ theorem eps_eq : XuGap.spinEps = eps := by
 
 abbrev W (M : Model T) (κ : ℝ) := StressMatch.fzStress (uQ T) (uB T) (uD T) (StressMatch.J T M.c) κ
 
-theorem pair_eq (h : SYM T) (M : Model T) (x y) : currentPair M.F x y =
+theorem pair_eq (h : Core T) (M : Model T) (x y) : currentPair M.F x y =
     labL T (StressMatch.currentPair (uQ T) (uB T) (uD T) (StressMatch.J T M.c) x y) := by
   rw [currentPair, J_eq, B_eq h, Q_eq h, D_eq h, ← map_sub]; rfl
-theorem cur_eq (h : SYM T) (M : Model T) (κ) (x y) : currentStress M.F κ x y =
+theorem cur_eq (h : Core T) (M : Model T) (κ) (x y) : currentStress M.F κ x y =
     labL T (StressMatch.currentStress (uQ T) (uB T) (uD T) (StressMatch.J T M.c) κ x y) := by
   rw [currentStress, pair_eq h, pair_eq h, ← map_add, ← map_smul]; rfl
-theorem fz_eq (h : SYM T) (M : Model T) (κ) (x y) : fzStress M.F κ x y = labL T (W M κ x y) := by
+theorem fz_eq (h : Core T) (M : Model T) (κ) (x y) : fzStress M.F κ x y = labL T (W M κ x y) := by
   rw [fzStress, traceCorrection, cur_eq h, cur_eq h, cur_eq h, cur_eq h, cur_eq h, XuGap.spinMetric, eps_eq,
     ← map_sub, ← map_sub, ← map_add, ← map_neg, ← map_smul, ← map_add]; rfl
-theorem read_eq (h : SYM T) (M : Model T) (κ) (j k) : XuGap.readTwo (fzStress M.F κ) j k =
+theorem read_eq (h : Core T) (M : Model T) (κ) (j k) : XuGap.readTwo (fzStress M.F κ) j k =
     labL T (StressMatch.readTwo (W M κ) j k) := by
   have p (μ) (v : StressMatch.Slot → T.L) : XuGap.pauliRead μ (fun x => labL T (v x)) = labL T (StressMatch.pauliRead μ v) := by
     unfold XuGap.pauliRead StressMatch.pauliRead
@@ -59,7 +59,7 @@ theorem read_eq (h : SYM T) (M : Model T) (κ) (j k) : XuGap.readTwo (fzStress M
   simp only [p]
 
 /-- Upstream's smeared stress is our momentum density. -/
-theorem stress_eq (LA : Stmt.LabelAlgebra) (h : SYM T) (M : Model T) (j : Fin 4) (r : ℝ) (hr : 1 ≤ r) (v) :
+theorem stress_eq (LA : Stmt.LabelAlgebra) (h : Core T) (M : Model T) (j : Fin 4) (r : ℝ) (hr : 1 ≤ r) (v) :
     (stressForm M.C (2 * M.c) j 0 (fixedWindow r) v : T.H) = T.field (T.momentumDensity j) (win r hr) (low M v) := by
   have c0 : (M.c : ℂ) ≠ 0 := by exact_mod_cast M.c_ne
   have k := StressMatch.stress_match LA h (qq T) 1 (by rw [one_mul, mul_one]; exact qq_sq h) M.c (2 * M.c)

@@ -187,7 +187,7 @@ def orb (V : T.L) (v : T.U.smooth) : Test →ₗ[ℂ] T.H :=
 
 theorem orb_apply (V : T.L) (v : T.U.smooth) (f : Test) : orb V v f = (T.field V f v : T.H) := rfl
 
-theorem orb_bound (h : SYM T) (V : T.L) (v : T.U.smooth) : ∃ (S : Finset (ℕ × ℕ)) (C : ℝ),
+theorem orb_bound (h : Core T) (V : T.L) (v : T.U.smooth) : ∃ (S : Finset (ℕ × ℕ)) (C : ℝ),
     ∀ f, ‖orb V v f‖ ≤ C * S.sup (schwartzSeminormFamily ℂ E4 ℂ) f := by
   obtain ⟨N, hN⟩ := h.field_bound V
   obtain ⟨C, S, b⟩ := hN 0
@@ -196,12 +196,12 @@ theorem orb_bound (h : SYM T) (V : T.L) (v : T.U.smooth) : ∃ (S : Finset (ℕ 
   rw [show T.U.energy 0 = 1 from pow_zero _] at this
   exact this.trans (le_of_eq (by ring))
 
-theorem der_orb (h : SYM T) (V : T.L) (v : T.U.smooth) (f : Test) {μ : Fin 4} (hμ : μ ≠ 0) :
+theorem der_orb (h : Core T) (V : T.L) (v : T.U.smooth) (f : Test) {μ : Fin 4} (hμ : μ ≠ 0) :
     orb (T.der μ V) v f = -orb V v (∂_{un μ} f) := by
   rw [orb_apply, h.field_der V μ f (∂_{un μ} f) (fun x => rfl), if_neg hμ]
   simp [orb_apply]
 
-theorem field_curve (h : SYM T) (V : T.L) (v : T.U.smooth) (f : Test) {x : ℝ → E4} {x' : E4}
+theorem field_curve (h : Core T) (V : T.L) (v : T.U.smooth) (f : Test) {x : ℝ → E4} {x' : E4}
     {t : ℝ} (hx : HasDerivAt x x' t) (x0 : x' 0 = 0) :
     HasDerivAt (fun t => (T.field V (tr (x t) f) v : T.H))
       (∑ μ, x' μ • (T.field (T.der μ V) (tr (x t) f) v : T.H)) t := by
@@ -211,7 +211,7 @@ theorem field_curve (h : SYM T) (V : T.L) (v : T.U.smooth) (f : Test) {x : ℝ �
   · rw [hμ, x0, zero_smul, zero_smul]
   · rw [← der_orb h V v _ hμ]; rfl
 
-theorem field_cont (h : SYM T) (V : T.L) (v : T.U.smooth) (f : Test) {x : ℝ → E4} (hx : Continuous x) :
+theorem field_cont (h : Core T) (V : T.L) (v : T.U.smooth) (f : Test) {x : ℝ → E4} (hx : Continuous x) :
     Continuous fun t => (T.field V (tr (x t) f) v : T.H) := by
   obtain ⟨S, C, b⟩ := orb_bound h V v
   exact (continuous_iff_continuousAt.mpr fun a => (fderiv_tr (orb V v) S C b f a).continuousAt).comp hx
@@ -222,17 +222,17 @@ theorem cj_tr (a : E4) (f : Test) : Deriv.cj (tr a f) = tr a (Deriv.cj f) := rfl
 def two (V W : T.L) (w v : T.U.smooth) (f g : Test) (x y : E4) : ℂ :=
   ⟪(w : T.H), (T.field V (tr x f) (T.field W (tr y g) v) : T.H)⟫_ℂ
 
-theorem two_eq (h : SYM T) (V W : T.L) (w v : T.U.smooth) (f g : Test) (x y : E4) :
+theorem two_eq (h : Core T) (V W : T.L) (w v : T.U.smooth) (f g : Test) (x y : E4) :
     two V W w v f g x y =
       ⟪(T.field (T.star V) (tr x (Deriv.cj f)) w : T.H), (T.field W (tr y g) v : T.H)⟫_ℂ := by
   rw [two, h.field_star V _ (Deriv.cj (tr x f)) (Deriv.cj_apply _), cj_tr]
 
-theorem two_cont (h : SYM T) (V W : T.L) (w v : T.U.smooth) (f g : Test) {x y : ℝ → E4}
+theorem two_cont (h : Core T) (V W : T.L) (w v : T.U.smooth) (f g : Test) {x y : ℝ → E4}
     (hx : Continuous x) (hy : Continuous y) : Continuous fun t => two V W w v f g (x t) (y t) := by
   simp only [two_eq h]
   exact (field_cont h _ w _ hx).inner (field_cont h W v g hy)
 
-theorem two_deriv (h : SYM T) (V W : T.L) (w v : T.U.smooth) (f g : Test) {x y : ℝ → E4} {x' y' : E4}
+theorem two_deriv (h : Core T) (V W : T.L) (w v : T.U.smooth) (f g : Test) {x y : ℝ → E4} {x' y' : E4}
     {t : ℝ} (hx : HasDerivAt x x' t) (hy : HasDerivAt y y' t) (x0 : x' 0 = 0) (y0 : y' 0 = 0) :
     HasDerivAt (fun t => two V W w v f g (x t) (y t))
       (∑ μ, ((x' μ : ℂ) * two (T.der μ V) W w v f g (x t) (y t) +
@@ -285,7 +285,7 @@ theorem Near.tr {η : ℝ} {f : Test} (h : Near 0 η f) (a : E4) : Near a η (De
 variable {T : Theory}
 
 /-- Matrix elements of densities near the origin are bounded. -/
-theorem field_near (PF : Stmt.PointField) (h : SYM T) (X : T.L) (w v : T.U.smooth) :
+theorem field_near (PF : Stmt.PointField) (h : Core T) (X : T.L) (w v : T.U.smooth) :
     ∃ M : ℝ, 0 ≤ M ∧ ∀ e, Near 0 1 e → ‖⟪(w : T.H), (T.field X e v : T.H)⟫_ℂ‖ ≤ M := by
   obtain ⟨N, C, Φ, -, H⟩ := PF T h X
   obtain ⟨cont, int⟩ := H w v
@@ -311,7 +311,7 @@ theorem field_near (PF : Stmt.PointField) (h : SYM T) (X : T.L) (w v : T.U.smoot
     rw [MeasureTheory.integral_mul_const, i1, one_mul]
 
 /-- coordinates of labels of bounded dimension -/
-theorem coords (h : SYM T) (N : ℕ) : ∃ (d : ℕ) (b : Fin d → T.L) (l : Fin d → T.L →ₗ[ℂ] ℂ),
+theorem coords (h : Core T) (N : ℕ) : ∃ (d : ℕ) (b : Fin d → T.L) (l : Fin d → T.L →ₗ[ℂ] ℂ),
     (∀ i, b i ∈ T.dim N) ∧ ∀ X ∈ T.dim N, X = ∑ i, l i X • b i := by
   haveI := h.dim_finite N
   let B := Module.finBasis ℂ (T.dim N)
@@ -344,7 +344,7 @@ theorem at_pair {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ T.
 
 open Expand in
 /-- The remainder is uniform on compact sets of pairs. -/
-theorem uniform (PF : Stmt.PointField) (h : SYM T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L}
+theorem uniform (PF : Stmt.PointField) (h : Core T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L}
     (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) (v w : T.U.smooth) (κ : ℝ) : ∃ B : ℝ, 0 ≤ B ∧
       ∀ K : Set (E4 × E4), IsCompact K →
       (∀ p ∈ K, p ∈ Shape κ (S.r₀ κ) ∧ p.1 0 = 0 ∧ p.2 0 = 0) → ∀ s > 0, ∃ η > 0, ∀ p ∈ K,
@@ -451,7 +451,7 @@ theorem ftc {G G' Q : ℝ → ℂ} {P0 P1 : ℂ} {β γ : ℝ} (d : ∀ t, HasDe
 variable {T : Theory}
 
 /-- A curve of labels of bounded dimension has an integral. -/
-theorem label_integral (h : SYM T) (N : ℕ) (A : ℝ → T.L) (hA : ∀ t, A t ∈ T.dim N)
+theorem label_integral (h : Core T) (N : ℕ) (A : ℝ → T.L) (hA : ∀ t, A t ∈ T.dim N)
     (int : ∀ l : T.L →ₗ[ℂ] ℂ, IntervalIntegrable (fun t => l (A t)) MeasureTheory.volume 0 1) :
     ∃ Z ∈ T.dim N, ∀ l : T.L →ₗ[ℂ] ℂ, l Z = ∫ t in (0 : ℝ)..1, l (A t) := by
   obtain ⟨d, b, l, hb, hl⟩ := coords h N
@@ -509,7 +509,7 @@ theorem on_curve {κ r ρ : ℝ} {x y : ℝ → E4} (H : Cur κ r ρ x y) {r' : 
   hF.comp (H.cx.continuous.prodMk H.cy.continuous).continuousOn fun t ht =>
     ⟨(H.on t ht).1.1, (H.on t ht).1.2.1.trans hr, (H.on t ht).1.2.2⟩
 
-theorem vel_int {κ r ρ : ℝ} {x y : ℝ → E4} (h : SYM T) (H : Cur κ r ρ x y) (r1 : r ≤ S₁.r₀ κ)
+theorem vel_int {κ r ρ : ℝ} {x y : ℝ → E4} (h : Core T) (H : Cur κ r ρ x y) (r1 : r ≤ S₁.r₀ κ)
     (r2 : r ≤ S₂.r₀ κ) (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) :
     (∀ l : T.L →ₗ[ℂ] ℂ, IntervalIntegrable (fun t => l (vel S₁ S₂ V W x y t)) MeasureTheory.volume 0 1) ∧
       IntervalIntegrable (velc S₁ S₂ V W x y) MeasureTheory.volume 0 1 := by
@@ -543,7 +543,7 @@ theorem err_eq {n m : ℕ} (S : T.ShortDistance n m) (V W : T.L) (v w : T.U.smoo
   ring
 
 /-- The matrix elements of the change of the coefficients along the curves are small. -/
-theorem forms (PF : Stmt.PointField) (h : SYM T) (hV : V ∈ T.dim n) (hW : W ∈ T.dim m)
+theorem forms (PF : Stmt.PointField) (h : Core T) (hV : V ∈ T.dim n) (hW : W ∈ T.dim m)
     (κ δ r : ℝ) (δ0 : δ ≤ S.δ) (δ1 : δ ≤ S₁.δ) (δ2 : δ ≤ S₂.δ) (dp : 0 < δ) (r0 : r ≤ S.r₀ κ)
     (r1 : r ≤ S₁.r₀ κ) (r2 : r ≤ S₂.r₀ κ) (rone : r ≤ 1) (v w : T.U.smooth) :
     ∃ B : ℝ, ∀ ρ x y, Cur κ r ρ x y → ∀ s > 0, ∃ η > 0, ∀ e, Near 0 η e →

@@ -66,7 +66,8 @@ import WardProof.Goal
 /-! The mass gap theorem. `GoT.Stmt.Root` is `GapOfTheory` of `GoT/Defs.lean`. Put together from the proof files.
 `GoT/Proof` holds statements about `SYM` alone; `WardProof` carries them to upstream's types and to `WardLib/Glue.lean`. -/
 
-theorem GoT.gapOfTheory : GoT.Stmt.Root :=
+/-- The mass gap from the clauses that the proof uses: the short-distance expansion only for fields of dimension at most 5. -/
+theorem GoT.gapOfCore : ∀ T : GoT.Theory, GoT.Core T → GoT.MassGap T :=
   have oSymbolBound : GoT.Stmt.SymbolBound := GoT.Proof.SymbolBound
   have oVectorMeasure : GoT.Stmt.VectorMeasure := GoT.Proof.VectorMeasure oSymbolBound
   have oBorelCalculus : GoT.Stmt.BorelCalculus := GoT.Proof.BorelCalculus oVectorMeasure
@@ -120,7 +121,7 @@ theorem GoT.gapOfTheory : GoT.Stmt.Root :=
   have hProductExists : GoT.Ward.ProductExists := GoT.WardProof.ProductExists oStaticField oVacuumValue hStarRing hMeanCoefficient hMeanRing hStarDescent hDictionary hLabelProjection
   have hShortOperator : GoT.Ward.ShortOperator := GoT.WardProof.ShortOperator oPointBlocks
   have hPairDictionary : GoT.Ward.PairDictionary := GoT.WardProof.PairDictionary oPointBlocks oEnergyDense
-  have hRadialExists : GoT.Ward.RadialExists := GoT.WardProof.RadialExists hShortOperator hDictionary hPairDictionary
+  have hRadialExists : GoT.Ward.RadialExists := GoT.WardProof.RadialExists oLabelAlgebra hShortOperator hDictionary hPairDictionary
   have hAngularDerivative : GoT.Ward.AngularDerivative := GoT.WardProof.AngularDerivative oExpansionMotion oPointField oVacuumValue oStaticField oRotationCovariance hAngularFinite
   have hMeanWardLimit : GoT.Ward.MeanWardLimit := GoT.WardProof.MeanWardLimit hRadialRules hStarDescent
   have hAngularDescent : GoT.Ward.AngularDescent := GoT.WardProof.AngularDescent hRadialRules hAngularDerivative hStarDescent
@@ -132,4 +133,7 @@ theorem GoT.gapOfTheory : GoT.Stmt.Root :=
   have hGoal : GoT.Ward.Goal := GoT.WardProof.Goal hGroupFacts hSpectrumModel hModelExists hFrameExists hHookExists hTensorExists hProductExists hRadialExists hSheetExists hChargeExists hGapBack
   hGoal
 
+theorem GoT.gapOfTheory : GoT.Stmt.Root := fun T h => GoT.gapOfCore T h.core
+
+#print axioms GoT.gapOfCore
 #print axioms GoT.gapOfTheory

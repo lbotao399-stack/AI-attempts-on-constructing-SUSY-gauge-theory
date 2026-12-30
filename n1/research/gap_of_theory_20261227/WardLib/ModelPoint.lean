@@ -50,7 +50,7 @@ theorem unit_point (M : Model T) (a b) : M.C.point M.one a b = ⟪(a : T.H), (b 
   rw [ext_apply, map_zero, LinearMap.zero_apply, LinearMap.zero_apply, zero_add, one_mul, Submodule.coe_smul,
     inner_smul_right, mul_comm]; rfl
 
-theorem source (h : SYM T) {M : Model T} (Fr : Frame M) : XuGap.ScalarSource M.C M.s M.one := by
+theorem source (h : Core T) {M : Model T} (Fr : Frame M) : XuGap.ScalarSource M.C M.s M.one := by
   have pe : T.par T.φb = T.φb := (h.φ_scalar _).2
   have rs (g) : Fr.R.act g M.s = M.s := by
     rw [Model.s, Fr.act g (cA g) _ _ rfl, (h.φ_scalar _).2]

@@ -11,7 +11,7 @@ namespace GoT
 Depends: `DescentForm`, `AdjointAlgebra`, `AxialReal`, `LabelAlgebra`, `RotationCovariance` (proved). SYM: through them.
 The constant in `abar` was found by hand from `δR` and `J_trace`.
 Source: MG Descent (1), (2), mirror image. Row 13. -/
-def Ward.StarDescent : Prop := ∀ T : Theory, SYM T →
+def Ward.StarDescent : Prop := ∀ T : Theory, Core T →
   (∀ μ, T.abar μ ∈ T.dim 7 ∧ T.par (T.abar μ) = -T.abar μ ∧ T.δ 0 (T.abar μ) = T.der μ T.φb) ∧
   ∃ b, T.IsPrimitive b
 

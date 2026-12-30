@@ -73,7 +73,7 @@ theorem gen_comm (A B : Module.End ℂ T.U.smooth)
 /-- `√(2/a)`. -/
 def nrm (T : Theory) : ℝ := √(2 / T.a)
 
-theorem nrm_sq (S : SYM T) : nrm T * nrm T * T.a = 2 := by
+theorem nrm_sq (S : Core T) : nrm T * nrm T * T.a = 2 := by
   have := S.a_pos
   rw [nrm, Real.mul_self_sqrt (by positivity)]
   field_simp
@@ -86,7 +86,7 @@ def chB (T : Theory) (i : Fin 2) : Module.End ℂ T.U.smooth :=
 
 /-- With the undotted charge and no `ε` the algebra has the **upper** momentum. So this choice
 does not satisfy `Superalgebra.mixed` for the momentum that generates `U` in `XuGap`. -/
-theorem naive_mixed (S : SYM T) (i j : Fin 2) :
+theorem naive_mixed (S : Core T) (i j : Fin 2) :
     ((nrm T : ℂ) • T.Q i) * (-(nrm T : ℂ) • T.Qb j) + (-(nrm T : ℂ) • T.Qb j) * ((nrm T : ℂ) • T.Q i)
       = (2 : ℂ) • XuGap.bispinor T.U.P i j := by
   have n : (nrm T : ℂ) * nrm T * T.a = 2 := by exact_mod_cast nrm_sq S
@@ -118,15 +118,15 @@ theorem scale (x y : ℂ) (A B : Module.End ℂ T.U.smooth) :
     (x • A) * (y • B) + (y • B) * (x • A) = (x * y) • (A * B + B * A) := by
   simp only [smul_mul_assoc, mul_smul_comm, smul_smul, smul_add, mul_comm y x]
 
-theorem P_Q (S : SYM T) (ν α) : Commute (low T ν) (T.Q α) := by
+theorem P_Q (S : Core T) (ν α) : Commute (low T ν) (T.Q α) := by
   rw [low_gen]
   exact (gen_comm _ _ (Move.star_charge S α) (ChargeBound.charge_move S α) _).smul_left _
-theorem P_Qb (S : SYM T) (ν α) : Commute (low T ν) (T.Qb α) := by
+theorem P_Qb (S : Core T) (ν α) : Commute (low T ν) (T.Qb α) := by
   rw [low_gen]
   exact (gen_comm _ _ (S.charge_star α) (ChargeBound.chargeb_move S α) _).smul_left _
 
 /-- `SYM` gives the superalgebra of `XuGap` on its smooth vectors, with the lower momentum. -/
-def algebra (S : SYM T) (hd : Dense (T.U.smooth : Set T.H)) : XuGap.Superalgebra T.U.smooth where
+def algebra (S : Core T) (hd : Dense (T.U.smooth : Set T.H)) : XuGap.Superalgebra T.U.smooth where
   dense := hd
   P := low T
   Q := chQ T

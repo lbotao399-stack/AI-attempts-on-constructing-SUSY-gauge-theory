@@ -73,7 +73,7 @@ theorem pb_compact (A : SL2) (k : Test) (hk : HasCompactSupport ⇑k) : HasCompa
   have : ⇑(pb A k) = k ∘ (lorE A⁻¹).toHomeomorph := rfl
   rw [this]; exact hk.comp_homeomorph _
 
-theorem pf_lor (h : SYM T) (M : Model T) (g : SL2) (V : T.L) (z : ℂ) (a b) (x : E4) :
+theorem pf_lor (h : Core T) (M : Model T) (g : SL2) (V : T.L) (z : ℂ) (a b) (x : E4) :
     pf M (lab T V z) x a b = pf M (lab T (T.rot (g, cA g) V) z) (lorentz g x)
       (M.Z.action.transform g a) (M.Z.action.transform g b) := by
   refine congrFun (read_unique (pf_cont M _ a b)
@@ -147,7 +147,7 @@ theorem inv_entries (A : SL2) : (A⁻¹).1 0 0 = A.1 1 1 ∧ (A⁻¹).1 0 1 = -A
     (A⁻¹).1 1 1 = A.1 0 0 := by
   rw [Matrix.SpecialLinearGroup.coe_inv, Matrix.adjugate_fin_two]; simp
 
-theorem charge_law (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (x) :
+theorem charge_law (h : Core T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (x) :
     M.Z.coreQ (spinHom g u) (M.Z.action.transform g x) = M.Z.action.transform g (M.Z.coreQ u x) := by
   refine Subtype.ext ?_
   have q (i) (x) := M.Q i x (low M x) rfl
@@ -164,7 +164,7 @@ theorem charge_law (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (x) 
   module
 
 /-! ### The action on the multiplet -/
-theorem hook_right (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) :
+theorem hook_right (h : Core T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) :
     act h g (M.F.rightHook.q u l) = M.F.rightHook.q (g.1 *ᵥ u) (act h g l) := by
   revert l
   refine lab_ind fun V z => ?_
@@ -176,7 +176,7 @@ theorem hook_right (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) 
   · module
   · ring
 
-theorem hook_left (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) :
+theorem hook_left (h : Core T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) :
     act h g (M.F.leftHook.q u l) = M.F.leftHook.q (spinHom g u) (act h g l) := by
   revert l
   refine lab_ind fun V z => ?_
@@ -191,7 +191,7 @@ theorem hook_left (h : SYM T) (M : Model T) (g : SL2) (u : XuGap.WeylPair) (l) :
 theorem axial_state (M : Model T) (u d : XuGap.WeylPair) : M.F.axialState (u, d) =
     u 0 • (d 0 • M.F.J 0 0 + d 1 • M.F.J 0 1) + u 1 • (d 0 • M.F.J 1 0 + d 1 • M.F.J 1 1) := rfl
 
-theorem axial_law (h : SYM T) (M : Model T) (g : SL2) (u d : XuGap.WeylPair) :
+theorem axial_law (h : Core T) (M : Model T) (g : SL2) (u d : XuGap.WeylPair) :
     act h g (M.F.axialState (u, d)) = M.F.axialState (spinHom g u, g.1 *ᵥ d) := by
   rw [axial_state, axial_state]
   obtain ⟨a, b, c, e⟩ := inv_entries (cA g)
@@ -202,7 +202,7 @@ theorem axial_law (h : SYM T) (M : Model T) (g : SL2) (u d : XuGap.WeylPair) :
   · simp; module
   · simp
 
-def lor (h : SYM T) (M : Model T) : XuGap.PointLorentz M.C (kin M) where
+def lor (h : Core T) (M : Model T) : XuGap.PointLorentz M.C (kin M) where
   act := actHom h
   field g l a b := by
     revert l
@@ -214,9 +214,9 @@ def lor (h : SYM T) (M : Model T) : XuGap.PointLorentz M.C (kin M) where
   charge g u x := charge_law h M g u x
 
 theorem cA_neg : cA (-1) = -1 := Subtype.ext conj_neg_one.symm
-theorem act_neg (h : SYM T) (V z) : act h (-1) (lab T V z) = lab T (T.par V) z := by rw [act_lab, cA_neg]; rfl
+theorem act_neg (h : Core T) (V z) : act h (-1) (lab T V z) = lab T (T.par V) z := by rw [act_lab, cA_neg]; rfl
 
-def par (h : SYM T) (M : Model T) : XuGap.PointParity (lor h M) where
+def par (h : Core T) (M : Model T) : XuGap.PointParity (lor h M) where
   sign := act h (-1)
   test i p l := by
     revert l
@@ -238,7 +238,7 @@ def par (h : SYM T) (M : Model T) : XuGap.PointParity (lor h M) where
     change (actHom h g * actHom h (-1)) v = (actHom h (-1) * actHom h g) v
     rw [← map_mul, ← map_mul]; congr 2; ext i j; simp
 
-def frame (h : SYM T) (M : Model T) : Frame M where
+def frame (h : Core T) (M : Model T) : Frame M where
   B := kin M
   matrix _ _ := rfl
   R := lor h M
@@ -250,7 +250,7 @@ def frame (h : SYM T) (M : Model T) : Frame M where
 
 /-! ### Weights -/
 open Sl2 in
-theorem weights (h : SYM T) (M : Model T) : (frame h M).R.Weights := by
+theorem weights (h : Core T) (M : Model T) : (frame h M).R.Weights := by
   refine lab_ind fun V z => ?_
   let σ : SL2 →* Module.End ℂ T.L := T.rot.comp ((MonoidHom.id SL2).prod (MonoidHom.id SL2))
   have P : Poly σ := fun v ℓ => by

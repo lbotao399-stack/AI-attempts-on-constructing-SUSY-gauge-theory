@@ -76,12 +76,12 @@ theorem euc_move {A B : SL2} {x x' : E4} (h : euc x' = A.1 * euc x * B.1ᵀ) :
 
 variable {T : Theory}
 
-theorem adj_real (h : SYM T) (V) {x : E4} {f : ℕ → Test} (hf : ShrinksTo x f) (j) (v w : T.U.smooth) :
+theorem adj_real (h : Core T) (V) {x : E4} {f : ℕ → Test} (hf : ShrinksTo x f) (j) (v w : T.U.smooth) :
     ⟪(w : T.H), (T.field V (f j) v : T.H)⟫_ℂ = ⟪(T.field (T.star V) (f j) w : T.H), (v : T.H)⟫_ℂ :=
   h.field_star V (f j) (f j) (fun y => by
     apply Complex.ext <;> simp [((hf j).1 y).2]) v w
 
-theorem adj_real' (h : SYM T) (V) {x : E4} {f : ℕ → Test} (hf : ShrinksTo x f) (j) (v w : T.U.smooth) :
+theorem adj_real' (h : Core T) (V) {x : E4} {f : ℕ → Test} (hf : ShrinksTo x f) (j) (v w : T.U.smooth) :
     ⟪(T.field V (f j) v : T.H), (w : T.H)⟫_ℂ = ⟪(v : T.H), (T.field (T.star V) (f j) w : T.H)⟫_ℂ := by
   rw [← inner_conj_symm, adj_real h V hf, inner_conj_symm]
 
@@ -95,7 +95,7 @@ theorem cl_star (ℓ : T.L →ₗ[ℂ] ℂ) (V) :
     ℓ (T.star V) = conj (cl ℓ V) := by simp [cl]
 
 /-- The adjoint expansion. -/
-def starExp (h : SYM T) (AA : Stmt.AdjointAlgebra) {n m : ℕ} (S : T.ShortDistance m n) :
+def starExp (h : Core T) (AA : Stmt.AdjointAlgebra) {n m : ℕ} (S : T.ShortDistance m n) :
     T.ShortDistance n m where
   order := S.order
   weight := S.weight
@@ -172,7 +172,7 @@ def Ring2 (S : T.ShortDistance 6 6) (ξ : ℂ) (Y E : ℝ → T.L) (δ : ℝ) (K
     ∀ ℓ : T.L →ₗ[ℂ] ℂ, ∃ C, ∀ s, 0 < s → s ≤ 1 →
       ‖ℓ (E s)‖ ≤ C * s ^ δ ∧ ‖ℓ (Y s)‖ ≤ C / s ^ K
 
-theorem star_nonscalar (AA : Stmt.AdjointAlgebra) (h : SYM T) {V : T.L} (hV : V ∈ T.nonscalar) :
+theorem star_nonscalar (AA : Stmt.AdjointAlgebra) (h : Core T) {V : T.L} (hV : V ∈ T.nonscalar) :
     T.star V ∈ T.nonscalar := by
   obtain ⟨-, -, -, -, sr⟩ := AA T h
   refine Submodule.span_induction (p := fun V _ => T.star V ∈ T.nonscalar) ?_ ?_ ?_ ?_ hV
@@ -188,7 +188,7 @@ theorem rot_nonscalar (g : SL2 × SL2) {V : T.L} (hV : V ∈ T.nonscalar) : T.ro
   simpa using Submodule.add_mem _ this hV
 
 /-- `x ↦ -x` is the rotation `(-1, 1)`. -/
-theorem swap_points (S : T.ShortDistance 6 6) (h : SYM T) (x : E4) :
+theorem swap_points (S : T.ShortDistance 6 6) (h : Core T) (x : E4) :
     S.c (-x) x T.φ T.φ = S.c x (-x) T.φ T.φ ∧
       S.D (-x) x T.φ T.φ = T.rot (-1, 1) (S.D x (-x) T.φ T.φ) := by
   have en (x : E4) : euc (-x) = (-1 : SL2).1 * euc x * (1 : SL2).1ᵀ := by
@@ -197,7 +197,7 @@ theorem swap_points (S : T.ShortDistance 6 6) (h : SYM T) (x : E4) :
     x (-x) (-x) x (en x) (by simpa using en (-x)) T.φ h.φ_dim.1 T.φ h.φ_dim.1
   rwa [(h.φ_scalar _).1] at k
 
-theorem star_ring (h : SYM T) (AA : Stmt.AdjointAlgebra) (S : T.ShortDistance 6 6) {ξ Y E δ K}
+theorem star_ring (h : Core T) (AA : Stmt.AdjointAlgebra) (S : T.ShortDistance 6 6) {ξ Y E δ K}
     (H : Ring1 S ξ Y E δ K) : ∃ c : ℂ, c ≠ 0 ∧ T.star T.φ = c • T.φb ∧
       Ring2 (starExp h AA S) (c⁻¹ ^ 2 * conj ξ) (fun s => c⁻¹ ^ 2 • T.star (T.par (Y s)))
         (fun s => c⁻¹ ^ 2 • T.star (E s)) δ K := by

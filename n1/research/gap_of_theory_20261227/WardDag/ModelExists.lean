@@ -11,6 +11,6 @@ open Ward
 /-- **T3.** `T` is an upstream sector with its current multiplet.
 Depends: its pieces `LorentzModel` (T3b), `FieldsModel` (T3c), `SectorModel` (T3d), `MultipletModel` (T3e). Rows 1, 2, 3.
 The algebra and the charges are compiled on 4.32 (`same_support/Adapter.lean`). -/
-def Ward.ModelExists : Prop := ∀ T : Theory, SYM T → ∀ b : Base T, ∃ M : Model T, M.toBase = b
+def Ward.ModelExists : Prop := ∀ T : Theory, Core T → ∀ b : Base T, ∃ M : Model T, M.toBase = b
 
 end GoT

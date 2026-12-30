@@ -31,7 +31,7 @@ theorem boost_vec (t : ℝ) (w : Fin 4 → ℂ) : eucC (K (t * I) *ᵥ w) = (bb 
   · linear_combination (I * w 1 - w 2) * r
   · linear_combination (-(w 0 + I * w 3)) * q + (w 0 + I * w 3) * Complex.cosh_sub_sinh t + Complex.sinh t * w 0 * I_sq
 
-theorem frame {T : Theory} (AF : Ward.AngularFrame) (hT : SYM T) {n m : ℕ} (S : T.ShortDistance n m) (hn : 8 ≤ n)
+theorem frame {T : Theory} (AF : Ward.AngularFrame) (hT : Core T) {n m : ℕ} (S : T.ShortDistance n m) (hn : 8 ≤ n)
     (hm : 8 ≤ m) (b) (hb : T.IsPrimitive b) : ∃ (N : ℕ) (a : Fin N → ℝ → ℂ), ∀ᶠ D in atTop, ∃ Φ : Fin N → E D →ₗ[ℂ] T.L,
     (∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ w η : E4, ‖w‖ = 1 →
       T.bi (fun μ => Theory.zD S b μ s w η) 1 1 = ∑ k, a k s • Φ k (e2 D w η)) ∧

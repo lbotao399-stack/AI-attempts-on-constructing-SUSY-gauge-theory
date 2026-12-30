@@ -8,7 +8,7 @@ open Ward
 
 /-- **T3e.** The current multiplet on labels. Depends: `LabelAlgebra`, `AxialReal`, `StaticField`, `VacuumValue`,
 `OppositeCurl`, N2. SYM: the multiplet clauses. Row 3. -/
-def Ward.MultipletModel : Prop := ∀ T : Theory, SYM T → ∀ (b : Base T)
+def Ward.MultipletModel : Prop := ∀ T : Theory, Core T → ∀ (b : Base T)
   (Φ : XuGap.ContinuumFields b.J.resolution (Bool × Lab T)), FieldPins b Φ →
   ∃ F : XuGap.PointMultiplet Φ.susy (Lab T) RealTest,
     (∀ f p V z (v : b.J.resolution.smooth) (u : T.U.smooth), (v : T.H) = u →

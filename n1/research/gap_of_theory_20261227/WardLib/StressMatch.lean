@@ -36,7 +36,7 @@ theorem C3_anti (T : Theory) (μ ν) : T.C3 μ ν = -T.C3 ν μ := by
   fin_cases μ <;> fin_cases ν <;> simp [tab] <;> module
 
 /-- The symmetric sum in the pair of slots, with `C3` gone. -/
-theorem pv_sym (h : SYM T) (x y : Slot) : pv T x y + pv T y x =
+theorem pv_sym (h : Core T) (x y : Slot) : pv T x y + pv T y x =
     (sg y.1 * sg y.2 * sg x.1 * sg x.2) • ((4 : ℂ) • ∑ μ, ∑ ν, (tm μ (1 - x.2) (1 - x.1) * tm ν (1 - y.2) (1 - y.1)) • T.Θ μ ν +
       (4 / 3 * (eps (1 - y.2) (1 - x.2) * epsd (1 - y.1) (1 - x.1) + eps (1 - x.2) (1 - y.2) * epsd (1 - x.1) (1 - y.1))) •
         ∑ μ, T.Θ μ μ) := by
@@ -60,7 +60,7 @@ theorem pv_sym (h : SYM T) (x y : Slot) : pv T x y + pv T y x =
 
 set_option maxHeartbeats 2000000 in
 /-- Upstream's upper stress tensor without its normalization. -/
-theorem fz1_eq (h : SYM T) (j : Fin 4) :
+theorem fz1_eq (h : Core T) (j : Fin 4) :
     ((hookSign j * hookSign 0 : ℝ) : ℂ) • readTwo (fz1 (pv T)) j 0 = (-4 : ℂ) • real T j 0 := by
   have t10 := h.Θ_symm 1 0; have t20 := h.Θ_symm 2 0; have t30 := h.Θ_symm 3 0
   have t21 := h.Θ_symm 2 1; have t31 := h.Θ_symm 3 1; have t32 := h.Θ_symm 3 2
@@ -75,7 +75,7 @@ theorem fz1_eq (h : SYM T) (j : Fin 4) :
 
 /-- **Q-d.** Upstream's upper stress tensor is `2c/κ` times the real-time stress tensor of `SYM`,
 with no improvement term left. With `κ = 2c` it is equal to it. Only the column `k = 0`, which the charge needs. -/
-theorem stress_match (LA : Stmt.LabelAlgebra) (h : SYM T) (p n : ℂ)
+theorem stress_match (LA : Stmt.LabelAlgebra) (h : Core T) (p n : ℂ)
     (hn : p * p * (n * n) * T.a = 2 * I) (c κ : ℝ) (hκ : κ ≠ 0) (j : Fin 4) :
     ((hookSign j * hookSign 0 : ℝ) : ℂ) •
       readTwo (fzStress (Q T p n) (bar T p n) (deriv T p n) (J T c) κ) j 0 =

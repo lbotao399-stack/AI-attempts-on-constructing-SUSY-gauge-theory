@@ -12,7 +12,7 @@ open Theory Spread
 variable {T : Theory}
 
 /-- The same expansion for labels of lower dimension. -/
-def res (h : SYM T) {N M : ℕ} (S : T.ShortDistance N M) {n m : ℕ} (hn : n ≤ N) (hm : m ≤ M) :
+def res (h : Core T) {N M : ℕ} (S : T.ShortDistance N M) {n m : ℕ} (hn : n ≤ N) (hm : m ≤ M) :
     T.ShortDistance n m where
   order := S.order
   weight := S.weight
@@ -59,7 +59,7 @@ def two (T : Theory) (V W : T.L) (f g : Test) : ℂ :=
   ⟪(T.Ω : T.H), (T.field V f (T.field W g T.Ω) : T.H)⟫_ℂ
 
 section Vac
-variable (h : SYM T) {vev : T.L →ₗ[ℂ] ℂ}
+variable (h : Core T) {vev : T.L →ₗ[ℂ] ℂ}
     (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
 include h hv
 
@@ -133,7 +133,7 @@ theorem two_rule (Q : Module.End ℂ T.U.smooth) (d p : Module.End ℂ T.L) (q0 
   ring
 
 
-theorem gen_vac (h : SYM T) (e : E4) : T.U.gen e T.Ω = 0 ∧
+theorem gen_vac (h : Core T) (e : E4) : T.U.gen e T.Ω = 0 ∧
     ∀ v : T.U.smooth, ⟪(T.Ω : T.H), (T.U.gen e v : T.H)⟫_ℂ = 0 := by
   constructor
   · refine Subtype.ext ?_
@@ -168,7 +168,7 @@ theorem rot_inv (g : SL2 × SL2) (X : T.L) : T.rot g (T.rot g⁻¹ X) = X := by
 theorem inv_rot (g : SL2 × SL2) (X : T.L) : T.rot g⁻¹ (T.rot g X) = X := by
   rw [← Module.End.mul_apply, ← map_mul]; simp
 
-theorem at_cov (h : SYM T) {n m : ℕ} (S : T.ShortDistance n m) {w : E4} {g : SL2 × SL2} (h1 : g.1.1 ∈ unitary M2)
+theorem at_cov (h : Core T) {n m : ℕ} (S : T.ShortDistance n m) {w : E4} {g : SL2 × SL2} (h1 : g.1.1 ∈ unitary M2)
     (h2 : g.2.1 ∈ unitary M2) (hg : ∀ c : ℝ, euc (c • w) = g.1.1 * euc (c • e₁) * g.2.1ᵀ) {V W : T.L}
     (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) (s : ℝ) :
     S.cAt V W s w = S.cAt (T.rot g⁻¹ V) (T.rot g⁻¹ W) s e₁ ∧

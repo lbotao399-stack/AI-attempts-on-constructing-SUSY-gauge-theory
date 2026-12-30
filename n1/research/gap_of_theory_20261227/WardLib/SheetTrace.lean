@@ -10,7 +10,7 @@ namespace GoT.WardLib.SheetTrace
 open GoT Ward GoT.WardLib.ShortPair
 
 /-- The number coefficient of an odd and an even field is zero, by the rotation `(-1, -1)`. -/
-theorem number_zero {T : Theory} (hT : SYM T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ T.dim n)
+theorem number_zero {T : Theory} (hT : Core T) {n m : ℕ} (S : T.ShortDistance n m) {V W : T.L} (hV : V ∈ T.dim n)
     (hW : W ∈ T.dim m) (o : T.par V = -V ∧ T.par W = W ∨ T.par V = V ∧ T.par W = -W) (s : ℝ) (x : E4) :
     S.cAt V W s x = 0 := by
   have one : (-1 : SL2).1 = -1 := by simp
@@ -22,7 +22,7 @@ theorem number_zero {T : Theory} (hT : SYM T) {n m : ℕ} (S : T.ShortDistance n
   rcases o with ⟨p, q⟩ | ⟨p, q⟩ <;> rw [p, q] at a <;>
     simp only [map_neg, LinearMap.neg_apply] at a <;> linear_combination (-1 / 2 : ℂ) * a
 
-theorem trace {T : Theory} (hT : SYM T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {M : Model T}
+theorem trace {T : Theory} (hT : Core T) (SO : Ward.ShortOperator) (PD : Ward.PairDictionary) {M : Model T}
     {n m : ℕ} (hn : 10 ≤ n) (hm : 10 ≤ m) (S : T.ShortDistance n m) (x₀ : XuGap.UnitSphere₃) (h0 : x₀.val 0 = 0)
     (u : XuGap.WeylPair) (V : T.L) (hV : V ∈ T.dim 7) (odd : T.par V = -V) (hr : M.F.rayCurrent u = lab T V 0)
     (K : ℝ → Lab T) (hK : ∀ᶠ t in atTop, K t =

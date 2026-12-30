@@ -11,7 +11,7 @@ open Ward
 smeared products, its point field is our block, and its restored operators are ours between energy powers.
 Depends: `PointBlocks`, `EnergyDense` (proved), upstream `FieldApprox.pair_limit`, `ContinuumSector.pointApprox`,
 `MultipletChart.label_growth`, `local_kernel`. Used by T9, T10. -/
-def Ward.PairDictionary : Prop := ∀ T : Theory, SYM T → ∀ M : Model T,
+def Ward.PairDictionary : Prop := ∀ T : Theory, Core T → ∀ M : Model T,
   (∀ x y : XuGap.Spatial, x ≠ y → ∀ r : ℝ, 0 < r → ∃ f g : ℕ → Test,
     ShrinksTo (r • XuGap.spaceVector x) f ∧ ShrinksTo (r • XuGap.spaceVector y) g ∧
     ∀ (V W : T.L) (E : ℝ), 0 ≤ E → ∀ v w : T.U.smooth, (v : T.H) ∈ T.U.low E → (w : T.H) ∈ T.U.low E →

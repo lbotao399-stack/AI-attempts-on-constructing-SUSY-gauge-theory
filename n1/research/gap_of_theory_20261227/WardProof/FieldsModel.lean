@@ -30,9 +30,9 @@ include b in
 theorem dense' : Dense (T.U.smooth : Set T.H) := by
   have := b.J.resolution.dense
   rwa [b.smooth] at this
-def alg (h : SYM T) : XuGap.Superalgebra b.J.resolution.smooth := castAlg b.smooth (algebra h (dense' b))
-theorem alg_Q (h : SYM T) (i) : (alg b h).Q i = tr b (chQ T i) := tr_eq b fun v u e => (cast_apply b.smooth (algebra h (dense' b)) v u e).1 i
-theorem alg_bar (h : SYM T) (i) : (alg b h).bar i = tr b (chB T i) := tr_eq b fun v u e => (cast_apply b.smooth (algebra h (dense' b)) v u e).2.1 i
+def alg (h : Core T) : XuGap.Superalgebra b.J.resolution.smooth := castAlg b.smooth (algebra h (dense' b))
+theorem alg_Q (h : Core T) (i) : (alg b h).Q i = tr b (chQ T i) := tr_eq b fun v u e => (cast_apply b.smooth (algebra h (dense' b)) v u e).1 i
+theorem alg_bar (h : Core T) (i) : (alg b h).bar i = tr b (chB T i) := tr_eq b fun v u e => (cast_apply b.smooth (algebra h (dense' b)) v u e).2.1 i
 
 def sg (T : Theory) : T.H →L[ℂ] T.H := (T.U.lor (-1)).toContinuousLinearEquiv.toContinuousLinearMap
 theorem sg_apply (v : T.H) : sg T v = T.U.lor (-1) v := rfl
@@ -52,7 +52,7 @@ def grd : XuGap.Grading b.J.resolution.smooth where
     rw [← b.smooth] at this; exact this
 theorem core_eq : (grd b).core = tr b (lo T (-1)) := tr_eq b fun v u e => congrArg (sg T) e
 
-theorem odd_ch (h : SYM T) (α) :
+theorem odd_ch (h : Core T) (α) :
     T.Q α * lo T (-1) = -(lo T (-1) * T.Q α) ∧ T.Qb α * lo T (-1) = -(lo T (-1) * T.Qb α) := by
   have a := lo_Q h (-1) α
   have c := lo_Qb h (-1) α
@@ -80,13 +80,13 @@ def st0 (T : Theory) : (T.L × ℂ) →ₛₗ[starRingEnd ℂ] (T.L × ℂ) wher
 
 theorem cj_int (f : Test) : ∫ x, cj f x = conj (∫ x, f x) := integral_conj (f := fun x => f x)
 
-theorem adj_ext (h : SYM T) (V z) (f : Test) : IsAdj (ext T (V, z) f) (ext T (T.star V, conj z) (cj f)) := by
+theorem adj_ext (h : Core T) (V z) (f : Test) : IsAdj (ext T (V, z) f) (ext T (T.star V, conj z) (cj f)) := by
   intro v w
   rw [ext_apply, ext_apply, Submodule.coe_add, Submodule.coe_add, inner_add_right, inner_add_left,
     adj_field h V f v w, Submodule.coe_smul, Submodule.coe_smul, inner_smul_left, inner_smul_right, cj_int, map_mul,
     conj_conj, conj_conj]
 
-theorem st_ker (h : SYM T) : LinearMap.ker (ext T) ≤ (LinearMap.ker (ext T)).comap (st0 T) := by
+theorem st_ker (h : Core T) : LinearMap.ker (ext T) ≤ (LinearMap.ker (ext T)).comap (st0 T) := by
   rintro ⟨V, z⟩ e
   rw [Submodule.mem_comap, LinearMap.mem_ker]
   refine LinearMap.ext fun f => ?_
@@ -95,17 +95,17 @@ theorem st_ker (h : SYM T) : LinearMap.ker (ext T) ≤ (LinearMap.ker (ext T)).c
   refine a.unique fun v w => ?_
   simp
 
-def st (h : SYM T) : Lab T →ₛₗ[starRingEnd ℂ] Lab T := Submodule.mapQ _ _ (st0 T) (st_ker h)
-theorem st_lab (h : SYM T) (V z) : st h (lab T V z) = lab T (T.star V) (conj z) := rfl
+def st (h : Core T) : Lab T →ₛₗ[starRingEnd ℂ] Lab T := Submodule.mapQ _ _ (st0 T) (st_ker h)
+theorem st_lab (h : Core T) (V z) : st h (lab T V z) = lab T (T.star V) (conj z) := rfl
 
-theorem star_part (AA : Stmt.AdjointAlgebra) (h : SYM T) (p V) : part T p (T.star V) = T.star (part T p V) := by
+theorem star_part (AA : Stmt.AdjointAlgebra) (h : Core T) (p V) : part T p (T.star V) = T.star (part T p V) := by
   have e : T.star (T.par V) = T.par (T.star V) :=
     (AA T h).2.2.2.2 (-1) (-1) (-1) (-1) V conj_neg_one conj_neg_one
   have t : conj (2 : ℂ) = 2 := Complex.conj_ofNat 2
   simp only [part, LinearMap.map_smulₛₗ, map_add, e]
   cases p <;> simp [t]
 
-theorem sm_adj (AA : Stmt.AdjointAlgebra) (h : SYM T) (f : Test) (p l) (x y : b.J.resolution.smooth) :
+theorem sm_adj (AA : Stmt.AdjointAlgebra) (h : Core T) (f : Test) (p l) (x y : b.J.resolution.smooth) :
     ⟪(sm b h f p l x : T.H), (y : T.H)⟫_ℂ = ⟪(x : T.H), (sm b h (cj f) p (st h l) y : T.H)⟫_ℂ := by
   revert l
   refine lab_ind fun V z => ?_
@@ -120,18 +120,18 @@ theorem sm_adj (AA : Stmt.AdjointAlgebra) (h : SYM T) (f : Test) (p l) (x y : b.
 def rep (l : Lab T) : T.L × ℂ := (Submodule.Quotient.mk_surjective _ l).choose
 theorem rep_lab (l : Lab T) : lab T (rep l).1 (rep l).2 = l := (Submodule.Quotient.mk_surjective _ l).choose_spec
 
-def frm (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : SYM T) (i : Bool × Lab T) :
+def frm (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : Core T) (i : Bool × Lab T) :
     XuGap.PointForm b.J.resolution.pieces :=
   form b (pt_exists PF h (part T i.1 (rep i.2).1)).some (if i.1 then 0 else (rep i.2).2) PB h
 
-theorem frm_sample (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : SYM T) (i : Bool × Lab T) (f : Test)
+theorem frm_sample (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : Core T) (i : Bool × Lab T) (f : Test)
     (hf : HasCompactSupport ⇑f) (u v : b.J.resolution.smooth) :
     ⟪(u : T.H), (sm b h f i.1 i.2 v : T.H)⟫_ℂ = ∫ x, f x * (frm b PF PB h i).read x u v := by
   refine Eq.trans ?_ (rd_sample b _ _ f hf u v).symm
   conv_lhs => rw [← rep_lab i.2, sm_lab]
   rw [tr_apply b _ v (up b v) (up_val b v).symm]
 
-theorem frm_adj (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : SYM T)
+theorem frm_adj (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : Core T)
     (i : Bool × Lab T) (x : E4) (u v : b.J.resolution.smooth) :
     (frm b PF PB h (i.1, st h i.2)).read x u v = star ((frm b PF PB h i).read x v u) := by
   refine congrFun (read_unique ((frm b PF PB h _).continuous u v)
@@ -146,7 +146,7 @@ theorem frm_adj (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.Adjoin
   simp [cj_apply]
 
 /-! ## Parity and locality of smears -/
-theorem sm_grade (h : SYM T) (f : Test) (p l) (v : b.J.resolution.smooth) :
+theorem sm_grade (h : Core T) (f : Test) (p l) (v : b.J.resolution.smooth) :
     (sm b h f p l ((grd b).core v) : T.H) = (grd b).output p (sm b h f p l v) := by
   revert l
   refine lab_ind fun V z => ?_
@@ -181,7 +181,7 @@ theorem spacelike_symm {f g : Test} (a : Spacelike f g) : Spacelike g f := by
 theorem ext_eq (V z) (f : Test) : ext T (V, z) f = T.field V f + (z * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) :=
   LinearMap.ext fun u => by rw [ext_apply]; rfl
 
-theorem sm_local (h : SYM T) (f g : Test) (p q l m) (a : Spacelike f g) :
+theorem sm_local (h : Core T) (f g : Test) (p q l m) (a : Spacelike f g) :
     sm b h f p l * sm b h g q m =
       if p && q then -(sm b h g q m * sm b h f p l) else sm b h g q m * sm b h f p l := by
   revert m; refine lab_ind fun W w => ?_
@@ -202,7 +202,7 @@ theorem sm_local (h : SYM T) (f g : Test) (p q l m) (a : Spacelike f g) :
     rw [e]; exact (tr b).toLinearMap.map_neg _
 
 /-! ## Assembly -/
-def fields (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : SYM T) :
+def fields (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : Core T) :
     XuGap.ContinuumFields b.J.resolution (Bool × Lab T) where
   susy := alg b h
   grade := grd b
@@ -228,7 +228,7 @@ def fields (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlge
   odd_even i f := sm_grade b h f i.1 i.2
   localPair i j f g _ _ a := sm_local b h f g i.1 j.1 i.2 j.2 (spacelike a)
 
-theorem translate (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : SYM T) (i) (x y : E4)
+theorem translate (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : Core T) (i) (x y : E4)
     (u v : b.J.resolution.smooth) :
     (frm b PF PB h i).read (x + y) (b.J.translate y u) (b.J.translate y v) = (frm b PF PB h i).read x u v := by
   have k (w : b.J.resolution.smooth) : mv (-(x + y)) (up b (b.J.translate y w)) = mv (-x) (up b w) := by
@@ -242,7 +242,7 @@ theorem translate (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (h : SYM T) (i)
   change rd b _ _ _ _ _ = rd b _ _ _ _ _
   rw [rd_apply, rd_apply, k, k, n]
 
-theorem pins (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : SYM T) :
+theorem pins (PF : Stmt.PointField) (PB : Stmt.PointBlocks) (AA : Stmt.AdjointAlgebra) (h : Core T) :
     FieldPins b (fields b PF PB AA h) where
   vacuum := rfl
   grade _ := rfl

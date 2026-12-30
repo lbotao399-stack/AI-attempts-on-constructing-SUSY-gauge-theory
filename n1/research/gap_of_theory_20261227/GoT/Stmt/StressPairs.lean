@@ -10,7 +10,7 @@ namespace GoT
 /-- Two charges on the axial current, symmetrized in one kind of index, give the stress tensor and
 derivatives of the current. A trace term drops out. This is the form of upstream's `StressPair`.
 [OA Algebra (17); MG Sector (3)] -/
-def Stmt.StressPairs : Prop := ∀ T : Theory, SYM T → ∀ α α' β β',
+def Stmt.StressPairs : Prop := ∀ T : Theory, Core T → ∀ α α' β β',
   (T.δ α (T.δb α' (T.bi T.R β β')) + T.δ α (T.δb β' (T.bi T.R β α')) =
     -(T.a : ℂ) • (T.biΘ β β' α α' + T.biΘ β α' α β') +
     (3 * T.a / 4 : ℂ) • (T.dd α α' (T.bi T.R β β') + T.dd α β' (T.bi T.R β α')) -

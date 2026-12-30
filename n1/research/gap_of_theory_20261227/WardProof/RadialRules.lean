@@ -12,7 +12,7 @@ variable {T : Theory}
 theorem P_on (P : T.Probe) {z z' : ℂ} {Z Z' : T.L} (a : z = z') (b : Z = Z') : P.on z Z = P.on z' Z' := by rw [a, b]
 
 /-- The product rule in all directions, for a family `d` of graded derivations that rotates into itself. -/
-theorem product (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : SYM T) {vev : T.L →ₗ[ℂ] ℂ}
+theorem product (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : Core T) {vev : T.L →ₗ[ℂ] ℂ}
     (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
     (hr : ∀ g V, vev (T.rot g V) = vev V) {ι : Type*} [Fintype ι] {N M n m : ℕ} (S : T.ShortDistance N M)
     (hn : n + 2 ≤ N) (hm : m + 2 ≤ M) (d : ι → Module.End ℂ T.L) (p : Module.End ℂ T.L)
@@ -81,7 +81,7 @@ theorem product (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : SYM 
     simp only [Zv, Theory.ShortDistance.dAt, map_sum, map_smul, LinearMap.sum_apply, LinearMap.smul_apply,
       smul_sub, Finset.sum_sub_distrib, D']
 
-theorem compare (EC : Stmt.ExpansionCompatible) (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : SYM T)
+theorem compare (EC : Stmt.ExpansionCompatible) (SF : Stmt.StaticField) (RC : Stmt.RotationCovariance) (h : Core T)
     {vev : T.L →ₗ[ℂ] ℂ}
     (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
     (hr : ∀ g V, vev (T.rot g V) = vev V) {N M n m : ℕ} (S : T.ShortDistance N M)

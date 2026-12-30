@@ -21,19 +21,19 @@ open Move
 
 variable {T : Theory}
 
-theorem charge_move (h : SYM T) (α x) (v : T.U.smooth) :
+theorem charge_move (h : Core T) (α x) (v : T.U.smooth) :
     T.Q α (T.U.move x v) = T.U.move x (T.Q α v) :=
   comm_smooth h _ _ (star_charge h α) x
     (comm_local h _ _ (h.charge_vacuum α).1 (fun V g => (h.variation α V g).1) x) v
 
-theorem chargeb_move (h : SYM T) (α x) (v : T.U.smooth) :
+theorem chargeb_move (h : Core T) (α x) (v : T.U.smooth) :
     T.Qb α (T.U.move x v) = T.U.move x (T.Qb α v) :=
   comm_smooth h _ _ (h.charge_star α) x
     (comm_local h _ _ (h.charge_vacuum α).2 (fun V g => (h.variation α V g).2) x) v
 
 set_option synthInstance.maxHeartbeats 200000 in
 /-- `‖Q_α v‖² + ‖Q̄_α v‖² = a ⟨v, (H ± P₃) v⟩`. -/
-theorem charge_sq (h : SYM T) (α) (v : T.U.smooth) :
+theorem charge_sq (h : Core T) (α) (v : T.U.smooth) :
     ‖(T.Q α v : T.H)‖ ^ 2 + ‖(T.Qb α v : T.H)‖ ^ 2 =
       T.a * ((⟪(v : T.H), (T.U.P 0 v : T.H)⟫_ℂ).re +
         (if α = 0 then 1 else -1) * (⟪(v : T.H), (T.U.P 3 v : T.H)⟫_ℂ).re) := by
@@ -51,7 +51,7 @@ theorem charge_sq (h : SYM T) (α) (v : T.U.smooth) :
   simp only [add_re, re_ofReal_mul, coe_algebraMap, n] at e
   linarith
 
-theorem bound (LE : Stmt.LowEnergy) (h : SYM T) (α) {E : ℝ} (hE : 0 ≤ E) (v : T.U.smooth)
+theorem bound (LE : Stmt.LowEnergy) (h : Core T) (α) {E : ℝ} (hE : 0 ≤ E) (v : T.U.smooth)
     (hv : (v : T.H) ∈ T.U.low E) :
     ‖(T.Q α v : T.H)‖ ^ 2 + ‖(T.Qb α v : T.H)‖ ^ 2 ≤ 2 * T.a * E * ‖(v : T.H)‖ ^ 2 := by
   obtain ⟨-, -, -, bd⟩ := LE T.H T.U h.spectrum E hE

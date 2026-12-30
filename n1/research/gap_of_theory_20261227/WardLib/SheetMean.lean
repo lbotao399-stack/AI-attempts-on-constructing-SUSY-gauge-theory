@@ -62,7 +62,7 @@ theorem p_unit (M : Model T) (i j) : M.F.rightHook.p i (XuGap.spinUnit j) = M.F.
 theorem ql_unit (M : Model T) (j) : M.F.leftHook.q (XuGap.spinUnit j) = M.F.Q j := by
   fin_cases j <;> simp [XuGap.HookFrame.q, XuGap.spinEval, XuGap.spinUnit, XuGap.PointMultiplet.leftHook]
 
-theorem deriv_lab (h : SYM T) (M : Model T) (i j) (V z) : M.F.deriv i j (lab T V z) = ∑ μ, (-I * ee i j μ) • lab T (T.der μ V) 0 := by
+theorem deriv_lab (h : Core T) (M : Model T) (i j) (V z) : M.F.deriv i j (lab T V z) = ∑ μ, (-I * ee i j μ) • lab T (T.der μ V) 0 := by
   have e : Ud T i j V = ∑ μ, (-I * ee i j μ) • T.der μ V := by
     simp only [Ud, ee, LinearMap.sum_apply, LinearMap.smul_apply, Fin.sum_univ_two, Finset.smul_sum, ← Finset.sum_add_distrib]
     exact Finset.sum_congr rfl fun μ _ => by simp only [smul_smul, ← add_smul, LinearMap.smul_apply]; congr 1; ring
@@ -78,10 +78,10 @@ theorem ai_eq (i j) : ai T i j = lab T (-(qq T * T.a / 2) • ∑ β', ∑ β, (
   simp only [ee, Theory.bi, Fin.sum_univ_two, Fin.sum_univ_four]
   module
 
-theorem ray (h : SYM T) (M : Model T) : M.F.rayCurrent (XuGap.spinUnit 0) = ai T 0 0 := (SheetRay.ray0' h M).trans (ai_eq 0 0).symm
+theorem ray (h : Core T) (M : Model T) : M.F.rayCurrent (XuGap.spinUnit 0) = ai T 0 0 := (SheetRay.ray0' h M).trans (ai_eq 0 0).symm
 
 /-! ### The limit at `e₀` -/
-theorem limit {hT : SYM T} (MW : Ward.MeanWardLimit) {M : Model T} {Fr : Frame M} {Hk : Hook M} (w : Words Fr Hk)
+theorem limit {hT : Core T} (MW : Ward.MeanWardLimit) {M : Model T} {Fr : Frame M} {Hk : Hook M} (w : Words Fr Hk)
     (i j : Fin 2) (ℓ : Lab T →ₗ[ℂ] ℂ) :
     Tendsto (fun t => ℓ (M.F.deriv i j (w.Φ.localSum () t) - M.F.bar 1 (w.X.mean.coeff t (ai T i j)))) atTop (𝓝 0) := by
   have k := tendsto_finset_sum Finset.univ fun μ (_ : μ ∈ Finset.univ) =>
@@ -124,7 +124,7 @@ theorem act_inv (g : SL2) (v) : Fr.R.act g⁻¹ (Fr.R.act g v) = v := by
 end turn
 
 /-- the averaged coefficients stay in a space of finite dimension -/
-theorem coeff_mem {hT : SYM T} {M : Model T} {Fr : Frame M} {Hk : Hook M} (w : Words Fr Hk) (ab : ∀ μ, T.abar μ ∈ T.dim 7) :
+theorem coeff_mem {hT : Core T} {M : Model T} {Fr : Frame M} {Hk : Hook M} (w : Words Fr Hk) (ab : ∀ μ, T.abar μ ∈ T.dim 7) :
     ∃ W : Submodule ℂ (Lab T), FiniteDimensional ℂ W ∧ ∀ᶠ t in atTop, ∀ i j, w.X.mean.coeff t (ai T i j) ∈ W := by
   haveI := hT.dim_finite w.S.order
   refine ⟨(T.dim w.S.order).map (inl T), inferInstance, ?_⟩
@@ -149,11 +149,11 @@ theorem coeff_mem {hT : SYM T} {M : Model T} {Fr : Frame M} {Hk : Hook M} (w : W
   · exact mem _ (Real.exp_pos _) ht _ (hT.dim_mono (by omega) (ab μ)) _ (hT.dim_mono (by omega) hT.φ_dim.2)
   · exact mem _ (Real.exp_pos _) ht _ (hT.dim_mono (by omega) hT.φ_dim.2) _ (hT.dim_mono (by omega) (ab μ))
 
-theorem abar_dim (hT : SYM T) (μ) : T.abar μ ∈ T.dim 7 :=
+theorem abar_dim (hT : Core T) (μ) : T.abar μ ∈ T.dim 7 :=
   Submodule.smul_mem _ _ (hT.δ_dim 1 6 _ (hT.R_dim μ)).1
 
 set_option maxHeartbeats 1600000 in
-theorem mean {T : Theory} (hT : SYM T) (RC : Stmt.RotationCovariance) (MW : Ward.MeanWardLimit) (Di : Ward.Dictionary)
+theorem mean {T : Theory} (hT : Core T) (RC : Stmt.RotationCovariance) (MW : Ward.MeanWardLimit) (Di : Ward.Dictionary)
     {M : Model T} (Fr : Frame M) (Hk : Hook M) (w : Words Fr Hk) (u : XuGap.WeylPair) (hu : XuGap.spinRay u 0 = 1) :
     ∃ a : XuGap.MeanWard M.F u w.Φ, w.X.mean.reads a := by
   let r := Fr.B.rest hu

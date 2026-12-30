@@ -9,7 +9,7 @@ namespace GoT
 
 /-- The supersymmetry algebra on labels: parity, derivatives, and
 `{Q_α, Q̄_β̇} = a ∂_{αβ̇}`. [used throughout MG Descent §1] -/
-def Stmt.LabelAlgebra : Prop := ∀ T : Theory, SYM T →
+def Stmt.LabelAlgebra : Prop := ∀ T : Theory, Core T →
   (∀ V, T.par (T.par V) = V) ∧
   (∀ α V, T.par (T.δ α V) = -T.δ α (T.par V) ∧ T.par (T.δb α V) = -T.δb α (T.par V)) ∧
   (∀ μ V, T.par (T.der μ V) = T.der μ (T.par V)) ∧

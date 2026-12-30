@@ -271,7 +271,7 @@ theorem m_right (f) (g : SL2 × SL2) (h : g.1.1 ∈ unitary M2) (h' : g.2.1 ∈ 
 
 variable {T : Theory}
 
-theorem coords (h : SYM T) (n : ℕ) : ∃ (d : ℕ) (b : Fin d → T.L) (c : Fin d → T.L →ₗ[ℂ] ℂ), (∀ i, b i ∈ T.dim n) ∧
+theorem coords (h : Core T) (n : ℕ) : ∃ (d : ℕ) (b : Fin d → T.L) (c : Fin d → T.L →ₗ[ℂ] ℂ), (∀ i, b i ∈ T.dim n) ∧
     ∀ V ∈ T.dim n, V = ∑ i, c i V • b i := by
   haveI := h.dim_finite n
   let b := Module.finBasis ℂ (T.dim n)
@@ -283,7 +283,7 @@ theorem coords (h : SYM T) (n : ℕ) : ∃ (d : ℕ) (b : Fin d → T.L) (c : Fi
   simp only [Submodule.coe_sum, Submodule.coe_smul] at k
   simp only [hc']; exact k.symm
 
-theorem average (h : SYM T) (F : T.L → SL2 × SL2 → T.L) (add : ∀ V W g, F (V + W) g = F V g + F W g)
+theorem average (h : Core T) (F : T.L → SL2 × SL2 → T.L) (add : ∀ V W g, F (V + W) g = F V g + F W g)
     (smul : ∀ (c : ℂ) V g, F (c • V) g = c • F V g) (mem : ∀ V, ∃ n, ∀ g, F V g ∈ T.dim n)
     (pol : ∀ V (ℓ : T.L →ₗ[ℂ] ℂ), Pol fun g => ℓ (F V g)) :
     ∃ p : Module.End ℂ T.L, (∀ V (ℓ : T.L →ₗ[ℂ] ℂ), ℓ (p V) = m fun g => ℓ (F V g)) ∧
@@ -305,7 +305,7 @@ theorem average (h : SYM T) (F : T.L → SL2 × SL2 → T.L) (add : ∀ V W g, F
     change p V ∈ T.dim n
     rw [uni e]; exact hW
 
-theorem rot_pol (h : SYM T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : Pol fun g => ℓ (T.rot g V) := by
+theorem rot_pol (h : Core T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : Pol fun g => ℓ (T.rot g V) := by
   obtain ⟨p, hp⟩ := h.rot_poly V ℓ
   exact ⟨p, fun g => hp g.1 g.2⟩
 

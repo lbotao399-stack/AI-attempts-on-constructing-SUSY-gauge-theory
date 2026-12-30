@@ -31,7 +31,7 @@ theorem word_e1 {s : ℝ} (s0 : 0 < s) (s1 : s ≤ S.r₀ (1 / 2)) {V : T.L} (hV
   have k := τ.eq s s0 s1 V hV w 0 hw
   rw [word, LinearMap.add_apply, e1, k.1, k.2]
 
-theorem word_mean (h : SYM T) (hn : 7 ≤ n) (hm : 7 ≤ m) {c M} (hM : S.IsMean c M) {s : ℝ} (s0 : 0 < s)
+theorem word_mean (h : Core T) (hn : 7 ≤ n) (hm : 7 ≤ m) {c M} (hM : S.IsMean c M) {s : ℝ} (s0 : 0 < s)
     (s1 : s ≤ S.r₀ (1 / 2)) {V : T.L} (hV : V ∈ T.dim 7) :
     word τ s V (SheetSpace.m D) = M s V T.φb + M s T.φb V := by
   have f1 : T.φb ∈ T.dim n := h.dim_mono (by omega) h.φ_dim.2
@@ -56,7 +56,7 @@ theorem word_mean (h : SYM T) (hn : 7 ≤ n) (hm : 7 ≤ m) {c M} (hM : S.IsMean
 def azL (T : Theory) (ν : Fin 4) : XuGap.WeylPair →ₗ[ℂ] T.L :=
   (3 / (2 * T.r * T.a) : ℂ) • ((LinearMap.proj 0).smulRight (T.δ 1 (T.R ν)) - (LinearMap.proj 1).smulRight (T.δ 0 (T.R ν)))
 theorem azL_apply (ν z) : azL T ν z = az T z ν := rfl
-theorem az_dim (h : SYM T) (z ν) : az T z ν ∈ T.dim 7 :=
+theorem az_dim (h : Core T) (z ν) : az T z ν ∈ T.dim 7 :=
   Submodule.smul_mem _ _ (sub_mem (Submodule.smul_mem _ _ (h.δ_dim 1 6 _ (h.R_dim ν)).1)
     (Submodule.smul_mem _ _ (h.δ_dim 0 6 _ (h.R_dim ν)).1))
 
@@ -74,7 +74,7 @@ variable {M : Model T} (Fr : Frame M) {u : XuGap.WeylPair} (hu : XuGap.spinRay u
   (hR : ∀ w, euc (R w) = (gg Fr hu).1.1 * euc w * (gg Fr hu).2.1ᵀ)
 
 include hR in
-theorem disp_turn (h : SYM T) (RC : Stmt.RotationCovariance) (hn : 7 ≤ n) (hm : 7 ≤ m) {s : ℝ} (s0 : 0 < s)
+theorem disp_turn (h : Core T) (RC : Stmt.RotationCovariance) (hn : 7 ≤ n) (hm : 7 ≤ m) {s : ℝ} (s0 : 0 < s)
     (s1 : s ≤ S.r₀ (1 / 2)) {w η : E4} (hw : ‖w‖ = 1) :
     T.rot (gg Fr hu) (disp τ s (e2 D w η) (conj u)) = Theory.vD S s (R w) (R η) := by
   have f1 : T.φb ∈ T.dim n := h.dim_mono (by omega) h.φ_dim.2
@@ -99,11 +99,11 @@ theorem disp_turn (h : SYM T) (RC : Stmt.RotationCovariance) (hn : 7 ≤ n) (hm 
   simp only [ShortDistance.dAt, map_sum, map_smul, LinearMap.sum_apply, LinearMap.smul_apply, ofReal_mul, MulAction.mul_smul,
     ← Finset.smul_sum, smul_sub, Finset.sum_sub_distrib]
 
-theorem fin_inl (h : SYM T) (N : ℕ) : FiniteDimensional ℂ ((T.dim N).map (inl T)) := by
+theorem fin_inl (h : Core T) (N : ℕ) : FiniteDimensional ℂ ((T.dim N).map (inl T)) := by
   have := h.dim_finite N
   infer_instance
 
-theorem col (h : SYM T) : ∃ K : XuGap.AngularColumn (probes (Lab T)) (EuclideanSpace ℂ (Fin (d₂ D))),
+theorem col (h : Core T) : ∃ K : XuGap.AngularColumn (probes (Lab T)) (EuclideanSpace ℂ (Fin (d₂ D))),
     ∀ x z t, K.N.localSum (x, z) t = (I * k' T) • inl T (disp τ (Real.exp (-t)) (jj D x) z) := by
   have := fin_inl h S.order
   obtain ⟨K, hK⟩ := SheetTests.column (fun t : ℝ =>
@@ -113,7 +113,7 @@ theorem col (h : SYM T) : ∃ K : XuGap.AngularColumn (probes (Lab T)) (Euclidea
       exact Submodule.smul_mem _ _ (Submodule.mem_map_of_mem (disp_mem τ _ _ _))
   exact ⟨K, fun x z t => hK x z t⟩
 
-theorem wordU (h : SYM T) (V : T.L) : ∃ U : XuGap.AngularWord (probes (Lab T)) (EuclideanSpace ℂ (Fin (d₁ D))),
+theorem wordU (h : Core T) (V : T.L) : ∃ U : XuGap.AngularWord (probes (Lab T)) (EuclideanSpace ℂ (Fin (d₁ D))),
     ∀ x t, U.localSum (iA D x) t = inl T (word τ (Real.exp (-t)) V x) := by
   have := fin_inl h S.order
   obtain ⟨U, hU⟩ := SheetTests.family (fun t : ℝ =>
@@ -124,7 +124,7 @@ theorem wordU (h : SYM T) (V : T.L) : ∃ U : XuGap.AngularWord (probes (Lab T))
   rw [LinearIsometryEquiv.symm_apply_apply]
 
 /-! ### the motion -/
-theorem qq_ne (h : SYM T) : ModelCharges.qq T ≠ 0 := fun e => by
+theorem qq_ne (h : Core T) : ModelCharges.qq T ≠ 0 := fun e => by
   have := k_mul h
   rw [e, zero_mul] at this
   exact neg_ne_zero.mpr I_ne_zero this.symm
@@ -137,7 +137,7 @@ def prim (k : Fin N) (x : E D) : Lab T :=
 
 include hR in
 /-- the descent relation on all of `B` -/
-theorem relation (AD : Ward.AngularDescent) (SD : Ward.StarDescent) (h : SYM T) (RC : Stmt.RotationCovariance)
+theorem relation (AD : Ward.AngularDescent) (SD : Ward.StarDescent) (h : Core T) (RC : Stmt.RotationCovariance)
     (Di : Ward.Dictionary) (hn : 10 ≤ n) (hm : 10 ≤ m) {b} (hb : T.IsPrimitive b) (a : Fin N → ℝ → ℂ)
     (hF : ∀ s, 0 < s → s ≤ S.r₀ (1 / 2) → ∀ w η : E4, ‖w‖ = 1 →
       T.bi (fun μ => Theory.zD S b μ s w η) 1 1 = ∑ k, a k s • Φ k (e2 D w η))

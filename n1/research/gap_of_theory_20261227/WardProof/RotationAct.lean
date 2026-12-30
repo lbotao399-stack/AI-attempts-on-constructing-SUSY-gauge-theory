@@ -19,7 +19,7 @@ def g0 (t : ℝ) : SL2 := ⟨!![(Real.exp (t / 2) : ℂ), 0; 0, (Real.exp (-t / 
 
 theorem g0_zero : g0 0 = 1 := by ext i j; fin_cases i <;> fin_cases j <;> simp [g0]
 
-theorem diff (h : SYM T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : DifferentiableAt ℝ (fun t => ℓ (T.rot (1, g0 t) V)) 0 := by
+theorem diff (h : Core T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : DifferentiableAt ℝ (fun t => ℓ (T.rot (1, g0 t) V)) 0 := by
   obtain ⟨p, hp⟩ := h.rot_poly V ℓ
   simp only [hp]
   clear hp
@@ -41,7 +41,7 @@ theorem diff (h : SYM T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : DifferentiableAt ℝ 
   | add p q hp hq => simp only [map_add]; exact hp.add hq
   | mul_X p i hp => simp only [map_mul, MvPolynomial.eval_X]; exact hp.mul (key i)
 
-theorem ex_der (h : SYM T) (V) : ∃ W, (∀ n, V ∈ T.dim n → W ∈ T.dim n) ∧
+theorem ex_der (h : Core T) (V) : ∃ W, (∀ n, V ∈ T.dim n → W ∈ T.dim n) ∧
     ∀ ℓ : T.L →ₗ[ℂ] ℂ, HasDerivAt (fun t => ℓ (T.rot (1, g0 t) V)) (ℓ W) 0 := by
   -- uniqueness makes one dimension enough
   have one (n) (hV : V ∈ T.dim n) : ∃ W ∈ T.dim n,
@@ -70,7 +70,7 @@ theorem ex_der (h : SYM T) (V) : ∃ W, (∀ n, V ∈ T.dim n → W ∈ T.dim n)
     rw [map_sub, (hW ℓ).unique (k ℓ), sub_self]
   exact this ▸ hW'
 
-theorem static_vev (h : SYM T) (SF : Stmt.StaticField) (vev : T.L →ₗ[ℂ] ℂ)
+theorem static_vev (h : Core T) (SF : Stmt.StaticField) (vev : T.L →ₗ[ℂ] ℂ)
     (e : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x) {V} (s : T.Static V)
     (f : Test) : T.field V f = (vev V * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) := by
   obtain ⟨c, hc⟩ := SF T h V s

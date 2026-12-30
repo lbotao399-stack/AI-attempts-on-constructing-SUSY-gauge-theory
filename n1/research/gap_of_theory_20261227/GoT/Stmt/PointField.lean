@@ -9,7 +9,7 @@ namespace GoT
 
 /-- A smeared field is the integral of a point field, a form bounded between energy powers.
 [OA Energy norm (6); MG Descent §3] -/
-def Stmt.PointField : Prop := ∀ T : Theory, SYM T → ∀ V, ∃ (N : ℕ) (C : ℝ)
+def Stmt.PointField : Prop := ∀ T : Theory, Core T → ∀ V, ∃ (N : ℕ) (C : ℝ)
   (Φ : T.U.smooth →ₗ⋆[ℂ] T.U.smooth →ₗ[ℂ] ℂ),
   (∀ w v, ‖Φ w v‖ ≤ C * ‖(T.U.energy N w : T.H)‖ * ‖(T.U.energy N v : T.H)‖) ∧
   ∀ w v, Continuous (fun x => Φ (T.U.move (-x) w) (T.U.move (-x) v)) ∧

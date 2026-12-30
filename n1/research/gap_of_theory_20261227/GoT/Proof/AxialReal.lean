@@ -28,7 +28,7 @@ theorem static_of_dd (V : T.L) (z : ∀ α β, T.dd α β V = 0) : T.Static V :=
     linear_combination (norm := (match_scalars <;> ring_nf <;> simp)) (I/2:ℂ) • a - (I/2:ℂ) • d
 
 /-- A static label with zero vacuum value is zero. -/
-theorem zero_of_static (S : Stmt.StaticField) (h : SYM T) {vev : T.L →ₗ[ℂ] ℂ}
+theorem zero_of_static (S : Stmt.StaticField) (h : Core T) {vev : T.L →ₗ[ℂ] ℂ}
     (e : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
     (V : T.L) (s : T.Static V) (z : vev V = 0) : V = 0 := by
   obtain ⟨c, hc⟩ := S T h V s
@@ -50,11 +50,11 @@ theorem two_div (T : Theory) : (2 : ℂ) • T.divR = T.dd 0 0 (T.bi T.R 1 1) + 
   simp [tm, pauli]
   match_scalars <;> ring_nf <;> simp <;> norm_num
 
-theorem rot_half (h : SYM T) (α β) : T.rot (-1, 1) (T.bi T.R α β) = -T.bi T.R α β := by
+theorem rot_half (h : Core T) (α β) : T.rot (-1, 1) (T.bi T.R α β) = -T.bi T.R α β := by
   rw [h.R_vector]
   fin_cases α <;> fin_cases β <;> simp [Fin.sum_univ_two]
 
-theorem par_R (h : SYM T) (α β) : T.par (T.bi T.R α β) = T.bi T.R α β := by
+theorem par_R (h : Core T) (α β) : T.par (T.bi T.R α β) = T.bi T.R α β := by
   rw [Theory.par, h.R_vector]
   fin_cases α <;> fin_cases β <;> simp [Fin.sum_univ_two]
 

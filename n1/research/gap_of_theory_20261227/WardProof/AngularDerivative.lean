@@ -14,7 +14,7 @@ open Theory ArcMotion
 variable {T : Theory} {N M : ℕ} (S : T.ShortDistance N M)
 
 /-- Coordinates blind to numbers follow the motion. -/
-theorem blind (EM : Stmt.ExpansionMotion) (h : SYM T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
+theorem blind (EM : Stmt.ExpansionMotion) (h : Core T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
     (ℓ : T.L →ₗ[ℂ] ℂ) (l0 : ∀ V, T.Static V → ℓ V = 0) {V W : T.L} (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) :
     Moves S 0 ℓ V W := by
   obtain ⟨C, δ, r, d0, r0, H⟩ := EM T h n m V hV W hW (Radial.res h S (by omega) (by omega))
@@ -24,7 +24,7 @@ theorem blind (EM : Stmt.ExpansionMotion) (h : SYM T) {n m : ℕ} (hn : n + 2 �
   exact H x y cx cy z ρ on
 
 /-- The vacuum value of the product follows the motion. -/
-theorem vacuum (PF : Stmt.PointField) (h : SYM T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
+theorem vacuum (PF : Stmt.PointField) (h : Core T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
     (vev : T.L →ₗ[ℂ] ℂ) (hv : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x)
     {V W : T.L} (hV : V ∈ T.dim n) (hW : W ∈ T.dim m) : Moves S 1 vev V W := by
   have le := min_le_left (S.r₀ (1 / 2)) 1

@@ -352,7 +352,7 @@ def om (T : Theory) (V : T.L) : Test →ₗ[ℂ] ℂ where
   map_add' a b := by simp
   map_smul' c a := by simp
 
-theorem om_bound (h : SYM T) (V) : ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ f,
+theorem om_bound (h : Core T) (V) : ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ f,
     ‖om T V f‖ ≤ C * s.sup (schwartzSeminormFamily ℂ E4 ℂ) f := by
   obtain ⟨N, hN⟩ := h.field_bound V
   obtain ⟨C, s, hC⟩ := hN 0
@@ -363,7 +363,7 @@ theorem om_bound (h : SYM T) (V) : ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ 
   rw [PoincareRep.energy, pow_zero, Module.End.one_apply] at this
   exact this.trans (le_of_eq (by ring))
 
-theorem om_shift (h : SYM T) (V) (y : E4) (f : Test) : om T V (f.compSubConstCLM ℂ y) = om T V f := by
+theorem om_shift (h : Core T) (V) (y : E4) (f : Test) : om T V (f.compSubConstCLM ℂ y) = om T V f := by
   have e := h.field_trans V y f (f.compSubConstCLM ℂ y) (fun x => by simp) T.Ω
   have v : (⟨T.U.trans y (T.Ω : T.H), PoincareRep.trans_mem T.Ω.2 y⟩ : T.U.smooth) = T.Ω :=
     Subtype.ext (h.vacuum_trans y)
@@ -373,11 +373,11 @@ theorem om_shift (h : SYM T) (V) (y : E4) (f : Test) : om T V (f.compSubConstCLM
   conv_lhs => rw [← h.vacuum_trans y]
   exact (T.U.trans y).inner_map_map _ _
 
-theorem om_dt (h : SYM T) (V) (μ) (f : Test) : om T V (dt μ f) = 0 := by
+theorem om_dt (h : Core T) (V) (μ) (f : Test) : om T V (dt μ f) = 0 := by
   obtain ⟨C, s, b⟩ := om_bound h V
   exact invariant_dt _ C s b (om_shift h V) μ f
 
-theorem om_lor (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) (f : Test) :
+theorem om_lor (h : Core T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) (f : Test) :
     om T (T.rot (A, A') V) (pb A f) = om T V f := by
   have e := congrArg (fun X : Module.End ℂ T.U.smooth => X T.Ω) (lor_field h A A' hA V f)
   have o : lo T A T.Ω = T.Ω := Subtype.ext (h.vacuum_lor A)
@@ -387,7 +387,7 @@ theorem om_lor (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) (f : Test
   conv_lhs => rw [← h.vacuum_lor A]
   exact (T.U.lor A).inner_map_map _ _
 
-theorem om_var (h : SYM T) (α V) (f : Test) : om T (T.δ α V) f = 0 ∧ om T (T.δb α V) f = 0 := by
+theorem om_var (h : Core T) (α V) (f : Test) : om T (T.δ α V) f = 0 ∧ om T (T.δb α V) f = 0 := by
   constructor
   · change ⟪(T.Ω : T.H), (T.field _ _ T.Ω : T.H)⟫_ℂ = 0
     rw [← (h.variation α V f).1]

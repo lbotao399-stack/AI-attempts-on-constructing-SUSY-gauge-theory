@@ -8,7 +8,7 @@ namespace GoT.StressMatch
 open Theory StressPairs
 
 variable {T : Theory}
-theorem pair_body (LA : Stmt.LabelAlgebra) (h : SYM T) (p n : ℂ)
+theorem pair_body (LA : Stmt.LabelAlgebra) (h : Core T) (p n : ℂ)
     (hn : p * p * (n * n) * T.a = 2 * I) (c : ℝ) (x y : Slot) :
     currentPair (Q T p n) (bar T p n) (deriv T p n) (J T c) x y =
       (-I * c) • ∑ α', ∑ α, ∑ β', ∑ β, (eps y.1 α' * eps y.2 α * eps x.1 β' * eps x.2 β) •
@@ -26,7 +26,7 @@ theorem pair_body (LA : Stmt.LabelAlgebra) (h : SYM T) (p n : ℂ)
 /-- `eps i (1 - i)`. -/
 def sg (i : Fin 2) : ℂ := if i = 0 then 1 else -1
 
-theorem pair_val (LA : Stmt.LabelAlgebra) (h : SYM T) (p n : ℂ)
+theorem pair_val (LA : Stmt.LabelAlgebra) (h : Core T) (p n : ℂ)
     (hn : p * p * (n * n) * T.a = 2 * I) (c : ℝ) (x y : Slot) :
     currentPair (Q T p n) (bar T p n) (deriv T p n) (J T c) x y =
       (-I * c * (sg y.1 * sg y.2 * sg x.1 * sg x.2)) •

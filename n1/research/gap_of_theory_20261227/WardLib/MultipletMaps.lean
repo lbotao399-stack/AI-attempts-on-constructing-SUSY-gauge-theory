@@ -21,7 +21,7 @@ theorem ker_field {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (ext T)) (f 
   simp only [ext_apply, LinearMap.zero_apply] at k
   rw [eq_neg_of_add_eq_zero_left k]; simp
 
-theorem ker_par (h : SYM T) {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (ext T)) : T.par V = V := by
+theorem ker_par (h : Core T) {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (ext T)) : T.par V = V := by
   refine (eq_of_field h fun f => ?_)
   have a := par_field h V f
   rw [ker_field e, mul_smul_comm, mul_one] at a
@@ -31,7 +31,7 @@ theorem ker_par (h : SYM T) {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (e
   simp only [smul_mul_assoc, mul_assoc, m, mul_one] at b
   exact b.symm
 
-theorem ker_δ (h : SYM T) {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (ext T)) (α) :
+theorem ker_δ (h : Core T) {V : T.L} {z : ℂ} (e : (V, z) ∈ LinearMap.ker (ext T)) (α) :
     T.δ α V = 0 ∧ T.δb α V = 0 := by
   constructor <;> refine eq_of_field h fun f => ?_
   · rw [← (h.variation α V f).1, ker_par h e, ker_field e]; simp
@@ -79,7 +79,7 @@ def pre (f : Test) (p : Bool) : (T.L × ℂ) →ₗ[ℂ] Module.End ℂ T.U.smoo
   (LinearMap.applyₗ f) ∘ₗ (ext T) ∘ₗ (LinearMap.prodMap (pt T p) (if p then 0 else 1))
 theorem pre_apply (f : Test) (p V z) : pre f p (V, z) = ext T (part T p V, if p then 0 else z) f := by
   cases p <;> rfl
-theorem pre_ker (h : SYM T) (f : Test) (p) : LinearMap.ker (ext T) ≤ LinearMap.ker (pre (T := T) f p) := by
+theorem pre_ker (h : Core T) (f : Test) (p) : LinearMap.ker (ext T) ≤ LinearMap.ker (pre (T := T) f p) := by
   rintro ⟨V, z⟩ e
   rw [LinearMap.mem_ker, pre_apply]
   have a := ker_par h e
@@ -88,9 +88,9 @@ theorem pre_ker (h : SYM T) (f : Test) (p) : LinearMap.ker (ext T) ≤ LinearMap
     rw [this]; simp [LinearMap.mem_ker.mp e]
   · have : part T true V = 0 := by simp [part, a]
     rw [this]; simp
-def sm (h : SYM T) (f : Test) (p : Bool) : Lab T →ₗ[ℂ] Module.End ℂ b.J.resolution.smooth :=
+def sm (h : Core T) (f : Test) (p : Bool) : Lab T →ₗ[ℂ] Module.End ℂ b.J.resolution.smooth :=
   (tr b).toLinearMap ∘ₗ Submodule.liftQ _ (pre f p) (pre_ker h f p)
-theorem sm_lab (h : SYM T) (f : Test) (p V z) :
+theorem sm_lab (h : Core T) (f : Test) (p V z) :
     sm b h f p (lab T V z) = tr b (ext T (part T p V, if p then 0 else z) f) := by
   change tr b (pre f p (V, z)) = _
   rw [pre_apply]
@@ -103,7 +103,7 @@ theorem reim (f : Test) : f = (re f).1 + I • (im f).1 := by
   linear_combination ((f x) / 2 - (cj f x) / 2) * I_sq
 theorem real_cj (f : RealTest) : cj f.1 = f.1 := by ext x; exact f.2 x
 
-theorem detects (h : SYM T) {u v : Lab T} (e : ∀ (f : RealTest) t, sm b h f.1 t u = sm b h f.1 t v) : u = v := by
+theorem detects (h : Core T) {u v : Lab T} (e : ∀ (f : RealTest) t, sm b h f.1 t u = sm b h f.1 t v) : u = v := by
   rw [← sub_eq_zero]
   have e' : ∀ (f : RealTest) t, sm b h f.1 t (u - v) = 0 := fun f t => by rw [map_sub, e, sub_self]
   generalize u - v = w at e'
@@ -123,7 +123,7 @@ theorem detects (h : SYM T) {u v : Lab T} (e : ∀ (f : RealTest) t, sm b h f.1 
   rw [reim f, map_add, map_smul, k, k]; simp
 
 /-- One charge on the smears. -/
-theorem charge (h : SYM T) (n : ℂ) (c : Fin 2 → ℂ) (t : Bool) (V : T.L) (z : ℂ) (f : Test)
+theorem charge (h : Core T) (n : ℂ) (c : Fin 2 → ℂ) (t : Bool) (V : T.L) (z : ℂ) (f : Test)
     (A : Fin 2 → Module.End ℂ T.U.smooth) (D : Fin 2 → Module.End ℂ T.L)
     (hA : ∀ α W, A α * T.field W f - T.field (T.par W) f * A α = T.field (D α W) f)
     (hD : ∀ α, D α (part T (!t) V) = part T t (D α V)) :

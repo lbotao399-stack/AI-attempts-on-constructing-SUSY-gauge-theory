@@ -1,5 +1,5 @@
 import GoT.Compat
-import GoT.Defs
+import GoT.Core
 
 /-!
 # Smeared translations as functions of energy and momentum

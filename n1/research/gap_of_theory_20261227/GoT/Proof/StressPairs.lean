@@ -30,7 +30,7 @@ theorem lcZ_tab : ∀ i j k l, lcZ i j k l = tab i j k l := by
   decide +kernel
 
 set_option maxHeartbeats 4000000 in
-theorem pair_right (h : SYM T) (α β α' β' : Fin 2) :
+theorem pair_right (h : Core T) (α β α' β' : Fin 2) :
     T.δ α (T.δb α' (T.bi T.R β β')) + T.δ α (T.δb β' (T.bi T.R β α')) =
       -(T.a : ℂ) • (T.biΘ β β' α α' + T.biΘ β α' α β') +
       (3 * T.a / 4 : ℂ) • (T.dd α α' (T.bi T.R β β') + T.dd α β' (T.bi T.R β α')) -
@@ -47,7 +47,7 @@ theorem pair_right (h : SYM T) (α β α' β' : Fin 2) :
     simp [tab, tm, pauli] <;> match_scalars <;> (try ring_nf) <;> (try simp only [I_sq]) <;> (try ring_nf)
 
 set_option maxHeartbeats 4000000 in
-theorem pair_left (h : SYM T) (α β α' β' : Fin 2) :
+theorem pair_left (h : Core T) (α β α' β' : Fin 2) :
     T.δb α' (T.δ α (T.bi T.R β β')) + T.δb α' (T.δ β (T.bi T.R α β')) =
       (T.a : ℂ) • (T.biΘ β β' α α' + T.biΘ α β' β α') +
       (3 * T.a / 4 : ℂ) • (T.dd α α' (T.bi T.R β β') + T.dd β α' (T.bi T.R α β')) -

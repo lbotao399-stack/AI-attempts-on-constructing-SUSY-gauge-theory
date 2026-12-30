@@ -36,7 +36,7 @@ theorem A_unitary (w : E4) (h : ‖w‖ = 1) : (A w h).1 ∈ unitary M2 := by
 
 variable {T : Theory}
 /-- the coordinates of a rotated label are polynomials in the direction -/
-theorem poly_rot (h : SYM T) (V : T.L) (ℓ : T.L →ₗ[ℂ] ℂ) (inv : Bool) :
+theorem poly_rot (h : Core T) (V : T.L) (ℓ : T.L →ₗ[ℂ] ℂ) (inv : Bool) :
     ∃ p : MvPolynomial (Fin 4) ℂ, ∀ (w : E4) (hw : ‖w‖ = 1),
       ℓ (T.rot ((if inv then (A w hw)⁻¹ else A w hw), 1) V) = p.eval fun μ => (w μ : ℂ) := by
   obtain ⟨p, hp⟩ := h.rot_poly V ℓ
@@ -69,7 +69,7 @@ theorem shape (S0 : ℝ) {s : ℝ} (s0 : 0 < s) (s1 : s ≤ S0) :
   · change ‖-((s / 2) • pole)‖ ≤ _ * dist ((s / 2) • pole) (-((s / 2) • pole)); rw [di, norm_neg, nm]; linarith
 
 /-- coordinates on a finite-dimensional space of labels, as functionals on all labels -/
-theorem coords (h : SYM T) (n : ℕ) : ∃ (d : ℕ) (e : Fin d → T.L) (f : Fin d → T.L →ₗ[ℂ] ℂ),
+theorem coords (h : Core T) (n : ℕ) : ∃ (d : ℕ) (e : Fin d → T.L) (f : Fin d → T.L →ₗ[ℂ] ℂ),
     (∀ i, e i ∈ T.dim n) ∧ ∀ V ∈ T.dim n, V = ∑ i, f i V • e i := by
   have := h.dim_finite n
   let b := Module.finBasis ℂ (T.dim n)

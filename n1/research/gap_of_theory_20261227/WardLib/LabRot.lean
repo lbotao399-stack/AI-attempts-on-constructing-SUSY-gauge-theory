@@ -27,7 +27,7 @@ theorem lab_ind {p : Lab T → Prop} (h : ∀ V z, p (lab T V z)) (v) : p v := b
   obtain ⟨⟨V, z⟩, rfl⟩ := Submodule.Quotient.mk_surjective _ v; exact h V z
 
 /-- A combination that acts as zero has a static label. -/
-theorem static_of (h : SYM T) {V : T.L} {z : ℂ} (e : lab T V z = 0) : T.Static V := by
+theorem static_of (h : Core T) {V : T.L} {z : ℂ} (e : lab T V z = 0) : T.Static V := by
   intro μ
   refine h.field_injective _ fun f _ => ?_
   let f' : Test := SchwartzMap.pderivCLM ℂ (EuclideanSpace.single μ 1) f
@@ -35,7 +35,7 @@ theorem static_of (h : SYM T) {V : T.L} {z : ℂ} (e : lab T V z = 0) : T.Static
   rw [h.field_der V μ f f' q, lab_eq_zero.mp e, integral_der f f' _ q]; simp
 
 /-- For a static label the class is a multiple of the identity. -/
-theorem static_lab (h : SYM T) (SF : Stmt.StaticField) {vev : T.L →ₗ[ℂ] ℂ}
+theorem static_lab (h : Core T) (SF : Stmt.StaticField) {vev : T.L →ₗ[ℂ] ℂ}
     (e : ∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x) {V} (s : T.Static V) (f : Test) :
     T.field V f = (vev V * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) := by
   obtain ⟨c, hc⟩ := SF T h V s
@@ -43,7 +43,7 @@ theorem static_lab (h : SYM T) (SF : Stmt.StaticField) {vev : T.L →ₗ[ℂ] �
   congr 1
   simp [inner_smul_right, inner_self_eq_norm_sq_to_K, h.vacuum_norm]
 
-theorem ker_rot (h : SYM T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue)
+theorem ker_rot (h : Core T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue)
     (g : SL2 × SL2) {V : T.L} {z : ℂ} (e : lab T V z = 0) : lab T (T.rot g V) z = 0 := by
   obtain ⟨vev, ve, -, -, vr, -⟩ := VV T h
   have s := static_of h e
@@ -52,7 +52,7 @@ theorem ker_rot (h : SYM T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticFiel
   rw [static_lab h SF ve (static_rot RC h g s), vr, ← static_lab h SF ve s, e]
 
 /-- Rotations of `Lab T`. -/
-def rl (h : SYM T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue) :
+def rl (h : Core T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue) :
     SL2 × SL2 →* Module.End ℂ (Lab T) where
   toFun g := Submodule.mapQ _ _ ((T.rot g).prodMap LinearMap.id) fun x hx => by
     rw [Submodule.mem_comap, ← Submodule.Quotient.mk_eq_zero]
@@ -63,7 +63,7 @@ def rl (h : SYM T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : 
   map_mul' g g' := LinearMap.ext <| lab_ind fun V z => by
     change lab T (T.rot (g * g') V) z = lab T (T.rot g (T.rot g' V)) z; rw [map_mul]; rfl
 
-variable (h : SYM T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue)
+variable (h : Core T) (RC : Stmt.RotationCovariance) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue)
 
 theorem rl_lab (g V z) : rl h RC SF VV g (lab T V z) = lab T (T.rot g V) z := rfl
 

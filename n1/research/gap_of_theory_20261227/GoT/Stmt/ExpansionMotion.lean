@@ -9,7 +9,7 @@ namespace GoT
 
 /-- Coefficients follow the motion of the two points along curves at time zero.
 [MG Descent (4), (6), (7)] -/
-def Stmt.ExpansionMotion : Prop := ∀ T : Theory, SYM T → ∀ (n m : ℕ), ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
+def Stmt.ExpansionMotion : Prop := ∀ T : Theory, Core T → ∀ (n m : ℕ), ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
   ∀ (S : T.ShortDistance n m) (S₁ : T.ShortDistance (n + 2) m) (S₂ : T.ShortDistance n (m + 2)),
   ∀ κ, ∀ ℓ : T.L →ₗ[ℂ] ℂ, (∀ V, T.Static V → ℓ V = 0) →
     ∃ (C δ r : ℝ), 0 < δ ∧ 0 < r ∧ ∀ x y : ℝ → E4, ContDiff ℝ 1 x → ContDiff ℝ 1 y →

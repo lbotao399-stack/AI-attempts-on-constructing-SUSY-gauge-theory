@@ -8,7 +8,7 @@ open Complex Matrix Filter Topology MeasureTheory
 namespace GoT
 
 /-- The point field between bands is a bounded operator, with all its formal properties. -/
-def Stmt.PointBlocks : Prop := ∀ T : Theory, SYM T →
+def Stmt.PointBlocks : Prop := ∀ T : Theory, Core T →
   (∀ V E, 0 ≤ E → T.IsBlock E V (T.block E V) ∧ ∀ X, T.IsBlock E V X → X = T.block E V) ∧
   (∀ E, 0 ≤ E → ∀ (c : ℂ) V W, T.block E (c • V + W) = c • T.block E V + T.block E W) ∧
   (∀ V x y, 0 ≤ x → x ≤ y →

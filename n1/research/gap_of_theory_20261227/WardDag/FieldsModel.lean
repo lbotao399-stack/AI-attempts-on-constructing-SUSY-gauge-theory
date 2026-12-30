@@ -8,7 +8,7 @@ open Ward
 
 /-- **T3c.** Charges and point fields on names. Depends: `PointField`, `PointBlocks`, `FieldTranslation`,
 `AdjointAlgebra`, `VacuumValue`. SYM: charges, `variation`, locality, adjoints. Row 2. -/
-def Ward.FieldsModel : Prop := ∀ T : Theory, SYM T → ∀ b : Base T,
+def Ward.FieldsModel : Prop := ∀ T : Theory, Core T → ∀ b : Base T,
   ∃ Φ : XuGap.ContinuumFields b.J.resolution (Bool × Lab T), FieldPins b Φ
 
 end GoT

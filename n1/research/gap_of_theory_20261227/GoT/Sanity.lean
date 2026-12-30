@@ -1,5 +1,5 @@
 import GoT.Compat
-import GoT.Defs
+import GoT.Core
 
 /-!
 # Sanity checks for `SYM`
@@ -28,13 +28,17 @@ def Superconformal (T : Theory) : Prop :=
   ∀ β, T.δb 0 (T.bi T.R β 1) - T.δb 1 (T.bi T.R β 0) = 0
 
 /-- The spinor trace of `Q̄R` is `(2/3) r̄ Λ`, up to the sign of the frame. -/
-theorem SYM.anomaly (h : SYM T) (β : Fin 2) :
+theorem Core.anomaly (h : Core T) (β : Fin 2) :
     T.δb 0 (T.bi T.R β 1) - T.δb 1 (T.bi T.R β 0) = (-(2 * T.rb / 3)) • T.lam β := by
   have t := h.Jb_trace 0 β 1
   rw [h.δbR, h.δbR]
   simp only [epsd, eps] at t ⊢
   norm_num at t ⊢
   linear_combination (norm := module) -t
+
+theorem SYM.anomaly (h : SYM T) (β : Fin 2) :
+    T.δb 0 (T.bi T.R β 1) - T.δb 1 (T.bi T.R β 0) = (-(2 * T.rb / 3)) • T.lam β :=
+  h.core.anomaly β
 
 /-- Free gluons and gluinos with their own current multiplet do not satisfy `SYM`. -/
 theorem superconformal_not_SYM (c : Superconformal T) : ¬ SYM T := fun h => by
@@ -47,7 +51,7 @@ theorem superconformal_not_SYM (c : Superconformal T) : ¬ SYM T := fun h => by
 
 /-- `φ` is not a number. This closes the choice "`φ` constant", which satisfies the ring relation
 and has a nonzero expectation. -/
-theorem SYM.phi_not_constant (h : SYM T) :
+theorem Core.phi_not_constant (h : Core T) :
     ¬ ∃ v : ℂ, ∀ f : Test, HasCompactSupport f →
       T.field T.φ f = (v * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) := by
   rintro ⟨v, e⟩
@@ -57,6 +61,11 @@ theorem SYM.phi_not_constant (h : SYM T) :
     rw [Theory.lam, ← (h.variation α T.φ f).1, p, e f hf]
     simp
   exact h.F_ne (by simp [Theory.F, z])
+
+theorem SYM.phi_not_constant (h : SYM T) :
+    ¬ ∃ v : ℂ, ∀ f : Test, HasCompactSupport f →
+      T.field T.φ f = (v * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) :=
+  h.core.phi_not_constant
 
 /-- The one-dimensional state space does not satisfy `SYM`, so a gap is a statement about actual
 excitations. -/
@@ -89,7 +98,7 @@ theorem gapless_of_gap (h : GapOfTheory) : GaplessExcluded := fun T g s => by
 
 /-- With the supersymmetry algebra on labels, the clauses on the multiplet give
 `Q̄_- 𝖺_β = ∂_{β+} φ`. This tests the signs and factors in `desc`, `δbR` and `Jb_trace`. -/
-theorem SYM.desc_descends (h : SYM T)
+theorem Core.desc_descends (h : Core T)
     (anti : ∀ α β V, T.δb α (T.δb β V) + T.δb β (T.δb α V) = 0)
     (mixed : ∀ α β V, T.δ α (T.δb β V) + T.δb β (T.δ α V) = (T.a : ℂ) • T.dd α β V) (β : Fin 2) :
     T.δb 0 (T.desc β) = T.dd β 1 T.φ := by
@@ -118,6 +127,12 @@ theorem SYM.desc_descends (h : SYM T)
     norm_num
     field_simp <;> ring
   rw [this, one_smul]
+
+theorem SYM.desc_descends (h : SYM T)
+    (anti : ∀ α β V, T.δb α (T.δb β V) + T.δb β (T.δb α V) = 0)
+    (mixed : ∀ α β V, T.δ α (T.δb β V) + T.δb β (T.δ α V) = (T.a : ℂ) • T.dd α β V) (β : Fin 2) :
+    T.δb 0 (T.desc β) = T.dd β 1 T.φ :=
+  h.core.desc_descends anti mixed β
 
 /-! ## A decoupled field -/
 

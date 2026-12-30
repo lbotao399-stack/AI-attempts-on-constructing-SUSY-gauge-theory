@@ -147,7 +147,7 @@ theorem ext_apply (V : T.L) (z : ℂ) (f : Test) (u : T.U.smooth) :
 
 theorem cut_cut (E : ℝ) (v : T.H) : M.J.cut E (M.J.cut E v) = M.J.cut E v := (jself M).mp (jmem M E v)
 
-theorem pt (PB : Stmt.PointBlocks) (h : SYM T) (V : T.L) (z : ℂ) {E : ℝ} (hE : 0 < E) :
+theorem pt (PB : Stmt.PointBlocks) (h : Core T) (V : T.L) (z : ℂ) {E : ℝ} (hE : 0 < E) :
     M.C.full (lab T V z) E = T.block E V + z • M.J.cut E := by
   refine ContinuousLinearMap.ext fun w => ext_inner_left ℂ fun v => ?_
   have c1 : 0 < (1 : ℝ) := one_pos
@@ -205,7 +205,7 @@ theorem pt (PB : Stmt.PointBlocks) (h : SYM T) (V : T.L) (z : ℂ) {E : ℝ} (hE
 /-! ## Two points -/
 
 /-- Upstream's placed bump is our field at the translated bump. -/
-theorem placed (h : SYM T) (p : Bool) (V : T.L) {ρ : ℝ} (hρ : 0 < ρ) (n : ℕ) (x : XuGap.Spatial)
+theorem placed (h : Core T) (p : Bool) (V : T.L) {ρ : ℝ} (hρ : 0 < ρ) (n : ℕ) (x : XuGap.Spatial)
     (w : M.J.resolution.smooth) :
     ((((M.Z.fields.smear (p, lab T V 0) (β hρ n)).placed XuGap.physicalUnit x).act w : M.J.resolution.smooth) : T.H) =
       T.field (part T p V) (γ hρ (XuGap.spaceVector x) n) (low M w) := by
@@ -226,7 +226,7 @@ theorem placed (h : SYM T) (p : Bool) (V : T.L) {ρ : ℝ} (hρ : 0 < ρ) (n : �
   rw [neg_neg] at this
   exact congrArg Subtype.val this
 
-theorem two (h : SYM T) {x y : XuGap.Spatial} {ρ : ℝ} (hρ : 0 < ρ) (hs : 12 * ρ < ‖y - x‖) (V W : T.L)
+theorem two (h : Core T) {x y : XuGap.Spatial} {ρ : ℝ} (hρ : 0 < ρ) (hs : 12 * ρ < ‖y - x‖) (V W : T.L)
     {E : ℝ} (v w : T.U.smooth) (hv : (v : T.H) ∈ T.U.low E) (hw : (w : T.H) ∈ T.U.low E) :
     Tendsto (fun j => ⟪(v : T.H), (T.field V (γ hρ (XuGap.spaceVector x) j)
       (T.field W (γ hρ (XuGap.spaceVector y) j) w) : T.H)⟫_ℂ) atTop

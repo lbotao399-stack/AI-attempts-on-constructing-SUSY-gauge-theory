@@ -10,7 +10,7 @@ open Ward
 
 /-- **T7.** `B*` is the top of a table of undotted spin 2.
 Depends: the clause `top` of `Model`, `RotationCovariance` (proved). SYM: `rot_poly`. Row 6. -/
-def Ward.TensorExists : Prop := ∀ T : Theory, SYM T → ∀ (M : Model T) (Fr : Frame M),
+def Ward.TensorExists : Prop := ∀ T : Theory, Core T → ∀ (M : Model T) (Fr : Frame M),
   Nonempty (XuGap.SpecialTensor Fr.R)
 
 end GoT

@@ -17,19 +17,19 @@ set_option maxHeartbeats 1000000
 namespace MultipletModel
 variable {T : Theory}
 
-theorem kerU (h : SYM T) (q : ℂ) (i : Fin 2) (V z) (e : (V, z) ∈ LinearMap.ker (ext T)) :
+theorem kerU (h : Core T) (q : ℂ) (i : Fin 2) (V z) (e : (V, z) ∈ LinearMap.ker (ext T)) :
     UQ T q i V = 0 ∧ Ub T q i V = 0 := by
   constructor
   · simp [UQ, (ker_δ h e _).2]
   · simp [Ub, (ker_δ h e _).1]
 
-def LQ (h : SYM T) (i : Fin 2) : Module.End ℂ (Lab T) := desc (UQ T (qq T) i) fun V z e => (kerU h _ i V z e).1
-def LB (h : SYM T) (i : Fin 2) : Module.End ℂ (Lab T) := desc (Ub T (qq T) i) fun V z e => (kerU h _ i V z e).2
-def LD (h : SYM T) (i j : Fin 2) : Module.End ℂ (Lab T) := (1 / 2 : ℂ) • (LB h j * LQ h i + LQ h i * LB h j)
+def LQ (h : Core T) (i : Fin 2) : Module.End ℂ (Lab T) := desc (UQ T (qq T) i) fun V z e => (kerU h _ i V z e).1
+def LB (h : Core T) (i : Fin 2) : Module.End ℂ (Lab T) := desc (Ub T (qq T) i) fun V z e => (kerU h _ i V z e).2
+def LD (h : Core T) (i j : Fin 2) : Module.End ℂ (Lab T) := (1 / 2 : ℂ) • (LB h j * LQ h i + LQ h i * LB h j)
 
-theorem LQ_lab (h : SYM T) (i V z) : LQ h i (lab T V z) = lab T (UQ T (qq T) i V) 0 := rfl
-theorem LB_lab (h : SYM T) (i V z) : LB h i (lab T V z) = lab T (Ub T (qq T) i V) 0 := rfl
-theorem LD_lab (LA : Stmt.LabelAlgebra) (h : SYM T) (i j V z) : LD h i j (lab T V z) = lab T (Ud T i j V) 0 := by
+theorem LQ_lab (h : Core T) (i V z) : LQ h i (lab T V z) = lab T (UQ T (qq T) i V) 0 := rfl
+theorem LB_lab (h : Core T) (i V z) : LB h i (lab T V z) = lab T (Ub T (qq T) i V) 0 := rfl
+theorem LD_lab (LA : Stmt.LabelAlgebra) (h : Core T) (i j V z) : LD h i j (lab T V z) = lab T (Ud T i j V) 0 := by
   have e : LD h i j (lab T V z) = (1 / 2 : ℂ) • (lab T (Ub T (qq T) j (UQ T (qq T) i V)) 0 +
     lab T (UQ T (qq T) i (Ub T (qq T) j V)) 0) := rfl
   rw [e, lab_add, lab_smul, derivative LA h _ (qq_sq h), smul_smul]; norm_num
@@ -43,7 +43,7 @@ theorem bar_tr (H : FieldPins b Φ) (i) :
     Φ.susy.bar i = tr b (-((√(2 / T.a) : ℝ) : ℂ) • ∑ j, eps i j • T.Q j) :=
   tr_eq b fun v u e => by rw [H.bar i v u e]; simp
 
-theorem smear_Q (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) :
+theorem smear_Q (h : Core T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) :
     sm b h f t (LQ h i v) = Φ.susy.undotted i (!t) (sm b h f (!t) v) := by
   obtain ⟨⟨V, z⟩, rfl⟩ := Submodule.Quotient.mk_surjective _ v
   change sm b h f t (lab T (UQ T (qq T) i V) 0) =
@@ -55,7 +55,7 @@ theorem smear_Q (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) :
   rw [this, part_smul, show ∀ W : T.L, ((XuGap.descentPhase • W, 0) : T.L × ℂ) = XuGap.descentPhase • (W, 0) from
     fun W => by simp, map_smul, LinearMap.smul_apply, (tr b).map_smul]
 
-theorem smear_bar (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) :
+theorem smear_bar (h : Core T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) :
     sm b h f t (LB h i v) = Φ.susy.dotted i (!t) (sm b h f (!t) v) := by
   obtain ⟨⟨V, z⟩, rfl⟩ := Submodule.Quotient.mk_surjective _ v
   change sm b h f t (lab T (Ub T (qq T) i V) 0) =
@@ -67,7 +67,7 @@ theorem smear_bar (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i) (v : Lab T) 
   rw [this, part_smul, show ∀ W : T.L, ((XuGap.descentPhase • W, 0) : T.L × ℂ) = XuGap.descentPhase • (W, 0) from
     fun W => by simp, map_smul, LinearMap.smul_apply, (tr b).map_smul]
 
-theorem smear_deriv (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i k) (v : Lab T) :
+theorem smear_deriv (h : Core T) (H : FieldPins b Φ) (f : Test) (t i k) (v : Lab T) :
     sm b h f t (LD h i k v) = Φ.susy.deriv i k (sm b h f t v) := by
   have e : LD h i k v = (1 / 2 : ℂ) • (LB h k (LQ h i v) + LQ h i (LB h k v)) := rfl
   have m := Φ.susy.descent_mixed i k t (sm b h f t v)
@@ -75,7 +75,7 @@ theorem smear_deriv (h : SYM T) (H : FieldPins b Φ) (f : Test) (t i k) (v : Lab
   norm_num
 
 /-- Even labels. -/
-theorem sm_even (h : SYM T) (f : Test) {V : T.L} (e : T.par V = V) :
+theorem sm_even (h : Core T) (f : Test) {V : T.L} (e : T.par V = V) :
     sm b h f false (lab T V 0) = tr b (T.field V f) ∧ sm b h f true (lab T V 0) = 0 := by
   have p0 : part T false V = V := by simp only [part, e]; simp; module
   have p1 : part T true V = 0 := by simp [part, e]
@@ -83,24 +83,24 @@ theorem sm_even (h : SYM T) (f : Test) {V : T.L} (e : T.par V = V) :
   rw [sm_lab, sm_lab, ite_self, ite_self, p0, p1, x, x]
   exact ⟨rfl, by rw [map_zero, LinearMap.zero_apply]; exact (tr b).toLinearMap.map_zero⟩
 
-theorem par_star (h : SYM T) {V : T.L} (e : T.par V = V) : T.par (T.star V) = T.star V := by
+theorem par_star (h : Core T) {V : T.L} (e : T.par V = V) : T.par (T.star V) = T.star V := by
   have k := star_rot_lor h (-1) (-1) conj_neg_one V
   exact k.symm.trans (congrArg T.star e)
 
-theorem par_φb (h : SYM T) : T.par T.φb = T.φb := (h.φ_scalar _).2
-theorem par_R (h : SYM T) (α β) : T.par (T.bi T.R α β) = T.bi T.R α β := by
+theorem par_φb (h : Core T) : T.par T.φb = T.φb := (h.φ_scalar _).2
+theorem par_R (h : Core T) (α β) : T.par (T.bi T.R α β) = T.bi T.R α β := by
   have k := h.R_vector (-1) (-1) α β
   rw [Theory.par, k]
   fin_cases α <;> fin_cases β <;> simp [Fin.sum_univ_two, inv_neg_one]
-theorem par_UJ (h : SYM T) (c i j) : T.par (UJ T c i j) = UJ T c i j := by
+theorem par_UJ (h : Core T) (c i j) : T.par (UJ T c i j) = UJ T c i j := by
   simp only [UJ, map_smul, map_sum, par_R h]
 
-theorem star_UJ (h : SYM T) (AR : Stmt.AxialReal) (i j) : T.star (UJ T 1 i j) = UJ T 1 j i := by
+theorem star_UJ (h : Core T) (AR : Stmt.AxialReal) (i j) : T.star (UJ T 1 i j) = UJ T 1 j i := by
   have a := AR T h
   fin_cases i <;> fin_cases j <;>
     simp [UJ, map_smulₛₗ, Fin.sum_univ_two, eps, a]
 
-theorem adj (h : SYM T) (f : RealTest) {V W : T.L} (e : T.star W = V) (hW : T.par W = W) :
+theorem adj (h : Core T) (f : RealTest) {V W : T.L} (e : T.star W = V) (hW : T.par W = W) :
     XuGap.CoreAdjoint (sm b h f.1 false (lab T V 0)) (sm b h f.1 false (lab T W 0)) := by
   have hV : T.par V = V := e ▸ par_star h hW
   rw [(sm_even h f.1 hW).1, (sm_even h f.1 hV).1]
@@ -112,7 +112,7 @@ theorem adj (h : SYM T) (f : RealTest) {V W : T.L} (e : T.star W = V) (hW : T.pa
 def cx (T : Theory) : ℂ := -(2 / 3) * T.r * 1
 
 /-- The multiplet at one real test. -/
-def fz (h : SYM T) (H : FieldPins b Φ) (AR : Stmt.AxialReal) (f : RealTest) : XuGap.FZ Φ.susy where
+def fz (h : Core T) (H : FieldPins b Φ) (AR : Stmt.AxialReal) (f : RealTest) : XuGap.FZ Φ.susy where
   cX := cx T
   nonzero := by simp [cx, h.r_ne]
   offset := 0

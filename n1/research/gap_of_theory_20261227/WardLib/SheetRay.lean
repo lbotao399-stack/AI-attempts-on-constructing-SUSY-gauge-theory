@@ -19,7 +19,7 @@ variable {T : Theory} {M : Model T}
 
 /-- `k` is the constant of `q`, `k'` that of the current. -/
 def k' (T : Theory) : ℂ := -(ModelCharges.qq T * T.a / 2)
-theorem k_mul (hT : SYM T) : ModelCharges.qq T * k' T = -I := by
+theorem k_mul (hT : Core T) : ModelCharges.qq T * k' T = -I := by
   have := ModelCharges.qq_sq hT
   unfold k'; linear_combination (-1 / 2 : ℂ) * this
 
@@ -30,7 +30,7 @@ theorem az_unit : az T (XuGap.spinUnit 0) = T.abar := by
   funext μ; simp [az, Theory.abar, XuGap.spinUnit]
 
 /-! ### The charge, the momenta and the current in any polarization -/
-theorem q_lab (hT : SYM T) (M : Model T) (d : XuGap.WeylPair) (V : T.L) (z : ℂ) : M.F.rightHook.q d (lab T V z) =
+theorem q_lab (hT : Core T) (M : Model T) (d : XuGap.WeylPair) (V : T.L) (z : ℂ) : M.F.rightHook.q d (lab T V z) =
     lab T (ModelCharges.qq T • (d 1 • T.δ 0 V - d 0 • T.δ 1 V)) 0 := by
   change (d 0 • M.F.bar 0 + d 1 • M.F.bar 1) (lab T V z) = _
   rw [LinearMap.add_apply, LinearMap.smul_apply, LinearMap.smul_apply, ModelCharges.bar_lab M hT, ModelCharges.bar_lab M hT,
@@ -39,7 +39,7 @@ theorem q_lab (hT : SYM T) (M : Model T) (d : XuGap.WeylPair) (V : T.L) (z : ℂ
   · module
   · simp
 
-theorem p_lab (hT : SYM T) (Di : Ward.Dictionary) (M : Model T) (i : Fin 2) (d : XuGap.WeylPair) (V : T.L) (z : ℂ) :
+theorem p_lab (hT : Core T) (Di : Ward.Dictionary) (M : Model T) (i : Fin 2) (d : XuGap.WeylPair) (V : T.L) (z : ℂ) :
     M.F.rightHook.p i d (lab T V z) = lab T ((-I) • ∑ β', ∑ β, (eps i β' * (d 0 * eps 0 β + d 1 * eps 1 β)) •
       T.dd β β' V) 0 := by
   obtain ⟨-, -, -, -, -, D, -⟩ := Di T hT M
@@ -54,7 +54,7 @@ theorem p_lab (hT : SYM T) (Di : Ward.Dictionary) (M : Model T) (i : Fin 2) (d :
   · simp
 
 /-- `Q_i X = c_X Q_i s`, whatever the offset. As in `WardProof/Dictionary`. -/
-theorem QX (h : SYM T) (M : Model T) (i : Fin 2) : M.F.Q i M.F.X = M.F.cX • M.F.Q i (lab T T.φb 0) := by
+theorem QX (h : Core T) (M : Model T) (i : Fin 2) : M.F.Q i M.F.X = M.F.cX • M.F.Q i (lab T T.φb 0) := by
   have pe : T.par T.φb = T.φb := (h.φ_scalar _).2
   refine M.F.detects fun f t => ?_
   rw [map_smul, M.F.hQ, M.F.hQ, M.F.hX]
@@ -74,7 +74,7 @@ theorem QX (h : SYM T) (M : Model T) (i : Fin 2) : M.F.Q i M.F.X = M.F.cX • M.
   · simp only [Bool.not_true, Bool.false_eq_true, if_false, XuGap.anomaly, map_add, map_smul, M.F.common]
     simp [XuGap.Superalgebra.undotted, XuGap.rotatedAction_one]
 
-theorem cX_eq (h : SYM T) (M : Model T) : M.F.cX = -(2 / 3) * T.r * M.c := by
+theorem cX_eq (h : Core T) (M : Model T) : M.F.cX = -(2 / 3) * T.r * M.c := by
   have a := M.F.anomaly_eq 0
   have j (i k) : M.F.J i k = lab T (ModelLabels.UJ T M.c i k) 0 := M.current i k
   rw [QX h M, j, j, ModelCharges.bar_lab M h, ModelCharges.bar_lab M h, ModelCharges.Q_lab M h, ModelCharges.lab_sub,
@@ -94,7 +94,7 @@ theorem cX_eq (h : SYM T) (M : Model T) : M.F.cX = -(2 / 3) * T.r * M.c := by
     exact h.Fb_ne (by simp [Theory.Fb, l])
 
 /-- one row of the current, in any polarization -/
-theorem slot (hT : SYM T) (M : Model T) (i : Fin 2) (d : XuGap.WeylPair) :
+theorem slot (hT : Core T) (M : Model T) (i : Fin 2) (d : XuGap.WeylPair) :
     (-1 / (2 * M.F.cX)) • M.F.rightHook.q d (M.F.rightHook.j i d) =
       lab T (k' T • ∑ β', ∑ β, (eps i β' * (d 0 * eps 0 β + d 1 * eps 1 β)) • T.bi (az T d) β β') 0 := by
   have r0 := hT.r_ne
@@ -181,16 +181,16 @@ theorem act_gi (V : T.L) (z : ℂ) : Fr.R.act (Fr.B.rest hu).rot⁻¹ (lab T V z
 
 /-- the odd field of the current along `u` -/
 def ρ : T.L := T.rot (gg Fr hu)⁻¹ (k' T • T.bi T.abar 1 1)
-theorem ρ_dim (hT : SYM T) : ρ Fr hu ∈ T.dim 7 := by
+theorem ρ_dim (hT : Core T) : ρ Fr hu ∈ T.dim 7 := by
   refine hT.rot_dim _ _ _ (Submodule.smul_mem _ _ (Submodule.sum_mem _ fun μ _ => Submodule.smul_mem _ _ ?_))
   exact Submodule.smul_mem _ _ (hT.δ_dim 1 6 _ (hT.R_dim μ)).1
 
-theorem par_bi (hT : SYM T) (α α') : T.par (T.bi T.R α α') = T.bi T.R α α' := by
+theorem par_bi (hT : Core T) (α α') : T.par (T.bi T.R α α') = T.bi T.R α α' := by
   have : ((-1 : SL2)⁻¹).1 = -1 := by rw [inv_neg, inv_one]; rfl
   rw [Theory.par, hT.R_vector, this]
   fin_cases α <;> fin_cases α' <;> simp [Fin.sum_univ_two, Matrix.one_apply]
 
-theorem ρ_par (hT : SYM T) : T.par (ρ Fr hu) = -ρ Fr hu := by
+theorem ρ_par (hT : Core T) : T.par (ρ Fr hu) = -ρ Fr hu := by
   have e : T.bi T.abar 1 1 = (3 / (2 * T.r * T.a)) • T.δ 1 (T.bi T.R 1 1) := by
     simp only [Theory.abar, Theory.bi, map_sum, map_smul, Finset.smul_sum]
     exact Finset.sum_congr rfl fun _ _ => smul_comm _ _ _
@@ -202,20 +202,20 @@ theorem conj_unit : conj (XuGap.spinUnit 0) = XuGap.spinUnit 0 := by
   ext i; simp [XuGap.spinUnit, Pi.single_apply]
 
 /-- the current along `e₀` -/
-theorem ray0 (hT : SYM T) (M : Model T) :
+theorem ray0 (hT : Core T) (M : Model T) :
     M.F.rayCurrent (XuGap.spinUnit 0) = lab T (k' T • T.bi T.abar 1 1) 0 := by
   rw [ray_rows, conj_unit]
   simp only [slot hT, az_unit, Fin.sum_univ_two]
   simp [XuGap.spinUnit, eps]
-theorem ray0' (hT : SYM T) (M : Model T) : M.F.rayCurrent (XuGap.spinUnit 0) =
+theorem ray0' (hT : Core T) (M : Model T) : M.F.rayCurrent (XuGap.spinUnit 0) =
     lab T (-(ModelCharges.qq T * T.a / 2) • ∑ β', ∑ β, (eps 0 β' * eps 0 β) • T.bi T.abar β β') 0 := by
   rw [ray0 hT, k']; simp [Fin.sum_univ_two, eps]
 
-theorem ray (hT : SYM T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) :
+theorem ray (hT : Core T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) :
     M.F.rayCurrent u = lab T (ρ Fr hu) 0 := by
   rw [← Fr.R.cancel (Fr.B.rest hu).rot (M.F.rayCurrent u), (Fr.B.rest hu).current, ray0 hT, act_gi]; rfl
 
-theorem null (hT : SYM T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) (V : T.L) (z : ℂ) :
+theorem null (hT : Core T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) (V : T.L) (z : ℂ) :
     M.F.nullD u (lab T V z) = lab T (T.rot (gg Fr hu)⁻¹ ((-I) • T.dd 1 1 (T.rot (gg Fr hu) V))) 0 := by
   rw [← Fr.R.cancel (Fr.B.rest hu).rot (M.F.nullD u _), (Fr.B.rest hu).derivative, act_gg, ← act_gi]
   congr 1
@@ -223,7 +223,7 @@ theorem null (hT : SYM T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) 
     p_lab hT Di, p_lab hT Di]
   simp [XuGap.spinUnit, eps, Fin.sum_univ_two]
 
-theorem q (hT : SYM T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) (V : T.L) (z : ℂ) :
+theorem q (hT : Core T) (RC : Stmt.RotationCovariance) (Di : Ward.Dictionary) (V : T.L) (z : ℂ) :
     M.F.rightHook.q (XuGap.oppositeColumn u) (lab T V z) =
       lab T (T.rot (gg Fr hu)⁻¹ (ModelCharges.qq T • T.δ 0 (T.rot (gg Fr hu) V))) 0 := by
   rw [← Fr.R.cancel (Fr.B.rest hu).rot (M.F.rightHook.q _ _), (Fr.B.rest hu).charge, act_gg, ← act_gi, q_lab hT]
@@ -255,7 +255,7 @@ theorem contract (g : SL2 × SL2) (X Y : Fin 4 → T.L) (η η' : E4) (e : euc �
     rw [← Pairs.pr_eucC, ← Pairs.pr_eucC, ← Pairs.euc_eucC, ← Pairs.euc_eucC, e, Pairs.pr_act, k]
   simpa [map_sum, map_smul, sub_eq_zero, x, y] using a
 
-theorem δ_turn (hT : SYM T) (RC : Stmt.RotationCovariance) (V : T.L) :
+theorem δ_turn (hT : Core T) (RC : Stmt.RotationCovariance) (V : T.L) :
     T.rot (gg Fr hu) (conj (u 0) • T.δ 1 V - conj (u 1) • T.δ 0 V) = T.δ 1 (T.rot (gg Fr hu) V) := by
   have n := unit_sum hu
   have i : ((gg Fr hu).1⁻¹).1 = !![conj (u 0), -u 1; conj (u 1), u 0] := by
@@ -266,7 +266,7 @@ theorem δ_turn (hT : SYM T) (RC : Stmt.RotationCovariance) (V : T.L) :
   change _ = T.δ 1 (T.rot (gg Fr hu) V)
   linear_combination (norm := module) n • T.δ 1 (T.rot (gg Fr hu) V)
 
-theorem az_turn (hT : SYM T) (RC : Stmt.RotationCovariance) (η η' : E4)
+theorem az_turn (hT : Core T) (RC : Stmt.RotationCovariance) (η η' : E4)
     (e : euc η' = (gg Fr hu).1.1 * euc η * (gg Fr hu).2.1ᵀ) :
     T.rot (gg Fr hu) (∑ μ, (η μ : ℂ) • az T (conj u) μ) = ∑ μ, (η' μ : ℂ) • T.abar μ := by
   have s : T.rot (gg Fr hu) (∑ μ, (η μ : ℂ) • az T (conj u) μ) =

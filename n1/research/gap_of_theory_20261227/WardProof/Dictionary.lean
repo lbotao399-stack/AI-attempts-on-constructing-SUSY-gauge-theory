@@ -10,7 +10,7 @@ variable {T : Theory}
 set_option maxHeartbeats 1000000
 
 def qq (T : Theory) : ℂ := XuGap.descentPhase * ((√(2 / T.a) : ℝ) : ℂ)
-theorem qq_sq (h : SYM T) : qq T * qq T * T.a = 2 * I := by
+theorem qq_sq (h : Core T) : qq T * qq T * T.a = 2 * I := by
   have a := h.a_pos
   have : ((√(2 / T.a) : ℝ) : ℂ) * ((√(2 / T.a) : ℝ) : ℂ) = 2 / T.a := by
     rw [← ofReal_mul, Real.mul_self_sqrt (by positivity)]; push_cast; rfl
@@ -29,12 +29,12 @@ theorem ext_apply (V : T.L) (z : ℂ) (f : Test) (u : T.U.smooth) :
     ext T (V, z) f u = T.field V f u + (z * ∫ x, f x) • u := by
   simp [GoT.Ward.ext, SchwartzMap.integralCLM_apply, smul_smul, mul_comm]
 
-theorem part_par (LA : Stmt.LabelAlgebra) (h : SYM T) (p : Bool) (V) :
+theorem part_par (LA : Stmt.LabelAlgebra) (h : Core T) (p : Bool) (V) :
     T.par (part T p V) = (if p then -1 else 1 : ℂ) • part T p V := by
   have := (LA T h).1 V
   cases p <;> simp [part, this] <;> module
 
-theorem part_δ (LA : Stmt.LabelAlgebra) (h : SYM T) (t : Bool) (α) (V) :
+theorem part_δ (LA : Stmt.LabelAlgebra) (h : Core T) (t : Bool) (α) (V) :
     T.δ α (part T (!t) V) = part T t (T.δ α V) ∧ T.δb α (part T (!t) V) = part T t (T.δb α V) := by
   have a := (LA T h).2.1 α V
   constructor <;> cases t <;> simp [part, a.1, a.2]
@@ -69,7 +69,7 @@ theorem charge_core (X S : Module.End ℂ M.J.resolution.smooth) (C : Module.End
     change (S (X v) : T.H) - (X (S v) : T.H) = _
     rw [a, b]; simp
 
-theorem var_sum (h : SYM T) (LA : Stmt.LabelAlgebra) (n : ℂ) (c : Fin 2 → ℂ) (t : Bool) (V : T.L) (f : Test)
+theorem var_sum (h : Core T) (LA : Stmt.LabelAlgebra) (n : ℂ) (c : Fin 2 → ℂ) (t : Bool) (V : T.L) (f : Test)
     (A : Fin 2 → Module.End ℂ T.U.smooth) (D : Fin 2 → Module.End ℂ T.L)
     (hA : ∀ α W, A α * T.field W f - T.field (T.par W) f * A α = T.field (D α W) f)
     (hD : ∀ α, D α (part T (!t) V) = part T t (D α V)) :
@@ -82,7 +82,7 @@ theorem var_sum (h : SYM T) (LA : Stmt.LabelAlgebra) (n : ℂ) (c : Fin 2 → �
   simp [smul_sub]
   module
 
-theorem bar_lab (LA : Stmt.LabelAlgebra) (h : SYM T) (i : Fin 2) (V : T.L) (z : ℂ) :
+theorem bar_lab (LA : Stmt.LabelAlgebra) (h : Core T) (i : Fin 2) (V : T.L) (z : ℂ) :
     M.F.bar i (lab T V z) = lab T (Ub T (qq T) i V) 0 := by
   refine M.F.detects fun f t => ?_
   rw [M.F.hbar]
@@ -103,7 +103,7 @@ theorem bar_lab (LA : Stmt.LabelAlgebra) (h : SYM T) (i : Fin 2) (V : T.L) (z : 
   rw [this, part_smul, map_smul]
   rfl
 
-theorem Q_lab (LA : Stmt.LabelAlgebra) (h : SYM T) (i : Fin 2) (V : T.L) (z : ℂ) :
+theorem Q_lab (LA : Stmt.LabelAlgebra) (h : Core T) (i : Fin 2) (V : T.L) (z : ℂ) :
     M.F.Q i (lab T V z) = lab T (UQ T (qq T) i V) 0 := by
   refine M.F.detects fun f t => ?_
   rw [M.F.hQ]
@@ -123,7 +123,7 @@ theorem Q_lab (LA : Stmt.LabelAlgebra) (h : SYM T) (i : Fin 2) (V : T.L) (z : �
   rw [this, part_smul, map_smul]
   rfl
 
-theorem lab_zero (h : SYM T) (V : T.L) (e : lab T V 0 = 0) : V = 0 := by
+theorem lab_zero (h : Core T) (V : T.L) (e : lab T V 0 = 0) : V = 0 := by
   have := (Submodule.Quotient.mk_eq_zero _).mp e
   refine h.field_injective V fun f _ => LinearMap.ext fun u => ?_
   have k := congrArg (fun g : Test →ₗ[ℂ] Module.End ℂ T.U.smooth => g f u) (LinearMap.mem_ker.mp this)
@@ -134,7 +134,7 @@ theorem lab_smul (c : ℂ) (V : T.L) (z : ℂ) : c • lab T V z = lab T (c • 
 theorem lab_sub (V W : T.L) (z w : ℂ) : lab T V z - lab T W w = lab T (V - W) (z - w) := rfl
 
 /-- `Q_i X = c_X Q_i s`, whatever the offset. -/
-theorem QX (h : SYM T) (LA : Stmt.LabelAlgebra) (i : Fin 2) : M.F.Q i M.F.X = M.F.cX • M.F.Q i (lab T T.φb 0) := by
+theorem QX (h : Core T) (LA : Stmt.LabelAlgebra) (i : Fin 2) : M.F.Q i M.F.X = M.F.cX • M.F.Q i (lab T T.φb 0) := by
   have pe : T.par T.φb = T.φb := (h.φ_scalar _).2
   refine M.F.detects fun f t => ?_
   rw [map_smul, M.F.hQ, M.F.hQ, M.F.hX]
@@ -154,7 +154,7 @@ theorem QX (h : SYM T) (LA : Stmt.LabelAlgebra) (i : Fin 2) : M.F.Q i M.F.X = M.
   · simp only [Bool.not_true, Bool.false_eq_true, if_false, XuGap.anomaly, map_add, map_smul, M.F.common]
     simp [XuGap.Superalgebra.undotted, XuGap.rotatedAction_one]
 
-theorem cX_eq (h : SYM T) (LA : Stmt.LabelAlgebra) : M.F.cX = -(2 / 3) * T.r * M.c := by
+theorem cX_eq (h : Core T) (LA : Stmt.LabelAlgebra) : M.F.cX = -(2 / 3) * T.r * M.c := by
   have a := M.F.anomaly_eq 0
   have j (i k) : M.F.J i k = lab T (UJ T M.c i k) 0 := M.current i k
   rw [QX M h LA, j, j, bar_lab M LA h, bar_lab M LA h, Q_lab M LA h, lab_sub, constraint h, lab_smul] at a

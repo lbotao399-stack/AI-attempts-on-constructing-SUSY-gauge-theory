@@ -10,6 +10,6 @@ open Ward
 
 /-- **T2.** The joint spectral measure of `T` is an upstream `JointSpectrum`.
 Depends: `JointSpectrum`, `EnergyDense` (proved). SYM: `spectrum`. Row 1. -/
-def Ward.SpectrumModel : Prop := ∀ T : Theory, SYM T → Nonempty (Base T)
+def Ward.SpectrumModel : Prop := ∀ T : Theory, Core T → Nonempty (Base T)
 
 end GoT

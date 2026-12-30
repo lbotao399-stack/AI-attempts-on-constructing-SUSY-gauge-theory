@@ -15,7 +15,7 @@ open Complex Matrix
 namespace GoT
 variable {T : Theory}
 
-theorem eq_of_field (h : SYM T) {V W : T.L} (e : ∀ f : Test, T.field V f = T.field W f) : V = W := by
+theorem eq_of_field (h : Core T) {V W : T.L} (e : ∀ f : Test, T.field V f = T.field W f) : V = W := by
   rw [← sub_eq_zero]
   exact h.field_injective _ fun f _ => by rw [map_sub, LinearMap.sub_apply, e, sub_self]
 
@@ -25,7 +25,7 @@ def dt (μ : Fin 4) (f : Test) : Test := LineDeriv.lineDerivOp (EuclideanSpace.s
 theorem dt_apply (μ) (f : Test) (x) : dt μ f x = fderiv ℝ f x (EuclideanSpace.single μ 1) := by
   exact SchwartzMap.lineDerivOp_apply_eq_fderiv _ _ _
 
-theorem field_dt (h : SYM T) (μ V) (f : Test) :
+theorem field_dt (h : Core T) (μ V) (f : Test) :
     T.field (T.der μ V) f = (if μ = 0 then -I else -1 : ℂ) • T.field V (dt μ f) :=
   h.field_der V μ f _ (dt_apply μ f)
 
@@ -64,7 +64,7 @@ def pb (A : SL2) (f : Test) : Test :=
       (by ext1 x; exact lorentz_inv A x)
       (by ext1 x; have := lorentz_inv A⁻¹ x; rw [inv_inv] at this; exact this)).toContinuousLinearEquiv) f
 
-theorem lor_field (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) (f : Test) :
+theorem lor_field (h : Core T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) (f : Test) :
     lo T A * T.field V f = T.field (T.rot (A, A') V) (pb A f) * lo T A := by
   ext v
   refine h.field_lor V A A' f (pb A f) hA (fun x => ?_) v
@@ -81,11 +81,11 @@ theorem lo_cancel (A : SL2) {X Y : Module.End ℂ T.U.smooth} (e : X * lo T A = 
   simpa only [mul_assoc, ← lo_mul, mul_inv_cancel, lo_one, mul_one] using this
 
 /-- two labels agree if their rotated fields do -/
-theorem eq_of_lor (h : SYM T) (A : SL2) {V W : T.L}
+theorem eq_of_lor (h : Core T) (A : SL2) {V W : T.L}
     (e : ∀ f : Test, T.field V (pb A f) * lo T A = T.field W (pb A f) * lo T A) : V = W :=
   eq_of_field h fun f => by rw [← pb_surj A f]; exact lo_cancel A (e _)
 
-theorem lo_Q (h : SYM T) (A : SL2) (α) : lo T A * T.Q α = ∑ β, (A⁻¹).1 α β • (T.Q β * lo T A) := by
+theorem lo_Q (h : Core T) (A : SL2) (α) : lo T A * T.Q α = ∑ β, (A⁻¹).1 α β • (T.Q β * lo T A) := by
   ext v
   simp only [LinearMap.sum_apply, LinearMap.smul_apply, Submodule.coe_sum, Submodule.coe_smul]
   exact h.charge_lor A α v
@@ -104,7 +104,7 @@ theorem lo_adj (A : SL2) (v w : T.U.smooth) :
   congr 1
   simp
 
-theorem lo_Qb (h : SYM T) (A : SL2) (α) :
+theorem lo_Qb (h : Core T) (A : SL2) (α) :
     lo T A * T.Qb α = ∑ β, conj ((A⁻¹).1 α β) • (T.Qb β * lo T A) := by
   have k : T.Qb α = ∑ β, conj ((A⁻¹).1 α β) • (lo T A⁻¹ * (T.Qb β * lo T A)) := by
     refine LinearMap.ext fun v => ext_inner_smooth fun u => ?_
@@ -141,7 +141,7 @@ theorem inv_neg_one : ((-1 : SL2)⁻¹).1 = -1 := by
   rw [Matrix.SpecialLinearGroup.coe_inv]; ext i j; fin_cases i <;> fin_cases j <;> simp [Matrix.adjugate_fin_two]
 
 /-- Lorentz covariance of the variation, for both charges -/
-theorem rot_δ (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (α V) :
+theorem rot_δ (h : Core T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (α V) :
     T.rot (A, A') (T.δ α V) = ∑ β, (A⁻¹).1 α β • T.δ β (T.rot (A, A') V) := by
   refine eq_of_lor h A fun f => ?_
   rw [← lor_field h A A' hA, ← (h.variation α V f).1, mul_sub, ← mul_assoc, ← mul_assoc, lo_Q h,
@@ -155,7 +155,7 @@ theorem inv_map_conj (A A' : SL2) (hA : A'.1 = A.1.map conj) (i j) :
   rw [Matrix.SpecialLinearGroup.coe_inv, Matrix.SpecialLinearGroup.coe_inv, hA]
   fin_cases i <;> fin_cases j <;> simp [Matrix.adjugate_fin_two]
 
-theorem rot_δb (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (α V) :
+theorem rot_δb (h : Core T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (α V) :
     T.rot (A, A') (T.δb α V) = ∑ β, (A'⁻¹).1 α β • T.δb β (T.rot (A, A') V) := by
   simp only [inv_map_conj A A' hA]
   refine eq_of_lor h A fun f => ?_
@@ -165,12 +165,12 @@ theorem rot_δb (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (α V) :
     Finset.sum_mul, Finset.mul_sum, smul_mul_assoc, mul_smul_comm, sub_mul, smul_sub,
     Finset.sum_sub_distrib, mul_assoc, lor_field h A A' hA]
 
-theorem par_δ (h : SYM T) (α V) : T.par (T.δ α V) = -T.δ α (T.par V) := by
+theorem par_δ (h : Core T) (α V) : T.par (T.δ α V) = -T.δ α (T.par V) := by
   have := rot_δ h (-1) (-1) conj_neg_one α V
   rw [inv_neg_one] at this
   fin_cases α <;> simpa [Fin.sum_univ_two, Theory.par] using this
 
-theorem par_δb (h : SYM T) (α V) : T.par (T.δb α V) = -T.δb α (T.par V) := by
+theorem par_δb (h : Core T) (α V) : T.par (T.δb α V) = -T.δb α (T.par V) := by
   have := rot_δb h (-1) (-1) conj_neg_one α V
   rw [inv_neg_one] at this
   fin_cases α <;> simpa [Fin.sum_univ_two, Theory.par] using this
@@ -186,12 +186,12 @@ theorem lorentz_neg_one (x) : lorentz (-1) x = x := by
     rw [mink_lorentz]; simp
   rw [← e, this]
 
-theorem par_field (h : SYM T) (V) (f : Test) :
+theorem par_field (h : Core T) (V) (f : Test) :
     lo T (-1) * T.field V f = T.field (T.par V) f * lo T (-1) := by
   ext v
   exact h.field_lor V (-1) (-1) f f conj_neg_one (fun x => by rw [lorentz_neg_one]) v
 
-theorem par_der (h : SYM T) (μ V) : T.par (T.der μ V) = T.der μ (T.par V) :=
+theorem par_der (h : Core T) (μ V) : T.par (T.der μ V) = T.der μ (T.par V) :=
   eq_of_field h fun f => lo_cancel (-1) (by
     rw [← par_field h, field_dt h, field_dt h, mul_smul_comm, par_field h, smul_mul_assoc])
 
@@ -219,28 +219,28 @@ theorem alg_mixed {R : Type*} [Ring R] [Algebra ℂ R] (a : ℂ) (c : Fin 4 → 
   simp only [Fin.sum_univ_four, smul_mul_assoc, mul_smul_comm, add_mul, mul_add]
   module
 
-theorem two_δδ (h : SYM T) (α β V) (f : Test) : T.field (T.δ α (T.δ β V)) f =
+theorem two_δδ (h : Core T) (α β V) (f : Test) : T.field (T.δ α (T.δ β V)) f =
     T.Q α * (T.Q β * T.field V f - T.field (T.par V) f * T.Q β) -
       (-(T.Q β * T.field (T.par V) f - T.field V f * T.Q β)) * T.Q α := by
   rw [← (h.variation α _ f).1, par_δ h, map_neg, ← (h.variation β V f).1]
   congr 2
   change -(T.field (T.δ β (T.par V)) f) = _
   rw [← (h.variation β _ f).1, par_par]
-theorem two_bb (h : SYM T) (α β V) (f : Test) : T.field (T.δb α (T.δb β V)) f =
+theorem two_bb (h : Core T) (α β V) (f : Test) : T.field (T.δb α (T.δb β V)) f =
     T.Qb α * (T.Qb β * T.field V f - T.field (T.par V) f * T.Qb β) -
       (-(T.Qb β * T.field (T.par V) f - T.field V f * T.Qb β)) * T.Qb α := by
   rw [← (h.variation α _ f).2, par_δb h, map_neg, ← (h.variation β V f).2]
   congr 2
   change -(T.field (T.δb β (T.par V)) f) = _
   rw [← (h.variation β _ f).2, par_par]
-theorem two_δb (h : SYM T) (α β V) (f : Test) : T.field (T.δ α (T.δb β V)) f =
+theorem two_δb (h : Core T) (α β V) (f : Test) : T.field (T.δ α (T.δb β V)) f =
     T.Q α * (T.Qb β * T.field V f - T.field (T.par V) f * T.Qb β) -
       (-(T.Qb β * T.field (T.par V) f - T.field V f * T.Qb β)) * T.Q α := by
   rw [← (h.variation α _ f).1, par_δb h, map_neg, ← (h.variation β V f).2]
   congr 2
   change -(T.field (T.δb β (T.par V)) f) = _
   rw [← (h.variation β _ f).2, par_par]
-theorem two_bδ (h : SYM T) (α β V) (f : Test) : T.field (T.δb α (T.δ β V)) f =
+theorem two_bδ (h : Core T) (α β V) (f : Test) : T.field (T.δb α (T.δ β V)) f =
     T.Qb α * (T.Q β * T.field V f - T.field (T.par V) f * T.Q β) -
       (-(T.Q β * T.field (T.par V) f - T.field V f * T.Q β)) * T.Qb α := by
   rw [← (h.variation α _ f).2, par_δ h, map_neg, ← (h.variation β V f).1]
@@ -248,7 +248,7 @@ theorem two_bδ (h : SYM T) (α β V) (f : Test) : T.field (T.δb α (T.δ β V)
   change -(T.field (T.δ β (T.par V)) f) = _
   rw [← (h.variation β _ f).1, par_par]
 
-theorem Qb_anti (h : SYM T) (α β) : T.Qb α * T.Qb β + T.Qb β * T.Qb α = 0 := by
+theorem Qb_anti (h : Core T) (α β) : T.Qb α * T.Qb β + T.Qb β * T.Qb α = 0 := by
   refine LinearMap.ext fun v => ext_inner_smooth fun u => ?_
   have := congrArg (fun X : Module.End ℂ T.U.smooth => ⟪((X u : T.U.smooth) : T.H), (v : T.H)⟫_ℂ)
     (h.charge_anti α β)
@@ -313,7 +313,7 @@ theorem IsPoly.mul {f g} (a : IsPoly f) (b : IsPoly g) : IsPoly fun A B => f A B
 theorem IsPoly.sub {f g} (a : IsPoly f) (b : IsPoly g) : IsPoly fun A B => f A B - g A B := by
   obtain ⟨p, hp⟩ := a; obtain ⟨q, hq⟩ := b
   exact ⟨p - q, fun A B => by beta_reduce; rw [map_sub, hp, hq]⟩
-theorem isPoly_rot (h : SYM T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : IsPoly fun A B => ℓ (T.rot (A, B) V) :=
+theorem isPoly_rot (h : Core T) (V) (ℓ : T.L →ₗ[ℂ] ℂ) : IsPoly fun A B => ℓ (T.rot (A, B) V) :=
   h.rot_poly V ℓ
 theorem isPoly_invA (i j) : IsPoly fun A _ => (A⁻¹).1 i j := by
   simp only [Matrix.SpecialLinearGroup.coe_inv, Matrix.adjugate_fin_two]
@@ -410,25 +410,25 @@ theorem IsAdj.smul {X Y : Module.End ℂ T.U.smooth} (h : IsAdj X Y) (c : ℂ) :
     IsAdj (c • X) (conj c • Y) := fun v w => by
   simp only [LinearMap.smul_apply, Submodule.coe_smul, inner_smul_left, inner_smul_right, conj_conj]
   rw [h]
-theorem adj_field (h : SYM T) (V) (f : Test) : IsAdj (T.field V f) (T.field (T.star V) (cj f)) :=
+theorem adj_field (h : Core T) (V) (f : Test) : IsAdj (T.field V f) (T.field (T.star V) (cj f)) :=
   h.field_star V f (cj f) fun _ => rfl
 theorem adj_lo (A : SL2) : IsAdj (T := T) (lo T A) (lo T A⁻¹) := fun v w => by
   have := lo_adj (T := T) A⁻¹ v w
   rw [inv_inv] at this
   exact this.symm
 
-theorem eq_of_cj (h : SYM T) {V W : T.L} (e : ∀ f : Test, T.field V (cj f) = T.field W (cj f)) : V = W :=
+theorem eq_of_cj (h : Core T) {V W : T.L} (e : ∀ f : Test, T.field V (cj f) = T.field W (cj f)) : V = W :=
   eq_of_field h fun f => by rw [← cj_cj f]; exact e _
 
-theorem adj_Qb (h : SYM T) (α) : IsAdj (T.Qb α) (-T.Q α) := fun v w => by
+theorem adj_Qb (h : Core T) (α) : IsAdj (T.Qb α) (-T.Q α) := fun v w => by
   rw [h.charge_star]; simp
-theorem adj_Q (h : SYM T) (α) : IsAdj (T.Q α) (-T.Qb α) := by
+theorem adj_Q (h : Core T) (α) : IsAdj (T.Q α) (-T.Qb α) := by
   intro v w
   have := (adj_Qb h α).symm v w
   simp only [LinearMap.neg_apply, Submodule.coe_neg, inner_neg_right, inner_neg_left] at this ⊢
   rw [← this, neg_neg]
 
-theorem star_rot_lor (h : SYM T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) :
+theorem star_rot_lor (h : Core T) (A A' : SL2) (hA : A'.1 = A.1.map conj) (V) :
     T.star (T.rot (A, A') V) = T.rot (A, A') (T.star V) := by
   refine eq_of_lor h A fun f => ?_
   -- adjoint of `U φ = φ' U` at `A⁻¹` side

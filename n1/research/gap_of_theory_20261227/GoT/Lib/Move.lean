@@ -94,11 +94,11 @@ end Rep
 
 variable {T : Theory}
 
-theorem move_field (h : SYM T) (V : T.L) (g : Test) (x : E4) (v : T.U.smooth) :
+theorem move_field (h : Core T) (V : T.L) (g : Test) (x : E4) (v : T.U.smooth) :
     T.U.move x (T.field V g v) = T.field V (g.compSubConstCLM ℂ x) (T.U.move x v) :=
   Subtype.ext (h.field_trans V x g _ (fun y => by simp) v)
 
-theorem move_vac (h : SYM T) (x : E4) : T.U.move x T.Ω = T.Ω := Subtype.ext (h.vacuum_trans x)
+theorem move_vac (h : Core T) (x : E4) : T.U.move x T.Ω = T.Ω := Subtype.ext (h.vacuum_trans x)
 
 theorem move_add (x : E4) (v w : T.U.smooth) : T.U.move x (v + w) = T.U.move x v + T.U.move x w :=
   Subtype.ext (map_add (T.U.trans x) (v : T.H) w)
@@ -107,13 +107,13 @@ theorem move_smul (x : E4) (c : ℂ) (v : T.U.smooth) : T.U.move x (c • v) = c
   Subtype.ext (map_smul (T.U.trans x) c (v : T.H))
 
 /-- `Q̄_α = -Q_α*`, read from the other side. -/
-theorem star_charge (h : SYM T) (α) (v w : T.U.smooth) :
+theorem star_charge (h : Core T) (α) (v w : T.U.smooth) :
     ⟪(w : T.H), (T.Q α v : T.H)⟫_ℂ = -⟪(T.Qb α w : T.H), (v : T.H)⟫_ℂ := by
   rw [← inner_conj_symm, ← neg_eq_iff_eq_neg.mpr (h.charge_star α w v), map_neg, inner_conj_symm]
 
 /-- Local vectors are dense in the smooth vectors: two bounded functionals that agree on local
 vectors agree on smooth vectors. -/
-theorem eq_of_local (h : SYM T) (F G : T.H →L[ℂ] ℂ)
+theorem eq_of_local (h : Core T) (F G : T.H →L[ℂ] ℂ)
     (e : ∀ v ∈ T.localVectors, F (v : T.H) = G (v : T.H)) (v : T.U.smooth) :
     F (v : T.H) = G (v : T.H) := by
   refine sub_eq_zero.mp (norm_le_zero_iff.mp (le_of_forall_pos_le_add fun s s0 => ?_))
@@ -130,7 +130,7 @@ theorem eq_of_local (h : SYM T) (F G : T.H →L[ℂ] ℂ)
 
 /-- An operator that annihilates the vacuum and acts on fields by a graded commutator commutes with
 translations on local vectors. -/
-theorem comm_local (h : SYM T) (A : Module.End ℂ T.U.smooth) (d : Module.End ℂ T.L)
+theorem comm_local (h : Core T) (A : Module.End ℂ T.U.smooth) (d : Module.End ℂ T.L)
     (A0 : A T.Ω = 0)
     (var : ∀ V (g : Test), A * T.field V g - T.field (T.par V) g * A = T.field (d V) g) (x : E4) :
     ∀ v ∈ T.localVectors, A (T.U.move x v) = T.U.move x (A v) := by
@@ -155,7 +155,7 @@ theorem comm_local (h : SYM T) (A : Module.End ℂ T.U.smooth) (d : Module.End �
   · intro c a _ ha; show A _ = T.U.move x (A _); rw [move_smul, map_smul, ha, map_smul, move_smul]
 
 /-- The same on all smooth vectors, if there is a formal adjoint. -/
-theorem comm_smooth (h : SYM T) (A B : Module.End ℂ T.U.smooth)
+theorem comm_smooth (h : Core T) (A B : Module.End ℂ T.U.smooth)
     (adj : ∀ v w : T.U.smooth, ⟪(w : T.H), (A v : T.H)⟫_ℂ = -⟪(B w : T.H), (v : T.H)⟫_ℂ)
     (x : E4) (loc : ∀ v ∈ T.localVectors, A (T.U.move x v) = T.U.move x (A v)) (v : T.U.smooth) :
     A (T.U.move x v) = T.U.move x (A v) := by

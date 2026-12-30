@@ -10,7 +10,7 @@ namespace GoT
 /-- Finitely many matrix elements at one point control a label of bounded dimension, up to multiples of
 the identity. This makes the coefficients of an expansion unique.
 [MG Descent §2, "a finite separating family of tests"] -/
-def Stmt.Separation : Prop := ∀ T : Theory, SYM T → ∀ (n : ℕ) (ℓ : T.L →ₗ[ℂ] ℂ),
+def Stmt.Separation : Prop := ∀ T : Theory, Core T → ∀ (n : ℕ) (ℓ : T.L →ₗ[ℂ] ℂ),
   (∀ V, T.Static V → ℓ V = 0) →
   ∃ (F : Finset (T.U.smooth × T.U.smooth)) (K : ℝ), ∀ V ∈ T.dim n, ∀ (c : ℂ) (b : ℝ)
     (e : ℕ → Test), ShrinksTo 0 e →

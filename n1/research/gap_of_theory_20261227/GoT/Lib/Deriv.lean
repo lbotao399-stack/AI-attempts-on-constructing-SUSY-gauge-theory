@@ -233,7 +233,7 @@ theorem orbit_deriv (v : T.U.smooth) (e : E4) :
   exact d.comp_hasDerivAt (0 : ℝ) a
 
 /-- `[gen_e, φ_V(h)] = -φ_V(∂_e h)`. -/
-theorem gen_field (h : SYM T) (e : E4) (V : T.L) (f : Test) :
+theorem gen_field (h : Core T) (e : E4) (V : T.L) (f : Test) :
     T.U.gen e * T.field V f - T.field V f * T.U.gen e = -T.field V (∂_{e} f) := by
   refine LinearMap.ext fun v => Move.ext_weak T.U fun w => ?_
   let L : Test →ₗ[ℂ] T.H :=

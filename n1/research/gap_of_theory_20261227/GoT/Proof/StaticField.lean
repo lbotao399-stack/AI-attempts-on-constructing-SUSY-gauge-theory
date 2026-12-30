@@ -176,14 +176,14 @@ theorem eq_integral (L : Test →ₗ[ℂ] M) (hL : ∀ μ f, L (dt μ f) = 0) (h
 
 variable {T : Theory}
 
-theorem field_dt_zero (h : SYM T) {V : T.L} (s : T.Static V) (μ) (f : Test) :
+theorem field_dt_zero (h : Core T) {V : T.L} (s : T.Static V) (μ) (f : Test) :
     T.field V (dt μ f) = 0 := by
   have := field_dt h μ V f
   rw [s μ, map_zero, LinearMap.zero_apply] at this
   exact (smul_eq_zero.mp this.symm).resolve_left (by split_ifs <;> simp)
 
 /-- A static field is the integral of the test times one operator. -/
-theorem field_eq (h : SYM T) {V : T.L} (s : T.Static V) {k : Test} (one : ∫ x, k x = 1) (f : Test) :
+theorem field_eq (h : Core T) {V : T.L} (s : T.Static V) {k : Test} (one : ∫ x, k x = 1) (f : Test) :
     T.field V f = (∫ x, f x) • T.field V k :=
   eq_integral (T.field V) (field_dt_zero h s) k one f
 
@@ -217,7 +217,7 @@ theorem exists_far (g : Test) (hg : HasCompactSupport g) :
   rw [sq_lt_sq, abs_of_pos (show 0 < x 1 - y 1 by linarith [x1.1, y1.2]), abs_lt]
   constructor <;> linarith [x1.1, y1.2, x0.1, x0.2, y0.1, y0.2]
 
-theorem even_comm (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
+theorem even_comm (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
     (one : ∫ x, k x = 1) (W : T.L) (g : Test) (hg : HasCompactSupport g) :
     T.field V k * T.field W g = T.field W g * T.field V k := by
   obtain ⟨k', o', sp⟩ := exists_far g hg
@@ -231,7 +231,7 @@ theorem spacelike_symm {f g : Test} (h : Spacelike f g) : Spacelike g f := fun x
   · ring
   · exact Finset.sum_congr rfl fun k _ => by simp only [PiLp.sub_apply]; ring
 
-theorem odd_comm (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
+theorem odd_comm (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
     (one : ∫ x, k x = 1) (W : T.L) (g : Test) (hg : HasCompactSupport g) :
     T.field V k * T.field W g = T.field (T.par W) g * T.field V k := by
   obtain ⟨k', o', sp⟩ := exists_far g hg
@@ -246,7 +246,7 @@ theorem odd_comm (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : 
   exact smul_right_injective _ two_ne_zero this
 
 /-- The vacuum is an eigenvector. -/
-theorem vac (h : SYM T) {V : T.L} (s : T.Static V) {k : Test} (one : ∫ x, k x = 1) :
+theorem vac (h : Core T) {V : T.L} (s : T.Static V) {k : Test} (one : ∫ x, k x = 1) :
     ∃ c : ℂ, T.field V k T.Ω = c • T.Ω := by
   have i (y : E4) : T.U.trans y (T.field V k T.Ω : T.H) = (T.field V k T.Ω : T.H) := by
     rw [h.field_trans V y k (k.compSubConstCLM ℂ y) (fun x => by simp)]
@@ -259,7 +259,7 @@ theorem vac (h : SYM T) {V : T.L} (s : T.Static V) {k : Test} (one : ∫ x, k x 
   obtain ⟨c, hc⟩ := Submodule.mem_span_singleton.mp (h.vacuum_unique _ i)
   exact ⟨c, Subtype.ext hc.symm⟩
 
-theorem even_local (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
+theorem even_local (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
     (one : ∫ x, k x = 1) : ∃ c : ℂ, ∀ w ∈ T.localVectors, T.field V k w = c • w := by
   obtain ⟨c, hc⟩ := vac h s one
   refine ⟨c, fun w hw => ?_⟩
@@ -278,7 +278,7 @@ theorem even_local (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k :
       rw [List.map_cons, List.prod_cons, Module.End.mul_apply, this,
         ih fun q hq => hl q (List.mem_cons_of_mem _ hq), map_smul]
 
-theorem odd_local (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
+theorem odd_local (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
     (one : ∫ x, k x = 1) : ∀ w ∈ T.localVectors, T.field V k w = 0 := by
   have z : T.field V k T.Ω = 0 := by
     obtain ⟨c, hc⟩ := vac h s one
@@ -305,7 +305,7 @@ theorem odd_local (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k :
         ih fun q hq => hl q (List.mem_cons_of_mem _ hq), map_zero]
 
 /-- A smooth vector orthogonal to the local vectors is zero. -/
-theorem local_dense (h : SYM T) {a b : T.U.smooth}
+theorem local_dense (h : Core T) {a b : T.U.smooth}
     (o : ∀ w ∈ T.localVectors, ⟪(w : T.H), (a : T.H)⟫_ℂ = ⟪(w : T.H), (b : T.H)⟫_ℂ) : a = b := by
   rw [← sub_eq_zero]
   set d := a - b with hd
@@ -324,7 +324,7 @@ theorem local_dense (h : SYM T) {a b : T.U.smooth}
   simp at k
   nlinarith
 
-theorem static_star (h : SYM T) {V : T.L} (s : T.Static V) : T.Static (T.star V) := fun μ => by
+theorem static_star (h : Core T) {V : T.L} (s : T.Static V) : T.Static (T.star V) := fun μ => by
   refine eq_of_field h fun f => ?_
   rw [map_zero, LinearMap.zero_apply, field_dt h]
   have a := adj_field h V (dt μ (cj f))
@@ -332,7 +332,7 @@ theorem static_star (h : SYM T) {V : T.L} (s : T.Static V) : T.Static (T.star V)
   have b : IsAdj (T := T) 0 0 := fun v w => by simp
   rw [a.unique b, smul_zero]
 
-theorem even_scalar (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
+theorem even_scalar (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k : Test}
     (one' : ∫ x, cj k x = 1) :
     ∃ c : ℂ, T.field V k = c • (1 : Module.End ℂ T.U.smooth) := by
   obtain ⟨c, hc⟩ := even_local h (static_star h s)
@@ -341,7 +341,7 @@ theorem even_scalar (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = V) {k 
   rw [adj_field h V k v w, hc w hw]
   simp [mul_comm]
 
-theorem odd_zero (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
+theorem odd_zero (h : Core T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : Test}
     (one' : ∫ x, cj k x = 1) : T.field V k = 0 := by
   have z := odd_local h (static_star h s) (by
     rw [Theory.par, ← star_rot_lor h (-1) (-1) conj_neg_one, ← map_neg]; exact congrArg _ e) one'
@@ -349,7 +349,7 @@ theorem odd_zero (h : SYM T) {V : T.L} (s : T.Static V) (e : T.par V = -V) {k : 
   rw [adj_field h V k v w, z w hw]
   simp
 
-theorem static_field (h : SYM T) (V : T.L) (s : T.Static V) :
+theorem static_field (h : Core T) (V : T.L) (s : T.Static V) :
     ∃ c : ℂ, ∀ f : Test, T.field V f = (c * ∫ x, f x) • (1 : Module.End ℂ T.U.smooth) := by
   obtain ⟨e, he⟩ := exists_shrinks 0
   set k := e 0

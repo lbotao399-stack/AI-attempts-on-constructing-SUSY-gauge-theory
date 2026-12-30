@@ -13,7 +13,7 @@ theorem euc_lin (a b : ℝ) (x y : E4) : euc (a • x + b • y) = (a : ℂ) •
   simp only [euc, PiLp.add_apply, PiLp.smul_apply, smul_eq_mul, ofReal_add, ofReal_mul, add_smul,
     Finset.sum_add_distrib, Finset.smul_sum, smul_smul]
 
-theorem cov (h : SYM T) {v v' : E4} {g : SL2 × SL2} (h1 : g.1.1 ∈ unitary M2) (h2 : g.2.1 ∈ unitary M2)
+theorem cov (h : Core T) {v v' : E4} {g : SL2 × SL2} (h1 : g.1.1 ∈ unitary M2) (h2 : g.2.1 ∈ unitary M2)
     (hg : euc v = g.1.1 * euc v' * g.2.1ᵀ) {V W : T.L} (hV : V ∈ T.dim N) (hW : W ∈ T.dim M) (s : ℝ) :
     S.cAt V W s v = S.cAt (T.rot g⁻¹ V) (T.rot g⁻¹ W) s v' ∧
       S.dAt V W s v = T.rot g (S.dAt (T.rot g⁻¹ V) (T.rot g⁻¹ W) s v') := by
@@ -31,7 +31,7 @@ theorem inv_turn {v v' : E4} {g : SL2 × SL2} (hg : euc v = g.1.1 * euc v' * g.2
     _ = _ := by rw [hg, Matrix.transpose_mul]; simp only [Matrix.mul_assoc]
 
 theorem main (AF : Ward.AngularFinite) (SF : Stmt.StaticField) (VV : Stmt.VacuumValue)
-    (RC : Stmt.RotationCovariance) (h : SYM T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
+    (RC : Stmt.RotationCovariance) (h : Core T) {n m : ℕ} (hn : n + 2 ≤ N) (hm : m + 2 ≤ M)
     (H1 : ∀ vev : T.L →ₗ[ℂ] ℂ, (∀ V (h : Test), ⟪(T.Ω : T.H), (T.field V h T.Ω : T.H)⟫_ℂ = vev V * ∫ x, h x) →
       ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, Moves S 1 vev V W)
     (H0 : ∀ ℓ : T.L →ₗ[ℂ] ℂ, (∀ V, T.Static V → ℓ V = 0) → ∀ V ∈ T.dim n, ∀ W ∈ T.dim m, Moves S 0 ℓ V W)

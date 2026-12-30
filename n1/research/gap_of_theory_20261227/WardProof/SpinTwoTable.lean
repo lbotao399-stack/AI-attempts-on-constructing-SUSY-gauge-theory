@@ -123,7 +123,7 @@ theorem quartic (f : SL2 → ℂ) (P : MvPolynomial (Bool × Fin 2 × Fin 2) ℂ
     simp [mono, Fin.sum_univ_five, v3, v4]
     linear_combination alg (A.1 0 0) (A.1 1 0) (q.coeff 0) (q.coeff 1) (q.coeff 2) (q.coeff 3) (q.coeff 4) h
 
-theorem table (h : SYM T) {w : T.L} (hw : w ∈ T.dim 8) (hu : T.HighU 4 w) (hd : ∀ B, T.rot (1, B) w = w) :
+theorem table (h : Core T) {w : T.L} (hw : w ∈ T.dim 8) (hu : T.HighU 4 w) (hd : ∀ B, T.rot (1, B) w = w) :
     ∃ τ : (Fin 5 → ℂ) →ₗ[ℂ] T.L, (∀ x, τ x ∈ T.dim 8) ∧
       (∀ (A B : SL2) d, T.rot (A, B) (τ (mono 4 d)) = τ (mono 4 (A.1 *ᵥ d))) ∧ τ (mono 4 ![1, 0]) = w := by
   haveI := h.dim_finite 8

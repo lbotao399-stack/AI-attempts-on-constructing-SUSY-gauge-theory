@@ -38,7 +38,7 @@ theorem bi_abar (β β') : T.bi T.abar β β' = (3 / (2 * T.r * T.a)) • T.δ 1
 theorem bi_der (V) (β β') : T.bi (fun μ => T.der μ V) β β' = T.dd β β' V := by
   simp [Theory.bi, Theory.dd]
 
-theorem abar_desc (L : Stmt.LabelAlgebra) (h : SYM T) (β β') :
+theorem abar_desc (L : Stmt.LabelAlgebra) (h : Core T) (β β') :
     T.δ 0 (T.bi T.abar β β') = T.dd β β' T.φb := by
   have a0 : (T.a : ℂ) ≠ 0 := by exact_mod_cast h.a_pos.ne'
   have r0 := h.r_ne

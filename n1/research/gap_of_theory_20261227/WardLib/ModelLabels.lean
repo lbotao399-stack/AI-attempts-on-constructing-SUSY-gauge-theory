@@ -17,7 +17,7 @@ def Ud (T : Theory) (i j : Fin 2) : Module.End ℂ T.L :=
 theorem bars (q : ℂ) (V : T.L) : Ub T q 1 V = q • T.δ 0 V ∧ Ub T q 0 V = -q • T.δ 1 V := by
   constructor <;> simp [Ub, eps, Fin.sum_univ_two]
 
-theorem traceJ (h : SYM T) (i : Fin 2) : T.bi (fun μ => T.J μ 0) 1 i =
+theorem traceJ (h : Core T) (i : Fin 2) : T.bi (fun μ => T.J μ 0) 1 i =
     T.bi (fun μ => T.J μ 1) 0 i + (2 * T.r) • T.lamb i := by
   have := h.J_trace 0 1 i
   simp only [eps] at this
@@ -25,7 +25,7 @@ theorem traceJ (h : SYM T) (i : Fin 2) : T.bi (fun μ => T.J μ 0) 1 i =
   rw [← this]; module
 
 /-- `FZ.constraint`, with `cX = -(2/3) r c`. -/
-theorem constraint (h : SYM T) (q c : ℂ) (i : Fin 2) :
+theorem constraint (h : Core T) (q c : ℂ) (i : Fin 2) :
     Ub T q 1 (UJ T c i 0) - Ub T q 0 (UJ T c i 1) = (-(2 / 3) * T.r * c) • UQ T q i T.φb := by
   have e (α β β') : T.δ α (T.bi T.R β β') = _ := h.δR α β β'
   have t := traceJ h
@@ -34,11 +34,11 @@ theorem constraint (h : SYM T) (q c : ℂ) (i : Fin 2) :
   fin_cases i <;> simp [UJ, UQ, eps, Fin.sum_univ_two, e, t, l] <;> module
 
 /-- `FZ.chiral`. -/
-theorem chiral (h : SYM T) (q : ℂ) (i : Fin 2) : Ub T q i T.φb = 0 := by
+theorem chiral (h : Core T) (q : ℂ) (i : Fin 2) : Ub T q i T.φb = 0 := by
   simp [Ub, (h.chiral _).2]
 
 /-- `PointMultiplet.mixed` with the derivative of `Dictionary`. -/
-theorem derivative (LA : Stmt.LabelAlgebra) (h : SYM T) (q : ℂ) (hq : q * q * T.a = 2 * I) (i j : Fin 2) (V : T.L) :
+theorem derivative (LA : Stmt.LabelAlgebra) (h : Core T) (q : ℂ) (hq : q * q * T.a = 2 * I) (i j : Fin 2) (V : T.L) :
     Ub T q j (UQ T q i V) + UQ T q i (Ub T q j V) = (2 : ℂ) • Ud T i j V := by
   have k (α β) : T.δb β (T.δ α V) = (T.a : ℂ) • T.dd α β V - T.δ α (T.δb β V) := by
     rw [← (LA T h).2.2.2.2.2.1 α β V]; abel
@@ -50,7 +50,7 @@ theorem derivative (LA : Stmt.LabelAlgebra) (h : SYM T) (q : ℂ) (hq : q * q * 
       linear_combination I * hq' - 2 * I_sq | linear_combination (-I) * hq' - 2 * I_sq | linear_combination I * hq' + 2 * I_sq | skip
 
 /-- third clause of `Dictionary`; `k' = -(q a / 2)`. -/
-theorem descent (h : SYM T) (q c : ℂ) (hc : c ≠ 0) (i j : Fin 2) :
+theorem descent (h : Core T) (q c : ℂ) (hc : c ≠ 0) (i j : Fin 2) :
     (-1 / (2 * (-(2 / 3) * T.r * c))) • Ub T q 0 (UJ T c i j) =
       (-(q * T.a / 2)) • ∑ β', ∑ β, (eps i β' * eps j β) • T.bi T.abar β β' := by
   have r0 := h.r_ne
@@ -66,7 +66,7 @@ theorem descent (h : SYM T) (q c : ℂ) (hc : c ≠ 0) (i j : Fin 2) :
   exact Finset.sum_congr rfl fun _ _ => Finset.sum_congr rfl fun _ _ => smul_comm _ _ _
 
 /-- `PointMultiplet.curl_eq`: the left side is a multiple of `curlOpp`, and `curlOpp = δ 0 B` is in `bar 1`. -/
-theorem curlMatch (h : SYM T) (q c : ℂ) :
+theorem curlMatch (h : Core T) (q c : ℂ) :
     Ud T 1 0 (Ub T q 0 (UJ T c 0 0)) - Ud T 0 0 (Ub T q 0 (UJ T c 1 0)) = (-I * q * c) • T.curlOpp := by
   have e (α β β') : T.δ α (T.bi T.R β β') = _ := h.δR α β β'
   rw [(bars q _).2, (bars q _).2]

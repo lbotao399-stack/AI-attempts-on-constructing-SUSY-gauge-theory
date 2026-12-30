@@ -624,7 +624,7 @@ theorem exists_plateau : ∃ k : ℕ → Test,
 
 section Main
 
-variable {T : Theory} (h : SYM T)
+variable {T : Theory} (h : Core T)
 
 /-- The matrix element as a functional of the test. -/
 def elt (V : T.L) (w v : T.U.smooth) : Test →ₗ[ℂ] ℂ where
