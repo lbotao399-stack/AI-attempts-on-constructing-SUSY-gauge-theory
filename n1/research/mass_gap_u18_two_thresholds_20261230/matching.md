@@ -5,6 +5,8 @@ has two entry points. One takes a nonzero point reading. The other
 requires the physical, compensated ratio data on the same registry.
 This note identifies what the programme supplies to the second entry
 point and the exact residual condition on a prescribed subtraction.
+The [finite-moment construction](plaquette-moments.md) provides
+one such subtraction without further assumptions at any geometry.
 
 ## 1. Keep the regulator and the path
 
@@ -27,7 +29,10 @@ No bound on the marked pair is used in that construction.
 
 ### One finite set in each period sequence
 
-The open hypothesis `WordInputs.pair` now has the following form.
+The open hypothesis `WordInputs.pair` is the signed test
+`MomentTest.Moments` at reference gauge parameter zero. By
+`MomentTest.iff_covered` it is equivalent to the following condition
+at the target coupling.
 There is one $c>0$ such that, for **every** strictly increasing
 sequence $p$ of period indices, some $k$ satisfies
 
@@ -203,8 +208,10 @@ at every cutoff. This is a counterexample only to an inference
 from these coupling clauses. It is not a construction of the
 partition functions of the physical family.
 
-Thus the basic selected application uses the measured point and
-its square. The compensated version either needs the stated physical
-vacuum comparison or uses the small-box size and endpoint conditions
-above. Neither argument constructs the original shared interacting
-RG estimates or removes the finite set test at a fixed margin.
+Thus both the measured-point application and a compensated application
+are available from the same programme. Using the particular family
+subtraction of §3 still needs the vacuum comparison or the small-box
+size and endpoint conditions above. The [polynomial price](plaquette-moments.md)
+has no identification with that subtraction. Neither argument constructs
+the original shared interacting RG estimates or removes the finite set
+test at a fixed margin.

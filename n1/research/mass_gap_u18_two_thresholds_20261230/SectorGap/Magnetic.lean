@@ -1,4 +1,5 @@
 import SectorGap.FiniteCover
+import SectorGap.ExpGauge
 import LatticeDag.PlusName
 import LatticeDag.XiPair
 import PhysicalSector.Positive

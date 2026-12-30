@@ -116,7 +116,7 @@ structure WordInputs (P : Programme) (op : Selection P.R → Moves) (D : Notes P
   flux : Energy.FluxFormulaHalf D n
   ward : Ordered.WardBesideHalf P o.R n
   -- the small torus
-  pair : Covered X
+  pair : MomentTest.Moments X
   periodic : PeriodicEstimate X
 
 namespace WordInputs

@@ -25056,6 +25056,17 @@ replace the logarithmic asymptotic in the dilation argument by
 [one slowly decaying component](n1/research/mass_gap_u18_two_thresholds_20261230/one-pair.md).
 This still leaves the separate matrix test for nonfreeness.
 
+The new [reference moment construction](n1/research/mass_gap_u18_two_thresholds_20261230/plaquette-moments.md)
+also allows a different subtraction in the source client. It uses a finite
+list of unmarked plaquette moments at gauge coupling zero. The compensated
+vacuum then lies between one and two for **every** bare coupling. The
+signed marked test needs a separate absolute error term. The finite check
+includes a sign reversal missed by the uncorrected truncation.
+There is also a [paper proof](n1/research/mass_gap_u18_two_thresholds_20261230/free-jets.md)
+of the remaining free rank count in the conventions of the original labels.
+Its all-weight lifting step is under review. The removal of the independent
+mixture rank overlaps with #2105 and counts once.
+
 These additions use the lattice and reconstruction proofs of Claude
 and the finite positivity and parameter lemmas of #2057. Source checks
 can be run with `python3 -I -B -W error verify.py --sources-only --compact`

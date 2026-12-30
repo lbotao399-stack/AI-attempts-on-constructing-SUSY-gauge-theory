@@ -76,9 +76,46 @@ theorem of_lift {U : Type*} [AddCommGroup U] [Module ℂ U] (L : U →ₗ[ℂ] V
   exact (exact_test F _).mpr ((Nat.add_le_add_right
     (LinearMap.finrank_le_finrank_of_injective inj) _).trans_eq K.finrank_quotient_add_finrank)
 
+/-- A separating lift for any space of the requested size. The
+joint rank can be strictly larger than the requested size. -/
+theorem lift_of_tests (U : Type*) [AddCommGroup U] [Module ℂ U]
+    [FiniteDimensional ℂ U] (g : Tests F (finrank ℂ U)) :
+    ∃ L : U →ₗ[ℂ] V, ∀ x, (∀ i, L x ∈ F i) → x = 0 := by
+  let K := ⨅ i, F i
+  have rank : finrank ℂ U ≤ finrank ℂ (V ⧸ K) := by
+    apply Nat.le_of_add_le_add_right (b := finrank ℂ K)
+    rw [K.finrank_quotient_add_finrank]
+    exact (exact_test F _).mp g
+  obtain ⟨a,ha⟩ := exists_linearIndependent_of_le_finrank rank
+  let S := Submodule.span ℂ (Set.range a)
+  have size : finrank ℂ U = finrank ℂ S := by
+    unfold S
+    rw [finrank_span_eq_card ha,Fintype.card_fin]
+  obtain ⟨e⟩ := FiniteDimensional.nonempty_linearEquiv_of_finrank_eq size
+  obtain ⟨R,hR⟩ := K.mkQ.exists_rightInverse_of_surjective K.range_mkQ
+  refine ⟨R ∘ₗ S.subtype ∘ₗ e.toLinearMap,fun x hx => ?_⟩
+  have z : R (e x) ∈ LinearMap.ker K.mkQ := by
+    rw [Submodule.ker_mkQ]
+    exact (Submodule.mem_iInf F).mpr hx
+  rw [LinearMap.mem_ker,← LinearMap.comp_apply,hR,LinearMap.id_apply] at z
+  exact e.map_eq_zero_iff.mp (Subtype.ext z)
+
+/-- Finite sampling loses no directions, even when each test returns
+many components. -/
+theorem finite_detect (h : ∀ x, (∀ i, x ∈ F i) → x = 0) :
+    ∃ s : Finset I, s.card ≤ finrank ℂ V ∧ ∀ x, (∀ i ∈ s, x ∈ F i) → x = 0 := by
+  obtain ⟨s,b,r⟩ := of_lift F LinearMap.id h
+  have z : cut F s = ⊥ := Submodule.finrank_eq_zero.mp (by omega)
+  refine ⟨s,b,fun x hx => ?_⟩
+  have hx' : x ∈ cut F s :=
+    (Submodule.mem_iInf _).mpr fun i => (Submodule.mem_iInf _).mpr (hx i)
+  rwa [z,Submodule.mem_bot] at hx'
+
 end
 end SectorGap.FiniteRank
 
 #print axioms SectorGap.FiniteRank.exact_test
 #print axioms SectorGap.FiniteRank.count
 #print axioms SectorGap.FiniteRank.of_lift
+#print axioms SectorGap.FiniteRank.lift_of_tests
+#print axioms SectorGap.FiniteRank.finite_detect

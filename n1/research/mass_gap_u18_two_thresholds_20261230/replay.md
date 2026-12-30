@@ -1,10 +1,9 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations have passed for 162 new Lean modules and
-635 requested reports. The project build and the final empty-kernel
-replay remain pending. In particular, the narrow imports for
-`GoT.Lib.Point` are still being tested.
+and finite calculations cover 167 new Lean modules and
+686 requested reports. The project build and the final empty-kernel
+replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
 
@@ -22,6 +21,7 @@ including the following commits.
 | Native circle endpoint and its source manifest | `87ad622d2ea42bf9364c64fb61274cfc7c801cbb` |
 | Positive mass and finite words | `9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5` |
 | Active lattice decomposition, reconstruction, open leaves and registry | `054078e2c41532315882e23cc7970c1adfa3d2df` |
+| Comparison with the free criterion in #2105 and #2108 | `c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d` |
 
 The staging code compares the GoT Lean files, verifier and compiler
 inputs across the two builds. It checks the original
@@ -32,11 +32,15 @@ must agree byte for byte. Further imports are listed in the script
 and in [registry.txt](registry.txt), [commutant.txt](commutant.txt)
 and [purity.txt](purity.txt). Header changes limited to the relevant
 projection and shell dependencies are explicit in the staging code.
+The comparison with Guo Shaoyang's `RnkClaim.lean` checks its blob,
+the statement and decomposition trees and the text of the proposition
+`FreeIndependent`. The proof in #2105 is not an import.
 
 ## Commands
 
 The source check runs the signed four-point, collision, matrix
-price and free-jet calculations. It does not compile Lean.
+price, free-jet and signed plaquette moment calculations. It does
+not compile Lean.
 
 ```sh
 python3 -I -B -W error check_review.py

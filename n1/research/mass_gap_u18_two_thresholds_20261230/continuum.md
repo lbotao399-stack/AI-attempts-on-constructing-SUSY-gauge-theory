@@ -15,7 +15,7 @@ There are two continuum arguments to distinguish.
   [original tagged E4 application](tagged.md) on the
   [actual registry](registry.md). Its threshold is retained by
   `CheckedSector`. The [compensated source](matching.md)
-  supplies another call when its normalization bounds hold.
+  supplies another call using [finite unmarked moments](plaquette-moments.md).
 * [Registered.lean](SectorGap/Registered.lean) also calls
   `XuGap.MultipletChart.gap_from_continuum`, the endpoint named
   by the official H1 contract, when the additional data of §5

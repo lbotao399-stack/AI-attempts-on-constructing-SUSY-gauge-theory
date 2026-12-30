@@ -13,6 +13,12 @@ and also its null-field bound on the original mixed theory. In particular
 the latter application no longer needs a second free-limit estimate
 on Euclidean two-point functions.
 
+Guo Shaoyang independently obtained this removal in
+[#2105](../overlap_sector_rank_20261231/SfrNull.lean) and recorded
+the overlap in [#2108](../overlap_sector_rank_20261231/README.md).
+It counts once. The [comparison of free criteria](free-jets.md) here
+also connects that work to the finite polynomial tests.
+
 The rank argument and the canonical size are from Claude's
 `LatticeDag` under Hope7Happiness. The comparison in §2 uses its
 compact-word identities [SectorNodes](../lattice_gap_dag_20261229/LatticeDag/SectorNodes.lean).

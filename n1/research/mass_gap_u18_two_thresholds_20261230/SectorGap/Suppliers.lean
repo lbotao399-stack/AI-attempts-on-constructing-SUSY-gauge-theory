@@ -99,7 +99,8 @@ theorem words {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
     (grid : Grid D) (h : WordInputs P op D X n o) : WindowLattice P op D X n o :=
   ⟨h.renorm, h.list, LatticeMove.gridTranslation_raw D grid, h.contact, h.filled, h.reflection,
     h.many, h.mass, LatticeMove.seamTranslation_raw D grid, Recon.latticeTranslation P.R, h.rotation,
-    kernel grid h, h.flux, h.ward, h.pair, h.periodic, Recon.torusTranslation X⟩
+    kernel grid h, h.flux, h.ward, (MomentTest.iff_covered X).mp h.pair, h.periodic,
+    Recon.torusTranslation X⟩
 
 theorem points {P : Programme} {E : Euclid P} {n : Names}
     (h : PointInputs P E n) : UV.PointFacts P E n :=

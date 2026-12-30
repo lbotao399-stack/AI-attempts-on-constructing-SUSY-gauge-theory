@@ -1,3 +1,4 @@
+import SectorGap.MomentTest
 import SectorGap.MatchBox
 import SectorGap.PhysicalSource
 import SectorGap.FourCharges
@@ -7,9 +8,9 @@ import SectorGap.Particles
 # The measured scalar belongs to the selected U18 registry
 
 The input profiles, period, vacuum and inserted integral below are fixed
-before the selected sector. The U17 consequence accepts every prescribed
-subtraction satisfying the two vacuum bounds on that path. No logarithm
-of an unknown partition function is substituted for an input estimate.
+before the selected sector. A finite-moment subtraction supplies both
+vacuum bounds. Any other prescription satisfying them on the same
+path is also accepted.
 -/
 
 noncomputable section
@@ -140,17 +141,39 @@ theorem PairPath.small (p : PairPath) (h : p.Reads X s V δ t) :
   exact ⟨y,U,i,hU,MatchBox.cover_iff form g hr i,MatchBox.marked_iff form g hr i,(p.prices h _ _).mp w,
     p.register h w⟩
 
+/-- A particular price on every box, including geometries outside
+the family comparison. Its moments only involve the unmarked weight
+at gauge parameter zero. -/
+def MomentProfile (X : Auxiliary P) (p : PairPath) (s : Selection P.R) (t : ℝ) : Prop :=
+  (∀ i N, 1 ≤ Real.exp (-MomentTest.exponent X i N) * partition X i N ∧
+    Real.exp (-MomentTest.exponent X i N) * partition X i N ≤ 2) ∧
+  Prices.Insert boxes (p.along s (partition X)) (p.along s (inserted X))
+    (p.along s (MomentTest.exponent X)) 2 ∧ RegisteredScalar t
+
+theorem PairPath.moments (p : PairPath) (h : p.Reads X s V δ t) :
+    MomentProfile X p s t := by
+  have w : Prices.Vacuum boxes (p.along s (partition X))
+      (p.along s (MomentTest.exponent X)) 2 :=
+    ⟨1,zero_lt_one,Eventually.of_forall fun j =>
+      MomentTest.price X (s.p (p.q j.1)) (s.c (p.e j.2))⟩
+  exact ⟨MomentTest.price X,(p.prices h _ _).mp w,p.register h w⟩
+
 /-- The same cofinal maps price every candidate in every sector. -/
 def ProfileTest (X : Auxiliary P) (s : Selection P.R) (V : Label) (δ t : ℝ) : Prop :=
-  ∃ p : PairPath, p.Reads X s V δ t ∧ SmallProfile X p s t ∧ ∀ (w : ℕ → ℕ → ℝ) (C : ℝ),
+  ∃ p : PairPath, p.Reads X s V δ t ∧ MomentProfile X p s t ∧ SmallProfile X p s t ∧
+    ∀ (w : ℕ → ℕ → ℝ) (C : ℝ),
     (Prices.Vacuum boxes (p.along s (partition X)) (p.along s w) C ↔
       Prices.Insert boxes (p.along s (partition X)) (p.along s (inserted X)) (p.along s w) C) ∧
     (Prices.Vacuum boxes (p.along s (partition X)) (p.along s w) C → RegisteredScalar t)
 
 theorem profile_test (h : Response X s V δ t) : ProfileTest X s V δ t := by
   obtain ⟨p,hp⟩ := PairPath.path h
-  exact ⟨p,hp,p.small hp,fun w C => ⟨p.prices hp w C,
+  exact ⟨p,hp,p.moments hp,p.small hp,fun w C => ⟨p.prices hp w C,
     fun hw => p.register hp hw⟩⟩
+
+theorem ProfileTest.paid (h : ProfileTest X s V δ t) : RegisteredScalar t := by
+  obtain ⟨_,_,a,_⟩ := h
+  exact a.2.2
 
 /-- Transport the very threshold returned by the source call. It need
 not lie below the threshold of the point-scalar call. -/
@@ -170,13 +193,13 @@ def AtRegistry (h : SYM T) (A : Continuum T) (U : T.L) (x y : ℂ) (e : ℝ) : P
     (G.scalar (Continuum.tag T U)) ^ 2 = y ∧ G.scalar (Continuum.tag T U) ≠ 0 ∧
     Nonempty (Tagged.Bundle G.sector (Continuum.tag T U) (false,lab T U 0)
       (G.scalar (Continuum.tag T U))) ∧
-    ∀ t : ℝ, (t:ℂ) = y → RegisteredScalar t →
-      ∃ d, Terminal G.sector d ∧ NativeWitness h A d ∧ Charges.Four A d ∧ OddExcitation T d ∧
-        ∀ v, A.M.J.cut e v = A.M.J.cut d v
+    ∃ d, Terminal G.sector d ∧ NativeWitness h A d ∧ Charges.Four A d ∧ OddExcitation T d ∧
+      ∀ v, A.M.J.cut e v = A.M.J.cut d v
 
 theorem at_registry (A : Continuum T) {U : T.L} {x y q : ℂ} {e : ℝ}
     {h : SYM T} (a : PhysicalSource h A U q x y)
-    (p : PointSignal A U x) (k : NativeWitness h A e) : AtRegistry h A U x y e := by
+    (p : PointSignal A U x) (k : NativeWitness h A e)
+    (r : (y.re : ℂ) = y) (priced : RegisteredScalar y.re) : AtRegistry h A U x y e := by
   obtain ⟨G,g⟩ := A.registered
   obtain ⟨_,_,_,_,val,sq,_,nz,_,_,_,_,_,_,_,_,_,⟨u⟩⟩ := a
   have same (i : Bool × Lab T) : G.scalar i =
@@ -189,7 +212,6 @@ theorem at_registry (A : Continuum T) {U : T.L} {x y q : ℂ} {e : ℝ}
   have out : Terminal G.sector e := by rw [← g]; exact k.terminal
   refine ⟨G,g,out,(same _).trans (p 0),tag.trans val,eq,?_,input,?_⟩
   · rw [tag]; exact nz
-  intro t r priced
   obtain ⟨d,hd⟩ := (priced T A G g _ (eq.trans r.symm)).2 _ input
   have w := k.returned (show Terminal A.M.Z d by rw [g]; exact hd)
   exact ⟨d,hd,w,Charges.four A h w.physical,excitation h w.physical,
@@ -201,6 +223,8 @@ end SectorGap
 #print axioms SectorGap.PairPath.priced_gap
 #print axioms SectorGap.PairPath.register
 #print axioms SectorGap.PairPath.small
+#print axioms SectorGap.PairPath.moments
+#print axioms SectorGap.ProfileTest.paid
 #print axioms SectorGap.profile_test
 #print axioms SectorGap.NativeWitness.returned
 #print axioms SectorGap.at_registry

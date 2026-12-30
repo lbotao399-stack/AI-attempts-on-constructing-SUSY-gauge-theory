@@ -49,8 +49,9 @@ a physical projection on the entire Hilbert space.
 | Physical conclusion | [Closed projection, support and energy inequality](physical-sector.md) at the threshold returned by the original terminal |
 
 `actualRNU18Terminal` is the source of the positive threshold in
-`CheckedSector`. `actualRNU18TerminalFromSource` is also used when
-the compensated vacuum bounds hold. Its cut agrees on **every** vector
+`CheckedSector`. The [finite plaquette moments](plaquette-moments.md)
+give the bounds for `actualRNU18TerminalFromSource` on every magnetic
+geometry. Its cut agrees on **every** vector
 with the first cut. An independent call to
 `XuGap.MultipletChart.gap_from_continuum` is available with
 [extra continuum measurements](continuum.md). Its spectator, comparison
@@ -59,6 +60,12 @@ and locality inputs remain open. This work does not replace the
 an unconditional lattice limit.
 
 ## Other reductions used in the proof
+
+* [Finite plaquette moments](plaquette-moments.md) at zero gauge
+  parameter give a subtraction with compensated vacuum in $[1,2]$.
+  The residual sign test for the marked pair uses one additional
+  absolute moment list to control cancellations. These moments
+  leave the actual A contact terms and renormalization unchanged.
 
 * [Finite free samples](free-jets.md) replace the field-equation
   count on the interacting theory. The note gives a paper proof

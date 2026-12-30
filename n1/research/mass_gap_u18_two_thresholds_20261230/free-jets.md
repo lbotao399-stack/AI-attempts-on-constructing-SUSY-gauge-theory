@@ -40,6 +40,20 @@ all free solutions as tests.
   character check. The verification status of the application is
   [tracked here](replay.md).
 
+The free test in Guo Shaoyang's [#2105 and #2108](../overlap_sector_rank_20261231/RnkClaim.lean)
+is the same condition as `Samples`. The comparison
+`FreeSamples.independent_iff` uses no sector or interacting limit.
+`verify.py` compares the literal propositions at the pinned sources.
+The rank criterion asks only for a linear map from the free space into
+the labels, injective modulo `freeNull`. Here one can equivalently
+specify at most $d_n$ free configurations separating the image in each
+weight. For the proposed polynomial realization,
+`FreeSamples.finite_polynomials` bounds the number of configurations by
+the same $d_n$, with *all* the tests drawn from `Jet.Data`. It shrinks a
+separating family without assuming any uniform bound on the number of
+monomials per configuration. The existence proof in §5 still matters.
+Finite detection by itself does not build the map.
+
 ## 1. Why there is a free problem
 
 In the [lattice construction](../lattice_gap_dag_20261229/LatticeDag/FieldNodes.lean),

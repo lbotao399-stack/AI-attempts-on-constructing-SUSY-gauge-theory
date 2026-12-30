@@ -28,7 +28,9 @@ theorem direct : Supply LogRunning Output := by
 
 theorem here {T : Theory} {V : T.L} {b z ξ : ℂ} (a : Output T)
     (v : Value T z) (sq : z ^ 2 = ξ) (eq : V = b • T.φ)
-    (pos : 0 < (b^2 * ξ).re) {u : ℝ} (real : b * z = (u:ℂ) ∨ b * z = -(u:ℂ)) : CheckedSector T V b z ξ := by
+    (pos : 0 < (b^2 * ξ).re) {u : ℝ} (real : b * z = (u:ℂ) ∨ b * z = -(u:ℂ))
+    (r : ((b^2 * ξ).re : ℂ) = b^2 * ξ) (priced : RegisteredScalar (b^2 * ξ).re) :
+    CheckedSector T V b z ξ := by
   obtain ⟨nf,h,A,_,w₀,ready⟩ := a
   obtain ⟨c,nz,id,read⟩ := w₀.pin
   have scale : T.star V = (conj b * c) • T.φb := by rw [eq,map_smulₛₗ,id,smul_smul]
@@ -40,7 +42,7 @@ theorem here {T : Theory} {V : T.L} {b z ξ : ℂ} (a : Output T)
       Submodule.coe_smul,inner_smul_right,v f,mul_assoc]
   refine ⟨nf,v,sq,eq,h,A,e,c,w,w.terminal,Charges.four A h w.physical,extreme h,excitation h w.physical,?_,nz,id,read z v,?_,
     pin,point_signal h A eq v,cuts e w.physical,source,
-    at_registry A source (point_signal h A eq v) w⟩
+    at_registry A source (point_signal h A eq v) w r priced⟩
   · intro m
     obtain ⟨r,k,same⟩ := compare_registered w ready m
     exact ⟨r,k,Charges.four A h k.physical,excitation h k.physical,cuts r k.physical,same⟩
@@ -74,17 +76,18 @@ theorem NamedLimit.apply {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
     (h : NamedLimit X s Output b V δ) : Application X s b V δ := by
   obtain ⟨S,ξ,r,nz,ground,k,low,pair,D,hd,G,lim,_,eq,z,σ,A,m,full,onA,sec,both⟩ := h
   obtain ⟨real,response⟩ := k.response s en r
+  have profile := profile_test response
   have sq (a) (ha : a ∈ A) : (b * z a)^2 = ((b^2 * ξ).re : ℂ) := by
     rw [mul_pow,(sec a ha).2.2.2.2.1,real]
   have law := real_values both sq k.pos low
   have ok (a) (ha : a ∈ A) :
       CheckedSector ((family (P.limit s) D G).T a) ((family (P.limit s) D G).read a V) b (z a) ξ := by
     obtain ⟨_,_,out,val,sz,_⟩ := sec a ha
-    exact here out val sz (eq a) (k.pos.trans_le low) (law.2.2.1 a ha)
+    exact here out val sz (eq a) (k.pos.trans_le low) (law.2.2.1 a ha) real profile.paid
   refine ⟨S,ξ,r,nz,ground,low,pair,D,hd,G,lim,(mass.sub s.hp s.hc).transport lim,
     z,σ,A,m,full,onA,fun a ha => ⟨(sec a ha).1,ok a ha⟩,both,
     broad (fo s).1 (fo s).2 hd m full
-      (fun a ha => ⟨(sec a ha).1.good.wightman.spectrum,(sec a ha).1.physical⟩) both,real,response,profile_test response,calibrate_full k en response,law,
+      (fun a ha => ⟨(sec a ha).1.good.wightman.spectrum,(sec a ha).1.physical⟩) both,real,response,profile,calibrate_full k en response,law,
     different_sectors (σ := σ) (V := V) (fun a ha =>
       ⟨(sec a ha).1,(sec a ha).2.1,(sec a ha).2.2.2.1,eq a⟩),
     pair_threshold both ok⟩
@@ -230,10 +233,18 @@ theorem conditional_of_lift (l : FreeSamples.Lift) : Assemble Blueprint :=
 theorem conditional_of_polynomial (h : FreeSamples.PolynomialTest) : Assemble Blueprint :=
   conditional_of_lift (FreeSamples.lift_of_polynomial h)
 
+theorem conditional_of_finite (h : FreeSamples.FinitePolynomials) : Assemble Blueprint :=
+  conditional_of_polynomial (FreeSamples.finite_polynomials.mpr h)
+
+theorem conditional_of_independent (h : FreeSamples.FreeIndependent) : Assemble Blueprint :=
+  conditional (FreeSamples.independent_iff.mp h)
+
 end SectorGap
 
 #print axioms SectorGap.conditional_of_lift
 #print axioms SectorGap.conditional_of_polynomial
+#print axioms SectorGap.conditional_of_finite
+#print axioms SectorGap.conditional_of_independent
 
 #print axioms SectorGap.direct
 #print axioms SectorGap.here

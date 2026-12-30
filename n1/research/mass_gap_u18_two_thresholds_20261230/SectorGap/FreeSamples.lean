@@ -39,6 +39,21 @@ def PolynomialTest : Prop :=
   ∀ n, ∃ L : Low n →ₗ[ℂ] polyDim n,
     ∀ V, (∀ z : Jet.Data, z.fields.value (L V) = 0) → V = 0
 
+def FinitePolynomials : Prop :=
+  ∀ n, ∃ (L : Low n →ₗ[ℂ] polyDim n) (s : Finset Jet.Data), s.card ≤ dimF n ∧
+    ∀ V, (∀ z ∈ s, z.fields.value (L V) = 0) → V = 0
+
+theorem finite_polynomials : PolynomialTest ↔ FinitePolynomials := by
+  constructor
+  · intro h n
+    obtain ⟨L,g⟩ := h n
+    let tests := fun z : Jet.Data =>
+      LinearMap.ker (z.fields.value.toLinearMap ∘ₗ (polyDim n).subtype ∘ₗ L)
+    exact ⟨L,FiniteRank.finite_detect tests g⟩
+  · intro h n
+    obtain ⟨L,s,_,t⟩ := h n
+    exact ⟨L,fun V e => t V fun z _ => e z⟩
+
 theorem lift_of_polynomial (h : PolynomialTest) : Lift := by
   intro n
   obtain ⟨L,t⟩ := h n
@@ -58,6 +73,40 @@ theorem of_lift (u : Lift) : Samples := by
   intro n
   obtain ⟨L,t⟩ := u n
   exact FiniteRank.of_lift (zero n) (represent n ∘ₗ L) fun V h => t V fun Φ => h Φ
+
+theorem represent_onto (n : ℕ) : Function.Surjective (represent n) := by
+  intro x
+  obtain ⟨y,hy,h⟩ := x.property
+  exact ⟨⟨y,hy⟩,Subtype.ext (Subtype.ext h)⟩
+
+theorem lift_iff : Lift ↔ Samples := by
+  refine ⟨of_lift,fun u n => ?_⟩
+  obtain ⟨L,g⟩ := FiniteRank.lift_of_tests (zero n) (Low n) (u n)
+  obtain ⟨R,hR⟩ := (represent n).exists_rightInverse_of_surjective
+    (LinearMap.range_eq_top.mpr (represent_onto n))
+  refine ⟨R ∘ₗ L,fun V e => g V fun Φ => ?_⟩
+  have h : represent n (R (L V)) = L V := DFunLike.congr_fun hR (L V)
+  rw [← h]
+  exact e Φ
+
+/-- Literal criterion from guoshaoyang-pku, #2105, RnkClaim.lean.
+The independent proof there works with the exact free ranks. Here
+we use only a lower bound on the number of independent readings. -/
+def FreeIndependent : Prop :=
+  ∀ n : ℕ, ∃ F : freeM.X n →ₗ[ℂ] Label.dim n,
+    ∀ u, (F u : Label) ∈ freeNull → u = 0
+
+theorem independent_iff : FreeIndependent ↔ Samples := by
+  have size (n : ℕ) : finrank ℂ (freeM.X n) = dimF n := by
+    simp [Free.X,freeM]
+  constructor
+  · intro a n
+    obtain ⟨L,b⟩ := a n
+    rw [← size]
+    exact FiniteRank.of_lift (zero n) L fun u h => b u ((Submodule.mem_iInf _).mpr h)
+  · intro a n
+    obtain ⟨L,b⟩ := FiniteRank.lift_of_tests (zero n) (freeM.X n) (by rw [size]; exact a n)
+    exact ⟨L,fun u h => b u ((Submodule.mem_iInf _).mp h)⟩
 
 def Bound : Prop := ∀ n,
   dimF n + finrank ℂ ↥(freeNull ⊓ Label.dim n) ≤ finrank ℂ (Label.dim n)
@@ -101,6 +150,10 @@ theorem of_equations (l : LatticeFacts P E) (c : ClosedLeaves) (ch : Chosen P E)
 end SectorGap.FreeSamples
 
 #print axioms SectorGap.FreeSamples.lift_of_polynomial
+#print axioms SectorGap.FreeSamples.finite_polynomials
+#print axioms SectorGap.FreeSamples.represent_onto
+#print axioms SectorGap.FreeSamples.lift_iff
+#print axioms SectorGap.FreeSamples.independent_iff
 
 #print axioms SectorGap.FreeSamples.bound_iff
 #print axioms SectorGap.FreeSamples.lift_mem

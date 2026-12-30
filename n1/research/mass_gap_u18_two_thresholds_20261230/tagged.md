@@ -122,7 +122,8 @@ faithful quotient for the two hypotheses in the original client.
   range and spectral support with the registry vacuum and future cone.
   `same_threshold` gives the physical projection and energy inequality
   at this very $e$.
-* With a [compensated magnetic source](matching.md),
+* With the [finite-moment subtraction](plaquette-moments.md)
+  or any [other admissible subtraction](matching.md),
   `PairPath.priced_gap` invokes `actualRNU18TerminalFromSource` on the
   same inputs. `AtRegistry` applies the result to the stored bundle and
   retains its threshold $d$, physical inequality, four charges and odd

@@ -45,6 +45,8 @@ ODD = RESEARCH / "mass_gap_h1_odd_curl_from_circles_20261229"
 EREF = "87ad622d2ea42bf9364c64fb61274cfc7c801cbb"
 MASS = RESEARCH / "mass_gap_d01_ordered_mass_comparison_20261230"
 MREF = "9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5"
+RANK = RESEARCH / "overlap_sector_rank_20261231/RnkClaim.lean"
+RREF = "c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d"
 LREF = VREF
 SUPPLIERS = {
     RESEARCH / "chessboard_20261230": "5247a13f1f6958d7eefb30c34e620259bd2fc2bf",
@@ -64,6 +66,8 @@ SUPPLIERS = {
 RECON = RESEARCH / "reconstruction_leaves_20261230"
 STATEMENT_TREE = "6fabb7f7b1a6d1271c7152baff43c46664eac0b8"
 PINS = {
+    RREF: {RANK: "c457a7b1b73264f7f979388ecf98b82f05b550c9", ST: STATEMENT_TREE,
+           DAG: "4ac155b7df065187d3783d177cf6a4343916ae56"},
     MREF: {MASS: "9ca868077d4406257d24ef157776b3c57684b583"},
     EREF: {ODD: "625fdef421edd089a88d19369422d2277f91260d"},
     VREF: {**SUPPLIERS, LOCK.parent: "58eb522ed83bb7cb5af5669f501eaa95b0cebbf4",
@@ -206,7 +210,20 @@ Jet.plane_formula Jet.plane_smooth Jet.read_plane Jet.read_zero Jet.spinD_plane 
 Jet.arm_apply Jet.curl Jet.d_potential Jet.divergence Jet.potential_smooth Jet.radial Jet.read_curl
 Jet.Fermion.derive Jet.Fermion.smooth Jet.Photon.curl Jet.Photon.smooth Jet.derivAt_map Jet.derivAt_sum
 Jet.dirac Jet.gauge_curl Jet.gauge_maxwell Jet.gauge_radial Jet.gauge_smooth Jet.gluino_smooth
-FreeSamples.lift_of_polynomial Jet.Data.free Jet.OddMode.kernel conditional_of_polynomial""".split()
+FreeSamples.lift_of_polynomial Jet.Data.free Jet.OddMode.kernel conditional_of_polynomial
+FiniteRank.finite_detect FiniteRank.lift_of_tests
+FreeSamples.finite_polynomials FreeSamples.independent_iff FreeSamples.lift_iff
+FreeSamples.represent_onto conditional_of_finite conditional_of_independent
+ExpCut.below ExpCut.bounds ExpCut.enclose ExpCut.first ExpCut.mass ExpCut.positive ExpCut.residual
+ExpCut.Tilt.actual_bdd ExpCut.Tilt.lower_bounds ExpCut.Tilt.nonneg ExpCut.Tilt.poly_cont
+ExpCut.Tilt.price_bdd ExpCut.Tilt.sandwich ExpCut.Tilt.signed ExpCut.Tilt.sound ExpCut.Tilt.witness
+Gauge.action_bound Gauge.action_cont Gauge.base_integrable Gauge.compensation Gauge.neutral_integrable
+Gauge.neutral_pos Gauge.normalizer Gauge.polynomial_bounds Gauge.reference Gauge.split Gauge.trace_bound
+MomentTest.absolute MomentTest.exact_pair MomentTest.good MomentTest.iff_covered
+MomentTest.marked_integrable MomentTest.price MomentTest.sound MomentTest.witness PairPath.moments
+ProfileTest.paid
+ExpCut.Tilt.discount_eq ExpCut.Tilt.entry_integrable ExpCut.Tilt.series_eq ExpCut.oriented
+ExpCut.term_shift MomentTest.integral_iff""".split()
 
 
 def ensure(test, why):
@@ -289,6 +306,17 @@ def terminal_source(h1):
     here = app.split(": Prop :=", 1)[1].split("theorem NativeWitness.terminal", 1)[0]
     ensure(here.split() == body.split(), "registered H1 conclusion changed")
     print("PASS exact H1 conclusion at the native threshold.", flush=True)
+
+
+def independent_source():
+    """The rank comparison uses the same text and the same statement and DAG trees."""
+    peer = git("show", f"{RREF}:{RANK}").decode()
+    own = (HERE / "SectorGap/FreeSamples.lean").read_text()
+    start = "def FreeIndependent : Prop :="
+    ensure(peer.count(start) == own.count(start) == 1, "free-field declaration count")
+    ensure(peer.split(start)[1].split("\n\n")[0] == own.split(start)[1].split("\n\n")[0],
+           "free-field independence criterion changed")
+    print("PASS identical FreeIndependent body at", RREF, flush=True)
 
 
 def new_files(got):
@@ -731,6 +759,7 @@ def main():
         got = module("historical", h1 / GOT / "verify.py")
         statement = module("statement", base / ST / "verify.py")
         terminal_source(h1)
+        independent_source()
         own = new_files(got)
         extra = more(base, own)
         registered_files(h1, got, extra[0])
@@ -746,7 +775,7 @@ def main():
             print(f"Aggregate axiom list has {len(deferred)} named constants.", flush=True)
             texts, deps, rename = compact.compact(texts)
             files = dict.fromkeys(rename(n) for n in files)
-        for test in ("check_four_point.py", "check_collision.py", "check_price.py", "check_free.py"):
+        for test in ("check_four_point.py", "check_collision.py", "check_price.py", "check_free.py", "check_moments.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")
