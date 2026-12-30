@@ -1,0 +1,38 @@
+\chapter{Conventions and symbols}\label{app:conventions}
+
+\begin{center}\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{36mm}p{102mm}}
+\toprule
+Symbol & Meaning\\
+\midrule
+\endhead
+$\Lambda=(\Z/n)^4$, $a$, $d=na$ & lattice, spacing, physical period; $n$ is even\\
+$U_\mu(x)$, $U_p$, $\Ad U$ & link, plaquette, adjoint representation (real orthogonal $3\times3$ matrix)\\
+$\beta=4/g^2$, $W_\beta$, $w$ & inverse coupling, weight of a plaquette, smooth cutoff, \eqref{eq:ch2-w}\\
+$\gamma_\mu,\gamma_5,C$ & Hermitian Euclidean matrices with $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$; charge conjugation\\
+$D_W,H,V,D,D_m$ & Wilson operator of mass $-1$, its Hermitian form, $V=\gamma_5\sign H$, $D=\frac12(1+V)$, $D_m=m+(1-m)D$\\
+$\Gamma=\gamma_5(1-D)$, $\nu$ & generator of the lattice chiral rotation, its trace (index)\\
+$\lambda$, $\lambda_\pm$ & gluino, parts with $\gamma_5=\pm1$; \emph{charge} is the number of $\lambda_+$ minus the number of $\lambda_-$, modulo four\\
+\midrule
+$s=0,\dots,N$ & level; $N$ is the original lattice, $0$ the last one; a step goes $s+1\to s$\\
+$a_s$, $L_s=a_{s-1}/a_s$ & spacing at level $s$, block ratio (a power of three)\\
+$M_{s,u}=a_s/a_u$ & ratio of spacings, $s\le u$\\
+$n_s$, $V_s=n_s^4$ & side and volume in sites at level $s$\\
+$J_s$ & smoothing index at level $s$ (accuracy of the averages); $j=J_{s+1}$ in a step\\
+$\beta_s$, $c_s$ & running inverse coupling at level $s$ and the centre of its allowed range\\
+$x$, $x_s$ & reference value at level $0$; $x_s=x+\frac{11}{3\pi^2}\log M_{0,s}$, used only in norms\\
+$b_s,S_s,t_s,w_s,r_s$ & $b_s=\lceil(\log x_s)^2\rceil$, $S_s=\exp((\log\log x_s)^2)$, $t_s=x_s^{-1/2}S_s$, $w_s=x_{s+1}^{-1/2}t_s$, $r_s=x_s(1+\log x_s)^{-30}$\\
+$E_s,K_s,u_s,z_s,h_s$ & regular and exceptional interaction, extracted scalar, wave function parameter, weight of a gluino slot in a norm\\
+\midrule
+$\omega_{d,N}$, $\omega_d$, $\omega$ & functional at finite cutoff, its limit $N\to\infty$, its limit $d\to\infty$\\
+$\Theta$ & reflection (antilinear, reverses the order of factors)\\
+$\Theta_{\mu\nu}$, $\Gamma$ (Chapter~\ref{ch:stress}) & stress tensor; group of the proper signed permutations of the axes. This $\Gamma$ is not the operator of Chapter~\ref{ch:lattice}\\
+$S_\mu,T_\mu,J_\mu$ & the two lattice supercurrents, the conserved current\\
+$Q_\alpha$, $P_\mu$, $e$ & supercharges, momenta, energy density of the vacuum\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\paragraph{The slope of the coupling.} With $\beta=4/g^2$ and $b_0=\frac{11}3\cdot2-\frac23\cdot2=6$, the inverse coupling increases towards short distances by $\frac{4b_0}{8\pi^2}\log L=\frac3{\pi^2}\log L$ for each factor $L$. The gauge field alone gives $\frac{11}{3\pi^2}\log L$; this is the slope of $x_s$.
+
+\paragraph{Order of constants.} In Chapters~\ref{ch:quadratic}--\ref{ch:fields} constants are chosen in the order: smoothing index $j$, orders of derivatives and moments, block ratio $L(j)$, slot weight $h(j)$, then the lower bound for $x$ and the lengths of the intervals of levels on which $j$ is constant. A constant $C_j$ is fixed before $L(j)$, a constant $C_j'$ may depend on $L(j)$ and $h(j)$.

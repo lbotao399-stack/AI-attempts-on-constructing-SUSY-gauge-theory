@@ -1,0 +1,368 @@
+\chapter{The stress tensor and Euclidean invariance}\label{ch:stress}
+
+The functional $\omega$ of Theorem~\ref{thm:volume} is invariant under translations and under those permutations and reflections of the axes that the lattice has. It lives on $\R^4$, but nothing so far makes it invariant under rotations. A lattice limit can remember its axes. This chapter shows that $\omega$ does not.
+
+The way is indirect. One cannot rotate a lattice by a small angle. But one can translate it, and a translation by an amount that depends on the position contains the rotations: an infinitesimal rotation is the vector field $x_\rho\partial_\sigma-x_\sigma\partial_\rho$. The response to such a displacement is a conserved tensor field $\Theta_{\mu\nu}$, the stress tensor. The proof has two halves.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Local half} (Theorem~\ref{thm:stress}). There is exactly one symmetric conserved local tensor field of dimension four that has the lattice symmetries and generates translations. The flux of its first moment through a small surface around a field rotates that field.
+\item \emph{Global half} (Theorem~\ref{thm:rotations}). The same flux through a very large surface vanishes. So the sum of the infinitesimal rotations of all fields in a correlation is zero.
+\end{enumerate}
+A local identity alone would not suffice; Remark~\ref{rem:ch10-moments} gives a counterexample. The second half needs reflection positivity.
+
+\section{What is used, and the order of the arguments}\label{sec:ch10-order}
+
+\paragraph{The fields.} Let $V_w$ be the space of gauge-invariant local polynomials of dimension $w$ in the curvature, the gluino and their covariant derivatives ($w\in\{3,\frac72,4,\dots\}$; there is no invariant field of dimension $0<w<3$). For $\bar w$ in one parity class let $\cV_{\bar w}$ be the space of vectors $V=(v_{w,\gamma})$ with $v_{w,\gamma}\in V_w$ and $w+\abs\gamma\le\bar w$; the component $v_{w,\gamma}$ is smeared with $\partial^\gamma g$. We write $\bar O(V;g)$ for the renormalized field of Theorem~\ref{thm:products} with its mean subtracted. A \emph{word} is a product of such fields whose test functions have supports at positive distance from each other. Let $\mathcal N_{\bar w}\subset\cV_{\bar w}$ be the space of all $V$ with $\omega(\bar O(V;g)W)=0$ for all $g$ and all words $W$ with support away from $\supp g$. These fields are invisible at separated points, and we identify fields that differ by them:
+\[
+\mathcal Q_{\bar w}=\cV_{\bar w}/\mathcal N_{\bar w},\qquad \dim\mathcal Q_{\bar w}<\infty .
+\]
+Parity $b\in\{0,1\}$ means bosonic or fermionic. The derivative acts by $\overline{O}(\partial_\nu v;g)=-\bar O(v;\partial_\nu g)$. Repeated indices are summed unless the contrary is said.
+
+\paragraph{The symmetries at hand.} Let $\Gamma$ be the group of the $192$ \emph{proper signed permutations} of the axes, that is, the elements of $\mathrm{SO}(4)$ that map $\Z^4$ to itself, together with their lifts to $\Spin(4)$. From Theorems~\ref{thm:cutofflimit}, \ref{thm:rp} and \ref{thm:volume} we use the following.
+\begin{enumerate}[label=(S\arabic*)]
+\item\label{it:ch10-S1} $\omega$ is invariant under all translations of $\R^4$ and under $\Gamma$.
+\item\label{it:ch10-S2} $\omega$ is reflection positive for each hyperplane $x_\mu=\mathrm{const}$. $\Theta_\mu$ is the reflection at $x_\mu=0$. It is antilinear and reverses the order of the factors. (With one index $\Theta$ is a reflection, with two indices the stress tensor.)
+\item\label{it:ch10-S3} For fields $O_i$ of dimension $w_i$ at different points $x_i$, all in the current multiplet defined below, with $r=\min(1,\min_{i\ne j}\abs{x_i-x_j})$ and each $\varepsilon>0$ (Input~\ref{in:ch13-smooth}; the proof of Theorem~\ref{thm:stress} does not use this)
+\begin{equation}\label{eq:ch10-growth}
+\bigl|\partial^\beta\omega(O_1(x_1)\cdots O_n(x_n))\bigr|\le C_{\varepsilon,\beta}\,r^{-\sum_iw_i-\abs\beta-\varepsilon}.
+\end{equation}
+\item\label{it:ch10-S4} \emph{Short distance.} At the scale $a_q$, for levels $q$ in the interior of the plateaus of the schedule, the correlations of suitably normalized fields tend to those of the free theory of three Maxwell fields and one adjoint Majorana field (Theorem~\ref{thm:ch11-free}).
+\end{enumerate}
+
+\paragraph{The supersymmetry current.} From Theorem~\ref{thm:current} we use the conserved currents $J_{\mu\alpha}$ and $\bar J_{\mu\dot\alpha}$ of dimension $\frac72$. Their proof uses the exact lattice chirality, power counting, \ref{it:ch10-S1} and the free limit, but no rotation. The \emph{current multiplet} $\mathfrak M$ consists of the six gluino bilinears $\lambda_\alpha\!\cdot\lambda_\beta$, their images under the two supersymmetry fluxes, and derivatives of these. It contains $J,\bar J$ and the tensor $\Theta$ below.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,every node/.style={draw,rounded corners=2pt,align=center,font=\small,inner sep=4pt},node distance=12mm and 9mm]
+\node (a) {lattice symmetries\\translations, positivity};
+\node[right=of a] (b) {current $J$ conserved\\(Theorem~\ref{thm:current})};
+\node[right=of b] (c) {stress tensor\\(Theorem~\ref{thm:stress})};
+\node[below=of a] (d) {vacuum energy $e=0$\\(Theorem~\ref{thm:energyzero})};
+\node[right=of d] (e2) {charges have no flux\\at infinity; $H\ge\abs{\mathbf P}$};
+\node[right=of e2] (f) {rotations\\(Theorem~\ref{thm:rotations})};
+\node[right=of f] (g) {Minkowski\\(Ch.~\ref{ch:minkowski})};
+\draw[->] (a)--(b);\draw[->] (b)--(c);\draw[->] (b)--(e2);\draw[->] (a)--(d);\draw[->] (b)--(d);\draw[->] (c.south west)--(d.north east);\draw[->] (d)--(e2);\draw[->] (e2)--(f);\draw[->] (c)--(f);\draw[->] (f)--(g);
+\end{tikzpicture}
+\caption{Order of the arguments. No arrow leads back from rotations. Part \ref{it:ch10-d} of Theorem~\ref{thm:stress} assumes $e=0$ and is not used for it.}\label{fig:ch10-order}
+\end{figure}
+
+\paragraph{Why there is no circle.}\label{par:ch10-circle}
+It is tempting to say ``the stress tensor is a tensor'' and to use this to construct it. That would assume rotations. In the construction below $\Theta_{\mu\nu}$ is only known to transform as a tensor under the finite group $\Gamma$. The representation theory that is used is that of $\Gamma$, and the numbers that remain open are fixed by the flux condition. A second possible circle is the following. The proof of Theorem~\ref{thm:rotations} uses that energy and momentum satisfy $H\ge\abs{\mathbf P}$. Usually one derives this from Lorentz invariance. Here it comes from the supersymmetry algebra (Lemma~\ref{lem:ch10-cone}), whose input is the vanishing of the \emph{supercharge} flux at infinity (Proposition~\ref{prop:ch13-infinity}). That vanishing is proved with reflection positivity, translations and $\Gamma$ only. So the logical order is that of Figure~\ref{fig:ch10-order}, although Theorems~\ref{thm:current}, \ref{thm:energyzero} and Proposition~\ref{prop:ch13-infinity} are presented in later chapters.
+
+\begin{remark}[A different order in the November manuscript]\label{rem:ch10-nov}
+For pure gauge theory the November manuscript finds the stress tensor by counting: the symmetric tensors of dimension at most four with the lattice symmetry, minus the conditions of conservation, leave one line \nov{Corollary 31.1}. For a theory with matter it does the same with several candidates \nov{\S\S131--132}. Rotations then follow without supersymmetry, by comparing the four possible time axes \nov{Theorem 36.1, \S\S36--41 and 133}. Those theorems are stated for hierarchies of bosonic fields, with specific matter content. We do not know a written version for the theory with an adjoint gluino, so we do not use them. The notes use the supercurrent instead. The price is the hypothesis $e=0$.
+\end{remark}
+
+\section{Displacing the lattice fields}\label{sec:ch10-displace}
+
+Before the continuum argument we show where a stress tensor comes from on the lattice. Fix a direction $\nu$ and a real function $\epsilon$ on the sites. Let $T_\nu$ be the covariant shift with $\Ad$ of the links and the antiperiodic signs, $\nabla_\nu=\frac12(T_\nu-T_\nu^\dagger)$, and let $F_{\nu\mu}(x)=\frac18\sum(U_p-U_p^{-1})$ be the average over the four plaquettes at $x$ in the $(\nu\mu)$ plane, all with the orientation from $\nu$ to $\mu$. Put $y=x+\hat\mu$ and
+\begin{equation}\label{eq:ch10-displacement}
+\delta_\epsilon U_{x\mu}=\tfrac12\bigl[\epsilon(x)F_{\nu\mu}(x)+\epsilon(y)\,U_{x\mu}F_{\nu\mu}(y)U_{x\mu}^{-1}\bigr]U_{x\mu},\qquad
+\delta_\epsilon\lambda=\tfrac12\{\epsilon,\nabla_\nu\}\lambda .
+\end{equation}
+This is a gauge-covariant infinitesimal displacement by $\epsilon(x)$ in the direction $\nu$: a link moves by the curvature, the gluino by its covariant derivative. It is a tangent vector to the group of links and a linear change of the Grassmann variables. So it is an honest change of the integration variables, and we may integrate by parts.
+
+\begin{proposition}[Exact displacement identity]\label{prop:ch10-displacement}
+Let $\mathcal S=\sum_p\log W_\beta(U_p)+\frac12\lambda^TCD\lambda$ be the exponent of the weight of Definition~\ref{def:ch2-functional}. For each polynomial $A$ in links and gluinos and each $\epsilon$
+\begin{equation}\label{eq:ch10-exact}
+\omega_{d,N}(\delta_\epsilon A)+\omega_{d,N}\bigl(A\,[\delta_\epsilon\mathcal S+\mathfrak j_\epsilon]\bigr)=0,
+\end{equation}
+where the Jacobian $\mathfrak j_\epsilon$ is
+\begin{equation}\label{eq:ch10-jacobian}
+\mathfrak j_\epsilon=\frac3{16}\sum_{x,\ \mu\ne\nu}\bigl(\epsilon(x+\hat\nu)-\epsilon(x)\bigr)\bigl[\Tr U_{\nu\mu}(x)+\Tr U_{\nu\mu}(x-\hat\mu)\bigr].
+\end{equation}
+Moreover the gluino part of $\delta_\epsilon\mathcal S$ is $\frac12\lambda^TC\,\delta D[M_\epsilon]\lambda$, where $\delta D[M]$ is the derivative of $D=\frac12(1+\gamma_5\sign H)$ in the direction $M$ of $H$, and
+\begin{equation}\label{eq:ch10-split}
+\begin{aligned}
+M_\epsilon&=\tfrac12\bigl\{\epsilon,\ \delta_1H-[\nabla_\nu,H]\bigr\}\\
+&\quad+\sum_{e=(x,\mu)}\bigl(\epsilon(y)-\epsilon(x)\bigr)\Bigl[\tfrac12\{H_e^+-H_e^-,\nabla_\nu\}-\tfrac14X_eH\Bigr].
+\end{aligned}
+\end{equation}
+Here $H_e^\pm$ are the forward and backward hopping terms of $H$ on the bond $e$, $\delta_1$ is \eqref{eq:ch10-displacement} with $\epsilon=1$, and $X_e$ is the derivative of the link $U_e$ in the direction $F_{\nu\mu}(x)-U_eF_{\nu\mu}(y)U_e^{-1}$.
+\end{proposition}
+\src{proved here. The same identity, with the gauge part written out and explicit locality constants, is in \note{covariant_translation_stress_dec09} \S\S2--7 (no prefix in the file name).}
+
+\begin{proof}
+\emph{The identity.} Haar measure is invariant under left multiplication, so the integral of the total derivative of a smooth function along the vector field $U_e\mapsto\epsilon_e^aT_aU_e$ gives the derivative plus the divergence $\sum_{e,a}X_{e,a}\epsilon^a_e$. For the Grassmann variables a linear change $\lambda\mapsto K\lambda$ has the divergence $\pm\tr K$, and $K=\frac12\{\epsilon,\nabla_\nu\}$ has no diagonal entry. The weight is smooth and vanishes with all derivatives at the edge of its support. This is \eqref{eq:ch10-exact} with $\mathfrak j_\epsilon$ equal to the divergence of the link field.
+
+\emph{The Jacobian.} Let $T_a=-\frac\ii2\sigma_a$, so $\tr T_aT_b=-\frac12\delta_{ab}$, $\sum_aT_a^2=-\frac34$ and $F^a=-2\tr(T_aF)$. In $F_{\nu\mu}(x)$ the link $U_{x\mu}$ occurs in two of the four loops. In the first, $U_{\nu\mu}(x)$, it is the last factor and inverted, so the left derivative is $-U_pT_a$, and that of $U_p^{-1}$ is $T_aU_p^{-1}$. This contributes
+\[
+-2\cdot\tfrac18\sum_a\tr\bigl[T_a(-U_pT_a-T_aU_p^{-1})\bigr]=\tfrac14\tr\Bigl[\sum_aT_a^2\,(U_p+U_p^{-1})\Bigr]=-\tfrac38\Tr U_{\nu\mu}(x).
+\]
+In the second loop $U_{x\mu}$ is the first factor. It gives the opposite sign, and its trace is $\Tr U_{\nu\mu}(x-\hat\nu)$. So $\sum_aX_{(x,\mu),a}F^a_{\nu\mu}(x)=\frac38[\Tr U_{\nu\mu}(x-\hat\nu)-\Tr U_{\nu\mu}(x)]$. The term with $F_{\nu\mu}(y)$ gives the same traces; the derivative of $\Ad U$ itself contributes $\sum_a(\operatorname{ad}T_a)_{ab}=0$. Hence
+\[
+\mathfrak j_\epsilon=\tfrac3{16}\sum_{x,\mu\neq\nu}(\epsilon(x)+\epsilon(x+\hat\mu))\,[\Tr U_{\nu\mu}(x-\hat\nu)-\Tr U_{\nu\mu}(x)],
+\]
+and a summation by parts in the direction $\nu$ gives \eqref{eq:ch10-jacobian}.
+
+\emph{The gluino part.} $K$ is antisymmetric in site and colour and commutes with $C$ and $\gamma_5$, so $K^TC=-CK$ and $\delta_\epsilon(\frac12\lambda^TCD\lambda)=\frac12\lambda^TC(\delta_\epsilon D-[K,D])\lambda$. Since $K$ commutes with $\gamma_5$, differentiation of the functional calculus gives $[K,D]=\delta D[[K,H]]$. So $M_\epsilon=\delta_\epsilon H-[K,H]$. The tangent vector of the link $e$ in \eqref{eq:ch10-displacement} is
+\[
+\tfrac12(\epsilon(x)+\epsilon(y))\cdot\tfrac12\bigl(F(x)+UF(y)U^{-1}\bigr)-\tfrac14(\epsilon(y)-\epsilon(x))\bigl(F(x)-UF(y)U^{-1}\bigr),
+\]
+and $H$ is a sum of a constant and of terms with one link. So $\delta_\epsilon H=\frac12\{\epsilon,\delta_1H\}-\frac14\sum_e(\epsilon(y)-\epsilon(x))X_eH$. Finally $[\frac12\{\epsilon,\nabla_\nu\},H]=\frac12\{\epsilon,[\nabla_\nu,H]\}+\frac12\{[\epsilon,H],\nabla_\nu\}$ and $[\epsilon,H]=-\sum_e(\epsilon(y)-\epsilon(x))(H_e^+-H_e^-)$. The difference is \eqref{eq:ch10-split}.
+\end{proof}
+
+The structure of \eqref{eq:ch10-exact} is the important point. All terms with a difference $\epsilon(x+\hat\mu)-\epsilon(x)$ define a lattice stress tensor $T^{\rm lat}_{\mu\nu}$. The first line of \eqref{eq:ch10-split}, and a similar gauge term, contain $\epsilon$ itself. They are a \emph{breaking}, present because the lattice is invariant only under displacements by whole sites. On smooth fields $\delta_1H-[\nabla_\nu,H]$ starts one order in the lattice spacing later than $H$, so the breaking has dimension five.
+
+\begin{remark}[Status of the lattice tensor]\label{rem:ch10-status}
+One would like to show that after renormalization the breaking is a combination of derivatives of dimension-four fields and of field equations, and so to obtain $\Theta$ as the limit of $T^{\rm lat}$. The notes do not carry this out for the massless theory. The review \note{joint_stress_scope_dec27} \S5 lists what is missing: uniform control of the breaking on the fitted trajectory after one common subtraction. We therefore do \emph{not} use Proposition~\ref{prop:ch10-displacement} below, and do not claim that the continuum tensor is the limit of $T^{\rm lat}$. The continuum tensor is built inside the limit theory. By the uniqueness in Theorem~\ref{thm:stress} every covariant conserved limit of $T^{\rm lat}$ with unit translation flux would agree with it up to the two terms in \eqref{eq:ch10-improve}.
+\end{remark}
+
+\section{Tensors of dimension four}\label{sec:ch10-class}
+
+How many candidates are there? At short distance the theory is free, so we first count in the free theory. Let $F$ be a free colour-triplet Maxwell curvature and $X$ a free adjoint Majorana field. Fields are taken modulo the free equations $\partial_\mu F_{\mu\nu}=0$, $\partial_{[\rho}F_{\mu\nu]}=0$, $\gamma_\mu\partial_\mu X=0$.
+
+\begin{lemma}[Free tensors]\label{lem:ch10-free}
+The symmetric tensors $\theta_{\mu\nu}$ of dimension at most four with $\partial_\mu\theta_{\mu\nu}=0$ in the free theory form a space of dimension eight, one from the gauge field and seven from the gluino. Those that transform as a tensor under $\Gamma$ form a space of dimension two, spanned by the stress tensors of the two free fields,
+\[
+\mathcal T^F_{\mu\nu}=F_{\mu\rho}\!\cdot\! F_{\nu\rho}-\tfrac14\delta_{\mu\nu}F_{\rho\sigma}\!\cdot\! F_{\rho\sigma},\qquad \mathcal T^X_{\mu\nu}\propto X^TC(\gamma_\mu\partial_\nu+\gamma_\nu\partial_\mu)X .
+\]
+\end{lemma}
+\src{\note{schedule_symmetry_dec26} \S8 (exact arithmetic modulo a prime). We recomputed the dimensions $1+7$ and $1+1$ numerically with an independent program. The hand computation for the gauge field follows.}
+
+\begin{proof}[Computation for the gauge field]
+A term with fewer than two curvatures is not gauge invariant, so a symmetric tensor is a combination of products $F_{ab}\cdot F_{cd}$. Covariance under sign changes and permutations leaves, for $\mu=\nu$, the two sums $t_1=\sum_\rho F_{\mu\rho}\!\cdot\! F_{\mu\rho}$ and $t_2=\sum_{\rho<\sigma;\,\rho,\sigma\ne\mu}F_{\rho\sigma}\!\cdot\! F_{\rho\sigma}$, for $\mu\ne\nu$ the sum $t_3=\sum_\rho F_{\mu\rho}\!\cdot\! F_{\nu\rho}$, and, because $\Gamma$ has no improper elements, the diagonal term $t_4=\delta_{\mu\nu}F\!\cdot\!\tilde F$. (These are all: as a representation of $\Gamma$ the products $F_{ab}\cdot F_{cd}$ contain the trivial representation twice, and each of the two parts of the traceless symmetric tensors, diagonal and off-diagonal, once.) In the divergence put
+\[
+v_1=\sum_{\rho\ne\nu}F_{\nu\rho}\!\cdot\!\partial_\nu F_{\nu\rho},\qquad v_2=\sum_{\rho<\sigma;\,\rho,\sigma\neq\nu}F_{\rho\sigma}\!\cdot\!\partial_\nu F_{\rho\sigma}\qquad(\nu\text{ not summed}).
+\]
+Then $\partial_\nu t_1=2v_1$ and $\partial_\nu t_2=2v_2$. For $t_3$ one has $\sum_{\mu\ne\nu}\partial_\mu\sum_\rho F_{\mu\rho}\!\cdot\! F_{\nu\rho}=\sum_\rho(\partial_\mu F_{\mu\rho})\!\cdot\! F_{\nu\rho}\big|_{\mu\ne\nu}+\sum_{\mu\neq\nu,\rho}F_{\mu\rho}\!\cdot\!\partial_\mu F_{\nu\rho}$. By the Maxwell equation the first sum is $-v_1$. In the second one the Bianchi identity and antisymmetry give $F_{\mu\rho}\!\cdot\!\partial_\mu F_{\nu\rho}\to\frac12F_{\mu\rho}\!\cdot\!\partial_\nu F_{\mu\rho}$, that is $v_2$. So the divergence of $\sum c_it_i$ is $(2c_1-c_3)v_1+(2c_2+c_3)v_2+c_4\partial_\nu(F\!\cdot\!\tilde F)$. The three vectors are independent. Hence $c_4=0$ and $(c_1,c_2,c_3)=c(\frac12,-\frac12,1)$, and this is $c\,\mathcal T^F$, since on the diagonal $t_1-\frac12(t_1+t_2)=\frac12(t_1-t_2)$.
+\end{proof}
+
+There are two directions and not one, because the free theory has two separately conserved energies. In the interacting theory the condition that $\Theta$ moves \emph{both} kinds of letters by the same distance selects the sum. The other kind of freedom is an antisymmetric part. Let $R_\mu$ be the neutral (axial) gluino bilinear and
+\begin{equation}\label{eq:ch10-improve}
+\mathcal C^1_{\mu\nu}=\partial_\nu R_\mu-\delta_{\mu\nu}\partial_\rho R_\rho,\qquad
+\mathcal C^3_{\mu\nu}=\epsilon_{\mu\nu\rho\sigma}\partial_\rho R_\sigma .
+\end{equation}
+Both satisfy $\partial_\mu\mathcal C_{\mu\nu}=0$ identically, and both are of the form $\partial_\rho B_{[\mu\rho]\nu}$. So their flux around any field is zero. They are not symmetric.
+
+\section{The theorem on the stress tensor}\label{sec:ch10-theorem}
+
+For a word $E$ and $f\in C_c^\infty(\R^4)$ equal to one near $\supp E$, with $\supp f$ away from all other fields, put
+\begin{equation}\label{eq:ch10-flux}
+\mathsf p_\nu E=\Theta_{\mu\nu}(\partial_\mu f)\,E,\qquad
+\mathsf m_{\rho\sigma}E=\bigl[\Theta_{\mu\sigma}(x_\rho\partial_\mu f)-\Theta_{\mu\rho}(x_\sigma\partial_\mu f)\bigr]E .
+\end{equation}
+$\partial f$ lives in a shell around $E$, so these are smeared surface integrals. Let $L_{\rho\sigma}=x_\rho\partial_\sigma-x_\sigma\partial_\rho$ for $\rho\ne\sigma$.
+
+\begin{theorem}[Stress tensor]\label{thm:stress}
+Let $\omega$ be the functional of Theorem~\ref{thm:volume}. There is a centred field $\Theta_{\mu\nu}\in\mathcal Q_4$ with the following properties.
+\begin{enumerate}[label=(\alph*)]
+\item\label{it:ch10-a} It is symmetric, it transforms as a tensor under $\Gamma$, and it is conserved: $\omega(\Theta_{\mu\nu}(\partial_\mu h)W)=0$ for each word $W$ and each $h$ with support away from $W$.
+\item\label{it:ch10-b} For every local field, of any dimension, and every word $W$ away from $\supp f$
+\begin{equation}\label{eq:ch10-translation}
+\omega(\mathsf p_\nu\bar O(V;g)\,W)=-\omega(\bar O(V;\partial_\nu g)\,W).
+\end{equation}
+\item\label{it:ch10-c} For each $\bar w$ there are unique linear maps $\Sigma_{\rho\sigma}:\mathcal Q_{\bar w}\to\mathcal Q_{\bar w}$ and numbers $c_{\rho\sigma}(V;g)$ with
+\begin{equation}\label{eq:ch10-rotation}
+\omega(\mathsf m_{\rho\sigma}\bar O(V;g)W)=\omega(\bar O(\Sigma_{\rho\sigma}V;g)W)-\omega(\bar O(V;L_{\rho\sigma}g)W)+c_{\rho\sigma}(V;g)\,\omega(W).
+\end{equation}
+\item\label{it:ch10-d} Suppose $e=0$. If $S_{\mu\nu}$ with entries in $\mathcal Q_4$ transforms as a tensor under $\Gamma$, is conserved at separated points and satisfies \eqref{eq:ch10-translation}, then $S=\Theta+y_1\mathcal C^1+y_3\mathcal C^3$ with unique numbers $y_1,y_3$. If $S$ is symmetric, $S=\Theta$.
+\item\label{it:ch10-e} In the short-distance limit \ref{it:ch10-S4}, $\Theta$ tends to $\mathcal T^F+\mathcal T^X$, each normalized to generate the translations of its own free field.
+\end{enumerate}
+\end{theorem}
+\src{written proofs in \note{supercharge_algebra_dec25} Theorems 2, 5 (construction, multiplet $\mathfrak M$), \note{schedule_older_fields_dec26} \S5 (transfer to the common schedule), \note{schedule_symmetry_dec26} Theorem 1, Lemma 1, \S8 (all dimensions), \note{joint_stress_freedom_dec27} (uniqueness); AI review. The proof below gives the main steps; the part of \ref{it:ch10-a} on independence of $f$, \ref{it:ch10-b} from the density statement, and the reduction in Step 5 are complete.}
+
+The normalization is the one a physicist expects: by \eqref{eq:ch10-translation} the flux of $\Theta_{\mu\nu}$ into a small ball around $O(y)$, that is $\Theta_{\mu\nu}(\partial_\mu f)O(y)$, is $\partial O/\partial y_\nu$ with coefficient one. No constant is adjustable. The tensor in the notes is first built for a functional with a fixed block ratio and then transferred to the common schedule by a linear isomorphism of the lowest fields. We suppress this transfer in the notation.
+
+\begin{remark}[Covariance in \ref{it:ch10-d} is needed]\label{rem:ch10-cov}
+The tensor $\Theta_{\mu\nu}+\delta_{\nu1}(\delta_{\mu1}\partial_2-\delta_{\mu2}\partial_1)R_3$ is conserved and has the same flux, but is not of the form in \ref{it:ch10-d}. This gap in \note{supercharge_algebra_dec25} was found and closed in \note{stress_generators_dec26}, Lemma 1.
+\end{remark}
+
+\begin{lemma}[Independence of the shell]\label{lem:ch10-shell}
+Let $\Theta$ satisfy \ref{it:ch10-a}. The values of \eqref{eq:ch10-flux} beside other fields do not depend on $f$. The flux around a product is the sum of the fluxes around its factors.
+\end{lemma}
+\begin{proof}
+Let $f,f'$ be two choices and $h=f-f'$. Then $h$ vanishes near $E$ and near all other fields. So $\Theta_{\mu\nu}(\partial_\mu h)$ vanishes beside them, by conservation. For the moment use
+\[
+\Theta_{\mu\sigma}(x_\rho\partial_\mu h)-\Theta_{\mu\rho}(x_\sigma\partial_\mu h)
+=\Theta_{\mu\sigma}(\partial_\mu(x_\rho h))-\Theta_{\mu\rho}(\partial_\mu(x_\sigma h))-(\Theta_{\rho\sigma}-\Theta_{\sigma\rho})(h).
+\]
+The first two terms vanish by conservation, the last by symmetry. For a product take for $f$ a sum of functions with disjoint supports, each equal to one near one factor.
+\end{proof}
+
+So conservation gives translations, and conservation \emph{together with symmetry} gives rotations.
+
+\begin{proof}[Proof of Theorem~\ref{thm:stress}, main steps]
+\emph{Step 1: a conserved tensor from two currents.} For an odd conserved current $J_\alpha$ let $\mathsf q_\alpha E=J_{\mu\alpha}(\partial_\mu f)E$, and $\bar{\mathsf q}_{\dot\alpha}$ likewise for $\bar J$. The flux of $\bar J_{\dot\alpha}$ around $J_{\mu\alpha}$ is again a local field, of dimension at most $\frac72+\frac12=4$; this is the mechanism of Step 5. Write
+\[
+\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}=\sum_\nu t^\nu_{\alpha\dot\alpha}T_{\mu\nu},\qquad t^\nu=\gamma_\nu C^{-1}\ \text{(chiral block)}.
+\]
+The four $2\times2$ matrices $t^\nu$ are a basis, so $T_{\mu\nu}$ is well defined. It is conserved in $\mu$, because $J$ is. Its flux around $E$ is the difference of two nested double fluxes, so it is the anticommutator $\mathsf D_{\alpha\dot\alpha}=\{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha}\}$. On the six bilinears $\mathsf D_{\alpha\dot\alpha}=a\,t^\nu_{\alpha\dot\alpha}\partial_\nu$ with a number $a>0$ (Theorem~\ref{thm:current}(c)). All constructions are covariant under $\Gamma$.
+
+\emph{Step 2: the symmetric part.} The antisymmetric part of $T_{\mu\nu}$ is a $\Gamma$-covariant map from two-forms to $\mathcal Q_4$. A character count shows that the space of such maps has dimension two. We recall the count. $\mathcal Q_4$ has dimension $6+24+85-40=75$ (bilinears, their derivatives, fields of dimension four, relations). The multiplicity of the two-form representation is an average over the $192$ elements, and its nonzero contributions are
+\begin{equation}\label{eq:ch10-count}
+\frac{2\cdot6\cdot45+24\cdot2\cdot5+12\cdot2\cdot1-42\cdot2\cdot5}{192}=\frac{540+240+24-420}{192}=2 .
+\end{equation}
+The antisymmetric parts of $\mathcal C^1,\mathcal C^3$ are $-\frac12\mathcal F$ and $*\mathcal F$ with $\mathcal F_{\mu\nu}=\partial_\mu R_\nu-\partial_\nu R_\mu$. On the self-dual and anti-self-dual parts of $\mathcal F$, both nonzero, they have the coefficients $(-\frac12,1)$ and $(-\frac12,-1)$, with determinant $1$. So they span. Subtract the unique combination of $\mathcal C^1,\mathcal C^3$ that removes the antisymmetric part, and divide by $a$. The result is $\Theta$. Since the subtracted terms have no flux, $\Theta$ has the flux $a^{-1}\mathsf D$. The constants come out as $T=a(\Theta+\frac12\mathcal C^1+\frac\varsigma4\mathcal C^3)$ with a sign $\varsigma$ that depends on the orientation. The other order of the currents gives $a(\Theta-\frac12\mathcal C^1+\frac\varsigma4\mathcal C^3)$, with the same $\Theta$ by Step 3.
+
+\emph{Step 3: uniqueness.} Let $S$ be as in \ref{it:ch10-d}. By Step 2 we may remove its antisymmetric part. Then $S'=S-\Theta$ is symmetric, conserved and covariant, and its flux vanishes on all fields. Suppose $S'\ne0$. Express it at the scale $a_q$ in the coordinates of the free theory and divide by its norm. By compactness a subsequence has a limit $\theta\neq0$. By \ref{it:ch10-S4} it is a conserved symmetric covariant tensor of the free theory, so $\theta=x\mathcal T^F+y\mathcal T^X$ by Lemma~\ref{lem:ch10-free}. The flux of $\theta$ around $F_{\mu\nu}\!\cdot\!F_{\mu\nu}$ is $x$ times its derivative, and around the scalar bilinear $X^TCX$ it is $y$ times its derivative. Both derivatives are nonzero fields. So $x=y=0$, a contradiction. The same normalization argument shows that $\Theta$ itself stays bounded in these coordinates and that each limit point has $x=y=1$. This is \ref{it:ch10-e}.
+
+\emph{Step 4: translations of all fields.} \eqref{eq:ch10-translation} holds first for fields in $\mathfrak M$, by the normalization in Step 2, and then for fields of dimension at most $\frac92$. Call words of such fields lower words. Let $E$ be a combination of lower words and $W$ a lower word, and denote by $E^{(\nu)}$ the sum over the factors with $\partial_\nu$ on the test function. Then
+\[
+\omega(\mathsf p_\nu E\,W)=-\omega(E^{(\nu)}W)=\omega(E\,W^{(\nu)}),
+\]
+the second equation because $\omega$ is invariant under translations. The right side has \emph{no derivative on $E$}. Now let $\bar O(V;g)$ have any dimension. By the density theorem \note{schedule_generation_dec26}, Theorem 2, there are combinations $E_n$ of lower words with support in a small neighbourhood of $\supp g$ and $[E_nW_i]\to[\bar O(V;g)W_i]$ in the reflection Hilbert space, for the two words $W_1=\Theta_{\mu\nu}(\partial_\mu f)W$ and $W_2=W^{(\nu)}$. Taking the scalar product with the vacuum,
+\[
+\omega(\mathsf p_\nu\bar O(V;g)W)=\omega(\bar O(V;g)W^{(\nu)})=-\omega(\bar O(V;\partial_\nu g)W).
+\]
+For general $W$ replace its factors by lower words, one after the other. Conservation beside all words, \ref{it:ch10-a}, extends in the same way.
+
+\emph{Step 5: rotations are local maps.} It must be shown that the difference of the two orbital terms in \eqref{eq:ch10-rotation} is a local field and not a new object. Let $F_V(g;W)=\omega(\mathsf m_{\rho\sigma}\bar O(V;g)W)+\omega(\bar O(V;L_{\rho\sigma}g)W)$. Cut $g$ into pieces of size $a_q$: with $\int\chi=1$ and $\chi_z(x)=\chi((x-z)/a_q)$,
+\[
+F_V(g;W)=a_q^{-4}\int\dd z\ F_V(\chi_zg;W).
+\]
+Around each piece use a shell of radius $\sim a_q$ and write $x_\rho=z_\rho+(x-z)_\rho$. By \eqref{eq:ch10-translation} the terms with $z$ in the moment cancel those in $L_{\rho\sigma}$. What is left is a product of $\Theta$, smeared in a shell with a weight of size $a_q\cdot a_q^{-1}$, and one thin field. The induction hypothesis is \eqref{eq:ch10-rotation} for lower dimensions. By \note{schedule_symmetry_dec26}, Lemma 2, the thin product is, beside distant words, equal to a field of dimension at most $\bar w$ at $z$, plus terms known by induction, plus a remainder with the decay of a field of dimension $\bar w+1$. Let $M=M_{0,q}=a_0/a_q$ and $\varepsilon=\frac1{100}$. The factors are
+\[
+\underbrace{M^4}_{\text{pieces}}\cdot\underbrace{M^{\varepsilon}}_{\Theta\text{ in the shell}}\cdot\underbrace{M^{\bar w-4+\varepsilon}}_{\text{thin field}}\cdot\underbrace{M^{-(\bar w+1)+5\varepsilon}}_{\text{remainder}}=M^{-1+7\varepsilon}\le M^{-9/10}.
+\]
+So for every $q$ there is $V_q^\sharp\in\mathcal Q_{\bar w}$, independent of $g$ and $W$, with
+\begin{equation}\label{eq:ch10-thin}
+F_V(g;W)-F_V(g;1)\omega(W)=\omega(\bar O(V_q^\sharp;g)W)+O(C_{g,W}M_{0,q}^{-9/10}).
+\end{equation}
+$\mathcal Q_{\bar w}$ is finite dimensional and by definition separated by finitely many pairs $(g_i,W_i)$. By \eqref{eq:ch10-thin} these numbers converge as $q\to\infty$. So $V_q^\sharp$ converges, and the limit is $\Sigma_{\rho\sigma}V$. Uniqueness is the definition of $\mathcal Q_{\bar w}$. The constants $C_{g,W}$ depend on the word, but this does not matter, because the limit $q\to\infty$ is taken for fixed $g,W$.
+\end{proof}
+
+The argument gives no formula for $\Sigma_{\rho\sigma}$ on a general field. On $\mathfrak M$ it is the usual rotation of vector and spinor indices. For the other fields $\Sigma$ may mix lattice polynomials in an unfamiliar way; Theorem~\ref{thm:rotations}\ref{it:ch10-rb} shows that this is only a choice of basis.
+
+\section{The flux at infinity}\label{sec:ch10-infinity}
+
+\begin{theorem}[Euclidean invariance]\label{thm:rotations}
+Let the vacuum energy density $e$ be zero (Theorem~\ref{thm:energyzero}).
+\begin{enumerate}[label=(\alph*)]
+\item\label{it:ch10-ra} If $f=1$ near all fields of a word $F$, then $\omega(\mathsf m_{\rho\sigma}F)=\omega(\mathsf p_\nu F)=0$. In particular the numbers $c_{\rho\sigma}$ in \eqref{eq:ch10-rotation} are zero.
+\item\label{it:ch10-rb} The maps $\Sigma_{\rho\sigma}$ generate a continuous representation $D$ of $\Spin(4)$ on each $\mathcal Q_{\bar w}$, with $D(-1)=(-1)^b$ on parity $b$. It is equivalent to the natural representation on the invariant polynomials of the free fields modulo the free equations. For all words and all $u\in\Spin(4)$
+\begin{equation}\label{eq:ch10-inv}
+\omega\Bigl(\prod_i\bar O\bigl(D(u)V_i;\,g_i\circ u^{-1}\bigr)\Bigr)=\omega\Bigl(\prod_i\bar O(V_i;g_i)\Bigr).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+\src{written proofs in \note{rotations_dec26} Theorem 1 ($\mathfrak M$), \note{cubic_rotations_dec26} (dimension $\le5$), \note{schedule_symmetry_dec26} Theorems 2, 3 (all fields); AI review. The proof below gives the main steps, and is complete from \eqref{eq:ch10-insert} on, given Lemmas~\ref{lem:ch10-two}--\ref{lem:ch10-cluster}. $e=0$ is known for almost every coupling of an interval, along selected periods.}
+
+\begin{remark}[Why positivity is needed]\label{rem:ch10-moments}
+Let $\phi$ be a free massless scalar field. Average the functional over the eight shifts $\phi\mapsto\phi+u\cdot x$, $u=\pm c\,\hat e_\mu$, and look only at products of $\partial\phi$. All local identities hold, translations and $\Gamma$ are symmetries, and the two-point function is even rotation invariant. But the four-point function contains $\sum_\mu(\,\cdot\,)_\mu^4$ and is not. The example is excluded because it violates reflection positivity: the correlation of $\partial_4\phi$ with its reflection tends to $-\frac14c^2<0$.
+\end{remark}
+
+The proof first treats words of fields in $\mathfrak M$. Let $W$ be an even word and $G_{\mu\nu}(x)=\omega(\Theta_{\mu\nu}(x)W)$. With $f(x)=\eta(\abs x/r)$,
+\begin{equation}\label{eq:ch10-insert}
+\mathsf L_{\rho\sigma}(W):=\omega(\mathsf m_{\rho\sigma}W)=\int\partial_\mu f\,\bigl(x_\rho G_{\mu\sigma}-x_\sigma G_{\mu\rho}\bigr)\dd x ,
+\end{equation}
+independent of $r$. The volume of the shell is $r^4$, $\partial f\sim r^{-1}$ and the moment is $r$. So $\mathsf L=0$ follows if $G=o(r^{-4})$. This does \emph{not} follow from conservation and power counting: for an antisymmetric matrix $A$ the tensor $\abs x^{-6}\,[(Ax)_\mu x_\nu+x_\mu(Ax)_\nu]$ is symmetric, traceless and conserved for $x\ne0$, is exactly of order $\abs x^{-4}$, and has a flux proportional to $A_{\rho\sigma}$. We split $G$ by reflection positivity in a scalar product of two vectors. One is $\Theta(x)\Omega$ and decays like $o(\abs x^{-3})$. The other is the part of $W\Omega$ orthogonal to the vacuum and decays like $\abs x^{-1}$.
+
+\subsection*{The Hilbert space and the cone}
+For an axis direction $a\in\{\pm\hat e_1,\dots,\pm\hat e_4\}$ let $\cH^a$ be the Hilbert space of words in $x\cdot a>0$ with the form $\omega((\Theta_aE)F)$, and $[E]_a$ the class of $E$. Translations give commuting generators $H_a\ge0$ and $\mathbf P_a$ with $[T_{sa+y}E]_a=\ee^{-sH_a-\ii y\cdot\mathbf P_a}[E]_a$ for $s\ge0$, $y\perp a$. This is elementary and proved in Section~\ref{sec:ch11-hilbert}. That section uses only \ref{it:ch10-S1}--\ref{it:ch10-S3} and may be read now.
+
+\begin{lemma}[Forward cone]\label{lem:ch10-cone}
+Let $e=0$. Then $H_a\ge\abs{\mathbf P_a}$ on the closed span of the words of $\mathfrak M$.
+\end{lemma}
+\begin{proof}
+By $\Gamma$ take $a=\hat e_4$. By Proposition~\ref{prop:ch13-infinity} the total fluxes of the supercurrents vanish, $\omega(\mathsf q_\alpha F)=\omega(\bar{\mathsf q}_{\dot\alpha}F)=0$. Applied to $F=(\Theta E)E'$ this says that $Q_\alpha[E]=[\mathsf q_\alpha E]$ is a well-defined operator on the span $\cD$ of the classes, with an adjoint of the same form, and
+\[
+\{Q_\alpha,Q_\beta^*\}=a\,(H+\mathbf P\cdot\sigma)_{\alpha\beta}\quad\text{on }\cD .
+\]
+For $\xi\in\C^2$, $\abs\xi=1$, and $Q_\xi=\sum\xi_\alpha Q_\alpha$ we get $0\le\norm{Q_\xi\Psi}^2+\norm{Q_\xi^*\Psi}^2=a\ip{\Psi}{(H+\mathbf n\cdot\mathbf P)\Psi}$, where $\mathbf n$ runs over all unit vectors. This is not yet the claim, because $\cD$ is not known to be a domain on which spectral projections act. Fix $\mathbf n$ and $\Psi\in\cD$, and let $\mu$ be the joint spectral measure of $(H,\mathbf n\cdot\mathbf P)$ in $\Psi$, on points $(E,p)$. $\cD$ is invariant under $\ee^{-tH}$, $H$ and $\mathbf P$. So
+\[
+\int(E\pm p)\,\abs{g(E,p)}^2\dd\mu\ge0
+\]
+for all $g$ that are finite sums of $p^j\,E^i\ee^{-tE}$. Take $g=(E\mp p)p^jh(E)$ and add the two inequalities. From $(E+p)(E-p)^2+(E-p)(E+p)^2=2E(E^2-p^2)$ we get
+\[
+\int E\,p^{2j+2}\abs h^2\dd\mu\le\int E^3p^{2j}\abs h^2\dd\mu .
+\]
+Finite sums $h$ of exponentials $\ee^{-tE}$ are dense in the continuous functions on $[0,\infty]$, so the inequality holds for bounded Borel functions $h$. For the indicator of $c\le E\le c'$ iterate: $\int_{c\le E\le c'}E\,p^{2j}\dd\mu\le c'^{\,2j}\int_{c\le E\le c'}E\,\dd\mu$ for all $j$. Hence $\abs p\le c'$ almost everywhere on this set. Dividing $(0,\infty)$ into small intervals gives $\abs p\le E$ for $E>0$. On $E=0$ take $g=(1\pm p)\ee^{-tE}$ and $t\to\infty$. The two signs give $\int_{E=0}p\,\abs{1\pm p}^2\dd\mu=0$, and the difference is $4\int_{E=0}p^2\dd\mu=0$.
+\end{proof}
+(In \note{forward_cone_dec26} the vanishing of the flux and the cone are proved together by induction on the number of fields. The order there is: words with all points in one hyperplane; the cone for those; then all words by analyticity.)
+
+\subsection*{Two-point functions}
+\begin{lemma}\label{lem:ch10-two}
+Let $e=0$. The two-point functions of the fields of $\mathfrak M$ are invariant under $\Spin(4)$. Moreover, in $\cH^a$ and as $t\to\infty$,
+\begin{equation}\label{eq:ch10-theta}
+[\Theta_{\kappa\lambda}(ta)]_a=\theta^>_{\kappa\lambda}(t)+\partial_\kappa\partial_\lambda\pi(t),\qquad t^3\norm{\theta^>_{\kappa\lambda}(t)}\to0,\qquad\norm{\partial^\beta\pi(t)}\le C_\beta t^{-1-\abs\beta},
+\end{equation}
+and both parts are orthogonal to the vectors invariant under all translations.
+\end{lemma}
+\begin{proof}[Main steps {\normalfont(\note{rotations_dec26} \S2)}]
+\emph{Finite spin.} Let $G_{AB}(x)=\omega(A(0)B(x))$. By the cone it extends analytically to $\delta_a(z)=\operatorname{Re}(z\cdot a)-\abs{\operatorname{Im}z_{\perp a}}>0$, with the bound $C\max(1,\delta_a^{-w_A-w_B-\varepsilon})$. Rotate $x$ in the plane of two axes by $\theta=\alpha+\ii\beta$. If $\varrho$ is the length of $x$ in this plane, then $\max_a\delta_a(R_\theta x)\ge2^{-1/2}\varrho\,\ee^{-\abs\beta}$. So $\theta\mapsto G_{AB}(R_\theta x)$ is entire, $2\pi$-periodic and bounded by $C\ee^{(w_A+w_B+\varepsilon)\abs\beta}$. Shifting the contour shows that its Fourier coefficients vanish for $\abs n>w_A+w_B$. This holds in all six coordinate planes. On spherical harmonics of degree $j$ the Casimir operator has the value $j(j+2)$, so $j(j+2)\le6\,(w_A+w_B)^2$. Only finitely many spins occur.
+
+\emph{No spin is left.} Let $N$ be the non-invariant part of $G$ and $K$ the largest $j_1+j_2$ of a representation $(j_1,j_2)$ in $N$. $N$ is invariant under $\Gamma$, and $\Gamma$ has no invariant vector in $(j_1,j_2)$ for $1\le j_1+j_2\le3$; we checked this with characters. So $K\ge4$. Now boost with rapidity $\beta\to\infty$: $\ee^{-K\beta}\Lambda_\beta G$ tends to a nonzero function $\widehat G$. It is a limit of functions with positive spectral measures, so it has a positive measure, which is covariant under boosts with the factor $\ee^{K\gamma}$ and under the null rotations that fix $p_+$. For a component $A$ of boost weight $\mathsf a$ this forces $\dd\hat\rho_{AA}=\dd\sigma(m^2)\,p_+^{K+2\mathsf a-1}\dd p_+\dd^2p_\perp$ and
+\[
+\widehat G_{AA}(t\hat e_4)\ge c\,t^{-(K+2\mathsf a+2)}\qquad(t\to0).
+\]
+On the other hand the \emph{local} rotation identity bounds $N$ at short distance: $\abs{N(x)}\le C\abs x^{-6+14/5-\varepsilon}$ for bilinears (in a smeared sense), because the flux through a shell of fixed size is a correlation of a small cluster with a distant field (\note{supercharge_algebra_dec25}, (27), (40)). For bilinears $\mathsf a\ge-1$, so $K+2\mathsf a+2\ge4>\frac{16}5$. Hence $\widehat G=0$ on bilinears. For the other fields of $\mathfrak M$ power counting is not enough. There supersymmetry helps: in the Hilbert space of $\widehat\rho$ the vector of a bilinear is zero, hence so are the vectors of its images under $\mathsf q,\bar{\mathsf q}$, and these are all of $\mathfrak M$. So $\widehat G=0$, a contradiction.
+
+\emph{The vector $\Theta\Omega$.} The spectral measure of $\Theta\Omega$ is now Lorentz covariant. It has no part at zero momentum, since $\Theta$ is a supersymmetry variation and all charges annihilate translation-invariant vectors. For mass $m>0$ conservation leaves the spins $2$ and $0$ in the rest frame. Comparing the component $\Theta_{33}$ in a boosted frame shows that finiteness of the norm forces $\int_{0<m\le1}m^{-4}\dd\sigma(m^2)<\infty$, and then
+\[
+\norm{\theta^>(t)}^2\le C\int\dd\sigma\,m^{-4}\int_{E\ge m}E^4\ee^{-2tE}\frac{\dd^3p}E\le C\,t^{-6}\int\dd\sigma\,m^{-4}\,\ee^{-tm}=o(t^{-6}).
+\]
+For $m=0$ the only covariant symmetric tensors are $k_\kappa k_\lambda$ and $\delta_{\kappa\lambda}$. Conservation removes the second. So the massless part is $\partial_\kappa\partial_\lambda\pi$, and $\norm{\pi(t)}^2\propto\int\ee^{-2t\abs{\mathbf p}}\dd^3p/\abs{\mathbf p}=\pi t^{-2}$.
+\end{proof}
+
+\subsection*{The rate of clustering}
+\begin{lemma}\label{lem:ch10-cluster}
+Let $e=0$, let $W$ be an even word of $\mathfrak M$, and let $\mathsf E_0$ be the projection to the translation-invariant vectors of $\cH^a$. Then $\norm{(1-\mathsf E_0)[T_{ra}W]_a}\le C\,r^{-1}$ for large $r$.
+\end{lemma}
+\begin{proof}
+Let the points of $W$ lie in $\abs x<c$. On even words the reflections $\Theta_\mu$ commute, and the products $\Theta_\mu\Theta_\nu$ generate a commutative group of order eight. Decompose $W$ in its characters. So let $\Theta_\mu W=\chi_\mu\Theta_4W$ with $\chi_\mu=\pm1$. Put $G(x)=\omega((\Theta_4W)T_xW)$. Then
+\begin{equation}\label{eq:ch10-pos}
+\chi_\mu G(ra)=\norm{[T_{\frac r2a}W]_a}^2\ge0\qquad(a=\pm\hat e_\mu).
+\end{equation}
+On a circle of radius $r$ in the plane of two axes $G$ is analytic and bounded for $\abs{\operatorname{Im}\theta}\le\log(r/c')$, as in Lemma~\ref{lem:ch10-two}. So its Fourier coefficients satisfy $\abs{g_n(r)}\le C(c'/r)^{\abs n}$. Let $m_\mu=\frac12(G(r\hat e_\mu)+G(-r\hat e_\mu))$. Odd $n$ cancel, and with $g_2'=g_2+g_{-2}$
+\begin{equation}\label{eq:ch10-mu}
+m_\mu=g_0+g_2'+O(r^{-4}),\quad m_\nu=g_0-g_2'+O(r^{-4}),\quad m''_{\mu\nu}=-2(m_\mu-m_\nu)+O(r^{-4}),
+\end{equation}
+where $m''_{\mu\nu}$ is the mean of the second angular derivatives at $\pm\hat e_\mu$. So $m_\mu-m_\nu=O(r^{-2})$. By \eqref{eq:ch10-pos} and the semigroup, $\chi_\mu G(ra)$ decreases to a limit $\chi_\mu\ell$ with one number $\ell$, and $\chi_\mu(m_\mu-\ell)=\frac12\sum_{a=\pm\hat e_\mu}\norm{(1-\mathsf E_0)[T_{\frac r2a}W]_a}^2$. We must bound this by $Cr^{-2}$.
+
+\emph{Case 1: some $\chi_\mu=-1$.} Then $m_\mu\le0\le m_4$, and $m_4-m_\mu=O(r^{-2})$ bounds both. By \eqref{eq:ch10-mu} all $m_\nu=O(r^{-2})$, and $\ell=0$.
+
+\emph{Case 2: all $\chi_\mu=1$.} By the cone, at $x=\pm r\hat e_\mu$, $\partial^2G(x)=\int(E^2-\mathbf p^2)\ee^{-rE}\dd\mu\ge0$. Write $\partial^2=\partial_r^2+\frac3r\partial_r+r^{-2}\sum_{\nu\ne\mu}\partial^2_{\theta_{\mu\nu}}$ there and sum over $\mu$ and the two signs. The angular terms $-2(m_\mu-m_\nu)$ cancel in the sum. So $S=\sum_\mu m_\mu$ satisfies $(r^3S')'\ge-Cr^{-3}$, hence $r^3S'\ge-C'$, and $S(r)-4\ell=-\int_r^\infty S'\le\frac12C'r^{-2}$. Each $m_\mu-\ell$ is nonnegative, so each is at most $\frac12C'r^{-2}$.
+\end{proof}
+No mass gap is assumed. For $W=\phi^2$ of a free massless field the rate is $r^{-2}$, for $\phi$ itself $r^{-1}$.
+
+\subsection*{End of the proof}
+\begin{proof}[Proof of Theorem~\ref{thm:rotations}]
+\emph{One cone.} Let the points of $W$ lie in $\abs x<c$ and $r>8c$. In \eqref{eq:ch10-insert} only $r\le\abs x\le2r$ matters. The eight cones $U_a=\{x\cdot a>\frac14\abs x\}$ cover this shell, since $\max_a x\cdot a\ge\frac12\abs x$. For $x\in U_a$ write $x=sa+x_\perp$ and reflect at the hyperplane $x\cdot a=\frac s2$:
+\[
+G_{\kappa\lambda}(x)=\bigl\langle[T_{\frac s2a}\Theta_aW]_a,\ \ee^{-\ii x_\perp\cdot\mathbf P_a}\,[\Theta_{\kappa\lambda}(\tfrac s2a)]_a\bigr\rangle .
+\]
+The second vector is orthogonal to the range of $\mathsf E_0$, so the first may be replaced by its part in $1-\mathsf E_0$. By Lemmas~\ref{lem:ch10-two} and \ref{lem:ch10-cluster}
+\begin{equation}\label{eq:ch10-incone}
+G_{\kappa\lambda}=G^{>,a}_{\kappa\lambda}+\partial_\kappa\partial_\lambda P^a,\quad\abs{G^{>,a}(x)}\le\epsilon(r)r^{-4},\quad\abs{\partial^\beta P^a(x)}\le C_\beta r^{-2-\abs\beta}\qquad(x\in U_a),
+\end{equation}
+with $\epsilon(r)\to0$, which we may take decreasing.
+
+\emph{Two cones.} On $U_a\cap U_b$ let $\Delta=P^a-P^b$. Then $\abs{\partial\partial\Delta}\le2\epsilon(r)r^{-4}$. With $x$ also $sx$, $s\ge1$, is in $U_a\cap U_b$, and $\Delta,\partial\Delta\to0$ along this ray. Integrating twice from infinity,
+\begin{equation}\label{eq:ch10-twocones}
+\abs{\partial\Delta(x)}\le C\epsilon(r)r^{-3},\qquad\abs{\Delta(x)}\le C\epsilon(r)r^{-2}.
+\end{equation}
+
+\emph{A second derivative has no flux.} For radial $f$ and smooth $P$ let
+\[
+\Xi_\mu[P]=\delta_{\mu\sigma}\bigl(x_\rho\,\partial_\kappa f\,\partial_\kappa P-\partial_\rho f\,P\bigr)-\delta_{\mu\rho}\bigl(x_\sigma\,\partial_\kappa f\,\partial_\kappa P-\partial_\sigma f\,P\bigr).
+\]
+Since $L_{\rho\sigma}f=0$ and $[L_{\rho\sigma},\partial_\mu]=-\delta_{\mu\rho}\partial_\sigma+\delta_{\mu\sigma}\partial_\rho$, a short computation gives
+\begin{equation}\label{eq:ch10-div}
+\partial_\mu f\,(x_\rho\partial_\mu\partial_\sigma P-x_\sigma\partial_\mu\partial_\rho P)=\partial_\mu\Xi_\mu[P],\qquad\abs{\Xi[P]}\le C(\abs{\partial P}+r^{-1}\abs P).
+\end{equation}
+Indeed the left side is $L_{\rho\sigma}(\partial_\mu f\,\partial_\mu P)+\partial_\sigma f\,\partial_\rho P-\partial_\rho f\,\partial_\sigma P$, the first term is $\partial_\sigma(x_\rho\,\cdot\,)-\partial_\rho(x_\sigma\,\cdot\,)$, and the other two are $\partial_\rho(\partial_\sigma f\,P)-\partial_\sigma(\partial_\rho f\,P)$.
+
+\emph{The sum.} Let $\zeta_a$ be a smooth partition of unity on $\R^4\setminus0$, homogeneous of degree zero, with $\supp\zeta_a\subset U_a\cup\{0\}$. The terms $G^{>,a}$ contribute at most $r^4\cdot r^{-1}\cdot r\cdot\epsilon(r)r^{-4}=\epsilon(r)$, up to a constant. The others are, by \eqref{eq:ch10-div} and $\sum_a\partial\zeta_a=0$,
+\[
+-\int\sum_a(\partial_\mu\zeta_a)\,\Xi_\mu[P^a]\,\dd x=-\int\sum_a(\partial_\mu\zeta_a)\,\Xi_\mu[P^a-P^{b(x)}]\,\dd x,
+\]
+where $b(x)$ is an axis with the largest $x\cdot b$. By \eqref{eq:ch10-twocones} this is at most $C\,r^4\cdot r^{-1}\cdot\epsilon(r)r^{-3}=C\epsilon(r)$. The left side of \eqref{eq:ch10-insert} does not depend on $r$. So $\mathsf L_{\rho\sigma}(W)=0$.
+
+\emph{All fields.} Let $F$ be any word and $f=1$ on a large ball. Replace the factors of $F$ by combinations of words of $\mathfrak M$, one after the other, with convergence in norm beside the fixed shell $\Theta(x\,\partial f)$ (\note{schedule_generation_dec26}, Theorem 2). For words of $\mathfrak M$ the flux vanishes. This gives $\omega(\mathsf m_{\rho\sigma}F)=0$. The translation flux vanishes by \eqref{eq:ch10-translation} and invariance under translations. With $F=\bar O(V;g)$ this gives $c_{\rho\sigma}=0$ and \ref{it:ch10-ra}.
+
+\emph{Integration to the group.} Let $R(t)$ be the one-parameter group with $\frac{\dd}{\dd t}g\circ R(t)^{-1}=-L_{\rho\sigma}(g\circ R(t)^{-1})$. By \eqref{eq:ch10-rotation} with $c=0$ and Lemma~\ref{lem:ch10-shell}, the derivative of
+\[
+t\longmapsto\omega\Bigl(\prod_i\bar O\bigl(\ee^{t\Sigma_{\rho\sigma}}V_i;\,g_i\circ R(t)^{-1}\bigr)\Bigr)
+\]
+is the total flux of $\mathsf m_{\rho\sigma}$ around the transformed word, hence zero. The six one-parameter groups generate $\Spin(4)$. If a product of lifts equals $1$, the profiles return to themselves, and the product $\mathsf M$ of the matrices $\ee^{t\Sigma}$ satisfies $\omega(\bar O(V;g)W)=\omega(\bar O(\mathsf MV;g)W)$ for all words $W$ of low dimension, on which the representation is already known. These words separate the points of $\mathcal Q_{\bar w}$, so $\mathsf M=1$. This defines $D$ and proves \eqref{eq:ch10-inv}. A full turn is $(-1)^b$ on the lower fields, hence on all, since only even words have a nonzero value.
+
+\emph{The representation.} At the scale $a_q$, in free coordinates $I_q$, one has $I_q^{-1}\Sigma I_q\to\Sigma^0$, the natural rotation, by \ref{it:ch10-S4} and Theorem~\ref{thm:stress}\ref{it:ch10-e}. The trace of $D(u)$ does not depend on $q$. So $D$ and the natural representation have the same character, and they are equivalent.
+\end{proof}
+
+\section{Remarks}\label{sec:ch10-remarks}
+
+\paragraph{Coinciding points.} Equation \eqref{eq:ch10-inv} is about separated supports. The renormalized products of Theorem~\ref{thm:products} are defined also at coinciding points, with subtractions that know the lattice axes. There the statement needs a change of the products: \note{full_action_covariance_dec26} constructs one family of local terms $\widehat Z$, equal to the identity on single fields, such that the products $T^\circ=T\widehat Z$ are covariant. For a block $A$ of fields of dimensions $\Delta_i$ the local term is a field on normal derivatives with total dimension at most $4+\sum_{i\in A}(\Delta_i-4)$. In these products the full local translation identity with all contact terms holds; the contact terms of several fields can be chosen symmetric in the two indices of $\Theta$, and the antisymmetric first-order term is exactly the spin rotation (\note{joint_stress_transport_dec27}, \note{joint_stress_symmetric_dec27}). We do not use this in what follows.
+
+\paragraph{The integrated tensor.} Chapter~\ref{ch:minkowski} defines energy and momentum as generators of translations. They are also integrals of $\Theta$. With $T^{00}=-\Theta_{44}$, $T^{0k}=\ii\Theta_{4k}$ at real time and averages $h^{(n)}$ over $n$ dyadic scales of smooth cutoffs, $\norm{(1+H)^k(T^{00}(h^{(n)})-H)A\Omega}\le C_{A,k}\,n^{-1/2}$ for each local $A$, and similarly for the momentum (\note{joint_stress_real_dec27}). The slow rate is that of a worst case with a massless scalar state. So the energy fixed by supersymmetry, the integral of the stress tensor and the generator of translations agree, without a constant to choose.
+
+\paragraph{What is not shown.} Theorem~\ref{thm:rotations} assumes $e=0$. For the couplings outside the set of Theorem~\ref{thm:energyzero} rotation invariance is not known. The proof gives no rate at which the lattice correlations become isotropic, and nothing on a torus of finite period. The sources with a built-in lattice direction (block averages, hypercubic cells) are covariant only under translations; see \note{schedule_reconstruction_dec27}, Theorem 2.

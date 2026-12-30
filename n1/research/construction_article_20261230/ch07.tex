@@ -1,0 +1,422 @@
+\chapter{One schedule for all fields and the lower bound for the partition function}\label{ch:schedule}
+
+Chapter~\ref{ch:coupling} gives a trajectory for every admissible schedule of smoothing indices and block ratios. Two things are still missing.
+
+First, the theory should contain local gauge invariant fields of \emph{every} dimension, all of them in one and the same theory. With a fixed smoothing index only finitely many are under control. So the index must grow along the
+history. But then one must show that the growing schedule describes the same bare theories as the fixed one; otherwise the choice of index would be a choice of theory.
+
+Second, expectations are quotients. The integration bounds the numerator by $\ee^{u_0}$ times a constant to the volume. The denominator $\cZ$ could be much smaller. We need $\ee^{-u_0}\cZ\ge\ee^{-CV_0}$ with $C$ independent of the cutoff and of the period.
+
+The chapter ends with Theorem~\ref{thm:vacuum}, which gives this lower bound on the final schedule. The order is: the schedule and its constants (\S\ref{sec:ch7-why}); the statement of the comparison (\S\ref{sec:ch7-statement}); the lower bound on the original
+fixed-ratio trajectory (\S\ref{sec:ch7-lower}); the comparison proof (\S\S\ref{sec:ch7-spacing}--\ref{sec:ch7-flows}); the conclusion (\S\ref{sec:ch7-vac}).
+
+\section{Why the smoothing index must grow}\label{sec:ch7-why}
+
+\subsection{Counting powers}
+
+Consider a local field $O$ of canonical dimension $w$, inserted at one point. Written in the units of the next coarser lattice, its coefficient is multiplied by $L^{-w}$ in one step, up to logarithms of the scale. An admixture of dimension $w'>w$ is multiplied by $L^{-w'}$, so relative to $O$ it shrinks by $L^{-(w'-w)}$. To see this gain in an estimate one must subtract the
+coefficients of all fields of dimension at most $w$. This uses Taylor expansions to order about $w$ of the block columns and of the reference projection at $p=0$. The corresponding remainders must be summable, so the kernels need about $w$ finite moments, and the coarse field must reproduce polynomials up to that degree.
+
+A block column obtained from $J$ averages reproduces polynomials only up to a degree fixed by $J$: its symbol vanishes at the nonzero aliases $2\pi l/L$ to order $J$. The estimates of Chapters~\ref{ch:block}--\ref{ch:onestep} are therefore made with orders tied to the index. In the notation of Chapter~\ref{ch:onestep}, at a level with index $J_s$ the number of link derivatives is $R_s=J_s+1$, the power of
+distance is $P_s=J_s-2$ and the field weights admitted are
+\begin{equation}\label{eq:ch7-weights}
+     w\le J_s\ \ (\text{even fields}),\qquad w\le J_s-\tfrac12\ \ (\text{odd fields}).
+\end{equation}
+
+If $J$ is fixed, only fields up to a fixed weight are treated. One could choose a separate history for each weight. But the couplings, the subtractions and the subsequences would then depend on the weight, and products of two fields, whose expansion contains all weights, would not fit in any of them. With $J_s\to\infty$ along
+one history, each field of weight $w$ is admitted from some level on. The finitely many coarser levels are crossed with the bare word kept together (Theorem~\ref{thm:columns}).
+
+\subsection{Plateaus}
+
+\begin{definition}[schedule]\label{def:ch7-schedule}
+A schedule is a sequence $J_0\le J_1\le\dots$ of integers with $J_0\ge6$ and $J_{s+1}-J_s\in\{0,1\}$, together with ratios $L_{s+1}=L(J_{s+1})$, powers of $3$. A maximal interval of levels with constant $J_s=j$ is the plateau of index $j$. The slot weight is $h_s=h(j)$ on the plateau, except on a final segment on which it rises to $h(j+1)$, each
+step changing it by a factor at most $2$.
+\end{definition}
+
+A history of depth $N$ uses the levels $0,\dots,N$. Its coarse end is always the beginning of the sequence. Making the cutoff finer adds new levels, with larger indices, at the fine end. So \emph{the levels already present never change when $N$ grows}. This is essential for a limit $N\to\infty$, and it is why the index grows towards the ultraviolet.
+
+\subsection{The order in which constants are chosen}\label{sec:ch7-order}
+
+For every index $j$ there is a finite list of requirements. The order is the following.
+\begin{enumerate}
+\item Constants $C_j$ that depend only on the index $j$ and its neighbours: moments of the columns, bounds of the filter, combinatorial constants of the cluster expansion.
+\item The ratio $L(j)$, so large that every contraction factor of the type $C_j/L$ is below its target ($\frac14$ for the stationary rows, $\frac1{2000}$ for the arrays, and so on), and $A\lceil L^{1/3}\rceil\le L$.
+\item The slot weight $h(j)$, so large that contracted pairs cost less than their share.
+\item Constants $C'_j$ and rates $c'_j>0$ that depend on $L(j),h(j)$ and the neighbouring values.
+\item The delay: the value of $x_s$ at which the plateau $j$ may begin. It is so large that on the plateau
+ \begin{equation}\label{eq:ch7-delay}
+   C'_j,\ L(j),\ h(j),\ 1/c'_j\ \le\ (1+\log\log x_s)^{1/10}
+ \end{equation}
+ for the finite list of ratio constants entering Chapter~\ref{ch:onestep} (and $\le(\log x_s)^{1/100}$ for those of Theorem~\ref{thm:oneloop}).
+\item The length of the plateau, so long that the estimates recover from the previous change of index and that the delay for $j+1$ is reached.
+\end{enumerate}
+
+Step 6 is possible because $x_s$ increases by at least $\frac{11\log3}{3\pi^2}$ per step. No requirement on $L(j)$ refers to $L(j+1)$; so the choices can be made successively for $j=J_0,J_0+1,\dots$. At a cutoff inside a plateau the finest index simply is not used any further. The scale polynomials are controlled by
+\begin{equation}\label{eq:ch7-ps}
+   p_s\le\exp\bigl(C(1+\log\log x_s)^3\bigr),\qquad\text{so}\qquad p_s\,S_s^{C}\,x_s^{-\epsilon}\to0\quad(\epsilon>0).
+\end{equation}
+
+We also need two monotonicity facts. The radius $b_s=\lceil(\log x_s)^2\rceil$ satisfies $b_{s+1}\le2b_s$, and the condition $n_s\ge b_s^2$ is inherited by finer levels because $n_{s+1}\ge3n_s$ and, for large $x_s$, $b_{s+1}^2\le3b_s^2$.
+
+\section{The statement}\label{sec:ch7-statement}
+
+Let a superscript $1$ denote the \emph{original} prescription: fixed index, fixed ratio $L_1=3^k$, fixed weight. Its reference spacing is $a_0^1$, its reference coupling $x^1$, and $x_*=x^1+\delta$ is the terminal value selected in \S\ref{sec:ch7-lower}. Its bare couplings are $\beta_N^1$ at spacing $a_N^1=a_0^1L_1^{-N}$. The periods $d$ are
+powers of $3$ in physical units. A superscript $2$ denotes the growing schedule.
+
+\begin{theorem}[one schedule]\label{thm:schedule}
+One can choose a schedule with $J_s\to\infty$, a level $s_1$ of the original history, and a subsequence of the original depths, such that for all retained depths $N$ and all retained periods
+\begin{equation}\label{eq:ch7-same}
+  a_0^2=a_{s_1}^1,\qquad x^2=x_*+\frac3{\pi^2}\log\frac{a_0^1}{a_0^2},\qquad a^2_{N_2}=a^1_N,\qquad \beta^2_{N_2}=\beta^1_N ,
+\end{equation}
+where $N_2$ is the depth of $a_N^1$ on the new schedule. The integration on the new schedule, started from this bare coupling, exists down to level $0$ and
+\begin{equation}\label{eq:ch7-close}
+   \abs{\beta_0^2-x^2}<\tfrac1{40}\,r_0^2,\qquad r_s^2=\frac{x_s^2}{(1+\log x_s^2)^{30}} .
+\end{equation}
+(The superscripts are scheme labels, not squares.) The bare measures are identical: the two prescriptions are two ways of integrating the same finite lattice theories.
+\end{theorem}
+\src{\note{schedule_common_dec26} eq.~(1)--(2). Proof in \S\S\ref{sec:ch7-spacing}--\ref{sec:ch7-flows}: complete, given Propositions~\ref{prop:ch7-sides} and~\ref{prop:ch7-ratio}, of which main steps are given (AI review).}
+
+The terminal coupling $\beta_0^2$ may depend on the period and on the cutoff inside the interval \eqref{eq:ch7-close}. It is not a second normalization condition. The physical normalization is $\beta_0^1=x_*$.
+
+\section{The lower bound on the original trajectory}\label{sec:ch7-lower}
+
+In this section the schedule is the original one, and $L=L_1=3^k$. The superscript is omitted. Periods are labelled by $i\ge0$: the side at level $s$ is $n_0(i)L^s$ with $n_0(i)=3^in_0$, where $n_0=32\cdot3^{j_0}$ is the least such number with $n_0\ge b_0^2$. It is comparable with $(\log x)^4$. (The note \note{division_small_dec24} takes $n_0$ comparable with $b_0$, before the condition $n_s\ge b_s^2$ was introduced. The argument is the same with the larger $n_0$.) So $V_0=n_0(i)^4$ depends on $i$. Let $R_x=\frac{x}{8(1+\log x)^{30}}$ and write the terminal displacement as
+$\delta=R_xz$ with $\abs z<1$. By Theorem~\ref{thm:trajectory} the history exists and is holomorphic in $z$. Put
+\begin{equation}\label{eq:ch7-Ddef}
+   D_{i,N}(z)=\ee^{-u_0}\cZ ,
+\end{equation}
+where $\cZ$ is the partition function of the bare theory with coupling $\beta_{\rm bare}(z)$ and $u_0$ the extracted scalar.
+
+The plan has three steps. (1) $D$ is holomorphic, bounded by $\ee^{MV_0}$, and nonnegative at real $z$; for small tori it is bounded below directly. (2) A large torus is related to a smaller one with one more step. This gives, for every torus and depth, \emph{some} real $z$ at which $D$ is not small. (3) A holomorphic function which is not small somewhere is not small at most
+points. So one $z$ works for infinitely many tori.
+
+\subsection{Positivity, upper bound, small tori}
+
+\begin{lemma}\label{lem:ch7-upper}
+There is $M<\infty$, independent of $i,N$, with $\sup_{\abs z<1}\abs{D_{i,N}(z)}\le\ee^{MV_0}$. For real $z$ one has $D_{i,N}(z)\ge0$. More precisely, the scalar density of the coarse links at any level is nonnegative.
+\end{lemma}
+\src{proved here from Theorem~\ref{thm:onestep} and Proposition~\ref{prop:pf}. Notes: \note{division_small_dec24} \S1 and, for the four antiperiodic signs, \note{antiperiodic_hierarchy_dec25} \S3.}
+\begin{proof}
+\emph{Upper bound.} By Theorem~\ref{thm:block} the partition function is the integral over the links of level $0$ of the pairing of the level-$0$ density with the plus vacuum. All measures are probability measures. In the density divided by $\ee^{u_0}$ the clipped gauge action costs at most $C(1+x)$ per plaquette; the stationary scalar and graph have bounded row sums, and the
+exponential of a number-preserving graph has norm at most the exponential of its entry sum. The regular exponent costs at most $\norm{E_0}V_0$, because creators and removers have norm at most one after projection. The exceptional part costs at most $\exp(\norm{K_0}V_0)$: ignore the exclusions and sum over all subfamilies. This gives $M=C(1+x)$.
+
+\emph{Positivity.} Fix the coarse links and undo the integration of the finer gluino variables. The plus vacuum absorbs every block column exactly (Theorem~\ref{thm:block}). What remains is the integral over the finer links of the bare gauge weight, times the nonnegative normalized block kernels, times the Pfaffian of the massless overlap matrix. The Pfaffian is
+nonnegative by Proposition~\ref{prop:pf}, also at fields where it vanishes. No sign is claimed for a single term of the cluster expansion.
+\end{proof}
+
+\begin{lemma}[small tori]\label{lem:ch7-small}
+There is $A_0<\infty$ depending on $x$ and the fixed choices such that $D_{i,N}(z)\ge\ee^{-A_0V_0}$ for all $0\le i<k$, $N\ge1$ and real $\abs z<1$.
+\end{lemma}
+\src{\note{division_small_dec24} \S\S2--3, eq.~(2)--(5); proved here up to the perturbation bound for the projection, which is quoted.}
+\begin{proof}
+By Lemma~\ref{lem:ch7-upper} the integrand over level-$0$ links is nonnegative, so we may restrict it to the set where all $4V_0$ links are within distance $x^{-1}$ of the identity. On this set all tests are passed and there is no exceptional part. Write $n=n_0(i)\le C(\log x)^4$.
+
+\emph{Reference overlap at flat links.} The square of the singular value of the projection from the filled space to the plus space at momentum $p$ is, by \eqref{eq:ch4-Pv}, $(1+v\cdot v)^{-1}\ge c\abs p^2$. On the antiperiodic mesh $\abs p\ge2\pi/n$. So the smallest singular value is at least $c'/n$. There are $6V_0$ singular values. The graph $X$ of the filled space over
+the plus space has norm at most $C/\abs p$ at momentum $p$. For a unit vector $\mathbf e$ at one site
+\begin{equation}\label{eq:ch7-col}
+  \norm{X\mathbf e}^2+\norm{X^\dagger\mathbf e}^2\le\frac C{n^4}\sum_p\frac1{\abs p^2}\le C' ,
+\end{equation}
+because a dyadic shell of radius $r$ contains at most $C(nr)^4$ momenta and contributes $Cr^2$. This is where the dimension $4$ enters: the pole of $X$ is square summable.
+
+\emph{Perturbation.} For links within $x^{-1}$ of the identity the reference projection moves by at most $C_L/x$ in norm. As $n\le C(\log x)^4$, this is much smaller than $c'/n$. So the singular values stay above $c'/(2n)$ and the overlap is at least $(c'/(2n))^{6V_0}$, with positive phase. The graph changes by at most $C_Ln^2/x$.
+
+\emph{Interaction.} Conjugate the exponential of the regular part with the exterior exponential of the graph. A slot becomes a sum of slots with norm bounded by \eqref{eq:ch7-col}, independently of $L$ and $N$; the weight $h$ was chosen above this constant. Therefore the ratio of the full pairing to the reference overlap differs from $1$ by at most
+\begin{equation}\label{eq:ch7-rel}
+   \exp\Bigl\{V_0\Bigl(\frac{w_0}{1000}+\frac{C_{L,h}}x\Bigr)\Bigr\}-1\le\frac12 .
+\end{equation}
+The last step holds for large $x$, since $V_0\le C(\log x)^{16}$ while $w_0\le S_0/x$.
+
+\emph{Collecting.} The gauge weight on this set is at least $\ee^{-MV_0}$ after enlarging $M$, and the Haar measure of a ball of radius $x^{-1}$ in $\SU(2)$ is at least $c_1x^{-3}$. So
+\[
+   D_{i,N}(z)\ge\tfrac12\,\ee^{-MV_0}\,(c_1x^{-3})^{4V_0}\,\Bigl(\frac{c'}{2n}\Bigr)^{6V_0}\ge\ee^{-A_0V_0}. \qedhere
+\]
+\end{proof}
+
+The argument fails for large $n$: then $V_0w_0$ is not small and \eqref{eq:ch7-rel} is wrong. The next step replaces it.
+
+\subsection{Large tori}
+
+The torus $i$ at level $s$ and the torus $i-k$ at level $s+1$ are the same lattice, since $3^in_0L^s=3^{i-k}n_0L^{s+1}$. With equal bare couplings the history $(i-k,N+1)$ is the history $(i,N)$ followed by one more step.
+
+\begin{lemma}\label{lem:ch7-shift}
+There is $\eta<\infty$ such that for $i\ge k$, $N\ge1$ and every real $\abs{y}\le\frac18$ there is a real $\abs t\le\frac14$ with
+\[
+     D_{i,N}(t)\ge\ee^{-\eta V_0}\,D_{i-k,N+1}(y),\qquad V_0=n_0(i)^4 .
+\]
+\end{lemma}
+\src{proved here from Theorem~\ref{thm:trajectory}; \note{division_periods_dec24} \S\S1--2.}
+\begin{proof}
+Let $\beta'$ be the trajectory of $(i-k,N+1)$ at $y$. We claim that $(\beta'_{s+1})_{s\ge0}$ is a trajectory of $(i,N)$. The block kernels, the columns, the stationary data and the tests at momenta $q_f,q_g$ of the two histories are the same objects on the same lattices; only the auxiliary radii differ, since level $s$ uses $x_s$ in one and $x_{s+1}$ in the other.
+The fits read the complete density, not the decomposition into $E$ and $K$. So the fitted wave parameter is a zero of the same function in both. The two disks of Proposition~\ref{prop:wavefit} have radii with quotient between $\frac12$ and $2$, and each solution has modulus at most $\frac3{32}$ of its own radius. Hence each lies in the half disk of the other, and by uniqueness
+they agree. Then the couplings agree as well. By induction from the bare end the fitted equations of $(i,N)$ hold for the shifted vector.
+
+The shifted vector is also in the correct domain. With $u'_0$ the one-loop increment of the last step, the centres are related by $c'_{s+1}=c_s-u'_0$, and by \eqref{eq:ch6-dev}
+\[
+  \abs{\beta'_{s+1}-c_s}\le\frac{r_0}8+\frac{r_{s+1}-r_0}4+\abs{u'_0}\le r_s .
+\]
+Uniqueness in Theorem~\ref{thm:trajectory} identifies it with the trajectory of $(i,N)$ at $t=(\beta'_1-x)/R_x$, and $\abs t\le\abs y+(\abs{u'_0}+d_0)/R_x\le\frac14$ for large $x$.
+
+The two bare theories coincide, so $\cZ$ is the same. It remains to compare $u_0$ with $u'_0$ (now the scalars). At flat links the density is $\ee^{u_0+E_0(1)}$ times common factors in one description and $\ee^{u'_1+E'_1(1)}$ in the other. So $\abs{u_0-u'_1}\le\frac{1}{1000}(w_0+w_1)V_0$. The additional step costs
+$\abs{u'_1-u'_0}\le C(1+\log x_1)V_0/L^4$ by \eqref{eq:ch6-reentry}. Both are at most a constant times $V_0$.
+\end{proof}
+
+\begin{proposition}\label{prop:ch7-some}
+There is $A<\infty$ with $\displaystyle\max_{-1/8\le y\le1/8}D_{i,N}(y)\ge\ee^{-AV_0}$ for all $i\ge0$, $N\ge1$.
+\end{proposition}
+\src{proved here; \note{division_periods_dec24} \S3, eq.~(3).}
+\begin{proof}
+\emph{Three lines.} Suppose $\abs{D}\le\ee^{MV_0}$ on the unit disk and $\abs D\le\ee^{-AV_0}$ on $[-\frac18,\frac18]$. Consider $G(\zeta)=D\bigl(\frac{\ee^\zeta+\ee^{-\zeta}}{16}\bigr)$ on $0\le\operatorname{Re}\zeta\le\log7$. On the left edge the argument is $\frac18\cos(\operatorname{Im}\zeta)$. In the whole strip its modulus is at most $\frac{7+1/7}{16}<1$. For
+$\operatorname{Re}\zeta\le\log4$ the arguments cover $[-\frac14,\frac14]$, as $\frac{4+1/4}{16}>\frac14$. With $\theta=1-\frac{\log4}{\log7}$ the three lines theorem gives
+\begin{equation}\label{eq:ch7-three}
+    \abs{D(t)}\le\exp\{[M-\theta(M+A)]V_0\}\qquad(-\tfrac14\le t\le\tfrac14).
+\end{equation}
+
+\emph{Choice of $A$.} We have $\theta>0.28>L^{-4}$. So there is $A\ge A_0$ with
+\begin{equation}\label{eq:ch7-A}
+    \theta(M+A)>M+\eta+A L^{-4}.
+\end{equation}
+
+\emph{Induction on $i$ in steps of $k$, for all $N$ at once.} For $i<k$ use Lemma~\ref{lem:ch7-small}. Let $i\ge k$ and let $y$ be a maximising point for $(i-k,N+1)$. The volume of that torus is $V_0/L^4$. By Lemma~\ref{lem:ch7-shift} there is $\abs t\le\frac14$ with $D_{i,N}(t)\ge\ee^{-(\eta+AL^{-4})V_0}$. If the assertion failed for $(i,N)$,
+\eqref{eq:ch7-three} and \eqref{eq:ch7-A} would give $D_{i,N}(t)<\ee^{-(\eta+AL^{-4})V_0}$, a contradiction.
+\end{proof}
+
+\subsection{One terminal value for infinitely many tori}
+
+The maximising point depends on $i$ and $N$. We now find one point $t$ which is good for infinitely many periods.
+
+\begin{proposition}\label{prop:ch7-target}
+There is a sequence of depths $N_1<N_2<\dots$ such that for almost every real $t\in(0,\frac18)$ the following holds. There are $C_*<\infty$ and infinitely many periods $i$ with
+\begin{equation}\label{eq:ch7-w0}
+    D_{i,N_l}(t)\ge\ee^{-C_*V_0}\qquad\text{for all }l\ge l(i).
+\end{equation}
+For every other period the same is true with a constant depending on the period.
+\end{proposition}
+\src{proved here; \note{division_target_dec24} \S\S1--2, eq.~(1)--(2).}
+\begin{proof}
+\emph{Limits.} For fixed $i$ the functions $D_{i,N}$ are bounded by $\ee^{MV_0}$ on the unit disk. By Montel's theorem and a diagonal choice there is one sequence $N_l$ along which $D_{i,N_l}\to D_i$ locally uniformly for every $i$. The limits satisfy $\abs{D_i}\le\ee^{MV_0}$, $D_i\ge0$ on the real interval, and $D_i(y_i)\ge\ee^{-AV_0}$ for some real
+$\abs{y_i}\le\frac18$.
+
+\emph{Integrated bound.} We show
+\begin{equation}\label{eq:ch7-int}
+   \int_0^{1/8}\Bigl(M-\frac{\log D_i(t)}{V_0}\Bigr)\dd t\le\frac{4(M+A)}{\log(3/2)} .
+\end{equation}
+Let $a$ run over the zeros of $D_i$ with $\abs{a-y_i}\le\frac12$, counted with multiplicity, and let $q$ be their number. Put $r=\frac34$ and
+\[
+   B_a(z)=\frac{r(z-a)}{r^2-\overline{(a-y_i)}(z-y_i)} .
+\]
+This has modulus $1$ on $\abs{z-y_i}=r$, a circle inside the unit disk. So $F=D_i/\prod B_a$ satisfies $\abs F\le\ee^{MV_0}$ on $\abs{z-y_i}\le r$. Since $\abs{B_a(y_i)}=\abs{a-y_i}/r\le\frac23$,
+\[
+  q\log\tfrac32+\bigl(MV_0-\log\abs{F(y_i)}\bigr)\le MV_0-\log D_i(y_i)\le(M+A)V_0 .
+\]
+The function $MV_0-\log\abs F$ is harmonic and nonnegative on $\abs{z-y_i}<\frac12$. By Harnack's inequality it is at most three times its central value where $\abs{z-y_i}\le\frac14$, in particular on $(0,\frac18)$. For the zeros use $\abs{B_a(t)}^{-1}\le\frac{9/16+1/8}{(3/4)\abs{t-a}}\le\frac2{\abs{t-\operatorname{Re}a}}$. Then
+\[
+  \int_0^{1/8}\log\frac1{\abs{B_a(t)}}\dd t\le\frac{\log2}8+\int_{-1}^1\log\frac1{\abs u}\dd u=\frac{\log2}8+2<4 .
+\]
+So the integral in \eqref{eq:ch7-int}, multiplied by $V_0$, is at most $\frac38(MV_0-\log\abs{F(y_i)})+4q\le\frac4{\log(3/2)}(M+A)V_0$. The bound does not depend on $i$.
+
+\emph{Fatou.} The integrands are nonnegative. By Fatou's lemma
+\[
+   \int_0^{1/8}\liminf_{i\to\infty}\Bigl(M-\frac{\log D_i(t)}{V_0}\Bigr)\dd t<\infty .
+\]
+So for almost every $t$ there are $H_t<\infty$ and infinitely many $i$ with $D_i(t)\ge\ee^{(M-H_t)V_0}$. For each such $i$ uniform convergence gives $D_{i,N_l}(t)\ge\frac12\ee^{(M-H_t)V_0}$ for large $l$. Take
+$C_*=\abs{M-H_t}+\log2$. For the last sentence remove the countably many real zeros of all $D_i$.
+\end{proof}
+
+We fix such a $t$ and put $x_*=x+R_xt$. The set of allowed $t$ has full measure, so it can be intersected with other sets of full measure, for instance the complement of the countable set where the two-point test of Chapter~\ref{ch:coupling} degenerates, and the sets belonging to countably many other sequences of periods.
+
+\begin{proposition}[every level]\label{prop:ch7-levels}
+On the original trajectory at $x_*$, for the retained periods and $N=N_l$ with $l\ge l(i)$, at every level $s$,
+\begin{equation}\label{eq:ch7-every}
+   -\frac{\log(\ee^{-u_s}\cZ)}{V_s}\le C_*L^{-4s}+\frac{C(1+\log x_s)}{L^4-1} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+The left side is $V_s^{-1}\bigl(-\log D_{i,N}(t)+u_s-u_0\bigr)$. By \eqref{eq:ch6-reentry}, $\abs{u_{r+1}-u_r}\le C(1+\log x_{r+1})V_r$, and $V_r=L^{-4(s-r)}V_s$. Sum the geometric series.
+\end{proof}
+
+\begin{remark}\label{rem:ch7-selection}
+Three restrictions remain. The value $x_*$ is only known to be good for almost every point of an interval. The periods form a subsequence. For each period the bound starts at a cutoff that depends on the period. Nothing here shows independence of the subsequence.
+\end{remark}
+
+\section{Fitting the new spacings to the old ones}\label{sec:ch7-spacing}
+
+\begin{proof}[Construction of \eqref{eq:ch7-same}]
+Choose the new ratios as powers of the old one, $L(j)=L_1^{k(j)}$, where $k(j)$ divides $k(j+1)$. This is possible: by \S\ref{sec:ch7-order} the requirement on $L(j)$ is a lower bound that does not refer to $L(j+1)$.
+
+Infinitely many original depths, among those of Proposition~\ref{prop:ch7-target}, have the same residue modulo $k(J_0)$. Choose $s_1$ large in this residue class. Identify the new level $\sigma$ with the original level
+\begin{equation}\label{eq:ch7-sigma}
+     s(\sigma)=s_1+\sum_{1\le l\le\sigma}k(J_l),\qquad a^2_\sigma=a^1_{s(\sigma)} .
+\end{equation}
+Now construct the plateaus one after the other. Let plateau $j$ begin at original level $\mathsf e$ and assume that infinitely many retained depths are congruent to $\mathsf e$ modulo $k(j)$. Choose one of them inside the plateau as a cutoff $N$. Among the larger ones infinitely many lie in one residue class modulo $k(j+1)$. This class is congruent to $\mathsf e$ modulo $k(j)$, because $k(j)$ divides $k(j+1)$. So
+the plateau can be ended at a level in this class, by adding whole steps of width $k(j)$. Keep the depths of this class, and continue. The result is one cutoff in each plateau, and each of them is a level of both histories. At these cutoffs use the original bare coupling. This gives the last two equations of \eqref{eq:ch7-same}; the first two are definitions.
+
+Every plateau may be prolonged as much as we like. We require in addition that the reference $x_s$ at its end is at least the cube of its value at its beginning, and that the chosen cutoff lies outside the segment on which $h_s$ rises.
+\end{proof}
+
+What is not clear at all is that the new integration, started from the old bare coupling, stays in its domain. The new trajectory with terminal value $x^2$ has \emph{some} bare coupling by Theorem~\ref{thm:trajectory}, but it need not be the old one. Formula \eqref{eq:ch6-bare} determines a bare coupling only up to $\sum\Delta_s$, which may be as large as $\frac14r_N$. The two schemes
+must be compared through a quantity which is independent of the scheme.
+
+\section{Two tools for the comparison}\label{sec:ch7-tools}
+
+\subsection{Two torus sizes}
+
+\begin{proposition}\label{prop:ch7-sides}
+Let two histories share the schedule, the spacings and the bare coupling, and live on tori whose sides at level $i$ are $32$ times powers of $3$ and at least $b_i^2$. Let $n_l$ be the smaller side at level $l$. If one history exists down to level $i$ with $\abs{\beta_i-c_i}\le\frac12r_i$, then so does the other, and for $l\ge i$
+\begin{equation}\label{eq:ch7-sides}
+   \abs{\beta_l-\beta'_l}\le\exp\{-(n_l/b_l)^{3/4}\},\qquad \abs{u_i/V_i-u'_i/V'_i}\le C .
+\end{equation}
+The constant does not depend on the larger side, on $i$ or on $N$.
+\end{proposition}
+\src{\note{schedule_common_dec26} \S2, eq.~(5)--(7), using \note{order_common_dec26} \S2 (AI review). The proof below gives the main steps; the one-step inequality \eqref{eq:ch7-Hrec} is quoted.}
+\begin{proof}
+Let $T_l=n_l/b_l$, the side measured in cut radii. A connected support covered by fewer than $\kappa_jT_l$ balls contains no path around the smaller torus. It lifts to the larger one. So the arrays of the smaller torus can be copied to the larger one, up to supports of cover at least $\kappa_jT_l$. Let $H_l$ be the difference of the arrays in units of $w_l$ plus $\abs{\beta_l-\beta'_l}$, and
+$v_l=(u_l-u_{l+1})/V_l$. The step has the property
+\begin{equation}\label{eq:ch7-Hrec}
+   H_l+\abs{v_l-v'_l}\le C'_jx_l^{C'_j}\bigl(H_{l+1}+\ee^{-c'_jT_l}+\ee^{-n_l^{3/4}}\bigr),\qquad H_N\le C'_jx_N^{C'_j}\bigl(\ee^{-c'_jT_N}+\ee^{-n_N^{3/4}}\bigr).
+\end{equation}
+The sources of the terms are these. Supports that wind cost $\ee^{-c'_jT_l}$ by the cover weight in the norm. The stationary gluino rows and increments differ by $\ee^{-n_l^{3/4}}$ (Chapter~\ref{ch:coupling}). The two tests use the same momenta, because $Q_l$ divides both sides with odd quotient; the two contractions of Proposition~\ref{prop:wavefit} change their fixed point by at most $(1-\frac3{16})^{-1}$ times the
+change of the map. Finally, the dependence on the input arrays and couplings is Lipschitz by Cauchy's estimate on the disks of Theorem~\ref{thm:onestep}; dividing by $w_l$ and $t_l^2$ costs a power of $x_l$.
+
+\emph{Induction.} We have $T_l\ge b_l\ge(\log x_l)^2$, so $T_l^{3/4}\ge(\log x_l)^{3/2}$, whereas $\log(C'_jx_l^{C'_j})\le C\log x_l(1+\log\log x_l)^{1/10}$ by \eqref{eq:ch7-delay}. After the delay
+\begin{equation}\label{eq:ch7-ind}
+  \log(C'_jx_l^{C'_j})\le\tfrac14T_l^{3/4},\qquad \min(c'_jT_l,n_l^{3/4})\ge3T_l^{3/4},\qquad T_{l+1}^{3/4}\ge3T_l^{3/4}.
+\end{equation}
+The last inequality uses $T_{l+1}\ge\frac12L_{l+1}T_l$. If $H_{l+1}\le\exp(-T_{l+1}^{3/4})$, the right side of \eqref{eq:ch7-Hrec} is at most $3\ee^{(1/4-3)T_l^{3/4}}\le\ee^{-T_l^{3/4}}$. This is the first part of \eqref{eq:ch7-sides}. During the induction the second history stays in the disks: $\abs{\beta_l-c_l}\le\frac12r_i+\frac14(r_l-r_i)\le\frac12r_l$ for the first, and the difference is tiny.
+
+\emph{Scalars.} $\displaystyle\Bigl\lvert\frac{u_i}{V_i}-\frac{u'_i}{V'_i}\Bigr\rvert\le\sum_{l\ge i}M_{i,l}^4\,\abs{v_l-v'_l}\le\sum_{l\ge i}M_{i,l}^4\ee^{-T_l^{3/4}}\le C$, because $V_l/V_i=M_{i,l}^4$ on both tori and $T_l\ge T_iM_{i,l}^{1/2}$: the exponential is below a constant times $T_l^{-12}\le M_{i,l}^{-6}$. The bare scalar per site is the same.
+\end{proof}
+
+\subsection{A quantity that reads the coupling}
+
+Let $f,g$ be nonnegative smooth functions with disjoint supports in the unit ball. On the bare lattice take gluino bilinears $\mathsf M_\pm$ (scalar, of the two chiralities) and the axial current $\mathsf A_\mu$, all unsubtracted and smeared with $f$, $g$ at radius $\mathsf r$ in bare units. Define
+\begin{equation}\label{eq:ch7-R}
+  \mathcal R(\mathsf r)=-4\,\frac{\langle\mathsf M_+(f)\,\mathsf M_-(g)\rangle}{\sum_\mu\langle\mathsf A_\mu(f)\,\mathsf A_\mu(g)\rangle}.
+\end{equation}
+The two bilinears have different anomalous dimensions. So the quotient depends on the scale, and it does so through the running coupling. At lowest order the free propagator gives numerator $3I/\pi^4$ and denominator $-12I/\pi^4$ with the same positive number $I=I(f,g)$, hence $\mathcal R=1$ at zeroth order.
+
+\begin{proposition}[ratio normalization]\label{prop:ch7-ratio}
+Let the history end at a level $s$ on a torus with $b_s^2\le n_s\le Bb_s^2$. Let $q\ge s+x_s(\log x_s)^{18}$, $K=\lceil\sqrt{\log x_q}\rceil$, $q+2K<N$, and let $[q-K,q+2K]$ lie in one plateau. With $\mathsf r=M_{q,N}$,
+\begin{align}
+   \ee^{-C'_jx_sV_s}\le\ee^{-u_s}\cZ&\le\ee^{C'_jx_sV_s},\label{eq:ch7-Zbox}\\
+   \Bigl\lvert\Bigl(\frac{\beta_q}{\beta_N}\Bigr)^2\mathcal R(\mathsf r)-1\Bigr\rvert&\le C\,S_q^{-1/2} .\label{eq:ch7-ratio}
+\end{align}
+The first line needs only the condition on $n_s$. The original fixed schedule satisfies the same statement.
+\end{proposition}
+\src{\note{schedule_ratio_dec26} \S\S1--6, eq.~(1)--(13); fixed schedule: \note{order_common_dec26}, \note{scheme_change_dec25} eq.~(6) (AI review). Main steps below; the marked estimates are quoted.}
+\begin{proof}[Main steps]
+\emph{Normalization.} On such a torus $V_s\le C_B(\log x_s)^{16}$ is tiny compared with $x_s$. The proof of Lemma~\ref{lem:ch7-small} applies with $x_s$ in place of $x$ and gives \eqref{eq:ch7-Zbox}.
+
+\emph{Coefficients of the insertions.} The renormalized bilinear pair is transported by $2\times2$ matrices $A_l$, one per step, computed from the matrix of one insertion on the regular pairs. The product $A_q\cdots A_{N-1}$ is diagonal on the two types, and the squared ratio of its leading factors is $(\beta_N/\beta_q)^2$ up to a relative error $CS_q^{-1/2}$. This is the integrated form of the difference of the anomalous dimensions.
+
+\emph{Separated pairs.} With profiles at distance comparable to $a_q$ the joint array of the two insertions has to connect the two supports. Above level $q$ this costs $\exp(-cM_{q,l}^{19/20}/b_q)$; below $q$ the joint array contracts by $M_{l,q}^{-29/10}$. So the value is determined in the window around $q$, with error
+\[
+   p_qM_{q,t}^{-1/4}+p_qL^{-29K/10}+p_q^{CK}x_q^{-1/2},\qquad t=q+2K .
+\]
+Since $K\ge\sqrt{\log x_q}$ and $K(1+\log\log x_q)^3/\log x_q\to0$, all three terms are below $CS_q^{-1/2}$. This explains the choice of $K$: long enough to forget the ends, short enough that $p_q^{CK}$ is a small power of $x_q$.
+
+\emph{Free value.} In the window the step is replaced by the free one with relative error $p_qx_q^{-1/2}$. The free pair has values $3I/\pi^4$ and $-12I/\pi^4$, and $-4\cdot3/(-12)=1$.
+
+\emph{Passing to normalized expectations.} At the terminal level the arrays contribute at most $p_qM_{s,q}^{-29/10}\ee^{2C'_jx_sV_s}$. The condition $q-s\ge x_s(\log x_s)^{18}$ makes $\log M_{s,q}\ge(q-s)\log3$ larger than $x_sV_s\le C_Bx_s(\log x_s)^{16}$ by two logarithms. The expectation of a single bilinear is zero, by charge and by reflection of axes.
+\end{proof}
+
+The point of \eqref{eq:ch7-ratio} is that $\mathcal R(\mathsf r)$ is computed from the bare measure alone. If two schedules integrate the same bare theory, it is one and the same number, and therefore the two running couplings at the scale $a_q$ agree up to a relative error $S_q^{-1/2}$.
+
+\section{The two flows stay close}\label{sec:ch7-flows}
+
+\begin{proof}[Proof of Theorem~\ref{thm:schedule}]
+We use superscripts $1,2$ as in \S\ref{sec:ch7-statement}. Levels $s=s(\sigma)$ and $\sigma$ are matched by \eqref{eq:ch7-sigma}. Write $X=x_\sigma^2$.
+
+\emph{Step 1: reference data.} By Theorem~\ref{thm:oneloop} both centres follow the slope $\frac3{\pi^2}$ in the common physical scale. The choice of $x^2$ in \eqref{eq:ch7-same} matches them at $\sigma=0$. Hence
+\begin{equation}\label{eq:ch7-refs}
+  \abs{c_s^1+\delta-c_\sigma^2}\le C(1+\log X)^{1/100},\qquad r_s^1\le\tfrac54r_\sigma^2,\qquad S_s^1\asymp S_\sigma^2,\qquad b_s^1\asymp b_\sigma^2 .
+\end{equation}
+For the radii: on the scales between $a_0^1$ and $a_0^2$ the reference $x^1$ has slope $\frac{11}{3\pi^2}$, while $x^2$ was defined with slope $\frac{9}{3\pi^2}$. After $a_0^2$ both have slope $\frac{11}{3\pi^2}$. So $1\le x_s^1/X\le\frac{11}9+\frac CX$, up to the fixed shift $\delta$, and $\frac{11}9<\frac54$.
+
+Take $s_1$ so large that also $\sum_{l<s_1}d_l^1\le\frac1{100}r^1_{s_1}$. This is possible: split the sum where $x_l^1=\sqrt{x^1_{s_1}}$. Below there are at most $C\sqrt{x^1_{s_1}}$ bounded terms; above, the terms are at most $C/S$ evaluated at $\sqrt{x^1_{s_1}}$, which beats every power of the logarithm. By \eqref{eq:ch6-dev} and \eqref{eq:ch6-Phi-map}, for all $s$ and for $s=s_1$ respectively,
+\begin{equation}\label{eq:ch7-first}
+  \abs{\beta_s^1-c_s^1-\delta}\le\tfrac14(r_s^1-r_0^1),\qquad \abs{\beta_{s_1}^1-c_{s_1}^1-\delta}\le\tfrac1{100}r_{s_1}^1 .
+\end{equation}
+
+\emph{Step 2: a first failing level.} At the bare end $\beta^2_{N_2}=\beta^1_N$. By \eqref{eq:ch7-refs} and \eqref{eq:ch7-first} it is within $\frac5{16}r^2_{N_2}$ plus a logarithm of $c^2_{N_2}$. So the second flow starts within half of its radius. Let $\sigma$ be the smallest level such that the second flow exists on $[\sigma,N_2]$ with $\abs{\beta^2_l-c^2_l}\le\frac12r^2_l$. We show $\sigma=0$.
+
+\emph{Step 3: a scale for the comparison.} Let $H=\lceil X(\log X)^{20}\rceil$. By \eqref{eq:ch7-delay} the reference increases by at most $C(1+\log\log x_l)^{1/10}$ per step, so
+\begin{equation}\label{eq:ch7-range}
+  X\le x_l^2\le X(\log X)^{21},\qquad s(l)-s(\sigma)\le CX(\log X)^{21}\qquad(\sigma\le l\le\sigma+3H).
+\end{equation}
+In this range at most one change of index occurs: a complete plateau would raise the reference to its cube. Suppose first $N_2\ge\sigma+3H$. The windows of Proposition~\ref{prop:ch7-ratio} around $\sigma+H$ and $\sigma+2H$ are disjoint, so at least one of them lies in one plateau. Let $q$ be its centre and $\bar q=s(q)$ the matched original level. Then $q-\sigma\ge H$ and $\bar q-s\ge H$, which exceeds
+$x(\log x)^{18}$ on both schedules.
+
+Choose one intermediate torus with side $32\cdot3^m$ at the matched levels $\sigma,s$, comparable to $\max(b_s^1,b_\sigma^2)^2$. It is smaller than the given torus for large $s_1$, since the given side grows at least like $L_1^s$ while $b^2$ is polylogarithmic in $s$. By Proposition~\ref{prop:ch7-sides} both flows exist on it too, with couplings changed by at most a constant. On this
+torus the two bare theories are the same. Apply \eqref{eq:ch7-ratio} to both flows, with the same $\mathcal R(\mathsf r)$, $\mathsf r=a_q^2/a_{N_2}^2$, and take the positive square root:
+\begin{equation}\label{eq:ch7-qclose}
+  \abs{\beta_q^2-\beta_{\bar q}^1}\le C\bigl(1+x_q^2\,(S_q^2)^{-1/2}\bigr).
+\end{equation}
+If $N_2<\sigma+3H$, take $q=N_2$; then the left side is zero and no measurement is needed.
+
+\emph{Step 4: back to $\sigma$.} From level $q$ down to $\sigma$ the deviation from the centre changes by the corrections only, by \eqref{eq:ch6-beta}. Their sum is at most $C\,X(\log X)^{21}(1+\log X)^{1/100}/S_\sigma^2$ in the second flow, and similarly in the first. With \eqref{eq:ch7-refs} at $q$ and \eqref{eq:ch7-qclose},
+\begin{equation}\label{eq:ch7-dev}
+ \bigl\lvert(\beta_\sigma^2-c_\sigma^2)-(\beta_s^1-c_s^1-\delta)\bigr\rvert\le C\Bigl\{(1+\log X)^{1/100}+X(\log X)^{21}(S_\sigma^2)^{-1/2}\Bigr\}\le\tfrac1{100}r_\sigma^2 .
+\end{equation}
+The last step holds for large $s_1$: divide by $r_\sigma^2=X/(1+\log X)^{30}$ and use $(1+\log X)^{51}(S_\sigma^2)^{-1/2}\to0$. Hence, by \eqref{eq:ch7-first} and $r^1_s\le\frac54r^2_\sigma$,
+\[
+   \abs{\beta_\sigma^2-c_\sigma^2}\le\Bigl(\frac5{16}+\frac1{100}\Bigr)r_\sigma^2<\tfrac13r_\sigma^2 .
+\]
+
+\emph{Step 5: conclusion.} If $\sigma>0$, one more integration is allowed. Neighbouring radii have quotient at most $\frac{11}{10}$, and by \eqref{eq:ch6-n3} the new correction is at most $\frac1{40}r_{\sigma-1}^2$. So
+\[
+   \frac{\abs{\beta^2_{\sigma-1}-c^2_{\sigma-1}}}{r^2_{\sigma-1}}\le\frac{11}{30}+\frac1{40}=\frac{47}{120}<\frac12 ,
+\]
+against the choice of $\sigma$. Therefore $\sigma=0$. At this level use the second inequality in \eqref{eq:ch7-first}: the deviation is at most $\bigl(\frac5{400}+\frac1{100}\bigr)r_0^2=\frac{9}{400}r_0^2<\frac1{40}r_0^2$. This is \eqref{eq:ch7-close}, since $c_0^2=x^2$.
+\end{proof}
+
+The argument has the usual form of a continuity method, with a jump. One does not follow the two flows from the bare end, where the accumulated corrections are uncontrolled. One looks from the possible failing level $\sigma$ back to a finer scale $q$, at a distance of about $X(\log X)^{20}$ steps. This distance is long enough for the normalized measurement to be independent of the end at $\sigma$, and short enough for the
+corrections between $q$ and $\sigma$ to be small compared with $r_\sigma$.
+
+\section{The lower bound on the new schedule}\label{sec:ch7-vac}
+
+\begin{theorem}[lower bound for the partition function]\label{thm:vacuum}
+Let $x_*$ be chosen as in Proposition~\ref{prop:ch7-target} and the schedule as in Theorem~\ref{thm:schedule}. There is $C<\infty$ such that for every retained period $d$ and every retained cutoff beyond an onset $N(d)$
+\begin{equation}\label{eq:ch7-vac}
+      \ee^{-u_0}\,\cZ\ge\ee^{-CV_0},
+\end{equation}
+where $u_0$ and $V_0$ are the scalar and the number of sites at level $0$ of the new schedule. The constant $C$ does not depend on the period or the cutoff.
+\end{theorem}
+\src{\note{schedule_common_dec26} \S4, eq.~(3); proved here from Theorem~\ref{thm:schedule}, Propositions~\ref{prop:ch7-target}--\ref{prop:ch7-ratio}.}
+\begin{proof}
+Level $0$ of the new schedule is level $s_1$ of the original one, on the same lattice, so $V_0^2=V_{s_1}^1$ (scheme labels again). On the original history Proposition~\ref{prop:ch7-levels} at $s=s_1$ gives
+\[
+     \ee^{-u^1_{s_1}}\cZ\ge\ee^{-C_1V_0},\qquad C_1=C_*+C(1+\log x^1_{s_1}) ,
+\]
+and $s_1$ is fixed. It remains to compare the two scalars.
+
+First take the intermediate torus of \S\ref{sec:ch7-flows} at the matched levels $s_1$ and $0$, with side at least $b^2$ and at most $Bb^2$. It has the same bare theory in both descriptions, hence the same $\cZ$. The bounds \eqref{eq:ch7-Zbox} for both give $\abs{u^1_{s_1}-u^2_0}\le C_2V$ on it, where $V$ is its volume and $C_2$ depends on $x_0$, which is fixed. Now return to the
+given torus. By the second bound of \eqref{eq:ch7-sides}, applied to each of the two schedules, the scalar \emph{per site} changes by at most a constant. The two volumes agree at the matched levels. So $\abs{u_{s_1}^1-u_0^2}\le C_3V_0$ on the given torus. Therefore
+\[
+   \ee^{-u_0^2}\cZ=\ee^{u^1_{s_1}-u^2_0}\,\ee^{-u^1_{s_1}}\cZ\ge\ee^{-(C_1+C_3)V_0}. \qedhere
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:ch7-levels}
+At any fixed level $s$ of the new schedule $\ee^{-u_s}\cZ\ge\ee^{-C(s)V_s}$ on the same periods and cutoffs, with $C(s)$ independent of period and cutoff.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:ch6-reentry}, $\abs{u_s-u_0}\le\sum_{r<s}C'_{J_{r+1}}(1+\log x_{r+1})V_r$. This is a finite sum with $V_r\le V_s$.
+\end{proof}
+
+\subsection*{What the bound gives}
+
+Let $\mathcal Y$ be an insertion which, after integration to level $0$, has a density with norm at most $B(\mathcal Y)\,\ee^{u_0}$ times the vacuum estimate of Lemma~\ref{lem:ch7-upper}. Then
+\begin{equation}\label{eq:ch7-quot}
+   \abs{\langle\mathcal Y\rangle}=\frac{\abs{\int\mathcal Y}}{\cZ}\le B(\mathcal Y)\,\ee^{(M+C)V_0} .
+\end{equation}
+At a fixed physical period this is a bound uniform in the cutoff. This is what the limit $N\to\infty$ in Chapter~\ref{ch:limits} needs.
+
+The bound \eqref{eq:ch7-quot} grows with the volume. Theorem~\ref{thm:vacuum} alone gives no infinite volume limit for general insertions. For bounded functions $f$ of finitely many links the situation is better, since the density is nonnegative: $\abs{\langle f\rangle}\le\norm f_\infty$ on every torus.
+
+\begin{remark}[limits of the statements]\label{rem:ch7-limits}
+\begin{enumerate}
+\item Theorem~\ref{thm:schedule} identifies bare \emph{measures}. It does not say that two renormalized insertions, defined by the subtractions of two different schedules, are the same field. For fields the subtractions have to be compared separately (Chapter~\ref{ch:fields}).
+\item The selection of $x_*$, of the periods and of the cutoffs is the one of the original trajectory (Remark~\ref{rem:ch7-selection}). Passing to the new schedule only thins out the cutoffs. A limit that exists along the original sequence exists along the thinned one.
+\item All statements depend on the November manuscript and on Theorem~\ref{thm:onestep}. The analytic parts of \S\ref{sec:ch7-lower} (three lines, zeros, Fatou) and the comparison in \S\ref{sec:ch7-flows} are complete here. Propositions~\ref{prop:ch7-sides} and~\ref{prop:ch7-ratio} rest on estimates of the cluster expansion which are only summarized.
+\end{enumerate}
+\end{remark}

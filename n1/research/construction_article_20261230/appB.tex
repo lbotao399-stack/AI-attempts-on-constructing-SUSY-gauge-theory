@@ -1,0 +1,20 @@
+\chapter{A numerical test of the lattice formulas}\label{app:numerics}
+
+As a protection against errors of sign or normalization, the formulas of Chapter~\ref{ch:lattice} were evaluated numerically for random $\SU(2)$ fields on lattices with $n=2$ (matrices of size $192$) and in one case $n=3$ (size $972$). This is not part of the proof.
+
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+Statement & Largest deviation\\
+\midrule
+expansion \eqref{eq:ch2-H2} of $H^2$ & $6\cdot10^{-15}$\\
+\eqref{eq:ch2-gw}; antisymmetry of $CD$; $\gamma_5(D^{-1}-1)+(D^{-1}-1)\gamma_5=0$ & $5\cdot10^{-15}$\\
+$\Pf(CD_m)^2/\Pf(CD_1)^2=\det D_m$ for $m=1,\frac12,\frac1{10},0$ ($n=2$) & $2\cdot10^{-14}$ (relative)\\
+$\Pf(CD_m)/\Pf(CD_1)$ is real and positive ($n=2$) & imaginary part below $10^{-18}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the two cases with adjoint plaquettes within $\frac1{60}$ of $1$ the bound of Proposition~\ref{prop:gap} holds with a large margin: $H^2\ge12.9$ and $H^2\ge3.9$.
+
+All these random fields have $\nu=0$. To see a nonzero index we took a constant magnetic field in the third colour direction, with one unit of flux for the doublet in each of the planes $12$ and $34$. For $n=4$ and $n=5$ the doublet has index $-2$ and the adjoint has $\nu=-8=4\cdot(-2)$. This is the pattern of Theorem~\ref{thm:index}. These fields are stronger than the theorem allows, but $H$ still has no zero eigenvalue. The index of the doublet is not a multiple of four, so the statement is special to the adjoint.

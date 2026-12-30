@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper,oneside]{report}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,array,booktabs,longtable,tikz,enumitem}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=4pt}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{external}[theorem]{Input}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{convention}[theorem]{Convention}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{chapter}
+% ---- symbols (do not redefine in chapters) ----
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}\newcommand{\N}{\mathbb N}\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}\newcommand{\cH}{\mathcal H}\newcommand{\cD}{\mathcal D}\newcommand{\cA}{\mathcal A}\newcommand{\cV}{\mathcal V}\newcommand{\cZ}{\mathcal Z}
+\DeclareMathOperator{\Pf}{Pf}\DeclareMathOperator{\Tr}{Tr}\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\Ad}{Ad}\DeclareMathOperator{\sign}{sign}
+\DeclareMathOperator{\rank}{rank}\DeclareMathOperator{\Cov}{Cov}\DeclareMathOperator{\supp}{supp}\DeclareMathOperator{\dist}{dist}\DeclareMathOperator{\Hom}{Hom}
+\newcommand{\SU}{\mathrm{SU}}\newcommand{\Spin}{\mathrm{Spin}}\newcommand{\su}{\mathfrak{su}}
+\newcommand{\norm}[1]{\lVert #1\rVert}\newcommand{\abs}[1]{\lvert #1\rvert}\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\ii}{\mathrm i}\newcommand{\ee}{\mathrm e}\newcommand{\dd}{\mathrm d}
+% ---- where a statement comes from ----
+% \note{file}: a note of the project without prefix overlap_ and suffix .md, e.g. \note{schedule_step_dec26}
+\DeclareUrlCommand\noteurl{\urlstyle{tt}\def\UrlBreaks{\do\_}\def\UrlBigBreaks{}}
+\newcommand{\note}[1]{{\small\noteurl{#1}}}
+% \src{...}: one line after a theorem environment: origin and state of the proof
+\newcommand{\src}[1]{\par\noindent{\small\textit{Source:} #1}\par\smallskip}
+\newcommand{\nov}[1]{\cite[#1]{nov}}
+\providecommand{\slashed}[1]{\mathord{\ooalign{\hidewidth$/$\hidewidth\cr$#1$\cr}}}

@@ -1,0 +1,450 @@
+\chapter{Quadratic data}\label{ch:quadratic}
+
+The coupling $g^2=4/\beta$ is small at all levels we use. To leading order the block integral is then Gaussian around a slowly varying gauge field. This chapter collects the objects that describe this order: the reference spectral projection $P_s$ of the gluino at each level, the fluctuation operator of the gauge field, and the first two Taylor orders of the effective gluino state in the curvature. None of them depends on the coupling.
+
+The difficulty is uniformity. The data at level $s$ are the result of $N-s$ steps, and $N\to\infty$. The bounds must not depend on $N$, and they must hold for a schedule in which the smoothing index $J_s$ grows slowly with $s$. Constants with an index, such as $C_j$, depend on the smoothing index at the current step (and on the indices next to it), but not on $N$, on the finer steps, on the block length $L$ or on the period. $C_{j,L}$ may also depend on $L$. We always choose constants $C_j$ before $L$.
+
+Throughout, $M_{s,u}=a_s/a_u$ for $s\le u$, $m_t=J_t-1$, and $6\le J_s\le J_{s+1}\le J_s+1$. All $L_t$ are powers of $3$. We write $\gamma\cdot v=\sum_\mu v_\mu\gamma_\mu$, $u\cdot v=\sum_\mu u_\mu v_\mu$ also for complex vectors, and $\Gamma=\gamma_5$.
+
+\section{The free projection after many steps}\label{sec:ch4-filter}
+
+\subsection{What to expect}
+
+Let $U=1$. By \eqref{eq:ch2-free} the positive spectral projection of $H$ at momentum $q$ is
+\begin{equation}\label{eq:ch4-P1}
+\Pi(q)=\tfrac12+\tfrac12\,\Gamma\,\frac{k(q)+\ii\gamma\cdot\sin q}{\omega(q)},\qquad \sin q=(\sin q_1,\dots,\sin q_4).
+\end{equation}
+For a vector $v$ define
+\begin{equation}\label{eq:ch4-Pv}
+P[v]=\tfrac12+\tfrac12\,\Gamma\,\frac{1-v\cdot v+2\ii\,\gamma\cdot v}{1+v\cdot v}.
+\end{equation}
+
+\begin{lemma}\label{lem:ch4-graph}
+For real $v$, $P[v]$ is the orthogonal projection onto the graph $\{u+\mathsf X u:\Gamma u=u\}$ of $\mathsf X=-\ii\,\gamma\cdot v$, and $\mathsf X\mathsf X^\dagger=v\cdot v$ on negative chirality. Moreover $\Pi(q)=P[v]$ with $v=\sin q/(\omega+k)$ whenever $\omega+k\neq0$.
+\end{lemma}
+\begin{proof}
+Let $N=1-v\cdot v+2\ii\gamma\cdot v$. Then $(\Gamma N)^2=(1-v\cdot v-2\ii\gamma\cdot v)(1-v\cdot v+2\ii\gamma\cdot v)=(1-v\cdot v)^2+4v\cdot v=(1+v\cdot v)^2$. So $P[v]$ is a projection; it is Hermitian, and it has rank two because $\Gamma N$ has trace zero. On $u$ with $\Gamma u=u$ it gives $(1+v\cdot v)^{-1}(u-\ii\gamma\cdot v\,u)$. For the last statement use $\sin q\cdot\sin q=\omega^2-k^2$. Then $v\cdot v=(\omega-k)/(\omega+k)$, so $1+v\cdot v=2\omega/(\omega+k)$ and $1-v\cdot v=2k/(\omega+k)$.
+\end{proof}
+
+Suppose now that the gluino is averaged with the column of Definition~\ref{def:column} from level $s+1$ to level $s$. A coarse momentum $p$ comes from the fine momenta $q_l=(p+2\pi l)/L$, $l\in(\Z/L)^4$, its \emph{aliases}. Let
+\begin{equation}\label{eq:ch4-h}
+\mathsf h_L(q)=\prod_{\mu=1}^4\frac{\sin(Lq_\mu/2)}{L\sin(q_\mu/2)}
+\end{equation}
+be the Fourier transform of the uniform distribution on the centred cube of side $L$. In alias coordinates $S$ is multiplication by
+\begin{equation}\label{eq:ch4-t}
+t_l=L^{-1/2}\,\mathsf h_L(q_l)^{m},\qquad m=m_{s+1},
+\end{equation}
+followed by summation over $l$: the factor is $L^{3/2}$ from \eqref{eq:ch3-column} times $L^{-2}$ from the unitary normalization of the alias transform. A filled state which is a graph $\mathsf X$ over positive chirality at the fine level is mapped to the graph
+\begin{equation}\label{eq:ch4-SXS}
+\mathsf X'(p)=\sum_l t_l^2\,\mathsf X(q_l)=S\mathsf XS^\dagger .
+\end{equation}
+This will follow from Proposition~\ref{prop:ch3-det}, see Lemma~\ref{lem:ch4-ends}. Iterating \eqref{eq:ch4-SXS} from the bare level leads to the next definition.
+
+\begin{definition}\label{def:ch4-filter}
+Let $M=M_{s,N}$, $q_r=(p+2\pi r)/M$ with $r\in(\Z/M)^4$, and
+\begin{equation}\label{eq:ch4-v}
+\mathsf H_s(q)=\prod_{t=s+1}^N\mathsf h_{L_t}(M_{t,N}q)^{m_t},\qquad v_s(p)=\frac1M\sum_r\mathsf H_s(q_r)^2\,\frac{\sin q_r}{\omega(q_r)+k(q_r)} .
+\end{equation}
+The free reference projection at level $s$ is $P_s(p)=P[v_s(p)]$, and $\mathsf X_s=-\ii\gamma\cdot v_s$ is its graph. For $s=N$ this is $\Pi$.
+\end{definition}
+
+The graph has a pole at $p=0$, because $\omega+k=O(q^2)$ there. The projection does not. This is the content of the main result of this section.
+
+\begin{proposition}\label{prop:filter}
+\begin{enumerate}[label=(\roman*)]
+\item For $p\ne0$, \eqref{eq:ch4-SXS} holds with $\mathsf X=\mathsf X_{s+1}$, $\mathsf X'=\mathsf X_s$.
+\item There are $\kappa_j,C_j>0$ with $j=J_{s+1}$, independent of $s$, $N$ and all $L_t$, such that $P_s$ has an analytic, $2\pi$-periodic continuation to $\abs{\operatorname{Im}p_\mu}<\kappa_j$ with $\norm{P_s(p)}\le C_j$.
+\item At $p=0$
+\begin{equation}\label{eq:ch4-zero}
+P_s(0)=\tfrac12(1-\Gamma),\qquad\partial_\mu P_s(0)=\tfrac\ii2\Gamma\gamma_\mu,
+\end{equation}
+and $\abs{v_s(p)-2p/\abs p^2}\le C_j$ for small real $p\ne0$.
+\item The position kernel satisfies $\norm{P_s(x,y)}\le C_j\ee^{-\kappa_j'\abs{x-y}}$, also on the torus with periodic or antiperiodic boundary conditions.
+\end{enumerate}
+\end{proposition}
+
+By (iii), all levels have the same massless particle with the same velocity. So the free gluino is a fixed point up to bounded, exponentially local details.
+
+\begin{proof}
+\emph{Part (i).} Write an alias of level $N$ as $r=l+Lr'$ with $l\in(\Z/L)^4$, $r'\in(\Z/M_{s+1,N})^4$, $L=L_{s+1}$. Then $q_r=\bigl(q_l+2\pi r'\bigr)/M_{s+1,N}$. By definition $\mathsf H_s(q)=\mathsf h_L(M_{s+1,N}q)^{m_{s+1}}\mathsf H_{s+1}(q)$. Since $L$ is odd, $\mathsf h_L$ is $2\pi$-periodic, so the first factor is $\mathsf h_L(q_l)^{m_{s+1}}$ for all $r'$. The sum over $r'$ gives $v_{s+1}(q_l)$, and $M_{s,N}^{-1}=L^{-1}M_{s+1,N}^{-1}$.
+
+\emph{Bounds on $\omega+k$.} With $\hat q_\mu=2\sin(q_\mu/2)$ one has $k=-1+\frac12\hat q\cdot\hat q$ and $\sin^2q_\mu=\hat q_\mu^2-\frac14\hat q_\mu^4$. Hence
+\begin{equation}\label{eq:ch4-omega}
+\omega^2=1+\tfrac12\sum_{\mu<\nu}\hat q_\mu^2\hat q_\nu^2\ge1,\qquad \omega+k\ge\tfrac12\,\hat q\cdot\hat q\ge\frac{2}{\pi^2}\abs q^2\qquad(\abs{q_\mu}\le\pi).
+\end{equation}
+On a fixed thin strip $\omega$ is analytic with bounded derivatives. The gradient of $\omega+k$ vanishes at $0$. So for $q=x+\ii y$ we have $\abs{(\omega+k)(q)-(\omega+k)(x)}\le C\abs y(\abs x+\abs y)$. If $\abs y\le c\abs x$ with small $c$, then
+\begin{equation}\label{eq:ch4-cone}
+\abs{\omega(q)+k(q)}\ge\pi^{-2}\abs{\operatorname{Re}q}^2 .
+\end{equation}
+
+\emph{Bounds on the filter.} The product \eqref{eq:ch4-v} has up to $N$ factors, and their exponents $m_t$ are unbounded. We rewrite it. From \eqref{eq:ch4-h}, $\mathsf h_{uv}(q)=\mathsf h_u(vq)\mathsf h_v(q)$. Therefore $\mathsf h_{M_{t-1,N}}(q)=\prod_{u\ge t}\mathsf h_{L_u}(M_{u,N}q)$, and by counting the multiplicity of each factor
+\begin{equation}\label{eq:ch4-refactor}
+\mathsf H_s(q)=\mathsf h_M(q)^{m_{s+1}}\prod_{t=s+2}^N\mathsf h_{M_{t-1,N}}(q)^{m_t-m_{t-1}} .
+\end{equation}
+The exponents in the product are $0$ or $1$. As a mean of exponentials over a cube of side $M'$, $\mathsf h_{M'}$ satisfies $\abs{\mathsf h_{M'}(q)}\le\exp(\frac12M'\abs{\operatorname{Im}q}_1)$. For $q=q_r$ we have $\operatorname{Im}q_r=\operatorname{Im}p/M$ and $M_{t-1,N}/M=1/M_{s,t-1}\le3^{-(t-1-s)}$. So the product in \eqref{eq:ch4-refactor} is at most
+\begin{equation}\label{eq:ch4-extra}
+\exp\Bigl(\tfrac12\abs{\operatorname{Im}p}_1\sum_{i\ge1}3^{-i}\Bigr)=\exp\bigl(\tfrac14\abs{\operatorname{Im}p}_1\bigr),
+\end{equation}
+\emph{for any number of steps}. This is where $m_t-m_{t-1}\le1$ is used.
+
+We keep one factor $\mathsf h_M(q_r)$ and estimate the other $m_{s+1}-1$ by $\exp(\frac12\abs{\operatorname{Im}p}_1)$ each. Let $r_\mu$ be the centred representative and $\abs{\operatorname{Re}p_\mu}\le\pi$. If $r_\mu\ne0$, the numerator of the $\mu$th factor is $\pm\sin(p_\mu/2)$, which is bounded, and the denominator has modulus at least $M\frac2\pi\frac{\abs{\operatorname{Re}p_\mu+2\pi r_\mu}}{2M}\ge2\abs{r_\mu}-1\ge\abs{r_\mu}$. If $r_\mu=0$, the factor is at most $\exp(\frac12\abs{\operatorname{Im}p_\mu})$. Together, on a strip of fixed width,
+\begin{equation}\label{eq:ch4-Hbound}
+\abs{\mathsf H_s(q_r)}\le C_j\prod_\mu(1+\abs{r_\mu})^{-1}.
+\end{equation}
+
+\emph{Nonprincipal aliases.} Let $\mathsf u(p)$ be the part of the sum \eqref{eq:ch4-v} with $r\ne0$. There $M\abs{\operatorname{Re}q_r}\ge\pi$ and $M\abs{\operatorname{Im}q_r}=\abs{\operatorname{Im}p}$, so \eqref{eq:ch4-cone} holds on a strip of fixed width, and
+\[
+\frac1M\Bigl|\frac{\sin q_r}{\omega(q_r)+k(q_r)}\Bigr|\le\frac{C}{M\abs{\operatorname{Re}q_r}}\le C,\qquad \abs{\mathsf u(p)}\le C_j\sum_{r\in\Z^4}\prod_\mu(1+\abs{r_\mu})^{-2}\le C_j' .
+\]
+By Cauchy's formula all derivatives of $\mathsf u$ are bounded on a smaller strip.
+
+\emph{Removal of the pole.} Let $q=p/M$ and
+\[
+\mathsf a=\mathsf H_s(q)^2,\qquad \mathsf d=M\sin q,\qquad \Delta=M^2(\omega(q)+k(q)).
+\]
+Then $v_s=\mathsf u+\mathsf a\mathsf d/\Delta$, and $\mathsf d\cdot\mathsf d=M^2(\omega^2-k^2)=\Delta(\omega-k)$. Put
+\begin{equation}\label{eq:ch4-denominator}
+\mathsf R=\Delta(1+\mathsf u\cdot\mathsf u)+2\mathsf a\,\mathsf d\cdot\mathsf u+\mathsf a^2(\omega-k).
+\end{equation}
+A direct calculation gives $\mathsf R=\Delta(1+v_s\cdot v_s)$, hence
+\begin{equation}\label{eq:ch4-fractions}
+\frac1{1+v_s\cdot v_s}=\frac{\Delta}{\mathsf R},\qquad\frac{v_s}{1+v_s\cdot v_s}=\frac{\Delta\mathsf u+\mathsf a\mathsf d}{\mathsf R}.
+\end{equation}
+The functions $\mathsf a,\mathsf d,\mathsf u,\Delta$ are analytic and bounded with their derivatives on a fixed strip, uniformly in $M$; for $\Delta$ this holds because $\omega+k$ vanishes to second order at $0$. At $p=0$: $\Delta=0$, $\mathsf d=0$, $\mathsf a=1$, $\omega-k=2$, so $\mathsf R(0)=2$. By the bound on the derivative there is $\rho_j>0$ with $\mathsf R\ge1$ for real $\abs p\le\rho_j$. For the other real $p$ in the cube, $\mathsf R\ge\Delta\ge\frac2{\pi^2}\abs p^2\ge\frac2{\pi^2}\rho_j^2$, by \eqref{eq:ch4-omega}. Again by the bound on derivatives, $\abs{\mathsf R}$ stays bounded below on a strip of some width $\kappa_j$. Now \eqref{eq:ch4-Pv} can be written as
+\[
+P_s=\tfrac12-\tfrac12\Gamma+\Gamma\,\frac{\Delta}{\mathsf R}+\ii\,\Gamma\,\gamma\cdot\frac{\Delta\mathsf u+\mathsf a\mathsf d}{\mathsf R},
+\]
+which is analytic and bounded. The sum \eqref{eq:ch4-v} is $2\pi$-periodic in $p$, so the continuations fit together across the faces of the cube. This is (ii).
+
+\emph{Part (iii).} Near $0$, $\Delta=O(\abs p^2)$ and $\mathsf d=p+O(\abs p^3)$. So $P_s=\frac12(1-\Gamma)+\frac\ii2\Gamma\gamma\cdot p+O(\abs p^2)$. Next, $\mathsf H_s(q)$ is even with value $1$ at $0$ and bounded second derivatives in $p$, so $\mathsf a=1+O(\abs p^2)$. From $\omega=1+O(q^4)$ and $k=-1+\frac12\abs q^2+O(\abs q^4)$ we get $\Delta=\frac12\abs p^2(1+O(\abs p^2))$. Therefore $\mathsf a\mathsf d/\Delta=2p/\abs p^2+O(\abs p)$.
+
+\emph{Part (iv).} Shift the contour of the Fourier integral to $\operatorname{Im}p_\mu=\pm\kappa_j/2$ according to the sign of $(x-y)_\mu$. On a torus the kernel is the sum over all lifts of $y$, with signs in the antiperiodic case.
+\end{proof}
+\src{proved here. For constant index see \note{occupied_bands_dec24} \S2, for the schedule \note{schedule_bands_dec26} \S\S2--3. We checked \eqref{eq:ch4-SXS} and the identities for $\omega$ and $\mathsf h$ numerically.}
+
+\begin{remark}
+It would be wrong to use $\mathsf h_M^{m_s}$ at every level with the current index. The projections at the two ends of a step would then not be related by \eqref{eq:ch4-SXS}. The history of the filter has to be kept, and \eqref{eq:ch4-refactor} shows that this costs nothing.
+\end{remark}
+
+\section{One free step: inverse and open ends}\label{sec:ch4-ends}
+
+We apply Proposition~\ref{prop:ch3-det} at $U=1$ with $P=P_{s+1}$, $P'=P_s$ and no displacement, $B=1$. In alias coordinates $A$ acts at fixed coarse momentum $p$. From \eqref{eq:ch4-h} and the estimates above
+\begin{equation}\label{eq:ch4-tl}
+\abs{t_0}\ge c_jL^{-1/2},\qquad\abs{t_l}\le C_jL^{-1/2}\prod_\mu(1+\abs{l_\mu})^{-m},\qquad\norm{\mathsf X_{s+1}(q_l)}\le C_j\frac L{\abs l}\ \ (l\neq0),
+\end{equation}
+and $\norm{\mathsf X_{s+1}(q_0)}\le C_jL/\abs p$. The bound on $t_0$ holds because $\abs{\sin(p_\mu/2)}\ge\abs{p_\mu}/\pi$, so $\mathsf h_L(q_0)\ge(2/\pi)^4$ on the real cube.
+
+\begin{lemma}\label{lem:ch4-ends}
+\begin{enumerate}[label=(\roman*)]
+\item $A$ is invertible for every real $p$, including $p=0$, and $\norm{A^{-1}}\le C_jL$.
+\item The transported graph is zero: $\mathsf G'=0$ in \eqref{eq:ch3-graph}. So $\mathcal C_S\Psi_{P_{s+1}}=\varLambda\Psi_{P_s}$ with $\varLambda>0$.
+\item Let $\mathsf E$ be one of the open ends \eqref{eq:ch3-ends}. For its component at the alias $l$, on a strip of width $\kappa_j$,
+\begin{equation}\label{eq:ch4-ends}
+\norm{\mathsf E_l(p)}\le\frac{C_j\sqrt L}{1+\abs l}\prod_\mu(1+\abs{l_\mu})^{-m}.
+\end{equation}
+\item In position space let $x$ be a fine and $y$ a coarse site, and $\abs{x/L-y}$ their distance in coarse units. For $0\le i\le j-2$ and any $i$ fine differences $\nabla^i$ in $x$
+\begin{equation}\label{eq:ch4-endsposition}
+\sup_x\sum_y\ee^{\kappa_j\abs{x/L-y}}\norm{\nabla^i\mathsf E(x,y)}\le C_jL^{-\frac32-i},\qquad \sup_y\sum_x\ee^{\kappa_j\abs{x/L-y}}\norm{\nabla^i\mathsf E(x,y)}\le C_jL^{\frac52-i}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Write $\mathsf X=\bigoplus_l\mathsf X_{s+1}(q_l)$, $\mathsf X'=\mathsf X_s(p)=S\mathsf XS^\dagger$, and first let $p\ne0$.
+
+(i) We solve $A(u,w)=(f,g)$ with $u\in\operatorname{ran}P$, $w\in\ker P'$. This means $u_-=\mathsf Xu_+$, $w_+=-\mathsf X'^\dagger w_-$, $u_++S^\dagger w_+=f$, $Su_-+w_-=g$. Eliminating,
+\begin{equation}\label{eq:ch4-solve}
+w_-=(1+\mathsf X'\mathsf X'^\dagger)^{-1}(g-S\mathsf Xf),\qquad u_+=f+S^\dagger\mathsf X'^\dagger w_- .
+\end{equation}
+So a unique solution exists. Since $\mathsf X'\mathsf X'^\dagger=\abs{v_s}^2$, the vector $w$ has norm $(1+\abs{v_s}^2)^{-1/2}\norm{g-S\mathsf Xf}$. By Proposition~\ref{prop:filter}(iii) the first factor is at most $C_j\min(1,\abs p)$. By \eqref{eq:ch4-tl} $\norm{S\mathsf Xf}\le C_j(\sqrt L+\sqrt L/\abs p)\norm f$. Hence $\norm w\le C_j(\norm g+\sqrt L\norm f)$. With $\norm S\le L^{-1/2}$, $\norm{u_+}\le C_j(\norm f+\norm g)$. The components $u_{-,l}=\mathsf X_{s+1}(q_l)u_{+,l}$ with $l\ne0$ have together norm at most $C_jL(\norm f+\norm g)$. The component $l=0$ must not be estimated in this way. We take it from the last equation:
+\[
+t_0u_{-,0}=g-w_--\sum_{l\ne0}t_lu_{-,l}.
+\]
+The right side is at most $C_j\sqrt L(\norm f+\norm g)$, and $\abs{t_0}^{-1}\le C_jL^{1/2}$. This proves the bound for $p\neq0$. At $p=0$ the ranks agree by \eqref{eq:ch4-zero}: they are the same for every $p$. The map $AA^\dagger$ acts on a fixed space and is continuous in $p$. So its lower bound extends to $p=0$.
+
+(ii), (iii) For $z\in\operatorname{ran}P'$ the pair $u=(S^\dagger z_+,\mathsf XS^\dagger z_+)$, $w=0$ solves $A(u,w)=A_Gz=(S^\dagger z_+,z_-)$, because $S\mathsf XS^\dagger z_+=\mathsf X'z_+=z_-$. Hence $\mathsf TA_Gz=0$, that is $\mathsf G'=0$, and $(\mathsf E_hz)_l=t_l(z_+,\mathsf X_{s+1}(q_l)z_+)$. For $z\in\ker P'$ one finds in the same way $(\mathsf E_pz)_l=t_l(-\mathsf X_{s+1}(q_l)^\dagger z_-,z_-)$. For $l\ne0$, \eqref{eq:ch4-ends} follows from \eqref{eq:ch4-tl}. For $l=0$ we use \eqref{eq:ch4-SXS} multiplied by $P_+P'$:
+\begin{equation}\label{eq:ch4-principal}
+t_0^2\,\mathsf X_{s+1}(q_0)P_+P'=P_-P'-\sum_{l\ne0}t_l^2\,\mathsf X_{s+1}(q_l)P_+P' .
+\end{equation}
+The right side is analytic and bounded by $C_j$ on a strip. Dividing by $t_0^2$ costs $C_jL$, so $\norm{\mathsf X_{s+1}(q_0)P_+P'}\le C_jL$, and multiplication by $t_0$ gives $C_j\sqrt L$. The particle end is treated with the adjoint identity, continued from real $p$. $\varLambda>0$ by (i) and Proposition~\ref{prop:ch3-det}.
+
+(iv) At fixed $p$ the kernel in the cell is $L^{-2}\sum_l\ee^{\ii q_l\cdot x}\mathsf E_l(p)$. A fine difference multiplies the $l$th term by $\abs{\ee^{\ii q_{l,\mu}}-1}\le C(1+\abs l)/L$. For $i\ge1$ the sum over $l$ of $(1+\abs l)^{i-1}\prod_\mu(1+\abs{l_\mu})^{-m}$ converges: replace $(1+\abs l)^{i-1}$ by $C\sum_\mu(1+\abs{l_\mu})^{i-1}$ and note $m-(i-1)=j-i\ge2$. For $i=0$ it converges since $m\ge5$. This gives $C_jL^{-2+1/2-i}$, and the shift of contour in $p$ gives the exponential weight. The second bound counts the $L^4$ fine sites in a cell.
+\end{proof}
+\src{proved here, following \note{occupied_ends_dec24} and \note{schedule_bands_dec26} \S3. The invertibility in (i) with a constant times $L^{-1}$ was checked numerically for $L=3,5,7$.}
+
+By (ii) the reference states reproduce each other exactly for the free field. No physical inverse at zero momentum enters: $A$ is the compressed inverse, and its bound $C_jL$ is the price of one block, not of the period.
+
+\section{Curved background}\label{sec:ch4-curved}
+
+\subsection{The projection}
+
+For a matrix function $F(p)$ with position coefficients $\hat F(z)$ let
+\begin{equation}\label{eq:ch4-lift}
+\cV_U(F)(x,y)=\sum_{z:\,x+z=y}\operatorname*{av}_\sigma\ \epsilon(\sigma_{x,x+z})\,\hat F(z)\otimes\Ad U(\sigma_{x,x+z}),
+\end{equation}
+where $z$ runs over all lifts on $\Z^4$ and $\sigma$ over the $24$ orders of the axes.
+
+\begin{lemma}\label{lem:ch4-lift}
+Let $\norm{1-U_p}\le\eta$ for all plaquettes, and $\sum_z(1+\abs z)^2\ee^{\kappa\abs z}\norm{\hat F_i(z)}\le K_i$ for $i=1,2$. Then the row and column sums of $\cV_U(F_1)\cV_U(F_2)-\cV_U(F_1F_2)$, with weight $\ee^{\kappa\abs{x-y}}$, are at most $C\eta K_1K_2$.
+\end{lemma}
+\begin{proof}
+The product contains transports along a path of displacement $z_1$ followed by one of displacement $z_2$. The direct transport goes along a path of displacement $z_1+z_2$. One passes from one to the other by exchanging neighbouring steps in different directions and cancelling opposite steps, with at most $(\abs{z_1}_1+\abs{z_2}_1)^2$ exchanges. By \eqref{eq:ch2-ad} each exchange changes the adjoint transport by at most $2\eta$. The signs $\epsilon$ depend on the displacement only. Sum over $z_1,z_2$.
+\end{proof}
+
+\begin{definition}\label{def:ch4-P}
+For $s<N$ let $\mathsf A_s(U)=\cV_U(2P_s-1)$ and $P_s(U)=\frac12\bigl(1+\mathsf A_s(\mathsf A_s^2)^{-1/2}\bigr)$. For $s=N$ let $P_N(U)=\Pi(U)=\frac12(1+\sign H(U))$.
+\end{definition}
+
+\begin{proposition}\label{prop:ch4-curved}
+There is $\eta_j>0$, independent of $s,N$ and the period, such that for $\norm{1-U_p}\le\eta_j$:
+\begin{enumerate}[label=(\roman*)]
+\item $P_s(U)$ is an orthogonal projection, gauge covariant, commutes with $\jmath$, and has a kernel bounded by $C_j\ee^{-\kappa_j\abs{x-y}}$. It is a smooth function of the links; its derivatives of fixed order obey bounds of the same form.
+\item $\rank P_s(U)=\rank\Pi(U)$ on the same lattice, and this number is congruent to $\rank P_+$ modulo $4$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) $\mathsf A_s$ is Hermitian, since $2P_s(p)-1$ is Hermitian for real $p$ and the reversed path of an order is a path of the reversed order. By Lemma~\ref{lem:ch4-lift} and $(2P_s-1)^2=1$, $\mathsf A_s^2=1+\mathsf r$ with weighted row sums of $\mathsf r$ at most $C_j\eta$. For $C_j\eta\le\frac12$ the binomial series of $(1+\mathsf r)^{-1/2}$ converges in this norm. A derivative with respect to a link acts on the transports; a path of length $l$ gives at most $l$ terms, and the exponential weight pays for this. The coefficients of $\Gamma$ and of $\ii\Gamma\gamma_\mu$ in $P_s$ are real and even, respectively real and odd, functions of $p$. The matrices $\Gamma$, $\gamma_\mu$ commute with $\jmath$, and $\jmath$ takes the complex conjugate of the coefficients and reflects $p$ in the free symbol. So the position coefficients commute with $\jmath$.
+
+(ii) We connect $P_s$ and $\Pi$ by a path of free involutions $\Gamma\mathsf N_\theta(p)$ with uniformly bounded second moments of the Fourier coefficients. Then Lemma~\ref{lem:ch4-lift} keeps the lifted matrices invertible along the path if $\eta$ is small, and the number of positive eigenvalues is constant.
+
+Write an involution as $\Gamma(e_0+\ii\gamma\cdot e)$ with a unit vector $(e_0,e)\in S^4$. For $P[v]$ it is the stereographic image of $v$: $e_0=\frac{1-v\cdot v}{1+v\cdot v}$, $e=\frac{2v}{1+v\cdot v}$. Fix a small ball around $p=0$. Outside, $v_s$ and $v_N$ are bounded. Multiply both by a common cutoff that is $1$ on half of the ball and decreases to $0$ at its boundary. This is a homotopy to involutions that are $\Gamma$ outside the ball. In the inner half ball both involutions are close to $-\Gamma$. On the annulus $v_s\cdot v_N>0$ by Proposition~\ref{prop:filter}(iii), so the two points on $S^4$ are never opposite, since opposite points correspond to $v'=-v/(v\cdot v)$. On all of the cube the segment between the two unit vectors therefore avoids the origin, uniformly. Normalizing the segment gives the second part of the path. It is smooth and periodic, and its derivatives are bounded by constants depending on $j$.
+
+It remains to compare $\cV_U(2\Pi-1)$ with $\sign H(U)$. Consider $F_\theta(p)=H(p)\bigl(1-\theta+\theta/\omega(p)\bigr)$. At $\theta=0$ the lift is exactly $H(U)$, because $H$ contains only shifts by one step. At $\theta=1$ it is the lift of the free sign. $F_\theta$ is invertible with bounded inverse, and by Lemma~\ref{lem:ch4-lift} $\cV_U(F_\theta)\cV_U(F_\theta^{-1})=1+O(\eta)$. So no eigenvalue crosses zero.
+
+The congruence is Theorem~\ref{thm:index}: $\rank P_+-\rank\Pi(U)=\nu\in4\Z$.
+\end{proof}
+\src{proved here from Theorem~\ref{thm:index}; see \note{occupied_bands_dec24} \S3, \note{schedule_bands_dec26} \S3.}
+
+\subsection{One step in a curved background}
+
+Let now $W$ be a fine and $U$ a coarse gauge field with
+\begin{equation}\label{eq:ch4-delta}
+\norm{1-W_p}\le\delta,\qquad\norm{1-U_p}\le\delta,\qquad\norm{U_b-W(\text{straight path of }b)}\le\delta .
+\end{equation}
+Use $P=P_{s+1}(W)$, $P'=P_s(U)$, the column $S_W$, and a graph $\mathsf G$ commuting with $\jmath$.
+
+\begin{proposition}\label{prop:ch4-transfer}
+Fix $D$ with $5\le D\le j$. There are $c_j>0$ and a rate $\kappa>0$ such that the following holds if $\delta\le c_jL^{-(200+3(D-2)+D)}$ and the norm of $\mathsf G$ at its own positive rate is small enough, depending on $L$ and this rate.
+\begin{enumerate}[label=(\roman*)]
+\item $A$ in \eqref{eq:ch3-A} is invertible, $\norm{A^{-1}}\le C_jL$, and $\varLambda>0$.
+\item $\log\varLambda$ is a sum of gauge-invariant local terms, one family for each coarse site, with exponentially decaying dependence on the links.
+\item The open ends satisfy \eqref{eq:ch4-endsposition} for $i=0$. Compared with the transported free ends, their weighted row and column sums, with $D-2$ moments of the distance, differ by at most $L^{-20-D}$.
+\item Any fixed number of link derivatives of these quantities is bounded in the same norms by constants that depend on $L$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}[Proof (main steps)]
+We work in coarse cells. A free cell matrix whose symbol is bounded by $K$ on a strip of width $c/L^2$ has, after covariantization, weighted row sums with $i$ moments of the path length at most $C_iKL^{12+3i}$: the $L^4$ sites in a cell cost $L^4$, the sum over coarse displacements costs $L^{8}$, and each moment costs $L^3$. The argument of Lemma~\ref{lem:ch4-lift} then bounds the defect of a product of two matrices by $CK_1K_2\,\delta\,L^{30}$ (exponents $12+6$ and $12$).
+
+\emph{Gram matrices.} Let $\mathsf Z=AA^\dagger$ on $F_+\oplus G_-$, and let $\mathsf Z'$ be $A^\dagger A$ on $\operatorname{ran}P\oplus\ker P'$, completed by the identity. By Lemma~\ref{lem:ch4-ends} the spectra of the free matrices lie in $[cL^{-2},C]$. The free resolvents on a contour around this interval at distance $cL^{-2}$ are bounded by $CL^2$ on a strip of width $c/L^2$. Their lifts have row sums at most $CL^{14}$. The actual matrices differ from the lifts of the free ones by $C\delta L^{54}$. So a lifted free resolvent is an approximate resolvent with error $C\delta L^{54+14}=C\delta L^{68}\le\frac12$. The geometric series gives
+\[
+\norm{(\mathsf Z-z)^{-1}}\le CL^{14},\qquad\norm{(\mathsf Z-z)^{-1}-\cV((\mathsf Z_0-z)^{-1})}\le C\delta L^{82}.
+\]
+The gap for both $\mathsf Z$ and $\mathsf Z'$ gives (i). The sign of $\varLambda$ follows from Proposition~\ref{prop:ch3-det}.
+
+\emph{Logarithm.} $\log\varLambda=\frac12\Tr\log\mathsf Z$ is a contour integral of the resolvent. The diagonal entries of $\log\mathsf Z$ are the local terms.
+
+\emph{Ends.} $\mathsf E_h$ and $\mathsf E_p$ are products of one inverse with at most six matrices that have bounded symbols. Each replacement by the free expression costs $\delta$ times a power of $L$; with $D-2$ moments the largest one is $C\delta L^{180+3(D-2)}$. By assumption this is at most $CL^{-20-D}$. The free ends are bounded by Lemma~\ref{lem:ch4-ends}. The graph enters with at most the second power, and its norm is chosen small compared with all these constants. Derivatives are estimated as in Proposition~\ref{prop:ch4-curved}.
+\end{proof}
+\src{written proof in \note{occupied_curvature_dec24} \S\S1--4, with the powers for general $D$ in \note{order_kernels_dec26} \S3 and for the schedule in \note{schedule_bands_dec26} \S4 (AI review). The proof above gives its main steps; the counting of the individual replacements is taken from there. The powers are not optimal.}
+
+The condition on $\delta$ is a power of $L$ and does not depend on the coupling. For small coupling it is satisfied by the repaired fields of Chapter~\ref{ch:onestep}, for which $\delta$ can be prescribed.
+
+\section{The gauge field: linear data and fluctuations}\label{sec:ch4-gauge}
+
+\subsection{The linear problem}
+
+Near $U=1$ write $V=\ee^a$, $U=\ee^{\mathsf b}$. Let $d_0,d_1$ be the lattice exterior derivatives on functions and on links, $d_0'$, $d_1'$ those of the coarse lattice. The quadratic part of the gauge action at level $s$ will be $\frac12\ip a{Ka}$ with $K=d_1^\dagger\mathsf H_{\rm g}d_1$, where $\mathsf H_{\rm g}$ is a translation invariant positive matrix on plaquette functions. The predictor of Definition~\ref{def:blockgauge} has at $V=1$ the derivative
+\begin{equation}\label{eq:ch4-Qr}
+Q_r=Q_1+d_0'\varphi .
+\end{equation}
+$Q_1$ is the average of straight lines with weights $\mathsf w$, and $\varphi$ is a local linear map due to the condition $h_{Ly}=1$. Gauge covariance gives $Q_rd_0u=d_0'(u|_{\rm roots})$.
+
+\begin{external}[\nov{Theorem 8.1 and \S7.3}]\label{in:ch4-linear}
+Consider a history of blockings with odd ratios $L_t\ge3$ and indices $J_t\ge4$ that change by at most one. Let $L_t\ge L_{\min}(J_t)$. Start with the Wilson action.
+\begin{enumerate}[label=(\roman*)]
+\item At every level there is a metric $\mathsf H_{\rm g}$ with $\mathsf H_{\rm g}(p=0)=1$, $c_j\le\mathsf H_{\rm g}\le C_j$ on real momenta, and exponential decay of $\mathsf H_{\rm g}$ and $\mathsf H_{\rm g}^{-1}$ at a rate depending on $j$ only. These metrics reproduce each other: the minimum of $\frac12\ip a{Ka}+\frac\alpha2\norm{\mathsf b-Q_ra}^2$ over $a$ is $\frac12\ip{\mathsf b}{K'\mathsf b}$.
+\item There is a stationary solution $a=\mathsf A_0\mathsf b$ whose kernel has weighted row sums of $i$ fine differences at most $C_jL^{-1-i}$ for $i\le j-2$. Its component at a nonprincipal alias vanishes at $p=0$ to order $j$, and at the principal alias it is $L^{-1}$ at $p=0$. Its curvature is a function of the coarse curvature, $d_1\mathsf A_0\mathsf b=\Psi_{\rm g}d_1'\mathsf b$, with row sums $C_jL^{-2}$ for $\Psi_{\rm g}$ and $C_jL^{-3}$ for its first fine differences.
+\end{enumerate}
+All constants are independent of the number of previous steps and of the period.
+\end{external}
+
+The estimate (ii) is the gauge analogue of \eqref{eq:ch4-endsposition}. A gauge potential has dimension one, so it gains $L^{-1}$, and each derivative gains another factor $L^{-1}$.
+
+In the tree gauge of Lemma~\ref{lem:ch3-tree} the fluctuation field vanishes on tree links. It then has a gap.
+
+\begin{lemma}\label{lem:ch4-slicegap}
+If $a=0$ on all tree links, then $\norm a^2\le C_{j,L}\bigl(\norm{d_1a}^2+\norm{Q_ra}^2\bigr)$, uniformly in the period.
+\end{lemma}
+\begin{proof}
+Let $e$ be a link that is not in a tree. Let $\pi_e$ be the path from the root of the cell of its first endpoint along the tree, across $e$, and along the tree to the root of the cell of the second endpoint. Since $a=0$ on trees, the sum $I_{\pi_e}(a)$ of $a$ along $\pi_e$ is $a_e$. In a box of side $C_jL$ around $e$ let $u(x)$ be the sum of $a$ along the coordinate path from the first root to $x$ in a fixed order. Moving one additional step through this path costs one plaquette per exchange, so $\abs{a-d_0u}\le C_{j,L}\max\abs{d_1a}$ in the box.
+
+If both endpoints of $e$ lie in the same cell, then $\pi_e$ is closed and $a_e=I_{\pi_e}(a-d_0u)$. If $e$ crosses from the cell of $y$ to that of $y+\hat\mu$, let $b=(y,y+\hat\mu)$. Then $I_{\pi_e}(d_0u)$ is the difference of $u$ at the two roots, which is $(Q_rd_0u)_b$. So
+\[
+a_e-(Q_ra)_b=\bigl(I_{\pi_e}-(Q_r)_b\bigr)(a-d_0u).
+\]
+In both cases $\abs{a_e}\le\abs{(Q_ra)_b}+C_{j,L}\max\abs{d_1a}$ over the box. Square and sum over $e$; every plaquette lies in at most $C_{j,L}$ boxes.
+\end{proof}
+\src{proved here; this is \nov{(8.37)}.}
+
+\subsection{The fluctuation operator}
+
+Let $U$ be a coarse gauge field. We fix some of the fine links (those near places where the field is rough, see Chapter~\ref{ch:onestep}) and write the others, the \emph{active} ones, as $V_e=\ee^{a_e}\bar V_e$. Here $\bar V$ is the coarse field copied to the links between cells and $1$ inside the cells. The fine action and the noise term in \eqref{eq:ch3-kernel} are, up to higher orders in $a$, $\beta$ times
+\[
+\tfrac12\norm{\mathsf La+\mathsf f}^2+\text{terms independent of }a .
+\]
+$\mathsf L$ consists of the covariant versions of $\mathsf H_{\rm g}^{1/2}d_1$ and $\sqrt\alpha\,Q_r$, with kernels cut off at a distance proportional to $b_s$ (in coarse units), $b_s=\lceil(\log x_s)^2\rceil$. Only those rows are used that contain an active link. Let $\mathsf P$ be the projection to active coordinates, and
+\begin{equation}\label{eq:ch4-fluct}
+\mathsf F=\mathsf P\mathsf L^\dagger\mathsf L\mathsf P+1-\mathsf P,\qquad\mathsf j=\mathsf P\mathsf L^\dagger\mathsf f .
+\end{equation}
+$\mathsf F$ is the \emph{fluctuation operator}. The covariance of the Gaussian reference measure is close to $\beta^{-1}\mathsf F^{-1}$. We need local approximations, because $U$, the fixed links and the selection enter everywhere.
+
+For a matrix $\mathsf K$ on links let $\norm{\mathsf K}_c$ be the larger of $\sup_e\sum_{e'}\ee^{c\,d(e,e')}\norm{\mathsf K_{ee'}}$ and the same with $e,e'$ exchanged, with $d$ the distance in coarse units.
+
+\begin{external}[\nov{Lemma 10.5}]\label{in:ch4-precision}
+Let $\beta$ be large, depending on $j$, $L$ and the constants that define small fields, and let $U$ satisfy the small-field condition $\norm{1-U_p}\le t$ near the active links. Then there are $c_0,K_0>0$, depending on $j,L$ but not on the period, the fixed links, the selection or the level, with
+\begin{equation}\label{eq:ch4-gap}
+K_0^{-1}\le\mathsf F\le K_0,\qquad\norm{\mathsf F}_{c_0}\le K_0 .
+\end{equation}
+Up to a fixed order, derivatives of $\mathsf F$ and $\mathsf j$ with respect to coarse links, in directions of size $t$, are at most $K_0t$ in the same norms.
+\end{external}
+The lower bound comes from Lemma~\ref{lem:ch4-slicegap}, applied in local coarse axial gauges, where the coefficients differ from the flat ones by $C_{j,L}t$.
+
+\begin{theorem}[Gap, decay, determinant]\label{thm:fluct}
+Assume \eqref{eq:ch4-gap}. There are $c,K>0$, depending on $c_0,K_0$ and on the number of components per coarse cell only, with the following properties.
+\begin{enumerate}[label=(\roman*)]
+\item For every set $O$ of links and $u\ge0$ the restriction $\mathsf F_O$ of $\mathsf F$ to $O$ satisfies
+\begin{equation}\label{eq:ch4-decay}
+\norm{\bigl((\mathsf F_O+u)^{-1}\bigr)_{ee'}}\le\frac{K}{1+u}\,\ee^{-c\,d(e,e')}.
+\end{equation}
+\item For $R\geq1$ let $O_e$ be the set of links at distance at most $R$ from $e$, and let $\mathsf W_u$ be the matrix whose $e$th column is the $e$th column of $(\mathsf F_{O_e}+u)^{-1}$, continued by zero. Put $\mathsf C=\frac12(\mathsf W_0+\mathsf W_0^\dagger)$. Then $\norm{\mathsf C-\mathsf F^{-1}}_c\le K\ee^{-cR}$, and for $R\ge R_0(c_0,K_0)$ the matrix $\mathsf C$ is positive, with $(2K_0)^{-1}\le\mathsf C\le2K_0$. $\mathsf C_{ee'}$ vanishes for $d(e,e')>R$ and depends only on the entries of $\mathsf F$ within distance $R$ of $e$ or $e'$.
+\item With $\mathsf e_u=(\mathsf F+u)\mathsf W_u-1$, $\mathsf e=\mathsf F\mathsf C-1$ one has $\norm{\mathsf e_u}_c\le\frac{K}{1+u}\ee^{-cR}$, $\norm{\mathsf e}_c\le K\ee^{-cR}$, and for $R\ge R_0$ the convergent expansions
+\begin{align}
+\log\det\mathsf F&=\sum_e\tr\bigl(\log\mathsf F_{O_e}\bigr)_{ee}-\sum_e\sum_{n\ge1}(-1)^n\int_0^\infty\tr\bigl(\mathsf W_u\mathsf e_u^n\bigr)_{ee}\,\dd u,\label{eq:ch4-logdet}\\
+\log\det\mathsf C&=-\log\det\mathsf F-\sum_e\sum_{n\ge1}\frac{(-1)^n}n\tr(\mathsf e^n)_{ee},\qquad \mathsf C^{-1}-\mathsf F=\sum_{n\ge1}(-\mathsf e)^n\mathsf F.\label{eq:ch4-detC}
+\end{align}
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) $\mathsf F_O$ has the bounds \eqref{eq:ch4-gap} too, since $\ip a{\mathsf F_Oa}=\ip a{\mathsf Fa}$ for $a$ supported in $O$. Fix $e'$, let $\phi(e)=d(e,e')$ and $0<\mu\le c_0/2$. Then
+\[
+\norm{\ee^{\mu\phi}\mathsf F_O\ee^{-\mu\phi}-\mathsf F_O}\le\sup_e\sum_{e''}\mu d\,\ee^{\mu d}\norm{\mathsf F_{ee''}}\le\frac{2\mu}{c_0}K_0,\qquad d=d(e,e''),
+\]
+because $\abs{\phi(e)-\phi(e'')}\le d$ and $x\ee^{-(c_0-\mu)x}\le\frac{1}{c_0-\mu}\le\frac2{c_0}$ (and the same for columns). Choose $\mu$ so small that the right side is at most $\frac12K_0^{-1}$. Then $\ee^{\mu\phi}(\mathsf F_O+u)\ee^{-\mu\phi}$ is $\mathsf F_O+u$ plus an error of norm at most half its lower bound. So its inverse has norm at most $2/(K_0^{-1}+u)$. The entry $(e,e')$ of this inverse is $\ee^{\mu d(e,e')}$ times that of $(\mathsf F_O+u)^{-1}$.
+
+(iii), bounds. The $e$th column of $\mathsf e_u$ vanishes in $O_e$. For $e'\notin O_e$ it is $\sum_{f\in O_e}\mathsf F_{e'f}\bigl((\mathsf F_{O_e}+u)^{-1}\bigr)_{fe}$. Here $d(e',f)+d(f,e)\ge R$. A fixed fraction of the decay in \eqref{eq:ch4-gap} and \eqref{eq:ch4-decay} gives $\ee^{-cR}$. The rest gives convergence of the sums, as the number of links within distance $\rho$ is at most $K(1+\rho)^4$.
+
+(ii) From the definition $\mathsf W_0-\mathsf F^{-1}=\mathsf F^{-1}\mathsf e_0$, so $\mathsf C-\mathsf F^{-1}=\frac12(\mathsf F^{-1}\mathsf e_0+\mathsf e_0^\dagger\mathsf F^{-1})$ has norm at most $K\ee^{-cR}$. For large $R$ this is less than $\frac12K_0^{-1}$, and $K_0^{-1}\le\mathsf F^{-1}\le K_0$. The bound for $\mathsf e=\mathsf F(\mathsf C-\mathsf F^{-1})$ follows.
+
+(iii), expansions. Let $R$ be so large that $\norm{\mathsf e_u},\norm{\mathsf e}\le\frac12$. From $(\mathsf F+u)\mathsf W_u=1+\mathsf e_u$ we get $(\mathsf F+u)^{-1}=\mathsf W_u\sum_{n\ge0}(-\mathsf e_u)^n$. Insert this into
+\[
+\log\mathsf F=\int_0^\infty\Bigl[\frac1{1+u}-(\mathsf F+u)^{-1}\Bigr]\dd u .
+\]
+In the term $n=0$ the diagonal entry at $e$ is that of $(\mathsf F_{O_e}+u)^{-1}$, so its integral is $(\log\mathsf F_{O_e})_{ee}$. The terms with $n\ge1$ are bounded by $K(1+u)^{-2}\ee^{-cRn}$ per link and can be integrated. For \eqref{eq:ch4-detC} use $\mathsf F\mathsf C=1+\mathsf e$. The determinants are positive, and $\det(1+z\mathsf e)$ does not vanish for $0\le z\le1$, so the logarithm of $\det(1+\mathsf e)$ is the one given by the series. Finally $\mathsf C^{-1}=(1+\mathsf e)^{-1}\mathsf F$.
+\end{proof}
+\src{proved here from Input~\ref{in:ch4-precision}; the statements are those of \nov{Lemma 10.6, Proposition 10.7}, where also the derivatives with respect to $U$ and the shifted mean $-\mathsf W_0^\dagger\mathsf j$ are estimated.}
+
+We use the theorem with $R$ a small multiple of $b_s$. The error $\ee^{-cb_s}\le\exp(-c(\log x_s)^2)$ is then smaller than every power of the coupling. All terms in \eqref{eq:ch4-logdet} except the first are of this size, and each depends on finitely many links. The normalization of the Gaussian integral is therefore a sum of local terms, which is what Chapter~\ref{ch:onestep} needs.
+
+\section{Stationary rows and scalars}\label{sec:ch4-stationary}
+
+\subsection{The problem}
+
+By Lemma~\ref{lem:ch4-ends} the free reference states reproduce each other. In a curved background this is no longer true. After one step the filled state is displaced from $P_s(U)$ by a graph $\mathsf G'$, and the scalar $\log\varLambda$ depends on $U$. Both are at least of first, respectively second order in the curvature. If we simply let these terms accumulate, we would have to control their iteration over all scales by hand. Instead we determine once and for all the graph and scalar that reproduce themselves to second order. The part of the scalar that has the form of the gauge action cannot be kept fixed. It is the contribution of the gluino to the running coupling.
+
+\paragraph{Definitions.} A \emph{row of degree $k$} is a gauge covariant matrix $\mathsf G(x,y)$ which is a sum of terms with $k$ factors of curvature (the Lie algebra part of plaquettes or of closed paths around the torus), transported to $x$, and one transport from $y$ to $x$. The length $\ell$ of a term is the sum of the distances from $x$ of all these objects. Its norm at rate $c$ is
+\begin{equation}\label{eq:ch4-rownorm}
+\norm{\mathsf G}_c=\sup_x\sum_{\text{terms}}(1+\ell)\,\ee^{c\ell}\,\abs{\text{coefficient}},
+\end{equation}
+or the same with $y$ fixed, whichever is larger. A scalar of degree two is a sum over $x$ of invariant products of two curvatures, with the analogous norm.
+
+At level $s$ let $\mathsf G_s$ be a sum of rows of degree one and two and $\mathsf I_s$ a scalar of degree two, with $\mathsf G_N=\mathsf I_N=0$. For a step put $P=P_{s+1}$, $B=1+(1-P)\mathsf G_{s+1}P$. Evaluate at the stationary fine field $V(\mathsf b)$ for given $U=\ee^{\mathsf b}$, that is at the critical point of the fine action plus noise term in the tree gauge; its linear part is $\mathsf A_0\mathsf b$ up to a gauge transformation. Proposition~\ref{prop:ch3-det} gives $\varLambda(\mathsf b)$ and $\mathsf G'(\mathsf b)$. Let $[\,\cdot\,]_{\le2}$ be the Taylor polynomial of degree two in $\mathsf b$, and let $\mathsf S_s$ be the quadratic part of the gauge action at level $s$, normalized to coefficient one. We require
+\begin{equation}\label{eq:ch4-match}
+\begin{aligned}
+\bigl[\mathsf G'(\mathsf b)-(1-P_s)\mathsf G_sP_s\bigr]_{\le2}&=0,\\
+\bigl[\mathsf I_{s+1}(V(\mathsf b))-\log\varLambda(\mathsf b)+\log\varLambda(0)-\mathsf I_s\bigr]_{\le2}&=u_{f,s}\,\mathsf S_s .
+\end{aligned}
+\end{equation}
+The number $u_{f,s}$ is fixed by the condition that $\mathsf I_s$ has no part proportional to the action, see \eqref{eq:ch4-moment}. The coefficients are determined with \emph{periodic} spin, where the full signed permutation symmetry is manifest and no logarithm of a massless partition function is needed. On the antiperiodic torus the same rows are used, with the signs of their paths.
+
+For the gauge field there is an analogous one-loop scalar.
+
+\begin{external}[\nov{Theorem 9.1}]\label{in:ch4-loop}
+Let $u_{g,s}$ be the coefficient of the action in the quadratic part of $\frac12\log\det$ of the fluctuation operator minus the logarithm of the Haar Jacobian, evaluated at the stationary field, together with the remainder from the previous step. For $L\ge L(j)$ the loop recursion has solutions with remainders $\mathsf r_s$ that satisfy $\norm{\mathsf r_s}\le C_jL^4+C_jL^{-2}\norm{\mathsf r_{s+1}}$ and have no part proportional to the action. In the normalization $\ip XY=-\frac12\Tr XY$, with adjoint Casimir $C_{\rm ad}=8$ (four times the usual $C_A=2$),
+\begin{equation}\label{eq:ch4-ug}
+\Bigl|u_{g,s}+\frac{11C_{\rm ad}}{24\pi^2}\log L\Bigr|\le C_j,\qquad\frac{11C_{\rm ad}}{24\pi^2}=\frac{11}{3\pi^2}.
+\end{equation}
+\end{external}
+
+The bound \eqref{eq:ch4-ug} is not enough for many steps: the errors $C_j$ would add up to a multiple of the number of steps, which is comparable to the logarithm itself. The second part of the next theorem removes this difficulty.
+
+\begin{theorem}[Stationary data]\label{thm:stationary}
+One can choose the block lengths $L(j)$, the lengths of the intervals of constant index, and then $x$ large, such that for all $N$ and all tori with $n_s\ge B_jb_s$, where $B_j$ is finite:
+\begin{enumerate}[label=(\roman*)]
+\item Rows $\mathsf G_s$ and scalars $\mathsf I_s$ exist such that \eqref{eq:ch4-match} holds for periodic spin. At positive rates $c_j'$ their norms are at most $C_j'$, where $c_j'$ and $C'_j$ depend on $j$ and the neighbouring block lengths, but not on $s,N$ or the period. For antiperiodic spin \eqref{eq:ch4-match} holds up to $C_j'\ee^{-c_j'n_s}$, per site for the scalar.
+\item Define $c_0=x$ and $c_{s+1}=c_s-u_{g,s}-u_{f,s}$. For $i\le t\le N$, and tori with $n_i\ge b_i^2$,
+\begin{equation}\label{eq:ch4-interval}
+\Bigl|c_t-c_i-\frac3{\pi^2}\log M_{i,t}\Bigr|\le C\bigl(1+(\log x_t)^{1/100}\bigr).
+\end{equation}
+In particular $\frac34x_s\le c_s\le\frac32x_s$ for all $s$.
+\item On two tori with the same schedule and the same bare spacing, the increments $u_{f,s}$ differ by at most $\exp(-n_s^{3/4})$, $n_s$ being the smaller side. The same holds for the coefficients of $\mathsf G_s,\mathsf I_s$ in slightly weaker norms, compared on a common covering.
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Proof (main steps)]
+\emph{Step 1. The inherited part contracts.} Suppose a row $[\mathsf G_{s+1}]_k$ of degree $k$ is added at the fine level. By \eqref{eq:ch3-variation} it adds to the coarse graph, in degree $k$, exactly
+\begin{equation}\label{eq:ch4-inherited}
+\mathsf E_p^\dagger\,[\mathsf G_{s+1}]_k(\mathsf A_0\mathsf b)\,\mathsf E_h
+\end{equation}
+with the free ends. We sum absolute values with one coarse endpoint fixed. The first end costs $C_jL^{5/2}$ and the second $C_jL^{-3/2}$, by \eqref{eq:ch4-endsposition}. Each curvature is replaced by $\Psi_{\rm g}$ of the coarse curvature and costs $C_jL^{-2}$ (Input~\ref{in:ch4-linear}). Therefore the norm is multiplied by at most
+\begin{equation}\label{eq:ch4-factor}
+C_j\,L^{\frac52-\frac32-2k}=C_jL^{1-2k},\qquad k=1,2 .
+\end{equation}
+Lengths shrink by the factor $L$ up to displacements in one coarse cell: a term of length $\ell$ has new length at most $3\ell/L$ plus a constant, plus displacements that are controlled by the decay of $\mathsf E$ and $\Psi_{\rm g}$. So the bound holds from the input rate $c$ to an output rate $c'$ if $6c'\le Lc$. In particular the rate need not decrease.
+
+\emph{Step 2. The scalar.} Let $\mathsf I_{s+1}$ be inherited. Without a condition the factor would be $L^4\cdot L^{-2}\cdot L^{-2}=1$: this is the marginal direction. For a scalar of degree two define its moment, the sum over all placements of its coefficients for each pair of plaquette orientations. After averaging over signed permutations the moment is a number $\mathfrak m$ times the identity, because reflections exclude different planes and permutations exchange equal ones. The quadratic action $\mathsf S_s$ has moment $\frac12$, since $\mathsf H_{\rm g}(0)=1$. Subtracting $2\mathfrak m$ times it, we can impose moment zero, and
+\begin{equation}\label{eq:ch4-moment}
+u_{f,s}=2\mathfrak m .
+\end{equation}
+For an array with moment zero we may replace the product of the two curvature responses by its difference from the product at a common point. For terms of length $\ell\le\sqrt L$ this difference costs $C_j\ell L^{-5}$ by the derivative bound on $\Psi_{\rm g}$. With $L^4$ fine sites per cell, this gives $C_j\ell/L$. For $\ell\ge\sqrt L$ the products cost $C_jL^{-4}(1+\ell/L)$ each, and we gain from the factor $1+\ell$ in \eqref{eq:ch4-rownorm}. Hence the inherited scalar is multiplied by at most $C_jL^{-1/2}$.
+
+\emph{Step 3. The generated part.} The remaining contributions to $\mathsf G_s$ and $\mathsf I_s$ in degree $k$ contain only data of lower order. They are finite products of the free kernels, the inverse of $A$, and the first two derivatives of $V(\mathsf b)$. The second of these is the inverse fluctuation operator applied to the cubic part of the action. All these have exponential decay by Lemma~\ref{lem:ch4-ends}, Proposition~\ref{prop:ch4-transfer} and Theorem~\ref{thm:fluct}, with constants $C_{j,L}$. The Taylor coefficients vanish on gradients in each argument: this follows from gauge covariance and the vanishing of the lower orders. In the axial gauge at $x$ a link variable at distance $r$ is a sum of at most $C(1+r)^2$ curvatures. So the coefficients can be written as rows in the curvature with finite norm. The matching with rows based at $x$ keeps the ranges of $1-P_s$ and $P_s$, which at $\mathsf b=0$ are already present in \eqref{eq:ch4-inherited}. The symmetries (translations, all signed permutations, $\jmath$, colour) are averaged; the transfer is covariant, so \eqref{eq:ch4-match} is preserved.
+
+\emph{Step 4. Order of the choices.} Consider first a constant index $j$. The constants $C_j$ in Steps 1 and 2 are known before $L$. Choose $L=L(j)$ so that the three factors $C_jL^{-1}$, $C_jL^{-3}$, $C_jL^{-1/2}$ are at most $\frac14$, also after the subtraction of the moment, and $L\ge24$. Then treat, in this order, degree one, degree two, and the scalar. For each choose a rate below the one at which the generated part is finite, and a radius at least four times the generated bound. The recursion maps this ball into itself: $\frac14\varrho+\frac14\varrho\le\varrho$.
+
+At a transition from $j+1$ to $j$ the incoming radii are finite but may be large compared with the radii for $j$, and the incoming rates may be small. After one step the output has some finite radii $\varrho_{\rm in}$ and rates. In each further step with index $j$ double the rate until it reaches the rate for $j$; this is allowed since $6\cdot2\le L$. The radius after $r$ steps is at most
+\begin{equation}\label{eq:ch4-recovery}
+4^{-r}\varrho_{\rm in}+\tfrac13\varrho_j .
+\end{equation}
+So after a finite number $r(j)$ of steps the original bounds for $j$ hold. We carry this out first for degree one, then for degree two, then for the scalar. We require that every interval of constant index has at least $r(j)+2$ levels. This is a condition on the schedule, not on $L$. No $L(j)$ ever has to be chosen after $L(j+1)$. A cutoff $N$ inside an interval starts with zero data, which satisfy the bounds. This proves the first statement of (i).
+
+\emph{Step 5. Boundary conditions.} For given coefficients, periodic and antiperiodic spin differ by the sign $(-1)^{\text{winding}}$ of each closed path, or of an open path relative to the shortest one. A difference occurs only for terms of length at least $\frac12n_s$. The exponential norms give the error $C_j'\ee^{-c_j'n_s}$.
+
+\emph{Step 6. The slope.} Here one must not add \eqref{eq:ch4-ug} over many steps. For the gluino let $\mathsf J_s$ be the second derivative of $\mathsf I_s-\log\abs{\ip{\Omega_+}{\bigwedge(1+\mathsf G_s)\Psi_{P_s}}}$ in the direction of a transverse plane wave with the smallest momentum $2\pi/n_s$, divided by $n_s^4(2\pi/n_s)^2$. This quantity belongs to one level. The matching \eqref{eq:ch4-match} relates it to the next level, and
+\begin{equation}\label{eq:ch4-telescope}
+\Bigl|\mathsf J_s-\frac2{3\pi^2}\log n_s\Bigr|\le C'_j,\quad\bigl|\mathsf J_s+u_{f,s}-\mathsf J_{s+1}\bigr|\le C_j'\frac{1+\log n_s}{n_s}.
+\end{equation}
+In the first bound the logarithm comes from momenta between $1/n_s$ and $1$, where the gluino is the free massless particle of \eqref{eq:ch4-zero}. Its coefficient is $\frac{2\pi^2}{(2\pi)^4}$ (measure on shells) times $\Tr(\operatorname{ad})^2=8$ times an angular mean:
+\begin{equation}\label{eq:ch4-matterlog}
+\frac{2\pi^2}{(2\pi)^4}\cdot8\cdot\Bigl(\frac{16}{24}-\frac{16}8+\frac84\Bigr)=\frac1{8\pi^2}\cdot8\cdot\frac23=\frac2{3\pi^2}.
+\end{equation}
+In the second bound the amplitude of the principal alias is $L^{-1}(1+O(1/n_s))$, and the others vanish to order $j$.
+
+For the gauge field let $\mathsf P_s(\theta)$ be the corresponding response at one loop, with internal momenta restricted to $\abs{p_3}>\theta$ in one direction. Then
+\begin{equation}\label{eq:ch4-gaugelog}
+\mathsf P_s(\theta)=-\frac{11}{3\pi^2}\log\frac1\theta+O(C_j'),\qquad u_{g,s}=\lim_{\theta\to0}\bigl[\mathsf P_{s+1}(\theta)-\mathsf P_s(L\theta)\bigr].
+\end{equation}
+The coefficient is $\frac{2\pi^2}{(2\pi)^4}\cdot4C_{\rm ad}\bigl(\frac14-\frac4{24}-1\bigr)=-\frac{11}{3\pi^2}$. Now sum over $i\le s<t$. The gauge responses cancel except at the two ends, if the cutoff at level $s$ is $M_{s,t}\theta$. The gluino terms cancel except $\mathsf J_t-\mathsf J_i$. So
+\[
+\sum_{s=i}^{t-1}(u_{g,s}+u_{f,s})=\Bigl(-\frac{11}{3\pi^2}+\frac2{3\pi^2}\Bigr)\log M_{i,t}+O(C'_{J_i}+C'_{J_t})+O\Bigl(\sum_sC'_{J_{s+1}}\frac{1+\log n_s}{n_s}\Bigr).
+\]
+The coefficient is $-3/\pi^2$. We choose the levels at which the index increases so late that $C_j',1/c_j'\le(\log x_s)^{1/100}$ on the interval of index $j$. The condition $n_i\ge b_i^2$ propagates to $n_s\ge b_s^2$ for $s\ge i$, since the thresholds grow slowly. As $n_{s+1}\ge3n_s$, the last sum is at most $\sum_sn_s^{-1/2}\le C$. This is \eqref{eq:ch4-interval}. For the bounds on $c_s$ note $\frac3{\pi^2}\log M_{0,s}=\frac9{11}(x_s-x)$. So $c_s\ge\frac9{11}x_s-\frac3{44}x_s=\frac34x_s$ if the error is at most $\frac3{44}x_s$, which holds for large $x$; the upper bound is clear.
+
+\emph{Step 7. Two tori.} Terms shorter than a fixed fraction of $n_s$ are the same on both. The sum $\mathsf d_s$ of the differences of all coefficients therefore satisfies $\mathsf d_s\le C_j'(\ee^{-c_j'n_s}+\mathsf d_{s+1})$ and $\mathsf d_N=0$. If $\mathsf d_{s+1}\le\exp(-n_{s+1}^{3/4})$, then, because $n_{s+1}\ge3n_s$ and $C_j',1/c'_j\le(\log x_s)^{1/100}\le n_s^{1/200}$, both terms are at most $\frac12\exp(-n_s^{3/4})$.
+\end{proof}
+\src{there is a written proof for the schedule in \note{schedule_stationary_dec26}, and one for constant index in \note{occupied_stationary_dec24} (AI review). The proof above gives its main steps. Taken from the notes without proof: the first bound in \eqref{eq:ch4-telescope} (\note{occupied_screening_dec24} \S\S1--5), the second (\note{order_kernels_dec26} \S5), \eqref{eq:ch4-gaugelog} (\note{occupied_running_dec24} \S1, which uses \nov{(9.44) and \S122.2}), and the finiteness of the generated rows in Step 3 for periodic winding terms.}
+
+\begin{remark}[What is not claimed]\label{rem:ch4-limits}
+The rates $c_j'$ and bounds $C_j'$ of the stationary rows are not uniform in $j$. The schedule absorbs them in powers of $\log x_s$. The rows are defined by Taylor expansion at $U=1$; Theorem~\ref{thm:stationary} says nothing about the difference between the true integral and its stationary part. This difference is the regular part $E_s$ of the density, which is estimated in Chapter~\ref{ch:onestep}. In particular $c_s$ is only the centre of an interval in which the true coupling $\beta_s$ is found later (Theorem~\ref{thm:trajectory}).
+\end{remark}
+
+\begin{remark}
+The slope $\frac3{\pi^2}$ is the one-loop coefficient of the supersymmetric theory: with $\beta=4/g^2$ and gauge group $\SU(2)$, $\frac{11}{3\pi^2}$ is the pure gauge value, and one Majorana fermion in the adjoint representation removes $\frac2{11}$ of it. The reference scale $x_s$ uses the pure gauge slope. This is only a convention for the thresholds.
+\end{remark}

@@ -1,0 +1,319 @@
+\chapter{The lattice theory}\label{ch:lattice}
+
+This chapter defines the finite integrals from which everything else is obtained, and proves the exact facts that hold for them at every cutoff. All proofs are complete, except where a statement is explicitly attributed to another source.
+
+\section{Gauge field and weight}\label{sec:ch2-gauge}
+
+Let $\Lambda=(\Z/n)^4$ with $n$ even, and let $a>0$ be the lattice spacing. The physical side of the torus is $d=na$. A gauge field assigns to every site $x$ and direction $\mu=1,\dots,4$ a matrix $U_\mu(x)\in\SU(2)$; it belongs to the link from $x$ to $x+\hat\mu$. The reversed link carries $U_\mu(x)^{-1}$. For $\mu<\nu$ the plaquette at $x$ is
+\[
+U_p=U_\mu(x)\,U_\nu(x+\hat\mu)\,U_\mu(x+\hat\nu)^{-1}\,U_\nu(x)^{-1}.
+\]
+A gauge transformation is a function $g:\Lambda\to\SU(2)$; it acts by $U_\mu(x)\mapsto g(x)U_\mu(x)g(x+\hat\mu)^{-1}$ and conjugates each $U_p$ by $g(x)$.
+
+\paragraph{The weight.} The chiral operator of the next section needs plaquettes close to $1$. We therefore multiply the Wilson weight by a smooth function that vanishes at distance $1/120$ from the identity. The function must be of positive type, because this is what gives reflection positivity. Put, for $U\in\SU(2)$,
+\begin{equation}\label{eq:ch2-f}
+f(U)=\exp\Bigl[-\bigl(1-240^2(2-\Tr U)\bigr)^{-1}\Bigr]\ \text{ if }\ 240^2(2-\Tr U)<1,\qquad f(U)=0\ \text{ otherwise,}
+\end{equation}
+\begin{equation}\label{eq:ch2-w}
+w(U)=\int_{\SU(2)}f(V)f(U^{-1}V)\,\dd V,\qquad W_\beta(U)=\ee^{\frac\beta2\Tr U}\,w(U),\qquad \beta=\frac4{g^2}.
+\end{equation}
+Here $\dd V$ is Haar measure with total mass one. The gauge weight is $\prod_pW_\beta(U_p)\,\dd U$, a product over unoriented plaquettes and over links.
+
+\begin{lemma}\label{lem:ch2-weight}
+$W_\beta$ is smooth, nonnegative, a class function, and invariant under $U\mapsto U^{-1}$. It is positive at $1$, and it vanishes unless $\norm{1-U}<\frac1{120}$. For all $U_1,\dots,U_k\in\SU(2)$ and $c_1,\dots,c_k\in\C$
+\begin{equation}\label{eq:ch2-positive}
+\sum_{i,j}\bar c_ic_j\,W_\beta(U_i^{-1}U_j)\ge0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The eigenvalues of $U$ are $\ee^{\pm\ii\theta}$, so $\norm{1-U}^2=2-2\cos\theta=2-\Tr U$. Hence $f$ is a smooth class function, it is invariant under inversion, and it is supported in $\norm{1-U}\le1/240$. Smoothness at the edge of the support is that of $\ee^{-1/t}$ at $t=0$. These properties pass to $w$ by invariance of Haar measure, and $w(1)=\int f^2>0$. If the integrand of $w(U)$ is not zero, then
+$\norm{1-U}=\norm{V-U^{-1}V}\le\norm{V-1}+\norm{1-U^{-1}V}<\frac1{120}$.
+
+For \eqref{eq:ch2-positive} it suffices to treat the factors separately, because products of positive semidefinite matrices, taken entry by entry, are positive semidefinite. Substituting $V\mapsto U_i^{-1}V$ in the integral,
+\[
+w(U_i^{-1}U_j)=\int f(V)f(U_j^{-1}U_iV)\,\dd V=\int f(U_i^{-1}V)f(U_j^{-1}V)\,\dd V ,
+\]
+so $\sum\bar c_ic_jw(U_i^{-1}U_j)=\int\abs{\sum_jc_jf(U_j^{-1}V)}^2\dd V\ge0$. Next, $\Tr(U_i^{-1}U_j)=\sum_{a,b}\overline{(U_i)_{ab}}(U_j)_{ab}$ is a Gram matrix. All its entrywise powers are positive semidefinite, and so is the convergent series $\ee^{\frac\beta2\Tr(\cdot)}=\sum_k\frac{(\beta/2)^k}{k!}\Tr(\cdot)^k$ with nonnegative coefficients.
+\end{proof}
+\src{proved here; the weight is that of \note{gauge_weight}.}
+
+\begin{corollary}[Gauge transfer operator]\label{cor:ch2-transfer}
+On $L^2$ of the spatial links of one time slice let $M$ be multiplication by the square root of the product of $W_\beta$ over spatial plaquettes, $K$ the operator with kernel $\prod_eW_\beta(U'_eU_e^{-1})$, and $P$ the projection to gauge-invariant functions. Then $T=PMKMP$ is a nonnegative trace class operator, and $\Tr T^{n}$ is the integral of $\prod_pW_\beta(U_p)$ over all links of a lattice with $n$ time slices.
+\end{corollary}
+\begin{proof}
+$K\ge0$ by \eqref{eq:ch2-positive}, applied to each link. It is trace class because its kernel is smooth on a compact group. $M$ and $K$ commute with $P$, since $W_\beta$ is a class function. So $\ip\Psi{T\Psi}=\ip{MP\Psi}{KMP\Psi}\ge0$. In $\Tr T^{n}$ each $P$ is an integral over a gauge transformation $h$ of a slice. The kernel then contains $W_\beta(h_xU'_eh_y^{-1}U_e^{-1})$, the weight of a temporal plaquette with temporal links $h_x,h_y$. Each spatial plaquette receives two square roots.
+\end{proof}
+
+So the pure gauge theory is reflection positive. The gluino couples different times, because the operator $D$ below is not strictly local. The product of the gauge weight with the gluino integral is \emph{not} reflection positive at finite spacing, and Chapter~\ref{ch:limits} deals with this.
+
+\paragraph{The cutoff $w$.} In lattice perturbation theory the factor $w$ changes the bare coupling by a finite amount and adds terms of dimension above four. We do not use this, and we make no statement about the plain Wilson weight.
+
+\section{The gluino operator}\label{sec:ch2-operator}
+
+\paragraph{Adjoint links.} For $U\in\SU(2)$ let $\Ad U$ be the real orthogonal $3\times3$ matrix with $U\sigma_bU^{-1}=\sum_a(\Ad U)_{ab}\sigma_a$. For traceless $X$ one has $UXU^{-1}-X=(U-1)XU^{-1}+X(U^{-1}-1)$. Therefore
+\begin{equation}\label{eq:ch2-ad}
+\norm{\Ad U-1}\le2\norm{U-1},
+\end{equation}
+and on the support of the weight every adjoint plaquette satisfies $\norm{\Ad U_p-1}\le\frac1{60}$.
+
+If $U$ has eigenvalues $\ee^{\pm\ii\theta}$, then $\Ad U$ has eigenvalues $1,\ee^{\pm2\ii\theta}$. For $X$ in the Lie algebra it follows that
+\begin{equation}\label{eq:ch2-index4}
+\Tr(\Ad X)^2=4\Tr X^2,\qquad \Tr(\Ad X)^3=0 .
+\end{equation}
+The factor $4$ determines the share of the gluino in the running of the coupling (Chapter~\ref{ch:coupling}), and it reappears in Theorem~\ref{thm:index}.
+
+\paragraph{Shifts.} Functions $\psi$ on $\Lambda$ take values in $\C^4\otimes\C^3$ (spin and colour). The covariant shift is
+\[
+(T_\mu\psi)(x)=\epsilon_\mu(x)\,\Ad U_\mu(x)\,\psi(x+\hat\mu),
+\]
+where $\epsilon_\mu(x)=-1$ if the link crosses the hyperplane $x_\mu=n-1$, and $+1$ otherwise. So the gluino is antiperiodic in all four directions. $T_\mu$ is unitary and real. Let $\gamma_1,\dots,\gamma_4$ be Hermitian $4\times4$ matrices with $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$, and let $\gamma_5$ be their product, with a sign chosen once; $\gamma_5^2=1$, $\gamma_5^\dagger=\gamma_5$, and $\gamma_5$ anticommutes with the $\gamma_\mu$.
+
+\begin{definition}\label{def:ch2-overlap}
+With $u_\mu=1-\frac12(T_\mu+T_\mu^\dagger)$ and $s_\mu=\frac12(T_\mu-T_\mu^\dagger)$ the Wilson operator of mass $-1$ and its Hermitian form are
+\begin{equation}\label{eq:ch2-wilson}
+D_W=-1+\sum_\mu(u_\mu+\gamma_\mu s_\mu),\qquad H=\gamma_5D_W .
+\end{equation}
+The overlap operator \cite{neuberger} and its version with mass $m$ are
+\begin{equation}\label{eq:ch2-overlap}
+D=\tfrac12(1+V),\qquad V=\gamma_5\sign H,\qquad D_m=m+(1-m)D .
+\end{equation}
+\end{definition}
+$H$ is Hermitian because $u_\mu$ is Hermitian and commutes with $\gamma_5$, while $\gamma_5\gamma_\mu s_\mu$ is a product of two commuting anti-Hermitian matrices.
+
+\begin{proposition}[Gap]\label{prop:gap}
+If every adjoint plaquette satisfies $\norm{\Ad U_p-1}\le\varepsilon$, then $H^2\ge1-30\varepsilon$ and $\norm H\le13$. On the support of the weight $H^2\ge\frac12$.
+\end{proposition}
+\begin{proof}
+We have $0\le u_\mu\le2$, $\norm{s_\mu}\le1$ and $-s_\mu^2=2u_\mu-u_\mu^2$. Multiply out $H^2=D_W^\dagger D_W$ with $A=-1+\sum u_\mu$ and $G=\sum\gamma_\mu s_\mu=-G^\dagger$, that is, $H^2=A^2+[A,G]-G^2$. Since
+\[
+A^2=1-2\sum_\mu u_\mu+\sum_{\mu,\nu}u_\mu u_\nu,\qquad -G^2=-\sum_\mu s_\mu^2-\sum_{\mu<\nu}\gamma_\mu\gamma_\nu[s_\mu,s_\nu],
+\]
+the terms $2u_\mu$ and $u_\mu^2$ cancel, and
+\begin{equation}\label{eq:ch2-H2}
+H^2=1+\sum_{\mu\ne\nu}u_\mu u_\nu+\sum_{\mu\ne\nu}\gamma_\mu[u_\nu,s_\mu]-\sum_{\mu<\nu}\gamma_\mu\gamma_\nu[s_\mu,s_\nu].
+\end{equation}
+(This expansion is that of \cite{hjl}.) Two shifts in different directions commute up to a plaquette; the signs $\epsilon_\mu$ cancel around a plaquette. So $\norm{[T_\mu,T_\nu]}\le\varepsilon$ and $\norm{[T_\mu,T_\nu^\dagger]}\le\varepsilon$. Each commutator in \eqref{eq:ch2-H2} is a sum of four of these with coefficients $\pm\frac14$, so its norm is at most $\varepsilon$. There are twelve commutators $[u_\nu,s_\mu]$ and six $[s_\mu,s_\nu]$.
+
+The products $u_\mu u_\nu$ would be nonnegative if the factors commuted. In general write $u_\mu=X_\mu^\dagger X_\mu$ with $X_\mu=(1-T_\mu)/\sqrt2$, which holds because $T_\mu$ is unitary. Then
+\[
+u_\mu u_\nu=X_\mu^\dagger u_\nu X_\mu+X_\mu^\dagger[X_\mu,u_\nu],\qquad \norm{X_\mu^\dagger[X_\mu,u_\nu]}\le\sqrt2\cdot\frac{\varepsilon}{\sqrt2}=\varepsilon .
+\]
+The first term is nonnegative. The sum over the twelve ordered pairs is Hermitian and at least $-12\varepsilon$. Together $H^2\ge1-(12+12+6)\varepsilon$. Finally $\norm H\le1+\sum_\mu(2+1)=13$.
+\end{proof}
+\src{proved here. In Lean for $\varepsilon=\frac1{60}$ (\texttt{Paper.step02}).}
+
+\begin{proposition}[Locality]\label{prop:locality}
+There are constants $C,c>0$, independent of $n$ and of the gauge field, such that on the support of the weight $\norm{D(x,y)}\le C\ee^{-c\abs{x-y}}$, where $\abs{\cdot}$ is the periodic distance. $D$ is a smooth function of the links on the open set where all plaquettes satisfy $\norm{1-U_p}<\frac1{100}$.
+\end{proposition}
+\begin{proof}
+$\sign H=H(H^2)^{-1/2}$ and the spectrum of $H^2$ lies in $[\frac12,169]$. The function $z^{-1/2}$ is analytic in the plane without the negative half axis. By Bernstein's theorem there are polynomials $p_k$ of degree $k$ with $\abs{z^{-1/2}-p_k(z)}\le C\rho^{k}$ on $[\frac12,169]$ for a fixed $\rho<1$. $Hp_k(H^2)$ has range $2k+1$ in the lattice. For $\abs{x-y}>2k+1$ the kernel of $\sign H$ at $(x,y)$ is thus at most $13C\rho^{k}$. For the second statement note that $\norm{1-U_p}<\frac1{100}$ gives $\varepsilon<\frac1{50}$ and $H^2>\frac25$. There $\sign H$ is given by a contour integral of the resolvent of $H$, which is smooth in $H$.
+\end{proof}
+
+\paragraph{Without gauge field.} For $U=1$ the shifts are diagonal in momentum space. The momenta are $p_\mu\in\frac{2\pi}n(\Z+\frac12)$, $T_\mu=\ee^{\ii p_\mu}$, and
+\begin{equation}\label{eq:ch2-free}
+D_W(p)=k(p)+\ii\sum_\mu\gamma_\mu\sin p_\mu,\quad k(p)=-1+\sum_\mu(1-\cos p_\mu),\quad \omega(p)^2=k^2+\sum_\mu\sin^2p_\mu ,
+\end{equation}
+\[
+D(p)=\frac12\Bigl(1+\frac{k+\ii\slashed s}{\omega}\Bigr),\qquad \slashed s=\sum_\mu\gamma_\mu\sin p_\mu .
+\]
+Here $\omega^2=1+\sum_{\mu\neq\nu}(1-\cos p_\mu)(1-\cos p_\nu)\ge1$. Near $p=0$ one has $k=-1+O(p^2)$ and $D(p)=\frac\ii2\slashed p+O(p^2)$: one massless particle. At the other fifteen points where all $\sin p_\mu$ vanish, $k\ge1$ and $D=1$. The unwanted particles of the naive lattice operator are absent.
+
+\section{Exact chiral symmetry}\label{sec:ch2-chiral}
+
+The overlap operator satisfies the relation of Ginsparg and Wilson \cite{gw}, from which L\"uscher \cite{luescher} derived an exact symmetry. We need it for a Majorana field with sources.
+
+\begin{proposition}\label{prop:gw}
+$V$ is unitary and $\gamma_5V\gamma_5=V^\dagger$. Consequently
+\begin{equation}\label{eq:ch2-gw}
+\gamma_5D+D\gamma_5=2D\gamma_5D,\qquad D+D^\dagger=2D^\dagger D .
+\end{equation}
+There is a unitary matrix $C$ acting on spin with $C^T=-C$, $C\gamma_\mu=-\gamma_\mu^TC$, $C\gamma_5=\gamma_5^TC$. The matrix $CD_m$ is antisymmetric.
+\end{proposition}
+\begin{proof}
+$V$ is a product of two unitary matrices, and $\gamma_5V\gamma_5=\sign(H)\gamma_5=V^\dagger$. The left side of the first identity is $\gamma_5+\frac12(\gamma_5V+V\gamma_5)$. The right side is $\frac12(1+V)\gamma_5(1+V)=\frac12(\gamma_5+\gamma_5V+V\gamma_5+V\gamma_5V)$, and $V\gamma_5V=\gamma_5V^\dagger V=\gamma_5$. The second identity is $1+\frac12(V+V^\dagger)=\frac12(1+V^\dagger)(1+V)$.
+
+The matrices $-\gamma_\mu^T$ satisfy the same relations as $\gamma_\mu$. So there is a unitary $C$ with $C\gamma_\mu C^{-1}=-\gamma_\mu^T$, unique up to a phase; $C^T=-C$ is a standard property in four dimensions, and it can be read off in one representation. The third relation follows because $\gamma_5$ is the product of the four $\gamma_\mu$, and reversing the order of four anticommuting factors gives the sign $+1$.
+
+The links are real, so $T_\mu^T=T_\mu^\dagger$. Transposition fixes $u_\mu$ and changes the sign of $s_\mu$. Hence $D_W^TC=CD_W$, and likewise $(D_W^\dagger)^TC=CD_W^\dagger$. From $V=D_W(D_W^\dagger D_W)^{-1/2}$ we get
+\[
+V^TC=\bigl((D_W^\dagger D_W)^{-1/2}\bigr)^TD_W^TC=C(D_WD_W^\dagger)^{-1/2}D_W=CV .
+\]
+So $D_m^TC=CD_m$, and $(CD_m)^T=D_m^TC^T=-D_m^TC=-CD_m$.
+\end{proof}
+
+\paragraph{The gluino integral.} The gluino has $12$ Grassmann components $\lambda_{x,\alpha,a}$ per site and the weight $\exp(\frac12\lambda^TCD_m\lambda)$. Its integral is $\Pf(CD_m)$. For given gauge field and sources $\eta$ (Grassmann variables) we study
+\begin{equation}\label{eq:ch2-source}
+\mathcal G_{m}(U;\eta)=\int\dd\lambda\ \exp\bigl(\tfrac12\lambda^TCD_m\lambda+\eta^T\lambda\bigr).
+\end{equation}
+
+\begin{proposition}\label{prop:chiral}
+Let $\Gamma=\gamma_5(1-D)$ and $\nu=\Tr\Gamma$. Then $\nu=-\frac12\Tr\sign H$ is an integer, and for all real $\alpha$ and all sources
+\begin{equation}\label{eq:ch2-axial}
+\mathcal G_0\bigl(U;(\ee^{\ii\alpha\Gamma})^T\eta\bigr)=\ee^{\ii\alpha\nu}\,\mathcal G_0(U;\eta).
+\end{equation}
+Moreover $\nu=n_+-n_-$, where $n_\pm$ is the number of zero modes of $D$ with $\gamma_5=\pm1$.
+\end{proposition}
+\begin{proof}
+The substitution $\lambda\to\ee^{\ii\alpha\Gamma}\lambda$ leaves the exponent invariant if $\Gamma^TCD+CD\Gamma=0$. By Proposition~\ref{prop:gw} $\Gamma^TC=(1-D^T)\gamma_5^TC=C(1-D)\gamma_5$, and
+\[
+\Gamma^TCD+CD\Gamma=C\bigl((1-D)\gamma_5D+D\gamma_5(1-D)\bigr)=C\bigl(\gamma_5D+D\gamma_5-2D\gamma_5D\bigr)=0 .
+\]
+A linear substitution $\lambda\to X\lambda$ multiplies $\dd\lambda$ by $(\det X)^{-1}$, here $\ee^{-\ii\alpha\nu}$. This gives \eqref{eq:ch2-axial}.
+
+$\Tr\Gamma=\Tr\gamma_5-\frac12\Tr\gamma_5-\frac12\Tr\sign H=-\frac12\Tr\sign H$. The size $12n^4$ of $H$ is even. If $r$ of its eigenvalues are positive, then $\nu=6n^4-r$. For the last statement decompose under $V$. $\gamma_5$ maps the eigenspace of $V$ at $v$ to the one at $\bar v$. For nonreal $v$ these are orthogonal, so $\Gamma$ has no diagonal elements there. At $v=1$ we have $1-D=0$. At $v=-1$, the kernel of $D$, $\Gamma=\gamma_5$.
+\end{proof}
+
+$\Gamma$ is not an involution: \eqref{eq:ch2-gw} gives $\Gamma^2=(1-D^\dagger)(1-D)=1-D^\dagger D$. It acts as $\gamma_5$ on smooth fields and is small at the momenta of the doublers.
+
+The factor $\ee^{\ii\alpha\nu}$ is the axial anomaly. Only those $\alpha$ give a symmetry of the full theory for which $\alpha\nu\in2\pi\Z$ for every gauge field. The next theorem is therefore decisive for the gluino mass.
+
+\section{The index is divisible by four}\label{sec:ch2-index}
+
+\begin{theorem}\label{thm:index}
+There is $\varepsilon_*>0$ such that for every even $n$ and every gauge field on $(\Z/n)^4$ with $\norm{1-U_p}\le\varepsilon_*$ for all plaquettes
+\[
+\nu\in4\Z .
+\]
+\end{theorem}
+
+The idea is to compare two representations of the same dimension $8$, namely $\Ad\oplus5\cdot\mathbf1$ and four copies of the doublet, $4\cdot\mathbf2$. In the continuum the index is proportional to the second Chern class, and these two have the same one. On the lattice we construct a unitary map between them that almost commutes with parallel transport. This needs a reference vector at each site. A doublet has no nonvanishing slowly varying section in general; two copies of it do.
+
+For a representation $\rho$ of $\SU(2)$ let $H_\rho$ be the operator \eqref{eq:ch2-wilson} with $\Ad U$ replaced by $\rho(U)$, and let $r_\rho$ be the number of its positive eigenvalues. Proposition~\ref{prop:gap} holds for each $\rho$ if $\norm{\rho(U_p)-1}\le\frac1{60}$, with the same proof.
+
+\begin{lemma}\label{lem:ch2-bundle}
+Let $S^7$ be the unit sphere of $\C^2\otimes\C^2$, on which $g\in\SU(2)$ acts by $g\otimes1$. There is a smooth map $\Phi$ from $S^7$ to unitary maps $\C^3\oplus\C^5\to\C^2\otimes\C^4$ with
+\begin{equation}\label{eq:ch2-Phi}
+\Phi(gp)\,(\Ad g\oplus1)=(g\otimes1)\,\Phi(p)\qquad(g\in\SU(2),\ p\in S^7).
+\end{equation}
+\end{lemma}
+\begin{proof}
+$\SU(2)$ acts freely on $S^7$, and the quotient is $S^4$ (the quaternionic Hopf fibration). A map $\Phi$ as in the lemma is the same as a unitary isomorphism between the vector bundles over $S^4$ associated with the two representations. Complex vector bundles of rank $8$ over $S^4$ are classified by the homotopy class of the clutching function $S^3\to U(8)$, and $\pi_3(U(8))=\Z$ is detected by the second Chern number. Let $k$ be this number for the bundle associated with $\mathbf 2$. Since $c_1=0$, it is additive, so it is $4k$ for $4\cdot\mathbf2$. For $\Ad\oplus5\cdot\mathbf1$ it is that of $\Ad$. By \eqref{eq:ch2-index4} the curvature $F$ of the doublet and the one of $\Ad$ satisfy $\Tr(\Ad F)^2=4\Tr F^2$, so it is again $4k$. Hence the bundles are isomorphic. A smooth isomorphism can be chosen, and its polar decomposition makes it unitary.
+\end{proof}
+
+\begin{lemma}[Extension]\label{lem:ch2-ext}
+For $1\le k\le4$ and $K\ge1$ there is $K'$ such that every map $f:\partial[0,1]^k\to S^7$ with Lipschitz constant $K$ extends to a map $[0,1]^k\to S^7$ with Lipschitz constant $K'$.
+\end{lemma}
+\begin{proof}
+For $k=1$ the boundary has two points; join them by an arc. Let $k\ge2$. The boundary has dimension $k-1\le3$. For $0<r<1$ it is covered by at most $C(K/r)^{3}$ sets that $f$ maps into balls of radius $r$. The balls of radius $2r$ with the same centres have total volume at most $C(K/r)^3r^7=CK^3r^4$ in $S^7$. If $r=r(K)$ is small this is less than the volume of $S^7$. Then there is a point $q$ at distance at least $r$ from the image of $f$. The straight segment from $f(x)$ to $-q$ stays at distance at least $cr$ from the origin, because $f(x)$ is not within $r$ of $q$. Let $m$ be the centre of the cube and define
+\[
+F\bigl(m+t(x-m)\bigr)=\frac{t f(x)-(1-t)q}{\abs{tf(x)-(1-t)q}}\qquad(x\in\partial[0,1]^k,\ 0\le t\le1).
+\]
+$F$ extends $f$. The numerator, as a function on the cube, is Lipschitz with constant $CK$, also at $t=0$, since $t\,f(x)$ is homogeneous of degree one. Dividing by the length costs a factor $C/r(K)$.
+\end{proof}
+
+\begin{lemma}[A slowly varying section]\label{lem:ch2-section}
+For each $\delta>0$ there are $B\in\N$ and $\varepsilon(\delta)>0$ such that for every $n\ge B$ and every gauge field on $(\Z/n)^4$ with $\norm{1-U_p}\le\varepsilon(\delta)$ there is $p:\Lambda\to S^7$ with
+\[
+\abs{(U_\mu(x)\otimes1)\,p(x+\hat\mu)-p(x)}\le\delta\qquad\text{for all }x,\mu .
+\]
+\end{lemma}
+\begin{proof}
+Divide each axis $\Z/n$ into intervals of lengths between $B$ and $2B$. This gives a cell decomposition of the torus into boxes, with faces of dimension $0,\dots,4$. We define $p$ successively on the lattice points of the faces of dimension $k=0,1,\dots,4$, such that on each link inside a face of dimension $k$
+\begin{equation}\label{eq:ch2-induct}
+\abs{(U_\mu(x)\otimes1)p(x+\hat\mu)-p(x)}\le K_k/B
+\end{equation}
+with constants $K_k$ that do not depend on $B$, $n$ or the gauge field. On vertices $p$ is arbitrary. Suppose that $p$ is defined on all faces of dimension $k-1$, and let $Q$ be a face of dimension $k$.
+
+\emph{Gauge.} In $Q$ choose the gauge in which the links of a tree are $1$, namely the tree of paths from one corner that run along the axes in a fixed order. Every other link in $Q$ is then a product of at most $CB$ plaquettes and their inverses, each conjugated. So $\norm{U_\mu(x)-1}\le CB\varepsilon$ in $Q$. If $\varepsilon\le1/(CB^2)$, then \eqref{eq:ch2-induct} on the boundary gives, in this gauge, $\abs{p(x+\hat\mu)-p(x)}\le(K_{k-1}+1)/B$ for neighbouring points of $\partial Q$.
+
+\emph{Extension.} Rescale $Q$ to the unit cube. Interpolate $p$ between the lattice points of $\partial Q$, linearly in each coordinate of each unit cell, and normalize. If $B$ is large compared with $K_{k-1}$, the values in one unit cell are close to each other, and the result is a map $\partial[0,1]^k\to S^7$ with Lipschitz constant $C(K_{k-1}+1)$ which agrees with $p$ at the lattice points. Lemma~\ref{lem:ch2-ext} extends it to $Q$, with a constant that depends only on $K_{k-1}$. Restrict the extension to the lattice points and return to the original gauge. Since $\norm{U_\mu(x)-1}\le1/B$, \eqref{eq:ch2-induct} holds in $Q$ with a new constant $K_k$.
+
+After $k=4$ choose $B\ge K_4/\delta$, and large enough for the steps above, and then $\varepsilon(\delta)=1/(CB^2)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:index}]
+\emph{Large lattices.} Let $\Phi$ be as in Lemma~\ref{lem:ch2-bundle}, and let $C_\Phi$ be its Lipschitz constant. Take $\delta$ with $8C_\Phi\delta<\frac12$, and let $n\ge B(\delta)$, $\varepsilon_*\le\varepsilon(\delta)$ and $\varepsilon_*\le\frac1{120}$. Define a unitary map $\Phi$ from fields with values in $\Ad\oplus5\cdot\mathbf1$ to fields with values in $4\cdot\mathbf2$ by $(\Phi\psi)(x)=\Phi(p(x))\psi(x)$. Under conjugation with it the transport matrix of the link $(x,\mu)$ becomes, by \eqref{eq:ch2-Phi} with $g=U=U_\mu(x)$,
+\[
+\Phi(p(x))\,(\Ad U\oplus1)\,\Phi(p(x+\hat\mu))^{-1}=\Phi(p(x))\,\Phi\bigl(Up(x+\hat\mu)\bigr)^{-1}\,(U\otimes1).
+\]
+This differs from $U\otimes1$ by at most $C_\Phi\delta$. So each shift $T_\mu$ of $\Ad\oplus5\cdot\mathbf1$ is conjugated to the corresponding shift of $4\cdot\mathbf2$ up to an error of norm $C_\Phi\delta$; the boundary signs are the same. In \eqref{eq:ch2-wilson} each $T_\mu$ and each $T_\mu^\dagger$ has a coefficient of norm at most $\frac12(1+1)=1$. Hence
+\[
+\norm{\Phi H_{\Ad\oplus5\cdot\mathbf1}\Phi^{-1}-H_{4\cdot\mathbf2}}\le8C_\Phi\delta<\tfrac12 .
+\]
+Both operators have no spectrum in $(-\sqrt{1/2},\sqrt{1/2})$, by Proposition~\ref{prop:gap}. By Weyl's inequality for eigenvalues they have the same number of positive eigenvalues:
+\begin{equation}\label{eq:ch2-ranks}
+r_{\Ad}+5r_{\mathbf1}=4r_{\mathbf2}.
+\end{equation}
+For the trivial representation, \eqref{eq:ch2-free} shows that $H(p)$ has the eigenvalues $\pm\omega(p)$, each twice. So $r_{\mathbf1}=2n^4$. Thus $\nu=6n^4-r_{\Ad}=16n^4-4r_{\mathbf2}=4(4n^4-r_{\mathbf 2})$.
+
+\emph{Small lattices.} There are finitely many $n<B$. For fixed $n$ the set of flat fields ($U_p=1$ for all $p$) is compact, and fields with small plaquettes are near it. $\nu$ is locally constant as long as $H$ has a gap. So it suffices to show $\nu=0$ for flat fields. The four holonomies of a flat field on the torus commute, and commuting elements of $\SU(2)$ lie in a common maximal torus. Therefore the field is gauge equivalent to a constant field of commuting links $\exp(\ii\theta_\mu\sigma_3)$. These are connected to $\theta=0$ through flat fields, along which the gap persists. At $\theta=0$ the index is $6n^4-3\cdot2n^4=0$. Decrease $\varepsilon_*$ accordingly for these finitely many $n$.
+\end{proof}
+\src{proved here. For a gauge mesh of half the spacing and lattices divided into blocks, the statement is proved in Lean with the same comparison of representations (\texttt{Paper.step04}).}
+
+\begin{remark}[The size of the cutoff]\label{rem:ch2-cap}
+The proof gives no useful value of $\varepsilon_*$. For the cutoff $\frac1{120}$ of \eqref{eq:ch2-f} the note \note{nonabelian_center_index} argues that $\nu\in4\Z$ holds on the whole support. It refines the lattice by subdividing links, shows that $\nu$ does not change, and uses a theorem that identifies the lattice index of a fine lattice with that of a continuum operator. We use the statement in this form. A reader who prefers the elementary theorem can replace $240$ in \eqref{eq:ch2-f} by a larger number; the later chapters use only that the cutoff is fixed, smooth, of positive type, and at most $\frac1{120}$.
+\end{remark}
+
+\begin{remark}\label{rem:ch2-doublet}
+The factor four is special to the adjoint. A constant magnetic field in the third colour direction with one unit of flux for the doublet in the planes $12$ and $34$ gives $\nu_{\mathbf2}=-2$ and $\nu_{\Ad}=-8$ (Appendix~\ref{app:numerics}).
+\end{remark}
+
+With $\alpha=\frac\pi2$ the factor in \eqref{eq:ch2-axial} is $1$. So \emph{one discrete chiral transformation is an exact symmetry at every gauge field with $\nu\in4\Z$}, and by Remark~\ref{rem:ch2-cap} this is the whole support of the weight. It is the lattice form of $\lambda\mapsto\ii\gamma_5\lambda$, which generates a group of order four and changes the sign of a mass term $\lambda^TC\lambda$. The transformation itself depends on the gauge field. Chapter~\ref{ch:coupling} shows how it becomes an ordinary symmetry after the first averaging, and how it excludes a mass at all scales.
+
+\section{The sign of the Pfaffian}\label{sec:ch2-pf}
+
+\begin{proposition}\label{prop:pf}
+Orient the measure $\dd\lambda$ such that $\Pf(CD_1)=\Pf(C)>0$. For every gauge field in the support of the weight $\Pf(CD_m)>0$ if $0<m\le1$, and $\Pf(CD_0)\ge0$. The partition function
+\[
+\cZ=\int\prod_pW_\beta(U_p)\,\Pf(CD_0(U))\,\dd U
+\]
+is positive.
+\end{proposition}
+\begin{proof}
+\emph{Not zero.} $D_m=\frac{1+m}2+\frac{1-m}2V$ with unitary $V$. Therefore $\norm{D_m\psi}\ge\bigl(\frac{1+m}2-\frac{1-m}2\bigr)\norm\psi=m\norm\psi$.
+
+\emph{Real.} The complex conjugates $\bar\gamma_\mu$ satisfy the relations of the $\gamma_\mu$. So there is a unitary spin matrix $J$ with $\det J=1$ and $\gamma_\mu J=J\bar\gamma_\mu$. The links are real, so $D_mJ=J\overline{D_m}$. The matrices $J^TCJ$ and $\bar C$ both intertwine $\bar\gamma_\mu$ with $-\bar\gamma_\mu^T$; by Schur's lemma they agree up to a phase, and we choose the phase of $C$ such that they are equal. Then
+\[
+\overline{CD_m}=\bar CJ^{-1}D_mJ=J^T(CD_m)J,\qquad \overline{\Pf(CD_m)}=(\det J)^{3n^4}\Pf(CD_m)=\Pf(CD_m).
+\]
+
+\emph{Sign.} As a function of $m\in(0,1]$ the Pfaffian is continuous, real and nowhere zero, and it is positive at $m=1$. Let $m\to0$.
+
+\emph{Partition function.} The integrand is nonnegative and continuous. At $U=1$ it is positive: $D(p)$ in \eqref{eq:ch2-free} is singular only if $\sin p_\mu=0$ for all $\mu$, and with antiperiodic boundary conditions and even $n$ no momentum has this property. So it is positive on an open set.
+\end{proof}
+\src{proved here; in Lean \texttt{Paper.step03}.}
+
+The set of admissible gauge fields need not be connected. The argument moves the mass at a fixed gauge field, and does not compare different components.
+
+\section{Sources and zero modes}\label{sec:ch2-sources}
+
+The fields of the theory will be polynomials in $\lambda$ and in the links. We therefore need more than the partition function.
+
+\begin{proposition}\label{prop:sources}
+The coefficients of $\mathcal G_m(U;\eta)$ in \eqref{eq:ch2-source} are, up to signs, the Pfaffians of the principal submatrices of $CD_m$. For $\lambda_{i_1}\cdots\lambda_{i_{2k}}$ it is the submatrix with the rows and columns $i_1,\dots,i_{2k}$ deleted. They are smooth functions of the gauge field on the open set $\norm{1-U_p}<\frac1{100}$, also where $D$ has zero modes.
+\end{proposition}
+\begin{proof}
+Expand both exponentials in \eqref{eq:ch2-source}. The factor $\lambda_{i_1}\cdots\lambda_{i_{2k}}$ removes these variables from the integral, and what remains is the Gaussian integral over the others. The entries of $D$ are smooth by Proposition~\ref{prop:locality}, and a Pfaffian is a polynomial in them.
+\end{proof}
+
+At a gauge field where $D$ has zero modes, $\Pf(CD)=0$, but expectation values with enough gluino fields need not vanish. For this reason one must never divide by the Pfaffian at a fixed gauge field. All definitions below use the unnormalized polynomial $\mathcal G_0$, integrate over the gauge field, and divide once by the number $\cZ$.
+
+\begin{definition}\label{def:ch2-functional}
+For a polynomial $F$ in $\lambda$ whose coefficients are bounded measurable functions of the links,
+\[
+\omega_{d,N}(F)=\frac1\cZ\int\prod_pW_\beta(U_p)\,\Bigl(\int\dd\lambda\ \ee^{\frac12\lambda^TCD\lambda}F(U,\lambda)\Bigr)\dd U ,
+\]
+where $d=na$ is the period and $N$ labels the cutoff, see Chapter~\ref{ch:block}.
+\end{definition}
+
+\begin{proposition}[Exact identities]\label{prop:haar}
+\begin{enumerate}
+\item $\omega_{d,N}$ is invariant under gauge transformations of the links and of $\lambda$. It is also invariant under lattice translations, under signed permutations of the axes with their action on spin, and under complex conjugation combined with $J$.
+\item If $\nabla_e$ is an invariant derivative with respect to the link $e$, and the coefficients of $F$ are smooth, then
+\begin{equation}\label{eq:ch2-haar}
+\omega_{d,N}(\nabla_eF)+\omega_{d,N}\Bigl(F\,\nabla_e\bigl[\textstyle\sum_{p}\log W_\beta(U_p)+\tfrac12\lambda^TCD\lambda\bigr]\Bigr)=0 .
+\end{equation}
+\item For each odd derivative $\omega_{d,N}\bigl(\frac{\partial F}{\partial\lambda_i}\bigr)+\omega_{d,N}\bigl(\frac{\partial}{\partial\lambda_i}(\frac12\lambda^TCD\lambda)\,F\bigr)=0$.
+\item If all terms of $F$ are of the form $\eta_1^T\lambda\cdots\eta_k^T\lambda$, and $F'$ results from $\lambda\to\ee^{\ii\frac\pi2\Gamma}\lambda$, then $\omega_{d,N}(F')=\omega_{d,N}(F)$, provided $\nu\in4\Z$ on the support of the weight.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $CD$ transforms by the orthogonal matrix $\Ad g$, which has determinant one, so Pfaffians and the measure are invariant. The Wilson operator is built symmetrically from all directions, and a signed permutation of the axes is implemented on spin by an element of the Pin group; odd elements also exchange the two chiralities. The boundary signs can be moved to any other hyperplane by a gauge transformation with values $\pm1$. The statement on conjugation was shown in the proof of Proposition~\ref{prop:pf}. (2) The product of the weight and the coefficients is a smooth function on the compact group, because $w$ vanishes with all derivatives at the boundary of its support. The integral of a derivative vanishes by invariance of Haar measure. In \eqref{eq:ch2-haar} the logarithmic derivative stands for $\nabla_eW_\beta/W_\beta$ multiplied by $W_\beta$; it is not singular. (3) The integral of a derivative with respect to $\lambda_i$ is zero. (4) is \eqref{eq:ch2-axial} with $\alpha=\frac\pi2$.
+\end{proof}
+\src{proved here; compare \note{gauge_weight} §4 and \note{measure_and_chiral} §§4--7.}
+
+(2) and (3) are the lattice field equations. The supersymmetry identity of Chapter~\ref{ch:current} is a combination of them.
+
+\begin{remark}[Another version of the regulator]\label{rem:ch2-mesh}
+The Lean proofs of the project use gauge links on a lattice of spacing $a/2$ and gluino links that are products of two of them. The proofs of Propositions~\ref{prop:gap}--\ref{prop:sources} use only the links that act on the gluino, so they hold in both versions. The written construction in the following chapters uses the version defined here, with one common lattice.
+\end{remark}

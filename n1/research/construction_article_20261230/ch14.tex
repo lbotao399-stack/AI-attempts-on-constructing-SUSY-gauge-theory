@@ -1,0 +1,62 @@
+\chapter{State of the proof and open problems}\label{ch:status}
+
+\section{What supports each part}
+
+\begin{center}\small
+\begin{longtable}{p{11mm}>{\raggedright\arraybackslash}p{47mm}>{\raggedright\arraybackslash}p{78mm}}
+\toprule
+Ch. & Subject & Support\\
+\midrule
+\endhead
+2 & Lattice theory, overlap operator, index, Pfaffian, sources & Proved in this text. Lean proofs exist for a version with a finer gauge lattice. For the cutoff $\frac1{120}$ the index theorem uses a note and cited results, Remark~\ref{rem:ch2-cap}.\\
+3, 4 & Block transformation, quadratic data & Algebra proved in the text. The gauge part and uniform estimates use Inputs from \cite{nov}. Reviewed by AI.\\
+5 & One integration step & Written argument with Inputs from \cite{nov}. Reviewed by AI.\\
+6 & Mass, wave function, coupling & Written argument. Reviewed by AI.\\
+7 & Schedule, lower bound of the partition function & Written argument. Reviewed by AI.\\
+8, 9 & Local fields, limits, reflection positivity & Written argument with Inputs from \cite{nov}. Reviewed by AI.\\
+10, 11 & Rotations, Minkowski space, sectors & Written argument. Rotations and all that follows from them use $e=0$ from Chapter~\ref{ch:charges}, see item~2 below. Reviewed by AI.\\
+12, 13 & Supercurrent, charges, vacuum energy & Written argument; it has no counterpart in \cite{nov}. Reviewed by AI.\\
+\bottomrule
+\end{longtable}
+\end{center}
+
+The project records an accepted written argument for each requirement of the adjoint overlap construction. The criteria allow the selection of subsequences. They leave the mass gap, confinement, the value of the gluino condensate and uniqueness of the limit outside the scope of Theorem~\ref{thm:main}.
+
+\section{Scope and open problems}
+
+\paragraph{1. Asymptotic freedom in correlation functions.} By the flow of the coupling one expects for the two-point function of $\Tr\lambda_+\lambda_+$ and its adjoint
+\begin{equation}\label{eq:ch14-log}
+G(r)\sim\text{const}\cdot r^{-6}(\log r)^{-2}\qquad(r\to0),\qquad\text{const}>0 .
+\end{equation}
+The argument uses the smeared version of \eqref{eq:ch14-log} on disjoint supports. Theorem~2 of \note{running_witness_dec25} gives this limit for the constant block ratio. The comparison in Chapter~\ref{ch:minkowski} transfers it to the corresponding bilinears on the common schedule. The proof of $e=0$ uses the fixed-box estimate \note{trace_action_dec26}, (16), which gives the trace coefficient $3/\pi^2$ by (30)--(33) there. This calculation precedes the limit in volume and assumes no value of $e$. The pointwise formula and a limit along all distances in almost every sector are stronger questions. The sector result of \note{sector_wick_dec26} uses one sequence of distances.
+
+\paragraph{2. The second ensemble.} The proof of $e\le0$ compares the gluino with antiperiodic signs with a second ensemble, whose gauge field and gluino are rotated in colour at two of the seams. Proposition~\ref{prop:ch13-seams} derives the estimates for P from those for A. The first argument for this was incomplete at three points. The present one was written on 30 December 2026. An AI agent of the author's model family and one of another family (Gemini) reviewed it, and the repairs they asked for were made. The comparison uses a common lift on supports that do not wind and separate bounds on the winding terms. Together with the trace identity this gives the differential equation \eqref{eq:ch13-trace} for the ratio of partition functions. Theorem~\ref{thm:energyzero} then gives $e=0$ on the selected sequences. This result enters the following steps.
+\begin{itemize}
+\item the charges on the common domain, the algebra and $Q_\alpha\Omega=0$ (Chapter~\ref{ch:charges});
+\item the invariance of the limit under all rotations (Theorem~\ref{thm:rotations}), since its proof uses $H\ge\abs{\mathbf P}$, and this inequality is taken from the supersymmetry algebra;
+\item therefore also the representation of the Poincar\'e group, the covariance and locality of the field operators, and the decomposition into sectors (Chapter~\ref{ch:minkowski}).
+\end{itemize}
+Not affected are the existence of the limits, reflection positivity, the Hilbert space with $H\ge0$, the conserved supercurrent (Theorem~\ref{thm:current}) and the existence of the stress tensor. In \cite{nov} rotation invariance is obtained without supersymmetry, but for another matter content. An argument of that kind for the adjoint gluino would remove the second and third item from the list, except for the statements on supercharges in Theorem~\ref{thm:sectors}. It has not been written.
+
+\paragraph{3. Flat gauge fields in the formal proof.} On a torus there are gauge fields without curvature that are not gauge equivalent to $U=1$. For some of them $D$ has zero modes and the Pfaffian vanishes. In the $\SU(5)$ theory of \cite{nov} a transformation with the centre of the group moves such a field away from the zero modes; for the adjoint representation the centre acts trivially. In the Lean construction, the theorem \texttt{YM.CF.Toron.fair} gives the set of good fields at least one eighth of the effective gauge weight under its small-plaquette and action bounds. The bound on the fermion factor depends on the size of the box. Chapter~\ref{ch:schedule} obtains the lower bound independently. Lemma~\ref{lem:ch7-small} restricts the integral to links near the identity in the first boxes. Lemma~\ref{lem:ch7-shift} then relates a larger box to a smaller one with one more integration step, giving Proposition~\ref{prop:ch7-some}.
+
+\paragraph{4. Formal proof.} The Lean development for the finer gauge lattice contains proofs of the lattice results in Chapter~\ref{ch:lattice}. The full statement \texttt{Paper.SuperYangMills} remains a formalization target.
+
+\paragraph{5. Dependence on the manuscript \cite{nov}.} Most Inputs of Chapters~\ref{ch:block}--\ref{ch:limits} are taken from it, others come from notes of the project, and Input~\ref{in:ch11-fos} from the literature. The later chapters build on these. If one of them were false, the corresponding part of the construction would have to be repaired.
+
+\paragraph{6. The number of vacua.} One expects two vacua, exchanged by $\lambda\mapsto\ii\gamma_5\lambda$, with opposite values of the gluino condensate. The construction decomposes the limit into sectors, but it does not decide whether there is more than one.
+
+\paragraph{7. Uniqueness and dependence on choices.} The limits are taken along subsequences, and the result on the vacuum energy holds for almost every coupling in an interval. Whether different subsequences give the same theory is not known.
+
+\section{Where to look first}
+
+For a critical reader we list the points at which an error would be most serious and which are specific to this theory.
+\begin{enumerate}
+\item The conservation of chirality modulo four through the first averaging step, in the presence of zero modes (Theorem~\ref{thm:nomass}).
+\item The one-step theorem with constants fixed in the stated order (Theorem~\ref{thm:onestep}), in particular the contraction of inherited terms.
+\item The lower bound of the partition function uniformly in cutoff and period (Theorem~\ref{thm:vacuum}).
+\item The passage from approximate to exact reflection positivity (Theorem~\ref{thm:rp}).
+\item The classification of the operators that can appear in the breaking of supersymmetry, and the treatment of coinciding points (Theorem~\ref{thm:breaking}).
+\item The inequality $e\le0$, which compares two different boundary conditions (Theorem~\ref{thm:energyzero}), and its use in the proof of rotation invariance.
+\item The logarithm \eqref{eq:ch14-log} and its two consequences in Input~\ref{in:ch12-anomaly}: the anomaly term of the supercurrent is not zero, and the trace identity.
+\end{enumerate}

@@ -1,0 +1,91 @@
+\chapter{Introduction}\label{ch:intro}
+
+\section{The theory}
+
+Four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory with gauge group $\SU(2)$ has an $\SU(2)$ gauge field $A_\mu$ and one massless Majorana field $\lambda$ in the adjoint representation, the gluino. Its classical Lagrangian is
+\begin{equation}\label{eq:ch1-L}
+\mathcal L=\frac1{g^2}\Tr\Bigl(-\tfrac12F_{\mu\nu}F^{\mu\nu}+\ii\,\bar\lambda\gamma^\mu D_\mu\lambda\Bigr).
+\end{equation}
+The coupling $g$ is the only parameter. Classically the theory has four supercharges, a Weyl spinor $Q_\alpha$ and its adjoint. They satisfy
+\begin{equation}\label{eq:ch1-alg}
+\{Q_\alpha,Q_{\dot\beta}^*\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0 ,
+\end{equation}
+where $P_\mu$ generates translations.
+
+The aim of the construction is to obtain the quantum theory as a limit of finite-dimensional integrals: correlation functions first, then a Hilbert space with a representation of the Poincar\'e group and positive energy, local fields acting on it, and operators $Q_\alpha$ with \eqref{eq:ch1-alg} that annihilate the vacuum. This text describes the construction in full: which integrals are taken, how one integrates one scale after another, how the limits are controlled, and how supersymmetry, which the lattice breaks, returns.
+
+\section{What is claimed, and with what support}\label{sec:ch1-claims}
+
+\begin{theorem}[Result of the construction; conditional]\label{thm:main}
+Consider the lattice theory of Chapter~\ref{ch:lattice} at gluino mass zero. For almost every value of the renormalized coupling at a fixed length in a certain interval, there are sequences of lattice spacings $a_N\to0$, bare couplings $g_N\to0$ and periods $d\to\infty$ for which the following holds.
+\begin{enumerate}
+\item[(a)] The correlation functions of all gauge-invariant local polynomial fields in the curvature and the gluino, renormalized at a fixed length, converge, first for $a_N\to0$ at fixed $d$ and then for $d\to\infty$. The limits are covariant under translations and $\Spin(4)$ and reflection positive.
+\item[(b)] They are the Euclidean correlations of a theory on Minkowski space: a Hilbert space $\cH$, a vacuum vector $\Omega$, a unitary representation of the universal cover of the Poincar\'e group with spectrum in the forward cone, and local fields that act on a common invariant dense domain and commute or anticommute at spacelike distance. $\cH$ is infinite dimensional.
+\item[(c)] The theory is a direct integral of sectors. Almost every sector has a unique vacuum and the properties in (b).
+\item[(d)] There is a conserved supercurrent $J_{\mu\alpha}$. Its charges $Q_\alpha$ and their adjoints are defined on the common domain, satisfy \eqref{eq:ch1-alg}, act on the local fields by graded commutators, and annihilate $\Omega$. The energy density of the vacuum, in the normalization that supersymmetry prescribes, is zero.
+\end{enumerate}
+\end{theorem}
+
+The word \emph{conditional} has a precise meaning here.
+
+\begin{itemize}
+\item Chapter~\ref{ch:lattice} is proved in this text, except that for the chosen numerical cutoff the index theorem uses a note (Remark~\ref{rem:ch2-cap}). The facts proved there were also checked in Lean, in a slightly different version of the lattice (Remark~\ref{rem:ch2-mesh}).
+\item The other chapters present written arguments of the project. AI systems wrote and reviewed them. No human expert has checked them. We give the definitions, the statements and the proofs with their main estimates. Where a long estimate is not reproduced, we say so and name the note that contains it.
+\item These arguments use theorems of a manuscript of November 2026 \cite{nov}, which constructs pure Yang--Mills theory, quantum chromodynamics and a chiral $\SU(5)$ theory with the same method. We state what is used as numbered \emph{Inputs}. Some Inputs come from notes of the project or from the literature; each names its source. We checked the adapted integration step against \nov{\S\S10--14, Lemma~16.1}.
+\end{itemize}
+
+After most statements a line marked \emph{Source} says which of these cases applies. For almost every coupling in the stated interval, Theorem~\ref{thm:energyzero} selects periods tending to infinity along which the limiting vacuum energy density vanishes. The proof uses the bounds for the colour-rotated ensemble in Proposition~\ref{prop:ch13-seams} and the trace identity in Input~\ref{in:ch12-anomaly}. The trace identity uses the short-distance estimate for bilinears smeared on disjoint supports in a fixed box. Chapter~\ref{ch:status} discusses the scope of these results.
+
+\section{Three obstacles and their solution}
+
+\paragraph{The gluino mass.} A lattice regularization usually breaks chiral symmetry. The interaction then generates a gluino mass of the order of the inverse lattice spacing, which has to be cancelled by a fine tuned bare mass. In a chiral gauge theory the centre of the gauge group can forbid a mass. The centre of $\SU(2)$ acts trivially on the adjoint representation, so this does not help here.
+
+The solution is the overlap operator, which has an exact chiral symmetry on the lattice, broken only by the anomaly. The anomaly enters through the integer $\nu$, the index. For the adjoint representation $\nu$ is a multiple of four (Theorem~\ref{thm:index} and, for our cutoff, Remark~\ref{rem:ch2-cap}), and therefore the transformation $\lambda\mapsto\ii\gamma_5\lambda$ remains an exact symmetry. A mass term changes its sign under this transformation. Hence the bare mass is zero, and no mass appears at any scale (Theorem~\ref{thm:nomass}). No parameter is tuned.
+
+\paragraph{All scales at once.} The coupling of the theory grows with the distance. Between the lattice spacing $a_N$ and a fixed length there are $N\to\infty$ scales, all of which contribute. The method is that of the renormalization group in the form developed by Ba\l aban for lattice gauge theories \cite{balaban}: one integrates out one scale after another, writes the result again as a lattice theory with a new coupling plus a small correction, and shows that the correction stays small uniformly in $N$. The correction is contracted by a factor in each step, except in finitely many directions. One of these is the coupling. The others are the normalization of $\lambda$, which one fixes in each step, and the mass, which is absent.
+
+\paragraph{Supersymmetry.} The algebra \eqref{eq:ch1-alg} contains translations by arbitrary amounts, so no lattice theory with local fields has it exactly. The proposal of Curci and Veneziano \cite{cv} is that the symmetry returns in the continuum limit if the gluino is massless, because there is no other relevant operator that breaks it. To make this a proof one needs a lattice supercurrent, an exact identity with an explicit breaking term, and control of that term in all correlations, including those with other fields at the same point. It turns out that the naive lattice current does not converge to the conserved current. One must add a multiple of a second current. Its coefficient tends to zero in the bare theory, but its effect does not (Theorem~\ref{thm:current}). This is the supersymmetric partner of the trace anomaly.
+
+There remains one number that the local fields do not determine, the energy density $e$ of the vacuum. If $e>0$, supersymmetry is spontaneously broken. We follow Witten's idea \cite{witten} and compare two partition functions on the same torus. This gives $e=0$ (Theorem~\ref{thm:energyzero}).
+
+\section{The construction in one page}\label{sec:ch1-page}
+
+\begin{enumerate}
+\item \emph{Regulator.} Lattice of spacing $a_N$ on a torus of side $d$; compact gauge field with a smooth cutoff on plaquettes; overlap gluino, antiperiodic in all directions, mass zero; weight $\ge0$ (Chapter~\ref{ch:lattice}).
+\item \emph{Block transformation.} Averages over blocks of side $L_{s}$ define fields on lattices $a_N<a_{N-1}<\dots<a_0$. The transformation is an exact identity for the integral and for all sources (Chapter~\ref{ch:block}). Its Gaussian part has a gap and exponentially decaying propagators, uniformly in the number of steps (Chapter~\ref{ch:quadratic}).
+\item \emph{One step.} The density at level $s$ is
+\[
+\ee^{u_s}\times(\text{lattice weight with coupling }\beta_s)\times(\text{gluino Gaussian})\times\exp(\text{small local terms}),
+\]
+and one step maps this form to itself. The small terms contract, up to a constant, the coupling and the wave function (Chapter~\ref{ch:onestep}).
+\item \emph{Flow.} Mass zero is preserved. The inverse coupling $\beta=4/g^2$ increases by $\frac3{\pi^2}\log L$ per step towards short distances. For each prescribed value at length $a_0$ there is a unique bare coupling (Chapter~\ref{ch:coupling}).
+\item \emph{One schedule.} The accuracy of the averages increases slowly with the scale, so that fields of every dimension can be treated in one theory. The partition function at level $0$ has a lower bound $\ee^{-CV}$ (Chapter~\ref{ch:schedule}).
+\item \emph{Local fields.} Each local polynomial field is transported through all steps and normalized at a fixed level. Products are defined, including coinciding points (Chapter~\ref{ch:fields}).
+\item \emph{Limits.} $N\to\infty$ at fixed $d$; reflection positivity in the limit; then bounds independent of $d$ by repeated reflection, and $d\to\infty$ (Chapter~\ref{ch:limits}).
+\item \emph{Rotations and real time.} The stress tensor is constructed. With $e=0$ from the next item it shows that the limit is invariant under all rotations (Chapter~\ref{ch:stress}). Reconstruction gives the theory on Minkowski space (Chapter~\ref{ch:minkowski}).
+\item \emph{Supersymmetry.} Supercurrent (Chapter~\ref{ch:current}), charges, the comparison of two ensembles that gives $e=0$, and the algebra (Chapter~\ref{ch:charges}).
+\end{enumerate}
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[font=\small,b/.style={draw,rounded corners=2pt,align=center,text width=33mm,minimum height=11mm},
+ ok/.style={b,line width=1.4pt},op/.style={b,dashed},>={Stealth},node distance=7mm and 7mm]
+\node[ok](a){2 Lattice theory};
+\node[b,right=of a](b){3 Block transformation};
+\node[b,right=of b](c){4 Quadratic data};
+\node[b,below=of c](d){5 One step};
+\node[b,below=of b](e){6 Mass, coupling};
+\node[b,below=of a](f){7 Schedule, partition function};
+\node[b,below=of f](g){8 Local fields};
+\node[b,below=of e](h){9 Limits};
+\node[b,below=of d](k){12 Supercurrent};
+\node[b,below=of k](l){13 Charges, $e=0$, algebra};
+\node[b,below=of h](i){10 Stress tensor, rotations};
+\node[b,below=of g](j){11 Minkowski space};
+\draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(d);\draw[->](d)--(e);\draw[->](e)--(f);\draw[->](f)--(g);\draw[->](g)--(h);\draw[->](h)--(k);\draw[->](k)--(l);\draw[->](h)--(i);\draw[->](l)--(i);\draw[->](i)--(j);
+\end{tikzpicture}
+\caption{The main dependencies of the chapters. The proof of rotation invariance uses $e=0$ and therefore Chapters~\ref{ch:current} and \ref{ch:charges}, which are presented after it; there is no circle, see Figure~\ref{fig:ch10-order}. Thick frame: proved in this text. The other chapters are conditional as explained in Section~\ref{sec:ch1-claims}.}\label{fig:ch1-map}
+\end{figure}
+
+\section{Conventions}
+
+A few conventions are used throughout; Appendix~\ref{app:conventions} has the full list. Levels are numbered from the coarsest, $s=0$, to the finest, $s=N$, which is the original lattice; \emph{finer} means larger $s$, and a step goes from $s+1$ to $s$. $\beta=4/g^2$ is the inverse coupling. $C$ and $c$ denote positive constants that may change from line to line; what they depend on is said in each chapter. Statements that something holds for ``sufficiently large $x$'' refer to the reference value of the inverse coupling at level $0$; this is the assumption that the coupling is small at the length $a_0$, where the flow stops. All lengths $a_0$, $d$ are measured in this unit.
