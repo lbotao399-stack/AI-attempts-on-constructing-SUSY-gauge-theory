@@ -18,7 +18,7 @@ open GoT GoT.PoincareRep GoT.Band GoT.TransferSupport
 namespace SectorGap.Frequency
 
 def pairKernel (b c : Test) (s : E4) : Test :=
-  SchwartzMap.pairing (ContinuousLinearMap.mul ℂ ℂ) (rf b) (cj (tr s (rf c)))
+  SchwartzMap.pairing (ContinuousLinearMap.mul ℂ ℂ) (rf b) (TransferSupport.cj (tr s (rf c)))
 
 theorem pairKernel_apply (b c : Test) (s z : E4) : pairKernel b c s z = b (-z) * conj (c (s - z)) := by
   change b (-z) * conj (c (-(z - s))) = _
@@ -27,7 +27,7 @@ theorem pairKernel_apply (b c : Test) (s z : E4) : pairKernel b c s z = b (-z) *
 /-- Its symbol lives on the differences of points of the support. -/
 theorem symbol_pairKernel (b c : Test) (s p : E4)
     (d : ∀ q r, symbol c q ≠ 0 → symbol b r ≠ 0 → p ≠ q - r) : symbol (pairKernel b c s) p = 0 := by
-  refine symbol_mul_zero _ (rf b) (cj (tr s (rf c))) (fun x => rfl) p fun q => ?_
+  refine symbol_mul_zero _ (rf b) (TransferSupport.cj (tr s (rf c))) (fun x => rfl) p fun q => ?_
   by_contra n
   obtain ⟨n1, n2⟩ := mul_ne_zero_iff.mp n
   rw [symbol_rf] at n1
@@ -103,9 +103,9 @@ theorem filter_zero (V : T.L) (v : T.U.smooth) (b f a : Test)
     (miss : ∀ p q, symbol f p ≠ 0 → symbol b q ≠ 0 → symbol a (p + q) = 0) :
     smear T.U a (T.field V f v) = 0 := by
   refine Move.eq_zero_of_weak T.U (smear_mem_smooth T.U a _) fun w => ?_
-  let c := cj (rf a)
+  let c := TransferSupport.cj (rf a)
   have adj := Smear.smear_adjoint T.U c a
-    (fun x => by simp only [c,cj_apply,rf_apply,neg_neg,conj_conj]) w (T.field V f v)
+    (fun x => by simp only [c,TransferSupport.cj_apply,rf_apply,neg_neg,conj_conj]) w (T.field V f v)
   change ⟪smear T.U c w,(T.field V f v : T.H)⟫_ℂ = ⟪(w : T.H),smear T.U a (T.field V f v)⟫_ℂ at adj
   rw [← adj]
   change elt V (left w c) v f = 0
@@ -120,7 +120,7 @@ theorem filter_zero (V : T.L) (v : T.U.smooth) (b f a : Test)
     apply hq
     have t := miss p r hp hr
     rw [e,sub_add_cancel] at t
-    rw [show c = cj (rf a) from rfl,symbol_cj,symbol_rf,neg_neg,t,map_zero]
+    rw [show c = TransferSupport.cj (rf a) from rfl,symbol_cj,symbol_rf,neg_neg,t,map_zero]
   simp only [z,map_zero,integral_zero]
 
 include h in

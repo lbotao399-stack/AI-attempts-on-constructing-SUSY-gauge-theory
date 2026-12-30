@@ -20,7 +20,7 @@ variable {T : Theory} {V : T.L} {m : ℝ}
 
 def CCR (T : Theory) (V : T.L) : Prop :=
   ∀ f : Test, ∃ c : ℂ,
-    T.field V f * T.field (T.star V) (cj f) - T.field (T.star V) (cj f) * T.field V f =
+    T.field V f * T.field (T.star V) (TransferSupport.cj f) - T.field (T.star V) (TransferSupport.cj f) * T.field V f =
       c • (1 : Module.End ℂ T.U.smooth)
 
 def Silent (V : T.L) (O : Set E4) : Prop :=
@@ -29,13 +29,13 @@ def Silent (V : T.L) (O : Set E4) : Prop :=
 def punctured (m : ℝ) : Set E4 := Metric.ball (0 : E4) (m/2) \ {0}
 
 theorem mirror {f : Test} (k : HasCompactSupport (symbol f)) :
-    HasCompactSupport (symbol (cj f)) ∧
-    ∀ p ∈ tsupport (symbol (cj f)), -p ∈ tsupport (symbol f) := by
+    HasCompactSupport (symbol (TransferSupport.cj f)) ∧
+    ∀ p ∈ tsupport (symbol (TransferSupport.cj f)), -p ∈ tsupport (symbol f) := by
   have comp := (show IsCompact (tsupport (symbol f)) from k).image
     (continuous_neg : Continuous (fun p : E4 => -p))
-  have sub : tsupport (symbol (cj f)) ⊆ (fun p : E4 => -p) '' tsupport (symbol f) := by
+  have sub : tsupport (symbol (TransferSupport.cj f)) ⊆ (fun p : E4 => -p) '' tsupport (symbol f) := by
     refine closure_minimal (fun p hp => ?_) comp.isClosed
-    change symbol (cj f) p ≠ 0 at hp
+    change symbol (TransferSupport.cj f) p ≠ 0 at hp
     rw [symbol_cj] at hp
     exact ⟨-p,subset_tsupport _ (fun e => hp (by rw [e,map_zero])),neg_neg p⟩
   refine ⟨comp.of_isClosed_subset (isClosed_tsupport _) sub,?_⟩
@@ -90,14 +90,14 @@ theorem upward (h : SYM T) (L : E4 →ₗ[ℝ] ℝ) (pos : ∀ p ∈ forwardCone
     {f : Test} (k : HasCompactSupport (symbol f)) (normal : Normal T V f)
     (up : ∀ p ∈ tsupport (symbol f), 0 < L p) : T.field V f = 0 := by
   obtain ⟨kc,sc⟩ := mirror k
-  have a : Normal T (T.star V) (cj f) := by
+  have a : Normal T (T.star V) (TransferSupport.cj f) := by
     unfold Normal
     rw [(Proof.AdjointAlgebra Proof.RealFormDense T h).1 V,
-      show cj (cj f) = f from by ext x; simp [cj_apply]]
+      show TransferSupport.cj (TransferSupport.cj f) = f from by ext x; simp [TransferSupport.cj_apply]]
     exact Eq.symm normal
   have z := downward h L pos kc a (fun p hp => by simpa using up _ (sc p hp))
   refine LinearMap.ext fun v => Move.ext_weak T.U fun w => ?_
-  rw [h.field_star V f (cj f) (cj_apply f),z]
+  rw [h.field_star V f (TransferSupport.cj f) (TransferSupport.cj_apply f),z]
   simp
 
 theorem ts_mono {f g : Test} (z : ∀ p, symbol g p = 0 → symbol f p = 0) :

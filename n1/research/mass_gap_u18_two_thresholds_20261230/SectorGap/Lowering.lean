@@ -1,5 +1,6 @@
 import SectorGap.TwoFilters
 import SectorGap.Projection
+import GoT.Proof.EnergyDense
 
 /-!
 # A normal lowering operator vanishes
@@ -47,12 +48,12 @@ theorem vacuum_hole {S : Set E4} (sp : T.U.SpectrumIn S) (V : T.L) {f : Test}
       (T.field V (tr x b) T.Ω : T.H) := by
     have m := Move.move_field h V b x T.Ω
     rw [show T.U.move x T.Ω = T.Ω from Subtype.ext (h.vacuum_trans x)] at m
-    exact m
+    exact congrArg Subtype.val m
   change elt V w T.Ω f = ⟪(w : T.H),(0 : T.U.smooth).val⟫_ℂ
   rw [← z]
   have t := congrArg (fun v : T.H => ⟪(w : T.H),v⟫_ℂ) (sp f miss (T.field V b T.Ω))
   dsimp only at t
-  rw [← inner_integral (T.U.smear_integrable f (T.field V b T.Ω))] at t
+  rw [← integral_inner (T.U.smear_integrable f (T.field V b T.Ω))] at t
   simp only [inner_smul_right,a] at t
   exact t
 
@@ -103,15 +104,15 @@ theorem lower {d : ℝ} (V : T.L) {f : Test} (k : HasCompactSupport (symbol f))
 /-- A field commuting with its formal adjoint, with the vacuum
 commutator already shown to vanish. -/
 def Normal (T : Theory) (V : T.L) (f : Test) : Prop :=
-  T.field V f * T.field (T.star V) (cj f) = T.field (T.star V) (cj f) * T.field V f
+  T.field V f * T.field (T.star V) (TransferSupport.cj f) = T.field (T.star V) (TransferSupport.cj f) * T.field V f
 
 include h in
 theorem descend {V : T.L} {f : Test} (norm : Normal T V f) (v : T.U.smooth)
     (twice : T.field V f (T.field V f v) = 0) : T.field V f v = 0 := by
   let X := T.field V f
-  let Y := T.field (T.star V) (cj f)
+  let Y := T.field (T.star V) (TransferSupport.cj f)
   have t (u w : T.U.smooth) : ⟪(w : T.H),(X u : T.H)⟫_ℂ =
-      ⟪(Y w : T.H),(u : T.H)⟫_ℂ := h.field_star V f (cj f) (cj_apply f) u w
+      ⟪(Y w : T.H),(u : T.H)⟫_ℂ := h.field_star V f (TransferSupport.cj f) (TransferSupport.cj_apply f) u w
   have eq : X (Y (X v)) = 0 := by
     change (X * Y) (X v) = 0
     rw [show X * Y = Y * X from norm]
@@ -120,11 +121,11 @@ theorem descend {V : T.L} {f : Test} (norm : Normal T V f) (v : T.U.smooth)
   have z : Y (X v) = 0 := by
     apply Subtype.ext
     change (Y (X v) : T.H) = 0
-    apply inner_self_eq_zero.mp
+    apply (inner_self_eq_zero (𝕜 := ℂ)).mp
     rw [← t,eq,Submodule.coe_zero,inner_zero_right]
   apply Subtype.ext
   change (X v : T.H) = 0
-  apply inner_self_eq_zero.mp
+  apply (inner_self_eq_zero (𝕜 := ℂ)).mp
   rw [t,z,Submodule.coe_zero,inner_zero_left]
 
 include h in
@@ -147,17 +148,17 @@ theorem normal_down (pos : ∀ p ∈ forwardCone, 0 ≤ L p)
       refine ih _ ?_
       have e := lower h L V k drop hv
       rwa [show ((n + 1 : ℕ) : ℝ) * d - d = n*d by push_cast; ring] at e
-  have kill (w : T.U.smooth) : T.field (T.star V) (cj f) w = 0 := by
+  have kill (w : T.U.smooth) : T.field (T.star V) (TransferSupport.cj f) w = 0 := by
     refine test_low h (fun E _ v hv => ?_)
     let u : T.U.smooth := ⟨v,low_le_smooth T.U h.spectrum E hv⟩
     obtain ⟨b,hb,_,one,_⟩ := exists_low_cutoff (lt_add_one E)
     obtain ⟨n,below⟩ := below_some L d hd u b hb
       (smear_low_eq_self T.U isClosed_forwardCone subset_rfl h.spectrum hv b one)
-    have z := h.field_star V f (cj f) (cj_apply f) u w
+    have z := h.field_star V f (TransferSupport.cj f) (TransferSupport.cj_apply f) u w
     rw [small n u below,Submodule.coe_zero,inner_zero_right] at z
-    rw [← inner_conj_symm,← show 0 = ⟪(T.field (T.star V) (cj f) w : T.H),v⟫_ℂ from z,map_zero]
+    rw [← inner_conj_symm,← show 0 = ⟪(T.field (T.star V) (TransferSupport.cj f) w : T.H),v⟫_ℂ from z,map_zero]
   refine LinearMap.ext fun v => Move.ext_weak T.U fun w => ?_
-  rw [h.field_star V f (cj f) (cj_apply f),kill]
+  rw [h.field_star V f (TransferSupport.cj f) (TransferSupport.cj_apply f),kill]
   simp
 
 end SectorGap.Frequency
