@@ -1,0 +1,8 @@
+Strict actual native stored-face selector count verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean 4.32.0 commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35; exact pinned Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualStoredFaceSelectorPrice851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v15.log" 2>&1.
+Observed EXIT=0 session40241, four standard axiom reports (first two [propext, Quot.sound], last two [propext, Classical.choice, Quot.sound]). No linter disabled. Explicit omit unnecessary NeZero in finite-coordinate anchor injection, actual Fin n to ZMod n via nat mod eq below n. Oriented face map includes exact two native Fin4 axis indices, actual plaquetteGroup U1 chord. Whole native and injectively restricted actual F roster count by same-level true native selector distance, not arbitrary face injectivity assumption on actual stored tuple; restricted map explicitly embeds F.
+Source SHA256 0b38c4996a794b79f2c513f8bf5654c1e804b7d18c2c6126da5045be9a7a500b
+Log SHA256 1d99acf07ab843e228bcd187eef27e9fc525080b3fb298b9a93843896fb02689
+Object SHA256 dab7d2b0934ae4a496f532635e5781b862396c376c621e83cc83de36e2c9bbf4
+Actual native whole/restricted failed-selector witness charge t²|failed|≤256²(max(1,rsel))⁴ tΣtrue strong r. Fixed native fine same-level geometry, no coarse L⁴ inflated count; local H2 same-owner inclusion and transported loss separate pending strict aggregate. No score.
