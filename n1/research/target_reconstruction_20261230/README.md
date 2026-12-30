@@ -20,7 +20,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `TargetOps`, `TargetWightman` | the 18 labels are an instance; the general clauses give `Paper.IsWightman` | 20 | `TargetReconstruction/TargetLabels/{Ops,Wightman}.lean` |
 | `InteractionFromEuclidean` | the logarithm of the two-point function and one Euclidean Wick defect give `Paper.Interacting` | 22 | no |
 | `OneSequence` | from limits of cutoff and period one diagonal sequence | 16, 30 | `TargetReconstruction/OneSequence.lean` |
-| `Sectors` | a theory with several vacua is an average of theories with one vacuum; linear equations between fields pass to almost every one | 21 | no |
+| `Sectors` | a theory with several vacua is an average of theories with one vacuum; linear equations between fields pass to almost every one | 21 | `TargetReconstruction/VacuumSectors.lean` |
 | `SectorCharges` | so do supercharges (needed only if Steps 28–30 are done before the decomposition) | 21 | no |
 | `SectorIdentities` | a finite combination of products of smeared fields that vanishes on the domain vanishes in almost every sector, with one null set for a separable family of test functions | 21, 28 | `TargetReconstruction/Identities.lean` |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
@@ -64,3 +64,19 @@ from Step 17, whose cone comes from the charges, so **`Reconstruction` must not 
 To compile the theorem and everything under it (213 modules):
 
     LEAN=<lean 4.32.0> LEAN_PATH=<library directories of the project of #1639> J=16 python3 compile.py OUT
+
+## `Sectors`
+
+```lean
+theorem TargetReconstruction.sectors : Sectors
+```
+
+It has no hypotheses. The statement is about a theory with `Wightman` and `Regular`, as `Reconstruction` gives it, and with countably many independent
+labels. That the lattice limit is such a theory is not shown here.
+
+- `TargetReconstruction/VacuumSectors/` is new: the change to the coordinates of the older packages and back, the sectors with their bounds, and the
+  clauses `average`, `bounded`, `smeared`, `part`, `equation` of `Decomposes`.
+- The decomposition of the state, the one vacuum of a sector and the Lorentz invariance of a sector are in `donors/`: further modules that are on main in
+  Lean 4.19, ported in the same way.
+
+To compile it: `compile.py` as above, with the module name `TargetReconstruction.VacuumSectors` after `OUT`.
