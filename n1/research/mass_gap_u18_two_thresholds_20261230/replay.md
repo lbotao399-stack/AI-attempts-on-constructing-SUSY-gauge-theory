@@ -20,7 +20,7 @@ including the following commits.
 | Early statement and decomposition for the historical review | `5e0a80ac9646c4de27b73fde7bcdbe25926dc53e` and `3b4b143103c9c123521f2939e79d91f960b9a9ae` |
 | Native circle endpoint and its source manifest | `87ad622d2ea42bf9364c64fb61274cfc7c801cbb` |
 | Positive mass and finite words | `9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5` |
-| Active lattice decomposition, reconstruction, open leaves and registry | `252a5a90688b8017616e6f82b0016a837a10f8da` |
+| Active lattice decomposition, reconstruction, open leaves and registry | `054078e2c41532315882e23cc7970c1adfa3d2df` |
 
 The staging code compares the GoT Lean files, verifier and compiler
 inputs across the two builds. It checks the original
@@ -51,7 +51,7 @@ the following suffices once the packages are present.
 
 ```sh
 here=$PWD
-(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt"))
+(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") Mathlib.LinearAlgebra.Charpoly.Basic)
 python3 -I -B -W error -u verify.py --fresh --compact --jobs 4 --out /tmp/sector-compact
 python3 -I -B -W error -u verify.py --replay-only /tmp/sector-compact --compact --jobs 4
 ```
@@ -63,13 +63,36 @@ build only in the ungrouped version. Scripts check the staged sources
 for `--replay-only`, but objects used for elaboration should be from
 a trusted build. A clean `--fresh` run avoids this reliance.
 
+Two optional switches can accompany either build or replay. For example,
+
+```sh
+python3 -I -B -W error -u verify.py --compact --shared-reports --compiled-reader \
+    --replay-only /tmp/sector-compact
+```
+
+* `--shared-reports` traverses the dependencies specified in Lean
+  4.19.0's `Lean/Util/CollectAxioms.lean`. Starting from each axiom
+  in the union it follows reverse edges to find all requests reaching
+  it, including through cycles. The output includes an axiom list for
+  each requested name. A pilot compared the resulting sets with Lean's
+  `#print axioms` for twelve core names and four application results.
+  All sixteen agreed across five different sets. Omitting this switch
+  uses literal commands for the individual pass.
+* `--compiled-reader` uses the pinned Linux `lean` and `leanc` to
+  compile the reader itself, including the replay driver. It provides a
+  stack limit of at least 256 MiB for this process. The usual 8 MiB
+  failed during a trial load. Omitting this switch uses `lean --run`.
+  In both cases the kernel checks the proof terms, and the same
+  rejection of native proof shortcuts applies.
+
 ## What the compact build changes
 
 [compact.py](compact.py) retains every new module separately and
 groups older modules by [groups.txt](groups.txt). It validates the
 partition, preserves intra-group order, wraps each member in a section
 and checks the redirected import graph. Whole-Mathlib imports use
-[the submodule manifest](mathlib.txt) and the one blanket tactic import
+[the submodule manifest](mathlib.txt), with the additional characteristic
+polynomial import for `MatrixFlow` in `compact.LOCAL`. The blanket tactic import
 is narrowed. The source and dependency checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing
 can decrease it. Successful replay here would certify this build.

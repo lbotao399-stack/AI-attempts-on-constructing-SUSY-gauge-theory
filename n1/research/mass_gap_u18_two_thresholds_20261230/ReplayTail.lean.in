@@ -30,6 +30,7 @@ def needed := [
   `SectorGap.mass_interval, `PositiveMass.radius, `PositiveMass.Uniform.corr,
   `SectorGap.fixed_period, `SectorGap.Agrees.transport, `SectorGap.Completed.zero,
   `SectorGap.agree_of_plain, `SectorGap.UV.paths, `SectorGap.UV.charge_facts,
+  `LatticeOpen.square_of_frame, `Recon.squareNotClosed, `Recon.squareNotClosed_of,
   `SectorGap.UV.incompatible, `SectorGap.UV.multiplet, `SectorGap.UV.anomaly,
   `SectorGap.Probe.cut_iff, `SectorGap.Probe.pair_limit, `SectorGap.Probe.seen_iff,
   `SectorGap.Probe.no_slow, `SectorGap.Probe.Slow.tail, `LatticeDag.Flow.small_component,
@@ -118,8 +119,60 @@ def otherRoute := [
   `LatticeDag.NameList.chargeLeaves_of_core, `LatticeDag.Charges.currentMultiplet_of_leaves,
   `SectorGap.runningSectors, `SectorGap.collisionSectors, `SectorGap.usual, `SectorGap.named_of_leaves]
 
+/- Edges of Lean 4.19.0 Lean/Util/CollectAxioms.lean, on the raw
+   constants loaded above. A separate kernel check still traverses
+   the larger closure including mutual declarations. -/
+def reportChildren : ConstantInfo → Array Name
+  | .defnInfo v   => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .thmInfo v    => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .opaqueInfo v => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .ctorInfo v   => v.type.getUsedConstants
+  | .recInfo v    => v.type.getUsedConstants
+  | .inductInfo v => v.type.getUsedConstants ++ v.ctors.toArray
+  | .axiomInfo _ | .quotInfo _ => #[]
+
+/-- Compute the same reachability relation for all roots at once.
+The reverse search handles cycles without assuming an ordering of
+mutual declarations. A missing dependency is always an error. -/
+def individualReports (s : Loaded) (roots : List Name) : IO Unit := do
+  if roots.isEmpty then return
+  let mut pending := roots.toArray
+  let mut found : Std.HashSet Name := {}
+  let mut parents : Std.HashMap Name (List Name) := {}
+  let mut axs := #[]
+  while !pending.isEmpty do
+    let n := pending.back!
+    pending := pending.pop
+    if found.contains n then continue
+    found := found.insert n
+    let some c := s.info[n]? | refuse s!"missing report dependency {n}"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false do
+        refuse s!"report uses axiom {n}"
+      axs := axs.push n
+    for k in reportChildren c do
+      let others := parents.getD k []
+      parents := parents.insert k (n :: others)
+      if !found.contains k then pending := pending.push k
+  let mut reaches := #[]
+  for ax in axs.qsort Name.lt do
+    let mut todo := #[ax]
+    let mut used : Std.HashSet Name := {}
+    while !todo.isEmpty do
+      let k := todo.back!
+      todo := todo.pop
+      if used.contains k then continue
+      used := used.insert k
+      for n in parents.getD k [] do todo := todo.push n
+    reaches := reaches.push (ax, used)
+  for n in roots do
+    let use := (reaches.filter fun p => p.2.contains n).map Prod.fst
+    IO.println s!"individual report {n} {use.toList}"
+  IO.println s!"individual reports: {roots.length} names, {found.size} constants"
+  (← IO.getStdout).flush
+
 def main (args : List String) : IO UInt32 := do
-  let stage :: apart :: list :: reports :: folded :: core :: libraries := args | refuse "wrong arguments"
+  let stage :: apart :: list :: reports :: folded :: individual :: core :: libraries := args | refuse "wrong arguments"
   let modules ← IO.FS.lines list
   let verified := modules.foldl (fun s l => s.insert l.toName) ({} : NameSet)
   let extra := (← IO.FS.lines reports).toList.map String.toName
@@ -136,9 +189,11 @@ def main (args : List String) : IO UInt32 := do
   -- direct closure. The raw loader and the closed axiom allowlist are
   -- identical. No proof is replaced by a certificate from this pass.
   let deferred := (← IO.FS.lines folded).toList.map String.toName
-  unless deferred.isEmpty do
+  let requests := (← IO.FS.lines individual).toList.map String.toName
+  unless requests.isEmpty && deferred.isEmpty do
     let ((), audit) ← (do
       for m in modules do load path m.toName).run s
+    individualReports audit requests
     let names ← closure audit.info deferred
     let mut seen := #[]
     for (n, c) in names.toList do

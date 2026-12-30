@@ -1,4 +1,5 @@
 import LatticeOpen.Act
+import LatticeOpen.Final
 import SectorGap.Contract
 import Recon.Proof.WordSpace
 import Recon.Proof.PoincareAction
@@ -120,7 +121,8 @@ theorem limit {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
     star pa named l.list.mirror l.list.odd l.ward
   exact ⟨outer,t.loc,t.null,t.same,t.stress,t.spin,t.square,t.half,
     LatticeOpen.chargesAct facts discharge.closed chosen small.facts t.frame,
-    Recon.smallCluster facts chosen sep t.expand,t.charge,t.frame,t.notClosed,t.expand,
+    Recon.smallCluster facts chosen sep t.expand,t.charge,t.frame,
+    LatticeOpen.square_of_frame facts chosen named l.list.dims t.frame,t.expand,
     UV.mixed_to_sectors (fieldOperators_of_leaves facts fields chosen) t.ranks⟩
 
 end

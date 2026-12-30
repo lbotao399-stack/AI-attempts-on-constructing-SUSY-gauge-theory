@@ -23,6 +23,10 @@ HERE = Path(__file__).resolve().parent
 HEADER = rb"^import ([\w.]+)[ \t]*$"
 GROUP = "Batch.B"
 SUBSET = "SectorImports"
+# Submodules needed only to narrow a particular whole-Mathlib import.
+LOCAL = {
+    "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
+}
 
 
 def check(condition, message):
@@ -70,8 +74,13 @@ def narrow(texts):
         for name, source in texts.items()
     }
     changed[SUBSET] = "".join(f"import {m}\n" for m in modules).encode()
+    for name, extra in LOCAL.items():
+        check(b"import Mathlib\n" in texts[name], f"expected whole Mathlib in {name}")
+        check(all(re.fullmatch(r"Mathlib(\.\w+)+", m) for m in extra), "invalid local import")
+        changed[name] = "".join(f"import {m}\n" for m in extra).encode() + changed[name]
     required = {m for t in changed.values() for m in imports(t) if m.split(".")[0] == "Mathlib"}
-    check(required == set(modules), f"unlisted imports {required - set(modules)}")
+    expected = set(modules).union(*LOCAL.values())
+    check(required == expected, f"unlisted imports {required - expected}")
     return changed
 
 
@@ -140,7 +149,7 @@ def libraries(got, texts):
         lib = directory / ".lake/build/lib/lean"
         if lib.is_dir():
             paths.append(lib.resolve())
-    for m in imports(texts[SUBSET]):
+    for m in sorted(set(imports(texts[SUBSET])).union(*LOCAL.values())):
         obj = Path(*m.split(".")).with_suffix(".olean")
         check(sum((d / obj).is_file() for d in paths) == 1, f"missing or ambiguous {m}")
     return paths

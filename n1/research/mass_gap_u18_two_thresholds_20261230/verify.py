@@ -6,6 +6,9 @@ uses a trusted earlier --out of the pinned GoT verifier, --replay-only DIR
 reads a previous application --out. All three run the axiom and kernel checks.
 --compact optionally groups older dependencies and uses individual Mathlib
 imports. This is a different build with the same kernel checks.
+--shared-reports gives per-name results from a raw traversal of the
+CollectAxioms edges in one pass. The replay kernel is unchanged.
+--compiled-reader compiles the replay program with the pinned Linux leanc.
 The contract is conditional. Never supply untrusted objects.
 """
 
@@ -35,7 +38,7 @@ U01 = RESEARCH / "mass_gap_u01_finite_input_20261228"
 GREF = "3eff9b49f71c7342e4506a3a77fe5f5326bd45fb"
 SREF = "5e0a80ac9646c4de27b73fde7bcdbe25926dc53e"
 DREF = "3b4b143103c9c123521f2939e79d91f960b9a9ae"
-VREF = "252a5a90688b8017616e6f82b0016a837a10f8da"
+VREF = "054078e2c41532315882e23cc7970c1adfa3d2df"
 OPEN_LEAVES = RESEARCH / "lattice_gap_open_20261230"
 SECTOR = RESEARCH / "mass_gap_u19_physical_sector_20261230"
 ODD = RESEARCH / "mass_gap_h1_odd_curl_from_circles_20261229"
@@ -50,7 +53,7 @@ SUPPLIERS = {
     RESEARCH / "flux_real_time_20261230": "79e5025dd080069e9e02990f7629f076cadb0424",
     RESEARCH / "limit_form_bounded_20261230": "70d458ef236f36638cc08ed097cf2799bb0f90e8",
     RESEARCH / "point_forms_20261230": "5842333f28c2097bf69e71ad0b438e96dad6c350",
-    RESEARCH / "reconstruction_leaves_20261230": "a30c685cfc861ea826307552c58e9a345879653f",
+    RESEARCH / "reconstruction_leaves_20261230": "e7206bd6e9aa81b12c18fcd69034c9b35146425f",
     RESEARCH / "schwartz_kernel_20261230": "5481c1451d319e8273ec60c49e99ee359446de2a",
     RESEARCH / "sector_charges_20261230": "585d864ca8bd2d8556d4fc659a65be57dd6f4cd9",
     RESEARCH / "sector_root_20261230": "880639681d90bc6373bf18bf43153721076799e2",
@@ -64,8 +67,8 @@ PINS = {
     MREF: {MASS: "9ca868077d4406257d24ef157776b3c57684b583"},
     EREF: {ODD: "625fdef421edd089a88d19369422d2277f91260d"},
     VREF: {**SUPPLIERS, LOCK.parent: "58eb522ed83bb7cb5af5669f501eaa95b0cebbf4",
-           OPEN_LEAVES: "f56c0af980ddde41dab8cdb4d0c7a8bfa59a2669",
-           SECTOR: "d9d5c85b3ec62d9e7b268934ba67c8eae869cca5", ST: STATEMENT_TREE, DAG: "dc44dad5ebe6ddd0b536436c5b34693a7462d5cf",
+           OPEN_LEAVES: "015200bd74982362923e57dce65a6a3dbecbea77",
+           SECTOR: "d9d5c85b3ec62d9e7b268934ba67c8eae869cca5", ST: STATEMENT_TREE, DAG: "4ac155b7df065187d3783d177cf6a4343916ae56",
            U01: "1c063f8c5f788656b0dcb5568954df15ffc997f4",
            GOT: "96ee8624d2fc89d028339c4736f89605632ac6b6"},
     GREF: {GOT: "0a84f99e3eb9dac92998b5676a9f9d98fe19dc12",
@@ -568,11 +571,15 @@ def build(got, lean, libs, stage, texts, deps, jobs, given):
     print(f"PASS {count} project modules built with --trust=0.", flush=True)
 
 
-def axiom_check(statement, got, lean, libs, stage, files, more_names, keep, jobs):
-    """Check the full statement and map name lists and every additional report."""
+def requested(statement, more_names):
     names = ["LatticeGap." + n for n in statement.THEOREMS]
     names.extend(n if n.startswith("LatticeGap.") else "LatticeMap." + n for n in statement.MAP)
     names.extend(more_names)
+    return names
+
+
+def axiom_check(statement, got, lean, libs, stage, files, names, keep, jobs):
+    """Check the full statement and map name lists and every additional report."""
     text = "".join(f"import {n}\n" for n in files if not n.startswith(("XuGap.", "CommonRing.")))
     env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
     env.update(LEAN_PATH=os.pathsep.join(map(str, [stage, *libs])), LEAN_NUM_THREADS="1")
@@ -598,7 +605,39 @@ def axiom_check(statement, got, lean, libs, stage, files, more_names, keep, jobs
     print(f"PASS {len(names)} reports. Axioms {', '.join(sorted(used))}.", flush=True)
 
 
-def replay(got, lean, libs, stage, texts, own_names, keep, deferred):
+def check_individual(out, names):
+    if not names:
+        return
+    rows = re.findall(r"^individual report (\S+) \[([^\]]*)\]$", out, re.M)
+    ensure([name for name, _ in rows] == names, "missing or reordered reports")
+    used = {item.strip() for _, body in rows if body for item in body.split(",")}
+    ensure(used <= {"propext", "Classical.choice", "Quot.sound"}, "shared reports contain axioms")
+    print(f"PASS {len(rows)} individual reports. Axioms {', '.join(sorted(used))}.", flush=True)
+
+
+def reader_process(cmd, temp, runtime, compiled):
+    """The compiled raw loader can exceed the usual 8 MiB stack on Linux."""
+    def start():
+        return subprocess.Popen(cmd, cwd=temp, env=runtime, text=True, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT)
+
+    if not compiled:
+        return start()
+    import resource
+    limit = resource.RLIMIT_STACK
+    soft, hard = resource.getrlimit(limit)
+    target = 256 * 1024 ** 2
+    if soft == resource.RLIM_INFINITY or soft >= target:
+        return start()
+    ensure(hard == resource.RLIM_INFINITY or hard >= target, "use --run mode or raise stack limit")
+    resource.setrlimit(limit, (target, hard))
+    try:
+        return start()
+    finally:
+        resource.setrlimit(limit, (soft, hard))
+
+
+def replay(got, lean, libs, stage, texts, own_names, keep, deferred, individual=(), compiled=False):
     """Recompile the contract, load raw data and replay the proof plus auxiliary results."""
     program = (got.HERE / "Replay.lean").read_bytes()
     ensure(hashlib.sha256(program).hexdigest() == got.REPLAY_SHA, "unexpected replay kernel")
@@ -622,12 +661,29 @@ def replay(got, lean, libs, stage, texts, own_names, keep, deferred):
         (temp / "modules.txt").write_text("".join(n + "\n" for n in sorted(texts)))
         (temp / "checks.txt").write_text("".join(n + "\n" for n in sorted(own_names)))
         (temp / "folded.txt").write_text("".join(n + "\n" for n in deferred))
-        cmd = [lean, "--run", "Replay.lean", stage, apart, "modules.txt", "checks.txt", "folded.txt",
-               lean.parents[1] / "lib/lean", *libs]
-        code, out = got.run(cmd, temp, dict(plain, LEAN_ABORT_ON_PANIC="1"))
-    print(out, flush=True)
+        (temp / "individual.txt").write_text("".join(n + "\n" for n in individual))
+        driver = [lean, "--run", "Replay.lean"]
+        lib = lean.parents[1] / "lib/lean"
+        runtime = dict(plain, LEAN_ABORT_ON_PANIC="1")
+        if compiled:
+            for args in ([lean, "-j1", "--trust=0", "-c", "Replay.c", "Replay.lean"],
+                         [lean.with_name("leanc"), "-leanshared", "-O1", "-o", "Replay", "Replay.c",
+                          "-Wl,-lleanshared"]):
+                code, log = got.run(args, temp, runtime)
+                ensure(code == 0, log[-3000:])
+            driver = [temp / "Replay"]
+            runtime["LD_LIBRARY_PATH"] = str(lib)
+        cmd = [*driver, stage, apart, "modules.txt", "checks.txt", "folded.txt", "individual.txt", lib, *libs]
+        lines = []
+        with reader_process(cmd, temp, runtime, compiled) as proc:
+            for line in proc.stdout:
+                print(line, end="", flush=True)
+                lines.append(line)
+            code = proc.wait()
+        out = "".join(lines)
     if keep:
         (stage / "replay.txt").write_text(out + "\n")
+    check_individual(out, individual)
     ensure(not deferred or f"aggregate reports: {len(deferred)} named constants," in out, "aggregate axiom reports")
     ensure(code == 0 and "\nreplay: the kernel accepts SectorGap.conditional : SectorGap.Claim," in out,
            "application kernel replay")
@@ -645,6 +701,10 @@ def main():
     parser.add_argument("--lean", default="lean")
     parser.add_argument("--compact", action="store_true",
                         help="use grouped dependencies with a reduced Mathlib import")
+    parser.add_argument("--shared-reports", action="store_true",
+                        help="compute individual axiom reports by shared graph traversal")
+    parser.add_argument("--compiled-reader", action="store_true",
+                        help="compile the Lean reader on Linux before replay")
     args = parser.parse_args()
     ensure(not (args.compact and args.objects), "a grouped build needs its own project objects")
     ensure(args.jobs > 0, "nonpositive worker count")
@@ -694,8 +754,11 @@ def main():
                 given_objects(args.objects.resolve(), dest, given)
                 print(f"Using {len(given)} previously compiled GoT objects.", flush=True)
             build(got, lean, libs, dest, texts, deps, args.jobs, given)
-        axiom_check(statement, got, lean, libs, dest, files, extra[1], args.out, args.jobs)
-        replay(got, lean, libs, dest, texts, own[1], args.out, deferred)
+        names = requested(statement, extra[1])
+        if not args.shared_reports:
+            axiom_check(statement, got, lean, libs, dest, files, names, args.out, args.jobs)
+        replay(got, lean, libs, dest, texts, own[1], args.out, deferred,
+               names if args.shared_reports else (), args.compiled_reader)
         print("PASS conditional application and auxiliary results. No unconditional lattice theorem.")
 
 

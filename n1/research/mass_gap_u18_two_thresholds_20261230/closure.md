@@ -52,7 +52,7 @@ one renormalization as required by `OneMap.Renorm`. The statements in
 | Separated functions | `PointInputs.labels, der, equations` | Rotation of labels, derivative estimates and field equations for the resulting functions |
 | Change of period | `TheoryInputs.loc, null, same` | Period derivative, null condition and identification of the expansion |
 | Charges | `stress, spin, square, half` | Stress Ward, current spin, R-square and half multiplet. The nontrivial action follows from the frame |
-| Ring | `charge, frame, notClosed, expand` | Lattice charge, short-distance frame, square obstruction and the expansion estimate |
+| Ring | `charge, frame, expand` | Lattice charge, short-distance frame and the expansion estimate. The proof of the frame must be independent of the curl identity |
 | Operator ranks | [`ranks : UV.MixedRanks P`](mixed-ranks.md) | Normalized mixed Gram tests for every label dimension with their small residuals and the correct free kernel |
 
 The last five rows use `Remaining`. Its `points` field must apply to
@@ -81,6 +81,7 @@ always means under the inputs in §1.
 | Words to functions | `UV.functions`, `Suppliers.points` | Separated smooth functions, chessboard input and lattice facts on them |
 | Functions to limits | `Suppliers.fields`, `UV.limits` | Word space, Poincaré action, real time fields, covariance and cyclicity, tube continuation and interchange used in the reconstruction |
 | Anomaly | `UV.paths`, `UV.incompatible`, `UV.charge_facts` | The qualitative finite test excludes simultaneous vanishing of the trace terms. Reflection rules out either one vanishing |
+| Square obstruction | `LatticeOpen.square_of_frame`, `Recon.squareNotClosed` (#2090) | Obtained from the same frame, label dimensions, field and Lorentz facts |
 | Charges and ring | `Suppliers.small`, `Suppliers.limit`, `UV.part_of_facts` | Free facts, scalar step, regular kernel, charges from labels, total from charge, linear dilation, outer decay and small cluster on the constructed limit |
 | Mixture to sectors | `Suppliers.vacua`, `Suppliers.discharge`, `UV.mixed_to_sectors`, `UV.null_of_sectors` | Disintegration, point products, smearing and continuation, sector rank control including the mixed null-field test |
 | Common mass prescription | `fixed_period`, `Agrees.transport`, `mass_interval` | Same limiting words and vacua at zero mass and throughout a permitted positive interval, with the original order of limits |

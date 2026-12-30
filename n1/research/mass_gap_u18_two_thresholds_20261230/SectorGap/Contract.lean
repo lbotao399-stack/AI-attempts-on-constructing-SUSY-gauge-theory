@@ -160,7 +160,6 @@ structure TheoryInputs (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : 
   -- the ring relation
   charge : RingSplit.LatticeCharge X E n
   frame : RingSplit.ShortDistanceFrame freeM P
-  notClosed : Ring.SquareNotClosed P
   expand : RingSplit.ExpansionBound P
   ranks : UV.MixedRanks P
 
