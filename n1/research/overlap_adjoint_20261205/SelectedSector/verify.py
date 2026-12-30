@@ -17,12 +17,12 @@ ROOT = RESEARCH.parents[1]
 PROJECT = RESEARCH / "mass_gap_formal_20261227"
 DONOR = "ef083efa9c08d5c0c2d8f20c0bf998b4bed200af"
 ROSTER = "f687604407277130d4df6f0cdd202b785987d886ada6a8c5893c053d6817ba6b"
-LOCAL = "8abdcbc6eb609753be8d7e2aa4c39403510ca26d975804b3520c1a7c73196b5a"
+LOCAL = "f54e092f50c571c709595676c597e826a0d5f5d589628507d5a73588bc5ee034"
 CHECKER = RESEARCH / "mass_gap_h1_native_point_transfer_20261228/verify.py"
 AUDITOR = "b28a57f1b7c5b5129cc742301b12580613c143301178e5212132a6f553992da1"
 LOCK = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-ROOTS = ("LargeHistory", "LatticeLetter", "NestedLimits", "PhysicalSchedule", "PrimaryHistory", "ScalarLimit", "SiteSigns")
-COUNTS = (330, 1567, 3215, 12290)
+ROOTS = ("LaplacePhase", "LargeHistory", "LatticeLetter", "NestedLimits", "PhysicalSchedule", "PrimaryHistory", "ScalarLimit", "SiteSigns")
+COUNTS = (331, 1571, 3216, 12294)
 EXTERNAL = {"Mathlib", "Lean", "Init", "Batteries", "Std", "Qq", "Aesop"}
 DECL = re.compile(r"(?m)^(?:noncomputable )?(?:theorem|lemma|def|abbrev|structure|inductive|class|instance) ([\w.']+)")
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|unsafe|partial|native_decide|run_tac|opaque)\b")
@@ -147,8 +147,9 @@ def libraries(project, mathlib_build):
                     lib = cached
         if name == "mathlib":
             require((lib / "Mathlib.olean").is_file(), "build the pinned full Mathlib library")
-        for prefix in ("XuGap", "SelectedSector", "LocalBounds", "D4Bridge", "EnergyPair",
-                       "MassGapBootstrap", "ChiralRootDescent", "JointCheck"):
+        prefixes = {line.partition("\t")[0].partition(".")[0]
+                    for line in (HERE / "donors.tsv").read_text().splitlines()}
+        for prefix in sorted(prefixes | {"SelectedSector", "JointCheck"}):
             require(not (lib / prefix).exists() and not (lib / (prefix + ".olean")).exists(),
                     f"project object in external library {lib}")
         libs.append(str(lib))
@@ -181,6 +182,25 @@ def specification(files, graph, reports, order, version):
     return keys
 
 
+def joint_reports(stage, env, flags, audit, names):
+    # A single file with over 11,000 commands overflowed the Lean 4.19
+    # stack on macOS. Each batch imports the *entire* assembled theory.
+    prelude = "".join(f"import SelectedSector.{m}\n" for m in ROOTS)
+    ordered = sorted(names)
+    results = []
+    for start in range(0, len(ordered), 384):
+        batch = ordered[start:start + 384]
+        text = prelude + "".join(f"#print axioms {x}\n" for x in batch)
+        joint = stage_source(stage, "JointCheck", text.encode())
+        data = run_lean(stage, env, [*flags, "-s65536", "-DElab.async=false", str(joint)])
+        check(audit, "JointCheck", data, set(batch))
+        results.append(data)
+        print(f"Joint {start + len(batch)}/{len(ordered)} reports", flush=True)
+    result = b"".join(results)
+    check(audit, "JointCheck", result, names)
+    return result
+
+
 def replay(stage, deps, resume, audit, files, graph, reports, order):
     logs = stage / "reports"
     logs.mkdir(exist_ok=resume)
@@ -208,11 +228,7 @@ def replay(stage, deps, resume, audit, files, graph, reports, order):
         if n % 20 == 0 or n == len(order):
             print(f"{n}/{len(order)} {m} ({rebuilt} built in this invocation)", flush=True)
     names = set().union(*reports.values())
-    text = "".join(f"import SelectedSector.{m}\n" for m in ROOTS)
-    text += "".join(f"#print axioms {x}\n" for x in sorted(names))
-    joint = stage_source(stage, "JointCheck", text.encode())
-    result = run_lean(stage, env, [*flags, str(joint)])
-    check(audit, "JointCheck", result, names)
+    result = joint_reports(stage, env, flags, audit, names)
     (logs / "JointCheck.log").write_bytes(result)
     print(f"PASS {len(order)} modules, {len(names)} individual + {len(names)} joint axiom "
           f"reports. Joint report SHA-256 {digest(result)}.", flush=True)
