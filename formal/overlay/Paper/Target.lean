@@ -1,4 +1,4 @@
-import Paper.Step03
+import Paper.Functional
 
 /-! # The target theorem
 
@@ -9,7 +9,7 @@ as a limit of lattice theories. This file contains definitions only. Section 1 u
 Conventions. Index `3` is time and `0,1,2` are space. The Minkowski form is `x₃y₃ - x₀y₀ - x₁y₁ - x₂y₂`. -/
 namespace Paper
 open Matrix Complex MeasureTheory Filter
-open scoped Topology SchwartzMap InnerProductSpace Matrix.Norms.L2Operator
+open scoped Topology ContDiff SchwartzMap InnerProductSpace Matrix.Norms.L2Operator
 noncomputable section
 
 /-! ## 1. The lattice theory -/
@@ -26,12 +26,12 @@ def berezin {N : ℕ+} : Grassmann N →ₗ[ℂ] ℂ :=
 def gaussian {N : ℕ+} (M : FieldOp N) : Grassmann N :=
   ∑ k ∈ Finset.range (Fintype.card (Component N) + 1), (k.factorial : ℂ)⁻¹ •
     ((1/2 : ℂ) • ∑ p, ∑ q, M p q • (gluino p * gluino q)) ^ k
-/-- A factor for each plaquette that vanishes when the plaquette is not close to one. -/
+/-- A factor for each plaquette that vanishes when the plaquette is not close to one. It is a smooth function of the
+trace, hence invariant under conjugation. -/
 structure IsCutoff (c : SU2 → ℝ) : Prop where
-  continuous : Continuous c
+  smooth : ∃ k : ℝ → ℝ, ContDiff ℝ ∞ k ∧ ∀ g, c g = k (trace g.val).re
   nonneg : ∀ g, 0 ≤ c g
   one : 0 < c 1
-  classFunction : ∀ g h, c (h * g * h⁻¹) = c g
   small : ∀ g, c g ≠ 0 → ‖g.val - 1‖ ≤ 1/1000
 /-- The Wilson weight `∏ₚ exp (β/2 · tr Uₚ) c(Uₚ)` with `β = 4/g²`. -/
 def wilsonWeight {N : ℕ+} (β : ℝ) (c : SU2 → ℝ) (U : GaugeField N) : ℝ :=
@@ -59,10 +59,12 @@ def Field.fermionic : Field → Prop
 /-- Color component `a` of the field strength at a gluino site, from one plaquette. -/
 def fieldStrength {N : ℕ+} (U : GaugeField (N*2)) (x : Lattice N) (ρ σ : Fin 4) (a : Fin 3) : ℂ :=
   trace (pauli a * (plaquette U (fineSite x) ρ σ).val) / (2*I)
-/-- The lattice version of each field. -/
+/-- The lattice version of each field. The constant `6` comes from the average over the auxiliary Gaussian field.
+With it subtracted, the lattice expectation value of each bilinear is zero, for the periods and gauge fields of
+`Paper.step11`. -/
 def latticeField {N : ℕ+} (x : Lattice N) (U : GaugeField (N*2)) : Field → Grassmann N
   | .bilinear u => ∑ α, ∑ β, ∑ a,
-      (chargeConj * ((1/2:ℂ) • (1 + (if u then 1 else -1 : ℂ) • gammaFive))) α β • (gluino (x,α,a) * gluino (x,β,a))
+      (chargeConj * ((1/2:ℂ) • (1 + (if u then 1 else -1 : ℂ) • gammaFive))) α β • (gluino (x,α,a) * gluino (x,β,a)) - 6 • 1
   | .strength ρ σ α => ∑ a, fieldStrength U x ρ σ a • gluino (x,α,a)
 
 /-- Space-time. -/
@@ -161,6 +163,8 @@ structure IsWightman (T : QuantumTheory) : Prop where
   /-- Fields at spacelike separation commute, or anticommute if both are fermionic. -/
   local_ : ∀ l m (f g : 𝓢(Space,ℂ)), (∀ x ∈ tsupport f, ∀ y ∈ tsupport g, lorentzForm (x-y) (x-y) < 0) → ∀ ψ,
     T.field l f (T.field m g ψ) = (open Classical in if l.fermionic ∧ m.fermionic then -1 else 1 : ℂ) • T.field m g (T.field l f ψ)
+  /-- The field strength is antisymmetric. -/
+  antisymmetric : ∀ ρ σ α f ψ, T.field (.strength ρ σ α) f ψ = -T.field (.strength σ ρ α) f ψ
   /-- `continued` is analytic in the tube, and its boundary values are the vacuum expectation values. -/
   analytic : ∀ {k} (l : Fin k → Field), DifferentiableOn ℂ (T.continued l) (tube k)
   boundary : ∀ {k} (l : Fin k → Field) (h : Fin k → 𝓢(Space,ℂ)),
@@ -184,13 +188,17 @@ def QuantumTheory.schwinger (T : QuantumTheory) {k : ℕ} (l : Fin k → Field) 
 def QuantumTheory.twoPoint (T : QuantumTheory) (Ω : T.domain) (f g : 𝓢(Space,ℂ)) : ℂ :=
   ⟪(Ω:T.H), T.field (.bilinear false) f (T.field (.bilinear true) g Ω)⟫_ℂ -
     ⟪(Ω:T.H), T.field (.bilinear false) f Ω⟫_ℂ * ⟪(Ω:T.H), T.field (.bilinear true) g Ω⟫_ℂ
-/-- The two-point function is not zero, and no power of the distance describes it at short distance. This excludes free
-theories, massless or massive, also for the products `F^a λ^a` of free fields, and scale invariant theories. -/
+/-- (1) The two-point function of the bilinear is not zero, and no power of the scale describes it at short distance.
+This excludes scale invariant theories, and the bilinears and the products `F^a λ^a` of free fields, massless or massive.
+(2) Some four-point function of the fields `F λ` is not given by the two-point functions. This excludes generalized free fields. -/
 def Interacting (T : QuantumTheory) : Prop :=
   ∀ Ω : T.domain, (Ω:T.H) = T.vacuum → (∃ f g, T.twoPoint Ω f g ≠ 0) ∧
-    ¬ ∃ (d : ℝ) (L : 𝓢(Space,ℂ) → 𝓢(Space,ℂ) → ℂ), (∃ f g, L f g ≠ 0) ∧ ∀ (f g : 𝓢(Space,ℂ)) (f' g' : ℝ → 𝓢(Space,ℂ)),
+    (¬ ∃ (d : ℝ) (L : 𝓢(Space,ℂ) → 𝓢(Space,ℂ) → ℂ), (∃ f g, L f g ≠ 0) ∧ ∀ (f g : 𝓢(Space,ℂ)) (f' g' : ℝ → 𝓢(Space,ℂ)),
       (∀ s > 0, ∀ x, f' s (s • x) = f x) → (∀ s > 0, ∀ x, g' s (s • x) = g x) →
-        Tendsto (fun s => (s ^ (-d) : ℝ) * T.twoPoint Ω (f' s) (g' s)) (𝓝[>] 0) (𝓝 (L f g))
+        Tendsto (fun s => (s ^ (-d) : ℝ) * T.twoPoint Ω (f' s) (g' s)) (𝓝[>] 0) (𝓝 (L f g))) ∧
+    ∃ (l : Fin 4 → Field) (f : Fin 4 → 𝓢(Space,ℂ)), (∀ j, (l j).fermionic) ∧
+      let v := fun s : List (Fin 4) => ⟪(Ω:T.H), T.word (s.map fun j => (l j,f j)) Ω⟫_ℂ
+      v [0,1,2,3] ≠ v [0,1] * v [2,3] - v [0,2] * v [1,3] + v [0,3] * v [1,2]
 /-- The supercurrent `S^μ_α = F_{ρσ} ((z γ^ρ γ^σ γ^μ + y γ^μ γ^ρ γ^σ) λ)_α`, smeared with `f`. The classical current has `y = 0`.
 Then `γ_μ S^μ = 0`, which holds only in a scale invariant theory. The second term is the anomaly. -/
 def QuantumTheory.supercurrent (T : QuantumTheory) (z y : ℂ) (μ α : Fin 4) (f : 𝓢(Space,ℂ)) : T.domain →ₗ[ℂ] T.domain :=

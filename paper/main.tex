@@ -31,7 +31,7 @@
 \renewcommand{\bottomfraction}{0.85}
 \renewcommand{\textfraction}{0.06}
 \renewcommand{\floatpagefraction}{0.85}
-\setlength{\parskip}{0.4pt plus 0.2pt}
+\setlength{\parskip}{0.2pt plus 0.2pt}
 \setlength{\parindent}{1.2em}
 \setlength{\intextsep}{6pt plus 2pt minus 2pt}
 \setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
@@ -198,7 +198,7 @@ Figure~\ref{fig:overview} summarizes the causal architecture by which our constr
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[
-  scale=0.93, transform shape,
+  scale=0.88, transform shape,
   font=\footnotesize,
   >=Stealth,
   stage/.style={draw=black!45, fill=white, rounded corners=1.5pt, line width=0.5pt, align=center, text width=4.25cm, inner sep=4.5pt},
@@ -251,7 +251,7 @@ U(a, A)\,\Omega_{\mathrm{vac}} = \Omega_{\mathrm{vac}}, \qquad P_\mu\,\Omega_{\m
 \begin{equation}\label{eq:thm-locality}
 \Phi_1(f_1)\,\Phi_2(f_2)\,\Psi = (-1)^{|\Phi_1|\,|\Phi_2|}\,\Phi_2(f_2)\,\Phi_1(f_1)\,\Psi \qquad (\Psi \in \mathcal{D}_{\mathrm{op}}).
 \end{equation}
-\item \textbf{Non-trivial short-distance scaling criterion:} Because $\mathcal{O}_\pm$ are composite bilinears whose connected smeared two-point functional $B(f,g) = \ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_-(f)\mathcal{O}_+(g)\Omega_{\mathrm{vac}}} - \ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_-(f)\Omega_{\mathrm{vac}}}\ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_+(g)\Omega_{\mathrm{vac}}}$ is nonvanishing already for free spinors, genuine interaction is characterized by $B \neq 0$ together with the absence of any real exponent $d \in \mathbb{R}$ and nonzero functional $L$ such that $\tau^{-d}B(f_\tau, g_\tau) \to L(f,g)$ as $\tau \to 0^+$ under rescaling $f_\tau(\tau x) = f(x)$, $g_\tau(\tau x) = g(x)$, reflecting asymptotic-freedom logarithmic running $r^{-6}(\log(\ell_{\mathrm{ref}}/r))^{-2}$ (see Milestone~22).
+\item \textbf{Non-trivial short-distance scaling and non-Gaussianity criterion:} Because $\mathcal{O}_\pm$ are composite bilinears whose connected smeared two-point functional $B(f,g) = \ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_-(f)\mathcal{O}_+(g)\Omega_{\mathrm{vac}}} - \ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_-(f)\Omega_{\mathrm{vac}}}\ip{\Omega_{\mathrm{vac}}}{\mathcal{O}_+(g)\Omega_{\mathrm{vac}}}$ is nonvanishing already for free spinors, genuine interaction is characterized by $B \neq 0$, absence of any real exponent $d \in \mathbb{R}$ and nonzero functional $L$ such that $\tau^{-d}B(f_\tau, g_\tau) \to L(f,g)$ as $\tau \to 0^+$ under rescaling $f_\tau(\tau x) = f(x)$, $g_\tau(\tau x) = g(x)$ (reflecting asymptotic-freedom logarithmic running $r^{-6}(\log(\ell_{\mathrm{ref}}/r))^{-2}$; see Milestone~22), and departure of at least one four-point function of $\mathcal{F}_{\rho\tau,\alpha}$ from antisymmetrized two-point Wick products (excluding generalized free fields).
 \item \textbf{Conserved anomalous-trace supercurrent:} In terms of the Minkowski Dirac matrices $\gamma_{\mathrm{M}}^4 = \gamma^4$ and $\gamma_{\mathrm{M}}^j = \ii\gamma^j$ ($j \in \{1,2,3\}$), there exist complex constants $z, y, w \in \mathbb{C}$ with $w \neq 0$ such that the renormalized local spinor current
 \begin{equation}\label{eq:thm-supercurrent}
 S^\mu_\alpha(x) = \sum_{\substack{\rho,\tau=1\\\mathrm{axes}}}^4\sum_{\substack{\beta=1\\\mathrm{spin}}}^4 \bigl(z\,\gamma_{\mathrm{M}}^\rho\gamma_{\mathrm{M}}^\tau\gamma_{\mathrm{M}}^\mu + y\,\gamma_{\mathrm{M}}^\mu\gamma_{\mathrm{M}}^\rho\gamma_{\mathrm{M}}^\tau\bigr)_\alpha{}^\beta\,\mathcal{F}_{\rho\tau,\beta}(x), \qquad \partial_\mu S^\mu_\alpha = 0,
@@ -292,7 +292,7 @@ Figure~\ref{fig:mesh-plaquette} depicts this two-scale link geometry and shows h
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left panel: 2x2 fine plaquettes inside 1 coarse gluino plaquette
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=none] (0,0) rectangle (3.2,3.2);
@@ -390,7 +390,7 @@ Figure~\ref{fig:brillouin-overlap} illustrates both the lifting of the Brillouin
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left panel: Brillouin zone corners (0,0), (pi,0), (0,pi), (pi,pi)
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!2, draw=black!65, line width=0.6pt] (0,0) rectangle (2.9,2.9);
@@ -462,7 +462,7 @@ In continuum and lattice path integrals alike, a complex or sign-indefinite ferm
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Mass continuation m=1 -> m=0 keeping Re z >= m > 0
   \begin{scope}[shift={(0,0)}]
     \draw[->, black!75, line width=0.6pt] (-0.4,0) -- (3.6,0) node[right] {$\operatorname{Re}\lambda(D_m)$};
@@ -528,7 +528,7 @@ For a generic integer index $\nu(U)$, this anomalous phase leaves unbroken solel
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Coarse cell decomposition of T^4 and S^7 section extension
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=black!70, line width=0.6pt] (0,0) rectangle (3.3,2.5);
@@ -624,7 +624,7 @@ We index renormalization-group levels from the finest bare lattice ($s = k,\ a_k
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: 3x3 fine cell block B(y) -> coarse site y
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (2.7,2.7);
@@ -747,7 +747,7 @@ To iterate Theorem~\ref{thm:step08-10} across arbitrarily many scales $k \to \in
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Gluon + ghost loop (+22/3)
   \begin{scope}[shift={(0,0)}]
     \draw[gluonline] (-2.1,0) -- (-0.68,0);
@@ -790,7 +790,7 @@ In four-dimensional gauge theory with quadratic Casimir $C_2(G)$ and Majorana re
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Linear growth of 1/g_s^2 with UV scale s
   \begin{scope}[shift={(0,0)}]
     \draw[->, black!75, line width=0.6pt] (0,0) -- (4.8,0) node[right] {level $s$};
@@ -855,7 +855,7 @@ Figure~\ref{fig:os-chessboard} illustrates how imaginary-time reflection across 
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Time reflection across x_4 = 0
   \begin{scope}[shift={(0,0)}]
     \fill[black!4] (0,1.25) rectangle (3.1,2.45);
@@ -998,7 +998,7 @@ where $v_\mu{}^A(y)$ symmetrizes $\frac{g}{2}\lambda_\beta{}^A C^{\beta\alpha}(\
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Four-plaquette clover stencil around odd site x
   \begin{scope}[shift={(0,0)}]
     \foreach \sx/\sy in {0/0, -1.25/0, -1.25/-1.25, 0/-1.25} {
@@ -1127,7 +1127,7 @@ with strict periodicity ($\Omega_3 = \Omega_4 = \mathbf{1}_2$) along axes $\mu =
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Antiperiodic torus Z_A (all seam signs -1 on gluino, breaks torus SUSY)
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (2.9,2.3);
@@ -1185,7 +1185,7 @@ With $e_{\mathrm{vac},s} = 0$ established in Lemma~\ref{lem:evac-zero}, we const
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: Spacetime shell flux q_a(E) around word E
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=blue!50!black, line width=0.75pt] (0,0) ellipse (1.85cm and 1.15cm);
@@ -1248,9 +1248,9 @@ completing the proof of Theorem~\ref{thm:main}.
 \subsection{Machine-Checked Target Specification and Quaternionic Flat-Toron Escape}
 \label{subsec:disc-formal}
 
-To make Theorem~\ref{thm:main} auditable without ambiguity in definitions or hidden hypotheses, the complete statement has been encoded in Lean~4 as the proposition \texttt{Paper.SuperYangMills} inside \texttt{Paper.Target}, resting exclusively on Mathlib and a self-contained dictionary of physical definitions ($N_{\mathrm{def}} = 60$, occupying $272$ lines of Lean source). An accompanying verification module \texttt{Paper.TargetTests} proves consistency theorems ($N_{\mathrm{test}} = 14$) certifying that the specification accepts relativistic supersymmetric structures while rejecting degenerate limits: Lorentz matrices preserve $g_{\mathrm{M},\mu\nu}$, the classical $z$-supercurrent is identically gamma-traceless (\texttt{test\_classical\_trace}), the superalgebra implies Hamiltonian positivity $\sum_{\substack{a\in\{+,-\}\\\mathrm{spin}}}(\norm{Q_a\Psi}^2 + \norm{\bar{Q}_{\dot{a}}\Psi}^2) = 4\operatorname{Re}\ip{\Psi}{P_4\Psi}$ (\texttt{test\_energy}), theories with vanishing chiral bilinears violate \texttt{Interacting} (\texttt{test\_zero\_rejected}), and every scale-invariant theory violates \texttt{Interacting} (\texttt{test\_scaling\_rejected}).
+To make Theorem~\ref{thm:main} auditable without ambiguity in definitions or hidden hypotheses, the complete statement has been encoded in Lean~4 as the proposition \texttt{Paper.SuperYangMills} inside \texttt{Paper.Target}, resting exclusively on Mathlib and a self-contained dictionary of physical definitions ($N_{\mathrm{def}} = 60$, occupying $280$ lines of Lean source). An accompanying verification module \texttt{Paper.TargetTests} proves consistency theorems ($N_{\mathrm{test}} = 15$) certifying that the specification accepts relativistic supersymmetric structures while rejecting degenerate limits: Lorentz matrices preserve $g_{\mathrm{M},\mu\nu}$, the classical $z$-supercurrent is identically gamma-traceless (\texttt{test\_classical\_trace}), the superalgebra implies Hamiltonian positivity $\sum_{\substack{a\in\{+,-\}\\\mathrm{spin}}}(\norm{Q_a\Psi}^2 + \norm{\bar{Q}_{\dot{a}}\Psi}^2) = 4\operatorname{Re}\ip{\Psi}{P_4\Psi}$ (\texttt{test\_energy}), theories with vanishing chiral bilinears violate \texttt{Interacting} (\texttt{test\_zero\_rejected}), every scale-invariant theory violates \texttt{Interacting} (\texttt{test\_scaling\_rejected}), and quasi-free Gaussian fermionic four-point functions violate \texttt{Interacting} (\texttt{test\_gaussian\_rejected}).
 
-In porting the machine-checked multiscale framework of chiral $\mathrm{SU}(5)$ gauge theory~\cite{chiral} to $\mathrm{SU}(2)$ with an adjoint Majorana gluino, Milestones~01--04, 06, 11, and~24 (Propositions~\ref{prop:step01}--\ref{prop:step03}, \ref{prop:step06-07}, and~\ref{prop:step24-25}, together with Theorems~\ref{thm:index} and~\ref{thm:step11}) compile from scratch under Lean's standard logical axioms (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}), as tabulated in Appendix~\ref{app:status}. Beyond the $\mathbb{Z}_4$ index replacement for center-protected chiral masslessness, a second structural difference between fundamental/chiral $\mathrm{SU}(5)$ and adjoint $\mathrm{SU}(2)$ arises on flat zero-mode backgrounds (\emph{torons}) on $T^4$: in $\mathrm{SU}(5)$ a discrete $\mathbb{Z}_5$ center multiplication shifts flat holonomies away from fermion zero modes, whereas $\mathbb{Z}_2 = \{\pm\mathbf{1}_2\} \subset \mathrm{SU}(2)$ acts trivially on $\operatorname{Ad}$.
+In porting the machine-checked multiscale framework of chiral $\mathrm{SU}(5)$ gauge theory~\cite{chiral} to $\mathrm{SU}(2)$ with an adjoint Majorana gluino, Milestones~01--04, 06, 07, 11, and~24 (Propositions~\ref{prop:step01}--\ref{prop:step03}, \ref{prop:step06-07}, and~\ref{prop:step24-25}, together with Theorems~\ref{thm:index} and~\ref{thm:step11}) compile from scratch under Lean's standard logical axioms (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}), as tabulated in Appendix~\ref{app:status}. Beyond the $\mathbb{Z}_4$ index replacement for center-protected chiral masslessness, a second structural difference between fundamental/chiral $\mathrm{SU}(5)$ and adjoint $\mathrm{SU}(2)$ arises on flat zero-mode backgrounds (\emph{torons}) on $T^4$: in $\mathrm{SU}(5)$ a discrete $\mathbb{Z}_5$ center multiplication shifts flat holonomies away from fermion zero modes, whereas $\mathbb{Z}_2 = \{\pm\mathbf{1}_2\} \subset \mathrm{SU}(2)$ acts trivially on $\operatorname{Ad}$.
 
 Figure~\ref{fig:toron-escape} depicts the continuous non-Abelian quaternion mechanism (kernel-checked in \texttt{YM.CF.Toron.Share}) that replaces center shifting on $\mathrm{SU}(2)$: whenever two torus Wilson holonomies $H_{\mathrm{hol}}, K_{\mathrm{hol}} \in \mathrm{SU}(2) \cong S^3$ both lie within tolerance $\delta/2$ ($\delta \le \frac{1}{8}$) of the harmful zero-trace equator $\frac{1}{2}\operatorname{Tr}H_{\mathrm{hol}} = 0$ (so $H_{\mathrm{hol}} = h_0\mathbf{1}_2 + \ii\sqrt{1-h_0^2}\,\vec{p}\cdot\vec{\sigma}$ and $K_{\mathrm{hol}} = k_0\mathbf{1}_2 + \ii\sqrt{1-k_0^2}\,\vec{q}\cdot\vec{\sigma}$ with $\abs{h_0}, \abs{k_0} < \delta/2$ and unit axes $\vec{p}, \vec{q} \in S^2$) and nearly commute in Frobenius norm ($\norm{H_{\mathrm{hol}}K_{\mathrm{hol}} - K_{\mathrm{hol}}H_{\mathrm{hol}}}_{\mathrm{F}} = \sqrt{\operatorname{Tr}(\abs{[H_{\mathrm{hol}},K_{\mathrm{hol}}]}^2)} \le \frac{1}{2}$) on a low-action background, Lagrange's quaternion identity forces their rotation axes into strict alignment,
 \begin{equation}\label{eq:disc-lagrange}
@@ -1260,7 +1260,7 @@ Applying a Haar-measure-preserving continuous rotation of angle $\delta$ along t
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.83]
   % Left: S^3 unit quaternion sphere with harmful equator Tr H = 0
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!4, draw=black!75, line width=0.8pt] (0,0) circle [radius=1.35cm];
@@ -1312,7 +1312,7 @@ Table~\ref{tab:status} records the verification status across all milestones of 
 \centering
 \scriptsize
 \setlength{\tabcolsep}{2.1pt}
-\renewcommand{\arraystretch}{0.87}
+\renewcommand{\arraystretch}{0.82}
 \caption{Verification status of the proof milestones across Sections~\ref{sec:lattice}--\ref{sec:susy}, comparing written analytical proofs against kernel-checked Lean~4 theorems.}
 \label{tab:status}
 \vspace{1pt}

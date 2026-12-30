@@ -27,7 +27,6 @@ GaugeFieldConstruction.ExalterNX
 GaugeFieldConstruction.FamousStockNX
 GaugeFieldConstruction.FestivalNX
 GaugeFieldConstruction.FlorinBowNX
-GaugeFieldConstruction.Gael
 GaugeFieldConstruction.GaspProfileNX
 GaugeFieldConstruction.GenteelNX
 GaugeFieldConstruction.GrassFleetNX
@@ -129,7 +128,6 @@ SatinThinParley
 SatinThinRawAndCenteredNovember5
 SatinThinRefinementReviewNovember5
 SatinThinResearchNovember5
-SatinThinSpan
 SatinThinSweep
 SatinThinWall
 SatinWorldRefinement
@@ -151,7 +149,6 @@ YM.CF.Brood.Sure
 YM.CF.Brood.Veep
 YM.CF.Brood.Work
 YM.CF.Buffered.Prize
-YM.CF.Coal.Veil
 YM.CF.Continuum.CandleRoom
 YM.CF.Continuum.CarnI
 YM.CF.Continuum.CarnJump
@@ -223,7 +220,6 @@ YM.CF.Song.Full
 YM.CF.Spark.Broil
 YM.CF.Spark.Day
 YM.CF.Spark.Shank
-YM.CF.Swell.Harp
 YM.CF.Tar.Dial
 YM.CF.Tar.Dome
 YM.CF.Tar.Epip
@@ -231,14 +227,11 @@ YM.CF.Tar.Seat
 YM.CF.Ups.Mid
 YM.CF.Ups.Weak
 YM.CF.Vale.Tour
-YM.CF.Vp929.Budget.Arith
-YM.CF.Vp929.Loan.Tide
 YM.CF.Vp929.Stage.Prepare
 YM.CF.Vp929.Use
 YM.SU5.Aria.Prima
 YM.SU5.Assay.FirstGuarantee
 YM.SU5.Assay.FirstSkies
-YM.SU5.Assay.Garden
 YM.SU5.Assay.Gold
 YM.SU5.Assay.Habit
 YM.SU5.Assay.LeftYarn
@@ -247,12 +240,9 @@ YM.SU5.Assay.NoShortcut
 YM.SU5.Assay.Protect
 YM.SU5.Assay.Swell
 YM.SU5.Assay.Weather
-YM.SU5.Cheer.Harp
-YM.SU5.FiniteGaugeData.Audit1102.Election
 YM.SU5.FiniteGaugeData.Reliance.Result
 YM.SU5.FiniteGaugeData.Signal.CurtainCall
 YM.SU5.FiniteGaugeData.Signal.Parachute
-YM.SU5.FiniteGaugeData.Signal.Polling
 YM.SU5.FiniteGaugeData.Signal.Sapphire
 YM.SU5.FiniteGaugeData.Tower.Diagnostic
 YM.SU5.FiniteGaugeData.Verified1101
@@ -299,7 +289,6 @@ YM.SU5.Relativistic.Consist
 YM.SU5.Relativistic.CorridorRaw
 YM.SU5.Relativistic.Courante
 YM.SU5.Relativistic.DockLinear
-YM.SU5.Relativistic.Harvest
 YM.SU5.Relativistic.MapEase
 YM.SU5.Relativistic.MultiSeparate
 YM.SU5.Relativistic.NoContact
@@ -313,7 +302,6 @@ YM.SU5.Relativistic.Shores
 YM.SU5.Relativistic.Straw
 YM.SU5.Relativistic.StringSignal
 YM.SU5.Relativistic.StringWeights
-YM.SU5.Relativistic.Tankard
 YM.SU5.Relativistic.TileMove
 YM.SU5.Relativistic.ZonalPacket
 YM.SU5.Rotation.Elected
@@ -329,7 +317,6 @@ YM.SU5.Selected.Cairn.Stage
 YM.SU5.Selected.Cor.Vim
 YM.SU5.Selected.Corridor
 YM.SU5.Selected.Crocus
-YM.SU5.Selected.DoubleLimit
 YM.SU5.Selected.Fresnel
 YM.SU5.Selected.Generations
 YM.SU5.Selected.HearthMix

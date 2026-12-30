@@ -1,46 +1,42 @@
-# Independent Cross-Family Review of Formal Target and Lean Steps 01-04, 06, 11, and 24
+# Independent Third-Family Cross-Model AI Re-Review (`PR #1639` at `dc75842b0b39` — Formal `Target.lean` `R2` Audit & `Steps 03, 04, 07, 11` Lean Formalization Audit)
 
-- **Reviewer Family:** Google (`Gemini`)
-- **Author Family of Audited Lean Modules (`formal/overlay/Paper/`):** Claude (`2603cc8b7a757f27118fbbbbd5e80cfdeaec6724`, formal source digest `30ce49ead0850ac63adb7b39d190faa8a963ede007fd5231a174d526681cc021`)
-- **Date:** 2026-12-30
-- **Scope:** Line-by-line mathematical and formal source audit of `formal/overlay/Paper/Target.lean`, `formal/overlay/Paper/TargetTests.lean`, and all 35 modules in `formal/overlay/Paper/` covering claimed Steps `01, 02, 03, 04, 06, 11, 24` against `paper/claims.json`, `formal/receipt.json`, and the self-contained 30-page article `paper/main.tex`.
-
----
-
-## 1. Formal Target Specification (`Paper.Target` & `Paper.TargetTests`) — `ACCEPT`
-
-We verified all 60 definitions across `formal/overlay/Paper/Target.lean` and all 14 consistency/non-triviality theorems in `formal/overlay/Paper/TargetTests.lean`, confirming that:
-
-1. **Lattice Functional & Staggered Fine/Coarse Mesh (`Section 1` of `Target.lean`):**
-   - `Grassmann N` is `ExteriorAlgebra C (Component N -> C)` over `12 N^4` components, `berezin` extracts the top-wedge determinant coefficient, and `gaussian M` terminates at finite exterior degree `card (Component N)`.
-   - `wilsonWeight` and `IsCutoff` place `SU(2)` links on the fine torus `GaugeField (N*2)` with fundamental plaquette support `||U_p - 1|| <= 1/1000`, while `fermionLinks` transports adjoint gluinos across two fine steps (`fineSite x = 2x + (1,1,1,1)`) with mid-torus antiperiodic seam signs across all four axes.
-   - Commit `2603cc8b7a75` (`Wilson.lean`, `Average.lean`) further proves the formal bridge `(lattice (opposite N) (wilsonFamily N beta h)).value O = latticeIntegral beta c O` via 4-plaquette loop splitting (`8/1000 <= 1/60`), matching Section 2.1 and Proposition 2.4 of `paper/main.tex`.
-2. **Minkowski Signature, Wightman Axioms, and Sector Decomposition (`Sections 2-3, 5` of `Target.lean`):**
-   - `metric` (`diag(-1,-1,-1,+1)` with time at index 3, denoted index 4 in `paper/main.tex`), `lorentzForm`, `sigma`, `diracGamma`, `lorentz`, and `spinor` implement `R^{1,3} x| SL(2,C)`, verified by `TargetTests`.
-   - `IsWightman` and `SuperYangMills` match Theorem 1.1 of `paper/main.tex` verbatim on compactly supported strictly time-ordered Schwartz test functions (`TimeOrdered`).
-3. **Composite-Field Interaction Criterion and Sesquilinear-Form Supersymmetry (`Section 4` of `Target.lean`):**
-   - `Interacting` requires `twoPoint != 0` and absence of any real scaling exponent `d` and nonzero limit `L` under `s^{-d} twoPoint(f'_s, g'_s)`, verified by `test_zero_rejected` and `test_scaling_rejected`.
-   - `Supersymmetry` formulates `Q` and `Qstar` as mutually adjoint linear maps `T.domain -> T.H` along `IsChargeSequence`, matching Theorem 1.1(e) and Theorem 5.4 of `paper/main.tex`.
-
-**Verdict on `target` (`Paper.SuperYangMills`):** `accept`.
+- **Reviewer:** Google Antigravity (`Gemini`, Google DeepMind model family — independent third-family AI review, distinct from Anthropic Claude and OpenAI GPT / Codex; not external human peer review)
+- **Operator:** Li Botao
+- **Audited Head:** `dc75842b0b393cc431b46d10f2410dca4ed4cd5c` (`origin/work/referee-ready-20261229`, answering `#issuecomment-8228654969`)
+- **Target Blobs Audited:** `formal/overlay/Paper/Target.lean` (`967fa99dc`, `280` lines, `60` definitions), `formal/overlay/Paper/TargetTests.lean` (`0a8d8e796`, `15` consistency/rejection theorems), `formal/receipt.json` (source digest `2b3e4adc509bfcbfa9f1c708bfac30f0bfe97e18e58236cb7da894959fab5b0d`), and `paper/main.tex` Target Theorem (`\label{thm:main}`).
 
 ---
 
-## 2. Step-by-Step Lean Module Verdicts (`Steps 01-04, 06, 11, 24`)
+## 1. Formal Target Statement & `R2` Specification Audit (`Paper.SuperYangMills`) — Verdict: **`ACCEPT`**
 
-All 8 claimed declarations (`Paper.step01`, `Paper.step02`, `Paper.step03`, `Paper.step04`, `Paper.cutoffWeight`, `Paper.step06`, `Paper.step11`, `Paper.step24`) appear in `formal/receipt.json` under standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and all 35 `.lean` modules under `formal/overlay/Paper/` contain zero occurrences of `sorry`, `admit`, `axiom`, `opaque`, `unsafe`, `extern`, or `implemented_by`.
+We performed a fresh line-by-line audit of `formal/overlay/Paper/Target.lean` (`967fa99dc`), `formal/overlay/Paper/TargetTests.lean` (`0a8d8e796`), `paper/dictionary.md`, and the matching Target Theorem in `paper/main.tex` at `dc75842b0b39`, verifying all four modifications introduced since our `865909dca798` review:
 
-- **Step 01 (`Paper.Step01` / `Paper.step01`) — `ACCEPT`:**
-  Proves `Paper.adjoint : SU2 -> Matrix (Fin 3) (Fin 3) C` is a continuous real unitary (`SO(3)`) group homomorphism differentiating to `ad`, with `Tr(ad(X) ad(Y)) = 4 Tr(X Y)` and vanishing cubic anomaly `Tr(ad(X)(ad(Y)ad(Z) + ad(Z)ad(Y))) = 0`.
-- **Step 02 (`Paper.Step02` / `Paper.step02`) — `ACCEPT`:**
-  Proves uniform Hermitian Wilson spectral gap under `Regular U` (`||P_{mu nu} - 1_3|| <= 1/60`), exact Ginsparg-Wilson identity `gamma_5 D + D gamma_5 = 2 D gamma_5 D`, and uniform Chebyshev exponential decay `||D(x,y)|| <= 300 (511/512)^{floor(d_infty(x,y)/2)}`.
-- **Step 03 (`Paper.Step03` / `Paper.step03`) — `ACCEPT`:**
-  Proves reality, strict positivity for `m in (0,1]`, nonnegativity at `m = 0`, strict positivity at the free antiperiodic configuration (`Z_A > 0`), and integrable finite polynomial pair-source coefficients across zero-mode backgrounds.
-- **Step 04 (`Paper.Step04` / `Paper.step04`, `Paper.cutoffWeight`) — `SCOPED NOTE (R1 Credit Withheld Pending Differentiated Contact Terms)`:**
-  `Paper.step04` proves integrated gauge covariance, fixed-field massless chiral phase `exp(+i alpha nu(U))`, and conditional block-collar `4Z` index divisibility `nu(U) = 4 k`. Because `claims.json` Step 04 additionally mentions *"explicit contact terms"* (proved analytically in Theorem 2.5 of `paper/main.tex` rather than differentiated inside `Step04.lean`), we withhold `R1` credit on Step 04 until the differentiated contact lemma is added to `Step04.lean`.
-- **Step 06 (`Paper.Step06` / `Paper.step06`) — `ACCEPT`:**
-  `Transport.lean`, `Theory.lean`, `Block.lean`, `Average.lean`, and `Wilson.lean` prove gauge-covariant cell-3 block maps (`blockGauge`, `blockGluino`), exact pushforward and `k`-step composition `(T.blocks k).value O = T.value (pull O k)` for arbitrary `Tame` source insertions, gauge invariance `(T.blocks k).Invariant`, exact equality `(lattice (opposite N) (wilsonFamily N beta h)).value O = latticeIntegral beta c O` on `Target.IsCutoff`, and the doubled-field (`sigma = lambda + xi`) Wick-average relation `(original cut w).value O = c * (lattice cut w).value (E (O U))` with `c != 0` (`gaussian_ne`). Downstream Steps `07-10` and `12-13` should note the deterministic pullback geometry and `E^{-1}` coincident-site subtraction when bridging to noisy `YM/CF` kernels.
-- **Step 11 (`Paper.Step11` / `Paper.step11`) — `SCOPED NOTE (R1 Credit Withheld Pending Noisy-Trajectory Bridge)`:**
-  `Duality.lean`, `Charge.lean`, `Invariance.lean`, and `Step11.lean` prove `Z_4` chiral invariance (`quarter p = I^(chirality p)`) across arbitrary `k` blocking steps of `original cut w` (with clean `ae_all_iff` quantifier ordering over a finite Grassmann basis) and prove vanishing equal-chirality quadratic mass coefficients in `c * grassExp S` wherever `body(weightOf f) != 0` on `fine N k = 2 M B` under fine plaquette cap `<= epsilon_B`. We conservatively withhold `R1` credit on Step 11 until the deterministic `original` trajectory and `body(weightOf f) != 0` condition are bridged to the noisy `YM/CF` RG trajectory.
-- **Step 24 (`Paper.Step24` / `Paper.step24`) — `ACCEPT`:**
-  `Vary.lean`, `Smooth.lean`, `Variation.lean`, `Supervariation.lean`, and `Step24.lean` prove exact finite-`t` `SU(2)` Haar left-translation measure invariance (`turnLink_preserves`), zero cutoff-collar boundary leak (`IsLocalMin` at `w.density U = 0` plus analyticity of the overlap sign series `overlap_deriv`), zero Grassmann shift Jacobian (`berezin_deriv`), graded Leibniz rule (`variation_mul`), exact vanishing of off-site contact terms (`variation_far`), exact on-site bilinear SUSY variation (`variation_bilinear`), existence of a smooth cutoff (`smooth_cutoff`), and the exact finite-cutoff lattice SUSY Ward identity on `Target.latticeIntegral` with explicit breaking operator `breaking := response - (beta/4) div(current)` (independently verified to cancel at leading continuum order with `O(a^1)` residual scaling).
+1. **Smooth Class-Function Plaquette Cutoff (`IsCutoff`, `Target.lean:31-36`):**
+   - `IsCutoff c` now requires `smooth : exists k : R -> R, ContDiff R top k /\ forall g, c g = k (trace g.val).re` together with `nonneg`, `one`, and `small` (`||g.val - 1|| <= 1/1000`).
+   - Because `Re Tr(g)` is conjugation-invariant and smooth on `SU(2)`, this formulation implies both continuity and `classFunction` automatically while unifying `Target.IsCutoff` with the `C^1` smooth cutoff hypothesis used in `Step24` (`smooth_cutoff` via `expNegInvGlue`).
+2. **Identity-Subtracted Chiral Bilinear (`latticeField .bilinear u`, `Target.lean:62-68`):**
+   - Subtracting `- 6 • 1` from the raw site bilinear `sum_{alpha,beta,a} (C P_pm)_{alpha beta} lambda_{x,alpha,a} lambda_{x,beta,a}` removes the exact auxiliary Gaussian trace `Tr_{spin x color}(P_pm (x) I_3) = 2 * 3 = 6` (proved in `Bilinear.lean` `fiber_bilinear` and `Step11.lean` `bilinear_vanishes` to give `latticeIntegral beta c (latticeField x .bilinear u) = 0` under `4 | nu(U)`), while preserving `QuantumTheory.twoPoint` (where vacuum expectations are subtracted) and `Step24.variation_bilinear` (since `deriv p (6 • 1) = 0`).
+3. **Field-Strength Antisymmetry in `IsWightman` (`Target.lean:166-167`):**
+   - Adding `antisymmetric : forall rho sigma alpha f psi, T.field (.strength rho sigma alpha) f psi = -T.field (.strength sigma rho alpha) f psi` matches the bare lattice identity `Tr(sigma_a U_p^dagger)/(2i) = -Tr(sigma_a U_p)/(2i)` under `plaquette` orientation reversal and guarantees antisymmetry of the reconstructed continuum curvature-gluino operator `Tr(F_{rho sigma} lambda_alpha)` entering `QuantumTheory.supercurrent`.
+4. **Exclusion of Generalized Free Fields in `Interacting` (`Target.lean:191-201`, `TargetTests.lean:229-235`):**
+   - Alongside `(c1)` `twoPoint != 0` and `(c2)` absence of any short-distance power-law scaling limit `s^{-d} twoPoint(f'_s, g'_s) -> L != 0` as `s -> 0+`, `Interacting` now requires `(c3)` existence of four smeared fermionic field insertions `(l_0, f_0), ..., (l_3, f_3)` breaking quasi-free Grassmann Wick factorization:
+     `v [0,1,2,3] != v [0,1] * v [2,3] - v [0,2] * v [1,3] + v [0,3] * v [1,2]`,
+     certified by `test_gaussian_rejected` (`TargetTests.lean:229-235`). Every sign (`+`, `-`, `+`) matches canonical CAR/Grassmann four-point Wick contraction, and combining `(c1) + (c2) + (c3)` excludes free theories (massless or massive), scale-invariant theories, and generalized free fields simultaneously.
+5. **Manuscript-to-Lean Alignment (`paper/main.tex` Theorem 1 at `dc75842b0b39`):**
+   - Theorem 1 in `paper/main.tex` matches the existential quantifiers and clauses `(a)-(e)` of `Paper.SuperYangMills` in `Target.lean` (with the reference-scale coupling fit properly treated as part of the construction rather than an extra quantifier on `SuperYangMills`, and Step 22 explicitly marked open in `(c)`).
+
+**Distinct-Family `R2` Verdict on `target` (`Paper.SuperYangMills`) at `dc75842b0b39`:** **`ACCEPT`** (`family: "Google"`).
+
+---
+
+## 2. Formal Source Digest & Lean Proof Audit (`Steps 01-04, 06, 07, 11, 24`) — Verdict: **`ACCEPT` (`8 / 8` Lean Steps)**
+
+1. **Digest & Zero-Axiom Verification (`PASS`):**
+   - Verified `formal_digest()` (excluding `receipt.json` and `.md` documentation per `paper/score.py:29-33`) equals `2b3e4adc509bfcbfa9f1c708bfac30f0bfe97e18e58236cb7da894959fab5b0d`, matching `formal/receipt.json["source"]` identically.
+   - Full-tree scan across all `.lean` modules in `formal/` finds **`0`** occurrences of `sorry`, `admit`, `axiom`, `opaque`, `unsafe`, `implemented_by`, or `@[extern`, and all `8` step theorems (`Paper.step01`, `Paper.step02`, `Paper.step03`, `Paper.step04`, `Paper.step06`, `Paper.step07`, `Paper.step11`, `Paper.step24`) depend exclusively on `{"propext", "Classical.choice", "Quot.sound"}`.
+2. **Resolution of Earlier Scoped Notes on `Step03`, `Step04`, and `Step11` (`ACCEPT`):**
+   - **`Step03` (`Functional.lean`, `Partition.lean`, `Step03.lean`):** Now stated and proved directly on `Target.latticeIntegral` and its positive massless denominator (`Z > 0`).
+   - **`Step04` (`Identities.lean`, `Ward.lean`, `Step04.lean`):** Conjunct (1) proves `latticeIntegral beta c (turned t O) = latticeIntegral beta c O` directly on `Target.latticeIntegral` for all `Tame O`, and Conjunct (3) proves the differentiated infinitesimal chiral Ward identity with explicit contact terms (`latticeIndex cut U * berezin (gaussian (C D) * A) = berezin (gaussian (C D) * replaced (chiralGenerator cut U) A)`), resolving our earlier Wave-4 hold completely.
+   - **`Step11` (`Bilinear.lean`, `Step11.lean`):** Proves the `4 | sum(chirality)` selection rule and vanishing equal-chirality quadratic terms unconditionally on the Berezin weight `W = weightOf f` (as well as on `S` whenever `body W != 0` so `W = c exp S`), and proves `latticeIntegral beta c (fun U => latticeField x U (.bilinear u)) = 0` on `Target.latticeIntegral`.
+3. **New Lean Proof of `Step07` (`Cells.lean`, `Decay.lean`, `Kernel.lean`, `GluinoGap.lean`, `GluinoForm.lean`, `GaugeAlgebra.lean`..`GaugeGap.lean`, `Step07.lean`) — Verdict: **`ACCEPT` (Scoped Quadratic Fluctuation Theorem)**
+   - `Paper.step07` (`Step07.lean:28-49`) proves for every cell side `b > 0` and every torus period divisible by `b` (`b | N.val`) that on fine plaquettes `||U_p - 1|| <= epsilon`: (i) `gaugeEnergy b U A` equals the second variation of `wilsonAction` along `bend A t U` plus the cell-average penalty `||gaugeAverage b U A x i||^2` and the intra-cell spanning-tree gauge-fixing penalty `TreeLink b x i`; (ii) `Re <z, gaugeForm b U z> = gaugeEnergy(Re z) + gaugeEnergy(Im z)`; and (iii) both `gaugeForm b` and `gluinoForm b cut` satisfy `Controlled` (`HasGap c`, exponential off-diagonal and inverse-propagator decay `C * r^{distance}`, and local log-determinant representation `det(K U) = exp(sum_x w U x)` with `||w U x|| <= C` and `||w U x - w V x|| <= C * r^R` under `AgreeNear x R U V`).

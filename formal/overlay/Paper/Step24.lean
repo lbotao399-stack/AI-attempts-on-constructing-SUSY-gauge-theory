@@ -4,15 +4,10 @@ import Paper.Supervariation
 set_option linter.unusedSectionVars false
 namespace Paper
 open Matrix Complex MeasureTheory Module
-open scoped Matrix.Norms.L2Operator ComplexOrder Topology
+open scoped Matrix.Norms.L2Operator ComplexOrder Topology ContDiff
 noncomputable section
 variable {N : ℕ+}
 
-/-- A continuously differentiable cutoff. A class function on `SU(2)` is a function of the trace. -/
-structure IsSmoothCutoff (c : SU2 → ℝ) : Prop extends IsCutoff c where
-  smooth : ∃ k : ℝ → ℝ, ContDiff ℝ 1 k ∧ ∀ g, c g = k (trace g.val).re
-/-- The sign convention of the gluino in the target theorem. -/
-def opposite (N : ℕ+) : Lattice N := fun _ => ((N.val/2 : ℕ) : ZMod N.val)
 /-- The lattice supercurrent `S^μ_α(x) = ∑ F_{ρσ} (γ_ρ γ_σ γ_μ λ)_α`. -/
 def current (x : Lattice N) (μ α : Fin 4) (U : GaugeField (N*2)) : Grassmann N :=
   ∑ ρ, ∑ σ, ∑ s, (gamma ρ * gamma σ * gamma μ) α s • latticeField x U (.strength ρ σ s)
@@ -39,7 +34,7 @@ lemma strength_smooth (x : Lattice N) (ρ σ a) : Smooth fun U : GaugeField (N*2
 lemma shift_smooth (s a) (x : Lattice N) (α : Fin 4) (β : ℝ) : Smooth (gluinoShift β x α s a) := by
   refine (?_ : Smooth fun U => ∑ ρ, ∑ σ, fieldStrength U x ρ σ a*(gamma ρ*gamma σ*chargeConj) α s).map (LinearMap.mulLeft ℂ (-(β/2)))
   exact Smooth.sum _ fun ρ => Smooth.sum _ fun σ => (strength_smooth x ρ σ a).map (LinearMap.mulRight ℂ _)
-lemma wilson_smooth (β : ℝ) {c : SU2 → ℝ} (h : IsSmoothCutoff c) : Smooth fun U : GaugeField N => (wilsonWeight β c U:ℂ) := by
+lemma wilson_smooth (β : ℝ) {c : SU2 → ℝ} (h : IsCutoff c) : Smooth fun U : GaugeField N => (wilsonWeight β c U:ℂ) := by
   obtain ⟨k,s,e⟩ := h.smooth
   refine smooth_scalar (Ψ:=fun M => ((∏ p : Lattice N × Fin 4 × Fin 4, if p.2.1<p.2.2 then
     Real.exp (β/2*(trace (1*loopMatrix p.1 p.2.1 p.2.2 M)).re)*k (trace (1*loopMatrix p.1 p.2.1 p.2.2 M)).re else 1 : ℝ):ℂ)) ?_ fun U => ?_
@@ -47,7 +42,7 @@ lemma wilson_smooth (β : ℝ) {c : SU2 → ℝ} (h : IsSmoothCutoff c) : Smooth
     have t : ContDiff ℝ 1 fun M : Lattice N × Fin 4 → Matrix (Fin 2) (Fin 2) ℂ => (trace (1*loopMatrix p.1 p.2.1 p.2.2 M)).re :=
       reCLM.contDiff.comp ((trace_smooth 1).comp (loop_smooth _ _ _))
     split_ifs
-    · exact (Real.contDiff_exp.comp (contDiff_const.mul t)).mul (s.comp t)
+    · exact (Real.contDiff_exp.comp (contDiff_const.mul t)).mul ((s.of_le (by simp)).comp t)
     · exact contDiff_const
   · simp only [one_mul,wilsonWeight,e,loop_is]
 end
@@ -106,7 +101,7 @@ theorem variation_far {x y : Lattice N} (h : x ≠ y) (β : ℝ) (α : Fin 4) (l
   unfold variation
   cases l with
   | bilinear u =>
-    simp only [latticeField,linkSlope_const,zero_mul,Finset.sum_const_zero,map_sum,map_smul,gg,smul_zero,add_zero]
+    simp only [latticeField,linkSlope_const,zero_mul,Finset.sum_const_zero,map_sub,map_nsmul,deriv_one,sub_zero,map_sum,map_smul,gg,smul_zero,add_zero]
   | strength ρ σ s =>
     simp only [strength_far h,zero_mul,Finset.sum_const_zero,zero_add]
     simp only [latticeField,map_sum,map_smul,g,smul_zero,Finset.sum_const_zero]
@@ -137,7 +132,8 @@ lemma bilinear_deriv (x : Lattice N) (u : Bool) (s a) (U) : deriv (x,s,a) (latti
     refine h1.trans ?_
     rw [show gluino (x,s',a')=(gen (x,s',a') : Grassmann N) from rfl,h2,ite_mul,one_mul,zero_mul]
     simp only [Prod.mk.injEq,true_and]; rfl
-  change deriv (x,s,a) (∑ α, ∑ β, ∑ b, (chargeConj*half u) α β • (gluino (x,α,b)*gluino (x,β,b)))=_
+  change deriv (x,s,a) (∑ α, ∑ β, ∑ b, (chargeConj*half u) α β • (gluino (x,α,b)*gluino (x,β,b))-6 • 1)=_
+  rw [map_sub,map_nsmul,deriv_one,smul_zero,sub_zero]
   simp only [map_sum,map_smul,g,smul_sub,Finset.sum_sub_distrib,smul_ite,smul_zero]
   have e1 : ∑ α, ∑ β, ∑ b, (if s=β ∧ a=b then (chargeConj*half u) α β • (gluino (x,α,b) : Grassmann N) else 0)=
       -∑ r, (chargeConj*half u) s r • gluino (x,r,a) := by
@@ -222,19 +218,13 @@ lemma size_trace (g : SU2) : ‖g.val-1‖^2=|2-(trace g.val).re| := by
   rw [e,norm_smul,norm_one,mul_one,Complex.norm_real,Real.norm_eq_abs] at n
   rw [sq,n]
 /-- Smooth cutoffs exist. -/
-theorem smooth_cutoff : ∃ c : SU2 → ℝ, IsSmoothCutoff c := by
+theorem smooth_cutoff : ∃ c : SU2 → ℝ, IsCutoff c := by
   let k : ℝ → ℝ := fun t => expNegInvGlue (t-2+1/1000000)
-  have sk : ContDiff ℝ 1 k := (expNegInvGlue.contDiff (n:=1)).comp ((contDiff_id.sub contDiff_const).add contDiff_const)
-  have ct : Continuous fun g : SU2 => (trace g.val).re := continuous_re.comp (Continuous.matrix_trace continuous_subtype_val)
-  refine ⟨fun g => k (trace g.val).re,⟨⟨sk.continuous.comp ct,fun g => expNegInvGlue.nonneg _,?_,fun g h => ?_,fun g n => ?_⟩,k,sk,fun _ => rfl⟩⟩
+  have sk : ContDiff ℝ ∞ k := (expNegInvGlue.contDiff (n:=⊤)).comp ((contDiff_id.sub contDiff_const).add contDiff_const)
+  refine ⟨fun g => k (trace g.val).re,⟨⟨k,sk,fun _ => rfl⟩,fun g => expNegInvGlue.nonneg _,?_,fun g n => ?_⟩⟩
   · refine expNegInvGlue.pos_of_pos ?_
     change 0<(trace (1 : Matrix (Fin 2) (Fin 2) ℂ)).re-2+1/1000000
     rw [trace_one]; norm_num
-  · have e : trace (h*g*h⁻¹).val=trace g.val := by
-      change trace (h.val*g.val*(h⁻¹).val)=_
-      have q : (h⁻¹).val*h.val=1 := congrArg Subtype.val (inv_mul_cancel h)
-      rw [trace_mul_comm,← mul_assoc,q,one_mul]
-    simp only [e]
   · have p : 0<(trace g.val).re-2+1/1000000 := by
       by_contra h
       exact n (expNegInvGlue.zero_of_nonpos (not_lt.mp h))
@@ -255,19 +245,19 @@ lattice supercurrent and `X` is the explicit breaking term `breaking`.
 (4) The variation of the bilinear at the same site is the product of the field strength and the gluino, as in the target theorem.
 (5) The local fields are smooth, and smooth cutoffs exist. -/
 theorem step24 {N : ℕ+} :
-    (∀ (β : ℝ) (c : SU2 → ℝ) (h : IsSmoothCutoff c) (x : Lattice N) (α : Fin 4) (O : GaugeField (N*2) → Grassmann N), Smooth O →
+    (∀ (β : ℝ) (c : SU2 → ℝ) (h : IsCutoff c) (x : Lattice N) (α : Fin 4) (O : GaugeField (N*2) → Grassmann N), Smooth O →
       latticeIntegral β c (variation β x α O) =
         β/4 * ∑ μ, (latticeIntegral β c (fun U => O U * current x μ α U) - latticeIntegral β c (fun U => O U * current (x - unitStep μ) μ α U)) +
-        latticeIntegral β c fun U => O U * breaking β (wilsonFamily N β h.toIsCutoff) x α U) ∧
+        latticeIntegral β c fun U => O U * breaking β (wilsonFamily N β h) x α U) ∧
     (∀ (β : ℝ) (x : Lattice N) (α : Fin 4) (A B : GaugeField (N*2) → Grassmann N), Smooth A → Smooth B → ∀ U,
       variation β x α (fun U => A U * B U) U = A U * variation β x α B U + variation β x α A U * subst (-1 : FieldOp N) (B U)) ∧
     (∀ (β : ℝ) (x y : Lattice N) (α : Fin 4) (l : Field) U, x ≠ y → variation β x α (fun U => latticeField y U l) U = 0) ∧
     (∀ (β : ℝ) (x : Lattice N) (α : Fin 4) (u : Bool) U, variation β x α (fun U => latticeField x U (.bilinear u)) U =
       -(β:ℂ) • ∑ ρ, ∑ σ, ∑ s, (gamma ρ * gamma σ * half u) α s • latticeField x U (.strength ρ σ s)) ∧
-    (∀ (x : Lattice N) (l : Field), Smooth fun U => latticeField x U l) ∧ ∃ c, IsSmoothCutoff c := by
+    (∀ (x : Lattice N) (l : Field), Smooth fun U => latticeField x U l) ∧ ∃ c, IsCutoff c := by
   refine ⟨fun β c h x α O hO => ?_,fun β x α A B hA hB U => variation_mul hA hB β x α U,fun β x y α l U n => variation_far n β α l U,
     fun β x α u U => variation_bilinear β x α u U,field_smooth,smooth_cutoff⟩
-  set w := wilsonFamily N β h.toIsCutoff with hw
+  set w := wilsonFamily N β h with hw
   have i : ∀ F : GaugeField (N*2) → Grassmann N, latticeIntegral β c F=∫ U, integrand (opposite N) w F U ∂gaugeMeasure (N*2) := fun F => rfl
   obtain ⟨_,ir,e⟩ := variation_identity (opposite N) w (wilson_smooth β h) hO (fun s a x α β => shift_smooth s a x α β) β x α
   have t : ∀ y μ, Integrable (integrand (opposite N) w fun U => O U*current y μ α U) (gaugeMeasure (N*2)) := fun y μ =>

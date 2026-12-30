@@ -25,11 +25,11 @@ def tracked(*args):
 
 
 def formal_digest():
-    """Digest of every source in formal/ except the receipt itself."""
+    """Digest of every source in formal/ except the receipt itself and the documentation, which Lean does not read."""
     h = hashlib.sha256()
     for p in sorted(FORMAL.rglob("*")):
         rel = p.relative_to(FORMAL).as_posix()
-        if p.is_file() and rel != "receipt.json" and "/." not in "/" + rel and "__pycache__" not in rel:
+        if p.is_file() and rel != "receipt.json" and p.suffix != ".md" and "/." not in "/" + rel and "__pycache__" not in rel:
             h.update(f"{rel}\0{sha(p)}\n".encode())
     return h.hexdigest()
 
@@ -78,10 +78,12 @@ def compute(live=False):
     marked = {d for d in research if kinds.get(d) in ("used", "superseded", "independent")}
     toolchains = [p for p in tracked() if p.endswith("lean-toolchain")]
     reviews = [r for s in steps for r in s["reviews"]] + target["reviews"]
-    accepted = [s["id"] for s in steps if any(
-        r["verdict"] == "accept" and r["family"] != s.get("author_family") for r in s["reviews"])]
-    families = {r["family"] for r in target["reviews"]
-                if r["verdict"] == "accept" and r["family"] != target.get("author_family")}
+    def accepting(x):
+        """Families other than the author's whose latest review accepts."""
+        last = {r["family"]: r["verdict"] for r in x["reviews"]}
+        return {f for f, v in last.items() if v == "accept" and f != x.get("author_family")}
+    accepted = [s["id"] for s in steps if accepting(s)]
+    families = accepting(target)
     openpr = state["open_pull_requests"]
 
     rows = [
@@ -130,7 +132,7 @@ def render(claims, rows, done, accepted):
     md += ["", "| Step | | In Lean | Reviewed |", "|---|---|---|---|"]
     md += [f"| {s['id']} | {s['title']} | {'yes' if s['id'] in done else 'no'} | {'yes' if s['id'] in accepted else 'no'} |"
            for s in claims["steps"]]
-    tex = ["% Written by score.py.", "\\begin{tabular}{rllll}", "\\hline",
+    tex = ["% Written by score.py.", "\\begin{tabular}{rlll>{\\raggedright\\arraybackslash}p{46mm}}", "\\hline",
            "Step & Title & Written proof & Lean proof & Ledger entries \\\\", "\\hline"]
     for s in claims["steps"]:
         tex.append(f"{s['id']} & {s['title']} & {s.get('written', 'yes')} & {'yes' if s['id'] in done else 'not yet'} & {', '.join(s['gates'])} \\\\")

@@ -1,1 +1,2 @@
-{"upstream": "0e67f3a488c66fb9ccb1d630a267d98a77100140a162ede97545e45081701b07", "result": "a5dead0c01ed46251b9238255250dc0469bc791ca6882d028a2a88ba8df2512b", "edits": [[61, 123, 123, ",fun U=>by by_cases h:U.1∈ A; · rw [unveil_F _ _ _ _ h]; exact H.numberX _\n                                                                                                                                              · rw [shut_F _ _ _ _ h]; exact Neutral.zero"]]}
+{"upstream": "0e67f3a488c66fb9ccb1d630a267d98a77100140a162ede97545e45081701b07", "result": "873d16a02de17f3a58d391d5e4abc8c6433ef0bf1c61b01b1fb84e533e5b2cfb", "edits": [[61, 123, 123, ",fun U=>?_"],
+ [67, 0, 0, "  · by_cases h:U.1∈ A; rw [unveil_F _ _ _ _ h]; exact H.numberX _; rw [shut_F _ _ _ _ h]; exact Neutral.zero\n"]]}
