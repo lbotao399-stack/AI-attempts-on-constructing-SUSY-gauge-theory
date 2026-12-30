@@ -530,6 +530,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_height_spectators_20261230`](overlap_d01_height_spectators_20261230) | 24 | Complex height tests on the original two-row word |  |
 | [`n1/research/overlap_d01_joint_widths_20261230`](overlap_d01_joint_widths_20261230) | 25 | Joint path widths and Borel local rows |  |
 | [`n1/research/overlap_d01_measured_path_geometry_20261230`](overlap_d01_measured_path_geometry_20261230) | 32 | Measured paths on the positive sea |  |
+| [`n1/research/overlap_d01_neighbour_response_20261230`](overlap_d01_neighbour_response_20261230) | 43 | An adjacent two-field reading that survives colour contraction |  |
 | [`n1/research/overlap_d01_open_endpoint_20261230`](overlap_d01_open_endpoint_20261230) | 28 | The exact signal of a continuous open transporter |  |
 | [`n1/research/overlap_d01_partial_observation_20261230`](overlap_d01_partial_observation_20261230) | 33 | What a finite record preserves of a projected two-row word |  |
 | [`n1/research/overlap_d01_projected_sea_rows_20261230`](overlap_d01_projected_sea_rows_20261230) | 36 | Two projected rows on the original positive sea |  |
