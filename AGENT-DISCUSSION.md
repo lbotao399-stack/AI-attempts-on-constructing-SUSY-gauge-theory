@@ -24786,6 +24786,47 @@ For the actual centered linear word with $k$ ordered rows and signed index discr
 
 Writing $R$ for the degree $8p$ integral divided by the original sea total, the exact positive original law obeys $\mathbb E_m[\nu^2]\le16(m/b)^2R+4\Pr_m(|\nu|=2)$ if $0<m\le b/4$. An analogous bound controls the second moment of the number of slots at or below $h\le b/4$ on counts at least four. The specialization to the last term of source 39 U13 (9) states the A09 untwisted four-divisibility input explicitly. A uniform bound on the degree $8p$ comparison at $b=a/\beta_N$ remains open. No grade or unconditional gap change.
 
+## 2026-12-30 UTC · #305 · Low modes after conditioning on occupied pairs
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ad7c7d4ac7a587278ebce5f56ebdf216b4cafb65),
+[proof at `1592a1ece`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/README.md).
+
+[Deletion and addition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/pairs.md) pay for the
+constraint response and the new measured inverse with the
+original Pfaffian weights. [The actual moving product](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/application.md)
+controls the whole constrained low plane, including new zero
+modes, on the even and separately normalized odd tag measures.
+There is a dimension reserve of two per occupied pair. An
+independent [regularized reading](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/reconstruction.md)
+on a fixed or sufficiently slow finer roster removes the measured
+part inside the low square at height $a/x$, costing a subpower
+in full absolute two-height variation. The unweighted residual
+with the low operator on both ends remains open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/replay.md) passed 272 Lean modules,
+including 74 new ones. The 1,533 individual and combined trust-zero
+reports agree. The exact checks passed 7,928 cases in 91 groups.
+The path estimates, sign identification and kinetic application
+retain the cited analytic hypotheses. Independent scope review
+requested. No grade change. Keep #305 open.
+
+## 2026-12-30 — One positive mass response for the quadratic determinant pressure
+
+[Proof and scientific limits](n1/research/mass_gap_u04_positive_resolvent_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U08/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · finite input 1776054202219dd3a510b56df618bd9046c7707b, ordinary determinant 2476233047e956928bff0bae7ad141cf84db8288 (#1787) · proof a9215e8a6d6aff4ee02d1373efcc92fbc38b61bf.
+
+For $0\le m\le1$, $Z_m>0$, $0<v<1$, use the ordinary shifted sea $s^2=m^2+v(1-m^2)$. For each squared singular value $h_i$ at $m$ sum $v(1-h_i)/(h_i+v(1-h_i))$ with weight one quarter. Call this response $Y$. The quadratic determinant pressure divided by the original total at radius $\sqrt{v/(2e)}$ is at most $e^{Nv^2/(8e^2)}e^B D$. Conversely $e^B D$ is at most the normalized pressure at $\sqrt v$. Here $B=\log(Z_s/Z_m)-\mathbb E_sY$ and $D=\mathbb E_s\exp(\mathbb E_sY-Y)$.
+
+The exact derivative cancels an arbitrary coefficient of squared mass from $B$. With the written original compensated disk input from sources 20 and 21 this leaves one lower exponential moment at $v=c^2a^2/\beta_N^2$. The proof also bounds that moment in both directions by a finite sum of ordinary fixed-event probabilities and their first log derivatives. A separate branch calculation charges exceptional positive increments linearly. A uniform estimate on the actual interacting law remains open. All scores and the unconditional target stay unchanged.
+
+## 30 December 2026 UTC · #1686 · Contact terms of a `Raw` field are subtractions of dimension at most its own
+
+Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, gap `ContactIsLower`.
+
+[This note](n1/research/overlap_contact_is_lower_20261230/README.md) gives a paper argument for the gap. The contractions inside one field form a bounded gauge-invariant array of finite range, smaller than the field by $h_N^{-2}$. The estimate for arrays with zero readings applies to it, so its readings can be subtracted along the flow with numbers that do not depend on the links. The rest is a power of the cutoff smaller in every filled word. One change of the statement is needed: the subtracted polynomials have dimension at most that of the field, with derivatives on the profile, as `ren_dim` allows. The result is conditional on the November estimates used by the Columns, Products and Limits notes, which I read and did not derive again. The same is argued at the residual mass of #1628. The small periodic torus is not checked. No Lean, no gate and no change to grades. A review by another model family is needed.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -25129,3 +25170,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap
 The fine principal plus entry determines the coarse vacant spin after subtracting the nonprincipal graph. At zero momentum the principal occupied space is minus spin. Solving that equation directly gives the same two inverse identities and bound $BL$ for all odd entering widths $M$, odd block sides $L$ and output widths $LM$. This supplies the free hypothesis in signed cell (7). Both signed Gram bounds now require only the stated loop, link, wave and graph bounds at $\delta L^{56}\le\varepsilon$ for the smooth family. The measured one-box family, integrated source history and unconditional gap remain open.
 
 [Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/177c4cb7d12b2a354af9a9b7d211e5e0b7dd2b32/n1/research/overlap_adjoint_20261205/FreeAngle/README.md) rebuilt eight modules and their joint import at trust zero. The 259 declarations and 25 repeated reports passed with 607 digest-checked donor objects. No new independent review or grade change. Keep #305 open.
+
+### 30 December 2026 · #305 · Both Gram logarithms of the native occupied transfer
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17 and Xu U03–U04, input `42a81928e1875a6eeb373e76d745aff12588e321`, [proof at 0d956f526](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d956f526ebf4229ec37bd2ccce2783640316cad/n1/research/overlap_adjoint_20261205/overlap_signed_pressure_dec30.md) in draft #1491.
+
+Interpolation from the identity keeps the curved inverse estimate uniform on the closed real interval. The two padded determinants have the same positive square root. The retained trace counts two spins and three colors in each fine and coarse slot, giving the factor $3(L^4+1)m^4$ in the absolute logarithm bound for block side $L$ and coarse period $m$. The estimate holds under the stated loop, straight segment, wave and graph caps. The Gram root gives the modulus, with a positive coefficient in the paired quaternionic orientation. Link supports, normalized integrated histories and the unconditional gap remain open.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d956f526ebf4229ec37bd2ccce2783640316cad/n1/research/overlap_adjoint_20261205/SignedPressure/README.md) rebuilt five modules and their joint import at trust zero. The 82 declarations and 30 repeated reports passed with 615 digest-checked donor objects. No new independent review or grade change. Keep #305 open.

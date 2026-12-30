@@ -1,0 +1,26 @@
+{
+  "upstream_commit": "3c4feb71da5bf2602d72e7b88a8bdaf0bd6319d8",
+  "proof_files": {
+    "SchwartzKernel/Amb.lean": "951c90fe1beda1090b2565d67bdad7042ccbe769",
+    "SchwartzKernel/Atom.lean": "031a8adfacdee3fcec3cb1de329e776e0ff036dc",
+    "SchwartzKernel/Basic.lean": "a0f0de7e3fc4e00eab113b57737efb3e4c886a6b",
+    "SchwartzKernel/Compact.lean": "42a6fab69f5f9281b5f67a21297bebb50e6a9af7",
+    "SchwartzKernel/Integral.lean": "2b3d2233eaeeb2ef4a13afc3184a037f1a03bc59",
+    "SchwartzKernel/Jets.lean": "5159f5e7400e622973653a19222f7474215de6cc",
+    "SchwartzKernel/Kernel.lean": "4bf1fd7f29a63c3d7ef93a761f1b1df3170438ab",
+    "SchwartzKernel/Multi.lean": "426d6ef7e41fa985d824f3f107e53df3fd9fea14",
+    "SchwartzKernel/Points.lean": "965cde8951ee7710cd04aae6e8e712ce81776fc1",
+    "SchwartzKernel/Reproduce.lean": "ac23fb7f46616d61b44e44d7b1f3ffa0201c7e1b",
+    "SchwartzKernel/Wave.lean": "f56076be31b057549877ac016189e659c6ebe660"
+  },
+  "lean": "4.19.0",
+  "mathlib_project_manifest_git_blob": "992fa4b3e9e3b4ee008c8173c3991546f34f9683",
+  "axiom_targets": [
+    "integral_clm",
+    "reproduce",
+    "atoms_dense",
+    "multi_integral",
+    "products_dense",
+    "exists_kernel"
+  ]
+}

@@ -1,0 +1,21 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+ProjectionSection.lean:47:0: warning: automatically included section variable(s) unused in theorem `DotD12Projection.word_gram`:
+  [CompleteSpace K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ProjectionSection.lean:90:6: warning: 'change _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DotD12Projection.projection_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.word_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.word_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.projection_word_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.scalar_words_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.projection_read_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.projection_read_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Projection.projection_read_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+1f4a3cea7762d683963e4b42205db28a44f13c5c1a45098941fa17df5d3bc987  ProjectionSection.lean
+feb6eab3f17ef70f975b57c153b759dea493a7bb465fada7655261d5aed2f5cc  ProjectionSection.olean

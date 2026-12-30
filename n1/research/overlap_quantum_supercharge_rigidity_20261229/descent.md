@@ -120,7 +120,7 @@ operator in the product of two separated `O`'s. `β` does not enter it, and a no
 
 on all words, closed or not, with free colour indices and with undifferentiated ghosts. So the product is graded commutative up to an explicit homotopy. With half of the segment one obtains a product about the midpoint that is graded commutative on all words at first order. At second order (7) with `P_2` and `d_1` in place of `P_1` and `d_0` holds exactly for closed invariants `A, B` with two letters, because no invariant with one letter exists that could correct it.
 
-The formula is due to the comparison branch. [check_center.py](check_center.py) is an independent test for SU(2). It uses the formula as it is written there and the products of #1437, and nothing else. It also tests the version with a third operator that need not be closed.
+The formula is due to the comparison branch. [check_center.py](check_center.py) is an independent test for SU(2). It uses the formula as it is written there and the products of #1437, and nothing else. It also tests the version with a third operator that need not be closed. [check_sb.py](check_sb.py) recomputes one commutator of that branch at both orders, `[S, B] = (2/3) t K - t² R/18` with `t = -h` and the operators `K`, `R` defined there.
 
 ## 5. Consequence for a regulator
 

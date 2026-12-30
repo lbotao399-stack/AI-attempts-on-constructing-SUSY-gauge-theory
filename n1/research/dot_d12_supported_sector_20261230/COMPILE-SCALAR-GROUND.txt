@@ -1,0 +1,11 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'DotD12Scalar.inclusion_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.complete_read_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.complete_read_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.word_read_from_simple_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.scalar_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.equiv_original_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Scalar.center_action_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+c6bfcfc000a2cb49ff093d42240905b32e9efa11d70ee14bd6ac16d58afbf52f  ScalarGround.lean
+c652d60532c6abd471b01a4e5fdaa884c4d37365577a2b5b5c32b417c5c739c0  ScalarGround.olean

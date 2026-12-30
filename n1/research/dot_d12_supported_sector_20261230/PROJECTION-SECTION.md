@@ -1,0 +1,5 @@
+# D12: construct scalar simple sections from the original diagonal projections
+
+Issue 305; Sectors Theorem 3 proof, equation (12), overlap_schedule_sectors_dec26.md blob 6796a9758621aeedf3eb7ae0f3dc992f681d19de. Actual diagonal projection multiplication, adjoint and vacuum measure read imply that projection-vector Gram equals the indicator-class L² Gram. Finite formal indicator sums automatically preserve the original ground vector relations and norms. The actual Mathlib scalar L²-simple function induction establishes dense range of the indicator words. Thus the original finite projection vector map extends to all L², agrees with the actual original indicators and is norm preserving. This removes the assumed separate simple-section linear map of #1891.
+
+Physical faithful diagonal projection representation and its vacuum measure read remain explicit inputs; surjectivity onto the full ground space still requires the original cyclic density or word-distance read. No direct integral existence or unconditional SYM claim, no grade change. Eight actual Lean 4.32 endpoints with standard axioms only.
