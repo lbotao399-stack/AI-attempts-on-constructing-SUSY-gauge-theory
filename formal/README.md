@@ -117,6 +117,12 @@ the center and need a new proof here:
    - the bare value of `v` is chosen by the intermediate value theorem so that the mass
      vanishes at the end. The two theories then differ by a power of the running coupling.
 
+   **Placeholder.** Until this second theory exists, the ported modules that need exact
+   positivity assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has
+   no instance, and it is false for the physical theory. So a theorem with `[ExactTop]`
+   proves nothing yet, and none is counted. The assumption lets the later modules compile
+   and shows exactly where positivity enters.
+
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
 the center of SU(5) suppresses walls between vacua. That statement is false for the
@@ -125,6 +131,10 @@ adjoint, but the final theorem does not use it: the bound it needs comes from
 
 The target needs less than upstream proves. `unused.txt` lists modules that it does not
 use; only their import lines are kept.
+
+`YM/SU5/Relativistic` uses gauge-invariant products of five fermions, one for each color
+of the 5̄. Here they are products of the three colors of the adjoint. These are also
+invariant, since the adjoint has determinant one, and also odd.
 
 Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
 and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
