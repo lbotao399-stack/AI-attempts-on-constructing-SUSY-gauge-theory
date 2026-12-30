@@ -1,14 +1,23 @@
-# Lean proof: port of a chiral gauge theory proof to SU(2) with an adjoint fermion
+# Checking the SU(2) construction in Lean
 
-N = 1 supersymmetric SU(2) Yang–Mills theory is SU(2) gauge theory with one
-left-handed Weyl fermion in the adjoint representation. OpenAI's published Lean
-proof treats SU(5) with one left-handed Weyl fermion in three copies of
-10 ⊕ 5̄. The two have the same structure, so this directory changes the group and
-the matter in that proof and repairs what breaks.
+The gluino in four-dimensional N = 1 Yang–Mills theory is one Weyl
+fermion in the adjoint, equivalently a Majorana field. The November
+chiral SU(5) construction uses three copies of 10 ⊕ 5̄. This directory
+assembles a project from the [pinned SU(5) sources](upstream.json),
+the changes to those sources and the new SU(2) proofs.
 
-**State: incomplete.** The representation, the pairing, the group constants, the
-lattice matter field and the index theorem below compile. The full theorem does
-not yet.
+**The target is open.** The [receipt](receipt.json) covers Steps
+01–04, 06, 07, 11 and 24 in the [status table](../paper/STATUS.md).
+Read the [replay instructions](../paper/november.md#how-to-replay-the-proof)
+for the gap and locality arguments used in Step 2.
+
+[Flow.lean](overlay/Paper/Flow.lean) and the files for Steps 08–10,
+12 and 13 treat a different weight. Compare the hard threshold and
+filled vector in `bareDensity` with the smooth plaquette cutoff and
+Berezin integral in [Target.lean](overlay/Paper/Target.lean).
+The [attempted build](../paper/reviews/40d-unchanged-closure-revalidation.md)
+did not verify the five ports. Even a successful build would still
+require comparing the two field integrals with sources.
 
 `YM.CF.Index.Section.index_mod_four` (in `overlay/YM/CF/Index/`) proves that the
 rank of the adjoint chiral projector is the same modulo four for every
@@ -74,7 +83,7 @@ The last line is the real difference. Three arguments use the faithful action of
 the center and need a new proof here:
 
 1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
-   field. Here the invariant mass exists, and only the order-four chiral
+   field. Here an invariant mass exists. The order-four chiral
    rotation excludes it.
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
    from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
@@ -93,10 +102,9 @@ the center and need a new proof here:
    - a flat background near such a field is itself at distance `δ/2` (`good_medal`),
      and its fermion factor is at least a power of `δ` (`amplitude`).
 
-   Taking `δ` as a small power of `1/(n β θ²)` costs nothing. The resulting share is
-   not constant, but it is much larger than every error term. The constant share is
-   replaced in the modules that use it. **Still open:** some of these modules do not
-   compile yet.
+   To apply this argument one must compare the resulting lower
+   bound for the share with each error term at the chosen value of
+   `δ`. The receipt does not cover this comparison.
 3. **No mass term and reflection positivity.** Upstream writes the overlap operator as
    the limit of a transfer matrix in a fifth direction and stops at a finite length `T`.
    Reflection positivity is exact at finite `T`, and for SU(5) the center protects the
@@ -119,8 +127,8 @@ the center and need a new proof here:
 
    **Placeholder.** Until this second theory exists, the modules that use exact positivity
    assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has no instance,
-   and it is false for the physical theory. So a theorem with `[ExactTop]` proves nothing
-   yet, and none is counted. Only the modules that use positivity mention the class. The
+   and exact physical positivity has not been established. A theorem with
+   `[ExactTop]` is conditional and is excluded from the receipt. Only the modules that use positivity mention the class. The
    flow of the coupling and the cutoff limit at a fixed period do not depend on it.
 
 A third place turned out not to matter. Upstream also proves a lower bound for the

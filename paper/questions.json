@@ -53,7 +53,7 @@
  },
  {
   "question": "What happens to the interaction norm in the small field step, and why?",
-  "answer": "the contribution of the old interaction contracts by a fixed factor after removing terms of dimension <=4; higher terms lose a power of the block ratio b"
+  "answer": "the difference of two interactions contracts by a factor 4 in natural units after removing terms of dimension <=4; higher terms lose a power of the block ratio b"
  },
  {
   "question": "Is the lattice functional exactly reflection positive?",
@@ -73,7 +73,7 @@
  },
  {
   "question": "Which steps have a Lean proof at present?",
-  "answer": "01, 02, 03, 04, 06, 07, 11, 24 (as listed in the status table)"
+  "answer": "01-04, 06, 07, 11 and 24 (as listed in the status table). The flow port for 08, 09, 10, 12, 13 treats a different gauge weight and has no current verification receipt."
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",

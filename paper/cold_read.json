@@ -1,15 +1,15 @@
 {
- "tex": "8f66fbed4effa5ae4dbb70cc12718461b04f3e3551d2256b7313dfb5be4701e6",
+ "tex": "7b0a89098131a2cc8ca4ecd5ad3a81267a0d3c12346ef30ea33819c7b4553833",
  "correct": 18,
  "questions": 20,
  "date": "2026-12-30",
  "reader": "GPT-6, independent reading of the source and table without the key or project context",
  "status_table": "a090776d5b2c4e7c163c295839db8b3f9702f6a3ea845ac89ec413853d5f1a16",
- "key": "b4f3945815107be64b9a9d94dfba1435d9579ad011e2611d7fe505dc6c5b6c6b",
+ "key": "1ccc4acdc321bfc93e0964eb275003570e72ac53fadbc2156bce070b5db4d4ba",
  "prompts": "52d16a898e211eed5614813ecda3c9cfc6638e6c542ddeb79df950f422711a1e",
  "incomplete": [
   10,
   15
  ],
- "evidence": "reviews/b28074f4b-cold-read.md"
+ "evidence": "reviews/80c3aceb7-cold-read.md"
 }
