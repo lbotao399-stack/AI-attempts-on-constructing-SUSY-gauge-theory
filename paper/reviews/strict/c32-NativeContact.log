@@ -1,0 +1,4 @@
+'Paper.sourceContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.chiralRotation_entry_deriv_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.sourcePath_deriv_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.sourceContact_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
