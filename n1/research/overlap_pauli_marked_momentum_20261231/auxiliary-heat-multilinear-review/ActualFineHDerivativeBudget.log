@@ -1,0 +1,12 @@
+'Step18Aux.LocalHeat.Derivative.fineDiagonal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.quartic_diagonal_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_zero_above_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_ambient_H_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_H_six_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Step18Aux.LocalHeat.Radial.siteBlock_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsSq_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.siteBlock_hsSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]

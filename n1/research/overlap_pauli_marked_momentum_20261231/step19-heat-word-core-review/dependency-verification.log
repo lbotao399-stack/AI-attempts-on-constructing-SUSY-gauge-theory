@@ -1,0 +1,117 @@
+Current exact immutable lock
+HeatGraphProfiles.lean: OK
+EnergyGraphPowers.lean: OK
+CompactHeatWords.lean: OK
+CompactPlantDensity.lean: OK
+CompactGraphCore.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_heat_words.py: OK
+Prior exact source and independent review step19-generator
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+initial-overlay.log: OK
+axiom-replay.log: OK
+check_generator.py: OK
+exact-regression.log: OK
+Prior exact source and independent review step19-spectral-flow
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+mathlib-independent-replay.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_spectral_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+resource-diagnostic.log: OK
+Prior exact source and independent review step19-real-time
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK
+Audit.lean: OK
+RealTimeGroup.lean: OK
+WeightedPhase.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_phase_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+dced5402295acb2daf1d8e8f6b5f57215e11d835 paper/main.tex
+c903cc5fdd66aa8dc6514b6e08a3ce3d7c034472 paper/claims.json
+e2aa8959d5dfdaaebc43b42b9bc720e653f8ba4a paper/STATUS.md
+967fa99dc901bf0d66349b641fde1156cf62364c formal/overlay/Paper/Target.lean
+33ffce81f0eaf7d29dbb1ed1f3e8ba9a2ab6e9fd AGENTS.md
+Actual compiled Target exact 3eae9ed..., latest docstring-only 967fa...
+semigroup/CanonicalOSFlow.lean exact adopted blob 3d536b67da58e70273c989d2bb30b7ad35de434f
+PhysicalCompactReconstruction.lean exact adopted blob 6d586a545feead4809c1f1c69eeee727f3fe86fa
+semigroup/ActualWordFlow.lean exact adopted blob bae1ad3a4969578feab862a32478488ebefadb29
+words/CompactCore.lean exact adopted 4fbd859dfa714965ec7d553f7a8fe992615ee32b
+words/CanonicalWords.lean exact adopted 245f06cf62a9e8a102613e878d9c404fece8c71a
+words/CutoffConvergence.lean exact adopted 492714f5c1d1d2b6b9bbaf79c264fefeef9274f4
+hilbert/CompactGramLimit.lean exact adopted 03ebdfe116d68cd79c4feb1419313e86138ea462
+hilbert/SchwartzGramContinuity.lean exact adopted 6a1ecad33875ff57b13919777e74124874b29305
+Main source/donor pin 2e325b417dc0ca6f56edf94f385a1dd475cb23a4
+100644 blob d62c681a43badce702f3eccd0bf1cf00f0b3b70a	n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md
+100644 blob 281d0e02b4fc24ba511461eba6619b8f7912c4a7	n1/research/mass_gap_u05_actual_forward_cone_dec29/THIN_WARD_SOURCE.md
+100644 blob 2dce13f8c34eaf726e47536dbff6657ddc2fddac	n1/research/mass_gap_u05_actual_forward_cone_dec29/THIN_WARD_ROOT_REVIEW.md
+100644 blob c2581924fffaf440d1db1f4f47c51862f0ed971b	n1/research/mass_gap_u05_actual_forward_cone_dec29/SOURCE.md
+100644 blob a3e2d42132f91ac54e7c21f40b2e77fbc6db7056	n1/research/mass_gap_u05_actual_forward_cone_dec29/OriginalU05HeatGraphPower851.lean
+100644 blob 25824960e3d908fa3d885fcedf65dd3fdb2e55c1	n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualGraphCyclicFromRegularization.lean
+100644 blob 12202dfdec63d99ea5cc7d304b2162a497a39377	n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/ActualOriginalGraphCyclic.lean
+100644 blob 3da1295c6b214eea2f3f32706ccf5e9b47cd3212	n1/research/mass_gap_actual_native_presector_graph_and_stone_replay_20261229/README.md
+100644 blob 2b9b1c37bda496f88ed336b11f6a8e62aadace43	paper/ward/README.md
+100644 blob 9c4858e78302f2e8c9d61f85628e8adbd2d2f714	paper/ward/SmearedWard.lean
+100644 blob a9b0947d724b220ecafd6d6e89f8f33d06449d8e	paper/ward/WickBridge.lean
+100644 blob 5e6a52f0a25c731f5ed770da5675631b6286111c	paper/ward/LatticeTest.lean
+100644 blob 63143e46367c19400809c8c405dbbacacc66fce8	paper/ward/Mixing.lean
+40bde6d8539f88ebf65d15f623d6d521c578404c Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean

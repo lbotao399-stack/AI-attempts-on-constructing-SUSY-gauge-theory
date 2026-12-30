@@ -1,0 +1,147 @@
+Exact current lock
+SpacetimeTranslation.lean: OK
+DirectionAverage.lean: OK
+DirectionalMomentum.lean: OK
+CommonMomentumDomain.lean: OK
+DirectionLinearity.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_momentum.py: OK
+Prior source and independent review step19-generator
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+initial-overlay.log: OK
+axiom-replay.log: OK
+check_generator.py: OK
+exact-regression.log: OK
+Prior source and independent review step19-spectral-flow
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+mathlib-independent-replay.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_spectral_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+resource-diagnostic.log: OK
+Prior source and independent review step19-real-time
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK
+Audit.lean: OK
+RealTimeGroup.lean: OK
+WeightedPhase.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_phase_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Prior source and independent review step19-real-time-generator
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_ftc.py: OK
+Audit.lean: OK
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_ftc_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Owner exact b28074f4b86e95f47f00c28cc11098f62223bd4d
+dced5402295acb2daf1d8e8f6b5f57215e11d835 paper/main.tex
+c903cc5fdd66aa8dc6514b6e08a3ce3d7c034472 paper/claims.json
+e2aa8959d5dfdaaebc43b42b9bc720e653f8ba4a paper/STATUS.md
+967fa99dc901bf0d66349b641fde1156cf62364c formal/overlay/Paper/Target.lean
+Step19 actual lean: None
+lean count: 8
+semigroup/CanonicalOSFlow.lean exact adopted blob 3d536b67da58e70273c989d2bb30b7ad35de434f
+PhysicalCompactReconstruction.lean exact adopted blob 6d586a545feead4809c1f1c69eeee727f3fe86fa
+semigroup/ActualWordFlow.lean exact adopted blob bae1ad3a4969578feab862a32478488ebefadb29
+Main donor exact blobs
+100644 blob d28c465300f1d377ea3a9b890fa2ef58ffe9e5cb	n1/research/reconstruction_leaves_20261230/README.md
+100644 blob df3ed85503069c2cffe761cf4d607d08411f5bdc	n1/research/reconstruction_leaves_20261230/Recon/Stmt/Poincare.lean
+100644 blob c3a64a9c063883ba8eae8fd1ce08b50cac77964a	n1/research/reconstruction_leaves_20261230/Recon/Proof/PoincareAction.lean
+100644 blob 13bdeda40e793001aea596ea401dbf76d7383eb6	n1/research/reconstruction_leaves_20261230/leaves/PoincareAction.md
+100644 blob 3f31d2180d252b312dba74561c6141f3297adb4f	n1/research/overlap_spectrum_condition_20261230/README.md
+100644 blob 0f339e2e580ce85fb32f3e9e3d474d58a973962d	n1/research/overlap_spectrum_condition_20261230/ConeClaim.lean
+100644 blob 2b21aeb4d8db57de46c9297629ed8270de903a01	n1/research/overlap_spectrum_condition_20261230/ConeDerive.lean
+100644 blob 4cad3004c6fa858ca8c39dac75c924c3f10007f9	n1/research/overlap_spectrum_condition_20261230/ConeSupport.lean
+100644 blob b9242457b4482cfb5e2ce22bce46a488671ddb7a	n1/research/overlap_spectrum_condition_20261230/ConeSupply.lean
+Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+Compiled actual Target blob 3eae9ed00cd7d846fecfd394bc818743f6308a6a (cmp exact)
+Current Target diff docstring-only:
+diff --git a/3eae9ed00cd7d846fecfd394bc818743f6308a6a b/967fa99dc901bf0d66349b641fde1156cf62364c
+index 3eae9ed00..967fa99dc 100644
+--- a/3eae9ed00cd7d846fecfd394bc818743f6308a6a
++++ b/967fa99dc901bf0d66349b641fde1156cf62364c
+@@ -59,8 +59,9 @@ def Field.fermionic : Field → Prop
+ /-- Color component `a` of the field strength at a gluino site, from one plaquette. -/
+ def fieldStrength {N : ℕ+} (U : GaugeField (N*2)) (x : Lattice N) (ρ σ : Fin 4) (a : Fin 3) : ℂ :=
+   trace (pauli a * (plaquette U (fineSite x) ρ σ).val) / (2*I)
+-/-- The lattice version of each field. With the constant `6` subtracted, the lattice expectation value of each
+-bilinear is zero, so it does not mix with the unit operator (`Paper.step11`). -/
++/-- The lattice version of each field. The constant `6` comes from the average over the auxiliary Gaussian field.
++With it subtracted, the lattice expectation value of each bilinear is zero, for the periods and gauge fields of
++`Paper.step11`. -/
+ def latticeField {N : ℕ+} (x : Lattice N) (U : GaugeField (N*2)) : Field → Grassmann N
+   | .bilinear u => ∑ α, ∑ β, ∑ a,
+       (chargeConj * ((1/2:ℂ) • (1 + (if u then 1 else -1 : ℂ) • gammaFive))) α β • (gluino (x,α,a) * gluino (x,β,a)) - 6 • 1

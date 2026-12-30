@@ -1,0 +1,21 @@
+Disk free 1091536 KiB before HeatGraphProfiles
+EXIT0: HeatGraphProfiles
+Disk free 1091180 KiB before EnergyGraphPowers
+EXIT0: EnergyGraphPowers
+Disk free 1090876 KiB before CompactHeatWords
+EXIT0: CompactHeatWords
+Disk free 1090576 KiB before CompactPlantDensity
+EXIT0: CompactPlantDensity
+Disk free 1090444 KiB before CompactGraphCore
+EXIT0: CompactGraphCore
+PASS exact 34 distinct public declarations, 34 standard and 0 axiom-free.
+HeatGraphProfiles.lean: OK
+EnergyGraphPowers.lean: OK
+CompactHeatWords.lean: OK
+CompactPlantDensity.lean: OK
+CompactGraphCore.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_heat_words.py: OK

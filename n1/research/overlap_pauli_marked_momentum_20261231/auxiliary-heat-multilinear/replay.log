@@ -1,0 +1,132 @@
+ActualColorWilsonLinear.lean: OK
+ActualFineClippedDerivativeBudget.lean: OK
+ActualFineClippedReads.lean: OK
+ActualFineHDerivativeBudget.lean: OK
+ActualFineHQuartic.lean: OK
+ActualFineSlackDerivativeBudget.lean: OK
+ActualRawColorBilinear.lean: OK
+README.md: OK
+check_multilinear.py: OK
+provenance.py: OK
+compile.sh: OK
+cached-lean-path.sh: OK
+replay.sh: OK
+owner exact same at both pins: formal/overlay/Paper/Step02.lean 05b9b49bd9aad357d41816d2670d6ebcc51a69f3
+owner exact same at both pins: formal/overlay/Paper/Functional.lean 94efc3da320d6b8cc7790a6336668904fe9387a5
+owner exact same at both pins: formal/overlay/Paper/Wilson.lean 9f544d5afb34ebabf69083f1927bdefa1126e916
+owner exact same at both pins: formal/overlay/Paper/Symmetry.lean 1f877ca29e8b6266f3a345859153cde3827a2c0d
+Step01 exact body (narrow import-only cache header): e512e89b091fdd456efa75c1d93096166e13e9f4c02967653b9278bd9bbddecd
+donor exact: YM/CF/Lattice/Local.lean 26fdb72e7f23ce04b9faf07b8f989fa47b42e131
+donor exact: YM/CF/Lattice/Frame.lean e422816d1e2a14c432510e05d4921517252b0fbc
+donor exact: YM/CF/Operator/Blocks.lean 58c836d6bac34bdc4feb1f38c286475e1a0c8614
+donor exact: YM/CF/Operator/Gap.lean db71bd3e8cf38dc64154e75552717e434acbc64d
+donor exact: YM/CF/Operator/Series.lean 1b15fc0b5224a50fdef22230ab250d9506651ff4
+donor exact: YM/CF/Operator/Spectral.lean 6efebfffbea3599ef44b41a85ee0adb750157b4a
+donor exact: YM/Lattice/Site.lean 8f1fbf59a4036a3796f600b3023f8a3c27f0d6b0
+source exact: n1/research/overlap_adjoint_20261205/overlap_gram_heat_dec25.md 811a954fedcb13e86aaf8f6061994c41a71e7e8d
+source exact: n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md 9b74dea22bc3b6cf0aa8807c834afbf127780494
+source exact: n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md fe1f110e8e3131c4253062172201c54d73afc2d4
+new crosswalk exact: n1/research/native_referee_source_packet111_20261230/PR1639-actual-local-heat-polynomial-shells-genuine-finite-reads-and-quadratic-scalar-source-dec30.md cae39445a9a57a209a7200aa4053d694a98b3a0e
+new crosswalk exact: n1/research/native_referee_source_packet111_20261230/PR1639-actual-local-weak-chart-heat-scalar-force-with-arbitrary-regular-exterior-dec30.md 9fd17c82da0e5cc94f6088dde035dd15d392c121
+new crosswalk exact: n1/research/native_referee_source_packet111_20261230/PR1639-actual-regular-heat-repeated-labelled-derivative-rooted-count-dec30.md ceaa714ec462731263f8f0181952122fce1af0a1
+new crosswalk exact: n1/research/native_referee_source_packet111_20261230/PR1639-actual-hard-two-mixed-first-link-heat-and-scalar-trace-tree-mark-dec30.md 2bed55a029e251b12d6320fccec17709a513c20e
+new crosswalk exact: n1/research/native_referee_source_packet111_20261230/PR1639-actual-regular-heat-resolvent-labelled-cycle-and-open-path-all-order-source-dec30.md eed88ccdceaf5d69fefcb01364f221782fb10c3e
+reviewed source lock: auxiliary-local-heat a84be34ad9d815b74de55705a9d407206f6e2ce4f231b03081bc84b3dfdf728c
+reviewed source lock: auxiliary-heat-mark b5fa7769a2dcb59b3099d722734bb64772583abdaf68ed51cd2078dd26f1964e
+reviewed source lock: auxiliary-boundary 0a6b5e0ea37c1553a9b952bc377469bbfddbeba3bf5f5f9e45e60edc1f783503
+reviewed source lock: auxiliary-heat-radial 1877d03a23091d64ca826a500558d306bc0ae3dd910cbb24e486b361ef3ebbf7
+reviewed source lock: auxiliary-heat-arc dede8e6b1ca862d3a88f5d4e847f4ad2246e675855a4ede30da43f40ebbdbf53
+Lean4.32 / Mathlib verified.
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+=== ActualRawColorBilinear ===
+'Step18Aux.LocalHeat.Derivative.finePolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.finePolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.pauli_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorArrayPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualColorWilsonLinear ===
+'Step18Aux.LocalHeat.Derivative.colorHop_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawHopping_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorHop_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.constantH_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_rawH_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineHQuartic ===
+'Step18Aux.LocalHeat.Derivative.rawFineH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHMultilinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuartic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuarticCLM_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fine_SU2_base_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineHDerivativeBudget ===
+'Step18Aux.LocalHeat.Derivative.fineDiagonal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.quartic_diagonal_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_zero_above_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_ambient_H_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_H_six_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineSlackDerivativeBudget ===
+'Step18Aux.LocalHeat.Derivative.six_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.vanish_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineH_sixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineSlack_sixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineSlack_vanishAbove_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineSlackPower_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineSlackPower_vanishAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualFineClippedDerivativeBudget ===
+'Step18Aux.LocalHeat.Derivative.extractSiteBlock_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineUnclippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.radial_six_fixed_block_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineClippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_clipped_ambient_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== ActualFineClippedReads ===
+'Step18Aux.LocalHeat.Derivative.rawH_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawSlackPower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_read_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineReadMask_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_jet_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_clipped_read_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_unread_direction_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+50 distinct standard-only/axiom-free audits.
+exact cases {'actual quartic mixed': 30, 'degree/derivatives': 36, 'read support': 15}
+KILLED commute hard-two fine factors
+KILLED differentiate H as quadratic in fine links
+KILLED drop second fine read in hard-two map
+KILLED erroneous degree4k of raw slack powers
+KILLED erroneous global raw H bound
+KILLED infer sixth angle derivative zero from quartic ambient
+KILLED treat polarized adjoint as complex bilinear
+PASS
+7 modules, exact diagnostics: EXIT0

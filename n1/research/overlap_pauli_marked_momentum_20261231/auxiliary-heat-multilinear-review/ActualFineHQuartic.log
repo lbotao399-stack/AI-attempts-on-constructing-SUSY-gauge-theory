@@ -1,0 +1,6 @@
+'Step18Aux.LocalHeat.Derivative.rawFineH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHMultilinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuartic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuarticCLM_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fine_SU2_base_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

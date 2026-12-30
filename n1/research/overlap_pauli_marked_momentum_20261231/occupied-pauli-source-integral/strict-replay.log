@@ -1,0 +1,18 @@
+../occupied-haar-jacobian/SOURCE_SHA256SUMS: OK
+../occupied-haar-jacobian/REPLAY_SHA256SUMS: OK
+../occupied-relative-chart/SOURCE_SHA256SUMS: OK
+../occupied-relative-chart/REPLAY_SHA256SUMS: OK
+'Step17Source.Occupied.HardTwo.pauliMat_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.pauliFieldWrite_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.pauliExpField_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.pauliFieldWrite_read_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_pauli_logHaar_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_pauliSource_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.pauliSource_vacuum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_pauliSource_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_pauliSource_correlation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

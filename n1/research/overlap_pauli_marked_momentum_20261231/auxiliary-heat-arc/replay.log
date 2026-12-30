@@ -1,0 +1,72 @@
+ActualSU2MarkArc.lean: OK
+ActualMarkedHDerivative.lean: OK
+ActualHeatFunctionalSmooth.lean: OK
+ActualNativeHeatArcDerivative.lean: OK
+PauliDirectionNorm.lean: OK
+NormalizedHeatArcMark.lean: OK
+README.md: OK
+CORE_SHA256SUMS: OK
+compile.sh: OK
+replay.sh: OK
+cached-lean-path.sh: OK
+provenance.py: OK
+check_arc.py: OK
+owner source same at both exact pins: formal/overlay/Paper/Step01.lean 5a93a7e1f521b578c8bc2f43384552f27d4900d0
+owner source same at both exact pins: formal/overlay/Paper/Step02.lean 05b9b49bd9aad357d41816d2670d6ebcc51a69f3
+owner source same at both exact pins: formal/overlay/Paper/Vary.lean bbfae792b8d5a49e42c4aefce434b1a55a7ed011
+owner source same at both exact pins: formal/overlay/Paper/Smooth.lean cf242247042a26b45ef901bc3a1e821e21e6e08e
+owner source same at both exact pins: formal/overlay/Paper/Functional.lean 94efc3da320d6b8cc7790a6336668904fe9387a5
+owner source same at both exact pins: formal/overlay/Paper/Wilson.lean 9f544d5afb34ebabf69083f1927bdefa1126e916
+owner source same at both exact pins: formal/overlay/Paper/Symmetry.lean 1f877ca29e8b6266f3a345859153cde3827a2c0d
+exact donor: YM/CF/Operator/SignScalar.lean c939cf5b9d2b49043580ca5c1c8d3baaaeb07f74
+exact donor: YM/CF/Operator/Series.lean 1b15fc0b5224a50fdef22230ab250d9506651ff4
+exact physical source: overlap_gram_heat_dec25.md 811a954fedcb13e86aaf8f6061994c41a71e7e8d
+exact physical source: overlap_occupied_rotation_dec24.md 9b74dea22bc3b6cf0aa8807c834afbf127780494
+exact physical source: overlap_occupied_lifts_dec24.md fe1f110e8e3131c4253062172201c54d73afc2d4
+reviewed actual endpoint mark source lock: b5fa7769a2dcb59b3099d722734bb64772583abdaf68ed51cd2078dd26f1964e
+Lean4.32 / Mathlib exact verified.
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+=== ActualSU2MarkArc ===
+'Step18Aux.LocalHeat.Arc.arcMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arcMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.markArc_entry_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMarkedHDerivative ===
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_hop_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_coarse_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_fine_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatFunctionalSmooth ===
+'Step18Aux.LocalHeat.Arc.rsSeries_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_rsEval_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_projector_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.absFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.heatFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.creatorFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.removerFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.creatorFromH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.removerFromH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualNativeHeatArcDerivative ===
+'Step18Aux.LocalHeat.Arc.nativeCreatorPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.nativeRemoverPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arc_derivative_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_native_heat_arc_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PauliDirectionNorm ===
+'Step18Aux.LocalHeat.Arc.adjointDirection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjointDirection_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjointDirection_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NormalizedHeatArcMark ===
+'Step18Aux.LocalHeat.Arc.derivativeFactor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.scaled_actual_native_heat_arc_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+26 distinct standard-only/axiom-free audits.
+exact checks {'SU2 circle': 6, 'Pauli direction and Gram': 6, 'left color derivatives': 12, 'actual local Wilson slopes': 96}
+KILLED drop AP seam sign
+KILLED drop backward marked hop
+KILLED half-angle generator
+KILLED opposite generator sign
+KILLED right instead of left group multiplication
+KILLED wrong Wilson gamma derivative sign
+PASS
+6 modules, exact diagnostics: EXIT0

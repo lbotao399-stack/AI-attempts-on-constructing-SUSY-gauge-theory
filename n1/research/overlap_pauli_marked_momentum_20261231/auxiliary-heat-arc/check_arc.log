@@ -1,0 +1,8 @@
+exact checks {'SU2 circle': 6, 'Pauli direction and Gram': 6, 'left color derivatives': 12, 'actual local Wilson slopes': 96}
+KILLED drop AP seam sign
+KILLED drop backward marked hop
+KILLED half-angle generator
+KILLED opposite generator sign
+KILLED right instead of left group multiplication
+KILLED wrong Wilson gamma derivative sign
+PASS

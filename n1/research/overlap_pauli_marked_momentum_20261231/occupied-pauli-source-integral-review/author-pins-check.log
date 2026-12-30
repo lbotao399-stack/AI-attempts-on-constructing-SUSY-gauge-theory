@@ -1,0 +1,13 @@
+ActualPauliSourceIntegral.lean: OK
+AuditPauliSourceIntegral.lean: OK
+DEPENDENCY_LOCKS.txt: OK
+SOURCE_SCOPE.md: OK
+lean-here.sh: OK
+replay.sh: OK
+SOURCE_SHA256SUMS: OK
+AUDIT.json: OK
+strict-replay.log: OK
+../occupied-haar-jacobian/SOURCE_SHA256SUMS: OK
+../occupied-haar-jacobian/REPLAY_SHA256SUMS: OK
+../occupied-relative-chart/SOURCE_SHA256SUMS: OK
+../occupied-relative-chart/REPLAY_SHA256SUMS: OK

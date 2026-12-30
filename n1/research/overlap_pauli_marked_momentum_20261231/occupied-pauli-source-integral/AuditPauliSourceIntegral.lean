@@ -1,0 +1,11 @@
+import ActualPauliSourceIntegral
+
+#print axioms Step17Source.Occupied.HardTwo.pauliMat_continuous
+#print axioms Step17Source.Occupied.HardTwo.pauliFieldWrite_continuous
+#print axioms Step17Source.Occupied.HardTwo.pauliExpField_measurable
+#print axioms Step17Source.Occupied.HardTwo.pauliFieldWrite_read_ae
+#print axioms Step17Source.Occupied.HardTwo.actual_pauli_logHaar_read
+#print axioms Step17Source.Occupied.HardTwo.actual_pauliSource_integral
+#print axioms Step17Source.Occupied.HardTwo.pauliSource_vacuum_ne
+#print axioms Step17Source.Occupied.HardTwo.actual_pauliSource_expectation
+#print axioms Step17Source.Occupied.HardTwo.actual_pauliSource_correlation

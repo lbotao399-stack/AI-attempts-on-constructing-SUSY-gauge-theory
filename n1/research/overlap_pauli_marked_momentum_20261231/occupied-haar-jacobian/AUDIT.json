@@ -1,0 +1,617 @@
+{
+  "exit": 0,
+  "lean": "4.32.0",
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "unique": 120,
+  "new_theorems_and_auxiliaries": 115,
+  "copied_donor_theorems": 5,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "Step17Source.Occupied.HardTwo.e4_norm_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_mul_star": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qCoord_qMatrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2_adjugate_star": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2_lower_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2_lower_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_qCoord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qCoord_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_mul_qCoord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qCoord_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qCoord_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qLeft_mat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qLeft_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.Step12SphereMeasure.actual_area": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.Step12SphereMeasure.actual_radial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.Step12SphereInvariance.sphereMap_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.Step12SphereInvariance.radial_cone_preimage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.Step12SphereInvariance.actual_sphere_rotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sphereToSU2_su2ToSphere": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2ToSphere_sphereToSU2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qCoord_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2ToSphere_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sphereToSU2_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sphere_left_transport": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sphereHaar_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.normalizedSphereHaar_rotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_sphere_toSU2_haar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_SU2_haar_toSphere": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.tailSq_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneRoot_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneRoot_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneRoot_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneMap_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneDeriv_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneJacMatrix_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneDeriv_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.tail3_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.bSq_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemiSet_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneDomain_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemi_tailSq_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemi_root_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneMap_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneMap_injOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneDomain_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemisphere_measure_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemisphere_measure_lintegral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.splitCone_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.splitCone_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.coneDomain_preimage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.cone_lintegral_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radial_cone_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.cone_lintegral_factored": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sphere_hemisphere_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.normalized_hemisphere_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.physicalVectorPart_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.positiveHemisphere_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_SU2_hemisphere_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_hermitian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_owner_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRead_mat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.bSq_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRadius_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRadius_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliMat_exp_qMatrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRadius_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.bSq_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRadius_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRadius_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_sinc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_mem_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_injOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.bSq_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radius_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialScale_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialMap_hasFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialDeriv_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialJacMatrix_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialDeriv_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliHaarDensity_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliHaarDensity_at_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.lieOpenBall_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.liePunctured_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.vectorPunctured_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.hemiRoot_radialMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radial_image_hemisphere_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialInverse_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialInverse_radialMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.radialInverse_in_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.inverse_preimage_punctured": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.physicalPauliLog_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_SU2_pauli_haar_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.physicalPauliLog_principal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sourceLieCap_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sourceLieCap_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sourceChordCap_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.qMatrix_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_SU2_chord_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.physicalPauliLog_positive_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.sourceChordCap_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_SU2_supported_pauli_haar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliRead_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliFieldRead_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actualRelativeCap_pi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_free_cap_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_pauli_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

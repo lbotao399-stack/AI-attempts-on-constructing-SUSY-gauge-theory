@@ -1,0 +1,9 @@
+checked conservative explicit group length 65536
+exact checks {'HS block algebra': 40, 'plateau/envelope': 27, 'fine read sets': 7832, 'periodic site balls': 20, 'grouping': 1}
+KILLED clip entries instead of full HS block
+KILLED clip paths before summing complete block
+KILLED exclude inner plateau boundary
+KILLED forget twelve-column HS normalization
+KILLED omit second hard-two fine constituent
+KILLED reverse grouped power / remainder order
+PASS

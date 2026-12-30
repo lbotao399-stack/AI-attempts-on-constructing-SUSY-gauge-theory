@@ -1,0 +1,9 @@
+'Step18Aux.LocalHeat.Radial.choose_group_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.chosen_group_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.H_norm_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.remainder_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlackPower_closed_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlack_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlack_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
