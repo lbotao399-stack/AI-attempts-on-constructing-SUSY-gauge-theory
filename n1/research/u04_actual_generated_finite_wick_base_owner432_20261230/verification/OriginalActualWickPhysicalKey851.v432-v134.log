@@ -1,0 +1,6 @@
+'XuGap.ActualWickPhysicalKey851.actualFullTargetRestrictedSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickPhysicalKey851.actualFullPhysicalKeyBaseBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

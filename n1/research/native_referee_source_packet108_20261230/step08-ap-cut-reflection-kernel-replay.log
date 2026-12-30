@@ -1,0 +1,4 @@
+'Paper.cutReflection_next_is_cut_iff' depends on axioms: [propext, Quot.sound]
+'Paper.cutReflection_involution' depends on axioms: [propext, Quot.sound]
+'Paper.odd_fine_reflection_lift' depends on axioms: [propext, Quot.sound]
+'Paper.cutReflection_sign_preserved' depends on axioms: [propext, Quot.sound]

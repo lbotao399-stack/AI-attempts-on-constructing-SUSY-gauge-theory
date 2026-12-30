@@ -1,0 +1,6 @@
+'XuGap.ActualGeneratedOwnerModulus851.actualGeneratedOwnerProductExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedOwnerModulus851.actualGeneratedPhysicalOwnerBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
