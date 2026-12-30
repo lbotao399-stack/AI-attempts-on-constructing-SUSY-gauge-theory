@@ -87,7 +87,7 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
-The [cold read](reviews/b28074f4b-cold-read.md) records what a new reader
+The [cold read](reviews/80c3aceb7-cold-read.md) records what a new reader
 could recover. Run `python3 -I -B paper/check_read.py` to check its inputs.
 
 ## The parts
