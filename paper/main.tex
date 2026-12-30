@@ -35,28 +35,40 @@ in progress; Table~\ref{tab:status} lists the steps that it covers.
 The fields are an $\SU(2)$ gauge field and one Majorana field $\lambda$ in the adjoint representation, the gluino.
 The Lagrangian has a single coupling $g$, and no gluino mass. The classical theory has four real supercharges.
 
+The theorem concerns three kinds of gauge-invariant local fields: the chiral bilinears $\Tr\lambda\lambda$ and
+$\Tr\bar\lambda\bar\lambda$, and the products $\Tr F_{\rho\sigma}\lambda_\alpha$, of which the supercurrent is a combination.
+
 \begin{theorem}[Claimed]\label{thm:main}
-There are a sequence of lattice spacings $a_n\to0$, periods $L_n\to\infty$ and bare couplings $g_n\to0$ such that the
-correlations of the renormalized gauge-invariant local fields of the lattice theory of Section~\ref{sec:lattice} converge.
-The limits determine a Hilbert space $\Hil$, a unit vector $\Omega$, a unitary representation of the
-universal cover of the Poincar\'e group with generators $P_\mu$, and a dense domain $\Dom\subset\Hil$, with these properties.
+There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$ such that the
+correlations of the renormalized fields in the lattice theory of Section~\ref{sec:lattice} converge at separated points.
+The limit is an average over vacuum sectors. In almost every sector it is the Euclidean correlation of a quantum field theory on
+Minkowski space with a Hilbert space $\Hil$, a unit vector $\Omega$, a dense domain $\Dom$, and a unitary representation of the universal cover of
+the Poincar\'e group with generators $P_\mu$, such that
 \begin{enumerate}
-\item[(a)] The joint spectrum of $P$ lies in the closed forward cone, and $\Omega$ is invariant.
-\item[(b)] The renormalized gauge-invariant local fields are operator-valued distributions on $\Dom$. Their polynomials applied to
-$\Omega$ are dense, and they commute or anticommute at spacelike separation.
-\item[(c)] The theory is not a generalized free theory.
-\item[(d)] There are closed operators $Q_\alpha$, $\alpha=1,2$, whose domains contain $\Dom$, with
+\item[(a)] the joint spectrum of $P$ lies in the closed forward cone, and $\Omega$ is the only invariant vector up to a factor;
+\item[(b)] the three kinds of fields are covariant operator-valued distributions on $\Dom$, their products applied to $\Omega$ span a
+dense subspace, and they commute or anticommute at spacelike separation;
+\item[(c)] the connected two-point function of $\Tr\lambda\lambda$ and its adjoint is not a power of the distance;
+\item[(d)] there are operators $Q_\alpha$, $\alpha=1,2$, on $\Dom$ with
 \[
-\{Q_\alpha,Q_{\dot\beta}^{*}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0\quad\text{on }\Dom,\qquad
-Q_\alpha\Omega=Q_\alpha^{*}\Omega=0 .
+\{Q_\alpha,Q_{\dot\beta}^{*}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0,\qquad
+Q_\alpha\Omega=Q_\alpha^{*}\Omega=0 ;
 \]
-\item[(e)] The $Q_\alpha$ are the integrals of a conserved local current, transform as a Weyl spinor, and act on the local fields
-by the $\mathcal N=1$ transformation laws.
+\item[(e)] $Q_\alpha$ is the space integral of the conserved current $z\Tr F_{\rho\sigma}\gamma^\rho\gamma^\sigma\gamma^\mu\lambda$, is a Weyl spinor, and satisfies
+$[Q_\alpha,\Tr\lambda\lambda]=w\Tr F_{\rho\sigma}(\gamma^\rho\gamma^\sigma\lambda)_\alpha$ with $w\ne0$ and $[Q_\alpha,\Tr\bar\lambda\bar\lambda]=0$.
 \end{enumerate}
 \end{theorem}
 
+Property (c) excludes the free gauge multiplet and every other scale invariant theory.
+Connected correlations alone would not do this, because $\Tr\lambda\lambda$ is a composite field and
+has nonzero connected correlations also in the free theory.
 The theorem does not claim uniqueness of the limit, a mass gap, confinement, or a value for the gluino condensate.
-The limit is taken along subsequences. The vacuum $\Omega$ is chosen in one clustering sector, and other sectors may exist.
+
+\paragraph{The formal statement.}
+Theorem~\ref{thm:main} is written in Lean as \texttt{Paper.SuperYangMills} in the file \texttt{Target.lean}. It uses 60 definitions
+of this project, listed with their physical meaning in \texttt{dictionary.md}, and otherwise only the library Mathlib.
+Twelve theorems in \texttt{TargetTests.lean} test the definitions. For example, the Lorentz matrices preserve the Minkowski form,
+the supersymmetry algebra makes the energy nonnegative, and a theory whose bilinears vanish does not satisfy~(c).
 
 \paragraph{How to read the proof.}
 Section~\ref{sec:lattice} defines the lattice theory. Section~\ref{sec:flow} integrates out one momentum scale after another
@@ -171,10 +183,11 @@ operator of dimension at most four that breaks rotations.
 
 \step{20} \emph{Local fields.} The fields satisfy energy bounds. They act on a common invariant domain $\Dom$ and have the locality in (b).
 
-\step{21} \emph{Vacuum sector.} The vacuum functional is an integral of clustering functionals. Almost every one of them carries the same local fields, and one is selected.
+\step{21} \emph{Vacuum sector.} The vacuum functional is an integral of clustering functionals. Almost every one of them carries the same local fields and has a unique vacuum.
 
-\step{22} \emph{Interaction.} A connected correlation of composite fields, at separated points, differs from the value that every generalized free theory
-with the same two-point functions would give. \emph{Idea:} at short distance the difference is given by its leading perturbative term, which is nonzero.
+\step{22} \emph{Interaction.} The connected two-point function of $\Tr\lambda\lambda$ and its adjoint is not a power of the distance.
+\emph{Idea:} $g^2\Tr\lambda\lambda$ is independent of the normalization scale. At short distance $r$ the function is therefore $r^{-6}(\log r)^{-2}$ up to a
+factor that tends to a constant, by the coupling flow of Step~12. The project's notes prove a different criterion, the comparison of a correlation with its value in the free theory.
 
 \step{23} \emph{Stress tensor.} There is a symmetric conserved local field $T_{\mu\nu}$ whose integrals generate the translations of Step~19.
 
@@ -195,8 +208,9 @@ equations of motion.
 \step{27} \emph{Contact terms.} The products of $S^\mu_\alpha$ with local fields and with a second supercurrent extend to coincident points so that
 the supersymmetry identities hold with one consistent set of contact terms.
 
-\step{28} \emph{Supercharges.} The integrals of $S^0_\alpha$ over balls of growing radius converge strongly on $\Dom$ to closable operators. Their closures $Q_\alpha$ and the
-corresponding operators for $\bar S$ are adjoint to each other. \emph{Idea:} smearing in time and the energy bounds of Step~20 suppress the surface terms. No mass gap is used.
+\step{28} \emph{Supercharges.} The integrals of $S^0_\alpha$ over balls of growing radius converge in the sense of matrix elements between vectors of $\Dom$. The limits $Q_\alpha$ and the
+corresponding operators for $\bar S$ are adjoint to each other, hence closable. Strong convergence fails for a fixed smearing in time,
+because the surface of the ball contributes a norm that grows with its radius. \emph{Idea:} by locality the surface terms commute with fields in a bounded region. No mass gap is used.
 
 \step{29} \emph{Action on fields.} The charges act on the local fields by the $\mathcal N=1$ transformation laws and transform as a Weyl spinor.
 

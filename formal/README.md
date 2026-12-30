@@ -16,6 +16,14 @@ admissible gauge field. It uses only Lean's three standard axioms. It makes the
 rotation λ → iλ an exact symmetry of the lattice measure, and that symmetry
 forbids the gluino mass.
 
+## The target
+
+`Paper.SuperYangMills` in [`Target.lean`](overlay/Paper/Target.lean) states the
+final theorem. It is a definition: the theorem is not proved yet. The statement
+uses only Mathlib and the 60 definitions listed in the
+[dictionary](../paper/dictionary.md), none of which come from the ported proof.
+[`TargetTests.lean`](overlay/Paper/TargetTests.lean) tests the definitions.
+
 ## What is here
 
 | Path | Content |
@@ -25,6 +33,8 @@ forbids the gluino mass.
 | `edits/` | changes inside files that are mostly upstream |
 | `port.py` | assembles the project, or records the changes of a project tree |
 | `setup.sh` | installs the pinned Lean and assembles the project in one command |
+| `Statement.lean` | lists every definition that the target theorem uses |
+| `receipt.py` | compiles the finished steps and the target, and records the result |
 | `check.sh` | compiles chosen modules of that project and prints the errors |
 
 The upstream repository has no licence, so its text is not copied here. To read

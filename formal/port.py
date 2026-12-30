@@ -21,7 +21,7 @@ PIN = json.loads((HERE / "upstream.json").read_text())
 
 
 def git(root, *args):
-    return subprocess.run(["git", "-C", root, *args], check=True, capture_output=True, text=True).stdout
+    return subprocess.run(["git", "-c", "core.quotepath=off", "-C", root, *args], check=True, capture_output=True, text=True).stdout
 
 
 def check_upstream(root):

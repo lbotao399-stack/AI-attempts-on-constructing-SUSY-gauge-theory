@@ -33,6 +33,29 @@ def same_tree(root):
                                 if not filecmp.cmp(fresh / n, root / "project" / n, shallow=False)]
 
 
+def statement(root, env):
+    """What a reader must know to read the target, and the tests of its definitions."""
+    path = subprocess.run(["lake", "env", "printenv", "LEAN_PATH"], cwd=root / "project", env=env,
+                          check=True, capture_output=True, text=True).stdout.strip()
+    out = subprocess.run(["lean", str(HERE / "Statement.lean")], cwd=root / "project",
+                         env=dict(env, LEAN_PATH=path), capture_output=True, text=True)
+    defs = [l.split()[1:] for l in out.stdout.splitlines() if l.startswith("DEF ")]
+    tests = dict(re.findall(r"^TEST (\S+) \[(.*)\]$", out.stdout, re.M))
+    if out.returncode or not defs:
+        sys.exit("statement audit failed: " + out.stdout[-2000:])
+    foreign = [n for n, module, *_ in defs if not module.startswith("Paper.")]
+    if foreign:
+        sys.exit(f"the target uses definitions of the ported proof: {foreign}")
+    entries = set(re.findall(r"`([\w.]+)`", "".join(
+        l.split("|")[1] for l in (HERE.parent / "paper/dictionary.md").read_text().splitlines() if l.startswith("| `"))))
+    names = {n.removeprefix("Paper.") for n, *_ in defs}
+    if entries - names:
+        sys.exit(f"dictionary entries without a definition: {sorted(entries - names)}")
+    return {"compiled": True, "definitions": len(defs), "lines": sum(int(b) - int(a) + 1 for _, _, a, b, _ in defs),
+            "undocumented": sorted(n for n, *_, doc in defs if doc != "true" or n.removeprefix("Paper.") not in entries),
+            "tests": sum(set(re.split(r",\s*", ax)) <= score.AXIOMS | {""} for ax in tests.values())}
+
+
 def main():
     root = Path(sys.argv[1]).resolve()
     project = root / "project"
@@ -43,7 +66,8 @@ def main():
                PATH=f"{root / 'elan/bin'}:{os.environ['PATH']}")
     claims = json.loads((HERE.parent / "paper/claims.json").read_text())
     named = {t: s["lean"]["module"] for s in claims["steps"] if s["lean"] for t in s["lean"]["theorems"]}
-    modules = sorted(set(named.values()))
+    target = claims["target"]
+    modules = sorted(set(named.values()) | {target["module"], target["tests"]})
     built = subprocess.run(["lake", "build", *modules], cwd=project, env=env, capture_output=True, text=True)
     if built.returncode:
         sys.exit(built.stdout[-3000:])
@@ -58,10 +82,10 @@ def main():
     bad = {t: ax for t, ax in found.items() if not set(ax) <= score.AXIOMS}
     if bad:
         sys.exit(f"unexpected axioms: {bad}")
-    receipt = {"source": score.formal_digest(), "theorems": found,
+    receipt = {"source": score.formal_digest(), "theorems": found, "statement": statement(root, env),
                "clean_build": False, "axiom_audit": False, "second_kernel": False}
     (HERE / "receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
-    print(json.dumps(found, indent=1))
+    print(json.dumps({k: receipt[k] for k in ("theorems", "statement")}, indent=1))
 
 
 if __name__ == "__main__":

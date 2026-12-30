@@ -1,15 +1,15 @@
 # Referee-readiness score
 
-**20.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**30.87 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
 | T | Steps proved in Lean | 30 | 4.00 | 4 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
-| S1 | Target file compiles | 2 | 0.00 |  |
-| S2 | At most 60 definitions and 600 lines | 3 | 0.00 |  |
-| S3 | Docstring and dictionary entry for each | 2 | 0.00 |  |
-| S4 | At least eight tests of the definitions | 3 | 0.00 | 0 tests |
+| S1 | Target file compiles | 2 | 2.00 |  |
+| S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 267 lines |
+| S3 | Docstring and dictionary entry for each | 2 | 2.00 |  |
+| S4 | At least eight tests of the definitions | 3 | 3.00 | 12 tests |
 | V1 | Clean build from pinned sources | 4 | 0.00 |  |
 | V2 | Axiom audit | 3 | 0.00 |  |
 | V3 | Second kernel | 3 | 0.00 |  |

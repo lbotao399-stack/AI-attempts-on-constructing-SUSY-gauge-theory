@@ -1,8 +1,11 @@
 {
  "schema": 1,
  "target": {
-  "module": null,
+  "module": "Paper.Target",
   "theorem": null,
+  "definition": "Paper.SuperYangMills",
+  "tests": "Paper.TargetTests",
+  "author_family": "Claude",
   "reviews": []
  },
  "steps": [
@@ -285,7 +288,7 @@
    "id": "22",
    "part": "Continuum",
    "title": "Interaction",
-   "statement": "Some connected correlation differs from every generalized free theory with the same two-point function.",
+   "statement": "The connected two-point function of the two chiral gluino bilinears is not a power of the distance. This excludes the free gauge multiplet and every other scale invariant theory.",
    "gates": [
     "D05",
     "D11"
@@ -363,7 +366,7 @@
    "id": "28",
    "part": "Supersymmetry",
    "title": "Supercharges",
-   "statement": "The integrated currents converge to closed operators on the common domain, and the charges of opposite chirality are adjoint to each other.",
+   "statement": "The matrix elements of the integrated currents converge to operators on the common domain, and the charges of opposite chirality are adjoint to each other.",
    "gates": [
     "F01",
     "F02",
