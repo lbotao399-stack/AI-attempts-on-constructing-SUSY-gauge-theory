@@ -1,0 +1,7 @@
+TRANSVERSE trace dual basis conversion: Matrix([[I, 0], [0, -I]])
+LONGITUDINAL trace coefficients: Matrix([[-1, 0], [0, -1]])
+TRANSVERSE trace dual basis conversion: Matrix([[I, 0], [0, -I]])
+LONGITUDINAL trace coefficients: Matrix([[-1, 0], [0, -1]])
+PASS exact transverse dual spin1/2 support equals restricted literal Algebra(17) epsilon-trace map for both chiralities.
+PASS literal inverse t current trace subtraction in fourth vector component: JTL4=J4−(r/2)barLambda.
+PASS full trace of plus divergence on lower mixed pair: [4,4,1,1,1] times epsilon, hence Lambda read from the same current-pair Ward defect.

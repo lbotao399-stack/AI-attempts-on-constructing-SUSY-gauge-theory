@@ -18,7 +18,16 @@ Lean checks only that the lists suffice.
 
 Spectrum in the forward cone; one invariant unit vacuum, unique up to a factor; supercharges with their adjoints, algebra, Lorentz covariance, zero on the vacuum.
 Source: `IsWightman` and `Supersymmetry` in `Target.lean`. The target states the relations of the charges as forms on a domain; the list asks for operators on all smooth vectors.
-That step is not written.
+The corresponding source-compatible extension from words is a separate conditional argument.
+
+**Coordinates.** The two theories use different conventions, and a translation has to convert them (worked out in the review of #2158, not in Lean):
+
+- `Paper`: time has index 3, `x̂ = x₃ I - Σ xᵢ σᵢ`. `GoT`: time has index 0, `mink x = x₀ I + Σ x_k σ_k`.
+- So `x_GoT = (x₃, -x₀, -x₁, -x₂)` in terms of the coordinates of `Paper`, with the same matrix in `SL(2,ℂ)`. The momenta then agree without a further sign, and the
+  forward cone is preserved.
+- With `Q̄ = -Q*` and `a = 2` the signs of the adjoints and of the algebra agree.
+
+What remains to be proved is that the charges, given as forms, are operators on all smooth vectors, and that their relations hold there. The target has two bilinear labels and 24 antisymmetry-reduced strength labels (66 raw labels before this relation); it does not give the larger graded field roster used here. The extension from a word core to smooth vectors is handled conditionally in [#2205](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2205), separately from the physical hypotheses.
 
 ## 2. `Steps`: in the text of the steps, not in the target
 

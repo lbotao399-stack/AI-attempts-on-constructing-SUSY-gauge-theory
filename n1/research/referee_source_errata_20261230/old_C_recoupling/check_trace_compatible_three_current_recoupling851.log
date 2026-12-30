@@ -1,0 +1,9 @@
+raw projected arrays [((0, 0, 1, 1), [0, 24, -24]), ((0, 1, 0, 1), [0, 12, -12]), ((0, 1, 1, 0), [0, 12, -12]), ((1, 0, 0, 1), [0, 12, -12]), ((1, 0, 1, 0), [0, 12, -12]), ((1, 1, 0, 0), [0, 24, -24])]
+rank 1 null space [Matrix([
+[1],
+[0],
+[0]]), Matrix([
+[0],
+[1],
+[1]])]
+PASS zero q0(B1) column and exact cancellation of equal half-B+derivative columns in the trace-compatible doubly transverse spin1/2 projection.
