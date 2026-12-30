@@ -52,9 +52,21 @@ the center and need a new proof here:
    field. Here the invariant mass exists, and only the order-four chiral
    rotation excludes it.
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
-   from fermion zero modes. Here it cannot.
+   from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
+   background is harmless: one Wilson line around the torus has adjoint trace at
+   least -3/4. **Open:** a fixed share of the gauge weight must satisfy this.
+   `YM.CF.Toron.loop_average` proves it for weights that are products over
+   plaquettes. The blocked action also has a nonlocal quadratic term of order
+   1/g², so that theorem does not apply to it.
 3. **Center sectors.** For SU(5) the matter suppresses the sectors with a
    center twist. Here the center symmetry is exact and the sectors have equal
    weight.
+
+Three smaller places also use the SU(5) matter: the tests in
+`YM.SU5.Selected.Cor.Rubric`, `YM.SU5.FiniteGaugeData.Pannier.Centrist` and
+`YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge
+(replacement: the average over `YM.CF.SU.tetra`), and
+`YM.CF.Continuum.Needle` uses a background with one light fermion mode, where
+the adjoint has two.
 
 Supersymmetry is a further part; nothing upstream corresponds to it.
