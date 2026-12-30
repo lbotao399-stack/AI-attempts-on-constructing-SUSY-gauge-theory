@@ -47,4 +47,4 @@ python3 -I -B -W error "$p/verify.py" --sources-only
 python3 -I -B -u -W error "$p/verify.py" --lean "$LEAN" --project "$PROJECT" --out "$STAGE"
 ~~~
 
-The staged audit checked 298 pinned upstream modules and 36 local modules at trust zero with fatal warnings. The individual and joint reports agree on 1,543 names including 130 local names, SHA-256 `75f007d69db91786610c37474c3196262172b91060c9677228b396fdeadd52b5`. The allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. The kernel replay over the library base accepted 4,424 constants with all 1,543 names present, skipping 30 generated partial recursors.
+The staged audit and a separate rebuild in an empty stage both checked 298 pinned upstream modules and 36 local modules at trust zero with fatal warnings. The individual and joint reports agree on 1,543 names including 130 local names, SHA-256 `75f007d69db91786610c37474c3196262172b91060c9677228b396fdeadd52b5`. The allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. The kernel replay over the library base accepted 4,424 constants with all 1,543 names present, skipping 30 generated partial recursors.
