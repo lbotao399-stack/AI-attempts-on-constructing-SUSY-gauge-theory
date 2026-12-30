@@ -1,0 +1,6 @@
+'XuGap.OriginalActualSelectedRatioAtoms432.actual_linear_exponent_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedRatioAtoms432.actual_quadratic_exponent_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

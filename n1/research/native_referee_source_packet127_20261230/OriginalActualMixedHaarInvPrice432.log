@@ -1,0 +1,3 @@
+'XuGap.OriginalActualMixedHaarInvPrice432.actual_mixed_haar_inv_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

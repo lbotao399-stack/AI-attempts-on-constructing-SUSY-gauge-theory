@@ -1,0 +1,6 @@
+'XuGap.ActualColumnCountertermReentry851.actualColumnTransportSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualColumnCountertermReentry851.actualOriginalCountertermReentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

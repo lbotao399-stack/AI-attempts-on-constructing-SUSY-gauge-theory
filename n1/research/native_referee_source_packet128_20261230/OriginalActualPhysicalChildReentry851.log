@@ -1,0 +1,12 @@
+'XuGap.ActualColumnCountertermReentry851.actualCenteredDigitBijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualColumnCountertermReentry851.actualChildFiberOffsetBijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualColumnCountertermReentry851.actualChildFiberCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualColumnCountertermReentry851.actualPhysicalChildColumnReentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
