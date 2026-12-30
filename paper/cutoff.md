@@ -2,17 +2,19 @@
 
 [Wilson bound](regulator.md) · [Index domain](index-four.md) · [Step 5](claims.json) · [Fermion integral](sources.md)
 
-The article asks for a smooth cutoff of positive type. The definition
-[`IsCutoff`](../formal/overlay/Paper/Target.lean) requires a continuous
-nonnegative class function positive at one, supported on a small ball.
-We can satisfy both sets of requirements with one function.
+[`IsCutoff`](../formal/overlay/Paper/Target.lean) requires a smooth function
+of the real trace, nonnegative on the group, positive at one and zero
+outside a small ball. [Step 5](main.tex) additionally needs positive type
+for its gauge argument. Here is a single function with both properties.
 
 ## A concrete choice
 
 For $g\in SU(2)$ let $t=\|g-1\|_{\rm op}$. The two conjugate eigenvalues
 give $t^2=2-\operatorname{Re}\operatorname{tr}g$, a smooth class function.
-Use any $0<r\le1/1000$, for example $r=2^{-68}$ for the
-[all-volume index calculation](index-four.md). Let $b(g)$ be
+Use any $0<r\le1/1000$. Taking $r=\min(2^{-68},\varepsilon(B))$
+also meets both the [all-volume index bound](index-four.md) and the
+[formal Step 4](../formal/overlay/Paper/Step04.lean) after fixing a
+sufficiently large $B$. Let $b(g)$ be
 `Real.smoothTransition` at $(r/2)^2-t^2$. The transition at $s$ is
 $h(s)/(h(s)+h(1-s))$, with $h(s)=e^{-1/s}$ for $s>0$ and zero otherwise.
 All right derivatives of $h$ vanish at zero since each is a polynomial
@@ -32,6 +34,48 @@ If the integrand is nonzero, the triangle inequality gives
 $$
 \|g-1\|\le\|g-x\|+\|x-1\|=\|1-g^{-1}x\|+\|x-1\|<r .
 $$
+
+## Smoothness as a function of the trace
+
+A smooth central function must still be written as a smooth function
+on the **whole real line** in `IsCutoff.smooth`. Away from trace $\pm2$,
+use the diagonal representative with entries $e^{\pm\mathrm i\theta}$
+and $0<\theta<\pi$. The inverse of $\theta\mapsto 2\cos\theta$ is smooth
+there. Near trace $-2$ the function vanishes.
+
+At trace $2$, write $f(\theta)$ for $c$ on that representative. It is
+smooth and even because the two eigenvalues are conjugate under a Weyl
+reflection. For any smooth even $f$,
+
+$$
+\frac{d}{du}f(\sqrt u)
+=\frac12\int_0^1 f''(v\sqrt u)\,dv,\qquad u>0 .
+$$
+
+The integral is again a smooth even function of $\sqrt u$. Iteration
+gives continuous right derivatives of every order at zero. The function
+$u\mapsto 2-2\cos\sqrt u$ has a convergent power series at zero with
+derivative one. Its local inverse gives the same conclusion for
+$x=2-\operatorname{Re}\operatorname{tr}g$ in place of $u$.
+
+For a direct extension across $x=0$, let $a_j$ be these right derivatives
+in $x$ and choose a smooth compactly supported $\chi$ equal to one near
+zero. On $x<0$ take
+
+$$
+\sum_{\substack{j\ge0\\\text{derivative orders}}}
+\frac{a_j x^j}{j!}\chi(x/\delta_j).
+$$
+
+For $j>0$ choose $0<\delta_j\le1$ so the first $j$ norms, of derivatives
+of orders $0\le m<j$, of the $j$th summand are bounded by $2^{-j}$.
+This is possible since scaling pulls out $\delta_j^{j-m}$, leaving the
+supremum norm of the $m$th derivative of $a_j x^j\chi(x)/j!$.
+Take $\delta_0=1$. Each differentiated tail converges uniformly and the
+derivative of order $m$ at zero is $a_m$. Joining the two sides and
+extending by zero beyond $x=4$ supplies the required trace function.
+
+## Positive type
 
 For arbitrary group elements $g_i$ and complex coefficients $z_i$,
 with $i,j$ indexing a finite list, left invariance gives
@@ -57,11 +101,17 @@ $W_\beta(g)=e^{\beta\operatorname{Re}\operatorname{tr}g/2}c(g)$.
 The trace is real on SU(2). The series converges uniformly since
 $|\operatorname{tr}g|\le2$.
 
-The distinction matters. The continuous class function
-$\max(0,1-t/r)(1+6t/r)$ also satisfies `IsCutoff`. Its values at
-$t=0,r/2$ are $1,2$. For a two-element list consisting of the identity
-and a matrix at distance $r/2$, the determinant of its kernel is
-$1-2^2=-3$. Small support and nonnegativity alone do not imply positive type.
+To see why this extra condition matters, take the smooth trace function
+
+$$
+\operatorname{smoothTransition}\big(2(1-t^2/r^2)\big)(1+4t^2/r^2).
+$$
+
+It satisfies `IsCutoff`. Its values at $t=0,r/2$ are $1,2$, since the
+transition equals one on $[1,\infty)$. Take the identity and a diagonal
+matrix with $\cos\theta=1-r^2/8$. Their kernel has determinant
+$1-2^2=-3$. Thus even smoothness, small support and nonnegativity
+together do not imply positive type.
 
 ## The two reflection planes
 

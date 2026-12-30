@@ -80,11 +80,11 @@ $$
 $$
 
 This is exactly the comparison needed for
-[`Regular (fermionLinks U)`](../formal/overlay/Paper/Step03.lean).
+[`Regular (fermionLinks U)`](../formal/overlay/Paper/Step02.lean).
 It extends to the closed support by continuity. It also holds with either
 or both shifts inverted since $[T_i^{-1},T_j]=-T_i^{-1}[T_i,T_j]T_i^{-1}$.
-The example `cutoffWeight` in [Step 4](../formal/overlay/Paper/Step04.lean)
-cuts off **matter** plaquettes directly. It is a different weight.
+[`wilsonFamily`](../formal/overlay/Paper/Wilson.lean) uses this argument
+to pass the actual fine weight to [Step 3](../formal/overlay/Paper/Step03.lean).
 
 ## 3. The lower bound without a square-root loss
 

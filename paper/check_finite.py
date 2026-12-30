@@ -190,6 +190,58 @@ def check_sources():
             assert (mask & 3).bit_count() - (mask >> 2).bit_count() == index
 
 
+def check_bilinears():
+    # One chirality, all three colors. Independent auxiliary generators are
+    # ordered first. Test the top coefficient before integrating the gluino.
+    def add(*terms):
+        result = {}
+        for term in terms:
+            for k, v in term.items():
+                result[k] = result.get(k, 0) + v
+        return {k: v for k, v in result.items() if v}
+
+    def scale(c, poly):
+        return {k: c*v for k, v in poly.items() if c*v}
+
+    def power(poly, n):
+        result = {0: 1}
+        for _ in range(n):
+            result = multiply(result, poly)
+        return result
+
+    for c in (1, -1):
+        block = sp.Matrix([[0, c], [-c, 0]])
+        C = sp.diag(block, block, block)
+        weight = exponential(-C)
+        physical = exponential(C)
+        doublet = [{1 << i: 1, 1 << (6+i): 1} for i in range(6)]
+        sigma = add(*(scale(2*c, multiply(doublet[i], doublet[i+1])) for i in range(0, 6, 2)))
+        B = {3 << i: 2*c for i in range(0, 6, 2)}
+        shifted = add(B, {0: -6})
+
+        def average(poly):
+            return {k >> 6: v/weight[63] for k, v in multiply(weight, poly).items() if k & 63 == 63}
+
+        def mean(poly):
+            return multiply(physical, poly).get(63, 0)/physical[63]
+
+        assert average(sigma) == shifted
+        assert average(power(sigma, 2)) == add(power(shifted, 2), scale(4, B), {0: -12})
+        assert average(power(sigma, 3)) == add(power(B, 3), scale(-6, power(B, 2)),
+                                               scale(24, B), {0: -48})
+        assert [mean(power(B, j)) for j in (1, 2, 3)] == [6, 24, 48]
+        assert mean(average(power(sigma, 3))) == 0 and mean(power(shifted, 3)) == 48
+        # Insert either spin component from a second site. Order the two
+        # new auxiliary generators after the six old ones, before all gluinos.
+        sigma8 = {(k & 63) | ((k >> 6) << 8): v for k, v in sigma.items()}
+        w8 = exponential(sp.diag(-C, -block))
+        for i in (0, 1):
+            other = {1 << (6+i): 1, 1 << (14+i): 1}
+            actual = multiply(w8, multiply(other, sigma8))
+            assert {k >> 8: v/w8[255] for k, v in actual.items() if k & 255 == 255} == \
+                multiply({1 << (6+i): 1}, shifted)
+
+
 def check_cell_paths():
     # Each signed step is +/- (axis+1). Reduce the comparison words inside
     # the patch, checking every intermediate vertex, including the end caps.
@@ -311,6 +363,6 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so all assertions are checked.")
     for check in [check_constants, check_color_and_plaquette, check_pairing,
-                  check_spin_and_index, check_sources, check_cell_paths, check_schur]:
+                  check_spin_and_index, check_sources, check_bilinears, check_cell_paths, check_schur]:
         check()
         print(f"PASS {check.__name__}")

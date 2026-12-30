@@ -274,3 +274,86 @@ survive only if $k_+-k_-=\nu$. After gauge integration the condition is
 $k_+-k_-=0\bmod4$ on the index domain. This recovers the
 [on-site calculation](../n1/research/overlap_adjoint_20261205/onsite_axial_sources.md)
 with the draft's $C$.
+
+## Which bilinear is odd?
+
+The preceding calculation uses the doubled field. Write $B_\pm$ for
+the **unshifted** local bilinear $\lambda^T C P_\pm\lambda$, with
+$P_\pm=(1\pm\gamma_5)/2$. On each chiral spin pair of each color the
+upper off-diagonal entry of $C$ is $c=1$ or $-1$. In its original spin
+order the auxiliary weight is $1-c y^1y^2$. Dividing the top coefficient
+by the one for this weight gives
+
+$$
+\langle y^1\rangle_y=\langle y^2\rangle_y=0,\qquad
+\langle y^1 y^2\rangle_y=-1/c,\qquad
+\langle 2c(\lambda^1+y^1)(\lambda^2+y^2)\rangle_y
+=2c\lambda^1\lambda^2-2 .
+$$
+
+Here only $y$ is integrated. There are three colors, so
+
+$$
+\begin{aligned}
+B_\pm(\mathrm i^{\gamma_5}\sigma)&=-B_\pm(\sigma),\\
+\langle B_\pm(\sigma)\rangle_y&=B_\pm(\lambda)-6,\\
+B_\pm(\mathrm i^{\gamma_5}\lambda)-6&=-B_\pm(\lambda)-6
+\ne -(B_\pm(\lambda)-6).
+\end{aligned}
+$$
+
+The first line and invariance of the doubled integral imply a zero
+one-point function for the second line. A linear substitution of the
+physical generators always fixes the constant term. See
+[`quarter_bilinear` and `fiber_bilinear`](../formal/overlay/Paper/Bilinear.lean).
+
+This argument does not invert $D$. Even when $D$ has a kernel, the gap
+of $H$ gives the spectral projection $P_{>0}(H)$ and
+$D=(1-\gamma_5)/2+\gamma_5 P_{>0}(H)$. Insert **this $D$** into the
+polynomial doubled integral above. Replacing $D^{-1}-1$ by the projection
+inside a normalized propagator has no such justification.
+
+### Products at distinct sites
+
+At fixed $\lambda,U$, the auxiliary Gaussian is a product over sites,
+each with a nonzero top coefficient and an even number of variables.
+For an ordered list with one factor per site, integrate the auxiliary
+variables one site at a time. Only terms filling that site's entire
+auxiliary degree survive. Moving these twelve generators past any
+other factors gives sign $+1$. The $\lambda$ factors retain their order.
+Hence every bilinear of $\sigma$ is replaced by the shifted bilinear and
+every $F_{\rho\sigma}\sigma_\alpha$ by $F_{\rho\sigma}\lambda_\alpha$,
+with **no cross contractions**. This includes every nonzero summand in
+[`latticeCorrelation` with a `TimeOrdered` test](../formal/overlay/Paper/Target.lean):
+two coincident sites would have equal Euclidean times.
+
+A raw list with $b$ bilinears and $n_+,n_-$ strengths with upper and
+lower spin, respectively, has quarter phase
+$(-1)^b\mathrm i^{n_+-n_-}$. On the index domain its integral is zero
+unless $2b+n_+-n_-$ is divisible by four. For a renormalized list, expand
+each row of $Z$ first. Parity alone need not preserve chirality.
+The argument concerns the full finite integral. A symmetry can permute
+vacuum sectors, so their individual one-point functions need not vanish.
+
+### A contact at one site
+
+For one chirality write $B=B_\pm(\lambda)$ and let $B_i$ denote its
+summand of color $i$. Each $B_i^2=0$. Distinct colors use disjoint
+auxiliary pairs. At one site this gives
+
+$$
+\begin{aligned}
+\langle B_\pm(\sigma)^2\rangle_y
+&=(B-6)^2-\sum_{\substack{i=1,2,3\\\text{colors}}}(B_i-2)^2
+=(B-6)^2+4B-12,\\
+\langle B_\pm(\sigma)^3\rangle_y
+&=6(B_1-2)(B_2-2)(B_3-2)
+=B^3-6B^2+24B-48 .
+\end{aligned}
+$$
+
+For example at $D=1$ the normalized physical Gaussian gives the first
+three moments of $B$ as $6,24,48$. The averaged cube in the last line
+has expectation zero, while $\langle(B-6)^3\rangle=48$.
+This is an algebraic check with the reference Gaussian, independent of
+whether $D=1$ occurs on a given lattice.
