@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**42.90 / 100.** Written by `score.py`; see [README.md](README.md).
+**43.90 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 7.00 | 7 of 30 |
+| T | Steps proved in Lean | 30 | 8.00 | 8 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 280 lines |
@@ -34,7 +34,7 @@
 | 04 | Exact identities | yes | yes |
 | 05 | Approximate reflection positivity | no | yes |
 | 06 | Block transformation | yes | yes |
-| 07 | Fluctuation integral | no | yes |
+| 07 | Fluctuation integral | yes | yes |
 | 08 | Small fields | no | yes |
 | 09 | Large fields | no | yes |
 | 10 | One complete step | no | yes |

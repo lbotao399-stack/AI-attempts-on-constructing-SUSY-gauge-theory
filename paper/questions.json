@@ -73,7 +73,7 @@
  },
  {
   "question": "Which steps have a Lean proof at present?",
-  "answer": "01, 02, 03, 04, 06, 11, 24 (as listed in the status table)"
+  "answer": "01, 02, 03, 04, 06, 07, 11, 24 (as listed in the status table)"
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",

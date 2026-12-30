@@ -246,13 +246,18 @@
    "id": "07",
    "part": "Flow",
    "title": "Fluctuation integral",
-   "statement": "The Gaussian integral of one scale has a uniform gap, a determinant controlled in a local norm, and propagators with uniform exponential decay.",
+   "statement": "Where all plaquettes are close to 1, the quadratic forms of the fluctuations of the gauge field and of the gluino, with the square of the averages over cells of side b added, have a gap that does not depend on the lattice or the gauge field. The forms and their inverses decay exponentially, and their determinants are exponentials of sums of local terms up to exponentially small remainders.",
    "gates": [
     "C01",
     "C02",
     "C03"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step07",
+    "theorems": [
+     "Paper.step07"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",

@@ -240,7 +240,6 @@ YM.SU5.Assay.NoShortcut
 YM.SU5.Assay.Protect
 YM.SU5.Assay.Swell
 YM.SU5.Assay.Weather
-YM.SU5.FiniteGaugeData.Audit1102.Election
 YM.SU5.FiniteGaugeData.Reliance.Result
 YM.SU5.FiniteGaugeData.Signal.CurtainCall
 YM.SU5.FiniteGaugeData.Signal.Parachute

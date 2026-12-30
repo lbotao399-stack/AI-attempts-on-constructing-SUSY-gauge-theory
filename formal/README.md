@@ -117,11 +117,11 @@ the center and need a new proof here:
    - the bare value of `v` is chosen by the intermediate value theorem so that the mass
      vanishes at the end. The two theories then differ by a power of the running coupling.
 
-   **Placeholder.** Until this second theory exists, the ported modules that need exact
-   positivity assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has
-   no instance, and it is false for the physical theory. So a theorem with `[ExactTop]`
-   proves nothing yet, and none is counted. The assumption lets the later modules compile
-   and shows exactly where positivity enters.
+   **Placeholder.** Until this second theory exists, the modules that use exact positivity
+   assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has no instance,
+   and it is false for the physical theory. So a theorem with `[ExactTop]` proves nothing
+   yet, and none is counted. Only the modules that use positivity mention the class. The
+   flow of the coupling and the cutoff limit at a fixed period do not depend on it.
 
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
