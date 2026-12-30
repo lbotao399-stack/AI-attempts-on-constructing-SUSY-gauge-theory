@@ -1,0 +1,5 @@
+'XuGap.OriginalActualMixedCovarianceRare432.mixedCov_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedCovarianceRare432.mixedCov_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedCovarianceRare432.actual_mixed_window_error_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

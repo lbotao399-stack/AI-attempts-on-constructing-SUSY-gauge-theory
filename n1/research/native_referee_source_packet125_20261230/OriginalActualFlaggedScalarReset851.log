@@ -1,0 +1,16 @@
+'XuGap.ActualFlaggedCorrectionOwner851.actualNestedMaskReturn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualMaskCorrectionFlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualPositiveLogScalarReturn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualScalarCorrectionFlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualFlagCorrectionMeetsOld' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualScalarLedger' depends on axioms: [propext, Classical.choice, Quot.sound]

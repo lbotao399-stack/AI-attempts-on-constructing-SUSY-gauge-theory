@@ -1,0 +1,3 @@
+'OriginalActualPairedGram432.pairedOccupation_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.complexOccupation_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualOccupationSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

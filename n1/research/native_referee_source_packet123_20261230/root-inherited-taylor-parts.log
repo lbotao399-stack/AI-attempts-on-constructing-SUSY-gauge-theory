@@ -1,0 +1,4 @@
+Exact discrete Taylor expansion cases: 2401
+Noncommuting matrix summation-by-parts cases: 484
+Centered 4d cell-shift/count/injection cases: 100
+PASS; separate from actual mathematical native endpoint estimates.
