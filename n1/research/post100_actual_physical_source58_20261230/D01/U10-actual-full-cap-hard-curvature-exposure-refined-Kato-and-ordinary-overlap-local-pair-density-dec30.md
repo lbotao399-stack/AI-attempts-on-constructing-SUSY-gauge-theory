@@ -1,0 +1,43 @@
+# Actual full-cap hard-curvature exposure: weaker refined Kato criterion and ordinary overlapping low-pair density
+
+Signed /root/d01_low. Research only, extends NP7344 full-admitted-cap measured diffuse spinor result by weakening its pointwise amplitude condition to actual exponentially anchored hard-face exposure. Combines genuine ordinary opposite local/global coefficient+one hard face source as 899c/9061, with explicit polynomial-in-β constants required for the density conclusion. No full ordinary low pressure, localizing hypothesis, or typicality inferred.
+
+## 1. Actual deterministic compact hard-exposure condition
+
+Use NP7344 actual compact admitted full-cap AP proof field W, total action E≤E_max fixed, side C0 R fixed multiple of R. Its covariant shifts, Wilson polar matrices Q,Q0,Qe and true gap, positive orbital Q0 exactly as that proof. For a proof threshold δ_N↓0 call a represented plaquette hard when r_p≥δ_N. Define on this actual compact torus
+ H_δ^W(x)=Σ_{p:hard} exp(−c_* dist(x,p)),
+where c_* is a fixed sufficiently small fraction of the uniform actual gapped resolvent localization rate. Let v be normalized chiral, G²=Σ||A_i v||², d=||D_W v||=o(G), G≥c/(C0 R), as7344. Replace measured condition (A) by
+   <v,H_δ^W v> = o(G²).                                           (A')
+The old uniform amplitude condition implies (A') because #hard≤C E_max δ_N^-2 and each anchor has bounded exponential sum, but (A') permits arbitrarily large v away from hard faces. It is not a consequence of the native low height alone.
+
+Indeed let K be any actual finite-hop curvature matrix used in7344, i.e. fixed actual short-path swaps with coefficients bounded by sums of neighboring plaque chords or squares. Split K into pure bookkeeping hard-output rows (their genuine stencil contains a hard face) and soft-output rows; all unitaries/path weights unchanged. As7344, ||K_soft f||₂≤C δ_N^1/2||f||₄. The hard-output support and finite-hop input support lie in a bounded pad of the hard faces with absolute row/column envelope C; hence ||K_hard f||₂²≤C Σ_{x in padded hard support}|f(x)|². For any actual uniformly gapped finite-hop Z among Q,Q0,Qe, its true resolvent R_Z(t) has entry envelope C exp(−c_0 dist(x,y))/(1+t) and bounded ℓ4 op norm C/(1+t). Weighted Cauchy per row gives
+ Σ_{x in padded hard support}|R_Z(t)v(x)|²
+ ≤ C/(1+t)² Σ_z Σ_{p:hard} exp(−c_* dist(z,p)) |v(z)|².
+This follows by reserving half of c_0 for row summation and absorbing bounded pad and distance triangle, not by counting hard faces times ||v||∞²; multiple nearby hard anchors allowed and original torus periodic distance. Sobolev ||v||₄≤CG and (A') now prove
+ ||K v||₂=o(G),   ||K R_Z(t)v||₂=o(G)/(1+t).
+These are exactly the only hard/soft vector estimates needed in7344 §§1–3. True commutator resolvent identities and actual square-root integrals, positive Q0 and direct mixed gradient identities remain verbatim. In particular the square-root second-order term is bounded by ||E R0v||² times the resolvent bound, and cross linear terms by ||E v||·||e_t||=o(G²), with actual e_t=R0v−v/(1+t) and E=Q−Q0. For V_hard in the clover potential, actual support bounded pad of hard faces and sup≤C, so <v,V_hard v>≤C<v,H_δ^Wv>=o(G²). The soft potential remains bounded by C δ_N and uses the same refined centered spinor Kato3/4 and parity potential estimate. Thus for BOTH compact nearzero chiral vectors satisfying (A') the actual E≥16π²/9−small fixed loss, with fixed C0 chosen to ensure threshold>16.5. No extra index0 or force condition.
+
+## 2. Actual full-cap original pair transfer and changed shell
+
+In original ordinary p0 law use genuine paired GW normalized v_± at ultrasoft height c≤b_N, weight w_c=p0(1−c²)/c² as3b/4c96; balanced exact zero only genuine supported opposite cofactor. Consider same-center overlapping partial witnesses: BOTH partners have mass≥γ_N in one actual ball B_R0(o), R0=β^q, K=k logβ, γ_N=K^-1/2, true ratio32 shell bands and enclosing L=β^{q+k log32+o(1)}, q+k log32<1/4. Require b_N L/√γ_N→0. Define ORIGINAL hard exposure h_σ=<v_σ,H_δ^U v_σ> with sum over actual hard plaquettes in original entire native torus, same fixed exponential c_*, and choose δ=β^-s, 0<s<1/2, δ≫8t_N.
+
+If enclosing action≤16, choose genuine common good shell with action o(1) and combined pair transition input band mass O(1/K) by deterministic disjoint shell geometry (NP7344 §4). Actual full-cap compact shell comparator W_j keeps original U in all interior cutoff support and a true margin of length cR_j, and changes links only outside that unchanged region; gauge transformation is unitary on original spinors. Normalize both w_σ=χ_j v_σ, norm²≥γ_N, and transfer to actual compact AP patch with ||D_W ŵ_σ||≤C[b_N +R_j^-1 K^-1/2+exp(-cR_j)]/√γ_N=o(R_j^-1), as7344. The actual W_j total action≤16+o1 and represented cap stays full admitted.
+
+For hard exposure on compact patch, split hard faces into unchanged interior (original U up to gauge), and other faces outside cutoff support by genuine cR_j margin. The latter can be hard even if no original face was hard, but #≤C δ^-2 by compact total action. Their contribution on normalized cut vector is ≤Cδ^-2 exp(−c' R_j) (also allow fixed stencil pad, true compact torus geometry C0 large fixed). For unchanged faces, cutoff support and unchanged interior use same native coordinate lift (compact period C0R_j, true nonwrapping region), so exponential kernel there is bounded by constant times original exponential with rate c_* chosen once small enough; any distant wrap branch costs exp(−c'R_j) times #. Thus
+ <ŵ_σ,H_δ^{W_j} ŵ_σ> ≤ C h_σ/γ_N + C δ^-2 exp(−c'R_j).
+No global equality of changed shell field or absence of new hard faces is assumed.
+
+Take a deterministic sequence ε_N↓0, for example β^-u with fixed u>0. The measured *good exposure* event h_++h_-≤ε_N γ_N/L² then implies (A') for BOTH compact normalized vectors by actual G²≥c/R_j² and R_j≤L. Section1 contradicts E_comp≤16+o1. Therefore every original pair with overlapping partial witness and good exposure has enclosing action>16, hence actual strong sum≥E1=15.5 because genuine complete near-micro halo weak omitted action O(L⁴t_N²)=o1. Actual ordinary positive local opposite coefficient strong source and one deterministic x halo containing witness energy, exactly 3b/7344, pays total weighted good class ≤a^η, no volume squared.
+
+## 3. Actual weighted exposure bad class: density, not absolute
+
+For original weighted orthonormal paired low families define unnormalized ordinary measure 1/Z0 times p0-weighted sum (and actual supported balanced coefficient at null p0). At each deterministic x and actual hard face p, positivity of the original opposite complete local+global pair coefficient dominates the sum of w_c |v_σ(x)|² even restricted to any actual selected orthonormal family and with actual neutral hard face event. Invoke the SAME genuine original one local paired row + global mass first derivative + fixed neutral strong face joint source as899c/9061, including arbitrary prescribed row x and face p, no independent probabilities. Since actual threshold δ≫8t_N, one true hard face satisfies actual original strong radial energy≥cδ² and its strong multiplier has slope15/16. The resulting bound is
+ Z0^-1 ∫ 1_{r_p≥δ} Σ_{true low selected pairs} w_c |v_σ(x)|² dμ ≤ P_N exp(−c β δ²).
+For this density conclusion require the actual P_N polynomial in β (or any slower than exp(o(βδ²))); a mere a^-o(1) bound is insufficient since βδ²=o(log1/a). This is exactly the local marked-source prefactor issue, not an assumed conditioning of spectral marks. Summing over p with exp(−c_*d(x,p)) costs O(1) per x, then sum x once:
+ Z0^-1 ∫ Σ_pairs w_c (h_++h_-) dμ ≤ C V P_N exp(−c β δ²).
+By nonnegative Markov the bad exposure contribution per native volume is at most
+ (C L²/(ε_N γ_N)) P_N exp(−c β^{1−2s}).
+Together with actual rich good class this yields, on the stated polynomial prefactor premise,
+ (V Z0)^-1 ∫ Σ_overlapping-partial-pairs w_c dμ
+ ≤ C a^η/V + C poly(β) exp(−c β^{1−2s}).
+This is a genuine same ordinary density estimate for actual common partial local witnesses even with hard spikes, no assumed sup amplitude or weak cap. It is not absolute elimination of bad exposure contribution (the unscaled V remains), no proof of all low density: unlocalized pairs, arbitrary distant or one-sided partial local components remain. Nor does a density estimate alone pay weighted physical low inverse insertions or b2/p_* relative pressure. The result uses real original fixed marker input and explicit prefactor, and remains conditional on that exact joint source if it has not been supplied for arbitrary x,p.
