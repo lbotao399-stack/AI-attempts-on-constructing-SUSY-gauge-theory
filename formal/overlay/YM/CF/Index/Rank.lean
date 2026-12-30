@@ -127,8 +127,9 @@ theorem index_paths {v : Site (More N) → Vect} {d : ℝ} (hs : Slow x v d) (hv
     have a := (cA.mul cA).sub Carry.one; have b := (cO.mul cO).sub Carry.one; unfold Carry at a b
     have e : improved roll x f*improved roll x f-1=
         spread N inAd*(improved matter x f*improved matter x f-1)*(spread N inAd)ᴴ := by
-      nth_rw 1 [← Matrix.mul_one (improved roll x f*improved roll x f-1)]
-      rw [← roll_one,Matrix.mul_add,← Matrix.mul_assoc,← Matrix.mul_assoc,a,b,hO,sub_self,Matrix.mul_zero,Matrix.zero_mul,add_zero]
+      have o : improved roll x f*improved roll x f-1=(improved roll x f*improved roll x f-1)*
+          (spread N inAd*(spread N inAd)ᴴ+spread N inOne*(spread N inOne)ᴴ) := by rw [roll_one,Matrix.mul_one]
+      rw [o,Matrix.mul_add,← Matrix.mul_assoc,← Matrix.mul_assoc,a,b,hO,sub_self,Matrix.mul_zero,Matrix.zero_mul,add_zero]
     rw [e]; exact (sandwich iA _).trans hA
   obtain ⟨G,hG⟩ : ∃ G : UNI (Tx N Eight), G.val=Gfield (fun i : Site N => clutch (v (node i))) :=
     ⟨⟨_,G_unit _ fun i => clutch_mem (hv _)⟩,rfl⟩

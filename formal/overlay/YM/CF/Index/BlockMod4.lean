@@ -25,7 +25,8 @@ lemma block_gap (j : ℕ) (hj : 1≤j) : ∃ r : ℝ, 0<r ∧ ∃ v : ℕ, ∀ (
     unfold f; rw [he]
     simp only [mul_sub,sub_mul,mul_one,one_mul,Matrix.smul_mul,Matrix.mul_smul,hx.isIdempotentElem.eq]; module)
   refine ⟨m,p2,w,fun M N hv U hg => ?_⟩
-  exact (H M N hv).lib.boundOp p1.le ⟨_,⟨U,hg,by simpa using p2⟩⟩
+  have e : ∀ z, z=profile U → ‖z-profile U‖<m := fun z h => by rw [h,sub_self,norm_zero]; exact p2
+  exact (H M N hv).lib.boundOp p1.le ⟨_,⟨U,hg,e _ rfl⟩⟩
 
 section Entries
 variable {n : Type} [Fintype n] [DecidableEq n]
@@ -91,7 +92,10 @@ lemma improved_flat (U : Bkg (More N)) (f : Cover → Op SpinIdx) :
 lemma flat_sq (j : ℕ) (hj : 1≤j) (M : Male) (U : Bkg (More N)) :
     improved (1 : E →* UNI Slot) U (tub (bar j M.val))*improved (1 : E →* UNI Slot) U (tub (bar j M.val))=1 := by
   apply (love N).injective
-  rw [improved_flat,map_mul,map_one,improved_art j hj M,Tulip.profile_trivial]
+  rw [improved_flat]
+  change love N (_*_)=love N 1
+  rw [show ∀ A B : Op (Model N), love N (A*B)=love N A*love N B from fun A B => map_mul _ A B,
+    show love N (1 : Op (Model N))=1 from map_one _,improved_art j hj M,Tulip.profile_trivial]
   obtain ⟨he,hx⟩ := Tulip.art_one N hj M.val M.property
   rw [he]; simp only [mul_sub,sub_mul,mul_one,one_mul,Matrix.smul_mul,Matrix.mul_smul,hx.isIdempotentElem.eq]; module
 lemma rank_love (A : Op (Model N)) : (love N A).rank=A.rank := Matrix.rank_reindex ..
@@ -145,8 +149,8 @@ theorem block_mod_four (j : ℕ) (hj : 1≤j) : ∃ d : ℝ, 0<d ∧ ∃ r : ℝ
 /-- The slowness of the unit section that the comparison needs. -/
 def fine (j : ℕ) : ℝ := if h : 1≤j then (block_mod_four j h).choose else 1
 lemma fine_pos (j : ℕ) : 0<fine j := by
-  unfold fine; split
-  · exact (block_mod_four j _).choose_spec.1
+  unfold fine; split_ifs with h
+  · exact (block_mod_four j h).choose_spec.1
   · exact one_pos
 lemma fine_spec (j : ℕ) (hj : 1≤j) : ∃ r : ℝ, 0<r ∧ ∃ v : ℕ, ∀ {m B : Side} {e : ℝ},
     0≤e → e≤r → v≤(CSide m B).val → enoughV B e (fine j) → ∀ (M : Male) (U V : Bkg (Domain m B)), Guard U e → Guard V e →

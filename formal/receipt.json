@@ -1,5 +1,5 @@
 {
- "source": "00123acaddcc6616f61515d7fd0b1915db1da4a75d33f9fc670a814c98d77d47",
+ "source": "6c899634973fa5ad5eff7b589cd3949df2b436fe3e926c554592ca2b23543ce1",
  "theorems": {
   "Paper.step01": [
    "propext",
@@ -7,6 +7,21 @@
    "Quot.sound"
   ],
   "Paper.step02": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step03": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step04": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.cutoffWeight": [
    "propext",
    "Classical.choice",
    "Quot.sound"

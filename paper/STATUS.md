@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**16.10 / 100.** Written by `score.py`; see [README.md](README.md).
+**20.10 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 0.00 | 0 of 30 |
+| T | Steps proved in Lean | 30 | 4.00 | 4 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 0.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 0.00 |  |
@@ -28,10 +28,10 @@
 
 | Step | | In Lean | Reviewed |
 |---|---|---|---|
-| 01 | Group and matter | no | no |
-| 02 | Overlap operator | no | no |
-| 03 | Finite functional | no | no |
-| 04 | Exact identities | no | no |
+| 01 | Group and matter | yes | no |
+| 02 | Overlap operator | yes | no |
+| 03 | Finite functional | yes | no |
+| 04 | Exact identities | yes | no |
 | 05 | Finite reflection positivity | no | no |
 | 06 | Block transformation | no | no |
 | 07 | Fluctuation integral | no | no |

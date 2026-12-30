@@ -71,7 +71,13 @@
     "A09",
     "B04"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step04",
+    "theorems": [
+     "Paper.step04",
+     "Paper.cutoffWeight"
+    ]
+   },
    "reviews": []
   },
   {

@@ -6,6 +6,16 @@ namespace Paper
 open Matrix Complex MeasureTheory
 open scoped Matrix.Norms.L2Operator ComplexOrder
 
+/-- The site `2x+1` of the lattice with twice as many points in each direction. -/
+def fineSite {N : ℕ+} (x : Lattice N) : Lattice (N*2) := fun i => ((2*(x i).val+1 : ℕ) : ZMod (N*2 : ℕ+).val)
+/-- The link of the fermion: the product of the two gauge links from `2x+1` to `2x+3`. -/
+def fermionLinks {N : ℕ+} (U : GaugeField (N*2)) : GaugeField N :=
+  fun e => U (fineSite e.1,e.2) * U (fineSite e.1+unitStep e.2,e.2)
+
+/-- The gauge transformation `U(x,i) ↦ t(x) U(x,i) t(x+i)⁻¹`. -/
+def gaugeTransform {N : ℕ+} (t : Lattice N → SU2) (U : GaugeField N) : GaugeField N :=
+  fun e => t e.1 * U e * (t (e.1+unitStep e.2))⁻¹
+
 section Continuity
 variable {N : ℕ+} (cut : Lattice N)
 lemma adjoint_continuous : Continuous adjoint := by
@@ -57,27 +67,34 @@ lemma regular_closed : IsClosed {U : GaugeField N | Regular U} := by
   refine isClosed_le (continuous_norm.comp (Continuous.sub (adjoint_continuous.comp ?_) continuous_const)) continuous_const
   unfold plaquette
   fun_prop
+lemma links_continuous : Continuous (fermionLinks (N:=N)) := by unfold fermionLinks; fun_prop
 end Continuity
 
-/-- A lattice weight for the gauge field: continuous, nonnegative, positive at the trivial field, and zero
-unless all plaquettes are close to one. The Wilson weight with a plaquette cutoff is an example. -/
+/-- A weight for the gauge field: continuous, nonnegative, gauge invariant, positive at the trivial field, and
+zero unless the plaquettes of the fermion links are close to one. The Wilson weight with a plaquette cutoff
+is an example. -/
 structure Weight (N : ℕ+) where
   /-- The density with respect to the invariant measure. -/
-  density : GaugeField N → ℝ
+  density : GaugeField (N*2) → ℝ
   continuous : Continuous density
   nonneg : ∀ U, 0 ≤ density U
-  regular : ∀ U, density U ≠ 0 → Regular U
-  free : 0 < density (trivialField N)
+  regular : ∀ U, density U ≠ 0 → Regular (fermionLinks U)
+  invariant : ∀ t U, density (gaugeTransform t U) = density U
+  free : 0 < density (trivialField (N*2))
 
 /-- The integral of `F` over the gauge field and the gluino with mass `m` and pair source `J`. -/
-noncomputable def functional {N : ℕ+} (w : Weight N) (cut : Lattice N) (m : ℝ) (J : FieldOp N) (F : GaugeField N → ℂ) : ℂ :=
-  ∫ U, w.density U * F U * gluinoIntegral cut U m J ∂gaugeMeasure N
+noncomputable def functional {N : ℕ+} (w : Weight N) (cut : Lattice N) (m : ℝ) (J : FieldOp N)
+    (F : GaugeField (N*2) → ℂ) : ℂ :=
+  ∫ U, w.density U * F U * gluinoIntegral cut (fermionLinks U) m J ∂gaugeMeasure (N*2)
 
-lemma functional_integrable {N : ℕ+} (w : Weight N) (cut : Lattice N) (m : ℝ) (J : FieldOp N) (F : GaugeField N → ℂ)
-    (hF : Continuous F) : Integrable (fun U => w.density U * F U * gluinoIntegral cut U m J) (gaugeMeasure N) := by
-  have c : ContinuousOn (fun U : GaugeField N => (w.density U:ℂ) * F U * gluinoIntegral cut U m J) {U | Regular U} :=
-    ((Complex.continuous_ofReal.comp w.continuous).mul hF).continuousOn.mul (integral_continuous cut m J)
-  have i := c.integrableOn_compact (μ:=gaugeMeasure N) regular_closed.isCompact
+lemma links_trivial {N : ℕ+} : fermionLinks (trivialField (N*2))=trivialField N := by
+  funext e; simp [fermionLinks,trivialField]
+lemma functional_integrable {N : ℕ+} (w : Weight N) (cut : Lattice N) (m : ℝ) (J : FieldOp N) (F : GaugeField (N*2) → ℂ)
+    (hF : Continuous F) : Integrable (fun U => w.density U * F U * gluinoIntegral cut (fermionLinks U) m J) (gaugeMeasure (N*2)) := by
+  have c : ContinuousOn (fun U : GaugeField (N*2) => (w.density U:ℂ) * F U * gluinoIntegral cut (fermionLinks U) m J) {U | Regular (fermionLinks U)} :=
+    ((Complex.continuous_ofReal.comp w.continuous).mul hF).continuousOn.mul
+      ((integral_continuous cut m J).comp links_continuous.continuousOn fun _ h => h)
+  have i := c.integrableOn_compact (μ:=gaugeMeasure (N*2)) (regular_closed.preimage links_continuous).isCompact
   refine (integrableOn_iff_integrable_of_support_subset ?_).mp i
   intro U hU
   exact w.regular U fun z => hU (by simp [z])
@@ -91,40 +108,42 @@ theorem step03 {N : ℕ+} (cut : Lattice N) (w : Weight N) :
     (∀ U m, Regular U → 0 < m → m ≤ 1 → 0 < gluinoIntegral cut U m 0) ∧
     (∀ U, Regular U → 0 ≤ gluinoIntegral cut U 0 0) ∧
     0 < functional w cut 0 0 (fun _ => 1) ∧
-    ∀ m J F, Continuous F → Integrable (fun U => w.density U * F U * gluinoIntegral cut U m J) (gaugeMeasure N) := by
+    ∀ m J F, Continuous F → Integrable (fun U => w.density U * F U * gluinoIntegral cut (fermionLinks U) m J) (gaugeMeasure (N*2)) := by
   refine ⟨fun U m h => massive_skew cut U h m,fun U m h a b => gluino_pos cut U h a b,fun U h => gluino_nonneg cut U h,?_,
     fun m J F hF => functional_integrable w cut m J F hF⟩
-  let f : GaugeField N → ℝ := fun U => w.density U*(gluinoIntegral cut U 0 0).re
-  have real : ∀ U, (w.density U:ℂ)*1*gluinoIntegral cut U 0 0=(f U:ℂ) := by
+  let f : GaugeField (N*2) → ℝ := fun U => w.density U*(gluinoIntegral cut (fermionLinks U) 0 0).re
+  have real : ∀ U, (w.density U:ℂ)*1*gluinoIntegral cut (fermionLinks U) 0 0=(f U:ℂ) := by
     intro U
     by_cases h : w.density U=0
     · simp [f,h]
-    have := Complex.conj_eq_iff_re.mp (gluino_real cut U (w.regular U h) 0)
+    have := Complex.conj_eq_iff_re.mp (gluino_real cut (fermionLinks U) (w.regular U h) 0)
     simp only [f,mul_one]; rw [Complex.ofReal_mul,this]
-  have int : Integrable f (gaugeMeasure N) := by
+  have int : Integrable f (gaugeMeasure (N*2)) := by
     have := (functional_integrable w cut 0 0 (fun _ => 1) continuous_const).re
     refine this.congr (Filter.Eventually.of_forall fun U => ?_)
-    change ((w.density U:ℂ)*1*gluinoIntegral cut U 0 0).re=f U
+    change ((w.density U:ℂ)*1*gluinoIntegral cut (fermionLinks U) 0 0).re=f U
     rw [real]; exact Complex.ofReal_re _
   have nn : ∀ U, 0 ≤ f U := fun U => by
     by_cases h : w.density U=0
     · simp [f,h]
-    exact mul_nonneg (w.nonneg U) (Complex.le_def.mp (gluino_nonneg cut U (w.regular U h))).1
-  have pos : 0<∫ U, f U ∂gaugeMeasure N := by
+    exact mul_nonneg (w.nonneg U) (Complex.le_def.mp (gluino_nonneg cut (fermionLinks U) (w.regular U h))).1
+  have pos : 0<∫ U, f U ∂gaugeMeasure (N*2) := by
     rw [integral_pos_iff_support_of_nonneg nn int]
     -- `f` is positive near the trivial field
-    have o : IsOpen {U : GaugeField N | w.density U≠0} := isOpen_ne_fun w.continuous continuous_const
-    have t : trivialField N ∈ {U : GaugeField N | w.density U≠0} := w.free.ne'
-    have sub : {U : GaugeField N | w.density U≠0} ⊆ {U | Regular U} := fun U h => w.regular U h
-    have c : ContinuousAt (fun U : GaugeField N => (gluinoIntegral cut U 0 0).re) (trivialField N) :=
-      Complex.continuous_re.continuousAt.comp ((integral_continuous cut 0 0).continuousAt
-        (Filter.mem_of_superset (o.mem_nhds t) sub))
-    have p := c.eventually (lt_mem_nhds (Complex.lt_def.mp (gluino_free (N:=N) cut)).1)
-    have near : Function.support f ∈ nhds (trivialField N) := by
+    have o : IsOpen {U : GaugeField (N*2) | w.density U≠0} := isOpen_ne_fun w.continuous continuous_const
+    have t : trivialField (N*2) ∈ {U : GaugeField (N*2) | w.density U≠0} := w.free.ne'
+    have sub : {U : GaugeField (N*2) | w.density U≠0} ⊆ {U | Regular (fermionLinks U)} := fun U h => w.regular U h
+    have c : ContinuousAt (fun U : GaugeField (N*2) => (gluinoIntegral cut (fermionLinks U) 0 0).re) (trivialField (N*2)) :=
+      Complex.continuous_re.continuousAt.comp
+        (((integral_continuous cut 0 0).comp links_continuous.continuousOn fun _ h => h).continuousAt
+          (Filter.mem_of_superset (o.mem_nhds t) sub))
+    have p := c.eventually (lt_mem_nhds (show (0:ℝ)<(gluinoIntegral cut (fermionLinks (trivialField (N*2))) 0 0).re by
+      rw [links_trivial]; exact (Complex.lt_def.mp (gluino_free (N:=N) cut)).1))
+    have near : Function.support f ∈ nhds (trivialField (N*2)) := by
       filter_upwards [p,o.mem_nhds t] with U a b
       exact mul_ne_zero b (ne_of_gt a)
     exact Measure.measure_pos_of_mem_nhds _ near
-  have e : functional w cut 0 0 (fun _ => 1)=((∫ U, f U ∂gaugeMeasure N : ℝ):ℂ) := by
+  have e : functional w cut 0 0 (fun _ => 1)=((∫ U, f U ∂gaugeMeasure (N*2) : ℝ):ℂ) := by
     unfold functional
     rw [← integral_complex_ofReal]
     exact integral_congr_ae (Filter.Eventually.of_forall real)

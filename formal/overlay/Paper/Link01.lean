@@ -33,9 +33,11 @@ theorem matter_is_adjoint (g : E) (h : fund g ∈ SU2) : each (fund g)*basis=bas
       calc star A=star A*(A*A.adjugate) := by rw [d,mul_one]
         _=A.adjugate := by rw [← mul_assoc,b,one_mul]
     rw [c,adjugate_fin_two]
+  have i3 : Complex.I^3+Complex.I=0 := by rw [pow_succ,Complex.I_sq]; ring
   ext i j
   simp only [adjoint,adj]
   fin_cases i <;> fin_cases j <;>
     simp [basis,each,pauli,Matrix.mul_apply,Fin.sum_univ_three,Fin.sum_univ_two,trace_fin_two] <;> ring_nf <;> (try simp only [Complex.I_sq,q']) <;>
-    first | (ring; done) | linear_combination a | linear_combination -a
+    first | (ring; done) | linear_combination a | linear_combination -a |
+      linear_combination rt/4*(A 0 0^2+A 0 1^2+A 1 0^2+A 1 1^2)*i3 | linear_combination -(rt/4)*(A 0 0^2+A 0 1^2+A 1 0^2+A 1 1^2)*i3
 end Paper

@@ -12,7 +12,7 @@ noncomputable section
 namespace YM.CF.Index.Section
 open Lattice Lat Cube SU Join
 open Tulip (leap leap_end leap_dim)
-open Rush (wrap wind)
+open Rush (wind)
 open scoped Matrix.Norms.L2Operator MatrixOrder Topology BigOperators Kronecker Matrix
 attribute [local instance] opCStarAlgebra
 
@@ -27,8 +27,9 @@ lemma step_slow (h : Slow x v d) (a : Step) (y : Site s) : ‖turn (a.read x y) 
     rw [sub_add_cancel] at e
     change ‖turn (x (y-step i,i))⁻¹ (v (y+-step i))-v y‖ ≤ d
     rw [← sub_eq_add_neg]
-    nth_rw 2 [← turn_back (x (y-step i,i)) (v y)]
-    rw [← turn_sub,turn_norm,norm_sub_rev]; exact e
+    have q := turn_norm (x (y-step i,i))⁻¹ (turn (x (y-step i,i)) (v y)-v (y-step i))
+    rw [turn_sub,turn_back,norm_sub_rev] at q
+    rw [q]; exact e
 /-- Transport along a walk moves a slow section by at most the length times the slowness. -/
 lemma walk_slow (h : Slow x v d) (w : Walk) (y : Site s) : ‖turn (travel x y w) (v (stop y w))-v y‖ ≤ w.length*d := by
   induction w generalizing y with

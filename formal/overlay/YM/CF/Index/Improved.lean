@@ -9,7 +9,7 @@ noncomputable section
 namespace YM.CF.Index.Section
 open Lattice Lat Cube SU Join
 open Tulip (leap leap_end leap_dim)
-open Rush (wrap wind)
+open Rush (wind)
 open scoped Matrix.Norms.L2Operator MatrixOrder Topology BigOperators Kronecker Matrix
 attribute [local instance] opCStarAlgebra
 variable {N : Side} (x : Bkg (More N)) (f : Cover → Op SpinIdx)

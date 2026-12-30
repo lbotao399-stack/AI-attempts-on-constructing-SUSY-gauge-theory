@@ -73,16 +73,18 @@ the gluino mass must be excluded by another argument (Step~11).
 \section{The lattice theory}\label{sec:lattice}
 
 \paragraph{Lattice and gauge field.}
-Let $\Lambda=(\mathbb Z/N\mathbb Z)^4$ with $N$ even. A gauge field assigns $U_\mu(x)\in\SU(2)$ to each link and is periodic.
+Let $\Lambda=(\mathbb Z/2N\mathbb Z)^4$. A gauge field assigns $U_\mu(x)\in\SU(2)$ to each link and is periodic.
 Write $U_p$ for the product of links around a plaquette $p$. The weight of a gauge field is
 \[
 \prod_p W_\beta(U_p)\prod_{x,\mu}dU_\mu(x),\qquad W_\beta(U)=e^{\frac\beta2\Tr U}\,w(U),\qquad \beta=4/g^2 .
 \]
-Here $w\ge0$ is a fixed smooth class function of positive type with $w(1)>0$ that vanishes unless $\|1-U\|<1/120$.
+Here $w\ge0$ is a fixed smooth class function of positive type with $w(1)>0$ that vanishes unless $\|1-U\|<\varepsilon_0$, where
+$\varepsilon_0$ is a small constant that does not depend on the coupling or the volume.
 The cutoff $w$ keeps every plaquette close to $1$ and has no effect in perturbation theory.
 
 \paragraph{Gluino.}
-Let $V=\Ad U$ act on $\C^3$. Let $H$ be the Hermitian Wilson operator of mass $-1$ in the field $V$, with antiperiodic
+The gluino lives on the $N^4$ sites with odd coordinates. Its link from $x$ to $x+2\hat\mu$ is
+$V_\mu(x)=\Ad\bigl(U_\mu(x)U_\mu(x+\hat\mu)\bigr)$, acting on $\C^3$. Let $H$ be the Hermitian Wilson operator of mass $-1$ in the field $V$, with antiperiodic
 boundary conditions in all four directions, and let
 \[
 D=\tfrac12\bigl(1+\gamma_5\operatorname{sign}H\bigr),\qquad D_m=m+(1-m)D .
