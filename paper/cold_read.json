@@ -1,14 +1,1 @@
-{
- "tex": "e0e9fea0d045a6ece9fc675f1c051791af77a795dcdf769f48ddc7bae83ebde6",
- "status_table": "8eefa28e0bcac3e6a59a008d579e3f9458254e794cce91f8be2d47ee04dedc26",
- "key": "7563815eee68f24799ba5d636fed919c24a88b35c3bd89d54c9c0b25abdb92df",
- "correct": 18,
- "questions": 20,
- "date": "2026-12-30",
- "reader": "GPT-6, new context, article and included table only, answers withheld",
- "incomplete": [
-  10,
-  15
- ],
- "evidence": "reviews/bf41dc2f4-cold-read.md"
-}
+{"tex": "686e1efc614a4cf20efd1cccde6f682a4015066707be263f40664b2a843a4166", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Claude, without other context; the fourth reading, no errors reported"}

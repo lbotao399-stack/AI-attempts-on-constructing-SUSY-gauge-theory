@@ -1,0 +1,8 @@
+{"upstream": "2474225425f0cf592646bb95c5d526c7620469017249b8108e6565900682394a", "result": "f3ca67ea553d638317e7f91edaf5dab22450b6d5fb677b08f1d5d61f8ec870e2", "edits": [[84, 0, 0, "-- The density of this theory is the exact one of a lattice theory with finite fifth dimension.\nvariable (Ex: Chaff.IsExact (e:=d) (F0 (Vale.mesh M R.L (trunkY nK B1))) K.top.clip (T.a (trunkY nK B1)).threshold (↑(radiusB (hat R.L x (trunkY nK B1))):ℝ) (Yc (trunkY nK B1)).beta (denZ (Yc (trunkY nK B1)) U (W0 (trunkY nK B1))))\n"],
+ [84, 16, 16, " Ex"],
+ [86, 1, 144, ""],
+ [88, 23, 34, "Ex"],
+ [89, 13, 13, " Ex"],
+ [92, 16, 16, " Ex"],
+ [95, 113, 113, "Ex "],
+ [98, 113, 113, " Ex"]]}

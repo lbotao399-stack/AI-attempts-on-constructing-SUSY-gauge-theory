@@ -72,7 +72,7 @@ could recover from the article and where the argument needs more detail.
 | **V** Verification | 10 | A clean build from pinned sources is recorded (4). The axiom audit passes (3). A second kernel accepts the export (3). |
 | **A** Article | 15 | The article compiles (3). Each of the 30 steps is stated in it exactly once (4). Its status table is generated (2). It has at most 30 pages (2). A reader without other context answers at least 90% of a fixed list of questions from it (4). |
 | **O** Order | 10 | At most ten open pull requests, linear from 100 (3). A front page of at most 60 lines without dead links (2). Every research directory is marked as used, superseded or independent (3). The main result has one Lean project (2). |
-| **R** Review | 10 | A reviewer from another model family accepted the step (5, by fraction). Two families other than the author's accepted the target statement (3). No open objection (2, counted once any review exists). |
+| **R** Review | 10 | The latest review by another model family accepts the step (5, by fraction). The same from two other families for the target statement (3). No open objection (2, counted once any review exists). |
 
 Rules.
 
