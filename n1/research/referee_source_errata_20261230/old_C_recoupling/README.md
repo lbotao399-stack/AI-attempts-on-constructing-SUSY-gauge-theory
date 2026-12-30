@@ -1,0 +1,23 @@
+# Literal C_old sign replay of earlier physical three-current receivers (Dec30 22:50)
+
+Original measure_and_chiral §1 pins C_old=−spinJ Γ=diag(−ε,+ε). Earlier packet122/123 SymPy scripts used C=γ4γ2=−C_old. Algebra-original lines103–104 explicitly define ε and dotted ε as blocks of C^-1 and t=γ C^-1, so those should be evaluated at literal C_old. Replayed isolated copies in u10-opposite-C-audit/u10-recover with only two base definitions changed to C=-G[3]*G[1]. All six scripts EXIT0:
+- mixed cubic base polynomial: corrected script SHA256 569ac8158ddff05eb65e8c4996eaa8514efc14c1c889a847ac83d6b05ef6ad07, output byte identical old;
+- free WJ: corrected script SHA256 9ec6b9a9ecee9423290e2281c390b373558894409a9e827d729da3ef7c92fb87, output byte identical;
+- trace-compatible three current, general five-invariant, inner k: all output byte identical including projected cubic rows and nullspaces. In particular raw −24b−32v0 and plateau correction −8b−32vphys unaffected.
+- current trace cokernel: **only printed transverse dual basis conversion** changes diag(−i,+i) to diag(+i,−i) (both chiralities). Its longitudinal trace −I, JTL4=J4−(r/2)barΛ, full divergence trace coefficients [4,4,1,1,1] and all assertions unchanged. Corrected log SHA256 7a3a757673c4800f9de744557eb6f4ee9a50c647e9e9ead120e57f62e6330c11. This exact displayed basis conversion needs erratum if previously printed in packet123; no physical numerical source value inferred.
+
+Sign explanation: ε,t flip together; inverse t and ε also flip, qR vector recoupling remains invariant. The literal antisymmetric J relation r ε barΛ has both sides change common sign because bispinor J=t·Jvector, so r unchanged. In recoupling U~t t ε^-1 flips, K~ε U unchanged, MP/MM~t^-1 t unchanged; lower covariance P~C^-1 flips, reference inclusions each flip, active trace ε^-1 flips, final cubic rows unchanged. Free same-chirality variance has two C^-1 factors, unchanged. The one displayed conversion compares a trace basis and selected covariance inclusion and thus flips as logged. Root notified with all paths/hashes; separate target cross-frame phase erratum does not change these surviving old scientific identities.
+
+## Exact replay receipt (all six)
+In this archive, scripts under u10-recover/<name>.py; logs at this directory. Run from this directory: python3 -I -B u10-recover/<name>.py. All six EXIT0. SHA256 script / log:
+- check_mixed_current_cubic851: 569ac8158ddff05eb65e8c4996eaa8514efc14c1c889a847ac83d6b05ef6ad07 / 003b7a434b27f7fc05818941573cb493bbeb4c02b2a917d8133b5022d383992b
+- check_actual_original_WJ_free_and_curl_trace851: 9ec6b9a9ecee9423290e2281c390b373558894409a9e827d729da3ef7c92fb87 / ab7bf7c38d7080b7b740a2891540e1433fc5435e0ea25a247d11d1a27f965b61
+- check_trace_compatible_three_current_recoupling851: a8051d9f8b0acfe84b69304e2e597ad706b6f46cf86d831b57f8e48d78254cc9 / 9968c39e514fe731506d956b2565058ee0bc8284096890b728f511cc551f61ce
+- check_general_three_current_recoupling851: f0771c4ee736e815c4ef7d7ad97f99c9e6c4106d134b5afe8cc873f3db48c100 / 869982b8ae0d343c5b8afb6379ebdb6e6842283d62493ed7cbe14474b79aea40
+- check_current_trace_cokernel_receiver851: d8d35d0792880d09503aeff5d13e580fdb56de068eb0cc457af1ed35e760c61c / 7a3a757673c4800f9de744557eb6f4ee9a50c647e9e9ead120e57f62e6330c11
+- check_inner_k_trace_from_bv851: 15b42bbbfa3e2af957117eb706dfb3f72e75a2e17d60a04b1da660f3d2856f9e / 7e2d8ace7dbf11566318b9d56801cfacb83bcd248b7ae001c8b5f5e8dc86224f
+Only two base scripts changed bytes. Exact corrected cokernel path u10-opposite-C-audit/u10-recover/check_current_trace_cokernel_receiver851.py and its imported bases above; exact log u10-opposite-C-audit/check_current_trace_cokernel_receiver851.log. Its source byte same because dependency C corrected. Old certificates retained. See diff only transverse basis conversion sign. No physical Ward coefficient or score change.
+
+Additional seventh guard (22:53): check_collinear_lower_pair_recoupling851 also replayed EXIT0 under literal C_old and original C in separate run, outputs byte identical (rank2, same rows/nullspace). Corrected script SHA256 f96ca6cd67013e9bbce680a040ba03fb7d20c2a32224acc6838f7cd8af53b05c; both logs SHA256 913408c08aaee2dad1dcff21ba3620ecebbb0e7e3669831363d1928040e2903d, literal old log path u10-opposite-C-audit/check_collinear_lower_pair_recoupling851.log, prior-C comparison path same with .old.log. This extra script did not change bytes, imports corrected base. Root notified separately.
+
+Root independently reran all seven exact scripts and matched exact stdout logs. Original Python open(...).read() idiom emitted harmless ResourceWarning on stderr under -W error; all exits0 and asserted outputs matched. Physical final recoupling coefficients unchanged.
