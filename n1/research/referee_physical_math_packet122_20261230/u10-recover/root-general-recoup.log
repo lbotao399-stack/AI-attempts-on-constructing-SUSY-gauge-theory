@@ -1,0 +1,6 @@
+A gamma pslash gamma rank 1 row0011 Matrix([[-8, -8, -24]]) nonzero [((0, 0, 1, 1), [-8, -8, -24]), ((0, 1, 0, 1), [-4, -4, -12]), ((0, 1, 1, 0), [-4, -4, -12]), ((1, 0, 0, 1), [-4, -4, -12]), ((1, 0, 1, 0), [-4, -4, -12]), ((1, 1, 0, 0), [-8, -8, -24])]
+B p_r gamma_n rank 1 row0011 Matrix([[-8, -32, 0]]) nonzero [((0, 0, 1, 1), [-8, -32, 0]), ((0, 1, 0, 1), [-4, -16, 0]), ((0, 1, 1, 0), [-4, -16, 0]), ((1, 0, 0, 1), [-4, -16, 0]), ((1, 0, 1, 0), [-4, -16, 0]), ((1, 1, 0, 0), [-8, -32, 0])]
+C p_n gamma_r rank 0 row0011 Matrix([[0, 0, 0]]) nonzero []
+D delta_rn pslash rank 1 row0011 Matrix([[0, -8, 8]]) nonzero [((0, 0, 1, 1), [0, -8, 8]), ((0, 1, 0, 1), [0, -4, 4]), ((0, 1, 1, 0), [0, -4, 4]), ((1, 0, 0, 1), [0, -4, 4]), ((1, 0, 1, 0), [0, -4, 4]), ((1, 1, 0, 0), [0, -8, 8])]
+E p_r p_n pslash rank 0 row0011 Matrix([[0, 0, 0]]) nonzero []
+PASS 5 independent little-group invariant basis arrays, first-slot divergence alone controls all lower W merger contributions.
