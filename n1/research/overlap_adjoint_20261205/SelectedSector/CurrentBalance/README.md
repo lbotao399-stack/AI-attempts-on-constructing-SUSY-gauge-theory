@@ -77,3 +77,5 @@ p=n1/research/overlap_adjoint_20261205/SelectedSector/CurrentBalance
 python3 -I -B -W error "$p/verify.py" --sources-only
 python3 -I -B -u -W error "$p/verify.py" --out /new/private/CurrentBalance
 ~~~
+
+The author rebuilt 58 local and seven additional dependency modules at the [proof revision](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/25bdfc56a1e254da141857c2b1087b638b6cf374) using Lean 4.19.0, `-j1 --trust=0 -DwarningAsError=true`. The private EndpointMoments stage supplied 2,552 source-checked dependencies. All 224 individual and joint reports agree, SHA-256 `a54456b55795821b3a4f6bb3fff9c55cad44817f66e96904816446d06b1981e8`. Kernel driver `6765ac1f2d316b7002b24f79f37db16be12adf5cb58fd63b0ad14f1b1327a371` checked 2,618 project modules including the joint import, 10,562 with libraries and 76,945 constants. It accepted the 224 roots and the historical conditional `GoT.gapOfTheory : GoT.Stmt.Root` with `propext`, `Classical.choice` and `Quot.sound`.
