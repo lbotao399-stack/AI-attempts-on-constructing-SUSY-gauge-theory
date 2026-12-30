@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**35.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**38.03 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -22,9 +22,9 @@
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 60 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 1.00 | 6 of 30 |
+| R1 | Steps accepted by another model family | 5 | 1.17 | 7 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
-| R3 | No open objection | 2 | 0.00 |  |
+| R3 | No open objection | 2 | 2.00 |  |
 
 | Step | | In Lean | Reviewed |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | 08 | Small fields | no | no |
 | 09 | Large fields | no | no |
 | 10 | One complete step | no | no |
-| 11 | The gluino mass stays zero | yes | no |
+| 11 | The gluino mass stays zero | yes | yes |
 | 12 | Coupling flow | no | no |
 | 13 | All scales | no | no |
 | 14 | Cutoff limit | no | no |
