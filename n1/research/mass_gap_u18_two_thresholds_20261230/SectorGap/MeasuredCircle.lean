@@ -39,8 +39,8 @@ def fixed (g : FixedPrimitive Z u D) (p : ℂ) : FixedPrimitive Z u (p • D) wh
   frame := g.frame
   r := g.r
   reference := p • g.reference
-  original := g.original.scale p
-  rotated := g.rotated.scale p
+  original := CoherentSlice.scale (D := D) g.original p
+  rotated := CoherentSlice.scale (D := g.reference) g.rotated p
   inner := inner g.inner p
   weight := g.weight.scale p
 

@@ -16,6 +16,11 @@ def needed := [
   `SectorGap.PeriodBaire.uniform, `SectorGap.PeriodBaire.patterns,
   `SectorGap.PeriodBaire.continuous_word, `SectorGap.PeriodBaire.boxes,
   `SectorGap.PeriodBaire.limitsP, `SectorGap.PeriodBaire.locality,
+  `SectorGap.Fit.paired_iff, `SectorGap.Fit.scales_iff, `SectorGap.Fit.one_pair,
+  `SectorGap.Fit.rows_iff, `SectorGap.Fit.fit_value, `SectorGap.Fit.ready,
+  `SectorGap.Fit.all_iff, `SectorGap.Fit.possible_limit, `Convex.helly_theorem_compact',
+  `SectorGap.Handoff.of_joint, `SectorGap.Handoff.Slice.result_iff,
+  `SectorGap.Handoff.Panel.Dual.derivative_iff, `SectorGap.Handoff.Panel.Dual.extra_iff,
   `XuGap.NativeSchwartz.NativeE4SourcePacket.terminal,
   `XuGap.NativeSchwartz.actualTaggedCommonNormalizedChart, `XuGap.actualTaggedCommonEquiv,
   `XuGap.NativeSchwartz.odd_curl_decay, `XuGap.NativeSchwartz.odd_shell_of_decay,
@@ -228,6 +233,22 @@ def main (args : List String) : IO UInt32 := do
     refuse s!"wrong type or origin of {target}, read {thm.type}"
   let base ← closure s.info literals
   for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
+  -- Separate the lattice test from the reconstructed quantities it supplies.
+  let boxes ← closure s.info [`SectorGap.Fit.Paired]
+  for n in [`LatticeDag.Xi.corr0, `LatticeGap.Xi.Auxiliary.corr, `LatticeGap.Xi.partialT,
+      `SectorGap.Fit.Rows, `SectorGap.Fit.Tests, `SectorGap.Fit.possible, `SectorGap.Handoff.readings,
+      `SectorGap.Handoff.residual, `SectorGap.Handoff.Calibrated, `SectorGap.Window.Cover] do
+    unless boxes.contains n do refuse s!"missing lattice test component {n}"
+  for n in [`LatticeGap.Programme.limit, `LatticeGap.Mixture.read,
+      `LatticeDag.FieldNodes.Euclid, `LatticeGap.Xi.CommonExpansion,
+      `LatticeGap.Xi.IsLimitP, `LatticeDag.Xi.IsLimit0] do
+    if boxes.contains n then refuse s!"the lattice comparison depends on {n}"
+  let inputs ← closure s.info [`SectorGap.Blueprint]
+  unless inputs.contains `SectorGap.Fit.Paired do refuse "paired comparison absent from the input"
+  for n in [`LatticeDag.Xi.NullInP, `LatticeDag.Split.PeriodicDerivative,
+      `LatticeDag.Xi.SameExpansion] do
+    if inputs.contains n then refuse s!"transfer condition still assumed in the input: {n}"
+  IO.println s!"lattice comparison: {boxes.size} constants, transfer input checks passed"
   let direct ← closure s.info [target]
   for n in needed do unless direct.contains n do refuse s!"missing direct dependency {n}"
   for n in otherRoute do if direct.contains n then refuse s!"alternative route used: {n}"

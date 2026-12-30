@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 178 new Lean modules and
-727 requested reports. The project build and the final empty-kernel
+and finite calculations cover 201 new Lean modules and
+816 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -43,7 +43,7 @@ files. The statement and DAG tree IDs are checked again at that pin.
 ## Commands
 
 The source check runs the signed four-point, collision, matrix
-price, free-jet and signed plaquette moment calculations. It does
+price, free-jet, signed plaquette moment and joint word calculations. It does
 not compile Lean.
 
 ```sh
@@ -62,7 +62,11 @@ the following suffices once the packages are present.
 here=$PWD
 (cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") \
     Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
-    Mathlib.Analysis.CStarAlgebra.Module.Constructions)
+    Mathlib.Analysis.CStarAlgebra.Module.Constructions \
+    Mathlib.Topology.Algebra.MvPolynomial \
+    Mathlib.Analysis.NormedSpace.Multilinear.Basic Mathlib.LinearAlgebra.Basis.VectorSpace \
+    Mathlib.Topology.Baire.BaireMeasurable Mathlib.Analysis.Convex.Radon \
+    Mathlib.Analysis.Normed.Module.Convex Mathlib.Data.Complex.FiniteDimensional)
 python3 -I -B -W error -u verify.py --fresh --compact --jobs 4 --out /tmp/sector-compact
 python3 -I -B -W error -u verify.py --replay-only /tmp/sector-compact --compact --jobs 4
 ```
@@ -104,13 +108,19 @@ partition, preserves intra-group order, wraps each member in a section
 and checks the redirected import graph. Whole-Mathlib imports use
 [the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
-polynomials for `MatrixFlow` and Hilbert module simplifications
-for `GoT.Lib.Point`, where the blanket import is via `GoT.Compat`.
-`compact.DIRECT` also tracks the three direct Mathlib imports used by
-the new period modules outside the shared manifest.
+polynomials for `MatrixFlow`, continuity of polynomial evaluation
+for `WardLib.Sl2Highest` and Hilbert module simplifications
+for `GoT.Lib.Point`. The script checks each step to the original
+blanket import before narrowing it.
+`compact.DIRECT` also tracks the six direct Mathlib imports used by
+the period and joint fit modules outside the shared manifest.
 The blanket tactic import
 is narrowed. `compact.BUDGET` gives selected grouped sections extra
-elaboration heartbeats. The source and dependency checks precede grouping.
+elaboration heartbeats. `compact.SYNTH_SIZE` allows an instance of size
+up to 256 in the `XuGap.RadialDirection` section. The trace for
+`ballVolume_ae` shows that the volume instance of `NoAtoms` has size
+148 in this environment, above the default of 128. The source and
+dependency checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing
 can decrease it. Successful replay here would certify this build.
 Reproduction in the original ungrouped environments is a separate test.
@@ -134,6 +144,15 @@ conditional definition. A dependency check requires the original
 selected applications, the construction of their inputs and the new
 anomaly and interaction arguments. It excludes shortcuts through the
 previous final theorems or the stronger running hypothesis.
+
+Two additional traversals inspect inputs. The first requires the
+actual A and P correlation functions, test derivatives, finite
+cover, calibration, interpolation and disk constraints in
+`Fit.Paired`. It excludes the reconstructed reading, the choice of
+theory, point kernels and named continuum expansion and limit
+predicates. The second checks that `Blueprint` uses the paired test
+and excludes the three transfer predicates. The proof traversal
+requires the interpolation and Helly arguments that supply them.
 
 The check reads objects as data, rejects unsafe, partial and native
 proof shortcuts, starts from an empty kernel environment and checks

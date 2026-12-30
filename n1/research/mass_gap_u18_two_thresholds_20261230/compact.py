@@ -23,9 +23,12 @@ HERE = Path(__file__).resolve().parent
 HEADER = rb"^import ([\w.]+)[ \t]*$"
 GROUP = "Batch.B"
 SUBSET = "SectorImports"
-# Direct imports of our own period modules only.
+# Direct imports of the period and joint-fit proofs outside the shared manifest.
 DIRECT = {
+    "Mathlib.Analysis.Convex.Radon",
+    "Mathlib.Analysis.Normed.Module.Convex",
     "Mathlib.Analysis.NormedSpace.Multilinear.Basic",
+    "Mathlib.Data.Complex.FiniteDimensional",
     "Mathlib.LinearAlgebra.Basis.VectorSpace",
     "Mathlib.Topology.Baire.BaireMeasurable",
 }
@@ -34,9 +37,17 @@ LOCAL = {
     "GoT.Defs": ["Mathlib.Data.Fintype.Parity"],
     "GoT.Lib.Point": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
+    "WardLib.Sl2Highest": ["Mathlib.Topology.Algebra.MvPolynomial"],
+}
+# Intermediate steps to the whole Mathlib import in the original, ungrouped graph.
+THROUGH = {
+    "GoT.Lib.Point": ["GoT.Compat"],
+    "WardLib.Sl2Highest": ["WardLib.Sl2Weight", "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
 }
 # Only inside the named member's section of a larger group.
 BUDGET = {"SchwartzKernel.Compact": 2_000_000}
+# The additive Haar no-atoms instance has size 148 in this group.
+SYNTH_SIZE = {"XuGap.RadialDirection": 256}
 
 
 def check(condition, message):
@@ -85,9 +96,9 @@ def narrow(texts):
     }
     changed[SUBSET] = "".join(f"import {m}\n" for m in modules).encode()
     for name, extra in LOCAL.items():
-        transit = (name == "GoT.Lib.Point" and b"import GoT.Compat\n" in texts[name]
-                   and b"import Mathlib\n" in texts["GoT.Compat"])
-        check(b"import Mathlib\n" in texts[name] or transit, f"expected whole Mathlib in {name}")
+        chain = [name, *THROUGH.get(name, ()), "Mathlib"]
+        for parent, child in zip(chain, chain[1:]):
+            check(child in imports(texts[parent]), f"missing import {parent} -> {child}")
         check(all(re.fullmatch(r"Mathlib(\.\w+)+", m) for m in extra), "invalid local import")
         changed[name] = "".join(f"import {m}\n" for m in extra).encode() + changed[name]
     required = {m for t in changed.values() for m in imports(t) if m.split(".")[0] == "Mathlib"}
@@ -137,6 +148,8 @@ def compact(texts):
             prefix = b"\n-- " + name.encode() + b"\nsection\n"
             if name in BUDGET:
                 prefix += f"set_option maxHeartbeats {BUDGET[name]}\n".encode()
+            if name in SYNTH_SIZE:
+                prefix += f"set_option synthInstance.maxSize {SYNTH_SIZE[name]}\n".encode()
             body.append(prefix + source + b"\n" + b"end\n" * (extra + 1))
             done.add(name)
         out[group] = b"".join(b"import " + m.encode() + b"\n" for m in header) + b"".join(body)

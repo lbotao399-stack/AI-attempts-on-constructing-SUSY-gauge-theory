@@ -52,15 +52,15 @@ one renormalization as required by `OneMap.Renorm`. The statements in
 | Large torus | `prescription, filled, reflection, many` | Contact and mass comparison, or exact mass zero with the lower contact test. Filled cells, reflection positivity and many-field bounds |
 | Large torus symmetries | `rotation, flux, ward` | Rotations with the indicated choice and box flux, the half flux formula and the half Ward identity beside other insertions |
 | Small torus | `pair, periodic` | [Three finite lists of moments](plaquette-moments.md) at gauge coupling zero on a [cover by periods](matching.md) with a common margin. Also [four signs per fixed word](period-words.md) for a countable spanning set of labels in the same scheme. The vacuum sign and the compensated price bounds follow from the construction |
+| Joint word tests | [`paired : Fit.Paired X`](paired-words.md) | A calibration and two lists of scalar errors for each weight, then bounded fits of at most $2d+1$ rows at a time on both lattices, with $d$ the free count at the output weight |
 | Anomaly | [`Probe.Paths (zeroRen X) n`](one-pair.md) | One ordered pair per convergent subgrid. Its rescaled values on exponential radii go to zero more slowly than a geometric bound |
 | Sector running | [`Point.Regulator (zeroRen X)`](SectorGap/FinitePrice.lean) | One inequality on the mass-zero two- and four-letter words at arbitrarily small tolerances on every subselection |
 | Separated functions | `PointInputs.labels, der` | Rotation of labels and derivative estimates for the resulting functions |
-| Change of period | `TheoryInputs.loc, null, same` | Period derivative, null condition and identification of the expansion |
 | Charges | `stress, spin, square, half` | Stress Ward, current spin, R-square and half multiplet. The nontrivial action follows from the frame |
 | Ring | `charge, frame, expand` | Lattice charge, short-distance frame and the expansion estimate. The proof of the frame must be independent of the curl identity |
 | Operator ranks | [`ranks : UV.MixedRanks P`](mixed-ranks.md) | Normalized mixed Gram tests for every label dimension with their small residuals and the correct free kernel |
 
-The last five rows use `Remaining`. Its `points` field must apply to
+The last four rows use `Remaining`. Its `points` field must apply to
 every family of functions with `SeparatedWordsO` and `SmoothPoints`.
 Its `limit` field must work for every reconstruction satisfying
 `Chosen`, `Named` and `Action.Supplied` for these functions. In particular
@@ -91,6 +91,7 @@ always means under the inputs in §1.
 | Charges and ring | `Suppliers.small`, `Suppliers.limit`, `UV.part_of_facts` | Free facts, scalar step, regular kernel, charges from labels, total from charge, linear dilation, outer decay and small cluster on the constructed limit |
 | Mixture to sectors | `Suppliers.vacua`, `Suppliers.discharge`, `UV.mixed_to_sectors`, `UV.null_of_sectors` | Disintegration, point products, smearing and continuation, sector rank control including the mixed null-field test |
 | Periodic estimates | `PeriodBaire.moments_iff`, `boxes`, `limitsP`, `locality` | Common distributional bound on support boxes, simultaneous extraction and passage to real translations without any seminorm order prescribed on P |
+| Transfer to P | `Handoff.of_joint`, `Fit.all_iff`, `Fit.one_pair`, `Fit.paired_iff` | Null fields and derivatives at successive weights and a common field and number in the two expansions. Uses the frame and ordinary word limits |
 | Periodic reading | `rules_of_positive`, `periodic_of_positive`, `Window.iff_recurrent`, `calibrate` | Empty word from magnetic positivity, lower margin from the finite set test through both limits |
 | Common mass prescription | `fixed_period`, `Agrees.transport`, `mass_interval` | Same limiting words and vacua at zero mass and throughout a permitted positive interval, with the original order of limits |
 | Interaction | `Point.regulator`, `Point.extra`, `direct` | Running test in almost every sector and Ward obstruction to the four-point Gaussian identity |

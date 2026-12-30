@@ -100,7 +100,7 @@ theorem words {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
   ⟨h.renorm, h.list, LatticeMove.gridTranslation_raw D grid, h.contact, h.filled, h.reflection,
     h.many, h.mass, LatticeMove.seamTranslation_raw D grid, Recon.latticeTranslation P.R, h.rotation,
     kernel grid h, h.flux, h.ward, (MomentTest.iff_covered X).mp h.pair,
-    (PeriodBaire.moments_iff X).mp h.periodic,
+    (PeriodBaire.moments_iff X).mp h.periodic, h.paired,
     Recon.torusTranslation X⟩
 
 theorem points {P : Programme} {E : Euclid P} {n : Names}
@@ -121,7 +121,7 @@ theorem limit {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
   have pa := (p.labels choice box).full_turn
   have outer := Recon.outerDecayHalf w facts (built facts discharge.closed chosen)
     star pa named l.list.mirror l.list.odd l.ward
-  exact ⟨outer,t.loc,t.null,t.same,t.stress,t.spin,t.square,t.half,
+  exact ⟨outer,t.stress,t.spin,t.square,t.half,
     LatticeOpen.chargesAct facts discharge.closed chosen small.facts t.frame,
     Recon.smallCluster facts chosen sep t.expand,t.charge,t.frame,
     LatticeOpen.square_of_frame facts chosen named l.list.dims t.frame,t.expand,

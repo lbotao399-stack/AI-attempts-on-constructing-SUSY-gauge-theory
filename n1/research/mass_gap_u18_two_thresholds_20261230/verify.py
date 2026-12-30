@@ -240,7 +240,24 @@ PeriodBaire.patterns PeriodBaire.same_field PeriodBaire.scale_eventually PeriodB
 PeriodBaire.shift_at PeriodBaire.shifted_good PeriodBaire.shifted_mean PeriodBaire.translate_at
 PeriodBaire.uniform PeriodBaire.word_shift
 FreeSamples.all_weights FreeSamples.finite_lift FreeSamples.independent FreeSamples.lifted
-FreeSamples.samples from_samples""".split()
+FreeSamples.samples from_samples
+Fit.Branch.full Fit.Estimate.tests Fit.Full.branch Fit.Limits.data_tendsto Fit.Rows.choose Fit.all_iff
+Fit.at_field Fit.clear_A Fit.clear_P Fit.closed_limit Fit.closed_witness Fit.column_sum
+Fit.compact_scaled Fit.convex_error Fit.dimension Fit.error_cont Fit.fit_value Fit.fixed_scale Fit.front
+Fit.front_limit Fit.further Fit.hit Fit.inside Fit.limit_pair Fit.limits Fit.locate Fit.one_pair
+Fit.paired_iff Fit.parity_lift Fit.possible_closed Fit.possible_limit Fit.predict_eq Fit.pull
+Fit.pure_read Fit.pure_representative Fit.ready Fit.rows_iff Fit.scaled_ne Fit.scaled_unique
+Fit.scales_iff Fit.sep_compact Fit.short_apart Fit.short_range Fit.shrink_clear Fit.tests_mapWord
+Fit.uniform Handoff.Chart.calibrate Handoff.Chart.coordinates Handoff.Chart.dual Handoff.Meets.zero
+Handoff.Panel.Dual.anchor Handoff.Panel.Dual.decode Handoff.Panel.Dual.derivative_iff
+Handoff.Panel.Dual.descent Handoff.Panel.Dual.extend Handoff.Panel.Dual.extra_iff Handoff.Panel.Dual.full
+Handoff.Panel.Dual.joint Handoff.Panel.Dual.project Handoff.Panel.Dual.vanish Handoff.Panel.build
+Handoff.Panel.descent_of_fit Handoff.Panel.model_apply Handoff.Panel.model_expand Handoff.Panel.onto
+Handoff.Slice.converge Handoff.Slice.result_iff Handoff.chart Handoff.count_checks Handoff.in_tails
+Handoff.joint_iff Handoff.meets_of_refine Handoff.necessity Handoff.of_joint Handoff.refine_words
+Handoff.residual_limit Handoff.restrictSelection Handoff.rows_zero Handoff.score_limit
+Handoff.score_nonneg Handoff.score_zero Handoff.slice Handoff.slot_limits Handoff.tails_iff
+Handoff.tails_neBot Handoff.thin Handoff.to_limit Handoff.to_zero Handoff.universal_joint""".split()
 
 
 def ensure(test, why):
@@ -811,7 +828,8 @@ def main():
             print(f"Aggregate axiom list has {len(deferred)} named constants.", flush=True)
             texts, deps, rename = compact.compact(texts)
             files = dict.fromkeys(rename(n) for n in files)
-        for test in ("check_four_point.py", "check_collision.py", "check_price.py", "check_free.py", "check_moments.py"):
+        for test in ("check_four_point.py", "check_collision.py", "check_price.py",
+                     "check_free.py", "check_moments.py", "check_paired.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")

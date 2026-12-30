@@ -3,6 +3,7 @@ import SectorGap.ZeroLift
 import SectorGap.ChargeGrid
 import SectorGap.FreeSamples
 import SectorGap.PeriodWords
+import SectorGap.FitExpansion
 import LatticeDag.Split.Root
 
 /-!
@@ -44,6 +45,7 @@ structure WindowLattice (P : Programme) (op : Selection P.R → Moves) (D : Note
   -- the small torus
   pair : Covered X
   periodic : PeriodBaire.Fixed X
+  paired : Fit.Paired X
   shift : TorusTranslation X
 
 /-- As in LatticeDag.SmallLattice.withLimit. The finite set test uses
@@ -56,7 +58,7 @@ theorem WindowLattice.withLimit {P : Programme} {op : Selection P.R → Moves}
     contact := ⟨h.contact.massive, h.contact.zero⟩, filled := h.filled
     reflection := h.reflection, many := h.many, mass := h.mass, seam := h.seam
     mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux
-    ward := h.ward, pair := h.pair, periodic := h.periodic, shift := h.shift }
+    ward := h.ward, pair := h.pair, periodic := h.periodic, paired := h.paired, shift := h.shift }
 
 namespace UV
 
@@ -69,13 +71,10 @@ theorem paths {tr tr' : Trajectory} {R : Renormalization tr} {R' : Renormalizati
   let a := e.symm.equiv s
   exact (Probe.cut_iff s.limit n).mpr ((Probe.cut_iff a.limit n).mp (p a))
 
-/-- The theory inputs of SmallLimit after removing RunningWitness. -/
+/-- Theory inputs after the finite tests for running and both geometries. -/
 structure LimitData (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : Names)
     (o : Ordered.Fields P) : Prop where
   outer : Ordered.OuterDecayHalf P o.R n
-  loc : PeriodicDerivative X E
-  null : Xi.NullInP X
-  same : Xi.SameExpansion X
   stress : WardLabels.StressWard P
   spin : CurrentSpinHalf P
   square : RSquareHalf P
@@ -156,6 +155,9 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have cons := Ordered.conservedBeside_of_ward (near_of_ordered l.renorm l.contact l.many l.mass) ward
   have odd := Energy.oddCurrents_of_conserved cons l.list.odd named parity words fields cl.closed chosen
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd cl.real words fields cl.closed chosen
+  have limP := PeriodBaire.limitsP b l.periodic
+  obtain ⟨np,dv,same⟩ := (Fit.paired_iff fields cl.closed chosen words plain.massZero
+    t.frame energy limP parity).mp l.paired
   have eqs := FreeSamples.equations fields cl.closed chosen energy t.frame samples
   have test := paths (agree_of_plain l.renorm plain).symm probe
   have core : ChargeGrid P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied,
@@ -179,8 +181,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj
     equations := eqs, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux
     cons := cons, charges := c, ring := r
-    xi := ⟨l.pair, PeriodBaire.bound l.periodic, PeriodBaire.limitsP b l.periodic,
-      PeriodBaire.locality l.periodic l.shift t.loc, t.null, t.same⟩ }
+    xi := ⟨l.pair, PeriodBaire.bound l.periodic, limP,
+      PeriodBaire.locality l.periodic l.shift dv, np, same⟩ }
 
 end UV
 end SectorGap

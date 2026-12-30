@@ -15,6 +15,12 @@ identical lattice statement and free model. This supplies the
 finite samples, a separating lift and the #2105 predicate at all
 weights. **The main theorem no longer assumes this inequality.**
 
+An independent proof of the same inequality by Guo Shaoyang and
+OpenAI GPT-6.3 Astra is now available in
+[#2128](../overlap_free_jets_20261231/README.md). This proof is
+useful for comparison. The import here remains the one in #2121,
+and the inequality is counted once.
+
 This note gives a separate mathematical proof in the conventions
 of the pinned sources. It is submitted for review. The two directions
 have different uses. The proof of §5 targets

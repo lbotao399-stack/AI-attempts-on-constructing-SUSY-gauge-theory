@@ -118,6 +118,7 @@ structure WordInputs (P : Programme) (op : Selection P.R → Moves) (D : Notes P
   -- the small torus
   pair : MomentTest.Moments X
   periodic : PeriodBaire.Moments X
+  paired : Fit.Paired X
 
 namespace WordInputs
 
@@ -148,10 +149,6 @@ structure PointInputs (P : Programme) (E : Euclid P) (n : Names) : Prop where
 the chosen fields and SmallCluster from the expansion bound on exactly this limit. The short-distance test uses
 finite combinations of translates in the mixture. -/
 structure TheoryInputs (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop where
-  -- the small torus
-  loc : PeriodicDerivative X E
-  null : Xi.NullInP X
-  same : Xi.SameExpansion X
   -- charges
   stress : WardLabels.StressWard P
   spin : CurrentSpinHalf P

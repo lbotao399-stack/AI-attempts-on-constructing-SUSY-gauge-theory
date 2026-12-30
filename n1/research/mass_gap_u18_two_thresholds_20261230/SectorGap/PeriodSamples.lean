@@ -18,7 +18,7 @@ open LatticeDag.Split XuGap.ActualFiniteSU2OverlapU01
 variable {P : Programme} (X : Auxiliary P) (i N : ℕ) {k : ℕ} (V : Fin k → Label)
 
 abbrev Slots :=
-  (Site (X.size N) ⊕ Site (P.tr.size i N)) ×
+  (Site (2 * X.size N) ⊕ Site (P.tr.size i N)) ×
   ↥(Finset.univ.biUnion fun j => (X.R0.ren i N (V j)).support)
 
 def sample : Test →ₗ[ℂ] Slots X i N V → ℂ where

@@ -37,8 +37,8 @@ meanings. There is no absolute value inside the gauge integral.
 
 These are conditional results. In particular the finite sums below
 are exact integrals of the interacting law at a reference coupling.
-Their signs still have to be proved. The derivative and null-field
-identifications and common expansion of A and P are separate issues.
+Their signs still have to be proved. The [joint word tests](paired-words.md)
+address the derivative and null-field identifications and common expansion.
 See [the verification record](replay.md) for the status in Lean.
 
 ## 1. The four signs
@@ -185,7 +185,7 @@ The [mesh translation argument](SectorGap/PeriodShift.lean) uses (4)
 only at a fixed period. The translated tests converge in every
 Schwartz seminorm as the grid shift tends to the requested vector.
 The passage to translated words is therefore valid for the same
-indices. The derivative identification is still supplied separately.
+indices. The derivative identification uses the additional joint test.
 These adaptations use the arguments of Claude under Hope7Happiness
 from the pinned `LatticeDag.Split.Fields` files.
 

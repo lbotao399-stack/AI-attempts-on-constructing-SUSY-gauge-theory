@@ -23,7 +23,7 @@ acceptance is recorded here.
 Choose a single family on the stated grids and supply the disk estimates.
 For each good coupling and each cofinal choice from the energy argument,
 supply the fitted programme, the compatible word and reconstruction
-estimates and two tests of the exact mass-zero words. These are universal
+estimates and the tests of the exact mass-zero words. These are universal
 obligations, described in [the inventory](closure.md). They do not provide
 a continuum sector, a spectral gap or an instance of the U18 registry.
 
@@ -70,6 +70,12 @@ an unconditional lattice limit.
   translations. The two limits use different uniformity arguments.
   Neither a cutoff uniform over tests nor a derivative order uniform
   over periods is imposed on the input.
+* [Comparisons of A and P words](paired-words.md) replace the three
+  theory inputs for transfer. At each weight, $d$ calibrated columns
+  in an $m$-dimensional label space give $m-d+4d$ errors for the
+  field equations and derivatives. For the expansion at output
+  dimension $d$, a simultaneous fit of at most $2d+1$ rows at a
+  time suffices, including tests with both laws in one fit.
 * [Finite free samples](free-jets.md) replace the field-equation
   count on the interacting theory. The application derives them from
   [the all-weight proof in #2121](../mass_gap_u18_normalized_sector_20261230/FreeRank.lean).
