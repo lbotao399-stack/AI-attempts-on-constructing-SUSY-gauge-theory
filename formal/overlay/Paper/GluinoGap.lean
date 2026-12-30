@@ -19,7 +19,7 @@ lemma sq_eq (x : n → ℂ) : sq x=(star x ⬝ᵥ x).re := by
   simp only [sq,dotProduct,Complex.re_sum]
   refine Finset.sum_congr rfl fun p _ => ?_
   rw [← Complex.normSq_eq_norm_sq,Complex.normSq_apply]; simp [Complex.mul_re]
-lemma form_add (A B : Matrix n n ℂ) (x) : form' (A+B) x=form' A x+form' B x := by simp [form',add_mulVec,dotProduct_add]
+lemma form'_add (A B : Matrix n n ℂ) (x) : form' (A+B) x=form' A x+form' B x := by simp [form',add_mulVec,dotProduct_add]
 lemma form_sub (A B : Matrix n n ℂ) (x) : form' (A-B) x=form' A x-form' B x := by simp [form',sub_mulVec,dotProduct_sub]
 lemma form_smul (c : ℝ) (A : Matrix n n ℂ) (x) : form' (c • A) x=c*form' A x := by simp [form',smul_mulVec,dotProduct_smul]
 lemma form_one (x : n → ℂ) : form' 1 x=sq x := by rw [form',one_mulVec,sq_eq]
@@ -27,7 +27,7 @@ lemma form_sum {ι : Type*} (s : Finset ι) (A : ι → Matrix n n ℂ) (x) : fo
   classical
   induction s using Finset.induction_on with
   | empty => simp [form']
-  | insert i s h ih => rw [Finset.sum_insert h,Finset.sum_insert h,form_add,ih]
+  | insert i s h ih => rw [Finset.sum_insert h,Finset.sum_insert h,form'_add,ih]
 lemma form_mul (A B : Matrix n n ℂ) (x) : form' (star A*B) x=(star (A *ᵥ x) ⬝ᵥ (B *ᵥ x)).re := by
   rw [form',← mulVec_mulVec,dotProduct_mulVec,star_mulVec]; rfl
 lemma form_square (A : Matrix n n ℂ) (x) : form' (star A*A) x=sq (A *ᵥ x) := by rw [form_mul,sq_eq]
@@ -92,9 +92,9 @@ lemma difference_bound {e : ℝ} (e0 : 0 ≤ e) (e1 : 30*e ≤ 1) (hw : ∀ i j,
       rw [k] at h; linarith
     have k : form' (-1 : Matrix n n ℂ) x=-sq x := by rw [← form_one]; simp [form',neg_mulVec]
     unfold WilsonFrame.H0 WilsonFrame.inc
-    rw [form_add,k,form_sum,Finset.mul_sum]
+    rw [form'_add,k,form_sum,Finset.mul_sum]
     congr 1; refine Finset.sum_congr rfl fun i _ => ?_
-    rw [form_add,z,add_zero,W.lap_factor,form_smul,form_square]
+    rw [form'_add,z,add_zero,W.lap_factor,form_smul,form_square]
   rw [p,form_smul,form_one,form_sub,form_smul,form_mul,q] at g
   have c := cross_bound' (W.overlap *ᵥ x) (W.H0 *ᵥ x)
   have n0 : ‖W.H0‖ ≤ 13 := by
@@ -141,8 +141,8 @@ lemma rotation_apply (g : unitaryGroup (Fin 3) ℂ) (v) (a) : rotation g v a=(g.
 variable (cut : Lattice N) (U : GaugeField N) (x : Component N → ℂ)
 /-- One spin component. -/
 def spinPart (s : Fin 4) (y : Lattice N) : EuclideanSpace ℂ (Fin 3) := WithLp.toLp 2 fun a => x (y,s,a)
-lemma sq_split : sq x=∑ s, size (fun y => ‖spinPart x s y‖)^2 := by
-  simp only [size_sq,EuclideanSpace.norm_sq_eq,sq]
+lemma sq_split : sq x=∑ s, ell (fun y => ‖spinPart x s y‖)^2 := by
+  simp only [ell_sq,EuclideanSpace.norm_sq_eq,sq]
   rw [Fintype.sum_prod_type]; simp only [Fintype.sum_prod_type]; rw [Finset.sum_comm]; rfl
 lemma hopping_apply (i : Fin 4) (s y) : spinPart (hopping cut U i *ᵥ x) s y=rotation (gluinoLink cut U (y,i)) (spinPart x s (y+unitStep i)) := by
   ext a
@@ -196,14 +196,14 @@ lemma gluino_poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0<C ∧ ∀ (N : ℕ+)
   obtain ⟨C,C0,H⟩ := poincare (V:=EuclideanSpace ℂ (Fin 3)) hb
   refine ⟨8*C^2+1,by positivity,fun N hN cut U x => ?_⟩
   set W := fun e => rotation (gluinoLink cut U e)
-  have a : ∀ s, size (fun y => ‖spinPart x s y‖)^2 ≤ 2*C^2*(size (slopes W (spinPart x s))^2+size (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2) := fun s => by
+  have a : ∀ s, ell (fun y => ‖spinPart x s y‖)^2 ≤ 2*C^2*(ell (slopes W (spinPart x s))^2+ell (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2) := fun s => by
     have h := H N hN W (spinPart x s)
     simp only [average_apply]
-    have := pow_le_pow_left₀ (size_nonneg _) h 2
+    have := pow_le_pow_left₀ (ell_nonneg _) h 2
     refine this.trans ?_
-    nlinarith [sq_nonneg (C*(size (slopes W (spinPart x s))-size fun y => ‖cellMean b W (spinPart x s) y‖))]
-  have c : ∀ s, size (slopes W (spinPart x s))^2 ≤ 4*∑ i, size (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := fun s => by
-    simp only [size_sq]
+    nlinarith [sq_nonneg (C*(ell (slopes W (spinPart x s))-ell fun y => ‖cellMean b W (spinPart x s) y‖))]
+  have c : ∀ s, ell (slopes W (spinPart x s))^2 ≤ 4*∑ i, ell (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := fun s => by
+    simp only [ell_sq]
     rw [Finset.sum_comm,Finset.mul_sum]
     refine Finset.sum_le_sum fun y _ => ?_
     have k := sq_sum_le_card_mul_sum_sq (s:=(Finset.univ : Finset (Fin 4))) (f:=fun i => ‖W (y,i) (spinPart x s (y+unitStep i))-spinPart x s y‖)
@@ -212,16 +212,16 @@ lemma gluino_poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0<C ∧ ∀ (N : ℕ+)
     push_cast; congr 1
     refine Finset.sum_congr rfl fun i _ => ?_
     rw [← hopping_apply]; rfl
-  have t : ∑ i, sq (hopping cut U i *ᵥ x-x)=∑ s, ∑ i, size (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := by
+  have t : ∑ i, sq (hopping cut U i *ᵥ x-x)=∑ s, ∑ i, ell (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := by
     simp only [sq_split]; rw [Finset.sum_comm]
   rw [t,sq_split x,sq_split (gluinoAverage b cut U *ᵥ x)]
-  calc _ ≤ ∑ s, 2*C^2*(4*∑ i, size (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2+size (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2) :=
+  calc _ ≤ ∑ s, 2*C^2*(4*∑ i, ell (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2+ell (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2) :=
         Finset.sum_le_sum fun s _ => (a s).trans (by gcongr; exact c s)
-    _ = 8*C^2*∑ s, ∑ i, size (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2+2*C^2*∑ s, size (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2 := by
+    _ = 8*C^2*∑ s, ∑ i, ell (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2+2*C^2*∑ s, ell (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2 := by
         rw [← Finset.mul_sum,Finset.sum_add_distrib,← Finset.mul_sum]; ring
     _ ≤ _ := by
-        have p1 : 0 ≤ ∑ s, ∑ i, size (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := Finset.sum_nonneg fun _ _ => Finset.sum_nonneg fun _ _ => by positivity
-        have p2 : 0 ≤ ∑ s, size (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2 := Finset.sum_nonneg fun _ _ => by positivity
+        have p1 : 0 ≤ ∑ s, ∑ i, ell (fun y => ‖spinPart (hopping cut U i *ᵥ x-x) s y‖)^2 := Finset.sum_nonneg fun _ _ => Finset.sum_nonneg fun _ _ => by positivity
+        have p2 : 0 ≤ ∑ s, ell (fun y => ‖spinPart (gluinoAverage b cut U *ᵥ x) s y‖)^2 := Finset.sum_nonneg fun _ _ => by positivity
         nlinarith [mul_nonneg (sq_nonneg C) p2]
 
 /-- The form of the gluino fluctuations: the overlap operator and the square of the average. -/
@@ -264,9 +264,9 @@ theorem gluino_gap {b : ℕ} (hb : 0<b) : ∃ ε c : ℝ, 0<ε ∧ 0<c ∧ ∀ (
   rw [t] at d
   have e : form' (overlap cut U) x=sq (overlap cut U *ᵥ x) := by
     have := congrArg (fun A => form' A x) o
-    simp only [form_add,form_smul,form_star,form_square] at this; linarith
+    simp only [form'_add,form_smul,form_star,form_square] at this; linarith
   unfold gluinoForm
-  rw [form_add,e,form_square]
+  rw [form'_add,e,form_square]
   have p := H N hN cut U x
   set X := sq x
   set D := sq (overlap cut U *ᵥ x)

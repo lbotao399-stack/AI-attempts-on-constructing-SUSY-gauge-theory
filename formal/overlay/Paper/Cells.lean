@@ -120,28 +120,28 @@ end
 
 /-! ## Square summable functions -/
 /-- The square root of the sum of the squares. -/
-def size (f : Lattice N → ℝ) : ℝ := ‖WithLp.toLp 2 f‖
+def ell (f : Lattice N → ℝ) : ℝ := ‖WithLp.toLp 2 f‖
 instance : NeZero N.val := ⟨N.pos.ne'⟩
-lemma size_sq (f : Lattice N → ℝ) : size f^2=∑ x, f x^2 := by simp [size,EuclideanSpace.norm_sq_eq]
-lemma size_nonneg (f : Lattice N → ℝ) : 0 ≤ size f := norm_nonneg _
-lemma size_mono {f g : Lattice N → ℝ} (h0 : ∀ x, 0 ≤ f x) (h : ∀ x, f x ≤ g x) : size f ≤ size g := by
-  refine le_of_sq_le_sq ?_ (size_nonneg _)
-  rw [size_sq,size_sq]
+lemma ell_sq (f : Lattice N → ℝ) : ell f^2=∑ x, f x^2 := by simp [ell,EuclideanSpace.norm_sq_eq]
+lemma ell_nonneg (f : Lattice N → ℝ) : 0 ≤ ell f := norm_nonneg _
+lemma ell_mono {f g : Lattice N → ℝ} (h0 : ∀ x, 0 ≤ f x) (h : ∀ x, f x ≤ g x) : ell f ≤ ell g := by
+  refine le_of_sq_le_sq ?_ (ell_nonneg _)
+  rw [ell_sq,ell_sq]
   exact Finset.sum_le_sum fun x _ => pow_le_pow_left₀ (h0 x) (h x) 2
-lemma size_add (f g : Lattice N → ℝ) : size (fun x => f x+g x) ≤ size f+size g := norm_add_le (WithLp.toLp 2 f) (WithLp.toLp 2 g)
-lemma size_mul (c : ℝ) (hc : 0 ≤ c) (f : Lattice N → ℝ) : size (fun x => c*f x)=c*size f := by
+lemma ell_add (f g : Lattice N → ℝ) : ell (fun x => f x+g x) ≤ ell f+ell g := norm_add_le (WithLp.toLp 2 f) (WithLp.toLp 2 g)
+lemma ell_mul (c : ℝ) (hc : 0 ≤ c) (f : Lattice N → ℝ) : ell (fun x => c*f x)=c*ell f := by
   have := norm_smul c (WithLp.toLp 2 f); rw [Real.norm_eq_abs,abs_of_nonneg hc] at this; exact this
-lemma size_sum {ι : Type*} (s : Finset ι) (f : ι → Lattice N → ℝ) : size (fun x => ∑ i ∈ s, f i x) ≤ ∑ i ∈ s, size (f i) := by
+lemma ell_sum {ι : Type*} (s : Finset ι) (f : ι → Lattice N → ℝ) : ell (fun x => ∑ i ∈ s, f i x) ≤ ∑ i ∈ s, ell (f i) := by
   have := norm_sum_le s fun i => WithLp.toLp 2 (f i)
   refine le_trans (le_of_eq ?_) this
-  unfold size; congr 1
+  unfold ell; congr 1
   ext x; simp
-lemma size_shift (f : Lattice N → ℝ) (v : Lattice N) : size (fun x => f (x+v))=size f := by
-  have : size (fun x => f (x+v))^2=size f^2 := by
-    rw [size_sq,size_sq]; exact Equiv.sum_comp (Equiv.addRight v) (fun x => f x^2)
-  exact (pow_left_inj₀ (size_nonneg _) (size_nonneg _) two_ne_zero).mp this
-lemma size_const_zero : size (fun _ : Lattice N => 0)=0 := by
-  have := size_sq (fun _ : Lattice N => (0:ℝ)); simpa using this
+lemma ell_shift (f : Lattice N → ℝ) (v : Lattice N) : ell (fun x => f (x+v))=ell f := by
+  have : ell (fun x => f (x+v))^2=ell f^2 := by
+    rw [ell_sq,ell_sq]; exact Equiv.sum_comp (Equiv.addRight v) (fun x => f x^2)
+  exact (pow_left_inj₀ (ell_nonneg _) (ell_nonneg _) two_ne_zero).mp this
+lemma ell_const_zero : ell (fun _ : Lattice N => 0)=0 := by
+  have := ell_sq (fun _ : Lattice N => (0:ℝ)); simpa using this
 /-! ## Bounds along the tree -/
 open Classical in
 /-- The part of `f` on the sites whose position is zero in the directions from `m` on, except that it may be up to `k` in direction `m`. -/
@@ -152,23 +152,23 @@ lemma slab_le {b m k : ℕ} {f : Lattice N → ℝ} (h : ∀ x, 0 ≤ f x) (x) :
 /-- A function that changes little along the links of the tree and is small where the tree starts is small. -/
 lemma sweep {b : ℕ} (hb : 0<b) (m : ℕ) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ δ g : Lattice N → ℝ, (∀ x, 0 ≤ δ x) → (∀ x, 0 ≤ g x) →
     (∀ x, (∀ j : Fin 4, m ≤ j.val → offset b x j=0) → δ x ≤ g x) →
-    (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → size δ ≤ C*size g := by
+    (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → ell δ ≤ C*ell g := by
   have key : ∀ n : ℕ, ∀ k : ℕ, ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ δ g : Lattice N → ℝ, (∀ x, 0 ≤ δ x) → (∀ x, 0 ≤ g x) →
       (∀ x, (∀ j : Fin 4, m ≤ j.val → offset b x j=0) → δ x ≤ g x) →
-      (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → size (slab b (m+n) k δ) ≤ C*size g := by
+      (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → ell (slab b (m+n) k δ) ≤ C*ell g := by
     have start : ∀ n : ℕ, (n=0 ∨ ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ δ g : Lattice N → ℝ, (∀ x, 0 ≤ δ x) → (∀ x, 0 ≤ g x) →
         (∀ x, (∀ j : Fin 4, m ≤ j.val → offset b x j=0) → δ x ≤ g x) →
-        (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → size (slab b (m+n-1) b δ) ≤ C*size g) →
+        (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → ell (slab b (m+n-1) b δ) ≤ C*ell g) →
         ∀ k : ℕ, ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ δ g : Lattice N → ℝ, (∀ x, 0 ≤ δ x) → (∀ x, 0 ≤ g x) →
         (∀ x, (∀ j : Fin 4, m ≤ j.val → offset b x j=0) → δ x ≤ g x) →
-        (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → size (slab b (m+n) k δ) ≤ C*size g := by
+        (∀ x i, m ≤ i.val → TreeLink b x i → δ (x+unitStep i) ≤ δ x+g x) → ell (slab b (m+n) k δ) ≤ C*ell g := by
       intro n hn k
       induction k with
       | zero =>
         rcases hn with hn | ⟨C,C0,H⟩
         · subst hn
           refine ⟨1,zero_le_one,fun N hN δ g d0 g0 h1 h2 => ?_⟩
-          rw [one_mul]; refine size_mono (fun x => (slab_le d0 x).1) fun x => ?_
+          rw [one_mul]; refine ell_mono (fun x => (slab_le d0 x).1) fun x => ?_
           unfold slab; split_ifs with c
           · refine h1 x fun j hj => ?_
             rcases hj.lt_or_eq with e | e
@@ -178,14 +178,14 @@ lemma sweep {b : ℕ} (hb : 0<b) (m : ℕ) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : �
         · by_cases n0 : n=0
           · subst n0
             refine ⟨1,zero_le_one,fun N hN δ g d0 g0 h1 h2 => ?_⟩
-            rw [one_mul]; refine size_mono (fun x => (slab_le d0 x).1) fun x => ?_
+            rw [one_mul]; refine ell_mono (fun x => (slab_le d0 x).1) fun x => ?_
             unfold slab; split_ifs with c
             · refine h1 x fun j hj => ?_
               rcases hj.lt_or_eq with e | e
               · exact (c j).1 e
               · exact Nat.le_zero.mp ((c j).2 e.symm)
             · exact g0 x
-          refine ⟨C,C0,fun N hN δ g d0 g0 h1 h2 => (size_mono (fun x => (slab_le d0 x).1) fun x => ?_).trans (H N hN δ g d0 g0 h1 h2)⟩
+          refine ⟨C,C0,fun N hN δ g d0 g0 h1 h2 => (ell_mono (fun x => (slab_le d0 x).1) fun x => ?_).trans (H N hN δ g d0 g0 h1 h2)⟩
           unfold slab; split_ifs with c d d
           · exact le_rfl
           · refine absurd (fun j => ⟨fun e => ?_,fun _ => (offset_lt hb hN x j).le⟩) d
@@ -221,15 +221,15 @@ lemma sweep {b : ℕ} (hb : 0<b) (m : ℕ) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : �
                 linarith [(slab_le (b:=b) (m:=m+n) (k:=k) d0 x).1]
             · have : slab b (m+n) (k+1) δ x=0 := by unfold slab; rw [if_neg c]
               rw [this]; exact add_nonneg (slab_le d0 _).1 (add_nonneg (slab_le d0 _).1 (g0 _))
-          calc _ ≤ _ := size_mono (fun x => (slab_le d0 x).1) p
-            _ ≤ size (slab b (m+n) k δ)+size (fun x => slab b (m+n) k δ (x+(-unitStep i))+g (x+(-unitStep i))) := size_add _ _
-            _ ≤ size (slab b (m+n) k δ)+(size (slab b (m+n) k δ)+size g) := by
+          calc _ ≤ _ := ell_mono (fun x => (slab_le d0 x).1) p
+            _ ≤ ell (slab b (m+n) k δ)+ell (fun x => slab b (m+n) k δ (x+(-unitStep i))+g (x+(-unitStep i))) := ell_add _ _
+            _ ≤ ell (slab b (m+n) k δ)+(ell (slab b (m+n) k δ)+ell g) := by
               gcongr
-              refine (size_add _ _).trans (le_of_eq ?_)
-              rw [size_shift (slab b (m+n) k δ),size_shift g]
-            _ ≤ C*size g+(C*size g+size g) := by gcongr
+              refine (ell_add _ _).trans (le_of_eq ?_)
+              rw [ell_shift (slab b (m+n) k δ),ell_shift g]
+            _ ≤ C*ell g+(C*ell g+ell g) := by gcongr
             _ = _ := by ring
-        · refine (size_mono (g:=slab b (m+n) k δ) (fun x => (slab_le d0 x).1) fun x => ?_).trans (h.trans (by nlinarith [size_nonneg g]))
+        · refine (ell_mono (g:=slab b (m+n) k δ) (fun x => (slab_le d0 x).1) fun x => ?_).trans (h.trans (by nlinarith [ell_nonneg g]))
           have c : ∀ l : ℕ, ∀ j : Fin 4, (m+n < j.val → offset b x j=0) ∧ (j.val=m+n → offset b x j ≤ l) := fun l j =>
             ⟨fun e => by omega,fun e => by omega⟩
           unfold slab; rw [if_pos (c _),if_pos (c _)]
@@ -265,16 +265,20 @@ lemma point_corner {b : ℕ} (hN : b ∣ N.val) (y : Lattice N) (h : ∀ i, offs
   funext i
   change (if i.val<0 then _ else (y i+((d i).val : ZMod N.val))-(offset b (y+cellPoint d) i : ZMod N.val))=y i
   rw [if_neg (by omega),point_offset hN y h d i,add_sub_cancel_right]
-/-- **A field with small covariant differences and small cell averages is small.** -/
-theorem poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ (W : Lattice N × Fin 4 → (V ≃ₗᵢ[ℝ] V)) (ψ : Lattice N → V),
-    size (fun x => ‖ψ x‖) ≤ C*(size (slopes W ψ)+size fun x => ‖cellMean b W ψ x‖) := by
+open Classical in
+/-- The size of the covariant differences along the links of the tree. -/
+def treeSlopes (b : ℕ) (W : Lattice N × Fin 4 → (V ≃ₗᵢ[ℝ] V)) (ψ : Lattice N → V) (x : Lattice N) : ℝ :=
+  ∑ i, if TreeLink b x i then ‖W (x,i) (ψ (x+unitStep i))-ψ x‖ else 0
+/-- **A field with small covariant differences along the tree and small cell averages is small.** -/
+theorem poincare_tree {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ (W : Lattice N × Fin 4 → (V ≃ₗᵢ[ℝ] V)) (ψ : Lattice N → V),
+    ell (fun x => ‖ψ x‖) ≤ C*(ell (treeSlopes b W ψ)+ell fun x => ‖cellMean b W ψ x‖) := by
   classical
   obtain ⟨C,C0,H⟩ := sweep hb 0
   have b0 : (0:ℝ)<b := by exact_mod_cast hb
   refine ⟨C+b^4*(1+C),by positivity,fun N hN W ψ => ?_⟩
   set δ : Lattice N → ℝ := fun x => ‖frame b W x (ψ x)-ψ (corner b x 0)‖ with hδ
-  have s0 : ∀ x, 0 ≤ slopes W ψ x := fun x => Finset.sum_nonneg fun i _ => norm_nonneg _
-  have D : size δ ≤ C*size (slopes W ψ) := by
+  have s0 : ∀ x, 0 ≤ treeSlopes b W ψ x := fun x => Finset.sum_nonneg fun i _ => by split_ifs <;> positivity
+  have D : ell δ ≤ C*ell (treeSlopes b W ψ) := by
     refine H N hN δ _ (fun x => norm_nonneg _) s0 (fun x h => ?_) fun x i _ t => ?_
     · have h : ∀ j, offset b x j=0 := fun j => h j (Nat.zero_le _)
       have e : corner b x 0=x := by funext i; unfold corner; simp [h i]
@@ -288,11 +292,13 @@ theorem poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+),
       rw [e]
       refine (norm_add_le _ _).trans ?_
       rw [LinearIsometryEquiv.norm_map]; gcongr
-      exact Finset.single_le_sum (f:=fun i => ‖W (x,i) (ψ (x+unitStep i))-ψ x‖) (fun _ _ => norm_nonneg _) (Finset.mem_univ i)
+      refine le_trans (le_of_eq (if_pos t).symm) (Finset.single_le_sum (f:=fun i => if TreeLink b x i then ‖W (x,i) (ψ (x+unitStep i))-ψ x‖ else 0)
+        (fun _ _ => ?_) (Finset.mem_univ i))
+      split_ifs <;> positivity
   set F : Lattice N → ℝ := fun y => if ∀ i, offset b y i=0 then ‖ψ y‖ else 0 with hF
   have F0 : ∀ y, 0 ≤ F y := fun y => by simp only [hF]; split_ifs <;> simp
   have card : (Finset.univ : Finset (Fin 4 → Fin b)).card=b^4 := by simp
-  have E : size F ≤ (size fun x => ‖cellMean b W ψ x‖)+size δ := by
+  have E : ell F ≤ (ell fun x => ‖cellMean b W ψ x‖)+ell δ := by
     have p : ∀ y, F y ≤ ‖cellMean b W ψ y‖+((b:ℝ)^4)⁻¹*∑ d : Fin 4 → Fin b, δ (y+cellPoint d) := fun y => by
       by_cases h : ∀ i, offset b y i=0
       · have e : ψ y=cellMean b W ψ y-((b:ℝ)^4)⁻¹ • ∑ d : Fin 4 → Fin b, (frame b W (y+cellPoint d) (ψ (y+cellPoint d))-ψ y) := by
@@ -307,11 +313,11 @@ theorem poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+),
         refine (norm_sum_le _ _).trans (le_of_eq (Finset.sum_congr rfl fun d _ => ?_))
         simp only [hδ]; rw [point_corner hN y h d]
       · simp only [hF]; rw [if_neg h]; positivity
-    refine (size_mono F0 p).trans ((size_add _ _).trans ?_)
+    refine (ell_mono F0 p).trans ((ell_add _ _).trans ?_)
     gcongr
-    rw [size_mul _ (by positivity)]
-    refine (mul_le_mul_of_nonneg_left (size_sum _ _) (by positivity)).trans (le_of_eq ?_)
-    simp only [size_shift δ]
+    rw [ell_mul _ (by positivity)]
+    refine (mul_le_mul_of_nonneg_left (ell_sum _ _) (by positivity)).trans (le_of_eq ?_)
+    simp only [ell_shift δ]
     rw [Finset.sum_const,card,nsmul_eq_mul]; push_cast; rw [← mul_assoc,inv_mul_cancel₀ (by positivity),one_mul]
   have P : ∀ x, ‖ψ x‖ ≤ δ x+∑ d : Fin 4 → Fin b, F (x+(-cellPoint d)) := fun x => by
     have a : F (corner b x 0)=‖ψ (corner b x 0)‖ := by simp only [hF]; rw [if_pos (base_offset hb hN x)]
@@ -322,18 +328,27 @@ theorem poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+),
     calc ‖ψ x‖=‖frame b W x (ψ x)‖ := (LinearIsometryEquiv.norm_map _ _).symm
       _ ≤ δ x+‖ψ (corner b x 0)‖ := by simp only [hδ]; exact norm_le_norm_sub_add _ _
       _ ≤ _ := by rw [← a]; gcongr
-  have S := size_nonneg (slopes W ψ)
-  have M := size_nonneg fun x => ‖cellMean b W ψ x‖
-  calc _ ≤ _ := size_mono (fun _ => norm_nonneg _) P
-    _ ≤ size δ+∑ d : Fin 4 → Fin b, size F := (size_add _ _).trans (by
-      gcongr; refine (size_sum _ _).trans (le_of_eq (Finset.sum_congr rfl fun d _ => size_shift F _)))
-    _ = size δ+b^4*size F := by rw [Finset.sum_const,card,nsmul_eq_mul]; push_cast; rfl
-    _ ≤ C*size (slopes W ψ)+b^4*((size fun x => ‖cellMean b W ψ x‖)+C*size (slopes W ψ)) := by gcongr; exact E.trans (by gcongr)
+  have S := ell_nonneg (treeSlopes b W ψ)
+  have M := ell_nonneg fun x => ‖cellMean b W ψ x‖
+  calc _ ≤ _ := ell_mono (fun _ => norm_nonneg _) P
+    _ ≤ ell δ+∑ d : Fin 4 → Fin b, ell F := (ell_add _ _).trans (by
+      gcongr; refine (ell_sum _ _).trans (le_of_eq (Finset.sum_congr rfl fun d _ => ell_shift F _)))
+    _ = ell δ+b^4*ell F := by rw [Finset.sum_const,card,nsmul_eq_mul]; push_cast; rfl
+    _ ≤ C*ell (treeSlopes b W ψ)+b^4*((ell fun x => ‖cellMean b W ψ x‖)+C*ell (treeSlopes b W ψ)) := by gcongr; exact E.trans (by gcongr)
     _ ≤ _ := by
-      have x1 : 0 ≤ C*size fun x => ‖cellMean b W ψ x‖ := by positivity
-      have x2 : 0 ≤ (b:ℝ)^4*(C*size fun x => ‖cellMean b W ψ x‖) := by positivity
-      have x3 : 0 ≤ (b:ℝ)^4*size (slopes W ψ) := by positivity
+      have x1 : 0 ≤ C*ell fun x => ‖cellMean b W ψ x‖ := by positivity
+      have x2 : 0 ≤ (b:ℝ)^4*(C*ell fun x => ‖cellMean b W ψ x‖) := by positivity
+      have x3 : 0 ≤ (b:ℝ)^4*ell (treeSlopes b W ψ) := by positivity
       nlinarith
+/-- **A field with small covariant differences and small cell averages is small.** -/
+theorem poincare {b : ℕ} (hb : 0<b) : ∃ C : ℝ, 0 ≤ C ∧ ∀ (N : ℕ+), b ∣ N.val → ∀ (W : Lattice N × Fin 4 → (V ≃ₗᵢ[ℝ] V)) (ψ : Lattice N → V),
+    ell (fun x => ‖ψ x‖) ≤ C*(ell (slopes W ψ)+ell fun x => ‖cellMean b W ψ x‖) := by
+  classical
+  obtain ⟨C,C0,H⟩ := poincare_tree (V:=V) hb
+  refine ⟨C,C0,fun N hN W ψ => (H N hN W ψ).trans ?_⟩
+  gcongr
+  refine ell_mono (fun x => Finset.sum_nonneg fun i _ => by split_ifs <;> positivity) fun x => Finset.sum_le_sum fun i _ => ?_
+  split_ifs <;> simp
 end
 end
 end Paper

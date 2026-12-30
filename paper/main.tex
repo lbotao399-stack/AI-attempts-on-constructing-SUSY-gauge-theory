@@ -41,7 +41,7 @@ Section~\ref{sec:lattice} gives their lattice versions.
 Here $\lambda$ has four components, and $\lambda_L=\frac12(1+\gamma_5)\lambda$, $\lambda_R=\frac12(1-\gamma_5)\lambda$ are called its left- and right-handed parts. The metric is $(+,-,-,-)$, and
 $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$. The Dirac index $\alpha$ runs over four values, and its first two are the left-handed ones.
 
-The following statement is the goal of the project. At present only Steps 01 to~04, 06, 11 and~24 of its proof are established for the lattice theory of Section~\ref{sec:lattice}.
+The following statement is the goal of the project. At present only Steps 01 to~04, 06, 07, 11 and~24 of its proof are established for the lattice theory of Section~\ref{sec:lattice}.
 
 \begin{theorem}\label{thm:main}
 There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$, which mix the two bilinears with each other
@@ -184,8 +184,10 @@ One step replaces the weight at spacing $a$ by the weight at spacing $ba$. Where
 times $\exp(\text{interaction})$. Step~09 treats the other gauge fields. The interaction is measured by a norm that penalizes size, distance and number of fields. Every step leads to longer distances. The coupling is smallest at
 the lattice spacing $a$ and largest at the length $\ell$ where the flow stops. The estimate in Step~05 uses this section and the choice of a subsequence in Step~14; nothing here uses Step~05.
 
-\step{07} \emph{Fluctuation integral.} The fine fields with a given coarse field form a Gaussian integral to leading order. Where the gauge field is small, its quadratic form has a gap that does
-not depend on the volume. Its propagator decays exponentially, and its determinant is the exponential of a sum of local terms and small remainders.
+\step{07} \emph{Fluctuation integral.} The fine fields with a given coarse field form a Gaussian integral to leading order. There is one quadratic form for the gauge field and one for the gluino. Each contains
+the square of the change of the averages over the cells of side~$b$. Where all plaquettes are close to~$1$, both forms have a gap that does
+not depend on the volume or on the gauge field. Their inverses, the propagators, decay exponentially. Their determinants are exponentials of sums of local terms, up to exponentially small remainders.
+In the Lean proof the fields are transported to a corner of the cell before they are averaged, and $b$ is arbitrary.
 \emph{Idea:} the block constraint removes the low momenta.
 
 \step{08} \emph{Small fields.} Suppose that all plaquettes are within $g\,s(g)$ of $1$, where $s(g)=e^{(\log\log g^{-2})^2}$ grows more slowly than every power of $1/g$. Then the new interaction is a sum of terms that decay exponentially with their size. After the terms of dimension at most four are removed, the contribution of the old interaction to the new one is smaller by a fixed factor in the norm, and the terms generated in the step are bounded.
@@ -337,7 +339,7 @@ The number $e$ belongs to the average over the sectors; Step~21b passes the resu
 There are two kinds of support, and they should not be confused.
 
 \emph{Proved in Lean.} The step is a theorem in Lean~4 without \texttt{sorry}, with the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
-only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06, 11 and~24.
+only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06, 07, 11 and~24.
 
 \emph{Written proof.} In Table~\ref{tab:status}, \emph{yes} means a written proof for the theory of this article, and \emph{notes} a written proof in the project's notes for their lattice theory (Section~\ref{sec:lattice}), under the hypotheses stated there. The latter is not yet a proof for the theory of this article.
 The word \emph{gaps} means that a part is not written, as said in the step. AI systems wrote and reviewed all of this. No human expert has checked it. The last column of

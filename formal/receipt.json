@@ -1,5 +1,5 @@
 {
- "source": "ac3c8b0de3f1c7fa8a34f8ca4c8dfb67e8f82e06545915d1e2de836c4c05d06f",
+ "source": "2b3e4adc509bfcbfa9f1c708bfac30f0bfe97e18e58236cb7da894959fab5b0d",
  "theorems": {
   "Paper.step01": [
    "propext",
@@ -22,6 +22,11 @@
    "Quot.sound"
   ],
   "Paper.step06": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "Paper.step07": [
    "propext",
    "Classical.choice",
    "Quot.sound"

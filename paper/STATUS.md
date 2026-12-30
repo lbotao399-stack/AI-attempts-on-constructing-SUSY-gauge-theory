@@ -1,10 +1,10 @@
 # Referee-readiness score
 
-**46.90 / 100.** Written by `score.py`; see [README.md](README.md).
+**43.90 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
-| T | Steps proved in Lean | 30 | 7.00 | 7 of 30 |
+| T | Steps proved in Lean | 30 | 8.00 | 8 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
 | S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 280 lines |
@@ -17,7 +17,7 @@
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
 | A4 | At most 30 pages | 2 | 2.00 | 14 pages |
-| A5 | Reader without context answers 90% | 4 | 4.00 |  |
+| A5 | Reader without context answers 90% | 4 | 0.00 |  |
 | O1 | At most ten open pull requests | 3 | 2.07 | 38 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 60 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
@@ -34,7 +34,7 @@
 | 04 | Exact identities | yes | yes |
 | 05 | Approximate reflection positivity | no | yes |
 | 06 | Block transformation | yes | yes |
-| 07 | Fluctuation integral | no | yes |
+| 07 | Fluctuation integral | yes | yes |
 | 08 | Small fields | no | yes |
 | 09 | Large fields | no | yes |
 | 10 | One complete step | no | yes |
