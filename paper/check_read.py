@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 
 
 def check(record):
-    for k, name in (("tex", "main.tex"), ("status_table", "status_table.tex"),
+    for k, name in (("pdf", "main.pdf"), ("tex", "main.tex"), ("status_table", "status_table.tex"),
                     ("key", "questions.json")):
         if hashlib.sha256((HERE / name).read_bytes()).hexdigest() != record[k]:
             raise ValueError(f"cold read predates {name}")

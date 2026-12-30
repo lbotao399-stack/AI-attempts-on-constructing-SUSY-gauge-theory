@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**45.93 / 100.** Written by `score.py`; see [README.md](README.md).
+**49.93 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -17,7 +17,7 @@
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
 | A4 | At most 30 pages | 2 | 2.00 | 15 pages |
-| A5 | Reader without context answers 90% | 4 | 0.00 |  |
+| A5 | Reader without context answers 90% | 4 | 4.00 |  |
 | O1 | At most ten open pull requests | 3 | 1.93 | 42 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 60 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
