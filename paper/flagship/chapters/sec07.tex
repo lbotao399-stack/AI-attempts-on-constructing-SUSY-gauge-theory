@@ -59,7 +59,7 @@ In this and the next subsection the smoothing index and the ratio $L=3^k$ are fi
 There is $M$ of order $1+x$ with $\abs{\mathcal D_{i,N}(z)}\le\ee^{MV_0}$ for all $i$, $N$ and $\abs z<1$. For real $z$ the density of the coarse links, integrated over $\lambda$ and all finer links, is nonnegative at every level.
 \end{lemma}
 \begin{proof}
-By Theorem~\ref{thm:block} $\cZ$ is the integral over the links of level $0$, with Haar measure, of the pairing of the level-$0$ density with $\Omega_+$. In this density, divided by $\ee^{u_0}$, the action costs at most $C(1+x)$ per plaquette. The states have norm one, and slots have norm at most one, so the regular part costs at most $\norm{E_0}V_0$ and the exceptional part at most $\exp(\norm{K_0}V_0)$. For the second claim undo the integrals over the averaged gluinos at fixed links of all levels. The state $\Omega_+$ passes through each average unchanged. What remains is the integral of the weight, of the nonnegative block kernels and of $\Pf(CD)\ge0$. The case of four antiperiodic directions is written out in \repo{n1/research/overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md}{the proof of positivity}, \S3.
+By Theorem~\ref{thm:block} $\cZ$ is the integral over the links of level $0$, with Haar measure, of the pairing of the level-$0$ density with $\Omega_+$. In this density, divided by $\ee^{u_0}$, the action costs at most $C(1+x)$ per plaquette. The states have norm one, and slots have norm at most one, so the regular part costs at most $\norm{E_0}V_0$ and the exceptional part at most $\exp(\norm{K_0}V_0)$. For the second claim undo the integrals over the averaged gluinos at fixed links of all levels. The state $\Omega_+$ passes through each average unchanged. What remains is the integral of the weight, of the nonnegative block kernels and of $\Pf(CD)\ge0$. The details are in \repo{proofs/matter/limits.md}{the proof of the lower bound}, \S3.
 \end{proof}
 
 \begin{lemma}[Small tori]\label{vacuum:small}
@@ -82,7 +82,7 @@ because $V_0\le C(\log x)^{16}$ while $w_0\le S_0/x$. The gauge weight on the se
 \[
  \mathcal D_{i,N}(z)\ge\tfrac12\,\ee^{-MV_0}(c_1x^{-3})^{4V_0}\Bigl(\frac{c'}{2n}\Bigr)^{6V_0}\ge\ee^{-A_0V_0}.
 \]
-The bound for the moved projection is in \repo{n1/research/overlap_adjoint_20261205/overlap_division_small_dec24.md}{the proof for small tori}, \S\S2--3.
+The bound for the moved projection is in \repo{proofs/matter/limits.md}{the proof of the lower bound}, Lemma 3.2.
 \end{proof}
 
 \subsection{Large tori}\label{sec:vacuum-large}
@@ -93,7 +93,7 @@ For large $n$ the exponent $V_0w_0$ is not small and the last argument fails. Bu
 There is $\eta$ such that for $i\ge k$, $N\ge1$ and every real $\abs y\le\frac18$ there is a real $\abs t\le\frac14$ with $\mathcal D_{i,N}(t)\ge\ee^{-\eta V_0}\,\mathcal D_{i-k,N+1}(y)$.
 \end{lemma}
 \begin{proof}
-Let $\beta'$ be the trajectory of $(i-k,N+1)$ at $y$, and drop its last step. The conditions that determine $z_s$ and $\beta_s$ in Section~\ref{sec:flow} read the complete density at fixed momenta. They do not see that level $s$ is now computed with the ranges of $x_{s+1}$ in place of $x_s$. So $(\beta'_{s+1})_{s\ge0}$ satisfies the equations of $(i,N)$. By \eqref{eq:flow-dev} it deviates from $c_s$ by at most $\frac18r_0+\frac14(r_{s+1}-r_0)+C_L\le r_s$. By the uniqueness in Theorem~\ref{thm:trajectory} it is the trajectory of $(i,N)$ at some $t$ with $\abs t\le\abs y+C_L/r_0\le\frac14$. The two partition functions are equal. The two extracted constants are read at $U=1$ from the same density, along the filled state, and differ there by at most $w_0V_0$. The dropped step changes the constant by at most $C(1+\log x)V_0/L^4$. See \repo{n1/research/overlap_adjoint_20261205/overlap_division_periods_dec24.md}{the proof for large tori}, \S\S1--2.
+Let $\beta'$ be the trajectory of $(i-k,N+1)$ at $y$, and drop its last step. The conditions that determine $z_s$ and $\beta_s$ in Section~\ref{sec:flow} read the complete density at fixed momenta. They do not see that level $s$ is now computed with the ranges of $x_{s+1}$ in place of $x_s$. So $(\beta'_{s+1})_{s\ge0}$ satisfies the equations of $(i,N)$. By \eqref{eq:flow-dev} it deviates from $c_s$ by at most $\frac18r_0+\frac14(r_{s+1}-r_0)+C_L\le r_s$. By the uniqueness in Theorem~\ref{thm:trajectory} it is the trajectory of $(i,N)$ at some $t$ with $\abs t\le\abs y+C_L/r_0\le\frac14$. The two partition functions are equal. The two extracted constants are read at $U=1$ from the same density, along the filled state, and differ there by at most $w_0V_0$. The dropped step changes the constant by at most $C(1+\log x)V_0/L^4$. See \repo{proofs/matter/limits.md}{the proof of the lower bound}, Lemma 3.3.
 \end{proof}
 
 The price $\eta V_0$ is paid at every enlargement of the torus, but the volume grows by $L^4$ each time and the sum of the prices is dominated by the last one. The point $t$ is not under our control. Here the holomorphic dependence on the coupling helps: a bounded holomorphic function which is not small at one point is not small at most points.
