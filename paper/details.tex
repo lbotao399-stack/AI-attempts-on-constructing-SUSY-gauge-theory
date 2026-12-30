@@ -288,11 +288,64 @@ For $|\delta|\le \rho_0/8$ set $\Phi_s(\mathcal B)=c_s+\delta+\sum_{j<s}D_j(\mat
 \]
 Consequently $\Phi$ contracts by $1/400$. Its unique fixed point is real for real $\delta$, by conjugation, and positive because $\rho_s<c_s$. Subtracting adjacent fixed-point equations gives $R_j(\mathcal B)=\beta_j$ exactly. Taking $x$ equal to the prescribed terminal inverse coupling and $\delta=0$ produces one consecutive physical integration at each admissible depth. The complete returned arrays of Steps~08--10 must satisfy their uniform estimates on the same prepared trial law. (See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-all-array-mixed-integration-direct-hypothesis-crosswalk.md}{mixed return} and the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230}{native shooting and mesh calculations}.)
 
+\paragraph{Derivative prices of the actual selected affine rows.}
+Use the original protected numerical selection at a fixed step ratio, with the flags and complete read list fixed before differentiation, including the good branch at an equality threshold. Denote its selected affine row matrix by $L_{\rm aff}$ and its constant vector by $f_{\rm aff}$. In the original formula (10.15) the three row types of $L_{\rm aff}$ are
+\[
+ \sqrt{c_d}\,d_{\bar V},\qquad
+ \ell_R^{\bar V}d_{\bar V},\qquad
+ -\sqrt{\kappa}\,Q_{\bar V}.
+\]
+Here $\bar V$ is the copied coarse reference field: its internal fine edges are identities and crossing edges read the literal signed coarse link. The curvature derivative $d_{\bar V}$ is a signed four-edge product. For $Q_{\bar V}$ the protected site minimizer solves the actual mean-zero quaternion stationary equation. The final bond uses the explicit normalized quaternion average $q_{\rm b}=A_{\rm b}/\|A_{\rm b}\|$; the successful local test gives $\|A_{\rm b}\|>1-\delta_Q$. If $Y(Z;a,V)=0$ is this equation with $H_{\rm fr}=Y_Z$, the derivatives in a fine displacement $a_\lambda$ and a held coarse link direction $V_e$ satisfy
+\[
+ \begin{split}
+ u_\lambda&=-H_{\rm fr}^{-1}Y_{a_\lambda},\\
+ v_e&=-H_{\rm fr}^{-1}Y_{V_e},\\
+ Z_{a_\lambda V_e}
+ &=-H_{\rm fr}^{-1}\big(Y_{a_\lambda V_e}
+    +Y_{a_\lambda Z}v_e+Y_{V_e Z}u_\lambda
+    +Y_{ZZ}[u_\lambda,v_e]\big).
+ \end{split}
+\]
+Left multiplication by the inverse normalized quaternion mean sends the average to the positive real axis, so the coordinates $q_x=(\sqrt{1-|z_x|^2},z_x)$ satisfy $\sum_xz_x=0$ exactly. On this slice the flat Hessian of the pair-square energy equals $2I/p$. The actual pair term is $\frac12\|q_xW_{xy}-q_y\|^2$; its two-endpoint Hessian differs from the flat term by $O(\delta_F)$ in the protected chart. Thus the scaled mean-zero Hessian is $pD^2F=2I+O(\delta_F)$ in the row and column norms: each pair has its actual two endpoint incidences, the mean-zero projection has norm at most two, and the inverse uses the convergent Neumann series on that same slice. The derivatives above occur at actual finite pair/frame read positions; differentiating the final bond average uses its displayed positive denominator.
+
+For the transported kernels $\ell_R,M_R,N_R$, a fixed derivative of order $j$ on a path of length $l$ is the sum over $\le C_L(1+l)^j$ placements of the true link derivatives. For successive held directions $|h_i(e)|\le t_0\tau(e)$, with $\tau(e)=(1+d_L(o,e))^P$, $t_0\le C_L t$ and $t\le1$, the complete placement sum has the normalized bound
+\[
+ C_{L,j,P}\,t_0^j(1+l)^{j(P+1)},\qquad
+ \tau(e)\le\tau(a(r))(1+d_L(a(r),e))^P .
+\]
+Here $a(r)$ is the actual row anchor. The original exponential path coefficient moments on both endpoints absorb this fixed polynomial price, including the column moment needed for the anchor weight transfer. The affine vector uses the actual selected carried $v_0,v_1,z$ from the same local path reads and the frozen-coordinate correction. The latter has fixed-order derivative bound $O_{L,j}(t^{1-j})$; the $t_0^j$ held factors then give $O_L(t)$ in the normalized row units. Hence in the physical weighted row and column norms the base row bounds $B_r,B_c$ are $O_L(1)$, the differentiated bounds $D_r,D_c$ are $O_L(t)$, and the affine vector and its normalized derivative bounds $F_0,F_1$ are $O_L(t)$.
+
+The selected Gram and source use the same rows, before principal compression. The identity completion is fixed, so precisely
+\[
+ A'_{\rm aff}=(L'_{\rm aff})^TL_{\rm aff}
+                 +L_{\rm aff}^TL'_{\rm aff},\qquad
+ j'_{\rm aff}=(L'_{\rm aff})^Tf_{\rm aff}
+                 +L_{\rm aff}^Tf'_{\rm aff}.
+\]
+Taking the complete rooted absolute sums, with the column moment absorbing the anchor transfer, gives directed row bounds
+\[
+ \operatorname{row}_x(A'_{\rm aff})\le
+ \tau(x)(B_rD_c+D_rB_c),\quad
+ |j'_{\rm aff}(x)|\le\tau(x)(F_0D_c+F_1B_c).
+\]
+The symmetric Gram gives the corresponding column bounds. For an ordered derivative list $I$ of length $k>0$, write $L_J,f_J$ for the actual derivatives in the ordered sublist $J$. The full derivatives are
+\[
+ A_I=\sum_{J\subset I}L_J^T L_{I\setminus J},
+ \qquad j_I=\sum_{J\subset I}L_J^T f_{I\setminus J}.
+\]
+After dividing the row derivative in a sublist $J$ by $\tau(a(r))^{|J|}$, use the same column moment $\mu_k(r,x)=(1+d_L(a(r),x))^{Pk}$ in every sublist, including the undifferentiated one. This absorbs the transfer $\tau(a(r))^k\le\tau(x)^k\mu_k(r,x)$. Summing the actual second index and then the row anchor gives
+\[
+ \operatorname{row}_x(A_I)\le
+ \tau(x)^k\sum_{J\subset I}B_c(J)B_r(I\setminus J)
+ \le C_{L,k}\,t\,\tau(x)^k,
+\]
+since at least one of the two row factors is differentiated. With $F(J)$ the normalized affine-row price, the affine sum obeys $|j_I(x)|\le\tau(x)^k\sum_{J\subset I}B_c(J)F(I\setminus J)$. Thus the local numerical source prices of (10.17) are obtained from the actual selected paths and protected reference maps. The exact finite source identities and their replay are collected in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d169e9e56bbfd20995dde3b21271d9f9225d7104/n1/research/native_referee_source_packet117_20261230}{selected-row source supplement}. On each true physical window the inverse derivative is the corresponding local restriction $-R A'_{{\rm aff},O}R$; the symmetrized selected covariance and selected mean are formed from those same columns and the actual $j_{\rm aff}$. The held density derivative below uses those derivatives rather than independently chosen matrices. The original flat kernel moment estimates and protected selection are used here; the complete physical owner return and its same-source cutoff limit supply the all-depth application.
+
 \begin{samepage}
 \paragraph{Derivative of the held Gaussian.}
-Let $\tau$ parameterize a real coarse-link directional variation within the fixed selected chart. Write $C_{\rm h}(\tau)$ for the complete selected principal covariance, $K_{\rm h}=C_{\rm h}^{-1}$, $Z_{\rm h}$ for the selected real vector (unheld coordinates fixed), and $j_\ell>0$ for the held Haar factors. The quadratic coefficient $\alpha_{\rm h}$ is fixed by the precision normalization and held constant throughout this variation. The density, up to a constant independent of $\tau$, is
+Let $u$ parameterize a real coarse-link directional variation within the fixed selected chart. Write $C_{\rm h}(u)$ for the complete selected principal covariance, $K_{\rm h}=C_{\rm h}^{-1}$, $Z_{\rm h}$ for the selected real vector (unheld coordinates fixed), and $j_\ell>0$ for the held Haar factors. The quadratic coefficient $\alpha_{\rm h}$ is fixed by the precision normalization and held constant throughout this variation. The density, up to a constant independent of $u$, is
 \[
- \rho_{\rm h}(\tau)=(\det C_{\rm h})^{-1/2}e^{-\alpha_{\rm h} Z_{\rm h}^TK_{\rm h}Z_{\rm h}}\prod_\ell j_\ell^{-1}.
+ \rho_{\rm h}(u)=(\det C_{\rm h})^{-1/2}e^{-\alpha_{\rm h} Z_{\rm h}^TK_{\rm h}Z_{\rm h}}\prod_\ell j_\ell^{-1}.
 \]
 The inverse identity and the first-order determinant expansion give
 \[
