@@ -1,0 +1,4 @@
+'Paper.evenAxisInvariant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.derivativeAxisCharacter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.curvaturePairCharacter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.empty_full_reflection_character' depends on axioms: [propext, Classical.choice, Quot.sound]

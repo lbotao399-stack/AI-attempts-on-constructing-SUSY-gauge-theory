@@ -1,7 +1,7 @@
-import LatticeOpen.Massless
+import LatticeOpen.Scalar
 
-/-! Prints the conditions inside the data types of `final_of_open` and `final_of_massless`: every field of a structure below these two statements that is a proposition. They are no hypotheses
-of their own, so `#open_leaves` does not show them. `conditions.txt` lists them with their kind, and `verify.py` compares the two lists.
+/-! Prints the conditions inside the data types of `final_of_open_averaged` and `final_of_massless_averaged`: every field of a structure below these two statements that is a proposition. They are no hypotheses
+of their own, so `#open_leaves` does not show them. The two theorems without `averaged` ask the five clauses of `Renorm` about the scalar instead of `scalar`, `odd`, `mirror`, `centred` of `AveragedRenorm`. `conditions.txt` lists them with their kind, and `verify.py` compares the two lists.
 
 Left out: the open leaves themselves, and what the theorems do not ask for: `Energy.Choice` and `Selection` are given to `rest`, and the limit theories `Programme.limit` (`Mixture`) are free
 data that no hypothesis uses. A field that is itself such a structure is replaced by its fields. The two equations inside `rest` (for `P.tr` and `D.a₀`) are no fields and are not shown. -/
@@ -14,7 +14,7 @@ elab "#conditions" : command => do
   let own (c : Name) : Bool := [`LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT].contains c.getRoot && !skip.contains c
   let mut todo : Array Name := #[]
   let mut names : Array Name := #[]
-  for thm in [``LatticeOpen.final_of_open, ``LatticeOpen.final_of_massless] do
+  for thm in [``LatticeOpen.final_of_open_averaged, ``LatticeOpen.final_of_massless_averaged] do
     let type := (← getConstInfo thm).type
     todo := todo ++ type.getUsedConstants
     -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves

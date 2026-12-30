@@ -1,0 +1,6 @@
+'Step18.Canonical.productSchwartz_seminorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productBound_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.schwartzTensor_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

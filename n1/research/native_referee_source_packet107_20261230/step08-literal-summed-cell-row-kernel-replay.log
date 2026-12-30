@@ -1,0 +1,4 @@
+'LiteralCellGeometry.summedBlockRow_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralCellGeometry.summedCellTransport_owned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralCellGeometry.summedBlockRow_owned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiteralCellGeometry.summedBlockRow_coisometry' depends on axioms: [propext, Classical.choice, Quot.sound]

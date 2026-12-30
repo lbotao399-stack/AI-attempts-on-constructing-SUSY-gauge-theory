@@ -1,0 +1,2 @@
+'XuGap.ActualOwnerAnchorCount851.arbitrarySeedFaceBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerAnchorCount851.actualAnchorOwnedCount' depends on axioms: [propext, Classical.choice, Quot.sound]

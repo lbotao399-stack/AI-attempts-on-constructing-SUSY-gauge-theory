@@ -1,0 +1,2 @@
+'Paper.contraction_site_log_det_from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.contraction_site_log_reference_path' depends on axioms: [propext, Classical.choice, Quot.sound]

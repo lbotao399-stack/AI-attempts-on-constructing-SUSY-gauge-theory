@@ -1,0 +1,4 @@
+'Paper.odd_axis_sum_abs_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.oddGeneralCellSign_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.oddGeneralCellSign_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.odd_general_cell_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

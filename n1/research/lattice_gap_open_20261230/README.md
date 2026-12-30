@@ -48,22 +48,25 @@ With the other leaves the two versions are equivalent (`weak_iff`). A proof may 
 **Positive masses.** `strictFinal_of_massless` (`LatticeOpen/Strict.lean`): the hypotheses of `final_of_massless`, with the same 33 leaves, also give `PositiveMass.StrictFinal`, that is `Final` with bare gluino mass
 `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass; it is not the prescribed mass of #1628.
 
+**The scalar of the notes.** `final_of_massless_averaged` and `final_of_open_averaged` (`LatticeOpen/Scalar.lean`) are the two theorems with `AveragedRenorm` in place of `Renorm`: the scalar `D.z` that the notes subtract is given by
+coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions, 33 and 34.
+
 The number is not a measure of difficulty: the leaves are unequal, and one estimate often settles several of them.
 
 The other hypotheses are no leaves. They fix the data: the lattices, the partition functions on the complex disk and the range of the coupling, and for almost every coupling one programme on a thinned
-sequence, with the conditions `Renorm` and `ListConditions` on its fields and names. Whoever constructs the lattice limit supplies them ([`DATA.md`](../lattice_gap_dag_20261229/DATA.md)). Most of them are free choices, the next section lists those that are not.
+sequence, with the conditions `Renorm` (or `AveragedRenorm`) and `ListConditions` on its fields and names. Whoever constructs the lattice limit supplies them ([`DATA.md`](../lattice_gap_dag_20261229/DATA.md)). Most of them are free choices, the next section lists those that are not.
 
 So this proves no lattice estimate and no existence statement.
 
 ## Conditions inside the data types
 
-The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 71 propositions of this kind: the fields of the structures below the two theorems,
+The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 70 propositions of this kind for the two theorems with the averaged scalar: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares. The kind of each is our judgement:
 
-- `definition` (27): it says what a datum is, or fixes a name or a normalization;
-- `choice` (24): it can always be satisfied;
-- `scalar` (5): the clauses of `Renorm` about the scalar `D.z` that the notes subtract from a field. They can be satisfied, but perhaps not together with the leaves (last row of the table);
-- `prove` (15): **it has to be proved for the data for which the leaves hold.** Most of them are easy to satisfy for some data; the point is that the same data serve for the leaves.
+- `definition` (26): it says what a datum is, or fixes a name or a normalization;
+- `choice` (25): it can always be satisfied. For the two rules `odd` and `mirror` this is not enough, see below;
+- `scalar` (1): `AveragedRenorm.centred`, the scalar `D.z` is near the mean value of the field. It can be satisfied, but it is needed for the scalar for which the leaves hold;
+- `prove` (18): **it has to be proved for the data for which the leaves hold.** Most of them are easy to satisfy for some data; the point is that the same data serve for the leaves.
 
 OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are paper proofs, most of them conditional on the November estimates.
 
@@ -77,14 +80,23 @@ OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are pap
 | `Renormalization.ren_bound` | the coefficients have canonical size up to `a^(-ε)`, uniformly in the period | #1905, from OA Schedule short distance |
 | `Renormalization.ren_dim` | a field contains only polynomials up to its own dimension | #1905 |
 | `Covariant.refl`, `Covariant.par` | the renormalization commutes with the lattice reflections and with parity. It is enough to prove this up to null fields (`exists_covariant`) | #1905, from OA Schedule short distance, proof of Theorem 5, and Schedule reflection §5 |
-| `Renorm.plus` with `Auxiliary.Z_pos` | the field `φ` is the bare bilinear times one positive number, exactly | MG Twisted pair (2) |
+| `AveragedRenorm.plus` with `Auxiliary.Z_pos` | the field `φ` is the bare bilinear times one positive number, exactly | MG Twisted pair (2) |
 | `NameDims.δ` | the supersymmetry variation raises the dimension by at most 1/2 | OA Schedule symmetry, Theorem 1 |
 | `Moves.der_dim` | the derivative of a field is a field of dimension at most one higher | #1905, `Derivatives` |
 | `Moves.rot_dim`, `Moves.rot_poly` | the rotations act on the fields of each dimension by a finite-dimensional algebraic representation | OA Schedule symmetry, Theorem 2 (b) |
-| `Renorm.linear`, `Renorm.scalar`, `ScalarConditions` (kind `scalar`) | the scalar is linear, 0 for odd fields, invariant under translations, compatible with reflections, and near the mean value. There are two ways: take the exact mean value, where the clauses are theorems (`renorm_exact` in `LatticeOpen/Choices.lean`, by the author of that review), and prove the leaves for it; or keep the scalar of the notes and prove the clauses | OA Schedule translations §4 |
+| `MirrorNames.R`, `MirrorNames.Θ` | the fields `R` and `Θ` of the notes are real: the reflection gives the same field with a sign. They have no partner, so this is no definition. Their means over the reflection satisfy it (`listConditions_mirrored`), but then the leaves about `R` and `Θ` are needed for the means | `Θ`: OA Stress generators, Lemma 1 (b). `R`: no sentence in the notes; it follows from OA Supercharge algebra (17) up to null fields (head of `LatticeDag/Split/Charges/List.lean`) |
+| `cond` | almost every coupling satisfies `Q`. Empty for `Q := True`, but then `rest` is needed for every coupling of the interval; a non-trivial `Q` needs a proof that the couplings left out have measure zero | depends on the choice of `Q` |
+| `AveragedRenorm.centred` (kind `scalar`) | the scalar differs from the mean value of the field by a bounded amount | #1913, Lemma 1 |
+| `AveragedRenorm.odd` (kind `choice`) | the coefficients `k` of the scalar are 0 for odd labels | OA Schedule products §4 |
+| `AveragedRenorm.mirror` (kind `choice`) | reflecting the label conjugates the coefficients, with the sign of the derivatives | OA Schedule translations §4, Schedule reflection (13), (14) |
 
-**Open: do the leaves hold with the exact mean value, if they hold with the scalar of the notes?** Only one leaf contains `D.z`: `contactZero` (`Contact` with a small mass). It compares with the ordered fields and their scalar `o.z0`. For a word of one field
-the exact mean value makes the plain side 0, so `o.z0` would have to be the mean value of the ordered field too, up to a term that vanishes with the spacing. Then `filledCells`, `manyFields`, `reflectionPositive` and `massComparison`, which contain `o.z0`, are needed for that scalar. The clause `ScalarConditions.centred` only bounds the difference between the scalar and the mean value, it does not say that it vanishes.
+**The last three rows belong together.** The kind `choice` of `odd` and `mirror` only says that some `k` satisfies them, for example `k = 0`. The leaves (only `contactZero`, or `Contact` with a small mass, contains `D.z`) and `centred` are meant for the SAME `k`: the coefficients of the notes.
+For these the two rules have the paper sources above and no Lean proof. That the scalar of the notes has the form of `AveragedRenorm.scalar` is a reading of OA Schedule translations §2 and Schedule products §4, also on paper only.
+
+**`contactZero` and the averaged scalar.** Its paper proof (#1884) is written with the scalar of Schedule products, before the average. The author of #1884 gave a short argument on #1686 (2026-12-30, paper) that the average keeps it, but with a
+number `r` of derivatives that grows with the number of fields. The leaf `ContactIsLower` asks for one `r` for each set of labels. So for the averaged scalar the present text of this leaf has no paper proof yet; a weaker text is in preparation.
+
+The exact mean value of the field is another scalar with all five clauses of `Renorm` (`renorm_exact` in `LatticeOpen/Choices.lean`, by the author of that review). It shows that `Renorm` can be satisfied. The leaves are not known for it.
 
 Two equations inside the hypothesis `rest` are no fields, so the list and its check do not see them: the trajectory of the programme is the selected one at mass 0 (`massless P.tr = ...`), and the reference spacing is `D.a₀ = 1 / (32 * 3 ^ r)`. Both are choices.
 

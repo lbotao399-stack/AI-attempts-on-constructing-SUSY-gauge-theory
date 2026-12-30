@@ -8,6 +8,7 @@ given. All other modules (LatticeGap, LatticeDag, the packages with the proofs o
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
 At gluino mass 0 the leaves must be the same without `MassComparisonO`, with the clause `zero` of `Contact` in place of `Contact`.
 `Weaker.lean` compares its two theorems with these two when it is compiled: they differ only in `WeakEstimates` in place of `FamilyEstimates`, with the same number of fields.
+`Scalar.lean` does the same for its two theorems: they differ only in `AveragedRenorm` in place of `Renorm`. The conditions are listed for these two.
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile
 from graphlib import TopologicalSorter
@@ -21,7 +22,7 @@ PROOFS = [HERE.parent / f"{x}_20261230" for x in (
     "flux_real_time", "torus_ward_sum", "shell_transfer", "chessboard", "ward_real_time")]
 PHYSICAL = HERE.parent / "mass_gap_u19_physical_sector_20261230"  # upstream's: the weaker forms of three leaves
 ORDERED = HERE.parent / "mass_gap_d01_ordered_mass_comparison_20261230"  # upstream's: strictly positive masses
-THEOREMS = "final_of_open final_of_massless final_of_open_weak final_of_massless_weak weak_iff strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -63,7 +64,7 @@ def main():
     got.ensure((given / "GapOfTheory.olean").exists(), "no GapOfTheory.olean in --objects")
     ours = [".".join(p.relative_to(HERE).with_suffix("").parts) for p in sorted((HERE / "LatticeOpen").rglob("*.lean"))]
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
-    conditions = [x.split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
+    conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
     tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "OrderedMass", "PositiveMass"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
@@ -108,7 +109,7 @@ def main():
                     t.result()
                     print("compiled", tasks[t], flush=True)
                     graph.done(tasks.pop(t))
-        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Conditions\n#open_leaves\n#conditions\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS))
+        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Scalar\nimport LatticeOpen.Conditions\n#open_leaves\n#conditions\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS))
         code, out = got.run([lean, "-j1", "--trust=0", "Check.lean"], stage, env)
         got.ensure(code == 0, out)
         found = [x.split() for x in re.findall(r"\bopen ((?:family|programme) \S+)", out)]
@@ -124,7 +125,7 @@ def main():
         got.ensure(used <= AXIOMS, f"axioms {used - AXIOMS}")
     print(f"PASS {len(deps)} modules compiled, {len(ours)} of them here; LatticeGap.Final follows from {len(leaves)} open leaves "
           f"({sum(x == 'family' for x, _ in leaves)} about the family of couplings, {sum(x == 'programme' for x, _ in leaves)} about one programme); at gluino mass 0 from {sum(x == 'family' for x, _ in leaves) + len(zero)}; "
-          f"{sum(x == 'prove' for x, _ in conditions)} of {len(conditions)} conditions inside the data types have to be proved for the data, {sum(x == 'scalar' for x, _ in conditions)} more depend on the scalar; axioms {', '.join(sorted(used))}.")
+          f"{sum(x == 'prove' for x, _ in conditions)} of {len(conditions)} conditions inside the data types have to be proved for the data, {sum(x == 'scalar' for x, _ in conditions)} more is the bound on the scalar; axioms {', '.join(sorted(used))}.")
 
 
 if __name__ == "__main__":

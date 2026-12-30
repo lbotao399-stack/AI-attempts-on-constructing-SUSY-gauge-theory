@@ -1,0 +1,4 @@
+'Paper.Step13ConjugateFit.conjugate_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ConjugateFit.conjugate_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ConjugateFit.unique_fit_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ConjugateFit.positive_fit_level' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Step18.Canonical.tensor_weighted_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.actualJointTensor' depends on axioms: [propext, Classical.choice, Quot.sound]

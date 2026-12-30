@@ -1,0 +1,112 @@
+'Step18Prep.compactRawGram_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.tendsto_compactRawGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.CompactRPSourceData.positiveCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.CompactRPSourceData.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.CompactRPSourceData.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.empty_translateNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.correctedSourceUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.reconstructOfCompactSourceData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.tendsto_rawHalfGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.actualCanonicalPSD_allPeriods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.actualCanonicalLocalPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.actualCorrectedPlanePSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.vacuum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.inner_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.finite_word_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.null_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.quotient_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Canonical.vacuum_norm_from_target_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+<replay>/ src/IndependentCompactReview/CanonicalWords.lean:96:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<replay>/ src/IndependentCompactReview/CanonicalWords.lean:114:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<replay>/ src/IndependentCompactReview/CanonicalWords.lean:137:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<replay>/ src/IndependentCompactReview/CanonicalWords.lean:168:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<replay>/ src/IndependentCompactReview/CanonicalWords.lean:247:82: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step18.Canonical.compact_positive_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compact_coordinate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.finite_compact_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.finite_compact_eventual_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_support_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.actual_compactGram_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.halfGram_compactCutoff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compact_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactTensor_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactSourceGram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_error_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_error_uniform_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_error_seminorm_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoffDefect_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.fixed_defect_derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_defect_uniform_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+<replay>/ src/IndependentCompactReview/GradedPhases.lean:36:36: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  simp [reversalSign, oddCount, L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵c̵o̵n̵s̵,̵ ̵h, ih, oddCount, Nat.choose_succ_succ, Nat.choose_one_right,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲pow_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step18.Canonical.reversalSign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.source_phase_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.word_source_phase_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.even_removed_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.internal_phase_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.even_reversal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.stems_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.null_iff_pairing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.null_pairing_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.pairing_respects_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.quotientEquivDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.quotientInner_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.quotientEmbedding_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.relation_of_word_pairings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Completion.finite_list_null_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.normalized_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.canonicalEventuallyVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.PSD_of_word_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.canonicalScheduleFixedThenVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.finitePSD_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.finitePSD_of_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.fixedTail_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.growingScaleTail_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.fixedPeriodPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.canonicalFixedThenVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.correction_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.scalarCorrectedKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.allPlanesCorrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz_seminorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productBound_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.schwartzTensor_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.tensor_weighted_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.productSchwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.actualJointTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.comparisonAbsorbVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.halfGram_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectionCoeff_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.gramTest_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.Step16CompactData.rpData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.compactTest_type_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.Step16CompactData.hierarchy_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.Step16CompactData.volume_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.target_expectation_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.target_empty_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.canonical_unit_of_target_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

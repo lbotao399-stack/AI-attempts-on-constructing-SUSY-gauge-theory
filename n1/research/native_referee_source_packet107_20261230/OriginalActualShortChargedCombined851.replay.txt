@@ -1,0 +1,23 @@
+Author toolchain Lean 4.32.0 normal trust, direct stdin -j1, source SHA256 4c46e8596135f0c62ebe4cb4f901fadbe574ead034938c099e65ce0adbaaf45a.
+EXIT 0. stdout:
+
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'XuGap.actualOriginalShortCentralVariance851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalShortWeightedTensorMoments851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalGroundWordHeat851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalFourierMomentIntegral851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOriginalPredeterminedReadoutAE851' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:222:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.actualChargedExchangeMul851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChargedOrderedProduct851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChargedEndpointLogLimit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualChargedFixedPhysicalMatrixLimit851' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Reproduction: set LEAN_PATH to the original exact author project .lake/build/lib/lean plus the pinned Mathlib dependency .lake/build/lib/lean directories; use the author Lean 4.32.0 toolchain executable. Invoke `lean -j1 --stdin < OriginalActualShortChargedCombined851.lean` with normal/default trust. No warningAsError flag was passed. This was a direct stdin check, no on-disk olean claimed. Exact command session 92279 exited 0; raw stdout preserved separately with original warning/hint text, SHA256 c8abab1a51f3201a4cb540cde0a1a2516bcc5b5f2b938f17d34b4e8387eaf15f. Nine standard-axiom reports; independent static peers B1 and U13 ACCEPT scope. No new physical source assumptions proved.

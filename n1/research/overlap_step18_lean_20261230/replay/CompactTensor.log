@@ -1,0 +1,4 @@
+'Step18.Canonical.compact_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactTensor_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactSourceGram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

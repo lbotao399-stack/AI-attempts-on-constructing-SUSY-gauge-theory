@@ -1,0 +1,2 @@
+'Paper.oddGeneralCell_poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.oddGeneralCell_global_poincare' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'XuGap.ActualNativeOwnerSeedCount851.weakFinePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOwnerSeedCount851.strongFinePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOwnerSeedCount851.noiseSeedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOwnerSeedCount851.mediumPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

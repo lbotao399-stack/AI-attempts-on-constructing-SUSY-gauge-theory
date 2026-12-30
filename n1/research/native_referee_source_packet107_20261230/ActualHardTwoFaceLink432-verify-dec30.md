@@ -1,0 +1,7 @@
+ActualHardTwoFaceLink432 SHA eb3b3c3b8bc953e59ee809f441fbada4fe14889cec1d61c34829c2621286a11e,11068B288 lines, Lean4.32.0 pinned compiler8c9756b28d64dab099da31a4c09229a9e6a2ef35 trust0 warningAsError j1 session18472 EXIT0 no diagnostics. Ten printed reports; six duplicate earlier ActualHardTwoFace432 (face_plane, normal_lower_safe, normal_upper_safe, normal_face_swap, tangential_face_swap, actual_face_factor), four NEW:
+'ActualHardTwoPlane432.advance_normal' depends on axioms: [propext, Quot.sound]
+'ActualHardTwoPlane432.normal_tangent_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHardTwoPlane432.normal_tangent_start' depends on axioms: [propext]
+'ActualHardTwoPlane432.actual_face_link_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Literal actual fine torus positive-link roster, coordinate advance and plaquette four positive stored links (inverse in physical product changes orientation, not support). Every read of each plaquette belongs to its own actual slab or shared boundary, no dependence on opposite open half. Includes earlier plane/face definitions same namespace; do not import duplicates or count earlier reports. This proves exact support supplier beyond face product partition, and actual finite Haar factorization follows mathematically from independent product coordinates. No full formal Haar/physical Step18 claim.

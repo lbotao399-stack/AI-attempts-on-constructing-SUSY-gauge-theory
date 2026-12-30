@@ -1,0 +1,3 @@
+'Paper.Step13ScalarAssembly.actual_cauchy_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ScalarAssembly.actual_joint_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ScalarAssembly.actual_consecutive_real_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -3,21 +3,20 @@ prove LatticeDag.Construct.Moves.der_dim
 prove LatticeDag.Construct.Moves.rot_dim
 prove LatticeDag.Construct.Moves.rot_poly
 prove LatticeDag.Energy.Formulas.W_hol
+prove LatticeDag.NameList.MirrorNames.R  # `R` has no partner: the given field is real
+prove LatticeDag.NameList.MirrorNames.Θ  # `Θ` has no partner: the given field is real
 prove LatticeDag.OneMap.Covariant.par
 prove LatticeDag.OneMap.Covariant.refl
-prove LatticeDag.OneMap.Renorm.plus
 prove LatticeGap.CouplingFamily.rate
 prove LatticeGap.Renormalization.ren_bound
 prove LatticeGap.Renormalization.ren_dim
 prove LatticeGap.Trajectory.β_nonneg
 prove LatticeGap.Trajectory.β_run
 prove LatticeGap.Xi.Auxiliary.Z_pos
+prove LatticeOpen.AveragedRenorm.plus
+prove hypothesis.cond  # empty for `Q := True`; a non-trivial `Q` needs measure zero of the couplings left out
 prove hypothesis.hI
-scalar LatticeDag.BoundsSplit.ScalarConditions.centred
-scalar LatticeDag.BoundsSplit.ScalarConditions.reflection
-scalar LatticeDag.BoundsSplit.ScalarConditions.translation
-scalar LatticeDag.OneMap.Renorm.linear
-scalar LatticeDag.OneMap.Renorm.scalar
+scalar LatticeOpen.AveragedRenorm.centred
 definition LatticeDag.Action.NameDims.R
 definition LatticeDag.Action.NameDims.φ
 definition LatticeDag.Action.NameDims.φb
@@ -31,17 +30,16 @@ definition LatticeDag.Energy.Formulas.FP_def
 definition LatticeDag.Energy.Formulas.F_def
 definition LatticeDag.Energy.Formulas.W_eq
 definition LatticeDag.NameList.MirrorNames.J
-definition LatticeDag.NameList.MirrorNames.R
-definition LatticeDag.NameList.MirrorNames.Θ
 definition LatticeDag.NameList.MirrorNames.φ
-definition LatticeDag.OneMap.Renorm.atZero
-definition LatticeDag.OneMap.Renorm.generators
-definition LatticeDag.OneMap.Renorm.reflection
 definition LatticeGap.CouplingFamily.a_common
 definition LatticeGap.CouplingFamily.side_common
 definition LatticeGap.Trajectory.lattice_side
 definition LatticeGap.Xi.Auxiliary.R0_massless
 definition LatticeGap.Xi.Auxiliary.lattice_side
+definition LatticeOpen.AveragedRenorm.atZero
+definition LatticeOpen.AveragedRenorm.generators
+definition LatticeOpen.AveragedRenorm.reflection
+definition LatticeOpen.AveragedRenorm.scalar
 definition LatticeOpen.Massless.ordered
 definition LatticeOpen.Massless.plain
 definition LatticeOpen.Massless.scalar
@@ -63,9 +61,10 @@ choice LatticeGap.Xi.Auxiliary.f_nonneg
 choice LatticeGap.Xi.Auxiliary.g_int
 choice LatticeGap.Xi.Auxiliary.g_nonneg
 choice LatticeGap.Xi.Auxiliary.sep
+choice LatticeOpen.AveragedRenorm.mirror  # the same; paper: OA Schedule translations §4, Schedule reflection (13), (14)
+choice LatticeOpen.AveragedRenorm.odd  # `choice` only means that some `k` has this; the leaves and `centred` need it for the `k` of the notes (paper: OA Schedule products §4)
 choice LatticeOpen.Massless.mass
 choice XuGap.ActualFiniteSU2OverlapU01.Geometry.even
 choice XuGap.ActualFiniteSU2OverlapU01.Geometry.lower
-choice hypothesis.cond
 choice hypothesis.h0
 choice hypothesis.hK

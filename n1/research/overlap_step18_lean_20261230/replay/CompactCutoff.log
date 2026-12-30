@@ -1,0 +1,4 @@
+'Step18.Canonical.compactCutoff_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_support_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_eventually_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
