@@ -649,6 +649,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source60_20261230`](post100_actual_physical_source60_20261230) | 50 | Actual physical sources 60 — physical U1 research |  |
 | [`n1/research/post100_actual_physical_source61_20261230`](post100_actual_physical_source61_20261230) | 29 | Actual physical sources 61 — local thermal mark and algebraic contact/field scope |  |
 | [`n1/research/post100_actual_physical_source62_20261230`](post100_actual_physical_source62_20261230) | 23 | Actual physical sources 62 — native constructor and marked forced-region receivers |  |
+| [`n1/research/post100_actual_physical_source63_20261230`](post100_actual_physical_source63_20261230) | 25 | Actual physical source work after Map 1.40 — packet 63 |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |

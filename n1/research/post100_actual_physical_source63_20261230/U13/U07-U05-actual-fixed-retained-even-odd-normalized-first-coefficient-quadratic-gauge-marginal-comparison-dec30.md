@@ -1,0 +1,31 @@
+# Actual fixed retained parity gauge marginals: normalized odd first coefficient and even quadratic residual to exact massless
+Research contribution (U13). Genuine fixed-level parity extension of EMPTY quadratic Borel5033, original complete retained vector47fa, 2a9c same fixed transfer. Connects the actual massless even undivided ν_I0 and odd first coefficient ω_J0 (93a/9958) to their fixed gauge-only observed marginals, NOT to full microscopic spectral functions or auxiliary-dependent spectral cutoff law.
+
+## 1. Same retained complete reads and parity Taylor coefficients
+Fix physical period d, actual retained complete finite paired row list I at fixed level t, original massless fitted trajectory and same bare/auxiliary history. Use literal undivided original coefficient P_m(I), true ordinary Z(m). Project the actual full retained prebra to the fixed complete coordinate I and any admitted lower fixed gauge/link/tag history A_j, j≤t, AFTER every original row birth/read needed for I. I is genuine original complete slot list, not an extra source added after evaluating a scalar TV; if a given read is not already included in the actual analytic vector, the following requires its own full complete coefficient bound. All later gauge-only contractions, old fixed-slot extraction and fixed marginal are the same bounded linear maps on the original completed output, same reference.
+
+Original actual uniform mass sign law pointwise gives P_{−m}(I)=(−1)^|I| P_m(I) for the complete paired coefficient, by the actual Z4 charge of one pair and even bare normalizer (no arbitrary unpaired Grassmann slot). Actual nonzero old even may saturate bare null p0; odd always zero at m=0. No division by p0. Original same b_N(z) numerical scalar for every fixed complete read, even in uniform mass z, and ordinary Zcomp(z)=e^-b_N(z)Z(a z)/Z0 even. Define actual compensated retained vector measure C_I(z)=exp(−b_N(z)) (A_j)_*[P_{az}(I)dμ/Z0]. It has parity |I| modulo2 and a genuine absolute coefficient norm bound at one fixed polynomial proof radius r=c/β_N by the actual 47fa complete retained source (fixed I,t,j,d, same bounded extraction). Denominator Zcomp≥3/4 there after fixed c choice. 
+
+For even I, nonconstant tail starts degree2. On actual physical z=ρ,
+ ||C_I(ρ)−C_I(0)||TV≤C_I (ρ/r)^2.
+The normalized physical marginal is C_I(ρ)/Zcomp(ρ)=(A_j)_*ν_I(m), with ν_I(m)=P_m(I)dμ/Z(m); exact massless C_I(0)=(A_j)_*ν_I,0, ν_I,0=P0(I)dμ/Z0. As in5033, denominator even and positive norm at zero bounded give
+ ||(A_j)_*ν_I(m)−(A_j)_*ν_I,0||TV ≤C_{I,j,d}(β_Nρ)^2.         (1)
+
+For odd I write C_I(z)=Σ_{k≥0} c_{2k+1}z^{2k+1}; its divided coefficient F_I(z)=C_I(z)/(β_N z) extends evenly to z=0 with F_I(0)=c_1/β_N. Its genuine absolute coefficient bound at r is ≤(β_N r)^-1||C_I||abs,r≤C_{I,j,d}/c; no total odd normalization. Since b_N(0)=0,b_N'(0)=0,
+ F_I(0)=(a_N/β_N)(A_j)_*([m]P_m(I) dμ/Z0)=(A_j)_*ω_I,0,
+the actual undivided odd first-coefficient finite measure of93a. Thus same ratio by even Zcomp and second-order tail gives
+ ||(A_j)_*[ν_I(m)/(β_Nρ)]−(A_j)_*ω_I,0||TV≤C_{I,j,d}(β_Nρ)^2.   (2)
+At no point divide by the integrated small odd coefficient or change the vacuum. Positive real m measures finite by original complete read; analytic complex evaluation used only for true coefficients. Summing any fixed finite roster of paired subsets preserves these estimates, not a growing measured rank.
+
+If one further actual fixed gauge/exterior transfer j→s on both sides has already completed I and uses the same literal bounded conditional kernel (2a9c source), the difference yields fixed-level L∞ density rate O((βρ)^2) by direct L1→L∞ kernel bound. If I extraction at j changes retained degree, its genuine fixed sign/bounded coordinate map is kept before that kernel. This pays simultaneously all fixed admissible lower gauge-only Borel Y in original reference L1 norm, not arbitrary delayed marked words, not microscopic noncommuting spectral masks.
+
+## 2. Exact topology/charge mismatch receiver for retained even and odd phase targets
+For old chiral complete roster I let q_I be its signed pair charge in the exact phase identity (ν/2−q_I compressed charge convention), r_N=ν_native/2−q_I. On even ν_I,0 positive, actual compressed T_I invertible at zero, so r_N=0 by signed zero index of the complement (same pure charge count minus old pairs, exact actual constrained compression). On odd ω_I,0 positive there is exactly one forced zero quaternion line of definite chirality, so r_N=+1 or −1 and r_N²=1 by same actual phase/count identity (93a). These support statements include bare p0-null saturations; no normalized π0 inversion.
+
+If ν_s is true native index of a fixed legitimately observed coarse/repaired gauge field, R_s(λ)=(ν_s/2−q_I)^2 is a fixed bounded gauge-only Borel test. Equations (1),(2) compare its integrals under actual even/normalized odd marginal at m and its own exact massless finite reference with error O((βρ)^2), also compare total mass. Let B={ν_native≠ν_s} be actual mismatch in original full chronology, not a fixed local Borel read. Therefore for even μ_I=ν_I(m) and μ_I,0=ν_I,0, or odd μ_I=ν_I(m)/(βρ) and μ_I,0=ω_I,0, let e_I=0 or1 respectively. By positivity and |r_N²−R_s|≤(r_N²+R_s)1_B pointwise,
+ |∫ r_N² dμ_I−e_I μ_I(total)| ≤ C(βρ)^2
+       + ∫(r_N²+R_s)1_B dμ_I
+       + ∫(r_N²+R_s)1_B dμ_I,0.                             (3)
+The true massless identities r_N²=e_I not assumed for positive m. This is a conditional alternative to common numerical phase scalar cancellation on actual retained measures; all ultraviolet ancestry mismatch weighted costs are still genuine missing, and may be large. Coarse index observation not arbitrary bare topology TV. No claim these mismatch terms are paid.
+
+Equations (1),(2) themselves are fixed observed gauge-map parity comparison stronger than plain positive retained TV O(Pρ), and identify exactly the limiting parity reference measures used in massless far/odd exterior sources. They do NOT transfer those source estimates for microscopic compressed kernels or independently resolved original heights; old I spectral function is not just a fixed observed gauge Borel read. No physical all-rank pressure, U07 absolute residual, topology proof or U1 grade.
