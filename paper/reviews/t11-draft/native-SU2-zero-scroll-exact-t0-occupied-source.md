@@ -1,0 +1,37 @@
+# SU(2) port: actual zero auxiliary scroll and exact occupied initialization at t=0
+
+Continuation of exact constant-pair/logistic-filter theorem SHA363dcad7 (D01/Cold2 independent accepts). Mathematical source simplification for a deliberately chosen EXACT occupied UV input, not an equality to old finite-filter ratioRF at t=0. Eliminates the retained transfer energy scalar when the projected input is chosen without heat time.
+
+## 1. Exact source pins and vanishing scalar donors
+
+In the actual assembled SU(2) upstream:
+- Lattice/Tenant c62e93901cde1d388754c6215e7e81c39f4a2572f1a807a7ebc8ab1b3f44a094: snow N x j = Cfield(x.val.2 j).
+- Lattice/Own ac7c432d0f808014107b3a185825e9c0472217f43ced686be59f24558e055104: pairF j z x=snow, Kmat actual frame H, Pmat projector; weighX=body(P,C) body(P,C)*+(1−P); beamX=relay(P,pairF false,pairF true); tollX=pencil(weighX−1), billX=pencil(beamX−1).
+- Fock/Salary 81fdcd129c572282b1becd0559d02827a9ee7b82c603b9691f6f2c4e10f02244, Fock/Ratio 1e73d48d307852a03fba7321e720311e7f201a397571d653f8bed98839d354e0, Fock/Track a7f6e84b84b2b2165d5008c80f5f16a34898e25fcce39b08fa97c9fa424078cd, Fock/Invoice 7a4abf0c54778854bd39e20a20c506529170e2d668ffcba88171081c49fd72c1, Support/Ln f40957664d8ef19679452b5e7943efa2efd024dee8c313febcf2605e38bca012.
+- Phase/Rays 904c8a20f31f5272f106783faaabd5befe42071680b8875a9b3fc62ee6033659, Bridges b7c67011bd34d1e8fa16da3be30ac7dd9a20d23dbfbc1739be62cb3bd06d9f86, Log e27595435bb6c1d1b68c02e0e75d9cde9f037c369d96d4173466d52aac90f83e, Sound d6086ed3b2593bac06272b08aaf886628fd6ebf75efc2cecb423d91b728f40c2, Law 3244f24e9cdc3eeac030ed9e9c16a0bb85e4d77273fd755d10fcd64a1ece078d.
+- Phase/LocalBills f61d31f2bd517af1529cf1f83cb528771163423a6063e98a8899ad1d4021c41b, Phase/Exact f092002ce1bedd63e92b61fa9f2e980d01f608bb88a7fccb122f6444530674aa, Gloss/Net 4b0902473485c2d1d570bf3f153f9318c18dd07ebc3d1608db20bf2a257eb9a5.
+
+By accepted actual constant pair theorem, every Cfield is C0 and A C0=C0 ccA, P C0=C0 ccP on the admitted Own chart. Therefore pairF false=pairF true=C0, body(P,C0)=P C0, and stage(P,C0)=C0. It follows exactly
+    weighX = P C0 (P C0)* + (1−P) = I,
+    beamX = relay(P,C0,C0) = P C0 C0^-1+(1−P)=I.
+Consequently tollX=billX=pencil(0)=0 on EVERY actual Own input, not only trivial gauge. Support/Ln.pencil is Σ_n bcoef(n) A^(n+1), so at A=0 every term is zero. No derivative of offcap predicates or numerical tail estimate used.
+
+For the physical cue scalar, shrinkV(P,C0)=I gives netsal=invoice(0).re/4=0 (Fock/Invoice.slope 0 identically zero). Since bow(U,s,q)=C0 for every slot q and cue array s, Phase/Rays.rad=spark(P,C0,C0)=0 by existing Fock/Track.spark_equal on admitted P and invertible stage C0. Thus ray=0, amount=0, bill=0. Phase/Log.logs splits on Arch existence: both its bill branch and fallback are exactly zero. Hence lyre and accord vanish identically at fixed admitted U, and Phase/BaseState.fund=netsal+i Im accord=0. This also fixes sound=filled(P,C0), since unscaled multiplies by exp(-accord)=1 and filled norm1.
+
+## 2. Literal zero Scroll and same normalized cue law
+
+Choose Scroll with hull S x=0, phi S x=0, dull S=din S=0 for all labels. This is allowed by actual ScaleK: its h1,h2 trace equalities are zero by Section1, Spends.Element fields (posT,conduct,gauge,continuousE,norms,varies) are trivial on zero, and payline hitE of all-zero prices is zero. For any desired positive budgets a,J it satisfies ScaleK a J. This is an actual admissible witness, not arbitrary reweighting of a previously fixed nonzero scroll. Existing GripK additional conditions, if used in old cant_X, must be checked separately; the new projected scalar input does not require the finite residual proof using GripK.
+
+Phase/LocalBills.Scroll.value uses faresF of hull/phi, hence value=0; Phase/Exact.Scroll.term either value or zero, so term=0 in every branch, leftover=0. Gloss/Net.billP uses actual symmetry average of term and cabinQ sums all, thus cabinQ=0 exactly. The retained cue law is not removed artificially: actual Phase/Law.rain_law states ∫ law m B U z ∂rains m=1. Therefore A(U)=∫law exp(fund−cabinQ)=1 for this chosen zero Scroll and all admitted U. No claim that arbitrary old ScaleK witnesses have cabinQ identically zero; only there exists this canonical zero witness.
+
+## 3. Exact occupied input at t=0 and actual native scalar reference
+
+Define projected ratio as previous accepted source theorem, using exp(t*energ(U)) filled(P,C0) in place of OLD finite quant(grow) pairWave. Choose t=0 here, so no retained heat energy scalar. Original Reflect/Sides.net = law(U,z)*Wilson.bare β U; original TallyR tests Guard U and nonzero net. For every actual exterior test T held at coarse U, the projected conditional cue integral on that support is exactly bare gauge factor × <linearB,acts(T) filled(P,C0)>, because C0/filled independent cue and ∫law=1; law-zero terms remain zero. Original native additional primal cutoff retained (not a claim that it equals an uncut Wilson action absent its own proof).
+
+On native reference-coordinate side, Gully/Fibre.CordQ at t=0 and projected scalar logarithm Y_scalar=0 gives exactly hollow(candle); actual Marsh preserves scalar. Then setD uses tank of exp(hollow candle) and changeM=exp(−candle) chant. The actual opposite scalars cancel identically, and Brace/Quartz.fundus identifies same chant at firstM with relabeled sound=filled(P,C0) (frame_init supplies same projector). This needs no proof that a chosen reference candle itself vanishes. Thus literal setD(W) for this projected initial state equals the actual normalized occupied source with the original gauge/cue law and original cutoff, no extra heat coupling or UV non-scalar correction. Actual physical Z4 rank source then applies exactly.
+
+## 4. Native initialization changes and remaining proof branches
+
+Old Gully/Cove.cant_X produces Fire_ins for the OLD filtered ratioRF by invoking harvest_F, nozz, wax_m and coin_s; Chaff/Advent.coat_H uses radiusB x as finite transfer parameter for that theorem. One may NOT apply old cant_X to t=0 finite ratioRF and pretend it is occupied; pairWave remains all even occupations. For the NEW projected Fire_ins variant at t=0, scalar UV input is the exact zero projected log above. The genuine local candle budget wax_m and same Gauge Budget/Room/cap geometry remain; coefficient proof can choose zero scalar array plus actual candle array (k*energ term exactly zero). Actual scale/fit and later Lives_B must use new ratioOccupiedRF, not old finite integral. Existing scalarized author Chalk.calm and later neutrality compatible with this initialization, but native coat_H, prepared history existence and every dependent physical-source theorem need to be retyped accordingly. We do not assert arbitrary old GripK or old finite-filter branches have already been ported.
+
+Most importantly original finite heat reflection positivity greenRF/displacementF is NOT automatically valid for the exact projected state: those use heat propagation. At fixed finite lattice, projected massless occupied ket is limit of exp(−T energ(U)) times finite filtered ket, where field-dependent multiplier need not preserve reflection positivity; cannot absorb it into the now fixed actual zero toll/bill Scroll and cite old proof. A separate physical projected RP theorem or suitable rigorously reflection-positive regulator limit is still required. This note pays exact physical input scalar/source/neutrality for the chosen projected model, not all subsequent native/continuum gates or any score.
