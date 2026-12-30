@@ -4,7 +4,7 @@
   "answer": "SU(2); one Majorana (gluino) field in the adjoint"
  },
  {
-  "question": "What is proved about the uniqueness of the continuum limit and about a mass gap?",
+  "question": "What is claimed about the uniqueness of the continuum limit and about a mass gap?",
   "answer": "neither is claimed"
  },
  {
@@ -12,7 +12,7 @@
   "answer": "sequences/subsequences with a_n->0, L_n->infinity, g_n->0"
  },
  {
-  "question": "The limit correlations are not claimed to belong to one theory. What are they, and what holds sector by sector?",
+  "question": "How are the limit correlations represented, and what holds sector by sector?",
   "answer": "an average over vacuum sectors; almost every sector is a Wightman theory with (a)-(e)"
  },
  {
@@ -49,15 +49,15 @@
  },
  {
   "question": "By how much does 1/g^2 change per block step of ratio b, and how do gauge field and gluino contribute?",
-  "answer": "decreases by 6/(8 pi^2) log b (plus order g^2 and a summable error); 22/3 and -4/3"
+  "answer": "decreases by 6/(8 pi^2) log b per step on average, up to errors that grow more slowly than the number of steps; 22/3 and -4/3"
  },
  {
   "question": "What happens to the interaction norm in the small field step, and why?",
-  "answer": "contracts by a fixed factor after removing terms of dimension <=4; the others lose a power of the block ratio b"
+  "answer": "the contribution of the old interaction contracts by a fixed factor after removing terms of dimension <=4; higher terms lose a power of the block ratio b"
  },
  {
   "question": "Is the lattice functional exactly reflection positive?",
-  "answer": "no; up to an error epsilon(a) that tends to 0, because the overlap operator is not strictly local"
+  "answer": "exact positivity is not known, because the overlap operator couples all times; it holds up to an error epsilon(a) that tends to 0"
  },
  {
   "question": "Does the lattice regulator preserve supersymmetry? How does supersymmetry return?",
@@ -65,11 +65,11 @@
  },
  {
   "question": "In which sense do the integrated currents converge to the supercharges, and why not in a stronger sense?",
-  "answer": "matrix elements on the domain; strong convergence fails since the surface contributes a growing norm"
+  "answer": "matrix elements on the domain; the fixed-time surface bound allows growing vacuum norm and does not prove strong convergence"
  },
  {
   "question": "What normalizes the supercurrent?",
-  "answer": "the stress tensor (its flux translates the fields with coefficient one)"
+  "answer": "the stress tensor (its flux translates the fields with a fixed coefficient)"
  },
  {
   "question": "Which steps have a Lean proof at present?",
@@ -77,6 +77,6 @@
  },
  {
   "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
-  "answer": "a proof in the project's notes written and reviewed by AI systems; no human expert"
+  "answer": "yes means written proof; candidate means an independently AI-reviewed written direct-regulator argument; not yet human-reviewed; the Lean column is separate"
  }
 ]

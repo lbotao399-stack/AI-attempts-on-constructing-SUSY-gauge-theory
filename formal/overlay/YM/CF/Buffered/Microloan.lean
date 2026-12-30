@@ -62,9 +62,12 @@ lemma authorize (a c l:ℝ){b:ℝ}(hb:0<b)(hc:0≤c): ∀ᶠ w:Side in atTop, (3
    exact k2.trans (pow_le_pow_right₀ (by norm_num) (Nat.le_self_pow (by norm_num) _))
 variable {K:Calibration}{P:SpanCal K}{e:ℝ}
 lemma marks (J:Tiling K): K.c K.q=Vale.cell J.d' K.B K.B 0*J.qcount K.q ∧ K.c (K.q*(3:Side))=Vale.cell J.d' K.B K.B 0*J.qcount K.q*3:=by
- have h:(K.c K.q)=(Vale.cell J.d' K.B K.B 0)*(J.qcount K.q):=by
-  apply Subtype.ext; unfold Calibration.c Vale.cell Cube.CSide Vale.mesh; simp [Cube.More]; nth_rw 1 [J.ruler K.q (big_one K)]; simp; ring
- refine ⟨h,?_⟩; rw [← h]; apply Subtype.ext; unfold Calibration.c Vale.cell Cube.CSide Vale.mesh; simp [Cube.More]; ring
+ have hp:(K.c K.q).val=(Vale.cell J.d' K.B K.B 0).val*(J.qcount K.q).val:=by
+  unfold Calibration.c Vale.cell Cube.CSide Vale.mesh; simp [Cube.More]; nth_rw 1 [J.ruler K.q (big_one K)]; simp; ring
+ have h:(K.c K.q)=(Vale.cell J.d' K.B K.B 0)*(J.qcount K.q):=PNat.eq (hp.trans (PNat.mul_coe _ _).symm)
+ refine ⟨h,?_⟩; rw [← h]
+ have h3:(K.c (K.q*(3:Side))).val=(K.c K.q).val*3:=by unfold Calibration.c Vale.cell Cube.CSide Vale.mesh; simp [Cube.More]; ring
+ exact PNat.eq h3
 lemma authorization (p: Venue P e)(J:Tiling K)(t:p.θ=priceθ K.B J.d')(x: ((Filter.eventually_atTop.mp (authorize K.B J.d' (Real.log (2*hiDr P)+2) (hmark p) P.l' P.spanX.pos (hmark_p p))).choose≤ J.qcount K.q)) : (3/2:ℝ)^4 * season p J ≤ Real.log 2*(clicks J K.q) ∧ creditA p K.q+1 ≤ (2:ℝ)^(clicks J K.q) := by
  obtain ⟨s,v⟩:= (Filter.eventually_atTop.mp (authorize K.B J.d' (Real.log (2*hiDr P)+2) (hmark p) P.l' P.spanX.pos (hmark_p p))).choose_spec (J.qcount K.q) x
  obtain ⟨e1,e2⟩:=marks (K:=K) J

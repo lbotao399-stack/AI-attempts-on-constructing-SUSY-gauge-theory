@@ -36,6 +36,7 @@ uses only Mathlib and the 60 definitions listed in the
 | `Statement.lean` | lists every definition that the target theorem uses |
 | `receipt.py` | compiles the finished steps and the target, and records the result |
 | `check.sh` | compiles chosen modules of that project and prints the errors |
+| `tools/` | a plugin that compiles the ported files about ten times faster |
 
 The upstream repository has no licence, so its text is not copied here. To read
 the changes, assemble the project and compare:
@@ -44,6 +45,20 @@ the changes, assemble the project and compare:
 sh formal/setup.sh /tmp/work
 diff -r /tmp/work/upstream /tmp/work/project
 sh formal/check.sh /tmp/work YM.CF.Index.Mod4
+```
+
+The ported files declare long lists of variables and many local notations. Lean
+elaborates the whole list again for each of them, which takes most of the time.
+`tools/FastVar.lean` is a compiler plugin that checks the list once before each
+declaration. The kernel checks the same theorems: for `YM.CF.Coal.Jet` all
+types and proofs agree with those of the plain compiler (33 seconds instead of
+310). It serves development only. The receipt uses the plain compiler.
+
+```sh
+cd formal/tools
+lean -c FastVar.c -o FastVar.olean FastVar.lean
+leanc -shared -fPIC -DLEAN_EXPORTING -O2 -o FastVar.so FastVar.c
+lean --plugin=./FastVar.so FILE.lean
 ```
 
 ## What changes
@@ -102,6 +117,12 @@ the center and need a new proof here:
    - the bare value of `v` is chosen by the intermediate value theorem so that the mass
      vanishes at the end. The two theories then differ by a power of the running coupling.
 
+   **Placeholder.** Until this second theory exists, the ported modules that need exact
+   positivity assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has
+   no instance, and it is false for the physical theory. So a theorem with `[ExactTop]`
+   proves nothing yet, and none is counted. The assumption lets the later modules compile
+   and shows exactly where positivity enters.
+
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
 the center of SU(5) suppresses walls between vacua. That statement is false for the
@@ -110,6 +131,10 @@ adjoint, but the final theorem does not use it: the bound it needs comes from
 
 The target needs less than upstream proves. `unused.txt` lists modules that it does not
 use; only their import lines are kept.
+
+`YM/SU5/Relativistic` uses gauge-invariant products of five fermions, one for each color
+of the 5̄. Here they are products of the three colors of the adjoint. These are also
+invariant, since the adjoint has determinant one, and also odd.
 
 Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
 and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.

@@ -1,0 +1,8 @@
+{"upstream": "78a37c3982ae3e89705eedf05379e40f9474cd212bac30feb751106960333cbd", "result": "b4159706b60484a635802eb226a1d856a62318c6527224d339e33391349f7266", "edits": [[75, 0, 0, "  /-- The density at the top is the exact one of a lattice theory with finite fifth dimension. -/\n  exact_top : IsExact (e:=d) (F0 (mesh m R.L (trunkY n b))) K.top.clip (T.a (trunkY n b)).threshold (radiusB (hat R.L x (trunkY n b))) (gram (trunkY n b)).beta (denZ (gram (trunkY n b)) U (S (trunkY n b)))\n"],
+ [86, 0, 0, "    (Ex:∀ β:ℝ, IsExact (e:=d) (F0 (mesh m R.L (trunkY n b))) K.top.clip (T.a (trunkY n b)).threshold (radiusB (hat R.L x (trunkY n b))) β (denZ (fulvia Ue sE (Vale.launch V.L β (T.a (trunkY n b)) (cell m B R.L (trunkY n b)))) U (W0 (trunkY n b))))\n"],
+ [99, 17, 17, " Ex"],
+ [105, 2, 2, "have hx:= Ex (G kT).beta; rw [←(p.boot.trans (by rw [hue_top]; rfl) : G kT=fulvia Ue sE (Vale.launch V.L (G kT).beta (T.a kT) (Ω kT)))] at hx\n  "],
+ [105, 69, 69, "hx,"],
+ [107, 15, 15, " Ex"],
+ [122, 15, 15, ",ex"],
+ [123, 43, 43, " ex"]]}
