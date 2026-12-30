@@ -76,7 +76,6 @@ GaugeFieldConstruction.PaymentFurNX
 GaugeFieldConstruction.PollitheaNX
 GaugeFieldConstruction.PonyFeeNX
 GaugeFieldConstruction.PortLandNX
-GaugeFieldConstruction.PressureB
 GaugeFieldConstruction.PrismaticRouteNX
 GaugeFieldConstruction.ProtestMosaicNX
 GaugeFieldConstruction.QuangoMoveNX
@@ -234,7 +233,6 @@ YM.SU5.Assay.FirstGuarantee
 YM.SU5.Assay.FirstSkies
 YM.SU5.Assay.Gold
 YM.SU5.Assay.Habit
-YM.SU5.Assay.LeftYarn
 YM.SU5.Assay.Movements
 YM.SU5.Assay.NoShortcut
 YM.SU5.Assay.Protect
