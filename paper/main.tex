@@ -27,7 +27,7 @@ The goal is to prove that its continuum limit is a theory on Minkowski space wit
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
 The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
 The proof is not complete. Step~22, the interaction property (c), is open. For the other steps there are written arguments, which only AI systems have reviewed; Steps 28 and~30 have known gaps.
-The arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. A formal proof in Lean, which treats the theory of this article directly, is in progress. Table~\ref{tab:status} lists for each step what exists.
+The written arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. A formal proof in Lean is in progress. It has reached the control of the coupling at all scales (Step~13), for a slightly different gauge weight. Table~\ref{tab:status} lists for each step what exists.
 \end{abstract}
 
 \section{The result}
@@ -41,7 +41,7 @@ Section~\ref{sec:lattice} gives their lattice versions.
 Here $\lambda$ has four components, and $\lambda_L=\frac12(1+\gamma_5)\lambda$, $\lambda_R=\frac12(1-\gamma_5)\lambda$ are called its left- and right-handed parts. The metric is $(+,-,-,-)$, and
 $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$. The Dirac index $\alpha$ runs over four values, and its first two are the left-handed ones.
 
-The following statement is the goal of the project. At present only Steps 01 to~04, 06, 07, 11 and~24 of its proof are established for the lattice theory of Section~\ref{sec:lattice}.
+The following statement is the goal of the project. At present Steps 01 to~04, 06 to~13 and~24 of its proof are proved in Lean, of which Steps 08, 09, 10, 12 and~13 concern a lattice theory that differs from that of Section~\ref{sec:lattice} as said in Section~\ref{sec:flow}.
 
 \begin{theorem}\label{thm:main}
 There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$, which mix the two bilinears with each other
@@ -184,6 +184,19 @@ One step replaces the weight at spacing $a$ by the weight at spacing $ba$. Where
 times $\exp(\text{interaction})$. Step~09 treats the other gauge fields. The interaction is measured by a norm that penalizes size, distance and number of fields. Every step leads to longer distances. The coupling is smallest at
 the lattice spacing $a$ and largest at the length $\ell$ where the flow stops. The estimate in Step~05 uses this section and the choice of a subsequence in Step~14; nothing here uses Step~05.
 
+\paragraph{The theory of the Lean proof.}
+The Lean theorems of Steps 08, 09, 10, 12 and~13 follow \cite{chiral}. They start from a lattice theory that differs from Section~\ref{sec:lattice} in two points.
+\begin{itemize}
+\item The weight of a plaquette is $e^{-\beta f(U_p)}$ if $\|1-U_p\|\le t$, and zero otherwise. The class function $f$ agrees with $1-\frac12\Tr U$ up to terms of sixth order in $U-1$, and $t$ is of the order $g\,s(g)$, with $s(g)=e^{(\log\log g^{-2})^2}$ and the bare coupling $g$. So the cutoff becomes narrower as $a\to0$.
+\item The gluino integral is written as the scalar product of a fixed vector of the exterior algebra with a unit vector $\Psi_U$, in which the eigenvectors of $H$ with negative eigenvalue are filled. Lean does not yet contain the theorem that this is $\Pf(CD)$ up to a constant.
+\end{itemize}
+The comparison with Section~\ref{sec:lattice} belongs to Step~14.
+Let the scale $j$ be the one with spacing $b^{-j}\ell$, so that $j=k$ is the finest and $j=0$ the last. Let $x_j$ be the inverse coupling $4/g^2$ expected at the scale $j$ from the gauge field alone, a linear function of $j$, and let
+\[
+t_j=x_j^{-1/2}e^{(\log\log x_j)^2},\qquad \delta_j=x_{j+1}^{-1/2}\,t_j .
+\]
+At the scale $j$ a plaquette is \emph{small} if $\|1-U_p\|<t_j$. Both $t_j$ and $\delta_j$ tend to zero as $j\to\infty$, uniformly in $k$. Steps 08 and~09 describe the density after a block step to the scale $j$, under the hypotheses of Step~10 on the density before it.
+
 \step{07} \emph{Quadratic fluctuations.} To leading order, the fine fields with a given coarse field form a Gaussian integral. There is one quadratic form for the gauge field and one for the gluino. Each contains
 the square of the change of the averages over the cells of side~$b$. The one for the gauge field also contains a gauge-fixing term: the square of its values on a tree in each cell. Where all plaquettes are close to~$1$, both forms have a gap that does
 not depend on the volume or on the gauge field. The matrices and their inverses, the propagators, decay exponentially. The determinants are exponentials of sums over sites. Each term is bounded, and it depends on distant links only
@@ -192,15 +205,17 @@ In the Lean proof the fields are transported to a corner of the cell before they
 The comparison with the block averages of Step~06 and the terms beyond the Gaussian integral belong to Step~08.
 \emph{Idea:} the averages and the gauge fixing remove the low momenta.
 
-\step{08} \emph{Small fields.} Suppose that all plaquettes are within $g\,s(g)$ of $1$, where $s(g)=e^{(\log\log g^{-2})^2}$ grows more slowly than every power of $1/g$. Then the new interaction is a sum of terms that decay exponentially with their size. After the terms of dimension at most four are removed, the contribution of the old interaction to the new one is smaller by a fixed factor in the norm, and the terms generated in the step are bounded.
-By symmetry the terms of dimension at most four are a constant, which is divided out; the gauge action, which changes the coupling; the kinetic term of the gluino, which changes the normalization
-of $\lambda$; and the gluino mass, of dimension three, which Step~11 excludes.
+\step{08} \emph{Small fields.} Suppose that all plaquettes are small. The density is then the exponential of a gauge action with the new coupling, of a local part of the gluino determinant that does not change the coupling, and of an interaction, which acts on the state of a quadratic gluino action.
+The interaction is a sum of terms, one for each region with a marked site. A term depends only on the links in its region. Its norm decays exponentially with the number of cubes of side $\lceil(\log x_j)^2\rceil$ needed to cover the region, and the sum over the regions at a site is at most $\delta_j/1000$.
+Take two densities at the scale $j+1$ with the same coupling, whose interactions and large fields are at most $\delta_{j+1}/1000$ in norm and differ by $\delta_{j+1}\,r$. The new interactions differ by at most $\delta_j\,r/4$.
+The terms of dimension at most four have been removed. By symmetry they are a constant, which is divided out; the gauge action, which changes the coupling; the kinetic term of the gluino, which changes the normalization
+of $\lambda$; and the gluino mass, of dimension three, which the symmetry of Step~11 excludes.
 A reflection changes the sign of $\Tr F\tilde F$, so this term does not appear. \emph{Idea:} a convergent cluster expansion; terms of dimension above four are multiplied by a constant times $b^{-1/2}$, or a smaller factor, in each step. This is why $b$ is large.
 
-\step{09} \emph{Large fields.} The regions with other gauge fields are expanded separately. The sum of their contributions, with sources, is smaller than every power of $g$ in a norm that penalizes the size of the region.
-\emph{Idea:} each large plaquette costs a factor $e^{-c\,s(g)^2}$ of the Wilson weight. This is smaller than every power of $g$ and pays for the possible growth of the gluino integral, for the enlargement of the regions in the expansion, and for the sum over regions.
+\step{09} \emph{Large fields.} For every gauge field the density has the form of Step~08, with the interaction restricted to the regions where all plaquettes are small and with one more factor. This factor is a sum over families of disjoint regions that contain all other plaquettes. The contribution of a region decays exponentially with its size, and the sum over the regions at a site is at most $\delta_j/1000$, as for the interaction.
+\emph{Idea:} each large plaquette costs a factor $e^{-c\,s(g)^2}$ of the gauge weight. This is smaller than every power of $g$ and pays for the possible growth of the gluino integral, for the enlargement of the regions in the expansion, and for the sum over regions.
 
-\step{10} \emph{One complete step.} Steps 07 to 09 combine to a map that takes a prescribed set of couplings, interactions and large-field terms at one scale into the corresponding set at the next.
+\step{10} \emph{One complete step.} Suppose that at the scale $j+1$ the inverse coupling $4/g^2$ lies between $0.53\,x_{j+1}$ and $1.75\,x_{j+1}$ and that the interaction and the large fields are at most $3\delta_j$ in norm. Then for almost every gauge field the block step gives exactly a density of the form of Step~09 at the scale $j$, up to the normalization of $\lambda$. The new interaction and large fields are at most $\delta_j/1000$. The coupling changes by the contribution of the quadratic fluctuations of Step~07, up to an error that tends to zero as $j\to\infty$. The new parameters depend on the old ones by a Lipschitz map, which contracts the interaction and the large fields by the factor of Step~08.
 
 \step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it.
 The substitution of Step~04 is anomalous, but the anomaly enters only through $e^{-i\alpha\nu}$. Since $\nu\in4\mathbb Z$, the substitution with $\alpha=\pi/2$ is a symmetry at every
@@ -223,7 +238,8 @@ The bilinear $\chi^{T}CP_\pm\chi$ changes sign under the simple substitution. It
 \step{12} \emph{Coupling flow.} Over $n$ block steps of ratio $b$ the inverse coupling $1/g^2$ decreases by $\frac{6}{8\pi^2}\,n\log b$, up to a bounded term and a sum of one-step errors that grows more slowly than $n$. The gauge field contributes
 $\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.
 
-\step{13} \emph{All scales.} For every sufficiently small coupling prescribed at the length $\ell$, every admissible period and every $k$ there is a bare coupling from which the $k$ steps lead to it, with bounds independent of $k$ and of the period.
+\step{13} \emph{All scales.} Prescribe a coupling at the length $\ell$. If it is small enough and does not belong to a certain countable set, then for every admissible period and every $k$ there is a bare coupling from which the $k$ steps lead to it. The bounds of Steps 08 to~10 hold at all scales, and $1/g^2$ at the scale $j$ lies between $x_j/8$ and $x_j/2$. The partition function is the same at all scales.
+The countable set contains the couplings for which a plaquette has $\|1-U_p\|=t_j$ with positive probability at some scale.
 \emph{Idea:} by Step~12, $1/g^2$ at the length $b^{-j}\ell$ grows in proportion to $j$. This motivates the construction. The parameters at all scales are found together, by a contraction argument with the coupling prescribed at the last scale.
 
 \section{The continuum theory}\label{sec:continuum}
@@ -239,7 +255,7 @@ The \emph{flux} of a current around some fields is the integral of its normal co
 Below we also need the \emph{current multiplet}. It consists of the two bilinears, the axial current $R_\mu$, the supercurrents $S^\mu$ and $S^{\mu*}$, the stress tensor, the other fields that supersymmetry makes from them, and derivatives. It does not contain all components of $\Tr F_{\rho\sigma}\lambda_\alpha$.
 The first arguments on the spectrum and on rotations concern this multiplet. A theorem on short-distance expansions then shows that its products generate the remaining fields, and extends the results to them.
 
-\step{14} \emph{Cutoff limit.} At fixed period, a subsequence of cutoffs gives convergent correlations of the renormalized local fields.
+\step{14} \emph{Cutoff limit.} At fixed period, a subsequence of cutoffs gives convergent correlations of the renormalized local fields. For the Lean proof this step includes the comparison of the lattice theory of Section~\ref{sec:flow} with that of Section~\ref{sec:lattice}, which has not been written.
 \emph{Idea:} the bounds of Step~13, extended to integrals with sources, are uniform, so a diagonal sequence converges. For fields of high dimension the notes use a second flow, in which $b$ grows slowly with the scale, and identify the fields of lower dimension in the two flows by linear maps that preserve the correlations at separated points. The gluino mass is zero from the outset, also at finite cutoff.
 Divide the partition function by the factor that each block step extracts for every block. The result is the \emph{normalized partition function}. Along a common subsequence of cutoffs it converges, for every period, to a limit $\Delta$, locally uniformly in the prescribed coupling.
 
@@ -341,7 +357,7 @@ The number $e$ belongs to the average over the sectors; Step~21b passes the resu
 There are two kinds of support, and they should not be confused.
 
 \emph{Proved in Lean.} The step is a theorem in Lean~4 without \texttt{sorry}, with the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
-only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06, 07, 11 and~24.
+only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06 to~13 and~24. Steps 08, 09, 10, 12 and~13 are proved for the lattice theory described in Section~\ref{sec:flow}, not yet for that of Section~\ref{sec:lattice}.
 
 \emph{Written proof.} In Table~\ref{tab:status}, \emph{yes} means a written proof for the theory of this article, and \emph{notes} a written proof in the project's notes for their lattice theory (Section~\ref{sec:lattice}), under the hypotheses stated there. The latter is not yet a proof for the theory of this article.
 The word \emph{gaps} means that a part is not written, as said in the step. AI systems wrote and reviewed all of this. No human expert has checked it. The last column of

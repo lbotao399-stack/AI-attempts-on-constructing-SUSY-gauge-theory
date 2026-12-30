@@ -1,5 +1,7 @@
-{"upstream": "2d0f5096c9b10e2346aa5acf934805b0b1da5c47e9e4eaddaf7d6eb275bda7b1", "result": "fd378bf854c324a2c5876163c299984f0a95c2a661b5cdb5dea17f95376f0aca", "edits": [[53, 4, 10, "exact"],
+{"upstream": "2d0f5096c9b10e2346aa5acf934805b0b1da5c47e9e4eaddaf7d6eb275bda7b1", "result": "fce8d32b7981e13d756c488fff325c1bdfe3ef480f788e5503eb7619d6f0b93b", "edits": [[44, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
+ [53, 4, 10, "exact"],
  [53, 11, 49, ""],
  [53, 53, 63, "exact_top"],
  [53, 64, 65, "inferInstance"],
- [53, 71, 191, ""]]}
+ [53, 71, 191, ""],
+ [75, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"]]}

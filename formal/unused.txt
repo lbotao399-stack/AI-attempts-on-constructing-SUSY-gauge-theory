@@ -298,7 +298,6 @@ YM.SU5.Relativistic.Rates
 YM.SU5.Relativistic.RawEase
 YM.SU5.Relativistic.RopeCost
 YM.SU5.Relativistic.Royard
-YM.SU5.Relativistic.Shores
 YM.SU5.Relativistic.Straw
 YM.SU5.Relativistic.StringSignal
 YM.SU5.Relativistic.StringWeights

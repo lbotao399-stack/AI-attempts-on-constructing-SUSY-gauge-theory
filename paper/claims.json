@@ -269,7 +269,14 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "27e9295f6",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8226380994"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "6bd1efd2c",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8226380994"
     }
    ],
    "written": "notes"
@@ -278,7 +285,7 @@
    "id": "08",
    "part": "Flow",
    "title": "Small fields",
-   "statement": "On small gauge fields the interaction after one step is a sum of exponentially decaying local terms. The contribution of the old interaction contracts in the norm once the marginal and relevant terms are removed, and the new terms are bounded.",
+   "statement": "Where all plaquettes are small, the density after a block step is the exponential of a gauge action with the new coupling, a local part of the gluino determinant, a constant and an interaction, which acts on the state of a quadratic gluino action. The interaction is a sum of gauge covariant local terms that decay exponentially with the size of their regions, with a small bound. It has no part that changes the coupling or the gluino normalization, and its terms change the number of occupied gluino modes by multiples of four. In natural units the distance of two interactions shrinks by a factor 4 in each step.",
    "gates": [
     "C04",
     "C07",
@@ -286,7 +293,12 @@
     "C11",
     "C13"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step08",
+    "theorems": [
+     "Paper.step08"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",
@@ -301,11 +313,16 @@
    "id": "09",
    "part": "Flow",
    "title": "Large fields",
-   "statement": "The contributions of the regions of large gauge fields, summed with their sources in a norm that penalizes size, are smaller than every power of the coupling.",
+   "statement": "For every gauge field the density after a block step has the form of Step 08 with one more factor, a sum over families of disjoint regions that contain all large plaquettes. The contribution of a region decays exponentially with its size, and the sum over the regions at a site has the same small bound as the interaction.",
    "gates": [
     "C12"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step09",
+    "theorems": [
+     "Paper.step09"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",
@@ -327,12 +344,17 @@
    "id": "10",
    "part": "Flow",
    "title": "One complete step",
-   "statement": "One blocking step maps the admissible couplings, interactions and large-field terms of one scale into those of the next.",
+   "statement": "Take a coupling near the expected one, a small interaction and small large-field terms at one scale. The block step gives, exactly for almost every gauge field, a density of the same form at the next scale. The new interaction and large-field terms are smaller, the coupling changes by the quadratic fluctuations up to a small error, and the new parameters are a Lipschitz function of the old ones that contracts the interaction.",
    "gates": [
     "C14",
     "C15"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step10",
+    "theorems": [
+     "Paper.step10"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",
@@ -391,7 +413,12 @@
     "C09",
     "C16"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step12",
+    "theorems": [
+     "Paper.step12"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",
@@ -413,12 +440,17 @@
    "id": "13",
    "part": "Flow",
    "title": "All scales",
-   "statement": "For every small coupling prescribed at a fixed length, the step can be iterated from any cutoff down to that length with bounds that do not depend on the cutoff.",
+   "statement": "For every small coupling prescribed at a fixed length outside a countable set, every admissible period and every number of block steps there is a bare coupling from which the steps lead to it. The bounds do not depend on the period or on the number of steps, and the partition function is the same at all scales.",
    "gates": [
     "C17",
     "C18"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step13",
+    "theorems": [
+     "Paper.step13"
+    ]
+   },
    "reviews": [
     {
      "family": "GPT",

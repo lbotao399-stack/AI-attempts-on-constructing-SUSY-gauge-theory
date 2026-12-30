@@ -1,4 +1,8 @@
-{"upstream": "1c54ffd61908cb4c5094f78b418eb060291b6aa8156d8bd80a589b19aca11118", "result": "cf70e4ab5ece533c7d14037f6ee103e76ba85e384f3bb7205fa181b46fb31fd5", "edits": [[59, 0, 0, "variable [YM.CF.Py.Rate.ExactTop]\n"],
+{"upstream": "1c54ffd61908cb4c5094f78b418eb060291b6aa8156d8bd80a589b19aca11118", "result": "780b7ddd2eff87acbdba93e661094ac220e389617094fdd8cadf1d637788a30e", "edits": [[81, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
  [83, 1, 157, ""],
  [85, 23, 27, "("],
- [85, 29, 34, "exact_top inferInstance)"]]}
+ [85, 29, 34, "exact_top inferInstance)"],
+ [86, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
+ [90, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
+ [100, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
+ [112, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"]]}
