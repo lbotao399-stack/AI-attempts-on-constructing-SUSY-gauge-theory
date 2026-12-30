@@ -66,6 +66,8 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | The same count for `SO(2n+1)`, `Sp(2n)`, and the reflection-even words of `SO(2n)` | written proof, Theorem L in [classical.md](classical.md). For the Pfaffian words of `SO(2n)` a lower bound, with equality for `k ≤ 2` and `k = n-1` |
 | For `SO(2n+1)` and `Sp(2n)` some closed words are not products of bilinears. The bilinears and their products survive in full colour | written proofs, Propositions M and N in [classical.md](classical.md) |
 | `Sp(4)` at `p⁵q⁵`: one protected rotation-scalar class with six gauginos and one field strength, not a polynomial in stable single-trace classes | Proposition O in [classical.md](classical.md), [independent rank audit](PR1914_SP_INDEPENDENT_REVIEW.md): exact Euler/odd lower bounds and modular tree-rank upper bounds; formal perturbative survival, full characteristic-zero one-loop page upper not inferred |
+| Every `Sp(2n)`, `n ≥ 2`, at `p^{n+3}q^{n+3}`: a tree class with one field strength and an even number of gauginos, not a polynomial in stable single-trace classes, zero on the Cartan subalgebra | written proof, Proposition O (a) in [classical.md](classical.md), with one small matrix rank by machine. Proposition P gives such a class with `2n+2` gauginos explicitly, from `S^{n+1} = dX`; its proof uses ranks modulo a prime for `Sp(4)`. Tree level only for `n ≥ 3` |
+| `Sp(4)` at `p⁶q⁶`: a class with seven gauginos and one field strength survives at every loop order. The one-loop page has it, one class with five gauginos and two field strengths, and the two closed words | [classical.md](classical.md) §5, full-colour ranks modulo a prime; the first statement is exact |
 | SU(N) at `p^{N+2}q^{N+2}` for every `N ≥ 3`: a tree class that is not a polynomial in single traces | written proof in [su3.md](su3.md) §2, with one exact minor computed by machine |
 | SU(3): the tree cohomology is given by the SU(2) one at the walls, for all but finitely many `b` at each place | written proof in [su3.md](su3.md), **conditional** on injectivity of `ρ` and generation by lists for SU(2), which are checked for `w_1+w_2 ≤ 16` |
 | SU(3): one-loop classes | in full colour for `w ≤ 6`: ranks modulo a prime, which hold over the rational numbers by the lemma in [su3.md](su3.md) §7. At `w = 7, 8` on the Cartan subalgebra, with an exact count of what it misses and an assumption stated in §4 there |
@@ -98,7 +100,7 @@ python3 -I -B -W error check_exponents.py --jobs 60    # 20 seconds, 14 minutes 
 python3 -I -B -W error check_ghosts.py --jobs 12      # Theorem J, a few seconds
 python3 -I -B -W error check_bcd.py --jobs 16         # Theorem L from the charge itself, about a minute
 python3 -I -B -W error check_span_bcd.py --jobs 16    # classical.md: bilinears, their products, index; seconds
-python3 -I -B -W error check_sp.py --page --threads 24   # Proposition O; without --page under a minute, needs g++
+python3 -I -B -W error check_sp.py --page --threads 24   # Propositions O and P; without --page about a minute, needs g++
 python3 -I -B -W error check_stable.py --jobs 16      # single-trace input of Propositions K and N, seconds
 python3 -I -B -W error check_lift.py                  # Proposition K for SU(3) and SU(4) in full colour, seconds, needs g++
 python3 -I -B -W error check_span.py --jobs 12        # products of bilinears, seconds; also with --ordered

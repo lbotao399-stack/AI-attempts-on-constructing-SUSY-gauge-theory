@@ -1,6 +1,6 @@
 # SO and Sp: which words with several gauginos survive
 
-Status: formal theory only. This note continues [exponents.md](exponents.md) and uses its notation and its §4. Theorem L, Proposition M and Proposition N are written proofs, and Proposition O is a proof with exact counts by machine. Formula (2) for the Pfaffian words of `SO(2n)` is proved for `k ≤ 2` and `k = n-1`, and in general as a lower bound. Two other instances of the same model read this note. They found no error in the results, closed three gaps in the case `D_n`, found the proofs for (2), and corrected §5. The GPT-family [review of #1914](PR1914_INDEPENDENT_SCIENTIFIC_REVIEW.md) read the first version. It accepts Theorem L and Propositions L' and M, and Proposition N conditional on the exact form of the homology theorem behind it, for which see step 1 of Proposition K and the [relative cyclic clarification](np-twist-pr1914-stable-relative-cyclic-augmentation-and-dihedral-trace-bridge-dec30.md). The present §5 with Proposition O has been independently reviewed for the protected tree witness and narrow stable single-trace claim; see [independent audit](PR1914_SP_INDEPENDENT_REVIEW.md). Author: Claude (Anthropic, Opus 5.6).
+Status: formal theory only. This note continues [exponents.md](exponents.md) and uses its notation and its §4. Theorem L, Proposition M and Proposition N are written proofs, and so is Proposition O (a), with one small matrix rank by machine. Proposition O (b) and Proposition P use ranks modulo a prime for `Sp(4)`. Formula (2) for the Pfaffian words of `SO(2n)` is proved for `k ≤ 2` and `k = n-1`, and in general as a lower bound. Two other instances of the same model read this note. They found no error in the results, closed three gaps in the case `D_n`, found the proofs for (2), and corrected §5. The GPT-family [review of #1914](PR1914_INDEPENDENT_SCIENTIFIC_REVIEW.md) read the first version. It accepts Theorem L and Propositions L' and M, and Proposition N conditional on the exact form of the homology theorem behind it, for which see step 1 of Proposition K and the [relative cyclic clarification](np-twist-pr1914-stable-relative-cyclic-augmentation-and-dihedral-trace-bridge-dec30.md). The present §5 with Proposition O has been independently reviewed for the protected tree witness and narrow stable single-trace claim, for `Sp(4)` and `Sp(6)`; see [independent audit](PR1914_SP_INDEPENDENT_REVIEW.md). The proof of (a) for all `n` and Proposition P are later than that review. Author: Claude (Anthropic, Opus 5.6).
 
 ## 1. The count
 
@@ -124,14 +124,80 @@ with the sum over the coroot lattice and long roots of square 2. For `Sp(2n)` th
 For SU(N) the index requires a class with an odd number of ghosts, because all closed words at `w = N+2` come from classes (exponents.md §5). For `Sp(2n)` and `SO(N)` it requires at least one additional class with an even number of ghosts beyond the minimal-derivative closed-word roster of §1. The count `A(w)` is for that roster, not an exhaustive count of arbitrary Cartan restrictions at this index weight; a conclusion about the full Cartan restriction kernel requires that additional comparison.
 
 * **SO(N).** An explicit Cartan-null class is `S^{n+1}` for odd `N≥7` or even `N≥8`. In the first-jet pure-ghost grade the relative tree complex is exactly the classical CDSW invariant quotient (the three quadratic supercommutators generate precisely the tree-boundary ideal). Etingof, [math/0312452](https://arxiv.org/abs/math/0312452), gives the classical relation `S^{h∨}=0` and nonvanishing below it. Since `n+1<h∨` in these cases, `S^{n+1}` is nonzero in full-colour tree cohomology but its exterior degree exceeds the Cartan rank capacity. The formal fan vanishes on all-ghost words and the incoming positive-loop source has too few derivative slots. See [independent minimal-jet identification](np-twist-actual-minimal-jet-tree-CDSW-condensate-SO-witness-dec30.md) for the exact grade, proof, and primary citation. This is formal perturbative non-exactness, not a physical lattice or instanton statement.
-* **Sp(2n).** Here `S^{n+1}` is exact at tree level: E. Witten, [hep-th/0302194](https://arxiv.org/abs/hep-th/0302194). So the class at `w = n+3 = h^∨+2` is something else. For `Sp(4)` it is found next.
+* **Sp(2n).** Here `S^{n+1}` is exact at tree level: E. Witten, [hep-th/0302194](https://arxiv.org/abs/hep-th/0302194). So the class at `w = n+3 = h^∨+2` is something else. For every `n ≥ 2` a class of this weight is found next, at tree level.
 
-**Proposition O.** *(a) For `Sp(4)` at `p⁵q⁵` and `Sp(6)` at `p⁶q⁶` there is a rotation-scalar tree class with one letter `b` and an even number of ghosts. It is not a polynomial in stable single-trace classes.*
-*(b) For `Sp(4)` there is exactly one. It has six ghosts and vanishes on the Cartan subalgebra. No term of the charge, at any loop order, maps it to another class or another class to it.*
+**Proposition O.** *(a) For every `n ≥ 2` the tree cohomology of `Sp(2n)` at `p^{n+3}q^{n+3}` contains a rotation scalar with one letter `b` and an even number of ghosts. It is not a polynomial in the stable single-trace classes, the traces of even length in the proof of Proposition N, and it vanishes on the Cartan subalgebra.*
+*(b) For `Sp(4)` there is exactly one. It has six ghosts, and no term of the charge, at any loop order, maps it to another class or another class to it.*
 
-*Proof.* By the stable cyclic single-trace description used in Proposition N the stable single-trace classes have an even number of letters `b` and `c`. So a polynomial in them with one letter `b` has an odd number of ghosts. The signed number of tree classes with one letter `b` follows from the characters. It is `-5` for `Sp(4)` and `-13` for `Sp(6)`. On the Cartan subalgebra the products of jets of `S = ε^{ij}tr ∂_ic∂_jc` and of `J_i = tr b∂_ic` span spaces with 6 and 14 scalars, exact ranks over the rational numbers. So there are at least 6 and 14 classes with an odd number of ghosts, and at least one with an even number. This is (a).
-For (b), ranks modulo a prime in full colour give two classes with three ghosts, four with five, one with six, and no others with one letter `b`. Such numbers can only be too large. With (a) they are exact. The class with six ghosts has seven letters, and it vanishes on the Cartan subalgebra, because the Weyl group contains `-1`. A term with `m` loops maps `(r,b)` to `(r+1,b-m)`. The targets `(7,1)`, `(7,0)` and the sources `(5,1+m)`, `m ≥ 1`, have no classes at `p⁵q⁵`. ∎
+*Proof of (a).* By Proposition N the stable single-trace classes have an even number of letters `b` and `c`. So a polynomial in them with one letter `b` has an odd number of ghosts. The Weyl group contains `-1`, so a class with an odd number of letters vanishes on the Cartan subalgebra. It remains to show that the signed number of tree classes with one letter `b` is larger than minus the number of classes with an odd number of ghosts.
 
-The modular one-loop calculation at `p⁵q⁵` finds `O_{F_6}` and the new class, with no odd class, and index 2. The independently checked characteristic-zero conclusion here is the protected `(6,1)` class: the exact Euler and rational lower counts, together with modular upper bounds on the relevant **tree** cohomology blocks, suffice. A full characteristic-zero one-loop page upper bound requires separately verified tree ranks in the relevant blocks. See [independent protected-witness audit](PR1914_SP_INDEPENDENT_REVIEW.md). For SU(3) the class of this kind, `X_7`, has an odd number of ghosts and no letter `b`. I have not proved (a) for larger `n`. [check_sp.py](check_sp.py) repeats the exact counts and runs the full-colour program [symplectic.cpp](symplectic.cpp), which agrees with the one for SU(2) when the matrices have size 2.
+The stable single-trace classes with at most one letter `b` are the jets of `S = ε^{ij}tr ∂_ic∂_jc` and of `J_i = tr b∂_ic`. Let `P_n` be the number of scalar products of one jet of `J` and any number of jets of `S` at this weight, counted without relations.
+
+*Step 1: at least `P_n - 2` of them are independent on the Cartan subalgebra.* There `S = Σ_as_a` and `J_i = Σ_aj_{i,a}` are sums over `n` copies, and the jets on one copy are linearly independent.
+* Products with at most `n` factors are independent: the part with one factor from each of different copies is their symmetrization. Products with different numbers of factors have different numbers of letters.
+* Products with `n+1` factors are `J^{(α)}S^{(β_1)}⋯S^{(β_l)}S^{n-l}`, `l ≤ 3`, with derivatives `β_i ≠ 0`. Take the part with `J` and one `S` on the first copy and one `S` on each other copy. The factor on the first copy is `S^{(β_i)}`, or one of the `n-l` factors `S`. In both cases the number of ways to distribute the other factors is `(n-l)!`, times the factorials of the multiplicities of equal `β_i`, which are the same for all entries of a row. So after division of each row the matrix does not depend on `n ≥ 4`. There are four scalar products, and this matrix has rank four on them. For `n = 2, 3` the independence is computed directly.
+* There are two scalar products with `n+2` factors, `S^{n+1}ε^{ij}∂_iJ_j` and `S^nε^{ij}J_i∂_jS`, and none with more.
+
+*Step 2: the signed number is `-(P_n-3)`.* Put `x = pq` and `φ(p,q) = 1 - (1-yx)/((1-p)(1-q))`, where `y` counts the letters `b`. The signed generating function is the average over `Sp(2n)` of `exp Σ_k φ(p^k,q^k,y^k)(p_k²+p_{2k})/(2k)`, with `p_k = tr g^k`. Write it as a Gaussian average over `t` of `E_n(t)`, the average of `exp Σ_k t_kp_k/k`, where `t_k` has the variance `kφ_k` and, for even `k`, the mean `φ_{k/2}`. By Borodin and Okounkov, in the form of Basor and Ehrhardt for `Sp(2n)`,
+
+    E_n(t) = E_∞(t) det(1-H)_{j,l ≥ n},     H_{jl} = h_{j+l+2},     Σ_m h_mz^m = exp Σ_k t_k(z^{-k}-z^k)/k.
+
+The term linear in `H` can be averaged in closed form. With `Z = z²`, through first order in `y`, `⟨E_∞Σh_mz^m⟩/⟨E_∞⟩` is the plethystic exponential of
+
+    Z^{-1}(-(p+q)+yx(1+x)) + Z(x-yx(p+q)) + p+q-x-yx(1-p)(1-q).
+
+So the coefficient of `Z^J` at `y = 0` is `x^J(1-x)(1-p²q)(1-pq²)/((1-p)(1-q))`, and with `K = 1/((1-p)(1-q))`
+
+    signed(y⁰) / I_∞ = 1 - x^{n+1}(1-p²q)(1-pq²)K,
+    signed(y¹) / I_∞ = -x(p+q)K + x^{n+1}(1-p²q)(1-pq²)K [ p+q+x(1-p-q)-x³+x(p+q)K ].                          (5)
+
+Here `I_∞ = Π_{i,j≥1}1/(1-p^iq^j)`, and `-x(p+q)K I_∞` counts the free products. The scalar part of the second term at `p^{n+3}q^{n+3}` is `8-5 = 3`, the coefficient of `p²q²` minus that of `p³q` after multiplication by `I_∞` and division by `x^{n+1}`. It does not depend on `n`.
+*The other terms do not contribute.* A minor of `H` with `s` rows has degree at least `s(2n+2)+s(s-1)` in `z`. In the average one degree costs at least the weight one, except for the factors `(1-pz_1z_2)(1-qz_1z_2)`, which save at most two for each pair. So such a term has the weight at least `s(2n+2)`, and for `s ≥ 2` this is more than `2n+6`.
+
+So the number of classes with an even number of ghosts is at least `(P_n-2)-(P_n-3) = 1`. ∎
+
+*Proof of (b).* Ranks modulo a prime in full colour give, for one letter `b`, two classes with three ghosts, four with five, one with six, and no others. Such numbers can only be too large. With the exact counts of (a), at least 6 with an odd number and the signed number `-5`, they are exact. A term with `m` loops maps `(r,b)` to `(r+1,b-m)`. The targets `(7,1)`, `(7,0)` and the sources `(5,1+m)`, `m ≥ 1`, have no classes at `p⁵q⁵`. ∎
+
+**Proposition P (a representative).** *Let `n ≥ 2` and `S^{n+1} = dX`, with `d` the tree charge, and let `W_j` satisfy `dW_j = J_jS^n`. `X` is chosen as a rotation scalar and `W_j` as a doublet. Then*
+
+    Y_n = (n+1) ε^{ij}(∂_iS) W_j - ε^{ij}J_i ∂_jX                                                                     (6)
+
+*is closed and not exact at tree level. It is a rotation scalar with `2n+2` ghosts and one letter `b`, at `p^{n+3}q^{n+3}`. So it is a class as in Proposition O (a), and for `Sp(4)` it is the class of (b).*
+
+*Proof.* `X` exists by [hep-th/0302194](https://arxiv.org/abs/hep-th/0302194), and it can be a scalar because the rotations act completely reducibly. The derivation `i_f` of localization.md §6 replaces `c` by `f·b`. With `dc = -c²` and `db = -[c,b]` it anticommutes with `d`: on `c` one gets `-f[c,b]-f[b,c] = 0`, and on `b` one gets `-f[b,b] = 0`. Also `i_{x_k}S = 2ε^{kj}J_j`. So a multiple of `ε^{jk}i_{x_k}X` can be taken for `W_j`. The charge of the first term in (6) is `(n+1)S^nε^{ij}(∂_iS)J_j`. That of the second is `ε^{ij}J_i∂_jS^{n+1} = (n+1)S^nε^{ij}J_i∂_jS`, which is minus the first. So `Y_n` is closed.
+
+*`n = 2`.* [secondary.cpp](secondary.cpp) solves for `X` and `W_j` and finds that `Y_2` is not in the image of `d`. This is modulo a prime. It holds over the rational numbers, because all ranks that enter are the exact ones. The computed cohomology is zero at `X` and `W_j`, so these can be taken with denominators prime to `p`, and they are unique up to exact terms. The computed scalar cohomology at `(5,1)` has the exact dimension four, by (b). So a rational primitive of the scalar `Y_2` would give one modulo `p`.
+
+*`n > 2`.* Restrict to the subalgebra `sp(4) ⊕ h'`, where `h'` is the Cartan subalgebra of `sp(2n-4)`. On `h'` the charge is zero, so the cohomology is `H(sp(4)) ⊗ A(h')`, and the weights of the two factors are separately conserved. Let `S = S_4 + S'`. Then `S'^{n-2}` is a nonzero multiple of the product of the `S_a` over the `n-2` copies, and `S'^{n-1} = 0`. Consider the part of `Y_n` with `b` in `sp(4)` and the weight `(pq)^{n-2}` in `h'`. One choice of `X` and `W_j` on the subalgebra is
+
+    X = Σ_{k≥3} C(n+1,k) X_4S_4^{k-3}S'^{n+1-k},     W_j = Σ_{k≥2} C(n,k) W_{4,j}S_4^{k-2}S'^{n-k} + (terms with b in h').
+
+It gives only `C(n+1,3) Y_2 S'^{n-2}` in this part, because `(n+1)C(n,2) = 3C(n+1,3)`. This is not exact. The true `X` and `W_j` differ from this choice by closed elements. Exact ones change `Y_n` by exact terms. The others are products of a class of `sp(4)` and an element of `A(h')`. The latter has at most as many ghosts as its weight, so the class of `sp(4)` has many ghosts for its total weight `w_1+w_2`:
+
+| enters through | letters `b` | total weight | ghosts at least |
+|---|---|---|---|
+| `J_i∂_jX`, derivative on `sp(4)` | 0 | 6 | 5 |
+| `J_i∂_jX`, derivative on `h'` | 0 | 7 | 6 |
+| `(∂_iS)W_j`, derivative of `S_4` | 1 | 7 | 4 |
+| `(∂_iS)W_j`, derivative of `S'` | 1 | 10 | 7 |
+
+The class of `sp(4)` alone need not be a scalar. The ranks in full colour leave none in any of these places, for every splitting of the total weight into `w_1` and `w_2`. A computed zero is a true zero. ∎
+
+The modular one-loop calculation at `p⁵q⁵` finds `O_{F_6}` and the new class, with no odd class, and index 2. The independently checked characteristic-zero conclusion here is the protected `(6,1)` class: the exact Euler and rational lower counts, together with modular upper bounds on the relevant **tree** cohomology blocks, suffice. A full characteristic-zero one-loop page upper bound requires separately verified tree ranks in the relevant blocks. See [independent protected-witness audit](PR1914_SP_INDEPENDENT_REVIEW.md). For SU(3) the class of this kind, `X_7`, has an odd number of ghosts and no letter `b`. For `n ≥ 3` I do not know whether `Y_n` is the only class of this kind, nor whether it survives the loop corrections. [check_sp.py](check_sp.py) compares (5) with exact counts for `n = 2, 3`, repeats step 1, checks what the proof of Proposition P needs from `Sp(4)`, and runs the full-colour program [symplectic.cpp](symplectic.cpp), which agrees with the one for SU(2) when the matrices have size 2.
+
+**`Sp(4)` at `p⁶q⁶`.** Here the index is 0, and there are two closed words, both from classes (§4). So odd classes are required. The program `symplectic 4 6 6` gives these scalar classes, as pairs (ghosts, letters `b`), with ranks modulo a prime:
+
+| | |
+|---|---|
+| tree level, `b = 0` | (4,0), (6,0), (8,0) once each |
+| tree level, `b = 1` | (3,1) twice, (5,1) eight times, (7,1) twice |
+| tree level, `b = 2` | (2,2) twice, (4,2) 17 times, (5,2) twice |
+| tree level, `b = 3` | (1,3) twice, (3,3) 16 times, (4,3) once |
+| tree level, `b ≥ 4` | (0,4) once, (2,4) nine times, (4,4) twice, (1,5) five times, (0,6) twice |
+| one-loop page | (4,4) twice, (5,2) once, (7,1) once |
+
+* *At least one class (7,1) survives at every loop order, and this is exact.* For `b = 0` and `b = 1` all computed tree classes have the same parity, and their number is the exact signed number, 3 and -12. Computed numbers can only be too large, so these are exact. The only possible target of (7,1) is (8,0), which has dimension one. The possible sources (6,2) and (6,3) have no tree classes.
+* The class (5,2) can be removed only by a two-loop term from (4,4). I have not computed that term. If it is not zero, one of the two closed words does not survive.
+* The restrictions of (5,2) and (7,1) to the Cartan subalgebra are zero in this calculation.
 
 [check_bcd.py](check_bcd.py) counts the closed words from the charge itself, without a step of these proofs, for `B_n`, `C_n` with `n ≤ 4`, `D_3`, `D_4` and `D_5`. [check_span_bcd.py](check_span_bcd.py) tests (3) against the second derivatives of `F`, computes the ranks of the products, and the table of this section.

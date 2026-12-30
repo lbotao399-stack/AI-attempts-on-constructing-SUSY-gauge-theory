@@ -459,7 +459,7 @@ int main(int argc, char **argv) {
     if (argc < 4) fail("usage: symplectic N w1 w2 [first b, last b] [seed]");
     N = atoi(argv[1]); W1 = atoi(argv[2]); W2 = atoi(argv[3]);
     RK = N / 2; DIM = N * (N + 1) / 2;
-    if ((N != 2 && N != 4) || W1 < 1 || W1 > W2 || W1 + W2 > 16) fail("arguments");
+    if ((N != 2 && N != 4) || W1 < 0 || W1 > W2 || W1 + W2 > 16) fail("arguments");
     int b0 = argc > 5 ? atoi(argv[4]) : 0, b1 = argc > 5 ? atoi(argv[5]) : W1;
     if (argc > 6) seed = atol(argv[6]);
     const bool part = argc > 8;
