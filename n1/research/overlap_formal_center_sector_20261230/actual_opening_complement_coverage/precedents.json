@@ -1,0 +1,18 @@
+{
+  "n1/research/overlap_adjoint_20261205/pure_charge_susceptibility_reflection.md": {
+    "blob": "1eb45bef80d325c3dca8c779895cb2e157ad0ae4",
+    "sha256": "f265ab2ea69b34be8e1ee03b65a511d020aad8ba555f8216cef298ae04d060ef"
+  },
+  "n1/research/overlap_adjoint_20261205/quartet_gauge_variation.md": {
+    "blob": "7311109c0dc60b901a274c73524ca15ec7efff62",
+    "sha256": "50f9b20a4e60ca2e19a9da3e528493e60973e4ab3377bfb3324351e001c6dd21"
+  },
+  "n1/research/overlap_adjoint_20261205/rough_quartet_two_link_opening.md": {
+    "blob": "677cc48fa972d17013f54335217ee81a9456941f",
+    "sha256": "dc89b567fdb898cea6c2f354b68b8781e283286b323c28bb3aa24b25b1f4d9d1"
+  },
+  "n1/research/overlap_adjoint_20261205/two_sided_local_quartet_response.md": {
+    "blob": "45c8bd52ffafca2c0cae308920b54d38360ebf64",
+    "sha256": "e3e8671c46852a684240d721ae64ffe356f6a8ba8e68f9028f580da0b7801417"
+  }
+}

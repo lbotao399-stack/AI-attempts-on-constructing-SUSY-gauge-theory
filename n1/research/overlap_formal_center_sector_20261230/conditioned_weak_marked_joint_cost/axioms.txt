@@ -1,0 +1,25 @@
+'JointContact.Atom' does not depend on any axioms
+'JointContact.total' does not depend on any axioms
+'JointContact.integrate' depends on axioms: [propext]
+'JointContact.clipped' depends on axioms: [propext]
+'JointContact.conditioned' depends on axioms: [propext]
+'JointContact.alternative' depends on axioms: [propext]
+'RingCost.bound' does not depend on any axioms
+'RingCost.miss' does not depend on any axioms
+'RingCost.valid' does not depend on any axioms
+'RingCost.telescope' depends on axioms: [propext]
+'RingCost.uniform' depends on axioms: [propext]
+'JointTriple.sum' does not depend on any axioms
+'JointTriple.erase' does not depend on any axioms
+'JointTriple.wedge' does not depend on any axioms
+'JointTriple.missing' depends on axioms: [propext, Quot.sound]
+'JointTriple.factor' depends on axioms: [propext]
+'JointTriple.single' depends on axioms: [propext, Quot.sound]
+'JointTriple.double' depends on axioms: [propext, Quot.sound]
+'JointTriple.triple' depends on axioms: [propext, Quot.sound]
+'JointTriple.excess' depends on axioms: [propext, Quot.sound]
+'JointExpansion.lines' does not depend on any axioms
+'JointExpansion.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointExpansion.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointExpansion.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointExpansion.cancellation' depends on axioms: [propext]

@@ -1,0 +1,36 @@
+'ShellCount.growth' depends on axioms: [propext, Quot.sound]
+'ShellCount.budget' depends on axioms: [propext, Quot.sound]
+'ShellCount.half' depends on axioms: [propext, Quot.sound]
+'ShellCount.rate' depends on axioms: [propext]
+'SliceCharge.manyFixed' depends on axioms: [propext, Quot.sound]
+'SliceCharge.leaf' depends on axioms: [propext, Quot.sound]
+'SliceCharge.treeCost' depends on axioms: [propext, Quot.sound]
+'SliceCharge.total' does not depend on any axioms
+'SliceCharge.chargeSum' depends on axioms: [propext, Quot.sound]
+'SliceCharge.search' depends on axioms: [propext, Quot.sound]
+'SliceCharge.exponent' depends on axioms: [propext, Quot.sound]
+'SliceCharge.margin' depends on axioms: [propext, Quot.sound]
+'HardFloor.mulAll' does not depend on any axioms
+'HardFloor.split' depends on axioms: [propext]
+'HardFloor.clip' does not depend on any axioms
+'HardFloor.clipSlots' depends on axioms: [propext]
+'HardFloor.minor' depends on axioms: [propext]
+'HardFloor.attained' depends on axioms: [propext]
+'HardFloor.signCost' depends on axioms: [propext, Quot.sound]
+'HardFloor.retained' depends on axioms: [propext]
+'FiveCuts.noise' does not depend on any axioms
+'FiveCuts.iterate' depends on axioms: [propext, Quot.sound]
+'FiveCuts.indexBound' depends on axioms: [propext, Quot.sound]
+'FiveCuts.five' depends on axioms: [propext, Quot.sound]
+'FiveCuts.sums' does not depend on any axioms
+'FiveCuts.shells' depends on axioms: [propext, Quot.sound]
+'ResponseCost.score' does not depend on any axioms
+'ResponseCost.mass' does not depend on any axioms
+'ResponseCost.split' depends on axioms: [propext]
+'ResponseCost.headCost' depends on axioms: [propext, Quot.sound]
+'ResponseCost.tailCost' depends on axioms: [propext, Quot.sound]
+'ResponseCost.active' depends on axioms: [propext, Quot.sound]
+'ResponseCost.marked' does not depend on any axioms
+'ResponseCost.weighted' depends on axioms: [propext, Quot.sound]
+'ResponseCost.markedCost' depends on axioms: [propext, Quot.sound]
+'ResponseCost.fourier' depends on axioms: [propext]

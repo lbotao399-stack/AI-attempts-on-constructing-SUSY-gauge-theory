@@ -1,0 +1,89 @@
+'OddWave.zero_add' does not depend on any axioms
+'OddWave.sub_zero' does not depend on any axioms
+'OddWave.sub_self' does not depend on any axioms
+'OddWave.sub_eq_of_plus' does not depend on any axioms
+'OddWave.cancel_tail' does not depend on any axioms
+'OddWave.shuffle' does not depend on any axioms
+'OddWave.cancel_head' does not depend on any axioms
+'OddWave.map_zero' does not depend on any axioms
+'OddWave.map_sub' does not depend on any axioms
+'OddWave.eval_F' does not depend on any axioms
+'OddWave.hy' does not depend on any axioms
+'OddWave.yh' does not depend on any axioms
+'OddWave.hf' does not depend on any axioms
+'OddWave.fh' does not depend on any axioms
+'OddWave.ff' does not depend on any axioms
+'OddWave.hl' does not depend on any axioms
+'OddWave.lh' does not depend on any axioms
+'OddWave.eval_updated' does not depend on any axioms
+'OddWave.update_solve' does not depend on any axioms
+'OddWave.commute_h' does not depend on any axioms
+'OddWave.h_updated' does not depend on any axioms
+'OddWave.updated_h' does not depend on any axioms
+'OddWave.h_displacement' does not depend on any axioms
+'OddWave.displacement_h' does not depend on any axioms
+'OddWave.supported_update' does not depend on any axioms
+'OddWave.updated_projection' does not depend on any axioms
+'OddWave.fixes_moved' does not depend on any axioms
+'OddWave.update_range' does not depend on any axioms
+'OddWave.cross_update' does not depend on any axioms
+'OddWave.secant' does not depend on any axioms
+'OddWave.graph_change' does not depend on any axioms
+'OddWave.update_difference' does not depend on any axioms
+'OddWave.linear_add' does not depend on any axioms
+'OddWave.quadratic_remainder' does not depend on any axioms
+'OddWave.flat_wave' does not depend on any axioms
+'OddReset.zero_add' does not depend on any axioms
+'OddReset.sub_eq' does not depend on any axioms
+'OddReset.sub_self' does not depend on any axioms
+'OddReset.sub_zero' does not depend on any axioms
+'OddReset.add_sub' depends on axioms: [propext]
+'OddReset.chain' depends on axioms: [propext]
+'OddReset.sub_both' depends on axioms: [propext]
+'OddReset.add_both' depends on axioms: [propext]
+'OddReset.sub_pair' depends on axioms: [propext, Quot.sound]
+'OddReset.mask_sub' depends on axioms: [propext]
+'OddReset.mask_split' depends on axioms: [propext]
+'OddReset.move_mask' does not depend on any axioms
+'OddReset.wave_redistribution' depends on axioms: [propext]
+'OddReset.wave_missed_long' depends on axioms: [propext]
+'OddReset.wave_readout' does not depend on any axioms
+'OddReset.constant_split' depends on axioms: [propext]
+'OddReset.label_split' depends on axioms: [propext, Quot.sound]
+'OddReset.label_all_good' depends on axioms: [propext]
+'OddReset.label_failed' depends on axioms: [propext]
+'OddReset.local_split' depends on axioms: [propext]
+'OddReset.q_split' does not depend on any axioms
+'OddReset.atom_all_good' depends on axioms: [propext]
+'OddReset.atom_failed' depends on axioms: [propext]
+'OddReset.total_add' depends on axioms: [propext, Quot.sound]
+'OddReset.total_sub' depends on axioms: [propext, Quot.sound]
+'OddReset.label_sum' depends on axioms: [propext, Quot.sound]
+'OddReset.sub_mul' depends on axioms: [propext]
+'OddReset.mul_sub' depends on axioms: [propext]
+'OddReset.mul_zero' depends on axioms: [propext]
+'OddReset.total_scale' depends on axioms: [propext]
+'OddReset.atom_split' depends on axioms: [propext, Quot.sound]
+'OddReset.atom_sum' depends on axioms: [propext, Quot.sound]
+'OddReset.fermion_shift' depends on axioms: [propext, Quot.sound]
+'OddReset.shift' depends on axioms: [propext, Quot.sound]
+'OddReset.reset' depends on axioms: [propext, Quot.sound]
+'OddReset.aligned' does not depend on any axioms
+'OddReset.common_difference' depends on axioms: [propext, Quot.sound]
+'OddReset.gauge_readout' depends on axioms: [propext, Quot.sound]
+'OddReset.total_vanish' does not depend on any axioms
+'OddReset.short_hessian' depends on axioms: [propext]
+'OddReset.full_hessian' depends on axioms: [propext, Quot.sound]
+'OddPair.swap' depends on axioms: [propext]
+'OddPair.self_conj' depends on axioms: [propext, Quot.sound]
+'OddPair.neg_conj' depends on axioms: [propext, Quot.sound]
+'OddPair.divisor' depends on axioms: [propext]
+'OddPair.det_pair' depends on axioms: [propext, Quot.sound]
+'OddPair.paired_square' depends on axioms: [propext, Quot.sound]
+'OddPair.sq_nn' depends on axioms: [propext, Quot.sound]
+'OddPair.sq_nonneg' depends on axioms: [propext, Quot.sound]
+'OddPair.sq_zero' depends on axioms: [propext, Quot.sound]
+'OddPair.energy_nonneg' depends on axioms: [propext, Quot.sound]
+'OddPair.crossing_lower' depends on axioms: [propext, Quot.sound]
+'OddPair.connected' depends on axioms: [propext, Quot.sound]
+'OddPair.positive' depends on axioms: [propext, Quot.sound]

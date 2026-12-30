@@ -1,0 +1,277 @@
+PASS pinned prior ZIP, 49 supplier, 20 even and 1 cubical objects
+PASS pinned Cartan ZIP, 30 Cartan and 1 Flux objects
+PASS pinned minimal ZIP, 29 minimal objects
+PASS pinned uniform ZIP, 33 uniform objects
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+lean -j1 -DwarningAsError=true
+AllBlocks 88c5d8b47df755833b7ee91d3aa4fff23e25f21710431aaeeee8d1628436844f 40c0feeca91f426861ac554aaafde2629c1512c8b186ee40257a23b1d41df7f7 4
+'Actual1655.EvenFlux.triangle_gap_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_count_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+AllOdd 69bfda23edab05245fca16c250740757de623740eb29f78335d64887c87d953c f772463bd1d47317d07d2888a9363f7668775b9277af867476a2642eeb317b49 3
+'Actual1655.EvenFlux.nonmatching_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.odd_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.odd_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+AveragedBlock 77391c123323ce0ed91b908e10cc26dbbcf6e9a5e9401f7bbb36e650224c4f37 aec7b33c47702a85eb1c70b07daae7ee4dad84b5363c2b58a9dd762d5ba0ca69 2
+'Actual1655.EvenFlux.averaged_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.averaged_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompanionGap f3353830a4820698c774d84a136abd29f37c5bfd6c92df80ced786eff3eca5ec 7e95e43ef1842158790b966f4485ade24aa1b1d77cce0a37b2d05943599e609c 3
+'Actual1655.EvenFlux.companion_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.companion_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.companion_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompanionMode a0d59fca8c09b8e9276bc8b9ae7265ea550460e5911505cb736683fd0b037aa0 8e18d87850e59a5d1c037c4dec5cfbfa66442a14c652cd38bb8c91290480a01f 2
+'Actual1655.EvenFlux.companion_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.companion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+KDiffGap bddab0cdd2b1523127e21b7c7517585bc1e19c124786a442d93bf4e3847d13d5 de46886fdfe6e5e43892c353fc476836316e04d58030afcbb26aa2236fd053b9 2
+'Actual1655.EvenFlux.K_pencil_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.K_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+KDiffGram 0c990e9f7ff37903b58f9fe6e0a9527ef5b10f02d4e5b88fa0c2593706cbb80d a5a75ec22c5270637aea267c7c7fba5b820b30af533225a5fc5b62d050c4ab21 4
+'Actual1655.EvenFlux.K_gram_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.K_gram_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.K_gram_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.K_gram_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+KDiffPencil 0031b6283bc94c1d7621a9aa2a994ca03c60f458ef605f14c6e470d0d1f52543 5abc8a0df6775f9a361068bb2a5c7a8d28f6cd7df943733abdb71914a09aa93e 2
+'Actual1655.EvenFlux.K_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.K_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+KIndex b4bb38dddf7aa668aed907e06328cb5172173ca1a436f53cee31dda27767cae1 c46e7f6ea53965df69448b27c8b5594f9206061b894e8cb55d71b0d92b4b88b2 5
+'Actual1655.EvenFlux.full_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.reduced_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSite b63fd46eff07dfd60765981a70c7fd45578f98ebfc0f705e25e83f9e50706ac1 9fee3b27ce8e35256a657b5e624f64d43557c56d33f270cca82b30c808ffaf0a 2
+'Actual1655.EvenFlux.k_full_table' depends on axioms: [propext]
+'Actual1655.EvenFlux.k_reduced_table' depends on axioms: [propext]
+KSiteEquiv 53a676bb0bcff79ac4769f46f21a69f6da2d7333bf11cdcb190dc1b44e334beb db3085aaadd0c43cea06f34e4bd8736d07728385d626110279ed4d9e866cca46 6
+'Actual1655.EvenFlux.k_order_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_order_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_order_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_site_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_untwist_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSitePower bd3d263c99e717fd8ec5f31f3a68db738724d743e809bb6b1269056cc8c245c8 e506bc8e454c3e2bb4dd757ac87cb092a0726709a44d72231b618ddeb359db6e 4
+'Actual1655.EvenFlux.k_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_power_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_half_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_offset_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSiteTable b6864cf9bd0af7e9c0aeba87368b63b8a119f96a9b534ee31da5b0c3cec19b8f 3b0aa3593099d9c2fe6df455458593d6cac23aa056a9355bbc3ed8f20f0de138 5
+'Actual1655.EvenFlux.k_shift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_site_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_shift_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_shift_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_reduced_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSpin 2a3c11bde4639b16c3d45bc4ca13e0fb4ba64aa04f8a984b2edd873be5222f9e 629c2e1ef1d09f9a8766d8ef66a36ce11dbdb0321af289ed43744697db46a8cf 5
+'Actual1655.EvenFlux.full_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSpinAverage 2ecd92f41a3dc041497a9bb25f62eb5704423835ec41ea2fc3facc7680980116 7f1efcd7193bcea999dead42ad2721df0c31fd740807daaded1be69748a0a3ae 7
+'Actual1655.EvenFlux.k_spin_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_spin_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_spin_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.k_spin_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+KSpinSelector 8a5d5113b66c372baedfd9971d6d508ee437ca1f709ba2cd9c453c1a303ee21d 649643461ee9f783ee59634d8e65a52741abb8357c9caee565e2edf7f38e1b26 4
+'Actual1655.EvenFlux.full_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_sel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+MagneticUncertainty dec2abf91bc2908484dac7c0dba10945499cd746885532e02634419915481c63 714a2c9ed5f28e356a79b866a67b83b67dce76707044c08a4b281e81b02c9d39 3
+'Actual1655.EvenFlux.uncertainty_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.single_plane_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.disjoint_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+MixedFloor ed36e99d9287d01779c9786fc1c6bc2dcc7679094086941964ce8da8922fd6c0 1e3bb7271e5cb82f54c5972a96fd131a82f4dec718fa702e41201b243b203f4d 3
+'Actual1655.EvenFlux.comm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.diff_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.full_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+MixedGram a8d89d08f6212512afd7d6d2b5b41ff1896f60728399f85d15de12c824d9086b 6eab8a53c538ee6b881845d89d7b1e44b12c945c6a5334cf83008e41dd0b4b1a 2
+'Actual1655.EvenFlux.skew_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.four_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddGap 981821011c4d174e1a1b9b6c0c2d98066faf25b597e5caa2dfa65659ef7e6892 27048da2efa68c1c039b52f939ba7a5e469d1878654197d4d78b5a4b21533d84 3
+'Actual1655.EvenFlux.relay_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.nonmatching_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.odd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathBlock beb8fe1a4c859312de59ad3a636159dde21c73a68cf66a6cd933639d7fe46375 814aa63d57dab86f3a777948f6b26441d37af82ebf80dc199b945a8ed9a8df9f 4
+'Actual1655.EvenFlux.graded_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_no_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathIndex a94e033cf4574ab6152e79c38d970ea3e8cf9c2be05a24f956f263fcf8ef8789 524b61efd1dc6ce78cdc61cc9664319c8afe7e56eb1bfae94d866dc53685ab73 6
+'Actual1655.EvenFlux.pencil_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.reference_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.undo_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.index_from_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathWitness cfc61167da6e68564ff66f5bf187f7a5b874d420280e594ee41cea364b149fd1 6e620becd46922c89a53bc00eec2d3c5cf0c06b72cc5fb7fe45df443d4dda834 5
+'Actual1655.EvenFlux.from_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.integral_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+PencilFrame 65086130e45d88075a2c877c78af71d2ffad7cee22c035cdbc6aef27800bcb82 64797f410edaff8035a352df7c22cb2df1655f7cedaafe8da5a206816b0695f3 4
+'Actual1655.EvenFlux.pencil_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+PencilGap b43748855f07b1e982cdf851402ba30e264f5ad0fb79caf4dbc6a3303910c98f 35e02441023efc2d79e9de401dee236138e068b2a93f23bd063de1bed0788fa8 6
+'Actual1655.EvenFlux.pencil_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PencilNewton 4eb14fe9fbef58c76143c55598e6ebf960b7a6c86e1ae5514a5bc2b6965a1e32 968044b3abe9da9fdc72721a3d880b630788df5d3cc72f1e9e8ccafc929e54a0 3
+'Actual1655.EvenFlux.pencil_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_norm_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+PencilTrace d7a144af34b095d72e77fa6ce02c904490106ee9d8cea84eb8d0fcacb27b6ff3 66aca22f529dba84c25515dd92e8e9f68643d976edf40414ff2c264c164b3191 4
+'Actual1655.EvenFlux.pencil_trace_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_safe_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+PencilUnitary 61d757ec3fe04e7c2ffa286606061e3526255923794ce37b397ea750d5f5bf8c cbc5066695300ac7cd0efb4f61b0178e05b0c0fb34b030d5c6cdb8141fbc2b8b 2
+'Actual1655.EvenFlux.pencil_unitary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.pencil_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PositiveBlock 22c867998e2e2956bc9d026d35b4502232c077965128a54d0b387a1e0fb5540b 007f58b01ae3c9433474950b0e626c9bef04cde48ec2f7ae4cd9dcfceb934335 3
+'Actual1655.EvenFlux.support_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.support_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.graded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearForm 2d41fd070ddd7772549dcc3257b7e11b3c11d05a5fdbbb5f77046ba6bf712331 2e4bd6a0dc3276611ca1e86a712e11b96c30a3ed5e5e79ff1ab108079a5410a7 9
+'Actual1655.EvenFlux.shear_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_plane_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_square_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearPerm 74efae8b149db1fef036df8a89160d448e57cb43cb5764bf628769c3377cc54f 43cf40221ef03b3887bb65122196a63aeaeab56c3cc9215e07b2f3e8b0b82389 4
+'Actual1655.EvenFlux.shear_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_positive_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.shear_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearRange 5eb142135669fdc6177a8d51aabb9f493ba8aa8e579e980be0453370d0bc98c7 70d41d2580bc7e7f4ee2891716e248d225733b24afd8f150b9f54f0c54b971d8 1
+'Actual1655.EvenFlux.shear_square_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearTriangle 3d9e860b7309e87a5496595b3b8409e231a6b0c2595052eda26dd2f6c6bf88fa 6c100b44b11ba9688d6285c5565f8adfa296bb04a977b3a4f32ca68ac8694e86 2
+'Actual1655.EvenFlux.triangle_table' depends on axioms: [propext]
+'Actual1655.EvenFlux.triangle_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearTriangleForm 83a2866350ad24d17239aefb654d56ff9c9057b9aef980331aff6e275733fb9a 6c3415e146309cafab77c1b95bbf3ca9bfa632e97e56cbdd4b5c480efa420cf5 2
+'Actual1655.EvenFlux.triangle_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShearTriangleSpin 30132882780d8f78c592ce2108f605fb746567f5d376df0491ee5b1f3e0828cc ea09d1f9a8a2e8f13c1fd7dc131cf095497672dad21d3b6db07e6d354349ed5d 5
+'Actual1655.EvenFlux.triangle_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShiftDifference b38769ee1f538d1e08638781e164942d9e9362a5e9fe211a307924499e0e0545 877780363b2699e7620e8ac8a52d6115500055d8ec9d9ee66bcf17162727bb7a 3
+'Actual1655.EvenFlux.pencil_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.undo_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShiftPencil f1065e01d00f59fdd54b3ffa4f66e81cffac5928d1f4d2c91baa1e2934234a52 ca383f9ab8507e32213a00457890e68cbf246d0b630f149d0dcea9f1f367f427 2
+'Actual1655.EvenFlux.gram_normal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.gram_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedAxes c5be8efe6d6ce99c4813171f9f978b3e6c64fd6233f52041e488310c798ecf2e 81a52ec9b4d614127629c2276d09b29c6ca45059d0cdc9c87c0958a039c97c50 3
+'Actual1655.EvenFlux.signed_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedCounts ba33e63373d6f8728f5f2cac093fdff073e312b3a850b2e3073a5c282cc3b7f2 cf4f01950bbb89c996b171de739537a67059c847cb68b181adfbf843616a8a9a 5
+'Actual1655.EvenFlux.nine_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.nine_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.rank_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.frame_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedOffset ac6fdc4834d2ce3372bd1b9e1c2567ad453943386956a51fc479d295ce60bac9 3bf3a75d476e499b1aba5e2e3054dd543746fcb448eb2a5ce9f3a1104409f594 3
+'Actual1655.EvenFlux.axis_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_site_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_intertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpinDefs ff89ab9eed7768bbc554752f2efcbe01cb825b40347e532023e51a90f1ad5228 0518b5468acd5cbad1a3a84670bed4c5fe20b57b453dab79a8c4fcff8db886e6 0
+SpinIso bf02fa83d6954276c55405be867dd92799d62985b56ec9312cfb833bcd2abca8 97e10fbcd636761b7859724fe09279dec84bcc31a8bed20b1fdcf149da0b0558 4
+'Actual1655.EvenFlux.SpinLift.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_lift_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_lift_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpinTurn 373b740795819ae3724fdf16e11b2338bf9ca567b55436e59f2ffcd103ae2655 eff35c201634fa09df9cb5a4d0b76d6a7820e6c491cd3efc9f5c50ce45f3cd48 6
+'Actual1655.EvenFlux.spin_turn_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_turn_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_turn_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_turn_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.spin_turn_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.quarter_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transvection 7ad89c956c47f954f42a72b1d38a850122d581d3d75cbb27ba49e7c0fa140437 f2d140deb892888397625cab35c8fe876302ed5d9a78e49001209022714a6ce0 1
+'Actual1655.EvenFlux.untriangle_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleIndex b2309a612e95e47d1c69a2462919079226acc3549ccd146f104a2076cf3be0a9 6ceb0cf2d8e06d4f25fb0b222cafb06aca127f15796310adb1bc2fafd3ea1bac 4
+'Actual1655.EvenFlux.triangle_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.thin_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleWitness 1e2d45066f85930966251d5fd2b3ebc8391282a9003142eb89c4bd6a144a095a f5b458fb4db67a9397dcb11e0ca9f8bfd31b07c45c7b51aa257098a67941802e 3
+'Actual1655.EvenFlux.triangle_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistChange 43f6f48692fc867f9c918fcaa93ef22b67121c1bd49ddad5c1afc33223bf8d03 f150cd388ace1d89e795bfb40fca8a9f61b26e1fac4107418cbff6f3b2345199 3
+'Actual1655.EvenFlux.twist_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistClock a3421cdd308aaea3bce32833d8c9f739266c509b7794b96b49af04f336e103ec 5ef6dd183f804d4967975b7de8fd3e7b801d3b14063db46e674e8938f7d7dc26 3
+'Actual1655.EvenFlux.twist_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistLift 72b335e4cbbf8095ff72cd52dc77e347869da0796431b22f3560b058309d641d abb7aba0915a62123fb5defebfd8b45cccbe507b8918e47c4e6b7df8341e51b8 4
+'Actual1655.EvenFlux.twist_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_lift_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistPairs bfaadf1b7d2a6c4ee98283fd1f30e5e82d53329b8a4bf1af4987182779e65a3d 412e006fbc53e74bc5b710b315c282bbe54568e17af6e17eb42034df4fb9942e 3
+'Actual1655.EvenFlux.twist_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistPath 583de2b2717dfc5756c9784b8c23ee52b5738b1e66876225e5c3f3afcf3d49a7 31609869c798aaed530291bec6efc30a846c31b0d2a7e9db29b9fd83fc7efea8 3
+'Actual1655.EvenFlux.path_table' depends on axioms: [propext]
+'Actual1655.EvenFlux.twist_star_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.untwist_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistReduce 4477993de07930d873a32383d5014f8dc76c1aaf573bbfbc9695e82ed6e3dd7f 51f050d291621bca2aa71be03a354cf68aec3f5e1fc239b9bd3e14c2c079a809 5
+'Actual1655.EvenFlux.tri_reduce_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.tri_reduce_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.tri_reduce_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_site_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.triangle_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistSigned 32959466677035f42c6bcf5c7b91c0f617e3ab2fdefa0c4c830d07b057ae7382 819b6e27cf9cc5435d2769e9caa3c10e6bcd3b7619603242c964bc071b613aeb 7
+'Actual1655.EvenFlux.twist_flip_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_flip_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_site_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_site_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_site_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_site_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.signed_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistTensor e891f44bff009233c477db882e5b95df00d4ad4bc0cb457b0b95beb059cb70af 9d228e92186a4e6f1644178c039f46dd09ad37cddddf962597661fc25e16ab5a 3
+'Actual1655.EvenFlux.twist_tensor_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_tensor_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.twist_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistTriangle 7121bec57b8faab0b38efed5c8da7a5564cdebdfd3d4b490b2b050ea1214b85f 87a05d6c49c962b8caee5068db81582ba9a4e88836f71f3fc3b91ec54392d4f1 1
+'Actual1655.EvenFlux.untriangle_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwistWeyl f91a4eaff568f8558a09a30055ddd8f31ff338202f84ff8f76a4d202bf9d25dd fa4bb1eeea672f0056c39dbd6ad6adfebd629cd4907ef0cffc422d1d2cc46860 2
+'Actual1655.EvenFlux.path_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Actual1655.EvenFlux.path_site_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 56 modules 199 audits
+check_permutations 775bd778037b8dbfa1aee7faf2a81758eb7727df6e2ba4cf2295a449a9565cbc
+labels=64 even=36 odd=28 matching=3 K4=1 path=12 triangle=12
+parsed_rows=24 signed_candidates=9216 oriented_solutions=72 rejected_single_flips=96
+check_estimates 7b6b81a646da1e7b108da67e556c3b230ddce6e687f2c7b8a4f344ff7711a3a6
+Positive spin weights 1, at least 129/100, and 2. Reversed grading and 03 controls rejected
+Four commutators and positive Gram identity passed. Wrong sign and missing term rejected
+path positive-block ratio at least 51157/10000000 > 1/200
+triangle positive-block ratio at least 73813/20000000 > 1/400
+complete positive-block ratio at least 9809/2500000 > 1/400
+Weak two-plane complete estimate and unaveraged triangle estimate fail at the cutoff
+check_winding 609177f38342f8290f4498281d146c565be259746efba015befbc669abd25f1e
+N=20 sites=160000 ordered Weyl rows=7680000 intertwined rows=640000 uncompensated cycles=8000 direction-2 central power corrected=I uncorrected=-I
+N=22 sites=234256 ordered Weyl rows=11244288 intertwined rows=937024 uncompensated cycles=10648 direction-2 central power corrected=I uncorrected=-I
+N=24 sites=331776 ordered Weyl rows=15925248 intertwined rows=1327104 uncompensated cycles=13824 direction-2 central power corrected=I uncorrected=-I
+PASS exact symbolic checks

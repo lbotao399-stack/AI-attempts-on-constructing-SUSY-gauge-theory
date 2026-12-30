@@ -1,0 +1,35 @@
+'WeakSchur.inverseDegree' does not depend on any axioms
+'WeakSchur.accounting' depends on axioms: [propext, Quot.sound]
+'WeakSchur.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakSchur.border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakSchur.product' does not depend on any axioms
+'WeakSchur.envelope' depends on axioms: [propext]
+'WeakSchur.gain' depends on axioms: [propext]
+'MarkedPatch.leakage' depends on axioms: [propext, Quot.sound]
+'MarkedPatch.detect' depends on axioms: [propext, Quot.sound]
+'MarkedPatch.Entry' does not depend on any axioms
+'MarkedPatch.kept' does not depend on any axioms
+'MarkedPatch.count' does not depend on any axioms
+'MarkedPatch.total' does not depend on any axioms
+'MarkedPatch.discard' depends on axioms: [propext, Quot.sound]
+'MarkedPatch.weight' depends on axioms: [propext]
+'MarkedPatch.sites' depends on axioms: [propext, Quot.sound]
+'WeakSpatial.failures' does not depend on any axioms
+'WeakSpatial.growth' depends on axioms: [propext]
+'WeakSpatial.twoSigns' depends on axioms: [propext]
+'WeakSpatial.trim' does not depend on any axioms
+'WeakSpatial.trimLoss' depends on axioms: [propext, Quot.sound]
+'WeakSpatial.seed' depends on axioms: [propext, Quot.sound]
+'WeakSpatial.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColourCoincidence.Tensor' does not depend on any axioms
+'ColourCoincidence.trace' does not depend on any axioms
+'ColourCoincidence.pairing' does not depend on any axioms
+'ColourCoincidence.turn' does not depend on any axioms
+'ColourCoincidence.axes' does not depend on any axioms
+'ColourCoincidence.contraction' depends on axioms: [propext, Quot.sound]
+'ColourCoincidence.safe' does not depend on any axioms
+'ColourCoincidence.subtractCost' depends on axioms: [propext, Quot.sound]
+'ColourCoincidence.selected' does not depend on any axioms
+'ColourCoincidence.charge' does not depend on any axioms
+'ColourCoincidence.activate' depends on axioms: [propext]
+'ColourCoincidence.selectedAll' depends on axioms: [propext]
