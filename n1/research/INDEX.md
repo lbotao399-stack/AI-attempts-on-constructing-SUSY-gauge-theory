@@ -660,6 +660,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source63_20261230`](post100_actual_physical_source63_20261230) | 25 | Actual physical source work after Map 1.40 — packet 63 |  |
 | [`n1/research/post100_actual_physical_source64_20261230`](post100_actual_physical_source64_20261230) | 31 | Actual physical source work after Map 1.40 — packet 64 |  |
 | [`n1/research/post100_actual_physical_source65_20261230`](post100_actual_physical_source65_20261230) | 37 | Actual physical source work after Map 1.40 — packet 65 |  |
+| [`n1/research/post100_actual_physical_source66_20261230`](post100_actual_physical_source66_20261230) | 35 | Actual physical source work after Map 1.40 — packet 66 |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
