@@ -1,0 +1,8 @@
+'U08Rect.actualDetMultistart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualFiberMultistart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualModeMultistart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualHeightMultistart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualGroupedMultistartL1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualScalarStartTelescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualRowStartTelescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U08Rect.actualRetainedGroupedTelescope' depends on axioms: [propext, Classical.choice, Quot.sound]

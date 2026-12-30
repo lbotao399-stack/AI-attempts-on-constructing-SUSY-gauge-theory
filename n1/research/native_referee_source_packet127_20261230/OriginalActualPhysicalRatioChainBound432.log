@@ -1,0 +1,3 @@
+'XuGap.OriginalActualPhysicalRatioChainBound432.actual_physical_ratio_chain_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

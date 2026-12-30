@@ -1,0 +1,7 @@
+'ActualU08RosterHeightCap432.actualPickedReadSignedDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualU08RosterHeightCap432.actualRetainedHeightPointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualMarkedRetainedHeightIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

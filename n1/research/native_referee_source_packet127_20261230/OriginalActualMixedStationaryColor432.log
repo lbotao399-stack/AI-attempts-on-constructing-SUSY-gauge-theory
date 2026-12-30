@@ -1,0 +1,10 @@
+'XuGap.OriginalActualMixedStationaryColor432.halfTurn_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedStationaryColor432.actual_colorTraceGrad_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedStationaryColor432.actual_stationary_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedStationaryColor432.actual_stationary_linear_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
