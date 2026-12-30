@@ -24892,3 +24892,371 @@ reports and 798 joint public checks. A separate
 `audit_replay.py --focused` produced the identical audit,
 SHA-256 `976202f744d0d581af62a221a54def201f554e59c909e42f5c34bfaced69fe27`.
 This resolves the earlier ambiguous process status.
+
+## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
+Task overlap-adjoint-20261205, U14 under Xu U1.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ae3440635784d00782ff093777e9a56336aede50)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/77bf96e6c42484dbd306731409c9aebd5c081540).
+
+[Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_regular_dec29.md).
+Every weak zero mode on the magnetic cube has a unique smooth
+representative with the prescribed edge transitions. The smooth,
+twice continuously differentiable and weak kernels agree under
+restriction and have complex dimension four. On their orthogonal
+complement the maximal Dirac graph has lower bound $\epsilon/96$.
+[RegularBound](n1/research/overlap_adjoint_20261205/MagneticRegular/RegularBound.lean) also gives
+the full punctured-disk inverse. This resolves the smoothness
+question for the reference operator. The stationary inputs and
+the interacting physical mass threshold remain separate.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticRegular/README.md) rebuilt the 51 new sources
+and one pinned dependency with `--trust=0` over the verified
+parent objects. All 200 reports matched. The two source records
+agree and the joint import passed. No independent review of this
+extension or score change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Two periodic matches from one history
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Task overlap-adjoint-20261205, C16–C17, U03 and U14.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ee5a2038812bce0b781bab5b3d7a113ee52cf5d)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2b26ed3bb899a56be87f0eabf45b35a00d3106e7).
+
+[Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_history_dec29.md).
+The inverse on the moving projected spaces is constructed from
+the free inverse. The two fits hold at each step and the two
+absolute sums at the terminal step are at most $2B_1+2B_2$.
+One pair of separated test cells gives a positive signed reading
+on the admissible magnetic patch uniformly over the admitted histories.
+The stationary field, its free ends, curl and link estimates,
+covariance and the two Taylor expansions still enter as inputs.
+Control of the interacting marked and unmarked measures and the
+physical mass gap remain open.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticHistory/README.md)
+with checked parent objects, one thread and `--trust=0` rebuilt
+26 local and ten imported modules. The 357 axiom reports matched,
+both source traversals agreed and the joint import passed.
+[The independent AI review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1491#issuecomment-8179763866)
+by Claude Opus 5.6 for Li Botao covers the earlier weak and smooth
+kernel identification, graph closure and auxiliary resolvent
+at `77bf96e6c`. This history extension has no separate review.
+No credit requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Finite connected rows and the signed patch error
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and replay.
+Task overlap-adjoint-20261205, C16–C17, U03, U14 and U15.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/79c4060ca55a74f74ebcfd7c6167781ded0637db)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c3f3ddd3cb6fa060ad3b248ad2deb3c992432107).
+
+[Derivation](n1/research/overlap_adjoint_20261205/overlap_magnetic_registration_dec29.md).
+For the stationary data of the preceding proof, collection of equal
+rooted paths preserves the whole graph and both absolute bounds.
+The number of paths per pair of ends is bounded in terms of the
+terminal side alone. The same finite rows work for the vacuum and
+marked bands. The error in the auxiliary residue tends to zero
+jointly in the mesh and the spectral parameter.
+
+Pulling the terminal indicator back through the remaining kernels
+keeps the sign of each intermediate error.
+[RelativeThreshold](n1/research/overlap_adjoint_20261205/MagneticRegistration/RelativeThreshold.lean)
+uses microscopic vacuum positivity, a marked representation and
+one-sided errors in the densities divided by positive scalars.
+This removes the need for a vacuum expansion in that estimate.
+The interacting stationary input, the marked representation and
+the uniform error estimate remain open, as does the physical gap.
+
+[Joint replay](n1/research/overlap_adjoint_20261205/MagneticRegistration/README.md)
+rebuilt 114 modules over the pinned objects at trust zero.
+All 625 reports, the two parent audits and the joint import passed.
+The existing independent review covers the earlier auxiliary
+kernel only. No score change requested.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · One local magnetic pair and the sector projector
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, proof and replay.
+Task overlap-adjoint-20261205, C16–C17 and XuGap U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bce718c60d71b846f010c6109ba862bd52e1c756)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d7d37e67d26fca80e5a6376e4751944a94a7ece4).
+
+[Calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_local_dec29.md).
+The mesh is chosen before the delay. The error at every finite
+truncation is at most $m^{-8}/4$. For the exact forward densities
+every intermediate signed error vanishes. One marked integral
+equality then suffices on the patch. Dividing by the vacuum and
+both physical test integrals cancels the explicit $m^{-8}$.
+
+At most $\dim_{\mathbb C} E+1$ rotation and variation tests
+recover the scalar without a bound on the contact coefficient.
+[The sector theorem](n1/research/overlap_adjoint_20261205/MagneticLocal/LocalGap.lean)
+takes the cutoff before the period. It gives a common positive
+threshold for the vacuum projector and invariant mass under the
+interacting, comparison and continuum inputs. The recurrent
+stationary expansions, equality of the two patch readings,
+physical Ward comparisons and continuum field construction remain
+open. The lower bound on the scalar is not a value of the gap.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticLocal/README.md)
+rebuilt 16 modules and 50 reports at trust zero over the pinned
+114 modules and 625 reports. Both source traversals and the joint
+import passed. The earlier review on #1491 concerns the auxiliary
+kernel. No separate review of this extension or grade change.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A magnetic comparison at one held field
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e2ca93fa6260d0a4f10d4a8a58a898a9644dbbbf)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6a63971479d1b14e2dfd83573407fb0af2268a69).
+
+[The centered substitution](n1/research/overlap_adjoint_20261205/overlap_magnetic_fermion_dec29.md)
+carries the complete microscopic vacuum and marked vectors through a shared
+tag law. The contraction in degree $d$ costs $(e^z/L)^{d/2}$ for wave $z$
+and blocking ratio $L$. All empty readings are preserved after integration.
+At a single held field satisfying (5), the same reduced determinant and
+stationary scalar cancel. The two original physical cell integrals then
+give (7), with the noise loss only at the last step.
+The interacting bounds (5) along the selected cutoffs, physical comparison
+and continuum sector data remain open. No unconditional mass threshold.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticFermion/README.md)
+rebuilt 11 transfer modules, five link sources and their joint import,
+306 standard axiom reports at trust zero. The 130 local predecessor
+modules passed a separate rebuild over pinned earlier objects.
+No independent review of this extension or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · An interior magnetic pair from the unmarked vector
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Task overlap-adjoint-20261205, C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e1fb8118ffb04275ae5ba4164b797757c8d67a3d)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/21a4de8f0bf85dda1473e93f7c85fe6321e6b926).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_comparison_dec29.md)
+reduces two changes of paired rows to single differences against original
+rows, including at zero vacuum overlap. Four raw insertions carry the exact
+unprojected minor. The unmarked bound and the stable mesh then give (7)
+on the interiors of the two cells. The actual tagged path law returns the
+microscopic Haar marginal. Given the unmarked estimate and (8) on P,
+the last noise step gives the positive physical bound (9).
+The antiperiodic increasing-schedule result alone does not prove (8) on
+the fixed-ratio magnetic law. Those inputs, physical comparison and
+continuum data remain open.
+
+[Replay](n1/research/overlap_adjoint_20261205/MagneticComparison/README.md)
+rebuilt nine modules and a joint import over the pinned parent at trust
+zero. All 123 declarations and the additional joint report passed.
+No new independent review or score change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A fixed ordered net for the magnetic repair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Task overlap-adjoint-20261205, C16–C17 and Xu U14–U16.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/953e1c88fb66a36c0d3bf277df2e40d42eef8581)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d22f3643b4656812bb1a71e87fd1f4a8744b147).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_repair_dec29.md)
+chooses one finite list before the common A/P fit. The magnetic
+cocycle produces signs whose edge values can be read at the
+boundary. Complete sign orbits in contiguous blocks preserve
+the first successful block. All its successful variants induce
+identical links, even at ties. The single-interior-site
+counterexample to unrestricted covariance remains valid.
+
+[The clean replay](n1/research/overlap_adjoint_20261205/MagneticRepair/README.md)
+checked 301 upstream and 101 new reports plus four joint reports.
+The written discrete face extension gives the feasibility input
+of the Lean induction for the November subdivision. Neither equality
+with an arbitrary earlier A fit nor the interacting hierarchy
+follows. No new independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Localized rows in the magnetic pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/8a6e0936422afb677b513e803338af8a642f0d0b)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/714fc86752a44166d55052c1f62a73a332829864).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_localization_dec29.md)
+places the two inserted slots on one history with the original
+microscopic Haar marginal. The mixed difference of four signed
+readings equals the integrated positive error. A change at level
+$u$ with ratio $L$ costs at most a constant times $L^{-15u/16}$
+relative to the original compensated partition function under the
+single and joined bounds in §4. Both single differences enter
+the joined forcing. The choice of $u$ precedes both limits.
+
+[The replay](n1/research/overlap_adjoint_20261205/MagneticLocalization/README.md)
+checked 172 declaration reports and five joint reports at trust zero.
+The interacting single and joined estimates on the periodic magnetic
+history, its unmarked estimate and calibration, and the common
+physical construction remain required. No new independent review
+or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · A separated four-column reading on the magnetic patch
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/94d69593422238b784a8203087e6c1f363996e33)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b2427443813178173001a30717c1526ecaefb528).
+
+[The calculation](n1/research/overlap_adjoint_20261205/overlap_magnetic_separated_dec29.md)
+uses the six minors of two columns among four to obtain a signal
+on four mutually separated sites from the unmarked graph bound.
+At a held field the full complex reading equals the original
+history integral. A chain joining two arms costs more than $L^k$
+links at level $k$ counted from the terminal side. One additional
+length moment and convergence of the individual columns at a fixed
+level suffice for the comparison in the original mass units.
+
+[The replay](n1/research/overlap_adjoint_20261205/MagneticSeparated/README.md)
+checked 101 declaration reports and five joint reports at trust zero.
+The unmarked and calibrated interacting estimates on P, the common
+physical tests and continuum hypotheses remain required. No new
+independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 29 December 2026 UTC · #305 · Exact loss of the unmarked fourth coefficient
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d7da67de4e5460aeb47d1298a4692f2a9553f5bf)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d93fafc0ec8444e7d01b46742bdf3bb0575fbfe0).
+
+[Equations (1)–(7)](n1/research/overlap_adjoint_20261205/overlap_magnetic_loss_dec29.md)
+split the loss of the two-region trace into positive squares using
+the original unmodified density. Each single loss resolves into
+a placement variance and the contribution of the discarded output
+slots. The exact product retains the scalar eigenvalues, wave and
+spin multiplicity. The last noise factor cancels at one held field.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/MagneticLoss/README.md)
+checked 117 declaration reports and six joint reports at trust zero.
+The unmarked patch estimate, uniform bound on the signed sum,
+physical identification and continuum field inputs remain open.
+No new independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 30 December 2026 UTC · #305 · A strict contraction from the original magnetic noise
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/35f2eb7f3fb264aafb2dac161aec0d4f4ce51ab1)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f29c02b04ef394e54e0b55aed1e2267f9b835756).
+
+[Equations (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_magnetic_turns_dec30.md)
+use opposite single-site rotations, including the seam, to pay a strictly
+positive fourth-coefficient loss on both separated regions. The estimate
+uses the preceding noise at each interior level, with raw fine arguments
+for the fermion rows. Under a linear lower bound on the noise strength
+the signed sum differs from the explicit harmonic sum by a nonnegative
+amount bounded uniformly in depth.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/MagneticTurns/README.md)
+checked 120 declarations and eight joint reports at trust zero.
+The remaining signed bound on the fitted history, the unmarked estimate,
+physical identification and continuum hypotheses remain open.
+No independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 30 December 2026 UTC · #305 · A root gauge obstruction and a local correction
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/2d385d748e198a5185106a8f8ba2905b2cb6c203)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/94c14a2abcd4078fc01887e91be7fba50dd81c52).
+
+[Equations (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_magnetic_root_noise_dec30.md)
+give a logarithmic lower bound on the sufficient signed cost of
+Turns under the explicit matching and growth assumptions. A centered
+Poisson solution minimizes the longitudinal variance. A range $R$
+correction has squared energy error at most $15/R^2$ at every period,
+and the physical excess is summable with logarithmically growing radii
+under the stated lower bound on the noise strength.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/MagneticRootNoise/README.md)
+checked 115 declarations and ten joint reports at trust zero.
+The transverse variance, changed physical rows and integrated
+history remain open. No independent review or grade change.
+Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 30 December 2026 UTC · #305 · Signed cell transport and both occupied Gram inverses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, derivation and replay.
+Adjoint overlap C16–C17 and Xu U03–U04.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/3518492c72dfc216510ae240ce2298cc3451d766)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/639e93ce3709949969ff12ab8c36b0f7694e4bbe).
+
+[Equations (1)–(10)](n1/research/overlap_adjoint_20261205/overlap_signed_cell_dec30.md)
+retain the deck character and opposite native spin bands at each
+field pair. At endpoint rate $b/L^3$, conditional on the real free
+frame and the stated loop, segment and graph bounds, the two
+completed Grams have inverse bounds $2C'L^{14}$ throughout
+$(B^2+1)L^2|\omega|\le 1/2$ when $\delta L^{56}\le\varepsilon$.
+The measured tree and smooth fourfold column have separate
+normalizations. Their projection sequences cannot be interchanged.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/SignedCell/README.md)
+checked 556 declarations and 30 joint reports at trust zero on
+590 pinned dependencies. Both source traversals and the second
+log parse agreed. The matched free frame, connected supports,
+integrated history and physical gap remain open. No independent
+review of this extension or change of score. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 30 December 2026 · #305 · Exact inverse for the native smooth occupied pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17 and Xu U03–U04, input `c449a7957e4eb68068ccabfe700c876afbed59f9`, [proof at 177c4cb7d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/177c4cb7d12b2a354af9a9b7d211e5e0b7dd2b32/n1/research/overlap_adjoint_20261205/overlap_free_angle_dec30.md) in draft #1491.
+
+The fine principal plus entry determines the coarse vacant spin after subtracting the nonprincipal graph. At zero momentum the principal occupied space is minus spin. Solving that equation directly gives the same two inverse identities and bound $BL$ for all odd entering widths $M$, odd block sides $L$ and output widths $LM$. This supplies the free hypothesis in signed cell (7). Both signed Gram bounds now require only the stated loop, link, wave and graph bounds at $\delta L^{56}\le\varepsilon$ for the smooth family. The measured one-box family, integrated source history and unconditional gap remain open.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/177c4cb7d12b2a354af9a9b7d211e5e0b7dd2b32/n1/research/overlap_adjoint_20261205/FreeAngle/README.md) rebuilt eight modules and their joint import at trust zero. The 259 declarations and 25 repeated reports passed with 607 digest-checked donor objects. No new independent review or grade change. Keep #305 open.
+
+### 30 December 2026 · #305 · Both Gram logarithms of the native occupied transfer
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17 and Xu U03–U04, input `42a81928e1875a6eeb373e76d745aff12588e321`, [proof at 0d956f526](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d956f526ebf4229ec37bd2ccce2783640316cad/n1/research/overlap_adjoint_20261205/overlap_signed_pressure_dec30.md) in draft #1491.
+
+Interpolation from the identity keeps the curved inverse estimate uniform on the closed real interval. The two padded determinants have the same positive square root. The retained trace counts two spins and three colors in each fine and coarse slot, giving the factor $3(L^4+1)m^4$ in the absolute logarithm bound for block side $L$ and coarse period $m$. The estimate holds under the stated loop, straight segment, wave and graph caps. The Gram root gives the modulus, with a positive coefficient in the paired quaternionic orientation. Link supports, normalized integrated histories and the unconditional gap remain open.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/0d956f526ebf4229ec37bd2ccce2783640316cad/n1/research/overlap_adjoint_20261205/SignedPressure/README.md) rebuilt five modules and their joint import at trust zero. The 82 declarations and 30 repeated reports passed with 615 digest-checked donor objects. No new independent review or grade change. Keep #305 open.
+
+### 30 December 2026 · #305 · Spin comparison with the two original occupied denominators
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17, Xu U03–U04 and U16, input `49cdb6d6257a9a17110e5b8d2d4a21ad40a9c213`, [proof at a0619ce2f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0619ce2f86c6de22d692ff1e5035e1a0d22b890/n1/research/overlap_adjoint_20261205/overlap_signed_change_dec30.md) in draft #1491.
+
+For fixed odd block side $L>1$, the smooth occupied scalar changes by at most $C_L m^4 e^{-bm/L^2}$ in logarithm under a spin change at coarse period $m$. The full sum over geometric scales tends to zero with the initial period. On common regular fields the normalized densities differ in $L^1$ by at most $2(e^d-1)/(e^d+1)$ for this summed error $d$, uniformly in depth. The common weight can have zeros. The proof includes strictly positive Haar mass of the regular domain and both denominators. The history statements take zero incoming graph at each step. Extending the one-step bound to the stationary graph, the other spin-dependent factors, marked sources and rough histories remains necessary for the physical ratio and the gap.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0619ce2f86c6de22d692ff1e5035e1a0d22b890/n1/research/overlap_adjoint_20261205/SignedChange/README.md) rebuilt twelve modules and their joint import at trust zero. All 224 declarations and 50 joint reports passed with 620 digest-checked donor objects. No new independent review or grade change. Keep #305 open.
+
+### 30 December 2026 · #305 · Spin change through the incoming stationary curvature rows
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17, Xu U03–U04 and U16, input `62496c52042af2db01df9e668d476e93558a40d8`, [proof at fff186eff](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fff186eff25a3de067d29ae7b195b1d554ece17a/n1/research/overlap_adjoint_20261205/overlap_stationary_spin_dec30.md) in draft #1491.
+
+Under the primitive stationary estimates, use the same degree-one and degree-two coefficient lists at every incoming level for both spin choices. The based curvature identity $8\|k(U)\|^2=2(3-\operatorname{Re}\operatorname{Tr}\operatorname{Ad}U)$ controls local marks directly from adjoint defects. Winding marks use half the exponential row weight. This gives the rooted graph change and extends the normalized regular comparison to nonzero incoming graphs at the physical widths. The common weight can include the original finest Wilson and collar density. Both denominators are strictly positive. The $L^1$ error is bounded by $2(e^{d_m}-1)/(e^{d_m}+1)$ with $d_m$ the sum of (4) over all geometric scales, tending to zero uniformly in depth at fixed admissible parameters. The construction and matching of the physical primitive inputs, the remaining spin factors, marked sources and rough histories are open. No physical gap follows.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fff186eff25a3de067d29ae7b195b1d554ece17a/n1/research/overlap_adjoint_20261205/StationarySpin/README.md) rebuilt ten modules and their joint import at trust zero. All 121 declarations and 56 joint reports passed with 1,784 digest-checked donor objects. No new independent review or grade change. Keep #305 open.

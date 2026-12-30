@@ -1,0 +1,77 @@
+{
+  "donors": {
+    "count": 607,
+    "objects": "c9c6bee0cde2614b95cfefd0d1ffa4218ada03348e900a50de788311ceed75c1",
+    "sources": "0e8a4a7872040214a591459ae205b1b5ea6fcd05a84ce5d07fe7c4e95726591d"
+  },
+  "input": "c449a7957e4eb68068ccabfe700c876afbed59f9",
+  "modules": {
+    "FreeAngleAlias": {
+      "log": "eb38c8c7840b0fdf4e57c091d10fb333e9a34bc520bdf67a1979918be000b6d9",
+      "reports": 31,
+      "sha256": "ffb1f3d0c39d2ca7ad767e6ee6940b3d69ea5b55e75ba8f10332a7ae304dce52"
+    },
+    "FreeAngleBound": {
+      "log": "3a1a01c17718a77983a3f2fe273cd3bdaf38b3e35f3cbd2918eb0aabdcf524b4",
+      "reports": 41,
+      "sha256": "fbc0d36234a1a8e79d01f66ebf995a7b65f9fac30e6291dc7c511203dd9319ff"
+    },
+    "FreeAngleFold": {
+      "log": "ca6ff53bea92a2cd440074527fef41e5a9011cdfb642bfc3e4b121b61ef4e838",
+      "reports": 30,
+      "sha256": "ae14e9c8b877f93fa741ce4761133fd755bda07d786b10456106adcaa0847925"
+    },
+    "FreeAngleFrame": {
+      "log": "47fc0932d9af2d7173b9c49fe675bea40b98005ad50982283f64774aefec7636",
+      "reports": 15,
+      "sha256": "4d805175e4922a78f9ad8ea7b055253ba125497f1bf146753e323cc237785be9"
+    },
+    "FreeAngleOutput": {
+      "log": "452f84376a827ff219150ab63289306fae549658ff00e6bcd1f3c44043bb1478",
+      "reports": 31,
+      "sha256": "bfccbd9f13540b3b1aa978e7e7f4c69d008329fb293c7ecc6c9da6c661432751"
+    },
+    "FreeAngleSolution": {
+      "log": "83b7046ce7a3c4093905d578cfa0cb76d17f830ecd3bcd90dce3a9554cd3b177",
+      "reports": 28,
+      "sha256": "a0ae757f136e41bafda9dd8a6361fca0c66e6830be4b70af8956ae02dce51e34"
+    },
+    "FreeAngleSpin": {
+      "log": "0749a1b354a2869ca92660ae86377a85840729d2bd64f220d7ab9369b6076bca",
+      "reports": 48,
+      "sha256": "bd38560fe6bbfae734de0d1ff364a51d717a204f379a3d84d262aab72598f3fe"
+    },
+    "FreeAngleWaves": {
+      "log": "43216faa870e5158c82bd6a47d07ec922c51861f2adfce2265b867da489e0ce2",
+      "reports": 35,
+      "sha256": "6305853bc110ce4152bf3b42036e42ca187d6cf8e6af8249ccc7ad5f55f99756"
+    }
+  },
+  "query": [
+    "graph_grouping",
+    "amplitude_inverse",
+    "amplitude_sum",
+    "filled_graph",
+    "filled_origin",
+    "mode_grouping",
+    "mode_bound",
+    "complete_read",
+    "solve_modes",
+    "recover_bound",
+    "mode_inverse_bound",
+    "waves_left",
+    "fine_diagonal",
+    "coarse_diagonal",
+    "smooth_aliases",
+    "joint_projection",
+    "joint_transfer",
+    "joint_output",
+    "inverse_on_range",
+    "joint_inverse",
+    "rotate_inverse",
+    "smooth_frame",
+    "smooth_grams",
+    "smooth_threshold",
+    "smooth_isomorphism"
+  ]
+}

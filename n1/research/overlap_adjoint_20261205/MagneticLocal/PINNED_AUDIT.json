@@ -1,0 +1,111 @@
+{
+  "branches": {
+    "MagneticRegistration": {
+      "audit": "39aad6783ddfc8b887e49256537ce6e354d8ca8da5717b3619f011a63295298d",
+      "driver": "56678f6a9c60cbf04d097538a9615a0761953d63f646fbc460de0d811fbe9d86",
+      "inputs": "174b0104f57f0d710c4da3d6629378af98d6a34a259244c23262f2d4e1d18bb7",
+      "manifest": "99bc4e977b345b87e264093a415df95a2dbd3f462c0827046aa2fb72eec8c454",
+      "modules": 114,
+      "reports": 625
+    }
+  },
+  "input": "bce718c60d71b846f010c6109ba862bd52e1c756",
+  "modules": {
+    "ExactBonds": {
+      "log": "1f3745e16d3dc57a94ce532cf8a9991d18314102a654ab5e7d88c56b509d6e71",
+      "reports": 7,
+      "sha256": "dcb0fc7ddfffe739e7be946fc2e4aaf1c053ad12f65aa79e8f71b9bb271b6b2e",
+      "source": "ExactBonds.lean"
+    },
+    "FiniteOrbit": {
+      "log": "335a1a0ac0e566078aa3f59b331a44ec8ea21fad1b131a3e1ed93438b66be8b7",
+      "reports": 1,
+      "sha256": "c5a500f5e5214cc2486d639a97d62233cf729c0bbd00b5fde124d35a53039f4a",
+      "source": "FiniteOrbit.lean"
+    },
+    "LocalGap": {
+      "log": "ea86a64047368e64ce9335fe202c26a3a40d4fff597317dafabf5b706120057b",
+      "reports": 1,
+      "sha256": "4d8dc0a1ac83ae24489f53b78e3427acbbfb130a90489efbe7db9143ef89b57b",
+      "source": "LocalGap.lean"
+    },
+    "MeshColumn": {
+      "log": "615169c9a8082043f4e2a0ef1017efdc21d52efc9c19e766b539f0a386c0c171",
+      "reports": 4,
+      "sha256": "4361a380be89b73fb01638988d198a47156db9ba4f2439e90bf450ec55678b5d",
+      "source": "MeshColumn.lean"
+    },
+    "MeshDelay": {
+      "log": "ad8e78ceee48e56922e9c8904a58f780daa1d9dadbc1da8e393e2966dfde2c43",
+      "reports": 2,
+      "sha256": "62b3a8a81f4cd27b3f1eaf0b5f1b2ed1375d038936c6c65c1c6e02f7b256cedb",
+      "source": "MeshDelay.lean"
+    },
+    "MeshError": {
+      "log": "c4f4f77f145004588c6c0eeb83fe7bcb5bfddce267b50002b35de90d938798b0",
+      "reports": 4,
+      "sha256": "2ad2354c3ab90b77b6cefc953fd572cf6c0af1fc265daa267229bdc482166fae",
+      "source": "MeshError.lean"
+    },
+    "MeshMass": {
+      "log": "6dbf69a98280bcf14de74333385306ddea7d041f4f5f48723be601f5c9806c08",
+      "reports": 6,
+      "sha256": "9a883c27f7c85c5a9c2afa7a8ff69a7555c1e5b43610c9c68240a7bf024dae7b",
+      "source": "MeshMass.lean"
+    },
+    "MeshMatch": {
+      "log": "c0668bedda31e61a7ca0e1a2a00b292feab1af7b9411cd610478c54ff95ff4b6",
+      "reports": 3,
+      "sha256": "729fa82266833f12ae409437f97630dac4709254dec8e5316d299c18f4315fd7",
+      "source": "MeshMatch.lean"
+    },
+    "MeshOrder": {
+      "log": "6444e2c9e6b9e93dd5528fe7ac5ae592073b8cea5a41bc0fac1353102b368fda",
+      "reports": 4,
+      "sha256": "f1d8728f7b2b3f98a7c7470b13b1082dd159d06cc2be82061e589e8739282076",
+      "source": "MeshOrder.lean"
+    },
+    "MeshQuotient": {
+      "log": "f74cfae7013c7d27eee628f931ea8438287cf8ea9d3642def6e99d790bdd991a",
+      "reports": 2,
+      "sha256": "c61bb5a8d9045fea2c11c47cf56be2e23b4d3d44f559378b58711150c77532b6",
+      "source": "MeshQuotient.lean"
+    },
+    "MeshReading": {
+      "log": "5bfc90c2e5d96e52ee6460cbdc3ac42017e063d2587c6b6baf0d913d115f89cc",
+      "reports": 1,
+      "sha256": "350ac1a808419ddc2ba7891303eade96fef9f4a4ec2a34586874c924b2dc6627",
+      "source": "MeshReading.lean"
+    },
+    "MeshScalar": {
+      "log": "bddf93b32ca25640da2c5962cb4b4ccebe6311fbccd209cb2de7a6e02875aed3",
+      "reports": 3,
+      "sha256": "496d53e4677696e53bfebee5f5a6f19c6199fd7a1fd98d2db43ea28d188d9234",
+      "source": "MeshScalar.lean"
+    },
+    "OrbitLimit": {
+      "log": "90de4a22717e918a559c3115fb0c4983d7ce8ef1ced5d98272a00b0301a4f087",
+      "reports": 3,
+      "sha256": "ef3c174bc5f09c72ed46fa0babfe4c7d1df27f716cd0f0f42e6ed6bb60e5788e",
+      "source": "OrbitLimit.lean"
+    },
+    "OrbitRows": {
+      "log": "2b90e1a6f3110e23a4db3af50ec5f5f37849e579adbd56be4bff30f013c1c784",
+      "reports": 3,
+      "sha256": "6fd29ffc1bc50282e63eb6a1dc869fdc2ea36a0c7c415cde73c34d10a20a5a47",
+      "source": "OrbitRows.lean"
+    },
+    "OrbitWeights": {
+      "log": "67b1435b387f5eefbd069fe1b0b72d074d5cf943cad4fbaea15130a06d1eabcf",
+      "reports": 5,
+      "sha256": "ebe2c6181bf2e07a584243274aa43d784c8c5ed3e15c99171943ec6aaf3c1361",
+      "source": "OrbitWeights.lean"
+    },
+    "StableChoice": {
+      "log": "54cdb02f7235a9674f7d0f414534fc06d1625549349cf394b6054403080c68d4",
+      "reports": 1,
+      "sha256": "b48077a5e5e94857ac5b9dc85cdf56ac5b2689c877fab09e0da4881cebd5fbf3",
+      "source": "StableChoice.lean"
+    }
+  }
+}

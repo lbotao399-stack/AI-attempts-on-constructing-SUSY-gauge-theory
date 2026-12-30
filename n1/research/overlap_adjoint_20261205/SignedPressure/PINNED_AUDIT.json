@@ -1,0 +1,67 @@
+{
+  "donors": {
+    "count": 615,
+    "objects": "e628a0ca3645b8aded80a7538f8bf7dcf4428653d0b98661e512ab205bcee1f5",
+    "sources": "4cbc1ec669376cc81ed21aca362932b341af059562da6a930de60d30d85eae85"
+  },
+  "input": "42a81928e1875a6eeb373e76d745aff12588e321",
+  "modules": {
+    "SignedPressureAmount": {
+      "log": "fc3a185b82f80cc0bfe07d61eb4babeda87d9f4824647b53b6f6c2c7b19240df",
+      "reports": 16,
+      "sha256": "10c9f82c3b5cdfd4e197d5f01b47464c5a92c4efacb5a77ed9006923429b7086"
+    },
+    "SignedPressureKernel": {
+      "log": "82c7f3bdc3d34dd16a010aac3b020589729118db6a4ae488eb7c097669597f24",
+      "reports": 20,
+      "sha256": "1905954a58d3178c872c8a51523c199cffaf9d72eaa6ec675326fcebc4f1ce9d"
+    },
+    "SignedPressureLift": {
+      "log": "e03c445836de73ffc73d3f818ba74523d3f74455d5686da5236a2bfc355d7a4d",
+      "reports": 16,
+      "sha256": "81eb03d8ae9c942d7dcdb0aa9ac0fbcd0da3f96267f768f9d263f8761e06f5e5"
+    },
+    "SignedPressurePair": {
+      "log": "148806a5e4305ac2a4fa0fca441620cd1fdb851de0da1cad67ab09a93fe25743",
+      "reports": 12,
+      "sha256": "dbaf9c049ab5fece64b80e44a04552f4e0be6b371344c5d109f64380afd13133"
+    },
+    "SignedPressureSegment": {
+      "log": "53ae37acfd2dcbe303d1721546f719c0708269189f463492bb22123ce13fe8b2",
+      "reports": 18,
+      "sha256": "1bdd9a582586a19aceceae05a34d042926c7a088157aa30a41c66905bfd87102"
+    }
+  },
+  "query": [
+    "unit_eigen_lower",
+    "gram_segment_inverse",
+    "gram_segment_bound",
+    "raySlope_integral",
+    "gramLog_spectral",
+    "gramLog_trace",
+    "gramLog_re_diagonal",
+    "gramLog_self",
+    "gramLog_det_real",
+    "log_kernel_bound",
+    "Regular.segment",
+    "Matches.segment",
+    "GramComparison.ray",
+    "GramComparison.logarithm",
+    "GramComparison.logdet",
+    "CornerFrame.positive",
+    "corner_comparison",
+    "PairData.comparisons",
+    "PairData.logs",
+    "trace_cycle",
+    "log_pressure_equal",
+    "log_row_zero",
+    "PairData.pressure",
+    "smooth_op",
+    "log_operator",
+    "retained_count",
+    "physical_count",
+    "retained_trace",
+    "PairData.absolute",
+    "smooth_pressure"
+  ]
+}

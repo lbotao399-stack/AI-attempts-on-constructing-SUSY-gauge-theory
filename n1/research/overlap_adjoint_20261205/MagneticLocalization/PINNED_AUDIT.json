@@ -1,0 +1,96 @@
+{
+  "input": "8a6e0936422afb677b513e803338af8a642f0d0b",
+  "modules": {
+    "LocalBound": {
+      "log": "99f7d68c4b7f11daf2b8defff7c4b00d81637528780013b58361f3213ea89f2e",
+      "reports": 13,
+      "sha256": "e970c8e3ae99ebd1d8f434e4c648783d9afe3854fbcdd754574ec7b7d4e11bd0",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalBound.lean"
+    },
+    "LocalDifference": {
+      "log": "39f31424b71e9d9f1963e511b572d7ad1f0209019fb4076ea9f2e3ee8099dc02",
+      "reports": 7,
+      "sha256": "128bb57dd8731c6f40c9ad2316a01808119cb1436bdc8653e063788327147248",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalDifference.lean"
+    },
+    "LocalEntry": {
+      "log": "b4219f27914dfd5401e58a3b53635d9951a175af2224423e91eaec9a06038b6d",
+      "reports": 9,
+      "sha256": "7c620e37f5925b3a657f4916bfda56d345a6b38c99bb3338770ebb6be5ad350a",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalEntry.lean"
+    },
+    "LocalFour": {
+      "log": "c335c3d53b6c502c21844e3af65ece16a66ad7851e9990f02d864ca1dd86e652",
+      "reports": 21,
+      "sha256": "af62235d7aed3125ed3d8dc70055a78331267a147eea38b1d02ba3ff36c7bcd3",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalFour.lean"
+    },
+    "LocalJoint": {
+      "log": "3efea58296da361ccbd74310a2977770f21e9e48c282b113df54348b6ddcbbb1",
+      "reports": 5,
+      "sha256": "9257b8de3841abbc84cbc09a2bbde63947269de2c14e98a8e62892b578aa7cde",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalJoint.lean"
+    },
+    "LocalMesh": {
+      "log": "ed9c8747717eec0098f5e8e9a0ec09ea9aad7b611e7150b030036118e7cb6017",
+      "reports": 13,
+      "sha256": "b608c64ab1fc17a9c28b8b6149afbb5cb8efc2194a9fbc65370b2a19538cde09",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalMesh.lean"
+    },
+    "LocalProbability": {
+      "log": "2857dfd66988fe7406234cb095ffce6066323c118b2ab325f95405b82b1c544a",
+      "reports": 10,
+      "sha256": "f03c295720a588a7c1d679a3f659541a1bab86fcaf6710829acdc45ec21b8111",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalProbability.lean"
+    },
+    "LocalProduct": {
+      "log": "737b09508bee4f219a38611c09eeb68e01764ac8e3d0532f64c953a8bfadf5d6",
+      "reports": 14,
+      "sha256": "89a2d7cd7dea41b361b06c21f74df87b81df17e194fcd9d696b18f7489ef3b48",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalProduct.lean"
+    },
+    "LocalRate": {
+      "log": "b57f7d4be7eb42ae970cc959aa6c4d3dc145d8ab28718709d43e4912b0f6fe53",
+      "reports": 19,
+      "sha256": "d97336bb15a836b656382992bc6bac433fc75f0d13ad4b38b8bef684dea46e55",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalRate.lean"
+    },
+    "LocalStencil": {
+      "log": "75010c2c201f6e7d487336fed65129c3f02cd1229a5aa2186e1ef4d366dcbfe5",
+      "reports": 19,
+      "sha256": "49b674d77517d97d431fe1032fe2dfff2ac5c991598f05c812774e0d16341540",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalStencil.lean"
+    },
+    "LocalSwitch": {
+      "log": "36d0fa64c13cc254e453c6fa6bf9a384822b107e9d18b3db9f57dca73ff6ca10",
+      "reports": 5,
+      "sha256": "8f12881d6bbbbbdf2496114a52d41ad4677f2c367d324e44f79d5d0745c0c354",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalSwitch.lean"
+    },
+    "LocalTrace": {
+      "log": "7d31256ea1d3a45642660c7497322c8ecf41b5d4fb89c12d55d134a30bbe6e10",
+      "reports": 12,
+      "sha256": "0f2434db45dde2f8219ee3e3f39a5452a9556793966a7e5c0e16a707c432065a",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalTrace.lean"
+    },
+    "LocalTurn": {
+      "log": "3945952d2ceb7f2baeb8f3473731664ea6229683db3c2a3586c936f7819354d3",
+      "reports": 25,
+      "sha256": "47bc432a93a78ebca035eedf374778a18a85b4fc43761564def5abf2fb6cbdd0",
+      "source": "n1/research/overlap_adjoint_20261205/MagneticLocalization/LocalTurn.lean"
+    }
+  },
+  "parent": {
+    "audit": "15acb4025bf9730c725239abef79b3d9d3fca8f503cf5c93e647bf74bf2cbe6e",
+    "cache": "8558afd2876761bd6b68d619d3624274d28b1200c7e2b3d5cccf9d2df6a99c97",
+    "driver": "49fe0b074be25a5b11392e6ab86fa602b62f15a430f07491a793d772ce5f7704",
+    "fermion_audit": "c19c460509f9088f0fc229d5a85d2cd7f80f759d74d6995fd2e8ee85d2aa62e7",
+    "inputs": "a4ca28999ca36f5151a8cec986a9d501935e80c9d590d8c4b8de6172f1499906",
+    "joint": "ada2b216c6109d1903714371d8896a2b6a45dc04cbebf613add1e15ac6e52c54",
+    "manifest": "cd90d3b8841ecc4289fb633375af81d94e291095d4cd6bbc4c59c9efd734b2c8",
+    "modules": 9,
+    "reports": 124,
+    "revision": "e1fb8118ffb04275ae5ba4164b797757c8d67a3d",
+    "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)"
+  }
+}

@@ -1,0 +1,176 @@
+"""Replay the one-row comparison on the original magnetic history.
+
+The default builds all predecessors. To reuse the recorded author build,
+supply --fields, --sector, --limit, --local and --fermion together.
+--sources-only needs no Lean binary. Requires Python 3.12+ and Git.
+"""
+from __future__ import annotations
+
+import argparse
+import graphlib
+import json
+import os
+from pathlib import Path
+import re
+import runpy
+import shutil
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+REV = "e1fb8118ffb04275ae5ba4164b797757c8d67a3d"
+MANIFEST = "cd90d3b8841ecc4289fb633375af81d94e291095d4cd6bbc4c59c9efd734b2c8"
+FAMILY = "XuGap.MagneticGrid.Centered."
+GAP = "XuGap.EnergyUnits.gap_of_switched_rows"
+
+
+def require(ok, msg):
+    if not ok:
+        raise ValueError(str(msg))
+
+
+def sha(path):
+    import hashlib
+    require(path.is_file() and not path.is_symlink(), path)
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def sources(out, api, rows):
+    external = set(json.loads((out / "fermion/sources.json").read_bytes()))
+    require(set(rows) == {p.stem for p in HERE.glob("*.lean")}, "module list")
+    require(len(rows) == 9 and not external.intersection(rows), "count or collision")
+    graph, reports = {}, {}
+    (out / "src").mkdir()
+    for name, row in rows.items():
+        require(re.fullmatch(r"Compare[A-Za-z]+", name), name)
+        src = HERE / (name + ".lean")
+        require(row["source"] == str(src.relative_to(ROOT)) and sha(src) == row["sha256"], src)
+        shutil.copyfile(src, out / "src" / src.name)
+        text = re.sub(r"--[^\n]*", "", re.sub(r"/-.*?-/", "", src.read_text(), flags=re.S))
+        require(not api["FORBIDDEN"].search(text), name)
+        imports = api["IMPORT"].findall(text)
+        require(len(imports) == len(re.findall(r"(?m)^\s*import\b", text)), name)
+        require(all(i in rows or i in external for i in imports), (name, imports))
+        graph[name] = sorted(set(imports).intersection(rows))
+        stated = reports[name] = api["PRINT"].findall(text)
+        require(0 < len(stated) == row["reports"] == len(set(stated)), name)
+        ns = "XuGap.EnergyUnits." if name == "CompareSector" else FAMILY
+        keys = re.findall(r"(?m)^(?:private )?(?:theorem|lemma) ([\w'.]+)", text)
+        require(sorted(ns + key for key in keys) == sorted(stated), name)
+    require(set(graph) - {i for s in graph.values() for i in s} == {"CompareSector"}, "endpoints")
+    claims = {d for ds in reports.values() for d in ds}
+    require(len(claims) == sum(map(len, reports.values())) == 123 and GAP in claims, "claims")
+    for key in ("exchange", "two_rows", "sources_fine", "Schedule.compared", "read_leading",
+                "raw_price", "detect", "unmarkedAt.lines", "averaged.original", "canSwitch.select",
+                "Schedule.original_links", "Schedule.original_scalar", "replacement.le"):
+        require(FAMILY + key in claims, key)
+    order = list(graphlib.TopologicalSorter(graph).static_order())
+    api["save"](out / "sources.json", {i: [rows[i]["sha256"], graph[i], reports[i]] for i in order})
+    print("magnetic comparison", len(order), sha(out / "sources.json"), flush=True)
+    return order, reports
+
+
+def run(args):
+    out = args.directory.resolve()
+    out.mkdir(parents=True)
+    pin = HERE / "PINNED_AUDIT.json"
+    require(sha(pin) == MANIFEST, pin)
+    spec = json.loads(pin.read_bytes())
+    require(spec["input"] == REV, REV)
+    parent, rows = spec["parent"], spec["modules"]
+    driver = HERE.parent / "MagneticFermion/verify.py"
+    for path in [driver, driver.with_name("PINNED_AUDIT.json"), *driver.parent.glob("*.lean")]:
+        git = subprocess.check_output(["git", "show", REV + ":" + str(path.relative_to(ROOT))], cwd=ROOT)
+        require(git == path.read_bytes(), path)
+    require(sha(driver) == parent["driver"], driver)
+    prev = runpy.run_path(str(driver))
+    require(prev["MANIFEST"] == parent["manifest"], driver)
+    local_driver = HERE.parent / "MagneticLocal/verify.py"
+    require(sha(local_driver) == json.loads(driver.with_name("PINNED_AUDIT.json").read_bytes())
+            ["parent"]["driver"], local_driver)
+    api = runpy.run_path(str(local_driver))
+    fermion = (args.fermion or out / "fermion").resolve()
+    local = (args.local or fermion / "local").resolve()
+    limit = (args.limit or local / "limit").resolve()
+    sector = (args.sector or limit / "sector").resolve()
+    native = sector / "fine/test/source/native"
+    operators = native / "grid/operators"
+    fields = (args.fields or operators / "fields").resolve()
+    cmd = [sys.executable, "-I", "-B", "-W", "error", "-u", str(driver), str(out / "fermion")]
+    if args.sources_only or args.fermion:
+        cmd.append("--sources-only")
+    if args.fields:
+        cmd += ["--fields", str(fields)]
+    subprocess.run(cmd, check=True, cwd=ROOT)
+    require(sha(out / "fermion/sources.json") == parent["inputs"], "predecessor inputs")
+    order, requested = sources(out, api, rows)
+    if args.sources_only:
+        return
+    if args.fermion:
+        require(api["image_stamp"](limit, sector, fields) == prev["EARLIER"], "earlier objects")
+        require(prev["cache_digest"](local / "build") == prev["LOCAL_BUILD"], "local objects")
+        require(prev["cache_digest"](fermion / "build") == parent["cache"], "fermion objects")
+    require(sha(fermion / "sources.json") == parent["inputs"], "cached sources")
+    require(sha(fermion / "audit.json") == parent["audit"], "parent audit")
+    require(sha(local / "audit.json") == parent["local_audit"], "local audit")
+    lean = shutil.which("lean")
+    require(lean, "missing lean")
+    version = subprocess.check_output([lean, "--version"], cwd=ROOT, text=True).strip()
+    require("commit 6caaee842e94" in version and "4.19.0" in version, version)
+    deps = [Path(p).resolve() for p in os.getenv("LEAN_PATH", "").split(os.pathsep) if p]
+    require(sum((p / "Mathlib.olean").is_file() for p in deps) == 1, "one full Mathlib")
+    build = out / "build"
+    build.mkdir()
+    (out / "logs").mkdir()
+    libs = [build, fermion / "build", local / "build", limit / "build", sector / "build",
+            sector / "fine/build", sector / "fine/test/build", sector / "fine/test/source/build",
+            native / "build", native / "grid/build", operators, fields]
+    for p in deps:
+        require(not any((p / k).exists() for k in ("XuGap", "XuGap.olean", "LocalBounds",
+                    "AllMagneticLocal.olean", "AllMagneticFermion.olean")), p)
+    for p in libs + deps:
+        require(not any((p / (k + ".olean")).exists() for k in [*rows, "AllMagneticComparison"]), p)
+    env = dict(os.environ, LEAN_NUM_THREADS="1", LEAN_PATH=os.pathsep.join(map(str, libs + deps)))
+    audit = {}
+
+    def compile_one(name, declarations):
+        src = out / "src" / (name + ".lean")
+        obj = build / (name + ".olean")
+        require(not obj.exists(), obj)
+        command = [lean, "-j1", "-DwarningAsError=true", "--trust=0", "-R", str(out / "src"),
+                   "-o", str(obj), str(src)]
+        result = subprocess.run(command, cwd=ROOT, capture_output=True, env=env, timeout=2400)
+        log = out / "logs" / (name + ".txt")
+        log.write_bytes(result.stdout + result.stderr)
+        require(not result.returncode and not result.stderr and obj.is_file(), (name, log.read_text()[-1600:]))
+        keys = api["reports"](name, result.stdout, declarations)
+        if name in rows:
+            require(sha(log) == rows[name]["log"] and sha(src) == rows[name]["sha256"], name)
+        audit[name] = [sha(src), sha(log), keys]
+        print(len(audit), name, len(keys), flush=True)
+
+    for name in order:
+        compile_one(name, requested[name])
+    joint = out / "src/AllMagneticComparison.lean"
+    joint.write_text("import AllMagneticFermion\nimport CompareSector\n\n#print axioms " + GAP + "\n")
+    compile_one(joint.stem, [GAP])
+    api["save"](out / "audit.json", audit)
+    stats = dict(version=version, revision=REV, inputs=sha(out / "sources.json"), manifest=MANIFEST,
+                 audit=sha(out / "audit.json"), fermion_audit=parent["audit"], joint=sha(joint),
+                 modules=len(order), reports=sum(len(row[2]) for row in audit.values()))
+    api["save"](out / "verified.json", stats)
+    print("PASS", json.dumps(stats, sort_keys=True))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--sources-only", action="store_true")
+    for label in ("fields", "sector", "limit", "local", "fermion"):
+        parser.add_argument("--" + label, type=Path)
+    opts = parser.parse_args()
+    if any((opts.sector, opts.limit, opts.local, opts.fermion)) and not all(
+            (opts.fields, opts.sector, opts.limit, opts.local, opts.fermion)):
+        parser.error("reuse requires --fields --sector --limit --local --fermion together")
+    run(opts)
