@@ -25,7 +25,7 @@ theorem flux_normal (β:ℝ) (U:Config n) (h:Magnetic.gaugeDensity β U≠0) :
   simp only [mul_assoc,←mul_assoc chir chir,actual_chir_sq,one_mul,mul_one,
     (Recon.Flux.fluxUnitary n β U h).2]
   rw [←mul_assoc (polarity (Magnetic.wilsonH U)) (polarity (Magnetic.wilsonH U)) chir,(Recon.Flux.fluxUnitary n β U h).2,one_mul,actual_chir_sq]
-  abel
+  simp only [add_comm, add_left_comm, add_assoc]
 
 theorem flux_overlap_unit (g : Geometry) : IsUnit (Magnetic.overlap (identityConfig g.n)) := by
   let β : ℝ := 0
