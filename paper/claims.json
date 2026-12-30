@@ -52,7 +52,12 @@
     "A06",
     "A07"
    ],
-   "lean": null,
+   "lean": {
+    "module": "Paper.Step03",
+    "theorems": [
+     "Paper.step03"
+    ]
+   },
    "reviews": []
   },
   {

@@ -63,12 +63,14 @@ theorem pfaffian_congr (e : ι × Bool ≃ n) (A B : Matrix n n ℂ) :
     obtain ⟨p,q,h,hn⟩ := this
     rw [Matrix.det_zero_of_row_eq hn (by funext r; simp [h]),zero_mul]
 
-lemma transpose_aeval (D : Matrix n n ℂ) (p : Polynomial ℂ) :
+section Polynomials
+variable {R : Type*} [CommSemiring R] [Algebra R ℂ]
+lemma transpose_aeval (D : Matrix n n ℂ) (p : Polynomial R) :
     (Polynomial.aeval D p)ᵀ=Polynomial.aeval Dᵀ p := by
   induction p using Polynomial.induction_on' with
   | add p q hp hq => simp [hp,hq]
   | monomial k a => simp [Polynomial.aeval_monomial,Matrix.transpose_mul,Matrix.transpose_pow,Algebra.algebraMap_eq_smul_one]
-lemma intertwine_aeval {C D E : Matrix n n ℂ} (h : E*C=C*D) (p : Polynomial ℂ) :
+lemma intertwine_aeval {C D E : Matrix n n ℂ} (h : E*C=C*D) (p : Polynomial R) :
     Polynomial.aeval E p*C=C*Polynomial.aeval D p := by
   induction p using Polynomial.induction_on' with
   | add p q hp hq => simp [hp,hq,add_mul,mul_add]
@@ -78,6 +80,25 @@ lemma intertwine_aeval {C D E : Matrix n n ℂ} (h : E*C=C*D) (p : Polynomial �
       | zero => simp
       | succ k ih => rw [pow_succ,mul_assoc,h,← mul_assoc,ih,mul_assoc,← pow_succ]
     simp [Polynomial.aeval_monomial,Algebra.algebraMap_eq_smul_one,this]
+end Polynomials
+lemma conj_aeval (D : Matrix n n ℂ) (p : Polynomial ℝ) :
+    (Polynomial.aeval D p).map star=Polynomial.aeval (D.map star) p := by
+  have h : ∀ A : Matrix n n ℂ, A.map star=(starRingEnd ℂ).mapMatrix A := fun _ => rfl
+  induction p using Polynomial.induction_on' with
+  | add p q hp hq => simp only [h,map_add] at *; rw [hp,hq]
+  | monomial k a =>
+    simp only [Polynomial.aeval_monomial,Algebra.algebraMap_eq_smul_one,smul_mul_assoc,one_mul,h,← map_pow]
+    ext i j; simp
+
+open scoped Matrix.Norms.L2Operator in
+/-- A real function of a hermitian matrix is a real polynomial in it. -/
+lemma cfc_is_polynomial (A : Matrix n n ℂ) (h : IsSelfAdjoint A) (f : ℝ → ℝ) :
+    ∃ p : Polynomial ℝ, cfc f A=Polynomial.aeval A p := by
+  classical
+  let fin := A.finite_real_spectrum
+  refine ⟨Lagrange.interpolate fin.toFinset id f,?_⟩
+  rw [← cfc_polynomial _ A h]
+  exact cfc_congr fun z hz => (Lagrange.eval_interpolate_at_node f (Set.injOn_id _) (fin.mem_toFinset.mpr hz)).symm
 
 open scoped Matrix.Norms.L2Operator in
 /-- A normal matrix has a square root that is a polynomial in it. -/
