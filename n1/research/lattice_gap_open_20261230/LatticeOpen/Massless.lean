@@ -87,9 +87,9 @@ theorem final_of_massless {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lat
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : Final := by
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : Final := by
   refine final_of_open lat hK S h0 hI form est cond fun δ hδ hQ p c hp hc ch lower => ?_
-  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, m, h⟩ := rest δ hδ hQ p c hp hc ch lower
-  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, h.open m⟩
+  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, q, m, h⟩ := rest δ hδ hQ p c hp hc ch lower
+  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, q, h.open m⟩
 
 end LatticeOpen

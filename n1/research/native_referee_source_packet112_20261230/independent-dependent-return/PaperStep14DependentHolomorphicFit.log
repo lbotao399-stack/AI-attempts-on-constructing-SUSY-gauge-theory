@@ -1,0 +1,8 @@
+'Paper.Step14DependentHolomorphicFit.actual_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.actual_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.solved_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.iter_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.iter_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.actual_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14DependentHolomorphicFit.extracted_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'XuGap.ActualWickTablePolynomial851.actualRecordTableExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickTablePolynomial851.actualTablePolynomialExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickTablePolynomial851.actualRecordTableContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickTablePolynomial851.actualTableReadContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

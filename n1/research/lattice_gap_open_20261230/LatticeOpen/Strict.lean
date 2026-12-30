@@ -5,7 +5,7 @@ import PositiveMass.Strict
 # The same leaves give the theorem with strictly positive gluino masses
 
 Upstream's package `mass_gap_d01_ordered_mass_comparison_20261230` [#2045] proves `LatticeGap.Final ↔ PositiveMass.StrictFinal` (`PositiveMass.strict_final`). `StrictFinal` is `Final` for a trajectory
-with bare gluino mass `> 0` on every lattice. So the open leaves at gluino mass 0 are also enough for positive masses. The number of open leaves stays the same, 33.
+with bare gluino mass `> 0` on every lattice. So the open leaves at gluino mass 0 are also enough for positive masses. The number of open leaves stays the same, 32.
 -/
 
 noncomputable section
@@ -25,7 +25,7 @@ theorem strictFinal_of_massless {fam : CouplingFamily} {j l K : ℕ} (lat : Ener
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : PositiveMass.StrictFinal :=
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : PositiveMass.StrictFinal :=
   PositiveMass.strict_final.mp (final_of_massless lat hK S h0 hI form est cond rest)
 
 end LatticeOpen

@@ -1,0 +1,2 @@
+'Paper.actual_reflection_gluino_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_latticeField_strength_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

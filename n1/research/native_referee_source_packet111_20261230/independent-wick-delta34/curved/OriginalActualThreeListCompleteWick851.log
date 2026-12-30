@@ -1,0 +1,11 @@
+'XuGap.ActualThreeListCompleteWick851.actualCreationPathWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualThreeListCompleteWick851.actualRemovalPathWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualThreeListCompleteWick851.actualOpenPathWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThreeListCompleteWick851.actualPairPathWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThreeListCompleteWick851.actualThreeListCompleteWick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

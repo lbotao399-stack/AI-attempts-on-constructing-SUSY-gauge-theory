@@ -1,0 +1,5 @@
+<workspace>/issue1655-review/step17-source-prep/original-uniform-source/LinkPlaneBoxes.lean:139:51: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,73 @@
+Author 7-file lock
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK
+Prior exact spectral 13-file lock + independent reviewed-source hash
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+mathlib-independent-replay.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_spectral_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+resource-diagnostic.log: OK
+Prior exact generator 13-file lock + independent reviewed-source hash
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+initial-overlay.log: OK
+axiom-replay.log: OK
+check_generator.py: OK
+exact-regression.log: OK
+Actual owner and adopted source reverified
+860dfdac0be622c520ea61063cb178e7ee117427
+semigroup/CanonicalOSFlow.lean exact blob 3d536b67da58e70273c989d2bb30b7ad35de434f
+PhysicalCompactReconstruction.lean exact blob 6d586a545feead4809c1f1c69eeee727f3fe86fa
+Mathlib exact blob pins for now-imported prior-built modules
+69a0fdf95e9e18deb6a408bbdb496bd226fe0efb Mathlib/Analysis/Normed/Operator/Extend.lean
+14eb52c7561fd52df0c9763070d00cda8889a6f0 Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean
+3d37f9aa071a00ec1837ddb8084275676bb30ea2 Mathlib/Analysis/Complex/Trigonometric.lean

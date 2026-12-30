@@ -1,0 +1,29 @@
+import RectangularRecordBudget
+
+#print axioms Step17Prep.OriginalMarked.pairBudget
+#print axioms Step17Prep.OriginalMarked.recordBudget
+#print axioms Step17Prep.OriginalMarked.wordBudget
+#print axioms Step17Prep.OriginalMarked.uniformRecordBudget
+#print axioms Step17Prep.OriginalMarked.uniformWordBudget
+#print axioms Step17Prep.OriginalMarked.pairBudget_append
+#print axioms Step17Prep.OriginalMarked.pairBudget_nonneg
+#print axioms Step17Prep.OriginalMarked.uniformRecordBudget_nonneg
+#print axioms Step17Prep.OriginalMarked.firstContract_budget_exact
+#print axioms Step17Prep.OriginalMarked.extendFirst_budget_exact
+#print axioms Step17Prep.OriginalMarked.openRow_bound
+#print axioms Step17Prep.OriginalMarked.extendFirst_budget_le
+#print axioms Step17Prep.OriginalMarked.uniformWordBudget_le
+#print axioms Step17Prep.OriginalMarked.literalWickBudget_le
+#print axioms Step17Prep.OriginalMarked.resolvedCoefficient
+#print axioms Step17Prep.OriginalMarked.resolvedBudget
+#print axioms Step17Prep.OriginalMarked.pairProduct_norm
+#print axioms Step17Prep.OriginalMarked.resolvedOpen_sum
+#print axioms Step17Prep.OriginalMarked.resolvedBudget_eq
+#print axioms Step17Prep.OriginalMarked.NativeOccurrence
+#print axioms Step17Prep.OriginalMarked.nativeList
+#print axioms Step17Prep.OriginalMarked.nativeRoot
+#print axioms Step17Prep.OriginalMarked.actualContinuedContract
+#print axioms Step17Prep.OriginalMarked.continuedBound
+#print axioms Step17Prep.OriginalMarked.actualContinuedContract_row
+#print axioms Step17Prep.OriginalMarked.actual_rectangular_marked_budget
+#print axioms Step17Prep.OriginalMarked.netEntry_no_absolute_bound

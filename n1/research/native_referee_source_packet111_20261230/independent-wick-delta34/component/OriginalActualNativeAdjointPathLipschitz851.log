@@ -1,0 +1,6 @@
+'XuGap.ActualNativeAdjointPathLipschitz851.fundamentalRelativeNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeAdjointPathLipschitz851.actualAdjointEntryChord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

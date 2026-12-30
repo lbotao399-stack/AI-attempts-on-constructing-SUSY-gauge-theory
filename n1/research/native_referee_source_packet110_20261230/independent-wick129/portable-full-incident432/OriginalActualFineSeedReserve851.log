@@ -1,0 +1,4 @@
+'XuGap.ActualFineSeedReserve851.actualDirectReserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFineSeedReserve851.actualFineSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFineSeedReserve851.actualSecondaryLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFineSeedReserve851.actualFineLower' depends on axioms: [propext, Classical.choice, Quot.sound]

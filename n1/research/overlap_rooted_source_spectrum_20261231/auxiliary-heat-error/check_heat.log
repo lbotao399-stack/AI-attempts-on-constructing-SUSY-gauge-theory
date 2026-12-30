@@ -1,0 +1,10 @@
+exact spectral rosters 372 native all-pattern checks 6216
+KILLED wrong reference band ((-2,), (False,))
+KILLED drop pair factor two ((-2,), (True,))
+KILLED count only one excitation ((-2, -2), 2)
+KILLED drop actual CAR phase ('reversed label ranks', (True, True), -1)
+KILLED conjugate-transpose instead of pairing transpose nonreal 3/5,4i/5 pair
+KILLED lose first partner minus same nonreal pair
+KILLED unguarded occupied denominator (0, Fraction(1, 2))
+KILLED claim whole raw ket converges on log-square clock 2^m -52m² grows
+PASS: exact finite pair/CAR/ratio tests plus clock comparison diagnostic.

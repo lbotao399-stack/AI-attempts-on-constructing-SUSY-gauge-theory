@@ -1,0 +1,68 @@
+REPLAY donor/NativeIndexSlice.lean
+REPLAY donor/XuGap/ActualNativeTorusWeight.lean
+'XuGap.ActualNativeTorusWeight.torusShift_zero' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusShift_add' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeTorusWeight.indexLength_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.indexNatLength_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusShift_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusNatDist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeTorusWeight.torusWeight_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY donor/XuGap/ActualU03NativeConnectedCoverCard948.lean
+'XuGap.ActualU03NativeConnectedCoverCard948.actual_ball_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03NativeConnectedCoverCard948.actual_cover_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY donor/OriginalActualReadWindowPathCover948.lean
+'OriginalActualReadWindowPathCover948.pathDistance_add' depends on axioms: [propext, Quot.sound]
+'OriginalActualReadWindowPathCover948.sampledCenters_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualReadWindowPathCover948.sampledCenters_cover_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualReadWindowPathCover948.sampledCenters_consecutive' depends on axioms: [propext, Quot.sound]
+'OriginalActualReadWindowPathCover948.sampledCenters_half_radius_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualReadWindowPathCover948.sampledCenters_half_radius_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY ActualFineRootSeparation.lean
+'Step17Source.Occupied.ConnectedTop.fineSite_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_shift_time_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_root_shift_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_root_torus_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY FineSeamCounterexample.lean
+'Step17Source.Occupied.ConnectedTop.actual_fine_seam_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY ActualFineCoverCharge.lean
+'Step17Source.Occupied.ConnectedTop.projectedBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.prefixLift_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.prefixLift_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.integer_path_hits' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.coordinate_interval_injective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_path_cover_coordinate_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_path_cover_abs_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_separated_cover_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY ActualConnectedSpare.lean
+'Step17Source.Occupied.ConnectedTop.actual_connected_spare_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY ActualConnectedNormalization.lean
+'Step17Source.Occupied.ConnectedTop.actual_normalized_connected_spare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

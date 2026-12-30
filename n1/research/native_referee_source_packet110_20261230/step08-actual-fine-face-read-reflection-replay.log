@@ -1,0 +1,2 @@
+'Paper.su2_pauli_trace_inv_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_fieldStrength_reflected_stencil' depends on axioms: [propext, Classical.choice, Quot.sound]

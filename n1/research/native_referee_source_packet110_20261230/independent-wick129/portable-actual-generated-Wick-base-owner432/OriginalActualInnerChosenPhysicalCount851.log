@@ -1,0 +1,15 @@
+'XuGap.ActualInnerChosenPhysicalCount851.actualComponentPhysicalCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualInnerChosenPhysicalCount851.actualComponentPhysicalSubset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualInnerChosenPhysicalCount851.actualComponentFineAssigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualInnerChosenPhysicalCount851.actualComponentNoiseAssigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualInnerChosenPhysicalCount851.actualComponentChosenCountNativeSuperset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

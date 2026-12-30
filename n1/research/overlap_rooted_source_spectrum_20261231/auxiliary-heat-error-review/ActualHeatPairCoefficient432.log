@@ -1,0 +1,6 @@
+'ActualHeatPairCoefficient432.pairEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.allPairEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.heatCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.mismatch_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.anyMismatchSuppressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.plusEnergy_traceZero' depends on axioms: [propext, Classical.choice, Quot.sound]

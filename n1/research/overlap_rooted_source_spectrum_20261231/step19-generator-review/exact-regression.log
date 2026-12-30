@@ -1,0 +1,3 @@
+PASS 336 exact finite A,B,H and onto identities, 336 positivity/symmetry/vacuum vector checks, 336 derivative/inverse-domain checks, 336 time and space commutation checks.
+PASS 7 finite partial-sum checks of the analytic l² proper-domain example.
+KILLED 7 explicit mutation/scope checks: flip sign of H, drop e^-1 in B (vacuum B zero), wrong exp sign (lambda=1 B zero), wrong sign of endpoint derivative, omit product-rule A contribution, mistake dense range of A for all l², arbitrary noncommuting spatial matrix

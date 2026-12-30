@@ -1,0 +1,178 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact generated component path-row manifest b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curved compression path manifest 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 manifest 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualCompleteBandPath948",
+    "OriginalActualCountableBandPath948",
+    "OriginalActualCountableColumnPath948",
+    "OriginalActualLocalRepairPathFit851",
+    "OriginalActualLocalAxialFrameFit851",
+    "OriginalActualRepairReferenceCell851",
+    "OriginalActualRepairReferenceSchedule851",
+    "OriginalActualRepairReferenceGenerated851"
+  ],
+  "all_sources": {
+    "OriginalActualCompleteBandPath948": {
+      "source": "OriginalActualCompleteBandPath948.lean",
+      "sha256": "299840e5a1b0f6b2cf8512629620f31f3fa6d2a509f5386e788d6e83c6aa28d3",
+      "log": "logs/OriginalActualCompleteBandPath948.log",
+      "log_sha256": "f6aee9e2cbc038c82931f5b3b6418608d6623c2e7fc63acf78ab3000bafd16a4",
+      "imports": [
+        "OriginalActualCompleteNeumannPath948"
+      ],
+      "object_sha256": "42b2f96d6f833e99508a3a2c2f71b574460a1d78b578d3e7d9941db287f88e80",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Historical B7 original source; no new proof count. Lean4.32 port only.",
+      "original_blob": "c91ea816b57fde000db60263d60f536396b6351b",
+      "original_sha256": "5a196f833c6e3c219923d4d028de1e6f18812c1a0aeac1277afc7be6b1fb5170",
+      "original_path": "n1/research/post100_actual_physical_source74_20261230/B7/OriginalActualCompleteBandPath948.lean",
+      "port_change": "unused simp args removed"
+    },
+    "OriginalActualCountableBandPath948": {
+      "source": "OriginalActualCountableBandPath948.lean",
+      "sha256": "b80ec31d587e0ca8cdf1c6e479590c5651db81aa841e25762decf61352195684",
+      "log": "logs/OriginalActualCountableBandPath948.log",
+      "log_sha256": "c1ce642061365bd1e2977be514db8ecdbedd9aeb90d7523ffadbdb5fabffb9dd",
+      "imports": [
+        "OriginalActualCompleteBandPath948",
+        "Mathlib.Topology.Algebra.InfiniteSum.Real",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Analysis.Normed.Group.InfiniteSum"
+      ],
+      "object_sha256": "aac38f4284aa991d3cfaf65c6371940400863170359d47af17b902feb371ff94",
+      "author_exit": 0,
+      "reports": 5,
+      "provenance": "Historical B7 original source; no new proof count. Lean4.32 port only.",
+      "original_blob": "42d061f68296bfcfcaef418ab2333d572b8a923a",
+      "original_sha256": "47f86a812450a62da43e512b3134d2c8056eb1c6a45cb0154c63720045370f99",
+      "original_path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualCountableBandPath948.lean",
+      "port_change": "Summable.of_norm_bounded API updated"
+    },
+    "OriginalActualCountableColumnPath948": {
+      "source": "OriginalActualCountableColumnPath948.lean",
+      "sha256": "659050b976ed5521e423bd86f776ed48b4d0e3e595728b21ad6b95f1be7ca143",
+      "log": "logs/OriginalActualCountableColumnPath948.log",
+      "log_sha256": "73fd448b35e7907c6a49660bc1e636df66a303a41b9a8c2447e093ac1169be53",
+      "imports": [
+        "OriginalActualCountableBandPath948"
+      ],
+      "object_sha256": "569a1658817a70cd70b355b966db1cc3fbe15fc2eee2538966e55edcf6c60e62",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "Historical B7 original source; no new proof count. Lean4.32 port only.",
+      "original_blob": "f87007e0bb0b027289a69d9a4914937b6657c19b",
+      "original_sha256": "c34fc51d87c4cb6c1b67bf4e180cbfb60849e317d3d682dbf4c4011d758577ab",
+      "original_path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualCountableColumnPath948.lean",
+      "port_change": "Summable.of_norm_bounded API updated"
+    },
+    "OriginalActualLocalRepairPathFit851": {
+      "source": "OriginalActualLocalRepairPathFit851.lean",
+      "sha256": "991b334def4f117788950889d11dfdbf92732c00b44f95909fa5b30a7f5751df",
+      "log": "logs/OriginalActualLocalRepairPathFit851.log",
+      "log_sha256": "c46c5aabdc4246f3a1afcdce44f1ed3a4ececce6d9af8e9f274545f4ee871052",
+      "imports": [
+        "OriginalActualRepairPathCompatibility851",
+        "OriginalActualNativePathEdit948",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "ce9dc3f948f2962dd4fcc5b4a48d2abc70c4907639f5d8ddc89e08815ba32196",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native actual original Repair(1) source Dec30, overlap_occupied_repair_dec24.md \u00a71, actual local signed-path/centered reference source and original cell rank rule."
+    },
+    "OriginalActualLocalAxialFrameFit851": {
+      "source": "OriginalActualLocalAxialFrameFit851.lean",
+      "sha256": "7031f0be514e0f4ba5d6fea0a25f1c71e25de1da7ab97c57be62fb308323643a",
+      "log": "logs/OriginalActualLocalAxialFrameFit851.log",
+      "log_sha256": "9f872234664f4845020bc9d56ff3ba541c6e35d61f6aa682d515bd7258f54a3d",
+      "imports": [
+        "OriginalActualLocalRepairPathFit851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "af9cae9a6114b39ade7858268e43d3bc2bc1616ad20072ff5c3f4156b51faaf5",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native actual original Repair(1) source Dec30, overlap_occupied_repair_dec24.md \u00a71, actual local signed-path/centered reference source and original cell rank rule."
+    },
+    "OriginalActualRepairReferenceCell851": {
+      "source": "OriginalActualRepairReferenceCell851.lean",
+      "sha256": "0295bfb4f31e4cb3ea26aa47fc306b6a97b3ef72c308e50a6a2e2d86e6364686",
+      "log": "logs/OriginalActualRepairReferenceCell851.log",
+      "log_sha256": "f2980a4ed24f1283aac37a0138bb1c16eccd93feb0b7621a05c55aaf88a2bf46",
+      "imports": [
+        "OriginalActualRepairedGaugeFrame851",
+        "OriginalActualRepairClippedField851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "75cb5b78f72c62b77cca2e4f58cfb572573c23d83388117847b8b4d645377a8c",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native actual original Repair(1) source Dec30, overlap_occupied_repair_dec24.md \u00a71, actual local signed-path/centered reference source and original cell rank rule."
+    },
+    "OriginalActualRepairReferenceSchedule851": {
+      "source": "OriginalActualRepairReferenceSchedule851.lean",
+      "sha256": "8cf10afbd005ebda05e6013192675737c0db6e94838de11a903d0b7c8b2e23a5",
+      "log": "logs/OriginalActualRepairReferenceSchedule851.log",
+      "log_sha256": "1cfda15056d6619b199e7a9f1e5bf47ed172afbbf8dc693027177c697bf89003",
+      "imports": [
+        "OriginalActualRepairReferenceCell851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "83b4a2e95b59df3be49bf3c0e418c874515eb5c2b3ed62e542b9e59636b8b70a",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native actual original Repair(1) source Dec30, overlap_occupied_repair_dec24.md \u00a71, actual local signed-path/centered reference source and original cell rank rule."
+    },
+    "OriginalActualRepairReferenceGenerated851": {
+      "source": "OriginalActualRepairReferenceGenerated851.lean",
+      "sha256": "3f8361164953d5df241d36e6b628d3d987854eb7542755b63d8e03e96d9fadbd",
+      "log": "logs/OriginalActualRepairReferenceGenerated851.log",
+      "log_sha256": "6d26c3b307d81ed3b90dba180ccc6e719e09c16e7aa8bdb814a853f1b1361286",
+      "imports": [
+        "OriginalActualRepairReferenceSchedule851",
+        "OriginalActualRepairCompatiblePair851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "5fab1755cde6203927a08945d475b5e76b9e2d8ea9bdad7d3dca19533a6ccda0",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native actual original Repair(1) source Dec30, overlap_occupied_repair_dec24.md \u00a71, actual local signed-path/centered reference source and original cell rank rule."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+'XuGap.ActualWickLetterWeight851.actualPairEndpointsLength' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualWickRecordLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualOpenPathLength' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualCanonicalCoefficientWrongDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualRecordPolynomialWrongDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualPairProductScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualRecordLetterWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickLetterWeight851.actualTableLetterWeight' depends on axioms: [propext, Classical.choice, Quot.sound]

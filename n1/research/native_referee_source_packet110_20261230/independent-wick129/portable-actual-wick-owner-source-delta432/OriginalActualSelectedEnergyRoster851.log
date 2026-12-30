@@ -1,0 +1,9 @@
+'XuGap.ActualSelectedEnergyRoster851.inactiveEnergyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedEnergyRoster851.actualSelectedEnergyProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedEnergyRoster851.actualOriginalSelectedEnergyRoster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedEnergyRoster851.actualInnerInsideH200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedEnergyRoster851.liveEnergyRadius' depends on axioms: [propext, Classical.choice, Quot.sound]

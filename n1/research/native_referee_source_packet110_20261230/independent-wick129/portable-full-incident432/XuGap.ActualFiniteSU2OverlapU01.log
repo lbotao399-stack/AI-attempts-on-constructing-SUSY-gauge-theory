@@ -1,0 +1,11 @@
+'XuGap.ActualFiniteSU2OverlapU01.fixed_massless_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.fixed_source_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.fixed_source_same_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.fixed_empty_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.massive_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.slotCount_eq' depends on axioms: [propext]
+'XuGap.ActualFiniteSU2OverlapU01.fieldWord_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.numerator_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFiniteSU2OverlapU01.expectation_empty' depends on axioms: [propext, Classical.choice, Quot.sound]

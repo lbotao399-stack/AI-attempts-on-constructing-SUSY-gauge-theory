@@ -1,0 +1,3 @@
+'Paper.Step13PresentedLocalSource.stage_from_presented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13PresentedLocalSource.localSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13PresentedLocalSource.scalarSource' depends on axioms: [propext, Classical.choice, Quot.sound]

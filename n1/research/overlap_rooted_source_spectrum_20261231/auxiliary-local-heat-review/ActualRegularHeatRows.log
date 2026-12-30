@@ -1,0 +1,7 @@
+'Step18Aux.LocalHeat.actual_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.H_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_point_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.H_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Q_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Abs_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

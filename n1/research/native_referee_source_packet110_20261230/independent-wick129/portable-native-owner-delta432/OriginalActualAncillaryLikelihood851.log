@@ -1,0 +1,13 @@
+'XuGap.ActualAncillaryLikelihood851.actualZeroLikelihoodProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAncillaryLikelihood851.actualPositiveLikelihoodProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAncillaryLikelihood851.actualCombinedPaidLogProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAncillaryLikelihood851.actualLikelihoodBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAncillaryLikelihood851.actualAncillaryWithLikelihood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

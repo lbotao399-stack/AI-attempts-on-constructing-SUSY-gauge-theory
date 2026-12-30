@@ -1,0 +1,3 @@
+PASS 12960 generic modular candidate lists, 39258 single-center strict spoiler counts, 855316 signed integer-plane checks.
+PASS 120 exact schedules, 480 even-period counts, 3360 legal per-axis half-link offsets, 53760 odd-refinement link checks, 120400 closed support margin samples incl overlaps/coincidences/negative coordinates.
+KILLED 10 explicit mutation/scope checks: only p candidates, disallow half-stride equality, forget wrap separation condition, omit half-link shift, center-only margin, truncate negative cell index instead of floor, force same scalar offset on all axes, force all coincident labels into distinct cells, q=0 cell length loses even period count, assume even fine refinement preserves half-link

@@ -1,0 +1,3 @@
+'XuGap.ActualReplicaStraight851.straightCrossUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualReplicaStraight851.straightParentBefore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualReplicaStraight851.actualReplicaStraight' depends on axioms: [propext, Classical.choice, Quot.sound]

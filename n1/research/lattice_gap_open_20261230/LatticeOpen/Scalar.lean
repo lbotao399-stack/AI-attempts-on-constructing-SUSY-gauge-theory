@@ -170,20 +170,20 @@ theorem AveragedRenorm.renorm {P : Programme} {X : Xi.Auxiliary P} {D : BoundsSp
 
 /-! ## The root theorems -/
 
-/-- **`final_of_open` with the averaged scalar.** The open leaves are the same 34. Of the clauses of `Renorm` about the scalar only `centred` is left, and the two rules for `k` come in. -/
+/-- **`final_of_open` with the averaged scalar.** The open leaves are the same 33. Of the clauses of `Renorm` about the scalar only `centred` is left, and the two rules for `k` come in. -/
 theorem final_of_open_averaged {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
     (hI : fam.lo + 4 * C₁ ≤ fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : Recon.ScalarEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
     (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict (Energy.cut fam h0 (Recon.room h0 hI)).I, Q n δ)
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ (∃ k, AveragedRenorm X D k) ∧ ListConditions n ∧ OpenLeaves P op D X n o) : Final := by
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ (∃ k, AveragedRenorm X D k) ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ OpenLeaves P op D X n o) : Final := by
   refine final_of_open lat hK S h0 hI form est cond fun δ hδ hQ p c hp hc ch lower => ?_
-  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, ⟨k, r⟩, li, h⟩ := rest δ hδ hQ p c hp hc ch lower
+  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, ⟨k, r⟩, li, q, h⟩ := rest δ hδ hQ p c hp hc ch lower
   have ex : ExplicitLattice P.tr j _ := ExplicitLattice.of_massless e (((lat.explicit δ).sub hp hc).sub hp' hc')
-  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r.renorm (ex.grid a).sites, li, h⟩
+  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r.renorm (ex.grid a).sites, li, q, h⟩
 
-/-- **`final_of_massless` with the averaged scalar.** The open leaves are the same 33.
+/-- **`final_of_massless` with the averaged scalar.** The open leaves are the same 32.
 
 The weaker forms of three leaves and the strictly positive masses go with it: `(est.strong form h0)` in place of `est`, and `PositiveMass.strict_final.mp`. -/
 theorem final_of_massless_averaged {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
@@ -192,11 +192,11 @@ theorem final_of_massless_averaged {fam : CouplingFamily} {j l K : ℕ} (lat : E
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ (∃ k, AveragedRenorm X D k) ∧ ListConditions n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : Final := by
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ (∃ k, AveragedRenorm X D k) ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ Massless P D o ∧ MasslessLeaves P op D X n o) : Final := by
   refine final_of_massless lat hK S h0 hI form est cond fun δ hδ hQ p c hp hc ch lower => ?_
-  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, ⟨k, r⟩, li, m, h⟩ := rest δ hδ hQ p c hp hc ch lower
+  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, ⟨k, r⟩, li, q, m, h⟩ := rest δ hδ hQ p c hp hc ch lower
   have ex : ExplicitLattice P.tr j _ := ExplicitLattice.of_massless e (((lat.explicit δ).sub hp hc).sub hp' hc')
-  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r.renorm (ex.grid a).sites, li, m, h⟩
+  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r.renorm (ex.grid a).sites, li, q, m, h⟩
 
 end LatticeOpen
 

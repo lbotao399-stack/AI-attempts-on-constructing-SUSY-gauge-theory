@@ -1,0 +1,5 @@
+'XuGap.ActualOrderedPathProduct851.actualOrderedProductSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOrderedPathProduct851.actualOrderedProductZero' depends on axioms: [propext]
+'XuGap.ActualOrderedPathProduct851.actualOrderedMaskedProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

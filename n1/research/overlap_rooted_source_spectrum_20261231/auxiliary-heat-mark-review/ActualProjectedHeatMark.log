@@ -1,0 +1,4 @@
+'Step18Aux.LocalHeat.Mark.heat_mark_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_projected_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_tensor_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.literal_fine_tensor_H_mark' depends on axioms: [propext, Classical.choice, Quot.sound]

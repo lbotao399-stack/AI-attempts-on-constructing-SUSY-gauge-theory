@@ -1,4 +1,5 @@
 import LatticeDag.Split.Root
+import Recon.Stmt.Quarter
 
 /-!
 # The open leaves
@@ -35,7 +36,7 @@ structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : Bound
   derivatives : ∀ G, Words P op o G → FieldNodes.Derivatives P ⟨opsOf op, G⟩
   fieldEquations : ∀ G, Words P op o G → FieldNodes.FieldEquations P ⟨opsOf op, G⟩
   wordRotation : Energy.Choice P.tr → Energy.BoxFlux P n → WordRotationO P o.R (opsOf op)
-  rotationsOnLabels : ∀ G, Words P op o G → Energy.Choice P.tr → Energy.BoxFlux P n → RotationsOnLabels ⟨opsOf op, G⟩
+  latticeRotations : ∀ G, Words P op o G → Energy.Choice P.tr → Energy.BoxFlux P n → Recon.Quarter.QuarterCovariant P.R → Recon.Quarter.LatticeRotations ⟨opsOf op, G⟩
   -- 4b. the supercurrent (4a, the vacuum energy: `Recon.ScalarEstimates`)
   fluxFormula : Energy.FluxFormulaHalf D n
   -- 5. short distances
@@ -47,7 +48,6 @@ structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : Bound
   -- 6. charges
   wardBeside : Ordered.WardBesideHalf P o.R n
   stressWard : ∀ G t, Theories P op n o G t → WardLabels.StressWard (withLimit P t)
-  currentSpinHalf : ∀ G t, Theories P op n o G t → CurrentSpinHalf (withLimit P t)
   rSquareHalf : ∀ G t, Theories P op n o G t → RSquareHalf (withLimit P t)
   halfMultiplet : ∀ G t, Theories P op n o G t → Action.HalfMultiplet (withLimit P t)
   latticeCharge : ∀ G t, Theories P op n o G t → RingSplit.LatticeCharge (auxOf X t) ⟨opsOf op, G⟩ n

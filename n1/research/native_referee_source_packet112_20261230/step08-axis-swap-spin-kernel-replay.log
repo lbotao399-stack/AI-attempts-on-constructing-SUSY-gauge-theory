@@ -1,0 +1,6 @@
+'Paper.clifford_axis_difference_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.clifford_axis_difference_anticomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.clifford_axis_difference_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.clifford_reflection_anticommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.clifford_exchange_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.clifford_exchange_second' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.ActualSeedOwnerCardinality851.nativeOwnerMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeedOwnerCardinality851.nativeOwnerSeedPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSeedOwnerCardinality851.nativeOwnerNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSeedOwnerCardinality851.actualOwnerProductPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

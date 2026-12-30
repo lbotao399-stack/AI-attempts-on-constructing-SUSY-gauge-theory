@@ -1,0 +1,13 @@
+'XuGap.ActualLiftedDisplacementRoster851.encodeLiftCoordinate_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualLiftedDisplacementRoster851.encodeLift_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLiftedDisplacementRoster851.liftMagnitude_actualCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualLiftedDisplacementRoster851.actualLiftedPathMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualLiftedDisplacementRoster851.actualLiftedRosterSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

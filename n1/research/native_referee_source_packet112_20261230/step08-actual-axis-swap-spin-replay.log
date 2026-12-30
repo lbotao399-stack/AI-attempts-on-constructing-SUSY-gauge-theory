@@ -1,0 +1,5 @@
+'Paper.axisSwapScale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwapSpin_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwapSpin_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwapNormal_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwapSpin_star' depends on axioms: [propext, Classical.choice, Quot.sound]

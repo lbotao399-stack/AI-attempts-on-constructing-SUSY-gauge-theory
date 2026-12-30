@@ -1,0 +1,180 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact generated component path-row manifest b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curved compression path manifest 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualNativeQuaternionChord851",
+    "OriginalActualRepairPathCompatibility851",
+    "OriginalActualRepairCompactAngle851",
+    "OriginalActualReplicaParent851",
+    "OriginalActualRepairedGaugeFrame851",
+    "OriginalActualReplicaPlaquette851",
+    "OriginalActualRepairClippedField851",
+    "OriginalActualReplicaStraight851",
+    "OriginalActualRepairCompatiblePair851"
+  ],
+  "all_sources": {
+    "OriginalActualNativeQuaternionChord851": {
+      "source": "OriginalActualNativeQuaternionChord851.lean",
+      "sha256": "f10a61d72e7fd2dcb6308be0534b7cbd8cc64e162c4550449c5beaeccca23c5d",
+      "log": "logs/OriginalActualNativeQuaternionChord851.log",
+      "log_sha256": "c5bc9bb8977592873e8edeb4f411f81b91a361f494717e50d9b6b817cf5833c5",
+      "imports": [
+        "OriginalActualNativeCurvatureChord851",
+        "Mathlib.Analysis.InnerProductSpace.PiL2"
+      ],
+      "object_sha256": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "Historical actual native chord module, prior independent proof/review, included for portable dependency only; no new proof count."
+    },
+    "OriginalActualRepairPathCompatibility851": {
+      "source": "OriginalActualRepairPathCompatibility851.lean",
+      "sha256": "5d8dafba901e928f1c318316d9ef9be450191e1184ce6a8a752ec962487ca5b0",
+      "log": "logs/OriginalActualRepairPathCompatibility851.log",
+      "log_sha256": "ef4e92f690fe0ba820eefd519b44ba44ae7850484a27fa876553a8dbc28b5802",
+      "imports": [
+        "OriginalActualNativeGroupedPathPrice851",
+        "OriginalActualNativeQuaternionChord851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualRepairCompactAngle851": {
+      "source": "OriginalActualRepairCompactAngle851.lean",
+      "sha256": "fb4e3a4e75b03f548cdac5192ae58de2735055ac51c1abce27ca2fc15c3f995c",
+      "log": "logs/OriginalActualRepairCompactAngle851.log",
+      "log_sha256": "4d3d020c239583dd6032211cce3081b1a2d5127e67ead892ee8d9a21cbb8ecdf",
+      "imports": [
+        "OriginalActualNativeAdjointPathLipschitz851",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "6d97400abab9f3e6f019f197f7a4e2a85bcb75c00bf897b7c60d6adc2112c4b0",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualReplicaParent851": {
+      "source": "OriginalActualReplicaParent851.lean",
+      "sha256": "4e96a8620e9c10ad3dff504565fa031fb53183b8a911a48a1a55712a6889992e",
+      "log": "logs/OriginalActualReplicaParent851.log",
+      "log_sha256": "5330b859487aaef4537be1c8d98f21de4744ef6b2001ddec9860dbb3f4b5351b",
+      "imports": [
+        "OriginalActualCenteredCellLabelCount851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "ce779b5de5b082d38876990eb5f944bf788c8c82b3c6ca5f7d518bbbbea1a245",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualRepairedGaugeFrame851": {
+      "source": "OriginalActualRepairedGaugeFrame851.lean",
+      "sha256": "640d07fa3538d9a3146268b7ea3a9661af5bb2dc7ec12214669315c7106e8393",
+      "log": "logs/OriginalActualRepairedGaugeFrame851.log",
+      "log_sha256": "af526d2958c4437f19b46004798f1a6ddfa7072be3a9946fa267acef095d8594",
+      "imports": [
+        "OriginalActualRepairPathCompatibility851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "39795c262781ae93278ae22c7dbc7096929339262600428d5e156be6fc72e2cd",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualReplicaPlaquette851": {
+      "source": "OriginalActualReplicaPlaquette851.lean",
+      "sha256": "96a217ad7ae978a3da4ada33e339a3207a8316e30122650a46d78f477478261a",
+      "log": "logs/OriginalActualReplicaPlaquette851.log",
+      "log_sha256": "2d688f9d0b2d44ee3d661e22ba29da0e1e76177491f01b62f93abaa44564dc7c",
+      "imports": [
+        "OriginalActualReplicaParent851",
+        "OriginalActualRepairPathCompatibility851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "2e407d811408f5a02b62351ab11045c65ec6684b246a9f00bd1abc331c7b127d",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualRepairClippedField851": {
+      "source": "OriginalActualRepairClippedField851.lean",
+      "sha256": "d1367d5d59cc5bbafab2a781b963c76280b368d2c1cc6dc1148faa2492304f97",
+      "log": "logs/OriginalActualRepairClippedField851.log",
+      "log_sha256": "8a46427288280b01190e9dc13f9378c6c76f4a12aae2ece29304afaec5b61777",
+      "imports": [
+        "OriginalActualRepairCompactAngle851",
+        "OriginalActualRepairPathCompatibility851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "0d010590700a7bb8e5fe915ccbe7bd6dca34dec6c71a178cd201ed150d4814de",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualReplicaStraight851": {
+      "source": "OriginalActualReplicaStraight851.lean",
+      "sha256": "7754c767992f4760710eee0acaabcea90b0cc9ab2425324c11c17a96f2fc54a6",
+      "log": "logs/OriginalActualReplicaStraight851.log",
+      "log_sha256": "1a6755f0b503e7e6ab63a0875ab185c0b27607cf448e7b4e6459c92f6cd8a575",
+      "imports": [
+        "OriginalActualReplicaPlaquette851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "7907d2c2c337bd29689b9b8088a8b8fef94e5e53527787c0c1429aa86e658303",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    },
+    "OriginalActualRepairCompatiblePair851": {
+      "source": "OriginalActualRepairCompatiblePair851.lean",
+      "sha256": "36e97c8ffc1f70afbdddef687c1cb7a1a654667714039d6176eeafc12be503d9",
+      "log": "logs/OriginalActualRepairCompatiblePair851.log",
+      "log_sha256": "46c134d408fec3dcad9130837098610e0656320952119cc0790f9960df3cf675",
+      "imports": [
+        "OriginalActualReplicaStraight851",
+        "OriginalActualRepairClippedField851",
+        "OriginalActualRepairedGaugeFrame851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "61607dd88ce0775af4d7ec62e1a10647aa001962f87a44ca8166f03ae63587c2",
+      "author_exit": 0,
+      "reports": 5,
+      "provenance": "New actual native Repair(2) source Dec30; original primary overlap_occupied_repair_dec24.md \u00a72 (1),(2) and \u00a73."
+    }
+  }
+}

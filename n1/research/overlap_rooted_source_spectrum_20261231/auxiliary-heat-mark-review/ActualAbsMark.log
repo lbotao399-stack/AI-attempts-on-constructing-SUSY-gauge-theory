@@ -1,0 +1,4 @@
+'Step18Aux.LocalHeat.Mark.actual_slack_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_sign_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_Pi_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_Abs_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]

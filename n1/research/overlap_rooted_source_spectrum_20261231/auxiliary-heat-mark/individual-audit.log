@@ -1,0 +1,49 @@
+=== RootedMarkRows ===
+'Step18Aux.LocalHeat.Mark.root_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.root_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.root_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== SlackPowerRows ===
+'Step18Aux.LocalHeat.Mark.slack_power_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.slack_power_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.slack_power_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.slack_power_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineMarkGeometry ===
+'Step18Aux.LocalHeat.Mark.fineSite_injective' depends on axioms: [propext, Quot.sound]
+'Step18Aux.LocalHeat.Mark.second_ne_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.first_change_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.first_left_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.H_change_row_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.H_change_col_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineMarkHRoot ===
+'Step18Aux.LocalHeat.Mark.H_change_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.fine_first_H_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RootedProjectorDiff ===
+'Step18Aux.LocalHeat.Mark.pow_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.slack_diff_power_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.seriesCost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.derivativeSeriesCost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.rsEval_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.rsEval_root_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualAbsMark ===
+'Step18Aux.LocalHeat.Mark.actual_slack_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_sign_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_Pi_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_Abs_diff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatDuhamel ===
+'Step18Aux.LocalHeat.Mark.actual_duhamel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.root_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.duhamel_mark_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualLinkMarkCost ===
+'Step18Aux.LocalHeat.Mark.hopping_mark_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_H_mark_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_fine_H_mark_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualSupportLocalTurn ===
+'Step18Aux.LocalHeat.Mark.support_eventually_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.support_eventually_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualProjectedHeatMark ===
+'Step18Aux.LocalHeat.Mark.heat_mark_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_projected_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.actual_tensor_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.literal_fine_tensor_H_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineGroupMarkReceiver ===
+'Step18Aux.LocalHeat.Mark.literal_fine_group_mark' depends on axioms: [propext, Classical.choice, Quot.sound]

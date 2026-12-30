@@ -1,0 +1,6 @@
+(0, 1) (2, 3) equations 576 columns 96 rank 94 minor determinant mod101 47
+(2, 3) (0, 1) equations 576 columns 96 rank 94 minor determinant mod101 54
+(0, 1) (0, 1, 2, 3) equations 1152 columns 192 rank 190 minor determinant mod101 86
+(2, 3) (0, 1, 2, 3) equations 1152 columns 192 rank 190 minor determinant mod101 15
+all four exact current covariance, gamma-trace projection and rank certificates PASS
+proper inversion spin lift proportional to gammaFive: PASS

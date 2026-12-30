@@ -1,0 +1,28 @@
+{
+  "lean": "4.32.0",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "threads": 1,
+  "trust": 0,
+  "warningAsError": true,
+  "module_audits": {
+    "donor/NativeIndexSlice.lean": 0,
+    "donor/XuGap/ActualNativeTorusWeight.lean": 11,
+    "donor/XuGap/ActualU03NativeConnectedCoverCard948.lean": 2,
+    "donor/OriginalActualReadWindowPathCover948.lean": 6,
+    "ActualFineRootSeparation.lean": 4,
+    "FineSeamCounterexample.lean": 1,
+    "ActualFineCoverCharge.lean": 8,
+    "ActualConnectedSpare.lean": 1,
+    "ActualConnectedNormalization.lean": 1
+  },
+  "new_audits": 15,
+  "total_audits": 34,
+  "standard_only": true,
+  "exit": 0,
+  "exact_root_cases": 338349,
+  "complete_path_cases": 32800,
+  "mutations": [
+    "naive seam distance",
+    "disconnected-cover"
+  ]
+}

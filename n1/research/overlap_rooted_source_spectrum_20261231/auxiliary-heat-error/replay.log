@@ -1,0 +1,136 @@
+ActualCompletePairFrame.lean: OK
+ActualHeatPairCoefficient432.lean: OK
+ActualHeatScheduleObstruction.lean: OK
+ActualLinkedHeatSpectrum.lean: OK
+ActualPairCeiling.lean: OK
+ActualPairForm.lean: OK
+ActualPairScalar.lean: OK
+ActualPairedKetError.lean: OK
+GuardedNativeRead.lean: OK
+NativeHeatTrajectory.lean: OK
+NativePairDiagonalHeat.lean: OK
+NativePairIsometry.lean: OK
+PairNormObstruction.lean: OK
+PairProductError.lean: OK
+PairedHeatKetError.lean: OK
+compile.sh: OK
+replay.sh: OK
+provenance.py: OK
+check_heat.py: OK
+README.md: OK
+n1/research/native_referee_physical_packet106_20261230/ActualHeatPairCoefficient432.lean 4ad5971b26f9ca27c7b8df228ced6332930a0dec
+n1/research/native_referee_physical_packet106_20261230/ActualSameSubtraction432.lean 33f2fd7c46e819d40a55aac3b9c41c2fc5a8958a
+n1/research/overlap_adjoint_20261205/overlap_gram_heat_dec25.md 811a954fedcb13e86aaf8f6061994c41a71e7e8d
+n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md 861e6c03a5bd8857304e336f339076d1115f7b58
+n1/research/overlap_adjoint_20261205/overlap_schedule_common_dec26.md c07cdcd69795530093b3566ba10ce8640ca61923
+n1/research/overlap_adjoint_20261205/overlap_bilinear_measured_contact_dec27.md de558f8f22bb2a9fc66af3b17f275a7d124ea5a7
+owner byte identical: formal/overlay/Paper/Functional.lean
+owner byte identical: formal/overlay/Paper/Step02.lean
+owner byte identical: formal/overlay/Paper/Haar.lean
+owner byte identical: formal/overlay/Paper/Symmetry.lean
+owner declarations identical, narrowed prior cached imports: formal/overlay/Paper/Pfaffian.lean
+prior source lock verified: occupied-native 0ce7f8e07e228d5baa440cd9e43678f2d772a8a09fe04f524dfb0da0eca89d07
+prior source lock verified: occupied-reference bfee3785102747d97a8086845b44fea7590a4f7a13257a0c7fc28ecba7e6eda2
+prior source lock verified: auxiliary-midpoint 5ae128ffc12f423f86e405c98466543c9feb8026ee6493c6ddc79eaffb3c77d2
+owner toolchain verified
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+=== ActualHeatPairCoefficient432 ===
+'ActualHeatPairCoefficient432.pairEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.allPairEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.heatCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.mismatch_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.anyMismatchSuppressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatPairCoefficient432.plusEnergy_traceZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualLinkedHeatSpectrum ===
+'Step18Aux.Heat.linked_h_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.linked_h_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.linked_h_quaternionic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.linked_h_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_eigenpair_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_eigen_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualCompletePairFrame ===
+'Step18Aux.Heat.actual_eigenpair_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.pairVec_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.pairVec_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actualPairBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actualPairBasis_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_lam_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPairCeiling ===
+'Step18Aux.Heat.actual_lam_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PairedHeatKetError ===
+'Step18Aux.Heat.original_heat_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.occupiedKet_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.extracted_error_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.sum_coordinate_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_ket_norm_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_endword_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PairProductError ===
+'Step18Aux.Heat.coefficient_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.all_coefficients_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.coordinate_error_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.paired_ket_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.uniform_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.exponential_paired_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPairedKetError ===
+'Step18Aux.Heat.actual_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_extracted_ket_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_endword_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PairNormObstruction ===
+'Step18Aux.Heat.oneFlip_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.oneFlip_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NativePairDiagonalHeat ===
+'Step18Aux.Heat.actual_number_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_pair_quantize_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_pair_exp_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.createWord_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.pairedSlots_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativePairColumn_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativePairColumn_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_heat_pairs_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatScheduleObstruction ===
+'Step18Aux.Heat.heatClock_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.total_lower_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_pair_schedule_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_schedule_norm_lower_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.upper_budget_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NativePairIsometry ===
+'Step18Aux.Heat.nativeL2Column_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativeEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_heat_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_norm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPairScalar ===
+'Step18Aux.Heat.linked_h_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.occupied_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_trace_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualPairForm ===
+'Step18Aux.Heat.pairVec_partner_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.frame_pairing_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.physical_pairing_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GuardedNativeRead ===
+'Step18Aux.Heat.nativeRead_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativeRead_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.guarded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.normalized_native_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NativeHeatTrajectory ===
+'Step18Aux.Heat.actual_native_trace_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_trajectory_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+73 standard-only audit occurrences, 72 unique declarations.
+exact spectral rosters 372 native all-pattern checks 6216
+KILLED wrong reference band ((-2,), (False,))
+KILLED drop pair factor two ((-2,), (True,))
+KILLED count only one excitation ((-2, -2), 2)
+KILLED drop actual CAR phase ('reversed label ranks', (True, True), -1)
+KILLED conjugate-transpose instead of pairing transpose nonreal 3/5,4i/5 pair
+KILLED lose first partner minus same nonreal pair
+KILLED unguarded occupied denominator (0, Fraction(1, 2))
+KILLED claim whole raw ket converges on log-square clock 2^m -52m² grows
+PASS: exact finite pair/CAR/ratio tests plus clock comparison diagnostic.
+15 modules, 73 audits, exact tests: EXIT0

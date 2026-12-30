@@ -1,0 +1,39 @@
+REPLAY ActualHeldGaugeCumulant.lean
+'Step17Source.Occupied.HardTwo.scalarGrade_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeMoment_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeConnected_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.effectiveWeight_positive_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeConnected_zero_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_gauge_cumulant_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_connected_marked_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_connected_marked_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeConnected_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeConnected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.bilinear_head_connected_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.bilinear_second_gauge_pair_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY ActualHeldFineStencil.lean
+'Step17Source.Occupied.HardTwo.fineSite_parity' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.transverse_not_second' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_fieldStrength_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.faceRRead_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_fineFace_held' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_heldGaugeFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.markRRead_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.heldGaugeFactor_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.jointRRead_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_heldJointGaugeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.heldJointGaugeWord_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.fineGaugeCoefficient_held_stencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0

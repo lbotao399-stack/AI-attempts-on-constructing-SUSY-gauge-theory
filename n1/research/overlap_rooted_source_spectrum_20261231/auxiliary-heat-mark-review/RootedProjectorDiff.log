@@ -1,0 +1,6 @@
+'Step18Aux.LocalHeat.Mark.pow_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.slack_diff_power_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.seriesCost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.derivativeSeriesCost_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.rsEval_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Mark.rsEval_root_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

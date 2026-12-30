@@ -1,0 +1,10 @@
+'XuGap.ActualWickCrossComponentSwap851.actualApplyLetterSMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickCrossComponentSwap851.actualApplyWordSMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickCrossComponentSwap851.actualCrossLetterSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickCrossComponentSwap851.actualCrossLetterWordSwap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickCrossComponentSwap851.actualCrossWordSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickCrossComponentSwap851.actualEvenComponentSwap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

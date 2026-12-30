@@ -1,0 +1,5 @@
+'Step18Aux.Heat.heatClock_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.total_lower_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_pair_schedule_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_schedule_norm_lower_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.upper_budget_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

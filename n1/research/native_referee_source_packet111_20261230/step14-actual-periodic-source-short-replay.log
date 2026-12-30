@@ -1,0 +1,5 @@
+'Paper.FixedPeriod.periodShift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.periodize_translate_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.periodize_eq_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.latticeCorrelation_test_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FixedPeriod.periodizedProductSource_periodicNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

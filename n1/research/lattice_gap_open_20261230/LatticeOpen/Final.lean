@@ -36,6 +36,7 @@ import Recon.Proof.TorusTranslation
 import Recon.Proof.FreeFacts
 import Recon.Proof.ScalarStep
 import Recon.Proof.SquareNotClosed
+import Recon.Compose.QuarterRoot
 import Recon.Proof.Partition
 import Recon.Compose.ScalarFamily
 
@@ -112,11 +113,12 @@ theorem OpenLeaves.lattice (h : OpenLeaves P op D X n o) (g : BoundsSplit.Grid D
   periodic := h.periodicEstimate
   shift := Recon.torusTranslation X
 
-theorem OpenLeaves.points (h : OpenLeaves P op D X n o) (G : Selection P.R → Points) (w : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
+theorem OpenLeaves.points (h : OpenLeaves P op D X n o) (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l : SmallLattice P op D X n o)
+    (q : Recon.Quarter.QuarterConditions P.R n) (G : Selection P.R → Points) (w : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (s : SmoothPoints (P := P) ⟨opsOf op, G⟩) : SmallPoints P ⟨opsOf op, G⟩ n := by
   have a : Words P op o G := ⟨w, s⟩
   exact
-    { labels := h.rotationsOnLabels G a, der := h.derivatives G a, chess := Board.chessboard P _, free := h.freeLimitLevel G a
+    { labels := fun c b => Recon.Quarter.labels_of_quarter choice g l w s (h.latticeRotations G a c b q.maps), der := h.derivatives G a, chess := Board.chessboard P _, free := h.freeLimitLevel G a
       equations := h.fieldEquations G a }
 
 /-- `SmallCluster` is not among the open leaves: it follows from `ExpansionBound` (`Recon.smallCluster`). -/
@@ -132,23 +134,28 @@ theorem square_of_frame {E : Euclid P} (l : LatticeFacts P E) (c : Chosen P E) (
     fun s _ => (Action.dims_of_names (built l closed.closed c s) (m s) d).2.2
 
 /-- `ChargesAct` is not among the open leaves: it follows from `ShortDistanceFrame` (`Act.lean`). -/
-theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l : SmallLattice P op D X n o) : AfterWords P op X n o where
-  points := h.points
+theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l : SmallLattice P op D X n o)
+    (q : Recon.Quarter.QuarterConditions P.R n) : AfterWords P op X n o where
+  points := h.points choice g l q
   limit G w s t c m u := by
     have a : Theories P op n o G t := ⟨⟨w, s⟩, c, m, u⟩
-    have f := facts_of_words choice g l h.points w s
+    have f := facts_of_words choice g l (h.points choice g l q) w s
     have f' : LatticeFacts (withLimit P t) ⟨opsOf op, G⟩ := ⟨f.points, f.trans, f.rot, f.der, f.refl, f.bound⟩
     have act := chargesAct (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' closed.closed c small.facts (h.shortDistanceFrame G t a)
     have notClosed := square_of_frame (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' c m l.list.dims (h.shortDistanceFrame G t a)
     have cluster : Decay.SmallCluster (withLimit P t) := cluster_of_expansion l w f' c (h.expansionBound G t a)
     -- before the limit theories are used for charges: the flux of `J` vanishes at zero vacuum energy
     have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
-    have pa := ((h.points G w s).labels choice (Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux))).full_turn
+    have box := Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux)
+    have pa := ((h.points choice g l q G w s).labels choice box).full_turn
+    have lr := h.latticeRotations G ⟨w, s⟩ choice box q.maps
+    have spin := Recon.Quarter.spin_of_quarter (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' closed.closed c m l.list.dims ⟨lr.quarter, lr.reflected⟩ q.current
+      (h.halfMultiplet G t a) (h.shortDistanceFrame G t a)
     have outer : Ordered.OuterDecayHalf (withLimit P t) o.R n :=
       Recon.outerDecayHalf (P := withLimit P t) (E := ⟨opsOf op, G⟩) w f' (built f' closed.closed c) (fun _ => rfl) pa m l.list.mirror l.list.odd l.ward
     exact
       { outer := outer, loc := h.periodicDerivative G t a, null := h.nullInP G t a, same := h.sameExpansion G t a, stress := h.stressWard G t a
-        spin := h.currentSpinHalf G t a, square := h.rSquareHalf G t a, half := h.halfMultiplet G t a, act := act
+        spin := spin, square := h.rSquareHalf G t a, half := h.halfMultiplet G t a, act := act
         small := cluster, running := h.runningWitness G t a, charge := h.latticeCharge G t a
         frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a }
 
@@ -161,12 +168,12 @@ theorem final_of_open {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattice
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ OpenLeaves P op D X n o) : Final := by
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ OpenLeaves P op D X n o) : Final := by
   refine final_of_lattices lat hK S h0 (Recon.room h0 hI) form (est.strong lat hK h0 hI form) Recon.partitionHolomorphic family closed small cond fun δ hδ hQ p c hp hc ch lower => ?_
-  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, h⟩ := rest δ hδ hQ p c hp hc ch lower
+  obtain ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, r, li, q, h⟩ := rest δ hδ hQ p c hp hc ch lower
   have ex : ExplicitLattice P.tr j _ := ExplicitLattice.of_massless e (((lat.explicit δ).sub hp hc).sub hp' hc')
   have g := ex.grid a
   have la := h.lattice g r li
-  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, la, h.after (choice_of_massless e (ch.sub hp' hc')) g la⟩
+  exact ⟨P, p', c', hp', hc', e, op, D, X, n, o, a, la, h.after (choice_of_massless e (ch.sub hp' hc')) g la q⟩
 
 end LatticeOpen

@@ -1,0 +1,289 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualGeneratedAncillaryQueryCounts851",
+    "OriginalActualWickSeparateComponent851",
+    "OriginalActualWickCrossComponentSwap851",
+    "OriginalActualGeneratedOwnerData851",
+    "OriginalActualGeneratedComponentIntegrated851",
+    "OriginalActualCompletePathMatrix948",
+    "OriginalActualCompleteThreeListPrice948",
+    "OriginalActualCompleteContinuedPath948",
+    "OriginalActualCompleteNeumannPath948",
+    "OriginalActualThreeListPhysicalPaths851",
+    "OriginalActualNativeAdjointPathLipschitz851",
+    "OriginalActualThreeListOpenPairPaths851",
+    "OriginalActualNativeAdditiveAxialCurl851",
+    "OriginalActualNativeSignedRootedPredictor851"
+  ],
+  "new_root_modules": [
+    "OriginalActualGeneratedAncillaryQueryCounts851",
+    "OriginalActualWickSeparateComponent851",
+    "OriginalActualWickCrossComponentSwap851",
+    "OriginalActualGeneratedOwnerData851",
+    "OriginalActualGeneratedComponentIntegrated851",
+    "OriginalActualThreeListPhysicalPaths851",
+    "OriginalActualNativeAdjointPathLipschitz851",
+    "OriginalActualThreeListOpenPairPaths851"
+  ],
+  "historical_432_replay_or_port": [
+    "OriginalActualCompletePathMatrix948",
+    "OriginalActualCompleteThreeListPrice948",
+    "OriginalActualCompleteContinuedPath948",
+    "OriginalActualCompleteNeumannPath948",
+    "OriginalActualNativeAdditiveAxialCurl851",
+    "OriginalActualNativeSignedRootedPredictor851"
+  ],
+  "source_count": 14,
+  "all_sources": {
+    "OriginalActualGeneratedAncillaryQueryCounts851": {
+      "source": "OriginalActualGeneratedAncillaryQueryCounts851.lean",
+      "sha256": "a69cfecdeea15134bdbe1e156a3360d6d671d5178cc6c30a7a27adb76949ace7",
+      "imports": [
+        "OriginalActualGeneratedOwnerModulus851",
+        "OriginalActualGeneratedIncidentCard851",
+        "OriginalActualOwnerBallCount851",
+        "OriginalActualFineOwnerAncillaryCount851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "042a2cea93335fb396ee683ec2a94cfb1978180b1732fefb3f769a45b2185ac7",
+      "log": "verification/OriginalActualGeneratedAncillaryQueryCounts851.v432-v135.log",
+      "log_sha256": "711b456ddedcd5ce4ae3737e97b70588b743a19938c550384a377bf500c34117",
+      "role": "new exact native source"
+    },
+    "OriginalActualWickSeparateComponent851": {
+      "source": "OriginalActualWickSeparateComponent851.lean",
+      "sha256": "c0ff444c0f0109d03bfc9bf003b69b318cee4968c636fe313b87f88a3db1f182",
+      "imports": [
+        "OriginalActualWickRecordCoverage851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "76bf82a02ed1429252128988d404d72e5108b6bf7ba8e87d10aca4a026e24c4e",
+      "log": "verification/OriginalActualWickSeparateComponent851.v432-v135.log",
+      "log_sha256": "7d6d86c8a06b75ce1309fb59c6d11e3688995d22f212a49dcc9eb0cd5e909481",
+      "role": "new exact native source"
+    },
+    "OriginalActualWickCrossComponentSwap851": {
+      "source": "OriginalActualWickCrossComponentSwap851.lean",
+      "sha256": "520b97089dea07a055a01c6e0fbedc242ae8c5c8f8400dd3aa1c8a15154acbea",
+      "imports": [
+        "OriginalActualWickSeparateComponent851",
+        "OriginalActualCanonicalOpenWord851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "62e1015bff2082bf145a198dd041ced0594453fa7d4f8fbba4b51b4503012da5",
+      "log": "verification/OriginalActualWickCrossComponentSwap851.v432-v136.log",
+      "log_sha256": "86e1ba3fd3676d68122fe4ed5d57df0b7f80dc57675bd29762bba32de7a34cdb",
+      "role": "new exact native source"
+    },
+    "OriginalActualGeneratedOwnerData851": {
+      "source": "OriginalActualGeneratedOwnerData851.lean",
+      "sha256": "3bd8b6ed142f3c88ba9c50b5f0aefeefd22786900295dce476083fe3f73f0fc4",
+      "imports": [
+        "OriginalActualGeneratedOwnerModulus851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 1,
+      "object_sha256": "9dbcf4ebefeeaa580167cb7b521b9d981a09a1f28cc28282dc4da0cf8431297f",
+      "log": "verification/OriginalActualGeneratedOwnerData851.v432-v136.log",
+      "log_sha256": "e91920fb0976628227d2078fb0ec1e8e4576d21fe34a8a5ef3c9f5c357468d17",
+      "role": "new exact native source"
+    },
+    "OriginalActualGeneratedComponentIntegrated851": {
+      "source": "OriginalActualGeneratedComponentIntegrated851.lean",
+      "sha256": "6d1d65220224c9ad45198652139b69bfba85042512ba81c8d03661d4ac9b7cac",
+      "imports": [
+        "OriginalActualGeneratedOwnerData851",
+        "OriginalActualWickPhysicalKey851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "52622676b1e44398670c71f44f3b8b13ec7ce5c75cc90f018b9924bea5a9b765",
+      "log": "verification/OriginalActualGeneratedComponentIntegrated851.v432-v137.log",
+      "log_sha256": "2882da340ba535765c5d5103b46e50a7c7a19f43d81fdb03a0897faf3986168d",
+      "role": "new exact native source"
+    },
+    "OriginalActualCompletePathMatrix948": {
+      "source": "OriginalActualCompletePathMatrix948.lean",
+      "sha256": "a333d9eb9159f5befd300c649916b5eb2203cb2a6942589e1193d28a1a8b9039",
+      "imports": [
+        "OriginalActualRectangularThreeListContraction948",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "23e1818bcbd4d50a796c52aa4341fd091b81569cda6207ba05c6f359bb5f50b3",
+      "log": "verification/OriginalActualCompletePathMatrix948.v432-v138.log",
+      "log_sha256": "d4efdd0803defb95b47168474fc9825c9e216765d7b73d409e22743ba9ba0348",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source73_20261230/B7/OriginalActualCompletePathMatrix948.lean"
+      }
+    },
+    "OriginalActualCompleteThreeListPrice948": {
+      "source": "OriginalActualCompleteThreeListPrice948.lean",
+      "sha256": "50aa4114d9754016584e6dc1fa3c9b3ebdf6660a8682945538520de40f8f24a6",
+      "imports": [
+        "OriginalActualCompletePathMatrix948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "928e8d5fcd7be6fa14e05b29e8c5fdab4587b73a3d2cece495c510108fb1b852",
+      "log": "verification/OriginalActualCompleteThreeListPrice948.v432-v141.log",
+      "log_sha256": "83be37e63ffdb8ea26c65406916d9b12c06c3a215c74b951c7293897f8f81004",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source73_20261230/B7/OriginalActualCompleteThreeListPrice948.lean"
+      }
+    },
+    "OriginalActualCompleteContinuedPath948": {
+      "source": "OriginalActualCompleteContinuedPath948.lean",
+      "sha256": "fb846e95729545397a7ac44bbb66dd77590cebd0fbb89079d478da5535ff54f1",
+      "imports": [
+        "OriginalActualCompleteThreeListPrice948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "c74d256f48bc999c3afd2c7a97e7c960be4d4ed6a889a92cd9346247e0fdd7b4",
+      "log": "verification/OriginalActualCompleteContinuedPath948.v432-v141.log",
+      "log_sha256": "6d77b80dc83a9989247b76c8a4b09ed3654b18a68c9b38bc0c46567fed5a558d",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source73_20261230/B7/OriginalActualCompleteContinuedPath948.lean"
+      }
+    },
+    "OriginalActualCompleteNeumannPath948": {
+      "source": "OriginalActualCompleteNeumannPath948.lean",
+      "sha256": "9fabc22b5ea7a9979ed82a022b59a0eaf20df2774902b3a0e7b8987eadc55d96",
+      "imports": [
+        "OriginalActualCompleteThreeListPrice948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "8c3b3ef13f726be3f7190d4dd92c8ec88818b48c2497c0528c2029787eee71b7",
+      "log": "verification/OriginalActualCompleteNeumannPath948.v432-v144.log",
+      "log_sha256": "4f562e31536df4561206446c4f6875d7c68d4dd1820732665a3fd2d0f98c532d",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source74_20261230/B7/OriginalActualCompleteNeumannPath948.lean"
+      }
+    },
+    "OriginalActualThreeListPhysicalPaths851": {
+      "source": "OriginalActualThreeListPhysicalPaths851.lean",
+      "sha256": "d079281c790c7d0763f084ec925548372310b079bae65963448f3774a25006c7",
+      "imports": [
+        "OriginalActualCompleteNeumannPath948",
+        "OriginalActualCompleteContinuedPath948",
+        "OriginalActualThreeListArgumentMatrices948",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "70d3ebc86e3268b9e529fcfbcbfc0530303df0d278d134357f15877e18a7ac40",
+      "log": "verification/OriginalActualThreeListPhysicalPaths851.v432-v145.log",
+      "log_sha256": "122c0825abf1149ca6ea5dde89a7a4aa32a0eba430162e45121056bfe206e284",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeAdjointPathLipschitz851": {
+      "source": "OriginalActualNativeAdjointPathLipschitz851.lean",
+      "sha256": "b77cd2ac7bdbfaa816d695bbdfb8764c45d17658dc4e2859e56a7be9fa672a6a",
+      "imports": [
+        "OriginalActualNativeCurvatureChord851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "b4ce996796bc564b350dc2a0d2719084859f1b19681e13537297f3707fa2dfbb",
+      "log": "verification/OriginalActualNativeAdjointPathLipschitz851.v432-v145.log",
+      "log_sha256": "b6bcf235eb1cd1ae8459114ba739eda9d7938332ccdfb4c6bb570705a78f24de",
+      "role": "new exact native source"
+    },
+    "OriginalActualThreeListOpenPairPaths851": {
+      "source": "OriginalActualThreeListOpenPairPaths851.lean",
+      "sha256": "315d7a200dac4fa11959f1807aa82eef57e5c0a517fe5b8cec835408a1bd985a",
+      "imports": [
+        "OriginalActualThreeListPhysicalPaths851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "26bdb50bcd05dbc1eacde5a671a768c1d0dd61917e5380904316df6560048b3a",
+      "log": "verification/OriginalActualThreeListOpenPairPaths851.v432-v148.log",
+      "log_sha256": "012651bf398ca0702b2e6fedda643a8c83b1a1c39b716ae89e57b1c7758f3067",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeAdditiveAxialCurl851": {
+      "source": "OriginalActualNativeAdditiveAxialCurl851.lean",
+      "sha256": "ee21433d50521524cc0bc75d9ac22abc80be1bab27b110ce5de12d3ebbad7fcf",
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 7,
+      "object_sha256": "75b04c95c07d39b8829c4f6b9ad86b4ee815eb475554427508ae63af8c4bc7f2",
+      "log": "verification/OriginalActualNativeAdditiveAxialCurl851.v432-v146.log",
+      "log_sha256": "c9e747ce2a99cd6ae5ecb0791be2bfbca92864e82dcfd3678d99f4b4b6bb7a98",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source74_20261230/B1/OriginalActualNativeAdditiveAxialCurl851.lean"
+      }
+    },
+    "OriginalActualNativeSignedRootedPredictor851": {
+      "source": "OriginalActualNativeSignedRootedPredictor851.lean",
+      "sha256": "8721e932b071cdafd5212a87718e6fc93627fe3c1cce21930e2faf770cf1f42e",
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 9,
+      "object_sha256": "d6ffe0f2690ab9cefef3cedd088ff013877b809ddd86a51026ebd511c4dca3ef",
+      "log": "verification/OriginalActualNativeSignedRootedPredictor851.v432-v146.log",
+      "log_sha256": "abc4409e7462c69642c41b0d859bfe28fa21e2b7db9931f0428e4f9bdb09d843",
+      "role": "historical native 4.19 source, pinned 4.32 replay/port (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source74_20261230/B1/OriginalActualNativeSignedRootedPredictor851.lean"
+      }
+    }
+  }
+}

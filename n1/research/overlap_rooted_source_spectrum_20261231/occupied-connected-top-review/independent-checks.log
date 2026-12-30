@@ -1,0 +1,3 @@
+PASS 76377 exact signed fine shifts (incl nonminimal winding), seam=3/4 vs 1/4
+PASS 3500 complete literal 4D torus walk covers, 1168 multi/full-winding paths; full-lift without truncation and endpoints-only mutations rejected
+PASS 2000 exact rational signed grouped weighted sums/common vacuum compensations; wrong denominator and unweighted mutation rejected

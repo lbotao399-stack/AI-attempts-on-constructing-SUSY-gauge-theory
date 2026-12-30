@@ -12,7 +12,7 @@ programme reflectionPositive ReflectionPositiveO
 programme derivatives Derivatives
 programme fieldEquations FieldEquations
 programme wordRotation WordRotationO
-programme rotationsOnLabels RotationsOnLabels
+programme latticeRotations LatticeRotations
 programme fluxFormula FluxFormulaHalf
 programme freeLimitLevel FreeLimitLevel
 programme sectorFreeLimit SectorFreeLimit
@@ -21,7 +21,6 @@ programme runningWitness RunningWitness
 programme expansionBound ExpansionBound
 programme wardBeside WardBesideHalf
 programme stressWard StressWard
-programme currentSpinHalf CurrentSpinHalf
 programme rSquareHalf RSquareHalf
 programme halfMultiplet HalfMultiplet
 programme latticeCharge LatticeCharge

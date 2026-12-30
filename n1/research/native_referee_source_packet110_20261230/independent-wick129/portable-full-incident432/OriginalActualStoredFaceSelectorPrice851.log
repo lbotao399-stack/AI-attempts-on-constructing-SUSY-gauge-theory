@@ -1,0 +1,8 @@
+'XuGap.ActualStoredFaceSelectorPrice851.anchorInjective' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStoredFaceSelectorPrice851.faceInjective' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualStoredFaceSelectorPrice851.storedFaceFailedPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStoredFaceSelectorPrice851.restrictedFaceFailedPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

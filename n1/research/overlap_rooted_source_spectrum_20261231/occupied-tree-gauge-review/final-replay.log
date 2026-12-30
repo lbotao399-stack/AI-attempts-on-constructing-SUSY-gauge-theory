@@ -1,0 +1,63 @@
+/tmp/occupied-tree-gauge-review.<run>
+START TreeCellsPort
+EXIT0 TreeCellsPort
+START ActualRootTree
+EXIT0 ActualRootTree
+START ActualRootTreeHaar
+EXIT0 ActualRootTreeHaar
+START ActualRootTreeRead
+EXIT0 ActualRootTreeRead
+START ActualRootTreeIntegral
+EXIT0 ActualRootTreeIntegral
+START ActualRootTreeCorrelation
+EXIT0 ActualRootTreeCorrelation
+START AuditPhysicalTree
+'Paper.line_map' depends on axioms: [propext, Quot.sound]
+'Paper.frame_map' depends on axioms: [propext, Quot.sound]
+'Paper.offset_lt' does not depend on any axioms
+'Paper.offset_step' depends on axioms: [propext, Quot.sound]
+'Paper.offset_other' depends on axioms: [propext, Quot.sound]
+'Paper.offset_next' depends on axioms: [propext, Quot.sound]
+'Paper.offset_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.corner_step' depends on axioms: [propext, Quot.sound]
+'Paper.corner_end' depends on axioms: [propext, Quot.sound]
+'Paper.frame_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.frame_base' depends on axioms: [propext, Quot.sound]
+'Paper.base_offset' depends on axioms: [propext, Quot.sound]
+'Paper.base_add' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.relative_root_val' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.relative_root_offset' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.relative_step' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.first_rootTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.tree_ne_second' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeFrame_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.shiftedTree_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeFrame_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeFrame_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.splitTree_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.joinTree_at_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.joinTree_at_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeSlice_at_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeSlice_at_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeSlice_at_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeShear_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeFrame_fermionLinks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_fieldStrength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_latticeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_markGaugeFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_jointGaugeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_rawPhysicalWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_effectiveWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_jointCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeSlice_vacuum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rootFrame_literalRenormWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_treeCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT0 AuditPhysicalTree

@@ -1,0 +1,2 @@
+'Paper.APCoverKernel.coordinate_noWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.centered_lattice_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]

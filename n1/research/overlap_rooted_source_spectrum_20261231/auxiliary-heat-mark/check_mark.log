@@ -1,0 +1,9 @@
+exact checks {'ordered differences': 1280, 'Duhamel coefficients': 1280, 'weighted rooted products': 640, 'fine first geometry': 35088}
+KILLED commute mark through first heat factor
+KILLED omit one insertion
+KILLED omit periodic wrapping
+KILLED omit projector first mark
+KILLED reverse Duhamel difference sign
+KILLED unweighted right leg
+KILLED use same endpoint on both sides
+PASS

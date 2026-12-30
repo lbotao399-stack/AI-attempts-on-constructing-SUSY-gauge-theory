@@ -1,0 +1,6 @@
+'Step18Aux.LocalHeat.pairingJ_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.pairingJ_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_excitation_tensor_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_quaternionic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.creation_double_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.removal_double_projected' depends on axioms: [propext, Classical.choice, Quot.sound]

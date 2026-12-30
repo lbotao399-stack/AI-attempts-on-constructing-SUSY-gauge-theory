@@ -1,0 +1,3 @@
+'Paper.SiteSelector.row_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SiteSelector.onSpin_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SiteSelector.frame_right' depends on axioms: [propext, Classical.choice, Quot.sound]

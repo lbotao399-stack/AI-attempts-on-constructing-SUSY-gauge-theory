@@ -1,0 +1,6 @@
+'XuGap.ActualAffectedComposedTransport851.pathPriceNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedComposedTransport851.pathPriceRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedComposedTransport851.pathPriceColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedComposedTransport851.actualAffectedComposedPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

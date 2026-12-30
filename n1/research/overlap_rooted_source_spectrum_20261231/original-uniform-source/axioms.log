@@ -1,0 +1,7 @@
+'Step17Prep.OriginalUniform.discrete_plane_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.linkOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.linkOffset_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.legal_link_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.support_in_buffered_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.actual_boxes_legal_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.OriginalUniform.actual_grid_size_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

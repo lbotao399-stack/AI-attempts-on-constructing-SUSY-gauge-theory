@@ -1,0 +1,2 @@
+'Paper.SiteSelectorKernel.row_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SiteSelectorKernel.insert_spin_right' depends on axioms: [propext, Classical.choice, Quot.sound]

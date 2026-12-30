@@ -1,0 +1,3 @@
+'Paper.Step14ActualFittedSource.solved_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualFittedSource.actual_real_fit_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualFittedSource.actual_complex_fit_read' depends on axioms: [propext, Classical.choice, Quot.sound]

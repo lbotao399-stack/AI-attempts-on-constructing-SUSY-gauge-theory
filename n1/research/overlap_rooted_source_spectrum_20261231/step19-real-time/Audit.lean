@@ -1,0 +1,35 @@
+import RealTimeGroup
+
+#print axioms Step19Prep.Spectral.resolvent_selfAdjoint
+#print axioms Step19Prep.Spectral.resolvent_complex_spectrum
+#print axioms Step19Prep.Spectral.phase
+#print axioms Step19Prep.Spectral.phase_norm
+#print axioms Step19Prep.Spectral.phase_zero
+#print axioms Step19Prep.Spectral.phase_zero_time
+#print axioms Step19Prep.Spectral.phase_continuous_zero
+#print axioms Step19Prep.Spectral.phase_continuousOn
+#print axioms Step19Prep.Spectral.phase_mul
+#print axioms Step19Prep.Spectral.phase_star_mul
+#print axioms Step19Prep.Spectral.phaseOp
+#print axioms Step19Prep.Spectral.phaseOp_zero
+#print axioms Step19Prep.Spectral.phaseOp_mul
+#print axioms Step19Prep.Spectral.phaseOp_comm
+#print axioms Step19Prep.Spectral.phaseOp_star_mul
+#print axioms Step19Prep.Spectral.phaseOp_norm
+#print axioms Step19Prep.Spectral.realTime
+#print axioms Step19Prep.Spectral.realTime_on_range
+#print axioms Step19Prep.Spectral.realTime_isometry
+#print axioms Step19Prep.Spectral.realTime_zero
+#print axioms Step19Prep.Spectral.resolvent_square_dense
+#print axioms Step19Prep.Spectral.realTime_add
+#print axioms Step19Prep.Spectral.realTime_inverse
+#print axioms Step19Prep.Spectral.realTime_star
+#print axioms Step19Prep.Spectral.realTime_unitary
+#print axioms Step19Prep.Spectral.phaseProfile
+#print axioms Step19Prep.Spectral.phaseProfile_continuous
+#print axioms Step19Prep.Spectral.phaseOp_continuous
+#print axioms Step19Prep.Spectral.realTime_strong
+#print axioms Step19Prep.Spectral.realTime_resolvent_comm
+#print axioms Step19Prep.Spectral.resolvent_space_comm
+#print axioms Step19Prep.Spectral.realTime_space_comm
+#print axioms Step19Prep.Spectral.realTime_time_comm

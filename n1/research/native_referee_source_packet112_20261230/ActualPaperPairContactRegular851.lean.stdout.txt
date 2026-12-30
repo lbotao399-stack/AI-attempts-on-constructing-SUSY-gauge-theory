@@ -1,0 +1,5 @@
+'ActualWardCubicContact851.contact_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualWardCubicContact851.exactWardContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualWardCubicContact851.actualPaperPairContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualWardCubicContact851.actualPaperPairSlopeSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualWardCubicContact851.actualPaperPairContactRegular' depends on axioms: [propext, Classical.choice, Quot.sound]

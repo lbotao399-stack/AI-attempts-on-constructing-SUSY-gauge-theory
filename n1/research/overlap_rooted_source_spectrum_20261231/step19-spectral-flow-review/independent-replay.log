@@ -1,0 +1,17 @@
+EXIT0: SpectralProfiles
+EXIT0: SpectralPower
+EXIT0: ActualResolvent
+PASS exact 36 distinct public declarations, 36 standard and 0 axiom-free.
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK

@@ -14,6 +14,8 @@ prove LatticeGap.Trajectory.β_nonneg
 prove LatticeGap.Trajectory.β_run
 prove LatticeGap.Xi.Auxiliary.Z_pos
 prove LatticeOpen.AveragedRenorm.plus
+prove Recon.Quarter.QuarterConditions.current
+prove Recon.Quarter.QuarterConditions.maps
 prove hypothesis.cond  # empty for `Q := True`; a non-trivial `Q` needs measure zero of the couplings left out
 prove hypothesis.hI
 scalar LatticeOpen.AveragedRenorm.centred

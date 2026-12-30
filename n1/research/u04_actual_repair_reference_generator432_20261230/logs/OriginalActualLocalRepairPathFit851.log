@@ -1,0 +1,3 @@
+'XuGap.ActualLocalRepairPathFit851.chainPriceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalRepairPathFit851.chainFacesCount' depends on axioms: [propext]
+'XuGap.ActualLocalRepairPathFit851.localChainPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,84 @@
+import Mathlib.LinearAlgebra.Matrix.Kronecker
+import Mathlib.Data.Complex.Basic
+import Mathlib.LinearAlgebra.Matrix.Notation
+import Paper.Symmetry
+import Mathlib.Tactic.Module
+noncomputable section
+namespace ActualHardTwoSpinLiteral432
+open Matrix Complex Paper
+open scoped Kronecker
+abbrev Spin := Matrix (Fin 4) (Fin 4) ℂ
+abbrev Color := Matrix (Fin 3) (Fin 3) ℂ
+def parity (k : Bool) : ℂ := if k then -1 else 1
+def projector (a : Fin 4) (k : Bool) : Spin := (1/2:ℂ) • (1+parity k • gamma a)
+def rotateSpin (a : Fin 4) : Spin := -(gamma a*gammaFive)
+def hop (a : Fin 4) (k : Bool) : Spin := -(gammaFive*projector a k)
+
+
+theorem gamma_star (a : Fin 4) : star (gamma a)=gamma a :=
+  (YM.CF.gammaAdj a).star_eq
+
+theorem gamma_sq (a : Fin 4) : gamma a*gamma a=1 := YM.CF.gammaOne a
+theorem grading_star : star gammaFive=gammaFive := YM.CF.gradingAdj.star_eq
+theorem grading_sq : gammaFive*gammaFive=1 := Paper.five_sq
+theorem grading_gamma (a : Fin 4) : gammaFive*gamma a=-(gamma a*gammaFive) := YM.CF.gradingSwap a
+
+theorem spin_projector_star (a : Fin 4) (k : Bool) : (projector a k)ᴴ = projector a k := by
+  change star (projector a k)=projector a k
+  cases k <;> simp [projector,parity,star_smul,gamma_star]
+
+theorem eigenplane (a : Fin 4) (k : Bool) :
+    gamma a*projector a k=parity k • projector a k := by
+  cases k <;> simp [projector,parity,gamma_sq,mul_add] <;> module
+
+theorem spin_projector_sq (a : Fin 4) (k : Bool) :
+    projector a k*projector a k=projector a k := by
+  conv_lhs => lhs; unfold projector
+  rw [smul_mul_assoc,add_mul,one_mul,smul_mul_assoc,eigenplane]
+  cases k <;> simp [parity] <;> module
+
+theorem rotate_unit (a : Fin 4) : star (rotateSpin a)*rotateSpin a=1 := by
+  rw [rotateSpin,star_neg,star_mul,grading_star,gamma_star,neg_mul_neg,
+    Matrix.mul_assoc,← Matrix.mul_assoc (gamma a),gamma_sq,one_mul,grading_sq]
+
+theorem exit_spin (a : Fin 4) (k : Bool) :
+    parity k • hop a k=-(rotateSpin a*projector a k) := by
+  rw [rotateSpin,← neg_eq_iff_eq_neg.mpr (grading_gamma a)]
+  simp only [hop,Matrix.mul_assoc,eigenplane,mul_smul_comm,smul_neg,neg_neg]
+
+theorem spin_cancel (a : Fin 4) (k : Bool) :
+    (rotateSpin a)ᴴ*(parity k • hop a k) = -projector a k := by
+  change star (rotateSpin a)*(parity k • hop a k) = -projector a k
+  rw [exit_spin,mul_neg,←mul_assoc,rotate_unit,one_mul]
+
+/-- High→low physical cross Gram: internal transport T_y*T_x†;
+the wrap uses T_x=B_x†, T_y=B_y†. Arbitrary actual color factors. -/
+theorem actual_spin_color_cancel (a : Fin 4) (k : Bool) (Tx Ty : Color) :
+    ((rotateSpin a)ᴴ ⊗ₖ (1:Color)) *
+      ((parity k • hop a k) ⊗ₖ (Ty*Txᴴ)) =
+      -((projector a k ⊗ₖ Ty)*(projector a k ⊗ₖ Tx)ᴴ) := by
+  rw [←mul_kronecker_mul,spin_cancel,one_mul,conjTranspose_kronecker,
+    ←mul_kronecker_mul,spin_projector_star,spin_projector_sq]
+  ext i j; simp [Matrix.kroneckerMap]
+
+theorem actual_wrap_spin_color_cancel (a : Fin 4) (k : Bool) (Bx By : Color) :
+    ((rotateSpin a)ᴴ ⊗ₖ (1:Color)) *
+      ((parity k • hop a k) ⊗ₖ (Byᴴ*Bx)) =
+      -((projector a k ⊗ₖ Byᴴ)*(projector a k ⊗ₖ Bxᴴ)ᴴ) := by
+  have h := actual_spin_color_cancel a k Bxᴴ Byᴴ
+  rw [conjTranspose_conjTranspose] at h
+  exact h
+#print axioms actual_wrap_spin_color_cancel
+#print axioms gamma_star
+#print axioms gamma_sq
+#print axioms grading_star
+#print axioms grading_sq
+#print axioms grading_gamma
+#print axioms eigenplane
+#print axioms rotate_unit
+#print axioms exit_spin
+#print axioms spin_projector_star
+#print axioms spin_projector_sq
+#print axioms spin_cancel
+#print axioms actual_spin_color_cancel
+end ActualHardTwoSpinLiteral432

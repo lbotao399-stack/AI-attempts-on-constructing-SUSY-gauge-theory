@@ -1,0 +1,9 @@
+'XuGap.ActualCanonicalCovariantProduct851.actualProductDefectExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCanonicalCovariantProduct851.actualProductReadDetermines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCanonicalCovariantProduct851.actualProductDefectPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
