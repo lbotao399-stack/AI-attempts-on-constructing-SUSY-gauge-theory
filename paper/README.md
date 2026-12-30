@@ -73,6 +73,10 @@ then [replay the proof inputs of Step 2](november.md#how-to-replay-the-proof).
 The [Lean source](../formal/upstream.json) and the informal manuscript
 have distinct revisions.
 
+For the finite Ward identity, the common mixing test, and a second-checker
+replay of the available Lean steps, see the [Ward supplement](ward/README.md).
+It leaves the Step 25 limit and the end-to-end verification score open.
+
 ## What 100 means
 
 A reader who knows quantum field theory, but not this repository, can

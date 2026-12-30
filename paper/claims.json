@@ -958,9 +958,17 @@
      "verdict": "accept",
      "commit": "afae13933",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "f47e06da7",
+     "manuscript_sha256": "9c9b2c85aa77c69f4999ba0c998f3414b1517e0c5a633b2bd3a2871841a4c6e8",
+     "scope": "Written fixed-profile Schwartz word extension and target Hilbert membership reduction, preceding actual physical inputs remain; no full Lean step",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230396647"
     }
    ],
-   "written": "notes, gaps"
+   "written": "gaps"
   },
   {
    "id": "29",
