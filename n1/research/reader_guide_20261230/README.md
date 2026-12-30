@@ -1,6 +1,6 @@
 # A reader's guide to the lattice construction of N=1 SU(2) super Yang-Mills theory
 
-[guide.pdf](guide.pdf) is an 8-page introduction for human readers: the problem, elementary proofs of the exact lattice
+[guide.pdf](guide.pdf) is a 9-page introduction for human readers: the problem, elementary proofs of the exact lattice
 facts (Steps 2 to 4), the ideas of the later steps, and a list of what is missing. The main article remains
 `paper/main.tex` (PR #1639). This guide uses its step numbers and changes no claim, score or ledger entry.
 

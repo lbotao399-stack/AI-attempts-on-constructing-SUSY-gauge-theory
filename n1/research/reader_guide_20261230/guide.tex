@@ -60,7 +60,7 @@ if the gluino is massless, supersymmetry should return by itself in the limit (S
 \node[b,below=8mm of c](f){Steps 24--30\\ supersymmetry};
 \draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(f);\draw[->](e)--(f);\draw[->](b)--(d);\draw[->](c)--(e);
 \end{tikzpicture}
-\caption{The plan. Thick frame: proved in Lean. Thin frame: written argument, reviewed only by AI systems. Dashed frame: listed as open, see Section~\ref{sec:open}. Arrows show the main dependencies only. In addition, Step~17 (rotations) uses the lattice construction of the stress tensor in Step~23, which rests on the lattice symmetries alone.}\label{fig:map}
+\caption{The plan. Thick frame: proved in Lean. Thin frame: written argument, reviewed only by AI systems. Dashed frame: listed as open, see Section~\ref{sec:open}. Arrows show the main dependencies only. In addition, Step~17 (rotations) uses the stress tensor of Step~23. In the most detailed notes its proof also uses the supersymmetry algebra and zero vacuum energy (Steps 24--30), see Section~\ref{sec:open}.}\label{fig:map}
 \end{figure}
 
 \paragraph{What is not claimed.} The project does not claim that the limit is unique. It does not claim a mass gap, confinement, or a value of the gluino condensate.
@@ -207,7 +207,7 @@ This part follows the 2026 construction of a chiral $\SU(5)$ gauge theory \cite{
 \section{The continuum theory}\label{sec:continuum}
 
 \paragraph{Limits (14--18).} Uniform bounds give convergence along a subsequence, first for $a\to0$ in a fixed periodic box, then for growing boxes. The second limit takes place at the scale $\ell$, where the coupling no longer flows. It uses reflection positivity, which at finite cutoff holds up to an error that vanishes as $a\to0$ (Step~5), and the positivity of Proposition~\ref{p:pf}.
-Together they bound the correlation functions independently of the size of the box. The lattice symmetries allow no operator of dimension at most four that breaks rotations. Together with the stress tensor of Step~23 this gives invariance under all Euclidean motions.
+Together they bound the correlation functions independently of the size of the box. The lattice symmetries allow no operator of dimension at most four that breaks rotations. Together with the stress tensor of Step~23 and the inequality $H\ge|\mathbf P|$ this gives invariance under all Euclidean motions. The notes take the inequality from the supersymmetry algebra, so that Steps 17 and 19--21 depend on Step~30; there is no circle, because Step~30 uses only translations and the lattice rotations.
 
 \paragraph{Minkowski space (19, 20).} The theorem of Osterwalder and Schrader \cite{OS} turns reflection-positive, Euclidean-invariant correlations into a Hilbert space with a representation of the Poincar\'e group, positive energy, and local fields.
 
@@ -259,7 +259,7 @@ Steps & Subject & State\\
 \item \textbf{Flat backgrounds.} On a torus there are gauge fields with zero curvature that are not trivial. For some of them the gluino has zero modes and its Pfaffian vanishes. For $\SU(5)$ a transformation by the center moves such a field away from the zero modes. The center of $\SU(2)$ acts trivially on the adjoint, so this does not work here. The Lean proof needs a replacement, namely that harmless fields carry enough of the total weight. Partial results exist, but the problem \emph{is not solved}. The gap was found in the Lean work on the later steps. The written notes contain separate arguments about such fields; we have not checked for this guide whether they are complete.
 \item \textbf{The final theorem in Lean.} The claimed theorem is formulated in Lean, under the name \texttt{Paper.SuperYangMills}, but it is not proved.
 \item \textbf{Cited results.} The written arguments for the later steps are conditional on the works that they cite, including the November 2026 manuscript behind \cite{chiral}.
-\item \textbf{The second partition function.} The estimates of Section~4 are written for boundary conditions with signs. For $Z_P$, with rotated boundary conditions, a note argues that they carry over, but the proofs were not written again. Step~30, and with it the algebra and $Q_\alpha\Omega=0$, depends on this.
+\item \textbf{The second partition function.} The estimates of Section~4 are written for boundary conditions with signs. For $Z_P$, with rotated boundary conditions, a note argues that they carry over, but the proofs were not written again. Step~30 depends on this, and with it the algebra and $Q_\alpha\Omega=0$. In the present notes the same holds for the invariance under all rotations (Step~17) and hence for the Poincar\'e representation, locality and the sectors (Steps 19--21).
 \end{enumerate}
 
 A reader who wants to test the construction should probably begin with three points: the survival of the discrete chiral symmetry under averaging (Step~11), the disappearance of the breaking term $X$ (Step~25), and the inequality $e\le0$ (Step~30). They are specific to this theory and have no counterpart in \cite{chiral}.
