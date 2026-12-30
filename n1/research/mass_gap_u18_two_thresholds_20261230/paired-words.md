@@ -140,11 +140,10 @@ $r_j\to0$ must work for the following tests.
   For P the set is in its cube and must avoid all translates of
   the supports by periods.
 
-For these data give a finite radius $R_j\ge0$ for each scale, and
-one constant $C_S$ and starting index $j_S$ for each spectator.
-The radius may grow arbitrarily with $j$. At fixed $j$, take any
-family of **at most $2d_q+1$ rows**, allowing both laws in one
-family. A row uses $j\ge j_S$, $z\in K$, and the three scaled
+For these data give a finite radius $R_j>0$ for each scale, and
+one constant $C_S>0$ and starting index $j_S$ for each spectator.
+The radius may grow arbitrarily with $j$. The rows at scale $j$
+can involve either law. A row uses $j\ge j_S$, $z\in K$, and the three scaled
 profiles $h_1,h_2,e$ at $(r_j,z)$. Include only rows for which the
 pair alone is separated on A, and the pair with $l$ and the field
 with $l$ are separated under $G$. The
@@ -162,21 +161,69 @@ M_k &= G((x_k,e),l).
 \end{aligned}
 $$
 
-For every $\epsilon>0$ require a finite cover of boxes on which
-**one** complex vector $c$ fits that whole family,
+Write $d=d_q$ and $t_S=C_S\,r_j^\alpha>0$. Normalize each
+measured row to $(b,m)=(B/t_S,R_j M/t_S)$ and add the $d$ coordinate
+rows $(0,e_k)$, where $e_k$ is the $k$-th unit row. Both the radius
+and the spectator tolerances enter the comparison this way.
+
+Take **any $d+1$ rows** in this augmented family, with repeats
+allowed. Use the first $d$ rows $(b_i,m_i)$ for a square matrix
+$H$ with rows $m_i$, and denote the last by $(b,m)$. Put
+$\Delta=\det H$ and let $\lambda_i$ be the determinant after
+replacing row $i$ of $H$ by $m$. For each $\epsilon>0$ require
+a finite cover of boxes on which the following one real inequality
+holds.
 
 $$
-\|c\|_\infty\le R_j,\qquad
-\left|B-\sum_k M_k c_k\right|\le C_S\,r_j^\alpha+\epsilon
-\quad\text{for every row.}
+\left|\Delta b-\sum_i\lambda_i b_i\right|
+\le |\Delta|+\sum_i|\lambda_i|+\epsilon .
 $$
 
-The fits can vary with the finite family, tolerance, period and
-cutoff. The radius, constants and starting indices have already
-been fixed. The size bound on the family is independent of the
-number of possible spectators, translations and choices of law.
+[This is the expansion test](SectorGap/FitDetRows.lean). It uses
+ordinary complex products, and it applies even when $\Delta=0$.
+There is no division by a measured determinant. When $d=0$ the
+empty determinant is one and the test reads $|b|\le1+\epsilon$.
+With no active spectators the coordinate rows pass identically.
 
 ## 4. Why a single field follows
+
+**From the scalar test to a bounded fit.** At each fixed scale
+every row converges. [Continuity and recurrence](SectorGap/FitScreen.lean)
+give the displayed inequality on the limiting rows with zero slack.
+For any finite set of active spectators and centers retain their
+rows and all coordinate rows. Among ordered $d$-tuples choose one
+maximizing $|\Delta|$. [The maximum](SectorGap/FitMax.lean) is at
+least one by the coordinate rows. Each replacement satisfies
+$|\lambda_i|\le|\Delta|$. Solve $Hv=(b_i)_i$ for this tuple.
+The [transposed Cramer identity](SectorGap/FitMinor.lean) gives
+
+$$
+\sum_i\lambda_i(m_i v)=\Delta(m v).
+$$
+
+It follows that $|b-m v|\le d+1$ for every row of the finite
+system. This includes the coordinate rows. Thus $c=R_j v$ has
+norm at most $(d+1)R_j$ and each unscaled residual has modulus
+at most $(d+1)C_S\,r_j^\alpha$. The loss is independent of $j$,
+the centers and the number of spectators. All these constants are
+existential in the expansion, so its exponent is unchanged.
+
+Conversely, a vector satisfying the original radius and error
+bounds gives the scalar inequality at zero slack by the same
+identity and the triangle inequality, even for a singular $H$.
+One can always enlarge zero or signed constants first to get
+strictly positive scales. [The two conditions](SectorGap/FitDetRows.lean)
+are equivalent with the constants quantified as above.
+
+**Holding the constants fixed.** An intermediate
+[criterion](SectorGap/FitRows.lean) asks for a bounded fit on
+each family of at most $2d+1$ measured rows. On a finite cover of
+boxes, one complex vector $c$ must satisfy
+$\|c\|_\infty\le R_j$ and $|B-Mc|\le C_S\,r_j^\alpha+\epsilon$
+for every row of that family. The vector can vary with the family,
+tolerance, period and cutoff. The preceding argument supplies this
+condition at the enlarged constants. The proof then proceeds in
+four steps.
 
 1. [Compact projection](SectorGap/FitChoice.lean) gives a closed
    feasibility condition for each finite family because the
@@ -207,7 +254,12 @@ number of possible spectators, translations and choices of law.
 [Exact regression examples](check_paired.py) include three closed
 unit disks centered at $1,-1,3i/2$. Each pair admits its midpoint.
 The first two meet only at zero, which fails the third inequality.
-Thus already at $d_q=1$ two-row testing can miss an obstruction.
+At $d_q=1$ two-row testing can therefore miss an obstruction at
+fixed constants. The same example passes the determinant test and
+has a joint fit at twice the error budget. Even two centers $1,-1$
+can cost the full factor two when interpolating at a maximizing
+row. The tests also exercise singular and repeated rows, a zero
+dimensional fit and complex phases in two dimensions.
 The equations $c_N/N=1$ also show why one needs control of the
 coefficient norm at a fixed scale. With no such control every finite
 equation has a solution, whereas the limiting equation reads $0=1$.

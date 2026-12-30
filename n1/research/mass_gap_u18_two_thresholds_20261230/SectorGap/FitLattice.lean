@@ -1,4 +1,5 @@
 import SectorGap.FitBranches
+import SectorGap.FitDetRows
 import SectorGap.FitParity
 import SectorGap.WordTransfer
 import LatticeDag.XiTransfer
@@ -35,7 +36,7 @@ def AtScales (X : Auxiliary P) (s : Selection P.R) (t : ∀ n, Table n)
   ∀ n m k : ℕ, Even (n+m+k) → ∀ v ∈ Label.dim n, ∀ w ∈ Label.dim m,
     (Symmetry.lpar v = v ∨ Symmetry.lpar v = -v) →
     (Symmetry.lpar w = w ∨ Symmetry.lpar w = -w) →
-    ∀ p : Profiles, Rows X.d (lattice X s q e) r (rate n m k r) p v w (columns (t k))
+    ∀ p : Profiles, ScalarRows X.d (lattice X s q e) r (rate n m k r) p v w (columns (t k))
 
 def Expansion (X : Auxiliary P) (s : Selection P.R) (t : ∀ n, Table n) : Prop :=
   ∀ q e : ℕ → ℕ, StrictMono q → StrictMono e → Converges X s q e →

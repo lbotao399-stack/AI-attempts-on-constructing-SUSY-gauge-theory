@@ -26,8 +26,11 @@ theorem scales_iff (B : Built s.S (E.G s) (E.o s) (P.limit s))
     AtScales X s t q e r ↔ CommonExpansion (P.limit s).T X.d ω ν r := by
   obtain ⟨z⟩ := slice cv
   have lin := front_limit H z hq he lim
+  have pos (n m k j : ℕ) : 0 < rate n m k r j := Real.rpow_pos_of_pos (hp j) _
   have comp (n m k : ℕ) (p : Profiles) (v w : Label) :=
-    one_pair (t k) (ht k) B.onto (B.dim k) H lin lim hp hr (rate n m k r) p v w
+    (scalar_iff (p := p) (v := v) (w := w) (r := r) (x := columns (t k)) lim
+      (pos n m k)).trans
+        (one_pair (t k) (ht k) B.onto (B.dim k) H lin lim hp hr (rate n m k r) p v w)
   constructor
   · intro h n m k even V hV W hW pV pW a b f sep hc radial norm
     obtain ⟨v,hv,rfl,pv⟩ := pure_representative par (B.dim n) hV pV

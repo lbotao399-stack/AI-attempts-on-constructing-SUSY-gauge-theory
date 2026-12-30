@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 201 new Lean modules and
-816 requested reports. The project build and the final empty-kernel
+and finite calculations cover 207 new Lean modules and
+836 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -147,12 +147,14 @@ previous final theorems or the stronger running hypothesis.
 
 Two additional traversals inspect inputs. The first requires the
 actual A and P correlation functions, test derivatives, finite
-cover, calibration, interpolation and disk constraints in
-`Fit.Paired`. It excludes the reconstructed reading, the choice of
+cover, calibration, interpolation and scalar minor inequalities in
+`Fit.Paired`. It excludes a coefficient solver, simultaneous
+feasibility, the reconstructed reading, the choice of
 theory, point kernels and named continuum expansion and limit
 predicates. The second checks that `Blueprint` uses the paired test
 and excludes the three transfer predicates. The proof traversal
-requires the interpolation and Helly arguments that supply them.
+requires the interpolation, maximum determinant and Helly arguments
+that supply them.
 
 The check reads objects as data, rejects unsafe, partial and native
 proof shortcuts, starts from an empty kernel environment and checks

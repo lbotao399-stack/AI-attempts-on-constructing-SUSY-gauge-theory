@@ -17,6 +17,8 @@ def needed := [
   `SectorGap.PeriodBaire.continuous_word, `SectorGap.PeriodBaire.boxes,
   `SectorGap.PeriodBaire.limitsP, `SectorGap.PeriodBaire.locality,
   `SectorGap.Fit.paired_iff, `SectorGap.Fit.scales_iff, `SectorGap.Fit.one_pair,
+  `SectorGap.Fit.scalar_iff, `SectorGap.Fit.screen_iff, `SectorGap.Fit.Compatible.finite,
+  `SectorGap.Fit.gap_le, `SectorGap.Fit.interpolated, `SectorGap.Fit.augment_iff,
   `SectorGap.Fit.rows_iff, `SectorGap.Fit.fit_value, `SectorGap.Fit.ready,
   `SectorGap.Fit.all_iff, `SectorGap.Fit.possible_limit, `Convex.helly_theorem_compact',
   `SectorGap.Handoff.of_joint, `SectorGap.Handoff.Slice.result_iff,
@@ -236,10 +238,12 @@ def main (args : List String) : IO UInt32 := do
   -- Separate the lattice test from the reconstructed quantities it supplies.
   let boxes ← closure s.info [`SectorGap.Fit.Paired]
   for n in [`LatticeDag.Xi.corr0, `LatticeGap.Xi.Auxiliary.corr, `LatticeGap.Xi.partialT,
-      `SectorGap.Fit.Rows, `SectorGap.Fit.Tests, `SectorGap.Fit.possible, `SectorGap.Handoff.readings,
+      `SectorGap.Fit.ScalarRows, `SectorGap.Fit.Screen, `SectorGap.Fit.augment,
+      `SectorGap.Fit.gap, `SectorGap.Fit.minor, `Matrix.cramer, `SectorGap.Handoff.readings,
       `SectorGap.Handoff.residual, `SectorGap.Handoff.Calibrated, `SectorGap.Window.Cover] do
     unless boxes.contains n do refuse s!"missing lattice test component {n}"
   for n in [`LatticeGap.Programme.limit, `LatticeGap.Mixture.read,
+      `SectorGap.Fit.Rows, `SectorGap.Fit.Tests, `SectorGap.Fit.possible, `SectorGap.Fit.solve,
       `LatticeDag.FieldNodes.Euclid, `LatticeGap.Xi.CommonExpansion,
       `LatticeGap.Xi.IsLimitP, `LatticeDag.Xi.IsLimit0] do
     if boxes.contains n then refuse s!"the lattice comparison depends on {n}"

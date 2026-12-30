@@ -257,7 +257,11 @@ Handoff.Slice.converge Handoff.Slice.result_iff Handoff.chart Handoff.count_chec
 Handoff.joint_iff Handoff.meets_of_refine Handoff.necessity Handoff.of_joint Handoff.refine_words
 Handoff.residual_limit Handoff.restrictSelection Handoff.rows_zero Handoff.score_limit
 Handoff.score_nonneg Handoff.score_zero Handoff.slice Handoff.slot_limits Handoff.tails_iff
-Handoff.tails_neBot Handoff.thin Handoff.to_limit Handoff.to_zero Handoff.universal_joint""".split()
+Handoff.tails_neBot Handoff.thin Handoff.to_limit Handoff.to_zero Handoff.universal_joint
+Fit.Compatible.finite Fit.Compatible.restrict Fit.Compatible.subsystem Fit.Screen.tests Fit.augment_cont
+Fit.augment_iff Fit.compatible_of_fit Fit.eliminate Fit.error_coord Fit.gap_cont Fit.gap_le Fit.identity
+Fit.interpolated Fit.minor_eq Fit.normalize_error Fit.replace Fit.scalar_iff Fit.screen_iff
+Fit.screen_of_fit Fit.solved""".split()
 
 
 def ensure(test, why):

@@ -154,7 +154,113 @@ def disks():
     require(pair_p - pair_a - field_p == ZERO and pair_p - pair_p - field_p != ZERO)
 
 
+def det(rows):
+    """Laplace expansion. In dimension zero the determinant is one."""
+    if not rows:
+        return ONE
+    return sum((C((-1) ** j) * c * det(tuple(row[:j] + row[j + 1:] for row in rows[1:]))
+                for j, c in enumerate(rows[0])), ZERO)
+
+
+def inverse(z):
+    require(z != ZERO)
+    return C(Q(z.x, z.norm2()), -Q(z.y, z.norm2()))
+
+
+def magnitude(z):
+    # All tested minors have rational length and lie on the two axes.
+    require(z.x * z.y == 0)
+    return abs(z.x) + abs(z.y)
+
+
+def minor_check(base, extra):
+    b, row = extra
+    m = tuple(r for _, r in base)
+    delta = det(m)
+    minors = tuple(det(m[:k] + (row,) + m[k + 1:]) for k in range(len(m)))
+    # Check the transposed Cramer rule, also at repeated and singular rows.
+    for k in range(len(m)):
+        require(dot(minors, tuple(r[k] for r in m)) == delta * row[k])
+    diff = delta * b - dot(minors, tuple(y for y, _ in base))
+    return diff.norm2() <= (magnitude(delta) + sum(map(magnitude, minors))) ** 2
+
+
+def normalized(d, data, radius):
+    require(radius > 0)
+    system = []
+    for b, row, cost in data:
+        require(cost > 0 and len(row) == d)
+        system.append((C(Q(1, cost)) * b, tuple(C(Q(radius, cost)) * c for c in row)))
+    return tuple(system) + tuple((ZERO, unit(d, k)) for k in range(d))
+
+
+def interpolate(d, system):
+    """Exercise the finite converse. Pick a maximum only after testing all tuples."""
+    best = None
+    count = 0
+    for base in product(system, repeat=d):
+        for z in system:
+            require(minor_check(base, z))
+            count += 1
+        m = tuple(row for _, row in base)
+        delta = det(m)
+        if best is None or best[0].norm2() < delta.norm2():
+            best = (delta, m, tuple(y for y, _ in base))
+    delta, m, b = best
+    require(delta.norm2() >= 1)
+    v = tuple(inverse(delta) * det(tuple(row[:k] + (y,) + row[k + 1:]
+                  for row, y in zip(m, b))) for k in range(d))
+    require(all(dot(row, v) == y for row, y in zip(m, b)))
+    require(all((y - dot(row, v)).norm2() <= (d + 1) ** 2 for y, row in system))
+    return v, count
+
+
+def determinants():
+    count = 0
+    for d in range(4):
+        v, steps = interpolate(d, normalized(d, (), 1))
+        require(v == (ZERO,) * d)
+        count += steps
+    require(minor_check((), (I, ())) and not minor_check((), (C(1, 1), ())))
+    # The selected solution can really need the factor 2 at d=1.
+    two = normalized(1, tuple((y, (ONE,), 1) for y in (ONE, -ONE)), 1)
+    v, steps = interpolate(1, two)
+    require(v == (ONE,) and (two[1][0] - dot(two[1][1], v)).norm2() == 4)
+    count += steps
+    three = two + ((C(0, Q(3, 2)), (ONE,)),)
+    v, steps = interpolate(1, three)
+    count += steps
+    # Exact fits of a lone row may violate the coefficient radius.
+    escape = normalized(1, ((C(2), (C(Q(1, 10)),), 1),), 3)
+    require(not minor_check((escape[-1],), escape[0]))
+    # Two distinct rows can be incompatible even though each passes alone.
+    require(not minor_check(((I, (ONE,)),), (C(0, -2), (ONE,))))
+    rows = ((C(2), I), (ONE, -I), (C(3), ZERO), (ZERO, ZERO), (-ONE, I))
+    costs = (Q(1, 3), Q(1, 7), Q(2), Q(1, 5), Q(1, 7))
+    radius = Q(5, 2)
+    for phase in (ONE, I, -ONE, -I):
+        # Rotate entire complex rows and vary the error independently of the columns.
+        source = (phase * C(0, radius), C(1, 2))
+        data = []
+        for j, (m, cost) in enumerate(zip(rows, costs)):
+            w = tuple((phase if j % 2 else I) * x for x in m)
+            data.append((dot(w, source) + C(cost) * (I if j % 2 else phase), w, cost))
+        system = normalized(2, data, radius)
+        v, steps = interpolate(2, system)
+        sol = tuple(C(radius) * x for x in v)
+        require(all(x.norm2() <= (3 * radius) ** 2 for x in sol))
+        require(all((b - dot(row, sol)).norm2() <= (3 * t) ** 2 for b, row, t in data))
+        count += steps
+        # Opposite rows 1 and 4 have proportional columns. An inconsistent
+        # target at a singular base is still detected by replacing a row.
+        y, m = system[4]
+        require(det((system[1][1], m)) == ZERO)
+        require(not minor_check((system[1], (y + C(5), m)), system[-1]))
+    return count
+
+
 if __name__ == "__main__":
+    print(f"PASS {determinants()} ordered minor tests, boundary, escape and singular controls")
     disks()
     print(f"PASS {descent()} complex panel tests, level leakage and sign checks")
     print("PASS empty panels, three-disk obstruction, escape and A subtraction")

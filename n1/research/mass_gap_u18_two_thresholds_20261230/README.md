@@ -74,8 +74,10 @@ an unconditional lattice limit.
   theory inputs for transfer. At each weight, $d$ calibrated columns
   in an $m$-dimensional label space give $m-d+4d$ errors for the
   field equations and derivatives. For the expansion at output
-  dimension $d$, a simultaneous fit of at most $2d+1$ rows at a
-  time suffices, including tests with both laws in one fit.
+  dimension $d$, each test is a scalar inequality on $d+1$ rows
+  that can mix the two laws. A maximum determinant argument
+  recovers the common field with the same exponent and at most
+  a factor $d+1$ in the two bounds.
 * [Finite free samples](free-jets.md) replace the field-equation
   count on the interacting theory. The application derives them from
   [the all-weight proof in #2121](../mass_gap_u18_normalized_sector_20261230/FreeRank.lean).
