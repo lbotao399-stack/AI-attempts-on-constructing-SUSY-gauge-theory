@@ -530,6 +530,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_d01_height_spectators_20261230`](overlap_d01_height_spectators_20261230) | 24 | Complex height tests on the original two-row word |  |
 | [`n1/research/overlap_d01_joint_widths_20261230`](overlap_d01_joint_widths_20261230) | 25 | Joint path widths and Borel local rows |  |
 | [`n1/research/overlap_d01_measured_path_geometry_20261230`](overlap_d01_measured_path_geometry_20261230) | 32 | Measured paths on the positive sea |  |
+| [`n1/research/overlap_d01_open_endpoint_20261230`](overlap_d01_open_endpoint_20261230) | 28 | The exact signal of a continuous open transporter |  |
 | [`n1/research/overlap_d01_partial_observation_20261230`](overlap_d01_partial_observation_20261230) | 33 | What a finite record preserves of a projected two-row word |  |
 | [`n1/research/overlap_d01_projected_sea_rows_20261230`](overlap_d01_projected_sea_rows_20261230) | 36 | Two projected rows on the original positive sea |  |
 | [`n1/research/overlap_d01_record_rotations_20261230`](overlap_d01_record_rotations_20261230) | 36 | What one open transport can reveal about a projected sea row |  |
@@ -718,7 +719,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source91_20261230`](post100_actual_physical_source91_20261230) | 9 | Actual H2 owner transport and physical source scaling-degree receivers |  |
 | [`n1/research/post100_actual_physical_source92_20261230`](post100_actual_physical_source92_20261230) | 14 | Strict actual native stored-face, owner energy and fine-seed reserve receivers |  |
 | [`n1/research/post100_actual_physical_source93_20261230`](post100_actual_physical_source93_20261230) | 31 | Strict actual native local owner six-row reserve |  |
-| [`n1/research/post100_actual_physical_source94_20261230`](post100_actual_physical_source94_20261230) | 40 | Strict actual original native owner and compulsory scalar assembly |  |
+| [`n1/research/post100_actual_physical_source94_20261230`](post100_actual_physical_source94_20261230) | 40 | Actual original native owner and compulsory scalar assembly |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
