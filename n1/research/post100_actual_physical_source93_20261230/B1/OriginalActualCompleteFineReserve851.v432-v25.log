@@ -1,0 +1,6 @@
+'XuGap.ActualCompleteFineReserve851.omittedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCompleteFineReserve851.sumOmitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCompleteFineReserve851.actualFineAggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCompleteFineReserve851.actualNativeFineAggregate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

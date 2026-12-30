@@ -1,0 +1,3 @@
+# Strict actual native local owner six-row reserve
+
+Twelve exact direct Lean source modules, with 26 reported ordinary axiom checks; independent B7 source checks accepted all twelve narrow statements. Complete native fine reserve and the literal VQ^{-1} noise carry feed actual H2 same-owner joining, failed selector count, omitted secondary transport and local fine absorption. The actual coarse/mismatch/defect reserve and fine-from-carry proof then combine the literal signed six rows into a native owner raw energy receiver. The combined statement retains its joint local loss numerical input: it is not yet the full physical owner price or a generated normalized all-history U03/U04 theorem. No score, rubric or ledger change.
