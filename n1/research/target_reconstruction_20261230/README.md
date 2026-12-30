@@ -24,6 +24,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `SectorCharges` | so do supercharges (needed only if Steps 28–30 are done before the decomposition) | 21 | no |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
+| `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | no |
 
 ## Compiling
 
