@@ -1,0 +1,6 @@
+Additional pinned precedents 3
+Endpoint arrays 15625
+Passed both parity blocks
+Unrestricted parity slots 160
+Integer dyadic ties checked in both parities
+Grouped and ungrouped same-height polynomials verified

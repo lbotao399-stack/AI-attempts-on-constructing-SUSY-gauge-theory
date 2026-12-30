@@ -1,0 +1,15 @@
+f369f65f432dfe92f814753c9c33c36a2c25ab9f  n1/research/gap_of_theory_20261227/GoT/Compat.lean
+471454722e515f2696f53e424a7382ae325f47e6  n1/research/gap_of_theory_20261227/GoT/Defs.lean
+22786fbe47c85311381140bf9a1a138ccb1cf9ae  n1/research/gap_of_theory_20261227/GoT/Lib/Band.lean
+25e3327b63e14e48fdc5dc3ec78cb7b29d529499  n1/research/gap_of_theory_20261227/GoT/Lib/Energy.lean
+574c52e92ff4c00b8e585180379c3a331d500e82  n1/research/gap_of_theory_20261227/GoT/Lib/Move.lean
+f22bb007cc6746ba616389d6321e6885aace2db7  n1/research/gap_of_theory_20261227/GoT/Lib/Point.lean
+4f469939d054583244822fbf4d6e7b839eb2f098  n1/research/gap_of_theory_20261227/GoT/Lib/Smear.lean
+498d63d675494f5a4e46f9327f6c3fee77a6c6a7  n1/research/gap_of_theory_20261227/GoT/Lib/Terms.lean
+c98c05d181c4c8c60319715fe0bdb37d4eee66bf  n1/research/gap_of_theory_20261227/GoT/Proof/EnergyDense.lean
+7fd778a9e2970888392c37da7b92fd192039e459  n1/research/gap_of_theory_20261227/GoT/Proof/LowEnergy.lean
+011b8b47867d0fe0ea848d345ad48ed2aefd4b49  n1/research/gap_of_theory_20261227/GoT/Proof/SymbolBound.lean
+46924562684766630fd994fb505260ba5b3a44a9  n1/research/gap_of_theory_20261227/GoT/Stmt/EnergyDense.lean
+868dc931721c0b84ae2f5e4e9e11c710da2c37b1  n1/research/gap_of_theory_20261227/GoT/Stmt/LowEnergy.lean
+5a545a25c76d0339dc878a37e123c0eff5999473  n1/research/gap_of_theory_20261227/GoT/Stmt/SymbolBound.lean
+d07aedc22d402e9c17005ceb139fc42ced06a963  n1/research/gap_of_theory_20261227/GoT/Stmt/TransferSupport.lean

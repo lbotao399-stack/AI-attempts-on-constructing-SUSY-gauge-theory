@@ -1,0 +1,7 @@
+'OriginalActualCompletePathMatrix948.choose_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.norm_signed_le_pathRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandOperator_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandOperator_inverse_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualCompletePathMatrix948.bandSign_involution' depends on axioms: [propext, Classical.choice, Quot.sound]

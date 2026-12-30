@@ -1,0 +1,9 @@
+'XuGap.ActualNativeStationaryWard851.actualGradientLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryWard851.actualColorGaugeFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryWard851.bilinearVal_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryWard851.firstWard_from_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryWard851.secondWard_from_matched_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,35 @@
+'BallTrace.sumTo' does not depend on any axioms
+'BallTrace.segment' depends on axioms: [propext, Quot.sound]
+'BallTrace.sumShells' depends on axioms: [propext, Quot.sound]
+'BallTrace.threeSteps' depends on axioms: [propext, Quot.sound]
+'SignedMoments.total' does not depend on any axioms
+'SignedMoments.plus' depends on axioms: [propext, Quot.sound]
+'SignedMoments.times' depends on axioms: [propext]
+'SignedMoments.right' depends on axioms: [propext, Quot.sound]
+'SignedMoments.diff' depends on axioms: [propext, Quot.sound]
+'SignedMoments.two' does not depend on any axioms
+'SignedMoments.separable' depends on axioms: [propext, Quot.sound]
+'SignedMoments.minus' depends on axioms: [propext, Quot.sound]
+'SignedMoments.det' does not depend on any axioms
+'SignedMoments.factor' depends on axioms: [propext, Quot.sound]
+'SignedMoments.centered' depends on axioms: [propext, Quot.sound]
+'SignedMoments.tilt' does not depend on any axioms
+'SignedMoments.mixture' depends on axioms: [propext, Quot.sound]
+'SignedMoments.powerCenter' depends on axioms: [propext, Quot.sound]
+'PathTest.moment' does not depend on any axioms
+'PathTest.expansion' depends on axioms: [propext, Quot.sound]
+'PathTest.trunc' does not depend on any axioms
+'PathTest.step' depends on axioms: [propext, Quot.sound]
+'PathTest.low' does not depend on any axioms
+'PathTest.cancel' depends on axioms: [propext, Quot.sound]
+'PathTest.truncatePositive' depends on axioms: [propext]
+'PathTest.powers' depends on axioms: [propext, Quot.sound]
+'PathTest.leakage' depends on axioms: [propext, Quot.sound]
+'PathTest.commonPart' depends on axioms: [propext, Quot.sound]
+'PathTest.excess' depends on axioms: [propext, Quot.sound]
+'Translate.hit' does not depend on any axioms
+'Translate.bonferroni' depends on axioms: [propext, Quot.sound]
+'Translate.summed' depends on axioms: [propext, Quot.sound]
+'Translate.thin' depends on axioms: [propext, Quot.sound]
+'Translate.charge' depends on axioms: [propext, Quot.sound]
+'Translate.excess' depends on axioms: [propext, Quot.sound]

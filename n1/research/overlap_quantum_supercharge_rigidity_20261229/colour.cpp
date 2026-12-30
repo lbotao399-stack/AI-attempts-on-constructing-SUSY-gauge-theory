@@ -1,6 +1,7 @@
-// Tree cohomology and one-loop page for SU(2) and SU(3) in full colour, on rotation scalars or highest weights.
+// Tree cohomology and one-loop page for SU(2), SU(3) and SU(4) in full colour, on rotation scalars or highest weights.
 //
-//   colour N w1 w2 [first b, last b] [seed]      with w1 <= w2
+//   colour N w1 w2 [first b, last b] [seed]                        with w1 <= w2
+//   colour N w1 w2 b b seed [first r, last r]                      only the ranks of d on r ghosts and b letters b
 //
 // Letters c_{mn}, (m,n) != (0,0), and b_{mn} are traceless N x N matrices, the jets divided by m! n!. The weight of c_{mn} is
 // (m,n), that of b_{mn} is (m+1,n+1). Singlets are products of traces of words. For every set of letters random products are
@@ -286,26 +287,37 @@ static size_t eliminate(std::vector<Row> &D, size_t KP, std::vector<char> *pivot
 
 // ---- numbers of singlets from characters -----------------------------------------------------------------------------------
 static const int G = 36;                         // colour weights modulo G; at most 16 letters occur, so nothing wraps around
-typedef std::vector<long> Character;
-static std::vector<std::pair<int, int>> adjoint;
+typedef std::vector<long> Character;             // in the basis of simple roots, N-1 numbers modulo G
+typedef std::vector<int> Weight;
+static size_t size;                              // G^(N-1)
+static std::vector<Weight> adjoint;
 static std::vector<Character> exterior, symmetric;
 static Character density;
-static Character unit() { Character a(G * G, 0); a[0] = 1; return a; }
-static Character shift(const Character &a, int p, int q) {
-    Character b(G * G);
-    for (int i = 0; i < G; i++) for (int j = 0; j < G; j++) b[((i + p + G) % G) * G + (j + q + G) % G] = a[i * G + j];
+static Character unit() { Character a(size, 0); a[0] = 1; return a; }
+static size_t sum(size_t i, size_t j) {          // of two weights
+    size_t s = 0;
+    for (size_t p = 1; p < size; p *= G, i /= G, j /= G) s += (i % G + j % G) % G * p;
+    return s;
+}
+static Character shift(const Character &a, const Weight &w) {
+    Character b(size, 0);
+    size_t j = 0;
+    for (int k = N - 2; k >= 0; k--) j = j * G + (w[k] + G) % G;
+    for (size_t i = 0; i < size; i++) if (a[i]) b[sum(i, j)] = a[i];
     return b;
 }
 static std::vector<Character> powers(bool ext, int top) {
-    std::vector<Character> E(top + 1, Character(G * G, 0));
+    std::vector<Character> E(top + 1, Character(size, 0));
     E[0] = unit();
-    auto step = [&](int k, std::pair<int, int> w) { auto s = shift(E[k - 1], w.first, w.second); for (int i = 0; i < G * G; i++) E[k][i] += s[i]; };
+    auto step = [&](int k, const Weight &w) { auto s = shift(E[k - 1], w); for (size_t i = 0; i < size; i++) E[k][i] += s[i]; };
     for (auto &w : adjoint) if (ext) for (int k = top; k; k--) step(k, w); else for (int k = 1; k <= top; k++) step(k, w);
     return E;
 }
 static Character times(const Character &a, const Character &b) {
-    Character c(G * G, 0);
-    for (int i = 0; i < G * G; i++) if (a[i]) for (int j = 0; j < G * G; j++) if (b[j]) c[((i / G + j / G) % G) * G + (i % G + j % G) % G] += a[i] * b[j];
+    Character c(size, 0);
+    std::vector<size_t> at;
+    for (size_t j = 0; j < size; j++) if (b[j]) at.push_back(j);
+    for (size_t i = 0; i < size; i++) if (a[i]) for (size_t j : at) c[sum(i, j)] += a[i] * b[j];
     return c;
 }
 static size_t singlets(const Word &letters) {    // the letters are sorted
@@ -320,7 +332,7 @@ static size_t singlets(const Word &letters) {    // the letters are sorted
     if (it != known.end()) return it->second;
     Character a = density;
     for (int x : key) a = times(a, x >= 100 ? symmetric[x - 100] : exterior[x]);
-    int weyl = N == 2 ? 2 : 6;
+    int weyl = N == 2 ? 2 : N == 3 ? 6 : 24;
     if (a[0] % weyl) fail("characters");
     return known[key] = a[0] / weyl;
 }
@@ -432,31 +444,41 @@ static std::vector<Row> build(int r, int b, size_t expected, size_t K0, size_t K
 int main(int argc, char **argv) {
     if (argc < 4) fail("usage: colour N w1 w2 [first b, last b] [seed]");
     N = atoi(argv[1]); W1 = atoi(argv[2]); W2 = atoi(argv[3]);
-    if ((N != 2 && N != 3) || W1 < 1 || W1 > W2 || W1 + W2 > 16) fail("arguments");
+    if (N < 2 || N > 4 || W1 < 1 || W1 > W2 || W1 + W2 > 16) fail("arguments");
     int b0 = argc > 5 ? atoi(argv[4]) : 0, b1 = argc > 5 ? atoi(argv[5]) : W1;
     if (argc > 6) seed = atol(argv[6]);
+    const bool part = argc > 8;
+    const int r0 = part ? atoi(argv[7]) : 0, r1 = part ? atoi(argv[8]) : W1 + W2;
+    if (part && b0 != b1) fail("arguments");
     fact[0] = ifact[0] = 1;
     for (int i = 1; i < 64; i++) { fact[i] = red(fact[i - 1] * i); ifact[i] = inverse(fact[i]); }
     ghosts = (W1 + 2) * (W2 + 2) * N * N;
     value.resize(2 * ghosts);
     for (size_t i = 0; i < value.size(); i++) value[i] = mix(seed * 1000003 + i);
-    if (N == 2) adjoint = {{1, 0}, {-1, 0}, {0, 0}};
-    else adjoint = {{1, 0}, {0, 1}, {1, 1}, {-1, 0}, {0, -1}, {-1, -1}, {0, 0}, {0, 0}};
+    size = 1;
+    for (int i = 1; i < N; i++) size *= G;
+    for (int i = 0; i < N; i++) for (int j = i + 1; j < N; j++) for (int s : {1, -1}) {
+        Weight w(N - 1, 0);
+        for (int k = i; k < j; k++) w[k] = s;
+        adjoint.push_back(w);
+    }
+    const size_t roots = adjoint.size();
+    for (int i = 1; i < N; i++) adjoint.push_back(Weight(N - 1, 0));
     exterior = powers(true, N * N - 1);
     symmetric = powers(false, 10);
     density = unit();
-    for (auto &w : adjoint) if (w.first || w.second) { auto s = shift(density, w.first, w.second); for (int i = 0; i < G * G; i++) density[i] -= s[i]; }
+    for (size_t q = 0; q < roots; q++) { auto s = shift(density, adjoint[q]); for (size_t i = 0; i < size; i++) density[i] -= s[i]; }
 
     std::map<std::pair<int, int>, size_t> num, rank_d, rank_D, rank_C;
     std::map<int, std::vector<Row>> image, image_before;             // images of d by r, for this b and the last one
     int top = W1 + W2;
     for (int b = std::max(0, b0 - 1); b <= std::min(b1, W1); b++) for (int r = 0; r <= top + 1; r++) num[{r, b}] = highest(r, b);
     auto width = [&](int r, int b) { size_t h = num.count({r, b}) ? num[{r, b}] : 0; return h ? h + h / 4 + 80 : 0; };
-    for (int b = std::max(0, b0 - 1); b <= std::min(b1, W1); b++) {
+    for (int b = part ? b0 : std::max(0, b0 - 1); b <= std::min(b1, W1); b++) {
         image_before.swap(image);
         image.clear();
-        for (int r = 0; r <= top; r++) {
-            size_t h = num[{r, b}], K0 = width(r + 1, b), K1 = b >= b0 && b ? width(r + 1, b - 1) : 0;
+        for (int r = r0; r <= std::min(r1, top); r++) {
+            size_t h = num[{r, b}], K0 = width(r + 1, b), K1 = b >= b0 && b && !part ? width(r + 1, b - 1) : 0;
             if (!h) continue;
             auto A = build(r, b, h, K0, K1);
             auto &I = image[r];
@@ -474,6 +496,10 @@ int main(int argc, char **argv) {
             rank_D[{r, b}] = eliminate(B, K1) - rb;
             if (rb != rank_d[{r, b - 1}] || rd > h) fail("ranks");
         }
+    }
+    if (part) {
+        for (auto &x : rank_d) printf("rank %d %d  %zu of %zu, restriction of the kernel %zu\n", x.first.first, x.first.second, x.second, num[x.first], rank_C[x.first]);
+        return 0;
     }
     auto get = [](std::map<std::pair<int, int>, size_t> &m, int r, int b) { auto i = m.find({r, b}); return i == m.end() ? 0L : (long)i->second; };
     for (int b = b0; b <= std::min(b1, W1); b++) for (int r = 0; r <= top; r++) if (long h = num[{r, b}]) {

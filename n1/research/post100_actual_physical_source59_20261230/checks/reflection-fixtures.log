@@ -1,0 +1,8 @@
+U04-actual-contact-reflection-exact-GaussianInt-regression.py
+PASS 2304 native contact reflection pairs; 288 exact free-word centered matching reflections
+U04-actual-odd-canonical-reflection-matrix-exact-check.py
+PASS 4092 exact odd canonical reflection coordinate, involution and parity-twist checks
+U04-actual-weight-four-five-reflection-coordinate-exact-check.py
+PASS 6564 exact w4/w5 reflected coordinate, involution and contact checks
+U04-actual-weight-three-reflection-matrix-exact-check.py
+PASS 312 exact canonical weight-three reflection matrix/contact entries

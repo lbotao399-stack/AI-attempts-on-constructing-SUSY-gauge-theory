@@ -1,0 +1,20 @@
+# Actual moving current-only index atom: one gauge-only event equivalent to pure phase pressure
+Signed D01. Research-only direct corollary of actual current-only neutral index19ec/ab6204, original ordinary strong source5fc and signed disk12580/9778, and actual Skellam character approximation7952. It identifies the single moving current-only gauge observation sufficient to pay charge variance. NO claim actual moving gauge variation/atom estimate obtained. 
+
+At same actual fixed period and selected original ultra-short prefix i=N−O(loglogβ), let T_i=ν(V_i^loc)/2 of the CURRENT-RAW-only admitted neutral fill/fallback map of ab6204, with genuine complete actual current raw/repair tag determining reads. It is a measurable current-only integer, not an arbitrary earlier history or physical Hamiltonian observable. Define ε=(βρ)^2 and Q=ν_N/2, V_Q=E_m Q² on original positive m=aρ sea. Use exactly19ec genuine joint-action stiffness/shape/source conditions; all its topology/rank equalities on good histories are deterministic.
+
+The rare animal, all-center joint-action and current-only geometry of19ec also run WITHOUT Q² on SAME actual π_m and original actual massless π_0=p0 dμ/Z0, not a limit of inverse expectations. Indeed the ordinary original strong positive expectation E[Z_B]≤1+rapid is already 5fc/actual enlarged disk12580 at real m or z=0, on its same genuine deterministic polynomial roster; actual normalized radial tower conditional bare has unit continuation for either of these measures. Each union counting step thus gives ordinary exceptional probability ≤C a^η for fixed strict η>0, as well as original Q² bound. No criterion requiring normalized nonzero sector. Under actual π_0, Q=0 almost everywhere exactly (nonzero native index implies kernel and p0=0). Therefore
+ P_0(T_i≠0)≤C a^η,
+ P_m(T_i≠Q)≤C a^η,
+ E_m[Q² 1_{T_i≠Q}]≤C a^η(V_Q+ε).                            (1)
+The first two are ordinary event statements, not a comparison of continuum gauge Borel nets. In particular marginal laws of integer T_i and Q on original massive sea differ in TV at most C a^η.
+
+By actual signed two-mass disk and 7952, original Q distribution at m has symmetric comparison Skellam jump ±2 intensity λ=ρ² max(Re b_{20,N},0), with total Fourier/l1 error O(ε), and
+ V_Q=8λ+O(ε).
+No actual independent charges assumed, only comparison law. Its probability of nonzero is bounded above by 2λ (Poisson total jump count), and bounded below by (1−e^{-4λ})/2 by testing e^{iπQ/2}: on comparison law characteristic e^{-4λ}, and |1−e^{iπQ/2}|≤2 1_{Q≠0}. Hence (1) gives on actual massive moving current observation
+ (1−e^{-4λ})/2−C(ε+a^η) ≤ P_m(T_i≠0) ≤ 2λ+C(ε+a^η).          (2)
+Original selected ρ decays subexponentially vs a (true a exponential in cutoff depth; |logρ| sublinear), so a^η=o(ε). Both sides enforce no false variance conclusion from rare mismatch event with huge Q, because variance formula comes separately from analytic phase7952.
+
+Thus the desired actual charge pressure V_Q=O(ε) is EQUIVALENT, up to the existing selected signed source constants, to single moving current gauge-only atomic estimate
+                      P_m(T_i≠0)=O(ε).                        (3)
+Forward implication immediate λ≤Oε. Reverse if (3), then 1−e^{-4λ}≤Oε implies λ≤Oε eventually, and actual variance formula. Sufficient for (3) would be absolute TV Oε of actual gauge+tag marginal at this moving i between π_m and π_0, since first line of (1); much weaker one-event comparison also suffices. This differs from fixed-level gauge TV already known: i=N−O(loglogβ) moves, T_i rank not uniformly bounded, support of local density grows subpower, and (3) is NOT inferred from fixed-s normalized coefficient estimates or from local marginal phase quotient times an uncontrolled volume. Nor does η-negligible mismatch force (3), since true massive Q itself may be broad. This is a concrete target for actual same-normalization proof, not pure scalar closure or score.

@@ -1,6 +1,6 @@
 # SU(3): operators that the lists miss, and partners for the unwanted classes
 
-Status: formal theory only. Proposition G and Theorem H are written proofs, and Theorem H assumes a statement about SU(2) that is checked for `N ≤ 16`. The tables are ranks modulo a prime, [check_su3.py](check_su3.py): in full colour through `p⁶q⁶`, and on the Cartan subalgebra with exact counts at `p⁷q⁷` and `p⁸q⁸`. The lattice in this repository has gauge group SU(2), so nothing here concerns it. Another instance of the same model rederived the proofs and found no error in them. Its corrections to other statements are included. A reading by a different model family is pending.
+Status: formal theory only. Proposition G and Theorem H are written proofs, and Theorem H assumes a statement about SU(2) that is checked for `N ≤ 16`. The tables are ranks modulo a prime, [check_su3.py](check_su3.py). In full colour, through `p⁶q⁶`, they hold over the rational numbers by the lemma of §7. At `p⁷q⁷` and `p⁸q⁸` they come from the Cartan subalgebra and from exact counts, with an assumption. The lattice in this repository has gauge group SU(2), so nothing here concerns it. Another instance of the same model rederived the proofs and found no error in them. Its corrections to other statements are included. A reading by a different model family is pending.
 
 Budzik, Gaiotto, Kulp, Williams, Wu and Yu, [arXiv:2306.01039](https://arxiv.org/abs/2306.01039) §8, compute the SU(3) cohomology through `p⁴q²` at tree level and through `p²q²` with one loop. They leave two questions open.
 
@@ -42,9 +42,46 @@ The classes with two and with four ghosts are explained in [exponents.md](expone
 
 which is 15. So there is at least one class with an odd number of ghosts. ∎
 
-Both numbers are found with integers and rational numbers in less than a second. At `p⁴q⁴` both are 7.
+Both numbers take less than a second. The 16 is a rank modulo a prime, so it is a lower bound over the rational numbers, which is what the proof needs. At `p⁴q⁴` both numbers are 7.
 
-The rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it.
+**Proposition G'.** *For every `N ≥ 3` the tree cohomology of SU(N) at `p^{N+2}q^{N+2}` without letters `b` contains a class with an odd number of ghosts, which is not a polynomial in the single-trace classes.*
+
+The proof compares the same two numbers. Both are measured against the number of all products of jets of `S` at this weight, where products are counted as if the jets were free variables. For `N = 3, 4, 5` this number is 20, 45, 100.
+
+*Step 1: on the Cartan subalgebra at most four relations hold between these products.* In an orthonormal basis `S` is a sum of `N-1` copies, `S = Σ_i s_i` with `s_i = ∂_1g_i∂_2g_i`. The jets of one `s_i` are not zero and have different weights, so they are linearly independent. Products with different numbers of factors have different numbers of ghosts and can be treated separately.
+
+* Products of `k ≤ N-1` jets are independent. The part with two ghosts from each of `k` copies is the complete polarization of a polynomial of degree `k` in the jets, and polarization is injective.
+* Products of `N` jets have at most one relation. The jets carry only the additional weight `p²q²`, so there are nine products, or eight for `N = 3`. Take the part with four ghosts from one copy and two from each other. This is a linear system whose entries are linear in `N`. For `N ≥ 4` it has a minor of size eight that does not vanish for any `N`, and for `N = 3` its rank is seven. The relation is `∂_1²∂_2²(S^N) = 0`.
+* There are two products of `N+1` jets and one of `N+2`.
+
+*Step 2: the signed number of classes is the number of products minus five.* Let `a(p,q) = Σ_{(i,j)≠(0,0)} p^iq^j`. For U(N) the signed generating function is the average of `exp(-Σ_k a(p^k,q^k)|tr g^k|²/k)`. Expand it in products of power sums. By Schur's orthogonality it equals
+
+    Σ_{λ'_1 ≤ N} ⟨ s_λ(t) s_λ(t̄) ⟩,
+
+where `t_k`, `t̄_k` are the power sums and `⟨ ⟩` is the linear map with the Gaussian moments of `⟨t_k t̄_k⟩ = k g_k`, `g_k = -a(p^k,q^k)`. Let `m(λ)` be the number of `i` with `λ'_i - i ≥ N`. The restriction `λ'_1 ≤ N` means `m(λ) = 0`, so it can be written as `Σ_k (-1)^k C(m(λ),k)`, a sum over all `λ`.
+
+* The term `k = 0` is the sum over all `λ`. After division by the part of U(1) it is `Π_{i,j≥1} 1/(1-p^iq^j)`, the generating function of the products.
+* The term `k = 1` is a one-point function of free fermions. With `ζ = z/w` the average of the kernel is
+
+      Φ(ζ) = (1-pq)²(1-pζ)(1-p/ζ)(1-qζ)(1-q/ζ) / ( (1-p)²(1-q)²(1-pqζ)(1-pq/ζ) ),
+
+  because `g_k/(1-g_k) = -p^k - q^k + p^kq^k`. The term is `-Σ_{m>N}(m-N)Φ_m`. Here `Φ_m` is a constant times `(pq)^m` for `m ≥ 2`, from the pole at `ζ = 1/(pq)`. The sum gives
+
+      signed number = coefficient of  Π_{i,j≥1} 1/(1-p^iq^j) · ( 1 - (pq)^N (1-p²q)(1-pq²)/((1-p)(1-q)(1-p²q²)) + … ).      (2')
+
+* In the terms `k ≥ 2` one has `λ'_k ≥ N+k`, so `|λ| ≥ k(N+k)`. Each of the `|λ|` letters has at least one derivative, and the total weight is `2N+4`. Lower weights therefore do not occur, and only `k = 2` with `λ' = (N+2,N+2)` is possible, with letters of weight `p` and `q` only. Its value is `±(s_λ*s_{λ'})(p,q)` with the inner product of Schur functions. It contains only `s_ν` with at most two rows, with the multiplicity of `ν'` in the square of `λ'`. But `ν'` has at least `N+2 ≥ 5` rows, and the square of a partition with two rows contains only partitions with at most four. So these terms vanish.
+
+In (2') the correction at `p^{N+2}q^{N+2}` does not depend on `N` and is 5.
+
+*Conclusion.* The number of independent products, which are even classes, is larger than the signed number of all classes by at least one. So there is an odd class. A polynomial in the single-trace classes without letters `b` is a polynomial in jets of `S`, so it is even. ∎
+
+[check_sun.py](check_sun.py) computes the system and the minor with rational numbers. It also compares (2') with the exact signed numbers from characters of the symmetric group. For SU(2) to SU(8) they agree at all weights that were computed below `p^iq^j` with `i+j = 4N`.
+
+The expansion in `k` is known as the giant graviton expansion. The method of step 2 is that of Borodin and Okounkov, [math/9907165](https://arxiv.org/abs/math/9907165), and of Murthy, [arXiv:2202.06897](https://arxiv.org/abs/2202.06897), who averages it as here. Lee, [arXiv:2204.09286](https://arxiv.org/abs/2204.09286) §3.4, studies the index of the present theory with the letters `b` in this way and relates the first correction to determinants of the gauginos. For an algebra with three odd variables, which belongs to N=4 SYM, classes that exist only at finite `N` are called *fortuitous*. See Chang, [arXiv:2604.23549](https://arxiv.org/abs/2604.23549), and the references there. I did not find the present statement in these papers.
+
+For SU(4) at `p⁶q⁶` the ranks in full colour leave no scalar class with three, five or seven ghosts. These numbers are exact by the lemma of §7, because a computed zero is a true zero. With nine ghosts there is exactly one, and it is not zero on the Cartan subalgebra. This number is exact as well. The lists account for the two classes with eight ghosts and there is none with ten, so no rank was lost on either side. The ranks of `d` on eight, nine and ten ghosts are 953, 431 and 105, and the spaces with nine and ten have dimensions 1385 and 536. Nine is what (3) of §5, with `N` for 3, asks of a partner of `C_1`. Classes with eleven or twelve ghosts were not computed.
+
+For SU(3) the rank calculation says more. There is exactly one such class, at `r = 7`, and all other tree classes at `p⁵q⁵`, for every `b`, are lists. Call it `X_7`. It is a scalar of the rotations, and it is not zero on the Cartan subalgebra. There it is a polynomial of degree seven in the jets of two ghosts that is invariant under the permutations, but not a polynomial in lists. §3 explains how such elements arise. `X_7` can be written with four letters `∂_ic` and three letters `∂_i∂_jc`. In gauge theory this is an operator with seven gauginos and three derivatives. I found no short formula: among 1014 contractions of this form no combination of three represents it. The obvious candidates fail. `S³` is exact, `S³ = dT`, so `Y_i = S∂_iT - 3T∂_iS` is closed. Its derivatives `∂_jY_i` have the ghosts and, for `i ≠ j`, the weight of `X_7`. But `Y_i` is exact, since there is no class with seven ghosts at `p⁴q⁵`, and so are its derivatives.
 
 At the next weights the tree classes outside the lists are
 
@@ -91,7 +128,7 @@ In homological terms the kernel and the cokernel are the local cohomology `H⁰_
 
 ## 4. `p⁷q⁷` and `p⁸q⁸`
 
-The signed number of tree classes in full colour is known for each `b` from characters, in integers. It is compared with the signed dimension of `R`, for highest weights. They agree for all `b` except
+The signed number of tree classes in full colour is known for each `b` from characters, in integers. It is compared with the signed dimension of `R`, for highest weights. They agree at `p⁵q⁷` and `p⁶q⁷` for all `b`, and at the other places except
 
 | place | exact number minus number from `R` | explanation |
 |---|---|---|
@@ -99,7 +136,7 @@ The signed number of tree classes in full colour is known for each `b` from char
 | `p⁷q⁸` | -1 at `b = 0`, +1 at `b = 1` | `∂_iY` and `i_{x_j}Y` |
 | `p⁸q⁸` | +2 at `b = 1`, -1 at `b = 2` | `i_1Y`, `∂_ji_{x_j}Y` and `i_{x_1}i_{x_2}Y` |
 
-Among the places computed this is the first where `ρ` is not injective, one of the exceptions that Theorem H permits. The number of ghosts of `Y` was found in full colour, with all words at `p⁷q⁷` without letters `b`. The tree classes are four with six ghosts, one with eight and one with nine. The rank of `ρ` is 4, 1 and 0. So `ρ(Y) = 0`, and for `b = 0` `ρ` has no other kernel and no cokernel. This run took an hour with 240 shared threads and is not part of the check.
+Among the places computed this is the first where `ρ` is not injective, one of the exceptions that Theorem H permits. The number of ghosts of `Y` was found in full colour, with all words at `p⁷q⁷` without letters `b`. The tree classes are four with six ghosts, one with eight and one with nine. The rank of `ρ` is 4, 1 and 0. So `ρ(Y) = 0`, and for `b = 0` `ρ` has no other kernel and no cokernel. This run took an hour with 240 shared threads and is not part of the check. The lists also give 4 and 1, so by §7 the class `Y` exists over the rational numbers.
 
 `R` gives the one-loop classes `(4,5), (2,6), (7,2)` at `p⁷q⁷` and `(4,6)` twice, `(2,7)`, `(7,3)` twice and `(9,0)` at `p⁸q⁸`.
 
@@ -148,14 +185,25 @@ Formula (3) of localization.md gives the one-loop charge for any gauge algebra o
 
 ## 7. Method
 
-[colour.cpp](colour.cpp) works with products of traces of words in 3×3 matrices, on highest weight vectors of the rotations. For every set of letters it draws random products until they span the invariants. Their number is known from characters, so this step cannot go wrong unnoticed. The images under the tree charge and the one-loop charge are expanded in the matrix entries and projected to a random space modulo `2³¹-1` that is a quarter larger than the target. The one-loop class numbers are ranks of the charge on the kernel of the tree charge, modulo its image. A random projection or an unlucky prime could only lower a rank. Lower ranks would give more classes, and they would have to change in pairs. The program also gives the rank of `ρ` on the tree classes. With `N = 2` it reproduces the known SU(2) classes at `w ≤ 6`.
+[colour.cpp](colour.cpp) works with products of traces of words in 3×3 matrices, on highest weight vectors of the rotations. For every set of letters it draws random products until they span the invariants. Their number is known from characters, so this step cannot go wrong unnoticed. The images under the tree charge and the one-loop charge are expanded in the matrix entries and projected to a random space modulo `2³¹-1` that is a quarter larger than the target. The one-loop class numbers come from ranks of the charge on the kernel of the tree charge, modulo its image. The program also gives the rank of `ρ` on the tree classes. With `N = 2` it reproduces the known SU(2) classes at `w ≤ 6`.
+
+**Can a rank be too small?** A random projection or an unlucky prime can only lower the rank of the tree charge `d`. This gives too many tree classes, and then the one-loop ranks have no direct meaning. A reader of the first version pointed this out. The tables exclude it themselves.
+
+**Lemma.** *Let `t(r,b)` be the computed numbers of tree classes at one place and `l(r,b)` those of the lists. Suppose that for each `(r,b)` one of the numbers `t(r,b)`, `t(r+1,b)` is zero or equal to `l`. Then all `t` are the numbers over the rational numbers. If in addition the computed one-loop page has no two entries `(r,b)` and `(r+1,b-1)`, it is also exact.*
+
+*Proof.* The spaces are exact, because their dimensions agree with the characters. Let `δ(r,b) ≥ 0` be the rank that is lost in `d: (r,b) → (r+1,b)`. Then `t(r,b)` is the true number plus `δ(r,b) + δ(r-1,b)`, and `t(r+1,b)` is the true number plus `δ(r+1,b) + δ(r,b)`. So where one of the two computed numbers is not above its true value, `δ(r,b) = 0`. This is clear for zero. For `l` it holds because the lists are closed for `d`, `ρ` vanishes on the image of `d`, and `l` is a rank of `ρ` on highest weight vectors. The highest weight vectors of the lists modulo `p` are reductions of such vectors, since `p` is larger than all weights, so `l` is a lower bound for the true number. Now all ranks of `d` are exact, so the kernel of `d` modulo `p` is the reduction of the true kernel. The one-loop charge has no denominators divisible by `p`. So the computed rank of `D: (r,b) → (r+1,b-1)` on tree classes is again at most the true one, a loss would raise the entries `(r,b)` and `(r+1,b-1)` of the page together, and both would be nonzero. ∎
+
+The check verifies the condition at every place in full colour. The classes outside the lists are never neighbours of each other, and by §1 no two entries of a row are related by one loop. The rank of `ρ` can also only be too small, and it is equal to the number of tree classes. So `ρ` is injective there without further assumptions.
+
 The tree numbers at `p³q³`, `p⁴q⁴` and `p⁵q⁵` were first obtained by another program, which works in a basis of `sl_3` and finds the invariants with Casimir operators. [lists3.cpp](lists3.cpp) treats the lists.
 
 ```sh
 python3 -I -B -W error check_su3.py                   # through p^5 q^5, 4 minutes with 120 shared threads
-python3 -I -B -W error check_su3.py --last 6          # adds p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
-python3 -I -B -W error check_su3.py --walls 8         # adds p^7 q^7, p^7 q^8 and p^8 q^8 on the Cartan subalgebra
+python3 -I -B -W error check_su3.py --first 6 --last 6     # p^4 q^6, p^5 q^6 and p^6 q^6 in full colour
+python3 -I -B -W error check_su3.py --last 0 --walls 8     # p^5 q^7 to p^8 q^8 on the Cartan subalgebra
+python3 -I -B -W error check_sun.py                   # Proposition G', half a minute
 TIMES=1 ./colour 3 7 7 0 0                            # colour.cpp compiled as in check_su3.py: Y and its restriction
+./colour 4 6 6 0 0 1 3 10                             # SU(4): ranks of d on three to ten ghosts, about an hour with 70 shared threads
 ```
 
 **Related work.** Trace relations at finite `N` that create new classes are well known in N=4 SYM, where the paper cites examples for SU(2). For the pure N=1 theory I found no example in a short search. It was not systematic, and no priority is claimed.

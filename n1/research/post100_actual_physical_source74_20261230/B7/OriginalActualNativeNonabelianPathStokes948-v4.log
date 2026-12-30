@@ -1,0 +1,5 @@
+'XuGap.ActualNativeNonabelianPathStokes948.frob_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeNonabelianPathStokes948.frob_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeNonabelianPathStokes948.frob_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeNonabelianPathStokes948.elementary_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeNonabelianPathStokes948.pathStokesChord' depends on axioms: [propext, Classical.choice, Quot.sound]

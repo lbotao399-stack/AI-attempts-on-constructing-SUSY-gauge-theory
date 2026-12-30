@@ -1,0 +1,13 @@
+'OriginalOffcapInheritedTwoListPair948.continuedPair_intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.continuedPair_row_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.continuedPair_col_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.incomingCAR_intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.sameBlock_orientation_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.orientedWeightedTerms_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalOffcapInheritedTwoListPair948.continuedPair_send_accept_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

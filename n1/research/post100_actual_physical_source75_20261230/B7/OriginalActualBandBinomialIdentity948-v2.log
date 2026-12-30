@@ -1,0 +1,3 @@
+'OriginalActualCompletePathMatrix948.bandCoeff_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandPS_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandPS_inverse_square' depends on axioms: [propext, Classical.choice, Quot.sound]

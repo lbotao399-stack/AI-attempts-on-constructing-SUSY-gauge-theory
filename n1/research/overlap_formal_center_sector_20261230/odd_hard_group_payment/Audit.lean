@@ -1,0 +1,29 @@
+import Charge
+
+#print axioms HardAttachment.total_zero
+#print axioms HardAttachment.total_add
+#print axioms HardAttachment.total_scale
+#print axioms HardAttachment.total_mono
+#print axioms HardAttachment.total_append
+#print axioms HardAttachment.total_map
+#print axioms HardAttachment.total_flatMap
+#print axioms HardAttachment.first_incident
+#print axioms HardAttachment.single_owner
+#print axioms HardAttachment.budget_exact
+#print axioms HardAttachment.row_bound
+#print axioms HardAttachment.weight_choices
+#print axioms HardAttachment.has_point_le_marked
+#print axioms HardAttachment.mark_cons
+#print axioms HardAttachment.pointed_rec
+#print axioms HardAttachment.pointed_exact
+#print axioms HardAttachment.owner_power
+#print axioms HardAttachment.owner_hit_bound
+#print axioms HardAttachment.interleaving_divisor
+#print axioms HardPayment.total_mono_on
+#print axioms HardPayment.interchange
+#print axioms HardPayment.column_charge
+#print axioms HardPayment.keep_reserves
+#print axioms HardPayment.group_count
+#print axioms HardPayment.Model.first_power
+#print axioms HardPayment.Model.all_costs
+#print axioms HardPayment.Model.forced

@@ -1,0 +1,7 @@
+# Independent finite normal-Schur mass-score identity
+
+For the original finite GW half-overlap let $A=D^*D\in[0,I]$, $A_v=(1-v)A+vI>0$ for $0<v<1$, and $B=I-A\ge0$. Then $0\le vB\le A_v$, including at massless kernel vectors. The original positive Majorana weight has fourth power $\det A_v$.
+
+Take any mass-independent orthogonal decomposition into high and low variables, and write $A_v=\begin{pmatrix}H_v&C_v\\C_v^*&L_v\end{pmatrix}$ with $H_v>0$. Its low Schur complement equals $S_v=E_v^*A_vE_v$, where the harmonic lift is $E_v=(-H_v^{-1}C_v,I)^T$. Since $A_v E_v=(0,S_v)^T$ and the low component of $E'_v$ is zero, differentiation gives exactly $S'_v=E_v^*A'_v E_v$. Thus $0\le vS'_v\le S_v$ by congruence. The same argument applies at every further mass-independent elimination even when the remaining matrix is nonlinear in $v$. Determinants multiply exactly: $\det A_v=\prod_i\det H_{i,v}\det S_{\mathrm{last},v}$; the mass score $v\partial_v\log p_{\sqrt v}$ splits into the sum of high scores $(v/4)\operatorname{Tr}(H_{i,v}^{-1}H_{i,v}')$ and the last low score, which lies pointwise between zero and $\operatorname{rank}(S_{\mathrm{last},v})/4$.
+
+This avoids an assumption that the compressions of $D$ are individually even in mass. The actual multiscale high-block gap, original local complete derivative source and quantitative interacting variance bounds are still needed; an arbitrary positive pencil and arbitrary decomposition do not supply those physical facts. No U1 conclusion is inferred from this identity alone.

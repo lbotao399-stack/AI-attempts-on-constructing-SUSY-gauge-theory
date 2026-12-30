@@ -1,0 +1,6 @@
+'LatticeGap.FilledActualWordWeightParity.factor_weight_par' depends on axioms: [propext, Quot.sound]
+'LatticeGap.FilledActualWordWeightParity.word_weight_par' depends on axioms: [propext, Quot.sound]
+'LatticeGap.FilledActualWordWeightParity.exactWeight_le_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledActualWordWeightParity.same_parity_weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

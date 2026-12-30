@@ -1,0 +1,15 @@
+'XuGap.OriginalActualNativeFreeBandSource948.nativePairTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.routePrice_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.nativeMoment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.pairMoment_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeFreeBandSource948.nativeBand_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

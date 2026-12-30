@@ -1,0 +1,13 @@
+'XuGap.ActualNativeAxialWitnessGenerator851.endRun0' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.endRun1' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.endRun2' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.endRun3' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.endAxial' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.axialSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.offsetInc' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.offsets_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.axialInsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.tailLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAxialWitnessGenerator851.generateAxialWitness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

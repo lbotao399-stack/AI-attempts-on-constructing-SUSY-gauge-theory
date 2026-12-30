@@ -1,0 +1,40 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+PolarSpectrum.lean:14:0: warning: automatically included section variable(s) unused in theorem `DotD12Polar.coefficient_polarization`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PolarSpectrum.lean:26:0: warning: automatically included section variable(s) unused in theorem `DotD12Polar.matrix_spectral_read`:
+  [CompleteSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [BorelSpace E] [SecondCountableTopology E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PolarSpectrum.lean:35:0: warning: automatically included section variable(s) unused in theorem `DotD12Polar.reflected_charFun`:
+  [CompleteSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [SecondCountableTopology E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PolarSpectrum.lean:41:0: warning: automatically included section variable(s) unused in theorem `DotD12Polar.reflected_support`:
+  [InnerProductSpace ℝ E]
+  [CompleteSpace E]
+  [SecondCountableTopology E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] [CompleteSpace E] [SecondCountableTopology E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DotD12Polar.coefficient_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.matrix_spectral_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.reflected_charFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.reflected_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.backward_spectral_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.opposing_coefficients_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Polar.both_vacuum_from_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+d234b64882e6e946d272c6a7fd3dcc34adf13328d503984482e8d00850b27aa9  PolarSpectrum.lean
+a3562403b65609e626134d309fc93bbcfd32b9c1fdde951a496031249564c8b3  PolarSpectrum.olean

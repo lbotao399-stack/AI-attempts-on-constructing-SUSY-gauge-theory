@@ -1,0 +1,39 @@
+# Actual pure zero Gram polynomial relative annular growth at sublogarithmic shell volume
+
+Signed D01. New strengthening of B1 exact26afe5 (same original pure source shell occurrence), NP dd4a5c0e (arbitrary-chord admitted full-action Haar competitor), B1 ef95+24df (same pure normalized pressure), U13 16426 (same sign local zero Gram and strong positive source), D01 c231/254d actual compact gaps and U10 a17f/9e238846 actual anchored shell growth. We do NOT assume an almost-complete localized zero, fixed maximal total enclosing energy, or a separate small shell event. The actual source remains near-micro, not the physical-scale co-concentration needed to contradict eef83.
+
+Fix original bare full-cap admitted AP field, pure positive real mass m=az, 0<z≤c/β within original actual signed disk, same normalized pure law, fixed physical side. Write t²≍S²/β with actual S=exp((loglogβ)²). Fix 0<c₀<1, deterministic outer cube H_x with side T⁴≍β(logβ)^c₀/S² and all original complete halo margins. Fix 0<q<1/4, R₀=ceil β^q, radii R_j=ceil(32^j R₀), j≤K=floor(log(T/(C_pad R₀))/log32), with fixed C_pad sufficiently large for every actual margin. Thus K=(k+o(1))logβ, k=(1/4−q)/log32>0, and the largest radius is comparable to T, not confined to a smaller polynomial exponent. All true cutoff bands and thick shell read rosters are exactly 561d/9e (ratio32, e.g. padded transition mass band [1.5R,3.5R], surgery around [5R,10R]); the final good shell index is at most K−1 and all complete stencils fit H_x. The outer H_x has T⁴logβ=oβ and missing weak strong-face action≤C(logβ)^c₀.
+
+On each supported pure field let U₀ be any quaternion orthonormal frame of its actual plus kernel, complex rank2Q. Use M_x=U₀†P_{B_R₀(x)}U₀ and M_x^w=U₀† diag(exp[−c₁ dist(y,H_x)]) U₀, where the literal c₁>0 is a fixed small native-locality exponent; M_x^w≤I. All eigenvalues and elementary quaternionic e_r are frame independent. This construction is just an observed function of actual field, not a finite-law change.
+
+## Deterministic partition into paid rich support or an actual relative Gram contraction
+
+Let A>20 be fixed sufficiently large for the strong exponent below. If the actual physical strong action E_s(H_x)≥A, call center strong. Otherwise total E(H_x)≤D_N=A+C(logβ)^c₀=o(K). Put δ_N=(D_N/K)^{1/2}→0. On the literal disjoint shell rosters, among j=0,…,K−1 at most D_N/δ_N=o(K) shells have actual action>δ_N. The good shells require no stochastic selection or separately chosen low-spinor annulus. Bounds depend only on actual true rosters.
+
+Choose E_cut=7.0235 for full cap r=2 and E₀=7.022 (any E₀>2π²/3 with E₀<E_cut<7.025). For the genuinely weak containing-cap class with cap tending to zero, one may take E_cut=16 and E₀=15.5 for r=1. Call center rich if at least one good shell has original inner retained core action>E_cut. That same shell admits the actual reverse neutral-fill surgery of dd4, keeping raw exterior, tapering to flat interior in real shell frames and undoing them, actual touched faces strict admission. Energy saving≥E_cut−o(1)>E₀. All possible such shells and their endpoint modifications are in the one deterministic H_x, so this is one existence event for actual product-Haar net, no sum over field-dependent shells, no common-frame small displacement or relative-degree-zero assumption.
+
+Otherwise the center is low: every good shell has compact comparison AP field (unchanged actual core, actual small-action shell cutoff, flat exterior, fixed C₀R_j) with total energy≤E_cut+O(δ_N)<7.025 eventually (or <16.5 in weak class). The true compact uniform gap g*/R_j follows a17f from c231 for full cap; for the weak class it follows 254d and weak compact index=0 by bfe (E<2π²), exactly the same contradiction argument. Fixed C₀ is chosen using the strict deterministic energy margin. This applies to ALL original zero directions, independent of Q or original zero concentration; no assertion that the raw field has global gap.
+
+For any such actual vector v=U₀u, not necessarily normalized, use cutoff χ_j and common actual fields at inner reads. Write m_j=||P_{B_R_j}v||², W=⟨u,M_x^w u⟩. Exact 9e localized commutator Schur, not global norm tail, gives
+ ||[D_U,χ_j]v||≤C R_j^-1 sqrt(m_{j+1}−m_j)+C e^(-cR_j) sqrt(W).
+The true compact endpoint kernel comparison on separated inner support has norm≤C e^(-cR_j)||χ_j v|| and absorbs into g*/R_j. Since D_U v=0 exactly, at every good shell
+ m_j≤r_*^-1 m_{j+1}+C R_j² e^(-cR_j) W
+with a fixed r_*>1. At other shells use monotonicity. Iterate across K−o(K) good shells and m_K≤W to get, simultaneously for every u,
+ M_x ≼ C β^-γ M_x^w,    γ>0 fixed, e.g. any γ<k log r_*/2.             (1)
+No choice of zero frame enters a source, no additive global volume error; all cutoffs and shell rosters actual. In particular λ_max(M_x)≤Cβ^-γ and e_r(M_x)≤C_r β^-rγ e_r(M_x^w) by eigenvalue minmax (including all-rank ties). If the compact margin fails for an actual class, no contraction asserted there.
+
+## Same pure positive finite-law rich cover
+
+Use actual local plus profile b 1_{B_R₀}, b=β^-p with p>.25+5ε₀/4, same genuine broad profile hit and cap source 24df/16426. For r=1,2 the exact pure polynomial positivity yields
+ p_{mP₊+b1_B P₊} ≥ p_{mP₊}(b/m)^r e_r(M_x).
+On the strong event apply the actual simultaneous normalized positive pure Gram strong owner source; on the rich event use the actual full-action competitor with arbitrary endpoints ef95 and dd4 true product-Haar fixed translations (|H_x|logβ=oβ). Thus separately and for the one fixed center,
+ E_+[1_strong e_r(M_x)] ≤ (m/b)^r exp(−τβ A+oβ),
+ E_+[1_rich e_r(M_x)] ≤ (m/b)^r exp(−β E₀+oβ).                  (2)
+Uniform at deterministic center and actual real source z in the signed disk when the same genuine profile coefficient source/normalized lower is uniform there. No division by the unsupported pure field, no replaced physical source denominator. Polynomial b, actual nested taper, fixed net covering all interior frames and surgery locations paid exactly dd4. Keep z factor, do not replace it by subexponential unless that is the actual chosen residual schedule.
+
+Fix γ'<γ. A true r-dimensional quaternion subspace with Gram on B_R₀ ≥β^-γ' I is impossible on low centers by (1); on strong/rich e_r(M_x)≥β^-rγ'. Thus original pure law probability of any such witness over all actual deterministic centers, with full cap r=2 or weak-containing cap r=1, is bounded by β^{rγ'} times the sum of (2). There is only V≈a^-4 once. At actual β/log(1/a)→3/π² the rate is
+ P_+(witness) ≤ z^r a^{η_r},
+ η_r < min{r−4+3τ A/π², r−4+3E₀/π²}.                           (3)
+Both have strict positive margin (r2 uses full cap E₀=7.022, r1 weak E₀=15.5). For ordinary actual residual z=ρ and log1/ρ=oβ, this is o((βρ)²). It ALSO gives exact small error under the adaptive pure proof radius z=r_N=B_N^-1/2 in eef83 WITHOUT requiring r_N subexponential: r2 carries r_N² exactly. Weak r1 exponent can be chosen >1, and existing 4ae1/0193 density (B_N≤a^-2 polyβ) gives r_N^-1≤a^-1 polyβ, hence r_N a^{η_1}=o((β r_N)²) there. For the contradiction only o(1) under adaptive pure law is needed; its rank4 Q=2 sector has probability e^-1+o and thus inherits (3) by bounded division. No additional volume after conditioning.
+
+This extends polynomial relative zero Gram growth to deterministic sublogarithmic weak omission and full action surgery, whereas 26afe used one common shell chosen from shell energy and actual spinor transition mass, requiring witness ≥K^-1/2. Here all but o(K) genuinely small action shells suffice, every good shell either produces an actual rich energy-lowering competitor or uniform compact gap; rich cost evaluated before adaptive witness counting. Still only q<1/4 inner native radius and outer T≈β^{1/4−o(1)}. No assertion that eef83 physical ball ℓ_N/a lies in this class; missing actual scale transport, full-cap single-direction probability, or all-rank atom.

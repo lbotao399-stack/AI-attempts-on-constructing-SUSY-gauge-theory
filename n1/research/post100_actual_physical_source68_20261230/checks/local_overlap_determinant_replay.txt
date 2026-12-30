@@ -1,0 +1,1 @@
+PASS 2600 normal-circle accretive determinant fixtures; max log(lhs/rhs) -0.00016935711; minimum accretive margin -4.46e-15

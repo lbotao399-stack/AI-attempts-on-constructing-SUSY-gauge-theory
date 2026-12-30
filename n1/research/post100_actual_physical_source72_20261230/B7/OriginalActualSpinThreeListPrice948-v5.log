@@ -1,0 +1,7 @@
+'OriginalActualSpinThreeListPrice948.minus_j_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualSpinThreeListPrice948.liftSpin_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualSpinThreeListPrice948.liftSpin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualSpinThreeListPrice948.actual_raw_native_CAR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualSpinThreeListPrice948.actual_native_three_list_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualNativeGaugeLogJet851.expAlong_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.expAlongD_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.gaugeWord_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.gaugeWord_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.logQuadraticTwice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.actualGaugeLink_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGaugeLogJet851.actualGaugeLink_logQuadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

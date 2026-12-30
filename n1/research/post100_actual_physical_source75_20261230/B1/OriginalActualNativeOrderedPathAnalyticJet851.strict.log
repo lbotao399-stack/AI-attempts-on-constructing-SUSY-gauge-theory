@@ -1,0 +1,12 @@
+'XuGap.ActualNativeOrderedPathAnalyticJet851.stepCurve_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedPathAnalyticJet851.stepCurve_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOrderedPathAnalyticJet851.pathCurve_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedPathAnalyticJet851.pathCurve_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeOrderedPathAnalyticJet851.plaqueBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOrderedPathAnalyticJet851.plaqueCurve_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

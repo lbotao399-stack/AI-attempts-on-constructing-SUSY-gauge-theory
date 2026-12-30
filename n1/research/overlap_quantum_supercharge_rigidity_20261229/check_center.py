@@ -1,6 +1,6 @@
 """Commutativity of the first-order product up to an explicit homotopy (descent.md, section 4), exact, for SU(2).
 
-    python3 -I -B check_center.py
+    python3 -I -B check_center.py             # 136, 72, 72 and 144 cases in four processes, 16 seconds
 
 The closed formula J is transcribed from the text of the note "universal finite-jet leading relative center homotopy" on the
 comparison branch of #305 (commit 5ef25883d). The products P_1, P_2 and the charges are the programs of #1437.
@@ -10,6 +10,7 @@ import random
 import sys
 from fractions import Fraction as Q
 from math import comb, factorial
+from multiprocessing import Pool
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -97,52 +98,70 @@ def word(evens, odds, top):
 SHAPES = [((1, 1), (1, 0)), ((2, 0), (0, 1)), ((2, 0), (1, 1)), ((1, 1), (1, 1)), ((2, 1), (1, 0)), ((0, 2), (1, 0)),
           ((0, 2), (2, 0)), ((0, 1), (1, 1))]
 HALF = Q(1, 2)
-count = nonzero = 0
-for left, right in SHAPES:
-    for top in (1, 1, 1, 2, 2):
-        a, b = word(*left, top), word(*right, top)
-        got = commutator(marked, a, b)
-        assert not combine((1, got), (-1, variation(absolute, center, a, b))), (a, b)
+
+
+def pairs(tops):
+    count = nonzero = 0
+    for left, right in SHAPES:
+        for top in tops:
+            a, b = word(*left, top), word(*right, top)
+            got = commutator(marked, a, b)
+            assert not combine((1, got), (-1, variation(absolute, center, a, b))), (a, b)
+            count += 1
+            nonzero += bool(got)
+    return f"{count} pairs of words, closed or not: the commutator of P_1 is the variation of J; {nonzero} not zero"
+
+
+def midpoint(times_each):
+    def middle(p, q):
+        return combine((1, marked(p, q)), (-1, variation(absolute, lambda x, y: center(x, y, HALF, Q(1)), p, q)))
+
+    count = nonzero = 0
+    for left, right in SHAPES:
+        for _ in range(times_each):
+            a, b = word(*left, 1), word(*right, 1)
+            assert not commutator(middle, a, b), (a, b)
+            count += 1
+            nonzero += bool(middle(a, b))
+    return f"{count} pairs of words: the product about the midpoint is graded commutative; {nonzero} not zero"
+
+
+def triples(times_each):
+    def triple(x, y, z):
+        return times(center(x, y), z) if x and y and z else {}
+
+    count = nonzero = 0
+    for left, right in SHAPES[:6]:
+        for third in ((1, 0), (0, 1))*times_each:
+            a, d, b = word(*left, 1), word(*right, 1), word(*third, 1)
+            ab, db, s, t = times(a, b), times(d, b), (-1)**parity(a), (-1)**parity(d)
+            got = combine((1, marked(a, db)), (1, times(a, marked(d, b))), (-(-1)**(parity(a)*parity(d)), marked(d, ab)),
+                          (-(-1)**(parity(a)*parity(d)), times(d, marked(a, b))))
+            want = combine((1, absolute(triple(a, d, b))), (1, triple(absolute(a), d, b)), (s, triple(a, absolute(d), b)),
+                           (s*t, triple(a, d, absolute(b))))
+            assert not combine((1, got), (-1, want)), (a, d, b)
+            count += 1
+            nonzero += bool(got)
+    return f"{count} triples: a*(d*b) -+ d*(a*b) is the variation of J(a,d) b at first order; {nonzero} not zero"
+
+
+def bilinears(jets):
+    closed = [derivative(p, k) for p in (trace(B, B), trace(C, B, E1, Z), trace(C, B, E2, Z), trace(C, C, E1, E2)) for k in jets]
+    count = nonzero = 0
+    for a, b in itertools.product(closed, repeat=2):
+        want = variation(lambda p: fan(1, p) if p else {}, center, a, b)
+        assert not combine((1, commutator(marked_two, a, b)), (-1, want)), (a, b)
         count += 1
-        nonzero += bool(got)
-print("PASS", count, "pairs of words, closed or not: the commutator of P_1 is the variation of J;", nonzero, "not zero")
+        nonzero += bool(want)
+    return f"{count} pairs of closed bilinears: the commutator of P_2 is the variation of J under d_1; {nonzero} not zero"
 
-count = nonzero = 0
-for left, right in SHAPES:
-    for _ in range(4):
-        a, b = word(*left, 1), word(*right, 1)
 
-        def middle(p, q):
-            return combine((1, marked(p, q)), (-1, variation(absolute, lambda x, y: center(x, y, HALF, Q(1)), p, q)))
+def main():
+    tasks = [(pairs, (1,)*12+(2,)*5), (midpoint, 9), (triples, 6), (bilinears, (Z, E1, E2))]
+    with Pool(len(tasks)) as pool:
+        for answer in [pool.apply_async(f, (x,)) for f, x in tasks]:
+            print("PASS", answer.get(), flush=True)
 
-        assert not commutator(middle, a, b), (a, b)
-        count += 1
-        nonzero += bool(middle(a, b))
-print("PASS", count, "pairs of words: the product about the midpoint is graded commutative;", nonzero, "not zero")
 
-count = nonzero = 0
-for left, right in SHAPES[:6]:
-    for third in ((1, 0), (0, 1)):
-        a, d, b = word(*left, 1), word(*right, 1), word(*third, 1)
-        ab, db, s, t = times(a, b), times(d, b), (-1)**parity(a), (-1)**parity(d)
-        got = combine((1, marked(a, db)), (1, times(a, marked(d, b))), (-(-1)**(parity(a)*parity(d)), marked(d, ab)),
-                      (-(-1)**(parity(a)*parity(d)), times(d, marked(a, b))))
-
-        def triple(x, y, z):
-            return times(center(x, y), z) if x and y and z else {}
-
-        want = combine((1, absolute(triple(a, d, b))), (1, triple(absolute(a), d, b)), (s, triple(a, absolute(d), b)),
-                       (s*t, triple(a, d, absolute(b))))
-        assert not combine((1, got), (-1, want)), (a, d, b)
-        count += 1
-        nonzero += bool(got)
-print("PASS", count, "triples: a*(d*b) -+ d*(a*b) is the variation of J(a,d) b at first order;", nonzero, "not zero")
-
-closed = [derivative(p, k) for p in (trace(B, B), trace(C, B, E1, Z), trace(C, B, E2, Z), trace(C, C, E1, E2)) for k in (Z, E1)]
-count = nonzero = 0
-for a, b in itertools.product(closed, repeat=2):
-    want = variation(lambda p: fan(1, p) if p else {}, center, a, b)
-    assert not combine((1, commutator(marked_two, a, b)), (-1, want)), (a, b)
-    count += 1
-    nonzero += bool(want)
-print("PASS", count, "pairs of closed bilinears: the commutator of P_2 is the variation of J under d_1;", nonzero, "not zero")
+if __name__ == "__main__":
+    main()

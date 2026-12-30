@@ -1,0 +1,1 @@
+PASS 2400 normalized positive-weight path-row Gram fixtures; min loss PSD -3.33e-16; min upper margin -2e-15; scalar cancellation error 0

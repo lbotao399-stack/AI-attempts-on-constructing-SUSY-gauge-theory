@@ -1,0 +1,26 @@
+Python 3.12.14 SymPy 1.14.0
+Git 1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+Git 907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+Git 914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+Git 914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+Git 936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+Git donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+Git first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+Git flat dc826d337b9e1a0dc629781bca8b97726e313f1f 4a3e4f130dcb395a94ce998f590e62823520323a 15 blobs
+Git main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 132 blobs
+Git marked 7175e2add2a23d7fd25c0d755cf52521fce5291a 4a927213c0d0d41c9773ee053b5fb4106ce2a1dc 16 blobs
+Git resonant 1832ef3d89f4c1c3a53a1c5d8dcdbd9709096aa1 304eb2ff5bffb343b7f4299a6b1bf0733293ab4f 17 blobs
+Git second 74586ba7cadf0ff1af43efab241b58d87b858a72 c53bfce0866b62cc97178ebe7a6ba2a2bafb8248 8 blobs
+Git third 8c24cb1ead6a933d3448a19077527f4b9e2f6d6b 916eb86cb18b65685e81aa30d7b672b917ad6a6d 22 blobs
+Git topology 1a4b55e16dc84712c5e73b01a8dd53ef4490d13d 682ae088cda0b871ae6da7e130bf7bdc46c7ae37 26 blobs
+Git winding 69726084461e7ce1fa38c0c6e475b362da7019bc c0164077c3376449a64fe7eb5f18ea64b03c59a5 20 blobs
+November manuscript 693327be07b624cd7c98344da10f6c6bab533fbb 1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24
+Source pins, #907 inputs, prior ZIPs and incremental bundles verified
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) 6caaee842e9495688c1567e78c0e68dbb96942aa
+lean -DwarningAsError=true -o <temp>/Twists.olean Twists.lean OK
+lean -DwarningAsError=true -o <temp>/Cofactor.olean Cofactor.lean OK
+lean -DwarningAsError=true Audit.lean 38 theorems ['Classical.choice', 'Quot.sound', 'propext'] byte match axioms419.txt
+python3 -I -B -W error check_anchors.py byte match SHA256 8c9ef4b8208121a50852c0c24c953680cc597ca306f17deacec38a6315038669
+python3 -I -B -W error check_charts.py byte match SHA256 34e5031675324f00c654a2dc1676dc4c15f069b931f88aea953ca350d971840c
+python3 -I -B -W error check_cofactor.py byte match SHA256 0bdc6ddd3e67a28f7df56af58de8360793a2a49fedf4ce936cdccc5a10b53dea
+PASS finite proof and exact tests. Analytic bounds require separate review.

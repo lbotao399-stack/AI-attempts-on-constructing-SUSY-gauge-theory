@@ -1,0 +1,14 @@
+'XuGap.ActualNativeStationaryCurvatureLift851.preRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.endFullRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.offsetWrap' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.offsetsWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.axialWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.axialResidualLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.stationaryLinearLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeStationaryCurvatureLift851.stationaryBilinearLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

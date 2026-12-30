@@ -1,0 +1,24 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+VacuumWeight.lean:25:0: warning: automatically included section variable(s) unused in theorem `DotD12Vacuum.vacuum_measure_equivalent`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VacuumWeight.lean:44:0: warning: automatically included section variable(s) unused in theorem `DotD12Vacuum.vacuum_probability`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DotD12Vacuum.vacuum_separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.vacuum_measure_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.vacuum_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.vacuum_weight_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.vacuum_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.normalized_unit_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.scalar_ground_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Vacuum.sector_base_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+18b10230209b4b7b29d5d097070e89d9cd9c1c3bb0229581b1581c6b3212da84  VacuumWeight.lean
+566aed9c7bdc55bb5794297b07dded2c02330f02b2aed2d3b9d809801e3282b1  VacuumWeight.olean

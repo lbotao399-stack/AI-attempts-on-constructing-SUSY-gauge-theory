@@ -1,0 +1,10 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'DotD12ProjectionRead.expectation_from_projection_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12ProjectionRead.projectionIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12ProjectionRead.original_word_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12ProjectionRead.original_word_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12ProjectionRead.projection_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12ProjectionRead.originalGroundEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+547dbe8cce96b5d1ee8ed8bda76ff6b757ca5f8d55e4636aef25c1b13c8bd345  ProjectionRead.lean
+019d6b7756f848cf04ffc9c1456d338b7cbfb594ee8d1d95acbe65637127c8f9  ProjectionRead.olean

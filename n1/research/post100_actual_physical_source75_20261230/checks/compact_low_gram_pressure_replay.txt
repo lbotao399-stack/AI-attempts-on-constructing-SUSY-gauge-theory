@@ -1,0 +1,1 @@
+PASS 1200 finite compact local low-Gram pressure inequalities; max discrepancy 0

@@ -1,0 +1,86 @@
+'XuGap.NativeSchwartz.nativeSupDistSpec851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSupDistTriangle851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSupDistZero851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSupDistBall851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualNativeFullIncidentHalo851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSelectedFineLinkPartition851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSelectedMidpointWindowCriterion851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualSelectedWindows851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeSelectedAffineRowCriterion851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalUsedGaugeCoordinateInclusion851' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeSchwartz.originalUsedGaugeTailInclusion851' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeSchwartz.originalUsedGaugeTailCoordinatePhysical851' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeSchwartz.originalUsedGaugeCoordinateCard851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalUsedGaugeTailBlocksCard851' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualAffineActiveFrozenRead851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalActualVectorRepresentativeEmbedding851' depends on axioms: [propext, Quot.sound]
+'XuGap.NativeSchwartz.originalActualOrderedRatioDiagonalNonneg851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalActualOrderedRatioDiagonalTotal851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalActualOrderedRatioDiagonalHit851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalActualOrderedRatioDiagonalSmall851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalActualWindowSelectedPrecisionBinding851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalActualSelectedPrecisionBinding851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedProtectedPayloadExact851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedProtectedBaseEnvelope851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedProtectedRareSupport851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedBaseScoreMoveExact851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedBaseScoreUniform851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedBaseScoreFixedDegree851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedMovedScoreBound851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedBaseScorePreservesZero851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualPlaquetteJetValue851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualPlaquetteJetOrdered851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualCurvatureJetReadValue851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualNativePaddedWindowActive851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualNativePaddedWindowInactive851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualNativeWindowCovarianceRestriction851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalSelectedProtectedBaseMeasurable851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.originalFullSelectedOrdinaryPayloadMeasurable851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualOrderedPathJetValue851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualSignedLinkJetOutside851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualOrderedPathJetOutside851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualCurvatureDerivativeOutside851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualFineParentDerivativeOutside851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualPredictorDerivativeOutside851D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualChartPredictorDerivativeOutside851' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.nativeActualAffineCoeffOutside851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualOmittedAffineCoeff851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.nativeActualSelectedGramForce851' depends on axioms: [propext, Classical.choice, Quot.sound]

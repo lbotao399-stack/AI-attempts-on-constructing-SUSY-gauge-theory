@@ -1,0 +1,13 @@
+'XuGap.ActualNativeSignedRootedPredictor851.advance_retreat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.retreat_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.step_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.signed_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.endSigned_append' depends on axioms: [propext]
+'XuGap.ActualNativeSignedRootedPredictor851.sumSigned_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.frameGradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.rootedFrameGradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.rootedBondGradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+PASS 1600 weighted range projector derivative fixtures; max bound ratio 0.17959, relative finite-difference error 1.71e-06

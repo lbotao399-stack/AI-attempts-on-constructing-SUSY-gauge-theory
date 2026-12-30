@@ -1,0 +1,48 @@
+# Actual fixed-field first high compression: even mass scalar score and exact low odd-contact correction
+Signed U13 lane. Adjacent to #1972 and fixed-stop Fisher/actual stationary Wick local variance. Uses actual native GW half-overlap, original spinblind probability column and true fixed weak chart, 13547 covariant band kinetic inequality, Curved actual covariance paths. Positive determinant factorization at fixed actual field, not a new gauge measure or physical conditional variance.
+
+## 1. Genuine high compression gap at fixed native block
+
+On original actual bare four-AP lattice use the literal original native massless D=(I+Γ sign H_W)/2; D†D=(D+D†)/2 and Γ D Γ=D†, hence D†D commutes with Γ. Let Pocc=(I+sign H_W)/2. The two chiral diagonal blocks of D†D are precisely P_+ Pocc P_+ and P_- (1-Pocc) P_-. Therefore the true native M=1 uniform covariant form (13547 §2, actual weak native cap δ with true path square factors) gives on ALL vectors
+    D†D ≥ c J(V)−Cδ I,
+where J(V) is actual covariant nearest-neighbor gradient square. No fitted or propagated graph needed.
+
+Use one actual fixed-ratio normalized spinblind probability column C with genuine literal endpoint distribution and same actual complete path field, removing common unitary endpoint frame (does not alter its kernel/projection, original wave constant also irrelevant). Actual row probability L² and aggregate column residue L^-4 give contraction and actual variance
+    ||v||²−||Cv||² ≤ C_L <v,J(V)v>
+by same true paths (13547 §3). Thus on ker C, <v,Jv>≥C_L^-1||v||². For a sufficiently weak true compatible chart (fixed original ratio and δ within true required margin), Re <v,Dv>=||Dv||²≥c_L||v||² on ker C. At the actual measured first ternary Q3 with Q3Q3†=I, the older independent donor334 actual first physical gap of D+Q3†Q3 on its stated collar similarly gives this high compression gap directly by Re(D+Q3†Q3) on ker Q3; we do NOT promote that donor to arbitrary newer geometry/caps or regulator.
+
+The actual C has full row rank and exponentially local projection Q=C†(CC†)^−1C on the true weak fixed-ratio probability chart. Indeed free row symbol uses the fixed original m=J−1 centered boxes; normalized CC† symbol is sum of alias moduli squared in the coarse momentum. Principal alias q/L has |h_L(q_μ/L)|≥2/π on each axis, so the free positive lower is uniform at fixed J,L (also true AP shifts). Same literal signed paths give CC† within O_L(δ) of the covariantized free positive operator on coarse root lattice using its actual straight fine transports; any common endpoint Φ can be stripped. For product discrepancy use actual path sorting and plaquette swaps as Curved, bounded fixed-length moments; positive square root of the free symbol minus half its positive minimum proves the covariantized lower up to O_L(δ). Thus actual CC† is uniformly invertible for the stated true weak chart. Exponential inverse row/column follows from its fixed gap, local finite-range paths and diagonal exponential conjugation (norm perturbation small at fixed rate); then projection Q and P=1−Q exponentially local, spinblind, Hermitian projections. In the exact first Q3 coisometry specialization Q=Q3†Q3 requires no inverse. Do not assume the measured Q3 geometry has been substituted for the chosen smooth original gauge trajectory.
+
+On high subspace H=ker C=ranP, write D_H=PDP|_H. The above form gives Re D_H≥c_L I, hence invertible and its inverse in this subspace equals the high restriction of (PDP+Q)^−1. The latter is exponentially local in original full lattice coordinates: it is uniformly accretive, built from actual exponentially local native D (true Wilson gap), P,Q; conjugation by exponential distance weight perturbs operator norm by a small fixed amount at sufficiently small rate. Therefore K_H=D_H^-1−I_H extended by zero on Q-space has uniform exponential matrix row/column norms on the stated chart. This alone is an operator/function locality statement, not automatically a positive COMPLETE path coefficient expansion at any preassigned stronger original root rate.
+
+## 2. Exact evenization, no false high chirality claim
+
+At a fixed actual field decompose original D_m=mI+(1−m)D into H⊕ranQ using these mass-independent projections. Its high compression is
+    D_{m,H}=D_H+m(I_H−D_H)=D_H(I_H+m K_H).
+For real |m| sufficiently small it has uniformly positive real part by the actual high uniform gap. Since P commutes with Γ, its Γ-Hermiticity preserves real determinant sign; positive real eigenvalues and conjugate pair spectrum give strictly positive determinant. Original Majorana normalization is sqrt of determinant, consistent with fourth power of singular heights. Define p_H(m)=sqrt(det D_{m,H}) with same positive branch. At positive m the full physical p_m also positive on actual bare gauge support, and exact Schur complement gives
+  p_m = p_H(m) p_L(m),
+where p_L is positive square root of determinant of the actual remaining low Schur matrix on ranQ (no Pf divide at m=0). This follows ordinary determinant Schur and fixed positive branches; D_m and D_{m,H} invertible for positive m. It is an exact factorization on the actual same field, not the gauge-integrated effective Grassmann action. In the donor334 physical L_m=D_m+C†C coisometric first-lift convention high compression identical because C†C supported on Q; coarse Schur with that added term gives exact same original high subspace. No change of physical covariance/sample.
+
+Warning: K_H is NOT generally anti-Hermitian, even though the full original centered inverse is. Exact native Re D=D†D gives
+  Re D_H = D_H†D_H + D_LH†D_LH,    D_LH=QDP|_H,
+hence
+  Re K_H = D_H^{-†} D_LH† D_LH D_H^{-1} ≥0.
+The high determinant's first mass derivative can be nonzero and depends on gauge. Dropping it by full chiral parity would be wrong.
+
+Instead define the EXACT positive even high factor on small real ±m,
+  p_H^ev(m)=[p_H(m)p_H(−m)]^{1/2}.
+At finite cutoff choose analytic log by the uniform operator-ball series (gapped high denominator). Relative to mass zero:
+  log[p_H^ev(m)/p_H(0)] = (1/4)Tr_H log(I_H−m² K_H²).
+This is exact: add logs of I±mK_H and use their commuting product, branches at0. At physical positive m set p_L^ev(m)=p_m/p_H^ev(m) = p_L(m) sqrt[p_H(m)/p_H(−m)]. Then p_L^ev is even by true full physical mass-sign symmetry and may vanish at zero on charged strata; no division by p_m performed there. The full odd high contact has been moved into the EXACT remaining low scalar, not discarded. It is generally not just the uncorrected low Schur determinant.
+
+## 3. Actual local high score and scale, low posterior still real
+
+Let v=m² as #1972. Its high contribution to microscopic score S=v∂_v log p_m is exactly
+  S_H^ev=−(v/4) Tr_H[K_H²(I_H−v K_H²)^−1].
+Extend K_H by zero on Q, and use the true trace decomposition into site roots. For v sufficiently small on chart, choose fixed exponential matrix sum norm at a small rate where K_H has bound B; v B²<1/2. The rooted contribution is
+  f_x(v)=−(1/4) Σ_{r≥1} v^r tr_spin,color (K_H^{2r})_{xx}.
+It has uniform rooted absolute matrix-path bound C v by product norm geometric sum (for normalized variable v=m² and true finite fixed spin-color), with genuine analytic coefficient support if K_H entries are expanded in an already paid original complete path series. This gives a real local high score of degree≥2 in mass, not the false odd high omission; same on the original bare weak chart with no constant mode claim. Root trace is real in aggregate and locally after real-part convention; gauge invariant at its site, fixed path geometry and original spin symmetry retained.
+
+At actual enlarged bare M=κ a_N/β_N, V_N M⁴≤C_d κ⁴/β_N⁴, so the exact high score has the favorable scale of the stationary Wick variance receiver. If the actual rooted high functions are admitted to genuine original two-neutral connected Local with true complete root path cap (and actual whole hard support paid), then the expected stronger physical variance source is the first-common-join sum: before roots meet both neutral nonconstant marked arrays carry strict q contraction q<L^-2, true singleton scalar factors cancel in the normalized connected log, shell count for root separation L^k is O(L^{4k}), and Σ L^{4k} q^{2k}<∞. This would yield Var_{π_M}(S_H^ev)≤C V_N M⁴ (with actual subpower local factors) under the SAME original gauge law. Such marked analytic locality is not inferred solely from exponential op/row inverse, and no all-history hard source or arbitrary mass-normalized posterior has been proved here. The first derivative complete path representation must be supplied with actual grouped differences before absolute summation. At fixed protected weak chart the finite scalar Taylor coefficients can also be tested in original real stationary Gaussian Wick calculation, where this variance scaling follows directly with complete rooted coefficient cap.
+
+At successive RG stages the physical effective retained ket is generally a signed gauge-integrated superposition, not the fixed-field native D used here. No induction of this high factor through all history by silently resetting D to native reference. Even at the first block, the exact remaining even low score v∂_v log p_L^ev can vary with fine fluctuation; no comparison to the actual reverse conditional score at coarser raw gauge field and no true weighted low/hard L² control. A false cancellation of high odd mass term or replacing exact low by fitted stationary graph would hide that obstruction. This is a genuine first fixed-field high determinant supplier and sharp local degree scale, not the physical reverse Fisher sum or #1972/U1 score.

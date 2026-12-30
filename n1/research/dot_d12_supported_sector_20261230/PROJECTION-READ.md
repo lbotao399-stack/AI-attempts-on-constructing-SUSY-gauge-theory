@@ -1,0 +1,5 @@
+# D12: original projection read onto the full scalar ground space
+
+Issue 305. Sectors Theorem 3 proof, equation (12) (overlap_schedule_sectors_dec26.md blob 6796a9758621aeedf3eb7ae0f3dc992f681d19de). Uses ProjectionSection #1893. Original projection norms and the selfadjoint idempotent relation derive the actual vacuum expectations. Original word pairings against each measurable indicator and the scalar coefficient norm determine each word via the completed projection isometry. In particular the entire dense original cyclic orbit is in the image, so its closed range is the full ground space. The actual Mathlib L² linear isometry equivalence now follows from the original projection norm and word set-integral reads rather than a separately assumed simple-section map or distances.
+
+Faithful diagonal projection representation, actual word scalar coefficients/norms and their source set-integral reads remain explicit physical inputs. The general measurable Hilbert field and direct integral existence are not claimed; no score change or unconditional SYM existence claim. Six actual Lean 4.32 compiled endpoints, standard axioms only.

@@ -1,0 +1,47 @@
+'ChiralPrefix.above' does not depend on any axioms
+'ChiralPrefix.cost' does not depend on any axioms
+'ChiralPrefix.partialSum' does not depend on any axioms
+'ChiralPrefix.major' does not depend on any axioms
+'ChiralPrefix.noCost' depends on axioms: [propext, Quot.sound]
+'ChiralPrefix.nonneg' depends on axioms: [propext, Quot.sound]
+'ChiralPrefix.anyPrefix' depends on axioms: [propext, Quot.sound]
+'ChiralPrefix.activePrefix' depends on axioms: [propext, Quot.sound]
+'ChiralPrefix.compare' depends on axioms: [propext, Quot.sound]
+'ChiralPrefix.bill' does not depend on any axioms
+'ChiralPrefix.convexCost' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.tot' does not depend on any axioms
+'IndexPlacement.mono' depends on axioms: [propext]
+'IndexPlacement.split' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.scale' does not depend on any axioms
+'IndexPlacement.swap' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.unionBound' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.siteBound' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.power' does not depend on any axioms
+'IndexPlacement.casesAtFit' depends on axioms: [propext, Quot.sound]
+'IndexPlacement.uniformDecay' depends on axioms: [propext, Quot.sound]
+'MaskCharge.Swap' does not depend on any axioms
+'MaskCharge.jump' does not depend on any axioms
+'MaskCharge.additive' depends on axioms: [propext, Quot.sound]
+'MaskCharge.nonzero' depends on axioms: [propext, Quot.sound]
+'MaskCharge.Count' does not depend on any axioms
+'MaskCharge.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaskCharge.action' does not depend on any axioms
+'MaskCharge.coarseSupport' depends on axioms: [propext, Quot.sound]
+'MaskCharge.smallSupport' depends on axioms: [propext, Quot.sound]
+'MaskCharge.finiteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProtectedTests.exampleBill' does not depend on any axioms
+'ProtectedTests.meshPay' depends on axioms: [propext, Quot.sound]
+'ProtectedTests.signGain' does not depend on any axioms
+'ProtectedTests.admissible' does not depend on any axioms
+'ProtectedTests.tooLarge' does not depend on any axioms
+'ChargeBoundary.Face' does not depend on any axioms
+'ChargeBoundary.exposed' does not depend on any axioms
+'ChargeBoundary.leftValue' does not depend on any axioms
+'ChargeBoundary.rightValue' does not depend on any axioms
+'ChargeBoundary.outward' does not depend on any axioms
+'ChargeBoundary.cancel' depends on axioms: [propext, Quot.sound]
+'ChargeBoundary.squares' does not depend on any axioms
+'ChargeBoundary.young' depends on axioms: [propext, Quot.sound]
+'ChargeBoundary.row' depends on axioms: [propext, Quot.sound]
+'ChargeBoundary.cauchy' depends on axioms: [propext, Quot.sound]
+'ChargeBoundary.bound' depends on axioms: [propext, Quot.sound]

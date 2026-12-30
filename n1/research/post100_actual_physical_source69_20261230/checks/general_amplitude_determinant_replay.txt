@@ -1,0 +1,1 @@
+PASS 2600 arbitrary-amplitude accretive fixtures; max excess logdet -3.5315175; min normalized PSD margin 1.36e-12; max factor excess -0.43568289

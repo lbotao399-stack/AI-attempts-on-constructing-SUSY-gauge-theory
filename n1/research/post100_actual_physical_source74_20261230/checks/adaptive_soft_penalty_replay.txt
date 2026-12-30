@@ -1,0 +1,1 @@
+PASS 300 finite local IMS adaptive soft-penalty tests (1D algebra; not physical gauge law)

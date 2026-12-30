@@ -1,0 +1,1 @@
+PASS 2200 asymmetric chiral overlap fixtures; max log(lhs/rhs) -0.00085496644; min accretive margin -1.18e-12; max scaled inverse identity error 2.54e-09

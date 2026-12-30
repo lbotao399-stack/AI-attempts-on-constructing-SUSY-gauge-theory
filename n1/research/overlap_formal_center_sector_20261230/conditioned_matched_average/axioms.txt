@@ -1,0 +1,38 @@
+'MatchedTilt.avg' does not depend on any axioms
+'MatchedTilt.mass' does not depend on any axioms
+'MatchedTilt.add' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.sub' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.scale' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.scaleRight' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.constant' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.pair' does not depend on any axioms
+'MatchedTilt.swap' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.pairSub' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.exchange' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.covariance' does not depend on any axioms
+'MatchedTilt.replicate' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.slope' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.positive' depends on axioms: [propext]
+'MatchedTilt.sqNonneg' depends on axioms: [propext, Quot.sound]
+'MatchedTilt.lower' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.kernel' does not depend on any axioms
+'MatchedSupport.level' does not depend on any axioms
+'MatchedSupport.cut' does not depend on any axioms
+'MatchedSupport.levelZero' depends on axioms: [propext]
+'MatchedSupport.levelHigh' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.advance' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.product' does not depend on any axioms
+'MatchedSupport.full' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.one' depends on axioms: [propext]
+'MatchedSupport.two' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.letters' does not depend on any axioms
+'MatchedSupport.matchAll' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.firstTwo' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.rounded' depends on axioms: [propext, Quot.sound]
+'MatchedSupport.posterior' depends on axioms: [propext, Quot.sound]
+'MatchEstimate.mag' does not depend on any axioms
+'MatchEstimate.magNonneg' depends on axioms: [propext, Quot.sound]
+'MatchEstimate.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchEstimate.productMag' depends on axioms: [propext, Quot.sound]
+'MatchEstimate.projected' does not depend on any axioms
+'MatchEstimate.stable' depends on axioms: [propext, Quot.sound]

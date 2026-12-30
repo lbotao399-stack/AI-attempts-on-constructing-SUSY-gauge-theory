@@ -1,0 +1,9 @@
+'XuGap.OriginalActualCovariantFreeDefect948.dressed_mul_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualCovariantFreeDefect948.groupedDifference_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualCovariantFreeDefect948.groupedFreeDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

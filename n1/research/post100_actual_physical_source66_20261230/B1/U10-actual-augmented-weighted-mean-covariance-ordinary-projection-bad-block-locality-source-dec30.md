@@ -1,0 +1,24 @@
+# Augmented weighted affine conditional: ordinary projection localization of mean and covariance bad-block defects
+
+Research contribution (b1_source). Complement 51b5918f eta-free normalized range for actual ordinary free L, fee6c80d exact linear budget, U10 actual augmented physical shifted receiver e1021f7f. This one works also for a genuine augmented T if its ordinary projection tail is supplied. Uses only polynomial moderate η^-1 and true ordinary projection tails; no weighted resolvent spatial gap needed. It is a conditional complete finite affine model, not all-owner occurrence/class.
+
+Let T be the SAME actual ordinary augmented isometry, P=T T*, A its actual orthogonal coarse map. B actual omitted weighted rows, G their complement, E=I_B−η, 0<η_b≤1, H=I−T_B*E T_B. Denote physical good covariance Q=P_G T H^-1 T*P_G, ordinary good Q0=P_G P P_G, and true weighted good mean Aeff as in fee6. Set J_B=E^1/2, and R_B=(I_B−J_B P_{BB} J_B)^-1. This is positive with ||R_B||≤η_min^-1 because P≤I. No E inverse needed, including η_b=1 coordinates. Exact Woodbury identities give
+
+ Δ_Q=Q−Q0=P_G P E_B J_B R_B J_B E_B* P P_G ≥0,
+ Δ_A=Aeff−P_G A=P_G P E_B J_B R_B J_B A_B.              (1)
+
+Second identity follows H^-1 T_B*E=T_B*J_B R_B J_B, as checked by multiplying H. These are true same-row positive bad-block defects; no assertion that actual μ and curvature chart already equal ideal full affine means. Both Δ_Q and Aeff obey their exact ordinary OP bounds (fee6). If P is known ordinary local with 
+
+   ||1_{dist(.,B)≥s} P E_B||≤C e^(−cs),
+
+and A has the corresponding ordinary row/domain tail, then (1) gives uniform output tails for Δ_A, Δ_Q and input tail for Δ_A, each ≤C η_min^-1 e^(−cs); Δ_Q has input tail by adjoint. Thus for true moderate rows η_min^-1≤β^C, s~r≫logβ, tails rapid at the ordinary unweighted rate. No localization at scale η^-1 or near-null weighted inverse. This applies to an ordinary augmented [T_free,U_bad] projection when its actual U_bad column products have true original local kernels. If additionally a nuisance projection P_R is only controlled far from genuine core C by61b032, then use enlarged B'=B∪C: its off-block output bound follows by triangle from P_free and U contributions and ||1_farC P_R|| rapid. Actual separated hard core4766 retains precisely that C, not a new unlimited union of seeds. Do not infer this ordinary projection bound from mere orthonormality of arbitrary auxiliary columns; actual remote U_hat correction and complete literal finite row comparison are needed.
+
+## Actual bad-block grouping with separated supports
+
+If true bad roster B partitions into fixed sublists B_a with pairwise distance≥s (e.g. distinct actual physical compulsory owners whose parent bad halo read sets are separated), form actual block diagonal Q_B^d=⊕_a P_{B_a B_a}. The row/column ordinary P envelope with fixed exp spare and complete support ensures ||P_BB−Q_B^d||≤C e^(−cs) by the physical row/column shell sum; or on an actual finite polynomial-size read roster, the same result with explicit polynomial prefactor from pair tails. This is a condition on actual B rosters, not independently choosing nonlocal masks. Put R_d=(I−J_B Q_B^d J_B)^-1, each block gap at least η_min. Then exact inverse identity yields
+
+   ||R_B−R_d||≤C η_min^-2 e^(−cs).
+
+So the dominant weighted defects in (1) are sums over ACTUAL B_a blocks, with ordinary P E_{B_a} and A_Ba shoulders localized near that block; cross-block remainder has rapid ordinary rate at the chosen s. Inside a block the inverse may be dense, and the entire true block support is retained. No factor for each repeated path; no assertion of locality along one large connected B. A true actual family with chains of overlapping halos belongs to one joined owner instead of this separated decomposition. For a polynomial finite actual query roster, op tails convert to absolute finite entry estimates with explicit actual cardinality factor (absorbed by exp(−cs) if such polynomial scale); for arbitrary unbounded owner roster ordinary complete coefficient root/hit and conditional continuation sums still required, not inferred from operator norm. The cutoff enlargement/seed count are genuine original supports, no new independent physical integration. 
+
+For the carried one-final-z mark D the weighted mean uses D Aeff rather than D A; away from genuine B halos (or B∪C) the correction is rapid as above. Within the owner retain its whole support and exact scalar-deficit/determinant price (2) of fee6 and actual physical shift/flag receipt e1021. This isolates support defects at bad blocks even with moderate η very small; no claim that all marked complete components automatically stay compact through all-depth, that arbitrary connected long bad chains can be neglected, or that the actual all-owner thermal class has been constructed. No pressure/score.

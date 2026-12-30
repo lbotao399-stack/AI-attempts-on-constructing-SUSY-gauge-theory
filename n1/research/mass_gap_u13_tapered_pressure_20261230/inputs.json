@@ -1,0 +1,818 @@
+{
+  "revisions": {
+    "finite": "00127d9dee63e326ffd064cd3e2f9d3d77dc93bc",
+    "gram": "2476233047e956928bff0bae7ad141cf84db8288",
+    "defect": "49942a5e9f960c2560bf97f7267d6b66828bf15b",
+    "imbalance": "3975e02f2af85dbd8c9c802355585a205e80a2bc"
+  },
+  "modules": [
+    {
+      "module": "ActualFiniteBerezinU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteBerezinU01.lean",
+      "sha256": "fe92054fbb4bfaa3bd94108093b4f839b2ba3eab539408ee4db5f40763100f7b",
+      "blob": "a17ec9e665d18b5a3c4c832287f7c82338a11e85",
+      "checks": 5
+    },
+    {
+      "module": "ActualFiniteSU2OverlapU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean",
+      "sha256": "e07dc06169c8050165ab9497b5288218a9c832e4d59d9122d36ee9c39674acc0",
+      "blob": "9287938d111acdb9cd5f71a1e66870e27af6f243",
+      "checks": 9
+    },
+    {
+      "module": "ActualMicroscopicRowsU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualMicroscopicRowsU01.lean",
+      "sha256": "dcd67ef718d6e41290053407f009fdd8ca5ee21fca9db258e93e905890e81b0e",
+      "blob": "776e4b5eee2574ebde200013c83a5f74a5f8fc51",
+      "checks": 10
+    },
+    {
+      "module": "ActualSU2HaarU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean",
+      "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85",
+      "blob": "0c82236f8882a90f1f14326ab4ca026fc9b0116d",
+      "checks": 9
+    },
+    {
+      "module": "ActualU1AdjointAlgebraU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointAlgebraU01.lean",
+      "sha256": "013e20c839bf19650686a5af80b22ee94c281f348e278693d99b3add56a8d436",
+      "blob": "77b7032e3415b54db1f818ee2295208a688893dd",
+      "checks": 17
+    },
+    {
+      "module": "ActualU1AdjointChordU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointChordU01.lean",
+      "sha256": "9c53b5a7d7be4257bdce64dc7bd0c6e30a2e90a7fa09515a7118cae481792d84",
+      "blob": "257749c4d38aa56c31e00def4858a986356db6f8",
+      "checks": 2
+    },
+    {
+      "module": "ActualU1AdmittedPolarityU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdmittedPolarityU01.lean",
+      "sha256": "7cadc8bd5d1b64bd34695872a584aa9afcbb9ccc6d4b7e2e58699c9ab8884ab7",
+      "blob": "ce151bafdee8f46d499d0b1c4b1650eee31f143a",
+      "checks": 5
+    },
+    {
+      "module": "ActualU1BlockShiftU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1BlockShiftU01.lean",
+      "sha256": "50e278965b1492f3bd2ed8167c4b4f59a6cebfe1d3ecd36a2b77356a39c7e56c",
+      "blob": "3b99bf2ed4e6c00b16b51e83b9e7805e16baa0dc",
+      "checks": 8
+    },
+    {
+      "module": "ActualU1FiniteInput",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualU1FiniteInput.lean",
+      "sha256": "81f73e5f9e49b6615257988abbd8edb4c7856c9ce09cb925600638c8ef87ac35",
+      "blob": "588c1719fb16e80b1738a4a15a249bfc2afac79e",
+      "checks": 6
+    },
+    {
+      "module": "ActualU1FiniteWellDefined",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1FiniteWellDefined.lean",
+      "sha256": "75790960ffc87cdef95760a9b27b5743fd5e3792b342e8fbb4c4316d4996d5bf",
+      "blob": "dc3c85ea10ce400aa726e6d0d4a5439c21b43220",
+      "checks": 15
+    },
+    {
+      "module": "ActualU1GaugeAdmissionU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean",
+      "sha256": "84e7022de757f355fd635baf6eaae87026e105e3c9792353a17d8be8d86e6fd3",
+      "blob": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01",
+      "checks": 17
+    },
+    {
+      "module": "ActualU1GaugeContinuityU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeContinuityU01.lean",
+      "sha256": "c2c9c5da9a2dbb4986715f0ea10d6bad691a0d2307dc5cd3f2370729bee61a7a",
+      "blob": "ed814e92c8dce8be78114c099f737009266702ff",
+      "checks": 6
+    },
+    {
+      "module": "ActualU1MatrixSpectralU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1MatrixSpectralU01.lean",
+      "sha256": "e2d650e69f37d429058b5c8a7f53592c266a704662e4e01b2952fc24b86c0ac1",
+      "blob": "92af270e07a8736c38a8a4e0a5ed707dceffb4f4",
+      "checks": 6
+    },
+    {
+      "module": "ActualU1PolarityConvergenceU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolarityConvergenceU01.lean",
+      "sha256": "99f3be994311eb32bb870f92acdfa45337d7bfd149a8bfd0380a3d268e2baece",
+      "blob": "b555862dee5859a6be542bac91b55e98d59faeff",
+      "checks": 7
+    },
+    {
+      "module": "ActualU1PolaritySpectralU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolaritySpectralU01.lean",
+      "sha256": "d39f9a7b9ec0a946636baa3ffbd87c433e970899e45474955fe4084e16a7c54f",
+      "blob": "c03e3663d3ee9b28466b496cbae4d18e014be029",
+      "checks": 11
+    },
+    {
+      "module": "ActualU1SignScalarU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SignScalarU01.lean",
+      "sha256": "27731bbb731dc70aeaa201621c1ac914ac7e5bace5511ffc53b9e1db1e5a54c5",
+      "blob": "b87099d08f2578ee6584c55dd250b91af4a827dc",
+      "checks": 8
+    },
+    {
+      "module": "ActualU1SourceWellDefinedU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SourceWellDefinedU01.lean",
+      "sha256": "5477f28d216ac33db041849f978f89669a2a366efe3756f25e832f639890e146",
+      "blob": "29559d529432c2900fc65fc0d96ce1d889c34717",
+      "checks": 14
+    },
+    {
+      "module": "ActualU1WilsonFrameU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1WilsonFrameU01.lean",
+      "sha256": "b4959b5c0d61647f6289f5a84e20e99a582aff46e0c25f10f7b572e4273cfe90",
+      "blob": "11a6a9e5b42d20346d25c6bcdaee265d5cc3ea51",
+      "checks": 34
+    },
+    {
+      "module": "ActualU1WilsonGapAlgebraU01",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1WilsonGapAlgebraU01.lean",
+      "sha256": "90dd32541a553a726538a4bc16775916e969b813040c5e4705d5b37abe2f5e80",
+      "blob": "13a0c68c6bcc77a214ec0941e67f18c3f35a416e",
+      "checks": 38
+    },
+    {
+      "module": "AlternatingRows",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AlternatingRows.lean",
+      "sha256": "e68a5567c33b3a5b2fffa9d3ea304f5ee4fd9f2c3a03ba37fb5212b335946566",
+      "blob": "e49d24df55267cca850a588ec1945a520d3a1b3c",
+      "checks": 6
+    },
+    {
+      "module": "Antiperiodic",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/Antiperiodic.lean",
+      "sha256": "3bc3e220f40513abbd247af79a866ac43d4e387565c4e3aaf3250b5fcfd16bf4",
+      "blob": "3e1e157a27c0d8bceea6726e2575494c16c970ec",
+      "checks": 4
+    },
+    {
+      "module": "AppendContact",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AppendContact.lean",
+      "sha256": "39c139be04bed5585474d6232f68e38393b3650db772371e20a43d749a9fe06e",
+      "blob": "f56ec4bc0ea5b674361ff7d0bddb95a66998445e",
+      "checks": 8
+    },
+    {
+      "module": "AxialKernel",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialKernel.lean",
+      "sha256": "b8326f1b622af288ed426995333054fe44c6f1ac49be659ad3382126c2663a3a",
+      "blob": "ceb0cfcc2e81c2493864558f4d3ac0d12de35c29",
+      "checks": 4
+    },
+    {
+      "module": "AxialPlane",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialPlane.lean",
+      "sha256": "165c02935b31a90a0ba6196586d9297c3aca343b350f20173366c779a1df2402",
+      "blob": "714438f5ef30ba45155f585cbe5606ac635ad3b4",
+      "checks": 7
+    },
+    {
+      "module": "AxialSymmetry",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialSymmetry.lean",
+      "sha256": "0d94d7c57462e0bb78238077bd914c5cd999ae40a2e05f874038fe1d16508e32",
+      "blob": "340818195f046005a9c1bc67df07eb48aa00e6c4",
+      "checks": 5
+    },
+    {
+      "module": "AxialTrace",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/AxialTrace.lean",
+      "sha256": "77932db650ad9916efe0589cc96cd0cd2838f3fceec20815984017d5801b3b79",
+      "blob": "afef07c808e7f5c5b64baa6e181064ebafe1c9a9",
+      "checks": 4
+    },
+    {
+      "module": "CenteredAction",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_occupied_20261228/CenteredAction.lean",
+      "sha256": "36d17e690adbb284d2cc04d1a1688fef96321840644a5770a971525d7c3092eb",
+      "blob": "0642e278b4afa0737de38f430d9871f6a1e6e04f",
+      "checks": 8
+    },
+    {
+      "module": "ChangedRows",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ChangedRows.lean",
+      "sha256": "f58b7002f46360867aff9df378dda7d67c498daf60bf2ae557987ffb25e9cd5c",
+      "blob": "02ef1038cdf1f349c1abae672401487c93ead8f2",
+      "checks": 6
+    },
+    {
+      "module": "ChargeOrientation",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ChargeOrientation.lean",
+      "sha256": "71f6390a7239408830c117035ed73eec5b34df83b4d0f20da875885ca7553047",
+      "blob": "ebc3b2861fdde4245fd45a64ff6cfc4cd0f401e7",
+      "checks": 6
+    },
+    {
+      "module": "ChargePairs",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ChargePairs.lean",
+      "sha256": "83c84e5aed000d57ff6788d1fee74b8465bf2a7cbcee949ef6861abdff12f97e",
+      "blob": "46b4ab84bbfe139aac7f1c56061a1b668d1a1ea6",
+      "checks": 4
+    },
+    {
+      "module": "ChiralCount",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ChiralCount.lean",
+      "sha256": "2e5e5f1bbc9afb3d1cff2ff1d91c7583d79b6a4f8f77fbc1783c3826924133f5",
+      "blob": "8fb254e16fb0727713cf7bc9a0e946188b9eb5e3",
+      "checks": 6
+    },
+    {
+      "module": "ChiralModes",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ChiralModes.lean",
+      "sha256": "c71679944eae9e595973264b5f9dc3cd76a6dcfb551540a6459fd752bb5acc99",
+      "blob": "911c5735ecfdba53281b932c9383d2034e7004a9",
+      "checks": 6
+    },
+    {
+      "module": "CrossedKernel",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_occupied_20261228/CrossedKernel.lean",
+      "sha256": "607573f7b7fd9a66417ccf68e6f3e041940f23af9309ebe39b98a06fc1e22ed7",
+      "blob": "8f3cab5c0429e9f4895ea2e27eca1c2674704b8f",
+      "checks": 5
+    },
+    {
+      "module": "EquationUnits",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/EquationUnits.lean",
+      "sha256": "ed490e01eb38154228d0be284f4400a2147d1cdca944fc62d6d1456b53a2d33f",
+      "blob": "5b0d9706c5242f8e68248e66a1b423fd94c22ea0",
+      "checks": 6
+    },
+    {
+      "module": "EvenModes",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/EvenModes.lean",
+      "sha256": "78714d472bd8a4f9b94165a88c5cce88e0cb0d6d39d76d494ddf43addefade1d",
+      "blob": "365e6310e3526e6a2bb8995e9e520e1f82bc61ad",
+      "checks": 4
+    },
+    {
+      "module": "ExponentialAction",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ExponentialAction.lean",
+      "sha256": "e5cf31d3e2854d542a27d9d0192838962813996d6acadb9a34ba04be2bad509c",
+      "blob": "fa5d8cdbac094082ed8a72599aab5214156aefd7",
+      "checks": 5
+    },
+    {
+      "module": "ExteriorContact",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_occupied_20261228/ExteriorContact.lean",
+      "sha256": "b1e08f285e3b108ea0071146a596ef7a6b4b969bc6adc962fde297c2e95948c4",
+      "blob": "4e6f03ce69989446054586eaee1894e761726856",
+      "checks": 5
+    },
+    {
+      "module": "FirstWord",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FirstWord.lean",
+      "sha256": "86246310eecbdbbdcf015d754ac75df31749d53a17eaa7c27454192a0a2eed09",
+      "blob": "4e9fd068cb3705a3ea4ed5d5a3b4dc0a36f75435",
+      "checks": 5
+    },
+    {
+      "module": "FlatClifford",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FlatClifford.lean",
+      "sha256": "d356801f39aa53ca2cd99c504dd54c979deead1de8db610dcb9a1338e606a010",
+      "blob": "c364f86cd565be5d6d7eb199ffd5f24f3cfaefe9",
+      "checks": 11
+    },
+    {
+      "module": "FlatKernel",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FlatKernel.lean",
+      "sha256": "3b5e9b7dbc35944d4b67c91114f9715536772244ea65798ecfd6c403d5d7def5",
+      "blob": "e5f986d80b96a990759131e075846cf3bfd0b915",
+      "checks": 6
+    },
+    {
+      "module": "FlatPolar",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FlatPolar.lean",
+      "sha256": "86fd77552bf824ab81607ae9910450bdc29fb344a321ed653ea64ff2b80acf25",
+      "blob": "01bc8891ab947a0b7faf7fbdb4f7f41ca833d8de",
+      "checks": 7
+    },
+    {
+      "module": "FrameDeterminant",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FrameDeterminant.lean",
+      "sha256": "ae9158f2261ac8c51991ec43a348965031ffa2094a0a769c53b6f001aad42488",
+      "blob": "5cc468168d7eabee4a7dc0d5ba4bcd230a8ec752",
+      "checks": 1
+    },
+    {
+      "module": "FreeOverlap",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FreeOverlap.lean",
+      "sha256": "465950e9b2abb62aa3521140ff254fad1b6d7732babd9af8f7fd9b57bd20378e",
+      "blob": "0df37bb5018a5b1543dcb1fe5eda347df74a4d8a",
+      "checks": 4
+    },
+    {
+      "module": "FreeShifts",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/FreeShifts.lean",
+      "sha256": "05760da45e9179504f37095d1a770faed409830a3bfe7ec061843b01a43e25d9",
+      "blob": "dfc0c426c204d63250c959ccfb9272558e1b6d63",
+      "checks": 5
+    },
+    {
+      "module": "HaarSupport",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/HaarSupport.lean",
+      "sha256": "d08830eaf5f6cddf721f2e7bbc034f835c6e86d3cb5a4c01db58a0c71b99abed",
+      "blob": "ec90fce025943a66eb44e7b65d85f4d8f7c6cdd8",
+      "checks": 10
+    },
+    {
+      "module": "HermitianMass",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/HermitianMass.lean",
+      "sha256": "b522383a2df0027c5df146baa9f06d6e3f0ca843d61ffb09fa7fbc504f31d1e3",
+      "blob": "61ecb6305a1e4e645aad44c270f2019a7fe7cc92",
+      "checks": 7
+    },
+    {
+      "module": "KernelRows",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/KernelRows.lean",
+      "sha256": "89d4952dd7089c30a6c5e4ba91b2883598ef3205a9ce7da121cf979f9dfd6e77",
+      "blob": "2c760251651911cfa4cbeba894e016af5ce4ef0c",
+      "checks": 8
+    },
+    {
+      "module": "LastRows",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/LastRows.lean",
+      "sha256": "aea14737933c1580f4f779f88f4f7b55cbf36e6a93b378432430c32570549a0d",
+      "blob": "b03ec025b8fdf569e8bf0898282b18410ae70842",
+      "checks": 4
+    },
+    {
+      "module": "LinearRows",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/LinearRows.lean",
+      "sha256": "260e5b6a93c95941726d7b0f4fd2e811226c4dcf1f1ab99062c709788e82bab0",
+      "blob": "18f463291cf53d8b53aa967f8334e72d02d7eb77",
+      "checks": 4
+    },
+    {
+      "module": "MassBreaking",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/MassBreaking.lean",
+      "sha256": "0f460820070c86d72659d171e8e62186c6c89cb90abc9df7bc24b73d2adc796c",
+      "blob": "bcbad92e97d7dd38918aa2663f27c4debb92ae6f",
+      "checks": 5
+    },
+    {
+      "module": "MassInvertible",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/MassInvertible.lean",
+      "sha256": "e24e8a76bb40313ee7f40c2e51a46aa555d6e462d11b8b6938fabe937823d078",
+      "blob": "e18260533855f8ba3f089e6e819b50944f174cbb",
+      "checks": 7
+    },
+    {
+      "module": "ModeCount",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ModeCount.lean",
+      "sha256": "836ab86c61ae58fc802d46fa0d054b3e741db4d639399cd74cbc2c62fe13b69f",
+      "blob": "7b24d3e14feb86ddbe9ba9a77b03d469ae812151",
+      "checks": 5
+    },
+    {
+      "module": "MonomialVacuum",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/MonomialVacuum.lean",
+      "sha256": "e4789dc898afecbd16e02ea36cdf012f8c089781670b71ed6a78f2d754b5b79a",
+      "blob": "466c61a9e18ca65e414bf2c7fbdba7b0a1c97286",
+      "checks": 7
+    },
+    {
+      "module": "OccupiedProduct",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/OccupiedProduct.lean",
+      "sha256": "cd1cdec226aa012080f6a096a743b416efab8910e26e78d4feb4789ae3f74f34",
+      "blob": "be77c060faea9ecff992a07e18e25b5794d439a3",
+      "checks": 7
+    },
+    {
+      "module": "OrderedContact",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/OrderedContact.lean",
+      "sha256": "b28849eb2911dfa0d74b58056b50fdc66ccd24195c84b327440765a5237d89a1",
+      "blob": "341cb4981c8a09b8bccbf446e3aeaaea4b5759f5",
+      "checks": 3
+    },
+    {
+      "module": "OrderedReality",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/OrderedReality.lean",
+      "sha256": "113cce4a7a75161d9039cba1bfa03f5a0a7f35fbf8c2942545bad0dfe3414b60",
+      "blob": "3f943d3e44cb30998e58b03fe068a4a4f69305a2",
+      "checks": 4
+    },
+    {
+      "module": "OrderedSlots",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/OrderedSlots.lean",
+      "sha256": "da7e09775f8ef5d6e0b19194db0dcde85518f48c8d3cecc8e5d07a2db2c7ec29",
+      "blob": "b9e9f8642de505c36d5d5f372ad353354c2af61a",
+      "checks": 13
+    },
+    {
+      "module": "OverlapIndex",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/OverlapIndex.lean",
+      "sha256": "2f9088d5e428b5003e9f1e3300e78c9a4e5f2090bc989cc8939a8fc35fe18c2a",
+      "blob": "cca5401c957699e572a805a701c7e94302e058e6",
+      "checks": 6
+    },
+    {
+      "module": "PairRecurrence",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PairRecurrence.lean",
+      "sha256": "84e5a56b9a5f299a71051d64ea1c2f6f6e54e071058051087b2f2a27024ba3d0",
+      "blob": "35cae1aa567e4760dd2b72333b2b1e28eec30990",
+      "checks": 5
+    },
+    {
+      "module": "PairSymmetry",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PairSymmetry.lean",
+      "sha256": "1e13f210ef1e7885fa41ebdbe092812346916ba1981d3c06166832c8097c0223",
+      "blob": "bff8270fff77eb408fb791a3312b14ae31237420",
+      "checks": 6
+    },
+    {
+      "module": "PairTransport",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PairTransport.lean",
+      "sha256": "82d04b71ce020987c0eb9d3a4a306d00bcc96ebdb9d9f455cbcff28762377bc4",
+      "blob": "8dea0403ae5e3ec04715cb85ecb47435f97c75d6",
+      "checks": 7
+    },
+    {
+      "module": "PairedFrame",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PairedFrame.lean",
+      "sha256": "ea65e3dd13de7131719b39941bb4fb284c58e1b8f6f0067fbb288732192cd99e",
+      "blob": "a833fbfbf7237a154ea4a0cad71ed6c21fa2fec4",
+      "checks": 5
+    },
+    {
+      "module": "PartitionPositive",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PartitionPositive.lean",
+      "sha256": "1a4f1b3dcd92f2ccf77947a1287967e86bf540731bf293722470ea928fc5ebf9",
+      "blob": "3822b56a71cbcc8783103e6e38c367d415a78698",
+      "checks": 9
+    },
+    {
+      "module": "PfaffianCriterion",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PfaffianCriterion.lean",
+      "sha256": "4cbb0506daaad2c6e7300058fd51efaddd5601a7b5a0fe2f43d3d5bbb4d0dac6",
+      "blob": "62c4943d437fae0783cbc31b9159b64eba79a480",
+      "checks": 5
+    },
+    {
+      "module": "PhysicalCongruence",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PhysicalCongruence.lean",
+      "sha256": "bf8c19a1619411d20cf5ee2f9cf80146d928c416440e1705b1063456033457c4",
+      "blob": "11c068065cebfdbb68ed125c016e17823ad35561",
+      "checks": 6
+    },
+    {
+      "module": "PhysicalContact",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PhysicalContact.lean",
+      "sha256": "7c9e3111834c7021204f962c7a9676b19363608838f055db6b2968ea1e567e9e",
+      "blob": "2cde7781704bbbb0e31cdf5971bb26dc55d23159",
+      "checks": 5
+    },
+    {
+      "module": "PhysicalModes",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/PhysicalModes.lean",
+      "sha256": "f6188ad5f0e3796fca9f0e9ed3f8832127b096ed1887f96d6cd70fb0e99b8723",
+      "blob": "6335498f7e70e7a79ba8a41d991a9ebc46c148b6",
+      "checks": 6
+    },
+    {
+      "module": "ProjectorTrace",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/ProjectorTrace.lean",
+      "sha256": "3ab965467106a53362baec79917a12c785f62f66e25d468f07b8e94df6f7e270",
+      "blob": "bd7725a6f83e02dc2b2f5d3b3c8822aa0982a0f2",
+      "checks": 3
+    },
+    {
+      "module": "RadicalRestriction",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/RadicalRestriction.lean",
+      "sha256": "7dccd57c820fb73a34ba393a28f955eb78bc4da968fd8ad217a16eb6e3d8677e",
+      "blob": "e5be032567164d38c71fd3e21e3320b45db8c19e",
+      "checks": 3
+    },
+    {
+      "module": "RealPolarity",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/RealPolarity.lean",
+      "sha256": "bf6cfbfcc5d2b6a9c6dd3a699c311ebd8fd12d76a0a755078be9afcfb06fd8d5",
+      "blob": "be309bb69c3dfb27e4e9d9a996e795ecfbed4a43",
+      "checks": 6
+    },
+    {
+      "module": "RealStructure",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/RealStructure.lean",
+      "sha256": "1ceda4f5ab3ab8d23e0d6fb02aa0d3f620123d1c5403b9cedc88203f4e3bca2b",
+      "blob": "e47e13e07091e0e4d1118541480258b52d0aa74b",
+      "checks": 11
+    },
+    {
+      "module": "RowCombination",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/RowCombination.lean",
+      "sha256": "86a20bab34de2ee5758c9e7526f202bcb1800f3678587a03c31b2689d5b1db5a",
+      "blob": "e299f3dd7fb69338b5ac973fa10efea09b08b29e",
+      "checks": 9
+    },
+    {
+      "module": "SaturatedWord",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/SaturatedWord.lean",
+      "sha256": "c2d25be41b2c4032f8a718bf47e505c4fe09a5055392089407bf8151ce7a7cb4",
+      "blob": "437f81b248b411b81af0c342f6556fb8aa74578d",
+      "checks": 4
+    },
+    {
+      "module": "SeaLaw",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u12_original_link_ward_20261229/SeaLaw.lean",
+      "sha256": "5e8b326e4491494228eb237884425c69f914d3f4cbec02ab8b7d8ac415defa67",
+      "blob": "440180dc93865b0fb89e780c4aaa656e9f384fbd",
+      "checks": 10
+    },
+    {
+      "module": "SeaPartition",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u12_original_link_ward_20261229/SeaPartition.lean",
+      "sha256": "91d91308293de106549728e1596f6240e0a4be59f5eb984ee57d0bbc1723d18d",
+      "blob": "52ab11b6dc337a9f409e64ba00574094dcfedf4c",
+      "checks": 10
+    },
+    {
+      "module": "SeaPlane",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u12_original_link_ward_20261229/SeaPlane.lean",
+      "sha256": "3ac327ae9379d73538b71f8cd3bb17073c0d1909d6a6addf9f8bd364fc8f4b83",
+      "blob": "60bb7003a0d47ff8aba74227f5e2ade1993f70b2",
+      "checks": 15
+    },
+    {
+      "module": "SitePacking",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/SitePacking.lean",
+      "sha256": "4715245da440417045c01794db83769f27d9e97538ad510be42adf6bec1dbe62",
+      "blob": "5d48c75ccbaf379f851d1300f66bdcdd7c975e19",
+      "checks": 5
+    },
+    {
+      "module": "SlotContraction",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/SlotContraction.lean",
+      "sha256": "526f11c6a1e03ab581a6368ae0fdc382ea344c872aa9b75f4a1b1226e0551394",
+      "blob": "2e5685c456ea175a3bd0331c4f1930fc20a02387",
+      "checks": 7
+    },
+    {
+      "module": "SourceExterior",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_occupied_20261228/SourceExterior.lean",
+      "sha256": "ce924ecc866d3fcff505bdbf39a1850098b532702e660e12efb56f1268fd9092",
+      "blob": "7b69bc94a843706118b234772d6e81bbfa1bcf28",
+      "checks": 6
+    },
+    {
+      "module": "SpinReality",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/SpinReality.lean",
+      "sha256": "8e5d649008fbc594bc0fe029715a8efabb6fb0d9ebc626bc254a3550775fcfb7",
+      "blob": "5dfecb3f930b8792121d56ce17591344e849a01c",
+      "checks": 7
+    },
+    {
+      "module": "TopOrientation",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/TopOrientation.lean",
+      "sha256": "a6ab2c2d9e3348848fb300867ab4d3ed57339b490eae2b837fdd63fd67a33b68",
+      "blob": "153d919a06b8947e2ed1b5eb38b534391a3f999c",
+      "checks": 7
+    },
+    {
+      "module": "VacuumSign",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/VacuumSign.lean",
+      "sha256": "d52fa3b913b05cf66748b612a4d29ab99124e48ed0aaddad86b6c1730d03404f",
+      "blob": "8fe6590963aea13665f129dd60fecac8a6b5d2f1",
+      "checks": 4
+    },
+    {
+      "module": "WardDefectSpin",
+      "group": "defect",
+      "path": "n1/research/mass_gap_u04_chiral_defect_20261230/WardDefectSpin.lean",
+      "sha256": "40b85c9c0444eeb4e0f3609562820f62a07256751bfa3044bef3645b54badcd8",
+      "blob": "939d909b0df637b99c32d5d97591e829e19967da",
+      "checks": 7
+    },
+    {
+      "module": "WardGramChange",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramChange.lean",
+      "sha256": "9d2f28e486b2c052f3ba324e29e8b556457ae16bae4c71ef74e3fddc096871bc",
+      "blob": "3f5017bb45d21d292a8c152823e86fa22cf8331d",
+      "checks": 8
+    },
+    {
+      "module": "WardGramDrop",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramDrop.lean",
+      "sha256": "f98009fcf3b4daece63c89e9bf5470812120aa4d5446f05340bb608249347fd9",
+      "blob": "a86fd82b69c03ed027e6c1415b3e9841549f7694",
+      "checks": 4
+    },
+    {
+      "module": "WardGramEnergy",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramEnergy.lean",
+      "sha256": "3d2d6cc1e9548b7e713d6cda69fd79aa909ea6a278a86ac430bb257fcecf1b20",
+      "blob": "17d96715f695774c5ace2d15bf8bb8d8f84f40b2",
+      "checks": 6
+    },
+    {
+      "module": "WardGramForm",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramForm.lean",
+      "sha256": "8c0c7457c0df76ef26f2d2261a94f31b761b0128ed74734a2c71ec38c3b4e4e2",
+      "blob": "c4c13083d63d5ef9570e8337c004073867e3283a",
+      "checks": 10
+    },
+    {
+      "module": "WardGramIdentity",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramIdentity.lean",
+      "sha256": "62d52b13a91f99615d96d4d793ea8fa9443123ddc73ad2b3a64916ab32a2b53c",
+      "blob": "d35faf20750ebe277cacfe02c9901fc7c83ec974",
+      "checks": 3
+    },
+    {
+      "module": "WardGramLast",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramLast.lean",
+      "sha256": "6eee066121009b292109cb1b46ff022f2726d06043195f45903aba6536a5c545",
+      "blob": "b3977547cd228d97ccf92190ccdbb6b400418e85",
+      "checks": 6
+    },
+    {
+      "module": "WardGramPfaffian",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramPfaffian.lean",
+      "sha256": "60cc42f8d62a6c4c3e74db85b128bf21ae686ea368409b80098c3503e9612905",
+      "blob": "2a3bb64eb5e6a55d8da0ce2fcc424df94d287730",
+      "checks": 3
+    },
+    {
+      "module": "WardGramPivot",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramPivot.lean",
+      "sha256": "9bda277a74cf2d18aaa5b93ff25faa67eb7438d9580f630fb34f1b6647fbac3c",
+      "blob": "508d7199a3bbb1c131ba2e2feb7cc4cebe9307ed",
+      "checks": 5
+    },
+    {
+      "module": "WardGramShear",
+      "group": "gram",
+      "path": "n1/research/mass_gap_u04_actual_ward_gram_20261230/WardGramShear.lean",
+      "sha256": "94983c0cc6f744a0a8355387902656fb56ab0f6d1e84ebe7a3acb7980f892657",
+      "blob": "f098d9ffd50c212d1db259f84d8e86a8217bf118",
+      "checks": 7
+    },
+    {
+      "module": "WardImbalanceExponential",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceExponential.lean",
+      "sha256": "2741658630f6e4ef06e326ee1adb46f8edd315f22dbeab4bd12f813ffa73af32",
+      "blob": "0651cb961a1f4deb6657a0c249a614eb41f03ad2",
+      "checks": 5
+    },
+    {
+      "module": "WardImbalanceHalf",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceHalf.lean",
+      "sha256": "1afbd7b7b0134b2acc3413376d1ae98cd55ebb1221adf4d863ac49d52bfaaf81",
+      "blob": "80db82bb275a1b0541e680235e3e11990d810648",
+      "checks": 6
+    },
+    {
+      "module": "WardImbalancePair",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalancePair.lean",
+      "sha256": "b60da23743b05cf74666a79f6976fff6e7114440d2df483fec3a869d8ad1d28d",
+      "blob": "8f506fd394b6a5300f35f291d2b58d80c37173e9",
+      "checks": 6
+    },
+    {
+      "module": "WardImbalancePencil",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalancePencil.lean",
+      "sha256": "bc985db70a7e54eb73935d8c0eac8bdbae255fb04f9c9726e068ee39b887f31f",
+      "blob": "9af5fe15b84a49b4aa220fcb0e755f6a85baf44c",
+      "checks": 6
+    },
+    {
+      "module": "WardImbalanceSkew",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceSkew.lean",
+      "sha256": "576c8d693e9f27149d66c462b89a4e5b8e1770d5aca183376b49d848af09cfd3",
+      "blob": "28891ff24ada473a56ff78ae6f534b2cebfce879",
+      "checks": 4
+    },
+    {
+      "module": "WardImbalanceSplit",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceSplit.lean",
+      "sha256": "d0971d550ee8546789e73c5ab20e4780ab3ec7b58ef5b99c047584d93c90a462",
+      "blob": "4275586c8527eb30f41d13290bd46049b332f420",
+      "checks": 5
+    },
+    {
+      "module": "WardImbalanceTransport",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceTransport.lean",
+      "sha256": "102dedd9a0f8d8993826b78de7e505faf8d1b6e54b0d26ca1b9e8c4626532561",
+      "blob": "3be7d0c070fafc754e9b527d53f3aa6826aef943",
+      "checks": 3
+    },
+    {
+      "module": "WardImbalanceWeight",
+      "group": "imbalance",
+      "path": "n1/research/mass_gap_u13_axial_imbalance_20261230/WardImbalanceWeight.lean",
+      "sha256": "b74bd282271533ec28ef58f0331adb8aeb7a09d35c3346248f4f4330ac560292",
+      "blob": "f6f6d6318fc9c256076db7f105e6f06d3eedde16",
+      "checks": 5
+    },
+    {
+      "module": "WordCongruence",
+      "group": "finite",
+      "path": "n1/research/mass_gap_u02_finite_measure_20261228/WordCongruence.lean",
+      "sha256": "127a046d8339815fb3261931f711e556a709d01f6aa6c275ac7a004f55da0f6c",
+      "blob": "f8b4638b3956cbcabc33557d3b418465f9f21c1f",
+      "checks": 3
+    }
+  ]
+}

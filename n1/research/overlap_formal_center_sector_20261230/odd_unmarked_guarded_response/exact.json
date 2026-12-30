@@ -1,0 +1,59 @@
+{
+  "check_guard.py": {
+    "curls": 688128,
+    "masks": {
+      "-1": 4,
+      "0": 8,
+      "1": 4
+    },
+    "odd": 28,
+    "signs": 163100
+  },
+  "check_scores.py": {
+    "P": [
+      [
+        "2",
+        "-1/2"
+      ],
+      [
+        "-1/2",
+        "3/2"
+      ]
+    ],
+    "even_scaled_limits": [
+      "-5/2",
+      "75/4",
+      "-1875/8"
+    ],
+    "finite_angle_second_check": "pi/4",
+    "odd_scores_zero": true,
+    "omega": 2,
+    "orders": [
+      2,
+      4,
+      6
+    ],
+    "scope": "held density fixture only",
+    "series_orders_t_z": [
+      6,
+      6
+    ],
+    "v": "1/S"
+  },
+  "check_windows.py": {
+    "bell": [
+      1,
+      1,
+      2,
+      5,
+      15,
+      52,
+      203
+    ],
+    "endpoint_determinant": "905692322129492249/917183394113126400",
+    "odd_end_term_nonzero": true,
+    "quadratic_at_two": "13775124/71825 - 1669712*I/71825",
+    "schur": "6/13",
+    "uncentered_crossing_row_deletion_changes_gram": true
+  }
+}

@@ -1,0 +1,7 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'DotD12FieldRelations.countable_field_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12FieldRelations.continuous_parameter_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12FieldRelations.bounded_fiber_relation_from_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+3fcf429f9b52e260cbc904c5045e856a145686a916a41d1fc1b69c54217ce6eb  CountableFieldRelations.lean
+111a6f6710a7c22d94eacae0518663b63a8e1f907e246f5c2e70834dc7e11c84  CountableFieldRelations.olean

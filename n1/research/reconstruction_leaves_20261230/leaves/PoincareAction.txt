@@ -1,0 +1,11 @@
+poincareAction : LatticeDag.FieldNodes.PoincareAction
+closedLeaves : LatticeDag.FieldNodes.ClosedLeaves
+built : ∀ S G o, LatticeDag.FieldNodes.Axioms S G o → ∃ M, LatticeDag.FieldNodes.Built S G o M
+builtLattice : ∀ (P : LatticeGap.Programme) (E : LatticeDag.FieldNodes.Euclid P), LatticeDag.FieldNodes.LatticeFacts P E → LatticeDag.FieldNodes.Chosen P E → ∀ s, LatticeDag.FieldNodes.Built s.S (E.G s) (E.o s) (P.limit s)
+latticeNodes : ∀ (P : LatticeGap.Programme) (E : LatticeDag.FieldNodes.Euclid P), LatticeDag.FieldNodes.LatticeFacts P E → LatticeDag.FieldNodes.Chosen P E → P.Tie ∧ P.FieldOperators ∧ P.GradedLocality ∧ P.LorentzRestored
+kak : Recon.KAK
+axisTurn : Recon.AxisTurn
+assemble : Recon.Assemble
+rankOne : Recon.RankOne
+boostTranslation : Recon.BoostTranslation
+localGroup : Recon.LocalGroup

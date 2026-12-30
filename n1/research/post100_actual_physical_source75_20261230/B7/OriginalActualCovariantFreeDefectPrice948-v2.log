@@ -1,0 +1,8 @@
+'XuGap.OriginalActualCovariantFreeDefect948.ad_diff_entry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualCovariantFreeDefect948.groupedPrice_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualCovariantFreeDefect948.groupedPrice_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualCovariantFreeDefect948.groupedBandPath' depends on axioms: [propext, Classical.choice, Quot.sound]

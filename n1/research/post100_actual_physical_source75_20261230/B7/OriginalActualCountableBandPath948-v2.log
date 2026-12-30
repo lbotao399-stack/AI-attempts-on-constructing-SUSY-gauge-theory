@@ -1,0 +1,5 @@
+'OriginalActualCompletePathMatrix948.powWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.rowSeriesPrice_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.rowSeriesPrice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.entryCoef_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.entryCoef_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,35 @@
+# Actual matched weighted projection defect: rank-local coherent left first-hit covariance trace attenuation
+
+Research contribution (NP). Uses b5d actual raw local spanning columns, D01 ad109/24f6 depth-free coherent flat curvature map, original actual weighted fee6 joint contraction, and 6f8 true local weighted inverse bounds. This is a receiver for actual genuinely matched, finitely localized changes in a complete weighted affine array, not a claim arbitrary hard-owner change has this geometry or physical source.
+
+## 1. One true localized weighted row perturbation
+
+At one actual fixed-L step compare two genuine full completed weighted selection arrays in SAME physical proof coordinates, R_i=√W_i L_i (raw spanning columns as b5d if augmented), P_i=R_i (R_i^*R_i)^-1 R_i^* (i=0,1). Both full weighted precisions have actual proven gap cη, ordinary fixed exponential absolute row/column moment of R_i and precision, η≥β^-δ0. Write G_i=(R_i^*R_i)^-1. Let ΔR=R_1−R_0 have rank≤r and support only in actual local rows AND columns within a true finite changed region C (count m_C actual typed row/column root sites incl all needed stencil enlargement; r≤C m_C). This is explicit matched finite perturbation premise; an actual exponential stencil tail must be separately retained/paid, not arbitrarily deleted to assert exact rank. In particular actual dynamic mask/row coordinate changes must be zero-completed and share the same true reference, not unrelated selected fits.
+
+Projection difference ΔP has rank≤2r, OP≤1 by b5d range intersection. Exact identity
+ ΔP=(I−P_0) ΔR G_1 R_1^* + R_0 G_0 ΔR^*(I−P_1)
+follows from P_1−P_0=(I−P_0)P_1−P_0(I−P_1) and (I−P_i)R_i=0. Thus its output tail away from C_l (actual distance l buffer around C) is OP bounded by poly(η^-1) exp(−cη l), using ordinary weighted inverse exponential kernel from d777 on G_i, true exponential R_i and ΔR rows (first term far output P_0 E_C, second term R_0 G_0 E_Ccol), true support near C on the relevant endpoint. No comparison of field weakness outside C here; actual gap/path of BOTH arrays is used. Since rank≤2r, this tail trace norm is ≤2r poly(η^-1) exp(−cη l). Choose l=C η^-1 log³β, giving arbitrary polynomially small factor times actual r, not volume. Reverse tail by self-adjointness.
+
+Same actual common good projection P_G, true mean M_i=P_G(I−P_i)V_i, V_i=√W_i A_i with actual true contraction model (or separately controlled approximate reference). If V_1−V_0 additionally supported same enlarged C true row/column and rank≤C m_C, then ΔM=P_G[(I−P_1)ΔV−ΔP V_0] has rank≤C m_C, OP≤2 for exact contractive M_i and exponentially small far OUTPUT tail poly(η^-1)e^-cηl by above projector formula and true local ΔV. Conditional covariance C_i=P_G P_i P_G has ΔC inherited from ΔP. Actual arbitrary auxiliary/physical row masks may differ only after common zero-completion and bounded support of their own defect; if they change globally this locality does not follow. Actual physical y shift/minimum and normalizer are not determined by these projection identities.
+
+## 2. Coherent left row receiver
+
+Let D be the true COHERENT registered reference updated curvature row to final scale, with OP≤C and per original-coordinate block column ℓ2 norm≤C R_rem^-2 from D01 24f6/ad109 (genuine composed forward/backward physical curvature path and fixed final read; not asserted for arbitrary masked suffix). Four-dimensional actual region cardinal |C_l|≤C m_C (1+l)^4 by true fixed cell incidence (possibly use smaller actual count). Then
+ ||D P_{C_l}||HS² ≤ C m_C l^4 R_rem^-4.
+Using trace-norm cross terms from far ΔC tail, and ||ΔC||≤1,
+ ||D ΔC D^*||_1 ≤ C m_C l^4 R_rem^-4 + C m_C poly(η^-1)e^-cηl.       (1)
+Similarly rank(ΔM)≤C m_C, output tail, ||ΔM||≤2 and rank×HS inequality give
+ ||D ΔM||_1 ≤ √(C m_C)||D P_{C_l} ΔM||HS + C m_C poly(η^-1)e^-cηl
+           ≤ C m_C l² R_rem^-2 + C m_C poly(η^-1)e^-cηl.             (2)
+This is actual row-column attenuation of a rank-local projection perturbation, no assertion of an absolute path coefficient sum and no η-small gap growth in FINAL rank. For η≥β^-0.01 and R_rem≥β^.04, l=η^-1 log³β, per true changed root (1) costs β^-0.12+o, (2) β^-0.06+o. Thus one may price early covariance perturbations without the naive entire inverse-halo weak energy βt² l⁴ per witness. Must keep true m_C per owner and all complete path support; if it is polylog times true genuine witness count, these error scalars per witness small, not automatic rare source.
+
+## 3. Exact chronological FIRST-hit comparison of accumulated Gaussian covariance
+
+Consider two short same-coordinate thermal reference/actual sequences of normalized linear Gaussian maps (M_i,C_i) satisfying exact ambient C_i+M_iM_i^*≤I, with the same fixed incident q_i≤q_*, and common initial D_0,K_0. Both actual and reference final K have fixed gap θK≤1−c. In this lemma use a coherent reference sequence up to each possible first changed step, not arbitrary masked ideal rows. Replacing stages one at a time from the finest side, adjacent hybrid sequences share the first i−1 COHERENT reference maps and all later actual maps. Their left D_{i−1} is exactly the coherent reference row of section2. The subsequent actual suffix covariance X_{i+1} in the current output domain has norm≤q_*, by backward recursion X_j=q_j C_j+M_j X_{j+1} M_j^*, terminating at zero and using joint contraction. No locality or special rank of actual suffix needed. At that changed stage exact difference of final accumulated covariance is
+ D_{i−1}[ q_i ΔC_i + M_{1,i} X_{i+1} M_{1,i}^*−M_{0,i} X_{i+1}M_{0,i}^* ]D_{i−1}^*.
+Expand latter as ΔM_i X_{i+1} M_{1,i}^* + M_{0,i} X_{i+1} ΔM_i^*. By trace ideal inequalities, uniform OP of suffix and D,M, this part has trace norm≤C||D_{i−1} ΔM_i||_1. Thus exact telescope plus(1),(2) bounds total final covariance difference trace norm by
+ C Σ_i m_{C_i}(l_i^4 R_i^-4+l_i² R_i^-2+poly(η_i^-1)e^-cη_i l_i).
+No claim actual AFTER-mask left map stays coherent: arranging the adjacent hybrids gives genuine coherent first-hit left and bounded actual right. If initial D/K or q differs, retain the actual additional defect; if reference already altered by a mask before this first hit the stated column donor may fail. Actual complete supports and source coefficients still have their original order.
+
+At the ONE final z integration, both actual/reference covariance matrices with verified strict gap imply the log determinant difference is ≤C||ΔK||_1 by interpolating the two matrices (positive gap along line), no intermediate determinant factor. This pays only covariance part, not differences of final residual mean or actual physical local scalar minima/det Q/owner prices. If k short and all compared changes genuinely early with R_i≥β^.04, actual local change count per true owner polylog, the above covariance entropy increment is o(1) per true owner up to log powers; original rare price can potentially pay it on same source if actual reserve available. Do not infer global source pressure from this mathematical comparison, nor apply to arbitrary change of normalization/flag laws or nonlocal ranks. No grade.
+

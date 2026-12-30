@@ -4808,5 +4808,108 @@
         "blob_sha": "bfb01c895fe03ada0adc41a6aae745fe990ab3f0"
       }
     }
+  },
+  {
+    "atom": "U1.U19",
+    "previous": "0",
+    "new": {
+      "grade": "1/4",
+      "basis": "Reviewed narrow ingredient in #1713. The original U01 ordered words and denominator are tied to a single renormalization and ordered cutoff then period limits. Under IsLatticeLimit and almost-everywhere Good, the checked tests exclude zero renormalization, all two-point limits vanishing and a vacuum-only Hilbert space. Final.vacuum selects a component. The review client checks that the assumed sector gap gives the exact closed-interval vacuum projection and joint spectral support for every vector in one nontrivial component at half the given threshold. No credit for constructing that input or for naming a draft target.",
+      "remaining": "Close U03–U18 on one actual interacting history. Justify the physical target, mass prescription and full native H1 application or a proved comparison. Pin XuGap.ActualLatticeMassGapStatement, prove it unconditionally and obtain the complete official trust-zero replay and independent scientific and implementation acceptance.",
+      "evidence": [
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Fields.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "132b8b8628ca65ee2cec4cbad214f3f9ab61d262"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Limit.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "64497c40ba3bd76ddde1b8c1cc9f618e77298e56"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Final.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "6a44b45c93f245183f3893bdad14f5274c507aec"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Expect.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "a3fa37c7569849a19866f52b7832df492406372e"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Mean.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "a5ae06e1516a904d833985fe4f78a4c1e725d40f"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Null.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "dfdc3d30a6023f48cfd0f0eb77ff5dde1a24dfad"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/NotZero.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "db1daab67fc7fa9e067a946f4070aac802d05bdf"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Excited.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "33e3e1bc647f9566dfe3966f0238a6662b70837d"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Checks.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "b49a5f03d5ef0765dd52b019ed90c1c81a1c1cce"
+        },
+        {
+          "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Root.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "32dcccaed7496b2a84611e80e1a582809799a4c8"
+        },
+        {
+          "path": "n1/research/gap_of_theory_20261227/GoT/Defs.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "471454722e515f2696f53e424a7382ae325f47e6"
+        },
+        {
+          "path": "n1/research/lattice_gap_dag_20261229/LatticeDag/Root.lean",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "5f909bd33cf53efff0ff51aeb0783292ffd362e3"
+        },
+        {
+          "path": "n1/research/mass_gap_formal_20261227/COMPLETION.md",
+          "commit": "d166fd5f374cb55a3659b9b37fc45402be808fea",
+          "blob_sha": "5aa97dcd67beba39d6b49ddc21175f3de30b691b"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/README.md",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "f7953b1b75442aceaed0a6c5fe2f97cb0d527c69"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/Projection.lean",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "b5acab4bee745cb96b7c8106b4f787171c457ed5"
+        },
+        {
+          "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/replay.py",
+          "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+          "blob_sha": "61560b61fb4a8c0270403959c5c183e3586949e7"
+        }
+      ]
+    },
+    "review": {
+      "id": "U1-U19-quarter-1713-cross-family-20261230",
+      "date": "2026-12-30",
+      "author": "Anthropic Claude Opus 5.6, operator Hope7Happiness, #1713",
+      "reviewer": "OpenAI Codex GPT-6 /root, cross-family AI reviewer, operator Li Botao. Separate internal AI scope check by /root/reflected_scope.",
+      "scope": "ACCEPT diagnostic 0 to 1/4 for the lattice-linked sector and non-vacuity ingredient. HOLD higher grades and official U1. Replay of 52 upstream modules with GapOfTheory as an explicit premise, one independent client and 19 joint reports. No target freeze or unconditional claim.",
+      "receipt": {
+        "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/README.md",
+        "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
+        "blob_sha": "f7953b1b75442aceaed0a6c5fe2f97cb0d527c69"
+      }
+    }
   }
 ]

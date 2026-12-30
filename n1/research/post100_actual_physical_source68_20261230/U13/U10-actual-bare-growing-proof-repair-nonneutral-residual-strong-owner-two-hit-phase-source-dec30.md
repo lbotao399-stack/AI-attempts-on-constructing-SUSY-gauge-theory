@@ -1,0 +1,59 @@
+# Actual growing proof repair: every nonneutral bare residual has a genuine strong owner and two-hit phase price
+
+Signed U13. Uses independently accepted16919 growing disjoint unit-bubble capacity,16997 chronological bare local marker/exceptional reindex, original actual Startup/Division gauge92b4963/Local4eaabd8 actual complete marked input,13020 sharp two-hit same bare strong owner, actual5fc/12580 strong-face reserve and original cubical6a75. This pays the SIGNED startup rank defect of the deterministic proof repair even on arbitrary histories, without charging artificial repair action or a worst-case rank on a rare event. It does NOT pay the remaining global terminal proof index covariance.
+
+## 1. Local proof repair with capacity failure/overflow on ALL original bare arrays
+
+Take the logarithmic-width variant of16919 as in16997: C0=floor((log beta)^c), zeta=(log beta)^(-p), p>3c, native rectangular proof cell closure width O(C0). Use the genuine potential changed support of each failed top cell (its assigned links, lower face effects and full local characteristic/rank pads), not a coefficient-value selector. Join failed cells if their possible affected cube/complete support footprints meet, so each distinct group can be changed by itself with admitted hybrids (no actual plaquette meets two such changed groups). Every failed top cell has at least one TRUE raw plaquette r_p>zeta on its genuine determining closure/path hull, by the actual passing axial-sort criterion C C0² zeta<=1/C0. Each such actual bare face belongs to only O(1) candidate failed top-cell footprints, since true proof cell aspect is uniformly bounded and the local footprint is O(C0). Lower failures are contained in adjacent failed top-cell ownership, as16919.
+
+For each genuine failed-cell group run a deterministic breadth-first exploration up to n=ceil(B zeta^-2) distinct failed cells. A small group is completely explored; an overflow group is detected at every member by existence of a connected n-vertex subtree within n steps (fixed neighbor path range O(C0)). Use its literal weak baseline and no degree modification on overflow. For each small group compute the exact relative INDEX difference d_G of its admitted baseline vs actual raw hybrid on its full native affected-cube halo. This is a true finite sum of characteristic densities, integer multiple4. If enough compatible disjoint signed unit bubbles exist, choose them to cancel d_G, same deterministic allocation as16919. Otherwise leave baseline unchanged (no extra test of all-center action is necessary). All candidates admitted with genuine global proof cap O(C0^-1/3) as before. The full proof W_N is therefore weak on ALL original admitted bare histories, even if some groups could not be neutralized. For one queried link, all possible group/overflow/fit/bubble/rank data lie in fixed deterministic native atlas radius polylog beta (O(n C0) times complete fixed margins). No global good-event gate. Original physical raw field and all auxiliary operations/law unchanged.
+
+## 2. Every nonzero residual has TRUE bare strong action in a deterministic local ball
+
+For a small group G of m failed top cells, the disjoint unit-bubble capacity is M m with M comparable C0² (in units4), fully available by16919. Hence its final relative rank is zero unless |d_G|>4Mm. The actual cubical local bound and true baseline action geometry16919 give
+
+   |d_G| <= C [E_raw(G halo)+E_baseline(G halo)]
+          <= C' [E_raw(G halo)+ C0 m].
+
+Thus a nonzero final residual on this SMALL group forces
+
+   E_raw(G halo) >= c C0² m - C'' C0 m,                 (1)
+
+which tends to infinity, since m>=1 and C0 grows. The artificial baseline energy was only used to bound needed capacity; it is NOT part of the actual strong action price. For every fixed A>0 and late cutoff (1) forces E_raw>A+1. The actual containing ball around its prescribed first failed-cell root has polylog native radius, fixed before values. All genuine complete group reads inside it. Assign one scalar residual marker r_x to this root, equal the exact final relative index divided by2 (with sign fixed), zero if no such small group anchored there. It vanishes if capacity sufficient; bound |r_x|<=C |atlas| by finite local cube count and actual local q_K cap. There is at most one group anchored per native proof root, no new physical volume.
+
+For an overflow group, assign instead the characteristic density differences of W_N vs raw U_N on every actual affected unit cube, one bounded scalar r_x at each unit cube root (combine boundedly many component indices if needed). No claim each cube density is integer. Their sum over whole group is its exact residual, and small/overflow group affected cube lists partition the true changes. A nonzero cube difference meets an overflow failed cell (or its fixed complete characteristic halo). The local truncated BFS certificate finds n distinct failed top cells within distance C n C0 from it, all genuine. Select one supplying r_p>zeta plaquette for each; each distinct physical plaquette supplies only a bounded number, hence at least n/C distinct TRUE actual strong plaquettes in that deterministic atlas, all of energy >=c zeta². Therefore
+
+   E_raw(same deterministic containing ball) >= c' n zeta² >= c' B. (2)
+
+Choose fixed B large enough before data for any prescribed A+1. Only bare failure flags enter this BFS; no future raw noise or adaptively selected independent source. Overflow q differences are bounded in value, and one unit-cube root count costs V_N once. Any true changed cube belongs to one of these groups by complete affected-support joins.
+
+Combining the two marker families, on the actual admitted raw field
+
+   R_N := [nu(W_N)-nu(U_N)]/2 = sum_x r_x.              (3)
+
+The marker values may have either sign. On their actual nonzero supports, each deterministic local ball B_x contains at least A+1 total true bare fundamental action. The complete local marker atlas/ball volume is polylog beta, so original weak plaquettes omitted by the strong test r_p>8t_N cost at most C |B_x| t_N²=o(1) with the actual original Startup threshold. Thus the genuine same strong roster in B_x has action >A eventually. Since zeta≫8t_N, every supplying primitive is already genuine original flagged raw support. There is NO assertion that the original sampled repair's arbitrary artificial rank has such a reserve. This is exactly the defect left after the NEW deterministic capacity correction.
+
+## 3. Same original bare marked-source binding and signed threshold2 price
+
+Each r_x is bounded gauge-only Borel on its true deterministic local atlas. If necessary average over its finite local bare gauge transforms as16997 (original density and global Q invariant); flags and raw E_B invariant, so the true strong support remains. For separated external field arrays extend local characteristic density by original bounded cap extension96094/12462 and use value-only finite local proof selectors. Include the actual hard scalar test of true E_B>A in the extension so it is identically zero outside its admitted strong support even on arbitrary separated arrays; this leaves (3) unchanged on the physical support. None of the flags or Borel proof choices is differentiated. Each nonzero marker lies on the original exceptional branch (at least one actual supplied flag). Attach ONE eta to the full local atlas and join all original exceptional packing occurrences whose supports meet it, preserve their actual disjointness, union of assigned flags and open tests, exactly 16997 and primary Division gauge §1. Include B_x and its true incident flags/owner data. No multiplication of independent probabilities or arbitrary new exceptional flag. The complete cover and local value cost, even including finite exploration roster or candidate branch choices, is at most B_N=exp(beta^o(1)) for this polylog atlas; scale the one label radius once then undo once. Actual raw signed canonical mass word stays on the left, same original positive gauge/Pfaffian law, same fitted normalization and later scalar.
+
+Use the original SAME true strong-face multiplier Z_(B_x) from5fc/13020 (actual assigned strong subset and literal slope tau=15/16 with actual z_W parameter, or a smaller strict slope allowed by the genuine reserve). Pointwise on the exact marked coefficient's nonzero support Z_(B_x)>=exp(tau z_W A), while r_x/Z_(B_x) is a bounded value-only marker with the SAME complete test roster and norm <=B_N exp(-tau z_W A). This is an exact rewriting of the marker as simultaneous strong factor times bounded multiplier on the SAME raw history, not a product of averages. The original strong starter bound and complete Local marked primitive with the genuine strong reserve (the same input assumptions as13020) therefore give the sharp degree-stratified bare mark bound with this factor, retaining all actual earlier K factors, no need to price artificial baseline action. Its local atlas and strong roster size are polylog beta; actual 13020 high-level crossover/geometric prescribed-root q L²<1 absorbs the marked cost with its explicit sum, and a single extra eta scaling may be undone once. Equivalently apply the true single-owner degree triangle to the enhanced raw mark, then multiply the uniform value bound above; the finite additional cover costs exp(o(beta)) are explicitly kept and do not get repeated independently at every scale. This uses the actual enhanced all-degree strong/marked primitive; positivity of bare action alone would not supply it.
+
+Hence on the original enlarged two-sign disk and actual residual mass, with epsilon=(beta rho)² and E Q=0, the actual local rank-residue covariance satisfies
+
+   |E_m[Q r_x]|<= epsilon C P_N^C h_N² B_N exp(-tau z_W A),
+               h_N comparable a_N/x_N.
+
+This is precisely13020 for the genuine prescribed-root bare strong neutral marker (one eta, no root multiplicity in its propagation), with the actual same original raw source and normalized quotient. No worst-case index bound. Sum (3) over true native roots at most C V_N once. Actual z_W/log(1/a_N)->3/pi² and log B_N=o(beta) give
+
+   |E_m[Q R_N]| <= epsilon a_N^(-2+3 tau A/pi²+o(1)).     (4)
+
+Take any fixed A>2 pi²/(3 tau) (32 pi²/45 at tau=15/16) with strict margin. Then (4)=O(epsilon a_N^eta) for some eta>0; by choosing A,B fixed sufficiently large, any prescribed finite positive eta is available for late cutoff, without changing the actual fitted stiffness/trajectory. This is a signed threshold2 result for an ACTUAL bare strong action owner class, unlike using a variance-weighted exception with V_N worst-case rank. The only extra degree choice is deterministic proof-only and its actual rare residual is priced.
+
+## 4. Terminal proof index consequence; distinct remaining pressure
+
+Use the same true normalized relative noises and proof-only clipping at each short stage as16997. On ALL histories the proof W_N is weak and the k=O(loglog beta) proof recursion remains admitted, preserving index through each weak actual compatible copy. Hence T_i-Q=R_N exactly as a function of the original bare field, even though T_i itself can be an unbounded moving rank. The gauge-only chronological source16997 is available for its local density. Equation(4) yields
+
+   |E Q² - Cov(Q,T_i)| <= C epsilon a_N^eta
+
+directly, with no global Q²-mismatch factor or absorption. This is genuine improvement of startup residual pricing, not of the remaining total characteristic-density covariance. Complete regular local fluctuation cancellation8716 can transport its held mark only on genuine common charts; the global signed sum, later actual rank groups through fixed physical stop, and actual full phase pressure remain open. No new physical measure, no unconditionally small b20, no full cutoff-normalized theorem or grade.

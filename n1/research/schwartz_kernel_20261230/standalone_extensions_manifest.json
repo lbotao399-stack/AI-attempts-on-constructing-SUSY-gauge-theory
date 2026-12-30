@@ -1,0 +1,51 @@
+{
+  "upstream_heads": {
+    "1849": "e0106b71bab913caf3268461b7142bcba22d1417",
+    "1861": "81f246a2e661e48bf6ebfd31284c6c3c8ce606b7"
+  },
+  "reported_replay_commits": {
+    "1849": "034ebfe92",
+    "1861": "a5447b63c"
+  },
+  "base_wrapper_blob": "d45ddc7b871ca617b02fe299defe89444d6e5279",
+  "base_manifest_blob": "bf5234d1a515944e68efe67e403e665ef6f27ff9",
+  "proof_files": {
+    "SchwartzKernel.Avoid": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Avoid.lean",
+      "blob": "7210fed9a68b9c529d1deadd31187c6a04278660"
+    },
+    "SchwartzKernel.Flat": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Flat.lean",
+      "blob": "689904854408cfde4986e401b98269147b45036e"
+    },
+    "SchwartzKernel.Local": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Local.lean",
+      "blob": "7daceb5912f92d59eda2f41866463cb17e765cd9"
+    },
+    "SchwartzKernel.Pieces": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Pieces.lean",
+      "blob": "b1787c4e5cb8128d9b2ab46f714491feae87948d"
+    },
+    "SchwartzKernel.Proportional": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Proportional.lean",
+      "blob": "a9e671998b089cd9643365157af63f613fa4fc87"
+    },
+    "SchwartzKernel.Translate": {
+      "path": "schwartz_kernel_20261230/SchwartzKernel/Translate.lean",
+      "blob": "1f6abeb42e29c72dbf7babf711722d01bee19320"
+    },
+    "PointForm.Decay": {
+      "path": "point_forms_20261230/PointForm/Decay.lean",
+      "blob": "878145d3ac98fd7fcf17723b624b8d34101a16ac"
+    }
+  },
+  "axiom_targets": [
+    "SchwartzKernel.Loc.shift",
+    "SchwartzKernel.Loc.proportional",
+    "SchwartzKernel.exists_corner",
+    "SchwartzKernel.Flat.constant",
+    "PointForm.Tame.decay",
+    "PointForm.Shrinks.tendsto",
+    "PointForm.Tame.exists_limit"
+  ]
+}

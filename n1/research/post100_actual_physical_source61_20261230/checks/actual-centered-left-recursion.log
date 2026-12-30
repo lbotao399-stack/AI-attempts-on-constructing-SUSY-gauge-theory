@@ -1,0 +1,10 @@
+'XuGap.ActualFilledCenteredLeftRecursion948.sourceSign_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFilledCenteredLeftRecursion948.sourceSign_add_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFilledCenteredLeftRecursion948.leftAux_eq_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFilledCenteredLeftRecursion948.leftCentered_eq_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

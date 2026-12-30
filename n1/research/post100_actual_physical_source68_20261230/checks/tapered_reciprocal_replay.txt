@@ -1,0 +1,1 @@
+PASS 2400 finite real Gaussian fixtures; min scalar -5.45e-13, mean -2.15e-13, inverse -4.21e-10, determinant -2.22e-16; max reciprocal error 3.41e-13

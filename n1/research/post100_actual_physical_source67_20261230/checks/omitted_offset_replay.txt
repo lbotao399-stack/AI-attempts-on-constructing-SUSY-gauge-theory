@@ -1,0 +1,1 @@
+PASS 2000 omitted-only held-offset Gaussian fixtures; max log(lhs/rhs) -5.0402196e-06; min ambient PSD margin -2.51e-15

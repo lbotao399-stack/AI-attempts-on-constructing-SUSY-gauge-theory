@@ -1,0 +1,4 @@
+'XuGap.ActualNativeAdjointChord948.frob3_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdjointChord948.fundChord_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdjointChord948.adChord_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdjointChord948.adChord_le' depends on axioms: [propext, Classical.choice, Quot.sound]

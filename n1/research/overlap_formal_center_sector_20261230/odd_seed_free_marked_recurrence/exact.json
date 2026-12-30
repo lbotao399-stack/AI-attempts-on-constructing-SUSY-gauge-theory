@@ -1,0 +1,89 @@
+{
+  "check_contacts.py": {
+    "capacity_nonzero_zero": [
+      7,
+      15
+    ],
+    "frozen_defects": [
+      [
+        "9/3200",
+        "157843/38400000000"
+      ],
+      [
+        "9/3200",
+        "157843/38400000000"
+      ]
+    ],
+    "masks_per_block": 2048,
+    "nullity_nonzero_m0_m1": [
+      [
+        0,
+        126,
+        50
+      ],
+      [
+        2,
+        28,
+        126
+      ],
+      [
+        2,
+        52,
+        88
+      ],
+      [
+        4,
+        14,
+        77
+      ],
+      [
+        6,
+        2,
+        26
+      ]
+    ],
+    "pf_c_local": -1,
+    "scope": "paired-block source identities only",
+    "source_orders": 2
+  },
+  "check_restore.py": {
+    "counts_by_charge_and_probe": [
+      784,
+      784,
+      784,
+      784
+    ],
+    "powers": {
+      "leading_pair": 5,
+      "probe_centering": 3,
+      "scalar_covariance": 4
+    },
+    "signed_covariance": "-u*v + w + z",
+    "test_sum": "2*a**5"
+  },
+  "check_transfer.py": {
+    "barrier_and_product_steps": 512,
+    "curl_planes": 6,
+    "finite_linear_points": 2800,
+    "offset_moments": {
+      "27": [
+        19683,
+        0,
+        4776408,
+        0
+      ],
+      "3": [
+        27,
+        0,
+        72,
+        0
+      ],
+      "9": [
+        729,
+        0,
+        19440,
+        0
+      ]
+    }
+  }
+}

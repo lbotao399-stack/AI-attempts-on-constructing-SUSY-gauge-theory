@@ -1,0 +1,32 @@
+# Directional principal Chern selector: full one-sided physical action threshold and bounded-probe domination
+/root/u10_sector. Refinement d073/9195, actual complete cube bound766ee, same-history rank ledger10967, actual phase/Skellam source7952 and bounded stop criterion #1963. This is a true directional deterministic comparison and a probabilistic receiver, not a proof all original raw ancestry matches it.
+
+## 1. Directional selector, same unconditional capacity
+
+Use exact same actual current synthetic baseline, fixed native cap, complete group cube roster and disjoint genuine ±4 unit bubbles of d073. Fix an offset 0<ε<1/2 (e.g. ε=1/4). For an upper-rank proof candidate choose the integer to place each baseline local characteristic sum in
+    Q_G^+(W) ∈ [−ε,4−ε).
+For a lower-rank candidate choose
+    Q_G^−(W) ∈ (−4+ε,ε].
+The required number still ≤1+C C_j³m and genuine fixed-cap capacity ≥c C_j⁴m eventually dominates on ALL actual raw arrays, including nonadmitted. These are two deterministic current-only proof references, not simulated physical auxiliary histories. Can define their characteristic sums directly on actual compatible FINE copy as in9195; no equality of local density across meshes claimed. Use exact fixed real tie convention.
+
+Let B be actual native admitted physical precursor on same fine lattice and C^+ the admitted comparator endpoint of this upper candidate, with true common exterior and all changed density cubes contained in SAME roster K_G. If pure literal current candidate, Q_G(C^+)≥−ε exactly. If compatible hybrid differs only in actual true weak outer collar as9195, then Q_G(C^+)≥−ε−e_G, e_G≤C_L t² C³m. Assume B is physical on priced cube reads (not charged by artificial fill). If the ONE-SIDED relative increment
+    d_G^+=ν(B)−ν(C^+) = Q_G(B)−Q_G(C^+) ∈4Z
+is POSITIVE, it is ≥4, so
+    Q_G(B) ≥ 4−ε−e_G,
+    E_B(K_G^+) ≥ (9π²/20)(4−ε−e_G).                       (1)
+Similarly for C^− and negative difference d_G^-<0, Q_G(B)≤−4+ε+e_G and the same physical lower bound. With ε=1/4, e_G=o(1), (1) tends 27π²/16≈16.655, strictly greater than 64π²/45≈14.037. This recovers full ORDINARY all-center threshold despite no small-energy neutral comparator shell; need only actual compatible roster/collar and one-sided rank loss. The opposite sign increment is deliberately UNPRICED. For previous small group geometry m/C→0 exact (9195) boundary error suffices. The offset also prevents a fractional residue of small magnitude (<ε) from being rounded to an artificial almost-full +4 in upper selector (or −4 in lower); if the residue is small, the actual chosen local sum is this small residue. No proof residue small on arbitrary coarse group without true local shell/fill.
+
+## 2. Bounded domination suffices at fixed positive probe
+
+Suppose the actual fixed probe positive law (934f, genuine #1963 original signed phase family) admits actual same-history rank ledgers
+    Q_N = T_s^+ + Σ d_{j,G}^+ ,
+    Q_N = T_s^- + Σ d_{j,G}^- ,
+with conversion ν=4 times integer in same conventions absorbed into d,T, and fixed stop s. T_s^± are actual finite-record current-only proof reads (or simply uniformly bounded variables; finite stop finite native lattice gives a deterministic bound B_s). Each positive upper increment and negative lower increment is either physically priced by (1) on genuine same-owner actual marker, or belongs to a separately paid exceptional class. Exact signed artifacts cancel BEFORE one-sided estimates; cannot simply assume actual fine proof artificial charges are physical B or discard their signs. Then on event no upper positive and no lower negative unpaid changes,
+    T_s^- ≤ Q_N ≤ T_s^+,
+so |Q_N|≤B_s. A pure-positive law Q_N≥0 requires only the upper ladder and upper boundedness. At fixed probe to prove bounded intensity λ (b20=O(β_N²)) constant success p>0 of this bounded domination is sufficient, not exact estimator equality and not o(β²ρ²) mismatch. Indeed for actual normalized symmetric Skellam comparison of7952 at fixed probe ρ~1/β_N, TV error uniformly O((β_Nρ)²) (choose small fixed probe constant so <p/2), actual Skellam atom max≤C/(1+sqrt λ) by exact integral of exp(2λ(cos2θ−1)), so bounded interval |Q|≤B has Skellam probability ≤(2B+1)C/(1+sqrt λ). If actual probability at least p then λ uniformly bounded. The asserted interval may contain only actual allowed parity values, which only improves bound. For one-sign positive pure probe use its corresponding genuine one-sign Poisson coefficient/atom criterion (do not assume ordinary Skellam law for pure measure). A deterministic bounded range event is enough independent of whether T_s itself is a regular analytic mark; original exact phase distribution is still necessary.
+
+On the ordinary probe actual current weak metric source2dc with θ≈15/16 and action (1) gives summable ultraviolet probability for its genuine weak priced class; actual bare strong action/ancestral noise/high-count flag classes have their own truthful sources. If all one-sided physical jumps have one of these prices, choose fixed large s so combined exceptional probability <1−p. No need to price opposite sign artifacts or rank-preserving groups. On actual hard clipped uncut physical B, the W-only source is blind as d502 and does not give (1)'s action pressure. This addendum changes neither that nor the universal component-matching conditions.
+
+## 3. Real remaining geometry
+
+Directional selector is current-only; to telescope original rank compare along genuine raw/compatible hybrids, not invented independent weak reference histories. If actual fine proof candidate contains earlier artificial bubbles, its local Q_G need not be raw physical; particularly many fine principal groups may merge inside a coarse group and create an integer carry even when each local sum lies in its one-sided interval. Such a carry MUST be canceled by true same-history local artifact cocycle or attributed to actual physical boundary/ancestor energy. The proof does not automatically make all unpriced increments opposite sign. If actual true small-energy neutral collars yield small fractional residues, the offset avoids artificial full-unit rounding and can help merging, but no all-depth grouping lemma assumed. Nonadmitted raw Wilson congruence remainders (U13 exact local Schur inertia) remain distinct. No universal hard physical source, no unconditional probability or score claim.
