@@ -1,0 +1,5 @@
+# D12: normalize the original sector measure using the separating vacuum
+
+Issue 305; Sectors Theorem 3, proof and (12), overlap_schedule_sectors_dec26.md blob 6796a9758621aeedf3eb7ae0f3dc992f681d19de. The original center word read makes the vacuum separating by density. On a faithful diagonal representation the actual projection norm reads then yield equivalence of the original measure and its vacuum norm-square reweighting. The total mass is one from the original unit vacuum. This gives the nonzero-fiber and normalized-fiber unit norm conclusions, exact weighted diagonal expectations and the actual scalar-section L² norm identity across dependent normed fibers.
+
+The aggregate theorem assembles those ingredients without assuming the vacuum weights are positive everywhere or introducing a separate probability. The faithful diagonal projection representation and actual projection norm formula remain source inputs; no direct integral existence theorem or full SYM construction is claimed, and no score changes. Eight actual Lean 4.32 endpoints, all standard axioms.

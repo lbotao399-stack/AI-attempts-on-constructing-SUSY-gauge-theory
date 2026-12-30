@@ -1,0 +1,44 @@
+'Border.Laws' does not depend on any axioms
+'Border.Series' does not depend on any axioms
+'Border.conv' does not depend on any axioms
+'Border.Starts' does not depend on any axioms
+'Border.convolution' depends on axioms: [propext, Quot.sound]
+'Border.Entry' does not depend on any axioms
+'Border.terms' does not depend on any axioms
+'Border.order' does not depend on any axioms
+'Border.initial' does not depend on any axioms
+'Border.product' depends on axioms: [propext, Quot.sound]
+'Border.wrongColumn' depends on axioms: [propext]
+'Border.Word' does not depend on any axioms
+'Border.readAt' does not depend on any axioms
+'Border.diagonal' does not depend on any axioms
+'Border.leading' depends on axioms: [propext, Quot.sound]
+'LinkMoments.total' does not depend on any axioms
+'LinkMoments.add' depends on axioms: [propext, Quot.sound]
+'LinkMoments.scale' depends on axioms: [propext]
+'LinkMoments.mean' does not depend on any axioms
+'LinkMoments.covar' does not depend on any axioms
+'LinkMoments.twice' does not depend on any axioms
+'LinkMoments.linear' depends on axioms: [propext, Quot.sound]
+'LinkMoments.mixed' depends on axioms: [propext, Quot.sound]
+'LinkMoments.monotone' depends on axioms: [propext]
+'LinkMoments.pairBound' depends on axioms: [propext, Quot.sound]
+'LinkMoments.Mode' does not depend on any axioms
+'LinkMoments.correction' does not depend on any axioms
+'LinkMoments.cost' does not depend on any axioms
+'LinkMoments.modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkMoments.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reading.evalAt' does not depend on any axioms
+'Reading.difference' does not depend on any axioms
+'Reading.smaller' depends on axioms: [propext]
+'Reading.remainder' depends on axioms: [propext, Quot.sound]
+'Reading.recover' does not depend on any axioms
+'Reading.interpolate' depends on axioms: [propext, Quot.sound]
+'CutParity.Observation' does not depend on any axioms
+'CutParity.contrast' does not depend on any axioms
+'CutParity.misses' does not depend on any axioms
+'CutParity.ignored' depends on axioms: [propext, Quot.sound]
+'CutParity.linear' depends on axioms: [propext, Quot.sound]
+'CutParity.patches' does not depend on any axioms
+'CutParity.cancellation' depends on axioms: [propext, Quot.sound]
+'CutParity.twoCuts' depends on axioms: [propext, Classical.choice, Quot.sound]

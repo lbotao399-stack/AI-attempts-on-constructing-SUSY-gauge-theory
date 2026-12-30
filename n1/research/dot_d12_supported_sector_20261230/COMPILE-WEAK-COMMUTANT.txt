@@ -1,0 +1,20 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+WeakCommutant.lean:21:0: warning: automatically included section variable(s) unused in theorem `DotD12Weak.weak_word_read`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+WeakCommutant.lean:57:0: warning: automatically included section variable(s) unused in theorem `DotD12Weak.weak_commutant_limit`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DotD12Weak.weak_word_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Weak.invariant_from_constant_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Weak.weak_commutant_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Weak.weak_commutant_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+7b79b5b207d09beddb265bf9db7fdea32bd2eab1b1b9a7c1c6acbcbad813805e  WeakCommutant.lean
+67d112ea6fd86be74a4b3f6cbe43ce1db0ceb3dfc4f2fb2843b49a8be9d831d0  WeakCommutant.olean

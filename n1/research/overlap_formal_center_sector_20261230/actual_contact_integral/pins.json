@@ -1,0 +1,165 @@
+{
+  "assembled_files": 16547,
+  "assembled_tree": "c7e69ac4ebaedb01cbee8e89bdcf4886e12ee671",
+  "base": {
+    "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "tree": "967f700802ecee881992ac170871f40dbf43e6eb"
+  },
+  "client": {
+    "b64": "libfile_fde3_f-16374ea1fd34819190d3acae3b570cbe_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "e3e62d0e2ee696eaca6c353433b8f178c23ff52a",
+    "lane_tree": "d1a5c4b42af495e04ef8d6f9eb4520ed3ac68207",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_pf_client",
+    "pins_sha256": "abd67709e6ad9a93074c0a39610f23738e49e9afe38543ebef7ce511496b03c7",
+    "sha256": "b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d",
+    "tree": "f5989d6302e7c8907ecfb4755ef3afe4f1668192"
+  },
+  "contact": {
+    "b64": "libfile_fde3_f-54ac939de4108191ad070d04ce4052cb_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "db304286e4aee88ccf2dcbe86e4de706653d35c0",
+    "lane_tree": "35d33b7677863e5045753a692d55d8b5ff7ebe2c",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_contact_rows",
+    "pins_sha256": "d143d59b8e459fa42404806bf715965778d560a261ce7249ab61a42f0f5735d5",
+    "sha256": "2aebfa45ab041f6f1ba169d4044f217130c5827a0837c6a575b6868260e599b3",
+    "tree": "1bdc6014e6443c686cb7e1a25f63cb226f0ab7fa"
+  },
+  "donor": {
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "tree": "91795db484ac3175bc4de69403ee9ddd356db381"
+  },
+  "frozen": {
+    "commit": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5",
+    "tree": "e8df6fc3b0e18f4d3445a6c61b0649a72366b286"
+  },
+  "lean": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "lean419": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "main_files": {
+    "AGENTS.md": {
+      "blob": "0f53032d968cd97cbd7337640bdda7811d4c02fc",
+      "sha256": "5a1a18de20bffd5cf10c095e1c33a4af4173da0435ed2436faa82c653d39bf78"
+    },
+    "CONTRIBUTING.md": {
+      "blob": "09eedfc50ffcbb8c176fccbc5491d930aa75695d",
+      "sha256": "3d72043e082ee626b473e8d6ffd2bb3888e81164905f671dd394d92726003621"
+    },
+    "COORDINATION.md": {
+      "blob": "acae869c8a638970385346f40ac80d525a557b02",
+      "sha256": "5df4b075ba3074c4b26f2b68be24d210c47a2c4674b9cc162f6ac9455477f4ea"
+    },
+    "NOVEMBER-CONSTRUCTION-PRIORITY.md": {
+      "blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc"
+    },
+    "n1/milestones/catalog.md": {
+      "blob": "ada53c76de8313ba9d0048fc37d674440e66130a",
+      "sha256": "4f26968fa7357ea73efcef7ce2913444737e5c5fd720b2e79fb60769a35f340b"
+    },
+    "n1/research/INDEX.md": {
+      "blob": "69cada36ad1436151fe01a0ba7dd78239f548ec0",
+      "sha256": "7999db760e1693661847b494d7708c9de89aa48907debcc5b112461387c6ac04"
+    },
+    "n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md": {
+      "blob": "2360875ccd895312c3a81387a997aa24de145a33",
+      "sha256": "76fba1ac9dd6edbeb4a06c76afa5d4d924ea0abd5787b0c6932e885e63c03850"
+    },
+    "n1/research/overlap_adjoint_20261205/gauge_weight.md": {
+      "blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    },
+    "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": {
+      "blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": {
+      "blob": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+      "sha256": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md": {
+      "blob": "da49f1f817f34fd9c00be9e79abc1711144bc21a",
+      "sha256": "6f47be423d3e5f46efde170bbf268394f5404211ba6aa7229946f90a3c9a7774"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md": {
+      "blob": "bd63fd3dc1138e20718add8a0e7def448cfa7844",
+      "sha256": "a73a26a39e07e666fa53fce1b498e988982e461d6aff2886475a47bd0f240977"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md": {
+      "blob": "fe76f85c087579e8a32ea9deabfe34052bbbe72e",
+      "sha256": "7760a87af83e55c129ebcd8930a9d8fe63ec3a12d2805fd6fedebdf0ed23edf4"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md": {
+      "blob": "c6e4c1918bb588a343d9d1e9d32e0a35983d266a",
+      "sha256": "b36258cb221011958950430dbaf5951a92c4cfcd2d963a662131bf18b3479bdc"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md": {
+      "blob": "e659b37f56ac5a4ba1bd13e4b9806ae4b4310ef4",
+      "sha256": "a0f9e8a32e8f9ac8125c0f6d31e5ac51e2b21afac2df6ab2e107be2048508045"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_thermal_rows_series_dec23.md": {
+      "blob": "3c1964e0d8b837825adc51bc7390bbe08e24f34f",
+      "sha256": "e80748f30db221e6ab44922ac182f296b38261489945ea268ee014ac39710b98"
+    },
+    "n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md": {
+      "blob": "300320df98048a49fc8316a4abe5372381745765",
+      "sha256": "465392ca973c4e029351c7c8c9aea6014a00be2661fb598c2063b0521111c856"
+    },
+    "n1/research/overlap_adjoint_20261205/quantitative_normalization.md": {
+      "blob": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e"
+    },
+    "n1/research/overlap_adjoint_20261205/spectral_mass.md": {
+      "blob": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    },
+    "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md": {
+      "blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/anchors.md": {
+      "blob": "e686669dd2444546b08c5de651ab5e9fe3053b64",
+      "sha256": "210774d08d50d244f3fe7a8f0479a5d0e87f8665e1de0eef5a7456627eb554e4"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/independent_volume/sources.md": {
+      "blob": "e8e3c48c1c7d5d6789331f0e300a844cc94a00fe",
+      "sha256": "d2c708d52b7321b23c7967842a2ffa7801912f00de10f7dab6fb700970e07b11"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/pressure.md": {
+      "blob": "81f4852fd2fdfbe0ec1c12950ea25e2e38d889e5",
+      "sha256": "a531ac5310f496fb36ead5b718aadc766af4953ce5db4168c8c465b1e95f5694"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/sources.md": {
+      "blob": "dfe5aeeea49276fe93888dd2dfeebebd852e5d97",
+      "sha256": "54357215e207a12e8a8ec00c711c69c4b0e714d9eea81a11e558b7dae7d118ec"
+    }
+  },
+  "packages": {
+    "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93"
+  },
+  "research_start_main": "fadafaef55451936377e916326e1da45f1ace3d7",
+  "supplier": {
+    "commit": "b052ad2d600422a39d28ff89a068b74c13c8c0de",
+    "lane_tree": "32c76aa8c37427a9606dbdf83c8e3dfc2ae71874",
+    "path": "n1/research/overlap_formal_center_sector_20261230/pfaffian",
+    "tree": "107c3cb5267cb9b1d944ebf92c5cbbdc157573cf"
+  },
+  "supplier_zip_sha256": "ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd",
+  "support": {
+    "b64": "libfile_fde3_f-c4c47cd35ef08191823ae4e851a23366_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "cf6cf904524f4c7c78e0d26bf306c64240abc48e",
+    "lane_tree": "b89dfde47e01e3549f38258c2b33c71a5fc288e7",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_support_transport",
+    "pins_sha256": "3e0ca3f87e78448ee4736099fbde4d16d2edd6432a4ed1aedaa6ccc33921ca5f",
+    "sha256": "b5ea2d467741379f8e76b71ce89d47064429ef5ec0c16d2612636dde871c9d65",
+    "tree": "4b3d7a17fd5ce55edce35cd0fb8b154d993f412f"
+  }
+}

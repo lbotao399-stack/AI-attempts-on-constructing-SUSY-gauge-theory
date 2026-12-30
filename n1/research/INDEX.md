@@ -36,7 +36,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |
-| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 77 | D12 supported-sector selection in Lean 4.32 |  |
+| [`n1/research/dot_d12_supported_sector_20261230`](dot_d12_supported_sector_20261230) | 109 | D12 supported-sector selection in Lean 4.32 |  |
 | [`n1/research/dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`n1/research/e10_actual_nonlocal_shared_graph_and_columns_20261228`](e10_actual_nonlocal_shared_graph_and_columns_20261228) | 10 | Actual isolated nonlocal Eq with graph contacts and additional ordinary columns |  |
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
@@ -351,10 +351,12 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
 | [`n1/research/mass_gap_u04_actual_ward_gram_20261230`](mass_gap_u04_actual_ward_gram_20261230) | 78 | All ordered gluino words from one spectral trace on the actual lattice |  |
 | [`n1/research/mass_gap_u04_centered_border_20261230`](mass_gap_u04_centered_border_20261230) | 42 | A single determinant for the actual centered read |  |
+| [`n1/research/mass_gap_u04_chiral_defect_20261230`](mass_gap_u04_chiral_defect_20261230) | 62 | Chiral mismatch and a determinant of fixed activity degree |  |
 | [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
 | [`n1/research/mass_gap_u04_complete_sea_independent_replay_20261230`](mass_gap_u04_complete_sea_independent_replay_20261230) | 11 | Independent root replay and actual complete-sea source scope for #1681 |  |
 | [`n1/research/mass_gap_u04_filled_cells_20261229`](mass_gap_u04_filled_cells_20261229) | 57 | Filled cells and the undivided adjoint lattice integral |  |
 | [`n1/research/mass_gap_u04_raw_history_20261229`](mass_gap_u04_raw_history_20261229) | 54 | Raw and repair draws on the original positive history |  |
+| [`n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230`](mass_gap_u04_spectral_pressure_obstruction_20261230) | 40 | What a growing native band costs in the soft determinant |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
@@ -483,7 +485,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8788 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8800 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_current_conservation_20261230`](overlap_current_conservation_20261230) | 32 | Recovering current dimensions, conservation and the full stress action |  |
@@ -552,7 +554,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_e12_weak_graph_derivative_20261229`](overlap_e12_weak_graph_derivative_20261229) | 23 | Weak variation of a measured overlap graph |  |
 | [`n1/research/overlap_even_remainder_20261210`](overlap_even_remainder_20261210) | 9 | Uniform coupling remainder for the complete first overlap block |  |
 | [`n1/research/overlap_fermion_antifields_20261229`](overlap_fermion_antifields_20261229) | 29 | The quantum gluino equations at every rank |  |
-| [`n1/research/overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 317 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
+| [`n1/research/overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 556 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
 | [`n1/research/overlap_local_commutant_20261230`](overlap_local_commutant_20261230) | 20 | Scalar weak commutant in a vacuum sector |  |
 | [`n1/research/overlap_mixed_weak_forms_20261230`](overlap_mixed_weak_forms_20261230) | 22 | From weak forms to the common smooth domain in a mixed vacuum |  |
 | [`n1/research/overlap_november_step_review_20261229`](overlap_november_step_review_20261229) | 3 | The adapted November integration step, read against the source |  |
@@ -631,6 +633,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source55_20261230`](post100_actual_physical_source55_20261230) | 21 | Actual physical source audit 55: polynomial zero-mass spreading, curvature guard, and funded source pieces |  |
 | [`n1/research/post100_actual_physical_source56_20261230`](post100_actual_physical_source56_20261230) | 23 | Actual physical source audit 56: low column subclasses, current native low image, and strict Funded continuati |  |
 | [`n1/research/post100_actual_physical_source57_20261230`](post100_actual_physical_source57_20261230) | 13 | Actual physical source audit 57: stricter terminal read, short-prefix propagation and local marked receiver |  |
+| [`n1/research/post100_actual_physical_source58_20261230`](post100_actual_physical_source58_20261230) | 25 | Actual physical source audit 58: native selected geometry, signed branches, and local marginal Fisher |  |
+| [`n1/research/post100_actual_physical_source59_20261230`](post100_actual_physical_source59_20261230) | 29 | Actual physical sources 59 — post-Overlap-100 research |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |

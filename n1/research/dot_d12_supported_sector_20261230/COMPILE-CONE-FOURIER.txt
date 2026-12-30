@@ -1,0 +1,37 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+ConeFourier.lean:11:0: warning: automatically included section variable(s) unused in theorem `DotD12Cone.charFun_add`:
+  [SecondCountableTopology E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeFourier.lean:31:0: warning: automatically included section variable(s) unused in theorem `DotD12Cone.off_origin_cancel`:
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ConeFourier.lean:32:28: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ConeFourier.lean:82:0: warning: automatically included section variable(s) unused in theorem `DotD12Cone.separate_signed`:
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace E] [SecondCountableTopology E] [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DotD12Cone.charFun_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.cross_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.off_origin_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.signed_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.separate_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.opposing_support_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Cone.invariant_from_spectral_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+be64303fe3f05d46770135331c2225d3b9700358974c5ad035434ba50bb78d2d  ConeFourier.lean
+0d11936826a9e43626b2230fff751ecbb693ad8886eadf0141126a1c18ca1f2f  ConeFourier.olean

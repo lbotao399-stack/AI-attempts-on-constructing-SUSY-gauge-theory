@@ -1,0 +1,10 @@
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.parts_union' depends on axioms: [propext, Quot.sound]
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.parent_forcedPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.selected_recover_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LatticeGap.ActualTerminalForcedOccurrenceRead948.original_recover_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

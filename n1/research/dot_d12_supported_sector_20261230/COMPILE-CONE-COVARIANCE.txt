@@ -1,0 +1,10 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'DotD12Covariance.forward_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Covariance.backward_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Covariance.cone_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Covariance.forward_backward_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Covariance.both_vacuum_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Covariance.translation_commutes_on_original_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+32aa740c0352d252757f00b870794f562dbd546216c4a887d919c9ba655087c2  ConeCovariance.lean
+6dae4b18381d87c39775416cdb20326a298841f3ed80ce8eaa562e3ea20e2ad0  ConeCovariance.olean

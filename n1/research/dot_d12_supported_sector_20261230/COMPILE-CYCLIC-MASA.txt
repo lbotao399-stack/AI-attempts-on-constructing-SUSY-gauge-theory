@@ -1,0 +1,13 @@
+2026-12-30; authorized isolated remote CPU nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o CyclicMASA.olean CyclicMASA.lean; EXIT=0. No unavailable VonNeumannAlgebra import in final source.
+Source SHA256 4fd7474e3f863bee93e8e3fda34f6a66557919224a0cc8cfda06e84c62f58e79
+Output olean SHA256 ff9cab2c50d609956f5a05cb80e7946ee51787adc0a2594ee55f7af722d651aa
+Imported CanonicalConjugation.olean SHA256 9e4269ff5f58d7e104fdd1a3d82d5b966aa6f363d9ab7dbf6f64eac5728c2cce
+'DotD12MASA.compressed_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.generated_commutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.generated_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.commutant_is_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.commutant_eq_bicommutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.generated_masa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12MASA.actual_masa_from_projected_words' depends on axioms: [propext, Classical.choice, Quot.sound]

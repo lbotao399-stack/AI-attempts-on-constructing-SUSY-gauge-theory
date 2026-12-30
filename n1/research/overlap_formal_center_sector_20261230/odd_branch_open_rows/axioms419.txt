@@ -1,0 +1,72 @@
+'Rectangular.Space.za' does not depend on any axioms
+'Rectangular.Space.sub_zero' does not depend on any axioms
+'Rectangular.Space.sub_self' does not depend on any axioms
+'Rectangular.Space.add_cancel' does not depend on any axioms
+'Rectangular.Space.sub_eq' does not depend on any axioms
+'Rectangular.Space.balance' depends on axioms: [propext]
+'Rectangular.Space.sub_diff' does not depend on any axioms
+'Rectangular.Lin.sub' depends on axioms: [propext]
+'Rectangular.Row.completed_restricted' depends on axioms: [propext]
+'Rectangular.Row.QH' depends on axioms: [propext]
+'Rectangular.Row.HQ' does not depend on any axioms
+'Rectangular.Gram.K_add' depends on axioms: [propext]
+'Rectangular.Gram.T_add' depends on axioms: [propext]
+'Rectangular.Gram.K_sub' depends on axioms: [propext]
+'Rectangular.Gram.T_sub' depends on axioms: [propext]
+'Rectangular.Gram.K_in' does not depend on any axioms
+'Rectangular.Gram.T_in' does not depend on any axioms
+'Rectangular.Gram.right_inverse' does not depend on any axioms
+'Rectangular.Gram.left_inverse' depends on axioms: [propext]
+'Rectangular.Gram.solve_iff' depends on axioms: [propext]
+'Rectangular.Gram.on_fine' depends on axioms: [propext]
+'Rectangular.Gram.on_coarse' depends on axioms: [propext]
+'Rectangular.Gram.hole_full' depends on axioms: [propext]
+'Rectangular.Gram.graph_full' depends on axioms: [propext]
+'Rectangular.Gram.graph_in' depends on axioms: [propext]
+'Rectangular.Gram.graph_zero' depends on axioms: [propext]
+'Rectangular.Gram.graph_square' depends on axioms: [propext]
+'Rectangular.Gram.graph_eliminate' depends on axioms: [propext]
+'Rectangular.Gram.oblique' depends on axioms: [propext]
+'Rectangular.Gram.occupied_range' depends on axioms: [propext]
+'Rectangular.Gram.occupied_image' does not depend on any axioms
+'Rectangular.Gram.hole_occupied' depends on axioms: [propext]
+'Rectangular.Gram.particle_in' does not depend on any axioms
+'Rectangular.Gram.particle_kills' depends on axioms: [propext]
+'Rectangular.Gram.particle_survives' depends on axioms: [propext]
+'Rectangular.Gram.hole_on_Q' depends on axioms: [propext]
+'Rectangular.Gram.disjoint_ends' depends on axioms: [propext]
+'Rectangular.Gram.raw_creation' depends on axioms: [propext]
+'Rectangular.Gram.raw_removal' depends on axioms: [propext]
+'Rectangular.Gram.removal_kills_particle' depends on axioms: [propext]
+'Rectangular.Gram.opposite_orders' does not depend on any axioms
+'Rectangular.Gram.split_disjoint' depends on axioms: [propext]
+'Rectangular.Gram.resolvent_change' depends on axioms: [propext]
+'Rectangular.Gram.row_change' depends on axioms: [propext]
+'Rectangular.Change.defect_at' does not depend on any axioms
+'Rectangular.Change.T_change' depends on axioms: [propext]
+'Rectangular.Change.BK_change' depends on axioms: [propext]
+'Rectangular.Change.graph_change' depends on axioms: [propext]
+'Rectangular.Change.particle_change' depends on axioms: [propext]
+'Rectangular.Change.hole_change' depends on axioms: [propext]
+'Rectangular.Change.oblique_change' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.solve' does not depend on any axioms
+'Rectangular.ZeroAlias.Pole.recover' does not depend on any axioms
+'Rectangular.ZeroAlias.Pole.identify_K' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.identify_T' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.raw_particle' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.raw_hole' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.raw_covector' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.internal' depends on axioms: [propext]
+'Rectangular.ZeroAlias.Pole.zero_graph' depends on axioms: [propext]
+'Rectangular.Row.proj_residual' depends on axioms: [propext]
+'Rectangular.Row.keep_residual' depends on axioms: [propext]
+'Rectangular.Row.saddle_square' depends on axioms: [propext]
+'Rectangular.Row.saddle_active' depends on axioms: [propext]
+'Rectangular.Row.saddle_injective_restriction' depends on axioms: [propext]
+'Rectangular.Row.saddle_surjective_restriction' does not depend on any axioms
+'Rectangular.Row.saddle_completed_injective' depends on axioms: [propext]
+'Rectangular.Row.saddle_target_injective' depends on axioms: [propext]
+'Rectangular.Row.saddle_target_surjective' depends on axioms: [propext]
+'Rectangular.Gram.inverse_column' depends on axioms: [propext]
+'Rectangular.Gram.back_right' depends on axioms: [propext]
+'Rectangular.Gram.back_left' depends on axioms: [propext]

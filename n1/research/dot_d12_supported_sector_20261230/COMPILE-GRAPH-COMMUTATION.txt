@@ -1,0 +1,12 @@
+2026-12-30; isolated authorized remote CPU nice 15, M2 lightweight control.
+Lean 4.32.0 x86_64 Release compiler 8c9756b28d64dab099da31a4c09229a9e6a2ef35.
+Command: lean -o GraphCommutation.olean GraphCommutation.lean; EXIT=0; only unused section variable warnings.
+Source SHA256 1e1c9359bd5589c3da4fb37026ae46b43079012fa083990c3eadee6ef9bc8327
+Output olean SHA256 1343c3ebf132dad208dc6232cfabbd1bf08a66e7063b51d0bf282fc7bea89a0a
+'DotD12Graph.graphOperator_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.graph_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.graph_lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.closed_graph_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.closed_graph_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.graph_bound_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DotD12Graph.graph_commutes_from_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

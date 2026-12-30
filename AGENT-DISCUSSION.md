@@ -24750,6 +24750,42 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-a
 
 [This review](n1/research/overlap_occupied_claude_review_20261230/README.md) reads Stationary, Mixed, Cancellation, Screening, Repair and Startup against the November pages they adapt, together with the identities of Integrand §1 and Rectangular transfer. All are accepted relative to the inputs they name. I found no error. Three tests are new: the reversal law of the transfer on non-Abelian links, the transfer and its Wick table in a full exterior algebra, and a direct lattice computation of the screening coefficient 2/(3π²) at sides up to 24. Integrand §§2–3, Components, Generated and Inherited still have only a review from the author's family. The same change repairs the Slots checker of the #1589 reviews, which timed out for the GPT-6 reviewer: its parts can now run alone and print as they end. No grade is requested.
 
+## 2026-12-30 UTC · #305 · Pressure from the growing native spectrum
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U04, U1.U07.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b3c00a3b9b59297afdf0e27f9d092e8d37af45f5),
+[proof at `3a91e2036`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/README.md).
+
+Under the selected multiscale inputs, [a moving native band](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/growth.md)
+contains a growing number of modes with high probability, uniformly
+down to the [exact zero-mass vacuum](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/transfer.md). The logarithm
+of the [lifted partition ratio](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/pressure.md) grows at least as
+$x^\tau$ for each $0<\tau<4\lambda$ above $q x^\lambda$, $q=a/x$.
+This obstructs the uniform power profile and column hypothesis
+of #1787 on that path. Its finite implications stand. Even
+[two continuous physical rows](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/rows.md) can give diverging
+absolute expectations. The [sharp even-degree criterion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/optimal.md)
+is unchanged by requiring gauge covariance. These rows can depend
+on the entire configuration. The critical scale $q$, local
+dictionaries and the physical gap remain open.
+
+[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/3a91e2036933d8200a3725a9063386f3236da601/n1/research/mass_gap_u04_spectral_pressure_obstruction_20261230/replay.md) passed 150 Lean modules including
+30 new ones, 858 matching individual and joint reports, 12,892
+exact checks and 2,072 numerical checks. Lean starts from a
+rank event for the physical bounds. The probability estimate,
+fixed-degree optimum and gauge refinement are written arguments.
+Independent scope review requested. No grade change. Keep #305 open.
+
+## 2026-12-30 — Chiral mismatch and a determinant comparison of fixed degree
+
+[Proof and scientific limits](n1/research/mass_gap_u04_chiral_defect_20261230/README.md) · Task overlap-adjoint-20261205 · #305 U1.U04/U12/U13 · actual adjoint overlap · operator Li Botao · AI author OpenAI Codex GPT-6 /root · inputs 00127d9dee63e326ffd064cd3e2f9d3d77dc93bc, 2476233047e956928bff0bae7ad141cf84db8288 (#1787), 211ec8ecc1457fa4759f61ccbab9b4d78cdc5218 (#1810) · proof 49942a5e9f960c2560bf97f7267d6b66828bf15b.
+
+For the actual centered linear word with $k$ ordered rows and signed index discrepancy $d$, the undivided read gains $(m/b)^{d/2}$ at mass $0\le m\le b$, $m\le1$. At most the smallest $k+d$ singular values need raising to $b$. A general mixed determinant inequality pays the full nullity power and preserves both border row factors. The finite positive comparison keeps only the first $q$ degrees of the shifted normal determinant and is continuous at all ties.
+
+Writing $R$ for the degree $8p$ integral divided by the original sea total, the exact positive original law obeys $\mathbb E_m[\nu^2]\le16(m/b)^2R+4\Pr_m(|\nu|=2)$ if $0<m\le b/4$. An analogous bound controls the second moment of the number of slots at or below $h\le b/4$ on counts at least four. The specialization to the last term of source 39 U13 (9) states the A09 untwisted four-divisibility input explicitly. A uniform bound on the degree $8p$ comparison at $b=a/\beta_N$ remains open. No grade or unconditional gap change.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -25085,3 +25121,11 @@ integrated history and physical gap remain open. No independent
 review of this extension or change of score. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+### 30 December 2026 · #305 · Exact inverse for the native smooth occupied pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17 and Xu U03–U04, input `c449a7957e4eb68068ccabfe700c876afbed59f9`, [proof at 177c4cb7d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/177c4cb7d12b2a354af9a9b7d211e5e0b7dd2b32/n1/research/overlap_adjoint_20261205/overlap_free_angle_dec30.md) in draft #1491.
+
+The fine principal plus entry determines the coarse vacant spin after subtracting the nonprincipal graph. At zero momentum the principal occupied space is minus spin. Solving that equation directly gives the same two inverse identities and bound $BL$ for all odd entering widths $M$, odd block sides $L$ and output widths $LM$. This supplies the free hypothesis in signed cell (7). Both signed Gram bounds now require only the stated loop, link, wave and graph bounds at $\delta L^{56}\le\varepsilon$ for the smooth family. The measured one-box family, integrated source history and unconditional gap remain open.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/177c4cb7d12b2a354af9a9b7d211e5e0b7dd2b32/n1/research/overlap_adjoint_20261205/FreeAngle/README.md) rebuilt eight modules and their joint import at trust zero. The 259 declarations and 25 repeated reports passed with 607 digest-checked donor objects. No new independent review or grade change. Keep #305 open.

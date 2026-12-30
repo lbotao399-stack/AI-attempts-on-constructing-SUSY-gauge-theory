@@ -1,0 +1,57 @@
+Scratch source build of selected Lean modules
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Pinned project packages
+Cli 88679d088c9720c27ebdf2ba4dafe17341747f94
+LeanSearchClient c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+Qq 38d591e778f100aec9762bb582f9c7f55f50e9dc
+aesop a7dbf0c63b694e47f425f3dcddbc0e178bb432d3
+batteries 023ce7d62a0531e22a5331e20b587817a80d49ff
+importGraph 7e9612bf0b9ee66db3cb5b9988a35afc706f5a12
+mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+plausible e12c1910fe855cbfc38803cd4e55543906d5fa62
+proofwidgets 6e311e2a844da9b2cc3971187df2fe0066947b93
+2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  project/lean-toolchain
+48f78424995d0ad2c27929e28702ccb7ba85df18923bbd5677e6c3beaa942716  project/lakefile.toml
+357c14078b3355546494d9a1b9a48fc3759fd2ccc15d0adb9ca59a1ac7a83826  project/lake-manifest.json
+Built from /tmp/ftboot/project after source /tmp/ftboot/env32
+Wed Dec 30 01:57:51 UTC 2026
+LEAN_NUM_THREADS=4 lake build Mathlib.MeasureTheory.Integral.Bochner.Basic
+exit 0
+Wed Dec 30 02:52:44 UTC 2026
+Build completed successfully (2481 jobs).
+b2c55ff5e68e653bf7cf0b6f467dc6e98c375eca2ee32ed6db0ed82391d689ab  integrals/bochner.log
+LEAN_NUM_THREADS=4
+Wed Dec 30 02:52:47 UTC 2026
+lake build Mathlib.MeasureTheory.Measure.Haar.Basic Mathlib.MeasureTheory.Integral.Bochner.Set
+exit 0
+Wed Dec 30 02:55:44 UTC 2026
+Build completed successfully (2515 jobs).
+c1402e625176de36210246f2a7a3f681e1f8b049c64cc94900df87bebbbf9e4f  integrals/haar.log
+LEAN_NUM_THREADS=3
+Wed Dec 30 02:55:44 UTC 2026
+lake build YM.CF.Fock.Laplace YM.CF.Lattice.Slow YM.CF.Lattice.Overlap YM.CF.Lattice.Anti YM.CF.Matter.Mass
+exit 0
+Wed Dec 30 03:44:08 UTC 2026
+Build completed successfully (3066 jobs).
+55521eeebf4b01180939ecd728117f06d1f86553c810c82edbda514589f40fdd  integrals/ym.log
+BochnerLayer native check of the scratch copy from /tmp/ftboot/integrals
+source /tmp/ftboot/integrals/env
+LEAN_NUM_THREADS=1 lean -j1 -DwarningAsError=true -o BochnerLayer.olean BochnerLayer.lean > BochnerLayer.log 2>&1
+48cc58efee68554d6f3be4e00012e1c29a702310468e9c22d4d5d9b09c3106d4  integrals/BochnerLayer.lean
+e529ab390282531879fbb319584b3a1352583b22f66196451ee1dcffa1572dc0  integrals/BochnerLayer.olean
+11122619e38ceb8327731f68e47caf0327a2f3cd14ff42a6e2deb1d14035a8b9  integrals/BochnerLayer.log
+'Gauge1655.bounded_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_precomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.support_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.good_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.support_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.extendZero_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.extendZero_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge1655.weighted_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 14 theorems accounted for with precisely the standard three axioms.
