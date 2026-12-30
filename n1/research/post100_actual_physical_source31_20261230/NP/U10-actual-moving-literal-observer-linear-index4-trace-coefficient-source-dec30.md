@@ -1,0 +1,35 @@
+# Actual moving literal observer: charged index-four linear capture criterion from one local pair derivative
+
+Signed NP. Research only. Distinct from U10 fixed B_s linear trace2b54dd6d2d76980cf41681bf6e7e845f5b10c211951120f75e645cf5981d8071. Consumes B1 actual moving local paired coefficient source241c6d1111ed1249d9f1d08ceb43e4e2c336720498682a3efdb1be2d8563bf3b §§1–2 and its independently confirmed coefficientwise EMPTY-lower terminal read, original Probe sharp degree1, actual selected fixed L,J plateau and true qL<1 condition. Same undivided massless source Z0, actual unrefitted history and literal B_{j,N}, not a new growing complete F_j profile or positive sea transfer. Provides moving criterion but not actual zero-mode geometry.
+
+Fix physical retained terminal s,d, microscopic a, physical residual scale rho=L^-ceil(sqrt(ceil N^θ)), actual genuine intermediate j>s. Let a_j=a L^(N−j) and B_j=B_{j,N} true raw centered literal composed row (including real wave and actual seam/repair). For one native site y and sign σ, consider the true gauge-singlet sum of three complete coordinate pairs at level j. B1 241c §1 identifies each raw row f_{j,y,a,σ} from the literal intermediate Born source before lower steps by actual Chain, including bounded raw failed-mask complement attached to its actual supplying flag/packing. This is the original unscaled pair reading, no physical extra (1−m) and no independent changing selectors. Take the EMPTY lower complete subset: the final normalized original undivided pair P_{az}(f) (sum colors at that site if only invariant sum has bound). Define
+ Y_f(z)=e^{-b_N(z)} Z0^-1 ∫ P_{az}(f) dμ.
+Exact index4 modulo charge gives Y_f(0)=0 on every admitted field, no p0 division. Here b_N same common mass-only numerical scalar as original Analytic. Actual `Y'_f(0)=a/Z0 Σ_e∫P(e∪f)dμ` where e sums all original bare microscopic signed pairs (including both signs), every term ≥0 by Source§3, repeat slots vanish by true exterior order.
+
+## 1. Actual coefficientwise moving derivative
+Use the exact actual first-birth and specified-label recurrence of B1 241c §§1–2, not differentiation of its evaluated physical bound (3). At first step j→j−1 the degree0 marked pair norm ≤p_j^C, and true coefficientwise degree-one joint mass hit (including emitted scalar) ≤p_j^C G_{1,j}=C p_j^C β_N a_j/β_j by original sharp Probe/Response, actual first raw pair branch and both connected operations. No independent product of event and mass expectations.
+At each lower i+1→i, the degree0 pair source U_i^0≤C p_j^C q^(j−1−i), old numerical zero-mass pair scalar absent (charge two). True exactly-one-global-mass source obeys the coefficientwise specialization of 241c(2), using G_{1,i}=Cβ_N a_i/β_i and one actual pair-root sum plus one marked mass hit. The recurrence and emitted scalar telescoping give
+ ≤C p_j^C β_N [a_j/β_j+Σ_{i=s+1}^{j−1} q^(j−1−i) a_i/β_i].
+At terminal EMPTY-lower scalar read a zero-global-mass pair entry can contribute to degree1 only by joining one actual ordinary mass1 input; by original fixed output finite absolute evaluation this costs ≤C p_j^C q^(j−1−s) β_N a_s/β_s. A pure pair term alone has zero scalar/empty value, as at origin. This terminal term is of the same sum type. Actual β_j/β_i≤C(1+j−i), a_i=a_j L^(j−i), qL<1, and p_i^C≤C p_j^C on this fixed selected plateau after delay. Thus including all emitted scalars once and actual one normalized vacuum, 
+ 0≤Y_f'(0)≤C_{s,d,J,L} p_j^C β_N a_j/β_j.
+B1 explicitly peer confirmed the EMPTY-lower coefficientwise degree1 scope. This is not a pointwise bound on a mass-dependent inverse or a derivative inferred from (3); using the all-positive-global-mass radius statement alone would require retaining its coefficientwise majorant rather than an evaluated bound. Actual complete first marked raw failed owner and original sharp fixed-degree source remain essential.
+
+## 2. Exact native index4 mixed-source trace
+On actual sector S_σ={ν=4σ,dim_C ker D=4}, let K_0 true quaternion dimension2 kernel in chirality σ, S_j=B_j|K_0 and Λ_j=Tr_H(S_j†S_j) (sum of its two quaternion Gram eigenvalues). By U10 2b54 exact true microscopic coordinate inclusion and positive complete kernel volume, for any observed coordinate pair f of chirality σ,
+ Σ_e P(e∪f)=p_* ||f|K_0||_H² .
+This holds without zero-mass inverse or dividing by p0. Other chirality zero, other sectors' complete terms nonnegative. Sum the actual derivative bound over all level-j coordinate sites, both signs, actual finite color/paired dimensions. Genuine lattice site count V_j=(d/a_j)^4, even if growing. We do NOT form the entire profile F_j or assert uniform bound in arbitrary growing exterior degree; only add nonnegative degree-two mixed-source readings with one new pair each. This yields
+ (a/Z0)∫_{S_σ} p_* Λ_j dμ ≤ C p_j^C β_N a_j V_j/β_j,
+ thus
+ (1/Z0)∫_{S_σ} p_* Λ_j dμ ≤ C_{d,s} p_j^C β_N/(a β_j a_j³).
+All norms in literal dimensionless centered B_j row units, not separately physically scaled fields. This is the actual weighted integral of the true zero-mode trace on the original undivided coefficient sector; p0 identically zero there.
+
+On an actual good sector class Λ_j≥(a/a_j) ρ^ν, ν≥0 fixed, the charged pressure coefficient satisfies
+ ρ² a²/Z0 ∫_{good} p_* dμ ≤ C p_j^C (β_N/β_j) ρ^(2−ν) a_j^-2.
+Any actual deterministic known polynomial wave factor can be inserted in the trace threshold and retained in this bound; do not equate physical τ_j² with bare a/a_j without its actual wave. This target is linear trace (one capture direction), not two-plane volume or collective Gram.
+
+## 3. Concrete growing observation scale, and the remaining source
+For any fixed 0<κ<1, choose actual j=j(N) on the same terminal plateau with a_j between fixed ratio multiples of ρ^κ (round to existing scale L, not a new fit), which is admissible for large N since a_N≪ρ^κ≪a_s. Then j−s=O(log ρ^-1)=O(N^(θ/2)), grows but is far below near-micro j=N−O(loglog x). Actual β_N/β_j and p_j^C are at most P_N on the prescribed plateau. For fixed ν<2−2κ the good-pressure upper is P_N ρ^(2−ν−2κ), rapid. Thus a genuine observer at a shrinking PHYSICAL spacing, with V_j growing like ρ^-4κ, is allowed in the normalized sector trace criterion; one can sum its individual local mass derivatives without an uncontrolled growing complete-source normalization.
+
+Together with U10 457f shrinking pair concentration, one may choose κ greater than the small physical localization exponent h and less than one, so a_j smaller than r_N=ρ^h (finer physical observer). This DOES NOT prove any lower on Λ_j for the actual charged zero modes: even a zero space localized in a larger ball can fluctuate/cancel below this observer scale. Near-micro reconstruction and current-level effective guarded source only apply much finer than j here. Remaining genuine same-history geometric trace floor or original undivided p_* weighted exceptional bound is required. No moving positive-mass/zero-mass limit interchange, no arbitrary coherent/adaptive extra source, no cutoff score.
+
+Signed NP.

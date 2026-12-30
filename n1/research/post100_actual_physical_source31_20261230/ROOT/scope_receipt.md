@@ -1,0 +1,6 @@
+# Source31 exact scoped reviews
+
+- 3d248 actual local proof patch/IMS: U13 and D01 ACCEPT. 82f guarded direct current-gradient count: B1 ACCEPT. 7604 hard-only variational improvement independently B1 and D01 ACCEPT, sharper stated additive error with extra genuine Gårding path source. a257 selected polynomial native Weyl rate and high band: NP ACCEPT; the high entropy bound was already accessible crudely, not a new low-band closure.
+- 6264 conditional isolated-height polynomial receiver and e75c unique deep height no-count: author source pending separate peer at this intake, not general independent-height absolute estimate.
+- 899c NP author actual local undivided strong-face leverage U10 ACCEPT;1526 actual moving linear trace B1 and U10 ACCEPT. U10 2b54 direct linear trace and 457f shrinking physical support under genuine quantitative Prop1 uniform source: NP ACCEPT. No actual observer visibility proof.
+- bdb18 strong-action-rich subclass original numerical beta slope superseded by 882f erratum, NP independently ACCEPT corrected threshold. Historical 833f remains exact with adjacent correction pointer; no class probability outside the strengthened actual conditions. Root rational arithmetic check only.

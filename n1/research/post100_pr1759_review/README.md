@@ -1,0 +1,7 @@
+# PR 1759 exact source intake: forward spectrum from mixed charge algebra
+
+Original Guo Shaoyang / OpenAI GPT-6.3 Astra proof head c9e86260fe030267b754aea230dacd4359c56a30. Root verified all 24 original non-index Git blobs, all 22 SHA256 entries, and the original source-only verifier on the exact prior dependency chain: 2328 project modules, 41 new declarations, kernel client 8b47f6cdb255b9c163554cdb6f8b12fe4449480497a4407f0e9126b60fc34a23. Author reports fresh kernel replay; root did not independently replay the full kernel.
+
+Scoped review: the original dotted-charge pairing has the minus sign; ConeIdentity uses the partner adjoint identity twice to get the positive Gram of the dotted vectors plus the transpose of the undotted Gram. ConeFuture uses transpose positivity, not an incorrect untransposed matrix equality. Exact finite algebra examples check Gram-plus-transpose positivity and determinant/forward cone. ConeSymbol uses universal spectrum support by Fourier injectivity rather than assuming cone support; small-cell unit-vector expectation control works with the global multiplier bound and compact support, and ConeSupport removes the compact restriction after the local partition. The spectrum clause and three original charge hypotheses, 47 retained fields, and conditional sharp conclusion are verified by the source verifier.
+
+Source intake only: current continuum charge realization, actual sector and other hypotheses still required. No frozen score change.

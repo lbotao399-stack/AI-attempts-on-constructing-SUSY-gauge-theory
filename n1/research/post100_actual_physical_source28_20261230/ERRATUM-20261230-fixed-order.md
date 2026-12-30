@@ -1,0 +1,3 @@
+# Adjacent scope clarification: source28 matched tree vs selected schedule
+
+The 460ab/f421 matched TREE coefficient belongs to the original fixed-four Tangent/Isometry analytic specialization. On the actual increasing fixed-J interval, centered alias algebra remains valid with \(m_{\rm box}=J-1\), but numerical TREE constants need their own same-order transfer. See [exact author clarification](../post100_actual_physical_source29_20261230/U13/U13-1716-actual-fixed-four-versus-selected-centered-order-scope-clarification-dec30.md). The original source bytes and original SHA256 manifest are preserved. No assessment relied on treating these orders as identical.

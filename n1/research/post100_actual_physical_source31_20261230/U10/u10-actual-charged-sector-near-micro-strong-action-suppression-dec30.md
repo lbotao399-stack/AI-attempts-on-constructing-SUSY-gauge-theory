@@ -1,0 +1,22 @@
+# Actual charged index-four pressure suppression on a near-micro strong-action class
+
+Source-only. Exact original U13 strong-face tilt 5fc22ccc (and 9061b428 §2–4 local differentiated spurion for true deterministic face roster B of poly(N) size), NP undivided charged local trace producer899c88b3, exact bare near-sharp action833f5d93. This is a quantitative actual subclass suppression, not a proof that all hidden charged kernels meet it.
+
+Use original bare fundamental Wilson E_p=1−Tr_fund(U_p)/2 = r_p²/2 in its literal chord convention, real physical inverse coupling beta_N and actual raw weak threshold t_N of Startup. The exact strong-face tilt of 5fc22ccc is
+  Z_B=exp[(15/16) beta_N sum_{p∈B, r_p≥8t_N} E_p].
+It is polynomially many true deterministic candidate faces before draws, not chosen adaptively from fields, and supported on actual failed raw owner for each strong face. The original absolute source reserve allows coefficientwise all global mass names and one local xi (9061 §2); labels and owner/masks remain. The derivation in NP899c88b3 uses this exact coefficientwise bound, so for any such roster B (not just a singleton p), the SAME one scalar compensated derivative yields
+  Z0^-1 integral_{C} Z_B p_* Tr_C(P_x E0) dmu <= P_N,
+where C={|nu|=4,dim ker D=4}, and E0 is exact zero projection. Indeed [z]Y_{x,B}(0)=a/Z0 integral Z_B sum of true microscopic site-pair+all-global pair coefficients, >= a/(2Z0) integral_C Z_B p_* Tr(P_xE0). 9061 per-roster absolute mixed majorant <=P_N rξ aρ at radius2ρ allows extraction at z=0, giving upper P_N a after undo. No moving mass law ratio, no conditional p0 measure on C. All polynomial roster constants must be those of original delayed strong source, with fixed polynomial class chosen before cutoff. This is precisely the local coefficient result 899c88b3 extended to its original permitted finite roster, not a product of independently averaged tilts.
+
+Choose true deterministic translation-covariant candidate halos B_x of at most poly(N) microscopic faces (e.g. fixed polynomial radius in beta_N) around each x, with same original complete strong-source candidate registration; use one such roster per estimate, do not introduce a single giant simultaneous marker set of volume V. Let
+  A_x={sum_{p∈B_x,r_p≥8t_N} E_p >=E_*}.
+For every fixed x the preceding same coefficient bound yields
+  Z0^-1 integral_C 1_Ax p_* Tr(P_x E0) dmu <=P_N exp[−(15/16) beta_N E_*].
+By nonnegative finite sums over the original V=(d/a)^4 sites,
+  integral_C sum_{x:A_x}Tr(P_x E0) dΠ_N
+    <= C_d P_N rho² a^-2 exp[−(15/16) beta_N E_*],
+where dΠ_N=ρ²a² p_* dmu/Z0 on C. Hence for ANY actual subclass in which sites satisfying A_x carry at least a fixed trace mass γ>0, its full p_* pressured measure is bounded by γ^-1 times this RHS. The same holds if γ has only polynomial or fixed inverse-rho loss with corresponding rate accounted. No proof of the event probability from global bare action or division by a volume-small Z0; the actual positive mixed source bound pays the normalization.
+
+On the original selected running beta_N/log(1/a)→11/(3π²) (same deterministic action convention in833f5d93, original Start/common running). Thus for fixed E_*>32π²/55 the exponential wins the a^-2 density, since (15/16)(11/(3π²))E_*>2. This is more than subexponential rare relative to a^-2.
+
+The existing exact deterministic global index action833f5d93 gives for |nu|=4 the total fundamental Wilson energy sum E_p >=2π²/e. Since 2π²/e>32π²/55, a genuine topological localized-action source on a poly(N) halo would suffice. For example if the actual field has sum of E_p on B_x >=2π²/e−o(1) at sites carrying a fixed fraction of kernel trace, and the weak subthreshold sum is o(1) (guaranteed by |B_x| t_N²=o(1), since r_p<8t_N gives E_p<=32t_N² each), then choose fixed E_* strictly between these constants and this subclass is suppressed rapidly. This hypothesis is a local action statement in the actual raw plaquettes, not a new independent topological charge fit. The global deterministic action bound alone cannot assert it: neither shrinking physical pair concentration457f73a2, nor local Gårding threshold0f3a099b, ensures this sharp local energy on a near-micro polynomial halo. At a shrinking physical ball of radius rho^h the microscopic face count is exponential; total thermal action is extensive, the poly(N) tilt roster does not cover it. Relative topology and localization of a sufficiently large strong action remain unpaid for the complement. No score.

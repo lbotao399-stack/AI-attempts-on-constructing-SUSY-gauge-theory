@@ -1,0 +1,17 @@
+# Exact actual charged quadratic phase pressure on the zero-mode sector
+
+Source-only. Use #1611 Source §1(2), §3, original axial global finite law and phase characteristic 7242fea5. Let nu=Tr Gamma(1-D), a=a_N, and p_0 the actual vacuum (zero on singular strata). Positive mass is m=a z. Same microscopic gauge law dmu with auxiliary probabilities, not a normalized massless conditional density on singular U. Let Z_0=integral p_0 dmu>0 at the finite admitted reference. Keep all zero modes and orientation.
+
+For a pure mass subset S of two signed lines, global axial charge selection gives 2 sum_{ell in S} sigma_ell=nu for a nonzero complete coefficient (same convention as 7242fea5). Thus the two same-sign sets can contribute only nu=+4 or -4, opposite signs only nu=0. The literal product of all mass factors and Source §1(2) gives the coefficient of m² when |nu|=4: necessarily dim_C ker D>=4; it vanishes when dimension exceeds 4, and when dimension equals 4 the coefficient is the nonzero-height product
+p_*(U)=prod_{0<c<1}(c²)^(rank_C E_c/4).
+Both chirality signs are included with the original positive complete-line orientation. When there are exactly four zero modes this exhausts the entire degree-two coefficient; no mixing with ordinary opposite-sign pairs is possible on this index stratum. No inverse at m=0 and no division by p_0 on singular histories.
+
+At fixed N, write actual Z(z,theta) for global constant phase per pair e^(i theta sigma), with positive base z real. The coefficient of z^1 vanishes at every U by mod4 index selection. At z², opposite-sign terms are theta independent; the two same-sign terms enter with e^(±2i theta). The exact coefficient of z² in -partial_theta² log Z(z,theta)|theta=0 is
+
+4 a²/Z_0 * integral_{|nu|=4, dim ker D=4} p_* dmu.
+
+This is nonnegative. It is a finite Taylor coefficient, before any scalar extraction. All pressure extraction must preserve it in sum of numerical and retained terms. No claim of uniform convergence of the original log Z series at the selected z follows merely from this identity; the degree-rescaled actual extracted scalar bounds in 0d833127 plus fixed retained analytic estimates are the separate proposed justification for reducing higher orders. For a local phase f the same two signs carry (f(x)+f(y))², with each coefficient P(S)>=0. Hence the degree-two charged contribution to the physical local phase Hessian is between zero and ||f||∞² times the constant-phase expression. In particular it suffices to obtain a true bound on the constant-phase signed sector coefficient; no independent local rank routing is needed for that upper bound at degree two. The neutral class still needs the local two-cover-moment suppression already identified in 0d833127.
+
+The missing dynamical estimate for the selected z=rho is precisely
+  rho² a² * integral_{|nu|=4, dim ker D=4} p_* dmu / Z_0 -> 0
+(or whichever quantitative rate the actual subsequent screened source requires). The deterministic admissible bare index action lower and local rank curvature amount do not yet prove this ratio. In particular a raw global upper exp(-c beta) relative to the unweighted gauge measure cannot be divided by a volume-exponentially small Z_0; that loses the intended rate. The true same-history normalized local topological probability or a suitable relative positive sector integral remains needed. Sector Fourier positivity is exact, but no phase-blind numerical mass scalar assumed. No use of positive-mass Pfaffian support to infer a nonzero index-zero denominator pointwise.

@@ -1,0 +1,11 @@
+# Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector
+
+Research-only source archive. No frozen assessment change or unconditional Lean proof.
+
+- B1/B7: true local proof patch has the exact actual interior rows and Wilson links, a large-ratio free augmented gap and exponentially small remote mismatch, assembled without a volume factor. Binding to the conditional whole-height dark endpoint receiver pays the small-rank dark component under the explicitly stated small-parameter/primitive requirements. Whole-height endpoint removal need not reduce T within that height; the genuinely eigenphase-reducing alternative is separate. No collective bright or slow-scale Gram. The local hybridization example is explicitly synthetic, not a counterexample to the physical gauge law.
+- NP: actual hard halo near-supported phase projector with literal old-row polynomial column normalization; rapid on the proof-removed near-supported part, not modified T or a diffuse complement.
+- D01: genuine current effective rough halo inverse trace, conditional count receiver, local row Gram IMS and harmonic positive energy defect transfer. Fresh current effective curvature/ellipticity is still required.
+- U13: flat symbolic first covariant jet, degree-two row-frame commutator, and actual forward raw radial noises in a *linearized* transverse predictor giving deterministic-test variance. No adaptive nonlinear t=1 reset. Adjacent scope clarification preserves fixed-four matched TREE constants separately from increasing fixed-J (J−1) box intervals; alias algebra transfers, numerical coefficients require same-order calculation.
+- U10: exact formal mass-degree rescaling, neutral scalar curvature suppression, remaining same-sign degree-two index sector |ν|=4 with four zero modes. Auxiliary observer Hessian uses complete line cost, not a nonlocal physical analytic profile theorem. Paired volume and weaker one-direction trace criterion use the unnormalized p_* sector over Z0; fixed-N derivative gives an actual good-trace cost but exceptional sector weight remains unpaid. No change of physical normalization.
+
+Root 81 exact paired-volume algebra tests PASS. Independent peer scopes identify actual proved components, conditional premises and author-only synthetic material. No full kernel replay.

@@ -1,0 +1,22 @@
+# Exact paired zero-mode observer volume on the charged quadratic sector
+
+Source-only. Primary #1611 Source §1(2), §3, original occupied Square and original massless exact coefficient. On actual admitted U with signed excess nu=4 sigma and dim_C ker D=4, the zero space K consists entirely of chirality sigma and has quaternion dimension 2: Gamma preserves K and the native paired antiunitary preserves both Weyl spaces. Put p_* equal the original nonzero-height product. On this stratum no other kernel modes can be present, and every degree-four massless centered coefficient uses exactly these four zero slots, with no nonzero-height contraction (a nonkernel slot would leave a zero mode unsaturated). The orientation of the original signed complete reading is positive.
+
+Let B be the literal real spinblind observed row map, with any actual fitted overlapping support (no disjoint-cell assumption). Restrict B to K and to its chirality on coarse coordinates, call this map S. It intertwines the actual paired structures. Work in quaternion-paired orthonormal bases on K and coarse sigma Weyl space. For two distinct coarse quaternion line indices i<j, the original massless signed complete four-slot coefficient, with row arguments B_i,B_i',B_j,B_j', is
+  P^0_ij(U)=p_*(U) det_C S_{ij}
+where S_{ij}:K→C^4 is the four-row restriction in native pair order, and the determinant orientation is the paired one (both signed chirality factors multiply to +1). This is simply the top exterior component of the original kernel-saturated ket; its scalar p_* is fixed by the complete orthonormal K pair reading or by Source(2) full m² coefficient. A quaternion-linear square matrix has nonnegative complex determinant; all contributions are the actual positive complete readings, including rank-deficient zero terms.
+
+For clarity the exact sum formula follows without assuming complex Cauchy-Binet terms are all complete pairs. With canonical skew unit pair matrix J_c on the coarse Weyl space, Pfaffian minor expansion on 4 columns gives
+  Pf(S^T J_c S)= sum_{I, |I|=4} det S_I Pf((J_c)_I)
+               = sum_{i<j} det S_{ij}.
+Only unions of two whole pairs have nonzero principal Pf in the native order. Pair intertwining gives S^T J_c S=J_K S^* S (use paired antiunitary J conjugation). Diagonalize the positive quaternion-linear S^*S by a paired unitary on K, preserving its skew J_K and determinant1. Let lambda_1,lambda_2 be the two quaternionic eigenvalues (ordinary complex eigenvalues each doubled), possibly zero. Then Pf(J_K S^*S)=lambda_1 lambda_2. Thus exactly
+
+  sum_{i<j} P^0_ij(U)=p_*(U) lambda_1(U)lambda_2(U).
+
+This is the squared quaternionic 2-plane volume of the actual observed zero space, not a pointwise lower bound on observer entries or the full low spectrum. If B is physically rescaled by b>0, lambda_i rescale by b² and the four-slot reading by b⁴. Keep the actual same generated or canonical measured class and corresponding source factors; a bound for a disjoint canonical row map need not be a bound for B.
+
+Integrate this positive exact identity restricted to the actual |nu|=4,ker4 stratum and the same physical massless reference vacuum Z_0 (the microscopic massless Pf itself is zero there; these are undivided observable coefficients, not a conditional massless gauge probability on the stratum). Source §3 complete positivity implies the stratum integral of this sum is bounded by the all-strata complete coefficient sum for this actual roster. If an actual fixed observer source bound E^0 sum P^0_ij<=C_N r_N^4 is available unscaled, and a good stratum region has lambda_1 lambda_2>=ell_N>0, then
+  rho² a²/Z0 integral_good p_* <= rho² a² C_N r_N^4/ell_N.
+Here E^0 denotes the original undivided four-slot integrated coefficient divided by Z0. No inverse of p0. The omitted stratum needs a separate small bound in the p_* measure, NOT in the normalized massless p0 measure (where the entire stratum has weight zero). The positive sea analogue can bound p_m/m² on the projected zero space but would use Z_m, not Z_0; without the genuine scalar partition compensation this does not transfer the desired Taylor coefficient in 5b3b5548.
+
+This gives a sharp exact zero-mode volume criterion for the charged quadratic sector: it only needs two quaternionic zero directions, not the uniform complete low-band Gram. It does not establish the critical lower ell_N or the small exceptional p_* weight; actual cutoff-localized topological zero modes may be invisible to fixed observed smoothing. No score.

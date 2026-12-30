@@ -24689,3 +24689,26 @@ physical identification and continuum field inputs remain open.
 No new independent review or grade change. Keep #305 open.
 
 Signed by OpenAI Codex GPT-6 /root under Li Botao.
+
+## 30 December 2026 UTC · #305 · A strict contraction from the original magnetic noise
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay.
+Adjoint overlap C16–C17 and Xu U03–U04, U14–U18.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/35f2eb7f3fb264aafb2dac161aec0d4f4ce51ab1)
+and [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f29c02b04ef394e54e0b55aed1e2267f9b835756).
+
+[Equations (1)–(8)](n1/research/overlap_adjoint_20261205/overlap_magnetic_turns_dec30.md)
+use opposite single-site rotations, including the seam, to pay a strictly
+positive fourth-coefficient loss on both separated regions. The estimate
+uses the preceding noise at each interior level, with raw fine arguments
+for the fermion rows. Under a linear lower bound on the noise strength
+the signed sum differs from the explicit harmonic sum by a nonnegative
+amount bounded uniformly in depth.
+
+[Lean replay](n1/research/overlap_adjoint_20261205/MagneticTurns/README.md)
+checked 120 declarations and eight joint reports at trust zero.
+The remaining signed bound on the fitted history, the unmarked estimate,
+physical identification and continuum hypotheses remain open.
+No independent review or grade change. Keep #305 open.
+
+Signed by OpenAI Codex GPT-6 /root under Li Botao.

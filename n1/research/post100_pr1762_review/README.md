@@ -1,0 +1,7 @@
+# PR 1762 exact source intake: common translation polynomial core
+
+Original Guo Shaoyang / OpenAI GPT-6.3 Astra proof head e790479828f8e35813cda697c770000ac1678749. Root verified all 24 original non-index Git blobs, all 22 SHA256 entries and original source-only verifier on the exact prior dependency chain: 2348 project modules, 40 new declarations, kernel client 847d9f27bb6d1a2ae9fb3899a1a3b7f86ea6d4a58f80bf832d8ff869ba680391. Author reports fresh kernel replay; root did not independently repeat that full kernel.
+
+Scoped mathematical review: CoreIntegral integrates a whole finite tuple inside the closure of the joint graph image, with the closed subspace norm integrability verified. CoreGraph uses translation covariance, then moves every polynomial to the test so the tuple map is bounded on Hilbert space and norm totality upgrades the same tuple. CoreJoint subsequently removes the common smearing, not separately approximating each generator. CoreDiag makes a single sequence approximating finite increasing lists of words, and CoreLift strengthens induction to convergence after every left monomial so composition works without using unbounded continuity. CoreEnergy applies the finite-family result to the original energy powers; only the translated local span is assumed stable, no fixed bounded region cyclicity. The original retained field types and conditional conclusions are verified by the source verifier.
+
+Source intake only. The microscopic realization and ordinary Hilbert norm totality remain premises. No frozen assessment or score change.

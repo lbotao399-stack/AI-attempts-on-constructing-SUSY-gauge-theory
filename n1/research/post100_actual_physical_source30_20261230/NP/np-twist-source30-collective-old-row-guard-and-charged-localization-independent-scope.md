@@ -1,0 +1,30 @@
+# Source30 signed exact scientific scope map
+
+Signed NP, Dec 30. Same OpenAI-family independent static review where identified, otherwise explicitly attributed author/peer status. Parent replay separate. No physical gate or score.
+
+## Actual rank-free collective and other endpoint receivers
+- NP 44be2999f0d504b942a828792abc4f76902e7d2903ae20ca957e7af673853bdb (B7 independent narrow ACCEPT, D01 peer requested): actual 7874 full native reconstruction applied to ENTIRE E dark Gram projection Q, hence global P_good Q op small without TrQ. Split row BEFORE right native height, fE_c=(fQ)E_c+(fG)E_c; right E_c families orthogonal regardless Q commutation. Original native K diagonal and fixed-profile rank update pay actual literal B_s dark endpoints from E B_sQ HS²≤Pa[ε+(ν+χ)²], no native rank cap. Common q on ran CG gives fG=qCE and all fG E_c=qCE_c; no grouped independently resolved covariance estimate on dense adaptive bright q, no physical Q quotient.
+- NP 359fbcd324ac65a10b357695f19ed87e01d2cd48ee7265cc94d94e460be0029a (B1 now independent narrow ACCEPT, supersedes source29 peer-pending status): true shrinking hard bare/noise halo spectral-weighted trace and volume, phasewise near-support Q threshold δ=a² ε^-1/2. Literal B_s row square ≤Pa√ε, fixed source rank completion / internal H paid, no modified T columns or complement diffuse. No native rank restriction.
+- B7 2e22f1d348613d0f773e6b0c6d48211bb365338782d67ebc0f466200cba85827 NP narrow ACCEPT: grow within-height/phase dark native trace class M_N≤ρ^-A or exp(c_*Q_patch/R³), c_*<2c, choose smaller ν. Same trace estimate and fixed PROFILE rank completion, no rank prevalence or full native class.
+- B7 64df162afd6c22f7bf63c6a926e3af0b80bdb58148ffbba8a1f97eb80872bed7 NP narrow ACCEPT: actual guarded r=fG_g^-1,q=τ⁴rA†, exact single row fE_c=qCE_c+rP_H E_c+(rH_m−qCD)E_c for every original height. True literal dense moving column envelope after q/τ conversion a_j^(5/2), √a_j row; kinetic b and halo row rapid with finite rank completion, optional dense guard difference absolute only not a-times-rapid. Main grouped covariance unpaid.
+- B7 25f84bbf159653eed5840d645fde8e2c629d8a9cc30dc84437370f820c464630 author-only logical synthetic obstruction, not independently reviewed by NP at freeze; apparent local bright coherent diffuse column + odd moment counterexample is not actual Wilson law.
+
+## Actual near-micro guard
+- B1 b5c652ee9ce4d87f952024abe968dbb139f8090d229226af94173f4a77824e57 NP ACCEPT: arbitrary-vector D chirality block identity and actual patch row/column assembly, G=D†D+C†C+P_H has positive poly(R)^-1 gap, true diagonal guard and locality via weighted inverse. No physical new sea.
+- B1 007b473fe56a347535774fa7522149ad3aa46698bd238c5019e18574285a9693 NP ACCEPT: actual A=C(1−D), H_m numerator exactly, G_g gap cP^-2 min(1,τ⁴) and guarded Woodbury positive; guard removal middle inverse may diverge, so no unguarded global locality or pressure match.
+- B1 a32896890c4380fe1ca4968540d7997ffbc7333f3f524b25c1cca5c737bf46c4 NP ACCEPT: local test Δ=L_g−L PSD≤I, one G0^-1 quadratic form Cauchy, local block Cauchy and actual 9061 joint rare local H_m^-1 form pay with true guarded kernel envelope. Δ²≤Δ, per-coordinate mean-square and normalized per-site trace only.
+- B1 f654e524c506f728872d3ac80ea9ed01a5c0c308609ea732d4724dc58ca71b39 and 663fecb7a98868fce2e9e7305df78f992987bafb6a0d4b6b5660f70fe2d3d039: U13 independent narrow ACCEPT per parent; full rare exponent via exact halo middle operator identity, actual effective-low relative spectral-weighted trace on same sea. No NP duplicate review asserted; no global UV volume or effective reset.
+
+## Original predictor and nonflat source (attributed status, not duplicate NP review)
+- D01 2f75d1a089710eea283feb02964587cb203eb4bcb7435c4e5be7bd00b1968b57 B1 narrow ACCEPT per parent, true flat transverse RESET coupling with actual quadratic raw noises, not arbitrary fixed-noise gauge trajectory or nonlinear effective operator.
+- D01 6b2b9dc82868899d261439a77e9c07c8200a81f773d3e1b8729e6c1cef504f72 peer pending at freeze, actual nonflat local radial noise drift/protected literal row loss, no deterministic inherited curvature reset.
+- U13 313d050eac7188150a9b4eee5f39c7e6e5c20bb5392524578b25e7ed0ca87420 peer pending, actual near-micro nonflat covariant row and soft guard local transfer, not scalable all-depth reset.
+- NP 2e7d8fbd3afdd88e802ccd1e45770ef64a6f285a10101b67e9cb408c0bb4cb30, independent B1 receipt f6414eb23a5abb00b9340f96258b211a144a96edbb3dc9835fb4cc01bb06bd48 and source28 scope: actual diffuse bare-native prefix global action/halo, no prevalence. Selected m_box=J−1 correction6cc applies.
+
+## Charged pressure spatial source
+- U10 9450252f322d6b7a28bf409f50a11a0bf7375c4beb0e853dc50be272875f7702 NP ACCEPT conditional true original separated physical two-label/actual raw route: symmetric positive same-sign mass-pair endpoint measure, ordered raw pair double source equals 2∫fg dM; fixed physical separation compact cover gives rapid Pρ² off diagonal, no shrinking rate.
+- NP 2631024cffa32e05d07c683c6dd8fd842708d8a1e2128dcc86306378ae4841c3 independent U10 narrow ACCEPT: normalized sector pair law d_ij=h_i h_j−|r_i r_j†|² on actual quaternion ker4, marginal ν(A)=Tr_C E0P_A/4, subset paired volume ≤ν(A)^2. Near-diagonal µ forces one common small physical r-ball containing ≥1−γ of entire kernel trace via shell argument, not just an endpoint. Actual undivided p_* coefficient measure weighted complement rapid for each FIXED r,γ under 9450; no relative p_* prevalence or shrinking localization.
+- U10 0f3a099b72a8881077f2543125a4dd11fd401576f7b80c9e73bb6edb81cf4ffe NP ACCEPT: true local native Gårding/Sobolev cutoff gives actual localized zero mode requires fixed positive local curvature-square action; no sharp instanton coefficient or normalized sector occurrence.
+- NP 899c88b3b768db0dadfdf912e7e68fc91859455e59e9623c0e3174d1bb3ca70f new undivided local rare coefficient reserved next packet, independent U10 now ACCEPT.
+
+All same-law and physical source caveats retained; no score.
