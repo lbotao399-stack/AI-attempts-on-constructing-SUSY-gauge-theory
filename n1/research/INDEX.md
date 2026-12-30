@@ -42,6 +42,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/e10_actual_reference_isolated_tree_eq_20261228`](e10_actual_reference_isolated_tree_eq_20261228) | 6 | E10: actual retained reference and first isolated nonlocal Eq source |  |
 | [`n1/research/e10_local_polynomial_typed_contact_recursion_20261228`](e10_local_polynomial_typed_contact_recursion_20261228) | 9 | E10: canonical one-local equation / physical velocity source recursion |  |
 | [`n1/research/flat_compact_gauge_response`](flat_compact_gauge_response) | 7 | Twenty curvature responses of the whole compact Wilson step at the flat field | #44 |
+| [`n1/research/flux_real_time_20261230`](flux_real_time_20261230) | 8 | Five abstract real-flux analysis modules (and one independent Gram lemma) |  |
 | [`n1/research/gap_of_theory_20261227`](gap_of_theory_20261227) | 218 | From the claimed properties of N=1 SU(2) SYM to a mass gap |  |
 | [`n1/research/intrinsic_covariance_20261125`](intrinsic_covariance_20261125) | 16 | Intrinsic linear covariance and complete local mass sources |  |
 | [`n1/research/joint60_20261209`](joint60_20261209) | 12 | Complete Wilson defect and separated overlap Wick excess |  |
@@ -62,6 +63,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/lean_h1_physical_threshold_independent_scope_20261230`](lean_h1_physical_threshold_independent_scope_20261230) | 5 | Independent exact source and statement replay for PR #1709 |  |
 | [`n1/research/lean_h1_sharp_heat_tail_20261230`](lean_h1_sharp_heat_tail_20261230) | 23 | Strict decay and arbitrarily slow tails at the energy threshold |  |
 | [`n1/research/lean_h1_vacuum_identification_20261230`](lean_h1_vacuum_identification_20261230) | 30 | Vacuum identification of local point fields |  |
+| [`n1/research/lean_h1_vacuum_stress_20261230`](lean_h1_vacuum_stress_20261230) | 21 | One vacuum measurement per radius for the stress normalization |  |
 | [`n1/research/limit_form_general_20261230`](limit_form_general_20261230) | 5 | Limit of energy-bounded forms: general functional-analysis subset |  |
 | [`n1/research/mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`n1/research/mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
@@ -384,6 +386,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_conditioned_observer_20261229`](mass_gap_u07_conditioned_observer_20261229) | 83 | Reading the low modes after conditioning on occupied fermion pairs |  |
 | [`n1/research/mass_gap_u07_cross_family_decision_20261230`](mass_gap_u07_cross_family_decision_20261230) | 4 | U1.U07: cross-family ACCEPT at 3/4, on the reading that the observer may move with the cutoff |  |
 | [`n1/research/mass_gap_u07_exact_low_transport_20261229`](mass_gap_u07_exact_low_transport_20261229) | 95 | Exact low reconstruction and finite-range readings on the same sea history |  |
+| [`n1/research/mass_gap_u07_odd_source_band_rank_20261230`](mass_gap_u07_odd_source_band_rank_20261230) | 48 | How many modes must a physical reading retain? |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_20261229`](mass_gap_u08_filtered_exterior_rows_20261229) | 32 | Resolving spectral endpoints of the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_independent_replay_20261230`](mass_gap_u08_filtered_exterior_rows_independent_replay_20261230) | 8 | Independent filtered exterior endpoint scientific scope and original strict replay for #1716 |  |
@@ -493,7 +496,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8825 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 8839 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_connected_scalar_and_chiral_windows_20261230`](overlap_connected_scalar_and_chiral_windows_20261230) | 66 | Connected scalar tails and chiral windows in the adjoint overlap construction |  |
 | [`n1/research/overlap_contact_is_lower_20261230`](overlap_contact_is_lower_20261230) | 4 | The contact terms of a `Raw` field are subtractions of dimension at most its own |  |
@@ -598,7 +601,9 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_odd_locality_20261230`](overlap_odd_locality_20261230) | 47 | Odd locality from even locality, supersymmetry and the invariant line |  |
 | [`n1/research/overlap_order_integration_review_20261229`](overlap_order_integration_review_20261229) | 4 | The integration step at any fixed order, read against November |  |
 | [`n1/research/overlap_ordered_charge_products_20261230`](overlap_ordered_charge_products_20261230) | 60 | Ordered products of localized charges on the original local domain |  |
-| [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 51 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_quantum_supercharge_rigidity_20261229`](overlap_quantum_supercharge_rigidity_20261229) | 58 | The higher quantum supercharges are fixed by the first one |  |
+| [`n1/research/overlap_sector_operators_20261230`](overlap_sector_operators_20261230) | 85 | Operators and positive functionals in a mixed vacuum |  |
+| [`n1/research/overlap_sector_values_20261230`](overlap_sector_values_20261230) | 107 | Vacuum purity and chiral moments |  |
 | [`n1/research/overlap_spacetime_mixing_20261230`](overlap_spacetime_mixing_20261230) | 45 | Spacetime mixing and clustering of local field products |  |
 | [`n1/research/overlap_spectrum_condition_20261230`](overlap_spectrum_condition_20261230) | 24 | The forward spectrum condition from the mixed charge algebra |  |
 | [`n1/research/overlap_spinor_trace_recovery_20261230`](overlap_spinor_trace_recovery_20261230) | 39 | Stress traces, symmetry and conservation from the two spinor traces |  |
@@ -654,6 +659,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source62_20261230`](post100_actual_physical_source62_20261230) | 23 | Actual physical sources 62 — native constructor and marked forced-region receivers |  |
 | [`n1/research/post100_actual_physical_source63_20261230`](post100_actual_physical_source63_20261230) | 25 | Actual physical source work after Map 1.40 — packet 63 |  |
 | [`n1/research/post100_actual_physical_source64_20261230`](post100_actual_physical_source64_20261230) | 31 | Actual physical source work after Map 1.40 — packet 64 |  |
+| [`n1/research/post100_actual_physical_source65_20261230`](post100_actual_physical_source65_20261230) | 37 | Actual physical source work after Map 1.40 — packet 65 |  |
 | [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
 | [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
 | [`n1/research/post100_pr1690_review`](post100_pr1690_review) | 8 | Independent GPT-family formal scope review of #1690 |  |
@@ -676,6 +682,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/schwartz_kernel_20261230`](schwartz_kernel_20261230) | 26 | Standalone Schwartz products density and kernel theorem |  |
 | [`n1/research/sector_root_20261230`](sector_root_20261230) | 1 |  |  |
+| [`n1/research/sector_vacuum_20261230`](sector_vacuum_20261230) | 1 |  |  |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |
 | [`n1/research/shaoyang_b08_denominator_20261201`](shaoyang_b08_denominator_20261201) | 16 | B08 denominator: correlated-history correction and inverse-tail boundary |  |

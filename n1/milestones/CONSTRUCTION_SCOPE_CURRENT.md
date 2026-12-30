@@ -1,0 +1,43 @@
+# Current construction scope (map 1.40.0)
+
+**Documentation clarification only.** The [reviewed assessment](assessment.json),
+[ledger](ledger.json), [atomic acceptance criteria](catalog.md), and the
+[map 1.40.0 publication (PR #1634)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1634)
+are authoritative. This note does not revise their criteria or award credit.
+
+The adjoint-overlap route has reached **100.00/100 (main-only 100.00/100)**:
+all **103/103 atomic gates** are recorded complete, with 100 completed-weight
+points and no partial credit. In the frozen map's precise scope, this includes
+the interacting selected continuum source hierarchy, reconstruction, and
+conserved renormalized supercurrent and charge algebra on their reviewed
+domains. The arguments use the assumptions and source contracts identified in
+their respective acceptance records, including the November 2026 manuscript.
+The score records internal reviewed mathematical arguments; it is not itself
+external peer review or a fully formalized, unconditional construction proof.
+
+The last gate, D01.2, uses the reviewed common sequence of positive residual
+gluino masses tending to zero, with the mass-specific subtraction on that
+sequence. It is not a proof of the sharp comparison at exactly zero bare mass.
+See the [decision and its limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1628#issuecomment-8190365586).
+
+## Reading the generated map
+
+The generated [map README](README.md) retains legacy narrative and historical
+work packets. In particular, its sentence that the existing E identities do
+not yet give a conserved supercurrent or a charge algebra is stale for the
+completed adjoint-overlap assessment. The adjoint-overlap entries in its
+“next work packets” table are historical, not remaining obligations on this
+frozen map. Work on the Wilson–Majorana and native routes is assessed
+separately. The original generated files and independently reviewed
+generator are preserved byte-for-byte.
+
+## Separate mass-gap target
+
+The map's completion target excludes a mass-gap theorem, confinement, an exact
+condensate value, and classification of every vacuum. The
+[independent H1/U1 audit](../research/mass_gap_h1_u1_progress_20261228/README.md)
+tracks the stronger actual lattice-to-continuum source-input discharge and
+unconditional mass-gap application; see its
+[current scorecard](../research/mass_gap_h1_u1_progress_20261228/SCORE.md).
+Completion of the scoped construction map does not imply completion of U1,
+nor may credit from one ledger be silently transferred to the other.

@@ -62,9 +62,10 @@ fixes `α + β`, not `α`. One operator with more letters, such as `(b·b)²`, o
 | One-loop condition on `F_{AB}(b)∂_1c^A∂_2c^B`, for every simple `g`, seen on the Cartan subalgebra | written proof in [exponents.md](exponents.md) |
 | Its solutions and the affine exponents | written proof for classical types, literature for one root length, ranks modulo a prime for `G_2`, `F_4` |
 | Closed formula for the closed words with `2k` ghosts on the Cartan subalgebra, SU(N) | written proof in [exponents.md](exponents.md) §4. The bilinears are given there in closed form (8). That their products span the closed words is proved degree by degree with a rank computation, for `N ≤ 8` and the degrees listed, not in general |
-| For SU(N) the bilinears of (2) and all their products are classes of the one-loop page in full colour | written proof, Proposition K in [exponents.md](exponents.md) §4, with the theorem of Loday–Quillen and Tsygan, and a direct computation for SU(3), `w ≤ 3`, and SU(4), `w ≤ 5` |
+| For SU(N) the bilinears of (2) and all their products are classes of the one-loop page in full colour | written proof, Proposition K in [exponents.md](exponents.md) §4, with the reduced graded cyclic homology of a free supercommutative algebra and the [relative cyclic clarification](np-twist-pr1914-stable-relative-cyclic-augmentation-and-dihedral-trace-bridge-dec30.md), and a direct computation for SU(3), `w ≤ 3`, and SU(4), `w ≤ 5` |
 | The same count for `SO(2n+1)`, `Sp(2n)`, and the reflection-even words of `SO(2n)` | written proof, Theorem L in [classical.md](classical.md). For the Pfaffian words of `SO(2n)` a lower bound, with equality for `k ≤ 2` and `k = n-1` |
 | For `SO(2n+1)` and `Sp(2n)` some closed words are not products of bilinears. The bilinears and their products survive in full colour | written proofs, Propositions M and N in [classical.md](classical.md) |
+| `Sp(4)` at `p⁵q⁵`: one protected rotation-scalar class with six gauginos and one field strength, not a polynomial in stable single-trace classes | Proposition O in [classical.md](classical.md), [independent rank audit](PR1914_SP_INDEPENDENT_REVIEW.md): exact Euler/odd lower bounds and modular tree-rank upper bounds; formal perturbative survival, full characteristic-zero one-loop page upper not inferred |
 | SU(N) at `p^{N+2}q^{N+2}` for every `N ≥ 3`: a tree class that is not a polynomial in single traces | written proof in [su3.md](su3.md) §2, with one exact minor computed by machine |
 | SU(3): the tree cohomology is given by the SU(2) one at the walls, for all but finitely many `b` at each place | written proof in [su3.md](su3.md), **conditional** on injectivity of `ρ` and generation by lists for SU(2), which are checked for `w_1+w_2 ≤ 16` |
 | SU(3): one-loop classes | in full colour for `w ≤ 6`: ranks modulo a prime, which hold over the rational numbers by the lemma in [su3.md](su3.md) §7. At `w = 7, 8` on the Cartan subalgebra, with an exact count of what it misses and an assumption stated in §4 there |
@@ -97,6 +98,8 @@ python3 -I -B -W error check_exponents.py --jobs 60    # 20 seconds, 14 minutes 
 python3 -I -B -W error check_ghosts.py --jobs 12      # Theorem J, a few seconds
 python3 -I -B -W error check_bcd.py --jobs 16         # Theorem L from the charge itself, about a minute
 python3 -I -B -W error check_span_bcd.py --jobs 16    # classical.md: bilinears, their products, index; seconds
+python3 -I -B -W error check_sp.py --page --threads 24   # Proposition O; without --page under a minute, needs g++
+python3 -I -B -W error check_stable.py --jobs 16      # single-trace input of Propositions K and N, seconds
 python3 -I -B -W error check_lift.py                  # Proposition K for SU(3) and SU(4) in full colour, seconds, needs g++
 python3 -I -B -W error check_span.py --jobs 12        # products of bilinears, seconds; also with --ordered
 python3 -I -B -W error check_sun.py                   # odd classes for SU(N), half a minute

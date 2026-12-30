@@ -24857,6 +24857,42 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adj
 
 [This note](n1/research/leaf_questions_20261230/README.md) answers three questions with yes. A bare stencil of dimension 3 is itself a field of the notes, so the comparison of the masses in #1628 applies to the bare plus bilinear. The averaged scalar of Translations changes a separated field by a number that is bounded by the number of unit cells in its support. This keeps the bounds for filled cells and for many fields, with the same power of the distance. At each fixed period the limit is invariant under all real translations, so reflection positivity holds at every real plane and also at the coordinate plane that the leaf uses. These are paper arguments, conditional on the cited notes. No Lean, no gate and no change to grades. A review by another model family is needed.
 
+## 2026-12-30 UTC · #305 · Band rank with an odd retained word
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, argument and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b8ac99d48e9cba0fea5f0105074b51cdc3df001c),
+[proof at `02850d018`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/README.md).
+
+At one period and one old stop take $x=x_N$, $q=a/x$,
+$v=q x^\gamma$, $\gamma>0$. Under the selected analytic inputs
+the [mass of rank at most $x^\sigma$](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/bands.md) in $[u,v)$
+decays with a power for each $0\le\sigma<4\gamma$.
+This holds on the even source including the vacuum for
+$u=q x^\delta$, $\delta<\gamma$, and on the odd source
+divided by $x\rho$ for $u=m x^\kappa$, $\kappa<2\gamma$.
+The [four-slot price](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/trace.md) pays for both inverse
+rows together. [The true observer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/visibility.md) at the
+growing stop reads large subspaces in both chiralities on
+these same histories. The odd measure can lose all mass.
+This does not control the whole low space or the residual
+scalar of #1839. No score change.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/replay.md) passed 146 Lean modules and 954
+declaration checks individually and together, plus 13,633
+exact arithmetic checks. The Lean implications assume the
+specified finite and integral data. The multiscale estimates
+and selection are written arguments.
+
+**Replay follow-up for [#1700](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1700).**
+A new `verify.py --focused --jobs 2` run in an empty output
+directory completed with exit code zero, 1,833 modules, 9,919
+reports and 798 joint public checks. A separate
+`audit_replay.py --focused` produced the identical audit,
+SHA-256 `976202f744d0d581af62a221a54def201f554e59c909e42f5c34bfaced69fe27`.
+This resolves the earlier ambiguous process status.
+
 ## 29 December 2026 UTC · #305 · Weak and smooth magnetic kernels
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, proof and author replay.
@@ -25216,3 +25252,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap
 For fixed odd block side $L>1$, the smooth occupied scalar changes by at most $C_L m^4 e^{-bm/L^2}$ in logarithm under a spin change at coarse period $m$. The full sum over geometric scales tends to zero with the initial period. On common regular fields the normalized densities differ in $L^1$ by at most $2(e^d-1)/(e^d+1)$ for this summed error $d$, uniformly in depth. The common weight can have zeros. The proof includes strictly positive Haar mass of the regular domain and both denominators. The history statements take zero incoming graph at each step. Extending the one-step bound to the stationary graph, the other spin-dependent factors, marked sources and rough histories remains necessary for the physical ratio and the gap.
 
 [Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a0619ce2f86c6de22d692ff1e5035e1a0d22b890/n1/research/overlap_adjoint_20261205/SignedChange/README.md) rebuilt twelve modules and their joint import at trust zero. All 224 declarations and 50 joint reports passed with 620 digest-checked donor objects. No new independent review or grade change. Keep #305 open.
+
+### 30 December 2026 · #305 · Spin change through the incoming stationary curvature rows
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author and replay. Adjoint overlap C16–C17, Xu U03–U04 and U16, input `62496c52042af2db01df9e668d476e93558a40d8`, [proof at fff186eff](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fff186eff25a3de067d29ae7b195b1d554ece17a/n1/research/overlap_adjoint_20261205/overlap_stationary_spin_dec30.md) in draft #1491.
+
+Under the primitive stationary estimates, use the same degree-one and degree-two coefficient lists at every incoming level for both spin choices. The based curvature identity $8\|k(U)\|^2=2(3-\operatorname{Re}\operatorname{Tr}\operatorname{Ad}U)$ controls local marks directly from adjoint defects. Winding marks use half the exponential row weight. This gives the rooted graph change and extends the normalized regular comparison to nonzero incoming graphs at the physical widths. The common weight can include the original finest Wilson and collar density. Both denominators are strictly positive. The $L^1$ error is bounded by $2(e^{d_m}-1)/(e^{d_m}+1)$ with $d_m$ the sum of (4) over all geometric scales, tending to zero uniformly in depth at fixed admissible parameters. The construction and matching of the physical primitive inputs, the remaining spin factors, marked sources and rough histories are open. No physical gap follows.
+
+[Reproduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fff186eff25a3de067d29ae7b195b1d554ece17a/n1/research/overlap_adjoint_20261205/StationarySpin/README.md) rebuilt ten modules and their joint import at trust zero. All 121 declarations and 56 joint reports passed with 1,784 digest-checked donor objects. No new independent review or grade change. Keep #305 open.

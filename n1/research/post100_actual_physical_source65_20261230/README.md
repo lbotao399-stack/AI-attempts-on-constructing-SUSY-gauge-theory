@@ -1,0 +1,9 @@
+# Actual physical source work after Map 1.40 — packet 65
+
+Research progress on the actual adjoint-overlap interacting source and unconditional U1 target. This packet contains independently scoped mathematical notes and a new finite native generator Lean source certificate (author strict replay with 48 reports). The archive does not revise the frozen map or assign grade credit.
+
+- **Physical generated RG charts (B1/B7):** literal minimizing frame and centered weighted predictor, true one-struck opposite column and absolute coefficient kernels, compensated joint bond metric Hessian, actual finite selected Gram/force and signed path support. The finite native generator certificate binds ten further exact theorem queries, not the whole analytic induction.
+- **Original thermal marked source (B1/NP/U10):** near-null boundary nuisance projection and separated hard-core receiver, one final mathematical Gaussian linear mark, genuine compact logarithmically broad cover, signed cutoff/path saturation, weighted conditional affine orthogonal budget and scalar deficit, actual startup weak/failed split, initial derivative and long-root registration. The remaining all-owner selected component, true chart occurrence and complete signed coefficient transport remain explicit.
+- **Mass-phase and real rank genealogy (U13/D01):** signed mass-disk sharp two-hit local phase covariance, actual moving repaired rank marker degree birth, genuine admitted matched-hybrid comparison and adjacent artifact cancellation, all-rank variance-weighted compact surgery exclusion and zero-space relative image/height estimates. Actual nonadmitted rank-changing owner coverage and the pure scalar pressure remain open; a repaired low image alone is not an index comparison.
+
+The SHA256 manifest pins all files; see B1/GENERATOR-V4-REPLAY.md for the exact finite Lean certificate scope and public dependency provenance.
