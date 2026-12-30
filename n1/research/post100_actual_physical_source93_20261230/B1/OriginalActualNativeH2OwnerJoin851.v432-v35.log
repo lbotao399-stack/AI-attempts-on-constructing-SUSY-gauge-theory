@@ -1,0 +1,3 @@
+'XuGap.ActualNativeH2OwnerJoin851.nativeSupTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeH2OwnerJoin851.actualNearOwnerJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeH2OwnerJoin851.actualOwnerMembership' depends on axioms: [propext, Classical.choice, Quot.sound]

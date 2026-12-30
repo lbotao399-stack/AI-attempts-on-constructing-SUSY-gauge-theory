@@ -1,0 +1,8 @@
+Strict actual localized owner omitted-secondary transport verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean4.32.0 commit8c9756b28d64dab099da31a4c09229a9e6a2ef35; pinned Mathlib81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualOwnerOmittedSecondary851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v27.log" 2>&1.
+Observed EXIT=0 session65930, one standard axiom report [propext, Classical.choice, Quot.sound]; no linter disabled.
+Source SHA256 469524c56b01ac44c73e7ae6488574cab0664f6e653fa90ac16ec4ad05ecf388
+Log SHA256 0313b4cfa9ab4650a6f543e7c5b9b72125199e130d7833ab6edaa80be7ab226f
+Object SHA256 5190063352be1ab94cf1c93ebdc2b07745f55e4cefc5a78b1898f5040891a138
+Actual omitted D and true assigned owner A. All actual weak exterior curvature input remains paid by t times full row sum. Strong outside A contributes zero under actual nonzero-path owner closure hOwner (math original H2/H5 proof final13:14:29). Column sum over each genuine assigned strong q∈A once with literal three colors, output bound 3tC|D|+3C sum_{S∩A} r. No global sum repeated per component, no artificial zero on weak exterior. Actual hOwner geometry and row/col path rate are supplied; local combined fine reserve and final strong absorption pending. No score.

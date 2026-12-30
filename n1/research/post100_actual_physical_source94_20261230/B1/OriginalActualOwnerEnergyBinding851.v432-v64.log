@@ -1,0 +1,2 @@
+'XuGap.ActualOwnerEnergyBinding851.rawAnchorExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerEnergyBinding851.actualOwnerEnergyExact' depends on axioms: [propext, Classical.choice, Quot.sound]

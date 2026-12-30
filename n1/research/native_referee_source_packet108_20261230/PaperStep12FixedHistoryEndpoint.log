@@ -1,0 +1,6 @@
+'Paper.Step12FixedHistoryEndpoint.normalized_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12FixedHistoryEndpoint.geom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12FixedHistoryEndpoint.endpoint_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12FixedHistoryEndpoint.prefix_center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12FixedHistoryEndpoint.inv_succ_le_log_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12FixedHistoryEndpoint.harmonic_grade_four' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Paper.step_differential_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.transport_bend_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.crossing_sum_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

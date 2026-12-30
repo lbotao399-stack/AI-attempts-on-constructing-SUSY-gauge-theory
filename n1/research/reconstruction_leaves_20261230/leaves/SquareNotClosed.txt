@@ -1,0 +1,1 @@
+squareNotClosed : ∀ {P : LatticeGap.Programme}, LatticeDag.RingSplit.ShortDistanceFrame LatticeDag.RingSplit.FreeModel.freeM P → P.FieldOperators → P.LorentzRestored → Recon.DimUp P → LatticeDag.Ring.SquareNotClosed P

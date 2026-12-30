@@ -1,0 +1,4 @@
+'Paper.stationary_noncentral_cubic_wick_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.stationary_noncentral_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.paired_color_tadpole_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.marked_stationary_second_root' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -101,6 +101,19 @@ def ChargesFromLabels : Prop := ∀ T : Theory, Fields T → Relativity T → Fi
   (∀ α (l : Word T.L), (∀ p ∈ l, HasCompactSupport p.2) → varied (T.δ α) (vev T) [] l = 0 ∧ varied (T.δb α) (vev T) [] l = 0) →
   ∃ Q Qb, Charges.ChargeActionT (withQ T Q Qb)
 
+/-- **Leaf, routine.** The vacuum energy is zero, and the localized charge of the odd current `J_α` varies each field by `δ_α`.
+Then the total variation of each product of fields has vacuum value zero. A statement about one theory; no lattice and no limit occurs.
+Proof on paper: let `B` be the product and `Q` the charge with a profile of radius `n` that contains all supports. If `B` has an even number of fermions, the variation is odd and has
+vacuum value zero. If the number is odd, the total variation is the vacuum value of `QB + BQ`. It is the same for every such profile, and for every translate of `B` inside the profile.
+With zero vacuum energy the vectors `QΩ`, `Q*Ω` have norm `O(n)`: only the edge of the profile counts. The mean of `~ n³` translates of `B` at spacelike distance from each other gives
+vectors of norm `O(n^(-3/2))`, since the translates anticommute. The product goes to 0.
+Source of the claim: OA `overlap_schedule_symmetry_dec26.md` Theorem 2 (a), (3), where it is a statement on limit functionals (`NameList.TotalVariationHalf`). -/
+def TotalFromCharge : Prop := ∀ T : Theory, Fields T → Locality T → Relativity T → EnergyZero T → (∀ V, T.par (T.star V) = T.star (T.par V)) → ∀ α : Fin 2,
+  T.par (T.J 0 α) = -T.J 0 α → T.par (T.Jb 0 α) = -T.Jb 0 α → T.star (T.J 0 α) = -T.Jb 0 α →
+  (∀ (V : T.L) (g f : Test) (ρ τ r : ℝ), InDiamond ρ g → 2 * ρ + τ < r → ChargeProfile τ r f →
+    T.field (T.J 0 α) f * T.field V g - T.field (T.par V) g * T.field (T.J 0 α) f = T.field (T.δ α V) g) →
+  ∀ l : Word T.L, (∀ p ∈ l, HasCompactSupport p.2) → varied (T.δ α) (vev T) [] l = 0
+
 /-! ## The adjoint of a variation -/
 
 /-- The adjoint of the commutator with a real charge density. -/

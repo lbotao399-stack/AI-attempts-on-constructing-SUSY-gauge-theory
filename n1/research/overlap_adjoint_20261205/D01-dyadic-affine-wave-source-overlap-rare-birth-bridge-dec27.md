@@ -1,0 +1,33 @@
+# Dyadic affine wave projectors can bridge rare localized input to physical current overlap
+Signed 947_breaking_scope, Dec27. New deterministic+original-source conditional bridge. Exact source path cancellation from earlier D01-coarse-projected-raw-current-positive-moment-dec27.md, Rows57833aec, transferred AP Paths/Passage/Bonds (pins there), compound energy mark. Need actual low frame exterior affine approximation; not proven for rough histories.
+
+## 1. Local affine scalar source variance with original paired inverse and energy event
+Fix core I, energy event E_C supported connected C around I, and M_I(U)=||K P_I||_HS² (one input chirality; undivided positive Rows upper including singular strata). Compound energy charge2 mark controls original E0[1_E M_I]≤A_I exp(-b x_N) where A_I=poly(x_N,|C|,|I|) for microscopic/polylog core, symbolic action floor + Startup reservoir. For a cell B side h in lifted torus well separated from C, choose actual monotone measured transport T_y to its root. Define affine row projection P_{B,h}^{aff} onto 1 and four coordinate-linear scalar shapes, each normalized ℓ2 and tensored with spin/color; in root gauge shapes φ_l(y) satisfy |φ_l|≤C h^-2 and orthonormality exact on discrete cube (center coordinates). P=sum of these transported orthogonal rank-one projections; same physical site weights/row convention. For f_y=a² h_y(U) bounded finite curvature profile stencil, scalar norm
+||P_B f||² =Σ_l Σ_{y,z∈B} φ_l(y)φ_l(z) f_y† T_y†T_z f_z
+with each coefficient ≤C a⁴ h^-4 poly(x_N). No low eigenvector enters.
+
+Use two-end version of original coarse path cancellation: choose D*=a^-ε0 with fixed ε0≥1/100 or the exact selected D* from prior proof (there a^-1/20, safe; exponent loss max4ε0=.2 < b−2≈.531). If one endpoint isolated from root and other's path by 20D*, choose two candidate long segments in last 6D* to avoid the opposite mass word site x and local core input site w∈I; cell distant from C ensures threshold predicates independent of selected bonds, and curvature f endpoints fixed. Passage/Bonds signed AP estimate yields a^{M} for integral with arbitrary bounded complement-only multiplier, including E indicator, four raw letters of P(e_w,e_x), other path. Take M large enough for all root/site/cell sums. No rarity factor needed for these negligible good tuples. If no isolated endpoint, functional arrow count with two vertices gives at most C h⁴ D*⁴ pairs (two-cycle endpoints within C D*, or root-directed near root). On bad tuples use absolute |scalar multiplier| bounded poly, positivity/Rows and compound E charge2 sum x. Thus for h≫D* and cell disjoint far core,
+E0[1_E M_I ||P_B f||²] ≤ C a⁴ D*⁴ poly · A_I e^{-b x_N} + negligible a^M.
+This is actual positive weighted scalar source wave estimate, not assuming independence of adaptive mode. Affine shapes bounded same as constant, so exact path argument unchanged.
+
+## 2. Deterministic shell projection inequality for localized input cluster
+On E actual input-chirality singular cluster J has collective lower on core I ⇒ Σ_i k_i²≤c^-2 M_I. Let normalized input v_i (or any unit vector in collective subspace) satisfy in dyadic spatial shell A(r) around core, r≥r_0,
+||v_i||_{2,A(r)}≤C R/r,
+||(1−P_r^{aff})v_i||_{2,A(r)}≤C (h/r)^2 R/r,
+where R core/tail scale (polylog or fixed fine units), P_r orthogonal sum of disjoint affine transported cell projectors side h≤c r, shell tiled by these cells (boundary enlarge by O(h); bounded-overlap partition if needed). This is a true covariant second-order affine approximation of the input frame, not merely ℓ2 localization. It matches massless r^-3 spinor tail with second derivatives r^-5 in regular exterior, but actual interacting gauge paths must be proved. Independent opposite partner does not matter.
+
+For f_shell supported in shell, ||f_shell||²≤a⁴ poly r⁴. High-pass:
+Σ_i k_i² |〈v_i,(1−P_r) f_shell〉|²
+ ≤ C M_I · a⁴ poly R² h⁴/r².
+Coarse affine:
+Σ_i k_i² |〈v_i,P_r f_shell〉|²
+ ≤ C (R/r)² M_I Σ_{B⊂shell} ||P_B f||².
+Use §1 expectation, #cells≤C(r/h)^4, gives original source-weighted rarity times
+a⁴ poly R² D*⁴ r²/h⁴.
+Balance h≈√(D* r) (take actual allowed measured width rounded fixed factor), yields both a⁴ poly R² D*², independent shell radius. For r∼D* use h≈D* times large fixed constant or put inner shell into trivial core region. Near core r≤C(R+D*) trivial f squared norm≤a⁴ poly(R+D*)⁴ times M_I. Number shells O(log(1/a)); sum contributions with Cauchy log² cost, no assumption orthogonality across shell of projected v. Thus after event and original paired moment, cluster contribution ≤a⁴ poly R²/D factors [D*⁴+(R+D*)⁴] A_I e^{-b x_N} (conservative D* loss4ε0). Root count a^-4 ⇒ physical positive low bound O(a^{b−4ε0-o})=o(a²) when b>2+4ε0. Symbolic one-sided weighted action gives b near81/32=2.531; prior safe ε0=1/20 loss .2 leaves margin. This is sufficient source bridge without sup ℓ1 or same-core opposite localization, IF actual affine frame estimate and birth assignment hold. Low filter contraction can only reduce selected K norm; original singular saturation handled by undivided P.
+
+## 3. Why affine not mere constant projection
+With only first-order high-pass bound (h/r)R/r, high term a⁴ R² h², low same D*⁴ r²/h⁴; optimize h~D*^(2/3) r^(1/3) giving r^(2/3) loss at physical box, > available .531. Thus genuine second-moment/affine approximation is materially needed. Merely ℓ2 localization and disjoint windows gives no deterministic source bound: rank-one v with √(1−η²) core component+η uniform tail, f supported only tail (norm1), E f=η v despite P_core f=0 and collective core lower. No partition inequality from core mass alone. The new sufficient criterion explicitly isolates the missing derivative geometry rather than asserts disconnected cancellation.
+
+## 4. Status
+Actual source variance §1 uses native signed path cancellation and compound mark, original p0; must audit that selected path segment avoids all threshold C links and can avoid x (same two-stretch construction) and affine shape row definitions. Good-tuples bound unweighted rarity fine because exponent M arbitrary. For h below D* use near-core/trivial highpass, not pretend cancellation. Actual frame affine residual in §2 unproved; possible route via literal overlap exterior elliptic estimates on compatible regular chart + native low mode graph propagation, but curvature fluctuations mean naive pointwise smoothness fails. Need only weighted collective shell approximation, perhaps after actual retained projection and conditional source. Fixed cap action threshold also unresolved; late coarse clipped rarity and growing birth scales not covered. No grade.

@@ -1,0 +1,29 @@
+../step16-prep/contact/ContactFourier.lean:79:15: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../step16-prep/contact/ContactFourier.lean:107:0: warning: automatically included section variable(s) unused in theorem `Step16Contact.jetConstant_nonneg`:
+  [NormedSpace ℝ Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../step16-prep/contact/ContactFourier.lean:121:37: warning: Variable name `hG` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../step16-prep/contact/ContactFourier.lean:236:0: warning: automatically included section variable(s) unused in theorem `Step16Contact.tuple_notMem_product_tsupport`:
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step16Contact.hasSum_finiteJetContacts_of_schwartz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.hasSum_fourier_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.finiteJetContacts_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.summable_norm_fourier_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.fourier_contact_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.decay_growth_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.strictTime_notMem_partialDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.product_partialDiagonal_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.partialJetContacts_eq_zero_strictTime' depends on axioms: [propext, Classical.choice, Quot.sound]

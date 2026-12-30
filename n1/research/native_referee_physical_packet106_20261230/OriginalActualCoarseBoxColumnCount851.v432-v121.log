@@ -1,0 +1,6 @@
+'XuGap.ActualCoarseBoxColumnCount851.actualFineBoxColumnCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCoarseBoxColumnCount851.actualNoiseBoxColumnCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

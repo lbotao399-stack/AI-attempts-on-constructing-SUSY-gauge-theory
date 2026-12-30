@@ -1,0 +1,12 @@
+'XuGap.ActualWickGeneratedBase851.actualFinRangeSorted' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedBaseExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualRecordPathMismatchZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualRecordPathMatchedBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPayloadTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualOriginalFiniteBaseBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

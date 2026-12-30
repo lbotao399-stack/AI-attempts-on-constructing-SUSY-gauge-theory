@@ -1,0 +1,33 @@
+'Step18.Canonical.chargeConvention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceSpinReflectionConvention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.targetSpinReflection_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.chiralBilinearMatrix_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.targetSpinReflection_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.targetBilinearReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.targetLabelReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.field_reflection_sum_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+<replay>/ src/IndependentCompactReview/HierarchyTranslationLaws.lean:15:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step18.Canonical.reflectPoint_sub_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.reflectedTest_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.schwartzTensor_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_translate_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.flip_timeVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.flip_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_time_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_space_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compSubConst_seminorm_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compSubConst_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compSubConst_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.translateTest_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.sourceGram_translate_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.timeVector_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_time_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.source_space_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step19Prep.Actual.correlationInputOfBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+<replay>/ src/IndependentCompactReview/PhysicalCompactReconstruction.lean:18:0: warning: Definition `physicalTranslationRegularity` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step18Prep.physicalTranslationRegularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.reconstructPhysicalCompact' depends on axioms: [propext, Classical.choice, Quot.sound]

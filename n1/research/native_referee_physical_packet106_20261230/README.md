@@ -1,0 +1,12 @@
+# Actual native finite proof and referee-ready source packet 106
+
+24 exact Lean source files and 102 distinct reported standard-axiom declarations; 16 preserved raw compiler logs contain 49 of these reports, with the remaining exact source and receipt files recording their verified scopes.
+
+- **Step08:** actual orientation-factor cancellation and positive real continuous normalized path; exact site-log geometric continuity, determinant reference cancellation and literal ZMod 81-owner-fiber geometry. The author's full Transport import wrapper timed out and is not claimed native. The previous #2095 actual nonnormal Gaussian/Pfaffian proof is the companion.
+- **Step13:** additional real/positive scalar fit, top Cauchy spare, original reciprocal-log and delay replay ports, actual trace computation and finer-tail dependency, admissible-period quantifier and elementary adjacent radius growth, plus the exact native scalar assembly from the actual returned array discrepancies. The actual analytic source map and native literal author-target wrapper remain separate.
+- **Step18 / U05:** actual variable midpoint cross creation/removal finite sums, paired heat occupation coefficient, quantitative same-subtraction comparison and corrected physical ordered half-word reflection phase. The corrected AP seam relocation and (Theta F) G order supersede any earlier reordered literal phase.
+- **U03/U04:** literal first-killer Wick ordered-record expansion and coverage with formal occurrence exterior algebra and actual homomorphic output, exact native projected coarse box column count. Mathematical original three-list path row source preserves the grouped signed cancellation before absolute values. Full decorated all-depth physical row supplier remains.
+- **U08:** actual typed variable history native row recursion, stationary metric roots and true projected inverse support, actual lower chronology and exact scalar log/Tangent weight budget. Local analytic geometry/map and common physical source supplies remain named.
+- **U10 / Step22:** exact own-law charged column product/adjoint-plane calibration, all-profile same-sector reflected heat variance and common subsequence receiver, and exact native sector label/normalization and conull parity source crosswalk. The article's reviewed written reduction was independently incorporated in #2100; this is its detailed source support.
+
+All sources/receipts are additive, preserve the exact authors' prior scope, and do not change the frozen canonical score or prove the unconditional theorem.

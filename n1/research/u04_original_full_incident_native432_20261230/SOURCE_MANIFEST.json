@@ -1,0 +1,633 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "root": "OriginalActualFullIncidentNativeCombined432",
+  "ordered_modules": [
+    "OriginalActualSixPhysicalRows851",
+    "OriginalActualEnergyOccurrence851",
+    "OriginalActualOwnerEnergyExponential851",
+    "XuGap.ActualSU2HaarU01",
+    "XuGap.ActualFiniteSU2OverlapU01",
+    "XuGap.ActualU1GaugeAdmissionU01",
+    "XuGap.ActualU1AdjointAlgebraU01",
+    "OriginalActualNativeCurvatureChord851",
+    "OriginalActualPhysicalRowsBuild851",
+    "OriginalActualPhysicalRowPointwisePrice851",
+    "OriginalActualPhysicalRowPriceBinding851",
+    "OriginalActualPhysicalCarryPrice851",
+    "OriginalActualFailedSelectorWitnessPrice851",
+    "OriginalActualNativeFaceSelectorBall851",
+    "OriginalActualOmittedSecondaryTransportPrice851",
+    "OriginalActualFineSeedReserve851",
+    "OriginalActualNativeReserveFromCarry851",
+    "OriginalActualStoredFaceSelectorPrice851",
+    "OriginalActualCompleteFineReserve851",
+    "OriginalActualOwnerOmittedSecondary851",
+    "OriginalActualOwnerFailedSelector851",
+    "OriginalActualOwnerFineReserve851",
+    "OriginalActualOwnerFineAbsorption851",
+    "OriginalActualNativeH2OwnerJoin851",
+    "OriginalActualNativeOwnerFineCount851",
+    "OriginalActualNativeCoarseReserve851",
+    "OriginalActualNativeNoiseReserve851",
+    "OriginalActualOwnerMismatchDefectPrice851",
+    "OriginalActualNativeOwnerRawReserve851",
+    "OriginalActualOwnerFineFromCarry851",
+    "OriginalActualOwnerRawFromNative851",
+    "OriginalActualOwnerEnergyBinding851",
+    "OriginalActualCompulsoryOwnerFinal851",
+    "OriginalActualCompulsoryScalarProduct851",
+    "OriginalActualCompulsoryOwnerSource851",
+    "OriginalActualCompulsoryOwnerReindex851",
+    "OriginalActualCompulsoryOwnerPhysicalData851",
+    "OriginalActualJoinedMatchingReproved432",
+    "OriginalOffcapInheritedThreeListPair948",
+    "OriginalActualRectangularThreeListContraction948",
+    "OriginalActualThreeListArgumentMatrices948",
+    "OriginalActualWholeMatchingAggregate851Port",
+    "XuGap.OriginalMarkedTilt944",
+    "XuGap.OriginalMarkedGaussianDiagonal944",
+    "XuGap.OriginalMarkedGaussianChange944",
+    "XuGap.OriginalMarkedGaussianWhiten944",
+    "XuGap.OriginalMixedPackingComponents944",
+    "XuGap.OriginalSeedEnergyAllocation944",
+    "XuGap.OriginalShortMandatoryHalo851",
+    "OriginalActualFullIncidentNativeCombined432"
+  ],
+  "source_count": 50,
+  "all_sources": {
+    "OriginalActualSixPhysicalRows851": {
+      "module": "OriginalActualSixPhysicalRows851",
+      "source": "OriginalActualSixPhysicalRows851.lean",
+      "sha256": "c14787cccf1b43b85cbd811c9d49ad7bd794c4e66892c235c24ff50968141fe9",
+      "imports": [
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Tactic.Ring"
+      ],
+      "object_sha256": "c915efd25d859a23a4543300638ffd1d696eeb5fc97bd35ff53ad799de493d7c"
+    },
+    "OriginalActualEnergyOccurrence851": {
+      "module": "OriginalActualEnergyOccurrence851",
+      "source": "OriginalActualEnergyOccurrence851.lean",
+      "sha256": "06f9658af696cdf7635e45c642b9a2f4cbda98d93a0387a465dd5f000d2c83ed",
+      "imports": [
+        "OriginalActualSixPhysicalRows851"
+      ],
+      "object_sha256": "4bd40041c69aa47c5f2ad747621fef89664d940393aa4911f8ba9aa5fad7620b"
+    },
+    "OriginalActualOwnerEnergyExponential851": {
+      "module": "OriginalActualOwnerEnergyExponential851",
+      "source": "OriginalActualOwnerEnergyExponential851.lean",
+      "sha256": "2199fd8533e7bde1fc3b4d995d118ac85fb0c66b19b1b7c59591bec65e7a5236",
+      "imports": [
+        "OriginalActualEnergyOccurrence851",
+        "Mathlib.Analysis.Complex.Trigonometric",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "d61391637e41aefc547139bbc92a2b90d4370bc3db081b0d1c2620e5f5e388c1"
+    },
+    "XuGap.ActualSU2HaarU01": {
+      "module": "XuGap.ActualSU2HaarU01",
+      "source": "XuGap/ActualSU2HaarU01.lean",
+      "sha256": "62450a417d9a2c7a658c69990a811a5b9ed77546f6e448b90306463274f098b0",
+      "imports": [
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Topology.Instances.Matrix",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "cbad4ff59ebe8402725bb692764b92025f6a0c0f91b2c2c1faa9e999df69f3b6"
+    },
+    "XuGap.ActualFiniteSU2OverlapU01": {
+      "module": "XuGap.ActualFiniteSU2OverlapU01",
+      "source": "XuGap/ActualFiniteSU2OverlapU01.lean",
+      "sha256": "545fee8f3c05e5e6afa24d576624ed92a92d0d57e4bc66e92ec02bee4ef10bb4",
+      "imports": [
+        "XuGap.ActualSU2HaarU01",
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.GroupTheory.Perm.Sign",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "object_sha256": "15a5a30ec372abae04bb4afab07bbd47c67bc0e8890d8c63779b97ef243d7f12"
+    },
+    "XuGap.ActualU1GaugeAdmissionU01": {
+      "module": "XuGap.ActualU1GaugeAdmissionU01",
+      "source": "XuGap/ActualU1GaugeAdmissionU01.lean",
+      "sha256": "de02ba1008c69f5e1f2ec493d205ff55e66cffe33f8d15f3aabd5d9ae602eb16",
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.LinearAlgebra.Matrix.Adjugate",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "object_sha256": "33789e93e801ebcccf2237f36e1d09979ba79a25ef7413d61f9e57297ccb0cf8"
+    },
+    "XuGap.ActualU1AdjointAlgebraU01": {
+      "module": "XuGap.ActualU1AdjointAlgebraU01",
+      "source": "XuGap/ActualU1AdjointAlgebraU01.lean",
+      "sha256": "61e4e11b6b9d3c6862e9d7d5658d1db4d00aa17fec1da5b31679e6a66861e84e",
+      "imports": [
+        "XuGap.ActualU1GaugeAdmissionU01",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NoncommRing",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "0928430afae4ce7861f43da9160a289df21ef2fc61b600adf1e8dc87bbb6efdf"
+    },
+    "OriginalActualNativeCurvatureChord851": {
+      "module": "OriginalActualNativeCurvatureChord851",
+      "source": "OriginalActualNativeCurvatureChord851.lean",
+      "sha256": "dbf41b5334e7330a1c5766a3e209a876990d4e9e4b50fc59b86ccc4f3a201068",
+      "imports": [
+        "XuGap.ActualU1AdjointAlgebraU01",
+        "XuGap.ActualU1GaugeAdmissionU01",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt"
+      ],
+      "object_sha256": "98101c7a86fc454237e46936b5a3c499880a68a20834cc8d90bc67d559dffb07"
+    },
+    "OriginalActualPhysicalRowsBuild851": {
+      "module": "OriginalActualPhysicalRowsBuild851",
+      "source": "OriginalActualPhysicalRowsBuild851.lean",
+      "sha256": "f32ef18b254c6d7b723d4ed41be25276e9e0f2b4bf272d24cea661ae12e57ad3",
+      "imports": [
+        "OriginalActualNativeCurvatureChord851",
+        "OriginalActualSixPhysicalRows851",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe"
+    },
+    "OriginalActualPhysicalRowPointwisePrice851": {
+      "module": "OriginalActualPhysicalRowPointwisePrice851",
+      "source": "OriginalActualPhysicalRowPointwisePrice851.lean",
+      "sha256": "9b5e8b1e6881a88eef559ae35a68685c16e74b53f83333c63fd685393fea88ff",
+      "imports": [
+        "OriginalActualPhysicalRowsBuild851",
+        "Mathlib.Tactic.Ring"
+      ],
+      "object_sha256": "07fa834675902a07719f09baed0be9835119c52aa93ce12e85cce0aa9ae170d3"
+    },
+    "OriginalActualPhysicalRowPriceBinding851": {
+      "module": "OriginalActualPhysicalRowPriceBinding851",
+      "source": "OriginalActualPhysicalRowPriceBinding851.lean",
+      "sha256": "d73ee0914c8d672e6c27ae5be471d734bcac32b053650aab4865921a8819d149",
+      "imports": [
+        "OriginalActualPhysicalRowPointwisePrice851"
+      ],
+      "object_sha256": "10fee33affd03fff819cb09c1d94a83dde1e0e0659f1e15cc31396e51d55d8bd"
+    },
+    "OriginalActualPhysicalCarryPrice851": {
+      "module": "OriginalActualPhysicalCarryPrice851",
+      "source": "OriginalActualPhysicalCarryPrice851.lean",
+      "sha256": "4b75007b8c09a6253d2986523373860220b853f75052383a9c5eb02834855fde",
+      "imports": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ],
+      "object_sha256": "d2f378dece6c76f334ccfdb35a766b3e7361f99a83ee65174aadad09903cb273"
+    },
+    "OriginalActualFailedSelectorWitnessPrice851": {
+      "module": "OriginalActualFailedSelectorWitnessPrice851",
+      "source": "OriginalActualFailedSelectorWitnessPrice851.lean",
+      "sha256": "3065447bffacc5f1278785c7eccccda3c849128b80e82899339adda1a8a0aee7",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "fe8b273a61d0f215f37a72501962f97ec88f94e20e7164c950c19912d575f82e"
+    },
+    "OriginalActualNativeFaceSelectorBall851": {
+      "module": "OriginalActualNativeFaceSelectorBall851",
+      "source": "OriginalActualNativeFaceSelectorBall851.lean",
+      "sha256": "78240e06ce2a05a08bf127a8a51876992ba5db3a8825d7d8b6cb13894f972067",
+      "imports": [
+        "OriginalActualFailedSelectorWitnessPrice851",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Algebra.Order.Floor.Ring"
+      ],
+      "object_sha256": "487449b5424947fcacc8d7b75dfecb7d70b659393eaf1dc1e9e536fcef5d278f"
+    },
+    "OriginalActualOmittedSecondaryTransportPrice851": {
+      "module": "OriginalActualOmittedSecondaryTransportPrice851",
+      "source": "OriginalActualOmittedSecondaryTransportPrice851.lean",
+      "sha256": "e8d82c2cb0368e0e4484f7dcdb230c77c088b712e3b71df5a5c9cabdcbb27af3",
+      "imports": [
+        "OriginalActualPhysicalCarryPrice851",
+        "OriginalActualNativeFaceSelectorBall851"
+      ],
+      "object_sha256": "d78c174b29b2aeecdab811d4c5d8443c8c81319f49a7921d90bf0146626b0f04"
+    },
+    "OriginalActualFineSeedReserve851": {
+      "module": "OriginalActualFineSeedReserve851",
+      "source": "OriginalActualFineSeedReserve851.lean",
+      "sha256": "28eace81668d5a485e20e8e731bbd132f32b5bd00671e6d7417082ebd2df0dc1",
+      "imports": [
+        "OriginalActualOmittedSecondaryTransportPrice851"
+      ],
+      "object_sha256": "696e801ed377f717856d868e228e73e3870100e4675c60623ea2d2e737a75fb4"
+    },
+    "OriginalActualNativeReserveFromCarry851": {
+      "module": "OriginalActualNativeReserveFromCarry851",
+      "source": "OriginalActualNativeReserveFromCarry851.lean",
+      "sha256": "8b952b0f7e98b072c62e6ade6e03a8e9c93ea72d58d8428e3707b2916215bfe7",
+      "imports": [
+        "OriginalActualFineSeedReserve851"
+      ],
+      "object_sha256": "9dc30596a4d66a04393c176c2a29fcc8a300767843504e1b1e79ade4a2cd7f1a"
+    },
+    "OriginalActualStoredFaceSelectorPrice851": {
+      "module": "OriginalActualStoredFaceSelectorPrice851",
+      "source": "OriginalActualStoredFaceSelectorPrice851.lean",
+      "sha256": "0b38c4996a794b79f2c513f8bf5654c1e804b7d18c2c6126da5045be9a7a500b",
+      "imports": [
+        "OriginalActualNativeFaceSelectorBall851",
+        "OriginalActualNativeCurvatureChord851"
+      ],
+      "object_sha256": "dab7d2b0934ae4a496f532635e5781b862396c376c621e83cc83de36e2c9bbf4"
+    },
+    "OriginalActualCompleteFineReserve851": {
+      "module": "OriginalActualCompleteFineReserve851",
+      "source": "OriginalActualCompleteFineReserve851.lean",
+      "sha256": "ada6bd4a576f4bed0696c8e0da327918bfa197c274fc745b80a2ccd2e8e2e8da",
+      "imports": [
+        "OriginalActualNativeReserveFromCarry851",
+        "OriginalActualStoredFaceSelectorPrice851"
+      ],
+      "object_sha256": "08e4755c97711f1008ab904a3e598379ae627b613d5a89927558b56ea5e390ab"
+    },
+    "OriginalActualOwnerOmittedSecondary851": {
+      "module": "OriginalActualOwnerOmittedSecondary851",
+      "source": "OriginalActualOwnerOmittedSecondary851.lean",
+      "sha256": "469524c56b01ac44c73e7ae6488574cab0664f6e653fa90ac16ec4ad05ecf388",
+      "imports": [
+        "OriginalActualOmittedSecondaryTransportPrice851"
+      ],
+      "object_sha256": "5190063352be1ab94cf1c93ebdc2b07745f55e4cefc5a78b1898f5040891a138"
+    },
+    "OriginalActualOwnerFailedSelector851": {
+      "module": "OriginalActualOwnerFailedSelector851",
+      "source": "OriginalActualOwnerFailedSelector851.lean",
+      "sha256": "44ffe9e9a514b98bfac714a48d6fbf40681f43bfa1805095fe06de0d1cdc89a7",
+      "imports": [
+        "OriginalActualStoredFaceSelectorPrice851"
+      ],
+      "object_sha256": "1bb742ee3532731666142085a4fab385fda37cf1a2a78f74354d0a12d752fa40"
+    },
+    "OriginalActualOwnerFineReserve851": {
+      "module": "OriginalActualOwnerFineReserve851",
+      "source": "OriginalActualOwnerFineReserve851.lean",
+      "sha256": "0a19ca1b8100d46cac156a2757ebb36d1d79df734a31533d0b995ba01f79f03d",
+      "imports": [
+        "OriginalActualCompleteFineReserve851",
+        "OriginalActualOwnerOmittedSecondary851",
+        "OriginalActualOwnerFailedSelector851"
+      ],
+      "object_sha256": "c7a9aa5e8b7105da48110580be6a37242bdd4755a5eac20d435c86d56967cb8f"
+    },
+    "OriginalActualOwnerFineAbsorption851": {
+      "module": "OriginalActualOwnerFineAbsorption851",
+      "source": "OriginalActualOwnerFineAbsorption851.lean",
+      "sha256": "b158b4cf8300ef60654c236e664b76d999eb98d5cac58d47260880223edf46ef",
+      "imports": [
+        "OriginalActualOwnerFineReserve851"
+      ],
+      "object_sha256": "40b740f3d950359dc04b30de4c5794eb717c3dd4576628b415252ff889a18cf5"
+    },
+    "OriginalActualNativeH2OwnerJoin851": {
+      "module": "OriginalActualNativeH2OwnerJoin851",
+      "source": "OriginalActualNativeH2OwnerJoin851.lean",
+      "sha256": "bc816ad7ae3601d5ddfbe411d5ce571b0f0a92efb1bf0566c9768aeeff8d03dd",
+      "imports": [
+        "OriginalActualNativeFaceSelectorBall851",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "718ddb51d445c1f8a24c67d619a82cf469d4417f83c82813e3b6c4db0a7121f4"
+    },
+    "OriginalActualNativeOwnerFineCount851": {
+      "module": "OriginalActualNativeOwnerFineCount851",
+      "source": "OriginalActualNativeOwnerFineCount851.lean",
+      "sha256": "265ba7dbd5c7c3700f9818f0c460f13c9b8572ddf163436df5201dccbda39c97",
+      "imports": [
+        "OriginalActualOwnerFineAbsorption851",
+        "OriginalActualNativeH2OwnerJoin851"
+      ],
+      "object_sha256": "891a65aa8e21b1137b97f3dfc662de2537e34a024f68599a4635509aa49e5bc5"
+    },
+    "OriginalActualNativeCoarseReserve851": {
+      "module": "OriginalActualNativeCoarseReserve851",
+      "source": "OriginalActualNativeCoarseReserve851.lean",
+      "sha256": "927ebc071180114d4e1e9d978b7b66b4cc5f02b4a7fdeac6b9ac84c72915681e",
+      "imports": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ],
+      "object_sha256": "ecaeab951d0a70d29d11a69067702ace3aeea37e042572d07aef0f5f2092935a"
+    },
+    "OriginalActualNativeNoiseReserve851": {
+      "module": "OriginalActualNativeNoiseReserve851",
+      "source": "OriginalActualNativeNoiseReserve851.lean",
+      "sha256": "6305f0d46af74042eb489d704dd8aba9322bf5a8c6e5d332f99daa465c87f05d",
+      "imports": [
+        "OriginalActualNativeReserveFromCarry851"
+      ],
+      "object_sha256": "440a8a273ead8e4a798a5c70478dc56206f458afc430a624ac7e3dd29aed7409"
+    },
+    "OriginalActualOwnerMismatchDefectPrice851": {
+      "module": "OriginalActualOwnerMismatchDefectPrice851",
+      "source": "OriginalActualOwnerMismatchDefectPrice851.lean",
+      "sha256": "d3b41d907ef391051096aaab88d4ae178c112f3a1fa504f2e892adfe9d87d5e9",
+      "imports": [
+        "OriginalActualSixPhysicalRows851",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "object_sha256": "a1215cc21a401f48f10eba4338b97f07fe9d9d387b359d964ed480262a600855"
+    },
+    "OriginalActualNativeOwnerRawReserve851": {
+      "module": "OriginalActualNativeOwnerRawReserve851",
+      "source": "OriginalActualNativeOwnerRawReserve851.lean",
+      "sha256": "43c95c6706aabae281f88339cb20324ba2eb98b2590aa18c6e688d6e46108537",
+      "imports": [
+        "OriginalActualNativeOwnerFineCount851",
+        "OriginalActualNativeCoarseReserve851",
+        "OriginalActualNativeNoiseReserve851",
+        "OriginalActualOwnerMismatchDefectPrice851",
+        "OriginalActualEnergyOccurrence851"
+      ],
+      "object_sha256": "6ae920c9360b2cb6d09646f1c894dd55dfe6ce92e28db09ccc2371bfa1968fb2"
+    },
+    "OriginalActualOwnerFineFromCarry851": {
+      "module": "OriginalActualOwnerFineFromCarry851",
+      "source": "OriginalActualOwnerFineFromCarry851.lean",
+      "sha256": "dc1d21d7cc7939941485a6a2774abf454aad7f124f905dc777a56c9399a23fa8",
+      "imports": [
+        "OriginalActualNativeOwnerFineCount851"
+      ],
+      "object_sha256": "b3d3cc4e23f12710b188ee6c32f0a67f0693af114afcec086e4bf116849b240b"
+    },
+    "OriginalActualOwnerRawFromNative851": {
+      "module": "OriginalActualOwnerRawFromNative851",
+      "source": "OriginalActualOwnerRawFromNative851.lean",
+      "sha256": "55aaecc4b43b53bd55f284a551d367cac9ec3e7fdde72f312dcced6ace5d6af8",
+      "imports": [
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualOwnerFineFromCarry851"
+      ],
+      "object_sha256": "3256ac9e225ac98857257f1f829280a80285350da25ed747502f1081592ebc55"
+    },
+    "OriginalActualOwnerEnergyBinding851": {
+      "module": "OriginalActualOwnerEnergyBinding851",
+      "source": "OriginalActualOwnerEnergyBinding851.lean",
+      "sha256": "893d8a82645658029da7ac2a36afab7fc6b3eb3441ba741a67e04b25bfc4a914",
+      "imports": [
+        "OriginalActualOwnerEnergyExponential851",
+        "OriginalActualOwnerRawFromNative851"
+      ],
+      "object_sha256": "52da67747639600411f831b4c122104cdffe61cdc5b7d07189301bc9830744d2"
+    },
+    "OriginalActualCompulsoryOwnerFinal851": {
+      "module": "OriginalActualCompulsoryOwnerFinal851",
+      "source": "OriginalActualCompulsoryOwnerFinal851.lean",
+      "sha256": "50a8b94ae58baa2f38429bd061c91ee63ac25e8b00f73b15cdadc1554aa0d2cc",
+      "imports": [
+        "OriginalActualOwnerEnergyBinding851",
+        "OriginalActualOwnerEnergyExponential851"
+      ],
+      "object_sha256": "496b947de143607ad5d01d91fa40eeebcc301656526646e30d65e5ec0f32070e"
+    },
+    "OriginalActualCompulsoryScalarProduct851": {
+      "module": "OriginalActualCompulsoryScalarProduct851",
+      "source": "OriginalActualCompulsoryScalarProduct851.lean",
+      "sha256": "325498f62dfb8c967be26e1d5a445b355e0d7494475e0a43dd1e5c7821002198",
+      "imports": [
+        "OriginalActualOwnerEnergyExponential851",
+        "Mathlib.Analysis.Complex.Norm"
+      ],
+      "object_sha256": "c433bdcbe5cc5ead9f7439fde611566ed1bba78a8b5f9dc0a1378081545e0dc3"
+    },
+    "OriginalActualCompulsoryOwnerSource851": {
+      "module": "OriginalActualCompulsoryOwnerSource851",
+      "source": "OriginalActualCompulsoryOwnerSource851.lean",
+      "sha256": "05ca839444df5a1e49f098fd6281080f539ae64475ab0c8b63f0b1b15287d11c",
+      "imports": [
+        "OriginalActualCompulsoryOwnerFinal851",
+        "OriginalActualCompulsoryScalarProduct851"
+      ],
+      "object_sha256": "d27a099c0a855ea03422d409243deacdbc95cfa9099a954e0d13ecd387a7c265"
+    },
+    "OriginalActualCompulsoryOwnerReindex851": {
+      "module": "OriginalActualCompulsoryOwnerReindex851",
+      "source": "OriginalActualCompulsoryOwnerReindex851.lean",
+      "sha256": "f05f02de317b1c55cdc39cc24d7c0093ca24f6530b72a824baa87630d6d37adf",
+      "imports": [
+        "OriginalActualCompulsoryOwnerSource851"
+      ],
+      "object_sha256": "f9181fdf8f01bc03fe387803ce1a8b00dbddccb48296b481fff6cc1c30d1e9c5"
+    },
+    "OriginalActualCompulsoryOwnerPhysicalData851": {
+      "module": "OriginalActualCompulsoryOwnerPhysicalData851",
+      "source": "OriginalActualCompulsoryOwnerPhysicalData851.lean",
+      "sha256": "6ba138566aba92addf52fb3dd7fc03894d445ea1ea8a47b05ffb6ef901abe029",
+      "imports": [
+        "OriginalActualCompulsoryOwnerReindex851"
+      ],
+      "object_sha256": "c9107433728cc3f1eb6ec12f0b80de6f050751b823bcba60c1bba1507d910c12"
+    },
+    "OriginalActualJoinedMatchingReproved432": {
+      "module": "OriginalActualJoinedMatchingReproved432",
+      "source": "OriginalActualJoinedMatchingReproved432.lean",
+      "sha256": "4027f50f43ad223438270a927a22de6dc13059dcfd1aa74e16d950734e88f9e3",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "c88bb9c86f4e452f9a1319fec187e03ea546344cf34c9f97dd71f884d3c98c6b"
+    },
+    "OriginalOffcapInheritedThreeListPair948": {
+      "module": "OriginalOffcapInheritedThreeListPair948",
+      "source": "OriginalOffcapInheritedThreeListPair948.lean",
+      "sha256": "84018c9489483292cd95cd921a4d9d86dd493cd140292b73b949595e9dec22b0",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "0073fea0fbc90df44d88c186d76710b1361878802de8588b9b98e7524bae4e02"
+    },
+    "OriginalActualRectangularThreeListContraction948": {
+      "module": "OriginalActualRectangularThreeListContraction948",
+      "source": "OriginalActualRectangularThreeListContraction948.lean",
+      "sha256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71",
+      "imports": [
+        "OriginalOffcapInheritedThreeListPair948"
+      ],
+      "object_sha256": "7768a57ab02921798af3b947836de65d8892e8a1db221c562325afc951093bbc"
+    },
+    "OriginalActualThreeListArgumentMatrices948": {
+      "module": "OriginalActualThreeListArgumentMatrices948",
+      "source": "OriginalActualThreeListArgumentMatrices948.lean",
+      "sha256": "1135df83473ea8a81bd29de19f3c01d4e6bef201215a348ffbb3977433bee54c",
+      "imports": [
+        "OriginalActualRectangularThreeListContraction948",
+        "Mathlib.Data.Matrix.ColumnRowPartitioned"
+      ],
+      "object_sha256": "ae2bffe20a23e69d7554234c162be0ca4151564e4f2bd1812d7f67ce7f18ae65"
+    },
+    "OriginalActualWholeMatchingAggregate851Port": {
+      "module": "OriginalActualWholeMatchingAggregate851Port",
+      "source": "OriginalActualWholeMatchingAggregate851Port.lean",
+      "sha256": "249ca4a1f7c4ee81344ffa73ff1604c4b50ebc83410532c6ad196469d81e5eb5",
+      "imports": [
+        "OriginalActualJoinedMatchingReproved432",
+        "OriginalActualThreeListArgumentMatrices948",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "object_sha256": "c18936acdaaef1bf37b1f763e87234b6acb8e83b75495c1b04669fcc50ce618e"
+    },
+    "XuGap.OriginalMarkedTilt944": {
+      "module": "XuGap.OriginalMarkedTilt944",
+      "source": "XuGap/OriginalMarkedTilt944.lean",
+      "sha256": "4c115e63b0ef561d03824e8c0608cf7520799a6d1ecba000440e51a36e952b32",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "01e82d664091664f6bfb984857c2737cbd4aa3c54d7057a35574b3aac9bd6b18"
+    },
+    "XuGap.OriginalMarkedGaussianDiagonal944": {
+      "module": "XuGap.OriginalMarkedGaussianDiagonal944",
+      "source": "XuGap/OriginalMarkedGaussianDiagonal944.lean",
+      "sha256": "d4f9421cf11bcf818d07dfd21236e425dd0e079077fc81d64c8457e49770cd39",
+      "imports": [
+        "XuGap.OriginalMarkedTilt944",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.MeasureTheory.Integral.Pi"
+      ],
+      "object_sha256": "fc3a455a77bdb5e6b31ab292c50144cb92a5ad00f7f3b4e38b38afb26af18e31"
+    },
+    "XuGap.OriginalMarkedGaussianChange944": {
+      "module": "XuGap.OriginalMarkedGaussianChange944",
+      "source": "XuGap/OriginalMarkedGaussianChange944.lean",
+      "sha256": "f2318a23a8dfc6f521d4e2808748895f330215778a2be669eb311d1e12e61a8d",
+      "imports": [
+        "XuGap.OriginalMarkedGaussianDiagonal944",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+        "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      ],
+      "object_sha256": "e0f6f591c1c765110a05a15f58eadf6057ec2625c4f1368654b2b09ed10bc6b9"
+    },
+    "XuGap.OriginalMarkedGaussianWhiten944": {
+      "module": "XuGap.OriginalMarkedGaussianWhiten944",
+      "source": "XuGap/OriginalMarkedGaussianWhiten944.lean",
+      "sha256": "0a9a579473b6a2715f914e6e9f791eb5146efb1c0da6187fda837afd2422f9ed",
+      "imports": [
+        "XuGap.OriginalMarkedGaussianChange944",
+        "Mathlib.Analysis.Matrix.PosDef"
+      ],
+      "object_sha256": "ff5d313c1c9212d6ea2185331e9d4ece102ae015319573af99d350bba30fed7a"
+    },
+    "XuGap.OriginalMixedPackingComponents944": {
+      "module": "XuGap.OriginalMixedPackingComponents944",
+      "source": "XuGap/OriginalMixedPackingComponents944.lean",
+      "sha256": "db7af82fd4f8486581da18bf4508461238be9598689fa997e4328090bc539f32",
+      "imports": [
+        "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+        "Mathlib.Data.Finset.Basic"
+      ],
+      "object_sha256": "94c4bca56c58830fda94c25464d439e84acb659cdd5926fc3851a67f96e04934"
+    },
+    "XuGap.OriginalSeedEnergyAllocation944": {
+      "module": "XuGap.OriginalSeedEnergyAllocation944",
+      "source": "XuGap/OriginalSeedEnergyAllocation944.lean",
+      "sha256": "17936a9d48160791b74e04f26df4d93dcd3d507cbd9c686eaf2a0cc663204121",
+      "imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Fintype.Sum"
+      ],
+      "object_sha256": "56f25409ce6a5334504699020d3f078e03bc743b5483a83bf48b0bb76a97d41a"
+    },
+    "XuGap.OriginalShortMandatoryHalo851": {
+      "module": "XuGap.OriginalShortMandatoryHalo851",
+      "source": "XuGap/OriginalShortMandatoryHalo851.lean",
+      "sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8",
+      "imports": [
+        "XuGap.OriginalMixedPackingComponents944",
+        "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "object_sha256": "b176f5a22788967a028681e6ebb02943fb770ce0f7f29797213b503968e95d83"
+    },
+    "OriginalActualFullIncidentNativeCombined432": {
+      "module": "OriginalActualFullIncidentNativeCombined432",
+      "source": "OriginalActualFullIncidentNativeCombined432.lean",
+      "sha256": "b24971e27a08ceaacdf9f64cc03d63cb47a8cd6307f9a6980263aa707cdc88b6",
+      "imports": [
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.Analysis.Complex.Trigonometric",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Data.Finset.Union",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.LinearAlgebra.Matrix.DotProduct",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.MeasureTheory.Group.Integral",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.MeasureTheory.Integral.Pi",
+        "Mathlib.MeasureTheory.Measure.WithDensity",
+        "Mathlib.Probability.Moments.MGFAnalytic",
+        "Mathlib.Tactic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "OriginalActualCompulsoryOwnerPhysicalData851",
+        "OriginalActualWholeMatchingAggregate851Port",
+        "XuGap.OriginalMarkedGaussianWhiten944",
+        "XuGap.OriginalMixedPackingComponents944",
+        "XuGap.OriginalSeedEnergyAllocation944",
+        "XuGap.OriginalShortMandatoryHalo851"
+      ],
+      "object_sha256": "91725c52d1eb7fdb9a0b07b71c04b1e6d9f9c1aff457c950fa9aa5ca09259390"
+    }
+  },
+  "strict_final_log": {
+    "path": "verification/combined.strict.log",
+    "sha256": "43552cd1165f260792b5b1efe07887e97cca25de4b10235608bdf38b04218500",
+    "exit": 0,
+    "reports": 75,
+    "warnings": 0,
+    "errors": 0,
+    "sorryAx": 0
+  },
+  "scope": "Source-only actual finite native owner + original full signed selected component integral. No full all-depth source producer or grade."
+}

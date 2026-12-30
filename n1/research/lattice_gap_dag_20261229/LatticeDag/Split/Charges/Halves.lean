@@ -1,5 +1,6 @@
 import LatticeDag.Split.Charges.All
 import LatticeDag.Split.Charges.List
+import LatticeDag.Split.Charges.Dilation
 
 /-!
 # The leaves of the charges for one chirality
@@ -29,7 +30,8 @@ def CurrentSpinHalf (P : Programme) : Prop := ∀ s, EnergyZero (P.limit s).T �
 Source: OA `overlap_supercharge_algebra_dec25.md` Theorem 1 (15), for the one field `R` and `α = β = 0`. -/
 def RSquareHalf (P : Programme) : Prop := ∀ s, EnergyZero (P.limit s).T → ∀ μ, (P.limit s).T.δ 0 ((P.limit s).T.δ 0 ((P.limit s).T.R μ)) = 0
 
-/-- **Leaf, core.** With zero vacuum energy the sum over the fields of a word, with the variation of one field each, has the value zero. For `Q` only.
+/-- Not a hypothesis of the final theorems any more: `totalAtRealTime` proves what they need of it from the closed leaf `Action.TotalFromCharge`.
+With zero vacuum energy the sum over the fields of a word, with the variation of one field each, has the value zero. For `Q` only.
 Source: OA `overlap_schedule_symmetry_dec26.md` Theorem 2 (a), (3): "$\sum_i\pm\,\omega\big(\overline O(V_1;g_1)\cdots\overline O(\mathsf Q_\alpha V_i;g_i)
 \cdots\overline O(V_n;g_n)\big)=0$". -/
 def TotalVariationHalf (P : Programme) : Prop :=
@@ -165,7 +167,28 @@ theorem square_mirror (m : MirrorT T) (sp : ChargeSpinT T) (sv : ∀ α V, T.sta
   rw [map_add, k, k, map_zero, ← neg_add] at e
   exact neg_eq_zero.1 e
 
-/-- The leaves about the charges, smaller than `Action.CoreLeaves`: `mirror` is a condition on the list, and `total`, `spin`, `square` are for one chirality. -/
+/-- Parity and adjoint of the labels commute. -/
+theorem par_star_of_built {S : Schwinger} {G : Points} {o : Ops} {M : Mixture} (r : RotationClauses G o) (B : Built S G o M) (V : M.T.L) :
+    M.T.par (M.T.star V) = M.T.star (M.T.par V) := by
+  rw [← star_par_of_built r B V, Xi.par_par]
+
+/-- **The total variation by `Q` of a product of fields has vacuum value zero**: the closed leaf `TotalFromCharge`, for the limit theories.
+Its premise on the localized charge is the Ward identity at real time. -/
+theorem totalAtRealTime (tc : TotalFromCharge) (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E) (words : SeparatedWords P E) (odd : Energy.OddCurrents P)
+    (cons : Charges.CurrentConserved P) (ward : EuclideanWard P) (real : ChargeWitness.WardAtRealTime) (cs : CurrentStar P) (s : Selection P.R)
+    (e0 : EnergyZero (P.limit s).T) (α : Fin 2) :
+    ∀ w : Word (P.limit s).T.L, (∀ p ∈ w, HasCompactSupport p.2) → varied ((P.limit s).T.δ α) (vev (P.limit s).T) [] w = 0 := by
+  have B := built l c chosen s
+  have ax : Axioms s.S (E.G s) (E.o s) := ⟨l.points s, l.trans s, l.rot s, l.der s, l.refl s, l.bound s⟩
+  obtain ⟨e, he, hω⟩ := ChargeWitness.exists_limitA words s B
+  have r := rep_of_limit words s B strictMono_id he hω
+  have w := ward s B.onto e0 id e _ strictMono_id he hω
+  refine tc _ B.fields B.locality B.relativity e0 (par_star_of_built (l.rot s) B) α ((odd s).1 0 α).1 ((odd s).1 0 α).2 (cs s e0 α) fun V g f ρ τ R hd m hg => ?_
+  exact ChargeWitness.commutator_of_vev B.fields _ _ _ _ _ _ fun a b ha hb =>
+    real _ _ _ _ ax B _ _ (fun μ => ((odd s).1 μ α).1) ((cons s e0).1 α) _ r (w α).1 a b ha hb V f g ρ τ R hd m hg
+
+/-- The leaves about the charges, smaller than `Action.CoreLeaves`: `mirror` is a condition on the list, and `spin`, `square` are for one chirality.
+The total variation is not among them, it follows from `TotalFromCharge`. The flux of the dilation current is not among them, it follows from `Flow.LinearDilation`. -/
 structure CoreLeaves (P : Programme) (n : Names) : Prop where
   -- names and choices
   dims : NameDims n
@@ -173,20 +196,18 @@ structure CoreLeaves (P : Programme) (n : Names) : Prop where
   supplied : Supplied P
   -- the flux identity of the notes
   stress : StressWard P
-  total : TotalVariationHalf P
   spin : CurrentSpinHalf P
   square : RSquareHalf P
   half : HalfMultiplet P
   act : ChargesAct P
   -- the running of the coupling
-  dilation : DilationFlux P
   small : SmallCluster P
   running : RunningWitness P
 
 theorem chargeLeaves_of_core (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : Chosen P E) {D : BoundsSplit.Notes P.tr} {X : Xi.Auxiliary P}
     (ad : AdjointIsReflection E D) (re : OneMap.Renorm X D) {n : Names}
     (words : SeparatedWords P E) (odd : Energy.OddCurrents P) (ward : EuclideanWard P) (real : ChargeWitness.WardAtRealTime) (named : Named P n)
-    (closed : ChargesFromLabels) (h : CoreLeaves P n) :
+    (closed : ChargesFromLabels) (tc : TotalFromCharge) (dil : Flow.LinearDilation) (parity : OneMap.ParityOfLabels P) (expand : RingSplit.ExpansionBound P) (h : CoreLeaves P n) :
     ChargeScale P ∧ LabelAlgebra P ∧ ChargeSpin P ∧ ChargeAction P ∧ ChiralLabels P ∧ CurrentVariations P ∧ Reflection P ∧ PowerDecay P ∧ LogLower P := by
   have mir := mirrorNames_of_list l c chosen ad re named h.mirror
   have cons := currentConserved_of_ward l c chosen words ward h.stress
@@ -203,19 +224,16 @@ theorem chargeLeaves_of_core (l : LatticeFacts P E) (c : ClosedLeaves) (chosen :
   have ca : ChargeAction P := by
     intro s e0
     have B := built l c chosen s
-    have cl := clauses (l.points s) (l.trans s) (l.rot s) (l.der s) B
-    obtain ⟨e, he, hω⟩ := ChargeWitness.exists_limitA words s B
-    have r := rep_of_limit words s B strictMono_id he hω
     have ss (V) : (P.limit s).T.star ((P.limit s).T.star V) = V := by
       obtain ⟨V, rfl⟩ := B.onto V
       rw [B.star, B.star]; exact (null_iff B _ _).1 ((l.refl s).star_star V)
-    have ps (V) : (P.limit s).T.par ((P.limit s).T.star V) = (P.limit s).T.star ((P.limit s).T.par V) := by
-      rw [← star_par_of_built (l.rot s) B V, Xi.par_par]
-    have t (α) := vev_of_total B cl r (h.total s B.onto e0 id e _ strictMono_id he hω α)
+    have ps := par_star_of_built (l.rot s) B
+    have t (α) := totalAtRealTime tc l c chosen words odd cons ward real (currentStar_of_mirror mir) s e0 α
     exact h.supplied.charges s (closed _ B.fields B.relativity (mixtureInjective_of_leaves l c chosen s)
       (fun α V => ⟨Charges.par_δ (sp s e0) α V, Charges.par_δb (sp s e0) α V⟩) (la s e0).mixed (sv s e0)
       fun α w hw => ⟨t α w hw, total_mirror B.fields ss ps (sv s e0 α) (t α) w hw⟩)
-  exact ⟨chargeScale_of_act l c chosen named h.dims sp ca la h.act, la, sp, ca, ch, cv, rf,
-    powerDecay_of_dilations l c chosen words cons sp ca la cv h.act h.dilation h.small h.running, logLower_of_running h.running⟩
+  have sc := chargeScale_of_act l c chosen named h.dims sp ca la h.act
+  have act := Flow.dilationAct_of_linear dil l c chosen words cons parity sc la sp ch cv expand h.stress
+  exact ⟨sc, la, sp, ca, ch, cv, rf, Flow.powerDecay_of_act l c chosen words cons sp ca la ch cv h.act act h.small h.running, logLower_of_running h.running⟩
 
 end LatticeDag.NameList

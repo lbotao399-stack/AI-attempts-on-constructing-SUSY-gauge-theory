@@ -1,0 +1,2 @@
+'Paper.normalized_orientation_ratio_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.normalized_real_path_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

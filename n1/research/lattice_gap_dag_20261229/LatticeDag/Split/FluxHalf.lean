@@ -2,10 +2,10 @@ import LatticeDag.Split.Separate
 import LatticeDag.Split.Charges.Halves
 
 /-!
-# Two leaves without their mirror clause
+# Two statements without their mirror clause
 
 * `Energy.FluxFormulaHalf`: the labels of `J̄` are not chosen, they are the reflections of the labels of `J`. `fluxFormula_of_half` gives `FluxFormula`.
-* `Decay.DilationFluxHalf`: the space `U` of bilinears contains `φ`; nothing is asked of `φ̄`. `dilationFlux_of_half` gives `DilationFlux` on `U + U*`.
+* `Decay.DilationFluxHalf`: the space `U` of bilinears contains `φ`; nothing is asked of `φ̄`. `dilationFlux_of_half` gives `DilationFlux` on `U + U*`. It is no leaf any more: `LinearDilation` is used instead (`Split/Charges/Dilation.lean`).
   The reflection carries the dilation of `u` to that of `u*` (`Dilates.mirror`). On `U ∩ U*` the two nilpotent maps agree, because two-point functions determine a label (`Split.pair_separates`).
 -/
 
@@ -55,7 +55,7 @@ open LatticeDag.Charges LatticeDag.WardLabels LatticeDag.Ordered
 
 namespace LatticeDag.Decay
 
-/-- **Leaf, core.** `DilationFlux` without the clause `φ̄ ∈ U`: a space of bilinears that contains `φ` is enough.
+/-- **No longer needed.** It was a leaf; now no final theorem has it as a hypothesis, `Flow.LinearDilation` is used in its place (`Split/Charges/Dilation.lean`). The text stays as a definition. `DilationFlux` without the clause `φ̄ ∈ U`: a space of bilinears that contains `φ` is enough.
 Source: OA `overlap_supercharge_algebra_dec25.md` Lemma 3 (24) with `A = 1`, `b = 0`, and the proof of Theorem 3: "So $\Delta=3+n$ with $n^2=0$." -/
 def DilationFluxHalf (P : Programme) : Prop :=
   ∀ s : Selection P.R, Surjective (P.limit s).read → EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ), StrictMono q →

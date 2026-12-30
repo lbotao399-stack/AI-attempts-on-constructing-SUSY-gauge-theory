@@ -1,0 +1,9 @@
+'Overlap.SeaMass.GroupedCharge.root4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.root4_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.root4_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.root4_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.four_source_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.sector_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.grouped_actual_four_sector_sources' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

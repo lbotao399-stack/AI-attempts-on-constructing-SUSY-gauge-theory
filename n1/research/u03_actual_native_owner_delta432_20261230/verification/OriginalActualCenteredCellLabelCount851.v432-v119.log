@@ -1,0 +1,9 @@
+'XuGap.ActualCenteredCellLabelCount851.nativeCenteredDigitInjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCenteredCellLabelCount851.nativeFineLinkCountPerCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCenteredCellLabelCount851.nativeFineColorCountPerCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

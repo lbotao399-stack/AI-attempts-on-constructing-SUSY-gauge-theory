@@ -1,0 +1,1 @@
+totalFromCharge : LatticeDag.Action.TotalFromCharge

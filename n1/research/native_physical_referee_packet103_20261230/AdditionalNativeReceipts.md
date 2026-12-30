@@ -1,0 +1,4 @@
+# Additional exact source receipts
+
+- OriginalGroupedWhitening851.lean SHA256 87212c96c1f8e25b09940347a8891c937e55299356e4ea1bd20ab21083945cd7; final log 0b894e3c198ace8cc2d8a787cd02dfed3548cb8220a28e3bbfca3fe1f027ba1e, strict Lean4.32 exit0, 8 standard axiom reports. Actual common whole-height row determinant multiplier and singular-row vanishing, native author Pfaffian congruence. The original actual marked array generators remain separate.
+- ActualExteriorWeightedSource432.lean SHA256 2a20eeffc560b13184891d290b9eb8880555f5898ceeed3bea0e648828c657e8, strict Lean4.32 exit0 reported by the source author, 2 standard axiom reports. Actual signed finite disjoint exterior coefficient multiplication, weighted polynomial l1 product norm. This file is not a replay of the original all-depth source generator.

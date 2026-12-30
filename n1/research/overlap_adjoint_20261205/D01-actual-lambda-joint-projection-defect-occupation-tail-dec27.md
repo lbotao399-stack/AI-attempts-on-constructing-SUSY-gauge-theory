@@ -1,0 +1,31 @@
+# Actual normalized joint projection-defect tail from occupation fugacity
+Signed 947_breaking_scope, Dec27. New positive same-history joint root estimate on actual all-good OUTPUT, no graph compatibility assumption, no physical low-spectrum claim. Pins Startup71c4234f §1 (empty output flags→empty packing), actual Window Match e3d30da0 (2),(4) full regular exponent, Loop adfd5193 (4), Rectangular and invariant paired BCS terminal positive law. Same original fixed-L AP trajectory. No grade.
+
+1. Exact positive statistic. Fix actual retained all-good links, its stationary quaternionic reference P with original bounded projection row/col kernels. Actual finer histories integrated via unintegrated v=λ_all Ψ_Π (degrees may vary). Use all-degree invariant paired functional S_all, giving λ_all at each history, normalized dP_λ=λ_all dμ/Z_λ. For any set X of retained sites let E_X be orthogonal projection onto its complete spin/color quaternionic coordinates, A=(1−P)E_X(1−P), B=P E_X P. These positive quaternionic matrices ≤1 have bounded absolute row/col sums (P's original). Define actual local projection defect
+D_X(Π)=Tr_H(A Π)+Tr_H(B(1−Π))=Tr_H[E_X(Π−P)²].
+Equality follows by expanding (Π−P)², whose blocks relative P are (1−P)Π(1−P) and P(1−Π)P. Thus D_X=Σ_{x∈X} d_x with d_x≥0 true squared projection-column defect, no graph divide. This works also if occupied index differs from reference.
+
+For θ>0 set C=exp[θ(A−B)/2], a quaternionic positive one-particle map preserving reference occupied/empty. On original unintegrated Ψ_Π with orthonormal occupied frame Q (any degree), invariant norm of its exterior image is λ_all det_H(Q† exp[θ(A−B)] Q). Scalar operator Jensen on eigenvectors of the compressed exponential gives
+log det_H(Q† exp[θ(A−B)]Q) ≥ θ Tr_H(Q†(A−B)Q)
+(each logarithm of expectation of exponential ≥ expectation of exponent). Multiply by exp(θ Tr_H B). Therefore pointwise
+λ_all exp(θ D_X) ≤ exp(θ Tr_H B) S_all(∧C v).
+Integrate exact original histories. No low inverse, no rank assumptions.
+
+2. Evaluate RHS by actual normalized REGULAR exponent. On all-good retained output the original packing is empty, even though ALL finer flags were integrated. Thus integrated ket equals c exp W Ψ_P, full positive-slot regular exponent W=Ŵ+R; spin-root absolute coefficient norm ε_j≤C/x_j by verified Window Match plus b⁴ reanchor. Reference occupied wedge under ∧C gains det_C exp(−θ B/2)=exp(−θ Tr_H B), canceled EXACTLY by the compensating factor. Relative particle excitations transform by exp(θ A/2), hole excitations by inverse occupied exp(θ B/2) in the conjugate removal coordinates. Hence after invariant paired Gaussian bra the ratio to base Z_λ is
+ exp(θ Tr_H B) S_all(∧C v_integrated)/S_all(v_integrated)
+ = E_{Q_θ} exp W / E_{Q_0} exp W,
+where Q_0 is actual pairing covariance (particle-particle and hole-hole, no mixed) and Q_θ applies the two bounded exponent maps on those slot coordinates, with original J and signs. ALL-degree functional essential because W preserves charge only modulo four. Positive scalar ratios follow exact invariant identity; no replacing by vacuum scalar.
+
+For fixed θ, ||Q_θ||row/col≤C_θ. Moreover total absolute kernel sum ||Q_θ−Q_0||_{entry1}≤C_θ |X|: A and B themselves have entry1 sum ≤C|X| from the two projection row/col sums and one inserted E_X, and Duhamel/series of exp preserves this bound with fixed θ and bounded row/col. No enlarged volume. Along Q_r=(1−r)Q_0+rQ_θ the connected terminal Wick logarithm is analytic for original h reserve sufficient to pay √C_θ per closed half-slot. The elementary tree/Gram estimate of local reference-change lemma with one MARKED covariance edge gives |[D_Q log E_Q e^W]_{uv}|≤C_θ ε_j uniformly: every connected term has ≥1 W vertex, root at marked endpoint, sum other slots/vertices with h reserve, no factor of total retained volume. Equivalently mark one closed pair in the convergent connected series. Integrate derivative in r against entry1 norm of Q_θ−Q_0, obtaining
+|log(E_{Q_θ}e^W/E_{Q_0}e^W)|≤C_θ ε_j |X|.
+This bound requires θ fixed inside the actual original h reserve; cannot silently let θ grow like g^-2 or change fitted trajectory. Fixed large θ possible only if proof h was chosen with that reserve before delay.
+
+Combining 1–2 yields the genuine normalized joint source-law mgf
+E_λ exp(θ D_X) ≤ exp(C_θ g_j² |X|)
+for any selected retained root set X, actual all-good OUTPUT, full original finer integration, no assumed graph compatibility. Hence for fixed δ>0,
+P_λ(d_x≥δ for EVERY x∈X) ≤ exp[−(θδ−C_θ g_j²)|X|].
+Also for singleton x the same positive moment gives E_λ d_x≤C g_j² (or use first derivative of exact fugacity at θ=0). Combining Markov for one distinguished bad root with joint estimate by min≤geometric mean yields
+P_λ(all selected bad) ≤ (C g_j²/δ)^{1/2} exp[−½(θδ−C_θ g_j²)|X|].
+This is a ROOTED non-volume joint cluster price under a true positive occupation-sum law; it can in principle control percolation of fixed-threshold local projection defects if original h allows θδ larger than cluster combinatorial cost. It is not exp(−cS_j²) per bad root with δ=t_j², and no such claim.
+
+3. Scope and main obstruction. For fixed finite terminal retained s,d, λ_all≥physical p0 and actual finite paired source family can dominate original weight if Zλ/Z0 uniformly bounded from original C14. At intermediate growing retained dimension, Zλ/Z0 extensive; this normalized λ law alone is not physical p0 law. Extra adaptive defect slots increase this problem. The event d_x small is local column ℓ² control of projection difference, not whole kernel row ℓ1 or operator bound: a delocalized rank-one quaternionic defect can have every d_x tiny but operator distance one. Thus to use as high-Schur mandatory bad seed one still needs decomposition into localized high graph defects vs coherent low block, or a deterministic high-gap test based on these local column moments and original overlap locality. The estimate supplies real joint normalized law control of one natural local projector-defect event and no global compatibility, but cannot be advertised as D01.2 score closure. Signed.

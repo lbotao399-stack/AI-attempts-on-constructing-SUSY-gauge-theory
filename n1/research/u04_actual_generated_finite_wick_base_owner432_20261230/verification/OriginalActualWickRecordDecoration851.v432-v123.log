@@ -1,0 +1,11 @@
+'XuGap.ActualWickRecordDecoration851.actualPairEndpointMem' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualPairEndpointUnique' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualPairEndpointDistinct' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualPairCannotSendAccept' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualRecordSend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualRecordAccept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualRecordSendIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualRecordAcceptIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordDecoration851.actualWickGeneratedValidDecoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

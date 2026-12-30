@@ -1,0 +1,5 @@
+'XuGap.ActualSelectedResolventSplit851.actualSplitSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedResolventSplit851.actualResolventSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedResolventSplit851.actualResolventCutoffEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

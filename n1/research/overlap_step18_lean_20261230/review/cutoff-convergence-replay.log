@@ -1,0 +1,7 @@
+'Step18.Canonical.cutoff_error_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_error_uniform_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_error_seminorm_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.compactCutoff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoffDefect_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.fixed_defect_derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18.Canonical.cutoff_defect_uniform_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

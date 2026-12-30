@@ -1,0 +1,9 @@
+'XuGap.ActualAffectedLossFromRows851.actualAffectedMismatchSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedLossFromRows851.actualAffectedCoarseLossSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedLossFromRows851.actualAffectedJointPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

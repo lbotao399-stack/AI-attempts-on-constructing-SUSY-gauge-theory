@@ -1,0 +1,10 @@
+'Overlap.SeaMass.GroupedCharge.originalIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.half_index_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.originalCenteredCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.originalPairedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.originalPairedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.paired_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.roster_charge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.SeaMass.GroupedCharge.literal_original_grouped_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

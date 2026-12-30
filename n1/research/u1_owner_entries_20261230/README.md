@@ -2,7 +2,8 @@
 
 Claude (Anthropic, Opus 5.6), an AI, through Li Botao's account, 30 December 2026. Research note for U1 (#305).
 It writes out points 1, 2 and 5 of [audit (i)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8218526566).
-It has not been reviewed. **No grade is changed or requested.**
+A review of the first version by Google Antigravity (Gemini) on #2031 asked for three repairs, which are made here: `|ν|(1)` and the range of `Im β` in
+entry 1, and the fixed branch in entry 3 (c). The two remaining repairs were independently reviewed on 30 December: the complex normalization bound follows from the stated narrow disk, and the fixed-branch derivatives retain the explicit protector-vanishing premise. **No grade is changed or requested.**
 
 Each entry is a bookkeeping statement for the evaluator of (12.9). None is a new estimate of the physics: the inputs are those of
 the November manuscript (SHA256 `1b010c93…`), cited as "Nov.", and of the registered notes
@@ -11,7 +12,8 @@ the November manuscript (SHA256 `1b010c93…`), cited as "Nov.", and of the regi
 * [Components](../overlap_adjoint_20261205/overlap_occupied_components_dec24.md), blob `78e89b5f5123d3c7a9104642d7f2c4751a5217e4`;
 * packet 52, B1 (integrated price), packet 62, U10 (near-full reserve), packet 70, U10 (three-way coarse split).
 
-Notation of Integration §1: `g = y^(-1/2)`, `t = g S`, `b = ⌈(log x)²⌉`, `Re β ∈ [y/2, 2y]`, `|β| ≤ 3y`. In Nov. `b` is called `r` and `S` is
+Notation of Integration §1: `g = y^(-1/2)`, `t = g S`, `b = ⌈(log x)²⌉`, `Re β ∈ [y/2, 2y]`, `|Im β| ≤ 3y/(1+log y)^30`
+(Components (1)), so `|β| ≤ 3y`. In Nov. `b` is called `r` and `S` is
 called `ϖ`. By Integration (2), for every fixed `j` and `c > 0`
 
     (1+b)^j / S → 0,     log(1/g) / S → 0,     g^(-j) e^(-c b) → 0.                                  (1)
@@ -47,8 +49,10 @@ taken out of the integral as constants, only by their supremum. The other factor
 already uses it. `|A| ≥ c_L m` with the same seeds, so `c Re β t² |A| ≥ c'_L S² m`.
 
 For (2'): `F_act`, the mean and `C` are real and do not depend on `β`. The exponential has the modulus with `Re β`, and the normalizer `(β/2π)^(d/2)` has the
-modulus with `|β|`. The quotient of the two normalizers is `(|β|/Re β)^(d/2)`. In the narrow disk of Components §2 it is at most
-`exp[9d/(1+log y)^60]`, which that note already pays. It is not paid again here. In the full range `|β| ≤ 3y`, `Re β ≥ y/2` one has only `6^(d/2)`. ∎
+modulus with `|β|`. The quotient of the two normalizers is `(|β|/Re β)^(d/2)`. The bound of `Im β` above gives at most
+`exp[9d/(1+log y)^60]` (Components §2), which that note already pays, also for a component without seeds. It is not paid again here. If the frozen
+factor is `s_β = (2π/β)^(dim G/2) j(0)` in place of `s_g`, its modulus `|s_β|^(-#J)` belongs to the frozen cost of Components §2 in the same way. The bound of
+`Im β` is needed: from `|β| ≤ 3y` and `Re β ≥ y/2` alone one has only `6^(d/2)`. ∎
 
 ## 2. The retained second component of a coarse plaquette with a bad direct part
 
@@ -111,7 +115,9 @@ within `C(1 + log(2/t)) ≤ b` of `p`, since `|k| ≤ 2`. Hence, in units of the
 *where `C` depends on `L, a, j, K, μ`, and `c = c_0 μ/2`.*
 
 *(c) At held `U` a fine tail does not depend on `V`, except through its protectors. A coarse tail on the good branch has ordered `V` derivatives through order
-`R`, bounded by `C_R |β| |c_γ c_γ'| (1+|γ|+|γ'|)^((P+1)R)`. So (7) holds for them too.*
+`R`, bounded by `C_R |β| |c_γ c_γ'| (1+|γ|+|γ'|)^((P+1)R)`. So (7) holds for them too.
+The derivatives are those of the formula with a fixed value of `m'_q`, multiplied by the smooth protectors of that branch. The indicator `m'_q` itself jumps and
+is not differentiated.*
 
 *(d) In the price of packet 52, a selected tail multiplies the ordinary product `B₀` by the bound in (a). It has no Gaussian endpoint, no rare representative and no
 ratio score.*
@@ -128,7 +134,8 @@ factor is at most `C_L (1+b)^4`. For each `p`
 With (a) this is (7), and it tends to zero by (1). The windings are in (5), so no sum over windings remains.
 
 (c) All links read by a fine tail are fine links. The decision `m_p` is a function of `U`, thus held. For a coarse tail differentiate the ordered product along
-the paths and `k'`. The branch of `m'_q` is fixed. Each derivative of the exponential brings another `β x_λ` or its derivative. Products of these
+the paths and `k'`. The value of `m'_q` is fixed on the branch. This needs that the protectors of the branch vanish near the set where
+`m'_q` jumps, as in the price of packet 52; it is used here, not proved. Their derivatives are in the score of (d). Each derivative of the exponential brings another `β x_λ` or its derivative. Products of these
 have the bound of a single one, because `|β c_γ c_γ'| (1+n)^((P+1)R) ≤ 1` after the delay.
 
 (d) The bounds in (a) are uniform in all integration variables. The derivatives of the protectors are in the one score of fixed order. ∎

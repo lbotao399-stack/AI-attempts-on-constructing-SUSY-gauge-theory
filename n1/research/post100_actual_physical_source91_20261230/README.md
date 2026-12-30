@@ -1,0 +1,5 @@
+# Actual H2 owner transport and physical source scaling-degree receivers
+
+The actual H2 same-owner local strong witness closure uses the original fine-level selector metric for the pre-L cardinality count, the actual truncated support and shared H5 partition for owner membership. It pays a local fraction of the one true strong reserve, retains weak exterior rows, and keeps long tails separate. Independent B7 review accepted the mathematical scope; native strict compilation remains separate.
+
+Six independently B1-reviewed B7 mathematical receivers establish separated physical profile power bounds, pointwise derivative bounds by actual stress-shell transfer, independent and adaptive nested shrinking radii, the chosen full coincident extension using averaged contact quadrature, and relative diagonal scaling degree/contact order necessity. Each uses the actual normalized marked source, with required Ward/RP hypotheses explicit. The full mixed all-array source cap and physical RP/period-uniform assertions remain separate; no score, ledger or frozen rubric changes.

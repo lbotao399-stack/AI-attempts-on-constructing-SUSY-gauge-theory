@@ -1,0 +1,36 @@
+# Joint terminal Gram mass interpolation, exact positive product and remaining contact obstruction
+Signed 947_breaking_scope, Dec27. Research-only exact finite-dimensional algebra on actual original positive-Pf p0>0 with same physical fine graph and fixed auxiliary B rows. No claim of actual D01 closure. Companion corrected full-end telescope and original Square d9abbdc1ba3f43b8fa719d4d302433128f12b480 (1)–(4), Rectangular99ccc444c8cc938df7160bc6f07061d8c77ef898, Window positive dcb999392bb46e7bcb22cb2fc26150c3fad010a3. Use quaternionic line coordinates (or complex embedding and half-complex traces/Moore determinant); all actual row partners retained. At singular p0 use original undivided paired coefficients for polynomial statements, not divided inverse.
+
+1. Actual graph terminal map and exact product target. Let X graph from fine plus to fine minus; B_+,B_- actual auxiliary observed rows on each chirality, real quaternionic spin-blind. Write
+D=B_- X B_+†, A=X B_+†, v=B_- X f, u=Xf
+for one fixed quaternionic input line f including its physical current multiplier. We use trace over all fine output lines in A, not sum of unrelated histories. Corrected full rectangular end gives terminal piece
+T=T_1=A D†(I+DD†)^-1 v.
+For μ≥0 put T_μ=μ² A D†(I+μ² DD†)^-1 v=μ² A G_μ D†v with G=(I+μ²D†D)^-1 and J=(I+μ²DD†)^-1. This is the exact fine inverse difference obtained by a positive localized balanced mass deformation of the fixed observed coarse rows (same Woodbury graph algebra); μ=0 gives zero. Even without interpreting deformation, this is a well-defined algebraic interpolation. Differentiate ordinarily in μ:
+T'_μ=2μ A G_μ D† J_μ v.
+Cauchy–Schwarz in G and μ²D G D†=1−J imply
+||T'_μ||²≤4 tr_H(A G A†) v† J (1−J) J v ≤4 tr_H(A G A†) v†J v.
+All norms on one quaternionic line are conventional complete-pair norms; complex embedding may contribute fixed factor2 only. Integrate μ from0 to1, apply ordinary Cauchy–Schwarz in that parameter:
+||T_1||²≤4∫₀¹ tr_H(A G_μ A†) · v†J_μ v dμ.
+This is the desired pointwise same-history weighted product, not a multiplication of independent expectations of H and B X f. A sufficient actual estimate for terminal physical O(a²) is E_0∫ product≤C a². With F_m filter contraction on terminal piece, the same bound applies before filter; one can also replace A,u by F_m A,F_m u in this algebra, but those rows are then adaptive and current physical source bound is unproved.
+
+2. Exact mixed positive determinant coefficient. Let L_μ=det_H(I+μ²D†D)≥1. For μ>0 form the augmented quaternionic matrix
+W(t,s) = [ μD, √s v ; √t A, √(ts) u/μ ].
+The first block rows/cols are actual terminal observed lines; the added rows range over all fine minus complete lines, and the added column is the actual fine plus current line. This is simply the physical matrix between these line lists, rescaled by row weights: coarse weights √μ each; fine-row weight √(t/μ); fine-current column √(s/μ). Thus det_H(I+W†W) is the paired-source determinant for these weighted same-history lines, coefficientwise via original quaternionic occupation law, or by Moore Cauchy–Binet. At p0 multiply by the vacuum; derivatives at zero in t,s are original positive complete pair coefficients including every allowed coincidence, rank restriction and partners. The μ weights can equivalently be taken without μ^-1 by replacing W by [μD, μ√s v ; μ√t A, μ√ts u], then divide the relevant coefficient by μ⁴.
+
+For a single extra quaternionic column, use positive block Schur determinant:
+det_H(I+W†W)=det_H(K_t) [1+s S_t],
+K_t=I+μ²D†D+t A†A,
+S_t=v†v+t μ^-2 u†u−(μ v†D+t μ^-1u†A) K_t^-1 (μ D†v+t μ^-1 A†u).
+The scalar Schur complement is real nonnegative as usual (quaternionic positive Hermitian determinant identity via symplectic Gaussian elimination). At t=0, S0=v†Jv. Differentiate at t=0: S'_0=μ^-2||u−μ² A G D†v||². The real determinant derivative is L tr_H(G A†A) (half-complex trace in doubled representation). Therefore exact
+[t s] det_H(I+W†W) = L_μ [ tr_H(A G A†) v†Jv + μ^-2||u−T_μ||² ].
+There are no signs or separate vacuum determinants omitted. Both summands nonnegative. Combining with §1,
+p0||T||² ≤4∫₀¹ p0 L_μ^{-1}[t s] det_H(I+W†W) dμ
+or, more usefully, exactly the product part only. This gives a finite conditional positive joint Pfaffian/Gram route which does not need a deterministic sharp product norm. The full coefficient bound as written is not yet useful near μ=0 because its direct term has μ^-2.
+
+3. Precise remaining analytic/source obstruction. The first summand is the desired normalized product of two observed susceptibilities with positive coarse metric resolvents. But the full physically allowed coefficient also includes μ^-2||u−T_μ||²: the massive fine inverse on the original fine current, including the genuine unfiltered fine-mass/current contact. Even at μ=0 this contact is divergent under a naïve physical integrated mass/current/current renormalization (relative power degree2), and after multiplying μ^-2 it cannot be integrated near zero. It cannot be dropped by positivity. If one artificially replaces the bottom-right matrix entry u by zero, the same calculation instead yields L[product+μ^-2||T_μ||²], which would dominate the target without the unfiltered fine direct corner. But setting that entry to zero is subtraction of a **divided centered K contraction between full fine current and fine mass rows**, NOT the local C^-1 fine contact or noisy birth that original Insertions(2) allows one to remove. The proposed determinant with u=0 therefore is NOT automatically a physical source coefficient covered by the current hierarchy. No legitimate source normalization has been exhibited that implements this subtraction before actual integration. A separate normalized joint marked covariance estimate for the product term with no direct mass/current contraction, or an actual physical Fejér row renormalization eliminating that contact, would suffice. The previous fixed-terminal two-odd-marks first-join estimate had only a fixed terminal opposite test, not this extra all-fine mass row, and cannot be transferred without such a proof.
+
+Analogous global positive mass resolvent identity: on a K singular channel s_j, adding actual physical centered balanced mass m gives K_m†K_m=s_j²/(1+m² s_j²), Pf_m=p0∏_j(1+m²s_j²) in quaternionic line convention. For any current f,
+Pf_m||K_m f||²−p0||K f||² = p0 Σ_j s_j²||f_j||²[∏_{k≠j}(1+m²s_k²)−1].
+This polynomial difference contains only distinct singular channels; it does not measure the positive SAME-channel J_m=m²s_j⁴/(1+m²s_j²). A sufficient low physical current test would be E_0<f,J_q f>≤C a²/β² for q=q_N≈a/β, since c≤aε implies K†K E_low≤[1+C(aε/q)²] J_q. Free Gaussian curvature covariance produces this scale, but actual mass source normalization alone gives the displayed distinct-channel difference, not this positive inverse resolvent. The extensive vacuum mass normalization and direct contact are additional issues.
+
+These exact joint Gram identities isolate a concrete unresolved original physical source coefficient; they do not justify multiplying separate averages, subtracting divided inverse hidden as a local contact, replacing the original measure by two copies or claiming spectral observation from a finite terminal quadratic mass alone. Independent audit requested. Signed.

@@ -1,0 +1,4 @@
+'XuGap.ActualNativeReserveFromCarry851.fineCarryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeReserveFromCarry851.fineReserveFromActualCarry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

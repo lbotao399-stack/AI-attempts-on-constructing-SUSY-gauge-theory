@@ -1,0 +1,6 @@
+'Paper.eval_pfaffianPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.eval_affinePolyMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.eval_detPolyMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.pfaffian_sq_complex_selfdual_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.pfaffian_sq_of_polynomial_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_pfaffian_normalized_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

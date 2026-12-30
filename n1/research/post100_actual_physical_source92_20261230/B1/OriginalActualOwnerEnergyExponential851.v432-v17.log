@@ -1,0 +1,4 @@
+'XuGap.ActualOwnerEnergyExponential851.sumOwnerRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerEnergyExponential851.exactOwnerProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerEnergyExponential851.exactOwnerModulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerEnergyExponential851.ownerProductSc' depends on axioms: [propext, Classical.choice, Quot.sound]

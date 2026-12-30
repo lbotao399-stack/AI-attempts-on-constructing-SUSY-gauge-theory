@@ -1,0 +1,5 @@
+<replay>/src/Step18Packet/PhysicalCompactReconstruction.lean:18:0: warning: Definition `physicalTranslationRegularity` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step18Prep.physicalTranslationRegularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Prep.reconstructPhysicalCompact' depends on axioms: [propext, Classical.choice, Quot.sound]

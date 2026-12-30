@@ -1,0 +1,2 @@
+'Paper.actual_author_reflection_quarter_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_author_reflection_all_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualAnnularAffineReserve851.squareDifferenceLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAnnularAffineReserve851.actualAnnularFineSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAnnularAffineReserve851.actualAnnularNoiseSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAnnularAffineReserve851.actualAnnularFineAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAnnularAffineReserve851.actualAnnularNoiseAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

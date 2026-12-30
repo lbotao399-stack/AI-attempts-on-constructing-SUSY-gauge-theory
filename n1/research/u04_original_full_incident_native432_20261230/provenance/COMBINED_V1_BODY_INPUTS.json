@@ -1,0 +1,192 @@
+{
+  "combined": "OriginalActualFullIncidentNativeCombined432.lean",
+  "imports": [
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.Star.Real",
+    "Mathlib.Analysis.Complex.Trigonometric",
+    "Mathlib.Analysis.SpecialFunctions.Exp",
+    "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+    "Mathlib.Data.Finset.Union",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.LinearAlgebra.Matrix.DotProduct",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.MeasureTheory.Group.Integral",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
+    "Mathlib.MeasureTheory.Integral.MeanInequalities",
+    "Mathlib.MeasureTheory.Integral.Pi",
+    "Mathlib.MeasureTheory.Measure.WithDensity",
+    "Mathlib.Probability.Moments.MGFAnalytic",
+    "Mathlib.Tactic",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "OriginalActualCompulsoryOwnerPhysicalData851",
+    "OriginalActualWholeMatchingAggregate851Port",
+    "XuGap.OriginalMarkedGaussianWhiten944",
+    "XuGap.OriginalMixedPackingComponents944",
+    "XuGap.OriginalSeedEnergyAllocation944",
+    "XuGap.OriginalShortMandatoryHalo851"
+  ],
+  "bodies": [
+    {
+      "module": "XuGap.OriginalMarkedGaussianSpectrum944",
+      "path": "XuGap/OriginalMarkedGaussianSpectrum944.lean",
+      "sha256": "b8be858abaee5040dd01026223373584a1aaa83ea90c729a66dc7d9015e2afef",
+      "bytes": 2459
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianPhysical944",
+      "path": "XuGap/OriginalMarkedGaussianPhysical944.lean",
+      "sha256": "c129f249dbffd92936bf3613c1fdfc8d6f54b970662a11b02d433ce21b309c15",
+      "bytes": 2751
+    },
+    {
+      "module": "XuGap.OriginalMarkedCovarianceCap944",
+      "path": "XuGap/OriginalMarkedCovarianceCap944.lean",
+      "sha256": "f74be8dde944a094cd8f761001155a9fda695f40cc6659ccb150d0226638d140",
+      "bytes": 6042
+    },
+    {
+      "module": "XuGap.OriginalMarkedSelectedCovariance944",
+      "path": "XuGap/OriginalMarkedSelectedCovariance944.lean",
+      "sha256": "8796753cef8817d7c4d6c8450dfe01cbc2aa8f4fd4012bf1923c214577cf511e",
+      "bytes": 4115
+    },
+    {
+      "module": "XuGap.OriginalMarkedTail944",
+      "path": "XuGap/OriginalMarkedTail944.lean",
+      "sha256": "cd855ef1e3cd375b52fe095e1ba285256d250cef3ffa445d4125e1d87b61f3e4",
+      "bytes": 2047
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianProbability944",
+      "path": "XuGap/OriginalMarkedGaussianProbability944.lean",
+      "sha256": "f09b4213615951ea01534fb2b872dd735ec3c24bcf7412734b2245cd4b8b6477",
+      "bytes": 7532
+    },
+    {
+      "module": "XuGap.OriginalSelectedGaussianVectorTail944",
+      "path": "XuGap/OriginalSelectedGaussianVectorTail944.lean",
+      "sha256": "445cdc4e2e22ea9f702ffcdd92a025edede583428cea39eeb7adac9ef6d97f45",
+      "bytes": 3492
+    },
+    {
+      "module": "XuGap.OriginalSelectedRatioFourth944",
+      "path": "XuGap/OriginalSelectedRatioFourth944.lean",
+      "sha256": "c8de2b66495617aa44d01af3718ad4855359270007ee255dbb0b46c5d24c799a",
+      "bytes": 4728
+    },
+    {
+      "module": "XuGap.OriginalSelectedGaussianScoreMoment944",
+      "path": "XuGap/OriginalSelectedGaussianScoreMoment944.lean",
+      "sha256": "394985181434b9d7db734b600de5cf1540c2122a03b3dc7a0a4bd44fcc8c9547",
+      "bytes": 6164
+    },
+    {
+      "module": "XuGap.OriginalSelectedGaussianHolder944",
+      "path": "XuGap/OriginalSelectedGaussianHolder944.lean",
+      "sha256": "2fa869d36c2b194aa8b82c914277d0dd6d7da272a37c8a54000a8e0e705d3b13",
+      "bytes": 2076
+    },
+    {
+      "module": "XuGap.OriginalSelectedGaussianComponent944",
+      "path": "XuGap/OriginalSelectedGaussianComponent944.lean",
+      "sha256": "6a2b8cc66cca3983d926af021828ecaf05a3424f905bfffcb304be5466957e90",
+      "bytes": 4266
+    },
+    {
+      "module": "XuGap.Sprint19Gaussian",
+      "path": "XuGap/Sprint19Gaussian.lean",
+      "sha256": "663d0ae4682cf968a088fee3cd699be383a1d3a9f349c24a1e5e46bfc649b1b7",
+      "bytes": 7205
+    },
+    {
+      "module": "XuGap.Sprint19SignedTransport",
+      "path": "XuGap/Sprint19SignedTransport.lean",
+      "sha256": "33f5a379c8234f11388aa400ee4d67c80cf84649112599682cb52e46f59dced5",
+      "bytes": 6355
+    },
+    {
+      "module": "XuGap.Sprint19JointEntropy",
+      "path": "XuGap/Sprint19JointEntropy.lean",
+      "sha256": "cfd191ec3b77d3a634b90744d9fc49d0fecc30a3f7475794ff39a8a7e119acc5",
+      "bytes": 6311
+    },
+    {
+      "module": "XuGap.Sprint19Precision",
+      "path": "XuGap/Sprint19Precision.lean",
+      "sha256": "c9f36d3739e383b44a8593996d94591f1b96c62000a0bc73856aea2687b1fce0",
+      "bytes": 6269
+    },
+    {
+      "module": "XuGap.Sprint19FiniteColumns",
+      "path": "XuGap/Sprint19FiniteColumns.lean",
+      "sha256": "253d73bcd712fa9ffce36e6523e1468809d57b175edbd5b5d2349233bc487480",
+      "bytes": 8770
+    },
+    {
+      "module": "XuGap.OriginalActualJoinedCovariance944",
+      "path": "XuGap/OriginalActualJoinedCovariance944.lean",
+      "sha256": "23dc0c4a7f8407acf16de6c7dffd093e0704f6e6331315b1f05d54b1e40c65b8",
+      "bytes": 2418
+    },
+    {
+      "module": "XuGap.OriginalMarkedJoinedRegistration944",
+      "path": "XuGap/OriginalMarkedJoinedRegistration944.lean",
+      "sha256": "5648bbef964cae4857c7e9d86dc089e8c0764e6df77b9f0b9916cc13a3723292",
+      "bytes": 5169
+    },
+    {
+      "module": "XuGap.OriginalMarkedComplexGaussian944",
+      "path": "XuGap/OriginalMarkedComplexGaussian944.lean",
+      "sha256": "c5a4e6074806451c228725f8c7b10a79700ffe1c0fa22b8c09a3b15ad6954750",
+      "bytes": 7986
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianMarginalMatrix944",
+      "path": "XuGap/OriginalMarkedGaussianMarginalMatrix944.lean",
+      "sha256": "fa0ab6ef55f262f50ec04fb327695dd5a851484f757907a54a59437b4a499d02",
+      "bytes": 3289
+    },
+    {
+      "module": "XuGap.OriginalMarkedComplexMarginal944",
+      "path": "XuGap/OriginalMarkedComplexMarginal944.lean",
+      "sha256": "1ed04f2e65e8553ae00a5da8c81a497d00e6b96e61829653b1994ff002e537aa",
+      "bytes": 5009
+    },
+    {
+      "module": "XuGap.OriginalMarkedJoinedGaussianFactor944",
+      "path": "XuGap/OriginalMarkedJoinedGaussianFactor944.lean",
+      "sha256": "a565413b3bdf66002efc05b586dd8b8f88e1715661d8e5ecfcba0d06fadc2754",
+      "bytes": 4709
+    },
+    {
+      "module": "XuGap.OriginalMarkedJoinedGaussianIntegral944",
+      "path": "XuGap/OriginalMarkedJoinedGaussianIntegral944.lean",
+      "sha256": "0f148866ea449ede5b3eb92863e2c237df421f53a5224d8ecc905f770f601f55",
+      "bytes": 3041
+    },
+    {
+      "module": "XuGap.OriginalMarkedComplexCover944",
+      "path": "XuGap/OriginalMarkedComplexCover944.lean",
+      "sha256": "abee13951e141fdb5dc1334500bd73a7b340f6b7c8eb99ab6bfc2ff50afb5f9b",
+      "bytes": 1427
+    },
+    {
+      "module": "OriginalActualFullIncidentMatchingIntegrated851Port",
+      "path": "OriginalActualFullIncidentMatchingIntegrated851Port.lean",
+      "sha256": "ce018bbbb2ad1ec1c0a77574ad6990fd75334e038527a72e547fd1e2447509d9",
+      "bytes": 38486
+    },
+    {
+      "module": "OriginalActualFullIncidentNativeMatchingIntegrated432",
+      "path": "OriginalActualFullIncidentNativeMatchingIntegrated432.lean",
+      "sha256": "e16e961c5448f4b689577976afe5b6aaed5d50409a2d72a45d447652f751591f",
+      "bytes": 5896
+    }
+  ],
+  "sha256": "18701cfa973b0b06cf05959aa6a57fc5729dbd73e1d7f4e0d05d1ce4ec40295e"
+}

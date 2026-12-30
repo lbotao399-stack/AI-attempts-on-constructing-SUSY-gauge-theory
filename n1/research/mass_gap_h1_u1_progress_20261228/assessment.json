@@ -2052,8 +2052,8 @@
       }
     },
     "U1": {
-      "graded": 73.75,
-      "graded_exact": "295/4",
+      "graded": 75.0,
+      "graded_exact": "75",
       "closed_atomic_weight": 10,
       "atoms": 19,
       "complete_atoms": 2,
@@ -3925,9 +3925,9 @@
             "U1.U17",
             "U1.U18"
           ],
-          "grade": "1/4",
-          "basis": "Reviewed narrow ingredient in #1713. The original U01 ordered words and denominator are tied to a single renormalization and ordered cutoff then period limits. Under IsLatticeLimit and almost-everywhere Good, the checked tests exclude zero renormalization, all two-point limits vanishing and a vacuum-only Hilbert space. Final.vacuum selects a component. The review client checks that the assumed sector gap gives the exact closed-interval vacuum projection and joint spectral support for every vector in one nontrivial component at half the given threshold. No credit for constructing that input or for naming a draft target.",
-          "remaining": "Close U03–U18 on one actual interacting history. Justify the physical target, mass prescription and full native H1 application or a proved comparison. Pin XuGap.ActualLatticeMassGapStatement, prove it unconditionally and obtain the complete official trust-zero replay and independent scientific and implementation acceptance.",
+          "grade": "1/2",
+          "basis": "Substantial checked conditional reduction on the actual original all-site four-antiperiodic SU(2) adjoint-overlap law, not just input tests. #2057 PhysicalSector.reduction selects one common first cutoff and almost-everywhere coupling/period subsequences from the exact original massless and residual-mass ordered sources, builds a common physical mixture and subsequently a pure sector, deriving the chiral reading, odd vector, nonfree tests, closed-interval vacuum projection and invariant spectral support conditional on explicit Prices/Supply physical estimates. Shared measured H1 comparison is checked and distinct from actual U18 H1 instantiation. Exact original 73 paths integrated #2064, main 27bf09a9; author 66 strict client modules, 319 local/321 joint standard-axiom reports, empty-kernel audit 97439 constants; independent root historical-source-only verifier reproduced 3345 external inputs, 66 clients, 319 roots and driver digest, exact 128-word Wick residue. Two independent frozen scientific scope ACCEPTs for half only. This is a checked conditional reduction, not an end-to-end actual lattice theorem or independent fresh compiler replay.",
+          "remaining": "Prove all explicit actual Prices/Supply lattice estimates and complete U03–U18 on one original selected interacting history: uniform normalized RG and contact/source, fixed-side signed P/A pair window, original low-tail/field/energy/sector reconstruction, and actual H1 invocation or proved exact comparison without additional premises. Then pin and prove the official unconditional XuGap.ActualLatticeMassGapStatement with complete trust-zero end-to-end replay and independent scientific and implementation acceptance. U18, official Xu and all other grades unchanged.",
           "evidence": [
             {
               "path": "n1/research/lattice_gap_statement_20261229/LatticeGap/Fields.lean",
@@ -4008,6 +4008,71 @@
               "path": "n1/research/mass_gap_u19_cross_family_decision_20261230/replay.py",
               "commit": "34221ab9943131464e083c659bd4aaa43c283bf2",
               "blob_sha": "61560b61fb4a8c0270403959c5c183e3586949e7"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Root.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "c0135197bb5f6adae62d39420e0a10c57445be3e"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Sequence.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "9daee0f07f46ad6e1820cce0912289e3b4ede330"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Construction.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "28768914a956b93f09e2d7846fcaf966ec7916a8"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Interval.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "9756f871aaa94ec4ee00d9d1aba2f9c053ac9d07"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Exact.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "88a21591b59b7075fc5d91c30cc379ed25b7929b"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Physical.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "c34b90385ec983fc246fa354c54cc40eb76a8f20"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Comparison.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "9bb97edafc212edf5f10e7ce2dbcb16636969761"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/Measurements.lean",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "b208c8e60064d707bfdd89ecb39ae21cb27c954d"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/replay.md",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "dd2ec0db980abc2b4c294e8aa750d4b895cbfa3d"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/verify.py",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "e0b6bda13caf5f01cf662a35bfa970c7583f7423"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/sources.py",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "efc0124227c764bb34c03b6199fc1c600713420b"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/INDEPENDENT_SOURCE_INTAKE.md",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "62ef2bffcaeeb6a6b4f3f58ea4d92a648e0030ab"
+            },
+            {
+              "path": "n1/research/mass_gap_u19_physical_sector_20261230/INDEPENDENT_SCIENTIFIC_HALF_REVIEW.md",
+              "commit": "27bf09a9bec03c1ad076eb174b064372ae102c52",
+              "blob_sha": "bc42d89f248b5833c5aac2a94a605024530b7b6c"
             }
           ],
           "open_dependencies": [

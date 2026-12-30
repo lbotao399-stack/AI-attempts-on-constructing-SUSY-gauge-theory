@@ -3,7 +3,7 @@
     python3 n1/research/reconstruction_leaves_20261230/verify.py --objects DIR [--jobs 8] [--lean LEAN] [--library DIR ...]
 
 DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py --out DIR`; those objects are taken as
-given. All other modules below ours (LatticeGap, LatticeDag, SchwartzKernel, LatticeMove, upstream's) are compiled again with `--trust=0`.
+given. All other modules below ours (LatticeGap, LatticeDag, SchwartzKernel, LatticeMove, RealFlux, upstream's) are compiled again with `--trust=0`.
 `theorems.txt` and `leaves/*.txt` list the theorems, one `name : type` in each line. The script compiles `example : type := Recon.name`,
 so a theorem that proves something else than the leaf does not pass.
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DAG, GAP = HERE.parent / "lattice_gap_dag_20261229", HERE.parent / "lattice_gap_statement_20261229"
-KERNEL, MOVES = HERE.parent / "schwartz_kernel_20261230", HERE.parent / "lattice_moves_20261230"
+KERNEL, MOVES, FLUX = (HERE.parent / f"{x}_20261230" for x in ("schwartz_kernel", "lattice_moves", "flux_real_time"))
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -35,7 +35,7 @@ def sources(gap):
             top = "" if Path(x).parent.name in PLAIN else "CommonRing." if "/CommonRing/" in "/" + x else "XuGap."
             files[top + Path(x).stem] = HERE.parent / x
     files.update(("XuGap." + p.stem, p) for p in (DAG / "Shims").glob("*.lean"))
-    for root in (GAP, DAG, KERNEL, MOVES, HERE):
+    for root in (GAP, DAG, KERNEL, MOVES, FLUX, HERE):
         for p in root.rglob("*.lean"):
             files.setdefault(".".join(p.relative_to(root).with_suffix("").parts), p)
     return files
@@ -75,7 +75,7 @@ def main():
                 for x in top.iterdir():
                     if f"{top.name}.{x.stem}" not in deps:
                         (stage / top.name / x.name).symlink_to(x)
-            elif (top.is_dir() or top.suffix == ".olean") and top.name not in ("LatticeGap", "LatticeDag", "SchwartzKernel", "LatticeMove", "Recon"):
+            elif (top.is_dir() or top.suffix == ".olean") and top.name not in ("LatticeGap", "LatticeDag", "SchwartzKernel", "LatticeMove", "RealFlux", "Recon"):
                 (stage / top.name).symlink_to(top)
         env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
         env.update(LEAN_PATH=os.pathsep.join(map(str, [stage, *libs])), LEAN_NUM_THREADS="1")

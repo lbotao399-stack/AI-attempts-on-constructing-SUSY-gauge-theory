@@ -1,0 +1,225 @@
+{
+  "compiler": "Lean4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "base_merge": "d83732595ab018ba6816b558ce3408834911d12a",
+  "base_PR": 2078,
+  "base_SOURCE_MANIFEST_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+  "ordered_modules": [
+    "OriginalActualPrincipalGramSpectral851",
+    "OriginalActualPrincipalPathPower851",
+    "OriginalActualSelectedResolventSplit851",
+    "OriginalActualPrincipalWeightedDefect851",
+    "OriginalActualResolventExponential851",
+    "OriginalActualSelectedGramWindowBinding851",
+    "OriginalActualPhysicalWindowResidual851",
+    "OriginalActualRowColQuadratic851",
+    "OriginalActualPhysicalWindowDecay851",
+    "OriginalActualSelectedCovarianceDerived851",
+    "OriginalActualFullGramEnergy851",
+    "OriginalActualFullGramWeighted851",
+    "OriginalActualSeedOwnerCardinality851",
+    "OriginalActualRatioEndpointEnvelope851"
+  ],
+  "source_count": 14,
+  "all_sources": {
+    "OriginalActualPrincipalGramSpectral851": {
+      "source": "OriginalActualPrincipalGramSpectral851.lean",
+      "sha256": "3ada2d8fec1357761d03245e0ef99411030025937791f0db29f0fa7755bd2fc0",
+      "imports": [
+        "Mathlib.Analysis.Matrix.Order",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "cd06d6738272d1a4b24ec9cb6a29705ee7563f9aac71404da152e3e9aeb6af20",
+      "log": "verification/OriginalActualPrincipalGramSpectral851.v432-v103.log",
+      "log_sha256": "c3bb98b55bf532fecf68a5e350fbf39bd2cce0df7ddf23b889376078b6ab6c2e"
+    },
+    "OriginalActualPrincipalPathPower851": {
+      "source": "OriginalActualPrincipalPathPower851.lean",
+      "sha256": "6d0362ea765d8ddd72efd2d1b41d345b011e051149258490797cfd799820cf56",
+      "imports": [
+        "OriginalActualPrincipalGramSpectral851",
+        "Mathlib.Analysis.Complex.Exponential",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 7,
+      "object_sha256": "300e163382ada6723d15792ca7990989c1442a4a7481f1b1f0a783e4b611f06d",
+      "log": "verification/OriginalActualPrincipalPathPower851.v432-v105.log",
+      "log_sha256": "d05204c453312b9739c26da0d61bbba4808059b9ab24ec15a05be30fdbaab8ce"
+    },
+    "OriginalActualSelectedResolventSplit851": {
+      "source": "OriginalActualSelectedResolventSplit851.lean",
+      "sha256": "c47edb52dc6ac28fd8aa5e8bba880e0f68bab4d2de99819364169d564fff20ab",
+      "imports": [
+        "OriginalActualPrincipalPathPower851",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "9546a636704c31b80f65b689826f862dbddc55b047f72c5767e94f418278aa91",
+      "log": "verification/OriginalActualSelectedResolventSplit851.v432-v108.log",
+      "log_sha256": "8a51a2338e11204ae01e2b3cea625f30dae5a7d6f9ce892e7c957b5741bc1e2c"
+    },
+    "OriginalActualPrincipalWeightedDefect851": {
+      "source": "OriginalActualPrincipalWeightedDefect851.lean",
+      "sha256": "4bd71d910957b4cf5253df54341f9fa0cd0cf12d4608337b5147a2e042fe5501",
+      "imports": [
+        "OriginalActualPrincipalPathPower851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "b6255ff9e60b2834116cbcb022a975a1459a5b40293423753c248e4aca5f5cca",
+      "log": "verification/OriginalActualPrincipalWeightedDefect851.v432-v110.log",
+      "log_sha256": "9348aa1b0c3da45698d99ccbc78c4466f2154550dadacddc16243a769dfce24d"
+    },
+    "OriginalActualResolventExponential851": {
+      "source": "OriginalActualResolventExponential851.lean",
+      "sha256": "c1e32dd513b412602b62441a075cf33d5f982dc160e802d477a8702fc6395839",
+      "imports": [
+        "OriginalActualSelectedResolventSplit851",
+        "OriginalActualPrincipalWeightedDefect851",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "4b8f0caa108d31d94a733fe8467f78ed68990dc9cd70e735f34ab7b9f3a95f27",
+      "log": "verification/OriginalActualResolventExponential851.v432-v112.log",
+      "log_sha256": "5f39c916c9b2ac75a3b783a36803a8a1e5059da5771d2b33184258fb43fd4da0"
+    },
+    "OriginalActualSelectedGramWindowBinding851": {
+      "source": "OriginalActualSelectedGramWindowBinding851.lean",
+      "sha256": "fa5f846877b57dc3152060ff0a96c6482de6270f46c98a7c2b63d978a7ef56d8",
+      "imports": [
+        "OriginalActualFullIncidentNativeCombined432",
+        "OriginalActualPrincipalGramSpectral851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "54462bb72f229c58bf74d3238308104284c876bf3e45704509fc38318509334e",
+      "log": "verification/OriginalActualSelectedGramWindowBinding851.v432-v106.log",
+      "log_sha256": "bf7811e2540ae2981d3c59b8f64fcb078996385824684f3c7517226f5bc0a266"
+    },
+    "OriginalActualPhysicalWindowResidual851": {
+      "source": "OriginalActualPhysicalWindowResidual851.lean",
+      "sha256": "9de62af7bbff6809ad20b3ade512598d6bc2c0846359ee7c5d34f4717418d760",
+      "imports": [
+        "OriginalActualSelectedGramWindowBinding851",
+        "OriginalActualPrincipalPathPower851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 7,
+      "object_sha256": "c8302a53089f0f02b9b2c029f07da105b9aca41300cda8314316e1cf4b13292d",
+      "log": "verification/OriginalActualPhysicalWindowResidual851.v432-v108.log",
+      "log_sha256": "33d95d81ae730c6b2a0207cebd76152ee2a8d2144eee60432e2b61220b3f96be"
+    },
+    "OriginalActualRowColQuadratic851": {
+      "source": "OriginalActualRowColQuadratic851.lean",
+      "sha256": "b5d19969259a94e2332dd6a0ed8afece652c1f3c8e5d20eae74043924945239b",
+      "imports": [
+        "OriginalActualPrincipalGramSpectral851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "e1904c83f95f33d9ca82319ead703c9bea7cafcbbe360d239efd21ac759fc0dc",
+      "log": "verification/OriginalActualRowColQuadratic851.v432-v111.log",
+      "log_sha256": "48d278b8bff8b07c0600ced136a8582ed10a286dd323527676efa38ff7e0b3a0"
+    },
+    "OriginalActualPhysicalWindowDecay851": {
+      "source": "OriginalActualPhysicalWindowDecay851.lean",
+      "sha256": "864934c1ab03a7242f06b04b5e34b0ab131e82f07ef3c784fb27b9b4eaf49d7a",
+      "imports": [
+        "OriginalActualPhysicalWindowResidual851",
+        "OriginalActualRowColQuadratic851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "cb8d6c75f292df9772f9fd43dcff5de3e9a40d4fc6b84a8203a9abc251640b14",
+      "log": "verification/OriginalActualPhysicalWindowDecay851.v432-v112.log",
+      "log_sha256": "fae099840651d22840886fb2b313fb155d4cc58d014fcf618e348844a576165b"
+    },
+    "OriginalActualSelectedCovarianceDerived851": {
+      "source": "OriginalActualSelectedCovarianceDerived851.lean",
+      "sha256": "19eb4dbdf5ce21ae9bd12e44d0e161d423a02f1edf4f14c8f50d62decbe10db5",
+      "imports": [
+        "OriginalActualPhysicalWindowDecay851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 6,
+      "object_sha256": "9386a570c5d6120dde52558288a539886ab8ee58e511f16e6663670d71d26c70",
+      "log": "verification/OriginalActualSelectedCovarianceDerived851.v432-v114.log",
+      "log_sha256": "8424beefaad18df0f3a2641bd26b9d09dca1ab1a76dc48e4abd8328bf5f86e7a"
+    },
+    "OriginalActualFullGramEnergy851": {
+      "source": "OriginalActualFullGramEnergy851.lean",
+      "sha256": "af3a5d507bc0fed33e36866644f8762cad7e0d290feb4b34ed94283fb898421d",
+      "imports": [
+        "OriginalActualSelectedGramWindowBinding851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 7,
+      "object_sha256": "56aa2de2c4fb37addfa8e6e68236fce218e7e7b42dbe45253f56a82556712e0d",
+      "log": "verification/OriginalActualFullGramEnergy851.v432-v112.log",
+      "log_sha256": "d3f766ecaf1f5429efba2b77fc14ec4abeac2cfefc6ea767ce6870b858b859f3"
+    },
+    "OriginalActualFullGramWeighted851": {
+      "source": "OriginalActualFullGramWeighted851.lean",
+      "sha256": "95c506446c30dca90388befa35915c7fe690eab69e3d98db170962bb797bcfc0",
+      "imports": [
+        "OriginalActualFullGramEnergy851",
+        "OriginalActualPhysicalWindowDecay851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "cb42ca49b99bb11e5808b1c7e5449f7a69d083ff340b25ba1ef3ed9f14533a3e",
+      "log": "verification/OriginalActualFullGramWeighted851.v432-v113.log",
+      "log_sha256": "ffbc2e6e7173c2ea2787ceb319b7dec8980e2a5d156c8178daf3a61f8518f071"
+    },
+    "OriginalActualSeedOwnerCardinality851": {
+      "source": "OriginalActualSeedOwnerCardinality851.lean",
+      "sha256": "b34d278fd1d3e607f4eba3e1a355f862bef016128b3e0e148d5049b1e9120854",
+      "imports": [
+        "OriginalActualFullIncidentNativeCombined432",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "14f77b999ca0b8c420fb5474083e8842ed66e6905dc3e52d43b7a2c6ce5ea30c",
+      "log": "verification/OriginalActualSeedOwnerCardinality851.v432-v112.log",
+      "log_sha256": "b6e42047f7d131198fb09d3b62ec23e9a8904302a90bae3e449e929f0b6cd443"
+    },
+    "OriginalActualRatioEndpointEnvelope851": {
+      "source": "OriginalActualRatioEndpointEnvelope851.lean",
+      "sha256": "d5003c16d3c4bfbae9804c2108efdaaf5db90c050426ebacc8fa8036c852dc28",
+      "imports": [
+        "Mathlib.Analysis.Complex.Exponential",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.List.Count",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "5fc76ccd0295c3133b6f0b1bb18283bb28fd83a8e29f6553984e4260c6eed107",
+      "log": "verification/OriginalActualRatioEndpointEnvelope851.v432-v97.log",
+      "log_sha256": "4cc4783db4964ec51ed99d41a9b25ee582b7d98124e24d8046a95ae769e88895"
+    }
+  },
+  "scope": "Native actual original selected full Gram/physical window numerical suppliers; no all-history source generator or grading claim."
+}

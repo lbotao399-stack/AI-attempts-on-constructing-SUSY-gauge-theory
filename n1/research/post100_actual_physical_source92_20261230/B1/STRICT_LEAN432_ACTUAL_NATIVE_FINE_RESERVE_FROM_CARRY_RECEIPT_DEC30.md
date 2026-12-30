@@ -1,0 +1,8 @@
+Strict actual native fine reserve from literal coarse carry verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean4.32.0 commit8c9756b28d64dab099da31a4c09229a9e6a2ef35; pinned Mathlib81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualNativeReserveFromCarry851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v21.log" 2>&1.
+Observed EXIT=0 session68522, two standard axiom reports [propext, Classical.choice, Quot.sound]. Explicit omit unused section instances and unused argument name prefix, no linter disabled.
+Source SHA256 8b952b0f7e98b072c62e6ade6e03a8e9c93ea72d58d8428e3707b2916215bfe7
+Log SHA256 4dacab3d2840c54315a2aa249d981abd1492c1fb34405627bc2d6835767fc5e3
+Object SHA256 9dc30596a4d66a04393c176c2a29fcc8a300767843504e1b1e79ade4a2cd7f1a
+Actual physical clipped coarse native carry bound from true ellc relaxed selector and actual M fine row sum Bfine. With tc≤2t, amplitude Vcap=2 Bfine max(sqrt cdc,Lcap) t. Explicit pre-L conditions 24 Bfine max(...)≤sqrt cd δ and 12 Bfine max(...)sqrt cd≤bf derive the actual direct fine weak-seed and strong-linear reserve inequalities, retaining same omitted-secondary loss. No independently supplied hV or arbitrary carry vector; Bfine/ellc row bounds from actual path supplier remain input. No score.

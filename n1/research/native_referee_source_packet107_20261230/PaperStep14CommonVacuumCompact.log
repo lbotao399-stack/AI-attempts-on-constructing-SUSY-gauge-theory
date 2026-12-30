@@ -1,0 +1,3 @@
+'Paper.Step14CommonVacuumCompact.row_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonVacuumCompact.common_cutoff_subseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonVacuumCompact.common_cutoff_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

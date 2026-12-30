@@ -1,0 +1,6 @@
+ActualHardTwoHaarSplit432 SHA d9d120742e66e970df327085c129e8d5e8a2e423de3d3b2528e3fb139a5296bb,5013B115 lines, Lean4.32.0 compiler8c9756b28d64dab099da31a4c09229a9e6a2ef35 trust0 warningAsError j1, session5996 EXIT0 no diagnostics.
+'ActualHardTwoHaarSplit432.stitch3_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHardTwoHaarSplit432.stitch3_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHardTwoHaarSplit432.stitch3_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Actual hard-two shared/lower/upper link tag Fin3 from integrated ActualHardTwoFaceLink432. Product of three independent normalized probability copies, measured rectangle preimage is exact product of three assigned rectangles; unused coordinates integrate to one. Measure preserving and exact nested shared/half integral for any integrable complex joint Borel F via integral_map and two Fubini steps (AE sections). Apply to actual normalized Haar probability, entire actual finite marked-source auxiliary kernel; not conditioning on zero-measure boundary value, no conditional vacuum/half denominator. Physical link tag support and actual cross-spin/color midpoint donors separately supplied; original native4.19 and complete physical Step18 not inferred.

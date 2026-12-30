@@ -1,0 +1,8 @@
+Strict actual owner signed-energy product and complex scalar sup verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean 4.32.0 commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35; exact pinned Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualOwnerEnergyExponential851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v17.log" 2>&1.
+Observed EXIT=0 session6993, four standard axiom reports [propext, Classical.choice, Quot.sound]. No linter disabled.
+Source SHA256 2199fd8533e7bde1fc3b4d995d118ac85fb0c66b19b1b7c59591bec65e7a5236
+Log SHA256 814c330e5ff7a6ea6a140945571f1044499a5492203a41810233c79608af55d3
+Object SHA256 d61391637e41aefc547139bbc92a2b90d4370bc3db081b0d1c2620e5f5e388c1
+Exact same actual EnergyOccurrence signed six-row raw plus affine subtraction and nonnegative mean-square, selected finite owner anchor filter. Pointwise complex exponential product equals exp(-β actual ownerEnergy), exact modulus exp(-Reβ ownerEnergy) using Complex.norm_exp, separate Sc supremum ≤e^Λ and true owner lower E give |ScΠ|≤exp(Λ−Reβ E). No positivity of complex reference or measure division; actual hEnergy numerical seed/annulus ledger remains supplied by genuine prior local theorem, owner membership actual anchor predicates still used. This is algebraic receiver, not combined complete numerical seed reserve. No score.

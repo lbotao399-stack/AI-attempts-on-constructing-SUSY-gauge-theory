@@ -1,0 +1,3 @@
+'Paper.stepGenerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.pathDifferential_eq_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.crossing_sum_derivative_generators' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Paper.Step14CommonFieldCalibration.common_raw_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonFieldCalibration.common_change_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonFieldCalibration.low_gram_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonFieldCalibration.low_gram_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14CommonFieldCalibration.tensorChange_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

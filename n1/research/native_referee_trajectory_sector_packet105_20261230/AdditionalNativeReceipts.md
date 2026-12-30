@@ -1,0 +1,6 @@
+# Exact source receipt additions
+
+- OriginalActualCentralWordGramComplete851.lean SHA256 27a9882a7d9b81f42baaab5fc5dc84c12ef2b9e76d708ff294c57e435696d3f1, Lean4.32 normal trust stdin exit0, eight standard reports, four unique relative to earlier source. Same actual physical localized Gram identities; Hermitian/vacuum and simultaneous PSD/operator wrappers.
+- OriginalActualGeneratedOwnerClosure851.lean SHA256 b3a16313af0a57f092fedbf3d52b951c206c108525999759be99eb39309b4ac9, log0dd175ff103b627d5dd6c364a97cd3ad56ddeabc5ce88b778a91383f4adbebe3, strict exit0 three standard reports.
+- OriginalActualLocalOwnerClosureRawSeed851.lean SHA256 8e80a28c12c3da53e4c4712c2272b26d395c7644ed51607e9ba11b759cfa7233, log3e9bc42c7ea32b842e948ac6ed3209ef8ddbcb5b0490be852cc4d4808deba674, strict exit0 one standard report.
+- PaperStep13TopInverse.lean SHA256 d2d03960311781e45233b4953a686120929b05b9f9cbc43225570da9a7380840, log4ecacb4f25c514ace7be4399aff2739302cafb0f83577cdd4b68baca559d246a, strict exit0 two standard reports. Actual analytic shift bound on broad collar remains a named upstream supplier.

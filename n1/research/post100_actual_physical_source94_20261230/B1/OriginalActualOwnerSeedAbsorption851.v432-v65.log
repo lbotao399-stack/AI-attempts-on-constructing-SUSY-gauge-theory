@@ -1,0 +1,2 @@
+'XuGap.ActualOwnerSeedAbsorption851.actualPositiveOwnerCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerSeedAbsorption851.actualRawOwnerSeedAbsorb' depends on axioms: [propext, Classical.choice, Quot.sound]

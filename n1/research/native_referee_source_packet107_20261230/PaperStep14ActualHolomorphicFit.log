@@ -1,0 +1,5 @@
+'Paper.Step14ActualHolomorphicFit.solved_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualHolomorphicFit.uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualHolomorphicFit.iter_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualHolomorphicFit.actual_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step14ActualHolomorphicFit.compensated_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]

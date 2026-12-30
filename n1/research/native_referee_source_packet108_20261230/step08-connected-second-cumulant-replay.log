@@ -1,0 +1,3 @@
+'Paper.UnitJet2.log_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.UnitJet2.log_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.connected_second_cumulant' depends on axioms: [propext, Classical.choice, Quot.sound]

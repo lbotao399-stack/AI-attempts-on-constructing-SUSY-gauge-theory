@@ -1,0 +1,2 @@
+'XuGap.ActualU03RadiusBudget948.inverseZ_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03RadiusBudget948.telescope_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

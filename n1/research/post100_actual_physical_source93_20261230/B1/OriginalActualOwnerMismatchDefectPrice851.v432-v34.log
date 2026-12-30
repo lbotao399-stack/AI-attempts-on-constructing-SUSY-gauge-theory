@@ -1,0 +1,5 @@
+'XuGap.ActualOwnerMismatchDefectPrice851.mismatchPointAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerMismatchDefectPrice851.defectPointAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerMismatchDefectPrice851.actualComplementNonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

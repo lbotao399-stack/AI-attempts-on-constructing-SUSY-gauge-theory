@@ -1,0 +1,226 @@
+{
+  "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+  "ordered": [
+    "OriginalOffcapInheritedThreeListPair948",
+    "OriginalActualRectangularThreeListContraction948",
+    "OriginalActualThreeListArgumentMatrices948",
+    "OriginalActualWholeMatchingAggregate851",
+    "XuGap.OriginalMixedPackingComponents944",
+    "XuGap.OriginalShortMandatoryHalo851",
+    "XuGap.OriginalSeedEnergyAllocation944",
+    "XuGap.OriginalMarkedTilt944",
+    "XuGap.OriginalMarkedGaussianDiagonal944",
+    "XuGap.OriginalMarkedGaussianChange944",
+    "XuGap.OriginalMarkedGaussianWhiten944",
+    "XuGap.OriginalMarkedGaussianSpectrum944",
+    "XuGap.OriginalMarkedGaussianPhysical944",
+    "XuGap.OriginalMarkedCovarianceCap944",
+    "XuGap.OriginalMarkedSelectedCovariance944",
+    "XuGap.OriginalMarkedTail944",
+    "XuGap.OriginalMarkedGaussianProbability944",
+    "XuGap.OriginalSelectedGaussianVectorTail944",
+    "XuGap.OriginalSelectedRatioFourth944",
+    "XuGap.OriginalSelectedGaussianScoreMoment944",
+    "XuGap.OriginalSelectedGaussianHolder944",
+    "XuGap.OriginalSelectedGaussianComponent944",
+    "XuGap.Sprint19Gaussian",
+    "XuGap.Sprint19SignedTransport",
+    "XuGap.Sprint19JointEntropy",
+    "XuGap.Sprint19Precision",
+    "XuGap.Sprint19FiniteColumns",
+    "XuGap.OriginalActualJoinedCovariance944",
+    "XuGap.OriginalMarkedJoinedRegistration944",
+    "XuGap.OriginalMarkedComplexGaussian944",
+    "XuGap.OriginalMarkedGaussianMarginalMatrix944",
+    "XuGap.OriginalMarkedComplexMarginal944",
+    "XuGap.OriginalMarkedJoinedGaussianFactor944",
+    "XuGap.OriginalMarkedJoinedGaussianIntegral944",
+    "XuGap.OriginalMarkedComplexCover944",
+    "OriginalActualFullIncidentMatchingIntegrated851"
+  ],
+  "missing": [
+    "XuGap.OriginalMarkedJoinedMatchingPrice944"
+  ],
+  "modules": {
+    "OriginalOffcapInheritedThreeListPair948": {
+      "source": "OriginalOffcapInheritedThreeListPair948.lean",
+      "gitpath": "n1/research/post100_actual_physical_source71_20261230/B7/OriginalOffcapInheritedThreeListPair948.lean",
+      "sha256": "658459db3df126f6aca18505eae97612f75d46f5fa273607c845a07e55c394cd"
+    },
+    "OriginalActualRectangularThreeListContraction948": {
+      "source": "OriginalActualRectangularThreeListContraction948.lean",
+      "gitpath": "n1/research/post100_actual_physical_source71_20261230/B7/OriginalActualRectangularThreeListContraction948.lean",
+      "sha256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71"
+    },
+    "OriginalActualThreeListArgumentMatrices948": {
+      "source": "OriginalActualThreeListArgumentMatrices948.lean",
+      "gitpath": "n1/research/post100_actual_physical_source71_20261230/B7/OriginalActualThreeListArgumentMatrices948.lean",
+      "sha256": "f9c9cf9377c6e7c194ba4d5a6e457cf167cbf27ecb0a7bbc432eae2afb614f60"
+    },
+    "OriginalActualWholeMatchingAggregate851": {
+      "source": "OriginalActualWholeMatchingAggregate851.lean",
+      "gitpath": "n1/research/post100_actual_physical_source72_20261230/B1/OriginalActualWholeMatchingAggregate851.lean",
+      "sha256": "9bbfb14a13536a793aeba6740cdc9c659786269f9b44c82c27ca0f984087b424"
+    },
+    "XuGap.OriginalMixedPackingComponents944": {
+      "source": "XuGap/OriginalMixedPackingComponents944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMixedPackingComponents944.lean",
+      "sha256": "2154f9613199ad4ee9735e9fce162db371b29e74ebecd9be42aa681da43407a5"
+    },
+    "XuGap.OriginalShortMandatoryHalo851": {
+      "source": "XuGap/OriginalShortMandatoryHalo851.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortMandatoryHalo851.lean",
+      "sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8"
+    },
+    "XuGap.OriginalSeedEnergyAllocation944": {
+      "source": "XuGap/OriginalSeedEnergyAllocation944.lean",
+      "gitpath": "n1/research/mass_gap_u13_primary_remote_flat_seed_20261229/OriginalSeedEnergyAllocation944.lean",
+      "sha256": "17936a9d48160791b74e04f26df4d93dcd3d507cbd9c686eaf2a0cc663204121"
+    },
+    "XuGap.OriginalMarkedTilt944": {
+      "source": "XuGap/OriginalMarkedTilt944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedTilt944.lean",
+      "sha256": "4c115e63b0ef561d03824e8c0608cf7520799a6d1ecba000440e51a36e952b32"
+    },
+    "XuGap.OriginalMarkedGaussianDiagonal944": {
+      "source": "XuGap/OriginalMarkedGaussianDiagonal944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianDiagonal944.lean",
+      "sha256": "30743b1311400619778e9a4d4aadfd05cffa5559c92c4368b9ea00edf58d245e"
+    },
+    "XuGap.OriginalMarkedGaussianChange944": {
+      "source": "XuGap/OriginalMarkedGaussianChange944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianChange944.lean",
+      "sha256": "f2318a23a8dfc6f521d4e2808748895f330215778a2be669eb311d1e12e61a8d"
+    },
+    "XuGap.OriginalMarkedGaussianWhiten944": {
+      "source": "XuGap/OriginalMarkedGaussianWhiten944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianWhiten944.lean",
+      "sha256": "cb0dc18825c2d1bc8f1238b6f19b6e031531205c766e194f68b8c0215b216a1a"
+    },
+    "XuGap.OriginalMarkedGaussianSpectrum944": {
+      "source": "XuGap/OriginalMarkedGaussianSpectrum944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianSpectrum944.lean",
+      "sha256": "bc634416d81fb4cb8ea45a82cdcaaa70bb395bb5c7e65fbe77f31dc6814221b4"
+    },
+    "XuGap.OriginalMarkedGaussianPhysical944": {
+      "source": "XuGap/OriginalMarkedGaussianPhysical944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianPhysical944.lean",
+      "sha256": "c129f249dbffd92936bf3613c1fdfc8d6f54b970662a11b02d433ce21b309c15"
+    },
+    "XuGap.OriginalMarkedCovarianceCap944": {
+      "source": "XuGap/OriginalMarkedCovarianceCap944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedCovarianceCap944.lean",
+      "sha256": "0a172cfa5501edf92df34be8b9c5303237a5fdafbb87e25e978b3c21aafc92b6"
+    },
+    "XuGap.OriginalMarkedSelectedCovariance944": {
+      "source": "XuGap/OriginalMarkedSelectedCovariance944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedSelectedCovariance944.lean",
+      "sha256": "ec65ff83226a7edfd2a4728db6a8ebaec675bf66c6635c2599729be5793d43d3"
+    },
+    "XuGap.OriginalMarkedTail944": {
+      "source": "XuGap/OriginalMarkedTail944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedTail944.lean",
+      "sha256": "cd855ef1e3cd375b52fe095e1ba285256d250cef3ffa445d4125e1d87b61f3e4"
+    },
+    "XuGap.OriginalMarkedGaussianProbability944": {
+      "source": "XuGap/OriginalMarkedGaussianProbability944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_gaussian_source_20261229/OriginalMarkedGaussianProbability944.lean",
+      "sha256": "fc6b36d7bd60474e67756fd09ab0a6a1ad0f09a831c75c4da700d7fa8ea19221"
+    },
+    "XuGap.OriginalSelectedGaussianVectorTail944": {
+      "source": "XuGap/OriginalSelectedGaussianVectorTail944.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalSelectedGaussianVectorTail944.lean",
+      "sha256": "db6db28cffd42402e8af78be3e274b0cb7be9026184d1853be4c9710c8a2b12e"
+    },
+    "XuGap.OriginalSelectedRatioFourth944": {
+      "source": "XuGap/OriginalSelectedRatioFourth944.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalSelectedRatioFourth944.lean",
+      "sha256": "e32bfae8adff00dfcdff49762b7026d9bed9ff574ae91fdbbc881dd4c83fd045"
+    },
+    "XuGap.OriginalSelectedGaussianScoreMoment944": {
+      "source": "XuGap/OriginalSelectedGaussianScoreMoment944.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalSelectedGaussianScoreMoment944.lean",
+      "sha256": "dd068b548fdaf312af95f823eab4451976017e0c82d91881913a6a415cfe1129"
+    },
+    "XuGap.OriginalSelectedGaussianHolder944": {
+      "source": "XuGap/OriginalSelectedGaussianHolder944.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalSelectedGaussianHolder944.lean",
+      "sha256": "2fa869d36c2b194aa8b82c914277d0dd6d7da272a37c8a54000a8e0e705d3b13"
+    },
+    "XuGap.OriginalSelectedGaussianComponent944": {
+      "source": "XuGap/OriginalSelectedGaussianComponent944.lean",
+      "gitpath": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalSelectedGaussianComponent944.lean",
+      "sha256": "6a2b8cc66cca3983d926af021828ecaf05a3424f905bfffcb304be5466957e90"
+    },
+    "XuGap.Sprint19Gaussian": {
+      "source": "XuGap/Sprint19Gaussian.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/Sprint19Gaussian.lean",
+      "sha256": "663d0ae4682cf968a088fee3cd699be383a1d3a9f349c24a1e5e46bfc649b1b7"
+    },
+    "XuGap.Sprint19SignedTransport": {
+      "source": "XuGap/Sprint19SignedTransport.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/Sprint19SignedTransport.lean",
+      "sha256": "33f5a379c8234f11388aa400ee4d67c80cf84649112599682cb52e46f59dced5"
+    },
+    "XuGap.Sprint19JointEntropy": {
+      "source": "XuGap/Sprint19JointEntropy.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/Sprint19JointEntropy.lean",
+      "sha256": "cfd191ec3b77d3a634b90744d9fc49d0fecc30a3f7475794ff39a8a7e119acc5"
+    },
+    "XuGap.Sprint19Precision": {
+      "source": "XuGap/Sprint19Precision.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/Sprint19Precision.lean",
+      "sha256": "c9f36d3739e383b44a8593996d94591f1b96c62000a0bc73856aea2687b1fce0"
+    },
+    "XuGap.Sprint19FiniteColumns": {
+      "source": "XuGap/Sprint19FiniteColumns.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/Sprint19FiniteColumns.lean",
+      "sha256": "253d73bcd712fa9ffce36e6523e1468809d57b175edbd5b5d2349233bc487480"
+    },
+    "XuGap.OriginalActualJoinedCovariance944": {
+      "source": "XuGap/OriginalActualJoinedCovariance944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_windows_stationarity_20261229/XuGap/OriginalActualJoinedCovariance944.lean",
+      "sha256": "23dc0c4a7f8407acf16de6c7dffd093e0704f6e6331315b1f05d54b1e40c65b8"
+    },
+    "XuGap.OriginalMarkedJoinedRegistration944": {
+      "source": "XuGap/OriginalMarkedJoinedRegistration944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_joined_component_20261229/XuGap/OriginalMarkedJoinedRegistration944.lean",
+      "sha256": "5648bbef964cae4857c7e9d86dc089e8c0764e6df77b9f0b9916cc13a3723292"
+    },
+    "XuGap.OriginalMarkedComplexGaussian944": {
+      "source": "XuGap/OriginalMarkedComplexGaussian944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_window_covariance_20261229/OriginalMarkedComplexGaussian944.lean",
+      "sha256": "9e5fdec3566324256872d5a5ac15681e85fe676a694f235056d3205bc9682808"
+    },
+    "XuGap.OriginalMarkedGaussianMarginalMatrix944": {
+      "source": "XuGap/OriginalMarkedGaussianMarginalMatrix944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_window_covariance_20261229/OriginalMarkedGaussianMarginalMatrix944.lean",
+      "sha256": "fa0ab6ef55f262f50ec04fb327695dd5a851484f757907a54a59437b4a499d02"
+    },
+    "XuGap.OriginalMarkedComplexMarginal944": {
+      "source": "XuGap/OriginalMarkedComplexMarginal944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_window_covariance_20261229/OriginalMarkedComplexMarginal944.lean",
+      "sha256": "1ed04f2e65e8553ae00a5da8c81a497d00e6b96e61829653b1994ff002e537aa"
+    },
+    "XuGap.OriginalMarkedJoinedGaussianFactor944": {
+      "source": "XuGap/OriginalMarkedJoinedGaussianFactor944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_joined_component_20261229/XuGap/OriginalMarkedJoinedGaussianFactor944.lean",
+      "sha256": "a565413b3bdf66002efc05b586dd8b8f88e1715661d8e5ecfcba0d06fadc2754"
+    },
+    "XuGap.OriginalMarkedJoinedGaussianIntegral944": {
+      "source": "XuGap/OriginalMarkedJoinedGaussianIntegral944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_marked_joined_component_20261229/XuGap/OriginalMarkedJoinedGaussianIntegral944.lean",
+      "sha256": "0f148866ea449ede5b3eb92863e2c237df421f53a5224d8ecc905f770f601f55"
+    },
+    "XuGap.OriginalMarkedComplexCover944": {
+      "source": "XuGap/OriginalMarkedComplexCover944.lean",
+      "gitpath": "n1/research/mass_gap_u13_actual_selected_window_covariance_20261229/OriginalMarkedComplexCover944.lean",
+      "sha256": "abee13951e141fdb5dc1334500bd73a7b340f6b7c8eb99ab6bfc2ff50afb5f9b"
+    },
+    "OriginalActualFullIncidentMatchingIntegrated851": {
+      "source": "OriginalActualFullIncidentMatchingIntegrated851.lean",
+      "gitpath": "n1/research/post100_actual_physical_source72_20261230/B1/OriginalActualFullIncidentMatchingIntegrated851.lean",
+      "sha256": "b3417a6c43043a7499cb091b2c07c287f8ad6919e0d53832af22ac0629d5308f"
+    }
+  }
+}
