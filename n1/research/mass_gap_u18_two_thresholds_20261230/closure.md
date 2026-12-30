@@ -1,0 +1,146 @@
+# Inputs still needed for a result on the lattice
+
+**Status.** This is a supplier inventory for the conditional theorem
+[`SectorGap.conditional`](SectorGap/Application.lean). Its type is exactly
+[`SectorGap.Claim`](SectorGap/Contract.lean). It is **not** the official
+U1 inventory, a proof that the premises hold, or a grade. For the official
+contract see [COMPLETION.md](../mass_gap_formal_20261227/COMPLETION.md).
+The prior [scope review](REVIEW.md) and the new mathematics are separate.
+
+## 1. What the theorem consumes
+
+There are two levels of quantifiers. First give the estimates on a
+family. Then supply a programme whenever the selection procedure has
+produced a good coupling and two cofinal index maps. These are genuine
+obligations on the **same** family.
+
+### Before selection
+
+* Supply `fam : CouplingFamily`, the integer choices `j,l,K`, the proof
+  `Energy.Lattices fam j l` and `0 < K`. There is no existential in
+  `Claim` giving the first such family. Its interval must have positive
+  length even after removing the left strip of width `C > 0`.
+* Give `S : Energy.Disk fam`, the common subtraction `W` and
+  `Energy.Formulas S W`. [`EnergyGrid.Local`](SectorGap/GridEnergy.lean)
+  requests `PartitionBound`, `OnePoint`, `SmallEach` below `l*K`,
+  `CouplingRate`, `ShiftBounds` and [three grid tests](energy-grid.md).
+  The latter quantify over arbitrarily fine cutoffs. The comparison
+  `family_iff` allows use of the original `FamilyEstimates` instead.
+* One may intersect with countably many prescribed full-measure
+  conditions `G n` on the cut interval. Using the predicate `True`
+  everywhere needs no extra input.
+
+### After selection
+
+At **each** such coupling and for **each** cofinal selection having
+`Energy.Choice` and `VacuumLower`, give `P : Programme` with `Fitted`
+and `X : Xi.Auxiliary P` with `Blueprint X`. This permits a further
+cofinal choice, but fixes the trajectory at exactly zero mass by equality.
+The auxiliary short-period calculation and the main calculation use
+one renormalization as required by `OneMap.Renorm`. The statements in
+[Contract.lean](SectorGap/Contract.lean) are the authoritative types.
+
+| Stage | Required input | What must be established |
+|---|---|---|
+| Parameters | `op, D, n, o`, `D.a₀ = 1/(32 * 3^r)` | Choices of moves, notes, named operators and ordered fields for the fitted regulator |
+| Labels | `WordInputs.renorm, list` | Renormalization, subtractions, involutions, dimensions and identification of the microscopic labels |
+| Large torus | `prescription, filled, reflection, many` | Contact and mass comparison, or exact mass zero with the lower contact test. Filled cells, reflection positivity and many-field bounds |
+| Large torus symmetries | `rotation, flux, ward` | Rotations with the indicated choice and box flux, the half flux formula and the half Ward identity beside other insertions |
+| Small torus | `pair, periodic` | A uniform [undivided magnetic insertion](matching.md) relative to its vacuum and the periodic estimate in the same scheme. The finite vacuum sign is proved |
+| Anomaly | [`Probe.Paths (zeroRen X) n`](one-pair.md) | One ordered pair per convergent subgrid. Its rescaled values on exponential radii go to zero more slowly than a geometric bound |
+| Sector running | [`Point.Regulator (zeroRen X)`](SectorGap/FinitePrice.lean) | One inequality on the mass-zero two- and four-letter words at arbitrarily small tolerances on every subselection |
+| Separated functions | `PointInputs.labels, der, equations` | Rotation of labels, derivative estimates and field equations for the resulting functions |
+| Change of period | `TheoryInputs.loc, null, same` | Period derivative, null condition and identification of the expansion |
+| Charges | `stress, spin, square, half` | Stress Ward, current spin, R-square and half multiplet. The nontrivial action follows from the frame |
+| Ring | `charge, frame, notClosed, expand` | Lattice charge, short-distance frame, square obstruction and the expansion estimate |
+| Operator ranks | [`ranks : UV.MixedRanks P`](mixed-ranks.md) | Normalized mixed Gram tests for every label dimension with their small residuals and the correct free kernel |
+
+The last five rows use `Remaining`. Its `points` field must apply to
+every family of functions with `SeparatedWordsO` and `SmoothPoints`.
+Its `limit` field must work for every reconstruction satisfying
+`Chosen`, `Named` and `Action.Supplied` for these functions. In particular
+the limit data cannot be supplied by assigning convenient fields to the
+input placeholder `P.limit`. The construction actually replaces it.
+The word test for interaction and the mixed rank test have different
+domains and neither implies the other here.
+
+## 2. How the inputs are spent
+
+[Suppliers.lean](SectorGap/Suppliers.lean) instantiates the closed
+leaves using the pinned proofs from the
+[lattice decomposition](../lattice_gap_dag_20261229/),
+[reconstruction](../reconstruction_leaves_20261230/) and associated
+proof packages. The inventory of packages and Git objects is in
+[verify.py](verify.py). In the following table the word “obtained”
+always means under the inputs in §1.
+
+| Passage | Principal declarations | Result obtained |
+|---|---|---|
+| Disk to selection | `EnergyGrid.family_iff`, `Suppliers.familyClosed`, `ae_choice` | Common cutoff sequence, almost-everywhere coupling choice and lower bound |
+| Grid to words | `Suppliers.kernel`, `Suppliers.words` | Grid and seam translations, lattice and torus translations, ordered kernel on the specified fields |
+| Words to functions | `UV.functions`, `Suppliers.points` | Separated smooth functions, chessboard input and lattice facts on them |
+| Functions to limits | `Suppliers.fields`, `UV.limits` | Word space, Poincaré action, real time fields, covariance and cyclicity, tube continuation and interchange used in the reconstruction |
+| Anomaly | `UV.paths`, `UV.incompatible`, `UV.charge_facts` | The qualitative finite test excludes simultaneous vanishing of the trace terms. Reflection rules out either one vanishing |
+| Charges and ring | `Suppliers.small`, `Suppliers.limit`, `UV.part_of_facts` | Free facts, scalar step, regular kernel, charges from labels, total from charge, linear dilation, outer decay and small cluster on the constructed limit |
+| Mixture to sectors | `Suppliers.vacua`, `Suppliers.discharge`, `UV.mixed_to_sectors`, `UV.null_of_sectors` | Disintegration, point products, smearing and continuation, sector rank control including the mixed null-field test |
+| Common mass prescription | `fixed_period`, `Agrees.transport`, `mass_interval` | Same limiting words and vacua at zero mass and throughout a permitted positive interval, with the original order of limits |
+| Interaction | `Point.regulator`, `Point.extra`, `direct` | Running test in almost every sector and Ward obstruction to the four-point Gaussian identity |
+| Registry | `Register.registry`, `Register.attach`, `Continuum.bundle` | Exact selected sector, all field and charge columns, original tags, compact stresses, circles and both raw odd shells |
+| Application | `registered_of_leaves`, `NamedLimit.apply`, `here`, `of_programme` | Scalar on the named plus field, two distinguishable signs, the original U18 physical cut and the conull and massless conclusions |
+
+[UVBuild.lean](SectorGap/UVBuild.lean) spells out the modified assembly
+from the pinned `LatticeDag.Split` proofs. The original programme
+can also be used by [forgetting](SectorGap/SectorPart.lean) the
+second free-limit bound. Disintegration uses the field operators and
+its closed leaves before invoking the sector bound to obtain the
+null-field result. There is no use of a mixed null-field conclusion to
+justify the disintegration that supplies it.
+
+## 3. Relation to the scorecard
+
+The labels below refer to the [diagnostic contracts](../mass_gap_h1_u1_progress_20261228/SCORE.md).
+They locate the relevant mathematics. They assign no credit.
+
+| Atoms | Contribution of this proof | Outstanding physical issue |
+|---|---|---|
+| U01–U02 | Retains the ordered overlap functional and the signed normalized insertion convention | No new finite-law grade |
+| U03–U04 | Common disk, explicit grids, cofinal order and a comparison at mass zero | Produce the interacting estimates for this law through all scales, with the required subtractions and contact errors |
+| U05–U06 | A single reconstruction through the pinned leaves, physical nonfreeness test, operator rank transfer and compact chart | Supply §1 for the actual limit, including the normalized two- and four-point bounds |
+| U07–U09 | The new proof can consume the resulting ordered estimates directly | Does not prove the original high-complement, rough-field or opposite-Weyl bounds. Any route using them still has to prove them on the chosen history |
+| U10–U11 | [Sector selection](physical-sector.md), [distinct representations](phases.md), [real charges](supercharges.md), odd excitation and joint support | Actual sector construction and Ward data as in §1 |
+| U12–U13 | Half identities, closed leaves and the physical-circle consumption of the multiplet | Physical Ward and contact restoration, field identification, anomaly and expansion estimates |
+| U14–U17 | Tracks the calibrated square from the periodic and magnetic calculation to the physical field and both signs | Twisted pair, period, ring and nonvanishing estimates on one actual family. The original marked-mode estimates remain unpaid |
+| U18 | [Actual registry](registry.md) and [original tagged application](tagged.md) with κ = 2, the corresponding physical threshold and selected square | §1, the original common physical sources and the normalization comparison for the compensated version. See §4 for the separate continuum theorem |
+| U19 | Single composed conditional theorem with a separate contract and a replay test | Prove the inputs, settle the physical identification and approved statement, complete the official unconditional replay and obtain independent acceptance |
+
+## 4. The two endpoints and the logical boundary
+
+`PhysicalTarget` is a closed local research proposition.
+`Claim` is the conditional implication that produces it, together
+with the stronger family conclusions. A proof of the latter alone is
+not an inhabitant of the former. The first native call
+`NativeE4SourcePacket.terminal_of_circles` supplies the Ward
+obstruction to Gaussianity before measuring a particular sign.
+The threshold retained by `CheckedSector` comes from
+`actualRNU18Terminal` on the selected registry. The
+[source version](matching.md) uses `actualRNU18TerminalFromSource`
+for every subtraction satisfying the two vacuum bounds. These
+additional bounds are a condition on that branch only. The outputs
+include agreement of the closed vacuum cuts, with no equality of
+numerical thresholds assumed.
+
+The separate call to `XuGap.MultipletChart.gap_from_continuum` is
+**conditional on extra measurements**. [Registered.lean](SectorGap/Registered.lean)
+lists the measurements. In particular one needs strong locality of
+the bounded entries, and the stated spectator, test, tensor, comparison,
+collision and surface estimates. The [one-field estimate](one-field.md)
+is a sufficient test for the locality part. The equality of the two
+physical projections when the measurements exist does not give those
+measurements. No implication from weak locality alone, no inference of
+strong locality from a gap, and no choice of a vacuum-dependent mass
+prescription is used.
+
+Neither the name of the official target nor its evidence file has been
+installed by this work. The conditional replay checks the research
+theorem only. Human choice of statement, actual physical suppliers and
+the distinct review required by the official contract are still needed.

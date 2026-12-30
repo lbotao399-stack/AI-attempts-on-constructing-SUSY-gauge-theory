@@ -1,0 +1,103 @@
+# Reproduction and trust boundary
+
+**Draft status, 30 December 2026 UTC.** The compact source checks
+and finite calculations have passed for 151 new Lean modules and
+553 requested reports. The reduced Mathlib imports have been built.
+The project build and the final empty-kernel replay remain pending.
+A source check, an individual module check and a replay of an
+auxiliary subset are all insufficient to certify the main implication.
+
+## Pinned inputs
+
+Run in this directory with full Git history, Python 3.9 or later
+and Lean 4.19.0. [verify.py](verify.py) reads Git blobs into private
+staging directories. It checks the tree or blob IDs of the inputs,
+including the following commits.
+
+| Source | Commit |
+|---|---|
+| GoT, its replay kernel and native H1 lock | `3eff9b49f71c7342e4506a3a77fe5f5326bd45fb` |
+| Early statement and decomposition for the historical review | `5e0a80ac9646c4de27b73fde7bcdbe25926dc53e` and `3b4b143103c9c123521f2939e79d91f960b9a9ae` |
+| Native circle endpoint and its source manifest | `87ad622d2ea42bf9364c64fb61274cfc7c801cbb` |
+| Positive mass and finite words | `9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5` |
+| Active lattice decomposition, reconstruction, open leaves and registry | `252a5a90688b8017616e6f82b0016a837a10f8da` |
+
+The staging code compares the GoT Lean files, verifier and compiler
+inputs across the two builds. It checks the original
+[carrier, registry and terminal hashes](../mass_gap_u18_actual_selected_E4_application_dec29/PEER_REVIEW.md)
+and the native conclusion. The historical source lock and the
+additional E4 closure have overlapping modules. Every such overlap
+must agree byte for byte. Further imports are listed in the script
+and in [registry.txt](registry.txt), [commutant.txt](commutant.txt)
+and [purity.txt](purity.txt). Header changes limited to the relevant
+projection and shell dependencies are explicit in the staging code.
+
+## Commands
+
+The source check runs the signed four-point, collision and matrix
+price calculations. It does not compile Lean.
+
+```sh
+python3 -I -B -W error check_review.py
+python3 -I -B -W error verify.py --sources-only
+python3 -I -B -W error verify.py --sources-only --compact
+```
+
+For the Lean checks, use the pinned packages in
+[the formal project](../mass_gap_formal_20261227/). The verifier
+expects them in its `.lake/packages` directory. Use the pinned
+manifest and an intact build of its libraries. For a compact build
+the following suffices once the packages are present.
+
+```sh
+here=$PWD
+(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt"))
+python3 -I -B -W error -u verify.py --fresh --compact --jobs 4 --out /tmp/sector-compact
+python3 -I -B -W error -u verify.py --replay-only /tmp/sector-compact --compact --jobs 4
+```
+
+For the separate ungrouped version, build `Mathlib` itself and run
+`verify.py --fresh` with a different, initially absent output
+directory. The `--objects` option can reuse a trusted standard GoT
+build only in the ungrouped version. Scripts check the staged sources
+for `--replay-only`, but objects used for elaboration should be from
+a trusted build. A clean `--fresh` run avoids this reliance.
+
+## What the compact build changes
+
+[compact.py](compact.py) retains every new module separately and
+groups older modules by [groups.txt](groups.txt). It validates the
+partition, preserves intra-group order, wraps each member in a section
+and checks the redirected import graph. Whole-Mathlib imports use
+[the submodule manifest](mathlib.txt) and the one blanket tactic import
+is narrowed. The source and dependency checks precede grouping.
+Grouping increases the set of declarations in scope and narrowing
+can decrease it. Successful replay here would certify this build.
+Reproduction in the original ungrouped environments is a separate test.
+
+Qualified historical `#print axioms` commands are collected for a
+single traversal of their dependency union. The verifier checks
+each requested root exists and rejects any axiom outside the core
+allowlist. The new application reports and the statement and map
+checks have an additional individual pass. The bounded list of
+permitted axioms is `propext`, `Classical.choice` and `Quot.sound`.
+
+## Exact proposition and replay
+
+The final check rebuilds [Contract.lean](SectorGap/Contract.lean)
+apart and compares the object bytes. It uses the unmodified loader,
+dependency traversal and replay kernel of the pinned GoT verifier
+with [a different main routine](ReplayTail.lean.in). The raw theorem
+must originate in `SectorGap.Application` with type literally
+`SectorGap.Claim` from `SectorGap.Contract`. The latter is the local
+conditional definition. A dependency check requires the original
+selected applications, the construction of their inputs and the new
+anomaly and interaction arguments. It excludes shortcuts through the
+previous final theorems or the stronger running hypothesis.
+
+The check reads objects as data, rejects unsafe, partial and native
+proof shortcuts, starts from an empty kernel environment and checks
+the literal prerequisites followed by the entire closure of the
+application and the named additional results. It compares the accepted
+constant information with that read. No claim about the consistency
+or physical availability of the assumptions follows from replay.

@@ -1,0 +1,181 @@
+/- Appended to the pinned GoT verifier at the beginning of its main
+function. Same loader, literal set, axioms and replay kernel. The
+application theorem has a separate conditional statement. -/
+
+def target := `SectorGap.conditional
+def contract := `SectorGap.Claim
+def app := `SectorGap.Application
+def needed := [
+  `XuGap.NativeSchwartz.NativeE4SourcePacket.terminal_of_circles,
+  `XuGap.NativeSchwartz.actualRNU18Terminal,
+  `XuGap.NativeSchwartz.actualRNU18TerminalFromSource,
+  `XuGap.NativeSchwartz.NativeE4SourcePacket.terminal,
+  `XuGap.NativeSchwartz.actualTaggedCommonNormalizedChart, `XuGap.actualTaggedCommonEquiv,
+  `XuGap.NativeSchwartz.odd_curl_decay, `XuGap.NativeSchwartz.odd_shell_of_decay,
+  `XuGap.NativeSchwartz.raw_small_shell, `XuGap.NativeSchwartz.fixed_window_rate,
+  `SectorGap.Continuum.original_return, `SectorGap.Continuum.original_normalized,
+  `SectorGap.Continuum.original_chiral, `SectorGap.Continuum.original_plus,
+  `SectorGap.Tagged.call, `SectorGap.Continuum.bundle, `SectorGap.Tagged.on_registry,
+  `SectorGap.Tagged.Labels.circles, `SectorGap.Tagged.Labels.moving,
+  `SectorGap.Tagged.Labels.point, `SectorGap.Tagged.Labels.readTest, `SectorGap.Tagged.Labels.full,
+  `SectorGap.Tagged.Labels.grading, `SectorGap.Tagged.Labels.action, `SectorGap.Tagged.Labels.operators,
+  `SectorGap.Tagged.Labels.equiv, `SectorGap.Tagged.Labels.anchors, `SectorGap.Tagged.original_blocks,
+  `SectorGap.Tagged.derivative, `SectorGap.Tagged.correction, `SectorGap.fixed_margin,
+  `SectorGap.Profile.charge, `SectorGap.Profile.density, `SectorGap.Profile.name,
+  `SectorGap.Continuum.native, `SectorGap.Continuum.compact_circles,
+  `GlueLemma.circles_of_spacelike, `XuGap.MultipletChart.gap_from_continuum,
+  `SectorGap.choose_ready, `SectorGap.compare_registered, `SectorGap.registered, `SectorGap.Continuum.identity,
+  `SectorGap.UnitCurrent.charge, `SectorGap.Pure.whole,
+  `SectorGap.WordRange.moments_iff, `SectorGap.GraphPair.pairs_of_joint,
+  `SectorGap.mass_interval, `PositiveMass.radius, `PositiveMass.Uniform.corr,
+  `SectorGap.fixed_period, `SectorGap.Agrees.transport, `SectorGap.Completed.zero,
+  `SectorGap.agree_of_plain, `SectorGap.UV.paths, `SectorGap.UV.charge_facts,
+  `SectorGap.UV.incompatible, `SectorGap.UV.multiplet, `SectorGap.UV.anomaly,
+  `SectorGap.Probe.cut_iff, `SectorGap.Probe.pair_limit, `SectorGap.Probe.seen_iff,
+  `SectorGap.Probe.no_slow, `SectorGap.Probe.Slow.tail, `LatticeDag.Flow.small_component,
+  `SectorGap.on_interval, `SectorGap.ae_choice, `SectorGap.ae_coupling,
+  `LatticeDag.choice_of_massless, `LatticeDag.ExplicitLattice.grid,
+  `SectorGap.UV.functions, `SectorGap.UV.limits, `SectorGap.UV.part_of_facts,
+  `SectorGap.UV.null_of_sectors, `SectorGap.Suppliers.discharge, `SectorGap.Suppliers.familyClosed,
+  `SectorGap.Suppliers.kernel, `Recon.orderedKernel,
+  `LatticeDag.Energy.fluxFormula_of_half, `Recon.linearDilation, `LatticeDag.Flow.dilationAct_of_linear,
+  `SectorGap.Suppliers.points, `Board.chessboard, `LatticeMove.gridTranslation_raw, `LatticeMove.seamTranslation_raw,
+  `Recon.totalFromCharge, `Recon.outerDecayHalf,
+  `SectorGap.Suppliers.limit, `Recon.smallCluster,
+  `LatticeOpen.chargesAct, `LatticeOpen.Massless.massComparison, `LatticeOpen.Massless.contact,
+  `PhysicalSector.magnetic_positive, `PhysicalSector.small_iff, `PhysicalSector.shift_iff,
+  `SectorGap.MarkedLower.pair, `SectorGap.magnetic,
+  `SectorGap.UV.mixed_to_sectors, `SectorGap.UV.Rung.simultaneous, `SectorGap.UV.on_basis,
+  `SectorGap.UV.extract, `SectorGap.UV.estimate, `SectorGap.UV.Rule.preserve, `SectorGap.UV.pair_read,
+  `LatticeDag.Ordered.wardBeside_of_half, `LatticeDag.Ordered.outerDecay_of_half,
+  `SectorGap.Suppliers.small, `SectorGap.Suppliers.words, `Recon.partitionHolomorphic,
+  `Recon.latticeTranslation, `Recon.torusTranslation, `Recon.regularKernel, `Recon.chargesFromLabels,
+  `Recon.freeFacts, `Recon.scalarStep,
+  `SectorGap.EnergyGrid.family_iff, `SectorGap.EnergyGrid.tests_iff, `SectorGap.EnergyGrid.test_iff,
+  `SectorGap.EnergyGrid.twist_iff, `SectorGap.EnergyGrid.at_point, `SectorGap.EnergyGrid.at_cells,
+  `SectorGap.EnergyGrid.Normal.read, `SectorGap.EnergyGrid.Normal.fixed, `SectorGap.EnergyGrid.energy_cross,
+  `SectorGap.EnergyGrid.extract, `SectorGap.EnergyGrid.chords, `SectorGap.EnergyGrid.follow,
+  `SectorGap.EnergyGrid.track, `SectorGap.EnergyGrid.high_deficit, `Recon.Family.logDeriv_of_comp,
+  `Recon.Family.montel,
+  `SectorGap.Defect.Failure.disjoint, `SectorGap.Defect.Failure.factor, `SectorGap.Defect.Failure.recurrence,
+  `SectorGap.Defect.Failure.second, `SectorGap.Defect.budget, `SectorGap.Defect.cyclic,
+  `SectorGap.Defect.impossible, `SectorGap.Defect.increment, `SectorGap.Defect.killed,
+  `SectorGap.Defect.product_dense, `SectorGap.Defect.product_zero, `SectorGap.Defect.value,
+  `SectorGap.WordRange.closed_positive, `SectorGap.WordRange.commute, `SectorGap.WordRange.moments_of_powers,
+  `SectorGap.WordRange.single,
+  `SectorGap.Defect.shifted, `SectorGap.WordRange.powers,
+  `SectorGap.calibrate_full, `SectorGap.Response.full, `SectorGap.ordered_limit, `SectorGap.Response.value,
+  `SectorGap.FixedPlus.response, `SectorGap.ratio, `LatticeDag.Xi.pairInt_real,
+  `SectorGap.real_values, `SectorGap.real_pin, `SectorGap.point_signal,
+  `SectorGap.Continuum.on_reading, `SectorGap.Continuum.chiral,
+  `SectorGap.Register.attach, `SectorGap.UnitCurrent.attach,
+  `SectorGap.Register.registry, `SectorGap.Register.action_pins, `SectorGap.Register.field_pins,
+  `SectorGap.Register.bare, `SectorGap.Register.zero_word, `SectorGap.Register.odd_smear,
+  `SectorGap.Register.word_roster, `SectorGap.Register.hilbert_countable, `LatticeDag.Sectors.countableWords,
+  `SectorGap.Register.laws, `SectorGap.Register.grade_band, `SectorGap.Register.full_act,
+  `SectorGap.Register.point, `SectorGap.Register.corner_on, `SectorGap.Register.band_pair,
+  `SectorGap.Register.p_act, `SectorGap.Register.q_act, `SectorGap.Register.b_act,
+  `SectorGap.Register.poincare, `SectorGap.Register.rotate_smear, `SectorGap.Register.pushed,
+  `SectorGap.Register.output_bound, `SectorGap.Register.piece_cost, `SectorGap.Register.band_act,
+  `XuGap.ActualRNU18Registry.sector, `XuGap.ActualRNU18Registry.scalar,
+  `XuGap.ActualRNU18Registry.nonzero, `SectorGap.at_registry, `SectorGap.profile_test,
+  `SectorGap.PairPath.nonzero, `SectorGap.PairPath.matches_volume, `SectorGap.Prices.equivalent,
+  `SectorGap.PairPath.priced_gap, `SectorGap.PairPath.small, `SectorGap.PairPath.register,
+  `SectorGap.MatchBox.identify, `SectorGap.MatchBox.side, `SectorGap.MatchBox.track,
+  `SectorGap.MatchBox.uniform, `SectorGap.MatchBox.vacuum, `SectorGap.MatchBox.marked_iff,
+  `PhysicalSector.bare_continuous, `PhysicalSector.bare_strict,
+  `SectorGap.Point.schedule, `SectorGap.Point.dyadic, `SectorGap.Point.summable_ae,
+  `SectorGap.Continuum.scaled_normalization, `SectorGap.Continuum.scaled_packet,
+  `SectorGap.Continuum.point_star, `SectorGap.Continuum.tag_label, `SectorGap.from_square,
+  `SectorGap.Continuum.plus, `SectorGap.Continuum.star_name, `SectorGap.Continuum.smear_slot,
+  `SectorGap.Units.source, `SectorGap.Units.multiplet, `SectorGap.Units.curl, `SectorGap.Units.anomaly_fixed,
+  `SectorGap.Units.parity, `SectorGap.Units.adjoint_fixed, `SectorGap.Units.line,
+  `SectorGap.Units.form, `SectorGap.Units.ray, `SectorGap.Units.moving, `SectorGap.Units.circles,
+  `SectorGap.Units.matched, `SectorGap.Units.product, `SectorGap.Units.fixed,
+  `SectorGap.calibrate, `SectorGap.orient, `SectorGap.not_gauss,
+  `SectorGap.Windows.commutes, `SectorGap.Local.ccr, `SectorGap.Frequency.energy_silent,
+  `SectorGap.broad, `SectorGap.exhaust, `SectorGap.spectrum_set, `SectorGap.common_cut,
+  `SectorGap.Essential.unique, `SectorGap.Essential.project, `SectorGap.Essential.of_exhaustion,
+  `SectorGap.Essential.domain_of_bound, `SectorGap.Charges.limit, `SectorGap.Charges.domain,
+  `SectorGap.Charges.essential, `SectorGap.Charges.all_directions, `SectorGap.Charges.odd,
+  `SectorGap.Charges.algebra, `SectorGap.Charges.cost, `SectorGap.Charges.kernel,
+  `SectorGap.Charges.coercive, `SectorGap.Charges.four, `SectorGap.Charges.momentum,
+  `GoT.WardProof.SectorModel.cut_P,
+  `SectorGap.Terminal.down, `SectorGap.pair_threshold, `SectorGap.Completed.target, `SectorGap.inhabited_interval,
+  `SectorGap.NativeWitness.terminal, `SectorGap.NativeWitness.returned,
+  `SectorGap.different_sectors, `SectorGap.Intertwiner.separate,
+  `SectorGap.Intertwiner.Weak.vacuum, `SectorGap.Intertwiner.opposed, `SectorGap.Intertwiner.Weak.zero,
+  `SectorGap.extreme, `SectorGap.excitation, `DominatedState.representation,
+  `SectorGap.Point.regulator, `SectorGap.Point.price_limit, `SectorGap.Point.aggregate, `SectorGap.Profiles.value,
+  `SectorGap.Point.extra, `SectorGap.Point.Tests.reflect, `SectorGap.Point.Tests.transfer,
+  `SectorGap.Point.average_at, `SectorGap.Point.square, `Recon.pointPairing, `SectorGap.mixture_obstruction]
+def otherRoute := [
+  `GlueLemma.gap_of_spacelike_tensors, `GoT.gapOfTheory, `GoT.WardProof.Goal,
+  `LatticeOpen.final_of_open, `LatticeOpen.final_of_massless,
+  `LatticeGap.final_of_nodes, `LatticeDag.final_of_leaves, `LatticeDag.final_of_small,
+  `LatticeDag.FieldNodes.freeLimit_of_level, `LatticeDag.FieldNodes.nullFields_of_leaves,
+  `LatticeDag.Decay.RunningWitness, `LatticeDag.Flow.powerDecay_of_act, `LatticeDag.Flow.no_log,
+  `LatticeDag.NameList.chargeLeaves_of_core, `LatticeDag.Charges.currentMultiplet_of_leaves,
+  `SectorGap.runningSectors, `SectorGap.collisionSectors, `SectorGap.usual, `SectorGap.named_of_leaves]
+
+def main (args : List String) : IO UInt32 := do
+  let stage :: apart :: list :: reports :: folded :: core :: libraries := args | refuse "wrong arguments"
+  let modules ← IO.FS.lines list
+  let verified := modules.foldl (fun s l => s.insert l.toName) ({} : NameSet)
+  let extra := (← IO.FS.lines reports).toList.map String.toName
+  let path (m : Name) : IO FilePath := do
+    let file (d : String) := modToFilePath d m "olean"
+    if m == `SectorGap.Contract then return file apart
+    if verified.contains m then return file stage
+    if coreTops.contains m.getRoot then return file core
+    unless libraryTops.contains m.getRoot do refuse s!"module {m} is not in the verified list"
+    for d in libraries do if ← (file d).pathExists then return file d
+    refuse s!"no object of {m}"
+  let ((), s) ← (load path app).run {}
+  -- The aggregate diagnostic is separate from the application's
+  -- direct closure. The raw loader and the closed axiom allowlist are
+  -- identical. No proof is replaced by a certificate from this pass.
+  let deferred := (← IO.FS.lines folded).toList.map String.toName
+  unless deferred.isEmpty do
+    let ((), audit) ← (do
+      for m in modules do load path m.toName).run s
+    let names ← closure audit.info deferred
+    let mut seen := #[]
+    for (n, c) in names.toList do
+      if c matches .axiomInfo _ then
+        unless allowed.contains n && (audit.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false do
+          refuse s!"deferred report uses axiom {n}"
+        seen := seen.push n
+    IO.println s!"aggregate reports: {deferred.length} named constants, {names.size} in closure, axioms {seen.qsort Name.lt}"
+    (← IO.getStdout).flush
+
+  let isCore (n : Name) := (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false
+  let some root := s.info[contract]? | refuse s!"no {contract}"
+  unless (root matches .defnInfo _) && root.type == mkSort .zero && root.levelParams.isEmpty &&
+      s.origin[contract]? == some `SectorGap.Contract do refuse "wrong contract"
+  let some thm := s.info[target]? | refuse s!"no {target}"
+  unless (thm matches .thmInfo _) && thm.levelParams.isEmpty && thm.type == mkConst contract &&
+      s.origin[target]? == some app do
+    refuse s!"wrong type or origin of {target}, read {thm.type}"
+  let base ← closure s.info literals
+  for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
+  let direct ← closure s.info [target]
+  for n in needed do unless direct.contains n do refuse s!"missing direct dependency {n}"
+  for n in otherRoute do if direct.contains n then refuse s!"alternative route used: {n}"
+  IO.println s!"direct proof: {direct.size} constants, includes {needed}, excludes {otherRoute}"
+  let all ← closure s.info (target :: (literals ++ extra))
+  let mut axioms := #[]
+  for (n, c) in all.toList do
+    if c.isUnsafe || c.isPartial then refuse s!"unsafe or partial constant {n}"
+    if native.contains n then refuse s!"{n} makes the kernel run compiled code"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && isCore n do refuse s!"axiom {n}"
+      axioms := axioms.push n
+  IO.println s!"replay: {(s.modules.toList.filter verified.contains).length} project modules, {s.modules.size} in all, {all.size} constants including auxiliary proofs"
+  (← IO.getStdout).flush
+  let env ← KReplay.replay base (← mkEmptyEnvironment 0).toKernelEnv
+  let env ← KReplay.replay (all.filter fun n _ => !base.contains n) env
+  for (n, c) in all.toList do
+    unless (env.find? n).any (agree c) do refuse s!"the kernel did not accept {n} as it stands"
+  IO.println s!"replay: the kernel accepts {target} : {contract}, axioms {axioms.qsort Name.lt}"
+  return 0

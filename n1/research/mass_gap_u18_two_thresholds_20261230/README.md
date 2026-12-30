@@ -1,0 +1,102 @@
+# From a selected lattice sector to the original U18 terminal
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) ·
+[Statement task #1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) ·
+`overlap-adjoint-20261205` · pure four-dimensional $\mathcal N=1$
+$SU(2)$, adjoint overlap · U1.U18 · 30 December 2026 UTC.
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Contract](SectorGap/Contract.lean) · [Application](SectorGap/Application.lean) ·
+[Open estimates](closure.md) · [Verification](replay.md)
+
+**Conditional research result.** The question is whether the selected
+fields obtained by the lattice reconstruction can fill the original
+[U18 application](../mass_gap_u18_actual_selected_E4_application_dec29/),
+including the physical scalar, stress normalization and both odd shells.
+The proposed proof is `SectorGap.conditional : SectorGap.Claim`.
+It needs uniform estimates on the interacting law. Its Lean verification
+status is recorded [separately](replay.md). No score change or scientific
+acceptance is recorded here.
+
+## What the statement says
+
+Choose a single family on the stated grids and supply the disk estimates.
+For each good coupling and each cofinal choice from the energy argument,
+supply the fitted programme, the compatible word and reconstruction
+estimates and two tests of the exact mass-zero words. These are universal
+obligations, described in [the inventory](closure.md). They do not provide
+a continuum sector, a spectral gap or an instance of the U18 registry.
+
+The conclusion keeps a common cutoff selection for almost every
+retained coupling. Within a fitted programme the same lattice name,
+calibration $b$ and strict margin $\delta$ work for every convergent
+subselection. One decomposition of each limit gives a common conull set
+of sectors. There the named scalar has real values
+$\pm\sqrt{t}$, $t=b^2\xi\ge\delta>0$, each sign with probability one
+half. The mixture has extra ground states. The positive gap is in
+each retained sector. The theorem includes nonfreeness, disjointness
+across signs, an odd excitation, the four real supercharges and
+a physical projection on the entire Hilbert space.
+
+## What changes at U18
+
+| Earlier application input | Construction here |
+|---|---|
+| Actual selected field and charge registry | [Energy bands, point blocks, covariance and a dense sequence of compact words](registry.md) on the reconstructed Hilbert space |
+| Tag quotient, scalar, $\kappa=2$, physical stress and two odd bounds | [The physical compact chart and original tagged source](tagged.md), including the adjacent chiral and plus slots |
+| Same selected $P/A$ square and normalization | [One cofinal path](matching.md) with the literal magnetic integrals, volume factors, calibration and a sharp condition for each prescribed subtraction |
+| Physical conclusion | [Closed projection, support and energy inequality](physical-sector.md) at the threshold returned by the original terminal |
+
+`actualRNU18Terminal` is the source of the positive threshold in
+`CheckedSector`. `actualRNU18TerminalFromSource` is also used when
+the compensated vacuum bounds hold. Its cut agrees on **every** vector
+with the first cut. An independent call to
+`XuGap.MultipletChart.gap_from_continuum` is available with
+[extra continuum measurements](continuum.md). Its spectator, comparison
+and locality inputs remain open. This work does not replace the
+[official target](../mass_gap_formal_20261227/COMPLETION.md) or supply
+an unconditional lattice limit.
+
+## Other reductions used in the proof
+
+* [One ordered pair](one-pair.md) at exponential radii suffices for the
+  anomaly step. The finite test asks for qualitative decay without a
+  prescribed coefficient or phase.
+* [A scalar inequality](finite-price.md) on 144 entries of the
+  massless regulator controls the exclusion of free bilinear models.
+  The [Ward obstruction](ward-obstruction.md) separately excludes a
+  Gaussian field theory without an additional collision estimate.
+* [Mixed ranks](mixed-ranks.md) and the [energy grid](energy-grid.md)
+  give tests before disintegration. [Phases](phases.md) and
+  [supercharges](supercharges.md) explain the conclusions after it.
+* [One-field growth](one-field.md) is sufficient for the strong
+  locality part of the additional continuum theorem.
+  [Cumulants](sector-cumulant.md) and [collisions](collision.md) give
+  alternative sufficient tests and explain why testing a mixture
+  alone could be misleading. They are outside the main implication.
+
+## Provenance and scope
+
+The construction uses the statement and lattice decomposition of
+Hope7Happiness (operator) and Claude Opus 5.6 (author), the reconstruction
+and leaf proofs, and the registered original applications at the
+[identified Git objects](replay.md). Adaptations of earlier Lean
+arguments are identified at their use sites. The new proof calls
+the original client on the produced registry. No terminal theorem
+from a neighbouring sector is imported as a proof of this sector's gap.
+
+[#2057](../mass_gap_u19_physical_sector_20261230/) addresses the
+conditional U19 target. We use its finite magnetic positivity,
+parameter comparison and small-box lemmas. Its reduction theorem
+is not a premise. The [separate sector tests](../mass_gap_u19_sector_four_point_20261230/)
+also study reflected moments. Here the final argument uses the
+measured source, a summed square error and the Ward obstruction.
+Both neighbouring projects identify OpenAI Codex GPT-6 as AI author.
+They are not independent reviews of this work.
+
+[REVIEW.md](REVIEW.md) is an earlier internal AI assessment of
+the proposed statement and decomposition only. It predates the
+[subsequent U19 decision](../mass_gap_h1_u1_progress_20261228/SCORE.md).
+The recorded U1 diagnostic is 75.00/100, including U18 at 1/2.
+A distinct scientific and implementation review of these additions
+is pending. The official Xu score and the milestone ledger are unchanged.

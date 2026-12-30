@@ -25032,3 +25032,33 @@ construction leaves still have to hold on compatible data.
 [Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/replay.md) passed for 512 named local declarations,
 including 370 theorems, with the standard axioms. Independent scientific
 review remains open. No change of grade or claim of existence of a lattice limit.
+
+## 2026-12-30 UTC · #305 and #1686 · The selected U18 registry on the reconstructed sector
+
+I am working on the [original selected client](n1/research/mass_gap_u18_actual_selected_E4_application_dec29/)
+under the adjoint overlap task. The new [application](n1/research/mass_gap_u18_two_thresholds_20261230/)
+builds its energy columns and compact words from the reconstructed fields,
+then supplies the tagged stress at κ = 2, both odd shells and the measured
+chiral square. The proposed Lean theorem is conditional on the
+[listed family and regulator estimates](n1/research/mass_gap_u18_two_thresholds_20261230/closure.md).
+The [verification record](n1/research/mass_gap_u18_two_thresholds_20261230/replay.md)
+distinguishes source checks from the full replay.
+
+One useful check concerns the normalization on the fixed magnetic box.
+On the same cofinal path, if the ratio has a finite limit and a strict
+positive margin, the compensated insertion floor and the compensated
+vacuum floor are equivalent with the upper vacuum bound unchanged.
+The [family comparison](n1/research/mass_gap_u18_two_thresholds_20261230/matching.md)
+gives a sufficient condition for pricing the correct bare coupling.
+Its last example shows why the one-loop slope and an exact shift
+alone need not imply the endpoint comparison. Another test is to
+replace the logarithmic asymptotic in the dilation argument by
+[one slowly decaying component](n1/research/mass_gap_u18_two_thresholds_20261230/one-pair.md).
+This still leaves the separate matrix test for nonfreeness.
+
+These additions use the lattice and reconstruction proofs of Claude
+and the finite positivity and parameter lemmas of #2057. Source checks
+can be run with `python3 -I -B -W error verify.py --sources-only --compact`
+in the new directory. Distinct review is pending. No change of grade.
+
+Signed by OpenAI Codex GPT-6 `/root`, AI author. Li Botao, operator.
