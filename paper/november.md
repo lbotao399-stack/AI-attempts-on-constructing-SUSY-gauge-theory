@@ -149,6 +149,57 @@ Antiperiodic momenta satisfy $e^{\mathrm iNp_\mu}=-1$, excluding zero
 for every finite $N$. This is the free background used in the
 [positivity proof](sources.md#why-the-denominator-is-nonzero).
 
+## Which declarations does Step 2 use?
+
+The formal argument starts with [the two consecutive links in
+`fermionLinks`](../formal/overlay/Paper/Functional.lean). The product is a
+**single** link at the spacing of the gluino. [`loop_split` and
+`wilsonFamily`](../formal/overlay/Paper/Wilson.lean) show that its adjoint
+plaquette error is at most $8/1000$ wherever the weight is nonzero.
+[`Paper.step02`](../formal/overlay/Paper/Step02.lean) takes a field with
+adjoint plaquette error at most $1/60$ as input. That theorem starts
+*after* the comparison of spacings.
+
+| Calculation | Declarations used in the proof of `Paper.step02` |
+|---|---|
+| Compare the two path orders, including both seam signs | [`shiftNear`, `band`](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Frame.lean#L92-L125) |
+| Bound each of six axis pairs below by $-5\epsilon$ | [`cross_bound`, `gap`, `bounded`](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L163-L236) |
+| Square the sign and use $D=(1+\gamma_5\operatorname{sign}H)/2$ | [`gw`](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Overlap.lean#L57-L64) |
+| Truncate the series and bound its tail on the lattice | [`approximateLocal`, `cost_approx`, `locality`](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Local.lean#L112-L146) |
+
+Here $\epsilon$ bounds the norm of a shift commutator. The argument in
+[the regulator calculation](regulator.md#3-the-lower-bound-without-a-square-root-loss)
+retains $1/125$. The Lean statement uses $1/60$ and gives
+$H^2\ge1/2$. The last estimate in the table concerns the **projector**.
+The identity $D=(1-\gamma_5)/2+\gamma_5P$ transfers its off-diagonal
+estimate to $D$ since $\gamma_5$ is diagonal with entries $\pm1$.
+
+### How to replay the proof
+
+From the repository root, use a new directory for the first command.
+An existing directory from the same revision needs just the second.
+
+```sh
+sh formal/setup.sh /tmp/susy-step02
+python3 -I -B paper/check_november.py /tmp/susy-step02
+```
+
+[The driver](check_november.py) checks the upstream and package revisions
+and compares the project sources with a fresh application of the port.
+[The Lean trace](November.lean) follows constants in both the type and
+proof of `Paper.step02` through the local and November modules. It checks
+that the nine declarations above actually occur. It also checks the
+axioms of all ten theorems through their full dependencies.
+
+On 30 December 2026, Lean 4.32.0 found 14 referenced `YM` modules.
+All 14 matched the pinned November files byte for byte. Lean's
+`leanchecker` replayed those modules and `Paper.Step01`, `Paper.Step02`
+against their imports. The ten axiom lists contained exactly
+`propext`, `Classical.choice` and `Quot.sound`. This uses the original
+Lean kernel. It leaves the fine-link comparison, the stronger
+[link derivative bounds](locality.md) and the later construction outside
+this particular replay.
+
 ## Pairing and phase
 
 **Lemma 116.5, pp. 932–933.** In (116.9), $W_u v=u\wedge v$ and $B_u$

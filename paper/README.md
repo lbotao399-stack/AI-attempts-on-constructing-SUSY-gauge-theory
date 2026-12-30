@@ -45,8 +45,9 @@ arithmetic. Uniformity in volume is proved in the corresponding calculations.
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
 
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
-The [formal proof input](../formal/upstream.json) and the informal manuscript
-have distinct source revisions.
+[Replay the proof inputs of Step 2](november.md#how-to-replay-the-proof).
+The [Lean source](../formal/upstream.json) and the informal manuscript
+have distinct revisions.
 
 ## What 100 means
 
@@ -58,6 +59,8 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
+The [cold read](reviews/bf41dc2f4-cold-read.md) records what a new reader
+could recover from the article and where the argument needs more detail.
 
 ## The parts
 
