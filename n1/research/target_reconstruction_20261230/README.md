@@ -12,7 +12,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 
 | Statement | Says | Used in step | Proof here |
 |---|---|---|---|
-| `Reconstruction` | Euclidean correlations with positivity, covariance and locality give a theory with all clauses of `IsWightman` except the unique vacuum | 19(b), 20 | no |
+| `Reconstruction` | Euclidean correlations with positivity, covariance and locality give a theory with all clauses of `IsWightman` except the unique vacuum | 19(b), 20 | `TargetReconstruction/Reconstruction.lean` |
 | `Derivative` | the derivative field is again a field of the theory | 20, 28 | `TargetReconstruction/Derivative.lean` |
 | `BoundaryValues` | a tube function of slow growth with limits on compact tests has the same limits on all Schwartz tests, with integrable integrands | 19, 20 | `TargetReconstruction/BoundaryValues.lean` |
 | `ConeFromCharges` | the algebra of the charges gives the spectrum condition | 21 |`TargetReconstruction/ConeFromCharges.lean` |
@@ -39,3 +39,27 @@ What was run so far: `Statements.lean` and the files of the proofs in the table 
 There is no build of the whole programme with this package.
 
 Operator: Hope7Happiness. AI: Claude Opus 5.6.
+
+## `Reconstruction`
+
+```lean
+theorem TargetReconstruction.reconstruction : Reconstruction
+```
+
+It has no hypotheses. `Euclidean`, the hypothesis inside the statement, must come from Steps 14–18.
+
+`Reconstruction` takes the forward cone from `positive`, `bounded`, `translation` and `rotation` of `Euclidean`. In the programme `rotation` comes
+from Step 17, whose cone comes from the charges, so **`Reconstruction` must not be used to supply Step 17**.
+
+- `TargetReconstruction/Reconstruction/` is new: the change between the coordinates of `Paper.Target` (time is index 3, times decrease from left
+  to right) and those of the older packages (time is index 0, times increase), and the limits at the full boundary of the tube
+  (`FullBoundary.lean`: a polynomial bound in the tube, then the limits on all Schwartz tests).
+- `donors/` is a port to Lean 4.32 of 197 modules that are on main in Lean 4.19. Only the declarations that are used were kept, field labels
+  form a general type, and proofs were repaired where Lean or Mathlib changed; the mathematics is that of the source files.
+  `donors/SOURCES.tsv` names the source of each file; the credits are in those directories.
+- 18 modules in `donors/` (`GoT/…`, `LocalBounds/Cone`, `XuGap/TransferKernel`) are parts of files that the Lean 4.32 port of the mass gap theorem also
+  needs. When that port is on main, they are to be replaced by its versions. `GoT/Defs.lean` is the file of the 4.19 package, byte for byte.
+
+To compile the theorem and everything under it (213 modules):
+
+    LEAN=<lean 4.32.0> LEAN_PATH=<library directories of the project of #1639> J=16 python3 compile.py OUT

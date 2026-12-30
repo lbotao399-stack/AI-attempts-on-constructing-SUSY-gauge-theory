@@ -1,0 +1,70 @@
+"""Compile modules of this package and everything they import, in the order of the imports.
+
+LEAN=<lean 4.32.0> LEAN_PATH=<Mathlib and its packages, and a directory with Paper/*.olean> python3 compile.py OUT [MODULE...]
+
+Sources are `TargetReconstruction/` here and the ported library in `donors/`. Objects go to OUT, one log per module to OUT/log.
+Without MODULE it compiles `TargetReconstruction.Reconstruction`. J is the number of processes (default 4).
+A module whose object is newer than its source and its imports is not compiled again.
+"""
+import concurrent.futures as cf, os, pathlib, re, subprocess, sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+OUT = pathlib.Path(sys.argv[1]).resolve()
+LEAN = os.environ["LEAN"]
+ENV = {**os.environ, "LEAN_PATH": f"{OUT}:{os.environ['LEAN_PATH']}"}
+
+
+def source(m):
+    f = m.replace(".", "/") + ".lean"
+    return next((r / f for r in (HERE, HERE / "donors") if (r / f).exists()), None)
+
+
+deps = {}
+
+
+def visit(m):
+    if m in deps or source(m) is None:
+        return
+    found = re.findall(r"^import\s+(\S+)", source(m).read_text(), re.M)
+    for i in found:
+        visit(i)
+    deps[m] = [i for i in found if i in deps]
+
+
+def build(m):
+    obj = OUT / (m.replace(".", "/") + ".olean")
+    needs = [source(m)] + [OUT / (d.replace(".", "/") + ".olean") for d in deps[m]]
+    if obj.exists() and all(n.stat().st_mtime <= obj.stat().st_mtime for n in needs):
+        return "same"
+    obj.parent.mkdir(parents=True, exist_ok=True)
+    r = subprocess.run([LEAN, "--trust=0", "-o", str(obj), str(source(m))], env=ENV, capture_output=True, text=True)
+    (OUT / "log").mkdir(exist_ok=True)
+    (OUT / "log" / m).write_text(r.stdout + r.stderr)
+    if r.returncode:
+        obj.unlink(missing_ok=True)
+        return "FAIL"
+    return "ok"
+
+
+for m in sys.argv[2:] or ["TargetReconstruction.Reconstruction"]:
+    visit(m)
+todo, state, running = list(deps), {}, {}
+with cf.ThreadPoolExecutor(int(os.environ.get("J", "4"))) as pool:
+    while todo or running:
+        for m in list(todo):
+            s = [state.get(d) for d in deps[m]]
+            if "FAIL" in s or "skipped" in s:
+                state[m] = "skipped"
+                todo.remove(m)
+            elif None not in s:
+                running[pool.submit(build, m)] = m
+                todo.remove(m)
+        if running:
+            for f in cf.wait(running, return_when=cf.FIRST_COMPLETED)[0]:
+                m = running.pop(f)
+                state[m] = f.result()
+                if state[m] == "FAIL":
+                    print("FAIL", m, flush=True)
+count = {s: list(state.values()).count(s) for s in sorted(set(state.values()))}
+print(len(state), "modules:", count)
+sys.exit(any(s in count for s in ("FAIL", "skipped")))
