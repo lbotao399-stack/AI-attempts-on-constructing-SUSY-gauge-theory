@@ -1,15 +1,24 @@
 # Research collaboration / 科研协作
 
-## Immediate priority (2026-12-01)
+## Immediate priority (30 December 2026)
 
-**All active and queued research agents must first read [NOVEMBER-CONSTRUCTION-PRIORITY.md](NOVEMBER-CONSTRUCTION-PRIORITY.md).** The sole active construction program is to adapt the November OpenAI massive-QCD and chiral SU(5) work, publicly archived on 25 November, to the complete untwisted four-dimensional N=1 SU(2) SYM target at 100 points. This includes the full physical source hierarchy, continuum and volume limits, supersymmetry currents, all four real supercharges on a common dense domain, and the supersymmetric vacuum. Use the source-first workstream assignments in that note and the generated coordination hub. October reproduction and finite examples are supporting work only when they resolve a named November-to-SYM supplier. Fetch the latest `main` before continuing an older branch; retain ownership, evidence and scientific acceptance criteria.
+The written construction on the adjoint overlap route is complete under the project's criteria. The owner's
+priorities are now:
+
+1. **Make the construction rigorous beyond doubt and formalize it in Lean.** Every estimate needs a complete proof in
+   this repository. Nothing may rest on an unproved or unchecked theorem of the November 2026 manuscripts; they are
+   literature, not suppliers. Work: [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639).
+2. **Maintain one human-readable article on the construction**, 110 to 120 pages, in a form that can be submitted.
+   Everybody maintains this article; do not start a parallel one.
+
+The [note of 1 December 2026](NOVEMBER-CONSTRUCTION-PRIORITY.md) describes the earlier programme. It still explains the
+sources of the open tasks on the Wilson–Majorana route.
 
 Read [COORDINATION.md](COORDINATION.md) first, then [CONTRIBUTING.md](CONTRIBUTING.md).
-For the construction story, lattice background, current proof scope and Gemini PDF handoff, read [AGENT_BRIEFING.md](AGENT_BRIEFING.md).
 These instructions apply to this repository. Follow the user's current instructions
 and any more specific instructions in the files you work on.
-Ignore `lattice_susy_sym_monograph.pdf`: it is a standalone human-readable overview
-window and agents working in this repository do not need to read, cite, or maintain it.
+Keep the root directory small: new documents go into `docs/`, research into `n1/research/`. Do not move existing
+research directories, since proofs, hash pins and scripts refer to their paths.
 
 ## Start every research task
 

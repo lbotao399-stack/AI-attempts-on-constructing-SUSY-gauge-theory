@@ -1,6 +1,6 @@
 # AI attempts on constructing SUSY gauge theory
 
-**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Human-readable lecture monograph / 人类可读导览讲义 (PDF)](lattice_susy_sym_monograph.pdf)**
+**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · [Research index](n1/research/INDEX.md)
 
 Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ supersymmetric Yang–Mills theory from an exact lattice or nonperturbative construction. Later targets: $\mathcal N=4$ super Yang–Mills and an MSSM-like theory.
 
@@ -30,20 +30,24 @@ Each route is scored separately. Scores measure weighted proof obligations under
 
 ## Where things are
 
+The repository has five layers. Each one rests on the layer below it.
+
+| Layer | Place | Content |
+|---|---|---|
+| 1. Status | [`n1/milestones/`](n1/milestones/README.md), [`coordination/`](coordination/), [`COORDINATION.md`](COORDINATION.md) | milestone map, ledger and acceptance criteria; tasks and reviews. Credit is decided only by the ledger. |
+| 2. Article | [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639), `paper/` | the construction as one text, and the thirty steps of the proof with their status |
+| 3. Formal proof | [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639), `formal/`; [`lean/`](lean/README.md) | Lean proofs. `lean/` is the older finite-lattice suite (`python3 -I -B lean/verify_lean_suite.py`) |
+| 4. Proof notes | [`n1/research/overlap_adjoint_20261205/`](n1/research/overlap_adjoint_20261205) | the complete written proofs of the adjoint overlap construction |
+| 5. Research record | [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: every research directory, grouped by topic |
+
+Everything else is history or a tool:
+
 | Place | Content |
 |---|---|
-| `main` | everything: milestone map and ledger, all research packets, entry points, task registry; base branch for all work. A file on `main` is not an accepted result; credit is decided only by the ledger. |
-| branch `codex/n1-milestone-map-20261124` | former research branch (PR #8), merged into `main` on 25 November 2026; kept read-only for evidence links |
-| [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: one row per research directory with its title and source PRs (generated) |
-| [`n1/`](n1/README.md) | active $\mathcal N=1$ Wilson–Majorana and adjoint overlap calculations; `n1/milestones/` holds the map, ledger and catalog |
-| [`lean/`](lean/README.md) | kernel-checked Lean 4.19.0 formal verification suite (`python3 -I -B lean/verify_lean_suite.py`) |
-| [`archive/dormant_routes/`](archive/dormant_routes/README.md) | isolated dormant routes (`native_original` 25, `native_corners` 26, `#170` continuum flow) and deferred `n4/` & `mssm/` targets |
-| [`coordination/`](coordination/) | `tasks.json` (task registry), `project.json`, validator `manage.py`, reviews |
-| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log (append only) |
-| [`AGENT_BRIEFING.md`](AGENT_BRIEFING.md) | historical orientation from 24 November 2026. For current scores see the [milestone map](n1/milestones/README.md) |
-| [`docs/archive/2026-11-29/`](docs/archive/2026-11-29/README.md), [`2026-12-01/`](docs/archive/2026-12-01/README.md) | PR condensation archive (`archive/pr-N` tags) and dormant-route isolation record (`archive/branch/*` tags) |
-| [`docs/maintenance/`](docs/maintenance/README.md) | repository health view, B08 evidence index, maintenance log |
-| [`docs/results_log.md`](docs/results_log.md) | result summaries formerly in this README |
+| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md), [`docs/results_log.md`](docs/results_log.md) | signed log (append only), former result summaries |
+| [`docs/maintenance/`](docs/maintenance/README.md) | maintenance log and scripts, among them the generator of the research index |
+| [`docs/archive/`](docs/archive/2026-11-29/README.md), [`archive/dormant_routes/`](archive/dormant_routes/README.md) | closed pull requests (tags `archive/pr-N`), early documents, dormant routes |
+| [`research/`](research), [`one_loop_work/`](one_loop_work), `n1/*.md`, `n1/*.py` | calculations from before the present layout; paths are kept because proofs and hash pins refer to them |
 
 Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATION.md](COORDINATION.md).
 
@@ -56,12 +60,10 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 
 ## Current priorities
 
-**Read [`NOVEMBER-CONSTRUCTION-PRIORITY.md`](NOVEMBER-CONSTRUCTION-PRIORITY.md) first.** All active work prioritizes extracting, auditing, formalizing, and adapting the November OpenAI fermionic constructions ([Massive QCD](https://github.com/yang-mills-group/OpenAI-QCD-20261104) & [mass/current audit](https://github.com/yang-mills-group/QCD/blob/main/docs/mass-current-normalization.md), [Chiral SU(5)](https://github.com/yang-mills-group/OpenAI-chiral-20261115) & [review](https://github.com/yang-mills-group/chiral), and [updated informal manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115)) to build four-dimensional untwisted $\mathcal N=1$ $SU(2)$ SYM:
+1. **Rigour and formalization of the construction** on the adjoint overlap route: complete proofs in this repository for every estimate, independent of the November 2026 manuscripts, and Lean proofs of the thirty steps.
+2. **One article** on the construction, 110 to 120 pages, for readers without a background in lattice or axiomatic field theory. Everybody maintains it.
 
-1. **B08 / direct Ward / BV-QME:** adapt the November massive-QCD mass calibration and current-normalization framework at fixed physical reference scale to test and supply the massless Wilson–Majorana Ward condition, determinant margin, and same-trajectory source control.
-2. **C14–C18 multiscale gauge–fermion RG:** adapt the November gauge–fermion RG induction (generated fermion interactions, signed Pfaffian normalization with zero-mode saturation, source insertions, and uniform bounds) onto one adjoint Majorana field, building on the October pure Yang–Mills base ([#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), [#85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/85), [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123)).
-3. **D / E continuum limit, positivity, and Ginsparg–Wilson Majorana assessment:** evaluate the November chiral overlap/refinement-phase and auxiliary positive-comparison machinery for continuum/volume limits and graded observables, and assess whether an anomaly-compatible discrete-chiral Ginsparg–Wilson Majorana regulator can forbid additive mass renormalization.
-4. **Foundational Lean 4 formalization (`lean/`):** kernel-check the algebraic, spinor/Pfaffian, Hilbert-space, and RG-step foundations in [`lean/`](lean/README.md) (`PR #267`).
+See [AGENTS.md](AGENTS.md). Work on the Wilson–Majorana route and on the mass gap continues under its [own ledger](n1/milestones/README.md).
 
 ## Related repositories
 
