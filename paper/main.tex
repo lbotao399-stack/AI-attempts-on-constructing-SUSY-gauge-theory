@@ -2,7 +2,7 @@
 \usepackage[margin=28mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,array,booktabs,xcolor}
 \usepackage[hidelinks]{hyperref}
-\newtheorem{theorem}{Theorem}
+\newtheorem{theorem}{Target theorem}
 \newtheorem{definition}{Definition}
 \newcommand{\R}{\mathbb R}
 \newcommand{\C}{\mathbb C}
@@ -23,11 +23,11 @@
 \begin{abstract}
 We study a lattice construction of four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory
 with gauge group $\SU(2)$. The lattice theory has the overlap operator for one adjoint Majorana field.
-The claimed result is a continuum theory on Minkowski space with positive energy, local gauge-invariant fields,
+The goal is to prove that its continuum limit is a theory on Minkowski space with positive energy, local gauge-invariant fields,
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
 The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
-It is not complete. Step~22, the interaction property (c) of the theorem, is open. For the other steps there are written arguments, which only AI systems have reviewed.
-Those from Step~05 on use a slightly different lattice theory, and the comparison with the theory of this article is not written. A formal proof in Lean, which treats the theory of this article directly, is in progress. Table~\ref{tab:status} lists for each step what exists.
+The proof is not complete. Step~22, the interaction property (c), is open. For the other steps there are written arguments, which only AI systems have reviewed; Steps 28 and~30 have known gaps.
+The arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. A formal proof in Lean, which treats the theory of this article directly, is in progress. Table~\ref{tab:status} lists for each step what exists.
 \end{abstract}
 
 \section{The result}
@@ -35,14 +35,16 @@ Those from Step~05 on use a slightly different lattice theory, and the compariso
 The fields are an $\SU(2)$ gauge field and one Majorana field $\lambda$ in the adjoint representation, the gluino.
 The Lagrangian has a single coupling $g$, and no gluino mass. The classical theory has four real supercharges.
 
-The theorem concerns three kinds of gauge-invariant local fields: the chiral bilinears $\Tr\lambda_L\lambda_L$ and
+The target theorem concerns three kinds of gauge-invariant local fields: the chiral bilinears $\Tr\lambda_L\lambda_L$ and
 $\Tr\lambda_R\lambda_R$, and the products $\Tr F_{\rho\sigma}\lambda_\alpha$, of which the supercurrent is a combination.
 Section~\ref{sec:lattice} gives their lattice versions.
 Here $\lambda$ has four components, and $\lambda_L=\frac12(1+\gamma_5)\lambda$, $\lambda_R=\frac12(1-\gamma_5)\lambda$ are called its left- and right-handed parts. The metric is $(+,-,-,-)$, and
 $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$. The Dirac index $\alpha$ runs over four values, and its first two are the left-handed ones.
 
-\begin{theorem}[Claimed]\label{thm:main}
-There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$, which mix the two bilinears with each other
+The following statement is the goal of the project. At present only Steps 01 to~04, 06, 11 and~24 of its proof are established for the lattice theory of Section~\ref{sec:lattice}.
+
+\begin{theorem}\label{thm:main}
+There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$, chosen so that the coupling at a fixed length $\ell$ has a prescribed small value, and renormalization matrices $Z_n$, which mix the two bilinears with each other
 and the products $\Tr F_{\rho\sigma}\lambda_\alpha$ with each other, such that the
 correlations of the renormalized fields in the lattice theory of Section~\ref{sec:lattice} converge as distributions at points with distinct Euclidean times.
 There is a probability space, whose points $s$ are called vacuum sectors, and for each $s$ a family of correlations, such that the limit is the average of these families over $s$.
@@ -54,8 +56,8 @@ the Poincar\'e group, whose translations have the generators $P_\mu$, such that
 \item[(b)] the three kinds of fields are covariant operator-valued distributions on $\Dom$, their products applied to $\Omega$ span a
 dense subspace, and they commute or anticommute at spacelike separation;
 \item[(c)] (open, see Step~22) the theory is not free, in the following sense. Let $W(f,h)$ be the connected two-point function of $\Tr\lambda_L\lambda_L$ and its adjoint,
-smeared with test functions $f,h$, and let $f_r(x)=f(x/r)$ for $r>0$. Then $W\ne0$. For no real $d$ does $r^{-d}\,W(f_r,h_r)$ converge for all $f,h$ as $r\to0$ to a limit that is not
-identically zero. Moreover, some four-point function of the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ is not the antisymmetrized sum of products of two-point functions;
+smeared with test functions $f,h$, and let $f_r(x)=f(x/r)$ for $r>0$. (c1)~$W\ne0$. (c2)~For no real $d$ does $r^{-d}\,W(f_r,h_r)$ converge for all $f,h$ as $r\to0$ to a limit that is not
+identically zero. (c3)~Some four-point function of the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ is not the antisymmetrized sum of products of two-point functions;
 \item[(d)] there are operators $Q_\alpha$, $\alpha=1,2$, defined on $\Dom$ together with their adjoints, such that as sesquilinear forms on $\Dom$
 \[
 \{Q_\alpha,Q_{\dot\beta}^{*}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0,\qquad
@@ -72,19 +74,19 @@ is conserved, $Q_\alpha$ is the limit, in matrix elements between vectors of $\D
 \end{enumerate}
 \end{theorem}
 
-Property (c) is a test, not a complete characterization of interaction. That $W\ne0$ would not suffice, since it holds for a free gluino too. Its first part fails whenever $\Tr\lambda_L\lambda_L$ has a definite scaling dimension.
+Property (c) is a test, not a complete characterization of interaction. A free gluino satisfies (c1) too. Property (c2) fails whenever $\Tr\lambda_L\lambda_L$ has a definite scaling dimension.
 It fails also for the bilinears of free fields, massless or massive, because there $W$ scales like a power at short distance.
-The expected behavior at Euclidean distance $r\to0$ is $r^{-6}(\log\frac1r)^{-2}$, where the logarithm is the running of the coupling (Step~22). If the boundary values behave accordingly, that is, $W(f_r,h_r)$ is $r^2(\log\frac1r)^{-2}$ times a quantity with a nonzero limit for some $f,h$,
-then $r^{-d}\,W(f_r,h_r)$ tends to zero for $d\le2$ and diverges for some $f,h$ if $d>2$. The second part of (c) excludes the case that the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ are generalized free fields, whose higher correlations follow from the two-point functions.
-Neither part alone would suffice: $\Tr F_{\rho\sigma}\lambda_\alpha$ is a composite field, so its four-point functions do not factorize in the free theory either.
+The expected behavior at Euclidean distance $r\to0$ is $r^{-6}(\log\frac1r)^{-2}$, where the logarithm comes from the running of the coupling (Step~22). If the boundary values behave accordingly, that is, $W(f_r,h_r)$ is $r^2(\log\frac1r)^{-2}$ times a quantity that converges for all $f,h$, with a nonzero limit for some,
+then $r^{-d}\,W(f_r,h_r)$ tends to zero for $d\le2$ and diverges for some $f,h$ if $d>2$. Property (c3) excludes the case that the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ are generalized free fields, whose higher correlations follow from the two-point functions.
+Neither (c2) nor (c3) would suffice alone. A generalized free field can have a two-point function with logarithms. And $\Tr F_{\rho\sigma}\lambda_\alpha$ is a composite field, so its four-point functions do not factorize in the free theory either.
 
 In (e) the classical current is the term with $z$. It satisfies $\gamma_\mu S^\mu=0$. The term with $y$ is the anomaly. The supersymmetry variations of the current relate $\gamma_\mu S^\mu$ to the trace of the stress tensor and to the divergence of the axial current.
-In the notes these anomalous fields are shown to be nonzero, because the coupling runs. The theorem does not assert $y\ne0$: this would need the relation between the normalization of the fields in the notes and here.
+The notes show that $\gamma_\mu S^\mu$, the trace of the stress tensor and the divergence of the axial current are nonzero, because the coupling runs. The theorem does not assert $y\ne0$: this would need the relation between the normalization of the fields in the notes and here.
 
 The theorem does not claim uniqueness of the limit, a mass gap, confinement, or a value for the gluino condensate.
 
 \paragraph{The formal statement.}
-Theorem~\ref{thm:main} is written in Lean as \texttt{Paper.SuperYangMills} in the file \texttt{Target.lean}. It uses 60 definitions
+The target theorem is written in Lean as \texttt{Paper.SuperYangMills} in the file \texttt{Target.lean}. It uses 60 definitions
 of this project, listed with their physical meaning in \texttt{dictionary.md}, and otherwise only the library Mathlib.
 Fifteen theorems in \texttt{TargetTests.lean} test the definitions. For example, the Lorentz matrices preserve the Minkowski form,
 the supersymmetry algebra makes the energy nonnegative, and a theory in which the bilinears have a definite scaling dimension does not satisfy~(c).
@@ -95,7 +97,7 @@ and keeps the coupling small. Section~\ref{sec:continuum} takes the limits and p
 Section~\ref{sec:susy} obtains the supercharges. Section~\ref{sec:check} says what has been checked and how.
 
 \paragraph{What is taken from earlier work.}
-The multiscale analysis follows the 2026 construction of chiral $\SU(5)$ gauge theory \cite{chiral}, which has a complete Lean proof.
+The multiscale analysis follows the 2026 construction of chiral $\SU(5)$ gauge theory \cite{chiral}, which has a complete Lean proof. Rigorous block transformations for lattice gauge theory go back to Ba\l aban \cite{balaban}.
 That theory has three copies of Weyl fermions in the representation $\mathbf{10}\oplus\bar{\mathbf 5}$. Here the representation is the
 adjoint of $\SU(2)$. The change matters at one place in particular. In the $\SU(5)$ theory
 the center of the gauge group forbids every fermion mass term. The center of $\SU(2)$ acts trivially on the adjoint, so
@@ -113,7 +115,7 @@ Write $U_p$ for the product of links around a plaquette $p$. The weight of a gau
 Here $\eta\ge0$ is a fixed smooth class function with $\eta(1)>0$ that vanishes unless $\|1-U\|\le\varepsilon_0$, where
 $\varepsilon_0$ is a small constant that does not depend on the coupling or the volume. We choose $\eta$ of positive type, which Step~05 uses, and $\varepsilon_0$ small enough for Steps~02 and~04.
 The cutoff $\eta$ keeps every plaquette close to $1$. In perturbation theory it shifts $\beta$ by a finite amount and changes terms of dimension above four,
-so it is not expected to change the continuum limit. The proof does not compare the two weights.
+so it is not expected to change the continuum limit. The proof does not compare the theory with $\eta$ to the theory with the pure Wilson weight.
 
 \paragraph{Gluino.}
 The gluino lives on the $N^4$ sites with odd coordinates, a lattice of spacing $a$. Its link from $x$ to $x+2\hat\mu$ is
@@ -126,26 +128,27 @@ The gluino $\lambda$ has twelve Grassmann components at each site. Its weight is
 where $C$ is the charge conjugation matrix. Integration over $\lambda$ gives $\Pf(CD_m)$, up to a constant that depends only on $N$. The theory of interest has $m=0$.
 The lattice versions of the fields are as follows. For the bilinears $\Tr\lambda_L\lambda_L$ and $\Tr\lambda_R\lambda_R$ we take $\lambda^{T}CP_+\lambda-6$ and $\lambda^{T}CP_-\lambda-6$ at one site, with $P_\pm=\frac12(1\pm\gamma_5)$.
 The constant removes a mixing with the unit operator (Step~11). For $\Tr F_{\rho\sigma}\lambda_\alpha$ we take $\sum_b F^b_{\rho\sigma}\lambda^b_\alpha$ at one site, where $F^b_{\rho\sigma}=\frac1{2i}\Tr(\sigma_bU_p)$ and
-$p$ is the plaquette in the $\rho\sigma$ plane at that site. Powers of $a$ and of the coupling are absorbed in $Z_n$.
+$p$ is the plaquette with corners $x$, $x+\hat\rho$, $x+\hat\rho+\hat\sigma$, $x+\hat\sigma$. A lattice symmetry can map this field to the same field with another of the four plaquettes that meet at $x$; the two differ by terms of higher dimension. Powers of $a$ and of the coupling are absorbed in $Z_n$.
 
 \paragraph{The lattice theory of the notes.}
 The lattice above is that of \cite{chiral}, and the Lean proof uses it. The project's notes for Steps 05 to~30 use another one: the gluino lives on all sites of the gauge lattice and couples to single links, and $F_{\rho\sigma}$ is the average over the four plaquettes that meet at a site.
 The two theories should have the same continuum limit. But the links between gluino sites, the reflections, the first block step and the lattice fields differ, and a proof for one theory is not a proof for the other. We found no comparison of the two in the notes.
-For Steps 05 to~21 the Lean proof avoids the comparison, because it follows \cite{chiral} on the lattice above. For Steps 23 to~30 the notes have to be adapted. The ideas below apply to both theories.
+For Steps 05 to~21 the planned Lean proof avoids the comparison: it follows \cite{chiral} on the lattice above. The proof there obtains rotation invariance, positive energy and vacuum sectors without supersymmetry,
+so in Lean these steps come in another order than in Section~\ref{sec:continuum} and do not depend on Section~\ref{sec:susy}. For Steps 23 to~30, and for the supersymmetry of the sectors in Step~21, nothing corresponds in \cite{chiral}, and the notes have to be adapted. The ideas below apply to both theories.
 
 \step{01} \emph{Group and matter.} The adjoint representation of $\SU(2)$ is unitary and real. If $X\in\mathfrak{su}(2)$, then
 $\Tr\operatorname{ad}(X)^2=4\Tr X^2$ and $\Tr\operatorname{ad}(X)^3=0$. The first equality fixes the gluino's share of the coupling flow. The second says that the
-matter has no perturbative gauge anomaly. The global anomaly of $\SU(2)$ is absent because $4$ is even; on the lattice this is contained in Steps 03 and~04, where the Pfaffian is nonnegative and gauge invariant. \emph{Idea:} direct computation in the symmetric square of the doublet.
+matter has no perturbative gauge anomaly. The global anomaly \cite{wittenanomaly} of $\SU(2)$ is absent because $4$ is even; on the lattice this is contained in Steps 03 and~04, where the Pfaffian is nonnegative and gauge invariant. \emph{Idea:} direct computation in the symmetric square of the doublet.
 
 \step{02} \emph{Overlap operator.} On the support of the weight, $H^2\ge\frac12$ and $\|H\|\le13$ for every gauge field and every volume.
-Hence $D$ exists, satisfies $\gamma_5D+D\gamma_5=2D\gamma_5D$, and has a kernel that decays exponentially in the distance.
+Hence $D$ exists, satisfies $\gamma_5D+D\gamma_5=2D\gamma_5D$, and has a kernel that decays exponentially in the distance \cite{hjl}.
 \emph{Idea:} plaquettes near $1$ make the covariant shifts nearly commute, which bounds $H^2$ from below. A polynomial approximation of the
 sign function then gives the decay.
 
 \step{03} \emph{Finite functional.} The matrix $CD_m$ is antisymmetric. With the orientation fixed at $m=1$, $\Pf(CD_m)>0$ for $0<m\le1$ and
 $\Pf(CD_0)\ge0$ for every gauge field in the support of the weight, and the partition function at $m=0$ is positive. All source coefficients are finite, also
 at gauge fields where $D$ has zero modes. \emph{Idea:} the adjoint is real, and complex conjugation of the spinors can be undone by a constant matrix. With the chosen orientation the Pfaffian is therefore real. The eigenvalues of $D_m$ have real part at least $m$, so the Pfaffian has no zero for $0<m\le1$.
-It is continuous in $m$ and keeps the sign that it has at $m=1$. The sign matters again in Step~15.
+It is continuous in $m$ and keeps the sign that it has at $m=1$. Step~15 uses that the partition function is positive.
 
 \step{04} \emph{Exact identities.} The finite functional is gauge invariant. The substitution \cite{luescher}
 \[
@@ -157,7 +160,7 @@ For every sufficiently large $B$ there is an $\varepsilon$ such that $\nu\in4\ma
 \emph{Idea for the index:} compare two operators. Because the plaquettes are close to $1$, there is a field $w$ of unit vectors in two copies of the doublet that varies slowly under parallel
 transport. To find it, divide the lattice into cells of side $2B$. Choose unit vectors at the centers of the faces of all dimensions, one after another, and interpolate between them. The paths used in one cell enclose a bounded area, so the transport depends little on the choice among them. A choice fails if an interpolation
 with earlier choices comes close to zero. The failing vectors lie near sets of dimension at most four in the unit sphere of $\C^2\oplus\C^2$, which has dimension seven. These sets have small measure, so a good vector remains. For one doublet the sphere has dimension three
-and the argument fails, as it must, because the index of one doublet is not always divisible by four. The field $w$ defines a unitary map that turns
+and the argument fails, as it must: such a field in one doublet would trivialize the gauge field and force the index of the doublet to vanish, which is false in general. The field $w$ defines a unitary map that turns
 the operator $H$ for $\Ad\oplus5\cdot\mathbf1$ into the operator for four doublets, up to an error smaller than the gap of $H$. Let $r_R$ be the number of positive
 eigenvalues of $H$ in the representation $R$. The map gives
 \[
@@ -166,14 +169,14 @@ r_{\Ad}(U)+5\,r_{\mathbf 1}=4\,r_{\mathbf 2}(U).
 Here $r_{\mathbf1}=2N^4$, and the definition of $\nu$ gives $\nu=6N^4-r_{\Ad}(U)$. Hence $\nu=4\,(4N^4-r_{\mathbf2}(U))$.
 
 \step{05} \emph{Approximate reflection positivity.} Fix a period, a coupling at the length $\ell$, and a finite family of products of gauge-invariant fields at positive times, at a fixed distance from the two planes of the reflection. Their reflected
-quadratic form is bounded below by $-\varepsilon(a)$, with $\varepsilon(a)\to0$ as $a\to0$. The error may depend on everything that has been fixed. \emph{Idea:} the overlap operator couples all times, and exact positivity is not known.
+quadratic form is bounded below by $-\delta(a)$, with $\delta(a)\to0$ as $a\to0$. The error may depend on everything that has been fixed. \emph{Idea:} the overlap operator couples all times, and exact positivity is not known.
 Compare with an auxiliary integral that has it. The gluino integral is the matrix element of a state in which all positive eigenvectors of $H$ are filled. The auxiliary integral replaces this state by the evolution $e^{uH}$ in the exterior algebra, with a finite $u$. The operator $H$ couples only neighboring times. The signs of these couplings
 and the positive type of the gauge weight give exact reflection positivity. The evolution differs from the filled state by the creation of pairs, with amplitudes of order $e^{-2u|H|}$. This breaks the symmetry of Step~11, and the block steps would turn it into a growing gluino mass. A mass term in the auxiliary integral, with a real coefficient fitted
 together with the other running parameters, cancels this growth without loss of positivity. By the analysis of Section~\ref{sec:flow} the normalized correlations of the two integrals then have the same limit. The physical integral has no mass term.
 
 \step{06} \emph{Block transformation.} Averaging over cells of side $ba$ defines a gauge covariant map from fields at spacing $a$ to
 fields at spacing $ba$. The averages of the gauge field and of the gluino use the same cells. The effective weights obtained in this way compose exactly, together with their sources.
-\emph{Idea:} integrate the fine field at a fixed value of the average. The Lean theorem treats $b=3$, any number of steps, and all bounded sources. The estimates of Section~\ref{sec:flow} use a large $b$, and an average that contains independent Gaussian noise. They do not follow from this step.
+\emph{Idea:} integrate the fine field at a fixed value of the average. This step is proved in Lean for $b=3$, any number of steps, and all bounded sources. The estimates of Section~\ref{sec:flow} use a large power of three for $b$, and averages that contain independent Gaussian noise. The composition is exact for them too, because the noise is only one more integration variable, but the Lean theorem does not include it. The estimates themselves are the subject of Steps 07 to~10.
 
 \section{The flow of the coupling}\label{sec:flow}
 
@@ -206,14 +209,14 @@ The constant $1$ connects a site only with itself, and an average over an indepe
 \chi\to i^{\gamma_5}\chi,
 \]
 which multiplies the components of positive and negative chirality by $i$ and $-i$ and does not depend on the gauge field. At a gauge field where $D$ has zero modes, $S$ does not exist. There the weight of $\chi$ is written with the projection onto the positive eigenvectors of $H$ instead of $S$.
-The simple substitution multiplies it by a power $i^{\pm\nu}=1$. The theorem of Nielsen and Ninomiya does not forbid this symmetry, because $S$ vanishes at the momenta of the doublers and has no local
+The simple substitution multiplies it by a power $i^{\pm\nu}=1$. The theorem of Nielsen and Ninomiya \cite{nn} does not forbid this symmetry, because $S$ vanishes at the momenta of the doublers and has no local
 inverse. The construction uses only $S$ and the projection, never $S^{-1}$. The simple substitution commutes with the later block steps.
 Let the chirality of a product of fields be the number of factors of positive chirality minus the number of factors of negative chirality. Then at every scale and for almost every block gauge field the weight of the averaged gluino contains only products whose chirality is divisible by four.
 Where this weight has a nonzero constant term it is a constant times the exponential of an interaction, and this interaction also contains only products whose chirality is divisible by four.
 A mass term has chirality $\pm2$ and is absent. Where the constant term vanishes, the statement about the weight still holds.
-The bilinear $\chi^{T}CP_\pm\chi$ of the averaged field changes sign under the simple substitution. Its Gaussian average at fixed $\lambda$ is $\lambda^{T}CP_\pm\lambda-6$, whose lattice expectation value therefore vanishes.
+The bilinear $\chi^{T}CP_\pm\chi$ changes sign under the simple substitution. Its expectation over the added Gaussian field, at fixed $\lambda$, is $\lambda^{T}CP_\pm\lambda-6$, whose lattice expectation value therefore vanishes.
 
-\step{12} \emph{Coupling flow.} Over $m$ block steps of ratio $b$ the inverse coupling $1/g^2$ decreases by $\frac{6}{8\pi^2}\,m\log b$, up to a bounded term and a sum of one-step errors that grows more slowly than $m$. The gauge field contributes
+\step{12} \emph{Coupling flow.} Over $n$ block steps of ratio $b$ the inverse coupling $1/g^2$ decreases by $\frac{6}{8\pi^2}\,n\log b$, up to a bounded term and a sum of one-step errors that grows more slowly than $n$. The gauge field contributes
 $\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.
 
 \step{13} \emph{All scales.} For every small coupling prescribed at the length $\ell$ and every $k$ there is a bare coupling from which the $k$ steps lead to it, with bounds independent of $k$ and of the period.
@@ -224,22 +227,25 @@ $\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-
 The numbers of the steps follow the subject, not the logical order. In Section~\ref{sec:flow}, Steps 08 and~10 use Step~11, which uses only Steps 02, 04 and~06; Step~05 uses all of Section~\ref{sec:flow}, which does not use Step~05.
 In this section and the next, the proofs come in the following order, where a number with a letter means a part of a step.
 \begin{center}
-14, 18a, 15, 18b, 16, 19a, 21a, 24, 25, 26, 27a, 23a, 30a, 19b, 17, 21b, 19c, 20, 27b, 23b, 28, 29, 30b.
+14, 18a, 15, 18b, 16, 19a, 21a, 24, 25, 26a, 27a, 23a, 30a, 19b, 17, 26b, 21b, 19c, 20, 27b, 23b, 28, 29, 30b.
 \end{center}
 Each proof uses only what comes before it in this list. Step~22 is open, and no other step uses it. Supersymmetry thus enters the proof that the continuum theory is relativistic.
+Up to Step~17 the Hilbert space is that of the averaged correlations of Step~15. Step~21b passes to the vacuum sectors, and the steps after it are carried out in one of them.
 The \emph{flux} of a current around some fields is the integral of its normal component over a closed surface that surrounds them. By conservation it does not change when the surface moves through a region without other fields.
 Below we also need the fields $R_\mu$, the axial current, and the stress tensor. Together with the fields of the theorem they form the \emph{current multiplet}: supersymmetry maps them into each other and their derivatives.
 
 \step{14} \emph{Cutoff limit.} At fixed period, a subsequence of cutoffs gives convergent correlations of the renormalized local fields.
-\emph{Idea:} the bounds of Step~13, extended to integrals with sources, are uniform, so a diagonal sequence converges. For fields of high dimension the notes let $b$ grow slowly along the flow and identify the fields obtained in the two ways. The gluino mass is zero from the outset, also at finite cutoff.
+\emph{Idea:} the bounds of Step~13, extended to integrals with sources, are uniform, so a diagonal sequence converges. For fields of high dimension the notes use a second flow, in which $b$ grows slowly with the scale, and show that both flows define the same renormalized fields. The gluino mass is zero from the outset, also at finite cutoff.
 
 \step{15} \emph{Infinite volume.} A further subsequence of periods gives correlations on $\R^4$. \emph{Idea:} the cutoff limit at a fixed period is exactly reflection positive (Step~18a).
 Reflections in the four directions bound the expectation of one local field by a root of an expectation of many copies, whose number is proportional to the volume in units of $\ell$. The latter is a quotient. Its numerator is at most exponential in the volume.
-Its denominator is the partition function divided by a known factor for each block. It could be smaller than exponential. But its logarithm is related to a derivative with respect to the coupling. Hence, for almost every coupling prescribed at the length $\ell$ and along a suitable sequence of periods, it is at least $e^{-c\,\mathrm{vol}/\ell^4}$.
+Its denominator $\Delta$ is the partition function divided by a known factor for each block. It is positive, but it could be smaller than exponential. Let $v$ be the volume in units of $\ell^4$, and $x$ the inverse coupling prescribed at the length $\ell$, in an interval $I$.
+The bounds of Section~\ref{sec:flow} hold also for complex $x$ near $I$. So $\Delta$ is holomorphic there and $|\Delta|\le e^{Cv}$. It is not too small everywhere on $I$: the same lattice is a smaller box at a weaker coupling, and an induction over the boxes, starting with small ones, gives a point of $I$ where $\Delta\ge e^{-Cv}$.
+For holomorphic functions these two facts bound the integral of $-\frac1v\log\Delta$ over $I$, uniformly in the period. By the lemma of Fatou, for almost every $x\in I$ there is a sequence of periods, depending on $x$, along which $-\frac1v\log\Delta$ is bounded.
 For these periods the root is bounded independently of the period.
 
-\step{16} \emph{Regularity.} The limits are tempered distributions with a prescribed extension to coincident points. \emph{Idea:} the bounds of Step~14 control the growth of a correlation when any group of its points comes together, and at large distance.
-Such a function extends to a distribution after finitely many Taylor subtractions, made in a compatible way for all groups of points. Finite local terms remain free. Step~27b restricts them.
+\step{16} \emph{Regularity.} The limits, first defined at separated points, extend to tempered distributions on all of space. The extension is unique up to finite local terms. \emph{Idea:} the bounds of Step~14 control the growth of a correlation when any group of its points comes together, and at large distance.
+Such a function extends to a distribution after finitely many Taylor subtractions, made in a compatible way for all groups of points. Step~27b restricts the finite local terms.
 
 \step{17} \emph{Euclidean invariance.} The limits are covariant under translations and $\mathrm{Spin}(4)$. \emph{Idea:} on the lattice only rotations by right angles are symmetries. The stress tensor $T_{\mu\nu}$ of Step~23a gives a conserved angular current, whose flux through a closed
 surface rotates the fields inside. Therefore the limits are invariant under rotations if the flux through a sphere tends to zero as its radius grows. This is shown in two stages.
@@ -249,26 +255,26 @@ Second, the flux at infinity. The vector $T_{\mu\nu}\Omega$ is decomposed accord
 The part of mass zero can be larger. It consists of second derivatives of a scalar function, and its flux vanishes in the limit by an integration by parts.
 The equation $e=0$ of Step~30a enters through the forward cone.
 
-\step{18} \emph{Reflection positivity.} The limits are exactly reflection positive with respect to hyperplanes orthogonal to the four coordinate directions, (a)~at a fixed period and (b)~in infinite volume. \emph{Idea:} $\varepsilon(a)\to0$ in Step~05, and fields at any positive distance from the planes are allowed.
+\step{18} \emph{Reflection positivity.} The limits are exactly reflection positive with respect to hyperplanes orthogonal to the four coordinate directions, (a)~at a fixed period and (b)~in infinite volume. \emph{Idea:} $\delta(a)\to0$ in Step~05, and fields at any positive distance from the planes are allowed.
 
 \step{19} \emph{Reconstruction.} (a)~Steps 15, 16 and~18 give the Hilbert space, the vacuum, and the unitary translations, with energy $P_0\ge0$. (b)~The spectrum lies in the forward cone. (c)~The translations extend to a representation of the Poincar\'e group.
 \emph{Idea:} part~(a) is the construction of Osterwalder and Schrader \cite{OS}. They derive the forward cone from rotation invariance. Here it comes first, and from supersymmetry. Let $Q_\alpha$ and $Q_{\dot\beta}^*$ first denote the fluxes of the supercurrent and its adjoint around a product of fields. By Steps 23a and~27a they satisfy
-$\{Q_\alpha,Q_{\dot\beta}^*\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu$ after a normalization of the current. When $e=0$ (Step~30a), the \emph{expectation} of the flux around fields of the current multiplet in one hyperplane tends to zero as the surface grows. Apply this to a product of such fields and a reflected one. It shows that $Q_\alpha$ and $Q_{\dot\beta}^*$ are well-defined operators on the vectors of the Hilbert space
+$\{Q_\alpha,Q_{\dot\beta}^*\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu$ after a normalization of the current. When $e=0$ (Step~30a), the vacuum expectation value of the flux around fields of the current multiplet tends to zero as the surface grows, if these fields all lie in one hyperplane. Apply this to a product of such fields and a reflected one. It shows that $Q_\alpha$ and $Q_{\dot\beta}^*$ are well-defined operators on the vectors of the Hilbert space
 that these products create, and adjoint to each other. The left side of the identity is then positive, hence $P_0\ge|\mathbf P|$ on these vectors. An induction over the number of fields, by analytic continuation in the translations, extends this to all products of the multiplet.
 For part~(c), the boosts are the continuation of the rotations of Step~17.
 
 \step{20} \emph{Local fields.} The fields satisfy energy bounds. They act on a common invariant domain $\Dom$ and have the locality in (b). \emph{Idea:} locality follows from rotation invariance and the symmetry of the correlations, as in \cite{OS}.
-The notes prove that the current multiplet generates $\Hil$. Theorem~\ref{thm:main} asks this of its own fields only, which do not include $R_\mu$. One therefore restricts everything to the closed subspace that these fields generate from $\Omega$. The Poincar\'e group preserves it. So do the charges, because the current $S^\mu$ is one of these fields and the charges are weak limits of its integrals.
+The notes prove that the current multiplet generates $\Hil$. The target theorem asks this of its own fields only, which do not include $R_\mu$. One therefore restricts everything to the closed subspace that these fields generate from $\Omega$. The Poincar\'e group preserves it. Step~28 shows that the charges do too.
 
-\step{21} \emph{Vacuum sectors.} (a)~The limit is an average over sectors with a unique vacuum. (b)~Field equations, conservation laws, supersymmetry and rotation invariance hold in almost every sector.
-\emph{Idea for} (a)\emph{:} the translation-invariant vectors of $\Hil$ may form a space of dimension greater than one. Consider the families of Euclidean correlations that are translation invariant and reflection positive in the four directions, satisfy the bounds of Step~15, and satisfy the linear equations of the limit in the presence of distant fields. They form a compact convex set. By the theorem of Choquet the limit is an average of extreme points of this set.
-An extreme point is called a vacuum sector. Its correlations factorize at large distance on average, so its vacuum is unique. \emph{Idea for} (b)\emph{:} field equations and conservation laws are among the linear equations just mentioned. A global symmetry need not pass:
-the substitution of Step~11 makes the average of $\Tr\lambda_L\lambda_L$ zero, but it may exchange sectors in which the value is not zero. Supersymmetry does pass. Let $\omega_s$ be the correlations of the sector $s$, $W$ a product of fields, and $\delta W$ its variation, that is, the flux around it. The variation of $W$ times the reflection of $\delta W$ at a large distance has average zero over the sectors.
-Average over the distance. By factorization, and because an odd product has no expectation, one term remains, and it is the average of $|\omega_s(\delta W)|^2$. So this average is zero. For rotations the estimate of the flux in Step~17 is repeated with such a distant factor.
+\step{21} \emph{Vacuum sectors.} (a)~The limit is an average over sectors with a unique vacuum. (b)~Field equations, conservation laws, the spectrum condition, supersymmetry and rotation invariance hold in almost every sector.
+\emph{Idea for} (a)\emph{:} the translation-invariant vectors of $\Hil$ may form a space of dimension greater than one. Consider the families of Euclidean correlations that are translation invariant and reflection positive in the four directions, satisfy the bounds of Step~15, and satisfy every linear equation that the limit satisfies in the presence of distant fields. Which equations these are need not be known here; Steps 23a to~27a show that conservation laws are among them. These families form a compact convex set. By the theorem of Choquet \cite{phelps} the limit is an average of extreme points of this set.
+An extreme point is called a vacuum sector. Its correlations factorize at large distance on average, so its vacuum is unique. \emph{Idea for} (b)\emph{:} every sector satisfies the linear equations just mentioned. The spectrum condition passes to almost every sector because the Hilbert space of the average is the direct integral of those of the sectors. A global symmetry need not pass:
+the substitution of Step~11 makes the average of $\Tr\lambda_L\lambda_L$ zero, but it may exchange sectors in which the value is not zero. Supersymmetry does pass. Let $\omega_s$ be the correlations of the sector $s$, $A$ a product of fields, and $\delta A$ its variation, that is, the flux around it. The variation of $A$ times the reflection of $\delta A$ at a large distance has average zero over the sectors.
+Average over the distance. By factorization, and because an odd product has no expectation, one term remains, and it is the average of $|\omega_s(\delta A)|^2$. So this average is zero. For rotations the estimate of the flux in Step~17 is repeated with such a distant factor.
 
 \step{22} \emph{Interaction (open).} To be proved: property (c) holds in almost every sector.
 \emph{What is known:} let $G$ be the Euclidean two-point function whose analytic continuation has the boundary value $W$. The notes prove for the average over the sectors that $r^{-2}(\log\frac1r)^2\,G(f_r,h_r)$ converges to a nonzero limit, a positive constant times the value for a free gluino, if $f$ and $h$ have disjoint compact supports. The logarithm comes from the coupling flow of Step~12.
-\emph{What is missing:} the same for the boundary value $W$, which needs uniform bounds at complex times, and for almost every sector. The leading term multiplies the unit operator, so one expects it to be the same in every sector. For the second part of (c),
+\emph{What is missing:} the same for the boundary value $W$, which needs uniform bounds at complex times, and for almost every sector. The leading term multiplies the unit operator, so one expects it to be the same in every sector. For (c3),
 the four-point functions of $\Tr F\lambda$, divided by the corresponding powers of its two-point function, should tend at short distance to those of the free theory, which do not factorize. The notes prove a different property:
 certain correlations of higher order differ from their values in the free theory. We do not know a relation between this property and (c).
 
@@ -280,7 +286,7 @@ One needs the commutators with the fields and a bound on the vectors that the sm
 
 \section{Supersymmetry}\label{sec:susy}
 
-The lattice breaks supersymmetry. Curci and Veneziano \cite{cv} proposed to recover it in the continuum limit of a gauge field with one adjoint Majorana field. The breaking is an operator of dimension above that of the divergence of the supercurrent, so it vanishes with the lattice spacing
+The lattice breaks supersymmetry. Curci and Veneziano \cite{cv} proposed to recover it in the continuum limit of a gauge field with one adjoint Majorana field. With their Wilson fermions the gluino mass must be tuned; with the overlap operator it need not be (Step~11). The breaking is an operator of dimension above that of the divergence of the supercurrent, so it vanishes with the lattice spacing
 unless it mixes with operators of lower dimension. The steps below control this mixing.
 
 \step{24} \emph{Lattice identity.} Vary the lattice fields by the supersymmetry transformation with a parameter that depends on position. The finite integral gives an exact identity between $\frac\beta4$ times the divergence
@@ -290,8 +296,8 @@ of a lattice supercurrent, contact terms, and a remainder, the breaking term, fo
 \emph{Idea:} by the lattice symmetries and by Step~11, the only operators of low enough dimension with the right quantum numbers are total derivatives and the
 equations of motion. The first change the current. The second give no contribution at separated points. The rest has higher dimension, and the estimates of Section~\ref{sec:flow} with sources show that it tends to zero.
 
-\step{26} \emph{Supercurrent.} Along a subsequence the renormalized current converges to a conserved current of the form in (e), for each chirality. The constant $y$ is the anomaly in $\gamma_\mu S^\mu$. A constant factor of the current is free here; the stress tensor of Step~23 fixes it.
-\emph{Idea:} the lattice symmetries allow finitely many fields of dimension $\frac72$ with one vector index. The comparison with the free theory at short distance shows that conservation leaves one of them for each chirality. Its covariance under rotations follows from Step~17.
+\step{26} \emph{Supercurrent.} (a)~Along a subsequence the renormalized current converges to a conserved current of the form in (e), for each chirality. (b)~The current is covariant under rotations. The constant $y$ is the anomaly in $\gamma_\mu S^\mu$. A constant factor of the current is free here; the stress tensor of Step~23 fixes it.
+\emph{Idea:} the lattice symmetries allow finitely many fields of dimension $\frac72$ with one vector index. The comparison with the free theory at short distance shows that conservation leaves one of them for each chirality. Part~(b) follows from Step~17 and is not used before it.
 
 \step{27} \emph{Contact terms.} (a)~The flux of $S^\mu_\alpha$ around a local field, with other fields at a distance, is a local field. (b)~The products of supercurrents and local fields extend to coincident points so that
 the supersymmetry identities hold with one consistent set of contact terms. \emph{Idea:} expand the product of the current and the field at short distance. The flux through a small sphere selects a local field whose dimension is larger by at most $\frac12$, and the lattice symmetries leave finitely many candidates. This defines the action of supersymmetry on local fields.
@@ -299,25 +305,26 @@ For part~(b), the finite local terms that Step~16 leaves free are chosen so that
 Some of the numbers can be removed only because $e=0$ (Step~30a), so part~(b) comes later.
 
 \step{28} \emph{Supercharges.} The integrals of $S^0_\alpha$ over balls of growing radius converge in the sense of matrix elements between vectors of $\Dom$. The limits $Q_\alpha$ and the
-corresponding operators for the adjoint current $S^{\mu*}$ are adjoint to each other, hence closable, and agree with the operators of Step~19. Strong convergence fails for a general fixed smearing in time,
+corresponding operators for the adjoint current $S^{\mu*}$ are adjoint to each other, hence closable, and agree with the operators of Step~19. Since $S^\mu$ is one of the fields of the target theorem, the charges map $\Dom$ into the closed subspace that these fields generate from $\Omega$. Strong convergence fails for a general fixed smearing in time,
 because the surface of the ball contributes a norm that grows with its radius. \emph{Idea:} by locality the integral over a large ball and the integral over a larger one have the same commutator with a field in a bounded region. It remains to show that the integrals applied to $\Omega$ tend to zero in matrix elements.
 This follows from $e=0$ (Step~30a) and from a bound on the small momenta in vectors created by local fields. No mass gap is used. The notes prove this for vectors created by fields smeared with functions of compact support. The theorem allows rapidly decreasing functions. One divides them into pieces of compact support; the bound grows like a power of the distance of a piece from the origin, and the function decreases faster.
 This extension is not yet written.
 
 \step{29} \emph{Action on fields.} The charges act on the local fields by the $\mathcal N=1$ transformation laws and transform as a Weyl spinor. \emph{Idea:} the commutator of $Q_\alpha$ with a field is the flux of Step~27a. Symmetry leaves a few constants for each field. The algebra and the comparison with the free theory at short distance determine which combination of the two bilinears commutes with $Q_\alpha$, and show that $c\ne0$.
 
-\step{30} \emph{Algebra and vacuum.} (a)~The constant $e$ defined below, the vacuum energy density, is zero. (b)~The charges satisfy (d). Normalize $T^{\mu\nu}$ so that its expectation value in the limit of Step~15 is zero. By Steps 23a and~27a the flux of $S^\mu_\alpha$ around $S^{\nu*}_{\dot\beta}$ is $2\sigma^\rho_{\alpha\dot\beta}(T_\rho{}^{\nu}+e\,\delta_\rho^\nu)$ up to derivatives without flux, with a constant $e$. We call $e$ the vacuum energy density in the
-normalization of the supersymmetry algebra; no constant can be added to it by hand.
+\step{30} \emph{Algebra and vacuum.} Normalize $T^{\mu\nu}$ so that its expectation value in the limit of Step~15 is zero. By Steps 23a and~27a the flux of $S^\mu_\alpha$ around $S^{\nu*}_{\dot\beta}$ is $2\sigma^\rho_{\alpha\dot\beta}(T_\rho{}^{\nu}+e\,\delta_\rho^\nu)$ up to derivatives without flux, with a constant $e$. We call $e$ the vacuum energy density in the
+normalization of the supersymmetry algebra; no constant can be added to it by hand. (a)~$e=0$. (b)~The charges satisfy (d).
 If $e$ were not zero, supersymmetry would be broken spontaneously, and the integrals of Step~28 applied to $\Omega$ would not tend to zero.
-\emph{Idea for} (a)\emph{:} reflection positivity gives $e\ge0$. For the opposite inequality, compare two partition functions on the same torus with the same bare coupling, following Witten \cite{witten}. The first, $Z_A$, is that of Section~\ref{sec:lattice}.
-In the second, $Z_P$, the gluino has periodic spin signs, and all fields are periodic up to conjugation by two anticommuting elements of $\SU(2)$, one for the first direction and one for the second. The conjugations remove all zero modes at $U=1$. The index is again a multiple of four, because only one plane is twisted.
+\emph{Idea for} (a)\emph{:} reflection positivity gives $e\ge0$. For the opposite inequality, compare two partition functions on the same torus with the same bare coupling, following Witten \cite{witten}, with the flux of 't~Hooft \cite{thooft}. The first, $Z_A$, is that of Section~\ref{sec:lattice}.
+In the second, $Z_P$, the gluino has periodic spin signs, and all fields are periodic up to conjugation by two anticommuting elements of $\SU(2)$, one for the first direction and one for the second. The conjugations remove all zero modes at $U=1$. Step~04 is stated for periodic gauge fields only. The notes determine the index for twisted ones and find a multiple of four again, because only one plane is twisted.
 Lattice supersymmetry is broken for both. But in the cutoff limit at a fixed period the supercurrent of $Z_P$ is periodic, so its flux around a single field vanishes, and this gives the expectation of the stress tensor in $Z_P$. Let $r$ be the cutoff limit of $Z_P/Z_A$ at a fixed period, $\mathcal V$ the volume, $e_{\mathcal V}$ the number $e$ in the finite volume, and
-$x$ the inverse coupling prescribed at the length $\ell$. Reflection positivity gives $0\le r\le1$. The derivative with respect to the coupling is a trace of the stress tensor, and
+$x$ the inverse coupling prescribed at the length $\ell$, as in Step~15. Reflection positivity gives $0\le r\le1$. The derivative with respect to the coupling is a trace of the stress tensor, and
 \[
-\frac{\partial r}{\partial x}=-\kappa\,\mathcal V\,e_{\mathcal V}\,r,\qquad \kappa>0 .
+\frac{\partial r}{\partial x}=-\kappa\,\mathcal V\,e_{\mathcal V}\,r ,
 \]
+where $\kappa$ lies between two positive constants that do not depend on $x$ or $\mathcal V$.
 In a small box the coupling is weak, and $r$ has a positive lower bound. A comparison of different volumes then shows that $-\frac1{\mathcal V}\log r$ tends to zero, uniformly for $x$ in an interval. With the equation for $r$ it follows that the integral of $|e_{\mathcal V}|$ over the interval tends to zero.
-For this reason the result holds only for almost every value of the coupling in the interval, and along a suitable sequence of periods. These are the choices behind the sequences in Theorem~\ref{thm:main}.
+For this reason the result holds only for almost every value of the coupling in the interval, and along a suitable sequence of periods. These are the choices behind the sequences in the target theorem.
 The notes argue that the estimates of Section~\ref{sec:flow} hold for $Z_P$ as well, since they are local and gauge covariant. They do not repeat the proofs with the twist.
 The number $e$ belongs to the average over the sectors; Step~21b passes the result to almost every sector.
 \emph{Idea for} (b)\emph{:} with $e=0$ the flux of $S^{\mu}_\alpha$ around $S^{\nu*}_{\dot\beta}$, integrated over space, gives the first anticommutator in (d) by Step~23b. The flux of $S^\mu_\alpha$ around $S^\nu_\beta$ has chirality two, and all conserved fields with this chirality are derivatives without flux. This gives the second. Step~28 gives $Q_\alpha\Omega=Q_\alpha^*\Omega=0$, in agreement with $P_\mu\Omega=0$.
@@ -327,14 +334,15 @@ The number $e$ belongs to the average over the sectors; Step~21b passes the resu
 There are two kinds of support, and they should not be confused.
 
 \emph{Proved in Lean.} The step is a theorem in Lean~4 without \texttt{sorry}, with the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
-only, and without hypotheses that are not themselves proved in Lean.
+only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06, 11 and~24.
 
-\emph{Written proof.} The step has a proof in the project's notes, for the lattice theory of the notes and under the hypotheses stated there. For Steps 05 to~30 this is not yet a proof for the theory of this article (Section~\ref{sec:lattice}, ``The lattice theory of the notes''). AI systems wrote and reviewed these notes. No human expert has checked them. The last column of
+\emph{Written proof.} In Table~\ref{tab:status}, \emph{yes} means a written proof for the theory of this article, and \emph{notes} a written proof in the project's notes for their lattice theory (Section~\ref{sec:lattice}), under the hypotheses stated there. The latter is not yet a proof for the theory of this article.
+The word \emph{gaps} means that a part is not written, as said in the step. AI systems wrote and reviewed all of this. No human expert has checked it. The last column of
 Table~\ref{tab:status} names the entries (A01 to F10) of the project's ledger \texttt{n1/milestones/ledger.json}, which link to the notes and give the state of each proof. An entry such as D07.2 is a part of the earlier entry D07. One entry can serve several steps. Step~22 has no written proof and is marked open.
 
 \begin{table}[ht]\centering\small\setlength{\tabcolsep}{3.5pt}
 \input{status_table}
-\caption{Status of the steps. The word \emph{notes} means a written proof for the lattice theory of the notes. A script writes this table.}\label{tab:status}
+\caption{Status of the steps. The words in the third column are explained in Section~\ref{sec:check}. A script writes this table.}\label{tab:status}
 \end{table}
 
 \begin{thebibliography}{9}
@@ -346,5 +354,11 @@ Table~\ref{tab:status} names the entries (A01 to F10) of the project's ledger \t
 \bibitem{luescher} M.~L\"uscher, \emph{Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation}, Phys.\ Lett.\ B \textbf{428} (1998) 342.
 \bibitem{cv} G.~Curci and G.~Veneziano, \emph{Supersymmetry and the lattice: a reconciliation?}, Nucl.\ Phys.\ B \textbf{292} (1987) 555.
 \bibitem{witten} E.~Witten, \emph{Constraints on supersymmetry breaking}, Nucl.\ Phys.\ B \textbf{202} (1982) 253.
+\bibitem{hjl} P.~Hern\'andez, K.~Jansen and M.~L\"uscher, \emph{Locality properties of Neuberger's lattice Dirac operator}, Nucl.\ Phys.\ B \textbf{552} (1999) 363.
+\bibitem{nn} H.~B.~Nielsen and M.~Ninomiya, \emph{No-go theorem for regularizing chiral fermions}, Phys.\ Lett.\ B \textbf{105} (1981) 219.
+\bibitem{wittenanomaly} E.~Witten, \emph{An $\SU(2)$ anomaly}, Phys.\ Lett.\ B \textbf{117} (1982) 324.
+\bibitem{thooft} G.~'t~Hooft, \emph{A property of electric and magnetic flux in non-abelian gauge theories}, Nucl.\ Phys.\ B \textbf{153} (1979) 141.
+\bibitem{balaban} T.~Ba\l aban, \emph{Renormalization group approach to lattice gauge field theories. I}, Commun.\ Math.\ Phys.\ \textbf{109} (1987) 249.
+\bibitem{phelps} R.~R.~Phelps, \emph{Lectures on Choquet's theorem}, 2nd ed., Lecture Notes in Mathematics 1757, Springer, 2001.
 \end{thebibliography}
 \end{document}

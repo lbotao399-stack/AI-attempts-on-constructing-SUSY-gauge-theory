@@ -130,7 +130,7 @@ def render(claims, rows, done, accepted):
     md += ["", "| Step | | In Lean | Reviewed |", "|---|---|---|---|"]
     md += [f"| {s['id']} | {s['title']} | {'yes' if s['id'] in done else 'no'} | {'yes' if s['id'] in accepted else 'no'} |"
            for s in claims["steps"]]
-    tex = ["% Written by score.py.", "\\begin{tabular}{rlll>{\\raggedright\\arraybackslash}p{55mm}}", "\\hline",
+    tex = ["% Written by score.py.", "\\begin{tabular}{rlll>{\\raggedright\\arraybackslash}p{46mm}}", "\\hline",
            "Step & Title & Written proof & Lean proof & Ledger entries \\\\", "\\hline"]
     for s in claims["steps"]:
         tex.append(f"{s['id']} & {s['title']} & {s.get('written', 'yes')} & {'yes' if s['id'] in done else 'not yet'} & {', '.join(s['gates'])} \\\\")
