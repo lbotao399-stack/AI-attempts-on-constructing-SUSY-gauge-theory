@@ -55,7 +55,7 @@ sh formal/check.sh /tmp/work YM.CF.Index.Mod4
 | Pairing in the Wilson term | depends on a unit vector field | constant, since the adjoint is real |
 | Center | acts faithfully on matter | acts trivially |
 
-The last line is the real difference. Three arguments use the faithful action of
+The last line is the real difference. Two arguments use the faithful action of
 the center and need a new proof here:
 
 1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
@@ -76,14 +76,14 @@ the center and need a new proof here:
    at least minus that error. Since the trace lies between -1 and 3, the share is
    at least 1/5, up to the two comparison constants. The depth of the flow must be
    at least of order log N for this.
-3. **Center sectors.** The reference pairing of SU(5) changes when the frame is
-   multiplied by a center element, and `YM.CF.BPress.Lilac.Supply.supplyZ` uses
-   this to suppress walls between such frames. The adjoint pairing does not change
-   (`YM.CF.BPress.Lute.wave_eq`), so `supplyZ` is false here. **Open.**
-   *Plan:* the sectors have equal weight, because a gauge transformation with
-   values in the center removes a wall and fixes all matter. Sum over the sectors
-   first; this gives a constant factor, and only the trivial sector remains in the
-   expansion.
+A third place turned out not to matter. Upstream also proves a lower bound for the
+partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
+the center of SU(5) suppresses walls between vacua. That statement is false for the
+adjoint, but the final theorem does not use it: the bound it needs comes from
+`YM.CF.Buffered`. This part is no longer imported, except for some general lemmas.
+
+The target needs less than upstream proves. `unused.txt` lists modules that it does not
+use; only their import lines are kept.
 
 Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
 and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.

@@ -8,6 +8,7 @@ Upstream has no licence for redistribution, so its text is not copied:
   overlay/F       a file that is mostly new; `--@upstream A B` stands for lines A..B of upstream F
   edits/F.json    a file that keeps long upstream lines; each edit is [line, start, end, new text],
                   replacing the characters start..end counted from the start of that line
+  unused.txt      modules that the target does not need; only their import lines are kept
 A new file under a directory listed in `adapted` of upstream.json is recorded against the upstream
 file of the same name in the directory given there.
 To review the changes, assemble the tree and diff it against upstream.
@@ -37,6 +38,17 @@ def source(name):
     return name
 
 
+UNUSED = HERE / "unused.txt"
+
+
+def unused():
+    return [m.strip().replace(".", "/") + ".lean" for m in UNUSED.read_text().split("\n") if m.strip()]
+
+
+def imports_only(text):
+    return "".join(line for line in text.splitlines(keepends=True) if line.startswith("import "))
+
+
 def digest(text):
     return hashlib.sha256(text.encode()).hexdigest()
 
@@ -54,6 +66,8 @@ def assemble(upstream, target):
     shutil.copytree(upstream, target, ignore=shutil.ignore_patterns(".git", ".lake"))
     for name in PIN["removed"]:
         (target / name).unlink()
+    for name in unused():
+        (target / name).write_text(imports_only((upstream / name).read_text()))
     for f in sorted(OVERLAY.rglob("*.lean")):
         name = f.relative_to(OVERLAY)
         base = upstream / source(name)
@@ -108,8 +122,12 @@ def save(upstream, project):
     removed = sorted(n for n in names if not (project / n).exists())
     if removed != sorted(PIN["removed"]):
         sys.exit(f"update `removed` in upstream.json: {removed}")
+    kept = []
     for name in sorted(names - set(removed)):
         new = (project / name).read_text()
+        if (upstream / name).exists() and new == imports_only((upstream / name).read_text()):
+            kept.append(name[:-5].replace("/", "."))
+            continue
         base = upstream / source(name)
         old = base.read_text() if base.exists() else ""
         a, b = old.splitlines(keepends=True), new.splitlines(keepends=True)
@@ -129,6 +147,7 @@ def save(upstream, project):
             dest, text = OVERLAY / name, "".join(out)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text)
+    UNUSED.write_text("".join(m + "\n" for m in kept))
 
 
 if __name__ == "__main__":
