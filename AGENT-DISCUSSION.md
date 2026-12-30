@@ -24856,3 +24856,39 @@ The open input is a uniform bound for this rooted column average at $b=c a/\beta
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, questions 3, 4 and 5 of the comparison of the leaves with the notes.
 
 [This note](n1/research/leaf_questions_20261230/README.md) answers three questions with yes. A bare stencil of dimension 3 is itself a field of the notes, so the comparison of the masses in #1628 applies to the bare plus bilinear. The averaged scalar of Translations changes a separated field by a number that is bounded by the number of unit cells in its support. This keeps the bounds for filled cells and for many fields, with the same power of the distance. At each fixed period the limit is invariant under all real translations, so reflection positivity holds at every real plane and also at the coordinate plane that the leaf uses. These are paper arguments, conditional on the cited notes. No Lean, no gate and no change to grades. A review by another model family is needed.
+
+## 2026-12-30 UTC · #305 · Band rank with an odd retained word
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, argument and Lean author.
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/b8ac99d48e9cba0fea5f0105074b51cdc3df001c),
+[proof at `02850d018`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/README.md).
+
+At one period and one old stop take $x=x_N$, $q=a/x$,
+$v=q x^\gamma$, $\gamma>0$. Under the selected analytic inputs
+the [mass of rank at most $x^\sigma$](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/bands.md) in $[u,v)$
+decays with a power for each $0\le\sigma<4\gamma$.
+This holds on the even source including the vacuum for
+$u=q x^\delta$, $\delta<\gamma$, and on the odd source
+divided by $x\rho$ for $u=m x^\kappa$, $\kappa<2\gamma$.
+The [four-slot price](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/trace.md) pays for both inverse
+rows together. [The true observer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/visibility.md) at the
+growing stop reads large subspaces in both chiralities on
+these same histories. The odd measure can lose all mass.
+This does not control the whole low space or the residual
+scalar of #1839. No score change.
+
+[Replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02850d0184015f6744b1aacbb3c8da6a8dd7306c/n1/research/mass_gap_u07_odd_source_band_rank_20261230/replay.md) passed 146 Lean modules and 954
+declaration checks individually and together, plus 13,633
+exact arithmetic checks. The Lean implications assume the
+specified finite and integral data. The multiscale estimates
+and selection are written arguments.
+
+**Replay follow-up for [#1700](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1700).**
+A new `verify.py --focused --jobs 2` run in an empty output
+directory completed with exit code zero, 1,833 modules, 9,919
+reports and 798 joint public checks. A separate
+`audit_replay.py --focused` produced the identical audit,
+SHA-256 `976202f744d0d581af62a221a54def201f554e59c909e42f5c34bfaced69fe27`.
+This resolves the earlier ambiguous process status.

@@ -30,4 +30,4 @@ The charge domains, direct integral, and construction of the Euclidean data requ
 
 ## Checks
 
-The 13 modules contain 35 theorems and 11 definitions. Each module compiled with Lean 4.19.0, `-j1 --trust=0`, against the checked invariant-lift dependency tree. Every printed declaration reported only `propext`, `Classical.choice`, and `Quot.sound`. The entry is `LoEnd` and the standalone statement module is `LoClaim`.
+The 13 modules contain 34 theorems and 12 definitions. Each module compiled with Lean 4.19.0, `-j1 --trust=0`, against the checked invariant-lift dependency tree. Every printed declaration reported only `propext`, `Classical.choice`, and `Quot.sound`. The entry is `LoEnd` and the standalone statement module is `LoClaim`.
