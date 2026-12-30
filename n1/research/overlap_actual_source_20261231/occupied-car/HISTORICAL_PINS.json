@@ -1,0 +1,164 @@
+[
+  {
+    "module": "ActualU2ExteriorCAR",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2ExteriorCAR.lean",
+    "blob": "2d6d69a10b02113fd2edbbaeb27e0937ebbf73ea",
+    "lines": 47
+  },
+  {
+    "module": "ActualU2BerezinAnnihilation",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2BerezinAnnihilation.lean",
+    "blob": "1ea9b5ef02e750e48b7c81079c6e970914caae90",
+    "lines": 73
+  },
+  {
+    "module": "ActualU2PairParticleHole",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2PairParticleHole.lean",
+    "blob": "5e948a070a7c2ee5926a96991539866394901afe",
+    "lines": 95
+  },
+  {
+    "module": "ActualU2LinearParticleHole",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2LinearParticleHole.lean",
+    "blob": "b90c5cf5245d3718a609bf3d7b0162c875fd8258",
+    "lines": 67
+  },
+  {
+    "module": "ActualU2FieldExteriorRepresentation",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2FieldExteriorRepresentation.lean",
+    "blob": "cb3aee9b02f640ad83f86bda421c955fd7fe123a",
+    "lines": 58
+  },
+  {
+    "module": "ActualU2WickNormalOrdering",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2WickNormalOrdering.lean",
+    "blob": "42b3d6c1f4d45f5a4e867350a465e51d271867be",
+    "lines": 53
+  },
+  {
+    "module": "ActualU2ReferenceBra",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2ReferenceBra.lean",
+    "blob": "aee46bdf44ae77b44598f2a6b5b30d537162b17e",
+    "lines": 68
+  },
+  {
+    "module": "ActualU2ActualParticleHoleWick",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2ActualParticleHoleWick.lean",
+    "blob": "433264115f866a1add18c9cd9da207ef1a1fe3a6",
+    "lines": 29
+  },
+  {
+    "module": "ActualU2FieldColumn",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2FieldColumn.lean",
+    "blob": "6b090cd6fb4a9c326f3c49c8522a7e950eb30300",
+    "lines": 43
+  },
+  {
+    "module": "ActualU2PhysicalTopFunctional",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2PhysicalTopFunctional.lean",
+    "blob": "fbbd14b223dadc6784dd62dc323c8509e770b013",
+    "lines": 108
+  },
+  {
+    "module": "ActualU2OccupiedWardOperators",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2OccupiedWardOperators.lean",
+    "blob": "eff2bcce7f56956b6abd55cd0aa1a92589c75b17",
+    "lines": 106
+  },
+  {
+    "module": "ActualU2OccupiedFunctionalWard",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2OccupiedFunctionalWard.lean",
+    "blob": "12dec55fff0c2eb00e81ce328facb8daeabbb6a0",
+    "lines": 46
+  },
+  {
+    "module": "ActualU2PairedTopRecursion",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2PairedTopRecursion.lean",
+    "blob": "a11535fd91ceb1214f807d947ba6292df289c391",
+    "lines": 44
+  },
+  {
+    "module": "ActualU2OccupiedWedgeAnnihilation",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2OccupiedWedgeAnnihilation.lean",
+    "blob": "180638c216253baed4fc92657a1feae0064b187f",
+    "lines": 58
+  },
+  {
+    "module": "ActualU2ExteriorDerivation",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2ExteriorDerivation.lean",
+    "blob": "e0eac44526333b44098931d599b41f5d824f8e70",
+    "lines": 46
+  },
+  {
+    "module": "ActualU2PairVacuumProduct",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2PairVacuumProduct.lean",
+    "blob": "580fe0c6688a18ef85b3c10f58b70af9aae713c7",
+    "lines": 73
+  },
+  {
+    "module": "ActualU2TopPairFactorRead",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2TopPairFactorRead.lean",
+    "blob": "9e6f11692ca716d9ab7dd745c3d6c0f2940b827c",
+    "lines": 58
+  },
+  {
+    "module": "ActualU2TopReferenceVacuum",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2TopReferenceVacuum.lean",
+    "blob": "093270b500dc3b91d75eab2dbd88173a748bc537",
+    "lines": 105
+  },
+  {
+    "module": "ActualU2TopVacuumWord",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2TopVacuumWord.lean",
+    "blob": "1037340e81a5a1eeb6bde8c55fbdf918ad44855b",
+    "lines": 61
+  },
+  {
+    "module": "ActualU2GaussianDifferential",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2GaussianDifferential.lean",
+    "blob": "7a6f1512fa4e111f2a878262a6445477f5e26d94",
+    "lines": 61
+  },
+  {
+    "module": "ActualU2GaussianExpWard",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2GaussianExpWard.lean",
+    "blob": "52b76ca7345da5bd68c664931ad11d50eae08750",
+    "lines": 83
+  },
+  {
+    "module": "ActualU2GaussianWardUniqueness",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2GaussianWardUniqueness.lean",
+    "blob": "6585c7a2dcc4ead965841a65151c5dffb7507406",
+    "lines": 97
+  },
+  {
+    "module": "ActualU2PairWardTransfer",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2PairWardTransfer.lean",
+    "blob": "f8edb03e69c7b4d011bf3ede130c4a71e6de6082",
+    "lines": 98
+  },
+  {
+    "module": "ActualU2ExteriorBerezin",
+    "path": "n1/research/mass_gap_u02_exterior_source_support_20261228/ActualU2ExteriorBerezin.lean",
+    "blob": "17dd54683e8cc10cb2ca2c122f1943d6351b09ef",
+    "lines": 87
+  },
+  {
+    "module": "ActualU2ExteriorGaussianExpansion",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2ExteriorGaussianExpansion.lean",
+    "blob": "9e95f6a79e193ae6c6f1ea1c8480273d1d3de23d",
+    "lines": 73
+  },
+  {
+    "module": "ActualU2GaussianProductRead",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2GaussianProductRead.lean",
+    "blob": "a09c913f794238b21741b42a3b912ea84e8acc4d",
+    "lines": 74
+  },
+  {
+    "module": "ActualU2GaussianIntegralRead",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2GaussianIntegralRead.lean",
+    "blob": "9c96f6d447727be4a98c84734e208cb4694df8fa",
+    "lines": 64
+  }
+]

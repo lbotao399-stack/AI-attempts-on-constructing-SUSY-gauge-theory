@@ -1,0 +1,8 @@
+'OriginalActualColumnPhysicalInverse851.physicalForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnPhysicalInverse851.physicalInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualColumnPhysicalInverse851.oneActualOrderedInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualColumnPhysicalInverse851.orderedColumn_physicalD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

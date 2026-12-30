@@ -1,0 +1,5 @@
+'Paper.fineSite_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.fineSite_step_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.doubledReflectSite_fineSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_fermionLinks_doubled_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_doubled_overlap_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

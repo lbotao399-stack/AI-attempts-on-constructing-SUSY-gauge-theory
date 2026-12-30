@@ -1,0 +1,7 @@
+'Paper.Step12ActualFullAnnulusTrace.polar_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualFullAnnulusTrace.polar_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualFullAnnulusTrace.actual_full_gauge_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualFullAnnulusTrace.actual_full_matter_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualFullAnnulusTrace.actual_full_combined_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'Paper.doubledReflectSite_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.doubledReflectStoredLink_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.doubledReflectGauge_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_doubled_reflect_Haar' depends on axioms: [propext, Classical.choice, Quot.sound]

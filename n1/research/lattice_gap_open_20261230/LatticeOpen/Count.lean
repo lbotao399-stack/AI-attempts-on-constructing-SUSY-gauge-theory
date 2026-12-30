@@ -6,8 +6,8 @@ The words in the first column: `family`, `programme` for `final_of_open`, `massl
 open Lean Elab Command Meta in
 elab "#open_leaves" : command => do
   let env ← getEnv
-  for (thm, groups) in [(``LatticeOpen.final_of_open, [("family", ``LatticeDag.Energy.FamilyEstimates), ("programme", ``LatticeOpen.OpenLeaves)]),
-      (``LatticeOpen.final_of_massless, [("", ``LatticeDag.Energy.FamilyEstimates), ("massless", ``LatticeOpen.MasslessLeaves)])] do
+  for (thm, groups) in [(``LatticeOpen.final_of_open, [("family", ``Recon.ScalarEstimates), ("programme", ``LatticeOpen.OpenLeaves)]),
+      (``LatticeOpen.final_of_massless, [("", ``Recon.ScalarEstimates), ("massless", ``LatticeOpen.MasslessLeaves)])] do
     let type := (← getConstInfo thm).type
     let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
     unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"

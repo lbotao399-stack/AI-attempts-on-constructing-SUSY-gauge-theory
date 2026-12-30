@@ -1,0 +1,19 @@
+ActualBilinearBasis.log 10
+ActualBilinearCorrelation.log 4
+ActualPairContact.log 5
+AuditAll.log 0
+AuditTranslation.log 80
+CanonicalTranslationLimit.log 7
+FiniteSignedBerezin.log 6
+FiniteTargetCorrelation.log 8
+FiniteTargetExpectation.log 4
+FiniteTargetMajorana.log 9
+FiniteTargetTranslation.log 8
+ProductCorrection.log 4
+ProductPSD.log 1
+ProductReflectionReindex.log 7
+ProductWords.log 7
+ScalarExponentFactor.log 7
+ScalarSubset.log 9
+SharedRPBinding.log 1
+PASS: 135 distinct declarations, all standard axioms or axiom-free.

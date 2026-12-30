@@ -1,0 +1,7 @@
+import XuGap.ActualU2ExteriorGaussianExpansion
+namespace XuGap.ActualU2GaussianProductRead
+noncomputable section
+export Step17Source.Occupied.Flat (choiceEquiv expanded_gaussian_is_product ordered_word_gaussian_product)
+
+end
+end XuGap.ActualU2GaussianProductRead

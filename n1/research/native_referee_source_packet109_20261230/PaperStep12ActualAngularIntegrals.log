@@ -1,0 +1,5 @@
+'Paper.Step12ActualAngularIntegrals.gauge_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAngularIntegrals.matter_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualAngularIntegrals.actual_angular_integrated_slopes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'Paper.Step12AngularVertexJets.reciprocal_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12AngularVertexJets.reciprocal_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12AngularVertexJets.gauge_orbital_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12AngularVertexJets.matter_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12AngularVertexJets.actual_matter_transverse_minus_longitudinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

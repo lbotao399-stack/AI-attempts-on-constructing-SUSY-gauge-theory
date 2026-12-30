@@ -1,0 +1,8 @@
+'Paper.Step12SphereFourthMoments.marginal_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereFourthMoments.mixed_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereFourthMoments.actual_odd_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereFourthMoments.actual_sphere_fourth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereFourthMoments.actual_sphere_rotation_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.Step12SphereFourthMoments.actual_fourth_moments' depends on axioms: [propext, Classical.choice, Quot.sound]

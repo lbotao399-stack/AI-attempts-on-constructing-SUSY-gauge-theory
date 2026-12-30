@@ -1,0 +1,27 @@
+{
+  "OriginalActualRectangularThreeListContraction948.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/u04_original_full_incident_native432_20261230/OriginalActualRectangularThreeListContraction948.lean",
+    "blob": "3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d"
+  },
+  "OriginalActualThreeListArgumentMatrices948.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/u04_original_full_incident_native432_20261230/OriginalActualThreeListArgumentMatrices948.lean",
+    "blob": "bea7b8104edfca554ddd3551b614544a94445170"
+  },
+  "OriginalActualWickOrderedRecords851.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/native_referee_physical_packet106_20261230/OriginalActualWickOrderedRecords851.lean",
+    "blob": "e9d20db98ae41573bad4d99db898122f2754722f"
+  },
+  "OriginalActualWickRecordCoverage851.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/native_referee_physical_packet106_20261230/OriginalActualWickRecordCoverage851.lean",
+    "blob": "d627f83e4e5eb0835bb93a8528c1b3ff029f91e5"
+  },
+  "OriginalOffcapInheritedThreeListPair948.lean": {
+    "commit": "e6fcc9447fba0cee857f2867d992d46d0c959f77",
+    "path": "n1/research/u04_original_full_incident_native432_20261230/OriginalOffcapInheritedThreeListPair948.lean",
+    "blob": "708413938b3b38882347831aaeefa38b1be1f93b"
+  }
+}

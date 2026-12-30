@@ -1,0 +1,5 @@
+'Paper.doubled_reflect_plaquette_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.doubled_reflect_plaquette_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.reflectedFace_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.su2_retrace_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_doubled_wilsonWeight_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

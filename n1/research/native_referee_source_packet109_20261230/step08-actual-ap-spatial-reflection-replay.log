@@ -1,0 +1,4 @@
+'Paper.reflectSite_shift' depends on axioms: [propext, Quot.sound]
+'Paper.reflectComponent_involutive' depends on axioms: [propext, Quot.sound]
+'Paper.actual_ap_reflected_hop_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_ap_reflected_hop_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]

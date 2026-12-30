@@ -1,0 +1,5 @@
+'Paper.actual_reflection_centered_berezin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.reflectionPairFrame_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_reflection_pair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_reflection_contact_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_doubled_reflection_centered_berezin' depends on axioms: [propext, Classical.choice, Quot.sound]

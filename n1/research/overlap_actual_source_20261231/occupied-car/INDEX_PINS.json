@@ -1,0 +1,42 @@
+[
+  {
+    "module": "ActualU2PairPfStandard",
+    "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2PairPfStandard.lean",
+    "blob": "91c6de9148f76b03f4856f456a44013fdfebcfa4"
+  },
+  {
+    "module": "ActualU2ChargeOrientation",
+    "path": "n1/research/mass_gap_u02_original_denominator_20261228/ActualU2ChargeOrientation.lean",
+    "blob": "666ebd69ea72e2edb214410f2c4c4480e2cee01e"
+  },
+  {
+    "module": "ActualU2NativeParticleHole",
+    "path": "n1/research/mass_gap_u02_partial_occupied_Ward_20261228/ActualU2NativeParticleHole.lean",
+    "blob": "c9c4bd903dfadca1d5bb3ec3c66fd81118f6b633"
+  },
+  {
+    "module": "ActualU2NativeOccupiedTransport",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2NativeOccupiedTransport.lean",
+    "blob": "1e3eaa47e151ecdde7686ba40613aac70c1b5389"
+  },
+  {
+    "module": "ActualU2NativeTopOrientation",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2NativeTopOrientation.lean",
+    "blob": "9f7560a8d0e251d6695c3e66620b28cb7c94b9bc"
+  },
+  {
+    "module": "ActualU2NativeOccupiedWedge",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2NativeOccupiedWedge.lean",
+    "blob": "f81fbd54fbba47ca1eb18acfd034ebd2d9cadd9b"
+  },
+  {
+    "module": "ActualU2NativeOccupiedWard",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2NativeOccupiedWard.lean",
+    "blob": "0963723423a83fc873e122adc8cd8a09c364669d"
+  },
+  {
+    "module": "ActualU2NativeRawOccupiedIdentity",
+    "path": "n1/research/mass_gap_u02_native_occupied_identity_20261228/ActualU2NativeRawOccupiedIdentity.lean",
+    "blob": "757d2514fe0cfdd3110050ab37d38274343df328"
+  }
+]

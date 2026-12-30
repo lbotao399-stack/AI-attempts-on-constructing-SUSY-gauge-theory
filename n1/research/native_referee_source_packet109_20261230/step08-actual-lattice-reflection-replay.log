@@ -1,0 +1,4 @@
+'Paper.actual_weighted_reflection_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_latticeIntegral_linear_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_expectation_linear_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_original_contact_linear_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Paper.finite_hermitian_sign_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualOverlap_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

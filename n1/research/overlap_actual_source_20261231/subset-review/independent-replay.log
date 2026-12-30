@@ -1,0 +1,23 @@
+=== ScalarSubset ===
+'Step17Prep.Subset.splits_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.split_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.split_sublists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.correction_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.correction_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.corrected_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.splits_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.reflected_split_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Subset.corrected_reflected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ProductWords ===
+'Step17Prep.Product.toWord_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.allPositive_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.canonicalCorrection_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.canonicalCorrection_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.targetSpin_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.targetReflectionCoeff_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.reflectLetter_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ProductCorrection ===
+'Step17Prep.Product.pairForm_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.forgetCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.canonicalProductHid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.Product.canonicalProductHA' depends on axioms: [propext, Classical.choice, Quot.sound]

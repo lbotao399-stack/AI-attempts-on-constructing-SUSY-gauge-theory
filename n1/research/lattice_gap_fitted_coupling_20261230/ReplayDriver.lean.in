@@ -1,0 +1,40 @@
+/- Appended only to the pinned in-memory verifier prefix through "agree".
+   Use the original loader and empty-kernel replay on this packet's named
+   roots, including the drafted compatibility client only on request. -/
+def main (args : List String) : IO UInt32 := do
+  let stage :: core :: libraries := args | refuse "expected stage, core and dependency libraries"
+  let verified := (← IO.FS.lines "modules.txt").foldl (fun s l => s.insert l.toName) ({} : NameSet)
+  let roots := (← IO.FS.lines "roots.txt").toList.map String.toName
+  let path (m : Name) : IO FilePath := do
+    let file (d : String) := modToFilePath d m "olean"
+    if verified.contains m then return file stage
+    if coreTops.contains m.getRoot then return file core
+    unless libraryTops.contains m.getRoot do refuse s!"unexpected import {m}"
+    for d in libraries do if ← (file d).pathExists then return file d
+    refuse s!"missing library module {m}"
+  let ((), s) ← (load path `Joint).run {}
+  let isCore (n : Name) := (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false
+  for n in roots do
+    let some m := s.origin[n]? | refuse s!"missing root {n}"
+    unless verified.contains m && m.getRoot == `FittedCoupling do refuse s!"wrong origin {m} of {n}"
+    let some c := s.info[n]? | refuse s!"no declaration {n}"
+    unless (c matches .thmInfo _) || (n == `FittedCoupling.asCorrection && (c matches .defnInfo _)) do
+      refuse s!"unexpected declaration kind {n}"
+  let base ← closure s.info literals
+  for (n, _) in base.toList do unless isCore n do refuse s!"{n} is outside core"
+  let all ← closure s.info (roots ++ literals)
+  let mut axioms := #[]
+  for (n, c) in all.toList do
+    if c.isUnsafe || c.isPartial then refuse s!"unsafe or partial constant {n}"
+    if native.contains n then refuse s!"native evaluation {n}"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && isCore n do refuse s!"axiom {n}"
+      axioms := axioms.push n
+  IO.println s!"kernel input {roots.length} roots, {all.size} constants"
+  (← IO.getStdout).flush
+  let env ← KReplay.replay base (← mkEmptyEnvironment 0).toKernelEnv
+  let env ← KReplay.replay (all.filter fun n _ => !base.contains n) env
+  for (n, c) in all.toList do
+    unless (env.find? n).any (agree c) do refuse s!"kernel disagreement on {n}"
+  IO.println s!"kernel accepted {roots.length} roots, axioms {axioms.qsort Name.lt}"
+  return 0

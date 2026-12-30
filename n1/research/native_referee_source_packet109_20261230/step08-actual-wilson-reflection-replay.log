@@ -1,0 +1,5 @@
+'Paper.actualLinearReflection_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualLinearReflection_grading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualLinearReflection_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualWilson_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualHermitianWilson_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

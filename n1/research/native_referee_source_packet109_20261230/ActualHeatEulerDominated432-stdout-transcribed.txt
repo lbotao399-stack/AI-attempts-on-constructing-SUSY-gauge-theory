@@ -1,0 +1,4 @@
+Verbatim line transcription from visible functions.exec/write_stdin session 20870 final EXIT0 result (not a disk-redirection capture). Compiler Lean4.32.0 --trust=0 -DwarningAsError=true -j1. EulerPositive output spans polled chunks; single complete sequence below.
+'ActualHeatEulerDominated432.corrected_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatEulerDominated432.corrected_norm_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatEulerDominated432.finite_heat_limit_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

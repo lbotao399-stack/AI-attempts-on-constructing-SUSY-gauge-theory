@@ -1,0 +1,3 @@
+PASS 1365 scaled inverse/support cases, 8190 coordinate blocks, 2730 mode amplitude and phase-argument factorizations, 1260 outside-support zeros, 2970 weighted-jet checks.
+KILLED six explicit mutations: wrong row-major flattening, wrong inverse scale, no scale, missing weight compensation, escaping common support, wrong Fourier sign.
+PASS exact plateau boundary and rank-zero empty product cases; finite analogues are not proofs of smoothness or topology.

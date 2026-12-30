@@ -1,0 +1,51 @@
+===== HalfDensity =====
+<workspace>/issue1655-review/step17-source-prep/joint-density/HalfDensity.lean:75:13: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Step17Prep.JointDensity.exists_half_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.cropJoint_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.compact_half_span_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.half_span_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+HalfDensity EXIT0
+===== ProductBinding =====
+'Step17Prep.JointDensity.productList_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.halfProduct_toHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.hierarchyTranslation_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProductBinding EXIT0
+===== GramLinearity =====
+'Step17Prep.JointDensity.gramLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.gramRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+GramLinearity EXIT0
+===== JointPSD =====
+'Step17Prep.JointDensity.vectorSum_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.span_jointPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.jointPSD_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.jointPSD_from_finite_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointPSD EXIT0
+===== CoeffLinearity =====
+'Step17Prep.JointDensity.conv_profileLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.exp_profileLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.correction_profileLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoeffLinearity EXIT0
+===== CoeffBounds =====
+<workspace>/issue1655-review/step17-source-prep/joint-density/CoeffBounds.lean:45:53: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵e̵e̵p̵H̵e̵a̵d̵,̵c̵r̵o̵s̵s̵,̵h̵g̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵i̵h̵[̲k̲e̲e̲p̲H̲e̲a̲d̲,̲ ̲c̲r̲o̲s̲s̲,̲ ̲h̲g̲,̲ ̲i̲h̲ q hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<workspace>/issue1655-review/step17-source-prep/joint-density/CoeffBounds.lean:63:25: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [i̵h̵,̵Nat.cast_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<workspace>/issue1655-review/step17-source-prep/joint-density/CoeffBounds.lean:88:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Prep.JointDensity.conv_profileBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.exp_profileBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Prep.JointDensity.correction_profileBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoeffBounds EXIT0

@@ -1,0 +1,3 @@
+'Paper.Step12SphereInvariance.sphereMap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereInvariance.radial_cone_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12SphereInvariance.actual_sphere_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

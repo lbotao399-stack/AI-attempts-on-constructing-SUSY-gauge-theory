@@ -1,0 +1,3 @@
+PASS 650 independent center/inverse local radius cases, 650 outer side16 boxes, 3900 per-position blocks, 1300 cutoff product/phase identities, 1300 exact squared norm inequalities.
+PASS 1120 translation/scale derivative polynomial checks, 336 uniform Fourier exponent identities (finite algebra only).
+KILLED 8 explicit mutations: common shift instead of independent centres, wrong translation sign, missing scale (partition radius2 not inside half cell), wrong inverse norm due to 4D Euclidean/sup confusion, forget outer cutoff physical width, omit derivative inverse-scale loss, simultaneous translation does not imply uniform independent bound, omit frequency dimension from jet order

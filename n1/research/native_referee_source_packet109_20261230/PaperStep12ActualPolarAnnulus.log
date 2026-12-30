@@ -1,0 +1,3 @@
+'Paper.Step12ActualPolarAnnulus.radial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualPolarAnnulus.actual_polar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step12ActualPolarAnnulus.normalized_polar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
