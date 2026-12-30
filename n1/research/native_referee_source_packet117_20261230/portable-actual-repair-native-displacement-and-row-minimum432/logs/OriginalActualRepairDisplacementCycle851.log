@@ -1,0 +1,6 @@
+'XuGap.ActualRepairInstructionOrbit851.nativeDisplacementNeZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.cyclePeriodTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualCycleRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualCycleNext' depends on axioms: [propext, Classical.choice, Quot.sound]

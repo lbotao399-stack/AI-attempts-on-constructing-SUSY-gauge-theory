@@ -37,6 +37,7 @@ import Recon.Proof.FreeFacts
 import Recon.Proof.ScalarStep
 import Recon.Proof.SquareNotClosed
 import Recon.Compose.QuarterRoot
+import Recon.Proof.NullP
 import Recon.Proof.Partition
 import Recon.Compose.ScalarFamily
 
@@ -132,6 +133,26 @@ theorem square_of_frame {E : Euclid P} (l : LatticeFacts P E) (c : Chosen P E) (
   Recon.squareNotClosed h (fieldOperators_of_leaves l closed.closed c) (lorentzRestored_of_leaves l closed.closed c)
     fun s _ => (Action.dims_of_names (built l closed.closed c s) (m s) d).2.2
 
+open LatticeDag.Ordered in
+/-- The words at gluino mass 0 have the same limit, by the comparisons for ordered fields. -/
+theorem massZero_of_lattice (l : SmallLattice P op D X n o) : Xi.MassZero X := by
+  have hC := l.renorm.conventions
+  have hz : ∀ i N V, D.z i N V 0 = 0 := fun i N V => (hC.linear i N V).map_zero
+  have hs := fun i N V (c : ℂ) f => (hC.linear i N V).map_smul c f
+  have many : FieldNodes.ManyFields D := manyFields_of_ordered (D := o.notes D) hz l.contact.zero l.many
+  have mass : MassComparison P.R (tiedScalar P.R D) D := massComparison_of_ordered (D := o.notes D) l.contact.massive l.contact.zero l.mass
+  exact massZero_of_near (atZero_eq l.renorm.atZero) (near_massZero (LatticeMap.vacuumNonzero P) (vac_zero P) hC.span (tiedScalar_smul P.R D hs) hs mass (bounded_many many))
+
+/-- `PeriodicDerivative` and `NullInP` are not among the open leaves: both are cases of `NullOnP` (`Recon.periodicDerivative_of`, `Recon.nullInP_of`). -/
+theorem torus_of_null {G : Selection P.R → Points} {t : Selection P.R → Mixture} (l : SmallLattice P op D X n o) (w : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
+    (f : LatticeFacts (withLimit P t) ⟨opsOf op, G⟩) (c : Chosen (withLimit P t) ⟨opsOf op, G⟩) (h : Recon.NullOnP (auxOf X t)) :
+    PeriodicDerivative (auxOf X t) ⟨opsOf op, G⟩ ∧ Xi.NullInP (auxOf X t) := by
+  have plain : Xi.SeparatedWords P ⟨opsOf op, G⟩ := Ordered.separatedWords_of_ordered (near_of_ordered l.renorm l.contact l.many l.mass) w
+  have plain' : Xi.SeparatedWords (withLimit P t) ⟨opsOf op, G⟩ := plain
+  have m0 : Xi.MassZero X := massZero_of_lattice l
+  have m : Xi.MassZero (auxOf X t) := m0
+  exact ⟨Recon.periodicDerivative_of h f closed.closed c, Recon.nullInP_of h f closed.closed c plain' m⟩
+
 /-- `ChargesAct` is not among the open leaves: it follows from `ShortDistanceFrame` (`Act.lean`). -/
 theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l : SmallLattice P op D X n o)
     (q : Recon.Quarter.QuarterConditions P.R n) : AfterWords P op X n o where
@@ -152,8 +173,9 @@ theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P
       (h.halfMultiplet G t a) (h.shortDistanceFrame G t a)
     have outer : Ordered.OuterDecayHalf (withLimit P t) o.R n :=
       Recon.outerDecayHalf (P := withLimit P t) (E := ⟨opsOf op, G⟩) w f' (built f' closed.closed c) (fun _ => rfl) pa m l.list.mirror l.list.odd l.ward
+    have torus := torus_of_null l w f' c (h.nullOnP G t a)
     exact
-      { outer := outer, loc := h.periodicDerivative G t a, null := h.nullInP G t a, same := h.sameExpansion G t a, stress := h.stressWard G t a
+      { outer := outer, loc := torus.1, null := torus.2, same := h.sameExpansion G t a, stress := h.stressWard G t a
         spin := spin, square := h.rSquareHalf G t a, half := h.halfMultiplet G t a, act := act
         small := cluster, running := h.runningWitness G t a, charge := h.latticeCharge G t a
         frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a

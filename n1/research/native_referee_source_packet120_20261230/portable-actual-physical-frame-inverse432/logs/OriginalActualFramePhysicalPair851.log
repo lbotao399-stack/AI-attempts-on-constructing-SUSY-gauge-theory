@@ -1,0 +1,5 @@
+'XuGap.ActualFramePhysicalPair851.actualQuaternionRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.rightQuaternionWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.chartReadDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.chartDSecondDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.physicalPairExact' depends on axioms: [propext, Classical.choice, Quot.sound]

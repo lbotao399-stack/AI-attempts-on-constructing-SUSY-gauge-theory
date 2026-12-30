@@ -1,0 +1,12 @@
+'XuGap.OriginalActualPhysicalWindowExponentialBind432.actual_poly_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowExponentialBind432.actual_tau_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowExponentialBind432.actual_weightRow_to_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowExponentialBind432.actual_patch_shell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

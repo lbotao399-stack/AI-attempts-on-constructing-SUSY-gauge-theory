@@ -1,0 +1,2 @@
+'OriginalQuarter.commonExpansion_parity_index' depends on axioms: [propext, Quot.sound]
+'OriginalQuarter.shell_parity_index' depends on axioms: [propext, Quot.sound]

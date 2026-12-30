@@ -24,8 +24,7 @@ programme halfMultiplet HalfMultiplet
 programme latticeCharge LatticeCharge
 programme twistedPair TwistedPair
 programme periodicEstimate PeriodicEstimate
-programme periodicDerivative PeriodicDerivative
-programme nullInP NullInP
+programme nullOnP NullOnP
 programme sameExpansion SameExpansion
 programme massComparison MassComparisonO
 programme contact Contact

@@ -1,0 +1,2 @@
+'YM.CF.ActualMosaic.orderedWeight_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.ActualMosaic.affineArea_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

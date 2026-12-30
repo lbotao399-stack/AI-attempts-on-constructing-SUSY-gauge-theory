@@ -1,0 +1,6 @@
+'XuGap.ActualFramePhysicalPair851.chartReadErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.chartDErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.chartDDErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairLLPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairLRPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairRRPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

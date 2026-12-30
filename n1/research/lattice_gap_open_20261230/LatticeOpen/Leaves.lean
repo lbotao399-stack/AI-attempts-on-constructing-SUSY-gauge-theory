@@ -1,5 +1,6 @@
 import LatticeDag.Split.Root
 import Recon.Stmt.Quarter
+import Recon.Stmt.NullP
 
 /-!
 # The open leaves
@@ -52,8 +53,7 @@ structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : Bound
   -- 7. the small torus with 't Hooft flux
   twistedPair : Xi.TwistedPair X
   periodicEstimate : PeriodicEstimate X
-  periodicDerivative : ∀ G t, Theories P op n o G t → PeriodicDerivative (auxOf X t) ⟨opsOf op, G⟩
-  nullInP : ∀ G t, Theories P op n o G t → Xi.NullInP (auxOf X t)
+  nullOnP : ∀ G t, Theories P op n o G t → Recon.NullOnP (auxOf X t)
   sameExpansion : ∀ G t, Theories P op n o G t → Xi.SameExpansion (auxOf X t)
 
 /-- The open leaves about one programme. Its gluino mass may be positive. -/

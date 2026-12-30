@@ -1,0 +1,16 @@
+'XuGap.OriginalActualMixedMeanRare432.fullInverseMixed_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.fullInverseMixed_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.mixedMean_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.mixedMean_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.mixedMeanResidual_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.mixedRareResidual_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.mixedRareResidual_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedMeanRare432.actual_mixed_rare_residual_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

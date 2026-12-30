@@ -1,0 +1,8 @@
+'OriginalLatticeChargeReceiver.phase_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.charMap_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.charMap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.evaluation_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.char_colorTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.quotientChar_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.corrected_word_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalLatticeChargeReceiver.fixed_period_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]

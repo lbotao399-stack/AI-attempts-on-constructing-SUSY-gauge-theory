@@ -1,0 +1,6 @@
+'XuGap.ActualFramePhysicalPair851.actualPairGradL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairGradR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairHessianLL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairHessianLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairHessianRL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualPairHessianRR' depends on axioms: [propext, Classical.choice, Quot.sound]

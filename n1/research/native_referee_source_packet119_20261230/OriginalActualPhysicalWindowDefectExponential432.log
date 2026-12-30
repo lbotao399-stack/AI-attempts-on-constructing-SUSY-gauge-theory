@@ -1,0 +1,3 @@
+'XuGap.OriginalActualPhysicalWindowDefectExponential432.actual_defect_jet_exp_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

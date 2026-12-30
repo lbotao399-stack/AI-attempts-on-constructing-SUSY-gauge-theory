@@ -1,0 +1,12 @@
+'XuGap.OriginalActualMeanResidualRootBudget432.actual_matvec_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMeanResidualRootBudget432.actual_matvec_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMeanResidualRootBudget432.actual_matvec_plain_of_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMeanResidualRootBudget432.actual_mean_residual_rare_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
