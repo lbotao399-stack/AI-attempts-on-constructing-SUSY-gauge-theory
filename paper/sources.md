@@ -65,6 +65,12 @@ Wilson weight and the cut in `latticeIntegral`, the same factor
 $\varepsilon$ relates its vacuum integral to `functional` at $m=0$,
 $J=0$, $F=1$. It cancels from every normalized expectation.
 
+[How large can a coefficient be?](large-fields.md#one-word-at-a-fixed-gauge-field)
+The absolute value of each unnormalized ordered word is at most one for
+$|m|\le1$. [A quantitative lower bound](large-fields.md) for the
+massless partition function uses all the free momenta and a common
+interpolation of the links.
+
 ## Why the denominator is nonzero
 
 The spin convention of [`Symmetry.lean`](../formal/overlay/Paper/Symmetry.lean)
@@ -108,14 +114,22 @@ $$
  {\texttt{pfaffian}\,(e,C)}\right)^2=\det D_m .
 $$
 
-The operator $\gamma_5\operatorname{sign}H_W$ is unitary. For every
-vector $v$ and $0<m\le1$,
+The operator $2D-1=\gamma_5\operatorname{sign}H_W$ is unitary on each
+regular background. Expanding $(2D-1)^\dagger(2D-1)=1$ gives
+$D^\dagger+D=2D^\dagger D$, hence $\|Dv\|\le\|v\|$. For every real mass,
 
 $$
-\|D_m v\|=
-\left\|\frac{1+m}{2}v+\frac{1-m}{2}\gamma_5\operatorname{sign}H_W v\right\|
-\ge m\|v\|.
+\begin{aligned}
+D_m^\dagger D_m
+&=m^2 1+m(1-m)(D^\dagger+D)+(1-m)^2D^\dagger D\\
+&=m^2 1+(1-m^2)D^\dagger D,\\
+\min(m^2,1)\|v\|^2&\le\|D_mv\|^2\le\max(m^2,1)\|v\|^2.
+\end{aligned}
 $$
+
+In particular the lower bound above $m=1$ is $\|v\|^2$.
+[Step 3](../formal/overlay/Paper/Step03.lean) uses only $0<m\le1$.
+[The extension](../formal/overlay/Paper/Mass.lean) uses both sides of one.
 
 For each admissible field the real ratio is continuous in $m$, nonzero
 for positive $m$ and one at $m=1$. It is positive there and nonnegative
@@ -129,6 +143,11 @@ gives positivity on a nonempty open set. Its product Haar measure is
 positive because finitely many translates cover the compact group.
 Consequently the integrated ratio is strictly positive, and the original
 Berezin denominator is nonzero for either orientation.
+
+[The ordered minor formula](../formal/overlay/Paper/Berezin.lean)
+and [the pair source identity](../formal/overlay/Paper/Physical.lean)
+relate the two finite integrals. [Integrability and normalization](../formal/overlay/Paper/Observables.lean)
+then give `expectation_one` for the target functional.
 
 ## Ordered insertions at a zero
 
@@ -274,6 +293,10 @@ survive only if $k_+-k_-=\nu$. After gauge integration the condition is
 $k_+-k_-=0\bmod4$ on the index domain. This recovers the
 [on-site calculation](../n1/research/overlap_adjoint_20261205/onsite_axial_sources.md)
 with the draft's $C$.
+
+The [occupied-vector calculation](fock.md) derives the same insertion
+rule using the Wilson spectral projection. For the different noise in
+Step 7, [compare the two contact signs](quadratic.md#which-field-is-inserted).
 
 ## Which bilinear is odd?
 

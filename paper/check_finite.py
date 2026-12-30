@@ -311,16 +311,24 @@ def check_four_point():
     def gauge(i, j):
         return Q(1, (times[i]-times[j])**4)
 
-    def spin(i, j):
-        return Q(-int(numerator[spins[i], spins[j]]), (times[i]-times[j])**3)
+    def difference(rows):
+        def spin(i, j):
+            return Q(-int((rows[i].T*numerator*rows[j])[0]), (times[i]-times[j])**3)
 
-    four = 0
-    for colors in product(range(3), repeat=4):
-        def pair(fn, pairing):
-            return prod(fn(i, j) if colors[i] == colors[j] else 0 for i, j in pairing)
-        four += sum(pair(gauge, p) for p in pairs) * sum(sign(p)*pair(spin, p) for p in pairs)
-    wick = sum(sign(p)*prod(3*gauge(i, j)*spin(i, j) for i, j in p) for p in pairs)
-    assert four - wick == Q(277, 1728)
+        four = 0
+        for colors in product(range(3), repeat=4):
+            def pair(fn, pairing):
+                return prod(fn(i, j) if colors[i] == colors[j] else 0 for i, j in pairing)
+            four += sum(pair(gauge, p) for p in pairs) * sum(sign(p)*pair(spin, p) for p in pairs)
+        wick = sum(sign(p)*prod(3*gauge(i, j)*spin(i, j) for i, j in p) for p in pairs)
+        return four - wick
+
+    basis = sp.eye(4)
+    assert difference([basis.col(i) for i in spins]) == Q(277, 1728)
+    # For the article's single row the unit-separation spin reading is twice as large.
+    mixed = basis.col(0) + basis.col(3)
+    assert -(mixed.T*numerator*mixed)[0] == 2
+    assert difference([mixed]*4) == 2**2 * Q(65, 576)
 
 
 def check_cell_paths():
@@ -406,6 +414,50 @@ def check_cell_paths():
     assert 24+2**20*cap < 25
 
 
+def check_nonnormal():
+    # A two-site algebra test. The seam shift squares to -1. The average
+    # has one output row per spin, so Q Q^T is 1/2, not the identity.
+    T = sp.Matrix([[0, 1], [-1, 0]])
+    C0 = sp.diag(T, -T)
+    C = sp.diag(C0, C0)
+    G = sp.diag(1, 1, -1, -1, 1, 1, -1, -1)
+    gamma = sp.zeros(2).row_join(sp.eye(2)).col_join(sp.eye(2).row_join(sp.zeros(2)))
+    D = (sp.eye(8) + sp.kronecker_product(T, gamma))/2
+    Q = sp.eye(4).row_join(sp.eye(4))/2
+    assert Q*Q.T == sp.eye(4)/2 and C0*Q == Q*C
+    assert D.T*C == C*D and D+D.T == 2*D.T*D
+    K = D+Q.T*Q
+    assert K*K.T != K.T*K and G*K == K.T*G and K.T*C == C*K
+    t = sp.symbols("t")
+    line = (1-t)*sp.eye(8)+t*K
+    p = 1-t/2+t**2/4
+    assert sp.expand(exponential(C*line)[255]/exponential(C)[255]-p**2) == 0
+    assert sp.cancel(line.det()-p**4) == 0
+    assert exponential(C*K)[255]/exponential(C)[255] == sp.Rational(9, 16)
+    L = sp.eye(4)-Q*K.inv()*Q.T
+    assert L+L.T == 2*L.T*(sp.eye(4)+Q*Q.T)*L and L.T*C0 == C0*L
+
+    # Integrate the fine field in the presence of the positive penalty,
+    # then change the contact factor to that of the averaged doubled field.
+    # In both cases compare every coefficient in four external odd slots.
+    def projected(M, R):
+        full = M.row_join(-R.T).col_join(R.row_join(sp.zeros(4)))
+        mask = (1 << M.rows)-1
+        return {k >> M.rows: v for k, v in exponential(full).items() if k & mask == mask}
+
+    joint = (C*K).row_join(-Q.T*C0).col_join((-C0*Q).row_join(C0))
+    terms = {k >> 8: v for k, v in exponential(joint).items() if k & 255 == 255}
+    assert terms == multiply({0: exponential(C*K)[255]}, exponential(C0*L))
+    source = projected(C*D, Q)
+    plus = projected(joint, sp.zeros(4, 8).row_join(sp.eye(4)))
+    assert plus == multiply({0: exponential(C0)[15]}, multiply(exponential(C0.inv()), source))
+    minus = projected(-C, Q)
+    assert minus == multiply({0: exponential(-C)[255]}, exponential(-Q*C.inv()*Q.T))
+    corrected = multiply(exponential(-(sp.eye(4)+Q*Q.T)*C0.inv()), plus)
+    assert multiply({0: exponential(-C)[255]}, corrected) == multiply(
+        {0: exponential(C0)[15]}, multiply(minus, source))
+
+
 def check_schur():
     # A pair of spin doublets at each of two sites. The first site is retained.
     j = sp.Matrix([[0, 1], [-1, 0]])
@@ -445,6 +497,6 @@ if __name__ == "__main__":
         raise SystemExit("Run without -O so all assertions are checked.")
     for check in [check_constants, check_color_and_plaquette, check_pairing,
                   check_spin_and_index, check_twist, check_sources, check_bilinears, check_four_point,
-                  check_cell_paths, check_schur]:
+                  check_cell_paths, check_nonnormal, check_schur]:
         check()
         print(f"PASS {check.__name__}")

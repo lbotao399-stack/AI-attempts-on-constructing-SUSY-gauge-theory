@@ -1,6 +1,6 @@
 # What survives the change from chiral SU(5) to adjoint SU(2)?
 
-[Regulator](regulator.md) · [Locality](locality.md) · [Fermion integral](sources.md) · [Steps](claims.json) · [Running projection](running-band.md) · [Insertion transfer](transfer.md)
+[Regulator](regulator.md) · [Locality](locality.md) · [Fermion integral](sources.md) · [Steps](claims.json) · [Occupied phase](frames.md) · [Running projection](running-band.md) · [Insertion transfer](transfer.md)
 
 The source is [*Continuum Yang–Mills Theory*, §116, pp. 926–933](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=926).
 The [Lean input](../formal/upstream.json) is a separate object. A calculation
@@ -14,6 +14,7 @@ subsequent estimate that uses the claim.
 | 116.3, Wilson gap | The same argument works with explicit constants and either one or two links per hop. |
 | 116.4, local expansions | Row, column and site sums converge at a common positive rate, including fixed orders of link differentiation. |
 | 116.5 and (116.10)–(116.11), pairing | The SU(5) congruence works. Its phase prescription is unnecessary for the real adjoint. The Pfaffian sign requires a separate proof. |
+| 117.1–117.4, [occupied phase](frames.md) | The conditional frame law, the unsquared Pfaffian transition and its local derivative work at the stated small curvature. The adjoint has a fixed pairing. |
 
 ## Color and masses
 
@@ -282,8 +283,22 @@ vanish. In (116.11) the positive-spin compression is skew unitary at
 each site, and the color change has determinant one even after repeating it
 on both spin slots and all generations. Congruence thus preserves the unit
 Pfaffian phase of the reference line. Nonvanishing on the *moving* occupied
-line is a separate assertion of §117. The adjoint calculation instead uses
+line follows from [the compression bound in §117](frames.md#nonzero-occupied-vector-in-lemma-1172).
+The adjoint calculation uses
 [the full skew form and its minors](sources.md).
+
+## From the occupied line to insertions
+
+[The ordered identity](fock.md) starts with the positive spectral
+projection. It gives the full source polynomial, including its value at
+zero modes. [The reflection calculation](reflection.md) checks both
+crossings and the sign of the finite-time expression. It also gives
+a two-background example in which dividing the Gram kernel by a
+field-dependent scalar would require a separate proof.
+
+For §118, check [the repair variables](repair-law.md), [the running
+projection](running-band.md) and [the transfer of insertions](transfer.md)
+separately. Each comparison records its own hypotheses.
 
 ## Scope of this check
 
@@ -295,8 +310,10 @@ has ratio three. Neither $b$ nor any string of ternary steps is divisible
 by five. The article also uses independent Gaussian noise in its flow.
 Composing deterministic maps alone gives neither the noise nor the
 November hypotheses.
-The elementary bounds above do not verify the phase construction, the
-large-field or multiscale estimates, the continuum limit or the supercharges.
+The [phase calculation](frames.md) stays within its admissible domain.
+Extending the fields to bad regions and integrating the interacting
+weights through all scales are separate problems. The continuum limit
+and the supercharges remain open.
 
 To check the manuscript identity in a checkout at the linked commit, run
 

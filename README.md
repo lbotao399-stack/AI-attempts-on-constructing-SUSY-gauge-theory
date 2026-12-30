@@ -4,28 +4,28 @@ Start with periodic SU(2) gauge links and one massless adjoint gluino.
 The goal is to remove the lattice cutoff, take the infinite-volume limit and
 construct the interacting theory with four real supercharges.
 
-**The construction is open.** [Read the 30 steps](paper/main.pdf) ·
-[See what Lean checks](paper/STATUS.md) · [Read the precise target](formal/overlay/Paper/Target.lean)
+**The construction is open.** [Eight of thirty steps have Lean proofs](paper/STATUS.md).
+[Read the article](paper/main.pdf) · [Inspect the target](formal/overlay/Paper/Target.lean) · [Reproduce the checks in two kernels](paper/verification.md)
 
 ## Check the argument
 
 | Question | Calculation |
 |---|---|
-| Which parts of the November SU(5) manuscript apply? | [§116 and §118, with the hypotheses for each transfer](paper/README.md#which-november-estimates-have-been-checked) |
-| Why is a massless operator local? | [The Wilson gap](paper/regulator.md) and [bounds under link variations](paper/locality.md) |
-| Can one integrate through a fermion zero mode? | [Ordered insertions, the sign and the common denominator](paper/sources.md) |
-| When does the axial rotation have unit Jacobian? | [A sufficient bound for every lattice size](paper/index-four.md) |
-| Does a small plaquette cutoff guarantee reflection positivity? | [A counterexample, a positive cutoff and the remaining fermion problem](paper/cutoff.md) |
-| Which modes have a gap after one block step? | [Discarded gluino](paper/fluctuation.md) and [constrained gauge field](paper/gauge-fluctuation.md) |
-| What would establish interaction? | [Scaling under smearing and the four-point test](paper/interaction.md) |
+| Which November arguments survive? | [Chiral SU(5) and its change of representation](paper/november.md) · [Six-flavor QCD and the failure of its mass fit for one gluino](paper/qcd.md) |
+| Why is a massless operator local? | [The Wilson gap](paper/regulator.md) · [Bounds under link variations](paper/locality.md) |
+| Can one integrate through a fermion zero mode? | [Ordered insertions](paper/sources.md) · [Why division must wait](paper/flat-modes.md) |
+| Why is the mass term excluded? | [The index modulo four](paper/index-four.md) · [The subtracted bilinear](paper/sources.md#which-bilinear-is-odd) |
+| Is the finite theory reflection positive? | [A negative link-polynomial test](paper/reflection-test.md) · [The weaker continuum question](paper/reflection.md#inputs-still-needed-in-step-5) |
+| What does one block step control? | [Two quadratic integrals](paper/quadratic.md) · [Local large plaquettes](paper/conditional.md) · [The bare gluino loop](paper/screening.md) |
+| What would establish interaction? | [Strict positivity at finite spacing](paper/chiral-weights.md) · [The sector and short-distance tests](paper/interaction.md) |
 
 ## What the scores count
 
 [Referee readiness](paper/README.md) measures the formal proof, article,
 organization and review. The separate route ledger below records weighted
 written arguments accepted by AI reviewers under their cited hypotheses.
-It still depends on unchecked November estimates. There is no human referee
-report or end-to-end Lean proof. A mass gap is a separate open question.
+The [November checks](paper/README.md#which-november-estimates-have-been-checked) cover selected results. The full interacting flow,
+the end-to-end Lean proof and the mass gap remain open.
 
 | Route | Status | Score / 100 | Gates complete |
 |---|---|---:|---:|
@@ -43,7 +43,7 @@ exactly zero mass is not proved. [Decision and its limits](https://github.com/lb
 | Place | Content |
 |---|---|
 | [`paper/`](paper/README.md) | the article, the list of 30 steps, the readiness score |
-| [`formal/`](formal/README.md) | the Lean proof of the whole construction, in progress |
+| [`formal/`](formal/README.md) | the exact statement, verified steps and open flow estimates |
 | [`lean/`](lean/README.md) | separate Lean checks of algebraic lemmas |
 | [`n1/milestones/`](n1/milestones/README.md) | the gates, [their criteria](n1/milestones/catalog.md), the evidence for each, [the assessment](coordination/assessment.json) |
 | [`n1/research/`](n1/research/CLASSIFICATION.md) | research notes, each directory marked as used, superseded or independent; [titles](n1/research/INDEX.md) |

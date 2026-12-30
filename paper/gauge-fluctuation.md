@@ -14,6 +14,57 @@ Haar density and the determinant of the fermion integral are separate
 factors. In particular no derivative of the logarithm of a vanishing
 cutoff is bounded here.
 
+## Why the tree is needed
+
+In [the penalized form of Step 7](../formal/overlay/Paper/GaugeEnergy.lean),
+take the background equal to one. Let $b>1$ divide the period, and
+choose a nonconstant real function $f$ of period $b$ in each direction.
+For a fixed nonzero Lie algebra element $T$ put
+
+$$
+a_{x,i}=(f(x+\hat i)-f(x))T ,
+$$
+
+where $\hat i$ is one lattice step in direction $i$. The curl is zero.
+Every straight segment in the average also gives zero,
+
+$$
+\sum_{\substack{0\le k<b\\\text{successive links}}}
+ a_{x+k\hat i,i}=(f(x+b\hat i)-f(x))T=0 .
+$$
+
+Thus dropping the tree would leave a nonzero null vector even here.
+The [corner tree](../formal/overlay/Paper/Cells.lean) connects all
+vertices of a fundamental $b$-cell, so some tree difference is nonzero.
+In the centered constraint below we remove these directions by fixing
+the tree links themselves.
+
+## What the cutoff adds at the identity
+
+Write the smooth cutoff as $k(s)$ with $s=\operatorname{Re}\operatorname{tr}U_p$,
+$k(2)>0$. For a variation about the identity, $s(0)=2$, $s'(0)=0$,
+$s''(0)=-2|(da)_p|^2$, using the Lie algebra norm below.
+Consequently the actual single-plaquette weight contributes
+
+$$
+-\left.\frac{d^2}{dt^2}\log\!\left(e^{\beta s(t)/2}k(s(t))\right)\right|_{t=0}
+=\left(\beta+2\frac{k'(2)}{k(2)}\right)|(da)_p|^2.
+$$
+
+For the [Haar autocorrelation](cutoff.md), along the group curve
+$e^{tT}$ with $|T|=1$, the second derivative of the cutoff is
+$-2k'(2)$. Left translation is unitary on the Haar space. Differentiating
+the translated bump twice and integrating by parts therefore gives
+
+$$
+2k'(2)=\int_{SU(2)}
+\left|\left.\frac{d}{dt}b(e^{-tT}x)\right|_{t=0}\right|^2\,dx .
+$$
+
+Here $b$ denotes the bump in that construction. This establishes the
+finite shift of the quadratic coefficient at the identity. It supplies
+no bound on the logarithm near the edge of the support.
+
 ## One tree per cell
 
 In each cell $3y+\{-1,0,1\}^4$ use the ordered paths `toCell 1` from

@@ -1,34 +1,61 @@
 # Referee-readiness score
 
-This score answers one question: can the work be handed to an outside expert
-for review? It is separate from the route scores in `coordination/` and
-`n1/milestones/`, and nothing here changes them.
+[Current score](STATUS.md) · [Article](main.pdf) · [Longer derivations](details.pdf) · [Source map](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
 
-The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)); extended derivations are in [`details.pdf`](details.pdf) (source [`details.tex`](details.tex)).
-The current value is in [`STATUS.md`](STATUS.md), written by `score.py`.
-The [source map](SOURCE-MAP.md) locates the original and target-regulator proof sources for each group of steps.
-For an independent reader check, give the reviewer only the exact main PDF and [`blind-questions.txt`](blind-questions.txt); the answer key remains separate in `questions.json`.
+**What could a referee check today?** The proof receipt covers Steps
+01–04, 06, 07, 11 and 24. [Two kernels](verification.md) checked
+these theorems, the fifteen tests of the target and supplementary
+calculations. The five flow files for Steps 08–10, 12 and 13 use a
+different regulator. The existence of the interacting supersymmetric
+limit is open. This score measures the evidence available for review
+and is separate from the route ledger.
+
+Read the [article source](main.tex) with the [supplement source](details.tex).
+For a blind reading give the reviewer just the article PDF and
+[twenty questions](blind-questions.txt). Keep the answer key separate.
 
 ## How to check the finite theory
 
-Read the [comparison with November §116](november.md) alongside the
+Read the [comparison with November §§116–118](november.md) alongside the
 [definitions in Lean](dictionary.md). The following calculations use the
 same two-link hops and positive Berezin exponent as the article.
 
 1. [Choose a cutoff](cutoff.md). Its positive type proves the pure-gauge
-   part of reflection positivity. The full Step 5 is still open.
+   part of reflection positivity. The overlap operator couples arbitrarily
+   separated times. [An auxiliary integral](reflection.md) has a local
+   generator, but [passing to the filled state](fock.md) also changes the
+   gauge weight. A [negative reflected norm](reflection-test.md)
+   rules out exact positivity on all gauge-invariant link polynomials
+   at each fixed even period $N\ge4$ and sufficiently large $\beta$.
+   Step 5 instead fixes physical fields as the cutoff is removed.
 2. [Pass from fine plaquettes to the Wilson gap](regulator.md), then
    [differentiate the local expansion](locality.md).
 3. [Compare the two fermion integrals](sources.md). Follow an ordered
    insertion through a zero mode and the change to a block variable.
+   The Pfaffian sign is controlled on the support of the weight. Its
+   massless value can be zero, while its integral is strictly positive.
    [Which bilinear is odd?](sources.md#which-bilinear-is-odd) Derive the
    subtraction of six and check a coincident product in [Step 11](reviews/b3112c580-step11.md).
+   The [left-right bilinear pair](chiral-weights.md) has a strictly
+   positive expectation for any two sites, even at coincidence.
 4. [Check the index](index-four.md). The explicit cap in this proof is
    stronger than the cap needed to define the overlap operator.
 5. [Integrate the discarded gluino](fluctuation.md) and
    [bound the constrained gauge Hessian](gauge-fluctuation.md).
-   These two calculations use the centered maps of Step 6. To compare
-   with Step 7, first identify the average in each statement.
+   These two calculations use the centered maps of Step 6. Compare
+   [the exact constraint and the Gaussian penalty](quadratic.md) before
+   using either estimate for Step 7.
+6. [Hold the two-link products fixed](retained.md). A [flat zero
+   mode](flat-modes.md) prevents division by a pointwise vacuum
+   coefficient, even with a marked plaquette. After integration,
+   [the volume estimate](large-fields.md) controls a positive fraction
+   of large plaquettes. [The local estimate](conditional.md) controls
+   a specified set when the retained curvature is small. Step 9 also
+   needs the complement and the full set of gluino sources.
+7. [Vary a transverse wave on both grids](screening.md). The
+   [antiperiodic momentum sum](mesh.md) gives the bare logarithm.
+   Following it through the interacting flow is the remaining issue
+   in Step 12.
 
 | Statement | Where the transport ends | What is controlled |
 |---|---|---|
@@ -58,16 +85,21 @@ the finite index, the free Pfaffian ratio and the interacting ratio.
 constants in Step 5 and the order of the limits in Step 30.
 
 The [finite examples](check_finite.py) check factors and signs using exact
-arithmetic. Uniformity in volume is proved in the corresponding calculations.
+arithmetic. Each derivation states where its constants depend on the volume.
 
 ## Which November estimates have been checked?
 
 | Source | Calculation | What remains separate |
 |---|---|---|
+| [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
 | [§116](november.md) | Color factors, cancellations, Wilson gap, locality, pairing | SU(2) permits a mass term by color alone. |
+| [§117, phase](frames.md) | Frame law, Pfaffian sign, symmetry and local link derivative in chiral SU(5) | Nonvanishing of the reference overlap. |
+| [Adjoint occupied state](fock.md) | Projection, ordered words at zero modes and finite-time spectrum | Uniform bounds after gauge integration. |
 | [(118.3)–(118.4)](repair-law.md) | Cyclic coloring and conditional independence | The geometric construction of admissible repaired links. |
 | [(118.5)–(118.7)](running-band.md) | Uniform analytic strip, transported projection and compressed pairing | Identification with a running interacting covariance and the SU(5) phase. |
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
+| [§121, screening](screening.md) | Adjoint traces, two lattice spacings and [the bare logarithm](mesh.md) | Uniform bounds on the occupied graph at running scales. |
+| [§125, reflection](reflection.md) | Two-link crossings, both time boundaries and auxiliary Gram form | The gauge-dependent scalar and the flow with a tuned auxiliary mass. |
 
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
 [Check the November archive and the two import lists](november.md#checking-the-november-release),
@@ -89,8 +121,8 @@ A reader who knows quantum field theory, but not this repository, can
 4. see who checked each step.
 
 A written proof earns no points in part T, however well it was reviewed.
-The [cold read](reviews/80c3aceb7-cold-read.md) records what a new reader
-could recover. Run `python3 -I -B paper/check_read.py` to check its inputs.
+The [cold read](reviews/663efb847-cold-read.md) records what a new reader
+could recover from the exact PDF. The reader scored 19/20. Run `python3 -I -B paper/check_read.py` to check its inputs.
 
 ## The parts
 
@@ -130,9 +162,22 @@ SU(5) archive check from the proof modules replayed for this project.
 
 ## Use
 
+The [verification guide](verification.md#reproduce-the-checks) gives
+the commands and release pins for the two kernels. The following tests
+run from the repository root without a Lean build.
+
 ```sh
 python3 -I -B paper/check_finite.py  # exact examples, using SymPy from requirements.txt
+python3 -I -B paper/check_frames.py  # phase, moving planes and local frame tests
+python3 -I -B paper/check_chiral.py  # subset signs, masses and zero modes
+python3 -I -B paper/check_conditional.py  # cell gauge, derivatives and constants
+python3 -I -B paper/check_large.py   # tree variables, free phases and interpolation
+python3 -I -B paper/check_fock.py    # projection and finite-time coefficients
+python3 -I -B paper/check_reflection.py  # crossing channels and scalar obstruction
+python3 -I -B paper/check_holonomy.py  # exact negative direction at period four
+python3 -I -B paper/check_screening.py  # spin trace and longitudinal cancellation
 python3 -I -B paper/check_transfer.py  # finite November identities
+python3 -I -B paper/check_read.py    # article, table, prompts and grading record
 python3 -I paper/score.py          # recompute STATUS.md and the article table
 python3 -I paper/score.py --check  # fail if they are stale
 python3 -I paper/score.py --live   # also refresh the open pull request count

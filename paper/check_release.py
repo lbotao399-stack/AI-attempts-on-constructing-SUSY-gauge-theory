@@ -89,7 +89,9 @@ def closure(deps, entry):
     return seen
 
 
-def graphs(root, sources, config, env):
+def import_graph(root, sources, env):
+    """Parse the complete local module graph without importing proof objects."""
+    sources = sorted(sources)
     def lean(*args, data=None):
         return subprocess.check_output(["lean", *args], cwd=root, env=env, input=data, text=True)
     require(lean("--githash").strip() == LEAN_COMMIT, "wrong header parser revision")
@@ -106,7 +108,12 @@ def graphs(root, sources, config, env):
                 deps[path].add(modules[mod])
             else:
                 require(mod.split(".")[0] in ("Init", "Mathlib"), f"unresolved import {mod}")
-    require(deps.keys() == sources.keys(), "missing module header")
+    require(deps.keys() == set(sources), "missing module header")
+    return modules, deps
+
+
+def graphs(root, sources, config, env):
+    modules, deps = import_graph(root, sources, env)
     sets = []
     for key, side in (("challenge_module", "reference"), ("solution_module", "solution")):
         file = modules[config[key]]

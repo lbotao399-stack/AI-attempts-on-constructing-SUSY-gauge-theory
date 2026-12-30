@@ -164,3 +164,18 @@ observables. The full integral has a gauge-dependent overlap operator
 crossing the planes. Even a pointwise nonnegative Pfaffian need not be a
 positive kernel between halves. Step 5 still needs the reflected fermion
 and mixed-source estimate at fixed physical support.
+
+[The auxiliary fermion calculation](reflection.md) puts the planes
+through gauge sites, between adjacent gluino slices. It gives an
+independent check on those planes. The change to the physical overlap
+operator is the remaining issue.
+
+## Which properties are formalized?
+
+[`collar_positive`](../formal/overlay/Paper/PositiveCutoff.lean)
+proves the Gram inequality for the Haar autocorrelation above. The
+smooth extension in the trace variable is proved here. The Lean
+existence proof `tiny_cutoff` uses a separate smooth trace bump,
+and `index_cutoff` takes that single bump through the finite identities
+at the admissible volumes. The Gram calculation for the autocorrelation
+does not give a Gram inequality for the trace bump.

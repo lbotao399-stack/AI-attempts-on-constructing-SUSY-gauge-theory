@@ -34,7 +34,8 @@ def pinned(directory, revision):
             f"tracked changes in {directory}")
 
 
-def run(root):
+def prepare(root):
+    """Verify the pins and assembly and return a diagnostic-checking runner."""
     pin = json.loads((FORMAL / "upstream.json").read_text())
     project, upstream = root / "project", root / "upstream"
     pinned(upstream, pin["commit"])
@@ -58,15 +59,24 @@ def run(root):
 
     def command(*args, capture=False):
         result = subprocess.run(args, cwd=project, env=env, text=True,
-                                stdout=subprocess.PIPE if capture else None)
-        if result.returncode and capture:
-            print(result.stdout, file=sys.stderr)
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        bad = any(marker in result.stdout for marker in
+                  ("PANIC", "declaration uses `sorry`", "uncaught exception"))
+        if not capture or result.returncode or bad:
+            print(result.stdout, end="", flush=True)
         result.check_returncode()
+        require(not bad, f"invalid diagnostic from {args[0]}")
         return result.stdout
 
     version = command("lake", "env", "lean", "--version", capture=True)
     require(f"version {pin['lean'].split(':v')[1]}," in version, version)
     print(version.strip(), flush=True)
+    return pin, command
+
+
+def run(root):
+    pin, command = prepare(root)
+    upstream, project = root / "upstream", root / "project"
     command("lake", "build", "Paper.Step02")
     report = command("lake", "env", "lean", str(HERE / "November.lean"), capture=True)
     modules = {line.split()[1] for line in report.splitlines() if line.startswith("MODULE ")}

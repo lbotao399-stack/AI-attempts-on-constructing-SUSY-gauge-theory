@@ -188,3 +188,56 @@ on which each term depends.
 
 The [finite source calculation](sources.md) starts here. It never uses
 $D^{-1}$ at a gauge field with a zero mode.
+
+## 5. A change outside a ball
+
+The fine cutoff gives the stronger lower bound $19/25$. Keep that
+number in the series. Since $13^2<256$,
+
+$$
+0\le 1-H_W^2/256\le (1-19/6400)1=\frac{6381}{6400}1.
+$$
+
+Truncate just before term $k$. At $k\ge1$ the polynomial has degree
+$1+2(k-1)=2k-1$ in the one-hop kernel. At $k=0$ the truncated overlap
+is the constant matrix $1/2$. The operator norm of the discarded tail
+is at most
+
+$$
+\frac{13}{32}\,
+\frac{(6381/6400)^k}{1-6381/6400}
+=\frac{2600}{19}(6381/6400)^k .
+$$
+
+At distinct sites $x,y$ take $k=\lfloor d(x,y)/2\rfloor$, where
+$d$ is the largest periodic coordinate distance in gluino units.
+The polynomial has zero block between them. At coincident sites use
+$\|D\|\le1$. This gives
+
+$$
+\|D(x,y)\|\le\frac{2600}{19}
+(6381/6400)^{\lfloor d(x,y)/2\rfloor}.
+$$
+
+For two gauge fields $U,V$ on the closed support of the Wilson weight,
+keep the same seam. For every gluino edge with both endpoints within
+$2k-1$ of $x$, require equality of both fine links on that edge. Then
+the truncated polynomials agree in row $x$. Each path starts there,
+takes at most $2k-1$ hops and uses only those links. Subtracting the
+two tails gives, for every $y$,
+
+$$
+\|D(U)(x,y)-D(V)(x,y)\|\le
+\frac{5200}{19}(6381/6400)^k .
+$$
+
+For $k=0$ no agreement is needed. The comparison uses only the two
+endpoints in configuration space. No path of admissible fields is
+required between them.
+
+[Lean proves the gap and both estimates on entries](../formal/overlay/Paper/OverlapBound.lean).
+The operator-norm tail above bounds the whole spin and color block as
+well, by composing with the isometric site inclusion and its adjoint.
+[Passage to the closed support](../formal/overlay/Paper/Support.lean)
+uses continuity of each plaquette, so the argument includes boundary
+fields at which the weight itself may vanish.

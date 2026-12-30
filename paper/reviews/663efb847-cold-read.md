@@ -38,7 +38,7 @@ The reader gave both changes and the qualification on the continuum limit.
 ## What the reader could not infer
 
 Answer 15 omits the coupling of arbitrarily distant time slices by the
-[overlap operator](locality.md). Exponential decay alone gives no
+[overlap operator](../locality.md). Exponential decay alone gives no
 positive decomposition across a time plane.
 
 The reader had to compare the abstract with pages 6 and 13–14 to

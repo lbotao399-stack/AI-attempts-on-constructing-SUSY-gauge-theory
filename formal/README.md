@@ -8,8 +8,8 @@ the changes to those sources and the new SU(2) proofs.
 
 **The target is open.** The [receipt](receipt.json) covers Steps
 01–04, 06, 07, 11 and 24 in the [status table](../paper/STATUS.md).
-Read the [replay instructions](../paper/november.md#how-to-replay-the-proof)
-for the gap and locality arguments used in Step 2.
+See [how to replay all eight proofs in two kernels](../paper/verification.md)
+and [which November inputs occur in Step 2](../paper/november.md#how-to-replay-the-proof).
 
 [Flow.lean](overlay/Paper/Flow.lean) and the files for Steps 08–10,
 12 and 13 treat a different weight. Compare the hard threshold and
@@ -125,7 +125,11 @@ the center and need a new proof here:
    Importing the file and using the axiom are different questions.
    Every theorem that depends on this axiom is excluded from the
    receipt. A proof with `[ExactTop]` as a hypothesis also needs an
-   independent construction of the instance.
+   independent construction of the instance. The [header check](../paper/check_imports.py)
+   finds no path from the selected files to this instance. The
+   [finite reflection test](../paper/reflection-test.md) concerns
+   the link algebra at a fixed period. Step 5 requires an estimate
+   along refinement for fixed physical insertions.
 
 Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where

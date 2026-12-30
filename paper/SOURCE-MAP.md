@@ -12,6 +12,21 @@ Three related finite laws occur in the proof. Keep their field prescriptions and
 
 A finite identity or an analytic estimate on one law can be transferred to another by an explicit common-source comparison with the same fitted trajectory and physical field readings. The [connected regulator transfer identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/00ba24ca72af20dfcb0ae7992821272e3dd23cdb/n1/research/native_referee_source_packet113_20261230/Regulator-transfer-normalized-connected-source-dec30.md) expresses the needed normalized comparison directly, without dividing by a cutoff at its zeros.
 
+## Calculations for the doubled lattice
+
+| Step | What to check on the target law |
+|---|---|
+| 02–04 | [Fine plaquettes and signed hops](regulator.md), [the ordered source polynomial](sources.md) and [the occupied-state formula](fock.md) |
+| 05 | [What the auxiliary evolution proves](reflection.md), [a negative finite test](reflection-test.md) and [the all-period argument](reflection-modes.md) |
+| 06–07 | [Exact constraints versus penalties](quadratic.md), [discarded gluino](fluctuation.md) and [gauge Hessian](gauge-fluctuation.md) |
+| 08–10 | [Retained links](retained.md), [why a pointwise denominator fails](flat-modes.md), [the global](large-fields.md) and [local bounds](conditional.md) |
+| 11–13 | [The index and cutoff](index-four.md), [one gluino versus six quarks](qcd.md) and [the bare screening term](screening.md) |
+| 21–22 | [Finite bilinear positivity](chiral-weights.md), [what must survive the limits](interaction.md) |
+| 24–30 | [Two current coefficients](ward/README.md), [charge limit](charges.md) and [one-plane twist](twist.md) |
+
+For the distinction between imported files, checked proofs and
+hypotheses see [the two-kernel replay](verification.md).
+
 ## Route through the proof
 
 | Steps | First reading and exact source | Input still required for the article |

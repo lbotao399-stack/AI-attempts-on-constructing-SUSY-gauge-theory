@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Rebuild the roots in claims.json, tests and supplementary calculations.
+
+Run python3 -I -B paper/check_closure.py DIRECTORY after formal/setup.sh.
+No receipt is written. The last root is a definition of the target, not a proof.
+"""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import re
+import sys
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE), str(HERE.parent / "formal")]
+from check_november import FORMAL, REQUIRED, git, prepare, require
+import port
+from receipt import select_steps
+
+# Fixed independently of the receipt so that a missing step cannot
+# silently reduce coverage. --all-steps adds the unverified flow ports.
+CHECKED = ("01", "02", "03", "04", "06", "07", "11", "24")
+import score
+
+# Names are fixed here independently of the build. An accidentally removed
+# calculation must fail the check even if it no longer has any callers.
+SUPPLEMENT = {
+    "Mass": "mass_bounds gluino_positive_mass",
+    "OverlapBound": "wilson_gap Overlap.decay Overlap.change_outside",
+    "Support": "Wilson.support_plaquettes Wilson.support_overlap Wilson.support_change",
+    "Berezin": ("Berezin.ordered_minor Berezin.minor_ne_iff Berezin.wrong_degree "
+                "Berezin.repeated_insertion Berezin.gaussian_pfaffian Berezin.complete "
+                "Berezin.saturated Berezin.zero_mode"),
+    "Physical": ("Berezin.gaussian_add Berezin.pair latticeIntegral_pair latticeIntegral_one_ne "
+                 "expectation_pair pull_mul pull_ordered block_target block_average"),
+    "Contact": "Berezin.contact replaced_mul replaced_word site_contact",
+    "Observables": "fields_smooth fields_integrable expectation_one normalized_identity",
+    "FixedIndex": "Axial.insertion_index Axial.coefficient_index Axial.zero_body",
+    "PositiveCutoff": "Wilson.collar_positive Wilson.tiny_cutoff Wilson.support_below Wilson.index_cutoff",
+    "Majorana": "Majorana.square Majorana.real Majorana.positive Majorana.half Majorana.penalty",
+    "Fluctuation": "Majorana.fluctuation Majorana.normalize Majorana.local_log",
+    "Gaussian": "Gaussian.integral Gaussian.evaluate",
+    "GaugeIntegral": "Gaussian.gauge",
+    "Spacing": "distance_fine AgreeNear.fermion",
+    "TwoSpacings": "Wilson.quadratic",
+    "Split": "Split.relative Split.shear",
+    "Eliminate": "Split.observable Split.factor",
+    "Effective": "Split.equations Split.modes Split.symmetries Split.chiral",
+    "SchurIndex": "Split.axial_trace Split.index Split.dual_trace Split.inverse_dual Split.axial_dual",
+    "CellContact": "Split.rows",
+    "BlockIndex": "Split.identities Split.integrate",
+    "CornerRotation": "Split.rotation",
+    "Center": "Center.coordinates Center.sum Center.real Center.row Center.orthonormal",
+    "Walk": "Center.lift Center.paths Center.walk Center.total Center.centers",
+    "OddRow": "Center.odd_row",
+    "CenterGap": "Center.poincare Center.joint_gap Center.penalty_gap",
+    "Compression": "Compression.projection Compression.lift Compression.modes",
+    "Constraint": "Compression.observable",
+    "ProjectedIndex": "Compression.symmetries Compression.chiral Compression.index",
+    "Discard": "Center.unit_of_gap Center.discard_gap Center.normalized Center.integrate",
+    "CenteredIndex": "Center.identities Center.rotation",
+    "Penalized": "Center.penalty_identities Center.penalty_integral",
+    "NearProduct": "Localized.add Localized.slower Localized.weight Localized.mul",
+    "Stencil": "Center.radius Center.average_links Center.projection_entry Center.stencil",
+    "CenterLocal": "Center.overlap_bounds Center.projection_bounds Center.fits Center.controlled",
+    "CenterLogs": "Center.real_log Center.local_factors",
+    "NullShear": "Split.bridge_det Split.bridge_form Split.add_null",
+    "Cancel": "Split.contacts Split.cancel Center.cancel_contacts",
+    "Orientation": "Berezin.orientation_norm Berezin.full_word Berezin.product_norm",
+    "Hyperbolic": "Berezin.coefficient_norm Berezin.hyperbolic_norm",
+    "DoubleIntegral": "Berezin.square_norm Berezin.minor_square",
+    "MinorBound": "Berezin.determinant_le_one Berezin.coordinate_norm Berezin.insertion_bound Berezin.massive_bound",
+    "Marked": "Wilson.trace_loss Wilson.collar_max Wilson.nonnegative Wilson.marked",
+    "LargeField": "Wilson.word Wilson.polynomial",
+    "Retained": "Retained.section_links Retained.translated Retained.law Retained.projection Retained.disintegrate",
+    "Marginal": "Retained.continuous Retained.nonnegative Retained.positive_iff Retained.regular Retained.free Retained.gauge_insert Retained.invariant Retained.total",
+    "FineSource": "Retained.evaluate Retained.zero Retained.pulled Retained.integral Retained.vacuum",
+    "FlatMode": "FlatMode.flat FlatMode.lift FlatMode.positive FlatMode.color FlatMode.translation",
+    "FlatKernel": "FlatMode.of_fixed FlatMode.fixed_iff FlatMode.kernel FlatMode.vacuum",
+    "Saturate": "Berezin.complement Berezin.detects",
+    "SiteModes": "FlatMode.inverse FlatMode.annihilate FlatMode.eight FlatMode.projection",
+    "NullScaling": "Berezin.Leading.generator Berezin.Leading.mul Berezin.stretch_det Berezin.stretch_form Berezin.top_null",
+    "NullPair": "FlatMode.bilinear FlatMode.strength",
+    "FlatTest": "FlatMode.mixed FlatMode.fewer FlatMode.coefficient FlatMode.four",
+    "FlatTransport": "FlatMode.parallel",
+    "Holonomy": "FlatMode.torus_flat FlatMode.telescope FlatMode.nonsingular",
+    "FlatPath": "FlatMode.axis FlatMode.seam_det FlatMode.approach",
+    "SourceContinuity": "Berezin.continuous Berezin.on_fibre",
+    "Unbounded": "FlatMode.nearby FlatMode.unbounded",
+    "FreeEdge": "FlatMode.disjoint FlatMode.unchanged FlatMode.changed FlatMode.radius FlatMode.allowed",
+    "MarkIntegral": "Retained.scalar Retained.marked_nonneg Retained.marked_continuous Retained.marked_tame Retained.marked_positive Retained.mark_gauge Retained.mark_positive",
+    "MarkedTest": "Retained.large_tame Retained.mark_le_large FlatMode.marked_failure",
+    "Semidefinite": "Majorana.nonnegative Majorana.accretive",
+    "PairFlip": "PairFlip.involution PairFlip.preserves PairFlip.sign",
+    "PairSign": "PairFlip.ratio PairFlip.nonnegative",
+    "PairSource": "PairFlip.single_form PairFlip.single PairFlip.term_insert PairFlip.positive_term",
+    "MassSeries": "PairFlip.expansion PairFlip.generating PairFlip.total PairFlip.vacuum PairFlip.at_most_one",
+    "ChiralBlock": "FlatMode.half",
+    "ChiralSelection": "PairFlip.bilinear PairFlip.card_pick PairFlip.pick_injective PairFlip.select",
+    "ChiralBound": "PairFlip.reading_eq PairFlip.weight PairFlip.massive PairFlip.bound",
+    "PositiveReading": "PairFlip.expectation_pos PairFlip.witnessed",
+    "FourPoint": "PairFlip.four_nonneg PairFlip.four_positive PairFlip.four_marked",
+    "Propagator": "PairFlip.anti PairFlip.skew PairFlip.reality",
+    "SelectedMinor": "PairFlip.coefficient_square PairFlip.selected",
+    "Opposite": "PairFlip.selected_mask PairFlip.same PairFlip.off PairFlip.block_det",
+    "TwoPoint": "PairFlip.off_det PairFlip.two_color PairFlip.separate PairFlip.two",
+    "SampleModes": "FlatMode.adjoint_kernel FlatMode.zero_sample FlatMode.sample_det",
+    "TwoWitness": "PairFlip.zero_row PairFlip.row_test PairFlip.two_ne",
+    "TwoNearby": "PairFlip.section_self PairFlip.simultaneous",
+    "TwoPositive": "PairFlip.two_positive PairFlip.two_marked",
+    "Connected": "PairFlip.connected",
+    "MassComparison": "PairFlip.tame_test PairFlip.integrated",
+    "PairIndex": "PairFlip.trace_eq PairFlip.mask_trace PairFlip.support PairFlip.selection_rule",
+    "GramZero": "Occupied.zero_of_trace Occupied.onto Occupied.nonsingular",
+    "GramDet": "Occupied.corner Occupied.inverse_corner Occupied.det_eq",
+    "GramOverlap": "Occupied.plus_sq Occupied.plus_star Occupied.split Occupied.rank_balance Occupied.gram Occupied.free",
+    "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",
+    "Longitudinal": "Wave.shift_sin Wave.longitudinal Wave.vacuum",
+    "WaveSpin": "Wave.chiral_square Wave.chiral_star Wave.chiral_trace Wave.commute Wave.block Wave.clifford Wave.norm_block",
+    "WaveVertex": "Wave.linear_shift Wave.vertex Wave.spin_trace Wave.adjoint_trace",
+    "Bubble": "Wave.denominator_bounds Wave.even Wave.cancellation Wave.angular",
+    "BubbleError": "Wave.product_error Wave.error",
+    "Vacuum": "Vacuum.divide Vacuum.recursion Vacuum.energy_bound Vacuum.select Vacuum.negative Vacuum.limit",
+    "Spectral": ("Interaction.Spectrum.diagonal Interaction.Spectrum.norm_int "
+                 "Interaction.Spectrum.compare Interaction.Spectrum.one_pair"),
+    "Interaction": "Interaction.scaled_apply Interaction.log_power Interaction.no_power Interaction.criterion",
+}
+
+
+def roots(all_steps=False):
+    claims = json.loads((HERE / "claims.json").read_text())
+    target = claims["target"]
+    steps = [s["lean"] for s in select_steps(claims, None if all_steps else CHECKED)]
+    goals = [(s["module"], n) for s in steps for n in s["theorems"]]
+    tests = target["tests"]
+    test_file = FORMAL / "overlay" / (tests.replace(".", "/") + ".lean")
+    names = re.findall(r"^theorem (test_\w+)\b", test_file.read_text(), re.M)
+    require(len(names) >= 15, "incomplete target tests")
+    goals += [(tests, "Paper." + n) for n in names]
+    extra = [("Paper." + m, "Paper." + n) for m, v in SUPPLEMENT.items() for n in v.split()]
+    goals.extend(extra)
+    goals.append((target["module"], target["definition"]))
+    require(len(set(n for m, n in goals)) == len(goals), "duplicate roots")
+    print(f"Roots: {len(steps)} steps, {len(names)} tests, {len(extra)} supplementary theorems, "
+          "one target definition", flush=True)
+    return goals
+
+
+def classify(root, modules):
+    """Classify only sources from this project, not Lean and packages."""
+    upstream, project = root / "upstream", root / "project"
+    tracked = set(git(upstream, "ls-files", "-z", "*.lean").decode().split("\0"))
+    unused = set(port.unused())
+    groups = Counter()
+    for m in sorted(modules):
+        rel = Path(m.replace(".", "/") + ".lean")
+        current = project / rel
+        if not current.exists():
+            require(m.split(".")[0] not in ("YM", "GaugeFieldConstruction", "Paper"),
+                    f"missing project source for {m}")
+            continue
+        require(str(rel) not in unused, f"dependency in a stripped module: {m}")
+        origin = port.source(rel)
+        if str(origin) not in tracked:
+            require((port.OVERLAY / rel).is_file(), f"untracked input: {rel}")
+            kind = "new"
+        elif origin != rel:
+            kind = "adapted"
+        elif current.read_bytes() == (upstream / origin).read_bytes():
+            kind = "unchanged"
+        else:
+            kind = "edited"
+        if m in REQUIRED:
+            require(kind == "unchanged", f"edited Step 2 input: {m}")
+        groups[kind] += 1
+        print(f"SOURCE {kind} {m}" + (f" <- {origin}" if origin != rel else ""))
+    print("Project modules:", dict(sorted(groups.items())))
+
+
+def run(root, all_steps=False):
+    _, command = prepare(root)
+    goals = roots(all_steps)
+    names = [f"{m}:{n}" for m, n in goals]
+    command("lake", "build", *sorted({m for m, _ in goals}))
+    report = command("lake", "env", "lean", "--run", str(HERE / "Replay.lean"), *names, capture=True)
+    modules = {s[7:] for s in report.splitlines() if s.startswith("MODULE ")}
+    require(set(REQUIRED) <= modules and {m for m, _ in goals} <= modules, "missing module")
+    require([s[6:] for s in report.splitlines() if s.startswith("CHECK ")] == names, "incomplete replay")
+    require({s[6:] for s in report.splitlines() if s.startswith("AXIOM ")} <= score.AXIOMS,
+            "unapproved axiom")
+    counts = re.findall(r"^CLOSURE (\d+) declarations in (\d+) modules$", report, re.M)
+    require(len(counts) == 1 and int(counts[0][1]) == len(modules), "missing module count")
+    require(report.strip().endswith(f"PASS {len(names)} roots replayed from an empty Lean environment"),
+            "no final kernel readback")
+    classify(root, modules)
+    for line in report.splitlines():
+        if not line.startswith("MODULE "):
+            print(line)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--all-steps", action="store_true", help="also attempt the unverified ports")
+    a = parser.parse_args()
+    run(a.directory.resolve(), a.all_steps)
