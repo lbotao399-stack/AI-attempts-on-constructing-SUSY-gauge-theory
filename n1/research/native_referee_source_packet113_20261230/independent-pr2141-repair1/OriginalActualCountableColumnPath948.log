@@ -1,0 +1,2 @@
+'OriginalActualCompletePathMatrix948.colSeriesPrice_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.colSeriesPrice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

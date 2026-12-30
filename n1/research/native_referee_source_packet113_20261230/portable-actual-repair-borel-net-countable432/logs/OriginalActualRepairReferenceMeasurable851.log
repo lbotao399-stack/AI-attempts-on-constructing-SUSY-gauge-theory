@@ -1,0 +1,3 @@
+'XuGap.ActualRepairReferenceMeasurable851.fitClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceMeasurable851.passesClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceMeasurable851.firstFitMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
