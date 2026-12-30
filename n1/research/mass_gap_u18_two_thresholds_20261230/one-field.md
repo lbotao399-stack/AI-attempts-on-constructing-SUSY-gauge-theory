@@ -9,18 +9,18 @@ compactly smeared field at a time.
 
 Fix a parity component $A$ of a compactly smeared label with its
 allowed scalar multiple of the identity. Write $A^\sharp$ for the
-adjoint on the smooth core, $Q=A^\sharp A$ and $D=1+Q$. For every
-compact polynomial vector $x$ assume there is a constant $C\ge1$
-such that
+adjoint on the smooth core, $Q=A^\sharp A$ and $D=1+Q$. For
+$x=\Omega$ alone assume there is a constant $C\ge1$ such that
 
 $$
  \operatorname{Re}\langle x,Q^{2n}x\rangle
  \le C^{4n}(4n)!,\qquad n\ge1.
 $$
 
-This is `WordRange.Alternating`. One constant is used across the orders
-of the word for the fixed $x$ and $A$. Neither uniformity over
-spectators nor a joint bound involving a second field is required.
+This is [`WordRange.Vacuum`](SectorGap/VacField.lean). One constant
+is used across all orders for the fixed $A$. It may depend on the
+label, the identity coefficient and the test. No bounds for other
+initial states or joint estimates involving two fields are required.
 It is a sufficient input for the bounded graded commutation of all
 entries of the graph projections, hence for the local ambient net.
 The estimate itself remains to be proved for the physical fields.
@@ -116,24 +116,87 @@ Thus $f$ vanishes on $x$. See
 [DefectGrowth](SectorGap/DefectGrowth.lean) and
 [Stieltjes](SectorGap/Stieltjes.lean).
 
-## Why the single-field statement suffices
+## Transporting the vacuum estimate
 
-For two spacelike smearings the two positive denominators $D_1,D_2$
-commute on the smooth core by the local polynomial law. Each preserves
-compact polynomial vectors. Suppose a Hilbert vector annihilates the
-range of $D_1D_2$ on the core by inner product. For a fixed compact
-polynomial $x$ and $n\ge0$ apply the preceding result to $D_1$ on
-$D_2^{n+1}x$. Every positive $D_1$ power there lies in the joint
-range. The vector therefore annihilates $D_2^{n+1}x$ for every $n$.
-Apply the result to $D_2$ on $x$. Density of compact polynomials
-now gives zero. This proves density of the range of $D_1D_2$ on
-the full Hilbert space.
+Put $D=D(A)$. If $W$ is a field commuting with $D$ on the smooth
+core and has formal adjoint $Z$ there, then
 
-[OneLetter](SectorGap/OneLetter.lean) gives this last step in any
-Hilbert space. [FieldPowers](SectorGap/FieldPowers.lean) identifies
-the operators from the actual algebra, proves preservation by adjoining
-a compactly supported letter, and uses the physical field bound for
-the approximation in energy norms. `Measured.ready` accepts either the
-three-moment approximation criterion or the factorial test together
-with the other registered readings. Neither choice enters the direct
-circle proof.
+$$
+ \|D^n W x\|^2
+ =\operatorname{Re}\langle ZW x,D^{2n}x\rangle
+ \le \|ZW x\|\,\|D^{2n}x\|.
+$$
+
+To check this, move the left $D^n$ to the other side, commute
+$D^{2n}$ through $W$, then take the formal adjoint of $W$. Thus
+the growth condition on $x$ gives the same condition on $W x$
+with an enlarged constant. The calculation works for $D(B)$ as
+well as for a letter. It uses [no bound on the norm of an
+unbounded operator](SectorGap/VacGrowth.lean).
+
+Now take two spacelike separated compact smearings $A,B$, with
+their two positive denominators $D_1,D_2$. These commute on the
+smooth domain. They are both even. Consequently they commute with
+each letter of a compact word $W$ whose supports are spacelike
+to both original supports. This follows by adding the two parity
+components, using the compact chart on the same Hilbert space.
+[The field calculation](SectorGap/VacField.lean) includes the
+identity coefficient in each name.
+
+Suppose a Hilbert vector annihilates $D_1D_2$ of the smooth core.
+From the vacuum estimate and repeated transport, each denominator
+obeys the growth condition on $x=W\Omega$. In addition $D_1$
+obeys it on every $D_2^{n+1}x$. Every positive $D_1$ power there
+belongs to the joint range. The defect argument first shows that
+the vector kills $D_2^{n+1}x$ for each $n$, and then, using $D_2$,
+that it kills $x$. Only the algebraic commutation and adjoint laws
+on the invariant domain have been used.
+
+## Why distant words are sufficient
+
+A fixed compact word has finitely many bounded supports. For all
+translations $a$ in one open ball about a sufficiently large spatial
+translation, its letters are spacelike to both original supports.
+[VacFar](SectorGap/VacFar.lean) uses the quantitative spacelike ball
+bound of `XuGap.apart_ray`. [VacTranslate](SectorGap/VacTranslate.lean)
+uses translation covariance on each letter and the invariant vacuum.
+It follows that $F(a)=\langle v,U(a)W\Omega\rangle$ vanishes on
+that ball. The following argument brings the result back to zero
+translation without any hypothesis of cyclicity for the observables
+in a specified region.
+
+Use the lower spatial momentum convention of the actual joint
+calculus. For a future direction $b$ put
+$q=b^0p_0+\langle\mathbf b,\mathbf p\rangle$. This is nonnegative
+on the spectrum. Define $k=1+\max(0,q)$ and the bounded multiplier
+
+$$
+ G(z,p)=\frac{e^{i z k}}{i k},\qquad \operatorname{Im} z\ge0 .
+$$
+
+Its derivative and every difference quotient on this closed
+half-plane have norm at most one. Hence the
+[spectral integral](SectorGap/VacSpectrum.lean) on any Hilbert
+vector has a derivative there, including on the boundary. Along
+the real axis the derivative is $e^{it}U(tb)$. If $F(a+tb)=0$
+near $t=0$, the scalar primitive for the translated vector is
+constant on a real interval. [One-sided uniqueness](SectorGap/VacEdge.lean)
+after subtracting that constant, followed by differentiation on
+the boundary, gives $F(a+tb)=0$ for every real $t$.
+
+Apply this along two directions. Choose a future time vector $b$
+so large that $a+b$ is future too. Starting with an open set of
+zeros near $a$, translating by $b$ gives an open set of zeros
+near $a+b$. Moving by $-(a+b)$ gives $F(0)=0$. See
+[VacOpen](SectorGap/VacOpen.lean). Each original compact word
+is therefore annihilated. [Global cyclicity](SectorGap/VacDense.lean)
+now implies $v=0$, proving density of the joint range. This
+step uses only the positive-energy translation spectrum and has
+no mass-gap premise.
+
+`Measured.ready` accepts the three-moment approximation criterion
+or this vacuum test, along with the other registered readings.
+The earlier sufficient estimate on every compact polynomial state
+implies the new one by the empty word. The new test removes those
+other states from this assumption. Neither test is needed for the
+direct physical-circle application.

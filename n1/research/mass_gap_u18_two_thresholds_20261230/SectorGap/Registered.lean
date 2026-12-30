@@ -1,4 +1,4 @@
-import SectorGap.FieldPowers
+import SectorGap.VacField
 import SectorGap.Match
 import SectorGap.Projection
 import SectorGap.Scalar
@@ -186,14 +186,14 @@ theorem ready_of_all (f : ∀ (h : SYM T) (A : Continuum T), Nonempty (Inputs h 
 
 /-- A sufficient formulation which uses the constructed continuum data.
 Either the three scalar moment readings or the single-field factorial
-bound supplies the bounded locality hypothesis. -/
+bound at the vacuum supplies the bounded locality hypothesis. -/
 def Measured (T : Theory) : Prop :=
-  (WordRange.Moments T ∨ WordRange.Alternating T) ∧ ∀ h : SYM T, ∃ A : Continuum T, Nonempty (Readings h A)
+  (WordRange.Moments T ∨ WordRange.Vacuum T) ∧ ∀ h : SYM T, ∃ A : Continuum T, Nonempty (Readings h A)
 
 theorem Measured.ready (a : Measured T) : Ready T := by
   intro sy
   obtain ⟨B,⟨data⟩⟩ := a.2 sy
-  exact ⟨B,⟨⟨data,WordRange.pairs sy B.M (a.1.elim id fun g => WordRange.moments_of_powers sy B.M (WordRange.powers sy g))⟩⟩⟩
+  exact ⟨B,⟨⟨data,WordRange.pairs sy B.M (a.1.elim id (WordRange.moments_of_vacuum sy B.M))⟩⟩⟩
 
 /-- E4 works for every continuum model. Choose one with the registered
 measurements if those are available, so the two conclusions can refer

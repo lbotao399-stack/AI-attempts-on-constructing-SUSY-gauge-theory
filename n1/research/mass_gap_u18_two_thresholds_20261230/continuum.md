@@ -221,12 +221,11 @@ from weak commutation. There is also no claim that these three
 scalar readings have bounded word length uniformly in $x$ and
 $\epsilon$.
 
-One can alternatively ask for a factorial bound on each alternating
-word in a **single** smeared field, with a constant allowed to depend
-on the word vector and on the field. [The one-field argument](one-field.md)
-proves density for the product of the two denominators from those
-individual bounds. The proof first uses finite spans of positive powers
-of a symmetric operator, then uses commutation on the invariant domain.
+One can alternatively bound the alternating words in a **single**
+smeared field at the vacuum alone. [The one-field argument](one-field.md)
+transports this estimate to distant compact words by ordinary
+commutation on the invariant domain. The positive translation
+spectrum then gives the result for all compact words.
 It never assumes a joint spectral measure for the two unbounded fields.
 
 Once the net exists, [Pure.lean](SectorGap/Pure.lean) uses the
@@ -275,7 +274,7 @@ additional analytic inputs. `Inputs h A` adds the bounded graph
 commutation of §4. `Ready T` asks for such a model whenever the
 sector has the SYM proof. `Measured T` suffices by providing readings
 on a single model together with either `WordRange.Moments T` or
-`WordRange.Alternating T`.
+`WordRange.Vacuum T`.
 
 If the registered data exist, `choose_ready` takes a model carrying
 them for the E4 call as well. Otherwise the constructor of §3 is

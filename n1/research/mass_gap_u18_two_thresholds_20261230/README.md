@@ -96,8 +96,9 @@ an unconditional lattice limit.
 * [Mixed ranks](mixed-ranks.md) and the [energy grid](energy-grid.md)
   give tests before disintegration. [Phases](phases.md) and
   [supercharges](supercharges.md) explain the conclusions after it.
-* [One-field growth](one-field.md) is sufficient for the strong
-  locality part of the additional continuum theorem.
+* [One-field growth at the vacuum](one-field.md) is sufficient
+  for the strong locality part of the additional continuum theorem.
+  Positive energy removes the estimate on arbitrary word vectors.
   [Cumulants](sector-cumulant.md) and [collisions](collision.md) give
   alternative sufficient tests and explain why testing a mixture
   alone could be misleading. They are outside the main implication.

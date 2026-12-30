@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 207 new Lean modules and
-836 requested reports. The project build and the final empty-kernel
+and finite calculations cover 216 new Lean modules and
+863 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -63,6 +63,7 @@ here=$PWD
 (cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") \
     Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
     Mathlib.Analysis.CStarAlgebra.Module.Constructions \
+    Mathlib.Analysis.Calculus.ParametricIntervalIntegral \
     Mathlib.Topology.Algebra.MvPolynomial \
     Mathlib.Analysis.NormedSpace.Multilinear.Basic Mathlib.LinearAlgebra.Basis.VectorSpace \
     Mathlib.Topology.Baire.BaireMeasurable Mathlib.Analysis.Convex.Radon \
@@ -109,8 +110,10 @@ and checks the redirected import graph. Whole-Mathlib imports use
 [the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
 polynomials for `MatrixFlow`, continuity of polynomial evaluation
-for `WardLib.Sl2Highest` and Hilbert module simplifications
-for `GoT.Lib.Point`. The script checks each step to the original
+for `WardLib.Sl2Highest`, Hilbert module simplifications for
+`GoT.Lib.Point`, `GoT.Proof.TransferSupport`, `GoT.Proof.StaticField`
+and `GoT.Proof.VacuumValue`, and differentiation under an interval
+integral for the last two. The script checks each step to the original
 blanket import before narrowing it.
 `compact.DIRECT` also tracks the six direct Mathlib imports used by
 the period and joint fit modules outside the shared manifest.
@@ -145,14 +148,17 @@ selected applications, the construction of their inputs and the new
 anomaly and interaction arguments. It excludes shortcuts through the
 previous final theorems or the stronger running hypothesis.
 
-Two additional traversals inspect inputs. The first requires the
+Three additional traversals inspect inputs. The first requires the
 actual A and P correlation functions, test derivatives, finite
 cover, calibration, interpolation and scalar minor inequalities in
 `Fit.Paired`. It excludes a coefficient solver, simultaneous
 feasibility, the reconstructed reading, the choice of
 theory, point kernels and named continuum expansion and limit
 predicates. The second checks that `Blueprint` uses the paired test
-and excludes the three transfer predicates. The proof traversal
+and excludes the three transfer predicates. The third requires the
+vacuum moment test in the proof and checks that the test uses the
+vacuum and has no quantification over local word states through
+`Theory.localVectors`. The proof traversal
 requires the interpolation, maximum determinant and Helly arguments
 that supply them.
 

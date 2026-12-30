@@ -36,12 +36,20 @@ DIRECT = {
 LOCAL = {
     "GoT.Defs": ["Mathlib.Data.Fintype.Parity"],
     "GoT.Lib.Point": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
+    "GoT.Proof.StaticField": ["Mathlib.Analysis.Calculus.ParametricIntervalIntegral",
+                               "Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
+    "GoT.Proof.VacuumValue": ["Mathlib.Analysis.Calculus.ParametricIntervalIntegral",
+                               "Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
+    "GoT.Proof.TransferSupport": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
     "WardLib.Sl2Highest": ["Mathlib.Topology.Algebra.MvPolynomial"],
 }
 # Intermediate steps to the whole Mathlib import in the original, ungrouped graph.
 THROUGH = {
     "GoT.Lib.Point": ["GoT.Compat"],
+    "GoT.Proof.StaticField": ["GoT.Compat"],
+    "GoT.Proof.VacuumValue": ["GoT.Compat"],
+    "GoT.Proof.TransferSupport": ["GoT.Compat"],
     "WardLib.Sl2Highest": ["WardLib.Sl2Weight", "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
 }
 # Only inside the named member's section of a larger group.

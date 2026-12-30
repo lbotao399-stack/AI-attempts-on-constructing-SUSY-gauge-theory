@@ -81,10 +81,11 @@ def needed := [
   `SectorGap.Defect.Failure.disjoint, `SectorGap.Defect.Failure.factor, `SectorGap.Defect.Failure.recurrence,
   `SectorGap.Defect.Failure.second, `SectorGap.Defect.budget, `SectorGap.Defect.cyclic,
   `SectorGap.Defect.impossible, `SectorGap.Defect.increment, `SectorGap.Defect.killed,
-  `SectorGap.Defect.product_dense, `SectorGap.Defect.product_zero, `SectorGap.Defect.value,
-  `SectorGap.WordRange.closed_positive, `SectorGap.WordRange.commute, `SectorGap.WordRange.moments_of_powers,
-  `SectorGap.WordRange.single,
-  `SectorGap.Defect.shifted, `SectorGap.WordRange.powers,
+  `SectorGap.Defect.pair_zero, `SectorGap.Defect.Growth.carry, `SectorGap.Defect.value,
+  `SectorGap.WordRange.commute, `SectorGap.WordRange.outside, `SectorGap.WordRange.moments_of_vacuum,
+  `SectorGap.Exterior.annihilate, `SectorGap.Exterior.dense, `SectorGap.Exterior.remote_word,
+  `SectorGap.Exterior.from_open, `SectorGap.Exterior.ray, `SectorGap.Exterior.read_deriv,
+  `XuGap.one_sided_unique, `SectorGap.Defect.shifted, `SectorGap.WordRange.at_vacuum,
   `SectorGap.calibrate_full, `SectorGap.Response.full, `SectorGap.ordered_limit, `SectorGap.Response.value,
   `SectorGap.FixedPlus.response, `SectorGap.ratio, `LatticeDag.Xi.pairInt_real,
   `SectorGap.real_values, `SectorGap.real_pin, `SectorGap.point_signal,
@@ -254,6 +255,10 @@ def main (args : List String) : IO UInt32 := do
     if inputs.contains n then refuse s!"transfer condition still assumed in the input: {n}"
   IO.println s!"lattice comparison: {boxes.size} constants, transfer input checks passed"
   let direct ← closure s.info [target]
+  let vacuum ← closure s.info [`SectorGap.WordRange.Vacuum]
+  unless vacuum.contains `GoT.Theory.Ω && direct.contains `SectorGap.WordRange.Vacuum do
+    refuse "missing single-vacuum moment test"
+  if vacuum.contains `GoT.Theory.localVectors then refuse "vacuum test asks for arbitrary word states"
   for n in needed do unless direct.contains n do refuse s!"missing direct dependency {n}"
   for n in otherRoute do if direct.contains n then refuse s!"alternative route used: {n}"
   IO.println s!"direct proof: {direct.size} constants, includes {needed}, excludes {otherRoute}"

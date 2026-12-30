@@ -261,7 +261,13 @@ Handoff.tails_neBot Handoff.thin Handoff.to_limit Handoff.to_zero Handoff.univer
 Fit.Compatible.finite Fit.Compatible.restrict Fit.Compatible.subsystem Fit.Screen.tests Fit.augment_cont
 Fit.augment_iff Fit.compatible_of_fit Fit.eliminate Fit.error_coord Fit.gap_cont Fit.gap_le Fit.identity
 Fit.interpolated Fit.minor_eq Fit.normalize_error Fit.replace Fit.scalar_iff Fit.screen_iff
-Fit.screen_of_fit Fit.solved""".split()
+Fit.screen_of_fit Fit.solved
+Defect.Growth.carry Defect.doubled Defect.pair_zero Exterior.annihilate Exterior.bounded Exterior.dense
+Exterior.derivative_unique Exterior.from_open Exterior.grow Exterior.prim_deriv Exterior.prim_symbol
+Exterior.raised Exterior.ray Exterior.read_deriv Exterior.real_wave Exterior.remote Exterior.remote_word
+Exterior.short_constant Exterior.slide Exterior.slope_bound Exterior.wave_symbol
+WordRange.Alternating.vacuum WordRange.at_vacuum WordRange.denominator WordRange.exchange
+WordRange.moments_of_vacuum WordRange.outside""".split()
 
 
 def ensure(test, why):

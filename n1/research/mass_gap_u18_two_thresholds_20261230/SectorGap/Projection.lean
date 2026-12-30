@@ -66,13 +66,15 @@ theorem read_closed_cut (K : T.U.Calculus) (t : ℝ) :
     refine ⟨measurable_one.indicator
       (measurableSet_Icc.preimage (show Measurable fun p : E4 => p 0 by fun_prop)), 1, ?_⟩
     intro p
-    by_cases hp : p 0 ∈ Icc (0 : ℝ) t <;> simp [g, hp]
+    unfold g
+    rw [Set.indicator_apply]
+    split <;> simp
   apply CalculusLaws.op_ext
   intro v
   rw [K.measure _ bg, K.measure _ b]
   have co : ∀ᵐ p ∂K.μ v, p ∈ forwardCone := by rw [ae_iff]; exact K.support v
   refine integral_congr_ae (co.mono fun p hp => ?_)
-  simp [g, f, hp.1]
+  simp only [g,f,Set.indicator_apply,Set.mem_setOf_eq,Set.mem_Icc,hp.1,true_and]
 
 /-- Every vector is in the domain of the projection. -/
 theorem PhysicalGap.read {m : ℝ} (gap : PhysicalGap T m) (K : T.U.Calculus)

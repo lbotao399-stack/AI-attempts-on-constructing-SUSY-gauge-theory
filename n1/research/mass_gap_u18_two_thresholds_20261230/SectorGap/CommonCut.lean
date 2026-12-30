@@ -35,7 +35,8 @@ theorem cut_at_zero {d t : ℝ} (s : T.U.SpectrumIn (gapped d))
     refine ⟨measurable_one.indicator (measurableSet_Icc.preimage
       (show Measurable fun p : E4 => p 0 by fun_prop)),1,?_⟩
     intro p
-    by_cases hp : p 0 ∈ Icc (0 : ℝ) x <;> simp [hp]
+    rw [Set.indicator_apply]
+    split <;> simp
   rw [← read_closed_cut K t,← read_closed_cut K 0]
   apply CalculusLaws.op_ext
   intro v
@@ -47,11 +48,13 @@ theorem cut_at_zero {d t : ℝ} (s : T.U.SpectrumIn (gapped d))
   rcases hp with rfl | ⟨h,k⟩
   · simp [ht]
   · have high : t < p 0 := by
-      by_contra! le
-      have a := pow_lt_pow_left₀ (lt_of_le_of_lt le td) h (by decide : (2:ℕ) ≠ 0)
+      by_contra hno
+      have a := pow_lt_pow_left₀ (lt_of_le_of_lt (le_of_not_gt hno) td) h
+        (by decide : (2:ℕ) ≠ 0)
       have b : 0 ≤ spaceSq p := Finset.sum_nonneg fun _ _ => sq_nonneg _
       linarith
-    simp [not_le.mpr high,not_le.mpr (ht.trans_lt high)]
+    simp only [Set.indicator_apply,Set.mem_setOf_eq,Set.mem_Icc,not_le.mpr high,
+      not_le.mpr (ht.trans_lt high),and_false,if_false]
 
 theorem common_cut {m d : ℝ} (g : PhysicalGap T m)
     (future : T.U.SpectrumIn forwardCone) (s : T.U.SpectrumIn (gapped d)) (hd : 0 < d) :
