@@ -1,0 +1,3 @@
+'XuGap.OriginalActualMixedHeldLogPrice432.actual_mixed_log_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

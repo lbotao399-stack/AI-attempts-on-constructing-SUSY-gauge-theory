@@ -1,0 +1,3 @@
+'ActualU08RosterHeightCap432.actualPickedCovRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPickedHeightCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPickedPhysicalPfSum' depends on axioms: [propext, Classical.choice, Quot.sound]

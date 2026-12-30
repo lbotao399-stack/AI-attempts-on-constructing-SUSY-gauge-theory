@@ -1,0 +1,6 @@
+'XuGap.ActualTypedSeedBall851.actualChosenHalo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerImageCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerImageConnected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerHit' depends on axioms: [propext, Classical.choice, Quot.sound]

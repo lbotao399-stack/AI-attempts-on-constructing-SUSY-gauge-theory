@@ -1,0 +1,2 @@
+'ActualU08RosterHeightCap432.actualEffectiveKHermitianPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualEffectiveSameChirality' depends on axioms: [propext, Classical.choice, Quot.sound]

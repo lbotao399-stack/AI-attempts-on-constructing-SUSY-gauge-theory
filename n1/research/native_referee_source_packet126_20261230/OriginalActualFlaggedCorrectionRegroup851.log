@@ -1,0 +1,10 @@
+'XuGap.ActualFlaggedCorrectionOwner851.ownerOccurrenceCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.ownerOccurrenceDisjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRestoredNumeratorRegroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRestoredFactorialRegroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
