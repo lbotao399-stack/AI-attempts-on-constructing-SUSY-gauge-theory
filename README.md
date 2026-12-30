@@ -30,24 +30,20 @@ Each route is scored separately. Scores measure weighted proof obligations under
 
 ## Where things are
 
-The repository has five layers. Each one rests on the layer below it.
-
-| Layer | Place | Content |
-|---|---|---|
-| 1. Status | [`n1/milestones/`](n1/milestones/README.md), [`coordination/`](coordination/), [`COORDINATION.md`](COORDINATION.md) | milestone map, ledger and acceptance criteria; tasks and reviews. Credit is decided only by the ledger. |
-| 2. Article | [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639), `paper/` | the construction as one text, and the thirty steps of the proof with their status |
-| 3. Formal proof | [PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639), `formal/`; [`lean/`](lean/README.md) | Lean proofs. `lean/` is the older finite-lattice suite (`python3 -I -B lean/verify_lean_suite.py`) |
-| 4. Proof notes | [`n1/research/overlap_adjoint_20261205/`](n1/research/overlap_adjoint_20261205) | the complete written proofs of the adjoint overlap construction |
-| 5. Research record | [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: every research directory, grouped by topic |
-
-Everything else is history or a tool:
-
 | Place | Content |
 |---|---|
-| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md), [`docs/results_log.md`](docs/results_log.md) | signed log (append only), former result summaries |
-| [`docs/maintenance/`](docs/maintenance/README.md) | maintenance log and scripts, among them the generator of the research index |
-| [`docs/archive/`](docs/archive/2026-11-29/README.md), [`archive/dormant_routes/`](archive/dormant_routes/README.md) | closed pull requests (tags `archive/pr-N`), early documents, dormant routes |
-| [`research/`](research), [`one_loop_work/`](one_loop_work), `n1/*.md`, `n1/*.py` | calculations from before the present layout; paths are kept because proofs and hash pins refer to them |
+| `main` | everything: milestone map and ledger, all research packets, entry points, task registry; base branch for all work. A file on `main` is not an accepted result; credit is decided only by the ledger. |
+| branch `codex/n1-milestone-map-20261124` | former research branch (PR #8), merged into `main` on 25 November 2026; kept read-only for evidence links |
+| [`n1/research/INDEX.md`](n1/research/INDEX.md) | **start here for research**: one row per research directory with its title and source PRs (generated) |
+| [`n1/`](n1/README.md) | active $\mathcal N=1$ Wilson–Majorana and adjoint overlap calculations; `n1/milestones/` holds the map, ledger and catalog |
+| [`lean/`](lean/README.md) | kernel-checked Lean 4.19.0 formal verification suite (`python3 -I -B lean/verify_lean_suite.py`) |
+| [`archive/dormant_routes/`](archive/dormant_routes/README.md) | isolated dormant routes (`native_original` 25, `native_corners` 26, `#170` continuum flow) and deferred `n4/` & `mssm/` targets |
+| [`coordination/`](coordination/) | `tasks.json` (task registry), `project.json`, validator `manage.py`, reviews |
+| [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log (append only) |
+| [`docs/archive/early_documents/`](docs/archive/early_documents/README.md) | orientation and lecture text from November 2026. For current scores see the [milestone map](n1/milestones/README.md) |
+| [`docs/archive/2026-11-29/`](docs/archive/2026-11-29/README.md), [`2026-12-01/`](docs/archive/2026-12-01/README.md) | PR condensation archive (`archive/pr-N` tags) and dormant-route isolation record (`archive/branch/*` tags) |
+| [`docs/maintenance/`](docs/maintenance/README.md) | repository health view, B08 evidence index, maintenance log |
+| [`docs/results_log.md`](docs/results_log.md) | result summaries formerly in this README |
 
 Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATION.md](COORDINATION.md).
 
@@ -60,7 +56,7 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 
 ## Current priorities
 
-1. **Rigour and formalization of the construction** on the adjoint overlap route: complete proofs in this repository for every estimate, independent of the November 2026 manuscripts, and Lean proofs of the thirty steps.
+1. **Rigour and formalization of the construction** on the adjoint overlap route: complete proofs in this repository for every estimate, independent of the November 2026 manuscripts, and Lean proofs of the thirty steps ([PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639)).
 2. **One article** on the construction, 110 to 120 pages, for readers without a background in lattice or axiomatic field theory. Everybody maintains it.
 
 See [AGENTS.md](AGENTS.md). Work on the Wilson–Majorana route and on the mass gap continues under its [own ledger](n1/milestones/README.md).
