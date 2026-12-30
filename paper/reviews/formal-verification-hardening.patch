@@ -1,6 +1,6 @@
 --- a/formal/README.md
 +++ b/formal/README.md
-@@ -38,13 +38,21 @@
+@@ -38,13 +38,22 @@
  | `check.sh` | compiles chosen modules of that project and prints the errors |
  
  The upstream repository has no licence, so its text is not copied here. To read
@@ -16,7 +16,8 @@
 +The compilation helpers return a nonzero exit status on a failed build, including
 +a timeout. A failed single-module compile cannot be mistaken for a stale object.
 +Receipt generation checks the exact exported source tree, Lean and Mathlib pins,
-+and the axioms of the named step theorems. If a target theorem is named it also
++including the Lean source commit pinned by upstream tools/verify, and the axioms of
++the named step theorems. If a target theorem is named it also
 +checks that it proves `Paper.SuperYangMills` itself, without extra arguments.
 +These partial-step checks do not certify an end-to-end proof or a second kernel;
 +the three verification flags remain false until the full target is genuinely verified.
@@ -210,7 +211,15 @@
      {"assemble": assemble, "save": save}[sys.argv[1]](Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve())
 --- a/formal/receipt.py
 +++ b/formal/receipt.py
-@@ -14,23 +14,59 @@
+@@ -7,30 +7,70 @@
+ compiled and its axioms are read from Lean. The build, audit and second-kernel fields stay false
+ until the target theorem itself is proved, so partial results earn no verification points.
+ """
+-import filecmp, json, os, re, subprocess, sys, tempfile
++import filecmp, hashlib, json, os, re, subprocess, sys, tempfile
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
  sys.path[:0] = [str(HERE), str(HERE.parent / "paper")]
  import port, score
  
@@ -275,15 +284,30 @@
 +    wanted = port.PIN["lean"].rsplit(":", 1)[-1].removeprefix("v")
 +    if not re.search(r"\bversion " + re.escape(wanted) + r"(?:,|\s|$)", out.stdout):
 +        sys.exit("unexpected Lean binary: " + out.stdout.strip())
++    githash = subprocess.run(["lake", "env", "lean", "--githash"], cwd=project, env=env,
++                             check=True, capture_output=True, text=True).stdout.strip()
++    if githash != port.PIN["lean_githash"]:
++        sys.exit("unexpected Lean source commit")
  
  
  def statement(root, env):
-@@ -64,15 +100,23 @@
+@@ -59,20 +99,33 @@
+ def main():
+     root = Path(sys.argv[1]).resolve()
+     project = root / "project"
++    source_digest = score.formal_digest()
++    claims_path = HERE.parent / "paper/claims.json"
++    dictionary_path = HERE.parent / "paper/dictionary.md"
++    claims_digest = hashlib.sha256(claims_path.read_bytes()).hexdigest()
++    dictionary_digest = hashlib.sha256(dictionary_path.read_bytes()).hexdigest()
+     differ = same_tree(root)
+     if differ:
          sys.exit("project tree differs from the repository: " + ", ".join(differ[:5]))
      env = dict(os.environ, ELAN_HOME=str(root / "elan"), LEAN_NUM_THREADS=os.environ.get("THREADS", "64"),
                 PATH=f"{root / 'elan/bin'}:{os.environ['PATH']}")
+-    claims = json.loads((HERE.parent / "paper/claims.json").read_text())
 +    check_pins(project, env)
-     claims = json.loads((HERE.parent / "paper/claims.json").read_text())
++    claims = json.loads(claims_path.read_text())
      named = {t: s["lean"]["module"] for s in claims["steps"] if s["lean"] for t in s["lean"]["theorems"]}
      target = claims["target"]
 +    if target["theorem"]:
@@ -293,7 +317,8 @@
      modules = sorted(set(named.values()) | {target["module"], target["tests"]})
      built = subprocess.run(["lake", "build", *modules], cwd=project, env=env, capture_output=True, text=True)
      if built.returncode:
-         sys.exit(built.stdout[-3000:])
+-        sys.exit(built.stdout[-3000:])
++        sys.exit((built.stdout + built.stderr)[-3000:])
      audit = root / "Audit.lean"
 -    audit.write_text("".join(f"import {m}\n" for m in modules) + "".join(f"#print axioms {t}\n" for t in named))
 +    target_check = (f"example : {target['definition']} := {target['theorem']}\n"
@@ -303,6 +328,26 @@
      out = subprocess.run(["lake", "env", "lean", str(audit)], cwd=project, env=env, capture_output=True, text=True)
      text = re.sub(r"\s+", " ", out.stdout)
      found = {t: re.split(r",\s*", ax) for t, ax in re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", text)}
+@@ -82,7 +135,18 @@
+     bad = {t: ax for t, ax in found.items() if not set(ax) <= score.AXIOMS}
+     if bad:
+         sys.exit(f"unexpected axioms: {bad}")
+-    receipt = {"source": score.formal_digest(), "theorems": found, "statement": statement(root, env),
++    st = statement(root, env)
++    # A build is not allowed to rewrite any verified source or its manifest.
++    differ = same_tree(root)
++    if differ:
++        sys.exit("project tree changed during verification: " + ", ".join(differ[:5]))
++    check_pins(project, env)
++    if (score.formal_digest() != source_digest or
++        hashlib.sha256(claims_path.read_bytes()).hexdigest() != claims_digest or
++        hashlib.sha256(dictionary_path.read_bytes()).hexdigest() != dictionary_digest):
++        sys.exit("formal sources or statement metadata changed during verification")
++    receipt = {"source": source_digest, "claims_sha256": claims_digest,
++               "dictionary_sha256": dictionary_digest, "theorems": found, "statement": st,
+                "clean_build": False, "axiom_audit": False, "second_kernel": False}
+     (HERE / "receipt.json").write_text(json.dumps(receipt, indent=1) + "\n")
+     print(json.dumps({k: receipt[k] for k in ("theorems", "statement")}, indent=1))
 --- a/formal/setup.sh
 +++ b/formal/setup.sh
 @@ -2,8 +2,9 @@
@@ -317,7 +362,7 @@
  here=$(cd "$(dirname "$0")" && pwd)
  mkdir -p "$1"; root=$(cd "$1" && pwd)
  pin() { python3 -I -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])' "$here/upstream.json" "$1"; }
-@@ -16,11 +17,15 @@
+@@ -16,11 +17,16 @@
    git clone -q "$(pin repository)" "$root/upstream"
    git -C "$root/upstream" -c advice.detachedHead=false checkout -q "$(pin commit)"
  fi
@@ -332,11 +377,12 @@
  fi
  cd "$root/project"
 +[ "$(cat lean-toolchain)" = "$(pin lean)" ]
++[ "$(lean --githash)" = "$(pin lean_githash)" ]
  [ "$(python3 -I -c 'import json; print([p["rev"] for p in json.load(open("lake-manifest.json"))["packages"] if p["name"]=="mathlib"][0])')" = "$(pin mathlib)" ]
  lake exe cache get
 --- /dev/null
 +++ b/formal/test_tools.py
-@@ -0,0 +1,188 @@
+@@ -0,0 +1,191 @@
 +#!/usr/bin/env python3
 +"""Run isolated verification-tool regressions; fake tools test control flow, not Lean theorems."""
 +import json
@@ -447,7 +493,7 @@
 +        self.project.mkdir()
 +        binpath = self.root / "elan/bin"
 +        binpath.mkdir(parents=True)
-+        self.env = dict(os.environ, FAKE_BUILD="0", FAKE_LEAN="success", FAKE_LEAN_VERSION="4.32.0")
++        self.env = dict(os.environ, FAKE_BUILD="0", FAKE_LEAN="success", FAKE_LEAN_VERSION="4.32.0", FAKE_LEAN_GITHASH="fixture-hash")
 +        tools = {
 +            "lake": """#!/bin/sh
 +if [ "$1" = build ]; then
@@ -455,6 +501,7 @@
 +  exit "$FAKE_BUILD"
 +fi
 +if [ "$2" = printenv ]; then echo fixture-path; exit 0; fi
++if [ "$2" = lean ] && [ "$3" = --githash ]; then echo "$FAKE_LEAN_GITHASH"; exit 0; fi
 +if [ "$2" = lean ]; then printf 'Lean (version %s, fixture)\\n' "$FAKE_LEAN_VERSION"; exit 0; fi
 +exit 2
 +""",
@@ -510,7 +557,7 @@
 +        self.assertFalse(self.dest.exists())
 +
 +    def test_binary_and_manifest_pins(self):
-+        pin = {"lean": "leanprover/lean4:v4.32.0", "mathlib": "fixture-revision"}
++        pin = {"lean": "leanprover/lean4:v4.32.0", "mathlib": "fixture-revision", "lean_githash": "fixture-hash"}
 +        (self.project / "lean-toolchain").write_text(pin["lean"] + "\n")
 +        manifest = self.project / "lake-manifest.json"
 +        manifest.write_text(json.dumps({"packages": [{"name": "mathlib", "rev": pin["mathlib"]}]}))
@@ -518,6 +565,8 @@
 +            receipt.check_pins(self.project, self.env)
 +            with self.assertRaises(SystemExit):
 +                receipt.check_pins(self.project, dict(self.env, FAKE_LEAN_VERSION="4.31.0"))
++            with self.assertRaises(SystemExit):
++                receipt.check_pins(self.project, dict(self.env, FAKE_LEAN_GITHASH="wrong"))
 +            manifest.write_text(json.dumps({"packages": [{"name": "mathlib", "rev": "wrong"}]}))
 +            with self.assertRaises(SystemExit):
 +                receipt.check_pins(self.project, self.env)
@@ -525,3 +574,13 @@
 +
 +if __name__ == "__main__":
 +    unittest.main()
+--- a/formal/upstream.json
++++ b/formal/upstream.json
+@@ -9,5 +9,6 @@
+   ],
+   "adapted": {
+     "YM/CF/Index/Section/": "YM/CF/Cubes/"
+-  }
++  },
++  "lean_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35"
+ }
