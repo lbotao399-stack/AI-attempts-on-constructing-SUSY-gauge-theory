@@ -1,4 +1,4 @@
-import Paper.Step03
+import Paper.Functional
 
 /-! # Gauge transformations and the lattice chiral rotation -/
 namespace Paper

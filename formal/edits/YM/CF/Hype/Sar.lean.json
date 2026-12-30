@@ -1,1 +1,2 @@
-{"upstream": "b256d070315699c3e1e26a752943b303b0cb81b03ab658524e8c75272ad60499", "result": "ac4eee136852509205c75c22998db1b50b3787b195f78a937a3569d26aa897ff", "edits": [[83, 105, 105, ",fun c U=>line_calm _ _ c _"]]}
+{"upstream": "b256d070315699c3e1e26a752943b303b0cb81b03ab658524e8c75272ad60499", "result": "296b39a29ca01b2a10d344d0b58398d4d5126841625fc95d4eb64a3a8cc1ca16", "edits": [[83, 105, 105, ",fun c U=>line_calm _ _ c _"],
+ [112, 164, 164, ",fun i c=>Subtype.ext (Xg.calm c i.1)"]]}

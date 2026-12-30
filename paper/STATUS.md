@@ -1,28 +1,28 @@
 # Referee-readiness score
 
-**38.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**39.03 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
 | T | Steps proved in Lean | 30 | 7.00 | 7 of 30 |
 | E | Target theorem proved in Lean | 15 | 0.00 |  |
 | S1 | Target file compiles | 2 | 2.00 |  |
-| S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 272 lines |
+| S2 | At most 60 definitions and 600 lines | 3 | 3.00 | 60 definitions, 279 lines |
 | S3 | Docstring and dictionary entry for each | 2 | 2.00 |  |
-| S4 | At least eight tests of the definitions | 3 | 3.00 | 14 tests |
+| S4 | At least eight tests of the definitions | 3 | 3.00 | 15 tests |
 | V1 | Clean build from pinned sources | 4 | 0.00 |  |
 | V2 | Axiom audit | 3 | 0.00 |  |
 | V3 | Second kernel | 3 | 0.00 |  |
 | A1 | Article compiles | 3 | 3.00 |  |
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
-| A4 | At most 30 pages | 2 | 2.00 | 13 pages |
+| A4 | At most 30 pages | 2 | 2.00 | 9 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
 | O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 1.00 | 6 of 30 |
+| R1 | Steps accepted by another model family | 5 | 1.17 | 7 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 0.00 |  |
 | R3 | No open objection | 2 | 0.00 |  |
 
@@ -38,7 +38,7 @@
 | 08 | Small fields | no | no |
 | 09 | Large fields | no | no |
 | 10 | One complete step | no | no |
-| 11 | The gluino mass stays zero | yes | no |
+| 11 | The gluino mass stays zero | yes | yes |
 | 12 | Coupling flow | no | no |
 | 13 | All scales | no | no |
 | 14 | Cutoff limit | no | no |
