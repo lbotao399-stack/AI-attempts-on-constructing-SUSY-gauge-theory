@@ -1,0 +1,8 @@
+# Second native target interface batch, 30 December
+Exact source checks against agent strict Lean 4.32 reported SHA256. These are actual target-linked conditional consequences, not full native reconstruction, not new T/E/V credit. Actual target definitions remain unchanged across the cited author revisions; only the latticeField docstring changed.
+- Step19: exact momentum expectation forward cone from Supersymmetry.algebra; directional translation generator covariance, complex linear directional derivative, full Lorentz component relation, dense domain and vacuum momentum zero, symmetric/closable direction operators.
+- Step20: actual smeared field, finite word and polynomial adjoint and closability; typed LinearPMap graph closure and closed weak adjoint relation.
+- Step28: literal charge pair closability and Hilbert maximal-adjoint inclusion, exact weak-current uniqueness, constructed nonvacuous compact smooth IsChargeSequence, same z,y determines Q and Qstar.
+- TargetSourceQuantifiers: exact support-local Schwinger equality, sector integrability assembly, canonical positive-scale Schwartz dilation and equivalence of all-rescaling quantifier.
+- PaperActualStep05NormalizedTwoFit432: actual compensated expectation; denominator floor from Delta nonzero, explicit normalized two-fit bound and same-cutoff reflected limit. The analytic two-fit and auxiliary reflection positivity hypotheses are still the actual physical proof.
+- PaperActualRaw26Reduction432: exact 20 declarations, raw antisymmetric 66→26 literal source reduction, compact support counting, retained reference source seminorm, one common diagonal under actual uniform bounds. No microscopic pointwise estimate asserted.

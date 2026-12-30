@@ -303,6 +303,71 @@ lemma actual_tuple_box_count {N : ℕ+} {k : ℕ} (R : Finset (Fin k → Lattice
     omega
   rw [hA, ← pow_mul] at hc
   exact hc
+lemma actual_position_box_volume {N : ℕ+} {k : ℕ} (R : Finset (Fin k → Lattice N)) (a M : ℝ)
+    (ha : 0 < a) (hM : 0 ≤ M)
+    (hR : ∀ x ∈ R, ∀ j i, |position a (x j) i| ≤ M) :
+    a^(4*k) * (R.card:ℝ) ≤ (2*M+3*a)^(4*k) := by
+  let m := ⌈M/a⌉₊
+  have hm : M/a ≤ (m:ℝ) := Nat.le_ceil _
+  have hm' : (m:ℝ) < M/a + 1 := Nat.ceil_lt_add_one (div_nonneg hM ha.le)
+  have hbox : ∀ x ∈ R, ∀ j i, -(m:ℤ) ≤ (x j i).valMinAbs ∧ (x j i).valMinAbs ≤ (m:ℤ) := by
+    intro x hx j i
+    have h := hR x hx j i
+    change |a * ((x j i).valMinAbs : ℝ)| ≤ M at h
+    rw [abs_mul, abs_of_pos ha] at h
+    have h' : |((x j i).valMinAbs : ℝ)| ≤ M/a := (le_div_iff₀ ha).2 (by simpa [mul_comm] using h)
+    have hb := abs_le.mp (h'.trans hm)
+    exact ⟨by exact_mod_cast hb.1, by exact_mod_cast hb.2⟩
+  have hc : (R.card:ℝ) ≤ (2*(m:ℝ)+1)^(4*k) := by
+    exact_mod_cast actual_tuple_box_count R m hbox
+  have hmA : a * (m:ℝ) ≤ M+a := by
+    have hh := mul_le_mul_of_nonneg_left hm'.le ha.le
+    rw [mul_add, mul_comm a (M/a), div_mul_cancel₀ _ ha.ne',mul_one] at hh
+    exact hh
+  calc
+    _ ≤ a^(4*k) * (2*(m:ℝ)+1)^(4*k) := mul_le_mul_of_nonneg_left hc (pow_nonneg ha.le _)
+    _ = (a*(2*(m:ℝ)+1))^(4*k) := by rw [mul_pow]
+    _ ≤ _ := by
+      apply pow_le_pow_left₀ (by positivity)
+      linarith only [hmA]
+/-- The actual marked smeared source estimate is naturally a finite continuous
+Schwartz seminorm. No microscopic pointwise absolute mass is assumed here. -/
+lemma latticeCorrelation_test_dist_seminorm {N : ℕ+} (a β : ℝ) (c : SU2 → ℝ) (Z : Matrix Field Field ℂ)
+    {k : ℕ} (l : Fin k → Field) (p : Seminorm ℂ 𝓢(Fin k → Space,ℂ))
+    (f g : 𝓢(Fin k → Space, ℂ))
+    (hp : ‖latticeCorrelation (N:=N) a β c Z l (f-g : 𝓢(Fin k → Space,ℂ))‖ ≤ p (f-g)) :
+    dist (latticeCorrelation (N:=N) a β c Z l f) (latticeCorrelation (N:=N) a β c Z l g) ≤ p (f-g) := by
+  rw [dist_eq_norm,latticeCorrelation_test_sub]
+  exact hp
+/-- A genuine retained finite birth carries finite coefficient rows and their
+actual sampling sites; its exact comparison to the microscopic source is the
+analytic marked-difference input, not an assumed limit. -/
+theorem actual_finite_reference_seminorm {N : ℕ+} {J : Type*} [Fintype J]
+    (a β : ℝ) (c : SU2 → ℝ) (Z : Matrix Field Field ℂ)
+    {k : ℕ} (l : Fin k → Field) (w : J → ℂ) (y : J → (Fin k → Space))
+    (p : Seminorm ℂ 𝓢(Fin k → Space, ℂ)) (C : ℝ)
+    (f : 𝓢(Fin k → Space, ℂ))
+    (hComparison : ‖latticeCorrelation (N:=N) a β c Z l f - ∑ j, w j * f (y j)‖ ≤ C * p f) :
+    ‖latticeCorrelation (N:=N) a β c Z l f‖ ≤
+      C * p f + (∑ j, ‖w j‖) * SchwartzMap.seminorm ℂ 0 0 f := by
+  let b : ℂ := ∑ j, w j * f (y j)
+  let z := latticeCorrelation (N:=N) a β c Z l f
+  have hB : ‖b‖ ≤ (∑ j, ‖w j‖) * SchwartzMap.seminorm ℂ 0 0 f := by
+    unfold b
+    apply (norm_sum_le _ _).trans
+    rw [Finset.sum_mul]
+    refine Finset.sum_le_sum fun j _ => ?_
+    rw [norm_mul]
+    exact mul_le_mul_of_nonneg_left (SchwartzMap.norm_le_seminorm ℂ f _) (norm_nonneg _)
+  change ‖z‖ ≤ _
+  have hTriangle : ‖z‖ ≤ ‖z-b‖ + ‖b‖ := by
+    calc
+      ‖z‖ = ‖z-b+b‖ := by rw [sub_add_cancel]
+      _ ≤ _ := norm_add_le (z-b) b
+  exact hTriangle.trans (add_le_add hComparison hB)
+#print axioms actual_finite_reference_seminorm
+#print axioms latticeCorrelation_test_dist_seminorm
+#print axioms actual_position_box_volume
 #print axioms actual_tuple_box_count
 #print axioms actualSupportMass_pointwise
 #print axioms latticeCorrelation_actual_support_sum
