@@ -1,0 +1,10 @@
+'ActualOriginalWardRead851.actualTwoDerivativeReadIndependent' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'ActualOriginalWardRead851.originalCSquare' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'ActualOriginalWardRead851.originalContactPPlus' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'ActualOriginalWardRead851.originalContactPMinus' depends on axioms: [propext, Classical.choice,
+ Quot.sound]
+'ActualOriginalWardRead851.oppositeContactZero' depends on axioms: [propext, Classical.choice,
+ Quot.sound]

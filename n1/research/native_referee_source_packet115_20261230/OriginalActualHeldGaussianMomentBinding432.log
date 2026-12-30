@@ -1,0 +1,9 @@
+'XuGap.OriginalActualHeldGaussianMomentBinding432.real_comparison_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldGaussianMomentBinding432.actual_higher_score_same_Gaussian_LTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldGaussianMomentBinding432.actual_selected_marginal_score_LTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

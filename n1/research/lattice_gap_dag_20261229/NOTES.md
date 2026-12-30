@@ -53,6 +53,7 @@
   each group needs. Only `final_of_leaves` joins them: all leaves for one choice of the data.
 - **`FreeLimit`** used one label for the field at a small scale. The notes use a sum of labels on derivatives of the test function. The leaf is now `FreeLimitLevel`, in
   the form of the notes; `freeLimit_of_level` proves the old text from it, with `Derivatives`.
+  Neither is a hypothesis of the final theorems any more: `SectorFreeLimit` gives what they were used for (`null_from_sectors`).
 - **Differences found by comparing each leaf with the notes** (`CONSISTENCY.md`). `PointFunctions`, `Rotations`, `SeparatedWords` lacked the premise of the notes that the
   vacuum energy is zero. `EuclideanWard` spoke about labels that are no lattice field. `MassZero` contained a statement about the bare plus bilinear that no note has;
   it was a leaf of its own for some time and is not needed any more (next point). `EnergyRemainder` was about free data; its content is now a clause of `EuclideanExpansion`.

@@ -1,0 +1,6 @@
+'XuGap.ActualRepairColorWord851.gapWordRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.openGapPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.ZopenPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.cycPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.openLawGapIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.cycLawGapOpen' depends on axioms: [propext, Classical.choice, Quot.sound]

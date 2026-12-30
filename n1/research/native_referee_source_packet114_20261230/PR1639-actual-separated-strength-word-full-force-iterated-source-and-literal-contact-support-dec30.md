@@ -1,0 +1,25 @@
+# Actual separated target field words from iterated full gauge-force marks
+
+This extends the exact single strength-gluino force calibration (19:46:39, B7 accepted) to arbitrary FIXED ordered finite strict-half words and exhibits the true finite contact support when their raw read lists meet. It stays within the actual finite auxiliary reflected heat law and its original smooth complete half source; not a continuum contact reconstruction.
+
+Take a finite ordered word of literal target labels (centered chiral gluino bilinears and strength-gluino components). Each strength label l has actual odd fine root x_l, distinct directions i_l,j_l, genuine plaquette test φ_l=ReTr P_l, and designated actual first stored link e_l=(x_l,i_l). The entire actual weak/held smooth word lies in a strict half, and boundary g is held. All original gauge-frame adjustments and local contact/source conventions are part of the actual amplitude. For a specified color assignment a_l, choose actual left Lie generator iσ_{a_l} and L_l its derivative on e_l. At the unique first occurrence,
+  L_l φ_l=-2 F_{a_l}(P_l)
+exactly, as proved in the preceding note. Let F_0 be the actual ordered product of the corresponding raw centered gluino slots and all other literal bilinear factors, in the original word order. Scalar field-strength coefficients commute with the exterior slots; no odd-slot permutation is made.
+
+For each actual finite corrected Euler roster tuple I define the full iterated force amplitude
+ C_I(a_1,...,a_r)=int [prod_l φ_l] (L_r...L_1)[W_+(x,g) A_I(F_0;x,g)] dx.
+This is the ACTUAL complete product derivative, so every differentiated scalar weight, heat matrix, raw transport, gauge-frame and source/contact factor is included. It is neither a product of separate action forces nor a normalized density derivative. At fixed regulator all smooth factors and derivatives are finite. Haar invariance gives, successively in the actual indicated order,
+ C_I=(-1)^r int W_+ A_I(F_0) [L_1...L_r(prod_l φ_l)] dx.
+The order reverses; this is exact even if some L_l do not commute. No Borel selection predicate is differentiated.
+
+If the complete raw plaquette read lists of distinct strength occurrences are disjoint (or merely each designated e_l belongs to no other's test read), every L_l can hit only its own φ_l. Thus the differentiated product is exactly prod_l L_l φ_l=(-2)^r prod_l F_{a_l}(P_l), and C_I=2^r B_I(prod_l F_{a_l}(P_l) F_0). Sum the actual assigned colors for all r strength labels BEFORE using the reflected complex Gram. This gives exactly
+ C_I,total=2^r B_I(W),
+where W is the full original ordered physical target field word with all strength/gluino and bilinear labels. This equality holds for every tuple I, preserving genuine odd parity and actual reflected lower-first convention. For words W and W' with r,r' strength factors, the same actual reflected numerator obeys
+ G(C_W,C_W')=2^(r+r') G(W,W'),
+and with an unmarked word G one obtains the exact factor 2^r. Both matrices are PSD when the true invariant contracted words are used, and the ordinary Cauchy-Schwarz bound follows. No positivity assigned to individual uncontracted color words.
+
+## Exact finite contact terms
+
+For overlapping raw plaquette reads do not use the factorized product identity. Ordinary repeated product rule produces a sum indexed by assignments of the r labelled derivative EVENTS to the r test factors. A factor receiving multiple derivatives retains those operators in the composition order inherited from L_1...L_r. There are at most r^r assignments before zero terms. The assignment l→l is the displayed desired field-strength product. Every other assignment has at least one occurrence l assigned to a different test k, and can be nonzero only if the true designated stored link e_l occurs in that actual plaquette read P_k. The exact support is the genuine incident raw fine link stencil; no new arbitrary long source connection is declared. If multiple link occurrences occur due periodic identification, each actual word occurrence is differentiated with its true forward/inverse sign. These contact terms are explicit derivatives of the same original gauge test polynomials, with all exterior gluino slots still in their original order. There is no hidden division by a cutoff or gauge vacuum. True separated continuum profiles with a fixed positive margin have disjoint literal reads at sufficiently fine mesh; at coincident profiles the contact terms must be retained, not discarded. This is a finite contact dictionary, not a proof of renormalized coincident limits.
+
+The finite corrected Euler complete-operator convergence passes the above identities via their derivative-test right hand sides to the actual continuous auxiliary heat source at each fixed regulator. If the genuine own auxiliary vacuum is positive, normalize all complete numerators by it once. The full original marked hierarchy must still handle retained source descendants and source normalization; no uniform arbitrary-word norm estimate, physical overlap equality, nonzero Fλ norm, or supersymmetry Ward algebra is inferred.

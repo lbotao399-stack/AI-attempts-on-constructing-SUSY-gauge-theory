@@ -1,0 +1,7 @@
+'XuGap.ActualPredictorTrueMean851.qvecSphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.normalizedNearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.actualAvgNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.actualMeanChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.actualObjectiveGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.actualUniqueMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPredictorTrueMean851.actualSuccessfulMeanGap' depends on axioms: [propext, Classical.choice, Quot.sound]

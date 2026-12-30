@@ -5,7 +5,7 @@ import PositiveMass.Strict
 # The same leaves give the theorem with strictly positive gluino masses
 
 Upstream's package `mass_gap_d01_ordered_mass_comparison_20261230` [#2045] proves `LatticeGap.Final ↔ PositiveMass.StrictFinal` (`PositiveMass.strict_final`). `StrictFinal` is `Final` for a trajectory
-with bare gluino mass `> 0` on every lattice. So the open leaves at gluino mass 0 are also enough for positive masses. The number of open leaves stays the same, 32.
+with bare gluino mass `> 0` on every lattice. So the open leaves at gluino mass 0 are also enough for positive masses. The number of open leaves stays the same, 30.
 -/
 
 noncomputable section

@@ -1,0 +1,25 @@
+# Original quarter-current and chosen polynomial label lift: strict native receiver receipt
+
+All six source files are independent donors (not author graph imports) under /workspace/scratch/8020d1d0ddba/t06-uv20/quarter2133/. Each exact final file compiled with the pinned Lean 4.32.0 toolchain and pinned Mathlib package object paths. Command environment: LEAN_PATH=<donor dir>:$(printf '%s:' <referee-exact/run/project>/.lake/packages/*/.lake/build/lib/lean), LEAN_NUM_THREADS=1; compiler <referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean> -DwarningAsError=true --trust=0 -o <file>.olean <file>.lean. All final exits 0, no warnings, 19 audited declarations depend only on propext, Classical.choice, Quot.sound. No sorry or extra axioms. Not a replay of upstream original Lean 4.19 graph.
+
+| Source | Source SHA256 | Log | Log SHA256 | PASS |
+|---|---|---|---|---:|
+| OriginalQuarterCurrentReceiver.lean | 89d4c3136ee1655ffd0703ec23510aa4d2164e63c92113c5525224cf5623d780 | original-quarter-current-receiver-replay.log | bfe2c78710dc5d48ee0a6ed721f336d34a5e341cec7dd4f6c452c1f5d59434d0 | 2 |
+| OriginalQuarterFiniteOrder.lean | 68c6f3aca61b93fc7edbf40725dc4d9d4bb10d754f941650e51e332ffddb7459 | original-quarter-finite-order-replay.log | a2b352748bb2030adc989113fa0dd5fd162c5395cad749bc1062b93011f052d3 | 3 |
+| OriginalFilteredLiftReceiver.lean | 220197539a62f08eeae596d5f8f35a800c9836785dc98427dc29c5b82174af07 | original-filtered-lift-receiver-replay.log | a22295314a7458bbe14fb2898d1f4b22f6cf469ed06a83a1a73236fb46061971 | 6 |
+| OriginalOddNullSpinorBlock.lean | 41eb489e6917ec05c66c8ed0b6778adc43b7dcf0fe284b8bda82252d35f62706 | original-odd-null-spinor-block-replay.log | 508c048023b7a5109cb1dd9bc2ad6c3402f8cc958ad6d5c222fdbe987e89eb49 | 4 |
+| OriginalFilteredLiftRead.lean | 66c6b6170988c12ec4aebec86855441ef25ffe902c72ed4dec0d1c4c89dc1afb | original-filtered-lift-read-replay.log | 5ad6e31e67c9df7e483abe9d27e289a5accb9162ff6587e9a7e7ae576b8b2514 | 2 |
+| OriginalCenteredWordNullReceiver.lean | 79ca4bc0d1dc7227e149fa7e8633c361a86e185374a882e2cd460076ff7cbd65 | original-centered-word-null-replay.log | 41aa3cbf3985854e171573107f8edea822c3593737de9f15b9a1efdaaa5134f3 | 2 |
+
+QuarterCurrent receiver takes actual equivariant invertible coefficient map or independent zero-kernel odd injection. Finite order receiver uses geometric sum invertibility in the limit without normality. Filtered receiver constructs arbitrary algebraic direct-sum block action, exact filtration, finite-support polynomial matrix coefficients, and raw central parity. Odd-null receiver gives exact SL2×SL2 standard left spinor (central −1; polynomial entries) and even trivial block (central +1; constant polynomial). Read receiver proves global physical intertwining from block read identities; null blocks are invisible. Centered-word receiver proves finite ordered spectator own-mean expansion in both directions for one linear source, without commuting noncommutative factors, so full centered zero word kernel is distinct from ordinary null modulo a scalar.
+
+Actual original mathematical reentry proofs, each scoped to chosen same-law maps, not arbitrary old data, are separately frozen and independently narrow peer accepted:
+- PR2133-actual-original-quarter-covariant-renormalization-and-exact-odd-current-registered-source-reentry-dec30.md
+- PR2133-original-actual-angular-finite-lift-identity-and-reflected-leaf-noncircular-receiver-dec30.md
+- PR2133-original-chosen-Moves-polynomial-filtered-lift-with-exact-raw-null-parity-dec30.md
+- PR2133-original-actual-centered-full-word-vanishing-null-common-mean-source-dec30.md
+
+No claim that original upstream QuarterCovariant/QuarterCurrent/LatticeRotations leaves are natively discharged; actual analytic source, exact finite block representation choice and original typed attachment remain separate. No changed doubled regulator identification or gate promotion. The native receiver's hypotheses have a mathematical same-original-law construction with the named lower source input, not a proof of arbitrary originally frozen Ops.
+
+## Addendum: actual odd-null coordinate existence (22 total)
+`OriginalEvenNullRealization.lean` SHA256 7e02eed0288af037bd85b379a4742bf00345d6de586ec8d29c75cab58dba5ff5; `original-even-null-realization-replay.log` SHA256 01396c4357ebb6a712efdf67019096c3b0e9fb5f928afd002f989116f0cfeb5a. Same exact compiler and flags, EXIT0, three standard-axiom reports. Proves `odd_irrep_dimension_even`, `pair_coordinates_of_even_dim` and `odd_null_action_exists`. Unlike prior supplied Weyl coordinate receiver, this constructs an actual finite-basis linear equivalence to a direct sum of Weyl pairs for any even-dimensional complex null increment, then a genuine polynomial group action with raw central −1. Thus all downstream raw odd-null parity after the named original free dimension equality is native. The representation decomposition/canonical actual chosen physical quotient and its common analytic source remain mathematical inputs, not natively asserted.

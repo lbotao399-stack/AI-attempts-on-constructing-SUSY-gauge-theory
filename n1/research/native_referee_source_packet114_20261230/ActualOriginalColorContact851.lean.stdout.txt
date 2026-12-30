@@ -1,0 +1,3 @@
+'ActualOriginalColorContact851.repeatedGeneratorZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOriginalColorContact851.sameColorTraceTermZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOriginalColorContact851.colorTraceZero' depends on axioms: [propext, Classical.choice, Quot.sound]

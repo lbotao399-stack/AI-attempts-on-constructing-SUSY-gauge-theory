@@ -23,6 +23,7 @@ import LatticeDag.XiPair
 import LatticeDag.XiTransfer
 import LatticeDag.Witness.Root
 import LatticeDag.Ordered.Root
+import LatticeDag.NullSectors
 
 /-!
 # `Final` from the leaves
@@ -36,7 +37,7 @@ must not be asked of every choice: a choice with the charge zero would refute th
 the currents and the variations, and `Named` says that `P.limit` has these names. `exists_named` gives such a `P.limit`, if the variations of null labels are null; `exists_chosen` does not.
 The operators `Q, Q̄` and the numbers `a, r, r̄` are still free after `Named`: `exists_named` leaves `a = 0`. The leaves about the charges fix them.
 
-The same holds for the other two parts of `P`. There is one renormalization `P.R`; `Derivatives`, `FreeLimitLevel`, `FieldEquations`,
+The same holds for the other two parts of `P`. There is one renormalization `P.R`; `Derivatives`, `SectorFreeLimit`, `FieldEquations`,
 `MassComparison` and the leaves about charges all speak of it. #1905 (`n1/research/one_renormalization_20261230`, Lemmas 1 and 2) makes such a map from the notes: the new labels of
 each dimension are normalized at an own small scale, chosen before the selections. `OneMap.Renorm` lists the conditions on the map; `Conventions` and `LatticeParity` are then theorems. That the limit theories have all fields is one leaf, `Derivatives`.
 And there is one trajectory `P.tr`: its couplings and periods must serve `Grid`, the zero vacuum energy and the leaves about `ξ` together.
@@ -120,7 +121,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (D : BoundsSplit.Notes P.tr)
     (bounds : BoundsLeaves D)
     {n : FieldNodes.Names} (leaves : FieldLeaves P E D n) (adjoint : FieldNodes.AdjointIsReflection E D) (closed : FieldNodes.ClosedLeaves)
-    (free : FieldNodes.FreeLimitLevel P E) (equations : FieldNodes.FieldEquations P E)
+    (equations : FieldNodes.FieldEquations P E)
     (v : VacuaLeaves)
     (constant : Xi.ConstantPair) (ward : Xi.LocalWard) (torus : Xi.TorusSum) (shell : Xi.ShellLimit)
     (chosen : FieldNodes.Chosen P E) (sectors : FieldNodes.SectorFreeLimit P)
@@ -162,11 +163,13 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
   have xi := Xi.xi_of_lower X tie (Xi.clauses_of_nodes fo lo lr su mu an st cu ro) (Xi.pairLower_of_leaves x.pair)
     (Xi.periodicFunctional_of_leaves fields closed chosen words x.pair plain.massZero (OneMap.latticeParity_of_covariant X renorm.periodic parity) x.bound x.limits x.loc x.null x.same)
     (Xi.auxiliaryTransfer_of_leaves constant ward torus shell) (Xi.plus_of_name named name renorm.plus) sy Xi.Pair.twoPointIsXi
+  have di := Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum
   obtain ⟨tr, R, w, hw, h⟩ := existence_with P (fun _ => True) (BoundsSplit.selection_of_leaves b)
-    (Sectors.disintegration_of_leaves v.lorentz v.central v.fibres v.charges v.vacuum)
+    di
     (Sectors.sectorExpansion_of_leaves v.localization v.products v.point v.form)
     (Sectors.sectorContinuation_of_leaves v.smearing v.dense v.tube) (LatticeMap.vacuumNonzero _) tie
-    (FieldNodes.nullFields_of_leaves fields closed chosen (FieldNodes.freeLimit_of_level fields.points fields.der fields.refl free)) fo energy lo lr su mu an st cu ro
+    (FieldNodes.null_from_sectors sectors energy fun s => have en := energy s
+      di _ (fo s).1 (lr s en).1 (su s en).1 ⟨(fo s).2, lo s en, (lr s en).2, (su s en).2, st s en⟩) fo energy lo lr su mu an st cu ro
     (Ring.expansion_of_leaves _ r.euclidean products)
     (Ring.ring_of_leaves _ fo lr su la mu cu inj constantPair r.exact
       (NeutralExp.neutralExpansion_of_leaves r.euclidean tie fo lr mu inj products constantPair) average) xi
@@ -195,7 +198,6 @@ structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (D : BoundsSpl
   bounds : BoundsLeaves D
   fields : FieldLeaves P E D n
   adjoint : FieldNodes.AdjointIsReflection E D
-  free : FieldNodes.FreeLimitLevel P E
   equations : FieldNodes.FieldEquations P E
   chosen : FieldNodes.Chosen P E
   sectors : FieldNodes.SectorFreeLimit P
@@ -229,7 +231,7 @@ theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energ
         BoundsSplit.massless P.tr = BoundsSplit.massless (((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc') ∧ ∃ E D X n o, ProgrammePart P E D X n o) : Final := by
   obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
   obtain ⟨P, p', c', hp', hc', e, E, D, X, n, o, l⟩ := rest δ hδ hS p hp ch lower
-  exact final_of_leaves P E D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
+  exact final_of_leaves P E D l.bounds l.fields l.adjoint cl.closed l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
     l.sectors (choice_of_massless e (ch.sub hp' hc')) l.named l.name l.oddNames l.flux l.cons cl.real cl.wardReal l.charges l.ring cl.average X l.xi l.renorm o l.contact l.ordered
 
 /-- The closed leaves about the family of couplings. -/

@@ -118,8 +118,7 @@ theorem OpenLeaves.points (h : OpenLeaves P op D X n o) (choice : Energy.Choice 
     (s : SmoothPoints (P := P) ⟨opsOf op, G⟩) : SmallPoints P ⟨opsOf op, G⟩ n := by
   have a : Words P op o G := ⟨w, s⟩
   exact
-    { labels := fun c b => Recon.Quarter.labels_of_quarter choice g l w s (h.latticeRotations G a c b q.maps), der := h.derivatives G a, chess := Board.chessboard P _, free := h.freeLimitLevel G a
-      equations := h.fieldEquations G a }
+    { labels := fun c b => Recon.Quarter.labels_of_quarter choice g l w s (h.latticeRotations G a c b q.maps), der := h.derivatives G a, chess := Board.chessboard P _ }
 
 /-- `SmallCluster` is not among the open leaves: it follows from `ExpansionBound` (`Recon.smallCluster`). -/
 theorem cluster_of_expansion {G : Selection P.R → Points} {t : Selection P.R → Mixture} (l : SmallLattice P op D X n o) (w : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
@@ -157,7 +156,8 @@ theorem OpenLeaves.after (h : OpenLeaves P op D X n o) (choice : Energy.Choice P
       { outer := outer, loc := h.periodicDerivative G t a, null := h.nullInP G t a, same := h.sameExpansion G t a, stress := h.stressWard G t a
         spin := spin, square := h.rSquareHalf G t a, half := h.halfMultiplet G t a, act := act
         small := cluster, running := h.runningWitness G t a, charge := h.latticeCharge G t a
-        frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a }
+        frame := h.shortDistanceFrame G t a, notClosed := notClosed, expand := h.expansionBound G t a, sectors := h.sectorFreeLimit G t a
+        equations := equations_of_frame (P := withLimit P t) (E := ⟨opsOf op, G⟩) f' closed.closed c (h.shortDistanceFrame G t a) }
 
 /-- **`Final` from the open leaves.** The open leaves are the fields of `est` and of `OpenLeaves`. All other hypotheses fix the data: the lattices (`lat`), the partition functions on the complex disk
 (`S`, `form`), the range of the coupling (`h0`, `hI`), and for almost every coupling a programme on a thinning with the conditions `Renorm` and `ListConditions` on its fields and names.

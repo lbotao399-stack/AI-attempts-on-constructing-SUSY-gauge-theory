@@ -1,0 +1,18 @@
+# Strict actual stationary flat alias source index (19:33–19:53 UTC Dec 30)
+
+All replays direct exact Lean4.32 warningAsError EXIT0, actual pinned Mathlib. Exact source and receipt filenames are listed below in the named source packets. Preserve terminal LF for SHA verification. Embedded prior roots have no repeated #print reports: only new counts below. Earlier packet110/111 already archived native graph, numerator, Jensen, signed resets, and actual stationary jet pricing. Mathematical actual stationary full strip and repaired target jets accepted before these finite native supplies.
+
+- OriginalActualAliasParseval432.lean, SHA 1d46a374396a4336010cb59414ef2ec4c6bd785f82dd145208982ec32c703ed7, PASS12 new, source pin 19:33:22; STRICT_LEAN432_ACTUAL_ALIAS_PARSEVAL_RECEIPT_DEC30.md.
+- OriginalActualBoxProbability432.lean, SHA 89f58ef1a9091f8aafb232136bced6f361dfec43ceb8d85e6e623864b51a13ae, PASS2 new, source pin 19:34:38; STRICT_LEAN432_ACTUAL_BOX_PROBABILITY_RECEIPT_DEC30.md.
+- OriginalActualBoxAliasMass432.lean, SHA a9c5ff6dc5aacc0c2e724c8e443b73eb867bfd4dbe113d52505c296b459e08cd, PASS7 new, source pin 19:39:24; STRICT_LEAN432_ACTUAL_BOX_ALIAS_MASS_RECEIPT_DEC30.md.
+- OriginalActualHistoryFilterMass432.lean, SHA 25d60b922a5536f84e502d1625bc693d3db5a002278a0ef90d6df2264f97a8af, PASS4 new, source pin 19:41:14; STRICT_LEAN432_ACTUAL_HISTORY_FILTER_MASS_RECEIPT_DEC30.md.
+- OriginalActualHistoryMetricGenerated432.lean, SHA 0bbdbcdde9d242968fff0c00ecc2f6eb897eb3d457479f9867d336cff3d5db0f, PASS2 new, source pin 19:42:09; STRICT_LEAN432_ACTUAL_HISTORY_METRIC_GENERATED_RECEIPT_DEC30.md.
+- OriginalActualPrincipalFilter432.lean, SHA c8d16562c3b406048ea68ddce2ce200ff9b407f9221eb9adec4e138291739fb9, PASS3 new, source pin 19:43:17; STRICT_LEAN432_ACTUAL_PRINCIPAL_FILTER_RECEIPT_DEC30.md.
+- OriginalActualPrincipalTail432.lean, SHA 3b5467c482fed176a4e2a89a6bca1492258deaf10254e7f7292ec37c00579612, PASS3 new, source pin 19:44:55; STRICT_LEAN432_ACTUAL_PRINCIPAL_TAIL_RECEIPT_DEC30.md.
+- OriginalActualPrincipalHistory432.lean, SHA 5425e99e0d698689236efc50318e34c0b888a96eba42392f47fb59dc528ce76f, PASS6 new, source pin 19:47:48; STRICT_LEAN432_ACTUAL_PRINCIPAL_HISTORY_RECEIPT_DEC30.md.
+- OriginalActualPrincipalHistoryProduct432.lean, SHA 7b9f2ab2a284e19526e1e55fc335735df16bddbb4dcd1781ad58473085289364, PASS5 new, source pin 19:51:12; STRICT_LEAN432_ACTUAL_PRINCIPAL_HISTORY_PRODUCT_RECEIPT_DEC30.md.
+- OriginalActualBarePrincipal432.lean, SHA f0511e4db8374c18f409e706deabd49a85542cda042502229e9365e8cba494be, PASS7 new, source pin 19:53:26; STRICT_LEAN432_ACTUAL_BARE_PRINCIPAL_RECEIPT_DEC30.md.
+
+Total 51 new distinct strict reports, not sum of all declarations embedded. Exact no-hMass stationary Jensen now generated, exact principal cumulative product lower and bare graph ratio bound. Final nonbare projected metric numerical synthesis in progress. No nonlinear W_hat, signed all-array source, or U1 gate grade claim.
+
+**Final native uniform nonbare metric floor PASS5 (19:56:39)**. Full reconstructed SHA39e0cfa70890ad8acf7551d1ca391a18fb9bb23f541f9fb6f201d41aa66bab77, source suffix `strict/OriginalActualStationaryFloor432-APPEND.lean` SHA b84189c76106521203da1e0fde6735d49043f827e405f86255d2cdd29ccb0bad, pin19:56:37; exact reconstruction and captured strict stdout `STRICT_LEAN432_ACTUAL_STATIONARY_FLOOR_RECEIPT_DEC30.md`. Actual w_s≥b_s/(1+b_s)>0; b_s=[exp(-4(m_s+1))(2/π)^(4m_s)]²/π⁴, actual centered nonzero p, variable ratio≥3 odd and order positive with true linear growth. This native theorem consumes no independent mass, filter or pole premise. Total now 56 distinct new reports. It does not prove W_hat positivity or the full signed nonlinear source. No grade claim.

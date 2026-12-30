@@ -13,12 +13,12 @@ They are closed statements, or they hold for all data with the conditions writte
 - **Other closed ones (9):** `ConstantPair`, `LocalWard`, `TorusSum`, `ShellLimit`, `FluxAtRealTime`, `WardAtRealTime`, `AverageClosed`, `AnalyticMoment`, `FamilyAnalysis`.
 - **For all admissible lattice data (5):** `GridTranslation D.raw`, `SeamTranslation D.raw`, `ReflectedIntegral`, `FluxNonneg`, `Chessboard` (its premises contain all it needs).
 
-## 2. Leaves about the data of the notes: 46
+## 2. Leaves about the data of the notes: 45
 
 | group | leaves | what the data must be |
 |---|---|---|
 | trajectory (1) | `Grid` | spacings `a₀/q`, periods that are cut into cells of side `2 m a₀`. In `final_of_lattices` the lattices are fixed as in the notes and `Grid` is a theorem |
-| fields (13) | `Contact`, `FilledCellsO`, `MassComparisonO`, `ReflectionPositiveO`, `ManyFieldsO`, `PointFunctions`, `Translations`, `Rotations`, `Derivatives`, `ReflectionPositivity`, `FreeLimitLevel`, `FieldEquations`, `SectorFreeLimit` | the ordered fields `o` of the notes, for each dimension normalized at an own interior level, all lower fields subtracted, with the averaged mean as scalar; `P.R`, `D.R` the plain fields that #1884 makes from them; `E` the limit of these fields |
+| fields (12) | `Contact`, `FilledCellsO`, `MassComparisonO`, `ReflectionPositiveO`, `ManyFieldsO`, `PointFunctions`, `Translations`, `Rotations`, `Derivatives`, `ReflectionPositivity`, `FieldEquations`, `SectorFreeLimit` | the ordered fields `o` of the notes, for each dimension normalized at an own interior level, all lower fields subtracted, with the averaged mean as scalar; `P.R`, `D.R` the plain fields that #1884 makes from them; `E` the limit of these fields |
 | small torus (8) | `SeparatedWordsO`, `EuclideanWardO`, `TwistedPair`, `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal`, `NullInP`, `SameExpansion` | as above; `X.R0` the coefficients of `D.R`, `X.Z` the factor of the plus bilinear, `X.d` in the window of MG Twisted pair (1). `SeparatedWordsO` and `EuclideanWardO` are about the large torus only |
 | currents and charges (9) | `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection`, `PowerDecay`, `LogLower` | `n` the supercurrents, the axial current and the variations of the notes; the numbers `a, r, r̄` and the operators `Q, Q̄` of `P.limit` |
 | ring (5) | `SpinTable`, `SquareNotClosed`, `InfinitesimalExact`, `EuclideanExpansion`, `NeutralExact` | nothing beyond the two groups before |

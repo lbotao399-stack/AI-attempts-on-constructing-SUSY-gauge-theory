@@ -25,7 +25,7 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
 | 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
 | 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyGrowth`, `EnergyNonneg` | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
-| 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `FreeLimitLevel`, `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
+| 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
 | 12 | The running of the coupling at short distance, in the continuum limit and in a finite box | `LogLower`; in the finite box `FluxFormula` | OA Running witness, Theorem 2 (19); in the box Trace action (16) |
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
 | 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` | MG Twisted pair (4), (10) |
@@ -45,7 +45,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 13 | `ExpansionBound`, `SmallCluster` |
 | new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
 
-The 26 leaves one by one, grouped by subject:
+The 25 leaves one by one, grouped by subject. `FreeLimitLevel`, the same statement as `SectorFreeLimit` for the vacuum of the whole theory, was one more. It is no hypothesis any more (`null_from_sectors`); the paper proof of `SectorFreeLimit` uses it, so there is one leaf less and not less physics:
 
 ## 1. Size of correlation functions on the large torus
 
@@ -66,8 +66,10 @@ The 26 leaves one by one, grouped by subject:
 | leaf | in words | place | what is missing |
 |---|---|---|---|
 | `Derivatives` | the derivative of a renormalized field is a renormalized field of the same map. The only place where "these are all fields" enters | OA Schedule derivatives (2), (8); #1905 Lemmas 1, 2 | that the new labels of each dimension can be normalized at one interior level for all selections (paper, open review) |
-| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory; proved up to dimension 7/2 (#1957), open from dimension 4 on | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0 |
+| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0. No separate leaf in the [open package](../lattice_gap_open_20261230): it follows there from `ShortDistanceFrame` and a count of free polynomials (#2121), and this estimate is needed for `ShortDistanceFrame` |
 | `Rotations` | the limit is invariant under all rotations, and the fields rotate as in the free theory. Needs vacuum energy zero | OA Schedule rotations, Theorem 3; Schedule symmetry, Theorem 2 | the irrelevance of the lattice axes |
+
+**Rule against a circle.** The note proves `ShortDistanceFrame` from the field equations. A proof of `ShortDistanceFrame`, `RotationsOnLabels` (or `LatticeRotations`), `Derivatives` or `WordRotationO` must not use the theorem `LatticeOpen.equations_of_frame`.
 
 ## 4. The vacuum energy is zero
 
@@ -95,8 +97,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FreeLimitLevel` | for two fields at a small scale the limit is that of free fields: only fields that vanish for free fields vanish in the limit | OA Schedule short distance, Theorem 1 (9) | asymptotic freedom, uniformly in period and cutoff |
-| `SectorFreeLimit` | the same in almost every vacuum | OA Schedule sectors §6 | two limits: the mean over the vacua (Theorem 1 above) and the variance (14), which is the same theorem for four fields. Upstream writes the reduction |
+| `SectorFreeLimit` | in almost every vacuum, for two fields at a small scale the limit is that of free fields: only fields that vanish for free fields vanish in the limit | OA Schedule sectors §6, from Schedule short distance, Theorem 1 (9) | asymptotic freedom, uniformly in period and cutoff. Two limits: the mean over the vacua (that Theorem 1) and the variance (14), which is the same theorem for four fields. Upstream writes the reduction |
 | `LogLower` | `⟨φ φ̄⟩` at distance `r` is a non-zero multiple of `r²/(log r)²` in our units | OA Running witness, Theorem 2 (19) | the running of the coupling in the continuum limit. It gives the anomaly |
 
 ## 6. Charges

@@ -1,0 +1,6 @@
+'OriginalQuarter.blockRot_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.chosenLift_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.chosenLift_rot_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.blockRot_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.chosenLift_rot_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.chosenLift_central_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

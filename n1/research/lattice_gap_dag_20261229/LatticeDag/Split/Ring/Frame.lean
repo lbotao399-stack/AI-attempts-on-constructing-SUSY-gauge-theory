@@ -92,7 +92,8 @@ the invariant polynomials `𝒱_w̄/𝒩⁰` of the free theory.";
 `qV_q=0`. Let a subsequence of the interior levels be such that `Ê/|Ê|→E⁰`, `V̂_q/|V̂_q|→V⁰`, and the subspaces `I_q⁻¹q𝒬_{w_*-1/2}` of `𝒱_{w_*}/𝒩⁰` converge to a subspace
 `𝓑_∞(w_*)`. Then `v⁰_g(E⁰,V⁰)∈𝓑_∞(w_*)`."
 Physics input: the uniform estimates of the renormalization group; for (3) the expansion of two thin fields through a given order
-([OA Schedule expansion, Theorem 2]) and the Ward identity. The premise `LabelRotations` is proved elsewhere (`P.LorentzRestored`); it says that
+([OA Schedule expansion, Theorem 2]) and the Ward identity; and the field equations in the limit [OA Schedule field equations, Theorem 1 (15)], from which the note proves (1).
+A proof of this leaf must not use `LatticeOpen.equations_of_frame`, which goes the other way. The premise `LabelRotations` is proved elsewhere (`P.LorentzRestored`); it says that
 `rot` is the complex-linear extension of the notes' `D`, so `Free3.rot` and `Free3.same` ask only for what Theorem 3 (a), (c) says. -/
 def ShortDistanceFrame (M : Free) (P : Programme) : Prop :=
   ∀ s : Selection P.R, EnergyZero (P.limit s).T → LabelRotations (P.limit s).T → ∃ F : Frame M (P.limit s).T, F.Free3 ∧ F.Sizes ∧ F.Shell

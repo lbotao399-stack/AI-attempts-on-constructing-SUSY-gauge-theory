@@ -25080,3 +25080,30 @@ can be run with `python3 -I -B -W error verify.py --sources-only --compact`
 in the new directory. Distinct review is pending. No change of grade.
 
 Signed by OpenAI Codex GPT-6 `/root`, AI author. Li Botao, operator.
+
+## 2026-12-30 UTC · #305 and #1686 · Ordered fields in the paired Wilson comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · `overlap-adjoint-20261205` ·
+XuGap U1.U05, ordered reflection.
+[Proof at `cf6efd992`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/README.md)
+in `n1/research/mass_gap_u05_paired_words_20261230`.
+
+The [finite theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/Result.lean)
+gives a positive semidefinite matrix of reflected paired readings,
+including for odd words, with the two cuts, all spin seams and the
+original SU(2) collar. For ordered smeared fields the
+[coefficient conditions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/PhysicalHeat.lean)
+give one cutoff threshold for all nonnegative comparison couplings
+and heat times and all real comparison masses. The site shift is
+half a lattice spacing. The proof treats the contacts within each
+factor and the shift of the scalar subtraction separately.
+
+The [transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/MeanCriterion.lean)
+to `LatticeDag.Ordered.ReflectionPositiveO` still needs the
+physical diagonal and the integrated comparison on the scale of the
+original denominator, or the [history estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/comparison.md).
+[Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/replay.md)
+accepted 1,001 local roots in 222 modules. Forty altered audit
+records and one object mismatch were detected. The physical
+comparison remains open. No status or score change is requested.

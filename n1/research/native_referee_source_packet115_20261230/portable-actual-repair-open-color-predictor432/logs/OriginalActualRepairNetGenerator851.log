@@ -1,0 +1,5 @@
+'XuGap.ActualRepairNetGenerator851.cellNetCandidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairNetGenerator851.actualNetReferenceCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairNetGenerator851.actualCompactReferenceExists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

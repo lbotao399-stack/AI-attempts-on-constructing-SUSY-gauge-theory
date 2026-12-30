@@ -1,0 +1,3 @@
+'XuGap.ActualRepairColorWord851.deletionLength' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.Brec' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.Bbad' depends on axioms: [propext, Quot.sound]

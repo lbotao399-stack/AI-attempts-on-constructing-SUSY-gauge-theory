@@ -5,7 +5,7 @@ The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with st
 
 - The old texts stay as they are and stay frozen. Whoever proves an old leaf directly may still do so.
 - `ReflectionPositiveO` is mixed and is not split.
-- Counted for `final_of_small`: 80 leaves (one of them, `ReflectedIntegral`, only serves the choice `Renorm`). 38 need physics, 1 is mixed, 41 are routine. Before: 78, with 26, 18 and 34. The number of leaves that need physics does not fall. What falls is what each of them asks.
+- Counted for `final_of_small`: 79 leaves (one of them, `ReflectedIntegral`, only serves the choice `Renorm`). 37 need physics, 1 is mixed, 41 are routine. Before: 78, with 26, 18 and 34. The number of leaves that need physics does not fall. What falls is what each of them asks.
 
 ## Which old leaf follows from what
 

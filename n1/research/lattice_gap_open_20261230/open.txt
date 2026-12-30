@@ -10,11 +10,9 @@ programme filledCells FilledCellsO
 programme manyFields ManyFieldsO
 programme reflectionPositive ReflectionPositiveO
 programme derivatives Derivatives
-programme fieldEquations FieldEquations
 programme wordRotation WordRotationO
 programme latticeRotations LatticeRotations
 programme fluxFormula FluxFormulaHalf
-programme freeLimitLevel FreeLimitLevel
 programme sectorFreeLimit SectorFreeLimit
 programme shortDistanceFrame ShortDistanceFrame
 programme runningWitness RunningWitness

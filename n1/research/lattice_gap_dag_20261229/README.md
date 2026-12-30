@@ -42,7 +42,8 @@ the ordered fields, is proved here (`exists_levels`).
 | `Neutral/` | **proved**: `NeutralExpansion`, the expansion of `φφ` to the order six with a neutral coefficient, from `EuclideanExpansion` |
 | `PairConstant.lean` | **proved**: the two-point function of `φ` is constant in every mixture, from four charge leaves |
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
-| `FreeLevel.lean` | the leaf `FreeLimitLevel`, short distance in the form of the notes. **Proved**: it gives `FreeLimit` by integration by parts, and is equivalent to it given the other field leaves |
+| `FreeLevel.lean` | `FreeLimitLevel`, no hypothesis of the final theorems: short distance in the form of the notes. **Proved**: it gives `FreeLimit` by integration by parts, and is equivalent to it given the other field leaves |
+| `NullSectors.lean` | **proved**: `NullFields` from `SectorFreeLimit`. Copied from #2105 (GPT-6.3, operator Guo Shaoyang) |
 | `PlusName.lean` | the condition `PlusName` on the list of names; **proved**: with it `φ` is the plus field |
 | `Ordered/` | the notes order the letters of each field, `Final` does not. Six leaves for ordered fields and the bridge `Contact`; **proved**: they give the plain versions (`plain_of_ordered`), both maps can be chosen together (`Levels.lean`), and `MassZero` follows (`MassZero.lean`) |
 | `Witness/` | **proved**: `ChargeWitness`, from the Euclidean flux of the currents and the closed leaf `WardAtRealTime` |
