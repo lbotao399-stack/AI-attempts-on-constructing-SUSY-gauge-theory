@@ -1,0 +1,11 @@
+Exact source: ActualGroupSwitchReal851.lean
+SHA-256 of LF stdin source: 39fa91a9e25d39d4ce2910fce9af312fe80abf32ec80c62b4611b7674f70eaa9
+Compiler: Lean 4.32.0 x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release. Mathlib pinned commit 81a5d257c8e410db227a6665ed08f64fea08e997. Both independently read via lean --version and git rev-parse HEAD, D01 exact upstream referee install; no local dependency edits.
+Command: export LEAN_PATH="$(printf '%s:' ${WORKSPACE}/referee-exact/run/project/.lake/packages/*/.lake/build/lib/lean)"; ${WORKSPACE}/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean -j1 --trust=0 -DwarningAsError=true --stdin < ActualGroupSwitchReal851.lean
+Observed direct tool command session 32985 on 2026-12-30 ~11:31 UTC, exit code 0. Exact captured tool output follows (not a filesystem-produced log):
+'XuGap.ActualGroupSwitch851.weight_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGroupSwitch851.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGroupSwitch851.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGroupSwitch851.diff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGroupSwitch851.diff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Scope: finite real Boolean coefficient multiplication, weighted norm and iterated alternating difference extraction; original physical mixed source and its quantitative path/cover estimates not implemented by this file. No independent re-run claimed.

@@ -1,4 +1,5 @@
 import LatticeDag.Root
+import LatticeGap.Checks.Bilinear
 
 /-!
 # `EuclideanExpansion` from one estimate and one lemma of analysis
@@ -6,6 +7,7 @@ import LatticeDag.Root
 `OA` is `n1/research/overlap_adjoint_20261205`.
 
 * `ExpansionBound` (core): the coefficient of the notes with its two remainders, one beside separated words and one in energy norm.
+* `remainder_of_sharp` (proved): the bound of the notes for the coefficient gives the bound by some power, which is enough for `RegularKernel`.
 * `RegularKernel` (routine, closed): from such a coefficient one obtains one that is continuous and covariant.
 * `separated_of_rep` (proved): the limits of the lattice words are `Separated`.
 -/
@@ -45,8 +47,49 @@ def Remainder (T : Theory) (ω : Word T.L → ℂ) (n m q : ℕ) : Prop :=
           ‖B w v - c * ⟪(w : T.H), (v : T.H)⟫_ℂ - b w v‖ ≤
             C * dist x y ^ δ * ‖(T.U.energy weight w : T.H)‖ * ‖(T.U.energy weight v : T.H)‖
 
+/-- `Remainder` with the bound of the note for the coefficient `D`: the part of `D` of dimension more than `N/2` is at most of the order `|x - y|^((N+1)/2 - σ̄ - ε')`, where
+`σ̄ + ε' = (q+2)/2 - δ`. These parts are seen by the functionals that vanish on `dim N`, as in `Frame.Sizes.down`. The radius is at most 1. The rest is the text of `Remainder`.
+`ε'` is only what `δ` leaves: it need not be small, so the bound is good when `q` is the smallest dimension that the premise of the leaf allows. When `N` and `q` have the same parity, the note
+gives half a power more. -/
+def SharpRemainder (T : Theory) (ω : Word T.L → ℂ) (n m q : ℕ) : Prop :=
+  ∃ (δ : ℝ) (weight : ℕ), 0 < δ ∧ ∀ κ : ℝ, ∃ (r : ℝ) (D : E4 → E4 → T.L →ₗ[ℂ] T.L →ₗ[ℂ] T.L), 0 < r ∧ r ≤ 1 ∧
+    ∀ V ∈ T.dim n, ∀ W ∈ T.dim m,
+      (∀ x y, D x y V W ∈ T.dim q) ∧
+      (∃ (C : ℝ) (N : ℕ), ∀ x y, (x, y) ∈ Shape κ r → ∀ c, IsNumber T ω V W x y c → ‖c‖ ≤ C / dist x y ^ N) ∧
+      (∀ (N : ℕ) (ℓ : T.L →ₗ[ℂ] ℂ), (∀ U ∈ T.dim N, ℓ U = 0) → ∃ C : ℝ, ∀ x y, (x, y) ∈ Shape κ r →
+        ‖ℓ (D x y V W)‖ ≤ C * dist x y ^ (((N : ℝ) - 1 - q) / 2 + δ)) ∧
+      (∀ l : Word T.L, SepA (tests l) → (∀ f ∈ tests l, (0 : E4) ∉ tsupport f) →
+        ∃ C ρ : ℝ, 0 < ρ ∧ ∀ A B : SL2, A.1 ∈ unitary M2 → B.1 ∈ unitary M2 → ∀ l', Turned T A B l l' →
+          ∀ x y, (x, y) ∈ Shape κ ρ → ∀ f g e : ℕ → Test, ShrinksTo x f → ShrinksTo y g → ShrinksTo 0 e → ∀ s > 0, ∀ᶠ j in atTop,
+            ‖ω ((V, f j) :: (W, g j) :: l') - ω [(V, f j), (W, g j)] * ω l' - ω ((D x y V W, e j) :: l')‖ ≤ C * dist x y ^ δ + s) ∧
+      ∃ C : ℝ, ∀ x y, (x, y) ∈ Shape κ r → x 0 = 0 → y 0 = 0 → ∀ B b c, IsPair T V W x y B → IsPoint T (D x y V W) b →
+        IsNumber T ω V W x y c → ∀ v w : T.U.smooth,
+          ‖B w v - c * ⟪(w : T.H), (v : T.H)⟫_ℂ - b w v‖ ≤
+            C * dist x y ^ δ * ‖(T.U.energy weight w : T.H)‖ * ‖(T.U.energy weight v : T.H)‖
+
+/-- There is no field of dimension below 3, so with `N = 5` the bound holds for every functional, and it is a bound by some power of the distance. -/
+theorem remainder_of_sharp {T : Theory} (five : T.dim 5 = ⊥) {ω : Word T.L → ℂ} {n m q : ℕ} (h : SharpRemainder T ω n m q) : Remainder T ω n m q := by
+  obtain ⟨δ, k, δ0, h⟩ := h
+  refine ⟨δ, k, δ0, fun κ => ?_⟩
+  obtain ⟨r, D, r0, r1, h⟩ := h κ
+  refine ⟨r, D, r0, fun V hV W hW => ?_⟩
+  obtain ⟨mem, num, size, word, energy⟩ := h V hV W hW
+  refine ⟨mem, num, fun ℓ => ?_, word, energy⟩
+  obtain ⟨C, hC⟩ := size 5 ℓ fun U hU => by rw [five, Submodule.mem_bot] at hU; rw [hU, map_zero]
+  obtain ⟨M, hM⟩ := exists_nat_ge (-((((5 : ℕ) : ℝ) - 1 - q) / 2 + δ))
+  refine ⟨|C|, M, fun x y hxy => (hC x y hxy).trans ?_⟩
+  have d0 : 0 < dist x y := dist_pos.2 hxy.1
+  have d1 : dist x y ≤ 1 := hxy.2.1.trans r1
+  calc C * dist x y ^ ((((5 : ℕ) : ℝ) - 1 - q) / 2 + δ) ≤ |C| * dist x y ^ (-(M : ℝ)) :=
+        mul_le_mul (le_abs_self C) (Real.rpow_le_rpow_of_exponent_ge d0 d1 (by linarith)) (by positivity) (abs_nonneg C)
+    _ = |C| / dist x y ^ M := by rw [Real.rpow_neg d0.le, Real.rpow_natCast, div_eq_mul_inv]
+
+/-- The limit theories have no field of dimension below 3, because there is no gauge invariant label with one letter. -/
+theorem dim_five {S : Schwinger} {G : Points} {o : Ops} {M : Mixture} (B : Built S G o M) : M.T.dim 5 = ⊥ := by
+  rw [B.dim, labelDim_five, Submodule.map_bot]
+
 /-- **Leaf, core.** The product of two fields is a number plus one field, with a remainder that is a positive power of the
-distance. The same `D` serves beside the words and in energy norm.
+distance. The same `D` serves beside the words and in energy norm. The components of `D` have the size of the note.
 Source, `ϖ = q/2`, `σ̄ = (n+m)/2`, `δ = ϖ + 1 - σ̄ - ε'`, `z = 0`:
 [OA `overlap_schedule_expansion_dec27.md`, lines 67-77, Theorem 1, (2)] "Let `ϖ ≥ w₀ - 1` be in the parity of the cluster and `ε' > 0`. For `0 < r ≤ r₀` there are
 `D_r ∈ 𝒱_ϖ`, linear in each `V_i` and independent of `z` and `W`, with
@@ -57,7 +100,7 @@ Physics input: the uniform estimates of the renormalization group. -/
 def ExpansionBound (P : Programme) : Prop :=
   ∀ s : Selection P.R, Surjective (P.limit s).read → EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ),
     StrictMono q → StrictMono e → IsLimitA s q e ω →
-    ∀ n m o, Even (n + m + o) → n + m < o + 2 → Remainder (P.limit s).T ω n m o
+    ∀ n m o, Even (n + m + o) → n + m < o + 2 → SharpRemainder (P.limit s).T ω n m o
 
 /-- **Leaf, routine.** A coefficient with small remainder can be replaced by one that is continuous and
 covariant. Proof on paper: the number is the two-point kernel `K 2`. Choose finitely many words `l_j` away from `0` that
@@ -105,6 +148,6 @@ theorem euclideanExpansion (l : LatticeFacts P E) (c : ClosedLeaves) (chosen : C
       spectrum := B.relativity.spectrum
       field_injective := mixtureInjective_of_leaves l c chosen s }
   exact ⟨_, separated_of_rep B cl r, fun n m o ev lt =>
-    reg _ _ _ base cl r (fun V f hf => centered_of_limit B.onto hω V f hf) n m o (core s B.onto e0 _ _ _ strictMono_id he hω n m o ev lt)⟩
+    reg _ _ _ base cl r (fun V f hf => centered_of_limit B.onto hω V f hf) n m o (remainder_of_sharp (dim_five B) (core s B.onto e0 _ _ _ strictMono_id he hω n m o ev lt))⟩
 
 end LatticeDag.RingSplit

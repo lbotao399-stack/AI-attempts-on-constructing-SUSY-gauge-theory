@@ -1,4 +1,4 @@
-import LatticeDag.Split.Descend
+import LatticeDag.Split.Ward
 import LatticeDag.Split.Smooth
 import LatticeDag.Split.Ring.Scalar
 import LatticeDag.Split.Ring.FreeModel
@@ -12,7 +12,7 @@ import LatticeDag.Split.Lattice
 The data are `P.tr`, `P.R` (`P.limit` is not used: `SmallLattice.withLimit`), `op`, `D`, `X`, `n`, `o`.
 Order: the leaves on words (`SmallLattice`) give the functions `G`; with the leaves on `G` (`SmallPoints`) the reconstruction gives a theory for each selection; `exists_limits` gives the limit
 theories `l` with `Chosen`, `Named`, `Supplied`; the leaves that mention the limit theories (`SmallLimit`) are asked for every such `l`. So nothing is circular.
-`EuclideanWardO` mentions the limit theories. The functions do not need it, and it is asked at the end.
+`WardBeside` does not mention the limit theories: it gives the descent of the variation, which their construction needs. `OuterDecay` has the premise of zero energy on them, and it is asked at the end.
 -/
 
 noncomputable section
@@ -69,7 +69,7 @@ structure SmallLattice (P : Programme) (op : Selection P.R → Moves) (D : Notes
   rotation : Energy.Choice P.tr → Energy.BoxFlux P n → WordRotationO P o.R (opsOf op)
   kernel : Energy.Choice P.tr → Energy.BoxFlux P n → OrderedKernel P
   flux : Energy.FluxFormula D n
-  cons : Energy.ConservedBeside P n
+  ward : Ordered.WardBeside P o.R n
   -- the small torus
   pair : Xi.TwistedPair X
   periodic : PeriodicEstimate X
@@ -82,11 +82,10 @@ structure SmallPoints (P : Programme) (E : Euclid P) (n : Names) : Prop where
   chess : Chessboard P E
   free : FreeLimitLevel P E
   equations : FieldEquations P E
-  descends : VariationDescends E n
 
 /-- The leaves on the limit theories `P.limit`. -/
 structure SmallLimit (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop where
-  ward : Ordered.EuclideanWardO P o.R
+  outer : Ordered.OuterDecay P o.R n
   -- the small torus
   loc : PeriodicDerivative X E
   null : Xi.NullInP X
@@ -118,7 +117,7 @@ theorem renorm_withLimit {D : Notes P.tr} {X : Xi.Auxiliary P} (h : OneMap.Renor
 theorem SmallLattice.withLimit {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : SmallLattice P op D X n o)
     (l : Selection P.R → Mixture) : SmallLattice (NameList.withLimit P l) op D (auxOf X l) n (fieldsOf o l) :=
   { renorm := renorm_withLimit h.renorm l, list := h.list, translation := h.translation, contact := ⟨h.contact.massive, h.contact.zero⟩, filled := h.filled, reflection := h.reflection, many := h.many
-    mass := h.mass, seam := h.seam, mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux, cons := h.cons, pair := h.pair, periodic := h.periodic
+    mass := h.mass, seam := h.seam, mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux, ward := h.ward, pair := h.pair, periodic := h.periodic
     shift := h.shift }
 
 /-- `P.limit` is not used in `SmallPoints`. -/
@@ -126,7 +125,7 @@ theorem SmallPoints.withLimit {E : Euclid P} {n : Names} (h : SmallPoints P E n)
     SmallPoints (NameList.withLimit P l) ⟨E.o, E.G⟩ n :=
   { labels := fun c b => ⟨(h.labels c b).full_turn, (h.labels c b).reflected⟩, der := h.der
     chess := fun z D a b c d e f g => h.chess z D a b c d e f g
-    free := h.free, equations := h.equations, descends := h.descends }
+    free := h.free, equations := h.equations }
 
 /-! ## The functions -/
 
@@ -154,12 +153,13 @@ theorem functions {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxili
 
 /-- **The limit theories**, from leaves that do not mention them. -/
 theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr)
-    (c : ClosedLeaves) (g : Grid D) (l : SmallLattice P op D X n o) {G : Selection P.R → Points} (p : SmallPoints P ⟨opsOf op, G⟩ n) (f : LatticeFacts P ⟨opsOf op, G⟩) :
+    (c : ClosedLeaves) (g : Grid D) (l : SmallLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩) (p : SmallPoints P ⟨opsOf op, G⟩ n) (f : LatticeFacts P ⟨opsOf op, G⟩) :
     ∃ t : Selection P.R → Mixture, Chosen (withLimit P t) ⟨opsOf op, G⟩ ∧ Named (withLimit P t) n ∧ Action.Supplied (withLimit P t) :=
-  exists_limits (E := ⟨opsOf op, G⟩)
-    (fun s => built_of_leaves c.space c.poincare c.fields c.covariant c.tube c.swap ⟨f.points s, f.trans s, f.rot s, f.der s, f.refl s, f.bound s⟩)
-    (fun _ => rfl) (p.labels choice (Energy.boxFlux_of_formula (bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass) l.flux)).full_turn
-    l.list.mirror p.descends
+  have built : ∀ s : Selection P.R, ∃ M, Built s.S (G s) (opsOf op s) M := fun s =>
+    built_of_leaves c.space c.poincare c.fields c.covariant c.tube c.swap ⟨f.points s, f.trans s, f.rot s, f.der s, f.refl s, f.bound s⟩
+  exists_limits (E := ⟨opsOf op, G⟩) built (fun _ => rfl)
+    (p.labels choice (Energy.boxFlux_of_formula (bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass) l.flux)).full_turn
+    l.list.mirror (Ordered.descends_of_ward sw f built l.ward)
 
 /-! ## One programme -/
 
@@ -171,12 +171,13 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
   have leaves : FieldLeaves P ⟨opsOf op, G⟩ D n := ⟨fun _ _ => fields.points, fields.trans, fun _ _ => fields.rot, p.der, fields.refl, l.seam, p.chess⟩
-  have ordered : Ordered.Leaves X D ⟨opsOf op, G⟩ n o := ⟨l.filled, l.reflection, l.many, l.mass, fun _ _ => sw, t.ward⟩
+  have ordered : Ordered.Leaves X D ⟨opsOf op, G⟩ n o := ⟨l.filled, l.reflection, l.many, l.mass, fun _ _ => sw, Ordered.euclideanWardO_of_ward named l.ward t.outer⟩
   have plain := Ordered.plain_of_ordered l.renorm g.pos l.contact ordered
   have box := Energy.boxFlux_of_formula b l.flux
   have words := plain.words choice box
   have parity := OneMap.parityOfLabels_of_covariant fields cl.closed chosen words l.renorm.fields
-  have odd := Energy.oddCurrents_of_conserved l.cons l.list.odd named parity words fields cl.closed chosen
+  have cons := Ordered.conservedBeside_of_ward (near_of_ordered l.renorm l.contact l.many l.mass) l.ward
+  have odd := Energy.oddCurrents_of_conserved cons l.list.odd named parity words fields cl.closed chosen
   have core : CoreLeaves P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied, t.stress, t.total, t.spin, t.square, t.half, t.act, t.dilation, t.small, t.running⟩
   obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩ := chargeLeaves_of_core fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named small.charges core
   have c : ChargeLeaves P := ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩
@@ -195,7 +196,7 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   exact {
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj, free := p.free
     equations := p.equations, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := l.flux
-    cons := l.cons, charges := c, ring := r
+    cons := cons, charges := c, ring := r
     xi := ⟨l.pair, periodicBound l.periodic, periodicLimits b l.periodic, periodicLocal l.periodic l.shift t.loc, t.null, t.same⟩ }
 
 /-- The leaves about the functions `G` of the words, and then about every choice of the limit theories. `G` is determined at pairwise different points (`points_unique`).
@@ -212,7 +213,7 @@ theorem programme_of_small (P : Programme) (op : Selection P.R → Moves) (D : N
   obtain ⟨G, sw, sm, facts⟩ := functions choice g l
   have p := after.points G sw sm
   have f := facts p
-  obtain ⟨t, chosen, named, supplied⟩ := limits choice cl.closed g l p f
+  obtain ⟨t, chosen, named, supplied⟩ := limits choice cl.closed g l sw p f
   exact ⟨t, ⟨opsOf op, G⟩, part_of_facts (P := withLimit P t) choice cl small g (l.withLimit t) sw (p.withLimit t) ⟨f.points, f.trans, f.rot, f.der, f.refl, f.bound⟩ chosen named supplied
     (after.limit G sw sm t chosen named supplied)⟩
 

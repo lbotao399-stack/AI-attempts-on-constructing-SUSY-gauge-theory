@@ -1,0 +1,8 @@
+'XuGap.ActualThermalWeightedInnovation851.weightedP_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThermalWeightedInnovation851.weightedP_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThermalWeightedInnovation851.innovation_contract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualThermalWeightedInnovation851.actual_weighted_innovation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

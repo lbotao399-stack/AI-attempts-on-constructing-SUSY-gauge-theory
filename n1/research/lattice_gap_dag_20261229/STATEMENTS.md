@@ -55,6 +55,8 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `ManyFieldsO` | `Ordered.Leaves.many` | `Ordered.ManyFieldsO (o.notes D)` | none |
 | `SeparatedWordsO` | `Ordered.Leaves.words` | `Ordered.SeparatedWordsO P o.R E` | `Energy.Choice P.tr`, `Energy.BoxFlux P n` |
 | `EuclideanWardO` | `Ordered.Leaves.ward` | `Ordered.EuclideanWardO P o.R` | none |
+| `WardBeside` | `SmallLattice.ward` (`final_of_small`; gives `ConservedBeside` and, with `OuterDecay`, `EuclideanWardO`) | `Ordered.WardBeside P o.R n` | none |
+| `OuterDecay` | `SmallLimit.outer` (`final_of_small`) | `Ordered.OuterDecay P o.R n` | none; it asks something only where the vacuum energy is zero |
 | `Contact` | `ProgrammePart.contact` | `Ordered.Contact D o` | none |
 | `SpinTable` | `RingLeaves.spins` | `Ring.SpinTable P` | none |
 | `SquareNotClosed` | `RingLeaves.square` | `Ring.SquareNotClosed P` | none |

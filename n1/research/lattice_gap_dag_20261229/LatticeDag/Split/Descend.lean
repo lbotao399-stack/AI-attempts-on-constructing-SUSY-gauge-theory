@@ -4,7 +4,7 @@ import LatticeDag.Split.Fields.Assemble2
 /-!
 # The limit theories are constructed
 
-`exists_limits`: from reconstructed theories, a list of names with `MirrorList`, and the leaf `VariationDescends` there are limit theories with `Chosen`, `Named` and `Supplied`.
+`exists_limits`: from reconstructed theories, a list of names with `MirrorList`, and `VariationDescends` there are limit theories with `Chosen`, `Named` and `Supplied`.
 So these three are not conditions that a prover arranges.
 
 The adjoint of labels is not a datum either: `Moves.ops` takes the lattice reflection `ρ` for it. `Moves` has the rotations and the derivatives only.
@@ -78,15 +78,15 @@ theorem listConditions_exists : ∃ n : Names, n.φ = plusLabel ∧ ListConditio
   ⟨mirrored ⟨plusLabel, 0, 0, 0, 0, 0, 0, 0⟩, rfl, listConditions_mirrored ⟨1, one_ne_zero, (one_smul _ _).symm⟩ (fun _ _ => by simp)
     ⟨plusLabel_dim, fun _ => zero_mem _, fun _ _ _ _ => zero_mem _⟩⟩
 
-/-! ## The leaf -/
+/-! ## The descent of the variation -/
 
-/-- **Leaf, core.** The variation of a label whose field is 0 is a label whose field is 0. There is no premise on the vacuum energy. For `δ̄` it is proved (`descends_bar`).
+/-- **A theorem now**: it follows from the leaf `Ordered.WardBeside` (`Ordered.descends_of_ward`). The variation of a label whose field is 0 is a label whose field is 0. There is no premise on the vacuum energy. For `δ̄` it is proved (`descends_bar`).
 [OA overlap_schedule_symmetry_dec26.md, Theorem 1, l.92-94: "Nothing is assumed on the vacuum energy. For each `w̄` there are unique linear maps `Q_α, Q̄_α̇ : 𝒬_w̄ → 𝒬_{w̄+1/2}` ..."; §5, l.334-336:
 "*Uniqueness and descent.* The maps are unique by the definition of `𝒩_w̄`. If `V ∈ 𝒩_w̄`, then `Ō(V;g)` vanishes beside the product of `W` and the shell. So the left sides are zero, and the maps are
 defined on `𝒬_w̄`."]
 The note has one pair of sequences, and the list `n` has one `δ` for all selections. This is a remark of ours, not of the note: on a trajectory that is thinned until all words converge, all selections have
 the same functions `G`, so the same null labels and the same `Q_α`, and any lift of `Q_α` to labels serves. `P.tr` may be thinned in the root.
-Not trivial: it is false for a `δ` that takes a null label to the label of `φ`. It says nothing about which `δ` is meant; that is said by `EuclideanWardO` and the leaves about the charges. -/
+Not trivial: it is false for a `δ` that takes a null label to the label of `φ`. It says nothing about which `δ` is meant; that is said by `WardBeside` and the leaves about the charges. -/
 def VariationDescends (E : Euclid P) (n : Names) : Prop := ∀ s α V, V ∈ null (E.G s) → n.δ α V ∈ null (E.G s)
 
 /-! ## The construction -/
@@ -122,11 +122,11 @@ theorem exists_limits (star : ∀ s, (E.o s).star = ρ) (pa : Split.ParityIsLatt
 
 end
 
-/-- The leaf is necessary for `Named`. -/
+/-- It is necessary for `Named`. -/
 theorem descends_of_named {E : Euclid P} (built : ∀ s, Built s.S (E.G s) (E.o s) (P.limit s)) {n : Names} (named : Named P n) : VariationDescends E n :=
   fun s α V h => (keeps_null built named s α V h).1
 
-/-- The leaf is not trivially true: when some label `≠ 0` is null and some label is not, there is a list for which it is false. -/
+/-- It is not trivially true: when some label `≠ 0` is null and some label is not, there is a list for which it is false. -/
 theorem descends_false {E : Euclid P} (n : Names) {s : Selection P.R} {V W : Label} (h : V ∈ null (E.G s)) (h0 : V ≠ 0) (h' : W ∉ null (E.G s)) :
     ∃ δ, ¬VariationDescends E { n with δ := δ } := by
   obtain ⟨f, hf⟩ : ∃ f : Module.Dual ℂ Label, f V ≠ 0 := by

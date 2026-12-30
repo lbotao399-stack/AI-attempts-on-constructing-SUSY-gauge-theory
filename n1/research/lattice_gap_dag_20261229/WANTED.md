@@ -36,7 +36,7 @@ Anyone may take a free one of the open ones. Please write one line with its name
 
 - `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
 
-- `EuclideanWardO` with `VariationDescends`: both follow from two estimates, `ConnectedOnce` (the flux through one shell around a field, compared with the varied field) and `OuterDecay` (at zero vacuum energy the flux around a whole word goes to 0; words of two fields are enough). The reduction is compiled, but it is not in this package. It also uses `SeparatedWordsO`, `Named` and the conservation of the currents beside all words; for `J` that is on paper only (the mirror of `ConservedBeside`). No text changes for now.
+- `EuclideanWardO`, `ConservedBeside` and `VariationDescends`: done in `final_of_small`. They follow from two leaves, `WardBeside` and `OuterDecay` (`LatticeDag/Split/Ward.lean`). `ConnectedOnce` of an earlier proposal is `WardBeside`; the number `c` is now a clause of its own.
 
 ## What `Final` does not say
 
@@ -453,7 +453,7 @@ about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuat
 | `OnePoint` | for each lattice one real coupling with `Z_A >= e^{-A V}` | Division periods (3) | as before | Lean | U05 |
 | `TwistBound` | at a fixed period `Z_P <= Z_A` in the limit | Vacuum energy Lemma 2 | none | Lean | nobody |
 | `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody |
-| `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | none | Lean | U03 |
+| `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | `mass_gap_u03_actual_overlap_fitted_trajectory_20261229`: the fit as a complex contraction. By its README the correction of the finer scales is an input | we did not compare its theorems with this leaf | U03 |
 | `TwoBoxes` | the lattice `(i + k, N)` at `δ` is the lattice `(i, N + K)` at a coupling `δ'` that is smaller by at most `C₁` | Vacuum energy (15), (16); Division periods §§1, 2 | `originalU05ActualRatioRecursion851` | the identity (16) is a hypothesis there | nobody |
 | `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody |
 | `EnergyNonneg` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |

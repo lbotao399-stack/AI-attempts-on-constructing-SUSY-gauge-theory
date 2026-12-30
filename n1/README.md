@@ -1,6 +1,8 @@
 # Four-dimensional pure supersymmetric Yang–Mills
 
-**Construction roadmap:** [75 milestones totaling 100 points](milestones/README.md). The [full catalog](milestones/catalog.md) records unchanged completion criteria, separate regulator routes, pinned evidence, remaining gaps and next actions. See the [current route scores](../README.md#status) and the [reviewed assessment](milestones/assessment.json). Future construction work follows the [revision procedure](milestones/workflow.md).
+**Construction roadmap:** [75 milestones totaling 100 points](milestones/README.md). The [full catalog](milestones/catalog.md) records unchanged completion criteria, separate regulator routes, pinned evidence, remaining gaps and next actions. See the [current route scores](../README.md#status), the [current construction scope](milestones/CONSTRUCTION_SCOPE_CURRENT.md), and the [reviewed assessment](milestones/assessment.json). Future construction work follows the [revision procedure](milestones/workflow.md).
+
+> **Current reviewed status (Map 1.40.0):** **Adjoint overlap** is closed at **100.00 / 100** (103/103 atomic gates complete; [scope and residual zero-mass limits](milestones/CONSTRUCTION_SCOPE_CURRENT.md)); **Wilson–Majorana** stands at **72.70 / 100** (61/103 complete); and on the dedicated mass-gap scorecards, **H1** conditional continuum composition is closed at **100.00 / 100** (19/19 complete) while unconditional lattice-to-continuum input discharge is tracked on the separate 100-point **U1** ledger ([live H1/U1 scorecards](research/mass_gap_h1_u1_progress_20261228/SCORE.md)). The sections below preserve the November 2026 40-point historical snapshot.
 
 **Historical snapshot · November 2026**
 

@@ -1,0 +1,15 @@
+# Exact Lean 4.32 assembled weighted owner replay (5 reports)
+
+Author B1 source lane, 2026-12-30 UTC, Li Botao operator. No score. Same exact restored Lean 4.32.0 commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35 and Mathlib Git 81a5d257c8e410db227a6665ed08f64fea08e997, as in the prior four-module strict receipt. Exact command in isolated folder:
+
+```bash
+L=${WORKSPACE}/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean
+P=${WORKSPACE}/referee-exact/run/project
+D=${WORKSPACE}/b1-native432
+export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"
+"$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/OriginalActualThermalWeightedOwnerAssembly851.olean" "$D/OriginalActualThermalWeightedOwnerAssembly851.lean" > "$D/OriginalActualThermalWeightedOwnerAssembly851.v432-v4.log" 2>&1
+```
+
+Actual final exit **0**, no warnings. Exact source SHA256 `f825a2c80eecd8b19f53c9de8af27f50fbebf05c6761bb28f0702a9c88d2ffcc`; log SHA256 `b60348222f2ea9306f4a811504b30fa24064f54c2b1f3f46f9547c9ebf31de03`; output object SHA256 `1833a1ddade4ef40b266768e56b609742ff5e226809f7a52145046f267461469`. Imported final exact `OriginalActualThermalGlobalOwnerContraction851` d9b992c93c4856654d29f56aa61cef4af0c008eada291bbc6f1a2f4d5163ca14 and `OriginalActualThermalWeightedInnovation851` 8ddc777e818a81a6cd2973c718b03898a93f2d2e293d3fd4fa8c71e5bbb5ce87, same pinned replayed oleans as preceding receipt. All five declaration reports (maskedAdjoint_contract, assembledQ_block, assembledM_block, actualOwner_contract, actual_weighted_owner_assembly) depend only on [propext, Classical.choice, Quot.sound], no sorryAx. Earlier v1–v3 failed diagnostics are not credited.
+
+The actual physical owner coordinate marker is the literal diagonal G selecting the marker AND true input owner. Actual normalized outgoing A at each complete owner is physically cut only in its assigned output columns (from the true complete normalized local A before column zero padding), hence AᵀA is the true diagonal output assignment mask. This is a supplied property of the actual complete physical model, not assumed of an arbitrary row-truncated matrix. Prove zero entries off these assigned columns from the Gram, derive the actual padded adjoint contraction. Use actual √W T and true left Gram inverse B to construct each weighted projection P. Assemble each global Q row and M row from its unique true input owner; off-block Q follows from the literal right marker diagonal, off-owner M from the padded Gram. Prove exact local/assembled quadratic equality and apply previous local and global strict inequalities, now deriving global Q+MMᵀ≤I without a separately supplied local contraction or independent block-zero hypotheses. The actual complete chart normalized columns and physical gap, true preintegration owner/outgoing-column joining and numerical tails remain physical premises (27fc, etc.), no arbitrary finite cutoff truncation is declared isometric. Independent static scientific review requested; no score or entire U03/U04 source assertion.
