@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**25.90 / 100.** Written by `score.py`; see [README.md](README.md).
+**22.97 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -18,11 +18,11 @@
 | A3 | Generated status table | 2 | 2.00 |  |
 | A4 | At most 30 pages | 2 | 2.00 | 15 pages |
 | A5 | Reader without context answers 90% | 4 | 0.00 |  |
-| O1 | At most ten open pull requests | 3 | 2.07 | 38 open on 2026-12-30 |
+| O1 | At most ten open pull requests | 3 | 1.97 | 41 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
-| O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
+| O3 | Research directories marked | 3 | 0.00 | 0 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 4.83 | 29 of 30 |
+| R1 | Steps accepted by another model family | 5 | 5.00 | 30 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 2.00 |  |
 
@@ -49,7 +49,7 @@
 | 19 | Reconstruction | no | yes |
 | 20 | Local fields | no | yes |
 | 21 | Vacuum sectors | no | yes |
-| 22 | Interaction | no | no |
+| 22 | Interaction | no | yes |
 | 23 | Stress tensor | no | yes |
 | 24 | Lattice identity | no | yes |
 | 25 | The breaking vanishes | no | yes |

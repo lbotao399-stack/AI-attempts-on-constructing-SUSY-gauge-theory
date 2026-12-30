@@ -270,13 +270,19 @@
      "verdict": "object",
      "commit": "27e9295f6",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245",
-     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8226380994"
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
     },
     {
      "family": "GPT",
      "verdict": "accept",
      "commit": "6bd1efd2c",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8226380994"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "6bd1efd2c",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
     }
    ],
    "written": "notes"
@@ -305,9 +311,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "7e958aa6",
+     "manuscript_sha256": "87d089c23ae29a99056b9b49b46e405bd6c5078fe1438ac54bf14bb61097dc9d",
+     "scope": "Scoped written reduction and selected-period handoff; required actual analytic inputs remain, no new Lean closure",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229481630"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "09",
@@ -432,9 +446,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "dc75842b0",
+     "manuscript_sha256": "9dac4343875723628be9f366f174e4b44f3d4dd93dcb2d16f56530c80168f342",
+     "scope": "Scoped written reduction of actual fixed-ratio endpoint and fitted trajectory; actual mixed return inputs and full Lean theorem remain",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229938778"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "13",
@@ -457,9 +479,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "dc75842b0",
+     "manuscript_sha256": "9dac4343875723628be9f366f174e4b44f3d4dd93dcb2d16f56530c80168f342",
+     "scope": "Scoped written reduction of actual fixed-ratio endpoint and fitted trajectory; actual mixed return inputs and full Lean theorem remain",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229938778"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "14",
@@ -493,9 +523,17 @@
      "verdict": "accept",
      "commit": "afae13933",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "7e958aa6",
+     "manuscript_sha256": "87d089c23ae29a99056b9b49b46e405bd6c5078fe1438ac54bf14bb61097dc9d",
+     "scope": "Scoped written reduction and selected-period handoff; required actual analytic inputs remain, no new Lean closure",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229481630"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "15",
@@ -533,6 +571,14 @@
      "verdict": "accept",
      "commit": "afae13933",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "7e958aa6",
+     "manuscript_sha256": "87d089c23ae29a99056b9b49b46e405bd6c5078fe1438ac54bf14bb61097dc9d",
+     "scope": "Scoped written reduction and selected-period handoff; required actual analytic inputs remain, no new Lean closure",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229481630"
     }
    ],
    "written": "notes"
@@ -608,9 +654,17 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "7e958aa6",
+     "manuscript_sha256": "87d089c23ae29a99056b9b49b46e405bd6c5078fe1438ac54bf14bb61097dc9d",
+     "scope": "Scoped written reduction and selected-period handoff; required actual analytic inputs remain, no new Lean closure",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8229481630"
     }
    ],
-   "written": "notes"
+   "written": "gaps"
   },
   {
    "id": "19",
@@ -707,8 +761,17 @@
     "D11"
    ],
    "lean": null,
-   "reviews": [],
-   "written": "open"
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "b7035a5e",
+     "manuscript_sha256": "074961f0e4852b3fbc63c4be69cdd6edca334294b2d9b51f473f0a5b1f6e5de5",
+     "scope": "Written conditional reduction; earlier physical source estimates open; no Lean theorem",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8228884846"
+    }
+   ],
+   "written": "gaps"
   },
   {
    "id": "23",
@@ -920,9 +983,17 @@
      "verdict": "accept",
      "commit": "afae13933",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225006133"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "f47e06da7",
+     "manuscript_sha256": "9c9b2c85aa77c69f4999ba0c998f3414b1517e0c5a633b2bd3a2871841a4c6e8",
+     "scope": "Written fixed-profile Schwartz word extension and target Hilbert membership reduction, preceding actual physical inputs remain; no full Lean step",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230396647"
     }
    ],
-   "written": "notes, gaps"
+   "written": "gaps"
   },
   {
    "id": "29",

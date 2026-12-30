@@ -1,1 +1,1 @@
-{"tex": "686e1efc614a4cf20efd1cccde6f682a4015066707be263f40664b2a843a4166", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Claude, without other context; the fourth reading, no errors reported"}
+{"tex": "8f66fbed4effa5ae4dbb70cc12718461b04f3e3551d2256b7313dfb5be4701e6", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Fresh context-isolated reader, exact PDF and fixed questions only; 20/20", "evidence": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230881215"}

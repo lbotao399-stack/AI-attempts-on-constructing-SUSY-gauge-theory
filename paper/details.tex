@@ -1,0 +1,228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Target theorem}
+\newtheorem{definition}{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hil}{\mathcal H}
+\newcommand{\Dom}{\mathcal D}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\SU}{\mathrm{SU}}
+% \step{NN}: a numbered step of the proof. The numbers are those of claims.json.
+\newcommand{\step}[1]{\medskip\noindent\textbf{Step #1.}\label{step#1}\ }
+\title{Details of seven steps}
+\author{Supplement to the article \texttt{main.pdf}}
+\date{}
+\begin{document}
+\maketitle
+
+\noindent This supplement keeps the longer derivations for Steps 08, 12, 13, 14, 18, 22 and~28.
+They were written by GPT and reviewed by GPT, and they summarize the project's notes. The
+article states the steps and the main ideas, and it does not depend on this text.
+For Steps 08, 12 and~13 they concern the regularization of the notes, not that of the Lean proof.
+References to sections and to other steps are to the article.
+
+\step{08} \emph{Small fields (reduction).} Use the normalized rooted block kernel with centered-box smoothing and independent auxiliary noise, with a sufficiently large prescribed ratio $b=3^m$. Fix the derivative and support requirements before choosing $b$. Write $x_s$ for the reference inverse Wilson coefficient, $\widehat g=x_{s+1}^{-1/2}$ (at $\beta=x_{s+1}$, the physical $g=2\widehat g$; on fitted boxes $g\asymp\widehat g$), $S_s=\exp[(\log\log x_s)^2]$, $t_s=x_s^{-1/2}S_s$, and $w_s=\widehat g t_s$. The small-field return is obtained from the following estimates in the anchored local coefficient norm, with the affine and wave readings removed:
+\[
+ \|E_{\rm inherited}\|\le (C_J/b+\epsilon_b(\widehat g))\|E_{\rm in}\|,
+ \qquad
+ \|E_{\rm generated}\|\le C'_J\widehat g^2(1+r_{s+1})^{C'_J}+p_s\widehat g^3.
+\]
+Here $r_{s+1}=\lceil(\log x_{s+1})^2\rceil$, $p_s$ is a fixed polynomial in $1+r_{s+1}+S_{s+1}$, and $\epsilon_b(\widehat g)\to0$ for fixed step data. The first generated term has no power of $S_{s+1}$. Since $x_{s+1}/x_s\to1$, $w_s\asymp \widehat g^2S_s$. The first polynomial is $o(S_s)$ and $p_s\widehat g\to0$. Choose $b$ for the inherited factor, then the weak entrance for the remaining terms. This gives strict return of the regular ball.
+
+The finite constrained Gaussian has the following concrete normalization. (Exact finite Gaussian and Pfaffian calculations, including the source convention, are collected in \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/6f3750a30ab1ee31e9b9a4d8ecc98910aa9ff145/n1/research/native_referee_linear_gaussian_packet104_20261230}{the source supplement}.) In the centered three-cell comparison, the gluino average has coefficient $1/9$ on 81 distinct transported sites. The antiperiodic sign sum along each length-three coordinate is odd, hence the product of the four sums is nonzero. Tree differences control the unsigned average even when the seam meets the cell. For the gauge average the polar crossing derivative is controlled by the centered tree and local square-path replacements. Thus the actual quadratic kernels obey the gap and locality hypotheses of Step~07. In the Majorana Gaussian let $Q$ be the real rectangular block map with $QQ^\dagger=1$, and $K=D+Q^\dagger Q$ the accretive fine matrix. Its Gaussian Schur block is
+\[
+ C_c(1-QK^{-1}Q^\dagger).
+\]
+The relative Pfaffian is the exponential of half the relative determinant logarithm, with the branch fixed at the reference matrix. The convergent site logarithm in powers of $1-\kappa K$ supplies that relative sum; the polynomial identity for the real-charge Pfaffian extends from a Hermitian self-dual line to these nonnormal matrices. In the $+\frac12\theta^TM\theta$ convention the normalized auxiliary multiplier is $\exp(\frac12J^TM^{-1}J)$. The projected contact multiplier cancels its opposite exactly by coisometry. This fixes the source convention, including at zero modes; the analytic large-ratio map retains its own rooted kernel.
+
+In the regular component of the analytic hierarchy, the first two occupied link terms $W_1,W_2$ and the classical cubic $R_3$ enter the connected expansion on the same selected Gaussian covariance through
+\[
+ \mathbb E(W_1+W_2)-\beta\,\operatorname{Cov}(W_1,R_3)
+       +\tfrac12\operatorname{Cov}(W_1,W_1).
+\]
+The contracted flat one-adjoint tadpole vanishes by color invariance. Gaussian integration by parts and the stationary equation identify the mean shift with the new classical second root. After removal of the first and second stationary readings, the remaining second-order terms are fixed-root contractions, which explains the absence of an external $S_{s+1}$ factor in the $\widehat g^2$ estimate. The inputs to the return estimate are the complete oriented-path and stationary sensitivity bounds, the coupled pure-gauge and occupied connected estimates with marked tails, and the same-law selected and exceptional-owner control of Step~09. These must be established for the prepared scalar marginal of the doubled gauge law, rather than identified with the bare Wilson law. (For the actual altered law see the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-doubled-target-gauge-only-mathematical-recursion.md}{gauge recursion}, the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-altered-Maxwell-one-hop-selected-occupied-component-cumulant-return.md}{occupied cumulant return}, and the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-all-array-mixed-integration-direct-hypothesis-crosswalk.md}{complete marked integration}.)
+
+The orientation reversal used for the local projection is a symmetry of the
+finite microscopic functional.  Write $d_\mu$ for the antiperiodic cut in
+direction $\mu$. On the gluino and doubled gauge grids respectively put
+\[
+ r_\mu(x)_\mu=2d_\mu+1-x_\mu,\qquad
+ R_\mu(y)_\mu=4d_\mu+4-y_\mu
+\]
+with the other coordinates unchanged (all coordinates are taken modulo the
+respective periods). Define $\mathcal R_\mu U$ by evaluating a tangential
+link at $R_\mu y$, and a normal link by
+$U(R_\mu(y+e_\mu),\mu)^{-1}$.
+The identity $R_\mu(2x+1)=2r_\mu(x)+1$ intertwines the two-link fermion
+transport: in the normal direction it reverses the order and inverts both
+links. Also $r_\mu(x+e_\mu)_\mu=d_\mu$ if and only if $x_\mu=d_\mu$,
+so the antiperiodic sign is preserved at each reversed edge.
+The positive stored fine links are permuted, with normal inversion.
+Normalized Haar is inversion invariant: for a probability left Haar
+measure, integrating $f(g^{-1}h)$ in the two orders gives $\int f$ and
+$\int f\circ\mathrm{inv}$. A tangential plaquette is transported as is;
+a plaquette containing $\mu$ is conjugate to the inverse at
+$R_\mu(y+e_\mu)$. Both $\operatorname{Re}\operatorname{tr}$ and the
+cutoff factor are unchanged, so the full fine Wilson weight is preserved.
+
+Let $P_\mu$ be the site permutation on field components and
+$S_\mu=\mathrm i\gamma_5\gamma_\mu$ act on spin, and write
+$B_\mu=P_\mu S_\mu$. Then
+$S_\mu^2=1$, $S_\mu^TC S_\mu=C$,
+$S_\mu\gamma_5 S_\mu=-\gamma_5$, and
+$S_\mu\gamma_jS_\mu=(-1)^{\delta_{\mu j}}\gamma_j$.
+The permutation has determinant one (twelve components per site);
+$S_\mu$ has two eigenvalues of each sign, so $\det B_\mu=1$.
+The reversed hopping and gamma signs cancel in the Wilson operator,
+whereas its Hermitian version changes sign. Oddness of the sign
+functional calculus therefore gives
+\[
+ C D(\mathcal R_\mu U)=B_\mu^T C D(U) B_\mu ,
+ \qquad B_\mu^TC B_\mu=C .
+\]
+Here $D(U)$ uses the actual two-link fermion transports. With $I_\beta$
+denoting the undivided integral of the target, Berezin substitution and
+the preceding gauge change of variables give, for every exterior-polynomial
+observable $A$,
+\[
+ I_\beta(A^\mu)=I_\beta(A),\qquad
+ A^\mu(U,\lambda)=A(\mathcal R_\mu U,B_\mu\lambda).
+\]
+The same congruence, with $\operatorname{diag}(B_\mu,B_\mu)$ on $(\sigma,\lambda)$,
+takes the negative-contact kernel of Step~11 to its reflected kernel. This is a linear coordinate
+reflection, not reflection positivity.
+
+In particular the corrected bilinears
+$\lambda^TCP_\pm\lambda-6$ are exchanged at $r_\mu(x)$. For a single
+fine forward face in $F_{\rho\sigma}\lambda$, a normal reflection gives
+instead the backward transported face: at $z=2r_\mu(x)+1$ its base is
+$z-e_\mu$ and its transport to $z$ is by $U(z-e_\mu,\mu)^{-1}$.
+Since $g+g^{-1}=(\operatorname{tr}g)1$ in $SU(2)$ and the Pauli matrices are traceless, the reversed orientation contributes a minus sign. Tangential faces
+need no change of stencil. Thus the reflection of a forward face is
+not a same-stencil equality on the finite grid; their difference is exactly the backward covariant difference of the
+plaquette matrix (with the sign set by the order of subtraction). This has
+one additional derivative in the covariant jet projection. The reflection signs consequently
+apply to the local operators of the signed-coordinate-equivariant rooted extraction. (The exact finite reflection and source identity are in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d96f08a2075db0a83eaa74177f7f10fee358ac15/n1/research/native_referee_source_packet109_20261230}{finite-source supplement}.)
+
+Finally, the relevant local projection can be identified before continuum rotation invariance. In covariant jets the weights of $F,D,\lambda$ are $2,1,3/2$. Color invariance and parity leave only constants, $F^2$, $\lambda^2$ and $\lambda D\lambda$ at weight at most four, modulo total covariant differences. For an even signed axis flip, a pair of two-form components transforms by the character of its symmetric-difference subset; only the empty and full subsets have the trivial character for all such flips. Oriented permutations give the scalar and epsilon contractions. The same argument using the sixteen Clifford monomials and zero or one derivative leaves scalar/pseudoscalar and vector/axial spin covariants. An orientation reversal removes the epsilon and axial terms. Both mass covariants are odd under the centered quarter rotation of Step~11, while the vector kinetic term is neutral. The constant is divided out, the gauge action changes the coupling, and the gluino kinetic term changes its normalization.
+
+\step{12} \emph{Coupling flow (reduction).} Use the inverse Wilson coefficient $\beta=4/g^2$. Fix the large blocking ratio $b$ and the pure-gauge reference schedule $x_s=x+\frac{11}{3\pi^2}s\log b$, with $\widehat g_s=x_s^{-1/2}$. Write $m_{j,N}$ for the actual stationary gauge-plus-matter increment at level $j$ of a finite history of depth $N$, counted from the terminal physical scale. The fixed-ratio endpoint integrals give the respective increments $-\frac{11}{3\pi^2}\log b$ and $+\frac{2}{3\pi^2}\log b$ in $\beta$. These are the coefficients $22/3$ and $-4/3$ in the usual $1/g^2$ normalization.
+
+\paragraph{Stationary increment.} On the actual unmasked stationary classical arrays, let $r=|k|$, $\mu=b^{-1}$, and use the annulus $C_*\mu\le r\le r_*$. For $n=0,1,2$ external link strikes the true gauge-completed vector and scalar symbols $X_I$ satisfy
+\[
+\|X_I(k+q;\xi)-X^{\rm YM}_I(k+q;\xi)\|\le C_Jr^{2-n}(r+\mu^2/r^2),\qquad \sum|\xi|\le c_*r.
+\]
+Indeed the direct-plus-row curvature metric has $\widetilde H(0)=1$; its classical cubic and quartic leading jets are those of $F=dA+[A,A]$, while inherited curvature terms have at least one more momentum power. The actual left Hessian and gauge completion cancel the longitudinal term, leaving $-D^2\delta_{\alpha\gamma}+2\operatorname{ad}F_{\gamma\alpha}$ and $-D^2$. The regulator factors $\mu^2(R^*R+\mu^2)^{-1}$ and their struck versions cost $O(\mu^2r^{-2-n})$. The same completed gap controls the inverses by $Cr^{-2}$, so telescoping the inverse/vertex products in the mixed trace, then using Cauchy at radius $c_*r$, bounds the quadratic-coefficient error by $Cr^{-4}(r+\mu^2/r^2)$. Its radial integral is bounded by $C\int_{C_*\mu}^{r_*}(1+\mu^2r^{-3})\,dr\le C(r_*+1/(2C_*^2))$. The inner region has volume $O(\mu^4)$ and coefficient $O(\mu^{-4})$ by the same massive gap; outer symbols are uniformly analytic and gapped. Thus there is no additional logarithmic error in the annular replacement.
+
+For transverse $e_1$ and external momentum $\tau e_0$, in the metric $-\operatorname{tr}XY/2$ the adjoint Casimir is $C_A=8$. The gauge determinant $\frac12\operatorname{Tr}\log X_{\rm vec}-\operatorname{Tr}\log X_{\rm sc}$ has angular quadratic trace $C_A[4\omega_1^2-16\omega_1^2\omega_0^2-4]$; the orbital multiplicity is $4/2-1=1$, the curvature-plane trace contributes $-4C_A$. On the unit sphere $\langle\omega_i^2\rangle=1/4$, $\langle\omega_i^4\rangle=1/8$, $\langle\omega_i^2\omega_j^2\rangle=1/24$ ($i\ne j$), from signed permutations and a $45^\circ$ rotation. The normalized radial measure is $r^3dr/(8\pi^2)$, giving $-11/(3\pi^2)\log b+O(1)$.
+
+For the physical four-antiperiodic occupied Gram, the exact one-half-log determinant and the two real phases give the transverse-minus-longitudinal angular trace $C_A[16\omega_1^2\omega_0^2-16\omega_1^4+8\omega_1^2]$. This comes from the actual leading overlap vertex $\frac12D_1\otimes(-i\operatorname{ad}X)$, obtained by the longitudinal discrete Ward identity; the shifted antiperiodic momenta avoid zero. The normalized dyadic errors of this replacement are bounded by $C\sum_{r\ge3q}(r+r^2+q/r)$, with the finitely many inner lattice modes paid separately, so the endpoint reading is $J_j^f=(2/(3\pi^2))\log n_j+O(1)$. The same adjacent physical occupied bra identity gives $|J_j^f+u_{f,j}-J_{j+1}^f|\le C(1+\log n_j)/n_j$.
+
+For the gauge endpoint keep the common pulled-back cut $|p_3|>d$ through the two finite determinant eliminations (coarse characters and fine pullback exactly matched). Write $H_j(d)=P_j(d)+(11/(3\pi^2))\log(1/d)$ for its bounded remainder. The true adjacent identity is $u_{g,j}+(11/(3\pi^2))\log b=\lim_{d\downarrow0}[H_{j+1}(d)-H_j(bd)]$. Both identities use the same actual history: the full altered Maxwell stationary column on the axis $te_0$ preserves the principal $e_1$ polarization by paired transverse sign flips, has leading value $b^{-1}e_1$, and all other aliases have the literal box-filter zero of order $J$. This both preserves the cut Ward identity and gives the exact factor $b^4b^{-2}b^{-2}=1$. Summing the adjacent identities before the endpoint limits leaves only bounded endpoint differences, not an added $O(1)$ on every step.
+
+At fixed $b,J$ the cumulative linear and complete metric rows at depth $d=N-j$ converge geometrically in one fixed smaller analytic norm by the exact normalized cumulative box filter and geometric accumulated noise tails. The differences of consecutive-depth inherited cubic, quartic and loop rows contract respectively by $Cb^{-2},Cb^{-4},Cb^{-2}$, with triangular forcing from earlier rows and from the convergent linear kernels; the two occupied graph degrees have diagonal $Cb^{-1},Cb^{-3}$ and the zero-moment scalar $Cb^{-1/2}$. After preselecting $b$ these are strictly below one. A finite convolution of the geometric bounds therefore gives $|u_{\bullet,j,N}-u_{\bullet,\infty}|\le Cq_*^{N-j-1}+C(1+\log n_j)/n_j$ (and exponentially small winding terms). The bounded endpoint telescopes determine the limits by their averages, namely the two stated one-loop increments. Summing the geometric and physical-mesh terms proves the displayed uniform finite-history $\ell^1$ estimate. This moving top error is not a fixed pointwise majorant before cutoff. The hereditary regular jet extraction assigns the degree-four scalar correction to $O(\widehat g_j^2)$ and the genuine fifth-and-higher/rare-tail price to a separate summable term; no assertion that $\sum\widehat g_j^2$ is finite is used.
+
+The literal angular and annular integrations are compiled in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d96f08a2075db0a83eaa74177f7f10fee358ac15/n1/research/native_referee_source_packet109_20261230}{annular source supplement}. The endpoint differences obey
+\[
+ m_{j,N}+\frac{3}{\pi^2}\log b=\varepsilon_{j,N},
+ \qquad \sup_N\sum_{j<N}|\varepsilon_{j,N}|<\infty.
+\]
+The centers of Step~13 obey $c_s=x+(3/\pi^2)s\log b+O(1)$, uniformly in the finite history, by the endpoint bound; $c_s/x_s$ is bounded between $3/4$ and $3/2$ after increasing the weak onset, and tends to $9/11$ as $s\to\infty$. The fitted inverse coefficients lie in their relative small-radius boxes, so $\widehat g_j^2=O((x+j)^{-1})$ there and the remaining $O(\widehat g_j^2)$ sum is $O(\log(1+N))$. Thus across $N$ coarseward steps the physical inverse coupling $1/g^2=\beta/4$ decreases by $\frac{6}{8\pi^2}N\log b+o(N)$, with the endpoint contribution uniformly bounded. The endpoint estimate uses the actual stationary gauge and matter loop increments of the prepared return, not a variable-ratio limit. (See the fixed-ratio \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/t12/fixed-ratio-actual-one-loop-endpoint-absolute-summability.md}{endpoint summability} and \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/t12/actual-hereditary-graded-remainder-same-fitted-map-reset.md}{hereditary remainder}.)
+
+\step{13} \emph{All scales (reduction).} Fix the large odd ratio $b=3^j$ and the finite demands of the prepared return. Choose $Q\equiv0\pmod4$ with $4\pi/Q\le e^{-b}$; choose the divisibility scale $B$ of Step~04 so that $Q\mid2B$ and $2B\ge2Q$. For each admissible terminal side $N_0=Qm$, let $h=2\lfloor(m-1)/2\rfloor+1$, $q_f=\pi h/N_0$, $q_g=2q_f$. At every finer level $s$, $hb^s$ remains odd and
+\[
+ \frac{\pi hb^s}{N_0b^s}=q_f\in[\pi/(2Q),\pi/Q].
+\]
+The antiperiodic diagonal wave and periodic gauge tests therefore exist at each level. Frequencies agree within each history; the side comparison of Step~15 uses the compatible equal-frequency subfamily.
+
+The actual ratio-two startup is a holomorphic top coupling $b_N(z)=z+C_N(z)$ on the original fine Haar and occupied source, with $|C_N(z)|\le A_N=o(\rho_N)$ on the broad disk $|z-c_N|<5\rho_N$, where $\rho_s=x_s/(1+\log x_s)^{30}$ is the shooting-radius sequence. On $|b_N-c_N|<3\rho_N$, Cauchy's inequality on the spare disk gives $|C_N'|\le A_N/\rho_N$ on $|z-b_N|\le2A_N$ after increasing the onset. The map $z\mapsto b_N-C_N(z)$ contracts this disk into itself; its iterates give the holomorphic inverse, real on the real axis. The scalar and all marked source coefficients of the startup are evaluated at this actual inverse. (See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/ratio-two-physical-complex-beta-Gaussian-forest.md}{complex startup estimates} and \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/generalized-native-shooting-top-curve.md}{top shooting curve}.)
+
+For a trial vector $\mathcal B=(\beta_0,\ldots,\beta_N)$ compute the actual fine-to-coarse arrays, using $\beta_{j+1}$ at step $j$. Let $R_j(\mathcal B)$ be the returned inverse coupling, $m_j=m_{j,N}$ the stationary increment of Step~12, and let
+\[
+ c_0=x,\quad c_{j+1}=c_j-m_j,\qquad
+ D_j(\mathcal B)=\beta_{j+1}+m_j-R_j(\mathcal B).
+\]
+\paragraph{Local correction and holomorphy.} For each scale, fix the literal read labels, chart predicates and coefficient norm of the prepared return before varying the trial couplings. On the enlarged local trial domain the actual outgoing array and actual two scalar readings are sums of the same admissible analytic labels. The complete per-anchor finite-list bounds give a uniform norm bound $M$ for every finite partial sum, and at each fixed argument absolute summability (the finite site count may be used only in this convergence check). For an admissible complex line, Schwarz on an interior disk of radius $R$ gives the common modulus $(2M+1)|z-z_0|/R$ for every finite sum. Pointwise absolute convergence and this modulus give locally uniform convergence, hence a holomorphic sum; the identical local modulus bounds the difference between a holomorphic input curve and its affine tangent by $o(|z-z_0|)$, so the curved input test also holds. No complex derivative of a hard physical mask is used. These estimates apply with a separate admissible state space at each scale.
+
+Let $H$ be the short kinetic read, $G$ the subsequent gauge test, and $L_0,S_0$ the short and long placements with $H(L_0)=1$, $H(S_0)=0$, $G(S_0)=\kappa_q>0$. For the same pre-reset array $v$, the first removal is $v_1=v-H(v)L_0$ and the second shift is $d_q=-G(v_1)/\kappa_q$. Both readings vanish on $v_1+d_qS_0$, and the signed correction subtracted from $\beta_{j+1}+m_j$ is $D=H(v)-d_q$. Thus $|D|\le H_*+G_*/\kappa_*$ with the actual short and post-removal read budgets and positive unit-response floor $\kappa_*$. In the selected norm these budgets cost $C(1+\log x_j)^{.01}w_j/t_j^2$, and $w_j/t_j^2=\sqrt{x_j/x_{j+1}}/S_j\le1/S_j$. This is the stated $d_j$, not a per-volume loss.
+
+Starting from the actual holomorphic top inverse, the local return uses only $(\beta_{s+1},a_{s+1})$ and returns both $a_s$ and its own scalar read, with the actual complete local reentry on the prescribed domain. Induct from $N$ down to $j+1$, retaining the real-conjugation identity at each step. The resulting $D_j$ is holomorphic and bounded by $d_j$ on the enlarged finer tail alone; no lower coordinate is used. The induction is valid at every finite depth (empty at zero depth). Holomorphic state dependence follows by the same induction on the eventual fitted trial. This is the local-label construction of the correction, not a separately prescribed whole-tail function.
+
+The local-to-tail analytic construction is implemented for the original fitted-coupling family in the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/0644642e10afbfbc3145229cf53be3e59d49939b/n1/research/lattice_gap_fitted_coupling_20261230}{local return supplement}. Consequently the prepared return has holomorphic $D_j$ on the enlarged fine tail $|\beta_s-c_s|<3\rho_s$ ($s>j$), with $|D_j|\le d_j=C(1+\log x_j)^{0.01}/S_j$. The fixed weak delay gives the finite-history bounds
+\[
+ 4\sum_{j<s}d_j\le \rho_s-\rho_0,
+ \qquad \sum_{j<s}\frac{d_j}{\rho_{j+1}}\le1/400 .
+\]
+For $|\delta|\le \rho_0/8$ set $\Phi_s(\mathcal B)=c_s+\delta+\sum_{j<s}D_j(\mathcal B)$. This maps the closed trial box $|\beta_s-c_s|\le \rho_s$ into itself. Cauchy's inequality along the line joining two trial vectors, on disks of radius $\rho_{j+1}/\|\mathcal B-\mathcal B'\|_\infty$, bounds
+\[
+ |D_j(\mathcal B)-D_j(\mathcal B')|
+ \le\frac{d_j}{\rho_{j+1}}\|\mathcal B-\mathcal B'\|_\infty.
+\]
+Consequently $\Phi$ contracts by $1/400$. Its unique fixed point is real for real $\delta$, by conjugation, and positive because $\rho_s<c_s$. Subtracting adjacent fixed-point equations gives $R_j(\mathcal B)=\beta_j$ exactly. Taking $x$ equal to the prescribed terminal inverse coupling and $\delta=0$ produces one consecutive physical integration at each admissible depth. The complete returned arrays of Steps~08--10 must satisfy their uniform estimates on the same prepared trial law. (See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-all-array-mixed-integration-direct-hypothesis-crosswalk.md}{mixed return} and the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230}{native shooting and mesh calculations}.)
+
+\step{14} \emph{Cutoff limit (reduction).} In the fixed-order flow, divide the undivided partition function by the product of the scalar factors extracted at all block steps. On one common subsequence of cutoff depths these compensated functions converge, for every admissible fixed period, locally uniformly in the complexified prescribed inverse-coupling coordinate, to a holomorphic function $\Delta$ depending on the period. The complex vacuum upper bound and Cauchy's estimate give the common normal-family subsequence. (The actual prepared scalar and mesh calculus is recorded in \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230}{the associated source supplement}.)
+
+Fix a real coupling and a compatible family of periods for which $\Delta>0$. At each such period the positive compensated vacuum lower bound and complete marked bounds give joint cutoff limits of normalized correlations. For higher dimensions choose a second flow, with slowly increasing order and block ratio, along a further common subsequence with the same microscopic spacing and physical bare coupling at the selected real target. Its scalar factors are accounted for separately. The auxiliary integrations preserve the same original undivided marked source. The two flows' lower literal fields are related by limiting invertible finite field-coordinate maps: the common-spacing and fit comparison and finite nondegenerate free Gram tests identify their correlations at separated points. The higher hierarchy uses the second flow's single column and subtraction prescription. (For the actual common physical law and fixed-period source limits see \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-altered-target-same-physical-selected-common-history.md}{the common history comparison} and \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bd266b56f3c02ccce511537689ba26c5f49a260f/paper/reviews/target-ratio-two/actual-centered-target-fixed-period-all-order-cutoff-limit.md}{the cutoff limit}.) The gluino mass is zero at each microscopic cutoff.
+
+\step{18} \emph{Reflection positivity (reduction).} Fix a selected period and a finite family $F_i$ of positive-half words supported strictly between the reflecting planes. On the doubled fine lattice retain the shared boundary links $G$. The fine gauge weight factors as $W_0(G)W_+(x,G)W_+(y,G)$, with $W_0\ge0$. Each crossing coarse link is a product of its two fine transports into the shared boundary. In the reflected spin frame its two Wilson blocks are negatives of mixed Gram matrices $\sum_\ell v_\ell(x)v_\ell(y)^\dagger$ and their reverses. The auxiliary exterior evolution on matrices has generator
+\[
+ {\cal L}_{xy}M=A_xM+MA_y^\dagger+
+                 \sum_\ell D_\ell(x)MD_\ell(y)^\dagger,
+\]
+with channels for both creation and removal. Moving the antiperiodic sign to the exit plane changes the reflected upper letters by a site sign. In the physical order $(\Theta F_i)F_j$ the lower word acts first; the parity and reflection phases cancel, giving the insertion $M\mapsto F_j M F_i^\dagger$ in the paired frame, also for odd words. Opposite parities pair to zero. For fixed auxiliary time $u$ write $r=u/k$ and use the corrected Euler layer
+\[
+ M\longmapsto (1+rA_x)M(1+rA_y)^\dagger+
+ r\sum_\ell D_\ell(x)MD_\ell(y)^\dagger .
+\]
+The $k$th iterate is the sum over all ordered channel words, with channels $1+rA$ and $\sqrt rD_\ell$. After the actual midpoint factorization, each whole reflected endcap is a pair of conjugate half coefficients. Absorb the physical half weights and the coefficients of the given test family into $a_\omega(G,x)$ before taking the square. The gauge integral of the unnormalized form is then
+\[
+ \int dG\,W_0(G)\sum_\omega\left|\int dx\,a_\omega(G,x)\right|^2\ge0.
+\]
+All finite physical matrices and complete bounded half-word readings are bounded at fixed cutoff; normalized conditional auxiliary probabilities preserve that bound. The layer has the form $1+(u\mathcal L+\mathcal C/k)/k$ and its $k$th power has norm at most $\exp(|u|\|\mathcal L\|+\|\mathcal C\|)$, uniformly in the compact fine gauge variables. Corrected Euler convergence to $e^{u\mathcal L}$ and dominated convergence give unnormalized positivity for the exact finite auxiliary integral. See the \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/d96f08a2075db0a83eaa74177f7f10fee358ac15/n1/research/native_referee_source_packet109_20261230}{complete finite Gram source}. (The fixed physical seam and whole-word ordering calculation is recorded in \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e6fcc9447fba0cee857f2867d992d46d0c959f77/n1/research/native_referee_physical_packet106_20261230/PR1639-actual-physical-Theta-to-native-twoSides-exact-whole-half-word-phase-cancel-dec30.md}{the reflected source proof}.)
+
+Let $P_{ij},H_{ij}$ be the compensated marked numerators of the physical and auxiliary integrals, and $D,E$ their respective compensated vacuum factors. The two fits use the same physical marked-source functions and local contact prescription. At a fixed period $D$ has a positive limit. If $|D-E|\le\epsilon$, $|P_{ij}-H_{ij}|\le\epsilon$ and $|H_{ij}|\le C$, then eventually $E>0$ and
+\[
+ \left|P_{ij}/D-H_{ij}/E\right|
+     \le \epsilon/D+C\epsilon/(DE)=:\eta .
+\]
+The real part of the normalized physical reflected form is therefore bounded below by
+$-\eta(\sum_i|c_i|)^2$ for any complex coefficients $c_i$. The common marked-history estimate in Step~05 at each fixed word order in the selected hierarchy of Step~14 makes $\eta\to0$ along the fixed-period cutoff sequence. Entrywise limits in Step~14 preserve positivity at that period (a). For the period sequence in Step~15 every fixed compact positive-half family lies in the half for all sufficiently large periods; entrywise convergence preserves the same form in infinite volume (b). The contact completion of Step~16 uses the same prescribed readings, after which continuity extends positivity to the completed positive-half test space.
+
+\step{22} \emph{Interaction (reduction).} Let $r_j=a_{q_j}\downarrow0$ be a common sequence of interior scales. Two short-distance estimates suffice for (c). First, the coordinate map from the normalized charged bilinears at scale $q$ to the fixed physical bilinears has the form
+\[
+ I_q=a_q^{-1}\beta_q C_q,\qquad C_q\longrightarrow C_\infty,
+\]
+where $C_\infty$ is invertible and the maps preserve the adjoint. The inverse coupling satisfies $\beta_q\sim(3/\pi^2)\log(1/a_q)$. This uses the ordered product of the two-by-two charged one-mark matrices, not just the running of the scalar coupling in Step~12.
+
+Second, the normalized short-distance words, including their reflected products, approach their free Wick readings with errors controlled by fixed profile seminorms. Let $Y_q$ be the vector of such a word on the vacuum, $E$ the projection onto the translation-invariant vectors, $H=P_0$, and $c_q(s)$ its vacuum value in sector $s$. The central disintegration of Step~21 gives
+\[
+  \int |c_q(s)|^2\,d\mu(s)=\|EY_q\|^2\le\|e^{-T a_q H}Y_q\|^2.
+\]
+Writing $c_0$ for the free vacuum reading, the fixed-$T$ reflected double-word comparison and the ordinary mean give $\int|c_q-c_0|^2\,d\mu\to0$, by taking $q\to\infty$ first and then $T\to\infty$ in the free theory with unique vacuum. For compact separated profiles use a Fourier basis on each support and sum these bounds in a negative Sobolev norm, of order greater than the profile derivative bound by more than two in four dimensions. A common subsequence with summable squared errors gives convergence for every such profile and every fixed word, in almost every sector. The same bound applied to subwords gives convergence of connected functions.
+
+For the fixed adjoint pair of chiral bilinears this yields
+\[
+ r_j^{-2}\bigl(\log(1/r_j)\bigr)^2G_s(f_{r_j},h_{r_j})\longrightarrow G_s^0(f,h),
+\]
+where $G_s$ is the connected Euclidean function and $G_s^0$ is a free bilinear function, nonzero for some reflected pair. The free charged plane has full reflected rank; $C_\infty^{-1}$ maps the fixed nonzero physical pair to a nonzero free adjoint pair. If there were a nonzero power-normalized boundary limit as in (c2), the same limit would hold along $r_j$. Pairwise Schwartz convergence gives a joint tempered distribution by uniform boundedness and the Schwartz kernel theorem. Its spectral support is in the forward cone, and evaluations at compact strictly ordered Euclidean profiles are continuous Fourier--Laplace tests on that cone. For $d>2$ one of these evaluations diverges; for $d\le2$ they all vanish. In the latter case injectivity of the Fourier--Laplace transform makes the proposed limit zero. This proves (c1) and (c2) from the estimates above; no all-$r$ boundary scaling limit is needed.
+
+For (c3) take a magnetic curvature component and a spinor component with nonzero free propagators. At four equally spaced times with separation $\epsilon$, the three bosonic pair products, in common units, are $1,1/256,1/81$, and the fermionic ones have signs $+,-,+$ and magnitudes $1,1/64,1/27$. Matching pairings have color factor $9$ and mismatching ones have color factor $3$. The free four-word Wick defect is therefore $\frac{65}{576}c_B^2c_F^2\epsilon^{-14}\ne0$, where $c_B,c_F$ are the corresponding propagator constants. Narrow separated profiles preserve nonvanishing. An exact Wick identity for every literal physical field would continue to the ordered Euclidean profiles, hence also hold in the normalized short-distance basis and its free limit, a contradiction.
+
+The short-distance and charged normalization estimates for the lattice of the section on the lattice must be supplied by the marked flow, the common continuum normalization and the sector construction of Steps 08, 10, 12--15, 18, 20 and~21.
+
+\step{28} \emph{Supercharges (reduction).} The spatial integrals of $S^0_\alpha$ converge in matrix elements on the Schwartz word domain to the charges of Step~19. For a fixed smooth compact time profile and a cutoff $b(\mathbf x/(R+1))$, equal to one near zero in the rescaled coordinates, denote the current integral by $Q_R$. The two factors are smooth because their product is Schwartz and each is nonzero at some point. The real spatial cutoff may have either sign: the spectral Fourier formula only requires compact smoothness, and the local commutator requires its plateau near zero. Its graph-bound seminorm grows at most polynomially in $R$. The exact local commutator on compact fields follows from conservation and spacelike locality: once the outer shell is outside the localization region, $[Q_R,A\}=[Q,A\}$, with the actual charge normalization.
+
+Here is the extension to the full Schwartz word domain. Cut off each test function in two finite words $A,B$ at radius $L=(R+1)^{1/4}$, obtaining $A_L,B_L$. All their fixed Schwartz seminorms remain bounded, and the corresponding vectors converge in every fixed energy graph norm with error $O(L^{-K})$ for every $K$. Thus $C_L=A_L^\dagger B_L$ is local in a double cone of radius $O(L)$, with both $\|C_L\Omega\|$ and $\|C_L^\dagger\Omega\|$ uniformly bounded. Only odd $C_L$ contributes. The support-uniform small-momentum estimate of the local-vector argument gives
+\[
+ \|\mathbf1_{|\mathbf P|<d}C_L\Omega\|\le CLd.
+\]
+Since the exact local commutator holds for $A_L$ at large $R$ and $Q\Omega=0$, the matrix-element error between $B_L\Omega$ and $A_L\Omega$ is the vacuum pairing with $C_L\Omega$. The fixed-time vacuum-current spectral formula gives on the momentum shell $2^{j-1}/R<|\mathbf p|\le 2^j/R$ the bound $\|E_j Q_R\Omega\|\le C_N R^{1/2}2^{-jN}$ for each $N$, with $CR^{1/2}$ on the innermost ball. The sum of the shell Cauchy--Schwarz bounds is $O(LR^{-1/2})=O(R^{-1/4})$. Replacing the compact words by the original Schwartz words costs $O((1+R)^M L^{-K})$ for some fixed $M$, by the graph energy bound, and a vanishing global charge error by its square-root energy bound. Take $K>4(M+1)$. This proves the fixed-profile matrix-element limit on the full word domain. The vacuum spectral formula also gives norm growth of order $R^{1/2}$ when the fixed time profile has nonzero spectral reading; hence strong convergence fails in general. The same argument applies to the adjoint current; the global charges are adjoint on the common domain and closable. (The source is the support-uniform estimate and shell argument in \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b4346e930d05573fed3e9195a833a0b2f9787c86/n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md}{Locality, Lemma~2 and Theorem~3}.)
+
+It remains to restrict the charges to the closed cyclic subspace generated by the fields of the target. On a compact target word, the strong approximation by localized currents with the complex time profiles of the notes places $Q A_L\Omega$ in this subspace: all approximants are smearings of the target supercurrent applied to the same local vector. Use the conjugate current with the same complex profile for the adjoint charge, rather than the adjoints of the approximate operators. The required low-current vacuum norm transfers through the same selected-sector embedding of the low dictionary in the full carrier. Since $\|Q\psi\|+\|Q^*\psi\|\le C\|(1+H)^{1/2}\psi\|$, the compact cutoff approximation in this graph norm extends both conclusions to every Schwartz target word by closedness of the subspace. Their codomain is the target Hilbert space; the charge forms act on its algebraic target word domain. Strong convergence of the special localized profiles on every Schwartz word is not needed. The \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b4346e930d05573fed3e9195a833a0b2f9787c86/n1/research/post100_actual_physical_source88_20261230/B7/U06-U11-D12-actual-all-label-localized-supercharge-graph-limit-via-canonical-low-phase-current-embedding-dec30.md}{actual low-current embedding} and \href{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b4346e930d05573fed3e9195a833a0b2f9787c86/n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md}{norm-charge construction} supply the compact approximation, with no mass gap assumption. The physical same-sector Ward, field energy and flux estimates remain the inputs of the preceding steps.
+
+\end{document}

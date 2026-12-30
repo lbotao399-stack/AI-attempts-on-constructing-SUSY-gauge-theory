@@ -7,6 +7,10 @@ for review? It is separate from the route scores in `coordination/` and
 The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)).
 The current value is in [`STATUS.md`](STATUS.md), written by `score.py`.
 
+For the finite Ward identity, the common mixing test, and a second-checker
+replay of the available Lean steps, see the [Ward supplement](ward/README.md).
+It leaves the Step 25 limit and the end-to-end verification score open.
+
 ## What 100 means
 
 A reader who knows quantum field theory, but not this repository, can
