@@ -262,10 +262,10 @@ lemma base (p : BudgetPoint) (ht : θ ≤ p.threshold) (x : Face (Per n)) :
   rw [h4]; linarith
 
 /-- The constant in the comparison of two actions. -/
-def rateOf (c : Clip) (σ C Λ : ℝ) : ℝ := 6*(c.direct+C^2/σ)+(2*C+Λ)/σ
+def rateOf (c : Clip) (σ C : ℝ) : ℝ := 6*(c.direct+C^2/σ)+2*C/σ
 
-theorem principal (hΛ : 0 ≤ Λ) (p : BudgetPoint) (ht : θ ≤ p.threshold) {β : ℝ} (hβ : 0 ≤ β) :
-    |R.principal c p β U-R.principal c p β V| ≤ (n.val:ℝ)^4*(β+1)*(θ*ε)*rateOf c σ C Λ := by
+theorem principal (p : BudgetPoint) (ht : θ ≤ p.threshold) {β : ℝ} (hβ : 0 ≤ β) :
+    |R.principal c p β U-R.principal c p β V| ≤ (n.val:ℝ)^4*(θ*ε)*(β*rateOf c σ C+Λ/σ) := by
   have hq : PlaqAxes := ⟨(0,1),by decide⟩
   have hC : 0 ≤ C := paths_nonneg R B hq
   have hσ := B.width
@@ -312,21 +312,16 @@ theorem principal (hΛ : 0 ≤ Λ) (p : BudgetPoint) (ht : θ ≤ p.threshold) {
   have t1 := (abs_add_le _ _).trans (add_le_add s1 s2)
   have t2 := mul_le_mul_of_nonneg_left t1 hβ
   refine (add_le_add t2 s3).trans ?_
-  have hn : (0:ℝ) ≤ (n.val:ℝ)^4 := by positivity
-  have k1 : 0 ≤ (n.val:ℝ)^4*(θ*ε)*(6*(c.direct+C^2/σ)+2*C/σ) := by positivity
-  have k2 : 0 ≤ β*((n.val:ℝ)^4*(θ*ε)*(Λ/σ)) := by positivity
-  have f : (n.val:ℝ)^4*(β+1)*(θ*ε)*rateOf c σ C Λ=
-      β*((n.val:ℝ)^4*6*(θ*ε*(c.direct+C^2/σ))+(n.val:ℝ)^4*(θ*ε*(2*C/σ)))+(n.val:ℝ)^4*(θ*ε*(Λ/σ))+
-      (n.val:ℝ)^4*(θ*ε)*(6*(c.direct+C^2/σ)+2*C/σ)+β*((n.val:ℝ)^4*(θ*ε)*(Λ/σ)) := by unfold rateOf; ring
-  rw [f]; linarith
+  refine le_of_eq ?_
+  unfold rateOf; ring
 
-theorem channels (hΛ : 0 ≤ Λ) (p : BudgetPoint) (ht : θ ≤ p.threshold) {β : ℝ} (hβ : 0 ≤ β) :
-    |R.inChannels c p β U-R.inChannels c p β V| ≤ (n.val:ℝ)^4*(β+1)*(θ*ε)*rateOf c σ C Λ := by
+theorem channels (p : BudgetPoint) (ht : θ ≤ p.threshold) {β : ℝ} (hβ : 0 ≤ β) :
+    |R.inChannels c p β U-R.inChannels c p β V| ≤ (n.val:ℝ)^4*(θ*ε)*(β*rateOf c σ C+Λ/σ) := by
   unfold PathData.inChannels
   rw [← mul_sub,← Finset.sum_sub_distrib,abs_mul]
   have hc : (0:ℝ)<Fintype.card Signed := by exact_mod_cast Fintype.card_pos
   rw [abs_of_pos (inv_pos.mpr hc),inv_mul_le_iff₀ hc]
-  refine (Finset.abs_sum_le_sum_abs _ _).trans ((Finset.sum_le_sum fun s _ => (h.pull s 0).principal R B hΛ p ht hβ).trans_eq ?_)
+  refine (Finset.abs_sum_le_sum_abs _ _).trans ((Finset.sum_le_sum fun s _ => (h.pull s 0).principal R B p ht hβ).trans_eq ?_)
   rw [Finset.sum_const,Finset.card_univ,nsmul_eq_mul]
 end action
 end Near

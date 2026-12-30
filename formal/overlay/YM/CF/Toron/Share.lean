@@ -244,6 +244,14 @@ lemma good_measurable (a b : Axis) (δ : ℝ) : MeasurableSet {U : Config group 
     (continuous_abs.comp (half_cont.comp (ring_cont c 0))).measurable
   exact (measurableSet_le measurable_const (h a)).union (measurableSet_le measurable_const (h b))
 
+/-- The distance to the harmful background that a good field has to keep. -/
+def gap (N : Side) : ℝ := ((N.val:ℝ)^12)⁻¹
+lemma gap_pos (N : Side) : 0 < gap N := by have : (0:ℝ)<N.val := by exact_mod_cast N.property
+                                           unfold gap; positivity
+lemma gap_le (N : Side) : gap N ≤ 1 := by
+  have h : (1:ℝ) ≤ N.val := by exact_mod_cast N.property
+  exact inv_le_one_of_one_le₀ (one_le_pow₀ h)
+
 /-- The weight of the fields with small plaquettes. -/
 def mass (S : Config group n → ℝ) (t : ℝ) (U : Config group n) : ℝ := {U | flags t U=∅}.indicator (fun U => Real.exp (-S U)) U
 lemma mass_nonneg (S : Config group n → ℝ) (t : ℝ) (U : Config group n) : 0 ≤ mass S t U :=
