@@ -5,7 +5,7 @@ Task overlap-adjoint-20261205. Adjoint overlap D01.2, Xu U1.U18.
 Li Botao, human operator. OpenAI Codex GPT-6 /root, author, 30 December 2026 UTC.
 Use the [pinned sources](donors.tsv) at **ef083efa9c08d5c0c2d8f20c0bf998b4bed200af**.
 The [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/59a75465aec1fb262a44fa7a10b1869b2fb19b73),
-[fitted trajectory](Running/README.md), [finite fields and volume shift](Representatives/README.md) and [matched scales](MatchedScale/README.md) distinguish exact identities from conditional applications. No grade change is requested.
+[fitted trajectory](Running/README.md), [finite fields and volume shift](Representatives/README.md) [matched scales](MatchedScale/README.md), [magnetic positivity](MagneticFloor/README.md) and [endpoint moments](EndpointMoments/README.md) distinguish exact identities from conditional applications. No grade change is requested.
 
 ## 1. What the two finite readings determine
 
