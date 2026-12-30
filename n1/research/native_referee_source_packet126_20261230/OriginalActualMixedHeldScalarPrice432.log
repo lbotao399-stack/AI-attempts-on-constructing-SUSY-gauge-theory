@@ -1,0 +1,8 @@
+'XuGap.OriginalActualMixedHeldScalarPrice432.mixedTrace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedHeldScalarPrice432.mixedQform_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedHeldScalarPrice432.actual_mixed_trace_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedHeldScalarPrice432.actual_mixed_quadratic_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

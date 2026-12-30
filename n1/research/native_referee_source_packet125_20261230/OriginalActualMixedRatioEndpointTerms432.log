@@ -1,0 +1,12 @@
+'XuGap.OriginalActualMixedRatioEndpointTerms432.linearRatioMixed_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedRatioEndpointTerms432.quadraticRatioMixed_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedRatioEndpointTerms432.actual_linearRatioMixed_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedRatioEndpointTerms432.actual_quadraticRatioMixed_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

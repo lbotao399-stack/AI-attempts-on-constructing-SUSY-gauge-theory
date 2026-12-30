@@ -1,0 +1,5 @@
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerNativeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerImagesInjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualTypedSeedBall851.actualChosenOwnerRootMass' depends on axioms: [propext, Classical.choice, Quot.sound]

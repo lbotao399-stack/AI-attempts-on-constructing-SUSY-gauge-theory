@@ -1,0 +1,14 @@
+'OriginalActualPairedGram432.actualQRectAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualSelectedLabelModeCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualSelectedLabelModeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualScaledDoubledRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualSpectralDiagonalSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualSelectedLabelScaledGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualWeightedSelectedLabelModeSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualWeightedSelectedLabelInterpolation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
