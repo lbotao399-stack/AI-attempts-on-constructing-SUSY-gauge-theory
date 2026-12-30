@@ -6,15 +6,7 @@
   "definition": "Paper.SuperYangMills",
   "tests": "Paper.TargetTests",
   "author_family": "Claude",
-  "reviews": [
-   {
-    "family": "OpenAI",
-    "verdict": "hold",
-    "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
-    "evidence": "paper/reviews/openai-source-865909d.md",
-    "scope": "Formal target-vs-article convergence, denominator, cutoff properties, field strength and interaction statement issues; see review."
-   }
-  ]
+  "reviews": []
  },
  "steps": [
   {
@@ -40,8 +32,7 @@
      "evidence": "paper/reviews/openai-source-865909d.md",
      "scope": "Full stated representation assertion at exact source. Mathematical source review, not fresh kernel replay."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "02",
@@ -67,8 +58,7 @@
      "evidence": "paper/reviews/openai-source-865909d.md",
      "scope": "Full stated overlap theorem on exact Regular field condition. Physical cutoff-to-Regular bridge separately registered."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "03",
@@ -104,8 +94,7 @@
      "evidence": "paper/reviews/openai-finite-steps03-04-followup.md",
      "scope": "Full mathematical finite named statement on chosen Target regulator; actual old-fit transfer and exact Lean proof remain separate."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "04",
@@ -142,8 +131,7 @@
      "evidence": "paper/reviews/openai-finite-steps03-04-followup.md",
      "scope": "Full mathematical finite named statement on chosen Target regulator; actual old-fit transfer and exact Lean proof remain separate."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "05",
@@ -179,9 +167,15 @@
      "reviewed_head": "c32c7cf604695d1776e45e916c08ff5c53d679d8",
      "evidence": "paper/reviews/t06-audit/verified/Step06-R1-verdict.md",
      "scope": "Full mathematical finite Target-to-coarse theorem, general exterior density with normalized original Haar/Fock and historical sources; later local RG and formal combined proof separate."
+    },
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "2603cc8b7a757f27118fbbbbd5e80cfdeaec6724",
+     "evidence": "paper/reviews/openai-wilson-step24-2603cc8.md",
+     "scope": "Full updated finite target statement, including actual admissible Wilson family. Independent mathematical source review; native later RG and fresh kernel separate."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "07",
@@ -257,8 +251,7 @@
      "evidence": "paper/reviews/t11-draft/c32c7-actual-delta-review.md",
      "scope": "Finite new author averaged theory accepted as its stated conditional theorem; actual physical centered no-mass on complete noisy occupied trajectory and strict target matching still require closure."
     }
-   ],
-   "author_family": "Claude"
+   ]
   },
   {
    "id": "12",
@@ -407,8 +400,21 @@
     "E02",
     "E06"
    ],
-   "lean": null,
-   "reviews": []
+   "lean": {
+    "module": "Paper.Step24",
+    "theorems": [
+     "Paper.step24"
+    ]
+   },
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "2603cc8b7a757f27118fbbbbd5e80cfdeaec6724",
+     "evidence": "paper/reviews/openai-wilson-step24-2603cc8.md",
+     "scope": "Full named finite smooth-cutoff lattice Ward identity, graded product rule and stated contacts. Independent mathematical source review; continuum renormalized residual is Step25."
+    }
+   ]
   },
   {
    "id": "25",

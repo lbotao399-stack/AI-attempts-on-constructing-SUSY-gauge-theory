@@ -261,7 +261,7 @@ The comparison identifies the reflected halves and their normalizations on the a
 
 \step{06} \emph{Block transformation.} Averaging over cells of side three defines a gauge covariant map from fine to coarse fields. The finite gauge measures and gluino functionals compose exactly, including sources.
 In the formal proof a finite theory consists of a gauge measure and a Grassmann linear functional at each gauge field. For a bounded measurable observable of the block fields, its value in the pushed-down theory equals the value of the pullback in the original theory. The result holds after any finite number of block steps and preserves gauge invariance. The code uses the actual gauge and gluino maps at the prescribed cell centers, including their parallel transport.
-The original massless theory is also constructed in the formal proof: for a weight equal to the target Wilson density its value is exactly the target lattice integral. The averaged field is $\sigma=\lambda+\xi$, where $\xi$ has a sitewise independent Gaussian exterior integral. There is a nonzero constant $c$ and a gauge-independent linear averaging map $E$, with $E(1)=1$, such that the averaged functional on $O$ is $c$ times the original lattice functional on $E(O)$. This is the precise finite identity proved in \texttt{Paper.Average} and \texttt{Paper.Step06}. It does not require $D^{-1}$.
+The original massless theory is also constructed in the formal proof. The target Wilson weight satisfies the finite admissibility condition: the two-hop plaquette is a product of four conjugated fine plaquettes and the adjoint chord is bounded by twice the fundamental chord. The explicit Wilson family therefore defines the required finite measure, and its value is exactly the target lattice integral. The averaged field is $\sigma=\lambda+\xi$, where $\xi$ has a sitewise independent Gaussian exterior integral. There is a nonzero constant $c$ and a gauge-independent linear averaging map $E$, with $E(1)=1$, such that the averaged functional on $O$ is $c$ times the original lattice functional on $E(O)$. This is the precise finite identity proved in \texttt{Paper.Average} and \texttt{Paper.Step06}. It does not require $D^{-1}$.
 The subsequent analytic estimates use the actual normalized conditional noisy gauge kernel and the specified physical cell and occupied-state comparisons. For a normalized kernel $K(V\mid U)$ the image weight is $\int K(V\mid U)w(U)\,dU$ and Fubini composes two such kernels. The deterministic finite map just described and these stochastic auxiliary comparisons should not be identified without a source comparison. Also, integrating the extra gauge links at spacing $a/2$ while fixing the two-hop gluino links is an exact Haar fiber integral, not an equality to the original-site product Wilson density. The corresponding startup estimates and source normalization are needed before using the earlier multiscale bounds.
 
 \section{The flow of the coupling}\label{sec:flow}
@@ -396,8 +396,19 @@ However, it can mix with operators of lower dimension. The steps below must iden
 the entire permitted mixing, prove the vanishing of the remaining insertions in the original
 normalized correlations, and retain the contact terms required by the Ward identities.
 
-\step{24} \emph{Lattice identity.} Vary the lattice fields by the supersymmetry transformation with a parameter that depends on position. The finite integral gives an exact identity between the divergence
-of a lattice supercurrent, contact terms, and an explicit breaking term.
+\step{24} \emph{Lattice identity.} For the local variation $\delta_{x,\alpha}$ at a site $x$ and spin index $\alpha$, let
+$S^\mu_\alpha(x)=\sum_{\rho,\sigma,s}(\gamma_\rho\gamma_\sigma\gamma_\mu)_{\alpha s}
+\operatorname{Tr}(F_{\rho\sigma}\lambda_s)(x)$ in the lattice normalization. The exact finite integral identity proved in \texttt{Paper.step24} is
+\[
+ \langle\delta_{x,\alpha}O\rangle
+ =\frac{\beta}{4}\sum_\mu\langle O(S^\mu_\alpha(x)-S^\mu_\alpha(x-\hat\mu))\rangle
+ +\langle OX_\alpha(x)\rangle .
+\]
+Here brackets denote the unnormalized lattice functional for a smooth $O$ and a smooth nonnegative class cutoff. $X$ is the variation of the action (with the opposite sign) minus the indicated divergence. Haar integration by parts on the first constituent of each two-hop link and Berezin integration by parts give the identity. At a zero of the cutoff its derivative vanishes, and the bounded exterior polynomial controls the product with the cutoff. The right odd variation satisfies
+\[
+ \delta(AB)=A\delta B+(\delta A)(-1)^F B ,
+\]
+where the parity automorphism acts on $B$. It vanishes on the specified local fields at any other site; the same-site chiral bilinear varies into the curvature--gluino operator. This is the finite contact identity used below.
 
 \step{25} \emph{The breaking vanishes.} After a finite renormalization of the current, the breaking term tends to zero in every correlation at separated points.
 \emph{Idea:} lattice symmetry and Step~11 restrict the operators with the right quantum numbers
