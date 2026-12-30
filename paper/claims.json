@@ -6,7 +6,14 @@
   "definition": "Paper.SuperYangMills",
   "tests": "Paper.TargetTests",
   "author_family": "Claude",
-  "reviews": []
+  "reviews": [
+   {
+    "family": "GPT",
+    "verdict": "object",
+    "commit": "2603cc8b7",
+    "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+   }
+  ]
  },
  "steps": [
   {
@@ -24,7 +31,14 @@
      "Paper.step01"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "02",
@@ -42,13 +56,20 @@
      "Paper.step02"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "03",
    "part": "Regulator",
    "title": "Finite functional",
-   "statement": "At every cutoff and volume the partition function is nonzero, the sign of the Pfaffian is fixed globally, and all source coefficients are finite, including those at zero modes.",
+   "statement": "On the support of the weight, at every volume, the sign of the Pfaffian is fixed globally, the partition function is nonzero, and all source coefficients are finite, including those at zero modes.",
    "gates": [
     "A03",
     "A04",
@@ -61,13 +82,20 @@
      "Paper.step03"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "04",
    "part": "Regulator",
    "title": "Exact identities",
-   "statement": "The finite functional is gauge covariant and satisfies the exact gauge and axial identities with explicit contact terms.",
+   "statement": "The finite functional is gauge invariant and satisfies the exact axial identity, in finite and in infinitesimal form, with explicit contact terms. The index is a multiple of four when the period is a multiple of 2B and the plaquettes are close to one, uniformly in the volume.",
    "gates": [
     "A02",
     "A08",
@@ -77,11 +105,17 @@
    "lean": {
     "module": "Paper.Step04",
     "theorems": [
-     "Paper.step04",
-     "Paper.cutoffWeight"
+     "Paper.step04"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "05",
@@ -110,7 +144,14 @@
      "Paper.step06"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "07",
@@ -167,7 +208,7 @@
    "id": "11",
    "part": "Flow",
    "title": "The gluino mass stays zero",
-   "statement": "The rotation of the gluino by i is an exact symmetry at every gauge field, because the lattice index is a multiple of four. It excludes a gluino mass term at every scale.",
+   "statement": "The rotation of the gluino by i is an exact symmetry at every gauge field, because the lattice index is a multiple of four. At every scale the weight of the gluino contains only products of fields with chirality divisible by four, and so does its logarithm wherever the constant term is nonzero. This excludes a gluino mass term.",
    "gates": [
     "B08",
     "C08"
@@ -178,7 +219,14 @@
      "Paper.step11"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "12",
@@ -333,7 +381,14 @@
      "Paper.step24"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "2603cc8b7",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+    }
+   ]
   },
   {
    "id": "25",

@@ -1,0 +1,4 @@
+{"upstream": "b239df1029d9bae9e6e79cf95b49157b9795f35d22c5cd266065b986b8cb7c87", "result": "7407862f91bc1734d4941dbfc8637ef52d547f0910f60ea7bc3fc653b3fd06f2", "edits": [[41, 16, 16, ",num"],
+ [41, 133, 133, "fun i=>(num i).sub ((num i).wage 2),"],
+ [48, 16, 16, ",num"],
+ [48, 197, 197, "fun i=>(num i).rsmul v,"]]}

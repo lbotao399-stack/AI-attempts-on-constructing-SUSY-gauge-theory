@@ -1,5 +1,5 @@
 {
- "source": "30ce49ead0850ac63adb7b39d190faa8a963ede007fd5231a174d526681cc021",
+ "source": "e1882d60fc084aca6ffc19cb44dce62ca6faf286a6145331ca8a1a2801f63470",
  "theorems": {
   "Paper.step01": [
    "propext",
@@ -17,11 +17,6 @@
    "Quot.sound"
   ],
   "Paper.step04": [
-   "propext",
-   "Classical.choice",
-   "Quot.sound"
-  ],
-  "Paper.cutoffWeight": [
    "propext",
    "Classical.choice",
    "Quot.sound"
@@ -45,9 +40,9 @@
  "statement": {
   "compiled": true,
   "definitions": 60,
-  "lines": 272,
+  "lines": 279,
   "undocumented": [],
-  "tests": 14
+  "tests": 15
  },
  "clean_build": false,
  "axiom_audit": false,

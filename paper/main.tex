@@ -42,7 +42,7 @@ $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$. The Dirac index $\alpha$ runs over 
 
 \begin{theorem}[Claimed]\label{thm:main}
 There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$ such that the
-correlations of the renormalized fields in the lattice theory of Section~\ref{sec:lattice} converge at separated points.
+correlations of the renormalized fields in the lattice theory of Section~\ref{sec:lattice} converge as distributions at points with distinct Euclidean times.
 The limit is an average, with respect to a probability measure, over a set of vacuum sectors. In almost every sector it is the Euclidean correlation of a quantum field theory on
 Minkowski space with a Hilbert space $\Hil$, a unit vector $\Omega$, a dense domain $\Dom$, and a unitary representation of the universal cover of
 the Poincar\'e group with generators $P_\mu$, such that
@@ -50,8 +50,9 @@ the Poincar\'e group with generators $P_\mu$, such that
 \item[(a)] the joint spectrum of $P$ lies in the closed forward cone, and $\Omega$ is the only invariant vector up to a factor;
 \item[(b)] the three kinds of fields are covariant operator-valued distributions on $\Dom$, their products applied to $\Omega$ span a
 dense subspace, and they commute or anticommute at spacelike separation;
-\item[(c)] the connected two-point function $G(r)$ of $\Tr\lambda_L\lambda_L$ and its adjoint is not zero, and there is no $d$ for which
-$r^{d}G(r)$ has a finite nonzero limit as the Euclidean distance $r$ tends to $0$;
+\item[(c)] the theory is not free, in the following sense. Let $W(f,h)$ be the connected two-point function of $\Tr\lambda_L\lambda_L$ and its adjoint,
+smeared with test functions $f,h$, and let $f_s(x)=f(x/s)$. Then $W\ne0$, and there is no $d$ for which $s^{-d}\,W(f_s,h_s)$ converges for all $f,h$ as $s\to0$ to a limit that is not
+identically zero. Moreover, some four-point function of the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ is not the antisymmetrized sum of products of two-point functions;
 \item[(d)] there are operators $Q_\alpha$, $\alpha=1,2$, defined on $\Dom$ together with their adjoints, such that as sesquilinear forms on $\Dom$
 \[
 \{Q_\alpha,Q_{\dot\beta}^{*}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0,\qquad
@@ -68,9 +69,9 @@ is conserved, $Q_\alpha$ is the space integral of $S^0_\alpha$, the $Q_\alpha$ f
 \end{enumerate}
 \end{theorem}
 
-Property (c) excludes a trivial limit. In a free theory, massless or massive, and in every scale invariant theory
-$G(r)$ behaves like a power at short distance. The expected behavior is $r^{-6}(\log r)^{-2}$, where the logarithm is the running of the coupling (Step~22). A nonzero connected correlation would not show interaction, because $\Tr\lambda_L\lambda_L$ is a
-composite field and has nonzero connected correlations also in the free theory.
+Property (c) excludes a trivial limit. Its first part fails in every scale invariant theory, and for the bilinears of free fields, massless or massive, because there $W$ scales like a power at short distance.
+The expected behavior at Euclidean distance $r$ is $r^{-6}(\log r)^{-2}$, where the logarithm is the running of the coupling (Step~22). Its second part excludes generalized free fields, whose two-point function can be arbitrary.
+Neither part alone would suffice: $\Tr F_{\rho\sigma}\lambda_\alpha$ is a composite field, so its four-point functions do not factorize in the free theory either.
 
 In (e) the classical current is the term with $z$. It satisfies $\gamma_\mu S^\mu=0$, which can hold only in a scale invariant theory.
 The term with $y$ is the anomaly. If the fields are normalized at a length $\mu^{-1}$, it is of relative order $g^2(\mu)$. If (c) holds, which is still open (Step~22), it cannot vanish.
@@ -80,7 +81,7 @@ The theorem does not claim uniqueness of the limit, a mass gap, confinement, or 
 \paragraph{The formal statement.}
 Theorem~\ref{thm:main} is written in Lean as \texttt{Paper.SuperYangMills} in the file \texttt{Target.lean}. It uses 60 definitions
 of this project, listed with their physical meaning in \texttt{dictionary.md}, and otherwise only the library Mathlib.
-Fourteen theorems in \texttt{TargetTests.lean} test the definitions. For example, the Lorentz matrices preserve the Minkowski form,
+Fifteen theorems in \texttt{TargetTests.lean} test the definitions. For example, the Lorentz matrices preserve the Minkowski form,
 the supersymmetry algebra makes the energy nonnegative, and a scale invariant theory does not satisfy~(c).
 
 \paragraph{How to read the proof.}
@@ -98,14 +99,14 @@ the gluino mass must be excluded by another argument (Step~11).
 \section{The lattice theory}\label{sec:lattice}
 
 \paragraph{Lattice and gauge field.}
-Let $\Lambda=(\mathbb Z/2N\mathbb Z)^4$ with spacing $a/2$, so that the period is $L=Na$. We take $N=3^kN_0$ and block $k$ times, up to the fixed length
+Let $\Lambda=(\mathbb Z/2N\mathbb Z)^4$ with spacing $a/2$, so that the period is $L=Na$. We take $N=3^kN_0$, where $N_0$ is a multiple of the number $2B$ of Step~04, and block $k$ times, up to the fixed length
 $\ell=3^ka$, at which the coupling is still small. A gauge field assigns $U_\mu(x)\in\SU(2)$ to each link and is periodic.
 Write $U_p$ for the product of links around a plaquette $p$. The weight of a gauge field is
 \[
 \prod_p W_\beta(U_p)\prod_{x,\mu}dU_\mu(x),\qquad W_\beta(U)=e^{\frac\beta2\Tr U}\,\eta(U),\qquad \beta=4/g^2 .
 \]
-Here $\eta\ge0$ is a fixed smooth class function of positive type with $\eta(1)>0$ that vanishes unless $\|1-U\|<\varepsilon_0$, where
-$\varepsilon_0$ is a small constant that does not depend on the coupling or the volume.
+Here $\eta\ge0$ is a fixed smooth class function with $\eta(1)>0$ that vanishes unless $\|1-U\|\le\varepsilon_0$, where
+$\varepsilon_0$ is a small constant that does not depend on the coupling or the volume. We choose $\eta$ of positive type, which Step~05 uses, and $\varepsilon_0$ at most the $\varepsilon$ of Step~04.
 The cutoff $\eta$ keeps every plaquette close to $1$. In perturbation theory it shifts $\beta$ by a finite amount and changes terms of dimension above four,
 so it is not expected to change the continuum limit. The proof does not compare the two weights.
 
@@ -118,6 +119,7 @@ D=\tfrac12\bigl(1+\gamma_5\operatorname{sign}H\bigr),\qquad D_m=m+(1-m)D .
 \]
 The gluino $\lambda$ has twelve Grassmann components at each site. Its weight is $\exp(\frac12\lambda^{T}CD_m\lambda)$,
 where $C$ is the charge conjugation matrix. Integration over $\lambda$ gives $\Pf(CD_m)$. The theory of interest has $m=0$.
+The lattice versions of the bilinears are $\lambda^{T}CP_\pm\lambda-6$ at one site, with $P_\pm=\frac12(1\pm\gamma_5)$. The constant removes a mixing with the unit operator (Step~11).
 
 \step{01} \emph{Group and matter.} The adjoint representation of $\SU(2)$ is unitary and real. If $X\in\mathfrak{su}(2)$, then
 $\Tr\Ad(X)^2=4\Tr X^2$ and $\Tr\Ad(X)^3=0$. The first equality fixes the gluino's share of the coupling flow. The second says that the
@@ -129,7 +131,7 @@ Hence $D$ exists, satisfies $\gamma_5D+D\gamma_5=2D\gamma_5D$, and has a kernel 
 sign function then gives the decay.
 
 \step{03} \emph{Finite functional.} The matrix $CD_m$ is antisymmetric. With the orientation fixed at $m=1$, $\Pf(CD_m)>0$ for $0<m\le1$ and
-$\Pf(CD_0)\ge0$ for every gauge field, and the partition function at $m=0$ is positive. All source coefficients are finite, also
+$\Pf(CD_0)\ge0$ for every gauge field in the support of the weight, and the partition function at $m=0$ is positive. All source coefficients are finite, also
 at gauge fields where $D$ has zero modes. \emph{Idea:} the adjoint is real, and therefore the Pfaffian is real. The eigenvalues of $D_m$ have real part at least $m$, so the Pfaffian has no zero for $0<m\le1$.
 It is continuous in $m$ and keeps the sign that it has at $m=1$. The sign matters again in Step~15.
 
@@ -138,7 +140,8 @@ It is continuous in $m$ and keeps the sign that it has at $m=1$. The sign matter
 \lambda\to e^{i\alpha\gamma_5(1-D)}\lambda
 \]
 leaves the action at $m=0$ unchanged and multiplies the measure by $e^{-i\alpha\nu}$, where $\nu=\Tr\gamma_5(1-D)$ is an integer, the index. It gives an exact identity for every
-source. For $U$ in the support of the weight, $\nu\in4\mathbb Z$.
+source. Its infinitesimal form is $\nu\langle A\rangle_U=\langle\delta A\rangle_U$ for every product $A$ of gluino fields, where $\delta$ replaces each factor $\lambda$ in turn by $\gamma_5(1-D)\lambda$.
+For every sufficiently large $B$ there is an $\varepsilon$ such that $\nu\in4\mathbb Z$ whenever the period $N$ is a multiple of $2B$ and all plaquettes are within $\varepsilon$ of $1$. The volume does not enter.
 \emph{Idea for the index:} compare two operators. Because the plaquettes are close to $1$, there is a unit vector field $p$ in two copies of the doublet that varies slowly under parallel
 transport. To find it, choose unit vectors at the centers of the faces of a coarse grid, one after another, and interpolate between them. Inside a cell of the grid the transport depends little on the path. A choice fails if an interpolation
 with earlier choices comes close to zero. The failing vectors lie near sets of dimension at most four in the unit sphere of $\C^2\oplus\C^2$, which has dimension seven. These sets have small measure, so a good vector remains. For one doublet the sphere has dimension three
@@ -186,7 +189,9 @@ D^{-1}=1+S,\qquad \gamma_5S+S\gamma_5=0 .
 \]
 The constant $1$ connects a site only with itself. A Gaussian average absorbs it, and the averaged gluino has a propagator made from $S$. This propagator is unchanged if the
 components of $\lambda$ of positive and negative chirality are multiplied by $i$ and $-i$. The theorem of Nielsen and Ninomiya does not forbid this, because $S$ vanishes at the momenta of the doublers and has no local
-inverse. The construction uses only $S$. Where $D$ has zero modes, $S$ is replaced by the projection onto the positive eigenvectors of $H$. The simple substitution commutes with the later block steps. Hence every term of the interaction has a chirality divisible by four. A mass term has chirality $\pm2$ and is absent at every scale.
+inverse. The construction uses only $S$. Where $D$ has zero modes, $S$ is replaced by the projection onto the positive eigenvectors of $H$. The simple substitution commutes with the later block steps. Hence in the weight of the gluino at every scale each product of fields has a chirality divisible by four. Where this weight has a nonzero constant term it is a constant times the exponential of an interaction, and the same holds for the interaction.
+A mass term has chirality $\pm2$ and is absent. At a gauge field with $\nu\ne0$ the constant term can vanish; the statement about the weight still holds there.
+The average changes $\lambda^{T}CP_\pm\lambda$ into $\lambda^{T}CP_\pm\lambda-6$, so these bilinears change sign under the symmetry and their lattice expectation values vanish.
 
 \step{12} \emph{Coupling flow.} A block step of ratio $3$ lowers the inverse coupling $1/g^2$ by $\frac{6}{8\pi^2}\log3$, plus a term of order $g^2$, plus an error that is summable over the scales. The gauge field contributes
 $\frac{22}3$ and the gluino $-\frac43$ to the coefficient $6$. \emph{Idea:} one-loop integrals, with Step~01 for the group factors.
@@ -221,9 +226,9 @@ The periodic box also breaks rotations, and this effect is contained in the same
 \step{21} \emph{Vacuum sectors.} The translation-invariant vectors of $\Hil$ may form a space of dimension greater than one. The bounded operators that commute with all fields and all translations form a commutative algebra, and they decompose the theory into an integral over a probability space. A point of this space is a
 vacuum sector. Almost every sector has a unique vacuum. \emph{Idea:} positivity, covariance, locality, field equations and conservation laws are countably many identities and inequalities between correlations with arbitrary further fields. They therefore pass to almost every sector.
 
-\step{22} \emph{Interaction.} The function $G(r)$ satisfies (c) in almost every sector.
-\emph{Idea:} for the canonically normalized gluino, $g^2\Tr\lambda_L\lambda_L$ is independent of the normalization scale up to a factor that tends to one. At short distance $G(r)$ is therefore $r^{-6}(\log r)^{-2}$ up to a
-constant factor, by the coupling flow of Step~12. This leading term multiplies the unit operator, so it is the same in every sector. \emph{State:} this step is open. The project's notes prove a different property, which neither implies (c) nor follows from it:
+\step{22} \emph{Interaction.} Property (c) holds in almost every sector.
+\emph{Idea:} let $G(r)$ be the Euclidean form of $W$. For the canonically normalized gluino, $g^2\Tr\lambda_L\lambda_L$ is independent of the normalization scale up to a factor that tends to one. At short distance $G(r)$ is therefore $r^{-6}(\log r)^{-2}$ up to a
+constant factor, by the coupling flow of Step~12. This leading term multiplies the unit operator, so it is the same in every sector. The four-point functions tend at short distance to those of the composite field $\Tr F\lambda$ in the free theory, which do not factorize. \emph{State:} this step is open. The project's notes prove a different property, which neither implies (c) nor follows from it:
 certain correlations of higher order differ from their values in the free theory.
 
 \step{23} \emph{Stress tensor.} There is a symmetric conserved local field $T_{\mu\nu}$ whose integrals generate the translations of Step~19. \emph{Idea:} displace the lattice fields by an amount that depends on position. The exact identity that follows contains a lattice tensor and a remainder of dimension five.

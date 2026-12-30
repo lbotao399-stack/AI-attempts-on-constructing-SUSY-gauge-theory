@@ -234,8 +234,8 @@ lemma hyperbolic_ne : berezinOn (gaussianOn (hyperbolic (n:=n))) ≠ 0 := by
     rw [factors_top (Finset.nodup_toList _),map_one]
   rw [one] at k; exact one_ne_zero k
 /-- The Gaussian integral of an invertible antisymmetric matrix does not vanish. -/
-theorem gaussian_ne {C : Matrix n n ℂ} (u : IsUnit C.det) (a : Cᵀ=-C) : 
-    body (partialIntegral (subst first (gaussianOn (-C)))) ≠ 0 := by
+theorem gaussian_both {C : Matrix n n ℂ} (u : IsUnit C.det) (a : Cᵀ=-C) :
+    body (partialIntegral (subst first (gaussianOn (-C)))) ≠ 0 ∧ berezinOn (gaussianOn C) ≠ 0 := by
   have R : ∃ R : Matrix (n ⊕ n) (n ⊕ n) ℂ, Rᵀ*fromBlocks (-C) 0 0 C*R=hyperbolic := by
     refine ⟨fromBlocks 1 (-((1/2:ℂ) • C⁻¹)) 1 ((1/2:ℂ) • C⁻¹),?_⟩
     have i : C*C⁻¹=1 := mul_nonsing_inv _ u
@@ -260,7 +260,9 @@ theorem gaussian_ne {C : Matrix n n ℂ} (u : IsUnit C.det) (a : Cᵀ=-C) :
     change subst second (grassExp (form C)) ∈ _
     rw [exp_subst _ (form_body C),subst_form]; exact exp_central (form_even _)
   rw [gaussian_blocks,Subalgebra.mem_center_iff.mp cen,partial_spec,partial_first,smul_mul_assoc,one_mul,map_smul,smul_eq_mul] at z
-  exact left_ne_zero_of_mul z
+  exact ⟨left_ne_zero_of_mul z,right_ne_zero_of_mul z⟩
+theorem gaussian_ne {C : Matrix n n ℂ} (u : IsUnit C.det) (a : Cᵀ=-C) :
+    body (partialIntegral (subst first (gaussianOn (-C)))) ≠ 0 := (gaussian_both u a).1
 
 lemma berezin_change {R M K : Matrix n n ℂ} (h : Rᵀ*M*R=K) (d : det R=1) (y : Grass n) :
     berezinOn (gaussianOn K*subst R y)=berezinOn (gaussianOn M*y) := by

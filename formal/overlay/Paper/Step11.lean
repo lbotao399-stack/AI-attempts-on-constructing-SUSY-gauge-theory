@@ -1,4 +1,4 @@
-import Paper.Invariance
+import Paper.Bilinear
 
 /-! # Step 11: the gluino mass stays zero -/
 namespace Paper
@@ -63,41 +63,68 @@ theorem interaction_chirality {f : Grassmann N →ₗ[ℂ] ℂ} (h : ∀ A, f (s
     rw [s,quarter_word] at k
     exact power_four (mul_right_cancel₀ hl (k.symm.trans (one_mul _).symm))
 
+/-- The selection rule for the weight itself. It does not need an interaction. -/
+theorem weight_chirality {f : Grassmann N →ₗ[ℂ] ℂ} (h : ∀ A, f (subst (diagonal quarter) A) = f A) (l : List (Component N))
+    (n : coefficient l (weightOf f) ≠ 0) : (4:ℤ) ∣ (l.map chirality).sum := by
+  have k := coefficient_diagonal quarter l (weightOf f)
+  rw [weight_invariant quarter_det h,quarter_word] at k
+  exact power_four (mul_right_cancel₀ n (k.symm.trans (one_mul _).symm))
+lemma equal_chirality {p q : Component N} (e : chirality p = chirality q) : ¬ (4:ℤ) ∣ ([p,q].map chirality).sum := by
+  intro d
+  simp only [List.map_cons,List.map_nil,List.sum_cons,List.sum_nil,add_zero,e] at d
+  unfold chirality at d; split_ifs at d <;> omega
+
 /-- **Step 11.** Consider the lattice theory with a weight that vanishes unless the plaquettes are close to one, on a
-lattice whose period is a multiple of `2B`. After any number of block steps, and at almost every block field:
-(1) the integral over the remaining gluino fields is the Berezin integral against `c exp S`, provided that its weight has
-a constant term;
-(2) every coefficient of such an interaction `S` belongs to a product of fields with chirality divisible by four;
-(3) in particular `S` has no mass term: the coefficient of two components of equal chirality vanishes. -/
-theorem step11 : ∃ B₀ : ℕ, ∀ B : ℕ+, B₀ ≤ B → ∃ ε > (0:ℝ), ∀ (N : ℕ+) (k : ℕ), (∃ M : ℕ+, fine N k = M*2*B) →
-    ∀ (w : Weight (fine N k)) (cut : Lattice (fine N k)),
-    (∀ U, w.density U ≠ 0 → ∀ x i j, i ≠ j → ‖(plaquette U x i j).val - 1‖ ≤ ε) →
-    ∀ᵐ V ∂((original cut w).blocks k).measure,
-      let f := ((original cut w).blocks k).gluino V
-      (body (weightOf f) ≠ 0 → ∃ c S, IsInteraction f c S) ∧
-      ∀ c S, IsInteraction f c S →
-        (∀ l, coefficient l S ≠ 0 → (4:ℤ) ∣ (l.map chirality).sum) ∧
-        ∀ p q, chirality p = chirality q → coefficient [p,q] S = 0 := by
+lattice whose period is a multiple of `2B`. After any number of block steps, and at almost every block field, the integral
+over the remaining gluino fields is the Berezin integral against an element `W` of the Grassmann algebra. Then:
+(1) every product of gluino fields that occurs in `W` has chirality divisible by four, so no product of two fields of equal
+chirality occurs;
+(2) if `W` has a constant term, then `W = c exp S`; every product of fields in every such `S` has chirality divisible by four;
+in particular `S` has no mass term. (At a gauge field of nonzero index the constant term of `W` can vanish. Then only (1) applies.)
+(3) In the lattice theory of the target theorem the integral of the chiral bilinears vanishes. -/
+theorem step11 : ∃ B₀ : ℕ, ∀ B : ℕ+, B₀ ≤ B → ∃ ε > (0:ℝ),
+    (∀ (N : ℕ+) (k : ℕ), (∃ M : ℕ+, fine N k = M*2*B) → ∀ (w : Weight (fine N k)) (cut : Lattice (fine N k)),
+      (∀ U, w.density U ≠ 0 → ∀ x i j, i ≠ j → ‖(plaquette U x i j).val - 1‖ ≤ ε) →
+      ∀ᵐ V ∂((original cut w).blocks k).measure,
+        let f := ((original cut w).blocks k).gluino V
+        (∀ A, f A = berezinOn (weightOf f * A)) ∧
+        (∀ l, coefficient l (weightOf f) ≠ 0 → (4:ℤ) ∣ (l.map chirality).sum) ∧
+        (∀ p q, chirality p = chirality q → coefficient [p,q] (weightOf f) = 0) ∧
+        (body (weightOf f) ≠ 0 → ∃ c S, IsInteraction f c S) ∧
+        ∀ c S, IsInteraction f c S →
+          (∀ l, coefficient l S ≠ 0 → (4:ℤ) ∣ (l.map chirality).sum) ∧
+          ∀ p q, chirality p = chirality q → coefficient [p,q] S = 0) ∧
+    ∀ (N : ℕ+), (∃ M : ℕ+, N = M*2*B) → ∀ (β : ℝ) (c : SU2 → ℝ), IsCutoff c → (∀ g, c g ≠ 0 → ‖g.val - 1‖ ≤ ε) →
+      ∀ (x : Lattice N) (u : Bool), latticeIntegral β c (fun U => latticeField x U (.bilinear u)) = 0 := by
   obtain ⟨B₀,H⟩ := index_multiple
   refine ⟨B₀,fun B hB => ?_⟩
   obtain ⟨ε,he,I⟩ := H B hB
-  refine ⟨ε,he,fun N k hM w cut small => ?_⟩
-  have ch : (original cut w).Chiral := by
-    refine original_chiral cut w fun U hU => ?_
-    have s := small U hU
-    obtain ⟨M,e⟩ := hM
-    clear small hU
-    revert cut U
-    clear w
-    generalize fine N k = L at *
-    subst e
-    exact fun cut U s => (I M cut U s).2
-  filter_upwards [blocks_chiral k _ ch] with V hV
-  obtain ⟨a,b⟩ := interaction_chirality hV
-  refine ⟨a,fun c S hS => ⟨b c S hS,fun p q e => ?_⟩⟩
-  by_contra n
-  have d := b c S hS _ n
-  simp only [List.map_cons,List.map_nil,List.sum_cons,List.sum_nil,add_zero,e] at d
-  unfold chirality at d; split_ifs at d <;> omega
+  have J : ∀ (N : ℕ+), (∃ M : ℕ+, N = M*2*B) → ∀ (cut : Lattice N) (U : GaugeField (N*2)),
+      (∀ x i j, i ≠ j → ‖(plaquette U x i j).val - 1‖ ≤ ε) → Regular (fermionLinks U) ∧ ∃ k : ℤ, latticeIndex cut (fermionLinks U) = 4 * k := by
+    rintro N ⟨M,rfl⟩ cut U h; exact I M cut U h
+  refine ⟨ε,he,fun N k hM w cut small => ?_,fun N hM β c hc small x u => ?_⟩
+  · have ch : (original cut w).Chiral := original_chiral cut w fun U hU => (J _ hM cut U (small U hU)).2
+    filter_upwards [blocks_chiral k _ ch] with V hV
+    obtain ⟨a,b⟩ := interaction_chirality hV
+    refine ⟨weightOf_spec _,weight_chirality hV,fun p q e => ?_,a,fun c S hS => ⟨b c S hS,fun p q e => ?_⟩⟩ <;> by_contra n
+    · exact equal_chirality e (weight_chirality hV _ n)
+    · exact equal_chirality e (b c S hS _ n)
+  · unfold latticeIntegral
+    refine integral_eq_zero_of_ae (ae_of_all _ fun U => ?_)
+    by_cases d : wilsonWeight β c U=0
+    · simp [d]
+    have s : ∀ x i j, i ≠ j → ‖(plaquette U x i j).val - 1‖ ≤ ε := by
+      have k : ∀ y (a b : Fin 4), a<b → size (plaquette U y a b) ≤ ε := fun y a b ab => by
+        have := (Finset.prod_ne_zero_iff.mp d) (y,a,b) (Finset.mem_univ _)
+        rw [if_pos ab] at this
+        exact small _ (right_ne_zero_of_mul this)
+      intro y i j ij
+      rcases lt_or_gt_of_ne ij with q | q
+      · exact k y i j q
+      · rw [plaquette_flip]; exact (size_inv _).le.trans (k y j i q)
+    obtain ⟨r,m,hm⟩ := J N hM (opposite N) U s
+    have z := bilinear_vanishes (opposite N) (fermionLinks U) r hm U x u
+    change (wilsonWeight β c U:ℂ)*berezin (gaussian (onSpin chargeConj*overlap (opposite N) (fermionLinks U))*latticeField x U (.bilinear u))=0
+    rw [z,mul_zero]
 end
 end Paper

@@ -1,0 +1,2 @@
+{"upstream": "a1e0d20a67c9edeef590ebe0787a7e1bc442df9a05b04f85ee6a078fb7e13c04", "result": "23080e14e0cd0503c8cc39c18e4fc106d24493096e741c83dfffcb83577397d6", "edits": [[38, 16, 16, ",num"],
+ [38, 135, 135, "fun i=>(num i).sub ((num i).wage 0),"]]}
