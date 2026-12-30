@@ -25,7 +25,7 @@
  },
  {
   "question": "What does the cutoff eta in the plaquette weight do, and does it change perturbation theory?",
-  "answer": "keeps each plaquette close to 1, vanishes otherwise; shifts beta by a finite amount and changes higher terms, no change of the continuum limit"
+  "answer": "keeps each plaquette close to 1, vanishes otherwise; shifts beta by a finite amount and changes higher terms; not expected to change the continuum limit, which is not proved"
  },
  {
   "question": "Which lattice Dirac operator is used and what are the boundary conditions of the gluino?",
@@ -48,12 +48,12 @@
   "answer": "rotation by i (alpha=pi/2); the index is a multiple of 4"
  },
  {
-  "question": "By how much does 1/g^2 change per block step of ratio 3, and how do gauge field and gluino contribute?",
-  "answer": "decreases by 6/(8 pi^2) log 3 (plus order g^2 and a summable error); 22/3 and -4/3"
+  "question": "By how much does 1/g^2 change per block step of ratio b, and how do gauge field and gluino contribute?",
+  "answer": "decreases by 6/(8 pi^2) log b (plus order g^2 and a summable error); 22/3 and -4/3"
  },
  {
   "question": "What happens to the interaction norm in the small field step, and why?",
-  "answer": "contracts by a fixed factor after removing terms of dimension <=4; higher terms gain a power of 3"
+  "answer": "contracts by a fixed factor after removing terms of dimension <=4; the others lose a power of the block ratio b"
  },
  {
   "question": "Is the lattice functional exactly reflection positive?",
@@ -69,7 +69,7 @@
  },
  {
   "question": "What normalizes the supercurrent?",
-  "answer": "the stress tensor"
+  "answer": "the stress tensor (its flux translates the fields with coefficient one)"
  },
  {
   "question": "Which steps have a Lean proof at present?",
