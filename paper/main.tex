@@ -3,25 +3,25 @@
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[a4paper,margin=1.88cm,headheight=14pt]{geometry}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=25mm,headheight=14pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{newpxtext}
-\usepackage{newpxmath}
 \usepackage{microtype}
 \usepackage{booktabs,array,tabularx}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
 \usepackage[dvipsnames]{xcolor}
 \usepackage[most]{tcolorbox}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,decorations.pathmorphing,decorations.markings}
 \usepackage{float}
 \usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{url}
+\usepackage[hyphens]{url}
 \usepackage[
   colorlinks=true,
-  linkcolor=NavyBlue!85!black,
-  citecolor=PineGreen!85!black,
-  urlcolor=RoyalBlue!85!black,
+  linkcolor=blue!50!black,
+  citecolor=blue!50!black,
+  urlcolor=blue!60!black,
   pdftitle={Lattice Construction of Four-Dimensional N=1 SU(2) Supersymmetric Yang-Mills Theory},
   pdfauthor={Constructive Supersymmetric Gauge Theory Project}
 ]{hyperref}
@@ -31,16 +31,20 @@
 \renewcommand{\bottomfraction}{0.85}
 \renewcommand{\textfraction}{0.06}
 \renewcommand{\floatpagefraction}{0.85}
+\setlength{\parskip}{0.4pt plus 0.2pt}
+\setlength{\parindent}{1.2em}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
 \setlength{\emergencystretch}{2.0em}
-\allowdisplaybreaks[2]
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{5.5pt plus 1.5pt minus 2pt}%
+  \setlength{\belowdisplayskip}{5.5pt plus 1.5pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{4pt plus 1pt}%
+}
+\allowdisplaybreaks[3]
 \setcounter{secnumdepth}{3}
-\setcounter{tocdepth}{2}
-
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small\itshape Lattice Construction of Four-Dimensional $\mathcal{N}=1$ $\mathrm{SU}(2)$ Super Yang--Mills Theory}
-\fancyhead[R]{\small\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
+\setcounter{tocdepth}{1}
 
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}[section]
@@ -59,58 +63,60 @@
 
 \tcolorboxenvironment{proof}{
   breakable,
-  lines before break=6,
+  lines before break=5,
   enhanced,
-  colback=black!2.0,
-  colframe=black!36,
-  boxrule=0.45pt,
-  left=7pt, right=7pt, top=4.5pt, bottom=4.5pt,
-  arc=1.4pt,
-  before skip=5pt, after skip=7pt
+  colback=white,
+  colframe=black!28,
+  boxrule=0.4pt,
+  left=5pt, right=5pt, top=2.8pt, bottom=2.8pt,
+  arc=1pt,
+  before skip=4.5pt, after skip=5.5pt,
+  parbox=false
 }
 
 \newtcolorbox{summaryblock}[1]{
   breakable,
   enhanced,
-  colback=NavyBlue!2.2,
-  colframe=NavyBlue!65!black,
-  colbacktitle=NavyBlue!9!white,
+  colback=white,
+  colframe=black!28,
+  colbacktitle=black!5,
   coltitle=black,
   fonttitle=\bfseries\small,
-  boxrule=0.55pt,
-  arc=1.6pt,
-  left=7.5pt, right=7.5pt, top=5pt, bottom=5pt,
-  before skip=6pt, after skip=7pt,
+  boxrule=0.4pt,
+  arc=1pt,
+  left=5.5pt, right=5.5pt, top=3.5pt, bottom=3.5pt,
+  before skip=4.5pt, after skip=5.5pt,
   title={#1}
 }
 
 \newtcolorbox{bgcard}[1]{
   breakable,
-  lines before break=6,
+  lines before break=5,
   enhanced,
-  colback=black!1.8,
-  colframe=NavyBlue!58!black,
-  colbacktitle=NavyBlue!8!white,
-  coltitle=NavyBlue!85!black,
+  colback=white,
+  colframe=black!28,
+  colbacktitle=black!5,
+  coltitle=black,
   fonttitle=\bfseries\small,
-  boxrule=0.5pt,
-  arc=1.6pt,
-  left=7pt, right=7pt, top=4.5pt, bottom=4.5pt,
-  before skip=6pt, after skip=7pt,
+  boxrule=0.4pt,
+  arc=1pt,
+  left=5.5pt, right=5.5pt, top=3.5pt, bottom=3.5pt,
+  before skip=4.5pt, after skip=5.5pt,
+  parbox=false,
   title={Background Card:\ #1}
 }
 
 \newtcolorbox{syncedeq}[1]{
   enhanced,
-  colback=black!1.5,
-  colframe=black!32,
-  borderline west={1.6pt}{0pt}{NavyBlue!70!black},
-  boxrule=0.38pt,
-  arc=1.2pt,
-  left=6.5pt, right=6.5pt, top=3.5pt, bottom=3.5pt,
-  before skip=4pt, after skip=5pt,
+  colback=white,
+  colframe=black!28,
+  borderline west={1.4pt}{0pt}{black!55},
+  boxrule=0.4pt,
+  arc=1pt,
+  left=5pt, right=5pt, top=2.5pt, bottom=2.5pt,
+  before skip=3.5pt, after skip=4.5pt,
   fonttitle=\normalfont\scriptsize\bfseries,
-  coltitle=NavyBlue!80!black,
+  coltitle=black,
   title={Synchronized Recall of Equation~(#1)}
 }
 
@@ -123,7 +129,7 @@
 \newcommand{\step}[1]{\smallskip\noindent\textbf{Milestone~#1.}\label{step#1}\ }
 
 \tikzset{
-  gluonline/.style={decorate, decoration={coil, aspect=0.45, segment length=3.4pt, amplitude=1.9pt}, line width=0.78pt, draw=NavyBlue!85!black},
+  gluonline/.style={decorate, decoration={coil, aspect=0.45, segment length=3.4pt, amplitude=1.9pt}, line width=0.78pt, draw=blue!50!black},
   fermline/.style={line width=0.82pt, draw=BrickRed!85!black},
   vtx/.style={circle, fill=black!88, inner sep=1.45pt}
 }
@@ -135,21 +141,19 @@
   \def\mathrm#1{#1}%
 }
 
-\title{\vspace{-1.2em}\textbf{Nonperturbative Lattice Construction of Four-Dimensional\\ $\mathcal{N}=1$ $\mathrm{SU}(2)$ Supersymmetric Yang--Mills Theory}}
+\title{Nonperturbative Lattice Construction of Four-Dimensional\\ $\mathcal{N}=1$ $\mathrm{SU}(2)$ Supersymmetric Yang--Mills Theory}
 \author{Constructive Supersymmetric Gauge Theory Project}
-\date{December 30, 2026}
+\date{}
 
 \begin{document}
 \maketitle
-\thispagestyle{empty}
 
 \begin{abstract}
 \noindent
 We construct four-dimensional $\mathcal{N}=1$ supersymmetric Yang--Mills theory with gauge group $\mathrm{SU}(2)$ and one massless adjoint Majorana gluino as the continuum and infinite-volume limit of compact lattice integrals without bare-parameter tuning. Coupling compact $\mathrm{SU}(2)$ link holonomies to Neuberger's overlap Dirac operator yields a globally nonnegative fermion Pfaffian, while a quaternionic Hopf-bundle comparison forces the adjoint Dirac index into multiples of four, preserving an exact $\mathbb{Z}_4$ chiral symmetry that forbids radiative gluino mass across all Wilson--Ba\l aban renormalization-group scales and reproduces the one-loop asymptotic-freedom Feynman-diagram beta coefficient. In the zero-spacing and infinite-volume limit, Osterwalder--Schrader reflection positivity and stress-energy angular-flux bounds reconstruct in almost every pure vacuum sector a relativistic Wightman quantum field theory on Minkowski spacetime. Controlling dimension-$9/2$ mixing in the lattice supersymmetry Ward identity and comparing the antiperiodic torus against a periodic torus with anticommuting $\mathrm{SU}(2)$ colour seams prove vanishing vacuum energy, Poincar\'e superalgebra closure, and supersymmetric vacuum annihilation.
 \end{abstract}
 
-{\small\tableofcontents}
-\medskip
+{\small\setcounter{tocdepth}{1}\tableofcontents}
 
 \section{Introduction}
 \label{sec:intro}
@@ -194,21 +198,22 @@ Figure~\ref{fig:overview} summarizes the causal architecture by which our constr
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[
+  scale=0.93, transform shape,
   font=\footnotesize,
   >=Stealth,
-  stage/.style={draw=black!80, fill=white, rounded corners=2pt, line width=0.65pt, align=center, text width=4.45cm, inner sep=4.5pt},
-  pillar/.style={stage, draw=NavyBlue!80!black, fill=NavyBlue!3.2},
-  goal/.style={stage, draw=black!90, fill=NavyBlue!7, line width=0.95pt, text width=15.1cm},
-  flow/.style={->, line width=0.75pt, draw=black!80}
+  stage/.style={draw=black!45, fill=white, rounded corners=1.5pt, line width=0.5pt, align=center, text width=4.25cm, inner sep=4.5pt},
+  pillar/.style={stage, draw=black!55, fill=white},
+  goal/.style={stage, draw=black!70, fill=black!2, line width=0.65pt, text width=14.45cm},
+  flow/.style={->, line width=0.7pt, draw=black!75}
 ]
   \node[pillar] (p1) at (0,0) {\textbf{1. Overlap Regulator ($\S\ref{sec:lattice}$)}\\[1pt]Compact $\mathrm{SU}(2)$ links with positive-type plaquette cap; massless adjoint overlap gluino with nonnegative Pfaffian and index in $4\mathbb{Z}$.};
-  \node[pillar] (p2) at (5.35,0) {\textbf{2. $\mathbb{Z}_4$-Protected RG Flow ($\S\ref{sec:flow}$)}\\[1pt]Exact discrete $\mathbb{Z}_4$ chiral symmetry survives ratio-$3$ blocking, forbidding gluino mass while $1/g^2$ runs with one-loop coefficient $6$.};
-  \node[pillar] (p3) at (10.7,0) {\textbf{3. Continuum \& Minkowski ($\S\ref{sec:continuum}$)}\\[1pt]Subsequence limits $a_n\to 0$ and $\ell_{\mathrm{box}}\to\infty$; conserved stress tensor and reflection positivity restore $\mathrm{Spin}(4)$ and Wightman fields.};
+  \node[pillar] (p2) at (5.10,0) {\textbf{2. $\mathbb{Z}_4$-Protected RG Flow ($\S\ref{sec:flow}$)}\\[1pt]Exact discrete $\mathbb{Z}_4$ chiral symmetry survives ratio-$3$ blocking, forbidding gluino mass while $1/g^2$ runs with one-loop coefficient $6$.};
+  \node[pillar] (p3) at (10.20,0) {\textbf{3. Continuum \& Minkowski ($\S\ref{sec:continuum}$)}\\[1pt]Subsequence limits $a_n\to 0$ and $\ell_{\mathrm{box}}\to\infty$; conserved stress tensor and reflection positivity restore $\mathrm{Spin}(4)$ and Wightman fields.};
 
-  \node[stage] (p4) at (2.67,-3.62) {\textbf{4. Supercurrent Recovery ($\S\ref{subsec:susy-ward}$--$\S\ref{subsec:susy-current}$)}\\[1pt]$\mathrm{Spin}(4)\times\mathbb{Z}_4$ excludes dim-$7/2$ breaking and reduces dim-$9/2$ defects to total divergences and field equations, yielding conserved $S^\mu_\alpha$.};
-  \node[stage] (p5) at (8.03,-3.62) {\textbf{5. Witten Colour-Seam Torus ($\S\ref{subsec:susy-vacuum}$--$\S\ref{subsec:susy-charges}$)}\\[1pt]Reflection positivity gives $e_{\mathrm{vac}}\ge 0$; comparing antiperiodic and colour-twisted periodic tori proves $e_{\mathrm{vac}}=0$ and builds global $Q_a$.};
+  \node[stage] (p4) at (2.55,-3.65) {\textbf{4. Supercurrent Recovery ($\S\ref{subsec:susy-ward}$--$\S\ref{subsec:susy-current}$)}\\[1pt]$\mathrm{Spin}(4)\times\mathbb{Z}_4$ excludes dim-$7/2$ breaking and reduces dim-$9/2$ defects to total divergences and field equations, yielding conserved $S^\mu_\alpha$.};
+  \node[stage] (p5) at (7.65,-3.65) {\textbf{5. Witten Colour-Seam Torus ($\S\ref{subsec:susy-vacuum}$--$\S\ref{subsec:susy-charges}$)}\\[1pt]Reflection positivity gives $e_{\mathrm{vac}}\ge 0$; comparing antiperiodic and colour-twisted periodic tori proves $e_{\mathrm{vac}}=0$ and builds global $Q_a$.};
 
-  \node[goal] (g) at (5.35,-6.22) {\textbf{Theorem~\ref{thm:main} (Relativistic $\mathcal{N}=1$ $\mathrm{SU}(2)$ Super Yang--Mills):} In almost every pure vacuum sector, renormalized chiral gluino bilinears and curvature--gluino fields act locally on Minkowski Hilbert space $(\mathcal{H},\Omega_{\mathrm{vac}})$, and spatial-ball integrals of $S^4_a$ converge to Weyl supercharges satisfying~\eqref{eq:intro-susy-alg} with $Q_a\Omega_{\mathrm{vac}}=\bar{Q}_{\dot{b}}\Omega_{\mathrm{vac}}=0$.};
+  \node[goal] (g) at (5.10,-6.30) {\textbf{Theorem~\ref{thm:main} (Relativistic $\mathcal{N}=1$ $\mathrm{SU}(2)$ Super Yang--Mills):} In almost every pure vacuum sector, renormalized chiral gluino bilinears and curvature--gluino fields act locally on Minkowski Hilbert space $(\mathcal{H},\Omega_{\mathrm{vac}})$, and spatial-ball integrals of $S^4_a$ converge to Weyl supercharges satisfying~\eqref{eq:intro-susy-alg} with $Q_a\Omega_{\mathrm{vac}}=\bar{Q}_{\dot{b}}\Omega_{\mathrm{vac}}=0$.};
 
   \draw[flow] (p1) -- (p2);
   \draw[flow] (p2) -- (p3);
@@ -216,7 +221,7 @@ Figure~\ref{fig:overview} summarizes the causal architecture by which our constr
   \draw[flow] (p2.south) -- ++(0,-0.28) -| ([xshift=0.55cm]p4.north);
   \draw[flow] (p3.south) -- ++(0,-0.28) -| (p5.north);
   \draw[flow] (p4) -- (p5);
-  \draw[flow] (p3.east) -- ++(0.36,0) |- (g.east);
+  \draw[flow] (p3.east) -- ++(0.32,0) |- (g.east);
   \draw[flow] (p5.south) -- (g.north -| p5);
 \end{tikzpicture}
 \caption{Causal architecture of the nonperturbative construction from the finite-volume overlap integral to the relativistic Poincar\'e superalgebra~\eqref{eq:intro-susy-alg}. Every arrow proceeds strictly forward without cyclic dependencies.}
@@ -232,7 +237,7 @@ Our theorem targets three fundamental gauge-invariant local composite operator f
 \mathcal{O}_-(x) = \sum_{\substack{A=1\\\mathrm{colours}}}^3 \lambda_{R,\beta}{}^A(x)\,C^{\beta\alpha}\,\lambda_{R,\alpha}{}^A(x),\nonumber\\
 \mathcal{F}_{\rho\tau,\alpha}(x) &= \sum_{\substack{A=1\\\mathrm{colours}}}^3 F_{\rho\tau}{}^A(x)\,\lambda_\alpha{}^A(x) = -\mathcal{F}_{\tau\rho,\alpha}(x).\label{eq:intro-fields}
 \end{align}
-The target theorem formulated across our thirty proof milestones (formalized as \texttt{Paper.SuperYangMills} in Section~\ref{sec:discussion}, where parts~\textup{(a)}, \textup{(b)}, \textup{(d)}, and~\textup{(e)} are established analytically below while the continuous sectorwise $s \to 0^+$ upgrade in part~\textup{(c)} remains open at Milestone~22) reads as follows.
+The target theorem formulated across our thirty proof milestones (formalized in Lean~4 as \texttt{Paper.\allowbreak SuperYangMills} in Section~\ref{sec:discussion}, where parts~\textup{(a)}, \textup{(b)}, \textup{(d)}, and~\textup{(e)} are established analytically below while the continuous sectorwise $s \to 0^+$ upgrade in part~\textup{(c)} remains open at Milestone~22) reads as follows.
 
 \begin{summaryblock}{Principal Constructive Result}
 \begin{theorem}[Constructive Existence and Supersymmetry Recovery]\label{thm:main}
@@ -287,23 +292,23 @@ Figure~\ref{fig:mesh-plaquette} depicts this two-scale link geometry and shows h
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.05]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left panel: 2x2 fine plaquettes inside 1 coarse gluino plaquette
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!4, draw=none] (0,0) rectangle (3.2,3.2);
+    \draw[fill=black!4, draw=none] (0,0) rectangle (3.2,3.2);
     \foreach \k in {0,1.6,3.2} {
       \draw[black!35, line width=0.5pt] (\k,0) -- (\k,3.2);
       \draw[black!35, line width=0.5pt] (0,\k) -- (3.2,\k);
     }
-    \draw[->, NavyBlue!85!black, line width=1.0pt] (0,0) -- (1.55,0) node[midway, below=2pt] {$U_\mu(y)$};
-    \draw[->, NavyBlue!85!black, line width=1.0pt] (1.6,0) -- (3.15,0) node[midway, below=2pt] {$U_\mu(y+\hat{\mu})$};
-    \draw[->, NavyBlue!85!black, line width=1.0pt] (3.2,0) -- (3.2,1.55);
-    \draw[->, NavyBlue!85!black, line width=1.0pt] (3.2,1.6) -- (3.2,3.15);
+    \draw[->, blue!50!black, line width=1.0pt] (0,0) -- (1.55,0) node[midway, below=2pt] {$U_\mu(y)$};
+    \draw[->, blue!50!black, line width=1.0pt] (1.6,0) -- (3.15,0) node[midway, below=2pt] {$U_\mu(y+\hat{\mu})$};
+    \draw[->, blue!50!black, line width=1.0pt] (3.2,0) -- (3.2,1.55);
+    \draw[->, blue!50!black, line width=1.0pt] (3.2,1.6) -- (3.2,3.15);
     \draw[->, BrickRed!85!black, dashed, line width=1.05pt] (0,0.16) -- (3.12,0.16) node[midway, above=1pt] {$V_\mu(x)\in\mathrm{SO}(3)$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (0.8,1.02) {$U_{p_1}$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (2.4,1.02) {$U_{p_2}$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (0.8,2.4) {$U_{p_3}$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (2.4,2.4) {$U_{p_4}$};
+    \node[font=\scriptsize, text=blue!50!black] at (0.8,1.02) {$U_{p_1}$};
+    \node[font=\scriptsize, text=blue!50!black] at (2.4,1.02) {$U_{p_2}$};
+    \node[font=\scriptsize, text=blue!50!black] at (0.8,2.4) {$U_{p_3}$};
+    \node[font=\scriptsize, text=blue!50!black] at (2.4,2.4) {$U_{p_4}$};
     \foreach \xx in {0,3.2} {
       \foreach \yy in {0,3.2} {
         \fill[BrickRed!85!black] (\xx,\yy) circle (2.2pt);
@@ -319,11 +324,11 @@ Figure~\ref{fig:mesh-plaquette} depicts this two-scale link geometry and shows h
   \begin{scope}[shift={(6.4,0.25)}]
     \draw[->, black!75, line width=0.65pt] (0,0) -- (5.2,0) node[right] {$\norm{\mathbf{1}_2 - U_p}$};
     \draw[->, black!75, line width=0.65pt] (0,0) -- (0,2.7) node[above] {$W_\beta(U_p) / W_\beta(\mathbf{1}_2)$};
-    \fill[PineGreen!10] (0,0) rectangle (2.75,2.35);
-    \draw[dashed, PineGreen!75!black, line width=0.7pt] (2.75,0) -- (2.75,2.45) node[above, font=\scriptsize] {$\varepsilon_0$};
-    \draw[NavyBlue!85!black, line width=1.15pt] plot[smooth, domain=0:2.73, samples=40] (\x, {2.25*exp(-0.9*\x*\x/(2.77-\x))});
-    \draw[NavyBlue!85!black, line width=1.15pt] (2.73,0) -- (4.9,0);
-    \node[font=\scriptsize, text=PineGreen!75!black] at (1.12,0.36) {$\norm{P_{\mu\nu}-\mathbf{1}_3}\le 8\varepsilon_0$};
+    \fill[black!5] (0,0) rectangle (2.75,2.35);
+    \draw[dashed, blue!50!black, line width=0.7pt] (2.75,0) -- (2.75,2.45) node[above, font=\scriptsize] {$\varepsilon_0$};
+    \draw[blue!50!black, line width=1.15pt] plot[smooth, domain=0:2.73, samples=40] (\x, {2.25*exp(-0.9*\x*\x/(2.77-\x))});
+    \draw[blue!50!black, line width=1.15pt] (2.73,0) -- (4.9,0);
+    \node[font=\scriptsize, text=blue!50!black] at (1.12,0.36) {$\norm{P_{\mu\nu}-\mathbf{1}_3}\le 8\varepsilon_0$};
     \node[font=\scriptsize, text=black!75] at (3.92,1.15) {$W_\beta(U_p)=0$};
   \end{scope}
 \end{tikzpicture}
@@ -385,14 +390,14 @@ Figure~\ref{fig:brillouin-overlap} illustrates both the lifting of the Brillouin
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.02]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left panel: Brillouin zone corners (0,0), (pi,0), (0,pi), (pi,pi)
   \begin{scope}[shift={(0,0)}]
     \draw[fill=black!2, draw=black!65, line width=0.6pt] (0,0) rectangle (2.9,2.9);
     \draw[->, black!75, line width=0.6pt] (-0.25,0) -- (3.35,0) node[right] {$a p_1$};
     \draw[->, black!75, line width=0.6pt] (0,-0.25) -- (0,3.3) node[above] {$a p_2$};
-    \fill[PineGreen!80!black] (0,0) circle (2.8pt);
-    \node[below left=1pt, text=PineGreen!80!black] at (0,0) {$D(0)=0$};
+    \fill[blue!50!black] (0,0) circle (2.8pt);
+    \node[below left=1pt, text=blue!50!black] at (0,0) {$D(0)=0$};
     \foreach \px/\py in {2.9/0, 0/2.9, 2.9/2.9} {
       \fill[BrickRed!85!black] (\px,\py) circle (2.5pt);
     }
@@ -406,14 +411,14 @@ Figure~\ref{fig:brillouin-overlap} illustrates both the lifting of the Brillouin
   \begin{scope}[shift={(6.6,1.45)}]
     \draw[->, black!75, line width=0.6pt] (-0.6,0) -- (3.5,0) node[right] {$\operatorname{Re}z$};
     \draw[->, black!75, line width=0.6pt] (0,-1.65) -- (0,1.75) node[above] {$\operatorname{Im}z$};
-    \draw[NavyBlue!85!black, line width=1.15pt] (1.3,0) circle [radius=1.3cm];
-    \fill[PineGreen!80!black] (0,0) circle (2.7pt) node[below left=2pt] {$z=0$};
+    \draw[blue!50!black, line width=1.15pt] (1.3,0) circle [radius=1.3cm];
+    \fill[blue!50!black] (0,0) circle (2.7pt) node[below left=2pt] {$z=0$};
     \fill[BrickRed!85!black] (2.6,0) circle (2.7pt) node[below right=2pt] {$z=1$};
     \fill[black!75] (1.3,0) circle (1.6pt) node[below=2pt] {$\tfrac{1}{2}$};
     \foreach \ang in {35, 72, 118, -35, -72, -118} {
-      \fill[NavyBlue!85!black] ({1.3 + 1.3*cos(\ang)}, {1.3*sin(\ang)}) circle (1.9pt);
+      \fill[blue!50!black] ({1.3 + 1.3*cos(\ang)}, {1.3*sin(\ang)}) circle (1.9pt);
     }
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (1.3,1.56) {$D + D^\dagger = 2 D^\dagger D$};
+    \node[font=\scriptsize, text=blue!50!black] at (1.72,1.56) {$D + D^\dagger = 2 D^\dagger D$};
   \end{scope}
 \end{tikzpicture}
 \caption{Left: Brillouin-zone momentum slice showing the physical massless pole at $p = 0$ and lifted doubler corners at $a p_\mu = \pi$ where $D(p) = \mathbf{1}$ in~\eqref{eq:lat-overlap}. Right: Ginsparg--Wilson circle $\abs{z - \frac{1}{2}} = \frac{1}{2}$ of eigenvalues of $D$ established in Proposition~\ref{prop:step02}.}
@@ -457,15 +462,15 @@ In continuum and lattice path integrals alike, a complex or sign-indefinite ferm
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Mass continuation m=1 -> m=0 keeping Re z >= m > 0
   \begin{scope}[shift={(0,0)}]
     \draw[->, black!75, line width=0.6pt] (-0.4,0) -- (3.6,0) node[right] {$\operatorname{Re}\lambda(D_m)$};
     \draw[->, black!75, line width=0.6pt] (0,-1.45) -- (0,1.55) node[above] {$\operatorname{Im}\lambda(D_m)$};
-    \draw[NavyBlue!35, dashed, line width=0.8pt] (1.35,0) circle [radius=1.35cm];
-    \draw[NavyBlue!85!black, line width=1.1pt] (1.89,0) circle [radius=0.81cm];
+    \draw[blue!40!black!55, dashed, line width=0.8pt] (1.35,0) circle [radius=1.35cm];
+    \draw[blue!50!black, line width=1.1pt] (1.89,0) circle [radius=0.81cm];
     \fill[BrickRed!85!black] (2.7,0) circle (2.6pt) node[below right=1pt] {$m=1$};
-    \draw[PineGreen!80!black, dashed, line width=0.75pt] (1.08,-1.35) -- (1.08,1.32) node[above right=1pt, font=\scriptsize] {$\operatorname{Re}=m>0$};
+    \draw[blue!50!black, dashed, line width=0.75pt] (1.08,-1.35) -- (1.08,1.32) node[above right=1pt, font=\scriptsize] {$\operatorname{Re}=m>0$};
     \draw[->, BrickRed!85!black, line width=0.85pt] (2.62,0.28) to[out=135,in=35] (1.95,0.82);
   \end{scope}
 
@@ -473,12 +478,12 @@ In continuum and lattice path integrals alike, a complex or sign-indefinite ferm
   \begin{scope}[shift={(6.4,-1.05)}]
     \draw[->, black!75, line width=0.6pt] (0,0) -- (4.6,0) node[right] {$m \in [0,1]$};
     \draw[->, black!75, line width=0.6pt] (0,0) -- (0,2.5) node[above] {$\operatorname{Pf}(\mathcal{M}_m)/\operatorname{Pf}(C)$};
-    \draw[NavyBlue!85!black, line width=1.15pt] plot[smooth] coordinates {(0,0.65) (1.1,0.92) (2.3,1.38) (3.4,1.82) (4.1,2.05)};
+    \draw[blue!50!black, line width=1.15pt] plot[smooth] coordinates {(0,0.65) (1.1,0.92) (2.3,1.38) (3.4,1.82) (4.1,2.05)};
     \draw[BrickRed!85!black, dashed, line width=1.05pt] plot[smooth] coordinates {(0,0.0) (0.9,0.28) (2.2,0.98) (3.3,1.62) (4.1,2.05)};
-    \fill[NavyBlue!85!black] (0,0.65) circle (2.3pt);
+    \fill[blue!50!black] (0,0.65) circle (2.3pt);
     \fill[BrickRed!85!black] (0,0.0) circle (2.3pt);
     \fill[black!85] (4.1,2.05) circle (2.5pt) node[right=2pt] {$1$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (1.65,1.55) {gapped $U$};
+    \node[font=\scriptsize, text=blue!50!black] at (1.65,1.55) {gapped $U$};
     \node[font=\scriptsize, text=BrickRed!85!black] at (2.35,0.48) {zero-mode $U$};
   \end{scope}
 \end{tikzpicture}
@@ -506,7 +511,7 @@ By Clifford equivalence of complex-conjugate Dirac representations, there exists
 
 Because $\mathcal{P}_1(U) = 1$ at the anchor mass and $\mathcal{P}_m(U)$ is continuous and nonvanishing along $m \in (0,1]$, strict positivity $\mathcal{P}_m(U) > 0$ holds on $(0,1]$ and passes by continuity to $\mathcal{P}_0(U) \ge 0$ at the massless endpoint. At the trivial gauge field $U = \mathbf{1}_2$, antiperiodic torus momenta $a p_\mu \in \frac{2\pi}{N}(\mathbb{Z} + \frac{1}{2})$ stay bounded away from zero modulo $2\pi$, ensuring an invertible massless overlap operator with $\mathcal{P}_0(\mathbf{1}_2) > 0$; integrating over an open Haar neighborhood around the identity establishes $\mathcal{Z}_A > 0$.
 
-Expanding $\exp\bigl(\frac{1}{2}\sum_{\substack{p,q=1\\\mathrm{modes}}}^{2K}\lambda_p\mathcal{M}_m^{pq}\lambda_q\bigr)$ to top wedge degree $K$ selects index matchings weighted by $\frac{1}{2^K K!}$ and permutation signature, yielding $\varepsilon_N\operatorname{Pf}(\mathcal{M}_m) = c_N\mathcal{P}_m(U)$. Inserting a monomial $\lambda_{q_1}\cdots\lambda_{q_{2r}}$ saturates those $2r$ Grassmann slots and leaves $\pm\operatorname{Pf}(\mathcal{M}_0^{[q_1,\dots,q_{2r}]})/\operatorname{Pf}(\mathcal{M}_1)$, a polynomial in the smooth matrix entries of $D(U)$ integrated over a compact group without ever dividing by $\mathcal{P}_0(U)$ inside the integrand.
+Expanding $\exp\bigl(\frac{1}{2}\sum_{\substack{p,q=1\\\mathrm{modes}}}^{2K}\lambda_p\mathcal{M}_m^{pq}\lambda_q\bigr)$ to top wedge degree $K$ selects index matchings weighted by $\frac{1}{2^K K!}$ and permutation signature, yielding $\varepsilon_N\operatorname{Pf}(\mathcal{M}_m) = c_N\mathcal{P}_m(U)$. Inserting a monomial $\lambda_{q_1}\cdots\lambda_{q_{2r}}$ saturates those $2r$ Grassmann slots and leaves $\pm\operatorname{Pf}(\mathcal{M}_0^{[q_1,\dots,q_{2r}]})\allowbreak/\operatorname{Pf}(\mathcal{M}_1)$, a polynomial in the smooth matrix entries of $D(U)$ integrated over a compact group without ever dividing by $\mathcal{P}_0(U)$ inside the integrand.
 \end{proof}
 
 \subsection{L\"uscher Chiral Ward Identity, Quaternionic Index \texorpdfstring{$\nu \in 4\mathbb{Z}$}{nu in 4Z}, and Finite Reflection Bound}
@@ -514,41 +519,41 @@ Expanding $\exp\bigl(\frac{1}{2}\sum_{\substack{p,q=1\\\mathrm{modes}}}^{2K}\lam
 
 Following L\"uscher~\cite{luescher}, the Ginsparg--Wilson identity~\eqref{eq:step02-gw} endows the massless overlap action $S_{\mathrm{g}}(\lambda; U, 0)$ with an exact continuous chiral symmetry whose top-wedge Berezin transformation reproduces the axial anomaly at finite lattice spacing:
 \begin{equation}\label{eq:lat-chiral-rot}
-\lambda \longmapsto \ee^{\ii\alpha\Gamma_{\mathrm{ch}}}\lambda, \qquad
-\Gamma_{\mathrm{ch}} = \gamma_5(\mathbf{1} - D), \qquad
-\det\bigl(\ee^{\ii\alpha\Gamma_{\mathrm{ch}}}\bigr) = \ee^{+\ii\alpha\nu(U)}, \qquad
+\lambda \mapsto \ee^{\ii\alpha\Gamma_{\mathrm{ch}}}\lambda, \quad
+\Gamma_{\mathrm{ch}} = \gamma_5(\mathbf{1} - D), \quad
+\det\bigl(\ee^{\ii\alpha\Gamma_{\mathrm{ch}}}\bigr) = \ee^{+\ii\alpha\nu(U)}, \quad
 \nu(U) = \operatorname{Tr}\Gamma_{\mathrm{ch}} = -\tfrac{1}{2}\operatorname{Tr}(\operatorname{sign}H).
 \end{equation}
 For a generic integer index $\nu(U)$, this anomalous phase leaves unbroken solely fermion parity at angle $\alpha = \pi$. What rescues masslessness of the $\mathrm{SU}(2)$ gluino without parameter tuning is a topological four-fold divisibility $\nu(U) \in 4\mathbb{Z}$ specific to the adjoint representation, proved on the lattice by comparing the rank-$8$ bundle $\operatorname{Ad}\oplus 5\cdot\mathbf{1}$ against four copies $4\cdot\mathbf{2}$ of the fundamental doublet via the quaternionic Hopf fibration $S^7 \to S^4$, as shown in Figure~\ref{fig:hopf-index}.
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Coarse cell decomposition of T^4 and S^7 section extension
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!3, draw=black!70, line width=0.6pt] (0,0) rectangle (3.3,2.5);
+    \draw[fill=black!4, draw=black!70, line width=0.6pt] (0,0) rectangle (3.3,2.5);
     \foreach \x in {1.1,2.2} { \draw[black!40, line width=0.5pt] (\x,0) -- (\x,2.5); }
     \foreach \y in {0.83,1.66} { \draw[black!40, line width=0.5pt] (0,\y) -- (3.3,\y); }
     \draw[BrickRed!85!black, line width=1.1pt] (1.1,0.83) rectangle (2.2,1.66);
     \node[font=\scriptsize, text=BrickRed!85!black] at (1.65,1.25) {cell $Q$};
     \node[below=2pt, font=\scriptsize] at (1.65,0) {coarse blocks of side $B$};
-    \draw[->, NavyBlue!85!black, line width=0.8pt] (3.45,1.25) -- (4.75,1.25) node[midway, above=1pt] {$p(x)$};
+    \draw[->, blue!50!black, line width=0.8pt] (3.45,1.25) -- (4.75,1.25) node[midway, above=1pt] {$p(x)$};
   \end{scope}
 
   % Middle: S^7 unit sphere in C^2 + C^2 avoiding 3D boundary image
   \begin{scope}[shift={(6.35,1.25)}]
-    \draw[fill=PineGreen!4, draw=PineGreen!75!black, line width=0.9pt] (0,0) circle [radius=1.25cm];
+    \draw[fill=black!5, draw=blue!50!black, line width=0.9pt] (0,0) circle [radius=1.25cm];
     \draw[BrickRed!80!black, line width=0.95pt] (-0.65,0.35) .. controls (-0.15,0.75) and (0.45,0.55) .. (0.72,0.1);
-    \fill[NavyBlue!85!black] (-0.3,-0.58) circle (2.2pt) node[right=2pt, font=\scriptsize] {$-q\in S^7$};
-    \node[above=2pt, font=\scriptsize, text=PineGreen!80!black] at (0,1.25) {$S^7\subset\mathbb{C}^2\oplus\mathbb{C}^2$};
+    \fill[blue!50!black] (-0.3,-0.58) circle (2.2pt) node[right=2pt, font=\scriptsize] {$-q\in S^7$};
+    \node[above=2pt, font=\scriptsize, text=blue!50!black] at (0,1.25) {$S^7\subset\mathbb{C}^2\oplus\mathbb{C}^2$};
     \node[font=\scriptsize, text=BrickRed!80!black] at (0.05,0.22) {$p(\partial Q)$};
   \end{scope}
 
   % Right: Bundle isomorphism Ad + 5*1 -> 4*2 and Z_4 symmetry
   \begin{scope}[shift={(10.4,1.25)}]
-    \node[draw=NavyBlue!80!black, fill=NavyBlue!4, rounded corners=2pt, inner sep=4.5pt, align=center] (b1) at (0,0.82) {$\operatorname{Ad}\oplus 5\cdot\mathbf{1}$};
-    \node[draw=NavyBlue!80!black, fill=NavyBlue!4, rounded corners=2pt, inner sep=4.5pt, align=center] (b2) at (0,-0.56) {$4\cdot\mathbf{2}$};
-    \draw[<->, line width=0.85pt, NavyBlue!85!black] (b1) -- (b2) node[midway, right=3pt, font=\scriptsize] {$\Phi(p(x))$};
+    \node[draw=blue!50!black, fill=black!4, rounded corners=2pt, inner sep=4.5pt, align=center] (b1) at (0,0.82) {$\operatorname{Ad}\oplus 5\cdot\mathbf{1}$};
+    \node[draw=blue!50!black, fill=black!4, rounded corners=2pt, inner sep=4.5pt, align=center] (b2) at (0,-0.56) {$4\cdot\mathbf{2}$};
+    \draw[<->, line width=0.85pt, blue!50!black] (b1) -- (b2) node[midway, right=3pt, font=\scriptsize] {$\Phi(p(x))$};
     \node[below=2pt, font=\scriptsize, text=BrickRed!85!black] at (0,-1.12) {$\nu = 4(4N^4 - r_{\mathbf{2}})\in 4\mathbb{Z}$};
   \end{scope}
 \end{tikzpicture}
@@ -619,10 +624,10 @@ We index renormalization-group levels from the finest bare lattice ($s = k,\ a_k
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: 3x3 fine cell block B(y) -> coarse site y
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!4, draw=NavyBlue!75!black, line width=0.8pt] (0,0) rectangle (2.7,2.7);
+    \draw[fill=black!4, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (2.7,2.7);
     \foreach \t in {0.9,1.8} {
       \draw[black!35, line width=0.45pt] (\t,0) -- (\t,2.7);
       \draw[black!35, line width=0.45pt] (0,\t) -- (2.7,\t);
@@ -643,13 +648,13 @@ We index renormalization-group levels from the finest bare lattice ($s = k,\ a_k
 
   % Right: Coarse lattice Lambda_s with exponentially decaying fluctuation propagator
   \begin{scope}[shift={(5.45,0)}]
-    \draw[fill=PineGreen!3, draw=PineGreen!75!black, line width=0.8pt] (0,0) rectangle (4.2,2.7);
+    \draw[fill=black!5, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (4.2,2.7);
     \foreach \cx in {0.9,2.1,3.3} {
       \foreach \cy in {0.65,1.95} {
-        \fill[NavyBlue!85!black] (\cx,\cy) circle (2.5pt);
+        \fill[blue!50!black] (\cx,\cy) circle (2.5pt);
       }
     }
-    \draw[->, NavyBlue!85!black, line width=1.0pt] (0.9,1.95) -- (2.02,1.95) node[midway, above=1pt] {$U^{(s)}_\mu(y)$};
+    \draw[->, blue!50!black, line width=1.0pt] (0.9,1.95) -- (2.02,1.95) node[midway, above=1pt] {$U^{(s)}_\mu(y)$};
     \draw[BrickRed!85!black, dashed, line width=0.9pt] (0.9,0.65) .. controls (1.7,1.25) and (2.5,1.25) .. (3.3,0.65) node[midway, above=1pt, font=\scriptsize] {$\ee^{-\gamma_{\mathrm{fl}}\abs{y-y'}}$};
     \node[below=2pt] at (2.1,0) {coarse lattice $\Lambda_s$ ($a_s$)};
   \end{scope}
@@ -660,7 +665,10 @@ We index renormalization-group levels from the finest bare lattice ($s = k,\ a_k
 
 \step{06} Integrating the level-$(s+1)$ density $\rho_{s+1}(U^{(s+1)},\lambda^{(s+1)}; J)$ (with external local operator sources $J$) against the normalized block kernels defines the coarse effective density
 \begin{equation}\label{eq:flow-block}
-\rho_s(U^{(s)}, \lambda^{(s)}; J) = \int \dd U^{(s+1)}\dd\lambda^{(s+1)}\,\mathcal{K}_{\mathrm{gauge}}(U^{(s)}\mid U^{(s+1)})\,\mathcal{K}_{\mathrm{ferm}}(\lambda^{(s)}, \lambda^{(s+1)}; U^{(s+1)})\,\rho_{s+1}(U^{(s+1)}, \lambda^{(s+1)}; J).
+\begin{aligned}
+\rho_s(U^{(s)}, \lambda^{(s)}; J) = \int \dd U^{(s+1)}\,\dd\lambda^{(s+1)}\,&\mathcal{K}_{\mathrm{gauge}}(U^{(s)}\mid U^{(s+1)})\,\mathcal{K}_{\mathrm{ferm}}(\lambda^{(s)}, \lambda^{(s+1)}; U^{(s+1)})\\[-2pt]
+&\times \rho_{s+1}(U^{(s+1)}, \lambda^{(s+1)}; J).
+\end{aligned}
 \end{equation}
 
 \step{07} Because the Gaussian kernels compose by convolution and the zero-average fluctuation constraint removes long-wavelength modes inside each cell $B(y)$, we obtain exact multistep semigroup composition together with uniform fluctuation bounds.
@@ -739,7 +747,7 @@ To iterate Theorem~\ref{thm:step08-10} across arbitrarily many scales $k \to \in
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.02]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Gluon + ghost loop (+22/3)
   \begin{scope}[shift={(0,0)}]
     \draw[gluonline] (-2.1,0) -- (-0.68,0);
@@ -749,7 +757,7 @@ To iterate Theorem~\ref{thm:step08-10} across arbitrarily many scales $k \to \in
     \fill[vtx] (0.68,0) circle (1.7pt);
     \node[above=2pt] at (-1.45,0.05) {$A_\mu{}^A(p)$};
     \node[above=2pt] at (1.45,0.05) {$A_\nu{}^B(-p)$};
-    \node[below=3pt, text=NavyBlue!85!black] at (0,-0.72) {$+\tfrac{11}{3}C_2(\mathrm{SU}(2))=+\tfrac{22}{3}$};
+    \node[below=3pt, text=blue!50!black] at (0,-0.72) {$+\tfrac{11}{3}C_2(\mathrm{SU}(2))=+\tfrac{22}{3}$};
   \end{scope}
 
   % Right: Adjoint Majorana gluino loop (-4/3)
@@ -782,26 +790,26 @@ In four-dimensional gauge theory with quadratic Casimir $C_2(G)$ and Majorana re
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Linear growth of 1/g_s^2 with UV scale s
   \begin{scope}[shift={(0,0)}]
     \draw[->, black!75, line width=0.6pt] (0,0) -- (4.8,0) node[right] {level $s$};
     \draw[->, black!75, line width=0.6pt] (0,0) -- (0,2.55) node[above] {$1/g_s^2$};
-    \fill[NavyBlue!8] plot[smooth, domain=0:4.3, samples=25] (\x, {0.55 + 0.39*\x + 0.08*ln(1+\x)}) -- (4.3, {0.55 + 0.39*4.3 - 0.05*ln(1+4.3)}) -- plot[smooth, domain=4.3:0, samples=25] (\x, {0.55 + 0.39*\x - 0.05*ln(1+\x)}) -- cycle;
-    \draw[NavyBlue!85!black, line width=1.15pt] plot[smooth, domain=0:4.3, samples=25] (\x, {0.55 + 0.39*\x + 0.02*ln(1+\x)});
+    \fill[black!4] plot[smooth, domain=0:4.3, samples=25] (\x, {0.55 + 0.39*\x + 0.08*ln(1+\x)}) -- (4.3, {0.55 + 0.39*4.3 - 0.05*ln(1+4.3)}) -- plot[smooth, domain=4.3:0, samples=25] (\x, {0.55 + 0.39*\x - 0.05*ln(1+\x)}) -- cycle;
+    \draw[blue!50!black, line width=1.15pt] plot[smooth, domain=0:4.3, samples=25] (\x, {0.55 + 0.39*\x + 0.02*ln(1+\x)});
     \fill[BrickRed!85!black] (0,0.55) circle (2.4pt) node[left=2pt] {$1/g_0^2$};
-    \fill[PineGreen!80!black] (4.3,2.26) circle (2.4pt) node[right=2pt] {$1/g_k^2$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (2.35,1.95) {slope $\tfrac{6}{8\pi^2}\log 3$};
+    \fill[blue!50!black] (4.3,2.26) circle (2.4pt) node[right=2pt] {$1/g_k^2$};
+    \node[font=\scriptsize, text=blue!50!black] at (2.35,1.95) {slope $\tfrac{6}{8\pi^2}\log 3$};
   \end{scope}
 
   % Right: Contracting polymer norm tube ||V_s|| <= R_* g_s^3
   \begin{scope}[shift={(6.6,0)}]
     \draw[->, black!75, line width=0.6pt] (0,0) -- (4.8,0) node[right] {RG step $k \to 0$};
     \draw[->, black!75, line width=0.6pt] (0,0) -- (0,2.55) node[above] {$\norm{\mathcal{V}_s}_{h_s,\kappa}$};
-    \fill[PineGreen!8] (0,0) -- plot[smooth, domain=0:4.3, samples=30] (\x, {0.32*(1 + 0.65*\x)^1.05}) -- (4.3,0) -- cycle;
-    \draw[PineGreen!75!black, dashed, line width=0.85pt] plot[smooth, domain=0:4.3, samples=30] (\x, {0.32*(1 + 0.65*\x)^1.05});
+    \fill[black!5] (0,0) -- plot[smooth, domain=0:4.3, samples=30] (\x, {0.32*(1 + 0.65*\x)^1.05}) -- (4.3,0) -- cycle;
+    \draw[blue!50!black, dashed, line width=0.85pt] plot[smooth, domain=0:4.3, samples=30] (\x, {0.32*(1 + 0.65*\x)^1.05});
     \draw[BrickRed!85!black, line width=1.1pt] plot[smooth] coordinates {(0,0.0) (0.7,0.22) (1.6,0.44) (2.7,0.69) (3.6,0.92) (4.3,1.08)};
-    \node[font=\scriptsize, text=PineGreen!80!black] at (2.25,1.88) {ball $R_* g_s^3$};
+    \node[font=\scriptsize, text=blue!50!black] at (2.25,1.88) {ball $R_* g_s^3$};
     \node[font=\scriptsize, text=BrickRed!85!black] at (3.1,0.45) {$\norm{\mathcal{V}_s}$};
   \end{scope}
 \end{tikzpicture}
@@ -825,9 +833,9 @@ In relativistic quantum field theory on Minkowski spacetime $\mathbb{R}^{1,3}$, 
 
 Osterwalder and Schrader~\cite{OS} identified the exact property of imaginary-time correlations that replaces Hilbert-space unitarity: \emph{reflection positivity}. Let $\theta(\mathbf{x}, x_4) = (\mathbf{x}, -x_4)$ reflect imaginary time across the hyperplane $x_4 = 0$, and let $\Theta$ denote the induced antilinear reflection on the algebra $\mathcal{E}_+$ of polynomial observables supported in the positive half-space $\mathbb{R}^4_+ = \{x_4 > 0\}$. Quotienting $\mathcal{E}_+$ by the null ideal $\mathcal{N}_0 = \{F \in \mathcal{E}_+ : \omega((\Theta F)F) = 0\}$ constructs $\mathcal{H}$ and the positive-energy transfer semigroup directly from $\omega$:
 \begin{equation}\label{eq:bg-os-hilbert}
-\ip{[F]}{[G]}_{\mathcal{H}} = \omega\bigl((\Theta F)\,G\bigr), \quad
-\omega\bigl((\Theta F)\,F\bigr) \ge 0, \quad
-T(s)[F] = [F(\cdot - s\hat{e}_4)] = \ee^{-s H}[F] \quad (s \ge 0,\ H \ge 0).
+\ip{[F]}{[G]}_{\mathcal{H}} = \omega((\Theta F)G), \ 
+\omega((\Theta F)F) \ge 0, \ 
+T(s)[F] = [F(\cdot - s\hat{e}_4)] = \ee^{-s H}[F]\ (s \ge 0, H \ge 0).
 \end{equation}
 Here iterated Cauchy--Schwarz under reflection bounds $\ip{[F]}{T(s)[F]}_{\mathcal{H}} \le \norm{[F]}_{\mathcal{H}}^2$, forcing $H \ge 0$. Combining~\eqref{eq:bg-os-hilbert} with $\mathbb{R}^4 \rtimes \mathrm{Spin}(4)$ covariance and tempered short-distance bounds analytically continues $\ee^{-x_4 H}$ through the complex backward tube to recover the unitary Poincar\'e group $\mathbb{R}^{1,3} \rtimes \mathrm{SL}(2,\mathbb{C})$ and local Wightman fields~\cite{OS}.
 \end{bgcard}
@@ -847,13 +855,13 @@ Figure~\ref{fig:os-chessboard} illustrates how imaginary-time reflection across 
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Time reflection across x_4 = 0
   \begin{scope}[shift={(0,0)}]
-    \fill[NavyBlue!6] (0,1.25) rectangle (3.1,2.45);
+    \fill[black!4] (0,1.25) rectangle (3.1,2.45);
     \fill[BrickRed!5] (0,0.05) rectangle (3.1,1.25);
     \draw[black!85, line width=0.9pt] (-0.2,1.25) -- (3.3,1.25) node[right] {$x_4=0$};
-    \fill[NavyBlue!85!black] (1.05,1.95) circle (2.3pt) node[right=2pt] {$F(x_4>0)$};
+    \fill[blue!50!black] (1.05,1.95) circle (2.3pt) node[right=2pt] {$F(x_4>0)$};
     \fill[BrickRed!85!black] (1.05,0.55) circle (2.3pt) node[right=2pt] {$\Theta F(x_4<0)$};
     \draw[<->, dashed, black!75, line width=0.7pt] (1.05,1.82) -- (1.05,0.68);
   \end{scope}
@@ -864,7 +872,7 @@ Figure~\ref{fig:os-chessboard} illustrates how imaginary-time reflection across 
       \foreach \iy in {0,1,2} {
         \pgfmathtruncatemacro{\parit}{mod(\ix+\iy,2)}
         \ifnum\parit=0
-          \fill[NavyBlue!10] ({0.75*\ix},{0.8*\iy}) rectangle ({0.75*(\ix+1)},{0.8*(\iy+1)});
+          \fill[black!4] ({0.75*\ix},{0.8*\iy}) rectangle ({0.75*(\ix+1)},{0.8*(\iy+1)});
         \else
           \fill[white] ({0.75*\ix},{0.8*\iy}) rectangle ({0.75*(\ix+1)},{0.8*(\iy+1)});
         \fi
@@ -879,10 +887,10 @@ Figure~\ref{fig:os-chessboard} illustrates how imaginary-time reflection across 
   \begin{scope}[shift={(9.8,1.25)}]
     \draw[->, black!75, line width=0.6pt] (-0.3,0) -- (3.1,0) node[right] {$\operatorname{Re}z_4$};
     \draw[->, black!75, line width=0.6pt] (0,-1.25) -- (0,1.2) node[above] {$\operatorname{Im}z_4$};
-    \fill[PineGreen!10] (0,-1.15) rectangle (2.85,0);
-    \fill[NavyBlue!85!black] (0,-0.85) circle (2.4pt) node[right=3pt, font=\scriptsize] {$-\ii y_4$};
-    \draw[->, PineGreen!80!black, line width=0.9pt] (0.1,-0.82) to[out=25,in=-110] (1.95,-0.06);
-    \node[above=1pt, font=\scriptsize, text=PineGreen!80!black] at (1.95,0) {real time $t$};
+    \fill[black!5] (0,-1.15) rectangle (2.85,0);
+    \fill[blue!50!black] (0,-0.85) circle (2.4pt) node[right=3pt, font=\scriptsize] {$-\ii y_4$};
+    \draw[->, blue!50!black, line width=0.9pt] (0.1,-0.82) to[out=25,in=-110] (1.95,-0.06);
+    \node[above=1pt, font=\scriptsize, text=blue!50!black] at (1.95,0) {real time $t$};
   \end{scope}
 \end{tikzpicture}
 \caption{Left: imaginary-time reflection $\theta(x_4) = -x_4$ defining $\ip{[F]}{[G]}_{\mathcal{H}} = \omega((\Theta F)G)$ in~\eqref{eq:cont-chessboard}. Center: four-axis chessboard tiling bounding single-cell insertions by $\mathcal{Z}_A \ge \ee^{-c_{\mathrm{vol}}\ell_{\mathrm{box}}^4/\ell_{\mathrm{ref}}^4}$. Right: analytic continuation from $z_4 = -\ii y_4$ across the backward tube to Minkowski time.}
@@ -898,7 +906,7 @@ Figure~\ref{fig:os-chessboard} illustrates how imaginary-time reflection across 
 \begin{proposition}[Continuum Subsequence, Infinite-Volume Convergence, and Tempered Regularity]\label{prop:step14-16}
 For every $g_0 \in (0, g_{\max}]$, there exist sequences $a_n \to 0$ and $\ell_{\mathrm{box},n} \to \infty$ along which the renormalized expectations $\omega_{N_n,\beta_n}$ converge for all products of smeared gauge-invariant local fields to translation-invariant tempered distributions $\omega$ on $\mathbb{R}^4$ satisfying the chessboard and short-distance bounds
 \begin{equation}\label{eq:cont-chessboard}
-\abs{\omega(\mathcal{A}_{\mathrm{cell}})} \le \Bigl(\ee^{+c_{\mathrm{vol}}M_{\mathrm{cell}}}\sup_{\ell_{\mathrm{box}}}\mathcal{Z}_A(\mathcal{A}_{\mathrm{tiled}})\Bigr)^{1/M_{\mathrm{cell}}} \le C_{\mathcal{A}}, \qquad
+\abs{\omega(\mathcal{A}_{\mathrm{cell}})} \le \Bigl(\ee^{+c_{\mathrm{vol}}M_{\mathrm{cell}}}\!\sup_{\ell_{\mathrm{box}}}\mathcal{Z}_A(\mathcal{A}_{\mathrm{tiled}})\Bigr)^{1/M_{\mathrm{cell}}} \le C_{\mathcal{A}}, \quad
 \abs{\omega\bigl(\Phi_1(x^{(1)})\cdots\Phi_m(x^{(m)})\bigr)} \le C_{\Phi,\varepsilon}\,r_{\min}^{-\Delta_\Phi - \varepsilon}
 \end{equation}
 with $\Delta_\Phi = \sum_{\substack{r=1\\\mathrm{insertions}}}^m d(\Phi_r)$ and prescribed coincident-point renormalization subtractions.
@@ -914,7 +922,7 @@ To reconstruct relativistic Poincar\'e covariance without circular or forward de
 
 \begin{syncedeq}{\ref{eq:step04-sd}}
 \[
-\omega_{N,\beta}(\nabla_{e,A}F) + \omega_{N,\beta}\bigl(F\,\nabla_{e,A}(\log W_{\mathrm{tot}} - S_{\mathrm{g}})\bigr) = 0, \qquad
+\omega_{N,\beta}(\nabla_{e,A}F) + \omega_{N,\beta}\bigl(F\,\nabla_{e,A}(\log W_{\mathrm{tot}} - S_{\mathrm{g}})\bigr) = 0, \enspace
 \omega_{N,\beta}\Bigl(\frac{\partial_l F}{\partial\lambda_\alpha{}^A(x)}\Bigr) - \omega_{N,\beta}\Bigl(\frac{\partial_l S_{\mathrm{g}}}{\partial\lambda_\alpha{}^A(x)}\,F\Bigr) = 0.
 \]
 \end{syncedeq}
@@ -928,9 +936,10 @@ To reconstruct relativistic Poincar\'e covariance without circular or forward de
 \begin{theorem}[Conserved Stress-Energy Tensor, Reflection Positivity, and $\mathrm{Spin}(4)$ Covariance]\label{thm:step17-18-23}
 The infinite-volume Schwinger functional $\omega$ of Proposition~\ref{prop:step14-16} possesses a symmetric conserved local stress-energy tensor $T_{\mu\nu}(x) = T_{\nu\mu}(x)$ whose surface integrals around separated local insertions generate $\partial_\nu$, satisfies exact reflection positivity $\omega((\Theta F)F) \ge 0$ on $\mathbb{R}^4_+$, and is covariant under the full group $\mathbb{R}^4 \rtimes \mathrm{Spin}(4)$ of translations and four-dimensional spin rotations:
 \begin{equation}\label{eq:cont-spin4}
-\partial^\mu T_{\mu\nu} = 0, \qquad
-\omega\bigl((\Theta F)\,F\bigr) \ge 0, \qquad
-\omega\bigl((\mathcal{R}\cdot\Phi_1)(\mathcal{R}x^{(1)})\cdots(\mathcal{R}\cdot\Phi_m)(\mathcal{R}x^{(m)})\bigr) = \omega\bigl(\Phi_1(x^{(1)})\cdots\Phi_m(x^{(m)})\bigr)
+\begin{aligned}
+&\partial^\mu T_{\mu\nu} = 0, \qquad \omega\bigl((\Theta F)\,F\bigr) \ge 0,\\
+&\omega\bigl((\mathcal{R}\cdot\Phi_1)(\mathcal{R}x^{(1)})\cdots(\mathcal{R}\cdot\Phi_m)(\mathcal{R}x^{(m)})\bigr) = \omega\bigl(\Phi_1(x^{(1)})\cdots\Phi_m(x^{(m)})\bigr)
+\end{aligned}
 \end{equation}
 for every $\mathcal{R} \in \mathrm{Spin}(4)$ acting on $\mathbb{R}^4$ via $\mathrm{SO}(4)$ and on spinor indices via the spinor Lorentz generator $S^{\mu\nu} = -\frac{\ii}{4}[\gamma^\mu, \gamma^\nu]$ of Appendix~\ref{app:conventions}.
 \end{theorem}
@@ -939,8 +948,10 @@ Varying link holonomies and Grassmann sites along a smooth vector profile $v^\nu
 
 From symmetry $T_{\mu\nu} = T_{\nu\mu}$, the local angular-momentum current is conserved away from insertions, converting the infinitesimal $\mathfrak{spin}(4)$ variation of any bounded-support correlation into a spherical boundary flux across $R \le \abs{x} \le 2R$ for a smooth radial cutoff $\chi_R(x) = \chi(\abs{x}/R)$ equal to unity on $\abs{x} \le R$:
 \begin{equation}\label{eq:cont-ang-flux}
-M_{\mu;\rho\tau}(x) = x_\rho T_{\mu\tau}(x) - x_\tau T_{\mu\rho}(x), \qquad
-\delta_{\rho\tau}\omega(\Phi_1\cdots\Phi_m) = \int_{\mathbb{R}^4}\dd^4x\,\bigl(\partial^\mu\chi_R(x)\bigr)\,\omega\bigl(M_{\mu;\rho\tau}(x)\,\Phi_1\cdots\Phi_m\bigr).
+\begin{aligned}
+M_{\mu;\rho\tau}(x) &= x_\rho T_{\mu\tau}(x) - x_\tau T_{\mu\rho}(x),\\
+\delta_{\rho\tau}\omega(\Phi_1\cdots\Phi_m) &= \int_{\mathbb{R}^4}\dd^4x\,\bigl(\partial^\mu\chi_R(x)\bigr)\,\omega\bigl(M_{\mu;\rho\tau}(x)\,\Phi_1\cdots\Phi_m\bigr).
+\end{aligned}
 \end{equation}
 Because dimension-$4$ stress insertions decay at large distance $\abs{x} \asymp R$ at least as $O(R^{-5})$ against localized zero-momentum differences under reflection-positive spectral decomposition along each coordinate axis (while the shell volume times $\abs{x}\,\abs{\partial\chi_R}$ scales as $R^4\cdot R\cdot R^{-1} = R^4$), the boundary integral in~\eqref{eq:cont-ang-flux} vanishes as $O(R^{-1}) \to 0$ as $R \to \infty$, integrating $\mathfrak{spin}(4)$ invariance to $\mathrm{Spin}(4)$.
 \end{proof}
@@ -980,19 +991,19 @@ To recover four-dimensional $\mathcal{N}=1$ supersymmetry in the continuum limit
 \begin{align}
 \delta_\xi U_\mu(y) &= v_\mu{}^A(y)\,T_A\,U_\mu(y), \qquad
 (\delta_\xi\lambda)_\alpha{}^A(x) = \frac{2}{g}\sum_{\substack{\beta=1\\\mathrm{spin}}}^4 \gamma(F^A(x))_\alpha{}^\beta\,\xi_\beta(x),\label{eq:susy-var}\\
-S^{\mathrm{lat}}_{\mu,\alpha}(x) &= \sum_{\substack{A=1\\\mathrm{colours}}}^3\sum_{\substack{\beta=1\\\mathrm{spin}}}^4\bigl(\gamma(F^A(x))\gamma_\mu\bigr)_\alpha{}^\beta\lambda_\beta{}^A(x), \qquad
+S^{\mathrm{lat}}_{\mu,\alpha}(x) &= \sum_{\substack{A=1\\\mathrm{colours}}}^3\sum_{\substack{\beta=1\\\mathrm{spin}}}^4\bigl(\gamma(F^A(x))\gamma_\mu\bigr)_\alpha{}^\beta\lambda_\beta{}^A(x), \quad
 T^{\mathrm{lat}}_{\mu,\alpha}(x) = \sum_{\substack{\nu=1\\\mathrm{axes}}}^4\sum_{\substack{A=1\\\mathrm{colours}}}^3\sum_{\substack{\beta=1\\\mathrm{spin}}}^4 F^{\mathrm{clov}}_{\mu\nu}{}^A(x)(\gamma_\nu)_\alpha{}^\beta\lambda_\beta{}^A(x),\label{eq:susy-lat-currents}
 \end{align}
 where $v_\mu{}^A(y)$ symmetrizes $\frac{g}{2}\lambda_\beta{}^A C^{\beta\alpha}(\gamma_\mu)_\alpha{}^\sigma\xi_\sigma$ across link endpoints. Figure~\ref{fig:ward-breaking} illustrates the four-plaquette clover curvature stencil at site $x$ and the algebraic mechanism eliminating all non-derivative breaking operators up to dimension $9/2$.
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.98]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Four-plaquette clover stencil around odd site x
   \begin{scope}[shift={(0,0)}]
     \foreach \sx/\sy in {0/0, -1.25/0, -1.25/-1.25, 0/-1.25} {
-      \draw[fill=NavyBlue!5, draw=NavyBlue!80!black, line width=0.65pt] (\sx,\sy) rectangle ({\sx+1.18},{\sy+1.18});
-      \draw[->, NavyBlue!85!black, line width=0.7pt] ({\sx+0.32},{\sy+0.3}) arc (-135:165:0.35cm);
+      \draw[fill=black!4, draw=blue!50!black, line width=0.65pt] (\sx,\sy) rectangle ({\sx+1.18},{\sy+1.18});
+      \draw[->, blue!50!black, line width=0.7pt] ({\sx+0.32},{\sy+0.3}) arc (-135:165:0.35cm);
     }
     \fill[BrickRed!85!black] (-0.035,-0.035) circle (2.8pt);
     \node[above=2pt] at (-0.035,1.22) {clover $F^{\mathrm{clov}}_{\rho\tau}(x)$};
@@ -1005,13 +1016,13 @@ where $v_\mu{}^A(y)$ symmetrizes $\frac{g}{2}\lambda_\beta{}^A C^{\beta\alpha}(\
     \draw[fill=BrickRed!5, draw=BrickRed!75!black, rounded corners=2pt, line width=0.65pt] (0,1.72) rectangle (4.95,2.48);
     \node[font=\scriptsize] at (2.475,2.10) {$\dim \tfrac{7}{2}$: $\gamma(F)\lambda_L$ ($\Delta\chi=+1$, forbidden)};
 
-    \draw[fill=PineGreen!5, draw=PineGreen!75!black, rounded corners=2pt, line width=0.65pt] (0,0.86) rectangle (4.95,1.62);
+    \draw[fill=black!5, draw=blue!50!black, rounded corners=2pt, line width=0.65pt] (0,0.86) rectangle (4.95,1.62);
     \node[font=\scriptsize] at (2.475,1.24) {$\dim \tfrac{9}{2}$: $\partial_\mu S^\mu,\ \partial_\mu T^\mu,\ (\nabla^\mu F_{\mu\nu})\gamma^\nu\lambda$};
 
     \draw[fill=black!3, draw=black!55, rounded corners=2pt, line width=0.65pt] (0,0.0) rectangle (4.95,0.76);
     \node[font=\scriptsize] at (2.475,0.38) {$\dim \ge \tfrac{11}{2}$: scale as $O(a_s) \to 0$};
 
-    \draw[->, PineGreen!80!black, line width=0.85pt] (5.08,1.24) -- (6.35,1.24) node[right, align=left, font=\scriptsize] {absorbed into\\$\partial_\mu S^\mu_{\mathrm{ren}} = 0$};
+    \draw[->, blue!50!black, line width=0.85pt] (5.08,1.24) -- (6.35,1.24) node[right, align=left, font=\scriptsize] {absorbed into\\$\partial_\mu S^\mu_{\mathrm{ren}} = 0$};
   \end{scope}
 \end{tikzpicture}
 \caption{Left: symmetric clover plaquette average $F^{\mathrm{clov}}_{\rho\tau}(x)$ entering~\eqref{eq:susy-var}--\eqref{eq:susy-lat-currents}. Right: $\mathrm{Spin}(4) \times \mathbb{Z}_4$ dimensional filtering of the lattice breaking density $b_\alpha(x)$ in Proposition~\ref{prop:step24-25} and Table~\ref{tab:dim92}.}
@@ -1020,7 +1031,7 @@ where $v_\mu{}^A(y)$ symmetrizes $\frac{g}{2}\lambda_\beta{}^A C^{\beta\alpha}(\
 
 \step{24} Because $(\delta_\xi\lambda)(x)$ is independent of $\lambda$ and $\operatorname{Tr}_{\operatorname{Ad}}(T_A) = 0$, the product Haar--Berezin measure is invariant to first order under $\delta_\xi$. Integrating by parts via the link and Berezin Schwinger--Dyson identity recalled in Section~\ref{subsec:cont-rotations} and summing across cancelled seam signs yields for every smooth observable $\mathcal{O}$ the exact finite-lattice supersymmetry Ward identity
 \begin{equation}\label{eq:susy-lat-ward}
--\sum_{\substack{x\in\Lambda\\\mathrm{sites}}}\sum_{\substack{\mu=1\\\mathrm{axes}}}^4\sum_{\substack{\alpha,\sigma=1\\\mathrm{spin}}}^4 (\partial^{\mathrm{c}}_\mu\xi_\sigma)(x)\,C^{\sigma\alpha}\,\omega_{N,\beta}\bigl(S^{\mathrm{lat}}_{\mu,\alpha}(x)\,\mathcal{O}\bigr) = g\,\omega_{N,\beta}(\delta_\xi\mathcal{O}) - \sum_{\substack{x\in\Lambda\\\mathrm{sites}}}\sum_{\substack{\alpha,\sigma=1\\\mathrm{spin}}}^4 \xi_\sigma(x)\,C^{\sigma\alpha}\,\omega_{N,\beta}\bigl(b_\alpha(x)\,\mathcal{O}\bigr),
+-\!\sum_{\substack{x\in\Lambda\\\mathrm{sites}}}\sum_{\substack{\mu=1\\\mathrm{axes}}}^4\sum_{\substack{\alpha,\sigma=1\\\mathrm{spin}}}^4\! (\partial^{\mathrm{c}}_\mu\xi_\sigma)(x)\,C^{\sigma\alpha}\omega_{N,\beta}\bigl(S^{\mathrm{lat}}_{\mu,\alpha}(x)\mathcal{O}\bigr) = g\,\omega_{N,\beta}(\delta_\xi\mathcal{O}) - \!\sum_{\substack{x\in\Lambda\\\mathrm{sites}}}\sum_{\substack{\alpha,\sigma=1\\\mathrm{spin}}}^4\! \xi_\sigma(x)\,C^{\sigma\alpha}\omega_{N,\beta}\bigl(b_\alpha(x)\mathcal{O}\bigr),
 \end{equation}
 where $b_\alpha(x) = \mathcal{E}_{1,\alpha}(x) - \mathcal{E}_{2,\alpha}(x) - \sum_{\substack{\mu=1\\\mathrm{axes}}}^4\partial^{\mathrm{c}}_\mu S^{\mathrm{lat}}_{\mu,\alpha}(x)$ collects the gluino equation-of-motion contraction $\mathcal{E}_1 = 2\gamma(F)(D\lambda)$, the gauge equation-of-motion contraction $\mathcal{E}_2$ (including the nonlocal link derivative of $D$), and the discrete Leibniz defect of $\partial^{\mathrm{c}}_\mu S^{\mathrm{lat}}_\mu$.
 
@@ -1040,7 +1051,8 @@ Table~\ref{tab:dim92} displays the complete multiplicity census of $(\frac{1}{2}
 \small
 \caption{Multiplicities of the left-handed spinor representation $(\frac{1}{2}, 0)$ among gauge-invariant local operators of scaling dimension $d \le \frac{9}{2}$ under $\mathrm{Spin}(4)$ and the hypercubic lattice group, classified by $\mathbb{Z}_4$ chirality.}
 \label{tab:dim92}
-\vspace{3pt}
+\vspace{2pt}
+{\footnotesize\setlength{\tabcolsep}{3.6pt}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
 $\mathbb{Z}_4$ charge $\bmod\,4$ & $\dim \tfrac{7}{2}$: $F_{\rho\tau}\lambda$ & $\dim \tfrac{9}{2}$: $\partial_\mu(F_{\rho\tau}\lambda)$ & $\dim \tfrac{9}{2}$: $(\nabla_\mu F_{\rho\tau})\lambda$ & $\dim \tfrac{9}{2}$: $\epsilon_{ABC}\lambda^A\lambda^B\lambda^C$ \\
@@ -1048,7 +1060,7 @@ $\mathbb{Z}_4$ charge $\bmod\,4$ & $\dim \tfrac{7}{2}$: $F_{\rho\tau}\lambda$ & 
 Charge $-1$ (current sector $S^{\mathrm{lat}}_{\mu,L}$) & $0$ & $2$ ($\partial_\mu S^\mu$, $\partial_\mu T^\mu$) & $1$ (gauge EOM $\mathcal{E}_2$) & $0$ \\
 Charge $+1$ (mass-flip sector) & $1$ ($\gamma(F)\lambda_L$) & $0$ & $0$ & $0$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \begin{proposition}[Exact Lattice Ward Identity and Vanishing of Supersymmetry Breaking]\label{prop:step24-25}
@@ -1115,10 +1127,10 @@ with strict periodicity ($\Omega_3 = \Omega_4 = \mathbf{1}_2$) along axes $\mu =
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Antiperiodic torus Z_A (all seam signs -1 on gluino, breaks torus SUSY)
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!4, draw=NavyBlue!80!black, line width=0.8pt] (0,0) rectangle (2.9,2.3);
+    \draw[fill=black!4, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (2.9,2.3);
     \draw[BrickRed!80!black, dashed, line width=0.8pt] (1.45,0) -- (1.45,2.3) node[above, font=\scriptsize] {$\epsilon_1=-1$};
     \draw[BrickRed!80!black, dashed, line width=0.8pt] (0,1.15) -- (2.9,1.15) node[right=2pt, font=\scriptsize] {$\epsilon_4=-1$};
     \node[font=\scriptsize] at (1.45,0.45) {Ensemble $\mathcal{Z}_A$};
@@ -1128,13 +1140,13 @@ with strict periodicity ($\Omega_3 = \Omega_4 = \mathbf{1}_2$) along axes $\mu =
   \node[font=\normalsize\bfseries] at (5.35,1.15) {$\mathcal{Z}_P \le \mathcal{Z}_A$};
 
   % Right: Periodic colour-seam torus Z_P (Omega_1 = i sigma_1, Omega_2 = i sigma_2, exact SUSY e_P = 0)
-  \begin{scope}[shift={(6.95,0)}]
-    \draw[fill=PineGreen!5, draw=PineGreen!80!black, line width=0.8pt] (0,0) rectangle (3.5,2.3);
-    \draw[PineGreen!80!black, line width=1.0pt] (3.5,0) -- (3.5,2.3) node[midway, right=2pt, font=\scriptsize] {$\Omega_1=\ii\sigma_1$};
-    \draw[PineGreen!80!black, line width=1.0pt] (0,2.3) -- (3.5,2.3) node[midway, above=2pt, font=\scriptsize] {$\Omega_2=\ii\sigma_2$};
-    \node[font=\scriptsize] at (1.75,1.38) {Ensemble $\mathcal{Z}_P$ ($\Omega_{3,4}=\mathbf{1}_2$)};
-    \node[font=\scriptsize, text=PineGreen!80!black] at (1.75,0.68) {zero-mode free at $U=\mathbf{1}_2$};
-    \node[below=2pt, font=\scriptsize] at (1.75,0) {periodic $\omega_P \implies e_P = 0$};
+  \begin{scope}[shift={(6.85,0)}]
+    \draw[fill=black!5, draw=blue!50!black, line width=0.8pt] (0,0) rectangle (4.2,2.3);
+    \draw[blue!50!black, line width=1.0pt] (4.2,0) -- (4.2,2.3) node[midway, right=2pt, font=\scriptsize] {$\Omega_1=\ii\sigma_1$};
+    \draw[blue!50!black, line width=1.0pt] (0,2.3) -- (4.2,2.3) node[midway, above=2pt, font=\scriptsize] {$\Omega_2=\ii\sigma_2$};
+    \node[font=\scriptsize] at (2.1,1.38) {Ensemble $\mathcal{Z}_P$ ($\Omega_{3,4}=\mathbf{1}_2$)};
+    \node[font=\scriptsize, text=blue!50!black] at (2.1,0.68) {zero-mode free at $U=\mathbf{1}_2$};
+    \node[below=2pt, font=\scriptsize] at (2.1,0) {periodic $\omega_P \implies e_P = 0$};
   \end{scope}
 \end{tikzpicture}
 \caption{Comparison on the same lattice and bare coupling between the antiperiodic torus $\mathcal{Z}_A$ and the periodic torus $\mathcal{Z}_P$ twisted by anticommuting colour seams~\eqref{eq:susy-seams}--\eqref{eq:susy-ad-seams} in Lemma~\ref{lem:evac-zero}.}
@@ -1173,27 +1185,27 @@ With $e_{\mathrm{vac},s} = 0$ established in Lemma~\ref{lem:evac-zero}, we const
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: Spacetime shell flux q_a(E) around word E
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!10, draw=NavyBlue!75!black, line width=0.75pt] (0,0) ellipse (1.85cm and 1.15cm);
-    \draw[fill=white, draw=NavyBlue!75!black, dashed, line width=0.65pt] (0,0) ellipse (1.22cm and 0.72cm);
+    \draw[fill=black!4, draw=blue!50!black, line width=0.75pt] (0,0) ellipse (1.85cm and 1.15cm);
+    \draw[fill=white, draw=blue!50!black, dashed, line width=0.65pt] (0,0) ellipse (1.22cm and 0.72cm);
     \fill[BrickRed!85!black] (-0.35,0.05) circle (2.2pt);
     \fill[BrickRed!85!black] (0.4, -0.1) circle (2.2pt);
     \node[font=\scriptsize, text=BrickRed!85!black] at (0.05,0.28) {word $E$};
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (0,0.93) {$\operatorname{supp}(\partial_\mu f)$};
+    \node[font=\scriptsize, text=blue!50!black] at (0,0.93) {$\operatorname{supp}(\partial_\mu f)$};
   \end{scope}
 
   % Right: Growing spatial ball B_R smeared with t(x_4) b(x/R)
   \begin{scope}[shift={(6.8,0)}]
-    \fill[PineGreen!9] (-2.4,-0.32) rectangle (2.4,0.32);
-    \draw[PineGreen!80!black, line width=0.75pt] (-2.4,-0.32) -- (2.4,-0.32);
-    \draw[PineGreen!80!black, line width=0.75pt] (-2.4,0.32) -- (2.4,0.32);
+    \fill[black!5] (-2.4,-0.32) rectangle (2.4,0.32);
+    \draw[blue!50!black, line width=0.75pt] (-2.4,-0.32) -- (2.4,-0.32);
+    \draw[blue!50!black, line width=0.75pt] (-2.4,0.32) -- (2.4,0.32);
     \fill[BrickRed!18] (-2.4,-0.32) rectangle (-1.85,0.32);
     \fill[BrickRed!18] (1.85,-0.32) rectangle (2.4,0.32);
-    \fill[NavyBlue!85!black] (0,0) circle (2.3pt) node[above=3pt, font=\scriptsize] {$\Phi(x)$};
+    \fill[blue!50!black] (0,0) circle (2.3pt) node[above=3pt, font=\scriptsize] {$\Phi(x)$};
     \draw[<->, black!75, line width=0.65pt] (-1.85,-0.62) -- (1.85,-0.62) node[midway, below=1pt, font=\scriptsize] {$b(\mathbf{x}/(R+1)) = 1$ ($R\to\infty$)};
-    \node[right=2pt, font=\scriptsize, text=PineGreen!80!black] at (2.4,0) {$t(x_4)$};
+    \node[right=2pt, font=\scriptsize, text=blue!50!black] at (2.4,0) {$t(x_4)$};
   \end{scope}
 \end{tikzpicture}
 \caption{Left: shell flux integration $\mathsf{q}_a(E) = \int(\partial_\mu f)S^\mu_a E$ supported strictly outside $\operatorname{supp}E$. Right: time-smeared spatial ball profile $h_R(x) = t(x_4)b(\mathbf{x}/(R+1))$ in~\eqref{eq:susy-ball}, whose boundary shell $\abs{\mathbf{x}} \asymp R$ becomes spacelike to every bounded-region operator as $R \to \infty$ (Theorem~\ref{thm:step28-30}).}
@@ -1248,16 +1260,16 @@ Applying a Haar-measure-preserving continuous rotation of angle $\delta$ along t
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=1.0]
+\begin{tikzpicture}[font=\footnotesize, >=Stealth, scale=0.88]
   % Left: S^3 unit quaternion sphere with harmful equator Tr H = 0
   \begin{scope}[shift={(0,0)}]
-    \draw[fill=NavyBlue!3, draw=black!75, line width=0.8pt] (0,0) circle [radius=1.35cm];
+    \draw[fill=black!4, draw=black!75, line width=0.8pt] (0,0) circle [radius=1.35cm];
     \draw[BrickRed!80!black, dashed, line width=0.95pt] (-1.35,0) arc (180:360:1.35cm and 0.38cm);
     \draw[BrickRed!45, dashed, line width=0.65pt] (1.35,0) arc (0:180:1.35cm and 0.38cm);
     \fill[BrickRed!85!black] (0.32,-0.32) circle (2.3pt) node[below=2pt, font=\scriptsize] {$H_{\mathrm{hol}}$};
-    \fill[PineGreen!80!black] (0.35,0.44) circle (2.5pt);
-    \draw[->, PineGreen!80!black, line width=0.95pt] (0.32,-0.24) -- (0.35,0.34);
-    \node[font=\scriptsize, text=PineGreen!80!black] at (0.05,0.74) {$R_\delta(K_{\mathrm{hol}})H_{\mathrm{hol}}$};
+    \fill[blue!50!black] (0.35,0.44) circle (2.5pt);
+    \draw[->, blue!50!black, line width=0.95pt] (0.32,-0.24) -- (0.35,0.34);
+    \node[font=\scriptsize, text=blue!50!black] at (0.05,0.74) {$R_\delta(K_{\mathrm{hol}})H_{\mathrm{hol}}$};
     \node[left=2pt, font=\scriptsize, text=BrickRed!80!black] at (-1.35,0) {$\operatorname{Tr}H_{\mathrm{hol}}=0$};
   \end{scope}
 
@@ -1265,10 +1277,10 @@ Applying a Haar-measure-preserving continuous rotation of angle $\delta$ along t
   \begin{scope}[shift={(6.4,-0.85)}]
     \draw[->, black!65, line width=0.6pt] (0,0) -- (3.4,0);
     \draw[->, black!65, line width=0.6pt] (0,0) -- (0,2.1);
-    \draw[->, NavyBlue!85!black, line width=1.1pt] (0,0) -- (2.55,1.45) node[right=2pt] {$\vec{p}$};
+    \draw[->, blue!50!black, line width=1.1pt] (0,0) -- (2.55,1.45) node[right=2pt] {$\vec{p}$};
     \draw[->, BrickRed!85!black, line width=1.1pt] (0,0) -- (2.75,1.02) node[right=2pt] {$\vec{q}$};
     \draw[black!75, line width=0.65pt] (1.32,0.75) arc (29.6:20.3:1.52cm);
-    \node[font=\scriptsize, text=NavyBlue!85!black] at (2.1,1.92) {$\abs{\vec{p}\cdot\vec{q}} \ge \tfrac{3}{4}$};
+    \node[font=\scriptsize, text=blue!50!black] at (2.1,1.92) {$\abs{\vec{p}\cdot\vec{q}} \ge \tfrac{3}{4}$};
   \end{scope}
 \end{tikzpicture}
 \caption{Left: Haar-measure-preserving rotation $R_\delta(K_{\mathrm{hol}})$ pushing $H_{\mathrm{hol}} \in \mathrm{SU}(2) \cong S^3$ off the zero-mode equator $\operatorname{Tr}H_{\mathrm{hol}} = 0$. Right: quaternionic axis alignment~\eqref{eq:disc-lagrange} of nearly commuting near-traceless holonomies.}
@@ -1298,15 +1310,16 @@ Table~\ref{tab:status} records the verification status across all milestones of 
 
 \begin{table}[H]
 \centering
-\small
-\setlength{\tabcolsep}{4pt}
+\scriptsize
+\setlength{\tabcolsep}{2.1pt}
+\renewcommand{\arraystretch}{0.87}
 \caption{Verification status of the proof milestones across Sections~\ref{sec:lattice}--\ref{sec:susy}, comparing written analytical proofs against kernel-checked Lean~4 theorems.}
 \label{tab:status}
-\vspace{3pt}
+\vspace{1pt}
 \input{status_table}
 \end{table}
 
-\begin{thebibliography}{99}\raggedright
+\begin{thebibliography}{99}\footnotesize\raggedright\setlength{\itemsep}{0.2pt}\setlength{\parskip}{0pt}
 
 \bibitem{balaban}
 T.~Ba\l aban,

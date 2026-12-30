@@ -48,9 +48,11 @@ Its Lie-algebra differential $(\operatorname{ad} X)_{AB} = \frac{1}{2}\operatorn
 
 On a periodic four-torus lattice $\Lambda = (\mathbb{Z}/N\mathbb{Z})^4$ of physical spacing $a > 0$ with unit lattice vectors $\hat{\mu}$, the forward, backward, and central difference operators acting on site functions $f : \Lambda \to \mathbb{C}$ are
 \begin{equation}\label{eq:app-diffs}
-(\delta^+_\mu f)(x) = \frac{f(x + a\hat{\mu}) - f(x)}{a}, \qquad
-(\delta^-_\mu f)(x) = \frac{f(x) - f(x - a\hat{\mu})}{a}, \qquad
-(\partial^{\mathrm{c}}_\mu f)(x) = \frac{f(x + a\hat{\mu}) - f(x - a\hat{\mu})}{2a}.
+\begin{aligned}
+(\delta^+_\mu f)(x) &= a^{-1}\bigl(f(x + a\hat{\mu}) - f(x)\bigr), \qquad
+(\delta^-_\mu f)(x) = a^{-1}\bigl(f(x) - f(x - a\hat{\mu})\bigr),\\
+(\partial^{\mathrm{c}}_\mu f)(x) &= (2a)^{-1}\bigl(f(x + a\hat{\mu}) - f(x - a\hat{\mu})\bigr).
+\end{aligned}
 \end{equation}
 Summation by parts on the periodic torus satisfies without boundary terms whenever $f$ and $g$ carry matching seam periodicities:
 \begin{equation}\label{eq:app-sbp}
