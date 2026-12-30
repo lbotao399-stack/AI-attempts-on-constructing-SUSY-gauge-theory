@@ -1,0 +1,431 @@
+{
+  "axioms": {
+    "Paper.SmearedWard.bare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.common_mixing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.correlation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.denominator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.fixed_profiles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.localWard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.mixed_smooth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.residual_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.smooth_word": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.tested": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.word_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.SmearedWard.word_far": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.incompatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.necessary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.pivot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.sufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WardMixing.vanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WickBridge.bilinear_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WickBridge.current_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WickBridge.supercurrent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.WickBridge.variation_minus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step02": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step03": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step04": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step06": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step07": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.step24": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_berezin_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_berezin_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_classical_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_clifford": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_conjugation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_gaussian_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_gluino_anticommute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_hat_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_lorentz": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_lorentz_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_scaling_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_spinor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_tube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Paper.test_zero_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "dependencies": {
+    "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93"
+  },
+  "formal_digest": "2b3e4adc509bfcbfa9f1c708bfac30f0bfe97e18e58236cb7da894959fab5b0d",
+  "lean": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "parent_imports": "prebuilt",
+  "second_check": {
+    "base": "Mathlib",
+    "checked_copies": [
+      [
+        "YM.Lattice.Subdivision",
+        "ZMod.castHom.congr_simp",
+        "WardReplay.YM.Lattice.Subdivision.ZMod.castHom.congr_simp"
+      ],
+      [
+        "YM.CF.Index.Parts",
+        "finProdFinEquiv.eq_1",
+        "WardReplay.YM.CF.Index.Parts.finProdFinEquiv.eq_1"
+      ]
+    ],
+    "excluded": [
+      "YM.Lattice.Path YM.Lattice.travel._unsafe_rec",
+      "YM.Lattice.Path YM.Lattice.visits._unsafe_rec",
+      "YM.Lattice.Path YM.Lattice.stop._unsafe_rec",
+      "YM.CF.Operator.SignScalar YM.CF.SignScalar.c._unsafe_rec",
+      "YM.CF.Index.Section.Gram YM.CF.Index.Section.Thick._unsafe_rec",
+      "YM.CF.Index.Section.Gram YM.CF.Index.Section.restrain._unsafe_rec",
+      "YM.CF.Index.Section.Gram YM.CF.Index.Section.magC._unsafe_rec",
+      "YM.CF.Index.Section.Flag YM.CF.Index.Section.Moves._unsafe_rec",
+      "YM.CF.Index.Section.Flag YM.CF.Index.Section.wordsCount._unsafe_rec",
+      "YM.CF.Index.Section.Flag YM.CF.Index.Section.train._unsafe_rec",
+      "YM.CF.Index.Section.Flag YM.CF.Index.Section.words._unsafe_rec",
+      "Paper.Transport Paper.transport._unsafe_rec",
+      "Paper.Transport Paper.arrive._unsafe_rec",
+      "Paper.Theory Paper.pull._unsafe_rec",
+      "Paper.Theory Paper.Theory.blocks._unsafe_rec",
+      "Paper.Theory Paper.fine._unsafe_rec",
+      "Paper.Charge Paper.derivs._unsafe_rec",
+      "Paper.Average Paper.doubled._unsafe_rec",
+      "Paper.Average Paper.factors._unsafe_rec",
+      "Paper.Cells Paper.line._unsafe_rec"
+    ],
+    "repeated": [
+      "YM.CF.Lattice.Covariant YM.CF.Lat.hop.eq_1",
+      "YM.CF.Index.Mod4 YM.CF.projector.congr_simp",
+      "Paper.Cells Paper.unitStep.eq_1",
+      "Paper.Cells Paper.instNeZeroNatVal_paper",
+      "Paper.GluinoGap Paper.hopping.eq_1"
+    ],
+    "replayed": {
+      "LatticeTest": 28,
+      "Mixing": 22,
+      "Paper.Average": 94,
+      "Paper.Bilinear": 18,
+      "Paper.Block": 27,
+      "Paper.Cells": 69,
+      "Paper.Charge": 59,
+      "Paper.Chiral": 10,
+      "Paper.Decay": 40,
+      "Paper.Duality": 34,
+      "Paper.Free": 27,
+      "Paper.Functional": 36,
+      "Paper.Gauge": 28,
+      "Paper.GaugeAlgebra": 45,
+      "Paper.GaugeCells": 44,
+      "Paper.GaugeCurl": 46,
+      "Paper.GaugeDecay": 23,
+      "Paper.GaugeEnergy": 45,
+      "Paper.GaugeGap": 8,
+      "Paper.GluinoForm": 34,
+      "Paper.GluinoGap": 55,
+      "Paper.GluinoStep": 1,
+      "Paper.Grassmann": 18,
+      "Paper.Haar": 18,
+      "Paper.Identities": 22,
+      "Paper.Index": 47,
+      "Paper.Invariance": 15,
+      "Paper.Kernel": 21,
+      "Paper.Link01": 5,
+      "Paper.Partition": 7,
+      "Paper.Pfaffian": 16,
+      "Paper.Positivity": 21,
+      "Paper.Pushdown": 2,
+      "Paper.Slope": 18,
+      "Paper.Smooth": 19,
+      "Paper.Step01": 23,
+      "Paper.Step02": 46,
+      "Paper.Step03": 1,
+      "Paper.Step04": 1,
+      "Paper.Step06": 1,
+      "Paper.Step07": 2,
+      "Paper.Step11": 18,
+      "Paper.Step24": 45,
+      "Paper.Supervariation": 17,
+      "Paper.Symmetry": 52,
+      "Paper.Tame": 13,
+      "Paper.Target": 160,
+      "Paper.TargetTests": 59,
+      "Paper.Theory": 77,
+      "Paper.Transport": 94,
+      "Paper.Variation": 50,
+      "Paper.Vary": 47,
+      "Paper.Ward": 9,
+      "Paper.Wilson": 31,
+      "Paper.ZeroMode": 11,
+      "SmearedWard": 27,
+      "WickBridge": 16,
+      "YM.CF.Cubes.Axis": 32,
+      "YM.CF.Cubes.Nest": 40,
+      "YM.CF.Cubes.Refine": 34,
+      "YM.CF.Cubes.Slide": 24,
+      "YM.CF.Cubes.Tally": 18,
+      "YM.CF.Cubes.Transport": 21,
+      "YM.CF.Cubes.Vote": 39,
+      "YM.CF.Fock.CAR": 21,
+      "YM.CF.Fock.Compressed": 20,
+      "YM.CF.Fock.Coord": 25,
+      "YM.CF.Fock.Grade": 12,
+      "YM.CF.Fock.InjectC": 11,
+      "YM.CF.Fock.Ket": 21,
+      "YM.CF.Fock.Line": 30,
+      "YM.CF.Fock.Pairs": 43,
+      "YM.CF.Fock.Quant": 29,
+      "YM.CF.Fock.Rows": 9,
+      "YM.CF.Index.Carrier": 16,
+      "YM.CF.Index.Clutch": 32,
+      "YM.CF.Index.Compare": 25,
+      "YM.CF.Index.Mod4": 22,
+      "YM.CF.Index.Parts": 42,
+      "YM.CF.Index.Section.Candidate": 26,
+      "YM.CF.Index.Section.Cascade": 24,
+      "YM.CF.Index.Section.Extend": 19,
+      "YM.CF.Index.Section.Ferry": 20,
+      "YM.CF.Index.Section.Flag": 69,
+      "YM.CF.Index.Section.Gram": 57,
+      "YM.CF.Index.Section.Paint": 21,
+      "YM.CF.Index.Section.Prism": 24,
+      "YM.CF.Index.Section.Segments": 40,
+      "YM.CF.Index.Section.Thick": 24,
+      "YM.CF.Index.Split": 29,
+      "YM.CF.Index.Turns": 23,
+      "YM.CF.Lattice.Cliff": 20,
+      "YM.CF.Lattice.Covariant": 17,
+      "YM.CF.Lattice.Frame": 42,
+      "YM.CF.Lattice.Joint": 13,
+      "YM.CF.Lattice.Local": 34,
+      "YM.CF.Lattice.Overlap": 17,
+      "YM.CF.Lattice.Slow": 36,
+      "YM.CF.Matter.Det": 6,
+      "YM.CF.Matter.Form": 11,
+      "YM.CF.Matter.Pair": 21,
+      "YM.CF.Matter.Rep": 61,
+      "YM.CF.Matter.Wedge": 33,
+      "YM.CF.Operator.Basic": 31,
+      "YM.CF.Operator.Blocks": 34,
+      "YM.CF.Operator.Commute": 23,
+      "YM.CF.Operator.Gap": 67,
+      "YM.CF.Operator.Series": 49,
+      "YM.CF.Operator.SignScalar": 28,
+      "YM.CF.Operator.Spectral": 26,
+      "YM.Gauge.MatrixGroup": 71,
+      "YM.Lattice.Box": 21,
+      "YM.Lattice.Faces": 34,
+      "YM.Lattice.Foliation": 36,
+      "YM.Lattice.Path": 110,
+      "YM.Lattice.Route": 23,
+      "YM.Lattice.Site": 35,
+      "YM.Lattice.Subdivision": 49,
+      "YM.Lattice.Support": 14,
+      "YM.Space.Index": 69
+    }
+  },
+  "supplement": {
+    "LatticeTest.lean": "a0bd3c2345908035e4b224921f4dbc66408a828fd53aef0cb8f4c726e4dd6f7d",
+    "Mixing.lean": "5ec8576b531bdddf6d41c5e9a313c3e47e9869f39b220b58bd3edf397e656a98",
+    "ReplayClosure.lean": "7ff93a039d373daaeff9c71d0548d11af4433662923053d331b4a3a976eaacb6",
+    "SmearedWard.lean": "45a324e1eae2026ad35b413db9486d43669e17bb37b82d1d3c735d76085aa9a4",
+    "WickBridge.lean": "656888a5a96bd1dcded7e5eb115a158abd0311abe757086e713e7b16e915f2cd",
+    "build_checker.sh": "760fb6b9ff34984399df6d7084d493b6dbc752c35731cfbe9b06deb274db6c90",
+    "check_spinors.py": "250b96de699306d11882c36111964db27f6a79de0119a14ea0a9f74f767a7ab8",
+    "replay.py": "1ee9292430dc1031fe7b95ae0faeab95cb268a79c9fa88c5c6f4fc853e97e2c8",
+    "test_audit.py": "661ca869a899beb40440b4e99449d46b8a17dff41b871de304d79a536e14ce18"
+  },
+  "upstream": "986dd35e0c0c930b90b0cd5886fb066ff7126be0"
+}
