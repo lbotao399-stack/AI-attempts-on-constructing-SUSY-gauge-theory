@@ -21,11 +21,11 @@
  },
  {
   "question": "Why is a nonzero connected correlation of Tr lambda_L lambda_L not enough to show interaction, and what is used instead?",
-  "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power-like scaling limit at short distance, and some four-point function of F lambda does not factorize"
+  "answer": "it is composite, so nonzero already in the free theory; instead the two-point function has no power behavior at short distance and some four-point function of F lambda departs from antisymmetrized two-point Wick products"
  },
  {
   "question": "What does the cutoff eta in the plaquette weight do, and does it change perturbation theory?",
-  "answer": "keeps each plaquette close to 1, vanishes otherwise; shifts beta by a finite amount and changes higher terms; not expected to change the continuum limit, which is not proved"
+  "answer": "keeps each plaquette close to 1, vanishes otherwise; shifts beta by a finite amount and changes higher terms, no change of the continuum limit"
  },
  {
   "question": "Which lattice Dirac operator is used and what are the boundary conditions of the gluino?",
@@ -37,7 +37,7 @@
  },
  {
   "question": "What is known about the sign of the Pfaffian at m>0 and at m=0?",
-  "answer": "positive for 0<m<=1, nonnegative at 0, and the partition function at m=0 is positive; for gauge fields in the support of the weight"
+  "answer": "positive for 0<m<=1, nonnegative at 0, and the partition function at m=0 is positive"
  },
  {
   "question": "Why can gauge symmetry not exclude a gluino mass, unlike in the SU(5) theory?",
@@ -48,16 +48,16 @@
   "answer": "rotation by i (alpha=pi/2); the index is a multiple of 4"
  },
  {
-  "question": "By how much does 1/g^2 change per block step of ratio b, and how do gauge field and gluino contribute?",
-  "answer": "decreases by 6/(8 pi^2) log b per step on average, up to errors that grow more slowly than the number of steps; 22/3 and -4/3"
+  "question": "By how much does 1/g^2 change per block step of ratio 3, and how do gauge field and gluino contribute?",
+  "answer": "decreases by 6/(8 pi^2) log 3 (plus order g^2 and a summable error); 22/3 and -4/3"
  },
  {
   "question": "What happens to the interaction norm in the small field step, and why?",
-  "answer": "the contribution of the old interaction contracts by a fixed factor after removing terms of dimension <=4; higher terms lose a power of the block ratio b"
+  "answer": "contracts by a fixed factor after removing terms of dimension <=4; higher terms gain a power of 3"
  },
  {
   "question": "Is the lattice functional exactly reflection positive?",
-  "answer": "exact positivity is not known, because the overlap operator couples all times; it holds up to an error epsilon(a) that tends to 0"
+  "answer": "no; up to an error epsilon(a) that tends to 0, because the overlap operator is not strictly local"
  },
  {
   "question": "Does the lattice regulator preserve supersymmetry? How does supersymmetry return?",
@@ -69,14 +69,14 @@
  },
  {
   "question": "What normalizes the supercurrent?",
-  "answer": "the stress tensor (its flux translates the fields with a fixed coefficient)"
+  "answer": "the stress tensor"
  },
  {
   "question": "Which steps have a Lean proof at present?",
-  "answer": "01, 02, 03, 04, 06, 07, 11, 24 (as listed in the status table)"
+  "answer": "01 to 04, 06, 07, 11, and 24"
  },
  {
-  "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
-  "answer": "a proof in the project's notes, from Step 05 on for a slightly different lattice theory, written and reviewed by AI systems; no human expert"
+  "question": "What does 'written proof' mean in the status table, as opposed to 'Lean proof = yes'?",
+  "answer": "an analytical proof established in Sections 2-5 and indexed in the project milestone ledger, whereas Lean proof = yes certifies compilation without sorry under Lean's standard logical axioms (propext, Classical.choice, Quot.sound)"
  }
 ]

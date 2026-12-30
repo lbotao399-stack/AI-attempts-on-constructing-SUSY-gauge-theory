@@ -1,0 +1,60 @@
+\section{Spinor, Lie-Algebra, and Lattice Conventions}
+\label{app:conventions}
+
+We collect here the signature, spinor, Lie-algebra, and discrete difference conventions used natively throughout Sections~\ref{sec:intro}--\ref{sec:discussion}.
+
+\subsection{Spacetime Metrics and Weyl--Majorana Spinor Tensors}
+\label{subsec:app-spinors}
+
+Lattice correlation functions and multiscale renormalization-group integrals live on flat four-dimensional space $\mathbb{R}^4$ (or a four-torus) equipped with positive-definite metric $g_{\mu\nu} = \delta_{\mu\nu} = \operatorname{diag}(+1,+1,+1,+1)$ for $\mu,\nu \in \{1,2,3,4\}$, where coordinate index $4$ denotes imaginary time. Reconstructed relativistic quantum fields act on Minkowski spacetime $\mathbb{R}^{1,3}$ with metric $g_{\mathrm{M},\mu\nu} = \operatorname{diag}(-1,-1,-1,+1)$, where index $4$ (equivalently $0$ in physical time notation) is real time and $x \cdot y = g_{\mathrm{M}}^{\mu\nu}x_\mu y_\nu$. Under analytic continuation from the backward tube, an imaginary-time point $y \in \mathbb{R}^4$ embeds into $\mathbb{C}^4$ via $z_j = y_j$ ($j \in \{1,2,3\}$) and $z_4 = -\ii y_4$.
+
+Two-component left-handed Weyl spinors carry lower or upper undotted indices $a, b \in \{+,-\}$, while right-handed Weyl spinors carry dotted indices $\dot{a}, \dot{b} \in \{\dot{+},\dot{-}\}$. Their $\mathrm{SL}(2,\mathbb{C})$-invariant skew-symmetric forms are normalized by
+\begin{equation}\label{eq:app-eps}
+\varepsilon^{+-} = \varepsilon^{\dot{+}\dot{-}} = +1 = -\varepsilon_{+-} = -\varepsilon_{\dot{+}\dot{-}}, \qquad
+\psi^a = \varepsilon^{ab}\psi_b, \qquad \bar{\psi}_{\dot{a}} = \varepsilon_{\dot{a}\dot{b}}\bar{\psi}^{\dot{b}}.
+\end{equation}
+In positive-definite signature, the chiral sigma intertwiners are
+\begin{equation}\label{eq:app-sigma}
+(\sigma^\mu)_{a\dot{b}} = \bigl(\sigma_1, \sigma_2, \sigma_3, \ii\mathbf{1}_2\bigr)_{a\dot{b}}, \qquad
+(\bar{\sigma}^\mu)^{\dot{a}b} = \bigl(-\sigma_1, -\sigma_2, -\sigma_3, \ii\mathbf{1}_2\bigr)^{\dot{a}b},
+\end{equation}
+where $\sigma_1, \sigma_2, \sigma_3$ are the standard Hermitian Pauli matrices. In Minkowski signature, the relativistic sigma matrices appearing in the Poincar\'e superalgebra are $(\sigma_{\mathrm{M}}^\mu)_{a\dot{b}} = (\sigma_1, \sigma_2, \sigma_3, \mathbf{1}_2)_{a\dot{b}}$.
+
+Four-component spinors carry lower indices $\alpha, \beta \in \{1,2,3,4\}$ decomposed into Weyl blocks as $\lambda_\alpha{}^A = (\lambda_a{}^A, \bar{\lambda}^{\dot{a}A})_\alpha$. Assembled in Weyl block form $(\gamma^\mu)_\alpha{}^\beta = -\ii\bigl(\begin{smallmatrix}0 & \sigma^\mu\\ \bar{\sigma}^\mu & 0\end{smallmatrix}\bigr)$, the Hermitian Clifford matrices $(\gamma^\mu)_\alpha{}^\beta$ and chirality grading $(\gamma_5)_\alpha{}^\beta$ satisfy
+\begin{equation}\label{eq:app-clifford}
+(\gamma^\mu)_\alpha{}^\rho(\gamma^\nu)_\rho{}^\beta + (\gamma^\nu)_\alpha{}^\rho(\gamma^\mu)_\rho{}^\beta = 2\delta^{\mu\nu}\delta_\alpha{}^\beta, \qquad
+(\gamma_5)_\alpha{}^\beta = \operatorname{diag}(+1,+1,-1,-1)_\alpha{}^\beta,
+\end{equation}
+while the Minkowski Dirac matrices are $(\gamma_{\mathrm{M}}^4)_\alpha{}^\beta = (\gamma^4)_\alpha{}^\beta$ and $(\gamma_{\mathrm{M}}^j)_\alpha{}^\beta = \ii(\gamma^j)_\alpha{}^\beta$ for $j \in \{1,2,3\}$, obeying $\{\gamma_{\mathrm{M}}^\mu, \gamma_{\mathrm{M}}^\nu\} = 2 g_{\mathrm{M}}^{\mu\nu}\mathbf{1}_4$. The skew-symmetric charge-conjugation tensor $C^{\alpha\beta} = -C^{\beta\alpha}$ and its inverse $C_{\alpha\beta} = -C^{\alpha\beta}$ ($C^{\alpha\rho}C_{\rho\beta} = \delta^\alpha{}_\beta$) are block-diagonal,
+\begin{equation}\label{eq:app-charge-conj}
+C^{\alpha\beta} = \operatorname{diag}(\varepsilon^{ab}, \varepsilon_{\dot{a}\dot{b}})^{\alpha\beta}, \qquad
+C^{\alpha\rho}(\gamma^\mu)_\rho{}^\sigma C_{\sigma\beta} = -(\gamma^\mu)_\beta{}^\alpha, \qquad
+C^{\alpha\rho}(\gamma_5)_\rho{}^\sigma C_{\sigma\beta} = (\gamma_5)_\beta{}^\alpha.
+\end{equation}
+Every Majorana row spinor is defined via index contraction $\bar{\lambda}^{\alpha A} = \lambda_\beta{}^A C^{\beta\alpha}$, eliminating unindexed matrix transposition on spinors. The spinor Lorentz generator is
+\begin{equation}\label{eq:app-spin-gen}
+(S^{\mu\nu})_\alpha{}^\beta = -\frac{\ii}{4}\bigl((\gamma^\mu)_\alpha{}^\rho(\gamma^\nu)_\rho{}^\beta - (\gamma^\nu)_\alpha{}^\rho(\gamma^\mu)_\rho{}^\beta\bigr) = \operatorname{diag}\bigl((S_L^{\mu\nu})_a{}^b,\, (S_R^{\mu\nu})^{\dot{a}}{}_{\dot{b}}\bigr)_\alpha{}^\beta.
+\end{equation}
+
+\subsection{Gauge Algebra \texorpdfstring{$\mathfrak{su}(2)$}{su(2)} and Discrete Lattice Operators}
+\label{subsec:app-lattice}
+
+Colour indices in the three-dimensional real adjoint representation of $\mathrm{SU}(2)$ are denoted by uppercase Latin letters $A, B, C, E \in \{1,2,3\}$ with orthonormal Killing metric $\delta_{AB}$, inverse $\delta^{AB}$, and totally antisymmetric structure constants $\epsilon_{ABC}$ ($\epsilon_{123} = +1$, $\epsilon^A{}_{BC} = \delta^{AE}\epsilon_{EBC}$). Writing anti-Hermitian generators $T_A = -\frac{\ii}{2}\sigma_A$ with $[T_A, T_B] = \epsilon^C{}_{AB}T_C$ and $\operatorname{Tr}(T_A T_B) = -\frac{1}{2}\delta_{AB}$, the orthogonal adjoint representation $\operatorname{Ad} : \mathrm{SU}(2) \to \mathrm{SO}(3)$ is defined by
+\begin{equation}\label{eq:app-adjoint}
+g\,\sigma_B\,g^{-1} = \sum_{\substack{A=1\\\mathrm{colours}}}^3 (\operatorname{Ad} g)_{AB}\,\sigma_A, \qquad
+(\operatorname{Ad} g)_{AB} = \frac{1}{2}\operatorname{Tr}\bigl(\sigma_A\,g\,\sigma_B\,g^\dagger\bigr) \in \mathbb{R}.
+\end{equation}
+Its Lie-algebra differential $(\operatorname{ad} X)_{AB} = \frac{1}{2}\operatorname{Tr}(\sigma_A [X, \sigma_B])$ satisfies $\operatorname{Tr}(\operatorname{ad} X\,\operatorname{ad} Y) = 4\operatorname{Tr}(XY)$ for traceless $2\times 2$ matrices $X, Y \in \mathfrak{su}(2)$.
+
+On a periodic four-torus lattice $\Lambda = (\mathbb{Z}/N\mathbb{Z})^4$ of physical spacing $a > 0$ with unit lattice vectors $\hat{\mu}$, the forward, backward, and central difference operators acting on site functions $f : \Lambda \to \mathbb{C}$ are
+\begin{equation}\label{eq:app-diffs}
+\begin{aligned}
+(\delta^+_\mu f)(x) &= a^{-1}\bigl(f(x + a\hat{\mu}) - f(x)\bigr), \qquad
+(\delta^-_\mu f)(x) = a^{-1}\bigl(f(x) - f(x - a\hat{\mu})\bigr),\\
+(\partial^{\mathrm{c}}_\mu f)(x) &= (2a)^{-1}\bigl(f(x + a\hat{\mu}) - f(x - a\hat{\mu})\bigr).
+\end{aligned}
+\end{equation}
+Summation by parts on the periodic torus satisfies without boundary terms whenever $f$ and $g$ carry matching seam periodicities:
+\begin{equation}\label{eq:app-sbp}
+\sum_{\substack{x\in\Lambda\\\mathrm{sites}}} g(x)\,(\partial^{\mathrm{c}}_\mu f)(x) = -\sum_{\substack{x\in\Lambda\\\mathrm{sites}}} (\partial^{\mathrm{c}}_\mu g)(x)\,f(x).
+\end{equation}

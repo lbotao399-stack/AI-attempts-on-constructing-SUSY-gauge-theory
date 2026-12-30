@@ -1,0 +1,37 @@
+[
+  {
+    "id": "S1_problem_and_obstacles",
+    "claim": "Continuum N=1 SU(2) super Yang-Mills and the three lattice obstacles (radiative gluino mass without center protection, multiscale coupling growth, and broken lattice supersymmetry)",
+    "files": ["main"],
+    "all": ["SU\\}?\\(2\\)", "Majorana", "Ward", "Schwinger"],
+    "window": 65
+  },
+  {
+    "id": "S2_overlap_and_z4_index",
+    "claim": "Adjoint overlap spectral gap H^2 >= 1/2, Ginsparg-Wilson chiral relation, nonnegative Pfaffian, and quaternionic Hopf index divisibility nu in 4Z giving exact Z_4 chiral invariance",
+    "files": ["main"],
+    "all": ["Ginsparg", "Pfaffian", "4\\\\mathbb\\{Z\\}"],
+    "window": 95
+  },
+  {
+    "id": "S3_rg_flow_and_masslessness",
+    "claim": "Ratio-three renormalization-group blocking preserves Z_4 chirality to exclude gluino mass without fine-tuning and drives asymptotic freedom with one-loop coefficient 6 = 22/3 - 4/3",
+    "files": ["main"],
+    "all": ["22", "8\\\\pi\\^2", "chirality"],
+    "window": 85
+  },
+  {
+    "id": "S4_os_wightman_reconstruction",
+    "claim": "Continuum and infinite-volume limits satisfy reflection positivity and Spin(4) covariance, reconstructing a Minkowski Wightman theory in pure vacuum sectors via Osterwalder-Schrader",
+    "files": ["main"],
+    "all": ["Osterwalder", "Spin\\(4\\)", "Wightman"],
+    "window": 95
+  },
+  {
+    "id": "S5_susy_recovery_and_zero_vacuum_energy",
+    "claim": "Conserved anomalous-trace supercurrent and Witten color-seam torus comparison Z_P <= Z_A establish vanishing vacuum energy e = 0, Poincare superalgebra closure, and supersymmetric vacuum annihilation",
+    "files": ["main"],
+    "all": ["supercurrent", "\\\\Omega_1", "P_\\\\mu"],
+    "window": 110
+  }
+]
