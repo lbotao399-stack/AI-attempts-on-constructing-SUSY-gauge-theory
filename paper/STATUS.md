@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**41.20 / 100.** Written by `score.py`; see [README.md](README.md).
+**41.70 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -22,7 +22,7 @@
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 2.33 | 14 of 30 |
+| R1 | Steps accepted by another model family | 5 | 2.83 | 17 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 0.00 |  |
 
@@ -42,10 +42,10 @@
 | 12 | Coupling flow | no | no |
 | 13 | All scales | no | yes |
 | 14 | Cutoff limit | no | yes |
-| 15 | Infinite volume | no | no |
-| 16 | Regularity | no | no |
+| 15 | Infinite volume | no | yes |
+| 16 | Regularity | no | yes |
 | 17 | Euclidean invariance | no | no |
-| 18 | Reflection positivity | no | no |
+| 18 | Reflection positivity | no | yes |
 | 19 | Reconstruction | no | no |
 | 20 | Local fields | no | no |
 | 21 | Vacuum sector | no | no |

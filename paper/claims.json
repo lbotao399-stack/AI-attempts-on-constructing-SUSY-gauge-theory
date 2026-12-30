@@ -374,7 +374,15 @@
         "D10.2"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual canonical V all-cell cutoff-first graded chessboard, new-law compensated volume lower and uniform translated-box bound; selected large periods/same physical source, then literal separated test equality."
+        }
+      ]
     },
     {
       "id": "16",
@@ -387,7 +395,15 @@
         "D03.2.2"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual prescribed canonical contact extension and uniform translated-box Schwartz seminorm, tempered joint distributions; no arbitrary coincident literal lattice observable claim."
+        }
+      ]
     },
     {
       "id": "17",
@@ -411,7 +427,15 @@
         "D07.2"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
+          "scope": "Actual sharp selected fixed-period physical limiting PSD and same reflected forms on volume subsequence in four lattice-coordinate directions; arbitrary rotation covariance separate."
+        }
+      ]
     },
     {
       "id": "19",
