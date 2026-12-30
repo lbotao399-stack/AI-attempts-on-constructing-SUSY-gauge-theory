@@ -1,0 +1,127 @@
+{
+  "donors": {
+    "count": 590,
+    "objects": "d675c1134ad1b33f3bfa4280c7945d89a48df0a1f77608264cc83049b07878e3",
+    "sources": "be8663468eabbac82dacd123b84bae0ac7ca3dc86557bd712bc45c909612fdbe"
+  },
+  "input": "3518492c72dfc216510ae240ce2298cc3451d766",
+  "modules": {
+    "SignedCellAdjoint": {
+      "log": "d2f2bdc58644bffec95d268d536fd63d52476aaf3e531ece603833d21c16f89d",
+      "reports": 32,
+      "sha256": "b51766154d49fcfc9b342fead7205d31c3f3fd0b76765b9bce310a9ba332172b"
+    },
+    "SignedCellChirality": {
+      "log": "39e8bbbd8f0c880c6fff08cc765074ede4ca1560ecde9e3e98d7abcb2d096941",
+      "reports": 14,
+      "sha256": "a676f512e8509f998e5e7fa8fc0ffaa5942d07c6cd93bb5a55300a4fcf3a007f"
+    },
+    "SignedCellCoarse": {
+      "log": "fe88ff33ba290c71a1e672711dc20120d50dae872ac6063df0aa0dc1388b18f2",
+      "reports": 47,
+      "sha256": "c30d54048315c1589a8cf75d75ea44700bebfd3eb1dd3c447e9214e1488450ed"
+    },
+    "SignedCellColumn": {
+      "log": "808d58c60a1ea4c0f4890327e6986a72b71d5d01de203796af030a58289c9488",
+      "reports": 17,
+      "sha256": "38593258278478f237a98c46a5a2cee97dac59d087cfbf0f344b97ab2d30f0c0"
+    },
+    "SignedCellCompression": {
+      "log": "cde5643f67646835d9eed221f8b9c363242ba59cbdd7c5fedbeff8501230ab19",
+      "reports": 15,
+      "sha256": "2a6b650702da651bf01c37621c7abb9683e9df304db293e0e67b0a55581a5a34"
+    },
+    "SignedCellGrams": {
+      "log": "cf27a5e05ff95b77e7765427e1505f452571f4abb73d0f0384cdd532fca00b65",
+      "reports": 7,
+      "sha256": "be1d764bc5e970290d18fcb7b2ea97998421d20e3c3fb3d4c12317b948d10236"
+    },
+    "SignedCellInverse": {
+      "log": "b0d030efb77b35b9b4862ee23be448daf9ec36d8d9e13d6cf573a2ff7cf5afc1",
+      "reports": 35,
+      "sha256": "f82afd48830515c165271870bb32064f1d421585554f1811636316a4bcf2745b"
+    },
+    "SignedCellPair": {
+      "log": "d6c7adb65b910009ce5d8e992e8747be9502ebdae54ac8ff62b716b16ae72d86",
+      "reports": 55,
+      "sha256": "6e17ebdbd9bd0173f5784e937b0e1ae6bef6f7d95a00ac3efd3ca63c17553e74"
+    },
+    "SignedCellProduct": {
+      "log": "17c19e4a466b363547c9186b8f30d5b4fe7fb57338eb30cc3713de27154d3f2c",
+      "reports": 36,
+      "sha256": "5e1b8fb5fc37228be256c44ee8750efc5556d95d5a16f1dc15494438bc0c37d0"
+    },
+    "SignedCellProjector": {
+      "log": "1a6243a5ced78a68df5716532ef2d6b3e2411ffa5e493a6cc6d443105a599b14",
+      "reports": 36,
+      "sha256": "68acd185177066d7aa3af19e61b5f6fefbc70d1f8c6c8d961f9256cf1e83d177"
+    },
+    "SignedCellRow": {
+      "log": "94f17ca223463818ac908c802c109a303de36b73065b001583dd8c04b8ff6d31",
+      "reports": 40,
+      "sha256": "a375e1a59813d2e28c3490692080b595c973cbbb8e18363e71313656b7ab9313"
+    },
+    "SignedCellSites": {
+      "log": "995ccf7de9ab5b8b181df9088a6b750228c594d733bb57134fe03c84c8e21104",
+      "reports": 47,
+      "sha256": "c87e9e6a78765117839825dd53927372a4d490942282d1ffc50edf3fb1e75f70"
+    },
+    "SignedCellStencil": {
+      "log": "9a958b33266662166daefe3cc0a370e451ab8e9e99359672c9547b779f2aca2f",
+      "reports": 32,
+      "sha256": "f069519140227e2e4b768104040d3bc36ae7020e640ed6b619e39eca7e78a522"
+    },
+    "SignedCellStrip": {
+      "log": "e064ce2594357355f710206ed0da7545831749d07cacb071353e3037f8558b3a",
+      "reports": 45,
+      "sha256": "83f21a862602416116548e8ebaffbd42b391320cfd43652bc4f1a69549b5df50"
+    },
+    "SignedCellSynthesis": {
+      "log": "a4f5726b6ef4a6cfa6850d7ea5ee90c12776bc20e87c1ab4ce46783d818bcd6f",
+      "reports": 28,
+      "sha256": "f6471cf77cd6f110a54d03f351e4f1e726f76e8f15790e18dbc49a8086171d4d"
+    },
+    "SignedCellTransport": {
+      "log": "a02e2b947b2cb78d99dc6d96aaf1b253989f79df330743cbe303592a59193655",
+      "reports": 36,
+      "sha256": "dee9ea590935f3c8a31c80dc7faccb2516caa7b6775cda0e2402886b6b9900a6"
+    },
+    "SignedCellTree": {
+      "log": "f8cc88beb5d56d35678a6f58de00e420c003b349491995cbf41568bb61662084",
+      "reports": 34,
+      "sha256": "f55e73eaa858d41868d850fc8dc3403391f892e063d4e32d3cf4e6904e62fe85"
+    }
+  },
+  "query": [
+    "symbol_product",
+    "lift_star",
+    "Strip.inverse_price",
+    "gram_compare",
+    "correct_lift",
+    "uniform_threshold",
+    "pair_resolvent",
+    "occupied_isomorphism",
+    "corner_resolvent",
+    "chiral_compression",
+    "assemble_strip",
+    "sample_lift",
+    "fine_strip",
+    "fine_error",
+    "coarse_error",
+    "signed_physical",
+    "pair_error",
+    "transfer_lift",
+    "cell_threshold",
+    "PairData.isomorphism",
+    "PairData.resolvents",
+    "tree_offset",
+    "measured_error",
+    "measured_data",
+    "smooth_strip",
+    "smooth_coeff",
+    "smooth_sum",
+    "smooth_row",
+    "smooth_col",
+    "smooth_data"
+  ]
+}
