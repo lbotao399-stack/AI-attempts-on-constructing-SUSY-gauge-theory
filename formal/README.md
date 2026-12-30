@@ -76,14 +76,14 @@ lean --plugin=./FastVar.so FILE.lean
 |---|---|---|
 | Matter components | 45 | 3 |
 | Tr over matter of X² | 12 Tr X² | 4 Tr X² |
-| Pairing in the Wilson term | depends on a unit vector field | constant, since the adjoint is real |
+| Pairing in the Wilson term | depends on a unit vector field | constant is possible, since the adjoint is real; see 3 below |
 | Center | acts faithfully on matter | acts trivially |
 
 The last line is the real difference. Three arguments use the faithful action of
 the center and need a new proof here:
 
 1. **No mass term.** For SU(5) the center forbids a fermion mass on every gauge
-   field. Here an invariant mass exists. The order-four chiral
+   field. Here the invariant mass exists, and only the order-four chiral
    rotation excludes it.
 2. **Flat backgrounds.** For SU(5) a center shift moves a flat background away
    from fermion zero modes. Here it cannot. `YM.CF.Sods.clears` now says when a
@@ -102,36 +102,32 @@ the center and need a new proof here:
    - a flat background near such a field is itself at distance `δ/2` (`good_medal`),
      and its fermion factor is at least a power of `δ` (`amplitude`).
 
-   To apply this argument one must compare the resulting lower
-   bound for the share with each error term at the chosen value of
-   `δ`. The receipt does not cover this comparison.
-3. **No mass term and reflection positivity.** Upstream writes the overlap operator as
-   the limit of a transfer matrix in a fifth direction and stops at a finite length `T`.
-   Reflection positivity is exact at finite `T`, and for SU(5) the center protects the
-   chiral symmetry. Here the finite length leaves a gluino mass of order `e^(-cT)`, and
-   the fourfold symmetry is exact only at `T = ∞`. Each block step multiplies this mass
-   by three. Upstream's `T` grows like the square of the logarithm of the inverse
-   coupling, and `e^(-cT)` is then too large after all steps. **Open in Lean.** *Plan*, as in the
-   project's [notes on the paired integral](../n1/research/overlap_adjoint_20261205/overlap_gram_plane_dec25.md):
-   - the flow of the physical theory uses `T = ∞`, where every term is neutral
-     (`YM.CF.Scree.Neutral`); this part is what `overlay/` and `edits/` contain;
-   - reflection positivity comes from a second theory with finite `T` and an explicit
-     mass term. The term is local in time, so positivity stays exact
-     ([plane note](../n1/research/overlap_adjoint_20261205/overlap_gram_plane_dec25.md));
-   - the block step is extended to interactions that contain the mass term with
-     coefficient `v`. The step multiplies `v` by the scale factor, and it contracts the
-     rest of the non-neutral part, since that part has dimension above four
-     ([pair note](../n1/research/overlap_adjoint_20261205/overlap_gram_pair_dec25.md));
-   - the bare value of `v` is chosen by the intermediate value theorem so that the mass
-     vanishes at the end. The two theories then differ by a power of the running coupling.
+   The lower bound for this share must dominate the errors in the
+   same estimates, with a common choice of `δ`. This comparison lies
+   outside the receipt.
+3. **Reflection positivity.** The chiral construction uses a random unit
+   vector in the Wilson pairing. For a constant adjoint pairing the
+   finite fifth direction generates a mass. The [calculation of the
+   crossing terms](../paper/reflection.md) explains both the role of
+   finite length and the scalar left by [projection](../paper/fock.md).
+   [One proposal](../n1/research/overlap_adjoint_20261205/overlap_gram_pair_dec25.md)
+   tunes an auxiliary mass along a second flow. Another embeds the
+   three adjoint components in sixteen Weyl fields. Only the three
+   adjoint components couple to the gauge field. The proposed pairing
+   uses two unit vectors. A symmetry of the pairing alone would still
+   require controlling the interacting flow and eliminating the thirteen
+   spectators in every normalized observable.
 
-   **Placeholder.** Until this second theory exists, the modules that use exact positivity
-   assume it: the class `ExactTop` in `YM/CF/Vp929/Ledger/Year.lean`. It has no instance,
-   and exact physical positivity has not been established. A theorem with
-   `[ExactTop]` is conditional and is excluded from the receipt. Only the modules that use positivity mention the class. The
-   flow of the coupling and the cutoff limit at a fixed period do not depend on it.
+   **Open assumption.** The [positivity file](overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
+   declares `YM.CF.Py.Rate.exactTop_missing` and installs it as an
+   instance of `ExactTop`. It identifies the bare density with a
+   finite-length comparison for which the required flow is missing.
+   Importing the file and using the axiom are different questions.
+   Every theorem that depends on this axiom is excluded from the
+   receipt. A proof with `[ExactTop]` as a hypothesis also needs an
+   independent construction of the instance.
 
-A third place turned out not to matter. Upstream also proves a lower bound for the
+Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
 the center of SU(5) suppresses walls between vacua. That statement is false for the
 adjoint, but the final theorem does not use it: the bound it needs comes from
@@ -144,11 +140,12 @@ use; only their import lines are kept.
 of the 5̄. Here they are products of the three colors of the adjoint. These are also
 invariant, since the adjoint has determinant one, and also odd.
 
-Two smaller places also use the SU(5) matter: `YM.SU5.FiniteGaugeData.Pannier.Centrist`
-and `YM.SU5.FiniteGaugeData.Signal.Trumpet` detect one fermion by its center charge.
-The replacement is the average over `YM.CF.SU.tetra`. Tests of single terms, such as
-the factorization test in `YM.SU5.Selected.Cor.Rubric`, are not needed for
-`Paper.SuperYangMills` and were removed.
+Other places detect one fermion by its center charge. Two replacements are used. The
+sum over the four rotations `YM.CF.SU.tetra` annihilates every adjoint vector. And each
+basis vector of the adjoint is reversed by a half-turn of order four, so
+`YM.SU5.Assay.TwoColor` splits a gauge-invariant pair of fermions into products of two
+factors that a half-turn reverses. Tests of single terms, such as the factorization test in
+`YM.SU5.Selected.Cor.Rubric`, are not needed for `Paper.SuperYangMills` and were removed.
 
 Supersymmetry (steps 24 to 30) is a further part; nothing upstream corresponds to it.
 Its least standard point is the vacuum energy in step 30. The plan is to compare the

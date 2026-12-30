@@ -25,7 +25,9 @@ We study a lattice construction of four-dimensional $\mathcal N=1$ supersymmetri
 with gauge group $\SU(2)$. The lattice theory has the overlap operator for one adjoint Majorana field.
 The goal is to prove that its continuum limit is a theory on Minkowski space with positive energy, local gauge-invariant fields,
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
-The construction is organized in thirty steps, with exact finite lattice identities, the renormalization-group flow, the continuum reconstruction, and the local supersymmetry algebra. The Lean development includes the finite regulator and a port of the original flow through control of the coupling at all scales (Step~13), for a different gauge weight. The supplement gives explicit mathematical reductions for the doubled lattice, fixed-ratio running, source normalization and auxiliary reflection positivity. The remaining uniform source and interaction estimates are identified in the corresponding steps. Table~\ref{tab:status} records the verified Lean results and the status of each written argument.
+The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
+The proof is not complete. For each step there is a written argument or a Lean proof. Only AI systems have reviewed the written arguments, and several have known gaps. The largest one concerns the interaction property (c): Step~22 reduces it to two estimates at short distance, which are open.
+The written arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. The Lean development has reached the control of the coupling at all scales (Step~13), for a different gauge weight. Table~\ref{tab:status} lists for each step what exists.
 \end{abstract}
 
 \section{The result}

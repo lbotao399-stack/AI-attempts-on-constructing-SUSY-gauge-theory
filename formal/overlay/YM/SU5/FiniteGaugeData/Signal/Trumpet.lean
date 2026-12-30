@@ -7,15 +7,16 @@ def lamp (t:G)(l:Site N):Plum.Troupe N:=fun u=> if u=node l then t else 1
 def turnAt (t:G)(l:Site N):FC (Single N)→ₗ[ℂ] FC (Single N) where
  toFun:=twist (quantU (tradew N (lamp t l)))
  map_add' x y:=map_add _ x y
- map_smul' a x:=twist_scalar _ a x
-lemma turnAt_mul (t:G)(l:Site N)(x y:FC (Single N)): turnAt t l (x*y)=turnAt t l x*turnAt t l y:=map_mul _ x y
+ map_smul' a x:=twist_scalar _ x a
+lemma turnAt_mul (t:G)(l:Site N)(x y:FC (Single N)): turnAt t l (x*y)=turnAt t l x*turnAt t l y:=map_mul (twist (quantU (tradew N (lamp t l)))) x y
 lemma lamp_basis (t:G)(v:Single N): acts (tradew N (lamp t i)).val (basisKet v)=
     if v.1.1=i then ∑ s:SU.Slot,(matter t).val s v.2 • basisKet (v.1,s) else basisKet v:=by
  apply PiLp.ext; rintro ⟨b,j⟩; obtain ⟨a,k⟩:=v
  by_cases h:b=a
  · subst b; by_cases u:a.1=i
-   · simp [tradew,jump_apply,- SU.matter_matrix,u,lamp,show node a.1=node i↔a.1=i from needle.eq_iff,basis_act,basis_apply,Finset.sum_apply]
-   · simp [tradew,jump_apply,- SU.matter_matrix,u,lamp,show node a.1=node i↔a.1=i from needle.eq_iff,basis_act,basis_apply,Matrix.one_apply,eq_comm]
+   · simp [tradew,jump_apply,- SU.matter_matrix,u,lamp,show node a.1=node i↔a.1=i from needle.eq_iff,basis_act,basis_apply,Finset.sum_apply,Pi.single_apply]
+   · have w:node a.1≠node i:=fun e=>u (needle.eq_iff.mp e)
+     simp [tradew,jump_apply,- SU.matter_matrix,u,lamp,w,basis_act,basis_apply,Matrix.one_apply]
  · by_cases u:a.1=i <;> simp [tradew,jump_apply,- SU.matter_matrix,h,u,basis_act,basis_apply,Ne.symm h,eq_comm]
 /-- Operators that no transformation at the site `i` changes. -/
 def Quiet : Submodule ℂ (FC (Single N)):= ⨅ t:G, LinearMap.eqLocus (turnAt t i) LinearMap.id
@@ -33,7 +34,7 @@ lemma mute_quiet: Mute i*Quiet i ≤ (Mute i:Submodule ℂ (FC (Single N))):=
  Submodule.mul_le.mpr fun x p y q=> mem_mute.mpr (by simp_rw [turnAt_mul,mem_quiet.mp q]; rw [← Finset.sum_mul,mem_mute.mp p,zero_mul])
 /-- An operator in both spaces is zero. -/
 lemma mute_zero {x:FC (Single N)}(p:x∈Mute i)(q:x∈Quiet i): x=0:=by
- have h:=mem_mute.mp p; simp_rw [mem_quiet.mp q] at h; simpa using h
+ have h:=mem_mute.mp p; simp_rw [mem_quiet.mp q] at h; rw [Finset.sum_const,← Nat.cast_smul_eq_nsmul ℂ] at h; exact (smul_eq_zero.mp h).resolve_left (by simp)
 lemma keyArrival (S:Finset (Site N))(t:i∉S): arrivals (family k) S ≤ Quiet i:= by
  refine Submodule.span_le.mpr ?_; rintro _ ⟨v,e,rfl⟩; refine mem_quiet.mpr fun u=>?_
  change twist _ _=_; rw [←create_put,twist_create,lamp_basis,if_neg fun d:v.1.1=i=> t (d ▸ (mem_filter.mp e).2.1)]
@@ -64,4 +65,6 @@ lemma keyGrace (S:Finset (Site N))(t:i∉S)(L: List (Site N))(h:L.Nodup): genero
     · rw [if_neg u]; by_cases m:i∈L
       · rw [if_pos m,if_pos (List.mem_cons_of_mem _ m)]; exact quiet_mute _
       · rw [if_neg m,if_neg (by simp [m,Ne.symm u])]; exact quiet_mul _
---@upstream 64 67
+end Transit
+end Ovation
+end YM.CF.Signal

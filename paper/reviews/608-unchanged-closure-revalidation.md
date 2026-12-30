@@ -1,0 +1,7 @@
+# Existing proof results after the next flow port
+
+The author revision `608cc86dc059551ea83671525187c6c043ad73ec` adds further original-flow source edits and changes the global formal digest. Its generated status initially dropped all previous proof and target-structure points because the aggregate receipt still named the preceding digest. The abstract and its explicit incomplete-proof scope are retained.
+
+The prior receipt is for eight named steps (01–04, 06, 07, 11, 24), the target structure and target tests. Reapply the current pinned upstream assembly rules to every module of their complete transitive local closure: all 113 resulting UTF-8 source SHA-256 hashes equal the previously verified closure. Neither the assembly program, toolchain and external Mathlib pin, statement audit, nor dictionary changed. The two removed entries from `formal/unused.txt` and all added overlay/edit modules lie outside that closure. The exact roster is in `608-unchanged-closure-revalidation.json`.
+
+Consequently the new source digest receipt retains exactly the eight established theorem reports and the prior 15 target tests. The added original-flow proofs are not counted without their current-source replay; the full target and V1–V3 remain open. The generated score is rebuilt against the complete tracked author tree rather than a sparse file list. The repository state records the live 42-PR snapshot. The article PDF is rebuilt from the current author TeX and restored table, with the new 19-page analytic supplement kept separate.
