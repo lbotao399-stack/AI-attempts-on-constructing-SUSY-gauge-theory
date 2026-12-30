@@ -1,0 +1,53 @@
+import D4Bridge.RawBlocks
+import WardDag.Model
+
+/-! What the clauses of `Model` fix: smears, forms, parity and tests of every name. From review E. -/
+
+open GoT GoT.Ward MeasureTheory
+
+open scoped InnerProductSpace ContDiff
+
+noncomputable section
+
+namespace GoT.WardLib.ModelPinned
+
+variable {T : Theory}
+
+/-- Every compact smear of every name is fixed by `T`. -/
+theorem smear_pinned (M : Model T) (p : Bool) (V : T.L) (z : ℂ) (f : Test) (hf : HasCompactSupport ⇑f)
+    (v : M.J.resolution.smooth) (u : T.U.smooth) (e : (v : T.H) = u) :
+    ((M.Z.fields.smear (p, lab T V z) f).act v : T.H) = ext T (part T p V, if p then 0 else z) f u := by
+  have a := congrArg (fun A : Module.End ℂ M.J.resolution.smooth => (A v : T.H)) (M.C.sample f hf p (lab T V z))
+  have d : f = (M.C.test f).1.1 + Complex.I • (M.C.test f).2.1 := by
+    ext x; simpa using M.test f x
+  rw [M.label] at a
+  change (M.F.smear (M.C.test f).1 p (lab T V z) v : T.H) +
+    Complex.I • (M.F.smear (M.C.test f).2 p (lab T V z) v : T.H) = _ at a
+  rw [M.smear _ p V z v u e, M.smear _ p V z v u e] at a
+  refine Eq.trans a.symm ?_
+  conv_rhs => rw [d]
+  simp only [map_add, map_smul, LinearMap.add_apply, LinearMap.smul_apply]
+  rfl
+
+theorem read_unique {f g : E4 → ℂ} (hf : Continuous f) (hg : Continuous g)
+    (h : ∀ k : Test, HasCompactSupport ⇑k → ∫ x, k x * f x = ∫ x, k x * g x) : f = g := by
+  have : ∀ᵐ x : E4, f x - g x = 0 := by
+    refine ae_eq_zero_of_integral_contDiff_smul_eq_zero (hf.sub hg).locallyIntegrable fun k hk hc => ?_
+    let k' : Test := XuGap.compactSchwartz (f := fun x => (k x : ℂ))
+      (Complex.ofRealCLM.contDiff.comp hk) (hc.comp_left (g := Complex.ofReal) (by simp))
+    have hc' : HasCompactSupport ⇑k' := hc.comp_left (g := Complex.ofReal) (by simp)
+    have e := h k' hc'
+    have i1 : Integrable fun x => k' x * f x :=
+      (k'.continuous.mul hf).integrable_of_hasCompactSupport hc'.mul_right
+    have i2 : Integrable fun x => k' x * g x :=
+      (k'.continuous.mul hg).integrable_of_hasCompactSupport hc'.mul_right
+    rw [← sub_eq_zero, ← integral_sub i1 i2] at e
+    rw [← e]
+    refine integral_congr_ae (Filter.Eventually.of_forall fun x => ?_)
+    change ((k x : ℝ) • (f x - g x) : ℂ) = (k x : ℂ) * f x - (k x : ℂ) * g x
+    rw [Complex.real_smul]; ring
+  have := (Continuous.ae_eq_iff_eq (volume : Measure E4) (hf.sub hg) continuous_const).mp this
+  funext x
+  exact sub_eq_zero.mp (congrFun this x)
+
+end GoT.WardLib.ModelPinned
