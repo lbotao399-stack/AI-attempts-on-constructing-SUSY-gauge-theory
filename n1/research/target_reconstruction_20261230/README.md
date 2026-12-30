@@ -23,7 +23,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `Sectors` | a theory with several vacua is an average of theories with one vacuum; linear equations between fields pass to almost every one | 21 | no |
 | `SectorCharges` | so do supercharges (needed only if Steps 28–30 are done before the decomposition) | 21 | no |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
-| `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
+| `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | `TargetReconstruction/ChargeAlgebra.lean` |
 
 ## Compiling
 
