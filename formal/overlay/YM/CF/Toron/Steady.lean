@@ -70,6 +70,41 @@ lemma small_move {n g s t B L w σ K q r : ℝ} (hw : 0 < w) (hσ : 0 < σ) (hK 
     _=(n^12*g)/n^2 := by field_simp
     _ ≤ 1 := by rw [hg]; exact (div_le_one (by positivity)).mpr (one_le_pow₀ (by linarith))
 
+/-- `fair` in one step: fields of the typical size `s² ≈ N⁴/β` tolerate a shift of relative size `N⁻¹²`. -/
+theorem fair_at {N : Side} {R : GramM N} {K w σ γ C Λ s : ℝ} (hK : 0 ≤ K) (hw : 0 < w) (hC : 0 ≤ C) (W : Ward R)
+    (X : R.path.Bounds R.funds σ C Λ) (hg : R.funds.direct ≤ γ) (hb : 0 ≤ R.beta) (s0 : 0 ≤ s)
+    (hs : R.beta*s^2 ≤ 2*(K*(N.val:ℝ)^4)/w) (st : 2*s ≤ R.p.threshold) (t1 : R.p.threshold ≤ 1)
+    (hc : (N.val:ℝ)^2*R.p.threshold*(4*group.colorScale) ≤ 1) (hL : Λ*R.p.threshold^2 ≤ 1) (n4 : (4:ℝ) ≤ N.val)
+    (nK : 69120*(2*K*(6*(|γ|+C^2/|σ|)+2*C/|σ|)/w+1/(4*|σ|)) ≤ N.val)
+    (hm : angle R ≤ 2*∫ U,mass (R.path.inChannels R.funds R.p R.beta) s U ∂prior group (More N)) : Fair R := by
+  have hsc := group.colorScale_pos
+  have hσ := X.width
+  set n : ℝ := (N.val:ℝ) with hn
+  set t := R.p.threshold
+  set r := 6*(|γ|+C^2/|σ|)+2*C/|σ|
+  have n0 : 0 < n := by linarith
+  have eM : ((More N).val:ℝ)=2*n := by rw [hn]; unfold More; push_cast; ring
+  have e12 : n^12*gap N=1 := by unfold gap; exact mul_inv_cancel₀ (by positivity)
+  have g0 := gap_pos N
+  have gs : gap N ≤ (4^12)⁻¹ := by
+    unfold gap; exact inv_anti₀ (by positivity) (pow_le_pow_left₀ (by norm_num) n4 12)
+  have ng : n*gap N ≤ (4^11)⁻¹ := by
+    have : n*gap N=(n^11)⁻¹ := by unfold gap; change n*(n^12)⁻¹=_; field_simp
+    rw [this]; exact inv_anti₀ (by positivity) (pow_le_pow_left₀ (by norm_num) n4 11)
+  refine fair (s:=s) W X hb s0 st (st.trans t1) hm ?_ g0.le (gs.trans (by norm_num)) ?_ ?_ (by decide)
+  · rw [eM]
+    calc (2*n)^2*(group.colorScale*s) ≤ (2*n)^2*(group.colorScale*(t/2)) := by gcongr; linarith
+      _=(n^2*t*(4*group.colorScale))/2 := by ring
+      _ ≤ 1/2 := by linarith
+  · rw [eM]; norm_num at ng ⊢; linarith
+  · rw [eM]
+    have hr : Near.rateOf R.funds σ C ≤ r := by
+      unfold Near.rateOf; change _ ≤ 6*(|γ|+C^2/|σ|)+2*C/|σ|
+      rw [abs_of_pos hσ]; linarith [hg.trans (le_abs_self γ)]
+    have hr0 : 0 ≤ Near.rateOf R.funds σ C := by have := R.funds.quadratic_pos; unfold Near.rateOf; positivity
+    rw [abs_of_pos hσ] at nK
+    exact small_move hw hσ hK hr0 hr s0 st hs hL n4 nK g0.le e12
+
 set_option maxHeartbeats 800000 in
 theorem steady {x β Λ : ℕ→ℝ} {N : ℕ→Side} {w γ σ C T : ℝ} (P : RangeH x β (1/2) 2) (hw : 0 < w) (hC : 0 ≤ C)
     (hN : Tendsto (eur N) atTop atTop) (hl : ∀ᶠ i in atTop,lum x i ≤ eur N i) (hA : Aqua (eur N) (tame x)) (hT : 1 ≤ T)
@@ -131,31 +166,11 @@ theorem steady {x β Λ : ℕ→ℝ} {N : ℕ→Side} {w γ σ C T : ℝ} (P : R
       have h2 := mul_le_mul_of_nonneg_right bu1 R.funds.tail_pos.le
       have h3 : B*(R.funds.linear*(4*u)*u)=4*(B*u^2*R.funds.linear) := by ring
       linarith
-  have n0 : 0 < n := by linarith
-  have eM : ((More (N i)).val:ℝ)=2*n := by rw [hn]; unfold More eur; push_cast; ring
-  have e12 : n^12*gap (N i)=1 := by unfold gap; exact mul_inv_cancel₀ (by positivity)
-  have g0 := gap_pos (N i)
-  have gs : gap (N i) ≤ (4^12)⁻¹ := by
-    unfold gap; exact inv_anti₀ (by positivity) (pow_le_pow_left₀ (by norm_num) n4 12)
-  have ng : n*gap (N i) ≤ (4^11)⁻¹ := by
-    have : n*gap (N i)=(n^11)⁻¹ := by unfold gap; change n*(n^12)⁻¹=_; field_simp
-    rw [this]; exact inv_anti₀ (by positivity) (pow_le_pow_left₀ (by norm_num) n4 11)
-  refine fair (s:=s) W X (hb ▸ b0.le) s0 (ht ▸ st) (st.trans t1) hm ?_ g0.le (gs.trans (by norm_num)) ?_ ?_ (by decide)
-  · rw [eM]
-    calc (2*n)^2*(group.colorScale*s) ≤ (2*n)^2*(group.colorScale*(t/2)) := by gcongr; linarith
-      _=(n^2*t*(4*group.colorScale))/2 := by ring
-      _ ≤ 1/2 := by linarith
-  · rw [eM]; norm_num at ng ⊢; linarith
-  · rw [eM,hb]
-    have hr : Near.rateOf R.funds σ C ≤ r := by
-      unfold Near.rateOf; change _ ≤ 6*(|γ|+C^2/|σ|)+2*C/|σ|
-      rw [abs_of_pos hσ]; linarith [hg.trans (le_abs_self γ)]
-    have hr0 : 0 ≤ Near.rateOf R.funds σ C := by unfold Near.rateOf; positivity
-    have h1 : Λ i*t^2 ≤ 1 := by
-      unfold Extensive.tariff at ti
-      have : 0 ≤ B*C*(t^3+t^4) := by positivity
-      linarith
-    rw [abs_of_pos hσ] at nK
-    exact small_move hw hσ hK.le hr0 hr s0 st (s4.trans_le (by gcongr)) h1 n4 nK g0.le e12
+  have h1 : Λ i*t^2 ≤ 1 := by
+    unfold Extensive.tariff at ti
+    have : 0 ≤ B*C*(t^3+t^4) := by positivity
+    linarith
+  exact fair_at (K:=K) (s:=s) hK.le hw hC W X hg (hb ▸ b0.le) s0 (hb ▸ s4.trans_le (by gcongr)) (ht ▸ st) (ht ▸ t1) (ht ▸ hci)
+    (ht ▸ h1) n4 nK hm
 end YM.CF.Toron
 end

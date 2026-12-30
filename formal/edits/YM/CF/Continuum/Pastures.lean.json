@@ -1,4 +1,6 @@
-{"upstream": "ece7ddae34031d8f849f78d8be3f0c6e1b6e51e5a280106996fae46b5ce6d853", "result": "88b4e9a975164aed0c8e6d53ff78d8ae66c6279d3d67362b04a811b29e2466a8", "edits": [[79, 140, 142, "3"],
+{"upstream": "ece7ddae34031d8f849f78d8be3f0c6e1b6e51e5a280106996fae46b5ce6d853", "result": "64ebf3a6521218e62bde03e59cc0ae7806dadb6c078a4fd528fbc2a9d1e62e61", "edits": [[55, 99, 99, ",?_"],
+ [55, 100, 100, "\n  · filter_upwards [Z.large.slow] with i h; rw [amplify]; have h0:0 ≤ n i:=Nat.cast_nonneg _; linarith"],
+ [79, 140, 142, "3"],
  [81, 20, 22, "3"],
  [94, 119, 122, "12"],
  [94, 123, 125, "3"],

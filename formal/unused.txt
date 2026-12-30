@@ -168,6 +168,8 @@ YM.CF.DPress.Crew.Site
 YM.CF.DPress.Mant.Lull
 YM.CF.DPress.Motto.Loyal
 YM.CF.DPress.Motto.Yawn
+YM.CF.Emu.Pit
+YM.CF.Emu.Worth
 YM.CF.Exa.Water
 YM.CF.Fallow.Door
 YM.CF.Fallow.Knot
@@ -220,7 +222,9 @@ YM.CF.Sere.Mast
 YM.CF.Sere.Ward
 YM.CF.SharedProbes.Inputs
 YM.CF.Song.Full
+YM.CF.Spark.Broil
 YM.CF.Spark.Day
+YM.CF.Spark.Shank
 YM.CF.Swell.Harp
 YM.CF.Tar.Dial
 YM.CF.Tar.Dome

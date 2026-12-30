@@ -1,2 +1,5 @@
-{"upstream": "d3e12b358a97738b47fc75f3a83ecf29dff8ccabf08a8658214b9b57cfde64c9", "result": "6bc84726abf693813af8ef8b324a69faf93696df10ed798c8063580a0490a30d", "edits": [[28, 41, 43, "3"],
+{"upstream": "d3e12b358a97738b47fc75f3a83ecf29dff8ccabf08a8658214b9b57cfde64c9", "result": "86b3f3037df5ac1bec0261bb6c56c2ff7771947b902f0fa2990813e6a78795be", "edits": [[2, 0, 0, "import YM.CF.Graph.Moth\n"],
+ [10, 0, 0, "/-- The side of a torus is at least `log x` once it is at least the radius. -/\nlemma slow_of (p:Tendsto x atTop atTop)(h:∀ᶠ i in atTop,(radiusB (x i):ℝ) ≤ y i):∀ᶠ i in atTop,lum x i ≤ y i:=by\n filter_upwards [h,(tc p).eventually_ge_atTop 1] with i h t; have ht:1 ≤ lum x i:=t; exact ((show lum x i ≤ (lum x i)^2 by nlinarith).trans (Nat.le_ceil _)).trans h\n"],
+ [15, 0, 0, " fair:∀ᶠ i in atTop,Graph.Fair (S i)\n"],
+ [28, 41, 43, "3"],
  [31, 23, 25, "3"]]}
