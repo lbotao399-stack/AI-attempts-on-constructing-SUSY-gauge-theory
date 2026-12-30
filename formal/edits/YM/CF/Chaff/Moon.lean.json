@@ -1,0 +1,2 @@
+{"upstream": "7807bafe4a4d717ba22a7459f96d3f232b2412c1bf662aa54d27fb0a883ce74d", "result": "2a66f3c822bf32c0f74e646a0ad3de446e21ccc33570f40f337ab2d7b91dd23b", "edits": [[53, 119, 119, "fun U=>?_,"],
+ [55, 0, 0, " · unfold pulseQ; by_cases g:U∈{U|pingS P.threshold (sailX P S) U}\n   · rw [Set.indicator_of_mem g]; exact (h.calm _).sub (Neutral.hollow _)\n   · rw [Set.indicator_of_notMem g]; exact Neutral.zero\n"]]}

@@ -1,0 +1,5 @@
+{"upstream": "96277bfb528ec88b1e58b3564de9e3b029cf617afc51844c28fda469b3694b15", "result": "9ec09fc858c40fac39455c2b423400ee257e432b378f216253b4896d7a60acf1", "edits": [[83, 0, 0, " calm (c:Rot)(U:Pane N): (lotY false false (phaseU _ c)) (F U)=F U\n"],
+ [84, 120, 120, ",fun _ _=>map_zero _"],
+ [85, 363, 363, ",fun x y=> (map_sum _ _ _).trans (sum_congr rfl fun j v=>(t j v).calm x y)"],
+ [86, 247, 247, ",p.calm"],
+ [101, 117, 117, ",fun c U=>line_calm _ _ c _"]]}
