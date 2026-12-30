@@ -245,8 +245,8 @@
   {
    "id": "07",
    "part": "Flow",
-   "title": "Fluctuation integral",
-   "statement": "Where all plaquettes are close to 1, the quadratic forms of the fluctuations of the gauge field and of the gluino, with the square of the averages over cells of side b added, have a gap that does not depend on the lattice or the gauge field. The forms and their inverses decay exponentially, and their determinants are exponentials of sums of local terms up to exponentially small remainders.",
+   "title": "Quadratic fluctuations",
+   "statement": "Take the second variation of the plaquette action, add the square of the transported averages over cells of side b and the square of the values on a tree in each cell. Take the overlap operator of the gluino and add the square of its transported averages. Where all plaquettes are close to 1, both forms have a gap that does not depend on the lattice or the gauge field. The matrices and their inverses decay exponentially. Their determinants are exponentials of sums over sites; each term is bounded and depends on distant links only by an exponentially small amount. The constants may depend on b.",
    "gates": [
     "C01",
     "C02",
@@ -264,6 +264,12 @@
      "verdict": "accept",
      "commit": "75f7ba455",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8224016392"
+    },
+    {
+     "family": "GPT",
+     "verdict": "object",
+     "commit": "27e9295f6",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245"
     }
    ],
    "written": "notes"
