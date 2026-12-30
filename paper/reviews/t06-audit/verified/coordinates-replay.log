@@ -1,0 +1,3 @@
+'UV20Coordinates.backward_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20Coordinates.forward_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UV20Coordinates.siteEquiv' depends on axioms: [propext, Quot.sound]

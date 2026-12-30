@@ -165,8 +165,9 @@ times the reference-normalized source integral. For a product of paired Grassman
 give each skew pair source an independent scalar parameter and take its multilinear coefficient:
 the exponentials of the degree-two elements commute, and the pair's higher powers vanish.
 Odd insertions vanish by degree parity. This is the mathematical finite bridge for arbitrary
-polynomial insertions, including zero modes; its explicit Lean connection to the target's exterior-algebra
-definitions is a separate task from the finite Pfaffian theorem. The constant $c_N$ cancels in expectation values.
+polynomial insertions, including zero modes. The explicit Pfaffian normalization bridge and the finite
+exterior-algebra functional are distinct calculations; Step~06 now constructs the latter and relates
+its Gaussian average to the target integral in Lean. The constant $c_N$ cancels in expectation values.
 The theory of interest has $m=0$.
 
 \step{01} \emph{Group and matter.} The adjoint representation of $\SU(2)$ is unitary and real. If $X\in\mathfrak{su}(2)$, then
@@ -258,15 +259,10 @@ entrywise of a positive semidefinite matrix. Here $N$ denotes the depth, $t>s$ i
 First let $N\to\infty$ for fixed $t$, then let $t\to\infty$. In particular, the first constant need not be uniform in $t$.
 The comparison identifies the reflected halves and their normalizations on the actual fitted trajectory, including the retained fermionic signs. The identification with the physical readings uses D03.2.2 (\path{overlap_schedule_reflection_dec26.md}).
 
-\step{06} \emph{Block transformation.} Averaging over cells of side $b$ defines a gauge covariant map from fields at spacing $a$ to
-fields at spacing $ba$. The effective weights obtained in this way compose exactly, together with their sources.
-\emph{Idea:} use the original normalized conditional kernel for the coarse gauge field, with covariant
-parallel transport in its predictor, and the corresponding fermion block map with auxiliary variables.
-For the bosonic part, schematically, if $K(V\mid U)$ is normalized in $V$, integration sends a weight $w$ to
-$\int K(V\mid U)w(U)\,dU$. Fubini gives the rule for two successive kernels. The fermionic part is an
-identity of finite exterior polynomials with the original ordered source insertions; no singular fine inverse
-is needed for the statement of composition. This is an exact identity of unnormalized weights.
-Uniform estimates for the coefficients produced by this map are the content of Steps~07--10.
+\step{06} \emph{Block transformation.} Averaging over cells of side three defines a gauge covariant map from fine to coarse fields. The finite gauge measures and gluino functionals compose exactly, including sources.
+In the formal proof a finite theory consists of a gauge measure and a Grassmann linear functional at each gauge field. For a bounded measurable observable of the block fields, its value in the pushed-down theory equals the value of the pullback in the original theory. The result holds after any finite number of block steps and preserves gauge invariance. The code uses the actual gauge and gluino maps at the prescribed cell centers, including their parallel transport.
+The original massless theory is also constructed in the formal proof: for a weight equal to the target Wilson density its value is exactly the target lattice integral. The averaged field is $\sigma=\lambda+\xi$, where $\xi$ has a sitewise independent Gaussian exterior integral. There is a nonzero constant $c$ and a gauge-independent linear averaging map $E$, with $E(1)=1$, such that the averaged functional on $O$ is $c$ times the original lattice functional on $E(O)$. This is the precise finite identity proved in \texttt{Paper.Average} and \texttt{Paper.Step06}. It does not require $D^{-1}$.
+The subsequent analytic estimates use the actual normalized conditional noisy gauge kernel and the specified physical cell and occupied-state comparisons. For a normalized kernel $K(V\mid U)$ the image weight is $\int K(V\mid U)w(U)\,dU$ and Fubini composes two such kernels. The deterministic finite map just described and these stochastic auxiliary comparisons should not be identified without a source comparison. Also, integrating the extra gauge links at spacing $a/2$ while fixing the two-hop gluino links is an exact Haar fiber integral, not an equality to the original-site product Wilson density. The corresponding startup estimates and source normalization are needed before using the earlier multiscale bounds.
 
 \section{The flow of the coupling}\label{sec:flow}
 
@@ -317,18 +313,15 @@ These are the fitted-step arguments in \path{overlap_spin_gaussian_dec25.md} and
 The scope of the iteration is the selected hierarchy with these fitted steps and retained source classes; a uniform map for arbitrary cutoffs and arbitrary input interaction data is not asserted.
 
 \step{11} \emph{The gluino mass stays zero.} The bilinear $\lambda^{T}C\lambda$ is gauge invariant, so gauge symmetry does not exclude it.
-The substitution of Step~04 is anomalous, but the anomaly enters only through $e^{-i\alpha\nu}$. Since $\nu\in4\mathbb Z$, the substitution with $\alpha=\pi/2$ is a symmetry at every
-gauge field. It depends on the gauge field, but after the first block step it can be replaced by a simpler one. The relation of Step~02 gives
+The anomaly in Step~04 has trivial phase at $\alpha=\pi/2$ on the support where $\nu\in4\mathbb Z$. The field-dependent substitution of Step~04 is not in general an order-four transformation of the whole one-particle space. Instead, use the exact doubled Gaussian in Step~06: the quadratic matrix on $(\sigma,\lambda)$ has blocks
 \[
-D^{-1}=1+S,\qquad \gamma_5S+S\gamma_5=0 .
+ \begin{pmatrix}-C&C\\ C&C(D-1)\end{pmatrix}.
 \]
-The constant $1$ connects a site only with itself. A Gaussian average absorbs it, and the averaged gluino has a propagator made from $S$. This propagator is unchanged if the
-components of $\lambda$ of positive and negative chirality are multiplied by $i$ and $-i$. The theorem of Nielsen and Ninomiya does not forbid this, because $S$ vanishes at the momenta of the doublers and has no local
-inverse. The construction uses only $S$. This inverse formula is used only when $D$ is invertible. Where $D$ has zero modes,
-the construction keeps the homogeneous occupied-state and source-cofactor expressions, which are defined
-without dividing by a vanishing vacuum coefficient; a spectral reference projector helps organize these expressions
-but is not the singular propagator $S$. The simple centered-letter substitution is then propagated
-through the ordered occupied-state comparisons and the later block steps in its precise modulo-four form. Hence every term of the interaction has a chirality divisible by four. A mass term has chirality $\pm2$ and is absent at every scale.
+The determinant-one shear $\sigma=\lambda+\xi$ separates it into the independent quadratic matrix $-C$ for $\xi$ and $CD$ for $\lambda$. The finite chiral transformation of the doubled matrix acts on $\sigma$ by the sitewise rotation $i$ on positive and $-i$ on negative chirality.
+This is the simple rotation carried through the deterministic block maps.
+For an invertible $D$, the equivalent propagator relation is $D^{-1}=1+S$, $\gamma_5S+S\gamma_5=0$, so the Gaussian average removes the local contact in this relation. The doubled exterior-integral identity, unlike this inverse formula, holds also on zero-mode configurations.
+
+The exact theorem \texttt{Paper.step11} fixes the block-size cap of Step~04 and assumes the finer period is a multiple of $2B$. After any finite number of the formal block steps and at almost every retained block field, the weight of the remaining gluino functional admits a central logarithmic interaction if its constant coefficient is nonzero. Every coefficient of any such interaction has total chirality divisible by four; in particular a product of two fields of equal chirality has coefficient zero. This is a finite mass-exclusion theorem, including the stated condition for taking the logarithm. It does not itself assert a nonzero logarithm denominator for every block field or estimate the later physical interacting arrays. The multiscale occupied-state comparison also preserves the modulo-four selection rule, with its own complete source and mask terms. Steps~07--10 and 13 use those quantitative estimates.
 
 \step{12} \emph{Coupling flow.} The intended running estimate is that a step of ratio $b$ lowers $1/g^2$ by $\frac{6}{8\pi^2}\log b$, plus a correction of order $g^2$ and a summable remainder.
 The one-loop coefficient is $22/3-4/3=6$, from the gauge and gluino contributions. The fitted massless construction proves the leading bare asymptotic

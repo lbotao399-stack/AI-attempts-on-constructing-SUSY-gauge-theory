@@ -166,8 +166,22 @@
     "C05",
     "C06"
    ],
-   "lean": null,
-   "reviews": []
+   "lean": {
+    "module": "Paper.Step06",
+    "theorems": [
+     "Paper.step06"
+    ]
+   },
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "c32c7cf604695d1776e45e916c08ff5c53d679d8",
+     "evidence": "paper/reviews/t06-audit/verified/Step06-R1-verdict.md",
+     "scope": "Full mathematical finite Target-to-coarse theorem, general exterior density with normalized original Haar/Fock and historical sources; later local RG and formal combined proof separate."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "07",
@@ -229,8 +243,22 @@
     "B08",
     "C08"
    ],
-   "lean": null,
-   "reviews": []
+   "lean": {
+    "module": "Paper.Step11",
+    "theorems": [
+     "Paper.step11"
+    ]
+   },
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "hold",
+     "reviewed_head": "c32c7cf604695d1776e45e916c08ff5c53d679d8",
+     "evidence": "paper/reviews/t11-draft/c32c7-actual-delta-review.md",
+     "scope": "Finite new author averaged theory accepted as its stated conditional theorem; actual physical centered no-mass on complete noisy occupied trajectory and strict target matching still require closure."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "12",

@@ -1,0 +1,51 @@
+# Actual target ratio-two weak-fiber normalized scalar and exponential local covariance, by uniformly convex real interpolation
+
+Follow actual hard ratio-two stationary chart pin11:16:51 and finite cumulants pin11:18:30. Here we prove a genuine volume-uniform normalized estimate for a specified REAL weak part of the target Haar fiber, not just a formal coefficient. The weak part is a proof-only symmetric coordinate cube about the true stationary minimizer, with exact original Wilson/collar/Haar density on that cube. It does not cover all target fine gauge fields or claim equivalence to old small-field flags. All constants independent of periodic side and β, for coarse LINK chart small as in11:16:51.
+
+## 1. Exact weak conditional normalization and uniform interpolation potential
+
+Use real free coordinates u (45 links per coarse cell ×3 color), fixed small coarse b, true stationary Wilson u_*(b), and H_*=∇²_u S(u_*,b) with c I≤H_*≤C I and finite range in free coord labels. Its entries at fixed b are local because the action depends on at most four original fine links per plaquette; b-dependence through u_* need not be finite range, and is held in this covariance estimate. Set β̂=β+actual collar slope, g=β̂^-1/2, z=(u−u_*)/g. Put S_g=exp((loglog β̂)^2) (or any increasing subpower with g S_g→0), and the symmetric coordinate cube D_g={|z_e^a|≤S_g for all free coords}. Fix b small enough that all U_p(u_*,b) lie strictly inside the positive collar; for large β̂ this cube has the same true principal link chart and positive collar, so the exact original Haar chart density and Wilson law on it are used with no additional hard derivatives.
+
+Subtract each local Wilson atom's constant, first and second z jets before forming the fluctuation remainder. Its global first jet sums to zero by true stationarity, so the exact exponent difference from centered Gaussian is
+  T(z)=Σ_p β̂[s_p(u_*+g z,b)−s_p(u_*,b)−g D s_p[z]−g² D²s_p[z,z]/2]
+             −[J(u_*+g z,b)−J(u_*,b)].
+Here J is actual local Haar/collar residual log density, with constant/collar slope accounted, as in11:16:51. Thus the actual selected weak conditional law is dμ_1∝1_{D_g} exp(−½ zᵀH_*z−T(z)) dz. Let μ_θ, 0≤θ≤1, have potential V_θ(z)=½ zᵀH_*z+θ T(z) on the SAME fixed cube. This is one actual normalized family, μ_0 the truncated Gaussian. Each T atom depends on at most a fixed number of nearby z coordinate labels. On a twice enlarged cube its derivatives satisfy, with C uniform,
+  sup |T_p|≤C g S_g³; sup_i |∂_i T_p|≤C g(1+S_g²);
+  sup_i,j |∂_i∂_j T_p|≤C(g S_g+g²).
+The J atom uses its local finite derivatives; Wilson Taylor remainder gives precise powers, not a global difference bound. Since each z coordinate touches bounded number of true fine rows, Hessian T has operator norm O(g S_g). V_θ has c/2 gap and bounded finite-range Hessian on the cube.
+
+For rigorous covariance identities use a global smooth extension of each T atom: multiply its true Taylor remainder/J difference on |z_arg|≤2S_g by a fixed smooth product cutoff that equals one on |z_arg|≤S_g and vanishes before 2S_g. Derivatives of cutoff cost S_g^{-k}; thus extension maintains the same O(g S_g) global Hessian bound, and finite coordinate range. This artificial extension equals the original potential on D_g, but is used only in a proof. Add independent convex walls w_M(z_i) smooth approximating M ( (|z_i|−S_g)_+ )^4, zero on D_g and diverging outside as M→∞; possible C∞ convex flat cutoff with strictly positive outside. Walls are diagonal, preserve Hessian lower c/2 (upper from wall need not be bounded), and normalized smooth global measures converge to μ_θ by dominated convergence for every finite volume. The base quadratic dominates the bounded cutoff extension at infinity. Constants below are uniform in M; no endpoint mass or sign condition is needed.
+
+## 2. Weighted exact covariance for the weak conditional real law
+
+For smooth scalar F,G with derivative support in free label subsets A,B, respectively, use the diffusion generator ℒ=−Δ+∇(V_θ+Σw_M)·∇ on L² of this smooth global measure. Strict convexity gives spectral gap ≥ c/2 (standard Brascamp–Lieb/Poincaré inequality; derivation by Bochner identity), so the Poisson solution φ=ℒ⁻¹(F−E F) exists on mean-zero space. Differentiating the weak generator equation gives the exact vector equation
+  (ℒ I+∇²(V_θ+Σw_M)) ∇φ=∇F.
+This identity is justified by compactly supported smooth cores and energy closure; uniform ellipticity/coercive confining potential permits approximation in the form domains. Equivalently use the standard covariance representation via the Witten Laplacian on one-forms, proved by this commutator. The vector operator A has form ≥c/2 on L² vector functions since ℒ≥0. Cov(F,G)=E⟨∇φ,∇G⟩ by integration by parts.
+
+Let W be the deterministic diagonal weight in COORDINATE LABEL indices i, W_ii=e^{κ d(i,A)} (periodic cell graph, color/link at same cell). W commutes with scalar ℒ and diagonal wall Hessian. Only off-coordinate entries of the true finite stencil Hessian are conjugated. For any i,j with nonzero offdiagonal entry, d(i,j)≤R₀, so |W_ii/W_jj−1|≤e^{κR₀}−1. Their row and column sums are uniformly bounded by C because H_* and T'' are finite local rows; wall diagonal takes no cost. Hence ‖W A W⁻¹−A‖≤C(e^{κR₀}−1), choose κ>0 fixed giving <c/4, independent of volume, θ,M. For finite volume W and W⁻¹ bounded on label space, exact resolvent identity now gives
+  ‖W∇φ‖_{L²}≤(4/c) ‖W∇F‖_{L²}.
+For ∇F supported in A, RHS=(4/c)‖∇F‖₂. Combining with the covariance identity and ∇G supported in B,
+  |Cov_μ(F,G)|≤(4/c)e^{-κ d(A,B)}‖∇F‖_{L²(μ)}‖∇G‖_{L²(μ)}.   (1)
+Taking M→∞ gives this exact same bound for μ_θ of the actual real weak cube by dominated convergence for smooth bounded local F,G and derivatives (extend to global cutoff if necessary). The estimate is uniform in period and θ. Complex sources follow from real/imaginary parts with harmless factor. This is an actual normalized gauge covariance source on the selected weak chart, rather than a small signed Grassmann coefficient or independence assertion. It does not apply when hard links or gauge-history masks destroy the convex interpolation.
+
+## 3. Genuine scalar error per root
+
+Let Z_θ=∫_{D_g}exp(−½ zᵀH_*z−θ T) dz. Then d logZ_θ/dθ=−E_θ T and (logZ_θ)''=Var_θ(T). By the same global gradient estimate (or sum (1)), ∑_i|∂_i T|²≤C g²(1+S_g^4) V_c, so Var_θ T≤C g² S_g^4 V_c. At θ=0 the truncated Gaussian is symmetric z↦−z. The cubic Wilson remainder and linear J variation have zero expectation; after subtracting those actual terms, remainder |T_p−[g cubic/linear terms]|≤C g²(1+|z_args|^4) on cube. The truncated centered Gaussian satisfies uniform moments of any fixed order (Poincaré/strong log-concavity; or crude coordinate bound S_g suffices here). Hence |E_0 T|≤C g² S_g^4 V_c. Integrate twice:
+  |log(Z_1/Z_0)|≤C g² S_g^4 V_c.                         (2)
+This is a genuine normalized volume-extensive regular scalar estimate; no unnormalized Duhamel error multiplied by full independent volume.
+
+The truncated Gaussian constant differs from the full Gaussian determinant by log P_C(D_g). Each coordinate variance≤c⁻¹. For centered multivariate Gaussian, the symmetric rectangle probability is at least product of the one-coordinate probabilities (Šidák inequality, e.g. condition on one coordinate and use the even log-concave Gaussian section probability to see conditioning to its symmetric interval increases the box event, then induct). Each individual tail ≤C e^{-c' S_g²}; therefore
+  −C V_c e^{-c' S_g²}≤log P_C(D_g)≤0.
+Combining with (2) and exact stationary action/Haar/collar factors, the TRUE restricted weak W_eff equals its stationary Gaussian factor times exp(O(V_c g² S_g^4)); all constants are uniform in the selected coarse link chart and finite side. This scalar bound is weaker than a rooted local expansion of its entire nonlinear remainder, and no derivative of log full W_eff is asserted.
+
+## 4. Genuine same normalized local marked-source estimate
+
+Take one actual target fine curvature component at odd root (or any fixed smooth local coefficient of a field word) denoted P(u,b). Fermion letters held at coarse V. On the weak cube P(z)=P(u_*+g z,b) has actual derivative support A in a fixed finite set of free variables with norm ≤C_P g. Its second Taylor remainder relative to P_*+g DP_*[z] is ≤C_P g² S_g². At θ=0 symmetry removes the linear term, so |E_0 P−P_*|≤C_P g² S_g². For θ interpolation differentiate exact normalized expectation:
+  d E_θ P/dθ = −Cov_θ(P,T)=−Σ_p Cov_θ(P,T_p).
+Bound by (1), ‖∇P‖≤C_P g and ‖∇T_p‖≤C g S_g², and sum true finite row anchors with exponential distance. Uniform in volume,
+  |E_1 P−P_*|≤C_P g² S_g².                              (3)
+This gives the actual normalized restricted weak source comparison at every held coarse b of the chart, with the true stationary affine factor1/4 in P_* and same fixed restricted conditional denominator. For two such local P,Q their connected covariance satisfies |Cov_1(P,Q)|≤C g² e^{-κdist(A,B)}. Products with coincident support retain this covariance; no product-of-means replacement. Gauge polynomial source coefficients are smooth and bounded on chart, so proof uses actual finite ordered target exterior components independently. No reliance on a fine inverse of D, nor positivity of any Grassmann source.
+
+## 5. Limits of the supplier
+
+Equations (1)–(3) are real, normalized, uniform, and genuinely new for the target hard ratio-two weak link fiber. They do not use old fitted positive density or an unjustified product of weighted fiber averages. They still restrict all free z to a symmetric proof cube; outside this cube on arbitrary admitted fine gauge histories the potential need not be convex. A per-root large-field polymer/strong reserve comparison, and a complete actual rooted regular remainder in the precise original E/K continuation norm, remain necessary. Likewise small-curvature coarse fields beyond the global link chart and the induced new classical base at the following noisy odd ratio need separate proofs. This does not prove the full startup or a T score.
