@@ -184,11 +184,13 @@ One step replaces the weight at spacing $a$ by the weight at spacing $ba$. Where
 times $\exp(\text{interaction})$. Step~09 treats the other gauge fields. The interaction is measured by a norm that penalizes size, distance and number of fields. Every step leads to longer distances. The coupling is smallest at
 the lattice spacing $a$ and largest at the length $\ell$ where the flow stops. The estimate in Step~05 uses this section and the choice of a subsequence in Step~14; nothing here uses Step~05.
 
-\step{07} \emph{Fluctuation integral.} The fine fields with a given coarse field form a Gaussian integral to leading order. There is one quadratic form for the gauge field and one for the gluino. Each contains
-the square of the change of the averages over the cells of side~$b$. Where all plaquettes are close to~$1$, both forms have a gap that does
-not depend on the volume or on the gauge field. Their inverses, the propagators, decay exponentially. Their determinants are exponentials of sums of local terms, up to exponentially small remainders.
-In the Lean proof the fields are transported to a corner of the cell before they are averaged, and $b$ is arbitrary.
-\emph{Idea:} the block constraint removes the low momenta.
+\step{07} \emph{Quadratic fluctuations.} To leading order, the fine fields with a given coarse field form a Gaussian integral. There is one quadratic form for the gauge field and one for the gluino. Each contains
+the square of the change of the averages over the cells of side~$b$. The one for the gauge field also contains a gauge-fixing term: the square of its values on a tree in each cell. Where all plaquettes are close to~$1$, both forms have a gap that does
+not depend on the volume or on the gauge field. The matrices and their inverses, the propagators, decay exponentially. The determinants are exponentials of sums over sites. Each term is bounded, and it depends on distant links only
+by an exponentially small amount.
+In the Lean proof the fields are transported to a corner of the cell before they are averaged, the averages have their own normalization, and $b$ is arbitrary.
+The comparison with the block averages of Step~06 and the terms beyond the Gaussian integral belong to Step~08.
+\emph{Idea:} the averages and the gauge fixing remove the low momenta.
 
 \step{08} \emph{Small fields.} Suppose that all plaquettes are within $g\,s(g)$ of $1$, where $s(g)=e^{(\log\log g^{-2})^2}$ grows more slowly than every power of $1/g$. Then the new interaction is a sum of terms that decay exponentially with their size. After the terms of dimension at most four are removed, the contribution of the old interaction to the new one is smaller by a fixed factor in the norm, and the terms generated in the step are bounded.
 By symmetry the terms of dimension at most four are a constant, which is divided out; the gauge action, which changes the coupling; the kinetic term of the gluino, which changes the normalization
