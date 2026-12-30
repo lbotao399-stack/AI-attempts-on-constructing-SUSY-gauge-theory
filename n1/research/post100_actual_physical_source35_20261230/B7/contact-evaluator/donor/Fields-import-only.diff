@@ -1,0 +1,13 @@
+--- pinned_original/Fields.lean
++++ LatticeGap/Fields.lean
+@@ -1,4 +1,9 @@
+-import Mathlib
++import Mathlib.Algebra.FreeAlgebra
++import Mathlib.Analysis.Calculus.ContDiff.Basic
++import Mathlib.Analysis.Calculus.FDeriv.Basic
++import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
++import Mathlib.LinearAlgebra.Quotient.Basic
++import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+ import XuGap.ActualU1FiniteInput
+ 
+ /-!

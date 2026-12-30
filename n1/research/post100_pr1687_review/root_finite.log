@@ -1,0 +1,16 @@
+test_disconnected_components_and_boundaries (test_joint.JointRate.test_disconnected_components_and_boundaries) ... ok
+test_every_direction_tree_and_root (test_joint.JointRate.test_every_direction_tree_and_root) ... ok
+test_tree_weights_all_six_coordinates (test_joint.JointRate.test_tree_weights_all_six_coordinates) ... ok
+test_mutations (test_logs.LogTests.test_mutations) ... ok
+test_namespace_disambiguation (test_logs.LogTests.test_namespace_disambiguation) ... ok
+test_normal_and_wrapped (test_logs.LogTests.test_normal_and_wrapped) ... ok
+test_gauge_and_single_link (test_wilson.Wilson.test_gauge_and_single_link) ... ok
+test_orbit_and_seam_counts (test_wilson.Wilson.test_orbit_and_seam_counts) ... ok
+test_radial_coefficients (test_wilson.Wilson.test_radial_coefficients) ... ok
+test_relative_cut_is_sharp (test_wilson.Wilson.test_relative_cut_is_sharp) ... ok
+test_triangular_minor_including_seams (test_wilson.Wilson.test_triangular_minor_including_seams) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.700s
+
+OK

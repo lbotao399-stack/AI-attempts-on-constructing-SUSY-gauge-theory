@@ -50,6 +50,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/joint65_20261211`](joint65_20261211) | 546 | Original-measure calibration and the inherited second-block scalar |  |
 | [`n1/research/lean_h1_annular_coefficients_20261230`](lean_h1_annular_coefficients_20261230) | 16 | Finite coefficient bounds for the physical annular readings |  |
 | [`n1/research/lean_h1_annular_coefficients_independent_scope_20261230`](lean_h1_annular_coefficients_independent_scope_20261230) | 2 | Exact conditional annular coefficient intake |  |
+| [`n1/research/lean_h1_energy_realization_20261230`](lean_h1_energy_realization_20261230) | 30 | Which energy laws can a single vector realize? |  |
 | [`n1/research/lean_h1_euclidean_gap_20261230`](lean_h1_euclidean_gap_20261230) | 64 | A Euclidean one-step test for the conditional H1 gap |  |
 | [`n1/research/lean_h1_full_energy_support_20261230`](lean_h1_full_energy_support_20261230) | 24 | Energy laws and smooth Weyl sequences in a theory satisfying SYM |  |
 | [`n1/research/lean_h1_full_energy_support_independent_scope_20261230`](lean_h1_full_energy_support_independent_scope_20261230) | 2 | Exact conditional H1 energy support intake |  |
@@ -339,16 +340,19 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u03_actual_stationary_fit_scalar_source_20261230`](mass_gap_u03_actual_stationary_fit_scalar_source_20261230) | 181 | Original U03 actual stationary, fitted-flow and scalar source evidence |  |
 | [`n1/research/mass_gap_u03_actual_stationary_primary_hessian_20261229`](mass_gap_u03_actual_stationary_primary_hessian_20261229) | 57 | Actual primary stationary Hessian: exact source and root replay |  |
 | [`n1/research/mass_gap_u03_actual_variable_rate_native_band_dec29`](mass_gap_u03_actual_variable_rate_native_band_dec29) | 26 | Actual variable-rate physical band and registered native terminal source |  |
+| [`n1/research/mass_gap_u03_recovered_magnetic_rows_20261229`](mass_gap_u03_recovered_magnetic_rows_20261229) | 171 | A local magnetic comparison and the limit away from contact |  |
 | [`n1/research/mass_gap_u03_reflected_physical_source_terminal_registration_dec29`](mass_gap_u03_reflected_physical_source_terminal_registration_dec29) | 31 | Exact complete reflected physical source and terminal native registration |  |
 | [`n1/research/mass_gap_u03_u10_native_covariance_and_wick_dec29`](mass_gap_u03_u10_native_covariance_and_wick_dec29) | 44 | Actual native comparison and local covariance/Wick source receivers |  |
 | [`n1/research/mass_gap_u03_u10_u13_native_signed_receivers_dec29`](mass_gap_u03_u10_u13_native_signed_receivers_dec29) | 38 | Actual U03/U10/U13 signed-source receivers: exact archival package |  |
 | [`n1/research/mass_gap_u04_actual_raw_and_primitive_source_20261230`](mass_gap_u04_actual_raw_and_primitive_source_20261230) | 128 | Original U04 local source and frozen partial-criterion evidence |  |
 | [`n1/research/mass_gap_u04_complete_sea_20261229`](mass_gap_u04_complete_sea_20261229) | 57 | The complete-line mass expansion and the retained vector on actual links |  |
 | [`n1/research/mass_gap_u04_complete_sea_independent_replay_20261230`](mass_gap_u04_complete_sea_independent_replay_20261230) | 11 | Independent root replay and actual complete-sea source scope for #1681 |  |
+| [`n1/research/mass_gap_u04_filled_cells_20261229`](mass_gap_u04_filled_cells_20261229) | 57 | Filled cells and the undivided adjoint lattice integral |  |
 | [`n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229`](mass_gap_u05_actual_common_OS_nonfree_20261229) | 28 | Actual common original word limit, OS completion and two-scale nonfree witness |  |
 | [`n1/research/mass_gap_u05_actual_energy_deficit_selection_20261229`](mass_gap_u05_actual_energy_deficit_selection_20261229) | 47 | Original energy density: exact scalar deficit, adaptive normalization, common coupling |  |
 | [`n1/research/mass_gap_u05_actual_forward_cone_dec29`](mass_gap_u05_actual_forward_cone_dec29) | 69 | Actual forward cone from original Pauli spectral rows |  |
 | [`n1/research/mass_gap_u05_actual_sign_log_ratio_trace_20261229`](mass_gap_u05_actual_sign_log_ratio_trace_20261229) | 37 | Original vacuum energy sign, shifted positive ratio and trace |  |
+| [`n1/research/mass_gap_u05_common_schwartz_selection_20261229`](mass_gap_u05_common_schwartz_selection_20261229) | 27 | One cutoff sequence and one period sequence for all ordered insertions |  |
 | [`n1/research/mass_gap_u06_actual_original_heat_compact_20261229`](mass_gap_u06_actual_original_heat_compact_20261229) | 39 | U06: literal original heat source to graph-regular physical field |  |
 | [`n1/research/mass_gap_u06_u10_actual_RMK_and_compact_test_dec29`](mass_gap_u06_u10_actual_RMK_and_compact_test_dec29) | 44 | Same original selected C*-closure, compact Riesz measures and compact-test extension |  |
 | [`n1/research/mass_gap_u06_u10_actual_all_label_word_and_group_dec29`](mass_gap_u06_u10_actual_all_label_word_and_group_dec29) | 50 | Actual selected all-label physical field, true generated word and group |  |
@@ -362,6 +366,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u07_1699_original_moving_observer_independent_review_20261230`](mass_gap_u07_1699_original_moving_observer_independent_review_20261230) | 7 | Independent scope and root exact algebra checks for #1699 MovingObserver |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_20261229`](mass_gap_u07_complete_source_rank_20261229) | 29 | Regular rank under the complete retained source measure |  |
 | [`n1/research/mass_gap_u07_complete_source_rank_independent_replay_20261230`](mass_gap_u07_complete_source_rank_independent_replay_20261230) | 8 | Independent complete-source rank cap audit and original strict replay for #1706 |  |
+| [`n1/research/mass_gap_u07_exact_low_transport_20261229`](mass_gap_u07_exact_low_transport_20261229) | 95 | Exact low reconstruction and finite-range readings on the same sea history |  |
 | [`n1/research/mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230`](mass_gap_u07_uniform_actual_halo_criterion_candidate_20261230) | 11 | U07 candidate: uniform low Gram and true kinetic complement with original moving halo observer |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_20261229`](mass_gap_u08_filtered_exterior_rows_20261229) | 32 | Resolving spectral endpoints of the complete retained fermion vector |  |
 | [`n1/research/mass_gap_u08_filtered_exterior_rows_independent_replay_20261230`](mass_gap_u08_filtered_exterior_rows_independent_replay_20261230) | 8 | Independent filtered exterior endpoint scientific scope and original strict replay for #1716 |  |
@@ -388,6 +393,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u12_link_differentiation_20261229`](mass_gap_u12_link_differentiation_20261229) | 58 | A link derivative of the measured gluino equation on the original sea |  |
 | [`n1/research/mass_gap_u12_link_differentiation_independent_replay_20261230`](mass_gap_u12_link_differentiation_independent_replay_20261230) | 11 | Independent exact root replay and signed-index measured link source scope for #1702 |  |
 | [`n1/research/mass_gap_u12_native_measured_ward_20261229`](mass_gap_u12_native_measured_ward_20261229) | 73 | Measured Ward identities and signed spectral windows in Lean |  |
+| [`n1/research/mass_gap_u12_original_link_ward_20261229`](mass_gap_u12_original_link_ward_20261229) | 76 | Measured words and sharp windows on the original positive sea |  |
 | [`n1/research/mass_gap_u12_ward_contact_clause_map_20261229`](mass_gap_u12_ward_contact_clause_map_20261229) | 5 | U1.U12, local Ward identities: what the completed E gates now supply |  |
 | [`n1/research/mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29`](mass_gap_u13_actual_Haar_AE_relative_fixed_terminal_dec29) | 25 | Actual AE patch, native graph norm/Gram and fixed terminal common compensated receiver |  |
 | [`n1/research/mass_gap_u13_actual_P_winding_and_mixed_hit_20261229`](mass_gap_u13_actual_P_winding_and_mixed_hit_20261229) | 12 | Actual P/A physical winding and mixed connected hit source |  |
@@ -409,6 +415,8 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/mass_gap_u13_primary_remote_flat_seed_20261229`](mass_gap_u13_primary_remote_flat_seed_20261229) | 18 | Original primary remote flat + seed energy conditional source |  |
 | [`n1/research/mass_gap_u14_actual_reference_four_mode_partial_20261229`](mass_gap_u14_actual_reference_four_mode_partial_20261229) | 4 | U14 original magnetic reference and four-mode reader: frozen partial 3/4 |  |
 | [`n1/research/mass_gap_u14_kernel_cross_review_20261229`](mass_gap_u14_kernel_cross_review_20261229) | 17 | A second proof of the smooth magnetic kernel, and a review of #1491 |  |
+| [`n1/research/mass_gap_u14_magnetic_dirac_regularity_20261229`](mass_gap_u14_magnetic_dirac_regularity_20261229) | 149 | Detecting the magnetic kernel with arbitrary positive physical tests |  |
+| [`n1/research/mass_gap_u14_wilson_magnetic_patch_20261229`](mass_gap_u14_wilson_magnetic_patch_20261229) | 102 | Wilson energy and the two original magnetic integrals |  |
 | [`n1/research/mass_gap_u15_localized_same_P_BPS_reference_20261229`](mass_gap_u15_localized_same_P_BPS_reference_20261229) | 8 | A localized four-mode smooth-reference candidate for U15/U17 (944) |  |
 | [`n1/research/mass_gap_u18_actual_selected_E4_application_dec29`](mass_gap_u18_actual_selected_E4_application_dec29) | 10 | U18 actual selected E4 application |  |
 | [`n1/research/mass_gap_u1_1589_claude_reviews_20261229`](mass_gap_u1_1589_claude_reviews_20261229) | 21 | Reviews of the U1 packets of PR #1589 from a second model family |  |
@@ -459,7 +467,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/october_route_20261125/w8_scope_decision`](october_route_20261125/w8_scope_decision) | 6 | W8: Scope Decision on `B08`, `B09`, `B10`, and `C14`–`C18` for `Route W-Oct` (`#122`) | #181 |
 | [`n1/research/october_ym_majorana_20261124`](october_ym_majorana_20261124) | 14 | Wilson B08: Opposite frequency-filtered Ward signs at the physical cut | #53 |
 | [`n1/research/openai_november_reproduction_20261201`](openai_november_reproduction_20261201) | 37 | Adjoint overlap C01: all-admitted gap for the actual first physical blocking |  |
-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7164 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 7178 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 | [`n1/research/overlap_bf_quadratic_jets_20261229`](overlap_bf_quadratic_jets_20261229) | 16 | Quadratic BF operators and the two physical charge coefficients |  |
 | [`n1/research/overlap_current_conservation_20261230`](overlap_current_conservation_20261230) | 32 | Recovering current dimensions, conservation and the full stress action |  |
 | [`n1/research/overlap_d01_2_opposite_weyl_20261226`](overlap_d01_2_opposite_weyl_20261226) | 51 | Opposite-Weyl low windows on the fitted massless family |  |
@@ -560,6 +568,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/overlap_stress_translation_independent_scope_20261230`](overlap_stress_translation_independent_scope_20261230) | 2 | Exact independent conditional stress translation intake |  |
 | [`n1/research/overlap_translation_core_20261230`](overlap_translation_core_20261230) | 24 | A common core for all polynomials in the translation generators |  |
 | [`n1/research/overlap_vacuum_recovery_20261230`](overlap_vacuum_recovery_20261230) | 21 | Recovering vacuum and mirror clauses of the physical interface |  |
+| [`n1/research/overlap_weak_charge_ward_20261230`](overlap_weak_charge_ward_20261230) | 34 | A local Ward identity from charge matrix elements |  |
 | [`n1/research/post100_actual_physical_source19_20261230`](post100_actual_physical_source19_20261230) | 19 | Actual slow moving comparator low-source geometry on a coherent smooth hierarchy (not only a near-flat toron p |  |
 | [`n1/research/post100_actual_physical_source20_20261230`](post100_actual_physical_source20_20261230) | 26 | Actual original numerical mass pressure is quadratic up to a uniformly bounded all-order remainder on the c/β  |  |
 | [`n1/research/post100_actual_physical_source21_20261230`](post100_actual_physical_source21_20261230) | 20 | Exact original quadratic scalar vs same-positive-sea trace: the positive missing intermediate pressure |  |
@@ -573,13 +582,27 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/post100_actual_physical_source29_20261230`](post100_actual_physical_source29_20261230) | 24 | Actual source audit 29: local dark reconstruction, linear current-scale reset and charged index sector |  |
 | [`n1/research/post100_actual_physical_source30_20261230`](post100_actual_physical_source30_20261230) | 21 | Actual source audit 30: guarded-to-unguarded local transfer and index-sector concentration |  |
 | [`n1/research/post100_actual_physical_source31_20261230`](post100_actual_physical_source31_20261230) | 18 | Actual source audit 31: near-micro covariant effective count and charged moving-scale trace |  |
+| [`n1/research/post100_actual_physical_source32_20261230`](post100_actual_physical_source32_20261230) | 20 | Actual source audit 32: relative defects, local fresh-cross cancellation and index partition |  |
+| [`n1/research/post100_actual_physical_source33_20261230`](post100_actual_physical_source33_20261230) | 21 | Actual source audit 33: all-depth proof comparator and nonvacuous filled-cell interface |  |
+| [`n1/research/post100_actual_physical_source34_20261230`](post100_actual_physical_source34_20261230) | 19 | Actual source audit 34: signed curvature, native guard costs and filled-cell contacts |  |
+| [`n1/research/post100_actual_physical_source35_20261230`](post100_actual_physical_source35_20261230) | 43 | Actual source audit 35: chiral weak-core energy and ordered centered evaluator |  |
+| [`n1/research/post100_actual_physical_source36_20261230`](post100_actual_physical_source36_20261230) | 22 | Actual source audit 36: compact local index and separated native carrier |  |
+| [`n1/research/post100_pr1665_review`](post100_pr1665_review) | 3 | Exact original-link Ward words and conditional spectral comparison intake |  |
+| [`n1/research/post100_pr1687_review`](post100_pr1687_review) | 3 | Exact original Wilson magnetic patch and joint-rate intake |  |
+| [`n1/research/post100_pr1700_review`](post100_pr1700_review) | 4 | Exact conditional magnetic Dirac regularity and physical profile intake |  |
 | [`n1/research/post100_pr1718_review`](post100_pr1718_review) | 2 | PR #1718 exact ordered localized charge product scope |  |
 | [`n1/research/post100_pr1737_review`](post100_pr1737_review) | 1 | PR #1737 exact current conservation and conditional gap interface independent scope |  |
+| [`n1/research/post100_pr1741_review`](post100_pr1741_review) | 1 | PR 1741 exact source intake: common ordered Schwartz selection and late bounds |  |
 | [`n1/research/post100_pr1743_review`](post100_pr1743_review) | 3 | PR #1743 exact independent scope |  |
+| [`n1/research/post100_pr1748_review`](post100_pr1748_review) | 4 | Exact conditional original low reconstruction and finite-propagation intake |  |
 | [`n1/research/post100_pr1749_review`](post100_pr1749_review) | 3 | PR #1749 exact independent scope |  |
 | [`n1/research/post100_pr1755_review`](post100_pr1755_review) | 1 | PR 1755 exact source intake: odd locality in the selected sector |  |
 | [`n1/research/post100_pr1759_review`](post100_pr1759_review) | 3 | PR 1759 exact source intake: forward spectrum from mixed charge algebra |  |
 | [`n1/research/post100_pr1762_review`](post100_pr1762_review) | 1 | PR 1762 exact source intake: common translation polynomial core |  |
+| [`n1/research/post100_pr1766_review`](post100_pr1766_review) | 4 | Exact conditional filled-cell ordered integral and B6 interface intake |  |
+| [`n1/research/post100_pr1767_review`](post100_pr1767_review) | 1 | PR 1767 exact source intake: magnetic subsequence alternative and one-pair reduction |  |
+| [`n1/research/post100_pr1769_review`](post100_pr1769_review) | 1 | PR 1769 exact source intake: localized Ward action from weak charge limits |  |
+| [`n1/research/post100_pr1774_review`](post100_pr1774_review) | 1 | PR 1774 exact source intake: conditional spectral realization and smooth energy law |  |
 | [`n1/research/quartic_20261123`](quartic_20261123) | 15 | Fourth-order SYM: an exact matching result and a joint-blocking construction | #2, #3 |
 | [`n1/research/shaoyang-verified-evidence-20261126`](shaoyang-verified-evidence-20261126) | 319 | Wilson–Majorana independently replayed companion assets | #163 |
 | [`n1/research/shaoyang_b08_correlated_histories_p03_20261201`](shaoyang_b08_correlated_histories_p03_20261201) | 27 | B08 P03: shared-exterior covariance and actual two-history inverse tails |  |

@@ -1,0 +1,9 @@
+check_flat.py
+PASS 8063 exact checks in 41 groups
+Closed half-height-squared cut, squared sine between 1/10000 and 1/2500
+check_local.py
+PASS 2556 exact checks in 43 groups, seed 202612292301
+check_marks.py
+PASS 65819 exact checks in 27 groups, seed 202612292218
+check_recovery.py
+PASS 1215 exact checks in 44 groups, seed 202612292154

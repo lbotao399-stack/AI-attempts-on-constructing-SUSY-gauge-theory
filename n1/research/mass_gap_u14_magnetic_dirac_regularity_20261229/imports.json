@@ -1,0 +1,183 @@
+{
+  "add": {
+    "ChainDiagonal": [
+      "Mathlib.Data.Real.Pi.Bounds"
+    ],
+    "ChainRatio": [
+      "Mathlib.Data.ZMod.ValMinAbs"
+    ],
+    "CovariantEdge": [
+      "Mathlib.Analysis.Calculus.Deriv.Star"
+    ],
+    "EightRead": [
+      "Mathlib.LinearAlgebra.Matrix.FiniteDimensional"
+    ],
+    "PairCompact": [
+      "Mathlib.Topology.ContinuousMap.SecondCountableSpace"
+    ],
+    "SixthMoment": [
+      "Mathlib.Order.Interval.Finset.Box"
+    ],
+    "SmoothEdge": [
+      "Mathlib.Tactic.FunProp.ContDiff"
+    ],
+    "XuGap.ActualMagneticSignMatrix": [
+      "Mathlib.LinearAlgebra.Matrix.Gershgorin"
+    ],
+    "XuGap.ActualMagneticSignScalar": [
+      "Mathlib.Data.Nat.Choose.Central",
+      "Mathlib.RingTheory.Binomial"
+    ],
+    "XuGap.ActualNativeGlobalOperator": [
+      "Mathlib.Data.Real.Pi.Bounds"
+    ],
+    "XuGap.ActualNativeInverseSum": [
+      "Mathlib.Algebra.Order.Monoid.Canonical.Basic"
+    ],
+    "XuGap.ActualNativeOrderAverage": [
+      "Mathlib.Tactic.NormNum.NatFactorial"
+    ],
+    "XuGap.MagneticLandauResidue947": [
+      "Mathlib.MeasureTheory.Function.Floor"
+    ],
+    "XuGap.MagneticLandauWeakKernel947": [
+      "Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff"
+    ],
+    "XuGap.MagneticThetaJointDiff947": [
+      "Mathlib.Analysis.Calculus.ContDiff.FiniteDimension"
+    ],
+    "XuGap.NativeFourier947": [
+      "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar"
+    ],
+    "XuGap.NativeMagneticUnperturbedOpposite947": [
+      "Mathlib.Data.Real.Pi.Bounds"
+    ],
+    "XuGap.NativeOverlapGradientSymbol947": [
+      "Mathlib.Tactic.NormNum.RealSqrt"
+    ],
+    "XuGap.NativeSmoothBandAliasSum947": [
+      "Mathlib.Analysis.PSeries"
+    ]
+  },
+  "common": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Module.BigOperators",
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension",
+    "Mathlib.Analysis.Calculus.BumpFunction.Normed",
+    "Mathlib.Analysis.Calculus.Deriv.Shift",
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+    "Mathlib.Analysis.Calculus.FDeriv.Symmetric",
+    "Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts",
+    "Mathlib.Analysis.Calculus.MeanValue",
+    "Mathlib.Analysis.Calculus.UniformLimitsDeriv",
+    "Mathlib.Analysis.Complex.Basic",
+    "Mathlib.Analysis.Complex.CauchyIntegral",
+    "Mathlib.Analysis.Complex.Convex",
+    "Mathlib.Analysis.Complex.Polynomial.Basic",
+    "Mathlib.Analysis.Complex.RealDeriv",
+    "Mathlib.Analysis.Distribution.FourierSchwartz",
+    "Mathlib.Analysis.Fourier.AddCircle",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.Analysis.InnerProductSpace.Calculus",
+    "Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho",
+    "Mathlib.Analysis.InnerProductSpace.LinearMap",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.InnerProductSpace.ProdL2",
+    "Mathlib.Analysis.InnerProductSpace.Projection",
+    "Mathlib.Analysis.InnerProductSpace.l2Space",
+    "Mathlib.Analysis.Matrix",
+    "Mathlib.Analysis.Normed.Group.Quotient",
+    "Mathlib.Analysis.Normed.Group.Tannery",
+    "Mathlib.Analysis.Normed.Module.Basic",
+    "Mathlib.Analysis.Normed.Module.Dual",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.Analysis.Normed.Operator.Banach",
+    "Mathlib.Analysis.NormedSpace.Connected",
+    "Mathlib.Analysis.NormedSpace.FunctionSeries",
+    "Mathlib.Analysis.NormedSpace.HahnBanach.Separation",
+    "Mathlib.Analysis.NormedSpace.OperatorNorm.Completeness",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+    "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+    "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Analysis.SpecificLimits.Normed",
+    "Mathlib.Data.Complex.Basic",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Matrix.Kronecker",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Matrix.Notation",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.GroupTheory.Perm.Sign",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Matrix.Adjugate",
+    "Mathlib.LinearAlgebra.Matrix.Hermitian",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.PosDef",
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+    "Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup",
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+    "Mathlib.LinearAlgebra.Multilinear.Basic",
+    "Mathlib.LinearAlgebra.Trace",
+    "Mathlib.LinearAlgebra.UnitaryGroup",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Real",
+    "Mathlib.MeasureTheory.Constructions.Pi",
+    "Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace",
+    "Mathlib.MeasureTheory.Function.ContinuousMapDense",
+    "Mathlib.MeasureTheory.Function.L2Space",
+    "Mathlib.MeasureTheory.Group.Integral",
+    "Mathlib.MeasureTheory.Group.MeasurableEquiv",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+    "Mathlib.MeasureTheory.Integral.Bochner.Set",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+    "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+    "Mathlib.MeasureTheory.Integral.Prod",
+    "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+    "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
+    "Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym",
+    "Mathlib.MeasureTheory.Measure.Haar.Basic",
+    "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+    "Mathlib.MeasureTheory.Measure.Haar.Unique",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+    "Mathlib.MeasureTheory.Measure.Prod",
+    "Mathlib.Order.Zorn",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.FunProp",
+    "Mathlib.Tactic.GCongr",
+    "Mathlib.Tactic.Group",
+    "Mathlib.Tactic.IntervalCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Module",
+    "Mathlib.Tactic.NoncommRing",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.StarSubalgebra",
+    "Mathlib.Topology.Algebra.Support",
+    "Mathlib.Topology.Baire.CompleteMetrizable",
+    "Mathlib.Topology.Baire.Lemmas",
+    "Mathlib.Topology.ContinuousMap.Bounded.Normed",
+    "Mathlib.Topology.ContinuousMap.Star",
+    "Mathlib.Topology.Instances.Matrix",
+    "Mathlib.Topology.LocallyConstant.Basic"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "revisions": {
+    "finite": "8056191a037cfd2c2f358d55cadba4628fac0b29",
+    "common": "633f067cc34ea11133f5434e19d1e812aaa148f0",
+    "statement": "5e0a80ac9646c4de27b73fde7bcdbe25926dc53e",
+    "dag": "ffb7d482ae52bc77835bf53b5a1546620e3ee6ff"
+  },
+  "modules": [
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualSU2HaarU01.lean",
+      "blob": "0c82236f8882a90f1f14326ab4ca026fc9b0116d",
+      "sha256": "2ec004f56e3fd45dab92a2b4fe3f84dd308b9a5529b0bada2cfbd65f7b017a85",
+      "checks": 9
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean",
+      "blob": "9287938d111acdb9cd5f71a1e66870e27af6f243",
+      "sha256": "e07dc06169c8050165ab9497b5288218a9c832e4d59d9122d36ee9c39674acc0",
+      "checks": 9
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeAdmissionU01.lean",
+      "blob": "937fd91e65ebe3f47da22cd950b2a65ad13c5f01",
+      "sha256": "84e7022de757f355fd635baf6eaae87026e105e3c9792353a17d8be8d86e6fd3",
+      "checks": 17
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1GaugeContinuityU01.lean",
+      "blob": "ed814e92c8dce8be78114c099f737009266702ff",
+      "sha256": "c2c9c5da9a2dbb4986715f0ea10d6bad691a0d2307dc5cd3f2370729bee61a7a",
+      "checks": 6
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1MatrixSpectralU01.lean",
+      "blob": "92af270e07a8736c38a8a4e0a5ed707dceffb4f4",
+      "sha256": "e2d650e69f37d429058b5c8a7f53592c266a704662e4e01b2952fc24b86c0ac1",
+      "checks": 6
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolarityConvergenceU01.lean",
+      "blob": "b555862dee5859a6be542bac91b55e98d59faeff",
+      "sha256": "99f3be994311eb32bb870f92acdfa45337d7bfd149a8bfd0380a3d268e2baece",
+      "checks": 7
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SourceWellDefinedU01.lean",
+      "blob": "29559d529432c2900fc65fc0d96ce1d889c34717",
+      "sha256": "5477f28d216ac33db041849f978f89669a2a366efe3756f25e832f639890e146",
+      "checks": 14
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointAlgebraU01.lean",
+      "blob": "77b7032e3415b54db1f818ee2295208a688893dd",
+      "sha256": "013e20c839bf19650686a5af80b22ee94c281f348e278693d99b3add56a8d436",
+      "checks": 17
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointChordU01.lean",
+      "blob": "257749c4d38aa56c31e00def4858a986356db6f8",
+      "sha256": "9c53b5a7d7be4257bdce64dc7bd0c6e30a2e90a7fa09515a7118cae481792d84",
+      "checks": 2
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualMicroscopicRowsU01.lean",
+      "blob": "776e4b5eee2574ebde200013c83a5f74a5f8fc51",
+      "sha256": "dcd67ef718d6e41290053407f009fdd8ca5ee21fca9db258e93e905890e81b0e",
+      "checks": 10
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1BlockShiftU01.lean",
+      "blob": "3b99bf2ed4e6c00b16b51e83b9e7805e16baa0dc",
+      "sha256": "50e278965b1492f3bd2ed8167c4b4f59a6cebfe1d3ecd36a2b77356a39c7e56c",
+      "checks": 8
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1WilsonGapAlgebraU01.lean",
+      "blob": "13a0c68c6bcc77a214ec0941e67f18c3f35a416e",
+      "sha256": "90dd32541a553a726538a4bc16775916e969b813040c5e4705d5b37abe2f5e80",
+      "checks": 38
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1WilsonFrameU01.lean",
+      "blob": "11a6a9e5b42d20346d25c6bcdaee265d5cc3ea51",
+      "sha256": "b4959b5c0d61647f6289f5a84e20e99a582aff46e0c25f10f7b572e4273cfe90",
+      "checks": 34
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1AdmittedPolarityU01.lean",
+      "blob": "ce151bafdee8f46d499d0b1c4b1650eee31f143a",
+      "sha256": "7cadc8bd5d1b64bd34695872a584aa9afcbb9ccc6d4b7e2e58699c9ab8884ab7",
+      "checks": 5
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualFiniteBerezinU01.lean",
+      "blob": "a17ec9e665d18b5a3c4c832287f7c82338a11e85",
+      "sha256": "fe92054fbb4bfaa3bd94108093b4f839b2ba3eab539408ee4db5f40763100f7b",
+      "checks": 5
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_finite_input_20261228/ActualU1FiniteInput.lean",
+      "blob": "588c1719fb16e80b1738a4a15a249bfc2afac79e",
+      "sha256": "81f73e5f9e49b6615257988abbd8edb4c7856c9ce09cb925600638c8ef87ac35",
+      "checks": 6
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1SignScalarU01.lean",
+      "blob": "b87099d08f2578ee6584c55dd250b91af4a827dc",
+      "sha256": "27731bbb731dc70aeaa201621c1ac914ac7e5bace5511ffc53b9e1db1e5a54c5",
+      "checks": 8
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1PolaritySpectralU01.lean",
+      "blob": "c03e3663d3ee9b28466b496cbae4d18e014be029",
+      "sha256": "d39f9a7b9ec0a946636baa3ffbd87c433e970899e45474955fe4084e16a7c54f",
+      "checks": 11
+    },
+    {
+      "group": "finite",
+      "path": "n1/research/mass_gap_u01_admitted_spectral_20261228/ActualU1FiniteWellDefined.lean",
+      "blob": "dc3c85ea10ce400aa726e6d0d4a5439c21b43220",
+      "sha256": "75790960ffc87cdef95760a9b27b5743fd5e3792b342e8fbb4c4316d4996d5bf",
+      "checks": 15
+    },
+    {
+      "group": "common",
+      "path": "n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonCoefficients.lean",
+      "blob": "8ed9fb6b5b425e81e4fcdb30bfb089ad9a635f44",
+      "sha256": "221890211f4212e662fec05b5de7cb3476f96d5c880a8494f11096a4e311ff4a",
+      "checks": 4
+    },
+    {
+      "group": "common",
+      "path": "n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonProducts.lean",
+      "blob": "4873dc1f94f1b5e65baeae8c490d3923fcbc92f4",
+      "sha256": "1381979f0d6e917c47d28bb2b23af629787542c4f3c08ba378b56286e384acdc",
+      "checks": 8
+    },
+    {
+      "group": "common",
+      "path": "n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonSmear.lean",
+      "blob": "8322bbeb5e50e6a49deac2c0eec3e7b6bf41068f",
+      "sha256": "132f3e154f7a26eca762e01f5339d81619d554d8d4dbad2deb6d6f4ab759f3a3",
+      "checks": 6
+    },
+    {
+      "group": "common",
+      "path": "n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonTerms.lean",
+      "blob": "eafa631df5770aa28076d4c9a3246eae20075a31",
+      "sha256": "88c2a3fdc09681510341b9e99703e1c0811fa9e58fa2c34526cb96762049650c",
+      "checks": 8
+    },
+    {
+      "group": "common",
+      "path": "n1/research/mass_gap_u05_common_schwartz_selection_20261229/CommonWords.lean",
+      "blob": "9321ca2c3d5edd8f1f1142df9f75c7bf20de6f64",
+      "sha256": "c6cdea6a68f56d0dc2a568136733f9cab54da3948ee217fe240c4dc190b7cf9e",
+      "checks": 6
+    }
+  ],
+  "statement": {
+    "n1/research/gap_of_theory_20261227/GoT/Defs.lean": "471454722e515f2696f53e424a7382ae325f47e6",
+    "n1/research/lattice_gap_statement_20261229/LatticeGap/Fields.lean": "132b8b8628ca65ee2cec4cbad214f3f9ab61d262",
+    "n1/research/lattice_gap_statement_20261229/LatticeGap/Limit.lean": "64497c40ba3bd76ddde1b8c1cc9f618e77298e56",
+    "n1/research/lattice_gap_statement_20261229/LatticeGap/Final.lean": "6a44b45c93f245183f3893bdad14f5274c507aec",
+    "n1/research/lattice_gap_statement_20261229/LatticeGap/Nodes.lean": "ffec96b3a6afec927fdf5debc79763d0b993ea9e"
+  },
+  "slices": {
+    "CommonFieldsInput": {
+      "sha256": "f57b92842e2cb25adbd5942ee64db2cc09ecb9c713576a4c2aa90036ecc29b45",
+      "checks": 39
+    },
+    "CommonBoundsInput": {
+      "sha256": "1836db114c3624fe2b53147e45af90c53a5eba6a1303848bc1322c04718420ec",
+      "checks": 18
+    },
+    "CellsLeafInput": {
+      "sha256": "a28fa2ffd56af0a868c4a33b3dee442b28304c9e3b4f69bb1f60c111701deb71",
+      "checks": 18
+    }
+  },
+  "dag": {
+    "n1/research/lattice_gap_dag_20261229/LatticeDag/Bounds.lean": "ccacafe0fcb80747ced6ba1a276cdbce1c69c88f"
+  }
+}

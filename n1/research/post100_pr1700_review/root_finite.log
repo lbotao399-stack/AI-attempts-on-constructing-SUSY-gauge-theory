@@ -1,0 +1,18 @@
+test_mutations (test_logs.LogTests.test_mutations) ... ok
+test_namespace_disambiguation (test_logs.LogTests.test_namespace_disambiguation) ... ok
+test_normal_and_wrapped (test_logs.LogTests.test_normal_and_wrapped) ... ok
+test_depth_and_radius (test_physical.Physical.test_depth_and_radius) ... ok
+test_exact_cell_mass (test_physical.Physical.test_exact_cell_mass) ... ok
+test_no_images_on_closed_box (test_physical.Physical.test_no_images_on_closed_box) ... ok
+test_nonnegative_rows_with_contact (test_physical.Physical.test_nonnegative_rows_with_contact) ... ok
+test_restriction_on_every_site_of_a_line (test_physical.Physical.test_restriction_on_every_site_of_a_line) ... ok
+test_order_and_elimination (test_regularity.Magnetic.test_order_and_elimination) ... ok
+test_resolvent_pole (test_regularity.Magnetic.test_resolvent_pole) ... ok
+test_seams_and_shrinking_caps (test_regularity.Magnetic.test_seams_and_shrinking_caps) ... ok
+test_shifted_euler_gain (test_regularity.Magnetic.test_shifted_euler_gain) ... ok
+test_symbol_and_real_structure (test_regularity.Magnetic.test_symbol_and_real_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.538s
+
+OK

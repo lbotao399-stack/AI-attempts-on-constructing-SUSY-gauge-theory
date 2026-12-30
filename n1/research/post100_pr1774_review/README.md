@@ -1,0 +1,7 @@
+# PR 1774 exact source intake: conditional spectral realization and smooth energy law
+
+Original Guo Shaoyang / OpenAI GPT-6.3 Astra proof head 687769335f6fbdde73d27b29b602b2228ad7c565. Root verified all 30 original non-index Git blobs, all 28 SHA256 entries, and exact pinned original source-only verifier: 2204 project modules, 130 extension declarations (55 new), kernel client 8df15930bf9ecf25254407c0fac66482c24bf41c836d073a894c8dedfb07a532. Author's full fresh kernel replay recorded; root did not independently repeat full kernel.
+
+Scoped review: RealPiece uses the common family null-set equivalence on every Borel set, intersects RN carriers and uses a bounded density on a genuine positive subset. RealMaximal countability follows from positive disjoint measurable pieces under a finite target measure, not separability of the Hilbert space. RealSeries/Coordinate/Join sum orthogonal vectors, project each piece back, and show zero leakage and equality of measures on the full countable partition. RealBuffer uses commuting bounded cuts and their inverse on each finite cut, and cut convergence implies injectivity; preserving all spectral-window null sets then gives one smooth faithful vector, not mere countably many detectors. The conclusion retains GoT.SYM and inherited positive threshold. It asserts neither a physical realization, invariant-mass atom exclusion, spectral multiplicity nor a particular global charge convergence.
+
+Source intake only; H1 is already conditionally complete. No frozen score change.

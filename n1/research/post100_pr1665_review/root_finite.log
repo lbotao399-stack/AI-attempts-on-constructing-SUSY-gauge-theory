@@ -1,0 +1,3 @@
+PASS 135 direct and transitive input modules, 958 input reports, 64 new modules, 345 theorems, 440 new reports
+PASS 2295 exact spectral, contact, chiral and Pfaffian checks
+PASS 1815 exact history, two-end, sharp selector and subword checks

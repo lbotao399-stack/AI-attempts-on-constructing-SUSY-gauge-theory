@@ -1,0 +1,11 @@
+LatticeGap/FilledCenteredEvaluator.lean:103:62: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+LatticeGap/FilledCenteredEvaluator.lean:103:62: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'LatticeGap.FilledCentered.fineContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.ordinaryCentered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.ordinaryCentered_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.ordinaryCentered_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.centeredPolyAt_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.physicalScale_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatticeGap.FilledCentered.generated_monomial_read' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+# Actual charged sector relative strong-event quotient; native soft W0 correlation
+
+Source-only. Use exact U13 strong face source5fc22ccc5341feef2160f99dc2cc15328c517bb32b2eae8770f88caf4ccc053e §§1–4, pure-plus absolute coefficient subroster as NP d70e/bbee, original Source§3 index charge, local p_* leverage899c88b3, and native guard scale obstruction882f83d9. This is a sector-relative estimate without any positive-sea partition transfer; it reveals the remaining W0 correlation.
+
+Fix chirality σ and actual charge sector C_sigma={nu=4sigma, dim ker D=4}. Formal pure signed global mass A=a z P_sigma, original reference and physical gauge/auxiliary law held. Define dimensionless original raw vacuum polynomial Z^raw(z)=Z0^-1 integral p_A dmu, its constant 1, degree1=0 and positive degree2 coefficient A_2=a²/Z0 integral_C p_* by exact saturated charge selection. Put dΠ=ρ² a² p_*1_C dmu/Z0 and M=ρ² A_2. At fixed finite N no physical pure-sign probability is assumed.
+
+For a deterministic microscopic face roster B of permitted poly(N) size, let H=Z_B−1≥0, with actual positive strong tilt Z_B=exp[(15/16) beta_N sum_{p∈B,r_p≥8t_N} E_p]. Same original marked raw owner, same full physical history; no adaptive event or changed coupling. Define N_H^raw(z)=Z0^-1 integral H p_A dmu. The genuine simultaneous all-mass/nonempty-face absolute coefficient argument 5fc §§2–4 gives, after exact common pure mass numerical scalar b_N^sigma removed, on the proof radius 2ρ,
+
+  || e^{-b_N^sigma} N_H^raw ||_{Taylor,2ρ} <= P_N ε_N,
+  || e^{-b_N^sigma} Z^raw −1 ||_{Taylor,2ρ} <= P_N ρ,
+
+where ε_N=exp(−c S_N²) after absorbing true polynomial face roster and decreasing the original spare. The first estimate follows by taking only NONEMPTY face subsets of the exact source: u_N<=P_N ε_N, all emitted face scalars and marked arrays contract, total <=P_N ε_N; final original absolute finite output evaluation minus empty face read hence ≤P_N ε_N. This uses the true all-order rooted proof before evaluating z, not just the normalized positive sea tilt value. Restricting global mass names to a single sign lowers the positive majorant; the common scalar is the one of this formal single-sign source, not asserted equal to homogeneous real scalar. All original complete marked primitive and fixed-output bounds remain required.
+
+For large N the second norm is <1/2, so formal geometric inverse of compensated denominator gives normalized quotient N_H^raw/Z^raw with absolute Taylor norm <=2P_N ε_N at radius2ρ. Its degree2 coefficient is exactly N_{H,2}−A_2 N_{H,0}; degree1 denominator zero. Since original raw n_{H,2}=a²/Z0 integral_C H p_* (no other sector at this charge and degree), multiply degree2 bound by ρ² and use N_H,0<=P_N ε_N (the original unmarked H moment). This proves
+  ∫ H dΠ <= P_N ε_N (1+M).
+This is a true sector-relative deterministic roster bound, not a uniform probability unless dividing by the actual M>0; on any hypothetical unresolved subsequence M>=c>0, gives conditional expectation <=P_N ε_N. For one deterministic face and threshold ζ>=8t_N, H>=exp[(15/16)β_N ζ²/2]−1 on event r_p>=ζ. Therefore
+  Π{r_p>=ζ} <= P_N ε_N (1+M)/(exp[(15/16)β_N ζ²/2]−1).
+For thresholds with β_N ζ² large this is <=P_N (1+M) exp(−c β_N ζ²). For a prescribed finite query halo use the true roster/union, no independent event weights. This also gives small relative expectation of the fraction of all sites/plaquettes with such events: sum deterministic marks with 1/V (or 1/#plaquettes), not a claim all sites good. No a^-2 loss for that fraction. Same exact proof for other genuine deterministic current strong events if the original all-degree two-source coefficient bound with rare event (e.g. B1 7a19 concurrent current marks) is supplied; do not assume arbitrary Borel event has this Taylor bound.
+
+## Why this is not native W0 pressure on the charged kernel
+
+The true bare proof W0(x) is bounded by C sum_p exp(−c dist(x,p)) r_p (actual local Wilson/overlap Gårding). Put ℓ_x=Tr(P_x E0), sum_x ℓ_x=4. The remaining pressure is ∫Σ_x ℓ_x W0(x)dΠ, not unweighted plaquette fraction. Split each r_p into <=ζ plus strong tail. Weak part gives <=C ζ M. For the tail at true prescribed x,p the stronger original actual mixed local spurion899c88b3 gives
+  ∫ 1_{r_p>ζ} ℓ_x dΠ <=P_N ρ² a² exp(−cβ_N ζ²),
+including the same Z0 sector coefficient and actual local zero-space trace (not a sector-relative rare-event inference). Sum the exponential-distance convolution over p at each x, then V=(d/a)^4 sites. Uniform collar bounds r_p. Thus
+  ∫ Tr(E0 W0) dΠ <= C ζ M +P_N ρ² a^-2 exp(−cβ_N ζ²).
+This is the explicit actual soft+hard upper and its rate limitation. For ζ a true weak cutoff decreasing polynomial in β, exp(−cβζ²) cannot pay a^-2. Even the weak ζ M term is enormous relative to γ_i~(a/a_i)²/P_N in the proof guard pressure criterion. The relative event-only estimate above cannot be multiplied by ℓ_x mean: a zero-space sector can localize precisely on rare bad sites. Translation covariance gives E_Π ℓ_x=4M/V but not conditional product small. A genuine relative LOCAL joint source ∫ℓ_x H_p dΠ <= relative-small ×∫ℓ_x dΠ, or appropriate actual participation/localization/topological energy estimate, would be needed to remove the placement loss. The current derivation establishes no such bound, no soft guard pressure closure or score.

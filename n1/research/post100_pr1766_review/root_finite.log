@@ -1,0 +1,6 @@
+check_origins.py
+PASS 104505 shift and periodic controls, 135 tight intervals, 1920 wall crossings
+check_packing.py
+PASS 9087 signed packing and extraction checks, 120 nonzero top words
+check_roots.py
+PASS 72339 rooted counts, adaptive hits, radius and scale checks

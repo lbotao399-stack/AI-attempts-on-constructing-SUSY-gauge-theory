@@ -1,0 +1,5 @@
+'XuGap.ActualFilledCenteredCharge948.chargeSpin_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFilledCenteredCharge948.charge_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFilledCenteredCharge948.charge_inverse_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFilledCenteredCharge948.charge_inverse_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFilledCenteredCharge948.actual_disjoint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+PR1748 original source inventory, exact connector pinned ref/blob lookups, not a kernel replay
+PASS 160 direct and transitive input modules, 1194 input reports, 83 new modules, 310 theorems, 375 new reports

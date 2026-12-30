@@ -1,0 +1,4 @@
+XuGap/ActualFilledCenteredParity948.lean:14:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualFilledCenteredParity948.triangle_pair_parity' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualFilledCenteredParity948.left_ordinary_pair_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

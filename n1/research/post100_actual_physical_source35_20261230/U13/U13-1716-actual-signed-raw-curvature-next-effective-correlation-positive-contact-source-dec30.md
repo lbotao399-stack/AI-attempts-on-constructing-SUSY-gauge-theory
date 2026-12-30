@@ -1,0 +1,38 @@
+# Actual signed raw curvature correlated with SAME next physical effective covariance
+Signed /root/u13_probe. Research only. Adjacent signed actual gauge curvature a1ee600a (D01 ACCEPT), true original raw conditional law and protected chart6b2b9dc8, actual positive unguarded contact eff40 and actual current empty-profile inverse source7a19. This pays local signed fresh-noise correlation with the actual unguarded next effective operator / inverse; no assumed independence or proof guard, no actual nonlinear Pauli reset or physical high-pressure claim.
+
+## 1. Genuine held conditional experiment
+At actual current step i→i−1, L_i true physical proof-positive surrogate on actual original history, Q_i=L_i^-1−I≥0 fixed PRIOR, and T(ξ) actual next normalized literal row, κ=τ_{i−1}/τ_i actual. The EXACT actual unguarded next positive operator is
+ L'(ξ)=[I+κ⁴ T(ξ) Q_i T(ξ)†]^-1.
+No proof M, guard or alternative operator. Fix one actual next coarse signed raw plaquette F(V)=(Ad V_p−(Ad V_p)†)/2, and hold all preceding raw/predictor records and all other current noise variables except its four distinct actual positive bonds. Their normalized original radial laws are unchanged under this conditioning on other independent current coordinates (not conditioning on later retained source or repair outcome). Actual true data at this step must supply a complete genuine held protected chart for every actual T row affected by varying these four coordinates in a fixed symmetric small box. Include all affected path/repair/root-frame and negative tests, fixed actual endpoint support and smooth branches with fixed ℓ,J derivative bounds. Not asserting any actual global chart or arbitrary nonlocal repair response; if a whole actual changed-row component cannot be contained in this supplied finite chart, estimate not asserted for that held record. A local curvature row may require only its own T row for inverse block below; whole L' resolvent variation needs every affected row finite. Hold exact predictor/tags and unvaried noise. Denote T0 actual SAME rule setting the varied relative noises to identity, not refit or earlier physical sampling. L'_0 obtained by same contact with T0. On symmetric box Γ all required chart derivatives genuine; off box complementary true radial probability ≤Ce^-cβ_i (finite varying bond number), no derivative of masks. The fixed literal row scalar weights and support hold on all actual branches.
+
+By a1ee exact full raw conditional mean `Fbar=E[F(V)|held]=r_ad^4 F(Q)` (actual predictor same held). Each distinct bond factor independent; inverse orientation expectation transpose. Conditional E||F−Fbar||²≤C/β_i by true radial second moments and finite product telescope. On repeated same bond use actual source instead; no independent copies. Fixed spin coefficient multiplying signed adjoint F (Pauli matrix or other fixed bounded local test multiplier) harmless, trace bounds below apply to its actual tensor product without needing sign cancellation in spin trace.
+
+## 2. Physical next L' correlation, no unguarded gap or locality
+Exact identity for ΔT=T−T0 and G=I+κ⁴ T Q_i T†, G0 corresponding:
+ L'−L'_0=−κ⁴ L'[ΔT Q_i T0†+T Q_i ΔT†] L'_0.
+Since any X gives ||X†(I+XX†)^-1||≤1/2, actual X=κ² T Q_i^1/2 yields
+ ||κ² Q_i^1/2 T† L'||≤1/2,
+and corresponding T0. Also ||L'||,||L'_0||≤1. Therefore exact noncommuting Hilbert-Schmidt bound
+ ||L'−L'_0||HS ≤ κ² ||ΔT Q_i^1/2||HS.                  (1)
+No inverse bound beyond positive contraction, Q_i may huge. On Γ finite actually affected rows and genuine local derivative bounds imply
+ E[||ΔT Q_i^1/2||HS² 1_Γ|held] ≤ C/β_i Σ_{x∈I} Tr(P_x L_i^-1),
+where I actual deterministic finite involved current support in held chart. Proof each coefficient difference ≤C Σ_b||ξ_b||, PSD block Cauchy on held Q_i≤L_i^-1, finite support sum, true marginal radial moments. Let H_I=Σ_{x∈I} M_x. Then for designated next output y, centered F times fixed L'_0,yy has exact zero conditional expectation. Use (1), Cauchy on local block after restricting to Γ, plus trivial ||L'||+||L'_0||≤2 off box and bounded F:
+ |E Tr[(F−Fbar)L'_{yy}|held]| ≤ C κ² β_i^-1 sqrt(H_I)+Ce^-cβ_i.     (2)
+Fixed color/spin dimension implicit. No arbitrary coherent adaptive test or next spectral derivative. On actual protected held records use E M_x≤C_i true 7a19 current inverse and finite support (or its actual deterministic query roster upper), Jensen gives ordinary same-sea local signed correlation O(κ² sqrt(C_i)/β_i) plus actual tail. Other held unprotected records not inferred small unless actual source marks them.
+
+## 3. Actual next inverse block correlation and its conditional drift
+For local inverse diagonal block, actual exact formula
+ (L'^-1)_{yy}=I_y+κ⁴ [T Q_i T†]_{yy}.
+This one row reads only its actual fixed current endpoint stencil (not unguarded full inverse kernel). Its local support I_y same true endpoint slots on every row branch; coefficient norms bounded by actual literal normalized path weights. Thus difference to (L'_0)^-1_{yy} on Γ is
+ ||[L'^-1−(L'_0)^-1]_{yy}||≤C κ⁴ (Σ_b||ξ_b||) H_{I_y},
+by actual row difference and PSD Cauchy on fixed prior Q_i at input blocks; uniform all branch crude bound ≤Cκ⁴ H_{I_y}. Conditional squared difference on box ≤C κ⁸ β_i^-1 H_{I_y}². Centered F has zero covariance with fixed comparison block (full conditional law); Cauchy with exact F variance and off-box tail now gives
+ |E Tr[(F−Fbar)(L'^-1)_{yy}|held]|≤ C κ⁴ β_i^-1 H_{I_y} + Cκ⁴ e^-cβ_i H_{I_y}.       (3)
+No unguarded locality required. This is genuine physical inverse-weighted *signed* correlation, not absolute Cauchy of F×inverse yielding β^-1/2, and not assuming F independent of L'. In particular all finite actual input site trace factors appear before expectation, no global volume.
+
+On the symmetric complete chart the first derivative of actual T in varied centered radial variables has zero conditional truncated mean (the product box is symmetric; fixed held coefficients), fixed second derivatives bound remainder. Since [T Q_i T†]yy quadratic finite combination of local T coefficients with held actual Q_i site blocks, conditional mean difference to (L'_0)^-1 has norm≤Cκ⁴ β_i^-1 H_{I_y} plus actual tail using derivative expansion of THIS local block. Therefore
+ E Tr[F (L'^-1)_{yy}|held]
+ = Tr[r_ad^4 F(Q) (L'_0)^-1_{yy}] + O(κ⁴ β_i^-1 H_{I_y}) + O(κ⁴ e^-cβ_i H_{I_y}).   (4)
+Actual multiple radial stiffness factors replace r_ad⁴ where needed. Retain sign of F(Q) on deterministic leading term, not its absolute chord. If protected chart only valid for subset, off-ball estimate paid as above, held unprotected charts require their actual own source. All statements ordinary π_m; conditional F/O-tilted law not radial. Same-law actual uniform prescribed local inverse source7a19 yields integrated local error ≤C κ⁴ C_i/β_i true scale factors (C_i actual p_i^C wave ratio), no crude rho loss; if summing output locations keep true V_{i−1}.
+
+This removes one actual SAME fresh-noise correlation obstacle for signed current effective curvature traces. It does not identify deterministic predictor term in(4) with signed curvature part of original effective kinetic derivative or physical pressure. The actual signed rectangle in a1ee is a gauge cochain identity, not equality of `T0† F(Q) T0` sandwiched with prior Q_i and a native Pauli form; derivatives/connection transport of that prior effective operator still needed. Nor does local summed O(V C_i/β_i) imply negligible physical pressure at tiny valence without correct dimensionful normalization and actual scalar subtraction. No unguarded global spectrum, no sharp independent heights, no grade.

@@ -1,0 +1,8 @@
+# Adjacent normalized quotient refinement of d70e8ea9
+
+Signed NP, U10 independently derived same source. Same actual finite-N unrefitted pure-plus formal coefficient subroster, no new physical measure. If the true compensated terminal absolute analytic disk of original Analytic applies uniformly on |z_+|≤2ρ (as in d70e8ea9 conditional source), write Z=e^{-b^+} Z_+^raw=1+O_{ℓ1}(P_Nρ), Y=e^{-b^+}N_ξ=O_{ℓ1}(P_N aρ), both fixed original output and true same b^+. For sufficiently late N the positive-degree absolute Taylor norm of Z−1 is <1/2. Thus the formal normalized quotient W=Y/Z=N_ξ/Z_+^raw has absolute Taylor norm of its positive degrees ≤2 P_N aρ on that same proof radius, by geometric inverse (no physical pure-plus sea chosen). Raw local ξ numerator constant zero, vacuum constant one and degree1 zero (index mod4). Hence exactly
+ [z³]W=[z³]N_ξ−Z_{2,+}[z]N_ξ,
+ [z]N_ξ=[z]Y.
+The two coefficient bounds give [z³]N_ξ≤P_N a(ρ^-2+Z_{2,+}) directly, using original positive complete degree3 coefficient. This is the same bound d70e8ea9 obtained by comparing b20 to Z2+ and retaining its actual residual. Since the common scalar cancels in quotient, this refinement does not require a separate estimate on b20 itself. At sector ν=4,ker4 the exact pure-plus/local-negative derivative still yields (a³/2) p_* Tr(P_xP_-|K0|²), so identical same-law finite charged coefficient bound ∫local inverse² dΠ_+≤P_N(1+Π_+(S_+)). No claim actual p_* pressure lower, boundary/sector probability or grade. If original analytic source for signed-variable quotient not available, keep d70e8ea9 explicit subroster/terminal proof requirement; no result from evaluated real sea alone.
+
+Signed NP.
