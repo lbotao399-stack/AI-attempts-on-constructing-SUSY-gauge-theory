@@ -35,11 +35,13 @@ variable {E₂ W₂ I₂ : Type} [AddCommGroup E₂] [Module ℂ E₂] [AddCommG
     {coupling : E₂ →ₗ[ℂ] N.Space Z →ₗ[ℂ] W₂}
 
 omit [FiniteDimensional ℂ V] in
-theorem PhysicalTests.terminal (h : PhysicalTests N O I neutral d W₀ p out L₀)
+theorem PhysicalTests.from_surface (h : PhysicalTests N O I neutral d W₀ p out L₀)
     (a : ScalarShell b q neutral) (w : SeparatedTests (O.parity N) p L₀)
     (empty : Empty N O p L₀)
     (ref : NativeMeasuredReferencePacket (I:=I₂) (O.parity N) tb shell coupling)
-    (reg : Regulated (O.special N) (N.phi Z) p L₀ W₀)
+    (energy : ∀ b₀ : Interpolation (response p out (compactSpace d W₀ (O.lorentz N) p out)),
+      SurfaceRemainders (O.special N) (cartesianModes d)
+        (reconstructed b₀ ref.law ref.point_act (O.sign N) L₀) (N.phi Z))
     (c : FinitePart) (cal : J.calibrated Z.fields) (ca : CapLift Z.action)
     (hn : point Z.fields (false,s) ^ 2 ≠ 0) :
     ∃ d : ℝ, 0 < d ∧ S.HP d = 0 ∧
@@ -50,7 +52,7 @@ theorem PhysicalTests.terminal (h : PhysicalTests N O I neutral d W₀ p out L�
   have act := reconstructed_action b₀ ref.law ref.point_act (O.sign N) L₀
   have ord := h.angular.ordered b₀ ref.law ref.point_act (O.sign N) (O.special N)
     (N.phi Z) h.contains
-  have su := reg.convert b₀ ref.law ref.point_act (O.sign N) h.angular
+  have su := energy b₀
   let X := h.exclusion.wilson hn a w empty ord act c
   have all := measured_lines (O.special N) (O.multiplet N).current_even ord ref
     w.ward act (w.translation euclideanFlows uniformAngle) ca X su (O.finite N) (O.sign N)
@@ -65,5 +67,21 @@ theorem PhysicalTests.terminal (h : PhysicalTests N O I neutral d W₀ p out L�
   obtain ⟨K,n,Y,col,ray⟩ := all v hv h₀
   exact ⟨(cartesianModes d).expansion,ref.dotted.spin ref.law.weights,p,K,c,n,Y,col,ray⟩
 
+omit [FiniteDimensional ℂ V] in
+theorem PhysicalTests.terminal (h : PhysicalTests N O I neutral d W₀ p out L₀)
+    (a : ScalarShell b q neutral) (w : SeparatedTests (O.parity N) p L₀)
+    (empty : Empty N O p L₀)
+    (ref : NativeMeasuredReferencePacket (I:=I₂) (O.parity N) tb shell coupling)
+    (reg : Regulated (O.special N) (N.phi Z) p L₀ W₀)
+    (c : FinitePart) (cal : J.calibrated Z.fields) (ca : CapLift Z.action)
+    (hn : point Z.fields (false,s) ^ 2 ≠ 0) :
+    ∃ d : ℝ, 0 < d ∧ S.HP d = 0 ∧
+      LinearMap.range (S.cut d).toLinearMap =
+        Submodule.span ℂ ({(Z.fields.vacuum:H)} : Set H) ∧
+      ∀ p ∈ jointSupport S.μ, p = 0 ∨ d^2 ≤ p.1^2-‖p.2‖^2 := by
+  exact h.from_surface a w empty ref
+    (fun b₀ => reg.convert b₀ ref.law ref.point_act (O.sign N) h.angular) c cal ca hn
+
+#print axioms XuGap.SelectedSector.PhysicalTests.from_surface
 #print axioms XuGap.SelectedSector.PhysicalTests.terminal
 end XuGap.SelectedSector
