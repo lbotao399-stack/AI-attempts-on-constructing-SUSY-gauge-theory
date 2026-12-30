@@ -25,7 +25,7 @@ structure Theories (P : Programme) (op : Selection P.R → Moves) (n : Names) (o
   named : Named (withLimit P t) n
   supplied : Action.Supplied (withLimit P t)
 
-/-- The open leaves about one programme, without `MassComparisonO` and `Contact`. A leaf on the functions `G` is asked for all `Words`, a leaf on the limit theories for all `Theories`. -/
+/-- The open leaves about one programme, without `MassComparisonO` and `ContactBounded`. A leaf on the functions `G` is asked for all `Words`, a leaf on the limit theories for all `Theories`. -/
 structure CommonLeaves (P : Programme) (op : Selection P.R → Moves) (D : BoundsSplit.Notes P.tr) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop where
   -- 1. size of correlation functions on the large torus
   filledCells : Ordered.FilledCellsO (o.notes D)
@@ -64,12 +64,12 @@ structure OpenLeaves (P : Programme) (op : Selection P.R → Moves) (D : BoundsS
   -- 1. size of correlation functions on the large torus
   massComparison : Ordered.MassComparisonO o.R o.z (o.notes D)
   -- 2. from the fields of the notes to ordinary polynomials
-  contact : Ordered.Contact D o
+  contact : Ordered.ContactBounded D o
 
-/-- The open leaves about one programme with gluino mass 0. `contactZero` is the clause `zero` of `Ordered.Contact`. -/
+/-- The open leaves about one programme with gluino mass 0. `contactZero` is the clause `zero` of `Ordered.ContactBounded`. -/
 structure MasslessLeaves (P : Programme) (op : Selection P.R → Moves) (D : BoundsSplit.Notes P.tr) (X : Xi.Auxiliary P) (n : Names) (o : Ordered.Fields P) : Prop
     extends CommonLeaves P op D X n o where
   -- 2. from the fields of the notes to ordinary polynomials
-  contactZero : Ordered.ContactIsLower (tr := massless P.tr) D.G D.R D.z (Ordered.atZero o.R0) o.z0
+  contactZero : Ordered.ContactZero D (Ordered.atZero o.R0) o.z0
 
 end LatticeOpen

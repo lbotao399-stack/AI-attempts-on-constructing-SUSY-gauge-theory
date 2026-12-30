@@ -29,7 +29,7 @@ Anyone may take a free one of the open ones. Please write one line with its name
 
 - **`JointSmearing`, `ProductsDense`** are standard facts about Schwartz functions and are not in the notes; upstream proved both in Lean ([#1833](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1833)).
 - `ReflectionPositiveO` (the step from the plane of the note to ours) has only the short argument of [#1913](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1913) (merged, accepted conditionally in #1920).
-- The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `Contact` below joins the two.
+- The notes order the letters of each field, `Final` does not. Six leaves are about ordered fields, their names end in `O`; the leaf `ContactBounded` below joins the two.
 - Most other paper proofs about the lattice are **conditional** on the renormalization group estimates of the November manuscript, which are not proved unconditionally.
 
 ## Possible weaker texts
@@ -105,7 +105,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `ManyFieldsO` | `Ordered/Large` | yes | repaired 2026-12-30 (stated for the fields of the notes at mass 0; for `P.R` it was of no use, see `Chessboard`); attacked again, survived | the statement of Operators Prop. 1; free massless fields: separated supports in the box limit the number of factors | not checked |
 | `SeparatedWordsO` | `Ordered/Large` | yes | survived | free fields; separated words are obtained from ordered ones by rotations and exchange | not checked |
 | `EuclideanWardO` | `Ordered/Large` | yes | survived; the review had also the clause that total variations vanish, which is now proved (`total_of_chargeAction`); needs zero vacuum energy | on paper: three free vector multiplets, where the current is nonzero and its flux around a field is one unit; a cutoff function exists for every separated word (Lean) | not checked |
-| `Contact` | `Ordered/Root` | yes | **refuted, then repaired 2026-12-30**: for labels outside `D.G` the scalar `D.z` is free, so no bound can hold there. It now speaks about labels in `D.G` only, which is all that `plain_of_ordered` needs; the scalar condition holds in the whole box. Second attack: the leaf fails for other scalars `D.z` that satisfy `Renorm`, so `D` and `o` must be the two sets of fields of the notes, chosen together; for them the order of the quantifiers is that of #1910 Theorem 2 A | with equal scalars both sides agree up to dimension 6, where a field has no contact inside | not checked |
+| `ContactBounded` | `Ordered/Root` | yes | It is now asked in the weaker form `ContactBounded` (2026-12-30): at mass 0 the number `r` of derivatives may depend on the number of fields; for the words of `FilledCells` it may not grow with the period, and the error is at most 1. `Contact` implies it (`Contact.weaken`). The attacks were on the stronger `Contact`: **refuted, then repaired 2026-12-30**: for labels outside `D.G` the scalar `D.z` is free, so no bound can hold there. It now speaks about labels in `D.G` only, which is all that `plain_of_ordered` needs; the scalar condition holds in the whole box. Second attack: the leaf fails for other scalars `D.z` that satisfy `Renorm`, so `D` and `o` must be the two sets of fields of the notes, chosen together; for them the order of the quantifiers is that of #1910 Theorem 2 A | with equal scalars both sides agree up to dimension 6, where a field has no contact inside | not checked |
 | `SeamTranslation` | `Seam` | yes | true: proved in Lean from `Grid D` alone, by upstream (#1832) and again by the reviewer; it is the only step that was missing for `Chessboard` | Lean model with nonzero fields (`Checks/SeamModel.lean`) | none: No existential. |
 | `ReflectedIntegral` | `SameLimit` | yes | survived; numerical test of the full integrand for `n = 2, 3, 4`, all axes, words of 2 and 4 gluinos across the seam | true for every trajectory: change of variables in the links and in the gluino with determinant 1 | none: No existential. |
 | `PointFunctions` | `FieldNodes` | yes | survived; the note assumes zero vacuum energy, now a premise (`Energy.Choice`) | nonzero two-dimensional model of `Axioms` and the reconstruction (Lean, `model_axioms`, `modelSpace`) | none: The point functions G are data of Euclid, fixed almost everywhere by the limit s.S. |
@@ -210,7 +210,7 @@ physical length at most `L`, by a constant to the power of the number of cells, 
 - *What stays of `VacuumLower`* for the scalar `u` of the notes: the trace estimate compares the vacuum with the positive integral `Z_a`; a lower bound
   `Z_a ≥ exp(u - C cells)` is a separate statement. It is easier in one point: the integrand of `Z_a` is positive and has no zero modes.
 
-The names with `O` are about the ordered fields of the notes; the plain versions without `O` follow from them and `Ordered.Contact` (`Ordered/Root.lean`, `plain_of_ordered`).
+The names with `O` are about the ordered fields of the notes; the plain versions without `O` follow from them and `Ordered.ContactBounded` (`Ordered/Root.lean`, `plain_of_ordered`).
 
 The estimates behind B4 to B7, one by one: `INPUTS.md`. B5 is no longer a leaf: for a free `u` it is empty (`Model.vacuumLower_free`), and the two steps for some `u` say the same as `FilledCells` (`Model.filled_iff`).
 
@@ -229,19 +229,21 @@ Proved: a map can be made to commute exactly with the four lattice reflections a
 and `plus`: at mass zero the label of the plus bilinear goes to `X.Z` times the bare bilinear (MG Twisted pair (2), "the exact identity"). The older route by one prescription for each highest dimension is no longer used, so
 no leaf depends on a definition of these prescriptions. `ReflectedIntegral` is used only to show that the reflection of a null field is null.
 
-### `Contact`: from the ordered fields of the notes to ordinary polynomials
+### `ContactBounded`: from the ordered fields of the notes to ordinary polynomials
 
 **The gap.** The notes order each field by itself: they remove the contractions between two gluinos of one field. `Final` uses the plain polynomial. The two differ by
 contractions, which depend on the link field from dimension 7 on.
 
 **How the leaves treat it.** Six leaves about the large torus are stated for the ordered fields, as in the notes: `FilledCellsO`, `ReflectionPositiveO`, `MassComparisonO`, `ManyFieldsO`, `SeparatedWordsO`,
-`EuclideanWardO`. One leaf, `Contact`, says that plain and ordered words have the same cutoff limit at each fixed period, at both masses. `plain_of_ordered` proves the plain versions from
+`EuclideanWardO`. One leaf, `ContactBounded`, says that plain and ordered words have the same cutoff limit at each fixed period, at both masses. `plain_of_ordered` proves the plain versions from
 these seven. The leaves about limits speak about the limit functions only, so they do not see the difference.
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `Contact` | words of the plain fields `P.R`, `D.R` minus words of the ordered fields tend to 0 with the cutoff, at a fixed period, uniformly in the tests, for labels in `D.G` | #1884 Theorem 3 (12), merged with [#1896](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1896), accepted conditionally on the marked estimates of November; without cells: [#1910](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1910) Theorem 2, part A (merged, accepted conditionally in #1916); positive mass: #1884 §5, conditional on D01 | `plus_contact` (one identity for the inverse of the overlap operator) | Lean; the estimates | upstream |
+| `ContactBounded` | words of the plain fields `P.R`, `D.R` minus words of the ordered fields tend to 0 with the cutoff, at a fixed period, uniformly in the tests, for labels in `D.G` | #1884 Theorem 3 (12), merged with [#1896](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1896), accepted conditionally on the marked estimates of November; without cells: [#1910](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1910) Theorem 2, part A (merged, accepted conditionally in #1916); positive mass: #1884 §5, conditional on D01 | `plus_contact` (one identity for the inverse of the overlap operator) | Lean; the estimates | upstream |
 
+- *The averaged scalar.* It is now asked in the weaker form `ContactBounded` (2026-12-30): at mass 0 the number `r` of derivatives may depend on the number of fields; for the words of `FilledCells` it may not grow with the period, and the error is at most 1. `Contact` implies it (`Contact.weaken`). Reason: the scalars of the notes are averaged over translations (OA Schedule translations §2); the paper argument for the averaged scalar is a comment on #1686 (2026-12-30), not a note yet. It needs the
+  translation rule of the plain scalar for the lower part of the field, which #1884 does not write out.
 - *The small torus.* `PeriodicBound`, `PeriodicLimits`, `NullInP` stay about plain fields. #1910 Theorem 2 (merged, accepted conditionally in #1916) proves that there plain and ordered words have the same limits as well.
 - *One choice.* `OneMap.exists_levels` proves that the plain and the ordered map can be made together: covariant, for all dimensions, with the same splitting of the labels.
 - *Marked arrays:* `overlap_order_marks_dec26.md`, Propositions 1 and 2, cover arrays of each fixed order.
@@ -378,7 +380,7 @@ A is the large antiperiodic torus with the mass and the renormalization `P.R`. P
 flux, mass 0 and the renormalization `X.R0`. `X.Z` is the scalar in front of the bare plus bilinear.
 `OA` is `n1/research/overlap_adjoint_20261205`, `MG` is `n1/research/mass_gap_20261227`. Notes: MG Twisted pair (`gap_twisted_pair_dec27.md`,
 blob 0f4334c0), MG Periodic functional (`gap_periodic_functional_dec27.md`, blob 5b97cfa5), MG Nonvanishing.
-`TwoPointIsXi` is proved (`Pair.twoPointIsXi` in `XiPair.lean`) and has no leaf. No leaf compares the masses of A here: `MassZero` is proved from `MassComparisonO` and `Contact`
+`TwoPointIsXi` is proved (`Pair.twoPointIsXi` in `XiPair.lean`) and has no leaf. No leaf compares the masses of A here: `MassZero` is proved from `MassComparisonO` and `ContactBounded`
 (`Ordered.near_massZero`, `Ordered.massZero_of_near`). No leaf speaks about the bare plus bilinear beside renormalized fields: by MG Twisted pair (2) the bilinear times `X.Z` **is** the field of one label, exactly, on each lattice.
 This is the clause `plus` of the choice `OneMap.Renorm`, and `Xi.pair_of_exact` proves that the pair of bilinears is the pair of this field in P.
 

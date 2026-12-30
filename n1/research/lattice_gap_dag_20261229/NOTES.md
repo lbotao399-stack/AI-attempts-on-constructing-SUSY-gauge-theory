@@ -36,6 +36,8 @@
 - **The same question for the other data.** `ReflectionPositive` needs that the scalar of a reflected field is the complex conjugate
   (`ScalarReflection`; `mean_reflection_of_positive` shows what the leaf forces). A bound of words needs a scalar near the mean value (`ScalarCentred`). Both are now
   parts of `Renorm`. The scalar of `P.R` in `MassComparison` was free too; it is now `tiedScalar`.
+- **`Contact` in a weaker form, 2026-12-30.** It is now asked in the weaker form `ContactBounded` (2026-12-30): at mass 0 the number `r` of derivatives may depend on the number of fields; for the words of `FilledCells` it may not grow with the period, and the error is at most 1. `Contact` implies it (`Contact.weaken`). With one `r` for each set of labels the paper argument for the averaged scalar does not go through if a word is one group.
+  The old names `massComparison_of_ordered` and `manyFields_of_ordered` keep their types, because merged packages use them; the roots use `massComparison_of_words` and `manyFields_of_words`.
 - **Two texts that were false, found by the attacks of 2026-12-30.** (1) `Contact` spoke about all labels, but `Renorm` fixes the scalar `D.z` only for labels in `D.G`; for other labels it may be anything. The
   leaf now has the guard `V ∈ D.G`, and `ScalarCentred` holds in the whole box, with a number of derivatives that depends on the field only, because `Contact` speaks about tests in the whole box. (2) `FluxFormula` fixed
   the box before the test function `h`. With `h = 1` on the whole box its derivative vanishes on every site, so the flux is 0 and `κ e = 0`. The test functions are now fixed before the period, as in `BoxFlux`, which did not have this error.

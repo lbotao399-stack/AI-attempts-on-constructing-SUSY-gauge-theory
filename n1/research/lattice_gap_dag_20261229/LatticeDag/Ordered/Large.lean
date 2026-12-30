@@ -56,7 +56,8 @@ theorem prod_mono {f g : Mark → ℝ} : ∀ w : Word, (∀ p ∈ w, 0 ≤ f p �
     simp only [List.map_cons, List.prod_cons]
     exact ⟨mul_nonneg c a, mul_le_mul d b a (c.trans d)⟩
 
-theorem manyFields_of_ordered {D : Notes tr} {R z} (h0 : ∀ i N V, z i N V 0 = 0) (hc : ContactIsLower (tr := massless tr) D.G R z D.R D.z)
+/-- `ManyFields` from the bridge for words of bounded length. -/
+theorem manyFields_of_words {D : Notes tr} {R z} (h0 : ∀ i N V, z i N V 0 = 0) (hc : ContactIsLowerN (tr := massless tr) D.G R z D.R D.z)
     (h : ManyFieldsO D) : FieldNodes.ManyFields (swap D R z) := by
   intro A hA
   obtain ⟨C, K, r, h⟩ := h A hA
@@ -100,6 +101,9 @@ theorem manyFields_of_ordered {D : Notes tr} {R z} (h0 : ∀ i N V, z i N V 0 = 
   linarith
 
 /-! ## Each fixed word is bounded -/
+
+theorem manyFields_of_ordered {D : Notes tr} {R z} (h0 : ∀ i N V, z i N V 0 = 0) (hc : ContactIsLower (tr := massless tr) D.G R z D.R D.z)
+    (h : ManyFieldsO D) : FieldNodes.ManyFields (swap D R z) := manyFields_of_words h0 hc.bounded h
 
 theorem bounded_many {D : Notes tr} (h : FieldNodes.ManyFields D) : WordsBounded (massless tr) D.G (wordVal D.R D.z) := by
   classical

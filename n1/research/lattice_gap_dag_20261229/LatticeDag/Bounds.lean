@@ -757,7 +757,7 @@ def GridTranslation (D : Notes tr) : Prop :=
         wordVal D.R D.z i N w
 
 /-- **Inner node.** Reflection positivity in the cutoff limit for plain fields: `Ordered.ReflectionPositiveO`.
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.reflectionPositive_of_ordered`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.reflectionPositive_of_ordered`). -/
 def ReflectionPositive (D : Notes tr) : Prop :=
   ∀ᶠ i in atTop, ∀ (μ : Fin 4) (δ : ℝ), 0 < δ → ∀ (n : ℕ) (w : Fin n → Word),
     (∀ s, (∀ p ∈ w s, p.1 ∈ D.G) ∧ Inside tr i δ (w s) ∧ (∀ p ∈ w s, ∀ x ∈ tsupport p.2, δ ≤ x μ) ∧
@@ -792,7 +792,7 @@ def FilledNumerator (D : Notes tr) (u : ℕ → ℕ → ℝ) : Prop :=
 
 /-- **Inner node.** The comparison of the masses for plain fields: `Ordered.MassComparisonO`. It is proved if `tr` has mass 0 and `R` is the renormalization of the notes
 (`massComparison_zero`).
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.massComparison_of_ordered`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.massComparison_of_words`). -/
 def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test → ℂ) (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k : ℕ) (ρ ε : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < ε → ∃ r : ℕ, ∀ᶠ i in atTop, ∀ η : ℝ, 0 < η →
     ∀ᶠ N in atTop, ∀ w : Word, UnitWord 𝓥 k r ε (Metric.closedBall 0 ρ) w →
@@ -801,7 +801,7 @@ def MassComparison (R : Renormalization tr) (z : ℕ → ℕ → Label → Test 
 /-! ## Division by the vacuum -/
 
 /-- **Inner node.** The bound of the filled torus for plain fields: `Ordered.FilledCellsO` with `D.R`, `D.z`, plain.
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.filledCells_of_ordered`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.filledCells_of_ordered`). -/
 def FilledCells (D : Notes tr) : Prop :=
   ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ D.G) → 0 < m → 0 < δ → ∃ (K : ℝ) (r : ℕ), 1 ≤ K ∧
     ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * D.a₀) → ∀ᶠ N in atTop, ∀ w : Word,

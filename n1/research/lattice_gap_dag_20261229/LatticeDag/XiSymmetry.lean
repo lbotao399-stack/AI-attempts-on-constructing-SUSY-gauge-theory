@@ -298,7 +298,7 @@ theorem eq_of_tiny {F G : ℕ → ℕ → ℂ} {c c' : ℂ} (h : IterLim F c) (h
 /-! ## Leaves -/
 
 /-- **Inner node.** Lattice words with separated supports and the point functions, for plain fields: `Ordered.SeparatedWordsO`.
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.separatedWords_of_ordered`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.separatedWords_of_ordered`). -/
 def SeparatedWords (P : Programme) (E : Euclid P) : Prop :=
   ∀ (s : Selection P.R) (k : ℕ) (V : Fin k → Label) (f : Fin k → Test), Sp f →
     Tiny fun i N => P.R.corr (s.p i) (s.c N) V f - ∫ x : Fin k → E4, E.G s k x V * ∏ j, f j (x j)
@@ -311,7 +311,7 @@ def Ward (T : Theory) (ω : Word T.L → ℂ) (J : Fin 4 → T.L) (δ : Module.E
     ∑ μ, ω ((J μ, partialT μ F) :: (V, g) :: l) = ω ((δ V, g) :: l)
 
 /-- **Inner node.** The flux of each supercurrent around one field, for the limits of plain words: equivalent to `Ordered.EuclideanWardO`.
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.euclideanWard_iff`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.euclideanWard_iff`). -/
 def EuclideanWard (P : Programme) : Prop :=
   ∀ s : Selection P.R, Surjective (P.limit s).read → EnergyZero (P.limit s).T → ∀ (q e : ℕ → ℕ) (ω : Word (P.limit s).T.L → ℂ), StrictMono q →
     StrictMono e → IsLimitA s q e ω → ∀ α,

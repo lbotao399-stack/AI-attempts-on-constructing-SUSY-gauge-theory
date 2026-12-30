@@ -31,13 +31,13 @@ variable {P : Programme}
 
 /-- The three estimates for the plain fields, from the ordered ones. No statement about limits is used. -/
 theorem bounds_of_ordered {P : Programme} {X : Xi.Auxiliary P} {D : Notes P.tr} {o : Ordered.Fields P} (renorm : OneMap.Renorm X D) (bounds : BoundsLeaves D)
-    (contact : Ordered.Contact D o) (filled : Ordered.FilledCellsO (o.notes D)) (reflection : Ordered.ReflectionPositiveO (o.notes D))
+    (contact : Ordered.ContactBounded D o) (filled : Ordered.FilledCellsO (o.notes D)) (reflection : Ordered.ReflectionPositiveO (o.notes D))
     (mass : Ordered.MassComparisonO o.R o.z (o.notes D)) : BoundsSplit.Leaves P.R (tiedScalar P.R D) D := by
   have hC := renorm.conventions
   exact ⟨bounds.grid, hC, gridTranslation_of_raw bounds.translation renorm.shift.translation,
-    Ordered.reflectionPositive_of_ordered (D := o.notes D) (fun μ V hV => by obtain ⟨S, h1, h2, h3⟩ := hC.orbit V hV; exact h2 _ (h3 μ V h1)) contact.zero reflection,
-    Ordered.filledCells_of_ordered (D := o.notes D) bounds.grid.pos contact.zero filled,
-    Ordered.massComparison_of_ordered (D := o.notes D) contact.massive contact.zero mass⟩
+    Ordered.reflectionPositive_of_ordered (D := o.notes D) (fun μ V hV => by obtain ⟨S, h1, h2, h3⟩ := hC.orbit V hV; exact h2 _ (h3 μ V h1)) contact.zero.words reflection,
+    Ordered.filledCells_of_ordered (D := o.notes D) contact.zero.filled filled,
+    Ordered.massComparison_of_words (D := o.notes D) contact.massive contact.zero.words mass⟩
 
 /-- The new closed leaves. -/
 structure SmallClosed : Prop where
@@ -64,7 +64,7 @@ structure SmallLattice (P : Programme) (op : Selection P.R → Moves) (D : Notes
   list : ListConditions n
   -- words on the large torus
   translation : GridTranslation D.raw
-  contact : Ordered.Contact D o
+  contact : Ordered.ContactBounded D o
   filled : Ordered.FilledCellsO (o.notes D)
   reflection : Ordered.ReflectionPositiveO (o.notes D)
   many : Ordered.ManyFieldsO (o.notes D)
@@ -119,7 +119,7 @@ theorem renorm_withLimit {D : Notes P.tr} {X : Xi.Auxiliary P} (h : OneMap.Renor
 /-- `P.limit` is not used in `SmallLattice`. -/
 theorem SmallLattice.withLimit {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : SmallLattice P op D X n o)
     (l : Selection P.R → Mixture) : SmallLattice (NameList.withLimit P l) op D (auxOf X l) n (fieldsOf o l) :=
-  { renorm := renorm_withLimit h.renorm l, list := h.list, translation := h.translation, contact := ⟨h.contact.massive, h.contact.zero⟩, filled := h.filled, reflection := h.reflection, many := h.many
+  { renorm := renorm_withLimit h.renorm l, list := h.list, translation := h.translation, contact := ⟨h.contact.massive, ⟨h.contact.zero.words, h.contact.zero.filled⟩⟩, filled := h.filled, reflection := h.reflection, many := h.many
     mass := h.mass, seam := h.seam, mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux, ward := h.ward, pair := h.pair, periodic := h.periodic
     shift := h.shift }
 
@@ -142,7 +142,7 @@ theorem functions {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxili
   obtain ⟨G, sw, sm, co⟩ := words_of_rotation (opsOf op) l.renorm.fields (wordRotation_of_ordered near (l.rotation choice box)) (l.kernel choice box)
   refine ⟨G, separatedWordsO near sw, sm, fun p => ?_⟩
   have hC := l.renorm.conventions
-  have many : ManyFields D := Ordered.manyFields_of_ordered (D := o.notes D) (fun i N V => (hC.linear i N V).map_zero) l.contact.zero l.many
+  have many : ManyFields D := Ordered.manyFields_of_words (D := o.notes D) (fun i N V => (hC.linear i N V).map_zero) l.contact.zero.words l.many
   have hs : SeamTranslation D := seamTranslation_of_raw g l.seam l.renorm.shift.translation
   have hθ : ∀ V, D.θ 0 (Symmetry.lpar V) = Symmetry.lpar (D.θ 0 V) := fun V => by
     rw [l.renorm.reflection, l.renorm.reflection, Symmetry.lrefl_lpar]

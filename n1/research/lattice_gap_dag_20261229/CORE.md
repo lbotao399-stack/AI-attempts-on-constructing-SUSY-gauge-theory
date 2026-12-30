@@ -17,7 +17,7 @@ Row 1 comes first, the cited proofs of most other rows use it.
 |---|---|---|---|
 | 1 | Local size: the fields in one cell have a bounded weight, uniformly in cutoff and period, however many cells are filled (renormalization group, U03, U04) | `FilledCellsO`, `ManyFieldsO`; at a fixed small volume `PeriodicBound` | OA Schedule limits §3 (6), §4 (8); Schedule operators, Proposition 1 (11) |
 | 2 | The gluino mass term is small on every scale | `MassComparisonO` | #1628, `products.md` §4 (4) |
-| 3 | A contraction inside one field goes to 0 against the renormalized field | `Contact` | #1884 Theorem 3; #1910 Theorem 2 |
+| 3 | A contraction inside one field goes to 0 against the renormalized field | `ContactBounded` | #1884 Theorem 3; #1910 Theorem 2 |
 | 4 | The lattice equations and derivatives of the fields hold up to a remainder that goes to 0, with the same coefficients on both tori | `Derivatives`, `FieldEquations`, `NullInP` | OA Schedule field equations, Theorem 1 (15); Schedule derivatives (2), (8); #1905 |
 | 5 | The lattice axes are irrelevant in the limit | `Rotations` | OA Schedule rotations, Theorem 3 |
 | 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` (smaller: `WardBesideHalf`, `OuterDecayHalf`, `FluxFormulaHalf`) | OA Schedule symmetry, Lemma 1, Theorems 1, 2 (a); Vacuum energy, Lemma 4 |
@@ -59,7 +59,7 @@ The 26 leaves one by one, grouped by subject:
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `Contact` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G` | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
+| `ContactBounded` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G`; at mass 0 the number of derivatives may depend on the number of fields, except for the words of `FilledCells` | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
 
 ## 3. The fields: derivatives, field equations, rotations
 

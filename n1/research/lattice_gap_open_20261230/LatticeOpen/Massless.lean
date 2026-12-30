@@ -4,7 +4,7 @@ import LatticeOpen.Final
 # `Final` from the open leaves at gluino mass 0
 
 A `Trajectory` may have gluino mass exactly 0 on each lattice, as in the notes and in the article [#2008]. Then one set of fields serves twice, as the fields of the
-programme and as the fields of the notes at mass 0. So `MassComparisonO` compares a word with itself, and the clause `massive` of `Contact` is the clause `zero`.
+programme and as the fields of the notes at mass 0. So `MassComparisonO` compares a word with itself, and the clause `massive` of `ContactBounded` follows from the clause `zero`.
 -/
 
 noncomputable section
@@ -61,11 +61,11 @@ theorem Massless.massComparison (h : Massless P D o) : Ordered.MassComparisonO o
     rw [h.ordered, h.scalar]; exact wordO_atZero h.mass o.R0 o.z0 i N w
   rw [e, sub_self, norm_zero]; exact hη.le
 
-/-- At mass 0 the leaf `Contact` is its clause `zero`. -/
-theorem Massless.contact (h : Massless P D o) (c : Ordered.ContactIsLower (tr := massless P.tr) D.G D.R D.z (atZero o.R0) o.z0) : Ordered.Contact D o := by
+/-- At mass 0 the leaf `ContactBounded` is its clause `zero`. -/
+theorem Massless.contact (h : Massless P D o) (c : Ordered.ContactZero D (atZero o.R0) o.z0) : Ordered.ContactBounded D o := by
   refine ⟨?_, c⟩
   have e : atZero P.R = D.R := Ordered.atZero_eq h.plain
-  obtain ⟨r, c⟩ := c.bounded
+  obtain ⟨r, c⟩ := c.words
   rw [tiedScalar_massless h.mass e (LatticeMap.vacuumNonzero P), h.ordered, h.scalar]
   refine ⟨r, c.mono fun i c 𝓥 k δ M η a b d => (c 𝓥 k δ M η a b d).mono fun N c w hw => ?_⟩
   have := c w ⟨hw.len, hw.label, hw.inside, hw.norm, hw.sep⟩
@@ -79,7 +79,7 @@ theorem OpenLeaves.massless (h : OpenLeaves P op D X n o) : MasslessLeaves P op 
   { h.toCommonLeaves with contactZero := h.contact.zero }
 
 /-- **`Final` from the open leaves, for gluino mass 0.** The trajectory has gluino mass exactly 0 on each lattice, as in the notes and in the article [#2008]. Compared with `final_of_open`
-the leaf `MassComparisonO` and the clause `massive` of `Contact` are gone, the other leaves are the same propositions, and `rest` has one more choice, `Massless`. A construction that keeps a
+the leaf `MassComparisonO` and the clause `massive` of `ContactBounded` are gone, the other leaves are the same propositions, and `rest` has one more choice, `Massless`. A construction that keeps a
 residual gluino mass uses `final_of_open`. -/
 theorem final_of_massless {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
     (hI : fam.lo + C₁ < fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : Energy.FamilyEstimates S l K C₁) {Q : ℕ → ℝ → Prop}

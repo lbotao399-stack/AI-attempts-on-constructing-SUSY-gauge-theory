@@ -15,7 +15,7 @@ elab "#open_leaves" : command => do
       unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
       unless group.isEmpty do
         for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"open {group} {f}"
-  if (← getConstInfo ``LatticeOpen.final_of_massless).type.getUsedConstants.any fun c => c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+  if (← getConstInfo ``LatticeOpen.final_of_massless).type.getUsedConstants.any fun c => c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.ContactBounded then
     throwError "final_of_massless mentions a leaf about positive mass"
 
 #open_leaves

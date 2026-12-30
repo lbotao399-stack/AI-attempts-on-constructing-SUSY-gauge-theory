@@ -60,7 +60,7 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `FluxFormulaHalf` | `SmallLattice.flux` (`final_of_small`; gives `FluxFormula`) | `Energy.FluxFormulaHalf D n` | none |
 | `LinearDilation` | `SmallClosed.dilation` (`final_of_small`; with `ExpansionBound` and `StressWard` it gives what the root used of `DilationFluxHalf`) | `Flow.LinearDilation` | none |
 | `TotalFromCharge` | `SmallClosed.total` (`final_of_small`; with `WardAtRealTime` it gives what the root used of `TotalVariationHalf`) | `Action.TotalFromCharge` | none |
-| `Contact` | `ProgrammePart.contact` | `Ordered.Contact D o` | none |
+| `ContactBounded` | `ProgrammePart.contact` | `Ordered.ContactBounded D o` | none |
 | `SpinTable` | `RingLeaves.spins` | `Ring.SpinTable P` | none |
 | `SquareNotClosed` | `RingLeaves.square` | `Ring.SquareNotClosed P` | none |
 | `InfinitesimalExact` | `RingLeaves.infinitesimal` | `Ring.InfinitesimalExact P` | none |

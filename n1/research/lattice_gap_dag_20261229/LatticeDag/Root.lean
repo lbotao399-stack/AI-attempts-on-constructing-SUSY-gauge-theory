@@ -42,7 +42,7 @@ each dimension are normalized at an own small scale, chosen before the selection
 And there is one trajectory `P.tr`: its couplings and periods must serve `Grid`, the zero vacuum energy and the leaves about `ξ` together.
 
 The notes order the letters of each field; `Final` has plain polynomials. The six leaves of `Ordered.Leaves` are about the ordered fields `o` of the notes, and the leaf
-`Ordered.Contact` carries them to `P.R`, `D.R` (`Ordered.plain_of_ordered`). `OneMap.exists_levels`: the plain and the ordered map can be chosen together.
+`Ordered.ContactBounded` carries them to `P.R`, `D.R` (`Ordered.plain_of_ordered`). `OneMap.exists_levels`: the plain and the ordered map can be chosen together.
 -/
 
 open LatticeGap
@@ -127,7 +127,7 @@ theorem final_of_leaves (P : Programme) (E : FieldNodes.Euclid P)
     (choice : Energy.Choice P.tr) (named : FieldNodes.Named P n) (name : Xi.PlusName n) (oddNames : Energy.OddNames n) (flux : Energy.FluxFormula D n) (cons : Energy.ConservedBeside P n) (real : Energy.FluxAtRealTime)
     (wardReal : ChargeWitness.WardAtRealTime)
     (c : ChargeLeaves P) (r : RingLeaves P) (average : Ring.AverageClosed) (X : Xi.Auxiliary P) (x : XiLeaves P E X)
-    (renorm : OneMap.Renorm X D) (o : Ordered.Fields P) (contact : Ordered.Contact D o) (ordered : Ordered.Leaves X D E n o) : Final := by
+    (renorm : OneMap.Renorm X D) (o : Ordered.Fields P) (contact : Ordered.ContactBounded D o) (ordered : Ordered.Leaves X D E n o) : Final := by
   have plain := Ordered.plain_of_ordered renorm bounds.grid.pos contact ordered
   have b : BoundsSplit.Leaves P.R (BoundsSplit.tiedScalar P.R D) D :=
     ⟨bounds.grid, renorm.conventions, BoundsSplit.gridTranslation_of_raw bounds.translation renorm.shift.translation, plain.reflection, plain.filled, plain.mass⟩
@@ -190,7 +190,7 @@ structure ClosedPart : Prop where
 structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (D : BoundsSplit.Notes P.tr)
     (X : Xi.Auxiliary P) (n : FieldNodes.Names) (o : Ordered.Fields P) : Prop where
   renorm : OneMap.Renorm X D
-  contact : Ordered.Contact D o
+  contact : Ordered.ContactBounded D o
   ordered : Ordered.Leaves X D E n o
   bounds : BoundsLeaves D
   fields : FieldLeaves P E D n

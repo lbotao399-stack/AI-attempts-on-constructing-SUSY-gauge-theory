@@ -162,14 +162,14 @@ theorem separatedWordsO {R' : Renormalization P.tr} {E : Euclid P} (h : Ordered.
   rw [Xi.corrA_ofFn]; ring
 
 /-- `Near` from the leaves that `Ordered.plain_of_ordered` uses for it. The proof is a part of that theorem; the leaves about words are not used. -/
-theorem near_of_ordered {X : Xi.Auxiliary P} {D : Notes P.tr} {o : Ordered.Fields P} (h : OneMap.Renorm X D) (b : Ordered.Contact D o)
+theorem near_of_ordered {X : Xi.Auxiliary P} {D : Notes P.tr} {o : Ordered.Fields P} (h : OneMap.Renorm X D) (b : Ordered.ContactBounded D o)
     (many : Ordered.ManyFieldsO (o.notes D)) (mass : Ordered.MassComparisonO o.R o.z (o.notes D)) :
     Ordered.Near P.tr (Xi.corrA P.R) (Ordered.corrAO o.R) := by
   have hC := h.conventions
   have hz : ∀ i N V, D.z i N V 0 = 0 := fun i N V => (hC.linear i N V).map_zero
   have hs := fun i N V (c : ℂ) f => (hC.linear i N V).map_smul c f
-  have many : FieldNodes.ManyFields D := Ordered.manyFields_of_ordered (D := o.notes D) hz b.zero many
-  have mass : MassComparison P.R (tiedScalar P.R D) D := Ordered.massComparison_of_ordered (D := o.notes D) b.massive b.zero mass
+  have many : FieldNodes.ManyFields D := Ordered.manyFields_of_words (D := o.notes D) hz b.zero.words many
+  have mass : MassComparison P.R (tiedScalar P.R D) D := Ordered.massComparison_of_words (D := o.notes D) b.massive b.zero.words mass
   exact Ordered.near_mean (LatticeMap.vacuumNonzero P) hC.span b.massive (Ordered.bounded_mass (Ordered.tiedScalar_smul P.R D hs) hs mass (Ordered.bounded_many many))
 
 /-- **Three present leaves from two core leaves.** There are functions `G` with `SeparatedWordsO`, `PointFunctions` and the clause `covariant` of `Rotations`.

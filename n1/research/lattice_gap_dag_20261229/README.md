@@ -44,7 +44,7 @@ the ordered fields, is proved here (`exists_levels`).
 | `XiPair.lean`, `XiTransfer.lean` | `XiNonzero`: from the small torus to `ξ` |
 | `FreeLevel.lean` | the leaf `FreeLimitLevel`, short distance in the form of the notes. **Proved**: it gives `FreeLimit` by integration by parts, and is equivalent to it given the other field leaves |
 | `PlusName.lean` | the condition `PlusName` on the list of names; **proved**: with it `φ` is the plus field |
-| `Ordered/` | the notes order the letters of each field, `Final` does not. Six leaves for ordered fields and the bridge `Contact`; **proved**: they give the plain versions (`plain_of_ordered`), both maps can be chosen together (`Levels.lean`), and `MassZero` follows (`MassZero.lean`) |
+| `Ordered/` | the notes order the letters of each field, `Final` does not. Six leaves for ordered fields and the bridge `ContactBounded`; **proved**: they give the plain versions (`plain_of_ordered`), both maps can be chosen together (`Levels.lean`), and `MassZero` follows (`MassZero.lean`) |
 | `Witness/` | **proved**: `ChargeWitness`, from the Euclidean flux of the currents and the closed leaf `WardAtRealTime` |
 | `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
 | `Energy.lean` | `VacuumEnergyZero`, from the choices `Choice`, `Named` and three leaves |

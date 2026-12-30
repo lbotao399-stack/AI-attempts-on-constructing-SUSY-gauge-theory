@@ -35,7 +35,7 @@ theorem facts_of_words (choice : Energy.Choice P.tr) (g : BoundsSplit.Grid D) (l
   have box := Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux)
   have near := near_of_ordered l.renorm l.contact l.many l.mass
   have hC := l.renorm.conventions
-  have many : ManyFields D := Ordered.manyFields_of_ordered (D := o.notes D) (fun i N V => (hC.linear i N V).map_zero) l.contact.zero l.many
+  have many : ManyFields D := Ordered.manyFields_of_words (D := o.notes D) (fun i N V => (hC.linear i N V).map_zero) l.contact.zero.words l.many
   have hs : SeamTranslation D := seamTranslation_of_raw g l.seam l.renorm.shift.translation
   have hθ : ∀ V, D.θ 0 (Symmetry.lpar V) = Symmetry.lpar (D.θ 0 V) := fun V => by
     rw [l.renorm.reflection, l.renorm.reflection, Symmetry.lrefl_lpar]

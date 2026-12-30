@@ -14,7 +14,7 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 | Group | Open leaves |
 |---|---|
 | 1. Size of correlation functions on the large torus | `FilledCellsO`, `ManyFieldsO`, `ReflectionPositiveO` |
-| 2. Ordinary polynomials | the clause `zero` of `Contact` (`contactZero`) |
+| 2. Ordinary polynomials | the clause `zero` of `ContactBounded` (`contactZero`) |
 | 3. Derivatives, field equations, rotations | `Derivatives`, `FieldEquations`, `WordRotationO`, `RotationsOnLabels` |
 | 4. The vacuum energy is zero | `PartitionBound`, `OnePoint`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `CouplingShift`, `EnergyGrowth`, `EnergyNonneg`, `FluxFormulaHalf` |
 | 5. Short distances | `FreeLimitLevel`, `SectorFreeLimit`, `ShortDistanceFrame`, `RunningWitness`, `ExpansionBound` |
@@ -23,7 +23,7 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 
 The gluino mass is exactly 0 on each lattice here, as in the notes and in the article #2008 (the choice `Massless`, which can always be made: `massless_atMassZero`).
 
-**The second theorem, `LatticeOpen.final_of_open`** (`LatticeOpen/Final.lean`), has the same conclusion and allows a small positive gluino mass. It has 34 open leaves: `Contact` with both clauses in place of
+**The second theorem, `LatticeOpen.final_of_open`** (`LatticeOpen/Final.lean`), has the same conclusion and allows a small positive gluino mass. It has 34 open leaves: `ContactBounded` with both clauses in place of
 `contactZero`, and `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 34.
 
 `ChargesAct`, a leaf of the DAG package, is no hypothesis here: it follows from `ShortDistanceFrame`, which says that the charges tend to the free ones at short distance (`LatticeOpen/Act.lean`).
@@ -90,11 +90,12 @@ OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are pap
 | `AveragedRenorm.odd` (kind `choice`) | the coefficients `k` of the scalar are 0 for odd labels | OA Schedule products §4 |
 | `AveragedRenorm.mirror` (kind `choice`) | reflecting the label conjugates the coefficients, with the sign of the derivatives | OA Schedule translations §4, Schedule reflection (13), (14) |
 
-**The last three rows belong together.** The kind `choice` of `odd` and `mirror` only says that some `k` satisfies them, for example `k = 0`. The leaves (only `contactZero`, or `Contact` with a small mass, contains `D.z`) and `centred` are meant for the SAME `k`: the coefficients of the notes.
+**The last three rows belong together.** The kind `choice` of `odd` and `mirror` only says that some `k` satisfies them, for example `k = 0`. The leaves (only `contactZero`, or `ContactBounded` with a small mass, contains `D.z`) and `centred` are meant for the SAME `k`: the coefficients of the notes.
 For these the two rules have the paper sources above and no Lean proof. That the scalar of the notes has the form of `AveragedRenorm.scalar` is a reading of OA Schedule translations §2 and Schedule products §4, also on paper only.
 
-**`contactZero` and the averaged scalar.** Its paper proof (#1884) is written with the scalar of Schedule products, before the average. The author of #1884 gave a short argument on #1686 (2026-12-30, paper) that the average keeps it, but with a
-number `r` of derivatives that grows with the number of fields. The leaf `ContactIsLower` asks for one `r` for each set of labels. So for the averaged scalar the present text of this leaf has no paper proof yet; a weaker text is in preparation.
+**`contactZero` and the averaged scalar.** The paper proof (#1884) is written with the scalar of Schedule products, before the average. The author of #1884 gave a short argument on #1686 (2026-12-30, paper) that the average keeps the
+statement, but with a number `r` of derivatives that grows with the number of fields. So `contactZero` asks only for that (`words`), and for the words of `FilledCells` for an `r` that does not grow with the period and an error of at most 1
+(`filled`). The older `Ordered.Contact` implies it (`Ordered.Contact.weaken`). The argument needs the translation rule of the plain scalar for the lower part of the field; no note writes this out yet.
 
 The exact mean value of the field is another scalar with all five clauses of `Renorm` (`renorm_exact` in `LatticeOpen/Choices.lean`, by the author of that review). It shows that `Renorm` can be satisfied. The leaves are not known for it.
 

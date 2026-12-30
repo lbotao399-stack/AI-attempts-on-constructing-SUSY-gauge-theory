@@ -69,6 +69,16 @@ theorem ContactIsLower.bounded {R R' : Renormalization tr} {z z'} {G : Set Label
   let ⟨r, h⟩ := h
   ⟨fun 𝓥 _ => r 𝓥, h⟩
 
+instance {R R' : Renormalization tr} {z z'} {G : Set Label} : Coe (ContactIsLower G R z R' z') (ContactIsLowerN G R z R' z') := ⟨ContactIsLower.bounded⟩
+
+/-- The bridge for words that fill the torus, mass 0. The words are those of `FilledCells`: at most `k` fields in each cell, so their number grows with the period. The number `r` of derivatives depends on
+the labels, on `k`, on the cell and on the distance, but not on the period. The difference of the plain and the ordered word is at most 1; it does not have to be small, because `FilledCells` is only a bound.
+As in `Filled`, a cell may be empty and each test function keeps the distance `δ` from the walls of its cell. The first good period may depend on the labels, `k`, `m` and `δ`. -/
+def ContactFilled (a₀ : ℝ) (G : Set Label) (R : Renormalization (massless tr)) (z : ℕ → ℕ → Label → Test → ℂ) (R' : Renormalization (massless tr))
+    (z' : ℕ → ℕ → Label → Test → ℂ) : Prop :=
+  ∀ (𝓥 : Finset Label) (k m : ℕ) (δ : ℝ), (∀ V ∈ 𝓥, V ∈ G) → 0 < m → 0 < δ → ∃ r : ℕ, ∀ᶠ i in atTop, ∀ H : ℕ, tr.side i = 2 * H * (2 * m * a₀) → ∀ᶠ N in atTop, ∀ w : Word,
+    Filled 𝓥 k r δ (2 * m * a₀) δ (grid H) w → ‖wordVal R z i N w - wordO R' z' i N w‖ ≤ 1
+
 /-! ## The leaves of the notes, for ordered fields -/
 
 /-- **Leaf B6, the filled torus, mass 0, ordered fields.** The expectation of a word with at most `k` fields in each cell of the torus is at most
@@ -146,20 +156,31 @@ theorem Filled.mono_r {𝓥 : Finset Label} {k r r' : ℕ} {ε ℓ δ : ℝ} {B 
   exact ⟨c, fun n hn => ⟨(h1 n hn).len, (h1 n hn).label, (h1 n hn).supp, fun p hp j hj => (h1 n hn).norm p hp j (hj.trans hr),
     (h1 n hn).sep⟩, h2⟩
 
-theorem filledCells_of_ordered {D : Notes tr} (hG : 0 < D.a₀) {R z}
-    (hc : ContactIsLower (tr := massless tr) D.G R z D.R D.z) (h : FilledCellsO D) : FilledCells (swap D R z) := by
-  obtain ⟨r', hc⟩ := hc
+/-- One `r` for each set of labels is enough for the filled words. -/
+theorem ContactIsLower.filled {a₀ : ℝ} {G : Set Label} {R R' : Renormalization (massless tr)} {z z'} (h : ContactIsLower G R z R' z') : ContactFilled a₀ G R z R' z' := by
+  obtain ⟨r, h⟩ := h
+  intro 𝓥 k m δ h𝓥 hm hδ
+  refine ⟨r 𝓥, ?_⟩
+  filter_upwards [h, tr.side_lim.eventually_gt_atTop 0] with i h hs H hH
+  have hℓ : 0 ≤ 2 * (m : ℝ) * a₀ := by
+    by_contra hn
+    have := mul_nonpos_of_nonneg_of_nonpos (by positivity : (0 : ℝ) ≤ 2 * H) (not_le.1 hn).le
+    linarith
+  filter_upwards [h 𝓥 ((grid H).card * k) δ 1 1 h𝓥 hδ one_pos] with N h w hw
+  exact h w ⟨Filled.length_le hw, fun p hp => by obtain ⟨_, _, q, _⟩ := hw.mem hp; exact q,
+    BoundsSplit.inside hℓ hH subset_rfl hw, Filled.norm hw, BoundsSplit.Filled.sep hℓ hδ hw⟩
+
+theorem filledCells_of_ordered {D : Notes tr} {R z}
+    (hc : ContactFilled D.a₀ D.G R z D.R D.z) (h : FilledCellsO D) : FilledCells (swap D R z) := by
   intro 𝓥 k m δ h𝓥 hm hδ
   obtain ⟨K, r, hK, h⟩ := h 𝓥 k m δ h𝓥 hm hδ
-  refine ⟨K + 1, max r (r' 𝓥), by linarith, ?_⟩
+  obtain ⟨r', hc⟩ := hc 𝓥 k m δ h𝓥 hm hδ
+  refine ⟨K + 1, max r r', by linarith, ?_⟩
   filter_upwards [h, hc, tr.side_lim.eventually_gt_atTop 0] with i h1 h2 hs H hH
   have hH0 : H ≠ 0 := by rintro rfl; simp at hH; linarith
-  filter_upwards [h1 H hH, h2 𝓥 ((grid H).card * k) δ 1 1 h𝓥 hδ one_pos] with N h3 h4 w hw
+  filter_upwards [h1 H hH, h2 H hH] with N h3 h4 w hw
   have a := h3 w (Filled.mono_r (le_max_left _ _) hw)
-  have hℓ : 0 ≤ 2 * (m : ℝ) * D.a₀ := by positivity
-  have b := h4 w ⟨Filled.length_le hw, fun p hp => by obtain ⟨_, _, q, _⟩ := hw.mem hp; exact q,
-    BoundsSplit.inside hℓ hH subset_rfl hw, fun p hp j hj => Filled.norm hw p hp j (hj.trans (le_max_right _ _)),
-    BoundsSplit.Filled.sep hℓ hδ hw⟩
+  have b := h4 w (Filled.mono_r (le_max_right _ _) hw)
   have e : (2 * H) ^ 4 ≠ 0 := by positivity
   calc _ ≤ ‖wordO D.R D.z i N w‖ + ‖wordVal R z i N w - wordO D.R D.z i N w‖ := by
         have := norm_add_le (wordO D.R D.z i N w) (wordVal R z i N w - wordO D.R D.z i N w)
@@ -167,14 +188,15 @@ theorem filledCells_of_ordered {D : Notes tr} (hG : 0 < D.a₀) {R z}
     _ ≤ K ^ (2 * H) ^ 4 + 1 ^ (2 * H) ^ 4 := by rw [one_pow]; exact add_le_add a b
     _ ≤ _ := pow_add_pow_le (by linarith) zero_le_one e
 
-theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z z'} {S y}
-    (hR : ContactIsLowerN D.G R z R' z') (hD : ContactIsLower (tr := massless tr) D.G S y D.R D.z) (h : MassComparisonO R' z' D) :
+/-- `MassComparison` from the bridge for words of bounded length. -/
+theorem massComparison_of_words {D : Notes tr} {R R' : Renormalization tr} {z z'} {S y}
+    (hR : ContactIsLowerN D.G R z R' z') (hD : ContactIsLowerN (tr := massless tr) D.G S y D.R D.z) (h : MassComparisonO R' z' D) :
     MassComparison R z (swap D S y) := by
   obtain ⟨r1, h1⟩ := hR
   obtain ⟨r2, h2⟩ := hD
   intro 𝓥 k ρ ε h𝓥 hε
   obtain ⟨r, h⟩ := h 𝓥 k ρ ε h𝓥 hε
-  refine ⟨max r (max (r1 𝓥 k) (r2 𝓥)), ?_⟩
+  refine ⟨max r (max (r1 𝓥 k) (r2 𝓥 k)), ?_⟩
   filter_upwards [h, h1, h2, tr.side_lim.eventually_ge_atTop (2 * (ρ + ε))] with i h h1 h2 hs η hη
   filter_upwards [h (η / 3) (by linarith), h1 𝓥 k ε 1 (η / 3) h𝓥 hε (by linarith), h2 𝓥 k ε 1 (η / 3) h𝓥 hε (by linarith)]
     with N h h1 h2 w hw
@@ -184,7 +206,7 @@ theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z 
     have b := PiLp.norm_apply_le x μ
     rw [Real.norm_eq_abs] at b
     linarith
-  have m : ∀ {s}, s ≤ max r (max (r1 𝓥 k) (r2 𝓥)) → ∀ p ∈ w, ∀ j ≤ s, SchwartzMap.seminorm ℂ 0 j p.2 ≤ 1 :=
+  have m : ∀ {s}, s ≤ max r (max (r1 𝓥 k) (r2 𝓥 k)) → ∀ p ∈ w, ∀ j ≤ s, SchwartzMap.seminorm ℂ 0 j p.2 ≤ 1 :=
     fun hs p hp j hj => hw.norm p hp j (hj.trans hs)
   have a := h w ⟨hw.len, hw.label, hw.supp, m (le_max_left _ _), hw.sep⟩
   have b := h1 w ⟨hw.len, hw.label, ins, m ((le_max_left _ _).trans (le_max_right _ _)), hw.sep⟩
@@ -197,6 +219,10 @@ theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z 
   have := norm_add_le (wordVal R z i N w - wordO R' z' i N w) (wordO R' z' i N w - wordO D.R D.z i N w)
   change ‖wordVal S y i N w - wordO D.R D.z i N w‖ ≤ η / 3 at c
   linarith
+
+theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z z'} {S y}
+    (hR : ContactIsLowerN D.G R z R' z') (hD : ContactIsLower (tr := massless tr) D.G S y D.R D.z) (h : MassComparisonO R' z' D) :
+    MassComparison R z (swap D S y) := massComparison_of_words hR hD.bounded h
 
 /-- One word, any test functions. -/
 theorem ContactIsLowerN.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label} (hc : ContactIsLowerN G R z R' z') :
@@ -225,7 +251,7 @@ theorem ContactIsLower.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label
       Tendsto (fun N => wordVal R z i N w - wordO R' z' i N w) atTop (𝓝 0) := hc.bounded.tendsto
 
 theorem reflectionPositive_of_ordered {D : Notes tr} {R z}
-    (hθ : ∀ μ, ∀ V ∈ D.G, D.θ μ V ∈ D.G) (hc : ContactIsLower (tr := massless tr) D.G R z D.R D.z) (h : ReflectionPositiveO D) : ReflectionPositive (swap D R z) := by
+    (hθ : ∀ μ, ∀ V ∈ D.G, D.θ μ V ∈ D.G) (hc : ContactIsLowerN (tr := massless tr) D.G R z D.R D.z) (h : ReflectionPositiveO D) : ReflectionPositive (swap D R z) := by
   filter_upwards [h, hc.tendsto] with i h hc μ δ hδ n w hw c η hη
   have t : ∀ s s', Tendsto (fun N => wordVal R z i N (reflW D.θ μ (w s) ++ w s') - wordO D.R D.z i N (reflW D.θ μ (w s) ++ w s'))
       atTop (𝓝 0) := fun s s' => by

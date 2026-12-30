@@ -24,7 +24,7 @@ def AdjointIsReflection (E : Euclid P) (D : BoundsSplit.Notes P.tr) : Prop :=
 
 /-- **Inner node.** The bound of many separated fields, for plain fields: `Ordered.ManyFieldsO`. For the fields of `P.R` it would be useless: `Chessboard` needs it for words that fill the torus, and `MassComparison`
 compares only words of a fixed length. The norms have no weight `|x|^a`, as in the note: with a weight the bound would grow when cells are shifted.
-It follows from the leaf for ordered fields and `Ordered.Contact` (`Ordered.manyFields_of_ordered`). -/
+It follows from the leaf for ordered fields and `Ordered.ContactBounded` (`Ordered.manyFields_of_words`). -/
 def ManyFields {tr : Trajectory} (D : BoundsSplit.Notes tr) : Prop :=
   ∀ A : Finset Label, (∀ V ∈ A, V ∈ D.G) → ∃ (C : ℝ) (K r : ℕ), ∀ᶠ i in atTop, ∀ (ε : ℝ) (w : BoundsSplit.Word),
     0 < ε → ε ≤ 1 → (∀ p ∈ w, p.1 ∈ A) → BoundsSplit.Inside tr i ε w → w.Pairwise (BoundsSplit.Sep ε) →
