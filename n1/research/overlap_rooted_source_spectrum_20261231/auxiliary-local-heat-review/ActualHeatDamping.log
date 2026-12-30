@@ -1,0 +1,8 @@
+'Step18Aux.LocalHeat.damping_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.plus_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.minus_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actualAbs_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actualPi_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.damping_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.all_damping_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -20,13 +20,13 @@ All relative source links on this page refer to the input
 [47db564ac7205541c90d4ffd1342910fe930c3be](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/47db564ac7205541c90d4ffd1342910fe930c3be).
 
 * Use the positive orientation and half overlap of
-  [Measure ``1–4](../overlap_adjoint_20261205/measure_and_chiral.md)
+  [Measure §§1–4](../overlap_adjoint_20261205/measure_and_chiral.md)
   with the four spin seams of
-  [AP ``1–3](../overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md).
+  [AP §§1–3](../overlap_adjoint_20261205/overlap_antiperiodic_hierarchy_dec25.md).
   The gauge links are periodic. Use one adjoint $SU(2)$ Majorana field,
   $D_m=D+m(1-D)$ and the **same** $m=a\rho>0$ throughout, as in
-  [Start `2 (1)](../mass_gap_d01_vanishing_sea_mass_20261229/start.md)
-  and [Physical `1 (1)](../overlap_adjoint_20261205/PositiveHistory/physical.md).
+  [Start §2 (1)](../mass_gap_d01_vanishing_sea_mass_20261229/start.md)
+  and [Physical §1 (1)](../overlap_adjoint_20261205/PositiveHistory/physical.md).
 * Take the actual charged
   [AP toron, items 1–2](../post100_actual_physical_source99_20261230/U08-U09-actual-original-AP-flat-toron-first-order-fine-gauge-response-and-conditional-harmonic-scale-dec30.md)
   and vary all four bare Cartan harmonics in physical coordinates
@@ -52,7 +52,7 @@ All relative source links on this page refer to the input
   from the scale ratio of Start.
 * Use the positive conditional reading $P_{fg}$, the original retained
   $T$ rows and the two-pair bound from
-  [packet 100 `4](../post100_actual_physical_source100_20261230/U08-U09-actual-smooth-near-flat-harmonic-high-overlap-determinant-ratio-and-two-pair-source-cancellation-dec30.md).
+  [packet 100 §4](../post100_actual_physical_source100_20261230/U08-U09-actual-smooth-near-flat-harmonic-high-overlap-determinant-ratio-and-two-pair-source-cancellation-dec30.md).
   Specifically $d_1^2 P_{fg}\le C\|f\|^2\|g_{\rm row}\|^2
   \le C a^2\beta^{-2+\epsilon}$ for the two massive heights
   $d_1\le d_2$ below. This is a pointwise hypothesis on the admitted
@@ -206,7 +206,7 @@ family of such complete fibres with bounded overlap gives
 $\int Z_y\,d\nu(y)\le C Z_m$, where $Z_m$ is the original total
 unmarked partition function. This proves (1).
 
-On the fixed plateau of Start `2, $\rho=L^{-\lceil\sqrt{\lceil
+On the fixed plateau of Start §2, $\rho=L^{-\lceil\sqrt{\lceil
 N^\theta\rceil}\rceil}$ with $L>1$ and $0<\theta<1$, while the
 running inverse coupling grows at most polynomially in $N$. Thus
 (1) tends to zero there. The result does not bound the complement of

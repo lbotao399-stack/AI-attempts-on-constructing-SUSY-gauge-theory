@@ -1,0 +1,5 @@
+actual coarse link pairs checked, N=1..8: 35088
+exact noncommutative inverse pairs: 64
+wrong right-inverse order rejected on 24 of 64 pairs
+joint two-pair bijections: 4096
+PASS (not an interacting-weight factorization test)

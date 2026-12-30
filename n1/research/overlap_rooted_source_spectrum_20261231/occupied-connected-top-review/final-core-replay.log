@@ -1,0 +1,41 @@
+START ActualFineRootSeparation
+'Step17Source.Occupied.ConnectedTop.fineSite_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_shift_time_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_root_shift_separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.fine_root_torus_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT0 ActualFineRootSeparation
+START FineSeamCounterexample
+'Step17Source.Occupied.ConnectedTop.actual_fine_seam_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT0 FineSeamCounterexample
+START ActualFineCoverCharge
+'Step17Source.Occupied.ConnectedTop.projectedBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.prefixLift_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.prefixLift_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.integer_path_hits' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.coordinate_interval_injective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_path_cover_coordinate_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_path_cover_abs_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.ConnectedTop.actual_separated_cover_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT0 ActualFineCoverCharge
+START ActualConnectedSpare
+'Step17Source.Occupied.ConnectedTop.actual_connected_spare_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT0 ActualConnectedSpare
+START ActualConnectedNormalization
+'Step17Source.Occupied.ConnectedTop.actual_normalized_connected_spare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT0 ActualConnectedNormalization

@@ -1,0 +1,3 @@
+PASS 162 direct pairing roster/sign comparisons, 20088 exact distinct-slot/forward/row checks, 20088 records, 50688 polynomial first/extend recursion identities, 486 word bounds.
+PASS 64 continued matrix both-bound checks, 11520 open-resolution record distributivities, 672 resolved whole-word bounds (incl h=0/d=0).
+KILLED 11 explicit mutation/scope checks: forget consumed acceptor reserve, discard distinct occurrence hypothesis, deduplicate by site instead of native key, force all open coordinates equal, delete equal-output tuples before absolute sum, erase Wick pairing sign, only rows not columns, omit transpose of first ordered contraction, replace internal antisym with sym, antisymmetrize mixed list instead of ordered, bound retained absolute paths by net entry

@@ -1,0 +1,393 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact generated component path-row manifest b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualPathMatrixWickRead851",
+    "OriginalActualThreeListCompleteWick851",
+    "OriginalActualNativeFrobStokesPrimitive432",
+    "OriginalActualNativeSignedPathStokes948",
+    "OriginalActualNativePathEdit948",
+    "OriginalActualNativePermPath948",
+    "OriginalActualNativePathSeam948",
+    "OriginalActualNativeSignedPathSeam948",
+    "OriginalActualNativeSameLiftSeam851",
+    "OriginalActualNativeGroupedPathPrice851",
+    "OriginalActualNativeGroupedCovarianceRows851",
+    "OriginalActualNativePathJetPrice851",
+    "OriginalActualNativeCanonicalLiftPath851",
+    "OriginalActualLiftedFourierMoment851",
+    "OriginalActualLiftedDisplacementRoster851",
+    "OriginalActualFreeCellPathMoment851",
+    "OriginalActualCanonicalCovariantProduct851",
+    "OriginalActualFreeCellMomentFamily851",
+    "OriginalActualCompressionGramPaths851",
+    "OriginalActualCompressionInversePath851"
+  ],
+  "new_root_modules": [
+    "OriginalActualPathMatrixWickRead851",
+    "OriginalActualThreeListCompleteWick851",
+    "OriginalActualNativeSameLiftSeam851",
+    "OriginalActualNativeGroupedPathPrice851",
+    "OriginalActualNativeGroupedCovarianceRows851",
+    "OriginalActualNativePathJetPrice851",
+    "OriginalActualNativeCanonicalLiftPath851",
+    "OriginalActualLiftedFourierMoment851",
+    "OriginalActualLiftedDisplacementRoster851",
+    "OriginalActualFreeCellPathMoment851",
+    "OriginalActualCanonicalCovariantProduct851",
+    "OriginalActualFreeCellMomentFamily851",
+    "OriginalActualCompressionGramPaths851",
+    "OriginalActualCompressionInversePath851"
+  ],
+  "historical_432_replay_or_port": [
+    "OriginalActualNativeFrobStokesPrimitive432",
+    "OriginalActualNativeSignedPathStokes948",
+    "OriginalActualNativePathEdit948",
+    "OriginalActualNativePermPath948",
+    "OriginalActualNativePathSeam948",
+    "OriginalActualNativeSignedPathSeam948"
+  ],
+  "source_count": 20,
+  "all_sources": {
+    "OriginalActualPathMatrixWickRead851": {
+      "source": "OriginalActualPathMatrixWickRead851.lean",
+      "sha256": "2f35ee5f1e7f8b934e57032b31782c99b097538d5307aa1155b9255e5d968097",
+      "imports": [
+        "OriginalActualThreeListOpenPairPaths851",
+        "OriginalActualWickPhysicalKey851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "22733a19ff308bf0ad820ce7189417593330efdde07f43f101bc4fd901210016",
+      "log": "verification/OriginalActualPathMatrixWickRead851.v432-v149.log",
+      "log_sha256": "f7feacb4990bab65c246226296ecd5994e4572cb4f9b70a9aefc529ac0bae630",
+      "role": "new exact native source"
+    },
+    "OriginalActualThreeListCompleteWick851": {
+      "source": "OriginalActualThreeListCompleteWick851.lean",
+      "sha256": "0729df4b1cf9888a4acd46e95bab415efa04f0b52e9d3c23ea5873106f224367",
+      "imports": [
+        "OriginalActualPathMatrixWickRead851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "f6df2a5f3f9701432f986a422f05b4f6289b47e64b82cd754b023de883b1a36f",
+      "log": "verification/OriginalActualThreeListCompleteWick851.v432-v151.log",
+      "log_sha256": "59bca903ca09026980171a8511b3276dc93fb0a9daac5504388160acbbbb59f7",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeFrobStokesPrimitive432": {
+      "source": "OriginalActualNativeFrobStokesPrimitive432.lean",
+      "sha256": "5762f3103166c1cb616c950ac4691e9e06c5590be0a477b6beaff81eeab98363",
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.LinearAlgebra.Matrix.Trace"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "85d118aa767faa0cdcbde8b29b66844aff6cdf63cbcff17bf23f6530f8e617c7",
+      "log": "verification/OriginalActualNativeFrobStokesPrimitive432.v432-v150.log",
+      "log_sha256": "fd94f8d4dcef2803677bc2382e54d3dc25703f00d6d68363d2fb0bbfc448476a",
+      "role": "minimal exact primitive port, omitted unused positive-path induction explicitly (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source74_20261230/B7/OriginalActualNativeNonabelianPathStokes948.lean"
+      }
+    },
+    "OriginalActualNativeSignedPathStokes948": {
+      "source": "OriginalActualNativeSignedPathStokes948.lean",
+      "sha256": "6a18b1034463a7c4d1dc68ee89f42b9387b7202510ed89b1b3a0990a2ece3aa0",
+      "imports": [
+        "OriginalActualNativeFrobStokesPrimitive432",
+        "OriginalActualNativeSignedRootedPredictor851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01",
+      "log": "verification/OriginalActualNativeSignedPathStokes948.v432-v151.log",
+      "log_sha256": "dc9e30d7dc828f35bc52341faeed3119e9756c07249347c5e5c3a904047a6070",
+      "role": "historical exact port, minimal predecessor import and addition API (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativeSignedPathStokes948.lean"
+      }
+    },
+    "OriginalActualNativePathEdit948": {
+      "source": "OriginalActualNativePathEdit948.lean",
+      "sha256": "5aab137a759e8a745b8f51e4b36414cd6a98895e7c365f8ede79d5911a772b57",
+      "imports": [
+        "OriginalActualNativeSignedPathStokes948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "013a642c110cfab534a60dc7f5b11676d1f1bc9d24a70c63cb15da5b2d4c2b5e",
+      "log": "verification/OriginalActualNativePathEdit948.v432-v151.log",
+      "log_sha256": "297566808519c666fc97ac49418a88af80c5705f247da282222756880ff6d094",
+      "role": "historical source replay (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativePathEdit948.lean"
+      }
+    },
+    "OriginalActualNativePermPath948": {
+      "source": "OriginalActualNativePermPath948.lean",
+      "sha256": "fa11147071faca8b21ffa3a7725b7a4bf90ba84a2b8832110086fcdd453e0e84",
+      "imports": [
+        "OriginalActualNativePathEdit948",
+        "Mathlib.Data.List.Perm.Basic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "f02eeb8b3e5f6104743f4f67294df2038b467fe7f69bb3025842ad79ade93188",
+      "log": "verification/OriginalActualNativePermPath948.v432-v153.log",
+      "log_sha256": "0d038556f229685021c978bdb4b4616ed3ebc75bf53de04f0d212432af11b413",
+      "role": "historical source port, dependent reduction and lint (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativePermPath948.lean"
+      }
+    },
+    "OriginalActualNativePathSeam948": {
+      "source": "OriginalActualNativePathSeam948.lean",
+      "sha256": "33ff01647d9ff75e66a033dc1f14c748da510ed778b39a7e6cd2e7069332ab4b",
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "aa815bd75eef0b9b876c9b94239f97e82674009ab34d4ad54dfc63ee69560eca",
+      "log": "verification/OriginalActualNativePathSeam948.v432-v150.log",
+      "log_sha256": "b143efc8660320f9908ba49e76e0bb22db4eb70c20f0f2500d5d465eedc1a4e7",
+      "role": "historical source replay (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source74_20261230/B7/OriginalActualNativePathSeam948.lean"
+      }
+    },
+    "OriginalActualNativeSignedPathSeam948": {
+      "source": "OriginalActualNativeSignedPathSeam948.lean",
+      "sha256": "3a171cba1ff5ab87f7836dc7e1fedba8fe9f5b75cc3a3cfa686c79216535d28f",
+      "imports": [
+        "OriginalActualNativePathSeam948",
+        "OriginalActualNativeSignedPathStokes948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "8eaa67f11d94de3950afc7e81069b55cf5ed579d4e09775fd8b3b97a7263ca0f",
+      "log": "verification/OriginalActualNativeSignedPathSeam948.v432-v151.log",
+      "log_sha256": "0db3ab4b143357e57e8085f57b989f1ed7295bb479c60225362621d87b3eb409",
+      "role": "historical source replay (not new theorem)",
+      "historical_provenance": {
+        "commit": "4f09814db59708457bc4fed099cb21d7f19f01a0",
+        "path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativeSignedPathSeam948.lean"
+      }
+    },
+    "OriginalActualNativeSameLiftSeam851": {
+      "source": "OriginalActualNativeSameLiftSeam851.lean",
+      "sha256": "a24237a6d546aab0f21b6d60cca8cf2201739089b8a9bec61ae64817646cd20b",
+      "imports": [
+        "OriginalActualNativePermPath948",
+        "OriginalActualNativeSignedPathSeam948"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "ae8d36e0bc854d6864242dc599002cae6c2cbc4f464ba0438bad407a2a65c4af",
+      "log": "verification/OriginalActualNativeSameLiftSeam851.v432-v154.log",
+      "log_sha256": "53d7e856b67cec59e1f4b5438554cd6d629394d561967cea6a7a498242092fb4",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeGroupedPathPrice851": {
+      "source": "OriginalActualNativeGroupedPathPrice851.lean",
+      "sha256": "4026b7ac77bb70ec11a5eb815fe301e78ddaf615b39b9d341e323fdc2fdd98a7",
+      "imports": [
+        "OriginalActualNativeSameLiftSeam851",
+        "OriginalActualNativeAdjointPathLipschitz851",
+        "OriginalActualCompletePathMatrix948",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "ff39bb80bb5ab32b00bd48123f0fc1a14425320972b379569c3564d37d04b1e0",
+      "log": "verification/OriginalActualNativeGroupedPathPrice851.v432-v155.log",
+      "log_sha256": "8c021445f9f06101aaa561d4b1fc5f051db23f9e18273a803c17cdbae653188a",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeGroupedCovarianceRows851": {
+      "source": "OriginalActualNativeGroupedCovarianceRows851.lean",
+      "sha256": "1bb77ba8557785e381cd7e4d618aabb6577c797b7d11112f49d30790d42fcc28",
+      "imports": [
+        "OriginalActualNativeGroupedPathPrice851",
+        "OriginalActualCompleteThreeListPrice948",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "d7fef0ade13266d11e7efa74d7918e5b606dbc2758d5dda248cb7689b6d82205",
+      "log": "verification/OriginalActualNativeGroupedCovarianceRows851.v432-v155.log",
+      "log_sha256": "241ddce759e2ca9945b70fd209519883bb2d8aa39cdfb724205442ff87ccde77",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativePathJetPrice851": {
+      "source": "OriginalActualNativePathJetPrice851.lean",
+      "sha256": "ad17dfdc8f69af31fa1cb625cb5dbe7d1771d71a69f24d3a38463b87855f33ad",
+      "imports": [
+        "OriginalActualNativeSignedPathStokes948",
+        "OriginalActualNativeAdjointPathLipschitz851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "faaca373eb215a983b3cc462fee76116c48b633179240bd39fc56bb484c00169",
+      "log": "verification/OriginalActualNativePathJetPrice851.v432-v155.log",
+      "log_sha256": "384f21663361fbbafc9e99f150f6595b25b573299f640e52c8a3b6ab3626af6b",
+      "role": "new exact native source"
+    },
+    "OriginalActualNativeCanonicalLiftPath851": {
+      "source": "OriginalActualNativeCanonicalLiftPath851.lean",
+      "sha256": "8585014dca4970f81a36e12a3f8123a5d0ba04e885d4322d9f1233ffc0929c59",
+      "imports": [
+        "OriginalActualNativePermPath948",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "0443e2e6d22acfe85559562f11918e2930693fe56a8ecd44ca2a3340fd0f884c",
+      "log": "verification/OriginalActualNativeCanonicalLiftPath851.v432-v155.log",
+      "log_sha256": "df37d01d5fab2c2d388a09be7669b3b41544ba3d341b6dd018063b79195c801e",
+      "role": "new exact native source"
+    },
+    "OriginalActualLiftedFourierMoment851": {
+      "source": "OriginalActualLiftedFourierMoment851.lean",
+      "sha256": "f64cbf0638907ec91aaa60772e77e7478ab2ee8e2c09aa05315056a8f83b756a",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "b5a56a9fc57ba98200bd476770ca21bf1a57838233f5db30783f0e0a25191ad4",
+      "log": "verification/OriginalActualLiftedFourierMoment851.v432-v152.log",
+      "log_sha256": "6aa79c1b2a41193e88feec034bdafc2a28de20cbbd4d7a08b7dec3e385bf56a8",
+      "role": "new exact native source"
+    },
+    "OriginalActualLiftedDisplacementRoster851": {
+      "source": "OriginalActualLiftedDisplacementRoster851.lean",
+      "sha256": "9668472bee06e486ab017340b0e4bee17da727df90cc139d1781c06c84678a5d",
+      "imports": [
+        "OriginalActualLiftedFourierMoment851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "550f2f15a87ff7cb46cb154b40deb26f99d3236ecf4c9264dffc86482bee9ade",
+      "log": "verification/OriginalActualLiftedDisplacementRoster851.v432-v154.log",
+      "log_sha256": "65cf79968101a7cdb5fab9f77a6771eb197e52451a1fe7fd751ae97967195e79",
+      "role": "new exact native source"
+    },
+    "OriginalActualFreeCellPathMoment851": {
+      "source": "OriginalActualFreeCellPathMoment851.lean",
+      "sha256": "f9cb97fede4d0c0ad66d356f5342b841215ee6ed6cbf6aa1f644b4a3bca31d6e",
+      "imports": [
+        "OriginalActualLiftedDisplacementRoster851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 1,
+      "object_sha256": "1028abc9a21a554e310c6da100ebd2895cf1edc3583a31e40dd6dfd62f51cdc2",
+      "log": "verification/OriginalActualFreeCellPathMoment851.v432-v156.log",
+      "log_sha256": "07f4c537897a051fae0d6b56bff461d785fe2407b051e7e3523f0cde711579c2",
+      "role": "new exact native source"
+    },
+    "OriginalActualCanonicalCovariantProduct851": {
+      "source": "OriginalActualCanonicalCovariantProduct851.lean",
+      "sha256": "3f5b9c6556c063eb9cca6277450c4d585437c7c3d0ef9eb977fcf4e7b14e0aa6",
+      "imports": [
+        "OriginalActualNativeCanonicalLiftPath851",
+        "OriginalActualNativeGroupedPathPrice851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 3,
+      "object_sha256": "45dea96cec821e86e10ca34ba30b9af541fc0a0c7ed92d25c0721918973f569d",
+      "log": "verification/OriginalActualCanonicalCovariantProduct851.v432-v157.log",
+      "log_sha256": "fc782c99f96e711fb9f335bd06eb72e0597a5843c6ac375787c85b7d5bc90490",
+      "role": "new exact native source"
+    },
+    "OriginalActualFreeCellMomentFamily851": {
+      "source": "OriginalActualFreeCellMomentFamily851.lean",
+      "sha256": "1bfc916c29ae92d8b546e0c982aca25c8420abf309dfa1acc638bd2da1de1026",
+      "imports": [
+        "OriginalActualFreeCellPathMoment851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 2,
+      "object_sha256": "79104cb6fdd5e3a35046f365e5b529f6017b71f97357a377802958d07a4262f9",
+      "log": "verification/OriginalActualFreeCellMomentFamily851.v432-v158.log",
+      "log_sha256": "a875b7cef0a7973664aabbfa53056f5db2493c239269124555dba5936d7c08f4",
+      "role": "new exact native source"
+    },
+    "OriginalActualCompressionGramPaths851": {
+      "source": "OriginalActualCompressionGramPaths851.lean",
+      "sha256": "aa2e17ab236f15b7404665669be620cb9c23691223f938ad8baf608b5d986e8d",
+      "imports": [
+        "OriginalActualThreeListPhysicalPaths851",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 4,
+      "object_sha256": "d065f67539d45d6193d42e958553a8941e3902dc400907f43fa91738bf1cfffd",
+      "log": "verification/OriginalActualCompressionGramPaths851.v432-v158.log",
+      "log_sha256": "854c760caabf4ef5a2adf2f04ab5b947be834f2c9275229d37d355e56396f4c9",
+      "role": "new exact native source"
+    },
+    "OriginalActualCompressionInversePath851": {
+      "source": "OriginalActualCompressionInversePath851.lean",
+      "sha256": "7a59eca404abf76d58e59cf65093de20d2ae527dc2a5ae973613242830d07ac4",
+      "imports": [
+        "OriginalActualThreeListCompleteWick851",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Tactic"
+      ],
+      "author_lean_exit": 0,
+      "author_standard_axiom_reports": 5,
+      "object_sha256": "f4c927560e483fd626fe459b5b3a831c58ab04ba7077044d335078780341f04e",
+      "log": "verification/OriginalActualCompressionInversePath851.v432-v159.log",
+      "log_sha256": "a822b572dc1b13b3b02042107e7156d78125710634848d53b22afc024530c30c",
+      "role": "new exact native source"
+    }
+  }
+}

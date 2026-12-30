@@ -127,7 +127,16 @@ $$
  |E_r+B_r|\le C_A r^{k+2n/3}. \tag{2}
 $$
 
-All implicit constants here may also depend on the chart radii. By (1)
+The volume constant in (2) may depend on the chosen chart radii.
+For the derivative estimates (3)–(5) and the third derivative of $J$,
+fix the bump profile and $c$ once. The constants use only the uniform
+jet bounds, the reference tensor $A$ and its chosen left inverse $L$.
+Indeed (1) uses a fixed contraction factor, and the smoothing below
+only rescales bumps by the local length $h$. Thus the tolerances for
+$\gamma$ and $\sigma_d$ can be chosen before shrinking $R$, then
+$r_0$, to make $h$ and $\sqrt r$ small and keep the required margins.
+
+By (1)
 the points are within $C_A r$ vertically of the graph. If $n=0$ this
 proves (2). Otherwise let $T$ be the closure of their projection to $U$,
 assumed nonempty, and put $X(z)=(z,Y(z))$. Along the vertical segment

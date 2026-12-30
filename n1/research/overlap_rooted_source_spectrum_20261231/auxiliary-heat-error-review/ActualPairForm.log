@@ -1,0 +1,3 @@
+'Step18Aux.Heat.pairVec_partner_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.frame_pairing_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.physical_pairing_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

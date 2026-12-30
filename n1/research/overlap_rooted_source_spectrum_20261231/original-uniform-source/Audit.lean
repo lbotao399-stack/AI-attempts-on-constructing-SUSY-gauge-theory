@@ -1,0 +1,9 @@
+import LinkPlaneBoxes
+
+#print axioms Step17Prep.OriginalUniform.discrete_plane_avoidance
+#print axioms Step17Prep.OriginalUniform.linkOffset
+#print axioms Step17Prep.OriginalUniform.linkOffset_midpoint
+#print axioms Step17Prep.OriginalUniform.legal_link_offset
+#print axioms Step17Prep.OriginalUniform.support_in_buffered_cell
+#print axioms Step17Prep.OriginalUniform.actual_boxes_legal_grid
+#print axioms Step17Prep.OriginalUniform.actual_grid_size_exists

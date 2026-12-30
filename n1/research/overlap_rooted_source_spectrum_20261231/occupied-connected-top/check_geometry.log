@@ -1,0 +1,4 @@
+root/seam signed lifts: 338349
+complete winding/nonwinding paths: 32800
+naive seam distance + disconnected-cover mutations rejected
+PASS

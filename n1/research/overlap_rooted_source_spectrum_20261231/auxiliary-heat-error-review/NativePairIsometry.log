@@ -1,0 +1,6 @@
+'Step18Aux.Heat.nativeL2Column_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.nativeEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_heat_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.native_norm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_whole_ket_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_paired_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]

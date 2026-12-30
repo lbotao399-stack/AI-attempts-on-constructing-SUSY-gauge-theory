@@ -1,0 +1,4 @@
+'Step18Aux.Heat.linked_h_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.occupied_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_trace_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]

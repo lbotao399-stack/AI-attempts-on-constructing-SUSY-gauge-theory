@@ -1,0 +1,2 @@
+'Step18Aux.Heat.actual_native_trace_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.Heat.actual_native_trajectory_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]

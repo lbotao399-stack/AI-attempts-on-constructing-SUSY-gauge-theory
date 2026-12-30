@@ -1,0 +1,5 @@
+'XuGap.ActualLiftedFourierMoment851.oneCoordinateExpSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLiftedFourierMoment851.liftExpSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLiftedFourierMoment851.geometricDenomBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLiftedFourierMoment851.liftMomentTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLiftedFourierMoment851.liftMomentOne' depends on axioms: [propext, Classical.choice, Quot.sound]

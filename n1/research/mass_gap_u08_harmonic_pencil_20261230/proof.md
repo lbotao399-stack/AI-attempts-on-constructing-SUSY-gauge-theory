@@ -29,9 +29,9 @@ $$
 
 then $V(\eta)\le C\eta^2(\alpha+\eta)^2$ and, for every $\tau>0$,
 
-$
+$$
  |\{q\in B_1:s_1(Q(q))s_2(Q(q))\le\tau\}|\le C\tau^2.
-$
+$$
 
 The constants are uniform in $E,\alpha,\eta$. We give an existence
 proof for $\delta_*$ by compactness. The exponents of $\eta$ at fixed

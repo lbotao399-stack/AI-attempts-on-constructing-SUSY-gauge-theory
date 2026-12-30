@@ -1,0 +1,90 @@
+ActualFineHeatLocalReceiver.lean: OK
+ActualHeatDamping.lean: OK
+ActualHeatExcitationTensors.lean: OK
+ActualHeatLocalSuppression.lean: OK
+ActualHeatVolume.lean: OK
+ActualRegularHeatRows.lean: OK
+WeightedHeatRows.lean: OK
+compile.sh: OK
+replay.sh: OK
+provenance.py: OK
+check_local_heat.py: OK
+README.md: OK
+November donor exact: YM/CF/Lattice/Local.lean 26fdb72e7f23ce04b9faf07b8f989fa47b42e131
+November donor exact: YM/CF/Operator/Spectral.lean 6efebfffbea3599ef44b41a85ee0adb750157b4a
+November donor exact: YM/CF/Operator/Blocks.lean 58c836d6bac34bdc4feb1f38c286475e1a0c8614
+November donor exact: YM/CF/Lattice/Frame.lean e422816d1e2a14c432510e05d4921517252b0fbc
+November donor exact: YM/CF/Operator/Series.lean 1b15fc0b5224a50fdef22230ab250d9506651ff4
+November donor exact: YM/Lattice/Site.lean 8f1fbf59a4036a3796f600b3023f8a3c27f0d6b0
+November donor exact: YM/Push/FREE_RESOLVENT/Torus.lean ce813b4e87424706a1226166514ea8fc3f01b2eb
+owner exact: formal/overlay/Paper/Step02.lean 05b9b49bd9aad357d41816d2670d6ebcc51a69f3
+owner exact: formal/overlay/Paper/Symmetry.lean 1f877ca29e8b6266f3a345859153cde3827a2c0d
+owner exact: formal/overlay/Paper/Functional.lean 94efc3da320d6b8cc7790a6336668904fe9387a5
+owner exact: formal/overlay/Paper/Haar.lean c0b9267002c7aca4bc0e401c58b13210d43b2e15
+prior reviewed lock: auxiliary-heat-error 9bb0dacd86b2c21333772b455ff4617f02d97a754601b569c4d4ad5b66650650
+prior reviewed lock: occupied-native 0ce7f8e07e228d5baa440cd9e43678f2d772a8a09fe04f524dfb0da0eca89d07
+prior reviewed lock: occupied-reference bfee3785102747d97a8086845b44fea7590a4f7a13257a0c7fc28ecba7e6eda2
+Pinned cached Lean 4.32/Mathlib and donor scopes verified.
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+=== ActualHeatVolume ===
+'Step18Aux.LocalHeat.dist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.ballEmbed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.ball_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.volume_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.uniform_torus_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== WeightedHeatRows ===
+'Step18Aux.LocalHeat.weight_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.row_decay_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualRegularHeatRows ===
+'Step18Aux.LocalHeat.actual_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.H_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_point_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.H_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Q_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Abs_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatDamping ===
+'Step18Aux.LocalHeat.damping_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.plus_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.minus_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actualAbs_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actualPi_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.damping_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_spectral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.all_damping_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatLocalSuppression ===
+'Step18Aux.LocalHeat.interpolate_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.dampRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_point_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_weighted_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_weighted_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatExcitationTensors ===
+'Step18Aux.LocalHeat.pairingJ_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.pairingJ_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_excitation_tensor_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Pi_quaternionic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.creation_double_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.removal_double_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualFineHeatLocalReceiver ===
+'Step18Aux.LocalHeat.linkedAbs_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedT_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedCreator_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.linkedRemover_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_fine_heat_tensor_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+43 distinct standard-only or axiom-free audits.
+exact checks {'ball shell tests': 20, 'weighted row products': 320, 'interpolation checks': 5400}
+KILLED forget spin/color multiplicity (1, 0, 12)
+KILLED forget periodic shortest distance (3, (0, 0, 0, 0), (2, 0, 0, 0))
+KILLED forget intermediate spatial weight two nearest-hop matrix entries
+KILLED keep old spatial rate without balancing (0, 1, 1, 2)
+KILLED omit common localization prefactor (0, 4, 0, 2)
+KILLED wrong removal adjoint order exact nonreal quaternionic projector
+KILLED omit conjugation on projected leg exact nonreal quaternionic projector
+KILLED wrong occupied band in creation exact nonreal quaternionic projector
+PASS finite exact local arithmetic diagnostics.
+7 modules, 43 audits, exact tests: EXIT0

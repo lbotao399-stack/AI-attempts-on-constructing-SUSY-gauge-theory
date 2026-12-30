@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<workspace>/issue1655-review/step17-source-prep/original-marked-array-review/check_record_budget.py", line 158, in <module>
+    kill('omit transpose of first ordered contraction',good!=wrong)
+  File "<workspace>/issue1655-review/step17-source-prep/original-marked-array-review/check_record_budget.py", line 135, in kill
+    def kill(name,v):assert v,name;mut.append(name)
+                            ^
+AssertionError: omit transpose of first ordered contraction

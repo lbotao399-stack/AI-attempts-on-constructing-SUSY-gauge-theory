@@ -1,0 +1,6 @@
+GradedConvolution.lean: OK
+ActualExponent.lean: OK
+ExponentIdentities.lean: OK
+FiniteCoefficientLimits.lean: OK
+PhysicalExponentReceiver.lean: OK
+PhysicalScalarLawsLimit.lean: OK

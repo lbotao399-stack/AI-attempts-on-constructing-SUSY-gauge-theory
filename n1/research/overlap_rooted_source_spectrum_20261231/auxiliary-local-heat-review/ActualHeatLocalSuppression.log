@@ -1,0 +1,5 @@
+'Step18Aux.LocalHeat.interpolate_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.dampRate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_point_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_weighted_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.actual_damping_weighted_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
