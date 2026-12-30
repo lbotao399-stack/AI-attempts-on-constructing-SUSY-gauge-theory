@@ -1,5 +1,6 @@
 import SectorGap.Contract
 import SectorGap.Suppliers
+import SectorGap.FreeClosed
 
 /-!
 # The selected interacting sector and its registered continuum threshold
@@ -202,8 +203,8 @@ theorem of_programme : Assemble Data := by
 
 /-- Produce the functions and limit theories before evaluating
 the moment tests. The original programme's placeholder limit drops out. -/
-theorem conditional : Claim := by
-  intro samples fam j l K lat hK S C h₀ hI W form h G cond rest
+theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
+  intro fam j l K lat hK S C h₀ hI W form h G cond rest
   refine of_programme lat hK S h₀ hI form h cond ?_
   intro a ha g p c hp hc ch lower
   obtain ⟨P,⟨q,e,hq,he,eq⟩,X,⟨op,D,n,o,a₀,word,after,probe⟩,tests⟩ := rest a ha g p c hp hc ch lower
@@ -225,10 +226,13 @@ theorem conditional : Claim := by
   exact ⟨NameList.withLimit P t,⟨q,e,hq,he,eq⟩,auxOf X t,
     ⟨opsOf op,G'⟩,D,n,fieldsOf o t,part,running,tests⟩
 
+/-- No free-rank hypothesis is needed. -/
+theorem conditional : Claim := from_samples FreeSamples.samples
+
 /-- The same conclusion using a direct separating lift of the free
 polynomials to invariant raw words. -/
 theorem conditional_of_lift (l : FreeSamples.Lift) : Assemble Blueprint :=
-  conditional (FreeSamples.of_lift l)
+  from_samples (FreeSamples.of_lift l)
 
 theorem conditional_of_polynomial (h : FreeSamples.PolynomialTest) : Assemble Blueprint :=
   conditional_of_lift (FreeSamples.lift_of_polynomial h)
@@ -237,7 +241,7 @@ theorem conditional_of_finite (h : FreeSamples.FinitePolynomials) : Assemble Blu
   conditional_of_polynomial (FreeSamples.finite_polynomials.mpr h)
 
 theorem conditional_of_independent (h : FreeSamples.FreeIndependent) : Assemble Blueprint :=
-  conditional (FreeSamples.independent_iff.mp h)
+  from_samples (FreeSamples.independent_iff.mp h)
 
 end SectorGap
 
@@ -258,6 +262,7 @@ end SectorGap
 #print axioms SectorGap.of_smeared
 #print axioms SectorGap.of_programme
 #print axioms SectorGap.conditional
+#print axioms SectorGap.from_samples
 
 #print axioms SectorGap.CheckedSector.lower
 #print axioms SectorGap.pair_threshold

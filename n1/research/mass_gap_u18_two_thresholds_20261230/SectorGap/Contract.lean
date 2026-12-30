@@ -226,8 +226,8 @@ def Assemble (input : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop) :
         ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, input X) →
     Outcome (Energy.cut fam h₀ hI) G j l
 
-/-- A single comparison of the two free models, then the family,
-word, limit and regulator hypotheses. -/
-def Claim : Prop := FreeSamples.Samples → Assemble Blueprint
+/-- Only the family, word, limit and regulator hypotheses. The
+all-weight comparison of the free models has been proved separately. -/
+def Claim : Prop := Assemble Blueprint
 
 end SectorGap

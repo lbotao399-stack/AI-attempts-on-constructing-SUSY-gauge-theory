@@ -45,6 +45,8 @@ def needed := [
   `LatticeDag.choice_of_massless, `LatticeDag.ExplicitLattice.grid,
   `SectorGap.UV.functions, `SectorGap.UV.limits, `SectorGap.UV.part_of_facts,
   `SectorGap.FreeSamples.equations, `SectorGap.FreeSamples.at_selection, `SectorGap.FreeSamples.at_frame,
+  `SectorGap.from_samples, `SectorGap.FreeSamples.samples, `SectorGap.FreeSamples.all_weights,
+  `PhysicalSector.free_rank_all, `PhysicalSector.rawLabel_injective, `PhysicalSector.low_covered,
   `SectorGap.FiniteRank.count, `SectorGap.FiniteRank.exact_test, `SectorGap.WindowLattice.withLimit,
   `SectorGap.UV.null_of_sectors, `SectorGap.Suppliers.discharge, `SectorGap.Suppliers.familyClosed,
   `SectorGap.Suppliers.kernel, `Recon.orderedKernel,

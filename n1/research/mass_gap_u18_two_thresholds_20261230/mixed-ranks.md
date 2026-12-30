@@ -171,7 +171,8 @@ by a nonvanishing finite minor. Thus $A_q^{-1}(\ker M.\mathrm{read})
 least that of $\ker M.\mathrm{read}\cap E$.
 
 This proves `P.NullFields`. For the reverse inequality, the frame
-and the [free-jet comparison](free-jets.md) supply `FieldEquations`
+and [the all-weight comparison](SectorGap/FreeClosed.lean) from
+[#2121](../mass_gap_u18_normalized_sector_20261230/FreeRank.lean) supply `FieldEquations`
 at every selection. The original `fieldsInSectors_of_leaves` uses it
 together with the zero integrals in §1 to exclude a nonzero
 label that acts only as a number in a sector. Both uses are on

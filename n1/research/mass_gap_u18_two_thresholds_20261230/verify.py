@@ -47,6 +47,9 @@ MASS = RESEARCH / "mass_gap_d01_ordered_mass_comparison_20261230"
 MREF = "9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5"
 RANK = RESEARCH / "overlap_sector_rank_20261231/RnkClaim.lean"
 RREF = "c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d"
+NREF = "b3649010169620f46e24fd8449670f902ea6cc95"
+NORMALIZED = RESEARCH / "mass_gap_u18_normalized_sector_20261230"
+MASS_LIFT = RESEARCH / "mass_gap_d01_residual_plus_transfer_20261230"
 LREF = VREF
 SUPPLIERS = {
     RESEARCH / "chessboard_20261230": "5247a13f1f6958d7eefb30c34e620259bd2fc2bf",
@@ -66,6 +69,9 @@ SUPPLIERS = {
 RECON = RESEARCH / "reconstruction_leaves_20261230"
 STATEMENT_TREE = "6fabb7f7b1a6d1271c7152baff43c46664eac0b8"
 PINS = {
+    NREF: {NORMALIZED: "83f11a20055fdaa94ee75db9bf56629bcd5b929f",
+           MASS_LIFT: "bb35759c61acccba1d2500a46009ee6d6c8adcca",
+           ST: STATEMENT_TREE, DAG: "4ac155b7df065187d3783d177cf6a4343916ae56"},
     RREF: {RANK: "c457a7b1b73264f7f979388ecf98b82f05b550c9", ST: STATEMENT_TREE,
            DAG: "4ac155b7df065187d3783d177cf6a4343916ae56"},
     MREF: {MASS: "9ca868077d4406257d24ef157776b3c57684b583"},
@@ -232,7 +238,9 @@ PeriodBaire.limitsP PeriodBaire.locality PeriodBaire.moments_iff PeriodBaire.nor
 PeriodBaire.on_set PeriodBaire.one_set PeriodBaire.open_limits PeriodBaire.parts_to_norm
 PeriodBaire.patterns PeriodBaire.same_field PeriodBaire.scale_eventually PeriodBaire.separated
 PeriodBaire.shift_at PeriodBaire.shifted_good PeriodBaire.shifted_mean PeriodBaire.translate_at
-PeriodBaire.uniform PeriodBaire.word_shift""".split()
+PeriodBaire.uniform PeriodBaire.word_shift
+FreeSamples.all_weights FreeSamples.finite_lift FreeSamples.independent FreeSamples.lifted
+FreeSamples.samples from_samples""".split()
 
 
 def ensure(test, why):
@@ -434,6 +442,23 @@ def family_files(base, directory):
     print(f"PASS {len(files)} family and open-leaf modules at {VREF}.", flush=True)
 
 
+def free_files(base, directory):
+    """The #2121 all-weight inequality and its MassLift dependency, adopted at #2126."""
+    names = ("CentralPolynomial ColourAction ColourMean ColourVolume FiniteSeparation "
+             "FreeDimensions FreeRank GaugeSolutions GradedRead InvariantLift JetCoefficient "
+             "JetPolynomial JetRows JetSymbols LeadingJet LinearRead MaxwellWave NameJets "
+             "PolarBases PolarImage Polarization RadialWave ScaleJets SectorKernel "
+             "SuperInterpolation SuperValues SymbolNull WavePower WavePrimitive WaveProjection "
+             "WeylWave WordBlocks WordLift")
+    files = {"PhysicalSector." + n: NORMALIZED / (n + ".lean") for n in names.split()}
+    files.update({"MassLift." + n: MASS_LIFT / (n + ".lean") for n in
+                  "Averaging Cycle Exterior Free Jets Potential Replacement Seven".split()})
+    ensure(len(files) == 41 and not set(files).intersection(directory), "rank source overlap")
+    copy_blobs(base, NREF, files.values())
+    directory.update({n: base / p for n, p in files.items()})
+    print(f"PASS {len(files)} free-rank imports at {NREF}.", flush=True)
+
+
 def shell_files(base, directory):
     """The three raw window proofs. Supply curl decay from the pinned E4 circle closure."""
     names = ("FixedWindowRate", "RawSmallShell", "RawOddShell")
@@ -455,6 +480,7 @@ def supply_files(base, directory):
     positive_files(base, directory)
     registry_files(base, directory)
     family_files(base, directory)
+    free_files(base, directory)
     shell_files(base, directory)
     package(base, LREF, *SUPPLIERS)
     files = {}
@@ -570,7 +596,8 @@ def check_graph(got, files):
             work.extend(deps[n])
     ensure({"XuGap.ContinuumGap", "XuGap.OddCurlFromCircles", "D4Bridge.CurrentProfile", "SectorGap.Suppliers",
             "D4Bridge.RawOddShell", "XuGap.ActualCommonRNU18Registry", "LatticeOpen.Weaker",
-            "PhysicalSector.Positive", "SectorGap.RegistryScalar", "SectorGap.RegisteredModel",
+            "PhysicalSector.Positive", "PhysicalSector.FreeRank", "MassLift.Potential",
+            "SectorGap.RegistryScalar", "SectorGap.RegisteredModel",
             "XuGap.ActualFiniteSU2OverlapU01", "SectorGap.Registered"} <= seen, "missing endpoint")
     print(f"PASS {len(files)} application modules, {len(seen)} reachable including GoT. "
           "No changed shadows or missing imports.", flush=True)

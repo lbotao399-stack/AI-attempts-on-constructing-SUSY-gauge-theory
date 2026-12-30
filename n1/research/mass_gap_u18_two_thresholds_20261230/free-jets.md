@@ -7,9 +7,17 @@ $$
  \tag{1} d_n+\dim_{\mathbb C}(N\cap D_n)=\dim_{\mathbb C}D_n .
 $$
 
-The inequality with $\le$ suffices for the application. This note gives
-a mathematical proof in the conventions of the pinned sources. It is
-submitted for review. The two directions have different uses. The proof of §5 targets
+The inequality with $\le$ suffices for the application. The all-weight
+Lean proof [`PhysicalSector.free_rank_all`](../mass_gap_u18_normalized_sector_20261230/FreeRank.lean)
+was contributed in #2121 and incorporated into main in #2126.
+[FreeClosed](SectorGap/FreeClosed.lean) applies it directly to the
+identical lattice statement and free model. This supplies the
+finite samples, a separating lift and the #2105 predicate at all
+weights. **The main theorem no longer assumes this inequality.**
+
+This note gives a separate mathematical proof in the conventions
+of the pinned sources. It is submitted for review. The two directions
+have different uses. The proof of §5 targets
 `FreeSamples.PolynomialTest`, which uses the original `polyDim` and
 `Smooth.value`. The theorem `conditional_of_polynomial` accepts this
 condition. The slightly more permissive `conditional_of_lift` allows
@@ -18,7 +26,8 @@ all free solutions as tests.
 * [FiniteRank](SectorGap/FiniteRank.lean) and [FreeSamples](SectorGap/FreeSamples.lean)
   formalize the reduction of the interacting `FieldEquations` to
   the lower bound on the number of independent free readings. The
-  [contract](SectorGap/Contract.lean) asks for `FreeSamples.Samples`.
+  [application](SectorGap/Application.lean) calls `from_samples`
+  with `FreeSamples.samples`.
 * [JetSymbol](SectorGap/JetSymbol.lean) proves invertibility of the
   Weyl coordinates, the determinant identity, the two transverse null
   polarizations, Maxwell and Bianchi at the symbol level, and the
@@ -35,7 +44,8 @@ all free solutions as tests.
   no differential equation among the inputs to `Jet.Data`.
 * Sections 2–5 give a **paper proof** of that comparison, including
   the nonlinear terms in the original classical evaluation. This part
-  has not been fully formalized. Section 6 proves the reverse bound.
+  for this particular polynomial family has not been fully
+  formalized. Section 6 proves the reverse bound on paper.
 * [check_free.py](check_free.py) is a separate exact polynomial and
   character check. The verification status of the application is
   [tracked here](replay.md).

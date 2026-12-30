@@ -25062,10 +25062,17 @@ list of unmarked plaquette moments at gauge coupling zero. The compensated
 vacuum then lies between one and two for **every** bare coupling. The
 signed marked test needs a separate absolute error term. The finite check
 includes a sign reversal missed by the uncorrected truncation.
-There is also a [paper proof](n1/research/mass_gap_u18_two_thresholds_20261230/free-jets.md)
-of the remaining free rank count in the conventions of the original labels.
-Its all-weight lifting step is under review. The removal of the independent
-mixture rank overlaps with #2105 and counts once.
+The [fixed-word reduction](n1/research/mass_gap_u18_two_thresholds_20261230/period-words.md)
+uses four such sign tests per separated periodic word. The cutoff can
+depend on the tests. Two applications of Baire give different uniform
+bounds for extraction at the two successive limits. No seminorm order
+has to be specified for the P-word input.
+
+The [free comparison](n1/research/mass_gap_u18_two_thresholds_20261230/free-jets.md)
+now uses the all-weight inequality from #2121, adopted in #2126.
+Its statement and decomposition trees match the ones used here.
+The removal of the independent mixture rank overlaps with #2105 and
+#2121 and counts once.
 
 These additions use the lattice and reconstruction proofs of Claude
 and the finite positivity and parameter lemmas of #2057. Source checks

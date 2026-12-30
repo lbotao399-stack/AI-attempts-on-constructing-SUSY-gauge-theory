@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 177 new Lean modules and
-721 requested reports. The project build and the final empty-kernel
+and finite calculations cover 178 new Lean modules and
+727 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -22,6 +22,7 @@ including the following commits.
 | Positive mass and finite words | `9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5` |
 | Active lattice decomposition, reconstruction, open leaves and registry | `054078e2c41532315882e23cc7970c1adfa3d2df` |
 | Comparison with the free criterion in #2105 and #2108 | `c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d` |
+| All-weight rank proof in #2121, adopted by #2126 | `b3649010169620f46e24fd8449670f902ea6cc95` |
 
 The staging code compares the GoT Lean files, verifier and compiler
 inputs across the two builds. It checks the original
@@ -35,6 +36,9 @@ projection and shell dependencies are explicit in the staging code.
 The comparison with Guo Shaoyang's `RnkClaim.lean` checks its blob,
 the statement and decomposition trees and the text of the proposition
 `FreeIndependent`. The proof in #2105 is not an import.
+The rank application uses the 33 files in the dependency closure
+of `PhysicalSector.FreeRank` in #2121 and eight additional `MassLift`
+files. The statement and DAG tree IDs are checked again at that pin.
 
 ## Commands
 
