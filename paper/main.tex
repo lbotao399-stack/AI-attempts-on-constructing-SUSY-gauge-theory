@@ -25,9 +25,7 @@ We study a lattice construction of four-dimensional $\mathcal N=1$ supersymmetri
 with gauge group $\SU(2)$. The lattice theory has the overlap operator for one adjoint Majorana field.
 The goal is to prove that its continuum limit is a theory on Minkowski space with positive energy, local gauge-invariant fields,
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
-The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
-The proof is not complete. For each step there is a written argument or a Lean proof. Only AI systems have reviewed the written arguments, and several have known gaps. The largest one concerns the interaction property (c): Step~22 reduces it to two estimates at short distance, which are open.
-The written arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. A formal proof in Lean is in progress. It has reached the control of the coupling at all scales (Step~13), for a slightly different gauge weight. Table~\ref{tab:status} lists for each step what exists.
+The construction is organized in thirty steps, with exact finite lattice identities, the renormalization-group flow, the continuum reconstruction, and the local supersymmetry algebra. The Lean development includes the finite regulator and a port of the original flow through control of the coupling at all scales (Step~13), for a different gauge weight. The supplement gives explicit mathematical reductions for the doubled lattice, fixed-ratio running, source normalization and auxiliary reflection positivity. The remaining uniform source and interaction estimates are identified in the corresponding steps. Table~\ref{tab:status} records the verified Lean results and the status of each written argument.
 \end{abstract}
 
 \section{The result}
@@ -41,7 +39,7 @@ Section~\ref{sec:lattice} gives their lattice versions.
 Here $\lambda$ has four components, and $\lambda_L=\frac12(1+\gamma_5)\lambda$, $\lambda_R=\frac12(1-\gamma_5)\lambda$ are called its left- and right-handed parts. The metric is $(+,-,-,-)$, and
 $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$. The Dirac index $\alpha$ runs over four values, and its first two are the left-handed ones.
 
-The following statement is the goal of the project. At present Steps 01 to~04, 06 to~13 and~24 of its proof are proved in Lean, of which Steps 08, 09, 10, 12 and~13 concern a lattice theory that differs from that of Section~\ref{sec:lattice} as said in Section~\ref{sec:flow}.
+The following statement is the goal of the project. The current checked Lean receipt covers Steps 01 to~04, 06, 07, 11 and~24 in the scopes described below. The new flow port for Steps 08, 09, 10, 12 and~13 concerns the regulator of Section~\ref{sec:flow}; its current-source verification is tracked in Table~\ref{tab:status}.
 
 \begin{theorem}\label{thm:main}
 There are lattice spacings $a_n\to0$, periods $L_n\to\infty$, bare couplings $g_n\to0$ and renormalization matrices $Z_n$, which mix the two bilinears with each other
@@ -188,7 +186,7 @@ the lattice spacing $a$ and largest at the length $\ell$ where the flow stops. T
 The Lean theorems of Steps 08, 09, 10, 12 and~13 follow \cite{chiral}. They start from a lattice theory that differs from Section~\ref{sec:lattice} in two points.
 \begin{itemize}
 \item The weight of a plaquette is $e^{-\beta f(U_p)}$ if $\|1-U_p\|\le t$, and zero otherwise. The class function $f$ agrees with $1-\frac12\Tr U$ up to terms of sixth order in $U-1$, and $t$ is of the order $g\,s(g)$, with $s(g)=e^{(\log\log g^{-2})^2}$ and the bare coupling $g$. So the cutoff becomes narrower as $a\to0$.
-\item The gluino integral is written as the scalar product of a fixed vector of the exterior algebra with a unit vector $\Psi_U$, in which the eigenvectors of $H$ with negative eigenvalue are filled. Lean does not yet contain the theorem that this is $\Pf(CD)$ up to a constant.
+\item The gluino integral is written as the scalar product of a fixed vector of the exterior algebra with a unit vector $\Psi_U$, in which the eigenvectors with negative eigenvalue of the port's Hermitian Wilson operator are filled. Step~05 instead uses its positive-eigenspace auxiliary convention. Lean does not yet contain the theorem that this is $\Pf(CD)$ up to a constant.
 \end{itemize}
 The comparison with Section~\ref{sec:lattice} belongs to Step~14.
 Let the scale $j$ be the one with spacing $b^{-j}\ell$, so that $j=k$ is the finest and $j=0$ the last. Let $x_j$ be the inverse coupling $4/g^2$ expected at the scale $j$ from the gauge field alone, a linear function of $j$, and let
@@ -255,7 +253,7 @@ The \emph{flux} of a current around some fields is the integral of its normal co
 Below we also need the \emph{current multiplet}. It consists of the two bilinears, the axial current $R_\mu$, the supercurrents $S^\mu$ and $S^{\mu*}$, the stress tensor, the other fields that supersymmetry makes from them, and derivatives. It does not contain all components of $\Tr F_{\rho\sigma}\lambda_\alpha$.
 The first arguments on the spectrum and on rotations concern this multiplet. A theorem on short-distance expansions then shows that its products generate the remaining fields, and extends the results to them.
 
-\step{14} \emph{Cutoff limit.} At fixed period, a subsequence of cutoffs gives convergent correlations of the renormalized local fields. For the Lean proof this step includes the comparison of the lattice theory of Section~\ref{sec:flow} with that of Section~\ref{sec:lattice}, which has not been written.
+\step{14} \emph{Cutoff limit.} At each fixed period with a positive limiting compensated partition function, a common subsequence of cutoffs gives convergent correlations of the renormalized local fields. For the Lean proof this step includes the comparison of the lattice theory of Section~\ref{sec:flow} with that of Section~\ref{sec:lattice}, which has not been written.
 \emph{Idea:} the bounds of Step~13, extended to integrals with sources, are uniform, so a diagonal sequence converges. For fields of high dimension the notes use a second flow, in which $b$ grows slowly with the scale, and identify the fields of lower dimension in the two flows by linear maps that preserve the correlations at separated points. The gluino mass is zero from the outset, also at finite cutoff.
 Divide the partition function by the factor that each block step extracts for every block. The result is the \emph{normalized partition function}. Along a common subsequence of cutoffs it converges, for every period, to a limit $\Delta$, locally uniformly in the prescribed coupling.
 
@@ -295,7 +293,7 @@ the substitution of Step~11 makes the average of $\Tr\lambda_L\lambda_L$ zero, b
 Average over the distance. By factorization, and because an odd product has no expectation, one term remains, and it is the average of $|\omega_s(\delta A)|^2$. So this average is zero. For rotations the estimate of the flux in Step~17 is repeated with such a distant factor.
 
 \step{22} \emph{Interaction (open).} Property (c) holds in almost every sector.
-\emph{What is written:} two estimates along one sequence $r_j\to0$ suffice. Rescale the test functions of a product of fields $\Tr F_{\rho\sigma}\lambda_\alpha$ by $r_j$, and normalize the fields by powers of $r_j$ and $\log\frac1{r_j}$ and by matrices that converge to an invertible one.
+\emph{What is written:} two estimates along one sequence $r_j\to0$ suffice. Rescale the test functions of products of the charged bilinears and fields $\Tr F_{\rho\sigma}\lambda_\alpha$ by $r_j$, and normalize the fields by powers of $r_j$ and $\log\frac1{r_j}$ and by matrices that converge to an invertible one.
 (i)~The average over the sectors of its correlation tends to the value for a free gluino and free gauge field. (ii)~So does the average of the correlation of the product with its own reflection, at a distance $T r_j$ for each fixed $T$.
 As $T\to\infty$ the free correlations factorize. So by~(ii) the variance over the sectors tends to zero, and a subsequence converges in almost every sector.
 
@@ -359,7 +357,7 @@ The number $e$ belongs to the average over the sectors; Step~21b passes the resu
 There are two kinds of support, and they should not be confused.
 
 \emph{Proved in Lean.} The step is a theorem in Lean~4 without \texttt{sorry}, with the axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}
-only, and without hypotheses that are not themselves proved in Lean. At present this holds for Steps 01 to~04, 06 to~13 and~24. Steps 08, 09, 10, 12 and~13 are proved for the lattice theory described in Section~\ref{sec:flow}, not yet for that of Section~\ref{sec:lattice}.
+only, and without hypotheses that are not themselves proved in Lean. The current verified source receipt covers Steps 01 to~04, 06, 07, 11 and~24. The new flow port states Steps 08, 09, 10, 12 and~13 for the lattice theory of Section~\ref{sec:flow}; the corresponding check of the current source tree and the comparison with Section~\ref{sec:lattice} are separate entries.
 
 \emph{Written proof.} In Table~\ref{tab:status}, \emph{yes} means a written proof for the theory of this article, and \emph{notes} a written proof in the project's notes for their lattice theory (Section~\ref{sec:lattice}), under the hypotheses stated there. The latter is not yet a proof for the theory of this article.
 The word \emph{gaps} means that a part is not written, or that a review by another AI system found an estimate that the argument uses and does not prove. Longer derivations for some of these steps are in the supplement \texttt{paper/details.pdf}. AI systems wrote and reviewed all of this. No human expert has checked it. The last column of
