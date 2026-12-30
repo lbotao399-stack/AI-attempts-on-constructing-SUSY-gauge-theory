@@ -1,5 +1,7 @@
 # Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers
 
+> **Current route status (Map 1.40.0):** The **adjoint overlap** construction ledger is closed at **100.00 / 100** (103/103 atomic gates complete; see [milestone map](../../milestones/README.md) and [current construction scope](../../milestones/CONSTRUCTION_SCOPE_CURRENT.md)). Separately, the **H1** conditional continuum mass-gap composition ledger is closed at **100.00 / 100** (19/19 complete), while unconditional physical input discharge continues on the 100-point **U1** ledger ([live H1/U1 scorecards](../mass_gap_h1_u1_progress_20261228/SCORE.md)). The checkpoint sections below (`36.8`, `40.48`, etc.) are preserved chronological logs from earlier December 2026 stages.
+
 ## 12 December continuation: complete reference fluctuation and sources
 
 The [complete reference fluctuation theorem](claude_donor_transfer/all_level_reference_fluctuation_sources_exact.md)

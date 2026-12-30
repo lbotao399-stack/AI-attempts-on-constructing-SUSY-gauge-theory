@@ -1,0 +1,1 @@
+regularKernel : LatticeDag.RingSplit.RegularKernel

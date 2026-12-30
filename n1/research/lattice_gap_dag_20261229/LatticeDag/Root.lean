@@ -208,19 +208,29 @@ structure ProgrammePart (P : Programme) (E : FieldNodes.Euclid P) (D : BoundsSpl
   ring : RingLeaves P
   xi : XiLeaves P E X
 
+/-- `Energy.Choice` does not depend on the gluino mass: it is about the partition functions at mass 0. -/
+theorem choice_of_massless {tr tr' : Trajectory} (e : BoundsSplit.massless tr = BoundsSplit.massless tr') (h : Energy.Choice tr') : Energy.Choice tr :=
+  have h' : Energy.Choice (BoundsSplit.massless tr') := ⟨h.ratio, h.energy⟩
+  have k : Energy.Choice (BoundsSplit.massless tr) := e ▸ h'
+  ⟨k.ratio, k.energy⟩
+
 /-- **`Final` from a family of couplings.** `Energy.choice_of_leaves` fixes one coupling `δ` and the periods `p`. Every programme on this
 trajectory, or on a thinner one, has `Energy.Choice`. So the leaves about the family replace the hypothesis `choice`. `S n` are further
-conditions that hold for almost every coupling; the leaves about the programme may use them, `Choice` and the bound of the vacuum. -/
+conditions that hold for almost every coupling; the leaves about the programme may use them, `Choice` and the bound of the vacuum.
+The programme has the spacings, periods and couplings of the family, but **its gluino mass is free**: `massless P.tr = massless (…)`. The notes choose the
+residual mass `m = a ρ` after the allowed cutoffs are known, because the exponent and the ratio in `ρ` belong to the plateau of the cutoff
+(`mass_gap_d01_vanishing_sea_mass_20261229/start.md` §2 (1); the plateaus: OA `overlap_schedule_common_dec26.md` §1), and so does
+`XuGap.SelectedSector.Diagonal.trajectory` (#2004). `Choice` and `VacuumLower` are statements at mass 0, so they hold for every such mass. -/
 theorem final_of_family {fam : CouplingFamily} {B : Energy.Boxes fam} (h : Energy.FamilyLeaves B) (cl : ClosedPart) {S : ℕ → ℝ → Prop}
     (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict fam.I, S n δ)
     (rest : ∀ δ ∈ fam.I, (∀ n, S n δ) → ∀ (p : ℕ → ℕ) (hp : StrictMono p), Energy.Choice ((fam.tr δ).sub p B.c hp B.mono) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p B.c hp B.mono) (fun i N => B.w δ (p i) (B.c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'),
-        P.tr = ((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc' ∧ ∃ E D X n o, ProgrammePart P E D X n o) : Final := by
+        BoundsSplit.massless P.tr = BoundsSplit.massless (((fam.tr δ).sub p B.c hp B.mono).sub p' c' hp' hc') ∧ ∃ E D X n o, ProgrammePart P E D X n o) : Final := by
   obtain ⟨δ, hδ, hS, p, hp, ch, lower⟩ := Energy.choice_of_leaves h cond
   obtain ⟨P, p', c', hp', hc', e, E, D, X, n, o, l⟩ := rest δ hδ hS p hp ch lower
   exact final_of_leaves P E D l.bounds l.fields l.adjoint cl.closed l.free l.equations cl.vacua cl.constant cl.ward cl.torus cl.shell l.chosen
-    l.sectors (e ▸ ch.sub hp' hc') l.named l.name l.oddNames l.flux l.cons cl.real cl.wardReal l.charges l.ring cl.average X l.xi l.renorm o l.contact l.ordered
+    l.sectors (choice_of_massless e (ch.sub hp' hc')) l.named l.name l.oddNames l.flux l.cons cl.real cl.wardReal l.charges l.ring cl.average X l.xi l.renorm o l.contact l.ordered
 
 /-- The closed leaves about the family of couplings. -/
 structure FamilyClosed : Prop where
@@ -236,7 +246,7 @@ theorem final_of_core {fam : CouplingFamily} (S : Energy.Disk fam) {k K : ℕ} {
     (rest : ∀ δ ∈ (Energy.cut fam h0 hI).I, (∀ n, G n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'),
-        P.tr = ((fam.tr δ).sub p c hp hc).sub p' c' hp' hc' ∧ ∃ E D X n o, ProgrammePart P E D X n o) : Final := by
+        BoundsSplit.massless P.tr = BoundsSplit.massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧ ∃ E D X n o, ProgrammePart P E D X n o) : Final := by
   obtain ⟨B, w, l⟩ := Energy.familyLeaves_of_core S h0 hI h f.flux f.moment f.analysis
   exact final_of_family l cl cond fun δ hδ hG p hp ch lower => rest δ hδ hG p B.c hp B.mono ch (w ▸ lower)
 

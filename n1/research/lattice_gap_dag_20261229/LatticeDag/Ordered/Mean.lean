@@ -165,7 +165,7 @@ theorem sepA_inside (tr : Trajectory) {l : Word} (h : Xi.SepA (Xi.tests l)) (ε 
   linarith [min_le_right δ ε]
 
 theorem near_of_contact {R R' : Renormalization tr} {z z' : ℕ → ℕ → Label → Test → ℂ} {G : Set Label}
-    (h : ContactIsLower G R z R' z') (w : Word) (hG : ∀ p ∈ w, p.1 ∈ G) (hw : Xi.SepA (Xi.tests w)) :
+    (h : ContactIsLowerN G R z R' z') (w : Word) (hG : ∀ p ∈ w, p.1 ∈ G) (hw : Xi.SepA (Xi.tests w)) :
     ∀ᶠ i in atTop, Tendsto (fun N => wordVal R z i N w - wordO R' z' i N w) atTop (𝓝 0) := by
   obtain ⟨δ, h0, -, hs, hi⟩ := sepA_inside tr hw 1 one_pos
   filter_upwards [h.tendsto, hi] with i h hi
@@ -182,7 +182,7 @@ theorem good_order {n : ℕ} [NeZero n] {A : Config n → Obs n} (h : A ∈ Good
   exact this h
 
 theorem near_mean_gen {R R' : Renormalization tr} {z z' : ℕ → ℕ → Label → Test → ℂ} {G : Set Label} (hv : ∀ i N, vac tr i N ≠ 0)
-    (h : ContactIsLower G R z R' z') (b : WordsBounded tr G (wordVal R z)) (w : Word) (hG : ∀ p ∈ w, p.1 ∈ G)
+    (h : ContactIsLowerN G R z R' z') (b : WordsBounded tr G (wordVal R z)) (w : Word) (hG : ∀ p ∈ w, p.1 ∈ G)
     (hs : Xi.SepA (Xi.tests w)) : ∀ᶠ i in atTop, Close (fun N => Xi.corrA R i N w) fun N => corrAO R' i N w := by
   classical
   have all : ∀ᶠ i in atTop, ∀ s ∈ w.sublists.toFinset, Close (fun N => wordVal R z i N s) fun N => wordO R' z' i N s := by
@@ -290,7 +290,7 @@ end labels
 
 /-- **The bridge for the words of A with their own mean values**, from `ContactIsLower` and the boundedness of each fixed word. -/
 theorem near_mean {R R' : Renormalization tr} {z z' : ℕ → ℕ → Label → Test → ℂ} {G : Set Label} (hv : ∀ i N, vac tr i N ≠ 0)
-    (span : Submodule.span ℂ G = ⊤) (h : ContactIsLower G R z R' z') (b : WordsBounded tr G (wordVal R z)) :
+    (span : Submodule.span ℂ G = ⊤) (h : ContactIsLowerN G R z R' z') (b : WordsBounded tr G (wordVal R z)) :
     Near tr (Xi.corrA R) (corrAO R') := by
   intro w hs
   have ew : w = List.ofFn fun j => ((w.get j).1, (w.get j).2) := (List.ofFn_get w).symm

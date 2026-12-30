@@ -20,11 +20,14 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `Chessboard` | `FieldLeaves.chess` | `FieldNodes.Chessboard P E` | none |
 | `FluxAtRealTime` | `ClosedPart.real` | `Energy.FluxAtRealTime` | none |
 | `PartitionSize` | `Energy.CoreLeaves.size` | `Energy.PartitionSize S` | none |
+| `PartitionBound` | `Energy.FamilyEstimates.bound` (in place of `PartitionSize`, `final_of_lattices`) | `Energy.PartitionBound S` | none |
+| `PartitionHolomorphic` | `hol` of `final_of_lattices` | `Energy.PartitionHolomorphic` | none |
 | `OnePoint` | `Energy.CoreLeaves.point` | `Energy.OnePoint S` | none |
 | `TwistBound` | `Energy.CoreLeaves.twist` | `Energy.TwistBound S` | none |
 | `SmallBoxes` | `Energy.CoreLeaves.small` | `Energy.SmallBoxes S k` | none |
 | `CouplingRate` | `Energy.CoreLeaves.coupling` | `Energy.CouplingRate S` | none |
 | `TwoBoxes` | `Energy.CoreLeaves.boxes` | `Energy.TwoBoxes fam k K C₁` | none |
+| `CouplingShift` | `Energy.FamilyEstimates.shift` (in place of `TwoBoxes`, `final_of_lattices`) | `Energy.CouplingShift fam l K C₁` | none |
 | `EnergyGrowth` | `Energy.CoreLeaves.growth` | `Energy.EnergyGrowth S` | none |
 | `EnergyNonneg` | `Energy.CoreLeaves.sign` | `Energy.EnergyNonneg S` | none |
 | `FluxNonneg` | `FamilyClosed.flux` | `Energy.FluxNonneg` | none |
@@ -52,6 +55,8 @@ a complex disk. For closed leaves no data occur. `DATA.md` says which data to us
 | `ManyFieldsO` | `Ordered.Leaves.many` | `Ordered.ManyFieldsO (o.notes D)` | none |
 | `SeparatedWordsO` | `Ordered.Leaves.words` | `Ordered.SeparatedWordsO P o.R E` | `Energy.Choice P.tr`, `Energy.BoxFlux P n` |
 | `EuclideanWardO` | `Ordered.Leaves.ward` | `Ordered.EuclideanWardO P o.R` | none |
+| `WardBesideHalf` | `SmallLattice.ward` (`final_of_small`; gives `WardBeside`, `ConservedBeside` and, with `OuterDecayHalf`, `EuclideanWardO`) | `Ordered.WardBesideHalf P o.R n` | none |
+| `OuterDecayHalf` | `SmallLimit.outer` (`final_of_small`) | `Ordered.OuterDecayHalf P o.R n` | none; it asks something only where the vacuum energy is zero |
 | `Contact` | `ProgrammePart.contact` | `Ordered.Contact D o` | none |
 | `SpinTable` | `RingLeaves.spins` | `Ring.SpinTable P` | none |
 | `SquareNotClosed` | `RingLeaves.square` | `Ring.SquareNotClosed P` | none |

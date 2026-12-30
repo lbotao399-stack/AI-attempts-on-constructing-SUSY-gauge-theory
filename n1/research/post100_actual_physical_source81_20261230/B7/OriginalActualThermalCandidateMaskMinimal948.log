@@ -1,0 +1,7 @@
+'XuGap.OriginalActualThermalCandidateMask948.inactiveInverse_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalCandidateMask948.inactiveInverse_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualThermalCandidateMask948.inactiveSchur' depends on axioms: [propext, Classical.choice, Quot.sound]

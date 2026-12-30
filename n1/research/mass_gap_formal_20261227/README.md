@@ -11,7 +11,9 @@ Kai Xu, [arXiv:2612.20720v2](https://arxiv.org/abs/2612.20720v2),
 1071–1192 and 2181–2245. SHA-256
 **8fc6803b050660df6e5c27e270f16cbc398f0145cf8c6dd6f942a8a4dfdb3b66**.
 
-[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md)
+[Unconditional completion standard](COMPLETION.md) · [Current score](SCORE.md) · [Dedicated H1 & U1 100-point scorecards](../mass_gap_h1_u1_progress_20261228/SCORE.md)
+
+> **Current H1 / U1 100-point status:** On the dedicated two-ledger mass-gap tracking system ([`../mass_gap_h1_u1_progress_20261228/SCORE.md`](../mass_gap_h1_u1_progress_20261228/SCORE.md)), the **H1** conditional continuum mass-gap composition is closed at **100.00 / 100** (19/19 obligations complete), and active work tracks unconditional physical lattice-to-continuum input discharge on the separate 100-point **U1** ledger.
 
 ## 1. The two conclusions
 

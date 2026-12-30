@@ -1,0 +1,6 @@
+'XuGap.ActualThermalGlobalOwnerContraction851.quad_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThermalGlobalOwnerContraction851.outColumn_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThermalGlobalOwnerContraction851.outSq_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualThermalGlobalOwnerContraction851.global_owner_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

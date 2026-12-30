@@ -12,6 +12,10 @@ A leaf is one Lean proposition that one pull request could prove. `final_of_leav
 
 `final_of_small` starts from smaller leaves: those that contain an estimate and routine work are split ([SPLITS.md](SPLITS.md)). It constructs the limit theories, so `Chosen`, `Named` and `AdjointIsReflection` are not among its hypotheses.
 
+`final_of_lattices` is the same for the explicit lattices of the notes (periods `3^i`, spacings `1 / (32 · 3^j · 3^(l N))`). There `Grid` is a theorem, `CouplingShift` replaces `TwoBoxes`, and `PartitionBound` with the closed `PartitionHolomorphic` replaces `PartitionSize`.
+
+In these theorems the hypothesis `rest` fixes the trajectory of the programme up to its gluino mass (`massless P.tr = massless (…)`): the notes choose the residual mass after the allowed cutoffs are known. The older form with the mass implies this one (`Checks/FreeMass.lean`).
+
 Seven hypotheses of the other theorems are choices and not leaves: `Choice` (couplings and periods), `Chosen` (`P.limit` is the reconstructed theory), `Named` (which
 lattice fields become the currents and the charges), `Renorm` (the renormalizations commute with the reflections and with parity, the subtracted scalar is linear and respects translations, reflections and size (`ScalarConditions`), the small torus uses the same fields at mass 0 (`atZero`), and the label of the plus bilinear is the bilinear itself times `X.Z`, exactly (`plus`)),
 `AdjointIsReflection` (the adjoint of a field is its reflection in time), `PlusName` (the field named `φ` is the plus bilinear) and `OddNames` (the names of the currents are odd labels). One map for labels
@@ -45,7 +49,9 @@ the ordered fields, is proved here (`exists_levels`).
 | `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
 | `Energy.lean` | `VacuumEnergyZero`, from the choices `Choice`, `Named` and three leaves |
 | `Energy/` | `Family.lean`: the condition `Choice` from eight core leaves about one family of partition functions and three routine leaves. `Flux.lean`, `Odd.lean`: `BoxFlux` and `OddCurrents` from `FluxFormula` and `ConservedBeside` |
-| `Split/` | `final_of_small` and the 24 smaller leaves: `Fields/`, `Charges/`, `Ring/`, `Descend.lean`. **Proved**: the leaves that were split, from the smaller ones, and the construction of the limit theories |
+| `Split/` | `final_of_small` and the 25 smaller leaves: `Fields/`, `Charges/`, `Ring/`, `Ward.lean`, `WardHalf.lean`. **Proved**: the leaves that were split, from the smaller ones, the reflection of the point functions at all different points (`Reflect.lean`), and the construction of the limit theories |
+| `Split/Lattice.lean` | **proved**: `Grid` and two of three clauses of `TwoBoxes` on the lattices of the notes |
+| `Split/Partition.lean` | **proved**: `PartitionSize` from its bound and a closed statement, if the partition functions on the disk are the formulas of the notes |
 | `Freeze.lean` | fingerprints of all leaves, choices and final theorems (see Check) |
 | `PeriodicAlgebra.lean` | **proved**: correlation functions on the small periodic torus are linear, and odd fields anticommute |
 | `Symmetry.lean` | **proved**: reflections and fermion parity of lattice polynomials and labels |
@@ -57,6 +63,8 @@ the ordered fields, is proved here (`exists_levels`).
 | `OneCoupling.lean` | **proved**: one coupling and one sequence of periods with vacuum energy to zero and bounded deficit |
 | `SectorNodes.lean` | `Disintegration`, `SectorExpansion`, `SectorContinuation`: from the mixture to one vacuum |
 | `Checks/` | small models in which leaves hold together. They test quantifiers, not physics. `Joint.lean`, `TwoVacua.lean`: the same for leaves of several files at once. `Trivial.lean`: leaves of the form "there are data such that ..." that a trivial choice of the data would prove from their conclusion. `CanonicalSize.lean`: what the clause of this name excludes |
+| `Checks/LatticeModel.lean` | **proved**: a family of couplings on the lattices of the notes exists, and `CouplingShift` can hold |
+| `Checks/FreeMass.lean` | **proved**: the hypothesis `rest` with the mass fixed in advance implies the present one, and every admissible mass is allowed |
 | `Checks/FamilyModel.lean` | **proved**: a model of the closed statement `FamilyAnalysis`, and what a wrong scalar does to `EnergyGrowth` |
 | `Checks/SeamModel.lean` | **proved**: `SeamTranslation` holds in the model of `BoundsModel`, where the fields are not 0 |
 | `Checks/MeanScalar.lean` | **proved**: with the exact mean value as scalar, all clauses of `Renorm` about the scalar hold together, given a nonzero vacuum integral, the leaf `GridTranslation D.raw` and the reflection of a mean value |
@@ -85,4 +93,4 @@ three input modules are replaced by the definitions themselves.
 
 **Frozen texts.** `LatticeDag/Freeze.lean` has a table with one fingerprint for each leaf, each choice and each final theorem: a hash of the statement and of all definitions below it that are
 not in Mathlib. It is compiled by `verify.py` and fails if a text or a premise changes, if a hypothesis of a final theorem is not in the table, or if `final_of_nodes`, `final_of_leaves` or
-`final_of_core` or `final_of_small` does not conclude `LatticeGap.Final`. A leaf changes only together with a note on #1686.
+`final_of_core`, `final_of_small` or `final_of_lattices` does not conclude `LatticeGap.Final`. A leaf changes only together with a note on #1686.

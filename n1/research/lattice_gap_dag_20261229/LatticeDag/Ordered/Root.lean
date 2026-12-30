@@ -33,14 +33,16 @@ def Fields.notes (o : Fields P) (D : Notes P.tr) : Notes P.tr := swap D (atZero 
 /-- **Leaf.** Contact is lower: the plain fields `P.R`, `D.R` give on the large torus the same words as the ordered fields `o`, up to an error that tends to 0 with the cutoff at
 each fixed period, uniformly in the words. The scalar of `P.R` is the one that `MassComparison` uses.
 The labels are in `D.G`, the fields of definite parity, as in the other leaves for the notes' data: outside `D.G` the scalar `D.z` is free, and the statement is false for some choices of it. `near_mean`
-carries the result to all labels. The period from which it holds does not depend on the labels: the note has it at each fixed period, and only `r` depends on the labels.
+carries the result to all labels. The period from which it holds does not depend on the labels: the note has it at each fixed period.
+At mass 0 the number `r` of derivatives depends on the labels only; `filledCells_of_ordered` needs this. At mass above 0 it may also depend on the number of fields (`ContactIsLowerN`): the norm of
+Products §1, with which Corollary 5 is proved, grows with the length of the word, while at mass 0 each label has its own group (Products §5). The uses fix the word or its length first.
 `D` and `o` are chosen together, as the two sets of fields of the notes. The conditions on `D` alone do not give this leaf: change `D.z` at one label, or at the label `k` for the periods below `k`, and
 all of `Renorm` still holds, but this leaf fails (attack of 2026-12-30, in Lean).
 Source: #1884 (merged through #1896, accepted conditionally on the November estimates), Theorem 3 (12), for supports in separate cells; without cells as here: #1910
 Theorem 2, part A (merged, accepted conditionally in #1916). #1884 constructs the plain coefficients from the ordered ones, linearly in the label and covariantly. Mass above 0 (`massive`): Corollary 5 of the
 same note (added by #1992, merged; conditional on D01). It does not give `massive` completely; two steps are open on paper: `tiedScalar` against its scalar, uniformly in the test functions, and `ren_bound` at mass `m` with a constant for all periods (review on #1992), and for words of one field #1628, `products.md` §4 (4). Owner: upstream. Closest merged: `plus_contact` in `LatticeGap/Xi/Ensemble.lean`, one identity for the inverse of the overlap operator. -/
 structure Contact (D : Notes P.tr) (o : Fields P) : Prop where
-  massive : ContactIsLower D.G P.R (tiedScalar P.R D) o.R o.z
+  massive : ContactIsLowerN D.G P.R (tiedScalar P.R D) o.R o.z
   zero : ContactIsLower (tr := massless P.tr) D.G D.R D.z (atZero o.R0) o.z0
 
 /-- The six leaves about words on the large torus, for ordered fields. `SeparatedWords` holds for zero vacuum energy, as in the notes: the two premises say this for the

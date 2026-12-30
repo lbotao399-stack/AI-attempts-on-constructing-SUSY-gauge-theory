@@ -70,7 +70,10 @@ structure Frame.Sizes (F : Frame M T) : Prop where
     ‖ℓ ((F.J (N + 1) i).symm u)‖ ≤ C * F.r i ^ (4 - ((N : ℝ) + 1) / 2 + 2 / 100) * ‖u‖
 
 /-- [OA Chiral ring relation, Lemma 3] for `E = Q̄_- S`, with `(n+1)/2 = w_*`. `S` has a parity. The sequences `k i • E` and `V i` converge in the free coordinates.
-Then the bracket of the limits is a limit of variations. -/
+Then the bracket of the limits is a limit of variations.
+The note states this along a subsequence on which the subspaces of the variations converge; here it is asked along the whole sequence `σ`. This follows, though the
+note does not write it: the dimension of the subspaces is fixed, so every subsequence has a further one on which they converge, and then the bracket lies in the limit.
+Hence the distance of the bracket to the subspaces goes to 0 along `σ`. -/
 def Frame.Shell (F : Frame M T) : Prop :=
   ∀ (m a b n : ℕ), n + 1 + 5 + 2 * m = a + 1 + b → ∀ g : MvPolynomial (Fin 2) ℂ, g.IsHomogeneous m →
     ∀ S ∈ T.dim a, (∃ p : ℂ, T.rot (-1, -1) S = p • S) → T.δb 0 S ≠ 0 →

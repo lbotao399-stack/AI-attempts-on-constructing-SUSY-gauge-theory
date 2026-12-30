@@ -1,0 +1,1 @@
+torusTranslation : ∀ {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P), LatticeDag.Split.TorusTranslation X

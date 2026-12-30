@@ -94,7 +94,6 @@ theorem small_points (h : ∀ s, Agree (G s) (G' s)) {n : Names} (p : SmallPoint
   chess z D a b c d e f g := p.chess z D a b (fun s V => null_eq (h s) ▸ c s V) (fun s => points (h s).symm (d s)) (fun s => trans (h s).symm (e s)) (fun s => refl (h s).symm (f s)) g
   free := p.free
   equations s k := by have := p.equations s k; change _ ≤ Module.finrank ℂ ↥(null (G s) ⊓ Label.dim k) at this; rwa [null_eq (h s)] at this
-  descends s := null_eq (h s) ▸ p.descends s
 
 theorem sepWords (h : ∀ s, Agree (G s) (G' s)) (w : Xi.SeparatedWords P ⟨o, G⟩) : Xi.SeparatedWords P ⟨o, G'⟩ := fun s k V f hf => by
   have := w s k V f hf

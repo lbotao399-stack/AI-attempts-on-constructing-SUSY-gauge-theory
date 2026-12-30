@@ -1,0 +1,5 @@
+'XuGap.OriginalActualNativeH11OwnerMinimal948.ball_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualNativeH11OwnerMinimal948.nonTree_inactive_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativeH11OwnerMinimal948.omitted_rowH11' depends on axioms: [propext, Classical.choice, Quot.sound]

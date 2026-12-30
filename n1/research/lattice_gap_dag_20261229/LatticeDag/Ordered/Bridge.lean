@@ -59,6 +59,16 @@ def ContactIsLower (G : Set Label) (R : Renormalization tr) (z : ℕ → ℕ →
   ∃ r : Finset Label → ℕ, ∀ᶠ i in atTop, ∀ (𝓥 : Finset Label) (n : ℕ) (δ M η : ℝ), (∀ V ∈ 𝓥, V ∈ G) → 0 < δ → 0 < η →
     ∀ᶠ N in atTop, ∀ w, Plain tr i 𝓥 n (r 𝓥) δ M w → ‖wordVal R z i N w - wordO R' z' i N w‖ ≤ η
 
+/-- The bridge for words of bounded length: the number `r` of derivatives may depend on the number `n` of fields. This is enough wherever the length of the word is fixed first. -/
+def ContactIsLowerN (G : Set Label) (R : Renormalization tr) (z : ℕ → ℕ → Label → Test → ℂ) (R' : Renormalization tr)
+    (z' : ℕ → ℕ → Label → Test → ℂ) : Prop :=
+  ∃ r : Finset Label → ℕ → ℕ, ∀ᶠ i in atTop, ∀ (𝓥 : Finset Label) (n : ℕ) (δ M η : ℝ), (∀ V ∈ 𝓥, V ∈ G) → 0 < δ → 0 < η →
+    ∀ᶠ N in atTop, ∀ w, Plain tr i 𝓥 n (r 𝓥 n) δ M w → ‖wordVal R z i N w - wordO R' z' i N w‖ ≤ η
+
+theorem ContactIsLower.bounded {R R' : Renormalization tr} {z z'} {G : Set Label} (h : ContactIsLower G R z R' z') : ContactIsLowerN G R z R' z' :=
+  let ⟨r, h⟩ := h
+  ⟨fun 𝓥 _ => r 𝓥, h⟩
+
 /-! ## The leaves of the notes, for ordered fields -/
 
 /-- **Leaf B6, the filled torus, mass 0, ordered fields.** The expectation of a word with at most `k` fields in each cell of the torus is at most
@@ -158,13 +168,13 @@ theorem filledCells_of_ordered {D : Notes tr} (hG : 0 < D.a₀) {R z}
     _ ≤ _ := pow_add_pow_le (by linarith) zero_le_one e
 
 theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z z'} {S y}
-    (hR : ContactIsLower D.G R z R' z') (hD : ContactIsLower (tr := massless tr) D.G S y D.R D.z) (h : MassComparisonO R' z' D) :
+    (hR : ContactIsLowerN D.G R z R' z') (hD : ContactIsLower (tr := massless tr) D.G S y D.R D.z) (h : MassComparisonO R' z' D) :
     MassComparison R z (swap D S y) := by
   obtain ⟨r1, h1⟩ := hR
   obtain ⟨r2, h2⟩ := hD
   intro 𝓥 k ρ ε h𝓥 hε
   obtain ⟨r, h⟩ := h 𝓥 k ρ ε h𝓥 hε
-  refine ⟨max r (max (r1 𝓥) (r2 𝓥)), ?_⟩
+  refine ⟨max r (max (r1 𝓥 k) (r2 𝓥)), ?_⟩
   filter_upwards [h, h1, h2, tr.side_lim.eventually_ge_atTop (2 * (ρ + ε))] with i h h1 h2 hs η hη
   filter_upwards [h (η / 3) (by linarith), h1 𝓥 k ε 1 (η / 3) h𝓥 hε (by linarith), h2 𝓥 k ε 1 (η / 3) h𝓥 hε (by linarith)]
     with N h h1 h2 w hw
@@ -174,7 +184,7 @@ theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z 
     have b := PiLp.norm_apply_le x μ
     rw [Real.norm_eq_abs] at b
     linarith
-  have m : ∀ {s}, s ≤ max r (max (r1 𝓥) (r2 𝓥)) → ∀ p ∈ w, ∀ j ≤ s, SchwartzMap.seminorm ℂ 0 j p.2 ≤ 1 :=
+  have m : ∀ {s}, s ≤ max r (max (r1 𝓥 k) (r2 𝓥)) → ∀ p ∈ w, ∀ j ≤ s, SchwartzMap.seminorm ℂ 0 j p.2 ≤ 1 :=
     fun hs p hp j hj => hw.norm p hp j (hj.trans hs)
   have a := h w ⟨hw.len, hw.label, hw.supp, m (le_max_left _ _), hw.sep⟩
   have b := h1 w ⟨hw.len, hw.label, ins, m ((le_max_left _ _).trans (le_max_right _ _)), hw.sep⟩
@@ -189,7 +199,7 @@ theorem massComparison_of_ordered {D : Notes tr} {R R' : Renormalization tr} {z 
   linarith
 
 /-- One word, any test functions. -/
-theorem ContactIsLower.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label} (hc : ContactIsLower G R z R' z') :
+theorem ContactIsLowerN.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label} (hc : ContactIsLowerN G R z R' z') :
     ∀ᶠ i in atTop, ∀ (δ : ℝ) (w : Word), (∀ p ∈ w, p.1 ∈ G) → 0 < δ → Inside tr i δ w → w.Pairwise (Sep δ) →
       Tendsto (fun N => wordVal R z i N w - wordO R' z' i N w) atTop (𝓝 0) := by
   classical
@@ -198,8 +208,8 @@ theorem ContactIsLower.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label
   rw [Metric.tendsto_nhds]
   intro η hη
   let 𝓥 := (w.map Prod.fst).toFinset
-  let M : ℝ := (w.map fun p : Mark => ∑ j ∈ Finset.range (r 𝓥 + 1), SchwartzMap.seminorm ℂ 0 j p.2).sum
-  have h0 : ∀ p : Mark, 0 ≤ ∑ j ∈ Finset.range (r 𝓥 + 1), SchwartzMap.seminorm ℂ 0 j p.2 := fun p =>
+  let M : ℝ := (w.map fun p : Mark => ∑ j ∈ Finset.range (r 𝓥 w.length + 1), SchwartzMap.seminorm ℂ 0 j p.2).sum
+  have h0 : ∀ p : Mark, 0 ≤ ∑ j ∈ Finset.range (r 𝓥 w.length + 1), SchwartzMap.seminorm ℂ 0 j p.2 := fun p =>
     Finset.sum_nonneg fun _ _ => apply_nonneg _ _
   filter_upwards [hc 𝓥 w.length δ M (η / 2) (fun V hV => by obtain ⟨p, hp, rfl⟩ := List.mem_map.1 (List.mem_toFinset.1 hV); exact hG p hp) hδ (by linarith)] with N h
   have := h w ⟨le_rfl, fun p hp => List.mem_toFinset.2 (List.mem_map_of_mem hp), hi, fun p hp j hj => ?_, hs⟩
@@ -207,7 +217,12 @@ theorem ContactIsLower.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label
   · refine le_trans (Finset.single_le_sum (f := fun j => SchwartzMap.seminorm ℂ 0 j p.2) (fun _ _ => apply_nonneg _ _)
       (Finset.mem_range.2 (Nat.lt_succ_of_le hj))) ?_
     exact List.single_le_sum (fun x hx => by obtain ⟨q, -, rfl⟩ := List.mem_map.1 hx; exact h0 q) _
-      (List.mem_map_of_mem (f := fun p : Mark => ∑ j ∈ Finset.range (r 𝓥 + 1), SchwartzMap.seminorm ℂ 0 j p.2) hp)
+      (List.mem_map_of_mem (f := fun p : Mark => ∑ j ∈ Finset.range (r 𝓥 w.length + 1), SchwartzMap.seminorm ℂ 0 j p.2) hp)
+
+/-- One word, any test functions. -/
+theorem ContactIsLower.tendsto {R R' : Renormalization tr} {z z'} {G : Set Label} (hc : ContactIsLower G R z R' z') :
+    ∀ᶠ i in atTop, ∀ (δ : ℝ) (w : Word), (∀ p ∈ w, p.1 ∈ G) → 0 < δ → Inside tr i δ w → w.Pairwise (Sep δ) →
+      Tendsto (fun N => wordVal R z i N w - wordO R' z' i N w) atTop (𝓝 0) := hc.bounded.tendsto
 
 theorem reflectionPositive_of_ordered {D : Notes tr} {R z}
     (hθ : ∀ μ, ∀ V ∈ D.G, D.θ μ V ∈ D.G) (hc : ContactIsLower (tr := massless tr) D.G R z D.R D.z) (h : ReflectionPositiveO D) : ReflectionPositive (swap D R z) := by

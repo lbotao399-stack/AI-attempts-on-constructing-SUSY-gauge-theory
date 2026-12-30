@@ -21,7 +21,8 @@ variable {P : Programme}
 `ω(∏ O(D(u)V_i; g_i∘u⁻¹)) = ω(∏ O(V_i; g_i))`"]
 Difference from the note: the note speaks about one limit functional, with one subsequence of cutoffs for all periods. `Tiny` asks the same if the subsequence of cutoffs
 may be another one for each period, as `SeparatedWordsO` does. The proof in the note looks at one period after the other (compare l. 459-460 there: "For a fixed period of the
-sequence, a limit of the functional along any subsequence"). -/
+sequence, a limit of the functional along any subsequence"). "Every selection" needs the same thinning of the trajectory as `VariationDescends`: a `Selection`
+contains the convergence of time-ordered words only, and after the thinning the limits of all separated words exist. -/
 def WordRotationO (P : Programme) (R' : Renormalization P.tr) (o : Selection P.R → Ops) : Prop :=
   ∀ (s : Selection P.R) (A B : SL2), A.1 ∈ unitaryGroup (Fin 2) ℂ → B.1 ∈ unitaryGroup (Fin 2) ℂ → ∀ R : E4 ≃ₗᵢ[ℝ] E4,
     (∀ x, euc (R x) = A.1 * euc x * B.1ᵀ) → ∀ (k : ℕ) (V : Fin k → Label) (f : Fin k → Test), Sp f →

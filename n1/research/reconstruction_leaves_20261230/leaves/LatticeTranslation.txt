@@ -1,0 +1,1 @@
+latticeTranslation : ∀ {tr : LatticeGap.Trajectory} (R : LatticeGap.Renormalization tr), LatticeDag.Split.LatticeTranslation R

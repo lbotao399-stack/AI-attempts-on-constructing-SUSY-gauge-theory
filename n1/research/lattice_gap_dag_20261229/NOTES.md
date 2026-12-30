@@ -95,16 +95,17 @@
   allow this choice is MG Twisted pair (2); not proved in Lean.
 - `PowerDecay` is a step of an argument by contradiction. With `LogLower` it says the same as `AnomalyNonzero`.
 
-- **The split (`Split/`, `final_of_small`).** The limit theories are made in the proof, not given, so `Chosen` and `Named` can hide no claim. One was hidden there: a variation of a field that is 0 is 0. It is the leaf `VariationDescends`.
+- **The split (`Split/`, `final_of_small`).** The limit theories are made in the proof, not given, so `Chosen` and `Named` can hide no claim. One was hidden there: a variation of a field that is 0 is 0. It is the proposition `VariationDescends`, a theorem from the leaf `WardBesideHalf`.
 - Leaves about the functions of the words are asked for functions that are smooth at different points. Without it the leaf would speak about every function that is equal almost everywhere, and would be false.
 - `LatticeCharge` is stated at mass 0. The first version had the mass of the programme, where the charge modulo four is no symmetry.
 - `Frame.step` was added after a proof of `ScalarStep` on paper needed it: the frame at short distance is one map for all dimensions.
+- The gluino mass of the programme is not fixed by the family of couplings. The first version of `rest` fixed it before the cutoffs were known, so the residual mass of the notes, which depends on the plateau of the cutoff, could not be used.
 - The cutoffs of `freeM` are radial by definition. The first version took any smooth cutoff, which need not be invariant under rotations.
 
 ## Open doubts
 - `LorentzFixed` has the weakest support among the sector leaves: it is false without locality.
 - Satisfiability is argued least well for `SameExpansion` and `NullInP`.
 - `PartitionSize` for the twisted boundary condition: the note says that the packets of the periodic case apply again and does not go through them.
-- `FluxFormula`: at a fixed period the label of the current may depend on the cutoff. The parts are in the notes: the labels converge first in the cutoff at each period, then in the period (`overlap_schedule_older_fields_dec26.md`, Theorem 2, proof (a)), and `overlap_trace_action_dec26.md` has the limit in the cutoff. That they together give this one formula is not written.
+- `FluxFormula`: at a fixed period the label of the current may depend on the cutoff. The parts are in the notes: the labels converge first in the cutoff at each period, then in the period (`overlap_schedule_older_fields_dec26.md`, Theorem 2, proof (a)), and `overlap_trace_action_dec26.md` has the limit in the cutoff. That they together give this one formula is not written. Written since then in OA `overlap_flux_fixed_period_dec30.md` (#1999), on a selection of cutoffs first and of periods second; `Choice` allows it.
 - Leaves without a paper proof are listed at the top of `WANTED.md`.
 - The upper and lower bound of the magnetic pair in the notes depends on estimates of November that were not checked again.

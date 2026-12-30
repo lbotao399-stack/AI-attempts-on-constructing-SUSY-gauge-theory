@@ -1,0 +1,7 @@
+# Actual averaged scalar, microscopic translation core and primitive tube
+
+On the original selected physical carrier, the actual final averaged scalar binds both start laws to the local mixed-switch/slab source. One native translation difference, followed by the original cutoff limits, gives the physical translation difference quotient; a joint spectral Laplace/Fourier core argument is included. The primitive Wightman tube, joint Schwartz boundary for arbitrary forward-cone imaginary gaps, and real-time cyclicity follow from the actual cone, point heat and spacetime graph-energy suppliers and Euclidean word density.
+
+The finite spacelike complex-boost identity is independently statically reviewed and checked in Lean 4.32: exact seven ordinary axiom reports, trust 0. This is the finite geometry lemma, not a proof of the full physical energy or cone supplier. The analytic arguments retain their stated original-carrier inputs and do not imply an unconditional same-carrier, physical Ward or mass-gap gate. No assessment or rubric change.
+
+The selected-coupling quantifier crosswalk preserves the exact original e=0 selection and common extraction; it names its still-needed original pressure and integrability inputs. The omitted-secondary transport estimate uses actual literal absolute row and column strengths, the native threshold, true witnesses and a preselected shared strict reserve, rather than an independent omitted-energy hypothesis. Both analytic notes received narrow independent peer acceptance.

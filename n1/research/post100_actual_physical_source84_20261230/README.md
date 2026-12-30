@@ -1,0 +1,11 @@
+# Exact 4.32 weighted owner contraction and finite source switch
+
+The verified finite physical row and energy-occurrence modules are replayed against the restored exact Lean 4.32 and Mathlib pin. The two new exact thermal modules prove the physical weighted innovation contraction under the genuine complete normalized columns and the global owner assembly from true disjoint outgoing coordinate ownership. The independent source reviewer checked the exact final bytes and four ordinary standard-axiom reports for each new root.
+
+The real Boolean switch algebra is separately verified in Lean 4.32 (five standard reports, direct captured transcript). The accompanying mathematical source establishes the mixed fixed retained-start binding and strict-half positivity after cutoff, and local observation dual retained-start error under the original mixed marked hypotheses. No finite-cutoff reflection positivity is assumed.
+
+All source roots and replay logs/transcripts are separate from the mathematical scope notes. The literal original full interacting source caps and all-depth same-history native realization remain required. No U1 assessment or rubric change.
+
+The additional final WeightedOwnerAssembly root (five ordinary reports, exit 0) eliminates separately assumed local Q/M and contraction premises from the literal marker/padded-column representation. The exact assigned outgoing column Gram, true weighted precision inverse, complete physical row source and finite-tail controls remain actual physical inputs; zero padding is not row truncation. Independent static source review accepted this exact version.
+
+The general NormedRing Boolean switch variant supersedes the real-valued version mathematically and has a separate strict five-report replay and static independent review. It preserves noncommutative product order and exact iterated differences. The two standalone variants have identical theorem namespaces: do not import them together. The accompanying post-cutoff compact-two-step source gives strong local observation dual convergence on the selected volume subsequence under the literal whole-word pullback, and the joint retained/volume fixed-profile consequence is not a simultaneous microscopic-cutoff/volume theorem.

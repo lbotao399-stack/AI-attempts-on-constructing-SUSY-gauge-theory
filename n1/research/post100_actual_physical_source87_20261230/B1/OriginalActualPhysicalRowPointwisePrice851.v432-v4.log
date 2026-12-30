@@ -1,0 +1,22 @@
+'XuGap.ActualPhysicalRowPointwisePrice851.directQuadraticGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.physicalQuadraticStrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.physicalLinearStrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.retainedSecondarySquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.omittedSecondaryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.physicalCoarseSmall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.physicalCoarseMedium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPointwisePrice851.physicalCoarseLarge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

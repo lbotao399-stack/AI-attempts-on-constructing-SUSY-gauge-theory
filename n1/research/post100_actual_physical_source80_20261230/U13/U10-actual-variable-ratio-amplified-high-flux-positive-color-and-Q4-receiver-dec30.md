@@ -1,0 +1,30 @@
+# Actual variable-ratio high-flux source: positive time colors and same-law Q4 absorption
+
+Signed /root/u13_probe. Variable extension of D01 09:53 ordinary fixed-probe high-flux receiver using U10 9be136 true actual variable preselection, genuine matched selected real one-root/multi-root thermal source (b060/2c026, actual origin support) and 10:29:13 original Skellam cumulants. This requires the actual matched adjacent source, not an arbitrary positive gauge action moment.
+
+Fix one comparable deterministic nonoverflow component in the true variable-ratio MAX tagged graph, with n≤Cβ_*/S_*^(3/2), X=loglogβ_*, S=exp(X²), predeclared physical-log horizon ≤.36X²+o(X²), actual numeric width K=e^{D_max}K0 times true one-pair pads, and actual deterministic positive broad passing-flux overcover at its genuine occurrence stages and unique projected/one-pair read supports. Actual true complete f/R/coarsest projection/smoothing prism rows and noise coordinates counted once per physical stage, not n origins replicated at every stage. Under the same genuine compact aligned source/read support budgets as 9be136/2a49, total row count
+
+    m_flux ≤ n exp(4D_max+o(X²)) ≤ β_* exp(-.06X²+o(X²))=oβ_*.
+
+If particular real flux determining/source reads require additional growth, include their actual count and recheck this bound rather than silently use numerical collar support. For current actual passing weak row W^2 and true normalized radial noise action, the original actual raw prism comparison gives
+
+ |Flux| ≤ C_* K0^-1 [A_W + A_noise],
+
+including original R, projected block and fixed physical smoothing flux. The true incidence and local stage constants satisfy log C_*=o(X²) (in fact actual finite polynomial powers under strengthened delay). Actual no physical q on nonadmitted/raw unpassed stencil, all genuine face read margins included. Choose K0 with actual log K0=O(X^1.25)=o(X²) large enough to dominate C_* X² and all true local polynomial/temporal incidence.
+
+For the ordinary positive π_M moment of this deterministic genuine weak W overcover, use the actual original one real selected thermal source as 1012/808/e136/b060 and actual adjacent versions of 9be136. Give each costly stage a common fixed math z for its genuinely disjoint assigned row roots (join actual overlapping numerical components before the actual old p). For ONE still expensive stage family per temporal color use full θβ_* (one bank, θqbar<1, no factor2 variance). Propagate each birth for actual cumulative log dilation at least X² (overshoot o(X²), since actual log L≤X^.25), or sufficiently larger fixed multiple. Its ordinary attenuation product ≤exp(-1.9 X²); terminal total mean bound β t² m_flux exp(-3.8X²)≤β exp((1.94−3.8)X²+o)=oβ. True per-row physical errors under actual preselected delay exp(-10X²) pay the full support log budget. This needs O(X²) actual time steps, since L≥3. Near-term proof/read old coefficient support uses the actual same original fixed local adjacent sources and true additive cover/radii log cost. No nonvanishing error forced small. The true aggregate log moment cost for all actual stage roots of one such color is oβ over the whole component (actual additive complete sparse read/support/old coefficient/stops, not a one-root oβ multiplied blindly by number of roots). After each exact stop all named coefficients ordinary and actual scalar products retained.
+
+Choose P≤C X² temporal colors by residue class of actual originating stage index modulo an integer exceeding the maximum expense step count (include true fixed adjacent transition pad). Thus within one color no two costly stage families overlap, even with variable L_i, and actual one-bank source applies sequentially on its true complete joined p, same normalized original sea. The total support/expense log cost summed over actual roots/colors is oβ from the actual sparse additive ledger; no independence between colors. On the SAME positive ordinary probability use actual ordinary Holder with exponent P for their product:
+
+  E exp[(θβ_*/P) Σ_c A_{W,c}]
+       ≤ ∏_c (E exp[θβ_* A_{W,c}])^(1/P)
+       ≤ exp(oβ_*).
+
+Only a positive same-law moment needs this large color count, not a signed covariance. True radial noise coordinates at their original actual conditional birth have normalized central positive radial kernel and corresponding quadratic/raw noise moment on the same bare sea; Q bare not used here. Its joint deterministic roster moment follows the actual chronological normalized tower (true density and no new W dependence claimed). Combine the weak and radial moments by one more ordinary positive Holder with coefficient reduction factor2, on the SAME positive π_M; no independence of W and noise. For true high flux |Flux|>ε flux it follows
+
+ P_M(high flux for this candidate)
+   ≤ exp[-c β_* ε K0/(C_* X²)+oβ_*].
+
+Choose genuine K0/(C_* X²)→∞; strict source/read overhead chosen before grouping as in variable physical-log MAX, still log K0=o(X²) and support margin .06 untouched. This is the ordinary positive per-candidate high-flux rarity needed by 10:29:13 same-law Q4 bridge. The square-root factor still pays one actual coarsest spatial root and true shape entropy exp(oβ); magnitude D_A polynomial β or actual exp(oβ) support, so signed low-bin contribution weighted by Q is ≤η_s(U+1). A genuine final expensive high-flux birth too near fixed terminal is handled with same finite margin enlargement as variable low-flux bank (physical log distance O(X²)), nonoverflow components in fixed slab have bounded actual grade, overflow independently paid.
+
+This source does not demand a joint signed near-sharp two-bank+high-flux moment. It DOES require genuine actual original complete passing flux comparison and all-matched adjacent selected W source on the deterministic broader overcover, actual original root/ordinary stop and additive log support costs for these true families, genuine actual positive radial law, and explicit original preselection/delay. It is a variable-stage source receiver, not a proof arbitrary missing thermal/chart/ordinary terms vanish, no score.

@@ -1,5 +1,7 @@
 # Repository maintenance initiative / 仓库维护倡议
 
+> **Current status note (Map 1.40.0):** **Adjoint overlap** is closed at **100.00 / 100** (103/103 atomic gates complete; [current scope](../../n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md)), conditional continuum mass-gap composition **H1** is closed at **100.00 / 100** (19/19 complete; [live H1/U1 scorecards](../../n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)), and **Wilson–Majorana** stands at **72.70 / 100** ([front-page status](../../README.md#status)). The metrics below preserve the 27 November 2026 maintenance snapshot.
+
 Current SUSY lattice: [proof handoff](PROOF_HANDOFF.md) · [exact replay and source pins](PROOF_REPLAY.md).
 
 Status: independent audit and maintenance proposal, not a new scientific milestone.

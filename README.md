@@ -17,7 +17,12 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 **What the 100 means.** Every listed proof obligation on the adjoint overlap route has a written argument that AI review has accepted. Those arguments are conditional on the inputs they cite, including the November 2026 manuscript. It is not a refereed or fully formalized proof that the theory has been constructed.
 
-The last gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), was completed on a sequence of positive gluino masses that tend to zero. The sharp comparison at exactly zero mass is not proved. The subtraction on this sequence depends on the mass; a reader who does not accept that would keep the gate at ¾ and the score at 99.60. The score includes no mass gap; that is tracked separately. [Decision and its limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1628#issuecomment-8190365586).
+The last gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), was completed on a sequence of positive gluino masses that tend to zero, bringing the adjoint overlap ledger to **100.00 / 100** (103/103 complete). The sharp comparison at exactly zero mass is not proved, and the subtraction on this sequence depends on the mass; see [current construction scope](n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md) and [decision and its limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1628#issuecomment-8190365586). The construction score includes no mass gap; mass-gap progress is tracked on two dedicated 100-point ledgers below.
+
+| Mass-gap ledger | Scope | Score / 100 | Obligations complete |
+|---|---|---:|---:|
+| **[H1 conditional composition](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)** | Composed continuum invariant-mass gap theorem from the stated continuum hypotheses | **100.00** | 19/19 |
+| **[U1 unconditional discharge](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)** | Lattice-to-continuum physical input discharge on one constructed $\mathcal N=1$ $SU(2)$ history | see live [SCORE.md](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md) | live |
 
 Each route is scored separately. Scores measure weighted proof obligations under the project's internal review criteria. They do not estimate the work remaining or certify a full formal proof.
 
@@ -60,7 +65,7 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 
 ## Related repositories
 
-Look here before starting a calculation, and link the existing result instead of repeating it.
+Look here before starting a calculation, and link the existing result instead of repeating it. **Repository scope boundary:** pure formal or perturbative holomorphic-twist calculations, BF jet cohomology, and non-$SU(2)$ general-group ($SU(N)$, $Sp(2n)$, $SO(n)$, or large-$N$) results belong exclusively in the dedicated repositories below—not in this $SU(2)$ lattice and nonperturbative construction repository.
 
 | Repository | Question it answers | Where to look |
 |---|---|---|

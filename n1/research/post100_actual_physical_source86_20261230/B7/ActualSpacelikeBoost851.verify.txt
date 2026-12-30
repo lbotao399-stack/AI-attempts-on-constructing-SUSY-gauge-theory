@@ -1,0 +1,13 @@
+Exact source: ActualSpacelikeBoost851.lean
+SHA-256 LF stdin source: 04ff939a367f366cf2bae0db8bb142e429e63d1b1b7db7dd80b29cc9f2f4a284
+Compiler: Lean 4.32.0 x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release. Mathlib pinned commit 81a5d257c8e410db227a6665ed08f64fea08e997. No dependency edits.
+Command: export LEAN_PATH="$(printf '%s:' ${WORKSPACE}/referee-exact/run/project/.lake/packages/*/.lake/build/lib/lean)"; ${WORKSPACE}/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean -j1 --trust=0 -DwarningAsError=true --stdin < ActualSpacelikeBoost851.lean
+Observed direct tool session 27169 exit code 0. Exact captured output (not filesystem-produced):
+'XuGap.ActualSpacelikeBoost851.boost_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.boost_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.spatial_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.strict_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.actual_trig_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.actual_imag_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSpacelikeBoost851.actual_imag_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Scope: actual finite complex cosh/sinh imaginary rapidity coordinate identities, real Euclidean three-space norm triangle bound and strict future cone under actual local spacelike chart margin conditions 0≤θ≤π/4. Does not formalize holomorphic germ gluing, actual OS source or physical graded locality theorem. No independent replay.

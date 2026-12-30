@@ -20,24 +20,26 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 3 | A contraction inside one field goes to 0 against the renormalized field | `Contact` | #1884 Theorem 3; #1910 Theorem 2 |
 | 4 | The lattice equations and derivatives of the fields hold up to a remainder that goes to 0, with the same coefficients on both tori | `Derivatives`, `FieldEquations`, `NullInP` | OA Schedule field equations, Theorem 1 (15); Schedule derivatives (2), (8); #1905 |
 | 5 | The lattice axes are irrelevant in the limit | `Rotations` | OA Schedule rotations, Theorem 3 |
-| 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` | OA Schedule symmetry, Lemma 1, Theorem 1; Vacuum energy, Lemma 4 |
+| 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` (smaller: `WardBesideHalf`, `OuterDecayHalf`) | OA Schedule symmetry, Lemma 1, Theorems 1, 2 (a); Vacuum energy, Lemma 4 |
 | 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes` | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
 | 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
 | 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
 | 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyGrowth`, `EnergyNonneg` | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
 | 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `FreeLimitLevel`, `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
-| 12 | The running of the coupling at short distance in the continuum limit | `LogLower` | OA Running witness, Theorem 2 (19) |
+| 12 | The running of the coupling at short distance, in the continuum limit and in a finite box | `LogLower`; in the finite box `FluxFormula` | OA Running witness, Theorem 2 (19); in the box Trace action (16) |
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
 | 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` | MG Twisted pair (4), (10) |
 
-**The smaller leaves** of [SPLITS.md](SPLITS.md) belong to the same estimates. Take them instead of a leaf marked MIXED, and instead of `Rotations`, `PeriodicBound`, `ChargeScale`, `LogLower`, which follow from them:
+Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the witness note in the finite box, (16) of the trace note. The leaf `LogLower` must not be used there: it has the premise that the vacuum energy is zero, and `FluxFormula` is used to prove that, so the argument would be circular.
+
+**The smaller leaves** of [SPLITS.md](SPLITS.md) belong to the same estimates. Take them instead of a leaf marked MIXED, and instead of `Rotations`, `PeriodicBound`, `ChargeScale`, `LogLower`, `ConservedBeside`, which follow from them:
 
 | estimate | smaller leaves |
 |---|---|
 | 1 | `PeriodicEstimate`, `OrderedKernel` |
-| 4 | `PeriodicDerivative`, `VariationDescends` |
+| 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
-| 6 | `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` |
+| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` |
 | 11 | `ShortDistanceFrame` |
 | 12 | `RunningWitness` |
 | 13 | `ExpansionBound`, `SmallCluster` |
@@ -73,12 +75,12 @@ One family of partition functions with its continuation to complex couplings (`E
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group |
-| `OnePoint` | on each lattice, at one real coupling, `Z_A ≥ e^{-A V}` | OA Division periods (3) | |
+| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings (in `final_of_lattices` only this bound: `PartitionBound`) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group. This part (Lemma 1 (a), (b) and the bound for the twisted condition) is claimed by upstream on #1686, paper |
+| `OnePoint` | on each lattice, at one real coupling, `Z_A ≥ e^{-A V}` | OA Division small (2)-(5); Division periods (3) | flat gauge fields: for some that are not gauge equivalent to the trivial one the lattice Dirac operator has zero modes, and the Pfaffian vanishes. A direct lower bound on a large box has to deal with them; for this there are only partial results (U01). The notes avoid it: in the first boxes they keep only links near the identity, where the antiperiodic signs keep the eigenvalues away from 0, and a large box is a smaller one with one more step. The article (#2008, chapter 14, Problem 3) says that a reader should examine whether this is complete |
 | `TwistBound` | in the limit `Z_P ≤ Z_A` | OA Vacuum energy, Lemma 2 | |
 | `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
 | `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | |
-| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes |
+| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)) |
 | `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21) |
 | `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box |
 
@@ -86,8 +88,8 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4 | at a fixed period the label of the current may depend on the cutoff; the two limits are in the notes (Older fields, Theorem 2, proof (a); Trace action), their assembly into this one formula is not |
-| `ConservedBeside` | the supercurrent is conserved beside other fields, also if the energy is not zero | OA Schedule symmetry, Lemma 1 (a) | #1737 proves it from the charges, so only for energy zero |
+| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4; assembled in `overlap_flux_fixed_period_dec30.md` (#1999) | written on paper, conditional on the notes that it cites. `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1). The trace identity in it uses the running of the coupling (Running witness, Theorem 2) in the finite box, so this leaf needs the estimate of row 12 too |
+| `ConservedBeside` | the supercurrent is conserved beside other fields, also if the energy is not zero | OA Schedule symmetry, Lemma 1 (a) | #1737 proves it from the charges, so only for energy zero. It follows from the smaller leaf `WardBesideHalf`, which has the variation of the fields too: prove that one |
 
 ## 5. Short distances
 
@@ -115,5 +117,5 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 ## What does not belong here
 
-18 leaves contain an estimate **and** routine work; they are marked MIXED in `CONSISTENCY.md`. Their estimates are those of the groups above. [SPLITS.md](SPLITS.md) has smaller leaves below 16 of them.
-The old texts do not change; each of the 16 is a theorem from smaller ones. If you want to work on one of the 18, take its smaller leaf in the table above.
+18 leaves contain an estimate **and** routine work; they are marked MIXED in `CONSISTENCY.md`. Their estimates are those of the groups above. [SPLITS.md](SPLITS.md) has smaller leaves below 17 of them.
+The old texts do not change; each of the 17 is a theorem from smaller ones. If you want to work on one of the 18, take its smaller leaf in the table above.

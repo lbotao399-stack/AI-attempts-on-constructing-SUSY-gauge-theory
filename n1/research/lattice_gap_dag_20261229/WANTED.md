@@ -36,6 +36,8 @@ Anyone may take a free one of the open ones. Please write one line with its name
 
 - `ReflectionPositiveO`: choose "for late i" after a finite set of labels, instead of one i for all labels. The bound on the words would then come from `ManyFieldsO`. Not checked: the uniform boundedness argument is on paper only; a scalar continuous at each cutoff is needed and is not in `Conventions`; that `cell_limit` needs only this form was read, not compiled; the other uses (`Refl4.lean`, `Two.lean`) were not looked at. No text changes for now.
 
+- `EuclideanWardO`, `ConservedBeside` and `VariationDescends`: done in `final_of_small`. They follow from two leaves about the currents `J`, `WardBesideHalf` and `OuterDecayHalf` (`LatticeDag/Split/WardHalf.lean`); the halves for `J̄` are proved from them by the reflection of the time axis. `ConnectedOnce` of an earlier proposal is `WardBeside`, now a theorem; the number `c` is now a clause of its own.
+
 ## What `Final` does not say
 
 `Final` says less than Gap application (7) in `mass_gap_20261227`, in two ways: it speaks about one trajectory, the note about almost every coupling; and the gap may depend on the vacuum.
@@ -95,7 +97,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 
 | leaf | file | attacked | verdict | satisfiable because | trivial witness? |
 |---|---|---|---|---|---|
-| `Grid` | `Bounds` | yes | survived | model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
+| `Grid` | `Bounds` | yes | **proved** for the lattices of the notes (`Split/Lattice.lean`, `ExplicitLattice.grid`); model `dyadic` (Lean, `model_grid`); on the notes' trajectory `m = 8 M₀ 3^k`, periods `3^p` | none: Only integers (q, m, H): spacings and sides are commensurable. |
 | `GridTranslation` | `Bounds` | yes | the attack missed an error that upstream found: false for a scalar `D.z` that is not translation invariant. The leaf is now `GridTranslation D.raw`, without the scalar | Lean model (`model_translation`); supports stay away from the seam, so no sign and no wrapping occurs | none: No existential. |
 | `FilledCellsO` | `Ordered/Bridge` | yes | survived | holds for the model of the other bounds leaves; from Limits §3 (6) and Common (3) on paper; `|w|` and the distances are bounded at a fixed period, so one threshold in the cutoff serves all words | not checked |
 | `ReflectionPositiveO` | `Ordered/Bridge` | yes | survived; one odd and two odd fields tested numerically on the exact 4D integral, all four axes | Lean model (`model_reflection`); the shift by half a spacing vanishes in the cutoff limit | not checked |
@@ -159,18 +161,20 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `PeriodicLocal` | `Xi` | yes | survived twice, **then repaired 2026-12-30**: the clause `der` did not tie `E` and `X.R0` to `P` (counterexample with `E = 0`, in Lean). It has now the premises `SeparatedWords`, `Derivatives`, `MassZero`, `NullInP` | the shift is periodic on all four axes; the twist acts trivially on gauge invariant fields | none: No existential. |
 | `NullInP` | `Xi` | yes | survived twice; true only because the mean value of A is subtracted | a field that is 0 in A is a multiple of the field equations | none: No existential. |
 | `SameExpansion` | `Xi` | yes | survived | a mean value that differs between A and P is absorbed by the nonzero one-point values | no: The same coefficients must serve the two functionals ω and ν. It is a clause of the parent, taken verbatim. |
-| `PartitionSize` | `Energy/Family` | yes | survived | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
+| `PartitionHolomorphic` | `Split/Partition` | yes | routine, closed; not proved here | the coupling occurs only in the exponent of the Wilson weight, link space is compact | none |
+| `PartitionBound` | `Split/Partition` | yes | the bound of `PartitionSize`, same place in the notes. The part for the twisted boundary condition is claimed by upstream on #1686, paper | as `PartitionSize` | not checked |
+| `PartitionSize` | `Energy/Family` | yes | survived; in `final_of_lattices` it follows from the two rows above | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
 | `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
 | `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
 | `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
 | `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
-| `TwoBoxes` | `Energy/Family` | yes | survived | the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
+| `TwoBoxes` | `Energy/Family` | yes | survived | for the lattices of the notes `side` and `size` are proved, and `coupling` is the leaf `CouplingShift`; the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
 | `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `EnergyNonneg` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
 | `FluxNonneg` | `Energy/Family` | yes | survived | the Pfaffian is nonnegative at mass 0 | not checked |
 | `AnalyticMoment` | `Energy/Family` | yes | survived | constant function 1; the attack gives a complete proof on paper (see the energy table) | not checked |
 | `FamilyAnalysis` | `Energy/Family` | yes | survived | model `e = 1/(i+1)`; the attack checked the seven steps on paper | not checked |
-| `FluxFormula` | `Energy/Flux` | yes | **refuted, then repaired 2026-12-30** (Lean proof of the failure by the reviewer): if `h = 1` on the whole box, its derivative vanishes there and the flux is 0. Now `h` and `g` are fixed before the period, as in `BoxFlux`. A version with the support of `h` inside the box survived the second attack; the present text is weaker | Vacuum energy (9)-(14) with `κ_i = ± a_i` | not checked |
+| `FluxFormula` | `Energy/Flux` | yes | **refuted, then repaired 2026-12-30** (Lean proof of the failure by the reviewer): if `h = 1` on the whole box, its derivative vanishes there and the flux is 0. Now `h` and `g` are fixed before the period, as in `BoxFlux`. A version with the support of `h` inside the box survived the second attack; the present text is weaker | Vacuum energy (9)-(14) with `κ_i = ± a_i`; `overlap_flux_fixed_period_dec30.md` (2) with `κ_i = -a_i` | not checked |
 | `ConservedBeside` | `Energy/Odd` | yes | survived; for the empty word it is exact | free massless fermion: Weyl equation | not checked |
 | `FluxAtRealTime` | `Energy` | yes | survived; sign and factor checked for the free Weyl fermion | the review gives a paper argument that needs no Lorentz covariance of the currents: the jump of the smeared function has derivative 0, so it is constant; now proved in Lean by upstream (#1933) | none: No existential. |
 
@@ -449,7 +453,7 @@ about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuat
 | `OnePoint` | for each lattice one real coupling with `Z_A >= e^{-A V}` | Division periods (3) | as before | Lean | U05 |
 | `TwistBound` | at a fixed period `Z_P <= Z_A` in the limit | Vacuum energy Lemma 2 | none | Lean | nobody |
 | `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody |
-| `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | none | Lean | U03 |
+| `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | `mass_gap_u03_actual_overlap_fitted_trajectory_20261229`: the fit as a complex contraction. By its README the correction of the finer scales is an input | we did not compare its theorems with this leaf | U03 |
 | `TwoBoxes` | the lattice `(i + k, N)` at `δ` is the lattice `(i, N + K)` at a coupling `δ'` that is smaller by at most `C₁` | Vacuum energy (15), (16); Division periods §§1, 2 | `originalU05ActualRatioRecursion851` | the identity (16) is a hypothesis there | nobody |
 | `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody |
 | `EnergyNonneg` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |
@@ -472,7 +476,7 @@ Steps for `FamilyAnalysis`, checked on paper:
 
 | Lean name | wanted | paper source | closest merged theorem | what is missing | who |
 |---|---|---|---|---|---|
-| `FluxFormula` | on the lattice, at one large period, the flux of `J̄` around `J` tends to `κ_i e_i t^μ ∫ g` with the cutoff; labels depend on the period and converge. The test functions are fixed before the period | Vacuum energy Lemma 4 (9)-(12), (8), (13); Trace Thm 1 (30); Algebra (23), (23b); Older fields Thm 2; Symmetry §6 | `originalU05CurrentFluxTrace851` | matrix algebra only; flux and trace are hypotheses. The limit of labels that also depend on the cutoff, at a fixed period, is not written | nobody |
+| `FluxFormula` | on the lattice, at one large period, the flux of `J̄` around `J` tends to `κ_i e_i t^μ ∫ g` with the cutoff; labels depend on the period and converge. The test functions are fixed before the period | Vacuum energy Lemma 4 (9)-(12), (8), (13); Trace Thm 1 (30); Algebra (23), (23b); Older fields Thm 2; Symmetry §6; assembled in OA `overlap_flux_fixed_period_dec30.md` (#1999) | `originalU05CurrentFluxTrace851` | matrix algebra only; flux and trace are hypotheses. The limit of labels that also depend on the cutoff, at a fixed period, is now written in #1999 (paper). `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1) | nobody |
 | `ConservedBeside` | `J̄` is conserved beside words with other supports, without zero energy | Symmetry Lemma 1 (a); Both deletions (7) | `overlap_current_conservation_20261230` (#1737) | it uses the charges, so zero energy | nobody |
 | `FluxAtRealTime` (closed: no lattice) | the vacuum value of `{Q̄, J}` at real time is the Euclidean flux | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; in this geometry Operators Thm 4 (b) (9). Not with the premise `e = 0` | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time | **upstream**: proved in Lean in [#1933](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1933), not merged |
 

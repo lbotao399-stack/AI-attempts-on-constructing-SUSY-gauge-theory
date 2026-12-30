@@ -17,7 +17,7 @@ They are closed statements, or they hold for all data with the conditions writte
 
 | group | leaves | what the data must be |
 |---|---|---|
-| trajectory (1) | `Grid` | spacings `a₀/q`, periods that are cut into cells of side `2 m a₀` |
+| trajectory (1) | `Grid` | spacings `a₀/q`, periods that are cut into cells of side `2 m a₀`. In `final_of_lattices` the lattices are fixed as in the notes and `Grid` is a theorem |
 | fields (13) | `Contact`, `FilledCellsO`, `MassComparisonO`, `ReflectionPositiveO`, `ManyFieldsO`, `PointFunctions`, `Translations`, `Rotations`, `Derivatives`, `ReflectionPositivity`, `FreeLimitLevel`, `FieldEquations`, `SectorFreeLimit` | the ordered fields `o` of the notes, for each dimension normalized at an own interior level, all lower fields subtracted, with the averaged mean as scalar; `P.R`, `D.R` the plain fields that #1884 makes from them; `E` the limit of these fields |
 | small torus (8) | `SeparatedWordsO`, `EuclideanWardO`, `TwistedPair`, `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal`, `NullInP`, `SameExpansion` | as above; `X.R0` the coefficients of `D.R`, `X.Z` the factor of the plus bilinear, `X.d` in the window of MG Twisted pair (1). `SeparatedWordsO` and `EuclideanWardO` are about the large torus only |
 | currents and charges (9) | `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection`, `PowerDecay`, `LogLower` | `n` the supercurrents, the axial current and the variations of the notes; the numbers `a, r, r̄` and the operators `Q, Q̄` of `P.limit` |
@@ -35,7 +35,7 @@ subsequence of periods and cutoffs, and `Derivatives` says for every selection, 
 - **(ii) State the properties and prove "for all data with these properties".** The cost is small: the premises are leaves that exist already.
 
 **We take (ii).** The routine leaves of part 2 are stated as implications: core leaves about `(P, D, E, X, n)` imply the routine leaf, for all data. Each is then a closed proposition and can be given to one person.
-The core leaves stay statements about one tuple. Whoever supplies the tuple proves them for it, as one existence statement: "for almost every coupling there are data on a thinner trajectory with the core properties".
+The core leaves stay statements about one tuple. Whoever supplies the tuple proves them for it, as one existence statement: "for almost every coupling there are data on a thinner trajectory, with a gluino mass that may be chosen then, with the core properties".
 This is the premise `rest` of `final_of_core`. So only the author of the fields has to know their definition, and (i) can be done later inside the core without a change of any other leaf.
 
 ## 4. Who supplies the choices
