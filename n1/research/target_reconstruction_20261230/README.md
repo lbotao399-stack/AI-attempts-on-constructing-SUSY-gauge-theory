@@ -25,6 +25,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `SectorIdentities` | a finite combination of products of smeared fields that vanishes on the domain vanishes in almost every sector, with one null set for a separable family of test functions | 21, 28 | `TargetReconstruction/Identities.lean` |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
+| `ChargeExtension` (`Statements/ChargeExtension.lean`) | charges that are given on words extend to all smooth vectors and satisfy `ChargeLaws`; one vacuum | 28–30, for the gap theorem | `TargetReconstruction/ChargeExtension.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 
 ## Compiling
@@ -106,3 +107,15 @@ theorem TargetReconstruction.superYangMills_of_inputs (X : Inputs) : Paper.Super
 
 To compile it: `compile.py` with the module name `TargetReconstruction.Root` after `OUT`. `LEAN_PATH` then also needs a directory with
 `Step16Prep/DiagonalSequence.olean` (see *Compiling*).
+
+## `ChargeExtension`: charges on all smooth vectors
+
+Step 28 gives the charges only on words applied to the vacuum. In a theory with one vacuum they extend to all smooth vectors, with their adjoint, their algebra,
+their covariance and the variations of all fields (`ChargeLaws`). The proof does not assume that a flux converges on other vectors:
+
+1. The vacuum is unique and the charges are odd under a turn by 2π, so they annihilate the vacuum. By the variations they map words to sums of words.
+2. On words the algebra gives `Σ_α (‖Q_α ψ‖² + ‖Q*_α ψ‖²) = 4 ⟨ψ, P₃ ψ⟩`. The charges commute with the energy `E = 1 + P₃`, so `‖Eᵏ Q_α ψ‖ ≤ 2 ‖Eᵏ⁺¹ ψ‖`.
+3. Words are dense in each of these norms (`Regular`), and the smooth vectors are complete for all of them together. So the charges extend, and each law passes to the limit.
+
+The hypotheses are clauses of `Wightman`, `Regular`, `Theory.Unique`, `Charges` and the two algebra equations of `LabelLaws`, read in the sector.
+`ChargeAlgebra` is not used and is not a substitute: its hypothesis asks for the limits on all smooth vectors, which the theory of the notes does not satisfy.
