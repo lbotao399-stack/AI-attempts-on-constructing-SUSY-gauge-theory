@@ -39,7 +39,7 @@ theorem hilbert_separable (h : SYM T) (M : Model T) :
   simpa only [PoincareRep.energy,pow_zero,Module.End.one_apply,Submodule.coe_sub] using e
 
 theorem hilbert_countable (h : SYM T) (M : Model T) :
-    TopologicalSpace.SecondCountableTopology T.H := by
+    SecondCountableTopology T.H := by
   letI := hilbert_separable h M
   exact UniformSpace.secondCountable_of_separable T.H
 

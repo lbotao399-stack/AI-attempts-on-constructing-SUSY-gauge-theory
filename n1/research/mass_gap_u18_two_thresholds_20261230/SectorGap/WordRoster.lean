@@ -17,7 +17,7 @@ namespace SectorGap.Register
 variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
   {R : UnitResolution H} {ι : Type}
 
-theorem spans {D : Type} [Nonempty D] [TopologicalSpace.SecondCountableTopology H]
+theorem spans {D : Type} [Nonempty D] [SecondCountableTopology H]
     (f : D → H) (hd : Dense (↑(Submodule.span ℂ (range f)) : Set H)) :
     ∃ w : ℕ → D, Dense (↑(Submodule.span ℂ (range (fun i => f (w i)))) : Set H) := by
   letI : Nonempty (range f) := ⟨⟨f (Classical.arbitrary D),mem_range_self _⟩⟩
@@ -59,7 +59,7 @@ theorem cyclic_image (F G : ContinuumFields R ι) (v : F.vacuum = G.vacuum)
 variable {S : JointSpectrum H} {L W : Type} [Group L] [TopologicalSpace L]
   (Z : ContinuumSector S L (Bool × W))
 
-theorem word_roster [TopologicalSpace.SecondCountableTopology H] :
+theorem word_roster [SecondCountableTopology H] :
     ∃ w : ℕ → List ((selected Z).fields univ),
       Dense (↑(Submodule.span ℂ (range (fun n => ((selected Z).word (w n) : H)))) : Set H) := by
   apply spans

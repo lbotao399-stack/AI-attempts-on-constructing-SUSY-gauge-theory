@@ -25056,6 +25056,13 @@ replace the logarithmic asymptotic in the dilation argument by
 [one slowly decaying component](n1/research/mass_gap_u18_two_thresholds_20261230/one-pair.md).
 A [single time-axis matrix](n1/research/mass_gap_u18_two_thresholds_20261230/two-points.md)
 can also serve both tests. The scalar entry gives a fixed bump pair.
+With the named multiplet,
+[three nonzero coefficients](n1/research/mass_gap_u18_two_thresholds_20261230/three-entries.md)
+suffice. The gamma trace and the charge of the barred current
+make the change in R under the charge action chiral. The mixed
+scalar–current pair is constant on the positive time axis and
+its normalized limit vanishes. This uses no neutrality assumption
+on R and leaves just the scalar pair and two current diagonals.
 For nonfreeness, use the coefficient estimate at output weight twelve
 before its regularization in the ring proof. A sector mean is a
 linear functional, so the last empty filtration step gives a bound

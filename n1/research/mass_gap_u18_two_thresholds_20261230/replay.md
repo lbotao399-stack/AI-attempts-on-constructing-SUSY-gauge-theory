@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 255 new Lean modules and
-974 requested reports. The project build and the final empty-kernel
+and finite calculations cover 274 new Lean modules and
+1,045 requested reports. The project build and the final empty-kernel
 replay remain pending.
 A source check, an individual module check and a replay of an
 auxiliary subset are all insufficient to certify the main implication.
@@ -111,7 +111,9 @@ and checks the redirected import graph. Whole-Mathlib imports use
 [the submodule manifest](mathlib.txt). `compact.LOCAL` adds parity
 for the sign of an SL₂ matrix in `GoT.Defs`, characteristic
 polynomials for `MatrixFlow`, finite dimensionality of multilinear
-maps for `LatticeDag.Compact`, continuity of polynomial evaluation
+maps for `LatticeDag.Compact` and `LatticeDag.SectorNodes`, countable
+derivation for `SectorNodes`, homogeneous polynomials for `Ring.Frame`,
+finite intervals for functions in `Ring.FreeModel`, continuity of polynomial evaluation
 for `WardLib.Sl2Highest` and `WardLib.PolyFin`, polynomial extensionality
 for `WardLib.PolyFin`, Hilbert module simplifications for
 `GoT.Lib.Point`, `GoT.Proof.TransferSupport`, `GoT.Proof.StaticField`
@@ -120,9 +122,12 @@ integral for the last two. The script checks each step to the original
 blanket import before narrowing it.
 `compact.DIRECT` also tracks the six direct Mathlib imports used by
 the period and joint fit modules outside the shared manifest.
-The blanket tactic import
-is narrowed. `compact.BUDGET` gives selected grouped sections extra
-elaboration heartbeats. `compact.SYNTH_SIZE` allows an instance of size
+The blanket tactic import is narrowed. The Schwartz kernel groups
+keep the extra normed-group instance in `Jets` out of `Compact`,
+and the measurable-space instance in `Points` out of `Pair`.
+These are separate import paths in the source. There is no
+additional grouped heartbeat setting.
+`compact.SYNTH_SIZE` allows an instance of size
 up to 256 in the `XuGap.RadialDirection` section. The trace for
 `ballVolume_ae` shows that the volume instance of `NoAtoms` has size
 148 in this environment, above the default of 128. The section for

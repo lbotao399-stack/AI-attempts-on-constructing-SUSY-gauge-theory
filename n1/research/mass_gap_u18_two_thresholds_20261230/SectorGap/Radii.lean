@@ -28,7 +28,7 @@ variable {R : ℝ}
 
 theorem value (p : 0 < R) (x : E4) : window R x = (R⁻¹ : ℝ) * fixed (R⁻¹ • x) := by
   rw [window,dif_pos p,SchwartzMap.smul_apply,smul_eq_mul,Point.scale_apply,← mul_assoc,
-    ← Complex.ofReal_mul,show R^3 * (R⁻¹)^4 = R⁻¹ by field_simp]
+    ← Complex.ofReal_mul,show R^3 * (R⁻¹)^4 = R⁻¹ by field_simp; ring]
 
 theorem compact (p : 0 < R) : HasCompactSupport (window R) := by
   have k := profile.1.comp_smul (inv_pos.mpr p).ne'
@@ -62,7 +62,7 @@ theorem shift_time (p : 0 < R) {a : ℝ → ℝ} {x : E4} (s : ‖x‖ ≤ R)
 
 theorem time_one (p : 0 < R) {a : ℝ → ℝ} (x : E4) (e : ∫ t, a t = 1) :
     ∫ t : ℝ, R⁻¹ * a (R⁻¹ * (t-x 0)) = 1 := by
-  have c := Measure.integral_comp_smul_of_nonneg (volume : Measure ℝ) a R⁻¹ (inv_pos.mpr p).le
+  have c := Measure.integral_comp_smul_of_nonneg (volume : Measure ℝ) a R⁻¹ (hR := (inv_pos.mpr p).le)
   rw [integral_const_mul,integral_sub_right_eq_self (fun t => a (R⁻¹*t)) (x 0)]
   simpa [smul_eq_mul,e,p.ne'] using congrArg (R⁻¹ * ·) c
 
@@ -101,8 +101,9 @@ theorem diamond {g : Test} (c : HasCompactSupport g) : ∃ ρ, InDiamond ρ g :=
   have d : Continuous (fun x : E4 => |x 0| + ‖spatial x‖) :=
     (OddLocal.coord 0).abs.add OddLocal.continuous_spatial.norm
   obtain ⟨r,p⟩ := (c.isCompact.image d).bddAbove
-  exact ⟨r+1,fun x hx => by rw [← spatial_norm]; exact (p (mem_image_of_mem _ hx)).trans_lt
-    (lt_add_one _)⟩
+  refine ⟨r+1,fun x hx => ?_⟩
+  rw [← spatial_norm]
+  exact (p (mem_image_of_mem _ hx)).trans_lt (lt_add_one _)
 
 end SectorGap.Windows
 

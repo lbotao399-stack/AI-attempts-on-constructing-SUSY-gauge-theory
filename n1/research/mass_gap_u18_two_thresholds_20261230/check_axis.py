@@ -91,6 +91,87 @@ def check_transfer():
     return total
 
 
+def check_spin():
+    # All numbers in this test are Gaussian dyadics with small numerators.
+    def mul(a, b):
+        return tuple(tuple(sum(a[i][k] * b[k][j] for k in range(2))
+                           for j in range(2)) for i in range(2))
+
+    def adjoint(a):
+        return tuple(tuple(x.conjugate() for x in row) for row in zip(*a))
+
+    one = ((1, 0), (0, 1))
+    tm = (one, ((0, -1j), (-1j, 0)), ((0, -1), (1, 0)), ((-1j, 0), (0, 1j)))
+    q = (1 + 1j) / 2
+    cycle = ((q, q), (-q.conjugate(), q.conjugate()))
+    for a, sign, order in ((tm[3], (1, -1, -1, 1), (0, 1, 2, 3)),
+                           (cycle, (1, 1, 1, 1), (0, 2, 3, 1))):
+        inv = adjoint(a)
+        require(mul(a, inv) == mul(inv, a) == one, "spin unitarity")
+        require(a[0][0]*a[1][1] - a[0][1]*a[1][0] == 1, "spin determinant")
+        for k in range(4):
+            image = tuple(tuple(sign[k]*x for x in row) for row in tm[order[k]])
+            require(mul(mul(inv, tm[k]), a) == image, "bispinor component")
+    require(mul(mul(cycle, tm[1]), adjoint(cycle)) != tm[2], "inverse cycle")
+
+
+def check_defect():
+    # Work with three times the current variation to keep dyadic
+    # arithmetic exact. Include zero gamma trace and the wrong charge.
+    entries = (0, 1, -2j, 3-1j, -4+5j)
+    for j, k in product(entries, repeat=2):
+        def variation(a, b):
+            return -3*a + 2*(a-b)
+        require(variation(1j*j, 1j*k) == 1j*variation(j, k), "current charge")
+        require(variation(1j*j, -1j*k) - 1j*variation(j, k) == 4j*k, "wrong charge")
+        require(variation(j, j) == -3*j, "zero trace")
+
+
+def check_three():
+    # Toy matrices with independent coefficients and a complex chiral
+    # constant. The negative control obeys the rotation, exchange and
+    # mirror laws but violates constancy of the charge defect.
+    swap = (1, 0, 2, 3, 4, 5)
+    half = (1, 1, 1, -1, -1, 1)
+    cycle = (0, 1, 2, 5, 3, 4)
+    reverse = (1, 1, -1, -1, -1, -1)
+    count = 0
+    for c, n, missing in product((1, -1, 1j, -1j), (2, 4, 8, 16, 32, 64), (False, True)):
+        mirror = (c, c, 1, -1, -1, -1)
+        scale = (n**2, n**2, n**3, n**3, n**3, n**3)
+        diag = (3/c, 3/c, 2, -5, -5, -5)
+        z = 2 - 1j
+        m = (1 + 2j) * n**(5 if missing else 0)
+        defect = -m - m
+        require((defect == -2 - 4j) != missing, "mixed charge defect")
+        a = [[0j]*6 for _ in range(6)]
+        for i in range(6):
+            a[i][swap[i]] = diag[i] * scale[i]**2
+        a[0][0], a[1][1] = z, z.conjugate() / c**2
+        a[0][2], a[2][0] = m, -m
+        a[2][1], a[1][2] = m.conjugate()/c, -m.conjugate()/c
+        for i, j in product(range(6), repeat=2):
+            x = a[i][j]
+            require(x == half[i]*half[j]*x, "half turn")
+            require(x == a[cycle[i]][cycle[j]], "cycle")
+            require(x == reverse[i]*reverse[j]*a[j][i], "central reversal")
+            require(x.conjugate() == mirror[i]*mirror[j]*a[swap[j]][swap[i]], "mirror")
+            value = x / (scale[i]*scale[j])
+            target = diag[i] if j == swap[i] else 0
+            residual = value - target
+            mixed = (i < 2 and j == 2) or (i == 2 and j < 2)
+            if mixed:
+                residual *= 1 if missing else n**5
+                require(residual.real**2 + residual.imag**2 == 5, "mixed normalization")
+            elif i == j and i < 2:
+                require(residual * n**4 == x, "bounded chiral term")
+            else:
+                require(residual == 0, "recovered coefficient")
+            count += 1
+        require(a[0][2].imag != 0, "mixed phase")
+    return count
+
+
 def main():
     with localcontext() as ctx:
         ctx.prec = 220
@@ -98,6 +179,9 @@ def main():
         check_bumps()
     print(f"PASS {rows} time-axis row checks and six fixed-probe scaling tests")
     print(f"PASS {check_transfer()} exact sector comparisons and zero-gain control")
+    check_spin()
+    check_defect()
+    print(f"PASS two spin rotations, charge defect and {check_three()} entries with four mirror phases")
 
 
 if __name__ == "__main__":

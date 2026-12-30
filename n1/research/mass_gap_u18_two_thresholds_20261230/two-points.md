@@ -48,7 +48,14 @@ the conclusion. Different entries may use different sets of good
 indices. The tolerances are for the modulus of a **complex**
 difference.
 
-### Time-axis option
+### Three-entry option
+
+Use the named current in the last four positions.
+[Three nonzero coefficients](three-entries.md) suffice, one scalar
+pair and two current diagonals. The Ward identity on the charge
+defect removes a potential fourth measurement.
+
+### General time-axis option
 
 [`AxisTest.Ray`](SectorGap/RayWords.lean) asks on each subgrid
 having a Schwinger limit for such $V,L$ with $V_0=n.\phi$,
@@ -255,4 +262,7 @@ tests the eight-dimensional volume factor on a discrete average.
 It also checks 60 exact rational examples of the sector comparison
 with a common scalar, a sector-dependent coefficient and two
 remainder terms. The zero-gain example tests the use of the weaker
-$d^4$ bound in §5. These calculations have no interacting data.
+$d^4$ bound in §5. A separate check of the three-entry argument
+uses two spin rotations, the charge of the gamma trace, four mirror
+phases and a control violating the charge-defect identity. These
+calculations have no interacting data.

@@ -48,7 +48,7 @@ theorem Kernel.scale (a : Kernel F k) (c : ℂ) :
   simp only [← mul_assoc,integral_mul_const,a.2.2]
 
 theorem Kernel.extend (a : Kernel F k) (b : Kernel G l)
-    (h : ∀ f, HasCompactSupport f → F f = G f) (g : Test) : F g = G g := by
+    (h : ∀ f : Test, HasCompactSupport f → F f = G f) (g : Test) : F g = G g := by
   have e := WardLib.ModelPinned.read_unique a.1 b.1 fun f hf =>
     (a.2.2 f).symm.trans ((h f hf).trans (b.2.2 f))
   rw [a.2.2,b.2.2,e]
@@ -68,7 +68,7 @@ theorem kernel_weak (h : SYM T) (V : T.L) {A B : Module.End ℂ T.U.smooth}
     (adj : IsAdj A B) (w v : T.U.smooth) : ∃ k, Kernel (weak V A w v) k := by
   obtain ⟨k,e⟩ := kernel_field h V w (A v)
   obtain ⟨l,d⟩ := kernel_field h V (B w) v
-  refine ⟨_,?_⟩
+  refine ⟨fun x => k x - l x,?_⟩
   have a : weak V A w v = fun f =>
       ⟪(w : T.H),(T.field V f (A v) : T.H)⟫_ℂ -
       ⟪(B w : T.H),(T.field V f v : T.H)⟫_ℂ := by
@@ -82,8 +82,8 @@ def Scalar (A : Module.End ℂ T.U.smooth) := A = mean T A • (1 : Module.End �
 
 theorem Scalar.neg {A : Module.End ℂ T.U.smooth} (a : Scalar A) : Scalar (-A) := by
   have e : mean T (-A) = -mean T A := by simp [mean]
-  rw [Scalar,e,neg_smul]
-  exact congrArg Neg.neg a
+  rw [Scalar,e]
+  exact (congrArg Neg.neg a).trans (neg_smul (mean T A) (1 : Module.End ℂ T.U.smooth)).symm
 
 theorem scalar_extend (h : SYM T) (V : T.L) {A B : Module.End ℂ T.U.smooth} (adj : IsAdj A B)
     (hc : ∀ f : Test, HasCompactSupport f → Scalar (T.field V f * A - A * T.field V f))

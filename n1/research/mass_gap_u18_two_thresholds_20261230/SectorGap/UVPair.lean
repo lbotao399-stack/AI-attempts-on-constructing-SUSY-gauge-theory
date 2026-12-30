@@ -22,10 +22,12 @@ def pair (W V : T.L) (h : Fin m → Test) (c : ℂ) : Combo T :=
   (∑ b, op (T.star W) (Deriv.cj (h b)) (op V (h b) (oneWord T))) - c • oneWord T
 
 theorem pair_mem (W V : T.L) {h : Fin m → Test} (hc : ∀ b, HasCompactSupport (h b))
-    (c : ℂ) : pair (T := T) W V h c ∈ cpt T :=
-  (cpt T).sub_mem ((cpt T).sum_mem fun b _ =>
-    op_mem ((hc b).comp_left (g := conj) (map_zero _))
-      (op_mem (hc b) (oneWord_mem T))) ((cpt T).smul_mem c (oneWord_mem T))
+    (c : ℂ) : pair (T := T) W V h c ∈ cpt T := by
+  unfold pair
+  refine (cpt T).sub_mem ((cpt T).sum_mem fun b _ => ?_) ((cpt T).smul_mem c (oneWord_mem T))
+  have hstar : HasCompactSupport (Deriv.cj (h b)) :=
+    (hc b).comp_left (g := conj) (map_zero _)
+  exact op_mem (V := T.star W) hstar (op_mem (V := V) (hc b) (oneWord_mem T))
 
 theorem pair_read {F : Sector T} (hf : Fields F.theory) (W V : T.L)
     (h : Fin m → Test) (c : ℂ) :
@@ -64,6 +66,7 @@ theorem extract {ι : Type} [Fintype ι] (hT : Fields T) (hD : Decomposes D)
   refine tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds lim
     (fun _ => integral_nonneg fun _ => Finset.sum_nonneg fun _ _ => sq_nonneg _) ?_
   intro q
+  dsimp only
   rw [integral_finset_sum _ fun i _ => (h q i).1]
   exact Finset.sum_le_sum fun i _ => (h q i).2
 

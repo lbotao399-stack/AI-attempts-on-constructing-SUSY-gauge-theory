@@ -220,7 +220,7 @@ theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
   have f := facts pt
   obtain ⟨t,chosen,named,supplied⟩ := UV.limits choice Suppliers.fields grid u sw pt f
   have remaining := after.limit G' sw sm t chosen named supplied
-  have part := UV.part_of_facts (P := NameList.withLimit P t) choice Suppliers.discharge Suppliers.small grid
+  obtain ⟨part,steps⟩ := UV.part_of_facts (P := NameList.withLimit P t) choice Suppliers.discharge Suppliers.small grid
     (u.withLimit t) sw (pt.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩
     chosen named supplied (tests.imp id And.left) samples
     (Suppliers.limit (u.withLimit t) ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩ chosen sw
@@ -228,9 +228,7 @@ theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
   refine ⟨NameList.withLimit P t,⟨q,e,hq,he,eq⟩,auxOf X t,
     ⟨opsOf (P := P) op,G'⟩,D,n,fieldsOf o t,part,?_⟩
   rcases tests with axis | ⟨_,two | price⟩
-  · have steps := axis.running (E := ⟨opsOf (P := P) op,G'⟩) (fixed_period part)
-      ⟨f.points,f.trans,f.rot,f.der,f.refl,f.bound⟩
-    exact Or.inl ⟨steps,Or.inl axis,remaining.expand⟩
+  · exact Or.inl ⟨steps axis,Or.inl axis,remaining.expand⟩
   · exact Or.inl ⟨Point.two part f.points two,Or.inr two,remaining.expand⟩
   · exact Or.inr ⟨Point.regulator part f.points (fun _ => rfl) price,price⟩
 

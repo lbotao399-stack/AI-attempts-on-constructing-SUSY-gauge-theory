@@ -92,9 +92,10 @@ theorem factor (h : SYM T) (P : Plateau m) (q : Silent (T := T) V (punctured m))
     (A : Module.End ℂ T.U.smooth) (w v : T.U.smooth) {R : ℝ} (p : 0 < R) :
     weak V A w v (conv P.f (window R)) =
     ((R^3 : ℝ) : ℂ) * ((∫ x, fixed x) * weak V A w v P.f) := by
-  rw [weak,read_plateau h q,smul_mul_assoc,mul_smul_comm,← smul_sub,LinearMap.smul_apply,
-    Submodule.coe_smul,inner_smul_right,integral p,mul_assoc]
-  rfl
+  unfold weak
+  rw [read_plateau h q,smul_mul_assoc,mul_smul_comm,integral p]
+  simp only [LinearMap.sub_apply,LinearMap.smul_apply,Submodule.coe_smul,Submodule.coe_sub,
+    inner_sub_right,inner_smul_right,mul_assoc,mul_sub]
 
 theorem compare (J : ℝ → ℂ) {z a : ℂ} (t : Tendsto J atTop (𝓝 z))
     (f : ∀ R : ℝ, 0 < R → J R = ((R^3 : ℝ) : ℂ) * a) : z = 0 := by

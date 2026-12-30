@@ -289,7 +289,23 @@ AxisTest.cont AxisTest.continuous_length AxisTest.dimension AxisTest.distinct Ax
 AxisTest.length_smul AxisTest.log_limit AxisTest.log_ratio AxisTest.ordered AxisTest.radial
 AxisTest.radius_eq AxisTest.ratio_limit AxisTest.scalar_weight AxisTest.scale_limit
 AxisTest.scaled_integral AxisTest.slow AxisTest.switch_limit AxisTest.tag_cancel AxisTest.tiny_limit
-AxisTest.tiny_small AxisTest.uniform AxisTest.unit AxisTest.vector""".split()
+AxisTest.tiny_small AxisTest.uniform AxisTest.unit AxisTest.vector
+AxisTest.Drop.left AxisTest.Drop.right AxisTest.Three.probe AxisTest.Three.running AxisTest.Leading.block
+AxisTest.Leading.determinant AxisTest.Leading.valid AxisTest.Leading.value AxisTest.Meets.extract
+AxisTest.Meets.rate AxisTest.Mirror.constant AxisTest.Mirror.cross AxisTest.Rate.flip
+AxisTest.Rate.transport AxisTest.Readings.trace AxisTest.Seen.fill AxisTest.Signal.probe
+AxisTest.Signal.running AxisTest.across AxisTest.antipode AxisTest.apart AxisTest.box2_eq
+AxisTest.box2_mul AxisTest.box2_neg AxisTest.box2_one AxisTest.box2_star AxisTest.box2_tm
+AxisTest.box2_trans AxisTest.carry AxisTest.centered_value AxisTest.chiral_entry AxisTest.cycle_spin
+AxisTest.cycle_still AxisTest.cycle_vec AxisTest.euc_time AxisTest.exchange AxisTest.half_spin
+AxisTest.half_still AxisTest.half_vec AxisTest.half_zero AxisTest.inner_form AxisTest.intertwine
+AxisTest.isotropic AxisTest.lift_cont AxisTest.lift_value AxisTest.neg_left AxisTest.neg_right
+AxisTest.one_reflected AxisTest.read_entry AxisTest.read_labels AxisTest.reflect AxisTest.rotate
+AxisTest.scalar_pair AxisTest.separate AxisTest.smul_left AxisTest.smul_right AxisTest.space_zero
+AxisTest.spin AxisTest.star_star AxisTest.time_pair AxisTest.vanishing AxisTest.vec AxisTest.weight_real
+AxisTest.weight_zero
+AxisTest.charge_difference AxisTest.chiral_der AxisTest.constant_entry AxisTest.cross_vanish
+AxisTest.defect_chiral AxisTest.deriv_entry AxisTest.ward_der""".split()
 
 
 def ensure(test, why):

@@ -4,7 +4,7 @@ import SectorGap.ChargeGrid
 import SectorGap.FreeSamples
 import SectorGap.PeriodWords
 import SectorGap.FitExpansion
-import SectorGap.RayUse
+import SectorGap.AxisUse
 import LatticeDag.Split.Root
 
 /-!
@@ -139,8 +139,10 @@ theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary
 theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (choice : Energy.Choice P.tr) (cl : ClosedPart)
     (small : SmallClosed) (g : Grid D) (l : WindowLattice P op D X n o) {G : Selection P.R → Points} (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (p : PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩) (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n) (supplied : Action.Supplied P)
-    (probe : AxisTest.Ray (zeroRen X) n ∨ Probe.Paths (zeroRen X) n) (samples : FreeSamples.Samples)
-    (t : LimitData P ⟨opsOf op, G⟩ X n o) : SectorPart P ⟨opsOf op, G⟩ D X n o := by
+    (probe : AxisTest.Signal (zeroRen X) n ∨ Probe.Paths (zeroRen X) n) (samples : FreeSamples.Samples)
+    (t : LimitData P ⟨opsOf op, G⟩ X n o) :
+    SectorPart P ⟨opsOf op, G⟩ D X n o ∧
+      (AxisTest.Signal (zeroRen X) n → ∀ s, Nonempty (Point.Steps (Profiles.evaluate (G s)))) := by
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
   have leaves : FieldLeaves P ⟨opsOf op, G⟩ D n := ⟨fun _ _ => fields.points, fields.trans, fun _ _ => fields.rot, p.der, fields.refl, l.seam, p.chess⟩
@@ -182,6 +184,16 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have la : Ring.LabelAlgebra P := fun s e =>
     Ring.labelRules (c.scale s e).a_pos.ne' (c.algebra s e).antib (c.algebra s e).mixed (c.algebra s e).δb_der (c.spin s e).spin (c.spin s e).spinb
   have r := RingSplit.ringLeaves t.frame small.facts small.scalar t.notClosed t.charge plain.massZero t.expand small.kernel fields cl.closed chosen words named plain.ward fo lr su mu an la
+  have mir (s : Selection P.R) := mirrorT_of_names adj (l.renorm.reflection 0) l.list.mirror.toMirrorNames
+    (named s) (built fields cl.closed chosen s)
+  have charge (s : Selection P.R) : ∃ ch, Ring.ChargeSymmetry (P.limit s).T ch ∧
+      ∀ μ α, ch ((P.limit s).T.Jb μ α) = Complex.I • (P.limit s).T.Jb μ α := by
+    obtain ⟨q,C⟩ := t.charge
+    obtain ⟨ch,h,hc⟩ := RingSplit.exists_charge fields cl.closed chosen words named
+      plain.ward plain.massZero C s (energy s)
+    refine ⟨ch,h,fun μ α => ?_⟩
+    rw [← (named s).Jb, ← hc, C.Jb]
+  refine ⟨?_,fun signal => signal.running mass fields cl.closed chosen named energy c l.list.dims mir charge⟩
   exact {
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj
     equations := eqs, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux

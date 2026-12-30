@@ -123,7 +123,7 @@ theorem convergence {z : ℕ → ℕ → Label → Test → ℂ} {D : Notes P.tr
     (s : Selection P.R) : ∃ q e : ℕ → ℕ, StrictMono q ∧ StrictMono e ∧ Converges X s q e := by
   have m : ∀ {Λ : Fam} (_ : Multi Λ) (p c : ℕ → ℕ), Multi fun i N => Λ (p i) (c N) := fun h p c =>
     ⟨fun _ _ => h.addL _ _, fun _ _ => h.smulL _ _, fun _ _ => h.addR _ _, fun _ _ => h.smulR _ _⟩
-  obtain ⟨q, e, hq, he, h⟩ := limits_open (m (multiA P.R) s.p s.c) isOpen_univ isOpen_ne fun k V K hK _ hW =>
+  obtain ⟨q, e, hq, he, h⟩ := limits_open (m (multiA P.R) s.p s.c) isOpen_univ Split.isOpen_ne fun k V K hK _ hW =>
     (boundA hA V hK fun i j l => Set.disjoint_left.2 fun x hx hy => hW i j l (Set.mk_mem_prod hx hy) rfl).sub s.hp s.hc
   obtain ⟨q', e', hq', he', h'⟩ := open_limits (m (multiP X) (s.p ∘ q) (s.c ∘ e)) (isOpen_cube X.d) (isOpen_apart X.d_pos) fun k V K hK hO hW =>
     (separated hP V hK hO hW).sub (s.hp.comp hq) (s.hc.comp he)

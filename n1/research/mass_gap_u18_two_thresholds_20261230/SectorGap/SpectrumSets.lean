@@ -26,8 +26,8 @@ theorem no_smear_set (fields : Fields T) (hd : Decomposes D) (f : Test)
   simp only [hg] at i
   have b := i.aestronglyMeasurable.aemeasurable.nullMeasurable (measurableSet_singleton (0:ℂ))
   apply b.congr
-  exact Eventually.of_forall fun a => propext (by
-    simp [Band.smear_apply])
+  apply eventuallyEq_set.mpr
+  exact Eventually.of_forall fun a => by simp [Band.smear_apply]
 
 set_option maxHeartbeats 800000 in
 theorem spectrum_set (labels : LabelSpaces T) (fields : Fields T) (hd : Decomposes D)
@@ -41,8 +41,8 @@ theorem spectrum_set (labels : LabelSpaces T) (fields : Fields T) (hd : Decompos
       (⋂ f : B, ⋂ X : A, {a | Band.smear (D.F a).U f.val (vec (D.F a) X.val) = 0}) D.μ :=
     .iInter fun f => .iInter fun X => no_smear_set fields hd f.val (hA X.2)
   apply n.congr
+  apply eventuallyEq_set.mpr
   filter_upwards [good_fields hd] with a fa
-  apply propext
   simp only [mem_iInter,mem_setOf_eq]
   refine ⟨fun z f hf v => ?_,fun sp f X => sp f.1 (hB f.2) _⟩
   have low (f : B) (w : (D.F a).U.smooth) : Band.smear (D.F a).U f.1 w = 0 := by

@@ -86,8 +86,11 @@ an unconditional lattice limit.
   inequality at large cutoffs in each period subsequence. This
   permits arbitrarily late failures at each individual period.
   The original pointwise margin implies the new test.
-* [One matrix of time-axis readings](two-points.md) at zero mass
-  supplies both the anomaly probe and the four running limits.
+* [Three time-axis readings](three-entries.md) at zero mass supply
+  both the anomaly probe and the four running limits. These are
+  the scalar–partner pair, the temporal current diagonal and one
+  spatial diagonal. The charge identity supplies the missing mixed
+  entry. [A general matrix](two-points.md) also suffices.
   The order-twelve expansion transfers the two-point values from
   the mixture to the sectors.
 * Alternatively combine [one ordered pair](one-pair.md) with

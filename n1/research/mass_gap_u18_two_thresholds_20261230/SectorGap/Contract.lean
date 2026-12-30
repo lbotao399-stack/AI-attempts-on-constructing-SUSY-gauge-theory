@@ -20,8 +20,8 @@ import SectorGap.UVBuild
 # The conditional theorem being checked
 
 The common scale and label are chosen before the quantified selection.
-The signs lie over a single limit and its disintegration. For nonfreeness only two-point tests and their reflected four-point
-controls in the mixed Euclidean functions enter.
+The signs lie over a single limit and its disintegration. The smallest
+joint short-distance test uses three entries of mixed two-point functions.
 -/
 
 noncomputable section
@@ -94,7 +94,7 @@ def Conclusion {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
 No additional continuum or spectral hypothesis enters here. -/
 def Data {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
   ∃ E D n o, SectorPart P E D X n o ∧
-    ((Point.Only E ∧ (AxisTest.Ray (zeroRen X) n ∨ Point.Two (zeroRen X)) ∧
+    ((Point.Only E ∧ (AxisTest.Signal (zeroRen X) n ∨ Point.Two (zeroRen X)) ∧
       RingSplit.ExpansionBound P) ∨
       (Point.All E ∧ Point.Regulator (zeroRen X)))
 
@@ -172,13 +172,13 @@ structure Remaining (P : Programme) (op : Selection P.R → Moves) (X : Xi.Auxil
 
 end
 
-/-- The time-axis matrix serves both the anomaly and running.
-Alternatively combine an independent anomaly probe with one of two
-running tests. All three options concern exact mass-zero ordered words. -/
+/-- Three entries or a general time-axis matrix serve both the anomaly
+and running. An independent anomaly probe can also be combined with one
+of two running tests. Each option concerns exact mass-zero ordered words. -/
 def Blueprint {P : Programme} (X : LatticeGap.Xi.Auxiliary P) : Prop :=
   (∃ op D n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ WordInputs P op D X n o ∧
     Remaining P op X n o ∧
-      (AxisTest.Ray (zeroRen X) n ∨ (Probe.Paths (zeroRen X) n ∧
+      (AxisTest.Signal (zeroRen X) n ∨ (Probe.Paths (zeroRen X) n ∧
         (Point.Two (zeroRen X) ∨ Point.Regulator (zeroRen X)))))
 
 /-- One actual family with the strengthened properties. -/

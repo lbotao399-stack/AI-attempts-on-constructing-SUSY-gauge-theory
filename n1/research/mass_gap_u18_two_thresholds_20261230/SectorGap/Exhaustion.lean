@@ -44,7 +44,7 @@ theorem exhaust (labels : LabelSpaces T) (fields : Fields T) (hd : Decomposes D)
       have k : a ∈ E n := (Iff.of_eq (e n)).2
         ⟨ha,spectrum_mono g.spectrum (Profiles.width_pos n).le hn.le⟩
       have hb : a ∈ B n := mem_iUnion₂.mpr ⟨n,le_rfl,k⟩
-      exact propext ⟨fun _ => mem_univ _,fun _ => mem_iUnion.mpr ⟨n,hb⟩⟩
+      exact propext ⟨fun _ => mem_univ a,fun _ => mem_iUnion.mpr ⟨n,hb⟩⟩
     have lim : Tendsto (fun n => D.μ.real (B n)) atTop (𝓝 (D.μ.real (⋃ n, B n))) :=
       (ENNReal.tendsto_toReal (measure_ne_top D.μ _)).comp
         (tendsto_measure_iUnion_atTop (μ := D.μ) mono)

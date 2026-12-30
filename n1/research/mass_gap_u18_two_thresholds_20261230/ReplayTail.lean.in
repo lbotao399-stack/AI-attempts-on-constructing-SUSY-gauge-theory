@@ -136,6 +136,13 @@ def needed := [
   `SectorGap.Micro.difference, `SectorGap.Micro.localize, `SectorGap.Micro.vanish,
   `SectorGap.Turn.at_pair, `SectorGap.Turn.diagonal, `Recon.Fixed.stripWord,
   `SectorGap.AxisTest.Ray, `SectorGap.AxisTest.Ray.running, `SectorGap.AxisTest.Ray.probe,
+  `SectorGap.AxisTest.Three, `SectorGap.AxisTest.Three.running, `SectorGap.AxisTest.Three.probe,
+  `SectorGap.AxisTest.cross_vanish, `SectorGap.AxisTest.defect_chiral,
+  `SectorGap.AxisTest.ward_der, `SectorGap.AxisTest.charge_difference,
+  `SectorGap.AxisTest.constant_entry, `LatticeDag.RingSplit.exists_charge,
+  `SectorGap.AxisTest.Readings.trace, `SectorGap.AxisTest.Seen.fill, `SectorGap.AxisTest.reflect,
+  `SectorGap.AxisTest.cycle_vec, `SectorGap.AxisTest.half_vec, `SectorGap.AxisTest.exchange,
+  `SectorGap.AxisTest.Leading.determinant, `LatticeDag.PairConstant.twoPoint_of_mixture,
   `SectorGap.AxisTest.radial, `SectorGap.AxisTest.bump, `SectorGap.AxisTest.Trace.steps,
   `SectorGap.Point.average_at, `SectorGap.Point.square, `Recon.pointPairing, `SectorGap.mixture_obstruction]
 def otherRoute := [

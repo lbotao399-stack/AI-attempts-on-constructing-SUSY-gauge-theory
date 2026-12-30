@@ -55,6 +55,7 @@ theorem same_field (j : Fin k) (f g : Test)
     unfold Periodic.smear Finsupp.sum
     refine Finset.sum_congr rfl fun y _ => congrArg ((P.tr.a N ^ 4 : ℂ) • ·) ?_
     refine Finset.sum_congr rfl fun γ hγ => ?_
+    dsimp only
     rw [show profile γ f (X.pos N y) = profile γ g (X.pos N y) from
       congrFun h (Sum.inl y, ⟨γ, slot _ hγ⟩)]
   have cen : X.R0.smear i N (V j) f = X.R0.smear i N (V j) g := by
@@ -62,6 +63,7 @@ theorem same_field (j : Fin k) (f g : Test)
     unfold Renormalization.smear Finsupp.sum
     refine Finset.sum_congr rfl fun y _ => congrArg ((P.tr.a N ^ 4 : ℂ) • ·) ?_
     refine Finset.sum_congr rfl fun γ hγ => ?_
+    dsimp only
     rw [show profile γ f (P.tr.pos i N y) = profile γ g (P.tr.pos i N y) from
       congrFun h (Sum.inr y, ⟨γ, slot _ hγ⟩)]
   rw [Periodic.field_eq, Periodic.field_eq, mag, cen]

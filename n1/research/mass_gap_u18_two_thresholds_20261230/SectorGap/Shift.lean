@@ -24,7 +24,7 @@ theorem l1_tr (y : E4) (f : Test) : l1 (tr y f) = l1 f :=
 
 theorem l1_scale (f : Test) {r : ℝ} (hr : 0 < r) : l1 (Point.scale r hr.ne' f) = l1 f := by
   have e := Measure.integral_comp_smul_of_nonneg (volume : Measure E4)
-    (fun x => ‖f x‖) r hr.le
+    (fun x => ‖f x‖) r (hR := hr.le)
   rw [show Module.finrank ℝ E4 = 4 by simp,smul_eq_mul] at e
   simp only [l1,Point.scale_apply,norm_mul,Complex.norm_real,Real.norm_eq_abs,
     abs_of_pos (pow_pos hr _),integral_const_mul,e,← mul_assoc,mul_inv_cancel₀ (pow_ne_zero 4 hr.ne'),

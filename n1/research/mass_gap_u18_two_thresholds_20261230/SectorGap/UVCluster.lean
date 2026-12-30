@@ -35,7 +35,6 @@ theorem line_price (hT : Fields T) (X : Combo T) (n : ℕ) (p : 0 < n) (K : ℕ)
   have hw : Fields (whole T).theory := hT
   simp only [price,Rule.act,line,map_sum,map_smul,Submodule.coe_sum,Submodule.coe_smul,
     vec_shift hw,Finset.smul_sum,state]
-  rfl
 
 /-- One-sided upper estimates. The polynomials X are the centred
 pairs of the rank test. Each displacement has its own onset. -/
@@ -61,7 +60,6 @@ theorem RowBound.mean (hT : Fields T) {X : ℕ → Combo T} (b : RowBound X) :
     filter_upwards [hK (j-i) (by omega)] with q hq
     have r : Z q j = T.U.trans (i • x q) (T.U.trans ((j-i) • x q) (state (X q))) := by
       rw [← T.U.trans_add,← add_nsmul,Nat.add_sub_of_le le]
-      rfl
     rw [r]
     unfold Z
     rw [LinearIsometryEquiv.inner_map_map]

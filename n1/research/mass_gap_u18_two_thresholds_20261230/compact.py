@@ -43,6 +43,10 @@ LOCAL = {
     "GoT.Proof.TransferSupport": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "LatticeDag.Split.Charges.MatrixFlow": ["Mathlib.LinearAlgebra.Charpoly.Basic"],
     "LatticeDag.Compact": ["Mathlib.LinearAlgebra.Multilinear.FiniteDimensional"],
+    "LatticeDag.SectorNodes": ["Mathlib.LinearAlgebra.Multilinear.FiniteDimensional",
+                               "Mathlib.Tactic.DeriveCountable"],
+    "LatticeDag.Split.Ring.Frame": ["Mathlib.RingTheory.MvPolynomial.Homogeneous"],
+    "LatticeDag.Split.Ring.FreeModel": ["Mathlib.Data.Pi.Interval"],
     "WardLib.Sl2Highest": ["Mathlib.Topology.Algebra.MvPolynomial"],
     "WardLib.PolyFin": ["Mathlib.Topology.Algebra.MvPolynomial", "Mathlib.Algebra.MvPolynomial.Funext"],
 }
@@ -54,11 +58,15 @@ THROUGH = {
     "GoT.Proof.TransferSupport": ["GoT.Compat"],
     "LatticeDag.Compact": ["LatticeGap.Checks.Dim", "LatticeGap.Final", "LatticeGap.Limit",
                            "LatticeGap.Fields"],
+    "LatticeDag.SectorNodes": ["GoT.Lib.Point", "GoT.Compat"],
+    "LatticeDag.Split.Ring.Frame": ["LatticeDag.Ring", "WardLib.Sl2Highest", "WardLib.Sl2Weight",
+                                    "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
+    "LatticeDag.Split.Ring.FreeModel": ["LatticeDag.Split.Ring.Frame", "LatticeDag.Ring",
+                                        "WardLib.Sl2Highest", "WardLib.Sl2Weight", "WardDag.Terms",
+                                        "GoT.Lib.Curl", "GoT.Compat"],
     "WardLib.Sl2Highest": ["WardLib.Sl2Weight", "WardDag.Terms", "GoT.Lib.Curl", "GoT.Compat"],
     "WardLib.PolyFin": ["WardLib.Tens"],
 }
-# Only inside the named member's section of a larger group.
-BUDGET = {"SchwartzKernel.Compact": 2_000_000}
 # The additive Haar no-atoms instance has size 148 in this group.
 SYNTH_SIZE = {"XuGap.RadialDirection": 256}
 
@@ -168,8 +176,6 @@ def compact(texts):
             check(extra in (0, 1), f"unexpected scopes in {name}")
             source = re.sub(HEADER, rb"-- import \1", text, flags=re.M)
             prefix = b"\n-- " + name.encode() + b"\nsection\n"
-            if name in BUDGET:
-                prefix += f"set_option maxHeartbeats {BUDGET[name]}\n".encode()
             if name in SYNTH_SIZE:
                 prefix += f"set_option synthInstance.maxSize {SYNTH_SIZE[name]}\n".encode()
             if name == "GoT.Proof.StaticField":
