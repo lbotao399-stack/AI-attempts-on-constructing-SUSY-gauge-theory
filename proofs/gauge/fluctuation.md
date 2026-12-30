@@ -7,9 +7,9 @@
 | `lem:ch4-slicegap` (ch04) | checked; correct. Re-proved in the covariant form that is needed (Lemma 1) |
 | `in:ch4-precision` (ch04), hypothesis **(F)** of `expansion.md` | **proved** (Theorem 1), with the powers $t^k$, for the rows written out in §1. That these rows are the quadratic part of the action is hypothesis (A), not proved here |
 | `ext:ch5-energy` (ch05), literal form (no subtraction) | proved for clusters without bad fine plaquette, from (A) (Proposition 2). It does not suffice for the expansion |
-| hypothesis **(E)** of `expansion.md`, lower bound | **false as stated** if bad fine plaquettes occur, already at the first step (Proposition 3). **Proved** for all clusters without bad fine plaquette (Theorem 2), from (A), (C) and the positive form (S) of the action, with the thresholds widened as in §3.1 |
+| the masked form of **(E)**, which `expansion.md` first used, lower bound | **false** if bad fine plaquettes occur, already at the first step (Proposition 3). **Proved** for all clusters without bad fine plaquette (Theorem 2), from (A), (C) and the positive form (S) of the action, with the thresholds widened as in §3.1 |
 | (E), bound of the derivatives | proved for all clusters (Proposition 4) |
-| (E) near bad fine plaquettes | **open**; §6 says what has to be changed and what has to be proved |
+| (E) near bad fine plaquettes | with a price for bad plaquettes: [rough.md](rough.md), Theorem 5, from (J′) there |
 
 No use is made of the November 2026 manuscript. Besides the companion files [linear-flow.md](linear-flow.md), [predictor.md](predictor.md), [expansion.md](expansion.md), only standard analysis is used.
 
@@ -231,21 +231,11 @@ We may assume $c_L^*\le1$. Choose $\mathsf W_1$ with $\frac\alpha2\mathsf W_1^2\
 
 *Proof.* There is no $\varrho$. $\kappa^D_r$, $\kappa^\emptyset_r$ are squares of $x_r(\bar a)$. By Theorem 1 and `expansion.md` Prop. 4.2(ii), $x_r$ and its derivatives are at most $C_L(1+b)^C$. (Frozen links read together with an active link satisfy $\lvert a_e\rvert\le C_1t$, since tests outside $D_i$ pass.) Frozen terms depend on $U$ only through $\alpha\mathsf s(U_bQ_b(V)^{-1})$, where $Q_b(V)$ is fixed; the derivatives are at most $C$. There are at most $C_L(1+b)^4m_i$ terms. $\square$
 
-## 6. What is left for (E)
+## 6. Clusters with bad fine plaquettes
 
-(E) is open for clusters in which some $r_p(V)>t$. By Proposition 3 the *statement* has to be changed first. I see two possibilities.
+By Proposition 3 the *statement* of (E) has to be changed if some $r_p(V)>t$. The change is a price $\frac14c_{\rm d}t\,r_p$ for each bad plaquette, carried by the norm of the exceptional terms. The bound with prices holds for all fields. It is Theorem 5 of [rough.md](rough.md). It contains Theorem 2 above, with a constant that does not depend on $L$.
 
-1. **Clipped price.** Replace the masked direct term in (5) by a function that does not vanish on bad plaquettes, for instance $\frac12c_{\rm d}\lvert k_p\rvert^2$ for $r_p\le t$ and $\frac12c_{\rm d}t\,r_p$ for $r_p>t$. (ch05 prices bad plaquettes in this way at the start.) Then $\mathcal T\ge c\,t^2$ per bad fine plaquette, and Proposition 3 does not apply. But the action of level $s$ has the same price, so for flagged coarse plaquettes $\frac12c_{\rm d}t'r_P(U)$ is now *subtracted*. One has to show: for all $U,V$ near $D_i$
-
-   ```math
-   \{\text{clipped fine price}\}+\{\text{noise}\}\ \ge\ \{\text{clipped coarse price}\}+c_Lt^2m_i-\mathrm{Err}
-   ```
-
-   (with the squared rows on the good part). For fields with many bad plaquettes this needs the gain $L^{-2}$ of averaging for the nonlinear map $Q_b$ in large fields, including the random branch of ch03. The direct estimate $r_P(U)\le\sum r_p(V)+\sum\text{noise}$ over the area of one representative loop gives a loss $C_jt\sum r_p$ against a gain $c_{\rm d}t\sum r_p$, with $C_j>c_{\rm d}$. I have no proof.
-
-2. **Suppression in the correction terms.** Keep the mask, and require of the density of level $s+1$ that every connected set of flagged sites of $V$ is contained in the support of a factor of $\mathcal P(K)$ that is at most $e^{-c'S^2n}$, $n$ the number of its flagged sites. Then (E) is needed near bad fine plaquettes only in the form $\mathcal E_i\ge-\lbrace \text{part of }c'S^2/\beta\rbrace m_i$. The trivial bound above, $-p\,t^2m_i$, is not sufficient, since $p\,S^2$ is larger than $c'S^2$. One would need $-\varepsilon t^2m_i$ with small $\varepsilon$, and the constant $c'$ must not deteriorate with the level.
-
-Either version also covers clusters that contain both types of seeds only after an additional argument at the boundary between the rough and the good part of the cluster.
+A direct estimate $r_P(U)\le\sum r_p(V)+\sum\text{noise}$ over the area of *one* loop is not sufficient for this. The average over all parallel loops has the additional factor $L^{-2}$, and the frames of the block map are chosen such that this factor survives for rough fields (`rough.md`, Lemma 1).
 
 ## 7. Points that a referee should check first
 

@@ -14,7 +14,7 @@ statements on the exact expansion of one renormalization step that the older tex
 
 | old label | here | status |
 |---|---|---|
-| `ext:ch5-gas` | Theorems 6.2 (finite lists), 6.3 (infinite lists), 6.4 (after the logarithm) | proved from the hypotheses (P), (L), (F), (A), (G) of §3 and (C), (E) of §6.3 |
+| `ext:ch5-gas` | Theorems 6.2 (finite lists), 6.3 (infinite lists), 6.4 (after the logarithm) | proved from the hypotheses (P), (L), (F), (A), (G) of §3 and (C) of §6.3; (E) of §6.3 is Theorem 5 of `rough.md` |
 | `ext:ch5-cov` (i), (ii), (iii) | Propositions 4.2, 4.4, 4.5 | proved from (P), (L), (F), (A); (F) contains a slightly sharper bound of second derivatives than the old text |
 | `lem:ch5-firstsum`, `prop:ch5-tree` ("Lemma 12.1, (12.14)") | Lemmas 1.1–1.6 | proved, no hypothesis |
 | `prop:ch5-activities`, `prop:ch5-large` ("§§11–12") | Theorem 7.4, Corollaries 7.5, 7.6 | proved from the same hypotheses |
@@ -28,9 +28,9 @@ statements on the exact expansion of one renormalization step that the older tex
 
 1. **Energy.** The old text says: "the classical action is at least $c_Lt^2m'$ on a region with $m'$ seeds". It does not say
    what has been subtracted. What enters the expansion is the *difference* between the fine action (with the noise term) and
-   the coarse comparison action near the seeds. We state this as hypothesis (E) in §6.3 and use only this form. If the companion
-   document `fluctuation.md` proves the bound for the unsubtracted action only, (E) is still open. The unsubtracted bound
-   does **not** imply it.
+   the coarse comparison action near the seeds. With the masked action alone this difference can vanish near a rough fine field
+   ([fluctuation.md](fluctuation.md), Prop. 3). We therefore give each bad plaquette a price in the norm of the exceptional terms, (3.3).
+   The bound with prices is (E) in §6.3. It is proved in [rough.md](rough.md), Theorem 5, from (J′) there.
 2. **Local form of the action.** The old text never defines the classical action $S_{\rm cl,s}$ on rough fields. We list what is
    needed as hypotheses (A) in §3 and (C) in §6.3. At the first level (A) is verified here (Lemma 3.1). At lower levels (A) and (C) are
    statements about the classical recursion and the low orders. They are not proved in this document.
@@ -47,7 +47,7 @@ statements on the exact expansion of one renormalization step that the older tex
    expansion, because a rough region lies in one component. The repaired fields are used for the reference states only. The gluino column of
    the step is built with the fine field itself, not with a repaired field as `rem:ch3-aux` announces (Lemma 5.3 and §6.1).
 6. **Derivatives in (F).** For variations of order $k\ge2$ the response `ext:ch5-cov`(iii) needs that derivatives of the fluctuation form
-   in directions of size $t$ are of order $t^k$. The old text states only $K_0t$. We state the sharper form in (F). It must be checked in `fluctuation.md`.
+   in directions of size $t$ are of order $t^k$. The old text states only $K_0t$. We state the sharper form in (F). It is proved in `fluctuation.md`, Theorem 1(iv).
 7. **Start.** With the action of `ch05.tex` ("at the bare level the classical part is $\sum_p\frac12r_p^2$") the difference
    between the Wilson action and the comparison action on good fields is zero, not of fifth order. The regular correction of
    the first density is then only the plaquette cutoff, of order $t^4$.
@@ -291,7 +291,15 @@ cut changes row sums by at most $C_L(1+b)^Ce^{-c_Lb}$, and it is made in the fac
 
 the second one on all fields without flagged site in $X$, and at both levels $s+1$ and $s$. All $S_X$ vanish at the flat field.
 
-**(E)** *Energy near seeds*, and **(C)** *classical comparison*, are formulated in §6.3, when the quantities have been defined. (C) is the classical part of `ext:ch5-lowgauge` (companion files `linear-flow.md`, `loop.md`), (E) is `ext:ch5-energy` (companion file `fluctuation.md`) in the precise form in which it is used.
+**(E)** *Energy near seeds*, and **(C)** *classical comparison*, are formulated in §6.3, when the quantities have been defined. Both follow from the structure (J′) of the classical action by [rough.md](rough.md), Prop. 4 and Theorem 5.
+
+*Prices.* Let $c_{\rm d}=c_{\rm d}(j)\in(0,1]$ be the constant of `rough.md` and
+
+```math
+\Pi_t(V)=\tfrac14c_{\rm d}\,t\sum_{p\ \rm bad}r_p(V). \tag{3.3}
+```
+
+*The norm $\lVert K\rVert$ of exceptional terms at level $s$ is always taken with the factor $e^{\mathrm{Re}\beta_s\Pi_{t_s}(U;\mathcal F)}$ in front of $K_{X,\mathcal F}(U)$, the sum over the bad plaquettes with corners in $\mathcal F$.* The set $X$ contains, with a flagged site, all corners of its bad plaquettes. So the prices of the terms of a family $\{(X_i,\mathcal F_i)\}$ with $\bigcup\mathcal F_i=\mathrm{Bad}(U)$ add up to $\Pi(U)$.
 
 **(G)** *Gluino kernels.* There is a cap $\eta_L>0$ such that for gauge fields $W$ (fine) and $U_*$ (coarse) with all plaquettes and all $\lVert U_{*,b}-W(\text{straight path of }b)\rVert$ at most $\eta_L$, and wave factor $|z|\le c_L$:
 
@@ -589,16 +597,16 @@ $X_q\cap X_{q'}\ne\emptyset$. Now we can state the two remaining hypotheses.
 
 The $c_X$ are gauge invariant, read the links and slices in $X$ only, and $y\sup_x\sum_{X\ni x}e^{(A+3)n(X)}|c_X|\le p\,g$ on unflagged fields, with derivatives up to order $R$. $\varrho_i$ belongs to the $i$-th cluster of $\mathrm{Bad}(U)$ (flagged sites being joined if their balls of radius $100b$ meet) and reads $U$ and the slices only within distance $50b$ of this cluster.
 
-**(E)** For a cluster $D_i$ with $m_i$ seeds put
+**(E)** For a cluster $D_i$ with $m_i$ seeds let
 
 ```math
 \mathcal E_i=\sum_{r:\ d(r,D_i)\le40b}\big(\kappa_r^D-\kappa_r^\emptyset1[\text{ball}(r,30b)\text{ unflagged}]\big)+\{\text{terms of }\mathcal T\text{ without active link near }D_i\}+\sum_{i'}\varrho_{i'}(U),
 ```
 
-the last sum over the clusters of $\mathrm{Bad}(U)$ contained in $D_i$. On all real fields for which $\prod_{q\in D_i}(1-\theta_q)\prod_{q\notin D,\,d(q,D_i)\le60b}\theta_q\ne0$ (no condition on $1-\theta_q$ for flagged sites),
+the last sum over the clusters of $\mathrm{Bad}(U)$ contained in $D_i$; the local form of this sum is (11) of `rough.md`. Let $\Pi(V;D_i)$, $\Pi'(U;D_i)$ be the prices of the bad plaquettes of $V$ (threshold $t$) and $U$ (threshold $t'$) near $D_i$. On all real fields
 
 ```math
-\mathcal E_i\ge c_Lt^2m_i-C_L(1+b)^C(t^3+t\,e^{-c_Lb})\,m_i .
+\mathcal E^\Pi_i:=\mathcal E_i+\Pi(V;D_i)-\Pi'(U;D_i)\ \ge\ c_jt^2m_i-C_L(1+b+S)^C(t^3+t\,e^{-c_Lb})\,m_i .
 ```
 
 If $U$ has no flagged site within $100b$ of $D_i$, then $\mathcal E_i$, which depends on $U$, the frozen links and the tags only, has $R$ derivatives in $U$ at fixed frozen links and tags, in directions of size $t$, bounded by $C_L[(1+b)m_i]^C$.
@@ -609,7 +617,7 @@ By (3.1), (6.5), (C) and the definition of $\mathcal E_i$, on the support of (6.
 \mathcal T(U,V)= S_{\rm cl,s}(U)+\sum_i\mathcal E_i+\sum_Xc_X1[\cdot]+\sum_XT_X-g\langle\mathsf e\mathsf j,Z\rangle+\tfrac{g^2}2\langle Z,\mathsf FZ\rangle . \tag{6.7}
 ```
 
-*Discussion of (E).* It is an energy bound for a difference. For flagged sites of $U$ the comparison action is masked, so near them $\mathcal E_i$ is essentially the full minimum of $\mathcal T$, and (E) says that a coarse flag, or a failed test, costs energy. For seeds without coarse flag the subtracted term is the classical minimum, and (E) says that a fine field with a failed test has an excess energy above the minimizer. A bound $\mathcal T\ge c_Lt^2m$ without the subtraction would not suffice, because $\sum\kappa_r^\emptyset$ near $D_i$ can be of the order $C_L(1+b)^4t^2$.
+*Discussion of (E).* It is an energy bound for a difference. For seeds without coarse flag the subtracted term is the classical minimum, and (E) says that a fine field with a failed test has an excess energy above the minimizer. A bound $\mathcal T\ge c_Lt^2m$ without the subtraction would not suffice, because $\sum\kappa_r^\emptyset$ near $D_i$ can be of the order $C_L(1+b)^4t^2$. Near bad fine plaquettes the action is masked, and the energy comes from the price that the input terms $K$ carry. The output has to carry the price $\Pi'(U)$. (E) says that the price of the rough fine field, together with the action, pays for the price of the coarse field and for the seeds.
 
 ### 6.4 The list of labels
 
@@ -740,7 +748,7 @@ Let the hypotheses of Theorem 6.3 hold, $y\ge y_0$. Give $w(\Gamma)$ the norm $\
 | $S_{\rm loop}$, $(u_g+u_f)S_{\rm cl,s}$ | $p\,g^2$ | (3.2), $\lvert u_g+u_f\rvert\le C_L$ |
 | $-\beta c_X$ | $p\,g$ | (C) |
 | $E_X$, $E_{X,I}\psi_I$ | $p\,\lVert E\rVert$ | norm of $E$, (7.2), (5.3) |
-| $K_{X,\mathcal F,I}\psi_I$ | $p\,\lVert K\rVert$ | value norm, Lemma 7.3 |
+| $K_{X,\mathcal F,I}\psi_I\,e^{\mathrm{Re}\beta\Pi(V;\mathcal F)}$ | $p\,\lVert K\rVert$ | value norm with price, Lemma 7.3 |
 | gluino scalar and $D_z$ paths | $p\,(g+\lvert z\rvert)$ | see below |
 
 *Covers.* Let $X$ be a set of fine sites with $n_{b_{s+1}}(X)=n$. The projection of the balls gives a connected chain of $n$ balls of radius $b_{s+1}/L+1$. Walk along a spanning tree of their intersection graph, at most $2n$ steps, and cut the walk into pieces of $L$ steps. Each piece has diameter at most $C(b+L)$. So the projection, enlarged by $40b$, has
@@ -757,18 +765,18 @@ A path of coarse length $|\pi|$ adds at most $C(1+|\pi|/b)$. The factor $e^{(A+3
 
 *Labels near $D$.* Determinant terms that read frozen links or see the boundary of the active set number at most $C_L(1+b)^4$ per seed and are bounded by $C_L$, apart from chains, which are small. Gluino terms that read a link near $D$, the paths of $\mathsf Q^{(i)}$ and the pairs of (5.7) are not small, but by (G) their sum over all paths meeting $X_q$ is at most $H=C'(1+b)^{C'}$, with $e^{c'|\pi|}$. They are attachments in the sense of Lemma 1.6. All other labels obey the table also near $D$, because the quoted bounds hold for every active set and every value of the frozen links.
 
-*Step 2: integration.* Fix the labels of $\Gamma$, with $m$ seeds. By (6.8), (E) and Lemma 7.1,
+*Step 2: integration.* Fix the labels of $\Gamma$, with $m$ seeds. We bound $w(\Gamma)$ times the price factor $e^{\mathrm{Re}\beta_s\Pi'(U;\Gamma)}$ of the output, $\Pi'=0$ if $\Gamma$ has no coarse flag. The indicator $\bigcup\mathcal F_\kappa=\mathrm{Bad}_D(V)$ in (6.8) shows that the exceptional labels supply $e^{-\mathrm{Re}\beta\Pi(V)}$. As $\lvert\beta_s-\beta\rvert\le C_L$ and $\Pi'(U;\Gamma)\le C_Lt'm$, the exponent is $-\mathrm{Re}\beta\sum_i\mathcal E_i^\Pi$ up to $C_Lt'm$. By (6.8), (E) and Lemma 7.1,
 
 ```math
-\lVert w(\Gamma)\rVert\le p\,n(\Gamma)^Cy^{C1[m>0]}e^{n(\Gamma)/8}\ e^{-\mathrm{Re}\beta(c_Lt^2-C_L(1+b)^C(t^3+te^{-c_Lb}))m}\ \big(Cy^{3/2}\big)^{C_L(1+b)^4m}\ \prod_{\ell}\varepsilon(\ell), \tag{7.3}
+\lVert w(\Gamma)\rVert\le p\,n(\Gamma)^Cy^{C1[m>0]}e^{n(\Gamma)/8}\ e^{-\mathrm{Re}\beta(c_jt^2-p(t^3+te^{-c_Lb}))m+C_Lt'm}\ \big(Cy^{3/2}\big)^{C_L(1+b)^4m}\ \prod_{\ell}\varepsilon(\ell), \tag{7.3}
 ```
 
 where $\varepsilon(\ell)$ is the bound of step 1 for the labels of items 3–6 with their lines, and $\varepsilon(\ell)=C_Le^{-c'S^2}$ for item 2 by Lemma 7.2. Here $|s_\beta^{-1}|\le Cy^{3/2}$, there are at most $C_L(1+b)^4$ frozen links per seed, and derivatives are treated by Lemma 7.3. The prefactor $p\,n^C$ occurs once per component, not once per label.
 
-Since $\mathrm{Re}\beta\,t^2\ge\frac12S^2$ and $\mathrm{Re}\beta\,(1+b)^Ct^3\le p\,g$, a seed has the weight
+Since $\mathrm{Re}\beta\,t^2\ge\frac12S^2$ and $\mathrm{Re}\beta\,p\,t^3\le p\,g$, a seed has the weight
 
 ```math
-\exp\{-\tfrac12c_LS^2+C'(1+b)^{C'}(1+\log y)\}\le e^{-c'S^2} \tag{7.4}
+\exp\{-\tfrac12c_jS^2+C'(1+b)^{C'}(1+\log y)\}\le e^{-c'S^2} \tag{7.4}
 ```
 
 by (0.2), even after multiplication by the factor $(1+H)e^H$ of the attachments, by $y^{C}$, and by $(1+b)^4e^{(A+4)n(X_q)}$ from the sum over the position. Decorated seeds satisfy the hypothesis of Lemma 1.6.
@@ -906,7 +914,7 @@ constants depending on $h$ only.
 *Components.* Labels are: flagged sites with support of radius $r_1=2(R_0+2)$; the paths of the $\mathsf Q^{(i)}$; lines. A set of labels has the weight $\prod\mathsf k_p\times$(its words and lines), $\prod$ over the plaquettes touching its flagged sites, averaged over the priorities. (1.1) holds as in Lemma 6.1; there is no integration over links. A plaquette or a class of changed links belongs to one component, because the supports of its flagged sites meet. By Lemma 1.1 the density is a sum over families of components whose flags exhaust $\mathrm{Bad}(U)$, times
 $e^{\sum\varrho(r_p^2)}$ over unflagged $X_p$. Each component contains a flag, so this is already of the form (9.1), and $K_{N;X,\mathcal F}$ is the sum of the components with union of supports $X$ and flags $\mathcal F$.
 
-*Size.* Let a component have $m'$ flags. Each is a corner of a bad plaquette, which has four corners; so there are at least $m'/4$ bad plaquettes, and $|e^{-\frac12\beta_Nr_p^2}|\le e^{-\frac12\mathrm{Re}\beta_Nt^2}\le e^{-S_N^2/4}$ for each. All other $\mathsf k_p$ are at most $e^{4\kappa}$. A site lies on $24$ plaquettes. So $\prod|\mathsf k_p|\le\exp\{(-\frac{S_N^2}{16}+96\kappa)m'\}$. By (5.5) and (5.3) the paths and lines are attachments with $H\le C'$, and the changed links number at most $C'm'$. Lemmas 1.6 and 1.3 give the hit norm $C'e^{-c'S_N^2}$ as in
+*Size.* Let a component have $m'$ flags. Each is a corner of a bad plaquette, which has four corners; so there are at least $m'/4$ bad plaquettes. The norm contains the price (3.3), and $c_{\rm d}\le1$. So for each bad plaquette $|e^{-\frac12\beta_Nr_p^2}|\,e^{\frac14\mathrm{Re}\beta_Ntr_p}\le e^{-\frac14\mathrm{Re}\beta_Nt^2}\le e^{-S_N^2/8}$. All other $\mathsf k_p$ are at most $e^{4\kappa}$. A site lies on $24$ plaquettes. So $\prod|\mathsf k_p|\le\exp\{(-\frac{S_N^2}{32}+96\kappa)m'\}$. By (5.5) and (5.3) the paths and lines are attachments with $H\le C'$, and the changed links number at most $C'm'$. Lemmas 1.6 and 1.3 give the hit norm $C'e^{-c'S_N^2}$ as in
 Theorem 7.4, step 3.
 
 *Comparison with $w_N=x_{N+1}^{-1/2}t_N$.* $t^4/w_N\le2t^3y^{1/2}=2y^{-1}S_N^3\to0$ and $y^{1/2}t^{-1}e^{-c'S_N^2}\to0$. ∎
@@ -994,7 +1002,7 @@ The support of a one-site insertion becomes the whole lattice, and distant inser
 
 | place in `ch05.tex`, `ch08.tex` | quoted | what is used | here |
 |---|---|---|---|
-| `ext:ch5-energy` | Lemma 10.3, Cor. 10.4 | lower bound of the exponent near seeds | hypothesis (E); not proved here |
+| `ext:ch5-energy` | Lemma 10.3, Cor. 10.4 | lower bound of the exponent near seeds | `rough.md`, Theorem 5 |
 | `ext:ch5-cov` | Lemmas 10.5, 10.6, 10.8, Prop. 10.7 | windows, guards, variations of the fine field | Props. 4.2, 4.4, 4.5 |
 | `ext:ch5-kernels` | comparison with §119.2 | nothing | – |
 | `ext:ch5-gas` | Lemma 11.1, (11.9) | exact families with flags, infinite lists | Theorems 6.2–6.4 |

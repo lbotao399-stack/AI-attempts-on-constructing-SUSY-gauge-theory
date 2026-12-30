@@ -72,7 +72,11 @@ Let $\abs F_o$ be the supremum of $F$ and of its derivatives $\partial_{\xi_1}\c
 \begin{equation}\label{eq:step-norm}
  \norm E_A=\sup_o\sum_{\text{terms with anchor }o}\ee^{A\,n_{b_s}(X)}\sum_Ih_s^{\abs I}\,(1+d_o(I))^{J_s-2}\,\abs{E_{X,I}}_o .
 \end{equation}
-The \emph{hit norm} is the same expression with the sum over all terms whose support contains a given site. The norm of an exceptional array is the hit norm with the supremum of the modulus and no derivatives.
+The \emph{hit norm} is the same expression with the sum over all terms whose support contains a given site. The norm of an exceptional array is the hit norm with the supremum of the modulus and no derivatives, taken with the additional weight $\exp[\re\beta_s\,\Pi_s(U)]$ for the bad plaquettes with corners in $\mathcal F$, where
+\begin{equation}\label{eq:step-linprice}
+ \Pi_s(U)=c_\Pi\,t_s\sum_{p\ \mathrm{bad}}\norm{1-U_p}
+\end{equation}
+and $c_\Pi>0$ is a small constant that depends on $J_s$.
 \end{definition}
 
 Each weight has a purpose. The exponential of the cover number makes the sum over all supports through a point converge, and it pays for the entropy of the cluster expansion. The balls have radius $b_s$, since the cut-off kernels connect sites at this distance at no price. The weight $h_s$ makes contractions cheap. If two slots are contracted, the output has two slots fewer and gains $h_s^{-2}$. The links are tested with variations of the size $t_s$ of admitted fields, so $k$ derivatives of a term of degree $k$ are not larger than the term. The directions may grow with the distance, because a potential of bounded curvature grows. The power $J_s-2$ is the number of differences that the kernels of Section~\ref{sec:gauss} admit, and local fields of higher dimension need higher powers.
@@ -215,11 +219,17 @@ We apply the proposition with $r$ equal to $b$ up to a constant. The condition $
 
 At a \emph{seed} the fine curvature, or the deviation of $U$ from the block average of $V$, exceeds a fixed multiple of $t$. Near a seed there is no small expansion parameter. The contribution is small because the action is large. A term of the incoming correction $K$ contains a flagged site of level $s+1$ and therefore a seed. So its contribution is much smaller than the bound $16w_s$ that we assume for $K$.
 
+How large is the action of a rough field after many steps? A bad plaquette of the fine field may produce several bad plaquettes of the coarse field. If we only counted them, the suppression per plaquette would lose a constant factor in every step. The \emph{price} \eqref{eq:step-linprice} is instead linear in the curvature. The average over parallel loops of side $L$ spreads the curvature of one fine plaquette over $L^4$ positions, and a loop has area $L^2$. So the sum of the coarse curvatures is at most $C_jL^{-2}$ times the sum of the fine ones, plus the noise. The price of an inherited rough region decreases from step to step, and the difference pays for the new step.
+
 \begin{proposition}[Large fields]\label{prop:large}\step{09}
 The clusters that contain a seed, a flagged site or a coordinate $\abs{Z_e}\ge c_j'S$ sum in the hit norm to at most $C_j'\ee^{-c_j'S^2}$. The same holds for all terms of the logarithm in which such a cluster occurs.
 \end{proposition}
 \begin{proof}
-\emph{The gain.} Let a cluster contain $n$ seeds. The curvature is at least of order $t$ at each of them, and the gauge action with its averages is at least $c_j't^2n$, also after the terms linear in the field have been subtracted. This is the \repo{proofs/gauge/fluctuation.md}{energy bound for a region of large fields}. The density contains the factor $\exp(-c_j'\re\beta\,t^2n)$, and
+\emph{The gain.} Let a cluster contain $n$ seeds. Let $\mathcal T(U,V)$ be the action of the fine field plus the noise term, and $S(U)$ the classical action of the coarse field, both without the terms at bad plaquettes. For all $U$ and $V$, near the cluster and up to terms of order $t^3$ per site,
+\begin{equation}\label{eq:step-rough}
+ \mathcal T(U,V)+\Pi_{s+1}(V)\ \ge\ S(U)+\Pi_s(U)+c_j\,t^2n .
+\end{equation}
+The reason is convexity. Let $\hat F$ be the curvature of the linear interpolation \eqref{eq:gauss-A} of the coarse curvature. It is at most $C_jL^{-2}t$. At a good plaquette the action is a parabola and lies above its tangent at $\hat F_p$. At a bad plaquette the linear price lies above the same tangent, whatever the size of the curvature, because the slope $\abs{\hat F_p}$ of the tangent is much smaller than $t$. By Stokes' theorem and the equation of motion the sum of the tangents is $S(U)$. In a rough nonabelian field Stokes' theorem and the Bianchi identity have errors. They are linear in the large curvatures with a coefficient $C_jL^{-1}t$, so a small part of the price covers them. The choice \eqref{eq:block-axial} of the frames enters here. The details are in the \repo{proofs/gauge/rough.md}{proof of the energy bound near rough fields}. The weight in the norm of $K$ provides $\Pi_{s+1}(V)$, and \eqref{eq:step-rough} returns $\Pi_s(U)$ for the next step. There remains the factor $\exp(-c_j'\re\beta\,t^2n)$, and
 \begin{equation}\label{eq:step-price}
  \re\beta\;t^2\ge\tfrac y2\,g^2S^2=\tfrac12S^2 .
 \end{equation}
@@ -370,7 +380,7 @@ Let $\re\beta_N\ge x_N/2$ and $\abs{\beta_N}\le3x_N$. Up to a constant factor th
 where $w_N=x_{N+1}^{-1/2}t_N$.
 \end{lemma}
 \begin{proof}
-On good plaquettes the correction consists of the remainder in \eqref{eq:step-collar} and of the terms by which the plaquette action differs from its form used in the induction. The latter are of fifth order in the field and carry a factor $\beta_N$. Divided by $w_N$ the three terms are $x_N^{-1/2}S_N^4$, $x_N^{1/2}S_N^2\ee^{-c_j'b_N}$ and $x_N^{-1}S_N^3$, up to powers of $b_N$. They tend to zero. On bad plaquettes we do not take a logarithm, since $c$ has zeros. We use $0\le c(U_p)\le c(1)$. A bad plaquette contributes at most $\ee^{4\kappa}\exp(-\frac38\re\beta_N\,r_p^2)\le\ee^{4\kappa}\exp(-\frac3{16}S_N^2)$. The factor $\ee^{4\kappa}$ comes from \eqref{eq:step-shift} and $r_p\le2$, and a part of the quadratic action was used to dominate the linear terms. The change of the filled state costs $\exp(C_j'(1+b_N)^4)$ per flagged site, as in Proposition~\ref{prop:large}. The details are in the \repo{proofs/gauge/expansion.md}{proof for the plaquette density} and the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md}{proof for the gluino state}.
+On good plaquettes the correction consists of the remainder in \eqref{eq:step-collar} and of the terms by which the plaquette action differs from its form used in the induction. The latter are of fifth order in the field and carry a factor $\beta_N$. Divided by $w_N$ the three terms are $x_N^{-1/2}S_N^4$, $x_N^{1/2}S_N^2\ee^{-c_j'b_N}$ and $x_N^{-1}S_N^3$, up to powers of $b_N$. They tend to zero. On bad plaquettes we do not take a logarithm, since $c$ has zeros. We use $0\le c(U_p)\le c(1)$. A bad plaquette contributes at most $\ee^{4\kappa}\exp(-\frac38\re\beta_N\,r_p^2)$. The price takes at most $\frac14\re\beta_N\,r_p^2$ of the exponent, and there remains $\ee^{4\kappa}\exp(-\frac1{16}S_N^2)$. The factor $\ee^{4\kappa}$ comes from \eqref{eq:step-shift} and $r_p\le2$, and a part of the quadratic action was used to dominate the linear terms. The change of the filled state costs $\exp(C_j'(1+b_N)^4)$ per flagged site, as in Proposition~\ref{prop:large}. The details are in the \repo{proofs/gauge/expansion.md}{proof for the plaquette density} and the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md}{proof for the gluino state}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:onestep}]
