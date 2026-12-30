@@ -1,14 +1,1 @@
-{
- "tex": "9eaf8fec676ced4b17677c0b17f2ff7d0aa46ee03d24fb60be54280cc96dceb1",
- "correct": 19,
- "questions": 20,
- "date": "2026-12-30",
- "reader": "GPT-6, independent reading of the source and table without the key or project context",
- "status_table": "3da58f8ccbf1a11602d05b41c8badfe247ea8d53a1eea73e5ae9c45a07c0d2d0",
- "key": "b4f3945815107be64b9a9d94dfba1435d9579ad011e2611d7fe505dc6c5b6c6b",
- "prompts": "52d16a898e211eed5614813ecda3c9cfc6638e6c542ddeb79df950f422711a1e",
- "incomplete": [
-  15
- ],
- "evidence": "reviews/27e9295f6-cold-read.md"
-}
+{"tex": "074961f0e4852b3fbc63c4be69cdd6edca334294b2d9b51f473f0a5b1f6e5de5", "correct": 20, "questions": 20, "date": "2026-12-30", "reader": "Fresh context-isolated GPT reader; PDF and question strings only; 20/20 fixed key", "evidence": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8228899782"}

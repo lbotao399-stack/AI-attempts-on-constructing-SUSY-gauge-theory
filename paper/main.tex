@@ -26,8 +26,8 @@ with gauge group $\SU(2)$. The lattice theory has the overlap operator for one a
 The goal is to prove that its continuum limit is a theory on Minkowski space with positive energy, local gauge-invariant fields,
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
 The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
-The proof is not complete. Step~22, the interaction property (c), is open. For the other steps there are written arguments, which only AI systems have reviewed; Steps 28 and~30 have known gaps.
-The arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. A formal proof in Lean, which treats the theory of this article directly, is in progress. Table~\ref{tab:status} lists for each step what exists.
+The proof is not complete. Step~22 reduces the interaction property (c) to short-distance and sector estimates. Steps 28 and~30 have known gaps. The written arguments have so far been reviewed by AI systems.
+The original analytic notes use a different microscopic regularization. A formal proof in Lean for the lattice of this article is in progress. Table~\ref{tab:status} lists for each step what exists.
 \end{abstract}
 
 \section{The result}
@@ -76,8 +76,7 @@ is conserved, $Q_\alpha$ is the limit, in matrix elements between vectors of $\D
 
 Property (c) is a test, not a complete characterization of interaction. A free gluino satisfies (c1) too. Property (c2) fails whenever $\Tr\lambda_L\lambda_L$ has a definite scaling dimension.
 It fails also for the bilinears of free fields, massless or massive, because there $W$ scales like a power at short distance.
-The expected behavior at Euclidean distance $r\to0$ is $r^{-6}(\log\frac1r)^{-2}$, where the logarithm comes from the running of the coupling (Step~22). If the boundary values behave accordingly, that is, $W(f_r,h_r)$ is $r^2(\log\frac1r)^{-2}$ times a quantity that converges for all $f,h$, with a nonzero limit for some,
-then $r^{-d}\,W(f_r,h_r)$ tends to zero for $d\le2$ and diverges for some $f,h$ if $d>2$. Property (c3) excludes the case that the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ are generalized free fields, whose higher correlations follow from the two-point functions.
+The expected behavior at Euclidean distance $r\to0$ is $r^{-6}(\log\frac1r)^{-2}$, where the logarithm comes from the running of the coupling. Step~22 explains why a Euclidean asymptotic along a common sequence of scales suffices for (c2). Property (c3) excludes the case that the fields $\Tr F_{\rho\sigma}\lambda_\alpha$ are generalized free fields, whose higher correlations follow from the two-point functions.
 Neither (c2) nor (c3) would suffice alone. A generalized free field can have a two-point function with logarithms. And $\Tr F_{\rho\sigma}\lambda_\alpha$ is a composite field, so its four-point functions do not factorize in the free theory either.
 
 In (e) the classical current is the term with $z$. It satisfies $\gamma_\mu S^\mu=0$. The term with $y$ is the anomaly. The supersymmetry variations of the current relate $\gamma_\mu S^\mu$ to the trace of the stress tensor and to the divergence of the axial current.
@@ -233,7 +232,7 @@ In this section and the next, the proofs come in the following order, where a nu
 \begin{center}
 14, 18a, 15, 18b, 16, 19a, 21a, 24, 25, 26a, 27a, 23a, 30a, 19b, 17, 26b, 21b, 19c, 20, 27b, 23b, 28, 29, 30b.
 \end{center}
-Each proof uses only what comes before it in this list. Step~22 is open, and no other step uses it. Supersymmetry thus enters the proof that the continuum theory is relativistic.
+Each proof uses only what comes before it in this list. Step~22 uses the sector and short-distance estimates and is independent of the later charge identities. Supersymmetry thus enters the proof that the continuum theory is relativistic.
 Up to Step~17 the Hilbert space is that of the averaged correlations of Step~15. Step~21b passes to the vacuum sectors, and the later statements on operators and on fields at separated points hold in almost every sector. Products at coincident points (Step~27b) are constructed for the averaged correlations only; the target theorem needs no more.
 The \emph{flux} of a current around some fields is the integral of its normal component over a closed surface that surrounds them. By conservation it does not change when the surface moves through a region without other fields.
 Below we also need the \emph{current multiplet}. It consists of the two bilinears, the axial current $R_\mu$, the supercurrents $S^\mu$ and $S^{\mu*}$, the stress tensor, the other fields that supersymmetry makes from them, and derivatives. It does not contain all components of $\Tr F_{\rho\sigma}\lambda_\alpha$.
@@ -278,11 +277,27 @@ An extreme point is called a vacuum sector. Its correlations factorize at large 
 the substitution of Step~11 makes the average of $\Tr\lambda_L\lambda_L$ zero, but it may exchange sectors in which the value is not zero. Supersymmetry does pass. Let $\omega_s$ be the correlations of the sector $s$, $A$ a product of fields, and $\delta A$ its variation, that is, the flux around it. The variation of $A$ times the reflection of $\delta A$ at a large distance has average zero over the sectors.
 Average over the distance. By factorization, and because an odd product has no expectation, one term remains, and it is the average of $|\omega_s(\delta A)|^2$. So this average is zero. For rotations the estimate of the flux in Step~17 is repeated with such a distant factor.
 
-\step{22} \emph{Interaction (open).} To be proved: property (c) holds in almost every sector.
-\emph{What is known:} let $G$ be the Euclidean two-point function whose analytic continuation has the boundary value $W$. The notes prove for the average over the sectors that $r^{-2}(\log\frac1r)^2\,G(f_r,h_r)$ converges, if $f$ and $h$ have disjoint compact supports, to a positive constant times the value for a free gluino, which is not zero for all $f,h$. The logarithm comes from the coupling flow of Step~12.
-\emph{What is missing:} the same for the boundary value $W$, which needs uniform bounds at complex times, and for almost every sector. The leading term multiplies the unit operator, so one expects it to be the same in every sector. For (c3),
-some four-point function of $\Tr F\lambda$, minus the products of two-point functions and suitably normalized, should tend at short distance to its value in the free theory, which is not zero. The notes prove a different property:
-certain correlations of higher order differ from their values in the free theory. We do not know a relation between this property and (c).
+\step{22} \emph{Interaction (reduction).} Let $r_j=a_{q_j}\downarrow0$ be a common sequence of interior scales. Two short-distance estimates suffice for (c). First, the coordinate map from the normalized charged bilinears at scale $q$ to the fixed physical bilinears has the form
+\[
+ I_q=a_q^{-1}\beta_q C_q,\qquad C_q\longrightarrow C_\infty,
+\]
+where $C_\infty$ is invertible and the maps preserve the adjoint. The inverse coupling satisfies $\beta_q\sim(3/\pi^2)\log(1/a_q)$. This uses the ordered product of the two-by-two charged one-mark matrices, not just the running of the scalar coupling in Step~12.
+
+Second, the normalized short-distance words, including their reflected products, approach their free Wick readings with errors controlled by fixed profile seminorms. Let $Y_q$ be the vector of such a word on the vacuum, $E$ the projection onto the translation-invariant vectors, $H=P_0$, and $c_q(s)$ its vacuum value in sector $s$. The central disintegration of Step~21 gives
+\[
+  \int |c_q(s)|^2\,d\mu(s)=\|EY_q\|^2\le\|e^{-T a_q H}Y_q\|^2.
+\]
+Writing $c_0$ for the free vacuum reading, the fixed-$T$ reflected double-word comparison and the ordinary mean give $\int|c_q-c_0|^2\,d\mu\to0$, by taking $q\to\infty$ first and then $T\to\infty$ in the free theory with unique vacuum. For compact separated profiles use a Fourier basis on each support and sum these bounds in a negative Sobolev norm, of order greater than the profile derivative bound by more than two in four dimensions. A common subsequence with summable squared errors gives convergence for every such profile and every fixed word, in almost every sector. The same bound applied to subwords gives convergence of connected functions.
+
+For the fixed adjoint pair of chiral bilinears this yields
+\[
+ r_j^{-2}\bigl(\log(1/r_j)\bigr)^2G_s(f_{r_j},h_{r_j})\longrightarrow G_s^0(f,h),
+\]
+where $G_s$ is the connected Euclidean function and $G_s^0$ is a free bilinear function, nonzero for some reflected pair. The free charged plane has full reflected rank; $C_\infty^{-1}$ maps the fixed nonzero physical pair to a nonzero free adjoint pair. If there were a nonzero power-normalized boundary limit as in (c2), the same limit would hold along $r_j$. Pairwise Schwartz convergence gives a joint tempered distribution by uniform boundedness and the Schwartz kernel theorem. Its spectral support is in the forward cone, and evaluations at compact strictly ordered Euclidean profiles are continuous Fourier--Laplace tests on that cone. For $d>2$ one of these evaluations diverges; for $d\le2$ they all vanish. In the latter case injectivity of the Fourier--Laplace transform makes the proposed limit zero. This proves (c1) and (c2) from the estimates above; no all-$r$ boundary scaling limit is needed.
+
+For (c3) take a magnetic curvature component and a spinor component with nonzero free propagators. At four equally spaced times with separation $\epsilon$, the three bosonic pair products, in common units, are $1,1/256,1/81$, and the fermionic ones have signs $+,-,+$ and magnitudes $1,1/64,1/27$. Matching pairings have color factor $9$ and mismatching ones have color factor $3$. The free four-word Wick defect is therefore $\frac{65}{576}c_B^2c_F^2\epsilon^{-14}\ne0$, where $c_B,c_F$ are the corresponding propagator constants. Narrow separated profiles preserve nonvanishing. An exact Wick identity for every literal physical field would continue to the ordered Euclidean profiles, hence also hold in the normalized short-distance basis and its free limit, a contradiction.
+
+The short-distance and charged normalization estimates for the lattice of Section~\ref{sec:lattice} must be supplied by the marked flow, the common continuum normalization and the sector construction of Steps 08, 10, 12--15, 18, 20 and~21.
 
 \step{23} \emph{Stress tensor.} (a)~There is a symmetric conserved local field $T_{\mu\nu}$. Its flux around fields translates them. (b)~Its integrals over space are the generators $P_\mu$ of Step~19.
 \emph{Idea:} by Step~27a the flux of $S^{\mu*}$ around $S^\nu$ is a local field of dimension four. The lattice symmetries, conservation and the variations of the current multiplet determine its form: a symmetric conserved tensor, derivatives of other fields without flux, and a number times the unit operator (Step~30). The flux of this field is the anticommutator of two fluxes of supercurrents.
@@ -345,7 +360,7 @@ only, and without hypotheses that are not themselves proved in Lean. At present 
 
 \emph{Written proof.} In Table~\ref{tab:status}, \emph{yes} means a written proof for the theory of this article, and \emph{notes} a written proof in the project's notes for their lattice theory (Section~\ref{sec:lattice}), under the hypotheses stated there. The latter is not yet a proof for the theory of this article.
 The word \emph{gaps} means that a part is not written, as said in the step. AI systems wrote and reviewed all of this. No human expert has checked it. The last column of
-Table~\ref{tab:status} names the entries (A01 to F10) of the project's ledger \texttt{n1/milestones/ledger.json}, which link to the notes and give the state of each proof. An entry such as D07.2 is a part of the earlier entry D07. One entry can serve several steps. Step~22 has no written proof and is marked open.
+Table~\ref{tab:status} names the entries (A01 to F10) of the project's ledger \texttt{n1/milestones/ledger.json}, which link to the notes and give the state of each proof. An entry such as D07.2 is a part of the earlier entry D07. One entry can serve several steps. Step~22 gives a reduction with the remaining physical estimates identified in the text.
 
 \begin{table}[ht]\centering\small\setlength{\tabcolsep}{3.5pt}
 \input{status_table}

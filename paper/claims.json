@@ -269,7 +269,14 @@
      "family": "GPT",
      "verdict": "object",
      "commit": "27e9295f6",
-     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245"
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225931245",
+     "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "6bd1efd2c",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8225977880"
     }
    ],
    "written": "notes"
@@ -681,8 +688,17 @@
     "D11"
    ],
    "lean": null,
-   "reviews": [],
-   "written": "open"
+   "reviews": [
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "b7035a5e",
+     "manuscript_sha256": "074961f0e4852b3fbc63c4be69cdd6edca334294b2d9b51f473f0a5b1f6e5de5",
+     "scope": "Written conditional reduction; earlier physical source estimates open; no Lean theorem",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8228884846"
+    }
+   ],
+   "written": "gaps"
   },
   {
    "id": "23",
