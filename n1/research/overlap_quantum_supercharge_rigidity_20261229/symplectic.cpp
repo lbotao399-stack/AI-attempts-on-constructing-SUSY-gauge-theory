@@ -143,9 +143,9 @@ static int reverse(Word &w) {                    // the symplectic transpose of 
     std::reverse(w.begin(), w.end());
     return ((c * (c - 1) / 2) & 1) != (w.size() & 1) ? -1 : 1;
 }
-static int contract(const Traces &q, Traces &out, bool second) {
+static int contract(const Traces &q, Traces &out, bool second, int label = 0) {      // the label is kept in m
     std::vector<std::pair<size_t, size_t>> at;
-    for (size_t i = 0; i < q.size(); i++) for (size_t j = 0; j < q[i].size(); j++) if (q[i][j].k == 2) at.push_back({i, j});
+    for (size_t i = 0; i < q.size(); i++) for (size_t j = 0; j < q[i].size(); j++) if (q[i][j].k == 2 && q[i][j].m == label) at.push_back({i, j});
     size_t i1 = at[0].first, j1 = at[0].second, i2 = at[1].first, j2 = at[1].second;
     const Word &z = q[i1], &v = q[i2];
     int s;
@@ -377,7 +377,8 @@ static size_t highest(int r, int b) {            // number of singlets that are 
 
 // ---- a basis of the highest weight singlets, given by the projections of d, of D and of the restriction to the Cartan subalgebra
 static const size_t KC = 600;                    // width of the projection of the restriction to diagonal matrices
-static std::vector<Row> build(int r, int b, size_t expected, size_t K0, size_t K1) {
+static void (*charge[3])(const Traces &, std::vector<Term> &) = {tree, one_loop, nullptr};       // the third is set by two_loop.cpp
+static std::vector<Row> build(int r, int b, size_t expected, size_t K0, size_t K1, size_t K2 = 0) {
     double start = omp_get_wtime();
     auto C = contents(W1, W2, r, b);
     size_t nc = C.size();
@@ -434,17 +435,20 @@ static std::vector<Row> build(int r, int b, size_t expected, size_t K0, size_t K
         std::vector<Row> M(D);
         #pragma omp parallel for schedule(dynamic, 1)
         for (size_t i = 0; i < D; i++) {
-            M[i].assign(K + K0 + K1 + KC, 0);
+            M[i].assign(K + K0 + K1 + K2 + KC, 0);
             std::vector<Term> q;
             raise(T[i], q);
             for (auto &t : q) project(t, M[i].data(), K, 22);
             q.clear();
-            if (K0) { tree(T[i], q); collect(q); }
+            if (K0) { charge[0](T[i], q); collect(q); }
             for (auto &t : q) project(t, M[i].data() + K, K0, 33);
             q.clear();
-            if (K1) { one_loop(T[i], q); collect(q); }
+            if (K1) { charge[1](T[i], q); collect(q); }
             for (auto &t : q) project(t, M[i].data() + K + K0, K1, 33);
-            project({1, T[i]}, M[i].data() + K + K0 + K1, KC, 44, true);
+            q.clear();
+            if (K2) { charge[2](T[i], q); collect(q); }
+            for (auto &t : q) project(t, M[i].data() + K + K0 + K1, K2, 33);
+            project({1, T[i]}, M[i].data() + K + K0 + K1 + K2, KC, 44, true);
         }
         std::vector<char> pivot;
         eliminate(M, K, &pivot);
@@ -522,4 +526,5 @@ int main(int argc, char **argv) {
         if (b < W1 && b == b1) printf("?\n");                        // the next b was not computed
         else printf("%ld\n", t - get(rank_D, r, b) - get(rank_D, r - 1, b + 1));
     }
+    return 0;
 }

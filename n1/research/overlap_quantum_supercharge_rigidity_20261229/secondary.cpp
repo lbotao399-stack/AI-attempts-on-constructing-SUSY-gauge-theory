@@ -5,7 +5,6 @@
 // With S = e^{ij} tr c_i c_j and J_i = tr b c_i, where c_i is the i-th derivative of the ghost, it solves dX = S^3 and dW_i = J_i S^2, forms
 //   Y = 3 e^{ij} (d_i S) W_j - e^{ij} J_i (d_j X),
 // and tests whether Y is closed and whether it is exact. Same representation as symplectic.cpp, modulo 2^31-1.
-#pragma GCC diagnostic ignored "-Wreturn-type"               // the renamed main has no return
 #define main program_main
 #include "symplectic.cpp"
 #undef main
@@ -24,7 +23,7 @@ static Poly der(const Poly &a, int i) {
     }
     collect(o); return o;
 }
-static Poly charge(const Poly &a) {
+static Poly derivation(const Poly &a) {
     Poly o;
     for (auto &x : a) { Poly q; tree(x.t, q); for (auto &y : q) { u64 c = y.c > 0 ? y.c : P + y.c; o.push_back({(long)red((u64)x.c * c), y.t}); } }
     collect(o); return o;
@@ -66,7 +65,7 @@ static bool solve(const Poly &y, int w1, int w2, int r, int b, Poly &out, size_t
     auto B = basis(w1, w2, r, b); size_t n = B.size(), K = n + 60;
     std::vector<Row> M(n + 1);
     #pragma omp parallel for schedule(dynamic, 1)
-    for (size_t i = 0; i <= n; i++) { M[i] = i < n ? vec(charge({{1, B[i]}}), K, 33) : vec(y, K, 33); M[i].resize(K + n + 1, 0); M[i][K + i] = 1; }
+    for (size_t i = 0; i <= n; i++) { M[i] = i < n ? vec(derivation({{1, B[i]}}), K, 33) : vec(y, K, 33); M[i].resize(K + n + 1, 0); M[i][K + i] = 1; }
     std::vector<size_t> pc, pr;
     for (size_t i = 0; i <= n; i++) {
         for (size_t k = 0; k < pr.size(); k++) if (u64 f = M[i][pc[k]]) for (size_t j = 0; j < M[i].size(); j++) M[i][j] = (u32)red(M[i][j] + (P - f) * M[pr[k]][j]);
@@ -112,5 +111,5 @@ int main(int argc, char **argv) {
     const Poly Y = plus(scale(first, 3), scale(second, -1));
     size_t rank;
     const bool exact = solve(Y, 5, 5, 5, 1, Z, &rank);
-    printf("Y closed: %d\nY exact: %d\nrank of d at p^5 q^5 on five ghosts and one b: %zu\n", (int)zero(vec(charge(Y), 600, 6)), (int)exact, rank);
+    printf("Y closed: %d\nY exact: %d\nrank of d at p^5 q^5 on five ghosts and one b: %zu\n", (int)zero(vec(derivation(Y), 600, 6)), (int)exact, rank);
 }
