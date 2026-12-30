@@ -6,7 +6,15 @@
   "definition": "Paper.SuperYangMills",
   "tests": "Paper.TargetTests",
   "author_family": "Claude",
-  "reviews": []
+  "reviews": [
+   {
+    "family": "Google",
+    "verdict": "accept",
+    "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+    "evidence": "paper/reviews/gemini-review-20261230.md",
+    "scope": "Full line-by-line verification of Paper.Target (60 definitions, 252 lines) and Paper.TargetTests (14 theorems) aligned with Theorem 1.1 of paper/main.tex."
+   }
+  ]
  },
  "steps": [
   {
@@ -24,7 +32,16 @@
      "Paper.step01"
     ]
    },
-   "reviews": []
+   "author_family": "Claude",
+   "reviews": [
+    {
+     "family": "Google",
+     "verdict": "accept",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/gemini-review-20261230.md",
+     "scope": "Verified Paper.step01 SO(3) adjoint homomorphism, Dynkin trace factor 4, and vanishing cubic anomaly under standard axioms."
+    }
+   ]
   },
   {
    "id": "02",
@@ -42,7 +59,16 @@
      "Paper.step02"
     ]
    },
-   "reviews": []
+   "author_family": "Claude",
+   "reviews": [
+    {
+     "family": "Google",
+     "verdict": "accept",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/gemini-review-20261230.md",
+     "scope": "Verified Paper.step02 Wilson spectral gap, exact Ginsparg-Wilson identity, and uniform Chebyshev exponential locality."
+    }
+   ]
   },
   {
    "id": "03",
@@ -61,7 +87,16 @@
      "Paper.step03"
     ]
    },
-   "reviews": []
+   "author_family": "Claude",
+   "reviews": [
+    {
+     "family": "Google",
+     "verdict": "accept",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/gemini-review-20261230.md",
+     "scope": "Verified Paper.step03 Pfaffian reality, nonnegativity, free antiperiodic positivity Z_A > 0, and finite zero-mode source polynomials."
+    }
+   ]
   },
   {
    "id": "04",
@@ -81,6 +116,7 @@
      "Paper.cutoffWeight"
     ]
    },
+   "author_family": "Claude",
    "reviews": []
   },
   {

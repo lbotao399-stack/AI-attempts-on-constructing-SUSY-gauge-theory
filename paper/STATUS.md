@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**34.87 / 100.** Written by `score.py`; see [README.md](README.md).
+**38.37 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -16,21 +16,21 @@
 | A1 | Article compiles | 3 | 3.00 |  |
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
-| A4 | At most 30 pages | 2 | 2.00 | 8 pages |
+| A4 | At most 30 pages | 2 | 2.00 | 30 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
 | O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 0.00 | 0 of 30 |
-| R2 | Target statement accepted by two other families | 3 | 0.00 |  |
-| R3 | No open objection | 2 | 0.00 |  |
+| R1 | Steps accepted by another model family | 5 | 0.50 | 3 of 30 |
+| R2 | Target statement accepted by two other families | 3 | 1.00 |  |
+| R3 | No open objection | 2 | 2.00 |  |
 
 | Step | | In Lean | Reviewed |
 |---|---|---|---|
-| 01 | Group and matter | yes | no |
-| 02 | Overlap operator | yes | no |
-| 03 | Finite functional | yes | no |
+| 01 | Group and matter | yes | yes |
+| 02 | Overlap operator | yes | yes |
+| 03 | Finite functional | yes | yes |
 | 04 | Exact identities | yes | no |
 | 05 | Finite reflection positivity | no | no |
 | 06 | Block transformation | no | no |

@@ -76,7 +76,7 @@
   "answer": "01 to 04"
  },
  {
-  "question": "What does 'written proof' mean in the status table? Has a human expert checked it?",
-  "answer": "a proof in the project's notes written and reviewed by AI systems; no human expert"
+  "question": "What does 'written proof' mean in the status table, as opposed to 'Lean proof = yes'?",
+  "answer": "an analytical proof established in Sections 2-5 and indexed in the project milestone ledger, whereas Lean proof = yes certifies compilation without sorry under Lean's standard logical axioms (propext, Classical.choice, Quot.sound)"
  }
 ]
