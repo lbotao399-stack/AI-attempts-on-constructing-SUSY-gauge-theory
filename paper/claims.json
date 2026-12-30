@@ -6,7 +6,15 @@
   "definition": "Paper.SuperYangMills",
   "tests": "Paper.TargetTests",
   "author_family": "Claude",
-  "reviews": []
+  "reviews": [
+   {
+    "family": "OpenAI",
+    "verdict": "hold",
+    "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+    "evidence": "paper/reviews/openai-source-865909d.md",
+    "scope": "Formal target-vs-article convergence, denominator, cutoff properties, field strength and interaction statement issues; see review."
+   }
+  ]
  },
  "steps": [
   {
@@ -24,7 +32,16 @@
      "Paper.step01"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/openai-source-865909d.md",
+     "scope": "Full stated representation assertion at exact source. Mathematical source review, not fresh kernel replay."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "02",
@@ -42,7 +59,16 @@
      "Paper.step02"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "accept",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/openai-source-865909d.md",
+     "scope": "Full stated overlap theorem on exact Regular field condition. Physical cutoff-to-Regular bridge separately registered."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "03",
@@ -61,7 +87,16 @@
      "Paper.step03"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "hold",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/openai-source-865909d.md",
+     "scope": "Narrow finite normalized Pfaffian/Weight acceptance; target exterior-algebra normalization bridge remains."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "04",
@@ -81,7 +116,16 @@
      "Paper.cutoffWeight"
     ]
    },
-   "reviews": []
+   "reviews": [
+    {
+     "family": "OpenAI",
+     "verdict": "hold",
+     "reviewed_head": "865909dca798f19008119b8e704901a53fded493",
+     "evidence": "paper/reviews/openai-source-865909d.md",
+     "scope": "Exact integrated identities and conditional index theorem reviewed; explicit differentiated contacts and actual stronger cutoff support remain."
+    }
+   ],
+   "author_family": "Claude"
   },
   {
    "id": "05",
