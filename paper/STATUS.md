@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**41.70 / 100.** Written by `score.py`; see [README.md](README.md).
+**41.87 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -16,13 +16,13 @@
 | A1 | Article compiles | 3 | 3.00 |  |
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
-| A4 | At most 30 pages | 2 | 2.00 | 10 pages |
+| A4 | At most 30 pages | 2 | 2.00 | 11 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
 | O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
 | O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
-| R1 | Steps accepted by another model family | 5 | 2.83 | 17 of 30 |
+| R1 | Steps accepted by another model family | 5 | 3.00 | 18 of 30 |
 | R2 | Target statement accepted by two other families | 3 | 1.00 |  |
 | R3 | No open objection | 2 | 0.00 |  |
 
@@ -39,7 +39,7 @@
 | 09 | Large fields | no | yes |
 | 10 | One complete step | no | yes |
 | 11 | The gluino mass stays zero | yes | yes |
-| 12 | Coupling flow | no | no |
+| 12 | Coupling flow | no | yes |
 | 13 | All scales | no | yes |
 | 14 | Cutoff limit | no | yes |
 | 15 | Infinite volume | no | yes |

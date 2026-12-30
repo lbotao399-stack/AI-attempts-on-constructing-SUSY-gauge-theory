@@ -151,7 +151,6 @@ YM.CF.Brood.Sure
 YM.CF.Brood.Veep
 YM.CF.Brood.Work
 YM.CF.Buffered.Prize
-YM.CF.Coal.Veil
 YM.CF.Continuum.CandleRoom
 YM.CF.Continuum.CarnI
 YM.CF.Continuum.CarnJump

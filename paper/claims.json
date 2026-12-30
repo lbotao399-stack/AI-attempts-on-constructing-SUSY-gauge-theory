@@ -44,6 +44,12 @@
           "verdict": "accept",
           "commit": "2603cc8b7",
           "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
         }
       ]
     },
@@ -69,6 +75,12 @@
           "verdict": "accept",
           "commit": "2603cc8b7",
           "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221775182"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
         }
       ]
     },
@@ -153,9 +165,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/step05-actual-doubled-target-half-reflection-two-fit-binding.md",
-          "scope": "Full stated selected fixed-period/coupling asymptotic finite reflected bound: exact auxiliary half Gram; actual negative-decision and whole-mark half source, odd-root/fine parity signs, normalized two-fit on same physical gauge law, fixed t then cutoff limit then t\u2192\u221e. Not exact microscopic physical overlap RP."
+          "scope": "Full stated selected fixed-period/coupling asymptotic finite reflected bound: exact auxiliary half Gram; actual negative-decision and whole-mark half source, odd-root/fine parity signs, normalized two-fit on same physical gauge law, fixed t then cutoff limit then t\u2192\u221e. Not exact microscopic physical overlap RP. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -186,6 +198,12 @@
           "verdict": "accept",
           "commit": "8a0524454",
           "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
         }
       ]
     },
@@ -204,9 +222,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual selected fluctuation gap and complete local inverse/logdet, at each chosen stage."
+          "scope": "Actual selected fluctuation gap and complete local inverse/logdet, at each chosen stage. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -227,9 +245,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual inherited irrelevant contraction and separately controlled generated remainder in admissible small-field ball."
+          "scope": "Actual inherited irrelevant contraction and separately controlled generated remainder in admissible small-field ball. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -246,9 +264,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual exp(-c S^2) complete flagged owner and fixed-order marked norm, faster than every power g."
+          "scope": "Actual exp(-c S^2) complete flagged owner and fixed-order marked norm, faster than every power g. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -266,9 +284,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual chosen full admissible class one-step map; displayed primary norm and wave margins, preselected ratios/delays."
+          "scope": "Actual chosen full admissible class one-step map; displayed primary norm and wave margins, preselected ratios/delays. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -303,9 +321,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual corrected centered bilinear and odd auxiliary quarter; undivided singular source, full finite selected occupied history and nonzero-body logarithm."
+          "scope": "Actual corrected centered bilinear and odd auxiliary quarter; undivided singular source, full finite selected occupied history and nonzero-body logarithm. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -319,7 +337,15 @@
         "C16"
       ],
       "lean": null,
-      "reviews": []
+      "reviews": [
+        {
+          "family": "GPT",
+          "verdict": "accept",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
+          "evidence": "paper/reviews/step12-fixed-ratio-coupling-flow-Og2-separate-summable-error-review.md",
+          "scope": "Actual sufficiently large fixed-ratio fixed-index selected fit; separate gauge/occupied endpoint absolute sum, inherited grade-four model and same-fit residual; physical inverse g\u00b2 decrement 6/(8\u03c0\u00b2) log b with allowed O(g\u00b2) and a distinct absolutely summable residual. No variable-index sum or new Lean."
+        }
+      ]
     },
     {
       "id": "13",
@@ -335,9 +361,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Every compatible finite depth of chosen admissible schedule at prescribed sufficiently weak terminal coupling, actual common physical fit; selected vacuum displacement/period distinct."
+          "scope": "Every compatible finite depth of chosen admissible schedule at prescribed sufficiently weak terminal coupling, actual common physical fit; selected vacuum displacement/period distinct. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -358,9 +384,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/b3112c58-current-mathematical-R1-and-target-review.md",
-          "scope": "Actual whole declared canonical hierarchy and literal corrected 26 fields, same-law fixed-period mathematical cutoff convergence, no volume/RP claim."
+          "scope": "Actual whole declared canonical hierarchy and literal corrected 26 fields, same-law fixed-period mathematical cutoff convergence, no volume/RP claim. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -378,9 +404,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
-          "scope": "Actual canonical V all-cell cutoff-first graded chessboard, new-law compensated volume lower and uniform translated-box bound; selected large periods/same physical source, then literal separated test equality."
+          "scope": "Actual canonical V all-cell cutoff-first graded chessboard, new-law compensated volume lower and uniform translated-box bound; selected large periods/same physical source, then literal separated test equality. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -399,9 +425,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
-          "scope": "Actual prescribed canonical contact extension and uniform translated-box Schwartz seminorm, tempered joint distributions; no arbitrary coincident literal lattice observable claim."
+          "scope": "Actual prescribed canonical contact extension and uniform translated-box Schwartz seminorm, tempered joint distributions; no arbitrary coincident literal lattice observable claim. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -431,9 +457,9 @@
         {
           "family": "GPT",
           "verdict": "accept",
-          "reviewed_head": "b3112c580a47dca0c0f19f522b9af00b82137ab1",
+          "reviewed_head": "bf41dc2f4a6efb05ba9ac3c24fa6839f381c732c",
           "evidence": "paper/reviews/step15-16-18-actual-volume-chessboard-tempered-source-review.md",
-          "scope": "Actual sharp selected fixed-period physical limiting PSD and same reflected forms on volume subsequence in four lattice-coordinate directions; arbitrary rotation covariance separate."
+          "scope": "Actual sharp selected fixed-period physical limiting PSD and same reflected forms on volume subsequence in four lattice-coordinate directions; arbitrary rotation covariance separate. Current bf41 article correction and independently verified current finite source."
         }
       ]
     },
@@ -522,6 +548,12 @@
           "verdict": "accept",
           "commit": "8a0524454",
           "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457"
+        },
+        {
+          "family": "Gemini",
+          "verdict": "accept",
+          "commit": "2603cc8b7",
+          "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8221408711"
         }
       ]
     },
