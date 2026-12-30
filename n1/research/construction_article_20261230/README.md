@@ -14,8 +14,8 @@ What supports it:
 
 Known gaps (Chapter 14 has the full list):
 
-- The estimates for the second partition function, with colour-rotated boundary conditions, were never written out.
-  Zero vacuum energy depends on them, and with it the charges, the algebra, the invariance under all rotations, the
+- The estimates for the second partition function, with colour-rotated boundary conditions, were completed on
+  30 December 2026 and have had one AI review. Zero vacuum energy depends on them, and with it the charges, the algebra, the invariance under all rotations, the
   Poincaré representation, locality and the decomposition into sectors.
 - The argument for the logarithm at short distance has not been reviewed completely. The proof that the anomaly term
   of the supercurrent is not zero uses it, and so does the proof of zero vacuum energy.
