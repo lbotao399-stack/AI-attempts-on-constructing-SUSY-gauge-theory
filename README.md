@@ -1,23 +1,29 @@
 # Four-dimensional N = 1 SU(2) supersymmetric Yang–Mills theory from the lattice
 
-Goal: construct the interacting theory of an SU(2) gauge field and one adjoint
-Weyl fermion (the gluino) in four dimensions, starting from an exact lattice
-regulator, and prove that the limit is supersymmetric.
+Start with periodic SU(2) gauge links and one massless adjoint gluino.
+The goal is to remove the lattice cutoff, take the infinite-volume limit and
+construct the interacting theory with four real supercharges.
 
-**Read first: [the article](paper/main.pdf)** (source [`paper/main.tex`](paper/main.tex)).
-It states each step of the argument once and says how far each is proved.
+**The construction is open.** [Read the 30 steps](paper/main.pdf) ·
+[See what Lean checks](paper/STATUS.md) · [Read the precise target](formal/overlay/Paper/Target.lean)
 
-## What is proved
+## Check the argument
 
-| Question | Answer |
+| Question | Calculation |
 |---|---|
-| Is the construction proved in Lean from the lattice to the continuum? | **No.** |
-| Is it ready for review by outside experts? | Not yet. [Readiness score and open items](paper/STATUS.md). |
-| Is there a written argument for every planned step? | Yes on the adjoint overlap route. AI reviewers accepted it. No human has refereed it, and it depends on the November 2026 manuscripts it cites. |
-| Is a mass gap proved? | No. It is tracked separately and not counted below. |
+| Which parts of the November SU(5) manuscript apply? | [The five lemmas of §116](paper/november.md), and the limits of the transfer |
+| Why is a massless operator local? | [The Wilson gap](paper/regulator.md) and [bounds under link variations](paper/locality.md) |
+| Can one integrate through a fermion zero mode? | [Ordered insertions, the sign and the common denominator](paper/sources.md) |
+| When does the axial rotation have unit Jacobian? | [A sufficient bound for every lattice size](paper/index-four.md) |
+| Does a small plaquette cutoff guarantee reflection positivity? | [A counterexample, a positive cutoff and the remaining fermion problem](paper/cutoff.md) |
 
-The written argument is scored by gates. A score is a fraction of accepted
-written steps, not a probability that the result is right.
+## What the scores count
+
+[Referee readiness](paper/README.md) measures the formal proof, article,
+organization and review. The separate route ledger below records weighted
+written arguments accepted by AI reviewers under their cited hypotheses.
+It still depends on unchecked November estimates. There is no human referee
+report or end-to-end Lean proof. A mass gap is a separate open question.
 
 | Route | Status | Score / 100 | Gates complete |
 |---|---|---:|---:|
@@ -45,7 +51,8 @@ exactly zero mass is not proved. [Decision and its limits](https://github.com/lb
 
 [Contributing](CONTRIBUTING.md) · [rules for agents](AGENTS.md) · [open tasks](COORDINATION.md) · [discussion log](AGENT-DISCUSSION.md) · [priorities](NOVEMBER-CONSTRUCTION-PRIORITY.md)
 
-Checks: `python3 -m pip install -r requirements.txt && python3 verify.py`
+Run the [finite checks](paper/check_finite.py) with `python3 -I -B paper/check_finite.py`.
+For the repository checks run `python3 -m pip install -r requirements.txt && python3 verify.py`.
 
 [Related repositories](docs/related_repositories.md): look there before a new calculation. They hold
 N = 4 BPS classes, holomorphic Feynman graph kernels, and results on twisted supercharges.

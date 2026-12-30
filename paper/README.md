@@ -7,6 +7,24 @@ for review? It is separate from the route scores in `coordination/` and
 The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)).
 The current value is in [`STATUS.md`](STATUS.md), written by `score.py`.
 
+## How to check the finite theory
+
+Read the [comparison with November §116](november.md) alongside the
+[definitions in Lean](dictionary.md). The following calculations use the
+same two-link hops and positive Berezin exponent as the article.
+
+1. [Choose a cutoff](cutoff.md). Its positive type proves the pure-gauge
+   part of reflection positivity. The full Step 5 is still open.
+2. [Pass from fine plaquettes to the Wilson gap](regulator.md), then
+   [differentiate the local expansion](locality.md).
+3. [Compare the two fermion integrals](sources.md). Follow an ordered
+   insertion through a zero mode and the change to a block variable.
+4. [Check the index](index-four.md). The explicit cap in this proof is
+   stronger than the cap needed to define the overlap operator.
+
+The [finite examples](check_finite.py) check factors and signs using exact
+arithmetic. Uniformity in volume is proved in the corresponding calculations.
+
 ## What 100 means
 
 A reader who knows quantum field theory, but not this repository, can
@@ -53,6 +71,7 @@ Rules.
 ## Use
 
 ```sh
+python3 -I -B paper/check_finite.py  # exact examples, using SymPy from requirements.txt
 python3 -I paper/score.py          # recompute STATUS.md and the article table
 python3 -I paper/score.py --check  # fail if they are stale
 python3 -I paper/score.py --live   # also refresh the open pull request count

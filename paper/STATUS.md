@@ -19,7 +19,7 @@
 | A4 | At most 30 pages | 2 | 2.00 | 8 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
 | O1 | At most ten open pull requests | 3 | 0.87 | 74 open on 2026-12-30 |
-| O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
+| O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 58 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
 | R1 | Steps accepted by another model family | 5 | 0.00 | 0 of 30 |
