@@ -43,6 +43,10 @@ $m$ belongs to the comparison integral. The physical field in Step 5
 still has mass zero. The following proof checks the two-link version of
 [November (125.1)–(125.4), pp. 1007–1011](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=1007).
 It includes odd words, for which the order below matters.
+In [the original Lean proof](chiral-source.md#the-integral-before-division)
+there are additional random frame variables. Its finite positivity
+result and the [subsequent comparison](chiral-source.md#the-estimate-needed-after-division)
+have different hypotheses.
 
 ## Which side comes first?
 

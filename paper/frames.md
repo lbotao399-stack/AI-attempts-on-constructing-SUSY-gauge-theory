@@ -17,6 +17,10 @@ four slots. In that example $2(\partial_e z)/z=17\mathrm i/12$ in
 (117.16). Omitting the conjugation of the last projector derivative
 would give $2\mathrm i$.
 
+The [original replay](chiral-source.md#three-different-nonvanishing-statements)
+includes the construction of the occupied vector as well as the
+positive reference coefficient of the unprojected pair state.
+
 For the real adjoint gluino, [the pairing is fixed](fock.md). Its
 compatibility with the hopping operator is exact. This removes the first
 problem for the moving occupied line and leaves no frame average. The

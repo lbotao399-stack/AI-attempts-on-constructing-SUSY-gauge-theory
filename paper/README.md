@@ -94,6 +94,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 | Source | Calculation | What remains separate |
 |---|---|---|
 | [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
+| [Original SU(5) Lean sources](chiral-source.md) | 2,659 distinct theorems in 167 original modules, compiled separately and replayed in both kernels | The subtraction, time selection and test space in §125 require a separate comparison with the manuscript. |
 | [§116](november.md) | Color factors, cancellations, Wilson gap, locality, pairing | SU(2) permits a mass term by color alone. |
 | [§117, phase](frames.md) | Frame law, Pfaffian sign, symmetry and local link derivative in chiral SU(5) | Nonvanishing of the reference overlap. |
 | [Adjoint occupied state](fock.md) | Projection, ordered words at zero modes and finite-time spectrum | Uniform bounds after gauge integration. |
@@ -101,7 +102,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 | [(118.5)–(118.7)](running-band.md) | Uniform analytic strip, transported projection and compressed pairing | Identification with a running interacting covariance and the SU(5) phase. |
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
 | [§121, screening](screening.md) | Adjoint traces, two lattice spacings and [the bare logarithm](mesh.md) | Uniform bounds on the occupied graph at running scales. |
-| [§125, reflection](reflection.md) | Two-link crossings, both time boundaries and auxiliary Gram form | The gauge-dependent scalar and the flow with a tuned auxiliary mass. |
+| [§125, reflection](reflection.md) | Both two-link crossings and the [normalized comparison under its hypotheses](chiral-source.md#the-estimate-needed-after-division) | The gauge-dependent scalar and the flow with a tuned auxiliary mass. |
 
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
 [Check the November archive and the two import lists](november.md#checking-the-november-release),
@@ -155,9 +156,10 @@ Rules.
 
 ## Comparison with the earlier formal proofs
 
-The November column reports the projects' own claims. The [replay log and
-its limits](november.md#checking-the-november-release) distinguish the
-SU(5) archive check from the proof modules replayed for this project.
+The November column reports the projects' own claims. Compare the
+[archive check](november.md#checking-the-november-release) with the
+[SU(5) results actually replayed](chiral-source.md#what-the-kernels-checked)
+and the [QCD replay](qcd.md#what-was-replayed).
 
 | | YM, QCD, SU(5) proofs (November 2026) | Required here |
 |---|---|---|

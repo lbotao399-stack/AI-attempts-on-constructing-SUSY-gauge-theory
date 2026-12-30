@@ -13,6 +13,7 @@ proofs.
 | Question | Check | Boundary |
 |---|---|---|
 | Are these the November files? | [Committed file digests and both import lists](check_release.py) | A matching archive alone establishes no theorem. |
+| Does the original chiral proof work at finite volume? | [Separate build and replay](chiral-source.md#what-the-kernels-checked) of 2,659 theorems from 167 original modules | The normalized auxiliary statement selects a coefficient and times. The full construction and the identification of the manuscript's subtraction remain separate. |
 | Which parts does the overlap proof use? | [Step 2 trace](check_november.py) through the types and bodies | All fourteen referenced November modules are byte-identical. The [two-link bound](regulator.md) is an additional calculation. |
 | Can the missing positivity instance enter through an import? | [All project headers](check_imports.py) parsed with Lean | No selected file imports it, even indirectly. |
 | What did the kernel check? | [Complete steps and axiom lists](../formal/receipt.json), then [replay](check_closure.py) from an empty kernel environment | Covers the named results, including the stated hypotheses of each lemma. |
@@ -129,6 +130,7 @@ exporter="$work/lean4export"
 git clone https://github.com/leanprover/lean4export "$exporter"
 git -C "$exporter" checkout --detach 4e7915201d3f9f04470d9eae002fa695f7cdc589
 python3 -I -B paper/check_export.py "$work" "$exporter" "$checker"
+python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker"
 ```
 
 These checks leave the receipt untouched. Run the following only

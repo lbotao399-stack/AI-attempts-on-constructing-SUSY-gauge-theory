@@ -181,10 +181,12 @@ matches the digest in the acceptance record. It starts with a warning
 that sandboxing was disabled and ends with both kernels accepting.
 The [release README](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/README.md#verification-record)
 attributes the warning to the inner sandbox and describes an outer one.
-The files alone cannot verify those runtime conditions. Neither proof
-export was regenerated here. These checks establish the identity and
-dependency structure of the inputs. They do not transfer the theorem
-to adjoint matter or validate the informal manuscript.
+The files alone cannot verify those runtime conditions. I did not
+regenerate either full entry point's export. I separately
+[rebuilt the original finite theory](chiral-source.md#what-the-kernels-checked)
+through the phase and reflection theorems and replayed its selected
+closure in both kernels. The results give no transfer of the
+continuum theorem to adjoint matter.
 
 The two commands below reproduce the checks from a directory prepared
 by `formal/setup.sh`. Use a fresh destination for the optional staging run.
