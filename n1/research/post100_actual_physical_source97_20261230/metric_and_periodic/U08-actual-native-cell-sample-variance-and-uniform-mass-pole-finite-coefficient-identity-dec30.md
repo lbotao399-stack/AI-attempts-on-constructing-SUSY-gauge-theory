@@ -1,0 +1,46 @@
+# Original U08: actual cell sample variance and exact uniform-mass pole identity
+
+Research donor, same original native centered tree source and fixed L,J unit conditional gauge covariance as the accepted14:33:09 exact G tangent proof. It is an actual one-step finite coefficient identity, not an interacting many-step estimate or score. All sample indices are true deterministic averages in original S and T on one gauge/auxiliary draw, not independent histories.
+
+## 1. Exact norm deficit of the whole measured averaged row
+
+In original Isometry(1),(3) let α=(u,π) index the averages over the preceding centered box digits u and coordinate order π; the last digit r ranges over the whole uniform cell. For each α the actual normalized comparison row T^0_α has T^0_α(T^0_α)^*=L^-1 I by its genuine partition of the fine lattice and the true cell Gram positive normalization, including failed branches. Write A_α=√L T^0_α, A=Av_α A_α. On every actual complete history there is the exact operator identity
+   I−A A^* = ½ Av_{α,α'} (A_α−A_α')(A_α−A_α')^* .
+Expand and use A_α A_α^*=I and the finite weighted average twice. Thus for any actual coarse row f its norm loss is the exact same-history variance E_α ||A_α^* f−A^* f||². This is stronger than original convexity bound ||A||≤1 but does not give a deterministic strict positive loss (flat data can saturate).
+
+At flat cover soft external momentum p→0, the input coarse plane f has uniform spin/color amplitude. Work with its normalized counting norm over repeated cells; at p=0 each A_α(0)^* sends it to the same constant fine amplitude, because each actual α partition covers each fine site exactly once. As in original Pole, this is a cover soft limit of a symbol, not asserting an actual zero AP eigenvector. On a finite torus use shifted mesh soft modes and original winding/periodization control. For the homogeneous quadratic fluctuation coefficient of the right-hand side, the zeroth difference vanishes at this soft limit; the coefficient is the squared first difference, with true sample residue counting once. The derivative on the normalized fine input amplitude is Y_{α,x}^* where x has unique coarse root y_α(x) and last displacement r for that α, and Y is the true first normalized tangent of T_x. Thus taking real normalized spin/color trace and true same unit conditional Gaussian covariance, the quadratic variance coefficient is
+   D= Av_x Av_α ||Y_{α,x}^*−Av_{α'}Y_{α',x}^*||_c² .
+Here x is counted with uniform residue/root normalization; equivalently the commuted sums are the original Av_{u,r,π}. There is no probability factor for an extra sampled gauge field: α averages already belong to the numerical row.
+
+Write R_{α,x}=Y_{α,x}^*−G_x with G_x the true open response on the fine site x. It is the same exact G for every α at that x, so it cancels in this variance. By elementary mean-square expansion
+   D=||Y−G^*||_c² − ||bar R||_c²,      bar R_x=Av_α R_{α,x}.
+The norm of bar R uses the same uniform fine-residue weight and same gauge covariance, now averaged over α inside the matrix. For the exact limit tangent of14:33:09, R_{α,x}=−A_{α,y}−B_{α,y}, with A=χ−AntiHerm(Q G^*) and B=Herm(Av_r G^*). This makes the new residual a true cell-root/group mean rather than an arbitrary open-response discrepancy. Do not replace the covariance norm of this mean by the mean of squared norms; their difference D is the actual gain. Fixed-L point and residue regularity of the original Taylor symbols justifies the soft limit; all actual tests at flat intact good branch have the same constant masks, and higher-order cutoff/winding discrepancies are the original ones.
+
+## 2. Exact relation with the native uniform mass insertion
+
+Pole4aeccfbd (1),(2) constructs K C^-1 as the normalized centered two-X matrix of the quadratic tree ket. At zero mass the actual graph is chirality-compatible, so K anticommutes with Γ. Native paired reality K J=J conjugate(K) and skewness (K C^-1)^T=−K C^-1 for C=−JΓ give K^*=Γ K Γ: indeed K^T=C K C^-1, conjugate(K)=J^-1 K J, hence K^*=−J K^T J=Γ K Γ. Thus massless K^*=−K. This algebra is on true tree coefficient before gauge averaging, with tree inverses on the auxiliary antiperiodic meshes and the same cover soft extension. It is not an inverse of the physical singular massless finite operator on arbitrary rough draws.
+
+A unit uniform **microscopic mass insertion in these incoming tree X slots** is −μ X^TCX/2. Exactly as in Pole(1)–(3), conjugating annihilators changes M to M+μN, N unchanged; consequently K_μ=(M+μN)^−1 N and ∂_μK_μ|₀=−K²=K^*K. S is the original spin-blind rectangular block row without its wave, with exact real paired color transports, hence S^T=S^* in these row coordinates. The outgoing centered derivative from this particular uniform insertion is exactly
+   ∂_μ (S K_μ S^T)|₀ = S K^*K S^T .
+Any noise birth independent of μ has zero derivative. This is the genuine tree uniform mass source; no assumption that the entire renormalized all-depth mass channel consists solely of this insertion.
+
+At a soft outgoing momentum p define the fine vector amplitude K S^T K_out,0(p)^−1 (one right pole removed); normalize by L^-1/2 so that the flat principal soft amplitude has counting norm one, since K_0(p/L)≈L K_out,0(p) and S_0 principal amplitude L^-1/2. The square of its norm reads the outgoing tree uniform mass derivative divided by its free scalar momentum factor, exactly by the preceding identity. Call its homogeneous quadratic normalized trace coefficient b_mass^raw. In the soft cover limit:
+* Its first fluctuation amplitude is exactly G on each true fine site; a varied S^T at first order carrying nonzero k lands in K_0(p/L+k), bounded for fixed k, and is killed by right pole amputation. The differentiated integrable neighborhoods and high aliases are as in actual Green §3 and Paths §5.
+* Its second-order mean amplitude has real normalized trace k_K+ℓ(P1)+U_S, where k_K is original exact both-variations K_2 fractional pole, ℓ(P1) exact one-ended mixed term, and U_S original quadratic right-column variation. This follows by expanding K S^T literally, reading principal external pole before integration; the mixed term on the right equals the original left reading after actual transpose/paired skewness and real trace as in Paths §5. No term with both varied columns occurs in this one-ended amplitude. Same original frame and Gaussian measure throughout.
+
+The squared-norm coefficient is twice the last mean plus ||G||_c². As actual kinetic pole half-coefficient is b_X=U_S+½k_K+ℓ(P1), this gives the exact relation
+   b_mass^raw = 2b_X+k_K+||G||_c².
+The original output wave removes 2b_X (up to its separately explicit wave coboundary and true higher-order remainder). Thus the tree **wave-normalized uniform mass pole coefficient** is exactly
+   b_mass^wave = k_K+||G||_c² .
+Its leading value 3 C_A I agrees with original relative mass running (not a newly fitted coefficient). This identity uses all finite parts of the native one-loop stationary graph. The actual full marked mass recurrence may also have inherited/source-return terms; those must be bound to identify its full exact finite b_mass^wave across scales. No claim that this identity alone gives the physical mass anomalous dimension nonperturbatively.
+
+## 3. Improved exact critical soft norm coefficient
+
+Original Product(3)-(5) multiplies the comparison by the same physical wave and the deterministic invertible pole correction D_j, so the scalar logarithmic squared norm coefficient on each quaternionic Weyl block, apart from the explicit wave coboundary, is −2 b_T. From the accepted exact tangent proof14:33:09,
+   2 b_T=k_K+||G||_c²−||Y−G^*||_c².
+The actual averaged row has additional soft quadratic norm loss D by §1. Combining before estimating any finite terms yields
+   (−2 b_T−D) = −(k_K+||G||_c²)+||bar R||_c²
+               = −b_mass^wave + ||bar R||_c² .
+Thus the genuine sample variance removes the entire **fluctuating** part of the earlier cell mismatch on this soft row. The remaining nonnegative finite term is only the norm square of the actual fine-residue average of the residual. This identity gives a concrete path to the critical constant if the full actual mass recurrence is linked and the remaining projected residual is paid by a genuine telescoping relative norm/endpoint estimate.
+
+Important scope: this is the actual soft external row **Taylor norm coefficient**, not an operator norm bound for all coarse vectors and not a high-probability or average norm bound for the iterated T on the physical positive residual sea. The prefix u of the original proof is unchanged. A proof of U08 uniform critical variation still needs (i) actual analytic complete row-specific squared-mark transfer across arbitrary stages on the same sea (not independence of stage Gaussian variables), (ii) quantitative mass-channel finite coefficient binding and telescoping/absorption of bar R, and (iii) enough control of the actual low prefix or a global comparison construction. Do not assert any of these from the one-step identity. The gain is a new exact source relation, not a new score.
