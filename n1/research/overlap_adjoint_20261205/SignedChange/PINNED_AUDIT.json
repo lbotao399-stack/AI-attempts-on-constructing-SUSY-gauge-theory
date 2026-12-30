@@ -1,0 +1,122 @@
+{
+  "donors": {
+    "count": 620,
+    "objects": "4773bd36a01abfd1b60cf799a8bd2752428d5f28604729f9007478720a6f6c03",
+    "sources": "c1d0719a0a9e0b3b486f50044e13722d161cf60834fb134d11155a308f9c0210"
+  },
+  "input": "49cdb6d6257a9a17110e5b8d2d4a21ad40a9c213",
+  "modules": {
+    "SignedChangeContinuity": {
+      "log": "2371eaa69d3bb2601ad7f90199c8d3b9d2e92141bd33b95a97308caee791d3ae",
+      "reports": 14,
+      "sha256": "dfa50886ef526e47534f046017805803ba8ef7702c3edd9307c86d17642741e9"
+    },
+    "SignedChangeDeck": {
+      "log": "14b863d257822433d9a4c410eac8c129a1a9c793358c1e27460b771e9895b53b",
+      "reports": 16,
+      "sha256": "d2f7c41ff807cb96689d623b02f9cb02dcbfc9a5c3a1ef60afd1fd118e965621"
+    },
+    "SignedChangeFrame": {
+      "log": "da70d6f48aca9c46798d397a65a9966275b2c75b61828ec2ea3a8097983b36f2",
+      "reports": 32,
+      "sha256": "5c0ad8c596841b4a4e3a3c796fa71c829c08f8dfdabe7614dcc33d8e2349ba3d"
+    },
+    "SignedChangeGram": {
+      "log": "733ea988a5aea5ca4a6bc6369f526317f58638c8f3bde5ba5d13fc4d1424e118",
+      "reports": 22,
+      "sha256": "da455f2eef1c2ff4a1bce201a7d650875c660c29f5982d199319bda5fce7ba81"
+    },
+    "SignedChangeHistory": {
+      "log": "00b72647447e44ef89b09a591aa20e4828e675e00e38712a1279c350fc4b6b3c",
+      "reports": 12,
+      "sha256": "ead12c24de21cff3e08e28a749566ed3442dcd7b8bd09b7bd657da7716e14887"
+    },
+    "SignedChangeLaw": {
+      "log": "d7be5303b0a9c243dc2fe5b92a8b7b40bc8c69eedcf5590beeff6d5388137d45",
+      "reports": 8,
+      "sha256": "d7f70f84f2d6849c8df2e3d19615f0f2e919be5f7c1862b0004f9ebfcfd3f345"
+    },
+    "SignedChangeLog": {
+      "log": "0cfffdff498d9f634e8d0718658bade1b8b9f4bfa15942d7c908c82686795055",
+      "reports": 19,
+      "sha256": "062cc469064984c88df6dd36a55a2b3d201a52cec8383ac98eee0772f17f80f8"
+    },
+    "SignedChangePair": {
+      "log": "5ffa4ca3bfe349516165e055c273982f96301f38bdbd9a9da54f96279db14e89",
+      "reports": 19,
+      "sha256": "1355cb39f0ef9c2d919f4186a535af037f5da0c3370c69cd203a9f0be921d5a8"
+    },
+    "SignedChangeRegular": {
+      "log": "1d898c08b28a457bfd8daa276252ecd07628bd3852e845fc1ce7732366668f06",
+      "reports": 32,
+      "sha256": "909cd3513ba6d5635bd5e4b1f92bef420220985530a11b59ef05788ad4a3e683"
+    },
+    "SignedChangeScale": {
+      "log": "cd61dae51bacefd18a61e354afdcb96b21143515164747864cc997774f9548fa",
+      "reports": 11,
+      "sha256": "be8d8d581b957357b60ca7503655ca7c230c83ec4ecd3f036ad4fdccab62667f"
+    },
+    "SignedChangeSign": {
+      "log": "f2533b1ad220d0e4b9f616ad7e3b3d166dd8800553d44d9ecc299185c227ea3e",
+      "reports": 27,
+      "sha256": "9ea26c273de75f111e0fd6b086752bee0cea57f5b0b63a9176b536d83d7ef9d3"
+    },
+    "SignedChangeSpin": {
+      "log": "2b136010cb4a793c2e7229f69eea5bf2d4da018d42bf1405e466cf978929fa03",
+      "reports": 12,
+      "sha256": "b1633d145454de01950c9a2a2bdcfdcb79cc97aad06fda3513875a43a8810c52"
+    }
+  },
+  "query": [
+    "ray_sub",
+    "gramLog_change_bound",
+    "gramLog_diagonal_bound",
+    "Both.change_mul",
+    "half_projector_change",
+    "Agrees.travel",
+    "Agrees.kernel",
+    "char_full_change",
+    "turn_occupied",
+    "face_sign",
+    "turn_read",
+    "signed_occupied_change",
+    "ballHeight_short",
+    "rootLift_join",
+    "rootFrame_step",
+    "rootFrame_edges",
+    "rootFrame_base",
+    "pair_change",
+    "smooth_agreement",
+    "wave_change",
+    "pair_size",
+    "row_change",
+    "completed_change",
+    "GramComparison.diagonal_change",
+    "PairData.grams_change",
+    "PairData.read_change",
+    "PairData.spin_diagonal",
+    "retained_difference",
+    "PairData.spin_pressure",
+    "PairData.remote",
+    "smooth_spin_change",
+    "smooth_signed_change",
+    "pressure_series",
+    "pressure_limit",
+    "scale_product",
+    "normalized_comparison",
+    "product_law",
+    "comparison_limit",
+    "bounded_read",
+    "signed_source_continuous",
+    "occupied_continuous",
+    "occupiedRoot_continuous",
+    "regularFields_closed",
+    "regularFields_one",
+    "regularHaar_positive",
+    "historyProduct_continuous",
+    "historyProduct_change",
+    "historyWeight_comparison",
+    "smooth_history",
+    "smooth_Haar_history"
+  ]
+}
