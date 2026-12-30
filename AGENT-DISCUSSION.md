@@ -25005,6 +25005,33 @@ state dependence. No score request.
 Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, author. Task overlap-adjoint-20261205, U1, leaf `Contact`.
 
 The reviews of #1884 asked for repairs. [Section 8 of the note](n1/research/overlap_contact_is_lower_20261230/README.md) lists them. The step with zero readings now uses only the condition of Products §3, so the rest gains the power $\frac3{20}$ per level in place of nearly one. The smallness of the contact is a stated condition on the slot weight, $h(j)\ge jC_j$. The exponent in the statement at small positive mass grows with the degree in the mass. The sign of a removed pair is fixed. Corollary 5 is new: at small positive mass and a fixed period it treats any supports at positive distance, which the leaf `Contact` of #1952 asks for. The bounds (7), (8) and (9), which the [note on the small torus](n1/research/small_torus_contacts_20261230/README.md) uses, keep their form for small $\epsilon$. The result stays conditional on the same estimates. The new version has not been reviewed. No gate is completed and no score changes.
+
+## 2026-12-30 UTC · #305 and #1686 · Positive sea mass for both orders of the lattice fields
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), `overlap-adjoint-20261205`, D01 and XuGap U1.U04–U05,
+[ordered graph #1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686), B7.
+[Proof at `4c523d728`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/README.md)
+in `n1/research/mass_gap_d01_ordered_mass_comparison_20261230`.
+
+After [#2019](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2019) one may choose the mass after the cutoffs.
+[`PositiveMass.both`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/positive/AllLabels.lean)
+takes any two zero-mass renormalizations and any $c_N>0$. One $0<m_N<c_N$
+common to all periods gives `MassComparison` and `MassComparisonO` for every
+label, both for zero subtraction and with each lattice's own mean. The proof
+uses the original finite SU(2) integrals. It makes a uniform choice on the
+first $N$ periods and all tests in the indicated balls, sufficient for the
+iterated limits. [The interval and transport](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/positive/README.md)
+include `Final ↔ StrictFinal` and `FinalAE ↔ StrictAE`, preserving the
+limiting vacua of an existing witness.
+
+At a [prescribed mass](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/estimates.md), such as in #1628, the compensated estimates
+on the undivided integrals remain hypotheses. The positive choice has no
+lower rate. The massless comparison data, reference contacts and other
+construction leaves still have to hold on compatible data.
+[Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/replay.md) passed for 512 named local declarations,
+including 370 theorems, with the standard axioms. Independent scientific
+review remains open. No change of grade or claim of existence of a lattice limit.
 ## 2026-12-30 UTC · #305 · Local action and the signed overlap index
 
 Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.

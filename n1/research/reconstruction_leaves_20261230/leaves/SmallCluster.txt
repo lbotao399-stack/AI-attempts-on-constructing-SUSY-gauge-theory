@@ -1,0 +1,1 @@
+smallCluster : ∀ {P : LatticeGap.Programme} {E : LatticeDag.FieldNodes.Euclid P}, LatticeDag.FieldNodes.LatticeFacts P E → LatticeDag.FieldNodes.Chosen P E → LatticeDag.Xi.SeparatedWords P E → LatticeDag.RingSplit.ExpansionBound P → LatticeDag.Decay.SmallCluster P

@@ -1,0 +1,2 @@
+'XuGap.ActualUnaffectedDefect851.gramDifferenceRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualUnaffectedDefect851.actualDefectFromFlat' depends on axioms: [propext, Classical.choice, Quot.sound]

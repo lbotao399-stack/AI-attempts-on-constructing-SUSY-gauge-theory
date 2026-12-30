@@ -1,0 +1,37 @@
+../step16-prep/contact/SourceContact.lean:154:0: warning: automatically included section variable(s) unused in theorem `Step16Contact.pow_sum_orderedWord`:
+  [Algebra ℂ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../step16-prep/contact/SourceContact.lean:158:31: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [orderedWord,̵ ̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../step16-prep/contact/SourceContact.lean:188:0: warning: automatically included section variable(s) unused in theorem `Step16Contact.orderedWord_omit`:
+  [Algebra ℂ A]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ A] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../step16-prep/contact/SourceContact.lean:300:33: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+../step16-prep/contact/SourceContact.lean:306:42: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+../step16-prep/contact/SourceContact.lean:329:33: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+'Step16Contact.directional_productProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.nestedJet_eq_iteratedFDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.jointJet_eq_slotDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.pow_sum_orderedWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.normalizedExpCoeff_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.normalizedExpCoeff_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.physical_exponent_contact_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.sourceWordContacts_vanish_strictTime' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,196 @@
+{
+  "author_formal_commit": "27e9295f60f2bcca02b44dc58fb68e3fd0c91de9",
+  "article_commit": "6bd1efd2caecae8fc69281ea92b8634e07bde2ed",
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "replay": "independent exact source and byte-checked import object reuse; not empty-kernel or clean whole project",
+  "exit": 0,
+  "module_count": 26,
+  "new_compiled": 11,
+  "modules": [
+    {
+      "module": "Paper.Decay",
+      "source_sha256": "d56953fd8cb4b5abe99da48d888d3c2cea0329ceffcb731a52d44666e6003960",
+      "olean_sha256": "e59161ea879709bafa9115e007f8afbc944d1a3acdc36258747c11fc56d6fa55",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Step01",
+      "source_sha256": "89e41dbc755bf8aced07a146008ee4c9dadbb48b1e51eccc48197ded7dc06492",
+      "olean_sha256": "2107a0641bd4e7defecf17e48bce3d8f2812ebe981e32e1bd613e1caf2c2ffdb",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Step02",
+      "source_sha256": "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66",
+      "olean_sha256": "53f62fc89dbb671dcc32621707554e91379e663f9a5be1829de911d841e53f75",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Kernel",
+      "source_sha256": "32cdd29e94f860ea5af821f3947351dadd173e9664eadc8d88bba91c7bd3ab47",
+      "olean_sha256": "1c93c82dd3bf55db322ac772e3efc956a30196c522605b713ca7fd24d9bfb49a",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Cells",
+      "source_sha256": "9348d88cb9101600157d2a6db7abdcc76b62ce48d134ac859b4f6e1d74ba408e",
+      "olean_sha256": "ca1ac79688703451eefdc27009961eaf3fe8990c5fcecd4a0b6045aa1c540ff4",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GluinoGap",
+      "source_sha256": "c3aa712da18889f4ed4f90e45b1c2189ad97b83aa4515dd3ae60bda6b35bc7e6",
+      "olean_sha256": "3aa2ba15a956d6e027ca3495ee1b91829dc9216938efcae7299f78308dddcffa",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GluinoForm",
+      "source_sha256": "22db75fd1c68b3f86bd1060e3547528d9bcfaf5f60b3eb2731aa1911bbb6af88",
+      "olean_sha256": "a94e4394c3e855d22946dc51966fe24f009dc961d5e4a4f0ee1f889d7c23c92f",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GluinoStep",
+      "source_sha256": "3cd4023e27f1f1ff7f619bdd729cf7e8e9e6d8c76a17e44728cde00f32967f3f",
+      "olean_sha256": "13936a8df05620df9fd92b8b21f4c4842220d9bf82f3725a5c43e97bd026681f",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.Pfaffian",
+      "source_sha256": "6a4fa9533270921637a512f8dc21400a14d56b4d6e41a8f91a89e429e17c8cbd",
+      "olean_sha256": "d03800a77baf7450d4023011070047e7968d5da290d0d65d150f6f15b89cf102",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Symmetry",
+      "source_sha256": "a340ce741d55059aea33777d50a6780576ebd8293e60966440d3f42aa92f6046",
+      "olean_sha256": "6c590e8c01fd86341bed4ed07d780c6c500de1a51046f36dbf93910bb5cd3639",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Free",
+      "source_sha256": "beda4ca963a7deb3cc72cf3dfdd2e77c8ec490fb2ee6c7e7b6192bf42fbdd803",
+      "olean_sha256": "b2b248444506ec0a13bf9bc25fc47b7267b3471339e1bcc076b172d14d2c9f50",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.ZeroMode",
+      "source_sha256": "7ddaafb5df52ed68464c20f1ec70f60825e18dc9568de1d47b8d66014837a6fd",
+      "olean_sha256": "f2930fd892250d52960eea5c39b4d60a7c614876b2f3d469375363fd8d39449b",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Positivity",
+      "source_sha256": "46a8f4511f700222c63d78cd4a80ae03ad0edebc2904d7e8cd67d5f6ea084514",
+      "olean_sha256": "cd560ec8325325c9d78c1aa98557e0cb8801065e9027801311b6b83eec186219",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Haar",
+      "source_sha256": "f112d38fb9fee041196f5eba38e94565d68d3a9adde95da9972987097181eeaf",
+      "olean_sha256": "64bfcd383059197039014d9795f83b6c58282d64ff57252ccb7b698cc639b00e",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Functional",
+      "source_sha256": "56fb93f8f86fcdc1af08088fcce05e3eab4229b86750431ad59c0adbb76cf7b9",
+      "olean_sha256": "dae002a4711d248d9be2f8df87af900375e7c9478fa7e1cc6727cbbfd6528618",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Gauge",
+      "source_sha256": "bdddb6319bd2a8483aae560d68502840cd8f685b16c38b2a05b2281f3c928065",
+      "olean_sha256": "d93c40d46176a81fa5ed99c1f89190b375d2207e4950258c9dbce90b1f0cc9ad",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Chiral",
+      "source_sha256": "bb896f924d87ec46abc72bd3ea703541707cbd9320991e1960ac00ec89b9ce56",
+      "olean_sha256": "f9d0772865e8fe54d2319de6f0174146c9e3080e282182e5956f5140db99572f",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.GaugeAlgebra",
+      "source_sha256": "c54c892b629387305a510e2f9210b92c34a5aa3c8b28863b60c0a786ae3f536f",
+      "olean_sha256": "0a5496dd8c9240d50c441c224e7f2387b6266adcff50782321043efae55bb75d",
+      "replay": "compiled with trust=0",
+      "log_sha256": "b7e31062756d7fdb0c50d8d32e88ba1fa06104bd93bd466293d38ad74ccd699d"
+    },
+    {
+      "module": "Paper.GaugeEnergy",
+      "source_sha256": "611ae0f184cacc77a50f82b4818d55f06baebaf01efdbc5dd2701ffe0667819c",
+      "olean_sha256": "7e5d43bc64dd37e84c89ad969104b6b67bcf831f10e8ae8987021baca4031cd1",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GaugeDecay",
+      "source_sha256": "db6038ddf0edc09a5deeb849d6532db344909539e24c462a0a92d272738fa390",
+      "olean_sha256": "f6fcdc2a3dcc5691fd9eb89bbc801295ba52819c5d1eb9c57d4aba976fc9c272",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GaugeCurl",
+      "source_sha256": "85ac5cc433bfd78d74f17f9ee3f0547aa48ebe1d42636028c7cd936dddda4cdc",
+      "olean_sha256": "b184b0943127cbab73a4249a1c632526199b54064d192fa14f8af28908e06e6a",
+      "replay": "compiled with trust=0",
+      "log_sha256": "fe288dfe6383818713a984909db3d25831a967c2b0580543fc224813e1238ba9"
+    },
+    {
+      "module": "Paper.GaugeCells",
+      "source_sha256": "e79ce3ef5c54fd26ef722701e64999c2fcedca67cb35ee512f94b1148567f758",
+      "olean_sha256": "9edc68032b5562df6278553132b5bd9f6009dca01363ef1500d8bf9dcd46bbbf",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Paper.GaugeGap",
+      "source_sha256": "412a9c65db22ae6f33d10aae78277712d3ae6a9d6c1baf88c1878f16dbc3d35b",
+      "olean_sha256": "34f7c7e9498e90124771dbaf655c7af366d7996b7c80c102f8179765b9efb774",
+      "replay": "compiled with trust=0",
+      "log_sha256": "bbe724dbd4c18eab4a3e501e516b481e18028ae2b173f32fd244c608b35dc223"
+    },
+    {
+      "module": "Paper.Link01",
+      "source_sha256": "c925b62b62e3ddbf94aad6a2410dff0cc8aff7907ef0d5e1859d5aa49dede380",
+      "olean_sha256": "e60e6e3e4cd5ed5f39edec652b674928bf8fc282829418185710d545c3310eb7",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Index",
+      "source_sha256": "95f41eefa79f8a2681f6f769f6fdf6c2486a50118cb834dff4c37d6a982d96f9",
+      "olean_sha256": "3aed360ea6525f6a6cfbc0e0f5a4a4523297cacb7da8efc483a953d1da618f65",
+      "replay": "reused exact source-checked previously compiled object",
+      "log_sha256": null
+    },
+    {
+      "module": "Paper.Step07",
+      "source_sha256": "5adcaeb7d3b5170b3334220fa2ea4802978a5c787a7afd7c4a679f00b62e8774",
+      "olean_sha256": "97e9c4f526157305eb480de511e2029de0c0010a8c982cc8c39f8938a15b94fe",
+      "replay": "compiled with trust=0",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "axiom_report": "'Paper.step07' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

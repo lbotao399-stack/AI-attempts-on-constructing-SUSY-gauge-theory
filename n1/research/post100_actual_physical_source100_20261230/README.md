@@ -1,0 +1,11 @@
+# Actual physical source packet 100 — 30 December
+
+Additive exact source packet, no frozen score changes.
+
+- **U08 native grouped source.** Actual rectangular paired Pfaffian and exact mode fiber (17 standard-axiom reports); actual original physical U01 gauge/Pf/Haar/signed source charge and finite sector sum (24 reports). The accompanying reviewed application audit specifies actual full physical source words and separate fine comparison errors/high masks, rather than false arbitrary isolated pairing masks. Quaternionic continuous spectral Gram and all-history analytic suppliers remain separate.
+- **U15 native terminal pair.** Actual occupied Gram -> determinant floor, original finite relative record bounds, exact half-trace positive paired eigenframe and RN-patch ratio (18 reported native declarations). Mathematical two-patch terminal floor and lowest bare-to-common field identity independently reviewed, same A scalar and original residual trajectory. Actual native all-history source and Band inputs remain.
+- **Referee Step 07/08.** Independent exact Step07 import closure 26 modules, 11 newly compiled incl target, standard axioms, reused byte-checked pinned imports. Literal Step06 directed-link/whole-path derivative and transported generator/crossing sum (6 reports); exact signed odd-cell unsigned row estimate (4 reports). Independent mathematical correction handles actual AP cut inside a cell without an invalid rephase of the literal unsigned block. Full nonlinear Step08 is separate.
+- **Referee Step 18.** Exact actual author finite literal lattice correlation reflection receiver and correct delayed observing/cutoff/period order (10 reported native declarations), given actual auxiliary PSD and physical comparison errors.
+- **Near-zero geometry.** Actual controlled smooth harmonic class, quaternionic affine and nonlinear sublevel, original high determinant common harmonic ratio and positive low-cluster four-source cancellation; narrow independently accepted physical chart, not full arbitrary weak measure. Synthetic countermodels remain separate.
+
+79 reported native declarations across the new source files, plus the independent Step07 theorem replay. Exact source/log hashes in SHA256SUMS and scoped receipts. These are additive formal receivers and actual mathematical source refinements, not new flagship closures.

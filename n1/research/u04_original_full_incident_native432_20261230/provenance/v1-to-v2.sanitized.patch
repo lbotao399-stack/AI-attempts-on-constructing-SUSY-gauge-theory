@@ -1,0 +1,1042 @@
+--- OriginalActualFullIncidentNativeCombined432.v1
++++ OriginalActualFullIncidentNativeCombined432.lean
+@@ -188,8 +188,8 @@
+     simp only [diagonal_mul_diagonal]
+     ext i j
+     by_cases h:i=j
+-    · subst j; simp [(hp i).ne',Matrix.one_apply]
+-    · simp [Matrix.diagonal_apply,Matrix.one_apply,h]
++    · subst j; simp [(hp i).ne']
++    · simp [h]
+   have hread:star U*C*U=diagonal (fun i=>(d i)⁻¹):=Matrix.right_inv_eq_right_inv hCQ hD
+   have h:=hcap.conjTranspose_mul_mul_same U
+   change (star U*(K • (1:Matrix ι ι ℝ)-C)*U).PosSemidef at h
+@@ -211,8 +211,8 @@
+   have hde:diagonal (fun i=>d i-K⁻¹)=diagonal d-(K⁻¹:ℝ) • (1:Matrix ι ι ℝ):=by
+     ext i j
+     by_cases h:i=j
+-    · subst j; simp [Matrix.one_apply]
+-    · simp [Matrix.one_apply,Matrix.diagonal_apply,h]
++    · subst j; simp
++    · simp [h]
+   rw [hde,←hd,Matrix.mul_sub,Matrix.sub_mul,mul_smul_comm,Matrix.mul_one,smul_mul_assoc] at hback
+   have hq':U*(star U*Q*U)*star U=Q:=by
+     calc
+@@ -221,7 +221,7 @@
+   rwa [hq',U2] at hback
+ 
+ 
+-omit [DecidableEq ι] in
++omit [Fintype ι] [DecidableEq ι] in
+ theorem originalPosSemidefScalar944 {A:Matrix ι ι ℝ} (hA:A.PosSemidef)
+     {a:ℝ} (ha:0≤a) : (a • A).PosSemidef := by
+   exact hA.smul ha
+@@ -244,10 +244,10 @@
+     ext i j
+     by_cases h:i=j
+     · subst j
+-      simp [Matrix.one_apply]
++      simp
+       field_simp [hK.ne']
+       ring
+-    · simp [Matrix.diagonal_apply,Matrix.one_apply,h]
++    · simp [h]
+   rwa [he] at h
+ 
+ #print axioms originalPosSemidefScalar944
+@@ -277,8 +277,8 @@
+     intro i
+     have hh:=hcap.dotProduct_mulVec_nonneg (Pi.single i 1)
+     simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct] at hh
+-    simp only [one_mul,Matrix.transpose_apply] at hh
+-    simp [Matrix.one_apply] at hh
++    simp only [one_mul] at hh
++    simp at hh
+     linarith
+   have htrace:trace (C*diagonal t)=16*(∑ i,C i i*(∑ g,d g i*x g)):=by
+     unfold Matrix.trace
+@@ -329,6 +329,7 @@
+     rw [Matrix.submatrix_mul (he₂ := Function.bijective_id),Matrix.submatrix_mul (he₂ := Function.bijective_id),Matrix.submatrix_id_id]
+   rwa [eq] at h
+ 
++omit [Fintype ι] [Fintype κ] in
+ theorem originalSelectedCovarianceCap944 (C:Matrix ι ι ℝ) {K:ℝ}
+     (hcap:(K • (1:Matrix ι ι ℝ)-C).PosSemidef) (e:κ↪ι) :
+     (K • (1:Matrix κ κ ℝ)-C.submatrix e e).PosSemidef := by
+@@ -336,11 +337,11 @@
+   have eq:(K • (1:Matrix ι ι ℝ)-C).submatrix e e=K • (1:Matrix κ κ ℝ)-C.submatrix e e:=by
+     ext i j
+     by_cases h:i=j
+-    · subst j; simp [Matrix.one_apply,Matrix.submatrix_apply]
+-    · simp [Matrix.one_apply,Matrix.submatrix_apply,h,e.injective.eq_iff]
++    · subst j; simp [Matrix.submatrix_apply]
++    · simp [Matrix.submatrix_apply,h,e.injective.eq_iff]
+   rwa [eq] at h
+ 
+-omit [DecidableEq κ] in
++omit [Fintype κ] [DecidableEq κ] in
+ theorem originalPositiveCovarianceScale944 {C:Matrix κ κ ℝ} (hC:C.PosDef) {r:ℝ} (hr:0<r) :
+     (r • C).PosDef := by
+   exact hC.smul hr
+@@ -567,8 +568,8 @@
+     have ccap:∀ i,C i i≤K:=by
+       intro i
+       have h:=hcap.dotProduct_mulVec_nonneg (Pi.single i 1)
+-      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul,Matrix.transpose_apply] at h
+-      simp [Matrix.one_apply] at h
++      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul] at h
++      simp at h
+       linarith
+     change (∑ i,(C*diagonal t) i i)≤_
+     simp only [Matrix.mul_diagonal]
+@@ -580,7 +581,7 @@
+   have hform:∀ z, originalRealQuadratic944 T z/2=a*(∑ j:κ,(z (e j))^2):=by
+     intro z
+     rw [originalRealQuadraticDiagonal944]
+-    simp only [T,t,ite_mul,zero_mul,Finset.sum_ite_mem,Finset.univ_inter,Finset.sum_map]
++    simp only [t,ite_mul,zero_mul,Finset.sum_ite_mem,Finset.univ_inter,Finset.sum_map]
+     rw [←Finset.mul_sum]
+     ring
+   simp_rw [hform] at hm
+@@ -632,8 +633,8 @@
+     have ccap:∀ i,C i i≤K:=by
+       intro i
+       have h:=hcap.dotProduct_mulVec_nonneg (Pi.single i 1)
+-      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul,Matrix.transpose_apply] at h
+-      simp [Matrix.one_apply] at h
++      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul] at h
++      simp at h
+       linarith
+     change (∑ i,(C*diagonal t) i i)≤_
+     simp only [Matrix.mul_diagonal]
+@@ -645,7 +646,7 @@
+   have hform:∀ z, originalRealQuadratic944 T z/2=a*(∑ j:κ,∑ c:χ,(z (e (j,c)))^2):=by
+     intro z
+     rw [originalRealQuadraticDiagonal944]
+-    simp only [T,t,ite_mul,zero_mul,Finset.sum_ite_mem,Finset.univ_inter,Finset.sum_map]
++    simp only [t,ite_mul,zero_mul,Finset.sum_ite_mem,Finset.univ_inter,Finset.sum_map]
+     rw [←Finset.mul_sum,Fintype.sum_prod_type]
+     ring
+   simp_rw [hform] at hm
+@@ -746,8 +747,8 @@
+     have ccap:∀ i,C i i≤K:=by
+       intro i
+       have hh:=hcap.dotProduct_mulVec_nonneg (Pi.single i 1)
+-      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul,Matrix.transpose_apply] at hh
+-      simp [Matrix.one_apply] at hh
++      simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,one_mul] at hh
++      simp at hh
+       linarith
+     change (∑ i,(C*diagonal t) i i)≤_
+     have he : (∑ i,(C*diagonal t) i i)=16*(∑ i,C i i*(∑ g,d g i*x g)) := by
+@@ -766,7 +767,7 @@
+     _=ENNReal.ofReal B * (∫⁻ z,ENNReal.ofReal (Real.exp (originalRealQuadratic944 T z/2)) ∂originalGaussianMeasure944 Q) :=
+       lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
+     _≤ENNReal.ofReal B * ENNReal.ofReal (Real.exp (16*K*D*(∑ g,x g))) :=
+-      mul_le_mul_left' (hm.trans (ENNReal.ofReal_le_ofReal (Real.exp_le_exp.mpr htrace))) _
++      mul_le_mul_right (hm.trans (ENNReal.ofReal_le_ofReal (Real.exp_le_exp.mpr htrace))) _
+     _= _ := by
+       rw [←ENNReal.ofReal_mul hB]
+       congr 1
+@@ -825,8 +826,8 @@
+     intro i
+     have hh:=hcap.dotProduct_mulVec_nonneg (Pi.single i 1)
+     simp only [←Pi.single_star,star_one,mulVec_single_one,single_dotProduct,
+-      one_mul,Matrix.transpose_apply] at hh
+-    simp [Matrix.one_apply] at hh
++      one_mul] at hh
++    simp at hh
+     linarith
+   have htrace:trace (C*T)≤1/2:=by
+     change (∑ i,(C*diagonal (fun _ :ι=>2*t)) i i)≤_
+@@ -862,7 +863,7 @@
+     have aa:0<a^n:=pow_pos ha _
+     have he:(t*s)^n / (n.factorial:ℝ)=s^n/((n.factorial:ℝ)*a^n):=by
+       rw [mul_pow,show t^n=(a^n)⁻¹ by simp [t,inv_pow]]
+-      field_simp [ha.ne',hp.ne']; ring
++      field_simp [ha.ne',hp.ne']
+     rw [he] at h
+     have hh := (div_le_iff₀ (mul_pos hp aa)).1 h
+     change s^n≤_
+@@ -880,7 +881,7 @@
+         exact ENNReal.ofReal_le_ofReal (hbound z)
+     _=ENNReal.ofReal B * (∫⁻ z,ENNReal.ofReal (Real.exp (t*(∑ i,(z i)^2))) ∂originalGaussianMeasure944 Q) :=
+       lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
+-    _≤ENNReal.ofReal B * ENNReal.ofReal (Real.exp (1/2)) :=mul_le_mul_left' hTilt _
++    _≤ENNReal.ofReal B * ENNReal.ofReal (Real.exp (1/2)) :=mul_le_mul_right hTilt _
+     _≤_ := by
+       rw [←ENNReal.ofReal_mul hB]
+       apply ENNReal.ofReal_le_ofReal
+@@ -910,7 +911,7 @@
+     _=ENNReal.ofReal (B^2) * (∫⁻ z,ENNReal.ofReal ((1+∑ i,(z i)^2)^(2*k)) ∂originalGaussianMeasure944 Q) :=
+       lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
+     _≤ENNReal.ofReal (B^2) * ENNReal.ofReal (((2*k).factorial:ℝ)*(4*(1+K)*((Fintype.card ι:ℝ)+1))^(2*k)*Real.exp (3/4)) :=
+-      mul_le_mul_left' hm _
++      mul_le_mul_right hm _
+     _=_ :=by rw [←ENNReal.ofReal_mul (sq_nonneg B)]; congr 1; ring
+ 
+ #print axioms originalSelectedGaussianPolynomialMoment944
+@@ -956,7 +957,7 @@
+   calc
+     _=∫⁻ z,(r z*I z)*d z ∂μ:=lintegral_congr fun z=>by dsimp [I]; ac_rfl
+     _≤(∫⁻ z,r z^2*I z ∂μ)^(1/2:ℝ)*(∫⁻ z,d z^2 ∂μ)^(1/2:ℝ):=h2
+-    _≤_:=mul_le_mul_right' hR _
++    _≤_:=mul_le_mul_left hR _
+ 
+ #print axioms originalJointComponentHolder944
+ end
+@@ -1034,637 +1035,20 @@
+       calc
+         _=ENNReal.ofReal (bounded z)*(ENNReal.ofReal (∏ g,F g z)*ENNReal.ofReal (score z)*
+              ({z:ι→ℝ|∀ j:κ,R^2≤∑ c:χ,(z (e (j,c)))^2}.indicator (fun _=>1) z)):=by ac_rfl
+-        _≤_:=mul_le_mul_right' (ENNReal.ofReal_le_ofReal (hbounded z).2) _
++        _≤_:=mul_le_mul_left (ENNReal.ofReal_le_ofReal (hbounded z).2) _
+     _=ENNReal.ofReal B*(∫⁻ z,r z*s z*E.indicator (fun _=>1) z ∂μ):=
+       lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
+     _≤_:=by
+-      simpa only [mul_assoc] using mul_le_mul_left' hPrice (ENNReal.ofReal B)
++      simpa only [mul_assoc] using mul_le_mul_right hPrice (ENNReal.ofReal B)
+ 
+ #print axioms originalSelectedGaussianComponent944
+ end
+ end XuGap
+ end
+ 
+-/-! Exact source body port: XuGap.Sprint19Gaussian (see manifest). -/
+-section
+-/-!
+-# Physical finite Gaussian on the union of active coordinates
+-
+-The inverse below is the inverse of the marginal covariance block, before
+-division by the common real inverse coupling. The normalizer is constructed
+-from Lebesgue measure. Completing the square gives every projected MGF.
+--/
+-
+-noncomputable section
+-namespace XuGap.Sprint19
+-open MeasureTheory Real Matrix ProbabilityTheory
+-open scoped Matrix
+-
+-variable {I : Type*} [Fintype I] [DecidableEq I]
+-
+-structure Chart (I : Type*) [Fintype I] [DecidableEq I] where
+-  C : Matrix I I ℝ
+-  Q : Matrix I I ℝ
+-  m : I → ℝ
+-  symm : Cᵀ = C
+-  qsymm : Qᵀ = Q
+-  left : Q * C = 1
+-  right : C * Q = 1
+-  lower : ∃ b : ℝ, 0 < b ∧ ∀ v : I → ℝ, b * (v ⬝ᵥ v) ≤ v ⬝ᵥ Q *ᵥ v
+-
+-namespace Chart
+-variable (A : Chart I) {a : ℝ}
+-
+-def weight (a : ℝ) (x : I → ℝ) : ℝ :=
+-  exp (-(a / 2) * ((x - A.m) ⬝ᵥ A.Q *ᵥ (x - A.m)))
+-
+-def mass (a : ℝ) : ℝ := ∫ x, A.weight a x
+-
+-def pdf (a : ℝ) (x : I → ℝ) : ℝ := A.weight a x / A.mass a
+-
+-def law (a : ℝ) : Measure (I → ℝ) :=
+-  volume.withDensity (fun x => ENNReal.ofReal (A.pdf a x))
+-
+-theorem continuous_weight (a : ℝ) : Continuous (A.weight a) := by
+-  unfold weight mulVec dotProduct
+-  simp only [Pi.sub_apply]
+-  fun_prop
+-
+-theorem weight_integrable (ha : 0 < a) : Integrable (A.weight a) := by
+-  obtain ⟨b, hb, h⟩ := A.lower
+-  have hs := Integrable.fintype_prod (ι := I)
+-    (f := fun _ (t : ℝ) => exp (-(a / 2 * b) * t ^ 2))
+-    (fun _ => integrable_exp_neg_mul_sq (by positivity : 0 < a / 2 * b))
+-  refine (hs.comp_sub_right A.m).mono' (A.continuous_weight a).aestronglyMeasurable ?_
+-  refine Filter.Eventually.of_forall fun x => ?_
+-  unfold weight
+-  rw [Real.norm_of_nonneg (exp_pos _).le, ← Real.exp_sum, ← Finset.mul_sum]
+-  apply Real.exp_le_exp.mpr
+-  have he := mul_le_mul_of_nonneg_left (h (x - A.m)) (show 0 ≤ a / 2 by positivity)
+-  simp only [dotProduct, ← sq] at he ⊢
+-  linarith only [he]
+-
+-theorem mass_pos (ha : 0 < a) : 0 < A.mass a :=
+-  integral_pos_of_integrable_nonneg_nonzero (x := A.m) (A.continuous_weight a)
+-    (A.weight_integrable ha) (fun _ => (exp_pos _).le) (exp_pos _).ne'
+-
+-theorem pdf_pos (ha : 0 < a) (x : I → ℝ) : 0 < A.pdf a x :=
+-  div_pos (exp_pos _) (A.mass_pos ha)
+-
+-theorem continuous_pdf (a : ℝ) : Continuous (A.pdf a) := (A.continuous_weight a).div_const _
+-
+-theorem pdf_integrable (ha : 0 < a) : Integrable (A.pdf a) :=
+-  (A.weight_integrable ha).div_const _
+-
+-theorem pdf_normalized (ha : 0 < a) : (∫ x, A.pdf a x) = 1 := by
+-  unfold pdf
+-  rw [integral_div]
+-  exact div_self (A.mass_pos ha).ne'
+-
+-theorem law_integral (ha : 0 < a) (f : (I → ℝ) → ℝ) :
+-    (∫ x, f x ∂A.law a) = ∫ x, A.pdf a x * f x := by
+-  unfold law
+-  rw [integral_withDensity_eq_integral_toReal_smul
+-    (A.continuous_pdf a).measurable.ennreal_ofReal
+-    (Filter.Eventually.of_forall fun _ => ENNReal.ofReal_lt_top)]
+-  simp only [ENNReal.toReal_ofReal (A.pdf_pos ha _).le, smul_eq_mul]
+-
+-theorem law_integrable (ha : 0 < a) (f : (I → ℝ) → ℝ) :
+-    Integrable f (A.law a) ↔ Integrable (fun x => A.pdf a x * f x) := by
+-  unfold law
+-  rw [integrable_withDensity_iff_integrable_smul'
+-    (A.continuous_pdf a).measurable.ennreal_ofReal
+-    (Filter.Eventually.of_forall fun _ => ENNReal.ofReal_lt_top)]
+-  simp only [ENNReal.toReal_ofReal (A.pdf_pos ha _).le, smul_eq_mul]
+-
+-theorem shift_form (v w : I → ℝ) (s : ℝ) :
+-    (w - s • (A.C *ᵥ v)) ⬝ᵥ A.Q *ᵥ (w - s • (A.C *ᵥ v)) =
+-      w ⬝ᵥ A.Q *ᵥ w - 2 * s * (v ⬝ᵥ w) + s ^ 2 * (v ⬝ᵥ A.C *ᵥ v) := by
+-  have e : (A.C *ᵥ v) ⬝ᵥ A.Q *ᵥ w = v ⬝ᵥ w := by
+-    rw [dotProduct_mulVec, ← mulVec_transpose, A.qsymm, mulVec_mulVec, A.left, one_mulVec]
+-  rw [mulVec_sub, mulVec_smul, mulVec_mulVec, A.left, one_mulVec,
+-    sub_dotProduct, dotProduct_sub, dotProduct_smul, smul_dotProduct,
+-    dotProduct_sub, e, dotProduct_smul, dotProduct_comm w v, dotProduct_comm (A.C *ᵥ v) v]
+-  simp only [smul_eq_mul]
+-  ring
+-
+-theorem tilt (ha : 0 < a) (v c x : I → ℝ) (t : ℝ) :
+-    A.pdf a x * exp (t * (v ⬝ᵥ (x - c))) =
+-    exp (t * (v ⬝ᵥ (A.m - c)) + t ^ 2 * ((v ⬝ᵥ A.C *ᵥ v) / a) / 2) *
+-      A.pdf a (x - (t / a) • (A.C *ᵥ v)) := by
+-  unfold pdf weight
+-  rw [div_mul_eq_mul_div, ← mul_div_assoc, ← exp_add, ← exp_add,
+-    sub_right_comm x _ A.m, A.shift_form, show v ⬝ᵥ (x - c) =
+-      v ⬝ᵥ (x - A.m) + v ⬝ᵥ (A.m - c) by rw [← dotProduct_add, sub_add_sub_cancel]]
+-  congr 2
+-  field_simp
+-  ring
+-
+-theorem projected_mgf (ha : 0 < a) (v c : I → ℝ) (t : ℝ) :
+-    mgf (fun x => v ⬝ᵥ (x - c)) (A.law a) t =
+-      exp (t * (v ⬝ᵥ (A.m - c)) + t ^ 2 * ((v ⬝ᵥ A.C *ᵥ v) / a) / 2) := by
+-  unfold mgf
+-  rw [A.law_integral ha]
+-  simp_rw [A.tilt ha v c _ t]
+-  rw [integral_const_mul, integral_sub_right_eq_self, A.pdf_normalized ha, mul_one]
+-
+-theorem projected_domain (ha : 0 < a) (v c : I → ℝ) :
+-    0 ∈ interior (integrableExpSet (fun x => v ⬝ᵥ (x - c)) (A.law a)) := by
+-  apply mem_interior_iff_mem_nhds.mpr
+-  apply Filter.mem_of_superset Filter.univ_mem
+-  intro t _
+-  change Integrable (fun x => exp (t * (v ⬝ᵥ (x - c)))) (A.law a)
+-  rw [A.law_integrable ha]
+-  simp_rw [A.tilt ha v c _ t]
+-  exact ((A.pdf_integrable ha).comp_sub_right _).const_mul _
+-
+-end Chart
+-
+-theorem projected_second {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+-    {X : Ω → ℝ} (hdom : 0 ∈ interior (integrableExpSet X μ)) (u w : ℝ)
+-    (h : ∀ t : ℝ, mgf X μ t = exp (t * u + t ^ 2 * w / 2)) :
+-    (∫ x, X x ^ 2 ∂μ) = w + u ^ 2 := by
+-  have e (t : ℝ) : HasDerivAt (mgf X μ) (exp (t * u + t ^ 2 * w / 2) * (u + t * w)) t := by
+-    rw [funext h]
+-    apply HasDerivAt.exp
+-    convert ((hasDerivAt_id' t).mul_const u).add
+-      ((((hasDerivAt_id' t).pow 2).mul_const w).div_const 2) using 1
+-    ring
+-  have d : deriv (mgf X μ) = fun t => mgf X μ t * (u + t * w) := by
+-    funext t
+-    rw [(e t).deriv, h]
+-  have e2 := (e 0).mul (((hasDerivAt_id' (0 : ℝ)).mul_const w).const_add u)
+-  have e3 := (hasDerivAt_iteratedDeriv_mgf hdom 1)
+-  rw [iteratedDeriv_one, d] at e3
+-  have r := e3.unique e2
+-  simp only [zero_mul, exp_zero, mul_one, one_mul, h, zero_pow (by decide : 2 ≠ 0),
+-    zero_div, add_zero] at r
+-  rw [r]
+-  ring
+-
+-end XuGap.Sprint19
+-
+-#print axioms XuGap.Sprint19.Chart.continuous_weight
+-#print axioms XuGap.Sprint19.Chart.weight_integrable
+-#print axioms XuGap.Sprint19.Chart.mass_pos
+-#print axioms XuGap.Sprint19.Chart.pdf_pos
+-#print axioms XuGap.Sprint19.Chart.continuous_pdf
+-#print axioms XuGap.Sprint19.Chart.pdf_integrable
+-#print axioms XuGap.Sprint19.Chart.pdf_normalized
+-#print axioms XuGap.Sprint19.Chart.law_integral
+-#print axioms XuGap.Sprint19.Chart.law_integrable
+-#print axioms XuGap.Sprint19.Chart.shift_form
+-#print axioms XuGap.Sprint19.Chart.tilt
+-#print axioms XuGap.Sprint19.Chart.projected_mgf
+-#print axioms XuGap.Sprint19.Chart.projected_domain
+-#print axioms XuGap.Sprint19.projected_second
+-end
+-
+-/-! Exact source body port: XuGap.Sprint19SignedTransport (see manifest). -/
+-section
+-/-!
+-# Same-argument transport of signed readings
+-
+-The two positive densities need not factor over the labels seen by a reading.
+-The harmonic overlap splits off a change of the *whole* signed map. The
+-second moment uses each map only under its own reference distribution.
+--/
+-
+-noncomputable section
+-namespace XuGap.Sprint19
+-
+-open Real MeasureTheory
+-
+-def jeff (p q : ℝ) : ℝ := (p - q) * (log p - log q)
+-
+-def overlap (p q : ℝ) : ℝ := 2 * p * q / (p + q)
+-
+-theorem jeff_ordered {p q : ℝ} (hq : 0 < q) (h : q ≤ p) :
+-    2 * (p - q) ^ 2 ≤ (p + q) * jeff p q := by
+-  have hp := hq.trans_le h
+-  have e := Real.le_log_one_add_of_nonneg (div_nonneg (sub_nonneg.mpr h) hq.le)
+-  rw [show 1 + (p - q) / q = p / q by field_simp, Real.log_div hp.ne' hq.ne',
+-    show (p - q) / q + 2 = (p + q) / q by field_simp; ring] at e
+-  have he := (div_le_iff₀ (div_pos (add_pos hp hq) hq)).mp e
+-  have hf : 2 * (p - q) ≤ (log p - log q) * (p + q) := by
+-    field_simp at he
+-    exact (div_le_div_iff_of_pos_right hq).mp he
+-  unfold jeff
+-  linarith only [mul_le_mul_of_nonneg_left hf (sub_nonneg.mpr h)]
+-
+-theorem jeff_control {p q : ℝ} (hp : 0 < p) (hq : 0 < q) :
+-    2 * (p - q) ^ 2 ≤ (p + q) * jeff p q := by
+-  rcases le_total q p with h | h
+-  · exact jeff_ordered hq h
+-  · have e := jeff_ordered hp h
+-    unfold jeff at *
+-    linarith only [e]
+-
+-variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+-
+-theorem harmonic_split {p q : ℝ} (hp : 0 < p) (hq : 0 < q) (f g : E) :
+-    ‖p • f - q • g‖ ≤ |p - q| / (p + q) * (p * ‖f‖ + q * ‖g‖) +
+-      overlap p q * ‖f - g‖ := by
+-  have hs := add_pos hp hq
+-  have h : (p + q) • (p • f - q • g) =
+-      (p - q) • (p • f + q • g) + (2 * p * q) • (f - g) := by
+-    rw [smul_sub, smul_add, smul_sub, smul_smul, smul_smul, smul_smul, smul_smul,
+-      show (p + q) * p = (p - q) * p + 2 * p * q by ring,
+-      show (p + q) * q = 2 * p * q - (p - q) * q by ring, add_smul, sub_smul]
+-    abel
+-  apply le_of_mul_le_mul_left _ hs
+-  calc
+-    _ = ‖(p + q) • (p • f - q • g)‖ := by rw [norm_smul, Real.norm_of_nonneg hs.le]
+-    _ ≤ _ := h ▸ norm_add_le _ _
+-    _ ≤ |p - q| * (p * ‖f‖ + q * ‖g‖) + 2 * p * q * ‖f - g‖ := by
+-      rw [norm_smul, norm_smul, Real.norm_eq_abs, Real.norm_of_nonneg (by positivity)]
+-      apply add_le_add_right
+-      apply mul_le_mul_of_nonneg_left _ (abs_nonneg _)
+-      simpa only [norm_smul, Real.norm_of_nonneg hp.le, Real.norm_of_nonneg hq.le] using
+-        norm_add_le (p • f) (q • g)
+-    _ = _ := by unfold overlap; field_simp
+-
+-theorem pointwise_price {p q t : ℝ} (hp : 0 < p) (hq : 0 < q) (ht : 0 ≤ t) (f g : E) :
+-    2 * t * (‖p • f - q • g‖ - overlap p q * ‖f - g‖) ≤
+-      jeff p q / 2 + t ^ 2 * (p * ‖f‖ ^ 2 + q * ‖g‖ ^ 2) := by
+-  refine (mul_le_mul_of_nonneg_left (sub_le_iff_le_add.mpr (harmonic_split hp hq f g))
+-    (by positivity : 0 ≤ 2 * t)).trans ?_
+-  have hvar : (p * ‖f‖ + q * ‖g‖) ^ 2 ≤ (p + q) * (p * ‖f‖ ^ 2 + q * ‖g‖ ^ 2) := by
+-    linarith only [mul_nonneg (mul_pos hp hq).le (sq_nonneg (‖f‖ - ‖g‖))]
+-  have h := sq_nonneg (|p - q| - t * (p * ‖f‖ + q * ‖g‖))
+-  rw [sub_sq, sq_abs] at h
+-  have hs := add_pos hp hq
+-  apply le_of_mul_le_mul_left _ hs
+-  rw [mul_left_comm (p + q) (2 * t), ← mul_assoc (p + q),
+-    mul_div_cancel₀ _ hs.ne']
+-  linarith only [h, jeff_control hp hq, mul_le_mul_of_nonneg_left hvar (sq_nonneg t)]
+-
+-theorem optimize_price {x a b : ℝ} (hb : 0 ≤ b)
+-    (h : ∀ t : ℝ, 0 ≤ t → 2 * t * x ≤ a + t ^ 2 * b) :
+-    x ≤ √(a * b) := by
+-  rcases le_or_gt x 0 with hx | hx
+-  · exact hx.trans (sqrt_nonneg _)
+-  rcases hb.eq_or_lt with h0 | hp
+-  · subst b
+-    have e := h ((|a| + 1) / x) (by positivity)
+-    rw [mul_zero, add_zero, mul_assoc, div_mul_cancel₀ _ hx.ne'] at e
+-    linarith [le_abs_self a, abs_nonneg a]
+-  apply Real.le_sqrt_of_sq_le
+-  have e := h (x / b) (by positivity)
+-  have m := mul_le_mul_of_nonneg_right e hp.le
+-  rw [mul_assoc (2 * (x / b)), mul_comm x b, ← mul_assoc, mul_assoc 2, div_mul_cancel₀ _ hp.ne',
+-    add_mul, mul_assoc ((x / b)^2), ← sq, ← mul_pow, div_mul_cancel₀ _ hp.ne'] at m
+-  linarith only [m]
+-
+-variable {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+-
+-/-- Neither reading has to be positive, continuous, or normalized.
+-Both are evaluated on exactly the same argument in the overlap term. -/
+-theorem signed_price {p q : Ω → ℝ} {f g : Ω → E}
+-    (hp : ∀ x, 0 < p x) (hq : ∀ x, 0 < q x)
+-    (hf : Integrable (fun x => p x • f x) μ)
+-    (hg : Integrable (fun x => q x • g x) μ)
+-    (hr : Integrable (fun x => overlap (p x) (q x) * ‖f x - g x‖) μ)
+-    (hm : Integrable (fun x => p x * ‖f x‖ ^ 2 + q x * ‖g x‖ ^ 2) μ)
+-    (hj : Integrable (fun x => jeff (p x) (q x)) μ)
+-    {price : ℝ} (hprice : (∫ x, jeff (p x) (q x) ∂μ) ≤ price) :
+-    ‖(∫ x, p x • f x ∂μ) - ∫ x, q x • g x ∂μ‖ ≤
+-      √(price / 2 * ∫ x, p x * ‖f x‖ ^ 2 + q x * ‖g x‖ ^ 2 ∂μ) +
+-      ∫ x, overlap (p x) (q x) * ‖f x - g x‖ ∂μ := by
+-  rw [← integral_sub hf hg]
+-  refine (norm_integral_le_integral_norm _).trans ?_
+-  apply sub_le_iff_le_add.mp
+-  apply optimize_price (integral_nonneg (fun x => add_nonneg
+-    (mul_nonneg (hp x).le (sq_nonneg _)) (mul_nonneg (hq x).le (sq_nonneg _))))
+-  intro t ht
+-  have e := integral_mono (((hf.sub hg).norm.sub hr).const_mul (2 * t))
+-    ((hj.div_const 2).add (hm.const_mul (t ^ 2)))
+-    (fun x => pointwise_price (hp x) (hq x) ht (f x) (g x))
+-  simp only [Pi.sub_apply, Pi.add_apply] at e
+-  have hi : Integrable (fun x => ‖p x • f x - q x • g x‖) μ := (hf.sub hg).norm
+-  rw [integral_const_mul, integral_sub hi hr,
+-    integral_add (hj.div_const 2) (hm.const_mul (t ^ 2)),
+-    integral_div, integral_const_mul] at e
+-  exact e.trans (add_le_add_right (div_le_div_of_nonneg_right hprice (by norm_num)) _)
+-
+-end XuGap.Sprint19
+-
+-#print axioms XuGap.Sprint19.jeff_ordered
+-#print axioms XuGap.Sprint19.jeff_control
+-#print axioms XuGap.Sprint19.harmonic_split
+-#print axioms XuGap.Sprint19.pointwise_price
+-#print axioms XuGap.Sprint19.optimize_price
+-#print axioms XuGap.Sprint19.signed_price
+-end
+-
+-/-! Exact source body port: XuGap.Sprint19JointEntropy (see manifest). -/
+-section
+-/-!
+-# Exact symmetric relative entropy
+-
+-Both densities are on the same finite physical coordinates. The normalizers
+-cancel from the *difference of log likelihood expectations*, without a
+-determinant bound or a smallness restriction on covariance perturbations.
+--/
+-
+-noncomputable section
+-namespace XuGap.Sprint19
+-open MeasureTheory Real Matrix ProbabilityTheory
+-open scoped Matrix
+-
+-variable {I : Type*} [Fintype I]
+-
+-def pairing (Q C : Matrix I I ℝ) : ℝ := ∑ i, ∑ j, Q i j * C i j
+-
+-theorem pairing_sub (Q R C D : Matrix I I ℝ) :
+-    pairing (Q - R) (C - D) =
+-      pairing Q C - pairing Q D - (pairing R C - pairing R D) := by
+-  simp only [pairing, Matrix.sub_apply, sub_mul, mul_sub, Finset.sum_sub_distrib]
+-  abel
+-
+-theorem jeff_expand (p q : ℝ) :
+-    jeff p q = (p * log p - p * log q) - (q * log p - q * log q) := by
+-  unfold jeff
+-  ring
+-
+-theorem expand_form (Q : Matrix I I ℝ) (v : I → ℝ) :
+-    v ⬝ᵥ Q *ᵥ v = ∑ i, ∑ j, Q i j * (v i * v j) := by
+-  simp only [dotProduct, mulVec, Finset.mul_sum]
+-  exact Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => mul_left_comm _ _ _
+-
+-namespace Chart
+-
+-variable [DecidableEq I] (A P : Chart I) {a : ℝ}
+-
+-theorem quadratic_projection (ha : 0 < a) (v c : I → ℝ) :
+-    Integrable (fun x => (v ⬝ᵥ (x - c)) ^ 2) (A.law a) ∧
+-    (∫ x, (v ⬝ᵥ (x - c)) ^ 2 ∂A.law a) =
+-      (v ⬝ᵥ A.C *ᵥ v) / a + (v ⬝ᵥ (A.m - c)) ^ 2 :=
+-  ⟨integrable_pow_of_mem_interior_integrableExpSet (A.projected_domain ha v c) 2,
+-   projected_second (A.projected_domain ha v c) _ _ (A.projected_mgf ha v c)⟩
+-
+-theorem joint_moment (ha : 0 < a) (c : I → ℝ) (i j : I) :
+-    Integrable (fun x => (x - c) i * (x - c) j) (A.law a) ∧
+-    (∫ x, (x - c) i * (x - c) j ∂A.law a) =
+-      A.C i j / a + (A.m - c) i * (A.m - c) j := by
+-  obtain ⟨hi, ei⟩ := A.quadratic_projection ha (Pi.single i 1) c
+-  obtain ⟨hj, ej⟩ := A.quadratic_projection ha (Pi.single j 1) c
+-  obtain ⟨hs, es⟩ := A.quadratic_projection ha (Pi.single i 1 + Pi.single j 1) c
+-  simp only [add_dotProduct, mulVec_add, dotProduct_add, single_one_dotProduct,
+-    mulVec_single_one, Pi.add_apply, transpose_apply] at hi ei hj ej hs es
+-  have e : (fun x => (x - c) i * (x - c) j) =
+-      fun x => (((x - c) i + (x - c) j) ^ 2 - (x - c) i ^ 2 - (x - c) j ^ 2) / 2 := by
+-    funext x
+-    ring
+-  rw [e]
+-  refine ⟨((hs.sub hi).sub hj).div_const _, ?_⟩
+-  have hsi : Integrable (fun x => ((x - c) i + (x - c) j) ^ 2 - (x - c) i ^ 2)
+-      (A.law a) := hs.sub hi
+-  rw [integral_div, integral_sub hsi hj, integral_sub hs hi, ei, ej, es,
+-    show A.C j i = A.C i j from congrArg (fun M : Matrix I I ℝ => M i j) A.symm]
+-  ring
+-
+-theorem expected_form (ha : 0 < a) (c : I → ℝ) (Q : Matrix I I ℝ) :
+-    Integrable (fun x => (x - c) ⬝ᵥ Q *ᵥ (x - c)) (A.law a) ∧
+-    (∫ x, (x - c) ⬝ᵥ Q *ᵥ (x - c) ∂A.law a) =
+-      pairing Q A.C / a + (A.m - c) ⬝ᵥ Q *ᵥ (A.m - c) := by
+-  have h (i j : I) : Integrable (fun x => Q i j * ((x - c) i * (x - c) j)) (A.law a) :=
+-    (A.joint_moment ha c i j).1.const_mul _
+-  have r (i : I) : Integrable (fun x => ∑ j, Q i j * ((x - c) i * (x - c) j)) (A.law a) :=
+-    integrable_finset_sum _ fun j _ => h i j
+-  simp_rw [expand_form]
+-  refine ⟨integrable_finset_sum _ fun i _ => r i, ?_⟩
+-  rw [integral_finset_sum _ (fun i _ => r i)]
+-  unfold pairing
+-  rw [Finset.sum_div, ← Finset.sum_add_distrib]
+-  apply Finset.sum_congr rfl
+-  intro i _
+-  rw [integral_finset_sum _ (fun j _ => h i j), Finset.sum_div, ← Finset.sum_add_distrib]
+-  apply Finset.sum_congr rfl
+-  intro j _
+-  rw [integral_const_mul, (A.joint_moment ha c i j).2]
+-  ring
+-
+-theorem log_pdf (ha : 0 < a) (x : I → ℝ) :
+-    log (A.pdf a x) = -(a / 2) * ((x - A.m) ⬝ᵥ A.Q *ᵥ (x - A.m)) - log (A.mass a) := by
+-  unfold pdf weight
+-  rw [Real.log_div (exp_pos _).ne' (A.mass_pos ha).ne', log_exp]
+-
+-theorem cross_log (ha : 0 < a) :
+-    Integrable (fun x => A.pdf a x * log (P.pdf a x)) ∧
+-    (∫ x, A.pdf a x * log (P.pdf a x)) =
+-      -(pairing P.Q A.C + a * ((A.m - P.m) ⬝ᵥ P.Q *ᵥ (A.m - P.m))) / 2 - log (P.mass a) := by
+-  obtain ⟨hi, ei⟩ := A.expected_form ha P.m P.Q
+-  have hconst : Integrable (fun _ => log (P.mass a)) (A.law a) := by
+-    rw [A.law_integrable ha]
+-    exact (A.pdf_integrable ha).mul_const _
+-  have c : (∫ _ : I → ℝ, log (P.mass a) ∂A.law a) = log (P.mass a) := by
+-    rw [A.law_integral ha, integral_mul_const, A.pdf_normalized ha, one_mul]
+-  rw [← A.law_integrable ha (fun x => log (P.pdf a x)),
+-    ← A.law_integral ha (fun x => log (P.pdf a x))]
+-  simp_rw [P.log_pdf ha]
+-  refine ⟨(hi.const_mul _).sub hconst, ?_⟩
+-  rw [integral_sub (hi.const_mul _) hconst, integral_const_mul, ei, c]
+-  field_simp
+-  ring
+-
+-def divergence (a : ℝ) : ℝ :=
+-  (pairing (P.Q - A.Q) (A.C - P.C) +
+-    a * ((A.m - P.m) ⬝ᵥ P.Q *ᵥ (A.m - P.m) +
+-         (A.m - P.m) ⬝ᵥ A.Q *ᵥ (A.m - P.m))) / 2
+-
+-theorem joint_entropy (ha : 0 < a) :
+-    Integrable (fun x => jeff (A.pdf a x) (P.pdf a x)) ∧
+-    (∫ x, jeff (A.pdf a x) (P.pdf a x)) = A.divergence P a := by
+-  obtain ⟨haa, eaa⟩ := A.cross_log A ha
+-  obtain ⟨hap, eap⟩ := A.cross_log P ha
+-  obtain ⟨hpa, epa⟩ := P.cross_log A ha
+-  obtain ⟨hpp, epp⟩ := P.cross_log P ha
+-  simp only [jeff_expand]
+-  refine ⟨(haa.sub hap).sub (hpa.sub hpp), ?_⟩
+-  have ha' : Integrable (fun x => A.pdf a x * log (A.pdf a x) -
+-      A.pdf a x * log (P.pdf a x)) := haa.sub hap
+-  have hp' : Integrable (fun x => P.pdf a x * log (A.pdf a x) -
+-      P.pdf a x * log (P.pdf a x)) := hpa.sub hpp
+-  rw [integral_sub ha' hp', integral_sub haa hap,
+-    integral_sub hpa hpp, eaa, eap, epa, epp, divergence, pairing_sub,
+-    show P.m - A.m = -(A.m - P.m) by abel, mulVec_neg, neg_dotProduct_neg]
+-  simp only [sub_self, zero_dotProduct]
+-  ring
+-
+-end Chart
+-end XuGap.Sprint19
+-
+-#print axioms XuGap.Sprint19.pairing_sub
+-#print axioms XuGap.Sprint19.jeff_expand
+-#print axioms XuGap.Sprint19.expand_form
+-#print axioms XuGap.Sprint19.Chart.quadratic_projection
+-#print axioms XuGap.Sprint19.Chart.joint_moment
+-#print axioms XuGap.Sprint19.Chart.expected_form
+-#print axioms XuGap.Sprint19.Chart.log_pdf
+-#print axioms XuGap.Sprint19.Chart.cross_log
+-#print axioms XuGap.Sprint19.Chart.joint_entropy
+-end
+-
+-/-! Exact source body port: XuGap.Sprint19Precision (see manifest). -/
++/-! Exact original Sprint19FiniteColumns first Windows section, source slice only. Its later independent entropy/control estimates are not imported into the actual joined covariance theorem. -/
+ section
+-/-!
+-# From marginal spectral bounds to a dimension-free entropy estimate
+-
+-The only two spectral inputs are on the *covariance block*. The inverse
+-precision, its coercivity and its perturbation estimate are derived.
+--/
+-
+-noncomputable section
+-namespace XuGap.Sprint19
+-open Matrix
+-open scoped Matrix
+-
+-variable {I : Type*} [Fintype I]
+ 
+-def frobSq (M : Matrix I I ℝ) : ℝ := ∑ i, ∑ j, (M i j) ^ 2
+-
+-theorem frobSq_transpose (M : Matrix I I ℝ) : frobSq Mᵀ = frobSq M := by
+-  unfold frobSq
+-  simp only [transpose_apply]
+-  exact Finset.sum_comm
+-
+-theorem dot_nonneg (x : I → ℝ) : 0 ≤ x ⬝ᵥ x :=
+-  Finset.sum_nonneg fun _ _ => mul_self_nonneg _
+-
+-/-- The spectral interval is [1/k, u]. Neither endpoint depends on the
+-number of selected real coordinates. -/
+-structure Band (C : Matrix I I ℝ) (k u : ℝ) : Prop where
+-  kpos : 0 < k
+-  upos : 0 < u
+-  symm : Cᵀ = C
+-  floor : ∀ x : I → ℝ, x ⬝ᵥ x ≤ k * (x ⬝ᵥ C *ᵥ x)
+-  ceiling : ∀ x : I → ℝ, x ⬝ᵥ C *ᵥ x ≤ u * (x ⬝ᵥ x)
+-
+-namespace Band
+-variable {C : Matrix I I ℝ} {k u : ℝ} (h : Band C k u)
+-include h
+-
+-theorem nonneg (x : I → ℝ) : 0 ≤ x ⬝ᵥ C *ᵥ x :=
+-  nonneg_of_mul_nonneg_right ((dot_nonneg _).trans (h.floor x)) h.kpos
+-
+-variable [DecidableEq I]
+-
+-theorem unit_det : IsUnit C.det := by
+-  apply (isUnit_iff_isUnit_det C).mp
+-  apply mulVec_injective_iff_isUnit.mp
+-  intro x y e
+-  have r := h.floor (x - y)
+-  rw [mulVec_sub, e, sub_self, dotProduct_zero, mul_zero] at r
+-  exact sub_eq_zero.mp (dotProduct_self_eq_zero.mp (le_antisymm r (dot_nonneg _)))
+-
+-theorem inverse_lower (v : I → ℝ) : 1 / u * (v ⬝ᵥ v) ≤ v ⬝ᵥ C⁻¹ *ᵥ v := by
+-  have hu := h.upos
+-  have e : (C⁻¹ *ᵥ v) ⬝ᵥ C *ᵥ v = v ⬝ᵥ v := by
+-    rw [dotProduct_mulVec, ← mulVec_transpose, h.symm, mulVec_mulVec,
+-      mul_nonsing_inv C h.unit_det, one_mulVec]
+-  have r := h.nonneg (v - u • (C⁻¹ *ᵥ v))
+-  rw [mulVec_sub, mulVec_smul, mulVec_mulVec, mul_nonsing_inv C h.unit_det, one_mulVec,
+-    sub_dotProduct, dotProduct_sub, dotProduct_smul, smul_dotProduct, dotProduct_sub,
+-    dotProduct_smul, e, dotProduct_comm (C⁻¹ *ᵥ v) v] at r
+-  simp only [smul_eq_mul] at r
+-  rw [div_mul_eq_mul_div, one_mul, div_le_iff₀ hu]
+-  apply le_of_mul_le_mul_left _ hu
+-  linarith only [h.ceiling v, r]
+-
+-/-- Assemble the normalized chart from only the two-sided covariance bounds. -/
+-def chart (m : I → ℝ) : Chart I where
+-  C := C
+-  Q := C⁻¹
+-  m := m
+-  symm := h.symm
+-  qsymm := by rw [transpose_nonsing_inv, h.symm]
+-  left := nonsing_inv_mul _ h.unit_det
+-  right := mul_nonsing_inv _ h.unit_det
+-  lower := ⟨1 / u, one_div_pos.mpr h.upos, h.inverse_lower⟩
+-
+-end Band
+-
+-theorem pairing_bound {M N : Matrix I I ℝ} {r : ℝ} (hr : 0 < r)
+-    (h : frobSq M ≤ r ^ 2 * frobSq N) : pairing M N ≤ r * frobSq N := by
+-  have e : 0 ≤ frobSq M - 2 * r * pairing M N + r ^ 2 * frobSq N := by
+-    unfold frobSq pairing
+-    simp only [Finset.mul_sum, ← Finset.sum_sub_distrib, ← Finset.sum_add_distrib]
+-    refine Finset.sum_nonneg fun i _ => Finset.sum_nonneg fun j _ => ?_
+-    linarith only [sq_nonneg (M i j - r * N i j)]
+-  apply le_of_mul_le_mul_left _ hr
+-  linarith only [e, h]
+-
+-namespace Chart
+-variable [DecidableEq I] {A P : Chart I} {k u : ℝ}
+-
+-theorem precision_bound (h : Band A.C k u) (v : I → ℝ) :
+-    v ⬝ᵥ A.Q *ᵥ v ≤ k * (v ⬝ᵥ v) ∧
+-    (A.Q *ᵥ v) ⬝ᵥ (A.Q *ᵥ v) ≤ k ^ 2 * (v ⬝ᵥ v) := by
+-  have hk := h.kpos
+-  have e := h.floor (A.Q *ᵥ v)
+-  rw [mulVec_mulVec, A.right, one_mulVec, dotProduct_comm (A.Q *ᵥ v) v] at e
+-  have r := dot_nonneg (A.Q *ᵥ v - k • v)
+-  rw [sub_dotProduct, dotProduct_sub, dotProduct_smul, smul_dotProduct, dotProduct_sub,
+-    dotProduct_smul, dotProduct_comm (A.Q *ᵥ v) v] at r
+-  simp only [smul_eq_mul] at r
+-  constructor
+-  · apply le_of_mul_le_mul_left _ hk
+-    linarith only [e, r]
+-  · linarith only [e, r]
+-
+-theorem precision_left (h : Band A.C k u) (M : Matrix I I ℝ) :
+-    frobSq (A.Q * M) ≤ k ^ 2 * frobSq M := by
+-  unfold frobSq
+-  rw [Finset.sum_comm, Finset.sum_comm (f := fun i j => M i j ^ 2), Finset.mul_sum]
+-  apply Finset.sum_le_sum
+-  intro j _
+-  have e := (precision_bound (A := A) h (Mᵀ j)).2
+-  simpa only [dotProduct, mulVec, transpose_apply, Matrix.mul_apply, sq] using e
+-
+-theorem precision_right (h : Band A.C k u) (M : Matrix I I ℝ) :
+-    frobSq (M * A.Q) ≤ k ^ 2 * frobSq M := by
+-  rw [← frobSq_transpose, transpose_mul, A.qsymm]
+-  exact (precision_left (A := A) h Mᵀ).trans_eq (by rw [frobSq_transpose])
+-
+-theorem marginal_resolvent (A P : Chart I) : P.Q - A.Q = P.Q * (A.C - P.C) * A.Q := by
+-  rw [mul_sub, sub_mul, Matrix.mul_assoc, A.right, P.left, Matrix.mul_one, Matrix.one_mul]
+-
+-theorem divergence_le (hA : Band A.C k u) (hP : Band P.C k u) {a : ℝ} (ha : 0 < a) :
+-    A.divergence P a ≤ k ^ 2 * frobSq (A.C - P.C) / 2 +
+-      a * k * ∑ i, (A.m i - P.m i) ^ 2 := by
+-  have hcov : pairing (P.Q - A.Q) (A.C - P.C) ≤ k ^ 2 * frobSq (A.C - P.C) := by
+-    apply pairing_bound (pow_pos hA.kpos 2)
+-    rw [marginal_resolvent, sq (k ^ 2), mul_assoc (k ^ 2)]
+-    exact (precision_right (A := A) hA _).trans
+-      (mul_le_mul_of_nonneg_left (precision_left (A := P) hP _) (sq_nonneg _))
+-  have hmean := add_le_add (precision_bound (A := P) hP (A.m - P.m)).1
+-    (precision_bound (A := A) hA (A.m - P.m)).1
+-  have hs : (A.m - P.m) ⬝ᵥ (A.m - P.m) = ∑ i, (A.m i - P.m i) ^ 2 := by
+-    simp only [dotProduct, Pi.sub_apply, sq]
+-  rw [hs] at hmean
+-  unfold divergence
+-  linarith only [hcov, mul_le_mul_of_nonneg_left hmean ha.le]
+-
+-end Chart
+-end XuGap.Sprint19
+-
+-#print axioms XuGap.Sprint19.frobSq_transpose
+-#print axioms XuGap.Sprint19.dot_nonneg
+-#print axioms XuGap.Sprint19.Band.nonneg
+-#print axioms XuGap.Sprint19.Band.unit_det
+-#print axioms XuGap.Sprint19.Band.inverse_lower
+-#print axioms XuGap.Sprint19.Band.chart
+-#print axioms XuGap.Sprint19.pairing_bound
+-#print axioms XuGap.Sprint19.Chart.precision_bound
+-#print axioms XuGap.Sprint19.Chart.precision_left
+-#print axioms XuGap.Sprint19.Chart.precision_right
+-#print axioms XuGap.Sprint19.Chart.marginal_resolvent
+-#print axioms XuGap.Sprint19.Chart.divergence_le
+-end
+-
+-/-! Exact source body port: XuGap.Sprint19FiniteColumns (see manifest). -/
+-section
+ /-!
+ # November (10.18)-(10.19) on the active union
+ 
+@@ -1761,132 +1145,14 @@
+ 
+ end Windows
+ 
+-omit [DecidableEq G] in
+-theorem col_mul_bound [Fintype G] {M N : Matrix G G ℝ} {K : ℝ}
+-    (h : ∀ j, ∑ i, |M i j| ≤ K) (l : G) :
+-    ∑ i, |(M * N) i l| ≤ K * ∑ j, |N j l| := by
+-  calc
+-    _ ≤ ∑ i, ∑ j, |M i j| * |N j l| := by
+-      apply Finset.sum_le_sum
+-      intro i _
+-      rw [Matrix.mul_apply]
+-      simpa only [abs_mul] using Finset.abs_sum_le_sum_abs (fun j => M i j * N j l) univ
+-    _ ≤ _ := by
+-      rw [Finset.sum_comm, Finset.mul_sum]
+-      apply Finset.sum_le_sum
+-      intro j _
+-      rw [← Finset.sum_mul]
+-      exact mul_le_mul_of_nonneg_right (h j) (abs_nonneg _)
+-
+-namespace Windows
+-variable [Fintype R] {w : Windows I G} {A P : Rows G R} {K : ℝ} {ε δ S : I → ℝ}
+-
+-/-- Sufficient local inputs. All norms are on the indicated principal
+-compression, never on an inverse of the global array. -/
+-structure Control (w : Windows I G) (A P : Rows G R) (K : ℝ) (ε δ S : I → ℝ) : Prop where
+-  nonneg : 0 ≤ K
+-  invertA : ∀ i, IsUnit (w.gram A i).det
+-  invertP : ∀ i, IsUnit (w.gram P i).det
+-  capA : ∀ i, ∑ x : w.patch i, |w.col A i x| ≤ K
+-  capP : ∀ i (y : w.patch i), ∑ x, |(w.gram P i)⁻¹ x y| ≤ K
+-  change : ∀ i (y : w.patch i), ∑ x, |(w.gram P i - w.gram A i) x y| ≤ ε i
+-  shift : ∀ i (x : w.patch i), |w.source A i x - w.source P i x| ≤ δ i
+-  size : ∀ i (x : w.patch i), |w.source P i x| ≤ S i
+-
+-namespace Control
+-
+-variable (h : w.Control A P K ε δ S)
+-include h
+-
+-theorem resolvent (i : I) :
+-    (w.gram A i)⁻¹ - (w.gram P i)⁻¹ =
+-      (w.gram P i)⁻¹ * ((w.gram P i - w.gram A i) * (w.gram A i)⁻¹) := by
+-  rw [sub_mul, mul_sub, ← Matrix.mul_assoc, nonsing_inv_mul _ (h.invertP i),
+-    mul_nonsing_inv _ (h.invertA i), Matrix.one_mul, Matrix.mul_one]
+-
+-theorem column_price (i : I) :
+-    ∑ x : w.patch i, |w.col A i x - w.col P i x| ≤ K ^ 2 * ε i := by
+-  have he : 0 ≤ ε i := (Finset.sum_nonneg fun _ _ => abs_nonneg _).trans
+-    (h.change i (w.origin i))
+-  unfold col
+-  simp only [← Matrix.sub_apply, h.resolvent i]
+-  refine (col_mul_bound (h.capP i) (w.origin i)).trans ?_
+-  rw [show K ^ 2 * ε i = K * (ε i * K) by ring]
+-  apply mul_le_mul_of_nonneg_left _ h.nonneg
+-  exact (col_mul_bound (h.change i) _).trans (mul_le_mul_of_nonneg_left (h.capA i) he)
+-
+-theorem mean_price (i : I) :
+-    |w.mean A i - w.mean P i| ≤ S i * (K ^ 2 * ε i) + δ i * K := by
+-  have hs := (abs_nonneg _).trans (h.size i (w.origin i))
+-  have hd := (abs_nonneg _).trans (h.shift i (w.origin i))
+-  unfold mean
+-  rw [neg_sub_neg, abs_sub_comm, ← Finset.sum_sub_distrib]
+-  refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+-  calc
+-    _ ≤ ∑ x : w.patch i, (S i * |w.col A i x - w.col P i x| + δ i * |w.col A i x|) := by
+-      apply Finset.sum_le_sum
+-      intro x _
+-      rw [show w.col A i x * w.source A i x - w.col P i x * w.source P i x =
+-          w.source P i x * (w.col A i x - w.col P i x) +
+-          (w.source A i x - w.source P i x) * w.col A i x by ring]
+-      refine (abs_add_le _ _).trans ?_
+-      rw [abs_mul, abs_mul]
+-      exact add_le_add (mul_le_mul_of_nonneg_right (h.size i x) (abs_nonneg _))
+-        (mul_le_mul_of_nonneg_right (h.shift i x) (abs_nonneg _))
+-    _ ≤ _ := by
+-      rw [Finset.sum_add_distrib, ← Finset.mul_sum, ← Finset.mul_sum]
+-      exact add_le_add (mul_le_mul_of_nonneg_left (h.column_price i) hs)
+-        (mul_le_mul_of_nonneg_left (h.capA i) hd)
+-
+-theorem entry_price [Fintype I] [Fintype G] (i : I) :
+-    ∑ j, (w.entry A i (w.loc j) - w.entry P i (w.loc j)) ^ 2 ≤ (K ^ 2 * ε i) ^ 2 := by
+-  let d (x : G) := |w.entry A i x - w.entry P i x|
+-  have hn (x : G) : 0 ≤ d x := abs_nonneg _
+-  have he : ∑ x, d x = ∑ x : w.patch i, |w.col A i x - w.col P i x| := by
+-    rw [← Finset.sum_subset (Finset.subset_univ (w.patch i)) (f := d)
+-      (fun x _ hx => by simp [d, entry, hx]), Finset.sum_subtype (w.patch i) (fun _ => Iff.rfl)]
+-    exact Finset.sum_congr rfl fun x _ => by simp [d, entry, x.property]
+-  have hb : ∑ j, d (w.loc j) ≤ K ^ 2 * ε i := by
+-    rw [← Finset.sum_map]
+-    exact (Finset.sum_le_univ_sum_of_nonneg hn).trans (he.le.trans (h.column_price i))
+-  have hs := Finset.sum_sq_le_sq_sum_of_nonneg (s := univ) (fun j _ => hn (w.loc j))
+-  simpa only [d, sq_abs] using hs.trans (pow_le_pow_left₀
+-    (Finset.sum_nonneg fun j _ => hn (w.loc j)) hb 2)
+-
+-theorem covariance_price [Fintype I] [Fintype G] :
+-    frobSq (w.cov A - w.cov P) ≤ ∑ i, (K ^ 2 * ε i) ^ 2 := by
+-  let d (i j : I) := w.entry A i (w.loc j) - w.entry P i (w.loc j)
+-  have he : ∑ i, ∑ j, d i j ^ 2 ≤ ∑ i, (K ^ 2 * ε i) ^ 2 :=
+-    Finset.sum_le_sum fun i _ => h.entry_price i
+-  have ht : ∑ i, ∑ j, d j i ^ 2 ≤ ∑ i, (K ^ 2 * ε i) ^ 2 :=
+-    Finset.sum_comm.trans_le he
+-  have hh : 2 * frobSq (w.cov A - w.cov P) ≤
+-      (∑ i, ∑ j, d i j ^ 2) + ∑ i, ∑ j, d j i ^ 2 := by
+-    simp only [frobSq, Finset.mul_sum, ← Finset.sum_add_distrib]
+-    refine Finset.sum_le_sum fun i _ => Finset.sum_le_sum fun j _ => ?_
+-    simp only [Matrix.sub_apply, cov, Matrix.of_apply]
+-    have e := sq_nonneg (d i j - d j i)
+-    unfold d at *
+-    linarith only [e]
+-  linarith only [he, ht, hh]
+-
+-end Control
+-end Windows
+ end XuGap.Sprint19
+-
+-#print axioms XuGap.Sprint19.Windows.cov_symm
++end
+ #print axioms XuGap.Sprint19.Windows.Agree.gram_eq
+ #print axioms XuGap.Sprint19.Windows.Agree.source_eq
+ #print axioms XuGap.Sprint19.Windows.Agree.col_eq
+ #print axioms XuGap.Sprint19.Windows.Agree.params
+-#print axioms XuGap.Sprint19.col_mul_bound
+-#print axioms XuGap.Sprint19.Windows.Control.resolvent
+-#print axioms XuGap.Sprint19.Windows.Control.column_price
+-#print axioms XuGap.Sprint19.Windows.Control.mean_price
+-#print axioms XuGap.Sprint19.Windows.Control.entry_price
+-#print axioms XuGap.Sprint19.Windows.Control.covariance_price
+-end
+ 
++end
+ /-! Exact source body port: XuGap.OriginalActualJoinedCovariance944 (see manifest). -/
+ section
+ /-! Original Integrand §3 zero cross-covariance on a complete joined
+@@ -2139,7 +1405,7 @@
+     intro z
+     change Real.exp (-originalRealQuadratic944 (b.re • Q) (M.toLin' z)/2)=_
+     have e:originalRealQuadratic944 (b.re • Q) (M.toLin' z)=b.re*originalRealQuadratic944 Q (M.toLin' z):=by
+-      simp only [originalRealQuadratic944,smul_mulVec_assoc,dotProduct_smul,smul_eq_mul]
++      simp only [originalRealQuadratic944,Matrix.smul_mulVec,dotProduct_smul,smul_eq_mul]
+     rw [e,qform]
+     congr 1
+     rw [←neg_mul,Finset.mul_sum,Finset.sum_div]
+@@ -2159,7 +1425,7 @@
+   have hc:|M.det⁻¹|≠0:=abs_ne_zero.mpr (inv_ne_zero hM)
+   rw [←mul_div_mul_left _ _ hc,←hgint,←hfn,←div_pow]
+   have e:Real.pi/(b.re/2)/(Real.pi/(‖b‖/2))=‖b‖/b.re:=by
+-    field_simp [hb.ne',hn.ne',Real.pi_pos.ne'];ring
++    field_simp [hb.ne',hn.ne',Real.pi_pos.ne']
+   have es:Real.sqrt (Real.pi/(b.re/2))/Real.sqrt (Real.pi/(‖b‖/2))=Real.sqrt (‖b‖/b.re):=by
+     rw [←Real.sqrt_div (by positivity : 0≤Real.pi/(b.re/2)),e]
+   rw [es,Real.sqrt_eq_rpow,←Real.rpow_mul_natCast (by positivity)]
+@@ -2177,13 +1443,13 @@
+   have hG:=originalGaussianPartitionPositive944 (b.re • Q) (originalPositiveCovarianceScale944 hQ hb)
+   rw [←hR,norm_div,Complex.norm_exp]
+   have hq:originalRealQuadratic944 (b.re • Q) z=b.re*originalRealQuadratic944 Q z:=by
+-    simp [originalRealQuadratic944,smul_mulVec_assoc,dotProduct_smul,smul_eq_mul]
++    simp [originalRealQuadratic944,Matrix.smul_mulVec,dotProduct_smul,smul_eq_mul]
+   rw [hq]
+   have e:(-b*(originalRealQuadratic944 Q z:ℂ)/2).re=- (b.re*originalRealQuadratic944 Q z)/2:=by
+     simp [Complex.div_ofNat_re,Complex.mul_re]
+   rw [e]
+   field_simp [hG.ne',hC.ne']
+-  ring
++
+ 
+ /-- The actual admissible complex strip incurs only the explicitly
+ stated volume-coordinate factor; no modulus per bond is added. -/
+@@ -2199,7 +1465,7 @@
+   have e:(‖b‖/b.re)^2 = 1+(b.im/b.re)^2:=by
+     rw [div_pow,Complex.sq_norm,Complex.normSq_apply]
+     field_simp [hb.ne']
+-    ring
++
+   have hl:0<‖b‖/b.re:=div_pos hn hb
+   have hlog:Real.log (‖b‖/b.re) ≤ (b.im/b.re)^2/2 := by
+     have h:=Real.log_le_sub_one_of_pos (show 0<1+(b.im/b.re)^2 by positivity)
+@@ -2390,7 +1656,7 @@
+   have eq:=originalSchurInverse944 A B D hD C hC
+   rw [←eq]
+   field_simp [hd,hs]
+-  ring
++
+ 
+ #print axioms originalComplexMarginalUnnormalized944
+ #print axioms originalComplexBlockIntegrable944
+@@ -3065,7 +2331,7 @@
+         (ENNReal.ofReal (S^2*((2*k).factorial:ℝ)*
+           (4*(1+K)*((Fintype.card ι:ℝ)+1))^(2*k)*Real.exp (3/4)))^(1/2:ℝ)) := by
+   rw [originalSelectedSignedL1_851 Q hQ β hβ f hf]
+-  apply mul_le_mul_left'
++  apply mul_le_mul_right
+   apply (lintegral_mono henv).trans
+   exact originalSelectedGaussianComponent944 C (β.re • Q) hK
+     (originalPositiveCovarianceScale944 hQ hβ) hC hcap ha has e d x F hd hx hD hsmall hF hmF
+@@ -3087,7 +2353,7 @@
+     have h := originalRealQuadraticMeas944 Q
+     fun_prop
+   · rw [hasFiniteIntegral_iff_norm, originalSelectedSignedL1_851 Q hQ β hβ f hf]
+-    exact lt_of_le_of_lt (mul_le_mul_left' hbound _) (lt_top_iff_ne_top.mpr (ENNReal.mul_ne_top ENNReal.ofReal_ne_top hH))
++    exact lt_of_le_of_lt (mul_le_mul_right hbound _) (lt_top_iff_ne_top.mpr (ENNReal.mul_ne_top ENNReal.ofReal_ne_top hH))
+ 
+ #print axioms originalSelectedSignedIntegrable851
+ #print axioms originalSelectedSignedComponentBound851
+@@ -3170,7 +2436,7 @@
+     all_goals exact ENNReal.rpow_ne_top_of_nonneg (by positivity) ENNReal.ofReal_ne_top
+   constructor
+   · rw [originalSelectedSignedL1_851 Q hQ β hβ f hf]
+-    exact mul_le_mul_left' hReal _
++    exact mul_le_mul_right hReal _
+   · exact originalSelectedSignedIntegrable851 Q hQ β hβ f hf price hfinite hReal
+ 
+ #print axioms originalActualFullIncidentComponentIntegrated851

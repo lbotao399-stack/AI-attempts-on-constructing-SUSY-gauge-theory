@@ -20,7 +20,7 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 3 | A contraction inside one field goes to 0 against the renormalized field | `Contact` | #1884 Theorem 3; #1910 Theorem 2 |
 | 4 | The lattice equations and derivatives of the fields hold up to a remainder that goes to 0, with the same coefficients on both tori | `Derivatives`, `FieldEquations`, `NullInP` | OA Schedule field equations, Theorem 1 (15); Schedule derivatives (2), (8); #1905 |
 | 5 | The lattice axes are irrelevant in the limit | `Rotations` | OA Schedule rotations, Theorem 3 |
-| 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` (smaller: `WardBesideHalf`, `OuterDecayHalf`) | OA Schedule symmetry, Lemma 1, Theorems 1, 2 (a); Vacuum energy, Lemma 4 |
+| 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` (smaller: `WardBesideHalf`, `OuterDecayHalf`, `FluxFormulaHalf`) | OA Schedule symmetry, Lemma 1, Theorems 1, 2 (a); Vacuum energy, Lemma 4 |
 | 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes` | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
 | 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
 | 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
@@ -39,7 +39,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 1 | `PeriodicEstimate`, `OrderedKernel` |
 | 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
-| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `TotalVariationHalf`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `DilationFlux` |
+| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
 | 11 | `ShortDistanceFrame` |
 | 12 | `RunningWitness` |
 | 13 | `ExpansionBound`, `SmallCluster` |
@@ -88,7 +88,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4; assembled in `overlap_flux_fixed_period_dec30.md` (#1999) | written on paper, conditional on the notes that it cites. `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1). The trace identity in it uses the running of the coupling (Running witness, Theorem 2) in the finite box, so this leaf needs the estimate of row 12 too |
+| `FluxFormula` | on one large lattice the flux of the supercurrent around the other one is `κ` times the energy density | Vacuum energy, Lemma 4; assembled in `overlap_flux_fixed_period_dec30.md` (#1999) | written on paper, conditional on the notes that it cites. It follows from the smaller leaf `FluxFormulaHalf`, where `J̄` is by definition the reflection of `J`: prove that one. `n.J`, `n.Jb` are defined as its limits; `n.Jb` is the reflection of `n.J`, because the vector of the reflected current is the conjugate and `U_{i,N}` commutes with the reflections (Matching §1). The trace identity in it uses the running of the coupling (Running witness, Theorem 2) in the finite box, so this leaf needs the estimate of row 12 too |
 | `ConservedBeside` | the supercurrent is conserved beside other fields, also if the energy is not zero | OA Schedule symmetry, Lemma 1 (a) | #1737 proves it from the charges, so only for energy zero. It follows from the smaller leaf `WardBesideHalf`, which has the variation of the fields too: prove that one |
 
 ## 5. Short distances

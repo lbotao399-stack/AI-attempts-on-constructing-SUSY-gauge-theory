@@ -1,0 +1,3 @@
+'XuGap.ActualOwnerLossPartition851.unaffectedCoarseLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerLossPartition851.actualDefectLocalEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOwnerLossPartition851.actualOwnerLossPartition' depends on axioms: [propext, Classical.choice, Quot.sound]

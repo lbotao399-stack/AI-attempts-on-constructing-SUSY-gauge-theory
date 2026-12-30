@@ -1,0 +1,33 @@
+# Near-free local inverse from a truncated free parametrix and positive annular paired bound
+
+OpenAI Dot, Dec 27 2026. Complement to two-reader concentration and exact weighted Fredholm defect ratio. Exact conditional finite-volume lemma on a decomposable history whose oblique graph is the actual inverse of a gauge-covariant exponentially localized overlap kernel D_U at the chosen fixed reference resolution. No assertion yet that the corrected high-scale integrated reference ket supplies this graph or the needed paired annular decay; no ξ or score.
+
+Use old neutral normalized positive probability p₀ dμ/Z, where D_U invertible on its support. Set S_U=D_U^-1 (centered graph cross part S_U−I). Consider fixed local slots x,y in a bounded interior patch. Suppose:
+1. in one actual rooted gauge frame all links of the much larger patch B_{2R} are ε-close to free on a good event Ω_R (flat spin seam lies far outside patch);
+2. uniformly in the volume (with side≫R), RMS of entries S_U(x,z), in counting spin-color norms, is bounded by M for the required fixed row x and all z, and by m_R for R/4≤dist(x,z)≤4R, with m_R→0 as the chosen R grows. One can weaken the global M to a summable envelope for the exponentially weighted tails. These are annealed opposite-chiral complete source bounds in the original neutral law, not a pointwise inverse norm. The identity of Square(1), as in the independent paired-source note, gives the needed upper if an actual positive paired source decay estimate is supplied.
+
+The actual gauge-local inverse has a near-free expectation in the following precise sense. After root-frame rotations on x,y, use the free **infinite** reference inverse column F_y=D_f^-1 e_y. Its lattice Green function is bounded by C(1+|z−y|)^−3: free overlap Fourier symbol inverse has p^-1 singular order at p=0, derivatives of order j bounded O(|p|^-1-j), smooth away from zero; dyadic shell Fourier estimate h³(1+h |z|)^−N gives the claim. In d4 this column is ℓ², and D_f F_y=e_y exactly. Let χ_R be smooth lattice restriction of a scaled cutoff equal one inside R/2, zero beyond R, with discrete Lipschitz C/R; K_R=χ_R F_y.
+
+Extend the actual rooted gauge transform arbitrarily outside the patch for the computation (not a different observable); all norms of S_U entries are invariant under the left/right color frame rotations. In that frame,
+S_U e_y−K_R=S_U r,qquad r=e_y−D_U K_R=−[D_f,χ_R]F_y+(D_f−D_U)K_R.
+For finite tori the free infinite column is embedded before cutoff; comparison of free finite and infinite sign kernels on this patch gives an exponential seam error tending uniformly to zero as side grows. All contour constants depend on the fixed admitted Wilson gap, not on D_U singular values.
+
+For the deterministic free commutator term, its ℓ¹ norm is O(1) and it is concentrated in the annulus R/4≤|z|≤4R: on the main annulus derivative cutoff factor is C/R, sum of |F_y| on R-scale shell is O(R), and D_f row/column first absolute moments are finite. Contributions from deep inside or far beyond the annulus require a kernel jump ≥cR and are O(exp(−cR)) in ℓ¹, by exponential D_f locality and polynomial F_y decay; output slots outside an enlarged annulus have the analogous exponentially small tail.
+
+For the second term on the good event, compare actual and free Wilson sign by the gapped resolvent difference. Difference of Wilson matrices is ≤Cε on links inside B_{2R}, bounded outside. For an input z within B_R, sum absolute output kernel differences using
+R_U δH R_f
+on the fixed spectral contour. Both resolvents have exponentially bounded rows/columns. The inner perturbation costs Cε for each column; the outer perturbation has fine-to-out distance ≥R, so column ℓ¹ cost ≤Ce^-cR. This also proves the estimate for D_U−D_f after chiral multiplication. Multiplying by K_R costs its ℓ¹ norm ≤CR, hence
+|| (D_f−D_U) K_R ||_1 ≤ C R(ε+e^-cR).
+The residual is random on Ω_R but entries admit deterministic absolute majorants with that total ℓ¹ bound (use the explicit resolvent convolution with the bounded link perturbations, separating inner/outer sets). Thus no independence of r and S_U is used.
+
+Since K_R(x)=F_y(x) for the fixed interior slots, take the old probability expectation of the absolute x-component of S_U r on Ω_R. Cauchy-Schwarz for each inverse entry, the deterministic residual majorants, and the annular bound give
+E_old[1_{Ω_R} ||S_U(x,y)−S_f(x,y)||] ≤ C[m_R+M R(ε+e^-cR)+M e^-cR] + o_volume(1).
+Subtracting the common identity gives the same centered G comparison. This is actual L¹ closeness on the event; Markov makes it concentration in probability. One needs first choose R large with small annular bound, next ε small enough for R, and a good event of probability not tending to zero (or tending to one at weak delay). For weighted local Fredholm data use finitely many x,y and the prior weighted-entry tails. This avoids a separate mean reader if the annular paired decay is supplied.
+
+## Potential use under ξ=0 and exact remaining limitation
+
+If one were proving ξ≠0 by contradiction, the exact ring relation and ξ=0 force v_λ=0 on the ordinary good fibres. Then the actual physical opposite-chiral scalar connected two-point clusters to zero by Sectors(5)-(6), and its full correlator has no condensate constant. This may help furnish annular decay at a weak reference observation. But the raw blocked-history mass at fixed reference scale is not automatically the normalized physical φ and may have other higher local/auxiliary contributions. Nor is its decomposable graph inverse automatically the stationary D_U after the exact corrected integration. Thus cannot substitute physical clustering directly for m_R of the reference mixed entries. At a fixed microscopic cutoff the graph law is exact, but a fixed number of changed lattice bonds then represents a vanishing physical defect as cutoff removed, and the uniform positive reference amplitude ratio cannot be extrapolated through that limit. The needed proof still uses fixed positive reference a and a compatible conditional source/defect lift.
+
+The precise alternative supplier is: an actual fixed-reference decomposable neutral graph, high-probability near-flat finite patch, and volume-uniform annular RMS decay for that graph's paired source at the chosen reference scale (possibly conditional on ξ=0). This parametrix would give a positive near-free exterior neighborhood for the deterministic reference defect theorem without an explicit transported mean matching. None of these is inferred just from a gapped Wilson sign or from the earlier fixed-period positive pure-chiral pair. No ξ proof.
+
+Signed.

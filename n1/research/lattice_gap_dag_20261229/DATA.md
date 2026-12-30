@@ -23,7 +23,7 @@ They are closed statements, or they hold for all data with the conditions writte
 | currents and charges (9) | `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection`, `PowerDecay`, `LogLower` | `n` the supercurrents, the axial current and the variations of the notes; the numbers `a, r, r̄` and the operators `Q, Q̄` of `P.limit` |
 | ring (5) | `SpinTable`, `SquareNotClosed`, `InfinitesimalExact`, `EuclideanExpansion`, `NeutralExact` | nothing beyond the two groups before |
 | partition functions (8) | `PartitionSize`, `OnePoint`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `TwoBoxes`, `EnergyGrowth`, `EnergyNonneg` | one `Energy.Disk` for a family of couplings, the same for all eight: the scalar of the notes and the continuations to complex couplings. The trajectory `P.tr` comes from it (`final_of_core`) |
-| energy (2) | `FluxFormula`, `ConservedBeside` | `n`, and that trajectory |
+| energy (2) | `FluxFormula` (or `FluxFormulaHalf`), `ConservedBeside` | `n`, and that trajectory |
 
 **Order of the choices.** First the trajectory `P.tr`. Then, for each dimension, the interior level `q_w` at which the new labels are normalized (#1905, Lemma 1), so `P.R` and `D.R`. Then the limits: a selection is a
 subsequence of periods and cutoffs, and `Derivatives` says for every selection, with the same `P.R`, that all fields are fields of `P.R`. The label that replaces a lower field may depend on the selection.

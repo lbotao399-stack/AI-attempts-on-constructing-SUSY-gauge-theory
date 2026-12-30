@@ -1,0 +1,85 @@
+⚠ [3140/3169] Replayed YM.CF.Lattice.Cliff
+warning: YM/CF/Lattice/Cliff.lean:51:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YM/CF/Lattice/Cliff.lean:53:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YM/CF/Lattice/Cliff.lean:57:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YM/CF/Lattice/Cliff.lean:59:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: YM/CF/Lattice/Cliff.lean:61:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3157/3169] Replayed Paper.Pfaffian
+warning: Paper/Pfaffian.lean:35:0: automatically included section variable(s) unused in theorem `Paper.pfaffian_smul_pairs`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Paper/Pfaffian.lean:90:52: This simp argument is unused:
+  Matrix.transpose_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵a̵e̵v̵a̵l̵_̵m̵o̵n̵o̵m̵i̵a̵l̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵p̵o̵w̵,̵A̵l̵g̵e̵b̵r̵a̵.̵a̵l̵g̵e̵b̵r̵a̵M̵a̵p̵_̵e̵q̵_̵s̵m̵u̵l̵_̵o̵n̵e̵]̵[̲P̲o̲l̲y̲n̲o̲m̲i̲a̲l̲.̲a̲e̲v̲a̲l̲_̲m̲o̲n̲o̲m̲i̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲p̲o̲w̲,̲
+  ̲ ̲ ̲ ̲ ̲A̲l̲g̲e̲b̲r̲a̲.̲a̲l̲g̲e̲b̲r̲a̲M̲a̲p̲_̲e̲q̲_̲s̲m̲u̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Paper/Pfaffian.lean:150:0: automatically included section variable(s) unused in theorem `Paper.pairing_apply`:
+  [Fintype ι]
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3160/3169] Built Mathlib.RingTheory.Polynomial.DegreeLT (4.1s)
+✔ [3161/3169] Built Mathlib.RingTheory.Polynomial.Resultant.Basic (12s)
+✔ [3162/3169] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Disc (1.8s)
+✔ [3163/3169] Built Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo (3.3s)
+✔ [3164/3169] Built Mathlib.Topology.Algebra.Group.Matrix (2.6s)
+⚠ [3165/3169] Built Paper.Free (11s)
+warning: Paper/Free.lean:169:57: This simp argument is unused:
+  Matrix.sum_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵a̵s̵h̵,̵g̵a̵m̵m̵a̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲s̲l̲a̲s̲h̲,̲ ̲g̲a̲m̲m̲a̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Paper/Free.lean:169:74: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵a̵s̵h̵,̵g̵a̵m̵m̵a̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲s̲l̲a̲s̲h̲,̲ ̲g̲a̲m̲m̲a̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲m̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Paper/Free.lean:172:67: This simp argument is unused:
+  Matrix.sum_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵a̵s̵h̵,̵g̵a̵m̵m̵a̵,̵g̵a̵m̵m̵a̵F̵i̵v̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵]̵[̲s̲l̲a̲s̲h̲,̲ ̲g̲a̲m̲m̲a̲,̲ ̲g̲a̲m̲m̲a̲F̲i̲v̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3166/3169] Built Paper.ZeroMode (10s)
+warning: Paper/ZeroMode.lean:130:122: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3167/3169] Built Paper.Positivity (3.3s)
+warning: Paper/Positivity.lean:91:75: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [star_neg, ̲star_smul, ̲star_trivial, ̲neg_dotProduct, ̲dotProduct_neg,n̵e̵g̵_̵n̵e̵g̵,̵ ̲smul_dotProduct,
+  ̲ ̲ ̲ ̲ ̲dotProduct_smul, ̲iso, ̲smul_smul] at f
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Paper/Positivity.lean:100:8: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Paper/Positivity.lean:100:65: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+⚠ [3168/3169] Built Paper.Functional (4.4s)
+warning: Paper/Functional.lean:36:53: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+✔ [3169/3169] Built Paper.Target (7.2s)
+Build completed successfully (3169 jobs).

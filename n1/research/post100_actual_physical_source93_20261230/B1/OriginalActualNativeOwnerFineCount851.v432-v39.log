@@ -1,0 +1,3 @@
+'XuGap.ActualNativeOwnerFineCount851.nativeSupSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOwnerFineCount851.actualWitnessAssigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeOwnerFineCount851.actualOwnerNativeCount' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,261 @@
+{
+  "compiler": "Lean 4.32.0 8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "archive_input_manifest": "provenance/ARCHIVED_ORIGINAL_INPUTS.json",
+  "command": "lean -j1 --trust=0 -DwarningAsError=true --root=\"$D\" -o \"$D/$N.olean\" \"$D/$N.lean\"",
+  "scope": "partial finite proof port; not complete original integration or score",
+  "modules": [
+    {
+      "module": "OriginalActualJoinedMatchingReproved432",
+      "source": {
+        "path": "OriginalActualJoinedMatchingReproved432.lean",
+        "sha256": "4027f50f43ad223438270a927a22de6dc13059dcfd1aa74e16d950734e88f9e3"
+      },
+      "log": {
+        "path": "OriginalActualJoinedMatchingReproved432.v432-v1.log",
+        "sha256": "d113e4019f7d036abd04944823ffe8b193ba791c4fb87e389d931158e5b7ce18"
+      },
+      "object": {
+        "path": "OriginalActualJoinedMatchingReproved432.olean",
+        "sha256": "c88bb9c86f4e452f9a1319fec187e03ea546344cf34c9f97dd71f884d3c98c6b"
+      },
+      "reports": 2,
+      "exit": 0,
+      "peer": "historical source peer accepted, current port not independent replay; matching new U10 exact static ACCEPT"
+    },
+    {
+      "module": "OriginalOffcapInheritedThreeListPair948",
+      "source": {
+        "path": "OriginalOffcapInheritedThreeListPair948.lean",
+        "sha256": "84018c9489483292cd95cd921a4d9d86dd493cd140292b73b949595e9dec22b0"
+      },
+      "log": {
+        "path": "OriginalOffcapInheritedThreeListPair948.v432-v2.log",
+        "sha256": "96766cfcf77c74169fb6a1a73a0f084ae0bbfa92bbc784fa95259bc22e8c00dd"
+      },
+      "object": {
+        "path": "OriginalOffcapInheritedThreeListPair948.olean",
+        "sha256": "0073fea0fbc90df44d88c186d76710b1361878802de8588b9b98e7524bae4e02"
+      },
+      "reports": 7,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "OriginalActualRectangularThreeListContraction948",
+      "source": {
+        "path": "OriginalActualRectangularThreeListContraction948.lean",
+        "sha256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71"
+      },
+      "log": {
+        "path": "OriginalActualRectangularThreeListContraction948.v432-v2.log",
+        "sha256": "856d9721a79a6583e93b6f3c19d88408ca18e3aa058374cf7637e96865bbc488"
+      },
+      "object": {
+        "path": "OriginalActualRectangularThreeListContraction948.olean",
+        "sha256": "7768a57ab02921798af3b947836de65d8892e8a1db221c562325afc951093bbc"
+      },
+      "reports": 8,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "OriginalActualThreeListArgumentMatrices948",
+      "source": {
+        "path": "OriginalActualThreeListArgumentMatrices948.lean",
+        "sha256": "1135df83473ea8a81bd29de19f3c01d4e6bef201215a348ffbb3977433bee54c"
+      },
+      "log": {
+        "path": "OriginalActualThreeListArgumentMatrices948.v432-v3.log",
+        "sha256": "4ce13f38f5ee56cb7bccc960b93280533091f904925f556b66d86c2e91e378bb"
+      },
+      "object": {
+        "path": "OriginalActualThreeListArgumentMatrices948.olean",
+        "sha256": "ae2bffe20a23e69d7554234c162be0ca4151564e4f2bd1812d7f67ce7f18ae65"
+      },
+      "reports": 10,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "OriginalActualWholeMatchingAggregate851Port",
+      "source": {
+        "path": "OriginalActualWholeMatchingAggregate851Port.lean",
+        "sha256": "249ca4a1f7c4ee81344ffa73ff1604c4b50ebc83410532c6ad196469d81e5eb5"
+      },
+      "log": {
+        "path": "OriginalActualWholeMatchingAggregate851Port.v432-v4.log",
+        "sha256": "37c873634a592d7e98a9ae3728da22d7c4efc8caab33b983a040d6a1fb7b2abe"
+      },
+      "object": {
+        "path": "OriginalActualWholeMatchingAggregate851Port.olean",
+        "sha256": "c18936acdaaef1bf37b1f763e87234b6acb8e83b75495c1b04669fcc50ce618e"
+      },
+      "reports": 6,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalMixedPackingComponents944",
+      "source": {
+        "path": "XuGap/OriginalMixedPackingComponents944.lean",
+        "sha256": "db7af82fd4f8486581da18bf4508461238be9598689fa997e4328090bc539f32"
+      },
+      "log": {
+        "path": "XuGap/OriginalMixedPackingComponents944.v432-v6.log",
+        "sha256": "6d743eac670770507c795299aeb047210cf29f08ece34fa9d0c1ba8c20f7cb52"
+      },
+      "object": {
+        "path": "XuGap/OriginalMixedPackingComponents944.olean",
+        "sha256": "94c4bca56c58830fda94c25464d439e84acb659cdd5926fc3851a67f96e04934"
+      },
+      "reports": 2,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalShortMandatoryHalo851",
+      "source": {
+        "path": "XuGap/OriginalShortMandatoryHalo851.lean",
+        "sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8"
+      },
+      "log": {
+        "path": "XuGap/OriginalShortMandatoryHalo851.v432-v7.log",
+        "sha256": "36a405ad658c41eab379a35eab62c30d12bb73ab14b7501bc50391e53320b920"
+      },
+      "object": {
+        "path": "XuGap/OriginalShortMandatoryHalo851.olean",
+        "sha256": "b176f5a22788967a028681e6ebb02943fb770ce0f7f29797213b503968e95d83"
+      },
+      "reports": 3,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalSeedEnergyAllocation944",
+      "source": {
+        "path": "XuGap/OriginalSeedEnergyAllocation944.lean",
+        "sha256": "17936a9d48160791b74e04f26df4d93dcd3d507cbd9c686eaf2a0cc663204121"
+      },
+      "log": {
+        "path": "XuGap/OriginalSeedEnergyAllocation944.v432-v7.log",
+        "sha256": "9de2f5bdeeea6c9c93ab795ef2d8bbbbfe890e6b142cb8a93153ec2a3f824be3"
+      },
+      "object": {
+        "path": "XuGap/OriginalSeedEnergyAllocation944.olean",
+        "sha256": "56f25409ce6a5334504699020d3f078e03bc743b5483a83bf48b0bb76a97d41a"
+      },
+      "reports": 2,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalMarkedTilt944",
+      "source": {
+        "path": "XuGap/OriginalMarkedTilt944.lean",
+        "sha256": "4c115e63b0ef561d03824e8c0608cf7520799a6d1ecba000440e51a36e952b32"
+      },
+      "log": {
+        "path": "XuGap/OriginalMarkedTilt944.v432-v7.log",
+        "sha256": "087001b5bf238e58879a8c411c6a76f02f0f94c6f0dca5faf9b71d25a3b10481"
+      },
+      "object": {
+        "path": "XuGap/OriginalMarkedTilt944.olean",
+        "sha256": "01e82d664091664f6bfb984857c2737cbd4aa3c54d7057a35574b3aac9bd6b18"
+      },
+      "reports": 4,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianDiagonal944",
+      "source": {
+        "path": "XuGap/OriginalMarkedGaussianDiagonal944.lean",
+        "sha256": "d4f9421cf11bcf818d07dfd21236e425dd0e079077fc81d64c8457e49770cd39"
+      },
+      "log": {
+        "path": "XuGap/OriginalMarkedGaussianDiagonal944.v432-v9.log",
+        "sha256": "51b37c1934e667cfd71a8661d696cdaa1994951db6b4e4ec53d7ec21f2a5c701"
+      },
+      "object": {
+        "path": "XuGap/OriginalMarkedGaussianDiagonal944.olean",
+        "sha256": "fc3a455a77bdb5e6b31ab292c50144cb92a5ad00f7f3b4e38b38afb26af18e31"
+      },
+      "reports": 4,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianChange944",
+      "source": {
+        "path": "XuGap/OriginalMarkedGaussianChange944.lean",
+        "sha256": "f2318a23a8dfc6f521d4e2808748895f330215778a2be669eb311d1e12e61a8d"
+      },
+      "log": {
+        "path": "XuGap/OriginalMarkedGaussianChange944.v432-v9.log",
+        "sha256": "407a218224ec66de1e8e0f98bf7779ea10c94089a2a3112aebe798cc7490216c"
+      },
+      "object": {
+        "path": "XuGap/OriginalMarkedGaussianChange944.olean",
+        "sha256": "e0f6f591c1c765110a05a15f58eadf6057ec2625c4f1368654b2b09ed10bc6b9"
+      },
+      "reports": 3,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "XuGap.OriginalMarkedGaussianWhiten944",
+      "source": {
+        "path": "XuGap/OriginalMarkedGaussianWhiten944.lean",
+        "sha256": "0a9a579473b6a2715f914e6e9f791eb5146efb1c0da6187fda837afd2422f9ed"
+      },
+      "log": {
+        "path": "XuGap/OriginalMarkedGaussianWhiten944.v432-v12.log",
+        "sha256": "2dff02723ae982e1ec38bcd3b826309d694a39a53f1de045f1b0664690b230e7"
+      },
+      "object": {
+        "path": "XuGap/OriginalMarkedGaussianWhiten944.olean",
+        "sha256": "ff5d313c1c9212d6ea2185331e9d4ece102ae015319573af99d350bba30fed7a"
+      },
+      "reports": 2,
+      "exit": 0,
+      "peer": "historical exact proof peer accepted; current 4.32 port API syntax changes not separately replayed"
+    },
+    {
+      "module": "OriginalActualCompulsoryOwnerReindex851",
+      "source": {
+        "path": "OriginalActualCompulsoryOwnerReindex851.lean",
+        "sha256": "f05f02de317b1c55cdc39cc24d7c0093ca24f6530b72a824baa87630d6d37adf"
+      },
+      "log": {
+        "path": "OriginalActualCompulsoryOwnerReindex851.v432-v1.log",
+        "sha256": "453a1d0db50922714a210d24fb15caf9827968cddccef4a58c54e91c7673dee2"
+      },
+      "object": {
+        "path": "OriginalActualCompulsoryOwnerReindex851.olean",
+        "sha256": "f9181fdf8f01bc03fe387803ce1a8b00dbddccb48296b481fff6cc1c30d1e9c5"
+      },
+      "reports": 1,
+      "exit": 0,
+      "peer": "U10 exact static ACCEPT for reindex; data bound direct packaging pending exact peer"
+    },
+    {
+      "module": "OriginalActualCompulsoryOwnerPhysicalData851",
+      "source": {
+        "path": "OriginalActualCompulsoryOwnerPhysicalData851.lean",
+        "sha256": "6ba138566aba92addf52fb3dd7fc03894d445ea1ea8a47b05ffb6ef901abe029"
+      },
+      "log": {
+        "path": "OriginalActualCompulsoryOwnerPhysicalData851.v432-v1.log",
+        "sha256": "efbdad88b55670a42eba273d050a64d4b1383e106834acfa893701f709eb7268"
+      },
+      "object": {
+        "path": "OriginalActualCompulsoryOwnerPhysicalData851.olean",
+        "sha256": "c9107433728cc3f1eb6ec12f0b80de6f050751b823bcba60c1bba1507d910c12"
+      },
+      "reports": 1,
+      "exit": 0,
+      "peer": "U10 exact static ACCEPT for reindex; data bound direct packaging pending exact peer"
+    }
+  ]
+}

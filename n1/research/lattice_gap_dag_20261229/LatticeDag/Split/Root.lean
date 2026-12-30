@@ -2,7 +2,7 @@ import LatticeDag.Split.WardHalf
 import LatticeDag.Split.Smooth
 import LatticeDag.Split.Ring.Scalar
 import LatticeDag.Split.Ring.FreeModel
-import LatticeDag.Split.Charges.Halves
+import LatticeDag.Split.FluxHalf
 import LatticeDag.Split.Lattice
 
 /-!
@@ -14,6 +14,8 @@ Order: the leaves on words (`SmallLattice`) give the functions `G`; with the lea
 theories `l` with `Chosen`, `Named`, `Supplied`; the leaves that mention the limit theories (`SmallLimit`) are asked for every such `l`. So nothing is circular.
 `WardBesideHalf` does not mention the limit theories: it gives the descent of the variation, which their construction needs. `OuterDecayHalf` has the premise of zero energy on them, and it is asked at the end.
 Both speak about the currents `J` only. The same for `J̄` is proved when the limit theories are there (`part_of_facts`).
+`FluxFormulaHalf` also asks nothing about the mirror (`Split/FluxHalf.lean`). No leaf speaks about the dimensions of the bilinears: `ExpansionBound` and the closed leaf `LinearDilation` give what is
+needed (`Split/Charges/Dilation.lean`).
 -/
 
 noncomputable section
@@ -43,6 +45,8 @@ structure SmallClosed : Prop where
   scalar : RingSplit.ScalarStep freeM
   kernel : RingSplit.RegularKernel
   charges : Action.ChargesFromLabels
+  total : Action.TotalFromCharge
+  dilation : Flow.LinearDilation
 
 /-- The operations of all selections. -/
 abbrev opsOf (op : Selection P.R → Moves) (s : Selection P.R) : Ops := (op s).ops
@@ -69,7 +73,7 @@ structure SmallLattice (P : Programme) (op : Selection P.R → Moves) (D : Notes
   mesh : LatticeTranslation P.R
   rotation : Energy.Choice P.tr → Energy.BoxFlux P n → WordRotationO P o.R (opsOf op)
   kernel : Energy.Choice P.tr → Energy.BoxFlux P n → OrderedKernel P
-  flux : Energy.FluxFormula D n
+  flux : Energy.FluxFormulaHalf D n
   ward : Ordered.WardBesideHalf P o.R n
   -- the small torus
   pair : Xi.TwistedPair X
@@ -93,12 +97,10 @@ structure SmallLimit (P : Programme) (E : Euclid P) (X : Xi.Auxiliary P) (n : Na
   same : Xi.SameExpansion X
   -- charges
   stress : WardLabels.StressWard P
-  total : TotalVariationHalf P
   spin : CurrentSpinHalf P
   square : RSquareHalf P
   half : Action.HalfMultiplet P
   act : Decay.ChargesAct P
-  dilation : Decay.DilationFlux P
   small : Decay.SmallCluster P
   running : Decay.RunningWitness P
   -- the ring relation
@@ -135,7 +137,7 @@ theorem functions {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxili
     (g : Grid D) (l : SmallLattice P op D X n o) :
     ∃ G : Selection P.R → Points, Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩ ∧ SmoothPoints (P := P) ⟨opsOf op, G⟩ ∧ (SmallPoints P ⟨opsOf op, G⟩ n → LatticeFacts P ⟨opsOf op, G⟩) := by
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
-  have box := Energy.boxFlux_of_formula b l.flux
+  have box := Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux)
   have near := near_of_ordered l.renorm l.contact l.many l.mass
   obtain ⟨G, sw, sm, co⟩ := words_of_rotation (opsOf op) l.renorm.fields (wordRotation_of_ordered near (l.rotation choice box)) (l.kernel choice box)
   refine ⟨G, separatedWordsO near sw, sm, fun p => ?_⟩
@@ -159,7 +161,8 @@ theorem limits {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Auxiliary
   have built : ∀ s : Selection P.R, ∃ M, Built s.S (G s) (opsOf op s) M := fun s =>
     built_of_leaves c.space c.poincare c.fields c.covariant c.tube c.swap ⟨f.points s, f.trans s, f.rot s, f.der s, f.refl s, f.bound s⟩
   exists_limits (E := ⟨opsOf op, G⟩) built (fun _ => rfl)
-    (p.labels choice (Energy.boxFlux_of_formula (bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass) l.flux)).full_turn
+    (p.labels choice (Energy.boxFlux_of_formula (bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass)
+      (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux))).full_turn
     l.list.mirror (Ordered.descends_of_half sw f built l.ward)
 
 /-! ## One programme -/
@@ -172,7 +175,7 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have b := bounds_of_ordered l.renorm ⟨g, l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
   have leaves : FieldLeaves P ⟨opsOf op, G⟩ D n := ⟨fun _ _ => fields.points, fields.trans, fun _ _ => fields.rot, p.der, fields.refl, l.seam, p.chess⟩
-  have box := Energy.boxFlux_of_formula b l.flux
+  have box := Energy.boxFlux_of_formula b (Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux)
   -- the halves for `J̄`
   have pa := (p.labels choice box).full_turn
   have ward := Ordered.wardBeside_of_half sw fields (built fields cl.closed chosen) (fun _ => rfl) pa l.list.mirror l.list.odd l.ward
@@ -183,8 +186,8 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have parity := OneMap.parityOfLabels_of_covariant fields cl.closed chosen words l.renorm.fields
   have cons := Ordered.conservedBeside_of_ward (near_of_ordered l.renorm l.contact l.many l.mass) ward
   have odd := Energy.oddCurrents_of_conserved cons l.list.odd named parity words fields cl.closed chosen
-  have core : CoreLeaves P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied, t.stress, t.total, t.spin, t.square, t.half, t.act, t.dilation, t.small, t.running⟩
-  obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩ := chargeLeaves_of_core fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named small.charges core
+  have core : CoreLeaves P n := ⟨l.list.dims, l.list.mirror.toMirrorNames, supplied, t.stress, t.spin, t.square, t.half, t.act, t.small, t.running⟩
+  obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩ := chargeLeaves_of_core fields cl.closed chosen adj l.renorm words odd plain.ward cl.wardReal named small.charges small.total small.dilation parity t.expand core
   have c : ChargeLeaves P := ⟨c1, c2, c3, c4, c5, c6, c7, c8, c9⟩
   have tie := tie_of_leaves fields cl.closed chosen
   have fo := fieldOperators_of_leaves fields cl.closed chosen
@@ -200,7 +203,7 @@ theorem part_of_facts {op : Selection P.R → Moves} {D : Notes P.tr} {X : Xi.Au
   have r := RingSplit.ringLeaves t.frame small.facts small.scalar t.notClosed t.charge plain.massZero t.expand small.kernel fields cl.closed chosen words named plain.ward fo lr su mu an la
   exact {
     renorm := l.renorm, contact := l.contact, ordered := ordered, bounds := ⟨g, l.translation⟩, fields := leaves, adjoint := adj, free := p.free
-    equations := p.equations, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := l.flux
+    equations := p.equations, chosen := chosen, sectors := t.sectors, named := named, name := l.list.name, oddNames := l.list.odd, flux := Energy.fluxFormula_of_half l.list.mirror.toMirrorNames l.flux
     cons := cons, charges := c, ring := r
     xi := ⟨l.pair, periodicBound l.periodic, periodicLimits b l.periodic, periodicLocal l.periodic l.shift t.loc, t.null, t.same⟩ }
 

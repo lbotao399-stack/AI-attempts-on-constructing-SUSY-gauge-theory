@@ -1,0 +1,32 @@
+Replaying TemperedLimit
+Replaying ContactTaylor
+Replaying CoverRemainder
+Replaying ContactFourier
+Replaying TaylorRemainder
+Replaying SourceContact
+Replaying LatticeWeight
+Replaying Partition
+Replaying FourierCoefficients
+Replaying TorusReconstruction
+Replaying DiagonalSequence
+Replaying TargetRegularity
+Replaying TargetContacts
+Replaying TargetLimit
+Replaying TargetCanonicalLimit
+ContactFourier.log 9
+ContactTaylor.log 7
+CoverRemainder.log 9
+DiagonalSequence.log 4
+FourierCoefficients.log 29
+LatticeWeight.log 18
+Partition.log 28
+SourceContact.log 8
+TargetCanonicalLimit.log 1
+TargetContacts.log 2
+TargetLimit.log 1
+TargetRegularity.log 2
+TaylorRemainder.log 8
+TemperedLimit.log 3
+TorusReconstruction.log 19
+PASS: 148 distinct declarations; only the three standard axioms.
+Replay output: local build directory

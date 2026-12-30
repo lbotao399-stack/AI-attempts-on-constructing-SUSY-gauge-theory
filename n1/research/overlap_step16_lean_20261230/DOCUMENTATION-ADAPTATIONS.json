@@ -1,0 +1,41 @@
+{
+  "scope": "Only local toolchain path and obsolete private planning reference redacted from notes; no Lean source or mathematical assertion changed. Refer to replay.sh with pinned owner project and LEAN_432_BIN for reproduction. Reviewed original note hashes may differ from public documentation; exact source hashes unchanged.",
+  "files": {
+    "PLAN.md": {
+      "original_sha256": "c08c2a92a253b21e8cdd1bec360a08fc77fdc1f5568575556956bf87c0c9b64c",
+      "public_sha256": "16ee0720d280441e16b28a155ea46c05878c65026179594b5ab19231cd4ed983"
+    },
+    "joint/FOURIER-README.md": {
+      "original_sha256": "cdf07c6297da81b975659b418e024f4612792940a741e5823d5b983d4086ded2",
+      "public_sha256": "1e15a121f9df17061becd55e8968c1e202f9a012aaee713fb4f60c7c5c9e0a15"
+    },
+    "joint/TORUS-README.md": {
+      "original_sha256": "bcac17d539a31db8e440077e9358dde61bd6f5c671994419ae562db487793fd1",
+      "public_sha256": "00ec4c9d9992f4c7dadbc8a8868c186f752f9fec4f8921fc54d50ef784a5966b"
+    },
+    "joint/README.md": {
+      "original_sha256": "f7046342f019ee21604adff2500387d7980f6972179a7c2d3da50c3aea50a8a7",
+      "public_sha256": "eb03b909b9d4b37f51b8fdc23842d98f443f8f7666a731654ebc94a75a756976"
+    },
+    "joint/PARTITION-README.md": {
+      "original_sha256": "72049e1e90cf0ddf4f087bce210b9c813cd50fbf88872c301421748b0f873c2b",
+      "public_sha256": "5cf39229138e924da870bdec09e83916d62a2a656cf6b4faac694ab23c4679e1"
+    },
+    "contact/README.md": {
+      "original_sha256": "8e39b2b8c4ea72af63e4d31029931e09385767ddae3d87ed0e200979550165ac",
+      "public_sha256": "102de652d8143126dbd9105b949a04882762189f767216494f4b6585ea1d7dc4"
+    },
+    "contact/SOURCE-CONTACT.md": {
+      "original_sha256": "6a09014372c0a5ff6b4270da99a4eb40a70de98e790c458bb843c7d53643e0f1",
+      "public_sha256": "86f7326de221ea6a15fe61b153b50a10200640708412856502b566f4260b0c94"
+    },
+    "contact/FOURIER.md": {
+      "original_sha256": "e672698a196f212e2206494dfba004e9e026a3b1e6779d788e08b612015206f6",
+      "public_sha256": "e148904e4f77ecc86540c423a17eb94a018e431a53262a1cd40d9d92aba8f132"
+    },
+    "interface/DIAGONAL.md": {
+      "original_sha256": "9c406cf4605a90afe017032a23b43c8dfc91e147bece8717fcec81d9e50133a4",
+      "public_sha256": "694062400cab6e114b1bd34590ae6cbf8335dc3583f54bc3984ba63197c8c6de"
+    }
+  }
+}

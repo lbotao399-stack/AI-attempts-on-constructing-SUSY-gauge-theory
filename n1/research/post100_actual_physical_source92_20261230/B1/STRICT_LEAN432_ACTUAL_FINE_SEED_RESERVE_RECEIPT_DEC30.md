@@ -1,0 +1,8 @@
+Strict actual fine direct/secondary native seed row verification, Dec30. Workdir /workspace/scratch/8020d1d0ddba, source folder b1-native432.
+Compiler Lean4.32.0 commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35; pinned Mathlib81a5d257c8e410db227a6665ed08f64fea08e997 official cache.
+Command: D=$PWD/b1-native432; P=$PWD/referee-exact/run/project; L=$PWD/referee-exact/run/elan/toolchains/leanprover--lean4---v4.32.0/bin/lean; export LEAN_PATH="$D:$(printf '%s:' "$P"/.lake/packages/*/.lake/build/lib/lean)"; N=OriginalActualFineSeedReserve851; "$L" -j1 --trust=0 -DwarningAsError=true --root="$D" -o "$D/$N.olean" "$D/$N.lean" > "$D/$N.v432-v19.log" 2>&1.
+Observed EXIT=0 session66210, four standard axiom reports [propext, Classical.choice, Quot.sound]. Explicit omit unused section instances, no linter disabled.
+Source SHA256 28eace81668d5a485e20e8e731bbd132f32b5bd00671e6d7417082ebd2df0dc1
+Log SHA256 e4d162049a5adadd7679c6b094f89e95dc778a60500023a441a57b650b8d27db
+Object SHA256 696e801ed377f717856d868e228e73e3870100e4675c60623ea2d2e737a75fb4
+Actual physical Input.eval fine energy: literal native compact face direct r≤t branch, fine seed δt≤r gives c_d r²/4, large r>t gives b_f t r/2 under explicit actual amplitude smallness; retained secondary true completed square nonnegative, omitted secondary negative paid actual ell transported coordinate sum and shared Vcap. Exact direct+secondary split and lower on same actual native rows, not invented independent energy. Actual pre-L Vcap from carry and local aggregate witnesses remain next modules. No score.

@@ -1,0 +1,30 @@
+../step16-prep/contact/TaylorRemainder.lean:32:6: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../step16-prep/contact/TaylorRemainder.lean:32:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../step16-prep/contact/TaylorRemainder.lean:103:5: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../step16-prep/contact/TaylorRemainder.lean:169:0: warning: automatically included section variable(s) unused in theorem `Step16Contact.prod_norm_prependReadout`:
+  [NormedSpace ℝ Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../step16-prep/contact/TaylorRemainder.lean:263:37: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step16Contact.hasDerivAt_reverseTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.segmentTaylor_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.jointTaylor_remainder_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.hasDerivAt_line_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.segmentReadout_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.segmentReadout_weighted_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.jointTaylor_readout_weighted_of_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.jointTaylor_schwartz_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

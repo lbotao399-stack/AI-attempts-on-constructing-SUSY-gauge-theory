@@ -49,7 +49,7 @@ the ordered fields, is proved here (`exists_levels`).
 | `Names.lean` | the lattice names of the currents and charges; **proved**: they can be given to every reconstructed theory |
 | `Energy.lean` | `VacuumEnergyZero`, from the choices `Choice`, `Named` and three leaves |
 | `Energy/` | `Family.lean`: the condition `Choice` from eight core leaves about one family of partition functions and three routine leaves. `Flux.lean`, `Odd.lean`: `BoxFlux` and `OddCurrents` from `FluxFormula` and `ConservedBeside` |
-| `Split/` | `final_of_small` and the 25 smaller leaves: `Fields/`, `Charges/`, `Ring/`, `Ward.lean`, `WardHalf.lean`. **Proved**: the leaves that were split, from the smaller ones, the reflection of the point functions at all different points (`Reflect.lean`), and the construction of the limit theories |
+| `Split/` | `final_of_small` and the 26 smaller leaves: `Fields/`, `Charges/`, `Ring/`, `Ward.lean`, `WardHalf.lean`, `FluxHalf.lean`. **Proved**: the leaves that were split, from the smaller ones, the reflection of the point functions at all different points (`Reflect.lean`), that two-point functions determine a label (`Separate.lean`), and the construction of the limit theories |
 | `Split/Lattice.lean` | **proved**: `Grid` and two of three clauses of `TwoBoxes` on the lattices of the notes |
 | `Split/Partition.lean` | **proved**: `PartitionSize` from its bound and a closed statement, if the partition functions on the disk are the formulas of the notes |
 | `Freeze.lean` | fingerprints of all leaves, choices and final theorems (see Check) |

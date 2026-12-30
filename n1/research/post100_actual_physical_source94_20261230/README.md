@@ -1,0 +1,3 @@
+# Actual original native owner and compulsory scalar assembly
+
+18 direct Lean 4.32 modules, 46 standard-axiom reports, all author strict replay exit 0 with independent static source acceptance. The raw owner and annular physical square modules bind actual owner geometry, flag sharing, six-row anchors, affine loss and seed price; the compulsory H2/H200 scalar modulus is reduced to the typed native inputs. The numerical row, Box, analytic Taylor and full all-history normalization suppliers remain explicit. This is original-law native finite source support, not a replacement law, and changes no U1 score, rubric or ledger.

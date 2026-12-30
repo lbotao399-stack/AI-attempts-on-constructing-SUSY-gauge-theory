@@ -1,0 +1,4 @@
+'Step16Diagonal.majorant_strict' depends on axioms: [propext]
+'Step16Diagonal.diagonalCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Diagonal.extendCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Diagonal.diagonalAllTests' depends on axioms: [propext, Classical.choice, Quot.sound]

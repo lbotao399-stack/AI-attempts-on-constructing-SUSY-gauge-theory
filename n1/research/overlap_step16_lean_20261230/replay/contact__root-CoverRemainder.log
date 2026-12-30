@@ -1,0 +1,29 @@
+../step16-prep/contact/CoverRemainder.lean:20:18: warning: Variable name `hρ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../step16-prep/contact/CoverRemainder.lean:40:5: warning: Variable name `hM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../step16-prep/contact/CoverRemainder.lean:89:5: warning: Variable name `hM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../step16-prep/contact/CoverRemainder.lean:229:37: warning: Variable name `hM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step16Contact.nonlift_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.finiteCoverRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.finiteHistoryCoverRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.finiteHistoryScalePayment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.exponent_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.exponent_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.exponent_pay_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.schedule_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Contact.scalarComparisonTail' depends on axioms: [propext, Classical.choice, Quot.sound]

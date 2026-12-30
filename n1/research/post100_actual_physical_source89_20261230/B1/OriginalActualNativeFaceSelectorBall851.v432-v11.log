@@ -1,0 +1,5 @@
+'XuGap.ActualNativeFaceSelectorBall851.nativeSupSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFaceSelectorBall851.ballCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFaceSelectorBall851.shiftInBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFaceSelectorBall851.faceBallCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeFaceSelectorBall851.actualFailedPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

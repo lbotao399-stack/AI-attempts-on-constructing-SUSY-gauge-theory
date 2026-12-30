@@ -1,0 +1,5 @@
+../../TargetContacts.lean:36:33: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+'Step16Prep.correctedTargetCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step16Prep.correctedTargetCLM_timeOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]

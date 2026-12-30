@@ -1,0 +1,49 @@
+# U08 original critical comparison: exact open-response gauge tangent and finite coefficient
+
+Research mathematical donor, not uniform critical cap or a grade. Use original fixed-order/ratio Tree44dc7d94 and Pole4aeccfbd centered occupied tree K with charge removed; Green9d63e063 (3),(5), Tangent50e9ee7 §§2–4, Isometry e5e39506 (1)–(5), actual original unit conditional gauge covariance Covariance89b056b1, actual paired real color frames. Original all-four AP physical selected history, no new sea or valence law. Work on the flat cover in each genuinely prescribed stationary Taylor kernel, with one fixed sufficiently large L and J before delay. This strengthens Tangent's model R tangent to the exact G from the same original tree line. It is not a replacement of the native physical propagator by a formal pole model.
+
+## 1. Exact vertex Ward at the amputated open pole
+
+Let K(U) denote the actual centered two-source Taylor quotient of the quadratic occupied tree ket, i.e. the K C^-1 of Pole(1),(2) with C removed on the right. On the auxiliary finite antiperiodic meshes the true source/bra and reference band are gauge covariant, with every occupied G term covariant on its actual transported paths; hence for a fine gauge change g the exact quotient transforms
+   K(U^g)_{xy}=Ad(g_x) K(U)_{xy} Ad(g_y)^−1.
+This follows directly by transforming both source indices of the normalized exterior polynomial (the gauge-invariant empty factor cancels), or from the exact M K=N identity in the covariant tree ket. On the full stationary Taylor polynomial this identity holds through the degrees used, not on an arbitrary independently completed wrong branch. Gauge covariance of actual native transported stationary kernels and the full free/inverse tree strips is the same original source used for Tangent's curvature subtraction. At flat U, taking g=exp v and actual left link increments aν=−dν v, dν=e^{ikν}−1, yields
+   K_1(−dv)(p+k,p)=ad(v(k)) K_0(p)−K_0(p+k) ad(v(k)).
+Amputate the actual right free pole first as in Green §3. For each fixed k≠0, K_0(p+k) is bounded as p→0 (unique principal pole), including nonprincipal aliases; K_0(p)^−1→0 by its true Clifford slope. Thus the exact actual open G, not the auxiliary R, satisfies
+   G(−dv)(k)=ad(v(k))   (k≠0).
+The zero frequency gauge change has zero link tangent; set G(0)=0 as an arbitrary null frequency for the square-integrable cover symbol. The exact separate rooted frame handles constant gauges. Chirality and paired real spin structures follow from actual K_1 K_0^-1 as in Green/Tangent: both K factors interchange Weyl components and preserve native quaternionic pairing. Real site adjoint of G is taken before analytic extension.
+
+Define the exact linear tangent for a single actual sample x=Ly+u+r and path order π,
+   H_x = χ_y + G_x^* − (Q G^*)_y,
+with χ_y the Lie-algebra adjoint centered frame tangent and Q the actual normalized Q_box average. This is the same formula as Tangent(3), replacing its auxiliary R by genuine G. Under fine gauge tangent (a,χ)=(−dv,−Qv), G^*(−dv)=−ad v at each nonzero Fourier frequency. The two Q terms cancel and H_x=−ad v_x; at constant v the χ term alone gives this. Under a left coarse rotation χ it has exactly P_x's actual variation. Hence H_x−P_{x,1} is independent of χ and kills fine gradients. This is an exact physical curvature factor for the comparison tangent, not an absolute row estimate on all nonlinear raw U.
+
+## 2. Uniform finite genuine loop realization
+
+For each fixed L,J and desired ε>0 the actual G family over incoming widths and numerical reference meshes has uniform bound C_J(1+|k|^-1), with all fixed differentiated bounds away from zero from Green §3/Tree(5). Therefore H−P1 is square integrable, and its deleted small-ball L² norm tends uniformly to zero (∫₀^δ r³r^-2 dr=O(δ²)). At this fixed ratio actual complete unit conditional gauge covariance is uniformly bounded C_L in counting coordinates (Covariance (1)-(4)), so the same uniform small-ball conclusion holds in its true covariance norm. Multiply by a smooth cutoff outside the small ball, preserving the exact gradient null. The curl d∧a has explicit inverse (d*⌟curl)/Σ|d|² there. The resulting actual curvature multiplier has bounded arbitrarily fixed-order smooth derivatives on the zone, uniformly over incoming widths. Truncate its Fourier series (or approximate in L² with uniform Fourier Sobolev tail) on a finite stencil chosen before the physical trajectory; coefficients may be deterministic functions of the already prescribed numerical reference width/order, with uniform fixed L,ε bounds, not functions of the sampled gauge history. Take real paired and signed-orbit averages as in original Tangent. This realizes a genuine finite plaquette-loop tangent F_x with
+   ||P_1+F−H||_c≤ε
+in the actual complete joint covariance. The actual |·|_c uses normalized spin/color trace and one true sample average; no independent children assumption.
+
+Use exact original Isometry(3): implement each finite curl by transported plaquette log with actual root frame, subtract its true stationary coarse jets to order2 using the actual axial curvature lift, cut coarse support before mask, and normalize the whole cell positive Gram. The subtraction depends only on coarse links and vanishes at coarse zero, so it does not change the fixed-coarse-zero G-based fluctuation derivative. At all failures keep original P_x; on broken lists use original smooth bounded extension, same masks and owner. Every additional finite support, path moment and derivative is fixed after L,ε but before delay, and the same complete derivative and row isometry bounds of Isometry hold. Thus this is a valid comparison, with no new physical row, gauge law, normalization fit or determinant modification.
+
+Its actual first normalized tangent is Y=P1+F−Herm Av_r(P1+F). Define Y_*=H−Herm Av_r H. Since orthogonal projection in the covariance Hilbert norm onto the zero Hermitian cell-average space has norm one (sample averaging at fixed u,π, Herm adjunction orthogonal for real trace), ||Y−Y_*||_c≤ε. This also follows directly by Jensen and triangle with harmless 2ε. The covariance is common at fixed u,π; no product of independent child Gaussian expectations.
+
+## 3. Exact finite two-term mismatch and exact pole coefficient
+
+Write AntiHerm A=(A−A*)/2 and Herm A=(A+A*)/2. The frame tangent χ is anti-Hermitian in the true normalized color metric. At fixed u,π the Q average is independent of the last sampled r, so
+  Y_*−G* = χ − AntiHerm(QG*) − Herm(Av_r G*).
+The first two terms combine to one anti-Hermitian matrix at the output root; the last is Hermitian. They are orthogonal for the real normalized trace, pointwise before averaging. Hence the exact bound-free identity
+  ||Y_*−G*||_c² =
+       ||χ−AntiHerm(QG*)||_c² + ||Herm(Av_r G*)||_c².
+Both terms are bounded uniformly pre-L by the actual frame and averaged G estimates (Tangent(4) with G; bounded G−R and Jensen suffice). This improves the unspecified bounded mismatch estimate in original Tangent to two literal gauge/frame and cell-mean contributions. It neither proves either term zero nor replaces the conditional covariance by independent aliases. Taking ε small approximates this identity in the admissible finite comparison. Any additional curvature-only anti-Hermitian constant correction at fixed u,π would affect only the first term; no such correction or optimal covariance projection is assumed here.
+
+Let k_K be the **exact** fractional soft pole of <K_2> with both variations on the original K, in the actual same joint conditional covariance and signed pole extraction of Paths §5/Green(5). At fixed L it exists with k_K=−C_A I+O_J(1), I=log L/(8π²). Let ℓ(Y)=Av <Re tr(Y_x G_x)> with true open G. The original exact one-loop decomposition of b_X from the three possible terms is
+  b_X= U_S + ½ k_K + ℓ(P1).
+Why exact: the term with both varied columns has no exterior pole by the true integrable internal pole at fixed L; one quadratic column contributes U_S per end, and one mixed variation contributes precisely ℓ(P1) per end, with the same joint covariance and actual outgoing charge removed only after the correct transpose. Mean first derivative against cubic/Haar coordinate correction vanishes by actual root color covariance as in Isometry §3. No annular replacement is made here. Original Isometry(4) one-ended change gives
+  δ=U_T−U_S+ℓ(Y−P1).
+The exact whole-cell isometry gives 2U_T=−||Y||_c² by differentiating Av_r T_x T_x*=1 through degree2 and taking the real normalized trace. Therefore the actual comparison pole coefficient is exactly
+  b_T=b_X+δ = ½ k_K + ½||G||_c² − ½||Y−G*||_c²,
+not just its leading logarithmic estimate. Taking finite admissible approximations with ε→0 (fixed L numerical procedure) makes the last term the literal sum in the preceding identity. Every previous bound on support and derivatives remains valid for each fixed ε after its own preselection/delay; no physical limit exchanging ε with cutoff is asserted.
+
+The known critical log coefficient follows by k_K=−C_A I+O_J(1), ||G||²=4C_A I+O_J(1). The new explicit finite part is
+  ½(k_K+C_A I) + ½(||G||²−4C_A I)
+   −½||χ−AntiHerm(QG*)||² −½||Herm(Av_r G*)||².
+Its sign and any endpoint telescoping across the actual varying scales remain UNKNOWN. Nor does it pay the original lower prefix u=N^θ. It is a concrete exact source reduction for evaluating the finite critical coefficient, not a claim of strict exponent beyond1 or uniform ||T||²≤Ca/x. In fact a strict gain beyond1 for fixed nonzero opposite probes would contradict the actual inverse row second moment Cx/a and their nonzero grouped limit by Cauchy–Schwarz. For U08 the correct target is the critical constant or same-sea valence first-inverse bound, not forcing the physical surviving low signal to vanish. The exact source-weighted arbitrary-height absolute cap remains open.
