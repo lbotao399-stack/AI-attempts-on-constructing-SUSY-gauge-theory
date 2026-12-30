@@ -1,0 +1,845 @@
+\chapter{The limits}\label{ch:limits}
+
+\section{Three questions about the limits}\label{sec:ch9-why}
+
+At this point everything is finite. For a period $d$ and a cutoff level $N$
+we have the normalized functional $\omega_{d,N}$ of \eqref{eq:ch8-corr} on products of
+renormalized local fields. We now remove the cutoff, $N\to\infty$ at fixed $d$, and
+then let $d\to\infty$. This order is never changed.
+
+Three things have to be shown.
+\begin{enumerate}
+\item \emph{Existence} of the limit $N\to\infty$ at a fixed period, for all fields at once
+(Section~\ref{sec:ch9-cutoff}).
+\item \emph{Reflection positivity.} The overlap operator is not a nearest neighbour
+operator in time, and we do not claim that the overlap integral is reflection positive at a finite cutoff.
+Positivity is obtained in the limit by comparison with another integral
+that is exactly positive (Section~\ref{sec:ch9-rp}).
+\item \emph{Infinite volume.} The bounds so far contain $\exp(C d^4)$. Reflection positivity
+in all four directions turns them into bounds that do not depend on $d$
+(Section~\ref{sec:ch9-volume}).
+\end{enumerate}
+
+\begin{convention}\label{conv:ch9-cells}
+The periods are $d=3^i$ and belong to the subsequence selected with the coupling $x_*$ in
+Theorem~\ref{thm:vacuum}. The number $1/a_0$ is $32$ times a power of $3$. Admissible
+planes are $x_\mu=(k+\frac12)a_0$, $k\in\Z$, for the four axes $\mu$; on the torus such a plane
+comes with the opposite one at distance $d/2$, which is again of this form. The reflection in
+the plane is denoted by $\Theta$; it is antilinear and reverses the order of
+the fields. A \emph{word} $F$ is a product of finitely many renormalized fields smeared with test
+functions. It is supported in a half torus if all test functions vanish near the complement of the open half.
+\end{convention}
+
+We use the following form of the vacuum bound. With $u_s$ the sum of the scalars extracted down to level
+$s$,
+\begin{equation}\label{eq:ch9-vac}
+ \ee^{-u_0}Z_{d,N}\ \ge\ \ee^{-CV_0},\qquad V_0=(d/a_0)^4,
+\end{equation}
+for all selected $d$ and all large $N$, by Theorem~\ref{thm:vacuum}. Since the vacuum scalars
+extracted between a level $s$ and the level $0$ are at most $C_sV_s$, also
+$\ee^{-u_s}Z_{d,N}\ge\ee^{-C_sV_s}$.
+
+\section{The cutoff limit at a fixed period}\label{sec:ch9-cutoff}
+
+\subsection{Densities with insertions}
+
+Fix a word $F$ and a level $s$. Integrate the variables of the levels $N,N-1,\dots,s+1$. The result is a
+function of the links of level $s$ with values in the finite dimensional exterior algebra of the
+gluino slots of level $s$. Divide it by $Z_{d,N}$ and call it $H_{s,N}[F]$. It includes
+the scalar subtractions, also those that still have to be made at levels below
+$s$. The terminal pairing of $H_{0,N}[F]$ gives $\omega_{d,N}(F)$.
+
+\begin{lemma}\label{lem:ch9-density}
+Let the test functions be bounded by one in the norm of Theorem~\ref{thm:products} and the
+coefficient vectors by one. Then
+\begin{equation}\label{eq:ch9-density}
+ \norm{H_{s,N}[F]}_\infty\le C_{s,d},\qquad
+ \norm{H_{s,t}[F]-H_{s,N}[F]}_\infty\le C_{s,d}\,M_{s,t-1}^{-1/20}\quad(s<t<N).
+\end{equation}
+In the second term both integrals have cutoff $N$ and only the word is inserted at a
+different level: $H_{s,t}[F]$ denotes the density in which the renormalized word is inserted at the retained level $t$.
+The levels $t$ are above the reference levels of $F$.
+\end{lemma}
+\src{\note{schedule_limits_dec26} eq.~(1), \note{schedule_reflection_dec26} eq.~(12).}
+\begin{proof}
+The unnormalized density is $\ee^{u_s}$ times the exponential of the regular
+terms, times a sum over packings of exceptional terms, times the marked terms. The first
+factors are bounded by $\exp(C_sV_s)$ by Theorem~\ref{thm:onestep}. The marked
+terms are a finite sum over partitions of the labels. Each part contributes at
+most $V_s$ times the bound \eqref{eq:ch8-pb}. The scalars which were extracted
+above $s$ are summable by Lemma~\ref{lem:ch8-scalar}. The scalar subtractions at levels below $s$
+are finitely many bounded local terms. Dividing by $Z$ with \eqref{eq:ch9-vac}
+proves the first bound. For the second use, in one factor at a time, the
+differences of two starts in Theorem~\ref{thm:products} and
+Lemma~\ref{lem:ch8-scalar}.
+\end{proof}
+
+\subsection{Statement}
+
+\begin{theorem}[Cutoff limit]\label{thm:cutofflimit}
+There is one sequence $N_\nu\to\infty$ such that for every selected period $d$ and every
+word $F$ in the fields of Chapter~\ref{ch:fields}, with test functions in $C^\infty$, the limits
+\[
+ \omega_d(F)=\lim_{\nu\to\infty}\omega_{d,N_\nu}(F),\qquad
+ H_s[F]=\lim_{\nu\to\infty}H_{s,N_\nu}[F]\ \text{ in }L^2\text{ and }L^1
+\]
+exist for all $s$. They have the following properties.
+\begin{enumerate}[label=(\alph*)]
+\item (Sewing.) $H_s[F]=\mathcal K_s H_{s+1}[F]$, where $\mathcal K_s$ is the limit in
+operator norm of the conditional integrals from level $s+1$ to level $s$.
+\item (Independence of the starting level.) If the word is inserted at a level
+$t(N)\to\infty$, $t(N)\le N$, the limits are the same, and
+$\norm{H_{s,t}[F]-H_{s,N}[F]}_\infty\le C_{s,d}M_{s,t-1}^{-1/20}$ uniformly in $N>t$.
+\item $\omega_d(1)=1$; $\omega_d$ is multilinear, graded symmetric under permutation of the
+fields, and compatible with omitting a field; it satisfies the
+derivative rule of Corollary~\ref{cor:ch8-deriv}; for pairwise disjoint supports it is
+the ordered product of the single fields.
+\end{enumerate}
+\end{theorem}
+\src{\note{schedule_limits_dec26} \S2; proof complete given
+Lemma~\ref{lem:ch9-density} and Theorem~\ref{thm:schedule}.}
+
+The limit is along a subsequence. We do not prove that it is unique.
+
+\begin{proof}
+\emph{Compactness of one step.} Fix $s$ and $d$. The passage from $s+1$ to $s$ is an integral operator
+$\mathcal K_{s,N}$ from densities of level $s+1$ to densities of level $s$. In the unexpanded
+form it is the integral over the links of level $s+1$ with a conditional weight, a finite sum
+over the choices in the block law, and the exterior substitution of the gluino slots. The
+following facts are used.
+\begin{itemize}
+\item The links form a compact group, with $\le4V_{s+1}$ factors, and the exterior algebra is
+finite dimensional.
+\item The weight has a density with respect to product Haar measure which is at most
+$\exp(8\kappa\beta_{s+1}V_s)$, with $\kappa$ the fixed stiffness of the block law. The
+finitely many choices have likelihoods bounded by the sizes of the lists.
+\item The exterior substitution has operator norm at most one.
+\item The kernel depends on $N$ only through two fitted numbers, the coupling
+$\beta_{s+1}$ and the wave factor $z_s$, and is continuous in them.
+\end{itemize}
+So the kernels are bounded, uniformly in $N$, on a space of finite measure. They are Hilbert--Schmidt.
+The fitted numbers stay in a compact set by Theorem~\ref{thm:schedule}. Choose a subsequence along which they
+converge for all $s$ and all selected $d$; these are countably many. By dominated
+convergence the kernels converge in the Hilbert--Schmidt norm,
+hence $\mathcal K_{s,N}\to\mathcal K_s$ in operator norm, and $\mathcal K_s$ is compact.
+
+\emph{Convergence of one word.} By \eqref{eq:ch9-density} the family $H_{s+1,N}[F]$ is
+bounded in $L^2$. We have $H_{s,N}[F]=\mathcal K_{s,N}H_{s+1,N}[F]$, since the numerical
+subtractions are included in $H$. Therefore
+\[
+ \norm{H_{s,N}[F]-\mathcal K_sH_{s+1,N}[F]}_2\le
+ \norm{\mathcal K_{s,N}-\mathcal K_s}\,C_{s+1,d}\to0 ,
+\]
+and $\mathcal K_sH_{s+1,N}[F]$ lies in a relatively compact set. Hence $H_{s,N}[F]$ is relatively compact in $L^2$.
+
+\emph{All words.} The spaces $\cV_w$ are finite dimensional and the weights lie in
+$\frac12\N$. Choose a countable dense set of test functions in $C^{D+1}$ for each $D$, with
+rational support boxes, and a basis of each $\cV_w$. A diagonal
+subsequence $N_\nu$ works for all words built from them, for all $s$ and all $d$. For
+general words replace the arguments one by one and use \eqref{eq:ch9-density}, which is
+multilinear in the arguments: the limit exists for all test functions with $D+1$ continuous
+derivatives. $L^2$ convergence on a space of finite measure gives $L^1$ convergence.
+
+\emph{Properties.} (a) follows by passing to the limit in
+$H_{s,N}=\mathcal K_{s,N}H_{s+1,N}$. For (b) let $s$ be fixed and $t=t(N)\to\infty$ in
+the second bound of \eqref{eq:ch9-density}. The terminal pairing is a bounded
+functional of $H_0$, so $\omega_{d,N_\nu}(F)$ converges. (c) holds for every $N$ by
+Theorem~\ref{thm:products} and Corollary~\ref{cor:ch8-deriv}, and is closed under
+limits.
+\end{proof}
+
+\begin{remark}\label{rem:ch9-aux}
+The $L^1$ convergence is convergence in variation. So the same limit exists if the word is multiplied by a bounded
+Borel function $Y$ of the links of a fixed level $s$, or by finitely many gluino rows
+of this level. We call such factors \emph{auxiliary observations}. They have a fixed finite resolution $a_s$,
+and the estimates below depend on them through $\norm Y_{L^1}$ only.
+\end{remark}
+
+\section{Reflection positivity}\label{sec:ch9-rp}
+
+\begin{theorem}[Reflection positivity]\label{thm:rp}
+Let $d$ be a selected period and let a pair of admissible planes orthogonal to any of the four
+axes cut the torus in two halves. Let $F_1,\dots,F_n$ be gauge invariant words, of arbitrary
+parity, supported in the open positive half, and $c\in\C^n$. Then
+\[
+ \sum_{i,l}\bar c_ic_l\;\omega_d\bigl((\Theta F_i)F_l\bigr)\ \ge0 .
+\]
+More precisely, the matrix $\omega_{d,N}((\Theta F_i)F_l)$ is within
+\begin{equation}\label{eq:ch9-rperr}
+ C_{d,t}\,2^{-(N-t)}+C_{d}\,M_{0,t-1}^{-1/20}
+\end{equation}
+of a positive semidefinite matrix, entrywise, for every large fixed $t$ and all $N\ge N(t)$.
+\end{theorem}
+\src{\note{schedule_reflection_dec26}, with \note{gram_plane_dec25},
+\note{gram_heat_dec25} and \note{gauge_weight}. Below: positivity of the comparison integral
+with complete algebra; the comparison of the two trajectories with its main inequalities; its norm
+estimates are cited.}
+
+In \eqref{eq:ch9-rperr} first $N\to\infty$, then $t\to\infty$. The first statement follows from the
+second. The proof has four parts: the gauge weight, the comparison
+integral, the comparison, and the passage to the other axes.
+
+\subsection{The gauge weight is of positive type}
+
+\begin{lemma}\label{lem:ch9-gauge}
+Let $f\ge0$ be a bounded class function on $\SU(2)$ with $f(U)=f(U^{-1})$, let
+$w(U)=\int f(V)f(U^{-1}V)\,\dd V$ and
+$W_\beta(U)=\ee^{\frac\beta2\Tr U}\,w(U)$, $\beta\ge0$. Then there are vectors $\psi(U)$ in
+a Hilbert space, depending continuously on $U$, with
+$W_\beta(U_1^{-1}U_2)=\ip{\psi(U_1)}{\psi(U_2)}$.
+\end{lemma}
+\src{\note{gauge_weight} \S2; proof complete here.}
+\begin{proof}
+By invariance of the Haar measure,
+$w(U_1^{-1}U_2)=\int f(U_1^{-1}V)f(U_2^{-1}V)\,\dd V$: substitute $V\to U_1^{-1}V$ in the definition of $w$ and use
+$(U_1^{-1}U_2)^{-1}U_1^{-1}V=U_2^{-1}V$. This is the inner
+product of the functions $V\mapsto f(U_i^{-1}V)$ in $L^2(\SU(2))$. Next,
+$\Tr(U_1^{-1}U_2)=\Tr(U_1^*U_2)$ is the inner product of the
+matrices $U_1,U_2$. Its powers are inner products of tensor powers, so
+\[
+ \ee^{\frac\beta2\Tr(U_1^*U_2)}=\sum_{j\ge0}\frac{(\beta/2)^j}{j!}
+ \ip{U_1^{\otimes j}}{U_2^{\otimes j}}
+\]
+is an inner product in the direct sum. The product of two inner products is the inner
+product of the tensor products. Continuity is clear for the second factor. For the first it is
+continuity of translation in $L^2$.
+\end{proof}
+
+Our weight is of this form with
+$f(U)=\exp\bigl[-1/(1-240^2(2-\Tr U))\bigr]$, extended by zero. If
+$w(U)\ne0$, there is $V$ with $\norm{V-1}$ and $\norm{U^{-1}V-1}$ below $1/240$, since
+$\norm{V-1}^2=2-\Tr V$ in the operator norm of $\SU(2)$; so
+$\norm{U-1}<1/120$. This is the plaquette cap of Chapter~\ref{ch:lattice}. The
+cap and positivity hold together, which would fail for a sharp cut-off
+function.
+
+\subsection{The comparison integral}
+
+Let $H=H(U)$ be the Wilson kernel of Chapter~\ref{ch:lattice}, on the same mesh, antiperiodic on all
+axes. By Proposition~\ref{prop:ch3-fock} the overlap Pfaffian is an expectation between two Fock
+states. One is the filled band of a constant matrix, $\Omega_+$. The other is the state
+that fills the positive band of $H(U)$, with projection $\Pi=\frac12(1+\sign H)$. The second is not
+local in time. Replace it by the result of a finite heat flow applied to a product state,
+\begin{equation}\label{eq:ch9-heatstate}
+ \Gamma(\ee^{uH(U)})\,\mathcal P,\qquad u=b_N ,
+\end{equation}
+where $\mathcal P$ is a product over sites of pair states and $\Gamma(T)$ is the action of
+$T$ on the exterior algebra. For $u\to\infty$ it converges, up to a factor, to the filled state. For finite
+$u$ it is the exponential of a nearest neighbour quadratic form. The comparison integral is
+\begin{equation}\label{eq:ch9-comp}
+ \widetilde{\mathcal N}(F)=\int\prod_b\dd U_b\ \prod_pW_\beta(U_p)\
+ \bigl\langle\Omega_+,\,A(F)\,\ee^{mB}\,\Gamma(\ee^{uH(U)})\,\mathcal P\bigr\rangle .
+\end{equation}
+$A(F)$ is the operator of the word, with the centred gluino operators
+$X$, $B=-\frac12X^{T}CX$ is a mass term, and $m$ is a real number to be chosen
+later.
+
+\begin{proposition}\label{prop:ch9-comp}
+For words $F,G$ in the open positive half,
+$\widetilde{\mathcal N}((\Theta F)G)$ is a positive semidefinite sesquilinear form. This
+holds for every real $m$, $u\ge0$ and $\beta\ge0$, and at every finite lattice.
+\end{proposition}
+\src{\note{gram_plane_dec25}, adapted from the method of \nov{Lemma 125.1}; proof given in
+full up to the sign computations of its \S2 quoted in \eqref{eq:ch9-split}.}
+
+\begin{external}\label{inp:ch9-nov}
+In the November manuscript an auxiliary integral of the form \eqref{eq:ch9-comp}, with
+auxiliary time slices and the operator $\Gamma(\ee^{uH_W})$ for a complex chiral field, is written as a limit of
+Gram forms \nov{Lemma 125.1}. A comparison of the physical
+and the auxiliary normalized density has an error of the form
+$C\exp(C'M^4-(\log2)J)$, with $M$ the period and $J$ the number of common steps
+\nov{Lemma 125.2}. Together they give positivity of the limit functional for even
+insertions, at a distance from the plane \nov{Proposition 125.3}.
+\end{external}
+
+We need more than this: a Majorana field, odd words, and four antiperiodic axes. For this
+reason the proof is written out.
+
+\begin{proof}[Proof of Proposition~\ref{prop:ch9-comp}]
+\emph{1. The reflection on Fock space.} Let the time axis be the fourth and let
+$R=\gamma_4\Gamma$ (with $\Gamma=\gamma_5$) combined with the site reflection. In the time frame $R$ is
+real, $R^T=-R$, $R^2=-1$. Let $\Theta_p$ be the antilinear multiplicative map
+\begin{equation}\label{eq:ch9-theta}
+ \Theta_pa^\dagger(v)=-\ii\,a(Rv),\qquad\Theta_pa(v)=\ii\,a^\dagger(Rv),
+\end{equation}
+which also conjugates coefficients and reflects links. It keeps the order of
+products, while $\Theta$ reverses it. For $k$ gluinos reversal costs
+$(-1)^{k(k-1)/2}$, and the operators $\ii X$ of the word give $\ii^k$. So
+\[
+ A(\Theta F)=\ii^k(-1)^{k(k-1)/2}\,\Theta_pA(F)=\ii^{\,k\bmod2}\,\Theta_pA(F).
+\]
+The last equality is checked on $k\bmod4$: the values are $1,\ii,1,\ii$. Accordingly, for two
+operators $Y,Z$ of the positive half with common parity $q\in\{0,1\}$ put
+\begin{equation}\label{eq:ch9-bracket}
+ [Y,Z]_q=\ii^q(\Theta_pY)Z,\qquad\text{then}\qquad
+ [Y,Z]_q\,[Y',Z']_{q'}=[YY',ZZ']_{(q+q')\bmod2}.
+\end{equation}
+Indeed moving $Z$ through $\Theta_pY'$ costs $(-1)^{qq'}$, and
+$\ii^{q+q'}(-1)^{qq'}=\ii^{(q+q')\bmod2}$ in all four cases.
+
+\emph{2. Crossing links.} The word, $\Omega_+$ and $\mathcal P$ are invariant under
+gauge transformations. On each line in the time direction choose the
+gauge transformation at the site just below each of the two planes so that the two crossing links are $1$. These sites are
+different for the two planes. By invariance of the Haar measure the crossing links drop out of the integrand. The holonomy is still
+present in the remaining time links.
+
+\emph{3. The generator.} Let $A_+$ be the second quantised part of $H$ with both sites in the
+positive half and $A_-$ that of the negative half. Then $A_-=\Theta_pA_+$. The rest of $H$
+consists of hops through the two planes. The matrix from the positive to the negative side is
+$-\Gamma\frac{1-\gamma_4}2$ at the plane $b=0$. At the plane $b=1$ the hop crosses the
+seam, and the antiperiodic sign makes it $+\Gamma\frac{1+\gamma_4}2$. On the other hand
+\begin{equation}\label{eq:ch9-split}
+ R\,\tfrac{1-\gamma_4}2=\Gamma\,\tfrac{1-\gamma_4}2,\qquad
+ R\,\tfrac{1+\gamma_4}2=-\Gamma\,\tfrac{1+\gamma_4}2 .
+\end{equation}
+These follow from $\gamma_4\Gamma=-\Gamma\gamma_4$. From
+\eqref{eq:ch9-theta} one gets, using that $\ip{Rv}{v}=0$ between different halves,
+\[
+ [a(v),a(v)]_1+[a^\dagger(v),a^\dagger(v)]_1=-a^\dagger(Rv)a(v)-a^\dagger(v)a(Rv).
+\]
+Sum this over $v=\frac{1\mp\gamma_4}2e_\lambda$, with $e_\lambda$ the basis at the boundary row of
+the plane $b=0,1$, and call the sum $C_b$. By \eqref{eq:ch9-split}
+\begin{equation}\label{eq:ch9-gen}
+ \dd\Gamma(H)=A_-+A_++C_0+C_1 .
+\end{equation}
+With a periodic seam the sign of $C_1$ would be negative. This proof therefore needs the antiperiodic condition
+in the reflected direction.
+
+\emph{4. The states and the mass.} With a pair operator $Y_+$ on the positive sites,
+$\mathcal P=\ee^{\Theta_pY_+}\ee^{Y_+}\Omega_+$. Similarly
+$B=\Theta_pB_++B_+$. The state $\Omega_+$ is a product state of the two halves, and
+$\langle\Theta_pY\rangle=\overline{\langle Y\rangle}$. Expectations of odd operators of one half vanish.
+
+\emph{5. Trotter formula.} Put $r=u/l$. By \eqref{eq:ch9-gen}
+\[
+ \Gamma(\ee^{uH})=\bigl[\ee^{rA_-}\ee^{rA_+}(1+rC_0)(1+rC_1)\bigr]^l+O(l^{-1}),
+\]
+because one factor has error $\le Cr^2$, and $l$ factors give $Clr^2$, uniformly on the compact space of links. Expand
+the product over the channels. Each channel is a bracket $[Y,Y]_1$ with the coefficient $r$,
+which we write as $[\sqrt rY,\sqrt rY]_1$. All other factors are brackets
+$[\,\cdot\,,\,\cdot\,]_0$, and the word itself gives $[A(F),A(G)]_q$ by step 1. By
+\eqref{eq:ch9-bracket} the whole operator is, for each string $\alpha$ of channels, a single bracket
+$[Y_\alpha[F],Y_\alpha[G]]_{q'}$. Its expectation is zero if $q'=1$ and
+$\overline{\langle Y_\alpha[F]\rangle}\,\langle Y_\alpha[G]\rangle$ if
+$q'=0$.
+
+\emph{6. Crossing plaquettes.} After step 2 a plaquette through a plane has the
+weight $W_\beta(U_-^{-1}U_+)$, where $U_\pm$ are its links parallel to the plane on the two
+sides. By Lemma~\ref{lem:ch9-gauge} it is $\ip{\psi(U_-)}{\psi(U_+)}$.
+
+\emph{7. Conclusion.} Multiply $\langle Y_\alpha[F]\rangle$ by the weights of the plaquettes
+of the positive half and by $\bigotimes\psi(U_+)$ over all crossing plaquettes, and
+integrate over the links of the positive half. This defines a vector $K_l[F]_\alpha$ in a
+Hilbert space. The integral over the other half gives the vector for the reflected
+word. Thus
+\begin{equation}\label{eq:ch9-gram}
+ \widetilde{\mathcal N}((\Theta F)G)=\lim_{l\to\infty}\sum_\alpha
+ \ip{K_l[F]_\alpha}{K_l[G]_\alpha}.
+\end{equation}
+Words of opposite parity pair to zero on both sides. For $F=G$ every term is
+nonnegative.
+\end{proof}
+
+\subsection{The heat state is close to the overlap state}
+
+\begin{lemma}\label{lem:ch9-heat}
+Let $\Pi$ be the spectral projection of $H$ and $\Psi_\Pi$ the normalized filled state in
+Proposition~\ref{prop:ch3-fock}. Then
+\begin{equation}\label{eq:ch9-heat}
+ \Gamma(\ee^{uH})\mathcal P=\ee^{\frac u2\Tr\abs H}\,\ee^{D_u}\,\Psi_\Pi ,
+\end{equation}
+where $D_u$ is quadratic with coefficients built from $\ee^{-2u\abs H}$, and is bounded by
+$C\ee^{-cu}$ in the norm with exponential weights, on the set of admissible links.
+\end{lemma}
+\src{\note{gram_heat_dec25}.}
+\begin{proof}[Proof (main steps)]
+$H$ is Hermitian with $\Tr H=0$ and has the symmetry that pairs the state with itself. In an eigenbasis adapted to
+the pairing, $\Gamma(\ee^{uH})$ multiplies the occupied pairs by
+$\ee^{u\abs\lambda}$ and the others by $\ee^{-u\abs\lambda}$. Factoring out the larger number
+leaves relative weights $\ee^{-2u\abs\lambda}$ and the product $\ee^{u\Tr(H\Pi)}$,
+with $\Tr(H\Pi)=\frac12\Tr\abs H$. By the gap $H^2\ge\frac12$ of Proposition~\ref{prop:gap} the
+weights are at most $\ee^{-\sqrt2u}$. Locality uses
+$T=1-H^2/256$. From $\frac12\le H^2\le169$ we get $0\le T\le\frac{511}{512}$, and
+$\ee^{-2u\abs H}=\ee^{-32u\sqrt{1-T}}$ has a power series in $T$ of convergence radius one. Each power
+of $T$ is a finite range operator. Evaluating on a circle $\abs z=q_2<1$ gives the
+gain $\ee^{-32u\sqrt{1-q_2}}$ times a series that converges in the weighted norm.
+\end{proof}
+
+With $u=b_N\ge(\log x_N)^2$ the error is smaller than any power of $x_N$. The factor
+$\ee^{\frac u2\Tr\abs H}$ is a gauge invariant functional of the links. It is short range up
+to exponentially small terms, and its first variation at the
+trivial connection vanishes. After the constant is removed it is a regular term in the action. Hence the comparison integral starts at level
+$N$ in the domain of the trajectory theorem, with
+\begin{equation}\label{eq:ch9-start}
+ \norm{\text{difference of regular parts}}\le x_N^{-1}S_N^{K_0},\qquad
+ \norm{\text{difference of exceptional parts}}\le\ee^{-cS_N^2} .
+\end{equation}
+
+\subsection{Two trajectories with the same end point}\label{sec:ch9-two}
+
+The two integrals have different actions at level $N$. We tune the bare coupling $\beta$ and the mass $m$ of
+the comparison integral so that both have the same terminal coupling and no
+growing mass. The physical integral is not changed: its
+bare mass is exactly zero.
+
+\emph{Why a mass is needed.} The physical integral has the discrete chiral symmetry of
+Theorem~\ref{thm:nomass}, which forbids a mass term. The heat state breaks it. Let $v_s$ be the
+coefficient of the mass term at level $s$, in units $h_s^2$. In one step
+\[
+ v_s=\lambda_sv_{s+1}+(\text{small}),\qquad
+ \lambda_s=L_{s+1}\Bigl(\frac{h_s}{h_{s+1}}\Bigr)^2\in\bigl[\tfrac14L_{s+1},L_{s+1}\bigr].
+\]
+It grows when $s$ decreases. So we solve it backwards, as in
+Chapter~\ref{ch:schedule}:
+$v_0=0$, $v_{s+1}=\lambda_s^{-1}(v_s-\dots)$. This converges, and the bare mass $m=v_N/h_N^2$ is an output.
+
+\begin{proposition}\label{prop:ch9-two}
+Let $w_s=x_{s+1}^{-1/2}t_s$ and
+$\mathcal W_s=w_s+2^{-(N-s)}x_N^{-1}S_N^{K}$, $K=K(J_N)$. Then
+\begin{equation}\label{eq:ch9-allow}
+ w_s\le\mathcal W_s\le2x_s^{-7/8},\qquad\tfrac12\le\mathcal W_{s+1}/\mathcal W_s\le2 .
+\end{equation}
+There are $\beta$ and $m$ such that the comparison integral has a trajectory on all levels
+$0\le s\le N$ with regular part of size $\mathcal W_s$, exceptional part as in
+Theorem~\ref{thm:trajectory} and the same terminal coupling as the physical one. At
+level $s$ the normalized distance $e_s$ of the two trajectories satisfies
+$e_s\le4\cdot2^{-(N-s)}$.
+\end{proposition}
+\src{\note{schedule_reflection_dec26} \S\S2--3; the one-step
+estimates with a mass coordinate are cited, the combination is given.}
+\begin{proof}[Proof (main inequalities)]
+\eqref{eq:ch9-allow}: $S_N^{K}\le x_N^{1/8}$ by the choice of the starting coupling. The first term changes by a factor
+between $\frac12$ and $1$ per level, the second doubles.
+
+Let $E_s$, $K_s$, $v_s$, $\beta_s$ be the regular part without its mass coordinate, the exceptional
+part, the mass coordinate and the coupling of the comparison trajectory, and let $c_s$ be the
+reference value of the coupling. Measure them by
+\begin{equation}\label{eq:ch9-e}
+ \frac{\norm{E_s}}{\mathcal W_s},\qquad \frac{\norm{K_s}}{\mathcal W_s},\qquad
+ \frac{A_{J_s}L_s\abs{v_s}}{\mathcal W_s}\ (s\ge1),\qquad \frac{\abs{\beta_s-c_s}}{r_s},\qquad
+ r_s=\frac{x_s}{(1+\log x_s)^{30}} ,
+\end{equation}
+with constants $A_j\ge1$. Let $e_s$ be the largest of the four differences between the two
+trajectories. The equations are solved simultaneously on all levels: $E$, $K$ are
+propagated from level $N$ downwards, $v$ and $\beta$ from level $0$ upwards. This is a map on
+the unit ball of the maximum norm. The one-step estimates say, for data of size at most two in these units and
+$j=J_{s+1}$, $L=L_{s+1}$:
+\begin{itemize}
+\item The new $E_s$ has size at most $C_j(1/L+4/A_j)$, since by Theorem~\ref{thm:nomass} the
+mass is the only new coordinate that does not contract. The new $K_s$ is as small as we like.
+\item The first derivatives of the new $v_s$ with respect to the other coordinates at the trivial point vanish, by
+colour and because the projections act on both legs. With $\lambda_s\ge L/4$ and
+\eqref{eq:ch9-allow}, the new $v_{s+1}$ has size at most
+\[
+ \frac{16A_j}{A_{J_s}L_s}+\frac{8C_j(A_j+1)}{L} .
+\]
+\item The increments of the coupling are bounded by $C_j\mathcal W_s/t_s^2\le C_j/S_s+C_j2^{-(N-s)}x_s^{1/8}$, and their
+sum over the levels below $l$ is at most $r_l/64$.
+\end{itemize}
+Choose first $A_j$ with $4C_j/A_j<1/256$ and then $L(j)$, so that every other quotient is
+below $1/256$; the transitions $J_s\to J_s+1$ are included by using $\max(A_i,A_{i+1})$. Then
+all outputs are at most $\frac1{64}$, apart from the prescribed terminal shift of
+the coupling, which costs at most $\frac1{40}$. By Cauchy estimates the map is a contraction, and there is a
+fixed point. The physical trajectory solves the same equations with $v_s=0$ and with another
+input at level $N$.
+
+For the distance use the norm $\sup_s2^{N-s}e_s$. Away from the first input the two
+trajectories satisfy the same equations, a change of one level costs at most a factor $2$, and so the contraction constant is at
+most $\frac1{32}$. The two levels $N,N-1$, where the inputs differ, contribute at
+most $4$ because $e_s\le2$ always. Hence $\sup_s2^{N-s}e_s\le4$.
+\end{proof}
+
+\subsection{Division and the end of the proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rp}, time axis]
+Let $t$ be a fixed level. The two unnormalized densities of level $t$, with their scalars
+removed, differ in relative size by $C_tV_te_t\exp(C_tV_t)$. The
+physical denominator is at least $\exp(-C_tV_t)$ by \eqref{eq:ch9-vac}. For large $N$ the
+difference is less than half of it, so the comparison integral is positive too, and
+\begin{equation}\label{eq:ch9-div}
+ \Bigl\lVert\frac{\cH_t}{Z}-\frac{\widetilde\cH_t}{\widetilde{\mathcal N}(1)}\Bigr\rVert_\infty
+ \le C_{d,t}\,2^{-(N-t)} .
+\end{equation}
+Here $\cH_t$, $\widetilde\cH_t$ are the densities without insertions. The conditional integrals below the
+level $t$ also differ in the two theories, through the couplings and wave factors. These
+are finitely many, their differences are at most $C_t2^{-(N-t)}$ as well, and the kernels are Lipschitz in them.
+
+Insert the renormalized words $(\Theta F_i)F_l$ at the level $t$, with the \emph{same}
+coefficients in both integrals, the physical ones. By \eqref{eq:ch9-density} the physical
+correlation changes by at most $C_dM_{0,t-1}^{-1/20}$. By \eqref{eq:ch9-div} the
+correlation in the comparison integral differs by $C_{d,t}2^{-(N-t)}$. This is \eqref{eq:ch9-rperr},
+if the matrix of the comparison integral is positive semidefinite.
+
+\emph{Factorization.} The insertion at level $t$ has to be expressed at level $N$, where
+Proposition~\ref{prop:ch9-comp} applies. Let $\mathcal D$ be the exact
+conditional integral from $t$ to $N$ applied to insertions. If the two insertions are far enough
+from the planes, their substitutions use disjoint sets of independent choices, and
+\begin{equation}\label{eq:ch9-factor}
+ \mathcal D\bigl((\Theta F)G\bigr)=(\Theta\mathcal DF)\,(\mathcal DG),\qquad
+ \mathcal DF,\ \mathcal DG\ \text{in the open positive half}.
+\end{equation}
+The margin at level $l$ is $B_l=8b_l$ lattice units. One step multiplies distances by
+$L_{l+1}$ and uses at most $b_l$ coarse units, so the condition is
+$L_{l+1}(B_l-b_l)\ge B_{l+1}+2$, which holds as $b_{l+1}\le2b_l$ and
+$L_{l+1}\ge3$ is large. The physical margin
+$B_ta_t$ tends to zero as $t\to\infty$. Any fixed support in the open half
+satisfies it for large $t$. No counterterm joins the two halves, by
+Theorem~\ref{thm:products}(a). Reflected words have reflected counterterms, as the
+readings are equivariant and the reflection planes $(k+\frac12)a_0$ are symmetry planes of
+the lattices of all levels.
+
+The identity \eqref{eq:ch9-factor}, before division by the partition function, turns the matrix of
+the comparison integral into $\widetilde{\mathcal N}((\Theta\mathcal DF_i)(\mathcal DF_l))$, up
+to the common positive factor. It is positive semidefinite by
+Proposition~\ref{prop:ch9-comp}.
+\end{proof}
+
+\begin{proof}[The other three axes]
+Let $\mu$ be a spatial axis. Take the signed permutation of the axes that exchanges $\mu$ and the time axis and
+reverses one further axis, about a point whose coordinates are half-integer multiples of $a_0$. It is a proper
+rotation of determinant one, so it lifts to the spin group. It preserves the lattices, the Wilson kernel,
+the overlap operator, the gauge weight and the block laws. It
+also preserves the boundary condition, \emph{because the gluino is antiperiodic on all four
+axes}. So it is an exact symmetry of $\omega_{d,N}$ up to the action on the fields, which
+is the same finite dimensional one on both sides. It maps admissible planes of axis
+$\mu$ to admissible planes of the time axis. Positivity is carried over.
+\end{proof}
+
+\begin{remark}\label{rem:ch9-periodic}
+The proof does not cover an axis with a periodic gluino. For the free
+Majorana field at trivial holonomy positivity is even false there. With
+$O$ a normal ordered charged bilinear and $S$ the free propagator, the word
+$F=O(\frac d4,0)-O(\frac d4,x_0)$ has $\langle(\Theta F)F\rangle=-2c\,\abs{S(\frac d2,x_0)}^2<0$ for
+suitable $x_0$, because $S(\frac d2,0)=0$ for an odd periodic function
+(\note{antiperiodic_volume_dec25}, eq.~(9)). This does not decide the interacting case, where one averages over holonomies.
+We avoid the question by taking all four axes antiperiodic. The price is that in a
+trace interpretation the partition function is that of a thermal ensemble, not an
+index.
+\end{remark}
+
+\section{Infinite volume}\label{sec:ch9-volume}
+
+\begin{theorem}[Infinite volume]\label{thm:volume}
+There is a subsequence of the selected periods such that
+$\omega(F)=\lim_{d\to\infty}\omega_d(F)$ exists for every word $F$ with compactly supported smooth
+test functions on $\R^4$. After the local change of the scalar contacts in
+Section~\ref{sec:ch9-trans} the functional has the following properties.
+\begin{enumerate}[label=(\alph*)]
+\item (Bounds.) For $p$ fields of weight at most $\Delta$ let
+$D=\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$ and $r=(D+5+\lceil\Delta\rceil)p+2$. The functional
+extends to test functions $\Phi$ of the $p$ points jointly and is bounded on each
+compact set by $C\,\norm{\Phi}_{C^r}$. It is a tempered distribution, coinciding points included.
+\item (Translations.) $\omega(T_vF)=\omega(F)$ for all $v\in\R^4$.
+\item (Symmetry.) $\omega$ is covariant under proper signed permutations of the
+axes, graded symmetric, normalized, and
+$\omega(\Theta F)=\overline{\omega(F)}$.
+\item (Positivity.) $\sum\bar c_ic_l\,\omega((\Theta F_i)F_l)\ge0$ for every hyperplane orthogonal
+to a coordinate axis, for words supported in one open half space.
+\end{enumerate}
+\end{theorem}
+\src{\note{schedule_limits_dec26} \S\S3--4, \note{antiperiodic_volume_dec25},
+\note{schedule_translations_dec26}. The chessboard argument is complete here; the uniform bound
+\eqref{eq:ch9-filled} is given with its main inequalities.}
+
+We do not claim uniqueness of the limit, clustering, or a mass gap. Rotations are the
+subject of Chapter~\ref{ch:stress}.
+
+\subsection{The chessboard inequality}
+
+Divide the torus into $M^4$ cubic cells of side $\ell=d/M$, $M$ even, whose faces lie on admissible
+planes. For $\ell=3^k2^{-q}$ with $1\le q\le5$ this is possible: $\ell/a_0$ is an integer and
+$M=2^q3^{i-k}$ is even. Let $A_c$ be a word supported in the open cell $c$. For
+cells $c,c'$ let $A_c^{(c')}$ be the image of $A_c$ in the cell $c'$ under
+reflections in the faces.
+
+\emph{The image is well defined up to a sign.} On one axis the reflections in the two faces of
+a cell generate the translations by $2\ell$. A single reflection changes the parity of the
+index of the cell. Since $M$ is even, no product of an odd number of reflections maps a cell to
+itself, and an even product that does so is a translation by a multiple of $d$. A translation by $d$ gives a sign on odd words.
+Reflections in perpendicular planes commute up to a sign on spinors. As $\Theta$ reverses the
+order of fields and is antilinear, images are understood with
+conjugated coefficients after an odd number of reflections. All these signs disappear in
+absolute values.
+
+\begin{proposition}[Chessboard]\label{prop:ch9-chess}
+For words $A_c$ of definite parity,
+\begin{equation}\label{eq:ch9-chess}
+ \Bigl|\omega_d\Bigl(\prod_cA_c\Bigr)\Bigr|\le
+ \prod_c\Bigl|\omega_d\Bigl(\prod_{c'}A_c^{(c')}\Bigr)\Bigr|^{1/M^4}.
+\end{equation}
+\end{proposition}
+\src{\note{antiperiodic_volume_dec25}, \note{schedule_limits_dec26} \S4;
+proof complete here.}
+\begin{proof}
+\emph{One axis.} Cut the torus into $M$ slabs $1,\dots,M$, in cyclic order. Let $B_1,\dots,B_n$ be
+finitely many words supported in one slab, and let $B_j^{(i)}$ be the image of $B_j$ in the slab
+$i$. For an assignment $a:\Z/M\to\{1,\dots,n\}$ put
+\[
+ \Phi(a)=\Bigl|\omega_d\Bigl(\prod_{i=1}^MB_{a(i)}^{(i)}\Bigr)\Bigr| .
+\]
+
+\emph{(i) Cauchy--Schwarz.} Let two opposite faces cut the circle in two arcs $I,I'$ of $M/2$ slabs.
+Let $a'$ be the assignment equal to $a$ on $I$ and to the mirror image of $a|_I$ on
+$I'$, and $a''$ the one built in the same way from $a|_{I'}$. Then
+\begin{equation}\label{eq:ch9-cs}
+ \Phi(a)^2\le\Phi(a')\,\Phi(a'').
+\end{equation}
+To see this write the product as $\pm(\Theta F)G$, where $G$ is the product over the slabs in
+$I$ and $F$ the reflection of the product over $I'$. Both are supported in
+the open half $I$. By Theorem~\ref{thm:rp} the form
+$(F,G)\mapsto\omega_d((\Theta F)G)$ is positive semidefinite, so
+$\abs{\omega_d((\Theta F)G)}^2\le\omega_d((\Theta F)F)\,\omega_d((\Theta G)G)$. If $F$ and
+$G$ have opposite parity the left side is zero. The two factors are
+$\Phi(a'')$ and $\Phi(a')$.
+
+\emph{(ii) Scaling.} Write $\bar\jmath$ for the constant assignment $j$. The claim for one axis is
+\begin{equation}\label{eq:ch9-oneaxis}
+ \Phi(a)\le\prod_{i=1}^M\Phi(\overline{a(i)})^{1/M}.
+\end{equation}
+Multiply $B_j$ by $\lambda_j>0$. Both sides scale by $\prod_i\lambda_{a(i)}$. If
+$\Phi(\bar\jmath)>0$ choose $\lambda_j$ so that $\Phi(\bar\jmath)=1$. If
+$\Phi(\bar\jmath)=0$ choose any $\lambda_j\geq 1$. It is then enough to show $\Phi(a)\le1$ for all
+$a$: this is \eqref{eq:ch9-oneaxis} if no constant value vanishes. If
+one does for some $j$ that occurs in $a$, then we get $\Phi(a)\le\lambda_j^{-m}\cdot C$ in the original scale, with $m\ge1$ the number of
+occurrences and $C$ independent of $\lambda_j$. As
+$\lambda_j\to\infty$, $\Phi(a)=0$.
+
+\emph{(iii) Maximisers.} There are finitely many assignments. Let $\mu=\max_a\Phi(a)$ and suppose
+$\mu>1$. By \eqref{eq:ch9-cs}, if $\Phi(a)=\mu$ then
+$\mu^2\le\Phi(a')\Phi(a'')\le\mu^2$, so $a'$ and $a''$ are maximisers too. Among the
+maximisers choose one with the longest run, i.e.\ a sequence of $k$ consecutive slabs with the
+same value $j$. If $k=M$ then $\mu=\Phi(\bar\jmath)\le1$, a contradiction. If
+$k\le M/2$, take the cut with one face at the end of the run, so that the arc $I$ contains
+the run and ends with it. Then $a'$ has a run of length at least $2k>k$. If
+$M/2<k<M$, take an arc $I$ inside the run. Then $a'$ is constant, with a run of
+length $M$. Both contradict the choice. Hence $\mu\le1$.
+
+\emph{Four axes.} Apply \eqref{eq:ch9-oneaxis} on the first axis with the slab words
+$\prod_{c:\,c_1=i}A_c$, moved to a common slab. Each factor is the value of a
+product in which the word in the cell $(c_1',c_2,c_3,c_4)$ is the image of
+$A_{(i,c_2,c_3,c_4)}$. Apply the inequality to this product on the second axis, and so
+on. After four steps each cell $c$ contributes the product of all images of $A_c$ with the
+exponent $M^{-4}$. The signs of reordering do not matter in absolute value.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.62,every node/.style={font=\small}]
+\foreach \i/\t in {0/2,1/1,2/1,3/3,4/2,5/3}{\draw (\i,0) rectangle +(1,1);\node at (\i+0.5,0.5){$\t$};}
+\draw[very thick] (3,-0.3)--(3,1.3);\draw[very thick] (0,-0.3)--(0,1.3);
+\node at (3,-0.75){$a$};
+\draw[-{Stealth}] (6.5,0.5)--(8.2,0.5);
+\foreach \i/\t in {0/2,1/1,2/1,3/1,4/1,5/2}{\draw (\i+8.7,0) rectangle +(1,1);\node at (\i+9.2,0.5){$\t$};}
+\draw[very thick] (11.7,-0.3)--(11.7,1.3);\draw[very thick] (8.7,-0.3)--(8.7,1.3);
+\node at (11.7,-0.75){$a'$};
+\end{tikzpicture}
+\caption{Step (iii) for $M=6$. The left arc of $a$ ends with a run of length two. Reflecting it
+in the thick face doubles the run.}\label{fig:ch9-chess}
+\end{figure}
+
+This argument uses only that $M$ is even, not that it is a power of two. This matters because the
+periods are powers of $3$.
+
+\subsection{A bound on the filled torus}
+
+The right side of \eqref{eq:ch9-chess} contains a word in every cell, that is a number of fields proportional to
+$M^4$. We need a bound with an exponential constant per cell. The theorem on products
+is not uniform in the number of fields. It is applied to each cell separately. Fields in
+different cells have disjoint supports and no contacts, and their connected parts decay by
+\eqref{eq:ch8-sep}.
+
+\begin{proposition}\label{prop:ch9-filled}
+Let each cell contain a word $A_c$ of at most $p$ fields of weight at most $\Delta$, supported at a distance
+$\ge\delta_0$ from the faces, and an auxiliary observation $Y_c$ of a fixed level $s$. Let the test functions and
+the vectors have norm one. Then there is $C=C(s,p,\Delta,\ell,\delta_0)$, independent of $d$, with
+\begin{equation}\label{eq:ch9-filled}
+ \Bigl|\omega_d\Bigl(\prod_cA_cY_c\Bigr)\Bigr|\le C^{M^4}\prod_c\norm{Y_c}_{L^1}.
+\end{equation}
+\end{proposition}
+\src{\note{schedule_limits_dec26} \S3, eqs.~(2)--(7).}
+\begin{proof}
+\emph{Weights for labels.} Let $l_0$ be the level above all reference levels
+$r_I$ with $\abs I\le p$. Put $\delta=\frac1{40p}$ and
+\begin{equation}\label{eq:ch9-radii}
+ \kappa_*=\max(\Delta-4,0)+4\delta,\qquad
+ \varrho_l=\varrho_*M_{0,\max(l,l_0)}^{-\kappa_*},\quad\varrho_*\le1 .
+\end{equation}
+(These label weights are written $\varrho_l$; they have nothing to do with the scale $\rho_s$ of
+Chapter~\ref{ch:fields}.) Weight each marked term with $\varrho_l$ per label, and let $g_l$ be the
+sum over all label sets $I$ within one cell that can occur at a given root. By
+\eqref{eq:ch8-pb} with $\varepsilon=(2\abs I-1)\delta$ and
+\[
+ w_I-4+(2\abs I-1)\delta\ \le\ \abs I\max(\Delta-4,0)+2\abs I\delta
+ =\abs I(\kappa_*-2\delta),
+\]
+each set contributes at most $C\varrho_*^{\abs I}M_{0,l}^{-2\delta\abs I}$. At a given root
+only the labels of a bounded number of cells occur, so $g_l\le C\varrho_*M_{0,l}^{-2\delta}$, uniformly
+in $d$. Label sets that meet several cells are at mutual distance $2\delta_0$, and by
+\eqref{eq:ch8-sep} their sum per root is
+$q_l\le C\varrho_*\exp(-c_0M_{0,l}^{19/20})$ for $l\ge l_0$; the sum over the numbers of cells is geometric.
+
+\emph{Marked terms as part of the activity.} The step maps a density whose terms have weight
+$g_{l+1}+q_{l+1}$ to one with the weights above, provided that these numbers times the entropy
+factor $p_l$ of \eqref{eq:ch8-join} are small. At high levels the powers $M_{0,l}^{-2\delta}$ and \eqref{eq:ch8-slow} do
+this. At the finitely many remaining levels a small $\varrho_*$ does it. The choice of
+$\varrho_*$ depends on $p,\Delta,\ell,\delta_0$, not on $d$.
+
+\emph{Scalars.} The scalars within a cell are summable over the levels by
+Lemma~\ref{lem:ch8-scalar}; per unit volume their sum is a constant. Those joining cells are bounded by
+$\sum_l d^4a_l^{-4}q_l\le C'd^4$. Together they give
+$\exp(C'd^4)$.
+
+\emph{Removing the weights.} The coefficient of the term which contains every label once
+is bounded by the majorant divided by the weights. There are at most $pM^4$ labels. At the end
+level $s$, or at $l_0$ if $s<l_0$, this and \eqref{eq:ch9-vac} give for the
+normalized density the bound
+\[
+ \varrho_{l_0}^{-pM^4}\ \exp\bigl(Cd^4+C_sV_s\bigr),
+\]
+with $\varrho_{l_0}$ replaced by $\varrho_{\max(s,l_0)}$ if $s>l_0$. As
+$d^4=\ell^4M^4$ and $V_s=(\ell/a_s)^4M^4$, this is $C^{M^4}$. Finally integrate against
+$\prod\abs{Y_c}$. At level $s$ the reference law of the variables read by the different
+cells is a product, so the integral is $\prod\norm{Y_c}_{L^1}$.
+\end{proof}
+
+\begin{corollary}\label{cor:ch9-uniform}
+Let $F$ be a word of at most $p$ fields supported in one cell, at distance $\ge\delta_0$ from the faces. Then for all
+selected $d\ge2\ell$
+\begin{equation}\label{eq:ch9-uniform}
+ \abs{\omega_d(FY)}\le C(s,p,\Delta,\ell,\delta_0)\,\norm Y_{L^1}\prod_i\abs{v_i}\,\norm{f_i}_{C^{D+1}} .
+\end{equation}
+\end{corollary}
+\src{\note{schedule_limits_dec26} eq.~(8).}
+\begin{proof}
+Put $FY$ in one cell and the unit in all others. The factors of the empty cells in
+\eqref{eq:ch9-chess} are $\omega_d(1)=1$. The remaining factor is at most
+$(C^{M^4}\norm Y_{L^1}^{M^4})^{1/M^4}$ by \eqref{eq:ch9-filled}. The norms of the test functions and vectors are
+restored by multilinearity. Images have the same norms up to a constant for each weight. A word without definite parity is a sum of two.
+\end{proof}
+
+The mechanism is worth a comment. The bound \eqref{eq:ch9-filled} is bad, of size $\ee^{Cd^4}$,
+like the reciprocal of the vacuum integral. The root of order $M^4$ makes
+it uniform. Only the lower bound \eqref{eq:ch9-vac} with a constant per unit volume is needed,
+no information on the infrared behaviour.
+
+\subsection{Extraction of the limit and joint test functions}
+
+\begin{proof}[Proof of Theorem~\ref{thm:volume}, existence and (a)]
+\emph{Existence.} Every compact set is contained in a cell with $q=1$ and large $k$, for a suitable
+position of the grid, which may be shifted by multiples of $a_0$. By \eqref{eq:ch9-uniform} the values $\omega_d(F)$ are bounded in $d$. Choose a
+countable dense set of test functions and bases of the $\cV_w$, and a diagonal subsequence of periods.
+Multilinearity and \eqref{eq:ch9-uniform} extend the convergence to all words, also with auxiliary
+observations.
+
+\emph{Joint test functions.} Let $\Phi$ be smooth on $(\R^4)^p$ with support in the $p$-fold
+product of a box. Extend it to a larger box and expand it in a Fourier series
+$\Phi=\sum_{n\in\Z^{4p}}\hat\Phi_n\,e_n$, multiplied by fixed cut-off functions of each point. The term $e_n$ is
+a product of functions of single points. By \eqref{eq:ch9-uniform}, with
+$D+1+\lceil\Delta\rceil$ derivatives as in Corollary~\ref{cor:ch8-deriv}, its value is at most
+$C(1+\abs n)^{p(D+1+\lceil\Delta\rceil)}$. Integration by parts gives
+$\abs{\hat\Phi_n}\le C(1+\abs n)^{-r}\norm\Phi_{C^r}$. Since
+\[
+ p(D+1+\lceil\Delta\rceil)-r=-4p-2 ,
+\]
+the series converges absolutely in $\Z^{4p}$. This defines $\omega$ on joint test functions with the bound
+stated.
+
+\emph{Growth.} Cover $(\R^4)^p$ by products of unit boxes. If the $p$ boxes are arbitrary translates, choose a cell size
+$\ell$ large compared with $p$ times the size of the boxes and their margins. On each axis at most $p$
+intervals must be avoided by the faces modulo $\ell$, so a grid offset in $a_0\Z$ exists such that no
+box meets a face. The boxes lie in at most $p$ cells. The chessboard inequality with these cells
+filled gives the same constant for all positions. With a partition of unity,
+\[
+ \abs{\omega(\Phi)}\le C\,\sup_{y,\,\abs\alpha\le r}(1+\abs y)^{4p+2}\,\abs{\partial^\alpha\Phi(y)} .
+\]
+So $\omega$ is a tempered distribution in the $p$ points.
+\end{proof}
+
+\subsection{All translations}\label{sec:ch9-trans}
+
+The construction distinguishes the lattice $a_0\Z^4$: the block hierarchy has an origin. The
+only place where this enters the correlations is the scalar subtraction of
+Lemma~\ref{lem:ch8-scalar}. We now see that a local change repairs it.
+
+Attach to each label an independent nilpotent parameter of the parity that makes the total even. The
+generating function $Z(f)$ of the normalized products is then a finite polynomial, and $Z(f)=1+\text{nilpotent}$. So
+$K(f)=\log Z(f)$ is a finite sum, the connected functions.
+
+\begin{proposition}\label{prop:ch9-trans}
+At cutoff $N$ let $P_N$ be the average over the $M_{0,N}^4$ translations by
+$a_N\Z^4\cap[0,a_0)^4$. Then $\overline Z=\exp(P_NK)$ differs from $Z$ by a factor
+$\ee^{\mathcal D}$, where each term of $\mathcal D$ is a scalar local contact on the full diagonal of its
+labels. The limit, first $N\to\infty$ and then $d\to\infty$, exists and is
+\begin{equation}\label{eq:ch9-avg}
+ \overline K(f)=a_0^{-4}\int_{[0,a_0)^4}K(T_vf)\,\dd v .
+\end{equation}
+It is invariant under all translations of $\R^4$.
+\end{proposition}
+\src{\note{schedule_translations_dec26} \S\S2--3; proof complete here.}
+\begin{proof}
+At cutoff $N$ write $Z(f)=\ee^{-C(f)}Z^{\mathrm{ns}}(f)$, with $C$ the sum of all scalar subtractions
+and $Z^{\mathrm{ns}}$ the integral without them. The bare stencils have the same coefficients at every site
+(Theorem~\ref{thm:products}) and the bare action is invariant under the lattice translations. Hence
+$Z^{\mathrm{ns}}(T_vf)=Z^{\mathrm{ns}}(f)$ for $v\in a_N\Z^4$. In other words $C+K$ is invariant
+under $a_N\Z^4$. Both $C$ and $K$ are invariant under $a_0\Z^4$, so $P_N$ is a well defined average over a finite group and
+$P_NC+P_NK=C+K$. Put
+\[
+ \mathcal D=C-P_NC=P_NK-K .
+\]
+From the first expression $\mathcal D$ is a sum of diagonal contacts. From the
+second $\ee^{\mathcal D}Z=\exp(P_NK)$. The prescription thus
+replaces $C$ by its average $P_NC$, another local subtraction.
+
+The functions $K_N$ are bounded and equicontinuous under translation of $f$, uniformly in
+$N$ at fixed $d$, by \eqref{eq:ch9-density}, and for the limits $K_d$ uniformly in $d$ by
+\eqref{eq:ch9-uniform}: a small translation changes $f$ little in $C^{D+1}$. So the sums $P_NK_N$
+converge to the integral \eqref{eq:ch9-avg} at fixed $d$, and then as $d\to\infty$. The integrand
+is periodic under $a_0\Z^4$, so the integral over a period is invariant under every shift. Differences of the kind $\overline K-K$ are limits of
+diagonal contacts and vanish unless all the supports of the labels have a common point.
+\end{proof}
+
+For products of fields at separated points nothing changes, apart from one-point functions, which are
+now constants times $\int f$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:volume}, (b)--(d)]
+(b) is Proposition~\ref{prop:ch9-trans}, since $\overline Z=\ee^{\overline K}$.
+
+(c) The signed permutations about admissible points, and the reflections, are exact symmetries for every $N$, as in the
+proof of Theorem~\ref{thm:rp}. They permute the translations in the average $P_N$. The adjoint identity
+is the statement that the form $\omega((\Theta F)G)$ is Hermitian, applied with the unit as one argument. For words not in one half space it follows from
+the reflection covariance and reality of the bare integral.
+
+(d) First take an admissible plane. The original $\omega$ is a limit of the $\omega_d$, and for $d$
+large the supports lie in the positive half torus. So Theorem~\ref{thm:rp} gives positivity
+for $\omega$. We transfer it to $\overline\omega$, the functional after averaging. Let $E_S$ be the coefficient of the label set $S$ in $\ee^{\mathcal D}$,
+$E_\emptyset=1$, and put
+\[
+ \mathcal AF_I=\sum_{S\subset I}\pm\,E_S\,F_{I\setminus S},
+\]
+with the sign of the permutation that moves the odd labels of $S$ to the front. Contacts vanish between labels on
+opposite sides of the plane, so $\ee^{\mathcal D}$ factorizes over the two half spaces. It is covariant under
+the reflection. Therefore
+\[
+ \overline\omega\bigl((\Theta F)G\bigr)=\omega\bigl((\Theta\mathcal AF)\,\mathcal AG\bigr),
+\]
+and the right side is a positive semidefinite form in the words. By translation invariance the plane may
+be moved to any real position. The four axes are treated alike by (c).
+\end{proof}
+
+\section{What has been reached}\label{sec:ch9-end}
+
+There is now a functional $\omega$ on products of all gauge invariant local polynomials in the curvature, the gluino and
+their derivatives on $\R^4$, coincident points included. It is tempered, translation
+invariant, covariant under the hypercubic rotations and reflection positive in the four coordinate
+directions. These properties already give the Hilbert space with $H\ge0$ (Chapter~\ref{ch:minkowski}). Full
+rotation invariance is a separate step (Chapter~\ref{ch:stress}). The following is not contained in the theorems above.
+\begin{itemize}
+\item The limits are along subsequences. Another subsequence could give another functional.
+\item All constants depend on the number of fields and on their weights.
+\item Positivity is proved for coordinate hyperplanes only. Oblique planes need the rotations.
+\item Nothing is said about clustering or the spectrum.
+\item At a finite cutoff the physical integral is only approximately reflection positive, with the error
+\eqref{eq:ch9-rperr}.
+\item The estimates rest on the results of
+Chapters~\ref{ch:onestep}--\ref{ch:schedule}, and with them on the inputs from the November manuscript listed there.
+\end{itemize}

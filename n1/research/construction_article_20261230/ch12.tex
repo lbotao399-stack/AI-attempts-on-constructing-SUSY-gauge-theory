@@ -1,0 +1,472 @@
+\chapter{The supercurrent}\label{ch:current}
+
+The lattice breaks supersymmetry. Two things must be shown about this breaking. First, it must be a \emph{local} field, so that
+its size can be read from its dimension. Second, every local field of the dimensions that matter must be either a total
+derivative or an equation of motion. Then the breaking can be absorbed: a change of one coefficient that tends to zero, and a
+mixing of two currents, are enough, and a conserved spinor current remains. This chapter carries out this program.
+
+The order is as follows. Section~\ref{sec:ch12-identity} derives the exact lattice identity. Section~\ref{sec:ch12-parts}
+splits the breaking into six parts and says why each of them is small near the trivial gauge field.
+Section~\ref{sec:ch12-class} classifies the local fields that can occur. This is pure algebra, and it is done in full.
+Section~\ref{sec:ch12-transport} follows the breaking through the levels and proves Theorem~\ref{thm:breaking}.
+Section~\ref{sec:ch12-current} constructs the current and proves Theorem~\ref{thm:current}.
+
+\begin{convention}\label{conv:ch12-rows}
+Repeated indices are summed over their full range $1,\dots,4$. The $\gamma_\mu$ are Hermitian, and
+$\gamma_\mu^T=-C\gamma_\mu C^{-1}$, $C^T=-C$. The colour generators are $T_a=-\ii\sigma_a/2$, and $v\cdot w=\sum_av^aw^a$ is the
+colour product. $F_{\mu\nu}(o)=F^a_{\mu\nu}(o)T_a$ is the average over the four plaquettes at $o$ in the plane $\mu\nu$ (the
+clover), $F^a_{\nu\mu}=-F^a_{\mu\nu}$, and
+\[
+   \gamma(F)=\tfrac12\sum_{\rho,\sigma}F_{\rho\sigma}\gamma_\rho\gamma_\sigma ,\qquad
+   \nabla^c_\mu=\tfrac12(\tau_\mu-\tau_\mu^\dagger),\qquad K=\sum_\mu\gamma_\mu\nabla^c_\mu .
+\]
+Here $\tau_\mu$ is the shift by one site with parallel transport, and $\partial^c_\mu$ is the central difference without
+transport. $h$ is the slot weight and $t_N$ the size of a normalized curvature at the bare level. We write $a_N,h,t_N$ for the
+bare level $N$ and drop the index of $h$. $W$ is a product of fields; $f\in C_c^\infty(\R^4)$ is a real test function; $\delta_0>0$ is the distance between
+$\supp f$ and the supports of $W$.
+\end{convention}
+
+\section{The exact lattice identity}\label{sec:ch12-identity}
+
+\paragraph{The variation.} Let $\xi$ be a commuting four-component spinor function on the sites with the seam signs of the
+gluino. Define the odd derivation
+\begin{equation}\label{eq:ch12-Q}
+ \delta_\xi U_{o,\mu}=v^a_{o,\mu}T_aU_{o,\mu},\quad
+ v^a_{o,\mu}=\frac g2\Big[\lambda^{aT}_oC\gamma_\mu\xi_o+(\Ad U_{o,\mu})^{ab}\lambda^{bT}_{o+\mu}C\gamma_\mu\xi_{o+\mu}\Big],\quad
+ \delta_\xi\lambda^a_o=\frac2g\,\gamma(F^a_o)\,\xi_o .
+\end{equation}
+These are the usual transformations of the vector multiplet, written with links. The factor $2$ in the last formula belongs to
+the normalization of $D$: at small momentum $D(p)=\frac{\ii}2\sum_\mu\gamma_\mu p_\mu+O(p^2)$, that is $2D\approx K$. The
+product of Haar measure and Berezin measure is invariant to first order. Indeed the shift of $\lambda$ does not depend on
+$\lambda$. In $v_{o,\mu}$ the first term does not depend on $U_{o,\mu}$, and for the second the divergence contains
+$\sum_a(\mathrm{ad}\,T_a)_{ab}=\sum_a\epsilon_{aab}$ up to a sign, which is zero.
+
+\paragraph{Gauge force and equations of motion.} Let $X_{e,a}$ be the derivative along $U_e\mapsto\ee^{sT_a}U_e$. The two links of
+direction $\nu$ at the site $o$ give the operator
+\[
+  \mathcal X^a_\nu(o)=X_{(o,\nu),a}+(\Ad U^{-1}_{o-\nu,\nu})^{ab}X_{(o-\nu,\nu),b},\qquad
+  E^a_\nu(o)=\frac{g^2}2\,\mathcal X_\nu^a(o)\log\prod_p\ee^{\frac\beta2\Tr U_p}w(U_p).
+\]
+$E_\nu$ is the full gauge force, with the factor $w$. It is used only inside the integral, where the product of the weight and
+$E_\nu$ is a smooth function on the whole group that vanishes outside the admitted set. The two \emph{field-equation rows} are the
+spinors
+\begin{align}
+  \mathcal E_1(o)&=2\,\gamma(F(o))\cdot(D\lambda)(o),\label{eq:ch12-E1}\\
+  \mathcal E_2(o)&=\sum_{\nu}\gamma_\nu\lambda^a(o)\Big[E^a_\nu(o)+\frac{g^2}4\,\lambda^TC\,(\mathcal X^a_\nu(o)D)\,\lambda\Big].\label{eq:ch12-E2}
+\end{align}
+The first is the equation of motion of the gluino contracted with the curvature. The second is the equation of motion of the gauge
+field contracted with the gluino; its second term is the colour current of the gluino, with the full nonlocal derivative of the
+overlap operator. Put
+\begin{equation}\label{eq:ch12-S}
+   S_\mu(o)=\gamma(F(o))\,\gamma_\mu\cdot\lambda(o),\qquad T_\mu(o)=\sum_\nu F_{\mu\nu}(o)\cdot\gamma_\nu\lambda(o).
+\end{equation}
+
+\begin{proposition}\label{prop:ch12-ward}
+Let $b(o)=\mathcal E_1(o)-\mathcal E_2(o)-\sum_\mu\partial^c_\mu S_\mu(o)$. For every polynomial $O$ in $\lambda$ with smooth
+coefficients in the links
+\begin{equation}\label{eq:ch12-ward}
+   -\sum_{o,\mu}(\partial^c_\mu\xi_o)^TC\,\omega_{d,N}\big(S_\mu(o)O\big)=g\,\omega_{d,N}(\delta_\xi O)-\sum_o\xi_o^TC\,\omega_{d,N}\big(b(o)O\big).
+\end{equation}
+\end{proposition}
+\src{proved here; the identity is (19) of \note{ward20_current_and_defect}.}
+
+\begin{proof}
+The density is $\ee^{-\mathcal S}$ with $\mathcal S=-\log\prod_p\ee^{\frac\beta2\Tr U_p}w(U_p)-\frac12\lambda^TCD\lambda$. By
+invariance of the measure $\omega(\delta_\xi O)=\omega((\delta_\xi\mathcal S)O)$. We compute $\delta_\xi\mathcal S$.
+
+\emph{Gauge part.} Collect in $\sum_{o,\mu}v^a_{o,\mu}X_{(o,\mu),a}$ the terms with $\xi_o$. They are
+$\frac g2\sum_\nu(\lambda_o^{aT}C\gamma_\nu\xi_o)\mathcal X^a_\nu(o)$. For an odd $\lambda$ and a commuting $\xi$ one has
+$\lambda^TC\gamma_\nu\xi=\xi^T\gamma_\nu^TC^T\lambda=\xi^TC\gamma_\nu\lambda$. So the gauge part is
+$-\frac1g\sum_o\xi_o^TC\gamma_\nu E^a_\nu(o)\lambda^a_o$.
+
+\emph{Gluino part.} From $\gamma_\mu^T=-C\gamma_\mu C^{-1}$ we get $\gamma(F)^TC=-C\gamma(F)$. Hence the variation of
+$\lambda$ gives
+$-(\delta_\xi\lambda)^TCD\lambda=\frac2g\sum_o\xi_o^TC\gamma(F(o))\cdot(D\lambda)(o)$. The variation of $D$ gives
+$+\frac12\lambda^TC(\delta_\xi D)\lambda$; moving the odd $v$ to the left past one $\lambda$ gives
+$-\frac12\sum v^a\,\lambda^TC(X_aD)\lambda=-\frac g4\sum_{o,\nu}\xi_o^TC\gamma_\nu\lambda^a_o\,[\lambda^TC(\mathcal X_\nu^a(o)D)\lambda]$.
+
+The sum is $\delta_\xi\mathcal S=\frac1g\sum_o\xi_o^TC(\mathcal E_1-\mathcal E_2)(o)
+=\frac1g\sum_o\xi^T_oC\big(\sum_\mu\partial_\mu^cS_\mu+b\big)(o)$. Sum by parts. The seam signs of $\xi$ and $\lambda$ cancel in
+the product, so there is no boundary term.
+\end{proof}
+
+At separated points each of the two rows vanishes on its own.
+
+\begin{lemma}\label{lem:ch12-sd}
+Let $O$ not depend on $\lambda(o)$. Then $\omega_{d,N}(\mathcal E_1(o)O)=0$. If $O$ does not depend on the links at $o$ either,
+then $\omega_{d,N}(\mathcal E_2(o)O)=0$. For products $W$ of renormalized fields at the distance $\delta_0$
+\begin{equation}\label{eq:ch12-sep}
+   \big|\omega_{d,N}(\mathcal E_i(f)W)\big|\le C\,\ee^{-c\,\delta_0/a_N}\qquad(i=1,2).
+\end{equation}
+\end{lemma}
+\src{the exact statements are proved here; (\ref{eq:ch12-sep}) is Lemma 3 of \note{supercurrent_separated_dec25} and Theorem 1 of \note{schedule_field_equations_dec26}.}
+
+\begin{proof}
+The integral of a Berezin derivative is zero. So $0=\int\partial_{\lambda_i}(\ee^{\frac12\lambda^TCD\lambda}O)$, and
+$\omega((D\lambda)_iO)=-\sum_j(C^{-1})_{ij}\omega(\partial_{\lambda_j}O)$. The matrix $\gamma(F(o))C^{-1}$ is diagonal in the sites.
+So $\mathcal E_1(o)$ gives only derivatives of $O$ in $\lambda(o)$. For $\mathcal E_2$ apply $\mathcal X^a_\nu(o)$ to the integrand
+$\ee^{-\mathcal S}\gamma_\nu\lambda^a(o)O$. By invariance of Haar measure the integral is zero. (The coefficient
+$\Ad U^{-1}_{o-\nu,\nu}$ is harmless, since $\sum_b(\mathrm{ad}\,T_b)_{ab}=0$.) This gives
+\begin{equation}\label{eq:ch12-haar}
+   \omega(\mathcal E_2(o)O)=-\frac{g^2}2\sum_{\nu,a}\omega\big(\gamma_\nu\lambda^a(o)\,\mathcal X^a_\nu(o)O\big).
+\end{equation}
+A renormalized field reads the lattice variables near its support, up to kernels of functions of $D$ which decay
+like $\ee^{-c|o-o'|}$ (Proposition~\ref{prop:gap}). Expand these kernels in the distance. The near part does not depend on the
+variables at $o$. The rest is at most the sum of the tails, which is (\ref{eq:ch12-sep}). The two chirality parts of $\mathcal E_i$ are separated by the
+selection rule for the charge modulo four (Theorem~\ref{thm:index}), so the bound holds for each part.
+\end{proof}
+
+\paragraph{Centred letters and charge.} The renormalized fields use the centred letter $X=\lambda-\langle\lambda\,\cdot\,\rangle$,
+in which contractions of two gluinos of the same field with the reference state are removed. For $S_\mu,T_\mu$ and $\mathcal E_1$
+nothing changes, since a contraction needs two gluinos (and the one in $\mathcal E_1$ has only one). In $\mathcal E_2$ the three contractions of the cubic term
+give a term linear in $X$,
+$R(o)=\frac{g^2}2\sum_\nu\gamma_\nu\big[\frac12\Tr(\mathcal X^a_\nu D)X^a-((\mathcal X_\nu^aD)X)^a\big](o)$. We use the
+\emph{charge}, $+1$ for a gluino of positive and $-1$ for one of negative chirality. It is conserved modulo four at each cutoff.
+We consider \emph{plus output}, that is the components $\frac12(1+\gamma_5)$ of all spinor rows; minus output is the mirror image.
+Then $S_\mu$ and $T_\mu$ contain only $X_-$ and have charge $-1$. The rows $\mathcal E_i$ and $b$ have parts of charge $-1$ and $+1$,
+because the overlap operator does not anticommute with $\gamma_5$ exactly. In a word $W$ of definite charge only one of them
+contributes. We write $b=b^{(-)}+b^{(+)}$.
+
+\section{The six parts of the breaking}\label{sec:ch12-parts}
+
+The breaking is an explicit expression. To see it, insert the product rule for the central difference,
+\[
+ \tfrac12(A_+B_+-A_-B_-)=\tfrac{A_+-A_-}2B+A\tfrac{B_+-B_-}2+\tfrac12\big[(A_+-A)(B_+-B)-(A_--A)(B_--B)\big],
+\]
+in $\sum_\mu\partial^c_\mu S_\mu$, and use $\gamma_\rho\gamma_\sigma\gamma_\mu=\gamma_{\rho\sigma\mu}+\delta_{\sigma\mu}\gamma_\rho-\delta_{\rho\mu}\gamma_\sigma$ for
+$\rho\neq\sigma$, where $\gamma_{\rho\sigma\mu}$ is antisymmetrized. The result is
+\begin{equation}\label{eq:ch12-div}
+ \sum_\mu\partial^c_\mu S_\mu=\gamma(F)\cdot K\lambda-\sum_{\mu\nu}(\nabla^c_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda+R_{\rm Bianchi}+R_{\rm product}.
+\end{equation}
+Subtract this from $\mathcal E_1-\mathcal E_2$ and split the force as $E_\nu=E^W_\nu+E^w_\nu$, where
+$E^w_\nu=\frac{g^2}2\mathcal X_\nu\sum_p\log w(U_p)$ comes from the cap of the gauge weight. This gives six parts $b=\sum_{i=1}^6b_i$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+part & expression & why it has no reading of dimension $\le\frac92$ in the limit\\
+\midrule
+product & $-\frac12\sum_{\mu,\pm}\pm\,\gamma(\delta^\pm_\mu F)\gamma_\mu\cdot\delta^\pm_\mu\lambda$ & a product of two differences\\
+Bianchi & $-\frac12\sum\gamma_{\rho\sigma\mu}(\nabla^c_\mu F_{\rho\sigma})\cdot\lambda$ & the linear clover field is an exact form\\
+force & $\sum_\nu\gamma_\nu(\sum_\mu\nabla^c_\mu F_{\mu\nu}-E^W_\nu)\cdot\lambda$ & equal to first order in one more derivative\\
+cap & $-\sum_\nu\gamma_\nu E^w_\nu\cdot\lambda$ & $\log w$ has a Hessian $\kappa$; relative size $2\kappa/\beta$\\
+kinetic & $\gamma(F)\cdot(2D-K)\lambda$ & $2D(p)-\ii\sum\gamma_\mu\sin p_\mu=O(p^2)$\\
+overlap & $-\frac{g^2}4\sum\gamma_\nu\lambda^a\,\lambda^TC(\mathcal X^a_\nu D)\lambda$ & no invariant $\lambda^3$ in this channel; size $h^2g^2/t_N$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $\delta^\pm_\mu$ are the forward and backward differences. The first four parts have charge $-1$ only. The last two have both charges.
+
+For the cap one has $\log w(U)=\log w(1)-\kappa(2-\Tr U)+r(2-\Tr U)$ with $r(0)=r'(0)=0$ and a number $\kappa>0$. So $E^w_\nu$ is
+$(2\kappa/\beta)E^W_\nu$ to first order. This does not vanish at finite coupling, as was first claimed in an older note and corrected in
+\note{complete_breaking_dec26}. It tends to zero since $\beta_N\to\infty$.
+
+The table uses the term \emph{reading}. We now define it, and show that the few readings that exist are harmless.
+
+\section{Classification of the local fields}\label{sec:ch12-class}
+
+\paragraph{Power counting.} A row at the level $s$ is summed over the $L^4$ sites of a block when it is carried to the next coarser
+level. A field that is a product of $k$ curvatures, $m$ gluinos and $r$ covariant differences has the dimension
+$w=2k+\frac32m+r$, and its coefficient is multiplied by $L^{-w}$, up to bounded factors. With the sum over children the factor is
+$L^{4-w}$. A row that vanishes to a higher order, so that all readings up to the dimension $w$ are zero, gains the factor of the next
+dimension. So the fields that matter are those of dimension at most $\frac92$. For the breaking these are few. An odd
+gauge-invariant field has $m=1$ or $m=3$. With $m=1$ a curvature is needed for gauge invariance. So the lowest dimension is
+$\frac72$ with the $24$ fields $F_{\rho\sigma}\cdot\lambda_\alpha$, and the dimension $\frac92$ contains
+\[
+   F_{\rho\sigma}\cdot\nabla_\mu\lambda_\alpha\ (96),\qquad (\nabla_\mu F_{\rho\sigma})\cdot\lambda_\alpha\ (80\text{ after Bianchi}),\qquad
+   \epsilon_{abc}\lambda^a_\alpha\lambda^b_\beta\lambda^c_\gamma\ (20).
+\]
+The \emph{readings} of a row are the coefficients of these fields in its expansion at $U=1$, for a constant and for a linear profile $f$.
+
+\paragraph{The channel.} The breaking transforms like a spinor of plus output under the double cover of the group of signed
+permutations of the axes with determinant one. This group has $384$ elements. It is the lattice remnant of $\Spin(4)=\SU(2)\times\SU(2)$, whose irreducible
+representations we write $(j,j')$. Plus spinors are $(\frac12,0)$.
+
+\begin{lemma}\label{lem:ch12-mult}
+The representation $(\frac12,0)$ occurs with the following multiplicities, for $\Spin(4)$ and for the lattice group.
+\begin{center}\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+charge & $F\lambda$ & $\partial(F\lambda)$ & $(\nabla F)\lambda$ & $\epsilon\lambda\lambda\lambda$\\
+\midrule
+$-1$ & $0$ & $2$ & $1$ & $0$\\
+$+1$ & $1$ & $0$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The fields $F\nabla\lambda$ have the same multiplicities as $\partial(F\lambda)$.
+\end{lemma}
+\src{proved here for $\Spin(4)$. For the lattice group the multiplicities were computed for this article as averages of characters over the $384$ elements; they agree with Lemma 2 of \note{supercurrent_separated_dec25}.}
+
+\begin{proof}
+Curvatures are $(1,0)\oplus(0,1)$, vectors $(\frac12,\frac12)$. For charge $-1$ and one gluino the gluino is $(0,\frac12)$, so
+\[
+   F\lambda_-:\ \ (1,\tfrac12)\oplus(0,\tfrac32)\oplus(0,\tfrac12).
+\]
+There is no $(\frac12,0)$. A derivative adds a factor $(\frac12,\frac12)$. Then $(\frac12,0)$ occurs once in the product with
+$(1,\frac12)$, once with $(0,\frac12)$, and not with $(0,\frac32)$. This gives $2$. The derivatives $\nabla F$ are
+$(\frac32,\frac12)\oplus(\frac12,\frac32)\oplus2(\frac12,\frac12)$, and the Bianchi identity removes one $(\frac12,\frac12)$. The
+product with $(0,\frac12)$ contains $(\frac12,0)$ only from the remaining $(\frac12,\frac12)$. This gives $1$. Three gluinos with the
+colour tensor $\epsilon_{abc}$ are symmetric in the spinor indices. The parts with charge $-1$ modulo four are
+$\lambda_+\lambda_-\lambda_-$, which is $(\frac12,1)$, and $\lambda_+\lambda_+\lambda_+$, which is $(\frac32,0)$.
+
+For charge $+1$, $F\lambda_+$ is $(\frac32,0)\oplus(\frac12,0)\oplus(\frac12,1)$. The rotation $x\mapsto-x$ has the lift $\gamma_5$, which is $+1$
+on plus spinors and on $F\lambda_+$, and changes the sign for one more derivative. So the entries with one derivative are zero. The
+cubic fields $\lambda_+\lambda_+\lambda_-$ and $\lambda_-\lambda_-\lambda_-$ are $(1,\frac12)$ and $(0,\frac32)$.
+\end{proof}
+
+\paragraph{Consequences.} (i) \emph{The relevant operator is excluded by chirality.} The only covariant plus-output field of dimension $\frac72$
+is $\gamma(F)\cdot\lambda_+$. Its insertion is the effect of a gluino mass. It has charge $+1$. The part $b^{(-)}$ cannot
+contain it. The part $b^{(+)}$ can, and it must be bounded separately; this is done in Section~\ref{sec:ch12-transport}.
+
+(ii) \emph{In charge $-1$ there are three densities of dimension $\frac92$.} Put
+\begin{equation}\label{eq:ch12-O}
+  \mathcal O_1=\sum_\mu\partial_\mu S_\mu,\qquad \mathcal O_2=\sum_\mu\partial_\mu T_\mu,\qquad
+  \mathcal O_3=\sum_{\mu\nu}(\nabla_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda .
+\end{equation}
+By the lemma the space of densities has dimension $2+1=3$. The next lemma shows that the $\mathcal O_i$ span it, and that $\mathcal O_3$ and one combination
+of the others are equations of motion.
+
+\begin{lemma}\label{lem:ch12-clifford}
+For antisymmetric $F$ and to lowest order in the lattice spacing:
+\begin{enumerate}[label=(\alph*)]
+\item $\gamma(F)\gamma_\mu=\gamma_\mu\gamma(F)-2\sum_\nu F_{\mu\nu}\gamma_\nu$ and $\sum_\mu\gamma_\mu\gamma(F)\gamma_\mu=0$;
+\item $\sum_\mu\gamma_\mu S_\mu=0$ and $T_\mu=-\tfrac12S_\mu+T'_\mu$ with $T'_\mu=\tfrac12\gamma_\mu\gamma(F)\cdot\lambda$;
+\item $\sum_\mu\gamma(\nabla_\mu F)\gamma_\mu=-\sum_{\mu\nu}(\nabla_\mu F_{\mu\nu})\gamma_\nu$;
+\item $\mathcal E_1=\mathcal O_1+\mathcal O_3$ and $\mathcal E_2=\mathcal O_3$ up to fields of dimension above $\frac92$ and terms whose
+ coefficients tend to zero with $N$.
+\end{enumerate}
+\end{lemma}
+\src{proved here; (a)--(c) were also checked numerically with explicit matrices.}
+
+\begin{proof}
+(a) For $\rho\ne\sigma$, $\gamma_\rho\gamma_\sigma\gamma_\mu-\gamma_\mu\gamma_\rho\gamma_\sigma=2\delta_{\sigma\mu}\gamma_\rho-2\delta_{\rho\mu}\gamma_\sigma$.
+Contract with $\frac12F_{\rho\sigma}$. The second formula is $\sum_\mu\gamma_\mu\gamma_\rho\gamma_\sigma\gamma_\mu=(4-4)\gamma_\rho\gamma_\sigma=0$: two of the four values of
+$\mu$ commute with $\gamma_\rho\gamma_\sigma$ and two anticommute.
+
+(b) The first statement is (a). The second is the first formula of (a) applied to $\lambda$ and divided by two.
+
+(c) By (a) the left side is $\sum_\mu\gamma_\mu\gamma(\nabla_\mu F)-2\sum(\nabla_\mu F_{\mu\nu})\gamma_\nu$. In the first sum the totally
+antisymmetric part vanishes by the Bianchi identity, and the contractions give $+\sum(\nabla_\mu F_{\mu\nu})\gamma_\nu$.
+
+(d) $2D\approx K$, so $\mathcal E_1\approx\sum_\mu\gamma(F)\gamma_\mu\cdot\nabla_\mu\lambda=\mathcal O_1-\sum_\mu\gamma(\nabla_\mu F)\gamma_\mu\cdot\lambda=\mathcal O_1+\mathcal O_3$
+by (c). For $\mathcal E_2$ use $E_\nu\approx\sum_\mu\nabla_\mu F_{\mu\nu}$, and that the cubic term has no reading in this channel by
+Lemma~\ref{lem:ch12-mult}.
+\end{proof}
+
+The parts of $\mathcal O_1$ and $\mathcal O_2$ with $\nabla\lambda$ are $\gamma(F)\gamma_\mu\cdot\nabla_\mu\lambda$ and $F_{\mu\nu}\gamma_\nu\cdot\nabla_\mu\lambda$.
+They are linearly independent by (b). So $\mathcal O_1,\mathcal O_2,\mathcal O_3$ are a basis. Hence \emph{every covariant local field of charge $-1$ and
+dimension at most $\frac92$ is a combination of $\partial_\mu S_\mu$, $\partial_\mu T_\mu$ and $\mathcal E_2$.} In particular the breaking can only
+renormalize the coefficient of $\mathcal E_2$ and mix the two currents. This is the reason why the construction works.
+
+\paragraph{Mixing is diagonal in the $\gamma$-trace.} We shall need that $S$ and $T'$ do not mix under a change of scale.
+
+\begin{lemma}\label{lem:ch12-diag}
+The twelve fields $F_{\rho\sigma}\cdot\lambda_{\dot\alpha}$ are $\Lambda^2_+\otimes S_-\oplus\Lambda^2_-\otimes S_-$. The components of $S_\mu$ span the first summand,
+and those of $\gamma(F)\cdot\lambda$, so of $T'_\mu$, lie in the second. A linear map of the pair $(S_\mu,T_\mu)$ that commutes with the lattice group is diagonal in the
+basis $S,T'$.
+\end{lemma}
+\src{proved here, following \note{schedule_regulator_parts_dec27}, \S5.}
+
+\begin{proof}
+On plus spinors $\gamma_1\gamma_2=-\gamma_3\gamma_4$, and on minus spinors $\gamma_1\gamma_2=+\gamma_3\gamma_4$, for $\gamma_5=\gamma_1\gamma_2\gamma_3\gamma_4$. So one half of
+the two-forms acts by zero on plus spinors and the other one on minus spinors. In $S_\mu=\gamma(F)\gamma_\mu\lambda_-$ the matrix $\gamma(F)$ acts on plus spinors, and in
+$\gamma(F)\lambda_-$ on minus spinors. So the two fields contain different halves $\Lambda^2_\pm$ of the curvature. The map
+$\Lambda^2_+\otimes S_-\to(S_\mu)$ is injective, because its image contains $(1,\frac12)$, which is irreducible also for the lattice group.
+
+A map between the two parts would be an element of $\Hom(\Lambda^2_+\otimes S_-,\Lambda^2_-\otimes S_-)$ that maps into the vectors of the form $\gamma_\mu\chi$, that is an
+element of $\Hom(\Lambda^2_+\otimes S_-,S_-)=\Hom(\Lambda_+^2,S_-\otimes S_-)=\Hom(\Lambda^2_+,1\oplus\Lambda^2_-)$, or of the transposed space. The three-dimensional spaces $\Lambda^2_\pm$ are irreducible for the lattice
+group: the even changes of signs act on them by three different characters, and the rotations permute these. They are not equivalent: the
+product of the quarter turns in the planes $12$ and $34$ has the traces $3$ on one and $-1$ on the other. So the space is zero.
+\end{proof}
+
+\section{The breaking through the levels}\label{sec:ch12-transport}
+
+\paragraph{One step.} Let $G$ be the array of a local row at the level $s+1$ and $T_sG$ the linear part of its image at the
+level $s$ (Theorem~\ref{thm:onestep}, Theorem~\ref{thm:columns}). Let $P_{7/2}G$, $P_{9/2}G$ be its readings. With $L=L_{s+1}$, $j=J_{s+1}$ and
+$H$ a ratio of the normalizations $t_s,h_s$, which lies in $[\frac12,2]$,
+\begin{equation}\label{eq:ch12-step}
+ \norm{T_sG}\le C_j\norm G\cdot\begin{cases}L^{-7/2},\\ L^{-9/2}&\text{if }P_{7/2}G=0,\\ L^{-11/2}&\text{if }P_{7/2}G=P_{9/2}G=0,\end{cases}
+\end{equation}
+for each child. The readings themselves are multiplied by $L^{-7/2}H$ and $L^{-9/2}H$ up to the error of the next line. The
+reason is a count of slots. After the readings are removed, an entry has either at least five slots, and costs $L^{-15/2}$; or it is
+contracted with the fluctuation field, and costs $L^{-8}$; or its support is long, and costs $L^{-6}$; or it is one of the listed fields with
+one more difference, and costs $L^{-11/2}$. This is Theorem 1 of \note{supercurrent_separated_dec25}, and \note{schedule_columns_dec26} for the common schedule.
+
+\paragraph{Transport of the five coordinates.} In the channel of charge $-1$ there are five coordinates $c=(v,x)\in\C^2\oplus\C^3$: the
+coefficients $v$ of $S_\mu,T_\mu$ tested with $\partial_\mu f$, and the coefficients $x$ of $\mathcal O_1,\mathcal O_2,\mathcal O_3$ tested with $f$. There are
+columns $D_s[c]$ with these readings and invertible matrices with
+\begin{equation}\label{eq:ch12-Ms}
+   \sum_{\rm children}T_sD_{s+1}[c]=D_s[M_sc],\qquad \norm{L^{1/2}M_s-H_s}\le C_j/L .
+\end{equation}
+The exponent is $4-\frac92=-\frac12$. An array of the channel whose five readings vanish is multiplied by at most $C_jL^{4-11/2}=C_jL^{-3/2}$, including the sum over
+children. For this split $f$ at the root of each block into its value, its linear part and a remainder. The value costs $L^{-11/2}$
+by (\ref{eq:ch12-step}), the linear part $L^{-1}L^{-9/2}$ since the first reading vanishes, and the remainder $L^{-2}L^{-7/2}$. The products of the $M_s$ lose at most $M_{i,s}^{1/1000}$ against their
+leading powers, because $L(j)\ge(4C_j)^{1000j}$ on the common schedule.
+
+Every row of the channel is therefore a column plus a remainder. Let $G$ be one of $\mathcal E_1^{(-)},\mathcal E_2^{(-)}$ at the bare level, $c_N$ its
+readings. Write the array at the level $s$ as $D_s[M_s\cdots M_{N-1}w-r_s]+Q_s$, where $w$ collects the readings $z_s$ that are created at the
+levels $s<N$:
+\begin{equation}\label{eq:ch12-w}
+  w=c_N+\sum_{s<N}(M_s\cdots M_{N-1})^{-1}z_s,\qquad |Q_s|+|z_s|\le C_{J_N}\prod_{i=s+1}^N\big(C_{J_i}L_i^{-3/2}\big).
+\end{equation}
+Since the inverse matrices grow only like $M_{s,N}^{1/2+1/1000}$, the sum converges like $\sum_sM_{s,N}^{-1+\varepsilon}$, and
+$|w-c_N|\le\frac1{50}L_N^{-9/10}$. The nonlinear terms and the rough part contribute to $z_s$ and $Q_s$ in the same way.
+
+\begin{theorem}[the breaking]\label{thm:breaking}
+There are numbers $q_{d,N}$ and $u_{d,N}\in\C^2$, constants $c>0,C$, and a sequence $\epsilon_N\to0$ that does not depend on the
+period, with
+\begin{equation}\label{eq:ch12-q}
+  |q_{d,N}-1|+|u_{d,N}-(1,0)|\le C\,L(J_N)^{-9/10}+\epsilon_N ,
+\end{equation}
+such that the following holds. Let $\Lambda_{d,N}$ be the size of the raw current at level zero; for every $\varepsilon>0$ it satisfies
+$a_N\Lambda_{d,N}\ge c_\varepsilon M_{0,N}^{-1/2-\varepsilon}$. Let
+$\delta^q_f$ be the variation (\ref{eq:ch12-Q}) in which $\delta U$ is multiplied by $q$. Then the modified current
+$u^1S_\mu+u^2T_\mu$ and the modified rows satisfy the exact identity
+\begin{equation}\label{eq:ch12-mod}
+   -\!\sum_{o,\mu}(\partial^c_\mu f)\,\omega\big((u^1S_\mu+u^2T_\mu)(o)O\big)=\omega(\delta^{q}_fO)-\omega\big(b^{\rm ren}(f)O\big)-\omega\big(b^{(+)}_q(f)O\big),
+\end{equation}
+where $b^{(+)}_q=\mathcal E_1^{(+)}-q\mathcal E_2^{(+)}$. For words $W$ of renormalized gauge-invariant fields of any dimension at positive distance from $\supp f$, and for
+$N\ge N_0(d)$,
+\begin{equation}\label{eq:ch12-bren}
+   (a_N\Lambda_{d,N})^{-1}\big|\omega_{d,N}(b^{\rm ren}(f)W)\big|+(a_N\Lambda_{d,N})^{-1}\big|\omega_{d,N}(b^{(+)}_q(f)W)\big|\le C_{d,f,W}\,a_N^{1/20}.
+\end{equation}
+If fields $O_1,\dots,O_m$ of $W$ have supports that meet $\supp f$, the same bound holds after finitely many local fields $c_N(O_J)$ at the common points have
+been added, one for each nonempty subset $J$; a coefficient of a contact of dimension $w'$ with $n$ derivatives is at most $C_\varepsilon a_N^{-(w_J-w'-n)-\varepsilon}$, where $w_J=\frac92+\sum_{i\in J}(\Delta_i-4)$.
+\end{theorem}
+\src{written proof in \note{schedule_breaking_dec26}, Theorems 1--3, with \note{complete_breaking_dec26} (AI review only); the proof below gives the main steps. The constant depends on the period.}
+
+\begin{proof}
+\emph{Choice of $q$ and $u$.} By Lemma~\ref{lem:ch12-clifford}(d) the readings of the two rows in the basis (\ref{eq:ch12-O}) are
+$x(\mathcal E_1)=(1,0,1)+o(1)$ and $x(\mathcal E_2)=(0,0,1)+o(1)$, and $v=0$. By (\ref{eq:ch12-w}) the vectors $w(\mathcal E_i)$ differ from these by $L(J_N)^{-9/10}+o(1)$. Choose $k_1>0$, $k_2$ with
+$k_1^2+k_2^2=1$ such that the $\mathcal O_3$-coordinate of $w=k_1w(\mathcal E_1)+k_2w(\mathcal E_2)$ is zero, and put $q=-k_2/k_1$. Then $q\to1$. The rest
+of $w$ has the coordinates $v$ on the currents tested with $\partial f$ and $(x_1,x_2)$ on $\mathcal O_1,\mathcal O_2$. Since
+$\sum f\,\partial^c_\mu S_\mu=-\sum(\partial^c_\mu f)S_\mu$, the column $D_N[w]$ is the divergence of $\hat u^1S_\mu+\hat u^2T_\mu$ with $\hat u=(x_1,x_2)-v$, up to
+currents tested with functions $O(a_N^3)$. Put $u=\hat u/k_1$ and $b^{\rm ren}=\mathcal E_1^{(-)}-q\mathcal E_2^{(-)}-k_1^{-1}D_N[w]$. This is (\ref{eq:ch12-q}) and (\ref{eq:ch12-mod}); the
+latter follows from Proposition~\ref{prop:ch12-ward}, whose proof holds with the factor $q$ on $v$.
+
+\emph{Charge $-1$.} By the choice of $w$ the array of $k_1b^{\rm ren}$ at the level $s$ is $-D_s[r_s]+Q_s$, with $r_s$ the sum of the $z_i$ created below $s$. So with
+(\ref{eq:ch12-w}) and the growth of the normalizing factor $(a_N\Lambda_N)^{-1}\le C_\varepsilon M_{0,N}^{1/2+\varepsilon}$ the array of
+$G=(a_N\Lambda_N)^{-1}b^{\rm ren}$ is at most
+\[
+   |G_s|\le C_\varepsilon\,M_{0,s}^{1/2+\varepsilon}\,M_{s,N}^{1/2+\varepsilon}\prod_{i>s}C_{J_i}L_i^{-3/2}\le C_\varepsilon\,M_{0,s}^{1/2+\varepsilon}\,M_{s,N}^{-1/20} .
+\]
+The actual exponent is close to $1$; $\frac1{20}$ leaves room for the factors $C_j$. So the array is small at every fixed level, and the factor
+$M_{0,s}^{1/2+\varepsilon}$ is that of a field of dimension $\frac92$. The estimates for products of separated fields of Theorem~\ref{thm:products} are linear in the array of each factor. They
+give (\ref{eq:ch12-bren}) for the first term.
+
+\emph{Charge $+1$.} By Lemma~\ref{lem:ch12-mult} there is one coordinate, the coefficient $y$ of $\gamma(F)\cdot\lambda_+$, with the transport
+$M^+_s\approx L_s^{1/2}$. It \emph{grows}. All other terms are smaller by one power of the ratio. So $b^{(+)}$ is $y$ times one renormalized field, up to a small remainder. The number
+$y$ is bounded by an experiment. Take for $W$ the reflection of this field on a fixed profile. Then the correlation is at least a positive constant by reflection
+positivity and the short-distance limit. On the other hand the rows $\mathcal E_i^{(+)}$ satisfy (\ref{eq:ch12-sep}), so
+the correlation is exponentially small up to the remainder. This gives $|y|\le C_{d,\varepsilon}M_{0,N}^{-2+\varepsilon}$, which is far below what (\ref{eq:ch12-bren}) needs. Here the
+period enters: the constant in the lower bound is not uniform in $d$.
+
+\emph{Contacts.} If supports meet, some entries read several labels at one point. They are divergent in the sense of power counting. As in
+Theorem~\ref{thm:products} one subtracts their readings level by level. The dimensions of the subtracted fields are restricted by the conservation of the charge and by the parity of the number of
+derivatives; this gives $w'+n\equiv\frac92+\sum(\Delta_i-4)$ modulo two for the charge $-1$ and shifts it by one for the charge $+1$. After the subtraction the same recursion applies.
+\end{proof}
+
+\begin{remark}[what is not said]\label{rem:ch12-limits}
+The contact terms are bounded, but they are not computed. The constants depend on the period. Fields at points of $\supp f$ must be gauge-invariant local fields; elementary gluinos and
+loops at the point of the breaking are excluded. They may occur at a distance.
+\end{remark}
+
+\section{The conserved current}\label{sec:ch12-current}
+
+\paragraph{Definition.} Let $\hat J_\mu=(a_N\Lambda_{d,N})^{-1}k_1(u^1S_\mu+u^2T_\mu)$, multiplied by $a_N$ and the slot normalization in sums over sites. By the definition of
+$\Lambda_{d,N}$ its coordinate vector at level zero has length one. By compactness it converges along a subsequence of the cutoffs, and then along a subsequence of the periods, to a renormalized field
+$J_{\mu}=O(\mathsf u;\cdot)$ of dimension $\frac72$ with a unit vector $\mathsf u\in\C^2$ of coordinates in the renormalized pair $(S,T)$ at level zero. We write $J_{\mu\alpha}$ for plus output and
+$\bar J_{\mu\dot\alpha}$ for the reflected current, which has minus output and charge $+1$.
+
+\paragraph{The $\gamma$-traceless part.} For a vector of spinors put
+\begin{equation}\label{eq:ch12-split}
+   J=J^\sharp+J^\flat,\qquad J^\flat_\mu=\tfrac14\gamma_\mu\sum_\nu\gamma_\nu J_\nu,\qquad \sum_\mu\gamma_\mu J^\sharp_\mu=0 .
+\end{equation}
+By Lemma~\ref{lem:ch12-clifford}(b) the bare $S_\mu$ is purely of the first type and $T'_\mu$ purely of the second. By Lemma~\ref{lem:ch12-diag} this is preserved by the transport.
+If $\Theta_{\mu\nu}$ is the stress tensor of Theorem~\ref{thm:stress} and $a>0$ the constant of (\ref{eq:ch12-a}) below, then $\sum_\nu\gamma_\nu J_\nu$ is a multiple of the superpartner
+of the trace $\Theta_{\mu\mu}$. In two-component notation $J_{\beta\dot\beta\alpha}$ has the antisymmetric part
+\begin{equation}\label{eq:ch12-r}
+   J_{[\beta|\dot\beta|\alpha]}=r\,\epsilon_{\alpha\beta}\,\bar\Lambda_{\dot\beta},\qquad \Theta_{\mu\mu}=-\frac1{2a}\big(\bar rF_{\rm top}+r\bar F_{\rm top}\big),
+\end{equation}
+where $\bar\Lambda$ is the variation of the scalar bilinear $\bar\varphi=\lambda_-\lambda_-$ and $\bar F_{\rm top}$ its second variation.
+
+\begin{external}\label{in:ch12-anomaly}
+The number $r$ in (\ref{eq:ch12-r}) is not zero. On separated points $\Theta_{\mu\mu}$ is the limit of $\frac3{\pi^2}$ times the centred bare action density
+$\sum_p(1-\frac12\Tr U_p)$. (Theorems 2, 3 of \note{supercharge_algebra_dec25}; Theorem 1 of \note{trace_action_dec26}, in a finite box and on a subsequence of cutoffs; carried to the
+common schedule by \note{schedule_symmetry_dec26} and \note{schedule_regulator_parts_dec27}.)
+\end{external}
+The idea of the proof of $r\ne0$ is this. If $r=0$, the trace vanishes and the two-point functions of the bilinears are homogeneous. But the coupling runs. Its inverse
+grows like $\frac3{\pi^2}\log\frac1{\abs x}$, and the renormalized bilinear has the two-point function of the free theory times $(\log\frac1{\abs x})^{-2}$. This is not homogeneous. This logarithmic law is itself a result of a note, \note{running_witness_dec25}, Theorem~2, with the limited support described in Chapter~\ref{ch:status}.
+
+\begin{theorem}[the current]\label{thm:current}
+Let $\omega$ be the infinite volume functional of Theorem~\ref{thm:volume}, on the selected sequences.
+\begin{enumerate}[label=(\alph*)]
+\item (Conservation.) For all $f\in C_c^\infty(\R^4)$ and all words $W$ of gauge-invariant local fields of any dimension at positive distance from $\supp f$,
+ \begin{equation}\label{eq:ch12-cons}
+    \sum_\mu\omega\big(J_{\mu\alpha}(\partial_\mu f)W\big)=0,\qquad \sum_\mu\omega\big(\bar J_{\mu\dot\alpha}(\partial_\mu f)W\big)=0 .
+ \end{equation}
+ The word may also contain measured links, elementary gluinos and gauge averages at a distance.
+\item (Nonzero and unique.) $J\ne0$. In the two-dimensional space spanned by the renormalized $S$ and $T$ the conserved currents are the multiples of $J$.
+\item (Normalization.) There is $a>0$ such that for the scalar bilinears $B=\lambda_\pm\lambda_\pm$ and nested cutoff functions $f_2\prec f\prec f_1$ equal to one near $\supp g$
+ \begin{equation}\label{eq:ch12-a}
+  \omega\Big(\big[\bar J_{\nu\dot\alpha}(\partial_\nu f_1)-\bar J_{\nu\dot\alpha}(\partial_\nu f_2)\big]J_{\mu\alpha}(\partial_\mu f)B(g)W\Big)
+     =a\sum_\nu t^\nu_{\alpha\dot\alpha}\,\omega\big((\partial_\nu B)(g)W\big),\quad t^\nu=\gamma_\nu C^{-1}.
+ \end{equation}
+ The currents $J^{\rm ph}=a^{-1/2}J$, $\bar J^{\rm ph}=a^{-1/2}\bar J$ satisfy it with $a=1$. The phase of $J$ is a convention.
+\item (Mixing and the original breaking.) $J^\sharp$ and $J^\flat$ are both nonzero, and neither of them is conserved. Let $Z_N=k_1/(a_N\Lambda_{d,N})$. For large selected periods, for $N\to\infty$ and then $d\to\infty$,
+ \begin{equation}\label{eq:ch12-flat}
+    Z_NS_\mu[\,\cdot\,]\to J^\sharp_\mu,\qquad Z_N\,b(f)\ \to\ -\sum_\mu J^\flat_\mu(\partial_\mu f)
+ \end{equation}
+ beside words at a distance. The limit of the original breaking, normalized like the current, is not zero.
+\end{enumerate}
+\end{theorem}
+\src{\raggedright (a) Theorem 3 and Corollary 2 of \note{schedule_breaking_dec26}; (b) \note{physical_charges_dec25}, Theorem 2, and \note{physical_current_line_dec26}; (c) \note{supercharge_action_dec25}, Theorem 4, \note{physical_charges_dec25}, Theorem 1, \note{physical_current_normalization_dec26}; (d) \note{schedule_regulator_parts_dec27}, Theorem 3. All with AI review only. Below: (a), (b), (d) from Theorem~\ref{thm:breaking}, Input~\ref{in:ch12-anomaly} and the short-distance limit; (c) in its main steps.\par}
+
+\begin{proof}
+\emph{(a)} In (\ref{eq:ch12-mod}) let $O=W$ be at a distance. Then $\omega(\delta_f^qW)$ is exponentially small by Lemma~\ref{lem:ch12-sd}, since it equals
+$\omega((\mathcal E_1-q\mathcal E_2)(f)W)$. Multiply by $k_1/(a_N\Lambda_{d,N})$, which is at most a power of $a_N^{-1}$. By (\ref{eq:ch12-bren}) both
+breaking terms are $O(a_N^{1/20})$. So $\hat J$ is conserved up to $O(a_N^{1/20})$ at fixed $d$. First $N\to\infty$, then $d\to\infty$. The limits exist by
+Theorems~\ref{thm:cutofflimit} and \ref{thm:volume}. The current $\bar J$ is the reflection of $J$.
+
+\emph{(b)} $J\ne0$ because its coordinate vector has length one and because the two-point functions of fields of dimension $\frac72$ determine the coordinates. For the latter let the
+profiles shrink with the scale $a_q$, $q\to\infty$. By asymptotic freedom, in the form of the short-distance theorem of \note{short_distance_dec25}, correlations of the fields normalized at the level $q$ converge to those of the
+free theory, with invertible matrices between the levels. In the free theory a nonzero combination of $S$ and $T$ has a nonzero two-point function with its reflection, by positivity.
+
+Let $\mathcal K\subset\C^2$ be the space of $u$ for which $u^1S+u^2T$ is conserved. By (a) $\dim\mathcal K\ge1$. We show $\mathcal K\neq\C^2$. In the free theory
+$\sum_\mu\partial_\mu S_\mu=\sum_\mu\gamma(F)\gamma_\mu\cdot\partial_\mu\lambda-\mathcal O_3=0$ by Lemma~\ref{lem:ch12-clifford} and the free equations, but
+$\sum_\mu\partial_\mu T_\mu=\sum F_{\mu\nu}\cdot\gamma_\nu\partial_\mu\lambda$. On a product of plane waves with null momenta $k$ of $F=k\wedge\varepsilon$ and $l$ of $\lambda=s(l)\ee^{\ii lx}$ this is, up to a
+factor, $(k\cdot l)\,\gamma(\varepsilon)s-(\varepsilon\cdot l)\,\gamma(k)s$ with $\gamma(k)=\sum k_\mu\gamma_\mu$. It is not zero for generic $k,l$. So there are $f,W$ for which $\omega(T_\mu(\partial_\mu f^{(q)})W^{(q)})\ne0$ for large $q$, where
+$T$ is normalized at the level $q$. The transport from level zero to $q$ is invertible. So the functional $u\mapsto\omega(J^u_\mu(\partial_\mu f^{(q)})W^{(q)})$ on $\C^2$ is not zero, and $\dim\mathcal K=1$.
+
+(The note \note{physical_current_line_dec26} proves more: among all $4\times24$ four-vectors of fields $F_{\rho\sigma}\cdot\lambda_\alpha$, without assuming covariance, the conserved ones form a space of dimension exactly
+four, given by the components of $J$ and $\bar J$. There is no improvement term $\partial_\nu\Sigma_{[\mu\nu]}$ for gauge-invariant fields, since $\Sigma$ would have the dimension $\frac52$.)
+
+\emph{(c)} By conservation the left side of (\ref{eq:ch12-a}) does not depend on the cutoff functions. The first term applies the flux of $J$ to $B$ and then that of $\bar J$, the second one the other order. By the theorem on fluxes in Section~\ref{sec:ch13-flux} each
+flux of a field is a local field. The sum is a covariant map from the scalar bilinears to fields of dimension four with one vector index, which can only be $\partial_\nu B$. This gives (\ref{eq:ch12-a}) with some number $a$. To see its
+sign let all profiles shrink with $a_q$. Then $a$ is $\abs{\Lambda_q}^2$ times the free value, up to a factor $1+o(1)$ and positive normalizations, because $\bar J$ is the reflection of $J$ and has the complex conjugate coordinate. In the free theory the fluxes are the derivations of
+Lemma~\ref{lem:ch13-free}, whose anticommutator is $c_0t^\nu\partial_\nu$ with $c_0>0$. So $a>0$.
+
+\emph{(d)} By Input~\ref{in:ch12-anomaly} $r\ne0$, and $\bar\Lambda\ne0$. So $J^\flat\ne0$. By (b) and the short-distance limit, in which $J$ becomes a multiple of $S$, also $J^\sharp\neq0$. If $J^\sharp$ were conserved, then so would be $J^\flat=J-J^\sharp$. These two
+are linearly independent. This contradicts (b).
+
+For (\ref{eq:ch12-flat}) write the bare combination with Lemma~\ref{lem:ch12-clifford}(b) as $u^1S+u^2T=(u^1-\frac12u^2)S+u^2T'$. By Lemma~\ref{lem:ch12-diag} the two terms converge separately, after
+multiplication by $Z_N$, to $J^\sharp$ and $J^\flat$. Since $u\to(1,0)$, the factor $u^1-\frac12u^2$ tends to one, and $Z_NS\to J^\sharp$. Now by definition $b=\mathcal E_1-\mathcal E_2-\sum\partial^c_\mu S_\mu$. Beside $W$ the rows $\mathcal E_i$ are
+exponentially small. So
+\[
+   Z_N\,\omega(b(f)W)=Z_N\sum_\mu\omega(S_\mu[\partial^c_\mu f]W)+o(1)\ \longrightarrow\ \sum_\mu\omega(J^\sharp_\mu(\partial_\mu f)W)=-\sum_\mu\omega(J^\flat_\mu(\partial_\mu f)W),
+\]
+where the last step is (a). This is not zero for some $f,W$, since $J^\flat$ is not conserved.
+\end{proof}
+
+\begin{remark}[how to read (d)]\label{rem:ch12-mixing}
+The coefficient $u^2_{d,N}$ of $T_\mu$ tends to zero. Nevertheless it cannot be dropped. $S$ and $T'$ have different anomalous scaling, and $Z_Nu^2T'$ has the nonzero limit $J^\flat$. In particular $u^2_{d,N}\neq0$ for large $N$ and large
+selected periods. So the supersymmetry of the lattice action with its naive current is not restored by itself. It is restored by the finite mixing in Theorem~\ref{thm:breaking}, and the term that is mixed in is exactly the one that carries the anomaly of the trace. The six parts of
+Section~\ref{sec:ch12-parts} contribute $Z_Nb_i(f)=-\ell^i_N\sum_\mu J_\mu^\flat(\partial_\mu f)+o(1+|\ell^i_N|)$ with $\sum_i\ell^i_N=1$. At least one $|\ell^i_N|$ is not less than $\frac16$. It is not known whether each $\ell^i_N$ converges.
+\end{remark}
+
+\begin{remark}[conditions]\label{rem:ch12-cond}
+Everything in this chapter after Lemma~\ref{lem:ch12-diag} is conditional on the estimates of Chapters~\ref{ch:onestep}--\ref{ch:limits} and so on the inputs from the November manuscript. The selected sequences are those of Theorem~\ref{thm:volume}. No assumption on the vacuum
+energy is made.
+\end{remark}

@@ -1,0 +1,449 @@
+\chapter{Supercharges, algebra, and the energy of the vacuum}\label{ch:charges}
+
+The conserved current of Chapter~\ref{ch:current} gives charges by integration over space. Three questions must be answered. How do the charges act
+on local fields? Is there an operator on the Hilbert space, and what is its adjoint? Does it annihilate the vacuum? The answers are linked by
+one number, the vacuum energy density $e$. It appears in the contact of two currents. Reflection positivity gives $e\ge0$. A comparison of two
+finite-volume partition functions gives $e\le0$ for almost every coupling. When $e=0$ the charges exist, are closed, satisfy the supersymmetry algebra and annihilate the vacuum.
+
+\begin{convention}\label{conv:ch13}
+$\alpha,\beta$ are indices of plus, $\dot\alpha,\dot\beta$ of minus spinors. $t^\nu=\gamma_\nu C^{-1}$ and $\mathsf S=C\gamma_4$, so $\mathsf St^4=1$. The matrices $t^\nu$ and $\mathsf S$ are
+symmetric. The reflection maps
+$\Theta J_{\mu\alpha}(f)=\epsilon_\mu\sum_{\dot\beta}\mathsf S_{\alpha\dot\beta}\bar J_{\mu\dot\beta}(\bar f\circ\theta)$ with $\epsilon_4=-1$, $\epsilon_k=1$. A \emph{word} is a product of
+centred renormalized fields with disjoint supports (or at different points). For a word $E$ in $x_4>0$, $[E]\in\cH$ is its class (Theorem~\ref{thm:hilbert}). $T_v$ is a translation, $[T_{te_4}E]=\ee^{-tH}[E]$ and
+$[\partial_4E]=-H[E]$, $[\partial_kE]=-\ii P_k[E]$. $\sigma_k=\ii t^k\mathsf S^T$ restricted to plus spinors; these are three Hermitian matrices with $\sigma_j\sigma_k+\sigma_k\sigma_j=2\delta_{jk}$. $C_c^\infty$ functions
+$f_2\prec f$ are nested if $f=1$ near $\supp f_2$. $\mathfrak M$ is the finite set of fields made of the scalar bilinears $\varphi=\lambda_+\lambda_+$, $\bar\varphi=\lambda_-\lambda_-$, the axial current $R_\mu$, the currents $J,\bar J$, the stress tensor $\Theta_{\mu\nu}$, and the first and second
+variations of $\varphi,\bar\varphi$ below.
+\end{convention}
+
+\section{The flux of the current around a field}\label{sec:ch13-flux}
+
+\begin{definition}
+Let $E$ be a word and $f\in C_c^\infty(\R^4)$ equal to one near the supports of $E$. The \emph{flux} of $J_\alpha$ around $E$ is $\mathsf q_\alpha E=\sum_\mu J_{\mu\alpha}(\partial_\mu f)E$, and $\bar{\mathsf q}_{\dot\alpha}E$ is the same with $\bar J_{\dot\alpha}$.
+\end{definition}
+
+Beside a word $W$ away from $\supp f$ the flux does not depend on $f$: for two choices $f,f'$ use (\ref{eq:ch12-cons}) with $f-f'$. The supports of $\partial f$ and of $E$ are disjoint. So only correlations at separated points occur, and no
+contact term has to be defined. Splitting $f$ in a sum of functions gives the rule of Leibniz $\mathsf q(E_1E_2)=(\mathsf qE_1)E_2+(-1)^{|E_1|}E_1(\mathsf qE_2)$.
+
+\paragraph{The free theory.} In the free theory of a gauge field and a gluino the two-point functions are
+$\langle\lambda(x)\lambda(0)^T\rangle=-\kappa\,\gamma(x)C^{-1}/|x|^4$ and $\langle A_\mu(x)A_\nu(0)\rangle=\kappa'\delta_{\mu\nu}/|x|^2$ for each colour, with $\kappa\kappa'>0$ and $\gamma(x)=\sum x_\mu\gamma_\mu$.
+
+\begin{lemma}\label{lem:ch13-free}
+The fluxes $\mathsf q^0,\bar{\mathsf q}^0$ of $S_\mu$ and of its mirror $\bar S_\mu$ are odd derivations on products of $\lambda$ and $F$. With $c_1=2\pi^2\kappa$, $c_2=-4\pi^2\kappa'$
+\begin{equation}\label{eq:ch13-freeq}
+ \mathsf q^0_\alpha\lambda_\beta=c_1(\gamma(F)C^{-1})_{\alpha\beta},\quad \mathsf q^0_\alpha\lambda_{\dot\beta}=0,\quad
+ \mathsf q^0_\alpha F_{\mu\nu}=c_2\big(\partial_\mu(\gamma_\nu\lambda)_\alpha-\partial_\nu(\gamma_\mu\lambda)_\alpha\big),
+\end{equation}
+and $\{\mathsf q^0_\alpha,\bar{\mathsf q}^0_{\dot\alpha}\}=c_0\sum_\nu t^\nu_{\alpha\dot\alpha}\partial_\nu$ with $c_0=-2c_1c_2=16\pi^4\kappa\kappa'>0$.
+\end{lemma}
+\src{proved here, following Lemma 1 of \note{physical_charges_dec25}.}
+
+\begin{proof}
+If both factors of $S$ are contracted with $E$, the flux through a sphere of radius $\rho$ is homogeneous of degree at most $-4$ in $\rho$. It does not depend on $\rho$, so it is zero. The rest are single contractions, which gives a derivation. For one factor take a small sphere. Since $f$ decreases outwards the flux is
+$-\oint n_\mu S_\mu$. For $\lambda_\beta$ this is $\kappa\gamma(F)\oint\gamma(n)\gamma(n)C^{-1}=2\pi^2\kappa\,\gamma(F)C^{-1}$. For $F_{\mu\nu}$ insert $\langle F F\rangle$, expand $\lambda$ to first order at the centre and use $\oint n_\mu n_\rho=\frac{\pi^2}2\delta_{\mu\rho}$ and $\sum\gamma_\mu\partial_\mu\lambda=0$.
+
+On $F_{\mu\nu}$ the anticommutator is $c_1c_2\partial_\mu([\gamma_\nu,\gamma(F)]C^{-1})_{\alpha\dot\alpha}-(\mu\leftrightarrow\nu)$. By Lemma~\ref{lem:ch12-clifford}(a) $[\gamma_\nu,\gamma(F)]=2\sum_\lambda F_{\nu\lambda}\gamma_\lambda$. So it is
+$2c_1c_2\sum_\lambda t^\lambda(\partial_\mu F_{\nu\lambda}-\partial_\nu F_{\mu\lambda})=-2c_1c_2\sum_\lambda t^\lambda\partial_\lambda F_{\mu\nu}$ by the Bianchi identity. On $\lambda_\beta$ only $\bar{\mathsf q}^0\mathsf q^0$ contributes. It is
+$c_1c_2\sum_{a,b}(\gamma_a\gamma_bC^{-1})_{\alpha\beta}(\gamma_b\partial_a\lambda)_{\dot\alpha}$, and the Fierz identity $\sum_b(\gamma_bC^{-1})_{\dot\gamma\beta}(\gamma_b\lambda)_{\dot\alpha}=-2(C^{-1})_{\dot\gamma\dot\alpha}\lambda_\beta$ gives the same result.
+\end{proof}
+
+\paragraph{The interacting theory.}
+
+\begin{proposition}\label{prop:ch13-flux}
+For each $\bar w$ let $\mathcal Q_{\bar w}$ be the space of gauge-invariant local fields of dimension at most $\bar w$ modulo fields that vanish beside all words at a distance. There are unique linear maps $\mathsf Q_\alpha,\bar{\mathsf Q}_{\dot\alpha}:\mathcal Q_{\bar w}\to\mathcal Q_{\bar w+1/2}$ such that for all $g\in C_c^\infty$ and all $W$ away from $\supp g$
+\begin{equation}\label{eq:ch13-flux}
+   \omega\big((\mathsf q_\alpha O(V;g))W\big)=\omega\big(O(\mathsf Q_\alpha V;g)W\big)+c_\alpha(V;g)\,\omega(W),
+\end{equation}
+with numbers $c_\alpha(V;g)$. On products of fields of $\mathfrak M$ and all further words, up to such numbers,
+\begin{equation}\label{eq:ch13-qq}
+  \{\mathsf q_\alpha,\mathsf q_\beta\}=0,\qquad\{\bar{\mathsf q}_{\dot\alpha},\bar{\mathsf q}_{\dot\beta}\}=0,\qquad \{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha}\}=a\sum_\nu t^\nu_{\alpha\dot\alpha}\partial_\nu,\qquad a>0 .
+\end{equation}
+The set $\mathfrak M$ with its derivatives is closed under $\mathsf q,\bar{\mathsf q}$.
+\end{proposition}
+\src{written proofs in \note{supercharge_action_dec25} (Theorem 1), \note{supercharge_algebra_dec25} (Theorems 1, 2, 4), \note{physical_charges_dec25} (Theorem 1) for $\mathfrak M$; \note{schedule_symmetry_dec26} (Theorem 1) for all dimensions. AI review only. Main steps below.}
+
+\begin{proof}
+\emph{The flux is a field.} Fix a level $q$ and a partition of unity $\sum_x\chi_x=1$ with $\chi_x$ of size $a_q$ near $x\in a_q\Z^4$, and $f_x=1$ near $\supp\chi_x$ on the same scale. By linearity and independence of $f$
+\begin{equation}\label{eq:ch13-thin}
+  \omega((\mathsf q_\alpha O(V;g))W)=\sum_x\omega\big(J_{\mu\alpha}(\partial_\mu f_x)\,O(V;\chi_xg)\,W\big)\qquad\text{for all large }q .
+\end{equation}
+Seen from the scale $a_s\gg a_q$ each term is a product of two fields at almost the same point. By the product theorem (Theorem~\ref{thm:products}) the sum over $x$ is one array that is linear in $g$. Its readings of dimension at most $\bar w+\frac12$ define a vector $V_q$, which does not depend on $g$ or $W$. What is left has
+a higher dimension, and at a fixed level it is at most $C_{g,W}(a_q/a_0)^{1/5}$ for $\mathfrak M$; for general fields the pieces of lower dimension are removed first and treated by induction, and the exponent is close to one. So the left side of (\ref{eq:ch13-thin}) is $\omega(O(V_q;g)W)+O((a_q/a_0)^{1/5})$ for every $q$, and it does not depend on $q$. The space
+$\mathcal Q_{\bar w+1/2}$ has finite dimension, and finitely many pairs $(g,W)$ separate its points. So $V_q$ converges in this space, and the limit satisfies (\ref{eq:ch13-flux}) exactly.
+
+\emph{The algebra.} The flux of the field $\mathsf q_\beta J_{\mu\alpha}$ is $\{\mathsf q_\alpha,\mathsf q_\beta\}$: the surface of $J_\beta$ around the surface of $J_\alpha$ is the difference of a larger and a smaller surface around $E$. So $\mathsf q_\beta J_{\mu\alpha}$ is a conserved current of dimension four
+with charge two modulo four. Representation theory leaves for its antisymmetric part only $\epsilon_{\alpha\beta}\partial_\mu B$ with a scalar bilinear $B$, whose conservation gives $B=0$, and for its symmetric part an identically conserved improvement, with zero flux, and a current whose short-distance limit would be a conserved
+free bilinear with nonzero flux on $\lambda_-\lambda_-$. But $\mathsf q_\alpha$ annihilates $\bar\varphi$, whose short-distance limit is $\lambda_-\lambda_-$ (this is how $\varphi$ and $\bar\varphi$ are chosen in the space of the two scalars). So that part is zero too. In the same way $\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}$ is a conserved tensor of dimension four, and
+its antisymmetric part is an improvement. So
+\begin{equation}\label{eq:ch13-contact0}
+  \bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}=a\sum_\nu t^\nu_{\alpha\dot\alpha}\big(\Theta_{\mu\nu}+\text{improvement}\big)+\text{number},
+\end{equation}
+with the symmetric conserved $\Theta$. Its flux is the third anticommutator. At short distance it tends to the one of Lemma~\ref{lem:ch13-free}. So the constant $a$ is positive, and $\Theta$ is normalized to generate $\partial_\nu$.
+\end{proof}
+
+\section{The contact of two currents and the sign of the energy}
+
+The number in (\ref{eq:ch13-contact0}) is not fixed by local considerations. By invariance under translations and lattice rotations
+\begin{equation}\label{eq:ch13-m}
+  \omega\big(\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}(g)\big)=m\,t^\mu_{\alpha\dot\alpha}\int g,\qquad e:=-\frac ma .
+\end{equation}
+So with the mean value included
+\begin{equation}\label{eq:ch13-contact}
+  \bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}=a\sum_\nu t^\nu_{\alpha\dot\alpha}\big(\Theta_{\mu\nu}-e\,\delta_{\mu\nu}+\text{improvement}\big),\qquad \omega(\Theta_{\mu\nu})=0 .
+\end{equation}
+With the Euclidean sign $\Theta_{44}\leftrightarrow-(\text{energy density})$ (the flux of $\Theta_{\mu\nu}$ is $+\partial_\nu$ and $\partial_4=-H$) this is the usual contact of two supercurrents: with $T_{\mu\nu}=-\Theta_{\mu\nu}$ it is $-a\,t^\nu(T_{\mu\nu}+e\,g_{\mu\nu})$. So $e$ is the vacuum energy density in the additive normalization that the algebra
+fixes. It is not a free constant: a cosmological term cannot be added.
+
+\begin{external}\label{in:ch13-smooth}
+The correlation functions of the fields of $\mathfrak M$ at different points are $C^\infty$, and $|\partial^\gamma\omega(O_1(x_1)\cdots O_n(x_n))|\le C_{\gamma,\varepsilon}\,r^{-\sum w_i-|\gamma|-\varepsilon}$ with $r=\min(1,\min_{i\ne j}|x_i-x_j|)$. (Theorem 1 of \note{vacuum_energy_sign_dec25}. A derivative is, by the flux of $\Theta$,
+a surface integral at distance of order $r$, so it costs one more field and no short distance.)
+\end{external}
+
+\begin{proposition}\label{prop:ch13-sign}
+$m\le0$, that is $e\ge0$.
+\end{proposition}
+\src{\raggedright proved here from Input~\ref{in:ch13-smooth} and Proposition~\ref{prop:ch13-flux}, following Theorem 2 of \note{vacuum_energy_sign_dec25}.\par}
+
+\begin{proof}
+Let $\omega(\bar J_{\mu\dot\alpha}(x)J_{4\alpha}(y))=G_{\mu;\alpha\dot\alpha}(x-y)$ and $g_\mu=\sum\mathsf S_{\alpha\dot\alpha}G_{\mu;\alpha\dot\alpha}$. Then
+
+(i) $\partial_\mu g_\mu=0$ on $x\ne0$, and $g_\mu(-x)=-g_\mu(x)$, since $x\mapsto-x$ acts on two vector indices by $+1$ and on two spinor indices of opposite chirality by $-1$.
+
+(ii) The outward flux of $g$ around zero is $\Phi=-2m$. Indeed $\int G_{\mu;\alpha\dot\alpha}\partial_\mu f=m\,t^4_{\alpha\dot\alpha}$ by (\ref{eq:ch13-m}), $\sum\mathsf S_{\alpha\dot\alpha}t^4_{\alpha\dot\alpha}=2$, and $f$ decreases outwards.
+
+(iii) Let $\chi=\phi*\phi(-\,\cdot)$ with real $\phi\in C_c^\infty(\R^3)$, $\int\phi^2=1$, $\supp\chi\subset\{|\mathbf z|\le2\}$ and $\chi_R(\mathbf z)=\chi(\mathbf z/R)$. For $s>0$ put $A_R(s)=\int\chi_R(\mathbf z)g_4(s,\mathbf z)\dd\mathbf z$. By reflection positivity it is $R^{-3}\sum_\alpha\norm{[J_{4\alpha}(\frac s2,\phi_R)]}^2$. So $A_R\ge0$. It does not increase in $s$, since $\ee^{-sH}$ is a contraction semigroup with $H\ge0$.
+
+By conservation $A_R'(s)=h(s):=\int\sum_ig_i(s,\mathbf z)\partial_i\chi_R(\mathbf z)\dd\mathbf z$. So $h(s)\le0$ for $s\neq0$ ($h$ is even). Let $h^{\rm far}$ be the part of the integral with $|\mathbf z|>1$. The flux balance for the field $\chi_Rg$ between the surface of $\{|x_4|\le1,|\mathbf z|\le1\}$ and the planes $x_4=\pm s'$, $s'>1$, is
+\begin{equation}\label{eq:ch13-balance}
+   2A_R(s')-\Phi=2\int_0^1h^{\rm far}(s)\,\dd s+2\int_1^{s'}h(s)\,\dd s+O(R^{-2}) .
+\end{equation}
+The second integral is $\le0$. For the first use two bounds. The part $h-h^{\rm far}$ is at most $C_\varepsilon R^{-2}s^{-3-\varepsilon}$, because $|\partial_i\chi_R|\le C|\mathbf z|R^{-2}$ and $|g|\le C_\varepsilon|x|^{-7-\varepsilon}$. So $h^{\rm far}(s)\le C_\varepsilon R^{-2}s^{-3-\varepsilon}$. And
+$h^{\rm far}$ is smooth across $s=0$ and even, with second derivative at most $CR^{-1}R^3$. So $|h^{\rm far}(s)-h^{\rm far}(0)|\le CR^2s^2$. For $0<s_1\le1$ this gives $\int_0^1h^{\rm far}\le C_\varepsilon(R^{-2}s_1^{-2-\varepsilon}+R^2s_1^3)$. With $s_1=R^{-4/5}$
+\[
+   0\le2A_R(s')\le\Phi+C_\varepsilon R^{-2/5+\varepsilon}.
+\]
+Let $R\to\infty$. Then $\Phi=-2m\ge0$. Since $a>0$, $e\ge0$.
+\end{proof}
+
+The same argument shows $0\le A_R(s')\le ae+C_\varepsilon R^{-2/5+\varepsilon}$. If $H$ has a gap on the odd states, then $g$ decays exponentially, $\Phi=0$ and $e=0$. This is the Goldstone theorem for supersymmetry. We do not use a gap.
+
+\section{The vacuum energy is zero}\label{sec:ch13-energy}
+
+We now prove the opposite inequality. The idea is Witten's index with 't~Hooft's magnetic flux \cite{witten,thooft}. We compare two partition functions on the \emph{same} lattice with the \emph{same} bare coupling. In one of them supersymmetry is exact in finite volume in the limit $N\to\infty$, and the energy density vanishes identically.
+
+In this section we use the older trajectory of \note{antiperiodic_common_dec25}, in which all ratios $L_s$ are one constant $L=3^k$. It has the same bare couplings and spacings as the common schedule. The transfer is Theorem~\ref{thm:energyzero}(b). The box has the side $d=3^i$ and the volume $\cV_i=3^{4i}$. The coupling at level zero is $\beta_0=x+\delta$ with
+$\delta\in I=[0,R_*]$, where $R_*$ is a small multiple of the radius $r_0$ of the analyticity disk.
+
+\paragraph{The ensembles.}
+\textbf{A.} The gluino is antiperiodic on all four axes. $\cZ_A$ is its partition function. This is the ensemble of $\omega$.
+
+\textbf{P.} Let $\Omega_1=\ii\sigma_1$, $\Omega_2=\ii\sigma_2$, so $\Omega_1\Omega_2=-\Omega_2\Omega_1$. On the covering lattice the links satisfy $U(b+ne_\mu)=\Omega_\mu U(b)\Omega_\mu^{-1}$ for $\mu=1,2$ and are periodic on the axes $3,4$; $n$ is the side in sites. This is consistent, because
+conjugations by $\Omega_1$ and $\Omega_2$ commute. The gluino satisfies $\lambda(o+ne_\mu)=\Ad(\Omega_\mu)\lambda(o)$ for $\mu=1,2$ and is \emph{periodic} on the axes $3,4$. $\cZ_P$ is the partition function, with the same bare coupling. In the basis $T_1,T_2,T_3$
+\begin{equation}\label{eq:ch13-Ad}
+  \Ad(\Omega_1)=\mathrm{diag}(1,-1,-1),\qquad \Ad(\Omega_2)=\mathrm{diag}(-1,1,-1).
+\end{equation}
+So on each colour the rotations act by signs, like a spin structure does.
+
+\begin{lemma}\label{lem:ch13-P}
+\begin{enumerate}[label=(\alph*)]
+\item At $U=1$ no colour has a zero mode in P: each momentum satisfies $|p|\ge\pi/n$ in lattice units.
+\item $\cZ_P\ge0$, and the charge is conserved modulo four in P.
+\item The limits of the bare currents $J,\bar J$ are periodic in P, and $\sum_\mu\bar J_{\mu\dot\alpha}(\partial_\mu h)=0$ beside words away from $\supp h$, for every smooth $h$ on the torus.
+\end{enumerate}
+\end{lemma}
+\src{proved here, except the index statement in (b), which is \note{nonabelian_center_index}, and the estimates for the limits in P, for which see Input~\ref{in:ch13-P}.}
+
+\begin{proof}
+(a) By (\ref{eq:ch13-Ad}) the colours $1,2,3$ have the sign $-1$ on the axis $2$, on the axis $1$, and on both. So one momentum component lies in $\frac{2\pi}n(\Z+\frac12)$.
+(b) The seams are real matrices on the gluino, so the argument of Proposition~\ref{prop:pf} for the sign of the Pfaffian applies. The index of the adjoint overlap operator is $2(b_{12}b_{34}-b_{13}b_{24}+b_{14}b_{23})$ modulo four, where $b_{\mu\nu}\in\{0,1\}$ are the magnetic fluxes. Only $b_{12}=1$ is not zero, so the index is a multiple of four. With a
+second flux $b_{34}=1$ this would be false.
+(c) $J$ is gauge invariant, and the gluino is periodic up to a colour rotation. The identity of Proposition~\ref{prop:ch12-ward} is local in $\supp f$ and algebraic in the links. So it holds in P with the same coefficients $q,u$ as in A, and Theorem~\ref{thm:breaking} gives conservation. Since $\bar J$ is periodic, $h$ may be any smooth function on the torus.
+\end{proof}
+
+\begin{external}\label{in:ch13-P}
+Let $n_s$ be the side at the level $s$ and $\nu_s=n_s/b_s$. The arrays of P and A on supports that do not wind around the torus differ by at most $\ee^{-c\nu_s}$ times their bounds, if the numbers (couplings, waves, scalars) of A are used in both. The same holds for the extracted scalars at one root. In particular $D^P=\ee^{-u_0}\cZ_P$ is
+holomorphic in $\delta$ with $|D^P|\le\ee^{MV_0}$ on the disk, and $D^P\ge\ee^{-A_1V_0}$ for the finitely many boxes with $i$ below a fixed number. (Lemmas 1, 3 of \note{vacuum_energy_zero_dec26}.)
+\end{external}
+
+\begin{remark}\label{rem:ch13-P}
+The estimates of the renormalization steps are written for signs at the seams and not for constant colour rotations. The note argues that they carry over: every operation is local and gauge covariant, a colour rotation at the seam can be removed on each piece that does not wind, and on a winding piece it is a sign for each colour by (\ref{eq:ch13-Ad}), which the norms do not see. The full proofs were not written again for P.
+\end{remark}
+
+\paragraph{The quotient is at most one.} Let $D^A=\ee^{-u_0}\cZ_A$ and $r_i=\lim_ND^P/D^A$ where $\lim D^A\neq0$.
+
+\begin{lemma}\label{lem:ch13-r}
+$0\le r_i\le1$.
+\end{lemma}
+\src{Lemma 2 of \note{vacuum_energy_zero_dec26}; the argument with its main inequality is given here.}
+\begin{proof}
+Use the comparison integral of Chapter~\ref{ch:limits}, for which reflection positivity is exact at finite cutoff. Cut the torus at two opposite planes orthogonal to one axis. The antiperiodic partition function is a sum of squares, $\widetilde\cZ_A=\sum_{\alpha,\beta}\norm{K_{\alpha\beta}}^2$, where $K$ is the integral over one half and
+$\beta$ runs over strings of gluinos that cross the second plane. If the boundary condition on this axis is changed by the sign $-1$ of the gluino and by a colour matrix $\Omega$, then
+\[
+  \widetilde\cZ^{\Omega}=\sum_{\alpha,\beta,\beta'}(-1)^{|\beta|}\ip{K_{\alpha\beta}}{\mathsf T_{\beta\beta'}(\Omega)K_{\alpha\beta'}},
+\]
+with a unitary matrix $\mathsf T(\Omega)$ made of tensor powers of $\Omega$ and $\Ad\Omega$. By the Cauchy--Schwarz inequality $|\widetilde\cZ^\Omega|\le\widetilde\cZ_A$. The conditions on the other axes are real matrices which are the same for a row and its reflection, so they do not disturb positivity. Four changes lead from A to P. So $|\widetilde\cZ_P|\le\widetilde\cZ_A$.
+
+The true and the comparison integral, each divided by its scalars, have the same limit for $N\to\infty$ in a fixed box. In A this is Theorem~\ref{thm:rp}. In P compare the arrays at the level $s_0$ with $L^{s_0/2}\approx N$. There winding costs $\ee^{-cN^{19/10}}$ and the difference of the two integrals in A is $2^{-(N-s_0)}$. Only
+$O(\log N)$ steps remain, each with a loss of a power of $\log N$. So the difference at level zero is at most $(C\log N)^{C\log N}2^{-N/2}\to0$. Finally $\cZ_P\ge0$.
+\end{proof}
+
+\paragraph{The derivative of the quotient.}
+
+\begin{proposition}\label{prop:ch13-trace}
+Let $e_i$ be the number $e$ of (\ref{eq:ch13-m}) for the ensemble A in the box of side $3^i$. Where $\lim D^A>0$,
+\begin{equation}\label{eq:ch13-trace}
+   \partial_\delta\log r_i=-4\,\varkappa_i\,\cV_i\,e_i ,\qquad \tfrac{398}{399}\cdot\tfrac{\pi^2}3\le\varkappa_i\le\tfrac{400}{399}\cdot\tfrac{\pi^2}3 ,
+\end{equation}
+where the left side is $\partial_\delta r_i/r_i$.
+\end{proposition}
+\src{Lemma 4 and Proposition 1 of \note{vacuum_energy_zero_dec26}, with \note{trace_action_dec26}. The proof below uses Input~\ref{in:ch12-anomaly} and Input~\ref{in:ch13-P}.}
+
+\begin{proof}
+\emph{Step 1: the vacuum energy in P is zero.} Take the partition $\sum_x\chi_x=1$ of the torus and $f_x$ as in (\ref{eq:ch13-thin}), and
+\[
+   \mathcal J_q=\sum_x\sum_\nu\bar J_{\nu\dot\alpha}(\partial_\nu f_x)J_{\mu\alpha}(\chi_x).
+\]
+In A each term is the flux (\ref{eq:ch13-m}), so $\omega_A(\mathcal J_q)=m_it^\mu_{\alpha\dot\alpha}\cV_i$. In P the function $1-f_x$ is a smooth function on the torus with support away from $\chi_x$. By Lemma~\ref{lem:ch13-P}(c) with $h=1-f_x$ and $\partial_\nu f_x=-\partial_\nu h$ each term is zero. So $\omega_P(\mathcal J_q)=0$. In A this argument is not possible:
+there $\bar J$ changes sign around the torus, and $1-f_x$ is not a test function for it.
+
+\emph{Step 2: the two ensembles see the same local field.} As in Proposition~\ref{prop:ch13-flux}, $\mathcal J_q=a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\Theta_{\mu\nu}(1)+\nu_q+(\text{derivatives})+o(1)$, as an identity between expressions in the bare variables with the profile one. The number $\nu_q$ is a sum of scalars at single roots. They are the same in A and P up to
+$\sum_sV_s\,\ee^{-c\nu_s}(\dots)=o(1)$ by Input~\ref{in:ch13-P}. The derivatives vanish on the constant profile. So for the difference $\mathfrak D=\omega_P-\omega_A$
+\begin{equation}\label{eq:ch13-D}
+   a_i\sum_\nu t^\nu_{\alpha\dot\alpha}\,\mathfrak D(\Theta_{\mu\nu}(1))=-m_it^\mu_{\alpha\dot\alpha}\cV_i,\qquad\text{so}\quad \mathfrak D(\Theta_{\mu\nu}(1))=e_i\,\cV_i\,\delta_{\mu\nu}.
+\end{equation}
+
+\emph{Step 3: the trace is the action.} The coupling enters only through the bare inverse coupling. So $\partial_\delta\log\cZ=-\beta_N'\,\omega(\mathsf P_N(1))+\text{const}$ with $\mathsf P_N(1)=\sum_p(1-\frac12\Tr U_p)$ and $\beta'_N=\partial_\delta\beta_N$; the constant is the same in A and P. By the trace identity (Input~\ref{in:ch12-anomaly}) $\beta'_N\mathsf P_N=\varkappa_i\sum_\mu\Theta_{\mu\mu}$, up to an equation of motion, a number,
+and a field that tends to zero, with $\varkappa_i=\frac{\pi^2}3\lim\beta_N'$. The equation of motion has the same mean value in both ensembles, and the numbers cancel. So
+\[
+  \partial_\delta\log(\cZ_P/\cZ_A)\to-\varkappa_i\,\mathfrak D\Big(\sum_\mu\Theta_{\mu\mu}(1)\Big)=-4\varkappa_i\,e_i\,\cV_i .
+\]
+The bounds on $\varkappa_i$ are those of $\beta_N'$ on the trajectory (Theorem~\ref{thm:trajectory}). They say that a change of $\beta_0$ is passed on to $\beta_N$ with a factor between $\frac{398}{399}$ and $\frac{400}{399}$. (If $\cZ_P$ vanishes in the limit, use the unnormalized functional $r_i\omega_P$; then (\ref{eq:ch13-trace}) is $\partial_\delta r_i=-4\varkappa_i\cV_ie_ir_i$.)
+\end{proof}
+
+This is what one expects: if $\cZ_A=\ee^{-e\cV}$ and $\cZ_P=1$, then $r=\ee^{e\cV}$. A larger $\delta$ with a fixed number of sites means a smaller physical box, $\partial_\delta\cV=-4\varkappa\cV$.
+
+\paragraph{The recursion in the volume.} The partition functions depend only on the number of sites and the bare coupling. Fix an integer $K$. The lattice of the box $i$ with depth $N$ is also the lattice of the smaller box $i-kK$ with depth $N+K$. Its bare coupling at $\delta$ belongs to another value $\delta'=f(\delta)$ for the second reading. By the running of the coupling
+\begin{equation}\label{eq:ch13-shift}
+   \delta-f(\delta)\in\big[\tfrac3{\pi^2}K\log L-B_L,\ \tfrac3{\pi^2}K\log L+B_L\big]\subset[1,C_1]
+\end{equation}
+for $K$ large, and $r_i(\delta)=r_{i-kK}(f(\delta))$. (The limits are taken along $N_j$ and $N_j+K$. We suppress the label that records this; all bounds are uniform in it. Both sides are analytic after removing common zeros, so the equation extends to all $\delta\in I$ with $\delta\ge C_1$.)
+
+Put $u_i=-\cV_i^{-1}\log r_i\ge0$ and $e^-=\max(0,-e)$. By (\ref{eq:ch13-trace}) $\partial_\delta u_i=4\varkappa_ie_i$. Divide $\log r_i(\delta)=\log r_{i-kK}(f(\delta))$ by $\cV_i=L^{4K}\cV_{i-kK}$:
+\begin{equation}\label{eq:ch13-rec}
+  u_i(\delta)=L^{-4K}\Big(u_{i-kK}(\delta)-\int_{f(\delta)}^\delta4\varkappa_{i-kK}\,e_{i-kK}\,\dd\delta''\Big)\le L^{-4K}\Big(u_{i-kK}(\delta)+C\int_Ie^-_{i-kK}\,\dd\delta''\Big).
+\end{equation}
+
+\begin{lemma}\label{lem:ch13-int}
+Let $H_i(\delta)=M-V_0^{-1}\log D^A_i(\delta)\ge0$ be the deficit of the box.
+\begin{enumerate}[label=(\alph*)]
+\item There is $\theta_0>0$ with $\int_I\ee^{\theta_0H_i}\dd\delta\le C$ for all $i$. For each $\eta>0$, $|e_i|\le C_\eta\ee^{\eta H_i}$. So $e_i$ is bounded in $L^p(I)$ for each $p<\infty$, uniformly in $i$.
+\item For each $H$, $\sup\{e_i^-(\delta):H_i(\delta)\le H\}\to0$ as $i\to\infty$. Hence $E_i:=\int_Ie_i^-\dd\delta\to0$.
+\end{enumerate}
+\end{lemma}
+\src{Lemmas 6, 7 of \note{vacuum_energy_zero_dec26}; main steps here.}
+\begin{proof}
+(a) $D_i^A$ is holomorphic and bounded by $\ee^{MV_0}$ on a disk that contains $I$, and it is at least $\ee^{-AV_0}$ at one real point. By Jensen's formula it has at most $CV_0$ zeros $z_a$ in a smaller disk, and away from them $-V_0^{-1}\log|\cdot|$ is bounded. So $\ee^{\theta_0H_i}\le C\prod_a|\delta-\operatorname{Re}z_a|^{-\theta_0/V_0}$. For small $\theta_0$ the inequality between the geometric and the arithmetic mean bounds this by
+the mean of the functions $|\delta-\operatorname{Re}z_a|^{-1/2}$, whose integrals are bounded.
+
+$e_i=-m_i/a_i$ is a quotient of correlations in one cell. By the chessboard inequality a correlation in a cell of side $\ell$ costs at most $C_\ell\exp((H_i+M+1)(n_0\ell)^4)$, where $n_0$ is the number of sites per unit length at level zero. Choose $\ell$ small, depending on $\eta$. The number $a_i$ is bounded below in the same way: at a scale $a_q$ that depends logarithmically on this cost it is half of its free value, and between $a_q$ and $1$ it changes by at most $C_\varepsilon a_q^{-\varepsilon}$.
+
+(b) Suppose $e_{i_n}(\delta_n)\le-\epsilon$ with $i_n\to\infty$ and deficits at most $H$. The bounds that depend only on $H$ allow the construction of an infinite-volume limit $\omega'$ along a subsequence, as in Theorem~\ref{thm:volume}, with $e'=\lim e_{i_n}(\delta_n)\le-\epsilon$. But Proposition~\ref{prop:ch13-sign} holds for $\omega'$. This is a contradiction. The last statement follows, since by (a) the set $\{H_i>H\}$ has measure at most $C\ee^{-\theta_0H}$ and $e_i$ is bounded in $L^2$.
+\end{proof}
+
+\paragraph{No zeros of the quotient.} The definition of $u_i$ needs $r_i>0$. For small $i$ this is the lower bound in Input~\ref{in:ch13-P}. For the others use induction. By $r_i(\delta)=r_{i-kK}(f(\delta))$ the function $r_i$ is not identically zero. As a bounded quotient of holomorphic functions it is analytic near $I$, so it has finitely many
+zeros on $I$. Away from them $\partial_\delta u_i=4\varkappa_ie_i$, and $e_i$ is integrable by Lemma~\ref{lem:ch13-int}(a). So $u_i$ stays bounded, and there is no zero. In particular $u_i$ is absolutely continuous on $I$.
+
+\begin{theorem}[the vacuum energy]\label{thm:energyzero}
+Let $I'=[C_1,R_*]\subset I$ and let $(N_j)$ be a suitable fixed sequence of cutoffs.
+\begin{enumerate}[label=(\alph*)]
+\item $\cV_i^{-1}\log(\cZ_P/\cZ_A)\to0$ uniformly on $I'$ and $\int_{I'}|e_i|\dd\delta\to0$. For almost every $\delta\in I'$ there is a sequence of periods $3^{i_n}\to\infty$ such that every infinite-volume limit with $\beta_0=x+\delta$, along $(N_j)$ and then along these periods, has
+ \begin{equation}\label{eq:ch13-e0}
+    e=0,\qquad\text{that is}\quad \omega(\bar{\mathsf q}_{\dot\alpha}J_{\mu\alpha}(g))=0\ \text{ for all }g .
+ \end{equation}
+\item For almost every such coupling the cutoffs, the periods and the common schedule of Theorem~\ref{thm:schedule} can be selected so that Theorems~\ref{thm:cutofflimit}--\ref{thm:volume} hold and $e=0$. Then the numbers $c_\alpha(V;g)$ in (\ref{eq:ch13-flux}) are zero, for fields of all dimensions.
+\end{enumerate}
+\end{theorem}
+\src{\raggedright Theorem 1 of \note{vacuum_energy_zero_dec26} and Proposition 1, Theorem 2(a) of \note{schedule_symmetry_dec26} (AI review only). (a) is proved here from the statements above; (b) in its main steps.\par}
+
+\begin{proof}
+(a) Let $U_i=\sup_{I'}u_i$. For $i<kK$ it is finite by the lower bound in Input~\ref{in:ch13-P}. By (\ref{eq:ch13-rec}) $U_i\le L^{-4K}(U_{i-kK}+CE_{i-kK})$. (If $\delta\in I'$, both $\delta$ and the interval $[f(\delta),\delta]$ lie in $I$, and the first term on the right is evaluated at $\delta$ itself.) Since $E_i\to0$ and $L^{-4K}<1$, $U_i\to0$. By (\ref{eq:ch13-trace})
+\[
+   \Big|\int_{I'}4\varkappa_ie_i\,\dd\delta\Big|=|u_i(R_*)-u_i(C_1)|\le U_i,\qquad \int_{I'}e_i^+\dd\delta\le C(U_i+E_i)\to0 .
+\]
+So $e_i\to0$ in $L^1(I')$. A subsequence tends to zero almost everywhere. By Lemma~\ref{lem:ch13-int}(a) and Fatou's lemma the lower limit of the deficits along it is finite for almost every $\delta$. For such $\delta$ pass to a subsequence with bounded deficits. Along it the limits of Theorem~\ref{thm:volume} exist, and $m_i\to m$, $a_i\to a>0$, since these are quotients of values of the functional on fixed words. So $e=\lim e_i=0$.
+
+(b) The sequence $(N_j)$ does not depend on the coupling. Fix it and then the periods of (a). The exceptional sets of the construction are null sets for every prescribed sequence of periods. Every later choice, including the depths at which the index $J_s$ of the common schedule increases, only selects a subsequence. For fixed period the value $e_i$ does not depend on the subsequence of cutoffs, by (\ref{eq:ch13-trace}). So $e=0$ remains true.
+For one field of $\mathfrak M$ the numbers $c_\alpha$ are zero by charge or parity except for those proportional to $m$. For general fields approximate them by products of lower fields, whose total flux is zero by Proposition~\ref{prop:ch13-infinity} below.
+\end{proof}
+
+\begin{remark}\label{rem:ch13-limits}
+The result holds for almost every coupling in an interval, and the periods depend on the coupling. For a limit along a sequence that is given in advance it is not shown. P is used only at finite period. The statement is about the density; that the charges annihilate the vacuum is a separate step, which follows.
+\end{remark}
+
+\section{From the density to the charges}\label{sec:ch13-op}
+
+From now on $e=0$. Then (\ref{eq:ch13-qq}) and the table of variations hold without additive numbers. What remains is the flux at infinity: is $\omega(\mathsf q_\alpha W)=0$ when $f=1$ near \emph{all} fields? In a theory with a known forward cone this would be easy. Here $H\ge|\mathbf P|$ is not known in advance. It comes out of the same argument.
+
+\begin{lemma}[cone]\label{lem:ch13-cone}
+Let $\mathcal E$ be a space of words in $x_4>0$, closed under $\mathsf q_\alpha,\bar{\mathsf q}_{\dot\alpha},\partial_\nu$ and $T_{te_4}$, $t\ge0$. Suppose $\omega(\mathsf q_\alpha((\Theta E)F))=\omega(\bar{\mathsf q}_{\dot\alpha}((\Theta E)F))=0$ for $E,F\in\mathcal E$. Then on $\cD=\{[E]:E\in\mathcal E\}$ the operators
+$Q_\alpha[E]=[\mathsf q_\alpha E]$ and $Q_\alpha^\dagger[E]=-\sum_{\dot\beta}\mathsf S_{\alpha\dot\beta}[\bar{\mathsf q}_{\dot\beta}E]$ are well defined, $\ip{\Psi'}{Q_\alpha\Psi}=\ip{Q_\alpha^\dagger\Psi'}{\Psi}$, and
+\begin{equation}\label{eq:ch13-alg0}
+  \{Q_\alpha,Q_\beta\}=0,\qquad \{Q_\alpha,Q_\beta^\dagger\}=a\Big(H+\sum_kP_k\sigma_k\Big)_{\alpha\beta}.
+\end{equation}
+Moreover the joint spectral measure of $(H,\mathbf P)$ in each vector of $\cD$ is supported in $E\ge|\mathbf p|$.
+\end{lemma}
+\src{proved here, following Proposition 1 of \note{forward_cone_dec26}.}
+
+\begin{proof}
+The rule for $\Theta J$ gives $\mathsf q_\alpha(\Theta E)=(-1)^{|E|}\Theta(\sum\mathsf S_{\alpha\dot\beta}\bar{\mathsf q}_{\dot\beta}E)$. So the hypothesis and the rule of Leibniz say
+$\ip{\sum\mathsf S_{\alpha\dot\beta}\bar{\mathsf q}_{\dot\beta}E}{F}+\ip{E}{\mathsf q_\alpha F}=0$. If $[F]=0$, take $E=\mathsf q_\alpha F$; then $[\mathsf q_\alpha F]=0$. So $Q_\alpha$ is well defined, and the equation is the adjoint relation. By (\ref{eq:ch13-qq}) and $\partial_4=-H$, $\partial_k=-\ii P_k$ on classes,
+$\{\mathsf q_\alpha,\bar{\mathsf q}_{\dot\beta}\}=-a(t^4H+\ii\sum t^kP_k)_{\alpha\dot\beta}$. Multiply by $-\mathsf S_{\beta\dot\beta}$ and use $t^4\mathsf S^T=1$.
+
+For the last statement let $\xi\in\C^2$ be a unit vector and $Q_\xi=\sum\xi_\alpha Q_\alpha$. Then for $\Psi\in\cD$
+\begin{equation}\label{eq:ch13-pos}
+  0\le\norm{Q_\xi\Psi}^2+\norm{Q_\xi^\dagger\Psi}^2=a\ip{\Psi}{(H+\mathbf n\cdot\mathbf P)\Psi},\qquad n_k=\sum\xi_\alpha(\sigma_k)_{\alpha\beta}\bar\xi_\beta ,
+\end{equation}
+and $\mathbf n$ runs over all unit vectors. Fix $\mathbf n$, and let $\mu$ be the joint spectral measure of $H$ and $p=\mathbf n\cdot\mathbf P$ in $\Psi$. $\cD$ is invariant under $\ee^{-tH},H,P_k$. So $\int(E\pm p)|g(E,p)|^2\dd\mu\ge0$ for $g$ in the span of products of polynomials and $\ee^{-tE}$. Take $g=(E\mp p)p^jh(E)$ and add. With
+$(E+p)(E-p)^2+(E-p)(E+p)^2=2E(E^2-p^2)$ this is
+\[
+   \int E\,p^{2j+2}|h(E)|^2\dd\mu\le\int E^3p^{2j}|h(E)|^2\dd\mu .
+\]
+By density it holds for the indicator function $h$ of $[c,c']\subset(0,\infty)$. Iterating, $\int_{c\le E\le c'}Ep^{2j}\dd\mu\le c'^{2j}\int_{c\le E\le c'} E\dd\mu$ for all $j$. So $|p|\le c'$ almost everywhere there. Small intervals give $|p|\le E$ for $E>0$. On $E=0$ take $g=(1\pm p)\ee^{-tE}$, $t\to\infty$: $\int_{E=0}p(1\pm p)^2\dd\mu=0$ for both signs, and the difference is $4\int_{E=0}p^2\dd\mu=0$. Use countably many $\mathbf n$.
+\end{proof}
+
+\begin{proposition}[no flux at infinity]\label{prop:ch13-infinity}
+Let $e=0$. For every word $W$ of fields of $\mathfrak M$, $\omega(\mathsf q_\alpha W)=\omega(\bar{\mathsf q}_{\dot\alpha}W)=0$, and $H\ge|\mathbf P|$ on the closed span $\cH_{\mathfrak M}$ of the classes of such words. Both statements hold for words of gauge-invariant local fields of all dimensions.
+\end{proposition}
+\src{\raggedright Theorems 1, 2 of \note{forward_cone_dec26}; all dimensions: Theorem 2(a) of \note{schedule_symmetry_dec26}, and Theorem 1 of \note{generation_dec26} for $\cH_{\mathfrak M}=\cH$ (AI review only). The argument is given here with the estimates of the first step quoted.\par}
+
+\begin{proof}
+\emph{Step 1: thin words.} Let all points of $W$ lie in one hyperplane, say $x_4=0$ after a lattice rotation. Average $W$ over translations in a ball of radius $R$ in the hyperplane; this does not change $D=\omega(\mathsf q_\alpha W)$. Let $f\to\phi_R(\mathbf x)$ for $|x_4|<t$ and to zero for $|x_4|>t$. Then
+\[
+   D=j_-(t)-j_+(t)+o_1(t),\qquad j_\pm(t)=\omega(J_{4\alpha}(\pm t,\phi_R)\overline W_R),
+\]
+where $o_1$ is the flux through the side, an odd smooth function of $t$ with derivatives $O(R^2)$. By the Schwarz inequality for the reflections at $x_4=\mp\frac t2$, $|j_\pm|\le C(\mathsf A\mathsf B_\pm)^{1/2}$. Here $\mathsf A=R^{-3}\norm{[J_4(\frac t2,\phi_R)]}^2\le C_\varepsilon(R^{-2/5+\varepsilon}+R^{-2}t^{-2-\varepsilon})$ by the proof of
+Proposition~\ref{prop:ch13-sign} with $\Phi=0$; this is where $e=0$ enters. And $\mathsf B_\pm=R^3\norm{[T_{t/2}\overline W^{(\pm)}_R]}^2\ge0$, for $W$ and its reflection. The sum $\mathsf B_++\mathsf B_-$ is an integral over $\mathbf z$ of $G(t,\mathbf z)-G(-t,\mathbf z)$ for the correlation $G$ of $W$ with its reflection. So it is an odd smooth function up to the part with small $|\mathbf z|$, which is
+$O(t^{-K_W})$. A finite combination of the times $t,3t,5t,\dots$ removes the odd Taylor coefficients up to the order $k$ and is bounded below by $\mathsf B_++\mathsf B_-$, because these are Laplace transforms of positive measures. So $\mathsf B_++\mathsf B_-\le C(t^{-K_W}+R^3t^k)$. Take $t=R^{-1/(5K_W)}$ and $k$ large, and remove $o_1$ by a combination of times in the same
+way. Then $|D|\le CR^{-1/10+\varepsilon}+CR^{-1}\to0$.
+
+\emph{Step 2: induction.} Let $(\mathrm C_m)$ be the cone for vectors of words with at most $m$ fields, and $(\mathrm I_n)$ the vanishing of the flux for words with at most $n$ fields. $(\mathrm C_0)$ is trivial. $(\mathrm I_{2m+2})$ implies $(\mathrm C_{m+1})$ by Lemma~\ref{lem:ch13-cone}, since $(\Theta E)F$ has at most $2m+2$ fields. For the converse direction $(\mathrm C_m)\Rightarrow(\mathrm I_{2m+2})$ order the points by time, and
+consider $D=\omega(\mathsf q_\alpha(O_1(x_1)\cdots O_n(x_n)))$ as a function of the differences $u_j$ of the second coordinates. At $u=0$ the word is thin, and so are its derivatives, so all derivatives of $D$ vanish there. If $E_-E_+$ is the word cut between $x_j$ and $x_{j+1}$, a change of $u_j$ is a translation of $E_+$ by $u_je_2$, and
+\[
+   \omega(E_-T_{u e_2}E_+)=\ip{[\Theta E_-]}{\ee^{-sH-\ii uP_2}[E'_+]}
+\]
+is analytic for $|\operatorname{Im}u|<s$ if one of the two vectors satisfies the cone. By $(\mathrm C_m)$ this is so unless both sides have $m+1$ fields. In this case vary the middle difference first, while all others are zero; then both vectors are vectors of thin words, for which the cone holds by Step 1 and Lemma~\ref{lem:ch13-cone}. An analytic function of one variable with a zero of infinite order vanishes. So one difference after the other is freed, and $D=0$.
+
+\emph{All dimensions.} Fields of higher dimension are limits, beside other words, of combinations of words of $\mathfrak M$ with small supports, so the identities pass to them.
+\end{proof}
+
+\section{The charges as operators}
+
+Let $\cD_0$ be the span of $\Omega$ and all classes $[E]$ of words in $x_4>0$, and $\cD_\infty=\bigcap_kD(H^k)$. By Theorem~\ref{thm:operators} the fields $O(h)$, $h\in C_c^\infty(\R^4)$, at real time act on $\cD_\infty$ and leave it invariant; $\mathcal P(B)$ is the algebra generated by those with $\supp h\subset B$, and $\mathcal P_{\rm loc}=\bigcup_B\mathcal P(B)$ over bounded $B$. For $\chi\in C_c^\infty(\R^3)$ with
+$\chi=1$ for $|\mathbf x|\le1$, $\chi_R(\mathbf x)=\chi(\mathbf x/R)$, and $\eta\in C^\infty_c(\R)$ with $\int\eta=1$ the \emph{localized charge} is
+\begin{equation}\label{eq:ch13-loc}
+   Q_\alpha(R,\eta)=\int\eta(t)\,\chi_R(\mathbf x)\,J_{4\alpha}(t,\mathbf x)\,\dd t\,\dd\mathbf x .
+\end{equation}
+It is a local field, an operator on $\cD_\infty$.
+
+\begin{theorem}[the charges]\label{thm:charges}
+Let $e=0$.
+\begin{enumerate}[label=(\alph*)]
+\item (Closed operators.) There are closed operators $Q_\alpha$ with core $\cD_0$ and $Q_\alpha[E]=[\mathsf q_\alpha E]$. Their adjoints have the core $\cD_0$, too, and $Q_\alpha^*[E]=-\sum\mathsf S_{\alpha\dot\beta}[\bar{\mathsf q}_{\dot\beta}E]$. $D(H^{1/2})$ is contained in the domains of all $Q_\alpha$, $Q_\alpha^*$, and it is their common domain. For a unit spinor $\xi$ the closure $T$ of $\sum\xi_\alpha Q_\alpha|_{\cD_0}$ satisfies
+ \begin{equation}\label{eq:ch13-dom}
+   \norm{T\Psi}^2+\norm{T^*\Psi}^2=a\norm{(H+\mathbf n\cdot\mathbf P)^{1/2}\Psi}^2,\qquad D(T)\cap D(T^*)=D\big((H+\mathbf n\cdot\mathbf P)^{1/2}\big).
+ \end{equation}
+\item (Commutators.) If $A\in\mathcal P(B)$ with $B\subset\{|t|+|\mathbf x|<\varrho\}$, $\supp\eta\subset[-\tau,\tau]$ and $R>2\varrho+\tau$, then on $\cD_\infty$
+ \begin{equation}\label{eq:ch13-comm}
+    Q_\alpha(R,\eta)A-(-1)^{|A|}AQ_\alpha(R,\eta)=Q_\alpha A-(-1)^{|A|}AQ_\alpha=:[Q_\alpha,A\} ,
+ \end{equation}
+ and for a field $[Q_\alpha,O(V;h)\}=O(\mathsf Q_\alpha V;h)$ with the maps of Proposition~\ref{prop:ch13-flux}.
+\item (Limits as forms.) For $\Psi,\Psi'\in\cD_0$ and $\eta(t)=\tau^{-1}\eta_1(t/\tau)$, $|\ip{\Psi'}{(Q_\alpha(R,\eta)-Q_\alpha)\Psi}|\le CR^{-1}(\log R)^{1/2}$. The limit does not depend on $\chi,\eta$ or time. For fixed $\eta$ the vectors do not converge: $\sum_\alpha\norm{Q_\alpha(R,\eta)\Omega}^2$ grows like $R$, except for a discrete set of $\tau$.
+\item (Limits in norm.) For each $p\ge2$ there are complex profiles $\eta_R$ with $\int\eta_R=1$ and support in a fixed interval such that for $A\in\mathcal P_{\rm loc}$ and all $k$
+ \begin{equation}\label{eq:ch13-norm}
+   \big\|(1+H)^k\big(Q_\alpha(R,\eta_R)-Q_\alpha\big)A\Omega\big\|\le C_{A,k}R^{\frac12-p}.
+ \end{equation}
+\end{enumerate}
+All statements hold for the charges of $\bar J$ in the same way.
+\end{theorem}
+\src{\raggedright (a) \note{forward_cone_dec26}, Theorem 3, and \note{closed_adjoint_domains_dec26}; (b) \note{schedule_operators_dec26}, Theorem 4; (c) \note{charge_limits_dec26}; (d) \note{norm_charges_dec26} (AI review only). (a), (b), (d) are proved here from the results above and Theorem~\ref{thm:operators}; (c) up to one quoted estimate.\par}
+
+\begin{proof}
+\emph{(a)} By Proposition~\ref{prop:ch13-infinity} Lemma~\ref{lem:ch13-cone} applies to all words. $\cD_0$ is dense and invariant under $\ee^{-tH}$ and lies in every $D(H^k)$. So it is a core for each power of $H$. By (\ref{eq:ch13-pos}) and the cone, $\norm{Q_\alpha\Psi}^2+\norm{Q_\alpha^\dagger\Psi}^2\le2a\norm{H^{1/2}\Psi}^2$. By the adjoint relation both operators are closable. Denote their closures by
+$Q_\alpha,Q^\dagger_\alpha$. Then $D(H^{1/2})$ is in both domains and $Q_\alpha^\dagger\subset Q_\alpha^*$.
+
+We show equality. $Q_\alpha$ commutes with $\ee^{-tH}$ on $\cD_0$. Let $\Psi\in D(Q_\alpha^*)$. For $\Psi'\in\cD_0$
+\[
+   \ip{Q_\alpha\Psi'}{\ee^{-tH}\Psi}=\ip{Q_\alpha\ee^{-tH}\Psi'}{\Psi}=\ip{\Psi'}{\ee^{-tH}Q_\alpha^*\Psi}.
+\]
+So $Q_\alpha^*\ee^{-tH}\Psi=\ee^{-tH}Q_\alpha^*\Psi$. For $t>0$ the vector $\ee^{-tH}\Psi$ is in $D(H^{1/2})\subset D(Q_\alpha^\dagger)$. For $t\to0$ $\ee^{-tH}\Psi\to\Psi$ and $Q_\alpha^\dagger\ee^{-tH}\Psi\to Q_\alpha^*\Psi$. $Q_\alpha^\dagger$ is closed, so $\Psi\in D(Q_\alpha^\dagger)$.
+
+The same proof works for $T$. For $\Psi\in D(T)\cap D(T^*)$ (\ref{eq:ch13-pos}) holds for $\ee^{-tH}\Psi$, and its right side $a\int(E+\mathbf n\cdot\mathbf p)\ee^{-2tE}\dd\mu_\Psi$ increases to $a\norm{(H+\mathbf n\cdot\mathbf P)^{1/2}\Psi}^2$ as $t\downarrow0$, while the left side converges. Conversely, if $\Psi\in D((H+\mathbf n\cdot\mathbf P)^{1/2})$, then $T\ee^{-tH}\Psi$ is bounded in $t$. A bounded
+sequence has a weak limit point, and a closed graph is weakly closed. So $\Psi\in D(T)$, and in the same way $\Psi\in D(T^*)$. For two orthogonal spinors $\mathbf n_1=-\mathbf n_2$ and the two operators $H+\mathbf n_i\cdot\mathbf P$ add up to $2H$. So the intersection of all domains is $D(H^{1/2})$.
+
+\emph{(c)} We need the decay of the current. \emph{Claim: for an odd word $W$, $\norm{[T_{\rho e_4}W]}\le C\rho^{-3/2}(\log\rho)^{1/2}$.} Let $G(x)=\omega((\Theta W)T_xW)$. Then $G(\rho e_4)=\norm{[T_{\rho/2}W]}^2\ge0$, and exchanging the odd factors gives $G(-\rho e_4)=-\norm{[T_{\rho/2}\Theta W]}^2\le0$. Let $m(\rho)=\frac12(G(\rho e_4)-G(-\rho e_4))\ge0$. By the cone in all axis directions
+$G$ is analytic in the angles, with Fourier coefficients $O(\rho^{-|n|})$ on each circle through $e_4$. In $m$ only odd coefficients occur; so half the difference of the second angular derivatives at $\pm e_4$ is $-m+O(\rho^{-3})$. The cone also gives $\Delta G\ge0$ at $\rho e_4$ and $\le0$ at $-\rho e_4$. In polar coordinates
+\[
+   m''+\tfrac3\rho m'-\tfrac3{\rho^2}m\ge-C\rho^{-5}.
+\]
+The operator on the left annihilates $\rho^{-3}$ and maps $\rho^{-3}\log\rho$ to $-4\rho^{-5}$. The maximum principle gives $m\le\frac C4\rho^{-3}\log\rho+C'\rho^{-3}$, which is the claim. For the current itself $\norm{[J_\mu(\rho e_4)]}\le C\rho^{-5/2}$ (\note{charge_limits_dec26}, Lemma 2; there the spectral measure of $J$ and conservation are used). Reflecting at a plane half way,
+\begin{equation}\label{eq:ch13-decay}
+   |\omega(E_1J_{\mu\alpha}(x)E_2)|\le C|x|^{-3/2}(\log|x|)^{1/2}|x|^{-5/2}=C|x|^{-4}(\log|x|)^{1/2},
+\end{equation}
+also for $x_4$ with $|\operatorname{Im}x_4|\le\frac18|\mathbf x|$, by the cone. The time derivative of $\ip{\Psi'}{J_{4\alpha}(\sigma,\chi_R)\Psi}$ is the flux through the shell $|\mathbf x|\sim R$, at most $R^3\cdot R^{-1}\cdot R^{-4}(\log R)^{1/2}$. Its value is $\ip{\Psi'}{Q_\alpha\Psi}$ up to the flux of the rest of a function $f$ that is one near $E$, zero near
+$\Theta E'$, and spread over a region of size $R$: at most $R^4\cdot R^{-1}\cdot R^{-4}(\log R)^{1/2}$. This is the first statement.
+
+For the vacuum vector the two-point function of $J_4$ is a superposition of masses $m$ with a positive measure $\nu$. By conservation the density at $\mathbf p$ is proportional to $E\,\mathbf p^2$ for each mass (for $m=0$ to $E^3$). With $\mathbf p=\mathbf k/R$ and $\widehat\eta(E)=\int\ee^{\ii Et}\eta\,\dd t$
+\begin{equation}\label{eq:ch13-vac}
+  \sum_\alpha\norm{(1+H)^kQ_\alpha(R,\eta)\Omega}^2=R\int\dd\mathbf k\,\mathbf k^2|\widehat\chi(\mathbf k)|^2\int\dd\nu(m)(1+E)^{2k}|\widehat\eta(E)|^2,\quad E^2=m^2+\tfrac{\mathbf k^2}{R^2},
+\end{equation}
+which grows like $R$ unless $\widehat\eta$ vanishes at $\nu$-almost all masses. This is the fluctuation of the charge in the shell; it has nothing to do with a breaking of supersymmetry.
+
+\emph{(b)} Let $R'>R>2\varrho+\tau$. The current on the support of $\eta\otimes(\chi_{R'}-\chi_R)$ is spacelike to $B$. So it commutes or anticommutes with $A$ (Theorem~\ref{thm:operators}), and the left side of (\ref{eq:ch13-comm}) is the same for $R$ and $R'$. Let $R'\to\infty$. By (c) its matrix elements on $\cD_0$ tend to those of $[Q_\alpha,A\}$. For
+a field and a word $[E]$, $Q_\alpha O(h)[E]$ is the flux around both, which is the sum of the flux around $O$ and that around $E$; this holds in Euclidean time, and both sides are analytic in the time.
+
+\emph{(d)} Since $Q_\alpha\Omega=0$, (\ref{eq:ch13-comm}) gives $Q_\alpha(R,\eta)A\Omega=Q_\alpha A\Omega\pm A\,Q_\alpha(R,\eta)\Omega$ without an error. So only the vacuum vector matters. By (\ref{eq:ch13-vac}) it depends on $\widehat\eta$ at \emph{positive} energies only. Put $E_0=R^{-p}$, $b=p\log R$, $M=b^2/E_0$ and
+\begin{equation}\label{eq:ch13-eta}
+  \widehat\eta_R(z)=\prod_{j\ge1}\frac{\sin a_jz}{a_jz}\cdot\frac{\cos\sqrt{Mz-b^2}}{\cosh b},\qquad a_j=\tau\,\zeta(\tfrac43)^{-1}j^{-4/3},\quad\sum a_j=\tau .
+\end{equation}
+Both factors are entire. The first one is bounded by $\ee^{\tau|\operatorname{Im}z|}\exp(1-c|z|^{3/4})$, the second one by $2\ee^{(M|z|)^{1/2}}$, and $\frac12<\frac34$. By the theorem of Paley and Wiener $\eta_R\in C_c^\infty([-\tau,\tau])$, and $\int\eta_R=\widehat\eta_R(0)=1$. For $E\ge E_0$ the second factor is at most $1/\cosh b\le2R^{-p}$. For $0\le E\le E_0$ it is at most one, and there $|\mathbf k|\le E_0R$. So (\ref{eq:ch13-vac}) is at most
+\[
+   C_kR\cdot R^{-2p}+C_kR\,(E_0R)^5=C_k\big(R^{1-2p}+R^{6-5p}\big)\le2C_kR^{1-2p}.
+\]
+$A$ is bounded from $D(H^{k'})$ to $D(H^k)$. This is (\ref{eq:ch13-norm}).
+\end{proof}
+
+The profiles $\eta_R$ are complex and very large at negative energies. The adjoint of $Q_\alpha$ is therefore approximated by the localized charges of $\bar J$ and not by the adjoints of the $Q_\alpha(R,\eta_R)$, which diverge. If the current creates a massless state from the vacuum, this cannot be avoided (Proposition 2 of \note{norm_charges_dec26}).
+
+\begin{theorem}[the supersymmetry algebra]\label{thm:algebra}
+Let $e=0$ and normalize the current by $a=2$.
+\begin{enumerate}[label=(\alph*)]
+\item On $D(H)$, so on $\cD_\infty$,
+ \begin{equation}\label{eq:ch13-algebra}
+   \{Q_\alpha,Q_\beta\}=0,\qquad\{Q^*_\alpha,Q^*_\beta\}=0,\qquad \{Q_\alpha,Q_\beta^*\}=2\Big(H+\sum_kP_k\sigma_k\Big)_{\alpha\beta}=2(\sigma^\mu P_\mu)_{\alpha\beta},
+ \end{equation}
+ with $\sigma^0=1$, $P_0=H$ and no additive constant. The charges commute with $\ee^{\ii tH}$ and with spatial translations.
+\item $Q_\alpha\Omega=Q_\alpha^*\Omega=0$. A vector is annihilated by all $Q_\alpha,Q_\alpha^*$ if and only if it is invariant under translations. The $Q_\alpha$ are not both zero. $H\ge|\mathbf P|$.
+\item The charges form a Weyl spinor under the representation $U$ of the double cover of the Poincaré group of Theorem~\ref{thm:hilbert}: $[\Sigma_{\rho\sigma},\mathsf Q_\alpha]=(\mathsf S_{\rho\sigma}\mathsf Q)_\alpha$ on fields, and correspondingly for $U(g)Q_\alpha U(g)^{-1}$.
+\item $\mathcal P_{\rm loc}$, $\cD_\infty$ and $\mathcal P_{\rm loc}\Omega$ are invariant under the graded commutators with the charges, respectively under the charges. On all gauge-invariant local fields the iterated commutators give $\{[Q_\alpha,\cdot\},[Q_\beta,\cdot\}\}=0$, and for $Q_\alpha$ with $Q^*_\beta$ the derivative of the field along $2\sigma^\mu P_\mu$. For products $\ip{\Omega}{[Q_\alpha,A\}\Omega}=0$.
+\end{enumerate}
+\end{theorem}
+\src{\raggedright \note{forward_cone_dec26}, Theorem 3; \note{schedule_symmetry_dec26}, Theorems 2, 4; \note{schedule_operators_dec26}, Theorems 3, 4 (AI review only). (a), (b) are proved here from Theorem~\ref{thm:charges}; (c), (d) in their main steps.\par}
+
+\begin{proof}
+(a) On $\cD_0$ this is (\ref{eq:ch13-alg0}) with $a=2$. $Q_\alpha$ commutes with bounded functions of $H$, and $\norm{Q_\alpha\Psi}\le(2a)^{1/2}\norm{H^{1/2}\Psi}$. So $Q_\alpha$ maps $D(H)$ to $D(H^{1/2})$, and $\norm{Q_\alpha Q_\beta\Psi}\le2a\norm{H\Psi}$; the same holds with adjoints. $\cD_0$ is a core for $H$, so the identities extend to $D(H)$. $H$ and $\mathbf P$ are the generators of translations of Theorem~\ref{thm:hilbert}, with $H\Omega=0$.
+
+(b) The flux around the empty word is zero, so $Q_\alpha\Omega=Q_\alpha^*\Omega=0$. If all charges annihilate $\Psi$, then for $\Psi'\in\cD_0$ the last identity of (a) gives $\ip{(H+\mathbf P\cdot\sigma)_{\alpha\beta}\Psi'}{\Psi}=0$. The trace gives $H\Psi=0$, and then $\mathbf P\Psi=0$. The converse is (\ref{eq:ch13-dom}). If both $Q_\alpha$ were zero, $H=0$ by the trace of (a), and all correlations would be constant. But the two-point
+functions are singular at short distance.
+
+(c) By Theorem~\ref{thm:rotations} correlations are $\Spin(4)$-covariant. The commutator of a rotation with the flux of $J_\alpha$ is the flux of a conserved current of dimension $\frac72$ with one more index pair. By Theorem~\ref{thm:current}(b) it is a combination of the $J_\beta$. For the quarter turns, which are symmetries of the lattice, the matrix is that of a plus spinor. The representation $D$ of $\Spin(4)$ on the two-dimensional span of the $\mathsf Q_\alpha$ is continuous and agrees
+with the spinor representation on the lattice group, which acts irreducibly; so it is the spinor representation. The passage to real time is the one of Theorem~\ref{thm:rotations}: rotations of space act on classes by $U$, and rotations in the planes $(k,4)$ are the analytic continuation of boosts.
+
+(d) The invariance is Proposition~\ref{prop:ch13-flux} and Theorem~\ref{thm:charges}(b). The relations on fields of all dimensions follow from those on $\mathfrak M$, since the fluxes are derivations and words of $\mathfrak M$ approximate all local fields beside other words. The last statement follows from (b).
+\end{proof}
+
+\begin{remark}[what is not claimed]\label{rem:ch13-not}
+(i) No mass gap, no gluino condensate and no uniqueness of the vacuum is used or shown here. In the decomposition into sectors with one vacuum (Theorem~\ref{thm:sectors}) the algebra and $Q\Omega=0$ hold in almost every sector: $\int|\omega_\lambda(\mathsf q_\alpha W)|^2\dd\mu(\lambda)$ is a limit of spatial averages of $\omega(\mathsf q_\alpha(W\cdot\text{translated}))$, which vanish.
+(ii) Real combinations of the charges are not shown to be essentially self-adjoint. Products of two localized charges at equal radii are not treated; with very different radii they converge to the products of the charges.
+(iii) Contact terms at coinciding points in time-ordered products are not computed. The contact of two currents is known in the form (\ref{eq:ch13-contact}) with a fixed improvement.
+(iv) Elementary gluinos and Wilson loops do not lie in $\mathcal P_{\rm loc}$. The statements are about gauge-invariant local fields.
+(v) Everything is conditional on the inputs of the earlier chapters, and $e=0$ is available for almost every coupling of an interval and selected periods.
+\end{remark}

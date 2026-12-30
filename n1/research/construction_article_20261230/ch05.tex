@@ -1,0 +1,801 @@
+\chapter{One complete integration step}\label{ch:onestep}
+
+The preceding chapters produced the parts of the block transformation separately. Chapter~\ref{ch:block} gave the block maps of the gluino and of the gauge field, and Chapter~\ref{ch:quadratic} gave the stationary quadratic theory along the whole sequence of lattices. This chapter performs one integration with all interactions present. It takes a density on the lattice of level $s+1$, integrates over the fine fields at fixed coarse fields, and returns a density of the same form on the lattice of level $s$. The result is Theorem~\ref{thm:onestep}. Everything later in the article uses only that theorem and the norms in which it is stated.
+
+There is one point that decides whether such a theorem can be iterated. The correction terms must return in the same norm with a factor smaller than one, although $L^4$ fine positions are collected into one coarse position. Terms with many fields gain enough from the scaling of the fields. A scalar with no gluino field and a term with two gluino fields do not. For these two classes the first Taylor coefficients have to be removed before the step, and the present chapter shows that this removal is sufficient. Restoring the zeros after the step is the subject of Chapter~\ref{ch:coupling}. We state in \S\ref{sec:ch5-order} what that chapter has to supply.
+
+\begin{convention}\label{conv:ch5-letters}
+On a step $s+1\to s$ we write $V$ for the fine links and $U$ for the coarse links. (Part~I of \cite{nov} uses the opposite letters.) We abbreviate
+\[
+ y=x_{s+1},\quad g=y^{-1/2},\quad S=S_{s+1},\quad t=t_{s+1}=gS,\quad t'=t_s,\quad b=b_s,\quad L=L_{s+1},
+\]
+\[
+ h=h_{s+1},\qquad j=J_{s+1},\qquad D=J_s,\qquad R=J_s+1,\qquad P=J_s-2,\qquad w=w_s=g\,t' .
+\]
+Thus $D\ge5$, $P\ge3$ and $R\ge6$. Distances are periodic maximum distances. The letter $\beta$ without index is $\beta_{s+1}$.
+\end{convention}
+
+\section{The density that is transported}\label{sec:ch5-density}
+
+\subsection*{Four parts}
+
+At level $s$ the state of the calculation is a function of the links $U$ with values in the Fock space of the gluino slots. A \emph{slot} is a triple (site, spin, colour) together with a sign that says whether it creates or removes a particle. The function has the form
+\begin{equation}\label{eq:ch5-density}
+ \cA_s(U)=\ee^{\,u_s-S_s(U)}\;\mathrm{ev}_{U}\!\left[\ee^{E_s(U)}\,\mathcal P(K_s)(U)\right]v_s(U).
+\end{equation}
+Its parts are the following.
+
+\begin{enumerate}[label=(\alph*)]
+\item The number $u_s$ is the \emph{extracted scalar}. It does not depend on $U$. It is the total logarithm, not a logarithm per site.
+\item The gauge action is $S_s=\beta_sS_{\mathrm{cl},s}+S_{\mathrm{loop},s}$. The classical part $S_{\mathrm{cl},s}$ is the action obtained from the Wilson action by the blocking of Chapter~\ref{ch:block}, with unit coefficient. Near the identity it begins with a positive quadratic form in the plaquette curvature. The loop row $S_{\mathrm{loop},s}$ carries no factor $\beta_s$, and its norm is bounded uniformly in $s$. At the bare level the classical part is $\sum_p\frac12 r_p(U)^2$, with
+\begin{equation}\label{eq:ch5-chord}
+ r_p(U)=\norm{1-U_p},\qquad r_p(U)^2=2-\Tr U_p .
+\end{equation}
+\item The vector $v_s(U)$ is the \emph{stationary gluino part}. It is the filled state of the occupied band of the reference projection at level $s$, dressed with the quadratic graph and the scalar of Theorem~\ref{thm:stationary}:
+\begin{equation}\label{eq:ch5-vector}
+ v_s(U)=\ee^{-I_s(U)}\,\textstyle\bigwedge(1+C_s(U))\,\Psi_{H_s(U)} .
+\end{equation}
+Here $H_s(U)$ is the projection, $\Psi_{H}$ the unit vector filling its range, $C_s$ maps $\operatorname{ran}H_s$ to $\ker H_s$, and $I_s$ is the stationary logarithm.
+\item The arrays $E_s$ and $K_s$ are the corrections. They are families of exterior polynomials in the slots, with coefficients that are local functions of $U$. The map $\mathrm{ev}_U$ evaluates a monomial as an operator: a creating slot is first projected to $\ker H_s$, a removing slot to $\operatorname{ran}H_s$. All coefficients are even, commute with one another, are gauge covariant together with their slots, and change the number $\#\lambda_+-\#\lambda_-$ by a multiple of four.
+\end{enumerate}
+
+The first three parts are explicit. The corrections are controlled only through norms. The reason for splitting the correction into two arrays is that the logarithm of the density is a sensible object only where the gauge field is close to the identity.
+
+\subsection*{Good and bad plaquettes}
+
+\begin{definition}\label{def:ch5-flags}
+A plaquette $p$ of the level-$s$ lattice is \emph{good} if $r_p(U)\le t_s$ and \emph{bad} otherwise. A site is \emph{flagged} if it is a corner of a bad plaquette, and $\mathrm{Bad}(U)$ is the set of flagged sites.
+\end{definition}
+
+The threshold $t_s=x_s^{-1/2}S_s$ is larger than the typical size $x_s^{-1/2}$ of a fluctuation by the factor $S_s=\exp((\log\log x_s)^2)$. This factor is larger than every power of $\log x_s$ and smaller than every power of $x_s$. Bad plaquettes are therefore very improbable, while on good plaquettes the Taylor expansion still has a small parameter. Lemma~\ref{lem:ch5-scales} makes both statements quantitative.
+
+Each term of $E_s$ has a \emph{support} $X$, a finite set of sites that contains all links and slots which it reads, and an \emph{anchor} $o\in X$. The term is multiplied by the indicator that $X$ contains no flagged site. Each term of $K_s$ has a support $X$ and a nonempty assigned set $\mathcal F\subset X$, and it is multiplied by the indicator $\mathrm{Bad}(U)\cap X=\mathcal F$. We write
+\begin{equation}\label{eq:ch5-packing}
+ \mathcal P(K)(U)=\sum_{\substack{\{(X_i,\mathcal F_i)\}\ \text{pairwise disjoint}\\ \bigcup_i\mathcal F_i=\mathrm{Bad}(U)}}\ \prod_iK_{X_i,\mathcal F_i}(U).
+\end{equation}
+Thus every flagged site is assigned to exactly one factor $K$. If there is no flagged site, then $\mathcal P(K)=1$ and the density is an ordinary exponential. We call $E$ the \emph{regular} and $K$ the \emph{exceptional} correction. No logarithm of an exceptional factor is ever taken.
+
+\section{The norms}\label{sec:ch5-norms}
+
+A norm for the corrections must register four things: the extent of the support, the number and the position of the slots, the variation in the links, and the way in which the sum over terms is organized.
+
+\emph{Extent.} The \emph{cover number} $n_r(X)$ is the least number of balls of radius $r$, in maximum distance, whose union contains $X$ and whose intersection graph is connected. It has three elementary properties:
+\begin{equation}\label{eq:ch5-cover}
+ \begin{gathered}\operatorname{diam}X\le(2r+1)\,n_r(X),\qquad \abs X\le(2r+1)^4n_r(X),\\ n_r(X\cup Y)\le n_r(X)+n_r(Y)\ \text{ if }X\cap Y\ne\emptyset .\end{gathered}
+\end{equation}
+For the first, two intersecting balls have centres at distance at most $2r$, so a chain of $n$ balls has diameter at most $2r(n-1)+2r$. For the third, a common point of $X$ and $Y$ lies in a ball of each cover.
+
+\emph{Slots.} A monomial with slot list $I$ and anchor $o$ receives the weight $h_s^{\abs I}(1+d_o(I))^{P}$, where $d_o(I)$ is the largest distance from $o$ to a slot of $I$, and $d_o(\emptyset)=0$. The number $h_s\ge1$ is large. A contraction of two slots loses the factor $h_s^2$, so a large $h_s$ makes contractions small.
+
+\emph{Directions.} A link derivative at the link $e$ is a left derivative. We test the coefficient of a term with anchor $o$ on directions $\xi=(\xi_e)$ with
+\begin{equation}\label{eq:ch5-directions}
+ \abs{\xi_e}\le t_s\,(1+d(o,e))^{P}.
+\end{equation}
+A direction is thus as large as a typical admitted field, and it may grow away from the anchor. The growth is needed because the potential of a field with bounded curvature grows with the distance.
+
+\begin{definition}[Norms at level $s$]\label{def:norms}
+Fix an exponent $A>0$. For a coefficient $F$ with anchor $o$ let $\abs F_{o}$ be the maximum over $0\le k\le R_s$ of the supremum of $\abs{\partial_{\xi_1}\cdots\partial_{\xi_k}F}$ over all fields without flagged site in the support and all directions \eqref{eq:ch5-directions}.
+\begin{enumerate}[label=(\roman*)]
+\item The \emph{anchored norm} of a regular array is
+\[
+ \norm{E}_{A}=\sup_{o}\ \sum_{\text{terms with anchor }o}\ee^{A\,n_{b_s}(X)}\sum_{I}h_s^{\abs I}(1+d_o(I))^{P_s}\,\abs{E_{X,I}}_{o}.
+\]
+\item The \emph{hit norm} $\norm{E}^{\mathrm{hit}}_{A}$ is the same expression with the supremum over all sites $o'$ and the sum over all terms whose support contains $o'$, each term with its own anchor.
+\item The norm of an exceptional array is the hit norm in \emph{value}: the sum runs over all supports and all assigned sets, and $\abs{K_{X,\mathcal F,I}}$ is the supremum of the modulus. No derivative is taken.
+\end{enumerate}
+We write $\norm{E_s}$ and $\norm{K_s}$ for the norms with the exponent reserved for level $s$ in \S\ref{sec:ch5-order}, which is at least one.
+\end{definition}
+
+The two sums serve different purposes. A tree of intersecting supports is summed by asking which terms hit a given site; for this the hit norm is natural. The contraction factor of the step is available only in the anchored norm, because the anchor of the output term is the projection of the anchor of the input term. The norms are related as follows.
+
+\begin{lemma}\label{lem:ch5-anchorhit}
+$\norm{E}_{A}\le\norm{E}^{\mathrm{hit}}_{A}$ and $\norm{E}^{\mathrm{hit}}_{A-1}\le C(1+b_s)^4\,\norm{E}_{A}$.
+\end{lemma}
+\src{proved here.}
+\begin{proof}
+The first inequality holds because the anchor lies in the support. For the second let $X$ contain $o'$ and have anchor $o$. By \eqref{eq:ch5-cover}, $n_{b_s}(X)\ge d(o,o')/(2b_s+1)$. The sum defining the left side is therefore at most
+$\sum_o\ee^{-d(o,o')/(2b_s+1)}\norm E_A$, and the sum over $o\in\Z^4$ is at most $C(1+b_s)^4$.
+\end{proof}
+
+The factor $(1+b_s)^4$ is a power of $\log x_s$. It is harmless when it multiplies a term that has an additional factor $g$ or $S^{-1}$. It may not multiply the main contraction coefficient $C/L$. This is why the contraction of inherited terms is proved in the anchored norm throughout.
+
+\begin{definition}[Short zeros]\label{def:ch5-zeros}
+Let $m$ be a positive integer. A regular array $E$ of level $s+1$ has the \emph{short zeros with cutoff $m$} if the following holds.
+\begin{enumerate}[label=(\roman*)]
+\item Every term $f$ without slots and with $n_{b_{s+1}}(X)<m$ satisfies $f(1)=0$, and the Hessian of $a\mapsto f(\ee^{a})$ at $a=0$ vanishes on every pair of affine potentials $a_\mu(x)=c_\mu+\sum_\nu c_{\mu\nu}(x-o)_\nu$ with $c_\mu,c_{\mu\nu}\in\su(2)$.
+\item Let $k(\zeta)$, $\zeta\in\Z^4$, be the sum at $V=1$ of the coefficients of all two-slot terms with $n_{b_{s+1}}(X)<m$ in which the slots have displacement $\zeta$ on the lift, averaged over translations. Let $J=(1-H)kH$ be the kernel after the projections of $\mathrm{ev}$ at the free field. Then $\sum_\zeta J(\zeta)=0$ and $\sum_\zeta\zeta_\mu J(\zeta)=0$ for $\mu=0,\dots,3$.
+\end{enumerate}
+\end{definition}
+
+The first condition says that the correction contains neither a constant nor a kinetic term of the gauge field at small supports. The second says that it contains neither a mass nor a kinetic term of the gluino. On a step we use $m=\lceil L^{1/3}\rceil$, so that a support of cover number $n$ is short exactly if $n^3<L$.
+
+\section{Parameters and the order in which they are chosen}\label{sec:ch5-order}
+
+The proof contains constants of very different status. If a constant that depends on $L$ entered the factor $C/L$, nothing would be proved. We therefore fix the order of choices once and mark every constant accordingly.
+
+\begin{center}
+\begin{tabular}{@{}clp{8.6cm}@{}}
+\toprule
+order & chosen quantity & what it has to satisfy\\
+\midrule
+1 & orders $D,P,R$; cover exponents & finite lists for this index and its neighbours, including one spare unit of exponent for each of the finitely many operations below\\
+2 & $L=L(j)$, a power of $3$ & larger than constants $C_j$ that depend on item 1 only: $C_j/L\le1/2000$, $Am\le L$, cover losses $\le n/4$\\
+3 & $h=h(j)$ & $b_L/h^2\le L^{-j-3}$ and $2\sqrt{b_L}/h\le L^{-3/2}$, with the contraction bound $b_L$ of item 2\\
+4 & delay (lower bound on $x_s$) & every constant $C'_j$ that depends on items 1--3, and the reciprocal of every rate, is at most $(1+\log\log x_s)^{1/10}$\\
+5 & period & $n_s\ge b_s^2$ at every level that is used\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We write $C_j$ for a constant that depends only on item~1 and $C'_j$, $c'_j>0$ for constants that may depend on items~1--3. The index $j$ grows slowly along the sequence of lattices, and items 1--3 change with it. The delay means that a new index is introduced only at levels where $x_s$ is already so large that item~4 holds. The slot weight changes on finitely many levels before each change of index, by factors with
+\begin{equation}\label{eq:ch5-hratio}
+ 1\le h_{s+1}/h_s\le2 .
+\end{equation}
+Both ends of a step are estimated with $h=h_{s+1}$. Afterwards $h$ is replaced by $h_s\le h$, which decreases every norm. The schedule itself is constructed in Theorem~\ref{thm:schedule}.
+
+A \emph{scale polynomial} is a quantity $p$ with
+\begin{equation}\label{eq:ch5-p}
+ 0\le p\le C'_j(1+b_{s+1}+S_{s+1})^{C'_j}.
+\end{equation}
+Different occurrences of $p$ may be different; there are finitely many of them in one step.
+
+\begin{lemma}[Comparison of scales]\label{lem:ch5-scales}
+Let the constants obey item 4. For $x_s$ sufficiently large, and for every $\epsilon$ in a prescribed finite list of positive numbers,
+\begin{gather}
+ \log p\le(1+\log\log x_s)^3,\qquad C'_j(1+b_{s+1})^{C'_j}\le S_s^{1/10},\qquad p\,x_s^{-\epsilon}\le x_s^{-\epsilon/2},\label{eq:ch5-scales1}\\
+ p\,x_s^{\,C'_j}\big(\ee^{-c'_jb_s}+\ee^{-c'_jS_s^2}\big)\le\ee^{-(\log x_s)^{3/2}} .\label{eq:ch5-scales2}
+\end{gather}
+\end{lemma}
+\src{proved here; \note{schedule_step_dec26} (3)--(4).}
+\begin{proof}
+Put $\ell=\log\log x_s$. Since $x_{s+1}-x_s=\frac{11}{3\pi^2}\log L$ and $\log L\le(1+\ell)^{1/10}$, the ratio $x_{s+1}/x_s$ tends to one, and we may replace $s+1$ by $s$ in the estimates at the cost of fixed factors. Now $\log S_s=\ell^2$ and $\log b_s\le2\ell+1$. Hence $\log p\le\log C'_j+C'_j\cdot2(1+\ell)^2\le3(1+\ell)^{21/10}$, which is at most $(1+\ell)^3$ for large $\ell$. Likewise $C'_j\log(1+b_{s+1})+\log C'_j\le4(1+\ell)^{11/10}\le\ell^2/10$. The third bound follows because $(1+\ell)^3\le\frac\epsilon2\ee^{\ell}$ for large $\ell$. For \eqref{eq:ch5-scales2} note that $b_s\ge(\log x_s)^2$ and $S_s^2=\exp(2\ell^2)\ge(\log x_s)^2$ for $\ell\geq 1$, while the logarithm of the prefactor is at most $2(1+\ell)^{1/10}\log x_s$ and $c'_j\ge(1+\ell)^{-1/10}$.
+\end{proof}
+
+The second bound in \eqref{eq:ch5-scales1} is the reason for the two different scales $b_s$ and $S_s$. Powers of $b_s$ come from the size of windows and occur everywhere. Powers of $S_s$ come from the size of admitted fields. A power of $b_s$ can be paid by a small power of $S_s^{-1}$. A power of $S_s$ can only be paid by a power of $g$.
+
+\section{Statement of the theorem}\label{sec:ch5-statement}
+
+\begin{definition}\label{def:ch5-inputs}
+An \emph{admissible input} of the step $s+1\to s$ consists of a trial coupling and arrays $E,K$ with
+\begin{equation}\label{eq:ch5-domain}
+ \tfrac y2\le\Re\beta\le2y,\qquad \abs{\Im\beta}\le\frac{3y}{(1+\log y)^{30}},\qquad \norm{E}\le16w_s,\qquad\norm{K}\le16w_s,
+\end{equation}
+in the norms of level $s+1$, such that $E$ has the short zeros with cutoff $m=\lceil L^{1/3}\rceil$ and both arrays have the symmetries of \S\ref{sec:ch5-density}.
+\end{definition}
+
+Complex values of $\beta$ are admitted because Chapter~\ref{ch:coupling} finds the trajectory of couplings by an argument with holomorphic functions. The link variables stay real.
+
+\begin{theorem}[One integration step]\label{thm:onestep}
+Choose the parameters in the order of \S\ref{sec:ch5-order}. For every admissible input the integral over the fine fields at fixed $U$ is again of the form \eqref{eq:ch5-density}. There is a wave factor $z_s$, applied to the block map of the gluino, such that the new data satisfy
+\begin{equation}\label{eq:ch5-main}
+\begin{aligned}
+ \beta_s&=\beta_{s+1}+u_{g,s}+u_{f,s}-\Delta_s, & \abs{\Delta_s}&\le d_s=\frac{(\log x_s)^{1/100}}{S_s},\\
+ \norm{E_s}+\norm{K_s}&\le\frac{w_s}{1000}, & h_{s+1}^2\,\abs{z_s}&\le C_j\,\frac{w_s}{L},\\
+ W^\chi_{q_{f,s}}(E_s)&=0,\qquad G_{q_{g,s}}(E_s)=0, & \abs{u_s-u_{s+1}}&\le C'_j(1+\log x_{s+1})\,n_s^4 .
+\end{aligned}
+\end{equation}
+Moreover $E_s$ has the short zeros with the cutoff of the next step, and all output data are holomorphic along holomorphic families of admissible inputs. The same conclusions hold for the first step, whose input is the bare density with $\beta_N=\beta_{\mathrm{bare}}+2\kappa$. The constants do not depend on the period, on $s$, or on the number $N$ of steps.
+\end{theorem}
+\src{written proof in \note{schedule_step_dec26} \S\S1--3 with \note{order_integration_dec26} (AI review only); the proof below gives its main steps and uses Inputs \ref{ext:ch5-energy}--\ref{ext:ch5-startup} and Propositions \ref{prop:wavefit}, \ref{prop:couplingfit}.}
+
+Here $u_{g,s}$ and $u_{f,s}$ are the one-loop shifts of the coupling due to the gauge field and to the gluino, computed in Theorem~\ref{thm:oneloop}. The first equation holds for the true trajectory. For a trial sequence of couplings its right side is the \emph{output} coupling, and the difference from the trial value of the next level is kept as a separate quantity. The linear functionals $W^\chi_q$ and $G_q$ read off, at one small momentum $q$ of the mesh, the kinetic coefficient of the gluino and of the gauge field.
+
+Since $w_{s+1}\le w_s$, the output of one step is an admissible input of the next. Indeed $v^{-1/2}\exp((\log\log v)^2)$ has logarithmic derivative $v^{-1}\{-\tfrac12+2\log\log v/\log v\}$, which is negative for large $v$. The theorem can thus be iterated as long as the couplings stay in \eqref{eq:ch5-domain}. That they do is Theorem~\ref{thm:trajectory}.
+
+\subsection*{What Chapter~\ref{ch:coupling} supplies}
+
+The integration produces a regular array $F(z)$, which depends on the wave factor $z$ of the block map. It does not have the short zeros. Chapter~\ref{ch:coupling} defines the two readings and proves two statements, which we use in the following form.
+
+\begin{enumerate}[label=(\Alph*)]
+\item \emph{Proposition~\ref{prop:wavefit}.} Assume that $F$ is holomorphic in $\abs z\le g$ with $\norm{F(0)}_A\le C_jw_s/L$, and that $\norm{F(z)-F(0)-z\mathcal D}_A\le p\,g\abs z$, where $\mathcal D$ is the explicit variation of the stationary graph and $\norm{\mathcal D}_A\le C_jh^2$. Then there is a unique small $z_s$ with $W^\chi_{q_{f,s}}(F(z_s))=0$. It obeys $h^2\abs{z_s}+\norm{F(z_s)}_A\le C_jw_s/L$. Moving opposite two-slot terms between supports of cover number $1$ and $m$ gives the zeros of Definition~\ref{def:ch5-zeros}(ii), at a cost of the same size.
+\item \emph{Proposition~\ref{prop:couplingfit}.} Let a regular array of norm $\alpha\le C_jw_s/L$ be given. Its short constants are moved to $u_s$, and a multiple $d_{\mathrm{loc}}-d_q$ of $S_{\mathrm{cl},s}$ is moved to the coupling. The result has the zeros of Definition~\ref{def:ch5-zeros}(i) and $G_{q_{g,s}}=0$. Its norm is at most $C_j\alpha$, the preliminary additional exceptional terms have hit at most $C'_j(1+b_{s+1})^{C'_j}(\alpha+\abs{d_{\mathrm{loc}}}+\abs{d_q})$, and
+\begin{equation}\label{eq:ch5-delta}
+ \Delta_s=d_{\mathrm{loc}}-d_q,\qquad\abs{\Delta_s}\le C_j\,\alpha\,t_s^{-2}.
+\end{equation}
+\end{enumerate}
+
+The remainder of this chapter proves that $F$ exists, that $\norm{F(0)}_A\le C_jw_s/L$, and that the exceptional terms are exponentially small in $S^2$. The final section combines these facts with (A) and (B).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,node distance=8mm and 6mm,
+ box/.style={draw,rounded corners=2pt,align=center,font=\footnotesize,inner sep=3.5pt,minimum height=9mm}]
+\node[box](a){density at level $s+1$\\$\beta,\,E,\,K$};
+\node[box,right=of a](b){Gaussian law of\\$V$ and gluino, \S\ref{sec:ch5-law}};
+\node[box,right=of b](c){clusters and\\logarithm, \S\ref{sec:ch5-clusters}};
+\node[box,below=of c](d){bad fields, \S\ref{sec:ch5-large}:\\$\ee^{-cS^2}$};
+\node[box,left=of d](e){two moments, \S\ref{sec:ch5-cumulants}:\\$g^2(1+b)^C+p\,g^3$};
+\node[box,left=of e](f){inherited, \S\ref{sec:ch5-contraction}:\\$C/L$};
+\node[box,below=of e](k){readings (Chapter~\ref{ch:coupling}),\\density at level $s$, \S\ref{sec:ch5-assembly}};
+\draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(d);\draw[->](c.south west)--(e.north east);
+\draw[->](c.south west) to[out=200,in=40](f.north);
+\draw[->](d)--(k);\draw[->](e)--(k);\draw[->](f)--(k);
+\end{tikzpicture}
+\caption{The operations of one step and the size of their results. The first two sizes in the lower row are relative to the reference action; the third is a factor in front of the old correction.}
+\end{figure}
+
+\section{The joint law of the gauge fluctuation and the gluino}\label{sec:ch5-law}
+
+\subsection*{Coordinates}
+
+For fixed coarse links $U$ the block transformation determines a fine field $\bar V(U)$ that nearly minimizes the quadratic part of the action, after a tree gauge inside each block. We write the fine links that are not on the tree as
+\begin{equation}\label{eq:ch5-chart}
+ V_e=\ee^{a_e}\,\bar V_e(U),\qquad a=\bar a(U)+gZ .
+\end{equation}
+Here $\bar a$ is the centre of the affine part of the action, and $Z$ is the rescaled fluctuation. The law of $Z$ is Gaussian to leading order. Its covariance is $yC/\beta$, where $C$ is a positive matrix of finite range: an entry $C_{ee'}$ is computed in windows of radius proportional to $b$ and vanishes when the windows of $e$ and $e'$ do not meet.
+
+The following facts about this chart are taken from \cite{nov}. They concern the gauge field alone. In our regulator the weight per plaquette has an additional factor $w(U_p)$. It enters only the bare level and is treated in \S\ref{sec:ch5-startup}.
+
+\begin{external}[Energy of a bad region]\label{ext:ch5-energy}
+A \emph{seed} is a location where the fine curvature or the deviation of $U$ from the block average of $V$ exceeds a fixed multiple of $t$, or a flagged coarse site. Choose $L$ large, then the noise threshold, then the coupling. On a connected group of $m'$ seeds with its neighbourhood of radius $C_Lb$, assume that the rows of the action, the selections and the flags are computed from the same actual fields and that all unlisted places satisfy the opposite threshold inequalities. Then the classical action (without the factor $\beta$) is at least $c_Lt^2m'$. Replacing the action by its affine part in the surrounding annulus costs at most $C_Lb^6(t^3+t\,\ee^{-c_Lb})m'$.
+\end{external}
+\src{\nov{Lemma 10.3, (10.11), and Corollary 10.4}. Used with these thresholds.}
+
+\begin{external}[Covariance, centre and guards]\label{ext:ch5-cov}
+For the selected data of the preceding input, at fixed $L$ and small coupling:
+\begin{enumerate}[label=(\roman*)]
+\item $c_L\le C\le C_L$, also on every principal submatrix. Rows and columns of $C$ are summable with an exponential weight. Each positive derivative in the directions \eqref{eq:ch5-directions} of the output costs $C_Lt$ in these sums. The centre and its derivatives satisfy $\abs{\partial^k\bar a_e}\le C_Lt$ in the distance weight. The difference of the inverse of $C$ and the precision matrix of the action is a convergent ordered series of terms. The terms whose support contains a given site sum, with weight $\ee^{An(X)}$, to at most $C_L(1+b+S)^C\ee^{-c_Lb}$.
+\item If $\abs{Z_e}\le c_LS$ at all coordinates required by a test, then the fine plaquettes read there have $r_p$ below half of the seed threshold, and all charts read there are used strictly inside their domains.
+\item Under (ii) the first variation of a fine link in an output direction is, at distance $d$ from the anchor of the input term, at most $t(1+d)^P\{C_j+C_L(1+b)^Ct(1+\abs{Z})^C\}$. Higher variations satisfy the second bound only, up to a further power of $1+d$.
+\end{enumerate}
+\end{external}
+\src{\nov{Lemmas 10.5, 10.6, 10.8, Proposition 10.7, (10.17), (10.20), (10.24), (10.25), (10.30)}. The derivative orders there are fixed but arbitrary; we use them with $k=R$ and the direction power $P$.}
+
+\subsection*{The gluino at fixed gauge fields}
+
+At fixed $(U,V)$ the integral over the fine gluino modes is a finite-dimensional Gaussian Grassmann integral (Propositions~\ref{prop:ch3-det} and \ref{prop:ch4-transfer}). It has two effects. First, it multiplies the density by the scalar
+\begin{equation}\label{eq:ch5-spinscalar}
+ \exp\{I_s(U)-I_{s+1}(V)+\log\lambda_z(U,V)\},
+\end{equation}
+where $\lambda_z$ is the transfer scalar $\varLambda$ of \eqref{eq:ch3-lambda} for the block map with wave factor $z$. Second, it substitutes for every fine slot. Let $\psi_{i_1}\cdots\psi_{i_d}$ be a monomial in distinct slots. It becomes
+\begin{equation}\label{eq:ch5-wick}
+ \sum_{M}\pm\prod_{(i,i')\in M}\mathsf G(i,i')\prod_{i\notin M}\Big(\sum_{Y}\mathsf S(i,Y)\,\Psi_Y\Big),
+\end{equation}
+where $M$ runs over the partial pairings, $\mathsf G$ is the fluctuation propagator and $\mathsf S$ the open kernel from fine slots $i$ to coarse slots $Y$. Both are functions of $(U,V)$. If the reference projections on the two sides of a repaired region differ, the change is a product of exponentials of quadratic operators attached to that region. Their number is not bounded, and their sum is $\exp(C'_j(1+b)^4m')$ for $m'$ seeds \note{occupied_regions_dec24}.
+
+\begin{external}[Kernel sums]\label{ext:ch5-kernels}
+Let $l$ be the coarse distance from the parent of the fine site $i$ to $Y$, and let $\delta$ be a fine difference in $i$. On good fields, and at the free field for the lines with $\delta$,
+\begin{equation}\label{eq:ch5-kernels}
+\begin{gathered}
+ \sup_i\sum_{Y}(1+l)^P\abs{\mathsf S(i,Y)}\le C_jL^{-3/2},\qquad \sup_Y\sum_i(1+l)^P\abs{\mathsf S(i,Y)}\le C_jL^{5/2},\\
+ \sup_i\sum_Y(1+l)^P\abs{\delta^k\mathsf S(i,Y)}\le C_jL^{-3/2-k}\ (k=1,2),\qquad
+ \sup_i\sum_{i'}\abs{\mathsf G(i,i')}\le b_L .
+\end{gathered}
+\end{equation}
+The kernels are sums over paths, with an exponential weight in the path length at a rate that may depend on $L$. A derivative of a kernel in a direction \eqref{eq:ch5-directions} of size $t$ costs $C'_jt$ times a power of the length.
+\end{external}
+\src{Theorem~\ref{thm:block} and Propositions~\ref{prop:filter}, \ref{prop:ch4-transfer}; the orders $(P,R)$ and the second differences are in \note{order_kernels_dec26} (3)--(6) (AI review only). For the exterior norm compare \nov{\S119.2, (119.5)}.}
+
+The powers of $L$ are those of a field of dimension $3/2$. Summing \eqref{eq:ch5-kernels} over the $L^4$ fine sites of a block explains the relation $L^{5/2}=L^4L^{-3/2}$.
+
+\begin{lemma}[Cost per slot]\label{lem:ch5-slots}
+Give every incoming slot the weight $h$ and every outgoing slot the weight $h$. Then the sum over all pairings and all outgoing slots in \eqref{eq:ch5-wick}, relative to the weight $h^d$ of the monomial, is at most
+\begin{equation}\label{eq:ch5-slot}
+ \big(C_jL^{-3/2}+2\sqrt{b_L}/h\big)^d .
+\end{equation}
+\end{lemma}
+\src{proved here from \eqref{eq:ch5-kernels}.}
+\begin{proof}
+A pairing removes two slots, so relative to $h^d$ each pair carries $h^{-2}$, and each open slot carries weight one. Order the slots. Let the smaller slot of each pair be the sender and the larger one the acceptor. Give each acceptor a factor $u>0$ and each sender $u^{-1}$; these cancel in each pair. Now drop the requirement that senders and acceptors match. A slot is then open, or a sender that chooses its partner $i'$ freely, or an acceptor. Because the slots of the monomial are distinct, the sum over the partner is bounded by the last sum in \eqref{eq:ch5-kernels}. The three possibilities cost $C_jL^{-3/2}$, $b_L/(uh^2)$ and $u$. Take $u=\sqrt{b_L}/h$.
+\end{proof}
+
+By item~3 of the order of choices the bracket in \eqref{eq:ch5-slot} is at most $C_jL^{-3/2}$. No factorial of $d$ appears, although the number of pairings is of order $\sqrt{d!}$. If a product of several terms is contracted, equal slots in different factors cancel or meet in the support, and the same count applies to the whole list (\note{occupied_regions_dec24} \S2).
+
+\subsection*{The complex coupling}
+
+For complex $\beta$ the Gaussian density of $Z$ is complex. The integration is still over real $Z$. The following elementary estimate shows that its modulus is harmless, \emph{provided the unused coordinates are integrated first}.
+
+\begin{lemma}\label{lem:ch5-complex}
+Let $I$ be a set of $d_I$ real coordinates and let $C_I$ be the corresponding submatrix of $C$. The marginal of the normalized Gaussian density with covariance $yC/\beta$ on these coordinates is the Gaussian density with covariance $yC_I/\beta$. For $\beta$ as in \eqref{eq:ch5-domain}, its modulus is the real density with covariance $yC_I/\Re\beta$ times a constant which is at most
+\begin{equation}\label{eq:ch5-modulus}
+ \exp\Big\{\frac{9\,d_I}{(1+\log y)^{60}}\Big\}.
+\end{equation}
+\end{lemma}
+\src{proved here; \note{spin_gaussian_dec25} (3).}
+\begin{proof}
+Both sides of the first statement are holomorphic in $\Re\beta>0$ and agree for $\beta>0$. The density on $I$ is $(\beta/2\pi y)^{d_I/2}(\det C_I)^{-1/2}\exp\{-\frac{\beta}{2y}Z^{\mathsf T}C_I^{-1}Z\}$. Its modulus is the real density at $\Re\beta$ times $(\abs\beta/\Re\beta)^{d_I/2}=\exp\{\frac{d_I}4\log(1+(\Im\beta/\Re\beta)^2)\}$. By \eqref{eq:ch5-domain}, $\abs{\Im\beta}/\Re\beta\le6(1+\log y)^{-30}$, and $\log(1+v)\le v$.
+\end{proof}
+
+A support of cover number $n$ reads at most $C_L(1+b)^4n$ coordinates. Since $b$ is of order $(\log y)^2$, the exponent in \eqref{eq:ch5-modulus} is at most $C_L(1+\log y)^{-50}\,n$. It is paid by an arbitrarily small part of the cover weight, for supports of any size. If one estimated the full density before taking the marginal, the loss would be exponential in the volume.
+
+\begin{lemma}[Moments and tails]\label{lem:ch5-tails}
+Let $\mathbb P$ be the real Gaussian law with covariance $yC_I/\Re\beta$. Then for a set $q$ of coordinates $\mathbb P(\abs{Z_e}\ge c_LS\ \text{for all }e\in q)\le C_L^{\abs q}\ee^{-c'_L\abs qS^2}$. If $M\ge0$ is a symmetric matrix with $\operatorname{tr}M\leq \theta$ and $\norm M\le\theta\le c_L$, then $\E\,\ee^{Z^{\mathsf T}MZ}\le\ee^{C_L\theta}$.
+\end{lemma}
+\src{proved here.}
+\begin{proof}
+The covariance $\Sigma=yC_I/\Re\beta$ satisfies $\Sigma\le2C_L$. For $\norm{\Sigma^{1/2}M\Sigma^{1/2}}\le\frac14$ one has $\E\,\ee^{Z^{\mathsf T}MZ}=\det(1-2\Sigma^{1/2}M\Sigma^{1/2})^{-1/2}\le\exp(2\operatorname{tr}\Sigma^{1/2}M\Sigma^{1/2})$, because $-\frac12\log(1-v)\le v$ for $0\le v\le\frac12$. This gives the second claim. For the first take $M=\delta1_q$ with small $\delta$ depending on $L$ and use Chebyshev's inequality.
+\end{proof}
+
+\subsection*{The normalization}
+
+Three constants are extracted before any expansion: the normalizer of the bond average for each coarse link; the factor $s_\beta=(2\pi/\beta)^{3/2}j(0)$ for each fine link that is not on a tree, where $j(0)$ is the Haar density at the identity; and the determinant of the precision matrix at the flat field. A lattice of $n_s^4$ coarse sites has $4n_s^4$ coarse links and $4L^4n_s^4$ fine links, of which $(L^4-1)n_s^4$ are on trees. This leaves
+\begin{equation}\label{eq:ch5-linkcount}
+ 4L^4n_s^4-(L^4-1)n_s^4=(3L^4+1)\,n_s^4
+\end{equation}
+integrations. Each contributes at most $C'_j(1+\log y)$ to $\abs{u_s-u_{s+1}}$. This is the origin of the last bound in \eqref{eq:ch5-main}. Extracting the exact normalizers for complex $\beta$, and not their moduli, is essential for the same reason as in Lemma~\ref{lem:ch5-complex}. The bond normalizer is nonzero, since its ratio to the value at $\Re\beta$ differs from one by at most $C_L\abs{\Im\beta}/\Re\beta$.
+
+\section{From local factors to connected terms}\label{sec:ch5-clusters}
+
+After the extraction, the integrand is a product of a normalized local law and of many factors close to one: the exponentials of the cubic and higher terms of the action, of the scalar \eqref{eq:ch5-spinscalar}, of the terms of $E$, the ratios between the true quadratic form and $C^{-1}$, and the factors $K$. We need the logarithm of the integral as a sum of local terms, with bounds independent of the volume. This takes two expansions. The first produces a sum over disjoint families of integrated clusters. The second takes the logarithm of that sum.
+
+\subsection*{The algebraic identities}
+
+\begin{lemma}\label{lem:ch5-firstsum}
+Let $\nu$ be a normalized, possibly complex, finite product measure or Gaussian measure, and let $(1+f_\gamma)$ be finitely many factors with values in a commutative algebra. Let $f_\gamma$ depend on variables in a set $X_\gamma$. Assume that variables read in disjoint sets factorize under $\nu$. Then
+\begin{equation}\label{eq:ch5-firstsum}
+ \int\prod_\gamma(1+f_\gamma)\,\dd\nu=\sum_{\{\Gamma_1,\dots,\Gamma_k\}}\prod_{i=1}^k\rho(\Gamma_i),\qquad \rho(\Gamma)=\int\prod_{\gamma\in\Gamma}f_\gamma\,\dd\nu .
+\end{equation}
+The sum runs over families of nonempty sets of labels whose supports $X_\Gamma=\bigcup_{\gamma\in\Gamma}X_\gamma$ are pairwise disjoint and such that the intersection graph of $\{X_\gamma\}_{\gamma\in\Gamma}$ is connected.
+\end{lemma}
+\src{proved here.}
+\begin{proof}
+Expand the product into $\sum_{G}\prod_{\gamma\in G}f_\gamma$ over subsets $G$ of the labels. Decompose $G$ into the connected components of its intersection graph. The components have disjoint supports, so the integral factorizes. Every family of the stated type arises from exactly one $G$, its union.
+\end{proof}
+
+For the Gaussian law the assumption holds with $X_\gamma$ enlarged by the windows of radius $C_Lb$. If the cross blocks of $C$ vanish, then by Lemma~\ref{lem:ch5-complex} the marginal density is a product, also for complex $\beta$. The auxiliary random choices (trees, noise, repairs of bad links) have a joint law in which the choices at distance larger than $2b+c$ are independent (\note{spin_repair_dec25}); their windows are included in the supports.
+
+In the application, the decisions which terms are expanded depend on the seeds. The exact bookkeeping, including the exclusive alternatives and the flags, is the following statement. For our density the lists contain in addition the slots, the two gluino kernels and the regional changes of the occupied band. These have supports of the same kind.
+
+\begin{external}[Exact first sum]\label{ext:ch5-gas}
+For a finite truncation of every list of local factors, the output density equals the extracted scalar, times the exponential of the new comparison action, times a sum over finite families of components with pairwise disjoint supports whose assigned flag sets exhaust $\mathrm{Bad}(U)$. A component without flags contains the indicator that its support has no flagged site. A component with flags contains the indicator that the flags in its support are the assigned ones. All decisions recorded by a component read only data in its support.
+\end{external}
+\src{\nov{Lemma 11.1, (11.9)}; passage to infinite lists uses the absolute bounds of \S\ref{sec:ch5-largeproof}. The lists with gluino slots: \note{occupied_components_dec24} \S\S3--4 and \note{spin_gaussian_dec25} \S3 (AI review only).}
+
+For the second expansion we use polynomials attached to graphs. For a connected graph $\mathcal G$ on $\{0,\dots,k\}$ let
+\begin{equation}\label{eq:ch5-phi}
+ \varphi(\mathcal G)=\sum_{\substack{\mathcal C\subset\mathcal G\\ \text{connected, all vertices}}}(-1)^{\abs{\mathcal C}},
+\end{equation}
+with $\abs{\mathcal C}$ the number of edges.
+
+\begin{lemma}\label{lem:ch5-penrose}
+$\abs{\varphi(\mathcal G)}$ is at most the number of spanning trees of $\mathcal G$.
+\end{lemma}
+\src{proved here (Penrose's argument).}
+\begin{proof}
+Let $\mathcal C\subset\mathcal G$ be connected with all vertices. Let the layer of a vertex be its distance from $0$ in $\mathcal C$. Join each vertex $v\ne0$ to the vertex with the least label among its neighbours in the preceding layer. This gives a spanning tree $T(\mathcal C)$, in which every vertex has the same layer as in $\mathcal C$. For a given tree $T$, the graphs with $T(\mathcal C)=T$ are exactly those with $T\subset\mathcal C\subset T\cup\mathcal M(T)$. Here $\mathcal M(T)$ is the set of edges of $\mathcal G$ that join two vertices of the same layer of $T$, or a vertex to a vertex of the preceding layer with a larger label than its parent. Adding such edges changes neither the layers nor the parents, and any other edge does. The sum of $(-1)^{\abs{\mathcal C}}$ over this interval is $0$ if $\mathcal M(T)\ne\emptyset$ and $(-1)^{k}$ otherwise.
+\end{proof}
+
+\begin{proposition}[Convergence criterion]\label{prop:ch5-tree}
+Let $\rho(\Gamma)$ be even elements of a normed exterior algebra with supports $X_\Gamma$. Let $r\geq 1$, $A\ge0$, $v=(2r+1)^4$, and
+\begin{equation}\label{eq:ch5-B}
+ B=\sup_x\sum_{\Gamma:\,x\in X_\Gamma}\abs{\rho(\Gamma)}\,\ee^{(A+1)n_r(X_\Gamma)}.
+\end{equation}
+If $4vB\le\frac12$, then
+\begin{equation}\label{eq:ch5-log}
+ \sum_{\text{disjoint families}}\ \prod_i\rho(\Gamma_i)=\exp\Big\{\sum_{k\ge0}\frac1{(k+1)!}\sum_{(\Gamma_0,\dots,\Gamma_k)}\varphi(\mathcal G)\prod_{i=0}^k\rho(\Gamma_i)\Big\},
+\end{equation}
+where $\mathcal G$ is the graph of pairs with intersecting supports and only connected $\mathcal G$ contribute. For every $x$, the sum of the absolute values of all terms whose union $X$ of supports contains $x$, with weight $\ee^{An_r(X)}$, and with at least $k_0+1$ factors, is at most
+\begin{equation}\label{eq:ch5-treebound}
+ B\sum_{k\ge k_0}(4vB)^k\le2B\,(4vB)^{k_0}.
+\end{equation}
+\end{proposition}
+\src{proved here. Compare \nov{Lemma 12.1 and (12.14)}, \note{order_integration_dec26} (7).}
+\begin{proof}
+\emph{The identity.} The left side is $\sum_k\frac1{k!}\sum_{(\Gamma_1,\dots,\Gamma_k)}\prod_i\rho(\Gamma_i)\prod_{i<i'}(1-1[X_i\cap X_{i'}\ne\emptyset])$. A repeated label contributes zero, since a nonempty set meets itself. Expanding the product over pairs gives a sum over graphs on $k$ vertices. The sum over all graphs is the exponential of the sum over connected graphs, by the usual count of partitions of $\{1,\dots,k\}$ into blocks. All manipulations are justified for finitely many labels by the bound below, first for small multiples of $\rho$ and then by analyticity in this multiple. The infinite sums are limits of finite ones.
+
+\emph{The bound.} Mark in each term a factor whose support contains $x$, and call it $0$. There are at most $k+1$ choices, which changes $1/(k+1)!$ to $1/k!$. By Lemma~\ref{lem:ch5-penrose} it suffices to bound
+\[
+ \frac1{k!}\sum_T\ \sum_{\Gamma_0\ni x}\ \sum_{\Gamma_1,\dots,\Gamma_k}\ \prod_i\abs{\rho(\Gamma_i)}\,\ee^{An_r(X_i)},
+\]
+where $T$ runs over the trees on $\{0,\dots,k\}$ and supports joined in $T$ intersect. We used the third property in \eqref{eq:ch5-cover}. Orient $T$ away from $0$ and sum from the outermost vertices inwards. The support of a child meets that of its parent $X$ in one of at most $v\,n_r(X)$ sites. If vertex $i$ has $q_i$ children, this gives a factor $(v\,n_r(X_i))^{q_i}$. We pay for it with the spare unit of exponent, since $n^{q}\ee^{-n}\le q!$. The tree $T$ thus contributes at most $B^{k+1}v^k\prod_iq_i!$. Finally $\sum_T\prod_iq_i!$ counts the trees with labels $0,\dots,k$, root $0$, and an ordering of the children at each vertex. This number is $k!$ times the number of plane rooted trees with $k$ edges, which is at most $4^k$, because the contour walk of such a tree has $2k$ steps up or down.
+\end{proof}
+
+The hypothesis $4vB\le\frac12$ contains the volume of one ball of radius $r=b$. It is satisfied because the factors are bounded by $pg$, and $p\,g\,(1+b)^4\to0$ by Lemma~\ref{lem:ch5-scales}. The expansions are applied to the full Fock space valued integrand; all $\rho(\Gamma)$ are even and hence commute.
+
+\subsection*{The activities}
+
+We now bound the factors. A derivative or a moment of order at most $R$ in a cluster costs a fixed power of $1+b+S+n$, where $n$ is the total cover number of the cluster; it is absorbed in $p$ and in the spare exponential of $n$. The reason is Input~\ref{ext:ch5-cov}: an output direction of the form \eqref{eq:ch5-directions} moves $V$, $\bar a$ and $C$ by $C_Lt$ times a power of the distance. There are at most $R$ derivatives in all, so the powers do not grow with the number of factors. Hard tests that are not differentiable are placed on variables that are held fixed in the original Haar coordinates; this costs an additional $C_LS(1+b+n)^C$ per derivative (\note{order_integration_dec26} \S3).
+
+\begin{proposition}\label{prop:ch5-activities}
+With all supports, slots and derivatives included, the activities of the first expansion satisfy the following bounds in the hit norm with every exponent of the prescribed list.
+\begin{enumerate}[label=(\roman*)]
+\item A cluster without seed made of the terms of order one, two and at least three of the action and of the gluino scalar costs $p\,g$, $p\,g^2$ and $p\,g^3$. Its long paths, of length at least $c_Lb$, cost $p\,\ee^{-c_Lb}$.
+\item A term of $E$ costs $p\,\norm E$. A term of $K$ costs $p\,\norm K$ and in addition contains a seed.
+\item The change from wave factor $0$ to $z$ costs $p\,\abs z$ for $\abs z\le g$.
+\item Clusters with a seed, or with a coordinate $\abs{Z_e}\ge c_LS$, cost $C'_j\ee^{-c'_jS^2}$.
+\end{enumerate}
+\end{proposition}
+\src{written proof in \note{order_integration_dec26} \S\S3--4 and \nov{\S\S11--12} (AI review only); the proof here gives (i)--(iii) from the inputs, and (iv) is proved in \S\ref{sec:ch5-large}.}
+\begin{proof}[Proof of (i)--(iii)]
+In the chart \eqref{eq:ch5-chart} the argument of every local function is $\bar a+gZ$ with $\abs{\bar a}\le C_L(1+b)^Ct$ on a rectangle of radius $C_Lb$. A cubic term of the action is $\beta$ times three such arguments and costs at most $3y\,(p\,g)^3$, which is again of the form $p\,g$. A quartic term costs $y\,(pg)^4=pg^2$, and a remainder of degree five costs $pg^3$. The gluino scalar \eqref{eq:ch5-spinscalar} has no factor $\beta$. After subtraction of its flat value its terms of degree one, two and three cost $pg$, $pg^2$, $pg^3$. Derivatives in $U$ do not destroy these gains. If $i<k$ arguments of a term of degree $k$ are differentiated, then $k-i$ arguments and $i$ variations remain, each of size $p\,g$. The paths of length at least $c_Lb$ have the exponential weight of Input~\ref{ext:ch5-kernels}. The Gaussian moments of fixed order are bounded by Lemma~\ref{lem:ch5-tails}.
+
+For (ii) let the term have cover number $n$ at level $s+1$, $d$ slots and total kernel length $l$. Its enlarged support has cover number at most
+\begin{equation}\label{eq:ch5-newcover}
+ C_j\Big(1+\frac nL\Big)+C_jd+\frac{C_jl}{b}
+\end{equation}
+at level $s$: a ball of radius $b_{s+1}$ at level $s+1$ shrinks by the factor $L$, each slot adds one ball, and a path of length $l$ adds one ball per $b$ steps. The weight $\ee^{A(\cdot)}$ of \eqref{eq:ch5-newcover} is paid as follows. The part $C_jAn/L\le n/4$ is paid by the incoming weight $\ee^n$ through the choice of $L$, the part $C_jAd$ by the slot gain \eqref{eq:ch5-slot}, and the part $C_jAl/b$ by a fraction of the length weight, through the delay. The slot moment at the new anchor $o'$ is bounded by
+\begin{equation}\label{eq:ch5-moment}
+ (1+d_{o'}(I'))^P\le2^P(1+d_o(I))^P\prod_{i\ \text{open}}(1+l_i)^P ,
+\end{equation}
+because an outgoing slot is at distance at most $1+d_o(I)+l_i$. The factor $(1+l_i)^P$ is included in \eqref{eq:ch5-kernels}. The incoming moment is therefore used only once. Claim (iii) follows from Cauchy's bound, since all kernels are holomorphic in $z$ on a fixed disk.
+\end{proof}
+
+\section{Large fields}\label{sec:ch5-large}\label{sec:ch5-largeproof}
+
+A bad region has no small expansion parameter. Its contribution is small because the action is large there. Three effects compete: the gain from the action, the losses from replacing the measure and the reference states on the region, and the number of possible regions.
+
+\begin{proposition}\label{prop:ch5-large}
+The sum in the hit norm of all components that contain at least one seed or a coordinate $\abs{Z_e}\ge c_LS$ is at most $C'_j\exp(-c'_jS^2)$. The same holds after the second expansion, after changes of indicators whose hit is at most $p\,g$ or $C'_j(1+b)^{C'_j}\norm E$, and for derivatives up to order $R$ of integrated regular terms.
+\end{proposition}
+\src{proved here from Inputs \ref{ext:ch5-energy}--\ref{ext:ch5-gas}; details are in \S3 of \note{spin_gaussian_dec25}, in \S3 of \note{order_integration_dec26} and in \S4 of \note{occupied_regions_dec24}.}
+\begin{proof}
+Let a component contain $m'\ge1$ seeds. By Input~\ref{ext:ch5-energy} the density on its region has modulus at most $\exp(-c_L\Re\beta\,t^2m')$ before losses, and
+\begin{equation}\label{eq:ch5-price}
+ \Re\beta\;t^2\ge\tfrac y2\,g^2S^2=\tfrac12S^2 .
+\end{equation}
+The losses in the exponent are the following.
+\begin{enumerate}[label=(\alph*)]
+\item The annulus costs $C_L\abs\beta b^6(t^3+t\ee^{-c_Lb})$ per seed. Here $\abs\beta t^3\le3yg^3S^3=3gS^3$, which tends to zero with every power of $b$.
+\item At a seed the fine links are integrated with Haar measure, not with the Gaussian measure. The missing factors $s_\beta^{-1}$ cost at most $C_L(1+\log y)$ for each of the at most $C_L(1+b)^C$ links per seed.
+\item The change of the reference state of the gluino, of the repaired links and of the determinants costs $C'_j(1+b)^{C'_j}$ per seed. This is an exponential bound on the sum of all ordered products of quadratic generators, whose number is unbounded: a product of $k$ generators has weight $v^k/k!$ with $v\le C'_j(1+b)^4m'$, and derivatives add at most $\sum_k(1+k)^{R+2}v^k/k!\le C_R(1+v)^{R+2}\ee^v$. In particular no inverse of a physical overlap determinant occurs, and regions in which the rank of the reference projection changes are included.
+\item The number of connected regions with $m'$ seeds that contain a given site is at most $\exp\{Cm'(1+\log(1+b))\}$: consecutive seeds along a spanning tree have distance at most $C_Lb$, so one counts walks with at most $2m'$ steps and at most $(C_L(1+b))^4$ choices per step.
+\end{enumerate}
+In total the exponent is at most
+\begin{equation}\label{eq:ch5-balance}
+ -\tfrac12c_LS^2m'+C'_j(1+b)^{C'_j}(1+\log y)\,m'+o(1)\,m' .
+\end{equation}
+By Lemma~\ref{lem:ch5-scales} the positive terms are at most $S^{1/5}m'$, so that \eqref{eq:ch5-balance} is at most $-c'_jS^2m'$. If a component contains a large coordinate instead of a seed, then Lemma~\ref{lem:ch5-tails} gives the factor $\ee^{-c'_jS^2}$ for each distinct coordinate. The ratio factors between the exact and the windowed Gaussian are bounded by the second statement of that lemma. The factors are combined by H\"older's inequality with exponents $4,4,2$: fourth moments of the ratios, fourth moments of the tail indicators, second moments of the polynomials.
+
+For the second expansion multiply the activity of every component with $m'$ seeds by $\ee^{c''S^2m'}$ with $c''<c'_j$. The hypothesis of Proposition~\ref{prop:ch5-tree} still holds. Every connected term that contains a seed has at least one such multiplier; removing it gives the factor $\ee^{-c''S^2}$.
+
+The indicator of a regular term may have to be replaced by the indicator of a larger or smaller set. The difference is supported on fields with a flagged site in the larger set. It is then joined to the component that carries this flag and inherits its factor $\ee^{-c'_jS^2}$. The only requirement is that the hit of the replaced terms is small enough for Proposition~\ref{prop:ch5-tree}, and this is the stated condition. When the regular exponential is restored next to exceptional components, the clusters which meet these components are missing. They are written as the exponential of the negative sum of the missing clusters and expanded in the same way.
+\end{proof}
+
+This proposition explains the exponent in the threshold $t=gS$. With $S$ a large constant the loss (b) would win. With $S$ a power of $y$ the errors $p\,g^3$ below would not be small compared with $w=gt'$. The function $S=\exp((\log\log y)^2)$ lies between both.
+
+\section{Terms of low order without inherited correction}\label{sec:ch5-cumulants}
+
+\begin{proposition}\label{prop:ch5-generated}
+Let $z=0$ and $E=0$. After subtraction of the new comparison action with coupling $\beta+u_{g,s}+u_{f,s}$ and of the stationary gluino part of level $s$, the regular part of the logarithm has norm at most
+\begin{equation}\label{eq:ch5-generated}
+ C'_jg^2(1+b_{s+1})^{C'_j}+p\,g^3 .
+\end{equation}
+\end{proposition}
+\src{Step 1 is proved here. Steps 2 and 3 are the main steps of \note{occupied_generated_dec24}, \note{occupied_mixed_dec24} and \note{schedule_step_dec26} (6) (AI review only), with Input~\ref{ext:ch5-lowgauge} for the gauge terms.}
+
+The first term contains no power of $S$. This is necessary. Relative to the allowed size $w=gt'$ the two terms are
+\begin{equation}\label{eq:ch5-relative}
+ \frac{g^2}{w}=\frac g{t'}=\frac{\sqrt{x_s/x_{s+1}}}{S_s},\qquad \frac{p\,g^3}{w}=\frac{p\,g^2}{t'}\le p\,x_s^{-1/2}.
+\end{equation}
+With $(1+b)^{C'_j}\le S_s^{1/10}$ the first is at most $S_s^{-9/10}$. A single additional factor $S_s$ in front of $g^2$ would destroy the estimate.
+
+\begin{proof}
+\emph{Step 1: reduction to two moments.} Introduce a grade parameter $\zeta$. Multiply every factor of order $k\in\{1,2\}$ in Proposition~\ref{prop:ch5-activities}(i) by $\zeta^k$ and every other small factor, including those with a tail, by $\zeta^3$. Let $\epsilon_*=c\,[C'_j(1+b+S)]^{-M}$ with $c$ small and $M$ large, both fixed after $h$. For $\abs\zeta\le\epsilon_*/g$ the activities are bounded by $p\,\epsilon_*\le(1+b)^{-5}$ times a small constant if $M$ is large; the tail terms are small because $\ee^{-c'_jS^2}g^{-3}\to0$. Hence Proposition~\ref{prop:ch5-tree} applies uniformly on this disk, and the logarithm is a holomorphic function $\Lambda(\zeta)=\sum_k\Lambda_k\zeta^k$ with hit norm at most $1$. Cauchy's inequality gives $\norm{\Lambda_k}\le(g/\epsilon_*)^k$, so
+\begin{equation}\label{eq:ch5-cauchy}
+ \sum_{k\ge3}\norm{\Lambda_k}\le2\,(g/\epsilon_*)^3=p\,g^3 .
+\end{equation}
+The coefficients $\Lambda_1$ and $\Lambda_2$ are the first two cumulants of the local factors. Let $W_1,W_2$ be the parts of degree one and two in the link logarithms of the gluino exponent
+\begin{equation}\label{eq:ch5-W}
+ I_s(U)-I_{s+1}(V)+\log\lambda_0(U,V)-\log\lambda_0(1,1)+u_{f,s}S_{\mathrm{cl},s}(U)+(\text{two-slot part}),
+\end{equation}
+and let $R_3$ be the cubic part of the classical action. The terms which contain the gluino are
+\begin{equation}\label{eq:ch5-twomoments}
+ \E(W_1+W_2)-\beta\Cov(W_1,R_3)+\tfrac12\Cov(W_1,W_1).
+\end{equation}
+Indeed the exponent is $W_1+W_2-\beta R_3+\cdots$, its mean contributes the first term, and half of its variance contributes the others. A covariance is taken over $Z$ and over the auxiliary choices together.
+
+\emph{Step 2: counting powers.} In \eqref{eq:ch5-twomoments} remove the cutoffs $\abs{Z_e}\lesssim S$ on the finitely many arguments. This costs $g^{-C'_j}p\exp\{-c'_jS^2/(1+b)^{C'_j}\}$, which is smaller than $g^3$. The remaining expressions are Gaussian moments of polynomials. A term with $q_0$ factors $\beta$, $\nu$ link arguments and $j_0$ Gaussian contractions is $\beta^{r}$, $r=q_0-j_0$, times a polynomial of degree at least $\nu-2j_0$ in the coarse logarithms:
+\begin{center}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+term & $(q_0,\nu)$ & $j_0$ & (power $r$ of $\beta$, minimal degree)\\
+\midrule
+$W_1$ & $(0,1)$ & $0$ & $(0,1)$\\
+$W_2$, $W_1W_1$ & $(0,2)$ & $0,1$ & $(0,2)$, $(-1,0)$\\
+$\beta W_1R_3$ & $(1,4)$ & $0,1,2$ & $(1,4)$, $(0,2)$, $(-1,0)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each $r\in\{-1,0,1\}$ keep the Taylor polynomial in the coarse logarithms up to degree $2+2r$. The coarse logarithms are at most $C'_j(1+b)^{C'_j}t'$ in an axial gauge on a rectangle of radius $C_Lb$. The Taylor remainder is thus at most
+\begin{equation}\label{eq:ch5-chartrem}
+ C'_j(1+b)^{C'_j}\,y^{r}\,(t')^{3+2r}\le p\,g^3 .
+\end{equation}
+Every kept term with $r=-1$ has degree zero; it contains flat kernels and covariances only, and no power of $S$. Its size is $C'_jy^{-1}(1+b)^{C'_j}$, the first term of \eqref{eq:ch5-generated}. For $r=-1$ positive derivatives of the outgoing transport paths retain a factor $t'$ and are smaller. There remain the pairs (power, degree) $(0,1)$, $(0,2)$ and $(1,4)$, which are \emph{not} small enough by counting. They must cancel.
+
+\emph{Step 3: cancellation.} The stationary data of level $s$ were defined so that the classical (tree level) response of the gluino exponent is absorbed in $I_s$, $C_s$ and $u_{f,s}S_{\mathrm{cl},s}$. We verify that the integral reproduces this response. Set $U=\ee^{B}$, let $a_1(B)$ be the linear part of the stationary fine field and $a_2(B)$ its quadratic part. If $S(a,B)$ is the unscaled classical action, $S_3$ its cubic part and $C^{\mathrm{id}}$ the inverse of its Hessian in $a$, then stationarity at second order reads
+\begin{equation}\label{eq:ch5-a2}
+ a_2(B)=-C^{\mathrm{id}}\,\partial_aS_3(a_1(B),B).
+\end{equation}
+The centre $\bar a$ of the affine square in \eqref{eq:ch5-chart} has the same linear part but another quadratic part $\nu_2(B)$. Let $R_3=S_3-(S_{\mathrm{aff}})_3$ be the cubic part of the action beyond the affine square. Expanding $\partial_aS_{\mathrm{aff}}(\bar a(B),B)=0$ to second order gives $\partial_a(S_{\mathrm{aff}})_3(a_1,B)=-(C^{\mathrm{id}})^{-1}\nu_2(B)$. Gaussian integration by parts then yields
+\begin{equation}\label{eq:ch5-mixed}
+\begin{aligned}
+ (\partial_aW_1)\nu_2-\beta\Cov(W_1,R_3)
+ &=(\partial_aW_1)\big\{\nu_2-C^{\mathrm{id}}\partial_aR_3(a_1,B)\big\}\\
+ &=(\partial_aW_1)\big\{\nu_2-C^{\mathrm{id}}\partial_aS_3(a_1,B)-\nu_2\big\}=(\partial_aW_1)\,a_2(B).
+\end{aligned}
+\end{equation}
+The term of $\partial_aR_3$ that is quadratic in $Z$ was dropped: its mean is, for every link, a linear functional on $\su(2)$ that is invariant under colour rotations, hence zero. With \eqref{eq:ch5-mixed} the first two orders of \eqref{eq:ch5-twomoments} become
+\begin{equation}\label{eq:ch5-stationary}
+ W_1(a_1,B),\qquad W_2(a_1,B)+(\partial_aW_1)a_2(B)+\big\{\text{terms independent of }B\big\}.
+\end{equation}
+The displayed $B$-dependent terms are the Taylor coefficients of \eqref{eq:ch5-W} along the stationary fine field. By the defining equation of the stationary history (Theorem~\ref{thm:stationary}) they vanish for the untruncated kernels on the infinite cover. The terms independent of $B$ have the factor $\beta^{-1}$ and were counted above. The part of $\beta\Cov(W_1,R_3)$ without contraction, which has power one and degree four, is a product of two means and cancels in the covariance at fixed auxiliary choices. For the covariance over these choices one uses that the ideal mean of $W_1$ does not depend on them.
+
+The kernels in the actual integral are truncated at length $c_Lb$ and live on a torus of side $n_s$. The resulting error in the coefficients is at most $C'_j(1+b)^{C'_j}(\ee^{-c'_jb}+\ee^{-c'_jn_s})$. Even after multiplication by $y$ it is smaller than $g^3$, by Lemma~\ref{lem:ch5-scales}. The terms without gluino are covered by the following input. The errors have the size $p\,g^3$ in the hit norm, so sums over roots are controlled by Lemma~\ref{lem:ch5-anchorhit}.
+\end{proof}
+
+\begin{external}[Low orders of the gauge field]\label{ext:ch5-lowgauge}
+Without gluino terms and without inherited terms, the first two orders of the logarithm agree with the classical action of level $s$, with coefficient $\beta+u_{g,s}$, and its loop row, up to $C_L(1+b)^C\ee^{-c_Lb}$ in the summed Taylor coefficients of degree $2,\dots,2+2r$ at the powers $\beta^{r}$ with nonnegative $r\leq 1$. The conversion of these sums into local terms on good fields costs at most $p\,g^3$, and the terms of power $\beta^{-1}$ cost $C_Lg^2(1+b)^C$.
+\end{external}
+\src{\nov{(14.3)--(14.4), Lemma 14.1, (15.2)--(15.6)} with inherited terms set to zero and the loop row kept at the uniform size of the stationary history; the last bound is \note{occupied_generated_dec24} \S1.}
+
+Formula \eqref{eq:ch5-mixed} is the reason why gauge field and gluino must be integrated together. The expectation $\E(W_1+W_2)$ alone produces the wrong quadratic displacement $\nu_2$. The mixed covariance replaces it by $a_2$. Neither is small separately: both have power zero of $\beta$ and degree two in $B$.
+
+\section{Contraction of the inherited correction}\label{sec:ch5-contraction}
+
+Now let $E\ne0$ with norm $\eta\le16w_s$. We show that its contribution to the new regular array is at most $C_j\eta/L$.
+
+\begin{theorem}[Inherited terms]\label{thm:ch5-inherited}
+Let $E$ be an admissible input and $z=0$. The difference between the regular logarithms with and without $E$ has, for every exponent $A$ of the prescribed list, anchored norm at most
+\begin{equation}\label{eq:ch5-inherited}
+ \Big(\frac{C_j}L+\varepsilon\Big)\norm E,\qquad \varepsilon=C'_j(1+b_{s+1})^{C'_j}\big\{p\,g+t+S^{-1}+\ee^{-c'_jb}+\ee^{-c'_jS^2}\big\}\le L^{-j-2}.
+\end{equation}
+\end{theorem}
+\src{proved here from Inputs \ref{ext:ch5-cov}--\ref{ext:ch5-gas} and \ref{ext:ch5-response}; \note{order_integration_dec26} \S\S4--6. The scalar case follows \nov{Lemma 13.1}.}
+
+\subsection*{Terms with a second small factor}
+
+First we isolate the single term that needs care. Rescale the activity of each occurrence of $E$ by $\epsilon_*/\eta$ and that of every other small factor by $\epsilon_*/g$, with $\epsilon_*$ as in the proof of Proposition~\ref{prop:ch5-generated}. Proposition~\ref{prop:ch5-tree} still applies. A term with $E$ that contains another occurrence of $E$, another small factor, a seed or a tail loses at least two of these multipliers when the original sizes are restored. Hence the sum of all such terms is at most
+\begin{equation}\label{eq:ch5-nonprincipal}
+ p\,(\eta^2+g\,\eta)\le p\,g\,\eta .
+\end{equation}
+What remains is one occurrence of $E$, alone in its cluster in both expansions and linear. Its contribution is
+\begin{equation}\label{eq:ch5-single}
+ \mathcal T f(U)=\int\dd\nu(Z)\,\chi(Z)\,f\big(V(U,Z)\big)\Big|_{\text{slots replaced by \eqref{eq:ch5-wick}}} ,
+\end{equation}
+where $f$ is one term of $E$ and $\chi$ is an even function of $Z$ which restricts to $\abs{Z_e}\le c_LS$. The output anchor $o'$ is the parent of the anchor $o$ of $f$. A coarse site has $L^4$ children, so there are $L^4$ incoming anchors for one outgoing anchor.
+
+By Input~\ref{ext:ch5-cov}(iii), an output direction becomes an incoming direction of the class \eqref{eq:ch5-directions} up to a constant $C_j$ that is independent of $L$. All other variations contain an additional factor $C'_j(1+b)^{C'_j}t$ and belong to $\varepsilon$. Together with Lemma~\ref{lem:ch5-slots} and \eqref{eq:ch5-newcover}, a term of cover number $n$ with $d$ slots, of which $2q$ are contracted, is multiplied by at most
+\begin{equation}\label{eq:ch5-leading}
+ C_j\,\ee^{C_jAn/L}\,\ee^{-n}\,(C_jL^{-3/2})^{d-2q}\,(C_jL^{-j-3})^{q}
+\end{equation}
+relative to its contribution to $\norm E$, the incoming weight being $\ee^{n}$ or larger. The next table lists what this gives after multiplication by $L^4$.
+
+\begin{center}
+\begin{tabular}{@{}p{5.1cm}p{5.4cm}l@{}}
+\toprule
+class of terms & gain & after $L^4$\\
+\midrule
+long: $n^3\ge L$ & $\ee^{-n/2}\le C L^{-5}$ & $C_j/L$\\
+short, $d\ge4$ & at least $(C_jL^{-3/2})^4$ & $C_jL^{-2}$\\
+short, $d=2$, contracted & $C_jL^{-j-3}$, $j\ge5$ & $C_jL^{-4}$\\
+short, $d=2$, open & $L^{-3}$ from slots, $L^{-2}$ from the zeros & $C_j/L$\\
+short, $d=0$ & $L^{-5}$ from the zeros & $C_j/L$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the first line, $L^5\le n^{15}$ and $n^{15}\ee^{-n/2}\le C$. In the second line a contracted pair is smaller than two open slots, so the bound holds for every $q$. The first three lines need no cancellation. The last two do: without the zeros the factors would be $L^4L^{-3}=L$ and $L^4$. We treat them separately.
+
+\subsection*{Scalars with small support}
+
+\begin{external}[Response of the fine field]\label{ext:ch5-response}
+Let $n_{b_{s+1}}(X)<L^{1/3}$ and use the axial gauge at $o'$ for the coarse field, $U=\ee^{B}$, $B=t'\mathsf y$. There is a gauge transformation of the fine field such that, on the domain of $\chi$, the fine logarithms on $X$ are $t\,\mathsf u$ with $\mathsf u=T\mathsf y+\mathsf e+(g/t)\,\mathsf Z$. Here $T$ is linear, $\mathsf e$ is at most $C_L(1+b)^Ct$, and $\mathsf Z$ is linear in $Z$ up to terms bounded by $C_L(1+b)^Ct(1+\abs Z)^C$. All this holds in the norm $\sup_e\abs{\mathsf u_e}(1+d(o,e))^{-P}$ and with derivatives. In the same norm
+\begin{equation}\label{eq:ch5-split}
+ T\mathsf y=\mathsf c+\mathsf l+\mathsf r,\qquad \norm{\mathsf c}\le\frac{C_j}L,\qquad\norm{\mathsf l}\le\frac{C_j}{L^2},\qquad\norm{\mathsf r}\le\frac{C_j}{L^3},
+\end{equation}
+where $\mathsf c$ is constant and $\mathsf l$ is linear in $x-o$. The same splitting holds for the directions of differentiation.
+\end{external}
+\src{\nov{(13.6)--(13.11)}; $P\ge2$ is used for the remainder $\mathsf r$, which grows quadratically.}
+
+The powers have a simple origin. A coarse potential is spread over $L$ fine links, so the fine potential is smaller by $L^{-1}$. Each difference of the smooth fine field gains another $L^{-1}$.
+
+\begin{lemma}[Zeros of a short scalar]\label{lem:ch5-zeros}
+Let $f$ be a smooth gauge invariant function of the links in $X$, defined near the identity, satisfying Definition~\ref{def:ch5-zeros}(i). Put $\hat f(\mathsf u)=f(\ee^{t\mathsf u})$. Let $\mathsf c,\mathsf c_i$ be constant fields, $\mathsf l,\mathsf l'$ affine and $\mathsf v$ arbitrary. Then
+\begin{gather*}
+ \hat f(0)=0,\quad D\hat f(0)=0,\quad D^2\hat f(0)[\mathsf c,\mathsf v]=0,\quad D^2\hat f(0)[\mathsf l,\mathsf l']=0,\\
+ D^3\hat f(0)[\mathsf c_1,\mathsf c_2,\mathsf c_3]=0,\quad D^3\hat f(0)[\mathsf c_1,\mathsf c_2,\mathsf l]=0,\quad D^4\hat f(0)[\mathsf c_1,\mathsf c_2,\mathsf c_3,\mathsf c_4]=0 .
+\end{gather*}
+\end{lemma}
+\src{proved here; the statement is \nov{(13.12)}, with a slightly different argument.}
+\begin{proof}
+The value and the affine Hessian vanish by hypothesis. $D\hat f(0)$ is a linear functional on a sum of copies of $\su(2)$ which is invariant under simultaneous rotations. Averaging over rotations gives zero. Next differentiate the identity $f(V^{\lambda})=f(V)$ with respect to the gauge function $\lambda$ at $\lambda=0$ and then with respect to $V$ at $V=1$ in the direction $\mathsf v$. Since $D\hat f(0)=0$, the result is $D^2\hat f(0)[\partial\lambda,\mathsf v]=0$. On the lift, a constant field is $\partial\lambda$ with $\lambda$ linear.
+
+For the last three identities consider the field $\mathsf u_\sigma=\sigma\mathsf c+\sigma^2\mathsf l$ with a parameter $\sigma$. The logarithm of each plaquette of $\ee^{t\mathsf u_\sigma}$ is $\sigma^2$ times
+$t\,(\partial_\mu\mathsf l_\nu-\partial_\nu\mathsf l_\mu)+t^2[\mathsf c_\mu,\mathsf c_\nu]$, up to $O(\sigma^3)$, and this expression does not depend on the position. Pass to the axial gauge at $o$. Every link becomes a product of transported plaquettes on the strip between the link and the axes. The transports are $1+O(\sigma)$. Hence the link logarithm in this gauge is $\sigma^2t\,\mathsf l''+O(\sigma^3)$, where $\mathsf l''$ is the axial potential of a constant curvature, an affine field. By gauge invariance and the first four identities,
+\[
+ \hat f(\mathsf u_\sigma)=\hat f\big(\sigma^2\mathsf l''+O(\sigma^3)\big)=\tfrac{\sigma^4}2D^2\hat f(0)[\mathsf l'',\mathsf l'']+O(\sigma^5)=O(\sigma^5).
+\]
+Compare this with the Taylor expansion of $\hat f(\sigma\mathsf c+\sigma^2\mathsf l)$. The coefficient of $\sigma^3$ is $\frac16D^3\hat f(0)[\mathsf c,\mathsf c,\mathsf c]+D^2\hat f(0)[\mathsf c,\mathsf l]$, and the second term vanishes. The coefficient of $\sigma^4$ is $\frac1{24}D^4\hat f(0)[\mathsf c^4]+\frac12D^3\hat f(0)[\mathsf c,\mathsf c,\mathsf l]+\frac12D^2\hat f(0)[\mathsf l,\mathsf l]$, and the last term vanishes. Taking $\mathsf l=0$ gives $D^4\hat f(0)[\mathsf c^4]=0$, and then $D^3\hat f(0)[\mathsf c,\mathsf c,\mathsf l]=0$. Polarize.
+\end{proof}
+
+\begin{proposition}\label{prop:ch5-scalar}
+For a term $f$ without slots and with $n_{b_{s+1}}(X)<L^{1/3}$, in the norms of the two levels,
+\[
+ \abs{\mathcal Tf}_{o'}\le\Big(C_jL^{-5}+C'_j(1+b)^{C'_j}(t+S^{-2})\Big)\abs f_{o}.
+\]
+\end{proposition}
+\src{proved here from Input~\ref{ext:ch5-response}.}
+\begin{proof}
+The definition of $\abs{\cdot}_o$ implies $\abs{D^k\hat f(\mathsf u)[\mathsf v_1,\dots,\mathsf v_k]}\le C_j\abs f_o\prod\norm{\mathsf v_i}$ for $k\le R$ on the domain in question. We estimate the $i$-th derivative in $\mathsf y$ of $\mathcal Tf$.
+
+Let $i\ge5$. The leading term is $D^i\hat f$ applied to $i$ fields $T\mathsf y_1,\dots,T\mathsf y_i$, each of norm at most $C_j/L$. This gives $C_jL^{-5}$. All other terms contain a second variation of the fine field or a variation of the Gaussian law, and hence a factor $C'_j(1+b)^{C'_j}t$.
+
+Let $i\le4$. Expand in the fluctuation $(g/t)\mathsf Z$. The term of first order is odd in $Z$, up to an error with a factor $t$. The law and $\chi$ are even, so it integrates to zero. The term of second order costs $C'_j(1+b)^{C'_j}(g/t)^2=C'_j(1+b)^{C'_j}S^{-2}$. It uses at most $i+2\le6\le R$ derivatives of $f$. Replacing $T\mathsf y+\mathsf e$ by $T\mathsf y$ costs $C'_j(1+b)^{C'_j}t$. Removing $\chi$ costs $\ee^{-c'_jS^2}$. It remains to bound $D^i(\hat f\circ T)$ for $i\le4$.
+
+Expand $\hat f$ at zero to total order four, with $T\mathsf y$ in the arguments that are not differentiated. The remainder contains five factors $T\mathsf y$ or $T\mathsf y_i$, and is at most $C_jL^{-5}$. In the terms of order $k\le4$ insert \eqref{eq:ch5-split} in every argument. By Lemma~\ref{lem:ch5-zeros} the surviving combinations are
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+order & least suppressed surviving arguments & power of $L^{-1}$\\
+\midrule
+2 & $\mathsf l,\mathsf r$ & $2+3$\\
+3 & $\mathsf c,\mathsf c,\mathsf r$ or $\mathsf c,\mathsf l,\mathsf l$ & $1+1+3$ or $1+2+2$\\
+4 & $\mathsf c,\mathsf c,\mathsf c,\mathsf l$ & $1+1+1+2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every line gives $L^{-5}$.
+\end{proof}
+
+In the usual counting, a gauge invariant scalar with these zeros contains only operators of dimension larger than four. The five powers are what this counting gives in our norm, and we need only that five exceeds four. Summing the bound over the $L^4$ anchors gives $C_j/L$ plus a part of $\varepsilon$.
+
+\subsection*{Two open slots}
+
+Let $f$ have one creating and one removing slot, and small support. The slot factors give $L^{-3}$ and the anchors $L^4$. Two further powers are needed.
+
+\emph{Reduction to the free field.} Transport the colour indices of both slots to $o$. The coefficient becomes a function $\hat f(\mathsf u)$ with values in matrices, which is invariant under gauge transformations that are trivial at $o$. Its first derivative at zero vanishes on constant fields, by the argument of Lemma~\ref{lem:ch5-zeros} with $\lambda(o)=0$. Hence, by \eqref{eq:ch5-split}, the difference between $\hat f(T\mathsf y)$ and $\hat f(0)$ is at most $C_j\norm{\mathsf l+\mathsf r}+C_j\norm{T\mathsf y}^2\le C_jL^{-2}$ relative to $\abs f_o$. The first derivative in $\mathsf y$ obeys the same bound, and the derivatives of order $i\ge2$ are at most $C_jL^{-i}$. The fluctuation and the nonlinear errors cost $C'_j(1+b)^{C'_j}(t+S^{-1})$. Multiplying by $L^4\cdot L^{-3}$, this part contributes at most $C_j/L+\varepsilon$.
+
+There remains the value at the identity, $k=\hat f(0)$, with the open kernels $\mathsf S$ replaced by their free values. This replacement costs $C'_j(1+b)^{C'_j}t$. We sum over all short terms and average over translations. Since the slots are evaluated between $1-H$ and $H$, the kernel $k$ may be replaced by $J=(1-H)kH$. This kernel is not small, but its first two moments vanish.
+
+\begin{proposition}\label{prop:ch5-twoleg}
+Let $J(\zeta)$, $\zeta\in\Z^4$, be matrices with
+\begin{equation}\label{eq:ch5-Jhyp}
+ h^2\sum_\zeta(1+\abs\zeta_1)^P\norm{J(\zeta)}\le C\eta,\qquad \sum_\zeta J(\zeta)=0,\qquad\sum_\zeta\zeta_\mu J(\zeta)=0 ,
+\end{equation}
+and $P\ge2$. Let $\mathsf S_1,\mathsf S_2$ satisfy the free bounds \eqref{eq:ch5-kernels}. The coarse kernel
+\[
+ J'(Y,Y')=\sum_{x\in\Z^4}\sum_{\zeta\in\Z^4}\mathsf S_1(x,Y)\,J(\zeta)\,\mathsf S_2(x+\zeta,Y')
+\]
+satisfies $h^2\sup_Y\sum_{Y'}(1+\abs{Y'-Y}_1)^P\norm{J'(Y,Y')}\le C_j\,\eta/L$.
+\end{proposition}
+\src{proved here from \eqref{eq:ch5-kernels}; \note{order_integration_dec26} (9)--(12).}
+\begin{proof}
+Let $(T_\zeta\phi)(x)=\phi(x+\zeta)$ act on the fine variable of $\mathsf S_2$. By the two moment conditions we may replace $T_\zeta$ by
+\begin{equation}\label{eq:ch5-taylor}
+ Q_\zeta=T_\zeta-1-\sum_\mu\zeta_\mu(T_{e_\mu}-1).
+\end{equation}
+
+\emph{One basic bound.} Let $\delta^k$ be a product of $k\in\{0,1,2\}$ unit differences. For every $u\in\Z^4$,
+\begin{equation}\label{eq:ch5-basic}
+ \sup_Y\sum_{Y'}\sum_x(1+\abs{Y'-Y}_1)^P\norm{\mathsf S_1(x,Y)}\,\norm{(\delta^kT_u\mathsf S_2)(x,Y')}\le C_jL^{1-k}\Big(1+\frac{\abs u_1}L\Big)^P .
+\end{equation}
+Indeed the coarse distance from $Y$ to $Y'$ is at most the sum of the distances from $Y$ to the parent of $x$, from there to the parent of $x+u$, which is at most $4+\abs u_1/L$, and from there to $Y'$. The sum over $Y'$ costs $C_jL^{-3/2-k}$ for fixed $x$, and the sum over $x$ costs $C_jL^{5/2}$ for fixed $Y$.
+
+\emph{Short displacements, $r=\abs\zeta_1\le L$.} Write $T_\zeta-1$ as a telescoping sum over a path of $r$ unit steps. A step in the direction $e_\mu$ from $u$ is $T_u(T_{e_\mu}-1)$. After subtraction of $T_{e_\mu}-1$ it is $(T_u-1)(T_{e_\mu}-1)$, which is a sum of $\abs u_1\le r$ second differences. A step in the direction $-e_\mu$ from $u$ is $-T_{u-e_\mu}(T_{e_\mu}-1)$. After addition of $T_{e_\mu}-1$ it is again a sum of at most $r$ second differences. Hence $Q_\zeta$ is a sum of at most $r^2$ second differences with shifts of length at most $2L$. By \eqref{eq:ch5-basic} with $k=2$ it costs at most $C_jr^2/L$.
+
+\emph{Long displacements, $r>L$.} Estimate the three parts of \eqref{eq:ch5-taylor} separately, with $k=0,0,1$:
+\begin{equation}\label{eq:ch5-long}
+ C_j\Big\{L\Big(1+\frac rL\Big)^P+L+r\Big\}\le C_j\,L^{-1}(1+r)^P .
+\end{equation}
+For the first term, $L(2r/L)^P=2^Pr^PL^{1-P}\le2^Pr^PL^{-1}$ because $P\ge2$. For the others, $L\le r\le r^2/L$.
+
+In both cases the cost is at most $C_jL^{-1}(1+r)^P$. Sum over $\zeta$ with \eqref{eq:ch5-Jhyp}.
+\end{proof}
+
+The estimate \eqref{eq:ch5-long} is arranged so that no moment of $J$ beyond the order $P$ of the norm is used. A Taylor estimate that spent two additional moments would lose two orders in every step, and the induction would not close. On the torus the displacements are taken on the lift, with the sign $-1$ for each winding of the antiperiodic gluino; absolute sums are unchanged.
+
+\begin{proof}[Proof of Theorem~\ref{thm:ch5-inherited}]
+The terms with a second small factor are bounded by \eqref{eq:ch5-nonprincipal}, which is a hit bound and hence an anchored bound by Lemma~\ref{lem:ch5-anchorhit}. For the single terms use the table after \eqref{eq:ch5-leading}. The first three classes are immediate. The scalars are covered by Proposition~\ref{prop:ch5-scalar}. For two open slots, the difference from the free value was just estimated. The free value obeys Proposition~\ref{prop:ch5-twoleg}: the hypothesis \eqref{eq:ch5-Jhyp} follows from the short zeros and from the definition of the norm. Indeed two slots at displacement $\zeta$ have $\abs\zeta_1\le8d_o(I)$. The average over translations divides by the volume, which cancels the number of anchors. The convolution with the free projections $H$ and $1-H$, whose kernels decay exponentially, preserves the weighted sum up to a constant. The new two-slot terms are put on a common support of bounded cover number. The tails with displacement larger than $b$ cost $\ee^{-c'_jb}$, and the change of indicators is covered by Proposition~\ref{prop:ch5-large}. All errors are of the form listed in $\varepsilon$. The constants $C'_j$, $L^4$ and powers of $1+b$ in them are paid by Lemma~\ref{lem:ch5-scales}. In particular no power of $1+b$ multiplies the leading term $C_j/L$.
+\end{proof}
+
+\begin{remark}
+It is instructive to see where each hypothesis enters. The zero value in (i) of Definition~\ref{def:ch5-zeros} removes the vacuum energy, which would grow like $L^4$. The affine Hessian removes the kinetic term of the gauge field, which would be marginal. In (ii) the zero sum removes a gluino mass, which would grow like $L$, and the first moments remove the kinetic term of the gluino. After these four subtractions every remaining term has a negative power of $L$. The colour invariance and the charge rule exclude all other candidates: a term linear in the curvature, a pair of slots of equal charge, and terms with an odd number of slots.
+\end{remark}
+
+\section{The first step}\label{sec:ch5-startup}
+
+The integration starts from the bare density
+\begin{equation}\label{eq:ch5-bare}
+ \prod_p\ee^{\frac{\beta_{\mathrm{bare}}}2\Tr U_p}\,w(U_p)\ \Psi_{\Pi(U)},
+\end{equation}
+where $\Pi(U)$ is the filled projection $\frac12(1+\sign H(U))$ of Proposition~\ref{prop:ch3-fock}, and $w=f*f$ is the smooth weight with support in $\norm{1-U_p}<1/120$ (Chapter~\ref{ch:lattice}). We bring it into the form \eqref{eq:ch5-density}. The unusual factor is $w$. It is not close to a constant at its boundary, where it vanishes to infinite order. We do not take its logarithm there.
+
+\begin{lemma}[The collar]\label{lem:ch5-collar}
+There are $\kappa\ge0$ and a function $\varrho$, smooth near $0$ on $[0,\infty)$, such that for $r_p$ small
+\begin{equation}\label{eq:ch5-collar}
+ \log\frac{w(U_p)}{w(1)}=-\kappa\,r_p^2+\varrho(r_p^2),\qquad \varrho(0)=\varrho'(0)=0 .
+\end{equation}
+Moreover $0\le w(U)\le w(1)$ for all $U$. On good plaquettes, $r_p\le t$, the value of $\varrho(r_p^2)$ and its derivatives up to order $R$ in link directions of size $t$ are at most $C_Rt^4$.
+\end{lemma}
+\src{proved here; \note{gauge_weight} and \note{three_loop_step_and_collar_remainder} (16).}
+\begin{proof}
+$w(U)=\int f(V)f(U^{-1}V)\,\dd V$ is nonnegative, and the Cauchy--Schwarz inequality with the invariance of Haar measure gives $w(U)\le\int f^2=w(1)$. The function $w$ is smooth and central, hence a smooth even function of the angle $\theta$ of $U$, with $r^2=2-2\cos\theta$. An even smooth function of $\theta$ is a smooth function of $\theta^2$, and $\theta^2$ is a smooth function of $r^2$ near zero. As $w(1)>0$, the logarithm is smooth in $r^2$ near zero, which gives \eqref{eq:ch5-collar} with $\kappa=-\frac{\dd}{\dd r^2}\log w|_{0}$. Since $w\le w(1)$, $\kappa\ge0$.
+
+For the derivatives, $r_p^2$ is a smooth function of the links that vanishes to second order at $U_p=1$. Its first variation in a direction of size $t$ is at most $Cr_pt\le Ct^2$, and a variation of order $i\ge2$ at most $C_it^i\le C_it^2$. In a derivative of $\varrho(r_p^2)$ either one factor of this kind occurs together with $\varrho'(r_p^2)=O(t^2)$, or at least two factors occur. Both cases give $Ct^4$.
+\end{proof}
+
+By \eqref{eq:ch5-chord} the exponent on a good plaquette is, up to a constant,
+\begin{equation}\label{eq:ch5-shift}
+ -\tfrac12(\beta_{\mathrm{bare}}+2\kappa)\,r_p^2+\varrho(r_p^2),\qquad\text{so that}\qquad \beta_N=\beta_{\mathrm{bare}}+2\kappa .
+\end{equation}
+The smooth weight thus shifts the bare coupling by a fixed number and adds a regular term of order $t^4$. The shift is essential. If one kept $\beta_{\mathrm{bare}}$ as the coupling, a term $\kappa r_p^2$ with a nonzero Hessian would remain in the correction, in conflict with Definition~\ref{def:ch5-zeros}(i).
+
+\begin{external}[Wilson density in the required form]\label{ext:ch5-startup}
+For the plaquette density with coupling $\beta_N$ and without the factor $w$, the difference between $\beta_N\sum_p\frac12r_p^2$ and the action $S_N$ of the form used in the induction is a sum of local gauge invariant terms on good fields, which begin at the fifth order after the prescribed cubic and quartic parts are matched, and of long terms with weight $\ee^{-cb}$. On bad plaquettes the prescribed linear part of the action is at most $b_ft\,r_p$ with $b_f<1/8$.
+\end{external}
+\src{\nov{Lemma 16.1 and (16.2)--(16.5)}. The hypotheses there include the choice of the top index before $L$ and the delay.}
+
+\begin{proposition}\label{prop:ch5-startup}
+Let $t=t_N$ and $y=x_N$, and assume that $\Re\beta_N\ge y/2$ and $\abs{\beta_N}\le3y$. The density \eqref{eq:ch5-bare} equals a constant times a density \eqref{eq:ch5-density} at level $N$ whose arrays satisfy
+\begin{equation}\label{eq:ch5-startbounds}
+ \norm{E_N}\le C'_j(1+b_N)^{C'_j}\big\{y\,t^5+y\,t^3\ee^{-c'_jb_N}+t^4\big\},\qquad \norm{K_N}\le C'_j\ee^{-c'_jS_N^2},
+\end{equation}
+and both are at most $w_N/1000$.
+\end{proposition}
+\src{proved here from Input~\ref{ext:ch5-startup}, except for the restoration of the gluino state on bad fields, for which the written proof is in \note{occupied_startup_dec24} \S3 (AI review only).}
+\begin{proof}
+\emph{Regular terms.} By Input~\ref{ext:ch5-startup} the difference of the actions costs $\beta_N$ times five powers of $t$, or $\beta_Nt^3\ee^{-cb_N}$ for the long terms, with polynomial factors from lengths and roots. Lemma~\ref{lem:ch5-collar} adds $t^4$. Divide by $w_N=x_{N+1}^{-1/2}t_N$:
+\begin{equation}\label{eq:ch5-startratio}
+ \frac{\norm{E_N}}{w_N}\le C'_j(1+b_N)^{C'_j}\sqrt{\frac{x_{N+1}}{x_N}}\,\Big\{x_N^{-1/2}S_N^4+x_N^{1/2}S_N^2\ee^{-c'_jb_N}+x_N^{-1}S_N^3\Big\}.
+\end{equation}
+Each term tends to zero by Lemma~\ref{lem:ch5-scales}.
+
+\emph{Bad plaquettes.} Let $m'$ sites be flagged. A plaquette has four corners, so at least $m'/4$ plaquettes are bad. A bad plaquette has $r_p>t$ and keeps, after subtraction of the linear part, the action
+\[
+ \tfrac12r_p^2-b_ft\,r_p\ \ge\ \tfrac12r_p^2-\tfrac18r_p^2=\tfrac38r_p^2 .
+\]
+Multiplied by $\Re\beta_N\ge y/2$ this is at least $\frac3{16}yt^2=\frac3{16}S_N^2$ per bad plaquette, or $\frac3{64}S_N^2$ per flagged site. On all plaquettes that touch a flagged site, at most $24m'$ in number, keep the whole factor
+\[
+ 0\le\frac{w(U_p)}{w(1)}\,\ee^{\kappa r_p^2}\le\ee^{4\kappa},
+\]
+where we used $w\le w(1)$ and $r_p\le2$. No logarithm and no division by $w$ occurs, so the zeros of $w$ do no harm. Altogether the weight of a group with $m'$ flags is at most
+\begin{equation}\label{eq:ch5-startprice}
+ \exp\Big\{\Big(-\frac{3S_N^2}{64}+96\kappa\Big)m'\Big\}.
+\end{equation}
+
+\emph{The gluino.} The reference state at level $N$ is built with a repaired field $U_*$ that agrees with $U$ except in windows around flagged sites and whose plaquettes lie strictly inside the support of $w$. On the support of the bare density one passes from $\Psi_{\Pi(U_*)}$ to $\Psi_{\Pi(U)}$ by changing one group of windows after another. Different groups do not touch a common plaquette. Hence every plaquette of an intermediate field is a plaquette of $U$ or of $U_*$, the projection is defined for every intermediate field, and Proposition~\ref{prop:gap} applies. Each change costs $\exp(C'_j(1+b_N)^4m')$, including changes of the rank. By Lemma~\ref{lem:ch5-scales} this is small against \eqref{eq:ch5-startprice}. The groups are summed as in the proof of Proposition~\ref{prop:ch5-large}.
+\end{proof}
+
+At the first step there is no inherited kinetic term that would have to be fitted: the correction begins at the fourth order of $t$, so its value and its Hessian at the identity vanish, and there are no regular terms with slots. The short zeros therefore hold for $E_N$. If the top level lies at a change of index, \eqref{eq:ch5-startratio} is used with $j=J_N$.
+
+\section{Assembly}\label{sec:ch5-assembly}
+
+\begin{proof}[Proof of Theorem~\ref{thm:onestep}]
+Let an admissible input be given. For the first step take the input of Proposition~\ref{prop:ch5-startup}.
+
+\emph{1. The integral.} Fix a wave factor $\abs z\le g$. Extract the normalizers of \S\ref{sec:ch5-law}, apply Input~\ref{ext:ch5-gas} and Proposition~\ref{prop:ch5-tree}. By Propositions~\ref{prop:ch5-activities} and \ref{prop:ch5-large} the hypothesis $4vB\le\frac12$ holds after the delay. The integral is a density of the form \eqref{eq:ch5-density} with comparison coupling $\beta+u_{g,s}+u_{f,s}$, a regular array $F(z)$ and an exceptional array of norm at most $C'_j\ee^{-c'_jS^2}$. All series converge absolutely, uniformly in the period, and each term is holomorphic in $\beta$, $z$ and the input arrays. Hence so are the sums.
+
+\emph{2. The size at $z=0$.} By Proposition~\ref{prop:ch5-generated} and Theorem~\ref{thm:ch5-inherited},
+\begin{equation}\label{eq:ch5-F0}
+ \norm{F(0)}_A\le C'_jg^2(1+b_{s+1})^{C'_j}+p\,g^3+\Big(\frac{C_j}L+L^{-j-2}\Big)\,16\,w_s\le C_j\frac{w_s}L .
+\end{equation}
+In the last inequality we used \eqref{eq:ch5-relative}. The first two terms are at most $w_s(S_s^{-9/10}+p\,x_s^{-1/2})$ and hence at most $w_s/L$ by the delay.
+
+\emph{3. The dependence on $z$.} By Proposition~\ref{prop:ch5-activities}(iii) and the grading argument of Proposition~\ref{prop:ch5-generated}, $F(z)-F(0)$ is $z$ times the flat variation $\mathcal D$ of the stationary graph, up to terms with an additional factor $g$ or $z$. This is the hypothesis $\norm{F(z)-F(0)-z\mathcal D}_A\le p\,g\abs z$ of (A); the paths and lifts of the linear term are matched in \note{schedule_step_dec26} (7).
+
+\emph{4. The readings.} Proposition~\ref{prop:wavefit} gives $z_s$ with $h^2\abs{z_s}\le C_jw_s/L$ and an array of norm $\alpha\le C_jw_s/L$ with $W^\chi_{q_{f,s}}=0$ and the two-slot zeros. Proposition~\ref{prop:couplingfit} then gives the scalar zeros, $G_{q_{g,s}}=0$ and \eqref{eq:ch5-delta}. The second operation changes only scalar terms and does not disturb the first. From $w_s=x_{s+1}^{-1/2}t_s$,
+\begin{equation}\label{eq:ch5-deltafinal}
+ \abs{\Delta_s}\le C_j\frac{w_s}{L\,t_s^2}=\frac{C_j}{L\,S_s}\sqrt{\frac{x_s}{x_{s+1}}}\le\frac{(\log x_s)^{1/100}}{S_s}=d_s .
+\end{equation}
+
+\emph{5. The final norms.} The constant $C_j$ in the bound of the regular array depends only on the first item of the order of choices. We choose $L$ so large that $C_j/L\le1/2000$. The exceptional terms, including the attachments produced by the readings, are at most $C'_j\ee^{-c'_jS^2}\le w_s/2000$ after the delay: the preliminary hit of these attachments is at most $C'_j(1+b_{s+1})^{C'_j}(\alpha+2C_j\alpha t_s^{-2})\le C'_j(1+b_{s+1})^{C'_j}/S_s$ up to a fixed factor, which is small by \eqref{eq:ch5-scales1}, so Proposition~\ref{prop:ch5-large} applies. Passing from $h_{s+1}$ to $h_s$ decreases both norms. This proves the second line of \eqref{eq:ch5-main}. The zeros are produced with the cutoff of the next step, because the readings use the least $m$ with $m^3\ge L(J_s)$. The last bound in \eqref{eq:ch5-main} follows from \eqref{eq:ch5-linkcount}, from the determinants at the flat field, which contribute a bounded amount per site, and from the constants removed in (B), at most $C_j\alpha$ per site.
+
+\emph{6. Uniformity.} None of the constants depends on the period or on the position of the step. The period enters only through $n_s\ge b_s^2$, which guarantees that the rectangles used on supports of bounded cover number lift to $\Z^4$, and through the error $\ee^{-c'_jn_s}$.
+\end{proof}
+
+\subsection*{The status of the parts}
+
+\begin{center}
+\begin{tabular}{@{}p{4.3cm}p{3.2cm}p{6.1cm}@{}}
+\toprule
+part & bound & where the argument is complete\\
+\midrule
+convergence of both expansions & $4vB\le\frac12$ & Lemmas \ref{lem:ch5-firstsum}, \ref{lem:ch5-penrose}, Proposition \ref{prop:ch5-tree}\\
+contractions of slots & \eqref{eq:ch5-slot} & Lemma \ref{lem:ch5-slots}, from \eqref{eq:ch5-kernels}\\
+complex coupling & \eqref{eq:ch5-modulus} & Lemma \ref{lem:ch5-complex}\\
+large fields & $C'_j\ee^{-c'_jS^2}$ & here, from Input \ref{ext:ch5-energy} and the notes on regions\\
+low orders & \eqref{eq:ch5-generated} & remainder $p\,g^3$ here; localization of the first two orders in the notes and in \cite{nov}\\
+inherited terms & \eqref{eq:ch5-inherited} & here, from Inputs \ref{ext:ch5-cov}, \ref{ext:ch5-kernels}, \ref{ext:ch5-response}\\
+first step & \eqref{eq:ch5-startbounds} & here, from Input \ref{ext:ch5-startup}; gluino state in the note\\
+readings & (A), (B) & Chapter~\ref{ch:coupling}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{remark}[Restrictions]\label{rem:ch5-restrictions}
+The theorem is a statement for large $x_s$. It does not describe a step at a coupling of order one, and it gives no numerical value of the threshold. The estimates with $p$ hold for a product of finitely many scale polynomials at one level; a product over an unbounded number of levels is never estimated in this way. The proof uses the written estimates of \cite{nov} as inputs. Neither these inputs nor the notes cited in this chapter have been refereed by a human reader, and no part of the chapter has been verified by a proof assistant.
+\end{remark}
+
+\begin{remark}[Orders in the sources]\label{rem:ch5-orders}
+The notes of 24 and 25 December state the estimates of the step with six derivatives and the distance power two. The later notes \note{order_integration_dec26} and \note{schedule_step_dec26} replace these numbers by $R_s=J_s+1$ and $P_s=J_s-2$, and check the points where the orders enter. We have used the later version throughout. Where a source is cited for a statement with the earlier numbers, the extension is the one of \note{order_integration_dec26} \S\S3--6.
+\end{remark}

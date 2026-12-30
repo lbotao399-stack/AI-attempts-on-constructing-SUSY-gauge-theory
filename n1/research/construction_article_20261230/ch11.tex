@@ -1,0 +1,261 @@
+\chapter{The theory on Minkowski space}\label{ch:minkowski}
+
+The functional $\omega$ gives correlations in Euclidean space. A quantum field theory has a Hilbert space, an energy operator that is bounded below, and field operators that commute or anticommute at spacelike distance. In this chapter we pass from one to the other. The method is that of Osterwalder and Schrader \cite{OS}, but we do not quote their theorem. It has a hypothesis on the growth of the $n$-point functions in $n$. We build the operators directly from the bounds that the construction provides, and most steps are elementary.
+
+There are three theorems. Theorem~\ref{thm:hilbert} gives the Hilbert space and the Poincar\'e group, Theorem~\ref{thm:operators} the field operators, and Theorem~\ref{thm:sectors} the vacua. We do not know that the vacuum is unique. So we show how the theory decomposes into parts, each with a unique vacuum. The last section says what is known about short distances: the fields are not zero, and how far the theory is shown to interact.
+
+\paragraph{Conventions.} $\vartheta$ is the reflection $\Theta_4$ of Chapter~\ref{ch:stress}. It maps $x_4$ to $-x_4$, is antilinear and reverses products. $T_y$ translates a word by $y$. $\abs F\in\{0,1\}$ is the parity of $F$. Real time is $t$, with $x_4=-\ii t$, and $U(t,\mathbf x)=\ee^{\ii Ht-\ii\mathbf x\cdot\mathbf P}$. $V_+$ is the open forward cone. The words ``$e=0$'' refer to the vacuum energy density of Theorem~\ref{thm:energyzero}; statements without this hypothesis hold at every coupling of the construction.
+
+\section{The Hilbert space and the Poincar\'e group}\label{sec:ch11-hilbert}
+
+Let $\cA_+$ be the span of words with compact support in $x_4>0$. By reflection positivity $\ip{F}{G}=\omega((\vartheta F)G)$ is a positive semidefinite form on $\cA_+$. Let $\cH$ be the completion of $\cA_+$ modulo its null vectors, $[F]$ the class of $F$, and $\Omega=[1]$.
+
+\begin{theorem}[Hilbert space]\label{thm:hilbert}
+\begin{enumerate}[label=(\alph*)]
+\item\label{it:ch11-ha} There are commuting self-adjoint operators $H\ge0$ and $\mathbf P$ on $\cH$ with $[T_{(\mathbf y,s)}F]=\ee^{-sH-\ii\mathbf y\cdot\mathbf P}[F]$ for $s\ge0$. $\Omega$ is invariant.
+\item\label{it:ch11-hb} Let $e=0$. Then $H\ge\abs{\mathbf P}$, and there is a strongly continuous unitary representation $U$ of the universal cover of the Poincar\'e group on $\cH$ that extends $U(t,\mathbf x)$. The rotation by $2\pi$ is $(-1)^{\abs F}$ on $[F]$. For a boost $g$ of rapidity $\beta$
+\begin{equation}\label{eq:ch11-boostH}
+U(g)^{-1}HU(g)=\cosh\beta\,H+\sinh\beta\ \mathbf n\cdot\mathbf P\le\ee^{\abs\beta}H .
+\end{equation}
+\item\label{it:ch11-hc} Let $e=0$. The generator $K_k$ of the boosts in the direction $k$ satisfies $\ee^{-\theta K_k}[F]=[R_\theta F]$, where $R_\theta$ is the rotation by $\theta$ in the plane $(k,4)$, whenever $R_{\theta'}F\in\cA_+$ for all $\theta'$ between $0$ and $\theta$.
+\end{enumerate}
+\end{theorem}
+\src{\ref{it:ch11-ha} proved here from Theorems~\ref{thm:rp} and \ref{thm:volume}. \ref{it:ch11-hb}, \ref{it:ch11-hc}: the cone, first on the fields of $\mathfrak M$, is Lemma~\ref{lem:ch10-cone}; the generators are constructed here, and the group law is taken from Input~\ref{in:ch11-fos}. Written proofs in \note{forward_cone_dec26}, \note{schedule_reconstruction_dec27} Theorem 3, \note{full_action_lorentz_dec26}.}
+
+\begin{external}[Virtual representations]\label{in:ch11-fos}
+Let a symmetric local representation of $\Spin(4)$ be given on a dense subspace of a Hilbert space, that is, operators $[F]\mapsto[R_uF]$ for $u$ near $1$ that satisfy the group law where they are defined, are unitary for $u\in\Spin(3)$, symmetric for rotations in the planes $(k,4)$, and strongly continuous. Then it continues analytically to a unitary representation of $\mathrm{SL}(2,\C)$ (J.~Fr\"ohlich, K.~Osterwalder, E.~Seiler, Ann.\ Math.\ \textbf{118} (1983) 461; for one generator also J.~Fr\"ohlich 1980 and A.~Klein, L.~Landau 1981).
+\end{external}
+
+\begin{proof}[Proof of \ref{it:ch11-ha}]
+\emph{Contraction.} Let $F\in\cA_+$ and $s>0$. Since $\vartheta T_s=T_{-s}\vartheta$ and $\omega$ is translation invariant, $\ip{T_sF}{G}=\ip F{T_sG}$. The Schwarz inequality gives $\norm{T_sF}^2=\ip F{T_{2s}F}\le\norm F\,\norm{T_{2s}F}$. Iterate $n$ times:
+\[
+\norm{T_sF}\le\norm F^{1-2^{-n}}\,\norm{T_{2^ns}F}^{2^{-n}} .
+\]
+The norm $\norm{T_{\tau}F}^2=\omega((\vartheta F)T_{2\tau}F)$ is bounded uniformly in $\tau\ge0$. Indeed the distance of the two groups of fields does not decrease, and the bounds of Theorem~\ref{thm:volume} depend only on the smallest distance and not on the size of the word. So $n\to\infty$ gives $\norm{T_sF}\le\norm F$. In particular null vectors go to null vectors, and $T_s$ defines a self-adjoint contraction on $\cH$, with $T_sT_{s'}=T_{s+s'}$.
+
+\emph{Continuity.} $\norm{T_sF-F}^2=\omega((\vartheta F)(T_{2s}F-2T_sF+F))\to0$ as $s\to0$, because the correlations are continuous in the test functions. For contractions this extends from a dense set to $\cH$. So $T_s=\ee^{-sH}$ with $H$ self-adjoint, and $H\ge0$ since the norm is at most one.
+
+\emph{Momentum.} Spatial translations preserve $\cA_+$ and the form. They are unitary, strongly continuous and commute with $T_s$. So they are $\ee^{-\ii\mathbf y\cdot\mathbf P}$.
+\end{proof}
+
+\begin{proof}[Proof of \ref{it:ch11-hb} and \ref{it:ch11-hc}]
+\emph{The cone} holds on the closed span $\cH_{\mathfrak M}$ of the words of $\mathfrak M$ by Lemma~\ref{lem:ch10-cone}. By the density theorem used in Chapter~\ref{ch:stress} (\note{schedule_generation_dec26}, Theorem 2) $\cH_{\mathfrak M}=\cH$.
+
+\emph{Boosts as symmetric operators.} Let $c>0$ be small and $\cA_c$ the span of the words with support in $x_4>c\abs{\mathbf x}$, $x\ne0$. It is dense. For if $\Psi\perp[\cA_c]$ and $F\in\cA_+$, then $T_sF\in\cA_c$ for large $s$, so $\ip\Psi{\ee^{-sH}[F]}=0$ for large $s$, hence for all $s>0$ by analyticity, hence for $s=0$ by continuity. There is $\theta_0>0$ with $R_\theta\cA_c\subset\cA_+$ for $\abs\theta\le\theta_0$. Here $R_\theta$ acts on fields as in Theorem~\ref{thm:rotations}. Since $\vartheta R_\theta=R_{-\theta}\vartheta$, invariance of $\omega$ gives
+\begin{equation}\label{eq:ch11-symm}
+\ip{R_\theta F}{G}=\ip F{R_\theta G}.
+\end{equation}
+So $R_\theta$ maps null vectors to null vectors, where defined, and $K_k[F]=-\frac{\dd}{\dd\theta}[R_\theta F]_{\theta=0}$ is a symmetric operator on $[\cA_c]$.
+
+\emph{Analytic vectors.} Let $F\in\cA_c$ and $f(\theta)=\norm{R_\theta F}^2=\ip F{R_{2\theta}F}$ for $\abs\theta\le\frac12\theta_0$. It is smooth, since the test functions are smooth, and by \eqref{eq:ch11-symm}
+\[
+f^{(2l)}(\theta)=2^{2l}\,\Bigl\|\frac{\dd^l}{\dd\theta^l}[R_\theta F]\Bigr\|^2\ge0 .
+\]
+Let $f_+(\theta)=\frac12(f(\theta)+f(-\theta))$. Its odd derivatives at $0$ vanish and its even derivatives are nonnegative on the interval. Taylor's formula with remainder gives $f_+(r)\ge f^{(2l)}(0)\,r^{2l}/(2l)!$ for $r\le\frac12\theta_0$. Hence
+\[
+\norm{K_k^l[F]}\le\sqrt{(2l)!}\,(2r)^{-l}f_+(r)^{1/2}\le l!\,r^{-l}f_+(r)^{1/2}.
+\]
+The set of vectors with such a bound is dense. By Nelson's theorem on analytic vectors $K_k$ is essentially self-adjoint. Both sides of $\ee^{-\theta K_k}[F]=[R_\theta F]$ have the same convergent power series for small $\theta$. For the larger range in \ref{it:ch11-hc} repeat this from $R_{\theta'}F$; compactness of the interval gives finitely many steps.
+
+\emph{The group.} The rotations in the $\mathbf x$-space preserve $\cA_+$ and the form, so they are unitary. The operators $[F]\mapsto[R_uF]$ satisfy the hypotheses of Input~\ref{in:ch11-fos}. This gives $U$ on $\mathrm{SL}(2,\C)$. For words, $R_\theta T_y=T_{R_\theta y}R_\theta$. Continuing analytically in $\theta$ and in $y$ to imaginary values gives the relations with the translations and \eqref{eq:ch11-boostH}. The inequality there is the cone. A rotation by $2\pi$ is $D(-1)=(-1)^b$ on each field, by Theorem~\ref{thm:rotations}.
+\end{proof}
+
+\section{Field operators}\label{sec:ch11-operators}
+
+\subsection*{Many fields at once}
+A field operator is unbounded. To control its powers one needs bounds on $n$-point functions in which the constant does not grow with $n$ faster than $C^n$. This is the place where the full construction enters once more.
+
+\begin{proposition}[Many fields]\label{prop:ch11-many}
+Let $\Delta\ge3$. There are constants $C$ and $j$, and $K=3(\max(\Delta-4,0)+11)$, such that for every $n$, every $0<\varepsilon\le1$, every large period $d$, and all fields $v_i$ of dimension at most $\Delta$ and test functions $f_i$ with supports in balls of radius one, at mutual distance at least $\varepsilon$,
+\begin{equation}\label{eq:ch11-many}
+\Bigl|\omega_d\Bigl(\prod_{i=1}^n\bar O(v_i;f_i)\Bigr)\Bigr|\le\ee^{Cd^4}\prod_{i=1}^n\bigl(C\,\varepsilon^{-K}\abs{v_i}\,\abs{f_i}_{C^j}\bigr).
+\end{equation}
+\end{proposition}
+\src{written proof in \note{schedule_operators_dec26}, Proposition 1 (AI review only). The proof below gives its main steps.}
+\begin{proof}[Main steps]
+Give each field a source of size at most $r$, and bound the coefficient of the product of all sources in the generating function by $r^{-n}\ee^{Cd^4}$. Here $r$ may depend on $\varepsilon$, but not on $n$. Let $l_0$ be the first level with $M_{0,l_0}\ge C_1\varepsilon^{-2}$; then $M_{0,l_0}\le C_2\varepsilon^{-3}$.
+
+\emph{Levels finer than $l_0$.} The supports are many blocks apart. No block sees two fields, up to exponentially small tails of the kernels. Let $\delta=\frac1{40}$ and $\kappa_*=\max(\Delta-4,0)+4\delta$, and measure a source at level $l$ with the weight $r_*M_{0,l}^{-\kappa_*}$. Then the terms with one source are at most $Cr_*M_{0,l}^{-2\delta}$. Those with two and more sources are at most $Cr_*\exp(-c_0M_{0,l}^{9/20})$. The sums over $l$ converge.
+
+\emph{Levels coarser than $l_0$.} Now several fields can be in one block. Start from size $\lambda=M_{0,l_0}^{-10}$. The recursion is $h_l\le C\,L\,h_{l+1}+\sum_{k\ge2}p_l^{k-1}h_{l+1}^k$, where $L=L_{l+1}$, and $C$ and $p_l$ grow more slowly than each power of $M_{0,l}$. It gives $h_l\le M_{l,l_0}^2Cr_*\lambda\le Cr_*M_{0,l_0}^{-8}$, still small at the level $0$. The scalar parts are at most $Cd^4\sum_{l<l_0}M_{0,l}^2M_{0,l_0}^{-8}$ and a convergent sum over $l\ge l_0$, together $Cd^4$. So each field may carry the radius $r=r_*\lambda M_{0,l_0}^{-\kappa_*}$, with $r_*$ now a fixed small number, and $r^{-1}=r_*^{-1}M_{0,l_0}^{\kappa_*+10}\le C\varepsilon^{-3(\kappa_*+10)}\le C\varepsilon^{-K}$.
+\end{proof}
+
+\begin{proposition}[Slab operators]\label{prop:ch11-slab}
+Let $\supp f\subset\{\varepsilon\le x_4\le2\varepsilon\}$, with diameter at most one. Then $[E]\mapsto[\bar O(V;f)\,T_{3\varepsilon}E]$ defines a bounded operator $\mathbf O(V;f)$ on $\cH$, with $\norm{\mathbf O(V;f)}\le C\varepsilon^{-K}\abs V\abs f_{C^j}$.
+\end{proposition}
+\src{proved here from \eqref{eq:ch11-many}; \note{schedule_operators_dec26}, Lemma 1 and Proposition 2.}
+\begin{proof}
+\emph{Volume.} Reflection positivity in all directions gives the chessboard estimate: for contents $F_c$ of the cells $c$ of a partition of the torus into $\mathsf N\sim d^4$ equal cells, $\abs{\omega_d(\prod_cF_c)}\le\prod_c\omega_d(\prod_{c'}F_c^{(c')})^{1/\mathsf N}$, where $F_c^{(c')}$ is the reflected copy in $c'$. Apply \eqref{eq:ch11-many} to each factor on the right. The factor $\ee^{Cd^4}$ becomes $\ee^{Cd^4/\mathsf N}\le C'$, and only for the cells that are not empty. (Fields near a wall are treated by a partition of unity and shifted cells.) So \eqref{eq:ch11-many} holds without $\ee^{Cd^4}$ and passes to $d\to\infty$.
+
+\emph{Norm.} Let $A=\mathbf O(V;f)$ and $B=A^*A$, first as a form on classes $\psi=[E]$. Repeated use of the Schwarz inequality gives $\norm{A\psi}^2=\ip\psi{B\psi}\le\norm\psi^{2-2/n}\ip\psi{B^n\psi}^{1/n}$ for $n=2^k$. The last scalar product is a correlation of $2n$ slab fields, at mutual distance at least $\varepsilon$, with the fixed words $\vartheta E,E$. So it is at most $C_E(C\varepsilon^{-K}\abs V\abs f_{C^j})^{2n}$. As $n\to\infty$ the constant $C_E$ disappears.
+\end{proof}
+
+\subsection*{Real time}
+Let $\cD_\infty=\bigcap_{k\ge0}D(H^k)$. By a more careful use of Proposition~\ref{prop:ch11-slab} one can let the thickness of the slab go to zero between two factors of the semigroup (\note{schedule_operators_dec26}, Theorem 1). There is a sesquilinear form $\phi_V(\mathbf g)$, the field at time zero smeared with $\mathbf g\in C_c^\infty(\R^3)$, and there are $N,j$ with
+\begin{equation}\label{eq:ch11-sharp}
+\norm{\ee^{-\varepsilon H}\phi_V(\mathbf g)\ee^{-\varepsilon H}}\le C\varepsilon^{-N}\abs V\,\abs{\mathbf g}_{*,j}\qquad(0<\varepsilon\le1),
+\end{equation}
+where $\abs\cdot_{*,j}$ is a Schwartz norm, and for $0<x_{1,4}<x_{2,4}<\cdots$
+\[
+[\bar O(V_1;x_{1,4},\mathbf g_1)\,\bar O(V_2;x_{2,4},\mathbf g_2)\cdots]=\ee^{-x_{1,4}H}\phi_{V_1}(\mathbf g_1)\,\ee^{-(x_{2,4}-x_{1,4})H}\phi_{V_2}(\mathbf g_2)\cdots\Omega .
+\]
+
+\begin{theorem}[Field operators]\label{thm:operators}
+\begin{enumerate}[label=(\alph*)]
+\item\label{it:ch11-oa} For $h\in C_c^\infty(\R^4)$ put \[\phi_V(h)=\int\ee^{\ii Ht}\phi_V(h(t,\cdot))\ee^{-\ii Ht}\dd t.\] This is an operator $\cD_\infty\to\cD_\infty$. For an integer $m>N$ and all $k$
+\begin{equation}\label{eq:ch11-energy}
+\norm{(1+H)^k\phi_V(h)\psi}\le C_k\abs V\,\norm h_{(k+m)}\,\norm{(1+H)^{k+2m}\psi},
+\end{equation}
+$\norm\cdot_{(l)}$ a norm with $l$ time derivatives. Moreover $[H,\phi_V(h)]=\ii\phi_V(\partial_th)$, and the adjoint of $\phi_V(h)$ is on $\cD_\infty$ the operator $\phi_{\theta V}(\bar h)$, with an antilinear involution $\theta$ on the fields. This needs no hypothesis on $e$.
+\item\label{it:ch11-ob} Let $e=0$. Then $\cD_\infty$ is invariant under $U(g)$, and $U(g)\phi_V(h)U(g)^{-1}=\phi_{D(g)V}(h\circ g^{-1})$, where $D(g)$ is the analytic continuation of the representation of Theorem~\ref{thm:rotations}.
+\item\label{it:ch11-oc} Let $e=0$. If the supports of $h,h'$ are spacelike to each other, then on $\cD_\infty$
+\[
+\phi_V(h)\phi_{V'}(h')=(-1)^{\abs V\abs{V'}}\phi_{V'}(h')\phi_V(h).
+\]
+\item\label{it:ch11-od} Let $e=0$. Let $\cA_{\rm loc}$ be the algebra generated by the $\phi_V(h)$. Then $\cA_{\rm loc}\Omega$ is dense in $\cH$ and is a core for every $H^k$. The vacuum expectations of products are tempered distributions, and satisfy the spectral condition.
+\end{enumerate}
+\end{theorem}
+\src{written proof in \note{schedule_operators_dec26}, Theorems 1--3, and \note{locality_dec26} for $\mathfrak M$ (AI review only). Proved here from \eqref{eq:ch11-sharp} and Theorem~\ref{thm:hilbert}; part \ref{it:ch11-oc} also uses the theorem of Bargmann, Hall and Wightman.}
+
+\begin{proof}
+\ref{it:ch11-oa} \emph{A form bound.} Let $\mathsf E_0$ be the spectral projection of $H$ to $[0,1)$ and $\mathsf E_p$ that to $[2^{p-1},2^p)$, $p\ge1$. With $\varepsilon=2^{-\max(p,q)}$ in \eqref{eq:ch11-sharp}, $\norm{\mathsf E_p\phi_V(\mathbf g)\mathsf E_q}\le\ee^2C2^{N\max(p,q)}\abs V\abs{\mathbf g}_{*,j}$. On the range of $\mathsf E_p$ we have $1+H\ge2^{p-1}$. Since $\max(p,q)\le p+q$ and $m>N$,
+\begin{equation}\label{eq:ch11-form}
+\abs{\phi_V(\mathbf g)(\psi',\psi)}\le\sum_{p,q}C2^{(N-m)(p+q)}\abs V\abs{\mathbf g}_{*,j}\norm{(1+H)^m\psi'}\norm{(1+H)^m\psi},
+\end{equation}
+and the sum converges. The integral over $t$ gives the same bound for $\phi_V(h)$.
+
+\emph{From forms to operators.} $\ee^{\ii Hs}\phi_V(h)\ee^{-\ii Hs}=\phi_V(h(\cdot-s,\cdot))$; the derivative at $s=0$ is $[H,\phi_V(h)]=\ii\phi_V(\partial_th)$. Let $\chi\in\cD_\infty$ and $\chi'=(1+H)^{-m}\chi$. Commute $k+m$ factors $1+H$ through the field:
+\[
+\phi_V(h)\bigl((1+H)^k\chi,\psi\bigr)=\sum_{l=0}^{k+m}\tbinom{k+m}l\,\phi_V\bigl((\ii\partial_t)^lh\bigr)\bigl(\chi',(1+H)^{k+m-l}\psi\bigr).
+\]
+By \eqref{eq:ch11-form} the right side is at most $C\norm h_{(k+m)}\norm\chi\,\norm{(1+H)^{k+2m}\psi}$. By the Riesz lemma, with $k=0$, there is a vector $\phi_V(h)\psi$. For general $k$ it lies in $D(H^k)$ and satisfies \eqref{eq:ch11-energy}. The adjoint is read off from $\vartheta\bar O(V;g)=\bar O(\theta V;\overline{g\circ\vartheta})$ at time zero.
+
+\ref{it:ch11-ob} By \eqref{eq:ch11-boostH} and the commutation of $H$ and $\mathbf n\cdot\mathbf P$ under the cone, $\norm{H^kU(g)\psi}\le\ee^{k\abs\beta}\norm{H^k\psi}$. So $\cD_\infty$ is invariant. For translations and spatial rotations covariance is clear from the definition. For boosts consider $\ip{[F]}{\phi_V(h)[G]}$ and rotate all fields in the plane $(k,4)$ by a small angle $\theta$. By Theorem~\ref{thm:rotations} the value does not change. Theorem~\ref{thm:hilbert}\ref{it:ch11-hc} expresses the change of $[F],[G]$ by $\ee^{-\theta K_k}$. Both sides are analytic in $\theta$, and $\theta=\ii\beta$ gives the claim on a dense set. It extends to $\cD_\infty$ by \eqref{eq:ch11-energy}, because the set is a core for $H^{2m}$.
+
+\ref{it:ch11-od} Vectors $[F]$ of words with increasing times are dense, because correlations are continuous in the positions. They are values at imaginary times of the vector-valued functions $\phi_{V_1}(t_1,\cdot)\cdots\phi_{V_n}(t_n,\cdot)\Omega$, which are analytic for $0<\operatorname{Im}t_1<\dots<\operatorname{Im}t_n$. A vector orthogonal to all boundary values, smeared at real times, is orthogonal to these. So $\cA_{\rm loc}\Omega$ is dense. It is in $\cD_\infty$ and invariant under $\ee^{\ii Ht}$. If $\chi\perp(H^k+\ii)\cA_{\rm loc}\Omega$, then $\int(E^k+\ii)\ee^{\ii tE}\dd\nu(E)=0$ for all $t$ and the spectral measures $\nu$ between $\chi$ and these vectors, so $\nu=0$ and $\chi=0$; the same with $-\ii$. So it is a core. Temperedness follows from \eqref{eq:ch11-energy}, since the norms are Schwartz norms, and the spectral condition is the cone.
+
+\ref{it:ch11-oc} Let $\mathcal W(\xi_1,\dots,\xi_n)=\ip\Omega{\phi_{V_1}(\xi_1)\cdots\phi_{V_n}(\xi_n)\Omega}$ and $\zeta_k=\xi_{k+1}-\xi_k$. By the spectral condition $\mathcal W$ is the boundary value of a function analytic in the tube $\operatorname{Im}\zeta_k\in V_+$ for all $k$. It is covariant under $\mathrm{SL}(2,\C)$ by \ref{it:ch11-ob}. By the theorem of Bargmann, Hall and Wightman it extends to a single-valued analytic function on the union of the images of the tube under complex Lorentz transformations. Let $\mathcal W'$ be the function with $V_j,V_{j+1}$ exchanged, times $(-1)^{\abs{V_j}\abs{V_{j+1}}}$, as a function of the same points. Consider
+\[
+\mathcal S=\{\operatorname{Im}\zeta_k\in V_+\ (k\ne j),\quad\zeta_j\ \text{real and spacelike}\}.
+\]
+A small complex Lorentz transformation, which rotates $\zeta_j$ towards imaginary time, moves a point of $\mathcal S$ into the tube, and the opposite one into the tube of the other order. So both functions are analytic near $\mathcal S$. $\mathcal S$ is connected, because the spacelike vectors in $\R^4$ and $V_+$ are connected. At Euclidean points with $\zeta_k=(\ii s_k,\mathbf y_k)$, $s_k>0$ for $k\ne j$, $\mathbf y_j\ne0$ and small $s_j$, both functions are equal to the correlation $\omega$ of the fields at these points: for one sign of $s_j$ by construction, for the other because $\omega$ is real analytic there and graded symmetric in the order of the fields. These points form a real subspace of full dimension. So $\mathcal W=\mathcal W'$ near $\mathcal S$. In the limit $\operatorname{Im}\zeta_k\to0$, $k\ne j$, smeared with test functions, this is \ref{it:ch11-oc} between vectors of $\cA_{\rm loc}\Omega$. These are a core for $H^{2m}$, and \eqref{eq:ch11-energy} extends it to $\cD_\infty$.
+\end{proof}
+
+The supercharges of Theorem~\ref{thm:charges} act on these operators by graded commutators, $Q_\alpha\phi_V(h)-(-1)^{\abs V}\phi_V(h)Q_\alpha=\phi_{\mathsf q_\alpha V}(h)$. It is \emph{not} shown that the smeared bosonic fields are essentially self-adjoint, or that they generate local algebras of bounded operators that commute at spacelike distance. The exponent $N$ is not optimal.
+
+\section{Vacua and sectors}\label{sec:ch11-sectors}
+
+Let $\mathsf E$ be the projection to $\ker H$. If $e=0$, then $\mathbf P=0$ on $\ker H$ by the cone, so $\mathsf E\cH$ is the space of all translation-invariant vectors. By \eqref{eq:ch11-boostH} it is invariant under $U(g)$, and $\mathsf E$ commutes with $U(g)$.
+
+\begin{theorem}[Sectors]\label{thm:sectors}
+Let $e=0$.
+\begin{enumerate}[label=(\alph*)]
+\item\label{it:ch11-sa} Every vector in $\mathsf E\cH$ is invariant under the Poincar\'e group, is even, and is annihilated by all supercharges.
+\item\label{it:ch11-sb} For $A\in\cA_{\rm loc}$ the operator $z_A=\mathsf EA\mathsf E$ on $\mathsf E\cH$ is bounded. These operators commute and generate a maximal abelian von Neumann algebra with cyclic vector $\Omega$. So there is a probability space $(X,\mu)$ with $\mathsf E\cH=L^2(X,\mu)$, $\Omega=1$, and $z_A$ is multiplication by a function $z_A(x)$.
+\item\label{it:ch11-sc} $\cH$ is a direct integral $\int^\oplus\cH_x\dd\mu(x)$, and $\omega=\int\omega_x\dd\mu(x)$, such that fields, Poincar\'e group and supercharges act in the fibers. In almost every fiber the vacuum $\Omega_x$ is the only translation-invariant vector up to a phase, the fields act irreducibly, Theorem~\ref{thm:operators} holds with the same constants, and correlations cluster in every spatial direction.
+\item\label{it:ch11-sd} If $\bar{\mathsf q}_{\dot\alpha}V_i=0$ for all $i$ and $\dot\alpha$, then $\omega(V_1(x_1)\cdots V_n(x_n))$ does not depend on the points, as long as they are different, and is equal to $\int\prod_iz_{V_i}\dd\mu$. In almost every sector it is the product of the constants $z_{V_i}(x)$.
+\end{enumerate}
+\end{theorem}
+\src{proved here from Theorems~\ref{thm:hilbert}, \ref{thm:operators}, \ref{thm:charges}, \ref{thm:algebra}; \note{schedule_sectors_dec26}, Theorems 1--4.}
+
+\begin{proof}[Proof of \ref{it:ch11-sa}: a full turn]
+\emph{Small angles.} Let $F$ be a word in a ball $B$ with centre $y$ and radius $\rho<y_4$. Let $F_\theta$ be the word rotated by $\theta$ about $y$ in the plane $(k,4)$. It is again in $B$. So $F_\theta\in\cA_+$ for \emph{all} real $\theta$, although a rotation about the origin would leave the half space. For large $s$ the ball $B+s\hat e_4$ remains in $x_4>0$ under rotations about the origin by $\abs\theta\le\theta_0$, with $\theta_0$ depending only on $B$. Rotations about different points differ by a translation, and $\mathsf E[T_zE]=\mathsf E[E]$. So by Theorem~\ref{thm:hilbert}\ref{it:ch11-hc}, for every real $\theta'$,
+\begin{equation}\label{eq:ch11-turn}
+\ee^{-\theta K_k}\,\mathsf E[F_{\theta'}]=\mathsf E[F_{\theta'+\theta}]\qquad(\abs\theta\le\theta_0).
+\end{equation}
+
+\emph{All angles.} Hence $\mathsf E[F]$ is in the domain of $\ee^{-\theta_0K_k}$, its image is again of this form, and so on. By the spectral theorem $\mathsf E[F]$ is in the domain of $\ee^{-\theta K_k}$ for all real $\theta$, and \eqref{eq:ch11-turn} holds for all $\theta$. At $\theta=2\pi$ the rotated word is the old one up to the sign of a full turn:
+\[
+\ee^{-2\pi K_k}\,\mathsf E[F]=(-1)^{\abs F}\,\mathsf E[F].
+\]
+The left operator is positive and injective. If $F$ is odd, $0\le\ip{\mathsf E[F]}{\ee^{-2\pi K_k}\mathsf E[F]}=-\norm{\mathsf E[F]}^2$, so $\mathsf E[F]=0$. If $F$ is even, $\mathsf E[F]$ is an eigenvector of $\ee^{-2\pi K_k}$ with eigenvalue $1$, so $K_k\mathsf E[F]=0$. Compactly supported words lie in a ball in $x_4>0$ after a translation, so the vectors $\mathsf E[F]$ are dense in $\mathsf E\cH$. Thus all boosts act trivially on $\mathsf E\cH$. The boosts generate $\mathrm{SL}(2,\C)$.
+
+\emph{Supercharges.} By Theorem~\ref{thm:algebra}, for $\Psi\in\mathsf E\cH$, $\norm{Q_\alpha\Psi}^2+\norm{Q_\alpha^*\Psi}^2=a\ip\Psi{(H+\mathbf n_\alpha\cdot\mathbf P)\Psi}=0$.
+\end{proof}
+In a theory with a mass gap or a unique vacuum, \ref{it:ch11-sa} is trivial. Here neither is known. The argument uses the compactness of the Euclidean rotation group: the boost by an imaginary angle is periodic, while a self-adjoint generator with a nonzero spectral part has no periodic orbit.
+
+\begin{proof}[Proof of \ref{it:ch11-sb}]
+\emph{Bounded.} $H=0$ on $\mathsf E\cH$. So $\mathsf E\cH\subset\cD_\infty$ and $\norm{A\Psi}\le C_A\norm\Psi$ by \eqref{eq:ch11-energy}.
+
+\emph{Commuting.} Let $A(x)=U(x)AU(x)^{-1}$ and let $A_R$ be the average of $A(x)$ over the box $0\le t\le R$, $3R\le x_1\le4R$, $0\le x_2,x_3\le R$. For $\Psi\in\mathsf E\cH$ we have $A_R\Psi=\abs{Q_R}^{-1}\int_{Q_R}U(x)A\Psi\,\dd x\to\mathsf EA\Psi$ by the mean ergodic theorem. For fixed local $B$ and large $R$ the box is spacelike to $B$. So for $\Psi,\Psi'\in\mathsf E\cH$
+\begin{align*}
+\ip{\Psi'}{B\mathsf EA\Psi}&=\lim_R\ip{\Psi'}{BA_R\Psi}=(-1)^{\abs A\abs B}\lim_R\ip{A_R^*\Psi'}{B\Psi}\\
+&=(-1)^{\abs A\abs B}\ip{\mathsf EA^*\Psi'}{B\Psi}=(-1)^{\abs A\abs B}\ip{\Psi'}{A\mathsf EB\Psi}.
+\end{align*}
+Hence $z_Bz_A=(-1)^{\abs A\abs B}z_Az_B$. For odd $A$ we have $z_A=0$ by \ref{it:ch11-sa}. So all $z_A$ commute, and $z_A^*=z_{A^*}$.
+
+\emph{Maximal.} $z_A\Omega=\mathsf EA\Omega$, and these vectors are dense. An abelian von Neumann algebra with a cyclic vector is maximal abelian. The spectral theorem gives $(X,\mu)$.
+\end{proof}
+
+\begin{proof}[Proof of \ref{it:ch11-sc}]
+\emph{Central operators.} For $z\in L^\infty(X,\mu)$ define $\hat z\,A\Omega=Az\Omega$. This is well defined and bounded:
+\[
+\norm{Az\Omega}^2=\ip{z\Omega}{\mathsf EA^*A\mathsf E\,z\Omega}=\int\abs z^2z_{A^*A}\,\dd\mu\le\norm z_\infty^2\int z_{A^*A}\,\dd\mu=\norm z_\infty^2\norm{A\Omega}^2 ,
+\]
+because $z_{A^*A}\ge0$. The operators $\hat z$ form an abelian von Neumann algebra $\widehat\cZ$. They commute with all fields by definition, with $U(g)$ and with the charges by \ref{it:ch11-sa}. Decompose $\cH$ with respect to $\widehat\cZ$. A countable dense set of test functions suffices to define the fields in almost every fiber. $\Omega_x$ is the fiber of $\Omega$ and $\omega_x(A)=z_A(x)$. The bounds \eqref{eq:ch11-energy} hold for each $\hat z\psi$ with a characteristic function $z$, hence in almost every fiber.
+
+\emph{Unique vacuum.} $\mathsf E$ commutes with $\widehat\cZ$, and $\mathsf E\cH=L^2(X,\mu)$ has fibers of dimension one.
+
+\emph{Irreducible.} Let $T$ be bounded and commute with all fields on $\cA_{\rm loc}\Omega$, in the sense $\ip{A^*\Psi}{T\Phi}=\ip\Psi{TA\Phi}$. Consider $\mathsf w(x)=\ip{T^*\Omega}{A(x)\Omega}=\ip{A^*(x)\Omega}{T\Omega}$. In the first form its Fourier transform has support in the closed forward cone, in the second in the backward cone. Together the support is $\{0\}$. So the bounded function $\mathsf w$ is constant, $T^*\Omega$ is orthogonal to $(1-\mathsf E)A\Omega$ for all $A$, and $T^*\Omega\in\mathsf E\cH$. The same holds for $T\Omega$, so $T\Omega=\mathsf z\in L^2(X,\mu)$ and $TA\Omega=A\mathsf z$. From $\abs{\ip{b}{Tb'}}\le\norm T\norm b\norm{b'}$ for $b,b'\in L^\infty$ we get $\mathsf z\in L^\infty$. So $T=\hat{\mathsf z}$. The commutant of the fields is $\widehat\cZ$. It is abelian and acts as scalars in the fibers.
+
+\emph{Clustering.} Let $\Psi\perp\mathsf E\cH$. Its spectral measure for $(H,\mathbf P)$ is carried by the cone without the origin. The measure class of $U$ on this set is invariant under Lorentz transformations. Averaging over a neighbourhood of $1$ in the group, we see that $\Psi$ may be replaced by a vector whose measure is absolutely continuous with respect to $\int\dd\sigma(m^2)\,\dd^3p/(2E)$. So its projection to $\mathbf p$ has a density in $L^1(\R^3)$, and by the Riemann--Lebesgue lemma $\ip\Phi{\ee^{-\ii\mathbf x\cdot\mathbf P}\Psi}\to0$ as $\abs{\mathbf x}\to\infty$. In a fiber with one vacuum this is $\omega_x(A\,B(\mathbf x))\to\omega_x(A)\omega_x(B)$.
+\end{proof}
+
+\begin{proof}[Proof of \ref{it:ch11-sd}]
+By Theorem~\ref{thm:algebra} $a\,t^\nu_{\alpha\dot\alpha}\partial_\nu V_1=\bar{\mathsf q}_{\dot\alpha}\mathsf q_\alpha V_1$, since $\bar{\mathsf q}V_1=0$. The total flux of $\bar J$ vanishes (Theorem~\ref{thm:charges}), so
+\[
+\omega\bigl((\bar{\mathsf q}_{\dot\alpha}\mathsf q_\alpha V_1)(x_1)\,V_2(x_2)\cdots\bigr)=\pm\,\omega\bigl((\mathsf q_\alpha V_1)(x_1)\,\bar{\mathsf q}_{\dot\alpha}(V_2(x_2)\cdots V_n(x_n))\bigr)=0 .
+\]
+The matrices $t^\nu$ are a basis, so all derivatives in $x_1$ vanish, and likewise for the other points. The set of different points in $\R^4$ is connected, so the value is constant. The same holds in almost every fiber. Moving the points apart in space at equal time and using clustering gives the product $\prod_iz_{V_i}(x)$, and $\int\dd\mu$ gives the first claim.
+\end{proof}
+
+\paragraph{The gluino condensate.} Take for $V$ the scalar chiral bilinear $\varphi\propto\Tr\lambda_L\lambda_L$. Then
+\[
+\omega(\varphi(x_1)\cdots\varphi(x_n))=\int z_\varphi^n\,\dd\mu .
+\]
+The exact lattice symmetry of order four (Proposition~\ref{prop:chiral}) maps $\varphi$ to $-\varphi$. It acts on $X$ as a measure preserving map $\sigma$ with $z_\varphi\circ\sigma=-z_\varphi$. So the integral is zero for odd $n$. If $z_\varphi\ne0$ on a set of positive measure, then the theory has at least two inequivalent sectors, and the symmetry is broken in them. If $z_\varphi=0$ almost everywhere, all these correlations are zero.
+
+\begin{remark}[Not decided]\label{rem:ch11-undecided}
+We do not know which alternative holds. It is not decided whether $X$ has more than one point, and nothing here shows that $z_\varphi\neq0$. For $\SU(2)$ one expects two vacua \cite{witten}. We also have no mass gap. For pure gauge theory the November manuscript proves that the vacuum is unique, for its functionals \nov{Theorem 46.1, Corollary 46.2}. That proof does not cover the theory here, where one expects two vacua.
+\end{remark}
+
+\section{Short distance}\label{sec:ch11-short}
+
+All previous statements would hold for the zero theory, with $\bar O(V;g)=0$. So one must show that the fields are not zero. This follows from asymptotic freedom in a weak form: at the scale $a_q$, $q\to\infty$, the theory is close to a free one.
+
+\begin{theorem}[Comparison with free fields]\label{thm:ch11-free}
+Let $\langle\cdot\rangle_0$ be the functional of three free Maxwell fields and one free adjoint Majorana field on $\R^4$. For levels $q$ in the interior of the plateaus of the schedule there are linear maps $e_q$ of the spaces of local polynomials, such that for test functions with supports at fixed positive distances and $f^{(q)}(x)=a_q^{-4}f(x/a_q)$
+\begin{equation}\label{eq:ch11-free}
+\Bigl|\omega\Bigl(\prod_iO^{[q]}(e_qv_i;f_i^{(q)})\Bigr)-\Bigl\langle\prod_i\Phi(v_i;f_i)\Bigr\rangle_0\Bigr|\le\varepsilon_q\prod_i\abs{v_i}\norm{f_i},\qquad\varepsilon_q=\ee^{-(1+\log\log x_q)^4}.
+\end{equation}
+$O^{[q]}$ is the field normalized at the level $q$, $\Phi$ the free field, and $\varepsilon_q\to0$. Consequently
+\begin{enumerate}[label=(\alph*)]
+\item $\dim\cV_{\bar w}/\mathcal N_{\bar w}\ge\dim\cV_{\bar w}/\mathcal N^0_{\bar w}$, where $\mathcal N^0$ are the null fields of the free theory;
+\item the six gluino bilinears and the $24$ fields of dimension $\frac72$ are nonzero and linearly independent, the supercurrent is nonzero, and the even and the odd part of $\cH$ have infinite dimension.
+\end{enumerate}
+\end{theorem}
+\src{written proof in \note{schedule_short_distance_dec26}, Theorems 1, 3--5 (AI review only). That (a) and the independence in (b) follow from \eqref{eq:ch11-free} is proved here.}
+\begin{proof}[Main steps]
+Follow the sources of Theorem~\ref{thm:columns}, normalized at the level $q$, through the levels. At distances of order $a_q$ only levels near $q$ contribute. There the coupling is small, and we replace the density by the Gaussian one. All constants are at most $\mathsf P^C$ with $\mathsf P=\exp((1+\log\log x_q)^3)$. Let $K\ge(1+\log\log x_q)^5$ be the number of levels kept on each side of $q$, all in one plateau with ratio $L$. The levels far from $q$ contribute at most $\mathsf P^CL^{-K/20}$, the Gaussian replacement an error with a power of $x_q^{-1}$, the total size of the system $\mathsf P^CM_{0,q}^{-14/5}$. All three are smaller than $\varepsilon_q$.
+
+(a) Choose free fields $v_1,\dots,v_m$ that are independent modulo $\mathcal N^0$, and words $W_j$ with $\det\langle\Phi(v_i;f_i)W_j\rangle_0\ne0$. By \eqref{eq:ch11-free} the corresponding determinant for $\omega$ is nonzero for large $q$. So the $e_qv_i$ are independent modulo $\mathcal N$. The bilinears and the fields of dimension $\frac72$ are independent in the free theory, by a direct computation of the two-point functions.
+\end{proof}
+
+By Theorem~\ref{thm:sectors} one can ask more, namely that the fields are nonzero in almost every sector. This also holds (\note{schedule_sectors_dec26}, Theorem 5): apply \eqref{eq:ch11-free} to products of four fields, in two pairs far apart. It shows that the variance over $(X,\mu)$ of the two-point functions at the scale $a_q$ tends to zero. So in almost every sector they have the same free limit, along a subsequence.
+
+\paragraph{Interaction.} A limit that is close to a free theory at short distance could be free. The construction must exclude this. A sign of interaction is the slow change of the normalization with the scale. For the gluino bilinear in perturbation theory the two-point function is not $r^{-6}$, as for a free field, but
+\begin{equation}\label{eq:ch11-log}
+\omega(\varphi(0)\bar\varphi(x))\sim\text{const}\cdot r^{-6}(\log\tfrac1r)^{-2},\qquad r=\abs x\to0 .
+\end{equation}
+The state of this question is as follows.
+\begin{itemize}
+\item \emph{What the notes assert.} Let $M_\pm$ be the two scalar bilinears of opposite chirality and $\mathsf F_r$ a smooth function of two separated points, scaled to size $r$. \note{running_witness_dec25}, Theorem 2, asserts that $r^{-2}(\log\frac1r)^2\,\omega(M_+M_-;\mathsf F_r)$ tends to a positive constant times $\iint\mathsf F\,\abs u^{-6}$, with the product taken in an averaged, smeared form. The axial bilinears have no logarithm. Theorem 3 there concludes that the two-point functions of the six bilinears are not those of the bilinears of \emph{one} Gaussian adjoint Majorana field with chiral symmetry and inversion, or with Euclidean covariance. Theorem 4 asserts that a connected four-point function of $M_\pm$, times $r^{-4}(\log\frac1r)^4$, has a nonzero limit, so the bilinears themselves are not jointly Gaussian.
+\item \emph{For the functional of this article.} The note above treats an earlier functional with a constant block ratio. Its consequence is transferred to the common functional as a finite test, in Proposition 4 of \note{schedule_reconstruction_dec27} and in \note{joint_covariance_interaction_dec27}. A polynomial in the two-point functions of the six bilinears at two distances $s$ and $r$ vanishes for the bilinears of one Gaussian adjoint Majorana field. For the theory it tends to $8(b-1)^3(b+1)/b=-57375/512$ at $b=\frac1{16}$, if $r,s\to0$ such that the logarithms in \eqref{eq:ch11-log} have the ratio $2$. We call this the \emph{witness property}. The input is again the logarithm of the first item. One fixed pair of distances suffices, so the test holds with a margin also on fine lattices with large periods. It excludes only the Gaussian fields for which it was derived, not, for instance, bilinears of several independent species or of fields with derivatives.
+\item \emph{In the sectors.} \note{sector_wick_dec26} gives a version in almost every sector, along one sequence of distances, for the earlier functional.
+\end{itemize}
+
+\begin{remark}[What is open]\label{rem:ch11-open}
+We do not claim \eqref{eq:ch11-log} as a theorem. The written argument gives it only in a smeared, averaged form, for the earlier functional and along selected subsequences, and Chapter~\ref{ch:status} explains why we regard its support as weaker than that of the other parts. Open are the pointwise statement, the statement along all distances in almost every sector, and a complete proof for the common functional from beginning to end. Nothing else in this chapter depends on \eqref{eq:ch11-log}. In Chapter~\ref{ch:current} the proof that the anomaly is not zero does.
+\end{remark}
+
+\paragraph{Comparison with the November manuscript.} For theories with gauge and matter fields without supersymmetry the manuscript constructs slab operators with bounds $C^n(n/r)^{Kn}$ in place of Proposition~\ref{prop:ch11-slab} \nov{Lemma 42.1, Corollary 43.1}, proves locality in the same way, and selects a vacuum \nov{\S\S134--136}. We do not use these results, since they are formulated for other fields.

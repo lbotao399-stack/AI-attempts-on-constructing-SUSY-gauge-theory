@@ -1,0 +1,414 @@
+\chapter{The block transformation}\label{ch:block}
+
+One step of the construction replaces the fields on a lattice of spacing $a_{s+1}$ by fields on a lattice of spacing $a_s=L_{s+1}a_{s+1}$. In this chapter we define the step and prove the algebra that makes it exact. There are no estimates of the interacting integral here. What has to be shown is this: the partition function does not change, every correlation function can be computed at every later level, and all symmetries of Chapter~\ref{ch:lattice} survive.
+
+Two features of the gluino decide the form of the step. First, $D$ has zero modes on some gauge fields. We therefore never divide by a gluino partition function at fixed gauge field, and never invert $D$. Second, the sign of the gluino weight must be followed through all steps. Both problems disappear if the gluino integral is written as a scalar product $\ip{\Omega_+}{v}$ in an exterior algebra, with a \emph{fixed} vector $\Omega_+$. A step acts on $v$ only.
+
+\paragraph{Notation of this chapter.} We treat one step $s+1\to s$ and write
+\[
+L=L_{s+1},\qquad j=J_{s+1},\qquad m=j-1 .
+\]
+$L$ is a power of $3$, so it is odd. The fine lattice $\Lambda_f=(\Z/n_{s+1})^4$ has $n_{s+1}=Ln_s$ sites per side, the coarse lattice is $\Lambda_c=(\Z/n_s)^4$. The coarse site $y$ sits at the fine site $Ly$, its \emph{root}. The \emph{cell} of $y$ is the set of fine sites whose nearest root is $Ly$; it is a cube of side $L$ centred at $Ly$. We write $V$ for the fine and $U$ for the coarse gauge field. $V(\pi)$ is the ordered product of $V$ along a path $\pi$. The chord of $g\in\SU(2)$ is $r(g)=\norm{1-g}$ in the operator norm, and
+\[
+\mathsf s(g)=1-\tfrac12\Tr g=\tfrac12r(g)^2 .
+\]
+Unless something else is said, a constant $C$ may depend on $j$ but not on $L$, $s$, $N$ or the period.
+
+\section{The gauge field}\label{sec:ch3-gauge}
+
+\subsection{The predictor}
+
+We use the block rule of \nov{\S7.1}. For every coarse link $b=(y,y+\hat\mu)$ the fine field \emph{predicts} a value $Q_b(V)\in\SU(2)$. The coarse link is then drawn at random near the prediction.
+
+The simplest prediction would be the product of $V$ along the straight fine line from $Ly$ to $Ly+L\hat\mu$. It depends on few links, and its fluctuations are not smooth on the coarse scale. One averages over parallel lines instead. The lines start at different sites $x$, so their transports must be brought into a common frame at the root. This is the purpose of the following definition.
+
+Let $\mathsf w$ be the probability distribution on $\Z^4$ of a sum of $j$ independent points, each uniform in the centred cube of side $L$. For each coarse $y$ let $\mathsf D_y$ be a cube centred at $Ly$ of odd side at most $(2j+6)L$. It contains the support of $\mathsf w(\cdot-Ly)$ and some more layers.
+
+\begin{definition}[Gauge block]\label{def:blockgauge}
+Let $\epsilon_F,\epsilon_Q>0$ be small constants, fixed before $L$.
+
+\emph{Frames.} A frame at $y$ is a function $h:\mathsf D_y\to\SU(2)$ with $h_{Ly}=1$. Put
+\[
+F_y(h;V)=\abs{\mathsf D_y}^{-2}\sum_{x,x'\in\mathsf D_y}\operatorname*{av}_\sigma\ \mathsf s\bigl(h_x\,V(\sigma_{xx'})\,h_{x'}^{-1}\bigr),
+\]
+where $\sigma_{xx'}$ is the path from $x$ to $x'$ which moves along the axes in the order $\sigma$, and av is the mean over the $24$ orders. If all these transports, compared in the axial frame $H^\sigma_x=V(\sigma_{Ly,x})$, have chord $<\epsilon_F$, then $h_{y,\cdot}$ is the minimizer of $F_y$. Otherwise $h_{y,\cdot}$ is drawn uniformly from the finite list of axial frames (one for each starting point and order, normalized at $Ly$) that satisfy
+\begin{equation}\label{eq:ch3-axial}
+\sum_{e\subset\mathsf D_y}r\bigl(H_{e^-}V_eH_{e^+}^{-1}\bigr)\le C\abs{\mathsf D_y}^{1/4}\sum_{p\subset\mathsf D_y}r(V_p).
+\end{equation}
+
+\emph{Prediction.} For $b=(y,y+\hat\mu)$ let
+\[
+X_x=h_{y,x}\,V\bigl(x\to x+L\hat\mu\bigr)\,h_{y+\hat\mu,x+L\hat\mu}^{-1}.
+\]
+If $\min_{g}\sum_x\mathsf w(x-Ly)\,\mathsf s(X_xg^{-1})<\epsilon_Q$, then $Q_b$ is the minimizer $g$. Otherwise $Q_b=X_x$ with probability $\mathsf w(x-Ly)$. Reversed links carry the inverse.
+
+\emph{Kernel.} Let $\tau$ be the collection of random choices just made and $p(\tau\mid V)$ their probability. With a fixed $\alpha>0$, $\beta=\beta_{s+1}$ and $z_\beta=\int\ee^{-\alpha\beta\mathsf s(g)}\dd g$ put
+\begin{equation}\label{eq:ch3-kernel}
+k(V,U)=\sum_\tau p(\tau\mid V)\prod_b\frac{\exp\bigl[-\alpha\beta\,\mathsf s\bigl(U_bQ_b(V,\tau)^{-1}\bigr)\bigr]}{z_\beta}.
+\end{equation}
+\end{definition}
+
+The list in \eqref{eq:ch3-axial} is never empty, by averaging over the starting points \nov{(10.1)}. The random branches are used only for rough fields. They keep the rule defined for \emph{every} $V$.
+
+\begin{external}[\nov{\S8.7}]\label{in:ch3-predictor}
+If $\epsilon_F,\epsilon_Q$ are small enough, the minimizers in Definition~\ref{def:blockgauge} are unique. They are real analytic functions of $V$ on the open sets where they are used. There is $\epsilon_j>0$, independent of $L$, such that all fine fields $V_e=\ee^{a_e}$ with $\max\abs{a_e}\le\epsilon_j/L$ lie in these sets.
+\end{external}
+
+\begin{proposition}[Partition of unity and covariance]\label{prop:ch3-kernel}
+For every $V$
+\begin{equation}\label{eq:ch3-unity}
+\int k(V,U)\,\dd U=1,\qquad k\ge0 .
+\end{equation}
+For a gauge transformation $g$ of the fine lattice let $g_c(y)=g(Ly)$. Then $k(V^g,U^{g_c})=k(V,U)$. For translations of the coarse lattice, and for signed permutations $R$ of the axes, $k(RV,RU)=k(V,U)$.
+\end{proposition}
+\begin{proof}
+For fixed $\tau$ the substitution $U_b\to U_bQ_b$ has Jacobian one, so each factor in \eqref{eq:ch3-kernel} integrates to one. Then $\sum_\tau p(\tau\mid V)=1$.
+
+Let $h$ be a frame for $V$ and $h^g_x=g(Ly)h_xg(x)^{-1}$. Then $h^g_{Ly}=1$, and $h^g_xV^g(\sigma_{xx'})(h^g_{x'})^{-1}$ is conjugate by $g(Ly)$ to the expression without $g$. So $F_y$, the test, the list \eqref{eq:ch3-axial} and the probabilities are unchanged if frames are transformed in this way. The transports become $X_x\mapsto g(Ly)X_xg(Ly+L\hat\mu)^{-1}$, hence $Q_b\mapsto g_c(y)Q_bg_c(y+\hat\mu)^{-1}$. Since $\mathsf s$ is a class function, the kernel is invariant.
+
+A signed permutation maps cells to cells, because the cells are centred. It permutes the $24$ orders, and it preserves $\mathsf w$ and $\mathsf D_y$. For a reversed link we need $\mathsf w(x+L\hat\mu-L(y+\hat\mu))=\mathsf w(x-Ly)$, which is clear. The minimizers are unique and the other choices are uniform on lists that are mapped to each other. So the joint law of the choices is mapped to itself.
+\end{proof}
+\src{proved here; the rule is that of \nov{\S7.1}.}
+
+By \eqref{eq:ch3-unity} we may insert $1=\int k(V,U)\dd U$ under the fine integral and exchange the integrals. For a weight $\rho(V)$ the coarse weight is
+\begin{equation}\label{eq:ch3-push}
+\rho'(U)=\int k(V,U)\,\rho(V)\,\dd V .
+\end{equation}
+
+\begin{lemma}[Tree gauge]\label{lem:ch3-tree}
+Choose in every cell a tree of fine links that joins the root to all other sites of the cell. If $\rho$ is gauge invariant, then \eqref{eq:ch3-push} is unchanged if $V_e$ is set to $1$ on all tree links and the integral is taken over the remaining links only.
+\end{lemma}
+\begin{proof}
+Let $g$ be the gauge transformation with $g=1$ at the roots which transforms the tree links to $1$. It is constructed along the tree, starting from the root. By Proposition~\ref{prop:ch3-kernel} the integrand depends on $V^g$ only. For fixed tree links, $V_e\mapsto V^g_e$ is a left and right translation of every other link, so it preserves Haar measure. The integral over the tree links is then one.
+\end{proof}
+
+\section{The gluino column}\label{sec:ch3-column}
+
+Let $F=\C^{\Lambda_f}\otimes\C^4\otimes\C^3$ and $G=\C^{\Lambda_c}\otimes\C^4\otimes\C^3$ be the one-particle spaces of site, spin and colour. The coarse gluino will be, up to noise, a linear average $S\lambda$ of the fine one, with $S:F\to G$. A free fermion field in four dimensions has mass dimension $\frac32$. So the lattice field $\lambda=a^{3/2}\lambda_{\rm phys}$ is multiplied by $L^{3/2}$ when the unit of length is multiplied by $L$. This explains the factor in the next definition.
+
+\begin{definition}[Gluino column]\label{def:column}
+Let $W$ be an $\SU(2)$ gauge field on the fine lattice. Let $\mathsf w_m$ be the distribution of the sum of $m=j-1$ independent uniform points of the centred cube of side $L$. For $f\in F$, $y\in\Lambda_c$ put
+\begin{equation}\label{eq:ch3-column}
+(S_Wf)(y)=L^{3/2}\sum_{z\in\Z^4}\mathsf w_m(z)\ \operatorname*{av}_\sigma\ \epsilon(\sigma_{Ly,Ly+z})\ \Ad W(\sigma_{Ly,Ly+z})\ f(Ly+z).
+\end{equation}
+Here $\sigma_{x,x+z}$ is the path on $\Z^4$ along the axes in the order $\sigma$, evaluated periodically, and $\epsilon=\pm1$ is the product of the antiperiodic signs along it. The adjoint $S_W^\dagger:G\to F$ is called the column. 
+\end{definition}
+
+The smoothness of $\mathsf w_m$ will give decay of the Fourier transform of order $m$ in the momentum of a fine alias (Chapter~\ref{ch:quadratic}). This is why $m$ grows with $j$. The algebra of this chapter holds for every $m\ge1$.
+
+\begin{lemma}\label{lem:ch3-column}
+Let $S=S_W$.
+\begin{enumerate}[label=(\roman*)]
+\item $S$ is real and acts as the identity on spin. It commutes with all spin matrices.
+\item For every row the sum of the norms of the $3\times3$ blocks is at most $L^{3/2}$; for every column it is at most $L^{-5/2}$. Hence $\norm S\le L^{-1/2}$.
+\item Every path in \eqref{eq:ch3-column} has at most $2m(L-1)$ links.
+\item With $g_c(y)=g(Ly)$ one has $S_{W^g}\Ad g=\Ad g_c\,S_W$, and $S_{RW}R=RS_W$ for translations of the coarse lattice and signed permutations $R$ (acting on sites only).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) and (iv) are read off from \eqref{eq:ch3-column}; for (iv) one uses that $\mathsf w_m$ is invariant under signed permutations and that the $24$ orders are permuted. (iii) In each direction $\abs{z_\mu}\le m(L-1)/2$, and there are four directions. (ii) The transports are orthogonal, so a row sum is at most $L^{3/2}\sum_z\mathsf w_m(z)=L^{3/2}$. For the column at a fine site $x$ the sum is at most $L^{3/2}\sum_y\mathsf w_m(x-Ly)$, summed over the cover. The first of the $m$ uniform points is uniformly distributed modulo $L$. Adding independent points preserves this. So $\sum_y\mathsf w_m(x-Ly)=L^{-4}$. The norm of a matrix is at most the geometric mean of the two bounds, $(L^{3/2}L^{-5/2})^{1/2}$.
+\end{proof}
+\src{proved here; the column is that of \note{order_kernels_dec26} \S1.}
+
+\begin{remark}\label{rem:ch3-aux}
+The field $W$ in the column need not be the fine field $V$. The algebra of this chapter holds for every $W$. In Chapter~\ref{ch:onestep} $W$ is a \emph{repaired} field: a function of $V$, $U$ and some additional random choices, equal to $V$ where $V$ is smooth, and with small plaquettes everywhere. All that is needed here is that $W$ transforms like $V$ under gauge transformations and lattice symmetries.
+\end{remark}
+
+\section{The gluino integral as a scalar product}\label{sec:ch3-fock}
+
+\subsection{Definitions}
+
+We choose a basis of spin space in which $\gamma_5$ is diagonal and $C$ is real. Write $\Gamma=\gamma_5$, $P_\pm=\frac12(1\pm\Gamma)$ and
+\begin{equation}\label{eq:ch3-J}
+\mathcal J=-C\Gamma .
+\end{equation}
+(The matrix $\Gamma$ of this chapter is $\gamma_5$, not the operator $\gamma_5(1-D)$ of Proposition~\ref{prop:chiral}.) By Proposition~\ref{prop:gw} $\mathcal J$ is real, orthogonal and antisymmetric, commutes with $\Gamma$, and $C=-\mathcal J\Gamma$, $C^{-1}=\mathcal J\Gamma$. The antiunitary map $\jmath u=\mathcal J\bar u$ satisfies $\jmath^2=-1$. Since $\bar\gamma_\mu=\gamma_\mu^T$, one finds $\jmath\gamma_\mu=\gamma_\mu\jmath$. The links are real, so $\jmath$ commutes with $H$ and with $\sign H$. Put
+\[
+\Pi=\tfrac12(1+\sign H),\qquad D=P_+\Pi+P_-(1-\Pi),
+\]
+which is the overlap operator \eqref{eq:ch2-overlap}, because $\frac12(1+\Gamma(2\Pi-1))$ equals the right side.
+
+Let $\bigwedge F$ be the exterior algebra over the one-particle space with its scalar product, antilinear in the first factor. $a^\dagger_i$ is exterior multiplication by the $i$th basis vector (site, spin, colour) and $a_i$ its adjoint. For a projection $P$ that commutes with $\jmath$ the range has an orthonormal basis of pairs $(u,-\jmath u)$. We call such a basis \emph{paired}. The wedge product of all its vectors does not depend on the choice: two paired bases differ by a unitary matrix that commutes with $\jmath$, and its determinant is one because its eigenvalues come in pairs $\zeta,\bar\zeta$. Let
+\[
+\Omega_+=\text{the wedge product for }P_+,\qquad \Psi=\text{the wedge product for }\Pi .
+\]
+$\Omega_+$ is a fixed vector. The gauge field enters only through $\Psi$. Define the column of operators
+\begin{equation}\label{eq:ch3-X}
+X=P_+\mathcal Ja^\dagger+P_-a .
+\end{equation}
+So $X$ creates at positive chirality and annihilates at negative chirality. We write $X_i^\dagger$ for the adjoint of the component $X_i$.
+
+\begin{lemma}\label{lem:ch3-X}
+$\{X_i,X_k\}=0$ and $\{X_i,X_k^\dagger\}=\delta_{ik}$. Moreover $X_i\Omega_+=0$ and therefore $\ip{\Omega_+}{X_i^\dagger v}=0$ for all $v$. The vectors $(X_{i_1}\cdots X_{i_k})^\dagger\Omega_+$, $i_1<\dots<i_k$, form an orthonormal basis of $\bigwedge F$. Finally $X-C^{-1}X^\dagger=a+\mathcal Ja^\dagger$.
+\end{lemma}
+\begin{proof}
+$\mathcal J$ is orthogonal and commutes with $P_\pm$, so the anticommutators follow from those of $a,a^\dagger$; a mixed one of two $X$'s contains $P_+\mathcal JP_-=0$. In $\Omega_+$ all states of positive chirality are occupied and all others empty, hence $X_i\Omega_+=0$. The orthonormality follows from the anticommutators, and the number of vectors is $2^{\dim F}$. Since $X^\dagger=P_+\mathcal Ja+P_-a^\dagger$ and $C^{-1}=\mathcal J\Gamma$, one gets $C^{-1}X^\dagger=\mathcal J(P_+\mathcal Ja-P_-a^\dagger)=-P_+a-P_-\mathcal Ja^\dagger$.
+\end{proof}
+
+For $v\in\bigwedge F$ and Grassmann variables $\eta_i$ define the polynomial
+\begin{equation}\label{eq:ch3-Phi}
+\Phi(v;\eta)=\sum_{k}\sum_{i_1<\dots<i_k}\eta_{i_1}\cdots\eta_{i_k}\ip{\Omega_+}{X_{i_1}\cdots X_{i_k}v}.
+\end{equation}
+By Lemma~\ref{lem:ch3-X}, $v\mapsto\Phi(v;\cdot)$ is a unitary map onto the space of coefficients. \emph{Every} vector $v$ corresponds to exactly one polynomial in the sources. The number $\ip{\Omega_+}{v}=\Phi(v;0)$ is only one of its coefficients. If it is zero, the others need not be.
+
+\subsection{The formula}
+
+Normalize the Grassmann integral by $\int\dd\lambda\,\ee^{\frac12\lambda^TC\lambda}=1$.
+
+\begin{proposition}\label{prop:ch3-fock}
+For every gauge field for which $H$ is invertible,
+\begin{equation}\label{eq:ch3-fock}
+\int\dd\lambda\ \ee^{\frac12\lambda^TCD\lambda+\eta^T\lambda}=\ee^{\frac12\eta^TC^{-1}\eta}\ \Phi(\Psi;\eta).
+\end{equation}
+In particular $\Pf(CD)=\ip{\Omega_+}\Psi\ge0$. For any vectors $f_1,\dots,f_k$
+\begin{equation}\label{eq:ch3-words}
+\int\dd\lambda\ (f_1\cdot\lambda)\cdots(f_k\cdot\lambda)\,\ee^{\frac12\lambda^TCD\lambda}=\ii^k\Bigl\langle\Omega_+,\ f_1\!\cdot\!(a+\mathcal Ja^\dagger)\cdots f_k\!\cdot\!(a+\mathcal Ja^\dagger)\,\Psi\Bigr\rangle ,
+\end{equation}
+where $f\cdot\lambda=\sum_if_i\lambda_i$.
+\end{proposition}
+\begin{proof}
+\emph{Reduction to blocks.} The operator $P_+\Pi P_+$ on $\operatorname{ran}P_+$ commutes with $\jmath$. So it has an orthonormal basis of eigenvectors that is paired. Take a pair with eigenvalue $c^2$.
+
+If $0<c^2<1$, put $\kappa=\sqrt{1-c^2}$. For an eigenvector $u$ let $u'=P_-\Pi u/(c\kappa)$. Because $\norm{\Pi u}^2=c^2$ and $\norm{P_+\Pi u}^2=c^4$, $u'$ has length one. For orthogonal eigenvectors the $u'$ are orthogonal, by $\Pi^2=\Pi$. In the span of $u,u'$ the range of $\Pi$ is the line of $cu+\kappa u'$. If $c^2\in\{0,1\}$, then $P_-\Pi u=0$, and $u$ is an eigenvector of $\Pi$. The part of $\operatorname{ran}P_-$ orthogonal to all $u'$ is invariant under $\Pi$ and splits into eigenvectors of $\Pi$ as well. So $F$ is an orthogonal sum of $\jmath$-invariant blocks of dimension four (mixed) or two (pure).
+
+Under a unitary change of basis $T$ that commutes with $\Gamma$ and $\jmath$, $X$ and $\lambda$ transform in the same way, since $\mathcal J\bar T=T\mathcal J$. The matrix $C$ keeps its form. Both sides of \eqref{eq:ch3-fock} are then products over the blocks: all factors are even, and the two normalizations are preserved because such a $T$ has determinant one.
+
+\emph{Mixed block.} Use the basis $u,-\jmath u,u',-\jmath u'$, numbered $1$ to $4$, and $\mathsf j=\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$, so that $\mathcal J=\mathsf j\oplus\mathsf j$ and $C=-\mathsf j\oplus\mathsf j$. Then
+\[
+D=\begin{pmatrix}c^2&c\kappa\\-c\kappa&c^2\end{pmatrix}\otimes1_2,\qquad (D^{-1}-1)C^{-1}=\frac\kappa c\begin{pmatrix}0&\mathsf j\\\mathsf j&0\end{pmatrix}.
+\]
+The Gaussian integral is $\ee^{\frac12\eta^T(CD)^{-1}\eta}\,\Pf(CD)/\Pf(C)$, and the ratio of Pfaffians is $c^2$. After division by $\ee^{\frac12\eta^TC^{-1}\eta}$ the polynomial is $c^2\exp\bigl[\frac\kappa c(\eta_1\eta_4-\eta_2\eta_3)\bigr]$, that is
+\[
+c^2+c\kappa(\eta_1\eta_4-\eta_2\eta_3)-\kappa^2\,\eta_1\eta_2\eta_3\eta_4 .
+\]
+On the other side $\Psi=(ce_1+\kappa e_3)\wedge(ce_2+\kappa e_4)=c^2e_{12}+c\kappa(e_{14}-e_{23})+\kappa^2e_{34}$, $\Omega_+=e_{12}$ and $X=(a_2^\dagger,-a_1^\dagger,a_3,a_4)$. From $a_4e_{14}=-e_1$ one gets $X_1X_4e_{14}=e_{12}$. In the same way $X_2X_3e_{23}=e_{12}$ and $X_1X_2X_3X_4e_{34}=-e_{12}$. The other products vanish. So the two polynomials agree.
+
+\emph{Pure blocks.} If $u$ has positive chirality and is occupied, or negative chirality and is empty, then $D=1$ on the block. The integral is $\ee^{\frac12\eta^TC^{-1}\eta}$. The wedge products of $\Psi$ and $\Omega_+$ agree on the block, and $\Phi=1$, since a nonempty product of the two $X$'s applied to it is zero. In the two other cases $D=0$. Then the integral is $\int\dd\lambda\,\ee^{\eta^T\lambda}=-\eta_1\eta_2/\Pf(C)$, where $\Pf(C)=\mp1$ for chirality $\pm$. This is $\pm\eta_1\eta_2$, and multiplying by $\ee^{-\frac12\eta^TC^{-1}\eta}$ does not change it. For empty positive chirality $\Phi$ has the coefficient $\ip{e_{12}}{a_2^\dagger(-a_1^\dagger)1}=+1$. For occupied negative chirality it is $\ip1{a_1a_2e_{12}}=-1$. This proves \eqref{eq:ch3-fock}. At $\eta=0$ we get $\prod c^2\ge0$ or $0$.
+
+\emph{Products of fields.} Both sides of \eqref{eq:ch3-words} vanish for odd $k$, because the ranks of $P_+$ and $\Pi$ are even. Let $k$ be even. Put $Y=X-C^{-1}X^\dagger$. Its components anticommute. Let $\mathsf A=-\eta^TC^{-1}X^\dagger$ and $\mathsf B=\eta^TX$; both are even. Then $[\mathsf A,\mathsf B]=\eta^TC^{-1}\eta$ by Lemma~\ref{lem:ch3-X}, and this commutes with everything. So $\ee^{\eta^TY}=\ee^{\mathsf A}\ee^{\mathsf B}\ee^{-\frac12\eta^TC^{-1}\eta}$, and $\langle\Omega_+\rvert\ee^{\mathsf A}=\langle\Omega_+\rvert$. Hence
+\begin{equation}\label{eq:ch3-wick}
+\ip{\Omega_+}{\ee^{\eta^TY}v}=\ee^{-\frac12\eta^TC^{-1}\eta}\ip{\Omega_+}{\ee^{\eta^TX}v}.
+\end{equation}
+For odd $Z_i$ one has $(\eta_{1}Z_{1})\cdots(\eta_{k}Z_{k})=(-1)^{k(k-1)/2}\eta_1\cdots\eta_k\,Z_1\cdots Z_k$ by reordering, and $(-1)^{k(k-1)/2}=\ii^k$ for even $k$. So the right side of \eqref{eq:ch3-wick}, with $\eta$ replaced by $\ii\eta$ in the even part, is $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(v;\eta)$, and its coefficients are $\ip{\Omega_+}{Y_{i_1}\cdots Y_{i_k}v}$. With $v=\Psi$ these are the coefficients of the left side of \eqref{eq:ch3-fock}, which are $\ii^k$ times the integrals in \eqref{eq:ch3-words}. Finally $\ii^{-k}=\ii^k$, and $Y=a+\mathcal Ja^\dagger$.
+\end{proof}
+\src{proved here, following \note{occupied_words_dec24}. The sentence ``$X_i^\dagger\Omega_+=0$'' in that note is wrong and is corrected in \note{occupied_words_erratum_dec28}; Lemma~\ref{lem:ch3-X} has the correct statement. We also checked \eqref{eq:ch3-words} numerically on random projections with $4$ and $8$ components.}
+
+The formula is well defined and correct when $D$ has zero modes. Then $\ip{\Omega_+}\Psi=0$, but the coefficients with enough sources to saturate the zero modes are nonzero, and they are contained in $\Psi$.
+
+\begin{lemma}[Chirality count]\label{lem:ch3-charge}
+In every nonzero monomial of $\Phi(\Psi;\eta)$ the number of sources of positive chirality minus the number of negative chirality equals $\nu$, the index of Proposition~\ref{prop:chiral}. On the support of the weight it is divisible by four.
+\end{lemma}
+\begin{proof}
+$X_i$ raises the particle number by one for positive chirality and lowers it by one for negative chirality. $\Psi$ has $\rank\Pi$ particles, $\Omega_+$ has $\rank P_+$. So the difference is $\rank P_+-\rank\Pi=-\frac12\Tr\sign H=\nu$. Theorem~\ref{thm:index} gives the last statement.
+\end{proof}
+
+\section{Blocking the gluino}\label{sec:ch3-map}
+
+\begin{definition}\label{def:ch3-map}
+Let $S:F\to G$ be real and act as the identity on spin. The linear map $\mathcal C_S:\bigwedge F\to\bigwedge G$ is defined on \emph{all} vectors by
+\begin{equation}\label{eq:ch3-map}
+\Phi(\mathcal C_Sv;\eta)=\Phi(v;S^T\eta).
+\end{equation}
+\end{definition}
+The map exists and is unique because $\Phi$ is unitary on both lattices. We use the same letters $\Omega_+$, $X$ on both lattices.
+
+\begin{proposition}\label{prop:ch3-map}
+\begin{enumerate}[label=(\roman*)]
+\item $\ip{\Omega_+}{\mathcal C_Sv}=\ip{\Omega_+}v$ for all $v$.
+\item $X_i\,\mathcal C_S=\mathcal C_S\,(SX)_i$ and $\mathcal C_SX_k^\dagger=(S^TX^\dagger)_k\,\mathcal C_S$.
+\item On the subspace that corresponds to polynomials of degree $n$, $\mathcal C_S$ is the exterior power $\bigwedge^nS$; so $\norm{\mathcal C_Sv}\le\norm S^n\norm v$ there. For the column \eqref{eq:ch3-column} this is at most $L^{-n/2}\norm v$.
+\item $\mathcal C_{S'}\mathcal C_S=\mathcal C_{S'S}$.
+\item If $1-SS^T$ is positive definite, then \eqref{eq:ch3-map} is an exactly normalized Gaussian average. Put $\mathsf N=1-SS^T$ and
+\begin{equation}\label{eq:ch3-noise}
+K(\chi,\lambda)=\Pf(C\mathsf N^{-1})^{-1}\exp\bigl[\tfrac12(\chi-S\lambda)^TC\mathsf N^{-1}(\chi-S\lambda)\bigr],\qquad\int\dd\chi\,K=1 .
+\end{equation}
+If $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(v;\eta)$ is the integral of $\ee^{\eta^T\lambda}$ against a density $\rho(\lambda)$, then $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(\mathcal C_Sv;\eta)$ is the integral of $\ee^{\eta^T\chi}$ against $\int\dd\lambda\,K(\chi,\lambda)\rho(\lambda)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Put $\eta=0$. (iii) and (iv) are clear from \eqref{eq:ch3-map}; the bound uses $\norm{\bigwedge^nS}\le\norm S^n$ and Lemma~\ref{lem:ch3-column}.
+
+(ii) The coefficients of $\Phi(\mathcal C_Sv;\cdot)$ are $\ip{\Omega_+}{X_{i_1}\cdots X_{i_k}\mathcal C_Sv}=\ip{\Omega_+}{(SX)_{i_1}\cdots(SX)_{i_k}v}$. Apply this to $k+1$ factors to see that $X_i\mathcal C_Sv$ and $\mathcal C_S(SX)_iv$ have the same coefficients. For the second identity commute $X_k^\dagger$ to the left through $X_{i_1}\cdots X_{i_l}$ until it annihilates $\langle\Omega_+\rvert$. This gives $\Phi(X_k^\dagger v;\eta)=\Phi(v;\eta)\,\eta_k$. Hence $\Phi(\mathcal C_SX_k^\dagger v;\eta)=\Phi(v;S^T\eta)(S^T\eta)_k=\Phi((S^TX^\dagger)_k\mathcal C_Sv;\eta)$.
+
+(v) Since $S$ commutes with $C$, $C\mathsf N^{-1}$ is antisymmetric. Completing the square,
+\[
+\int\dd\chi\,\ee^{\eta^T\chi}K(\chi,\lambda)=\ee^{\eta^TS\lambda+\frac12\eta^T\mathsf NC^{-1}\eta}.
+\]
+Integrate against $\rho$. The result is $\ee^{\frac12\eta^T\mathsf NC^{-1}\eta}\,\ee^{\frac12(S^T\eta)^TC^{-1}S^T\eta}\,\Phi(v;S^T\eta)$, and $SC^{-1}S^T=SS^TC^{-1}$. The two quadratic exponents add up to $\frac12\eta^TC^{-1}\eta$.
+\end{proof}
+\src{proved here. Parts (i)--(iii) are (2)--(4) of \note{occupied_chain_dec24}, extended to general $S$ as in \note{occupied_determinant_dec24}. Part (v) for general $S$ is a short calculation added here.}
+
+By Lemma~\ref{lem:ch3-column}(ii), $\norm{SS^T}\le L^{-1}<1$ for the column, so (v) always applies. The coarse gluino is $\chi=S\lambda+$ noise, and the noise is Gaussian with a fixed covariance for given $W$. This is the exact analogue of \eqref{eq:ch3-kernel}. Part (i) is the partition of unity for the gluino.
+
+\subsection{Action on filled states}
+
+On states of the form ``a filled subspace'' the map is computed by one determinant. Let $\dim F_+$, $\dim G_+$ be the dimensions of the subspaces of positive chirality, and similarly for $F_-,G_-$. Let
+\begin{equation}\label{eq:ch3-AF}
+A_F:F\to F_+\oplus G_-,\quad A_Fu=(u_+,Su_-),\qquad A_G:G\to F_+\oplus G_-,\quad A_Gz=(S^\dagger z_+,z_-).
+\end{equation}
+For an element $w$ of $\bigwedge F$, $\bigwedge G$ or $\bigwedge(F_+\oplus G_-)$ let $[w]$ be its coefficient on the wedge product of a paired basis of the whole space, positive chirality first.
+
+\begin{lemma}\label{lem:ch3-rect}
+Let $v\in\bigwedge^rF$. Then $\mathcal C_Sv$ has degree $r'=r-\dim F_++\dim G_+$ (it is zero if there is no such degree), and for all $w\in\bigwedge G$
+\begin{equation}\label{eq:ch3-rect}
+[\mathcal C_Sv\wedge w]=\bigl[(\textstyle\bigwedge A_F)v\wedge(\bigwedge A_G)w\bigr].
+\end{equation}
+\end{lemma}
+\begin{proof}
+Since the pairing $[\,\cdot\wedge\cdot\,]$ on $\bigwedge G$ is nondegenerate, \eqref{eq:ch3-rect} defines a linear map $\mathcal R$ in place of $\mathcal C_S$. We show that $\mathcal R$ has the properties (i) and the first half of (ii) in Proposition~\ref{prop:ch3-map}. These two properties determine all coefficients $\ip{\Omega_+}{X_{i_1}\cdots X_{i_k}\mathcal Rv}$, so $\mathcal R=\mathcal C_S$. Note that $r+r'$ is even.
+
+\emph{Vacuum.} Take for $w$ the volume element of $G_-$. The left side is then $\ip{\Omega_+}{\mathcal Rv}$. On the right $w$ is the volume element of $G_-$ as well, only the part of $(\bigwedge A_F)v$ in $\bigwedge F_+$ contributes, and we get $\ip{\Omega_+}v$.
+
+\emph{Creation.} Let $z\in G_+$. Then $A_Gz=(S^\dagger z,0)=A_FS^\dagger z$. So
+\begin{align*}
+[a^\dagger(z)\mathcal Rv\wedge w]&=(-1)^{r'}[\mathcal Rv\wedge z\wedge w]=(-1)^{r'}\bigl[(\textstyle\bigwedge A_F)v\wedge A_FS^\dagger z\wedge(\bigwedge A_G)w\bigr]\\
+&=(-1)^{r+r'}\bigl[(\textstyle\bigwedge A_F)(a^\dagger(S^\dagger z)v)\wedge(\bigwedge A_G)w\bigr]=[\mathcal R\,a^\dagger(S^\dagger z)v\wedge w].
+\end{align*}
+
+\emph{Annihilation.} Let $z\in G_-$ and let $w$ have degree $\dim G+1-r'$. The products $\mathcal Rv\wedge w$ and $(\bigwedge A_F)v\wedge(\bigwedge A_G)w$ vanish, because their degree is too large. Contract the first with $z$ and the second with $(0,z)$. Contraction is an antiderivation, and $a(y)\bigwedge A=\bigwedge A\,a(A^\dagger y)$ with $A_F^\dagger(0,z)=S^\dagger z$, $A_G^\dagger(0,z)=z$. This gives
+\begin{align*}
+[a(z)\mathcal Rv\wedge w]&=-(-1)^{r'}[\mathcal Rv\wedge a(z)w],\\
+\bigl[(\textstyle\bigwedge A_F)a(S^\dagger z)v\wedge(\bigwedge A_G)w\bigr]&=-(-1)^r\bigl[(\textstyle\bigwedge A_F)v\wedge(\bigwedge A_G)a(z)w\bigr].
+\end{align*}
+The right sides agree by the definition of $\mathcal R$ and $(-1)^{r}=(-1)^{r'}$. So $a(z)\mathcal R=\mathcal R\,a(S^\dagger z)$.
+
+$S$ is real and commutes with $\mathcal J$ and $P_\pm$. The two rules together say $X_i\mathcal R=\mathcal R(SX)_i$.
+\end{proof}
+
+Now let $P$ and $P'$ be projections on $F$ and $G$ that commute with $\jmath$, with filled states $\Psi_P$, $\Psi_{P'}$. These will be the reference projections of Chapter~\ref{ch:quadratic} at the two levels. Let $\mathsf G=(1-P)\mathsf GP$ be a matrix, the \emph{graph}, and $B=1+\mathsf G$. The vector $(\bigwedge B)\Psi_P$ is the filled state of the displaced subspace $B\operatorname{ran}P$, not normalized. Consider
+\begin{equation}\label{eq:ch3-A}
+A:\operatorname{ran}P\oplus\ker P'\to F_+\oplus G_-,\qquad A(u,w)=A_FBu+A_Gw .
+\end{equation}
+
+\begin{proposition}\label{prop:ch3-det}
+Assume $\rank P-\dim F_+=\rank P'-\dim G_+$, and use paired bases for the determinant. Then
+\begin{equation}\label{eq:ch3-lambda}
+\varLambda:=\ip{\Psi_{P'}}{\mathcal C_S(\textstyle\bigwedge B)\Psi_P}=\det A .
+\end{equation}
+If the ranks do not satisfy this relation, $\varLambda=0$. If $\mathsf G$ commutes with $\jmath$, then $\varLambda\ge0$, and $\log\varLambda=\frac12\Tr\log(AA^\dagger)$ if $A$ is invertible. In that case write $A^{-1}=(\mathsf K,\mathsf T)$ with $\mathsf K$ mapping to $\operatorname{ran}P$ and $\mathsf T$ to $\ker P'$. Then
+\begin{equation}\label{eq:ch3-graph}
+\mathcal C_S(\textstyle\bigwedge B)\Psi_P=\varLambda\ \bigwedge(1+\mathsf G')\Psi_{P'},\qquad \mathsf G'=-\mathsf TA_GP'.
+\end{equation}
+The derivatives in direction $B\mapsto(1+zE)B$ at $z=0$ are
+\begin{equation}\label{eq:ch3-variation}
+\partial_z\log\varLambda=\Tr(\mathsf ME),\quad \partial_z\mathsf G'=\mathsf TA_F\,E\,B\mathsf KA_GP',\qquad \mathsf M=B\mathsf KA_F .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Take $w=\Psi_{1-P'}$ in \eqref{eq:ch3-rect}. In a paired basis $[v'\wedge\Psi_{1-P'}]=\ip{\Psi_{P'}}{v'}$, and the right side is the determinant of the images of the basis vectors, $\det A$. If the ranks do not match, the degree is wrong and the result is zero. If $\mathsf G$ commutes with $\jmath$, so does $A$. Its singular values then come in equal pairs, and the unitary factors of the polar decomposition commute with $\jmath$ and have determinant one. So $\det A$ is a product of squares.
+
+For \eqref{eq:ch3-graph} let $w=w_1\wedge\dots\wedge w_q$ with $q=\dim\ker P'$. From $\mathsf KA_FB=1$, $\mathsf TA_FB=0$ on $\operatorname{ran}P$ and $AA^{-1}=1$ we get $A_Gw_i=A_FB\mathsf KA_Gw_i+A_G\mathsf TA_Gw_i$. The first term is a combination of the first $\rank P$ columns and can be dropped in the wedge product. So the right side of \eqref{eq:ch3-rect} equals $\det A\cdot\det(\mathsf TA_Gw_i)$, a determinant in $\ker P'$. On $\ker P'$ we have $\mathsf TA_G=1$, hence $\mathsf TA_G=1-P'-\mathsf G'$ on $G$. This map annihilates $(1+\mathsf G')\operatorname{ran}P'$. The same elimination in $G$ shows $[\bigwedge(1+\mathsf G')\Psi_{P'}\wedge w]=\det(\mathsf TA_Gw_i)$. All other degrees of $w$ give zero on both sides. Formula \eqref{eq:ch3-variation} follows from $\partial\log\det A=\Tr(A^{-1}\partial A)$ and $\partial A^{-1}=-A^{-1}(\partial A)A^{-1}$ with $\partial A(u,w)=A_FEBu$.
+\end{proof}
+\src{proved here, following \note{occupied_determinant_dec24} \S\S1--3. Formulas \eqref{eq:ch3-lambda} and \eqref{eq:ch3-graph} were checked numerically on random data with $\dim F=8$, $\dim G=4$.}
+
+$\mathsf M$ is a projection, in general not orthogonal, onto $B\operatorname{ran}P$. Products of creation and annihilation operators in front of $(\bigwedge B)\Psi_P$ are transported by Wick's rule. A pair $a^\dagger(x),a(y)$ in this order contributes $y^\dagger\mathsf Mx$, the reversed order contributes $y^\dagger(1-\mathsf M)x$. An operator $a^\dagger(x)$ without partner becomes $a^\dagger(\mathsf TA_Fx)$ on the coarse lattice, and $a(y)$ becomes $a(\mathsf E_h^\dagger y)$ with
+\begin{equation}\label{eq:ch3-ends}
+\mathsf E_h=B\mathsf KA_GP',\qquad \mathsf E_p^\dagger=\mathsf TA_F .
+\end{equation}
+To see this, split $x=\mathsf Mx+(1-\mathsf M)x$. The operator $a^\dagger(\mathsf Mx)$ kills the state $(\bigwedge B)\Psi_P$, since $\mathsf Mx\in B\operatorname{ran}P$. For the rest, $A_F(1-\mathsf M)x=A_G\mathsf TA_Fx$ by $AA^{-1}=1$, and \eqref{eq:ch3-rect} moves it to the coarse side as in the proof of Lemma~\ref{lem:ch3-rect}. The annihilation operators are treated in the same way with the splitting $y=\mathsf M^\dagger y+(1-\mathsf M^\dagger)y$. We call $\mathsf E_h,\mathsf E_p$ the \emph{open ends}. Their size decides how much a gluino operator contracts in one step (Chapter~\ref{ch:quadratic}).
+
+\section{Exact composition}\label{sec:ch3-theorem}
+
+We now combine gauge field and gluino. A \emph{density} at level $s$ is an integrable function $U\mapsto v_s(U)\in\bigwedge F_s$ of the gauge field on $(\Z/n_s)^4$. The bare density at level $N$ is
+\begin{equation}\label{eq:ch3-bare}
+v_N(U)=\prod_pW_\beta(U_p)\ \Psi(U),
+\end{equation}
+set to zero where the weight vanishes. If an observable is given by a polynomial $O(U,\lambda)$, we put instead
+\begin{equation}\label{eq:ch3-obs}
+v_N^O(U)=\prod_pW_\beta(U_p)\ \widehat O(U)\Psi(U),
+\end{equation}
+where $\widehat O$ is obtained by replacing each monomial $\lambda_{i_1}\cdots\lambda_{i_k}$ in $O$ by $\ii^kY_{i_1}\cdots Y_{i_k}$, $Y=a+\mathcal Ja^\dagger$. By Proposition~\ref{prop:ch3-fock},
+\begin{equation}\label{eq:ch3-Z}
+\int\dd U\int\dd\lambda\ O\ \prod_pW_\beta(U_p)\ \ee^{\frac12\lambda^TCD\lambda}=\int\ip{\Omega_+}{v_N^O(U)}\,\dd U=:Z[O].
+\end{equation}
+
+One step maps a density at level $s+1$ to
+\begin{equation}\label{eq:ch3-step}
+(\mathcal B_{s}v_{s+1})(U)=\int\dd V\sum_\tau p(\tau\mid V)\,k_\tau(V,U)\ \mathcal C_{S_W}\,v_{s+1}(V),\qquad W=W(V,U,\tau).
+\end{equation}
+Here $k_\tau$ is the product in \eqref{eq:ch3-kernel}, and $W$ is any measurable covariant choice as in Remark~\ref{rem:ch3-aux}; $\tau$ may contain the additional random variables used for it.
+
+\begin{theorem}[Exact composition]\label{thm:block}
+Let $v_N^O$ be given by \eqref{eq:ch3-obs} with bounded $O$, and let $v_s^O=\mathcal B_sv^O_{s+1}$ for $s=N-1,\dots,0$.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{(Partition function and expectations)} For every $s$
+\[
+\int\ip{\Omega_+}{v_s^O(U)}\,\dd U=Z[O].
+\]
+In particular $Z=Z[1]$ has the same value at all levels, and so has every quotient $Z[O]/Z$.
+\item \emph{(All coefficients)} The full source polynomial of the averaged field is transported. For Grassmann sources $\eta$ at level $s$, and for the gluino variables $\chi$ obtained from $\lambda$ by the averages \eqref{eq:ch3-noise},
+\[
+\int\dd U\int\dd\chi\ \ee^{\eta^T\chi}\,\rho_s(U,\chi)=\int\dd U\ \ee^{\frac12\eta^TC^{-1}\eta}\,\Phi(v_s(U);\eta),
+\]
+where $\rho_s$ is the iterated Gaussian and gauge average of the bare density. This includes gauge fields on which $\ip{\Omega_+}{v_s}$ vanishes.
+\item \emph{(Later insertions)} Let $\widehat R$ be a polynomial in the operators $X,X^\dagger$ at level $s$ with coefficients depending on $U$. Then $\int\ip{\Omega_+}{\widehat R\,\mathcal B_sv}\,\dd U=\int\dd V\,\dd U\sum_\tau p\,k_\tau\ip{\Omega_+}{\widehat R\,\mathcal C_{S_W}v(V)}$. If $\widehat R$ contains only $X$, then $\widehat R\,\mathcal C_{S_W}=\mathcal C_{S_W}\widehat R|_{X\to S_WX}$. Hence the insertion can be evaluated at level $s+1$.
+\item \emph{(Gauge invariance)} If $O$ is gauge invariant, $v_s^O(U^g)=\bigwedge(\Ad g)\,v_s^O(U)$ for all $s$.
+\item \emph{(Lattice symmetries)} The polynomial $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(v_s(U);\eta)$ is covariant under translations of level $s$ and under all $384$ signed permutations of the axes.
+\item \emph{(Chirality)} Every nonzero monomial in $\Phi(v_s;\eta)$ satisfies $\#\eta_+-\#\eta_-\in4\Z$.
+\item \emph{(Reality)} Let $\jmath_\wedge$ be the antiunitary map $u_1\wedge\dots\wedge u_k\mapsto\jmath u_1\wedge\dots\wedge\jmath u_k$. Then $\jmath_\wedge v_s(U)=v_s(U)$, and $\ip{\Omega_+}{v_s(U)}$ is real.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+All integrands are bounded functions on compact groups with values in finite-dimensional spaces: by Proposition~\ref{prop:ch3-map}(iii) and $\norm{S_W}\le1$, $\norm{\mathcal C_{S_W}}\le1$. So Fubini's theorem applies.
+
+(i) By Proposition~\ref{prop:ch3-map}(i), $\ip{\Omega_+}{\mathcal C_{S_W}v}=\ip{\Omega_+}v$ for every $W$, even though $W$ depends on $V,U,\tau$. Thus
+\[
+\int\dd U\,\ip{\Omega_+}{(\mathcal B_sv)(U)}=\int\dd V\,\ip{\Omega_+}{v(V)}\int\dd U\sum_\tau p(\tau\mid V)k_\tau(V,U)=\int\dd V\,\ip{\Omega_+}{v(V)}
+\]
+by \eqref{eq:ch3-unity}. If $\tau$ contains further variables, their total probability is one, and the same holds.
+
+(ii) follows from \eqref{eq:ch3-fock} at level $N$ and Proposition~\ref{prop:ch3-map}(v) at each step, inside the integral over $V$. (iii) is Proposition~\ref{prop:ch3-map}(ii).
+
+(iv) At level $N$, $H(U^g)=\Ad g\,H(U)\Ad g^{-1}$. $\Ad g$ is real, so it maps paired bases to paired bases and $\Psi(U^g)=\bigwedge(\Ad g)\Psi(U)$. One step: for $V\to V^g$, $U\to U^{g_c}$, Lemma~\ref{lem:ch3-column}(iv) gives $S\,\Ad g=\Ad g_c\,S$ for the transformed $S$ on the left. Since $\bigwedge(\Ad g)$ transforms $X$ by the matrix $\Ad g$ and fixes $\Omega_+$, \eqref{eq:ch3-map} implies $\mathcal C_{S_{W^g}}\bigwedge(\Ad g)=\bigwedge(\Ad g_c)\,\mathcal C_{S_W}$. Haar measure and $k$ are invariant, and every coarse $g_c$ extends to a fine $g$.
+
+(v) For the reflection of the axis along a unit vector $\mathsf n$, where $\mathsf n=\hat\mu$ or $(\hat\mu\pm\hat\nu)/\sqrt2$, let $R\lambda(x)=\ii\,(\gamma\cdot\mathsf n)\gamma_5\,\lambda(R^{-1}x)$. These reflections generate the signed permutations. The matrix $T=\ii(\gamma\cdot\mathsf n)\gamma_5$ satisfies $T^2=1$, $\Tr T=0$, and $T^{-1}\gamma_\mu T=\sum_\nu R_{\mu\nu}\gamma_\nu$. So $D(RU)=TRD(U)R^{-1}T^{-1}$. From $C\gamma_\mu=-\gamma_\mu^TC$ and $C\gamma_5=\gamma_5^TC$ we get $T^TCT=-\gamma_5^T(\gamma\cdot\mathsf n)^TC(\gamma\cdot\mathsf n)\gamma_5=\gamma_5^TC\gamma_5=C$. Hence the exponent $\frac12\lambda^TCD\lambda$ is invariant, and the substitution has determinant one, because $T$ has the eigenvalues $1,1,-1,-1$ and the number of components per site is $12$. All four directions are antiperiodic, so the boundary signs are mapped to themselves up to a gauge transformation by signs, which commutes with everything. In each step the Gaussian \eqref{eq:ch3-noise} is built from $C$ and $S_W$ only. $S_W$ commutes with $T$ and is covariant by Lemma~\ref{lem:ch3-column}(iv). Since $k$ is covariant too, the claim follows from (ii).
+
+(vi) At level $N$ this is Lemma~\ref{lem:ch3-charge}. $S^T$ does not mix chiralities, so \eqref{eq:ch3-map} preserves both numbers.
+
+(vii) A direct calculation with $\mathcal J^2=-1$ gives $\jmath_\wedge(f\cdot X)\jmath_\wedge^{-1}=(\jmath f)\cdot X$. For a paired basis, $\jmath u\wedge\jmath(-\jmath u)=\jmath u\wedge u=u\wedge(-\jmath u)$, so $\jmath_\wedge$ fixes $\Omega_+$ and $\Psi$. $S_W$ is real and commutes with $\mathcal J$. By uniqueness in \eqref{eq:ch3-map}, $\jmath_\wedge$ commutes with $\mathcal C_{S_W}$. The factors $W_\beta$, $p$, $k_\tau$ are real. Finally $\overline{\ip{\Omega_+}v}=\ip{\jmath_\wedge\Omega_+}{\jmath_\wedge v}$.
+\end{proof}
+\src{proved here. The parts of the argument are in three notes: \note{occupied_chain_dec24}, \note{occupied_determinant_dec24}, \note{spin_repair_dec25}. For (v) the notes use a map that exchanges particles and holes; the direct argument with $T$ is given here.}
+
+Statements (iv)--(vii) are stated for $O=1$ or invariant $O$; for a general $O$ the observable has to be transformed too.
+
+\begin{corollary}\label{cor:ch3-positive}
+$Z>0$. Moreover $\varLambda\ge0$ in every step in which the fine state is a filled state displaced by a graph that commutes with $\jmath$.
+\end{corollary}
+\begin{proof}
+$\ip{\Omega_+}\Psi=\det(P_+\Pi)\ge0$ by \eqref{eq:ch3-fock}. At $U=1$ with antiperiodic boundary conditions $D$ is invertible, so the integrand is positive in a neighbourhood. The second statement is Proposition~\ref{prop:ch3-det}.
+\end{proof}
+
+\begin{remark}[Why no conditional normalization]
+Dividing in each step by the gluino integral at fixed gauge field would be wrong. The divisor vanishes on all fields with $\nu\ne0$. On these fields the zero modes can be saturated by observables, and their contributions to products of four or more gluino fields would be lost. Also, the divisor depends on the gauge field and would have to be put back into the gauge weight. The scalar $\varLambda$ stays in the density and contributes to the running of the coupling (Chapter~\ref{ch:coupling}).
+\end{remark}
+
+\section{Fields measured at intermediate levels}\label{sec:ch3-measured}
+
+Observables can be treated in two ways. \emph{First}, a polynomial $O(U,\lambda)$ on the bare lattice is put into $v_N^O$ as in \eqref{eq:ch3-obs}. This includes smeared fields, however large the region of smearing is, because a smeared field is a polynomial in the bare variables. The auxiliary column acts afterwards. By Theorem~\ref{thm:block}(i) it does not change the value, whatever its choice. This is the way used from Chapter~\ref{ch:onestep} on. In particular the result does not depend on $m$, on $W$ or on the random variables of the repair.
+
+\emph{Second}, one may wish to measure an averaged field at its own level. With the ternary average this gives exact covariances between different levels. Let $Q$ be the average over blocks of $3^4$ sites with all weights $\frac19$, with transports along a fixed tree in the block. Its rows are orthonormal, $QQ^T=1$. The averaged field is $\chi=3^{-1/2}Q\lambda+\zeta$ with Gaussian noise $\zeta$ of density proportional to $\exp(\frac32\zeta^TC\zeta)$. The value $3^{-1/2}\cdot\frac19\cdot81=3^{3/2}$ agrees with the scaling of $\lambda$.
+
+\begin{proposition}\label{prop:ch3-chain}
+After $k$ such steps, with $h=3^k$ and $Q_h$ the product of the $k$ averages, let $\chi_h$ be the averaged field and $d_h=\frac12(1+h^{-1})$. Then the source polynomial of $\chi_h$ is $\ee^{\frac12d_h\eta^TC^{-1}\eta}\,\Phi(v_h;\eta)$ with
+\[
+v_h=\mathcal C_{h^{-1/2}Q_h}v_1 .
+\]
+A field operator at level $h$ is represented on $v_h$ by $\ii(X-d_hC^{-1}X^\dagger)$. For $h\le h'$ the contraction of $\chi_h$ with a later $\chi_{h'}$ that is due to the two contacts is, for the sources,
+\begin{equation}\label{eq:ch3-contact}
+d_h\sqrt{h/h'}\;Q_{h'}Q_h^T\,C^{-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+At $k=0$ this is \eqref{eq:ch3-fock}, $d_1=1$. In one step the noise contributes $\ee^{\frac12\cdot\frac13\eta^TC^{-1}\eta}$, and $\eta$ is replaced by $3^{-1/2}Q^T\eta$ in the source polynomial. Since $QC^{-1}Q^T=C^{-1}$, the exponent becomes $\frac12(\frac13+\frac13d_h)$, and
+\[
+\frac{d_h}3+\frac13=\frac16\Bigl(1+\frac1h\Bigr)+\frac13=\frac12\Bigl(1+\frac1{3h}\Bigr)=d_{3h}.
+\]
+The rest is $\Phi(v_h;3^{-1/2}Q^T\eta)$, which defines $\mathcal C$. The field operator follows from \eqref{eq:ch3-wick} with $C^{-1}$ replaced by $d_hC^{-1}$. For \eqref{eq:ch3-contact} let $S=\sqrt{h/h'}Q_{h'}Q_h^T$ be the map from level $h$ to level $h'$; here $Q_{h'}Q_h^T$ is the product of the averages between the two levels. The later operator $X$ is pulled back to $SX$ by Proposition~\ref{prop:ch3-map}(ii). It meets the term $-d_hC^{-1}X^\dagger$ of the earlier field, and $\{(SX)_i,-(d_hC^{-1}X^\dagger)_l\}=-d_h(S\,(C^{-1})^T)_{il}=d_h(SC^{-1})_{il}$. The term $X^\dagger$ of the later field is moved to the left. It is contracted with the fields that are later still, or it annihilates $\langle\Omega_+\rvert$. So it gives no contraction with $\chi_h$.
+\end{proof}
+\src{proved here, following \note{occupied_chain_dec24} \S\S1--2. Phases for products with an odd number of fields at an intermediate level are treated there; for even products no phase appears.}
+
+\paragraph{What remains.} After $N-s$ steps the theory is given exactly by a density $v_s$ on a lattice with $n_s^4$ sites. The question is what $v_s$ looks like. The expected form is
+\begin{equation}\label{eq:ch3-expected}
+v_s(U)\approx\ee^{u_s+\frac{\beta_s}2\sum_p\Tr U_p+\cdots}\ \textstyle\bigwedge(1+\mathsf G_s)\,\Psi_{P_s(U)},
+\end{equation}
+a Wilson weight with a new coupling times a filled state, with corrections that are small except near rare rough places. Chapter~\ref{ch:quadratic} constructs the reference projections $P_s$ and the leading parts of the exponent and of the graph $\mathsf G_s$. The corrections are the subject of Chapter~\ref{ch:onestep}.

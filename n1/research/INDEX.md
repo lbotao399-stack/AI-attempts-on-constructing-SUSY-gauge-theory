@@ -34,6 +34,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [`n1/research/cliff40_20261126/review`](cliff40_20261126/review) | 3 | Integration review against the unchanged physical criteria | #156 |
 | [`n1/research/cliff40_20261126/symmetry_curvature_mass`](cliff40_20261126/symmetry_curvature_mass) | 6 | Cliff40 tasks 02, 06 and 13: reviewed research handoff | #158 |
 | [`n1/research/closure_gate_20261128`](closure_gate_20261128) | 7 | Closure Dependency Table, Two-Cutoff Cauchy Comparison, and Budget Gate (`#180`) | #182 |
+| [`n1/research/construction_article_20261230`](construction_article_20261230) | 21 | Construction of N=1 SU(2) super Yang-Mills theory from the lattice: long article |  |
 | [`n1/research/continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`n1/research/continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
 | [`n1/research/critical_closure_20261125`](critical_closure_20261125) | 22 | Critical Wilson blocking: stronger reference gaps and exact mass precision | #73 |

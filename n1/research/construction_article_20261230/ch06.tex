@@ -1,0 +1,583 @@
+\chapter{Mass, wave function and coupling}\label{ch:coupling}
+
+One integration step contracts every coefficient that scales down under blocking.
+Three local coordinates of the action do not scale down: a gluino mass, the size of the gluino
+kinetic term, and the inverse gauge coupling. (The vacuum scalar grows as well, but it is extracted
+as the number $u_s$ and is treated in Chapter~\ref{ch:schedule}.) This chapter deals with the three
+coordinates in turn.
+
+\begin{itemize}
+\item The mass is absent. This is not a tuning: a mass term has chirality $\pm2$, and only
+      chirality $0$ modulo $4$ occurs (Theorem~\ref{thm:nomass}).
+\item The kinetic term is fixed at each step by one real number $z_s$, found as the fixed point of
+      a contraction (Proposition~\ref{prop:wavefit}).
+\item The coupling moves. Its change in one step is a computed one-loop number plus a small
+      correction $\Delta_s$ (Proposition~\ref{prop:couplingfit}). The one-loop numbers add up to
+      $\frac{3}{\pi^2}\log$ of the length ratio (Theorem~\ref{thm:oneloop}). All couplings of a history
+      are then found at once by a second contraction (Theorem~\ref{thm:trajectory}).
+\end{itemize}
+
+Throughout, a step goes from level $s+1$ to level $s$, with $L=L_{s+1}$, $j=J_{s+1}$,
+$y=x_{s+1}$, $g=y^{-1/2}$, $h=h_{s+1}$ and $m=\lceil L(J_s)^{1/3}\rceil$. Here $L(j)$ denotes the block
+ratio used at smoothing index $j$. A support is called \emph{short} if it is covered by fewer than $m$
+balls of radius $b_s$. Constants $C_j$ are fixed before the ratio $L(j)$; constants $C'_j$ may depend on
+the ratios; $p_s$ is a bound for the powers of $\log x_s$, of the ratios and of $S_s$ that occur, and
+$p_s\le\exp(C(1+\log\log x_s)^3)$.
+
+\section{Why no gluino mass appears}\label{sec:ch6-mass}
+
+\subsection{Chirality of the exact Grassmann integral}
+
+Fix an admitted link field $U$. Let $D=\frac12(1+V)$ be the massless overlap matrix of
+Chapter~\ref{ch:lattice}, with $V=\gamma_5\sign H$. The matrix $V$ is unitary and
+$\gamma_5V\gamma_5=V^{-1}$. The matrix $CD$ is antisymmetric, $C^{\mathsf T}=-C$, and
+$C\gamma_5C^{-1}=\gamma_5^{\mathsf T}$. Give each site a Grassmann source $\eta$ with twelve components and put
+\begin{equation}\label{eq:ch6-Z}
+ Z_U(\eta)=\int \dd\lambda\,\exp\Bigl(\tfrac12\lambda^{\mathsf T}CD\lambda+\eta^{\mathsf T}\lambda\Bigr),
+ \qquad
+ \Phi_U(\eta)=\exp\Bigl(-\tfrac12\eta^{\mathsf T}C^{-1}\eta\Bigr)\,Z_U(\eta).
+\end{equation}
+The factor in front of $Z_U$ removes a contact term: it acts at a single site and changes no
+correlation between different sites. We call $\Phi_U$ the \emph{centred} source polynomial; it is the polynomial $\Phi(\Psi(U);\eta)$ of Proposition~\ref{prop:ch3-fock}. Write
+$\eta_\pm=P_\pm^{\mathsf T}\eta$ with $P_\pm=\frac12(1\pm\gamma_5)$, so that $\eta_\pm$ is the source of
+$\lambda_\pm=P_\pm\lambda$. The \emph{charge} of a monomial is the number of its factors $\eta_+$ minus the
+number of its factors $\eta_-$.
+
+\begin{theorem}[no mass term]\label{thm:nomass}
+Let the bare mass be zero and let the $\Z_2$ centre background be trivial.
+\begin{enumerate}[label=(\alph*)]
+\item For every admitted $U$ all monomials of $\Phi_U$ have the same charge, equal up to sign to the index of $D$;
+      it is $0$ modulo $4$.
+\item At every level $s$, the density obtained by blocking and by integrating the finer links, written as a
+      centred source polynomial, contains only monomials of charge $0$ modulo $4$. In particular every coefficient of
+      $\eta_+\eta_+$ and of $\eta_-\eta_-$ vanishes.
+\item In the local arrays $E_s,K_s$ of Chapter~\ref{ch:onestep} the coefficients with two slots of equal chirality type vanish. On short
+      supports the remaining two-slot coefficient, summed over displacements at flat links and projected to the reference
+      band, vanishes at momentum zero. Hence no mass parameter has to be fitted at any level.
+\end{enumerate}
+\end{theorem}
+\src{(a) proved here from Theorem~\ref{thm:index}; (b) proved here from (a) and Theorem~\ref{thm:block}; (c) proved here from
+(b), the rank statement of Proposition~\ref{prop:ch6-ranks} and the symmetries of the array; written versions in
+\note{occupied_bands_dec24} \S3, \note{occupied_lifts_dec24} \S3, \note{schedule_bands_dec26}, \note{antiperiodic_common_dec25}
+(AI review only).}
+
+\begin{proof}[Proof of (a)]
+\emph{The propagator.} Where $D$ is invertible,
+\[
+  D^{-1}-1=\frac{2}{1+V}-1=\frac{1-V}{1+V},\qquad
+  \gamma_5\frac{1-V}{1+V}\gamma_5=\frac{1-V^{-1}}{1+V^{-1}}=-\frac{1-V}{1+V}.
+\]
+So $D^{-1}-1$ anticommutes with $\gamma_5$, that is, $P_a(D^{-1}-1)P_a=0$ for $a=\pm$.
+
+\emph{Splitting off the kernel.} The matrix $D$ is normal. Its kernel $\mathcal K$ is the eigenspace $V=-1$, which is
+invariant under $\gamma_5$ because $\gamma_5V\gamma_5=V^{-1}$. Choose an orthonormal basis $k_1,\dots,k_r$ of $\mathcal K$
+consisting of $n_+$ vectors with $\gamma_5=1$ and $n_-$ vectors with $\gamma_5=-1$. Let $D^+$ be the inverse of $D$ on
+$\mathcal K^\perp$, extended by $0$ on $\mathcal K$. Since $\mathcal K$ is the radical of the form $CD$, the integrand depends on
+the coordinates along $\mathcal K$ only through $\eta^{\mathsf T}\lambda$. Integrating these coordinates gives the factor
+$\pm\prod_i(\eta^{\mathsf T}k_i)$.
+
+\emph{Gaussian integral on the complement.} Put $a=D^+C^{-1}\eta$. From $(CD)^{\mathsf T}=-CD$ one has
+$D^{\mathsf T}=CDC^{-1}$, so $CP_{\mathcal K}C^{-1}=P_{\mathcal K}^{\mathsf T}$ and
+\[
+  CD\,a=C(1-P_{\mathcal K})C^{-1}\eta=\eta-P_{\mathcal K}^{\mathsf T}\eta .
+\]
+The components of $P_{\mathcal K}^{\mathsf T}\eta$ are linear combinations of the $\eta^{\mathsf T}k_i$ and vanish after multiplication by
+$\prod_i(\eta^{\mathsf T}k_i)$. Shifting $\lambda$ by $a$ completes the square, and with a nonzero constant $c_U$
+\begin{equation}\label{eq:ch6-Phi}
+  \Phi_U(\eta)=c_U\prod_{i=1}^{r}(\eta^{\mathsf T}k_i)\;
+     \exp\Bigl(\tfrac12\eta^{\mathsf T}\bigl(D^+-1_{\mathcal K^\perp}\bigr)C^{-1}\eta\Bigr).
+\end{equation}
+Here we also dropped $\eta^{\mathsf T}P_{\mathcal K}C^{-1}\eta$ from the exponent; it contains a factor $\eta^{\mathsf T}k_i$ and is
+killed by the product.
+
+\emph{Counting.} Since $C^{-1}P_b^{\mathsf T}=P_bC^{-1}$, the part of the exponent with types $a,b$ has kernel
+$P_a(D^+-1_{\mathcal K^\perp})P_bC^{-1}$. By the first step it vanishes for $a=b$. So the exponential has charge $0$. The product has
+charge $n_+-n_-$, which is the index up to sign. For the periodic links of Chapter~\ref{ch:lattice}, that is for trivial centre background, it is $0$ modulo $4$ by
+Theorem~\ref{thm:index}. (With centre fluxes $b_{\mu\nu}$ it is $2(b_{12}b_{34}-b_{13}b_{24}+b_{14}b_{23})$ modulo $4$, by the note
+\note{nonabelian_center_index}; this is used only in Chapter~\ref{ch:charges}.)
+\end{proof}
+
+\begin{proof}[Proof of (b)]
+By Theorem~\ref{thm:block}, blocking the gluino replaces the source $\eta$ on the fine lattice by $B^{\mathsf T}\eta$, where $B$ is the
+product of the columns and $\eta$ is now the coarse source. This is exact on \emph{centred} polynomials; on uncentred ones the contact
+$\eta^{\mathsf T}BC^{-1}B^{\mathsf T}\eta$ would appear, and that term has charge $\pm2$. The column acts by real adjoint transport on
+colour and by the identity on spin. It commutes with $\gamma_5$. So the substitution preserves the charge of each monomial, and so does the kinetic factor of
+\S\ref{sec:ch6-wave}, which only rescales $\eta_+$ against $\eta_-$. The gauge weight,
+the block kernel of the links, the indicators and the Haar measures are numbers, and integration over finer links is a sum of
+polynomials whose charges are all $0$ modulo $4$.
+\end{proof}
+
+The representation of Chapter~\ref{ch:onestep} does not use sources but excitations of a reference line. The following fact connects the two countings.
+
+\begin{proposition}[ranks]\label{prop:ch6-ranks}
+There is $\eta_0>0$, depending only on $J_s$, such that for every link field on the level-$s$ lattice with all plaquettes within
+distance $\eta_0$ of the identity, the reference projection $P_s(U)$ of Definition~\ref{def:ch4-P} satisfies
+\begin{equation}\label{eq:ch6-rank}
+ \rank_{\C}P_s(U)\equiv\rank_{\C}P_+\pmod 4 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+This is Proposition~\ref{prop:ch4-curved}(ii).
+\end{proof}
+
+The statement compares ranks of auxiliary projections. It does not say that a typical link field stays in the small collar;
+off the collar the repaired links of Chapter~\ref{ch:onestep} are used, for which the same congruence holds.
+
+\subsection{The two-slot coefficient at zero momentum}
+
+\begin{lemma}\label{lem:ch6-T}
+Let $T_\mu=\frac{\ii}{2}P_+\gamma_\mu P_-$. Then $\Tr T_\mu^\dagger T_\nu=\frac12\delta_{\mu\nu}$, and the $T_\mu$ form a basis of the
+$2\times2$ block $\Hom(P_-\C^4,P_+\C^4)$. If a matrix $k$ in this block commutes with the action of all proper signed permutations of the axes, then
+$k=0$. If a family $k_\mu$ in this block transforms as a vector, then $k_\mu=J\,T_\mu$ with one number $J$.
+\end{lemma}
+\begin{proof}
+$T_\mu^\dagger T_\nu=\frac14P_-\gamma_\mu\gamma_\nu P_-$, whose trace is $\frac14\cdot2\delta_{\mu\nu}$ because $\gamma_5\gamma_\mu\gamma_\nu$ is traceless.
+Four orthogonal elements in a space of dimension four form a basis. For a rotation $R$ with spin lift $\sigma(R)$ one has
+$\sigma(R)T_\mu\sigma(R)^{-1}=\sum_\nu R_{\nu\mu}T_\nu$. Let $k=\sum_\mu\kappa_\mu T_\mu$ be invariant. The rotation that reverses the axes $\mu$ and $\nu$
+gives $\kappa_\mu=-\kappa_\mu$. So $k=0$. For a family, write $k_\mu=\sum_\nu\kappa_{\mu\nu}T_\nu$. Take $\mu\ne\nu$ and reverse $\mu$ together with a third axis: this gives
+$\kappa_{\mu\nu}=0$. Permutations of axes, corrected by a reversal to make them proper, make the four diagonal entries equal.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:nomass}(c)]
+Relative to the filled line of $P_s(U)$ a word has a number of creators minus a number of removals. By (b) and \eqref{eq:ch6-rank} this
+difference is $0$ modulo $4$ on every admitted rank. The operations that produce the arrays keep it: a contraction removes one creator and one
+removal; the displacement exponential and the kinetic factor $\ee^{z\cdot}$ are number preserving; the logarithm is taken in the even algebra;
+extraction of scalars and integration over links do not touch the slots. A coefficient with two slots of equal type would have difference
+$\pm2$, so it vanishes.
+
+There remains one slot of each type. At flat links and on a short support let $k(d)$ be the coefficient at displacement $d$. It commutes
+with constant adjoint rotations, hence is a spin matrix times the unit matrix of colour. Put
+\begin{equation}\label{eq:ch6-Pshort}
+  \mathsf P_<(p)=(1-P(p))\Bigl(\sum_d\ee^{\ii p\cdot d}k(d)\Bigr)P(p),\qquad P=P_s.
+\end{equation}
+By \eqref{eq:ch4-Pv}, $P(0)=P_-$. So $\mathsf P_<(0)$ lies in the block of Lemma~\ref{lem:ch6-T}. On short supports the array is covariant under
+all signed permutations: the support lifts to an injective box, on which the seam signs disappear. The lemma gives
+$\mathsf P_<(0)=0$.
+\end{proof}
+
+Differentiating \eqref{eq:ch6-Pshort} at $p=0$ and using $\mathsf P_<(0)=0$, the derivative again lies in the block, and by the lemma
+\begin{equation}\label{eq:ch6-Jshort}
+   \partial_\mu\mathsf P_<(0)=T_\mu\otimes J_< ,
+\end{equation}
+where the number $J_<$ is real by quaternionic reality. This number is the kinetic coordinate of the next section.
+
+\begin{definition}[the four short zeros]\label{def:ch6-zeros}
+An array has the short zeros if on short supports (i) its scalar coefficients vanish at flat links, (ii) their second derivatives vanish on affine
+potentials, (iii) $\mathsf P_<(0)=0$, and (iv) $\partial_\mu\mathsf P_<(0)=0$.
+\end{definition}
+
+The inherited part of a step contracts with factor $C_j/L$ only if the incoming array has these zeros
+(Theorem~\ref{thm:onestep}). Zero (iii) is free. Zero (i) is obtained by moving constants into $u_s$. Zeros (ii) and (iv)
+are produced below by shifting the coupling and the kinetic parameter. The first derivative of a scalar coefficient at flat links is an invariant linear
+form on the adjoint representation, so it vanishes without any fit.
+
+\begin{remark}
+The theorem concerns the mass coordinate of the integration. The physical statement, that the soft supersymmetry breaking parameter of the
+supercurrent identity is zero, is a separate reading of the same symmetry: the exact lattice identity with bare mass zero has no term $m_{\rm bare}/a_N$ and the
+quarter turn $\eta_\pm\mapsto\ee^{\pm\ii\pi/2}\eta_\pm$ is respected on all ranks. The sources use a nonzero determinant of a two-point test to
+solve for the couplings of that identity. They exclude a countable set of couplings for this, and they give no lower bound for the determinant that is uniform in the period.
+\end{remark}
+
+\section{The gluino kinetic term}\label{sec:ch6-wave}
+
+\subsection{How the kinetic term is measured}
+
+The size of the kinetic term must be read from the \emph{complete} array, including long supports, at momenta that exist on every torus.
+Choose
+\begin{equation}\label{eq:ch6-Q}
+  Q_s=32\cdot3^{k(J_s)},\qquad \frac{2\pi}{Q_s}\le\ee^{-L(J_s)},\qquad Q_s\le b_s,\qquad
+  \frac{n_s}{Q_s}\ \text{odd},
+\end{equation}
+and put $q_{f,s}=\pi/Q_s$, $q_{g,s}=2\pi/Q_s$, $e=(1,1,1,1)$. The components of a gluino momentum on the all-antiperiodic torus are odd multiples of
+$\pi/n_s$. Because $n_s/Q_s$ is odd, $\pm q_{f,s}e$ are such momenta. Similarly $q_{g,s}$ is a multiple of $2\pi/n_s$ and is a momentum of the periodic
+gauge field.
+
+For a regular array $E$ let $\mathsf P_E(p)$ be the sum \eqref{eq:ch6-Pshort} over \emph{all} supports, with centred representatives of the displacements and their
+seam signs. Define the wave reading
+\begin{equation}\label{eq:ch6-W}
+  W^\chi(E)=\frac23\Tr\Bigl[(T_0^\dagger\otimes1)\,\frac{\mathsf P_E(qe)-\mathsf P_E(-qe)}{2q}\Bigr],\qquad q=q_{f,s}.
+\end{equation}
+The derivative of $\mathsf P_<$ in direction $e$ is $\sum_\mu T_\mu\otimes J_<$, and $\Tr T_0^\dagger T_\mu=\frac12\delta_{0\mu}$. The colour
+trace gives $3$. Since $\frac23\cdot3\cdot\frac12=1$, the reading returns $J_<$ up to the Taylor error. In detail, for a cover exponent $A\ge1$,
+\begin{equation}\label{eq:ch6-Wb}
+ \abs{W^\chi(E)}+\abs{J_<(E)}\le C_wh^{-2}\norm E_A,\qquad
+ \abs{W^\chi(E)-J_<(E)}\le C_wh^{-2}(q+\ee^{-Am})\norm E_A .
+\end{equation}
+The factor $h^{-2}$ removes the slot weights. For the first bound note that one momentum derivative costs one power of distance; the norm carries
+$P_s\ge2$ such powers after averaging over the first site. For the second, use Taylor's formula to second order on short supports, with error $Cq$. On long supports subtract the value at $0$ and bound by one
+derivative; the norm saves $\ee^{-Am}$ there. The constant $C_w$ does not depend on $L$ or $h$.
+
+\subsection{What the trial parameter does}
+
+The step contains a free real parameter $z$: the outgoing gluino is multiplied by $\ee^{-zA_0}$ with $A_0=P_+-\frac12$, a rescaling of the plus components relative
+to the minus components, and the scalar factor is kept apart. Let $F(z)$ be the regular output before any subtraction. At flat links the
+graph over $P$ responds with
+\begin{equation}\label{eq:ch6-D}
+   \cD(p)=-(1-P(p))P_+P(p),\qquad \cD(0)=0,\qquad \partial_\mu\cD(0)=-T_\mu .
+\end{equation}
+To see the last equation expand \eqref{eq:ch4-Pv} at $p=0$: with $v=2p/\abs p^2+O(1)$ one finds
+$P(p)=P_-+\frac{\ii}{2}\gamma_5\sum_\mu p_\mu\gamma_\mu+O(p^2)$. Hence $\partial_\mu P(0)=\frac{\ii}2\gamma_5\gamma_\mu$ and $P_+\partial_\mu P(0)P_-=\frac{\ii}2P_+\gamma_\mu P_-=T_\mu$.
+
+\begin{external}[the wave response of one step]\label{inp:ch6-wave}
+Let $\cD$ also denote the transported array with symbol \eqref{eq:ch6-D}. With $C_j$ fixed before $L$ and $h$, for $\abs z\le g$,
+\begin{equation}\label{eq:ch6-F}
+\begin{gathered}
+ \norm{F(0)}_A\le C_jw_s/L,\qquad \norm{\cD}_A\le C_jh^2,\qquad \abs{1+W^\chi(\cD)}\le C_jq_{f,s},\\
+ \norm{F(z)-F(0)-z\cD}_A\le p_s\,g\,\abs z .
+\end{gathered}
+\end{equation}
+\end{external}
+\src{\note{schedule_step_dec26} \S3, eq.~(7); \note{occupied_wave_dec24} \S2; \note{order_normalization_dec26} \S2, eq.~(5). The first bound is the output estimate of
+Theorem~\ref{thm:onestep}. The last one is a statement about the whole cluster expansion and is only quoted.}
+
+The meaning of the last line is this. The term linear in $z$ at flat links is exactly $z\cD$. A curved link gives one weak factor, hence $g\abs z$; the term quadratic in $z$ is bounded by
+$p_s\abs z^2\le p_sg\abs z$; a long path gives an exponentially small factor.
+
+\begin{proposition}[fit of the wave parameter]\label{prop:wavefit}
+Fix first $C_w,C_j$, then $L$ with $Am\le L$ and $C_jq_{f,s}\le\frac1{32}$, then $h$, then the delay of $x$ such that
+\[
+   C_wh^{-2}p_s\,g\le\tfrac1{32},\qquad r_z:=\frac{32\,C_wC_jw_s}{Lh^2}<\frac g2 .
+\]
+There is exactly one $z_s$ with $\abs{z_s}\le r_z/2$ and $W^\chi(F(z_s))=0$. It satisfies $\abs{z_s}\le\frac{3}{32}r_z$ and
+\begin{equation}\label{eq:ch6-zbound}
+   h^2\abs{z_s}+\norm{F(z_s)}_A\le \widetilde C_j\,w_s/L ,
+\end{equation}
+where $\widetilde C_j$ is fixed before $L$. The number $z_s$ is holomorphic in the trial couplings and real for real data. Afterwards the short derivative (iv) can be
+moved to supports of cover exactly $m$, at cost at most $\widetilde C_j\norm{F(z_s)}_A$ and without changing the reading $W^\chi$.
+\end{proposition}
+\src{proved here from Input~\ref{inp:ch6-wave}; \note{occupied_wave_dec24} \S3, \note{schedule_step_dec26} \S3.}
+\begin{proof}
+Consider $\phi(z)=z+W^\chi(F(z))$ on $\abs z\le r_z$. By linearity of $W^\chi$,
+\[
+  \phi(z)=W^\chi(F(0))+z\bigl(1+W^\chi(\cD)\bigr)+W^\chi\bigl(F(z)-F(0)-z\cD\bigr).
+\]
+The three terms are bounded by $C_wh^{-2}C_jw_s/L=r_z/32$, by $\abs z/32$ and by $C_wh^{-2}p_sg\abs z\le\abs z/32$. So
+$\abs{\phi(z)}\le\frac{r_z}{32}+\frac{r_z}{16}=\frac{3r_z}{32}$. Cauchy's estimate from the half disk to the full disk gives $\abs{\phi'}\le\frac{3r_z/32}{r_z/2}=\frac3{16}$ on
+$\abs z\le r_z/2$. Thus $\phi$ maps the half disk into itself and contracts there. Its unique fixed point is the unique zero of $W^\chi\circ F$. Iteration from $z=0$ converges
+geometrically and uniformly in the parameters, which gives holomorphy; reality holds because $W^\chi$ is real on physical arrays. Next,
+\[
+ \norm{F(z_s)}_A\le C_j\frac{w_s}L+C_jh^2\abs{z_s}+p_sg\abs{z_s},\qquad h^2\abs{z_s}\le 3C_wC_j\frac{w_s}L ,
+\]
+and $p_sg\le h^2/(32C_w)$. This is \eqref{eq:ch6-zbound}.
+
+For the last assertion let $Z=J_<(F(z_s))$. Because the full reading vanishes, \eqref{eq:ch6-Wb} gives $h^2\abs Z\le C_w(q_{f,s}+\ee^{-Am})\norm{F(z_s)}_A$. Take the nearest-neighbour array with symbol
+$-\sum_\mu T_\mu\sin p_\mu$, whose derivative at $0$ is $-T_\mu$. Add $Z$ times this array on short supports, and subtract the same array placed on supports enlarged to cover exactly $m$.
+The two copies have identical slots and links and cancel in $\mathsf P_E$. The short derivative becomes $J_<-Z=0$. The norm of the copies is at most
+\[
+  C_jh^2\ee^{Am}\abs Z\le C_jC_w\,\ee^{Am}\bigl(q_{f,s}+\ee^{-Am}\bigr)\norm{F(z_s)}_A\le2C_jC_w\norm{F(z_s)}_A ,
+\]
+since $\ee^{Am}q_{f,s}\le\ee^{L}\ee^{-L}=1$ by \eqref{eq:ch6-Q}. The signed differences of indicators go to the exceptional part, which already contains a failed test there.
+\end{proof}
+
+The order of the choices matters. A bound with $C(L)$ in place of $C_j$ in \eqref{eq:ch6-zbound} would be useless, because the factor $1/L$ has to beat it. This is why the
+test momentum must be below $\ee^{-L}$, and why $L$ is chosen before $h$ and $x$.
+
+\section{The gauge coupling}\label{sec:ch6-coupling}
+
+\subsection{Short part: subtraction of a clover square}
+
+Let $\alpha\le\widetilde C_jw_s/L$ bound the regular array after Proposition~\ref{prop:wavefit}. Treat its scalar coefficients $f_i$, with good-field indicator $\chi_i$ and anchor $o_i$.
+
+\emph{Constants.} Put $c_i=f_i(1)$ and write $\chi_if_i=c_i+\chi_i(f_i-c_i)-(1-\chi_i)c_i$. The first term goes into $u_s$. The last is supported on a failed test and joins $K_s$.
+
+\emph{Second derivatives.} Gauge covariance and the vanishing first derivative imply that the Hessian of $f_i$ kills lattice gradients. A curl-free affine potential is the
+gradient of a quadratic polynomial. So the Hessian on affine potentials factors through the constant curls and is a bilinear form $B_i$ on them. The derivatives of the norm are taken in directions of
+size $t_s$. A potential of unit curl multiplied by $t_s$ is such a direction. Two derivatives therefore cost $t_s^{-2}$, and the anchored sum of $\norm{B_i}$ is at most $C\alpha/t_s^2$.
+Let $\mathcal C_{\mu\nu}(o)$ be the clover: the average of the Lie algebra parts of the four oriented plaquettes at $o$ in the plane $\mu\nu$. Its first variation on an affine potential is the constant curl. Hence
+\[
+     f_i-c_i-\tfrac12B_i\bigl(\mathcal C(o_i),\mathcal C(o_i)\bigr)
+\]
+has vanishing second derivative on affine potentials. This gives zero (ii).
+
+\emph{One number.} Sum the $B_i$ with a common anchor. The result is invariant under signed permutations and under colour rotations. A reflection in an axis contained in exactly
+one of two different planes kills the mixed term of those planes. Permutations make the six diagonal terms equal. The only invariant colour form is a multiple of the metric. So
+\begin{equation}\label{eq:ch6-dloc}
+   \sum_i\tfrac12B_i(\mathcal C,\mathcal C)=\tfrac12d_{\rm loc}\sum_o\chi_o\abs{\mathcal C(o)}^2,\qquad
+   \abs{d_{\rm loc}}\le C_j\,\alpha/t_s^2 .
+\end{equation}
+Let $S_{\rm cl}$ be the extracted classical action per unit coupling. We replace the removed clover sum by $d_{\rm loc}S_{\rm cl}$, that is, subtract $d_{\rm loc}S_{\rm cl}$ from the correction and change the
+coupling by $-d_{\rm loc}$. The remaining difference of the clover sum and $d_{\rm loc}S_{\rm cl}$ has no quadratic part at zero momentum. Its cost is at most
+$(C_jt_s^2+C'_jt_s^3)\abs{d_{\rm loc}}\le \widetilde C_j\alpha$: the first term is the quadratic metric with bounds fixed before $L$, the second the higher classical paths, which have one more weak
+factor.
+
+\subsection{Long part: a reading at small momentum}
+
+Let $E_1$ be the array just obtained. Its long supports may still contain a multiple of the kinetic term. Put $X_0=\ii\sigma_3$, $q=q_{g,s}$ and
+\begin{equation}\label{eq:ch6-G}
+ A_q(u,\mu)=\delta_{\mu1}X_0\frac{\sin(qu_0)}{q},\qquad
+ G_q(E_1)=\frac1{n_s^4}\,\frac{\dd^2}{\dd v^2}\Bigr|_{v=0}\sum_if_{1,i}\bigl(\ee^{vA_q}\bigr).
+\end{equation}
+
+\begin{proposition}[fit of the coupling]\label{prop:couplingfit}
+Let $\kappa_q=G_q(S_{\rm cl})$. There is $c>0$, independent of $L$ and $s$, with $\kappa_q\ge c$, and
+\begin{equation}\label{eq:ch6-Gb}
+  \abs{G_q(E_1)}\le C\,t_s^{-2}\bigl(q+\ee^{-Am}\bigr)\norm{E_1}_A .
+\end{equation}
+Put $d_q=-G_q(E_1)/\kappa_q$, add $d_qS_{\rm cl}$ to the correction, with its short terms placed on supports of cover $m$, and change the coupling by $+d_q$. The final array has the four short zeros, satisfies
+$W^\chi=0$, $G_q=0$, and its norm is at most $\widehat C_jw_s/L$ with $\widehat C_j$ fixed before $L$. The couplings are related by
+\begin{equation}\label{eq:ch6-beta}
+  \beta_s=\beta_{s+1}+u_{g,s}+u_{f,s}-\Delta_s,\qquad \Delta_s=d_{\rm loc}-d_q,
+\end{equation}
+\begin{equation}\label{eq:ch6-Delta}
+  \abs{\Delta_s}\le\frac{C_jw_s}{Lt_s^2}=\frac{C_j}{L\,S_s}\sqrt{\frac{x_s}{x_{s+1}}}\le d_s:=\frac{(\log x_s)^{1/100}}{S_s}.
+\end{equation}
+\end{proposition}
+\src{\note{occupied_reset_dec24} \S\S2--3, \note{order_normalization_dec26} \S3, \note{schedule_step_dec26} \S3 eq.~(8); proved here from the norm of Chapter~\ref{ch:onestep}, except for the bookkeeping of
+indicators, which is quoted.}
+\begin{proof}
+\emph{Lower bound for $\kappa_q$.} All colour directions in $A_q$ commute. The only nonzero curl is
+$2\sin(q/2)\cos(q(u_0+\frac12))X_0/q$, in the plane $01$. The average of its square over the torus is $2\sin^2(q/2)/q^2\ge2/\pi^2$, because $\sin(q/2)\ge q/\pi$ for $0\le q\le\pi$. The
+quadratic form of $S_{\rm cl}$ is bounded below by a fixed multiple of the squared curl (Input~\ref{in:ch4-linear}).
+
+\emph{Upper bound for $G_q$.} Consider a term with anchor $o$. The function $\phi_o(u)=X_0\sin(qo_0)\,r_o(u)_1/q$, with $r_o(u)$ the centred coordinate of $u-o$, is a gauge parameter which removes the value of $A_q$ at $o$.
+Because $v\mapsto\sin(qv)/q$ has Lipschitz constant $1$, the transformed field at distance $d$ is at most $Cd$, except at the jump of $r_o$. At the jump it is at most
+$Cn_s/q\le Cn_s^2$, but there $d\ge n_s/2-1$, and two powers of distance pay for it. So each derivative in this direction costs at most $C/t_s$. On a short support there is no jump. Subtract the affine
+potential $\delta_{\mu1}X_0\cos(qo_0)r_o(u)_0$, on which the Hessian vanishes by (ii); the remainder is at most $Cq(1+d)^2$. This gives the term with $q$ in \eqref{eq:ch6-Gb}. On long supports the
+norm supplies $\ee^{-Am}$.
+
+\emph{The shift.} By construction $G_q$ of the new array is $G_q(E_1)+d_q\kappa_q=0$. The added terms contain no gluino slot, so $W^\chi$ is unchanged, and no term is short, so the short zeros stay. The added norm is at most
+\[
+  C_jt_s^2\ee^{Am}\abs{d_q}\le \frac{C_jC}{c}\,\ee^{Am}(q+\ee^{-Am})\norm{E_1}_A\le C''_j\norm{E_1}_A .
+\]
+Increasing the exponent of the correction by $dS_{\rm cl}$ and the coupling by $d$ leaves the density unchanged. This explains the signs in \eqref{eq:ch6-beta}. The first inequality in \eqref{eq:ch6-Delta} is
+\eqref{eq:ch6-dloc} and \eqref{eq:ch6-Gb} with $\alpha\le \widetilde C_jw_s/L$. The identity uses $w_s=x_{s+1}^{-1/2}t_s$ and $t_s=x_s^{-1/2}S_s$. The last inequality holds after the delay,
+because $C_j\le(\log x_s)^{1/100}$ can be imposed when the plateau with index $j$ starts.
+\end{proof}
+
+Now choose $L$ so large that $\widehat C_j/L\le\frac1{2000}$. The exceptional part is exponentially small in $S_{s+1}^2$ and is below $w_s/2000$ after the delay. Together
+\begin{equation}\label{eq:ch6-reentry}
+  \norm{E_s}+\norm{K_s}\le\frac{w_s}{1000},\qquad h_{s+1}^2\abs{z_s}\le \widetilde C_j\frac{w_s}L,\qquad
+  \abs{u_s-u_{s+1}}\le C'_j(1+\log x_{s+1})\,n_s^4 .
+\end{equation}
+The scalar difference consists of the normalization of $4n_s^4$ block links, the Gaussian integral over the $(3L^4+1)n_s^4$ fine links outside the trees
+($4L^4-(L^4-1)$ per cell), a flat fluctuation determinant, the scalar factor of the kinetic parameter, and the short constants $c_i$ \textup{(\note{occupied_reset_dec24} eq.~(7))}. Only the first two contain a logarithm of $\beta$.
+
+The output of one step is an admissible input of the next one. The allowed input is $16w_{s+1}$ at the finer level, and
+\[
+ v\frac{\dd}{\dd v}\log\Bigl(v^{-1/2}\ee^{(\log\log v)^2}\Bigr)=-\frac12+\frac{2\log\log v}{\log v}<0
+\]
+for large $v$, so $w_{s+1}\le w_s$. The smallness gained at each step is therefore not used up by the change of units.
+
+\section{The one-loop coefficient}\label{sec:ch6-oneloop}
+
+The increments $u_{g,s}$ (links) and $u_{f,s}$ (gluino) are computed from the stationary history of Chapter~\ref{ch:quadratic}. They are
+one-loop numbers: responses of determinants to a weak background. We need their sum over many steps. A bound per step is not enough; the error of the sum must not grow with the number of
+steps.
+
+\begin{theorem}[one-loop flow]\label{thm:oneloop}
+Let $c_0=x$ and $c_{s+1}=c_s-u_{g,s}-u_{f,s}$.
+\begin{enumerate}[label=(\alph*)]
+\item With one fixed index $J$ and ratio $L$ there are constants $C_g,Z_L$, independent of $i$, $k$, $N$ and the period, with
+ \begin{align}
+   \Bigl\lvert\sum_{i\le s<i+k}u_{g,s}+\frac{11}{3\pi^2}\,k\log L\Bigr\rvert&\le2C_g,&
+   \Bigl\lvert\sum_{i\le s<i+k}u_{f,s}-\frac{2}{3\pi^2}\,k\log L\Bigr\rvert&\le Z_L .\label{eq:ch6-two}
+ \end{align}
+\item On a growing schedule, for all $i\le t\le N$ with $n_i\ge b_i^2$,
+ \begin{equation}\label{eq:ch6-centre}
+   \Bigl\lvert c_t-c_i-\frac{3}{\pi^2}\log M_{i,t}\Bigr\rvert\le C\bigl(1+(\log x_t)^{1/100}\bigr),\qquad \tfrac34x_s\le c_s\le\tfrac32x_s .
+ \end{equation}
+\end{enumerate}
+In terms of $g^2=4/\beta$ this is $\frac1{g^2(a)}-\frac1{g^2(\ell)}=\frac{b_0}{8\pi^2}\log\frac\ell a+\dots$ with
+\[
+ b_0=\tfrac{22}3-\tfrac43=6=3\,C_A,\qquad C_A=2,\qquad \frac{4b_0}{8\pi^2}=\frac{3}{\pi^2}=\frac{11}{3\pi^2}-\frac{2}{3\pi^2}.
+\]
+\end{theorem}
+\src{The coefficients are derived here. The lattice statement: \note{occupied_running_dec24} \S1, \note{occupied_screening_dec24}, \note{schedule_stationary_dec26} eq.~(1) and \S4, with the inputs named below
+(AI review only); main steps below.}
+
+\subsection{The coefficients in the continuum}
+
+Use the metric $\ip XY=-\frac12\Tr XY$ on $\su(2)$, as on the lattice, where $1-\frac12\Tr\ee^{A}=\frac12\abs A^2+\dots$. So $\beta$ multiplies $\frac12\sum_{\mu<\nu}\abs{F_{\mu\nu}}^2$. For the unit vector
+$X=\ii\sigma_3$ the matrix $\operatorname{ad}X$ has eigenvalues $0,\pm2\ii$, and
+\begin{equation}\label{eq:ch6-CA}
+     -\tr(\operatorname{ad}X)^2=8=:C .
+\end{equation}
+(For generators $-\ii\sigma_a/2$ this number is the usual $C_A=2$; the metric differs by the factor $4$ that also appears in $\beta=4/g^2$.)
+
+Take the background $A=X\cos(\tau x_0)$ in direction $1$, or its two complex halves $X\ee^{\pm\ii\tau x_0}$, and compute the mixed second derivative of the effective action in the two halves, per unit volume. For
+$\frac12\abs{F_{01}}^2$ it equals $\tau^2$. So the coefficient of $\tau^2$ in the one-loop effective action is exactly the change of $\beta$.
+
+\emph{Scalar loop.} Let $\Delta_0=-(\partial+\operatorname{ad}A)^2$. The part of $\log\det\Delta_0$ with two first-order vertices is $-\Tr(GV_+GV_-)$ in the mixed derivative, with $V_\pm=2\ii p_1\operatorname{ad}X$ up to a common sign
+(the background momentum is orthogonal to direction $1$). With \eqref{eq:ch6-CA} its integrand is
+\[
+   -\frac{(2\ii p_1)^2\tr(\operatorname{ad}X)^2}{p^2(p+\tau e_0)^2}=-\frac{4C\,p_1^2}{p^2(p+\tau e_0)^2} .
+\]
+The term with one second-order vertex does not depend on $\tau$. The even $\tau^2$ coefficient of $(p+\tau e_0)^{-2}$ is $(4\omega_0^2-1)/r^4$, where $r=\abs p$, $\omega=p/r$. This gives
+\begin{equation}\label{eq:ch6-scalar}
+   \log\det\Delta_0:\qquad 4C\,r^{-4}\bigl(\omega_1^2-4\omega_1^2\omega_0^2\bigr).
+\end{equation}
+
+\emph{Gauge field.} In background Feynman gauge the fluctuation operator is $\Delta_1=-D^2-2\operatorname{ad}F$ on vectors, and the contribution is $\frac12\log\det\Delta_1-\log\det\Delta_0$. The part $-D^2$ counts
+$\frac12\cdot4-1=1$ times \eqref{eq:ch6-scalar}. The magnetic term has $F_{01}=\pm\ii\tau X$. It enters twice, as $01$ and $10$; the product of the two entries $2\operatorname{ad}F$
+has trace $4C\tau^2$ each time, so the contribution is $-\frac12\cdot8C\tau^2/r^4=-4C\tau^2/r^4$. Mixed terms vanish because $F_{\mu\nu}$ is traceless in the vector indices. The integrand is
+\begin{equation}\label{eq:ch6-gaugeint}
+   4C\,r^{-4}\bigl(\omega_1^2-4\omega_1^2\omega_0^2-1\bigr).
+\end{equation}
+
+\emph{Gluino.} A Majorana fermion contributes $-\log\Pf=-\frac12\log\det(\gamma\cdot D)=-\frac14\log\det\Delta_{1/2}$ with
+$\Delta_{1/2}=-D^2-\frac12\sum\gamma_\mu\gamma_\nu\operatorname{ad}F_{\mu\nu}$ on four spin components. The first part counts $-\frac14\cdot4=-1$ times \eqref{eq:ch6-scalar}. In the second, $\frac12\sum\gamma_\mu\gamma_\nu\operatorname{ad}F_{\mu\nu}=\gamma_0\gamma_1\operatorname{ad}F_{01}$ and
+$(\gamma_0\gamma_1)^2=-1$; it contributes $\frac14\cdot(-4)\cdot(\ii\tau)(-\ii\tau)\cdot(-C)/r^4=C\tau^2/r^4$. The integrand is
+\begin{equation}\label{eq:ch6-matterint}
+   C\,r^{-4}\bigl(1-4\omega_1^2+16\omega_1^2\omega_0^2\bigr).
+\end{equation}
+
+\emph{Averages.} On the unit sphere in $\R^4$ the averages of $\omega_1^2$, $\omega_1^4$, $\omega_1^2\omega_0^2$ are $\frac14,\frac18,\frac1{24}$. (Rotation by $\pi/4$ gives $\overline{\omega_1^4}=3\,\overline{\omega_1^2\omega_0^2}$,
+and $1=\overline{(\sum\omega_\mu^2)^2}=4\overline{\omega_1^4}+12\,\overline{\omega_1^2\omega_0^2}$.) With $\frac{\dd^4p}{(2\pi)^4}=\frac{2\pi^2}{(2\pi)^4}r^3\dd r$ and $\frac{2\pi^2}{(2\pi)^4}=\frac1{8\pi^2}$ the coefficient of $\log(1/a\mu)$, that is of
+$\int\dd r/r$, is
+\begin{align}
+ \text{gauge:}&\quad \frac{4C}{8\pi^2}\Bigl(\frac14-\frac4{24}-1\Bigr)=\frac{32}{8\pi^2}\Bigl(-\frac{11}{12}\Bigr)=-\frac{11}{3\pi^2},\label{eq:ch6-11}\\
+ \text{gluino:}&\quad \frac{C}{8\pi^2}\Bigl(1-1+\frac{16}{24}\Bigr)=\frac{8}{8\pi^2}\cdot\frac23=+\frac{2}{3\pi^2}.\label{eq:ch6-2}
+\end{align}
+Integrating out the momenta between $1/\ell$ and $1/a$ lowers $\beta$ by $\bigl(\frac{11}{3\pi^2}-\frac2{3\pi^2}\bigr)\log(\ell/a)$. Division by $4/(8\pi^2)=1/(2\pi^2)$ gives $\frac{22}3-\frac43=6$.
+
+\emph{A second derivation.} For $-D^2-E$ with curvature $\Omega$ the logarithmic term of $\log\det$ is $-\frac{2\log(\ell/a)}{16\pi^2}\int\tr\bigl(\frac12E^2+\frac1{12}\Omega_{\mu\nu}\Omega_{\mu\nu}\bigr)$, by the second heat-kernel
+coefficient. Write $\Phi=C_AF^a_{\mu\nu}F^a_{\mu\nu}$ in the usual normalization. The brackets are $(2-\frac13)\Phi$ for vectors, $-\frac1{12}\Phi$ for the ghost and $(1-\frac13)\Phi$ for spinors. Gauge: $\frac12\cdot\frac53+\frac1{12}=\frac{11}{12}$. Gluino: $-\frac14\cdot\frac23=-\frac16$. Compared with
+$\frac1{4g^2}F^aF^a$, the change of $1/g^2$ is $-\frac{8}{16\pi^2}C_A\bigl(\frac{11}{12}-\frac16\bigr)\log\frac\ell a=-\frac{1}{8\pi^2}\bigl(\frac{11}3-\frac23\bigr)C_A\log\frac\ell a$. This is the same result.
+
+\subsection{Why the lattice increments add up to it}
+
+The continuum computation fixes the singular part of the integrands at $p=0$. On the lattice everything else is bounded, but the bound must be used only at the two ends of the interval.
+
+\begin{external}[the gauge endpoints]\label{inp:ch6-end}
+For the stationary Wilson history put a cut $\abs{p_3}>d$ on the loop momentum and let $P_s(d)$ be the coefficient of $\tau^2$ in the transverse response of $\frac12\log\det(\text{action Hessian}+\text{gauge square})-\log\det(\text{ghost})$ at
+level $s$, in infinite period.
+\begin{enumerate}[label=(\roman*)]
+\item For small $r$ the integrand is \eqref{eq:ch6-gaugeint} with an error at most $C_gr^{-3}$; on the rest of the zone it is bounded, uniformly in $s$ and $N$.
+\item One step satisfies $u_{g,s}=\lim_{d\downarrow0}\bigl\{P_{s+1}(d)-P_s(Ld)\bigr\}$.
+\end{enumerate}
+\end{external}
+\src{\nov{\S122.2, eq.~(122.6)--(122.7), pp.~991--994}, which uses \nov{Lemma 9.5, eq.~(9.44)}, \nov{Theorem 8.1}, \nov{Theorem 9.1}. The text there treats general $C_A$ and a fixed index; the use at adjacent, different indices is argued in \note{schedule_stationary_dec26} \S4.}
+
+Part (ii) is an exact identity for determinants. The joint fluctuation determinant of fine links, frames and coarse links is computed in two orders. Eliminating the fine variables first gives the step determinant times the coarse endpoint.
+Eliminating with the block constraint first gives the fine endpoint. The two evaluations use backgrounds that differ by $O(\tau^2)$, and the Ward identity shows that this difference does not reach the order $\tau^2$. A fine cut at $d$ is a coarse cut at $Ld$.
+
+\begin{proof}[Proof of \eqref{eq:ch6-two}, gauge part]
+Put $H_s(d)=P_s(d)+\frac{11}{3\pi^2}\log\frac1d$. We claim $\abs{H_s(d)}\le C_g$ for $0<d\le1$, after increasing $C_g$. The error $C_gr^{-3}$ is integrable against $r^3\dd r$. Points with $r\le d$ are removed by the cut, since $\abs{p_3}\le r$. On a shell of radius $r\ge d$ the cut removes a fraction at most $Cd/r$ of the volume. The
+homogeneous integrand on that shell integrates to $O(1)$, so the loss is $Cd/r$, and the sum over dyadic shells is bounded. What remains is the integral over $d<r<1$, which is \eqref{eq:ch6-11} times $\log\frac1d$. This proves the claim. By (ii),
+\begin{equation}\label{eq:ch6-tele}
+   u_{g,s}+\frac{11}{3\pi^2}\log L=\lim_{d\downarrow0}\bigl\{H_{s+1}(d)-H_s(Ld)\bigr\}.
+\end{equation}
+In the sum over $i\le s<i+k$ use the cut $M_{s+1,i+k}\,d$ on the fine side of the step to $s$. Then the coarse cut of that step is $M_{s,i+k}\,d$, the fine cut of the next coarser one. All intermediate terms cancel before any absolute value is taken. Two endpoints remain, each at most $C_g$.
+\end{proof}
+
+\begin{proof}[Main steps of \eqref{eq:ch6-two}, gluino part]
+Here the torus is kept finite. Let $\Pi_s$ be the Hessian, on the two waves $X\cos(q\cdot u)$, $X\sin(q\cdot u)$, $q=\frac{2\pi}{n_s}e_0$, of the logarithm of the paired reference overlap at level $s$, including its stationary scalar, and put $\mathcal J_s=\Pi_s/(V_sq^2)$.
+
+\emph{One endpoint.} The overlap is the square root of a Gram determinant $\det(AA^\dagger+1-P_+)$, where $A$ is the compression of the reference projection to plus spin. Near $p=0$ the inverse Gram matrix is $4/r^2+O(r^{-1})$. The vertex is $\frac14\bigl(2p_1P_++qD_aD_1^\dagger\bigr)$ with $D_\mu=\ii P_+\gamma_\mu$, up to $C(r+q)^2$. Subtract the
+longitudinal response, which is zero by gauge invariance. For $r\ge3q$ the integrand is
+\begin{equation}\label{eq:ch6-lattmatter}
+   8\,r^{-4}\bigl(16\,\omega_1^2\omega_0^2-16\,\omega_1^4+8\,\omega_1^2\bigr)+O(r^{-3})+O(qr^{-5}) .
+\end{equation}
+Its average is $8\bigl(\frac{16}{24}-\frac{16}8+\frac84\bigr)=8\cdot\frac23$, the same as that of \eqref{eq:ch6-matterint}, because the difference $8(-16\omega_1^4+12\omega_1^2-1)$, due to the subtraction of the longitudinal response, has average $8(-2+3-1)=0$. A dyadic shell contains at most $CV_sr^4$ mesh points, so the errors sum to a constant.
+The region $r<3q$ contains boundedly many mesh points, each contributing at most $Cq^{-4}/V_s$, which is bounded. Therefore
+\begin{equation}\label{eq:ch6-Jend}
+   \Bigl\lvert \mathcal J_s-\frac{2}{3\pi^2}\log n_s\Bigr\rvert\le C_L .
+\end{equation}
+
+\emph{One step.} The stationary interpolation maps the wave with momentum $q$ on level $s$ to waves with momenta $(q+2\pi l)/L$ on level $s+1$. The principal amplitude is $L^{-1}(1+O(q))$, the others are $O(q^2)$ (\nov{Theorem 8.1}). Each response is at most $C(1+\log n_{s+1})$ per site. With $V_{s+1}(q/L)^2=L^2V_sq^2$ the powers of $L$ of the principal term cancel, and
+\begin{equation}\label{eq:ch6-Jstep}
+   \abs{\mathcal J_s+u_{f,s}-\mathcal J_{s+1}}\le C_L\,\frac{1+\log n_s}{n_s} .
+\end{equation}
+
+\emph{Sum.} The errors \eqref{eq:ch6-Jstep} are summable because $n_s$ grows geometrically. Use \eqref{eq:ch6-Jend} only at the two endpoints: $\sum u_{f,s}=\mathcal J_{i+k}-\mathcal J_i+O(1)=\frac{2}{3\pi^2}\log\frac{n_{i+k}}{n_i}+O(1)$. The details of the estimates at the pole are in \note{occupied_screening_dec24} \S\S2--4. That note is written for one antiperiodic direction; for the four antiperiodic signs used here the mesh is shifted in all directions, the lower bound on the distance to $p=0$ remains, and the same estimates are used in \note{schedule_stationary_dec26} \S4.
+\end{proof}
+
+\begin{proof}[Proof of (b)]
+Equations \eqref{eq:ch6-tele}, \eqref{eq:ch6-Jstep} hold for steps between different indices as well, with constants $C'_j$ of the two adjacent indices. The telescoping is insensitive to a change of index. Only the endpoint constants at $i$ and $t$ and the sum of
+$C'_{J_{s+1}}(1+\log n_s)/n_s$ enter. The delays make $C'_j\le(\log x_s)^{1/100}$ where index $j$ is used, and because $n_s\ge b_s^2$ the summands are at most $n_s^{-1/2}$. This gives the first part of \eqref{eq:ch6-centre}. For the second, $x_s-x=\frac{11}{3\pi^2}\log M_{0,s}$, so
+$c_s=x+\frac9{11}(x_s-x)+O((\log x_s)^{1/100})$. The error is at most $\frac3{44}x_s$ for large $x$, and $\frac9{11}-\frac3{44}=\frac34$.
+\end{proof}
+
+\begin{remark}\label{rem:ch6-xs}
+The reference $x_s$ grows with slope $\frac{11}{3\pi^2}$, the centre $c_s$ with the true slope $\frac3{\pi^2}$. The larger slope is only a yardstick for the cut radii $b_s$ and the field sizes $t_s$. The coupling itself follows $c_s$. The difference is harmless since $c_s$ and $x_s$ are comparable.
+\end{remark}
+
+\begin{remark}
+On two tori with common spacings the matter increments differ by at most $\exp(-n_s^{3/4})$, where $n_s$ is the smaller side (\note{schedule_stationary_dec26} eq.~(1), third assertion). The gauge increments are defined in infinite period and agree. This is used in Chapter~\ref{ch:schedule}.
+\end{remark}
+
+\section{All couplings of a history at once}\label{sec:ch6-traj}
+
+\subsection{The problem}
+
+Equation \eqref{eq:ch6-beta} runs from fine to coarse. If one starts at the bare end with a guess for $\beta_N$, the sum of the corrections $\Delta_s$ over many steps is not under control: $\sum_sd_s$ diverges on infinite histories, since $S_s=(\log x_s)^{\log\log x_s}$ grows more slowly than any
+power of $x_s$, while $x_s$ grows about linearly in $s$. What is needed is the value at the \emph{coarse} end, $\beta_0=x+\delta$. So we treat the whole vector $(\beta_0,\dots,\beta_N)$ as unknown.
+
+The trial domain is $\abs{\beta_s-c_s}<3r_s$ for all $s$. On it the steps can be run with the trial couplings as inputs, whether or not they match the outputs. The array bounds \eqref{eq:ch6-reentry} hold for every trial, so
+$\Delta_s$ is defined and holomorphic there. It depends only on $\beta_{s+1},\dots,\beta_N$. The cut radii and the indicators use $x_s$, not the trial couplings; therefore no derivative of an indicator occurs.
+
+\begin{lemma}[numerical inequalities]\label{lem:ch6-num}
+Let $Z(v)=1+\log v$ and $\ell_s=x_{s+1}-x_s$. For $x$ sufficiently large, at every level,
+\begin{align}
+   400\,d_s\,Z(x_{s+1})^{32}&\le\ell_s,\label{eq:ch6-n1}\\
+   4\,d_s&\le r_{s+1}-r_s,\label{eq:ch6-n2}\\
+   400\,d_s/r_{s+1}&\le Z(x_s)^{-1}-Z(x_{s+1})^{-1}.\label{eq:ch6-n3}
+\end{align}
+\end{lemma}
+\begin{proof}
+By the delays $\ell_s=\frac{11}{3\pi^2}\log L_{s+1}$ lies between a positive constant and $C(1+\log\log x_s)^{1/10}$, so $Z(x_{s+1})\le2Z(x_s)$. Since $d_s=(\log x_s)^{1/100}\exp(-(\log\log x_s)^2)$ decreases faster than every power of $\log x_s$,
+\eqref{eq:ch6-n1} holds. Next, $(v/Z^{30})'=Z^{-30}(1-30/Z)\ge\frac12Z^{-30}$ if $Z\ge60$. So $r_{s+1}-r_s\ge\frac12\ell_sZ(x_{s+1})^{-30}\ge200\,d_sZ(x_{s+1})^2\ge4d_s$. Finally $\log(1+u)\ge u/(1+u)$ gives $\log(x_{s+1}/x_s)\ge\ell_s/x_{s+1}$, and
+\[
+ \frac1{Z(x_s)}-\frac1{Z(x_{s+1})}=\frac{\log(x_{s+1}/x_s)}{Z(x_s)Z(x_{s+1})}\ge\frac{\ell_s}{x_{s+1}Z(x_{s+1})^2}\ge\frac{400\,d_sZ(x_{s+1})^{30}}{x_{s+1}}=\frac{400\,d_s}{r_{s+1}} .\qedhere
+\]
+\end{proof}
+
+\begin{theorem}[existence of the trajectory]\label{thm:trajectory}
+Let $x$ be sufficiently large and $\abs\delta<r_0/8$. For every depth $N\ge1$ and every admitted period there is exactly one vector $\beta(\delta)$ with $\abs{\beta_s-c_s}\le r_s$ for all $s$, with $\beta_0=x+\delta$, and satisfying \eqref{eq:ch6-beta} at every step. It is holomorphic in $\delta$, real for real $\delta$, and
+\begin{equation}\label{eq:ch6-dev}
+   \abs{\beta_t-c_t}\le\frac{r_0}8+\frac{r_t-r_0}4 ,\qquad
+   \abs{\beta_t-c_t-\delta}\le\frac{r_t-r_0}4 .
+\end{equation}
+The bare coupling is $\beta_{\rm bare}=\beta_N-2\kappa$, with $\kappa$ the fixed slope of the plaquette cutoff $w$, the bare mass is $0$, and for real $\delta$
+\begin{equation}\label{eq:ch6-slope}
+   \frac{398}{399}\le\frac{\dd\beta_{\rm bare}}{\dd\delta}\le\frac{400}{399} .
+\end{equation}
+\end{theorem}
+\src{proved here from Theorem~\ref{thm:onestep}, Propositions~\ref{prop:wavefit}, \ref{prop:couplingfit} and Theorem~\ref{thm:oneloop}(b); \note{schedule_step_dec26} \S4, eq.~(9)--(10), \note{occupied_trajectory_dec24} \S2.}
+\begin{proof}
+\emph{Equation.} Since $c_{s+1}=c_s-u_{g,s}-u_{f,s}$, equation \eqref{eq:ch6-beta} reads $(\beta_{s+1}-c_{s+1})-(\beta_s-c_s)=\Delta_s$. With $\beta_0=c_0+\delta$ the whole system is the fixed point equation
+\begin{equation}\label{eq:ch6-Phi-map}
+   \beta=\Phi_\delta(\beta),\qquad \Phi_\delta(\beta)_t=c_t+\delta+\sum_{0\le s<t}\Delta_s(\beta).
+\end{equation}
+
+\emph{Invariance.} Let $B$ be the product of the closed disks $\abs{\beta_t-c_t}\le r_t$. By \eqref{eq:ch6-Delta} and \eqref{eq:ch6-n2}, $\sum_{s<t}\abs{\Delta_s}\le\frac14(r_t-r_0)$. So $\Phi_\delta(\beta)_t$ is within $\frac{r_0}8+\frac{r_t-r_0}4\le\frac{r_t}4$ of $c_t$, and
+$\Phi_\delta$ maps $B$ into itself.
+
+\emph{Contraction.} Use the maximum norm $\norm\beta=\max_t\abs{\beta_t}$. Take a point of $B$ and a direction $\xi$ with $\norm\xi=1$. The function $\zeta\mapsto\Delta_s(\beta+\zeta\xi)$ depends only on the coordinates $u\ge s+1$. For $\abs\zeta<r_{s+1}$ these satisfy
+$\abs{\beta_u+\zeta\xi_u-c_u}<r_u+r_{s+1}\le2r_u$, so the line stays in the trial domain. The function is bounded by $d_s$, and Cauchy's estimate gives derivative at most $d_s/r_{s+1}$. The set $B$ is convex. Integrate along the segment between two of its points and use \eqref{eq:ch6-n3}:
+\begin{equation}\label{eq:ch6-contr}
+ \norm{\Phi_\delta(\beta)-\Phi_\delta(\beta')}\le\sum_{0\le s<N}\frac{d_s}{r_{s+1}}\norm{\beta-\beta'}\le\frac{1}{400\,Z(x)}\norm{\beta-\beta'}\le\frac1{400}\norm{\beta-\beta'} .
+\end{equation}
+The bound does not depend on $N$. Banach's theorem gives existence and uniqueness. The iterates starting at $(c_t)$ are holomorphic in $\delta$, real for real $\delta$, and converge uniformly. The bounds \eqref{eq:ch6-dev} are those of the invariance step.
+
+\emph{Derivative.} Let $\beta,\beta'$ belong to $\delta,\delta'$ and let $\mathbf 1$ be the vector with all entries $1$. From \eqref{eq:ch6-Phi-map}, \eqref{eq:ch6-contr},
+\[
+  \norm{\beta-\beta'-(\delta-\delta')\mathbf1}\le\tfrac1{400}\norm{\beta-\beta'},\qquad\text{hence}\quad
+  \norm{\beta-\beta'}\le\tfrac{400}{399}\abs{\delta-\delta'},
+\]
+and the left-hand side is at most $\frac1{399}\abs{\delta-\delta'}$. The coordinate $t=N$ gives \eqref{eq:ch6-slope}, since $\kappa$ is constant.
+
+\emph{The top.} The bare density is brought to the form of Theorem~\ref{thm:onestep} by writing $w(U_p)$ as $\ee^{-\kappa(2-\Tr U_p)}$ times a remainder with zero Hessian at the identity. This replaces $\beta_{\rm bare}$ by $\beta_{\rm bare}+2\kappa=\beta_N$. The initial arrays are in the allowed ball by the startup bound of Theorem~\ref{thm:onestep}.
+\end{proof}
+
+Adding all steps one obtains the bare coupling that belongs to the terminal value $x_*=x+\delta$:
+\begin{equation}\label{eq:ch6-bare}
+   \beta_{\rm bare}=x_*-2\kappa-\sum_{0\le s<N}\bigl(u_{g,s}+u_{f,s}\bigr)+\sum_{0\le s<N}\Delta_s .
+\end{equation}
+The first sum equals $-\frac3{\pi^2}\log\frac{a_0}{a_N}$ up to $C(1+(\log x_N)^{1/100})$. The second is at most $\frac14r_N$, which is smaller than $x_N$ by a power of $\log x_N$. So $\beta_{\rm bare}\to\infty$ as $a_N\to0$, with the asymptotically free slope at leading order.
+
+\begin{corollary}\label{cor:ch6-short}
+The same proof applies to a history that ends at a level $i>0$, on any torus with $n_i\ge b_i^2$, with $c_i=x_i$ (or a given $c_i$ satisfying \eqref{eq:ch6-centre}) and $r_0$ replaced by $r_i$.
+\end{corollary}
+\begin{proof}
+Inequalities \eqref{eq:ch6-n1}--\eqref{eq:ch6-n3} are local in $s$, and the telescoping sum starts at $Z(x_i)^{-1}\le1$. Theorem~\ref{thm:oneloop}(b) is stated for arbitrary $i$.
+\end{proof}
+
+\section{What this chapter does and does not give}
+
+\begin{enumerate}
+\item The bare parameters are determined by one real number $x_*$. The bare mass is $0$ on every torus and at every cutoff. The kinetic parameter $z_s$ is an internal coordinate of the integration, not a bare parameter.
+\item The terminal value $\beta_0=x+\delta$ is the coupling of the integrated density as read by the test \eqref{eq:ch6-G}. Different schedules read it differently. That two schedules can use the \emph{same} bare theories is a theorem and needs proof; see Theorem~\ref{thm:schedule}.
+\item The sum of the $\abs{\Delta_s}$ is not claimed to be bounded. Only the weighted sum in \eqref{eq:ch6-contr} is.
+\item The estimates depend on Theorem~\ref{thm:onestep}, on Input~\ref{inp:ch6-wave} and on the November results of Input~\ref{inp:ch6-end}. The numerical coefficients in \eqref{eq:ch6-11}, \eqref{eq:ch6-2} are derived in this chapter in two ways and do not depend on them.
+\end{enumerate}
