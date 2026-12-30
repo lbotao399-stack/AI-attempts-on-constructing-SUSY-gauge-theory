@@ -68,14 +68,20 @@ the center and need a new proof here:
    must satisfy this. `YM.CF.Toron.loop_average` proves it for weights that are
    products over plaquettes, which covers `YM.CF.Nova.tab_z` but not
    `YM.CF.Graph.handout`, because `principal` has a nonlocal term.
-   *Plan:* multiply the links that cross one hyperplane by `exp(δh)`, where `h` is
-   the traceless part of a Wilson line that lies in the hyperplane. This map
-   preserves the Haar measure. If all plaquettes are smaller than `θ`, it changes the
-   action by at most a constant times `n⁵ β θ² δ` (`YM.CF.Toron.Near.channels`,
-   proved), so a small power `δ` of `1/(n β θ²)` costs nothing. It moves the
-   harmful backgrounds, where every Wilson line has eigenvalues near ±i, to a
-   distance of order `δ`. The fermion factor there is at least a power of `δ`. This
-   share is not constant, but it is much larger than every error term.
+   *Plan:* multiply the links that cross one hyperplane by a rotation of size `δ`
+   along the traceless part of a Wilson line that lies in the hyperplane. Proved in
+   `YM/CF/Toron/`, for weights whose action changes by at most 1 under this map:
+   - the map preserves the Haar measure (`shift_preserves`) and changes the action by
+     at most a constant times `n⁵ β θ² δ` if all plaquettes are smaller than `θ`
+     (`shift_near`, `Near.channels`);
+   - after the map, one of two Wilson lines is at distance `δ/2` from the harmful
+     value (`shift_good`), so such fields carry a quarter of the weight, up to a factor 2 in `θ` (`share`);
+   - a flat background near such a field is itself at distance `δ/2` (`good_medal`),
+     and its fermion factor is at least a power of `δ` (`amplitude`).
+
+   Taking `δ` as a small power of `1/(n β θ²)` costs nothing. The resulting share is
+   not constant, but it is much larger than every error term. **Still open:** apply
+   this to `principal` and replace the constant share in the modules that use it.
 
 A third place turned out not to matter. Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
