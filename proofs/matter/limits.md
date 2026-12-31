@@ -11,9 +11,9 @@ citations. Section 10 lists every citation and the place where its statement is 
 
 | here | statement | used in the article for |
 |---|---|---|
-| Lemma 1.1, 1.2 | a schedule with all required properties exists; scale inequalities | `thm:schedule` |
+| Lemma 1.1, 1.2 | a schedule with all required properties exists; scale inequalities | `sec:vacuum-schedule` |
 | Theorem 2.1 | all couplings at once | `thm:trajectory` |
-| Theorem 3.6, Corollary 3.7 | lower bound of the partition function for infinitely many periods | the vacuum bound of section 7 |
+| Theorem 3.6, Corollaries 3.7, 3.8 | lower bound of the partition function for infinitely many periods, on the growing schedule | `prop:target`, `thm:lower`, `eq:vacuum-moment` |
 | Propositions 4.1–4.5 | heat evolution: positivity, exact form, locality, starting data | `prop:limits-comp`, `lem:limits-two` |
 | Theorem 5.1 | one insertion in one step | `prop:fields-linear` |
 | Theorems 6.2, 6.3 | the basis of local fields, its inverse, change of the starting level | `thm:columns` |
@@ -236,19 +236,33 @@ For two values of $\delta$ the difference is $(\delta_2-\delta_1)(1,\dots,1)$ pl
 
 ## 3. Lower bound of the partition function
 
-In this section the index $j$ and the ratio $L=3^k$ are constant. Periods are numbered by $i\ge0$. The torus $i$ has the side $n_s=3^in_0L^s$ at level $s$, where $n_0=32\cdot3^{j_0}$ is the least number of this form with $n_0\ge b_0^2$. So $n_0\le C(\log x)^4$. We write $V=V_0(i)=(3^in_0)^4$. Let
+Let $\mathcal S=\mathcal S^{(0)}$ be a schedule as in Lemma 1.1, with any growth of the index, and let $L=L(J_0)=3^k$. For an integer $m\ge0$ let $\mathcal S^{(m)}$ be the schedule with $m$ more steps of index $J_0$ at the **coarse** end:
 
 ```math
-\varrho=\tfrac18r_0,\qquad\delta=\varrho z,\quad|z|\lt1,\qquad D_{i,N}(z)=e^{-u_0}\mathcal Z ,
+J^{(m)}_s=J_0,\ h^{(m)}_s=h_0\quad(0\le s\lt m),\qquad J^{(m)}_s=J_{s-m},\ h^{(m)}_s=h_{s-m}\quad(s\ge m).
 ```
 
-where $\mathcal Z$ is the partition function at the bare coupling given by Theorem 2.1, and $u_0$ is the extracted number at level $0$. $D_{i,N}$ is holomorphic in $z$.
+The reference $x$ belongs to the lowest level of each of them, $x^{(m)}_0=x$. So $x^{(m)}_s=x_{s-m}+m\ell_0\log L\ge x_{s-m}$ for $s\ge m$. The conditions (a)–(c) of Lemma 1.1 are lower bounds on $x_s$ and on the lengths of the plateaus, and conditions on $h_s$ and $J_s$ alone. They hold for $\mathcal S$, so they hold for every $\mathcal S^{(m)}$ with the same numbers $\mathsf X(j),\mathsf r(j)$. The bounds $C'_j\le(1+\log\log x_s)^{1/10}$ of Lemma 1.2 also become weaker when $x_s$ grows. Hence Lemma 1.2, Theorem 2.1 and the inputs (I1)–(I7) hold for all $\mathcal S^{(m)}$ **with constants that do not depend on $m$**. By construction
+
+```math
+J^{(m+1)}_{s+1}=J^{(m)}_s,\qquad L^{(m+1)}_{s+1}=L^{(m)}_s\quad(s\ge1),\qquad L^{(m+1)}_1=L,\qquad x^{(m+1)}_{s+1}=x^{(m)}_s+\ell_0\log L . \tag{3.0}
+```
+
+The theory of the article is $m=0$. The other schedules are used to compare tori of different size.
+
+Periods are numbered by $i\ge0$. The torus $i$ has the side $n_s=3^in_0M^{(m)}_{0,s}$ at level $s$, where $n_0=32\cdot3^{j_0}$ is the least number of this form with $n_0\ge b_0^2$. So $n_0\le C(\log x)^4$. We write $V=V_0(i)=(3^in_0)^4$. Let
+
+```math
+\varrho=\tfrac18r_0,\qquad\delta=\varrho z,\quad|z|\lt1,\qquad D^{(m)}_{i,N}(z)=e^{-u_0}\mathcal Z ,
+```
+
+where $\mathcal Z$ is the partition function of the schedule $\mathcal S^{(m)}$ with $N$ steps at the bare coupling given by Theorem 2.1, and $u_0$ is the extracted number at level $0$. $D^{(m)}_{i,N}$ is holomorphic in $z$.
 
 The lower bound cannot be read off from the expansion if $V$ is large, since the reference overlap between the filled state and the boundary state is small and the error is only bounded by $e^{CV}$. The proof has three parts. Small tori are treated directly. A large torus is compared with a smaller one that has one more level. This gives a good point $z$ for every torus, which may depend on the torus. Finally one point is found that is good for infinitely many tori.
 
 ### Lemma 3.1 (upper bound and sign)
 
-There is $M\lt\infty$, independent of $i$ and $N$, with $|D_{i,N}(z)|\le e^{MV}$ for $|z|\lt1$. For real $z$ and at almost every field $U$ of level $0$ the number $e^{-u_0}\langle\Omega_+,\mathcal A_0(U)\rangle$ is nonnegative, and $D_{i,N}(z)$ is its integral over $U$.
+There is $M\lt\infty$, independent of $i$, $N$ and $m$, with $|D^{(m)}_{i,N}(z)|\le e^{MV}$ for $|z|\lt1$. For real $z$ and at almost every field $U$ of level $0$ the number $e^{-u_0}\langle\Omega_+,\mathcal A_0(U)\rangle$ is nonnegative, and $D^{(m)}_{i,N}(z)$ is its integral over $U$.
 
 *Proof.* $\mathcal Z=\int\langle\Omega_+,\mathcal A_0(U)\rangle dU$, because each block kernel has integral one and $\langle\Omega_+,\cdot\rangle$ is preserved by the block map of the gluino. In (0.1) at $s=0$ all operators have norm at most one after projection. The classical action is nonnegative, and its product with $\beta_0$ has real part at least $-C(1+x)V$. The loop row, the stationary scalar and the graph have bounded row sums, so the norm of $v_0(U)$ is at most $e^{CV}$. The regular exponent costs at most $\lVert E_0\rVert V$. For the exceptional part drop the condition that supports
 are disjoint: $\sum\prod|K|\le\prod(1+|K|)\le e^{\lVert K_0\rVert V}$. This gives $M=C(1+x)$.
@@ -257,9 +271,9 @@ For the sign fix the coarse links $U$ and undo the integrations over the finer g
 
 ### Lemma 3.2 (small tori)
 
-There is $A_0\lt\infty$, which depends on $x$ and the fixed choices, with $D_{i,N}(z)\ge e^{-A_0V}$ for $0\le i\lt k$, $N\ge1$ and real $|z|\lt1$.
+There is $A_0\lt\infty$, which depends on $x$ and the fixed choices, with $D^{(m)}_{i,N}(z)\ge e^{-A_0V}$ for $0\le i\lt k$, $N\ge1$, $m\ge0$ and real $|z|\lt1$.
 
-*Proof.* Now $n:=3^in_0\le C(\log x)^4$ and $V\le C(\log x)^{16}$, with $C$ depending on $L$. By Lemma 3.1 we may restrict the integral to the set $\mathcal U$ of fields with $\lVert U_e-1\rVert\le x^{-1}$ on all links. On $\mathcal U$ all plaquettes are good, so $\mathcal P(K_0)=1$.
+*Proof.* Now $n:=3^in_0\le C(\log x)^4$ and $V\le C(\log x)^{16}$, with $C$ depending on $L=L(J_0)$. Only data of level $0$ enter below. Their index is $J_0$, and their constants do not depend on $m$ and $N$. By Lemma 3.1 we may restrict the integral to the set $\mathcal U$ of fields with $\lVert U_e-1\rVert\le x^{-1}$ on all links. On $\mathcal U$ all plaquettes are good, so $\mathcal P(K_0)=1$.
 
 *The free overlap.* Let $\Pi=P_0(U=1)$ and let $\mathsf X$ be the graph of (I3), so $\operatorname{ran}\Pi(p)=\lbrace u+\mathsf X(p)u\rbrace$. Every momentum on the antiperiodic torus has $|p|\ge2\pi/n$. The singular values of $\frac{1+\gamma_5}2:\operatorname{ran}\Pi(p)\to\lbrace\gamma_5=1\rbrace$ are at least
 $(1+\lVert\mathsf X(p)\rVert^2)^{-1/2}\ge c|p|\ge c'/n$. There are $4\cdot3\cdot V/2=6V$ of them. Let $\mathsf k=1+\mathsf X$ be the inverse map from the plus space to $\operatorname{ran}\Pi$, so $\lVert\mathsf k\rVert\le Cn$.
@@ -295,30 +309,30 @@ For a projected letter at a site the conjugated letter is $a^\dagger$ or $a$ of 
 
 for large $x$, because $w_0\le S_0/x$ and $V\le C(\log x)^{16}$.
 
-*Conclusion.* On $\mathcal U$ the gauge factor is at least $e^{-CV}$. The integrand is nonnegative by Lemma 3.1, so it equals its modulus, and by (3.2) it is at least $\frac12e^{-CV}(c'/2n)^{6V}$. The Haar measure of $\lbrace\lVert U-1\rVert\le x^{-1}\rbrace$ is at least $c_1x^{-3}$. So $D_{i,N}(z)\ge\frac12e^{-CV}(c'/2n)^{6V}(c_1x^{-3})^{4V}$. ∎
+*Conclusion.* On $\mathcal U$ the gauge factor is at least $e^{-CV}$. The integrand is nonnegative by Lemma 3.1, so it equals its modulus, and by (3.2) it is at least $\frac12e^{-CV}(c'/2n)^{6V}$. The Haar measure of $\lbrace\lVert U-1\rVert\le x^{-1}\rbrace$ is at least $c_1x^{-3}$. So $D^{(m)}_{i,N}(z)\ge\frac12e^{-CV}(c'/2n)^{6V}(c_1x^{-3})^{4V}$. ∎
 
 ### Lemma 3.3 (one level more on a smaller torus)
 
-There is $\eta\lt\infty$ such that for $i\ge k$, $N\ge1$ and real $|z'|\le\frac18$ there is a real $|z|\le\frac14$ with
+There is $\eta\lt\infty$ such that for $i\ge k$, $N\ge1$, $m\ge0$ and real $|z'|\le\frac18$ there is a real $|z|\le\frac14$ with
 
 ```math
-D_{i,N}(z)\ge e^{-\eta V}D_{i-k,N+1}(z'),\qquad V=V_0(i) .
+D^{(m)}_{i,N}(z)\ge e^{-\eta V}D^{(m+1)}_{i-k,N+1}(z'),\qquad V=V_0(i) .
 ```
 
-*Proof.* The torus $i$ at level $s$ and the torus $i-k$ at level $s+1$ are the same lattice. Call $(i,N)$ the first and $(i-k,N+1)$ the second history. Data of the second one carry a prime. The step $s+1\to s$ of the first and the step $s+2\to s+1$ of the second act on the same lattices with the same block maps, stationary data and test momenta. They differ only in the reference values $x_s$ and $x_{s+1}$, which enter the radii and thresholds. The one-loop increments satisfy $m'_{s+1}=m_s$, $m=u_g+u_f$. So $c'_{s+1}=c_s-m'_0$.
+*Proof.* By (3.0) the torus $i$ of $\mathcal S^{(m)}$ at level $s$ and the torus $i-k$ of $\mathcal S^{(m+1)}$ at level $s+1$ are the same lattice, since $3^in_0M^{(m)}_{0,s}=3^{i-k}n_0\,L\,M^{(m)}_{0,s}=3^{i-k}n_0M^{(m+1)}_{0,s+1}$. Call $(m,i,N)$ the first and $(m+1,i-k,N+1)$ the second history. Data of the second one carry a prime. The step $s+1\to s$ of the first and the step $s+2\to s+1$ of the second have the same index and ratio, also where the index changes. They act on the same lattices with the same block maps, stationary data and test momenta (the latter depend on the index only). They differ only in the reference values $x_s$ and $x'_{s+1}=x_s+\ell_0\log L$, which enter the radii and thresholds. The one-loop increments satisfy $m'_{s+1}=m_s$, $m=u_g+u_f$. So $c'_{s+1}=c_s-m'_0$.
 
 *The second trajectory is one of the first history.* Let $\beta'$ be the trajectory at $z'$. We claim that $(\beta'_{s+1})_{0\le s\le N}$ solves the equations of the first history. Start at the bare end with the same density. Suppose that the densities agree on the lattice of level $s+1$ of the first history. Near $U=1$ all indicators are one and there is no exceptional part. So the total density determines the sum of the regular terms there, and the readings of the wave factor and of the coupling are functions of the total density near $U=1$.
 Hence the wave factors of both descriptions solve the same equation. By (I5) each one lies within $\frac3{32}$ of its own radius, and the radii differ at most by a factor two. So each solution lies in the disk of the other description, and by uniqueness they agree. Then the couplings agree, and so do the densities of the next level.
 
-*It lies in the right domain.* By (2.2) for the second history and $r_{s+1}\le r_s+\ell_s$,
+*It lies in the right domain.* The function $v(1+\log v)^{-30}$ has a derivative in $[0,1]$ for large $v$, so $r'_{s+1}\le r_s+\ell_0\log L$. By (2.2) for the second history,
 
 ```math
-|\beta'_{s+1}-c_s|\le|\beta'_{s+1}-c'_{s+1}|+|m'_0|\le\tfrac18r_0+\tfrac14(r_s+\ell_s-r_0)+|m'_0|\le r_s
+|\beta'_{s+1}-c_s|\le|\beta'_{s+1}-c'_{s+1}|+|m'_0|\le\tfrac18r_0+\tfrac14(r_s+\ell_0\log L-r_0)+|m'_0|\le r_s
 ```
 
-for large $x$, since $\ell_s$ and $m'_0$ are bounded. By uniqueness in Theorem 2.1 it is the trajectory of the first history with $\varrho z=\beta'_1-x$. Since $\beta'_1=\beta'_0-m'_0+\Delta'_0$, we get $|z|\le|z'|+(|m'_0|+d_0)/\varrho\le\frac14$ for large $x$.
+for large $x$, since $\ell_0\log L$ and $m'_0$ are bounded: the first step of the second history has the index $J_0$ and the ratio $L$. By uniqueness in Theorem 2.1 it is the trajectory of the first history with $\varrho z=\beta'_1-x$. Since $\beta'_1=\beta'_0-m'_0+\Delta'_0$, we get $|z|\le|z'|+(|m'_0|+d_0)/\varrho\le\frac14$ for large $x$.
 
-*The numbers.* The bare theories agree, so $\mathcal Z$ is the same. At $U=1$ the density of the common lattice is $e^{u_0+E_0(1)_\emptyset}$ times common factors in one description and $e^{u'_1+E'_1(1)_\emptyset}$ in the other, where $\emptyset$ denotes the part without slots. So $|u_0-u'_1|\le\frac1{1000}(w_0+w_1)V$. By (I5) $|u'_1-u'_0|\le C'(1+\log x_1)L^{-4}V$. Hence $D_{i,N}(z)=e^{u'_0-u_0}D_{i-k,N+1}(z')\ge e^{-\eta V}D_{i-k,N+1}(z')$. ∎
+*The numbers.* The bare theories agree, so $\mathcal Z$ is the same. At $U=1$ the density of the common lattice is $e^{u_0+E_0(1)_\emptyset}$ times common factors in one description and $e^{u'_1+E'_1(1)_\emptyset}$ in the other, where $\emptyset$ denotes the part without slots. So $|u_0-u'_1|\le\frac1{1000}(w_0+w'_1)V$. By (I5) $|u'_1-u'_0|\le C'(1+\log x'_1)L^{-4}V$, with $C'$ belonging to $J_0$. Hence $D^{(m)}_{i,N}(z)=e^{u'_0-u_0}D^{(m+1)}_{i-k,N+1}(z')\ge e^{-\eta V}D^{(m+1)}_{i-k,N+1}(z')$, and $\eta$ does not depend on $m$. ∎
 
 ### Lemma 3.4 (three lines)
 
@@ -329,22 +343,26 @@ the real arguments $\pm\frac18\cosh\mathrm{Re}\,\zeta$ cover $\frac18\le|z|\le\f
 
 ### Proposition 3.5 (a good point for every torus)
 
-There is $A\lt\infty$, independent of $i$ and $N$, with $\max_{-1/8\le z\le1/8}D_{i,N}(z)\ge e^{-AV_0(i)}$ for all $i\ge0$, $N\ge1$.
+There is $A\lt\infty$, independent of $i$, $N$ and $m$, with $\max_{-1/8\le z\le1/8}D^{(m)}_{i,N}(z)\ge e^{-AV_0(i)}$ for all $i\ge0$, $N\ge1$, $m\ge0$.
 
-*Proof.* Since $\theta\gt0.28\gt L^{-4}$ there is $A\ge A_0$ with $\theta(M+A)\gt M+\eta+AL^{-4}$. We use induction on $i$ in steps of $k$, for all $N$ at once. For $i\lt k$ use Lemma 3.2. Let $i\ge k$ and let $z'$ be a maximizing point for $(i-k,N+1)$, whose volume is $L^{-4}V$. By Lemma 3.3 there is $|z|\le\frac14$ with $D_{i,N}(z)\ge e^{-(\eta+AL^{-4})V}$.
-If the claim were false for $(i,N)$, Lemma 3.4 would give $D_{i,N}(z)\le e^{(M-\theta(M+A))V}\lt e^{-(\eta+AL^{-4})V}$, a contradiction. ∎
+*Proof.* Since $\theta\gt0.28\gt L^{-4}$ there is $A\ge A_0$ with $\theta(M+A)\gt M+\eta+AL^{-4}$. We use induction on $i$ in steps of $k$, for all $N$ and $m$ at once. For $i\lt k$ use Lemma 3.2. Let $i\ge k$ and let $z'$ be a maximizing point for $(m+1,i-k,N+1)$, whose volume is $L^{-4}V$. By Lemma 3.3 there is $|z|\le\frac14$ with $D^{(m)}_{i,N}(z)\ge e^{-(\eta+AL^{-4})V}$.
+If the claim were false for $(m,i,N)$, Lemma 3.4 would give $D^{(m)}_{i,N}(z)\le e^{(M-\theta(M+A))V}\lt e^{-(\eta+AL^{-4})V}$, a contradiction. ∎
 
 ### Theorem 3.6 (one point for infinitely many tori)
 
-There is a sequence $N_1\lt N_2\lt\dots$ such that for almost every $z\in(0,\frac18)$ there are $C_{\ast}\lt\infty$ and infinitely many periods $i$ with
+There is a sequence $N_1\lt N_2\lt\dots$ with the following properties.
+
+(a) For all $m,i\ge0$ the functions $D^{(m)}_{i,N_q+m}$ converge for $q\to\infty$, locally uniformly in the unit disk, to a function $D^{(m)}_i$ that does not vanish identically.
+
+(b) For almost every $z\in(0,\frac18)$ there are $C_{\ast}\lt\infty$ and infinitely many periods $i$ with
 
 ```math
-D_{i,N_q}(z)\ge e^{-C_{\ast}V_0(i)}\qquad\text{for all }q\ge q(i). \tag{3.3}
+D^{(0)}_{i,N_q}(z)\ge e^{-C_{\ast}V_0(i)}\qquad\text{for all }q\ge q(i). \tag{3.3}
 ```
 
 For each of the other periods the same holds with a constant that depends on the period.
 
-*Proof.* By Montel's theorem and a diagonal choice there is one sequence $N_q$ along which $D_{i,N_q}\to D_i$ locally uniformly in the unit disk for every $i$. Then $|D_i|\le e^{MV}$, $D_i\ge0$ on the real interval, and by Proposition 3.5 there is a real $z_i$, $|z_i|\le\frac18$, with $D_i(z_i)\ge e^{-AV}$. We show, with $V=V_0(i)$,
+*Proof.* By Lemma 3.1 and Montel's theorem, and a diagonal choice over the countably many pairs $(m,i)$, there is one sequence $N_q$ with the convergence in (a). Write $D_i$ for one of the limits $D^{(m)}_i$. Then $|D_i|\le e^{MV}$, $D_i\ge0$ on the real interval, and by Proposition 3.5 there is a real $z_i$, $|z_i|\le\frac18$, with $D_i(z_i)\ge e^{-AV}$. This proves (a). We show, with $V=V_0(i)$,
 
 ```math
 \int_0^{1/8}\Bigl(M-\frac{\log D_i(z)}V\Bigr)dz\le\tfrac54(M+A) . \tag{3.4}
@@ -370,20 +388,39 @@ $MV-\log|F|$ is harmonic and nonnegative on $|z-z_i|\lt\frac12$. By Harnack's in
 
 So $V$ times the left side of (3.4) is at most $\frac38(MV-\log|F(z_i)|)+\frac q2$, and by (3.5) at most $\max(\frac38,\frac1{2\log(3/2)})(M+A)V\le\frac54(M+A)V$.
 
-The integrands in (3.4) are nonnegative and the bound does not depend on $i$. By Fatou's lemma $\liminf_{i\to\infty}(M-V_0(i)^{-1}\log D_i(z))\lt\infty$ for almost every $z\in(0,\frac18)$. For such $z$ there are $H\lt\infty$ and infinitely many $i$ with $D_i(z)\ge e^{(M-H)V_0(i)}$. By convergence $D_{i,N_q}(z)\ge\frac12e^{(M-H)V_0(i)}$ for $q\ge q(i)$. Take $C_{\ast}=|M-H|+\log2$.
-For the last claim remove the countably many zeros of all $D_i$ in $(0,\frac18)$; no $D_i$ vanishes identically. ∎
+(b) Take $m=0$. The integrands in (3.4) are nonnegative and the bound does not depend on $i$. By Fatou's lemma $\liminf_{i\to\infty}(M-V_0(i)^{-1}\log D_i(z))\lt\infty$ for almost every $z\in(0,\frac18)$. For such $z$ there are $H\lt\infty$ and infinitely many $i$ with $D_i(z)\ge e^{(M-H)V_0(i)}$. By convergence $D_{i,N_q}(z)\ge\frac12e^{(M-H)V_0(i)}$ for $q\ge q(i)$. Take $C_{\ast}=|M-H|+\log2$.
+For the last claim remove the countably many zeros of all $D_i$ in $(0,\frac18)$. ∎
 
 ### Corollary 3.7 (every level)
 
-In the situation of (3.3), at every level $s$
+In the situation of (3.3), at every level $s$ of $\mathcal S$
 
 ```math
--\frac{\log(e^{-u_s}\mathcal Z)}{V_s}\le C_{\ast}L^{-4s}+\frac{C'(1+\log x_s)}{L^4-1} . \tag{3.6}
+-\frac{\log(e^{-u_s}\mathcal Z)}{V_s}\le C_s:=C_{\ast}M_{0,s}^{-4}+\sum_{0\le r\lt s}C'_{(r)}(1+\log x_{r+1})M_{r,s}^{-4}, \tag{3.6}
 ```
 
-*Proof.* The left side is $V_s^{-1}(-\log D_{i,N}(z)+u_s-u_0)$. By (I5) $|u_{r+1}-u_r|\le C'(1+\log x_{r+1})V_r$, and $V_r=L^{-4(s-r)}V_s$. Sum over $r\lt s$. ∎
+where $C'_{(r)}$ is the constant of (I5) for the step $r+1\to r$. $C_s$ does not depend on the period and on $N$.
 
-On a growing schedule the same argument gives $e^{-u_s}\mathcal Z\ge e^{-C_sV_s}$ at every level $s$, if it holds at level $0$, with $C_s$ depending on $s$ but not on the period or $N$. That it holds at level $0$ of the growing schedule is part of `thm:schedule` and is not proved here.
+*Proof.* The left side is $V_s^{-1}(-\log D_{i,N}(z)+u_s-u_0)$. By (I5) $|u_{r+1}-u_r|\le C'_{(r)}(1+\log x_{r+1})V_r$, and $V_r=M_{r,s}^{-4}V_s$. Sum over $r\lt s$. ∎
+
+### Corollary 3.8 (exponential moment)
+
+Let $H^{(m)}_i(z)=M-V_0(i)^{-1}\log D^{(m)}_i(z)\ge0$ for $z\in(0,\frac18)$. With $\theta_0=\frac{\log(3/2)}{2(M+A)}$
+
+```math
+\int_0^{1/8}e^{\theta_0H^{(m)}_i(z)}dz\le2\qquad\text{for all }m,i\ge0 . \tag{3.7}
+```
+
+*Proof.* In the notation of the last proof $VH_i=(MV-\log|F|)+\sum_a\log|B_a|^{-1}\le3(M+A)V+\sum_a\log|z-\mathrm{Re}\,a|^{-1}$. The first term contributes a factor of at most $e^{3\theta_0(M+A)}=(\frac32)^{3/2}\lt2$. If $q=0$, this is all. Let $q\ge1$. By (3.5) $\theta_0q/V\le\frac12$. The inequality of the geometric and the arithmetic mean, and $|z-\mathrm{Re}\,a|\le|z-z_i|+|a-z_i|\lt1$, give
+
+```math
+\prod_a|z-\mathrm{Re}\,a|^{-\theta_0/V}\le\frac1q\sum_a|z-\mathrm{Re}\,a|^{-\theta_0q/V}\le\frac1q\sum_a|z-\mathrm{Re}\,a|^{-1/2},\qquad\int_0^{1/8}|z-\mathrm{Re}\,a|^{-1/2}dz\le4\cdot\tfrac14=1 .
+```
+
+So the integral is at most $2$. ∎
+
+**The same lattice with two readings.** For $K\ge1$ the lattice of $(m,i,N)$ is that of $(m+K,i-kK,N+K)$, if $i\ge kK$. The proof of Lemma 3.3 applies to each of the $K$ steps. So the couplings of the first history at level $s$ are those of the second at level $s+K$, and $\mathcal Z$ is the same number. In the sequence of (a) the cutoffs correspond to each other: $(N_q+m)+K=N_q+(m+K)$. This is used in the proof that the vacuum energy vanishes.
+
 
 ---
 
@@ -1166,7 +1203,7 @@ The headers of `schedule_limits`, `schedule_reflection`, `schedule_products` and
 
 3. **Order of derivatives in (I2).** Section 5 needs (0.6) with the interpolation bounds (0.5) up to order $P=J_s-2$. `predictor.md` states the splitting of the main term to second order only. We use the kernel bounds of `linear-flow.md` for the higher orders and only the error estimate from `predictor.md`. The two documents use the same map $\mathsf A_0$, so this is consistent, but the combined statement is written down only in (I2).
 
-4. **Lower bound of the partition function for the growing schedule.** Section 3 proves the bound for a constant index and ratio. Corollary 3.7 passes to other levels of the same history. The passage to the growing schedule compares the extracted numbers of two schedules on the same lattice. It is part of the proofs of `thm:schedule` and `thm:lower` in the article and is not repeated here. Theorem 9.1 and (8.11) have the bound as a hypothesis.
+4. **Lower bound of the partition function for the growing schedule.** Proved in Section 3 from (I1)–(I7), by an induction over the schedules $\mathcal S^{(m)}$. No comparison with a history of constant index is used. The notes `schedule_common` and `schedule_ratio` contain such a comparison. It is needed only if one wants to know that a history of constant index and the growing one describe the same bare theory.
 
 5. **Contraction for the short scalars.** Proposition 8.2 uses Proposition 8.3 of `expansion.md` for terms without slots, and the fits of the article (`prop:wavefit`, `prop:couplingfit`) with a larger right side. We checked that the proofs in the article use only the bounds (8.4) provides. The bookkeeping of indicators in the coupling fit is that of the note `occupied_reset` §§2–3.
 

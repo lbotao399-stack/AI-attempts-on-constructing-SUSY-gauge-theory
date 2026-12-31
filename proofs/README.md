@@ -64,8 +64,6 @@ A statement without an entry is proved in the article itself.
 | Lemma 7.2 | [the proof of the lower bound](../proofs/matter/limits.md) |
 | Lemma 7.3 (Small tori) | [the proof of the lower bound](../proofs/matter/limits.md) |
 | Lemma 7.4 | [the proof of the lower bound](../proofs/matter/limits.md) |
-| Proposition 7.8 (Two torus sizes) | [the comparison of two schedules](../n1/research/overlap_adjoint_20261205/overlap_schedule_common_dec26.md) |
-| Proposition 7.9 (A ratio that reads the coupling) | [the ratio test](../n1/research/overlap_adjoint_20261205/overlap_schedule_ratio_dec26.md) |
 
 ## 8. Local fields and their products
 
