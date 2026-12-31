@@ -1,0 +1,7 @@
+'XuGap.ActualLocalGaugeComparison851.key_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localTerms_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.adjColor_norm_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localMinor_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.vacuumWord_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localTerm_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localTerm_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

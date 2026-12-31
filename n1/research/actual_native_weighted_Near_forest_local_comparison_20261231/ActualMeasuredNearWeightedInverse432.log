@@ -1,0 +1,6 @@
+'ActualMeasuredNear432.closeMix_add' depends on axioms: [propext, Quot.sound]
+'ActualMeasuredNear432.closeMix_smul' depends on axioms: [Quot.sound]
+'ActualMeasuredNear432.closeMix_comp' depends on axioms: [propext, Quot.sound]
+'ActualMeasuredNear432.closeMix_zero' depends on axioms: [propext, Quot.sound]
+'ActualMeasuredNear432.restored_completed' depends on axioms: [propext, Quot.sound]
+'ActualMeasuredNear432.completed_restored' depends on axioms: [propext, Quot.sound]
