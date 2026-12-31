@@ -1,0 +1,9 @@
+# Actual current normalization and gap-free local re-entry
+
+The corrected earlier positive-residual source calibrates absolute currents and the marked trace constant. For the local force and contact expansions, the literal original Events and Approx permit identity initial local change; one need not use the gap-conditioned numerical Lift to derive those raw/local identities. Actual specialized events, complete higher measured contacts and all-arity residual compatibility remain to be checked. The explicit Step22 type audit identifies the same-regulator physical readings and charged reference binding that remain open. No blanket E gate completion, native replay, or score adjustment.
+
+- [E07-E08-direct-contact-dependency-and-identity-reentry.md](E07-E08-direct-contact-dependency-and-identity-reentry.md): U10 and Cold2 narrow accept §§4–5 identity initial choice. Higher actual specialized Event/Count/CPairs and #1559/#1566 source re-entry remain.
+- [active-local-low-arity-gap-free-contact-compatibility.md](active-local-low-arity-gap-free-contact-compatibility.md): U10 and Cold2 independent narrow acceptance §§1–4, actual b(F;0), signed double derivative, lowest local polynomial compatibility.
+- [E12-passive-deletion-two-generator-calibration.md](E12-passive-deletion-two-generator-calibration.md): U10 narrowly accepts §§1–3; §5 identity initial alternative and §6 fixed measured rank further source registration required.
+- [marked-TraceConstant-full-magnitude.md](marked-TraceConstant-full-magnitude.md): B1 independently accepts §§1,3,4 and exact numerical mark source under named corrected fixed-box local caps.
+- [Step22-doubled-target-source-and-reference-binding.md](Step22-doubled-target-source-and-reference-binding.md): D01 source/type audit; actual target same-regulator physical finite readings and canonical charged frame still unresolved. No claim of Step22 completion.
