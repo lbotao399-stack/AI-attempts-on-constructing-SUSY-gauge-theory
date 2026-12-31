@@ -203,6 +203,31 @@ open ChargeLimit.Physical
 #check ChargeLimit.Wedge.scalars
 #check ChargeLimit.Wedge.regular
 #check ChargeLimit.GNS.SpectralMoments.shear
+#check ChargeLimit.Reconstruction.controlled_iff
+#check ChargeLimit.Reconstruction.sample_iff
+#check ChargeLimit.Reconstruction.Realizes.unique
+#check ChargeLimit.Reconstruction.Realizes.momentum
+#check ChargeLimit.Reconstruction.envelope_iff
+#check ChargeLimit.Reconstruction.Envelope.regular
+#check ChargeLimit.Reconstruction.envelope_of_spectral
+#check ChargeLimit.Reconstruction.patch_zero
+#check ChargeLimit.Reconstruction.local_recovery
+#check ChargeLimit.Reconstruction.asymptotic_iff
+#check ChargeLimit.Reconstruction.Asymptotic.extract
+#check ChargeLimit.Reconstruction.sparse_iff
+#check ChargeLimit.Reconstruction.control_cofinal
+#check ChargeLimit.Reconstruction.Checks.extension
+#check ChargeLimit.Reconstruction.counted_bounds_iff
+#check ChargeLimit.Reconstruction.CountedBounds.extract
+#check ChargeLimit.Reconstruction.sampled_iff
+#check ChargeLimit.Reconstruction.Patch.formula
+#check ChargeLimit.Reconstruction.Patch.determines
+#check ChargeLimit.Reconstruction.Sampled.decoded_eq
+#check ChargeLimit.Reconstruction.sampled_bounded
+#check ChargeLimit.Reconstruction.charged_law_iff
+#check ChargeLimit.Reconstruction.Charges.construct
+#check ChargeLimit.Reconstruction.Sampled.construct
+#check ChargeLimit.Reconstruction.CountedBounds.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -389,6 +414,31 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Wedge.scalars
 #print axioms ChargeLimit.Wedge.regular
 #print axioms ChargeLimit.GNS.SpectralMoments.shear
+#print axioms ChargeLimit.Reconstruction.controlled_iff
+#print axioms ChargeLimit.Reconstruction.sample_iff
+#print axioms ChargeLimit.Reconstruction.Realizes.unique
+#print axioms ChargeLimit.Reconstruction.Realizes.momentum
+#print axioms ChargeLimit.Reconstruction.envelope_iff
+#print axioms ChargeLimit.Reconstruction.Envelope.regular
+#print axioms ChargeLimit.Reconstruction.envelope_of_spectral
+#print axioms ChargeLimit.Reconstruction.patch_zero
+#print axioms ChargeLimit.Reconstruction.local_recovery
+#print axioms ChargeLimit.Reconstruction.asymptotic_iff
+#print axioms ChargeLimit.Reconstruction.Asymptotic.extract
+#print axioms ChargeLimit.Reconstruction.sparse_iff
+#print axioms ChargeLimit.Reconstruction.control_cofinal
+#print axioms ChargeLimit.Reconstruction.Checks.extension
+#print axioms ChargeLimit.Reconstruction.counted_bounds_iff
+#print axioms ChargeLimit.Reconstruction.CountedBounds.extract
+#print axioms ChargeLimit.Reconstruction.sampled_iff
+#print axioms ChargeLimit.Reconstruction.Patch.formula
+#print axioms ChargeLimit.Reconstruction.Patch.determines
+#print axioms ChargeLimit.Reconstruction.Sampled.decoded_eq
+#print axioms ChargeLimit.Reconstruction.sampled_bounded
+#print axioms ChargeLimit.Reconstruction.charged_law_iff
+#print axioms ChargeLimit.Reconstruction.Charges.construct
+#print axioms ChargeLimit.Reconstruction.Sampled.construct
+#print axioms ChargeLimit.Reconstruction.CountedBounds.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -511,5 +561,11 @@ run_cmd do
   checkInput env `ChargeLimit.Ordered.WardLimit true
   checkInput env `ChargeLimit.Physical.LocalEquations
   checkInput env `ChargeLimit.Physical.Moment.Aggregate
+  checkInput env `ChargeLimit.Reconstruction.Envelope true
+  checkInput env `ChargeLimit.Reconstruction.Asymptotic true
+  checkInput env `ChargeLimit.Reconstruction.CountedBounds true
+  checkInput env `ChargeLimit.Reconstruction.Sampled true
+  checkInput env `ChargeLimit.Reconstruction.decoded true
+  checkInput env `ChargeLimit.Reconstruction.Charges true
 
 end ChargeLimitAudit

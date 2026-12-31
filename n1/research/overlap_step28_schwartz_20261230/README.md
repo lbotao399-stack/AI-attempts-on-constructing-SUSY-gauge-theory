@@ -5,6 +5,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 (GPT-6), proof development and checks. Independent scope review pending.
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
+[reconstruction from local measurements](RECONSTRUCTION.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
 [reproduction and attribution](VERIFY.md).
@@ -30,6 +31,9 @@ The deductive starting point depends on the work available upstream.
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
 | The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
+| Scaling with two countable sets of numerical bounds | [Reconstruction.counted_bounds_iff](ChargeLimit/CountedEnvelope.lean), [CountedBounds.extract](ChargeLimit/CountedEnvelope.lean) | Exact limsup estimate on all finite combinations and a subsequence with a tempered spectral continuation |
+| The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |
+| These sampled data, with local identities, projected bounds and countable Ward tests on decoded moments | [Reconstruction.charged_law_iff](ChargeLimit/DecodedLaw.lean), [Charges.construct](ChargeLimit/DecodedLaw.lean) | Exact criterion for a bounded charged law with a common triple. The separated tests give the article target |
 | Covariant local cyclic fields with the spectrum condition, as in `SectorBase` | [Wedge.scalars](ChargeLimit/VacuumScalars.lean) | Every translation-fixed vector is Poincaré invariant, even outside the field domain |
 | A theory with all Wightman clauses except vacuum uniqueness, with invariant vectors in the domain | [Physical.Unseparated.resolve](ChargeLimit/Resolution.lean) | Wightman sectors on word domains, with all polynomial identities, uniform compact tube bounds and exact averages |
 | An integrable probability mean of local scalar moment lists | [GNS.WordMean.ward_iff](ChargeLimit/WardMeans.lean), [GNS.Ward.Tests.spectral](ChargeLimit/WardCriterion.lean) | The aggregate and almost-everywhere Ward tests are equivalent, before imposing spectrum. They imply the forward spectrum |
@@ -69,6 +73,11 @@ The single-table routes `Ordered.SeparatedConstruction B` and
    These tests include Gram positivity for arbitrary finite linear combinations,
    covariance, locality, antisymmetry and the numerical forward-energy inequalities.
    The nonconstructive limit selectors in the definitions alone give none of these facts.
+   The [sampled route](RECONSTRUCTION.md) replaces convergence and regularity
+   in items 1 and 2 by countable upper bounds and local Cauchy tests. The
+   momentum bound is stronger than a bound on each compact panel. With
+   the [fixed-coefficient Ward tests](WARD.md) the spectral inequalities
+   follow from the local identities and these Ward tests.
 3. Supply one of two vacuum arguments.
    * For the finite version prove [RankAtMost](ChargeLimit/VacuumRank.lean)
      for some finite integer. This bounds the dimension modulo the closed
