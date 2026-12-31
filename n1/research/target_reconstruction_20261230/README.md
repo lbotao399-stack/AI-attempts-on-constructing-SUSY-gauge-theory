@@ -55,6 +55,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
 | `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | `TargetReconstruction/Energy.lean` |
 | `RootFromEnergyBounds` (`Statements/EnergyOnLattice.lean`), conditional | the target from `EnergyBoundInputs`: `OpenInputs` with the vacuum energy taken from the two partition functions of the lattice of `Paper.Target`; no estimate on the growth of the energy is asked | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyOnLattice.lean` |
+| `ReflectionFromComparison`; `RootFromRemaining`, conditional (`Statements/Remaining.lean`) | one list of what is left: the numbers `mix`, `ref`, the two partition functions, and the comparison with the auxiliary integral in place of the clauses `rotation`, `flux.vacuum`, `reflection` | none finished; the closed part of 5, 18 | `TargetReconstruction/Remaining.lean`, `Remaining/Positive.lean` |
 | `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
 | `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
@@ -570,3 +571,20 @@ The clause `positive` of `PeriodicLaws` needs a second integral that is reflecti
 Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
 
 Proved: `positiveFromTwo` (the two together give the clause `positive`, for an even number of sites at all large cutoffs), `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
+
+## `RemainingInputs`: one list of what is left
+
+```lean
+theorem TargetReconstruction.reflectionFromComparison : ReflectionFromComparison
+theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty RemainingInputs → Paper.SuperYangMills
+```
+
+`RemainingInputs` joins `OpenInputs`, `BareInputs`, `EnergyBoundInputs` and the reduction of reflection positivity in `Statements/Auxiliary.lean`. The header of `Statements/Remaining.lean` has a table of all clauses: in words, the kind, the step, the place in the notes, and what a proof of the clause must not use.
+
+* The root is **conditional**. It changes the form of the inputs; no estimate is proved, and no step is finished by it.
+* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of the root. Upstream has its parts in Lean.
+* `reflectionFromComparison` is closed. It is the argument of `positiveFromTwo` for the lattice fields made of raw labels.
+* The clause `comparison` asks that some auxiliary fields exist. As a statement of existence it may be no weaker than reflection positivity; its content is the comparison for the fields of the notes.
+* The conservation of the supercurrent is not replaced by the estimate of Step 25 (`ConservedFromBreaking`); the header gives the reasons.
+
+To compile: `compile.py` with the module name `TargetReconstruction.Remaining` after `OUT`; the paths as for `TurnDefect`.
