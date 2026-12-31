@@ -27,6 +27,8 @@ energy growth estimate. It uses analytic control on a larger disk
 and still requires the actual [selected programme](SectorGap/CorrectedWords.lean).
 [`conditional_of_grouped`](SectorGap/Application.lean) uses the same
 family with a different ordered prescription after selection.
+[`conditional_of_jets`](SectorGap/Application.lean) first fixes the
+ordinary scheme by a symmetric choice of classical representative.
 The [input inventory](closure.md) lists the estimates still needed.
 
 | Step | Result |
@@ -34,6 +36,7 @@ The [input inventory](closure.md) lists the estimates still needed.
 | Before selection | [Zero lists and simultaneous subtractions](zero-lists.md) replace a prescribed analytic normalization. [Two real ratios](ratio-windows.md) in each rational window characterize the bounded-deficit sign on the strip. |
 | Other family tests | [Finite centered moments](disk-moments.md), [signed current averages](current-sign.md) and [calibrated finite readings](finite-currents.md) give alternatives with different analytic inputs. |
 | Ordinary and ordered words | [Exact means and the quartic correction](quartic-order.md) give the full contact comparison through weight twelve. For [grouped derivative strings](grouped-derivatives.md), a single contact correction works at every weight. |
+| Ordinary scheme | [The symmetric lift](jet-representatives.md) provides grouped support for every classical label. Both tori retain all ordinary correlations through weight eleven. The estimates at higher weights must be supplied on the chosen scheme. |
 | Magnetic pair | [One signed moment list](short-moments.md) replaces the earlier separate absolute-error test with the same positive margin. |
 | Selected Hilbert space | [Closed charge products](closed-products.md) identify the joint second domain. Every nonzero real spinor charge has just the vacuum line as its kernel, before applying a gap theorem. |
 | Additional continuum call | [Inverse moments](inverse-moments.md) and [projected readings](projected-readings.md) give scalar and spectator tests on that same registry. |

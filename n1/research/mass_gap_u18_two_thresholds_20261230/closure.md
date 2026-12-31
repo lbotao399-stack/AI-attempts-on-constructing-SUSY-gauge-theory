@@ -38,6 +38,15 @@ Give the other large-torus estimates for the resulting ordered map.
 There is no implication here from estimates for one map to those
 for another.
 
+[`JetClaim`](SectorGap/Application.lean) chooses the ordinary map by
+the [symmetric lift](jet-representatives.md) of an input with the
+same quarter and time symmetries and plus normalization. Grouped
+support then follows by construction. All low words on both tori
+through weight eleven and the original magnetic pair test are
+preserved. Use `Remaining`, the other word estimates and the probes
+on the resulting programme. In particular this does not transport
+an arbitrary limit map across changes of representative.
+
 These are sufficient inputs for one implication. They need not all
 be supplied if another proof of the same physical statement exists.
 
@@ -151,7 +160,7 @@ They locate the relevant mathematics. They assign no credit.
 | U05–U06 | A single reconstruction through the pinned leaves, physical nonfreeness test, operator rank transfer and compact chart | Supply §1 for the actual limit, including one of the interaction tests and the sharp expansion bound |
 | U07–U09 | The new proof can consume the resulting ordered estimates directly | Does not prove the original high-complement, rough-field or opposite-Weyl bounds. Any route using them still has to prove them on the chosen history |
 | U10–U11 | [Sector selection](physical-sector.md), [distinct representations](phases.md), [real charges](supercharges.md), [sixteen closed products](closed-products.md), odd excitation and joint support | Actual sector construction and Ward data as in §1 |
-| U12–U13 | Half identities, [general coefficients through weight twelve](quartic-order.md), [grouped coefficients at all weights](grouped-derivatives.md) and the physical-circle consumption of the multiplet | Physical Ward identities, grouped support or higher contacts, field identification, anomaly and expansion estimates |
+| U12–U13 | Half identities, [general coefficients through weight twelve](quartic-order.md), [grouped coefficients at all weights](grouped-derivatives.md) and the physical-circle consumption of the multiplet | Physical Ward identities, high-weight estimates on the chosen scheme, field identification, anomaly and expansion estimates |
 | U14–U17 | Tracks the calibrated square from the periodic and magnetic calculation to the physical field and both signs | Covered pair, period, ring and nonvanishing estimates on one actual family. The original marked-mode estimates remain unpaid |
 | U18 | [Actual registry](registry.md), [original tagged application](tagged.md) with κ = 2, and both source thresholds | §1 and the original common physical sources. A specific prescribed subtraction requires a comparison. See §4 for the separate continuum theorem |
 | U19 | Single composed conditional theorem with a separate contract and a replay test | Prove the inputs, settle the physical identification and approved statement, complete the official unconditional replay and obtain independent acceptance |

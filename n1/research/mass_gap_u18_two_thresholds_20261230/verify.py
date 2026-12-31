@@ -520,6 +520,47 @@ LocalOrder.Wick.centered LocalOrder.Wick.correlations LocalOrder.Wick.positions
 LocalOrder.Wick.order_slot LocalOrder.Wick.order_row LocalOrder.Wick.hit_row
 LocalOrder.Wick.finite_lists LocalOrder.Wick.expand_raw LocalOrder.Wick.on_letters
 LocalOrder.Wick.spanning LocalOrder.Wick.remove_cons
+conditional_of_jets LocalOrder.Jets.axis_extent LocalOrder.Jets.axis_rows LocalOrder.Jets.refl_axis
+LocalOrder.Jets.quarter_axis LocalOrder.Jets.best_word LocalOrder.Jets.best_level
+LocalOrder.Jets.best_fixed LocalOrder.Jets.best_class LocalOrder.Jets.rotate_mul
+LocalOrder.Jets.Rotates.bracket LocalOrder.Jets.grade_bracket LocalOrder.Jets.stable_turn
+LocalOrder.Jets.best_turn LocalOrder.Jets.adjust_fixed LocalOrder.Jets.adjust_twice
+LocalOrder.Jets.adjust_plus LocalOrder.Jets.rotated_curv LocalOrder.Jets.rotated_covs
+LocalOrder.Jets.rotated_factor LocalOrder.Jets.rotated_value LocalOrder.Jets.turn_zero
+LocalOrder.Jets.frame_cross LocalOrder.Jets.rotated_pot LocalOrder.Jets.frame_partial
+LocalOrder.Jets.covs_add LocalOrder.Jets.cov_cross LocalOrder.Jets.cov_swap
+LocalOrder.Jets.canonical_perm LocalOrder.Jets.grade_mul LocalOrder.Jets.grade_grouped
+LocalOrder.Jets.LetterAction.word_image LocalOrder.Jets.LetterAction.level
+LocalOrder.Jets.LetterAction.slice LocalOrder.Jets.Stable.preimage LocalOrder.Jets.Stable.nearest
+LocalOrder.Jets.Stable.commute LocalOrder.Jets.slice_coeff LocalOrder.Jets.Reduction.raw
+LocalOrder.Jets.Reduction.polynomial LocalOrder.Jets.labels_grouped LocalOrder.Jets.low_coefficient
+LocalOrder.Jets.low_ren LocalOrder.Jets.low_smear LocalOrder.Jets.low_field LocalOrder.Jets.low_A
+LocalOrder.Jets.below_winding LocalOrder.Jets.low_order SiteMean.lift_start SiteMean.magnetic_field
+SiteMean.magnetic_corr SiteMean.magnetic_plus SiteMean.magnetic_pair SiteMean.magnetic_test
+LocalOrder.Jets.normalize_word LocalOrder.Jets.normalize_turn LocalOrder.Jets.normalize_value
+LocalOrder.Jets.normalize_class LocalOrder.Jets.normalize_fixed LocalOrder.Jets.unit_perp
+LocalOrder.Jets.LetterAction.isometric LocalOrder.Jets.LetterAction.stable
+LocalOrder.Jets.size_positive LocalOrder.Jets.pythagoras LocalOrder.Jets.strictly_best
+LocalOrder.Jets.orientation LocalOrder.Jets.orient_turn LocalOrder.Jets.pair_words
+LocalOrder.Jets.definite LocalOrder.Jets.slice_finite LocalOrder.Jets.partial_cross
+LocalOrder.Jets.partial_swap LocalOrder.Jets.jacobi SiteMean.lift_setup SiteMean.lift_support
+SiteMean.lift_grouped SiteMean.of_lift LocalOrder.Jets.onto LocalOrder.Jets.solve
+LocalOrder.Jets.Nearest.unique LocalOrder.Jets.nearest_word LocalOrder.Jets.orient_value
+LocalOrder.Jets.bracket_value LocalOrder.Jets.Represents.gauge_act LocalOrder.Jets.spin_standard
+LocalOrder.Jets.Reduction.bound LocalOrder.Jets.Reduction.representative
+LocalOrder.Jets.Reduction.all_rows LocalOrder.Jets.Reduction.support
+LocalOrder.Jets.Reduction.equality LocalOrder.Jets.Reduction.contact LocalOrder.Jets.adjust_quarter
+LocalOrder.Jets.adjust_time LocalOrder.Jets.adjusted_covariant LocalOrder.Jets.adjust_sub
+LocalOrder.Jets.adjust_massless LocalOrder.Jets.adjusted_support LocalOrder.Jets.differentiate_act
+LocalOrder.Jets.distribute LocalOrder.Jets.exchange_spin LocalOrder.Jets.permutation
+LocalOrder.Jets.spin_all LocalOrder.Jets.atom_pair LocalOrder.Jets.color_rows
+LocalOrder.Jets.spin_rows LocalOrder.Jets.spin_mixed LocalOrder.Jets.grouped_iff
+LocalOrder.Jets.reversed LocalOrder.Jets.common_map LocalOrder.Jets.renamed
+LocalOrder.Jets.short_pair LocalOrder.Jets.grouped_small LocalOrder.Jets.best_low
+LocalOrder.Jets.best_plus LocalOrder.Jets.reflected_rows LocalOrder.Jets.spin_adj
+LocalOrder.Jets.quarter_rows LocalOrder.Jets.stable_refl LocalOrder.Jets.stable_quarter
+LocalOrder.Jets.best_refl LocalOrder.Jets.best_quarter LocalOrder.Jets.join_factor
+LocalOrder.Jets.join_pair LocalOrder.Jets.tensor
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
@@ -729,6 +770,25 @@ def independent_source():
            changed.replace("CorrectedTests", "GroupedTests").replace("repaired X", "grouped X")
            == selected, "grouped derivative alternative changes another estimate or the outcome")
     print("PASS all-weight prescription retains both selections and all non-contact inputs.", flush=True)
+    jets = app.split("def JetClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    lift = (HERE / "SectorGap/JetProgramme.lean").read_text()
+    setup = (HERE / "SectorGap/MeanPrescription.lean").read_text()
+    start = setup.split("structure Setup ", 1)[1].split("\n\n")[0]
+    base = lift.split("structure LiftSetup ", 1)[1].split("\n\n")[0]
+    rest = lift.split("structure LiftTests ", 1)[1].split("\n\n")[0]
+    selected_lift = lift.split("def Lifted : Prop :=\n", 1)[1].split("\n\n")[0]
+    expected = start.replace("  plus : LatticeDag.Xi.PlusExact X V",
+        "  uses : P.R = adjust R\n  plus : ∀ i N, R.ren i N V = Finsupp.single [] "
+        "((X.Z i N : ℂ) • LatticeGap.Xi.plusRaw)")
+    ensure(grouped.replace("SiteMean.Grouped X", "SiteMean.Lifted X") == jets and
+           "(R : Renormalization P.tr) " + expected
+           .replace("QuarterCovariant P.R", "QuarterCovariant R")
+           .replace("TimeFlip P.R", "TimeFlip R") == base and
+           tests.replace("  support : LocalOrder.Wick.Support (zeroRen X) OneMap.homogeneous\n", "") == rest and
+           selected.replace("∃ (op :", "∃ (R : Renormalization P.tr) (op :")
+           .replace("Setup X n V", "LiftSetup X R n V").replace("GroupedTests", "LiftTests")
+           == selected_lift, "symmetric representative changes other data or the conclusion")
+    print("PASS jet replacement fixes the input map before the same remaining tests.", flush=True)
     reg = (HERE / "SectorGap/Registered.lean").read_text()
     proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
     old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
@@ -1242,7 +1302,7 @@ DEPENDENCY_REPORTS = (
     "physical charge representation", "moment application", "simultaneous lower bound",
     "zero-list application", "calibrated application", "strip application",
     "finite cutoff application", "ordinary application", "quartic correction",
-    "grouped derivatives", "rational windows", "projected comparison",
+    "grouped derivatives", "jet representatives", "rational windows", "projected comparison",
 )
 
 
@@ -1386,7 +1446,7 @@ def main():
                      "check_flux.py", "check_inverse.py", "check_short.py",
                      "check_products.py", "check_disk.py", "check_zeros.py",
                      "check_calibrated.py", "check_projected.py", "check_cells.py",
-                     "check_contacts.py", "check_windows.py"):
+                     "check_contacts.py", "check_jets.py", "check_windows.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")

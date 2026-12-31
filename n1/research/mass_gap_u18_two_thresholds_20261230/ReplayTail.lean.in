@@ -458,6 +458,43 @@ def checkGrouped (s : Loaded) (extra : List Name) : IO Unit := do
     if proof.contains n then refuse s!"unwanted dependency in all-weight proof {n}"
   IO.println s!"grouped derivatives: {tests.size} selected input constants, {proof.size} in proof"
 
+def checkJets (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_jets
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.JetClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong jet application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Lifted]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.LocalOrder.Jets.adjust, `SectorGap.LocalOrder.Jets.best,
+      `SectorGap.SiteMean.grouped, `SectorGap.MomentTest.Single, `SectorGap.Remaining] do
+    unless tests.contains n do refuse s!"missing jet input {n}"
+  for n in [`SectorGap.LocalOrder.Wick.Support, `LatticeDag.Ordered.ContactIsLower,
+      `SectorGap.SiteMean.GroupedTests, `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"jet input assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.LocalOrder.Jets.partial_swap, `SectorGap.LocalOrder.Jets.cov_swap,
+      `SectorGap.LocalOrder.Jets.exchange_spin, `SectorGap.LocalOrder.Jets.spin_all,
+      `SectorGap.LocalOrder.Jets.normalize_value, `SectorGap.LocalOrder.Jets.nearest_word,
+      `SectorGap.LocalOrder.Jets.onto, `SectorGap.LocalOrder.Jets.best_class,
+      `SectorGap.LocalOrder.Jets.Stable.commute, `SectorGap.LocalOrder.Jets.turn_zero,
+      `SectorGap.LocalOrder.Jets.best_turn, `SectorGap.LocalOrder.Jets.best_refl,
+      `SectorGap.LocalOrder.Jets.best_quarter, `SectorGap.LocalOrder.Jets.best_plus,
+      `SectorGap.LocalOrder.Jets.Reduction.bound, `SectorGap.LocalOrder.Jets.adjusted_support,
+      `SectorGap.SiteMean.lift_setup, `SectorGap.SiteMean.lift_support,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.SiteMean.of_lift,
+      `SectorGap.RatioTest.choose, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing jet step {n}"
+  for n in [`SectorGap.conditional_of_grouped, `SectorGap.conditional_of_ratios,
+      `SectorGap.LocalOrder.Quartic.residual_iff, `LatticeDag.Energy.EnergyGrowth] do
+    if proof.contains n then refuse s!"unwanted jet dependency {n}"
+  for n in [`SectorGap.LocalOrder.Jets.labels_grouped, `SectorGap.LocalOrder.Jets.strictly_best,
+      `SectorGap.LocalOrder.Jets.low_A, `SectorGap.LocalOrder.Jets.low_order,
+      `SectorGap.SiteMean.magnetic_corr, `SectorGap.SiteMean.magnetic_pair,
+      `SectorGap.SiteMean.magnetic_test] do
+    unless extra.contains n do refuse s!"jet result outside replay {n}"
+  IO.println s!"jet representatives: {tests.size} selected input constants, {proof.size} in proof"
+
 def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
   let target := `SectorGap.conditional_of_ratios
   let panel := `SectorGap.conditional_of_panels
@@ -745,6 +782,7 @@ def main (args : List String) : IO UInt32 := do
   checkOrdinary s extra
   checkCorrection s extra
   checkGrouped s extra
+  checkJets s extra
   checkWindows s extra
   checkProjected s extra
   let all ← closure s.info (target :: (literals ++ extra))

@@ -11,6 +11,7 @@ import SectorGap.CutoffFamily
 import SectorGap.ProjectedReadings
 import SectorGap.CorrectedWords
 import SectorGap.BlockProgramme
+import SectorGap.JetMagnetic
 import SectorGap.PlainFamily
 import SectorGap.WindowFamily
 
@@ -552,6 +553,20 @@ def GroupedClaim : Prop :=
         ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Grouped X) →
     Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
 
+/-- Choose the symmetric grouped representatives on the selected
+trajectory. The large-torus, magnetic and continuum tests are on
+this choice. The contact comparison is a consequence. -/
+def JetClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Lifted X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
 private theorem ratio_transfer
     (W : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop)
     (supply : ∀ {P : Programme} (X : LatticeGap.Xi.Auxiliary P) {j l : ℕ},
@@ -589,6 +604,9 @@ theorem conditional_of_ratios : RatioClaim :=
 theorem conditional_of_grouped : GroupedClaim :=
   ratio_transfer (fun X => SiteMean.Grouped X) (fun X _ _ => SiteMean.of_grouped X)
 
+theorem conditional_of_jets : JetClaim :=
+  ratio_transfer (fun X => SiteMean.Lifted X) (fun X _ _ => SiteMean.of_lift X)
+
 /-- Optional relative panels are interchangeable with raw pairs. -/
 def PanelClaim : Prop :=
   ∀ (s : BareRunning.Schedule), RatioTest.WithPanels s →
@@ -610,6 +628,7 @@ end SectorGap
 #print axioms SectorGap.data_on_selection
 #print axioms SectorGap.conditional_of_ratios
 #print axioms SectorGap.conditional_of_grouped
+#print axioms SectorGap.conditional_of_jets
 #print axioms SectorGap.conditional_of_panels
 
 #print axioms SectorGap.conditional_of_corrected

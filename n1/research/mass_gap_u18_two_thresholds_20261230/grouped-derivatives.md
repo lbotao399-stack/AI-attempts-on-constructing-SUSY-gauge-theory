@@ -107,9 +107,9 @@ residual high-weight contact estimate by `Support` and uses the
 corrected ordered map and its own means throughout. The remaining
 conditions include the filled-cell, reflection, many-field, rotation,
 flux and Ward estimates for this prescription. The ordinary map must
-still fit the selected drive. The support condition is a criterion
-for constructing such a map. It has not been established for the
-interacting programme.
+still fit the selected drive. The [symmetric lift](jet-representatives.md)
+gives an ordinary scheme with this support for every classical
+coefficient, with the other physical estimates still to prove on it.
 
 [Finite checks](check_contacts.py) compare 1,578 matrix entries using
 integer arithmetic, including all 24 axis orders and a one-axis walk
