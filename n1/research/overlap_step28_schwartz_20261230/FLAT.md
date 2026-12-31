@@ -13,7 +13,7 @@ selected by [`Sources.resolved`](ChargeLimit/SelectedFlux.lean), use
 the `Measured` and zero-flux clauses on that very sequence.
 
 The argument follows the geometry of
-[the 26 December cone note, `2](../overlap_adjoint_20261205/overlap_forward_cone_dec26.md).
+[the 26 December cone note, section 2](../overlap_adjoint_20261205/overlap_forward_cone_dec26.md).
 The estimates below use the Hankel differences of the
 [local sign proof](SIGN.md) for both the current and the odd word.
 There is no input of a forward cone, spectral representation,

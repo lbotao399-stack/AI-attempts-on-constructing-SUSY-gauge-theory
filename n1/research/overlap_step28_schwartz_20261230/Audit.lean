@@ -594,6 +594,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Flat.TestedWord.thin
 #check ChargeLimit.Flat.TestedWord.vanish
 #check ChargeLimit.Flat.Components.vanish
+#check ChargeLimit.Heat.Jets.Motion.sym_time
+#check ChargeLimit.Heat.Jets.Motion.sym_space
+#check ChargeLimit.Heat.Jets.Motion.from_flux
+#check ChargeLimit.Heat.Jets.Motion.square
+#check ChargeLimit.Heat.Jets.Motion.iterate
+#check ChargeLimit.Heat.Jets.Motion.estimate
+#check ChargeLimit.Heat.Jets.Motion.factorial
+#check ChargeLimit.Heat.Jets.expansion
+#check ChargeLimit.Heat.Jets.analytic
+#check ChargeLimit.Heat.Jets.identity
+#check ChargeLimit.Heat.Jets.Motion.right
+#check ChargeLimit.Heat.Jets.Motion.left
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1171,6 +1183,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Flat.TestedWord.thin
 #print axioms ChargeLimit.Flat.TestedWord.vanish
 #print axioms ChargeLimit.Flat.Components.vanish
+#print axioms ChargeLimit.Heat.Jets.Motion.sym_time
+#print axioms ChargeLimit.Heat.Jets.Motion.sym_space
+#print axioms ChargeLimit.Heat.Jets.Motion.from_flux
+#print axioms ChargeLimit.Heat.Jets.Motion.square
+#print axioms ChargeLimit.Heat.Jets.Motion.iterate
+#print axioms ChargeLimit.Heat.Jets.Motion.estimate
+#print axioms ChargeLimit.Heat.Jets.Motion.factorial
+#print axioms ChargeLimit.Heat.Jets.expansion
+#print axioms ChargeLimit.Heat.Jets.analytic
+#print axioms ChargeLimit.Heat.Jets.identity
+#print axioms ChargeLimit.Heat.Jets.Motion.right
+#print axioms ChargeLimit.Heat.Jets.Motion.left
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1433,5 +1457,10 @@ run_cmd do
   checkInput env `ChargeLimit.Flat.Thin true
   checkInput env `ChargeLimit.Flat.TestedWord true
   checkInput env `ChargeLimit.Flat.Components true
+  checkInput env `ChargeLimit.Heat.Jets.Motion true
+  checkInput env `ChargeLimit.Heat.Jets.Stable true
+  checkInput env `ChargeLimit.Heat.Jets.Positive true
+  checkInput env `ChargeLimit.Heat.Jets.Dominates true
+  checkInput env `ChargeLimit.Heat.Jets.Bound true
 
 end ChargeLimitAudit

@@ -107,8 +107,8 @@ the constants. No endpoint estimate of order $R^{-2}$ is claimed.
 ## Relationship to the construction
 
 The flux sign and conventions come from the
-[25 December sign note, ``4–5](../overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md).
-The [31 December fixed-cell note, `4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28cf33f0645d5dea7a336dcec5fc312a821a4e65/n1/research/native_referee_source_packet236_20261231/actual-bounded-deficit-fixed-cell-RP-sign.md)
+[25 December sign note, sections 4–5](../overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md).
+The [31 December fixed-cell note, section 4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/28cf33f0645d5dea7a336dcec5fc312a821a4e65/n1/research/native_referee_source_packet236_20261231/actual-bounded-deficit-fixed-cell-RP-sign.md)
 already gives a midpoint proof of monotonicity before the spectrum
 condition. The argument here iterates on translated row differences
 and extrapolates directly from positive time. This changes the

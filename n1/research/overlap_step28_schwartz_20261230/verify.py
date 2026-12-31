@@ -234,6 +234,11 @@ INPUTS = (
     "ChargeLimit.Flat.Thin",
     "ChargeLimit.Flat.TestedWord",
     "ChargeLimit.Flat.Components",
+    "ChargeLimit.Heat.Jets.Motion",
+    "ChargeLimit.Heat.Jets.Stable",
+    "ChargeLimit.Heat.Jets.Positive",
+    "ChargeLimit.Heat.Jets.Dominates",
+    "ChargeLimit.Heat.Jets.Bound",
 )
 
 
