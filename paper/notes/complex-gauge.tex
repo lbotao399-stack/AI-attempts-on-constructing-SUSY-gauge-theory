@@ -1,0 +1,53 @@
+\paragraph{Complex coupling in the relative gauge block.}
+Fix the real coarse field $V$ in a uniform weak-curvature region and use the stationary relative coordinates $\xi=A-A_*(V)$. Let $H=S_{AA}(A_*,V)$ and $C=H^{-1}$. The Hessian has uniform upper and lower spectral bounds; the kernel $C$ has exponentially summable rows. We now take a complex inverse coupling $z$ in the sector
+\[
+ \frac y2\le \operatorname{Re}z\le 2y,\qquad |z|\le 3y
+\]
+with $y$ sufficiently large, and fix a threshold $\eta=y^{-1/2}S_y$, where $y\eta^2\to\infty$ and $y\eta^3\to0$. Up to the constant Wilson factor, the actual induced density is
+\[
+ \rho_z(V)=e^{-zS_*}J(A_*)\det\left(\frac{zH}{2\pi}\right)^{-1/2}
+                    Z_{\mathrm{rel}}(z,V).
+\]
+Here the branch of the Gaussian determinant is fixed by positive real $z$.
+
+\medskip
+\noindent\textbf{Proposition.}
+The relative factor has a zero-free analytic logarithm on the interior of this sector, uniformly in the periodic lattice volume. Its connected expansion is absolutely summable with a positive exponential weight in the size of a connected fine-coordinate cover. The coarse links are held real and weak throughout.
+
+\emph{Proof.}
+Write
+$S=S_*+\frac12\xi^TH\xi+\sum_p R_p(\xi)$,
+where each $R_p$ vanishes to third order. Call a link bad if $|\xi_e|>\eta$ and split the set of bad links into connected components at a fixed range. For each component $B$ choose a fixed-width buffer containing all plaquettes which touch it. Distinct components are sufficiently separated for their buffers to be disjoint. The true bad activity is a product of the bad indicators, mandatory good buffer indicators, chart guards, the actual cutoff and action ratios on the touching plaquettes, and the Haar ratios on the bad links. Outside the union of the true components and their mandatory buffers the good predicate is $1-\mathbf1_{\mathrm{bad}}$ and is expanded as a signed auxiliary activity. At every plaquette insert the factor
+$1+\mathbf1_{\mathrm{all\ good}}(e^{-zR_p}-1)$; at every link insert the analogous good Haar factor. On a true bad component the touching good ratios equal one, since their nonconstant terms vanish. This is a pointwise exact finite expansion of the actual density.
+
+Good nonconstant activities have size $O(y\eta^3)$ for the plaquettes and $O(\eta)$ for the Haar factors. To control a true bad activity, hold its buffer variables fixed and extend the remaining variables by the harmonic minimizer for $H$. Only the good boundary variables enter the equation for this extension. Exponential row bounds for the principal inverse give $|\xi_{\mathrm{ext}}|\le C\eta$ on the extension. Thus all actual bad touching plaquettes remain admitted, while the others lie in the plateau. The relative Wilson Hessian bound, applied to this full admitted configuration, gives
+\[
+ \tfrac12\xi_I^T H_{I,\mathrm{eff}}\xi_I+
+               \sum_{p\text{ touching }B}R_p(\xi_I)
+  \ \ge\ c|\xi_I|^2.
+\]
+Here $H_{I,\mathrm{eff}}=(C_{II})^{-1}$ is the exact Schur precision of the Gaussian marginal on the selected support $I$. In deriving the inequality the omitted cubic remainders on good plaquettes are absorbed by the positive quadratic margin. Therefore each true bad link supplies a factor $e^{-cy\eta^2}$, with a Gaussian norm reserve for further integrations.
+
+Additional auxiliary exclusion sites are estimated by the same Gaussian marginal completed square. Its harmonic mean decays away from the true support, so distant auxiliary bad sites also give $e^{-cy\eta^2}$. The number of near auxiliary sites is at most a constant times the number of true bad links, and is paid by reducing the true bad exponent. Thus the absolute activity estimate costs only a constant to the power of the selected support size, not a ratio of extensive partition functions.
+
+Merge nearby selected elementary supports into a single polymer. A connected selection with $m$ elementary labels has support size at most $Cm$ and at most $C^m$ anchored possibilities in the bounded-degree merger graph. Thus its weighted root sum is small. Distinct merged supports have a fixed large separation, so their covariance off-block row norm is arbitrarily small by exponential decay of $C$. Interpolating inter-polymer covariance blocks from zero to their actual value preserves positive precision and the reserved coercive margin. The Gaussian forest identity then expands the expectation into forests whose connected components are trees. Its covariance derivatives act on the Gaussian density $g$, not on the cutoff:
+\[
+ \partial_{x_{ij}}g=\frac1z\sum_{u\in I_i,\,v\in I_j}
+                   C_{uv}\partial_u\partial_v g .
+\]
+For a tree with $r$ edges let $\alpha_u$ count the derivative endpoints at coordinate $u$. Cauchy estimates in the complex shift of that coordinate, with radius $\sqrt{\alpha_u/y}$ for $\alpha_u>0$, and the Gaussian reserve give the cost
+\[
+ C^r y^r\prod_u\sqrt{\alpha_u!}.
+\]
+The factors $z^{-r}$ cancel $y^r$. In the rooted tree sum, assigning $m$ children to a coordinate with one parent endpoint costs
+$\sqrt{(m+1)!}/m!$, not a global factorial. The corresponding generating series is bounded by $e^{Cq}$ for small endpoint hit weight $q$. The exponentially summable covariance joins, and the spare activity support weight, therefore close the rooted tree recursion.
+
+Each Gaussian tree component is now a decorated polymer. If $a_Q(z)$ is its activity and $\operatorname{cover}(Q)$ is its connected cover, the resulting root estimate has the form
+\[
+ \sup_e\sum_{Q:e\in\operatorname{cover}(Q)}
+              |a_Q(z)|e^{h|\operatorname{cover}(Q)|}\le C\epsilon_y,
+ \qquad \epsilon_y\longrightarrow0.
+\]
+The hard-core connected graph coefficient is bounded by its spanning-tree sum (partition connected graphs by their ordered minimal spanning tree and sum the extra edge signs). This gives absolute convergence of the logarithm, with a spare activity weight. Indeed, multiplying all activities by an auxiliary scalar $\lambda$ gives a convergent connected logarithm on a disc containing $\lambda=1$. Its exponential equals the original finite compatible gas near $\lambda=0$ by the generating-function identity, hence throughout the disc by analyticity. At $\lambda=1$ the actual $Z_{\mathrm{rel}}$ is nonzero.
+
+The estimates are local in the selected supports; all volume dependence is in the explicit Gaussian and stationary factor and the sum of rooted connected terms. The construction is therefore uniform in volume. \qed
