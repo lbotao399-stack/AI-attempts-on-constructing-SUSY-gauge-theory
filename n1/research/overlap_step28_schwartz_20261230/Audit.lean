@@ -422,6 +422,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Model.bound_iff
 #check ChargeLimit.Heat.Model.lift_restrict
 #check ChargeLimit.Heat.Model.restrict_lift
+#check ChargeLimit.Heat.Nondegenerate.estimate
+#check ChargeLimit.Heat.Nondegenerate.rep
+#check ChargeLimit.Heat.Nondegenerate.forward
+#check ChargeLimit.Heat.Nondegenerate.fixed
+#check ChargeLimit.Heat.nondegenerate_iff
+#check ChargeLimit.Heat.Comparisons.test_iff
+#check ChargeLimit.Heat.Nondegenerate.difference
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -827,6 +834,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Model.bound_iff
 #print axioms ChargeLimit.Heat.Model.lift_restrict
 #print axioms ChargeLimit.Heat.Model.restrict_lift
+#print axioms ChargeLimit.Heat.Nondegenerate.estimate
+#print axioms ChargeLimit.Heat.Nondegenerate.rep
+#print axioms ChargeLimit.Heat.Nondegenerate.forward
+#print axioms ChargeLimit.Heat.Nondegenerate.fixed
+#print axioms ChargeLimit.Heat.nondegenerate_iff
+#print axioms ChargeLimit.Heat.Comparisons.test_iff
+#print axioms ChargeLimit.Heat.Nondegenerate.difference
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1009,5 +1023,7 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Sharp true
   checkInput env `ChargeLimit.Heat.Reversal true
   checkInput env `ChargeLimit.Heat.Model true
+  checkInput env `ChargeLimit.Heat.Nondegenerate true
+  checkInput env `ChargeLimit.Heat.Difference true
 
 end ChargeLimitAudit

@@ -93,3 +93,31 @@ a given representation. A construction starting with a lattice carrier still
 has to establish the required spectrum or its equivalent tests on that
 carrier. Sharp-time form estimates, comparison with the signed limits, and
 the Ward and short-distance tests are separate inputs.
+
+## When only the heat action is given
+
+Even the real representation can be reconstructed. A flow is
+[nondegenerate](ChargeLimit/EdgeLimit.lean) if every vector returns to itself
+as the pure heat tends to zero. For such a flow the front operators acting on
+one fixed vector form a Cauchy family uniformly in the real displacement. To
+compare two heights use their sum as a common third height and contract the
+two errors. [The boundary maps](ChargeLimit/EdgeGroup.lean) obey the group
+law. They are contractions with contractive inverses, hence unitary. Uniform
+convergence on each vector gives strong continuity. The spectrum, the
+adjoint rule and the fixed-space identity now follow from the preceding
+theorems. Strong recovery is also necessary for such a real boundary.
+
+For spatial displacement $a$ write $J(t,a)=K(i t e_0+a)$.
+Every nondegenerate flow satisfies the [finite-difference
+test](ChargeLimit/EdgeDifference.lean)
+\[
+ \|J(t,a)v-J(t,0)v\|\le\|v-J(t,0)v\|\qquad(t>0,\ |a|\le t).
+\]
+The scalar inequality uses
+$|e^{-i\mathbf p\cdot a}-1|\le |\mathbf p|\,|a|\le t p_0\le e^{t p_0}-1$.
+The passage to vector norms is [an exact
+equivalence](ChargeLimit/CharacterTest.lean) for a faithfully represented
+commutative C*-algebra. One direction factors the difference of the squared
+moduli by [a continuous square root](ChargeLimit/CharacterOrder.lean).
+The other tests the quadratic form of the operator difference against
+characters. Neither direction presupposes diagonalizable operators.

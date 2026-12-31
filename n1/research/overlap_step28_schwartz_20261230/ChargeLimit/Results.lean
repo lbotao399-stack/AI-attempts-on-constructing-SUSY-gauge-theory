@@ -49,6 +49,8 @@ import ChargeLimit.CarrierTests
 import ChargeLimit.FlowApproximation
 import ChargeLimit.FlowConverse
 import ChargeLimit.SharpRestriction
+import ChargeLimit.EdgeDifference
+import ChargeLimit.CharacterTest
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

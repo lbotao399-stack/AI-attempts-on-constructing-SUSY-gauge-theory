@@ -154,6 +154,8 @@ INPUTS = (
     "ChargeLimit.Heat.Sharp",
     "ChargeLimit.Heat.Reversal",
     "ChargeLimit.Heat.Model",
+    "ChargeLimit.Heat.Nondegenerate",
+    "ChargeLimit.Heat.Difference",
 )
 
 
