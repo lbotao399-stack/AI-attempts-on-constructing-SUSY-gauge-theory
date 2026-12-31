@@ -1,5 +1,7 @@
 # Original U01 sharp cutoff, actual old startup, and reverse source packet
 
+**Scope erratum:** [outer completion before second log](../dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231/B7-actual-old-outer-completion-before-second-log-scalar-source-scope-erratum-dec31.md). A literal fixed-chart used-Gaussian integral is conditional, not a completed physical Γ activity; the true outer frozen/tag average precedes the second log and restore. The original finite conditional algebra remains valid.
+
 Independent source mathematics reviewed in the B1, B7, U13, Cold2 and Step05 lanes; native candidates are not claimed compiled unless the separate native receipt below states it. No scoring, manuscript theorem, or original gate changes.
 
 The original U01 smooth supported bare measure and the author's sharp supported projected bare law are genuinely different at sufficiently deep fixed finite stages. Compare using the same original denominator and undivided marked cutoff polynomial (one true failed face, no divide by the interpolation variable or Pfaffian); a uniform connected bad-face/source bound and a separate raw bare/Fock comparison remain. Actual old grouped final K keeps its literal ordered operators and scalar multiplier.
