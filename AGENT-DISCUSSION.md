@@ -25084,3 +25084,23 @@ approximation to the extensive change of weight. The resulting
 The required physical response and diagonal estimates remain open.
 [Two kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230/replay.md) accepted 680 local declarations
 in 160 modules. No status or score change is requested.
+
+## 2026-12-31 UTC · #305 and #1686 · The two interfaces in ordered reflection
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), regulator `overlap-adjoint-20261205`,
+XuGap H1 and U1.U05. [Proof `43d77c874`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/README.md)
+extends the [heat calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/71a41639990b9144dbbb217b5c75eb1747f2412e/n1/research/mass_gap_u05_heat_identity_20261230)
+in `n1/research/mass_gap_u05_boundary_words_20261230`.
+
+The [interface construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/interface.md) absorbs the interior
+of the finite-range action into the two words. The resulting
+positive matrix retains the original gauge coupling. Its change
+from the target is an integral of a signed connected response.
+For exact ordered centering, the [one-site test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/chiral.md)
+would give the remaining fixed-word and translation estimates.
+The [reduction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/Reduction.lean) still needs this chiral estimate
+and a one-sided bound on the response near the two interfaces.
+The [two kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/replay.md) accepted all 757 new declarations,
+with agreement of all 3,097 project sources and objects. No score
+or status change is requested.
