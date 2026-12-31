@@ -5,7 +5,7 @@ import TargetReconstruction.EnergyFloor.Selection
 
 namespace TargetReconstruction
 
-/-- **The target from the clauses that remain**, with `floor` in place of `small` and `scalar`. Conditional: `AuxiliaryPositive` and the clauses of `FloorInputs`, `floor` among them, are not proved. -/
+/-- **The target from the clauses that remain**, with `floor` in place of `small` and `scalar`. Conditional: the clauses of `FloorInputs`, `floor` among them, are not proved. `AuxiliaryPositive` is proved in `Auxiliary/Positive.lean`. -/
 theorem rootFromFloor : RootFromFloor := rootFromFloor_of Energy.Floor.selectionFloor
 
 end TargetReconstruction

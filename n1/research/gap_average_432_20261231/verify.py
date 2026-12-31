@@ -26,6 +26,7 @@ import GapAverage.Products
 import GapAverage.Floor
 import GapAverage.Real
 import GapAverage.Family
+import GapAverage.OneInputs
 import TargetReconstruction.Auxiliary.Root
 import TargetReconstruction.Auxiliary.Words
 import TargetReconstruction.Twisted.Positive
@@ -35,6 +36,7 @@ import TargetReconstruction.Recursion.Solution
 import TargetReconstruction.EnergyFloor
 import TargetReconstruction.EnergyReal
 import TargetReconstruction.EnergyFamily
+import TargetReconstruction.OneInputs
 universe u
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
@@ -49,6 +51,8 @@ example : GapAverage.GapFromFloor := GapAverage.gapFromFloor
 example : GapAverage.GapFromReal := GapAverage.gapFromReal
 example : Nonempty (TargetReconstruction.RealInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_real
 example : Nonempty (TargetReconstruction.FamilyInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_family
+example : GapAverage.GapFromOne := GapAverage.gapFromOne
+example : Nonempty (TargetReconstruction.OneInputs fun a => a.Products ∧ a.Gap) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_one
 example : TargetReconstruction.AuxiliaryPositive := TargetReconstruction.Step05.auxiliaryPositive
 example : Nonempty TargetReconstruction.RemainingInputs → Paper.SuperYangMills := TargetReconstruction.superYangMills_of_remaining
 example : TargetReconstruction.WordsFromFields := TargetReconstruction.wordsFromFields
@@ -69,16 +73,20 @@ example : TargetReconstruction.Energy.SelectionFamily := TargetReconstruction.En
 example : TargetReconstruction.FamilyAsksNoMore := TargetReconstruction.familyAsksNoMore
 example : TargetReconstruction.RootFromFamily := TargetReconstruction.rootFromFamily
 example : Nonempty (TargetReconstruction.FamilyInputs fun a => a.Products) → Paper.SuperYangMills := TargetReconstruction.superYangMills_of_family
+example : TargetReconstruction.RootFromOne := TargetReconstruction.rootFromOne
+example : TargetReconstruction.OneAsksNoMore := TargetReconstruction.oneAsksNoMore
+example : Nonempty (TargetReconstruction.OneInputs fun a => a.Products) → Paper.SuperYangMills := TargetReconstruction.superYangMills_of_one
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
             "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts",
             "GapAverage.gapFromFloor", "GapAverage.gapFromReal", "GapAverage.superYangMillsWithGap_of_real",
-            "GapAverage.superYangMillsWithGap_of_family",
+            "GapAverage.superYangMillsWithGap_of_family", "GapAverage.gapFromOne", "GapAverage.superYangMillsWithGap_of_one",
             *("TargetReconstruction." + x for x in (
                 "Step05.auxiliaryPositive", "superYangMills_of_remaining", "wordsFromFields", "reflectionFromWords", "auxiliaryTwist",
                 "Energy.twistFromTwo", "Recursion.exactStep", "Recursion.recursionExists", "Recursion.sourceRecursion",
                 "Energy.Floor.selectionFloor", "rootFromFloor", "Energy.selectionReal", "Energy.quotientSmooth", "realAsksNoMore", "rootFromReal",
-                "superYangMills_of_real", "Energy.selectionFamily", "familyAsksNoMore", "rootFromFamily", "superYangMills_of_family"))]
+                "superYangMills_of_real", "Energy.selectionFamily", "familyAsksNoMore", "rootFromFamily", "superYangMills_of_family",
+                "rootFromOne", "oneAsksNoMore", "superYangMills_of_one"))]
 
 
 def fail(text):
