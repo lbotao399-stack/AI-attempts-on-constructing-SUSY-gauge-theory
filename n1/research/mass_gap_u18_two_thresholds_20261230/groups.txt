@@ -186,28 +186,30 @@ SchwartzKernel.Basic SchwartzKernel.Wave SchwartzKernel.Atom SchwartzKernel.Comp
 SchwartzKernel.Jets SchwartzKernel.Integral SchwartzKernel.Reproduce SchwartzKernel.Local
 LatticeDag.Shift LatticeDag.Seam LatticeDag.Chessboard LatticeDag.Scalar LatticeDag.Checks.FieldsModel LatticeDag.Checks.BoundsModel LatticeDag.Checks.CanonicalSize
 LatticeDag.Ordered.Bridge LatticeDag.Ordered.Mean LatticeDag.Ordered.Large
-Recon.Stmt.Tube Recon.Stmt.Points Recon.Stmt.Lorentz Recon.Compose.Points Recon.Compose.Lorentz Recon.Proof.Tools
-SchwartzKernel.Points SchwartzKernel.Multi SchwartzKernel.Kernel SchwartzKernel.Leaves
+Recon.Stmt.Points Recon.Stmt.Lorentz Recon.Compose.Points Recon.Compose.Lorentz Recon.Proof.Tools
+SchwartzKernel.Points SchwartzKernel.Kernel SchwartzKernel.Leaves
 SchwartzKernel.Translate SchwartzKernel.Proportional SchwartzKernel.Pieces SchwartzKernel.Avoid SchwartzKernel.Flat SchwartzKernel.Pair
 LatticeDag.Split.Fields.Alg LatticeDag.Split.Fields.Refl1 LatticeDag.Split.Fields.Refl2
 LatticeDag.Neutral.Forms LatticeDag.Neutral.Number LatticeDag.PointProducts
 LatticeDag.Split.Ring.Frame LatticeDag.Split.Ring.FreeModel
 Recon.Stmt.Swap Recon.Proof.WedgeExchange Recon.Proof.Rotations Recon.Compose.Moves Recon.Proof.SwapSmooth Recon.Compose.Swap Recon.Proof.Generated Recon.Proof.VacuumFixed Recon.Proof.LabelPoly Recon.Proof.TubeLorentz
-Recon.Compose.Kernels Recon.Compose.Tube Recon.Proof.Damping Recon.Proof.ShiftFamily Recon.Proof.ChainLimit Recon.Proof.FamilyIntegral Recon.Proof.TowerSmooth Recon.Proof.Attach Recon.Proof.ProductFunction Recon.Proof.CommonShift Recon.Proof.Tower Recon.Stmt.Fields
+Recon.Compose.Kernels Recon.Compose.Tube Recon.Proof.Damping Recon.Proof.ShiftFamily Recon.Proof.ChainLimit Recon.Stmt.Fields
+Recon.Proof.FamilyIntegral Recon.Proof.TowerSmooth Recon.Proof.Attach Recon.Proof.ProductFunction
+Recon.Proof.CommonShift Recon.Proof.Tower
 LatticeDag.Split.Charges.Improve LatticeDag.Split.Charges.WardMultiplet LatticeDag.Split.Charges.WardAlgebra LatticeDag.Mirror LatticeDag.PairConstant LatticeDag.Split.Charges.Ode
 LatticeGap.Checks.Color LatticeGap.Checks.Bilinear LatticeGap.Checks.Null LatticeGap.Checks.Excited LatticeGap.Checks.Expect LatticeGap.Checks.Traj LatticeGap.Checks.Mean
 LatticeDag.Witness.Corr LatticeDag.Witness.Limit LatticeDag.Witness.Root LatticeDag.Split.Charges.Tube2 LatticeDag.Split.Charges.Total LatticeDag.Split.Charges.Trace LatticeDag.Ordered.Levels LatticeDag.Checks.SeamModel
 Recon.Proof.HalfSpectrum Recon.Proof.WordHeat Recon.Proof.WordSpace Recon.Proof.ExpFamily Recon.Proof.Exchange
-LatticeDag.Parity LatticeDag.Energy.Odd LatticeDag.Renorm LatticeDag.PlusName LatticeDag.Checks.MeanScalar LatticeDag.Neutral.Root LatticeDag.Split.Partition
+LatticeDag.Parity LatticeDag.Energy.Odd LatticeDag.Renorm LatticeDag.PlusName LatticeDag.Checks.MeanScalar LatticeDag.Neutral.Root
 Recon.Proof.ExpFactor Recon.Proof.ConeDecay Recon.Proof.Cutoff Recon.Proof.HeatSymm Recon.Stmt.Forms Recon.Proof.HeatCalculus Recon.Proof.FieldLimit Recon.Proof.EnergyMono Recon.Proof.HeatFlow Recon.Compose.FieldOfForm
 LatticeDag.Split.Fields.Words LatticeDag.Split.Fields.Glue1 LatticeDag.Split.Fields.Glue2 LatticeDag.Split.Fields.Glue3
 Recon.Proof.OneField Recon.Proof.SwapCompact Recon.Stmt.Closed Recon.Compose.Closed
 Recon.Proof.PointKernels Recon.Proof.WordSmooth
 LatticeDag.Split.Fields.Refl4 LatticeDag.Split.Fields.Refl5 LatticeDag.Split.Fields.Two
 Recon.Proof.ConeOfHalf Recon.Proof.SwapLimit Recon.Proof.MovesOfWords Recon.Proof.SpinWords
-Recon.Proof.WordBounded Recon.Proof.TubeFunction Recon.Stmt.Moment Recon.Proof.MomentZeros Recon.Proof.MomentIntegral
+Recon.Stmt.Moment Recon.Proof.MomentZeros Recon.Proof.MomentIntegral
 LatticeDag.Split.Charges.WardLeaves LatticeDag.Split.Charges.Supply LatticeDag.Split.Charges.Scale LatticeDag.Split.Charges.Half LatticeDag.Split.Charges.Flow LatticeDag.Split.Charges.Dil
-Recon.Proof.BoostFamilyAlg Recon.Stmt.Poincare Recon.Stmt.PoincareParts Recon.Proof.FlowDeriv Recon.Proof.RankOneTrack Recon.Proof.HoloDer Recon.Proof.BoostTranslation Recon.Proof.AxisTurn Recon.Proof.ParamSmooth
+Recon.Stmt.Poincare Recon.Stmt.PoincareParts Recon.Proof.FlowDeriv Recon.Proof.RankOneTrack Recon.Proof.HoloDer Recon.Proof.BoostTranslation Recon.Proof.AxisTurn Recon.Proof.ParamSmooth
 Recon.Proof.TubeContinuation Recon.Proof.Swap
 WardReal.Word WardReal.Slices
 WardReal.Ext WardReal.Conf
@@ -226,26 +228,31 @@ SectorCharge.Formal SectorCharge.Family SectorCharge.Almost SectorCharge.Extend 
 PointForm.Decay PointForm.Field PointForm.Limit PointForm.Positive PointForm.Rapid PointForm.Order PointForm.Pair PointForm.Continuous PointForm.Product
 Recon.Stmt.Torus Recon.Proof.TorusTwist Recon.Proof.TorusPoly Recon.Proof.TorusPeriod Recon.Proof.TorusField Recon.Proof.TorusMajorana Recon.Compose.Torus Recon.Proof.LatticeTranslation Recon.Stmt.Family
 LatticeDag.Split.Charges.All LatticeDag.Split.Lattice LatticeDag.Checks.LatticeModel LatticeDag.Checks.FamilyModel
-Recon.Stmt.Central Recon.Proof.AlgLaws Recon.Proof.FarCommute Recon.Proof.MotionVars Recon.Proof.PieceLawsSpace Recon.Proof.LetterSmooth Recon.Proof.OrbitGram
-Recon.Compose.Family Recon.Proof.EnergySum Recon.Proof.Positive Recon.Proof.Vanish Recon.Proof.FamilyTools Recon.Proof.Recursion Recon.Proof.EnergyLimit Recon.Proof.LimitMoment Recon.Proof.Slopes Recon.Proof.Montel Recon.Proof.Quotient Recon.Proof.NoZero
+Recon.Stmt.Central Recon.Proof.AlgLaws Recon.Proof.FarCommute
+Recon.Proof.LetterSmooth Recon.Proof.OrbitGram
+Recon.Compose.Family Recon.Proof.EnergySum Recon.Proof.Positive Recon.Proof.Vanish
+Recon.Proof.FamilyTools Recon.Proof.Recursion Recon.Proof.EnergyLimit Recon.Proof.LimitMoment Recon.Proof.Slopes Recon.Proof.Montel Recon.Proof.Quotient Recon.Proof.NoZero
 Recon.Proof.OpeTools Recon.Proof.OpeStable Recon.Proof.Taylor Recon.Proof.Shape Recon.Proof.Slope Recon.Proof.PropDer Recon.Proof.PropPlus Recon.Proof.FlowTools Recon.Proof.Cut
 Recon.Proof.KernelSignal Recon.Proof.KernelWords Recon.Proof.KernelInsert Recon.Proof.RegularKernel Recon.Proof.FamilyAnalysis
 Recon.Proof.Slab Recon.Proof.SpectralGns Recon.Proof.LocalGroupFlow Recon.Proof.StateGroup Recon.Proof.StripTools Recon.Proof.LocalGroup Recon.Proof.AssembleAlg
-Recon.Proof.HeatCommutator Recon.Proof.FormTaylor Recon.Proof.ProductTerms Recon.Proof.ProductSum Recon.Proof.ParamFamilyBound
+Recon.Proof.HeatCommutator Recon.Proof.ProductTerms Recon.Proof.ProductSum Recon.Proof.ParamFamilyBound
 Recon.Proof.SortedAverage Recon.Proof.Twelve Recon.Proof.Sorted Recon.Proof.Count
-Recon.Proof.WedgeKernelsGeo Recon.Proof.ReverseOrder Recon.Proof.BoostNormal Recon.Proof.MomentumBound Recon.Proof.VaryBound Recon.Proof.WordForm Recon.Proof.WordOrbit Recon.Proof.WordsDense Recon.Proof.TurnCont Recon.Proof.WordTurn
+Recon.Proof.ReverseOrder Recon.Proof.BoostNormal
+Recon.Proof.MomentumBound Recon.Proof.VaryBound Recon.Proof.WordForm Recon.Proof.WordOrbit Recon.Proof.WordsDense Recon.Proof.TurnCont Recon.Proof.WordTurn
 Shell.Ward Shell.Leaf Shell.Charge Shell.Node
 Recon.Proof.Special Recon.Proof.RedTab
 Recon.Proof.OrbitSmooth Recon.Proof.OrbitTangent Recon.Proof.OrbitCont Recon.Proof.GramSmooth Recon.Proof.VariationSmall Recon.Proof.AverageSmall Recon.Proof.AverageClosed Recon.Proof.Sphere
 Recon.Proof.Assemble Recon.Proof.PieceLaws Recon.Proof.QbQ Recon.Proof.RigidGram
-Recon.Proof.Grade Recon.Proof.Weight Recon.Proof.Colour Recon.Proof.Split Recon.Proof.Flow Recon.Proof.RankOnePath Recon.Proof.RankOne Recon.Proof.KAK Recon.Proof.Smeared
+Recon.Proof.Grade Recon.Proof.Weight Recon.Proof.Colour Recon.Proof.Split Recon.Proof.Flow
+Recon.Proof.RankOnePath Recon.Proof.RankOne Recon.Proof.KAK Recon.Proof.Smeared
 Recon.Proof.WeightTools Recon.Proof.MeanLim Recon.Proof.Lowest Recon.Proof.Mean Recon.Proof.Primitive Recon.Proof.WeightLim Recon.Proof.VarWt
 Recon.Proof.FlowKPure Recon.Proof.FlowK Recon.Compose.Charges
-Recon.Proof.SpectralMeasure Recon.Proof.Lift Recon.Proof.Homotopy Recon.Proof.RedQb Recon.Compose.Fields
+Recon.Proof.SpectralMeasure Recon.Proof.Lift
+Recon.Proof.Homotopy Recon.Proof.RedQb
 Recon.Proof.Integral Recon.Proof.Parts Recon.Proof.StateField Recon.Proof.MomentHarnack Recon.Compose.Moment Recon.Proof.AnalyticMoment Recon.Proof.FluxNonneg Recon.Compose.Fibres Recon.Proof.FieldRules Recon.Proof.CellLimit
-Recon.Proof.TorusMeasure Recon.Proof.TorusExpect Recon.Proof.TorusTranslation Recon.Proof.VaryExtend Recon.Proof.StripTurned Recon.Proof.Partition Recon.Proof.ParamFamily Recon.Proof.CovariantCyclic Recon.Proof.SectorFibres
+Recon.Proof.TorusMeasure Recon.Proof.TorusExpect Recon.Proof.TorusTranslation Recon.Proof.ParamFamily Recon.Proof.CovariantCyclic Recon.Proof.SectorFibres
 Recon.Proof.Curl9 Recon.Proof.One Recon.Proof.Chi Recon.Proof.Live
-Recon.Proof.Euler Recon.Proof.Contract Recon.Proof.Low8 Recon.Proof.Indep
+Recon.Proof.Contract Recon.Proof.Low8 Recon.Proof.Indep
 Map.StressFromWords Map.Center Map.CenterAbelian Map.CompactnessPart Map.VacuumEnergy Map.LabelPart Map.TransferScalar Map.PeriodicExtraction
 LatticeDag.Checks.Trivial LatticeDag.Checks.Joint
 XuGap.Ward XuGap.LastStep

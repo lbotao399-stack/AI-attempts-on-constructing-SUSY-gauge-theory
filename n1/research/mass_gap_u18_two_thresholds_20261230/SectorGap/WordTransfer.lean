@@ -48,13 +48,14 @@ theorem of_joint (h : Joint X) : NullInP X ∧ PeriodicDerivative X E := by
     let a : Slot X.d := ⟨l₁,l₂,f,sepP_shrink subset_rfl hd⟩
     have lim := z.lim a v
     rw [(both s hq he z).1 a v hv] at lim
-    exact to_zero.mpr lim
+    exact (to_zero (F := fun j => small X s (along q e j) a v)).mpr lim
   · intro _ _ _ _ s q e _ hq he cv l₁ l₂ v μ f hd
     obtain ⟨z⟩ := slice cv
     let a : Slot X.d := ⟨l₁,l₂,f,sepP_shrink subset_rfl hd⟩
     have lim := (z.lim a ((E.o s).der μ v)).add (z.lim (a.diff μ) v)
     rw [(both s hq he z).2 a v μ] at lim
-    exact to_zero.mpr lim
+    exact (to_zero (F := fun j => small X s (along q e j) a ((E.o s).der μ v) +
+      small X s (along q e j) (a.diff μ) v)).mpr lim
 
 theorem necessity (null : NullInP X) (der : PeriodicDerivative X E)
     (s : Selection P.R) (t : ∀ n, Table n) (ht : ∀ n, Calibrated X s (t n)) :

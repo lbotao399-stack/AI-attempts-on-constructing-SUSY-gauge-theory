@@ -39,7 +39,8 @@ theorem cluster {T : Theory} (op : Operators T) (u : VacuumUnique T)
     have ht := Recon.euclid_memP (positive xy (bpos t))
     have gram := Recon.pointPairing T core κ hκ A hA W hW 2 2 V V _ ht _ ht
     unfold a twice
-    rw [reflected, ← gram, inner_self_eq_norm_sq_to_K, ofReal_re]
+    rw [reflected, ← gram]
+    exact inner_self_eq_norm_sq (𝕜 := ℂ) _
   have z : a 0 = ‖v‖^2 := by simpa [v,b] using g 0
   have heat (t) : a (t+1) = ‖Band.smear T.U (κ (b t)) v‖^2 := by
     have shift : euclid (height x y (b (t+1))) =

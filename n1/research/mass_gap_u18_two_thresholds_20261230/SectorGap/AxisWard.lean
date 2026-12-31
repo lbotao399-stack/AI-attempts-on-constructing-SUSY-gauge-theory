@@ -10,6 +10,7 @@ scalar for the vacuum Ward identity.
 -/
 
 noncomputable section
+local instance (priority := 2000) measureAxisWard : MeasurableSpace GoT.E4 := EuclideanSpace.instMeasurableSpaceReal (Fin 4)
 open scoped Topology
 open Filter MeasureTheory GoT LatticeGap
 

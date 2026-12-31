@@ -22,7 +22,7 @@ variable {g : ℂ → ℂ} {c r : ℝ}
 theorem near (hc : ContinuousOn g cl) (hd : DifferentiableOn ℂ g op) (h0 : ∀ s : ℝ, |s-c| < r → g s = 0) {z : ℂ} (h : 0 < z.im) (h' : z.im ≤ π / 2) (sm : |z.re-c| + z.im < r) :
     g z = 0 := by
   have hy := neg_lt_self h
-  have cs : closure (sq z.im) = Icc (-z.im) z.im ×ℂ Icc (-z.im) z.im := by rw [sq, closure_reProdIm, closure_Ioo hy.ne]
+  have cs : closure (sq z.im) = Icc (-z.im) z.im ×ℂ Icc (-z.im) z.im := by rw [Recon.Strip.sq, closure_reProdIm, closure_Ioo hy.ne]
   have co (c : ℂ) (hr : ∀ w : ℂ, |w.re| ≤ z.im → |w.im| ≤ z.im → |(c * w).im| ≤ z.im)
       (hr' : ∀ w : ℂ, |w.re| < z.im → |w.im| < z.im → |(c * w).im| < z.im) : DiffContOnCl ℂ (fun w => g (z + c * w)) (sq z.im) := by
     refine ⟨hd.comp (by fun_prop) fun w hw => ?_, hc.comp (by fun_prop) fun w hw => ?_⟩
@@ -47,7 +47,7 @@ theorem near (hc : ContinuousOn g cl) (hd : DifferentiableOn ℂ g op) (h0 : ∀
       rw [cs] at hcl
       have xr := abs_le.mpr hcl.1
       have xi := abs_le.mpr hcl.2
-      rw [sq, frontier_reProdIm, frontier_Ioo hy] at hw
+      rw [Recon.Strip.sq, frontier_reProdIm, frontier_Ioo hy] at hw
       rcases hw with ⟨-, e | e⟩ | ⟨e | e, -⟩
       · rw [edge (1 * w) (by simpa using e) (by simpa using xr)]; simp
       · have e : w.im = z.im := e
@@ -143,8 +143,8 @@ theorem uniqueness {T : Theory} (h : SYM T) {a b : T.H} {d : E4}
       (continuousOn_const.mul (reg _).1)).add (continuousOn_const.mul (reg _).1))
   have fd : DifferentiableOn ℂ f op := by
     unfold f GoT.BorelCalculus.B
-    exact differentiableOn_const.mul (((((reg _).2.add (differentiableOn_const.mul (reg _).2))).add
-      (differentiableOn_const.mul (reg _).2)).add (differentiableOn_const.mul (reg _).2))
+    exact (differentiableOn_const _).mul (((((reg _).2.add ((differentiableOn_const _).mul (reg _).2))).add
+      ((differentiableOn_const _).mul (reg _).2)).add ((differentiableOn_const _).mul (reg _).2))
   have key (s : ℝ) : f s = ⟪a, T.U.trans (s • d) b⟫_ℂ := by
     have char : phase L s = character (s • d) := by
       funext p

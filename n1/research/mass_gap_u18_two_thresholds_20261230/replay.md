@@ -1,11 +1,33 @@
 # Reproduction and trust boundary
 
-**Draft status, 30 December 2026 UTC.** The compact source checks
-and finite calculations cover 274 new Lean modules and
-1,045 requested reports. The project build and the final empty-kernel
-replay remain pending.
-A source check, an individual module check and a replay of an
-auxiliary subset are all insufficient to certify the main implication.
+**Draft status, 31 December 2026 UTC.** The source checks and
+finite calculations cover 409 selected-sector modules and
+1,718 requested local reports. The 1,566 modules needed for the
+compact application compiled with Lean 4.19.0 at `--trust=0`
+in an incremental build with source and transitive dependency
+checks. The complete verification below is pending.
+
+The standalone `LatticeDag.Freeze` check in the reduced environment
+gave **120 differing fingerprints among 130 entries**. For example,
+`BoundsSplit.Grid` produced `15164852965348337235` instead of
+`2940162502921039998`. The same reduced imports reproduced this
+difference without grouping. Expanding the Mathlib imports changed
+the implicit module and additive-group instances for `LatticeGap.Raw`
+and changed the fingerprint again. No frozen value was replaced.
+This check is separate from the application import closure and is
+required by `verify.py --fresh`. The ungrouped build with the
+original whole-Mathlib imports is the reference check.
+
+For diagnosis, with that standalone check set aside, the reader
+rebuilt the contract apart with identical object bytes and produced
+1,909 individual and 9,845 aggregate reports with only the three
+permitted axioms. These observations do not count as a passing
+verifier run. An earlier compiled reader exhausted the stack during
+the reverse dependency traversal. The current search records a
+vertex when it is enqueued and runs separately from the loader.
+An earlier direct proof also used a bundled result that mentioned a
+second running argument. The common selection result is now factored
+out, and the reader rejects the old wrapper on the direct route.
 
 ## Pinned inputs
 
@@ -23,6 +45,10 @@ including the following commits.
 | Active lattice decomposition, reconstruction, open leaves and registry | `054078e2c41532315882e23cc7970c1adfa3d2df` |
 | Comparison with the free criterion in #2105 and #2108 | `c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d` |
 | All-weight rank proof in #2121, adopted by #2126 | `b3649010169620f46e24fd8449670f902ea6cc95` |
+| Finite charge calibration and stress contrast, #2302 | `45f55bfccafff3ef7bada9b9412e876b29fdabe8` |
+| Scalar averaging input, #2102 | `8a888ab19218a5b403edfe86024dfbc5860cbc37` |
+| Lattice symmetry data and current uniqueness, #2334 | `69741617af3ad3a14c29454b15122bd1d0c7cca6` |
+| Slope selection and its lattice endpoints, #2368 | `d82facbfa5eec80d161e8c663fdbabb0d06d2254` |
 
 The staging code compares the GoT Lean files, verifier and compiler
 inputs across the two builds. It checks the original
@@ -40,11 +66,18 @@ The rank application uses the 33 files in the dependency closure
 of `PhysicalSector.FreeRank` in #2121 and eight additional `MassLift`
 files. The statement and DAG tree IDs are checked again at that pin.
 
+The additional charge branch imports 38 modules and compares 226
+shared suppliers. The allowed `FieldNodes` difference is checked
+after removing the comments. The slope branch takes 50 modules
+with their published hashes, three scalar inputs and ten identical
+shared direct suppliers. It uses `SlopeSelection.lattice_limits`
+and `SlopeSelection.endpoints` directly.
+
 ## Commands
 
-The source check runs the signed four-point, collision, matrix
-price, free-jet, signed plaquette moment, joint word and time-axis checks. It does
-not compile Lean.
+The source check runs the finite calculations, including the current,
+charge domain, projected comparison, zero-list, ordinary-contact,
+quartic and rational-window tests. It does not compile Lean.
 
 ```sh
 python3 -I -B -W error check_review.py
@@ -55,27 +88,29 @@ python3 -I -B -W error verify.py --sources-only --compact
 For the Lean checks, use the pinned packages in
 [the formal project](../mass_gap_formal_20261227/). The verifier
 expects them in its `.lake/packages` directory. Use the pinned
-manifest and an intact build of its libraries. For a compact build
-the following suffices once the packages are present.
+manifest and an intact build of its libraries. To reproduce the ungrouped
+check with separate object output, run the following here.
+
+```sh
+(cd ../mass_gap_formal_20261227 && lake build +Mathlib:olean)
+python3 -I -B -W error -u verify.py --fresh --shared-reports --compiled-reader \
+    --jobs 4 --out /tmp/sector-full
+```
+
+The compact variant uses fewer library objects. It remains useful
+for checking individual changes, subject to the fingerprint issue above.
 
 ```sh
 here=$PWD
-(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") \
-    Mathlib.Data.Fintype.Parity Mathlib.LinearAlgebra.Charpoly.Basic \
-    Mathlib.LinearAlgebra.Multilinear.FiniteDimensional \
-    Mathlib.Analysis.CStarAlgebra.Module.Constructions \
-    Mathlib.Analysis.Calculus.ParametricIntervalIntegral \
-    Mathlib.Topology.Algebra.MvPolynomial Mathlib.Algebra.MvPolynomial.Funext \
-    Mathlib.Analysis.NormedSpace.Multilinear.Basic Mathlib.LinearAlgebra.Basis.VectorSpace \
-    Mathlib.Topology.Baire.BaireMeasurable Mathlib.Analysis.Convex.Radon \
-    Mathlib.Analysis.Normed.Module.Convex Mathlib.Data.Complex.FiniteDimensional)
+mods=$(python3 -I -B -c 'import runpy
+m = runpy.run_path("compact.py")
+print(" ".join(sorted(m["DIRECT"].union(*m["LOCAL"].values()))))')
+(cd ../mass_gap_formal_20261227 && lake build $(cat "$here/mathlib.txt") $mods)
 python3 -I -B -W error -u verify.py --fresh --compact --jobs 4 --out /tmp/sector-compact
 python3 -I -B -W error -u verify.py --replay-only /tmp/sector-compact --compact --jobs 4
 ```
 
-For the separate ungrouped version, build `Mathlib` itself and run
-`verify.py --fresh` with a different, initially absent output
-directory. The `--objects` option can reuse a trusted standard GoT
+Use an initially absent output directory for each build. The `--objects` option can reuse a trusted standard GoT
 build only in the ungrouped version. Scripts check the staged sources
 for `--replay-only`, but objects used for elaboration should be from
 a trusted build. A clean `--fresh` run avoids this reliance.
@@ -120,8 +155,12 @@ for `WardLib.PolyFin`, Hilbert module simplifications for
 and `GoT.Proof.VacuumValue`, and differentiation under an interval
 integral for the last two. The script checks each step to the original
 blanket import before narrowing it.
-`compact.DIRECT` also tracks the six direct Mathlib imports used by
-the period and joint fit modules outside the shared manifest.
+`compact.DIRECT` tracks additional direct Mathlib imports, including
+the three-lines theorem on the slope-selection branch.
+The spectral-measure proof needs the C*-algebra continuous linear
+map instance. The sum of module elements for the current flux proof
+has its own import. Separate groups keep unrelated local field,
+boundary, OPE and free-field notation and instances out of scope.
 The blanket tactic import is narrowed. The Schwartz kernel groups
 keep the extra normed-group instance in `Jets` out of `Compact`,
 and the measurable-space instance in `Points` out of `Pair`.
@@ -139,9 +178,13 @@ The section closes before the next member. For the single declaration
 `GoT.WardLib.FieldsForm.bl_growth`, the instance projection
 `SMulZeroClass.toSMul` receives local priority 2000 so that Lean
 can infer both arguments of `norm_smul_le` on operators.
-The theorem statements,
-proof commands and input files are unchanged. The source and dependency
-checks precede grouping.
+In `Recon.Proof.WedgeKernelsBase` the compact version obtains
+the same unit-integral Schwartz function from the already imported
+`kernels_of_nodes` proof. The repeated norm elaboration of the
+original witness timed out in this environment. The transformation
+checks the digest of exactly the replaced proof fragment. The
+ungrouped version retains the original fragment. The source and
+dependency checks precede grouping.
 Grouping increases the set of declarations in scope and narrowing
 can decrease it. Successful replay here would certify this build.
 Reproduction in the original ungrouped environments is a separate test.
@@ -166,7 +209,7 @@ selected applications, the construction of their inputs and the new
 anomaly and interaction arguments. It excludes shortcuts through the
 previous final theorems or the stronger running hypothesis.
 
-Three additional traversals inspect inputs. The first requires the
+Among the additional traversals, three inspect the main inputs. The first requires the
 actual A and P correlation functions, test derivatives, finite
 cover, calibration, interpolation and scalar minor inequalities in
 `Fit.Paired`. It excludes a coefficient solver, simultaneous
@@ -179,6 +222,16 @@ vacuum and has no quantification over local word states through
 `Theory.localVectors`. The proof traversal
 requires the interpolation, maximum determinant and Helly arguments
 that supply them.
+
+The other traversals check the current, moment, zero-list,
+calibrated and projected alternatives, the charge product domains,
+and the use of the actual coefficient correction in the ordered
+programme. The rational-pair application must include the direct
+ratio derivative, sign transfer, slope selection and actual registry.
+Its family input may not mention the energy or its limiting estimates.
+The proof must avoid both the old growth supplier and the finite
+current calibration. The alternative panel proof must use the
+calibration and the converse sign argument.
 
 The check reads objects as data, rejects unsafe, partial and native
 proof shortcuts, starts from an empty kernel environment and checks

@@ -12,6 +12,7 @@ norm of that cut by bounded convergence for the joint measure.
 -/
 
 noncomputable section
+local instance (priority := 2000) measureHeatLimit : MeasurableSpace GoT.E4 := EuclideanSpace.instMeasurableSpaceReal (Fin 4)
 open scoped ComplexConjugate InnerProductSpace Topology
 open MeasureTheory Filter Complex GoT LatticeGap LatticeDag.FieldNodes Recon
 
@@ -52,7 +53,7 @@ theorem heat_limit (o : Operators T) (u : VacuumUnique T) {κ : ℝ → Test} (h
     refine ⟨measurable_one.indicator
       (measurableSet_Icc.preimage (show Measurable fun p : E4 => p 0 by fun_prop)),1,?_⟩
     intro p
-    by_cases hp : p 0 ∈ Set.Icc (0 : ℝ) 0 <;> simp [a,hp]
+    by_cases hp : p 0 = 0 <;> simp [a,Set.indicator,hp]
   have z : ‖⟪(T.Ω : T.H),v⟫_ℂ‖^2 = ∫ x, ‖a x‖^2 ∂K.μ v := by
     rw [← K.square _ ba]
     unfold a
@@ -61,7 +62,6 @@ theorem heat_limit (o : Operators T) (u : VacuumUnique T) {κ : ℝ → Test} (h
   have b (t : ℕ) : BddSymbol (f t) := CalculusLaws.symbol_bdd _
   have s (t : ℕ) : ‖Band.smear T.U (κ (r t)) v‖^2 = ∫ x, ‖f t x‖^2 ∂K.μ v := by
     rw [CalculusLaws.smear_read c, ← K.square _ (b t)]
-    rfl
   simp_rw [s,z]
   have cone : ∀ᵐ x ∂K.μ v, x ∈ forwardCone := by rw [ae_iff]; exact K.support v
   obtain ⟨β,beta,h⟩ := heat
@@ -82,7 +82,7 @@ theorem heat_limit (o : Operators T) (u : VacuumUnique T) {κ : ℝ → Test} (h
         (tendsto_const_nhds (x := (1:ℝ)) (f := (atTop : Filter ℕ)))
     · have l := (Real.tendsto_exp_atBot.comp
         (tendsto_neg_atTop_atBot.comp (q.atTop_mul_const h0))).pow 2
-      simpa [Function.comp_def,a,not_le.mpr h0] using l
+      simpa [Function.comp_def,a,Set.indicator,h0.ne'] using l
 
 end SectorGap.Point
 

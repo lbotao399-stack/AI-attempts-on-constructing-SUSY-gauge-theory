@@ -55,7 +55,7 @@ theorem limits (a : IsLimit0 X s q e ω) (b : IsLimitP X s q e ν) :
   intro g l h
   cases g with
   | A =>
-    apply to_limit.mpr
+    apply to_limit.mp
     exact a l h
   | P =>
     apply in_tails
@@ -65,10 +65,10 @@ theorem further (lim : Limits X.d (lattice X s q e) (target s ω ν))
     {u v : ℕ → ℕ} (hu : StrictMono u) (hv : StrictMono v) :
     Limits X.d (lattice X s (q ∘ u) (e ∘ v)) (target s ω ν) := by
   intro g l h
-  cases g with
-  | A => exact (lim .A l h).comp (thin hu hv)
-  | P => exact (lim .P l h).comp (thin hu hv)
+  refine ((lim g l h).comp (thin hu hv)).congr (fun a => ?_)
+  cases g <;> simp only [lattice,Function.comp_apply,along]
 
+set_option maxHeartbeats 800000 in
 theorem front_limit (H : Chart X s o) (z : Slice X s q e)
     (hq : StrictMono q) (he : StrictMono e)
     (lim : Limits X.d (lattice X s q e) (target s ω ν)) :

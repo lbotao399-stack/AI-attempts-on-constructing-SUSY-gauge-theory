@@ -70,11 +70,11 @@ theorem reverse (B : Row) : refl 3 (raw B) = raw (mirror B) := by
   apply congrArg
   rw [map_sum]
   conv_rhs =>
-    rw [Finset.sum_comm, ← Fin.revPerm.sum_comp]
+    rw [Finset.sum_comm, ← Equiv.sum_comp Fin.revPerm]
   apply Finset.sum_congr rfl
   intro i _
   rw [map_sum]
-  conv_rhs => rw [← Fin.revPerm.sum_comp]
+  conv_rhs => rw [← Equiv.sum_comp Fin.revPerm]
   apply Finset.sum_congr rfl
   intro j _
   rw [map_sum]
@@ -108,11 +108,12 @@ def names (a : Fin 6) := label (lift (row a))
 
 theorem dim (a) : names a ∈ Label.dim 6 := ⟨_,degree _,rfl⟩
 
-theorem mass : lift (row 0) = (chargeSpin * ((1 / 2 : ℂ) • (1 + gradingSpin))) := by
+theorem mass : lift (row 0) = fun i j =>
+    (chargeSpin * ((1 / 2 : ℂ) • (1 + gradingSpin))) i j := by
   funext i j
   fin_cases i <;> fin_cases j <;>
-    norm_num [lift,row,left,chargeSpin,spinJ,gradingSpin,Matrix.mul_apply,Fin.sum_univ_four,
-      Matrix.one_apply,GaussianInt.toComplex_def]
+    simp [lift,row,left,chargeSpin,spinJ,gradingSpin,Matrix.mul_apply,Fin.sum_univ_four,
+      Matrix.one_apply,GaussianInt.toComplex_def] <;> norm_num
 
 theorem plus : names 0 = plusLabel := by
   unfold names

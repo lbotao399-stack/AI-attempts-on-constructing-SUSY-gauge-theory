@@ -59,7 +59,11 @@ theorem WindowLattice.withLimit {P : Programme} {op : Selection P.R → Moves}
     contact := ⟨h.contact.massive, h.contact.zero⟩, filled := h.filled
     reflection := h.reflection, many := h.many, mass := h.mass, seam := h.seam
     mesh := h.mesh, rotation := h.rotation, kernel := h.kernel, flux := h.flux
-    ward := h.ward, pair := h.pair, periodic := h.periodic, paired := h.paired, shift := h.shift }
+    ward := h.ward, pair := h.pair, periodic := h.periodic, shift := h.shift
+    paired := by
+      intro s
+      obtain ⟨t,table,u⟩ := h.paired s
+      exact ⟨t,table,fun q e hq he cv => u q e hq he ⟨cv.wordsA,cv.words⟩⟩ }
 
 namespace UV
 

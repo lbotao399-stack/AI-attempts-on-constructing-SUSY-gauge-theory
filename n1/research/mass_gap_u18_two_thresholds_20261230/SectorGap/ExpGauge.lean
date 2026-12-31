@@ -25,7 +25,7 @@ def loopTrace (U : Config n) (x : Site n) (μ ν : Fin 4) : ℝ :=
 theorem trace_bound (U : Config n) (x : Site n) (μ ν : Fin 4) :
     |loopTrace U x μ ν| ≤ 1 := by
   rw [loopTrace,← plaquette_group_matrix]
-  generalize plaquetteGroup _ _ _ _ = u
+  generalize plaquetteGroup (Magnetic.lift U) (Magnetic.embed x) μ ν = u
   have e (i : Fin 2) : |(fundamental u i i).re| ≤ 1 :=
     (Complex.abs_re_le_norm _).trans (XuGap.ActualSU2HaarU01.unitary_entry_norm u.val i i)
   unfold traceReal Matrix.trace
@@ -48,6 +48,14 @@ theorem action_cont : Continuous (action (n := n)) := by
   · simp only [if_neg h]
     exact continuous_const
 
+theorem planes (b : ℝ) :
+    (∑ μ : Fin 4, ∑ ν : Fin 4, if μ < ν then b else 0) = b * 6 := by
+  have six : (∑ μ : Fin 4, ∑ ν : Fin 4, if μ < ν then (1:ℕ) else 0) = 6 := by decide
+  have real : (∑ μ : Fin 4, ∑ ν : Fin 4, if μ < ν then (1:ℝ) else 0) = 6 := by
+    exact_mod_cast six
+  rw [← real]
+  simp only [Finset.mul_sum,mul_ite,mul_one,mul_zero]
+
 theorem action_bound (U : Config n) : |action U| ≤ 6 * (n:ℝ)^4 := by
   have aux {I : Type} [Fintype I] (f g : I → ℝ) (h : ∀ i, |f i| ≤ g i) :
       |∑ i, f i| ≤ ∑ i, g i :=
@@ -60,7 +68,8 @@ theorem action_bound (U : Config n) : |action U| ≤ 6 * (n:ℝ)^4 := by
       · exact trace_bound U x μ ν
       · exact abs_zero.le
     _ = _ := by
-      norm_num [Fin.sum_univ_four,Site]
+      simp only [planes]
+      norm_num [Site]
       <;> ring
 
 /-- Factorization before integration. -/
@@ -138,6 +147,7 @@ end SectorGap.Gauge
 
 #print axioms SectorGap.Gauge.trace_bound
 #print axioms SectorGap.Gauge.action_cont
+#print axioms SectorGap.Gauge.planes
 #print axioms SectorGap.Gauge.action_bound
 #print axioms SectorGap.Gauge.split
 #print axioms SectorGap.Gauge.base_integrable

@@ -106,7 +106,9 @@ theorem independent_iff : FreeIndependent ↔ Samples := by
     exact FiniteRank.of_lift (zero n) L fun u h => b u ((Submodule.mem_iInf _).mpr h)
   · intro a n
     obtain ⟨L,b⟩ := FiniteRank.lift_of_tests (zero n) (freeM.X n) (by rw [size]; exact a n)
-    exact ⟨L,fun u h => b u ((Submodule.mem_iInf _).mp h)⟩
+    refine ⟨L,fun u h => b u ?_⟩
+    unfold freeNull at h
+    exact fun Φ => (Submodule.mem_iInf _).mp h Φ
 
 def Bound : Prop := ∀ n,
   dimF n + finrank ℂ ↥(freeNull ⊓ Label.dim n) ≤ finrank ℂ (Label.dim n)

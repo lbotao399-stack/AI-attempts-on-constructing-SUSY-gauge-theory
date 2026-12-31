@@ -50,7 +50,7 @@ theorem cyclic_image (F G : ContinuumFields R ι) (v : F.vacuum = G.vacuum)
     Dense (↑(Submodule.span ℂ (range (fun t => (G.word t:H)))) : Set H) := by
   have a := F.cyclic_hilbert hc
   unfold ContinuumFields.generated at a
-  rw [Submodule.map_span,Set.image_range] at a
+  rw [Submodule.map_span,← Set.range_comp] at a
   refine a.mono (Submodule.span_mono ?_)
   rintro _ ⟨w,rfl⟩
   obtain ⟨t,ht⟩ := word_map F G v h w
@@ -62,7 +62,7 @@ variable {S : JointSpectrum H} {L W : Type} [Group L] [TopologicalSpace L]
 theorem word_roster [SecondCountableTopology H] :
     ∃ w : ℕ → List ((selected Z).fields univ),
       Dense (↑(Submodule.span ℂ (range (fun n => ((selected Z).word (w n) : H)))) : Set H) := by
-  apply spans
+  refine spans (fun t => ((selected Z).word t : H)) ?_
   refine cyclic_image Z.fields (selected Z) rfl ?_ Z.cyclic
   rintro A ⟨i,f,hf,ht,rfl⟩
   exact ⟨i,f,hf,ht,(smear Z i f).symm⟩

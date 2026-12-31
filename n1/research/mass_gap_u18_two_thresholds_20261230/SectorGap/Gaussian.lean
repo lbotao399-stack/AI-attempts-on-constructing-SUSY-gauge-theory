@@ -102,6 +102,7 @@ theorem probe_congr {k : ℕ} {F G : TubeFun k} (e : EqOn F G (tube k)) {h : Tes
   · simp [z]
   have hx (i) : x i ∈ tsupport (h i) :=
     subset_tsupport _ (Finset.prod_ne_zero_iff.mp z i (Finset.mem_univ i))
+  change F (euclid x) * weigh h x = G (euclid x) * weigh h x
   rw [e (euclid_mem fun i j lt => hh.2 i j lt _ (hx i) _ (hx j))]
 
 /-- A purely spatial finite difference in each argument removes all the

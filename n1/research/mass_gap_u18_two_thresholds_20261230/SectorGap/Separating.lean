@@ -66,8 +66,10 @@ theorem remote_field (h : SYM T) (V : T.L) (hv : T.par V = V)
   apply h.local_even V W hv
   intro a ha b hb
   have hsq : spaceSq (a-b) = spaceSq (b-a) := by
-    rw [← neg_sub b a]
     simp [spaceSq]
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
   rw [hsq,← neg_sub (b 0) (a 0),neg_sq]
   exact hx b hb a ha
 

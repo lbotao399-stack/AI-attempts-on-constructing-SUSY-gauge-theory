@@ -71,11 +71,26 @@ theorem programme_mass {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSpli
     (l : SectorPart P E D X n o) : LatticeDag.Xi.MassZero X :=
   (Ordered.plain_of_ordered l.renorm l.bounds.grid.pos l.contact l.ordered).massZero
 
+/-- Common conclusions before adding the two optional tests on smeared words.
+In particular the pointwise application needs neither test. -/
+structure CommonSelections {P : Programme} (X : LatticeGap.Xi.Auxiliary P)
+    (p : GoT.Theory → Prop) : Prop where
+  has : Nonempty (Selection P.R)
+  same : ∃ b V δ, FixedPlus X b V δ ∧ ∀ s, NamedLimit X s p b V δ
+  fields : P.FieldOperators
+  energy : P.VacuumEnergyZero
+  continuation : SectorContinuation
+  tie : P.Tie
+  locality : P.GradedLocality
+  lorentz : P.LorentzRestored
+  charges : P.Supercharges
+  stress : P.StressTranslates
+
 set_option maxHeartbeats 1000000 in
-theorem named_via {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Notes P.tr}
+theorem common_selections {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : FieldNodes.Names} {o : Ordered.Fields P}
     (cl : ClosedPart) (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o)
-    {p q : GoT.Theory → Prop} (prove : Supply p q) (extra : Extra P p) : AllSelections X q := by
+    {p q : GoT.Theory → Prop} (prove : Supply p q) (extra : Extra P p) : CommonSelections X q := by
   obtain ⟨closed,v,constant,ward,torus,shell,real,wardReal,average⟩ := cl
   obtain ⟨renorm,contact,ordered,bounds,leaves,adjoint,equations,chosen,sectors,named,
     name,oddNames,flux,cons,c,r,x⟩ := l
@@ -128,7 +143,15 @@ theorem named_via {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Not
     (FieldNodes.fieldsInSectors_of_leaves fields closed chosen equations sectors)
     (extra c4 tie fo lo lr su st)
   exact ⟨has, ⟨z,V,δ,plus,fun s => (h.2 s).named plus (energy s)⟩, fo, energy,
-    runningSectors P c4 tie fo lo lr su st, one_nonfree P c4 tie fo lo lr su st⟩
+    c4,tie,lo,lr,su,st⟩
+
+theorem named_via {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Notes P.tr}
+    {X : LatticeGap.Xi.Auxiliary P} {n : FieldNodes.Names} {o : Ordered.Fields P}
+    (cl : ClosedPart) (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o)
+    {p q : GoT.Theory → Prop} (prove : Supply p q) (extra : Extra P p) : AllSelections X q := by
+  obtain ⟨has,same,fo,energy,c4,tie,lo,lr,su,st⟩ := common_selections cl choice l prove extra
+  exact ⟨has,same,fo,energy,runningSectors P c4 tie fo lo lr su st,
+    one_nonfree P c4 tie fo lo lr su st⟩
 
 theorem named_of_leaves {P : Programme} {E : FieldNodes.Euclid P} {D : BoundsSplit.Notes P.tr}
     {X : LatticeGap.Xi.Auxiliary P} {n : FieldNodes.Names} {o : Ordered.Fields P}
@@ -207,6 +230,7 @@ theorem named_of_family {fam : CouplingFamily} {B : Energy.Boxes fam}
 end SectorGap
 
 #print axioms SectorGap.programme_mass
+#print axioms SectorGap.common_selections
 #print axioms SectorGap.named_via
 #print axioms SectorGap.extra_nonfree
 #print axioms SectorGap.named_of_leaves

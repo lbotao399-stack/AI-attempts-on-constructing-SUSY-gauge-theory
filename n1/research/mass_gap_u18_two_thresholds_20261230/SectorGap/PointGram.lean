@@ -1,5 +1,6 @@
 import SectorGap.PointAverage
 import Recon.Proof.Swap
+import LatticeGap.Nonfree
 
 /-!
 # A reflected four-point control at actual Euclidean points
@@ -57,11 +58,14 @@ theorem reflected (x y u : ℝ) :
     euclid (mirror x y u) =
       Fin.append (fun j : Fin 2 => fun μ => conj (euclid (height x y u) j.rev μ)) (euclid (height x y u)) := by
   funext j
-  refine Fin.addCases (fun i => ?_) (fun i => ?_) j
-  · funext μ
-    fin_cases i <;> fin_cases μ <;> simp [mirror,euclid,height,axis,timePoint,Fin.rev]
-  · funext μ
-    simp [mirror,euclid]
+  induction j using Fin.addCases (m := 2) (n := 2) with
+  | left i =>
+    funext μ
+    simp only [mirror,euclid,Fin.append_left]
+    fin_cases i <;> fin_cases μ <;> simp [height,axis,timePoint,Fin.rev] <;> ring
+  | right i =>
+    funext μ
+    simp only [mirror,euclid,Fin.append_right]
 
 theorem square {T : Theory} (o : Operators T)
     (W : ∀ k : ℕ, (Fin k → T.L) → (Fin k → Fin 4 → ℂ) → ℂ)
@@ -82,8 +86,10 @@ theorem square {T : Theory} (o : Operators T)
   have gram := Recon.pointPairing T core κ hκ A hA W hW 2 2 V V _ hz' _ hz'
   rw [val, reflected]
   unfold twice
-  rw [← gram, inner_self_eq_norm_sq_to_K]
-  simpa only [Complex.ofReal_re, o.fields.vacuum_norm, one_mul] using
+  have real_part (x : T.H) : (⟪x,x⟫_ℂ).re = ‖x‖ ^ 2 :=
+    inner_self_eq_norm_sq (𝕜 := ℂ) x
+  rw [← gram, real_part]
+  simpa only [o.fields.vacuum_norm, one_mul] using
     pow_le_pow_left₀ (norm_nonneg _) (norm_inner_le_norm (𝕜 := ℂ) (T.Ω : T.H)
       (A 2 V (euclid (height x y u)) : T.H)) 2
 

@@ -57,7 +57,7 @@ theorem coercive (h : SYM T) (g : PhysicalGap T e)
     {x : T.H} {y : Fin 2 → Bool → T.H} (a : Graph A.M.Z x y) :
     8 * (e * ‖x - ⟪(T.Ω : T.H),x⟫_ℂ • (T.Ω : T.H)‖^2) ≤ normSum y := by
   obtain ⟨hx,_,hy⟩ := limit A.M.Z a
-  have c := (tendsto_const_nhds (x := (T.Ω : T.H))).inner hx
+  have c := (tendsto_const_nhds (x := (T.Ω : T.H))).inner (𝕜 := ℂ) hx
   have d := hx.sub (c.smul (tendsto_const_nhds (x := (T.Ω : T.H))))
   refine le_of_tendsto_of_tendsto' (((d.norm.pow 2).const_mul e).const_mul (8 : ℝ))
     hy (fun n => ?_)

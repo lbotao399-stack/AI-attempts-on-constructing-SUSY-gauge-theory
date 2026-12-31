@@ -25,6 +25,7 @@ theorem current_stress {κ : ℝ} (hk : κ ≠ 0) (x y : SpinSlot) :
   have d : (κ : ℂ) ≠ 0 := by exact_mod_cast hk
   have e : (Complex.I*κ:ℂ) * (2*Complex.I*κ)⁻¹ = 1/2 := by
     field_simp [Complex.I_ne_zero]
+    ring
   rw [currentStress,smul_smul,e]
 
 theorem mixed_stress {κ : ℝ} (hk : κ ≠ 0) (i k : Fin 2) :
@@ -52,7 +53,7 @@ theorem blocks {κ : ℝ} (hk : κ ≠ 0) :
   · intro i k
     rw [fzStress,show spinMetric (i,0) (k,1) = spinEpsilon i k by
       simp [spinMetric,spinEps,spinEpsilon],smul_add,mixed_stress F hk,smul_comm (Complex.I * (κ:ℂ)),
-      correction F hk,neg_smul,smul_neg,sub_eq_add_neg]
+      correction F hk,neg_smul,smul_neg,← sub_eq_add_neg]
   · intro i k
     rw [fzStress,show spinMetric (i,1) (k,1) = 0 by simp [spinMetric,spinEps],
       zero_smul,add_zero]
@@ -73,12 +74,12 @@ def dagger (M : V →ₛₗ[starRingEnd ℂ] V) : L.space →ₛₗ[starRingEnd 
   actualCommonPullDagger Z L.operators L.anchors L.equiv M
 
 theorem normalized (M : V →ₛₗ[starRingEnd ℂ] V)
-    (conj : ∀ p w, Z.fields.conjugate (p,w) = (p,M w))
+    (hc : ∀ p w, Z.fields.conjugate (p,w) = (p,M w))
     (ward : ActualOriginalStressWard (Z:=Z) (fun j => (false,upperStress (fzStress F 2) j 0))) :
     ActualNormalizedChart L.faithful 2 (L.dagger M) :=
   actualTaggedCommonNormalizedChart Z L.operators L.anchors (R C) L.read L.grade L.part
     L.add L.project L.detect (unturn F.Q) (unturn F.bar) (fun _ _ _ => rfl)
-    (fun _ _ _ => rfl) F.J (fun _ _ => rfl) L.current (fzStress F 2) M conj
+    (fun _ _ _ => rfl) F.J (fun _ _ => rfl) L.current (fzStress F 2) M hc
     (original_blocks F) ward
 
 end Labels

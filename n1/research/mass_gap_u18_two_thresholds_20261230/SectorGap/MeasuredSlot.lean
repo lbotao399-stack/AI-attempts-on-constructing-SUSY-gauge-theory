@@ -36,7 +36,8 @@ theorem point_star (e : T.star V = q • T.φb) (g : q * (chart A.M h).mean A.M.
   have pt : (chart A.M h).mean A.M.s = vev T.φb :=
     WardLib.ModelPoint.mean_s A.M (v := vev T.φb) (read T.φb)
   rw [pt] at g
-  have ev : T.par (T.star V) = T.star V := by rw [e,map_smul,(h.φ_scalar _).2]
+  have pe : T.par T.φb = T.φb := (h.φ_scalar _).2
+  have ev : T.par (T.star V) = T.star V := by rw [e,map_smul,pe]
   have half : part T false (T.star V) = T.star V := by simp [part,ev]; module
   have lo : WardLib.ModelCharges.low A.M A.M.Z.fields.vacuum = T.Ω :=
     Subtype.ext A.M.vacuum
@@ -56,7 +57,8 @@ additional vacuum term. -/
 theorem chiral (hq : q ≠ 0) (e : T.star V = q • T.φb) (f : TestSupport.Compact) :
     (A.M.Z.fields.smear (tag T V) f.val.val).act =
       ((Units.multiplet hq (fields A.M h)).fz f).scalar := by
-  have ev : T.par (T.star V) = T.star V := by rw [e,map_smul,(h.φ_scalar _).2]
+  have pe : T.par T.φb = T.φb := (h.φ_scalar _).2
+  have ev : T.par (T.star V) = T.star V := by rw [e,map_smul,pe]
   have half : part T false (T.star V) = T.star V := by simp [part,ev]; module
   refine LinearMap.ext fun v => Subtype.ext ?_
   change ((A.M.Z.fields.smear (false,lab T (T.star V) 0) f.val.val).act v : T.H) =
@@ -67,6 +69,7 @@ theorem chiral (hq : q ≠ 0) (e : T.star V = q • T.φb) (f : TestSupport.Comp
     A.M.scalar f.val v (WardLib.ModelCharges.low A.M v) rfl]
   simp only [ite_self,zero_mul,zero_smul,add_zero,e,map_smul,LinearMap.smul_apply,Submodule.coe_smul]
 
+include h in
 theorem star_name (V : T.L) :
     A.M.Z.fields.conjugate (false,lab T V 0) = tag T V := by
   simp only [A.conjugate h,WardProof.FieldsModel.st_lab,map_zero,tag]

@@ -28,6 +28,7 @@ def Universal : Prop :=
 
 theorem universal_of (hP : ProductFunction) (hX : Exchange) (hK : Kernels) (hS : CommonShift)
     (hN : Insertion) (hL : ChainLimit) : Universal := by
+  letI : MeasurableSpace E4 := EuclideanSpace.instMeasurableSpaceReal (Fin 4)
   intro n
   obtain ⟨β, β1, κ, hκ, ρ, ρ1, hR⟩ := hK
   obtain ⟨R, _, dR, bR⟩ := hR n
@@ -72,7 +73,8 @@ theorem smear_average (dense : ProductsDense) (hT : Operators T) (hD : Decompose
   -- the functional on products
   let one : Combo T := Finsupp.single [] 1
   have one_mem : one ∈ cpt T := Finsupp.single_mem_supported ℂ _ (by intro p hp; simp at hp)
-  have vone (F : Sector T) : vec F one = F.Ω := by simp [one, vec_single, word]
+  have vone (F : Sector T) : vec F one = F.Ω := by
+    simp [one, vec_single, LatticeDag.Sectors.word]
   have onP {P} (hP : P ∈ Submodule.span ℂ (products k)) :
       Integrable (fun a => ⟪((D.F a).Ω : (D.F a).H), Φa a P⟫_ℂ) D.μ ∧
       ∫ a, ⟪((D.F a).Ω : (D.F a).H), Φa a P⟫_ℂ ∂D.μ = ⟪(T.Ω : T.H), Φ P⟫_ℂ ∧

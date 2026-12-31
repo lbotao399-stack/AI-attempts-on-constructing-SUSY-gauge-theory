@@ -23,17 +23,32 @@ HERE = Path(__file__).resolve().parent
 HEADER = rb"^import ([\w.]+)[ \t]*$"
 GROUP = "Batch.B"
 SUBSET = "SectorImports"
-# Direct imports of the period and joint-fit proofs outside the shared manifest.
+# Direct imports outside the shared manifest. The slope-selection proof
+# uses Hadamard's three-lines theorem on its own import branch.
 DIRECT = {
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Calculus.Deriv.Inv",
+    "Mathlib.Analysis.Complex.Hadamard",
     "Mathlib.Analysis.Convex.Radon",
     "Mathlib.Analysis.Normed.Module.Convex",
     "Mathlib.Analysis.NormedSpace.Multilinear.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
     "Mathlib.Data.Complex.FiniteDimensional",
+    "Mathlib.Data.Fin.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Real.Basic",
     "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.LinearAlgebra.LinearIndependent.Defs",
     "Mathlib.Topology.Baire.BaireMeasurable",
+    "Mathlib.Topology.ContinuousMap.Algebra",
 }
 # Submodules needed only to narrow a particular whole-Mathlib import.
 LOCAL = {
+    "Board.Mixed": ["Mathlib.Combinatorics.Enumerative.DoubleCounting"],
+    "Recon.Proof.PointPairingHeat": ["Mathlib.Analysis.Calculus.FDeriv.Star"],
+    "Recon.Proof.SpectralMeasure": ["Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap"],
+    "SectorRoot.Root": ["Mathlib.Analysis.InnerProductSpace.StarOrder"],
     "GoT.Defs": ["Mathlib.Data.Fintype.Parity"],
     "GoT.Lib.Point": ["Mathlib.Analysis.CStarAlgebra.Module.Constructions"],
     "GoT.Proof.StaticField": ["Mathlib.Analysis.Calculus.ParametricIntervalIntegral",
@@ -52,6 +67,14 @@ LOCAL = {
 }
 # Intermediate steps to the whole Mathlib import in the original, ungrouped graph.
 THROUGH = {
+    "Recon.Proof.SpectralMeasure": ["Recon.Stmt.Central", "LatticeDag.SectorNodes",
+                                    "LatticeGap.Checks.Tube", "LatticeGap.Checks.Radial"],
+    "Recon.Proof.PointPairingHeat": ["Recon.Proof.Boundary", "LatticeGap.Checks.Tube",
+                                     "LatticeGap.Checks.Radial"],
+    "Board.Mixed": ["Board.Planes", "Board.Period", "Board.Centre", "Board.Words",
+                    "Board.Cells", "Board.Pieces", "Board.Limit", "LatticeDag.Chessboard",
+                    "LatticeDag.Bounds", "LatticeDag.Compact", "LatticeGap.Checks.Dim",
+                    "LatticeGap.Final", "LatticeGap.Limit", "LatticeGap.Fields"],
     "GoT.Lib.Point": ["GoT.Compat"],
     "GoT.Proof.StaticField": ["GoT.Compat"],
     "GoT.Proof.VacuumValue": ["GoT.Compat"],
@@ -69,6 +92,14 @@ THROUGH = {
 }
 # The additive Haar no-atoms instance has size 148 in this group.
 SYNTH_SIZE = {"XuGap.RadialDirection": 256}
+
+# The independent flux identity uses real scalars, field_simp and
+# nlinarith. Its periodic complement also uses Finset.sum_smul.
+# Both modules previously saw all these declarations through Mathlib.Tactic.
+TACTICS = {
+    "XuGap.OriginalU05CurrentFluxTrace851": ["FieldSimp", "Linarith", "NormNum.RealSqrt", "Ring"],
+}
+SUM_MODULE = "Mathlib.Algebra.Module.BigOperators"
 
 
 def check(condition, message):
@@ -116,6 +147,11 @@ def narrow(texts):
         for name, source in texts.items()
     }
     changed[SUBSET] = "".join(f"import {m}\n" for m in modules).encode()
+    for name, extra in TACTICS.items():
+        check("Mathlib.Tactic" in imports(texts[name]), f"missing tactic import in {name}")
+        narrow_tactics = [f"Mathlib.Tactic.{t}" for t in extra]
+        check(set(narrow_tactics) <= set(modules), "unlisted tactic submodule")
+        changed[name] = "".join(f"import {m}\n" for m in [*narrow_tactics, SUM_MODULE]).encode() + changed[name]
     for name, extra in LOCAL.items():
         chain = [name, *THROUGH.get(name, ()), "Mathlib"]
         for parent, child in zip(chain, chain[1:]):
@@ -123,7 +159,7 @@ def narrow(texts):
         check(all(re.fullmatch(r"Mathlib(\.\w+)+", m) for m in extra), "invalid local import")
         changed[name] = "".join(f"import {m}\n" for m in extra).encode() + changed[name]
     required = {m for t in changed.values() for m in imports(t) if m.split(".")[0] == "Mathlib"}
-    expected = set(modules).union(DIRECT, *LOCAL.values())
+    expected = set(modules).union(DIRECT, *LOCAL.values(), {SUM_MODULE})
     check(required == expected, f"unlisted imports {required - expected}")
     return changed
 
@@ -161,6 +197,18 @@ def compact(texts):
     out[name] = out[name].replace(
         head, b"attribute [local instance 2000] SMulZeroClass.toSMul in\n" + head
     )
+    # Reuse the imported unit-integral bump witness. Repeating the same
+    # construction here times out on norm elaboration in this import set.
+    name = "Recon.Proof.WedgeKernelsBase"
+    start = out[name].index("  obtain ⟨ρ, ρ1⟩".encode())
+    end = out[name].index("  refine ⟨β, C, β1".encode(), start)
+    check(hashlib.sha256(out[name][start:end]).hexdigest() ==
+          "266fbdf1001f7a90d5a9201c32729f17a6d6c4f8585a78c7cd66c975b1fef6fd",
+          "unexpected bump proof")
+    out[name] = (out[name][:start] +
+                 ("  obtain ⟨_, _, _, _, ρ, ρ1, _⟩ := kernels_of_nodes "
+                  "(expFamily_of expFactor) cutoff coneDecay transform attach\n").encode() +
+                 out[name][end:])
     for group, chunk in groups.items():
         header, done, body = {}, set(), []
         for name in chunk:
@@ -175,6 +223,15 @@ def compact(texts):
             extra = depth(text)
             check(extra in (0, 1), f"unexpected scopes in {name}")
             source = re.sub(HEADER, rb"-- import \1", text, flags=re.M)
+            if name == "Recon.Proof.OpeTools":
+                # Alg abbreviates Sup Lett Lett. Fix the unused type
+                # parameter on each inclusion before resolving Module.
+                # Keep every statement and the two linear maps unchanged.
+                for inclusion, arg in (("ev", "W"), ("od", "U")):
+                    before = f"(sm_tay n).map ({inclusion} ∘ₗ tm l)".encode()
+                    after = f"(sm_tay n).map ({inclusion} ({arg} := Lett) ∘ₗ tm l)".encode()
+                    check(source.count(before) == 1, "unexpected sm_ope body")
+                    source = source.replace(before, after)
             prefix = b"\n-- " + name.encode() + b"\nsection\n"
             if name in SYNTH_SIZE:
                 prefix += f"set_option synthInstance.maxSize {SYNTH_SIZE[name]}\n".encode()

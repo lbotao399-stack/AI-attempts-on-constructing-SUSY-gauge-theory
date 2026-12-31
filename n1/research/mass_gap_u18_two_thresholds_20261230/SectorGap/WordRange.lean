@@ -98,8 +98,9 @@ theorem test_iff (T : Theory) (X : Module.End ℂ T.U.smooth) :
   have e (x y : T.U.smooth) : dist (x : T.H) (X y : T.H) ^ 2 =
       (⟪(x : T.H),(x : T.H)⟫_ℂ).re - 2 * (⟪(x : T.H),(X y : T.H)⟫_ℂ).re +
       (⟪(X y : T.H),(X y : T.H)⟫_ℂ).re := by
-    rw [dist_eq_norm, norm_sub_sq (𝕜 := ℂ), inner_self_eq_norm_sq (𝕜 := ℂ),
-      inner_self_eq_norm_sq (𝕜 := ℂ)]
+    have self (v : T.H) : (⟪v,v⟫_ℂ).re = ‖v‖ ^ 2 := inner_self_eq_norm_sq (𝕜 := ℂ) v
+    rw [self, self, dist_eq_norm]
+    exact norm_sub_sq (𝕜 := ℂ) _ _
   constructor
   · intro h x hx ε hε
     obtain ⟨y,hy,b⟩ := h x hx (ε^2) (sq_pos_of_pos hε)

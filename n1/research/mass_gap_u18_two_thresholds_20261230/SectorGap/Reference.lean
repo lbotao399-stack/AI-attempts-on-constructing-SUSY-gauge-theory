@@ -60,7 +60,8 @@ theorem cluster (d : ℝ) : Tendsto (polynomial d) atTop (𝓝 0) := by
   have c := ((inv_zero 0).pow 3).mul ((inv_zero (2*d)).pow 3)
   have l := (((((b.pow 2).const_mul 162).sub ((b.const_mul 300).mul c)).add
     ((c.pow 2).const_mul 900)).add (c.const_mul (300 * d⁻¹ ^ 6))).sub (b.const_mul (96 * d⁻¹ ^ 6))
-  simpa [polynomial] using l
+  unfold polynomial
+  simpa using l
 
 theorem zero : Tendsto total atTop (𝓝 0) := by
   simpa [total] using (cluster 2).add ((cluster 1).const_mul 3)

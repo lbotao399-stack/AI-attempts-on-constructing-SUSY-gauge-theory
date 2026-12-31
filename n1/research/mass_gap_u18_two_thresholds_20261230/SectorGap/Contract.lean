@@ -30,6 +30,10 @@ open MeasureTheory Filter Set GoT LatticeGap LatticeDag
 
 namespace SectorGap
 
+-- Use the same Borel structure as the indicated vacuum value in Scalar.
+local instance (priority := 2000) standardVolumeSpace : MeasurableSpace E4 :=
+  EuclideanSpace.instMeasurableSpaceReal (Fin 4)
+
 /-- The vacuum reading of the same label in every closed band
 up to the specified threshold. -/
 def ScalarCut (T : Theory) (V : T.L) (b z : ℂ) (e : ℝ) : Prop :=

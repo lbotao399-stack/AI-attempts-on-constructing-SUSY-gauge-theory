@@ -91,7 +91,8 @@ theorem point_sample (i : ι) (f : SpaceTest) (hf : HasCompactSupport (⇑f : Mo
     ⟪S.resolution.band j u,col S (Z.fields.smear i f) k (S.resolution.band k v)⟫_ℂ =
     ∫ x, f x * ⟪S.resolution.band j u,corner S (Z.fields.form i) x j k
       (S.resolution.band k v)⟫_ℂ := by
-  simp only [col_right,col_value,corner_on,band_pair]
+  rw [col_right, col_value]
+  simp only [corner_on, band_pair]
   exact Z.fields.sample i f hf (piece S j u) (piece S k v)
 
 def fields : ActualRNContinuumRegister (R := S.resolution) ι where

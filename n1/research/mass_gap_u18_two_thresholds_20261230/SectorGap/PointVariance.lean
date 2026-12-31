@@ -27,8 +27,8 @@ def normTest (M : Mixture) (Z : Family M.T.L) (o : Ops) (V : Fin 6 → Label) (i
 theorem adjoints (B : Built S G o M) (V : Fin 2 → Label) :
     M.read ∘ twice o.star V = twice M.T.star (M.read ∘ V) := by
   funext j
-  refine Fin.addCases (fun i => ?_) (fun i => ?_) j <;>
-    simp [twice, Function.comp_def, B.star]
+  induction j using Fin.addCases (m := 2) (n := 2) <;>
+    simp only [twice, Function.comp_apply, Fin.append_left, Fin.append_right, B.star]
 
 theorem bounds (B : Built S G o M) (F : Sector M.T) (op : Operators F.theory)
     (Z : Family M.T.L) (hZ : ∀ k V, Continues F.theory V (Z k V))
@@ -55,7 +55,7 @@ theorem read_mean (B : Built S G o M) (ops : Operators M.T) (hD : Decomposes D)
     (∫ a, read M (Y a) V i r s ∂D.μ) = first (Profiles.evaluate G) V i r s := by
   obtain ⟨h,e⟩ := mixed B ops hD hY (pair V i) (locations i r s)
     (axis_order (later_time hr hs i.1))
-  exact ⟨h.const_mul _, by unfold read first; rw [integral_const_mul,e]⟩
+  exact ⟨h.const_mul _, by unfold read first Profiles.evaluate; rw [integral_const_mul,e]⟩
 
 theorem reflected_mean (B : Built S G o M) (ops : Operators M.T) (hD : Decomposes D)
     (hY : ∀ᵐ a ∂D.μ, ∀ k V, Continues (D.F a).theory V (Y a k V))

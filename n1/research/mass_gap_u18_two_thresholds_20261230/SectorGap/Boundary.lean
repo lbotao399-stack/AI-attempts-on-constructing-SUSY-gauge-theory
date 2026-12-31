@@ -75,13 +75,13 @@ theorem ordered_int (d : DifferentiableOn ℂ F (tube k)) (hh : TimeOrdered h) :
     have c : Continuous (euclid (k := k)) := by
       refine continuous_pi fun j => continuous_pi fun μ => ?_
       by_cases hμ : μ = 0 <;> simp only [euclid, hμ, if_true, if_false] <;> fun_prop
-    exact ((d.continuousOn.continuousAt (tube_open.mem_nhds hu)).comp x c.continuousAt).mul
+    exact ((d.continuousOn.continuousAt (tube_open.mem_nhds hu)).comp c.continuousAt).mul
       (weigh_cont h).continuousAt
   · push_neg at hx
     obtain ⟨j, hj⟩ := hx
     refine (continuousAt_const (y := (0 : ℂ))).congr ?_
     filter_upwards [(continuous_apply j (π := fun _ : Fin k => E4)).continuousAt
-      (isClosed_tsupport (h j)).isOpen_compl.mem_nhds hj] with y hy
+      ((isClosed_tsupport (h j)).isOpen_compl.mem_nhds hj)] with y hy
     have z : weigh h y = 0 :=
       Finset.prod_eq_zero (Finset.mem_univ j) (image_eq_zero_of_nmem_tsupport hy)
     simp [z]
@@ -191,7 +191,8 @@ theorem probe_mix (d : DifferentiableOn ℂ F (tube k)) (hh : TimeOrdered h)
   refine move_differences euclid b (fun s x => ?_) (fun s => ?_) (fun s => ?_)
   · funext j μ
     by_cases hm : μ = 0
-    · simp only [hm, euclid, if_true, shift, Pi.add_apply, PiLp.add_apply, z, add_zero,
+    · subst μ
+      simp only [euclid, if_true, shift, Pi.add_apply, PiLp.add_apply, z, add_zero,
         Complex.ofReal_zero]
     · simp [euclid, shift, hm]
   · have dh : DifferentiableOn ℂ (fun z => F (shift (step b ∘ s) z)) (tube k) :=

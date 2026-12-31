@@ -58,7 +58,7 @@ def bracket (a b : Slot T) := a.act * b.act - b.act * a.act
 theorem raw (a b : Slot T) :
     bracket a b = T.field a.V a.f * T.field b.V b.f - T.field b.V b.f * T.field a.V a.f := by
   simp only [bracket,Slot.act,centred,mul_sub,sub_mul,smul_mul_assoc,mul_smul_comm,
-    one_mul,mul_one,smul_smul]
+    one_mul,mul_one,smul_sub,smul_smul]
   rw [mul_comm (mean T (T.field b.V b.f)) (mean T (T.field a.V a.f))]
   abel
 
@@ -91,8 +91,10 @@ theorem zero_variance (h : SYM T) (ga : GaussFour T) (a b : Slot T) :
     rw [product,mul_comm,sub_self]
   have norm : ⟪(u : T.H),(u : T.H)⟫_ℂ = 0 := by
     change ⟪((C T.Ω - mean T C • T.Ω : T.U.smooth) : T.H),(u : T.H)⟫_ℂ = 0
-    rw [Submodule.coe_sub,inner_sub_left,Submodule.coe_smul,inner_smul_left,first,second,
-      mul_zero,sub_zero]
+    rw [Submodule.coe_sub,inner_sub_left,Submodule.coe_smul,inner_smul_left]
+    change ⟪(C T.Ω : T.H),(u : T.H)⟫_ℂ -
+      star (mean T C) * ⟪(T.Ω : T.H),(u : T.H)⟫_ℂ = 0
+    rw [first,second,mul_zero,sub_zero]
   exact Subtype.ext (inner_self_eq_zero.mp norm)
 
 theorem compact_scalar (h : SYM T) (ga : GaussFour T) (a b : Slot T) (ea : T.par a.V = a.V)

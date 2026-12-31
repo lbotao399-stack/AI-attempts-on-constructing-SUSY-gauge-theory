@@ -18,7 +18,7 @@ open XuGap.ActualFiniteSU2OverlapU01
 variable {P : Programme} (X : Auxiliary P) (l : Word Label) (R : ℝ) (i N : ℕ)
 
 def shifted (a : ℂ) : Config (X.size N) → Obs (X.size N) :=
-  (R : ℂ) • (fun _ => 1) + a • Periodic.wordObs X i N l
+  (R : ℂ) • (fun _ : Config (X.size N) => (1 : Obs (X.size N))) + a • Periodic.wordObs X i N l
 
 theorem shifted_good (a : ℂ) : shifted X l R i N a ∈ Compact.Good (X.size N) :=
   Submodule.add_mem _ (Submodule.smul_mem _ _ (Compact.good_const 1))

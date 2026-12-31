@@ -77,8 +77,8 @@ theorem total_value (x : S.resolution.smooth)
   refine tendsto_nhds_unique (ht.inner (tendsto_const_nhds (x := (y:H))))
     (((S.resolution.exhaustive x).inner (tendsto_const_nhds (x := (F.back y:H)))).congr'
       (Eventually.of_forall (fun n => ?_)))
-  simp only [sum_inner,col_right,col_value,F.formal]
-  rfl
+  simp only [sum_inner,col_right]
+  simp only [col_value,F.formal,piece]
 
 theorem full_act : (full Z F).act = F.act := by
   apply LinearMap.ext
@@ -94,6 +94,7 @@ theorem paired (j k : ℕ) (x y : H) :
   rw [col_right,col_right,col_value,col_value]
   exact F.formal (piece S j x) (piece S k y)
 
+omit [CompleteSpace H] in
 theorem eq_core {R : UnitResolution H} {A B : CoreField R.smooth}
     (h : A.act = B.act) (k : A.back = B.back) : A = B := by
   cases A with

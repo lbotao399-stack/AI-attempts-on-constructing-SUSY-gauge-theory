@@ -42,7 +42,6 @@ theorem Scales.transfer (w : Scales) (B : Built S G o M) (F : Sector M.T) (h : W
     refine z.congr fun q => ?_
     change _ = readings H (w.r (ns q)) (w.s (ns q)) i.1 i.2.1 i.2.2
     rw [entry H i,read,e,← mul_sub]
-    rfl
   refine ⟨V,H,w.r ∘ ns,w.s ∘ ns,w.L,?_,c,fun _ => w.small_r _,fun _ => w.small_s _,
     w.shrink.comp hn.tendsto_atTop,w.ratio.comp hn.tendsto_atTop,
     w.det,w.block,l 0,l 1,l 2,l 3⟩

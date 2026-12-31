@@ -54,7 +54,7 @@ theorem wick (a b : Fin 6) :
     wedge (gammaSpin 3 * chargeSpin) p q * GaussianInt.toComplex (unit b q)) = _
   rw [h,Reference.matrix,Matrix.diagonal_mul]
   have d : GaussianInt.toComplex (diag a) = (![3,3,6,-6,-6,-6] : Fin 6 → ℂ) a := by
-    fin_cases a <;> simp [diag]
+    fin_cases a <;> simp [diag,map_ofNat]
   have e : other a = Equiv.swap (0 : Fin 6) 1 a := by
     fin_cases a <;> simp [other,Equiv.swap_apply_def]
   rw [d,e]

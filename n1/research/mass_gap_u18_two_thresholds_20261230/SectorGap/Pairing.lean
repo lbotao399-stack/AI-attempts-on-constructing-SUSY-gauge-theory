@@ -31,7 +31,6 @@ theorem after.trans {x y z : Fin 4 → ℂ} (a : after x y) (b : after y z) : af
   have sum : v x z = v x y + v y z := by
     ext i
     simp [v]
-    ring
   rw [e, sum]
   refine (norm_add_le _ _).trans_lt ((add_lt_add ((e _ _).mp a) ((e _ _).mp b)).trans_eq ?_)
   simp only [Complex.sub_im]
@@ -45,7 +44,8 @@ theorem ordered {z : ConfigC 4} (h : z ∈ tube 4) (i j : Fin 4) (lt : i < j) :
     have adj : after (z j.castSucc) (z j.succ) := h _ _ rfl
     by_cases e : i = j.castSucc
     · exact e.symm ▸ adj
-    · exact (ih (by omega)).trans adj
+    · have hij : i ≤ j.castSucc := Nat.le_of_lt_succ lt
+      exact (ih (lt_of_le_of_ne hij e)).trans adj
 
 theorem subpair {z : ConfigC 4} (h : z ∈ tube 4) {u : Fin 2 → Fin 4} (hu : u 0 < u 1) :
     z ∘ u ∈ tube 2 := by
@@ -87,7 +87,7 @@ theorem split (A B : ConfigR 2 → ℂ) (h : Tests 4) :
       (∫ x, A x * weigh (h ∘ P.left) x) * ∫ x, B x * weigh (h ∘ P.right) x := by
   have e := volume_measurePreserving_piCongrLeft (fun _ : Fin 4 => E4) P.e
   have s := volume_measurePreserving_sumPiEquivProdPi (fun _ : Fin 2 ⊕ Fin 2 => E4)
-  rw [← e.integral_comp', ← integral_prod_mul, ← s.integral_comp']
+  rw [← e.integral_comp', ← integral_prod_mul, ← Measure.volume_eq_prod, ← s.integral_comp']
   refine integral_congr_ae (Eventually.of_forall fun x => ?_)
   have f (y : ConfigR 4) : weigh h y =
       weigh (h ∘ P.left) (y ∘ P.left) * weigh (h ∘ P.right) (y ∘ P.right) := by

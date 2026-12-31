@@ -81,7 +81,7 @@ theorem realize (P : Programme) (s : Selection P.R) (c4 : SectorContinuation)
   · exact Eventually.of_forall fun _ => null s
 
 def SignedLimit (P : Programme) (s : Selection P.R) (p : Theory → Prop) : Prop :=
-  ∃ (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), RingAt (P.limit s).T S ξ ∧ ξ ≠ 0 ∧
+  ∃ (S : (P.limit s).T.ShortDistance 6 6) (ξ : ℂ), LatticeGap.RingAt (P.limit s).T S ξ ∧ ξ ≠ 0 ∧
     (ExtraGround (P.limit s).T ∧ ¬ MassGap (P.limit s).T) ∧
     ∃ D : Decomposition (P.limit s).T, Decomposes D ∧ ∃ G,
       IsLatticeLimit (P.R.sub s.p s.c s.hp s.hc) (family (P.limit s) D G) ∧

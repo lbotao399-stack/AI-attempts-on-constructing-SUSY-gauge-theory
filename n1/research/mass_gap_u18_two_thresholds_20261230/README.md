@@ -3,7 +3,7 @@
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) ·
 [Statement task #1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686) ·
 `overlap-adjoint-20261205` · pure four-dimensional $\mathcal N=1$
-$SU(2)$, adjoint overlap · U1.U18 · 30 December 2026 UTC.
+$SU(2)$, adjoint overlap · U1.U18 · 30–31 December 2026 UTC.
 
 Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
 [Contract](SectorGap/Contract.lean) · [Application](SectorGap/Application.lean) ·
@@ -17,6 +17,28 @@ The proposed proof is `SectorGap.conditional : SectorGap.Claim`.
 It needs uniform estimates on the interacting law. Its Lean verification
 status is recorded [separately](replay.md). No score change or scientific
 acceptance is recorded here.
+
+## Results of 31 December
+
+The shortest family test in this revision is
+[`conditional_of_ratios`](SectorGap/Application.lean).
+It retains the cut $[C,2C]$ and obtains a common cutoff without an
+energy growth estimate. It uses analytic control on a larger disk
+and still requires the actual [selected programme](SectorGap/CorrectedWords.lean).
+The [input inventory](closure.md) distinguishes this route from
+the original family argument.
+
+| Step | Result |
+|---|---|
+| Before selection | [Zero lists and simultaneous subtractions](zero-lists.md) replace a prescribed analytic normalization. [Two real ratios](ratio-windows.md) in each rational window characterize the bounded-deficit sign on the strip. |
+| Other family tests | [Finite centered moments](disk-moments.md), [signed current averages](current-sign.md) and [calibrated finite readings](finite-currents.md) give alternatives with different analytic inputs. |
+| Ordinary and ordered words | [Exact means and the quartic correction](quartic-order.md) give the full contact comparison through weight twelve. A gauge-invariant example requires a bilinear correction already at that weight. |
+| Magnetic pair | [One signed moment list](short-moments.md) replaces the earlier separate absolute-error test with the same positive margin. |
+| Selected Hilbert space | [Closed charge products](closed-products.md) identify the joint second domain and vacuum kernel from the SYM hypotheses alone. |
+| Additional continuum call | [Inverse moments](inverse-moments.md) and [projected readings](projected-readings.md) give scalar and spectator tests on that same registry. |
+
+For exact pins, commands, failed attempts and the distinction
+between module compilation and kernel replay see [replay.md](replay.md).
 
 ## What the statement says
 

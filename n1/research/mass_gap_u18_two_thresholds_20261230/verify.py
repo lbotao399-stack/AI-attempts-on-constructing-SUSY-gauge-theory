@@ -46,6 +46,13 @@ EREF = "87ad622d2ea42bf9364c64fb61274cfc7c801cbb"
 MASS = RESEARCH / "mass_gap_d01_ordered_mass_comparison_20261230"
 MREF = "9a6fbae9b207f9d4c0c0db2e30a10c344a724fb5"
 RANK = RESEARCH / "overlap_sector_rank_20261231/RnkClaim.lean"
+CAL = RESEARCH / "lattice_gap_charge_calibration_20261230"
+CREF = "45f55bfccafff3ef7bada9b9412e876b29fdabe8"
+AVERAGE_REF = "8a888ab19218a5b403edfe86024dfbc5860cbc37"
+SYMMETRY = RESEARCH / "overlap_lattice_symmetries_20261231"
+SYMMETRY_REF = "69741617af3ad3a14c29454b15122bd1d0c7cca6"
+SLOPE = RESEARCH / "overlap_energy_selection_20261231"
+SLOPE_REF = "d82facbfa5eec80d161e8c663fdbabb0d06d2254"
 RREF = "c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d"
 NREF = "b3649010169620f46e24fd8449670f902ea6cc95"
 NORMALIZED = RESEARCH / "mass_gap_u18_normalized_sector_20261230"
@@ -69,6 +76,15 @@ SUPPLIERS = {
 RECON = RESEARCH / "reconstruction_leaves_20261230"
 STATEMENT_TREE = "6fabb7f7b1a6d1271c7152baff43c46664eac0b8"
 PINS = {
+    SLOPE_REF: {SLOPE: "dd1686a71b175be4d77100fc921dcfd0e8f57fd2",
+                RECON: "7e2aaed95974eca09842dd9fa49eec42ecb7481c",
+                DAG: "6dd242b224672418b005b92226cf21309a68afde"},
+    CREF: {CAL: "0c0d5f33f998576f91780956d85c58bc8832d5a6"},
+    AVERAGE_REF: {OPEN_LEAVES: "a14c5e06121cfcf909c2aa9c1aea8e65075ea514",
+                  DAG: "4ac155b7df065187d3783d177cf6a4343916ae56"},
+    SYMMETRY_REF: {SYMMETRY: "75587f0ef303d30e82712793e6e5f280cb156a88",
+                   RECON: "7e2aaed95974eca09842dd9fa49eec42ecb7481c",
+                   OPEN_LEAVES: "2d8e9873ebf34e550cced304cb228fa2f5f5daa1"},
     NREF: {NORMALIZED: "83f11a20055fdaa94ee75db9bf56629bcd5b929f",
            MASS_LIFT: "bb35759c61acccba1d2500a46009ee6d6c8adcca",
            ST: STATEMENT_TREE, DAG: "4ac155b7df065187d3783d177cf6a4343916ae56"},
@@ -305,7 +321,196 @@ AxisTest.scalar_pair AxisTest.separate AxisTest.smul_left AxisTest.smul_right Ax
 AxisTest.spin AxisTest.star_star AxisTest.time_pair AxisTest.vanishing AxisTest.vec AxisTest.weight_real
 AxisTest.weight_zero
 AxisTest.charge_difference AxisTest.chiral_der AxisTest.constant_entry AxisTest.cross_vanish
-AxisTest.defect_chiral AxisTest.deriv_entry AxisTest.ward_der""".split()
+AxisTest.defect_chiral AxisTest.deriv_entry Inverse.distant Inverse.dense WordRange.Vacuum.tests
+WordRange.moments_of_tests WordRange.graph_of_tests Inverse.commutes
+Inverse.symmetric Inverse.square Inverse.Fourth.bounds
+Inverse.unchanged Inverse.start Inverse.Carries.add_letter
+Inverse.Carries.power Inverse.spectator Inverse.Fourth.kill
+Inverse.EitherTest.kill Inverse.both CheckedSector.registered_on
+ExpCut.tilted_term ExpCut.tail ExpCut.budget
+ExpCut.uniform_tail ExpCut.Tilt.range_rise ExpCut.Tilt.lifted_eq
+ExpCut.Tilt.lift_integrable ExpCut.Tilt.list_eq ExpCut.Tilt.list_integrable
+ExpCut.Tilt.base_le ExpCut.Tilt.estimate ExpCut.Tilt.calibrated
+ExpCut.Tilt.check_sound ExpCut.Tilt.check_complete Gauge.loop_floor
+Gauge.narrow Gauge.clipped_cont Gauge.clipped_bound
+Gauge.clipped_eq Gauge.restore Gauge.neutral_zero
+MomentTest.short_pair MomentTest.single_sound MomentTest.single_complete
+MomentTest.single_iff MomentTest.from_response pair_single
+conditional_of_moments FromMoments.vol_pos FromMoments.certifiedA FromMoments.certifiedP
+FromMoments.pay_upper FromMoments.bound_iff FromMoments.decrement_pos FromMoments.decrement_le
+FromMoments.pay_lower FromMoments.anchor_iff FromMoments.point_error FromMoments.small_iff
+FromMoments.checks_iff FromMoments.grid_iff FromMoments.family DiskGauge.continuous_spin
+DiskGauge.spin_range DiskGauge.product DiskGauge.center_eq DiskGauge.spin_eq DiskGauge.flux_eq
+FromMoments.compare_limits FromMoments.nearby FromMoments.difference FromMoments.transfer
+FromMoments.read FromMoments.statistic DiskTail.Law.zero DiskTail.Law.positive DiskTail.Law.weighted
+DiskTail.Law.integrate DiskTail.Law.unscaled DiskTail.Law.certified DiskTail.norm_coef
+DiskTail.exp_sum DiskTail.truncate DiskTail.uniform
+Charges.cut_entry Charges.mixed Charges.actual Charges.actual_time Charges.closed
+Charges.translation_sym Charges.keep Charges.translation_essential Charges.speed
+Charges.velocity_bounded Charges.symbol Charges.relative Charges.dominates Charges.cut_momentum
+Charges.criterion Charges.component_domain Charges.lower_limit Charges.repeated Charges.product_bound
+Charges.time_of_twice Charges.product_domain Charges.product_cost Charges.product_cut
+Charges.product_limit Charges.two_squares Charges.sum_squares Charges.commute_time Charges.move_axis
+Charges.second Charges.part_le Charges.second_at_cut Charges.first_of_time
+Charges.origin Charges.no_gap_kernel Charges.charge_eq Charges.same_graph Charges.same_products
+Charges.original_kernel Charges.original_vacuum Charges.physical Charges.reconstructed
+same_words same_blueprint
+Application.charged
+Subtraction.simultaneous Subtraction.local_iff Subtraction.inputs_iff conditional_for_all
+Multiplier.eighth Multiplier.peel_one Multiplier.peel Multiplier.control Subtraction.ordinary
+Subtraction.same Subtraction.Ordinary.one_side Subtraction.Ordinary.close Subtraction.Close.symm
+Subtraction.rescale Subtraction.Close.twist Subtraction.Close.small Subtraction.lower_of_above
+Subtraction.Close.on_selection Subtraction.Close.vacuum Subtraction.Close.move
+Subtraction.Close.growth Subtraction.Close.sign Subtraction.Close.tests Multiplier.extend
+Multiplier.change
+conditional_of_zeros ZeroGrid.reverse_triangle ZeroGrid.schwarz ZeroGrid.two_sided ZeroGrid.wide
+MonicGrid.affine MonicGrid.leading MonicGrid.find MonicGrid.sample MonicGrid.grid ZeroGrid.toll_pos
+ZeroGrid.charge ZeroGrid.Chart.maps ZeroGrid.Chart.forward ZeroGrid.Chart.remove
+ZeroGrid.Chart.necessary ZeroGrid.Chart.mean ZeroGrid.Chart.cost ZeroGrid.Chart.spend
+SymmetricLog.reflects SymmetricLog.regular SymmetricLog.symmetric SymmetricLog.lift
+SymmetricLog.exists_price SymmetricLog.Price.on_real ZeroGrid.Chart.inside ZeroGrid.Chart.node
+ZeroGrid.Chart.of_count ZeroGrid.Chart.count ZeroGrid.Outside.bounds ZeroGrid.Outside.inherit_tests
+ZeroGrid.coord_norm ZeroGrid.coord_bound ZeroGrid.scaled ZeroGrid.back ZeroGrid.exists_chart
+ZeroGrid.cancel_dense ZeroGrid.Chart.hits ZeroGrid.Chart.price_norm ZeroGrid.Chart.actual
+ZeroGrid.Chart.modulus ZeroGrid.Chart.bounded ZeroGrid.Chart.relative_iff ZeroGrid.Listing.count_iff
+ZeroGrid.Listing.per_box ZeroGrid.Listing.relative_iff ZeroGrid.Listing.rate_iff
+ZeroGrid.Listing.small_iff ZeroGrid.Listing.checks_iff ZeroGrid.Listing.local_iff
+ZeroGrid.Listing.family_iff ZeroGrid.many ZeroGrid.unit ZeroGrid.small ZeroGrid.multiply
+ZeroGrid.loss_pos ZeroGrid.gain_pos ZeroGrid.gain_exact ZeroGrid.witness ZeroGrid.Drive.sub
+ZeroGrid.Drive.ordinary ZeroGrid.Drive.magnetic ZeroGrid.Drive.reflect ZeroGrid.Drive.center
+ZeroGrid.Drive.chart ZeroGrid.Drive.exists_list ZeroGrid.Listing.roots
+ZeroGrid.Listing.ordinary_bound ZeroGrid.Listing.ordinary_real ZeroGrid.Listing.magnetic_real
+ZeroGrid.Listing.secant ZeroGrid.Listing.read_eq ZeroGrid.Listing.statistic
+conditional_of_cells Calibrated.upper Calibrated.vacuum Calibrated.atLevel_iff Calibrated.of_small
+Calibrated.Thin.growth Calibrated.Reflected.upper Calibrated.fixed_floor Calibrated.cell_floor
+Calibrated.Inputs.zeros Calibrated.from_limits Calibrated.use_trace Calibrated.Linked.sign
+conditional_on_strip Bands.price Bands.Growth.more Bands.Sign.more Bands.cover BareRunning.slope_pos
+BareRunning.step_pos BareRunning.time_pos BareRunning.time_eq BareRunning.time_next
+BareRunning.time_lim BareRunning.next_log BareRunning.log_small BareRunning.Schedule.cost_pos
+BareRunning.Schedule.base_pos BareRunning.Schedule.increment BareRunning.Schedule.step_bound
+BareRunning.Schedule.limit BareRunning.Schedule.offset_bounds BareRunning.Schedule.moves
+BareRunning.Schedule.z_equal BareRunning.Schedule.raw BareRunning.Schedule.vol_next
+BareRunning.Schedule.unit_rate BareRunning.Schedule.cap BareRunning.Schedule.cost_transfer
+Multiplier.shared Calibrated.LinkedOn.nonneg EnergyGrid.Normal.bare_one
+EnergyGrid.Normal.moving_energy EnergyGrid.Normal.first_pos EnergyGrid.first_bound
+BareRunning.Schedule.massless BareRunning.Schedule.fits BareRunning.Schedule.lattices
+BareRunning.Schedule.at_real BareRunning.Schedule.shift BareRunning.Schedule.same_size
+BareRunning.Schedule.translated BareRunning.Schedule.rate Multiplier.shifted
+BareRunning.Schedule.restrict BareRunning.Schedule.price_at BareRunning.Schedule.short_growth
+BareRunning.Schedule.short_sign BareRunning.Schedule.tail_iff
+BareRunning.Schedule.Measurements.estimates BareRunning.Schedule.capture BareRunning.Schedule.descend
+BareRunning.Schedule.first_energy EnergyGrid.uniform_period BareRunning.Schedule.strip_iff
+CheckedSector.registered_projected Splitting.exists_lift Splitting.rest_apply Splitting.exact_zero
+Splitting.ker Modes.diff_sample Modes.diff_part Modes.part_mem Modes.test_size
+FinitePartTest.separate FinitePartTest.prescribe FinitePartTest.exact_iff Continuum.prepare
+Continuum.at_tests Continuum.residual_iff Continuum.all_parts Continuum.of_comparison
+Continuum.supply ProjectedReadings.supply Readings.project projected_iff Modes.choose_tests
+Modes.test_law Modes.exact_iff Modes.dual_iff Modes.holds Modes.repaired
+conditional_of_cutoffs Calibrated.PanelAt.upper FiniteCell.Currents.contraction FiniteCell.Cost.pos
+FiniteCell.Column.estimate FiniteCell.Column.pay FiniteCell.Column.floor FiniteCell.unit
+FiniteCell.conserve FiniteCell.flux_correct FiniteCell.action FiniteCell.bounded
+FiniteCell.relative_conserved FiniteCell.exact_measured FiniteCell.Measured.calibration
+FiniteCell.square_price FiniteCell.Samples.growth FiniteCell.Samples.sign FiniteCell.Inputs.estimates
+FiniteCell.speed_one FiniteCell.OnGrid.pass FiniteCell.Probe.absolute FiniteCell.Probe.lower
+FiniteCell.Trace.fit FiniteCell.contact_sum FiniteCell.Errors.control FiniteCell.units
+FiniteCell.absolute_energy FiniteCell.sign_energy FiniteCell.interior FiniteCell.moving_probes
+EnergyGrid.right_in EnergyGrid.last_node EnergyGrid.right_follow BareRunning.Schedule.extend_bounds
+FiniteCell.Trace.of_parts FiniteCell.Errors.of_parts FiniteCell.total_standard FiniteCell.add_read
+FiniteCell.total_read FiniteCell.split FiniteCell.recenter
+SiteMean.exact_value SiteMean.single_zero SiteMean.centre SiteMean.scalars SiteMean.assemble
+SiteMean.coeff_apply SiteMean.supported SiteMean.coefficient_site SiteMean.odd SiteMean.reflected
+SiteMean.sum_rule SiteMean.between SiteMean.local_value SiteMean.mirror
+LocalOrder.monomial LocalOrder.empty LocalOrder.letter LocalOrder.pair LocalOrder.apart
+LocalOrder.one_row LocalOrder.left_row LocalOrder.right_row LocalOrder.moves LocalOrder.shifted
+LocalOrder.derivative LocalOrder.bare LocalOrder.fixed Gauge.planes
+LocalOrder.agreement LocalOrder.bridge LocalOrder.massless_bridge LocalOrder.covered
+LocalOrder.residual LocalOrder.centre LocalOrder.correlation LocalOrder.same LocalOrder.low_bridge
+LocalOrder.unchanged LocalOrder.Removed.add LocalOrder.Removed.smul LocalOrder.removed_sum
+LocalOrder.gluinos LocalOrder.factors LocalOrder.length_cost LocalOrder.low_word LocalOrder.low_raw
+LocalOrder.low_smear
+LocalOrder.compatible_iff LocalOrder.three LocalOrder.compatible_three LocalOrder.expand_factor
+LocalOrder.support LocalOrder.distinct LocalOrder.fine LocalOrder.fine_agreement
+LocalOrder.fine_bridge LocalOrder.located LocalOrder.by_coefficients LocalOrder.centre_of_removed
+LocalOrder.of_removed LocalOrder.half LocalOrder.rotate LocalOrder.invariant LocalOrder.average_word
+LocalOrder.three_signs LocalOrder.select_three LocalOrder.projected LocalOrder.high_raw
+LocalOrder.high_poly LocalOrder.high_smear LocalOrder.rows LocalOrder.equal_site LocalOrder.commute
+LocalOrder.two LocalOrder.left_two LocalOrder.right_two LocalOrder.one_each LocalOrder.pair_cases
+LocalOrder.two_rows LocalOrder.twice_differentiated LocalOrder.moved_coord LocalOrder.no_double
+LocalOrder.step LocalOrder.reverse_step LocalOrder.either_step LocalOrder.crossed
+LocalOrder.twice_shift LocalOrder.backtrack LocalOrder.minimum LocalOrder.cubic LocalOrder.triple
+FiniteCell.sum_current FiniteCell.sum_reflected FiniteCell.one_read FiniteCell.identify
+FiniteCell.basis_dim FiniteCell.bar_dim FiniteCell.adjoint_dim FiniteCell.entry
+FiniteCell.read_plain FiniteCell.read_div FiniteCell.read_right FiniteCell.read_nested
+FiniteCell.all_readings FiniteCell.reading_contraction
+SiteMean.ren SiteMean.prescription SiteMean.bridge_iff SiteMean.conventions
+SiteMean.words SiteMean.recorded SiteMean.current_name
+FiniteCell.Three.signed FiniteCell.Three.pair FiniteCell.Three.form FiniteCell.Signed.panel
+FiniteCell.names_on_box FiniteCell.allowed FiniteCell.one_component
+FiniteCell.Direct.probe
+conditional_of_plain FiniteCell.OrdinarySamples.samples FiniteCell.OrdinaryInputs.inputs
+common_selections
+conditional_of_corrected SiteMean.repaired_prescription SiteMean.repaired_iff SiteMean.repaired_low
+SiteMean.corrected_words SiteMean.corrected LocalOrder.advanced LocalOrder.travel
+LocalOrder.parity_obstruction LocalOrder.distinct_sites LocalOrder.odd_kernel LocalOrder.odd_pair
+LocalOrder.third_order LocalOrder.Quartic.four_sites LocalOrder.Quartic.bridge
+LocalOrder.Quartic.high_iff LocalOrder.Quartic.residual_iff LocalOrder.Quartic.Compared.add
+LocalOrder.Quartic.Compared.smul LocalOrder.Quartic.compared_sum LocalOrder.Quartic.short
+LocalOrder.Quartic.minimal LocalOrder.Quartic.at_four LocalOrder.Quartic.few
+LocalOrder.Quartic.projected_word LocalOrder.Quartic.local_field LocalOrder.Quartic.price
+LocalOrder.Quartic.power_drop LocalOrder.Quartic.corrected_bound LocalOrder.Quartic.coefficients
+LocalOrder.Quartic.inverse LocalOrder.Quartic.unchanged_label LocalOrder.Quartic.generator
+LocalOrder.Quartic.linear LocalOrder.Quartic.rotated_four LocalOrder.Quartic.field_coord
+LocalOrder.Quartic.field_turn LocalOrder.Quartic.contraction_coord LocalOrder.Quartic.orthogonal
+LocalOrder.Quartic.contraction_turn LocalOrder.Quartic.field_add LocalOrder.Quartic.field_smul
+LocalOrder.Quartic.left_add LocalOrder.Quartic.right_add LocalOrder.Quartic.left_smul
+LocalOrder.Quartic.right_smul LocalOrder.Quartic.by_coord LocalOrder.Quartic.local_contact
+LocalOrder.Quartic.ordered_pair LocalOrder.Quartic.ordered_lower LocalOrder.Quartic.ordered_product
+LocalOrder.Quartic.corrected LocalOrder.Quartic.on_word LocalOrder.Quartic.on_four
+LocalOrder.Quartic.embedding LocalOrder.Quartic.weight LocalOrder.Quartic.classified
+LocalOrder.Quartic.word_sum LocalOrder.Quartic.finite LocalOrder.Quartic.small
+LocalOrder.Quartic.prepend LocalOrder.Quartic.preserve LocalOrder.Quartic.same_shape
+LocalOrder.Quartic.vanishes LocalOrder.Quartic.equivariant LocalOrder.Quartic.pair_scale
+LocalOrder.Quartic.generator_at LocalOrder.Quartic.two_at LocalOrder.Quartic.four_at
+LocalOrder.Quartic.mix_at LocalOrder.Quartic.physical LocalOrder.Quartic.two_weight
+LocalOrder.Quartic.two_mem LocalOrder.Quartic.mix_mem LocalOrder.Quartic.term_eq
+LocalOrder.Quartic.range_raw LocalOrder.Quartic.range_poly LocalOrder.Quartic.nilpotent
+LocalOrder.Quartic.two_coeff LocalOrder.Quartic.term_coeff LocalOrder.Quartic.range_coeff
+LocalOrder.Quartic.adjust_apply LocalOrder.Quartic.below LocalOrder.Quartic.preserves
+LocalOrder.Quartic.undo LocalOrder.Quartic.supported LocalOrder.Quartic.smeared
+LocalOrder.Quartic.centered LocalOrder.Quartic.correlations LocalOrder.Quartic.through_twelve
+LocalOrder.Square.source_mem LocalOrder.Square.source_at LocalOrder.Square.source_defect
+LocalOrder.Square.obstruction LocalOrder.Square.pick_word LocalOrder.Square.pick_pair
+LocalOrder.Square.read_one LocalOrder.Square.slots_first LocalOrder.Square.slots_second
+LocalOrder.Square.read_lower LocalOrder.Square.detects LocalOrder.Square.not_scalar
+LocalOrder.Square.contraction LocalOrder.Square.opposite LocalOrder.Square.insertion
+LocalOrder.Square.square LocalOrder.Square.cancel LocalOrder.Square.same_up LocalOrder.Square.same_dn
+LocalOrder.Square.forward LocalOrder.Square.backward LocalOrder.Square.first LocalOrder.Square.second
+LocalOrder.Square.double LocalOrder.Square.separate
+data_on_selection conditional_of_ratios conditional_of_panels BareRunning.Schedule.inside_buffer
+BareRunning.Schedule.inside_radius BareRunning.Schedule.restrict_upper
+BareRunning.Schedule.restrict_lower BareRunning.Schedule.extend_sign BareRunning.Schedule.seven
+BareRunning.Schedule.selected BareRunning.Schedule.width BareRunning.Schedule.same
+BareRunning.Schedule.room BareRunning.Schedule.buffered_shift BareRunning.Schedule.scalar_shift
+RatioTest.derivative RatioTest.between RatioTest.Endpoints.mixed RatioTest.station
+FiniteCell.RelativePanel.bound Multiplier.shifted_price RatioTest.diagonal RatioTest.pass
+RatioTest.Windows.sign RatioTest.Endpoints.sign RatioTest.Mixed.sign RatioTest.right_slope
+RatioTest.pair_of_station RatioTest.endpoints_of_sign RatioTest.endpoints_iff RatioTest.mixed_iff
+RatioTest.interchangeable RatioTest.choose RatioTest.uniform
+AxisTest.ward_der
+FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
+FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
+FluxTest.of_diagonal FluxTest.Matches.limit FluxTest.charge_bound
+FluxTest.recover_sign FluxTest.floors FluxTest.Balance.transfer
+FluxTest.ModelAt.witness FluxTest.Cylinders.large FluxTest.Small.growth
+FluxTest.Large.sign FluxTest.Inputs.grid FluxTest.reproduce
+FluxTest.price FluxTest.Balance.recover FluxTest.sharp
+FluxTest.extremal_pos FluxTest.pairs_miss FluxTest.minimax
+FluxTest.lower FluxTest.near_scale FluxTest.far_scale
+FluxTest.upper_time FluxTest.Flow.short FluxTest.Flow.estimate
+FluxTest.step_bound FluxTest.Far.first FluxTest.Far.second
+FluxTest.Far.remainder FluxTest.decreasing FluxTest.near_bound
+FluxTest.Panel.read_sum FluxTest.Panel.expand FluxTest.Panel.read_matrix
+FluxTest.Panel.Positive.bound FluxTest.from_reflection conditional_of_currents""".split()
 
 
 def ensure(test, why):
@@ -399,6 +604,109 @@ def independent_source():
     ensure(peer.split(start)[1].split("\n\n")[0] == own.split(start)[1].split("\n\n")[0],
            "free-field independence criterion changed")
     print("PASS identical FreeIndependent body at", RREF, flush=True)
+    source = (HERE / "SectorGap/Contract.lean").read_text()
+    app = (HERE / "SectorGap/Application.lean").read_text()
+    lhs = source.split("def Assemble (input :", 1)[1].split(" : Prop :=\n", 1)[1].split("\n\n")[0]
+    rhs = app.split("def CurrentClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(lhs.count("EnergyGrid.Local") == lhs.count("input X") == 1 and
+           lhs.replace("EnergyGrid.Local", "FluxTest.Inputs").replace("input X", "Blueprint X") == rhs,
+           "current application changes another hypothesis or conclusion")
+    print("PASS current application retains the selection quantifiers and full outcome.", flush=True)
+    words = (HERE / "SectorGap/MomentWords.lean").read_text()
+    before = source.split("structure WordInputs ", 1)[1].split("\n\n")[0]
+    after = words.split("structure MomentWords ", 1)[1].split("\n\n")[0]
+    ensure(before.count("MomentTest.Moments X") == 1 and
+           before.replace("MomentTest.Moments X", "MomentTest.Single X 1") == after,
+           "one-list alternative changes another word input")
+    before = source.split("def Blueprint ", 1)[1].split("\n\n")[0]
+    after = words.split("def MomentBlueprint ", 1)[1].split("\n\n")[0]
+    ensure(before.count("WordInputs") == 1 and before.replace("WordInputs", "MomentWords") == after,
+           "one-list alternative changes another programme input")
+    moment = app.split("def MomentClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    canonical = (lhs.replace("S : Energy.Disk fam", "u : PhysicalSector.Bare fam")
+                    .replace("\n      {W : ℕ → ℕ → ℂ → ℂ}, Energy.Formulas S W →", ",")
+                    .replace("EnergyGrid.Local S", "FromMoments.Inputs u")
+                    .replace("S.w a (p i) (c N)", "(u.W (p i) (c N) a).re")
+                    .replace("input X", "MomentBlueprint X"))
+    ensure(canonical == moment, "moment application changes another hypothesis or conclusion")
+    print("PASS moment application retains the subtraction, selection and full outcome.", flush=True)
+    every = app.split("def EveryClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    chosen = ("BoundsSplit.VacuumLower (tr := (fam.tr a).sub p c hp hc) "
+              "(fun i N => (u.W (p i) (c N) a).re)")
+    ensure(moment.count(chosen) == 1 and
+           moment.replace(chosen, "Subtraction.EveryLower fam u.R a p c hp hc") == every,
+           "simultaneous application changes another hypothesis or conclusion")
+    print("PASS simultaneous estimates keep the chosen cutoff and period maps.", flush=True)
+    zeros = app.split("def ZeroClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    expected = (every.replace("u : PhysicalSector.Bare fam", "d : ZeroGrid.Drive fam")
+                     .replace("FromMoments.Inputs u", "ZeroGrid.Inputs d")
+                     .replace("fam u.R", "fam d.R"))
+    ensure(zeros == expected, "zero-list application changes the programme or conclusion")
+    print("PASS zero-list application constructs the subtraction before selection.", flush=True)
+    cells = app.split("def CalibratedClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(zeros.replace("ZeroGrid.Inputs d", "Calibrated.Inputs d") == cells,
+           "calibrated application changes the programme or conclusion")
+    print("PASS calibrated measurements change only the family premise.", flush=True)
+    strip = app.split("def StripClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    body = zeros[zeros.index("    ∀ {G :"):]
+    tail = (body.replace("fam h₀ hI", "s.family s.cost_pos s.fits")
+                .replace("fam.tr", "s.family.tr").replace("fam d.R", "s.family s.drive.R")
+                .replace("Fitted fam", "Fitted s.family").replace("G j l", "G s.j 1"))
+    ensure(strip == "  ∀ (s : BareRunning.Schedule), s.Measurements →\n" + tail,
+           "strip application changes the programme or conclusion")
+    print("PASS concrete trajectory retains all selection maps and the full outcome.", flush=True)
+    cutoff = app.split("def CutoffClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(strip.replace("s.Measurements", "FiniteCell.Inputs s") == cutoff,
+           "cutoff application changes the programme or conclusion")
+    print("PASS finite cutoff application changes only the family measurements.", flush=True)
+    plain = app.split("def PlainClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(cutoff.replace("FiniteCell.Inputs s", "FiniteCell.OrdinaryInputs s")
+           .replace("MomentBlueprint X", "SiteMean.Recorded X") == plain,
+           "ordinary readings change the selection maps or the outcome")
+    print("PASS ordinary readings preserve the trajectory, both selections and the outcome.", flush=True)
+    old = (HERE / "SectorGap/CutoffGrid.lean").read_text()
+    new = (HERE / "SectorGap/PlainFamily.lean").read_text()
+    grid = old.split("def OnGrid ", 1)[1].split(": Prop :=", 1)[1].split("\n\n")[0]
+    samples = old.split("def Samples ", 1)[1].split("\n\n")[0]
+    unfolded = samples.replace("OnGrid L d K (price η K) ε I i", grid.replace(
+        "Probe d W", "Direct d (price η K)"))
+    direct = new.split("def OrdinarySamples ", 1)[1].split("\n\n")[0]
+    ensure(unfolded.split() == direct.split(),
+           "ordinary measurements change the order of the mesh or threshold quantifiers")
+    fixed = app.split("def CorrectedClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(plain.replace("SiteMean.Recorded X", "SiteMean.Corrected X") == fixed,
+           "quartic correction changes the ordinary mesh, selections or outcome")
+    original = (HERE / "SectorGap/MeanWords.lean").read_text()
+    changed = (HERE / "SectorGap/CorrectedWords.lean").read_text()
+    conditions = original.split("structure Measurements ", 1)[1].split("\n\n")[0]
+    adjusted = changed.split("structure CorrectedTests ", 1)[1].split("\n\n")[0]
+    ensure(conditions.replace("LocalOrder.WithHigh", "LocalOrder.Quartic.Residual")
+           .replace("ordered X", "repaired X").replace("P X.R0", "P (repaired X).R") == adjusted,
+           "quartic correction changes another measurement")
+    original = original.split("def Recorded : Prop :=\n", 1)[1].split("\n\n")[0]
+    changed = changed.split("def Corrected : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(original.replace("Measurements", "CorrectedTests")
+           .replace("ordered X", "repaired X") == changed,
+           "quartic correction changes the setup, choices or point test")
+    print("PASS quartic correction preserves all other measurements.", flush=True)
+    ratios = app.split("def RatioClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    panels = app.split("def PanelClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(fixed.replace("FiniteCell.OrdinaryInputs s", "RatioTest.Inputs s") == ratios and
+           ratios.replace("RatioTest.Inputs s", "RatioTest.WithPanels s") == panels,
+           "rational probes change the selected family, interval, programme or conclusion")
+    print("PASS rational tests retain both selections on the original cut.", flush=True)
+    reg = (HERE / "SectorGap/Registered.lean").read_text()
+    proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
+    old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
+    new = proj.split("structure ProjectedReadings ", 1)[1].split("\n\n")[0]
+    prefix = old[:old.index("  correction : ")]
+    rest = old[old.index("  err : "):]
+    comparison = old[old.index("  limit : "):old.index("  err : ")]
+    ensure(comparison.startswith("  limit : A.comparison\n") and comparison.endswith(" correction K\n")
+           and new == prefix + comparison.replace("  limit : A.comparison", "  residual : A.residual")
+           .replace(" correction K\n", "\n") + rest,
+           "projected data change a spectator, tensor, error, or surface input")
+    print("PASS projected reading uses the same chart, rows, collisions and surface terms.", flush=True)
 
 
 def new_files(got):
@@ -412,7 +720,8 @@ def new_files(got):
         got.OURS = (*before, "SectorGap", "LatticeOpen", "PhysicalSector", "PositiveMass", "Board", "LatticeMove", "LatticeGap", "LatticeDag", "Map", "Recon", "PointForm",
                     "SectorCharge", "OneVacuum", "SectorRoot", "LimitForm", "SchwartzKernel",
                     "Shell", "TorusSum", "RealFlux", "WardReal", "CoreDense", "IrExtend", "IrCoefficient", "IrScalar",
-                    "MixSpace", "MixTranslate", "IrDense", "OddFaces", "PuBlend")
+                    "MixSpace", "MixTranslate", "IrDense", "OddFaces", "PuBlend",
+                    "ChargeCalibration", "LatticeSymm", "SlopeSelection")
         for n, f in sorted(files.items()):
             text = f.read_bytes().decode("utf-8")
             imports = got.scan(n, text)
@@ -624,6 +933,133 @@ def e4_files(base, got, directory):
     print(f"PASS {len(rows)} E4 modules, {len(new)} new and {len(rows)-len(new)} identical.", flush=True)
 
 
+def calibration_catalog():
+    data = git("cat-file", "blob", f"{CREF}:{CAL}/UPSTREAM.tsv")
+    ensure(hashlib.sha256(data).hexdigest() ==
+           "773463eea8f4733293369ed95f4ff7a6ba34a6d915b2222dfd86cb6b5a8141d1",
+           "calibration manifest changed")
+    rows = [line.split("\t") for line in data.decode().splitlines()]
+    table = {n: (sha, Path(path)) for n, sha, path in rows}
+    ensure(len(table) == len(rows), "duplicate calibration pin")
+    return table
+
+
+def calibration_files(base):
+    """Only the import closure of Growth and its seven new XuGap inputs."""
+    temp = base / "_calibration"
+    folder = CAL / "ChargeCalibration"
+    package(temp, CREF, folder)
+    sources = {"ChargeCalibration." + p.stem: p for p in (temp / folder).glob("*.lean")}
+    chosen, todo = {}, ["ChargeCalibration.Growth"]
+    while todo:
+        n = todo.pop()
+        if n not in chosen:
+            path = chosen[n] = sources[n]
+            text = path.read_text()
+            names = re.findall(r"^#print axioms (\S+)$", text, re.M)
+            ensure(names and names == ["ChargeCalibration." + t for t in
+                                       re.findall(r"^theorem (\w+)", text, re.M)], f"reports in {n}")
+            todo.extend(re.findall(r"^import (ChargeCalibration\.\w+)$", text, re.M))
+    ensure(len(chosen) == 38, "charge calibration reachability")
+    catalog = calibration_catalog()
+    fields = ("ActualDeficitRatio", "AdaptiveCalibration", "AdaptiveLevel",
+              "AdaptiveNormalization", "CurrentFluxTrace", "PeriodicComplement", "ShrinkCell")
+    keys = ["XuGap.OriginalU05" + suffix + "851" for suffix in fields]
+    copy_blobs(temp, CREF, [catalog[n][1] for n in keys])
+    return chosen | {n: temp / catalog[n][1] for n in keys}
+
+
+def compare_calibration(texts, deps):
+    """Check every shared source against #2302 before any compact transformation."""
+    catalog = calibration_catalog()
+    reached, todo = set(), ["ChargeCalibration.Growth"]
+    while todo:
+        n = todo.pop()
+        if n not in reached:
+            reached.add(n)
+            todo.extend(deps[n])
+    overlap = reached & catalog.keys()
+    ensure("LatticeDag.FieldNodes" in overlap and "Recon.Proof.Partition" in overlap,
+           "missing calibration dependencies")
+    for n in sorted(overlap):
+        sha, path = catalog[n]
+        current = hashlib.sha256(texts[n]).hexdigest()
+        if n != "LatticeDag.FieldNodes":
+            ensure(current == sha, f"calibration bytes differ in {n}")
+            continue
+        # Retain the existing DAG. The only difference is inside three block comments.
+        other = git("cat-file", "blob", f"{CREF}:{path}")
+        ensure(current == "6b3609917869bf669199e6e57354b86829c28cd6318470610a3a0bac132fb65c"
+               and hashlib.sha256(other).hexdigest() == sha and
+               re.sub(rb"/-.*?-/", b"", other, flags=re.S) ==
+               re.sub(rb"/-.*?-/", b"", texts[n], flags=re.S), "field nodes mismatch")
+    print(f"PASS 38 calibration modules and {len(overlap)} supplier pins "
+          "(FieldNodes comments differ).", flush=True)
+
+
+def symmetry_files(base):
+    """Rebuild the two symmetry closures against the original open leaves.
+
+    The averaged scalar was first introduced with precisely this DAG.
+    The later roots have different hypotheses. Only the unchanged scalar
+    interface and its proof are used by the symmetry package's Data module.
+    """
+    dest = base / "_symmetry"
+    path = OPEN_LEAVES / "LatticeOpen/Scalar.lean"
+    copy_blobs(dest, AVERAGE_REF, [path])
+    scalar = (dest / path).read_bytes()
+    later = git("cat-file", "blob", f"{SYMMETRY_REF}:{path}")
+    marker = b"theorem final_of_open_averaged"
+    ensure(scalar.count(marker) == later.count(marker) == 1 and
+           scalar.split(marker)[0].rsplit(b"/--", 1)[0] ==
+           later.split(marker)[0].rsplit(b"/--", 1)[0], "averaged scalar changed")
+    sources = {"LatticeOpen.Scalar": dest / path}
+    quarter = {f"Recon.Stmt.{n}": RECON / f"Recon/Stmt/{n}.lean" for n in ("Quarter", "QuarterMap")}
+    copy_blobs(dest, SYMMETRY_REF, quarter.values())
+    sources.update({key: dest / p for key, p in quarter.items()})
+    package(dest, SYMMETRY_REF, SYMMETRY / "LatticeSymm")
+    for p in (dest / SYMMETRY / "LatticeSymm").glob("*.lean"):
+        if p.stem != "Roots":
+            sources["LatticeSymm." + p.stem] = p
+    ensure(len(sources) == 19, "unexpected symmetry inventory")
+    return sources
+
+
+def slope_files(base, existing):
+    """Take only the dependency closure of the common-subsequence theorem and endpoints."""
+    dest = base / "_slope"
+    package(dest, SLOPE_REF, SLOPE / "SlopeSelection")
+    catalog = git("cat-file", "blob", f"{SLOPE_REF}:{SLOPE}/MODULES.sha256").decode()
+    expected = {path: sha for sha, path in (row.split() for row in catalog.splitlines())}
+    extra = ("Recon.Compose.ScalarFamily", "Recon.Proof.OnePoint", "Recon.Stmt.Scalar")
+    copy_blobs(dest, SLOPE_REF, [RECON / rel(n) for n in extra])
+    chosen, shared, todo = {}, set(), ["SlopeSelection.Vacuum"]
+    while todo:
+        n = todo.pop()
+        if n in chosen or n in shared or n.startswith("Mathlib."):
+            continue
+        if n.startswith("SlopeSelection."):
+            path = dest / SLOPE / rel(n)
+            ensure(hashlib.sha256(path.read_bytes()).hexdigest() == expected[str(rel(n))],
+                   f"slope source mismatch {n}")
+        elif n in extra:
+            path = dest / RECON / rel(n)
+        else:
+            where = RECON if n.startswith("Recon.") else DAG
+            source = git("cat-file", "blob", f"{SLOPE_REF}:{where / rel(n)}")
+            ensure(n in existing and existing[n].read_bytes() == source,
+                   f"changed direct slope supplier {n}")
+            shared.add(n)
+            continue
+        ensure(n not in existing, f"slope selection shadow {n}")
+        chosen[n] = path
+        todo.extend(re.findall(r"^import (\S+)", path.read_text(), re.M))
+    ensure(len(chosen) == 53 and len(shared) == 10 and set(extra) <= chosen.keys(),
+           "slope selection inventory")
+    print("PASS 50 slope modules, three scalar inputs and ten identical direct suppliers.", flush=True)
+    return chosen
+
+
 def original_files(base, extra):
     """Source names in the statement verifier with --map and the additional modules."""
     st = base / ST
@@ -635,7 +1071,12 @@ def original_files(base, extra):
         files[("CommonRing." if "/CommonRing/" in x else "XuGap.") + Path(x).stem] = st.parent / x
     for name, path in extra.items():
         ensure(name not in files or files[name] == path, f"conflict {name}")
-    return files | extra
+    additions = calibration_files(base)
+    ensure(not additions.keys() & (files.keys() | extra.keys()), "calibration shadow")
+    symmetry = symmetry_files(base)
+    ensure(not symmetry.keys() & (files.keys() | extra.keys() | additions.keys()), "symmetry shadow")
+    common = files | extra | additions | symmetry
+    return common | slope_files(base, common)
 
 
 def check_graph(got, files):
@@ -653,6 +1094,7 @@ def check_graph(got, files):
     missing = set().union(*map(set, deps.values())) - set(texts)
     ensure(not missing, f"missing modules {sorted(missing)}")
     list(TopologicalSorter(deps).static_order())
+    compare_calibration(texts, deps)
     seen, work = set(), ["SectorGap.Application"]
     while work:
         n = work.pop()
@@ -662,7 +1104,8 @@ def check_graph(got, files):
     ensure({"XuGap.ContinuumGap", "XuGap.OddCurlFromCircles", "D4Bridge.CurrentProfile", "SectorGap.Suppliers",
             "D4Bridge.RawOddShell", "XuGap.ActualCommonRNU18Registry", "LatticeOpen.Weaker",
             "PhysicalSector.Positive", "PhysicalSector.FreeRank", "MassLift.Potential",
-            "SectorGap.RegistryScalar", "SectorGap.RegisteredModel",
+            "SectorGap.RegistryScalar", "SectorGap.RegisteredModel", "ChargeCalibration.Growth",
+            "SectorGap.ChargedFamily", "SectorGap.Linked", "SectorGap.CellFloor",
             "XuGap.ActualFiniteSU2OverlapU01", "SectorGap.Registered"} <= seen, "missing endpoint")
     print(f"PASS {len(files)} application modules, {len(seen)} reachable including GoT. "
           "No changed shadows or missing imports.", flush=True)
@@ -877,7 +1320,11 @@ def main():
             texts, deps, rename = compact.compact(texts)
             files = dict.fromkeys(rename(n) for n in files)
         for test in ("check_four_point.py", "check_collision.py", "check_price.py",
-                     "check_free.py", "check_moments.py", "check_paired.py", "check_axis.py"):
+                     "check_free.py", "check_moments.py", "check_paired.py", "check_axis.py",
+                     "check_flux.py", "check_inverse.py", "check_short.py",
+                     "check_products.py", "check_disk.py", "check_zeros.py",
+                     "check_calibrated.py", "check_projected.py", "check_cells.py",
+                     "check_contacts.py", "check_windows.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")

@@ -1,6 +1,17 @@
 import SectorGap.Contract
 import SectorGap.Suppliers
 import SectorGap.FreeClosed
+import SectorGap.FluxEnergy
+import SectorGap.InverseLocal
+import SectorGap.MomentWords
+import SectorGap.DiskFamily
+import SectorGap.PhysicalCharges
+import SectorGap.ChargedFamily
+import SectorGap.CutoffFamily
+import SectorGap.ProjectedReadings
+import SectorGap.CorrectedWords
+import SectorGap.PlainFamily
+import SectorGap.WindowFamily
 
 /-!
 # The selected interacting sector and its registered continuum threshold
@@ -60,6 +71,39 @@ theorem CheckedSector.lower {T : Theory} {V : T.L} {b z ξ : ℂ}
   rw [w.physical.read K ht,eq,map_smul,LinearMap.smul_apply,LinearMap.smul_apply,
     Submodule.coe_smul,inner_smul_right,v f,mul_assoc]
 
+/-- On the specific model returned by the tagged application, the
+second call needs the remaining readings only here. For each field
+one can choose a growth test or a polynomial inverse test. -/
+theorem CheckedSector.registered_on {T : Theory} {V : T.L} {b z ξ : ℂ}
+    (s : CheckedSector T V b z ξ) :
+    ∃ (h : SYM T) (A : Continuum T) (e : ℝ),
+      NativeWitness h A e ∧ AtRegistry h A V (b*z) (b^2 * ξ) e ∧ Charges.Closed A ∧ Charges.Reconstructed T ∧
+      (WordRange.ScalarTests T → Readings h A →
+        ∃ r, Witness h A r ∧ Charges.Four A r ∧ OddExcitation T r ∧
+          ScalarCut T V b z r ∧ ∀ v, A.M.J.cut e v = A.M.J.cut r v) := by
+  obtain ⟨_,val,_,eq,h,A,e,_,w,_,_,_,_,_,_,_,_,_,_,_,_,_,reg⟩ := s
+  refine ⟨h,A,e,w,reg,Charges.closed A,Charges.physical A,fun tests data => ?_⟩
+  obtain ⟨r,u⟩ := registered h A ⟨data,WordRange.graph_of_tests h A.M tests⟩
+  refine ⟨r,u,Charges.four A h u.physical,excitation h u.physical,?_,
+    fun v => (w.cut v).trans (u.cut v).symm⟩
+  intro K t ht f
+  rw [u.physical.read K ht,eq,map_smul,LinearMap.smul_apply,LinearMap.smul_apply,
+    Submodule.coe_smul,inner_smul_right,val f,mul_assoc]
+
+/-- Test only the component outside the charge image. The lift is
+constructed before applying the registered continuum theorem. -/
+theorem CheckedSector.registered_projected {T : Theory} {V : T.L} {b z ξ : ℂ}
+    (s : CheckedSector T V b z ξ) :
+    ∃ (h : SYM T) (A : Continuum T) (e : ℝ),
+      NativeWitness h A e ∧ AtRegistry h A V (b*z) (b^2 * ξ) e ∧ Charges.Closed A ∧ Charges.Reconstructed T ∧
+      (WordRange.ScalarTests T → ProjectedReadings h A →
+        ∃ r, Witness h A r ∧ Charges.Four A r ∧ OddExcitation T r ∧
+          ScalarCut T V b z r ∧ ∀ v, A.M.J.cut e v = A.M.J.cut r v) := by
+  obtain ⟨h,A,e,n,r,x,y,u⟩ := s.registered_on
+  refine ⟨h,A,e,n,r,x,y,fun tests w => ?_⟩
+  obtain ⟨data⟩ := ProjectedReadings.supply h A w
+  exact u tests data
+
 theorem pair_threshold {v : Vacua} {A : Set v.Λ} {V : Label} {z : v.Λ → ℂ}
     {b ξ : ℂ} {δ : ℝ}
     (law : Oriented v.μ A (fun a => b * z a) δ)
@@ -105,7 +149,7 @@ theorem registered_of_leaves {P : Programme} {E : FieldNodes.Euclid P}
     {D : BoundsSplit.Notes P.tr} {X : LatticeGap.Xi.Auxiliary P} {n : FieldNodes.Names}
     {o : Ordered.Fields P} (choice : Energy.Choice P.tr) (l : SectorPart P E D X n o)
     (rest : Extra P LogRunning) : Conclusion X := by
-  have a := named_via Suppliers.discharge choice l direct rest
+  have a := common_selections Suppliers.discharge choice l direct rest
   obtain ⟨b,V,δ,cal,every⟩ := a.same
   obtain ⟨s⟩ := a.has
   have mass := fixed_period l
@@ -138,6 +182,26 @@ theorem Application.zero {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
   obtain ⟨_,_,_,_,_,_,_,D,_,G,_,lim,_,_,_,_,full,_,sec,_⟩ := h
   exact ⟨(zeroRen X).sub s.p s.c s.hp s.hc,family _ D G,lim,
     full.mono fun a ha => ⟨(sec a ha).1.good,(sec a ha).2.1⟩⟩
+
+/-- A single decomposition and conull set serve the signed, calibrated
+pair, the native registry and the original closed charge products.
+Both lattice identifications refer to this very family of theories. -/
+theorem Application.charged {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
+    {s : Selection P.R} {b : ℂ} {V : Label} {δ : ℝ}
+    (h : Application X s b V δ) :
+    ∃ (v : Vacua) (ξ : ℂ) (z : v.Λ → ℂ) (A : Set v.Λ),
+      IsLatticeLimit (P.R.sub s.p s.c s.hp s.hc) v ∧
+      IsLatticeLimit ((zeroRen X).sub s.p s.c s.hp s.hc) v ∧
+      MeasurableSet A ∧ (∀ᵐ a ∂v.μ, a ∈ A) ∧
+      Oriented v.μ A (fun a => b * z a) δ ∧ Response X s V δ (b^2 * ξ).re ∧
+      δ ≤ (b^2 * ξ).re ∧ PairRead X s (b^2 * ξ) ∧
+      ∀ a ∈ A, CheckedSector (v.T a) (v.read a V) b (z a) ξ ∧
+        Charges.Reconstructed (v.T a) := by
+  obtain ⟨_,ξ,_,_,_,low,pair,D,_,G,l,m,z,_,A,meas,full,_,sec,law,_,_,resp,_⟩ := h
+  refine ⟨family _ D G,ξ,z,A,l,m,meas,full,law,resp,low,pair,fun a ha => ?_⟩
+  have k := (sec a ha).2
+  obtain ⟨_,_,_,_,_,A₀,_⟩ := k
+  exact ⟨(sec a ha).2,Charges.physical A₀⟩
 
 theorem Completed.zero {fam : CouplingFamily} {a : ℝ} {j l : ℕ} {c : ℕ → ℕ}
     {hc : StrictMono c} (h : Completed fam a j l c hc) : AtZero (fam.tr a) := by
@@ -204,13 +268,17 @@ theorem of_programme : Assemble Data := by
   have mass := all.mono fun _ ha => ha.2.2.zero
   exact ⟨inhabited_interval all,⟨B.c,B.mono,all⟩,mass,on_interval (fam := Energy.cut fam h₀ hI) mass⟩
 
-/-- Produce the functions and limit theories before evaluating
-the moment tests. The original programme's placeholder limit drops out. -/
-theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
-  intro fam j l K lat hK S C h₀ hI W form h G cond rest
-  refine of_programme lat hK S h₀ hI form h cond ?_
-  intro a ha g p c hp hc ch lower
-  obtain ⟨P,⟨q,e,hq,he,eq⟩,X,op,D,n,o,a₀,word,after,tests⟩ := rest a ha g p c hp hc ch lower
+/-- Complete the programme on any one of the selected trajectories.
+This step is independent of the proof used to choose the cutoff. -/
+theorem data_on_selection (samples : FreeSamples.Samples)
+    {fam : CouplingFamily} {j l : ℕ} (lat : Energy.Lattices fam j l)
+    {a : ℝ} {p c : ℕ → ℕ} {hp : StrictMono p} {hc : StrictMono c}
+    (ch : Energy.Choice ((fam.tr a).sub p c hp hc))
+    {P : Programme} (fit : Fitted fam a p c hp hc P)
+    {X : LatticeGap.Xi.Auxiliary P} (h : Blueprint X) :
+    ∃ P' : Programme, Fitted fam a p c hp hc P' ∧ ∃ Y : LatticeGap.Xi.Auxiliary P', Data Y := by
+  obtain ⟨q,e,hq,he,eq⟩ := fit
+  obtain ⟨op,D,n,o,a₀,word,after,tests⟩ := h
   have lat' := ExplicitLattice.of_massless eq (((lat.explicit a).sub hp hc).sub hq he)
   have choice := choice_of_massless eq (ch.sub hq he)
   have grid : BoundsSplit.Grid D := lat'.grid a₀
@@ -232,6 +300,21 @@ theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
   · exact Or.inl ⟨Point.two part f.points two,Or.inr two,remaining.expand⟩
   · exact Or.inr ⟨Point.regulator part f.points (fun _ => rfl) price,price⟩
 
+/-- Produce the functions and limit theories before evaluating
+the moment tests. The original programme's placeholder limit drops out. -/
+theorem from_samples (samples : FreeSamples.Samples) : Assemble Blueprint := by
+  intro fam j l K lat hK S C h₀ hI W form h G cond rest
+  refine of_programme lat hK S h₀ hI form h cond ?_
+  intro a ha g p c hp hc ch lower
+  obtain ⟨P,fit,X,w⟩ := rest a ha g p c hp hc ch lower
+  exact data_on_selection samples lat ch fit w
+
+/-- Substitute the shorter magnetic test for the pair input of
+WordInputs. This is a statement about the original positive margin. -/
+theorem pair_single {P : Programme} (X : LatticeGap.Xi.Auxiliary P) :
+    MomentTest.Single X 1 ↔ MomentTest.Moments X :=
+  MomentTest.single_iff X zero_lt_one
+
 /-- No free-rank hypothesis is needed. -/
 theorem conditional : Claim := from_samples FreeSamples.samples
 
@@ -249,8 +332,262 @@ theorem conditional_of_finite (h : FreeSamples.FinitePolynomials) : Assemble Blu
 theorem conditional_of_independent (h : FreeSamples.FreeIndependent) : Assemble Blueprint :=
   from_samples (FreeSamples.independent_iff.mp h)
 
+/-- Replace the two energy tests by the current estimates on one
+cofinal subsequence of each lattice extraction. The other inputs
+and the entire original outcome are unchanged. -/
+def CurrentClaim : Prop :=
+  ∀ {fam : CouplingFamily} {j l K : ℕ}, Energy.Lattices fam j l → 0 < K →
+    ∀ (S : Energy.Disk fam) {C : ℝ} (h₀ : 0 < C) (hI : fam.lo + C < fam.hi)
+      {W : ℕ → ℕ → ℂ → ℂ}, Energy.Formulas S W →
+    FluxTest.Inputs S l K C →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut fam h₀ hI).I, G n a) →
+    (∀ a ∈ (Energy.cut fam h₀ hI).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((fam.tr a).sub p c hp hc) →
+      BoundsSplit.VacuumLower (tr := (fam.tr a).sub p c hp hc) (fun i N => S.w a (p i) (c N)) →
+        ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, Blueprint X) →
+    Outcome (Energy.cut fam h₀ hI) G j l
+
+theorem conditional_of_currents : CurrentClaim := by
+  intro fam j l K lat hK S C h₀ hI W form h G cond rest
+  exact conditional lat hK S h₀ hI form
+    (h.grid form Recon.partitionHolomorphic Suppliers.familyClosed.flux) cond rest
+
+/-- The preselection family now reads only the bare data and
+finite lists of centered moments of the two massless laws at zero. -/
+def MomentClaim : Prop :=
+  ∀ {fam : CouplingFamily} {j l K : ℕ}, Energy.Lattices fam j l → 0 < K →
+    ∀ (u : PhysicalSector.Bare fam) {C : ℝ} (h₀ : 0 < C) (hI : fam.lo + C < fam.hi),
+    FromMoments.Inputs u l K C →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut fam h₀ hI).I, G n a) →
+    (∀ a ∈ (Energy.cut fam h₀ hI).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((fam.tr a).sub p c hp hc) →
+      BoundsSplit.VacuumLower (tr := (fam.tr a).sub p c hp hc) (fun i N => (u.W (p i) (c N) a).re) →
+        ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut fam h₀ hI) G j l
+
+theorem conditional_of_moments : MomentClaim := by
+  intro fam j l K lat hK u C h₀ hI h G cond rest
+  exact conditional lat hK u.disk h₀ hI u.formulas
+    ((FromMoments.grid_iff u Recon.partitionHolomorphic).mp h) cond (by
+      intro a ha good p c hp hc chosen lower
+      obtain ⟨P,fit,X,t⟩ := rest a ha good p c hp hc chosen lower
+      exact ⟨P,fit,X,(same_blueprint X).mp t⟩)
+
+/-- Same family measurements and conclusion. The programme may use
+all the anchored ordinary vacuum estimates on this disk, even a
+subtraction chosen after the good coupling and the two sequences. -/
+def EveryClaim : Prop :=
+  ∀ {fam : CouplingFamily} {j l K : ℕ}, Energy.Lattices fam j l → 0 < K →
+    ∀ (u : PhysicalSector.Bare fam) {C : ℝ} (h₀ : 0 < C) (hI : fam.lo + C < fam.hi),
+    FromMoments.Inputs u l K C →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut fam h₀ hI).I, G n a) →
+    (∀ a ∈ (Energy.cut fam h₀ hI).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((fam.tr a).sub p c hp hc) →
+      Subtraction.EveryLower fam u.R a p c hp hc →
+        ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut fam h₀ hI) G j l
+
+theorem conditional_for_all : EveryClaim := by
+  intro fam j l K lat hK u C h₀ hI h G cond rest
+  have rate := (FromMoments.grid_iff u Recon.partitionHolomorphic).mp h
+  have cap := Energy.partitionSize u.formulas Recon.partitionHolomorphic rate.coupling rate.bound
+  have fair := Subtraction.ordinary u.formulas cap rate.point
+  refine conditional_of_moments lat hK u h₀ hI h cond ?_
+  intro a ha good p c hp hc chosen lower
+  have inside : a ∈ fam.I := ⟨(le_add_of_nonneg_right h₀.le).trans ha.1,ha.2⟩
+  exact rest a ha good p c hp hc chosen
+    ((Subtraction.simultaneous fair inside hp hc).mp lower)
+
+/-- Use the finite list of zeros and the raw magnetic comparisons.
+There is no prescribed scalar in either set of measurements. -/
+def ZeroClaim : Prop :=
+  ∀ {fam : CouplingFamily} {j l K : ℕ}, Energy.Lattices fam j l → 0 < K →
+    ∀ (d : ZeroGrid.Drive fam) {C : ℝ} (h₀ : 0 < C) (hI : fam.lo + C < fam.hi),
+    ZeroGrid.Inputs d l K C →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut fam h₀ hI).I, G n a) →
+    (∀ a ∈ (Energy.cut fam h₀ hI).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((fam.tr a).sub p c hp hc) →
+      Subtraction.EveryLower fam d.R a p c hp hc →
+        ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut fam h₀ hI) G j l
+
+theorem conditional_of_zeros : ZeroClaim := by
+  intro fam j l K lat hK d C h₀ hI h G cond rest
+  obtain ⟨L,b,t⟩ := h
+  exact conditional_for_all lat hK L.scalar h₀ hI
+    ((FromMoments.grid_iff L.scalar Recon.partitionHolomorphic).mpr
+      (L.local_iff.mp ⟨b,t⟩)) cond rest
+
+/-- The two energy conclusions are proved from cell measurements
+at a sparse set of levels and a linked sign test at bounded deficit. -/
+def CalibratedClaim : Prop :=
+  ∀ {fam : CouplingFamily} {j l K : ℕ}, Energy.Lattices fam j l → 0 < K →
+    ∀ (d : ZeroGrid.Drive fam) {C : ℝ} (h₀ : 0 < C) (hI : fam.lo + C < fam.hi),
+    Calibrated.Inputs d l K C →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut fam h₀ hI).I, G n a) →
+    (∀ a ∈ (Energy.cut fam h₀ hI).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((fam.tr a).sub p c hp hc) →
+      Subtraction.EveryLower fam d.R a p c hp hc →
+        ∃ P : Programme, Fitted fam a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut fam h₀ hI) G j l
+
+theorem conditional_of_cells : CalibratedClaim := by
+  intro fam j l K lat hK d C h₀ hI h G cond rest
+  exact conditional_of_zeros lat hK d h₀ hI (h.zeros Suppliers.familyClosed.flux) cond rest
+
+/-- The grid, bare running, one-step shift and unit rate are now proved
+for a concrete class of exact massless lattice trajectories. Only the
+lower strip and the first period need the magnetic comparisons. -/
+def StripClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), s.Measurements →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_on_strip : StripClaim := by
+  intro s h G cond rest
+  exact conditional_of_zeros s.lattices one_pos s.drive s.cost_pos s.fits
+    (h.estimates Suppliers.familyClosed.flux) cond rest
+
+def CutoffClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), FiniteCell.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, MomentBlueprint X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_of_cutoffs : CutoffClaim := by
+  intro s h G cond rest
+  exact conditional_of_zeros s.lattices one_pos s.drive s.cost_pos s.fits
+    (h.estimates Suppliers.familyClosed.flux) cond rest
+
+/-- At the right nodes use ordinary centered correlations. On the chosen
+trajectory use the actual mass-zero one-point functions. -/
+def PlainClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), FiniteCell.OrdinaryInputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Recorded X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_of_plain : PlainClaim := by
+  intro s h G cond rest
+  refine conditional_of_cutoffs s h.inputs cond ?_
+  intro a ha g p c hp hc ch lower
+  obtain ⟨P,⟨q,e,hq,he,eq⟩,X,w⟩ := rest a ha g p c hp hc ch lower
+  have lat := ExplicitLattice.of_massless eq (((s.lattices.explicit a).sub hp hc).sub hq he)
+  exact ⟨P,⟨q,e,hq,he,eq⟩,X,SiteMean.recorded X lat w⟩
+
+/-- The ordered coefficients on the large torus include all six
+signed contractions of weight-twelve quartic terms. No correction
+is imposed on the measured ordinary family or the small torus. -/
+def CorrectedClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), FiniteCell.OrdinaryInputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Corrected X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_of_corrected : CorrectedClaim := by
+  intro s h G cond rest
+  refine conditional_of_cutoffs s h.inputs cond ?_
+  intro a ha g p c hp hc ch lower
+  obtain ⟨P,⟨q,e,hq,he,eq⟩,X,w⟩ := rest a ha g p c hp hc ch lower
+  have lat := ExplicitLattice.of_massless eq (((s.lattices.explicit a).sub hp hc).sub hq he)
+  exact ⟨P,⟨q,e,hq,he,eq⟩,X,SiteMean.corrected X lat w⟩
+
+/-- The two rational readings replace both the energy-growth test
+and the calibrated current test on the initial family. The selected
+programme and the required result are unchanged. -/
+def RatioClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Corrected X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_of_ratios : RatioClaim := by
+  intro s h G cond rest
+  obtain ⟨c,hc,t⟩ := RatioTest.choose h
+  let f := Energy.cut s.family s.cost_pos s.fits
+  have all : ∀ᵐ a ∂volume.restrict f.I, a ∈ f.I ∧ (∀ n, G n a) ∧ Completed f a s.j 1 c hc := by
+    filter_upwards [ae_restrict_mem measurableSet_Icc,ae_all_iff.2 cond,t] with a ha g z
+    obtain ⟨p,hp,ch,lower⟩ := z
+    obtain ⟨P,fit,X,w⟩ := rest a ha g p c hp hc ch lower
+    obtain ⟨q,e,hq,he,eq⟩ := fit
+    have lat := ExplicitLattice.of_massless eq (((s.lattices.explicit a).sub hp hc).sub hq he)
+    obtain ⟨P',⟨u,v,hu,hv,r⟩,Y,data⟩ :=
+      data_on_selection FreeSamples.samples s.lattices ch (P := P) ⟨q,e,hq,he,eq⟩
+        ((same_blueprint X).mp (SiteMean.corrected X lat w))
+    have chosen := choice_of_massless r (ch.sub hu hv)
+    have sizes := ExplicitLattice.of_massless r (((s.lattices.explicit a).sub hp hc).sub hu hv)
+    exact ⟨ha,g,p,hp,P',⟨u,v,hu,hv,r⟩,sizes,chosen,Y,data,registered_of_data chosen data⟩
+  have mass := all.mono fun _ ha => ha.2.2.zero
+  exact ⟨inhabited_interval all,⟨c,hc,all⟩,mass,on_interval (fam := f) mass⟩
+
+/-- Optional relative panels are interchangeable with raw pairs. -/
+def PanelClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.WithPanels s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Corrected X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+theorem conditional_of_panels : PanelClaim := by
+  intro s h G cond rest
+  exact conditional_of_ratios s (RatioTest.interchangeable.mp h) cond rest
+
 end SectorGap
 
+#print axioms SectorGap.data_on_selection
+#print axioms SectorGap.conditional_of_ratios
+#print axioms SectorGap.conditional_of_panels
+
+#print axioms SectorGap.conditional_of_corrected
+#print axioms SectorGap.conditional_of_plain
+#print axioms SectorGap.conditional_of_cutoffs
+#print axioms SectorGap.conditional_on_strip
+#print axioms SectorGap.conditional_of_cells
+#print axioms SectorGap.conditional_of_zeros
+#print axioms SectorGap.conditional_for_all
+#print axioms SectorGap.pair_single
+#print axioms SectorGap.conditional_of_currents
+#print axioms SectorGap.conditional_of_moments
 #print axioms SectorGap.conditional_of_lift
 #print axioms SectorGap.conditional_of_polynomial
 #print axioms SectorGap.conditional_of_finite
@@ -261,6 +598,7 @@ end SectorGap
 #print axioms SectorGap.NamedLimit.apply
 #print axioms SectorGap.Application.nonfree
 #print axioms SectorGap.Application.zero
+#print axioms SectorGap.Application.charged
 #print axioms SectorGap.Completed.zero
 #print axioms SectorGap.on_interval
 #print axioms SectorGap.registered_of_leaves
@@ -271,6 +609,8 @@ end SectorGap
 #print axioms SectorGap.from_samples
 
 #print axioms SectorGap.CheckedSector.lower
+#print axioms SectorGap.CheckedSector.registered_on
+#print axioms SectorGap.CheckedSector.registered_projected
 #print axioms SectorGap.pair_threshold
 #print axioms SectorGap.Completed.target
 #print axioms SectorGap.inhabited_interval

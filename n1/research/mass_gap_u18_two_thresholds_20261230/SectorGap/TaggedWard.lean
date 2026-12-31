@@ -48,8 +48,8 @@ theorem fixed_margin (h : SYM T) (M : Model T) (unit : M.c = 1) :
   have d : low M (X (B x)) - low M (B (X x)) = low M (P (B x)) - low M (B (P x)) := by
     simp only [hb,hu,ht',map_add,map_smul]
     rw [add_sub_add_right_eq_sub,add_sub_add_right_eq_sub,k]
-  have e : low M (X (B x)) - low M (P (B x)) = low M (B (X x)) - low M (B (P x)) :=
-    sub_eq_sub_comm.mp d
+  have e : low M (X (B x)) - low M (P (B x)) = low M (B (X x)) - low M (B (P x)) := by
+    rw [← sub_eq_zero,sub_sub_sub_comm,d,sub_self]
   exact Subtype.ext (congrArg (fun y : T.U.smooth => (y : T.H)) e)
 
 namespace Continuum
@@ -61,7 +61,7 @@ variable (A : Continuum T) (h : SYM T) {q : ℂ}
 The charge phase and the identity coordinate are both retained. -/
 def labels (hq : q ≠ 0) : Tagged.Labels (Units.chart hq (chart A.M h)) where
   name := A.M.label
-  grade := by rintro ⟨p,v⟩; exact A.M.parity p v
+  grade := by rintro ⟨p,v⟩; exact A.M.parity (p,v)
   real := real_tests A.M h
   all := all_tests A.M h
   sign := A.Fr.P.sign

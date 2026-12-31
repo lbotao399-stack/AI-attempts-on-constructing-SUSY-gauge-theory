@@ -83,6 +83,7 @@ theorem center_smear (i : Bool × Lab T) (f : SpaceTest)
   obtain ⟨p,l⟩ := i
   rw [M.parity,s,t,t,Fr.P.test,Fr.P.test]
   cases p <;> simp
+  exact add_comm _ _
 
 #print axioms SectorGap.Register.pushed
 #print axioms SectorGap.Register.rotate_smear

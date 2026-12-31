@@ -7,6 +7,31 @@ U1 inventory, a proof that the premises hold, or a grade. For the official
 contract see [COMPLETION.md](../mass_gap_formal_20261227/COMPLETION.md).
 The prior [scope review](REVIEW.md) and the new mathematics are separate.
 
+## Current alternative with the same physical conclusion
+
+[`RatioClaim`](SectorGap/Application.lean) uses a concrete massless
+schedule. It requires a larger auxiliary coupling interval and disk
+before selection. For this route the early estimates are exactly
+the [five tests](ratio-windows.md) on one listing for that drive.
+The list itself exists. Its volume bound, the relative magnetic
+bound, small-box positivity, the twist comparison and the rational
+sign test remain open. The larger disk is a genuine cost. The route
+does not require a growth estimate on energy. A [relative panel](finite-currents.md)
+may replace a raw chord without changing the implication.
+
+After selection on the original interval, give a fitted massless
+programme with [`SiteMean.Corrected`](SectorGap/CorrectedWords.lean).
+This fixes the ordinary means and the ordered counterterm. The
+contact comparison is required only when an actual coefficient
+exceeds weight twelve. The remaining ordered and ordinary estimates
+still use the same fitted data. The [short magnetic test](short-moments.md)
+keeps the original nonzero margin. The input `Remaining` and the
+independent axis or point test survive. The proof uses the same
+`data_on_selection` and `registered_of_data` as the initial route.
+
+These are sufficient inputs for one implication. They need not all
+be supplied if another proof of the same physical statement exists.
+
 ## 1. What the theorem consumes
 
 The [free comparison](free-jets.md) is supplied by
@@ -116,8 +141,8 @@ They locate the relevant mathematics. They assign no credit.
 | U03–U04 | Common disk, explicit grids, cofinal order and a comparison at mass zero | Produce the interacting estimates for this law through all scales, with the required subtractions and contact errors |
 | U05–U06 | A single reconstruction through the pinned leaves, physical nonfreeness test, operator rank transfer and compact chart | Supply §1 for the actual limit, including one of the interaction tests and the sharp expansion bound |
 | U07–U09 | The new proof can consume the resulting ordered estimates directly | Does not prove the original high-complement, rough-field or opposite-Weyl bounds. Any route using them still has to prove them on the chosen history |
-| U10–U11 | [Sector selection](physical-sector.md), [distinct representations](phases.md), [real charges](supercharges.md), odd excitation and joint support | Actual sector construction and Ward data as in §1 |
-| U12–U13 | Half identities, closed leaves and the physical-circle consumption of the multiplet | Physical Ward and contact restoration, field identification, anomaly and expansion estimates |
+| U10–U11 | [Sector selection](physical-sector.md), [distinct representations](phases.md), [real charges](supercharges.md), [sixteen closed products](closed-products.md), odd excitation and joint support | Actual sector construction and Ward data as in §1 |
+| U12–U13 | Half identities, [contact comparison through weight twelve](quartic-order.md) and the physical-circle consumption of the multiplet | Physical Ward and higher contact restoration, field identification, anomaly and expansion estimates |
 | U14–U17 | Tracks the calibrated square from the periodic and magnetic calculation to the physical field and both signs | Covered pair, period, ring and nonvanishing estimates on one actual family. The original marked-mode estimates remain unpaid |
 | U18 | [Actual registry](registry.md), [original tagged application](tagged.md) with κ = 2, and both source thresholds | §1 and the original common physical sources. A specific prescribed subtraction requires a comparison. See §4 for the separate continuum theorem |
 | U19 | Single composed conditional theorem with a separate contract and a replay test | Prove the inputs, settle the physical identification and approved statement, complete the official unconditional replay and obtain independent acceptance |

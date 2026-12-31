@@ -39,11 +39,11 @@ theorem grade_band (k : ℕ) :
     Commute Z.fields.grade.sign (S.resolution.band k) := by
   apply ContinuousLinearMap.ext
   intro x
-  refine S.resolution.dense.induction_on x
+  refine closure_minimal ?_
     (isClosed_eq (Z.fields.grade.sign * S.resolution.band k).continuous
-      (S.resolution.band k * Z.fields.grade.sign).continuous) ?_
-  intro y
-  exact (band_act (signField Z) (sign_stays Z) (sign_stays Z) k y).symm
+      (S.resolution.band k * Z.fields.grade.sign).continuous) (S.resolution.dense x)
+  intro y hy
+  exact (band_act (signField Z) (sign_stays Z) (sign_stays Z) k ⟨y,hy⟩).symm
 
 theorem graded_col (F : CoreField S.resolution.smooth) (c : ℂ)
     (e : ∀ v : S.resolution.smooth, (F.act (Z.fields.grade.core v) : H) =

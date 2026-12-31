@@ -75,16 +75,20 @@ theorem average (pos : d.Positive M)
     Integrable (fun a => |d.normDiff M (G a)|) D.μ ∧
       (∫ a, |d.normDiff M (G a)| ∂D.μ) = d.price S := by
   have re (r : Row) : (∫ a, (r.eval M (G a)).re ∂D.μ) = (r.source S).re := by
-    rw [integral_re (𝕜 := ℂ) (avg r).1, (avg r).2]
-  have ha := (avg (d.shape.row 0)).1.re
-  have hb := (avg d.mixed).1.re
-  have hc := (avg d.ref).1.re
+    exact (integral_re (𝕜 := ℂ) (avg r).1).trans (congrArg Complex.re (avg r).2)
+  have hi (r : Row) : Integrable (fun a => (r.eval M (G a)).re) D.μ :=
+    (avg r).1.re
+  have ha := hi (d.shape.row 0)
+  have hb := hi d.mixed
+  have hc := hi d.ref
   constructor
   · exact ((ha.sub (hb.const_mul 2)).add hc).abs
   rw [integral_congr_ae (g := fun a => d.normDiff M (G a))
     (laws.mono fun a h => abs_of_nonneg (pos (D.F a) h.1 (G a) h.2).bounds.1)]
   unfold normDiff price cost
-  rw [integral_add (ha.sub (hb.const_mul 2)) hc, integral_sub ha (hb.const_mul 2),
+  have hab : Integrable (fun a => ((d.shape.row 0).eval M (G a)).re -
+      2 * (d.mixed.eval M (G a)).re) D.μ := ha.sub (hb.const_mul 2)
+  rw [integral_add hab hc, integral_sub ha (hb.const_mul 2),
     integral_const_mul, re, re, re]
 
 /-- In a Gaussian sector the squared norm of V is bounded by twice the

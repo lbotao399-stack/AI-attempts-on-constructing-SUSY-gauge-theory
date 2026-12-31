@@ -1,4 +1,5 @@
 import SectorGap.TurnStrip
+import Recon.Compose.Tube
 
 /-!
 # A wedge identity for the vacuum
