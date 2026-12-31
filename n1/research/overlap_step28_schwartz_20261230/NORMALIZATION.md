@@ -2,6 +2,10 @@
 
 [Construction theorem](CONSTRUCTION.md) · [Reference](REFERENCE.md) · [Ward equations](WARD.md) · [Verification](VERIFY.md)
 
+The [six-reading theorem](CALIBRATION.md) now removes the reference
+hypothesis for identifiability. This page also derives the formulas
+for an independently prescribed reference when it is available.
+
 Two realizations with the **same ordered two- and three-point
 tables** and a common nonzero second-current reference have the same
 triple $(z,y,w)$ up to a unique phase. The realization on each side

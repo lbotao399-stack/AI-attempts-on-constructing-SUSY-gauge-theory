@@ -38,15 +38,22 @@ the resulting scalars to depend on the output chirality.
 
 ## Determining the current coefficients
 
-With one [nonzero reference](REFERENCE.md), two charged
-realizations with the same limiting ordered two- and three-point
-tables have the [same coefficients up to a common phase](NORMALIZATION.md).
-This comparison applies across probability spaces. Each side
-requires a common triple for its sectors. The
-[`FixedTest.construct` variant](ChargeLimit/BornTarget.lean) uses
-the recovered coefficients directly in `WardLimit` and retains the
-separated short-distance test on the bilinear. Its equivalence
-theorem specifies the reference and bilinear assumptions.
+The [pure second column cannot be conserved](ANOMALY.md) in an
+interacting supersymmetric Wightman sector. Its nonzero divergence
+and a nonzero response can both be detected in a fixed countable
+library. [Six derived readings](CALIBRATION.md) then determine
+the coefficient triple up to one unit phase. The argument applies
+to bounded common-coefficient laws across probability spaces.
+The [exact word criterion](ChargeLimit/IntrinsicWords.lean) also
+allows each sector to have its own triple.
+
+For the common-coefficient route, the [fixed limit test](ChargeLimit/IntrinsicFixed.lean)
+uses the normalized triple directly and retains the separated
+short-distance condition on the bilinear. The [alternative with
+a preassigned reference](REFERENCE.md) gives a prescribed spectator
+and a direct finite-cutoff tuning formula under its comparison
+assumptions. The [operator identities](NORMALIZATION.md) explain
+the normalization in both approaches.
 
 ## Quantifiers of the stronger result
 

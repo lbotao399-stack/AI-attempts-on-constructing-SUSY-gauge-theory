@@ -10,6 +10,11 @@ calculation has no short-distance hypothesis. Its application to
 the interacting measure requires a comparison, stated below at two
 different strengths. The Lean namespace is `ChargeLimit.Born`.
 
+The [nonconservation theorem](ANOMALY.md) and the [countable library](CALIBRATION.md)
+give an alternative for identifying the coefficients of interacting charged
+laws. That argument guarantees a successful slot somewhere in a fixed list.
+The comparison below concerns one prescribed profile and spectator.
+
 ## The explicit free test
 
 Use the article's hermitian Euclidean matrices and indices $0,1,2,3$

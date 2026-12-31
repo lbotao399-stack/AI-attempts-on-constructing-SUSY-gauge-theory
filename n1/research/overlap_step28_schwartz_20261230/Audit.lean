@@ -1254,6 +1254,41 @@ open ChargeLimit.Physical
 #check ChargeLimit.Born.calibrated
 #check ChargeLimit.Born.fixed_iff
 #check ChargeLimit.Born.FixedTest.construct
+#check ChargeLimit.Anomaly.massless
+#check ChargeLimit.Anomaly.orbital
+#check ChargeLimit.Anomaly.scale_equation
+#check ChargeLimit.Anomaly.boost_invariant
+#check ChargeLimit.Anomaly.powers
+#check ChargeLimit.Anomaly.no_running
+#check ChargeLimit.Anomaly.nonconservation
+#check ChargeLimit.Intrinsic.sector_iff
+#check ChargeLimit.Intrinsic.mean_iff
+#check ChargeLimit.Intrinsic.bounded_iff
+#check ChargeLimit.Intrinsic.sector_active
+#check ChargeLimit.Intrinsic.active
+#check ChargeLimit.Intrinsic.z_ne
+#check ChargeLimit.Intrinsic.unique_phase
+#check ChargeLimit.Intrinsic.normalized
+#check ChargeLimit.Intrinsic.Active.born
+#check ChargeLimit.Intrinsic.index_countable
+#check ChargeLimit.Intrinsic.system
+#check ChargeLimit.Intrinsic.good_exists
+#check ChargeLimit.Intrinsic.System.invertible
+#check ChargeLimit.Intrinsic.System.decode_z
+#check ChargeLimit.Intrinsic.System.decode_y
+#check ChargeLimit.Intrinsic.Approximates.eventually
+#check ChargeLimit.Intrinsic.identify_six
+#check ChargeLimit.Intrinsic.identify
+#check ChargeLimit.Intrinsic.law_z
+#check ChargeLimit.Intrinsic.recover
+#check ChargeLimit.Intrinsic.canonical_law
+#check ChargeLimit.Intrinsic.fixed_iff
+#check ChargeLimit.Intrinsic.FixedLimit.construct
+#check ChargeLimit.Intrinsic.criterion
+#check ChargeLimit.Intrinsic.measurable
+#check ChargeLimit.Intrinsic.measured_criterion
+#check ChargeLimit.Intrinsic.WordTests.axioms
+#check ChargeLimit.Intrinsic.word_criterion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2491,6 +2526,41 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Born.calibrated
 #print axioms ChargeLimit.Born.fixed_iff
 #print axioms ChargeLimit.Born.FixedTest.construct
+#print axioms ChargeLimit.Anomaly.massless
+#print axioms ChargeLimit.Anomaly.orbital
+#print axioms ChargeLimit.Anomaly.scale_equation
+#print axioms ChargeLimit.Anomaly.boost_invariant
+#print axioms ChargeLimit.Anomaly.powers
+#print axioms ChargeLimit.Anomaly.no_running
+#print axioms ChargeLimit.Anomaly.nonconservation
+#print axioms ChargeLimit.Intrinsic.sector_iff
+#print axioms ChargeLimit.Intrinsic.mean_iff
+#print axioms ChargeLimit.Intrinsic.bounded_iff
+#print axioms ChargeLimit.Intrinsic.sector_active
+#print axioms ChargeLimit.Intrinsic.active
+#print axioms ChargeLimit.Intrinsic.z_ne
+#print axioms ChargeLimit.Intrinsic.unique_phase
+#print axioms ChargeLimit.Intrinsic.normalized
+#print axioms ChargeLimit.Intrinsic.Active.born
+#print axioms ChargeLimit.Intrinsic.index_countable
+#print axioms ChargeLimit.Intrinsic.system
+#print axioms ChargeLimit.Intrinsic.good_exists
+#print axioms ChargeLimit.Intrinsic.System.invertible
+#print axioms ChargeLimit.Intrinsic.System.decode_z
+#print axioms ChargeLimit.Intrinsic.System.decode_y
+#print axioms ChargeLimit.Intrinsic.Approximates.eventually
+#print axioms ChargeLimit.Intrinsic.identify_six
+#print axioms ChargeLimit.Intrinsic.identify
+#print axioms ChargeLimit.Intrinsic.law_z
+#print axioms ChargeLimit.Intrinsic.recover
+#print axioms ChargeLimit.Intrinsic.canonical_law
+#print axioms ChargeLimit.Intrinsic.fixed_iff
+#print axioms ChargeLimit.Intrinsic.FixedLimit.construct
+#print axioms ChargeLimit.Intrinsic.criterion
+#print axioms ChargeLimit.Intrinsic.measurable
+#print axioms ChargeLimit.Intrinsic.measured_criterion
+#print axioms ChargeLimit.Intrinsic.WordTests.axioms
+#print axioms ChargeLimit.Intrinsic.word_criterion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2907,5 +2977,22 @@ run_cmd do
   checkInput env `ChargeLimit.Born.magnitude true
   checkInput env `ChargeLimit.Born.leading true
   checkInput env `ChargeLimit.Born.FixedTest true
+  checkInput env `ChargeLimit.Intrinsic.Slot.read true
+  checkInput env `ChargeLimit.Intrinsic.SilentPairs true
+  checkInput env `ChargeLimit.Intrinsic.Active true
+  checkInput env `ChargeLimit.Intrinsic.slope true
+  checkInput env `ChargeLimit.Intrinsic.sample true
+  checkInput env `ChargeLimit.Intrinsic.Six.good true
+  checkInput env `ChargeLimit.Intrinsic.Six.det true
+  checkInput env `ChargeLimit.Intrinsic.Six.w true
+  checkInput env `ChargeLimit.Intrinsic.Six.z true
+  checkInput env `ChargeLimit.Intrinsic.Six.y true
+  checkInput env `ChargeLimit.Intrinsic.selected true
+  checkInput env `ChargeLimit.Intrinsic.canonical true
+  checkInput env `ChargeLimit.Intrinsic.FixedLimit true
+  checkInput env `ChargeLimit.Intrinsic.WordTests true
+  checkInput env `ChargeLimit.Intrinsic.WordConstruction true
+  checkInput env `ChargeLimit.Intrinsic.Normalized
+  checkInput env `ChargeLimit.Intrinsic.Construction
 
 end ChargeLimitAudit

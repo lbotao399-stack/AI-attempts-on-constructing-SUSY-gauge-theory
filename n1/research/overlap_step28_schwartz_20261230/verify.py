@@ -396,6 +396,23 @@ INPUTS = (
     "ChargeLimit.Born.magnitude",
     "ChargeLimit.Born.leading",
     "ChargeLimit.Born.FixedTest",
+    "ChargeLimit.Intrinsic.Slot.read",
+    "ChargeLimit.Intrinsic.SilentPairs",
+    "ChargeLimit.Intrinsic.Active",
+    "ChargeLimit.Intrinsic.slope",
+    "ChargeLimit.Intrinsic.sample",
+    "ChargeLimit.Intrinsic.Six.good",
+    "ChargeLimit.Intrinsic.Six.det",
+    "ChargeLimit.Intrinsic.Six.w",
+    "ChargeLimit.Intrinsic.Six.z",
+    "ChargeLimit.Intrinsic.Six.y",
+    "ChargeLimit.Intrinsic.selected",
+    "ChargeLimit.Intrinsic.canonical",
+    "ChargeLimit.Intrinsic.FixedLimit",
+    "ChargeLimit.Intrinsic.WordTests",
+    "ChargeLimit.Intrinsic.WordConstruction",
+    "ChargeLimit.Intrinsic.Normalized",
+    "ChargeLimit.Intrinsic.Construction",
 )
 
 

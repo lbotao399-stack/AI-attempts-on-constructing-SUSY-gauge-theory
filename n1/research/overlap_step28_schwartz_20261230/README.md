@@ -10,7 +10,9 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the actual four-plaquette current and its calibration](CLOVER.md),
 [the complex rank 190 proof and current normalization](CURRENTS.md),
 [an explicit separated free test and the signed current ratio](REFERENCE.md),
-[recovery of the coefficients at orders two and three](NORMALIZATION.md),
+[the operator identities behind charge normalization](NORMALIZATION.md),
+[why the pure second column cannot be conserved](ANOMALY.md),
+[six readings and the scalar construction with normalized charges](CALIBRATION.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
@@ -90,6 +92,8 @@ The deductive starting point depends on the work available upstream.
 | The article's finite-volume action alone | [Finite.lattice_selection](ChargeLimit/AxialWindow.lean), [Finite.protected_sequence](ChargeLimit/AxialPeriod.lean) | One smooth cutoff gives nonzero denominators and exact all-order axial selection for every volume in a cofinal family |
 | A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
 | Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |
+| Scalar words with local moments, ergodicity, running and the countable Ward tests at the decoded triple | [Intrinsic.word_criterion](ChargeLimit/IntrinsicWords.lean), [measurability](ChargeLimit/IntrinsicMeasurable.lean) | With the signed limits, equivalent to the entire target. Coefficients can vary by sector. Spectrum and the fourth-order interaction test follow |
+| Two interacting charged laws with six matching qualified numbers | [Intrinsic.identify_six](ChargeLimit/IntrinsicCompare.lean), [single sector](ChargeLimit/IntrinsicSector.lean) | A unique common phase relates the triples. The operator statement uses one fixed theory |
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
 | The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
 | The scalar criterion with only the independent microscopic directions | [Coordinates.independent_criterion](ChargeLimit/IndependentConstruction.lean) | Equivalent to the article target using 26 by 26 matrices and only countably sampled independent label lists for the lattice and mean tests |
