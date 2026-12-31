@@ -1,0 +1,722 @@
+{
+  "ChiralAlignment.CalibratedZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.at_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.detect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.Probe.valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.arrive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.at_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.bare_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.base_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.bound_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.calibrate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.calibrate_of_orientation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.capped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.change_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.channel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.choose_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.coefficients": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.compare_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.derivatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.device": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.even_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.every_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.exact_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.existence_of_massless_averaged_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.existence_of_massless_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.existence_of_open_averaged_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.existence_of_open_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.final_of_massless_averaged_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.final_of_massless_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.final_of_open_averaged_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.final_of_open_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.finite_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.first_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.fixed_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.fixed_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.floor_of": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.from_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.full_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.iff_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.independent_names": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.inverse_accuracy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.leakage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.left_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.left_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.left_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.lifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.limited": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.literal_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.literal_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.low_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.low_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.massless_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.mix_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.moving_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.multiply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.names_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.no_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.no_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.no_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.nontrivial_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.norm_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.not_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.obstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.of_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.of_menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.of_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.of_window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.orient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.orientation_of_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.pair_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.passage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.pick_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.picks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.positive_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.prefix_clean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.probe_odd_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.programme_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.rank_of_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.ratio_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.ratio_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.raw_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.raw_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.readings_of_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.reflected_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.reflected_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.register": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.restore_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.right_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.right_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.right_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.right_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.rotations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.row_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.scaled_plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.scales": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.shrinking_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.sources": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.spike_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.swap01": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.terminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.test_arrival": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.transported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.turn_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.turn_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.turn_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.turn_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.unit_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChiralAlignment.zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
