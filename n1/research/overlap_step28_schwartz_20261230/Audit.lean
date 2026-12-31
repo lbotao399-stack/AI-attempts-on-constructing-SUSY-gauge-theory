@@ -537,6 +537,33 @@ open ChargeLimit.Physical
 #check ChargeLimit.VacuumSign.Tested.outward
 #check ChargeLimit.VacuumSign.Tested.energy
 #check ChargeLimit.VacuumSign.Tested.rate
+#check ChargeLimit.VacuumSign.quadratic
+#check ChargeLimit.VacuumSign.corr_scale
+#check ChargeLimit.VacuumSign.Shape.window
+#check ChargeLimit.VacuumSign.fixed_shape
+#check ChargeLimit.VacuumSign.pair_corr
+#check ChargeLimit.VacuumSign.pair_panel
+#check ChargeLimit.VacuumSign.Inversion.reflected
+#check ChargeLimit.VacuumSign.pulse_limit
+#check ChargeLimit.VacuumSign.Smeared.hankel
+#check ChargeLimit.VacuumSign.Inversion.pair_eq
+#check ChargeLimit.VacuumSign.Inversion.hankel
+#check ChargeLimit.VacuumSign.reflection_limit
+#check ChargeLimit.VacuumSign.odd_jet
+#check ChargeLimit.VacuumSign.Separated.tested
+#check ChargeLimit.VacuumSign.Separated.sign
+#check ChargeLimit.VacuumSign.Separated.rate
+#check ChargeLimit.VacuumSign.Calibration.sign
+#check ChargeLimit.VacuumSign.Calibration.zero
+#check ChargeLimit.VacuumSign.Measured.sign
+#check ChargeLimit.VacuumSign.Measured.decay
+#check ChargeLimit.VacuumSign.diagonal_runs
+#check ChargeLimit.VacuumSign.Sources.sign
+#check ChargeLimit.VacuumSign.Sources.joint
+#check ChargeLimit.VacuumSign.Sources.select
+#check ChargeLimit.VacuumSign.Joint.resolve
+#check ChargeLimit.VacuumSign.Sources.resolved
+#check ChargeLimit.VacuumSign.Sources.zero
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1057,6 +1084,33 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VacuumSign.Tested.outward
 #print axioms ChargeLimit.VacuumSign.Tested.energy
 #print axioms ChargeLimit.VacuumSign.Tested.rate
+#print axioms ChargeLimit.VacuumSign.quadratic
+#print axioms ChargeLimit.VacuumSign.corr_scale
+#print axioms ChargeLimit.VacuumSign.Shape.window
+#print axioms ChargeLimit.VacuumSign.fixed_shape
+#print axioms ChargeLimit.VacuumSign.pair_corr
+#print axioms ChargeLimit.VacuumSign.pair_panel
+#print axioms ChargeLimit.VacuumSign.Inversion.reflected
+#print axioms ChargeLimit.VacuumSign.pulse_limit
+#print axioms ChargeLimit.VacuumSign.Smeared.hankel
+#print axioms ChargeLimit.VacuumSign.Inversion.pair_eq
+#print axioms ChargeLimit.VacuumSign.Inversion.hankel
+#print axioms ChargeLimit.VacuumSign.reflection_limit
+#print axioms ChargeLimit.VacuumSign.odd_jet
+#print axioms ChargeLimit.VacuumSign.Separated.tested
+#print axioms ChargeLimit.VacuumSign.Separated.sign
+#print axioms ChargeLimit.VacuumSign.Separated.rate
+#print axioms ChargeLimit.VacuumSign.Calibration.sign
+#print axioms ChargeLimit.VacuumSign.Calibration.zero
+#print axioms ChargeLimit.VacuumSign.Measured.sign
+#print axioms ChargeLimit.VacuumSign.Measured.decay
+#print axioms ChargeLimit.VacuumSign.diagonal_runs
+#print axioms ChargeLimit.VacuumSign.Sources.sign
+#print axioms ChargeLimit.VacuumSign.Sources.joint
+#print axioms ChargeLimit.VacuumSign.Sources.select
+#print axioms ChargeLimit.VacuumSign.Joint.resolve
+#print axioms ChargeLimit.VacuumSign.Sources.resolved
+#print axioms ChargeLimit.VacuumSign.Sources.zero
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1289,5 +1343,18 @@ run_cmd do
   checkInput env `ChargeLimit.VacuumSign.Reading true
   checkInput env `ChargeLimit.VacuumSign.Shells true
   checkInput env `ChargeLimit.VacuumSign.Tested true
+  checkInput env `ChargeLimit.VacuumSign.Shape true
+  checkInput env `ChargeLimit.VacuumSign.Inversion true
+  checkInput env `ChargeLimit.VacuumSign.TimeTest true
+  checkInput env `ChargeLimit.VacuumSign.Smeared true
+  checkInput env `ChargeLimit.VacuumSign.Reflection true
+  checkInput env `ChargeLimit.VacuumSign.Regular true
+  checkInput env `ChargeLimit.VacuumSign.Separated true
+  checkInput env `ChargeLimit.VacuumSign.Calibration true
+  checkInput env `ChargeLimit.VacuumSign.Measurements true
+  checkInput env `ChargeLimit.VacuumSign.Measured true
+  checkInput env `ChargeLimit.VacuumSign.Sources true
+  checkInput env `ChargeLimit.VacuumSign.Upper true
+  checkInput env `ChargeLimit.VacuumSign.Resolved true
 
 end ChargeLimitAudit

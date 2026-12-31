@@ -1,6 +1,6 @@
 # A local sign test before the spectrum condition
 
-[Guide](README.md) · [Scalar vacuum selection](DISK.md)
+[Guide](README.md) · [Selection from current measurements](MEASURED.md) · [Scalar vacuum selection](DISK.md)
 
 ## Statement
 

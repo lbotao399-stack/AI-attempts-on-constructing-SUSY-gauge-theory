@@ -1,6 +1,6 @@
 # Vacuum selection with two moving cutoffs
 
-[Guide](README.md) · [Disk estimate](DISK.md) · [Euclidean flux criterion](FLUX.md) ·
+[Guide](README.md) · [Selection from current measurements](MEASURED.md) · [Disk estimate](DISK.md) · [Euclidean flux criterion](FLUX.md) ·
 [Common signed sequence](ASSEMBLY.md)
 
 The following conditional theorem addresses the last part of the

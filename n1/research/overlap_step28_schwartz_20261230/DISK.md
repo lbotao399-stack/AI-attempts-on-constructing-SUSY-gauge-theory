@@ -1,6 +1,6 @@
 # A uniform exponential moment for vacuum deficits
 
-[Guide](README.md) · [Selection theorem](SELECTION.md)
+[Guide](README.md) · [Selection from current measurements](MEASURED.md) · [Selection theorem](SELECTION.md)
 
 ## Result
 

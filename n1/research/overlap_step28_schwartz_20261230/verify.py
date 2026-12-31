@@ -204,6 +204,19 @@ INPUTS = (
     "ChargeLimit.VacuumSign.Reading",
     "ChargeLimit.VacuumSign.Shells",
     "ChargeLimit.VacuumSign.Tested",
+    "ChargeLimit.VacuumSign.Shape",
+    "ChargeLimit.VacuumSign.Inversion",
+    "ChargeLimit.VacuumSign.TimeTest",
+    "ChargeLimit.VacuumSign.Smeared",
+    "ChargeLimit.VacuumSign.Reflection",
+    "ChargeLimit.VacuumSign.Regular",
+    "ChargeLimit.VacuumSign.Separated",
+    "ChargeLimit.VacuumSign.Calibration",
+    "ChargeLimit.VacuumSign.Measurements",
+    "ChargeLimit.VacuumSign.Measured",
+    "ChargeLimit.VacuumSign.Sources",
+    "ChargeLimit.VacuumSign.Upper",
+    "ChargeLimit.VacuumSign.Resolved",
 )
 
 
