@@ -25145,3 +25145,29 @@ all 267 local declarations and yielded matching reports. The
 2,504 project sources and objects agreed byte for byte. The
 [finite checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/checks.md) cover 34,000
 variations on non-Abelian polynomial inputs.
+
+## 2026-12-31 09:18 UTC · A common variation on ordered measurements
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686), [#2387](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2387),
+XuGap H1 U1, U05, adjoint overlap.
+[Input 63eaab22c1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/Result.lean) and [proof 81cdb12924](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/Result.lean).
+
+The [field basis](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/basis.md) includes every smooth SU(2)
+label with its exact engineering bound. Pick one independent
+input. If the allowed output space has dimension b, the
+[measurement criterion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/panels.md) asks for a common
+response in every family of at most b+1 shells. All selections
+can occur together. The two empty measurements determine the
+scalar. The [result](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/variation.md) gives a single
+variation commuting with all derivatives exactly when the
+tests pass on compatible data. It is proved before assuming
+smooth limits. Under the [realization assumptions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/identity.md)
+a change of solution preserves the readings in every named theory.
+
+Both [kernel replays](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/replay.md) accepted 161 local
+declarations. All 2,516 project sources and objects matched.
+The [examples](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/checks.md) passed 8,037 tests. The
+[lattice construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/81cdb129249ffd33b6e7cd5a6cd0aa8123218b47/n1/research/mass_gap_u05_free_fields_20261231/lattice.md) still requires actual
+measurements on the same trajectory, including the physical
+ranks and remaining interacting estimates. No score change.
