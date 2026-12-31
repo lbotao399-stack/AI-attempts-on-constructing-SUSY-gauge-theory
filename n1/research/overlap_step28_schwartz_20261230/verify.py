@@ -101,6 +101,12 @@ INPUTS = (
     "ChargeLimit.Reconstruction.Sampled",
     "ChargeLimit.Reconstruction.decoded",
     "ChargeLimit.Reconstruction.Charges",
+    "ChargeLimit.Coordinates.Independent",
+    "ChargeLimit.Coordinates.IndependentConstruction",
+    "ChargeLimit.Coordinates.Grid.FixedPeriods",
+    "ChargeLimit.Coordinates.Grid.Bounded",
+    "ChargeLimit.Coordinates.Grid.Comparisons",
+    "ChargeLimit.Coordinates.Grid.Absolute",
 )
 
 

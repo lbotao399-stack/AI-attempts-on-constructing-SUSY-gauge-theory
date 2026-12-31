@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
+[independent labels and the common physical sequence](ASSEMBLY.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
 [reproduction and attribution](VERIFY.md).
@@ -30,6 +31,8 @@ The deductive starting point depends on the work available upstream.
 | Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
 | The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
+| The scalar criterion with only the independent microscopic directions | [Coordinates.independent_criterion](ChargeLimit/IndependentConstruction.lean) | Equivalent to the article target using 26 by 26 matrices and only countably sampled independent label lists for the lattice and mean tests |
+| Fixed-period limits followed by period removal and eventual panel bounds | [Coordinates.Grid.FixedPeriods.signed](ChargeLimit/FixedPeriod.lean), [construct and charged](ChargeLimit/StageConstruction.lean) | One increasing pair of indices supplies all ordered limits. With the aggregate and short-distance conditions it supplies the article target |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | Scaling with two countable sets of numerical bounds | [Reconstruction.counted_bounds_iff](ChargeLimit/CountedEnvelope.lean), [CountedBounds.extract](ChargeLimit/CountedEnvelope.lean) | Exact limsup estimate on all finite combinations and a subsequence with a tempered spectral continuation |
 | The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |

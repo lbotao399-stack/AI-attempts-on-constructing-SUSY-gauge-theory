@@ -228,6 +228,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.Reconstruction.Charges.construct
 #check ChargeLimit.Reconstruction.Sampled.construct
 #check ChargeLimit.Reconstruction.CountedBounds.construct
+#check ChargeLimit.Finite.fieldStrength_reverse
+#check ChargeLimit.Finite.lattice_reverse
+#check ChargeLimit.Finite.lattice_diagonal
+#check ChargeLimit.Coordinates.card_label
+#check ChargeLimit.Coordinates.contract_expand
+#check ChargeLimit.Coordinates.mixed_contract
+#check ChargeLimit.Coordinates.independent_exact
+#check ChargeLimit.Coordinates.correlation_contract
+#check ChargeLimit.Reconstruction.moment_relation
+#check ChargeLimit.Coordinates.schwinger_reduction
+#check ChargeLimit.Coordinates.Independent.signed
+#check ChargeLimit.Coordinates.independent_criterion
+#check ChargeLimit.Coordinates.nested_of_limits
+#check ChargeLimit.Coordinates.diagonal
+#check ChargeLimit.Coordinates.Grid.select
+#check ChargeLimit.Coordinates.Grid.FixedPeriods.signed
+#check ChargeLimit.Coordinates.Grid.Selected.aggregate
+#check ChargeLimit.Coordinates.Grid.FixedPeriods.construct
+#check ChargeLimit.Coordinates.Grid.FixedPeriods.charged
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -439,6 +458,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Reconstruction.Charges.construct
 #print axioms ChargeLimit.Reconstruction.Sampled.construct
 #print axioms ChargeLimit.Reconstruction.CountedBounds.construct
+#print axioms ChargeLimit.Finite.fieldStrength_reverse
+#print axioms ChargeLimit.Finite.lattice_reverse
+#print axioms ChargeLimit.Finite.lattice_diagonal
+#print axioms ChargeLimit.Coordinates.card_label
+#print axioms ChargeLimit.Coordinates.contract_expand
+#print axioms ChargeLimit.Coordinates.mixed_contract
+#print axioms ChargeLimit.Coordinates.independent_exact
+#print axioms ChargeLimit.Coordinates.correlation_contract
+#print axioms ChargeLimit.Reconstruction.moment_relation
+#print axioms ChargeLimit.Coordinates.schwinger_reduction
+#print axioms ChargeLimit.Coordinates.Independent.signed
+#print axioms ChargeLimit.Coordinates.independent_criterion
+#print axioms ChargeLimit.Coordinates.nested_of_limits
+#print axioms ChargeLimit.Coordinates.diagonal
+#print axioms ChargeLimit.Coordinates.Grid.select
+#print axioms ChargeLimit.Coordinates.Grid.FixedPeriods.signed
+#print axioms ChargeLimit.Coordinates.Grid.Selected.aggregate
+#print axioms ChargeLimit.Coordinates.Grid.FixedPeriods.construct
+#print axioms ChargeLimit.Coordinates.Grid.FixedPeriods.charged
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -567,5 +605,11 @@ run_cmd do
   checkInput env `ChargeLimit.Reconstruction.Sampled true
   checkInput env `ChargeLimit.Reconstruction.decoded true
   checkInput env `ChargeLimit.Reconstruction.Charges true
+  checkInput env `ChargeLimit.Coordinates.Independent true
+  checkInput env `ChargeLimit.Coordinates.IndependentConstruction true
+  checkInput env `ChargeLimit.Coordinates.Grid.FixedPeriods true
+  checkInput env `ChargeLimit.Coordinates.Grid.Bounded true
+  checkInput env `ChargeLimit.Coordinates.Grid.Comparisons true
+  checkInput env `ChargeLimit.Coordinates.Grid.Absolute true
 
 end ChargeLimitAudit
