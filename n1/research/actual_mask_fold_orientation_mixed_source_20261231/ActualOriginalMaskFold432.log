@@ -1,0 +1,2 @@
+'ActualOriginalPair.foldMask_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOriginalPair.foldMask_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
