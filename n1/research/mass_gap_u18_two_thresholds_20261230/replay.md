@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 31 December 2026 UTC.** The source checks and
-finite calculations cover 409 selected-sector modules and
-1,718 requested local reports. The 1,566 modules needed for the
+finite calculations cover 412 selected-sector modules and
+1,730 requested local reports. The 1,569 modules needed for the
 compact application compiled with Lean 4.19.0 at `--trust=0`
 in an incremental build with source and transitive dependency
 checks. The complete verification below is pending.
@@ -20,8 +20,10 @@ original whole-Mathlib imports is the reference check.
 
 For diagnosis, with that standalone check set aside, the reader
 rebuilt the contract apart with identical object bytes and produced
-1,909 individual and 9,845 aggregate reports with only the three
-permitted axioms. These observations do not count as a passing
+1,921 individual and 9,845 aggregate reports with only the three
+permitted axioms. The charge traversal covered 65,486 constants,
+including the Lorentz shears and the single closed kernel, without
+using a gap theorem. These observations do not count as a passing
 verifier run. An earlier compiled reader exhausted the stack during
 the reverse dependency traversal. The current search records a
 vertex when it is enqueued and runs separately from the loader.

@@ -567,6 +567,7 @@ def checkCharges (s : Loaded) (extra : List Name) : IO Unit := do
   let physicalQ ← closure s.info [`SectorGap.Charges.Reconstructed]
   for n in [`GoT.Theory.Ω, `GoT.Theory.Q, `GoT.Theory.Qb, `GoT.Theory.a,
       `GoT.PoincareRep.P, `SectorGap.Charges.Products, `SectorGap.Charges.squares,
+      `SectorGap.Charges.realSpinor,
       `SectorGap.Charges.Mixed, `SectorGap.Charges.original, `SectorGap.Charges.realOp] do
     unless physicalQ.contains n do refuse s!"missing physical charge definition {n}"
   for n in [`SectorGap.Continuum, `SectorGap.Charges.Graph, `SectorGap.Charges.Twice,
@@ -576,6 +577,11 @@ def checkCharges (s : Loaded) (extra : List Name) : IO Unit := do
   for n in [`SectorGap.Charges.charge_eq, `SectorGap.Charges.actual, `SectorGap.Charges.mixed,
       `SectorGap.Charges.velocity_bounded, `SectorGap.Charges.component_domain,
       `SectorGap.Charges.no_gap_kernel, `XuGap.JointSpectrum.vacuum_projection,
+      `SectorGap.Charges.spinor_eq, `SectorGap.Charges.single_kernel,
+      `SectorGap.Charges.direction_cut, `SectorGap.Charges.full_kernel,
+      `SectorGap.Charges.kernel_turn, `SectorGap.Charges.shear_action,
+      `SectorGap.Charges.square_comm, `SectorGap.Charges.axis_zero,
+      `GoT.SYM.charge_lor, `GoT.PoincareRep.lor_continuous,
       `SectorGap.Charges.second, `SectorGap.Charges.sum_squares, `SectorGap.Charges.product_cost,
       `SectorGap.Charges.product_domain, `SectorGap.Charges.repeated,
       `SectorGap.Essential.of_exhaustion, `SectorGap.continuum] do

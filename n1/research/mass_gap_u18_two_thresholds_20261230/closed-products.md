@@ -56,6 +56,49 @@ The common kernel of the four $R_{i,b}$ is the complex line through
 $T.\Omega$. In particular the vacuum belongs to all four domains
 and all four operators kill it.
 
+## Every nonzero real combination has the same kernel
+
+For any $z\in\mathbb C^2$ form $R(z)=R_0(z_0)+R_1(z_1)$ on
+$D$ first. The physical operator `realSpinor` uses this domain.
+Its closure is self-adjoint. For **every** $z\ne0$,
+$$
+ \ker\overline{R(z)}=\mathbb C\Omega.
+$$
+Membership in the other charge domains or in the energy domain
+is not an assumption. This is the `single` field of `Reconstructed`.
+
+First work on $D$. The [anticommutator](SectorGap/SpinorKernel.lean)
+of $R(z)$ with $Y=R_j(w)$ is a linear combination of momenta.
+It commutes with $R(z)$, so $R(z)^2Y=YR(z)^2$. If $R(z)v=0$,
+symmetry gives $\|R(z)Yv\|^2=0$. In particular $Yv$ is orthogonal
+to the range of $R(z)$ on $D$.
+
+Let $B_0(t)$ and $B_1(t)$ be respectively the upper and lower unit
+triangular spin matrices with off-diagonal entry $t\in\mathbb R$.
+Fix $j$ and put $u_t=U(B_j(t)^{-1})v$. Both terms use the same
+Lorentz action on the original Hilbert space. The alternating
+tensor in the spin conversion gives
+$$
+ U(B_j(t)^{-1}) R(z)v
+   = R(z)u_t - t R_j(z_{1-j})u_t .
+$$
+This is [shear_action](SectorGap/SpinorTurn.lean), including the
+conjugate transformation of the barred charge. Take $Y=R_j(z_{1-j})$.
+For $t>0$ we have $\langle Yv,Yu_t\rangle=0$. Move $Y$ to the
+left before passing to the limit. Strong continuity gives
+$\langle Y^2v,v\rangle=0$. Thus $Yv=0$. For a nonzero coefficient
+$w$, $R_j(w)v=0$ forces both chiral components at $j$ to vanish
+by the positive diagonal anticommutator. Use either nonzero entry of
+$z$ and then $R(z)v=0$ to obtain both components at both indices.
+
+For $x$ in the single closed kernel, use the [reducing cuts](SectorGap/SingleKernel.lean).
+Each $J_nx$ is smooth and killed by $R(z)$. Hence it lies on the
+vacuum line by the common-kernel argument below. Strong convergence
+then proves the claim. The reverse inclusion follows on $D$.
+There is no positive lower bound on a single charge in this argument.
+The spin transformation law matters, since an isolated lightlike
+matrix block may have a zero direction at positive energy.
+
 ## Proof and domain checks
 
 1. **Momenta.** For each $j$ the symbol $p_j/p_0$ on the future

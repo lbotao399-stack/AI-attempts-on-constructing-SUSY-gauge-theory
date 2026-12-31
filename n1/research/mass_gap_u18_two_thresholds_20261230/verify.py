@@ -496,6 +496,9 @@ FiniteCell.RelativePanel.bound Multiplier.shifted_price RatioTest.diagonal Ratio
 RatioTest.Windows.sign RatioTest.Endpoints.sign RatioTest.Mixed.sign RatioTest.right_slope
 RatioTest.pair_of_station RatioTest.endpoints_of_sign RatioTest.endpoints_iff RatioTest.mixed_iff
 RatioTest.interchangeable RatioTest.choose RatioTest.uniform
+Charges.spinor_eq Charges.direction_cut Charges.vacuum_direction Charges.single_kernel
+Charges.square_comm Charges.invariant_kernel Charges.kernel_turn Charges.axis_zero Charges.tilt_lim
+Charges.shear_action Charges.adjacent Charges.full_kernel
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance

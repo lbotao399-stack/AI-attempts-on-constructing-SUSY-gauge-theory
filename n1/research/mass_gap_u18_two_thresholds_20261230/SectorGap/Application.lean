@@ -82,7 +82,7 @@ theorem CheckedSector.registered_on {T : Theory} {V : T.L} {b z ξ : ℂ}
         ∃ r, Witness h A r ∧ Charges.Four A r ∧ OddExcitation T r ∧
           ScalarCut T V b z r ∧ ∀ v, A.M.J.cut e v = A.M.J.cut r v) := by
   obtain ⟨_,val,_,eq,h,A,e,_,w,_,_,_,_,_,_,_,_,_,_,_,_,_,reg⟩ := s
-  refine ⟨h,A,e,w,reg,Charges.closed A,Charges.physical A,fun tests data => ?_⟩
+  refine ⟨h,A,e,w,reg,Charges.closed A,Charges.physical A h,fun tests data => ?_⟩
   obtain ⟨r,u⟩ := registered h A ⟨data,WordRange.graph_of_tests h A.M tests⟩
   refine ⟨r,u,Charges.four A h u.physical,excitation h u.physical,?_,
     fun v => (w.cut v).trans (u.cut v).symm⟩
@@ -200,8 +200,8 @@ theorem Application.charged {P : Programme} {X : LatticeGap.Xi.Auxiliary P}
   obtain ⟨_,ξ,_,_,_,low,pair,D,_,G,l,m,z,_,A,meas,full,_,sec,law,_,_,resp,_⟩ := h
   refine ⟨family _ D G,ξ,z,A,l,m,meas,full,law,resp,low,pair,fun a ha => ?_⟩
   have k := (sec a ha).2
-  obtain ⟨_,_,_,_,_,A₀,_⟩ := k
-  exact ⟨(sec a ha).2,Charges.physical A₀⟩
+  obtain ⟨_,_,_,_,h₀,A₀,_⟩ := k
+  exact ⟨(sec a ha).2,Charges.physical A₀ h₀⟩
 
 theorem Completed.zero {fam : CouplingFamily} {a : ℝ} {j l : ℕ} {c : ℕ → ℕ}
     {hc : StrictMono c} (h : Completed fam a j l c hc) : AtZero (fam.tr a) := by
