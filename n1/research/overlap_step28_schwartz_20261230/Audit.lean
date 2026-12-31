@@ -813,6 +813,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.Contact.Protected.mesh
 #check ChargeLimit.Contact.Protected.engineering
 #check ChargeLimit.Contact.compatible
+#check ChargeLimit.Haar.put_law
+#check ChargeLimit.Haar.Chart.read_law
+#check ChargeLimit.Haar.Chart.joint
+#check ChargeLimit.Haar.six
+#check ChargeLimit.Haar.coarse_law
+#check ChargeLimit.Haar.joint_law
+#check ChargeLimit.Haar.retain_rebuild
+#check ChargeLimit.Haar.rebuild_law
+#check ChargeLimit.Haar.disintegrate
+#check ChargeLimit.Haar.action_pos_iff
+#check ChargeLimit.Haar.regular
+#check ChargeLimit.Haar.window
+#check ChargeLimit.Haar.vacuum_eq_weight
+#check ChargeLimit.Haar.vacuum_free
+#check ChargeLimit.Haar.numerator
+#check ChargeLimit.Haar.reduced_ne
+#check ChargeLimit.Haar.both_words
+#check ChargeLimit.Haar.table_eq
+#check ChargeLimit.Haar.transfer
+#check ChargeLimit.Haar.mean_one
+#check ChargeLimit.Haar.mean_positive
+#check ChargeLimit.Haar.mean_sum
+#check ChargeLimit.Haar.mean_mono
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1609,6 +1632,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Contact.Protected.mesh
 #print axioms ChargeLimit.Contact.Protected.engineering
 #print axioms ChargeLimit.Contact.compatible
+#print axioms ChargeLimit.Haar.put_law
+#print axioms ChargeLimit.Haar.Chart.read_law
+#print axioms ChargeLimit.Haar.Chart.joint
+#print axioms ChargeLimit.Haar.six
+#print axioms ChargeLimit.Haar.coarse_law
+#print axioms ChargeLimit.Haar.joint_law
+#print axioms ChargeLimit.Haar.retain_rebuild
+#print axioms ChargeLimit.Haar.rebuild_law
+#print axioms ChargeLimit.Haar.disintegrate
+#print axioms ChargeLimit.Haar.action_pos_iff
+#print axioms ChargeLimit.Haar.regular
+#print axioms ChargeLimit.Haar.window
+#print axioms ChargeLimit.Haar.vacuum_eq_weight
+#print axioms ChargeLimit.Haar.vacuum_free
+#print axioms ChargeLimit.Haar.numerator
+#print axioms ChargeLimit.Haar.reduced_ne
+#print axioms ChargeLimit.Haar.both_words
+#print axioms ChargeLimit.Haar.table_eq
+#print axioms ChargeLimit.Haar.transfer
+#print axioms ChargeLimit.Haar.mean_one
+#print axioms ChargeLimit.Haar.mean_positive
+#print axioms ChargeLimit.Haar.mean_sum
+#print axioms ChargeLimit.Haar.mean_mono
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1943,5 +1989,7 @@ run_cmd do
   checkInput env `ChargeLimit.Cubes.Tail true
   checkInput env `ChargeLimit.Contact.Exact true
   checkInput env `ChargeLimit.Contact.Moderate true
+  checkInput env `ChargeLimit.Haar.Chart true
+  checkInput env `ChargeLimit.Haar.Exposed true
 
 end ChargeLimitAudit

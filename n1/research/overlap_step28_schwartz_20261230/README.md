@@ -5,6 +5,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 (GPT-6), proof development and checks. Independent scope review pending.
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
+[the exact Haar reduction of the finite integral](REDUCTION.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
 [necessary and sufficient conditions for a scalar subtraction](SUBTRACTION.md),
@@ -196,6 +197,13 @@ forming a product, choosing coefficients or taking a scaling limit commutes with
 averaging over sectors. Each exchange used in these results has its own proof.
 
 ## Finite-cutoff results
+
+[The fine gauge integral](REDUCTION.md) admits a simultaneous
+change of variables to the coarse fermion links and the six
+oriented plaquettes at every coarse site. These are independent
+under product Haar. The Wilson marginal couples them after weighting.
+[Haar.table_eq](ChargeLimit/HaarLattice.lean) recovers the original
+finite correlation in every arity, even on the diagonals.
 
 [The contraction law](CONTACTS.md) gives the axial action on the full
 literal polynomial, even with repeated sites. For two upper spin

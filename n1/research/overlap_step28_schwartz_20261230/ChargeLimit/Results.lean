@@ -84,6 +84,8 @@ import ChargeLimit.ContactStrong
 import ChargeLimit.ContactLocal
 import ChargeLimit.ContactSharp
 import ChargeLimit.ContactCompatible
+import ChargeLimit.HaarMean
+import ChargeLimit.HaarLinear
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

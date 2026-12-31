@@ -314,6 +314,8 @@ INPUTS = (
     "ChargeLimit.Cubes.Tail",
     "ChargeLimit.Contact.Exact",
     "ChargeLimit.Contact.Moderate",
+    "ChargeLimit.Haar.Chart",
+    "ChargeLimit.Haar.Exposed",
 )
 
 
