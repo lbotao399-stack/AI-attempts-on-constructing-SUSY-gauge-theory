@@ -1,0 +1,8 @@
+# Corrected D01.2 positive-residual source revalidation
+
+The original four D01.2 acceptance clauses now have an independently reviewed corrected analytic source crosswalk, relative to the original actual physical/source contracts. The selected positive-residual trajectory, shared weight and coupling selection, sharp assignments, mixed contacts and cutoff → window → period order are not replaced by a generic wrapper. The absolute current normalization is regenerated rather than copied from the pre-repair frame; the weak anomaly trace source is proved via charged running and dilation, prior to the strong modulus. This dossier does not claim native complete replay, a change of score, an exactly massless comparison, or closure of the separate E15/E16 common-threshold audit.
+
+- [D01-2-final-four-clause-crosswalk.md](D01-2-final-four-clause-crosswalk.md): Cold2 all four and B1 C1/C3/C4 independent narrow acceptance; source contracts retained.
+- [corrected-positive-residual-two-end-local-link-and-sharp-assignment.md](corrected-positive-residual-two-end-local-link-and-sharp-assignment.md): B1 §§2–4 and Cold2 §§1,3–5 narrow accept.
+- [corrected-weak-anomaly-gamma-trace-and-running-current-ratio.md](corrected-weak-anomaly-gamma-trace-and-running-current-ratio.md): Cold2 §§1–5 and D01 §§1–3 dual narrow acceptance; weak Trace(2), not separate exact TraceConstant.
+- [corrected-weak-contact-and-absolute-current-calibration.md](corrected-weak-contact-and-absolute-current-calibration.md): U10 independent narrow acceptance; actual strong Modulus noncircular via corrected old fixed-ratio witness, Rank/Pair, weak Trace before Enclosure.
