@@ -40,11 +40,14 @@ physical reciprocal momentum period in each coordinate. This
 is specialized to the literal symbol, not an arbitrary fitted
 Fourier coefficient. -/
 def ActualEllPhysicalPeriod432 (gaugeHs:List ActualOrdinaryHistoryStep)
-    (row:ActualOrdinaryRowConstants):Prop:=
-  ∀(p:HistMomentum)(i:Fin 4),
-    actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot
-      (Function.update p i (p i+(2*Real.pi:ℂ)))=
-    actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot p
+    (row:ActualOrdinaryRowConstants)(η:ℝ):Prop:=
+  ∀(z:LiftVector)(S:Finset (Fin 4))(i:Fin 4),i∉S→
+    ∀y∈actualFourierRestBox432,∀v∈uIcc 0 (actualEllFourierHeight432 η z i),
+      let base:=actualEllPartialPoint432 η z S (i.insertNth 0 y)
+      actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot
+        (Function.update base i ((Real.pi:ℂ)+(v:ℂ)*Complex.I))=
+      actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot
+        (Function.update base i ((-Real.pi:ℝ)+(v:ℂ)*Complex.I))
 
 theorem actualEllComplexDotUpdate432 (p:HistMomentum)(z:LiftVector)(i:Fin 4)(d:ℂ):
     actualEllComplexDot432 (Function.update p i (p i+d)) z=
@@ -60,13 +63,15 @@ theorem actualEllComplexDotUpdate432 (p:HistMomentum)(z:LiftVector)(i:Fin 4)(d:�
 
 theorem actualEllComplexFourierPeriod432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)
-    (hp:ActualEllPhysicalPeriod432 gaugeHs row)
-    (z:LiftVector)(a b:HistTwo)(p:HistMomentum)(i:Fin 4):
+    (z:LiftVector)(a b:HistTwo)(p:HistMomentum)(i:Fin 4)
+    (hp:actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot
+      (Function.update p i (p i+(2*Real.pi:ℂ)))=
+      actualEllSymbol (actualDiagonalHistory gaugeHs) row.σfine row.cdfine row.fineRoot p):
     actualEllComplexFourier432 gaugeHs row z a b
       (Function.update p i (p i+(2*Real.pi:ℂ)))=
       actualEllComplexFourier432 gaugeHs row z a b p:=by
   unfold actualEllComplexFourier432
-  rw [hp p i,actualEllComplexDotUpdate432,mul_add,Complex.exp_add]
+  rw [hp,actualEllComplexDotUpdate432,mul_add,Complex.exp_add]
   have h:-Complex.I*((2*Real.pi:ℂ)*(z i:ℂ))=
       ((-(z i):ℤ):ℂ)*(2*Real.pi*Complex.I):=by push_cast; ring
   rw [h,Complex.exp_int_mul_two_pi_mul_I,mul_one]
@@ -116,7 +121,7 @@ actual source periodicity, slice complex differentiability and
 integrability of the actual partial shifted integrands enter. -/
 theorem actualEllOneAxisBoxShift432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)(η:ℝ)
-    (hper:ActualEllPhysicalPeriod432 gaugeHs row)
+    (hper:ActualEllPhysicalPeriod432 gaugeHs row η)
     (hhol:ActualEllPhysicalSliceAnalytic432 gaugeHs row η)
     (z:LiftVector)(a b:HistTwo)(S:Finset (Fin 4))(i:Fin 4)(hi:i∉S)
     (hInt:∀T:Finset (Fin 4),IntegrableOn
@@ -128,7 +133,7 @@ theorem actualEllOneAxisBoxShift432
   intro y hy
   let base:=actualEllPartialPoint432 η z S (i.insertNth 0 y)
   let F:=fun w=>actualEllComplexFourier432 gaugeHs row z a b (Function.update base i w)
-  have hSide (v:ℝ):F ((Real.pi:ℂ)+(v:ℂ)*Complex.I)=
+  have hSide (v:ℝ)(hv:v∈uIcc 0 (actualEllFourierHeight432 η z i)):F ((Real.pi:ℂ)+(v:ℂ)*Complex.I)=
       F ((-Real.pi:ℝ)+(v:ℂ)*Complex.I):=by
     have h:(Real.pi:ℂ)+(v:ℂ)*Complex.I=
       ((-Real.pi:ℝ)+(v:ℂ)*Complex.I)+(2*Real.pi:ℂ):=by push_cast; ring
@@ -140,7 +145,10 @@ theorem actualEllOneAxisBoxShift432
         ((Function.update base i ((-Real.pi:ℝ)+(v:ℂ)*Complex.I)) i+(2*Real.pi:ℂ)):=by
       funext j
       by_cases hj:j=i <;> simp [hj]
-    rw [hh,actualEllComplexFourierPeriod432 gaugeHs row hper]
+    rw [hh]
+    apply actualEllComplexFourierPeriod432
+    rw [←hh,←h]
+    exact hper z S i hi y hy v hv
   have h:=actualPeriodicFourierHorizontalShift432 F (-Real.pi) Real.pi 0
     (actualEllFourierHeight432 η z i) (hhol z a b S i hi y hy) hSide
   simpa [F,base,actualEllPartialIntegrand432,actualEllPartialPointInsert432 η z S i hi,
@@ -151,7 +159,7 @@ literal physical Fourier integrand is continued on actual
 subset of already shifted axes, no new covariance. -/
 theorem actualEllAllAxesBoxShift432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)(η:ℝ)
-    (hper:ActualEllPhysicalPeriod432 gaugeHs row)
+    (hper:ActualEllPhysicalPeriod432 gaugeHs row η)
     (hhol:ActualEllPhysicalSliceAnalytic432 gaugeHs row η)
     (z:LiftVector)(a b:HistTwo)
     (hInt:∀T:Finset (Fin 4),IntegrableOn
