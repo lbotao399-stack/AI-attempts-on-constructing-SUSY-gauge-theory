@@ -193,6 +193,17 @@ INPUTS = (
     "ChargeLimit.Selection.Disk.Window",
     "ChargeLimit.Selection.Scalar",
     "ChargeLimit.Selection.Trial",
+    "ChargeLimit.VacuumSign.Jet",
+    "ChargeLimit.VacuumSign.Hankel",
+    "ChargeLimit.VacuumSign.Tail",
+    "ChargeLimit.VacuumSign.Balance",
+    "ChargeLimit.VacuumSign.Window",
+    "ChargeLimit.VacuumSign.Local",
+    "ChargeLimit.VacuumSign.Growth",
+    "ChargeLimit.VacuumSign.Outer",
+    "ChargeLimit.VacuumSign.Reading",
+    "ChargeLimit.VacuumSign.Shells",
+    "ChargeLimit.VacuumSign.Tested",
 )
 
 

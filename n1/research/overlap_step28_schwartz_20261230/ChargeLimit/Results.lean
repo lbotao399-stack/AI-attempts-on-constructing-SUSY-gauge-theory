@@ -59,6 +59,9 @@ import ChargeLimit.PauliTest
 import ChargeLimit.FluxGeneration
 import ChargeLimit.VacuumSelection
 import ChargeLimit.ScalarSelection
+import ChargeLimit.TimeRate
+import ChargeLimit.CurrentBalance
+import ChargeLimit.FluxSign
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

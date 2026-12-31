@@ -509,6 +509,34 @@ open ChargeLimit.Physical
 #check ChargeLimit.Selection.Scalar.integrable
 #check ChargeLimit.Selection.Trial.select
 #check ChargeLimit.Selection.Trial.zero
+#check ChargeLimit.VacuumSign.predict_bound
+#check ChargeLimit.VacuumSign.midpoint_decrease
+#check ChargeLimit.VacuumSign.Hankel.all_differences
+#check ChargeLimit.VacuumSign.Hankel.extrapolate
+#check ChargeLimit.VacuumSign.Jet.remainder
+#check ChargeLimit.VacuumSign.predict_trace
+#check ChargeLimit.VacuumSign.split_bound
+#check ChargeLimit.VacuumSign.exponent_eq
+#check ChargeLimit.VacuumSign.Balance.sign
+#check ChargeLimit.VacuumSign.Balance.rate
+#check ChargeLimit.VacuumSign.cut
+#check ChargeLimit.VacuumSign.decay_bound
+#check ChargeLimit.VacuumSign.near_bound
+#check ChargeLimit.VacuumSign.diff_integral
+#check ChargeLimit.VacuumSign.far_bound
+#check ChargeLimit.VacuumSign.Reading.balance
+#check ChargeLimit.VacuumSign.Reading.sign
+#check ChargeLimit.VacuumSign.Reading.rate
+#check ChargeLimit.VacuumSign.collar_smooth
+#check ChargeLimit.VacuumSign.collar_compact
+#check ChargeLimit.VacuumSign.collar_near
+#check ChargeLimit.VacuumSign.edge_unique
+#check ChargeLimit.VacuumSign.response_trace
+#check ChargeLimit.VacuumSign.Shells.readout
+#check ChargeLimit.VacuumSign.trace_remainder
+#check ChargeLimit.VacuumSign.Tested.outward
+#check ChargeLimit.VacuumSign.Tested.energy
+#check ChargeLimit.VacuumSign.Tested.rate
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1001,6 +1029,34 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Selection.Scalar.integrable
 #print axioms ChargeLimit.Selection.Trial.select
 #print axioms ChargeLimit.Selection.Trial.zero
+#print axioms ChargeLimit.VacuumSign.predict_bound
+#print axioms ChargeLimit.VacuumSign.midpoint_decrease
+#print axioms ChargeLimit.VacuumSign.Hankel.all_differences
+#print axioms ChargeLimit.VacuumSign.Hankel.extrapolate
+#print axioms ChargeLimit.VacuumSign.Jet.remainder
+#print axioms ChargeLimit.VacuumSign.predict_trace
+#print axioms ChargeLimit.VacuumSign.split_bound
+#print axioms ChargeLimit.VacuumSign.exponent_eq
+#print axioms ChargeLimit.VacuumSign.Balance.sign
+#print axioms ChargeLimit.VacuumSign.Balance.rate
+#print axioms ChargeLimit.VacuumSign.cut
+#print axioms ChargeLimit.VacuumSign.decay_bound
+#print axioms ChargeLimit.VacuumSign.near_bound
+#print axioms ChargeLimit.VacuumSign.diff_integral
+#print axioms ChargeLimit.VacuumSign.far_bound
+#print axioms ChargeLimit.VacuumSign.Reading.balance
+#print axioms ChargeLimit.VacuumSign.Reading.sign
+#print axioms ChargeLimit.VacuumSign.Reading.rate
+#print axioms ChargeLimit.VacuumSign.collar_smooth
+#print axioms ChargeLimit.VacuumSign.collar_compact
+#print axioms ChargeLimit.VacuumSign.collar_near
+#print axioms ChargeLimit.VacuumSign.edge_unique
+#print axioms ChargeLimit.VacuumSign.response_trace
+#print axioms ChargeLimit.VacuumSign.Shells.readout
+#print axioms ChargeLimit.VacuumSign.trace_remainder
+#print axioms ChargeLimit.VacuumSign.Tested.outward
+#print axioms ChargeLimit.VacuumSign.Tested.energy
+#print axioms ChargeLimit.VacuumSign.Tested.rate
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1222,5 +1278,16 @@ run_cmd do
   checkInput env `ChargeLimit.Selection.Disk.Window true
   checkInput env `ChargeLimit.Selection.Scalar true
   checkInput env `ChargeLimit.Selection.Trial true
+  checkInput env `ChargeLimit.VacuumSign.Jet true
+  checkInput env `ChargeLimit.VacuumSign.Hankel true
+  checkInput env `ChargeLimit.VacuumSign.Tail true
+  checkInput env `ChargeLimit.VacuumSign.Balance true
+  checkInput env `ChargeLimit.VacuumSign.Window true
+  checkInput env `ChargeLimit.VacuumSign.Local true
+  checkInput env `ChargeLimit.VacuumSign.Growth true
+  checkInput env `ChargeLimit.VacuumSign.Outer true
+  checkInput env `ChargeLimit.VacuumSign.Reading true
+  checkInput env `ChargeLimit.VacuumSign.Shells true
+  checkInput env `ChargeLimit.VacuumSign.Tested true
 
 end ChargeLimitAudit

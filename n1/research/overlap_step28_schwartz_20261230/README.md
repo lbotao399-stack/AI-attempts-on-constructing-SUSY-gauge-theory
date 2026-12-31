@@ -7,6 +7,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [construction on finite Euclidean word sums](GRAM.md),
+[the sign of the local current flux](SIGN.md),
 [uniform exponential moments for vacuum deficits](DISK.md),
 [vacuum selection with moving cutoffs](SELECTION.md),
 [local fluxes before rotations](FLUX.md),
@@ -43,6 +44,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| One fixed local flux identity, a separated current with finite regularity and positive reflected time matrices | [VacuumSign.Tested.outward, energy and rate](ChargeLimit/FluxSign.lean) | Nonnegative outward flux and vacuum energy before the spectrum condition, with decay up to every power below two at zero energy given sufficiently many derivatives |
 | One fixed choice of analytic data and simultaneous solvability of every finite sublist of a complete set of box constraints | [Feasibility.criterion and Feasible.construct](ChargeLimit/FiniteCriterion.lean) | Equivalent to a bounded interacting charged law on a sequence of boxes with the chosen short-distance comparisons. Sufficient for the article target |
 | The article's finite-volume action alone | [Finite.lattice_selection](ChargeLimit/AxialWindow.lean), [Finite.protected_sequence](ChargeLimit/AxialPeriod.lean) | One smooth cutoff gives nonzero denominators and exact all-order axial selection for every volume in a cofinal family |
 | A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
