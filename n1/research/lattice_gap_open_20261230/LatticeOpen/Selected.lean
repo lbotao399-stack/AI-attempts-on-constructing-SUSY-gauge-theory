@@ -1,5 +1,6 @@
 import LatticeOpen.Weaker
 import RealSlopes.Final
+import VacuumShare.Final
 
 /-!
 # The open leaves left by the shorter root theorems
@@ -14,7 +15,10 @@ the contact estimate at mass 0 is `ContactIsLowerN`: the number of derivatives m
 in place of the two leaves `ScalarShift` and `SmallBoxes`.
 #2558 (GPT-6.3 Astra, operator Guo Shaoyang) needs only the real slopes of the bare coupling (`CouplingFamily.rate`). The leaf `CouplingRate` and the data
 `Energy.Formulas` are not asked for any more, and `PartitionSize` stands in place of `PartitionBound`: it also says that both partition functions are holomorphic.
-Here we also use two weaker forms of `Weaker.lean`. The older root theorems stay as they are.
+#2591 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `TrialShift.Narrow` in place of `CouplingShift`: only for late periods and fine cutoffs, and only on the upper strip of the window.
+#2620 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `VacuumShare.final_of_…_share`, with the five estimates `VacuumShare.ShareFive`: `Visible` in place of `TwistBound`,
+`LateFloor` in place of `PointFloor`, `WeightedSign` in place of `EnergyNonneg`, `Narrow` and `PartitionSize`.
+Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.share`). The older root theorems stay as they are.
 -/
 
 noncomputable section
@@ -73,6 +77,11 @@ theorem SelectedEstimates.five (h : SelectedEstimates S l K C₁) (h0 : 0 < C₁
 theorem selected_of_five (h : RealSlopes.Five S l K C₁) (h0 : 0 < C₁) : SelectedEstimates S l K C₁ :=
   ⟨h.size, ⟨fam.I, Subset.rfl, subset_closure, h.twist⟩, h.point, (shift_iff_bounds h0).mp h.shift, h.sign⟩
 
+/-- The five older estimates, two of them in the weaker form, are sufficient for the present ones. -/
+theorem SelectedEstimates.share {j : ℕ} (h : SelectedEstimates S l K C₁) (lat : Energy.Lattices fam j l) (hK : 0 < K) (h0 : 0 < C₁) (hI : fam.lo + 4 * C₁ ≤ fam.hi) :
+    VacuumShare.ShareFive S l K C₁ :=
+  VacuumShare.of_localfive lat hK h0 hI (TrialShift.of_five hI (h.five h0))
+
 /-- `RealSlopes.final_of_open_five` with two estimates in the weaker form. -/
 theorem final_of_open_selected {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
     (hI : fam.lo + 4 * C₁ ≤ fam.hi) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
@@ -95,7 +104,8 @@ theorem final_of_massless_selected {fam : CouplingFamily} {j l K : ℕ} (lat : E
 
 end LatticeOpen
 
-/-! Compare the four statements with the older roots and print the leaves of the two theorems of `RealSlopes`. The older roots also ask for `W` and `form : Energy.Formulas S W`. -/
+/-! Compare the statements of `RealSlopes` and those above with the older roots, which also ask for `W` and `form : Energy.Formulas S W`. Then compare the four present roots, those of `VacuumShare`,
+with the roots of `RealSlopes`: only the five estimates differ. Print the leaves of the present roots. -/
 
 open Lean Elab Command Meta in
 elab "#open_leaves_left" : command => do
@@ -158,7 +168,23 @@ elab "#open_leaves_left" : command => do
     unless used.contains ``LatticeDag.Energy.PartitionSize do throwError "PartitionSize is no leaf of {est}"
     for leaf in [``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift, ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
       if used.contains leaf then throwError "{leaf} is still a leaf of {est}"
-  for (group, s) in [("family", ``RealSlopes.Five), ("programme", ``MagneticVacuum.OpenRest), ("massless", ``MagneticVacuum.ZeroRest)] do
+  -- the present roots are those of `RealSlopes` with other estimates about the family, and nothing else differs
+  for (new, old) in [(``VacuumShare.final_of_open_share, ``RealSlopes.final_of_open_five), (``VacuumShare.final_of_massless_share, ``RealSlopes.final_of_massless_five),
+      (``VacuumShare.final_of_open_averaged_share, ``RealSlopes.final_of_open_averaged_five), (``VacuumShare.final_of_massless_averaged_share, ``RealSlopes.final_of_massless_averaged_five)] do
+    let t := (← getConstInfo new).type
+    unless t.getUsedConstants.contains ``VacuumShare.ShareFive do throwError "expected ShareFive in {new}"
+    let s := t.replace fun e => if e.isConstOf ``VacuumShare.ShareFive then some (mkConst ``RealSlopes.Five) else none
+    unless s == (← getConstInfo old).type do throwError "{new} differs from {old} outside the five estimates"
+  let present := (← getConstInfo ``VacuumShare.ShareFive.mk).type.getUsedConstants
+  for (f, leaf) in [(`size, ``LatticeDag.Energy.PartitionSize), (`visible, ``VacuumShare.Visible), (`floor, ``VacuumShare.LateFloor), (`shift, ``TrialShift.Narrow), (`sign, ``VacuumShare.WeightedSign)] do
+    unless (getStructureFields env ``VacuumShare.ShareFive).contains f && present.contains leaf do throwError "{leaf} is no leaf of ShareFive"
+  unless (getStructureFields env ``VacuumShare.ShareFive).size == 5 do throwError "ShareFive has another number of fields"
+  -- the leaves about the family that were exchanged are used nowhere else in the present lists
+  for s in [``VacuumShare.ShareFive, ``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest] do
+    for leaf in [``LatticeDag.Energy.CouplingShift, ``LatticeDag.Energy.TwistBound, ``FirstPeriod.PointFloor, ``LatticeDag.Energy.EnergyNonneg, ``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift,
+        ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
+      if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
+  for (group, s) in [("family", ``VacuumShare.ShareFive), ("programme", ``MagneticVacuum.OpenRest), ("massless", ``MagneticVacuum.ZeroRest)] do
     for f in fields s do logInfo m!"left {group} {f}"
 
 #open_leaves_left
