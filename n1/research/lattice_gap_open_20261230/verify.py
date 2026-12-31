@@ -1,4 +1,4 @@
-"""Compile `final_of_open`, `final_of_massless` and everything below them from source; check the axioms and list the open leaves.  Python >= 3.9, Lean 4.19.0.
+"""Compile the root theorems and everything below them from source; check the axioms and list the open leaves.  Python >= 3.9, Lean 4.19.0.
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR [--jobs 8] [--lean LEAN] [--library DIR ...]
 
@@ -8,6 +8,7 @@ given. All other modules (LatticeGap, LatticeDag, the packages with the proofs o
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
 At gluino mass 0 the leaves must be the same without `MassComparisonO`, with the clause `zero` of `Contact` in place of `Contact`.
 `Weaker.lean` compares its two theorems with these two when it is compiled: they differ only in `WeakEstimates` in place of `ScalarEstimates`, with the same number of fields.
+`Selected.lean` compares the two theorems of `SlopeSelection` [#2368] with these two: they differ only in the estimates, which have the same fields without `growth`. `open.txt` lists the leaves of the theorems of `SlopeSelection`.
 `Scalar.lean` does the same for its two theorems: they differ only in `AveragedRenorm` in place of `Renorm`. The conditions are listed for these two.
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile
@@ -27,7 +28,9 @@ COUNT = """CentralPolynomial ColourAction ColourMean ColourVolume FiniteSeparati
     WavePower WavePrimitive WaveProjection WeylWave WordBlocks WordLift""".split()
 LIFT = HERE.parent / "mass_gap_d01_residual_plus_transfer_20261230"  # upstream's: used by the count
 ORDERED = HERE.parent / "mass_gap_d01_ordered_mass_comparison_20261230"  # upstream's: strictly positive masses
-THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+SELECTION = HERE.parent / "overlap_energy_selection_20261231"  # upstream's: the choice of the couplings and periods without EnergyGrowth
+THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_seven equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+LEFT = "SlopeSelection.final_of_open SlopeSelection.final_of_massless".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -52,6 +55,7 @@ def sources(gap):
     files.update(("PhysicalSector." + x, SECTOR / f"{x}.lean") for x in COUNT)
     files.update(("MassLift." + p.stem, p) for p in LIFT.glob("*.lean"))
     files.update((f"{top}.{p.stem}", p) for top, d in (("OrderedMass", ORDERED), ("PositiveMass", ORDERED / "positive")) for p in d.glob("*.lean"))
+    files.update(("SlopeSelection." + p.stem, p) for p in (SELECTION / "SlopeSelection").glob("*.lean"))
     for root in (GAP, DAG, *PROOFS, HERE):
         for p in root.rglob("*.lean"):
             files.setdefault(".".join(p.relative_to(root).with_suffix("").parts), p)
@@ -73,7 +77,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
@@ -116,18 +120,18 @@ def main():
                     t.result()
                     print("compiled", tasks[t], flush=True)
                     graph.done(tasks.pop(t))
-        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Scalar\nimport LatticeOpen.Conditions\n#open_leaves\n#conditions\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS))
+        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Selected\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Scalar\nimport LatticeOpen.Conditions\n#open_leaves\n#open_leaves_left\n#conditions\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS) + "".join(f"#print axioms {t}\n" for t in LEFT))
         code, out = got.run([lean, "-j1", "--trust=0", "Check.lean"], stage, env)
         got.ensure(code == 0, out)
-        found = [x.split() for x in re.findall(r"\bopen ((?:family|programme) \S+)", out)]
+        found = [x.split() for x in re.findall(r"\bleft ((?:family|programme) \S+)", out)]
         got.ensure(found == leaves, f"the open leaves in Lean are not those of open.txt: {found}")
-        zero = re.findall(r"\bopen massless (\S+)", out)
+        zero = re.findall(r"\bleft massless (\S+)", out)
         want = [x for g, x in leaves if g == "programme" and x not in ("massComparison", "contact")] + ["contactZero"]
         got.ensure(zero == want, f"the open leaves at gluino mass 0: {zero}")
         inside, listed = set(re.findall(r"\bcondition (\S+)", out)), {x for _, x in conditions}
         got.ensure(inside == listed, f"the conditions inside the data types differ from conditions.txt: {inside ^ listed}")
         lists = re.findall(r"depends on axioms: \[([^\]]*)\]", out)
-        got.ensure(len(lists) + out.count("does not depend on any axioms") == len(THEOREMS), out)
+        got.ensure(len(lists) + out.count("does not depend on any axioms") == len(THEOREMS + LEFT), out)
         used = {x.strip() for y in lists for x in y.split(",")}
         got.ensure(used <= AXIOMS, f"axioms {used - AXIOMS}")
     print(f"PASS {len(deps)} modules compiled, {len(ours)} of them here; LatticeGap.Final follows from {len(leaves)} open leaves "

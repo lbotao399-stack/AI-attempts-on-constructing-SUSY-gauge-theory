@@ -24,7 +24,7 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes` | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
 | 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
 | 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
-| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyGrowth`, `EnergyNonneg` | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
+| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyNonneg` (`EnergyGrowth` is not needed since #2368) | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
 | 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
 | 12 | The running of the coupling at short distance, in the continuum limit and in a finite box | `LogLower`; in the finite box `FluxFormula` | OA Running witness, Theorem 2 (19); in the box Trace action (16) |
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
@@ -83,7 +83,7 @@ One family of partition functions with its continuation to complex couplings (`E
 | `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
 | `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | |
 | `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)) |
-| `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21) |
+| `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21); not needed for `Final` since #2368 (`SlopeSelection.final_of_massless`); the definition and the older roots stay |
 | `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box |
 
 The last two, and the bounded `κ` in the next group, use the same estimate (19)-(21) and the trace identity (13).
