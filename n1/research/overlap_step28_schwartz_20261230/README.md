@@ -8,6 +8,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [bounded heat point rows](POINTS.md),
 [from separated products to the full chamber](PRODUCTS.md),
+[strong word limits and the actual vacuum projection](VECTORS.md),
 [heat estimates and tempered boundaries](HEAT.md),
 [reflection positivity and the spectrum](REFLECTION.md),
 [ordered rotations and graded locality](ROTATIONS.md),
@@ -44,6 +45,7 @@ The deductive starting point depends on the work available upstream.
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | Compact spatial rows with a local heat bound and translation covariance | [Heat.Smeared.bound](ChargeLimit/HeatPoint.lean), [resmear](ChargeLimit/HeatResmear.lean) | An operator-norm point limit, a power bound of order N+j+3 and exact recovery on compact profiles |
 | The same carrier with fixed endpoints and comparison on separated compact products | [Heat.reads_iff and Reads.envelope](ChargeLimit/HeatReadout.lean) | Equality on the full ordered chamber and the graph estimate, including the empty reading |
+| A Hilbert carrier with one fixed unit vector and adjoint identities on the fronts and compact smears | [Heat.Reflected.vector_limit](ChargeLimit/HeatWordVectors.lean), [Reads.hilbert](ChargeLimit/HeatProjection.lean) and [Reads.construct](ChargeLimit/HeatConstruction.lean) | Strong word limits, positivity and the exact projected vacuum cost. With the canonical signed limit, charts, Ward and short-distance tests this implies the article target |
 | A holomorphic kernel per label list with a uniform inverse power bound on the heat margin | [Heat.Bound.reconstruction](ChargeLimit/HeatContinuation.lean), [Heat.Table.envelope](ChargeLimit/HeatEnvelope.lean) | Unique tempered transform with every cut restriction, and the graph bound for its ordered Euclidean reads |
 | Scaling with two countable sets of numerical bounds | [Reconstruction.counted_bounds_iff](ChargeLimit/CountedEnvelope.lean), [CountedBounds.extract](ChargeLimit/CountedEnvelope.lean) | Exact limsup estimate on all finite combinations and a subsequence with a tempered spectral continuation |
 | The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |

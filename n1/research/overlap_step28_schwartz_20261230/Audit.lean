@@ -356,6 +356,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Reads.table
 #check ChargeLimit.Heat.Reads.envelope
 #check ChargeLimit.Heat.Reads.sampled
+#check ChargeLimit.Heat.Boundary.any_edge
+#check ChargeLimit.Heat.Bound.product_edge
+#check ChargeLimit.Heat.Rows.regular_read
+#check ChargeLimit.Heat.Rows.run_limit
+#check ChargeLimit.Heat.Flow.constant
+#check ChargeLimit.Heat.Reflected.regular
+#check ChargeLimit.Heat.Reflected.pair_limit
+#check ChargeLimit.Heat.Reflected.vector_limit
+#check ChargeLimit.Heat.Reflected.gram_pair
+#check ChargeLimit.Heat.Reflected.positive
+#check ChargeLimit.Heat.Reflected.fixed_row
+#check ChargeLimit.Heat.Reflected.translation
+#check ChargeLimit.Heat.Reflected.cyclic_recovered
+#check ChargeLimit.Heat.Reflected.heat_pair
+#check ChargeLimit.Heat.Reflected.projection
+#check ChargeLimit.Heat.Reflected.projection_cost
+#check ChargeLimit.Heat.Reflected.vacuum_bounds
+#check ChargeLimit.Heat.Reads.hilbert
+#check ChargeLimit.Heat.Reads.normalized
+#check ChargeLimit.Heat.Reads.checks
+#check ChargeLimit.Heat.Reads.bounded
+#check ChargeLimit.Heat.Reads.charged
+#check ChargeLimit.Heat.Reads.interacting
+#check ChargeLimit.Heat.Reads.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -695,6 +719,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Reads.table
 #print axioms ChargeLimit.Heat.Reads.envelope
 #print axioms ChargeLimit.Heat.Reads.sampled
+#print axioms ChargeLimit.Heat.Boundary.any_edge
+#print axioms ChargeLimit.Heat.Bound.product_edge
+#print axioms ChargeLimit.Heat.Rows.regular_read
+#print axioms ChargeLimit.Heat.Rows.run_limit
+#print axioms ChargeLimit.Heat.Flow.constant
+#print axioms ChargeLimit.Heat.Reflected.regular
+#print axioms ChargeLimit.Heat.Reflected.pair_limit
+#print axioms ChargeLimit.Heat.Reflected.vector_limit
+#print axioms ChargeLimit.Heat.Reflected.gram_pair
+#print axioms ChargeLimit.Heat.Reflected.positive
+#print axioms ChargeLimit.Heat.Reflected.fixed_row
+#print axioms ChargeLimit.Heat.Reflected.translation
+#print axioms ChargeLimit.Heat.Reflected.cyclic_recovered
+#print axioms ChargeLimit.Heat.Reflected.heat_pair
+#print axioms ChargeLimit.Heat.Reflected.projection
+#print axioms ChargeLimit.Heat.Reflected.projection_cost
+#print axioms ChargeLimit.Heat.Reflected.vacuum_bounds
+#print axioms ChargeLimit.Heat.Reads.hilbert
+#print axioms ChargeLimit.Heat.Reads.normalized
+#print axioms ChargeLimit.Heat.Reads.checks
+#print axioms ChargeLimit.Heat.Reads.bounded
+#print axioms ChargeLimit.Heat.Reads.charged
+#print axioms ChargeLimit.Heat.Reads.interacting
+#print axioms ChargeLimit.Heat.Reads.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -859,5 +907,7 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Ends true
   checkInput env `ChargeLimit.Heat.Ends.Fixed true
   checkInput env `ChargeLimit.Heat.Reads true
+  checkInput env `ChargeLimit.Heat.Reflected true
+  checkInput env `ChargeLimit.Heat.UnitEnd true
 
 end ChargeLimitAudit

@@ -136,6 +136,8 @@ INPUTS = (
     "ChargeLimit.Heat.Ends",
     "ChargeLimit.Heat.Ends.Fixed",
     "ChargeLimit.Heat.Reads",
+    "ChargeLimit.Heat.Reflected",
+    "ChargeLimit.Heat.UnitEnd",
 )
 
 
