@@ -1,6 +1,6 @@
 # Exact reduction of the fine gauge integral
 
-[Guide](README.md) · [Axial contacts](CONTACTS.md) · [Reproduction](VERIFY.md)
+[Guide](README.md) · [Chiral pair matrices](PLAQUETTES.md) · [Axial contacts](CONTACTS.md) · [Reproduction](VERIFY.md)
 
 At finite $N$ the gauge background used by the overlap operator and the
 plaquette variables used by all the insertions can be exposed as

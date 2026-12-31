@@ -1,6 +1,6 @@
 # A contact limit detected by one compact test
 
-[Guide](README.md) · [Finite contraction formula](CONTACTS.md) · [Scalar subtractions](SUBTRACTION.md) · [Proof audit](VERIFY.md)
+[Guide](README.md) · [Chiral pair matrices](PLAQUETTES.md) · [Finite contraction formula](CONTACTS.md) · [Scalar subtractions](SUBTRACTION.md) · [Proof audit](VERIFY.md)
 
 For one channel of the massless adjoint-overlap theory, the existence
 and the value of the limit in the **strong dual of joint Schwartz

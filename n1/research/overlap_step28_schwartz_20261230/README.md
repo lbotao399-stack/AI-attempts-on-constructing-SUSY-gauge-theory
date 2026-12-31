@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
+[rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
 [necessary and sufficient conditions for a scalar subtraction](SUBTRACTION.md),
@@ -204,6 +205,14 @@ oriented plaquettes at every coarse site. These are independent
 under product Haar. The Wilson marginal couples them after weighting.
 [Haar.table_eq](ChargeLimit/HaarLattice.lean) recovers the original
 finite correlation in every arity, even on the diagonals.
+
+[The full same-chirality pair matrices](PLAQUETTES.md) have rank
+$12 N^4$ on the index window, with a positive definite six-face
+block tensored with an alternating spin form at each site.
+In these two pair tables, arbitrary complex alternating multiples
+of the diagonal measure can be realized simultaneously by varying
+the mixing rows. The result includes pointwise and strong limits.
+It leaves the other correlators uncontrolled.
 
 [The contraction law](CONTACTS.md) gives the axial action on the full
 literal polynomial, even with repeated sites. For two upper spin

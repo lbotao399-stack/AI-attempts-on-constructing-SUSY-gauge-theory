@@ -1,6 +1,6 @@
 # When a continuum diagonal subtraction works
 
-[Guide](README.md) · [The literal channel](DIAGONAL.md) · [Audit](VERIFY.md)
+[Guide](README.md) · [Chiral pair matrices](PLAQUETTES.md) · [The literal channel](DIAGONAL.md) · [Audit](VERIFY.md)
 
 There is an exact criterion for replacing the finite diagonal contact
 by a continuum diagonal measure, including when its coefficient

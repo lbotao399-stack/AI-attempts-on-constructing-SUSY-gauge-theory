@@ -316,6 +316,11 @@ INPUTS = (
     "ChargeLimit.Contact.Moderate",
     "ChargeLimit.Haar.Chart",
     "ChargeLimit.Haar.Exposed",
+    "ChargeLimit.Plaquette.Same",
+    "ChargeLimit.Plaquette.Chiral",
+    "ChargeLimit.Plaquette.Sector",
+    "ChargeLimit.Plaquette.polynomial",
+    "ChargeLimit.Plaquette.Achieves",
 )
 
 

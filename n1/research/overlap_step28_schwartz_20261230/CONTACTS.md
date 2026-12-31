@@ -1,6 +1,6 @@
 # The axial Ward identity at coincident points
 
-[Guide](README.md) · [Construction](CONSTRUCTION.md) · [Fine links](REDUCTION.md) · [Proof audit](VERIFY.md)
+[Guide](README.md) · [Chiral pair matrices](PLAQUETTES.md) · [Construction](CONSTRUCTION.md) · [Fine links](REDUCTION.md) · [Proof audit](VERIFY.md)
 
 At finite cutoff one has to distinguish multiplying the individually
 centered fields from performing all auxiliary contractions on their

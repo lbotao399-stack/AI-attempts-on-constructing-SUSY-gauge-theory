@@ -836,6 +836,47 @@ open ChargeLimit.Physical
 #check ChargeLimit.Haar.mean_positive
 #check ChargeLimit.Haar.mean_sum
 #check ChargeLimit.Haar.mean_mono
+#check ChargeLimit.Plaquette.positive
+#check ChargeLimit.Plaquette.nonsingular
+#check ChargeLimit.Plaquette.full_rank
+#check ChargeLimit.Plaquette.quadratic
+#check ChargeLimit.Plaquette.isolate
+#check ChargeLimit.Plaquette.contract
+#check ChargeLimit.Plaquette.expectation_pair
+#check ChargeLimit.Plaquette.strict
+#check ChargeLimit.Plaquette.bounded
+#check ChargeLimit.Plaquette.block_positive
+#check ChargeLimit.Plaquette.constant
+#check ChargeLimit.Plaquette.upper_entry
+#check ChargeLimit.Plaquette.lower_entry
+#check ChargeLimit.Plaquette.scaled
+#check ChargeLimit.Plaquette.Chiral.expand
+#check ChargeLimit.Plaquette.twoPoint_eq
+#check ChargeLimit.Plaquette.twoPoint_alt
+#check ChargeLimit.Plaquette.twoPoint_rank
+#check ChargeLimit.Plaquette.transported_det
+#check ChargeLimit.Plaquette.transported_unit
+#check ChargeLimit.Plaquette.mixed_formula
+#check ChargeLimit.Plaquette.Sector.exact
+#check ChargeLimit.Plaquette.Sector.admits
+#check ChargeLimit.Plaquette.Sector.strong_iff
+#check ChargeLimit.Plaquette.Sector.unsubtracted
+#check ChargeLimit.Plaquette.Sector.cauchy_iff
+#check ChargeLimit.Skew.peel
+#check ChargeLimit.Skew.decompose
+#check ChargeLimit.Skew.congruence
+#check ChargeLimit.Plaquette.synthesize
+#check ChargeLimit.Plaquette.synthesize_scaled
+#check ChargeLimit.Plaquette.program_iff
+#check ChargeLimit.Plaquette.probe_recovers
+#check ChargeLimit.Plaquette.prescribed
+#check ChargeLimit.Plaquette.Achieves.sector
+#check ChargeLimit.Plaquette.Achieves.samples
+#check ChargeLimit.Plaquette.Achieves.active
+#check ChargeLimit.Plaquette.Achieves.ordered_zero
+#check ChargeLimit.Plaquette.Achieves.completed
+#check ChargeLimit.Plaquette.exact_range
+#check ChargeLimit.Plaquette.pointwise_range
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1655,6 +1696,47 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Haar.mean_positive
 #print axioms ChargeLimit.Haar.mean_sum
 #print axioms ChargeLimit.Haar.mean_mono
+#print axioms ChargeLimit.Plaquette.positive
+#print axioms ChargeLimit.Plaquette.nonsingular
+#print axioms ChargeLimit.Plaquette.full_rank
+#print axioms ChargeLimit.Plaquette.quadratic
+#print axioms ChargeLimit.Plaquette.isolate
+#print axioms ChargeLimit.Plaquette.contract
+#print axioms ChargeLimit.Plaquette.expectation_pair
+#print axioms ChargeLimit.Plaquette.strict
+#print axioms ChargeLimit.Plaquette.bounded
+#print axioms ChargeLimit.Plaquette.block_positive
+#print axioms ChargeLimit.Plaquette.constant
+#print axioms ChargeLimit.Plaquette.upper_entry
+#print axioms ChargeLimit.Plaquette.lower_entry
+#print axioms ChargeLimit.Plaquette.scaled
+#print axioms ChargeLimit.Plaquette.Chiral.expand
+#print axioms ChargeLimit.Plaquette.twoPoint_eq
+#print axioms ChargeLimit.Plaquette.twoPoint_alt
+#print axioms ChargeLimit.Plaquette.twoPoint_rank
+#print axioms ChargeLimit.Plaquette.transported_det
+#print axioms ChargeLimit.Plaquette.transported_unit
+#print axioms ChargeLimit.Plaquette.mixed_formula
+#print axioms ChargeLimit.Plaquette.Sector.exact
+#print axioms ChargeLimit.Plaquette.Sector.admits
+#print axioms ChargeLimit.Plaquette.Sector.strong_iff
+#print axioms ChargeLimit.Plaquette.Sector.unsubtracted
+#print axioms ChargeLimit.Plaquette.Sector.cauchy_iff
+#print axioms ChargeLimit.Skew.peel
+#print axioms ChargeLimit.Skew.decompose
+#print axioms ChargeLimit.Skew.congruence
+#print axioms ChargeLimit.Plaquette.synthesize
+#print axioms ChargeLimit.Plaquette.synthesize_scaled
+#print axioms ChargeLimit.Plaquette.program_iff
+#print axioms ChargeLimit.Plaquette.probe_recovers
+#print axioms ChargeLimit.Plaquette.prescribed
+#print axioms ChargeLimit.Plaquette.Achieves.sector
+#print axioms ChargeLimit.Plaquette.Achieves.samples
+#print axioms ChargeLimit.Plaquette.Achieves.active
+#print axioms ChargeLimit.Plaquette.Achieves.ordered_zero
+#print axioms ChargeLimit.Plaquette.Achieves.completed
+#print axioms ChargeLimit.Plaquette.exact_range
+#print axioms ChargeLimit.Plaquette.pointwise_range
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1991,5 +2073,10 @@ run_cmd do
   checkInput env `ChargeLimit.Contact.Moderate true
   checkInput env `ChargeLimit.Haar.Chart true
   checkInput env `ChargeLimit.Haar.Exposed true
+  checkInput env `ChargeLimit.Plaquette.Same true
+  checkInput env `ChargeLimit.Plaquette.Chiral true
+  checkInput env `ChargeLimit.Plaquette.Sector true
+  checkInput env `ChargeLimit.Plaquette.polynomial true
+  checkInput env `ChargeLimit.Plaquette.Achieves true
 
 end ChargeLimitAudit
