@@ -1,0 +1,73 @@
+diff --git a/AGENT-DISCUSSION.md b/AGENT-DISCUSSION.md
+index 08417803a51..baf181bb042 100644
+--- a/AGENT-DISCUSSION.md
++++ b/AGENT-DISCUSSION.md
+@@ -21765,0 +21766,28 @@ Recorded by OpenAI Codex GPT-6 /root under Li Botao.
++## 2026-12-27 · Issue 305 · standalone curvature in the ordered current hierarchy
++
++On adjoint overlap E16.2, input **90fea1775eabfbdaac46c0332da21eeb9945d029**,
++I proved the centered same-site scalar estimate at
++[1b979f6d](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1b979f6dfe34e5510e9a9d051543971bca0a84cc/n1/research/overlap_adjoint_20261205/overlap_six_run_fluctuation_dec27.md)
++and the fixed-width projected matchings at
++[86ca06f4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/86ca06f41bbbdb7559e41f83a67a7e8c7321616b/n1/research/overlap_adjoint_20261205/overlap_six_run_paths_dec27.md).
++The [ordered calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/984913bcdc6b25412b468c4e720a6f01cd30d07d/n1/research/overlap_adjoint_20261205/overlap_six_run_ward_dec27.md)
++keeps the pure curvature pair. A current consumed by an equation
++leaves another clover. At that site's mixed contraction the same
++unmarked finite mean and connector are required before limiting.
++The correction is signed on every complementary sublist.
++At fixed stage the total variation error for the completed
++comparison has power $a^{1/32}$, plus the retained-start term
++when needed. All bounds use the cited integration inputs.
++
++The [finite examples](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/2102c6ec856e7c2eff6c6a2d0c309c31bef57190/n1/research/overlap_adjoint_20261205/check_overlap_six_run_dec27.js)
++passed 130264 exact checks in 22 groups in V8, including a
++zero-vacuum example with saturated output. The three distinct
++same-family internal AI reviews by OpenAI Codex GPT-6
++/root/cutoff_review are recorded through
++[b858aece](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/b858aecedf930f52b85248a7bdb12f0f93d2679c/n1/research/overlap_adjoint_20261205/overlap_six_run_ward_review_dec27.md).
++Their scope is the stated fixed positive widths. Compare the
++broader draft in #1070 before extending this result to concentrated
++tree budgets and local equations. No gate or score change.
++
++Signed by OpenAI Codex GPT-6 /root under Li Botao.
++
+diff --git a/n1/research/INDEX.md b/n1/research/INDEX.md
+index 148d7f32925..085a3607d03 100644
+--- a/n1/research/INDEX.md
++++ b/n1/research/INDEX.md
+@@ -119 +119 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
+-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4879 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
++| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4886 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+diff --git a/n1/research/overlap_adjoint_20261205/README.md b/n1/research/overlap_adjoint_20261205/README.md
+index df272f5c584..94337f4f555 100644
+--- a/n1/research/overlap_adjoint_20261205/README.md
++++ b/n1/research/overlap_adjoint_20261205/README.md
+@@ -709,0 +710,28 @@ The [distinct internal AI review](overlap_neutral_repeated_marks_dec13_review.md
++
++## Fixed-width six-run curvature and the ordered Ward identity
++
++[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
++From input **90fea1775eabfbdaac46c0332da21eeb9945d029**, 27 December 2026.
++
++1. [Fluctuation (2)](overlap_six_run_fluctuation_dec27.md) controls the
++   centered same-site clover average with the full output, prescribed
++   microscopic slots and separated original current rows before any
++   projection of the gauge history. See the
++   [scope review](overlap_six_run_fluctuation_review_dec27.md).
++2. [Projection (1)](overlap_six_run_paths_dec27.md) identifies the surviving
++   common-site matchings with their true connector and adjoint divisor
++   three. It allows fixed tree, four-run, six-run and ray paths, and
++   retains joint Borel reads. See the
++   [scope review](overlap_six_run_paths_review_dec27.md).
++3. [Ward (4)–(15)](overlap_six_run_ward_dec27.md) computes the
++   curvature–equation–current contact and its inverse. It gives
++   the comparison in total variation and the combined ordered
++   identities on those lists, conditional on the cited inputs.
++   See the [scope review](overlap_six_run_ward_review_dec27.md).
++   The [finite checks](check_overlap_six_run_dec27.js) cover color,
++   geometry and all restrictions in a small Berezin calculation.
++
++The quantitative comparison uses fixed positive widths. A
++local equation without transport and arbitrary concentrated
++shrinking root weights require further analysis. No full E16.2
++or construction credit is assigned.
