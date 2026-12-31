@@ -1,0 +1,17 @@
+/workspace/scratch/8020d1d0ddba/cold2-step20-native/finite-gram-validation/ActualFiniteGramValidation432.lean:32:0: warning: automatically included section variable(s) unused in theorem `ActualFiniteGramValidation.pair_nonneg_half`:
+  [AddCommGroup V]
+  [Module ℂ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup V] [Module ℂ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/cold2-step20-native/finite-gram-validation/ActualFiniteGramValidation432.lean:71:0: warning: automatically included section variable(s) unused in theorem `ActualFiniteGramValidation.actualHalfPair_single`:
+  [AddCommGroup V]
+  [Module ℂ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup V] [Module ℂ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ActualFiniteGramValidation.pair_nonneg_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFiniteGramValidation.actualHalfCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFiniteGramValidation.actualHalfPair_single' depends on axioms: [propext, Classical.choice, Quot.sound]

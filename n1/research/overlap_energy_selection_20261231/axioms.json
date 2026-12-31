@@ -1,0 +1,1022 @@
+{
+  "SlopeSelection.almost_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.arg_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.at_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.band_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.base_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.base_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.base_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.below_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.beta_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.blend_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.blend_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.blend_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.bottom_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.bounded_further": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.budget_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.chart_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.chart_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.chart_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.chart_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.chart_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.choose_lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clip_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clip_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clip_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clip_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clip_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clipped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.clipped_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.constant_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.conversion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.convert_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.core_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.core_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.core_width": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.cost_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.cost_holo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.crowd_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.crowd_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.crowd_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.damp_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.damp_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.damp_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.damp_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.damp_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.deficit_meas": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.den": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.density_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.depth_control": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.depth_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.depth_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.derivative_normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.endpoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.energy_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.eventually_cheap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.excess_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.excess_holo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.expense": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.extend_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factor_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factor_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factor_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factor_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factor_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.factors_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.final_of_massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.final_of_massless_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.final_of_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.final_of_open_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.floor_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.flow_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.flow_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.from_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.gain_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.good_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.good_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.guard_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.guard_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.guard_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.half_angle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.horizon_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.horizon_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.integrable_sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.interval_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.late_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lattice_facts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lattice_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.left_endpoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_holo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lift_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.limits_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.log_base": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.log_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.loss_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_base": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_clip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_dist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.lower_vert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.magnetic_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.magnetic_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.mean_enorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.mild": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.negative_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.no_pole": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.norm_FP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.norm_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.norm_normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.norm_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.norm_real_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.normalized_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.offset_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.offset_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.offset_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.offset_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.on_clip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.p_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.penalty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.polar_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.polar_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.polar_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.polar_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.positive_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.price_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.produce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.pt_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.rates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.ratio_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.raw_F": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.raw_P": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.raw_b": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.ray_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.ray_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.re_normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.real_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.regular_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.regular_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residues_guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residues_holo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residues_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residues_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.residues_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.retain_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.retains_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.right_endpoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.right_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.right_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.same_ZP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.sample_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.seven_of_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.shrink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.slope_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.slope_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.slow_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.slow_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.slow_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.small_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.smooth_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.smooth_holo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.speed_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.speed_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.speed_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.split_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.step_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.stop_loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.stretch_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.supplies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.three_sides": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.threshold_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.tilt_im": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.tilt_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.tilt_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.to_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.to_ball": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.toll_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.trace_physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.trace_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.unclip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.uniform_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.unit_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.unscale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.vertical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.vpos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.weight_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SlopeSelection.weight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
