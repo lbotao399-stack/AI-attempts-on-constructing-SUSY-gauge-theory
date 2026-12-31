@@ -1,0 +1,3 @@
+# Actual flat first-source catalog and sufficient root-budget theorem
+
+Three independently scoped mathematical source audits: Cold2's complete first actual factor catalog and optional default (reviewed by B1/author), author's graded assignment root-sup and fitted unmarked sufficient theorem (reviewed by B1/Cold2). True fixed first-stage m, actual flat c=1 packet143, shared physical representatives, physical β=4/g_phys²; retained mandatory B and separate K. Root prices are computed before signed cancellations and the original factorials apply once. The conditional sufficient theorem does not prove the remaining complete feasible actual assignment envelope, structural support registration, native completeness, or ordinary modified-history source. No score change.
