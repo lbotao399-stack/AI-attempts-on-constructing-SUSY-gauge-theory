@@ -1,0 +1,30 @@
+ActualNegativeSelectorInput432.lean:37:0: warning: automatically included section variable(s) unused in theorem `ActualNegativeSelectorInput432.actualInputFineMaskRadius`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualNegativeSelectorInput432.lean:46:0: warning: automatically included section variable(s) unused in theorem `ActualNegativeSelectorInput432.actualInputCoarseMaskRadius`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualNegativeSelectorInput432.lean:55:0: warning: automatically included section variable(s) unused in theorem `ActualNegativeSelectorInput432.actualInputNoiseCompactCap`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ActualNegativeSelectorInput432.physicalChord_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorInput432.actualRetainedRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorInput432.actualInputFineMaskRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorInput432.actualInputCoarseMaskRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorInput432.actualInputNoiseCompactCap' depends on axioms: [propext, Classical.choice, Quot.sound]
