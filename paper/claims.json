@@ -36,7 +36,7 @@
    {
     "family": "Google",
     "verdict": "accept",
-    "commit": "dc75842b0",
+    "commit": "dc75842b0b39",
     "reviewed_head": "dc75842b0b393cc431b46d10f2410dca4ed4cd5c",
     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230063577",
     "evidence": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f029f477e260808803f0832e4812d5bb145f5b44/paper/reviews/gemini-review-20261230.md",

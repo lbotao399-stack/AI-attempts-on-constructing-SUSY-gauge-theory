@@ -1,0 +1,46 @@
+\paragraph{The finite comparison behind Step~05.}
+Fix the period \(d\), a finite family of the selected gauge-invariant low-field words, and their ordered positive-time supports. Denote by \(T\) the last microscopic blocking index and fix an observation scale \(s\). For \(s<t<T\), write \(G_T\) for the physical reflected matrix with the insertions born at the microscopic cutoff, and \(A_{t,T}\) for the auxiliary reflected matrix with the same physical reading prescription retained at \(t\). The two finite families use the same physical low-field normalization.
+
+The auxiliary matrix is positive semidefinite. On the doubled time lattice the finite Hermitian Wilson heat operator has a shared midpoint interaction across the reflected halves. Once the spin reflection and the antiperiodic seam are included, the two cross-blocks are paired adjoints with a nonnegative Gram form. The full ordered exterior polynomial, including the mass and heat factors, is therefore a sum of reflected squares. The real comparison mass is fitted to the auxiliary flow and leaves this factorization intact. Normalize by its positive partition function.
+
+To compare the matrices, introduce the physical matrix \(G_{t,T}\) with the insertions born at \(t\) instead of the cutoff. Let \(L>1\) be the fixed ordinary block ratio and put
+\[
+  w_j=L^{-(t-1-j)/20},\qquad j<t .
+\]
+Both birth prescriptions preserve the same selected finite reference reading. Their difference \(\Delta D_j\) has zero reading and satisfies the actual born-column equation
+\[
+ \Delta D_j=
+ \left(L^{-4}\sum_{\mathrm{child}} {\cal T}_j
+           \Delta D_{j+1}^{\mathrm{child}}
+           - D_j^{\rm old}\Delta M_j\right)
+       \widetilde M_j^{-1}.
+\]
+Here \(M_j,\widetilde M_j\) are the reading matrices of the two prescriptions. The zero-reading contraction gives \(\|\Delta D_j\|\le Cw_j\). The inverse identity
+\(\widetilde M_j^{-1}-M_j^{-1}
+=-\widetilde M_j^{-1}(\widetilde M_j-M_j)M_j^{-1}\)
+is telescoped in the original product order. The rooted nonlinear terms, both orientations of the collision terms, and the scalar Taylor terms then inherit the same decaying birth factor. In particular the scalar sum is bounded by
+\[
+  C\left(\sum_{j<t}L^{-11j/25}w_j+
+               \sum_{j\ge t}L^{-11j/25}\right)
+  \le C' L^{-(t-1)/20}.
+\]
+The fixed initial gauge-to-midpoint compound block supplies a bounded starting coefficient. The complete retained density estimate, with the physical normalization in both terms, now gives
+\[
+  \|G_T-G_{t,T}\|_{\max}
+       \le C_{d,s,I} L^{-(t-1-s)/20}.
+\]
+In the fitted heat comparison the same retained insertion is used in the physical and auxiliary integrals. The fixed-family error of the real running mass and the local coefficients obeys \(e_j\le 4\,2^{-(T-j)}\). At fixed \(t\), positivity of the limiting normalized partition function gives a positive denominator bound. Thus
+\[
+ \|G_{t,T}-A_{t,T}\|_{\max}
+       \le C_{d,t,I}2^{-(T-t)}+
+                    C'_{d,t,I}\rho^{\,2(T-t)},\qquad 0<\rho<1 .
+\]
+The last term is present for raw pulled rows; the centered physical prescription already contains its local spectator contact. Its estimate uses the paired norm of the unmarked physical ket before integrating the gauge field. Both comparisons preserve the complete ordered source, including shared same-half draws.
+
+Let \(m\) be the size of the reflected matrix. For \(c\in\mathbb C^m\),
+\[
+ c^\dagger G_T c\ge
+ -m\|c\|^2\bigl(C_{d,s,I}L^{-(t-1-s)/20}
+ +C_{d,t,I}2^{-(T-t)}+C'_{d,t,I}\rho^{2(T-t)}\bigr).
+\]
+First choose \(t\) to make the birth error small, then send \(T\) to infinity with \(t\) fixed. This proves the required lower bound for every fixed family directly at finite cutoff. The argument does not require that \(G_T\) itself converge.

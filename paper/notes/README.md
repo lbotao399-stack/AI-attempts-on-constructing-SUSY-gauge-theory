@@ -115,3 +115,8 @@ The [two-page construction map](target-assembly.tex) combines the actual physica
 ## Interaction from one reflected pair in the physical sectors
 
 The [one-page argument](interaction-sector.tex) follows the actual same-law seven mean values, reflected four/eight-word upper bounds and sector transfer, then the single reflected logarithmic pair and exact pure-power contradiction using a compact slide and approximate identity. Compile with [the wrapper](interaction-sector-check.tex). The literal source operand crosswalk for the conditional Lean receiver is [#2274](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2274); this avoids an unneeded logarithmic law for every separated pair.
+
+
+## Finite-cutoff reflection positivity comparison
+
+The [one-page proof](step05-finite-comparison.tex) explains the actual fixed-family comparison between the physical microscopic birth and the retained auxiliary heat law. It gives the zero-reading, collision and scalar birth estimate, then the fixed-retained fitted heat estimate, with the two cutoff choices made in that order. Compile with [the wrapper](step05-finite-comparison-check.tex). See independently reviewed actual physical polynomial and paired-history sources [#2281](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2281), [#2284](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2284), and [#2285](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2285). The full native history proof is being registered separately.
