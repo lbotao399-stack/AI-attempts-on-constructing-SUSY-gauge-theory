@@ -1,7 +1,6 @@
-family bound PartitionBound
+family size PartitionSize
 family twist TwistBound
 family point PointFloor
-family coupling CouplingRate
 family shift CouplingShift
 family sign EnergyNonneg
 programme manyFields ManyFieldsO
