@@ -1,0 +1,9 @@
+ActualClipAsinScalarDerivative432.lean:64:46: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualClipAsinScalarDerivative432.lean:64:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.ScalarFTC.actualClipAsinFactorScalar_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

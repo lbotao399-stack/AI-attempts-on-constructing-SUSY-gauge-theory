@@ -1,0 +1,5 @@
+import ActualCompatibleSmoothClip432
+#print axioms Step17Source.Occupied.HardTwo.actualClipNormSq_value
+#print axioms Step17Source.Occupied.HardTwo.actualClipOnSmallChart
+#print axioms Step17Source.Occupied.HardTwo.actualSmoothClipMatrix_eq
+#print axioms Step17Source.Occupied.HardTwo.actualSmoothClippedLink_eq
