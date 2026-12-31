@@ -59,6 +59,16 @@ uses the slow paths and the size bound in the flow. The [sharp
 cutoff](../formal/overlay/Paper/HardRoof.lean) and the [smooth cutoff](../formal/overlay/Paper/ConeWord.lean)
 give separate integrated identities. Each keeps its own gauge weight.
 
+For the [change of weight](gauge-weights.md), the replay includes
+the exact fourth derivative in inverse curvature coordinates, the
+polynomial remainder on SU(2) and the normalized change of measure
+for every bounded measurable ordered polynomial. The
+[probability bound](support.md) uses the full smooth law including
+the gluino. The limiting test in **separating_test** depends on
+the lattice size. **on_mesh** uses the November threshold function
+with explicit growth hypotheses. These results give no convergence
+of the normalized physical sources.
+
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
 members of a mutual inductive definition and rejects unsafe or partial
@@ -76,23 +86,23 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 481 + 1 = 505 |
-| Declarations replayed from an empty Lean environment | 82,506 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,729 |
-| Project modules among them | 387 |
-| Export bytes | 792,950,145 |
-| Records accepted by con-ron in verified mode | 80,794 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 569 + 1 = 593 |
+| Declarations replayed from an empty Lean environment | 83,799 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,775 |
+| Project modules among them | 420 |
+| Export bytes | 814,888,559 |
+| Records accepted by con-ron in verified mode | 82,086 |
 
 Export SHA-256
-**b2da962c9eaa8a0994f67e1dbbfe33aac41d313a60d6426bb5bc515e25d9bef8**.
+**7a87f93705c6f19df023f333aabab1f76a5c87c9d098c9cb385ecef90780a29a**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 387 project modules, 181 equal their November inputs byte for
+Of the 420 project modules, 205 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 183 have new
+**YM.CF.Cubes** to the index proof. The remaining 192 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
 
@@ -102,17 +112,24 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,750 project modules. The selected modules reach 1,333, including
+16,759 project modules. The selected modules reach 1,351, including
 imports from which no declaration is used.
 
-The files for Steps 08–10, 12 and 13 also avoid that particular import.
+For the flow build, six import patches replace the blanket Mathlib
+import by its tactic and intermediate-value modules. They change
+no proof text. The replay above gives no additional credit for a
+partially built flow.
+
+The files for Steps 08–10, 12 and 13 also avoid the positivity file.
 Their individual import graphs contain 6,323 to 6,326 project modules.
 That observation proves no flow estimate. Their
 [bare density](../formal/overlay/Paper/Flow.lean) has a running hard
 cutoff. After [matching the fermion integrals](occupied.md), the
 gauge actions and the supports of their cutoffs still differ. A
 comparison must track both vacuum constants after integration.
-[Division at each fixed field fails](flat-modes.md).
+[Division at each fixed field fails](flat-modes.md). The
+[exact quotient](gauge-weights.md#the-exact-comparison-after-integration)
+retains both constants. Its limit for the physical fields is open.
 
 The [Ward supplement](ward/README.md#reading-the-evidence) records a
 separate Lean4Lean run at its own source revision. Its original report

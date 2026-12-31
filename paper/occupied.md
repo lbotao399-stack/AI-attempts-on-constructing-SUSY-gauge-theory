@@ -303,5 +303,8 @@ indicator. The [result with the labels](../formal/overlay/Paper/HardRoof.lean)
 keeps the entire closed set. The [flat example](flat-modes.md)
 forbids division at each fixed field.
 
-The same $w$ occurs on both sides. Exchanging the two weights in a
-limit requires a further estimate on the normalized correlations.
+The same $w$ occurs on both sides. [Exchange the gauge weights](gauge-weights.md)
+by inserting their relative factor in both integrals. The remaining
+estimate concerns the resulting centered insertion. A [test involving
+all the plaquettes](support.md) explains why its dependence on the
+observable matters.

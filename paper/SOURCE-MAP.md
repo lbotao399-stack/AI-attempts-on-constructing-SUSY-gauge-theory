@@ -21,6 +21,7 @@ A finite identity or an analytic estimate on one law can be transferred to anoth
 | 06–07 | [Exact constraints versus penalties](quadratic.md), [discarded gluino](fluctuation.md) and [gauge Hessian](gauge-fluctuation.md) |
 | 08–10 | [Retained links](retained.md), [why a pointwise denominator fails](flat-modes.md), [the global](large-fields.md) and [local bounds](conditional.md) |
 | 11–13 | [The index and cutoff](index-four.md), [one gluino versus six quarks](qcd.md) and [the bare screening term](screening.md) |
+| 14 | [Gauge correction and exact reweighting](gauge-weights.md), [a separating sequence of events](support.md). Test the normalized physical words on the fitted trajectory. |
 | 21–22 | [Finite bilinear positivity](chiral-weights.md), [what must survive the limits](interaction.md) |
 | 24–30 | [Two current coefficients](ward/README.md), [charge limit](charges.md) and [one-plane twist](twist.md) |
 

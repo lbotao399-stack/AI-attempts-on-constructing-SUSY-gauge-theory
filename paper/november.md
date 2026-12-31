@@ -113,7 +113,10 @@ In [the target](../formal/overlay/Paper/Target.lean) the factor is
 $e^{\beta\operatorname{Re}\operatorname{tr}U_p/2}c(U_p)$.
 For SU(2) the two eigenvalues are $e^{\pm\mathrm i\theta}$, so the
 exponent equals $\beta-\beta\|1-U_p\|_{\rm op}^2/2$ exactly.
-No SU(5) curvature polynomial enters that equality.
+The [SU(2) polynomial](gauge-weights.md#the-polynomial-for-one-plaquette)
+gives the exact difference $w-Q(F)=r^6(8-r^2)/128$ in this
+normalization. Its local sixth-order zero does not control the
+[probability of the sharp set](support.md).
 
 ## Gap, locality and the free pole
 

@@ -21,8 +21,15 @@ modes. See the [correction to the article](../paper/occupied.md).
 the target gauge weight. The [sharp version](overlay/Paper/HardRoof.lean)
 keeps the closed plaquette set of the flow, including its boundary.
 The [earlier build](../paper/reviews/40d-unchanged-closure-revalidation.md)
-did not verify the five ports. Comparing the hard and smooth weights
-along a common trajectory requires a separate estimate.
+did not verify the five ports.
+
+[PlaquettePrice](overlay/Paper/PlaquettePrice.lean) computes the
+fourth derivative used in the port. [GaugeTransfer](overlay/Paper/GaugeTransfer.lean)
+compares the two normalized integrals at fixed spacing.
+[TraceShift](overlay/Paper/TraceShift.lean) matches the quadratic
+coefficients. [SupportLimit](overlay/Paper/SupportLimit.lean)
+exhibits a test of the full gauge laws whose expectations separate.
+See [the calculation](../paper/gauge-weights.md) and [its scope](../paper/support.md).
 
 [Step 4](overlay/Paper/Step04.lean) uses a period divisible by $2B$,
 a sufficiently large $B$ and a small plaquette cap depending on $B$.

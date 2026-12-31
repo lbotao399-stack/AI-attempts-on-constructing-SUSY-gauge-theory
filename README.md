@@ -16,7 +16,7 @@ construct the interacting theory with four real supercharges.
 | Can one integrate through a fermion zero mode? | [Ordered insertions](paper/sources.md) · [Why division must wait](paper/flat-modes.md) |
 | Why is the mass term excluded? | [The index modulo four](paper/index-four.md) · [The subtracted bilinear](paper/sources.md#which-bilinear-is-odd) |
 | Is the finite theory reflection positive? | [A negative link-polynomial test](paper/reflection-test.md) · [The weaker continuum question](paper/reflection.md#inputs-still-needed-in-step-5) |
-| What does one block step control? | [Two quadratic integrals](paper/quadratic.md) · [Local large plaquettes](paper/conditional.md) · [The bare gluino loop](paper/screening.md) |
+| What does one block step control? | [Two quadratic integrals](paper/quadratic.md) · [Local large plaquettes](paper/conditional.md) · [The bare gluino loop](paper/screening.md) · [Why the gauge cutoffs still differ](paper/support.md) |
 | What would establish interaction? | [Strict positivity at finite spacing](paper/chiral-weights.md) · [The sector and short-distance tests](paper/interaction.md) |
 
 ## What the scores count

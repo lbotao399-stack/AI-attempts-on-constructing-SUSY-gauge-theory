@@ -161,6 +161,38 @@ SUPPLEMENT = {
                  "Occupied.initial_quotient"),
     "HardRoof": ("Occupied.hard_flags Occupied.unchanged Occupied.roof_guard Occupied.labels_integral "
                  "Occupied.roof_positive Occupied.roof_word"),
+    "PlaquettePrice": ("Occupied.inverse_adjugate Occupied.trace_inverse Occupied.scalar_part "
+                       "Occupied.curvature_matrix Occupied.trace_im Occupied.square_skew "
+                       "Occupied.curvature_price Occupied.fourth_derivative Occupied.quartic_price "
+                       "Occupied.surplus_price Occupied.surplus_chord Occupied.surplus_echo "
+                       "Occupied.surplus_bounds Occupied.modified_price Occupied.price_bounds "
+                       "Occupied.flowPrice_continuous Occupied.flowPrice_echo Occupied.sum_price "
+                       "Occupied.average_price Occupied.sum_continuous Occupied.face_count "
+                       "Occupied.action_bounds Occupied.difference_bounds Occupied.local_correction"),
+    "Reweight": ("Occupied.positive_collar Occupied.positive_on_mask Occupied.uniform_support "
+                 "Occupied.relative_eq Occupied.relative_tame Occupied.relative_integral "
+                 "Occupied.relative_positive Occupied.relative_quotient Occupied.relative_error"),
+    "GaugeTransfer": "Occupied.transfer_word",
+    "TraceShift": ("Occupied.trace_remainder Occupied.log_collar Occupied.face_shift "
+                   "Occupied.wilson_faces Occupied.wilson_log Occupied.common_weight"),
+    "UnusedLinks": ("Occupied.unused_injective Occupied.unused_step Occupied.unused_parity "
+                    "Occupied.unused_root Occupied.unused_neighbor Occupied.move_away "
+                    "Occupied.move_other Occupied.move_links Occupied.move_root_face "
+                    "Occupied.move_field Occupied.move_word Occupied.move_preserves "
+                    "Occupied.move_embedding Occupied.arc_size Occupied.arc_choice Occupied.move_first "
+                    "Occupied.move_forward Occupied.move_backward Occupied.move_untouched "
+                    "Occupied.smallAt_unchanged Occupied.move_leaves Occupied.smallAt_closed "
+                    "Occupied.hard_smallAt Occupied.move_radius"),
+    "MoveWeight": ("Occupied.cutoff_ratio Occupied.moved_face Occupied.faceCost_nonneg "
+                   "Occupied.six_faces Occupied.move_weight"),
+    "SmallPatches": ("Occupied.smallFamily_closed Occupied.move_set Occupied.smallFamily_cost "
+                     "Occupied.small_hard_cost Occupied.weighted_cost"),
+    "SupportCost": ("Occupied.physical_cost Occupied.vacuum_real Occupied.vacuum_nonneg "
+                    "Occupied.vacuum_mass Occupied.vacuum_event Occupied.vacuum_cost "
+                    "Occupied.smooth_hard_probability"),
+    "SupportLimit": ("Occupied.inverse_power Occupied.separation_bound Occupied.support_limit "
+                     "Occupied.threshold_zero Occupied.on_mesh Occupied.reweighted_event "
+                     "Occupied.separating_test"),
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
     "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",
