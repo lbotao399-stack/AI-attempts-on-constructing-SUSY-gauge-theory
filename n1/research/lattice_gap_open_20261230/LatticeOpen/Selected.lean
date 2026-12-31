@@ -1,6 +1,8 @@
 import LatticeOpen.Weaker
 import RealSlopes.Final
 import VacuumShare.Final
+import SparseRunning.Final
+import SparseRunning.Previous
 
 /-!
 # The open leaves left by the shorter root theorems
@@ -16,9 +18,14 @@ in place of the two leaves `ScalarShift` and `SmallBoxes`.
 #2558 (GPT-6.3 Astra, operator Guo Shaoyang) needs only the real slopes of the bare coupling (`CouplingFamily.rate`). The leaf `CouplingRate` and the data
 `Energy.Formulas` are not asked for any more, and `PartitionSize` stands in place of `PartitionBound`: it also says that both partition functions are holomorphic.
 #2591 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `TrialShift.Narrow` in place of `CouplingShift`: only for late periods and fine cutoffs, and only on the upper strip of the window.
-#2620 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `VacuumShare.final_of_…_share`, with the five estimates `VacuumShare.ShareFive`: `Visible` in place of `TwistBound`,
+#2620 (GPT-6.3 Astra, operator Guo Shaoyang) gives the roots `VacuumShare.final_of_…_share`, with the five estimates `VacuumShare.ShareFive`: `Visible` in place of `TwistBound`,
 `LateFloor` in place of `PointFloor`, `WeightedSign` in place of `EnergyNonneg`, `Narrow` and `PartitionSize`.
-Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.share`). The older root theorems stay as they are.
+#2651 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `PressureRatio.PressureFive` in place of `ShareFive`: there are weights `0 < u i ≤ 1`, with `log (1 / u i)` small compared with the volume, such that
+`PressureRatio.Comparison` stands in place of `Visible` and `PressureRatio.AtScaleSign` in place of `WeightedSign`. Both use the SAME weights. The weights `u i = 1` give the older estimates.
+#2673 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `SparseRunning.final_of_…_sparse`. They use `PressureFive`, and `SparseRunning.NativePair` (one time-ordered pair of tests on a grid
+of scales) in place of `RunningWitness`. A proof of `NativePair` must not use a nonzero anomaly coefficient or the exclusion of a zero trace, which are derived from it, and `ShortDistanceFrame` must not be
+proved from the result.
+Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.pressure`). The older root theorems stay as they are.
 -/
 
 noncomputable section
@@ -82,6 +89,11 @@ theorem SelectedEstimates.share {j : ℕ} (h : SelectedEstimates S l K C₁) (la
     VacuumShare.ShareFive S l K C₁ :=
   VacuumShare.of_localfive lat hK h0 hI (TrialShift.of_five hI (h.five h0))
 
+/-- The same for the present estimates of #2651, with the weights `u i = 1`. -/
+theorem SelectedEstimates.pressure {j : ℕ} (h : SelectedEstimates S l K C₁) (lat : Energy.Lattices fam j l) (hK : 0 < K) (h0 : 0 < C₁) (hI : fam.lo + 4 * C₁ ≤ fam.hi) :
+    PressureRatio.PressureFive S l K C₁ :=
+  PressureRatio.of_share (h.share lat hK h0 hI)
+
 /-- `RealSlopes.final_of_open_five` with two estimates in the weaker form. -/
 theorem final_of_open_selected {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
     (hI : fam.lo + 4 * C₁ ≤ fam.hi) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
@@ -104,8 +116,9 @@ theorem final_of_massless_selected {fam : CouplingFamily} {j l K : ℕ} (lat : E
 
 end LatticeOpen
 
-/-! Compare the statements of `RealSlopes` and those above with the older roots, which also ask for `W` and `form : Energy.Formulas S W`. Then compare the four present roots, those of `VacuumShare`,
-with the roots of `RealSlopes`: only the five estimates differ. Print the leaves of the present roots. -/
+/-! Compare the statements of `RealSlopes` and those above with the older roots, which also ask for `W` and `form : Energy.Formulas S W`. Then compare the four roots of `VacuumShare`
+with the roots of `RealSlopes`: only the five estimates differ. Then compare the four present roots, those of `SparseRunning`, with the roots of `VacuumShare`: only the estimates about the family and
+the running of the coupling differ. Print the leaves of the present roots. -/
 
 open Lean Elab Command Meta in
 elab "#open_leaves_left" : command => do
@@ -168,23 +181,63 @@ elab "#open_leaves_left" : command => do
     unless used.contains ``LatticeDag.Energy.PartitionSize do throwError "PartitionSize is no leaf of {est}"
     for leaf in [``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift, ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
       if used.contains leaf then throwError "{leaf} is still a leaf of {est}"
-  -- the present roots are those of `RealSlopes` with other estimates about the family, and nothing else differs
+  -- the roots of `VacuumShare` are those of `RealSlopes` with other estimates about the family, and nothing else differs
   for (new, old) in [(``VacuumShare.final_of_open_share, ``RealSlopes.final_of_open_five), (``VacuumShare.final_of_massless_share, ``RealSlopes.final_of_massless_five),
       (``VacuumShare.final_of_open_averaged_share, ``RealSlopes.final_of_open_averaged_five), (``VacuumShare.final_of_massless_averaged_share, ``RealSlopes.final_of_massless_averaged_five)] do
     let t := (← getConstInfo new).type
     unless t.getUsedConstants.contains ``VacuumShare.ShareFive do throwError "expected ShareFive in {new}"
     let s := t.replace fun e => if e.isConstOf ``VacuumShare.ShareFive then some (mkConst ``RealSlopes.Five) else none
     unless s == (← getConstInfo old).type do throwError "{new} differs from {old} outside the five estimates"
-  let present := (← getConstInfo ``VacuumShare.ShareFive.mk).type.getUsedConstants
+  let share := (← getConstInfo ``VacuumShare.ShareFive.mk).type.getUsedConstants
   for (f, leaf) in [(`size, ``LatticeDag.Energy.PartitionSize), (`visible, ``VacuumShare.Visible), (`floor, ``VacuumShare.LateFloor), (`shift, ``TrialShift.Narrow), (`sign, ``VacuumShare.WeightedSign)] do
-    unless (getStructureFields env ``VacuumShare.ShareFive).contains f && present.contains leaf do throwError "{leaf} is no leaf of ShareFive"
+    unless (getStructureFields env ``VacuumShare.ShareFive).contains f && share.contains leaf do throwError "{leaf} is no leaf of ShareFive"
   unless (getStructureFields env ``VacuumShare.ShareFive).size == 5 do throwError "ShareFive has another number of fields"
-  -- the leaves about the family that were exchanged are used nowhere else in the present lists
-  for s in [``VacuumShare.ShareFive, ``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest] do
+  -- the present roots are those of `VacuumShare` with `PressureFive`, and `ProbeOpen` or `ProbeZero`, and nothing else differs
+  for (new, old, rest, before) in [
+      (``SparseRunning.final_of_open_sparse, ``VacuumShare.final_of_open_share, ``SparseRunning.ProbeOpen, ``MagneticVacuum.OpenRest),
+      (``SparseRunning.final_of_massless_sparse, ``VacuumShare.final_of_massless_share, ``SparseRunning.ProbeZero, ``MagneticVacuum.ZeroRest),
+      (``SparseRunning.final_of_open_averaged_sparse, ``VacuumShare.final_of_open_averaged_share, ``SparseRunning.ProbeOpen, ``MagneticVacuum.OpenRest),
+      (``SparseRunning.final_of_massless_averaged_sparse, ``VacuumShare.final_of_massless_averaged_share, ``SparseRunning.ProbeZero, ``MagneticVacuum.ZeroRest)] do
+    let t := (← getConstInfo new).type
+    unless t.getUsedConstants.contains ``PressureRatio.PressureFive && t.getUsedConstants.contains rest do throwError "expected PressureFive and {rest} in {new}"
+    let s := t.replace fun e =>
+      if e.isConstOf ``PressureRatio.PressureFive then some (mkConst ``VacuumShare.ShareFive)
+      else if e.isConstOf rest then some (mkConst before)
+      else none
+    unless s == (← getConstInfo old).type do throwError "{new} differs from {old} outside PressureFive and {rest}"
+  -- `PressureFive` says that `FiveAt` holds for some weights
+  liftTermElabM do
+    let some value := (← getConstInfo ``PressureRatio.PressureFive).value? | throwError "PressureFive has no value"
+    lambdaTelescope value fun _ body => do
+      unless body.isAppOfArity ``Exists 2 && body.appArg!.isLambda && body.appArg!.bindingBody!.isAppOf ``PressureRatio.FiveAt do throwError "PressureFive is not the existence of weights for FiveAt"
+  let present := (← getConstInfo ``PressureRatio.FiveAt.mk).type.getUsedConstants
+  for (f, leaf) in [(`size, ``LatticeDag.Energy.PartitionSize), (`comparison, ``PressureRatio.Comparison), (`floor, ``VacuumShare.LateFloor), (`shift, ``TrialShift.Narrow), (`sign, ``PressureRatio.AtScaleSign)] do
+    unless (getStructureFields env ``PressureRatio.FiveAt).contains f && present.contains leaf do throwError "{leaf} is no leaf of FiveAt"
+  unless (getStructureFields env ``PressureRatio.FiveAt).size == 5 do throwError "FiveAt has another number of fields"
+  -- the programme differs only in the leaf about the running of the coupling
+  for (new, old) in [(``SparseRunning.ProbeData, ``MagneticVacuum.Remaining), (``SparseRunning.ProbeOpen, ``MagneticVacuum.OpenRest), (``SparseRunning.ProbeZero, ``MagneticVacuum.ZeroRest)] do
+    let was := fun f => if f == `onePair then `runningWitness else f
+    unless (fields new).map was == fields old do throwError "the fields of {new} are not those of {old} with onePair for runningWitness"
+    liftTermElabM do
+      forallTelescope (← getConstInfo new).type fun args _ => do
+        let fieldType (s f : Name) : MetaM Expr := do
+          let some owner := findField? env s f | throwError "missing field {s}.{f}"
+          let t ← inferType (mkAppN (mkConst (owner ++ f)) args)
+          unless t.isForall && !t.bindingBody!.hasLooseBVars do throwError "unexpected projection type for {owner}.{f}"
+          return t.bindingBody!
+        for f in fields new do
+          let (s, t) := (← fieldType new f, ← fieldType old (was f))
+          let r := s.replace fun e => if e.isAppOfArity ``SparseRunning.NativePair 2 then some (mkApp (mkConst ``LatticeDag.Decay.RunningWitness) e.appFn!.appArg!) else none
+          unless if f == `onePair then s != t && r == t else s == t do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
+  -- the leaves that were exchanged are used nowhere else in the present lists
+  for s in [``PressureRatio.FiveAt, ``SparseRunning.ProbeData, ``SparseRunning.ProbeOpen, ``SparseRunning.ProbeZero] do
+    for leaf in [``VacuumShare.Visible, ``VacuumShare.WeightedSign, ``LatticeDag.Decay.RunningWitness, ``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO,
+        ``LatticeDag.Xi.TwistedPair, ``LatticeDag.Split.PeriodicEstimate] do
+      if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
     for leaf in [``LatticeDag.Energy.CouplingShift, ``LatticeDag.Energy.TwistBound, ``FirstPeriod.PointFloor, ``LatticeDag.Energy.EnergyNonneg, ``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift,
         ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
-  for (group, s) in [("family", ``VacuumShare.ShareFive), ("programme", ``MagneticVacuum.OpenRest), ("massless", ``MagneticVacuum.ZeroRest)] do
+  for (group, s) in [("family", ``PressureRatio.FiveAt), ("programme", ``SparseRunning.ProbeOpen), ("massless", ``SparseRunning.ProbeZero)] do
     for f in fields s do logInfo m!"left {group} {f}"
 
 #open_leaves_left
