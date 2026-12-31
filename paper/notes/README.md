@@ -13,3 +13,12 @@ The [two-page connected expansion](complex-gauge.tex) proves the zero-free weak 
 ## Abstract alternative
 
 The [proposed abstract](abstract-candidate.tex) is an editorial suggestion reflecting the actual finite and conditional results, weak-target gauge block, and original-law charge/interaction sources. It states the remaining full same-regulator comparison once, rather than repeatedly qualifying the work. It is not an edit to the article, target, or cold-reader receipt.
+
+
+## Curvature metric and regular principal dual column
+
+The [one-page derivation](principal-metric.tex) of the original regularization identities (8.13) and (8.22) specifies the source and target metrics, the analytic adjoint, and the exact cancellation on the complex quadratic zero set. The full principal two-form column is regular with the value \(L^{-2}I\) at zero momentum. Both scalar identities pass strict native checks in [#2236](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2236). Compile with [the wrapper](principal-metric-check.tex).
+
+## Free reference, local fields and sector rank
+
+The [two-page proof fragment](free-sector-source.tex) gives the original running-scale comparison and positive free Maxwell–Majorana kernels, the physical positive-energy Weyl chart, one zero-integral test detecting all centered free Wick labels, and the sector Gram-variance argument. It maps the results to Steps 17–21 and fixes the actual old time-axis convention. Compile with [the wrapper](free-sector-standalone.tex). Both fragments compile standalone; place them in the article at the indicated steps as appropriate.

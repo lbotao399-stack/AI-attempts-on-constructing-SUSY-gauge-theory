@@ -1,0 +1,77 @@
+% Insertion for the gauge-block construction (Steps 06--07).
+% Fine-to-coarse filters f_j; T maps coarse two-forms to fine two-forms.
+\paragraph{The regular curvature metric and the principal dual column.}
+We use the analytic adjoint $X^*(p)$, i.e. the continuation of
+$X(p)^\dagger$ from real momentum, rather than complex conjugation at
+complex $p$. Let $G$ be the diagonal auxiliary one-form covariance. The
+cumulative filter from spacing ratio $M$ has box factor $b$ and line
+factors $e_i$, so
+$q_i(p)=q_i(p/M)e_i$. Put
+\[
+s=M^2\sum_{i=1}^4 q_i(p/M)q_i^*(p/M),\qquad
+G_i=a_i/s+R_i,\quad
+a_i=M^{-2}bb^*e_ie_i^*,\quad \widehat G_i=a_i+sR_i .
+\]
+Here $R_i$ includes all nonprincipal aliases and propagated independent
+noise. Separating the principal contribution before taking reciprocals gives
+\[
+\begin{aligned}
+\rho&=q^*G^{-1}q=s\sum_i\frac{q_iq_i^*}{\widehat G_i},\
+\sum_i\frac{q_iq_i^*}{\widehat G_i}
+ &=\sum_i\frac{q_iq_i^*}{a_i}
+       -s\sum_i\frac{q_iq_i^*R_i}{a_i\widehat G_i}
+ =s\left(\frac1{bb^*}-\sum_i\frac{q_iq_i^*R_i}{a_i\widehat G_i}\right).
+\end{aligned}
+\]
+Thus $h=\rho/s^2$ is represented by the parenthesis with no $s$
+denominator. The metric on two-forms has diagonal entries
+$H_{ij}=(\widehat G_i\widehat G_jh)^{-1}$ ($i<j$).
+On a principal patch on which $a_i,\widehat G_i,h$ do not vanish, this
+is analytic, including the full complex zero set of $s$.
+At zero momentum $b=1$, $e_i=M$, $q_i=0$ give $h(0)=1$ and
+$\widehat G_i(0)=1$, hence $H(0)=I$.
+
+For one step of ratio $L$, write $G^f,H^f,h_f$ for the input
+evaluated at the principal alias $p/L$, and $G^c,H^c,h_c$ for the
+output evaluated at $p$. If $g_i=\widehat G^f_i$, the one-step split is
+\[
+ s_c=M_c^2\Delta(p/M_c),\qquad
+ G_i^f=L^2g_i/s_c,\quad
+ G_i^c=\widehat G_i^c/s_c,\quad
+ \widehat G_i^c=A_i+s_cR_i^c,\quad
+ A_i=L^{-2}bb^* e_ie_i^*g_i .
+\]
+The filters $f_1$ and $f_2$ act fine-to-coarse with diagonal entries
+$b e_i$ and $b e_i e_j$, respectively. For $Y=bb^*h_c/h_f$,
+the principal two-form metric identity is
+\[
+\begin{aligned}
+ [L^{-4}Y f_2^* H^c f_2]_{ij}
+   &=[H^f]_{ij}\frac{A_iA_j}{\widehat G_i^c\widehat G_j^c},\
+ [H^f-L^{-4}Y f_2^* H^c f_2]_{ij}
+   &=s_c[H^f]_{ij}
+     \frac{R_i^c\widehat G_j^c+A_iR_j^c}
+          {\widehat G_i^c\widehat G_j^c}.
+\end{aligned}
+\]
+Denote the coefficient of $s_c$ on the second line by $H_\Delta$.
+The meromorphic dual column is initially
+\[
+ T_0=L^{-4}\{H^f d_fG^f f_1^*d_c^*
+          +Yf_2^*(I-H^c d_cG^c d_c^*)\},
+\]
+where $d_f,d_c$ are the fine and coarse one-to-two-form coboundaries.
+The commuting filter identity is $d_f=f_2^{-1}d_cf_1$ on the principal
+patch; the covariance recursion gives
+$L^{-4}f_1G^f f_1^*=G^c-R^c$.
+Substitution and collection of the two terms multiplying $G^c$ yields
+\[
+ T_0=L^{-4}Y f_2^*
+ +\bigl(H_\Delta f_2^{-1}d_c\widehat G^c
+       -H^f f_2^{-1}d_cR^c\bigr)d_c^* .
+\]
+This expression contains no $s_c^{-1}$. In particular at $p=0$,
+$d_c=0$, $f_2=L^2 I$ and $Y=1$, giving $T_0(0)=L^{-2}I$ on
+\emph{all} two-form directions, not only curvature directions.
+The remaining row estimates use the analytic alias bounds and
+periodization of these regular symbols.
