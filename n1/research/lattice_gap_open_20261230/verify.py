@@ -6,14 +6,15 @@ DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py 
 given. All other modules (LatticeGap, LatticeDag, the packages with the proofs of the leaves, upstream's) are compiled again with
 `--trust=0`. Then the script checks that the conclusion of both theorems is `LatticeGap.Final`, that the open leaves are those of `open.txt`,
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
-`open.txt` lists the leaves of `SparseRunning.final_of_open_sparse`. At gluino mass 0, `SparseRunning.final_of_massless_sparse` drops
+`open.txt` lists the leaves of `ChargedWave.final_of_open_wave`. At gluino mass 0, `ChargedWave.final_of_massless_wave` drops
 `MassComparisonO` and takes only the clause `zero` of `ContactN`.
-`LatticeOpen/Selected.lean` compares these roots with those of `VacuumShare`, the latter with those of `RealSlopes`, and these and their weaker forms with `LatticeOpen.final_of_open` and
+`LatticeOpen/Selected.lean` compares these roots with those of `SparseRunning`, these with those of `VacuumShare`, the latter with those of `RealSlopes`, and these and their weaker forms with `LatticeOpen.final_of_open` and
 `LatticeOpen.final_of_massless`. The estimates omit `growth` (#2368). The programme omits `rSquareHalf` (#2414)
 and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463). `Pointwise` replaces `PeriodicEstimate` (#2510),
 `Signal` replaces `TwistedPair` (#2528), and `PointFloor` replaces `ScalarShift` and `SmallBoxes` (#2545).
 `CouplingRate` and the data `Energy.Formulas` are gone, and `PartitionSize` replaces `PartitionBound` (#2558). `Narrow` replaces `CouplingShift` (#2591). `Visible`, `LateFloor` and `WeightedSign` replace
-`TwistBound`, `PointFloor` and `EnergyNonneg` (#2620). `Comparison` and `AtScaleSign`, with the same weights, replace `Visible` and `WeightedSign` (#2651), and `NativePair` replaces `RunningWitness` (#2673).
+`TwistBound`, `PointFloor` and `EnergyNonneg` (#2620). `Comparison` and `AtScaleSign`, with the same weights, replace `Visible` and `WeightedSign` (#2651), and `NativePair` replaces `RunningWitness` (#2673). `Pair` replaces
+`NativePair` (#2691).
 `conditions.txt` lists the conditions of the older averaged roots. Those of the present roots are the same without the four fields of `Formulas`.
 `Weaker.lean` and `Scalar.lean` compare their statements with the same older roots. They change only the estimates
 (`WeakEstimates`) or the scalar (`AveragedRenorm`), respectively. The conditions are listed for the averaged scalar.
@@ -46,9 +47,10 @@ TRIAL = HERE.parent / "overlap_trial_shift_20261231"  # upstream's: the shift of
 SHARE = HERE.parent / "overlap_vacuum_share_20261231"  # upstream's: a mean share of the twisted vacuum in place of the bound at every coupling
 PRESSURE = HERE.parent / "overlap_pressure_ratio_20261231"  # upstream's: the comparison of the two vacua only up to a factor exp(o(volume))
 RUNNING = HERE.parent / "overlap_sparse_running_20261231"  # upstream's: the running of the coupling from one ordered pair of tests on a grid of scales
+CHARGED = HERE.parent / "overlap_charged_wave_20261231"  # upstream's: the same test for two combinations of the charged fields that may be chosen
 FORMULAS = {"LatticeDag.Energy.Formulas." + x for x in ("W_hol", "W_eq", "F_def", "FP_def")}  # the conditions that the present roots do not ask for
 THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_five SelectedEstimates.share SelectedEstimates.pressure shift_iff_bounds equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
-LEFT = "SparseRunning.final_of_open_sparse SparseRunning.final_of_massless_sparse SparseRunning.final_of_open_averaged_sparse SparseRunning.final_of_massless_averaged_sparse".split()
+LEFT = "ChargedWave.final_of_open_wave ChargedWave.final_of_massless_wave ChargedWave.final_of_open_averaged_wave ChargedWave.final_of_massless_averaged_wave".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -84,6 +86,7 @@ def sources(gap):
     files.update(("VacuumShare." + p.stem, p) for p in (SHARE / "VacuumShare").glob("*.lean"))
     files.update(("PressureRatio." + p.stem, p) for p in (PRESSURE / "PressureRatio").glob("*.lean"))
     files.update(("SparseRunning." + p.stem, p) for p in (RUNNING / "SparseRunning").glob("*.lean"))
+    files.update(("ChargedWave." + p.stem, p) for p in (CHARGED / "ChargedWave").glob("*.lean"))
     for module, *_, path in (x.split("\t") for x in (TRIAL / "TRIAL.tsv").read_text().splitlines()):
         files.setdefault(module, HERE.parents[2] / path)
     for root in (GAP, DAG, *PROOFS, HERE):
@@ -107,7 +110,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "FittedCoupling"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "ChargedWave", "FittedCoupling"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()

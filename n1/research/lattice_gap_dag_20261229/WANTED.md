@@ -333,6 +333,7 @@ Since #2591 and #2620 (`VacuumShare.final_of_massless_share`) `TrialShift.Narrow
 Each follows from the older one together with the data (`TrialShift.of_five`, `VacuumShare.of_localfive`) and is still an estimate. The count is the same.
 Since #2651 and #2673 (`SparseRunning.final_of_massless_sparse`) `PressureRatio.Comparison` and `PressureRatio.AtScaleSign`, with the same weights `u`, stand in place of `Visible` and `WeightedSign`, and `SparseRunning.NativePair` in place of `Decay.RunningWitness`.
 The older estimates imply the new ones (`PressureRatio.of_share`, `SparseRunning.original_pair`). These too are estimates without a proof, and the count is the same. A proof of `NativePair` must not use a nonzero anomaly coefficient or that the trace is not zero, and `ShortDistanceFrame` must not be proved from the result.
+Since #2691 (`ChargedWave.final_of_massless_wave`) `ChargedWave.Pair` stands in place of `NativePair`: the two labels may be any two combinations of `φ` and `φ̄`. `NativePair` implies it (`ChargedWave.from_pair`). It is an estimate without a proof, the count is the same, and the two rules hold for it too. `MarkedProduct.Original` (#2696) is a stronger, sufficient input and no leaf.
 
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
