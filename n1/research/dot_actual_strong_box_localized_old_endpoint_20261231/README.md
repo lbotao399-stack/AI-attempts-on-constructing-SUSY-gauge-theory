@@ -9,3 +9,5 @@ Exact source hashes:
 3c89ae97fe77a449af52c784566a518e709f57ce659fd0a6b8393470df1d8a47 U13-actual-indicator-superboost-localized-single-chiral-line-count-to-raw-old-endpoint-dec31.md
 b97f4f08dd7cd94b1d43218112aef681c42d0fc7e3844a53d19f6afe75b8b629 B7-U13-actual-all-strongly-box-localized-native-chiral-line-old-self-from-adaptive-active-cell-superboost-dec31.md
 ```
+
+Also B7 FINAL NARROW ACCEPT the exact supercritical b=2.12 whole-box extension, σ=.47, d=.12, κ=.125, γ=.13, β=.1675>d, actual large-box local trace/capacity. Same ε/a residual-subpower, no generic occurrence. SHA-256 5ef7e68ab2fbb994782cf5747cbe4a4458167b75f4d811de2f3cb426db7818f5.
