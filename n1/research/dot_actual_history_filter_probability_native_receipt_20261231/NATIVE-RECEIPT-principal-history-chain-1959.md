@@ -1,0 +1,3 @@
+# Actual principal filter covariance chain — isolated native receipt
+
+Lean 4.32 --trust=0 EXIT 0. Source `2303363d2c809d5ffc7a8157d6572db155c68d293e2b531c9786293d7091b583`, object `334b3050045bdc0b65e591f7abe6cb11c28416d302814220cfaf09f4acee0ff8`, full compiler log `b5ffa433808a9a8d1c336a1a2c005a999e00b1ea045961eb59d0e25f1ea56a48`. Printed named roots `actualHardTwoPrincipalChain432`, `actualOrdinaryPrincipalChainStep432` depend on propext, Classical.choice, Quot.sound only. Literal actual history recurrence at safe principal factors, actual hard2 input distinct, no arbitrary covariance; safe nonzero factors remain theorem premises. This concerns line/filter algebra only, independent of stale ordinary dual T; no all-history physical assembly or score.
