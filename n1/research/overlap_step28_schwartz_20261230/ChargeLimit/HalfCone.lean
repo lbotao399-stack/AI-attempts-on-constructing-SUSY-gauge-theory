@@ -18,7 +18,7 @@ lemma time_projection (ξ : X) : ⟪tick 1,ξ⟫_ℝ = ξ 3 := by
   rw [split_inner,he,inner_zero_left,tick_time,one_mul,zero_add]
 
 lemma coneFilter_near {ξ : X} (hξ : weakFuture ξ) : ∀ᶠ p in 𝓝 ξ, coneFilter p = 1 := by
-  apply cutoff_near (by norm_num : (0:ℝ) < 1/2)
+  apply cutoff_near (by norm_num : (0:ℝ) ≤ 1/2)
   rw [time_projection]
   have he := split_inner ξ ξ
   rw [real_inner_self_eq_norm_sq,real_inner_self_eq_norm_sq] at he
@@ -31,7 +31,7 @@ lemma coneFilter_zero : coneFilter 0 = 1 :=
   (coneFilter_near (show weakFuture 0 from (zero_allowed 1).2)).self_of_nhds
 
 lemma coneFilter_bound {p : X} (hp : p ∈ tsupport coneFilter) : ‖p‖ ≤ 5 + 2 * p 3 := by
-  have h := cutoff_support (y:=tick 1) (by norm_num : (0:ℝ) < 1/2) hp
+  have h := cutoff_support (y:=tick 1) (by norm_num : (0:ℝ) ≤ 1/2) hp
   rw [time_projection] at h
   linarith
 

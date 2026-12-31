@@ -46,7 +46,7 @@ theorem Restricted.edge_integral (h : Restricted F) (hg : Function.HasTemperateG
   have hw := integrate_waves F ψ P J J (fun a b => real_inner_comm _ _)
   have hm : multiplier J (𝓕⁻ P) ψ = edgeTest g (edgeLine k) (𝓕⁻ P) t := by
     ext ξ
-    rw [mult_apply,edge_apply hg hd hc ht.le,mul_comm]
+    rw [mult_apply,edge_apply hg hd hc.le ht.le,mul_comm]
     rfl
   rw [hm] at hw
   simp_rw [he]
@@ -70,9 +70,9 @@ theorem Restricted.edge (h : Restricted F) (P : 𝓢(Bundle k,ℂ)) :
     refine h.congr fun ξ hξ => ?_
     filter_upwards [h1 ξ hξ] with x hx
     change g x = 1 at hx
-    rw [edge_apply hg hd hc le_rfl,edgeFactor,hx,smul_apply,zero_smul,
+    rw [edge_apply hg hd hc.le le_rfl,edgeFactor,hx,smul_apply,zero_smul,
       Complex.exp_zero,one_mul,one_mul]
-  have hl := (F.continuous.tendsto _).comp (edge_limit hg hd hc (𝓕⁻ P))
+  have hl := (F.continuous.tendsto _).comp (edge_limit hg hd hc.le (𝓕⁻ P))
   rw [← eq]
   refine hl.congr' ?_
   filter_upwards [self_mem_nhdsWithin] with t ht

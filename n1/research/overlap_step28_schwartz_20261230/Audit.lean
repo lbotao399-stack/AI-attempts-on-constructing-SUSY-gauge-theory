@@ -265,6 +265,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Reconstruction.scheme_bounded_iff
 #check ChargeLimit.Reconstruction.scheme_charged_iff
 #check ChargeLimit.Reconstruction.Sampled.from_comparison
+#check ChargeLimit.Rotation.FixedOrder.extend
+#check ChargeLimit.Rotation.Crossed.extend
+#check ChargeLimit.Rotation.Angular.boost_row
+#check ChargeLimit.Rotation.Isotropic.row
+#check ChargeLimit.Rotation.decompose
+#check ChargeLimit.Rotation.Angular.lorentz
+#check ChargeLimit.Rotation.orient
+#check ChargeLimit.Tubes.Weak.edge
+#check ChargeLimit.Tubes.Weak.continuation
+#check ChargeLimit.Rotation.close_gap
+#check ChargeLimit.Rotation.close_rest
+#check ChargeLimit.Rotation.Angular.wedge
+#check ChargeLimit.Rotation.Angular.exchange
+#check ChargeLimit.Rotation.Angular.rows
+#check ChargeLimit.Reconstruction.Sampled.rotations
+#check ChargeLimit.Rotation.probes_countable
+#check ChargeLimit.Rotation.chart_tests_iff
+#check ChargeLimit.Rotation.ChartTests.rows
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -513,6 +531,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Reconstruction.scheme_bounded_iff
 #print axioms ChargeLimit.Reconstruction.scheme_charged_iff
 #print axioms ChargeLimit.Reconstruction.Sampled.from_comparison
+#print axioms ChargeLimit.Rotation.FixedOrder.extend
+#print axioms ChargeLimit.Rotation.Crossed.extend
+#print axioms ChargeLimit.Rotation.Angular.boost_row
+#print axioms ChargeLimit.Rotation.Isotropic.row
+#print axioms ChargeLimit.Rotation.decompose
+#print axioms ChargeLimit.Rotation.Angular.lorentz
+#print axioms ChargeLimit.Rotation.orient
+#print axioms ChargeLimit.Tubes.Weak.edge
+#print axioms ChargeLimit.Tubes.Weak.continuation
+#print axioms ChargeLimit.Rotation.close_gap
+#print axioms ChargeLimit.Rotation.close_rest
+#print axioms ChargeLimit.Rotation.Angular.wedge
+#print axioms ChargeLimit.Rotation.Angular.exchange
+#print axioms ChargeLimit.Rotation.Angular.rows
+#print axioms ChargeLimit.Reconstruction.Sampled.rotations
+#print axioms ChargeLimit.Rotation.probes_countable
+#print axioms ChargeLimit.Rotation.chart_tests_iff
+#print axioms ChargeLimit.Rotation.ChartTests.rows
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -652,5 +688,9 @@ run_cmd do
   checkInput env `ChargeLimit.Reflection.AsymptoticReflection true
   checkInput env `ChargeLimit.Reconstruction.RowChecks true
   checkInput env `ChargeLimit.Reconstruction.SchemeChecks true
+  checkInput env `ChargeLimit.Rotation.Angular true
+  checkInput env `ChargeLimit.Rotation.Isotropic true
+  checkInput env `ChargeLimit.Rotation.ChartTests true
+  checkInput env `ChargeLimit.Rotation.SymmetricCharts true
 
 end ChargeLimitAudit

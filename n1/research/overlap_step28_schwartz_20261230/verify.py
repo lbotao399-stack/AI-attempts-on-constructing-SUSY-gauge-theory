@@ -112,6 +112,10 @@ INPUTS = (
     "ChargeLimit.Reflection.AsymptoticReflection",
     "ChargeLimit.Reconstruction.RowChecks",
     "ChargeLimit.Reconstruction.SchemeChecks",
+    "ChargeLimit.Rotation.Angular",
+    "ChargeLimit.Rotation.Isotropic",
+    "ChargeLimit.Rotation.ChartTests",
+    "ChargeLimit.Rotation.SymmetricCharts",
 )
 
 

@@ -52,17 +52,17 @@ def cutoff (y : V) (δ : ℝ) (x : V) : ℂ :=
 lemma cutoff_growth (y : V) (δ : ℝ) : Function.HasTemperateGrowth (cutoff y δ) :=
   Complex.ofRealCLM.hasTemperateGrowth.comp (transition_growth.comp (ramp_growth y δ))
 
-lemma cutoff_near (hδ : 0 < δ) (ξ : V) (h : δ * ‖ξ‖ ≤ ⟪y,ξ⟫_ℝ) :
+lemma cutoff_near (hδ : 0 ≤ δ) (ξ : V) (h : δ * ‖ξ‖ ≤ ⟪y,ξ⟫_ℝ) :
     ∀ᶠ x in 𝓝 ξ, cutoff y δ x = 1 := by
   have hr : 1 < ramp y δ ξ := by
     have hs : √(1+‖ξ‖^2) ≤ 1+‖ξ‖ := Real.sqrt_le_iff.mpr ⟨by positivity,by nlinarith [norm_nonneg ξ]⟩
     unfold ramp
-    nlinarith [mul_le_mul_of_nonneg_left hs hδ.le,h]
+    nlinarith [mul_le_mul_of_nonneg_left hs hδ,h]
   have hc := (ramp_growth y δ).1.continuous
   filter_upwards [hc.continuousAt.eventually (lt_mem_nhds hr)] with x hx
   rw [cutoff,smoothTransition.one_of_one_le hx.le,Complex.ofReal_one]
 
-lemma cutoff_support (hδ : 0 < δ) {x : V} (hx : x ∈ tsupport (cutoff y δ)) :
+lemma cutoff_support (hδ : 0 ≤ δ) {x : V} (hx : x ∈ tsupport (cutoff y δ)) :
     δ * ‖x‖ ≤ 2 + δ + ⟪y,x⟫_ℝ := by
   have hr : 0 ≤ ramp y δ x := by
     refine closure_minimal (t:={u | 0 ≤ ramp y δ u}) ?_
@@ -72,7 +72,7 @@ lemma cutoff_support (hδ : 0 < δ) {x : V} (hx : x ∈ tsupport (cutoff y δ)) 
     by_contra! hn
     exact hu (by rw [cutoff,smoothTransition.zero_of_nonpos hn.le,Complex.ofReal_zero])
   exact (mul_le_mul_of_nonneg_left
-    (Real.le_sqrt_of_sq_le (le_add_of_nonneg_left zero_le_one)) hδ.le).trans
+    (Real.le_sqrt_of_sq_le (le_add_of_nonneg_left zero_le_one)) hδ).trans
       (sub_nonneg.mp hr)
 
 theorem local_damping (hδ : 0 < δ) {x u : V} (hx : x ∈ tsupport (cutoff y δ))
@@ -81,11 +81,11 @@ theorem local_damping (hδ : 0 < δ) {x u : V} (hx : x ∈ tsupport (cutoff y δ
   have h := (abs_real_inner_le_norm (u-y) x).trans
     (mul_le_mul_of_nonneg_right hu.le (norm_nonneg _))
   rw [inner_sub_left] at h
-  linarith [(abs_le.mp h).1,cutoff_support hδ hx]
+  linarith [(abs_le.mp h).1,cutoff_support hδ.le hx]
 
 lemma Margin.near_one {k : ℕ} {y : Bundle k} (h : Margin y δ) (hδ : 0 < δ)
     (ξ : Bundle k) (hξ : ξ ∈ jointCone k) :
     ∀ᶠ x in 𝓝 ξ, cutoff y δ x = 1 :=
-  cutoff_near hδ ξ (h ξ hξ)
+  cutoff_near hδ.le ξ (h ξ hξ)
 
 end ChargeLimit.Tubes
