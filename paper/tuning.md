@@ -110,9 +110,9 @@ $$
 |\Phi_z(b)_s-c_s|\le |z|+\frac{r_s-r_0}{4}\le r_s.
 $$
 
-## Two checks of contraction
+## Contraction for real inputs
 
-**Real inputs.** In (120.8) let $a$ bound the array difference
+In (120.8) let $a$ bound the array difference
 in units of $\delta_{j+1}$, and let $c$ bound the coupling difference
 in units of $r_{j+1}$. The next array difference, now in units of
 $\delta_j$, is at most $(a+c)/4$. The difference of the scalar
@@ -149,27 +149,68 @@ values the sum of the absolute changes of their difference is at most
 $B/3$. At every scale their difference in absolute value lies in
 $[2B/3,B]$. A strict ordering at one scale persists at every scale.
 
-**Holomorphic inputs.** The November argument gives a smaller
-factor with the stronger input of holomorphy on the enlarged
-box. On the segment between $b,b'$ with $B>0$, a displacement
-along $b-b'$ with complex parameter of modulus $r_{j+1}/B$ changes
-each coordinate $s>j$ by at most $r_{j+1}\le r_s$. Hence the
-circle stays within $2r_s$ of the centers in the coordinates used
-by $\Delta_j$. There is a further margin up to $3r_s$. Cauchy's
-integral formula for the derivative along the line gives
+## How large is the holomorphic disk?
+
+The [November code](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/Shooting.lean#L83-L138)
+uses a Cauchy circle of radius $r_{j+1}/B$ and relaxes the resulting
+contraction factor to $1/4$. It gives a holomorphic solution for
+$|z|<r_0/8$. Keep the same hypotheses on the corrections. Where
+$B=\|b-b'\|_\infty>0$, join the two trials by $b'+t(b-b')$,
+$0\le t\le1$. Convexity keeps every coordinate within $r_s$
+of its center. For complex $w$ and every $s>j$,
 
 $$
- |\Delta_j(b)-\Delta_j(b')|\le d_j B/r_{j+1},
- \qquad \|\Phi_z(b)-\Phi_z(b')\|_\infty\le B/400.
+ |w-t|<\frac{2r_{j+1}}{B}
+ \quad\Longrightarrow\quad
+ |b'_s+w(b_s-b'_s)-c_s|
+ \le r_s+|w-t|B<3r_s .
 $$
 
-For $B=0$ both sides vanish. The [November code](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/Shooting.lean#L83-L138)
-relaxes the factor to $1/4$ and uses $|z|<r_0/8$ for the holomorphic
-solution. The argument for real inputs alone gives no holomorphic
-extension in $z$.
+Only these coordinates enter $\Delta_j$. Apply Cauchy's estimate to
+$w\mapsto\Delta_j(b'+w(b-b'))$ on each smaller circle. Let its
+radius increase to $2r_{j+1}/B$ and integrate the derivative along
+the real segment. [This argument](../formal/overlay/Paper/ComplexTuning.lean#L21-L119)
+requires no boundary derivative. It gives
 
-The two arguments solve the finite coupling equations given the
-one-step bounds. Neither argument establishes those bounds merely
-from the gauge and fermion coefficients in Step 12. In particular,
-[Step 14](main.tex#L258) also requires the integrated, normalized
-source comparison between the two cutoffs.
+$$
+\begin{aligned}
+ |\Delta_j(b)-\Delta_j(b')|&\le \frac{d_j B}{2r_{j+1}},\\
+ \|\Phi_z(b)-\Phi_z(b')\|_\infty
+ &\le\frac{B}{2}\sum_{\substack{0\le j<k\\\text{block steps}}}
+       \frac{d_j}{r_{j+1}}\le\frac{B}{800}.
+\end{aligned}
+$$
+
+For $B=0$ the differences vanish. The self-map estimate above holds
+on the **closed** disk $|z|\le r_0$. The [fixed point](../formal/overlay/Paper/ComplexTuning.lean#L202-L280)
+$b(z)$ is unique in the box and real for real $z$. Iteration from
+any point reduces its distance to the solution by a factor at most
+$800^{-n}$ after $n$ steps. Iterates from the center are holomorphic
+on $|z|<r_0$ and converge uniformly there.
+
+Apply the same inequality to the two solutions at $z$ and $w$.
+Now $B=\|b(z)-b(w)\|_\infty$. Subtract the two prescribed shifts
+before estimating the sum,
+
+$$
+\begin{aligned}
+ |b_s(z)-b_s(w)-(z-w)|&\le B/800,\\
+ B&\le |z-w|+B/800\le \frac{800}{799}|z-w|,\\
+ \frac{798}{799}|z-w|&\le |b_s(z)-b_s(w)|\le\frac{800}{799}|z-w|.
+\end{aligned}
+$$
+
+Taking difference quotients in the open disk gives
+[the derivative bound](../formal/overlay/Paper/ComplexTuning.lean#L284)
+$|b_s'(z)-1|\le1/799$ at **every** scale, including the bare one.
+Here $z$ is the additive shift of the inverse coupling. In
+[§123](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=995) the unit-disk variable is
+multiplied by $r_0/8$ before it enters this equation. The chain
+rule introduces that same factor in the derivative.
+
+The initial arrays, increments and cutoff prescription stay fixed
+as $z$ varies. Changing the prescription requires [a second
+comparison](selection.md#what-must-be-supplied-by-the-lattice).
+The disk for the solution alone gives no lower bound on a partition
+function. [Step 14](main.tex#L258) also needs the normalized source
+comparison between the two regulators.

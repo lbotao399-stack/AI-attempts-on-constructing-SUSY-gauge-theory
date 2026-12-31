@@ -20,6 +20,36 @@ proofs.
 | Can an independent kernel check the same proofs? | [Export and verified replay](check_export.py) with con-ron | Checks the exported mathematics. The agreement of the definitions with the physics needs a separate [reading](dictionary.md). |
 | Does the November QCD calibration work? | [Twelve source results and five supplementary proofs](qcd.md#what-was-replayed) in both kernels | The convergence, separation and input errors are hypotheses. The one-flavor loss is identically zero. |
 
+## The November analytic lemmas
+
+A separate run of [the source checker](check_chiral_source.py)
+with **--analysis** reads the entire
+[Analysis directory](https://github.com/yang-mills-group/OpenAI-chiral-20261115/tree/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis).
+Only the fourteen original project modules and pinned packages
+are on this run's import path. Each source is checked against its
+Git object before compilation. No adjoint definition enters this run.
+
+| Question | Original theorem | Input still required |
+|---|---|---|
+| Is the finite fit holomorphic? | [Posts.solve](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/Shooting.lean#L127) | The cost, reality and analyticity of the corrections in the enlarged box. |
+| Does blocking propagate a lower point? | [barrier and hop](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/Ladder.lean) | A lower point on the first volume and the shifted comparison of the compensated integrals. |
+| Can one coupling work for infinitely many periods? | [paid_points](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/Pivot.lean#L73) | Both inequalities of (123.2) eventually in depth at each period. |
+
+The 74 distinct public theorems have ordered list SHA-256
+**4117b887fde4cde3b0162d13cdac3f2e3152eb4ca3187a2b63e20826f107ae93**.
+Lean replayed 52,293 declarations from 1,723 modules.
+The export contains 360,848,183 bytes with SHA-256
+**6abac314d002dfb43c2f365584fad17d17156589b476915b109ed7584d0da978**.
+The verified run of con-ron accepted all 50,999 records. The axioms
+are **propext**, **Classical.choice** and **Quot.sound**.
+
+This run and the [original finite calculation](chiral-source.md)
+have separate root lists. Their totals include common library
+dependencies. Neither run checks the entire chiral existence theorem.
+The [larger tuning disk](tuning.md#how-large-is-the-holomorphic-disk)
+and [exponential moment](selection.md) are additional proofs in the
+adjoint project, counted below.
+
 ## The adjoint proof terms
 
 The [root list](check_closure.py) fixes the eight step numbers
@@ -91,8 +121,12 @@ The [real tuning proof](tuning.md) gives contraction by $1/3$ on the
 closed box, given the one-step inequalities. [The comparison](../formal/overlay/Paper/Quarter.lean)
 bounds the effect of changing the initial arrays with the same prescribed
 coarse coupling. [Moving intervals](../formal/overlay/Paper/Window.lean)
-allow the starting scale to vary in the average of the errors. These
-lemmas do not supply the interacting step or a cutoff limit.
+allow the starting scale to vary in the average of the errors.
+[Complex tuning](../formal/overlay/Paper/ComplexTuning.lean) gives
+the contraction factor $1/800$ on the closed disk and the derivative
+estimate on its interior. [Volume selection](../formal/overlay/Paper/VolumeSelection.lean)
+uses a lower point and a disk upper bound. Neither the holomorphic
+fit nor the selection proves the cutoff limit of the fields.
 
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
@@ -111,29 +145,29 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 833 + 1 = 857 |
-| Declarations replayed from an empty Lean environment | 85,313 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,835 |
-| Project modules among them | 445 |
-| Export bytes | 837,668,995 |
-| Records accepted by con-ron in verified mode | 83,594 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 868 + 1 = 892 |
+| Declarations replayed from an empty Lean environment | 86,900 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,890 |
+| Project modules among them | 452 |
+| Export bytes | 856,360,034 |
+| Records accepted by con-ron in verified mode | 85,169 |
 
 Export SHA-256
-**b3157f520e6e228741f963afad1d3ae7e0dc850f97e7a6dba51c567c5a9f18cb**.
+**918ecf65676de945717f4a113eac111d2584b0df13c6c1fbc1812d38e0bbdc66**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 445 project modules, 205 equal their November inputs byte for
+Of the 452 project modules, 208 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 217 have new
+**YM.CF.Cubes** to the index proof. The remaining 221 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
 
 ## Where does the November argument enter each step?
 
-Of the 205 byte-identical files, **91** have a completely unchanged
+Of the 208 byte-identical files, **94** have a completely unchanged
 tree of project imports. The other **114** load at least one change.
 This is a property of the source tree. A theorem may use only a few
 of the imported definitions.
@@ -182,7 +216,7 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,784 project modules. The selected modules reach 1,376, including
+16,788 project modules. The selected modules reach 1,384, including
 imports from which no declaration is used.
 
 For the flow build, six import patches replace the blanket Mathlib
@@ -241,6 +275,7 @@ git clone https://github.com/leanprover/lean4export "$exporter"
 git -C "$exporter" checkout --detach 4e7915201d3f9f04470d9eae002fa695f7cdc589
 python3 -I -B paper/check_export.py "$work" "$exporter" "$checker"
 python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker" --compare
+python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker" --analysis
 ```
 
 These checks leave the receipt untouched. Run the following only

@@ -2,7 +2,7 @@
 
 [Regulator](regulator.md) · [Locality](locality.md) · [Fermion integral](sources.md) · [Steps](claims.json) · [Occupied phase](frames.md) · [Running projection](running-band.md) · [Insertion transfer](transfer.md)
 
-The source is [*Continuum Yang–Mills Theory*, §116, pp. 926–933](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=926).
+The finite calculations start with [*Continuum Yang–Mills Theory*, §116, pp. 926–933](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=926).
 The [Lean input](../formal/upstream.json) is a separate object. A calculation
 below checks the indicated mathematical claim. It gives no credit for any
 subsequent estimate that uses the claim.
@@ -15,6 +15,8 @@ subsequent estimate that uses the claim.
 | 116.4, local expansions | Row, column and site sums converge at a common positive rate, including fixed orders of link differentiation. |
 | 116.5 and (116.10)–(116.11), pairing | The SU(5) congruence works. Its phase prescription is unnecessary for the real adjoint. The [signed identity](occupied.md) also fixes the phase through a zero. |
 | 117.1–117.4, [occupied phase](frames.md) | The conditional frame law, the unsquared Pfaffian transition and its local derivative work at the stated small curvature. The adjoint has a fixed pairing. |
+| §§120–122, [finite fit](tuning.md) | Holomorphy on the enlarged trial box gives a coupling derivative within $1/799$ of one. The functions being fitted stay fixed. |
+| §123, [one real argument](selection.md) | [Separate replay](verification.md#the-november-analytic-lemmas) checks the original logarithmic estimate. The new exponential moment requires the same disk and lower point. |
 
 ## Color and masses
 

@@ -285,6 +285,17 @@ SUPPLEMENT = {
                 "LowModes.smooth_trace LowModes.sharp_trace"),
     "Quarter": "quarter_sum quarter_decay quarter_comparison",
     "RealTuning": "real_control variation_between tuning_variation real_iterates real_box real_tuning",
+    "ComplexTuning": ("open_disk_bound along_trials complex_correction complex_remainder complex_contract "
+                      "complex_box complex_self_map complex_error complex_stability trials_compact "
+                      "fixed_on_closed_disk complex_tuning tuning_derivative"),
+    "DiskDivision": ("Vacuum.poisson_three Vacuum.harmonic_three Vacuum.disk_division Vacuum.factor_real "
+                     "Vacuum.kernel_integral Vacuum.projected_integral"),
+    "LogMoment": ("Vacuum.split_exponential Vacuum.combine_integrals Vacuum.real_interval_radius "
+                  "Vacuum.no_zero_bound Vacuum.zero_bound Vacuum.exponential_loss Vacuum.volume_moment "
+                  "Vacuum.energy_moment"),
+    "VolumeSelection": ("Vacuum.weights_sum Vacuum.common_subsequence Vacuum.simultaneous_moments "
+                        "Vacuum.inner_disk Vacuum.retain_lower Vacuum.normal_moments Vacuum.finite_threshold "
+                        "Vacuum.simultaneous_selection"),
     "Window": "window_error window_slope slope_quotient affine_slope slope_growth expected_slope",
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
