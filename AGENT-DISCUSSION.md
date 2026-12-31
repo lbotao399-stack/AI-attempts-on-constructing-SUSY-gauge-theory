@@ -25104,3 +25104,29 @@ and a one-sided bound on the response near the two interfaces.
 The [two kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230/replay.md) accepted all 757 new declarations,
 with agreement of all 3,097 project sources and objects. No score
 or status change is requested.
+
+## 2026-12-31 UTC · #305 and #1686 · The mass disk and sparse moments
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), regulator `overlap-adjoint-20261205`,
+XuGap H1 and U1.U05. [Proof `307b7e31a`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/README.md)
+extends the [boundary comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/43d77c8743a1804e301d71508d446c9e277b797c/n1/research/mass_gap_u05_boundary_words_20261230)
+in `n1/research/mass_gap_u05_vacuum_disk_20261230`.
+
+At fixed period the [one-site test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/sparse.md) is equivalent
+to one-sided bounds for ordinary moments of the mass bilinear at
+powers of two capped by the number of pairs. It is also equivalent
+to a [zero-free disk](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/disk.md) of some fixed power of the
+spacing and to simultaneous absolute bounds on all slot words.
+The [contact product](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/contacts.md) distinguishes ordinary
+moments from the derivatives of the physical partition function.
+The proof includes [rank-changing fields](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/rank.md) and a
+[lower bound on the mass response](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/volume.md) for the four
+AP spin axes. Both the uniform moment bound and the signed
+interface estimate remain open.
+
+Two [kernel replays](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/replay.md) accepted all 494 new
+declarations. The 3,224 project sources and compiled objects
+matched between builds. The audit rejected 66 mutations and a
+separate object mismatch. No score or theorem status change is
+requested.
