@@ -1,0 +1,65 @@
+ActualOrdinaryRegularDualColumnSymbol432.lean:181:64: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualA0PrincipalSymbol, ̲hk, ̲hg, ̲hgo, ̲histFilterStar, ̲histFilter, ̲histLocalBoxPower,
+        histBox_zero step.L step.hL, ̲histLine_zero, ̲histQ, ̲histQstar,M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:182:24: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:182:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:181:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:208:21: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵T̵P̵r̵i̵n̵c̵i̵p̵a̵l̵S̵y̵m̵b̵o̵l̵,̵a̵c̵t̵u̵a̵l̵Y̵0̵R̵e̵g̵u̵l̵a̵r̵,̵h̵k̵,̵h̵s̵,̵h̵s̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵h̵f̵,̵h̵i̵s̵t̵L̵o̵c̵a̵l̵B̵o̵x̵P̵o̵w̵e̵r̵,̵h̵i̵s̵t̵B̵o̵x̵_̵z̵e̵r̵o̵[̲a̲c̲t̲u̲a̲l̲T̲P̲r̲i̲n̲c̲i̲p̲a̲l̲S̲y̲m̲b̲o̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲Y̲0̲R̲e̲g̲u̲l̲a̲r̲,̲ ̲h̲k̲,̲ ̲h̲s̲,̲ ̲h̲s̲o̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲h̲f̲,̲ ̲h̲i̲s̲t̲L̲o̲c̲a̲l̲B̲o̲x̲P̲o̲w̲e̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲i̲s̲t̲B̲o̲x̲_̲z̲e̲r̲o̲ step.L step.hL, h̵i̵s̵t̵D̵1̵_̵z̵e̵r̵o̵,̵h̵d̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵]̵h̲i̲s̲t̲D̲1̲_̲z̲e̲r̲o̲,̲ ̲h̲d̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:208:43: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵T̵P̵r̵i̵n̵c̵i̵p̵a̵l̵S̵y̵m̵b̵o̵l̵,̵a̵c̵t̵u̵a̵l̵Y̵0̵R̵e̵g̵u̵l̵a̵r̵,̵h̵k̵,̵h̵s̵,̵h̵s̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵h̵f̵,̵h̵i̵s̵t̵L̵o̵c̵a̵l̵B̵o̵x̵P̵o̵w̵e̵r̵,̵h̵i̵s̵t̵B̵o̵x̵_̵z̵e̵r̵o̵[̲a̲c̲t̲u̲a̲l̲T̲P̲r̲i̲n̲c̲i̲p̲a̲l̲S̲y̲m̲b̲o̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲Y̲0̲R̲e̲g̲u̲l̲a̲r̲,̲ ̲h̲k̲,̲ ̲h̲s̲,̲ ̲h̲s̲o̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲h̲f̲,̲ ̲h̲i̲s̲t̲L̲o̲c̲a̲l̲B̲o̲x̲P̲o̲w̲e̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲i̲s̲t̲B̲o̲x̲_̲z̲e̲r̲o̲ step.L step.hL, h̵i̵s̵t̵D̵1̵_̵z̵e̵r̵o̵,̵h̵d̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵]̵h̲i̲s̲t̲D̲1̲_̲z̲e̲r̲o̲,̲ ̲h̲d̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:209:24: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:209:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:208:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:219:57: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵1̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵i̵l̵t̵e̵r̵,̵h̵b̵0̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵]̵[̲h̲i̲s̲t̲F̲1̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲i̲l̲t̲e̲r̲,̲ ̲h̲b̲0̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryRegularDualColumnSymbol432.lean:222:57: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵E̵n̵t̵r̵y̵,̵h̵B̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵]̵[̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲E̲n̲t̲r̲y̲,̲ ̲h̲B̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.histOneStepGhatIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.histD1_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualA0PrincipalAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTPrincipalAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualNonprincipalHarmonicZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

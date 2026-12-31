@@ -1,0 +1,31 @@
+ActualOldNeutralVectorReadCommutant432.lean:53:7: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNeutralEvenFlip432, ̲Matrix.mul_diagonal, ̲Matrix.diagonal_mul,
+  ̵  ̵ ̵ ̵h1,̵h̵2̵] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNeutralVectorReadCommutant432.lean:70:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵e̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵e̵u̵t̵r̵a̵l̵F̵l̵i̵p̵D̵i̵a̵g̵o̵n̵a̵l̵4̵3̵2̵[̲h̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲e̲u̲t̲r̲a̲l̲F̲l̲i̲p̲D̲i̲a̲g̲o̲n̲a̲l̲4̲3̲2̲ M hFlip i j he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNeutralVectorReadCommutant432.lean:82:8: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNeutralVectorReadCommutant432.lean:82:24: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.actualOldNeutralVectorGram432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNeutralVectorTwoHistoriesCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]

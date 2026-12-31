@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "verified_science_commit": "28f4b9e8ac60809c3edecb7eb93916859aede0e8",
+  "input_main": "e071c72aa4c73ff5faa50a160e38365ca1f70cc9",
+  "execution": "Authorized RDC MacBook-Pro-3.local; CPU only",
+  "python": "3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "source_files": {
+    "verify_shaoyang_p10_rank.py": {
+      "sha256": "13a72c19726b3ac6b45b5e5df77815c1e123b9358af717d077d2b07b9aa1605b",
+      "git_blob": "cbcf034e37b248a8af5304827e0a15e6777525b3"
+    },
+    "shaoyang_p10_startup_shell.md": {
+      "sha256": "6190712a697b2e3a583253e27a1b4ca3cd518df549e971a67abebdfae143e14e",
+      "git_blob": "1d9e5e4014098e8c1d85c550151ccf37bbb9a652"
+    },
+    "verify_shaoyang_p10_shell.py": {
+      "sha256": "85e5dc0bc3060b47a8d1b8660660bee049ee193cabfaef017e63bbbbdc536427",
+      "git_blob": "f9af21352f082094ec2d60d02b0fc0affaffaf0f"
+    },
+    "verify_shaoyang_p10_review.py": {
+      "sha256": "932b5e77537041d6b64bbec14c1404b774691eaeaef800f9f9dcc2d2c3bf866c",
+      "git_blob": "29adfa5b1630d67229df2d64fd06263a4553ff41"
+    },
+    "shaoyang_p10_local_rank.md": {
+      "sha256": "fd46d8fd712fdacefc7639f3e088c4e9593867c5cab3965f6528bdffabf2c71a",
+      "git_blob": "140e5f15ea4a2b580b9aa2413c010e68f98a264a"
+    },
+    "shaoyang_p10_sources.json": {
+      "sha256": "d9883b273d47cb9d151d457c8c0fceeb1f9ab1fcad4302f43ce991ace66a476e",
+      "git_blob": "6252b003a9c0f286990cd898a61112d75e41f5d0"
+    }
+  },
+  "checks": [
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/06/verify_shaoyang_p10_shell.py",
+      "returncode": 0,
+      "stderr": "",
+      "result": {
+        "arithmetic": "Python standard library Fraction and Q(sqrt(3)); no floating-point tolerances",
+        "complete_sources": {
+          "W_degree_12_B1_through_B6_coefficient": "-7/497664",
+          "W_degree_12_all_chi_coefficient": "21/2048",
+          "charge_pair_signs": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "charge_pfaffian": "-1",
+          "cumulants_g_orders_1_to_6": [
+            "1/3",
+            "1/72",
+            "1/864",
+            "-1/3456",
+            "-5/41472",
+            "7/497664"
+          ],
+          "disjoint_even_pair_commutations_checked": 15,
+          "full_exterior_2_power_24_enumerated": false,
+          "local_four_generator_exponent_identities_checked": 6,
+          "moments_g": [
+            "1",
+            "1/3",
+            "1/8",
+            "5/96",
+            "3/128",
+            "17/1536",
+            "11/2048"
+          ],
+          "normalization_and_saturation": [
+            {
+              "fully_saturated_eta_coefficient": "-1",
+              "integrated_body": "0",
+              "lambda": "1",
+              "physical_prefactor": "1/729"
+            },
+            {
+              "fully_saturated_eta_coefficient": "-1",
+              "integrated_body": "1",
+              "lambda": "2",
+              "physical_prefactor": "64/729"
+            },
+            {
+              "fully_saturated_eta_coefficient": "-1",
+              "integrated_body": "729",
+              "lambda": "4",
+              "physical_prefactor": "4096/729"
+            }
+          ],
+          "original_source_generators": 12,
+          "proof_method": "Six exact disjoint four-generator pair identities and a 64-coefficient square-zero-factor identity, substituted into the full 24-generator exterior algebra.",
+          "retained_generators": 12,
+          "scope": "Full-spin/color Gaussian and mixture algebra fixture; not a physical gauge integral or a claim that Q=I is the ratio-three lattice block.",
+          "spin_color_coordinates": 12,
+          "square_zero_factor_ring_coefficients_checked": 64,
+          "total_generators": 24,
+          "variance": "1/72"
+        },
+        "explicit_neighborhood": {
+          "body_log_cap": "log(4/3)",
+          "body_margin": "3/4",
+          "complex_conditional_tv_cap": "5/3",
+          "exp_H": "5/4",
+          "exp_p": "6/5",
+          "full_source_log_cap": "log(3/2)",
+          "generated_interaction_cap": "log(3/2)-(5/3)*log(6/5)",
+          "q": "1/3",
+          "scope": "Exact rational evaluation of the stated analytic majorant parameters; logarithm identities are symbolic."
+        },
+        "kernel": {
+          "kernel_ratio_series": [
+            "1",
+            "3/4",
+            "-3/32",
+            "-43/128",
+            "-173/2048",
+            "2857/40960",
+            "40487/983040",
+            "-22693/3932160",
+            "-9080837/880803840"
+          ],
+          "ordered_multivariate_coefficients_checked": 510,
+          "ordered_quaternion_word_lengths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "ordered_swap_log_jet": [
+            "3/4",
+            "-3/4"
+          ],
+          "single_direction_coefficients_checked": 9,
+          "single_direction_series_order": 8
+        },
+        "negative_controls": {
+          "all_detected": true,
+          "count": 13,
+          "detected": {
+            "changing_physical_sqrt3": true,
+            "commuting_ordered_gauge_marks": true,
+            "discarding_pointwise_zero_body_saturation": true,
+            "dropping_eta_chi_contact": true,
+            "dropping_eta_eta_contact": true,
+            "dropping_oriented_charge_pfaffian_sign": true,
+            "dropping_physical_3_power_normalization": true,
+            "dropping_reweighting_denominator": true,
+            "keeping_only_low_source_cumulants": true,
+            "omitting_normalized_denominator_term": true,
+            "omitting_seagull": true,
+            "omitting_variance": true,
+            "using_positive_variance_for_signed_law": true
+          }
+        },
+        "normalized_response": {
+          "normalized_log_series_order": 8,
+          "positive_single_link_extrema": {
+            "a_1_4_min": "-1/4",
+            "a_5_6_max": "5/6",
+            "a_5_6_min": "-17/18"
+          },
+          "rational_reweighting_simplex_points_checked": 91,
+          "same_law_tv_sharp_fixture": {
+            "L": "1",
+            "U": "9",
+            "normalizer": "3",
+            "tv": "1/2"
+          },
+          "scope": "Atomic algebra controls; no physical Haar expectation was evaluated.",
+          "seagull_variance_hessian": "1/4"
+        },
+        "result": "PASS",
+        "schema": "shaoyang-p10-shell-exact-v1",
+        "scope": [
+          "Exact finite algebra verification of kernel differentiation, full source contacts, generated interactions, and signed-normalizer costs.",
+          "No actual Wilson Haar integration, lattice Monte Carlo, thermodynamic limit, cross-scale theorem, or independent proof acceptance is claimed.",
+          "The separate lattice-rank supplement, if supplied by the parent packet, has its own distinct script and scope."
+        ],
+        "signed_denominator": {
+          "pointwise_zero_body_atom_retained_source": "xi0*xi1",
+          "scope": "Signed atomic algebra control. It is not evidence that the physical Wilson conditional law has these atoms.",
+          "signed_two_atom_cases": [
+            {
+              "epsilon": "1/2",
+              "hessian": "18",
+              "tau": "3"
+            },
+            {
+              "epsilon": "1/4",
+              "hessian": "108",
+              "tau": "7"
+            },
+            {
+              "epsilon": "1/10",
+              "hessian": "810",
+              "tau": "19"
+            }
+          ],
+          "zero_integrated_body_retained_source": "xi0*xi1"
+        }
+      }
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/06/verify_shaoyang_p10_rank.py",
+      "returncode": 0,
+      "stderr": "",
+      "result": {
+        "all_12_spin_color_coordinates_retained": true,
+        "changed_QQt": "175/243",
+        "drop_Q_negative_control": 8,
+        "full_rank": 24,
+        "reference_changed_inner_product": "61/81"
+      }
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/06/verify_shaoyang_p10_review.py",
+      "returncode": 0,
+      "stderr": "",
+      "result": {
+        "independent_TV_curvature_checks": 2187,
+        "physical_three_source_completion_cases": 4,
+        "scope": "finite exact algebra controls, not physical Haar quadrature",
+        "signed_denominator_hessians": [
+          "8",
+          "24",
+          "80",
+          "440"
+        ],
+        "source_contact_omission_negative_control": "detected",
+        "variance_omission_negative_control": "detected"
+      }
+    },
+    {
+      "command": "python3 -I -B n1/research/cliff40_20261126/06/verify_determinant_curvature.py --check",
+      "returncode": 0,
+      "stdout": "PASS: 4 full 12-coordinate exact Pfaffian Hessians; 5-term telescoping; 12 omission controls; 128 holonomy responses; 2 complete plaquette-incidence tori.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 -I -B coordination/manage.py check",
+      "returncode": 0,
+      "stdout": "Coordination check passed: 39 tasks, 21 PR snapshots, pinned assessment intact. No scientific proof certification.\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --check e071c72aa4c73ff5faa50a160e38365ca1f70cc9 HEAD",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "all_returncodes_zero": true,
+  "scientific_scope": [
+    "actual finite-shell analytic proof with inherited Branches premise",
+    "exact finite algebra and actual local lattice-rank checks",
+    "no numerical Haar quadrature, no GPU, no Lean build, no multiscale or continuum claim"
+  ],
+  "review_scope": "Distinct AI review, not external human refereeing or automatic scientific acceptance",
+  "ci_note": "coordination.yml path filter does not trigger on this research-only scope; local provenance checker ran explicitly"
+}

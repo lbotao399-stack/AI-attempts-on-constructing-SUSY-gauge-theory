@@ -1,0 +1,25 @@
+# Actual original raw curvature and supercurrent rows under all-AP native generators
+
+Exact original finite source `ActualMicroscopicRowsU01.lean`: Bool signed positive/negative fundamental edge reads, actual four based positively oriented clover leaves, clover = (1/8)Σ(H_p−H_p†), curvatureCoord = −2 ReTr(T_a clover) with T_a = − iσ_a/2, curvatureSpin = (1/2)Σ_{ρσ} F_{ρσ}^a γ^{ρσ}. Raw native curvatureTraceRow and supercurrentRow are onsite rows with exact curvatureSpin and curvatureSpin γ_μ respectively. These are literal original physical sources, no independent continuum jet or normalized inverse.
+
+## 1. Exact physical clover map
+
+Use the actual native `SeaTranslations` generators with true config moves. For step along ν, φ(x)=advance x ν, all signed axes unchanged, same ordered edge and negative predecessor, so H_{step U}(x,p)=H_U(φ x,p). For axis exchange p=(a b), φ=relabel p, every step axis maps p(i), including negative predecessor and all based leaves. Thus F'_{ij}(x)=F_{p(i)p(j)}(φ x). For reflection μ the actual native φ=reverseSite μ has coordinate −x_μ−1 (not the alternative −x_μ; differs by a true translation); reflect μ step sign, leave every other axis. The actual mirrorLink and reverseSite preserve each signed edge after reentry (along positive reads inverse at flipEnd; negative reads the positive original stored link, transverse reads unchanged). Thus exact holonomy transports to reflected signed word. If μ=ρ≠σ the four reflected leaves become inverses of original leaves in permutation (01)(23); if μ=σ≠ρ in (03)(12); if μ outside the plane leaves unchanged. Actual leaves are closed based loops, so reversing order and signs gives star of original holonomy at same base. Hence F'_{ρσ}(x)=s_ρ s_σ F_{ρσ}(φ x), s_μ=−1 and other s=+1. Equal axes contribute identically zero to γ^{ρσ}; no false reflection sign for a degenerate face needed. All factors 1/8 and −2 ReTr(T_a·) preserved; no color rotation from spacetime generator.
+
+## 2. Actual native spin basis
+
+From SeaTranslations Steps.axesStep_block, MirrorBasis.mirror and Swap.interchange, each generator is one actual matrix V with output site x, input φ(x), color unchanged and spin block χ(x)R. Translation R=I, χ(x)=spinSeam x ν∈{±1}. Native reflection about −x−1 uses R=reflectSpin(clifford μ) and χ=1 (the AP seam is preserved by chosen reflection center and reversed along direction, existing ReflectionSeam correct); exchange R=reflectSpin(bisector h), χ=1. These are literal native spin unitaries with determinant orientation handled by the already accepted actual charge-Pfaffian proof, not new conventions.
+
+Existing Clifford.spin_parallel, spin_orthogonal, Swap.swap_gamma give the actual conjugation relations: R γ_i R† = s_i γ_i for reflection, R γ_{p(i)} R†=γ_i for exchange, identity translation. Therefore in each case, writing C(U,x,a)=curvatureSpin(U,x,a), the exact transformations of F in §1 and the finite double sum of commutator matrices imply
+ C(gU,x,a) = R C(U,φ(x),a) R†.
+For a reflected selected current direction μ_0, the same multiplication gives
+ R(C(U,φ(x),a)γ_{μ_0})R† = s_{μ_0} C(gU,x,a)γ_{μ_0}.
+For exchange the output direction is p(μ_0), and translation unchanged. This follows termwise on the original finite labels, not an independent continuum Lorentz covariance.
+
+## 3. Exact ordered rows and original undivided fieldWord
+
+Take a true original raw trace row at φ(x), spin α, or raw supercurrent row at φ(x), direction μ_0. Right multiplication by star(V) as required by the exact orderedWord congruence gives support at x (φ bijective), spin coefficient χ(x) C(U,φ(x),a)R† = χ(x) R† C(gU,x,a), and unchanged color a. Thus transformed source is exactly
+ χ(x) Σ_β (R†)_{αβ} curvatureTraceRow(gU,x,β).
+The supercurrent gives corresponding same finite spin combination, multiplied by s_{μ_0} for reflection and with true renamed direction in exchange. The sign is carried once per current vector index, the AP seam once per actual fermion row. The original ordered k source rows may be chosen at distinct/identical physical sites and of various types; source map applies each row in its fixed position. Existing exact physical finite fieldWord determinant-one identity gives full normalized sharp-marker covariance, including original zero vacuum configurations before normalization. Extension to finite products/linear combinations uses original multilinearity and the exact path-dressed row transport, not a product of independent physical expectations.
+
+The native clover geometry candidates prove translation/axis rename/reflection path algebra; full explicit spin-row wrapper and native replay still pending. The actual original raw physical source covariance is established mathematically for these two literal types. Complete selected short-band/Lifts reading covariance and fitted source map are distinct from this raw source transformation; charge conjugation antiunitary and all 30 comparison map commutants are separately established under their true original receipts. No all-depth normalized bound, no score change.
