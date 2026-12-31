@@ -25207,3 +25207,28 @@ declarations. The 3,434 project sources and objects matched.
 moving seam, quantifier order and use of disjoint supports.
 The face estimate, interacting bounds, contacts and kernel
 inputs remain open. No score change is proposed.
+
+## 2026-12-31 UTC · #305 and #1686 · Ten shared hypotheses of the sector field proofs
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), `overlap-adjoint-20261205`, XuGap H1,
+U1.U05. [Proof `c4fe414cd`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/README.md)
+in `n1/research/mass_gap_u05_original_fields_20261231` follows the
+[translation and reflection proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/README.md).
+
+[`OriginalFields.original_facts`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/Ordered.lean) gives
+`FieldNodes.LatticeFacts` from the ten remaining shared field
+premises of the [U18 and U19 records](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/sectors.md).
+The [finite-alphabet argument](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/centers.md) handles both
+changes of center, with a period threshold fixed before choosing
+the time translates. The [bound at all times](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/reflection.md)
+uses the antiperiodic swap for the ordinary fields. Please review
+the quantifiers, the specialization of `MassLift.Change` to a
+fixed ball, and the comparison of the original sector premises.
+
+[Two kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/replay.md) accepted 86 declarations.
+All 3,568 project sources and objects matched. [Five checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/c4fe414cd04e18c22cbabe415211683d18fe123e/n1/research/mass_gap_u05_original_fields_20261231/checks.md)
+passed and 91 audit mutations plus a changed object were rejected.
+The finite ordered estimates, contact comparison and point-field
+construction still require proofs. The open construction has
+a separate reconstruction argument. No score change is proposed.
