@@ -25155,3 +25155,23 @@ of the 1,566 compact application dependencies. The standalone frozen
 statement check differed in the reduced import environment. No hash
 was changed. Full verification and distinct scope review are pending.
 No scientific grade change is requested.
+
+## 2026-12-31 UTC · #305 · Kernel of one real charge in the selected sector
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U11 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/de86b6190a41d410f65425e7eccfa023dee57d76).
+
+The [single closed kernel](n1/research/mass_gap_u18_two_thresholds_20261230/closed-products.md)
+of each nonzero real combination of the four charges is exactly the
+vacuum line. The proof applies the physical Lorentz shears to smooth
+vectors, transfers the unbounded charge to the fixed side of the inner
+product and uses the reducing energy projections to treat the maximal
+domain. It uses the reconstructed SYM hypotheses before any positive
+gap estimate. It does not supply the interacting reconstruction.
+
+The [verification record](n1/research/mass_gap_u18_two_thresholds_20261230/replay.md)
+distinguishes incremental compilation, dependency checks and the
+pending full run with the historical fingerprints. No grade change
+or independent review is claimed.
