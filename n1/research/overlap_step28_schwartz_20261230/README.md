@@ -8,6 +8,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [bounded heat point rows](POINTS.md),
 [from separated products to the full chamber](PRODUCTS.md),
+[testing the signed sequence on separated products](PACKETS.md),
 [strong word limits and the actual vacuum projection](VECTORS.md),
 [heat estimates and tempered boundaries](HEAT.md),
 [reflection positivity and the spectrum](REFLECTION.md),
@@ -43,6 +44,8 @@ The deductive starting point depends on the work available upstream.
 | The scalar criterion with only the independent microscopic directions | [Coordinates.independent_criterion](ChargeLimit/IndependentConstruction.lean) | Equivalent to the article target using 26 by 26 matrices and only countably sampled independent label lists for the lattice and mean tests |
 | Fixed-period limits followed by period removal and eventual panel bounds | [Coordinates.Grid.FixedPeriods.signed](ChargeLimit/FixedPeriod.lean), [construct and charged](ChargeLimit/StageConstruction.lean) | One increasing pair of indices supplies all ordered limits. With the aggregate and short-distance conditions it supplies the article target |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
+| Separated compact product tests alone | [Heat.products_bounded and products_converge](ChargeLimit/ProductSequence.lean), [piece_convergence](ChargeLimit/PacketSamples.lean) | Equivalent to full boundedness or convergence. The countable version tests a uniform jet estimate on the selected products |
+| A canonical sequence, countably sampled heat comparisons, interior charts, regulated Ward limits and short-distance estimates | [Heat.CarrierChecks.charged and construct](ChargeLimit/CarrierTests.lean) | A bounded interacting law of charged sectors and the article target |
 | Compact spatial rows with a local heat bound and translation covariance | [Heat.Smeared.bound](ChargeLimit/HeatPoint.lean), [resmear](ChargeLimit/HeatResmear.lean) | An operator-norm point limit, a power bound of order N+j+3 and exact recovery on compact profiles |
 | The same carrier with fixed endpoints and comparison on separated compact products | [Heat.reads_iff and Reads.envelope](ChargeLimit/HeatReadout.lean) | Equality on the full ordered chamber and the graph estimate, including the empty reading |
 | A Hilbert carrier with one fixed unit vector and adjoint identities on the fronts and compact smears | [Heat.Reflected.vector_limit](ChargeLimit/HeatWordVectors.lean), [Reads.hilbert](ChargeLimit/HeatProjection.lean) and [Reads.construct](ChargeLimit/HeatConstruction.lean) | Strong word limits, positivity and the exact projected vacuum cost. With the canonical signed limit, charts, Ward and short-distance tests this implies the article target |

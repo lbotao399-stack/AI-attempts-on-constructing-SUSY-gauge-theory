@@ -380,6 +380,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Reads.charged
 #check ChargeLimit.Heat.Reads.interacting
 #check ChargeLimit.Heat.Reads.construct
+#check ChargeLimit.Heat.packet_zero
+#check ChargeLimit.Heat.packet_cauchy
+#check ChargeLimit.Heat.packet_bounded
+#check ChargeLimit.Heat.products_converge
+#check ChargeLimit.Heat.products_bounded
+#check ChargeLimit.Heat.ProductsBounded.extract
+#check ChargeLimit.Heat.chosen_countable
+#check ChargeLimit.Heat.piece_bound_iff
+#check ChargeLimit.Heat.piece_convergence
+#check ChargeLimit.Heat.same_pieces_iff
+#check ChargeLimit.Heat.all_products_iff
+#check ChargeLimit.Heat.chosen_products_iff
+#check ChargeLimit.Heat.ChosenProducts.all_orders
+#check ChargeLimit.Heat.Reflected.ward_iff
+#check ChargeLimit.Heat.AllProducts.charts_iff
+#check ChargeLimit.Heat.AllProducts.construct
+#check ChargeLimit.Heat.CarrierChecks.charged
+#check ChargeLimit.Heat.CarrierChecks.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -743,6 +761,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Reads.charged
 #print axioms ChargeLimit.Heat.Reads.interacting
 #print axioms ChargeLimit.Heat.Reads.construct
+#print axioms ChargeLimit.Heat.packet_zero
+#print axioms ChargeLimit.Heat.packet_cauchy
+#print axioms ChargeLimit.Heat.packet_bounded
+#print axioms ChargeLimit.Heat.products_converge
+#print axioms ChargeLimit.Heat.products_bounded
+#print axioms ChargeLimit.Heat.ProductsBounded.extract
+#print axioms ChargeLimit.Heat.chosen_countable
+#print axioms ChargeLimit.Heat.piece_bound_iff
+#print axioms ChargeLimit.Heat.piece_convergence
+#print axioms ChargeLimit.Heat.same_pieces_iff
+#print axioms ChargeLimit.Heat.all_products_iff
+#print axioms ChargeLimit.Heat.chosen_products_iff
+#print axioms ChargeLimit.Heat.ChosenProducts.all_orders
+#print axioms ChargeLimit.Heat.Reflected.ward_iff
+#print axioms ChargeLimit.Heat.AllProducts.charts_iff
+#print axioms ChargeLimit.Heat.AllProducts.construct
+#print axioms ChargeLimit.Heat.CarrierChecks.charged
+#print axioms ChargeLimit.Heat.CarrierChecks.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -909,5 +945,14 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Reads true
   checkInput env `ChargeLimit.Heat.Reflected true
   checkInput env `ChargeLimit.Heat.UnitEnd true
+  checkInput env `ChargeLimit.Heat.ProductsBounded true
+  checkInput env `ChargeLimit.Heat.ProductsCauchy true
+  checkInput env `ChargeLimit.Heat.WardLimits true
+  checkInput env `ChargeLimit.Heat.PieceBound true
+  checkInput env `ChargeLimit.Heat.PieceCauchy true
+  checkInput env `ChargeLimit.Heat.AllProducts true
+  checkInput env `ChargeLimit.Heat.ChosenProducts true
+  checkInput env `ChargeLimit.Heat.Charts true
+  checkInput env `ChargeLimit.Heat.CarrierChecks true
 
 end ChargeLimitAudit

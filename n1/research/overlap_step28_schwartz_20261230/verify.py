@@ -138,6 +138,15 @@ INPUTS = (
     "ChargeLimit.Heat.Reads",
     "ChargeLimit.Heat.Reflected",
     "ChargeLimit.Heat.UnitEnd",
+    "ChargeLimit.Heat.ProductsBounded",
+    "ChargeLimit.Heat.ProductsCauchy",
+    "ChargeLimit.Heat.WardLimits",
+    "ChargeLimit.Heat.PieceBound",
+    "ChargeLimit.Heat.PieceCauchy",
+    "ChargeLimit.Heat.AllProducts",
+    "ChargeLimit.Heat.ChosenProducts",
+    "ChargeLimit.Heat.Charts",
+    "ChargeLimit.Heat.CarrierChecks",
 )
 
 
