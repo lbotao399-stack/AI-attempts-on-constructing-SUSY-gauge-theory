@@ -7,6 +7,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
+[an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
@@ -212,6 +213,9 @@ is a product of Euclidean norms of arbitrary linear gluino
 insertions. The proof includes zero modes. For the actual fields
 the absolute estimates extend to all mixed words and joint
 Schwartz tests, with one explicit partition ratio after normalization.
+That ratio [grows at least as $\exp(3N^4/98)$](PRESSURE.md) at
+periods $N\ge3$, uniformly in the bare coupling. This quantifies
+a limitation of the pure Wilson comparison.
 
 [The full same-chirality pair matrices](PLAQUETTES.md) have rank
 $12 N^4$ on the index window, with a positive definite six-face

@@ -1,6 +1,6 @@
 # Absolute bounds for the signed lattice numerator
 
-[Guide](README.md) · [Fine-link reduction](REDUCTION.md) · [Two-point matrices](PLAQUETTES.md) · [Audit](VERIFY.md)
+[Guide](README.md) · [Exponential loss](PRESSURE.md) · [Fine-link reduction](REDUCTION.md) · [Two-point matrices](PLAQUETTES.md) · [Audit](VERIFY.md)
 
 At a fixed background take $A=CD_m$, where $C$ is the spin charge
 conjugation matrix on all components and $D_m$ is the article's

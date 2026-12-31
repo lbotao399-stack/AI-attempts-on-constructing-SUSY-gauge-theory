@@ -912,6 +912,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Minor.correlation
 #check ChargeLimit.Minor.uniform
 #check ChargeLimit.Minor.vanishes
+#check ChargeLimit.Pressure.det_exp
+#check ChargeLimit.Pressure.norm_seven
+#check ChargeLimit.Pressure.deficit
+#check ChargeLimit.Pressure.directed_sum
+#check ChargeLimit.Pressure.disjoint
+#check ChargeLimit.Pressure.wilson_exact
+#check ChargeLimit.Pressure.overlap_upper
+#check ChargeLimit.Pressure.vacuum_decay
+#check ChargeLimit.Pressure.fermionic_gap
+#check ChargeLimit.Pressure.loss_lower
+#check ChargeLimit.Pressure.residual_ge
+#check ChargeLimit.Pressure.pure_loss
+#check ChargeLimit.Pressure.superpolynomial
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1807,6 +1820,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Minor.correlation
 #print axioms ChargeLimit.Minor.uniform
 #print axioms ChargeLimit.Minor.vanishes
+#print axioms ChargeLimit.Pressure.det_exp
+#print axioms ChargeLimit.Pressure.norm_seven
+#print axioms ChargeLimit.Pressure.deficit
+#print axioms ChargeLimit.Pressure.directed_sum
+#print axioms ChargeLimit.Pressure.disjoint
+#print axioms ChargeLimit.Pressure.wilson_exact
+#print axioms ChargeLimit.Pressure.overlap_upper
+#print axioms ChargeLimit.Pressure.vacuum_decay
+#print axioms ChargeLimit.Pressure.fermionic_gap
+#print axioms ChargeLimit.Pressure.loss_lower
+#print axioms ChargeLimit.Pressure.residual_ge
+#print axioms ChargeLimit.Pressure.pure_loss
+#print axioms ChargeLimit.Pressure.superpolynomial
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=

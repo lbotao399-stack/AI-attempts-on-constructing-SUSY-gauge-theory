@@ -90,6 +90,7 @@ import ChargeLimit.PlaquetteClassification
 import ChargeLimit.PlaquetteRange
 import ChargeLimit.SkewPairing
 import ChargeLimit.MinorStrong
+import ChargeLimit.PressureGrowth
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
