@@ -4,7 +4,6 @@ family twist TwistBound
 family small SmallBoxes
 family coupling CouplingRate
 family shift CouplingShift
-family growth EnergyGrowth
 family sign EnergyNonneg
 programme filledCells FilledCellsO
 programme manyFields ManyFieldsO

@@ -1,0 +1,5 @@
+## Original bounded-deficit native scalar leaves and physical source candidates
+
+Fresh exact Lean 4.32.0 `--trust=0` replay against Mathlib 81a5d257; both exit zero. ActualBoundedDeficitCalibration432 source SHA256 33699a3a09f8853eada365579d7e4324d888c93bb09ad7344c6daada04ad10ac, object fe630bc4c1bc3ef5251bd8e8a1759fbb9a46e8a41563c04fc052e24e90d19e95, four declarations only standard axioms. ActualOldRPMidpointSign source 4d74ba8447e560e804e8a01832e2fc9c11fcb848daa93e8abdefa46ad632b073, object 308184f0185c031f5f37383bb19f13c10534dde46473230f64c50d8fdd7cf7b8, midpoint monotonicity declaration only standard axioms. Both exact native logs supplied. These are components of the original EnergyNonneg source reduction, not a claim that physical marked bounds or whole gate are proven.
+
+The accompanying actual original prefix feedback, terminal ordered LocalExpansion, Fock-coordinate norm, and primitive convolution target read are **source candidates**, awaiting native registration and full peer on their newest exact binding. Their physical premise and dependency distinctions are explicit. No rubric or target theorem changes.

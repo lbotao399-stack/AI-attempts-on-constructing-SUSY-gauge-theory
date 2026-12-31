@@ -1,0 +1,3 @@
+## Pure/same-chiral old self-height variance
+
+U13 final independent narrow ACCEPT exact §§4–6. Same-sign pure old or same-chirality coefficient restrictions give linear D rather than sqrt(D); no automatic mixed coefficient chirality. Actual far-band odd-deletion cofactor controls only band c≫m, not unsaturated near-null. Actual diffuse old isometry plus genuine sharp native gap gives conditional suppression, gap/density not inferred. The precise near-tied toy has D→2 while smooth marks vanish, and exact tie merges projectors; not a Wilson gauge law or full mass-family model. No new generic U1 gate or score.
