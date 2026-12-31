@@ -130,6 +130,9 @@ INPUTS = (
     "ChargeLimit.Feasibility.Feasible",
     "ChargeLimit.Heat.Bound",
     "ChargeLimit.Heat.Table",
+    "ChargeLimit.Heat.Flow",
+    "ChargeLimit.Heat.LocalBound",
+    "ChargeLimit.Heat.Smeared",
 )
 
 

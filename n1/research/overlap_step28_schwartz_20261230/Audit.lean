@@ -334,6 +334,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Boundary.realizes
 #check ChargeLimit.Heat.Table.envelope
 #check ChargeLimit.Heat.Table.canonical
+#check ChargeLimit.Heat.Flow.displacement
+#check ChargeLimit.Heat.SmearEstimate.uniform
+#check ChargeLimit.Heat.SmearEstimate.point_exists
+#check ChargeLimit.Heat.Smeared.local_extension
+#check ChargeLimit.Heat.Smeared.estimate
+#check ChargeLimit.Heat.Smeared.bound
+#check ChargeLimit.Heat.Smeared.rate
+#check ChargeLimit.Heat.Smeared.compatibility
+#check ChargeLimit.Heat.Smeared.atPoint_split
+#check ChargeLimit.Heat.Smeared.resmear
+#check ChargeLimit.Heat.Smeared.atPoint_unique
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -651,6 +662,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Boundary.realizes
 #print axioms ChargeLimit.Heat.Table.envelope
 #print axioms ChargeLimit.Heat.Table.canonical
+#print axioms ChargeLimit.Heat.Flow.displacement
+#print axioms ChargeLimit.Heat.SmearEstimate.uniform
+#print axioms ChargeLimit.Heat.SmearEstimate.point_exists
+#print axioms ChargeLimit.Heat.Smeared.local_extension
+#print axioms ChargeLimit.Heat.Smeared.estimate
+#print axioms ChargeLimit.Heat.Smeared.bound
+#print axioms ChargeLimit.Heat.Smeared.rate
+#print axioms ChargeLimit.Heat.Smeared.compatibility
+#print axioms ChargeLimit.Heat.Smeared.atPoint_split
+#print axioms ChargeLimit.Heat.Smeared.resmear
+#print axioms ChargeLimit.Heat.Smeared.atPoint_unique
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -809,5 +831,8 @@ run_cmd do
   checkInput env `ChargeLimit.Feasibility.Feasible true
   checkInput env `ChargeLimit.Heat.Bound true
   checkInput env `ChargeLimit.Heat.Table true
+  checkInput env `ChargeLimit.Heat.Flow true
+  checkInput env `ChargeLimit.Heat.LocalBound true
+  checkInput env `ChargeLimit.Heat.Smeared true
 
 end ChargeLimitAudit

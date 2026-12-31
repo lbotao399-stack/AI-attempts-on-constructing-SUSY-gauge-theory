@@ -39,6 +39,7 @@ import ChargeLimit.SmallConstruction
 import ChargeLimit.RawConstruction
 import ChargeLimit.FiniteCriterion
 import ChargeLimit.HeatEnvelope
+import ChargeLimit.HeatResmear
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
