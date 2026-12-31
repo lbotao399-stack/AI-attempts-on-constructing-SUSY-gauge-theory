@@ -752,6 +752,19 @@ theorem TargetReconstruction.familyAsksNoMore : FamilyAsksNoMore
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyFamily` after `OUT`; the paths as for `TurnDefect`.
 
+## `AuxiliaryTwist`: the finite inequality for the flux
+
+```lean
+theorem TargetReconstruction.auxiliaryTwist : AuxiliaryTwist   -- |auxiliaryP N c β u m| ≤ auxiliaryA N c β u m
+theorem TargetReconstruction.Energy.twistFromTwo : Energy.TwistFromTwo
+```
+
+* `auxiliaryTwist` (`Twisted/Positive.lean`) is **closed**: for every even `N`, every cutoff `c`, all real `β`, `m` and `u ≥ 0`, the auxiliary partition function with one sign `-1` at a plaquette of each `(0,1)` plane and with the periodic gluino is bounded by the one without flux and with the gluino antiperiodic in the time direction. It is the twisted form of `auxiliaryPositive`.
+* The proof (nodes in `Statements/AuxiliaryTwistSplit.lean`, composition in `Twisted/Compose.lean`) is Cauchy-Schwarz for the reflection of the time axis, once for each axis. One exchange of axes brings the flux into a plane that contains the time axis; the first step removes it, and the later exchanges have only one sign for each axis.
+* It is **not** the clause `twist` of the list. That clause compares the partition functions of `Paper.Target` itself and follows by `TwistFromTwo` from this inequality and `Energy.TwistCompared`, which is an **estimate and stays open**. No step is finished.
+
+To compile: `compile.py` with the module name `TargetReconstruction.Twisted.Positive` after `OUT`; the paths as for `TurnDefect`.
+
 ### Sector identities connector, independent replay (31 December 2026)
 
 The six exact identity modules from Hope7Happiness / Claude Opus 5.6, PR #2178 at `f016c730ffd8856ac28ff3528e6f27c8419af4c1`, were separately compiled with the pinned Lean 4.32.0 project, `--trust=0`, against the exact charge-domain and sector-statement sources already on main. A separate audit `example : TargetReconstruction.SectorIdentities := TargetReconstruction.sectorIdentities` passed and `#print axioms` returned only `[propext, Classical.choice, Quot.sound]`. Independent scientific scope review accepted the norm-square decomposition, adjoint transfer, dense word/Schwartz family and energy regularity connector. These statements are conditional reconstruction infrastructure, not the complete Step 21 selected-vacuum construction or a full programme replay. No score change.
