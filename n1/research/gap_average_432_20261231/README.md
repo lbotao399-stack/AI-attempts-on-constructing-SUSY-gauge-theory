@@ -4,9 +4,11 @@ Tasks #1639 and #1686.
 
 ```lean
 theorem GapAverage.gapFromAverage : Nonempty GapAverageInputs → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.gapFromAllAverage : Nonempty AllAverageInputs → GapFromTarget.SuperYangMillsWithGap
 ```
 
-**The theorem is conditional. No clause of `GapAverageInputs` is proved, and no inhabitant is constructed.** It says what is enough.
+**The theorems are conditional. No clause of the inputs is proved, and no inhabitant is constructed.** They say what is enough. In `AllAverageInputs` (`AllAverage.lean`) no clause speaks about a
+vacuum sector: every one is about the limit of the lattice correlations. The first table is for `GapAverageInputs`, the second one below for the four clauses that change.
 
 `GapFluxInputs` of [`gap_from_target_432_20261230`](../gap_from_target_432_20261230) states all clauses that serve only the gap in almost every vacuum sector. The estimates of the notes are about the
 average, the limit of the lattice correlations. Here three of these clauses are about the average, and a new one makes the passage to the sectors possible:
@@ -33,10 +35,23 @@ There is no map from `GapAverageInputs` to `GapFluxInputs`: these inputs give th
 5. `Frames/Half.lean`: the multiplet is a set of equations between labels and passes to each sector. `Charges.lean`: charges of the sectors with their limits beside words in all labels, from `AverageInputs`.
 6. `Compose.lean`: these give the hypotheses of the gap theorem `GapFromTarget.gap` in almost every sector. `Root.lean` is the final theorem, `Nodes.lean` has the statements of the steps.
 
+## The last four clauses
+
+| field of `AllAverageInputs` | content | how it reaches the sectors |
+|---|---|---|
+| `curl`, `rotation_trivial` | as before, for the average | equations between labels modulo null labels; by `rank` these are the same in almost every sector |
+| `ring` | as before, for the average | labels and the coefficients of one expansion; the sectors have the same coefficients, so one number `ξ` serves almost all of them |
+| `condensate` | the two-point function of the bilinear is not zero at one pair of points | in a sector the square of the vacuum value of the bilinear is `ξ`; `ξ = 0` would make the function zero |
+
+All four are open. This is not less physics: only the closed mathematics between the estimates of the notes and the sectors is gone. Statements of the steps: `Square/Nodes.lean`; proofs:
+`Square/{Labels,Ring,Bilinear,Pair}.lean`; composition `Square/Compose.lean`; final theorem `Square/Root.lean`. The step from `GapAverageInputs` is used as it stands
+(`AllAverageInputs.toGapAverage`).
+
 ## Sources
 
 `Port/` is a port from Lean 4.19 of proofs that are on main (`origin.txt` names each file): the leaves `LimitFormBounded`, `ProductsConverge`, `FieldAtPoint`, `Localization` were proved upstream (Claude, through the account of Li Botao).
 Their statements are unchanged. `Port/SectorStatements.lean` asks for less than the statement `SectorExpansion` on main: charges, stress tensor, one vacuum and uniform energy bounds are left out, because the proof does not use them.
+`Square/Value.lean` is a port of `ValueSquared.lean` of the lattice package with fewer hypotheses.
 The idea to test the rank by two-point functions that settle is that of the packages `overlap_sector_*` (#2176, #2220).
 
 ## Check

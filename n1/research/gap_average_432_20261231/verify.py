@@ -1,4 +1,4 @@
-"""Compile `gapFromAverage` and everything below it in Lean 4.32 from source; check the types and the axioms.  Python >= 3.9.
+"""Compile `gapFromAverage`, `gapFromAllAverage` and everything below it in Lean 4.32 from source; check the types and the axioms.  Python >= 3.9.
 
     python3 n1/research/gap_average_432_20261231/verify.py --paper DIR [--paper DIR ...] --library DIR [--library DIR ...] [--objects DIR ...] [--lean LEAN] [--jobs 24] [--out NEWDIR]
 
@@ -18,12 +18,15 @@ OTHER = {"Step16Prep.DiagonalSequence": HERE.parent / "overlap_step16_lean_20261
 LIBRARIES = {"Mathlib", "Paper"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|debug\.skipKernelTC)\b")
-CHECK = """import GapAverage.Root
+CHECK = """import GapAverage.Square.Root
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
+example : GapAverage.FourInSectors := GapAverage.fourInSectors
+example : GapAverage.GapFromAllAverage := GapAverage.gapFromAllAverage
 """
-THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs"]
+THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
+            "GapAverage.gapFromAllAverage"]
 
 
 def fail(text):

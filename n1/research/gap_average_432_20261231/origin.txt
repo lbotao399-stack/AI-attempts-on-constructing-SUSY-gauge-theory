@@ -19,3 +19,4 @@ GapAverage.Port.SectorRoot.Words	n1/research/sector_root_20261230/SectorRoot/Wor
 GapAverage.Port.SectorExpansion	n1/research/lattice_gap_dag_20261229/LatticeDag/SectorNodes.lean
 GapAverage.Port.SectorStatements	n1/research/lattice_gap_statement_20261229/LatticeGap/Nodes.lean
 GapAverage.Port.SectorValues	n1/research/lattice_gap_statement_20261229/LatticeGap/Checks/Sector.lean
+GapAverage.Square.Value	n1/research/lattice_gap_statement_20261229/LatticeGap/ValueSquared.lean
