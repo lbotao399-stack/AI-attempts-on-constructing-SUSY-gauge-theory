@@ -1,0 +1,10 @@
+'XuGap.ActualRepairScheduleLocalReads851.passesLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairScheduleLocalReads851.boundaryFitLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairScheduleLocalReads851.firstFitLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairScheduleLocalReads851.repairedReferenceLocalAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairScheduleLocalReads851.scheduleFramesLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairScheduleLocalReads851.generatedReferenceLocalAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

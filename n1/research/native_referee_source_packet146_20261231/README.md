@@ -1,0 +1,8 @@
+# Referee source packet 146 — compound scalar first prefix and full linear-weight Pf bound
+
+- Actual first compound gauge determinant on the no-hole tree slice, root-fixed gradients annihilated, counting-coordinate determinant one and literal single soft noise normalization. Selected Gaussian thin complex marginal precision and actual SU(2) noise scalar bounds, with absolute-complex thin sector distinguished from the already proved weak fixed-coarse wide-sector cluster expansion.
+- Actual fixed first-prefix scalar regular/forced cap and source-level ideal total low-jet comparison, unreweighted independent output-cell tree tags, finite-window recovery and tag-variance bound. Cold2/D01 independently narrow accepted. The complete exact factor roster and first occupied marked fermion integration still need the physical source binding.
+- Original principal analytic alias assembly and stationary generated actual axial curvature roster. Exact local **diagonal** log derivative uses contour Fréchet derivatives; global cyclic trace Hessian cannot be used per root. Source-level review, not a new native whole-stationary theorem.
+- For all fixed even old rosters, the actual adjugate receiver of #2235 yields full all-height independent maximum-linear physical weight suppression (and powers p≥1) by triangular dominant-endpoint splitting. The required fractional U08 weight is not replaced, nor is the canonical rapid residual path changed. Root exact rational independent audit PASS36 including nonorthogonal paired rows and partner-deletion orientation.
+
+No score change.

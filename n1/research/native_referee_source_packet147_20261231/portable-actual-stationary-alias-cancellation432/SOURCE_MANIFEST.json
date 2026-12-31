@@ -1,0 +1,155 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact component b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curvature 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    },
+    "exact Repair1 0c74eb20": {
+      "manifest_sha256": "0c74eb20b13fa08db0545f7062ac5f67dc954df89b18a4ec39c91905ff25c4e6",
+      "environment": "REFERENCE_BUNDLE"
+    },
+    "exact Repair1 Borel 98f3319b": {
+      "manifest_sha256": "98f3319bb97e3c76ba2c5e1429fededbb12d863e06f982dd56b6a9298f4f6519",
+      "environment": "BOREL_BUNDLE"
+    },
+    "exact Repair1 Open color d2abfe7a": {
+      "manifest_sha256": "d2abfe7a849e215b2fbac140569ce72d28fb22ce88e7a4a86f1b1ae72f5c40a2",
+      "environment": "OPEN_COLOR_BUNDLE"
+    },
+    "exact Repair1 normalized color 7dde9d5a": {
+      "manifest_sha256": "7dde9d5a328d446257611bed09df4b1be0095159ee829bebd726f1ca6c21779a",
+      "environment": "CYCLIC_BUNDLE"
+    },
+    "exact actual component generator 4ff3ef77": {
+      "manifest_sha256": "4ff3ef777ea993ba14988a1f8a0258551c607dc2cf96d87327391b4364eb1ccb",
+      "environment": "INSTRUCTION_BUNDLE"
+    },
+    "exact displacement-row-minimum c7dab298": {
+      "manifest_sha256": "c7dab298f4d9f12eefa7226e3552e0e9506e49283a2e359e34196466a46590ba",
+      "environment": "DISPLACEMENT_BUNDLE"
+    },
+    "exact protected-frame-hessian 956d01e2": {
+      "manifest_sha256": "956d01e27d69fa8ea527b54595a5501a5bfd1aa6564df33e0895443207177d18",
+      "environment": "FRAME_BUNDLE"
+    },
+    "exact physical frame inverse bc234044": {
+      "manifest_sha256": "bc2340440b8c6aeca904828a9855599b74d57119afaa9a53dd88a30e785b1e6b",
+      "environment": "PHYSICAL_FRAME_BUNDLE"
+    },
+    "exact flagged correction owner 51607b5a": {
+      "manifest_sha256": "51607b5a36312955d3c2fad8d33ff74cd586c4422c53460a7c124ee90014a29a",
+      "environment": "FLAGGED_CORRECTION_BUNDLE"
+    },
+    "exact generated seed walk count 50f8ee1c": {
+      "manifest_sha256": "50f8ee1c8b9f375811d550ea03cd21b08adbf426b3c4cd371216166c9b6c5875",
+      "environment": "SEED_WALK_BUNDLE"
+    },
+    "exact actual typed chosen owner mass 49f48540": {
+      "manifest_sha256": "49f48540f7323325b03c2df1577832d06710a1ecc1ca1c76ab55834c17ea21d8",
+      "environment": "TYPED_SEED_BUNDLE"
+    },
+    "exact actual flagged return scalar 700385fa": {
+      "manifest_sha256": "700385fa8dfe1bae02807898e93588598ad2971a0e45edc5dc3a6a96ead14cb1",
+      "environment": "FLAGGED_RETURN_BUNDLE"
+    },
+    "actual mandatory root 82e9eedc": {
+      "manifest_sha256": "82e9eedccd167b3feeaeab14e7d4407426e740e35d939fcbed6c237c6befcfeb",
+      "environment": "MANDATORY_ROOT_BUNDLE"
+    },
+    "actual rare root efc5758f": {
+      "manifest_sha256": "efc5758f70dc4a46a7bc13e651e2b4947939acd0920bf87c380b6326d4c363c4",
+      "environment": "RARE_ROOT_BUNDLE"
+    },
+    "actual full selected flag reserve 0496be9f": {
+      "manifest_sha256": "0496be9faf20903a65e819582dafb83a06a32b10e7a07b51ba37123fe34181e2",
+      "environment": "FULL_FLAG_BUNDLE"
+    },
+    "physical child and conditional column history 056f1b4f": {
+      "manifest_sha256": "056f1b4fb9e00896dfd4348bfa3e1e962c87b184d134de2969d9d4377db6a549",
+      "environment": "PHYSICAL_HISTORY_BUNDLE"
+    },
+    "strict average algebra 633f4b4a": {
+      "manifest_sha256": "633f4b4afbf3c4565cf3e504ea52c26acebfd8bf1ba0b60ace4d1bd5e2f83fe5",
+      "environment": "AVERAGED_ALGEBRA_BUNDLE"
+    },
+    "strict average counterterm producer 991a439d": {
+      "manifest_sha256": "991a439daa8986f2e1dea74de0d881c1dbdfdc13bd21ab8b031cf866293b2897",
+      "environment": "AVERAGED_PRODUCER_BUNDLE"
+    },
+    "strict averaged two-start producer 5660d210": {
+      "manifest_sha256": "5660d210ce6a4fcfd0bc3c87293771fd75d1d2640ae2d6c592c03eb75fbd6550",
+      "environment": "AVERAGED_TWOSTART_BUNDLE"
+    },
+    "strict symmetric ratio error algebra 70edd91e": {
+      "manifest_sha256": "70edd91e811534b5e9ea3ca4ce86ba945df0af0d0bc2c7c21d0cf8e4aeec381e",
+      "environment": "SYMRATIO_BUNDLE"
+    },
+    "strict weighted actual symmetric ratio error cc216442": {
+      "manifest_sha256": "cc216442972a47633220068198ffff724ad18f738cbfee539a557a929684168f",
+      "environment": "SYMRATIO_WEIGHTED_BUNDLE"
+    },
+    "strict actual Wick all-output 71cde3a5": {
+      "manifest_sha256": "71cde3a5c49e22a495debf186d08bd163c909d2592a321d645189b1de1be2487",
+      "environment": "WICK_ALL_OUTPUT_BUNDLE"
+    },
+    "strict actual principal alias cancellation 4b437f3b": {
+      "manifest_sha256": "4b437f3b1eaa629c0dc5cac9ac83b57df8f23d1370b066254e96c3c4838ab2bc",
+      "environment": "PRINCIPAL_ALIAS_BUNDLE"
+    },
+    "strict actual cumulative metric cancellation dc06e24a": {
+      "manifest_sha256": "dc06e24ae02ce2825c4cda113dd94ed5b3e1b7dcd3d7953f4aaeddcd3a9dde59",
+      "environment": "CUMULATIVE_METRIC_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalStationaryAliasPoleCancellation851"
+  ],
+  "all_sources": {
+    "OriginalStationaryAliasPoleCancellation851": {
+      "source": "OriginalStationaryAliasPoleCancellation851.lean",
+      "sha256": "9eab77a5d622f9fd37989f7bf1fa7e0369bd77baa8161676ddccef01c7cbbd45",
+      "log": "logs/OriginalStationaryAliasPoleCancellation851.log",
+      "log_sha256": "632becccd1a8c5b6d671b0f4176dd610a63725a6fde9802bb0a519a76d495368",
+      "imports": [
+        "Mathlib.Algebra.Field.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring.Basic"
+      ],
+      "object_sha256": "82fbecb5badee048a96b78420e86a3657760622c3aee9ced0b20ed5cfbcf2155",
+      "author_exit": 0,
+      "reports": 5,
+      "provenance": "Literal original stationary A0 principal/nonprincipal E\u2212C pole cancellation (8.17)-(8.18), actual fine/coarse covariance split and scalar v. Exact harmonic L^-1; full weighted Fourier assembly separate."
+    }
+  }
+}
