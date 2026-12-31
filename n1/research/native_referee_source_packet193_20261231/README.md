@@ -8,3 +8,5 @@ B1 guarded magnitude value receivers directly refine the source drafts in packet
 - `native-drafts/owner/OriginalActualFullSelectedGuardedMagnitudeReserveIntegrated851.lean`: `fda2874413c5745c97c493398a1a19c3d1e62db52be2dd36de179826a8cfaf64`
 - `native-replayed/FreeEnergyChoicesLite.lean`: `03297f43a5127a5fb32c9c2c3b29c725fcafb577684dfe60a452fca618ec1fc8`
 - `native-replayed/FreeEnergyChoicesLite.log`: `b6b3f8440e2f4dfa3138b04281442b5251c2bb277d5bd9115141388ae2eb55d3`
+
+Independent B7/U13 additionally accepted the local contractible nested-loop common vector estimate (dimensionless gradient scale, no physical a) and actual held-source guard and derivative response scope independently accepted D01/B1. The differentiated Leibniz leaf uses its own support, not the undifferentiated value predicate. The actual complete native chart registration is separate.
