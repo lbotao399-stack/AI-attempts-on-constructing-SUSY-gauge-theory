@@ -1605,6 +1605,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Cross.normalized_spin
 #check ChargeLimit.Cross.rows
 #check ChargeLimit.Cross.charged
+#check ChargeLimit.ScalarMass.Balanced.truncate
+#check ChargeLimit.ScalarMass.literal
+#check ChargeLimit.ScalarMass.product
+#check ChargeLimit.ScalarMass.nonnegative
+#check ChargeLimit.ScalarMass.measure
+#check ChargeLimit.ScalarMass.mean_nonneg
+#check ChargeLimit.ScalarMass.fixed
+#check ChargeLimit.ScalarMass.normalized
+#check ChargeLimit.ScalarMass.labels
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3193,6 +3202,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Cross.normalized_spin
 #print axioms ChargeLimit.Cross.rows
 #print axioms ChargeLimit.Cross.charged
+#print axioms ChargeLimit.ScalarMass.Balanced.truncate
+#print axioms ChargeLimit.ScalarMass.literal
+#print axioms ChargeLimit.ScalarMass.product
+#print axioms ChargeLimit.ScalarMass.nonnegative
+#print axioms ChargeLimit.ScalarMass.measure
+#print axioms ChargeLimit.ScalarMass.mean_nonneg
+#print axioms ChargeLimit.ScalarMass.fixed
+#print axioms ChargeLimit.ScalarMass.normalized
+#print axioms ChargeLimit.ScalarMass.labels
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3788,5 +3806,12 @@ run_cmd do
   checkInput env `ChargeLimit.Cross.linkCost true
   checkInput env `ChargeLimit.Cross.spinCost true
   checkInput env `ChargeLimit.Cross.loss true
+  checkInput env `ChargeLimit.ScalarMass.Positive true
+  checkInput env `ChargeLimit.ScalarMass.Balanced true
+  checkInput env `ChargeLimit.ScalarMass.source true
+  checkInput env `ChargeLimit.ScalarMass.moment true
+  checkInput env `ChargeLimit.ScalarMass.Priced true
+  checkInput env `ChargeLimit.ScalarMass.mean true
+  checkInput env `ChargeLimit.ScalarMass.cost true
 
 end ChargeLimitAudit

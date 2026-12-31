@@ -170,3 +170,7 @@ continuum construction remain distinct problems.
 
 The same comparison at mass $t^2$ gives [normalized estimates for
 the actual centered equations](CROSS.md), including charged projections.
+
+A [fixed-order alternative](SCALAR.md) replaces comparison at a
+positive mass by finitely many measured scalar powers in the
+original massless theory, including coincident insertions.

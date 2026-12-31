@@ -102,3 +102,7 @@ along a scaling path. See [`Minor.uniform` and `vanishes`](ChargeLimit/MinorStro
 The elementary absolute bound keeps the partition ratio explicit.
 It supplies neither a uniform normalization estimate nor the nonzero
 ordered limits required for the physical construction.
+
+The [scalar moment theorem](SCALAR.md) also gives an absolute
+bound after division by the massless vacuum using only finitely
+many signed massless observables.

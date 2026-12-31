@@ -139,6 +139,8 @@ import ChargeLimit.ForceWeak
 import ChargeLimit.CenterCharged
 import ChargeLimit.TailRange
 import ChargeLimit.CrossRows
+import ChargeLimit.ScalarBilinear
+import ChargeLimit.ScalarLetters
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

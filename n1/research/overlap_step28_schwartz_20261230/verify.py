@@ -558,6 +558,13 @@ INPUTS = (
     "ChargeLimit.Cross.linkCost",
     "ChargeLimit.Cross.spinCost",
     "ChargeLimit.Cross.loss",
+    "ChargeLimit.ScalarMass.Positive",
+    "ChargeLimit.ScalarMass.Balanced",
+    "ChargeLimit.ScalarMass.source",
+    "ChargeLimit.ScalarMass.moment",
+    "ChargeLimit.ScalarMass.Priced",
+    "ChargeLimit.ScalarMass.mean",
+    "ChargeLimit.ScalarMass.cost",
 )
 
 

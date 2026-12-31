@@ -31,6 +31,8 @@ and its rooted derivative in the [centered equations](CENTERED.md).
 They include the unrestricted sum over the second endpoint.
 [Normalized bounds](CROSS.md) retain the massless vacuum and
 allow arbitrary repeated sites in the external word.
+The [finite scalar moment theorem](SCALAR.md) controls normalized
+minors of fixed order using only the unperturbed massless theory.
 
 ## Equivalent input using the actual breaking
 
