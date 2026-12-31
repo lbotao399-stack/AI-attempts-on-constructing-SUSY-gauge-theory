@@ -6,11 +6,14 @@ DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py 
 given. All other modules (LatticeGap, LatticeDag, the packages with the proofs of the leaves, upstream's) are compiled again with
 `--trust=0`. Then the script checks that the conclusion of both theorems is `LatticeGap.Final`, that the open leaves are those of `open.txt`,
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
-`open.txt` lists the leaves of `FixedWords.final_of_open_seven`. At gluino mass 0, `FixedWords.final_of_massless_seven` drops
+`open.txt` lists the leaves of `RealSlopes.final_of_open_five`. At gluino mass 0, `RealSlopes.final_of_massless_five` drops
 `MassComparisonO` and takes only the clause `zero` of `ContactN`.
 `LatticeOpen/Selected.lean` compares these two statements and their weaker forms with `LatticeOpen.final_of_open` and
 `LatticeOpen.final_of_massless`. The estimates omit `growth` (#2368). The programme omits `rSquareHalf` (#2414)
-and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463).
+and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463). `Pointwise` replaces `PeriodicEstimate` (#2510),
+`Signal` replaces `TwistedPair` (#2528), and `PointFloor` replaces `ScalarShift` and `SmallBoxes` (#2545).
+`CouplingRate` and the data `Energy.Formulas` are gone, and `PartitionSize` replaces `PartitionBound` (#2558).
+`conditions.txt` lists the conditions of the older averaged roots. Those of the `RealSlopes` roots are the same without the four fields of `Formulas`.
 `Weaker.lean` and `Scalar.lean` compare their statements with the same older roots. They change only the estimates
 (`WeakEstimates`) or the scalar (`AveragedRenorm`), respectively. The conditions are listed for the averaged scalar.
 """
@@ -34,8 +37,13 @@ ORDERED = HERE.parent / "mass_gap_d01_ordered_mass_comparison_20261230"  # upstr
 SELECTION = HERE.parent / "overlap_energy_selection_20261231"  # upstream's: the choice of the couplings and periods without EnergyGrowth
 SQUARE = HERE.parent / "overlap_charge_square_20261231"  # upstream's: the charge square from the other leaves
 WORDS = HERE.parent / "overlap_fixed_words_20261231"  # upstream's: the bounds for one fixed word at a time, without FilledCellsO
-THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_seven equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
-LEFT = "FixedWords.final_of_open_seven FixedWords.final_of_massless_seven".split()
+TESTS = HERE.parent / "overlap_periodic_tests_20261231"  # upstream's: the bound on the small torus for one fixed word of tests
+MAGNETIC = HERE.parent / "overlap_magnetic_vacuum_20261231"  # upstream's: a signal in place of the pair bound
+PERIOD = HERE.parent / "overlap_first_period_20261231"  # upstream's: one lower bound for each retained period
+SLOPES = HERE.parent / "overlap_real_slopes_20261231"  # upstream's: only the real slopes of the bare coupling, without CouplingRate and Formulas
+FORMULAS = {"LatticeDag.Energy.Formulas." + x for x in ("W_hol", "W_eq", "F_def", "FP_def")}  # the conditions that the roots of SLOPES do not ask for
+THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_five shift_iff_bounds equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+LEFT = "RealSlopes.final_of_open_five RealSlopes.final_of_massless_five RealSlopes.final_of_open_averaged_five RealSlopes.final_of_massless_averaged_five".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -63,6 +71,10 @@ def sources(gap):
     files.update(("SlopeSelection." + p.stem, p) for p in (SELECTION / "SlopeSelection").glob("*.lean"))
     files.update(("ChargeSquare." + p.stem, p) for p in (SQUARE / "ChargeSquare").glob("*.lean"))
     files.update(("FixedWords." + p.stem, p) for p in (WORDS / "FixedWords").glob("*.lean"))
+    files.update(("PeriodicTests." + p.stem, p) for p in (TESTS / "PeriodicTests").glob("*.lean"))
+    files.update(("MagneticVacuum." + p.stem, p) for p in (MAGNETIC / "MagneticVacuum").glob("*.lean"))
+    files.update(("FirstPeriod." + p.stem, p) for p in (PERIOD / "FirstPeriod").glob("*.lean"))
+    files.update(("RealSlopes." + p.stem, p) for p in (SLOPES / "RealSlopes").glob("*.lean"))
     for root in (GAP, DAG, *PROOFS, HERE):
         for p in root.rglob("*.lean"):
             files.setdefault(".".join(p.relative_to(root).with_suffix("").parts), p)
@@ -84,7 +96,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
@@ -127,7 +139,7 @@ def main():
                     t.result()
                     print("compiled", tasks[t], flush=True)
                     graph.done(tasks.pop(t))
-        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Selected\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Scalar\nimport LatticeOpen.Conditions\n#open_leaves\n#open_leaves_left\n#conditions\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS) + "".join(f"#print axioms {t}\n" for t in LEFT))
+        (stage / "Check.lean").write_text("import LatticeOpen.Count\nimport LatticeOpen.Weaker\nimport LatticeOpen.Selected\nimport LatticeOpen.Strict\nimport LatticeOpen.Choices\nimport LatticeOpen.Scalar\nimport LatticeOpen.Conditions\nimport LatticeOpen.ConditionsLeft\n#open_leaves\n#open_leaves_left\n#conditions\n#conditions_left\n" + "".join(f"#print axioms LatticeOpen.{t}\n" for t in THEOREMS) + "".join(f"#print axioms {t}\n" for t in LEFT))
         code, out = got.run([lean, "-j1", "--trust=0", "Check.lean"], stage, env)
         got.ensure(code == 0, out)
         found = [x.split() for x in re.findall(r"\bleft ((?:family|programme) \S+)", out)]
@@ -135,8 +147,11 @@ def main():
         zero = re.findall(r"\bleft massless (\S+)", out)
         want = [x for g, x in leaves if g == "programme" and x not in ("massComparison", "contact")] + ["contactZero"]
         got.ensure(zero == want, f"the open leaves at gluino mass 0: {zero}")
-        inside, listed = set(re.findall(r"\bcondition (\S+)", out)), {x for _, x in conditions}
+        inside, listed = set(re.findall(r"(?<!left )\bcondition (\S+)", out)), {x for _, x in conditions}
         got.ensure(inside == listed, f"the conditions inside the data types differ from conditions.txt: {inside ^ listed}")
+        left = set(re.findall(r"\bleft condition (\S+)", out))
+        got.ensure(FORMULAS <= inside and left == inside - FORMULAS, f"the conditions of the RealSlopes roots are not those of conditions.txt without Formulas: {left ^ (inside - FORMULAS)}")
+        conditions = [x for x in conditions if x[1] in left]
         lists = re.findall(r"depends on axioms: \[([^\]]*)\]", out)
         got.ensure(len(lists) + out.count("does not depend on any axioms") == len(THEOREMS + LEFT), out)
         used = {x.strip() for y in lists for x in y.split(",")}
