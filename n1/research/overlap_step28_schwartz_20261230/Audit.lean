@@ -345,6 +345,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Smeared.atPoint_split
 #check ChargeLimit.Heat.Smeared.resmear
 #check ChargeLimit.Heat.Smeared.atPoint_unique
+#check ChargeLimit.Heat.Rows.chain_heat
+#check ChargeLimit.Heat.Rows.kernel_bound
+#check ChargeLimit.Heat.integral_split
+#check ChargeLimit.Heat.timed_integral
+#check ChargeLimit.Heat.Rows.euclidean_value
+#check ChargeLimit.Heat.Rows.clock_integral
+#check ChargeLimit.Heat.BoxReads.all
+#check ChargeLimit.Heat.reads_iff
+#check ChargeLimit.Heat.Reads.table
+#check ChargeLimit.Heat.Reads.envelope
+#check ChargeLimit.Heat.Reads.sampled
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -673,6 +684,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Smeared.atPoint_split
 #print axioms ChargeLimit.Heat.Smeared.resmear
 #print axioms ChargeLimit.Heat.Smeared.atPoint_unique
+#print axioms ChargeLimit.Heat.Rows.chain_heat
+#print axioms ChargeLimit.Heat.Rows.kernel_bound
+#print axioms ChargeLimit.Heat.integral_split
+#print axioms ChargeLimit.Heat.timed_integral
+#print axioms ChargeLimit.Heat.Rows.euclidean_value
+#print axioms ChargeLimit.Heat.Rows.clock_integral
+#print axioms ChargeLimit.Heat.BoxReads.all
+#print axioms ChargeLimit.Heat.reads_iff
+#print axioms ChargeLimit.Heat.Reads.table
+#print axioms ChargeLimit.Heat.Reads.envelope
+#print axioms ChargeLimit.Heat.Reads.sampled
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -834,5 +856,8 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Flow true
   checkInput env `ChargeLimit.Heat.LocalBound true
   checkInput env `ChargeLimit.Heat.Smeared true
+  checkInput env `ChargeLimit.Heat.Ends true
+  checkInput env `ChargeLimit.Heat.Ends.Fixed true
+  checkInput env `ChargeLimit.Heat.Reads true
 
 end ChargeLimitAudit
