@@ -1,0 +1,27 @@
+# Actual author bare hidden phase is a real sign on the genuine charge-covariant SU2 guard
+
+This strengthens the previous author bare sea-line/vacuum magnitude reduction by using actual author charge conjugation and gauge covariance, NOT by assuming a positive vacuum. Exact upstream author Spire/Jot polarT/polar_val/xtra, Scroll/Loma.stir, Scroll/Hud.Shape, Scroll/Chalk.cloneSX, Spire/Elys.change_g, Spire/Stand.tickR, Spire/Quartz.arum_self/arum_globe/arum_scale, Hive/Hen.honey_x, Girt/East.mastC, and actual original author chosen Pearl/Stamped/phase-domain receipts as required by these theorems. Restrict to the true admitted author bare guard on which these exact laws hold.
+
+## 1. Actual charge transform is a constant raw SU2 gauge transform
+
+In the fundamental author group E=SU2, take the genuine group element J_c with matrix [[0,1],[-1,0]] (real unitary determinant 1). For every actual SU2 g=[[a,b],[-bar b,bar a]], direct multiplication gives J_c g J_c^{-1}=bar g. Author Spire/Jot polarT true satisfies fund(polarT true g)=cc(fund g), and fund is injective. Thus true polarT true equals conjugation by this fixed J_c on E. Author xtra true has this exact lens. Take Shape=(signed identity, translation 0); Scroll/Loma.stir is simply the pointwise polarT of every actual raw positive link. This equals the literal raw gauge transform with constant gauge function J_c at every raw site, including all hidden and retained coordinates. No connection or interpolation of raw fields is used.
+
+Author Scroll/Chalk.cloneSX gives actual JetS signed identity true false spinJ; hence Spire/Elys.change_g on its genuine admitted guard and phase chart states
+  C_F(changeM(U)) = changeM(stir(xtra true,id,U))
+where C_F=arum(prepU(id,spinJ,xtra true), true,false, mateK) is the fixed same author anti-linear Fock lift. The true reference tickA intertwiner is Spire/Stand.tickR. By Spire/Quartz.arum_scale (true,false yields complex conjugation) and arum_globe/arum_self using actual Sea(tickA,mateK), C_F is antiunitary and C_F mateK=mateK. It is independent of U, not a field-dependent sign choice.
+
+Exact author Hive/Hen.honey_x gives gauge covariance for the same changeM on this true admitted guard. Applied to the constant J_c raw gauge function it gives
+  changeM(stir(...,U)) = G_F changeM(U),
+where G_F=effectK(tradew(constant J_c)) is the fixed author unitary Fock gauge action. Girt/East.mastC gives G_F mateK=mateK. These source hypotheses are those of the actual chosen author Pearl/Stamped/phase construction; do not apply them to an arbitrary off-guard field.
+
+Thus the fixed antiunitary A_F=G_F^{-1} C_F preserves mateK and satisfies A_F changeM(U)=changeM(U) for EVERY genuine contributing raw U on this admitted charge/gauge-covariant bare domain. The author bare gauge scalar is real as well. In particular
+  〈mateK,changeM(U)〉=conj〈mateK,changeM(U)〉
+using the antiunitary inner identity and its preservation of both vectors. This proves **reality** of the actual author's own vacuum scalar on that domain, without declaring its sign or using the original U02 Pf positivity to fix the author phase.
+
+## 2. At fixed retained field, hidden relative phase is ±1, including exact zero vacuum sectors
+
+Previous exact literal author dome_kernel/babyM proves P(V) depends only actual Cube.links V, and sea_g/Sea.scalar gives each normalized changeM(U) a vector in the same rank-one occupied line over this P(V). Take two genuine admitted raw U,U' in a common retained fiber (same V). Write changeM(U')=c changeM(U), |c|=1. Both vectors are fixed by the SAME A_F just constructed, which is anti-linear. Therefore c changeM(U)=bar c changeM(U), so c=bar c (unit sea nonzero), hence c∈{+1,−1}. This does not require either vacuum overlap nonzero. It is stronger than arbitrary hidden phase but still does not prove the sign constant on all fibers. If the genuine guarded fiber is path connected and changeM continuous there as actual phase construction shows, c is continuous with discrete values, hence fixed on that component. The true raw guard fiber need not be connected from the existing theorem; no global connection of rank-changing sectors or raw fields is assumed.
+
+At W_original(V)>0 the previous exact vacuum magnitude identity fixes a unique choice of unit sea with real positive vacuum overlap. The author's actual beam then equals ±W_original(V). The effective hidden scalar after integrating original raw gauge positive factor is a **real signed** scalar c_V with |c_V|≤a_g(V), not necessarily ≥0. It may cancel if distinct genuine hidden components have different signs. At W_original=0 the vacuum vanishes but same-line relative sign controls all retained linear words at that V; no normalized per-configuration Pf division. An overall sign between author and original phase conventions is not fixed by the spectral operator reindex.
+
+If one proves sign + on every genuine admissible raw component relative to the chosen old physical oriented wedge (e.g. a true phase-continuity/connectedness argument with fixed sign witness, including rank/zero boundaries), the phase marginal would collapse to the actual positive raw gauge marginal a_g(V), but its value still differs from original Wilson/smooth-collar and the strict support obstruction remains. Existing author's pressure/target work uses scalar phase selection at a different level; it cannot automatically replace this bare pointwise sign. This is a concrete reduction of the bare phase obstacle, not a new global positivity theorem or U03/U04 gate. No native replay.
