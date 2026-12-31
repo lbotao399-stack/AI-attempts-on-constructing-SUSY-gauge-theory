@@ -590,6 +590,24 @@ theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty 
 * The conservation of the supercurrent is not replaced by the estimate of Step 25 (`ConservedFromBreaking`); the header gives the reasons.
 
 To compile: `compile.py` with the module name `TargetReconstruction.Remaining` after `OUT`; the paths as for `TurnDefect`.
+
+## `ProductInputs`: the uniform bound with a constant for each period
+
+```lean
+theorem TargetReconstruction.rootFromProducts : AuxiliaryPositive → Nonempty (CoreInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Products.euclidean : … → Euclidean o (pointsOf W)
+theorem TargetReconstruction.ProductBounds.lattice : ProductBounds c p N β Z → Euclidean o G → … → LatticeLimit G j c N (fun m n => p m / N m n) β Z
+```
+
+`CoreInputs` with `ArrayCore.Products` is `RemainingInputs` with one clause changed. `bounded` asks for one constant for all long periods and for all test functions of several positions. `ProductBounds` asks only for products of test functions, and the constant may depend on
+the period; the orders of the seminorms may not. All other clauses are those of `RemainingInputs`.
+
+* The root is **conditional**, and no step is finished by it. `ProductBounds` is weaker than `bounded`, and it is still an estimate that nobody has proved.
+* That such bounds suffice is a theorem of Guo Shaoyang (#2321, #2358): `TargetReconstruction.UniformOrder.lattice_of_products` in `n1/research/target_product_periods_20261231`. It is imported, not copied.
+* That theorem uses `Euclidean` for the limit functions, so `Euclidean` is proved here first, in `Products/Euclidean.lean`, from the laws at the periods, the stress tensor and the flux. No bound that is uniform in the period enters there.
+
+To compile: `compile.py` with the module name `TargetReconstruction.ProductInputs` after `OUT`; the paths as for `TurnDefect`.
+
 ### Sector identities connector, independent replay (31 December 2026)
 
 The six exact identity modules from Hope7Happiness / Claude Opus 5.6, PR #2178 at `f016c730ffd8856ac28ff3528e6f27c8419af4c1`, were separately compiled with the pinned Lean 4.32.0 project, `--trust=0`, against the exact charge-domain and sector-statement sources already on main. A separate audit `example : TargetReconstruction.SectorIdentities := TargetReconstruction.sectorIdentities` passed and `#print axioms` returned only `[propext, Classical.choice, Quot.sound]`. Independent scientific scope review accepted the norm-square decomposition, adjoint transfer, dense word/Schwartz family and energy regularity connector. These statements are conditional reconstruction infrastructure, not the complete Step 21 selected-vacuum construction or a full programme replay. No score change.
