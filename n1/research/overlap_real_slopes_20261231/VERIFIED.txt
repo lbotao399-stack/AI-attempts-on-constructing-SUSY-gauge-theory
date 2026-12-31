@@ -1,0 +1,55 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+checked RealSlopes.Data 5
+checked RealSlopes.Secants 1
+checked RealSlopes.Five 3
+checked RealSlopes.Density 2
+checked RealSlopes.Blends 6
+checked RealSlopes.Finite 2
+checked RealSlopes.Pair 1
+checked RealSlopes.Shift 2
+checked RealSlopes.Band 2
+checked RealSlopes.Bare 4
+checked RealSlopes.Second 3
+checked RealSlopes.Chain 2
+checked RealSlopes.Uniform 1
+checked RealSlopes.Model 1
+checked RealSlopes.Moments 5
+checked RealSlopes.Diagonal 1
+checked RealSlopes.Convex 3
+checked RealSlopes.Transfer 5
+checked RealSlopes.Regular 2
+checked RealSlopes.Separation 2
+checked RealSlopes.Reading 1
+checked RealSlopes.Values 3
+checked RealSlopes.Speed 3
+checked RealSlopes.Bounded 3
+checked RealSlopes.Sign 1
+checked RealSlopes.Both 5
+checked RealSlopes.Mean 3
+checked RealSlopes.Common 2
+checked RealSlopes.Choice 1
+checked RealSlopes.Existence 4
+checked RealSlopes.Final 4
+PASS 83 individual and joint reports
+leaves massless: 25 -> 24, removed coupling, bound replaced with size
+leaves programme: 26 -> 25, removed coupling, bound replaced with size
+PASS CouplingRate removed, PartitionSize replaces PartitionBound. Other projections agree.
+averaged data zero: 72 -> 68
+direct data zero: 73 -> 69
+averaged data open: 68 -> 64
+direct data open: 69 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+choice dependency check passed, 48909 constants
+separation dependency check passed, 41143 constants
+supplier dependency check passed, 46780 constants
+construction dependency check passed, 81068 constants
+final dependency check passed, 94770 constants
+kernel input 83 roots, 94950 constants
+kernel accepted 83 roots, axioms #[propext, Classical.choice, Quot.sound]
