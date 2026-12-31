@@ -1,18 +1,18 @@
 import LatticeOpen.Selected
 
-/-! Prints the conditions inside the data types of the present theorems with the averaged scalar, `TraceSpin.final_of_open_averaged_triple` and `TraceSpin.final_of_massless_averaged_triple`
-(#2651, #2691 and #2732, GPT-6.3 Astra, operator Guo Shaoyang). The walk is that of `Conditions.lean`, which does the same for the older theorems. That file and `conditions.txt` stay as they are, since other packages
+/-! Prints the conditions inside the data types of the present theorems with the averaged scalar, `AxialCurrent.final_of_open_averaged_dotted` and `AxialCurrent.final_of_massless_averaged_dotted`
+(#2651, #2691, #2732 and #2746, GPT-6.3 Astra, operator Guo Shaoyang). The walk is that of `Conditions.lean`, which does the same for the older theorems. That file and `conditions.txt` stay as they are, since other packages
 compare their sources with them. `verify.py` checks that the present list is the older one without the four fields of `Energy.Formulas`. -/
 
 open Lean Elab Command Meta in
 elab "#conditions_left" : command => do
   let env ← getEnv
-  let skip : List Name := [``LatticeGap.Final, ``PressureRatio.PressureFive, ``TraceSpin.TripleData, ``TraceSpin.TripleOpen, ``TraceSpin.TripleZero,
+  let skip : List Name := [``LatticeGap.Final, ``PressureRatio.PressureFive, ``AxialCurrent.DottedData, ``AxialCurrent.DottedOpen, ``AxialCurrent.DottedZero,
     ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
-  let own (c : Name) : Bool := [`LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon, `RealSlopes, `VacuumShare, `PressureRatio, `SparseRunning, `ChargedWave, `MassScalar, `TraceSpin, `TrialShift, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `ChargeSquare, `PeriodicTests, `FixedWords].contains c.getRoot && !skip.contains c
+  let own (c : Name) : Bool := [`LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon, `RealSlopes, `VacuumShare, `PressureRatio, `SparseRunning, `ChargedWave, `MassScalar, `TraceSpin, `LatticeSymm, `AxialCurrent, `TrialShift, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `ChargeSquare, `PeriodicTests, `FixedWords].contains c.getRoot && !skip.contains c
   let mut todo : Array Name := #[]
   let mut names : Array Name := #[]
-  for thm in [``TraceSpin.final_of_open_averaged_triple, ``TraceSpin.final_of_massless_averaged_triple] do
+  for thm in [``AxialCurrent.final_of_open_averaged_dotted, ``AxialCurrent.final_of_massless_averaged_dotted] do
     let type := (← getConstInfo thm).type
     todo := todo ++ type.getUsedConstants
     -- hypotheses of the theorem that are propositions and no structure, without `est` (the five leaves of `PressureRatio.FiveAt`) and `rest`, which contain the leaves
@@ -21,7 +21,7 @@ elab "#conditions_left" : command => do
       let plain := match t.getAppFn.constName? with
         | some s => !isStructure env s
         | none => true
-      let leaves := t.getUsedConstants.any fun c => c == ``PressureRatio.PressureFive || c == ``TraceSpin.TripleOpen || c == ``TraceSpin.TripleZero
+      let leaves := t.getUsedConstants.any fun c => c == ``PressureRatio.PressureFive || c == ``AxialCurrent.DottedOpen || c == ``AxialCurrent.DottedZero
       if plain && !leaves && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
   let mut seen : NameSet := {}
   while h : 0 < todo.size do

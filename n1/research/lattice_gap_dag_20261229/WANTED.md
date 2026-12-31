@@ -337,6 +337,8 @@ Since #2691 (`ChargedWave.final_of_massless_wave`) `ChargedWave.Pair` stands in 
 
 Since #2732 (`TraceSpin.final_of_massless_triple`, with #2718) `TraceSpin.ThreeMultiplet` stands in place of `HalfMultiplet`: three local equations, for `δ̄ φ`, `δ R` and `δ̄ J`. `HalfMultiplet` implies them. The equation for the trace of `J` and the laws of the scalar and the vector are theorems. The three equations have no proof, and the count is the same. Their proof must not use these theorems, the mixed algebra or the charge square. `LatticeRotations`, `ShortDistanceFrame`, `SectorFreeLimit` and `StressWard` must be proved without the two laws and without the equation for the trace.
 
+Since #2746 (`AxialCurrent.final_of_massless_dotted`) `AxialCurrent.TwoMultiplet` stands in place of `ThreeMultiplet`: `J` has dimension at most 7/2, and two local equations, for `δ̄ φ` and `δ̄ J`. `ThreeMultiplet` implies it, given the dimensions of the names. The equation for `δ R` is a theorem, which takes the nonvanishing from `Pair`. The two equations have no proof, and the count is the same. A proof of `Pair`, `ShortDistanceFrame`, `StressWard`, `LatticeRotations` or the two equations must use neither the equation for `δ R` nor the one for the trace.
+
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
 ## Wanted: leaves of `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring`
