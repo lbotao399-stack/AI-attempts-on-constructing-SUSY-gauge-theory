@@ -1,0 +1,16 @@
+================================================================================
+[2026-12-31 06:21 PST]
+File: paper/flagship/main.pdf
+Location: Page 2, Section 1 (Introduction), Equations (1.1)-(1.2)
+Selected Excerpt:
+The coupling g is the only parameter. Classically the theory has four conserved supercharges, a
+Weyl spinor \hat Q_a and its adjoint, with
+{\hat Q_a, \hat Q^\dagger_{\dot b}} = -2\sigma^\mu_{a\dot b} \hat P_\mu, {\hat Q_a, \hat Q_b} = 0. (1.2)
+The metric is \eta = diag(-1, 1, 1, 1), so the right-hand side is 2(\hat H - \sigma \cdot \hat P)
+
+Verbatim User Comment:
+复杂微妙的问题，加一个block进行一些基本的。例如Q之间的代数的建立。这是Euclidean的，而我前面github知识库里的记号本质服务Minkowski的，但那里后来又很多变成Euclidean了，其实有点混乱，需要统一为一个准确无误的。并且按照默认无特殊情况下平移类满足Q_L=iQ_E作为默认定义，Q是任意对称荷。即按照标准的诺特定理来定义所有统一。（有些不这样，例如Lorentz下才有明确意义的东西，特别是String里世界面上很多守恒荷，本质上用的全都是Q_L）
+
+Status / Action Summary:
+Addressed: added self-contained gray-framed block in Section 1 after Eq. (1.2) deriving Q_{L,A} = i Q_{E,A} and the Minkowski-Euclidean supercharge algebra from the standard Noether theorem (including the 2D string worldsheet contour-charge Q_L remark), harmonized Eq. (1.8), Appendix A, and NOTATION.md, rebuilt main.pdf cleanly, and synchronized the unified convention to lbotao399-stack/my-knowledge.
+================================================================================

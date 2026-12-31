@@ -10,6 +10,22 @@ The coupling $g$ is the only parameter. Classically the theory has four conserve
 \end{equation}
 The metric is $\eta=\mathrm{diag}(-1,1,1,1)$, so the right-hand side is $2(\hH-\bm\sigma\cdot\hat{\mathbf P})$.
 
+\begin{convblock}{Noether charges and the supercharge algebra across signatures}
+Equation~\eqref{eq:intro-action} is the Euclidean action $S_E=\Scl$ entering the path-integral weight $\ee^{-S_E}$, whereas~\eqref{eq:intro-algebra} is the operator algebra on the Minkowski Hilbert space $\cH$ associated with $\ee^{\ii S_L}$. Along the path-integral Wick contour $x_L^0=-\ii\tau$ ($\dd x_L^0=-\ii\,\dd\tau$, $\partial_{L0}=\ii\partial_\tau$), matching $\ee^{\ii S_L}=\ee^{-S_E}$ gives $S_E=-\ii S_L$. For any continuous symmetry $\delta_\epsilon\Phi=\epsilon^A(x)\,\delta_A\Phi$, the standard Noether theorem defines the conserved currents and spatial-slice charges in both signatures by the same variational relation,
+\begin{equation}\label{eq:intro-noether}
+ \delta_\epsilon S_L=-\int\dd x_L^0\,\dd^3x\,(\partial_\mu^L\epsilon^A)\,j_{L,A}^\mu,\qquad
+ \delta_\epsilon S_E=-\int\dd\tau\,\dd^3x\,(\partial_\mu^E\epsilon^A)\,j_{E,A}^\mu,\qquad
+ \hQ_{L,A}=\ii\,\hQ_{E,A},
+\end{equation}
+where $\hQ_{L,A}=\int\dd^3x\,j_{L,A}^0$ and $\hQ_{E,A}=\int\dd^3x\,j_{E,A}^0$, because $(\partial_{L0}\epsilon^A)\,\dd x_L^0=(\partial_\tau\epsilon^A)\,\dd\tau$ while $\delta_\epsilon S_E=-\ii\,\delta_\epsilon S_L$ gives $j_{L,A}^0=\ii\,j_{E,A}^0$ and $j_{L,A}^k=-j_{E,A}^k$. Changing variables in $\int\mathcal D\Phi\,\ee^{-S_E}O$ yields the Euclidean surface-flux Ward identity without $\ii$, namely $[\hQ_{E,A},\widehat O\}=\delta_A\widehat O$, which under the default Noether relation $\hQ_{L,A}=\ii\,\hQ_{E,A}$ becomes $[\hQ_{L,A},\widehat O\}=\ii\,\delta_A\widehat O$ in real time.
+
+In the Osterwalder--Schrader reconstruction~\cite{OS} (Sections~\ref{sec:minkowski}--\ref{sec:algebra}), positive-time words $[E]$ ordered at $0<\tau_1<\dots<\tau_n$ from left to right represent the forward-tube boundary value $x_j^0=+\ii\tau_j$, so the Euclidean translation fluxes $\hP_{E,\nu}[E]=[\partial_\nu E]$ act as $\hP_{E,0}=-\hH$ and $\hP_{E,k}=-\ii\hP_k$: thus $\hP_k=\ii\,\hP_{E,k}$ directly for spatial translations $\delta_k=\partial_k$, whereas $\ii\,\hP_{E,\nu}=(-\ii\hH,\hat{\mathbf P})_\nu=(\ii\hP_0,\hat{\mathbf P})_\nu$ carries the extra Wick factor $\ii$ on the time component ($\hP_0=-\hH$). Normalizing the continuum supercurrent $J_{\mu a}$ directly to the Lorentzian-normalized shell flux $\q_a=\ii\,\hQ_{E,a}$ so that $\hQ_a[E]=[\q_aE]$, the raw Euclidean Noether bracket $\{\hQ_{E,a},\widehat{\bar Q}_{E,\dot b}\}=+2\ii\sum_\nu(\sigma_E^\nu)_{a\dot b}\hP_{E,\nu}$ acquires $(\ii)^2=-1$ and gives
+\[
+ \{\hQ_a,\hQ_{\dot b}^\dagger\}[E]=\{\q_a,\qb_{\dot b}\}[E]=-2\ii\sum_\nu(\sigma_E^\nu)_{a\dot b}\hP_{E,\nu}[E]=-2\sum_\nu(\sigma_E^\nu)_{a\dot b}(\ii\hP_{E,\nu})[E]=-2\sigma^\mu_{a\dot b}\hP_\mu[E]
+\]
+with $(\sigma_E^\nu)_{a\dot b}=(-\ii\mathbf 1_2,\bm\sigma)_{a\dot b}$ and $\sigma^\mu_{a\dot b}=(\mathbf 1_2,\bm\sigma)_{a\dot b}$~\cite{wb,srednicki}, recovering~\eqref{eq:intro-algebra} when the vacuum energy density vanishes. (Symmetry charges defined directly with Lorentzian or contour normalization, such as two-dimensional worldsheet charges $\oint\frac{\dd z}{2\pi\ii}j_z(z)=\ii Q_E=Q_L$ whose contour factor $1/\ii$ already absorbs $\ii$, denote $Q_L$ from the outset.)
+\end{convblock}
+
 Most of what is known about the quantum theory follows from supersymmetry: the vacuum energy vanishes, the condensate of the gluino is constrained by holomorphy, and the anomalies of the supercurrent, the axial current and the trace of the stress tensor lie in one multiplet~\cite{fz,vy,witten}. These arguments assume that the quantum theory exists and that its regulator does not spoil the algebra. In this paper we construct the theory. We start from finite-dimensional integrals on a lattice, take the limit of vanishing lattice spacing and infinite volume, and obtain a Hilbert space with local fields, a unitary representation of the Poincar\'e group, and supercharges that satisfy \eqref{eq:intro-algebra} and annihilate the vacuum.
 
 \subsubsection*{Supersymmetry and the renormalization group}
@@ -85,9 +101,9 @@ On the lattice the Schwinger--Dyson equations are exact, because the integral ov
 \end{equation}
 which is zero unless $F$ contains the field at the point $x$. The identities for translations, rotations, chiral rotations and supersymmetry are combinations of such equations. What is not immediate is their limit, because the terms on the right-hand side are products of fields at one point and need their own renormalization. We define all products of local fields at coinciding points so that the identities hold there too. For the supercurrent this gives
 \begin{equation}\label{eq:intro-ward}
- \Bigl\langle \oint_{\Sigma}\dd\sigma^\mu J_\mu\ O_1(x_1)\cdots O_n(x_n)\Bigr\rangle=\sum_{x_i\text{ inside }\Sigma}\pm\,\bigl\langle O_1(x_1)\cdots(\hQ\, O_i)(x_i)\cdots O_n(x_n)\bigr\rangle ,
+ \Bigl\langle \oint_{\Sigma}\dd\sigma^\mu J_\mu\ O_1(x_1)\cdots O_n(x_n)\Bigr\rangle=\sum_{x_i\text{ inside }\Sigma}\pm\,\bigl\langle O_1(x_1)\cdots(\q\, O_i)(x_i)\cdots O_n(x_n)\bigr\rangle ,
 \end{equation}
-where $\hQ\,O_i$ is again a local field. Equation \eqref{eq:intro-ward} is the Euclidean form of the action of the charge. It comes before the Hilbert space and is used to construct the charges on it.
+where $\q\,O_i$ is again a local field. Equation \eqref{eq:intro-ward} is the Euclidean form of the action of the charge. It comes before the Hilbert space and is used to construct the charges $\hQ_a$ on it.
 
 \subsubsection*{The energy of the vacuum}
 

@@ -16,7 +16,8 @@ Every section uses these symbols and no others for the same things. Macros are i
 | ∇_μ = ∂_μ - i A_μ^A ρ(t_A) | covariant derivative; the action carries 1/g² |
 | F_{μν}^A | curvature |
 | S_cl = (1/g²)∫ (1/4 F^A_{μν}F^A_{μν} + 1/2 λ̄^A γ^μ ∇_μ λ^A) | Euclidean action, weight e^{-S} |
-| Q̂_a, Q̂†_ȧ, P̂_μ | charges on states; {Q̂_a, Q̂†_ḃ} = -2σ^μ_{aḃ} P̂_μ, P̂^0 = -P̂_0 = Ĥ ≥ 0 |
+| Q̂_{L,A} = i Q̂_{E,A} | default Noether charge relation from δ_ε S = -∫(∂_μ ε^A) j_A^μ under S_E = -i S_L (contour charges ∮ dz/(2πi) j_z = i Q_E = Q_L already carry Q_L) |
+| Q̂_a, Q̂†_ȧ, P̂_μ | Hilbert-space charges; {Q̂_a, Q̂†_ḃ} = -2σ^μ_{aḃ} P̂_μ, P̂^0 = -P̂_0 = Ĥ ≥ 0 |
 
 ## Lattice and scales
 
@@ -50,6 +51,6 @@ Every section uses these symbols and no others for the same things. Macros are i
 | O(V;f) | renormalized field of the polynomial V smeared with f |
 | Θ_{μν} | stress tensor; e vacuum energy density |
 | 𝖲_{μα} (S), 𝖳_{μα} (T) | the two lattice currents σ·F γ_μ λ and its partner; J_{μα} the conserved supercurrent |
-| 𝗊_a, 𝗊̄_ȧ | flux of the current through a closed surface (Euclidean action of the charge) |
+| 𝗊_a = i Q̂_{E,a}, 𝗊̄_ȧ | Lorentzian-normalized flux of the supercurrent through a closed surface (Q̂_a[E] = [𝗊_a E]) |
 | ensemble A, ensemble P | antiperiodic gluino; periodic with colour seams |
 | ℋ, Ω, 𝒟_∞ | Hilbert space, vacuum, common domain |

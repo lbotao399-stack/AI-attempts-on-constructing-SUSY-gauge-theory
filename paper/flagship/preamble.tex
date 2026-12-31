@@ -36,6 +36,11 @@
 \newtheorem{remark}[theorem]{Remark}
 \tcolorboxenvironment{proof}{breakable,enhanced,colback=white,colframe=black!28,boxrule=0.4pt,arc=1pt,
   left=5pt,right=5pt,top=3pt,bottom=3pt,before skip=6pt,after skip=8pt,parbox=false}
+\newtcolorbox{convblock}[1]{breakable,enhanced,colback=white,colframe=black!28,boxrule=0.4pt,arc=1pt,
+  left=5pt,right=5pt,top=4pt,bottom=4pt,before skip=6pt,after skip=8pt,parbox=false,
+  fonttitle=\bfseries,coltitle=black,colbacktitle=white,
+  boxed title style={empty,boxrule=0pt,interior empty,left=0pt,right=0pt,top=0pt,bottom=0pt},
+  attach title to upper={.\enspace},title={#1}}
 
 % ---- links to complete proofs ----
 \newcommand{\repobase}{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/}
