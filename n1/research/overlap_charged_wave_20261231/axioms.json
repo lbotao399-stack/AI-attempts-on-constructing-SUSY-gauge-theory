@@ -1,0 +1,545 @@
+{
+  "ChargedWave.Along.and": [
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.Along.mono": [
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.WaveZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.achieve_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.achieve_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.after_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.beat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.block_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.blocks_menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.bounds_of_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.charge_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.coeff_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.comparison_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.comparison_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.direction_charges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.drift_of_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.drift_of_positive_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.eligible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.enough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.even_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.exact_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.example_mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.example_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.exclude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.existence_of_massless_averaged_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.existence_of_massless_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.existence_of_open_averaged_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.existence_of_open_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.exp_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.final_of_massless_averaged_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.final_of_massless_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.final_of_open_averaged_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.final_of_open_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.finite_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.floor_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.from_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.from_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.from_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.inv_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.lambda": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.limit_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.log_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.lower_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.lower_lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.measured_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.measured_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.menu_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.minus_prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.minus_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.modulus_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.native_of_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.near_of_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.no_margin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.no_relative_odd_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.odd_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.open_of_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.orderedForm_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.ordered_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.pair_of_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.pair_of_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.pair_of_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.plus_prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.plus_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.positive_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.price_windows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.priced_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.re_and_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.real_evaluation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.recover_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.rewrite_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sample_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sample_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.scalar_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.single_of_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.single_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.source_native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.source_of_transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.source_tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sum_forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sum_large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sum_of_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sum_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.sum_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.three_errors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.threshold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.total_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.transfer_native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.update_fst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.update_snd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.upper_lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.visible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargedWave.zero_of_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
