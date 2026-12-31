@@ -1,0 +1,3 @@
+# Actual first owner cardinalities and successive hybrid region record
+
+Source-only mathematical registration, independently checked by Cold2 (owner counts) and author (region comparison). Actual six physical rows use registered site/face/complement types and owner anchors, no 16 extra hard parity for midpoint complement; actual regional P1/P0 are successive hybrid fields, one shared time simplex, complete two signed CAR ad chains, chosen coefficient before triangle, and P4 only on the full regional word. Complete native parent/owner reindex, physical label and hCost binding, and full feasible assignment estimate still separate. No assessment change.
