@@ -88,6 +88,14 @@ open ChargeLimit.Physical
 #check ChargeLimit.Free.LatticeComparison.estimates
 #check ChargeLimit.Free.construct
 #check ChargeLimit.Free.construct_mean
+#check ChargeLimit.Ordered.Regulators.counted_iff
+#check ChargeLimit.Ordered.Regulators.bounds_iff
+#check ChargeLimit.Ordered.Regulators.SampleBounds.extract
+#check ChargeLimit.Ordered.LocalFamily.samples_iff
+#check ChargeLimit.Ordered.counted_signed_iff
+#check ChargeLimit.Ordered.sampled_criterion
+#check ChargeLimit.Free.construct_samples
+#check ChargeLimit.Free.construct_subsequence
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -159,6 +167,14 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Free.LatticeComparison.estimates
 #print axioms ChargeLimit.Free.construct
 #print axioms ChargeLimit.Free.construct_mean
+#print axioms ChargeLimit.Ordered.Regulators.counted_iff
+#print axioms ChargeLimit.Ordered.Regulators.bounds_iff
+#print axioms ChargeLimit.Ordered.Regulators.SampleBounds.extract
+#print axioms ChargeLimit.Ordered.LocalFamily.samples_iff
+#print axioms ChargeLimit.Ordered.counted_signed_iff
+#print axioms ChargeLimit.Ordered.sampled_criterion
+#print axioms ChargeLimit.Free.construct_samples
+#print axioms ChargeLimit.Free.construct_subsequence
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -248,5 +264,9 @@ run_cmd do
   checkInput env `ChargeLimit.Free.Comparison true
   checkInput env `ChargeLimit.Free.LatticeComparison true
   checkInput env `ChargeLimit.Free.LatticeShort true
+  checkInput env `ChargeLimit.Ordered.Regulators.CountedLimit true
+  checkInput env `ChargeLimit.Ordered.CountedSigned true
+  checkInput env `ChargeLimit.Ordered.SampledConstruction true
+  checkInput env `ChargeLimit.Free.ClusterTests true
 
 end ChargeLimitAudit

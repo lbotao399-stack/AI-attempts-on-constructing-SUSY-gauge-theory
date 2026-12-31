@@ -271,3 +271,53 @@ reference labels and the lattice comparisons must be proved on the same
 trajectory. [Free.construct](ChargeLimit/LatticeShort.lean) combines them
 with the finite-rank limit and common Ward fit. [Free.construct_mean](ChargeLimit/LatticeShort.lean)
 uses an arbitrary Wightman law and zero mean defect instead.
+
+## Signed compactness and countably many observations
+
+At each order $k$, [ChamberCover](ChargeLimit/ChamberCover.lean)
+exhausts the strict time chamber by compact sets $K_{kn}$. Each ordered
+test belongs to the closed Schwartz subspace supported in some $K_{kn}$.
+The compact set stays fixed during the approximation of that test. There
+is a [dense sequence](ChargeLimit/ChamberDense.lean) $f_i$ in each such
+subspace. These choices are independent of the cutoff, sector measure,
+coefficients and labels. They are classical existence statements.
+
+For a fixed order, label tuple and compact set let $F_m$ be the [finite
+signed lattice sum](ChargeLimit/LatticeLinear.lean) at index $m$. For
+a finite list $J$ of Schwartz seminorm indices put
+$B(f)=M\sum_{j\in J} p_j(f)$, with $M$ a natural number. Then
+
+* pointwise boundedness of the $F_m$ on all ordered tests is equivalent
+  to the existence on each such subspace of a $B$ bounding $|F_m(f_i)|$
+  for **all** $i,m$,
+* Cauchy convergence on all ordered tests is equivalent to these bounds
+  and Cauchy convergence at each sample,
+* the bounds alone, with the regulator scaling assumptions, give one
+  strictly increasing subsequence converging on every ordered test.
+
+The first implication uses [Baire's theorem](ChargeLimit/ChamberBound.lean)
+on each closed support subspace. In the reverse direction density extends
+the estimate to all tests. Applying it to differences controls approximation
+errors uniformly in $m$. [LatticeCompact](ChargeLimit/LatticeCompact.lean)
+takes a subsequence in a countable product of closed complex disks. No
+positivity of a finite-cutoff correlation or uniqueness of a limit is used.
+
+For sectors, assume almost surely continuous linear dependence on the
+test in each fixed support subspace. [Regularity](ChargeLimit/ChamberData.lean)
+implies this. For the sector readout $A_s(f)$ use a possibly different
+bound $B'$ on the **integral** $\int |A_s(f_i)|\,dP(s)$, also requiring
+integrability at each sample. The estimate extends to all tests by
+[Fatou's lemma](ChargeLimit/ChamberFatou.lean). Conversely, if each test
+is integrable then this absolute cost has closed sublevel sets by the
+same lemma, so Baire gives a bound of the required form. This proves
+[continuity of the mean](ChargeLimit/ChamberMean.lean) without a common
+integrable pointwise envelope. The mean agrees with the lattice limit
+everywhere as soon as it agrees on the samples.
+
+[CountedSigned](ChargeLimit/CountedSigned.lean) and
+[sampled_criterion](ChargeLimit/CountedMoments.lean) give both directions
+for the original signed limits and the target. The moment axioms still
+quantify over arbitrary words. No passage to a subsequence is needed for
+either equivalence. In the separate [subsequence result](ChargeLimit/FreeSubsequence.lean)
+the order of the three limiting parameters in the finite Wick comparisons
+is preserved under every cofinal change of cutoff index.

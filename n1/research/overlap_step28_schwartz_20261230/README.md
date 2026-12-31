@@ -24,6 +24,8 @@ The deductive starting point depends on the work available upstream.
 | A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
 | Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
+| The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
+| Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
 | Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
 | One signed limit, finite rank and common fit, with finite-regulator Wick comparisons | [Free.construct](ChargeLimit/LatticeShort.lean) | The same target with a one-sided bound at integer separations |
@@ -42,7 +44,11 @@ following requirements.
 1. Produce one regulator sequence obeying the cutoff, parity, spacing, period
    and bare coupling conditions of the article. Prove Cauchy convergence of
    `Paper.latticeCorrelation` on **every** ordered test. The order-zero test
-   also matters. Denote the resulting table by `D`.
+   also matters. Denote the resulting table by `D`. Equivalently, one can
+   check the [countable bounds and Cauchy tests](ChargeLimit/LatticeCompact.lean).
+   If only bounds are available, [Free.construct_subsequence](ChargeLimit/FreeSubsequence.lean)
+   uses the two short-distance comparisons on the original sequence and
+   requirements 2, 3 and 5 on every convergent subsequence.
 2. Show [Regular D](ChargeLimit/FullRead.lean) for the continuation read from the
    table, including integrability and actual boundary limits. Show
    [SpectralMoments](ChargeLimit/MomentKernelChoice.lean) for its word numbers.

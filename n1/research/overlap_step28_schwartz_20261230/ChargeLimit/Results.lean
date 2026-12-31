@@ -14,6 +14,8 @@ import ChargeLimit.FreePfaffian
 import ChargeLimit.FreeKernel
 import ChargeLimit.FreeBump
 import ChargeLimit.LatticeShort
+import ChargeLimit.CountedMoments
+import ChargeLimit.FreeSubsequence
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 finite vacuum decomposition, Ward tests and short-distance criteria. -/

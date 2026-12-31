@@ -101,7 +101,8 @@ the supplied project is required.
   [LatticeDag.Compact, lines 149–208](../lattice_gap_dag_20261229/LatticeDag/Compact.lean#L149-L208),
   blob `09063bb40888b8ad9161f1a2db65c4f4ce40d0cb`, for compact-ball jet
   separability. [Countable](ChargeLimit/Countable.lean) proves the version
-  in the Schwartz topology needed here.
+  in the Schwartz topology needed here. [ChamberDense](ChargeLimit/ChamberDense.lean)
+  uses the same idea on arbitrary compact subsets of strict time chambers.
 * Renko6626 and the [Step 18 team](../overlap_step18_lean_20261230/README.md),
   [CutoffConvergence](../overlap_step18_lean_20261230/words/CutoffConvergence.lean),
   blob `492714f5c1d1d2b6b9bbaf79c264fefeef9274f4`, for the cutoff comparison

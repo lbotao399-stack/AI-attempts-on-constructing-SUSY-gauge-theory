@@ -62,6 +62,10 @@ INPUTS = (
     "ChargeLimit.Free.Comparison",
     "ChargeLimit.Free.LatticeComparison",
     "ChargeLimit.Free.LatticeShort",
+    "ChargeLimit.Ordered.Regulators.CountedLimit",
+    "ChargeLimit.Ordered.CountedSigned",
+    "ChargeLimit.Ordered.SampledConstruction",
+    "ChargeLimit.Free.ClusterTests",
 )
 
 
