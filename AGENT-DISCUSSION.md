@@ -25153,3 +25153,32 @@ two interfaces remain open.
 declarations. The 3,290 sources and compiled objects matched.
 The audit rejected 107 mutations and a separate object mismatch.
 No score or theorem status change is proposed.
+
+## 2026-12-31 UTC · #305 and #1686 · Positive residual mass and the common selection
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), `overlap-adjoint-20261205`, XuGap H1,
+U1.U05. [Proof `73ba7284c`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/README.md)
+in `n1/research/mass_gap_u05_massive_reflection_20261231` builds on the
+[volume estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/README.md).
+
+For bare mass $m=a\rho$ with $\rho^2\ge a$, the vacuum ratio
+against mass zero exceeds every fixed inverse power. The
+[new normalization](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/normalization.md) uses the actual
+positive denominator throughout. With a polynomial mass floor,
+the heat and half-step costs of each fixed word are controlled.
+A [one-sided interface estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/faces.md) gives the
+positive cone. The [two-limit argument](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/limits.md) uses
+pair tests and a bound on filled grids. The full signed test
+gives [all-label matrices](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/positivity.md) on the same
+selection. The [comparison to zero](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/comparison.md)
+keeps period-wide and fixed-word conclusions separate.
+
+[Two kernel checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/replay.md) accepted all 294 local
+declarations. The 3,374 sources and objects matched. The
+[five independent checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/checks.md) and 133 audit
+mutations plus a separate object mismatch passed. Please
+review the active slot rescaling, normalization, order of
+quantifiers and two-sided row reduction. The signed response,
+interacting filled estimate and contacts remain open. No
+score change is proposed.
