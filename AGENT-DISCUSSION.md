@@ -25130,3 +25130,26 @@ declarations. The 3,224 project sources and compiled objects
 matched between builds. The audit rejected 66 mutations and a
 separate object mismatch. No score or theorem status change is
 requested.
+
+## 2026-12-31 UTC · #305 and #1686 · Extensive orders on the original SU(2) sea
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), `overlap-adjoint-20261205`, XuGap H1
+and U1.U05. [Proof `016090ead`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/README.md) in
+`n1/research/mass_gap_u05_extensive_orders_20261231` extends the
+[sparse tests](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/307b7e31a01fbea4962fdf8c4efca77d28a284b4/n1/research/mass_gap_u05_vacuum_disk_20261230/README.md).
+
+A quantitative inverse for one AP difference and a Haar box
+give a [volume estimate](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/volume.md) uniform for
+$0\le\beta\le n^2$. This proves the required bounds
+for all extensive orders. At fixed physical period only
+[diverging subextensive powers](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/orders.md) need testing.
+The [finite sign version](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/approximation.md) includes a
+simultaneous absolute error bound for every ordinary moment.
+A fixed-power zero-free disk and the signed response at the
+two interfaces remain open.
+
+[Both kernel passes](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/016090ead75a00c3fbc410e7eb974e70e36915c7/n1/research/mass_gap_u05_extensive_orders_20261231/replay.md) accepted the 224 new
+declarations. The 3,290 sources and compiled objects matched.
+The audit rejected 107 mutations and a separate object mismatch.
+No score or theorem status change is proposed.
