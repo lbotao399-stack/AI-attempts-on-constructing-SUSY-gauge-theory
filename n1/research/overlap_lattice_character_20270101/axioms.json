@@ -1,0 +1,767 @@
+{
+  "LatticeCharacter.CharacterZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.monomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.rigid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Curve.scalar_const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Pure.eigenvalues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Root.four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.S_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.T_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.Weight.gamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.act_fn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.act_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.affine_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.all_points": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.apply_update": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.axes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.cQuarter_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.cQuarter_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.cQuarter_upTo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.change_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.change_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.character_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.charge_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.colour_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.current_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.defect_colours": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.defect_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.defect_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.defect_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.descended": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.diagonal_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.difference_seeds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.eigen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.eval_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.exact_else": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.exceptional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.existence_of_massless_averaged_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.existence_of_massless_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.existence_of_open_averaged_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.existence_of_open_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.extend_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.factorPhase_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.final_of_massless_averaged_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.final_of_massless_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.final_of_open_averaged_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.final_of_open_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.gamma_flip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.generate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.internal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.invariant_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.invariant_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.inverse_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.invert_current": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.invert_curv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.invert_gluino": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.is_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.lQuarter_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.lQuarter_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.lQuarter_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.label_of_states": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.label_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.lift_all_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.lift_respects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.line_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.line_physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.line_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.low_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.mirrored_J": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.mirrored_plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.near_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.necessary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.odd_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.one_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.pair_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.parity_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.phase_refl_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.phase_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.plus_name": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.plus_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.plus_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.poly_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.preserves_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.programme_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.project_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.pullback_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.pure_seeds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.quarter_respects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.quarter_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_rawDim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rawQuarter_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.raw_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.raw_reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.raw_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.raw_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.read_current": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.read_mirror": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.realizations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.reflect_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.replace_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.residual_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.residual_of_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.resolve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.roll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.same_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.seeds_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.shear_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.shear_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.shear_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.shear_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.shear_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.sign_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.spin_bar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.spin_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.spin_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.spin_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.state_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.state_curve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.state_rigid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.test_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.turn_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.turn_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.turn_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.turn_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twist_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twist_curve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twist_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twist_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.twisted_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.two_shears": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.vector_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.weyl_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCharacter.zero_on_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

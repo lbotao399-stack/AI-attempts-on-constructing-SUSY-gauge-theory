@@ -1,5 +1,7 @@
 # Actual later full nested positive assignment branch
 
+**Scope erratum:** [outer completion before second log](../dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231/B7-actual-old-outer-completion-before-second-log-scalar-source-scope-erratum-dec31.md). A literal fixed-chart used-Gaussian integral is conditional, not a completed physical Γ activity; the true outer frozen/tag average precedes the second log and restore. The original finite conditional algebra remains valid.
+
 Exact independently U13-accepted source delta.
 
 ## 17:58 UTC actual later full nested positive assignment branch (U13 NARROW ACCEPT three candidates, no replay)
