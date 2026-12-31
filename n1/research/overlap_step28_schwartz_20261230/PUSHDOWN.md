@@ -1,6 +1,6 @@
 # A single conditional source for both link variations
 
-[Exact Haar reduction](REDUCTION.md) · [Two equations](EQUATIONS.md) · [Wilson force](FORCE.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
+[Exact Haar reduction](REDUCTION.md) · [Two equations](EQUATIONS.md) · [Wilson force](FORCE.md) · [Centered equations](CENTERED.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
 
 Fix a finite volume. Write $U$ for the fine gauge field, $V$ for
 `Paper.fermionLinks` and $A$ for a Grassmann-valued external

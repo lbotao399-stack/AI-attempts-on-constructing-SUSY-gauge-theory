@@ -1561,6 +1561,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Force.threshold_zero
 #check ChargeLimit.Force.paid
 #check ChargeLimit.Force.fixed_loss
+#check ChargeLimit.Center.point
+#check ChargeLimit.Center.nonzero
+#check ChargeLimit.Center.ratio
+#check ChargeLimit.Center.triple
+#check ChargeLimit.Center.form_right
+#check ChargeLimit.Center.internal
+#check ChargeLimit.Center.full
+#check ChargeLimit.Center.restricted
+#check ChargeLimit.Center.ext_raw
+#check ChargeLimit.Center.linear_restricted
+#check ChargeLimit.Center.spin_identity
+#check ChargeLimit.Center.spin_full
+#check ChargeLimit.Center.hit_full
+#check ChargeLimit.Center.link_full
+#check ChargeLimit.Center.two_rows
+#check ChargeLimit.Center.select
+#check ChargeLimit.Center.read_select
+#check ChargeLimit.Center.charged
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3105,6 +3123,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Force.threshold_zero
 #print axioms ChargeLimit.Force.paid
 #print axioms ChargeLimit.Force.fixed_loss
+#print axioms ChargeLimit.Center.point
+#print axioms ChargeLimit.Center.nonzero
+#print axioms ChargeLimit.Center.ratio
+#print axioms ChargeLimit.Center.triple
+#print axioms ChargeLimit.Center.form_right
+#print axioms ChargeLimit.Center.internal
+#print axioms ChargeLimit.Center.full
+#print axioms ChargeLimit.Center.restricted
+#print axioms ChargeLimit.Center.ext_raw
+#print axioms ChargeLimit.Center.linear_restricted
+#print axioms ChargeLimit.Center.spin_identity
+#print axioms ChargeLimit.Center.spin_full
+#print axioms ChargeLimit.Center.hit_full
+#print axioms ChargeLimit.Center.link_full
+#print axioms ChargeLimit.Center.two_rows
+#print axioms ChargeLimit.Center.select
+#print axioms ChargeLimit.Center.read_select
+#print axioms ChargeLimit.Center.charged
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3175,6 +3211,11 @@ run_cmd do
   unless total > 0 do throwError "empty package"
   for (m,c) in counts.toList do IO.println s!"MODULE {m} {c}"
   IO.println s!"AUDIT {counts.toList.length} modules {total} declarations {thms} theorem declarations"
+
+-- Keep the elaboration depth bounded independently of the number of inputs.
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Physical.WardData
   checkInput env `ChargeLimit.Physical.CompactConstruction
   checkInput env `ChargeLimit.Physical.TestFamily.CountedConstruction
@@ -3275,6 +3316,9 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.ProductsBounded true
   checkInput env `ChargeLimit.Heat.ProductsCauchy true
   checkInput env `ChargeLimit.Heat.WardLimits true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Heat.PieceBound true
   checkInput env `ChargeLimit.Heat.PieceCauchy true
   checkInput env `ChargeLimit.Heat.AllProducts true
@@ -3375,6 +3419,9 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Jets.Bound true
   checkInput env `ChargeLimit.Heat.Gaps.Derivatives true
   checkInput env `ChargeLimit.Heat.Gaps.Plane true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Heat.Gaps.Calculus true
   checkInput env `ChargeLimit.Heat.Gaps.Preserves true
   checkInput env `ChargeLimit.Heat.Gaps.Legs.Grading true
@@ -3475,6 +3522,9 @@ run_cmd do
   checkInput env `ChargeLimit.LatticeWard.Conserves true
   checkInput env `ChargeLimit.LatticeWard.square true
   checkInput env `ChargeLimit.LatticeWard.wickRows true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.LatticeWard.Vanishes true
   checkInput env `ChargeLimit.LatticeWard.TwoPoint true
   checkInput env `ChargeLimit.LatticeWard.mixed true
@@ -3575,6 +3625,9 @@ run_cmd do
   checkInput env `ChargeLimit.Channel.Compatible true
   checkInput env `ChargeLimit.Transport.Near true
   checkInput env `ChargeLimit.Transport.Frame true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Transport.Step true
   checkInput env `ChargeLimit.Transport.Estimates true
   checkInput env `ChargeLimit.Transport.Priced true
@@ -3654,5 +3707,18 @@ run_cmd do
   checkInput env `ChargeLimit.Force.budget true
   checkInput env `ChargeLimit.Force.shift true
   checkInput env `ChargeLimit.Force.second true
+  checkInput env `ChargeLimit.Center.convertRaw true
+  checkInput env `ChargeLimit.Center.ext true
+  checkInput env `ChargeLimit.Center.delta true
+  checkInput env `ChargeLimit.Center.cubic true
+  checkInput env `ChargeLimit.Center.external true
+  checkInput env `ChargeLimit.Center.link true
+  checkInput env `ChargeLimit.Center.linkCross true
+  checkInput env `ChargeLimit.Center.spin true
+  checkInput env `ChargeLimit.Center.spinCross true
+  checkInput env `ChargeLimit.Center.part true
+  checkInput env `ChargeLimit.Center.read true
+  checkInput env `ChargeLimit.Center.Admitted true
+  checkInput env `ChargeLimit.Center.Balance true
 
 end ChargeLimitAudit

@@ -50,6 +50,8 @@ equation coefficients running, in this same separated reading.
 by differentiating the common conditional polynomial.
 [The fine-link estimate](FORCE.md) bounds its undivided density
 derivative, retaining action suppression for distinct failed squares.
+[The centered equations](CENTERED.md) identify the two remaining
+cross terms and their exact charge selection at finite cutoff.
 The current replacement requires an additional two-point comparison for the one
 auxiliary insertion, at fixed profiles. The bare current coefficients
 may depend on the cutoff. All other hypotheses and conclusions,

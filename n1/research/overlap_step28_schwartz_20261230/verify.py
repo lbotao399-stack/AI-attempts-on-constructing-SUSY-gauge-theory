@@ -529,6 +529,19 @@ INPUTS = (
     "ChargeLimit.Force.budget",
     "ChargeLimit.Force.shift",
     "ChargeLimit.Force.second",
+    "ChargeLimit.Center.convertRaw",
+    "ChargeLimit.Center.ext",
+    "ChargeLimit.Center.delta",
+    "ChargeLimit.Center.cubic",
+    "ChargeLimit.Center.external",
+    "ChargeLimit.Center.link",
+    "ChargeLimit.Center.linkCross",
+    "ChargeLimit.Center.spin",
+    "ChargeLimit.Center.spinCross",
+    "ChargeLimit.Center.part",
+    "ChargeLimit.Center.read",
+    "ChargeLimit.Center.Admitted",
+    "ChargeLimit.Center.Balance",
 )
 
 

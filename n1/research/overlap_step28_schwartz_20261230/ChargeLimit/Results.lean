@@ -136,6 +136,7 @@ import ChargeLimit.PushPhysical
 import ChargeLimit.PushFitted
 import ChargeLimit.ForceUniform
 import ChargeLimit.ForceWeak
+import ChargeLimit.CenterCharged
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
