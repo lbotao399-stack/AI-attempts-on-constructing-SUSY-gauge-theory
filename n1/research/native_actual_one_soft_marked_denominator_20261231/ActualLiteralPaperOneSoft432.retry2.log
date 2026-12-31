@@ -1,0 +1,8 @@
+'Step17Source.Occupied.HardTwo.actualOneSoftAugmented_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOneSoftTargetExpectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOneSoftVacuumNe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOneSoftTargetCorrelation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

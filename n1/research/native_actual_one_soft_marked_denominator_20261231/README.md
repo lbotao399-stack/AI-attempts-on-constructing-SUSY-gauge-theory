@@ -1,0 +1,3 @@
+# Actual literal one-soft augmented target
+
+Lean 4.32.0 --trust=0, exact physical hard-two marks and normalized soft kernel donors #2516/#2532; exact Paper.Haar/Theory/Partition source blobs c0b9267002c7aca4bc0e401c58b13210d43b2e15, c8402c85d74e9baa8ef2a66a199e06c497162b8b, d440aeb6fa0d5436146f50d1f074a0e5fa3259a7 of compiled baseline. Native replay exit 0; four axiom reports only propext, Classical.choice, Quot.sound. True literal one-soft normalized augmentation with arbitrary fitted word and unchanged signed common vacuum. Does not establish all chronology or physical row estimate. No score.
