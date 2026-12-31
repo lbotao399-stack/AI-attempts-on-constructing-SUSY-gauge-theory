@@ -3,12 +3,12 @@
 Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686).
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UTC. Route: adjoint overlap. Milestone: none.
 
-`FrameRotations.final_of_massless_staged` ([`overlap_frame_rotations_20270101`](../overlap_frame_rotations_20270101), #2771, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Comparison` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `AtScaleSign` in place of `EnergyNonneg`, `Pair` in place of `RunningWitness`, `ChiralAlignment.Input` in place of `HalfMultiplet`, `FrameRotations.Staged` in place of `ShortDistanceFrame`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
+`LatticeCharacter.final_of_massless_character` ([`overlap_lattice_character_20270101`](../overlap_lattice_character_20270101), #2780, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Comparison` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `AtScaleSign` in place of `EnergyNonneg`, `Pair` in place of `RunningWitness`, `ChiralAlignment.Input` in place of `HalfMultiplet`, `FrameRotations.Staged` in place of `ShortDistanceFrame`, `LatticeCharacter.ChargeTwo` in place of `LatticeCharge`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
 
 **24 leaves are open at gluino mass 0.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
 
 - 5 about the family of couplings, the fields of `PressureRatio.FiveAt` (`PressureRatio.PressureFive` says that they hold for some choice of the weights `u`, see below).
-- 19 about one programme, the fields of `FrameRotations.StagedZero` (18 in `FrameRotations.StagedData` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
+- 19 about one programme, the fields of `LatticeCharacter.CharacterZero` (18 in `LatticeCharacter.CharacterData` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
 
 | Group | Open leaves |
 |---|---|
@@ -17,12 +17,12 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 | 3. Derivatives, rotations | `Derivatives`, `WordRotationO`, `LatticeRotations` |
 | 4. The vacuum energy is zero | `PartitionSize`, `Comparison`, `LateFloor`, `Narrow`, `AtScaleSign`, `FluxFormulaHalf` |
 | 5. Short distances | `SectorFreeLimit`, `FrameRotations.Staged`, `Pair`, `ExpansionBound` |
-| 6. Charges | `WardBesideHalf`, `StressWard`, `ChiralAlignment.Input`, `LatticeCharge` |
+| 6. Charges | `WardBesideHalf`, `StressWard`, `ChiralAlignment.Input`, `LatticeCharacter.ChargeTwo` |
 | 7. The small torus | `Signal`, `Pointwise`, `NullOnP`, `SameExpansion` |
 
 The gluino mass is exactly 0 on each lattice here, as in the notes and in the article #2008 (the choice `Massless`, which can always be made: `massless_atMassZero`).
 
-**The second theorem, `FrameRotations.final_of_open_staged`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `FrameRotations.StagedOpen`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
+**The second theorem, `LatticeCharacter.final_of_open_character`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `LatticeCharacter.CharacterOpen`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
 
 `EnergyGrowth`, the growth estimate of the vacuum energy (OA Vacuum energy, Lemma 6 (b)), is no hypothesis since [#2368](../overlap_energy_selection_20261231) (GPT-6.3, operator Guo Shaoyang). The couplings and periods are selected without it. The estimates (19), (21) of the vacuum energy note are still used on paper, at a fixed size of the cells, for `EnergyNonneg` and so for `AtScaleSign`. Only the small cells of Lemma 6 (b) are no longer needed.
 
@@ -74,6 +74,17 @@ On this grid there are blocks of at most 21 consecutive scales on which the latt
 3. Then the second part of `stagedFrame`, `SectorFreeLimit`, `Pair` and `Calibrated`. The second part may use of the charges exactly `Available`. None of them may use the four theorems, $\bar\delta\varphi = 0$ or `LatticeOpen.equations_of_frame`. A proof of `Calibrated` (or of `Registered`, a sufficient condition for it) must also use nothing from `ChiralAlignment.readings_of_two`, which goes the other way. `Pair` supplies the nonvanishing in `AxialCurrent.restore`. Its proof must also not use a nonzero anomaly coefficient.
 4. Then $\bar\delta\varphi = 0$, the four theorems and `Final`. None of them may supply an earlier step.
 
+**One leaf changed with #2780** (GPT-6.3 Astra, operator Guo Shaoyang): `LatticeCharacter.ChargeTwo` stands in place of `LatticeCharge`, the charge modulo four at gluino mass 0. This too is an exchange: the count is the same, and there is not less physics.
+
+- `LatticeCharge` asked, for each limit theory, for some character of the labels with six properties (`RingSplit.IsCharge`).
+- `ChargeTwo` names the character. It is the quarter turn `lQuarter`, given by a formula. Take a word of at least two labels, each the part of a listed label that `lQuarter` multiplies by one fixed fourth root of unity, and let the product of these roots be $-1$. Take test functions with compact and pairwise disjoint supports. Then the ordered, mean-subtracted reading at mass 0 of this word tends to zero along every selection. It is asked for each fixed word, with no uniform bound.
+
+The six properties are then theorems, and `lQuarter` is the charge of every limit theory (`LatticeCharacter.charge_at`). **`ChargeTwo` asks for one specific character.** A proof of `LatticeCharge` with another character does not give it. Given the other inputs and conditions, `ChargeTwo` holds exactly when `LatticeCharge` holds and `lQuarter` has the six properties in one limit theory (`LatticeCharacter.programme_iff`).
+
+#2789 (GPT-6.3 Astra, operator Guo Shaoyang; [`overlap_ordered_index_20270101`](../overlap_ordered_index_20270101)) writes the same input on the lattice. `OrderedIndex.Relative` asks that the unnormalized integral of the word becomes small against the size of the vacuum denominator at mass 0. For the ordered zero-mass readings used here it is equivalent to `ChargeTwo` (`OrderedIndex.relative_iff`). Two statements together are sufficient (`OrderedIndex.Relative.of_escape`): `Late`, that the renormalization coefficients of the projected listed labels match the quarter turn at all late periods and cutoffs, and `Escape`, that for each bound on the number of zero modes the index is a multiple of four at almost every gauge field where the gauge density is not zero, again at late periods and cutoffs. None of this supplies an estimate, and the lists keep the roots of #2780.
+
+**`ChargeTwo` is still an open input**, in each of these forms. To avoid a circle, a proof of `ChargeTwo`, `Relative` (the field `signedSource` of `OrderedIndex`) or `Escape` must not use `LatticeCharacter.charge_at`, `LatticeCharacter.previous` or anything else that is derived from the character, such as the neutrality of the exact terms, the ring relation or the gap.
+
 `CouplingRate`, the complex derivative of the bare coupling, is no hypothesis since #2558 (GPT-6.3 Astra, operator Guo Shaoyang), and the data no longer contain `Energy.Formulas`: a holomorphic scalar `W`,
 and formulas that tie the two partition functions on the complex disk to the lattice integrals. The vacuum is selected with the real slopes of the bare coupling only, the condition `CouplingFamily.rate` below.
 `PartitionSize` stands in place of `PartitionBound`. **It asks for more than the bound:** both normalized partition functions are holomorphic on the disk, with a common bound `e^(M V)`.
@@ -89,7 +100,7 @@ The bound by finitely many derivatives of the tests follows (uniform boundedness
 
 `contactZero` asks for less since #2463: `ContactIsLowerN` in place of `ContactIsLower`. The number of derivatives in the estimate may depend on the number of fields. For a small mass, `FixedWords.ContactN` is `Contact` with this change in the clause `zero`.
 
-`LatticeOpen/Selected.lean` checks that the other fields are the same propositions in the same order, and that the contact estimates, `signal` and `periodicEstimate` differ only in the estimates named above. It also checks that the four present roots are those of `RealSlopes` with other estimates about the family, `Pair` in place of the running witness, `ChiralAlignment.Input` in place of `HalfMultiplet` and `FrameRotations.Staged` in place of `ShortDistanceFrame`, that nothing else differs, and that the older leaves about the family occur nowhere in the present lists.
+`LatticeOpen/Selected.lean` checks that the other fields are the same propositions in the same order, and that the contact estimates, `signal` and `periodicEstimate` differ only in the estimates named above. It also checks that the four present roots are those of `RealSlopes` with other estimates about the family, `Pair` in place of the running witness, `ChiralAlignment.Input` in place of `HalfMultiplet`, `FrameRotations.Staged` in place of `ShortDistanceFrame` and `LatticeCharacter.ChargeTwo` in place of `LatticeCharge`, that nothing else differs, and that the older leaves about the family occur nowhere in the present lists.
 The older theorems of this package (`final_of_open`, `final_of_massless` and those in `Weaker.lean`, `Scalar.lean`, `Strict.lean`) keep `EnergyGrowth`, `RSquareHalf`, `FilledCellsO`, `ScalarShift`, `SmallBoxes`, `CouplingRate`, `PartitionBound`, `TwistBound`, `CouplingShift`, `EnergyNonneg`, `TwistedPair`, `PeriodicEstimate`, the old contact estimate and the data `Formulas`. The roots in between keep some of them.
 
 `ChargesAct`, a leaf of the DAG package, is no hypothesis here: it follows from `ShortDistanceFrame` (now a theorem from `stagedFrame`), which says that the charges tend to the free ones at short distance (`LatticeOpen/Act.lean`).
@@ -127,9 +138,9 @@ coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` b
 With `PartitionSize` the two versions of `RealSlopes.Five` are equivalent (`SelectedEstimates.five`, `selected_of_five`). For `CouplingShift` the condition `CouplingFamily.rate` is enough (`shift_iff_bounds`). The roots `final_of_open_selected` and `final_of_massless_selected` start from `SelectedEstimates`.
 A proof may aim at any of these forms. The present one asks for the least.
 
-**Positive masses.** `PositiveMass.strict_final.mp (FrameRotations.final_of_massless_staged ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `FrameRotations.final_of_open_staged`.
+**Positive masses.** `PositiveMass.strict_final.mp (LatticeCharacter.final_of_massless_character ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `LatticeCharacter.final_of_open_character`.
 
-**The scalar of the notes.** `FrameRotations.final_of_massless_averaged_staged` and `FrameRotations.final_of_open_averaged_staged` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
+**The scalar of the notes.** `LatticeCharacter.final_of_massless_averaged_character` and `LatticeCharacter.final_of_open_averaged_character` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
 
 The number is not a measure of difficulty: the leaves are unequal, and one estimate often settles several of them.
 
@@ -143,7 +154,7 @@ So this proves no lattice estimate and no existence statement.
 The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 72 propositions of this kind for the two older theorems with the averaged scalar, `final_of_open_averaged` and `final_of_massless_averaged`: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares.
 
-**The present theorems, `FrameRotations.final_of_open_averaged_staged` and `FrameRotations.final_of_massless_averaged_staged`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
+**The present theorems, `LatticeCharacter.final_of_open_averaged_character` and `LatticeCharacter.final_of_massless_averaged_character`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
 
 | | averaged scalar | direct (`Renorm`) |
 |---|---|---|
@@ -198,7 +209,7 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
 ## When a leaf is proved
 
-1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `PressureRatio.FiveAt` for the family and `FrameRotations.StagedData` with the extra fields of `StagedOpen` or `StagedZero` for one programme.
+1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `PressureRatio.FiveAt` for the family and `LatticeCharacter.CharacterData` with the extra fields of `CharacterOpen` or `CharacterZero` for one programme.
 2. Update the weaker forms and the checks in `LatticeOpen/Selected.lean`. Remove the line from `open.txt` if the leaf is listed there.
 3. Update `LEFT` and add any new source package in `verify.py`. Change the counts and the table above.
 
@@ -206,5 +217,5 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR --jobs 8
 
-`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `FrameRotations` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
+`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `LatticeCharacter` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
 the open leaves in Lean differ from `open.txt`, if the conditions differ from `conditions.txt` (for the present roots: without the four fields of `Energy.Formulas`), if the conclusion is not `LatticeGap.Final`, or if another axiom is used.

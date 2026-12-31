@@ -24,7 +24,7 @@ Use the ordered, mean-subtracted zero-mass readings of `o.R0`. Test each fixed w
 | Small residual | `existence_of_open_character` | `final_of_open_character` | 25 | 65 |
 | Small residual, averaged | `existence_of_open_averaged_character` | `final_of_open_averaged_character` | 25 | 64 |
 
-Only `latticeCharge` changes to `chargeTwo`. The counts stay fixed. The ordered charge-two estimates for the interacting fields remain open. One must still supply the actual contact and other estimates, including the frame, energy growth and magnetic signal. No index divisibility, unconditional field construction, unconditional gap or score change is claimed.
+Only `latticeCharge` changes to `chargeTwo`. The counts stay fixed. The ordered charge-two estimates for the interacting fields remain open. One must still supply the actual contact and other estimates, including the frame and magnetic signal. No index divisibility, unconditional field construction, unconditional gap or score change is claimed.
 
 ## Provenance
 
