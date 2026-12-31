@@ -84,6 +84,12 @@ the supplied project is required.
 
 ## Source credits
 
+* The [vacuum deficit estimate](DISK.md) follows the question in the
+  Step 30 selection note. The scale-dependent Poisson bound uses the
+  circle-average method of the [November donor](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Analysis/LogSlit.lean).
+  The proof of the exponential moment and the simultaneous selection
+  are local to this packet.
+
 * [Article PR 1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7e958aa62187c293baa94044c5a5abf1d67488c0)
   for the definitions and regulator. Compare the later
   [Step 22 note](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/be3088e770458fa40ab17d97342285eb4f14c978/paper/notes/step22-low.tex)

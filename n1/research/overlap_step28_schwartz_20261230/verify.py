@@ -189,6 +189,10 @@ INPUTS = (
     "ChargeLimit.Selection.Matching",
     "ChargeLimit.Selection.Deficit",
     "ChargeLimit.Selection.Sign",
+    "ChargeLimit.Selection.Disk.Cap",
+    "ChargeLimit.Selection.Disk.Window",
+    "ChargeLimit.Selection.Scalar",
+    "ChargeLimit.Selection.Trial",
 )
 
 

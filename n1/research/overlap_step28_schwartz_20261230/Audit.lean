@@ -500,6 +500,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Selection.Selected.further
 #check ChargeLimit.Selection.Matching.select
 #check ChargeLimit.Selection.Matching.choose
+#check ChargeLimit.Selection.Disk.kernel_integral
+#check ChargeLimit.Selection.Disk.harmonic_bound
+#check ChargeLimit.Selection.Disk.Cap.remove_cap
+#check ChargeLimit.Selection.Disk.mix
+#check ChargeLimit.Selection.Disk.Window.moment_bound
+#check ChargeLimit.Selection.Disk.Window.exponential
+#check ChargeLimit.Selection.Scalar.integrable
+#check ChargeLimit.Selection.Trial.select
+#check ChargeLimit.Selection.Trial.zero
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -983,6 +992,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Selection.Selected.further
 #print axioms ChargeLimit.Selection.Matching.select
 #print axioms ChargeLimit.Selection.Matching.choose
+#print axioms ChargeLimit.Selection.Disk.kernel_integral
+#print axioms ChargeLimit.Selection.Disk.harmonic_bound
+#print axioms ChargeLimit.Selection.Disk.Cap.remove_cap
+#print axioms ChargeLimit.Selection.Disk.mix
+#print axioms ChargeLimit.Selection.Disk.Window.moment_bound
+#print axioms ChargeLimit.Selection.Disk.Window.exponential
+#print axioms ChargeLimit.Selection.Scalar.integrable
+#print axioms ChargeLimit.Selection.Trial.select
+#print axioms ChargeLimit.Selection.Trial.zero
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1200,5 +1218,9 @@ run_cmd do
   checkInput env `ChargeLimit.Selection.Matching true
   checkInput env `ChargeLimit.Selection.Deficit true
   checkInput env `ChargeLimit.Selection.Sign true
+  checkInput env `ChargeLimit.Selection.Disk.Cap true
+  checkInput env `ChargeLimit.Selection.Disk.Window true
+  checkInput env `ChargeLimit.Selection.Scalar true
+  checkInput env `ChargeLimit.Selection.Trial true
 
 end ChargeLimitAudit
