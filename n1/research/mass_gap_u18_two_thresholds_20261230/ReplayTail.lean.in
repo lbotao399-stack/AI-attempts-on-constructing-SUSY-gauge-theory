@@ -529,6 +529,51 @@ def checkMixed (s : Loaded) (extra : List Name) : IO Unit := do
   unless extra.contains `SectorGap.MixedSupply.same do refuse "mixed equivalence outside replay"
   IO.println s!"mixed square: {tests.size} selected inputs, {square.size} constants for the square"
 
+def checkDipoles (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_dipoles
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.DipoleClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong dipole application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Dipoles]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.DipoleSupply.Before, `SectorGap.DipoleSupply.TheoryBefore, `SectorGap.PointInputs,
+      `SectorGap.Dipole.joint, `LatticeDag.WardLabels.StressWard,
+      `LatticeDag.RingSplit.ShortDistanceFrame, `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing panel input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `LatticeDag.NameList.CurrentSpinHalf,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.Action.HalfT, `SectorGap.Dipole.fits,
+      `SectorGap.MixedSupply.Before, `SectorGap.Remaining, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"panel input assumes {n}"
+  let raw ← closure s.info [`SectorGap.Dipole.joint]
+  for n in [`SectorGap.Dipole.estimate, `SectorGap.Dipole.realFit, `SectorGap.Dipole.complexFit,
+      `SectorGap.Dipole.fixed, `SectorGap.Dipole.defect, `SectorGap.Dipole.axialError,
+      `SectorGap.Dipole.stressTarget, `SectorGap.Dipole.stressColumn, `SectorGap.Dipole.improve1,
+      `SectorGap.Dipole.improve3, `SectorGap.Dipole.traceTarget, `SectorGap.Dipole.traceColumn,
+      `SectorGap.Point.sample, `SectorGap.Point.layers, `SectorGap.Point.axis,
+      `LatticeGap.Renormalization.corr] do
+    unless raw.contains n do refuse s!"missing finite entry {n}"
+  for n in [`SectorGap.Dipole.kernel, `SectorGap.Dipole.fits, `SectorGap.Dipole.Model,
+      `LatticeDag.FieldNodes.Built, `LatticeGap.Mixture, `SectorGap.Outcome] do
+    if raw.contains n then refuse s!"finite panel uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.Dipole.vectors, `SectorGap.Dipole.early_of_zero,
+      `SectorGap.Dipole.move_side, `SectorGap.Dipole.negative_side, `SectorGap.Dipole.tied,
+      `LatticeDag.Split.zero_of_open, `LatticeDag.Split.pairNull_le, `SectorGap.Dipole.zero_iff,
+      `SectorGap.Dipole.three_planes, `SectorGap.Dipole.scalar_all, `SectorGap.Dipole.axial_all,
+      `SectorGap.Dipole.generate, `SectorGap.Dipole.recover_half, `SectorGap.Dipole.recover_spin,
+      `SectorGap.Dipole.Model.singular, `SectorGap.Dipole.Model.exact_iff,
+      `SectorGap.Dipole.convergence, `SectorGap.Dipole.joint_laws,
+      `SectorGap.DipoleSupply.restore, `SectorGap.DipoleSupply.extract,
+      `SectorGap.MixedSupply.balance, `SectorGap.MixedSupply.axial,
+      `SectorGap.SiteMean.from_dipoles, `SectorGap.data_on_selection,
+      `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing dipole step {n}"
+  for n in [`SectorGap.Dipole.one_reading, `SectorGap.Dipole.price_spin,
+      `SectorGap.Dipole.counts, `SectorGap.Dipole.joint_eventual] do
+    unless extra.contains n do refuse s!"dipole result outside replay {n}"
+  IO.println s!"reflected panel: {tests.size} selected inputs, {raw.size} in the finite scalar"
+
 def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
   let target := `SectorGap.conditional_of_ratios
   let panel := `SectorGap.conditional_of_panels
@@ -818,6 +863,7 @@ def main (args : List String) : IO UInt32 := do
   checkGrouped s extra
   checkJets s extra
   checkMixed s extra
+  checkDipoles s extra
   checkWindows s extra
   checkProjected s extra
   let all ← closure s.info (target :: (literals ++ extra))

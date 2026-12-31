@@ -32,6 +32,10 @@ ordinary scheme by a symmetric choice of classical representative.
 [`conditional_of_mixed`](SectorGap/Application.lean) uses the
 [mixed charge argument](mixed-square.md) to remove the independent
 axial-square hypothesis from this selection.
+[`conditional_of_dipoles`](SectorGap/Application.lean) further
+replaces current spin and the half multiplet by [one real test
+on 137 ordinary pairs](reflected-panel.md), including the case of
+vanishing normalization columns.
 The [input inventory](closure.md) lists the estimates still needed.
 
 | Step | Result |

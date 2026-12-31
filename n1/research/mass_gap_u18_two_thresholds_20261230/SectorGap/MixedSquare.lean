@@ -20,15 +20,13 @@ namespace SectorGap.MixedSupply
 variable {P : Programme} {op : Selection P.R → Moves} {D : Notes P.tr}
   {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}
 
-theorem all_labels (choice : Energy.Choice P.tr) (g : Grid D)
+theorem balance (choice : Energy.Choice P.tr) (g : Grid D)
     (l : WindowLattice P op D X n o) {G : Selection P.R → Points}
     (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
     (pt : UV.PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩)
     (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n)
-    (sup : Action.Supplied P) (stress : WardLabels.StressWard P)
-    (spin : CurrentSpinHalf P) (half : Action.HalfMultiplet P)
-    (fr : ChargeSquare.RotationComparison P) :
-    ∀ s, (P.limit s).T.Q 0 ^ 2 = 0 ∧ ∀ V, (P.limit s).T.δ 0 ((P.limit s).T.δ 0 V) = 0 := by
+    : LatticeDag.Xi.SeparatedWords P ⟨opsOf op,G⟩ ∧ Energy.OddCurrents P ∧ LatticeDag.Xi.EuclideanWard P ∧
+      Action.MirrorNames P ∧ P.VacuumEnergyZero := by
   have c := Suppliers.fields
   have b := bounds_of_ordered l.renorm ⟨g,l.translation⟩ l.contact l.filled l.reflection l.mass
   have adj := adjoint_ops op G (l.renorm.reflection 0)
@@ -48,7 +46,19 @@ theorem all_labels (choice : Energy.Choice P.tr) (g : Grid D)
   have energy := Energy.vacuumEnergyZero_of_leaves choice named box odd
     Suppliers.discharge.real words fields c chosen
   have mir := mirrorNames_of_list fields c chosen adj l.renorm named l.list.mirror.toMirrorNames
-  exact fun s => ChargeSquare.programme_square fields c chosen words odd plain.ward
+  exact ⟨words,odd,plain.ward,mir,energy⟩
+
+theorem all_labels (choice : Energy.Choice P.tr) (g : Grid D)
+    (l : WindowLattice P op D X n o) {G : Selection P.R → Points}
+    (sw : Ordered.SeparatedWordsO P o.R ⟨opsOf op, G⟩)
+    (pt : UV.PointFacts P ⟨opsOf op, G⟩ n) (fields : LatticeFacts P ⟨opsOf op, G⟩)
+    (chosen : Chosen P ⟨opsOf op, G⟩) (named : Named P n)
+    (sup : Action.Supplied P) (stress : WardLabels.StressWard P)
+    (spin : CurrentSpinHalf P) (half : Action.HalfMultiplet P)
+    (fr : ChargeSquare.RotationComparison P) :
+    ∀ s, (P.limit s).T.Q 0 ^ 2 = 0 ∧ ∀ V, (P.limit s).T.δ 0 ((P.limit s).T.δ 0 V) = 0 := by
+  obtain ⟨words,odd,ward,mir,energy⟩ := balance choice g l sw pt fields chosen named
+  exact fun s => ChargeSquare.programme_square fields Suppliers.fields chosen words odd ward
     WardReal.wardAtRealTime named Recon.chargesFromLabels Recon.totalFromCharge l.list.dims
     mir sup stress spin half fr s (energy s)
 
@@ -65,5 +75,6 @@ theorem axial (choice : Energy.Choice P.tr) (g : Grid D)
 
 end SectorGap.MixedSupply
 
+#print axioms SectorGap.MixedSupply.balance
 #print axioms SectorGap.MixedSupply.all_labels
 #print axioms SectorGap.MixedSupply.axial

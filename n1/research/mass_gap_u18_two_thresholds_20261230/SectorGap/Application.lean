@@ -13,6 +13,7 @@ import SectorGap.CorrectedWords
 import SectorGap.BlockProgramme
 import SectorGap.JetMagnetic
 import SectorGap.MixedProgramme
+import SectorGap.DipoleProgramme
 import SectorGap.PlainFamily
 import SectorGap.WindowFamily
 
@@ -582,6 +583,20 @@ def MixedClaim : Prop :=
         ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.FromMixed X) →
     Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
 
+/-- On each selection, one bound using a fixed family of ordinary
+two-point readings supplies both current spin and the half multiplet.
+No coefficients for the multiplet are chosen in the input. -/
+def DipoleClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Dipoles X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
 private theorem ratio_transfer
     (W : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop)
     (supply : ∀ {P : Programme} (X : LatticeGap.Xi.Auxiliary P) {j l : ℕ},
@@ -625,6 +640,9 @@ theorem conditional_of_jets : JetClaim :=
 theorem conditional_of_mixed : MixedClaim :=
   ratio_transfer (fun X => SiteMean.FromMixed X) (fun X _ _ => SiteMean.from_mixed X)
 
+theorem conditional_of_dipoles : DipoleClaim :=
+  ratio_transfer (fun X => SiteMean.Dipoles X) (fun X _ _ => SiteMean.from_dipoles X)
+
 /-- Optional relative panels are interchangeable with raw pairs. -/
 def PanelClaim : Prop :=
   ∀ (s : BareRunning.Schedule), RatioTest.WithPanels s →
@@ -648,6 +666,7 @@ end SectorGap
 #print axioms SectorGap.conditional_of_grouped
 #print axioms SectorGap.conditional_of_jets
 #print axioms SectorGap.conditional_of_mixed
+#print axioms SectorGap.conditional_of_dipoles
 #print axioms SectorGap.conditional_of_panels
 
 #print axioms SectorGap.conditional_of_corrected

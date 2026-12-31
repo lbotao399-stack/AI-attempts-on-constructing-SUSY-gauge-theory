@@ -569,6 +569,24 @@ LocalOrder.Jets.join_pair LocalOrder.Jets.tensor
 conditional_of_mixed MixedSupply.restore MixedSupply.forget MixedSupply.same
 MixedSupply.all_functions SiteMean.same_mixed SiteMean.from_mixed MixedSupply.all_labels
 MixedSupply.axial
+conditional_of_dipoles Dipole.recover_half Dipole.recover_spin Dipole.necessary Dipole.both
+Dipole.loss_limit Dipole.weight_limit Dipole.real_limit Dipole.complex_limit Dipole.estimate_limit
+Dipole.Model.exact_weight Dipole.Model.real_solution Dipole.Model.complex_solution
+Dipole.Model.exact_iff Dipole.left Dipole.hermitian Dipole.right Dipole.residual Dipole.positive
+Dipole.at_zero Dipole.right_zero Dipole.two_order Dipole.apart_at Dipole.one_later Dipole.join
+Dipole.vectors Dipole.Model.real_last Dipole.Model.complex_last Dipole.Model.last Dipole.live
+Dipole.convergence Dipole.joint_iff Dipole.joint_eventual Dipole.joint_laws Dipole.named_axial
+Dipole.named_fixed Dipole.named_first Dipole.named_third Dipole.named_stress Dipole.named_trace
+Dipole.coord Dipole.extend Dipole.row Dipole.early_of_zero Dipole.plane_a Dipole.plane_b
+Dipole.plane_c Dipole.real_square Dipole.cost_iff Dipole.cofinal Dipole.regulation Dipole.total_limit
+Dipole.cross_limit Dipole.ceiling Dipole.price_iff SiteMean.same_dipoles SiteMean.from_dipoles
+Dipole.tied Dipole.all_pairs Dipole.null_of_early Dipole.zero_iff Dipole.one_reading Dipole.counts
+Dipole.move_side Dipole.positive_side Dipole.reverse Dipole.negative_side Dipole.named_current
+Dipole.three_iff Dipole.spin_iff DipoleSupply.restore DipoleSupply.extract DipoleSupply.same
+Dipole.Model.nonneg Dipole.Model.vanishes Dipole.Model.singular Dipole.Model.expansion
+Dipole.Model.loss_nonneg Dipole.Model.loss_zero Dipole.Model.coefficient Dipole.price_spin
+Dipole.axial_one Dipole.axial_mul Dipole.axial_dg Dipole.scalar_all Dipole.axial_all
+Dipole.axial_formula Dipole.three_planes Dipole.generate Dipole.formula MixedSupply.balance
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
@@ -813,6 +831,20 @@ def independent_source():
            old.replace("TheoryInputs", "TheoryBefore") == supplier,
            "mixed application changes another input or the conclusion")
     print("PASS mixed application deletes exactly the independent axial square.", flush=True)
+    dipoles = app.split("def DipoleClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    portal = (HERE / "SectorGap/DipoleProgramme.lean").read_text()
+    selected_panel = portal.split("def Dipoles : Prop :=\n", 1)[1].split("\n\n")[0]
+    table = (HERE / "SectorGap/DipoleSupply.lean").read_text()
+    narrow = table.split("structure TheoryBefore ", 1)[1].split("\n\n")[0]
+    tested = table.split("structure Before ", 1)[1].split("\n\n")[0]
+    laws = "  spin : CurrentSpinHalf P\n  half : Action.HalfMultiplet P\n"
+    panel = "  panel : ∀ s, Dipole.joint s (opsOf op s) n\n"
+    ensure(mixed.replace("SiteMean.FromMixed X", "SiteMean.Dipoles X") == dipoles and
+           chosen.replace("MixedSupply.Before", "DipoleSupply.Before") == selected_panel and
+           before.count(laws) == 1 and before.replace(laws, "") == narrow and
+           tested.count(panel) == 1 and tested.replace(panel, "") == supplier,
+           "current panel changes another input or the conclusion")
+    print("PASS reflected panel replaces exactly current spin and the half multiplet.", flush=True)
     reg = (HERE / "SectorGap/Registered.lean").read_text()
     proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
     old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
@@ -1340,7 +1372,8 @@ DEPENDENCY_REPORTS = (
     "physical charge representation", "moment application", "simultaneous lower bound",
     "zero-list application", "calibrated application", "strip application",
     "finite cutoff application", "ordinary application", "quartic correction",
-    "grouped derivatives", "jet representatives", "mixed square", "rational windows", "projected comparison",
+    "grouped derivatives", "jet representatives", "mixed square", "reflected panel",
+    "rational windows", "projected comparison",
 )
 
 
@@ -1484,7 +1517,7 @@ def main():
                      "check_flux.py", "check_inverse.py", "check_short.py",
                      "check_products.py", "check_disk.py", "check_zeros.py",
                      "check_calibrated.py", "check_projected.py", "check_cells.py",
-                     "check_contacts.py", "check_jets.py", "check_windows.py"):
+                     "check_contacts.py", "check_jets.py", "check_dipoles.py", "check_windows.py"):
             subprocess.run([sys.executable, "-I", "-B", "-W", "error", HERE / test], check=True)
         if args.sources_only:
             print("PASS pinned inputs and finite checks. No Lean compilation.")

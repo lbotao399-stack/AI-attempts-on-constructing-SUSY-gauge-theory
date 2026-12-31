@@ -113,6 +113,14 @@ input placeholder `P.limit`. The construction actually replaces it.
 stress identities, the half multiplet and the short-distance rotation
 comparison are needed before applying that argument.
 
+[`DipoleClaim`](reflected-panel.md) replaces `spin` and `half` in this
+last version by `Dipole.joint` at every selection. The physical price
+is one upper bound on a real expression in 137 centered pairs at
+the same two test positions. Neither a free choice of the coefficients
+at each measured row nor an independently constructed limit is used.
+The rotation comparison, dimension bounds, label operations and
+stress Ward identity remain necessary.
+
 The word test for interaction and the mixed rank test have different
 domains and neither implies the other here.
 
