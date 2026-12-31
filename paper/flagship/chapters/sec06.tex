@@ -278,8 +278,35 @@ Put $H_s(d)=\mathsf P_s(d)+\frac{11}{3\pi^2}\log\frac1d$. We claim that $\abs{H_
 \begin{equation}\label{eq:flow-tele}
  u_{g,s}+\frac{11}{3\pi^2}\log L=\lim_{d\downarrow0}\bigl\{H_{s+1}(d)-H_s(Ld)\bigr\}.
 \end{equation}
-In the sum over $i\le s<i+k$ take the cut $M_{s+1,i+k}\,d$ on the fine side of step $s$. Its coarse side then has the cut $M_{s,i+k}\,d$, which is the fine side of the next step. All intermediate terms cancel, and two terms of size $C_g$ remain.
+In the sum over $i\le s<i+k$ take the cut $M_{s+1,i+k}\,d$ on the fine side of step $s$. Its coarse side then has the cut $M_{s,i+k}\,d$, which is the fine side of the next step. All intermediate terms cancel, and two terms of size $C_g$ remain (Figure~\ref{fig:flow-telescope}).
 \end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,x=1.0cm,y=0.85cm]
+\node[draw=blue!60!black,fill=blue!7,rounded corners=2pt,inner sep=4pt] (h3) at (0,0)
+  {$+H_{i+k}(d)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h2a) at (3.2,0.55)
+  {$-H_{i+k-1}(Ld)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h2b) at (3.2,-0.55)
+  {$+H_{i+k-1}(Ld)$};
+\node at (5.75,0) {$\cdots$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h1a) at (8.2,0.55)
+  {$-H_{i+1}(M_{i+1,i+k}d)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h1b) at (8.2,-0.55)
+  {$+H_{i+1}(M_{i+1,i+k}d)$};
+\node[draw=blue!60!black,fill=blue!7,rounded corners=2pt,inner sep=4pt] (h0) at (11.75,0)
+  {$-H_i(M_{i,i+k}d)$};
+\draw[->,blue!60!black,thick] (h3)--(h2a) node[midway,above left=-1pt,font=\scriptsize] {step $i{+}k{-}1$};
+\draw[->,black!60,thick] (h2b)--(5.25,0);
+\draw[->,black!60,thick] (6.25,0)--(h1a);
+\draw[->,blue!60!black,thick] (h1b)--(h0) node[midway,below right=-1pt,font=\scriptsize] {step $i$};
+\draw[red!65!black,thick,<->] (h2a)--(h2b) node[midway,right=2pt,font=\scriptsize] {cancel};
+\draw[red!65!black,thick,<->] (h1a)--(h1b) node[midway,right=2pt,font=\scriptsize] {cancel};
+\end{tikzpicture}
+\caption{Telescoping of the one-loop lattice increments in \eqref{eq:flow-tele}. Rescaling the infrared momentum cut $d$ by the block ratio $L$ at each step aligns the coarse term $-H_s(M_{s,i+k}d)$ of step $s$ with the fine term $+H_s(M_{s,i+k}d)$ of step $s-1$, leaving only the two endpoint remainders bounded by $2C_g$ regardless of the number $k$ of steps.}
+\label{fig:flow-telescope}
+\end{figure}
 
 \begin{proof}[Proof of Theorem~\ref{thm:oneloop}, gluino]
 On a finite torus let $\Pi_s$ be the second derivative of the negative logarithm of the gluino overlap $\ip{\Omega_+}{v_s}$ of the stationary data at level $s$, along the two waves $X\cos(q\cdot u)$, $X\sin(q\cdot u)$ of direction $1$ with $q=\frac{2\pi}{n_s}e_0$. Put $\mathcal J_s=\Pi_s/(n_s^4q^2)$. Expanding at small momentum and subtracting the response to a longitudinal wave, which is zero by gauge invariance, one finds for $r\ge3\abs q$ the integrand

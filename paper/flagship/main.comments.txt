@@ -92,3 +92,43 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: revised the closing paragraph of Section 1 to acknowledge frankly that our multi-scale RG architecture and massless overlap-fermion filled-state route were strongly inspired by [nov] (and part of our Lean formalization adapts their published Lean library), while stating clearly that all proofs here are self-contained and highlighting the mechanisms developed from scratch for supersymmetry.
 ================================================================================
+
+================================================================================
+[2026-12-31 07:16 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.1 ("Links, plaquettes and the weight of the gauge field"), Page 8 (4 inline comments + manuscript-wide lattice figure request)
+
+Comment 3.1 — Location: Paragraph heading "Why links are group elements"
+Selected Excerpt:
+Why links are group elements
+Verbatim User Comment:
+这句话有点太蠢了。就说links are group elements（Wilson line)即可。
+然后文章里适当配图。当初claude写作几乎没这个能力，你涉及lattice的帮助适当配一下，大约一共20-30张图是合理的。
+有些作用顺序的，例如2.2式子就很适合配图
+Status / Action Summary:
+Addressed: replaced "Why links are group elements" with "Links as Wilson lines", redrew Figure 2.1 to show the explicit 4-step path/matrix multiplication order (1)(2)(3)(4) and intermediate-corner gauge cancellation in Eq. (2.2), and added 7 new in-situ lattice & operator-ordering vector TikZ figures across Sections 2, 3, 5, 6, and 10 (bringing total manuscript figures from 20 to 27).
+
+Comment 3.2 — Location: Definition of link variable U_{x,\mu}
+Selected Excerpt:
+a gauge field assigns a matrix Ux,\mu \in SU(2) to the link from x to x + \hat\mu, and U^{-1}_{x,\mu} to the reversed link
+Verbatim User Comment:
+here, please  make sure the definition is clear, it is somewhat e^{-i \int _x^x+\mu A} or what
+Status / Action Summary:
+Addressed: wrote out Eq. (2.1) explicitly as U_{x,\mu} = \overrightarrow{\mathcal P}\exp(-i\int_0^a A_\mu^A(x+s\hat\mu)t_A\,ds) with left-to-right path ordering from s=0 (at x) to s=a (at x+a\hat\mu), solving dW/ds = -i W(s) A_\mu(x+s\hat\mu) so that U^g_{x,\mu} = g(x) U_{x,\mu} g(x+\hat\mu)^{-1} and U_p = \exp(-i a^2 F_{\mu\nu}(x) + O(a^3)).
+
+Comment 3.3 — Location: End of paragraph 1 of Section 2.1
+Selected Excerpt:
+A discretized potential A\mu would have it only up to terms of order a.
+Verbatim User Comment:
+说法有点怪
+Status / Action Summary:
+Addressed: removed the awkward straw-man comparison with a naively discretized potential A_\mu.
+
+Comment 3.4 — Location: Paragraph 2 of Section 2.1
+Selected Excerpt:
+The second advantage is compactnes
+Verbatim User Comment:
+感觉这个不用强调，A变成Wilson line来代替是众所周知的，不用对比一个极其蠢的方案
+Status / Action Summary:
+Addressed: removed the redundant "The second advantage is compactness" comparison paragraph and stated the normalized Haar measure dU_{x,\mu} on SU(2) \cong S^3 directly inside the Wilson-line definition paragraph.
+================================================================================

@@ -6,19 +6,20 @@ Let $\Lambda=(\Z/n)^4$ with $n$ even. The lattice spacing is $a$ and the period 
 
 \subsection{Links, plaquettes and the weight of the gauge field}\label{sec:lattice-gauge}
 
-\paragraph{Why links are group elements.} Let $\psi$ be a field in a representation $\rho$ of $\SU(2)$. Its values at two different points transform with two different matrices $\rho(g(x))$, $\rho(g(y))$, so their difference has no covariant meaning. One has to transport $\psi(y)$ to $x$ first. For the covariant derivative $\nabla_\mu=\partial_\mu-\ii A^A_\mu\rho(t_A)$, $t_A=\frac12\sigma_A$, the transport along a short straight line is $\rho(U)$ with $U\approx\exp(-\ii aA^A_\mu t_A)$. On a lattice only the transports between neighbours are needed. Following Wilson~\cite{wilson} we take them as the variables: a gauge field assigns a matrix $U_{x,\mu}\in\SU(2)$ to the \emph{link} from $x$ to $x+\hat\mu$, and $U_{x,\mu}^{-1}$ to the reversed link. A gauge transformation is a function $g:\Lambda\to\SU(2)$. It acts by
+\paragraph{Links as Wilson lines.} Let $\psi$ be a field in a representation $\rho$ of $\SU(2)$ transforming as $\psi^g(x)=\rho(g(x))\psi(x)$. For a smooth connection with covariant derivative $\nabla_\mu=\partial_\mu-\ii A^A_\mu\rho(t_A)$, $t_A=\frac12\sigma_A$, parallel transport along the straight segment from $x$ to $x+a\hat\mu$ is given by the Wilson line
+\begin{equation}\label{eq:lattice-wilsonline}
+U_{x,\mu}=\overrightarrow{\mathcal P}\exp\Bigl(-\ii\int_0^a A^A_\mu(x+s\hat\mu)\,t_A\,\dd s\Bigr),
+\end{equation}
+where $\overrightarrow{\mathcal P}$ orders matrix factors from left ($s=0$, at $x$) to right ($s=a$, at $x+a\hat\mu$), solving $\frac{\dd}{\dd s}W(s)=-\ii\,W(s)A^A_\mu(x+s\hat\mu)t_A$ with $W(0)=1$. Then $\rho(U_{x,\mu})\psi(x+a\hat\mu)$ transforms at $x$, and $a^{-1}(\rho(U_{x,\mu})\psi(x+a\hat\mu)-\psi(x))\to\nabla_\mu\psi(x)$ as $a\to0$. Following Wilson~\cite{wilson}, on the lattice $\Lambda$ we take these parallel-transport group elements directly as the dynamical variables: a gauge field assigns $U_{x,\mu}\in\SU(2)$ to each oriented link from $x$ to $x+\hat\mu$ (and $U_{x,\mu}^{-1}$ to the reversed link from $x+\hat\mu$ to $x$), integrated with the normalized bi-invariant Haar measure $\dd U_{x,\mu}$ on $\SU(2)\cong S^3$. A lattice gauge transformation $g:\Lambda\to\SU(2)$ acts by
 \begin{equation}\label{eq:lattice-gauge}
 U^g_{x,\mu}=g(x)\,U_{x,\mu}\,g(x+\hat\mu)^{-1}.
 \end{equation}
-Gauge invariance therefore holds exactly at finite $a$. A discretized potential $A_\mu$ would have it only up to terms of order $a$.
 
-The second advantage is compactness. $\SU(2)$ is a three-sphere, and it carries a unique probability measure $\dd U$ that is invariant under $U\mapsto gU$ and $U\mapsto Ug$, the Haar measure. The integral over all links is finite without gauge fixing, and there are no ghosts.
-
-\paragraph{Plaquettes.} The smallest closed paths are the squares $p=(x;\mu,\nu)$, called \emph{plaquettes}. The transport around a plaquette is
+\paragraph{Plaquettes.} The smallest closed paths are the oriented elementary squares $p=(x;\mu,\nu)$, called \emph{plaquettes}. Traversing $x\to x+\hat\mu\to x+\hat\mu+\hat\nu\to x+\hat\nu\to x$ multiplies the four link matrices from left to right in path order (Figure~\ref{fig:lattice-links}),
 \begin{equation}\label{eq:lattice-plaquette}
 U_p=U_{x,\mu}\,U_{x+\hat\mu,\nu}\,U_{x+\hat\nu,\mu}^{-1}\,U_{x,\nu}^{-1}.
 \end{equation}
-A gauge transformation conjugates it by $g(x)$. For a smooth field $U_p=\exp(-\ii a^2F^A_{\mu\nu}t_A+O(a^3))$. The eigenvalues of $U_p$ are $\ee^{\pm\ii\theta}$. Hence, in the operator norm,
+Under \eqref{eq:lattice-gauge} the factors $g(y)^{-1}g(y)=1$ cancel at the three intermediate corners $y=x+\hat\mu$, $x+\hat\mu+\hat\nu$ and $x+\hat\nu$, so $U_p^g=g(x)\,U_p\,g(x)^{-1}$ and $\Tr U_p$ is gauge invariant. By the Baker--Campbell--Hausdorff formula for \eqref{eq:lattice-wilsonline}, a smooth connection gives $U_p=\exp(-\ii a^2F^A_{\mu\nu}(x)t_A+O(a^3))$ with $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu-\ii[A_\mu,A_\nu]$. The eigenvalues of $U_p$ are $\ee^{\pm\ii\theta}$. Hence, in the operator norm,
 \begin{equation}\label{eq:lattice-chord}
 \norm{1-U_p}^2=2-2\cos\theta=2-\Tr U_p\approx\tfrac14a^4F^A_{\mu\nu}F^A_{\mu\nu}\qquad(\text{no sum over }\mu,\nu).
 \end{equation}
@@ -34,38 +35,43 @@ Let $f(U)=\exp\bigl[-\bigl(1-4\varepsilon_0^{-2}(2-\Tr U)\bigr)^{-1}\bigr]$ if $
 \begin{equation}\label{eq:lattice-weight}
 c(U)=\int_{\SU(2)}f(V)\,f(U^{-1}V)\,\dd V,\qquad W_\beta(U)=c(U)\,\ee^{\frac\beta2\Tr U},\qquad \beta=\frac4{g^2}.
 \end{equation}
-The weight of a gauge field is $\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu}$. A gauge field is \emph{admissible} if $\norm{1-U_p}\le\varepsilon_0$ for all $p$.
+The weight of a gauge field is $\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu}$ (Figure~\ref{fig:lattice-links}, right). A gauge field is \emph{admissible} if $\norm{1-U_p}\le\varepsilon_0$ for all $p$.
 \end{definition}
 
-\begin{figure}[t]
+\begin{figure}[ht]
 \centering
-\begin{tikzpicture}[font=\small,>=Stealth]
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
 \begin{scope}
-\foreach \x in {0,1.3,2.6,3.9} \foreach \y in {0,1.3,2.6} \fill[black!45] (\x,\y) circle (1.3pt);
-\draw[blue!55!black,line width=1pt,->] (0,0)--(1.24,0);
-\node[below] at (0.65,-0.05) {$U_{x,\mu}$};
-\node[left] at (0,0) {$x$};
-\fill (0,0) circle (1.7pt); 
-\draw[red!60!black,line width=1pt,->] (1.3,1.3)--(2.54,1.3);
-\draw[red!60!black,line width=1pt,->] (2.6,1.3)--(2.6,2.54);
-\draw[red!60!black,line width=1pt,->] (2.6,2.6)--(1.36,2.6);
-\draw[red!60!black,line width=1pt,->] (1.3,2.6)--(1.3,1.36);
-\node at (1.95,1.95) {$U_p$};
-\draw[->,black!60] (3.2,0)--(3.8,0) node[midway,below] {$\hat\mu$};
-\draw[->,black!60] (3.2,0)--(3.2,0.6) node[midway,right] {$\hat\nu$};
+\foreach \x in {0,2.7} \foreach \y in {0,2.3} \fill[black!80] (\x,\y) circle (1.8pt);
+\draw[blue!60!black,line width=1.1pt,->] (0.08,0)--(2.58,0)
+  node[midway,below=2pt] {\textbf{(1)}\ $U_{x,\mu}$};
+\draw[blue!60!black,line width=1.1pt,->] (2.7,0.08)--(2.7,2.18)
+  node[midway,right=3pt] {\textbf{(2)}\ $U_{x+\hat\mu,\nu}$};
+\draw[red!65!black,line width=1.1pt,->] (2.62,2.3)--(0.12,2.3)
+  node[midway,above=2pt] {\textbf{(3)}\ $U_{x+\hat\nu,\mu}^{-1}$};
+\draw[red!65!black,line width=1.1pt,->] (0,2.22)--(0,0.12)
+  node[midway,left=3pt] {\textbf{(4)}\ $U_{x,\nu}^{-1}$};
+\draw[black!55,->,thick] (1.35,0.72) arc (-90:195:0.43);
+\node at (1.35,1.15) {$U_p$};
+\node[below left=1pt] at (0,0) {$x$};
+\node[below right=1pt] at (2.7,0) {$x{+}\hat\mu$};
+\node[above right=1pt] at (2.7,2.3) {$x{+}\hat\mu{+}\hat\nu$};
+\node[above left=1pt] at (0,2.3) {$x{+}\hat\nu$};
+\node[align=center] at (1.35,-0.98)
+  {$U_p^g=g_x U_{x,\mu}\!\underbrace{g_{x+\hat\mu}^{-1}g_{x+\hat\mu}}_{1}\!U_{x+\hat\mu,\nu}\cdots U_{x,\nu}^{-1}g_x^{-1}$};
 \end{scope}
-\begin{scope}[xshift=6.3cm]
-\draw[->] (0,0)--(5.4,0) node[below left=3pt and -6pt] {$\norm{1-U}$};
-\draw[->] (0,0)--(0,2.8);
-\draw[black!55,dashed] plot[domain=0:4.9,samples=60] (\x,{2.4*exp(-0.16*\x*\x)});
-\draw[blue!55!black,line width=1pt] plot[domain=0:2.55,samples=60] (\x,{2.4*exp(-0.16*\x*\x)*exp(0.7-0.7/(1-(\x/2.7)^2))});
-\draw[blue!55!black,line width=1pt] (2.55,0.01)--(4.9,0.01);
+\begin{scope}[xshift=7.3cm,yshift=-0.35cm]
+\draw[->] (0,0)--(5.3,0) node[below left=3pt and -6pt] {$\norm{1-U_p}$};
+\draw[->] (0,0)--(0,2.85);
+\draw[black!55,dashed] plot[domain=0:4.8,samples=60] (\x,{2.45*exp(-0.16*\x*\x)});
+\draw[blue!60!black,line width=1pt] plot[domain=0:2.55,samples=60] (\x,{2.45*exp(-0.16*\x*\x)*exp(0.7-0.7/(1-(\x/2.7)^2))});
+\draw[blue!60!black,line width=1pt] (2.55,0.01)--(4.8,0.01);
 \draw (2.7,0.07)--(2.7,-0.07) node[below] {$\varepsilon_0$};
-\node[black!65] at (3.6,1.2) {$\ee^{\frac\beta2\Tr U}$};
-\node[blue!55!black] at (0.95,0.75) {$W_\beta(U)$};
+\node[black!65] at (3.65,1.25) {$\ee^{\frac\beta2\Tr U_p}$};
+\node[blue!60!black] at (1.05,0.8) {$W_\beta(U_p)$};
 \end{scope}
 \end{tikzpicture}
-\caption{Left: a link variable is the parallel transport along one lattice bond, and $U_p$ is the transport around an elementary square. Right: the plaquette weight. The Wilson factor (dashed) prefers $U_p\approx1$; the smooth cutoff $c$ removes all plaquettes with $\norm{1-U_p}\ge\varepsilon_0$.}
+\caption{Left: path and matrix-multiplication order in \eqref{eq:lattice-plaquette}. Factors along $x\to x+\hat\mu\to x+\hat\mu+\hat\nu\to x+\hat\nu\to x$ stand from left to right as \textbf{(1)(2)(3)(4)}, with reversed bonds inverted; gauge factors $g_y^{-1}g_y=1$ cancel at the three intermediate corners, leaving $U_p^g=g_xU_pg_x^{-1}$. Right: the plaquette weight $W_\beta(U_p)=c(U_p)\ee^{\frac\beta2\Tr U_p}$ vanishes for $\norm{1-U_p}\ge\varepsilon_0$.}
 \label{fig:lattice-links}
 \end{figure}
 
@@ -84,7 +90,36 @@ The meaning of the last property is seen in the integral over the gauge field al
 \begin{equation}\label{eq:lattice-transfer}
 T=PMKMP\ge0,\qquad \Tr T^n=\int\prod_pW_\beta(U_p)\,\dd U .
 \end{equation}
-For the second formula write each $P$ as an integral over gauge transformations $h$ of the slice. The kernel $W_\beta(h(x)U'_eh(y)^{-1}U_e^{-1})$ is the weight of a temporal plaquette with the temporal links $h(x)$, $h(y)$. Outside its kernel one can write $T=\ee^{-a\hH}$ with a Hamiltonian that is bounded below.
+For the second formula write each $P$ as an integral over gauge transformations $h$ of the slice. The kernel $W_\beta(h(x)U'_eh(y)^{-1}U_e^{-1})$ is the weight of a temporal plaquette with the temporal links $h(x)$, $h(y)$ (Figure~\ref{fig:lattice-transfer}). Outside its kernel one can write $T=\ee^{-a\hH}$ with a Hamiltonian that is bounded below.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[scale=0.92]
+\draw[blue!60!black,line width=1pt,->] (0,0)--(3.12,0) node[midway,below=2pt] {$U_e$ (slice $x_0$)};
+\draw[blue!60!black,line width=1pt,->] (0,1.75)--(3.12,1.75) node[midway,above=2pt] {$U'_e$ (slice $x_0{+}a$)};
+\draw[red!65!black,line width=1pt,->,densely dashed] (0,0)--(0,1.67) node[midway,left=2pt] {$h(x)$};
+\draw[red!65!black,line width=1pt,->,densely dashed] (3.2,0)--(3.2,1.67) node[midway,right=2pt] {$h(y)$};
+\foreach \x in {0,3.2} \foreach \y in {0,1.75} \fill (\x,\y) circle (1.7pt);
+\node[below left=1pt] at (0,0) {$x$}; \node[below right=1pt] at (3.2,0) {$y$};
+\node[font=\scriptsize] at (1.6,0.88) {$W_\beta(h_x^{-1}U_e h_y U'^{-1}_e)$};
+\end{scope}
+\begin{scope}[xshift=4.85cm,yshift=0.85cm,
+ op/.style={draw=black!50,rounded corners=2pt,minimum height=7.0mm,inner xsep=3.8pt,fill=black!4}]
+\node[op] (p1) at (0,0) {$P$};
+\node[op] (m1) at (1.12,0) {$M$};
+\node[op,fill=blue!7,draw=blue!55!black] (k) at (2.66,0) {$K(U',U)$};
+\node[op] (m2) at (4.2,0) {$M$};
+\node[op] (p2) at (5.32,0) {$P$};
+\node (psi) at (6.58,0) {$\Psi(U)$};
+\foreach \a/\b in {psi/p2,p2/m2,m2/k,k/m1,m1/p1} \draw[->,thick] (\a)--(\b);
+\node[below=10pt,align=center,text width=6.9cm,font=\scriptsize] at (3.3,0)
+  {action order (right to left): gauge projection $P\to$ half spatial weight $M\to$ temporal kernel $K\to M\to P$};
+\end{scope}
+\end{tikzpicture}
+\caption{The positive transfer matrix $T=PMKMP$ in \eqref{eq:lattice-transfer}. Left: integrating the gauge projection $P$ over slice gauge transformations $h(x)$ supplies the temporal links of each space-time plaquette. Right: right-to-left operator order acting on a wave function $\Psi(U)$ of one time slice.}
+\label{fig:lattice-transfer}
+\end{figure}
 
 Near $U=1$ the function $\log c(U)$ is a constant minus a multiple of $2-\Tr U$, up to terms of higher order. The cutoff shifts the bare coupling $\beta$ by a finite number and adds terms of higher dimension. In the integral it removes configurations whose Wilson weight is of the order $\ee^{-\beta\varepsilon_0^2/2}$.
 
@@ -137,7 +172,41 @@ For $U=1$ all shifts are diagonal in momentum space, with $p_\mu\in\frac{2\pi}n(
 \begin{equation}\label{eq:lattice-free}
 D(p)=\frac12\Bigl(1+\frac{k(p)+\ii\sum_\mu\gamma^\mu\sin p_\mu}{\omega(p)}\Bigr),\qquad \omega^2=1+\sum_{\mu\ne\nu}(1-\cos p_\mu)(1-\cos p_\nu)\ge1 .
 \end{equation}
-Near $p=0$ this is $\frac\ii2\sum\gamma^\mu p_\mu+O(p^2)$, one massless fermion, and $\Dov\to\gamma^\mu\nabla_\mu$. At the other corners $D=1$.
+Near $p=0$ this is $\frac\ii2\sum\gamma^\mu p_\mu+O(p^2)$, one massless fermion, and $\Dov\to\gamma^\mu\nabla_\mu$. At the other corners $D=1$ (Figure~\ref{fig:lattice-overlap}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[x=0.56cm,y=0.95cm]
+\draw[->] (-0.4,0)--(8.8,0);
+\draw[->] (0,-1.45)--(0,1.65) node[above] {$\sgn k(p)$};
+\draw[black!25,dashed] (0,1)--(8.2,1) (0,-1)--(8.2,-1);
+\node[left] at (0,1) {$+1$}; \node[left] at (0,-1) {$-1$};
+\fill[blue!65!black] (0,-1) circle (2.3pt) node[below right=2pt] {$p=0$ ($1$ physical mode)};
+\foreach \n/\m/\x in {1/4/2.0,2/6/4.0,3/4/6.0,4/1/8.0}{
+  \fill[red!65!black] (\x,1) circle (2.1pt);
+  \draw (\x,0.06)--(\x,-0.06) node[below] {$\n$};
+  \node[above=1pt,red!65!black,font=\scriptsize] at (\x,1) {$\binom{4}{\n}=\m$};
+}
+\node[font=\scriptsize] at (5.1,-0.55) {number of components $p_\mu=\pi$};
+\node[red!65!black] at (5.0,0.48) {$15$ doubler corners ($k>0$)};
+\end{scope}
+\begin{scope}[xshift=7.75cm,yshift=0.1cm,scale=1.15]
+\draw[->] (-0.4,0)--(2.5,0) node[right] {$\re z$};
+\draw[->] (0,-1.2)--(0,1.3) node[above] {$\im z$};
+\draw[blue!60!black,line width=1pt] (1,0) circle (1);
+\fill[black!55] (1,0) circle (1.3pt) node[below=2pt,font=\scriptsize] {$\frac12$};
+\fill[blue!65!black] (0,0) circle (2.1pt) node[below left=1pt] {$z=0$};
+\fill[red!65!black] (2,0) circle (2.1pt) node[above right=1pt] {$z=1$};
+\draw[black!50,->,densely dashed] (2.05,0.92)--(1.68,0.74);
+\node[right,font=\scriptsize,align=left] at (1.92,1.02) {$\abs{1-2z}=1$\\$D+D^\dagger=2D^\dagger D$};
+\node[blue!65!black,left,font=\scriptsize,align=right] at (-0.08,0.52) {physical\\$p\approx0$};
+\node[red!65!black,right,font=\scriptsize] at (2.04,-0.32) {$15$ doublers};
+\end{scope}
+\end{tikzpicture}
+\caption{Removal of lattice doublers without breaking chiral symmetry. Left: the Wilson mass shift $k(p)=-1+\sum_\mu(1-\cos p_\mu)$ is negative at $p=0$ and positive at the $\sum_{r=1}^4\binom{4}{r}=15$ Brillouin-zone corners, separating $\sgn H(0)=-\gamma_5$ from $\sgn H=+\gamma_5$ across a spectral gap. Right: eigenvalues $z$ of $D=\frac12(1+\gamma_5\sgn H)$ lie on the Ginsparg--Wilson circle $\abs{1-2z}=1$, placing the massless gluino at $z=0$ and all fifteen doublers at $z=1$.}
+\label{fig:lattice-overlap}
+\end{figure}
 
 The definition makes sense if $H$ has no zero mode. This is where the cutoff in the gauge weight enters. The following bound is due to Hern\'andez, Jansen and L\"uscher~\cite{hjl}. We give the proof because the same computation is needed for other representations.
 

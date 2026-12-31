@@ -17,12 +17,52 @@ Repeated colour indices are summed, and $v\cdot w=v^Aw^A$. The field strength at
   \gamma(F)=\tfrac12\sum_{\rho,\sigma}F_{\rho\sigma}\gamma_\rho\gamma_\sigma ,\qquad
   \nabla^c_\mu=\tfrac12(T_\mu-T_\mu^\dagger),\qquad K=\sum_\mu\gamma_\mu\nabla^c_\mu .
 \]
-$T_\mu$ is the shift by one site with parallel transport, and $\partial^c_\mu$ is the central difference without transport. $X_{e,A}$ is the derivative of a function of the links along $U_e\mapsto\ee^{-\ii st_A}U_e$ at $s=0$. Two links in the direction $\nu$ touch the site $o$. We combine their derivatives, both transported to $o$, and define the gauge force:
+$T_\mu$ is the shift by one site with parallel transport, and $\partial^c_\mu$ is the central difference without transport. $X_{e,A}$ is the derivative of a function of the links along $U_e\mapsto\ee^{-\ii st_A}U_e$ at $s=0$. Two links in the direction $\nu$ touch the site $o$. We combine their derivatives, both transported to $o$, and define the gauge force (Figure~\ref{fig:ward-clover}):
 \begin{equation}\label{eq:ward-force}
  \mathcal X^A_\nu(o)=X_{(o,\nu),A}+(\Ad U^{-1}_{o-\hat\nu,\nu})^{AB}X_{(o-\hat\nu,\nu),B},\qquad
  E^A_\nu(o)=\frac{g^2}2\,\mathcal X^A_\nu(o)\sum_p\log W_\beta(U_p).
 \end{equation}
 For smooth fields $E_\nu\approx\sum_\mu\nabla_\mu F_{\mu\nu}$. The force is used only under the integral, where its product with the weight is a smooth function on the group.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[scale=0.92]
+\foreach \x in {-1.5,0,1.5} \foreach \y in {-1.5,0,1.5} \fill[black!45] (\x,\y) circle (1.3pt);
+\foreach \sx/\sy in {1/1,-1/1,-1/-1,1/-1}{
+  \fill[blue!7] (0,0) rectangle (\sx*1.38,\sy*1.38);
+}
+\draw[blue!60!black,line width=0.9pt,->] (0.08,0.08)--(1.38,0.08)--(1.38,1.38)--(0.08,1.38)--(0.08,0.16);
+\draw[blue!60!black,line width=0.9pt,->] (-0.08,0.08)--(-0.08,1.38)--(-1.38,1.38)--(-1.38,0.08)--(-0.16,0.08);
+\draw[blue!60!black,line width=0.9pt,->] (-0.08,-0.08)--(-1.38,-0.08)--(-1.38,-1.38)--(-0.08,-1.38)--(-0.08,-0.16);
+\draw[blue!60!black,line width=0.9pt,->] (0.08,-0.08)--(0.08,-1.38)--(1.38,-1.38)--(1.38,-0.08)--(0.16,-0.08);
+\fill (0,0) circle (2.2pt) node[above right=1pt] {$o$};
+\draw[->,black!65] (1.75,-1.4)--(2.35,-1.4) node[right] {$\hat\mu$};
+\draw[->,black!65] (1.75,-1.4)--(1.75,-0.8) node[above] {$\hat\nu$};
+\node[font=\scriptsize] at (0,-1.88)
+  {clover $F_{\mu\nu}(o)=\frac18\sum_{p\ni o}(U_p-U_p^{-1})$};
+\end{scope}
+\begin{scope}[xshift=6.6cm,yshift=0.05cm,scale=0.95]
+\fill (-2.6,0) circle (1.9pt) node[above=3pt] {$o{-}\hat\nu$};
+\fill (0,0) circle (2.3pt) node[above=3pt] {$o$};
+\fill (2.6,0) circle (1.9pt) node[below=3pt] {$o{+}\hat\nu$};
+\draw[red!65!black,line width=1.1pt,->] (-2.5,0)--(-0.1,0)
+  node[midway,above=2pt] {$U_{o-\hat\nu,\nu}$};
+\draw[blue!65!black,line width=1.1pt,->] (0.1,0)--(2.5,0)
+  node[midway,below=2pt] {$U_{o,\nu}$};
+\node[blue!65!black,align=center,font=\scriptsize] at (1.4,1.02)
+  {left variation at $o$:\\$\ee^{-\ii s t_A}U_{o,\nu}\mapsto X_{(o,\nu),A}$};
+\draw[blue!65!black,->,thin] (0.95,0.68)--(0.28,0.12);
+\node[red!65!black,align=center,font=\scriptsize] at (-1.25,-1.02)
+  {varied at $o{-}\hat\nu$, transported to $o$:\\$(\Ad U_{o-\hat\nu,\nu}^{-1})^{AB}X_{(o-\hat\nu,\nu),B}$};
+\draw[red!65!black,->,thin,bend left=18] (-2.1,-0.66)--(-0.18,-0.14);
+\node[font=\scriptsize] at (0.1,-1.85)
+  {both terms of $\mathcal X_\nu^A(o)$ act in the colour frame of site $o$};
+\end{scope}
+\end{tikzpicture}
+\caption{Lattice curvature and gauge-force stencils at a site $o$. Left: the four-plaquette clover average starts and ends every loop at $o$, so $F_{\mu\nu}(o)$ conjugates by $g(o)$ and respects all axis reflections. Right: in \eqref{eq:ward-force} the left Lie derivative on the incoming bond $(o-\hat\nu,\nu)$ is parallel-transported forward by $\Ad U_{o-\hat\nu,\nu}^{-1}$ before adding $X_{(o,\nu),A}$.}
+\label{fig:ward-clover}
+\end{figure}
 
 An integral does not change when its variables are changed. This is the whole content of the equations of motion in a quantum theory. For the gluino it says that the integral of a derivative $\partial/\partial\lambda$ is zero. For a link it is the invariance of Haar measure (Proposition~\ref{prop:exact}).
 
@@ -110,7 +150,38 @@ The QME defect $\mathfrak B$ is an explicit expression. The product rule for the
 \[
  \tfrac12(A_+B_+-A_-B_-)=\tfrac12(A_+-A_-)B+\tfrac12A(B_+-B_-)+\tfrac12\big[(A_+-A)(B_+-B)-(A_--A)(B_--B)\big].
 \]
-Use it in $\sum_\mu\partial^c_\mu\mathsf S_\mu$, together with $\gamma_\rho\gamma_\sigma\gamma_\mu=\gamma_{\rho\sigma\mu}+\delta_{\sigma\mu}\gamma_\rho-\delta_{\rho\mu}\gamma_\sigma$ for $\rho\ne\sigma$, where $\gamma_{\rho\sigma\mu}$ is antisymmetrized. The main terms are $\gamma(F)\cdot K\lambda-\sum(\nabla^c_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda$. Split the force into the part $E^{\rm W}$ of the Wilson weight $\ee^{\frac\beta2\Tr U}$ and the part $E^c$ of the cutoff. Then $\mathfrak B$ is the sum of the six terms in Table~\ref{ward:tab-parts}.
+Use it in $\sum_\mu\partial^c_\mu\mathsf S_\mu$, together with $\gamma_\rho\gamma_\sigma\gamma_\mu=\gamma_{\rho\sigma\mu}+\delta_{\sigma\mu}\gamma_\rho-\delta_{\rho\mu}\gamma_\sigma$ for $\rho\ne\sigma$, where $\gamma_{\rho\sigma\mu}$ is antisymmetrized. The main terms are $\gamma(F)\cdot K\lambda-\sum(\nabla^c_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda$. Split the force into the part $E^{\rm W}$ of the Wilson weight $\ee^{\frac\beta2\Tr U}$ and the part $E^c$ of the cutoff. Then $\mathfrak B$ is the sum of the six terms in Table~\ref{ward:tab-parts} (Figure~\ref{fig:ward-stencils}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}
+\fill (0,0) circle (2.1pt) node[below=3pt] {$o$};
+\fill (2.9,0) circle (2.1pt) node[below=3pt] {$o{+}\hat\mu$};
+\draw[blue!60!black,line width=1.1pt,->] (0.1,0)--(2.8,0) node[midway,below=3pt] {$U_{o,\mu}$};
+\draw[red!65!black,->,thick,bend right=26] (2.75,0.18) to node[midway,above=2pt,font=\scriptsize]
+  {$\Ad U_{o,\mu}\,\lambda_{o+\hat\mu}$} (0.2,0.18);
+\node[align=center,font=\scriptsize] at (1.45,-1.02)
+  {$\delta_\xi U_{o,\mu}$ multiplies $t_AU_{o,\mu}$ on the left\\by the transported endpoint average};
+\end{scope}
+\begin{scope}[xshift=7.35cm]
+\fill (-2.1,0) circle (1.9pt) node[below=3pt] {$o{-}\hat\mu$};
+\fill (0,0) circle (2.1pt) node[below=3pt] {$o$};
+\fill (2.1,0) circle (1.9pt) node[below=3pt] {$o{+}\hat\mu$};
+\draw[black!50,thick] (-2.1,0)--(2.1,0);
+\draw[blue!60!black,<->,thick] (-2.0,0.34)--(2.0,0.34)
+  node[midway,above=2pt,font=\scriptsize] {central difference $\partial_\mu^c(AB)=\frac12(A_+B_+-A_-B_-)$};
+\draw[red!65!black,<->,thick] (0.06,-0.55)--(2.04,-0.55)
+  node[midway,below=2pt,font=\scriptsize] {$\delta_\mu^+A\,\delta_\mu^+B$};
+\draw[red!65!black,<->,thick] (-2.04,-0.55)--(-0.06,-0.55)
+  node[midway,below=2pt,font=\scriptsize] {$-\delta_\mu^-A\,\delta_\mu^-B$};
+\node[font=\scriptsize] at (0,-1.28)
+  {Leibniz defect $\to$ first piece of $\mathfrak B_\alpha$};
+\end{scope}
+\end{tikzpicture}
+\caption{Lattice stencils entering the supersymmetry identity \eqref{eq:ward-susy}. Left: in \eqref{eq:ward-Q} the gluino bilinear at $o+\hat\mu$ is transported back to $o$ by $\Ad U_{o,\mu}$ so that both endpoints multiply $t_AU_{o,\mu}$ from the left. Right: across $o-\hat\mu,o,o+\hat\mu$ the central difference $\partial_\mu^c\mathsf S_\mu$ misses the continuum Leibniz rule by quadratic forward/backward differences, generating the QME defect $\mathfrak B_\alpha$ of Table~\ref{ward:tab-parts}.}
+\label{fig:ward-stencils}
+\end{figure}
 
 \begin{table}[ht]
 \centering\small

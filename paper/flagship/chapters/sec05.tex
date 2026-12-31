@@ -208,10 +208,59 @@ Write the condition that $\Gamma_1,\dots,\Gamma_k$ are disjoint as $\prod_{i<i'}
 \[
  \sum_{k\ge0}\frac1{(k+1)!}\sum_{\Gamma_0,\dots,\Gamma_k}\varphi(\mathcal G)\prod_i\rho(\Gamma_i),\qquad\varphi(\mathcal G)=\sum_{\mathcal C\subset\mathcal G\text{ connected}}(-1)^{\abs{\mathcal C}},
 \]
-where $\mathcal G$ is the graph of overlaps and $\mathcal C$ runs over its connected subgraphs with all vertices. There are large cancellations. If three clusters all meet each other, the three trees contribute $+1$ each and the triangle $-1$, so that $\varphi=2$. Assign to $\mathcal C$ the tree that joins every vertex to the neighbour with the smallest label that is closer to the vertex $0$. The graphs $\mathcal C$ with the same tree $T$ form an interval $T\subset\mathcal C\subset T\cup\mathcal M(T)$. The alternating sum over the interval vanishes unless $\mathcal M(T)=\emptyset$. So $\abs{\varphi(\mathcal G)}$ is at most the number of spanning trees of $\mathcal G$ (Penrose; see \cite{brydges}, and \cite{kp} for a related criterion).
+where $\mathcal G$ is the graph of overlaps and $\mathcal C$ runs over its connected subgraphs with all vertices. There are large cancellations. If three clusters all meet each other, the three trees contribute $+1$ each and the triangle $-1$, so that $\varphi=2$ (Figure~\ref{fig:step-penrose}). Assign to $\mathcal C$ the tree that joins every vertex to the neighbour with the smallest label that is closer to the vertex $0$. The graphs $\mathcal C$ with the same tree $T$ form an interval $T\subset\mathcal C\subset T\cup\mathcal M(T)$. The alternating sum over the interval vanishes unless $\mathcal M(T)=\emptyset$. So $\abs{\varphi(\mathcal G)}$ is at most the number of spanning trees of $\mathcal G$ (Penrose; see \cite{brydges}, and \cite{kp} for a related criterion).
 
 Now fix a tree and sum the clusters from the leaves to the root, whose support contains the given site. A child of $\Gamma$ meets $X_\Gamma$ in one of at most $v\,n_r(X_\Gamma)$ sites, by \eqref{eq:step-cover}. A vertex with $q$ children thus costs $(v\,n)^q\le v^q\,q!\,\ee^n$, and the spare unit of exponent in \eqref{eq:step-B} pays for $\ee^n$. A tree contributes at most $B^{k+1}v^k\prod_iq_i!$. The sum of $\prod_iq_i!$ over labelled trees is $k!$ times the number of plane trees with $k$ edges, which is at most $4^k$. This gives $B\sum_{k\ge k_0}(4vB)^k$.
 \end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[scale=0.88]
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (-0.65,0.48) circle (0.85);
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (0.65,0.48) circle (0.85);
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (0,-0.52) circle (0.85);
+\node at (-0.9,0.72) {$X_{\Gamma_1}$};
+\node at (0.9,0.72) {$X_{\Gamma_2}$};
+\node at (0,-0.52) {$X_{\Gamma_0}$};
+\fill (0,-1.05) circle (1.6pt);
+\node[below=3pt,font=\scriptsize] at (0,-1.38) {root site $x\in X_{\Gamma_0}$};
+\end{scope}
+\node at (2.15,0.0) {$\Longrightarrow$};
+\begin{scope}[xshift=3.45cm,yshift=-0.05cm,scale=0.85,
+ v/.style={circle,fill=black!80,inner sep=1.4pt}]
+\node[font=\scriptsize] at (0.7,1.45) {connected $\mathcal C\subset\mathcal G$};
+\node[v] (a0) at (0.7,-0.55) {}; \node[v] (a1) at (0,0.65) {}; \node[v] (a2) at (1.4,0.65) {};
+\draw[blue!65!black,line width=1pt] (a0)--(a1) (a0)--(a2);
+\draw[black!22,densely dashed] (a1)--(a2);
+\node[below,font=\scriptsize] at (0.7,-0.65) {$+1$};
+
+\begin{scope}[xshift=2.35cm]
+\node[v] (b0) at (0.7,-0.55) {}; \node[v] (b1) at (0,0.65) {}; \node[v] (b2) at (1.4,0.65) {};
+\draw[blue!65!black,line width=1pt] (b0)--(b1) (b1)--(b2);
+\draw[black!22,densely dashed] (b0)--(b2);
+\node[below,font=\scriptsize] at (0.7,-0.65) {$+1$};
+\end{scope}
+
+\begin{scope}[xshift=4.7cm]
+\node[v] (c0) at (0.7,-0.55) {}; \node[v] (c1) at (0,0.65) {}; \node[v] (c2) at (1.4,0.65) {};
+\draw[red!65!black,line width=1pt] (c0)--(c2) (c1)--(c2);
+\node[below,font=\scriptsize,red!65!black] at (0.7,-0.65) {$+1$};
+\end{scope}
+
+\begin{scope}[xshift=7.05cm]
+\node[v] (d0) at (0.7,-0.55) {}; \node[v] (d1) at (0,0.65) {}; \node[v] (d2) at (1.4,0.65) {};
+\draw[red!65!black,line width=1pt] (d0)--(d1)--(d2)--cycle;
+\node[below,font=\scriptsize,red!65!black] at (0.7,-0.65) {$-1$};
+\end{scope}
+\draw[decorate,decoration={brace,mirror,amplitude=3.5pt},red!65!black] (4.65,-1.18)--(8.5,-1.18)
+  node[midway,below=4pt,font=\scriptsize] {cancel ($+1-1=0$)};
+\node[font=\scriptsize] at (4.25,-2.28) {Ursell weight $\varphi(K_3)=1+1+(1-1)=2\le3$ spanning trees};
+\end{scope}
+\end{tikzpicture}
+\caption{Penrose tree cancellation in the cluster expansion (Proposition~\ref{prop:tree}). Left: three mutually overlapping polymer supports on the lattice have complete overlap graph $\mathcal G=K_3$. Right: pairing each tree $T$ with the chords $\mathcal M(T)$ that create no shorter path to vertex $0$ cancels the third tree against the triangle, bounding $\abs{\varphi(\mathcal G)}$ by the number of surviving trees.}
+\label{fig:step-penrose}
+\end{figure}
 
 We apply the proposition with $r$ equal to $b$ up to a constant. The condition $4vB\le\frac12$ then contains a power of $\log y$ and is satisfied if all activities have at least a small power of $g$ or the factor $S^{-1}$. The sizes of the factors follow from \eqref{eq:step-chart}. In a gauge adapted to the support the fine field is at most $C_j'(1+b)^{C_j'}t+g\abs Z$, which is $p_s\,g$. A cubic term of the action costs $\beta(p_sg)^3=p_sg$, a quartic one $p_sg^2$. A term of degree $k$ in $\log\varLambda$ has no factor $\beta$ and costs $p_sg^k$. A term of $E$ costs $p_s\norm E$. The \repo{proofs/gauge/expansion.md}{exact form of the expansion} contains the bookkeeping of the indicators, and its \S7 treats the slots and the $J_s+1$ derivatives.
 
