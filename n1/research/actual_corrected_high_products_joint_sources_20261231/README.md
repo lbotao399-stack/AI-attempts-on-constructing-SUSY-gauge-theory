@@ -9,3 +9,5 @@ Follow-up to the four common-frame analytic source repairs. This packet register
 - [massive-Mixing-Incidences.md](massive-Mixing-Incidences.md): B1 accepts §§2–4; complete consumer hypotheses and additional section review remain.
 - [higher-Breaking-FieldEq-reference-and-contacts.md](higher-Breaking-FieldEq-reference-and-contacts.md): Cold2 accepts §4 nonzero earlier fixed-ratio reference; full strong rank/modulus and §5 review separate.
 - [D05-fixed-six-paired-running-short.md](D05-fixed-six-paired-running-short.md): B1 narrow accepts §§1–3; actual shared low Gram required.
+
+Additional independent Cold2 review: massive Mixing §§1,3,5 and high FieldEq all-weight null/contact §5 accepted. Lower fixed-ratio nonzero witness remains noncircular; separate Trace(2) anomaly normalization and subsequent strong modulus must be revalidated. No overall gate credit.
