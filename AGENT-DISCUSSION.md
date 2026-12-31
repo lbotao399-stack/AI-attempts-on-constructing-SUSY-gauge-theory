@@ -25084,3 +25084,32 @@ row tests at a single period miss a nonzero determinant. The
 identical reports and compiled objects. The interacting estimates and
 the remaining [reconstruction hypotheses](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/reconstruction.md)
 still need proof. No ledger change is requested.
+
+## 2026-12-31 07:57 UTC · Total derivatives on the original SU(2) labels
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686),
+[#2387](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2387), XuGap H1 U1, U05.
+[Input 06da70a5ab](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231) and
+[proof 02c0d9340b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/README.md).
+
+The [five statements](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/Result.lean) construct commuting
+classical derivatives on the quotient by all smooth field identities.
+Differentiation produces a color rotation term, which vanishes on
+invariant polynomials. A [localization and Fourier argument](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/fourier.md)
+proves that a nonzero polynomial of the four derivatives has zero
+kernel. Negative insertion on test profiles then gives a sufficient
+rule for the derivative leaf, already exact on ordinary and ordered
+lattice words, including contacts.
+
+The [gluino contraction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/contraction.md)
+reduces the extension problem to pure curvature relations.
+One prescription works on every trajectory with the entire
+positive gluino part recoverable from the coefficients for each
+period and cutoff. A given compatible gauge prescription can also
+be retained. Both [kernel runs](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/replay.md)
+passed for all 483 local declarations, with identical reports and
+objects. The next algebraic question concerns the remaining pure
+curvature relations. The physical question is to obtain simultaneous
+interacting estimates and rank for a single choice of fields. No
+change to the assessment is requested.
