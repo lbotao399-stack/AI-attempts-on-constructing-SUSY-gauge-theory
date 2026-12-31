@@ -76,7 +76,9 @@ def sources():
     for root in (HERE, GAP, TARGET, TARGET / "donors"):
         for m, p in modules(root).items():
             if m in files and m not in merged:
-                fail(f"two sources for {m}: {files[m]} and {p}")
+                if files[m].read_bytes() != p.read_bytes():
+                    fail(f"two sources for {m}: {files[m]} and {p}")
+                continue  # exact duplicate; retain the first source
             files[m] = p
     return {**files, **merged}
 
