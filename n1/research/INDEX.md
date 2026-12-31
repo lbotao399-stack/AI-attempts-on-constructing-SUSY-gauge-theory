@@ -74,7 +74,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_marked_branch_reference_bare_cubic_Ward_sources_20261231`](dot_actual_marked_branch_reference_bare_cubic_Ward_sources_20261231) | 6 | Actual old marked branch: complete mixed held-density registration and cost |  |
 | [`dot_actual_marked_symbol_path_difference_reserve_sources_20261231`](dot_actual_marked_symbol_path_difference_reserve_sources_20261231) | 7 | Actual selected chronology: old-bank second-start difference before absolute values |  |
 | [`dot_actual_measured_flat_determinant_20261231`](dot_actual_measured_flat_determinant_20261231) | 8 | Actual measured flat first compound determinant under permitted tree tags: final mathematical source |  |
-| [`dot_actual_native_aux_heat_P_global_rebind_sources_20261231`](dot_actual_native_aux_heat_P_global_rebind_sources_20261231) | 95 | Original reverse reference correction |  |
+| [`dot_actual_native_aux_heat_P_global_rebind_sources_20261231`](dot_actual_native_aux_heat_P_global_rebind_sources_20261231) | 115 | Original reverse reference correction |  |
 | [`dot_actual_native_aux_heat_mass_scalar_sources_20261231`](dot_actual_native_aux_heat_mass_scalar_sources_20261231) | 1 | Exact native auxiliary time, additive mass, phase and fixed vacuum scalar for the doubled target |  |
 | [`dot_actual_old_EK_complete_owner_selected_graph_dependencies_20261231`](dot_actual_old_EK_complete_owner_selected_graph_dependencies_20261231) | 15 | United original first E/K carrier, exact owner, complete selected assignment and physical component graph depe |  |
 | [`dot_actual_old_centered_axis_forest_native_minimal_receipt_20261231`](dot_actual_old_centered_axis_forest_native_minimal_receipt_20261231) | 6 | Native actual centered axis order forest and isolated receiver |  |
@@ -87,17 +87,17 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_old_later_inherited_assignment_locality_sources_20261231`](dot_actual_old_later_inherited_assignment_locality_sources_20261231) | 7 | Subsequent actual inherited assignment locality and one reverse used read |  |
 | [`dot_actual_old_many_group_failed_seed_price_20261231`](dot_actual_old_many_group_failed_seed_price_20261231) | 3 | Actual old many-group raw failure price, true support traversal, and same-W all-depth scalar ledger |  |
 | [`dot_actual_old_map_crosswalk_xi_geometry_20261231`](dot_actual_old_map_crosswalk_xi_geometry_20261231) | 5 | Step05 final source receipt (source-only; no new score) |  |
-| [`dot_actual_old_normalized_source_and_author_bare_phase_20270101`](dot_actual_old_normalized_source_and_author_bare_phase_20270101) | 72 | Actual old local normalized source and author bare phase comparison |  |
-| [`dot_actual_old_orientation_same_used_and_owner_sources_20261231`](dot_actual_old_orientation_same_used_and_owner_sources_20261231) | 103 | Actual old source orientation, same-used signed Delta and owner suppliers |  |
+| [`dot_actual_old_normalized_source_and_author_bare_phase_20270101`](dot_actual_old_normalized_source_and_author_bare_phase_20270101) | 84 | Actual old local normalized source and author bare phase comparison |  |
+| [`dot_actual_old_orientation_same_used_and_owner_sources_20261231`](dot_actual_old_orientation_same_used_and_owner_sources_20261231) | 124 | Actual old source orientation, same-used signed Delta and owner suppliers |  |
 | [`dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231`](dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231) | 9 | Actual old filled-cell reference independence and stable volume open-run law (Limits §§3–4) |  |
-| [`dot_actual_ordinary_A0_stationarity_analytic_sources_20261231`](dot_actual_ordinary_A0_stationarity_analytic_sources_20261231) | 23 | Actual fixed-history A0 physical source delta (source-only) |  |
+| [`dot_actual_ordinary_A0_stationarity_analytic_sources_20261231`](dot_actual_ordinary_A0_stationarity_analytic_sources_20261231) | 25 | January 1 exact source intake |  |
 | [`dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231`](dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231) | 27 | Actual analytic completed Q form and before-L relative inverse (physical alias normalization) |  |
 | [`dot_actual_ordinary_centered_analytic_inverse_20261231`](dot_actual_ordinary_centered_analytic_inverse_20261231) | 8 | Actual ordinary centered-weighted inverse: source and exact determinant leaf |  |
 | [`dot_actual_ordinary_centered_rebind_20261231`](dot_actual_ordinary_centered_rebind_20261231) | 6 | Actual ordinary centered first derivatives: five native source rebinds |  |
 | [`dot_actual_ordinary_contact_hidden_pressure_and_bloch_sources_20261231`](dot_actual_ordinary_contact_hidden_pressure_and_bloch_sources_20261231) | 4 | Actual U19 ordinary native raw stencil contact-triangular start and coefficient bound |  |
 | [`dot_actual_ordinary_gauge_completion_20261231`](dot_actual_ordinary_gauge_completion_20261231) | 11 | Actual ordinary qR=0 and L0R=Gsite source manifest |  |
 | [`dot_actual_ordinary_residue_real_weighted_completion_sources_20261231`](dot_actual_ordinary_residue_real_weighted_completion_sources_20261231) | 32 | Before-L completion: physical X0 residue occurrence transfer and exact real quotient lower |  |
-| [`dot_actual_original_frame_hclose_sources_20261231`](dot_actual_original_frame_hclose_sources_20261231) | 67 | January 1 local source intake |  |
+| [`dot_actual_original_frame_hclose_sources_20261231`](dot_actual_original_frame_hclose_sources_20261231) | 76 | January 1 local source intake |  |
 | [`dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231`](dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231) | 98 | Original U01 sharp cutoff, actual old startup, and reverse source packet |  |
 | [`dot_actual_original_typed_test_seed_incidence_20261231`](dot_actual_original_typed_test_seed_incidence_20261231) | 192 | January 1 source-only intake 11 |  |
 | [`dot_actual_periodic_gauge_plane_native_receipt_20261231`](dot_actual_periodic_gauge_plane_native_receipt_20261231) | 6 | Native exact periodic gauge plane Taylor |  |
@@ -129,7 +129,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_flagship2574_selected_row_first_amendment_20261231`](dot_flagship2574_selected_row_first_amendment_20261231) | 3 | Actual flagship #2574 selected-row-first affine/mask source and proposed amendment |  |
 | [`dot_flagship_first_ledger_author_source_proposal_20261231`](dot_flagship_first_ledger_author_source_proposal_20261231) | 2 | Actual #2574 first-open-ledger-row source registration proposal |  |
 | [`dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
-| [`dot_historical_five_pr_intake_20270101`](dot_historical_five_pr_intake_20270101) | 1 | Historical source intake: five original PRs |  |
+| [`dot_historical_five_pr_intake_20270101`](dot_historical_five_pr_intake_20270101) | 4 | Historical source intake: five original PRs |  |
 | [`dot_native_anchor_swap_replay_20261231`](dot_native_anchor_swap_replay_20261231) | 4 | Exact native replay: stationary cover anchor and dependent Laurent swaps |  |
 | [`dot_native_joint_completion_neutral_quartic_20261231`](dot_native_joint_completion_neutral_quartic_20261231) | 7 | Actual joint completion native replay |  |
 | [`dot_native_two_physical_route_core_replays_20261231`](dot_native_two_physical_route_core_replays_20261231) | 7 | Native replay of two isolated actual lexical path cores |  |
@@ -1340,7 +1340,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`native_actual_held_chart_six_row_stationary_PASS8_20261231`](native_actual_held_chart_six_row_stationary_PASS8_20261231) | 9 | Native actual held-coordinate chart and stationary coefficient leaves (Lean 4.32, trust=0) |  |
 | [`native_actual_leaf_Haar_cycle_pass8_20261231`](native_actual_leaf_Haar_cycle_pass8_20261231) | 5 | Actual physical SU(2) leaf Haar and cyclic color rotation |  |
 | [`native_actual_one_soft_marked_denominator_20261231`](native_actual_one_soft_marked_denominator_20261231) | 3 | Actual literal one-soft augmented target |  |
-| [`native_actual_ordinary_a0_author_roster_pass_20270101`](native_actual_ordinary_a0_author_roster_pass_20270101) | 16 | Strict native leaf replay: actual ordinary meromorphic expansion, curvature and author pair roster |  |
+| [`native_actual_ordinary_a0_author_roster_pass_20270101`](native_actual_ordinary_a0_author_roster_pass_20270101) | 24 | Strict native leaf replay: actual ordinary meromorphic expansion, curvature and author pair roster |  |
 | [`native_actual_physical_clip_rebind_box_cubic_PASS16_20261231`](native_actual_physical_clip_rebind_box_cubic_PASS16_20261231) | 12 | Native actual physical scalar/clip rebind and variable count |  |
 | [`native_actual_protected_curve_and_physical_presum_PASS9_20261231`](native_actual_protected_curve_and_physical_presum_PASS9_20261231) | 7 | Native actual protected chart derivatives and physical path assignment pre-sum: PASS9 |  |
 | [`native_actual_root_SU2_pair_moment_20261231`](native_actual_root_SU2_pair_moment_20261231) | 3 | Exact SU(2) measured same-root pair moment |  |
@@ -1362,7 +1362,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_product_bridge_20261231`](target_product_bridge_20261231) | 10 | Step 16 in Lean: Product-inputs bridge for #2474 (arbitrary schedules, MarkedOrders, bare centred derivative) |  |
 | [`target_product_periods_20261231`](target_product_periods_20261231) | 57 | Step 16. Shared cutoff depths and compensated marked limits across periods |  |
 | [`target_product_readings_20261231`](target_product_readings_20261231) | 68 | Step 16. From ordered products to joint tests |  |
-| [`target_reconstruction_20261230`](target_reconstruction_20261230) | 1002 | Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
+| [`target_reconstruction_20261230`](target_reconstruction_20261230) | 1006 | Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
 | [`target_sector_transfer_20261231`](target_sector_transfer_20261231) | 27 | Step 21(b). Supercharges on almost every sector and on the average |  |
 | [`target_short_distance_20261231`](target_short_distance_20261231) | 67 | Step 22. Short-distance tests for the average vacuum |  |
 | [`target_uniform_order_20261231`](target_uniform_order_20261231) | 73 | Step 16. From finite lattice readings to the joint-test limit |  |
