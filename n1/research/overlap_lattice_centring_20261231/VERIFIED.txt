@@ -1,0 +1,27 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+checked LatticeCentre.Jets 5
+checked LatticeCentre.Net 1
+checked LatticeCentre.Approx 4
+checked LatticeCentre.Uniform 2
+checked LatticeCentre.Geometry 3
+checked LatticeCentre.Local 3
+checked LatticeCentre.Piece 2
+checked LatticeCentre.Positive 3
+checked LatticeCentre.Move 2
+checked LatticeCentre.Half 2
+checked LatticeCentre.Centred 3
+checked LatticeCentre.Ordered 4
+checked LatticeCentre.Reflection 2
+checked LatticeCentre.Recover 4
+checked LatticeCentre.Coefficients 4
+checked LatticeCentre.Roots 4
+PASS 48 individual and joint reports
+leaves both sides: 8 family, 21 zero, 22 residual
+averaged data zero: 72 -> 70
+direct data zero: 73 -> 71
+averaged data open: 68 -> 66
+direct data open: 69 -> 67
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+kernel input 48 roots, 95229 constants
+kernel accepted 48 roots, axioms #[propext, Classical.choice, Quot.sound]
