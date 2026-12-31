@@ -1,0 +1,521 @@
+{
+  "OddVacuum.Slack.le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Slack.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.crossed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.shifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.Stride.tilt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.after_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.almost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.at_every": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.at_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.available": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.axis_stride": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.band_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.before_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.box_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.bright_X": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.bright_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.changes_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.choose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.choose_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.complement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.cost_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.cover_gap": [
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.cover_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.entries_X": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.entries_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.entries_quad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.escape_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.eval_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.even_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.even_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.even_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.exact_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.exact_supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.fine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.first_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.high_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.integrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.last_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.lit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.literal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.local_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.local_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.local_visible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.low_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.minus_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.mode_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.mode_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.observable_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.odd_cover": [
+    "propext"
+  ],
+  "OddVacuum.odd_last": [
+    "propext"
+  ],
+  "OddVacuum.of_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.optimized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.original_stride": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.pair_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.pairs_length": [
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.phase_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.point_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.pointwise_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.power_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.quadratic_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.quiet_bad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.raise_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.rate_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.raw_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.real_val": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.row_shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.same_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.same_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.shift_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.signed_aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.silent_fast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.step_X": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.step_quad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.subcritical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.sum_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.swift_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.test_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.to_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.total_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.twist_pairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.two_dominates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.two_more": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.uniform_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.uniform_supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.volume_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.weight_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.weight_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OddVacuum.witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
