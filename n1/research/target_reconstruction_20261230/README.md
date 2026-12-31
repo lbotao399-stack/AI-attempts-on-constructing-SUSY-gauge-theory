@@ -29,6 +29,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
+| `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
+| `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | statement only, no proof |
 
 ## Compiling
 
