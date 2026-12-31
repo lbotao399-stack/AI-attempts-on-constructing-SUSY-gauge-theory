@@ -66,6 +66,8 @@ INPUTS = (
     "ChargeLimit.Ordered.CountedSigned",
     "ChargeLimit.Ordered.SampledConstruction",
     "ChargeLimit.Free.ClusterTests",
+    "ChargeLimit.Finite.IndexWindow",
+    "ChargeLimit.Finite.Protected",
 )
 
 
@@ -223,7 +225,7 @@ def inputs(project):
         require(sha(data) == digest, f"pinned input changed: {path}")
         if key not in TOOLS:
             sources[key] = compat(key, data) if key == "Paper.TargetTests" else data
-    require(len(pins) == 31 and set(TOOLS) <= pins.keys(), "incomplete upstream pins")
+    require(len(pins) == 102 and set(TOOLS) <= pins.keys(), "incomplete upstream pins")
     for key, expected in BRIDGE.items():
         data = (INPUT / f"{key}.lean").read_bytes()
         require(blob(data) == expected, f"D4Bridge input changed: {key}")

@@ -21,6 +21,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| The article's finite-volume action alone | [Finite.lattice_selection](ChargeLimit/AxialWindow.lean), [Finite.protected_sequence](ChargeLimit/AxialPeriod.lean) | One smooth cutoff gives nonzero denominators and exact all-order axial selection for every volume in a cofinal family |
 | A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
 | Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
@@ -76,6 +77,19 @@ moments with the exact signed mean, individual moment axioms, running two-point
 test and zero mean defect. There is no assumption that taking a boundary value,
 forming a product, choosing coefficients or taking a scaling limit commutes with
 averaging over sectors. Each exchange used in these results has its own proof.
+
+## Finite-cutoff results
+
+[Finite.odd_vanishes](ChargeLimit/CutoffOdd.lean) holds even at coincident
+sites for any parity-preserving renormalization. At distinct sites
+[Finite.average_word](ChargeLimit/GaussianWords.lean) computes the full
+partial Berezin integral of an arbitrary mixed word. It yields the
+subtraction of 6 in each bilinear. [Finite.lattice_selection](ChargeLimit/AxialWindow.lean)
+uses the mod-four index to identify the action on **columns** of the
+renormalization matrix. It implies zero for every odd product of bilinears
+on ordered tests, in the mean. It does not conclude the same for each
+vacuum. The [proof guide](PROOF.md) specifies the arithmetic restriction
+and explains the parity sign in the partial integral.
 
 ## Limits of the result
 

@@ -96,6 +96,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ordered.sampled_criterion
 #check ChargeLimit.Free.construct_samples
 #check ChargeLimit.Free.construct_subsequence
+#check ChargeLimit.Finite.always_normalized
+#check ChargeLimit.Finite.normalized_empty
+#check ChargeLimit.Finite.odd_vanishes
+#check ChargeLimit.Finite.Parts.collapse
+#check ChargeLimit.Finite.average_word
+#check ChargeLimit.Finite.fiber_word
+#check ChargeLimit.Finite.Axial.symmetry
+#check ChargeLimit.Finite.lattice_selection
+#check ChargeLimit.Finite.Protected.odd_moment
+#check ChargeLimit.Finite.Protected.odd_mean
+#check ChargeLimit.Finite.protected_sequence
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -175,6 +186,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ordered.sampled_criterion
 #print axioms ChargeLimit.Free.construct_samples
 #print axioms ChargeLimit.Free.construct_subsequence
+#print axioms ChargeLimit.Finite.always_normalized
+#print axioms ChargeLimit.Finite.normalized_empty
+#print axioms ChargeLimit.Finite.odd_vanishes
+#print axioms ChargeLimit.Finite.Parts.collapse
+#print axioms ChargeLimit.Finite.average_word
+#print axioms ChargeLimit.Finite.fiber_word
+#print axioms ChargeLimit.Finite.Axial.symmetry
+#print axioms ChargeLimit.Finite.lattice_selection
+#print axioms ChargeLimit.Finite.Protected.odd_moment
+#print axioms ChargeLimit.Finite.Protected.odd_mean
+#print axioms ChargeLimit.Finite.protected_sequence
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -268,5 +290,7 @@ run_cmd do
   checkInput env `ChargeLimit.Ordered.CountedSigned true
   checkInput env `ChargeLimit.Ordered.SampledConstruction true
   checkInput env `ChargeLimit.Free.ClusterTests true
+  checkInput env `ChargeLimit.Finite.IndexWindow true
+  checkInput env `ChargeLimit.Finite.Protected true
 
 end ChargeLimitAudit

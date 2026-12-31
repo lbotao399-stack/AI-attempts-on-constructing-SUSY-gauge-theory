@@ -321,3 +321,70 @@ quantify over arbitrary words. No passage to a subsequence is needed for
 either equivalence. In the separate [subsequence result](ChargeLimit/FreeSubsequence.lean)
 the order of the three limiting parameters in the finite Wick comparisons
 is preserved under every cofinal change of cutoff index.
+
+## Exact symmetry before any limit
+
+[CutoffPartition](ChargeLimit/CutoffPartition.lean) uses the positivity
+of the ratio to the nonzero reference orientation from `Paper.step03`.
+It gives nonvanishing at **every** cutoff for any `IsCutoff`, and the
+value $f(0)$ for every order-zero reading. The independent implication
+from a normalized continuum limit to eventual nonvanishing remains
+in [EmptyWord](ChargeLimit/EmptyWord.lean).
+
+For any volume, the total number of fermion components is even. Sending
+every generator to its negative preserves the top form and the Gaussian.
+[CutoffOdd](ChargeLimit/CutoffOdd.lean) proves zero on words of odd
+fermionic parity when the mixing preserves parity. This argument also
+applies at coincident sites.
+
+For the axial symmetry, the site variables of the article are
+$σ=λ+ξ$, with auxiliary Gaussian matrix $-C$ in the first copy.
+[AuxiliaryParts](ChargeLimit/AuxiliaryParts.lean) uses the right derivative
+in `Paper.gaussian_parts`. The single $ξ$ contribution vanishes, and
+the contraction of $ξ_p ξ_q$ is $C_{qp}$. In these formulas an arbitrary
+physical word may occur on the right, while the prefix has zero auxiliary
+derivatives at the site being integrated. [SiteSubtraction](ChargeLimit/SiteSubtraction.lean)
+sums the same-site contact against the spin and color coefficients and
+uses the exact value $-6$. [DisjointWords](ChargeLimit/DisjointWords.lean)
+removes sites from the right, keeping the order intact. The entire
+calculation is linear in each mixing row. It works with singular physical
+kernels, and the condition of distinct sites follows from nonzero test
+weight in a strict chamber.
+
+Write $R$ for the uncorrected mixed word in $σ$, $W$ for the literal
+mixed word of the target, $κ$ for the nonzero auxiliary partition
+constant, and $ι$ for fermionic parity. [GaussianWords](ChargeLimit/GaussianWords.lean)
+proves the two identities
+
+$$
+\operatorname{rawAverage}(R)=κ\,ι(W),\qquad
+\operatorname{fiber}(R)=κ\,\operatorname{berezin}(e^{λ^tCDλ/2}W).
+$$
+
+The flip in the first equality comes from defining the partial integral
+by testing with a **left** multiplier. [TwistedTrace](ChargeLimit/TwistedTrace.lean)
+moves it to the right. The second equality follows directly by shear
+and needs no exchange of insertions. Setting the Gaussian matrix to zero
+in the more general word formula and testing against every right factor
+proves the first equality in the Grassmann algebra itself.
+
+On regular fields of index $4j$, rotation of $σ$ by a quarter turn has
+Jacobian phase $e^{2πij}=1$. The bilinears transform by $-1$, and the
+strength letters by $i$ or $-i$ according to spin. Thus on ordered tests
+the correlation is unchanged by $Z\mapsto Z\operatorname{diag}(χ)$,
+where $χ$ is the list of these phases. This statement in
+[AxialCutoff](ChargeLimit/AxialCutoff.lean) has **no** hypothesis on $Z$.
+When the selected rows only mix columns of their own phase, a product
+of phases different from 1 forces vanishing. For an odd number of pure
+bilinear letters, parity preservation already suffices.
+
+[AxialWindow](ChargeLimit/AxialWindow.lean) constructs a smooth trace cutoff
+inside the smaller of the target radius and the mod-four radius. It works
+for all $N=M\,2B$ with a common $B$, for every real bare coupling.
+[AxialPeriod](ChargeLimit/AxialPeriod.lean) achieves prescribed physical
+lengths $t_n$ up to $0<N_n a_n-t_n\le 2B a_n$. It leaves $a,β,Z$ unchanged.
+This is a geometric construction and supplies no comparison of the two
+physical laws. [AxialLimit](ChargeLimit/AxialLimit.lean) passes the zeros
+to the aggregate moments by uniqueness on the tube, and to the mean over
+arbitrary sectors by the signed limits. Individual vacua can break the
+symmetry.

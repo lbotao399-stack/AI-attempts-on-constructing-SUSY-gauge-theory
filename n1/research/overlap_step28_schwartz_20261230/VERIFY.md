@@ -37,7 +37,7 @@ in the research directory.
 
 ## What the verifier checks
 
-* [Pins](upstream-sha256.json) cover all 28 upstream source files in the import
+* [Pins](upstream-sha256.json) cover all 99 upstream source files in the import
   closure and the three project configuration files. The article's
   `Paper.Target` blob is `967fa99dc901bf0d66349b641fde1156cf62364c`.
   The verifier checks the exact Lean revision and the nine package revisions
@@ -75,7 +75,7 @@ panic diagnostics in the sigma simplifications. That build was rejected.
 The temporary copy expands the two affected tactic lines in `sigma_adjoint`
 and `test_energy` by explicit Pauli entries. The original file and the
 resulting copy are both hash checked. The target, definitions, theorem
-statements and the other 27 article/donor sources are unchanged. The
+statements and the other 98 article/donor sources are unchanged. The
 [compatibility function](verify.py) shows every substitution. No edit to
 the supplied project is required.
 
@@ -85,7 +85,13 @@ the supplied project is required.
   for the definitions and regulator. Compare the later
   [Step 22 note](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/be3088e770458fa40ab17d97342285eb4f14c978/paper/notes/step22-low.tex)
   for the order of limits. See [PLAN](PLAN.md) for the November source
-  comparison and the earlier overlapping-operator notes.
+  comparison and the earlier overlapping-operator notes. The finite-cutoff
+  proof uses the pinned article's `Paper.Step03`, `Paper.Bilinear`,
+  `Paper.Index`, `Paper.Invariance`, `Paper.Step24` and their imports.
+  See [the original one-site calculation](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Bilinear.lean)
+  and [Step 11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Step11.lean).
+  The multiple-site proof uses `Paper.gaussian_parts` and `Paper.six`
+  directly. It does not import the single-site conclusion as a multi-site axiom.
 * Shaoyang Guo with GPT-6.3 Astra,
   [TestSeries](../mass_gap_h1_native_point_transfer_20261228/TestSeries.lean)
   and [TestComplete](../mass_gap_h1_native_point_transfer_20261228/TestComplete.lean),
