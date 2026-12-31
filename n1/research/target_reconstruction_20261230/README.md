@@ -29,16 +29,12 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RotationFromStress` (`Statements/RotationFromStress.lean`) | right angles, the forward cone and a stress tensor with its Ward identity give all rotations | 17 | `TargetReconstruction/RotationFromStress.lean` |
 | `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone and the Ward identity of the charges | 19(b), 23(a) | `TargetReconstruction/ConeFromFlux.lean` |
 | `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
-| `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
-| `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
-| `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
-| `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
-| `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
 | `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
+| `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | no: text, and the composition from `Energy.Selection` |
 
 ## Compiling
 
@@ -248,100 +244,3 @@ The argument is that of `overlap_forward_cone_dec26.md`. It is split into 20 clo
 Two points differ from the note. `RightAngles.bound` bounds only smeared fields, so all estimates are for fields that are smeared in the time. And any power of the time in this bound is enough.
 
 The proof uses no theorem of this directory that assumes `Euclidean`, `Wightman` or a Ward identity of the charges: not `Reconstruction`, `ChargeExtension`, `SectorWard` or `WardFromFlux`, and not `RotationFromStress`.
-
-## `RightInputs`: the target from the right angles and a stress tensor
-
-```lean
-theorem TargetReconstruction.averageFromRight : AverageFromRight
-theorem TargetReconstruction.rootFromRight : RootFromRight
-theorem TargetReconstruction.superYangMills_of_rightInputs (X : RightInputs) : Paper.SuperYangMills
-```
-
-`RightInputs` is `AverageInputs` with two conditions in place of `euclidean`. It has no proof here, so `superYangMills_of_rightInputs` is conditional like `superYangMills_of_inputs`.
-
-| Field of `RightInputs` | Step | In the paper |
-|---|---|---|
-| `right`: the conditions of `Euclidean` with the right angles only, which are symmetries of the lattice | 14–18, 20 | yes |
-| `stress`: a stress tensor among the labels, whose flux around a field is the infinitesimal motion of this field, and the generators of `o.rot` | 17, 26(a), 27(a) | yes |
-
-It is an exchange: all rotations are no input any more, and the stress tensor is a new one. No step is finished by it.
-
-The order of the proof excludes a circle: `rightUpperVacuum` (the vacuum energy density is zero), `coneFromFlux` (the forward cone), `rotationFromStress` (all rotations), and only then `superYangMills_of_averageInputs`, whose theorems assume all rotations.
-
-## `CurrentInputs`: the target from the supercurrent, without a separate stress tensor
-
-```lean
-theorem TargetReconstruction.stressFromCurrent : StressFromCurrent
-theorem TargetReconstruction.rootFromCurrent : RootFromCurrent
-theorem TargetReconstruction.superYangMills_of_currentInputs (X : CurrentInputs) : Paper.SuperYangMills
-```
-
-`CurrentInputs` is `RightInputs` without the datum `T`. The stress tensor is defined there, as the symmetric part of the variation of the supercurrent (`stressOf`). `CurrentInputs` has no proof here, so the last theorem is conditional.
-
-| Clause of `StressLaws` | In `CurrentInputs` | Step |
-|---|---|---|
-| `momentum`, `conserved`, `tensor`, `star` | no input any more; they follow from the Ward identity, the algebra and the covariance of the supercurrent | 17, 18, 26(a), 27(a) |
-| `symmetric` | exchanged for `antisymmetric`: the antisymmetric part of the variation is a curl | 26(a) |
-| `spin`, `mean`, `generator` | kept, for `stressOf` | 17, 27(a) |
-
-No step is finished by it. The clause `algebra` of `LabelLaws` is now used twice, for the cone and for `momentum`. So a proof of `algebra` must not use `momentum` or Step 17; `notes/algebra_all_labels.md` has an argument on paper for this.
-
-The proof has six parts, in `TargetReconstruction/Current/`: the flux of the adjoint current is the adjoint variation (`StarFlows`), the flux of the variation of a current is a double variation (`Twice*`), the variation of the supercurrent is a tensor under
-the right angles (`Tensor*`), the derivatives commute and the adjoint exchanges the two halves of the variation (`Labels`), and a curl has no flux through a small box (`Curl`). It uses the right angles, `rightUpperVacuum` and `coneFromFlux`, and no theorem that assumes
-all rotations.
-
-## `RightAnglesFromPeriods`: the right angles and the energy bounds from the correlations at fixed periods
-
-```lean
-theorem TargetReconstruction.rightAnglesFromPeriods : RightAnglesFromPeriods
-```
-
-A closed statement without another hypothesis: `PeriodicLaws o d S` and `PointLimit o G S` give `RightAngles o G`. It does not finish Step 15, 18 or 20: `PeriodicLaws` and `PointLimit` have to be proved for the limit of the lattice.
-
-`PeriodicLaws` are laws of the correlations on the tori of the periods `d i`, after the cutoff limit: symmetries of the lattice, antiperiodicity, reflection positivity, and one estimate, `many`: a factor for the volume and a factor for each field. `PointLimit` says that the values converge for fields at different times, that the limit is smooth at different points, and two clauses on labels whose field is zero. Eleven of the fourteen clauses of `RightAngles` follow, among them the bounds `bounded` and `bound`.
-
-The proof is split into eight closed statements (`Periodic/Nodes.lean`); `Periodic/Compose.lean` puts them together.
-
-1. *Chessboard* (`Cell*`). On a torus that is cut into an even number of cells in each direction, reflection positivity at all walls bounds a word by a product over its cells. The factor of a cell comes from `many` for the word that is reflected into all cells, so the volume factor `exp (C d⁴)` becomes a factor for each cell.
-2. *Cells* (`WordN*`). The correlations at the period `d i` satisfy the hypotheses of 1. So a word whose fields lie in separate places in cells has a bound that does not depend on the period, and the limit has it too.
-3. *Chains* (`Chain*`). A field that is repeated `k` times at equal distances in time between two fixed words grows at most like the `k`-th power of a power of the inverse distance.
-4. *Energy* (`Energy*`). By positivity and 3 the smeared field between two small steps in time is a bounded operator, with a norm like a power of the inverse step. This is `bound`.
-5. *Points* (`Point*`). The clauses at points are limits for fields with small supports at different times. Other configurations follow by continuity.
-
-The argument is the one of `n1/research/chessboard_20261230` (Lean 4.19), stated there for the lattice.
-
-The proof uses no theorem of this directory that assumes `RightAngles`, `Euclidean`, `Wightman`, the cone or a vacuum value.
-
-## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
-
-```lean
-theorem TargetReconstruction.generatorOfRot : GeneratorOfRot
-theorem TargetReconstruction.rootFromPeriods : RootFromPeriods
-theorem TargetReconstruction.superYangMills_of_periodicInputs (X : PeriodicInputs) : Paper.SuperYangMills
-```
-
-`PeriodicInputs` is `CurrentInputs` with two changes. `RightAngles` is replaced by the correlations at the periods `p i`, with their laws `PeriodicLaws` and their limit `PointLimit`; so positivity and the energy bounds in infinite volume are no inputs any more. The generators `S` are no datum any more: they are the derivatives of `o.rot`, and `generatorOfRot` proves the clause `generator`.
-
-`PeriodicInputs` has no proof here, so the last theorem is conditional, and no step is finished by it.
-
-One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here. `WordInputs` below does not have this clause.
-
-## `WordInputs`: the smeared correlations as datum
-
-```lean
-theorem TargetReconstruction.pointsFromWords : PointsFromWords
-theorem TargetReconstruction.quarterFromPeriods : QuarterFromPeriods
-theorem TargetReconstruction.labelsFromStress : LabelsFromStress
-theorem TargetReconstruction.stressFromQuarter : StressFromQuarter
-theorem TargetReconstruction.labelsFromPeriods : LabelsFromPeriods
-theorem TargetReconstruction.rootFromWords : RootFromWords
-theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Paper.SuperYangMills
-```
-
-`WordInputs` is `PeriodicInputs` with the smeared correlations `W` as datum. In place of `PointLimit` it asks for `limit` (the correlations at the periods converge, for all words with disjoint supports) and `momentum` (the smeared translation law).
-
-* `pointsFromWords`: the functions at points are defined from `W` (`pointsOf`). They are smooth at different points, and `W` is the integral against them. The argument uses `momentum` again and again on shells around the points, so that the Fourier coefficients decay faster than any power. It uses no cone and no rotation.
-* `labelsFromStress`: the two clauses on all rotations of the labels (`null_rot`, `star_rot`) follow from the clauses with right angles and five laws of the stress tensor (`LabelTurns.TurnLaws`): parity, adjoint, and the three clauses on its flux. The rotations of one plane solve a linear differential equation on a finite-dimensional space of labels.
-* `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
-
-`WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
