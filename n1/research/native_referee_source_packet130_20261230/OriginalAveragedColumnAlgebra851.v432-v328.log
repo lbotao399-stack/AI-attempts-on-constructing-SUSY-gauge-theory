@@ -1,0 +1,10 @@
+'XuGap.OriginalAveragedColumnAlgebra851.averagedColumnTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.averagedColumnReentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.averagedHistoryStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.averagedHistoryReentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

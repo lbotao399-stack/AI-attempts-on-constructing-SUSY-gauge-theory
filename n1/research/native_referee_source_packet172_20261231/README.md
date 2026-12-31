@@ -1,0 +1,6 @@
+# Actual single-pair ShortDistance supply and effective half-overlap Schur
+
+- Cold2/D01 independent narrow ACCEPT exact actual #2256→#2242 average-word ShortDistance operand, pin the same selected law of #2271. Exact sign Earlier(-2Tr) for reflected reversed-star shifted list; real t=r^-1 log r distributed across both pair occurrences equals t²; choose finite T then n large for mean and reflected-square settle. Four odd actual directions, all six subpairs, exact 277/1728 common-normalized defect. The alternative #2272 Fλ is another witness and not merged into this coefficient. No native inhabitant yet.
+- B7 independent narrow ACCEPT actual first high compression Schur low inheritance. P is the true orthogonal row-range geometry, QDQ accretive via actual high Poincare. Massless Schur S obeys Re S=S†S and Γ5 Hermiticity, low action inherited exactly. The positive mass S_m has the separate metric identity and exact raw compressed inverse. Coordinate coisometry identifies range, not a new multi-step averaging process. Coarse derivative renewal, actual composed row Gram and physical coverage remain separate.
+
+No score changes.

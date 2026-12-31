@@ -1,0 +1,12 @@
+'XuGap.OriginalAveragedColumnAlgebra851.actualBackwardProjectionZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualBackwardQSplit' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualForwardReadingChild' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualProducedGStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualProducedTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualProducedReferenceZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

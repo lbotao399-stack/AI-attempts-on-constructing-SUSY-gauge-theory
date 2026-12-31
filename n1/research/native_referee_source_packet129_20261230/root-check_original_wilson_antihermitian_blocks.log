@@ -1,0 +1,6 @@
+PASS n=3 all_axes=False HS²=7776 d=972
+PASS n=3 all_axes=True HS²=7776 d=972
+PASS n=4 all_axes=False HS²=24576 d=3072
+PASS n=4 all_axes=True HS²=24576 d=3072
+PASS n=6 all_axes=False HS²=124416 d=15552
+PASS n=6 all_axes=True HS²=124416 d=15552

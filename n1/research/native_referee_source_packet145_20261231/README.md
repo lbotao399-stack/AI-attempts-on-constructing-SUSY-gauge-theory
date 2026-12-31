@@ -1,0 +1,8 @@
+# Referee source packet 145 — hard-two compound geometry and native principal metric
+
+- The actual hard-two relative curvature extension and diagonal coarse metric coincide on closed two-forms. A bounded analytic one-Bianchi decomposition of their difference gives a corrected dual, an exact strong adjoint chain, and a noise-free positive doubled-row completion. Compose with the ordinary odd-L soft block to get its exact all-form normalized M,N identities.
+- The actual mixed-grid compound gauge frame, quadratic flat coercivity, classical stationary jets, nested one-loop determinant Schur identity (common input inverse coupling), and original rough seed/selected Gaussian localization transfer on the genuine fine Wilson field and exact two-link intermediate gauge. Independent D01/Cold2 review accepts these source transfers. For the rough source this includes the actual copied field, tree gauge, interacting noise, clipped seed pricing, active-row precision gap, and windowed Gaussian inverse/density comparisons. No complete integrated rough and marked fermion output claim.
+- Strict B1 native replay receipts for literal original cumulative metric (8.13) and principal alias (8.22), four plus three declarations with ordinary standard axioms only. These give exact scalar divisibility without dividing by the vanishing quadratic symbol; full analytic alias assembly remains a separate proof.
+- Note: the final forward-difference and common-coupling corrections to the nested classical note supersede the initial shorthand. 
+
+No score change.

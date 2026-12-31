@@ -1,0 +1,8 @@
+# Referee source packet 150 — actual ordinary trajectory, fractional spectral reduction, radial producer
+
+- Actual ordinary all-depth metric/stationary/screening source splice following the special first compound block: modified auxiliary covariance, uniform graph contraction, corrected inherited scalar contraction C L^-1/2 and direct fermion screening telescope. D01/Cold2 independently narrow accepted the source synthesis and simultaneous fit. Same unmarked selected trajectory is instantiated at the source-adaptation level. Marked local operators, separate Ward nonidentity and normalized interacting limiting theory remain distinct.
+- Exact actual fractional independent-absolute-height reduction: all odd complete old subsets and unmatched even index histories vanish at every fixed p>0 on the original rapid mass trajectory. Only exact index-matched even subsets remain. Independently accepted by B7; no spectral event is treated as an independent signed source.
+- Actual original occupied band **complex bilinear** pole cancellation and open-end residue row source. Portable strict native PASS7, including D=0 polynomial Clifford relation and origin. No illicit Hermitian continuation.
+- Full nonlinear radial Wick symbol and raw expansion, literal separated Gaussian point kernel and native-reference producer design. Exact jet and pairing script receipts; the source Lean definitions are not compiled and no native Axioms registration is claimed. The original physical free comparison is retained.
+
+No score change.

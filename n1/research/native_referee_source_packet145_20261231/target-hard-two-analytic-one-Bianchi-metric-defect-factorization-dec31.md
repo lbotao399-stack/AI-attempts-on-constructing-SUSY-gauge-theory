@@ -1,0 +1,45 @@
+# Exact analytic one-Bianchi factorization of gauge metrics equal on closed two-forms
+
+2026-12-31 00:13 UTC, candidate peer. Original November §8.5 Lemma 8.3 single exterior lift and Corollary 8.4 degree-zero Hadamard preimage, with quantitative Laurent norm and vanishing-order loss ≤1. Applied to actual hard-two H_alt=L_h*L_h (orthogonal relative minimizer curvature map) versus accepted diagonal H_h. This does NOT make H_h−I vanish on physical curl; original rough top Wilson mismatch remains.
+
+Let d_j:Λ^j→Λ^{j+1} be actual flat cochain symbols (wedge with q_i=e^{ip_i}−1, type/link phases in original convention); d_j^* adjoint Laurent symbols and d_{j+1}d_j=0. Let Δ=Δ* be periodic analytic matrix on coarse two-forms, finite Laurent norm at some positive strip, satisfying
+ d_1^* Δ d_1=0,    Δ(0)=0.
+Here physical quadratic energies equal on all exact curls; Δ need not annihilate d_1 individually. In dimension4 one has a periodic analytic operator F:Λ²→Λ³, on a smaller fixed positive strip, such that
+                     Δ=d_2^* F+F^* d_2.
+This is weaker than original Lemma8.5 doubly closed factor d_2^* B d_2, and sufficient for cubic chord residual.
+
+Proof using original bounded single lifts (all operations in actual joint momentum variable, no need preserve unrelated closure during lift):
+1. d_1^* Δ is a row-form map Λ²→Λ¹ annihilating d_1 on right. Apply original right single exterior lift to each fixed output coordinate, obtaining B:Λ³→Λ¹ with d_1^*Δ=B d_2. Since Δ(0)=0, input d_1^*Δ vanishes order≥2; chosen lift gives B vanishing order≥1.
+2. Apply d_0^* on left: d_0^* B d_2=0 by chain. Thus row d_0^*B of degree3 admits right lift C:Λ⁴→Λ⁰ with d_0^*B=C d_3. Input vanishes order≥2 so C(0)=0. Use Corollary8.4 degree-zero Hadamard lift for the scalar coefficients of C on LEFT, obtaining D:Λ⁴→Λ¹ such that C=d_0^*D. Define B'=B−D d_3. Then d_0^*B'=0 and B'd_2=B d_2 since d_3 d_2=0. This correction explicitly restores left closure lost in the first right lift.
+3. For each column of B', left single exterior lift on degree1 yields A:Λ³→Λ² with B'=d_1^*A. Hence d_1^*(Δ−A d_2)=0. Left single lift on degree2 gives E:Λ²→Λ³ with Δ−A d_2=d_2^*E.
+4. Average this identity with its adjoint (on real torus then entire Laurent identity), giving F=(E+A^*)/2. Every step only fixed finite number of product/q multiplications and single lifts; original uniform polynomial coefficient/strip losses apply. Starting Δ analytic bounded wider strip, final F has finite exponential true-length Laurent sums at smaller strip. Real, signed lattice and orientation covariance can be restored by averaging this exact linear identity over fixed symmetry group and transforming F paths/types, as usual.
+
+Apply to hard2 actual H_alt=E2^*(I−D(D*D)^−1D*)E2 = L_h^*L_h (actual relative curvature minimizer, full two-form extension), and diagonal H_h from actual auxiliary covariance Schur. Both positive analytic, H_alt(0)=H_h(0)=I and d_1^*H_alt d_1=d_1^*H_h d_1=actual K_h, by accepted exact hard2 linear notes. Thus Δ satisfies hypotheses. In compound first step one may pull actual fine curvature through L_h and ordinary soft map (when correctly normalized); physical quadratic energy matches, and difference of these two full two-form metrics has a one-Bianchi defect rather than uncontrolled quadratic residual. This does not itself supply a universal full-form isometry or substitute H_h by H_alt in original diagonal evolution; it supplies the exact regular algebraic defect needed when retaining the difference.
+
+Nonlinear covariantization on arbitrary real group fields: use original prescribed transport paths on each Δ coefficient path, and concatenated paths for d_2^*F and F^*d_2. Original Wilson Bianchi cube identity (15.4)–(15.5), expanded in transported U_p−I or inverse, gives actual covariant d_2 k(U)=sum of terms with ≥2 actual plaquette chords on bounded cube stencil. The quadratic form of d_2^*F+F^*d_2 then has one such factor and one ordinary curvature, so ≥3 actual chords. The difference between prescribed and concatenated paths costs polynomially many adjacent exchanges/erasures of total length O(length); each exchanged transport differs by O(r_p), multiplied by two curvature factors, again ≥3 chords. All coefficient/path hits and path lengths summable by the fixed smaller Laurent exponential and standard original Lemma16.1 path comparison. This supplies exact arbitrary-field cubic chord decomposition of the METRIC DIFFERENCE energy, not of every compound nonlinear defect; signed paths and orientation average exact.
+
+Important limits: H_h−I does not satisfy d_1^*Δd_1=0 because hard2 changes physical high-p dispersion, so this factorization cannot repair original Lemma16.1 for induced H_h alone. It is only for two different analytic extensions of the SAME actual Schur physical metric. To close compound rough energy localization, must still prove actual transported fine/soft mismatch and norm defect with the specific composed rows, appropriate coarse/fine normalization and row bounds, plus original clipping masks. No score.
+
+## Strong adjusted hard2 dual and exact no-noise positive completion (extended)
+Let L_h=Q_rel E2 and H_alt=L_h^* L_h. From previous Δ=d2*F+F*d2 put
+ L'_h=L_h−L_h H_alt^-1 F^* d2.
+This is analytic exponential in actual mixed fine/coarse kernels and agrees with L_h on closed coarse curvatures. Its columns stay in actual relative-curl orthogonal complement. Direct multiplication gives
+ L'_h* L'_h d1 = H_alt d1−d2*F d1 = H_h d1.
+Hence Δ'=L'_h*L'_h−H_h is now DOUBLY closed (both individual sides), so original Lemma8.5 gives Δ'=d2*B d2 with B Hermitian analytic bounded. Define actual no-noise hard2 dual T_h=L'_h H_h^-1. Its strong identities hold on ALL fine/coarse potentials:
+ T_h H_h d_c = d_f A_h,
+ T_h^* d_f = d_c Q1_h.
+First follows L'_h=L_h on curls and actual stationary prolongation A_h. For second decompose arbitrary fine a=A_h Q1_h a+ξ, Q1_h ξ=0. Its relative curl d_f ξ is in actual D range (tree-gauge root-fixing does not change curl), orthogonal to L_h and L'_h columns. Then T_h* d_f a=H_h^-1 L'_h* L_h d_c Q1_h a=d_c Q1_h a. Thus no missing relation on arbitrary potentials.
+
+Use original inverse complementary metric modifications: fine H_f=I, H̃_f^-1=I+σ_f d2,f* d2,f; mid H̃_h^-1=H_h^-1+σ_h H_h^-1 d2* d2 H_h^-1. Since d2,f L'_h annihilates d_c, right single lift gives d2,f L'_h=B_h d2,c with bounded analytic actual mixed blocks. Here coarse alias index finite16, or mixed fine row Fourier symbol; fixed hard2 constants. Set A_perp=d2,c H_h^-1. Then exact
+ Z*_h=H̃_h^-1−T_h* H̃_f^-1 T_h
+      = A_perp* Λ A_perp,  Λ=σ_h I−B−σ_f B_h*B_h.
+Choose σ_h>||B||+σ_f||B_h||²+1 fixed before subsequent odd L, so Λ Hermitian uniformly positive and analytic square root. Fine σ_f chosen as original top parameter; intermediate σ_h enlarged actual constant. H̃ d1=H d1 as original. Let J_f,J_h be original doubled-row embeddings (sqrt direct coeff and complementary metric square root), J*J=H̃. P_h=J_h H̃_h^-1 J_h*. Define
+ M_h=J_f H̃_f^-1 T_h J_h*,
+ N_h=(I−P_h, Λ^1/2 d2,c H_h^-1 J_h*)^T .
+Then M_h*M_h+N_h*N_h=I exactly on all doubled mid row coordinates, and
+ M_h J_h d_c=J_f d_f A_h, N_h J_h d_c=0, M_h* J_f d_f=J_h d_c Q1_h.
+This is original (8.33)(8.34) analogue for HARD no-noise step, not claiming a soft block with κ=∞ in original formulas. Finite hard2 row/column/path constants exponential, positive normalization exact. Subsequent ordinary odd L one-step M_s=(M_s,f,M_s,n), N_s already in accepted modified diagonal class. Compose
+ M_comp=(M_h M_s,f, M_s,n)^T,  N_comp=(N_h M_s,f,N_s)^T.
+Norm identity exact, physical column is (J_f d_f A_h A_s, κ^-1/2 K_s), complement annihilates physical curls. Adjoint identity M_comp* (J_f d_f, −sqrtκ Q1_s Q1_h)^T=0, and noise adjoint sqrtκ M_comp,n*=J_out d_out exact. Fine row bound C_J L^-2 unchanged up to fixed hard2 constants, fine column counting factor2^4 fixed, other row bounds original. This completes flat compound rough energy row algebra with actual hard2 no-noise stage and ordinary soft noise, not stationary/fermion integrated output.
+
+Additional exact hard2 nonlinear mismatch if desired: T_h^*−Q2_h annihilates fine d1 by chain. For each fixed coarse output row its coefficients on all fine positions have fine-variable Fourier series periodic analytic (coarse sample p=2k), so right single exterior lift in independent fine k gives T_h*−Q2_h=B' d2,f, exponential true fine paths. Covariantizing with actual U paths, d2,f^U k_f has at least two actual chords by original cube Bianchi; transported fine tile sum Q2^U k_f−k_c(V) similarly by literal four-tile product; composition path differences in M_h*J_f=J_h T_h* have at least two chords via path exchange times curvature. Thus arbitrary-field hard2 mismatch M_h*e_f−e_mid admits quadratic chord row expansion. However the original rough energy Lemma10.3 actually needs only full flat identities and uniform row bounds plus fixed-L local Taylor, not this stronger nonlinear decomposition. See separate compound rough energy transfer note.
