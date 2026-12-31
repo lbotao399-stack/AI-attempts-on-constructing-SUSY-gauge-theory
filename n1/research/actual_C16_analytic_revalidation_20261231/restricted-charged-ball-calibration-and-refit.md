@@ -1,0 +1,7 @@
+# Restricted C16 charged refit revalidation
+
+The primary charged argument is already in [the corrected C16 dossier, §§7–8](C16-corrected-unmarked-analytic-clauses.md); do not duplicate it. The following pins the charge-plane and fixed-order convention:
+
+Precision on §7 actual basis: form/invert original full six-dimensional alternating-spin even w=3 minimal matrix first (the same corrected P3, same actual unmarked history). Charge symmetry makes the signed same-type two-plane invariant; restrict that full true inverse to this pair, then v=(1,1). No independent fitted two-coordinate matrix. Fixed-order C16 has constant h and H3=1; increasing-order C17 uses (h_s/h_{s+1})^k, not relevant to this fixed-order restricted receipt. U10 independently NARROW ACCEPT §§6–8 including actual charged restricted radius, complete physical refit and exact calibration(6)–(7); D01 accepted §§1–5 with §6 path witness correction. Both reviews distinguish analytic source from native replay and arbitrary marked hierarchy.
+
+D01 separately reviewed the restricted charged calibration (6)–(7), including the signed six-to-two inverse, fixed h, one actual constant source ball, finite R1/R2 and η, the refit and physical scalar convention. See the independent source derivation below. This revalidates the C16 analytic clauses on their original accepted local input contracts; a whole corrected native replay and downstream C14.2/C17/C18 remain separate. No score edits.

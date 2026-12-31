@@ -1,0 +1,5 @@
+ActualMeasuredSpinCoisometry432.lean:42:8: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualMeasuredSpinIntertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualMeasuredSpinCoisometry' depends on axioms: [propext, Classical.choice, Quot.sound]
