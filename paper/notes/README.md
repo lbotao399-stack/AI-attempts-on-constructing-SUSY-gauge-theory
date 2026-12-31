@@ -105,3 +105,8 @@ The [three-page proof](generation-source.tex) presents the actual arbitrary fini
 ## Joined physical proof map
 
 The [actual source chain](actual-source-chain.md) records the actual selected lattice law, physical clauses of the target, and exact scope of the source arguments. It is a reader map for integrating the existing reviewed proofs, not a native build receipt.
+
+
+## Assembly of the literal physical target
+
+The [two-page construction map](target-assembly.tex) combines the actual physical bare coefficient, one selected limit and finite 26→66 matrix, positive cone/rotations, normalized local flux and sector interaction into the literal target. Compile with [the wrapper](target-assembly-check.tex). This is a concise proof-assembly explanation under the preceding reviewed integrated estimates, distinct from the incomplete native Lean proof.
