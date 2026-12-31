@@ -16,6 +16,8 @@ theorem GapAverage.gapFromProducts :  -- the clauses beside the present list, in
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.CoreInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromFloor :  -- the same clauses beside the list with one magnetic reading for each retained period
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.FloorInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.gapFromReal :  -- the same clauses beside the list with real slopes of the bare coupling
+    TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.RealInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 ```
 
 **The theorems are conditional. No clause of the inputs is proved, and no inhabitant is constructed.** They say what is enough. In `AllAverageInputs` (`AllAverage.lean`) no clause speaks about a

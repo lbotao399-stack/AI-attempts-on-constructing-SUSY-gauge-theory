@@ -63,6 +63,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
 | `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
 | `Energy.SelectionFloor`; `RootFromFloor`, conditional (`Statements/EnergyFloor.lean`) | the list `CoreInputs` with one clause `floor` in place of `small` and `scalar`: for each retained period and all late cutoffs, one coupling with a lower bound for the magnetic partition function. An exchange: `floor` is an open estimate. Idea and 4.19 proof: Guo Shaoyang (#2545) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFloor/` |
+| `Energy.SelectionReal`, `Energy.QuotientSmooth`, `RealAsksNoMore`; `RootFromReal`, conditional (`Statements/EnergyReal.lean`) | the list `FloorInputs` without the clause `coupling`: the bare coupling needs real slopes only, bounded below and above in `rate`. An exchange: `rate`, `size`, `floor` are open estimates. Idea and 4.19 proof: Guo Shaoyang (#2558) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/Energy/Real/` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -710,6 +711,24 @@ retained period and all late cutoffs. All other clauses are word for word the sa
 * The limits of the energies exist at the selected periods only. The lists use no others.
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyFloor` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyReal`: real slopes of the bare coupling only
+
+```lean
+theorem TargetReconstruction.rootFromReal : AuxiliaryPositive → Nonempty (RealInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.selectionReal : Energy.SelectionReal
+theorem TargetReconstruction.Energy.quotientSmooth : Energy.QuotientSmooth
+theorem TargetReconstruction.realAsksNoMore : RealAsksNoMore
+```
+
+`RealInputs` is `FloorInputs` without the clause `coupling` (the bare coupling is holomorphic on the complex disk, with one bound of its derivative there). In its place `rate` also bounds the real slope from above. The clause `arrays` is asked along thinner cutoffs, on which the energies converge.
+All other clauses are word for word the same.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: the common bound of the derivative on the complex disk goes, no physical input goes. `rate`, `size` and `floor` stay open estimates, and the only proof of `size` that we know still continues the bare coupling to complex values.
+* `realAsksNoMore` shows that the new list asks no more than `FloorInputs`. `quotientSmooth` (closed) says that `Z_P / Z_A` on a finite lattice is differentiable in the real bare coupling.
+* The idea and the first proof are Guo Shaoyang's (#2558, Lean 4.19, `n1/research/overlap_real_slopes_20261231`). The files of `Energy/Real/` in the namespace `RealSlopes` are a port of that proof; `Rows.lean`, `Fixed.lean`, `SelectionReal.lean`, `Quotient.lean`, `NoMore.lean`, `Compose.lean` connect it to the partition functions of this package.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyReal` after `OUT`; the paths as for `TurnDefect`.
 
 ### Sector identities connector, independent replay (31 December 2026)
 
