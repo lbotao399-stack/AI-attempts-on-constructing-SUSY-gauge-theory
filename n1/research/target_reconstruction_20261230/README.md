@@ -30,7 +30,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone and the Ward identity of the charges | 19(b), 23(a) | `TargetReconstruction/ConeFromFlux.lean` |
 | `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
 | `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
-| `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | no |
+| `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -312,6 +312,15 @@ The proof is split into eight closed statements (`Periodic/Nodes.lean`); `Period
 The argument is the one of `n1/research/chessboard_20261230` (Lean 4.19), stated there for the lattice.
 
 The proof uses no theorem of this directory that assumes `RightAngles`, `Euclidean`, `Wightman`, the cone or a vacuum value.
+
+## `PeriodicFromCutoff`: the exact laws at a fixed period from finite cutoffs
+
+`Cutoffs` is a sequence of finite cutoffs at one period: an algebra, an expectation value and a smeared field, linear in the label and in the test function. `CutoffLaws` has identities for one or two fields at each cutoff, and the convergence of the values of separate words. `CutoffTurns` has the right angles and the adjoint labels.
+Ten of the fourteen clauses of `PeriodicLaws` follow. `periods`, `cells`, `positive` and `many` stay (`Remaining`).
+
+At a cutoff only the vectors of the grid are symmetries. The step to all vectors needs no estimate uniform in the cutoff: values that converge for all test functions in fixed closed sets are equicontinuous there (Banach-Steinhaus, `Cutoff/Slot.lean`), one slot after the other (`Cutoff/Words.lean`), and the nearest vectors of the grids tend to the given one (`Cutoff/Near.lean`).
+
+Not proved: that the lattice fields satisfy `CutoffLaws` and `CutoffTurns`, and the convergence. In `Paper.Target` the field strength is one forward plaquette, so the right angles are symmetries only up to an error; for that lattice `rotation` has to come from the limit (`periodicLaws_of_parts`).
 
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
