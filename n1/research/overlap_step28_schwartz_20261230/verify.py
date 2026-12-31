@@ -168,6 +168,10 @@ INPUTS = (
     "ChargeLimit.Heat.VacuumPair",
     "ChargeLimit.Heat.WordInput",
     "ChargeLimit.Heat.GramChecks",
+    "ChargeLimit.Heat.Generation",
+    "ChargeLimit.Heat.Compatible",
+    "ChargeLimit.Heat.Generation.Agrees",
+    "ChargeLimit.Heat.WordMap",
 )
 
 

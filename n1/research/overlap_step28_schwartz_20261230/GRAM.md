@@ -86,3 +86,29 @@ article target. This reduction leaves the physical estimates and the
 identification with the actual signed measure to prove. It does not turn
 reflection positivity of an auxiliary positive ensemble into a statement
 about the signed Pfaffian.
+
+## Transfer from a generating lower family
+
+Let $j_0:D_0\to D$ compare the two systems of finite sums.
+[§Generation§](ChargeLimit/LowerWords.lean) tests equality of the Gram
+entries and approximation of every new word sum by an image in the new Gram
+seminorm. Compatibility asks for the shift defect to have seminorm zero.
+No inverse map on representatives is needed.
+
+With the new positive Gram law and reflected shift hypotheses,
+[§Generation.test_iff§ and §words_iff§](ChargeLimit/LowerTest.lean) transfer
+the spectral comparison in either direction. In particular a proof of it
+on a generating lower family suffices. The [canonical
+unitary](ChargeLimit/WordUnitary.lean) determined by the Gram map intertwines
+[the whole tube and the invariant spaces](ChargeLimit/LowerTransport.lean).
+This proves spectral transfer before any argument using rotations.
+
+For the common labels, equality of scalar compact entries on lower words
+is [equivalent to intertwining the insertion
+operators](ChargeLimit/LowerInsertion.lean). Norm limits give the same fact
+for the point rows. If the empty words agree modulo the radical, all
+[ordered kernels](ChargeLimit/LowerKernel.lean) agree, including order zero.
+[§WordMap.checks§](ChargeLimit/LowerChecks.lean) transfers all five checks
+for the same regulators, tests and fit. The lower-family comparison and
+generation are hypotheses here, separate from equality of a few two-point
+functions.

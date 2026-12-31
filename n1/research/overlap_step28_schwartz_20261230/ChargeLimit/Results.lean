@@ -53,6 +53,7 @@ import ChargeLimit.EdgeDifference
 import ChargeLimit.CharacterTest
 import ChargeLimit.StepCriterion
 import ChargeLimit.WordTests
+import ChargeLimit.LowerChecks
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

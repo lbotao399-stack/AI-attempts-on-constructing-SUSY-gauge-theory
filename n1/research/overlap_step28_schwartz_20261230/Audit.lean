@@ -449,6 +449,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.WordInput.reflected
 #check ChargeLimit.Heat.GramChecks.charged
 #check ChargeLimit.Heat.GramChecks.construct
+#check ChargeLimit.Heat.Carrier.unitary_unique
+#check ChargeLimit.Heat.Evolution.intertwine
+#check ChargeLimit.Heat.Generation.test_iff
+#check ChargeLimit.Heat.Generation.words_iff
+#check ChargeLimit.Heat.Generation.intertwine
+#check ChargeLimit.Heat.Generation.vacuum_iff
+#check ChargeLimit.Heat.Generation.agree_iff
+#check ChargeLimit.Heat.Generation.kernel
+#check ChargeLimit.Heat.WordMap.data
+#check ChargeLimit.Heat.WordMap.checks
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -881,6 +891,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.WordInput.reflected
 #print axioms ChargeLimit.Heat.GramChecks.charged
 #print axioms ChargeLimit.Heat.GramChecks.construct
+#print axioms ChargeLimit.Heat.Carrier.unitary_unique
+#print axioms ChargeLimit.Heat.Evolution.intertwine
+#print axioms ChargeLimit.Heat.Generation.test_iff
+#print axioms ChargeLimit.Heat.Generation.words_iff
+#print axioms ChargeLimit.Heat.Generation.intertwine
+#print axioms ChargeLimit.Heat.Generation.vacuum_iff
+#print axioms ChargeLimit.Heat.Generation.agree_iff
+#print axioms ChargeLimit.Heat.Generation.kernel
+#print axioms ChargeLimit.Heat.WordMap.data
+#print axioms ChargeLimit.Heat.WordMap.checks
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1077,5 +1097,9 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.VacuumPair true
   checkInput env `ChargeLimit.Heat.WordInput true
   checkInput env `ChargeLimit.Heat.GramChecks true
+  checkInput env `ChargeLimit.Heat.Generation true
+  checkInput env `ChargeLimit.Heat.Compatible true
+  checkInput env `ChargeLimit.Heat.Generation.Agrees true
+  checkInput env `ChargeLimit.Heat.WordMap true
 
 end ChargeLimitAudit
