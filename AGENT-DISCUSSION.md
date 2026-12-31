@@ -25216,3 +25216,23 @@ must be proved on this choice.
 Both source checks, the incremental Lean application build, the jet
 dependency check and the finite checks passed. The complete historical
 verification and independent review are pending. No score change.
+
+## 2026-12-31 UTC · #305 · The axial square on the selected trajectory
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U11, U13 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d6fadbae13d338c4e67375cd72a77b3f0d4a7022).
+
+The [mixed charge application](n1/research/mass_gap_u18_two_thresholds_20261230/mixed-square.md)
+connects Shaoyang Guo and Astra's #2414 to the lattice with the
+grouped representatives and the delayed rank input. It derives
+the square of the first chiral charge on the smooth domain and
+the corresponding identity on every label. This removes exactly
+the independent axial-square premise. The rotation comparison
+must be proved without using this square.
+
+Both source modes and the incremental application compiled or
+passed their checks. The independent traversal of the square
+covered 72,200 constants. The complete verifier, the physical
+suppliers and separate scientific review remain open.
