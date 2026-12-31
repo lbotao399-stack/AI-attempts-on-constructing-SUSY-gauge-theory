@@ -51,7 +51,9 @@ The reduction stays available in its file.
 | `estimates.{coupling, rate, shift, weak}` | the bare coupling as a function of `δ` | estimate on the trajectory | 13 | Occupied trajectory (4)–(6); Vacuum energy (15), (16) | the selection |
 | `estimates.sign` | at bounded deficits the energy is not negative in the limit | estimate, uniform in the coupling and the cutoffs; the notes use the positivity of the limit | 30 (a) | Vacuum energy, Lemma 7, with Theorem 2 of the sign note | the selection, or that the energy is zero for all couplings |
 
-**2. After the selection** (`arrays`): for all sequences `c`, `q`, for almost every `δ`, and for every subsequence `s` of the periods with bounded deficits, the data of `RemainingArray` exist. So all clauses below are asked at periods with bounded deficits only (Schedule symmetry, Proposition 1).
+**2. After the selection** (`arrays`): for all sequences `c`, `q`, for almost every `δ`, and for every subsequence `s` of the periods with bounded deficits, there are further subsequences `t` of the cutoffs and `v` of the periods along which the data of `RemainingArray` exist. So all clauses below are asked at periods with bounded deficits only (Schedule symmetry, Proposition 1), and only along `t`, `v`:
+* `t`, one for all periods: the schedule of the notes is chosen along a subsequence of the cutoffs ("Induction selects one cutoff per plateau", Common schedule §1; one subsequence for all periods, Schedule limits §1). `Z`, `mix` and the estimates exist on the retained cutoffs only.
+* `v`: the lower bound (3) of Common schedule §1 holds beyond an onset at each period. Before it the notes have no estimate, and `words`, `null`, `comparison` are asked at every period of the array.
 
 | clause | in words | kind | step | note | a proof must not use |
 |---|---|---|---|---|---|
@@ -61,7 +63,7 @@ The reduction stays available in its file.
 | `bounded` | the correlations of the target: one bound, with one order of the test functions, for all long periods | estimate | 14–16 | Schedule limits §§3, 4; packet 211, common selectand §4 | (A) |
 | `words` | at a fixed period each word is bounded in the cutoff | estimate | 14 | Schedule limits §1, §4 (9); packet 211, common selectand §3 | (A) |
 | `null` | the target field minus its polynomial vanishes in each limit, beside every word | estimate | 17 | packet 211, forward face §§3, 4 | (A), `rotation` |
-| `comparison` (`close`) | the values of reflected words, on the target lattice and in the auxiliary integral, differ by at most `r t`; first the cutoff goes, then `t → ∞` | estimate: Steps 7–14 for both integrals | 5, 7–14 | Schedule reflection §1 (1); packets 175, 181, 213, positive/cells/periods §§2–4 | (A), any positivity of the limit |
+| `comparison` (`close`) | the values of reflected words, on the target lattice and in the auxiliary integral, differ by at most `r t` for all large `t`, from a threshold on that may depend on the words; first the cutoff goes, then `t → ∞` | estimate: Steps 7–14 for both integrals | 5, 7–14 | Schedule reflection §1 (1); packets 175, 181, 213, positive/cells/periods §§2–4 | (A), any positivity of the limit |
 | `many` | many separated fields: one factor for the volume, one for each field | estimate; the constants may depend on `S` | 15, 20 | Schedule operators, Proposition 1 (11); packet 201 | (A), a Hilbert space |
 | `energy` | along a subsequence the energies converge to `ℓ`; if `ℓ ≤ 0`, the data of 3. exist | tie of the partition functions to the limit theory | 15, 30 (a) | Vacuum energy (13); Schedule symmetry §6 | the selection, or `e = 0` for all couplings; `ℓ ≤ 0` may be used |
 
@@ -88,6 +90,14 @@ The reduction stays available in its file.
 
 (M): the same law beside all words, which is derived from the one beside `M`.
 
+## Three points for a proof of the clauses for the fields of the notes
+
+These are arguments on paper; nothing here is in Lean.
+
+* **One reference for `Z` and `mix`.** `null` compares the target labels, normalized by `Z`, with polynomials normalized by `mix`, and `ref` does not depend on the lattice. Packets 170 and 211 normalize the target labels by a reference matrix. `n1/research/one_renormalization_20261230` normalizes the fields of the weights 3 and 7/2 at a level of its own. A proof of `null` needs one common reference on these two weights, on every lattice. It can be chosen, since no field lies below them.
+* **The order of the factors inside a field.** The estimates of the notes are for self-ordered fields, the fields here are polynomials. This needs no further estimate and no clause. The contraction of two gluinos at one site is the constant matrix `C`, so the ordering is one linear map on the polynomials, the same on every lattice, and it commutes with the right angles. It can be a factor of `mix`. **This is our own argument, it is in no note.**
+* **The plane of the reflection.** The notes reflect at a plane `(k+1/2) a₀` (Schedule reflection §1), the words here at the time zero. `a₀` is an odd multiple of the spacing `a`, since every ratio is a power of three. So the plane lies half-way between two sites `a x`, at `(K+1/2) a` with `K` integral, and the translation by `(K+1) a` carries the plane of `mirrorGluinoSite`, `-a/2`, to it. It is an exact symmetry of both integrals, with the signs at the seam, and of the fields, because `mix` is the same at every site. What remains is the shift by `a` between `x ↦ -1-x` and `flip`, in the argument of the test functions; it tends to zero with `n` at fixed `t`. The notes take words after the plane, here they lie before it; the turn by `π` in a plane that contains the time axis exchanges the two sides. `close` has the same spin matrix in both terms, so it does not depend on its sign.
+
 ## What the changes do not do
 
 * **`comparison`.** The clause asks that some auxiliary couplings, masses and fields `Y` exist. As a statement of existence it may be no weaker than `reflection`; its content is the comparison for the fields of the notes. It is stated on the finite lattices, along all cutoffs, and speaks of no limit;
@@ -108,7 +118,7 @@ variable {p : ℕ → ℝ} {N : ℕ → ℕ → ℕ+} {Z : ℕ → ℕ → Matri
 
 /-! ## The comparison with the auxiliary integral, for raw labels -/
 
-/-- **The comparison of Step 5 at the period `p m`, for the labels of an array.** It is `Compared`, with `PastFields` and `0 ≤ u`, for `RawArray.value`; the auxiliary fields and numbers are part of the data. `t` is the depth of the comparison: at a fixed `t` the cutoff `n` is removed first.
+/-- **The comparison of Step 5 at the period `p m`, for the labels of an array.** It is `Compared`, with `PastFields` and `0 ≤ u`, for `RawArray.value`; the auxiliary fields and numbers are part of the data. `t` is the depth of the comparison: at a fixed `t` the cutoff `n` is removed first. `close` is weaker than the clause of `Compared` in one point: the bound is asked for all large `t` only, and the threshold may depend on the words, as in the note.
 The clause `close` is **the estimate**; `β'`, `u`, `M`, `Y` are choices. -/
 structure RawArray.Comparison (X : RawArray p N Z) (c : SU2 → ℝ) (β : ℕ → ℕ → ℝ) (m : ℕ) where
   /-- The coupling, the length of the evolution and the mass of the auxiliary integral. -/
@@ -121,7 +131,7 @@ structure RawArray.Comparison (X : RawArray p N Z) (c : SU2 → ℝ) (β : ℕ �
   past : PastFields (p m) (N m) Y
   close : ∀ (k : ℕ) (w w' : Fin k → Word X.R), (∀ i, Separate (p m) (w i) ∧ InHalf (p m) (w i)) →
     (∀ i, List.Forall₂ (fun e e' => e'.1 = X.θ • e.1 ∧ ∀ x, e'.2 (flip x) = conj (e.2 x)) (w i) (w' i).reverse) →
-      ∃ r : ℕ → ℝ, Tendsto r atTop (𝓝 0) ∧ ∀ t, ∀ᶠ n in atTop, ∀ θ : Grassmann (N m n) → Grassmann (N m n), IsMirror θ → ∀ i j,
+      ∃ r : ℕ → ℝ, Tendsto r atTop (𝓝 0) ∧ ∀ᶠ t in atTop, ∀ᶠ n in atTop, ∀ θ : Grassmann (N m n) → Grassmann (N m n), IsMirror θ → ∀ i j,
         ‖X.value c β m n (w' i ++ w j) - auxExpectation (β' t n) c (u t n) (M t n) (fun U => θ (product (Y t n) (w i) (mirrorLinks U)) * product (Y t n) (w j) U)‖ ≤ r t
 
 /-- **The clause `reflection` of `RawArray.Laws` from the comparison and the exact positivity**: `PositiveFromTwo` for raw labels, and for every limit of the cutoffs. Closed. -/
@@ -158,14 +168,15 @@ structure RemainingArray (c : SU2 → ℝ) (p : ℕ → ℝ) (N : ℕ → ℕ �
   energy : ∀ (X : RawArray p N Z) ι, IsBare X mix ι → ∀ φ ψ S W, StrictMono φ → StrictMono ψ → X.CutoffLimit c β φ S → PeriodLimit ψ S W →
     ∃ (ℓ : ℝ) (t : ℕ → ℕ), StrictMono t ∧ Tendsto (fun i => e (ψ (t i))) atTop (𝓝 ℓ) ∧ (ℓ ≤ 0 → Nonempty (LimitData X W))
 
-/-- **What is left for the target**, apart from `AuxiliaryPositive`. The quantifiers over the cutoffs `c`, the periods `q`, the parameter `δ` of the coupling and the subsequence `s` with bounded deficits are those of `EnergyBoundInputs`. -/
+/-- **What is left for the target**, apart from `AuxiliaryPositive`. The quantifiers over the cutoffs `c`, the periods `q`, the parameter `δ` of the coupling the subsequence `s` with bounded deficits, and the further subsequences `t`, `v` are those of `EnergyBoundInputs`. -/
 structure RemainingInputs where
   P : Energy.Partitions
   even : ∀ i, ∀ᶠ n in atTop, Even (P.n i n).val
   estimates : P.Estimates
   arrays : ∀ c q : ℕ → ℕ, StrictMono c → StrictMono q → ∀ᵐ δ : ℝ ∂volume.restrict P.model.window, ∀ s : ℕ → ℕ, StrictMono s → ∀ (H r e : ℕ → ℝ) (B : ℝ),
     (∀ m, P.model.At δ (q (s m)) c (H m) (r m) (e m)) → (∀ m, H m ≤ B) →
-      Nonempty (RemainingArray P.c (fun m => P.p (q (s m))) (fun m n => P.n (q (s m)) (c n)) (fun m n => (P.b (q (s m)) (c n) δ).re) e)
+      ∃ t v : ℕ → ℕ, StrictMono t ∧ StrictMono v ∧
+        Nonempty (RemainingArray P.c (fun m => P.p (q (s (v m)))) (fun m n => P.n (q (s (v m))) (c (t n))) (fun m n => (P.b (q (s (v m))) (c (t n)) δ).re) (fun m => e (v m)))
 
 /-- **The root from what is left.** `AuxiliaryPositive` is a closed statement about finitely many integrals; upstream has its parts. -/
 def RootFromRemaining : Prop := AuxiliaryPositive → Nonempty RemainingInputs → Paper.SuperYangMills
@@ -189,8 +200,8 @@ theorem rootFromRemaining_of (ha : BareArray) (hr : RotationFromReference) (hn :
   rintro pos ⟨I⟩
   refine h ⟨{ P := I.P, estimates := I.estimates, arrays := fun c q hc' hq => ?_ }⟩
   filter_upwards [I.arrays c q hc' hq] with δ hδ s hs H r e B hA hB
-  obtain ⟨A⟩ := hδ s hs H r e B hA hB
-  exact A.bound ha hr hn hc pos I.P.cutoff (fun m => I.P.period _) fun m => hc'.tendsto_atTop.eventually (I.even _)
+  obtain ⟨t, v, ht, hv, ⟨A⟩⟩ := hδ s hs H r e B hA hB
+  exact ⟨t, v, ht, hv, A.bound ha hr hn hc pos I.P.cutoff (fun m => I.P.period _) fun m => (hc'.comp ht).tendsto_atTop.eventually (I.even _)⟩
 
 end
 end TargetReconstruction

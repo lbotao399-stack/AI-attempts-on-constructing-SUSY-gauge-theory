@@ -4,7 +4,7 @@ import TargetReconstruction.Statements.Remaining
 
 /-! # Reflection positivity for raw labels: `ReflectionFromComparison`
 
-The argument is that of `positiveFromTwo`; `RawArray.value` stands in place of the value of site fields. -/
+The argument is that of `positiveFromTwo`; `RawArray.value` stands in place of the value of site fields, and the comparison is used at one large `t` only. -/
 
 namespace TargetReconstruction
 open Matrix Complex MeasureTheory Filter Set Paper
@@ -29,13 +29,13 @@ theorem reflectionFromComparison : ReflectionFromComparison := by
   obtain ⟨δ, hδ, hclose⟩ := C.close k w w' hw hr
   have hlim : Tendsto (fun t => (∑ i, ‖z i‖)^2 * δ t) atTop (𝓝 0) := by
     simpa only [mul_zero] using hδ.const_mul ((∑ i, ‖z i‖)^2)
-  obtain ⟨t, ht⟩ := (hlim.eventually (gt_mem_nhds hε)).exists
+  obtain ⟨t, ht, hclose⟩ := ((hlim.eventually (gt_mem_nhds hε)).and hclose).exists
   have hwords : ∀ᶠ n in atTop, ∀ i, InPast (product (C.Y t n) (w i)) := by
     refine eventually_all.mpr fun i => ?_
     obtain ⟨⟨_, _, hcompact, _⟩, hhalf⟩ := hw i
     exact past_product C.past t hcompact hhalf
   refine (hφ.tendsto_atTop.eventually (p := fun n => ∃ r : ℝ, 0 ≤ r ∧ ‖∑ i, ∑ j, conj (z i) * z j * X.value c β m n (w' i ++ w j) - r‖ ≤ ε) ?_).frequently
-  filter_upwards [hN, C.nonneg t, hwords, hclose t] with n hn hun hX hest
+  filter_upwards [hN, C.nonneg t, hwords, hclose] with n hn hun hX hest
   obtain ⟨θ, hθ⟩ := exists_mirror (N m n)
   obtain ⟨r, hr0, he⟩ := positive_form (C.β' t n) (C.u t n) (C.M t n) pos hc hn hun hθ z hX
   refine ⟨r, hr0, ?_⟩

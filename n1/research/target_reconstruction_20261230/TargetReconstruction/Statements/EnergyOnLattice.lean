@@ -31,7 +31,7 @@ the links in the adjoint representation only. The note has one lattice for both 
 | `one`, `volume` | the volume is `(p i / p 0)^4`; elementary conditions on the periods |
 | `size`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign` | **estimates**, the same propositions as before, now about these partition functions. None is proved in Lean for this lattice |
 
-Against `OpenInputs`: the coupling and the periods are not given in advance any more, they are selected. `bounded`, `words`, `laws` are asked for periods with bounded deficits only, as in Schedule symmetry, Proposition 1; for other periods the notes do not prove them. The clause `rest` is replaced by `energy`: in each limit the energies
+Against `OpenInputs`: the coupling and the periods are not given in advance any more, they are selected. `bounded`, `words`, `laws` are asked for periods with bounded deficits only, as in Schedule symmetry, Proposition 1; for other periods the notes do not prove them. They are asked along further subsequences only, `t` of the cutoffs and `v` of the periods, which the proof of the clause chooses. The clause `rest` is replaced by `energy`: in each limit the energies
 of the model converge along a subsequence of the periods, and if their limit is not positive, the data exist. On paper the limit is a positive multiple of the energy density of the limit theory (Vacuum energy (13)), so its sign is that of `flux.vacuum`.
 A proof of `energy` may use `ℓ ≤ 0`, also together with positivity, which then gives that the energy density is zero. It must not use the selection, nor that the energy density is zero for all couplings: the premise `ℓ ≤ 0` comes from the selection, and a proof through either of them would go in a circle.
 
@@ -190,13 +190,15 @@ structure BoundArray (c : SU2 → ℝ) (p : ℕ → ℝ) (N : ℕ → ℕ → �
   energy : ∀ φ ψ S W, StrictMono φ → StrictMono ψ → X.CutoffLimit c β φ S → PeriodLimit ψ S W →
     ∃ (ℓ : ℝ) (t : ℕ → ℕ), StrictMono t ∧ Tendsto (fun i => e (ψ (t i))) atTop (𝓝 ℓ) ∧ (ℓ ≤ 0 → Nonempty (LimitData X W))
 
-/-- **Inputs with the partition functions of the target, without convergence.** The null set of the couplings may depend on the cutoffs `c` and on the periods `q`, not on `s`. The renormalization `Z` and the fields may depend on everything. -/
+/-- **Inputs with the partition functions of the target, without convergence.** The null set of the couplings may depend on the cutoffs `c` and on the periods `q`, not on `s`. The renormalization `Z` and the fields may depend on everything.
+The array is asked only along further subsequences `t` of the cutoffs, one for all periods, and `v` of the periods. The notes choose the schedule along such subsequences (Common schedule §1), and their estimates begin at each period beyond an onset. -/
 structure EnergyBoundInputs where
   P : Energy.Partitions
   estimates : P.Estimates
   arrays : ∀ c q : ℕ → ℕ, StrictMono c → StrictMono q → ∀ᵐ δ : ℝ ∂volume.restrict P.model.window, ∀ s : ℕ → ℕ, StrictMono s → ∀ (H r e : ℕ → ℝ) (B : ℝ),
     (∀ m, P.model.At δ (q (s m)) c (H m) (r m) (e m)) → (∀ m, H m ≤ B) →
-      Nonempty (BoundArray P.c (fun m => P.p (q (s m))) (fun m n => P.n (q (s m)) (c n)) (fun m n => (P.b (q (s m)) (c n) δ).re) e)
+      ∃ t v : ℕ → ℕ, StrictMono t ∧ StrictMono v ∧
+        Nonempty (BoundArray P.c (fun m => P.p (q (s (v m)))) (fun m n => P.n (q (s (v m))) (c (t n))) (fun m n => (P.b (q (s (v m))) (c (t n)) δ).re) (fun m => e (v m)))
 
 /-- **The root with the partition functions of the target.** -/
 def RootFromEnergyBounds : Prop := Nonempty EnergyBoundInputs → Paper.SuperYangMills
@@ -223,11 +225,12 @@ theorem openInputs_of_energy (h : Energy.SelectionNoGrowth) (I : EnergyBoundInpu
     linarith
   haveI : NeBot (ae (volume.restrict I.P.model.window)) := ae_neBot.2 fun h => pos (Measure.restrict_eq_zero.1 h)
   obtain ⟨δ, ⟨hI, hA, he, s, hs, B, hB⟩, hT⟩ := (all.and (I.arrays c q hc hq)).exists
-  obtain ⟨A⟩ := hT s hs (fun m => H (q (s m)) δ) (fun m => r (q (s m)) δ) (fun m => e (q (s m)) δ) B (fun m => (hA _).1) hB
-  have hqs := (hq.comp hs).tendsto_atTop
-  exact A.inputs (he.comp hs.tendsto_atTop) I.P.cutoff (fun m => I.P.period _) (I.P.periods.comp hqs)
-    (I.P.cells.imp fun ℓ h => ⟨h.1, hqs.eventually h.2⟩) (fun m => (I.P.sites _).comp hc.tendsto_atTop)
-    (fun m => (I.estimates.weak _ δ (Ioo_subset_Icc_self hI)).comp hc.tendsto_atTop)
+  obtain ⟨t, v, ht, hv, ⟨A⟩⟩ := hT s hs (fun m => H (q (s m)) δ) (fun m => r (q (s m)) δ) (fun m => e (q (s m)) δ) B (fun m => (hA _).1) hB
+  have hqs := (hq.comp (hs.comp hv)).tendsto_atTop
+  have hct := (hc.comp ht).tendsto_atTop
+  exact A.inputs (he.comp (hs.comp hv).tendsto_atTop) I.P.cutoff (fun m => I.P.period _) (I.P.periods.comp hqs)
+    (I.P.cells.imp fun ℓ h => ⟨h.1, hqs.eventually h.2⟩) (fun m => (I.P.sites _).comp hct)
+    (fun m => (I.estimates.weak _ δ (Ioo_subset_Icc_self hI)).comp hct)
 
 theorem rootFromEnergyBounds_of (h : Energy.SelectionNoGrowth) (r : RootFromOpen) : RootFromEnergyBounds := fun ⟨I⟩ => r (openInputs_of_energy h I)
 

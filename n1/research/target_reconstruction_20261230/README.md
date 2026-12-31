@@ -541,6 +541,7 @@ theorem TargetReconstruction.superYangMills_of_energyBoundInputs (I : EnergyBoun
 * `Energy.selectionNoGrowth` is closed. It is the theorem of `n1/research/overlap_energy_selection_20261231` (Lean 4.19, #2368, Guo Shaoyang, assisted by GPT-6.3 Astra), ported to Lean 4.32 in `TargetReconstruction/Energy/Slope/`. The mathematics is explained in the `PROOF.md` of that directory. `facts_of_goodNoGrowth` (`Points.lean`, `OfGood.lean`) derives its lower bounds at one coupling from the comparison of two adjacent boxes, `scalar`; the induction is that of `Magnetic.lean` there and of `Recon/Proof/OnePoint.lean`.
 * In `EnergyBoundInputs` the two partition functions are those of the lattice of `Paper.Target` (`Twisted/Defs.lean`). That the one with a unit of flux is not negative is proved (`partitionP_nonneg`) and is no input.
 * **What stays open:** the estimates of the partition functions (`size`, `scalar`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign`) and all clauses of `BoundArray`. None is proved for the lattice, so both root theorems are conditional and no step is finished by them. A proof of `sign` or of `energy` must not use that the vacuum energy is zero.
+* The array (`BoundArray`) is asked along further subsequences only, `t` of the cutoffs (one for all periods) and `v` of the periods. In #2412 it was asked for the whole sequences, which is more than the notes prove.
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyOnLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
 ## `BareLabels`: the lattice fields as bare polynomials
@@ -585,6 +586,7 @@ theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty 
 * `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of the root. Upstream has its parts in Lean.
 * `reflectionFromComparison` is closed. It is the argument of `positiveFromTwo` for the lattice fields made of raw labels.
 * The clause `comparison` asks that some auxiliary fields exist. As a statement of existence it may be no weaker than reflection positivity; its content is the comparison for the fields of the notes.
+* The clauses after the selection are asked along further subsequences only, as in `EnergyBoundInputs`; the bound in `comparison` is asked for all large depths `t`, with a threshold that may depend on the words (`Compared` asks it for every `t`).
 * The conservation of the supercurrent is not replaced by the estimate of Step 25 (`ConservedFromBreaking`); the header gives the reasons.
 
 To compile: `compile.py` with the module name `TargetReconstruction.Remaining` after `OUT`; the paths as for `TurnDefect`.
