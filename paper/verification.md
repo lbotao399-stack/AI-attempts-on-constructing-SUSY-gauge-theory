@@ -19,6 +19,7 @@ proofs.
 | What did the kernel check? | [Complete steps and axiom lists](../formal/receipt.json), then [replay](check_closure.py) from an empty kernel environment | Covers the named results, including the stated hypotheses of each lemma. |
 | Can an independent kernel check the same proofs? | [Export and verified replay](check_export.py) with con-ron | Checks the exported mathematics. The agreement of the definitions with the physics needs a separate [reading](dictionary.md). |
 | Does Wilson reflection give a positive partition function? | [Both source proofs](qcd-reflection.md#what-the-two-kernels-checked) of the lower bound, with 1,506 theorem declarations across 78 modules | Strictness at exceptional mass $-4$ and the extension to bounded Borel coefficients use additional written arguments. |
+| Do the fit and the two field identities use the same masses as the QCD target? | [4,265 frozen reference theorems and five deductions](qcd.md#the-frozen-reference) in both kernels | **Goal** enters as a hypothesis. No solution file is imported. |
 | Does the November QCD calibration work? | [Twelve source results and five supplementary proofs](qcd.md#what-was-replayed) in both kernels | The convergence, separation and input errors are hypotheses. The one-flavor loss is identically zero. |
 
 ## The November analytic lemmas
@@ -279,16 +280,18 @@ python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker" --comp
 python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker" --analysis
 ```
 
-The two QCD runs start in separate empty directories. Both verify
+The three QCD runs start in separate empty directories. Each checks
 the frozen reference and submission manifests before reading imports.
-The first checks the [mass fit](qcd.md), the second the [Wilson
-reflection and saturation proofs](qcd-reflection.md).
+They test the [mass fit](qcd.md), the [Wilson reflection and saturation
+proofs](qcd-reflection.md) and the [deductions from the frozen
+statement](qcd.md#the-frozen-reference), in that order.
 
 ```sh
 git clone https://github.com/yang-mills-group/OpenAI-QCD-20261104 "$work/qcd"
 git -C "$work/qcd" checkout --detach 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7
 python3 -I -B paper/check_qcd.py "$work/qcd" "$work" "$exporter" "$checker"
 python3 -I -B paper/check_qcd.py "$work/qcd" "$work" "$exporter" "$checker" --finite
+python3 -I -B paper/check_qcd.py "$work/qcd" "$work" "$exporter" "$checker" --target
 ```
 
 These checks leave the receipt untouched. Run the following only

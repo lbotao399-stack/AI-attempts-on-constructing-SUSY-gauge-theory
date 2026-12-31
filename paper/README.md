@@ -67,8 +67,9 @@ same two-link hops and positive Berezin exponent as the article.
    needs the complement and the full set of gluino sources.
 7. [Vary a transverse wave on both grids](screening.md). The
    [antiperiodic momentum sum](mesh.md) gives the bare logarithm.
-   Following it through the interacting flow is the remaining issue
-   in Step 12.
+   For the gauge term the [endpoint calculation](gauge-endpoint.md)
+   bounds the error over the whole interval.
+   Step 12 requires both estimates on the same fitted trajectory.
 8. [Fit the coupling](tuning.md). Compare the intervals for one input
    and for two. Check the sign of the correction by subtracting two
    consecutive fixed-point equations. The [holomorphic
@@ -131,7 +132,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 | Source | Calculation | What remains separate |
 |---|---|---|
 | [§§97 and 103, QCD](qcd-reflection.md) | Raw link reflection, the Berezin minor and the unequal-mass lower bound. Both kernels checked 1,506 original declarations. | The exponent counts fine sites. The [overlap matrix couples white sites](qcd-reflection.md#what-survives-on-the-white-sites-for-the-gluino). |
-| [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
+| [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units in the [frozen statement](qcd.md#where-the-fit-enters-the-frozen-statement) | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
 | [Original SU(5) Lean sources](chiral-source.md) | 2,659 distinct theorems in 167 original modules, compiled separately and replayed in both kernels | The subtraction, time selection and test space in §125 require a separate comparison with the manuscript. |
 | [Original analytic proofs](verification.md#the-november-analytic-lemmas) | All 74 theorems in 14 unmodified modules, including the fit, interval comparison and volume selection | These implications require separate estimates of the interacting integral. |
 | [(116.4)–(116.5)](gauge-weights.md) | Exact SU(2) remainder and normalized reweighting | [Full laws](support.md) and [laws of the retained matrices](readings.md) separate. Fixed physical correlations remain open. |
@@ -142,6 +143,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 | [(118.5)–(118.7)](running-band.md) | Uniform analytic strip, transported projection and compressed pairing | Identification with a running interacting covariance and the SU(5) phase. |
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
 | [§121, screening](screening.md) | Adjoint traces, two lattice spacings and [the bare logarithm](mesh.md) | Uniform bounds on the occupied graph at running scales. |
+| [(122.6)–(122.7), gauge field](gauge-endpoint.md) | Angular integral, finite slab correction and cancellation between endpoints | The determinant comparison uses a stationary gauge action and a local chart. |
 | [(120.8), (122.1)–(122.2)](tuning.md) | The nested intervals, both telescoping bounds and contraction factors $1/3$ and $1/800$ | The analytic estimates of the one-step map must hold on the entire trial box. |
 | [(123.2)–(123.7)](selection.md) | An exponential moment of the logarithmic deficit and common periods for countably many families | The transfer of the physical lower point between regulators. |
 | [§125, reflection](reflection.md) | Both two-link crossings and the [normalized comparison under its hypotheses](chiral-source.md#the-estimate-needed-after-division) | The gauge-dependent scalar and the flow with a tuned auxiliary mass. |
@@ -204,7 +206,9 @@ The November column reports the projects' own claims. Compare the
 [archive check](november.md#checking-the-november-release) with the
 [SU(5) results actually replayed](chiral-source.md#what-the-kernels-checked),
 the [analytic checks](verification.md#the-november-analytic-lemmas)
-and both QCD checks of [reflection](qcd-reflection.md#what-the-two-kernels-checked) and [the mass fit](qcd.md#what-was-replayed).
+and the QCD checks of [reflection](qcd-reflection.md#what-the-two-kernels-checked),
+[the mass fit](qcd.md#what-was-replayed) and the
+[frozen reference](qcd.md#the-frozen-reference).
 
 | | YM, QCD, SU(5) proofs (November 2026) | Required here |
 |---|---|---|

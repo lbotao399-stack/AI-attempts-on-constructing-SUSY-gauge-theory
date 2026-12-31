@@ -86,10 +86,12 @@ def build(base, original, env, files):
         print(f"Built {index}/{len(files)} {path}", flush=True)
 
 
-def names(base, env, files, required, expected):
+def names(base, env, files, required, expected, *, no_theorems=frozenset(), supplements=()):
     """Check canonical theorem names and every repeated generated proof."""
     modules = sorted(f[:-5].replace("/", ".") for f in files)
-    report = lean(base, env, "--run", HERE / "ProofNames.lean", *modules).splitlines()
+    direct = sorted((set(modules) - no_theorems) | {m for m, _ in supplements})
+    args = modules if direct == modules else [*direct, "--", *modules]
+    report = lean(base, env, "--run", HERE / "ProofNames.lean", *args).splitlines()
     require([x[7:] for x in report if x.startswith("MODULE ")] == modules, "wrong module list")
     keys = sorted(x[8:] for x in report if x.startswith("THEOREM "))
     copies = [x[7:] for x in report if x.startswith("REPEAT ")]
@@ -99,13 +101,14 @@ def names(base, env, files, required, expected):
     found = {n for _, n in goals}
     require(len(goals) == len(found), "duplicate canonical theorem")
     require(required <= found, f"missing roots: {required-found}")
-    require({m for m, _ in goals} == set(modules), "unexpected project source")
+    require(no_theorems <= set(modules) and {m for m, _ in goals} == set(modules) - no_theorems,
+            "unexpected theorem-producing modules")
     require(all(k.split(":")[1] in found for k in copies), "repeated theorem lacks a root")
     digest = sha(("\n".join(keys) + "\n").encode())
     require((len(keys), len(copies), digest) == expected,
             f"theorem list changed: {len(keys)}, {len(copies)} copies, {digest}")
     print(f"Public theorem declarations {len(keys)}, list SHA-256 {digest}", flush=True)
-    return goals
+    return goals + list(supplements)
 
 
 def replay(base, env, goals, files, declarations, size):

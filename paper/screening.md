@@ -1,6 +1,6 @@
 # The gluino contribution to the gauge kinetic term
 
-[November §121, pp. 985–989](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=985) · [Two grids](regulator.md) · [Momentum sum](mesh.md) · [Running projection](running-band.md)
+[November §121, pp. 985–989](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=985) · [Two grids](regulator.md) · [Momentum sum](mesh.md) · [The gauge determinant](gauge-endpoint.md) · [Running projection](running-band.md)
 
 Take the massless adjoint overlap on the actual gauge lattice of side
 $2N$. Write $q=\pi/N$ for its first frequency. On the links in direction

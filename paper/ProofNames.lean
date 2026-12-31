@@ -8,8 +8,14 @@ open Lean
 def main (args : List String) : IO Unit := do
   initSearchPath (← findSysroot)
   unless !args.isEmpty do throw (IO.userError "no modules")
+  -- When a file contains only definitions, it may enter through a
+  -- supplementary theorem. Match the direct imports of Replay exactly.
+  -- The canonical home of a repeated equation can depend on this order.
+  let imports := args.takeWhile (· != "--")
+  let args := if args.contains "--" then args.drop (imports.length + 1) else args
+  unless !imports.isEmpty && !args.isEmpty do throw (IO.userError "empty module list")
   let mut modules : NameSet := {}
-  for m in args do modules := modules.insert m.toName
+  for m in imports do modules := modules.insert m.toName
   let env ← importModules (modules.toList.toArray.map fun m => {module := m}) {} 0
   for m in args do
     let some i := env.getModuleIdx? m.toName | throw (IO.userError s!"missing module {m}")

@@ -16,6 +16,7 @@ subsequent estimate that uses the claim.
 | 116.5 and (116.10)–(116.11), pairing | The SU(5) congruence works. Its phase prescription is unnecessary for the real adjoint. The [signed identity](occupied.md) also fixes the phase through a zero. |
 | 117.1–117.4, [occupied phase](frames.md) | The conditional frame law, the unsquared Pfaffian transition and its local derivative work at the stated small curvature. The adjoint has a fixed pairing. |
 | §§120–122, [finite fit](tuning.md) | Holomorphy on the enlarged trial box gives a coupling derivative within $1/799$ of one. The functions being fitted stay fixed. |
+| (122.6) and (122.7), [gauge determinant](gauge-endpoint.md) | The slab and radial cutoffs have the same logarithm. The endpoint values have a finite difference at zero. |
 | §123, [one real argument](selection.md) | [Separate replay](verification.md#the-november-analytic-lemmas) checks the original logarithmic estimate. The new exponential moment requires the same disk and lower point. |
 
 ## Color and masses

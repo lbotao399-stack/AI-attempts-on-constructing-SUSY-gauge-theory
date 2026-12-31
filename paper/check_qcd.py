@@ -2,12 +2,13 @@
 """Verify the November QCD inputs. Replay selected proofs in two kernels.
 
   python3 -I -B paper/check_qcd.py QCD
-  python3 -I -B paper/check_qcd.py QCD DIRECTORY EXPORTER_SOURCE CHECKER [--finite]
+  python3 -I -B paper/check_qcd.py QCD DIRECTORY EXPORTER_SOURCE CHECKER [--finite | --target]
 
 Use the repository, commit and tools in qcd.md. The first command only
-reads the manifests and the Lean import headers. Without --finite the second
-command checks the mass fit. With --finite it checks reflection positivity
-and the two checkerboard arguments. Never build Challenge.
+reads the manifests and the Lean import headers. By default the second
+checks the mass fit. --finite checks Wilson reflection and the two
+checkerboard proofs. --target checks the public reference plus the
+implications of its hypotheses. Never build Challenge.
 """
 import argparse
 import json
@@ -91,10 +92,46 @@ def archive(base, env):
     return sub, edges
 
 
-def run(base, root, source, binary, finite):
+def reference(base, work, clean, manifest, edges):
+    """Read the question as stated, without the placeholder or the solution.
+
+    Statement.lean introduces definitions and no public theorem. It enters
+    the kernel closure through the type of QcdTarget.consequences.
+    """
+    statement = "YM.Massive.Target.Statement"
+    files = ordered(manifest, edges, [statement.replace(".", "/") + ".lean"])
+    extra = ordered(manifest, edges, [m.replace(".", "/") + ".lean" for m in SOURCES])
+    require(len(files) == 217 and len(extra) == 2 and not files.keys() & extra.keys(),
+            "changed target or estimator closure")
+    frozen = base / "comparator/frozen/reference"
+    build(work, frozen, clean, files)
+    expected = (4265, 15, "dc6a28a7e724f5fb99afc4d393b7fde04ffa4001c5ca8cef7278290f63b0c753")
+    required = {"YM.Massive.Signals." + n for n in (
+        "Masses.fitted", "Masses.distinct", "Read.axialPaid", "Read.polarPaid", "PCAC.axialCross",
+        "Pair.trueA", "Pair.trueV", "Pair.pcac", "Pair.vector")}
+    build(work, base / "proof", clean, extra)
+    build(work, HERE, clean, {n: sha((HERE / n).read_bytes())
+                              for n in ("QcdFit.lean", "QcdTarget.lean")})
+    supplements = [("QcdTarget", "QcdTarget." + n) for n in
+                   ("same_loss", "numerical", "estimates", "identities", "consequences")]
+    goals = names(work, clean, files, required, expected, no_theorems={statement},
+                  supplements=supplements)
+    replay(work, clean, goals, {**files, **extra}, 76817, 2292)
+    return goals
+
+
+def run(base, root, source, binary, finite, target):
     proof = base / "proof"
     env = environment(root, proof)
     manifest, edges = archive(base, env)
+    if target:
+        with tempfile.TemporaryDirectory(dir=root) as directory:
+            work = Path(directory)
+            clean = isolated(work, root, proof, env)
+            goals = reference(base, work, clean, manifest, edges)
+            export(work, clean, goals, source, binary, proof)
+        print("PASS QCD reference and conditional deductions only. No proof of interacting_six.")
+        return
     entries = FINITE if finite else SOURCES
     files = ordered(manifest, edges, [m.replace(".", "/") + ".lean" for m in entries])
     require(len(files) == (78 if finite else 2), "source closure changed")
@@ -121,14 +158,17 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("qcd", type=Path)
     parser.add_argument("tools", type=Path, nargs="*", metavar="PATH")
-    parser.add_argument("--finite", action="store_true",
-                        help="instead replay the Wilson regulator and checkerboard proofs")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--target", action="store_true",
+                      help="compare the two mass identities with the frozen QCD target")
+    mode.add_argument("--finite", action="store_true",
+                      help="instead replay the Wilson regulator and checkerboard proofs")
     a = parser.parse_args()
-    if len(a.tools) not in (0, 3) or a.finite and not a.tools:
+    if len(a.tools) not in (0, 3) or (a.finite or a.target) and not a.tools:
         parser.error("the replay requires DIRECTORY EXPORTER_SOURCE CHECKER")
     base = a.qcd.resolve()
     if a.tools:
-        run(base, *(p.resolve() for p in a.tools), a.finite)
+        run(base, *(p.resolve() for p in a.tools), a.finite, a.target)
     else:
         archive(base, dict(os.environ, LEAN_NUM_THREADS=os.environ.get("THREADS", "1"),
                            LEAN_ABORT_ON_PANIC="1"))

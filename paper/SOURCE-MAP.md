@@ -36,7 +36,7 @@ The [connected regulator transfer identity](https://github.com/lbotao399-stack/A
 | [09](main.tex#L215) | [Port](../formal/overlay/Paper/Step09.lean#L13) | At [fixed retained links](retained.md), a [pointwise denominator can vanish](flat-modes.md). Compare the [volume bound](large-fields.md) with the [conditional local bound](conditional.md). |
 | [10](main.tex#L218) | [Port](../formal/overlay/Paper/Step10.lean#L78) | The [integral over the fine field](../formal/overlay/Paper/Flow.lean#L88) includes the forest average. Check the [smaller interval for comparing two inputs](tuning.md). |
 | [11](main.tex#L220) | [Checked](../formal/overlay/Paper/Step11.lean#L85) | The [subtracted chiral bilinear](sources.md#which-bilinear-is-odd) has zero expectation under the index hypotheses. The [logarithm](reviews/b3112c580-step11.md) needs a nonzero constant term. |
-| [12](main.tex#L238) | [Port](../formal/overlay/Paper/Step12.lean#L61) | Distinguish the [bare gluino loop](screening.md) and its [momentum sum](mesh.md) from the change of the coupling on a fitted trajectory. |
+| [12](main.tex#L238) | [Port](../formal/overlay/Paper/Step12.lean#L61) | Distinguish the [bare gluino loop](screening.md) and its [momentum sum](mesh.md) from the [gauge endpoint term](gauge-endpoint.md) and the change of the coupling on a fitted trajectory. |
 | [13](main.tex#L241) | [Port](../formal/overlay/Paper/Step13.lean#L105) | Fix the final coupling before choosing the period and cutoff. The [fit](tuning.md) controls [each coupling derivative](tuning.md#how-large-is-the-holomorphic-disk) with the same corrections. The [six-flavor QCD fit](qcd.md) degenerates for one gluino. |
 
 ### The two limits and the fields

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite exact tests for screening.md and mesh.md. Requires SymPy."""
+"""Finite exact tests for screening.md, mesh.md and gauge-endpoint.md. Requires SymPy."""
 from itertools import product
 from pathlib import Path
 import sys
@@ -123,9 +123,39 @@ def longitudinal():
     print("N=3 longitudinal response: nonzero traces cancel")
 
 
+def gauge_endpoint():
+    # The derivative at exponent zero gives the logarithmic angular moment.
+    a, t = sp.symbols("a t", real=True)
+    angular = sp.Poly((1-t**2)/3-4*(1-t**2)**2/15-1, t)
+    full = sp.Poly(-sp.Rational(14, 15)+t**2/5-4*t**4/15, t)
+    assert angular == full
+    ratio = (a+1)/(a+4)
+    # Independently differentiate the beta integral after the change t^2 = u.
+    beta_moment = sp.gamma((a+1)/2)/(sp.sqrt(sp.pi)*sp.gamma((a+4)/2))
+    moment, derivative = sp.Integer(1), -sp.log(2)-sp.Rational(1, 2)
+    mean, finite = 0, 0
+    for n in (0, 2, 4):
+        # At power n the two terms test E[t^n] and E[t^n log(t)].
+        assert moment == sp.Rational(sp.catalan(n//2), 2**n)
+        assert sp.simplify(beta_moment.subs(a, n)-moment) == 0
+        assert sp.simplify(sp.diff(beta_moment, a).subs(a, n)-derivative) == 0
+        mean += angular.nth(n)*moment
+        finite += angular.nth(n)*derivative
+        r = ratio.subs(a, n)
+        derivative = r*derivative + sp.diff(ratio, a).subs(a, n)*moment
+        moment *= r
+    assert mean == -sp.Rational(11, 12)
+    assert sp.expand(finite+mean*sp.log(2)) == sp.Rational(67, 144)
+    # The missing strip has first moment d, and second spatial moment d^3/9.
+    assert -4*angular.nth(0) == sp.Rational(56, 15)
+    assert 4*sp.Rational(6, 5)/9 == sp.Rational(8, 15)
+    print("slab integral: angular mean -11/12, constant 67/144 + 11 log(2)/12")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O")
     principal()
     small_torus()
     longitudinal()
+    gauge_endpoint()

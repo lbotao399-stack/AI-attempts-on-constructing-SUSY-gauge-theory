@@ -1,6 +1,6 @@
 # What does the November mass fit determine?
 
-[Six-flavor QCD, §108, pp. 875–876](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=875) · [Proof of the bounds](QcdFit.lean) · [Two-kernel check](check_qcd.py) · [Reflection and the pressure bound](qcd-reflection.md) · [Gluino mass](sources.md#axial-rotation)
+[Six-flavor QCD, §108, pp. 875–876](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=875) · [Proof of the bounds](QcdFit.lean) · [Frozen statement](QcdTarget.lean) · [Two-kernel check](check_qcd.py) · [Reflection and the pressure bound](qcd-reflection.md) · [Gluino mass](sources.md#axial-rotation)
 
 In QCD the divergence of an axial current with two different flavor
 labels measures a **sum** of masses. Six flavors give fifteen such
@@ -110,6 +110,43 @@ With just one flavor,
 $\sum_{\substack{i\ne j\\\text{ordered flavors}}}(b_{ij}-w_i-w_j)^2=0$
 for every trial mass. No mass or symmetry follows from minimizing it.
 
+## Where the fit enters the frozen statement
+
+In [the reference problem](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/comparator/frozen/reference/YM/Massive/Target/Statement.lean#L39-L58),
+first choose a tolerance $\varepsilon>0$. For all sufficiently large
+reference couplings one must exhibit a sequence. The same sequence
+must meet the [running and scaling conditions](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/comparator/frozen/reference/YM/Massive/Target/Tower.lean#L186-L208)
+and give the [mass readings and field identities](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/comparator/frozen/reference/YM/Massive/Target/Physics.lean#L73-L122).
+The choice can depend on both parameters.
+
+[QcdTarget.lean](QcdTarget.lean) imports that statement directly.
+Under **Read** and the symmetry of the axial data from **PCAC**,
+all six clauses of **Masses** together are equivalent to
+$m_i^{\rm ren}=t_i/4-T/20$ for every $i$. In one direction
+**fitted** alone determines the minimizer. In the other, strict
+convexity gives **fitted** and **unique**. The bounds above give
+**positive** and **distinct**, then
+
+$$
+ b_{ij}\ge3h-h/100>0,\qquad
+ v_{ij}(m_i^{\rm ren}-m_j^{\rm ren})
+ \ge\left(1-\frac3{98}\right)(m_i^{\rm ren}-m_j^{\rm ren})^2>0
+ \quad(i\ne j).
+$$
+
+These are **signAxial** and **signPolar**. In **Pair**, the renormalized
+pseudoscalar is the original pseudoscalar times the axial ratio above.
+Multiplying by the sum of fitted masses cancels its denominator. The
+scalar uses the difference, whose lower bound in absolute value is
+$98h/100$. Thus **trueA** is equivalent to **pcac** and **trueV** to
+**vector**, with no change of fields on the left. The two original
+divergence identities still have to be proved.
+
+The last theorem **consequences** assumes the full **Goal** and
+extracts the mass estimates along its chosen sequence. This checks
+the quantifiers of the implication. It gives no existence assertion
+without that hypothesis.
+
 ## What was replayed
 
 The [QCD release](https://github.com/yang-mills-group/OpenAI-QCD-20261104/tree/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7)
@@ -133,6 +170,35 @@ Both checks allow only propositional extensionality, classical choice
 and quotient soundness. Neither checks the full
 [interacting six-flavor theorem](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Statement.lean#L39-L59).
 
+### The frozen reference
+
+The **--target** run starts with the 217 files in the frozen
+reference, then builds the two arithmetic files, **QcdFit** and
+[QcdTarget](QcdTarget.lean). It never imports **Challenge** or the
+submitted solution. There are 4,265 distinct public theorem declarations
+in 216 reference files. The remaining file defines **TheoryAt** and
+**Goal**. Both enter the replay through **consequences**.
+The sorted list of reference roots has SHA-256
+**dc6a28a7e724f5fb99afc4d393b7fde04ffa4001c5ca8cef7278290f63b0c753**.
+
+Fifteen generated theorems occur more than once. For example, both
+**Free.Rotation** and **Lattice.Magnet** supply **Lat.thread.eq_1**.
+The first replay stopped because a different order of imports selected
+the other copy. [ProofNames](ProofNames.lean) now uses the direct imports
+of the replay and checks every copy against the selected declaration,
+including its type, universe parameters and proof. The two lists of
+all 4,280 occurrences agreed.
+
+Adding **same_loss**, **numerical**, **estimates**, **identities** and
+**consequences** gives 4,270 roots. Lean replayed 76,817 declarations
+from 2,292 modules, including all 219 original QCD modules in this run.
+The export contained 623,019,700 bytes with SHA-256
+**9942498386eec5128a8ed036d8df487496734f069c308ce2bd0abcbd0d4d9187**.
+The independent kernel accepted all 74,970 records in verified mode
+with the same three axioms. The roots overlap the [finite
+reflection calculation](qcd-reflection.md). The two counts cannot be
+added to count distinct theorems.
+
 Use the [same tool paths as for the adjoint calculation](verification.md#reproduce-the-checks).
 The single-path invocation checks just the release and import graph.
 
@@ -140,4 +206,5 @@ The single-path invocation checks just the release and import graph.
 git clone https://github.com/yang-mills-group/OpenAI-QCD-20261104 "$work/qcd"
 git -C "$work/qcd" checkout --detach 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7
 python3 -I -B paper/check_qcd.py "$work/qcd" "$work" "$exporter" "$checker"
+python3 -I -B paper/check_qcd.py "$work/qcd" "$work" "$exporter" "$checker" --target
 ```

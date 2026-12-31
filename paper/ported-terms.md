@@ -79,8 +79,8 @@ private proofs. Bound variables may be renamed. The comparison ignores
 binder annotations and reducibility hints. It includes the constructor
 lists of inductive types, mutual inductives and recursor rules.
 
-The [703 named results at 61d61f00e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/61d61f00e452618b92078c22f66fb70c1a81fd21/paper/check_closure.py)
-reach 5,740 project declarations in 427 files.
+The [892 roots at 330c5f1e0](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/330c5f1e0fabc5855e9ec6ed4bc5f9ed208aea95/paper/check_closure.py)
+reach 6,053 project declarations in 452 files.
 Of these, 89 files also occur in the 167-module original sample. The
 columns count only declarations reached in these 89 files. The theorem count
 is included in the declaration count.
@@ -91,8 +91,8 @@ is included in the declaration count.
 | Type or universe parameters | 129 | 120 |
 | Body with the same type | 57 | 29 |
 | Matches directly, reaches a difference through references | 75 | 30 |
-| Matches throughout the project dependencies | 1,248 | 925 |
-| **Total** | **1,543** | **1,129** |
+| Matches throughout the project dependencies | 1,249 | 926 |
+| **Total** | **1,544** | **1,130** |
 
 The [search](compare.py) follows references in both statements and
 proofs. It counts a path leaving the sample separately. No directly
