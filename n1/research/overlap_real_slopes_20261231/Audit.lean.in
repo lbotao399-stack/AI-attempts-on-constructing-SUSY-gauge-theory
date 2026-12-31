@@ -1,0 +1,154 @@
+import RealSlopes.Final
+import RealSlopes.Separation
+import FirstPeriod.Final
+import LatticeOpen.Conditions
+
+/-! Compare the family projections and the complete consumer types, including all thinnings. -/
+
+#conditions
+
+open Lean Elab Command Meta
+
+run_cmd do
+  let env ← getEnv
+  let old := ``FirstPeriod.Six
+  let new := ``RealSlopes.Five
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf new then some (mkConst old) else none
+  let fields := getStructureFieldsFlattened env old (includeSubobjectFields := false)
+  let kept := getStructureFieldsFlattened env new (includeSubobjectFields := false)
+  let previous (f : Name) := if f == `size then `bound else f
+  unless fields.filter (· != `coupling) == kept.map previous do throwError "unexpected family fields"
+  let deleted := (← getConstInfo ``FirstPeriod.Six.coupling).type
+  unless deleted.getUsedConstants.contains ``LatticeDag.Energy.CouplingRate do throwError "wrong slope field"
+  for f in kept do
+    let x := (← getConstInfo (new ++ f)).type
+    let y := (← getConstInfo (old ++ previous f)).type
+    let px := patch x
+    if f == `size then
+      unless px != y && x.getUsedConstants.contains ``LatticeDag.Energy.PartitionSize &&
+          y.getUsedConstants.contains ``LatticeDag.Energy.PartitionBound do throwError "wrong analytic size hypothesis"
+      let price := px.replace fun e =>
+        if e.isConstOf ``LatticeDag.Energy.PartitionSize then some (mkConst ``LatticeDag.Energy.PartitionBound) else none
+      unless price == y do throwError "unexpected change in the size arguments"
+      logInfo "removed coupling and replaced bound by size"
+    else
+      unless px == y do throwError "projection mismatch on {f}"
+      logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``RealSlopes.final_of_massless_five, ``RealSlopes.existence_of_massless_five,
+       ``FirstPeriod.final_of_massless_six),
+      (``RealSlopes.final_of_open_five, ``RealSlopes.existence_of_open_five,
+       ``FirstPeriod.final_of_open_six),
+      (``RealSlopes.final_of_massless_averaged_five, ``RealSlopes.existence_of_massless_averaged_five,
+       ``FirstPeriod.final_of_massless_averaged_six),
+      (``RealSlopes.final_of_open_averaged_five, ``RealSlopes.existence_of_open_averaged_five,
+       ``FirstPeriod.final_of_open_averaged_six)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    let reduced ← liftTermElabM <| forallTelescope b fun xs t => do
+      let mut keep := #[]
+      let mut drop := #[]
+      for x in xs do
+        let n ← x.fvarId!.getUserName
+        if n == `W || n == `form then
+          drop := drop.push n
+          if n == `form then
+            unless (← inferType x).getAppFn.isConstOf ``LatticeDag.Energy.Formulas do
+              throwError "unexpected type at form"
+        else keep := keep.push x
+      unless drop == #[`W, `form] do throwError "expected W and form"
+      let r ← mkForallFVars keep t
+      if r.hasFVar then throwError "an old formula binder was used elsewhere"
+      return r
+    unless a != b && patch a == reduced && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``FirstPeriod.final_of_open_six, [("family", ``FirstPeriod.Six), ("programme", ``MagneticVacuum.OpenRest)]),
+      (``FirstPeriod.final_of_massless_six, [("", ``FirstPeriod.Six), ("massless", ``MagneticVacuum.ZeroRest)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``FirstPeriod.final_of_massless_six).type.getUsedConstants.any fun c => c == ``MagneticVacuum.OpenRest || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_six mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``RealSlopes.final_of_open_five, [("family", ``RealSlopes.Five), ("programme", ``MagneticVacuum.OpenRest)]),
+      (``RealSlopes.final_of_massless_five, [("", ``RealSlopes.Five), ("massless", ``MagneticVacuum.ZeroRest)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``RealSlopes.final_of_massless_five).type.getUsedConstants.any fun c => c == ``MagneticVacuum.OpenRest || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_five mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``FirstPeriod.Six, ``RealSlopes.Five, ``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``FirstPeriod.final_of_massless_six),
+      ("reduced_zero", ``RealSlopes.final_of_massless_five),
+      ("plain_open", ``FirstPeriod.final_of_open_six),
+      ("reduced_open", ``RealSlopes.final_of_open_five),
+      ("old_zero", ``FirstPeriod.final_of_massless_averaged_six),
+      ("new_zero", ``RealSlopes.final_of_massless_averaged_five),
+      ("old_open", ``FirstPeriod.final_of_open_averaged_six),
+      ("new_open", ``RealSlopes.final_of_open_averaged_five)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``MagneticVacuum.OpenRest || c == ``MagneticVacuum.ZeroRest
+        if plain && !leaves && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions

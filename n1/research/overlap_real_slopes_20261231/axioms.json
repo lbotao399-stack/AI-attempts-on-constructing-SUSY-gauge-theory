@@ -1,0 +1,417 @@
+{
+  "RealSlopes.actual_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.choose_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.converge_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.different": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.existence_of_massless_averaged_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.existence_of_massless_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.existence_of_open_averaged_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.existence_of_open_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.fails_coupling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.final_of_massless_averaged_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.final_of_massless_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.final_of_open_averaged_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.final_of_open_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.fixed_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.gauge_translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.increment_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.increment_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.increment_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.integrable_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.left_ball": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.model_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.of_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.of_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.original_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.outside_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.physical_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.plaquetteSum_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.pure_conversion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.rat_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_F": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_P": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_beta_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_blend_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_blend_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_core_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_core_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_core_width": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_deficit_meas": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_depth_control": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_depth_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_depth_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_expense": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_good_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_integrable_sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_limits_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_lower_clip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_mean_enorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_negative_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_norm_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_norm_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_offset_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_on_clip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_positive_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_rates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_ratio_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_retain_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_right_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_small_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_speed_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_speed_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_speed_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_step_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_supplies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_to_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_to_ball": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.real_vpos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.secant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.seen_ae": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.seen_of_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.sensed_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.strict_midpoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.unit_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "RealSlopes.vertical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
