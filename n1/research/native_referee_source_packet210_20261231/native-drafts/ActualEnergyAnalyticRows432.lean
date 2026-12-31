@@ -279,3 +279,20 @@ end ChargeCalibration
 
 #print axioms ChargeCalibration.actual_speed_re
 #print axioms ChargeCalibration.actual_local_limit_continuation
+
+namespace ChargeCalibration
+open LatticeGap LatticeDag.Energy Set
+
+/-- Final exact DAG growth conclusion from good-coupling physical
+source, with actual analytic continuation and density discharged.
+The interacting calibration experiment itself remains a named input. -/
+theorem energyGrowth_from_actual_good_cells {fam : CouplingFamily} {S : Disk fam}
+    {n₀ M ν : ℝ} {bad : Set ℝ} (hn : 0 < n₀)
+    (hsize : PartitionSize S) (hb : PartitionBound S) (hcar : CouplingRate S)
+    (hbad : bad.Countable) (src : SmallCellsOn S badᶜ n₀ M ν) : EnergyGrowth S :=
+  energyGrowth_from_good_couplings hn hb hcar src
+    (goodApproaches_countable_exception hbad) (actual_local_limit_continuation hsize hcar)
+
+end ChargeCalibration
+
+#print axioms ChargeCalibration.energyGrowth_from_actual_good_cells
