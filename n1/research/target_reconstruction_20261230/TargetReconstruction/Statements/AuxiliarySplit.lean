@@ -4,7 +4,7 @@ import Paper.Theory
 /-!
 # A split of `AuxiliaryPositive` into closed statements (Step 5, exact part)
 
-**No node is proved here.** This file only has statements. `Auxiliary/Split.lean` proves the composition: `Fibre` from `HeatFlow`, `FlowGram`, `Symmetries`, `SeamMove`, `HeatSplit`, `MassGram`, `BerezinGram`,
+**This file only has statements.** Of the nodes only `TameIntegrand` is proved (`Auxiliary/Integrand.lean`). `Auxiliary/Split.lean` proves the composition: `Fibre` from `HeatFlow`, `FlowGram`, `Symmetries`, `SeamMove`, `HeatSplit`, `MassGram`, `BerezinGram`,
 and `AuxiliaryPositive` from `Fibre`, `HaarGram`, `TameIntegrand`. `AuxiliaryPositive` stays a hypothesis everywhere else, and Step 5 is not finished.
 
 **The route, without Fock space.** All in the Grassmann algebra of the target. Put `Φ_u = w_u exp (½ ψ A_u ψ)` with the weight and the matrix of `Statements/Auxiliary.lean`
@@ -20,7 +20,7 @@ configurations that agree on the links in the planes.
 * Only for this route: `HeatFlow`, `MatrixFlow`, `FlowGram`, `BerezinGram`, `Symmetries`, `SeamMove`, `HeatSplit`, `MassGram`, and `fibre_of`.
 
 **Who has what.** The Fock route is upstream's. For `HaarGram`, `integral_reflected_split` of Renko6626 (`overlap_actual_source_20261231/auxiliary-boundary`) already has the split of the Haar measure; it is to be
-imported, not proved again. `TameIntegrand` is not claimed in a public place when this file is written; see #1639 for claims. No proof of a node is started with this file.
+imported, not proved again. `TameIntegrand` is proved in this package. For the claims of the others see #1639.
 -/
 namespace TargetReconstruction.Step05
 open Matrix Complex MeasureTheory Paper

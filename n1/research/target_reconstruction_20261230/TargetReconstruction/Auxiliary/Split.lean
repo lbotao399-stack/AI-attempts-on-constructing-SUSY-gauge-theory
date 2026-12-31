@@ -3,7 +3,7 @@ import Paper.Block
 
 /-! # `AuxiliaryPositive` from the nodes of `Statements/AuxiliarySplit.lean`
 
-Only the composition is proved. Every node is a hypothesis: `fibre_of` and `auxiliaryPositive_of` are conditional, and no node has a proof. -/
+Only the composition is proved. Every node is a hypothesis: `fibre_of` and `auxiliaryPositive_of` are conditional. Of the nodes only `TameIntegrand` has a proof (`Auxiliary/Integrand.lean`). -/
 
 namespace TargetReconstruction.Step05
 open Matrix Complex MeasureTheory Paper
