@@ -1,0 +1,4 @@
+'ActualNegativeSelectorRadius432.exterior_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorRadius432.selector_radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorRadius432.selector_finset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNegativeSelectorRadius432.selector_local' depends on axioms: [propext, Classical.choice, Quot.sound]
