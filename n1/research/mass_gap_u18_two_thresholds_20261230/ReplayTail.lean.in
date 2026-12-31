@@ -1,0 +1,939 @@
+/- Appended to the pinned GoT verifier at the beginning of its main
+function. Same loader, literal set, axioms and replay kernel. The
+application theorem has a separate conditional statement. -/
+
+def target := `SectorGap.conditional
+def contract := `SectorGap.Claim
+def app := `SectorGap.Application
+def needed := [
+  `SectorGap.common_selections,
+  `XuGap.NativeSchwartz.NativeE4SourcePacket.terminal_of_circles,
+  `XuGap.NativeSchwartz.actualRNU18Terminal,
+  `XuGap.NativeSchwartz.actualRNU18TerminalFromSource,
+  `SectorGap.PairPath.moments, `SectorGap.ProfileTest.paid, `SectorGap.Gauge.compensation,
+  `SectorGap.MomentTest.iff_covered, `SectorGap.ExpCut.Tilt.sound, `SectorGap.ExpCut.Tilt.signed,
+  `SectorGap.ExpCut.residual, `SectorGap.MomentTest.exact_pair, `SectorGap.Gauge.reference,
+  `SectorGap.PeriodBaire.moments_iff, `SectorGap.PeriodBaire.certified_iff,
+  `SectorGap.PeriodBaire.uniform, `SectorGap.PeriodBaire.patterns,
+  `SectorGap.PeriodBaire.continuous_word, `SectorGap.PeriodBaire.boxes,
+  `SectorGap.PeriodBaire.limitsP, `SectorGap.PeriodBaire.locality,
+  `SectorGap.Fit.paired_iff, `SectorGap.Fit.scales_iff, `SectorGap.Fit.one_pair,
+  `SectorGap.Fit.scalar_iff, `SectorGap.Fit.screen_iff, `SectorGap.Fit.Compatible.finite,
+  `SectorGap.Fit.gap_le, `SectorGap.Fit.interpolated, `SectorGap.Fit.augment_iff,
+  `SectorGap.Fit.rows_iff, `SectorGap.Fit.fit_value, `SectorGap.Fit.ready,
+  `SectorGap.Fit.all_iff, `SectorGap.Fit.possible_limit, `Convex.helly_theorem_compact',
+  `SectorGap.Handoff.of_joint, `SectorGap.Handoff.Slice.result_iff,
+  `SectorGap.Handoff.Panel.Dual.derivative_iff, `SectorGap.Handoff.Panel.Dual.extra_iff,
+  `XuGap.NativeSchwartz.NativeE4SourcePacket.terminal,
+  `XuGap.NativeSchwartz.actualTaggedCommonNormalizedChart, `XuGap.actualTaggedCommonEquiv,
+  `XuGap.NativeSchwartz.odd_curl_decay, `XuGap.NativeSchwartz.odd_shell_of_decay,
+  `XuGap.NativeSchwartz.raw_small_shell, `XuGap.NativeSchwartz.fixed_window_rate,
+  `SectorGap.Continuum.original_return, `SectorGap.Continuum.original_normalized,
+  `SectorGap.Continuum.original_chiral, `SectorGap.Continuum.original_plus,
+  `SectorGap.Tagged.call, `SectorGap.Continuum.bundle, `SectorGap.Tagged.on_registry,
+  `SectorGap.Tagged.Labels.circles, `SectorGap.Tagged.Labels.moving,
+  `SectorGap.Tagged.Labels.point, `SectorGap.Tagged.Labels.readTest, `SectorGap.Tagged.Labels.full,
+  `SectorGap.Tagged.Labels.grading, `SectorGap.Tagged.Labels.action, `SectorGap.Tagged.Labels.operators,
+  `SectorGap.Tagged.Labels.equiv, `SectorGap.Tagged.Labels.anchors, `SectorGap.Tagged.original_blocks,
+  `SectorGap.Tagged.derivative, `SectorGap.Tagged.correction, `SectorGap.fixed_margin,
+  `SectorGap.Profile.charge, `SectorGap.Profile.density, `SectorGap.Profile.name,
+  `SectorGap.Continuum.native, `SectorGap.Continuum.compact_circles,
+  `GlueLemma.circles_of_spacelike, `XuGap.MultipletChart.gap_from_continuum,
+  `SectorGap.choose_ready, `SectorGap.compare_registered, `SectorGap.registered, `SectorGap.Continuum.identity,
+  `SectorGap.UnitCurrent.charge, `SectorGap.Pure.whole,
+  `SectorGap.WordRange.moments_iff, `SectorGap.GraphPair.pairs_of_joint,
+  `SectorGap.mass_interval, `PositiveMass.radius, `PositiveMass.Uniform.corr,
+  `SectorGap.fixed_period, `SectorGap.Agrees.transport, `SectorGap.Completed.zero,
+  `SectorGap.agree_of_plain, `SectorGap.UV.paths, `SectorGap.UV.charge_facts,
+  `LatticeOpen.square_of_frame, `Recon.squareNotClosed, `Recon.squareNotClosed_of,
+  `SectorGap.UV.incompatible, `SectorGap.UV.multiplet, `SectorGap.UV.anomaly,
+  `SectorGap.Probe.cut_iff, `SectorGap.Probe.pair_limit, `SectorGap.Probe.seen_iff,
+  `SectorGap.Probe.no_slow, `SectorGap.Probe.Slow.tail, `LatticeDag.Flow.small_component,
+  `SectorGap.on_interval, `SectorGap.ae_choice, `SectorGap.ae_coupling,
+  `LatticeDag.choice_of_massless, `LatticeDag.ExplicitLattice.grid,
+  `SectorGap.UV.functions, `SectorGap.UV.limits, `SectorGap.UV.part_of_facts,
+  `SectorGap.FreeSamples.equations, `SectorGap.FreeSamples.at_selection, `SectorGap.FreeSamples.at_frame,
+  `SectorGap.from_samples, `SectorGap.FreeSamples.samples, `SectorGap.FreeSamples.all_weights,
+  `PhysicalSector.free_rank_all, `PhysicalSector.rawLabel_injective, `PhysicalSector.low_covered,
+  `SectorGap.FiniteRank.count, `SectorGap.FiniteRank.exact_test, `SectorGap.WindowLattice.withLimit,
+  `SectorGap.UV.null_of_sectors, `SectorGap.Suppliers.discharge, `SectorGap.Suppliers.familyClosed,
+  `SectorGap.Suppliers.kernel, `Recon.orderedKernel,
+  `LatticeDag.Energy.fluxFormula_of_half, `Recon.linearDilation, `LatticeDag.Flow.dilationAct_of_linear,
+  `SectorGap.Suppliers.points, `Board.chessboard, `LatticeMove.gridTranslation_raw, `LatticeMove.seamTranslation_raw,
+  `Recon.totalFromCharge, `Recon.outerDecayHalf,
+  `SectorGap.Suppliers.limit, `Recon.smallCluster,
+  `LatticeOpen.chargesAct, `LatticeOpen.Massless.massComparison, `LatticeOpen.Massless.contact,
+  `PhysicalSector.magnetic_positive, `PhysicalSector.small_iff, `PhysicalSector.shift_iff,
+  `SectorGap.magnetic, `SectorGap.rules_of_positive, `SectorGap.periodic_of_positive,
+  `SectorGap.covered_iff, `SectorGap.lower_re, `SectorGap.Window.iff_recurrent,
+  `SectorGap.MatchBox.cover_iff, `SectorGap.Window.absolute,
+  `SectorGap.UV.mixed_to_sectors, `SectorGap.UV.Rung.simultaneous, `SectorGap.UV.on_basis,
+  `SectorGap.UV.extract, `SectorGap.UV.estimate, `SectorGap.UV.Rule.preserve, `SectorGap.UV.pair_read,
+  `LatticeDag.Ordered.wardBeside_of_half, `LatticeDag.Ordered.outerDecay_of_half,
+  `SectorGap.Suppliers.small, `SectorGap.Suppliers.words, `Recon.partitionHolomorphic,
+  `Recon.latticeTranslation, `Recon.torusTranslation, `Recon.regularKernel, `Recon.chargesFromLabels,
+  `Recon.freeFacts, `Recon.scalarStep,
+  `SectorGap.EnergyGrid.family_iff, `SectorGap.EnergyGrid.tests_iff, `SectorGap.EnergyGrid.test_iff,
+  `SectorGap.EnergyGrid.twist_iff, `SectorGap.EnergyGrid.at_point, `SectorGap.EnergyGrid.at_cells,
+  `SectorGap.EnergyGrid.Normal.read, `SectorGap.EnergyGrid.Normal.fixed, `SectorGap.EnergyGrid.energy_cross,
+  `SectorGap.EnergyGrid.extract, `SectorGap.EnergyGrid.chords, `SectorGap.EnergyGrid.follow,
+  `SectorGap.EnergyGrid.track, `SectorGap.EnergyGrid.high_deficit, `Recon.Family.logDeriv_of_comp,
+  `Recon.Family.montel,
+  `SectorGap.Defect.Failure.disjoint, `SectorGap.Defect.Failure.factor, `SectorGap.Defect.Failure.recurrence,
+  `SectorGap.Defect.Failure.second, `SectorGap.Defect.budget, `SectorGap.Defect.cyclic_sparse,
+  `SectorGap.Defect.dyad_impossible, `SectorGap.Defect.buffer_summable, `SectorGap.Defect.buffer_product,
+  `SectorGap.Defect.read_iff, `SectorGap.Defect.increment, `SectorGap.Defect.killed,
+  `SectorGap.Defect.pair_zero, `SectorGap.Defect.Sparse.carry, `SectorGap.Defect.value,
+  `SectorGap.WordRange.commute, `SectorGap.WordRange.outside, `SectorGap.WordRange.moments_of_vacuum,
+  `SectorGap.Exterior.annihilate, `SectorGap.Exterior.dense, `SectorGap.Exterior.remote_word,
+  `SectorGap.Exterior.from_open, `SectorGap.Exterior.ray, `SectorGap.Exterior.read_deriv,
+  `XuGap.one_sided_unique, `SectorGap.WordRange.at_vacuum,
+  `SectorGap.calibrate_full, `SectorGap.Response.full, `SectorGap.ordered_limit, `SectorGap.Response.value,
+  `SectorGap.FixedPlus.response, `SectorGap.ratio, `LatticeDag.Xi.pairInt_real,
+  `SectorGap.real_values, `SectorGap.real_pin, `SectorGap.point_signal,
+  `SectorGap.Continuum.on_reading, `SectorGap.Continuum.chiral,
+  `SectorGap.Register.attach, `SectorGap.UnitCurrent.attach,
+  `SectorGap.Register.registry, `SectorGap.Register.action_pins, `SectorGap.Register.field_pins,
+  `SectorGap.Register.bare, `SectorGap.Register.zero_word, `SectorGap.Register.odd_smear,
+  `SectorGap.Register.word_roster, `SectorGap.Register.hilbert_countable, `LatticeDag.Sectors.countableWords,
+  `SectorGap.Register.laws, `SectorGap.Register.grade_band, `SectorGap.Register.full_act,
+  `SectorGap.Register.point, `SectorGap.Register.corner_on, `SectorGap.Register.band_pair,
+  `SectorGap.Register.p_act, `SectorGap.Register.q_act, `SectorGap.Register.b_act,
+  `SectorGap.Register.poincare, `SectorGap.Register.rotate_smear, `SectorGap.Register.pushed,
+  `SectorGap.Register.output_bound, `SectorGap.Register.piece_cost, `SectorGap.Register.band_act,
+  `XuGap.ActualRNU18Registry.sector, `XuGap.ActualRNU18Registry.scalar,
+  `XuGap.ActualRNU18Registry.nonzero, `SectorGap.at_registry, `SectorGap.profile_test,
+  `SectorGap.PairPath.nonzero, `SectorGap.PairPath.matches_volume, `SectorGap.Prices.equivalent,
+  `SectorGap.PairPath.priced_gap, `SectorGap.PairPath.small, `SectorGap.PairPath.register,
+  `SectorGap.MatchBox.identify, `SectorGap.MatchBox.side, `SectorGap.MatchBox.track,
+  `SectorGap.MatchBox.uniform, `SectorGap.MatchBox.vacuum, `SectorGap.MatchBox.marked_iff,
+  `PhysicalSector.bare_continuous, `PhysicalSector.bare_strict,
+  `SectorGap.Point.schedule, `SectorGap.Point.dyadic, `SectorGap.Point.summable_ae,
+  `SectorGap.Continuum.scaled_normalization, `SectorGap.Continuum.scaled_packet,
+  `SectorGap.Continuum.point_star, `SectorGap.Continuum.tag_label, `SectorGap.from_square,
+  `SectorGap.Continuum.plus, `SectorGap.Continuum.star_name, `SectorGap.Continuum.smear_slot,
+  `SectorGap.Units.source, `SectorGap.Units.multiplet, `SectorGap.Units.curl, `SectorGap.Units.anomaly_fixed,
+  `SectorGap.Units.parity, `SectorGap.Units.adjoint_fixed, `SectorGap.Units.line,
+  `SectorGap.Units.form, `SectorGap.Units.ray, `SectorGap.Units.moving, `SectorGap.Units.circles,
+  `SectorGap.Units.matched, `SectorGap.Units.product, `SectorGap.Units.fixed,
+  `SectorGap.calibrate, `SectorGap.orient, `SectorGap.not_gauss,
+  `SectorGap.Windows.commutes, `SectorGap.Local.ccr, `SectorGap.Frequency.energy_silent,
+  `SectorGap.broad, `SectorGap.exhaust, `SectorGap.spectrum_set, `SectorGap.common_cut,
+  `SectorGap.Essential.unique, `SectorGap.Essential.project, `SectorGap.Essential.of_exhaustion,
+  `SectorGap.Essential.domain_of_bound, `SectorGap.Charges.limit, `SectorGap.Charges.domain,
+  `SectorGap.Charges.essential, `SectorGap.Charges.all_directions, `SectorGap.Charges.odd,
+  `SectorGap.Charges.algebra, `SectorGap.Charges.cost, `SectorGap.Charges.kernel,
+  `SectorGap.Charges.coercive, `SectorGap.Charges.four, `SectorGap.Charges.momentum,
+  `GoT.WardProof.SectorModel.cut_P,
+  `SectorGap.Terminal.down, `SectorGap.pair_threshold, `SectorGap.Completed.target, `SectorGap.inhabited_interval,
+  `SectorGap.NativeWitness.terminal, `SectorGap.NativeWitness.returned,
+  `SectorGap.different_sectors, `SectorGap.Intertwiner.separate,
+  `SectorGap.Intertwiner.Weak.vacuum, `SectorGap.Intertwiner.opposed, `SectorGap.Intertwiner.Weak.zero,
+  `SectorGap.extreme, `SectorGap.excitation, `DominatedState.representation,
+  `SectorGap.Point.regulator, `SectorGap.Point.price_limit, `SectorGap.Point.aggregate, `SectorGap.Profiles.value,
+  `SectorGap.Point.extra, `SectorGap.Point.Tests.reflect, `SectorGap.Point.Scales.transfer,
+  `SectorGap.Point.Two, `SectorGap.Point.extract_two, `SectorGap.Point.extra_two,
+  `SectorGap.Point.Steps.row, `SectorGap.Micro.pairs, `SectorGap.Micro.sharp,
+  `SectorGap.Micro.difference, `SectorGap.Micro.localize, `SectorGap.Micro.vanish,
+  `SectorGap.Turn.at_pair, `SectorGap.Turn.diagonal, `Recon.Fixed.stripWord,
+  `SectorGap.AxisTest.Ray, `SectorGap.AxisTest.Ray.running, `SectorGap.AxisTest.Ray.probe,
+  `SectorGap.AxisTest.Three, `SectorGap.AxisTest.Three.running, `SectorGap.AxisTest.Three.probe,
+  `SectorGap.AxisTest.cross_vanish, `SectorGap.AxisTest.defect_chiral,
+  `SectorGap.AxisTest.ward_der, `SectorGap.AxisTest.charge_difference,
+  `SectorGap.AxisTest.constant_entry, `LatticeDag.RingSplit.exists_charge,
+  `SectorGap.AxisTest.Readings.trace, `SectorGap.AxisTest.Seen.fill, `SectorGap.AxisTest.reflect,
+  `SectorGap.AxisTest.cycle_vec, `SectorGap.AxisTest.half_vec, `SectorGap.AxisTest.exchange,
+  `SectorGap.AxisTest.Leading.determinant, `LatticeDag.PairConstant.twoPoint_of_mixture,
+  `SectorGap.AxisTest.radial, `SectorGap.AxisTest.bump, `SectorGap.AxisTest.Trace.steps,
+  `SectorGap.Point.average_at, `SectorGap.Point.square, `Recon.pointPairing, `SectorGap.mixture_obstruction]
+def otherRoute := [
+  `SectorGap.named_via,
+  `GlueLemma.gap_of_spacelike_tensors, `GoT.gapOfTheory, `GoT.WardProof.Goal,
+  `LatticeOpen.final_of_open, `LatticeOpen.final_of_massless,
+  `LatticeGap.final_of_nodes, `LatticeDag.final_of_leaves, `LatticeDag.final_of_small,
+  `LatticeDag.FieldNodes.freeLimit_of_level, `LatticeDag.FieldNodes.nullFields_of_leaves,
+  `LatticeDag.Xi.periodicFunctional_of_leaves, `LatticeDag.Xi.rulesP, `LatticeDag.Xi.TwistedPair,
+  `LatticeDag.Decay.RunningWitness, `LatticeDag.Flow.powerDecay_of_act, `LatticeDag.Flow.no_log,
+  `LatticeDag.NameList.chargeLeaves_of_core, `LatticeDag.Charges.currentMultiplet_of_leaves,
+  `SectorGap.runningSectors, `SectorGap.collisionSectors, `SectorGap.usual, `SectorGap.named_of_leaves]
+
+/- Edges of Lean 4.19.0 Lean/Util/CollectAxioms.lean, on the raw
+   constants loaded above. A separate kernel check still traverses
+   the larger closure including mutual declarations. -/
+def reportChildren : ConstantInfo → Array Name
+  | .defnInfo v   => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .thmInfo v    => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .opaqueInfo v => v.type.getUsedConstants ++ v.value.getUsedConstants
+  | .ctorInfo v   => v.type.getUsedConstants
+  | .recInfo v    => v.type.getUsedConstants
+  | .inductInfo v => v.type.getUsedConstants ++ v.ctors.toArray
+  | .axiomInfo _ | .quotInfo _ => #[]
+
+/-- Mark on enqueue. Keep the traversal in its own loop so the native
+reader does not keep an IO continuation on the stack for every edge. -/
+@[noinline] def reportAncestors (parents : Std.HashMap Name (List Name)) (ax : Name) :
+    Std.HashSet Name := Id.run do
+  let mut todo := #[ax]
+  let mut used : Std.HashSet Name := ({} : Std.HashSet Name).insert ax
+  while !todo.isEmpty do
+    let k := todo.back!
+    todo := todo.pop
+    for n in parents.getD k [] do
+      unless used.contains n do
+        used := used.insert n
+        todo := todo.push n
+  return used
+
+/-- Compute the same reachability relation for all roots at once.
+The reverse search handles cycles without assuming an ordering of
+mutual declarations. A missing dependency is always an error. -/
+def individualReports (s : Loaded) (roots : List Name) : IO Unit := do
+  if roots.isEmpty then return
+  let mut pending := roots.toArray
+  let mut found : Std.HashSet Name := {}
+  let mut parents : Std.HashMap Name (List Name) := {}
+  let mut axs := #[]
+  while !pending.isEmpty do
+    let n := pending.back!
+    pending := pending.pop
+    if found.contains n then continue
+    found := found.insert n
+    let some c := s.info[n]? | refuse s!"missing report dependency {n}"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false do
+        refuse s!"report uses axiom {n}"
+      axs := axs.push n
+    for k in reportChildren c do
+      let others := parents.getD k []
+      parents := parents.insert k (n :: others)
+      if !found.contains k then pending := pending.push k
+  let mut reaches := #[]
+  for ax in axs.qsort Name.lt do
+    reaches := reaches.push (ax, reportAncestors parents ax)
+  for n in roots do
+    let use := (reaches.filter fun p => p.2.contains n).map Prod.fst
+    IO.println s!"individual report {n} {use.toList}"
+  IO.println s!"individual reports: {roots.length} names, {found.size} constants"
+  (← IO.getStdout).flush
+
+def checkNewFamilies (s : Loaded) (extra : List Name) (everyTarget : Name) : IO Unit := do
+  let zeroTarget := `SectorGap.conditional_of_zeros
+  let some zeroApp := s.info[zeroTarget]? | refuse s!"no {zeroTarget}"
+  unless (zeroApp matches .thmInfo _) && zeroApp.type == mkConst `SectorGap.ZeroClaim &&
+      zeroApp.levelParams.isEmpty && s.origin[zeroTarget]? == some app && extra.contains zeroTarget do
+    refuse "wrong zero-list application or missing kernel replay root"
+  let zeroData ← closure s.info [`SectorGap.ZeroGrid.Inputs]
+  for n in [`SectorGap.ZeroGrid.Drive.A, `SectorGap.ZeroGrid.Drive.P,
+      `SectorGap.ZeroGrid.Listing.Count, `SectorGap.ZeroGrid.Listing.Relative,
+      `SectorGap.ZeroGrid.Listing.Checks, `SectorGap.ZeroGrid.Listing.read,
+      `LatticeDag.Energy.ratio, `LatticeDag.Energy.zA, `LatticeDag.Energy.zP,
+      `Recon.Moment.factor, `SectorGap.EnergyGrid.residual] do
+    unless zeroData.contains n do refuse s!"missing unsubtracted reading {n}"
+  for n in [`LatticeDag.Energy.Disk, `PhysicalSector.Bare, `SectorGap.SymmetricLog.Price,
+      `SectorGap.ZeroGrid.Chart, `SectorGap.ZeroGrid.Listing.scalar,
+      `LatticeDag.Energy.OnePoint, `LatticeDag.Energy.PartitionBound,
+      `LatticeDag.Energy.LimitsAt, `SectorGap.Subtraction.EveryLower,
+      `SectorGap.Outcome, `SectorGap.PhysicalTarget] do
+    if zeroData.contains n then refuse s!"zero-list data assume {n}"
+  let zeros ← closure s.info [zeroTarget]
+  for n in [everyTarget, `SectorGap.ZeroGrid.Listing.local_iff,
+      `SectorGap.ZeroGrid.Listing.ordinary_bound, `SectorGap.ZeroGrid.Listing.relative_iff,
+      `SectorGap.ZeroGrid.Listing.count_iff, `SectorGap.ZeroGrid.Listing.read_eq,
+      `SectorGap.ZeroGrid.cancel_dense, `SectorGap.MonicGrid.leading, `SectorGap.ZeroGrid.witness,
+      `SectorGap.SymmetricLog.exists_price, `SectorGap.ZeroGrid.Drive.center,
+      `PhysicalSector.real_positive] do
+    unless zeros.contains n do refuse s!"missing zero-list implication component {n}"
+  let necessity ← closure s.info [`SectorGap.ZeroGrid.Outside.inherit_tests]
+  for n in [`SectorGap.ZeroGrid.Chart.cost, `SectorGap.ZeroGrid.Chart.remove,
+      `SectorGap.ZeroGrid.wide, `SectorGap.ZeroGrid.two_sided, `SectorGap.Subtraction.Close.tests] do
+    unless necessity.contains n do refuse s!"missing doubled-disk proof component {n}"
+  IO.println s!"zero-list application: {zeroData.size} unsubtracted input constants"
+  let cellTarget := `SectorGap.conditional_of_cells
+  let some cellApp := s.info[cellTarget]? | refuse s!"no {cellTarget}"
+  unless (cellApp matches .thmInfo _) && cellApp.type == mkConst `SectorGap.CalibratedClaim &&
+      cellApp.levelParams.isEmpty && s.origin[cellTarget]? == some app && extra.contains cellTarget do
+    refuse "wrong cell application or missing kernel replay root"
+  let cellData ← closure s.info [`SectorGap.Calibrated.Inputs]
+  for n in [`SectorGap.ZeroGrid.Listing.Base, `SectorGap.ZeroGrid.Listing.Twist,
+      `SectorGap.Calibrated.Reads, `SectorGap.Calibrated.Thin, `SectorGap.Calibrated.Linked,
+      `SectorGap.Calibrated.Reflected, `SectorGap.FluxTest.Panel.form,
+      `ChargeCalibration.Experiment, `ChargeCalibration.ContactLimit, `ChargeCalibration.LatticeTrace] do
+    unless cellData.contains n do refuse s!"missing cell measurement {n}"
+  for n in [`LatticeDag.Energy.Disk, `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.energy,
+      `LatticeDag.Energy.EnergyGrowth,
+      `LatticeDag.Energy.EnergyNonneg, `SectorGap.ZeroGrid.Listing.Compare,
+      `SectorGap.ZeroGrid.Listing.Checks, `SectorGap.ZeroGrid.Listing.scalar,
+      `SectorGap.Outcome, `SectorGap.PhysicalTarget] do
+    if cellData.contains n then refuse s!"calibration data assume {n}"
+  let cells ← closure s.info [cellTarget]
+  for n in [zeroTarget, `SectorGap.Calibrated.Inputs.zeros, `SectorGap.Calibrated.Thin.growth,
+      `SectorGap.Calibrated.Linked.sign, `SectorGap.Calibrated.cell_floor,
+      `SectorGap.Calibrated.Reflected.upper, `SectorGap.FluxTest.Flow.balance,
+      `ChargeCalibration.one_box, `ChargeCalibration.weighted_lower,
+      `ChargeCalibration.energy_eq, `ChargeCalibration.measure_both] do
+    unless cells.contains n do refuse s!"missing calibrated component {n}"
+  IO.println s!"calibrated application: {cellData.size} input constants"
+  let stripTarget := `SectorGap.conditional_on_strip
+  let some stripApp := s.info[stripTarget]? | refuse s!"no {stripTarget}"
+  unless (stripApp matches .thmInfo _) && stripApp.type == mkConst `SectorGap.StripClaim &&
+      stripApp.levelParams.isEmpty && s.origin[stripTarget]? == some app && extra.contains stripTarget do
+    refuse "wrong strip application or missing kernel replay root"
+  let stripData ← closure s.info [`SectorGap.BareRunning.Schedule.Measurements]
+  for n in [`SectorGap.BareRunning.Schedule.tr, `SectorGap.BareRunning.Schedule.drive,
+      `SectorGap.BareRunning.Schedule.Restricted, `SectorGap.BareRunning.Schedule.Tail,
+      `SectorGap.BareRunning.Schedule.StripTwist, `SectorGap.ZeroGrid.Listing.Count,
+      `SectorGap.ZeroGrid.Listing.Relative, `SectorGap.ZeroGrid.Listing.Small,
+      `ChargeCalibration.Experiment, `ChargeCalibration.LatticeTrace, `SectorGap.Calibrated.Reflected] do
+    unless stripData.contains n do refuse s!"missing strip measurement {n}"
+  for n in [`LatticeDag.Energy.Disk, `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.energy,
+      `LatticeDag.Energy.Lattices, `LatticeDag.Energy.EnergyGrowth, `LatticeDag.Energy.EnergyNonneg,
+      `LatticeOpen.ShiftBounds, `SectorGap.ZeroGrid.Drive.Rate, `SectorGap.ZeroGrid.Listing.scalar,
+      `SectorGap.Calibrated.LinkedOn, `SectorGap.Calibrated.Thin, `SectorGap.ZeroGrid.Listing.Twist] do
+    if stripData.contains n then refuse s!"strip data assume {n}"
+  let strip ← closure s.info [stripTarget]
+  for n in [zeroTarget, `SectorGap.BareRunning.Schedule.Measurements.estimates,
+      `SectorGap.BareRunning.Schedule.limit, `SectorGap.BareRunning.Schedule.lattices,
+      `SectorGap.BareRunning.Schedule.shift, `SectorGap.BareRunning.Schedule.rate,
+      `SectorGap.BareRunning.Schedule.strip_iff, `SectorGap.BareRunning.Schedule.first_energy,
+      `SectorGap.BareRunning.Schedule.z_equal, `SectorGap.BareRunning.Schedule.raw,
+      `SectorGap.BareRunning.Schedule.descend, `SectorGap.BareRunning.Schedule.capture,
+      `SectorGap.BareRunning.Schedule.price_at, `SectorGap.Calibrated.LinkedOn.nonneg,
+      `SectorGap.Multiplier.shifted, `SectorGap.EnergyGrid.Normal.moving_energy,
+      `SectorGap.EnergyGrid.uniform_period, `SectorGap.Bands.Growth.more, `SectorGap.Bands.Sign.more] do
+    unless strip.contains n do refuse s!"missing strip implication {n}"
+  IO.println s!"strip application: {stripData.size} input constants"
+
+def checkCutoffs (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_cutoffs
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.CutoffClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong finite cutoff application or missing kernel replay root"
+  let data ← closure s.info [`SectorGap.FiniteCell.Inputs]
+  for n in [`SectorGap.BareRunning.Schedule.tr, `SectorGap.BareRunning.Schedule.StripTwist,
+      `SectorGap.ZeroGrid.Listing.Count, `SectorGap.ZeroGrid.Listing.Relative,
+      `SectorGap.ZeroGrid.Listing.Small, `SectorGap.FiniteCell.OnGrid, `SectorGap.EnergyGrid.node,
+      `SectorGap.FiniteCell.Probe, `SectorGap.FiniteCell.Measured, `SectorGap.FiniteCell.balance,
+      `SectorGap.FiniteCell.defect, `SectorGap.FiniteCell.Currents.rows,
+      `SectorGap.FiniteCell.Currents.nestedWord, `LatticeDag.Ordered.wordO,
+      `SectorGap.FiniteCell.Column, `ChargeCalibration.column, `ChargeCalibration.rescale,
+      `SectorGap.FiniteCell.Trace, `SectorGap.FiniteCell.standard,
+      `SectorGap.FiniteCell.contrast, `ChargeCalibration.stressDifference,
+      `ChargeCalibration.measurements, `ChargeCalibration.Stencil,
+      `SectorGap.FluxTest.Box.charge, `SectorGap.Calibrated.PanelAt, `SectorGap.FluxTest.Panel.form] do
+    unless data.contains n do refuse s!"missing finite cutoff input {n}"
+  for n in [`LatticeDag.Energy.Disk, `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.energy,
+      `LatticeDag.Energy.EnergyGrowth, `LatticeDag.Energy.EnergyNonneg,
+      `SectorGap.BareRunning.Schedule.Reached, `SectorGap.ZeroGrid.Listing.scalar,
+      `SectorGap.Calibrated.LinkedOn, `SectorGap.Calibrated.Thin, `SectorGap.Calibrated.Reads,
+      `ChargeCalibration.ContactLimit, `ChargeCalibration.Experiment, `ChargeCalibration.LatticeTrace,
+      `SectorGap.PhysicalTarget, `SectorGap.Outcome] do
+    if data.contains n then refuse s!"finite cutoff test assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.conditional_of_zeros, `SectorGap.FiniteCell.Inputs.estimates,
+      `SectorGap.FiniteCell.Samples.growth, `SectorGap.FiniteCell.Samples.sign,
+      `SectorGap.FiniteCell.moving_probes, `SectorGap.EnergyGrid.right_follow,
+      `SectorGap.FiniteCell.speed_one, `SectorGap.FiniteCell.Probe.absolute,
+      `SectorGap.FiniteCell.Probe.lower, `SectorGap.FiniteCell.Column.floor,
+      `SectorGap.FiniteCell.Column.estimate, `SectorGap.FiniteCell.Measured.calibration,
+      `SectorGap.FiniteCell.flux_correct, `SectorGap.FiniteCell.Errors.control,
+      `SectorGap.FiniteCell.total_standard, `SectorGap.FiniteCell.total_read,
+      `ChargeCalibration.cancel_scalar, `ChargeCalibration.diagonal_sum,
+      `ChargeCalibration.finite_energy, `ChargeCalibration.measure_both,
+      `SectorGap.Calibrated.PanelAt.upper, `SectorGap.BareRunning.Schedule.extend_bounds] do
+    unless proof.contains n do refuse s!"missing finite cutoff argument {n}"
+  IO.println s!"finite cutoff application: {data.size} input constants"
+
+def checkOrdinary (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_plain
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.PlainClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong ordinary application or missing kernel replay root"
+  let cells ← closure s.info [`SectorGap.FiniteCell.OrdinaryInputs]
+  for n in [`SectorGap.FiniteCell.OrdinarySamples, `SectorGap.FiniteCell.Direct,
+      `SectorGap.FiniteCell.box, `LatticeSymm.current, `SectorGap.FiniteCell.adjoint,
+      `SectorGap.FiniteCell.Low, `SectorGap.FiniteCell.ordinary,
+      `SectorGap.FiniteCell.plainNested, `SectorGap.FiniteCell.Signed,
+      `SectorGap.FiniteCell.Three.signal, `LatticeGap.Xi.corrA, `SectorGap.FiniteCell.Trace] do
+    unless cells.contains n do refuse s!"missing ordinary measurement {n}"
+  for n in [`SectorGap.FiniteCell.Probe, `SectorGap.FiniteCell.Currents,
+      `SectorGap.Calibrated.PanelAt, `LatticeDag.Energy.EnergyNonneg,
+      `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.EnergyGrowth, `SectorGap.Outcome] do
+    if cells.contains n then refuse s!"ordinary test assumes {n}"
+  let chosen ← closure s.info [`SectorGap.SiteMean.Recorded]
+  for n in [`SectorGap.SiteMean.Setup, `SectorGap.SiteMean.Measurements,
+      `SectorGap.SiteMean.chosen, `SectorGap.SiteMean.ordered, `SectorGap.SiteMean.notes,
+      `SectorGap.LocalOrder.WithHigh, `SectorGap.MomentTest.Single, `SectorGap.Fit.Paired,
+      `SectorGap.PeriodBaire.Moments, `SectorGap.Remaining] do
+    unless chosen.contains n do refuse s!"missing selected measurement {n}"
+  for n in [`SectorGap.MomentBlueprint, `LatticeDag.Ordered.ContactIsLower,
+      `SectorGap.MomentWords, `SectorGap.Outcome] do
+    if chosen.contains n then refuse s!"selected measurements assume {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.conditional_of_cutoffs, `SectorGap.FiniteCell.Direct.probe,
+      `SectorGap.FiniteCell.one_component, `LatticeSymm.current_unique,
+      `SectorGap.FiniteCell.all_readings, `SectorGap.FiniteCell.read_nested,
+      `SectorGap.FiniteCell.Signed.panel, `SectorGap.FiniteCell.Three.form,
+      `SectorGap.SiteMean.recorded, `SectorGap.SiteMean.conventions,
+      `SectorGap.SiteMean.assemble, `SectorGap.SiteMean.scalars, `SectorGap.SiteMean.sum_rule,
+      `SectorGap.SiteMean.reflected, `SectorGap.SiteMean.bridge_iff,
+      `SectorGap.LocalOrder.agreement, `SectorGap.LocalOrder.residual,
+      `SectorGap.LocalOrder.by_coefficients, `SectorGap.LocalOrder.high_poly,
+      `SectorGap.LocalOrder.projected, `SectorGap.LocalOrder.backtrack,
+      `SectorGap.LocalOrder.cubic] do
+    unless proof.contains n do refuse s!"missing ordinary proof component {n}"
+  for n in [`SectorGap.LocalOrder.fine_agreement, `SectorGap.LocalOrder.fine_bridge,
+      `SectorGap.LocalOrder.located, `SectorGap.SiteMean.single_zero,
+      `SectorGap.FiniteCell.names_on_box, `SectorGap.FiniteCell.entry] do
+    unless extra.contains n do refuse s!"missing finite replay root {n}"
+  IO.println s!"ordinary application: {cells.size} family constants, {chosen.size} selected constants"
+
+def checkCorrection (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_corrected
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.CorrectedClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong corrected application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Corrected]
+  for n in [`SectorGap.SiteMean.Setup, `SectorGap.SiteMean.CorrectedTests,
+      `SectorGap.SiteMean.repaired, `SectorGap.LocalOrder.Quartic.transform,
+      `SectorGap.LocalOrder.Quartic.Residual, `SectorGap.LocalOrder.Quartic.High,
+      `SectorGap.MomentTest.Single, `SectorGap.Fit.Paired, `SectorGap.PeriodBaire.Moments,
+      `SectorGap.Remaining] do
+    unless tests.contains n do refuse s!"missing corrected test {n}"
+  for n in [`SectorGap.SiteMean.Recorded, `SectorGap.LocalOrder.WithHigh,
+      `LatticeDag.Ordered.ContactIsLower, `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"corrected test assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.conditional_of_cutoffs, `SectorGap.FiniteCell.Direct.probe,
+      `SectorGap.SiteMean.corrected, `SectorGap.SiteMean.repaired_iff,
+      `SectorGap.LocalOrder.Quartic.residual_iff, `SectorGap.LocalOrder.Quartic.high_iff,
+      `SectorGap.LocalOrder.Quartic.correlations, `SectorGap.LocalOrder.Quartic.centered,
+      `SectorGap.LocalOrder.Quartic.smeared, `SectorGap.LocalOrder.Quartic.supported,
+      `SectorGap.LocalOrder.Quartic.corrected_bound, `SectorGap.LocalOrder.Quartic.equivariant,
+      `SectorGap.LocalOrder.Quartic.orthogonal, `SectorGap.LocalOrder.Quartic.local_field,
+      `SectorGap.LocalOrder.Quartic.physical, `SectorGap.LocalOrder.Quartic.ordered_product,
+      `SectorGap.LocalOrder.Quartic.undo, `SectorGap.LocalOrder.odd_kernel,
+      `SectorGap.LocalOrder.travel, `SectorGap.LocalOrder.cubic] do
+    unless proof.contains n do refuse s!"missing quartic correction {n}"
+  for n in [`SectorGap.LocalOrder.Quartic.through_twelve, `SectorGap.LocalOrder.Quartic.bridge,
+      `SectorGap.LocalOrder.Quartic.inverse, `SectorGap.SiteMean.repaired_low,
+      `SectorGap.LocalOrder.Square.source_mem, `SectorGap.LocalOrder.Square.obstruction,
+      `SectorGap.LocalOrder.Square.cancel] do
+    unless extra.contains n do refuse s!"missing correction replay root {n}"
+  IO.println s!"quartic correction: {tests.size} selected input constants"
+
+def checkGrouped (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_grouped
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.GroupedClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong all-weight application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Grouped]
+  for n in [`SectorGap.LocalOrder.Wick.Support, `SectorGap.LocalOrder.Wick.Grouped,
+      `SectorGap.LocalOrder.Blocks.Common, `SectorGap.LocalOrder.Wick.transform,
+      `SectorGap.SiteMean.Setup, `SectorGap.SiteMean.grouped, `SectorGap.SiteMean.GroupedTests,
+      `SectorGap.MomentTest.Single, `SectorGap.Fit.Paired, `SectorGap.PeriodBaire.Moments,
+      `SectorGap.Remaining] do
+    unless tests.contains n do refuse s!"missing all-weight input {n}"
+  for n in [`SectorGap.SiteMean.Corrected, `SectorGap.LocalOrder.Quartic.Residual,
+      `SectorGap.LocalOrder.WithHigh, `LatticeDag.Ordered.ContactIsLower,
+      `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"all-weight input assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.LocalOrder.Blocks.advance_pow, `SectorGap.LocalOrder.Blocks.transport,
+      `SectorGap.LocalOrder.Blocks.axis_block, `SectorGap.LocalOrder.Blocks.strip,
+      `SectorGap.LocalOrder.Blocks.contact_chain, `SectorGap.LocalOrder.Blocks.contact_kernel,
+      `SectorGap.LocalOrder.Wick.positions, `SectorGap.LocalOrder.Wick.order_row,
+      `SectorGap.LocalOrder.Wick.action_cons, `SectorGap.LocalOrder.Wick.erase_site_pieces,
+      `SectorGap.LocalOrder.Wick.correct_site, `SectorGap.LocalOrder.Wick.convert_dim,
+      `SectorGap.LocalOrder.Wick.correct_turn, `SectorGap.LocalOrder.Wick.converted_bound,
+      `SectorGap.LocalOrder.Wick.correlations, `SectorGap.LocalOrder.Wick.exact_words,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.SiteMean.of_grouped,
+      `SectorGap.RatioTest.choose, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing all-weight step {n}"
+  for n in [`SectorGap.conditional_of_ratios, `SectorGap.SiteMean.corrected,
+      `SectorGap.LocalOrder.Quartic.residual_iff, `LatticeDag.Energy.EnergyGrowth] do
+    if proof.contains n then refuse s!"unwanted dependency in all-weight proof {n}"
+  IO.println s!"grouped derivatives: {tests.size} selected input constants, {proof.size} in proof"
+
+def checkJets (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_jets
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.JetClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong jet application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Lifted]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.LocalOrder.Jets.adjust, `SectorGap.LocalOrder.Jets.best,
+      `SectorGap.SiteMean.grouped, `SectorGap.MomentTest.Single, `SectorGap.Remaining] do
+    unless tests.contains n do refuse s!"missing jet input {n}"
+  for n in [`SectorGap.LocalOrder.Wick.Support, `LatticeDag.Ordered.ContactIsLower,
+      `SectorGap.SiteMean.GroupedTests, `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"jet input assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.LocalOrder.Jets.partial_swap, `SectorGap.LocalOrder.Jets.cov_swap,
+      `SectorGap.LocalOrder.Jets.exchange_spin, `SectorGap.LocalOrder.Jets.spin_all,
+      `SectorGap.LocalOrder.Jets.normalize_value, `SectorGap.LocalOrder.Jets.nearest_word,
+      `SectorGap.LocalOrder.Jets.onto, `SectorGap.LocalOrder.Jets.best_class,
+      `SectorGap.LocalOrder.Jets.Stable.commute, `SectorGap.LocalOrder.Jets.turn_zero,
+      `SectorGap.LocalOrder.Jets.best_turn, `SectorGap.LocalOrder.Jets.best_refl,
+      `SectorGap.LocalOrder.Jets.best_quarter, `SectorGap.LocalOrder.Jets.best_plus,
+      `SectorGap.LocalOrder.Jets.Reduction.bound, `SectorGap.LocalOrder.Jets.adjusted_support,
+      `SectorGap.SiteMean.lift_setup, `SectorGap.SiteMean.lift_support,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.SiteMean.of_lift,
+      `SectorGap.RatioTest.choose, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing jet step {n}"
+  for n in [`SectorGap.conditional_of_grouped, `SectorGap.conditional_of_ratios,
+      `SectorGap.LocalOrder.Quartic.residual_iff, `LatticeDag.Energy.EnergyGrowth] do
+    if proof.contains n then refuse s!"unwanted jet dependency {n}"
+  for n in [`SectorGap.LocalOrder.Jets.labels_grouped, `SectorGap.LocalOrder.Jets.strictly_best,
+      `SectorGap.LocalOrder.Jets.low_A, `SectorGap.LocalOrder.Jets.low_order,
+      `SectorGap.SiteMean.magnetic_corr, `SectorGap.SiteMean.magnetic_pair,
+      `SectorGap.SiteMean.magnetic_test] do
+    unless extra.contains n do refuse s!"jet result outside replay {n}"
+  IO.println s!"jet representatives: {tests.size} selected input constants, {proof.size} in proof"
+
+def checkMixed (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_mixed
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.MixedClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong mixed application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.FromMixed]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.MixedSupply.Before, `SectorGap.MixedSupply.TheoryBefore, `SectorGap.PointInputs,
+      `LatticeDag.NameList.CurrentSpinHalf, `LatticeDag.WardLabels.StressWard,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.RingSplit.ShortDistanceFrame,
+      `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing mixed input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `SectorGap.TheoryInputs, `SectorGap.Remaining,
+      `SectorGap.SiteMean.Lifted, `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"mixed input assumes {n}"
+  let square ← closure s.info [`SectorGap.MixedSupply.all_labels]
+  for n in [`ChargeSquare.programme_square, `ChargeSquare.translations, `ChargeSquare.implement,
+      `ChargeSquare.operator_square, `ChargeSquare.label_square,
+      `LatticeDag.Energy.vacuumEnergyZero_of_leaves, `Recon.outerDecayHalf] do
+    unless square.contains n do refuse s!"missing charge-square step {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `SectorGap.TheoryInputs,
+      `SectorGap.Remaining, `SectorGap.registered_of_data, `SectorGap.Outcome] do
+    if square.contains n then refuse s!"charge-square proof uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.MixedSupply.all_functions, `SectorGap.MixedSupply.all_labels,
+      `SectorGap.MixedSupply.axial, `ChargeSquare.rotation_part, `SectorGap.MixedSupply.restore,
+      `SectorGap.SiteMean.same_mixed, `SectorGap.SiteMean.from_mixed, `SectorGap.SiteMean.of_lift,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.RatioTest.choose,
+      `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing mixed step {n}"
+  unless extra.contains `SectorGap.MixedSupply.same do refuse "mixed equivalence outside replay"
+  IO.println s!"mixed square: {tests.size} selected inputs, {square.size} constants for the square"
+
+def checkDipoles (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_dipoles
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.DipoleClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong dipole application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Dipoles]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.DipoleSupply.Before, `SectorGap.DipoleSupply.TheoryBefore, `SectorGap.PointInputs,
+      `SectorGap.Dipole.joint, `LatticeDag.WardLabels.StressWard,
+      `LatticeDag.RingSplit.ShortDistanceFrame, `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing panel input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `LatticeDag.NameList.CurrentSpinHalf,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.Action.HalfT, `SectorGap.Dipole.fits,
+      `SectorGap.MixedSupply.Before, `SectorGap.Remaining, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"panel input assumes {n}"
+  let raw ← closure s.info [`SectorGap.Dipole.joint]
+  for n in [`SectorGap.Dipole.estimate, `SectorGap.Dipole.realFit, `SectorGap.Dipole.complexFit,
+      `SectorGap.Dipole.fixed, `SectorGap.Dipole.defect, `SectorGap.Dipole.axialError,
+      `SectorGap.Dipole.stressTarget, `SectorGap.Dipole.stressColumn, `SectorGap.Dipole.improve1,
+      `SectorGap.Dipole.improve3, `SectorGap.Dipole.traceTarget, `SectorGap.Dipole.traceColumn,
+      `SectorGap.Point.sample, `SectorGap.Point.layers, `SectorGap.Point.axis,
+      `LatticeGap.Renormalization.corr] do
+    unless raw.contains n do refuse s!"missing finite entry {n}"
+  for n in [`SectorGap.Dipole.kernel, `SectorGap.Dipole.fits, `SectorGap.Dipole.Model,
+      `LatticeDag.FieldNodes.Built, `LatticeGap.Mixture, `SectorGap.Outcome] do
+    if raw.contains n then refuse s!"finite panel uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.Dipole.vectors, `SectorGap.Dipole.early_of_zero,
+      `SectorGap.Dipole.move_side, `SectorGap.Dipole.negative_side, `SectorGap.Dipole.tied,
+      `LatticeDag.Split.zero_of_open, `LatticeDag.Split.pairNull_le, `SectorGap.Dipole.zero_iff,
+      `SectorGap.Dipole.three_planes, `SectorGap.Dipole.scalar_all, `SectorGap.Dipole.axial_all,
+      `SectorGap.Dipole.generate, `SectorGap.Dipole.recover_half, `SectorGap.Dipole.recover_spin,
+      `SectorGap.Dipole.Model.singular, `SectorGap.Dipole.Model.exact_iff,
+      `SectorGap.Dipole.convergence, `SectorGap.Dipole.joint_laws,
+      `SectorGap.DipoleSupply.restore, `SectorGap.DipoleSupply.extract,
+      `SectorGap.MixedSupply.balance, `SectorGap.MixedSupply.axial,
+      `SectorGap.SiteMean.from_dipoles, `SectorGap.data_on_selection,
+      `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing dipole step {n}"
+  for n in [`SectorGap.Dipole.one_reading, `SectorGap.Dipole.price_spin,
+      `SectorGap.Dipole.counts, `SectorGap.Dipole.joint_eventual] do
+    unless extra.contains n do refuse s!"dipole result outside replay {n}"
+  IO.println s!"reflected panel: {tests.size} selected inputs, {raw.size} in the finite scalar"
+
+def checkPairs (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_pairs
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.PairClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong stress application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.FromPairs]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.ReverseSupply.Before, `SectorGap.ReverseSupply.TheoryBefore,
+      `SectorGap.PointInputs, `SectorGap.ReverseWard.price, `LatticeDag.RingSplit.ShortDistanceFrame,
+      `LatticeDag.RingSplit.ExpansionBound, `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing stress application input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `LatticeDag.NameList.CurrentSpinHalf,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.WardLabels.StressWard,
+      `SectorGap.ReverseWard.At, `SectorGap.StressTest.Weak, `SectorGap.StressTest.Strong,
+      `SectorGap.DipoleSupply.Before, `SectorGap.MixedSupply.Before, `SectorGap.Remaining,
+      `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"stress application assumes {n}"
+  let raw ← closure s.info [`SectorGap.ReverseWard.price]
+  for n in [`SectorGap.ReverseWard.tally, `SectorGap.ReverseWard.cost, `SectorGap.ReverseWard.target,
+      `SectorGap.ReverseWard.column, `SectorGap.ReverseWard.generator, `LatticeGap.Label.dim,
+      `SectorGap.Dipole.estimate, `SectorGap.Dipole.realFit, `SectorGap.Dipole.stressTarget,
+      `SectorGap.Dipole.stressColumn, `SectorGap.Point.sample, `SectorGap.Point.axis,
+      `LatticeGap.Renormalization.corr] do
+    unless raw.contains n do refuse s!"missing regulator entry {n}"
+  for n in [`SectorGap.ReverseWard.At, `SectorGap.ReverseWard.Table, `SectorGap.Dipole.kernel,
+      `SectorGap.Dipole.fits, `SectorGap.Dipole.Model, `LatticeDag.FieldNodes.Built,
+      `LatticeGap.Mixture, `SectorGap.Outcome] do
+    if raw.contains n then refuse s!"stress price uses {n}"
+  let pay ← closure s.info [`SectorGap.ReverseWard.recover]
+  for n in [`LatticeDag.WardLabels.nested, `LatticeDag.WardLabels.flux_C1,
+      `LatticeDag.WardLabels.flux_C3, `LatticeDag.WardLabels.comp_eq, `SectorGap.Dipole.both,
+      `SectorGap.ReverseWard.all_nested, `SectorGap.ReverseWard.flux_projection,
+      `SectorGap.ReverseWard.translation_projection, `SectorGap.ReverseWard.stress,
+      `SectorGap.ReverseWard.complete_table, `SectorGap.ReverseWard.compatible,
+      `SectorGap.ReverseWard.exact_price, `SectorGap.ReverseWard.lower_le] do
+    unless pay.contains n do refuse s!"missing reverse Ward step {n}"
+  for n in [`LatticeDag.WardLabels.flux_stress, `LatticeDag.WardLabels.mixed,
+      `LatticeDag.WardLabels.labelAlgebra, `LatticeDag.Decay.a_pos_of_act, `ChargeSquare.original,
+      `ChargeSquare.programme_square, `SectorGap.ReverseWard.extract, `SectorGap.Outcome] do
+    if pay.contains n then refuse s!"reversed Ward argument uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.ReverseWard.recover, `SectorGap.ReverseSupply.restore,
+      `SectorGap.SiteMean.into_mixed, `SectorGap.SiteMean.from_pairs, `SectorGap.MixedSupply.balance,
+      `SectorGap.MixedSupply.axial, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing stress application step {n}"
+  for n in [`SectorGap.ReverseWard.necessary, `SectorGap.ReverseWard.extract,
+      `SectorGap.ReverseSupply.extract, `SectorGap.SiteMean.same_pairs] do
+    if proof.contains n then refuse s!"forward application depends on converse {n}"
+  for n in [`SectorGap.ReverseWard.count, `SectorGap.ReverseWard.extract,
+      `SectorGap.SiteMean.same_pairs, `SectorGap.StressTest.from_pairs, `SectorGap.StressTest.equivalent] do
+    unless extra.contains n do refuse s!"missing stress replay {n}"
+  IO.println s!"stress pairs: {tests.size} selected inputs, {raw.size} finite, {pay.size} in recovery"
+
+def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_ratios
+  let panel := `SectorGap.conditional_of_panels
+  for (n,t) in [(target,`SectorGap.RatioClaim),(panel,`SectorGap.PanelClaim)] do
+    let some word := s.info[n]? | refuse s!"no {n}"
+    unless (word matches .thmInfo _) && word.type == mkConst t &&
+        word.levelParams.isEmpty && s.origin[n]? == some app && extra.contains n do
+      refuse s!"wrong rational-window endpoint {n} or missing replay root"
+  let data ← closure s.info [`SectorGap.RatioTest.Inputs]
+  for n in [`SectorGap.BareRunning.Schedule.buffer, `SectorGap.BareRunning.Schedule.tr,
+      `SectorGap.BareRunning.Schedule.StripTwist, `SectorGap.ZeroGrid.Listing.Count,
+      `SectorGap.ZeroGrid.Listing.Relative, `SectorGap.ZeroGrid.Listing.Small,
+      `SectorGap.ZeroGrid.Listing.sizeA, `SectorGap.ZeroGrid.Listing.rawRatio,
+      `SectorGap.RatioTest.Endpoints, `SectorGap.RatioTest.Windows,
+      `SectorGap.RatioTest.Pair, `SectorGap.RatioTest.reading, `LatticeDag.Energy.ratio] do
+    unless data.contains n do refuse s!"missing raw pair input {n}"
+  for n in [`LatticeDag.Energy.Disk, `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.energy,
+      `LatticeDag.Energy.EnergyGrowth, `LatticeDag.Energy.EnergyNonneg, `Recon.ScalarShift,
+      `SectorGap.BareRunning.Schedule.Reached, `SectorGap.ZeroGrid.Listing.scalar,
+      `SectorGap.FiniteCell.Measured, `ChargeCalibration.ratio_derivative, `SlopeSelection.Seven,
+      `SectorGap.RatioTest.Mixed, `SectorGap.FiniteCell.RelativePanel, `SectorGap.Outcome] do
+    if data.contains n then refuse s!"raw pair input assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.RatioTest.choose, `SectorGap.RatioTest.Endpoints.sign,
+      `SectorGap.RatioTest.Windows.sign, `SectorGap.RatioTest.station, `SectorGap.RatioTest.pass,
+      `SectorGap.RatioTest.between, `SectorGap.RatioTest.diagonal, `ChargeCalibration.ratio_derivative,
+      `SectorGap.BareRunning.Schedule.selected, `SectorGap.BareRunning.Schedule.seven,
+      `SectorGap.BareRunning.Schedule.buffered_shift, `SectorGap.BareRunning.Schedule.scalar_shift,
+      `SectorGap.BareRunning.Schedule.restrict_lower, `SectorGap.Multiplier.shifted_price,
+      `SectorGap.Bands.Sign.more, `SlopeSelection.lattice_limits, `SlopeSelection.endpoints,
+      `SectorGap.SiteMean.corrected, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing rational selection argument {n}"
+  for n in otherRoute ++ [`LatticeDag.Energy.EnergyGrowth, `LatticeDag.Energy.familyLeaves_of_core,
+      `SectorGap.FiniteCell.Measured, `SectorGap.FiniteCell.RelativePanel,
+      `SectorGap.FiniteCell.Column, `SectorGap.FiniteCell.Cost,
+      `SectorGap.conditional_of_corrected, `SectorGap.of_programme] do
+    if proof.contains n then refuse s!"unwanted dependency in rational selection {n}"
+  let full ← closure s.info [panel]
+  for n in [target, `SectorGap.FiniteCell.RelativePanel.bound, `SectorGap.FiniteCell.Trace.fit,
+      `SectorGap.FiniteCell.Measured.calibration, `SectorGap.FiniteCell.Signed.panel,
+      `SectorGap.RatioTest.mixed_iff, `SectorGap.RatioTest.uniform, `SectorGap.RatioTest.right_slope,
+      `SectorGap.RatioTest.pair_of_station] do
+    unless full.contains n do refuse s!"missing panel conversion {n}"
+  for n in [`LatticeDag.Energy.EnergyGrowth, `SectorGap.FiniteCell.Column, `SectorGap.FiniteCell.Cost] do
+    if full.contains n then refuse s!"unwanted panel argument {n}"
+  IO.println s!"rational windows: {data.size} family constants, {proof.size} in the raw proof"
+
+def checkProjected (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.CheckedSector.registered_projected
+  for n in [target, `SectorGap.projected_iff, `SectorGap.Modes.dual_iff,
+      `SectorGap.Continuum.all_parts] do
+    unless extra.contains n do refuse s!"missing projected replay root {n}"
+  let data ← closure s.info [`SectorGap.Continuum.residual]
+  for n in [`SectorGap.Modes.Detected, `SectorGap.Splitting.rest, `SectorGap.Continuum.compare_rest,
+      `SectorGap.Continuum.acting, `SectorGap.Continuum.average] do
+    unless data.contains n do refuse s!"missing projected test {n}"
+  for n in [`SectorGap.Modes.Exact, `SectorGap.Modes.repair, `SectorGap.Continuum.comparison,
+      `SectorGap.Readings, `SectorGap.PhysicalGap] do
+    if data.contains n then refuse s!"projected test assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.ProjectedReadings.supply, `SectorGap.Continuum.supply,
+      `SectorGap.Modes.repaired, `SectorGap.Modes.holds, `SectorGap.Modes.exact_iff,
+      `SectorGap.FinitePartTest.exact_iff, `SectorGap.FinitePartTest.prescribe,
+      `SectorGap.CheckedSector.registered_on, `XuGap.MultipletChart.gap_from_continuum] do
+    unless proof.contains n do refuse s!"missing projected comparison component {n}"
+  IO.println s!"projected comparison: {data.size} test constants"
+
+def checkDirect (s : Loaded) : IO Unit := do
+  let boxes ← closure s.info [`SectorGap.Fit.Paired]
+  for n in [`LatticeDag.Xi.corr0, `LatticeGap.Xi.Auxiliary.corr, `LatticeGap.Xi.partialT,
+      `SectorGap.Fit.ScalarRows, `SectorGap.Fit.Screen, `SectorGap.Fit.augment,
+      `SectorGap.Fit.gap, `SectorGap.Fit.minor, `Matrix.cramer, `SectorGap.Handoff.readings,
+      `SectorGap.Handoff.residual, `SectorGap.Handoff.Calibrated, `SectorGap.Window.Cover] do
+    unless boxes.contains n do refuse s!"missing lattice test component {n}"
+  for n in [`LatticeGap.Programme.limit, `LatticeGap.Mixture.read,
+      `SectorGap.Fit.Rows, `SectorGap.Fit.Tests, `SectorGap.Fit.possible, `SectorGap.Fit.solve,
+      `LatticeDag.FieldNodes.Euclid, `LatticeGap.Xi.CommonExpansion,
+      `LatticeGap.Xi.IsLimitP, `LatticeDag.Xi.IsLimit0] do
+    if boxes.contains n then refuse s!"the lattice comparison depends on {n}"
+  let inputs ← closure s.info [`SectorGap.Blueprint]
+  unless inputs.contains `SectorGap.Fit.Paired do refuse "paired comparison absent from the input"
+  for n in [`LatticeDag.Xi.NullInP, `LatticeDag.Split.PeriodicDerivative,
+      `LatticeDag.Xi.SameExpansion] do
+    if inputs.contains n then refuse s!"transfer condition still assumed in the input: {n}"
+  IO.println s!"lattice comparison: {boxes.size} constants, transfer input checks passed"
+  let direct ← closure s.info [target]
+  let vacuum ← closure s.info [`SectorGap.WordRange.Vacuum]
+  unless vacuum.contains `GoT.Theory.Ω && vacuum.contains `SectorGap.Defect.Read &&
+      direct.contains `SectorGap.WordRange.Vacuum do
+    refuse "missing single-vacuum moment test"
+  if vacuum.contains `GoT.Theory.localVectors then refuse "vacuum test asks for arbitrary word states"
+  for n in needed do unless direct.contains n do refuse s!"missing direct dependency {n}"
+  for n in otherRoute do if direct.contains n then refuse s!"alternative route used: {n}"
+  IO.println s!"direct proof: {direct.size} constants, includes {needed}, excludes {otherRoute}"
+
+def checkCurrents (s : Loaded) (extra : List Name) : IO Unit := do
+  let newTarget := `SectorGap.conditional_of_currents
+  let some thm' := s.info[newTarget]? | refuse s!"no {newTarget}"
+  unless (thm' matches .thmInfo _) && thm'.type == mkConst `SectorGap.CurrentClaim &&
+      thm'.levelParams.isEmpty && s.origin[newTarget]? == some app && extra.contains newTarget do
+    refuse "wrong current application or missing kernel replay root"
+  let measurements ← closure s.info [`SectorGap.FluxTest.Inputs]
+  for n in [`LatticeDag.Ordered.wordO, `LatticeGap.Renormalization.corr, `LatticeDag.Energy.energy,
+      `LatticeDag.Energy.ratio, `LatticeDag.Energy.ZA, `LatticeDag.BoundsSplit.reflW,
+      `SectorGap.FluxTest.Panel.signed, `SectorGap.FluxTest.Flow, `SectorGap.FluxTest.Cylinders] do
+    unless measurements.contains n do refuse s!"missing current observable {n}"
+  for n in [`LatticeDag.Energy.EnergyNonneg, `LatticeDag.Energy.EnergyGrowth,
+      `LatticeDag.Energy.LimitsAt, `SectorGap.FluxTest.Balance, `SectorGap.EnergyGrid.Local, `SectorGap.EnergyGrid.Tests,
+      `SectorGap.Outcome, `SectorGap.PhysicalTarget] do
+    if measurements.contains n then refuse s!"current measurements assume {n}"
+  let currents ← closure s.info [newTarget]
+  for n in [target, `SectorGap.FluxTest.Cylinders.large, `SectorGap.FluxTest.Flow.balance,
+      `SectorGap.FluxTest.Far.remainder, `SectorGap.FluxTest.near_bound,
+      `SectorGap.FluxTest.Mean.average, `SectorGap.FluxTest.Small.growth, `SectorGap.FluxTest.Large.sign,
+      `SectorGap.FluxTest.Matches.limit, `SectorGap.FluxTest.Panel.read_matrix,
+      `SectorGap.FluxTest.recover_sign, `SectorGap.FluxTest.Balance.recover,
+      `SectorGap.FluxTest.reproduce, `SectorGap.FluxTest.price] do
+    unless currents.contains n do refuse s!"missing current proof component {n}"
+  IO.println s!"current application: {measurements.size} input constants, both energy estimates derived"
+
+def checkCharges (s : Loaded) (extra : List Name) : IO Unit := do
+  let localCall := `SectorGap.CheckedSector.registered_on
+  unless extra.contains localCall do refuse "unreplayed registered call"
+  let scalar ← closure s.info [`SectorGap.WordRange.ScalarTests]
+  for n in [`SectorGap.Inverse.error, `SectorGap.Inverse.Fourth,
+      `SectorGap.WordRange.positive, `SectorGap.Defect.Read, `GoT.Theory.Ω] do
+    unless scalar.contains n do refuse s!"missing scalar measurement {n}"
+  for n in [`GoT.Theory.localVectors, `SectorGap.WordRange.Moments, `SectorGap.GraphPair.Pairs,
+      `SectorGap.Readings, `SectorGap.Inverse.Carries] do
+    if scalar.contains n then refuse s!"scalar tests require {n}"
+  let inverse ← closure s.info [localCall]
+  for n in [`SectorGap.Inverse.Fourth.kill, `SectorGap.Inverse.spectator,
+      `SectorGap.Inverse.both, `SectorGap.Inverse.distant, `SectorGap.Exterior.from_open,
+      `SectorGap.WordRange.graph_of_tests, `SectorGap.registered,
+      `XuGap.MultipletChart.gap_from_continuum] do
+    unless inverse.contains n do refuse s!"missing inverse test component {n}"
+  IO.println s!"registered call: {scalar.size} scalar test constants, polynomial route used"
+  let chargeTarget := `SectorGap.Charges.reconstructed
+  unless extra.contains chargeTarget && inverse.contains `SectorGap.Charges.physical do
+    refuse "closed physical charges missing from the audit or the registered sector"
+  let physicalQ ← closure s.info [`SectorGap.Charges.Reconstructed]
+  for n in [`GoT.Theory.Ω, `GoT.Theory.Q, `GoT.Theory.Qb, `GoT.Theory.a,
+      `GoT.PoincareRep.P, `SectorGap.Charges.Products, `SectorGap.Charges.squares,
+      `SectorGap.Charges.realSpinor,
+      `SectorGap.Charges.Mixed, `SectorGap.Charges.original, `SectorGap.Charges.realOp] do
+    unless physicalQ.contains n do refuse s!"missing physical charge definition {n}"
+  for n in [`SectorGap.Continuum, `SectorGap.Charges.Graph, `SectorGap.Charges.Twice,
+      `XuGap.ContinuumSector, `SectorGap.PhysicalGap] do
+    if physicalQ.contains n then refuse s!"physical charge conclusion uses {n}"
+  let algebra ← closure s.info [chargeTarget]
+  for n in [`SectorGap.Charges.charge_eq, `SectorGap.Charges.actual, `SectorGap.Charges.mixed,
+      `SectorGap.Charges.velocity_bounded, `SectorGap.Charges.component_domain,
+      `SectorGap.Charges.no_gap_kernel, `XuGap.JointSpectrum.vacuum_projection,
+      `SectorGap.Charges.spinor_eq, `SectorGap.Charges.single_kernel,
+      `SectorGap.Charges.direction_cut, `SectorGap.Charges.full_kernel,
+      `SectorGap.Charges.kernel_turn, `SectorGap.Charges.shear_action,
+      `SectorGap.Charges.square_comm, `SectorGap.Charges.axis_zero,
+      `GoT.SYM.charge_lor, `GoT.PoincareRep.lor_continuous,
+      `SectorGap.Charges.second, `SectorGap.Charges.sum_squares, `SectorGap.Charges.product_cost,
+      `SectorGap.Charges.product_domain, `SectorGap.Charges.repeated,
+      `SectorGap.Essential.of_exhaustion, `SectorGap.continuum] do
+    unless algebra.contains n do refuse s!"missing charge proof component {n}"
+  for n in [`SectorGap.PhysicalGap, `SectorGap.Charges.coercive, `SectorGap.Charges.kernel,
+      `SectorGap.Continuum.native, `XuGap.NativeSchwartz.actualRNU18Terminal,
+      `XuGap.MultipletChart.gap_from_continuum, `SectorGap.conditional] do
+    if algebra.contains n then refuse s!"physical charge representation uses {n}"
+  IO.println s!"physical charge representation: {algebra.size} constants, no gap application"
+
+def checkMoments (s : Loaded) (extra : List Name) : IO Unit := do
+  let pair := `SectorGap.pair_single
+  unless extra.contains pair do refuse "unreplayed signed moment comparison"
+  let pairProof ← closure s.info [pair]
+  for n in [`SectorGap.ExpCut.budget, `SectorGap.ExpCut.Tilt.check_sound,
+      `SectorGap.ExpCut.Tilt.check_complete, `SectorGap.MomentTest.exact_pair,
+      `SectorGap.Gauge.narrow, `SectorGap.Gauge.restore,
+      `XuGap.ActualU1GaugeAdmissionU01.collar_chord_lt] do
+    unless pairProof.contains n do refuse s!"missing marked-pair proof component {n}"
+  let sums ← closure s.info [`SectorGap.MomentTest.Single]
+  for n in [`SectorGap.ExpCut.Tilt.excess, `SectorGap.ExpCut.Tilt.variation,
+      `SectorGap.ExpCut.count, `SectorGap.Gauge.short, `SectorGap.MomentTest.marked] do
+    unless sums.contains n do refuse s!"missing signed moment measurement {n}"
+  for n in [`SectorGap.MomentTest.Moments, `SectorGap.inserted,
+      `SectorGap.partition] do
+    if sums.contains n then refuse s!"signed moment test assumes {n}"
+  let momentTarget := `SectorGap.conditional_of_moments
+  let some appM := s.info[momentTarget]? | refuse s!"no {momentTarget}"
+  unless (appM matches .thmInfo _) && appM.type == mkConst `SectorGap.MomentClaim &&
+      appM.levelParams.isEmpty && s.origin[momentTarget]? == some app && extra.contains momentTarget do
+    refuse "wrong moment application or missing kernel replay root"
+  let dataM ← closure s.info [`SectorGap.FromMoments.Inputs]
+  for n in [`SectorGap.DiskTail.Law.raw, `SectorGap.DiskTail.Law.length,
+      `SectorGap.DiskGauge.spin, `SectorGap.DiskGauge.flux, `SectorGap.DiskGauge.scale,
+      `SectorGap.EnergyGrid.residual, `SectorGap.EnergyGrid.chord, `SectorGap.FromMoments.readCell,
+      `SectorGap.FromMoments.Anchor, `SectorGap.FromMoments.Small, `SectorGap.FromMoments.Bound] do
+    unless dataM.contains n do refuse s!"missing family measurement {n}"
+  for n in [`LatticeDag.Energy.Disk, `LatticeDag.Energy.zA, `LatticeDag.Energy.zP,
+      `LatticeDag.Energy.LimitsAt, `LatticeDag.Energy.energy, `LatticeDag.Energy.FamilyEstimates,
+      `SectorGap.DiskTail.Law.exactValue, `SectorGap.EnergyGrid.sample, `SectorGap.EnergyGrid.Local,
+      `SectorGap.Outcome, `SectorGap.PhysicalTarget] do
+    if dataM.contains n then refuse s!"moment data assume {n}"
+  let moments ← closure s.info [momentTarget]
+  for n in [target, `SectorGap.same_blueprint, `SectorGap.same_words, `SectorGap.MomentTest.single_iff,
+      `SectorGap.DiskTail.uniform, `SectorGap.DiskTail.Law.certified,
+      `SectorGap.DiskGauge.spin_range, `SectorGap.Gauge.narrow, `SectorGap.DiskGauge.spin_eq,
+      `SectorGap.DiskGauge.flux_eq, `SectorGap.FromMoments.anchor_iff,
+      `SectorGap.FromMoments.bound_iff, `SectorGap.FromMoments.small_iff,
+      `SectorGap.FromMoments.difference, `SectorGap.FromMoments.statistic,
+      `SectorGap.FromMoments.grid_iff] do
+    unless moments.contains n do refuse s!"missing moment proof component {n}"
+  IO.println s!"moment application: {dataM.size} family input constants, {sums.size} signed test constants"
+  let everyTarget := `SectorGap.conditional_for_all
+  let some everyApp := s.info[everyTarget]? | refuse s!"no {everyTarget}"
+  unless (everyApp matches .thmInfo _) && everyApp.type == mkConst `SectorGap.EveryClaim &&
+      everyApp.levelParams.isEmpty && s.origin[everyTarget]? == some app && extra.contains everyTarget do
+    refuse "wrong simultaneous application or missing kernel replay root"
+  let prices ← closure s.info [everyTarget]
+  for n in [momentTarget, `SectorGap.Subtraction.simultaneous,
+      `SectorGap.Subtraction.Ordinary.close, `SectorGap.Subtraction.Ordinary.one_side,
+      `SectorGap.Subtraction.Close.on_selection, `SectorGap.Multiplier.change,
+      `SectorGap.Multiplier.extend, `SectorGap.Multiplier.eighth, `SectorGap.Multiplier.control,
+      `SectorGap.Multiplier.peel_one, `Recon.Moment.harnack, `Recon.Moment.factorization] do
+    unless prices.contains n do refuse s!"missing scalar comparison {n}"
+  let ordinary ← closure s.info [`SectorGap.Subtraction.Ordinary]
+  for n in [`LatticeDag.Energy.PartitionBound, `LatticeDag.Energy.PartitionSize,
+      `LatticeDag.Energy.SmallBoxes, `LatticeDag.Energy.LimitsAt, `SectorGap.EnergyGrid.Tests,
+      `LatticeDag.BoundsSplit.VacuumLower, `SectorGap.Subtraction.Close] do
+    if ordinary.contains n then refuse s!"ordinary comparison assumes {n}"
+  let transfer ← closure s.info [`SectorGap.Subtraction.inputs_iff]
+  for n in [`SectorGap.Subtraction.Close.move, `SectorGap.Subtraction.Close.growth,
+      `SectorGap.Subtraction.Close.sign, `SectorGap.Subtraction.Close.twist,
+      `SectorGap.Subtraction.Close.small, `SectorGap.Subtraction.Ordinary.close] do
+    unless transfer.contains n do refuse s!"missing change of subtraction {n}"
+  IO.println s!"simultaneous lower bound: {ordinary.size} ordinary reading constants"
+  checkNewFamilies s extra everyTarget
+
+def main (args : List String) : IO UInt32 := do
+  let stage :: apart :: list :: reports :: folded :: individual :: core :: libraries := args | refuse "wrong arguments"
+  let modules ← IO.FS.lines list
+  let verified := modules.foldl (fun s l => s.insert l.toName) ({} : NameSet)
+  let extra := (← IO.FS.lines reports).toList.map String.toName
+  let path (m : Name) : IO FilePath := do
+    let file (d : String) := modToFilePath d m "olean"
+    if m == `SectorGap.Contract then return file apart
+    if verified.contains m then return file stage
+    if coreTops.contains m.getRoot then return file core
+    unless libraryTops.contains m.getRoot do refuse s!"module {m} is not in the verified list"
+    for d in libraries do if ← (file d).pathExists then return file d
+    refuse s!"no object of {m}"
+  let ((), s) ← (load path app).run {}
+  -- The aggregate diagnostic is separate from the application's
+  -- direct closure. The raw loader and the closed axiom allowlist are
+  -- identical. No proof is replaced by a certificate from this pass.
+  let deferred := (← IO.FS.lines folded).toList.map String.toName
+  let requests := (← IO.FS.lines individual).toList.map String.toName
+  unless requests.isEmpty && deferred.isEmpty do
+    let ((), audit) ← (do
+      for m in modules do load path m.toName).run s
+    individualReports audit requests
+    let names ← closure audit.info deferred
+    let mut seen := #[]
+    for (n, c) in names.toList do
+      if c matches .axiomInfo _ then
+        unless allowed.contains n && (audit.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false do
+          refuse s!"deferred report uses axiom {n}"
+        seen := seen.push n
+    IO.println s!"aggregate reports: {deferred.length} named constants, {names.size} in closure, axioms {seen.qsort Name.lt}"
+    (← IO.getStdout).flush
+
+  let isCore (n : Name) := (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false
+  let some root := s.info[contract]? | refuse s!"no {contract}"
+  unless (root matches .defnInfo _) && root.type == mkSort .zero && root.levelParams.isEmpty &&
+      s.origin[contract]? == some `SectorGap.Contract do refuse "wrong contract"
+  let some thm := s.info[target]? | refuse s!"no {target}"
+  unless (thm matches .thmInfo _) && thm.levelParams.isEmpty && thm.type == mkConst contract &&
+      s.origin[target]? == some app do
+    refuse s!"wrong type or origin of {target}, read {thm.type}"
+  let base ← closure s.info literals
+  for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
+  -- Separate the lattice test from the reconstructed quantities it supplies.
+  checkDirect s
+  checkCurrents s extra
+  checkCharges s extra
+  checkMoments s extra
+  checkCutoffs s extra
+  checkOrdinary s extra
+  checkCorrection s extra
+  checkGrouped s extra
+  checkJets s extra
+  checkMixed s extra
+  checkDipoles s extra
+  checkPairs s extra
+  checkWindows s extra
+  checkProjected s extra
+  let all ← closure s.info (target :: (literals ++ extra))
+  let mut axioms := #[]
+  for (n, c) in all.toList do
+    if c.isUnsafe || c.isPartial then refuse s!"unsafe or partial constant {n}"
+    if native.contains n then refuse s!"{n} makes the kernel run compiled code"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && isCore n do refuse s!"axiom {n}"
+      axioms := axioms.push n
+  IO.println s!"replay: {(s.modules.toList.filter verified.contains).length} project modules, {s.modules.size} in all, {all.size} constants including auxiliary proofs"
+  (← IO.getStdout).flush
+  let env ← KReplay.replay base (← mkEmptyEnvironment 0).toKernelEnv
+  let env ← KReplay.replay (all.filter fun n _ => !base.contains n) env
+  for (n, c) in all.toList do
+    unless (env.find? n).any (agree c) do refuse s!"the kernel did not accept {n} as it stands"
+  IO.println s!"replay: the kernel accepts {target} : {contract}, axioms {axioms.qsort Name.lt}"
+  return 0
