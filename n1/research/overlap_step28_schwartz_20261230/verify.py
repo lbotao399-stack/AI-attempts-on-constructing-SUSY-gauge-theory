@@ -297,6 +297,7 @@ INPUTS = (
     "ChargeLimit.Heat.Assembly.Fit",
     "ChargeLimit.Heat.Assembly.Inputs",
     "ChargeLimit.Heat.Assembly.TrialChecks",
+    "ChargeLimit.Contact.Rule",
 )
 
 

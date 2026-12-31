@@ -730,6 +730,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Assembly.TrialChecks.realized_ae
 #check ChargeLimit.Heat.Assembly.TrialChecks.realize
 #check ChargeLimit.Heat.Assembly.TrialChecks.construct
+#check ChargeLimit.Contact.average_fiber
+#check ChargeLimit.Contact.Rule.unique
+#check ChargeLimit.Contact.wick_add
+#check ChargeLimit.Contact.wick_pair
+#check ChargeLimit.Contact.transport
+#check ChargeLimit.Contact.rotate_apply
+#check ChargeLimit.Contact.rotate_four
+#check ChargeLimit.Contact.anomalous
+#check ChargeLimit.Contact.integral_invariant
+#check ChargeLimit.Contact.complete_fold
+#check ChargeLimit.Contact.words_integrable
+#check ChargeLimit.Contact.ordered
+#check ChargeLimit.Contact.selection
+#check ChargeLimit.Contact.hierarchy_invariant
+#check ChargeLimit.Contact.axial_pair
+#check ChargeLimit.Contact.local_energy
+#check ChargeLimit.Contact.density_continuous
+#check ChargeLimit.Contact.coincident_eq
+#check ChargeLimit.Contact.measured_pos
+#check ChargeLimit.Contact.measured_le
+#check ChargeLimit.Contact.diagonal_formula
+#check ChargeLimit.Contact.literal_positive
+#check ChargeLimit.Contact.distinct_extensions
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1443,6 +1466,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Assembly.TrialChecks.realized_ae
 #print axioms ChargeLimit.Heat.Assembly.TrialChecks.realize
 #print axioms ChargeLimit.Heat.Assembly.TrialChecks.construct
+#print axioms ChargeLimit.Contact.average_fiber
+#print axioms ChargeLimit.Contact.Rule.unique
+#print axioms ChargeLimit.Contact.wick_add
+#print axioms ChargeLimit.Contact.wick_pair
+#print axioms ChargeLimit.Contact.transport
+#print axioms ChargeLimit.Contact.rotate_apply
+#print axioms ChargeLimit.Contact.rotate_four
+#print axioms ChargeLimit.Contact.anomalous
+#print axioms ChargeLimit.Contact.integral_invariant
+#print axioms ChargeLimit.Contact.complete_fold
+#print axioms ChargeLimit.Contact.words_integrable
+#print axioms ChargeLimit.Contact.ordered
+#print axioms ChargeLimit.Contact.selection
+#print axioms ChargeLimit.Contact.hierarchy_invariant
+#print axioms ChargeLimit.Contact.axial_pair
+#print axioms ChargeLimit.Contact.local_energy
+#print axioms ChargeLimit.Contact.density_continuous
+#print axioms ChargeLimit.Contact.coincident_eq
+#print axioms ChargeLimit.Contact.measured_pos
+#print axioms ChargeLimit.Contact.measured_le
+#print axioms ChargeLimit.Contact.diagonal_formula
+#print axioms ChargeLimit.Contact.literal_positive
+#print axioms ChargeLimit.Contact.distinct_extensions
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1768,5 +1814,6 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Assembly.Fit true
   checkInput env `ChargeLimit.Heat.Assembly.Inputs true
   checkInput env `ChargeLimit.Heat.Assembly.TrialChecks true
+  checkInput env `ChargeLimit.Contact.Rule true
 
 end ChargeLimitAudit
