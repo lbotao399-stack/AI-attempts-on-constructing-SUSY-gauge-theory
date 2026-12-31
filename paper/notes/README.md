@@ -82,3 +82,8 @@ The [two-page proof](vacuum-selection.tex) presents the fixed-family local stres
 ## Actual Gaussian free reference
 
 The [two-page proof](free-Gaussian-reference.tex) constructs the literal separated Gaussian functional from the full-symbol kernel, physical Fourier-Laplace modes, finite OS Fock Gram, weighted heat and unique vacuum, and the detecting zero-integral test. Compile with [the wrapper](free-Gaussian-reference-check.tex). The concrete source and isolated native certificates appear in [#2266](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2266). The complete native registration remains in progress.
+
+
+## Actual low generators and the selected charge graph
+
+The [two-page proof](low-generation.tex) gives the one-root tuning and norm approximations for all weight-three and weight-four fields, then the exact target charge normalization and domain receiver. The low generation and form-level receiver have independent source acceptance. The cyclicity assertion uses the named cubic and higher generation inputs, and the closed-charge construction uses the common reducing sector and field dictionary. Compile with [the wrapper](low-generation-check.tex); see [#2267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2267). The final combined high source is still being checked.
