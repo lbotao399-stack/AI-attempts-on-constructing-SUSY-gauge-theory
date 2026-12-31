@@ -29,6 +29,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
+| `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
+| `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
 
 ## Compiling
 
@@ -166,3 +168,30 @@ The Ward identity, its covariance, the limits of the currents and their range ar
 4. From 1 to 3 the varied words have expectation zero, and `S⁰(h R)` converges between words.
 
 No estimate at large distance, no spectrum and no gap is an input. The proof uses `Euclidean`, so also the rotations of Step 17: a proof of Step 17, or of the forward cone before it, must not take a Ward identity from here.
+
+## `AverageInputs`: no input about a single sector
+
+```lean
+theorem TargetReconstruction.upperVacuum : UpperVacuum
+theorem TargetReconstruction.interactionFromAverage : InteractionFromAverage
+theorem TargetReconstruction.interactionFromPair : InteractionFromPair
+theorem TargetReconstruction.superYangMills_of_averageInputs (X : AverageInputs) : Paper.SuperYangMills
+```
+
+`AverageInputs` is `FluxInputs` with two other conditions. It has no proof here, so `superYangMills_of_averageInputs` is conditional like `superYangMills_of_inputs`. In the table of `Root` the rows `charges` and `interaction` become
+
+| Field of `AverageInputs` | Step | In the paper |
+|---|---|---|
+| `flux.flux`: as in `FluxInputs` | 27(a) | yes |
+| `flux.vacuum`: the vacuum energy density is **at most** zero | 30(a) | yes |
+| `interaction.bilinear`: for one pair of test functions at opposite times that shrink to a point, the two-point function of the gluino bilinears times `r^(-2) log² r` has a limit `c ≠ 0`, and the correlation of the doubled word has at most the limit `‖c‖²` | 22(i) | open |
+| `interaction.wick`: the four-point function of some gluino fields does not tend to the sum over pairings of the limits of the two-point functions, with the same condition on the doubled words | 22(ii) | open |
+
+All clauses are about the correlations of the average.
+
+1. In each sector the vector of a word at negative times has the value of the word as its product with the vacuum and the value of the doubled word as its squared norm. So the square of the value in the sector is at most the value of the doubled word.
+2. The mean of the values over the sectors tends to `a`, and the mean of their squares is at most `‖a‖² + ε`. So the values tend to `a` in the mean square, and along a subsequence in almost every sector. The same limits hold in almost every sector.
+3. In a sector the product of the two one-point functions is `O(r^6 log² r)`, so the limit of the bilinears is that of the connected two-point function. The rule of the pairings fails for four components.
+4. One pair with a logarithm excludes every power law `s^d`. For `d > 2` the rescaled two-point function of this pair diverges. For `d ≤ 2` it tends to zero; since the functions of the pair are reflections of each other and have a nonzero integral, positivity and scaling make the limit zero for all pairs, which the power law excludes.
+
+The vacuum value of the flux is a norm divided by a volume, so it is never negative; hence `≤ 0` is enough.
