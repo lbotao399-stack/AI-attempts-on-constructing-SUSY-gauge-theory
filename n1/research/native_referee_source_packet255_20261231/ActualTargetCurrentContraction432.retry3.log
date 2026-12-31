@@ -1,0 +1,4 @@
+'ActualTargetCurrentContraction.eps_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTargetCurrentContraction.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTargetCurrentContraction.reflection_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualTargetCurrentContraction.mixed_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
