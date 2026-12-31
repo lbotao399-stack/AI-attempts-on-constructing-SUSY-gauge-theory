@@ -1,0 +1,30 @@
+# Actual bare projection exact weighted label and full positive countable root row — core-only source intake
+
+Frozen 2026-12-31 17:31 UTC. Eight source-only files (seven native drafts + one exact crosswalk), independent narrow B1/Cold2 mathematical acceptance of label weight, finite power rows/columns, fixed genuine route prices, countable actual root series and cap. Do not import the full parallel path-bank definitions into this Author core-split DAG. No native Lean replay, score or physical hIso closure.
+
+## Exact SHA-256
+- `Step05-ActualBareHybridProjectionWeightRebind432-source-draft-dec31.lean` — 027299326d3773f5f15f85dc6a9bc420f0996d0732d26a31aa3387b0bffbf3b0
+- `Step05-ActualBarePowerLabelRowCol432-source-draft-dec31.lean` — 87caa917dda1c3c1e65a8c0e625e5add62a4a76a29163081ed36aaf93a335219
+- `Step05-ActualBareProjectionFixedPriceSummable432-source-draft-dec31.lean` — 3b45a24c14c7cb7ec2c232bee1699e82a7e723396b9f8a33f0e3a5f30ea36177
+- `Step05-ActualBareProjectionRootedLabelSummable432-source-draft-dec31.lean` — 27895824505579a54d6d11884e3a9d6c731d9702dac31314730edf1bd615d2d5
+- `Step05-ActualBareProjectionBankRootedSummable432-source-draft-dec31.lean` — 8874cdbcc0b10728875e60df8b893fea7b3fb03761679cd12fa3525ec315ca6f
+- `Step05-ActualBareProjectionCoreRateSummable432-source-draft-dec31.lean` — a0720f7b32a948d4c7ec434536089786f47b225142e70aa3cc14a2fc2fac2f09
+- `Step05-ActualBareProjectionRootedTsumCap432-source-draft-dec31.lean` — 1b5254920ec385af749023e7f57075a02d3535a486a10816a9aa2bb0990d61b4
+- `Step05-actual-bare-hybrid-projection-label-read-weight-crosswalk-dec31.md` — 1e05b4ae65cf52c1d5327baf63cd4542ad4faf1a57b12fb55626b993ee414e69
+
+## Core-only import chain and exact source pins
+Canonical names remove the hyphen after Step05 and `-source-draft-dec31` suffix.
+- `ActualBareHybridProjectionWeightRebind432` imports only Author `ActualBareHybridProjectionLabelRebind432` (exact SHA a70973d8febdeb555c0f6b048651996df9c7df3bd34aac41723f7c4f6d953b4d). Existing `ActualBareHybridPowerLabelRebind432` SHA047dea2f92d2f09e7d693567b9bc88901f54c528020b17c4df4b98c838dcb50c, `ActualBareHybridProjectionDecoratedRoot432` SHA5e0a14b9a291dccdcc20bba7de984c2e7cdaab0aae246585574b6f8fb530621b already define exact actual coefficient/read and true projected MID root. Their own `ActualBarePhysicalBlockBankCore432` includes the actual path bank. NEVER also import `ActualOccupiedFirstBareColourBank432` or the full parallel `ActualOccupiedCountableColourPath432` into this same DAG; it would declare the same constants. Earlier versions that inadvertently imported the full color helper superseded.
+- `ActualBarePowerLabelRowCol432` imports WeightRebind. Local exact `actualBareEncoderSpinBlock432` is the literal 3×3 spin-site read, definitionally equal to the earlier full-bank block helper without importing it.
+- `ActualBareProjectionFixedPriceSummable432` imports PowerLabelRowCol; `ActualBareProjectionRootedLabelSummable432` imports FixedPriceSummable; `ActualBareProjectionBankRootedSummable432` imports RootedLabelSummable.
+- `ActualBareProjectionCoreRateSummable432` imports BankRootedSummable with original `ActualBareWilsonGroupedSignRowTail432` and `OriginalActualNativeAdjointPathLipschitz851`. It proves actual H,T finite support row and true D strict full color base q≤1/4 at actual rate a·stride≤original full-hull rate. No new row assumption for actual source.
+- `ActualBareProjectionRootedTsumCap432` imports CoreRateSummable. Final source fixes exact Mathlib `Summable.sigma` and `tsum_mul_left` names; native tactic proof still to replay.
+
+## Mathematical scope
+True actual original bare projection label identity has weight1 and coefficient 1/2 times identity predicate. Each nonidentity genuine key H,D^n,T^r (r<k_B) retains every ordered spin-site intermediate, terminal Unit labels, true full physical read hull and numerical color matrix. Weight exactly (omega_Homega_D^nomega_T^r) with literal full hull, independent of U/V at fixed original a,stride. Its coefficient is c_{nk_B+r}/32 times full color product, and (|c|le1). Finite power positive row/column ≤p^n from actual primitive row/col p. Fixed n,r genuine route sum ≤H·q^n·T^r/32. The exact dependent outer n, finite r/route roster equiv to genuine original nonidentity rooted path keys, then existing coefficient/read/weight encoder transfers to **actual countable physical bank**. Its positive full rooted row is Summable and bounded by (1/2+(H/32)sum_{r<k_B}T^r/(1-q)). No inference from a cancelled signed matrix and no volume/multiplicity loss.
+
+Core actual full-color H/T finite row uses original strict propagation and uniform entry bounds 13 for H and 2 for T; D uses original exact uniform entry cap 8ρ^k at radius2k, color block op≤24ρ^k, four spin endpoints per site giving exact same 96=12×8 base count, full hull exp≤2 at admissible a·stride. This provides q≤1/4 on all actual unitary arrays, including offcap intermediate region hybrids. The actual derivative/Δ root conductance numerical series builds on this (separate file). Actual complete physical readMap expands to original hard-fine halves and repair/owner/negative tests, not new physical sources. Fixed genuine stage/rate only; for torus winding where true short lift may not exist, original separate actual cover support condition required. Native source replay, actual selected measured ε_R, hIso and Step05 remain separate.
+
+## Independent receipts
+B1 FINAL NARROW ACCEPT core-only chain exact weight, finite row/col, fixed price, Summable and TsumCap final mathematics. Same actual full hull strict q and physical scale, identity 1/2, binomial1/32, exact finite r sum; no native replay.
+Cold2 FINAL NARROW ACCEPT exact original coefficient/read/weight label grammar and complete actual nonidentity→Unit-inclusive rooted positive series; current core-only BankRootedSummable SHA8874cdb… read directly and confirmed. Single-link conductance weighted price also accepted separately with true full hull/read support, same physical region/AP and q strict, CΣ actual measured ε. No native replay or whole hIso.
