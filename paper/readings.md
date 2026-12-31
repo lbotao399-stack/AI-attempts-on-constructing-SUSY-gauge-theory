@@ -12,6 +12,8 @@ sharp law gives this event probability one. Its smooth probability
 tends to zero on the mesh below. Even the weight obtained after
 integrating out the other links has a divergent normalized second
 moment. This does not decide convergence of a fixed physical word.
+For a [test with a mass in the inverse](valence.md), a common
+limit follows directly from the plaquette bounds.
 
 ## Which links can be integrated out?
 

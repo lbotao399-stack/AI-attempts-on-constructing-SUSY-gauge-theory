@@ -4,7 +4,9 @@
 
 Why can a massless gluino have a local lattice operator? The spectral gap needed
 to define its sign function belongs to the **Wilson kernel**. The resulting
-massless **overlap operator** may have zero modes.
+massless **overlap operator** may have [exact zero modes](flat-modes.md).
+[Counting small modes](low-modes.md) uses the same Wilson square,
+keeping the error at the site where it occurs.
 
 This is the two-spacing regulator of [Steps 1–4](claims.json). The gauge field
 has $2N$ sites per axis and spacing $a/2$. The gluino has $N$ sites per axis

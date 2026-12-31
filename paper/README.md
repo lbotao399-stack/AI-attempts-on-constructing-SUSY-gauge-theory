@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-[Current score](STATUS.md) · [Article](main.pdf) · [Wilson sign correction](occupied.md) · [Longer derivations](details.pdf) · [Source map](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
+[Current score](STATUS.md) · [Article](main.pdf) · [Wilson sign correction](occupied.md) · [Longer derivations](details.pdf) · [Check each step](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
 
 **What could a referee check today?** The proof receipt covers Steps
 01–04, 06, 07, 11 and 24. [Two kernels](verification.md) checked
@@ -17,7 +17,12 @@ coupling](gauge-weights.md) matches the quadratic gauge terms. The
 zero in the smooth theory under the stated scaling. Even after
 [keeping just the matrices used by the fields](readings.md), the
 normalized second moment of the change of weight diverges. The
-comparison for a fixed number of physical fields remains open.
+[fraction of small singular values](low-modes.md) goes to zero in
+both limits as the threshold vanishes. The [measured inverses](valence.md#all-displacements-at-once)
+have a common limit in mean square summed over displacements. For
+the [physical massless pair](susceptibility.md) this gives a lower
+bound on the susceptibility. The matching upper bound and the comparison
+at fixed physical distances remain open.
 
 Read the [article source](main.tex) with the [supplement source](details.tex).
 For a blind reading give the reviewer just the article PDF and
@@ -51,6 +56,8 @@ same two-link hops and positive Berezin exponent as the article.
    subtraction of six and check a coincident product in [Step 11](reviews/b3112c580-step11.md).
    The [left-right bilinear pair](chiral-weights.md) has a strictly
    positive expectation for any two sites, even at coincidence.
+   [Sum over the second site](susceptibility.md) to see why a singular
+   field can contribute to the numerator after its vacuum has vanished.
 4. [Check the index](index-four.md) and the [one-plane twist](twist.md).
    The same [plaquette cap](reviews/common-cap.md) $2^{-30}$ works
    for both and for the two centered estimates below. The overlap
@@ -197,6 +204,7 @@ python3 -I -B paper/check_finite.py  # exact examples, using SymPy from requirem
 python3 -I -B paper/check_frames.py  # phase, moving planes and local frame tests
 python3 -I -B paper/check_chiral.py  # subset signs, masses and zero modes
 python3 -I -B paper/check_conditional.py  # cell gauge, derivatives and constants
+python3 -I -B paper/check_low_modes.py  # curvature, walks, zero modes and a chiral trace
 python3 -I -B paper/check_large.py   # tree variables, free phases and interpolation
 python3 -I -B paper/check_fock.py    # projection and finite-time coefficients
 python3 -I -B paper/check_reflection.py  # crossing channels and scalar obstruction
@@ -204,6 +212,7 @@ python3 -I -B paper/check_auxiliary.py  # pair coefficients, mixed determinant a
 python3 -I -B paper/check_holonomy.py  # exact negative direction at period four
 python3 -I -B paper/check_screening.py  # spin trace and longitudinal cancellation
 python3 -I -B paper/check_transfer.py  # finite November identities
+python3 -I -B paper/check_map.py     # article lines, theorem links and receipt for all 30 steps
 python3 -I -B paper/check_read.py    # article, table, prompts and grading record
 python3 -I paper/score.py          # recompute STATUS.md and the article table
 python3 -I paper/score.py --check  # fail if they are stale

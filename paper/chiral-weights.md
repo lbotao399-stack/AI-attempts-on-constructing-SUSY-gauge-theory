@@ -236,7 +236,9 @@ $$
 [Opposite](../formal/overlay/Paper/Opposite.lean) and
 [TwoPoint](../formal/overlay/Paper/TwoPoint.lean) check this expression.
 Only the formula using $K$ requires an inverse. At a singular field
-the undivided coefficient retains its sign.
+the undivided coefficient retains its sign. [Summing over the two
+sites](susceptibility.md) gives a lower bound for the susceptibility
+that survives the limit of small coupling.
 
 For an exact example take the [flat family](flat-modes.md#rate-on-the-flat-family)
 at $N=1$ and move only the fourth angle by $t$, with $u=\tan t$.

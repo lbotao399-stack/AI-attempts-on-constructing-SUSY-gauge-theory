@@ -45,6 +45,12 @@ the equal-chirality quadratic coefficient from the weight, and from its
 interaction when a logarithm exists. The [all-period proof](../paper/index-four.md)
 uses a different construction and the explicit cap $2^{-30}$.
 
+For [small singular values](../paper/low-modes.md), start with
+[the two pointwise bounds](overlay/Paper/LowModes.lean) and the
+[trace of the massive inverse square](overlay/Paper/Valence.lean).
+The mass enters the observable only. [The common free limit](../paper/valence.md)
+uses a separate written argument.
+
 ## The target
 
 `Paper.SuperYangMills` in [`Target.lean`](overlay/Paper/Target.lean) states the

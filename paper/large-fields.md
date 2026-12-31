@@ -324,7 +324,9 @@ $$
 \end{aligned}
 $$
 
-The second inequality uses Jensen's inequality, or applies $e^x\ge1+x$
+The second inequality controls the curvature term in the
+[small-mode count](low-modes.md#the-sharp-and-smooth-laws).
+It follows from Jensen's inequality, or directly by applying $e^x\ge1+x$
 to the exponent minus its expectation. Translations by two fine lattice
 units in any direction permute the matter sites. Moving the antiperiodic
 cut is conjugation by a diagonal matrix of signs. The induced change of

@@ -232,6 +232,44 @@ SUPPLEMENT = {
                  "Readings.smooth_lift_limit Readings.projected_separation"),
     "SecondMoment": ("Readings.scalar_expectation Readings.square_cost Readings.projected_square "
                      "Readings.second_moment_diverges"),
+    "WilsonComparison": ("LowModes.squares LowModes.positive_part LowModes.positive_bounds "
+                         "LowModes.polar_id LowModes.laplacian LowModes.overlap_normal "
+                         "LowModes.wilson_comparison LowModes.lattice_comparison"),
+    "HeatLayers": ("LowModes.layers LowModes.short_heat LowModes.row_bound LowModes.column_norm "
+                   "LowModes.column_count LowModes.row_add LowModes.high_part LowModes.low_part "
+                   "LowModes.count"),
+    "SingularCount": ("LowModes.normalize LowModes.gram_factor LowModes.count_subspace "
+                      "LowModes.form_diagonal LowModes.compress LowModes.embed "
+                      "LowModes.small_singular_values"),
+    "PeriodicHeat": ("LowModes.gaussian_sum LowModes.cosine_bound LowModes.cosine_char "
+                     "LowModes.circle_heat LowModes.exp_max LowModes.heat_constant LowModes.scalar_heat "
+                     "LowModes.wave_add LowModes.wave_neg LowModes.wave_unit LowModes.wave_zero "
+                     "LowModes.wave_sum LowModes.walk_start LowModes.walk_return LowModes.wave_pair "
+                     "LowModes.walk_step"),
+    "HoppingHeat": ("LowModes.spectral_diag LowModes.exp_moments LowModes.exp_domination "
+                    "LowModes.backward LowModes.one_step LowModes.return_bound LowModes.hopping_heat "
+                    "LowModes.covariant_heat"),
+    "LatticeCount": ("LowModes.potential_nonneg LowModes.potential_small LowModes.site_sum "
+                     "LowModes.ell_const LowModes.lattice_count"),
+    "BlockRows": ("LowModes.block_star LowModes.block_mul LowModes.block_jump LowModes.rows_jump "
+                  "LowModes.rows_pos LowModes.rows_left LowModes.rows_right LowModes.RowBound.mono "
+                  "LowModes.RowBound.add LowModes.RowBound.neg LowModes.RowBound.sub "
+                  "LowModes.RowBound.half LowModes.Transport.adjoint LowModes.RowBound.left "
+                  "LowModes.RowBound.right"),
+    "WilsonRemainder": ("LowModes.Transport.unitary LowModes.RowBound.reverse "
+                        "LowModes.RowBound.adjoint_left LowModes.RowBound.adjoint_right "
+                        "LowModes.RowBound.lap LowModes.RowBound.diff LowModes.RowBound.pair "
+                        "LowModes.RowBound.cross LowModes.row_remainder"),
+    "LocalWilson": ("LowModes.order_form LowModes.block_form LowModes.potential_form "
+                    "LowModes.two_blocks LowModes.block_majorant LowModes.local_wilson "
+                    "LowModes.shift_transport LowModes.gamma_transport LowModes.shift_rows "
+                    "LowModes.lattice_remainder"),
+    "LowModes": ("LowModes.parity LowModes.tile_injective LowModes.tile_sum LowModes.tile_cost "
+                 "LowModes.tile_total LowModes.from_squares LowModes.curvature_count "
+                 "LowModes.smooth_count LowModes.sharp_count"),
+    "Valence": ("LowModes.tail_layers LowModes.inverse_tail LowModes.inverse_sum LowModes.inverse_trace "
+                "LowModes.massive_square LowModes.overlap_interval LowModes.trace_control "
+                "LowModes.smooth_trace LowModes.sharp_trace"),
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
     "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",

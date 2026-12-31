@@ -5,7 +5,7 @@ The goal is to remove the lattice cutoff, take the infinite-volume limit and
 construct the interacting theory with four real supercharges.
 
 **The construction is open.** [Eight of thirty steps have Lean proofs](paper/STATUS.md).
-[Article](paper/main.pdf) · [Correction to the Wilson sign](paper/occupied.md) · [Inspect the target](formal/overlay/Paper/Target.lean) · [Reproduce the checks in two kernels](paper/verification.md)
+[Article](paper/main.pdf) · [Check each step](paper/SOURCE-MAP.md) · [Correction to the Wilson sign](paper/occupied.md) · [Inspect the target](formal/overlay/Paper/Target.lean) · [Reproduce the checks in two kernels](paper/verification.md)
 
 ## Check the argument
 
@@ -13,7 +13,7 @@ construct the interacting theory with four real supercharges.
 |---|---|
 | Which November arguments survive? | [Chiral SU(5) and its change of representation](paper/november.md) · [Six-flavor QCD and the failure of its mass fit for one gluino](paper/qcd.md) |
 | Why is a massless operator local? | [The Wilson gap](paper/regulator.md) · [Bounds under link variations](paper/locality.md) |
-| Can one integrate through a fermion zero mode? | [Ordered insertions](paper/sources.md) · [Why division must wait](paper/flat-modes.md) |
+| Can one integrate through a fermion zero mode? | [Ordered insertions](paper/sources.md) · [Why division must wait](paper/flat-modes.md) · [How many modes can be small?](paper/low-modes.md) |
 | Why is the mass term excluded? | [The index modulo four](paper/index-four.md) · [The subtracted bilinear](paper/sources.md#which-bilinear-is-odd) |
 | Is the finite theory reflection positive? | [A negative link-polynomial test](paper/reflection-test.md) · [The weaker continuum question](paper/reflection.md#inputs-still-needed-in-step-5) |
 | What does one block step control? | [Two quadratic integrals](paper/quadratic.md) · [Local large plaquettes](paper/conditional.md) · [The bare gluino loop](paper/screening.md) · [Why the gauge cutoffs still differ](paper/support.md) |

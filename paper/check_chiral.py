@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact exterior products and determinants for chiral-weights.md and flat-modes.md."""
 from itertools import combinations, product
+from math import prod
 from pathlib import Path
 import sys
 
@@ -66,11 +67,26 @@ def check(D, colors, name):
     pair_test = multiply(field(True), field(False))
     value = evaluate(pair_test)
     assert value == 4*sum(coeff[j, colors+k] for j, k in product(range(colors), repeat=2))
+    ml, mr = sp.symbols("ml mr")
+    two_masses = sum(v*prod(ml if i < colors else mr for i in s) for s, v in coeff.items())
+    assert value == 4*two_masses.diff(ml, mr).subs({ml: 0, mr: 0})
     for m0 in (0, sp.Rational(1, 3), 1, 2):
         assert 0 <= m0**2*value <= 4*series.subs(m, m0)
     if coeff[()]:
         K = D.inv()-I
         assert K.H == -K and K*grade == -grade*K
+        Q = (K.H*K).expand()
+        assert value == coeff[()]*Q.trace() and (D.H*D).inv().expand() == I+Q
+        plus, minus = (I+grade)/2, (I-grade)/2
+        for m0 in (sp.Rational(1, 8), sp.Rational(2, 3)):
+            inv = (m0*I+(1-m0)*D).inv()
+            R = (I+m0**2*Q).inv()
+            assert (plus*inv*minus/(1-m0)).expand() == (plus*K*R*minus).expand()
+            assert ((inv.H*inv-I)/(1-m0**2)).expand() == (Q*R).expand()
+            A = plus*(K-inv/(1-m0))*minus
+            error = 2*(A.H*A).trace().expand()
+            assert error == (Q*(I-R)**2).trace().expand()
+            assert 0 <= error <= (Q*(I-R)).trace().expand()
         for j, k in product(range(colors), repeat=2):
             B = K.extract([j, colors+j], [2*colors+k, 3*colors+k])
             z, w = B[0, :]
@@ -115,6 +131,9 @@ def mixed():
     K = O.row_join(B).col_join((-B.H).row_join(O))
     check((sp.eye(8)+K).inv(), 2, "mixed colors")
     check(sp.diag(0, 1, 0, 1, 1, 1, 1, 1), 2, "one left zero pair")
+    # A matrix example, without asserting a lattice lift or positive measure.
+    vac, pair, _ = check(sp.diag(0, 1, 0, 1, 0, 1, 0, 1), 2, "balanced zeros")
+    assert vac == 0 and pair == 4
 
 
 if __name__ == "__main__":

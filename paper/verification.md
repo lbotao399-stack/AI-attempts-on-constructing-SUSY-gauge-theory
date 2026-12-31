@@ -76,6 +76,14 @@ a uniform square-integrability estimate for the normalized weight
 when the inverse coupling also tends to infinity. None of these
 tests establishes the limit of a fixed physical correlation.
 
+For the [small singular values](low-modes.md#what-is-proved-in-lean),
+**smooth_count** and **sharp_count** use the actual fine plaquettes,
+seams and twelve spin-color components. The [trace bound](valence.md)
+checks the inverse at nonzero mass and keeps the gluino vacuum massless.
+The gauge expectation, the [summed mean-square limit](valence.md#all-displacements-at-once)
+and the [massless susceptibility bound](susceptibility.md) use additional
+written estimates. They do not supply Step 14.
+
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
 members of a mutual inductive definition and rejects unsafe or partial
@@ -93,23 +101,23 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 679 + 1 = 703 |
-| Declarations replayed from an empty Lean environment | 84,002 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,786 |
-| Project modules among them | 427 |
-| Export bytes | 818,215,615 |
-| Records accepted by con-ron in verified mode | 82,287 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 784 + 1 = 808 |
+| Declarations replayed from an empty Lean environment | 85,213 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,826 |
+| Project modules among them | 438 |
+| Export bytes | 833,896,736 |
+| Records accepted by con-ron in verified mode | 83,494 |
 
 Export SHA-256
-**b5d10e1098b33e7925a332376449ae1a2dc281ffc4e4f2f09c52cea16d116190**.
+**539d726eb0fba35b9ffba8a1748892ca8a3735273633ffa8896f60e7384714b2**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 427 project modules, 205 equal their November inputs byte for
+Of the 438 project modules, 205 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 199 have new
+**YM.CF.Cubes** to the index proof. The remaining 210 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
 
@@ -164,7 +172,7 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,766 project modules. The selected modules reach 1,358, including
+16,777 project modules. The selected modules reach 1,369, including
 imports from which no declaration is used.
 
 For the flow build, six import patches replace the blanket Mathlib

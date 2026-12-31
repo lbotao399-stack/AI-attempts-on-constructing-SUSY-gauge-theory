@@ -48,6 +48,10 @@ the signs. [FlatTransport](../formal/overlay/Paper/FlatTransport.lean)
 and [FlatKernel](../formal/overlay/Paper/FlatKernel.lean) give a second
 proof using the covariant difference estimate at zero curvature.
 
+A [bound on the fraction of small singular values](low-modes.md)
+allows this example. Eight zeros contribute $8/(12N^4)$ to that
+fraction while making any inverse of $D$ impossible.
+
 ## Which insertion survives?
 
 Put $A=C D(V_0)$, the skew matrix in the positive Berezin exponent.
