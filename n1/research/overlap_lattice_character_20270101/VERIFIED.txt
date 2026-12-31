@@ -1,0 +1,105 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+checked LatticeCharacter.Curve 5
+checked LatticeCharacter.LiftSign 2
+checked LatticeCharacter.One 2
+checked LatticeCharacter.Raw 7
+checked LatticeCharacter.Bounded 3
+checked LatticeCharacter.Orbit 2
+checked LatticeCharacter.Labels 8
+checked LatticeCharacter.Spin 4
+checked LatticeCharacter.States 4
+checked LatticeCharacter.Shears 5
+checked LatticeCharacter.Parity 2
+checked LatticeCharacter.Projection 4
+checked LatticeCharacter.Reflection 4
+checked LatticeCharacter.Clover 7
+checked LatticeCharacter.Plus 2
+checked LatticeCharacter.Norm 2
+checked LatticeCharacter.Recognize 2
+checked LatticeCharacter.Transport 4
+checked LatticeCharacter.Generate 3
+checked LatticeCharacter.Inversion 3
+checked LatticeCharacter.ParityWord 4
+checked LatticeCharacter.PhaseWord 1
+checked LatticeCharacter.Seeds 1
+checked LatticeCharacter.Mirror 2
+checked LatticeCharacter.Conjugate 4
+checked LatticeCharacter.Gluino 1
+checked LatticeCharacter.Exact 2
+checked LatticeCharacter.Test 2
+checked LatticeCharacter.PhysicalLine 4
+checked LatticeCharacter.LowPair 3
+checked LatticeCharacter.Comparison 2
+checked LatticeCharacter.Exceptional 2
+checked LatticeCharacter.TwoLines 3
+checked LatticeCharacter.Colour 3
+checked LatticeCharacter.Extend 2
+checked LatticeCharacter.Internal 2
+checked LatticeCharacter.ColourOdd 4
+checked LatticeCharacter.Descend 1
+checked LatticeCharacter.Current 2
+checked LatticeCharacter.Necessary 2
+checked LatticeCharacter.Rotation 2
+checked LatticeCharacter.Residual 2
+checked LatticeCharacter.Quotient 3
+checked LatticeCharacter.Ordered 2
+checked LatticeCharacter.ReadCurrent 2
+checked LatticeCharacter.Inputs 1
+checked LatticeCharacter.Character 2
+checked LatticeCharacter.Ordinary 1
+checked LatticeCharacter.Points 1
+checked LatticeCharacter.Selected 1
+checked LatticeCharacter.Programme 2
+checked LatticeCharacter.Existence 4
+checked LatticeCharacter.Realizations 1
+checked LatticeCharacter.Final 4
+checked LatticeCharacter.Equivalent 3
+PASS 153 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one character substitution
+leaves programme: 25 -> 25, one character substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+raw dependency check passed, 28975 constants
+clover dependency check passed, 29406 constants
+spin dependency check passed, 35419 constants
+current dependency check passed, 35914 constants
+descent dependency check passed, 52287 constants
+finite dependency check passed, 41128 constants
+projected dependency check passed, 42874 constants
+ordered dependency check passed, 43380 constants
+character dependency check passed, 52539 constants
+selected dependency check passed, 74361 constants
+nonempty dependency check passed, 63856 constants
+reverse dependency check passed, 74458 constants
+LatticeCharacter.final_of_open_character dependency check passed, 95960 constants
+LatticeCharacter.final_of_massless_character dependency check passed, 95982 constants
+LatticeCharacter.final_of_open_averaged_character dependency check passed, 96003 constants
+LatticeCharacter.final_of_massless_averaged_character dependency check passed, 96025 constants
+kernel input 153 roots, 96100 constants
+kernel accepted 153 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 55 modules with identical sources, objects and reports
