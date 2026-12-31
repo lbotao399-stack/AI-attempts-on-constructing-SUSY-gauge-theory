@@ -66,8 +66,15 @@ for every bounded measurable ordered polynomial. The
 [probability bound](support.md) uses the full smooth law including
 the gluino. The limiting test in **separating_test** depends on
 the lattice size. **on_mesh** uses the November threshold function
-with explicit growth hypotheses. These results give no convergence
-of the normalized physical sources.
+with explicit growth hypotheses.
+
+For the [ten matrices at each matter site](readings.md),
+**all_fields** proves the normalized identity after integrating
+the unused variables. **projected_separation** tests whether the
+matrices admit a sharp lift. **second_moment_diverges** excludes
+a uniform square-integrability estimate for the normalized weight
+when the inverse coupling also tends to infinity. None of these
+tests establishes the limit of a fixed physical correlation.
 
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
@@ -86,25 +93,67 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 569 + 1 = 593 |
-| Declarations replayed from an empty Lean environment | 83,799 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,775 |
-| Project modules among them | 420 |
-| Export bytes | 814,888,559 |
-| Records accepted by con-ron in verified mode | 82,086 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 679 + 1 = 703 |
+| Declarations replayed from an empty Lean environment | 84,002 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,786 |
+| Project modules among them | 427 |
+| Export bytes | 818,215,615 |
+| Records accepted by con-ron in verified mode | 82,287 |
 
 Export SHA-256
-**7a87f93705c6f19df023f333aabab1f76a5c87c9d098c9cb385ecef90780a29a**.
+**b5d10e1098b33e7925a332376449ae1a2dc281ffc4e4f2f09c52cea16d116190**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 420 project modules, 205 equal their November inputs byte for
+Of the 427 project modules, 205 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 192 have new
+**YM.CF.Cubes** to the index proof. The remaining 199 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
+
+## Where does the November argument enter each step?
+
+Of the 205 byte-identical files, **91** have a completely unchanged
+tree of project imports. The other **114** load at least one change.
+This is a property of the source tree. A theorem may use only a few
+of the imported definitions.
+
+For example, [Joint.lean](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Joint.lean#L20-L25)
+is unchanged. Its **turnX** applies **turn** at each site. The
+[change to Slow.lean](../formal/edits/YM/CF/Lattice/Slow.lean.json)
+replaces the defining action on a five-component vector by
+[the trivial action](../formal/edits/YM/CF/Matter/Rep.lean.json)
+on five auxiliary components. Hence **turnX** fixes the vector
+at every site in the adjoint construction. Its
+[Wilson pairing](../formal/edits/YM/CF/Matter/Pair.lean.json)
+is independent of this vector. Reading the original theorem name
+alone would miss the change.
+
+The [step trace](check_inputs.py) starts with each theorem's
+statement, then repeats the search with its proof included.
+For either search it follows the types and bodies of referenced
+project declarations and counts each source file once, including
+the step file. The last column counts distinct project theorems
+outside **Paper** referenced directly by a **Paper** declaration
+in the second search. It excludes Lean and Mathlib.
+
+| Step | Files reached from statement | Files including proof | Outside theorems |
+|---|---:|---:|---:|
+| [01](../formal/overlay/Paper/Step01.lean) | 1 | 1 | 0 |
+| [02](../formal/overlay/Paper/Step02.lean) | 2 | 16 | 14 |
+| [03](../formal/overlay/Paper/Step03.lean) | 11 | 48 | 37 |
+| [04](../formal/overlay/Paper/Step04.lean) | 14 | 72 | 55 |
+| [06](../formal/overlay/Paper/Step06.lean) | 42 | 47 | 33 |
+| [07](../formal/overlay/Paper/Step07.lean) | 11 | 42 | 44 |
+| [11](../formal/overlay/Paper/Step11.lean) | 29 | 73 | 46 |
+| [24](../formal/overlay/Paper/Step24.lean) | 37 | 46 | 25 |
+
+Step 2 reaches fourteen original files. Step 4 reaches 23 original
+trees, four unchanged files loading changes, three edited files,
+ten adaptations and 32 new files. The replay checks the actual
+declarations in both cases.
 
 ## The first unverified inputs
 
@@ -112,7 +161,7 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,759 project modules. The selected modules reach 1,351, including
+16,766 project modules. The selected modules reach 1,358, including
 imports from which no declaration is used.
 
 For the flow build, six import patches replace the blanket Mathlib
@@ -122,6 +171,9 @@ partially built flow.
 
 The files for Steps 08–10, 12 and 13 also avoid the positivity file.
 Their individual import graphs contain 6,323 to 6,326 project modules.
+Together they reach 6,328 files. Of these, 3,340 have original trees,
+2,735 are unchanged but load changes, 178 are edited, ten are
+adaptations, 30 retain imports alone and 35 are new.
 That observation proves no flow estimate. Their
 [bare density](../formal/overlay/Paper/Flow.lean) has a running hard
 cutoff. After [matching the fermion integrals](occupied.md), the
@@ -147,9 +199,11 @@ export THREADS=1 LEAN_NUM_THREADS=1 LEAN_ABORT_ON_PANIC=1
 sh formal/setup.sh "$work"
 export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 python3 -I -B paper/check_release.py "$work"
-python3 -I -B paper/check_imports.py "$work"
+python3 -I -B paper/check_imports.py "$work" --trace YM.CF.Lattice.Joint
 python3 -I -B paper/check_november.py "$work"
 python3 -I -B paper/check_closure.py "$work"
+python3 -I -B paper/check_inputs.py "$work" --names
+python3 -I -B paper/test_compile.py
 ```
 
 Use the [Lean 4.35.0 release](https://github.com/leanprover/lean4/releases/tag/v4.35.0)

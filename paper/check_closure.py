@@ -193,6 +193,45 @@ SUPPLEMENT = {
     "SupportLimit": ("Occupied.inverse_power Occupied.separation_bound Occupied.support_limit "
                      "Occupied.threshold_zero Occupied.on_mesh Occupied.reweighted_event "
                      "Occupied.separating_test"),
+    "Readings": ("Readings.slot_count Readings.neighbor_eq Readings.edge_injective Readings.at_edge "
+                 "Readings.at_root Readings.below_diagonal Readings.left_fill Readings.right_fill "
+                 "Readings.read_fill Readings.fill_read Readings.fill_fill Readings.on_diagonal "
+                 "Readings.above_diagonal Readings.same_links Readings.same_face Readings.same_field "
+                 "Readings.same_coefficient Readings.left_continuous Readings.right_continuous "
+                 "Readings.read_continuous Readings.fill_continuous Readings.sample_continuous "
+                 "Readings.sample_fixed Readings.fill_sample Readings.law Readings.projection "
+                 "Readings.disintegrate"),
+    "ReadWeights": ("Readings.weighted_integral Readings.marginal_measurable Readings.marginal_nonneg "
+                    "Readings.fill_integrable Readings.marginal_domination Readings.ratio_measurable "
+                    "Readings.ratio_bounds Readings.compress Readings.mask_domination "
+                    "Readings.projected_bounded Readings.projected_word Readings.projected_vacuum "
+                    "Readings.all_fields"),
+    "FibreTube": ("Readings.chord_difference Readings.chord_product Readings.chord_inverse "
+                  "Readings.chord_plaquette Readings.restore_chord Readings.restore_mask "
+                  "Readings.ball_positive Readings.ball_measurable Readings.fine_edges "
+                  "Readings.ball_mass Readings.translate_fine Readings.fibre_lower "
+                  "Readings.curvature_continuous Readings.curvature_max Readings.weight_product "
+                  "Readings.weight_upper Readings.weight_lower Readings.entropy_price "
+                  "Readings.continuous_cutoff Readings.rough_weight"),
+    "Visible": ("Readings.shifted_continuous Readings.shifted_face Readings.shifted_weight "
+                "Readings.shifted_curvature Readings.shifted_rotate Readings.rotate_root "
+                "Readings.rotate_shift Readings.rotate_products Readings.rotate_insert "
+                "Readings.rotate_preserves Readings.rotate_embedding Readings.visible_closed "
+                "Readings.patch_closed Readings.visible_face Readings.patch_visible "
+                "Readings.other_visible Readings.other_patch Readings.leaves_visible "
+                "Readings.rotate_weight"),
+    "VisibleCost": ("Readings.touches_unique Readings.outside_patch Readings.patch_energy "
+                    "Readings.faceFactor_measurable Readings.faceFactor_bound "
+                    "Readings.faceFactor_preserved Readings.faceFactor_integrable "
+                    "Readings.faceFactor_integral Readings.product_integral Readings.visibleSet_closed "
+                    "Readings.visibleSet_mem Readings.half_patches Readings.faceFactor_square "
+                    "Readings.visible_cost Readings.visible_integral Readings.fibre_visible"),
+    "Liftable": ("Readings.liftable_closed Readings.liftable_links Readings.liftable_visible "
+                 "Readings.inserted_integrable Readings.vacuum_insert Readings.vacuum_lift "
+                 "Readings.smooth_lift Readings.projected_support Readings.sharp_lift "
+                 "Readings.smooth_lift_limit Readings.projected_separation"),
+    "SecondMoment": ("Readings.scalar_expectation Readings.square_cost Readings.projected_square "
+                     "Readings.second_moment_diverges"),
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
     "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",

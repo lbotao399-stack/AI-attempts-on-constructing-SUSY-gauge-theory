@@ -14,8 +14,10 @@ and is separate from the route ledger.
 [fermion polynomials agree](occupied.md). [One shift of the inverse
 coupling](gauge-weights.md) matches the quadratic gauge terms. The
 [probability of satisfying the sharp cutoff](support.md) tends to
-zero in the smooth theory under the stated scaling. A comparison
-must keep the physical fields and the two integrated vacua.
+zero in the smooth theory under the stated scaling. Even after
+[keeping just the matrices used by the fields](readings.md), the
+normalized second moment of the change of weight diverges. The
+comparison for a fixed number of physical fields remains open.
 
 Read the [article source](main.tex) with the [supplement source](details.tex).
 For a blind reading give the reviewer just the article PDF and
@@ -106,7 +108,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 |---|---|---|
 | [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
 | [Original SU(5) Lean sources](chiral-source.md) | 2,659 distinct theorems in 167 original modules, compiled separately and replayed in both kernels | The subtraction, time selection and test space in §125 require a separate comparison with the manuscript. |
-| [(116.4)–(116.5)](gauge-weights.md) | Exact SU(2) remainder and normalized reweighting | [Full gauge laws separate](support.md). Fixed physical correlations remain open. |
+| [(116.4)–(116.5)](gauge-weights.md) | Exact SU(2) remainder and normalized reweighting | [Full laws](support.md) and [laws of the retained matrices](readings.md) separate. Fixed physical correlations remain open. |
 | [§116](november.md) | Color factors, cancellations, Wilson gap, locality, pairing | SU(2) permits a mass term by color alone. |
 | [§117, phase](frames.md) | Frame law, Pfaffian sign, symmetry and local link derivative in chiral SU(5) | Nonvanishing of the reference overlap. |
 | [Adjoint occupied state](fock.md) | Projection, ordered words at zero modes and finite-time spectrum | Uniform bounds after gauge integration. |

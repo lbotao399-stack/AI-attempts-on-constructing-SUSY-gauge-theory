@@ -148,4 +148,6 @@ Total variation in the convention $\sup_E|\mathbb P(E)-\mathbb Q(E)|$
 for two probability measures tends to one, by choosing $E=A_{t_j}$
 and using one as the upper bound. The event reads the whole lattice
 and changes with $j$. Step 14 concerns [fixed physical correlations](gauge-weights.md#the-exact-comparison-after-integration).
-Their comparison remains open.
+Their comparison remains open. The [test on the retained matrices](readings.md)
+shows why discarding the other fine links alone cannot give a
+uniform bound on the normalized second moment.

@@ -30,6 +30,10 @@ compares the two normalized integrals at fixed spacing.
 coefficients. [SupportLimit](overlay/Paper/SupportLimit.lean)
 exhibits a test of the full gauge laws whose expectations separate.
 See [the calculation](../paper/gauge-weights.md) and [its scope](../paper/support.md).
+[ReadWeights](overlay/Paper/ReadWeights.lean) integrates out all links
+other than the ten matrices per site used by the sources. The
+[remaining weight](../paper/readings.md) still has a divergent
+normalized second moment on the specified mesh.
 
 [Step 4](overlay/Paper/Step04.lean) uses a period divisible by $2B$,
 a sufficiently large $B$ and a small plaquette cap depending on $B$.
@@ -60,7 +64,8 @@ uses only Mathlib and the 60 definitions listed in the
 | `setup.sh` | installs the pinned Lean and assembles the project in one command |
 | `Statement.lean` | lists every definition that the target theorem uses |
 | `receipt.py` | compiles the finished steps and the target, and records the result |
-| `check.sh` | compiles chosen modules of that project and prints the errors |
+| `check.sh` | compiles chosen modules and preserves the compiler exit status |
+| `one.sh` | recompiles a single module with its imports already built |
 | `tools/` | a plugin that compiles the ported files about ten times faster |
 
 The upstream repository has no licence, so its text is not copied here. To read
@@ -71,6 +76,12 @@ sh formal/setup.sh /tmp/work
 diff -r /tmp/work/upstream /tmp/work/project
 sh formal/check.sh /tmp/work YM.CF.Index.Mod4
 ```
+
+Both commands use [the same diagnostic filter](compile.py). A compiler
+failure, timeout, panic or admitted proof fails the command. The single
+module command writes a fresh object before replacing the previous
+one. [Negative controls](../paper/test_compile.py) exercise quiet failures
+and old build products. Neither command issues a proof receipt.
 
 The ported files declare long lists of variables and many local notations. Lean
 elaborates the whole list again for each of them, which takes most of the time.

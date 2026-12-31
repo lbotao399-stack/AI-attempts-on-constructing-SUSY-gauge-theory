@@ -153,4 +153,6 @@ is used.
 For Step 14 the last quotient must tend to zero for the required
 physical insertions, with the field and coupling calibrations
 tracked on the same trajectory. [Taking the supremum over all
-bounded gauge tests would fail](support.md).
+bounded gauge tests would fail](support.md). The [same comparison
+with the unobserved links integrated out](readings.md) uses only ten
+matrices per site. Its normalized second moment still diverges.
