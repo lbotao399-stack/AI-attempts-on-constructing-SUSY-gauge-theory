@@ -470,6 +470,47 @@ theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Pap
 
 `WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
 
+### What is left
+
+This table is for `WordInputs`. The later list `OpenInputs` (below) asks for less in several places; its table is in the header of `Statements/OpenInputs.lean`.
+
+Every clause of `WordInputs`, open ones first. Nothing in the column "place" has a Lean proof as a statement about the limit of the lattice.
+
+Kinds. **open**: we know of no proof on paper. **estimate**: needs bounds that are uniform in the cutoff or the period. **Ward**: a law for the flux of a current, in the limit. **exact**: exact at each cutoff, and it passes to the limit when the limit exists. **choice**: data, or a normalization of labels. "Schedule X" is `n1/research/overlap_adjoint_20261205/overlap_schedule_X_dec26.md`, "Algebra" is `overlap_supercharge_algebra_dec25.md` there.
+
+| kind | clause | in words | step | place in the notes | sufficient condition in Lean |
+|---|---|---|---|---|---|
+| open | `interaction` (`bilinear`, `wick`) | at short distance the bilinear has a logarithm, and four fermionic fields do not follow the pairing rule; each with the bound for the squares | 22 | for `bilinear` the two-point part only | comparison estimates for the average or for the lattice correlations (Guo, #2272) |
+| open: comparison not written | `limit.converges` | the correlations of the target lattice converge, first cutoff, then period, to the same functions as the row `words.limit` | 14, 15 | Schedule limits §1, §2, §4, for the lattice of the notes | – |
+| estimate | `limit.bounded` | one bound for all large periods, at decreasing times | 14–16 | Schedule limits §3, §4 | one common order of the test function norm; the constant may depend on the period (Guo, #2321) |
+| estimate | `words.limit` | the correlations at the periods converge, for all labels and all disjoint supports | 15 | Schedule limits §1 (Theorem), §4 (9) | – |
+| estimate | `periodic.many` | bound for many separated fields: one factor for the volume, one for each field | 15, 20 | Schedule operators (11); for the averaged scalar our paper argument in #1639 (2026-12-31, 04:15 UTC) | – |
+| estimate | `periodic.positive` | reflection positivity on the torus, after the cutoff limit | 18 | Schedule reflection §1 (1); all planes: Schedule translations §4 | – |
+| estimate | `flux.vacuum` | the vacuum energy density is not positive | 30 (a) | `overlap_vacuum_energy_zero_dec26.md`, Theorem 1, for almost every coupling | – |
+| Ward | `words.momentum` | the flux of `Θ` around one field gives its derivative, for all labels | 17 | Schedule symmetry, Theorem 1 (2) and Lemma 1 (b) | – |
+| Ward | `flux.flux` | the flux of the supercurrent around a field is a field `δ v` | 27 (a) | Schedule symmetry, Theorem 1 (2) | – |
+| Ward | `laws.conserved` | the supercurrent is conserved beside all fields | 26 (a) | Schedule breaking, Corollary 2 | – |
+| Ward | `variation.antisymmetric` | the antisymmetric part of the variation of the current is a curl | 26 (a) | Algebra, Theorem 2 | – |
+| Ward | `variation.spin` | the flux of the angular current turns a field like `o.rot` | 17, 27 (a) | Algebra, Theorem 5; all labels: Schedule symmetry, Theorem 1 (2) | – |
+| Ward | `laws.algebra`, `algebra_zero` | `{δ, δ*}` is a derivative, `{δ, δ} = 0`, for all labels | 23 (a), 27 (a), 30 (b) | Algebra, Theorems 1 and 4; all labels: Schedule symmetry, Theorem 2 (c) | – |
+| Ward | `laws.upper`, `lower`, `w_ne` | variation of the two bilinears; one number is not zero | 29 | Algebra, Lemma 2, up to the normalization of the target | – |
+| exact | `periodic.translation`, `rotation` | all translations; right angles, with labels turned by `o.rot` | 17 | Schedule translations §2, §3 | finite identities at each cutoff and convergence at the fixed period (`FirstFromCutoff`, `TurnsFromCutoff`; text posted on #1639, 2026-12-31, 04:23 UTC, claimed, not proved) |
+| exact | `periodic.star_star`, `star_rot` | the reflection of labels is an involution and fits the right angles | 18 | Schedule reflection §1, §5 | finite identities at each cutoff and convergence at the fixed period (`FirstFromCutoff`, `TurnsFromCutoff`; text posted on #1639, 2026-12-31, 04:23 UTC, claimed, not proved) |
+| exact | `periodic.linear_label`, `linear_test`, `even`, `odd`, `seam`, `empty` | linearity, statistics, antiperiodic seams, normalization | 14 | exact at each cutoff | finite identities at each cutoff and convergence at the fixed period (`FirstFromCutoff`, `TurnsFromCutoff`; text posted on #1639, 2026-12-31, 04:23 UTC, claimed, not proved) |
+| exact | `laws.derivative` | the derivative of a local field is a local field | 14–16 | exact at a fixed regulator, then the limit | – |
+| choice | `labels.star`, `rot`, `antisymmetric` | the target fields among all labels, with their adjoints and rotations | 14, 17, 20 | depends on the matrix `Z` | – |
+| choice | `variation.mean` | labels are centred: turning a label does not change its vacuum value | 17 | centred labels | – |
+| choice | `limit.cutoff`, `positive`, `spacing`, `coupling`, `period`, `blocks`; `periodic.periods`, `cells`; `countable` | cutoff function, spacings, couplings, periods; countably many labels | 13–15 | Schedule limits, hypotheses; that they fit together is Step 13 (b) | – |
+| proved | `labels.target` | the operations of the target exist | – | – | `TargetOps` (#2162) |
+
+**On #2321.** `lattice_iff` is an equivalence for the same arrays: `LatticeLimit` holds if and only if its other clauses hold and, for each compact set of decreasing times, one finite order serves all large periods, with a constant for each period. So `limit.bounded` can be replaced by this weaker condition without loss. We have read the statements; we do not count the clause as proved.
+
+**Which lattice.** Only `limit` speaks about the lattice correlations of `Paper.Target`, and only for the target fields at decreasing times. `periodic` and `words` speak about correlations `C i` at the periods, for all labels. The notes supply them from their own lattice, but the text does not name a lattice. All other clauses are about the limit `W`.
+
+**The equality of the two limits is written nowhere.** `WordInputs` needs it in this form: the lattice correlations of the target converge to the functions of the same `W`. If somebody constructs everything on the lattice of the target, no comparison is needed. But there the right angles hold only up to an error that has to be estimated, since `Paper.fieldStrength` uses one forward plaquette, which a right angle maps to another one. `star_star` and `star_rot` are exact there for the labels of the target (checked by hand, not in Lean).
+
+**Do the clauses contradict each other?** We tested this on paper (no Lean; the free theory was computed once and only its algebra was recomputed). All clauses except `limit` and `interaction` hold together in the free theory: free gauge field, free massless Majorana gluino, invariant polynomials with derivatives, and nonzero fields for the target labels. So signs and factors of the Ward laws, of the seam and of the reflection fit together. The same clauses also hold in a trivial model where all target fields are zero; there `limit` holds too, with `Z = 0`, if the partition function of the lattice is not zero. So `interaction` is the only clause that excludes vanishing fields. In the free theory `interaction` is false, as it must be. That `interaction` is consistent with all the others is not shown by this test.
+
 ## `MomentumFromLower`: the translation law from the lowest labels
 
 ```lean
