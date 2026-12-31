@@ -1,0 +1,3 @@
+import ActualAuthorAdjointPairConstant432
+#print axioms YM.CF.Lat.actualAuthorAdjointLocalPairConstant432
+#print axioms YM.CF.Lat.actualAuthorAdjointCfieldConstant432
