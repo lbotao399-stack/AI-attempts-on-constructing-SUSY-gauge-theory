@@ -1,6 +1,6 @@
 # What controls the physical left–right pair?
 
-[Physical numerators](chiral-weights.md) · [Measured inverses](valence.md) · [Small modes](low-modes.md) · [Finite checks](check_chiral.py)
+[Physical numerators](chiral-weights.md) · [Measured inverses](valence.md) · [Small modes](low-modes.md) · [Closed walks](walk-bound.md) · [Finite checks](check_chiral.py)
 
 Use the two massless gauge laws and the limits of $N,t,g$ in the
 [small-mode bound](low-modes.md#the-sharp-and-smooth-laws). For the
@@ -22,11 +22,17 @@ $$
 \ \ge\
 12\int_{[-\pi,\pi]^4}\frac{R(p)-B(p)}{R(p)+B(p)}
                   \frac{d^4p}{(2\pi)^4}
-\ >\ \frac6{49}.}
+\ >\ \frac{5061}{5000}.}
 $$
 
 Here $B(p)=\sum_{\mu\ {\rm axes}}(1-\cos p_\mu)-1$ and
 $R(p)^2=B(p)^2+\sum_{\mu\ {\rm axes}}\sin^2 p_\mu$, with $R>0$.
+There are two finite bounds. For $N\ge3$ the [trace argument below](#a-bound-at-every-period-from-three-on)
+gives $12/97$ in both laws. For $N\ge11$ the [closed walks](walk-bound.md)
+give $5061/5000$ with strict inequality when the fine plaquette cap
+is at most $1/1000$. Both survive conditioning on any gauge event
+of positive vacuum probability.
+
 The bound concerns the **physical massless** insertions. No mass
 has been introduced into the vacuum. The matching upper bound
 would suffice to control all displacement weights of modulus at
@@ -90,6 +96,71 @@ $$
 A second derivative in a single common mass would also include
 two left or two right pairs. Those terms can have index $4$ or $-4$.
 
+## A bound at every period from three on
+
+With $d=12N^4$ components and $N\ge3$, the signed two-link shifts
+$T_i$ from the [Wilson square](regulator.md#3-the-lower-bound-without-a-square-root-loss)
+satisfy $\operatorname{Tr}T_i^2=0$. Two hops in one direction
+move a matter site by two, so there is no diagonal entry.
+The four gamma matrices have zero mixed trace. Consequently
+
+$$
+\begin{aligned}
+\|\gamma_5H_W-(\gamma_5H_W)^\dagger\|_{\rm HS}^2
+&=\sum_{i\ {\rm axes}}\|T_i-T_i^\dagger\|_{\rm HS}^2
+=4\cdot2d=8d.
+\end{aligned}
+$$
+
+The polar identity is $\gamma_5H_W=(2D-1)|H_W|$.
+For a sharper norm estimate write
+
+$$
+\gamma_5H_W=3-
+\sum_{i\ {\rm axes}}\left(
+ \tfrac{1-\gamma_i}{2}T_i+
+ \tfrac{1+\gamma_i}{2}T_i^\dagger\right).
+$$
+
+The two spin projections on each axis are orthogonal and complementary.
+Each parenthesis is unitary, hence $\|H_W\|\le3+4=7$.
+Subtracting $|H_W|$ from $\gamma_5H_W$ leaves its skew part
+unchanged. By $D+D^\dagger=2D^\dagger D$,
+
+$$
+\begin{aligned}
+8d &\le 4\|2(D-1)|H_W|\|_{\rm HS}^2
+\le16\cdot49\big(d-\operatorname{Tr}D^\dagger D\big),\\
+\operatorname{Tr}D^\dagger D &\le \frac{97}{98}d .
+\end{aligned}
+$$
+
+When $D$ is invertible, expand the square
+
+$$
+\begin{aligned}
+0&\le\|D^{-1}-\tfrac{98}{97}D^\dagger\|_{\rm HS}^2\\
+&=\operatorname{Tr}(D^\dagger D)^{-1}-2\frac{98}{97}d
+  +\left(\frac{98}{97}\right)^2\operatorname{Tr}D^\dagger D
+\le\operatorname{Tr}S^\dagger S-\frac{d}{97}.
+\end{aligned}
+$$
+
+Multiply by the vacuum. At a singular field the right side of the
+desired pair bound is zero and the undivided pair is nonnegative.
+For either weight this proves
+
+$$
+\frac1{N^4}\sum_{x,y\ {\rm matter\ sites}}\langle B_+(x)B_-(y)\rangle
+\ge \frac{12}{97}.
+$$
+
+Lean checks the [spin trace](../formal/overlay/Paper/PairTrace.lean),
+[absence of a two-hop return](../formal/overlay/Paper/HoppingTrace.lean),
+[split into singular and regular fields](../formal/overlay/Paper/PairGauge.lean)
+and [integrated bounds](../formal/overlay/Paper/Susceptibility.lean).
+The length-ten argument uses additional written estimates.
+
 ## A lower bound without interchanging the limits
 
 Choose $0<m<1$ with $m\to0$ and $b/m\to0$ for the
@@ -115,17 +186,14 @@ $$
 $$
 
 The [common trace limit](valence.md#the-common-trace-limit) proves the
-first inequality in the box. For the second, use $R+B\le14$ and
+first inequality in the box. Apply the [two squares](walk-bound.md)
+to the free momentum matrices away from the single zero at $p=0$.
+On integrating, the middle term in the box is at least
 
 $$
- \frac{R-B}{R+B}
- =\frac{\sum_{\mu\ {\rm axes}}\sin^2p_\mu}{(R+B)^2}
- \ge\frac{\sum_{\mu\ {\rm axes}}\sin^2p_\mu}{196}
+\frac{12}{800^2}\left(1600\cdot\frac{135}{2}-\frac{858867}{16}\right)
+=\frac{2607399}{2560000}>\frac{5061}{5000}.
 $$
-
-away from the origin. The inequality is strict on an open set. Each
-sine square integrates to $1/2$ in the normalized measure, giving
-$12\cdot 4/(2\cdot196)=6/49$.
 
 ## One upper bound would decide all displacements
 

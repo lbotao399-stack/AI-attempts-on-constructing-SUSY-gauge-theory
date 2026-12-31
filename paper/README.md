@@ -19,10 +19,12 @@ zero in the smooth theory under the stated scaling. Even after
 normalized second moment of the change of weight diverges. The
 [fraction of small singular values](low-modes.md) goes to zero in
 both limits as the threshold vanishes. The [measured inverses](valence.md#all-displacements-at-once)
-have a common limit in mean square summed over displacements. For
-the [physical massless pair](susceptibility.md) this gives a lower
-bound on the susceptibility. The matching upper bound and the comparison
-at fixed physical distances remain open.
+have a common limit in mean square summed over displacements.
+For the [physical massless pair](susceptibility.md), Lean gives a
+susceptibility of at least $12/97$ for $N\ge3$. A [count of walks](walk-bound.md)
+gives a strict lower bound of $5061/5000$ for $N\ge11$ at fine
+plaquette cap $1/1000$. The upper bound needed to match the free
+integral and the comparison at fixed physical distances remain open.
 
 Read the [article source](main.tex) with the [supplement source](details.tex).
 For a blind reading give the reviewer just the article PDF and
@@ -78,6 +80,9 @@ same two-link hops and positive Berezin exponent as the article.
    [antiperiodic momentum sum](mesh.md) gives the bare logarithm.
    Following it through the interacting flow is the remaining issue
    in Step 12.
+8. [Fit the coupling](tuning.md). Compare the intervals for one input
+   and for two. Check the sign of the correction by subtracting two
+   consecutive fixed-point equations.
 
 | Statement | Where the transport ends | What is controlled |
 |---|---|---|
@@ -123,6 +128,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 | [(118.5)–(118.7)](running-band.md) | Uniform analytic strip, transported projection and compressed pairing | Identification with a running interacting covariance and the SU(5) phase. |
 | [(118.11)–(118.17)](transfer.md) | Gauge normalization, stencil inverse, Fock substitution, shared randomness | Uniform interacting estimates for the different map used in Step 6. |
 | [§121, screening](screening.md) | Adjoint traces, two lattice spacings and [the bare logarithm](mesh.md) | Uniform bounds on the occupied graph at running scales. |
+| [(120.8), (122.1)–(122.2)](tuning.md) | The nested intervals, both telescoping bounds and the real fixed-point argument | The analytic estimates of the one-step map must hold on the entire trial box. |
 | [§125, reflection](reflection.md) | Both two-link crossings and the [normalized comparison under its hypotheses](chiral-source.md#the-estimate-needed-after-division) | The gauge-dependent scalar and the flow with a tuned auxiliary mass. |
 
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
@@ -205,6 +211,7 @@ python3 -I -B paper/check_frames.py  # phase, moving planes and local frame test
 python3 -I -B paper/check_chiral.py  # subset signs, masses and zero modes
 python3 -I -B paper/check_conditional.py  # cell gauge, derivatives and constants
 python3 -I -B paper/check_low_modes.py  # curvature, walks, zero modes and a chiral trace
+python3 -I -B paper/check_susceptibility.py  # two squares and closed walks through length ten
 python3 -I -B paper/check_large.py   # tree variables, free phases and interpolation
 python3 -I -B paper/check_fock.py    # projection and finite-time coefficients
 python3 -I -B paper/check_reflection.py  # crossing channels and scalar obstruction

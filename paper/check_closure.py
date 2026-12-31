@@ -113,6 +113,19 @@ SUPPLEMENT = {
     "TwoPositive": "PairFlip.two_positive PairFlip.two_marked",
     "Connected": "PairFlip.connected",
     "MassComparison": "PairFlip.tame_test PairFlip.integrated",
+    "PairTrace": ("PairFlip.second_row PairFlip.spin_cost PairFlip.trace_rows PairFlip.pair_sum "
+                  "PairFlip.massive_lower_scalar PairFlip.regular_trace PairFlip.massive_lower "
+                  "PairFlip.undivided_lower"),
+    "HoppingTrace": ("PairFlip.seven PairFlip.nonneg_trace PairFlip.skew_trace PairFlip.polar_trace "
+                     "PairFlip.mixed_trace PairFlip.diagonal_trace PairFlip.no_return "
+                     "PairFlip.skew_cost PairFlip.trace_deficit PairFlip.inverse_lower "
+                     "PairFlip.propagator_lower"),
+    "PairGauge": ("PairFlip.trace_continuous PairFlip.trace_integrable PairFlip.reading_integrable "
+                  "PairFlip.integral_rows PairFlip.sharp_weight PairFlip.singular_measurable "
+                  "PairFlip.split_pair PairFlip.pair_value"),
+    "Susceptibility": ("PairFlip.integrated_lower PairFlip.smooth_lower PairFlip.sharp_lower "
+                       "PairFlip.pair_lower PairFlip.uniform_lower PairFlip.susceptibility "
+                       "PairFlip.sharp_susceptibility"),
     "PairIndex": "PairFlip.trace_eq PairFlip.mask_trace PairFlip.support PairFlip.selection_rule",
     "GramZero": "Occupied.zero_of_trace Occupied.onto Occupied.nonsingular",
     "GramDet": "Occupied.corner Occupied.inverse_corner Occupied.det_eq",
@@ -270,6 +283,9 @@ SUPPLEMENT = {
     "Valence": ("LowModes.tail_layers LowModes.inverse_tail LowModes.inverse_sum LowModes.inverse_trace "
                 "LowModes.massive_square LowModes.overlap_interval LowModes.trace_control "
                 "LowModes.smooth_trace LowModes.sharp_trace"),
+    "Quarter": "quarter_sum quarter_decay quarter_comparison",
+    "RealTuning": "real_control variation_between tuning_variation real_iterates real_box real_tuning",
+    "Window": "window_error window_slope slope_quotient affine_slope slope_growth expected_slope",
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
     "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",

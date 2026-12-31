@@ -80,9 +80,19 @@ For the [small singular values](low-modes.md#what-is-proved-in-lean),
 **smooth_count** and **sharp_count** use the actual fine plaquettes,
 seams and twelve spin-color components. The [trace bound](valence.md)
 checks the inverse at nonzero mass and keeps the gluino vacuum massless.
-The gauge expectation, the [summed mean-square limit](valence.md#all-displacements-at-once)
-and the [massless susceptibility bound](susceptibility.md) use additional
-written estimates. They do not supply Step 14.
+The [integrated susceptibility](susceptibility.md#a-bound-at-every-period-from-three-on)
+is at least $12/97$ for both cutoffs for $N\ge3$. The kernel also
+checks the singular contribution and the lower bound using the inverse
+at positive mass. The [longer walks](walk-bound.md), [summed mean-square
+limit](valence.md#all-displacements-at-once) and limiting susceptibility
+estimate use additional written arguments.
+
+The [real tuning proof](tuning.md) gives contraction by $1/3$ on the
+closed box, given the one-step inequalities. [The comparison](../formal/overlay/Paper/Quarter.lean)
+bounds the effect of changing the initial arrays with the same prescribed
+coarse coupling. [Moving intervals](../formal/overlay/Paper/Window.lean)
+allow the starting scale to vary in the average of the errors. These
+lemmas do not supply the interacting step or a cutoff limit.
 
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
@@ -101,23 +111,23 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 784 + 1 = 808 |
-| Declarations replayed from an empty Lean environment | 85,213 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,826 |
-| Project modules among them | 438 |
-| Export bytes | 833,896,736 |
-| Records accepted by con-ron in verified mode | 83,494 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 833 + 1 = 857 |
+| Declarations replayed from an empty Lean environment | 85,313 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,835 |
+| Project modules among them | 445 |
+| Export bytes | 837,668,995 |
+| Records accepted by con-ron in verified mode | 83,594 |
 
 Export SHA-256
-**539d726eb0fba35b9ffba8a1748892ca8a3735273633ffa8896f60e7384714b2**.
+**b3157f520e6e228741f963afad1d3ae7e0dc850f97e7a6dba51c567c5a9f18cb**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 438 project modules, 205 equal their November inputs byte for
+Of the 445 project modules, 205 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 210 have new
+**YM.CF.Cubes** to the index proof. The remaining 217 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
 
@@ -172,7 +182,7 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,777 project modules. The selected modules reach 1,369, including
+16,784 project modules. The selected modules reach 1,376, including
 imports from which no declaration is used.
 
 For the flow build, six import patches replace the blanket Mathlib

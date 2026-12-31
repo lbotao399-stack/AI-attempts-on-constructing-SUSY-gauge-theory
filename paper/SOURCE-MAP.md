@@ -34,16 +34,16 @@ The [connected regulator transfer identity](https://github.com/lbotao399-stack/A
 | [07](main.tex#L200) | [Checked](../formal/overlay/Paper/Step07.lean#L29) | Distinguish [constraints from penalties](quadratic.md) in the [gluino](fluctuation.md) and [gauge](gauge-fluctuation.md) quadratic forms. |
 | [08](main.tex#L208) | [Port](../formal/overlay/Paper/Step08.lean#L172) | On small fields, check which two [quadratic coefficients](details.tex#L47) are removed, as well as the bound on the remaining local terms. |
 | [09](main.tex#L215) | [Port](../formal/overlay/Paper/Step09.lean#L13) | At [fixed retained links](retained.md), a [pointwise denominator can vanish](flat-modes.md). Compare the [volume bound](large-fields.md) with the [conditional local bound](conditional.md). |
-| [10](main.tex#L218) | [Port](../formal/overlay/Paper/Step10.lean#L78) | The [integral over the fine field](../formal/overlay/Paper/Flow.lean#L88) includes the forest average. The output must use the same rescaling and effective couplings at the next step. |
+| [10](main.tex#L218) | [Port](../formal/overlay/Paper/Step10.lean#L78) | The [integral over the fine field](../formal/overlay/Paper/Flow.lean#L88) includes the forest average. Check the [smaller interval for comparing two inputs](tuning.md). |
 | [11](main.tex#L220) | [Checked](../formal/overlay/Paper/Step11.lean#L85) | The [subtracted chiral bilinear](sources.md#which-bilinear-is-odd) has zero expectation under the index hypotheses. The [logarithm](reviews/b3112c580-step11.md) needs a nonzero constant term. |
 | [12](main.tex#L238) | [Port](../formal/overlay/Paper/Step12.lean#L61) | Distinguish the [bare gluino loop](screening.md) and its [momentum sum](mesh.md) from the change of the coupling on a fitted trajectory. |
-| [13](main.tex#L241) | [Port](../formal/overlay/Paper/Step13.lean#L105) | Fix the final coupling before choosing the period and cutoff. The [fit](details.tex#L294) must work for all scales. The [six-flavor QCD fit](qcd.md) degenerates for one gluino. |
+| [13](main.tex#L241) | [Port](../formal/overlay/Paper/Step13.lean#L105) | Fix the final coupling before choosing the period and cutoff. The [finite tuning equations](tuning.md) use all scales at once. The [six-flavor QCD fit](qcd.md) degenerates for one gluino. |
 
 ### The two limits and the fields
 
 | Article | Lean | Calculation and scope |
 |---|---|---|
-| [14](main.tex#L258) | — | At fixed period compare [normalized words](gauge-weights.md). The [full laws](support.md) and [retained matrices](readings.md) separate. [Small modes](low-modes.md) give a [common ultraviolet test](valence.md) and a [physical susceptibility bound](susceptibility.md). |
+| [14](main.tex#L258) | — | At fixed period compare [normalized words](gauge-weights.md). The [full laws](support.md) and [retained matrices](readings.md) separate. [Small modes](low-modes.md) give a [common ultraviolet test](valence.md) and a [physical susceptibility bound](susceptibility.md). Compare this with [finite closed walks](walk-bound.md). |
 | [15](main.tex#L262) | — | Take a further sequence of periods with uniform bounds. [Selecting the vacuum normalization](notes/vacuum-selection.tex) is a separate requirement. |
 | [16](main.tex#L269) | — | Extend separated correlations to [joint test functions](details.tex#L514). Local terms can change on coincident points. |
 | [17](main.tex#L272) | — | [Rotations](details.tex#L526) must act on the same field labels as the limit. The lattice symmetry group alone is finite. |
