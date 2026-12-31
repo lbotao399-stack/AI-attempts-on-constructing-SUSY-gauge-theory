@@ -1,0 +1,11 @@
+# Actual symmetric covariance determinant defect and differentiated rooted powers
+
+For original actual full selected A real symmetric positive, Rtilde=actualRtilde A O 0, E=A Rtilde−I, Csym=(Rtilde+Rtildeᵀ)/2. On the SAME physical chart and original varying own windows one has the exact global algebra:
+Rtilde−A⁻¹=A⁻¹ E,
+Rtildeᵀ−A⁻¹=Eᵀ A⁻¹,
+A Csym−I=½(E+A Eᵀ A⁻¹).
+Use symmetry only of true A (not Rtilde), and retain each own-window label at its original root. This identity is a positive estimate crosswalk, not a reindexing of actual original numerical covariance-tail word.
+
+The previous actual physical E_u derivative tail applies at u=0: weighted row/column E≤pδ, D E≤pδt and higher fixed normalized D^j E≤pδt² where δ=e^(−a r/25). A and actual full inverse have bounded weighted row/column, and actual derivative A₁ and full inverse derivative cost p t, higher p t² under the same physical weighted jet premises. Differentiate exact identity by product rule; one and only one E (or E transpose) remains in each product, so all orders retain the original one small δ, not a new spectral cancellation. Thus true covariance defect K=A Csym−I has weighted row/column K≤pδ, D K≤pδ t, and for fixed j≥2 D^j K≤pδ t². The same valid weight reserve after all constituent products and actual negative/window/cover attachments is required. Full inverse in this crosswalk is only the original selected positive A inverse already proved; no independent covariance entered.
+
+Actual original covariance tail length n≥1 is the ordered scalar path in K at the fixed root, coefficient −(−1)^(n−1)/(2n), each intermediate genuine scalar label retained. Original weighted absolute row product gives (pδ)^n/(2n); j derivatives cost fixed p_j n^j times this and normalized factor t (j=1) or t² (j≥2), using one E-based δ in every K factor. Sum n≥1 converges at late fixed scale with pδ<1; no whole-volume factor or cyclic shift. Combined with previous localPair and one-sided window-tail source, this gives fixed-order physical determinant graded upper prices *conditional on actual same-chart physical weighted row jets and full true guard/owner/support registration*. Native source algebra below is exact, analytic convergence/cutoff passage and marked hIso remain named. No formal score.
