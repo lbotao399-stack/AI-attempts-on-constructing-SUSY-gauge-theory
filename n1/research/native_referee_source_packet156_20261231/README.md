@@ -1,0 +1,7 @@
+# Referee source packet 156 — actual low Products/Volume and localized total-action lower tail
+
+- Actual same-selected doubled-law low physical GramCurrent/RP/Volume uniform local-product bound and Short(5) source, including the actual ordinary noise-window FF/FX/XX table, one selected Gaussian, exact curl Schur and flat Wick composition. D01/Cold2 independent narrow acceptance. Scope fixed low six paired/24 strength word families and finite degrees, not full high-label Wightman.
+- #2242 literal compact reflected bilinear/logarithmic mean and four odd-strength plus six pair mean/reflect-square receiver. The actual source now identifies the needed low Short(5) on same G,j; the final operand assembly is pending independent U10 audit as archived, not a native AverageInputs inhabitant or Step22 mark.
+- Actual local fermionic logarithmic link-score second moment from microscopic spurion and bare deterministic cumulative-action lower-tail Haar integration by parts. U13 and D01 narrow accept the latter. Works on the one original residual physical law with smooth central convolution collar and own-link staple, deterministic 4D coverage. No large-radius typical spectral localization or weak-relative-action uniform result is assumed.
+
+No score change.

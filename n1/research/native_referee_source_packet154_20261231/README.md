@@ -1,0 +1,7 @@
+# Referee source packet 154 — conditional sharp lattice localization and physical free amplitudes
+
+- Exact continuum adjoint Weyl curvature spectral bound and refined Kato/Sobolev localization constant, and independent actual-lattice conditional polar-to-naive/doubler-removal and local-anchor interpolation proof. Under concentrated weak finite-total-action localized packet hypotheses, liminf Wilson action is at least 8π²/9, exceeding the deterministic large-strong-action atlas threshold 32π²/45. B7/U13 independent narrow review. A genuine coarse hard-origin capture or weak cumulative energy bound for typical physical packets is still required; bare UV total action may diverge. No physical event probability, spectral count or fractional closure.
+- Original instruction geometry exact finite-radius local varying-record determining support, with complete component halo and priority read separate from local instruction radius. Native fixed-record closure already verified; varying record source mathematical only.
+- Concrete physical ambient transverse and Majorana projector amplitudes for the literal old reflection/time/spin conventions without choosing polarizations. All 36 reflected Maxwell curvature Gram blocks, Majorana rank-2/Dirac and exact on-shell phase checked by the supplied symbolic script (independently root ran it). Actual point-level Axioms source and integral data typed source-only, not compiled or native complete.
+
+No score change.
