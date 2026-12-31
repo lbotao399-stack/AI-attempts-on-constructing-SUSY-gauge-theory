@@ -1,0 +1,75 @@
+rebuilding dependencies ['ChargedWave.Capped', 'ChargedWave.Even', 'ChargedWave.OnePrice', 'ChargedWave.Sample', 'ChargedWave.Separation', 'ChargedWave.Sum', 'ChargedWave.SumBlock', 'ChargedWave.SumPrice']
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 133 original fit and local reset modules
+checked ChargedWave.Bilinear 3
+checked ChargedWave.Direction 3
+checked ChargedWave.Modes 1
+checked ChargedWave.Exclude 1
+checked ChargedWave.Inputs 1
+checked ChargedWave.Coercive 2
+checked ChargedWave.Steps 4
+checked ChargedWave.Charges 1
+checked ChargedWave.Ordinary 3
+checked ChargedWave.Previous 3
+checked ChargedWave.Cut 3
+checked ChargedWave.Free 2
+checked ChargedWave.Size 1
+checked ChargedWave.Drift 3
+checked ChargedWave.Finish 1
+checked ChargedWave.Trace 2
+checked ChargedWave.Controls 3
+checked ChargedWave.Lattice 4
+checked ChargedWave.Growth 3
+checked ChargedWave.Mixing 3
+checked ChargedWave.Programme 2
+checked ChargedWave.Realize 2
+checked ChargedWave.Observation 2
+checked ChargedWave.Profiles 1
+checked ChargedWave.Existence 4
+checked ChargedWave.Menu 1
+checked ChargedWave.Window 2
+checked ChargedWave.Final 4
+checked ChargedWave.Tests 2
+checked ChargedWave.Sum 3
+checked ChargedWave.Blocks 3
+checked ChargedWave.SumPrice 3
+checked ChargedWave.Trajectory 5
+checked ChargedWave.SumBlock 2
+checked ChargedWave.Pricing 3
+checked ChargedWave.Response 3
+checked ChargedWave.Even 3
+checked ChargedWave.Amplitudes 4
+checked ChargedWave.OnePrice 2
+checked ChargedWave.Capped 4
+checked ChargedWave.Sample 4
+checked ChargedWave.Separation 3
+PASS 109 individual and joint reports
+PASS retained projections and programmes. Same theories and name roster for charged.
+leaves massless: 24 -> 24, charged replaces onePair
+leaves programme: 25 -> 25, charged replaces onePair
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+sum dependency check passed, 46338 constants
+comparison dependency check passed, 46420 constants
+sparse dependency check passed, 38992 constants
+control dependency check passed, 13967 constants
+general dependency check passed, 57742 constants
+construction dependency check passed, 81432 constants
+final dependency check passed, 95134 constants
+kernel input 109 roots, 95488 constants
+kernel accepted 109 roots, axioms #[propext, Classical.choice, Quot.sound]
