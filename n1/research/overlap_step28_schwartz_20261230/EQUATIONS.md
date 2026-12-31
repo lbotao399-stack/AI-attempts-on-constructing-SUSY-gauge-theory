@@ -73,7 +73,9 @@ bilinear subtraction $-6$.
   [split under the integral](ChargeLimit/EquationRule.lean).
   Equality after dividing by the same partition function is a total
   division identity. The physical normalized interpretation requires
-  a nonzero denominator.
+  a nonzero denominator, which [Step 3 supplies](ChargeLimit/CutoffPartition.lean)
+  at every legal Wilson cutoff. The [joint coarse action](PUSHDOWN.md)
+  has exactly this denominator.
 
 ## The sharper contact statement
 

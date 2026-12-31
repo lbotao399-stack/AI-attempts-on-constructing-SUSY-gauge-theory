@@ -89,7 +89,8 @@ $|c_S/c_T|\to\infty$ in both tested components.
 
 [The two-link version](EQUATIONS.md) tests the same fitted
 current using the symmetric gauge and clover gluino equations
-with arbitrary chiral coefficients.
+with arbitrary chiral coefficients. The [conditional integral](PUSHDOWN.md)
+uses the same ratio test on the undivided coarse sources.
 
 The reductions isolate the comparison, signed limit and smallness
 estimates that remain to be proved for an actual sequence.

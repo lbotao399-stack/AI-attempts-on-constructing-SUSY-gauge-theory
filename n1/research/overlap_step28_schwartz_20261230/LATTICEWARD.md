@@ -73,9 +73,8 @@ $q$ below is a function of all positions jointly.
   identities by the same denominator. Lean uses total division.
   The formulas by themselves do not certify that the partition
   function is nonzero. An interpretation as a normalized expectation
-  requires a nonzero denominator. In the matched construction
-  [`Reads.normalized`](ChargeLimit/HeatConstruction.lean)
-  proves this eventually from the empty-word reading.
+  requires a nonzero denominator. [`Finite.denominator_ne`](ChargeLimit/CutoffPartition.lean)
+  proves this at every finite volume under `IsCutoff`, using Step 3.
 
 ## 2. Insert the current at a prescribed position
 

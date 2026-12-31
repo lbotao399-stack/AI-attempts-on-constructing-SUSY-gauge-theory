@@ -1517,6 +1517,27 @@ open ChargeLimit.Physical
 #check ChargeLimit.Equation.signal_eq
 #check ChargeLimit.Equation.transfer
 #check ChargeLimit.Equation.fitted_orders
+#check ChargeLimit.Push.fill_law
+#check ChargeLimit.Push.commute
+#check ChargeLimit.Push.one_law
+#check ChargeLimit.Push.mean_coeff
+#check ChargeLimit.Push.derivative
+#check ChargeLimit.Push.total
+#check ChargeLimit.Push.pushdown
+#check ChargeLimit.Push.product
+#check ChargeLimit.Push.differentiated_action
+#check ChargeLimit.Push.mass_iff
+#check ChargeLimit.Push.flat
+#check ChargeLimit.Push.spin_row
+#check ChargeLimit.Push.gauge_row
+#check ChargeLimit.Push.vacuum_ne
+#check ChargeLimit.Push.equality
+#check ChargeLimit.Push.differentiate
+#check ChargeLimit.Push.separated
+#check ChargeLimit.Push.reading_eq
+#check ChargeLimit.Push.estimate_iff
+#check ChargeLimit.Push.orders
+#check ChargeLimit.Push.minors
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3017,6 +3038,27 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Equation.signal_eq
 #print axioms ChargeLimit.Equation.transfer
 #print axioms ChargeLimit.Equation.fitted_orders
+#print axioms ChargeLimit.Push.fill_law
+#print axioms ChargeLimit.Push.commute
+#print axioms ChargeLimit.Push.one_law
+#print axioms ChargeLimit.Push.mean_coeff
+#print axioms ChargeLimit.Push.derivative
+#print axioms ChargeLimit.Push.total
+#print axioms ChargeLimit.Push.pushdown
+#print axioms ChargeLimit.Push.product
+#print axioms ChargeLimit.Push.differentiated_action
+#print axioms ChargeLimit.Push.mass_iff
+#print axioms ChargeLimit.Push.flat
+#print axioms ChargeLimit.Push.spin_row
+#print axioms ChargeLimit.Push.gauge_row
+#print axioms ChargeLimit.Push.vacuum_ne
+#print axioms ChargeLimit.Push.equality
+#print axioms ChargeLimit.Push.differentiate
+#print axioms ChargeLimit.Push.separated
+#print axioms ChargeLimit.Push.reading_eq
+#print axioms ChargeLimit.Push.estimate_iff
+#print axioms ChargeLimit.Push.orders
+#print axioms ChargeLimit.Push.minors
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3550,5 +3592,10 @@ run_cmd do
   checkInput env `ChargeLimit.Equation.spinRow true
   checkInput env `ChargeLimit.Equation.Test true
   checkInput env `ChargeLimit.Equation.Small true
+  checkInput env `ChargeLimit.Push.W true
+  checkInput env `ChargeLimit.Push.D true
+  checkInput env `ChargeLimit.Push.P true
+  checkInput env `ChargeLimit.Push.breaking true
+  checkInput env `ChargeLimit.Push.Estimate true
 
 end ChargeLimitAudit
