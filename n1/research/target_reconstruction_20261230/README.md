@@ -39,6 +39,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
 | `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`); both stay hypotheses | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
 | `rotation_of_reference`, `rotation_of_whole`, `rotation_iff` (no separate statement file) | the right angles hold in the limit if whole words have the same limits as words of local fields that turn exactly; the comparison stays open | 17 | `TargetReconstruction/WholeWords.lean` |
+| `ConservedFromBreaking`, `ConservedFromPeriods`, `CurrentReadFromRows` (`Statements/ConservedFromBreaking.lean`) | the supercurrent of the limit is conserved if the breaking term of the lattice identity, summed against test functions, vanishes beside other fields; that estimate stays open | 24–26(a) | `TargetReconstruction/ConservedFromBreaking.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -412,6 +413,28 @@ theorem TargetReconstruction.rotation_iff            -- without a reference the 
 A condition that would say nothing: that the word with turned labels and the word of the turned fields have the same limit. By `rotation_iff` this is equivalent to the conclusion, word by word. The same holds for a reference that is only a functional on words.
 
 `HasReference` and `DefectsVanish` are two sufficient conditions; neither is derived from the other here.
+## `ConservedFromBreaking`: the conserved supercurrent from the lattice identity
+
+theorem TargetReconstruction.conservedFromBreaking : ConservedFromBreaking
+theorem TargetReconstruction.conservedFromPeriods : ConservedFromPeriods
+theorem TargetReconstruction.currentReadFromRows : CurrentReadFromRows
+
+All three are closed. They reduce the clause `LabelLaws.conserved` to the estimate of Step 25.
+
+1. `ConservedFromBreaking`: at one period, if the breaking term `Paper.SmearedWard.remainder`, summed against a test function with the weight `(d/N)³`, tends to zero beside other fields (`BreakingVanishes`), the limit of the supercurrent has no divergence there.
+2. `ConservedFromPeriods`: if this holds at each large period, the supercurrent of the infinite volume is conserved at separated points.
+3. `CurrentReadFromRows`: if the matrix `Z` maps the two structures of the current to each other, the field of the current is the current of the lattice identity exactly.
+
+The hypotheses stay open for the fields of the notes:
+
+- `BreakingVanishes` is **the estimate of Step 25**. On paper it is equivalent to the conclusion, given the other hypotheses. So Step 26 (a) does not become easier by this theorem, and neither step is finished.
+- `CurrentRead` is an estimate too, if `Z` does not have the symmetry of the third statement.
+- `SmoothFields` and `NearFields` are conditions on the choice of the lattice fields.
+
+`OneLatticeInputs.conserved_of_breaking` puts the statements together for the data of `OneLatticeInputs`. The clause `laws.conserved` stays in that list.
+
+The finite identity is not ours. It is `Paper.SmearedWard` (`paper/ward/SmearedWard.lean`) with `Paper.Step24` (`formal/overlay/Paper/Step24.lean`), both on the branch `pr1639` at `80ab28e09`; nothing is copied.
+To compile it: `compile.py` with the module name `TargetReconstruction.ConservedFromBreaking` after `OUT`; `LEAN_PATH` as for `RotationFromDefect`, and with the objects of `Paper.SmearedWard`, `Paper.Step24` and their imports.
 
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
