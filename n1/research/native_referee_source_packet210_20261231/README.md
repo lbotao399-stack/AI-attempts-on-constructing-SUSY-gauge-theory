@@ -9,4 +9,4 @@ Independent D01/B7 reviews accepted the scalar and dense-coupling arguments. Nat
 - `ActualGrowthDenseExtension432.lean` `e8b5b7930c8cfd2da8f756191ebe56f4f620e4e21e1effcecb2e204c3f4f2b36`
 - `ActualAnalyticCoefficientLite.lean` `e0cf95bfe67f97e4857508de1e507f77182f999aaaf3e91b712d5ce61b430485`
 - `ActualCauchyCoefficient432.lean` `64fb65f177dde2b579e33bd8fb24a011ab6ff86f91280a143e816f54111d767c`
-- `ActualEnergyAnalyticRows432.lean` `410c6a414d6f3b43f66764fe3c4ee6181bfad9b30f4f561e2f6ba6d2ad205457`
+- `ActualEnergyAnalyticRows432.lean` `f22085481747968043b975d5665fe055db24c12ae3da790aae5d082c2364bba9`
