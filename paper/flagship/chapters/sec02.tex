@@ -19,16 +19,32 @@ U^g_{x,\mu}=g(x)\,U_{x,\mu}\,g(x+\hat\mu)^{-1}.
 \begin{equation}\label{eq:lattice-plaquette}
 U_p=U_{x,\mu}\,U_{x+\hat\mu,\nu}\,U_{x+\hat\nu,\mu}^{-1}\,U_{x,\nu}^{-1}.
 \end{equation}
-Under \eqref{eq:lattice-gauge} the factors $g(y)^{-1}g(y)=1$ cancel at the three intermediate corners $y=x+\hat\mu$, $x+\hat\mu+\hat\nu$ and $x+\hat\nu$, so $U_p^g=g(x)\,U_p\,g(x)^{-1}$ and $\Tr U_p$ is gauge invariant. By the Baker--Campbell--Hausdorff formula for \eqref{eq:lattice-wilsonline}, a smooth connection gives $U_p=\exp(-\ii a^2F^A_{\mu\nu}(x)t_A+O(a^3))$ with $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu-\ii[A_\mu,A_\nu]$. The eigenvalues of $U_p$ are $\ee^{\pm\ii\theta}$. Hence, in the operator norm,
+Under \eqref{eq:lattice-gauge} the factors $g(y)^{-1}g(y)=1$ cancel at the three intermediate corners $y=x+\hat\mu$, $x+\hat\mu+\hat\nu$ and $x+\hat\nu$, so $U_p^g=g(x)\,U_p\,g(x)^{-1}$ and $\Tr U_p$ is gauge invariant. Measure matrices by the $\C^d$ operator (spectral) norm $\norm{X}:=\sup_{\abs{v}=1}\abs{Xv}=\sqrt{\lambda_{\max}(X^\dagger X)}$. Since $U_p\in\SU(2)$ is unitary with $\det U_p=1$, its eigenvalues are $\ee^{\pm\ii\theta}$ ($\theta\in[0,\pi]$), so $1-U_p$ is normal with eigenvalues $1-\ee^{\pm\ii\theta}$ and
 \begin{equation}\label{eq:lattice-chord}
-\norm{1-U_p}^2=2-2\cos\theta=2-\Tr U_p\approx\tfrac14a^4F^A_{\mu\nu}F^A_{\mu\nu}\qquad(\text{no sum over }\mu,\nu).
+\norm{1-U_p}^2=\abs{1-\ee^{\ii\theta}}^2=2-2\cos\theta=2-\Tr U_p .
 \end{equation}
-The weight $\prod_p\ee^{\frac\beta2\Tr U_p}$, with one factor for each unoriented plaquette, is up to a constant $\exp[-\frac{\beta}{16}\int F^A_{\mu\nu}F^A_{\mu\nu}]$. This is $\ee^{-\Scl}$ for the gauge field if $\beta=4/g^2$. For small $g$ a plaquette fluctuates around $1$ by an amount of order $g$.
+By the Baker--Campbell--Hausdorff formula for \eqref{eq:lattice-wilsonline}, a smooth connection gives $U_p=\exp(-\ii a^2F^A_{\mu\nu}(x)t_A+O(a^3))$ for a fixed plane $(\mu,\nu)$, with $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu-\ii[A_\mu,A_\nu]$. Because $t_A=\frac12\sigma_A$ satisfies $\Tr(t_A)=0$ and $\Tr(t_At_B)=\frac12\delta_{AB}$ (equivalently $F^A_{\mu\nu}t_A$ has eigenvalues $\pm\frac12\abs{F_{\mu\nu}}$, so $\theta=\frac12a^2\abs{F_{\mu\nu}}+O(a^3)$), expanding $U_p=\mathbf 1_2-\ii a^2F^A_{\mu\nu}t_A-\frac1{2!}a^4F^A_{\mu\nu}F^B_{\mu\nu}t_At_B+O(a^5)$ combines the Taylor factor $\frac1{2!}$ with $\Tr(t_At_B)=\frac12\delta_{AB}$:
+\begin{equation}\label{eq:lattice-plaq-exp}
+2-\Tr U_p=\frac1{2!}a^4F^A_{\mu\nu}F^B_{\mu\nu}\Tr(t_At_B)+O(a^6)=\frac14a^4\,\delta_{AB}F^A_{\mu\nu}F^B_{\mu\nu}+O(a^6)\qquad(\text{no sum over }\mu,\nu).
+\end{equation}
+Multiplying $-(2-\Tr U_p)$ by $\frac\beta2$ gives $-\frac\beta8a^4\delta_{AB}F^A_{\mu\nu}F^B_{\mu\nu}$ for one unoriented plaquette $p=(x;\mu<\nu)$, and rewriting the sum over the six unoriented coordinate planes $0\le\mu<\nu\le3$ per site as $\frac12\sum_{\mu,\nu=0}^3$ over all sixteen ordered index pairs $(\mu,\nu)$ supplies a fourth factor of $\frac12$:
+\begin{align}\label{eq:lattice-wilson-cont}
+\sum_{p=(x;\mu<\nu)}\frac\beta2(\Tr U_p-2)
+&=-\frac\beta8\sum_xa^4\sum_{0\le\mu<\nu\le3}\delta_{AB}F^A_{\mu\nu}(x)F^B_{\mu\nu}(x)+O(a^2)\nonumber\\
+&=-\frac\beta{16}\int\dd^4x\sum_{\mu,\nu=0}^3\delta_{AB}F^A_{\mu\nu}F^B_{\mu\nu}+O(a^2).
+\end{align}
+Thus $\prod_p\ee^{\frac\beta2\Tr U_p}$, with one factor for each unoriented plaquette, reproduces $\ee^{-\Scl}$ for the gauge field in \eqref{eq:intro-action} at $\beta=4/g^2$ ($\frac\beta{16}=\frac1{4g^2}$). For large $\beta$ a plaquette fluctuates around $1$ by $\norm{1-U_p}=O(\beta^{-1/2})=O(g)$.
 
-\paragraph{The cutoff.} The gluino operator of Section~\ref{sec:lattice-overlap} is defined only if no plaquette is far from $1$. We therefore multiply the Wilson weight by a smooth function $c(U_p)$ that vanishes outside a small ball. Its radius is chosen once and for all, as follows. Theorem~\ref{thm:index} below provides a number $\varepsilon_*\in(0,\frac1{120}]$ such that the index of the gluino operator is a multiple of four whenever $\norm{1-U_p}\le\varepsilon_*$ for all $p$. This number is a property of the gluino operator alone. It does not depend on $n$, $a$ or $\beta$. We set
+\paragraph{The cutoff.} The overlap gluino operator of Section~\ref{sec:lattice-overlap} requires $H$ in \eqref{eq:lattice-wilson} to have a spectral gap, which fails only on rough lattice configurations where some plaquette is far from $1$. Following L\"uscher~\cite{luescher}, we therefore multiply the Wilson weight by a smooth factor $c(U_p)$ supported in a fixed ball $\norm{1-U_p}<\varepsilon_0$. Theorem~\ref{thm:index} below provides $\varepsilon_*\in(0,\frac1{120}]$, depending solely on the kinematics of the overlap operator and independent of $n$, $a$ and $\beta$, such that the gluino index is a multiple of four whenever $\norm{1-U_p}\le\varepsilon_*$ for all $p$. We set
 \begin{equation}\label{eq:lattice-radius}
 \varepsilon_0=\varepsilon_* .
 \end{equation}
+Three mechanisms ensure that this fixed cutoff preserves the continuum physics and that large plaquette fluctuations never contribute as the lattice spacing $a_N\to0$:
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Exponential suppression of rough plaquettes by asymptotic freedom.} Along the continuum limit $a_N\to0$ at fixed physical coupling $g(a_0)$, the bare inverse coupling diverges as $\beta_N=4/g_N^2\sim\frac3{\pi^2}\log(a_0/a_N)\to\infty$ (Theorem~\ref{thm:trajectory}). Typical bare plaquette fluctuations have size $\norm{1-U_p}=O(\beta_N^{-1/2})=O(g_N)\to0$, whereas $\varepsilon_0$ is fixed. Reaching the cutoff boundary $\norm{1-U_p}\ge\varepsilon_0$ costs Wilson action $\frac{\beta_N}2(2-\Tr U_p)\ge\frac12\beta_N\varepsilon_0^2=\frac{2\varepsilon_0^2}{g_N^2}$ on a single plaquette and carries Boltzmann weight $O(\ee^{-2\varepsilon_0^2/g_N^2})$, vanishing faster than any power of $a_N$. In the renormalization group, fluctuations exceeding the much smaller threshold $t_s=O((\log\beta_s)^p\beta_s^{-1/2})\ll\varepsilon_0$ already fall into the polymer large-field region and decay super-exponentially at every scale (Proposition~\ref{prop:large} and Lemma~\ref{lem:step-first}).
+\item \emph{Survival of all smooth fields and topological sectors.} Any smooth continuum connection, including an instanton of physical size $\rho>0$, satisfies $\norm{1-U_p}=O((a_N/\rho)^2)<\varepsilon_0$ once $a_N\ll\rho\sqrt{\varepsilon_0}$. The admissibility ball excises only lattice-scale dislocations across which topological charge could slip continuously, partitioning the space of admissible fields into topological sectors with exact integer index $\nu\in4\Z$ (Theorem~\ref{thm:index}).
+\item \emph{Renormalization-group irrelevance inside the small-field ball.} Near $U_p=1$, $\log(c(U_p)/c(1))=-\kappa\norm{1-U_p}^2+O(\norm{1-U_p}^4)$ with $\kappa\ge0$ \eqref{eq:step-collar}: the quadratic term shifts the bare coupling by a finite constant, $\beta_N=\beta_{\mathrm{bare}}+2\kappa$ \eqref{eq:step-shift} (absorbed into the trajectory matching of Theorems~\ref{thm:oneloop} and~\ref{thm:trajectory}), while the quartic and higher remainders correspond to operators of dimension at least six suppressed by $a_N^2$, which contract by $O(L^{-1})$ per renormalization-group step (Lemma~\ref{lem:step-first} and Theorem~\ref{thm:inherited}).
+\end{enumerate}
 
 \begin{definition}[Weight of the gauge field]\label{def:weight}
 Let $f(U)=\exp\bigl[-\bigl(1-4\varepsilon_0^{-2}(2-\Tr U)\bigr)^{-1}\bigr]$ if $2-\Tr U<\frac14\varepsilon_0^2$, and $f(U)=0$ otherwise. For $U\in\SU(2)$ put
@@ -75,15 +91,34 @@ The weight of a gauge field is $\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu}$ (
 \label{fig:lattice-links}
 \end{figure}
 
-The convolution in \eqref{eq:lattice-weight} gives $W_\beta$ a property that will be essential in Section~\ref{sec:limits}. A function $W$ on a group is of \emph{positive type} if the matrices $W(U_i^{-1}U_j)$ are positive semidefinite.
+The convolution in \eqref{eq:lattice-weight} gives $W_\beta$ a property that will be essential in Section~\ref{sec:limits}. A function $W$ on a group is of \emph{positive type} if the Hermitian kernels $W_{\bar\jmath i}:=W(U_j^{-1}U_i)$ are positive semidefinite.
 
 \begin{lemma}\label{lattice:weight}
-$W_\beta$ is smooth, nonnegative, invariant under conjugation and under $U\mapsto U^{-1}$, positive at $U=1$, and zero unless $\norm{1-U}<\varepsilon_0$. For $U_1,\dots,U_k\in\SU(2)$ and $z_1,\dots,z_k\in\C$ one has $\sum_{i,j}\bar z_iz_jW_\beta(U_i^{-1}U_j)\ge0$.
+$W_\beta$ is smooth, nonnegative, invariant under conjugation and under $U\mapsto U^{-1}$, positive at $U=1$, and zero unless $\norm{1-U}<\varepsilon_0$. For any $U_1,\dots,U_k\in\SU(2)$ and $(z^1,\dots,z^k)\in\C^k$ with $\bar z^{\bar\jmath}=\overline{z^j}$, the kernel $(W_\beta)_{\bar\jmath i}:=W_\beta(U_j^{-1}U_i)$ satisfies
+\[
+\bar z^{\bar\jmath}\,z^i\,(W_\beta)_{\bar\jmath i}\ge0 .
+\]
 \end{lemma}
 \begin{proof}
-By \eqref{eq:lattice-chord} $f$ is a smooth function of the conjugacy class, supported in $\norm{1-U}\le\frac12\varepsilon_0$; at the edge it is smooth like $\ee^{-1/t}$ at $t=0$. Invariance of Haar measure carries these properties over to $c$, and $c(1)=\int f^2>0$. If the integrand of $c(U)$ is not zero, then $\norm{1-U}=\norm{V-U^{-1}V}\le\norm{V-1}+\norm{1-U^{-1}V}<\varepsilon_0$.
-
-Products, taken entry by entry, of positive semidefinite matrices are positive semidefinite. So the two factors can be treated separately. The substitution $V\mapsto U_i^{-1}V$ gives $c(U_i^{-1}U_j)=\int f(U_i^{-1}V)f(U_j^{-1}V)\,\dd V$, hence $\sum\bar z_iz_jc(U_i^{-1}U_j)=\int\abs{\sum_jz_jf(U_j^{-1}V)}^2\dd V\ge0$. Next, $\Tr(U_i^{-1}U_j)=\sum_{k,l}\overline{(U_i)_{kl}}(U_j)_{kl}$ is a Gram matrix. Its entrywise powers are positive semidefinite, and so is the exponential series, whose coefficients are positive.
+By \eqref{eq:lattice-chord}, $f(U)$ is a smooth class function supported in $\norm{1-U}\le\frac12\varepsilon_0$. Bi-invariance of Haar measure carries smoothness, conjugation invariance and $U\mapsto U^{-1}$ symmetry to $c$, with
+\begin{align*}
+c(1)&=\int_{\SU(2)}f(V)^2\,\dd V>0,\\
+f(V)f(U^{-1}V)\ne0&\implies\norm{1-U}=\norm{V-U^{-1}V}\le\norm{V-1}+\norm{1-U^{-1}V}<\varepsilon_0 .
+\end{align*}
+Set $c_{\bar\jmath i}:=c(U_j^{-1}U_i)$, $G_{\bar\jmath i}:=\Tr(U_j^{-1}U_i)$, $f_i(V):=f(U_i^{-1}V)$ and $M:=z^iU_i\in\operatorname{Mat}_2(\C)$, with matrix entries $M^a{}_b=z^i(U_i)^a{}_b$. Substituting $V\mapsto U_j^{-1}V$ and using $U_j^{-1}=U_j^\dagger$ yield
+\begin{align*}
+\bar z^{\bar\jmath}\,z^i\,c_{\bar\jmath i}
+&=\int_{\SU(2)}\bar z^{\bar\jmath}\,z^i\,f(U_j^{-1}V)f(U_i^{-1}V)\,\dd V
+ =\int_{\SU(2)}\abs{z^if_i(V)}^2\,\dd V\ge0,\\
+\bar z^{\bar\jmath}\,z^i\,G_{\bar\jmath i}
+&=\bar z^{\bar\jmath}\,z^i\,\Tr(U_j^\dagger U_i)
+ =\Tr(M^\dagger M)=(M^\dagger)^b{}_a\,M^a{}_b\ge0 .
+\end{align*}
+Since entrywise products $(A\circ B)_{\bar\jmath i}:=A_{\bar\jmath i}B_{\bar\jmath i}$ of positive-semidefinite Hermitian kernels remain positive semidefinite, every entrywise power $(G_{\bar\jmath i})^m$ ($m\ge0$) and hence
+\[
+(W_\beta)_{\bar\jmath i}=c_{\bar\jmath i}\sum_{m=0}^\infty\frac{(\beta/2)^m}{m!}\,(G_{\bar\jmath i})^m\qquad(\text{no sum over }\bar\jmath,i)
+\]
+is positive semidefinite.
 \end{proof}
 
 The meaning of the last property is seen in the integral over the gauge field alone. Consider functions $\Psi$ of the spatial links of one time slice. Let $M$ be multiplication by the square root of $\prod W_\beta(U_p)$ over the spatial plaquettes, let $K$ be the integral operator with kernel $\prod_eW_\beta(U'_eU_e^{-1})$ over the spatial links, and let $P$ be the projection to gauge-invariant functions. $K$ is positive by Lemma~\ref{lattice:weight}, applied to each link, and $M$ and $K$ commute with $P$. So
@@ -121,11 +156,9 @@ For the second formula write each $P$ as an integral over gauge transformations 
 \label{fig:lattice-transfer}
 \end{figure}
 
-Near $U=1$ the function $\log c(U)$ is a constant minus a multiple of $2-\Tr U$, up to terms of higher order. The cutoff shifts the bare coupling $\beta$ by a finite number and adds terms of higher dimension. In the integral it removes configurations whose Wilson weight is of the order $\ee^{-\beta\varepsilon_0^2/2}$.
-
 \subsection{The gluino on the lattice}\label{sec:lattice-overlap}
 
-The gluino is in the adjoint representation. For $U\in\SU(2)$ let $\Ad U$ be the $3\times3$ matrix with $U\sigma_BU^{-1}=\sum_A(\Ad U)_{AB}\,\sigma_A$, and for a $2\times2$ matrix $X$ let $\operatorname{ad}X$ be the matrix of $\sigma_B\mapsto[X,\sigma_B]$ in the same basis.
+The gluino is in the adjoint representation. For $U\in\SU(2)$ let $\Ad U$ be the $3\times3$ matrix defined by $U\sigma_BU^{-1}=(\Ad U)^A{}_B\,\sigma_A$, and for a $2\times2$ matrix $X$ let $\operatorname{ad}X$ be the matrix of $\sigma_B\mapsto[X,\sigma_B]=(\operatorname{ad}X)^A{}_B\,\sigma_A$ in the Pauli basis (with colour metric $\delta_{AB}$).
 
 \begin{proposition}[The adjoint representation]\label{prop:adjoint}\step{01}
 $\Ad$ is a homomorphism into the real orthogonal matrices. For traceless $X$, $Y$ and arbitrary $Z$
@@ -135,13 +168,26 @@ $\Ad$ is a homomorphism into the real orthogonal matrices. For traceless $X$, $Y
 Moreover $\norm{\Ad U-1}\le2\norm{U-1}$.
 \end{proposition}
 \begin{proof}
-The matrix elements are $(\Ad U)_{AB}=\frac12\Tr(\sigma_AU\sigma_BU^{-1})$. They are real because the $\sigma_A$ are Hermitian, and $(\Ad U)^{-1}=\Ad U^{-1}=(\Ad U)^T$ by cyclicity. For $X=\sum x_A\sigma_A$ one has $(\operatorname{ad}X)_{CB}=2\ii\sum_Ax_A\epsilon^{ABC}$, so $\Tr(\operatorname{ad}X\operatorname{ad}Y)=8\sum x_Ay_A=4\Tr(XY)$. These matrices are antisymmetric. Transposition changes the sign of $\Tr(\operatorname{ad}X\{\operatorname{ad}Y,\operatorname{ad}Z\})$, which is therefore zero. If $U$ has the eigenvalues $\ee^{\pm\ii\theta}$, then $\Ad U$ has the eigenvalues $1,\ee^{\pm2\ii\theta}$, and $\abs{\ee^{2\ii\theta}-1}\le2\abs{\ee^{\ii\theta}-1}$.
+Hermiticity of $\sigma_A$ and trace cyclicity give reality and orthogonality:
+\begin{align*}
+(\Ad U)^A{}_B&=\tfrac12\delta^{AC}\Tr(\sigma_CU\sigma_BU^{-1})\in\R,\\
+\bigl((\Ad U)^T\bigr)^B{}_A&=\tfrac12\delta^{BC}\Tr(\sigma_AU^{-1}\sigma_CU)=\bigl(\Ad(U^{-1})\bigr)^B{}_A .
+\end{align*}
+Expanding $X=x^A\sigma_A$ and $Y=y^A\sigma_A$ gives $(\operatorname{ad}X)^C{}_B=2\ii\,\epsilon^C{}_{AB}x^A=-(\operatorname{ad}X)_B{}^C$, whence
+\begin{align*}
+\Tr(\operatorname{ad}X\,\operatorname{ad}Y)&=(\operatorname{ad}X)^C{}_B(\operatorname{ad}Y)^B{}_C=8\,\delta_{AB}x^Ay^B=4\Tr(XY),\\
+\Tr\bigl(\operatorname{ad}X\,\{\operatorname{ad}Y,\operatorname{ad}Z\}\bigr)&=\Tr\Bigl(\bigl(\operatorname{ad}X\,\{\operatorname{ad}Y,\operatorname{ad}Z\}\bigr)^T\Bigr)=-\Tr\bigl(\operatorname{ad}X\,\{\operatorname{ad}Y,\operatorname{ad}Z\}\bigr)=0 .
+\end{align*}
+If $U$ has eigenvalues $\ee^{\pm\ii\theta}$, then $\Ad U$ has eigenvalues $1,\ee^{\pm2\ii\theta}$, and
+\[
+\norm{\Ad U-1}=\abs{\ee^{2\ii\theta}-1}=\abs{\ee^{\ii\theta}+1}\,\abs{\ee^{\ii\theta}-1}\le2\norm{U-1}.
+\]
 \end{proof}
 Apart from the norm bound this is the Lean theorem \lean{Paper/Step01.lean}{Paper.step01}.
 
 All three statements have consequences. Reality makes the gluino integral real (Section~\ref{sec:lattice-pf}). The vanishing cubic trace is the absence of a gauge anomaly. The factor $4$ is the ratio of the couplings of an adjoint and a doublet to the topological charge. It is the origin of the discrete chiral symmetry.
 
-Gluino fields $\lambda_{x\alpha A}$ carry a spinor index $\alpha\in\{1,\dots,4\}$ and a colour index $A\in\{1,2,3\}$. The covariant shift is
+Gluino fields $\lambda_\alpha^A(x)$ carry a lower spinor index $\alpha\in\{1,\dots,4\}$ and an upper colour index $A\in\{1,2,3\}$. The covariant shift is
 \begin{equation}\label{eq:lattice-shift}
 (T_\mu\psi)(x)=\epsilon_\mu(x)\,\Ad U_{x,\mu}\,\psi(x+\hat\mu),
 \end{equation}
@@ -218,13 +264,23 @@ H_\rho^2\ge1-30\,\varepsilon,\qquad\norm{H_\rho}\le13 .
 In particular $H^2\ge\frac12$ if all plaquettes satisfy $\norm{1-U_p}\le\frac1{120}$.
 \end{proposition}
 \begin{proof}
-Write $\Dw-1=A+G$ with the Hermitian part $A=-1+\sum u_\mu$ and the anti-Hermitian part $G=\sum\gamma^\mu s_\mu$. Then $H=\gamma_5(A+G)$ is Hermitian and $H^2=(A-G)(A+G)=A^2+[A,G]-G^2$. Since $T_\mu$ is unitary, $-s_\mu^2=2u_\mu-u_\mu^2$. The terms $2u_\mu$ and $u_\mu^2$ cancel between $A^2$ and $-G^2$, and
+Decompose $\Dw-1=A+G$ into $A=-1+\sum_\mu u_\mu=A^\dagger$ and $G=\sum_\mu\gamma^\mu s_\mu=-G^\dagger$. Unitarity of $T_\mu$ gives $-s_\mu^2=2u_\mu-u_\mu^2$, so the diagonal terms $2u_\mu$ and $u_\mu^2$ cancel in $H_\rho^2=(A-G)(A+G)=A^2+[A,G]-G^2$:
 \begin{equation}\label{eq:lattice-H2}
-H^2=1+\sum_{\mu\ne\nu}u_\mu u_\nu+\sum_{\mu\ne\nu}\gamma^\mu[u_\nu,s_\mu]-\sum_{\mu<\nu}\gamma^\mu\gamma^\nu[s_\mu,s_\nu].
+H_\rho^2=1+\sum_{\mu\ne\nu}u_\mu u_\nu+\sum_{\mu\ne\nu}\gamma^\mu[u_\nu,s_\mu]-\sum_{\mu<\nu}\gamma^\mu\gamma^\nu[s_\mu,s_\nu].
 \end{equation}
-Two shifts commute up to the transport around a plaquette, so $\norm{[T_\mu,T_\nu]}\le\varepsilon$ and $\norm{[T_\mu,T^\dagger_\nu]}\le\varepsilon$. Each commutator in \eqref{eq:lattice-H2} is a sum of four of these with coefficients $\pm\frac14$. Its norm is at most $\varepsilon$, and there are $12+6$ of them.
-
-If the factors $u_\mu$, $u_\nu$ commuted, their product would be nonnegative. In general let $X_\mu=(1-T_\mu)/\sqrt2$. Then $u_\mu=X_\mu^\dagger X_\mu$ and $u_\mu u_\nu=X_\mu^\dagger u_\nu X_\mu+X_\mu^\dagger[X_\mu,u_\nu]$. The first term is nonnegative and the second is at most $\sqrt2\cdot\varepsilon/\sqrt2=\varepsilon$ in norm. The twelve ordered pairs give at least $-12\varepsilon$. In total $H^2\ge1-(12+6+12)\varepsilon$. Finally $\norm H\le1+\sum_\mu(\norm{u_\mu}+\norm{s_\mu})\le1+4\cdot3$. For the last statement, Proposition~\ref{prop:adjoint} gives $\varepsilon=\frac1{60}$.
+Since two shifts commute up to a plaquette holonomy, $\norm{[T_\mu,T_\nu]}\le\varepsilon$ and $\norm{[T_\mu,T_\nu^\dagger]}\le\varepsilon$, while setting $X_\mu:=(1-T_\mu)/\sqrt2$ ($u_\mu=X_\mu^\dagger X_\mu\ge0$, $\norm{X_\mu}\le\sqrt2$) gives
+\begin{align*}
+\norm{[u_\nu,s_\mu]}&\le\tfrac14\cdot4\varepsilon=\varepsilon\quad(12\text{ pairs}),\qquad
+\norm{[s_\mu,s_\nu]}\le\tfrac14\cdot4\varepsilon=\varepsilon\quad(6\text{ pairs}),\\
+u_\mu u_\nu&=X_\mu^\dagger u_\nu X_\mu+X_\mu^\dagger[X_\mu,u_\nu]
+ \ge-\norm{X_\mu}\,\norm{[X_\mu,u_\nu]}\ge-\sqrt2\cdot\frac{\varepsilon}{\sqrt2}=-\varepsilon\quad(12\text{ pairs}).
+\end{align*}
+Summing the three bounds in \eqref{eq:lattice-H2} and bounding each shift directly yield
+\[
+H_\rho^2\ge1-(12+12+6)\varepsilon=1-30\,\varepsilon,\qquad
+\norm{H_\rho}\le1+\sum_{\mu=0}^3\bigl(\norm{u_\mu}+\norm{s_\mu}\bigr)\le1+4(2+1)=13 .
+\]
+For $\rho=\Ad$, Proposition~\ref{prop:adjoint} gives $\varepsilon\le2\norm{1-U_p}\le\frac1{60}$, hence $H^2\ge1-\frac{30}{60}=\frac12$.
 \end{proof}
 
 The sign function is not a polynomial, so $D$ connects distant sites. The gap keeps this harmless.
@@ -237,7 +293,12 @@ There are constants $C_0,\kappa_0>0$, independent of $n$ and of the gauge field,
 with the periodic distance $\abs{x-y}$. $D$ is a smooth function of the links on the open set where $\norm{1-U_p}<\frac1{100}$ for all $p$.
 \end{proposition}
 \begin{proof}
-The spectrum of $H^2$ lies in $[\frac12,169]$, and $\sgn H=H(H^2)^{-1/2}$. The function $z^{-1/2}$ is analytic away from the negative half axis. By Bernstein's theorem there are polynomials $q_k$ of degree $k$ with $\abs{z^{-1/2}-q_k(z)}\le C\rho^k$ on this interval for a fixed $\rho<1$. The operator $Hq_k(H^2)$ connects only sites at distance at most $2k+1$. For $\abs{x-y}>2k+1$ the matrix element of $\sgn H$ is therefore at most $13C\rho^k$. On the larger set $H^2>1-\frac{30}{50}=\frac25$, and $\sgn H$ is a contour integral of the resolvent of $H$, which is smooth in the links.
+By Proposition~\ref{prop:gap}, $\operatorname{spec}(H^2)\subset[\frac12,169]$ and $\sgn H=H(H^2)^{-1/2}$. By Bernstein's theorem for $z^{-1/2}$ on $[\frac12,169]$, there exist degree-$k$ polynomials $q_k$ and $\rho\in(0,1)$ such that, since $(Hq_k(H^2))(x,y)=0$ whenever $\abs{x-y}>2k+1$,
+\begin{align*}
+\sup_{z\in[\frac12,169]}\abs{z^{-1/2}-q_k(z)}&\le C\rho^k,\\
+\norm{(\sgn H)(x,y)}&=\norm[\big]{\bigl(H((H^2)^{-1/2}-q_k(H^2))\bigr)(x,y)}\le13\,C\rho^k\qquad(\abs{x-y}>2k+1).
+\end{align*}
+On the open set $\norm{1-U_p}<\frac1{100}$ one still has $H^2>1-\frac{30}{50}=\frac25$, so $\sgn H$ is given by a fixed Dunford--Taylor contour integral of $(z-H)^{-1}$ and depends smoothly on the links.
 \end{proof}
 
 The gap, the decay with explicit constants, namely $300\,(\frac{511}{512})^{\lfloor r/2\rfloor}$ at maximum distance $r$ for each matrix element, and the relation \eqref{eq:lattice-gw} are contained in the Lean theorem \lean{Paper/Step02.lean}{Paper.step02}. In physical units the range of $D$ is a fixed number of lattice spacings. It shrinks to zero in the continuum limit.
@@ -266,9 +327,9 @@ The adjoint links are real, so $T_\mu^T=T_\mu^\dagger$. Transposition fixes $u_\
 So $D_m^TC=CD_m$, and $(CD_m)^T=-D_m^TC=-CD_m$.
 \end{proof}
 
-Antisymmetry is what a Majorana fermion needs. The gluino is one real four-component field with weight $\exp(\frac12\lambda^TCD\lambda)$, where $\lambda^TCD\lambda=\sum\lambda_i(CD)_{ij}\lambda_j$ and $i=(x,\alpha,A)$ runs over the $12n^4$ components. The $\lambda_i$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and is a fixed constant on the product of all $\lambda_i$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$. Then $\frac12\lambda^TCD\lambda$ becomes $-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
+Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with composite index $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper bilinear form $(CD_m)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_m=((D_m)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and takes a fixed constant on the top monomial of all $\lambda_I$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
 
-For anticommuting sources $\eta_i$ we study the generating polynomial
+For anticommuting sources $\eta^I$ (with $\eta^T\lambda=\eta^I\lambda_I$) we study the generating polynomial
 \begin{equation}\label{eq:lattice-source}
 \mathcal G_m(U;\eta)=\int\dd\lambda\,\exp\bigl(\tfrac12\lambda^TCD_m\lambda+\eta^T\lambda\bigr).
 \end{equation}
@@ -282,13 +343,17 @@ Let $\Gamma=\gamma_5(1-D)$ and $\nu=\Tr\Gamma$. For all real $\varphi$
 where $n_\pm$ is the number of zero modes of $D$ with $\gamma_5=\pm1$.
 \end{proposition}
 \begin{proof}
-Substitute $\lambda\to\ee^{\ii\varphi\Gamma}\lambda$. The quadratic form is invariant, since $\Gamma^TC=(1-D^T)\gamma_5^TC=C(1-D)\gamma_5$ and
+Under $\lambda\mapsto\ee^{\ii\varphi\Gamma}\lambda$, the identities $\Gamma^TC=(1-D^T)\gamma_5^TC=C(1-D)\gamma_5$ and \eqref{eq:lattice-gw} give
 \[
-\Gamma^TCD+CD\Gamma=C\bigl((1-D)\gamma_5D+D\gamma_5(1-D)\bigr)=C\bigl(\gamma_5D+D\gamma_5-2D\gamma_5D\bigr)=0 .
+\Gamma^TCD+CD\Gamma=C\bigl((1-D)\gamma_5D+D\gamma_5(1-D)\bigr)=C\bigl(\gamma_5D+D\gamma_5-2D\gamma_5D\bigr)=0,
 \]
-For a linear substitution $\int\dd\lambda\,F(X\lambda)=\det X\int\dd\lambda\,F(\lambda)$. The determinant is $\ee^{\ii\varphi\Tr\Gamma}$.
+while the Berezin Jacobian $\int\dd\lambda\,F(X\lambda)=(\det X)\int\dd\lambda\,F(\lambda)$ supplies $\det(\ee^{\ii\varphi\Gamma})=\ee^{\ii\varphi\Tr\Gamma}=\ee^{\ii\varphi\nu}$.
 
-Because $\Tr\gamma_5=0$, $\nu=-\frac12\Tr\gamma_5\mathsf V=-\frac12\Tr\sgn H$. If $r$ of the $12n^4$ eigenvalues of $H$ are positive, then $\nu=6n^4-r$. For the last formula decompose the space into eigenspaces of $\mathsf V$. By $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$ the matrix $\gamma_5$ maps the eigenspace of $v$ to that of $\bar v$. For nonreal $v$ these are orthogonal, and $\Gamma$ has no diagonal elements there. At $v=1$ we have $1-D=0$. At $v=-1$, which is the kernel of $D$, $\Gamma=\gamma_5$.
+Since $\Tr\gamma_5=0$ and $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$, $\gamma_5$ pairs orthogonal $\mathsf V$-eigenspaces $E_v$ and $E_{\bar v}$ for $v\notin\{\pm1\}$, whereas $1-D=0$ on $E_1$ and $\Gamma=\gamma_5$ on $E_{-1}=\ker D$:
+\[
+\nu=\Tr\bigl(\gamma_5\tfrac12(1-\mathsf V)\bigr)=-\tfrac12\Tr\sgn H=6n^4-r=\Tr_{E_{-1}}(\gamma_5)=n_+-n_-\in\Z,
+\]
+where $r$ is the number of positive eigenvalues of $H$.
 \end{proof}
 
 The first identity, for every insertion, and its infinitesimal form are checked in Lean (\lean{Paper/Step04.lean}{Paper.step04}, parts 2 and 3). On fields that vary slowly $\Gamma$ acts like $\gamma_5$. At the corners of momentum space that belong to the doublers $\Gamma=0$. The phase $\ee^{\ii\varphi\nu}$ is the axial anomaly: the integrand is invariant and the measure is not. A rotation is a symmetry of the full theory only if $\varphi\nu\in2\pi\Z$ for every gauge field that contributes. The next question is therefore which values $\nu$ takes.
@@ -446,13 +511,16 @@ For every admissible gauge field $\Pf(CD_m)>0$ if $0<m\le1$, and $\Pf(CD)\ge0$. 
 is positive.
 \end{proposition}
 \begin{proof}
-\emph{Not zero.} $D_m=\frac{1+m}2+\frac{1-m}2\mathsf V$ with unitary $\mathsf V$, so $\norm{D_m\psi}\ge\bigl(\frac{1+m}2-\frac{1-m}2\bigr)\norm\psi=m\norm\psi$.
-
-\emph{Real.} Let $\mathcal J=-C\gamma_5$. This matrix is real and orthogonal, commutes with $C$, has determinant one, and satisfies $\mathcal J\,\overline{\gamma^\mu}=\gamma^\mu\mathcal J$. The links are real, so $\mathcal J\,\overline{D_m}=D_m\mathcal J$ and $\overline{CD_m}=C\mathcal J^{-1}D_m\mathcal J=\mathcal J^T(CD_m)\mathcal J$. The rule $\Pf(X^TMX)=\det X\,\Pf(M)$ gives $\overline{\Pf(CD_m)}=\Pf(CD_m)$.
-
-\emph{Sign.} At fixed gauge field $\Pf(CD_m)$ is a real continuous function of $m$. It is $1$ at $m=1$ and has no zero for $m>0$. Let $m\to0$.
-
-\emph{Partition function.} The integrand is continuous and nonnegative. At $U=1$ it is positive: by \eqref{eq:lattice-free} $D(p)$ is singular only at $p=0$, and this momentum does not occur for antiperiodic fields. Hence it is positive on an open set.
+\emph{Not zero.} Writing $D_m=\frac{1+m}2+\frac{1-m}2\mathsf V$ with unitary $\mathsf V$ gives
+\[
+\norm{D_m\psi}\ge\Bigl(\frac{1+m}2-\frac{1-m}2\Bigr)\norm\psi=m\norm\psi .
+\]
+\emph{Real.} The real orthogonal matrix $\mathcal J:=-C\gamma_5$ satisfies $\det\mathcal J=1$, $\mathcal JC=C\mathcal J$ and $\mathcal J\,\overline{\gamma^\mu}=\gamma^\mu\mathcal J$. Since $\Ad U$ is real, $\mathcal J\,\overline{D_m}=D_m\mathcal J$, whence $\Pf(X^TMX)=(\det X)\Pf(M)$ yields
+\[
+\overline{CD_m}=C\mathcal J^{-1}D_m\mathcal J=\mathcal J^T(CD_m)\mathcal J,\qquad
+\overline{\Pf(CD_m)}=(\det\mathcal J)\,\Pf(CD_m)=\Pf(CD_m).
+\]
+\emph{Sign and partition function.} At fixed $U$, $m\mapsto\Pf(CD_m)$ is real, continuous and nonvanishing on $(0,1]$ with $\Pf(CD_1)=\Pf(C)=1$, so $\Pf(CD_m)>0$ and $\Pf(CD_0)=\lim_{m\downarrow0}\Pf(CD_m)\ge0$. At $U=1$, antiperiodicity excludes $p=0$ in \eqref{eq:lattice-free}, so $\Pf(CD(1))>0$; continuity gives $\cZ_{\per,N}>0$.
 \end{proof}
 The statements on the Pfaffian are part of the Lean theorem \lean{Paper/Step03.lean}{Paper.step03}, which also contains the positivity of the partition function for gauge links on a lattice of half the spacing.
 
@@ -479,39 +547,41 @@ where $N$ labels the lattice spacing (Section~\ref{sec:block}). We divide once, 
 \end{equation}
 be the action, so that the density is $\ee^{-\mathcal S}$. For a link $e=(x,\mu)$ let $\partial_{e,A}$ be the derivative along $U_e\mapsto\ee^{-\ii st_A}U_e$ at $s=0$, which corresponds to a shift of the potential $aA^A_\mu$ by $s$. Derivatives $\partial/\partial\lambda_i$ act from the left.
 
-The quantum equations of motion express that a total derivative integrates to zero. For links this follows from the invariance of Haar measure, for Grassmann variables from the definition of the Berezin integral. In Section~\ref{sec:ward} we need them for transformations that mix links and gluinos. Let $v^A_e$ be odd and $w_i$ even polynomials in $\lambda$ with smooth coefficients in the links, and put
+The quantum equations of motion express that a total derivative integrates to zero. For links this follows from the invariance of Haar measure, for Grassmann variables from the definition of the Berezin integral. In Section~\ref{sec:ward} we need them for transformations that mix links and gluinos. Let $v_e^A$ be odd and $w_I$ even polynomials in $\lambda$ with smooth coefficients in the links, where $I=(x,\alpha,A)$ is the composite lower gluino slot and $\partial/\partial\lambda_I$ carries the dual upper slot, and put
 \begin{equation}\label{eq:lattice-delta}
-\delta=\sum_{e,A}v_e^A\,\partial_{e,A}+\sum_iw_i\frac\partial{\partial\lambda_i},\qquad \operatorname{div}\delta=\sum_{e,A}\partial_{e,A}v^A_e+\sum_i\frac{\partial w_i}{\partial\lambda_i}.
+\delta=\sum_e v_e^A\,\partial_{e,A}+w_I\frac\partial{\partial\lambda_I},\qquad \operatorname{div}\delta=\sum_e\partial_{e,A}v_e^A+\frac{\partial w_I}{\partial\lambda_I}.
 \end{equation}
 
 \begin{proposition}[Exact identities]\label{prop:exact}
 Let $F$ be a polynomial in $\lambda$ with smooth coefficients in the links.
 \begin{enumerate}[label=(\roman*)]
 \item $\om_{\per,N}(F^g)=\om_{\per,N}(F)$ with $F^g(U,\lambda)=F(U^g,\Ad g\,\lambda)$. The same holds for translations of the lattice and for the $384$ signed permutations $R$ of the axes. The reflection $R$ along a unit vector $\mathsf n=\hat\mu$ or $(\hat\mu\pm\hat\nu)/\sqrt2$ acts on the gluino by $\lambda(x)\mapsto\ii(\gamma\cdot\mathsf n)\gamma_5\,\lambda(R^{-1}x)$.
-\item For every link and every gluino component
+\item For every link $e$ and every gluino component $I=(x,\alpha,A)$
 \begin{align}
 \om_{\per,N}(\partial_{e,A}F)&=\om_{\per,N}\bigl((\partial_{e,A}\mathcal S)\,F\bigr),\label{eq:lattice-haar}\\
-\om_{\per,N}\bigl((D\lambda)_i\,F\bigr)&=-\sum_j(C^{-1})_{ij}\,\om_{\per,N}\Bigl(\frac{\partial F}{\partial\lambda_j}\Bigr).\label{eq:lattice-berezin}
+\om_{\per,N}\bigl((D\lambda)_I\,F\bigr)&=-(C^{-1})_{IJ}\,\om_{\per,N}\Bigl(\frac{\partial F}{\partial\lambda_J}\Bigr).\label{eq:lattice-berezin}
 \end{align}
 \item For $\delta$ as in \eqref{eq:lattice-delta}, $\om_{\per,N}(\delta F)=\om_{\per,N}\bigl((\delta\mathcal S-\operatorname{div}\delta)\,F\bigr)$.
 \item $\om_{\per,N}(F')=\om_{\per,N}(F)$ for $F'(U,\lambda)=F(U,\ee^{\ii\frac\pi2\Gamma}\lambda)$.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
-(i) $D(U^g)=\Ad g\,D(U)\,\Ad g^{-1}$, and $\Ad g$ is orthogonal with determinant one and commutes with $C$. Haar measure and $W_\beta$ are invariant. A translation or a reflection moves the hyperplanes where $\epsilon_\mu=-1$; a change of sign of $\lambda$ on some of the sites moves them back. Let $\Sigma=\ii(\gamma\cdot\mathsf n)\gamma_5$. Then $\Sigma^2=1$, $\Tr\Sigma=0$ and $\Sigma\gamma^\mu\Sigma=\sum_\nu R_{\mu\nu}\gamma^\nu$. Since $D=\frac12(1+M(M^\dagger M)^{-1/2})$ with $M=\Dw-1$, this gives $D(RU)=\Sigma R\,D(U)R^{-1}\Sigma$. By \eqref{eq:lattice-C}
+(i) Gauge invariance follows from $D(U^g)=\Ad g\,D(U)\,\Ad g^{-1}$, $\Ad g\in\SO(3)$ and invariance of $W_\beta$ and $\dd U$. Translations and reflections shift the antiperiodic seam $\epsilon_\mu=-1$, restored by local sign flips of $\lambda$. For $\Sigma:=\ii(\gamma\cdot\mathsf n)\gamma_5$ ($\Sigma^2=1$, $\det\Sigma=1$, $\Sigma\gamma^\mu\Sigma=R^\mu{}_\nu\gamma^\nu$), \eqref{eq:lattice-C} gives
 \[
+D(RU)=\Sigma R\,D(U)R^{-1}\Sigma,\qquad
 \Sigma^TC\Sigma=-\gamma_5^T(\gamma\cdot\mathsf n)^TC(\gamma\cdot\mathsf n)\gamma_5=\gamma_5^TC\gamma_5=C .
 \]
-So the exponent is invariant. The substitution has determinant one, since $\det\Sigma=1$ and the number of components per site is even. These reflections generate all signed permutations.
 
-(ii), (iii) The function $\ee^{-\mathcal S}F$ is smooth on the whole compact group of link fields. Indeed $D$ is smooth where $\norm{1-U_p}<\frac1{100}$, and the weight vanishes with all derivatives at the boundary of the smaller set $\norm{1-U_p}<\varepsilon_0$. In \eqref{eq:lattice-haar} the logarithmic derivative of $W_\beta$ is multiplied by $W_\beta$ and is not singular. The integral of $\partial_{e,A}(\ee^{-\mathcal S}v^A_eF)$ is zero because Haar measure is invariant, and the Berezin integral of $\partial(\ee^{-\mathcal S}w_iF)/\partial\lambda_i$ is zero because the integrand has no term of top degree. Expand both by the product rule. Since $\mathcal S$ and $w_i$ are even,
+(ii), (iii) Because $D$ is smooth on $\norm{1-U_p}<\frac1{100}$ and $W_\beta$ vanishes to all orders outside $\norm{1-U_p}<\varepsilon_0$, $\ee^{-\mathcal S}F$ is smooth on the compact link manifold. Integrating the total derivatives $\partial_{e,A}(\ee^{-\mathcal S}v_e^AF)$ and $\frac{\partial}{\partial\lambda_I}(\ee^{-\mathcal S}w_IF)$ to zero (with $\mathcal S$ and $w_I$ Grassmann-even) yields
 \begin{align*}
-\partial_{e,A}\bigl(\ee^{-\mathcal S}v^A_eF\bigr)&=\ee^{-\mathcal S}\bigl(v^A_e\,\partial_{e,A}F+(\partial_{e,A}v^A_e)F-v^A_e(\partial_{e,A}\mathcal S)F\bigr),\\
-\frac{\partial}{\partial\lambda_i}\bigl(\ee^{-\mathcal S}w_iF\bigr)&=\ee^{-\mathcal S}\Bigl(w_i\frac{\partial F}{\partial\lambda_i}+\frac{\partial w_i}{\partial\lambda_i}F-w_i\frac{\partial\mathcal S}{\partial\lambda_i}F\Bigr).
+0&=\int\dd U\,\dd\lambda\,\partial_{e,A}\bigl(\ee^{-\mathcal S}v_e^AF\bigr)
+  =\int\dd U\,\dd\lambda\,\ee^{-\mathcal S}\bigl(v_e^A\,\partial_{e,A}F+(\partial_{e,A}v_e^A)F-v_e^A(\partial_{e,A}\mathcal S)F\bigr),\\
+0&=\int\dd U\,\dd\lambda\,\frac{\partial}{\partial\lambda_I}\bigl(\ee^{-\mathcal S}w_IF\bigr)
+  =\int\dd U\,\dd\lambda\,\ee^{-\mathcal S}\Bigl(w_I\frac{\partial F}{\partial\lambda_I}+\frac{\partial w_I}{\partial\lambda_I}F-w_I\frac{\partial\mathcal S}{\partial\lambda_I}F\Bigr),
 \end{align*}
-The sum over all links and components is (iii). With $v=1$ and with $w=1$ for one link or component the same formulas give (ii), because $\partial\mathcal S/\partial\lambda_i=-(CD\lambda)_i$.
+whose sum is (iii). Specializing to a single link or component and substituting $\partial\mathcal S/\partial\lambda_J=-(CD\lambda)^J=-C^{JK}(D\lambda)_K$ followed by contraction with $(C^{-1})_{IJ}$ gives (ii).
 
-(iv) is \eqref{eq:lattice-axial} at $\varphi=\frac\pi2$ together with Theorem~\ref{thm:index}.
+(iv) Combine \eqref{eq:lattice-axial} at $\varphi=\frac\pi2$ with $\nu\in4\Z$ (Theorem~\ref{thm:index}).
 \end{proof}
 Gauge invariance is part 1 of \lean{Paper/Step04.lean}{Paper.step04}, and \eqref{eq:lattice-haar} is \lean{Paper/Variation.lean}{Paper.link_identity}, both with gauge links on the lattice of half the spacing.
 

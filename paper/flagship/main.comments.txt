@@ -132,3 +132,51 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: removed the redundant "The second advantage is compactness" comparison paragraph and stated the normalized Haar measure dU_{x,\mu} on SU(2) \cong S^3 directly inside the Wilson-line definition paragraph.
 ================================================================================
+
+================================================================================
+[2026-12-31 07:34 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.1 ("Links, plaquettes and the weight of the gauge field"), Pages 8-9 (5 inline comments + permanent cross-repository writing-skill and index-variance rules)
+
+Comment 4.1 — Location: Eq. (2.4), operator norm of 1 - U_p
+Selected Excerpt:
+\|1 - U_p\|^2
+Verbatim User Comment:
+稍微补充定义一下|1-U_p||^2
+Status / Action Summary:
+Addressed: defined the C^d operator (spectral) norm \|X\| := \sup_{|v|=1} |Xv| = \sqrt{\lambda_{\max}(X^\dagger X)} explicitly before Eq. (2.4) and displayed \|1 - U_p\|^2 = |1 - e^{i\theta}|^2 = 2 - 2\cos\theta = 2 - \Tr U_p for U_p \in SU(2) with eigenvalues e^{\pm i\theta}.
+
+Comment 4.2 — Location: Paragraph "The cutoff."
+Selected Excerpt:
+The gluino operator of Section 2.2 is defined only if no plaquette is far from 1.
+Verbatim User Comment:
+我觉得得讲一下，凭什么这么设定，即，凭什么可以cut off后得到物理，或者至少argue一下我们后面如何看到gauge field真的不会有过大的涨落
+Status / Action Summary:
+Addressed: added an explicit three-point justification in "The cutoff." explaining (1) exponential suppression O(e^{-2\varepsilon_0^2/g_N^2}) of O(1) plaquette excursions by asymptotic freedom (\beta_N \sim \frac{3}{\pi^2}\log(a_0/a_N) \to \infty, typical fluctuations O(g_N) \to 0) and multiscale polymer large-field bounds (Proposition 5.7, Lemma 5.9), (2) survival of all smooth continuum fields and instantons of physical scale \rho \gg a_N inside \|1 - U_p\| < \varepsilon_0 with exact topological sector decomposition \nu \in 4\mathbb Z (Theorem 2.9), and (3) RG irrelevance of \log c(U_p) near U_p = 1 (finite bare shift \beta_N = \beta_{\mathrm{bare}} + 2\kappa plus dimension-\ge 6 remainders contracting as O(L^{-1}) per step, Theorem 5.8).
+
+Comment 4.3 — Location: Continuum limit of Wilson plaquette weight \prod_p e^{(\beta/2)\Tr U_p}
+Selected Excerpt:
+ht \prod_p e^{\frac{\beta}{2}\Tr U_p}, with one factor for each unoriented plaquette, is up to a constant \exp[-\frac{\beta}{16}\int F^A_{\mu\nu} F^A_{\mu\nu}]
+Verbatim User Comment:
+这里看起来系数好怪，为什么是1、16而不是1、8.毕竟TrU不是正比于1、4么。而且事实上代入你上面那个Up，看起来根本没有系数1、4，就是系数1.彻底该明确
+Status / Action Summary:
+Addressed: displayed the exact four-factor derivation in Eqs. (2.5)-(2.6): (i) quadratic Taylor factor 1/2! in U_p = \exp(-i a^2 F^A_{\mu\nu} t_A + O(a^3)) and (ii) generator trace \Tr(t_A t_B) = \frac{1}{2}\delta_{AB} for t_A = \frac{1}{2}\sigma_A (equivalently \theta = \frac{1}{2}a^2|F_{\mu\nu}| + O(a^3)) combine to give 2 - \Tr U_p = \frac{1}{4}a^4 \delta_{AB} F^A_{\mu\nu} F^B_{\mu\nu} + O(a^6); (iii) multiplying by \beta/2 gives -\beta/8 per unoriented plaquette \mu < \nu; and (iv) rewriting \sum_{0\le\mu<\nu\le 3} = \frac{1}{2}\sum_{\mu,\nu=0}^3 over all 16 ordered pairs gives -\frac{\beta}{16}\int d^4x \sum_{\mu,\nu} F^A_{\mu\nu} F^A_{\mu\nu} = -\frac{1}{4g^2}\int d^4x F^A_{\mu\nu} F^A_{\mu\nu} at \beta = 4/g^2.
+
+Comment 4.4 — Location: Proof of Lemma 2.2 (lattice:weight) + cross-repository writing-skill & knowledge-base lock
+Selected Excerpt:
+Proof. By (2.3) f is a smooth function of the conjugacy class...
+Verbatim User Comment:
+这里记住一点，proof  block不要堆一群文字和行内公式，尽量少一点文字而多利用块公式，即标准的那种数学书里解答题目的感觉。这点可以永远记住，并改。并记住writing skill github里。
+在knowledge 库github里醒目位置建立一个link转到writing skill github，表示当写东西时要参考这个writing skill里的格式等等。然后这种文章文字字体和block的默认格式我目前锁定了就是现在这种
+Status / Action Summary:
+Addressed: refactored Lemma 2.2 and the proof blocks across Section 2 into display-formula-led mathematics-textbook proofs, locked the display-led proof-block rule and Latin Modern 11pt / A4 25mm / gray-frame format permanently into lbotao399-stack/research-writing-skills (with unit tests) and local global rules, and added a prominent top-level callout linking research-writing-skills in lbotao399-stack/my-knowledge (README.md, NOTATION.md, notes/00-hub.md).
+
+Comment 4.5 — Location: Positive-semidefinite Hermitian form in Lemma 2.2
+Selected Excerpt:
+\sum_{i,j} \bar z_i z_j W_\beta(U_i^{-1} U_j) \ge 0.
+Verbatim User Comment:
+注意上下指标，建议z^i，bar z bar j这种。
+时刻铭记指标上下问题可以写入writing skill
+Status / Action Summary:
+Addressed: rewrote Lemma 2.2 and its proof with proper upper/lower index variance \bar z^{\bar\jmath} z^i (W_\beta)_{\bar\jmath i} \ge 0 (\bar z^{\bar\jmath} = \overline{z^j}, (W_\beta)_{\bar\jmath i} := W_\beta(U_j^{-1} U_i), M^a{}_b = z^i (U_i)^a{}_b), harmonized upper/lower indices across Section 2 ((\Ad U)^A{}_B, \lambda_\alpha^A, \eta^I \lambda_I, v_e^A \partial_{e,A}, w_I \partial/\partial\lambda_I), and recorded universal upper/lower index variance mindfulness permanently in lbotao399-stack/research-writing-skills.
+================================================================================
