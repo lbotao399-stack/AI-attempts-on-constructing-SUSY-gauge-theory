@@ -50,3 +50,16 @@ The [one-page derivation](repair-locality.tex) explains the original owner closu
 ## Actual low-field interaction estimates (Step 22)
 
 The [two-page proof](step22-low.tex) presents the actual low Gram/Volume argument, normalized Short-distance ordinary window, compact conjugate bilinear logarithmic mean and reflected-square upper limit, and the seven odd-strength words with nonzero Wick defect. Compile using [the wrapper](step22-low-check.tex). [#2255](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2255) and [#2256](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2256) contain the underlying actual same-selected source and independent peer receipt. This is the low-field input to the conditional Step 22 sector theorem; native full operator reconstruction is separate.
+
+
+## Actual high retained fields and continuous translations
+
+The [two-page derivation](high-products.tex) presents the retained radial births, ordered block inverses and scalar Taylor corrections, fixed-group contacts and volume bounds, and the connected scalar correction that restores translations. Compile with [the wrapper](high-products-check.tex). The high Products, Volume and Short-distance low matching are independently reviewed in [#2259](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2259).
+
+## Exact free-jet kernel
+
+The [two-page proof](radial-free-kernel.tex) gives the free Maxwell and Majorana equations in the original spinor frame and the arbitrary-order symmetric tensor argument identifying every smooth free jet with the helicity symbol. Compile with [the wrapper](radial-free-kernel-check.tex). The exact off-shell coefficient identity and independent source review are archived in [#2259](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2259).
+
+## Accumulated flat curvature metric
+
+The [one-page argument](flat-history-metric.tex) derives the geometric noise sum and the sharp all-depth ideal curvature covariance estimate. Compile with [the wrapper](flat-history-metric-check.tex). The ideal flat metric is the source estimate in [#2258](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2258); the nonlinear physical pressure estimate is a distinct step.

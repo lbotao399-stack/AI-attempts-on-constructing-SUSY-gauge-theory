@@ -1,0 +1,44 @@
+% Source-level uniform bare-curvature comparison for the original ideal
+% flat gauge history (not an interacting thermal moment).
+\paragraph{A uniform curvature estimate along the flat history.}
+Let $Q_{r,1}$ and $Q_{r,2}$ denote the centered one- and two-form
+filters for a step of width $L$. With physical counting norms,
+\[
+ \|Q_{r,1}\|\le L^{-1},\qquad
+ \|Q_{r,2}\|\le1,\qquad d_{r-1}Q_{r,1}=Q_{r,2}d_r .
+\]
+For one box average the one-form and two-form sums have $L^5$
+and $L^6$ entries with prefactor $L^{-4}$. Jensen's inequality and
+counting the $L$ and $L^2$ translated occurrences of a fine cell
+give the first two bounds. Extra normalized box convolutions are
+contractions. Rooting changes the one-form predictor by a gradient,
+so it leaves the curvature identity unchanged.
+
+Write $F_s=d_s A_s$, and $\omega_r=A_r-Q_{r+1,\rm root}A_{r+1}$
+for the noise difference. For total width $M_{m,r}$ the cumulative
+one-form norm is at most $M_{m,r}^{-1}$ and the two-form norm is at
+most one. The exact chronological identity is
+\[
+ F_m=Q_{2,m,N}F_N+\sum_{r=m}^{N-1}d_m Q_{1,m,r}\omega_r .
+\]
+Since $\|d_m\|\le4$ on the four-dimensional counting space and
+$M_{m,r}\ge3^{r-m}$, Cauchy--Schwarz gives
+\[
+ \|F_m\|^2\le
+ \left(1+\frac{16}{\kappa}
+          \sum_{r=m}^{N-1}M_{m,r}^{-2}\right)
+ \left(\|F_N\|^2+\kappa\sum_{r=m}^{N-1}\|\omega_r\|^2\right)
+ \le\left(1+\frac{18}{\kappa}\right)\mathcal E .
+\]
+Here $\kappa$ is the fixed block-noise stiffness and $\mathcal E$
+is twice the original bare-plus-noise quadratic action. Minimizing
+successively in the actual tree slices therefore yields
+\[
+ K_m\ge (1+18/\kappa)^{-1}d_m^*d_m
+\]
+uniformly in depth on the one-form space. The estimate also gives
+the centered ideal flat Gaussian curvature covariance bound
+$\beta_m^{-1}(1+18/\kappa)I$ when the finer inverse couplings are
+at least $\beta_m$. This last statement refers to the ideal linear
+Gaussian chain; the physical interacting packet comparison requires
+its own local density estimate.
