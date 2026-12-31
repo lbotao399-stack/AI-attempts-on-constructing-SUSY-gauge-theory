@@ -22,8 +22,10 @@ def audit():
     got = runpy.run_path(str(RESEARCH / "gap_of_theory_20261227/verify.py"))
     lock = json.loads(got["LOCK"].read_bytes())
     paths = {}
-    pending = [(got["ENTRY"], True)] + [("LatticeOpen." + f.stem, False)
-                                        for f in (op["HERE"] / "LatticeOpen").glob("*.lean")]
+    # Pin the ten consumers of the original check. A new entry point
+    # in LatticeOpen must not change the input graph of an older proof.
+    entry = "Act Choices Conditions Count Final Leaves Massless Scalar Strict Weaker".split()
+    pending = [(got["ENTRY"], True)] + [("LatticeOpen." + f, False) for f in entry]
     while pending:
         name, theory = pending.pop()
         if name in paths or name.split(".")[0] in got["EXTERNAL"]:
