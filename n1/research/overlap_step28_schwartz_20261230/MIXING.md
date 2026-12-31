@@ -1,6 +1,6 @@
 # Detecting the current direction before fixing its scale
 
-[Construction](CONSTRUCTION.md) · [Two-point tests](BREAKING.md) · [Clover](CLOVER.md) · [Five-dimensional transport](TRANSPORT.md) · [Absolute normalization](CALIBRATION.md)
+[Construction](CONSTRUCTION.md) · [Two-point tests](BREAKING.md) · [Clover](CLOVER.md) · [Five-dimensional transport](TRANSPORT.md) · [Absolute normalization](CALIBRATION.md) · [Finite Ward readings](SCREEN.md)
 
 Let $p$ range over the [countable probes](ChargeLimit/IntrinsicProbe.lean)
 with output component $0$ or $2$, a strength spectator and a differentiated

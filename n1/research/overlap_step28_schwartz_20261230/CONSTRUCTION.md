@@ -10,6 +10,11 @@ those inputs for the actual signed gauge theory remains open. In
 particular the theorem is not an existence proof for the required
 lattice estimates.
 
+A separate [four-order test](SCREEN.md) gives a common-coefficient
+route with scalar reconstruction and no heat carrier. Its extra
+Ward statistic is built from finite signed measurements. It also
+gives an exact sectorwise version for the article target.
+
 ## Equivalent input using the actual breaking
 
 [`MicroTrials.construct`](ChargeLimit/WardTarget.lean) replaces the

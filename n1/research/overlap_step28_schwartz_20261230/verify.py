@@ -469,6 +469,15 @@ INPUTS = (
     "ChargeLimit.Mixing.Valid",
     "ChargeLimit.Mixing.Pairs",
     "ChargeLimit.Mixing.Determinants",
+    "ChargeLimit.Screen.Surface",
+    "ChargeLimit.Screen.TwoStage",
+    "ChargeLimit.Screen.panel",
+    "ChargeLimit.Screen.reading",
+    "ChargeLimit.Screen.value",
+    "ChargeLimit.Screen.Pass",
+    "ChargeLimit.Screen.cost",
+    "ChargeLimit.Screen.Point",
+    "ChargeLimit.Screen.Construction",
 )
 
 

@@ -1419,6 +1419,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.Mixing.determinants_iff
 #check ChargeLimit.Mixing.agrees
 #check ChargeLimit.Mixing.second_cost
+#check ChargeLimit.Screen.scalar_iff
+#check ChargeLimit.Screen.sector_test
+#check ChargeLimit.Screen.supported
+#check ChargeLimit.Screen.same_error
+#check ChargeLimit.Screen.panel_limit
+#check ChargeLimit.Screen.cost_limit
+#check ChargeLimit.Screen.value_local
+#check ChargeLimit.Screen.recovers
+#check ChargeLimit.Screen.evaluate
+#check ChargeLimit.Screen.criterion
+#check ChargeLimit.Screen.Pass.construct
+#check ChargeLimit.Screen.Pass.full
+#check ChargeLimit.Screen.independent
+#check ChargeLimit.Screen.pair_iff
+#check ChargeLimit.Screen.point_congr
+#check ChargeLimit.Screen.exact_criterion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2821,6 +2837,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Mixing.determinants_iff
 #print axioms ChargeLimit.Mixing.agrees
 #print axioms ChargeLimit.Mixing.second_cost
+#print axioms ChargeLimit.Screen.scalar_iff
+#print axioms ChargeLimit.Screen.sector_test
+#print axioms ChargeLimit.Screen.supported
+#print axioms ChargeLimit.Screen.same_error
+#print axioms ChargeLimit.Screen.panel_limit
+#print axioms ChargeLimit.Screen.cost_limit
+#print axioms ChargeLimit.Screen.value_local
+#print axioms ChargeLimit.Screen.recovers
+#print axioms ChargeLimit.Screen.evaluate
+#print axioms ChargeLimit.Screen.criterion
+#print axioms ChargeLimit.Screen.Pass.construct
+#print axioms ChargeLimit.Screen.Pass.full
+#print axioms ChargeLimit.Screen.independent
+#print axioms ChargeLimit.Screen.pair_iff
+#print axioms ChargeLimit.Screen.point_congr
+#print axioms ChargeLimit.Screen.exact_criterion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3310,5 +3342,14 @@ run_cmd do
   checkInput env `ChargeLimit.Mixing.Valid true
   checkInput env `ChargeLimit.Mixing.Pairs true
   checkInput env `ChargeLimit.Mixing.Determinants true
+  checkInput env `ChargeLimit.Screen.Surface true
+  checkInput env `ChargeLimit.Screen.TwoStage true
+  checkInput env `ChargeLimit.Screen.panel true
+  checkInput env `ChargeLimit.Screen.reading true
+  checkInput env `ChargeLimit.Screen.value true
+  checkInput env `ChargeLimit.Screen.Pass true
+  checkInput env `ChargeLimit.Screen.cost true
+  checkInput env `ChargeLimit.Screen.Point true
+  checkInput env `ChargeLimit.Screen.Construction
 
 end ChargeLimitAudit

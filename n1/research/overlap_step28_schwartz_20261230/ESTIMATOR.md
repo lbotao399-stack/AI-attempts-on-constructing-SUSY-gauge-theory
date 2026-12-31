@@ -1,6 +1,6 @@
 # Coefficients from finite signed measurements
 
-[Six readings](CALIBRATION.md) · [Local reconstruction](RECONSTRUCTION.md) · [Signed measures](LAWS.md) · [Checks](VERIFY.md)
+[Six readings](CALIBRATION.md) · [Local reconstruction](RECONSTRUCTION.md) · [Signed measures](LAWS.md) · [Checks](VERIFY.md) · [Finite Ward readings](SCREEN.md)
 
 **Result.** Choose one open patch $U$ at order two and one
 $V$ at order three. Each must meet its open time-order chamber.

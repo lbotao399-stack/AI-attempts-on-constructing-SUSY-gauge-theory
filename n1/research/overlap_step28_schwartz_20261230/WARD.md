@@ -62,6 +62,10 @@ That implication requires neither an energy estimate on the input list
 nor an independently supplied analytic continuation. The number of
 spectator letters is unbounded.
 
+[Four orders](SCREEN.md) suffice for the extra selected vacuum
+readings when a spectral reconstruction is available. The
+finite-lattice version admits moving coefficients throughout.
+
 ## Which hypotheses are needed to pass to a law?
 
 1. [WordMean.ward_iff](ChargeLimit/WardMeans.lean) applies to any
