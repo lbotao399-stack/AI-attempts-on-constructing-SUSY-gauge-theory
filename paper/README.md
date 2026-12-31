@@ -121,6 +121,8 @@ arithmetic. Each derivation states where its constants depend on the volume.
 [Exact examples for §118](check_transfer.py) test the signs and multiplicities.
 [Check the November archive and the two import lists](november.md#checking-the-november-release),
 then [replay the proof inputs of Step 2](november.md#how-to-replay-the-proof).
+[Compare the compiled definitions](ported-terms.md) to see why the Wilson
+gap transfers and the original color action changes.
 The [Lean source](../formal/upstream.json) and the informal manuscript
 have distinct revisions.
 

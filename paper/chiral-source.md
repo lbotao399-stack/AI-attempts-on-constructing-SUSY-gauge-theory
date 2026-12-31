@@ -387,6 +387,9 @@ run
 python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker"
 ```
 
+To follow individual theorems into the adjoint proofs, add **--compare**.
+[Two examples](ported-terms.md) show what the comparison detects.
+
 The measurable extension and the conditional calculation after
 division above are written arguments. This replay does not include
 the November continuum theorem or give credit for Step 5.

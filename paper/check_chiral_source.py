@@ -4,7 +4,8 @@
   python3 -I -B paper/check_chiral_source.py DIRECTORY EXPORTER_SOURCE CHECKER
 
 Use the three locations from verification.md. Only pinned package builds are
-shared with the adjoint project. No ported YM or Paper modules are loaded.
+shared with the adjoint project. No ported YM or Paper modules are loaded
+by the original proofs. --compare runs a separate process after both checks.
 """
 import argparse
 import json
@@ -147,7 +148,7 @@ def export(base, env, goals, source, binary, original):
         verify_export(work, checker(binary, work), goals, [tool], base, env)
 
 
-def run(root, source, binary):
+def run(root, source, binary, compare_port=False):
     env, deps, files = inputs(root)
     original = root / "upstream"
     with tempfile.TemporaryDirectory(dir=root) as tmp:
@@ -157,6 +158,9 @@ def run(root, source, binary):
         goals = names(base, env, files)
         replay(base, env, goals, files)
         export(base, env, goals, source, binary, original)
+        if compare_port:
+            from compare import compare
+            compare(root, base, files)
         print("PASS the selected original SU(5) modules only. No continuum theorem was checked.")
 
 
@@ -164,5 +168,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ("directory", "exporter", "checker"):
         parser.add_argument(arg, type=Path)
+    parser.add_argument("--compare", action="store_true",
+                        help="after both replays compare the adjoint proof terms to these objects")
     a = parser.parse_args()
-    run(a.directory.resolve(), a.exporter.resolve(), a.checker.resolve())
+    run(a.directory.resolve(), a.exporter.resolve(), a.checker.resolve(), a.compare)

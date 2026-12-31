@@ -120,6 +120,9 @@ tree of project imports. The other **114** load at least one change.
 This is a property of the source tree. A theorem may use only a few
 of the imported definitions.
 
+The [comparison of compiled terms](ported-terms.md) finds 295
+unchanged November declarations in Step 2. In other parts of the
+argument even an unchanged expression can acquire a new meaning.
 For example, [Joint.lean](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Joint.lean#L20-L25)
 is unchanged. Its **turnX** applies **turn** at each site. The
 [change to Slow.lean](../formal/edits/YM/CF/Lattice/Slow.lean.json)
@@ -219,7 +222,7 @@ exporter="$work/lean4export"
 git clone https://github.com/leanprover/lean4export "$exporter"
 git -C "$exporter" checkout --detach 4e7915201d3f9f04470d9eae002fa695f7cdc589
 python3 -I -B paper/check_export.py "$work" "$exporter" "$checker"
-python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker"
+python3 -I -B paper/check_chiral_source.py "$work" "$exporter" "$checker" --compare
 ```
 
 These checks leave the receipt untouched. Run the following only

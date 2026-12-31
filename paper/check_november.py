@@ -57,8 +57,8 @@ def prepare(root):
                PATH=f"{root / 'elan/bin'}:{os.environ['PATH']}",
                LEAN_NUM_THREADS=os.environ.get("THREADS", "1"))
 
-    def command(*args, capture=False):
-        result = subprocess.run(args, cwd=project, env=env, text=True,
+    def command(*args, capture=False, data=None):
+        result = subprocess.run(args, cwd=project, env=env, text=True, input=data,
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         bad = any(marker in result.stdout for marker in
                   ("PANIC", "declaration uses `sorry`", "uncaught exception"))
