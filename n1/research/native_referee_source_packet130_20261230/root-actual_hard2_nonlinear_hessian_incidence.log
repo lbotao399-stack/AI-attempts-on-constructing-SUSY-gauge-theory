@@ -1,0 +1,4 @@
+free 720 max row 6 max col 8 product 48 err max 17 plaquette free counts Counter({4: 720, 2: 464, 1: 272, 3: 80})
+row hist Counter({1: 272, 2: 240, 3: 96, 4: 80, 5: 16, 6: 16}) col hist Counter({1: 336, 2: 208, 4: 96, 3: 32, 5: 16, 6: 16, 8: 16}) error hist Counter({16: 240, 14: 128, 13: 112, 11: 80, 12: 48, 17: 48, 9: 32, 10: 16, 15: 16})
+max R^T R row sum 20
+max weighted row sum 291 margin for cutoff .001 0.7090000000000001

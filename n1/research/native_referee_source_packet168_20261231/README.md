@@ -1,0 +1,7 @@
+# Actual selected fixed-family cone, rotations, vacuum center and interaction
+
+Independent mathematical source receipts: Cold2 accepted D01 fixed-family forward cone/Sign arbitrary separated derivative order by bounded low Θ nested shells, genuine positive spectral cone induction and global charge graph, and actual Poincaré rotations via finite angular characters/boost positivity, with projection radius correction. D01 accepted the same-bare old-to-increasing local map through 9/2 with exact first effective vector adjustment; not arbitrary existing retained columns. U10 accepted actual vacuum center/direct integral via cyclic old multiplet and graph closure, and actual selected-sector logarithmic and odd four-point interaction transfer with the common normalization and named physical spectrum/tempered inputs. The resulting source chain uses the selected actual fixed vacuum of packet163 and the accepted high marked/Short sources. Full high cubic generation/symmetry/local energy and native registration remain separate.
+
+U13 accepted the entire protected-star conditional angular bank and coherent-center comparison; normalized quadratic stochastic loss is controlled on eligible actual H' histories, not generic unintegrated raw paths. True coherent center deficit and coverage are separate.
+
+No frozen score changes.

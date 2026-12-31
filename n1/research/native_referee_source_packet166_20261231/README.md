@@ -1,0 +1,7 @@
+# Actual discrete curvature Hodge structure and selected charge-domain receiver
+
+- B1/U13 exact covariant raw shift Hodge/cube identity, independent root rational replay eight fields and 512 cube identities. The integrated curvature commutator energy estimate ∑||[F_ij,F_kl]||² ≤ Cη||∇_AF||² makes the Hodge replacement error O(√η||∇_AF||²), avoiding a global harmonic O(η²||F||²) error. B1 independent narrow acceptance. This does not yet compare the actual nonlinear predictor defect to the correct full global Jensen variance.
+- Actual low strength-pair tuning to all six V3 bilinears: independent U10 narrow acceptance. The w4 part in the same note has a separate actual null-rank source, and is still subject to the combined review; it must not be counted as independent completion.
+- Actual selected sector cyclic-word domain and exact charge-graph normalization: U10 independent narrow acceptance of the sign, opposite-C spin map, sqrt(2/a) normalizing factor, target plane-sequence and form-level receiver. The actual high generation, common reducing sector and full action/dictionary remain named inputs. No products of weak limits or arbitrary domain are inferred.
+
+No score or target change.

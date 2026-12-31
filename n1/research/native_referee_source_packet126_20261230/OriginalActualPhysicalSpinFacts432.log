@@ -1,0 +1,6 @@
+'ActualU08RosterHeightCap432.actualPhysicalJ_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalJ_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalJ_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalJChir_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalChir_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalCharge_inv' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.OriginalSymmetricRatioErrorAlgebra851.physicalWeightedEntriesMul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalSymmetricRatioErrorAlgebra851.actualPhysicalRatioErrorWeightedBoth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

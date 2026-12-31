@@ -1,0 +1,7 @@
+# Referee source packet 151 — actual selected normalization and marked prefix
+
+- Actual selected massless physical denominator source for fixed-period stride and same actual transition: original local terminal marginal estimate, common fine and intermediate lattice counts, one real selected coupling, compensated density three-lines/Montel/Blaschke/Fatou. Cold2/D01 narrow accepted the same-transition period argument. This does not compare two unequal increasing-order auxiliary schemes on the same bare law.
+- Actual target fine strength and raw bilinear normalization: target Pauli trace is minus half the old Lie component, and the hard block constant-curl response is 1/4. Fermion pair subtraction is exactly 6 by field ordering and the paired rank trace. First finite marked odd/even column, derivative control and normalization use the literal fine gauge law with the mid-grid occupied fermions. The all-degree first marked source/column collision scalar splice is a candidate for further independent end-to-end verification; no unequal-scheme comparison claim.
+- Actual original repair schedule locality including every failed first-fit test on literal lower owner closure, strict native PASS6. For componentwise Repair1 the whole forced owner support and its finite halo must be retained; varying instruction geometry remains distinct.
+
+No score change.

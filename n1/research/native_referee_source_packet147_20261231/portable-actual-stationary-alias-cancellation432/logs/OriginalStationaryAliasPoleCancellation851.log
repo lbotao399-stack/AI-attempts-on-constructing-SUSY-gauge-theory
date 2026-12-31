@@ -1,0 +1,15 @@
+'XuGap.OriginalStationaryAliasPoleCancellation851.principalColumnC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalStationaryAliasPoleCancellation851.principalColumnE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalStationaryAliasPoleCancellation851.principalColumnDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalStationaryAliasPoleCancellation851.nonprincipalColumnDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalStationaryAliasPoleCancellation851.principalStationaryHarmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

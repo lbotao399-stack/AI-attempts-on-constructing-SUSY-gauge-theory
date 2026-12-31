@@ -1,0 +1,21 @@
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandVectorPunctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandDotPunctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandReciprocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandRegularVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandAtOrigin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalOccupiedBandBilinearPole851.originalBandCliffordPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

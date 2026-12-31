@@ -1,0 +1,12 @@
+'XuGap.ActualFlaggedCorrectionOwner851.actualOmittedLogPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualRetainedExponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualOmittedExponentialFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualExcludedMultiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'WeakChargeReceiver.cross_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.cross_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.momentum_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.pairing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.integral_cross_receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakChargeReceiver.weak_limit_power' depends on axioms: [propext, Classical.choice, Quot.sound]

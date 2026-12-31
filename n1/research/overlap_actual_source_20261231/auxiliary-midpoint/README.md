@@ -144,3 +144,9 @@ cancellation, omitting quadratic drift correction, omitting reflected-word
 phase, treating repeated-slot contact as zero, and missing complex
 coefficient conjugation. These are finite checks, not proof of physical
 geometry, weighted Haar integration or cutoff limits.
+
+## Exact native full ordered polynomial receiver (31 December 2026)
+
+Reuse of the original twisted-vacuum donor `Filled.lean`, `Intertwine.lean`, and `Extension.lean`, with only import and `Matrix.Norms.L2Operator` scope adaptation, supplies filled-state word uniqueness and exact polynomial/exponential intertwining. The three original primary donor blobs are `67f5db9…`, `4f318a5…`, and `63bc442…`. `ActualFullPolynomial432.lean` specializes to the literal `bitFermions (splitOcc r)` and `twoSides r`, with full ordered external, mass, heat and initial polynomial factors. Repeated slots retain the CAR contact. No global Fock isometry is assumed.
+
+Independent strict root replay, Lean 4.32.0 / Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`, `--trust=0`: exact original main `NativeCAR432` (b99c37ef6698cda27c669b93798d92cedaa2a892), `NativeFlow432` (da10cca47946902caab21910dcc0b14b8e77afcf), `NativeEndcaps432` (cc5f5c5bc7a6d7b75aea2014966e1b9f09beef4e); plus `Filled432`, `Intertwine432`, `Extension432`, `ActualFullPolynomial432`, all seven EXIT 0. Audit imports the actual full-polynomial theorem, with only `propext`, `Classical.choice`, `Quot.sound`. Independent D01 mathematical acceptance and 21924 finite CAR recursion checks corroborate the specialization. The actual physical lattice full packed H and selected retained history producer are separate and under native registration. No whole Step05 or score change.
