@@ -8,7 +8,7 @@ import TargetReconstruction.Statements.WardInputs
 * `flux`: the flux of the supercurrent through a small box around one field is the variation of this field. This is what the variation `δ` means (Step 27 (a));
 * `vacuum`: one number is zero, the vacuum energy density (Step 30 (a)).
 
-The conservation of the current is in `LabelLaws` already. `WardFromFlux` says that `FluxInputs` gives `WardInputs`, with the same data. It is a closed statement. If it is proved, nothing of Step 28 is left as an input,
+The conservation of the current is in `LabelLaws` already. `WardFromFlux` says that `FluxInputs` gives `WardInputs`, with the same data. It is a closed statement, proved in `FluxInputs.lean`. So nothing of Step 28 is left as an input,
 and of Step 29 only the transformation laws in `LabelLaws`.
 
 No estimate at large distance is an input, and the proof needs no mass spectrum and no gap. Let `T` be the theory of the average, or a sector, `S` the current and `Q_R = S⁰(h R)`.
@@ -17,7 +17,7 @@ No estimate at large distance is an input, and the proof needs no mass spectrum 
    It passes to the sectors by `SectorIdentities`.
 2. *The norm of `Q_R Ω`.* Since `S` is odd, `‖Q_R Ω‖² + ‖Q_R* Ω‖²` is the expectation of the anticommutator, `∬ b(x/R) b(y/R) K(x-y) dx dy`, and by locality `K` has compact support. By 1 the integral of `K` is the number in `vacuum`, so it is
    zero. The term of first order is the integral of `b ∂b`, which is zero too. The second order gives `R³ R⁻² = R`. So `‖Q_R Ω‖` and `‖Q_R* Ω‖` are
-   at most `C R^(1/2)`. For `e ≠ 0` the norm grows like `R^(3/2)`, and step 4 fails. In almost every sector the number is zero too, by 4 for the average and `SectorWard`.
+   at most `C R^(1/2)`. For `e ≠ 0` the norm grows like `R^(3/2)`, and step 4 fails. In almost every sector the number is zero too: it is never negative, since norms are not, and its mean over the sectors is the number of the average.
 3. *Means of odd words.* Let `A` be odd with compact supports, and `M` the mean of its translates over a cube of side `n` in space. Translates at a large distance anticommute, so `‖M Ω‖² + ‖M* Ω‖² ≤ C n⁻³`.
 4. *`ward`.* The expectation of the varied word of `A` does not change if `A` is replaced by `M`. By 1 it is the expectation of the anticommutator of `Q_R` and `M`, for `R` of the order of `n`, at most `C R^(1/2) n^(-3/2)`. So it is
    zero. By analytic continuation this is `WardLaws.ward`. The flux does not depend on the surface, which gives `WardLaws.rotation`.
