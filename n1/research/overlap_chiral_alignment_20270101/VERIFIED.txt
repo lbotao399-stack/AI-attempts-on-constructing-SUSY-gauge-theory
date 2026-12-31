@@ -1,0 +1,88 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+checked ChiralAlignment.Raw 2
+checked ChiralAlignment.Bounded 1
+checked ChiralAlignment.Free 5
+checked ChiralAlignment.SpinOnly 4
+checked ChiralAlignment.Tail 4
+checked ChiralAlignment.Bare 3
+checked ChiralAlignment.Slots 4
+checked ChiralAlignment.Relative 2
+checked ChiralAlignment.Coordinates 8
+checked ChiralAlignment.Read 3
+checked ChiralAlignment.Transport 4
+checked ChiralAlignment.Kernel 2
+checked ChiralAlignment.Symbol 4
+checked ChiralAlignment.Flux 4
+checked ChiralAlignment.Limit 4
+checked ChiralAlignment.Identify 2
+checked ChiralAlignment.Window 3
+checked ChiralAlignment.BareTest 4
+checked ChiralAlignment.Threshold 4
+checked ChiralAlignment.Prefix 8
+checked ChiralAlignment.Names 2
+checked ChiralAlignment.BareRank 4
+checked ChiralAlignment.Device 4
+checked ChiralAlignment.Floors 3
+checked ChiralAlignment.Condition 5
+checked ChiralAlignment.History 3
+checked ChiralAlignment.Equivalence 3
+checked ChiralAlignment.Stable 3
+checked ChiralAlignment.Orders 3
+checked ChiralAlignment.Phase 3
+checked ChiralAlignment.Forward 2
+checked ChiralAlignment.Spike 6
+checked ChiralAlignment.Registered 2
+checked ChiralAlignment.Inputs 1
+checked ChiralAlignment.Reverse 3
+checked ChiralAlignment.Comparison 4
+checked ChiralAlignment.Ordinary 1
+checked ChiralAlignment.Supplier 2
+checked ChiralAlignment.Programme 3
+checked ChiralAlignment.Existence 4
+checked ChiralAlignment.Previous 4
+checked ChiralAlignment.Final 4
+PASS 144 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one measurement substitution
+leaves programme: 25 -> 25, one measurement substitution
+PASS same level and dotted law, calibrated probes in place of chirality
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+bare dependency check passed, 38668 constants
+suffix dependency check passed, 38920 constants
+aligned dependency check passed, 62547 constants
+probe dependency check passed, 62562 constants
+fixed dependency check passed, 62563 constants
+clover dependency check passed, 63116 constants
+supply dependency check passed, 62714 constants
+converse dependency check passed, 63790 constants
+zero dependency check passed, 65559 constants
+counterexamples dependency check passed, 32943 constants
+ChiralAlignment.final_of_open_calibrated dependency check passed, 95454 constants
+ChiralAlignment.final_of_massless_calibrated dependency check passed, 95476 constants
+ChiralAlignment.final_of_open_averaged_calibrated dependency check passed, 95497 constants
+ChiralAlignment.final_of_massless_averaged_calibrated dependency check passed, 95519 constants
+kernel input 144 roots, 95870 constants
+kernel accepted 144 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 42 modules with identical sources, objects and reports
