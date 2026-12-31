@@ -43,6 +43,13 @@ obtained by periodic summation and an explicit smooth-profile error.
 Application to the altered model requires estimates on its own
 localized rows.
 
+Given the raw single-step estimates, the
+[inverse transport proof](TRANSPORT.md) constructs corrected
+sections, controls the absolute leakage and selects a unique unit
+equation pair. With an inverse bound on the two transported currents
+it gives the normalized single-insertion estimate. These inputs
+remain to be obtained on the actual altered return.
+
 For the opposite-charge reading of Step 25, the
 [reflected clover pair](REFLECTED.md) gives a quantitative free
 Gram lower bound and two precise comparison criteria. The resulting

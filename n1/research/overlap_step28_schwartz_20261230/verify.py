@@ -448,6 +448,18 @@ INPUTS = (
     "ChargeLimit.Channel.Agrees",
     "ChargeLimit.Channel.HasReadings",
     "ChargeLimit.Channel.Compatible",
+    "ChargeLimit.Transport.Near",
+    "ChargeLimit.Transport.Frame",
+    "ChargeLimit.Transport.Step",
+    "ChargeLimit.Transport.Estimates",
+    "ChargeLimit.Transport.Priced",
+    "ChargeLimit.Transport.Raw",
+    "ChargeLimit.Transport.Run.Valid",
+    "ChargeLimit.Transport.Schedule",
+    "ChargeLimit.Transport.Current",
+    "ChargeLimit.Transport.Budget.Covers",
+    "ChargeLimit.Transport.Expanded",
+    "ChargeLimit.Transport.Children",
 )
 
 

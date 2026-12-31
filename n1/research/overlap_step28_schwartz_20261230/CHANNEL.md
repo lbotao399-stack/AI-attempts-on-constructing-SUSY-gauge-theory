@@ -1,6 +1,6 @@
 # Exact low readings in the supercurrent channel
 
-[Construction](CONSTRUCTION.md) · [Current space](CURRENTS.md) · [Scope and sources](CHANNELPLAN.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Current space](CURRENTS.md) · [Scope and sources](CHANNELPLAN.md) · [Transport](TRANSPORT.md) · [Verification](VERIFY.md)
 
 For either output chirality, the five slots of Lemma 2 of the original
 [supercurrent calculation](../overlap_adjoint_20261205/overlap_supercurrent_separated_dec25.md)

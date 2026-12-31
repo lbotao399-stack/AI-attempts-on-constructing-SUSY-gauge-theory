@@ -123,6 +123,8 @@ import ChargeLimit.IntrinsicWords
 import ChargeLimit.IntrinsicPatches
 import ChargeLimit.FreeGramResult
 import ChargeLimit.ChannelError
+import ChargeLimit.TransportUniform
+import ChargeLimit.TransportChildren
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

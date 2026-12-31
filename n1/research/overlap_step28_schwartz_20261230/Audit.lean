@@ -1366,6 +1366,41 @@ open ChargeLimit.Physical
 #check ChargeLimit.Channel.centered_exact
 #check ChargeLimit.Channel.profile_cost
 #check ChargeLimit.Channel.error_bound
+#check ChargeLimit.Transport.schedule_ratio
+#check ChargeLimit.Transport.Ratio.fine
+#check ChargeLimit.Transport.Near.lower
+#check ChargeLimit.Transport.Near.inverse
+#check ChargeLimit.Transport.Step.near
+#check ChargeLimit.Transport.Estimates.sections
+#check ChargeLimit.Transport.Estimates.transport
+#check ChargeLimit.Transport.Estimates.inverse_product
+#check ChargeLimit.Transport.Tower.formula
+#check ChargeLimit.Transport.Estimates.decompose
+#check ChargeLimit.Transport.Estimates.cancel
+#check ChargeLimit.Transport.Estimates.step_bound
+#check ChargeLimit.Transport.Estimates.high_leak
+#check ChargeLimit.Transport.Estimates.charge_bound
+#check ChargeLimit.Transport.Estimates.remove_bound
+#check ChargeLimit.Transport.Estimates.absolute
+#check ChargeLimit.Transport.Estimates.schedule
+#check ChargeLimit.Transport.Close.unique_unit
+#check ChargeLimit.Transport.Close.cancel
+#check ChargeLimit.Transport.Close.coefficient
+#check ChargeLimit.Transport.Run.normalized_breaking
+#check ChargeLimit.Transport.Run.Valid.physical
+#check ChargeLimit.Transport.Run.Valid.current
+#check ChargeLimit.Transport.Schedule.q
+#check ChargeLimit.Transport.Schedule.first
+#check ChargeLimit.Transport.Schedule.second
+#check ChargeLimit.Transport.Schedule.weight
+#check ChargeLimit.Transport.Schedule.survivor
+#check ChargeLimit.Transport.ordered
+#check ChargeLimit.Transport.ordered_ratio
+#check ChargeLimit.Transport.Current.normal_explicit
+#check ChargeLimit.Transport.Budget.uniform
+#check ChargeLimit.Transport.Budget.paper
+#check ChargeLimit.Transport.Expanded.cost
+#check ChargeLimit.Transport.Children.step
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2715,6 +2750,41 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Channel.centered_exact
 #print axioms ChargeLimit.Channel.profile_cost
 #print axioms ChargeLimit.Channel.error_bound
+#print axioms ChargeLimit.Transport.schedule_ratio
+#print axioms ChargeLimit.Transport.Ratio.fine
+#print axioms ChargeLimit.Transport.Near.lower
+#print axioms ChargeLimit.Transport.Near.inverse
+#print axioms ChargeLimit.Transport.Step.near
+#print axioms ChargeLimit.Transport.Estimates.sections
+#print axioms ChargeLimit.Transport.Estimates.transport
+#print axioms ChargeLimit.Transport.Estimates.inverse_product
+#print axioms ChargeLimit.Transport.Tower.formula
+#print axioms ChargeLimit.Transport.Estimates.decompose
+#print axioms ChargeLimit.Transport.Estimates.cancel
+#print axioms ChargeLimit.Transport.Estimates.step_bound
+#print axioms ChargeLimit.Transport.Estimates.high_leak
+#print axioms ChargeLimit.Transport.Estimates.charge_bound
+#print axioms ChargeLimit.Transport.Estimates.remove_bound
+#print axioms ChargeLimit.Transport.Estimates.absolute
+#print axioms ChargeLimit.Transport.Estimates.schedule
+#print axioms ChargeLimit.Transport.Close.unique_unit
+#print axioms ChargeLimit.Transport.Close.cancel
+#print axioms ChargeLimit.Transport.Close.coefficient
+#print axioms ChargeLimit.Transport.Run.normalized_breaking
+#print axioms ChargeLimit.Transport.Run.Valid.physical
+#print axioms ChargeLimit.Transport.Run.Valid.current
+#print axioms ChargeLimit.Transport.Schedule.q
+#print axioms ChargeLimit.Transport.Schedule.first
+#print axioms ChargeLimit.Transport.Schedule.second
+#print axioms ChargeLimit.Transport.Schedule.weight
+#print axioms ChargeLimit.Transport.Schedule.survivor
+#print axioms ChargeLimit.Transport.ordered
+#print axioms ChargeLimit.Transport.ordered_ratio
+#print axioms ChargeLimit.Transport.Current.normal_explicit
+#print axioms ChargeLimit.Transport.Budget.uniform
+#print axioms ChargeLimit.Transport.Budget.paper
+#print axioms ChargeLimit.Transport.Expanded.cost
+#print axioms ChargeLimit.Transport.Children.step
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3183,5 +3253,17 @@ run_cmd do
   checkInput env `ChargeLimit.Channel.Agrees true
   checkInput env `ChargeLimit.Channel.HasReadings true
   checkInput env `ChargeLimit.Channel.Compatible true
+  checkInput env `ChargeLimit.Transport.Near true
+  checkInput env `ChargeLimit.Transport.Frame true
+  checkInput env `ChargeLimit.Transport.Step true
+  checkInput env `ChargeLimit.Transport.Estimates true
+  checkInput env `ChargeLimit.Transport.Priced true
+  checkInput env `ChargeLimit.Transport.Raw true
+  checkInput env `ChargeLimit.Transport.Run.Valid true
+  checkInput env `ChargeLimit.Transport.Schedule true
+  checkInput env `ChargeLimit.Transport.Current true
+  checkInput env `ChargeLimit.Transport.Budget.Covers true
+  checkInput env `ChargeLimit.Transport.Expanded true
+  checkInput env `ChargeLimit.Transport.Children true
 
 end ChargeLimitAudit
