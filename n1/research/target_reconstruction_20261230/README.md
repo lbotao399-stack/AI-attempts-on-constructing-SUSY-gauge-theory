@@ -33,6 +33,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
+| `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -323,16 +324,24 @@ theorem TargetReconstruction.superYangMills_of_periodicInputs (X : PeriodicInput
 
 `PeriodicInputs` has no proof here, so the last theorem is conditional, and no step is finished by it.
 
-One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here.
+One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here. `WordInputs` below does not have this clause.
 
-## `WordInputs`: the smeared correlations as datum (statements only)
+## `WordInputs`: the smeared correlations as datum
 
 ```lean
-theorem TargetReconstruction.rootFromWords_of : PointsFromWords → LabelsFromPeriods → RootFromPeriods → RootFromWords
-theorem TargetReconstruction.labelsFromPeriods_of : QuarterFromPeriods → StressFromQuarter → LabelsFromStress → GeneratorOfRot → LabelsFromPeriods
+theorem TargetReconstruction.pointsFromWords : PointsFromWords
+theorem TargetReconstruction.quarterFromPeriods : QuarterFromPeriods
+theorem TargetReconstruction.labelsFromStress : LabelsFromStress
+theorem TargetReconstruction.stressFromQuarter : StressFromQuarter
+theorem TargetReconstruction.labelsFromPeriods : LabelsFromPeriods
+theorem TargetReconstruction.rootFromWords : RootFromWords
+theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Paper.SuperYangMills
 ```
 
-`Statements/PointsFromWords.lean` and `Statements/LabelsFromPeriods.lean` contain texts and these two compositions. `PointsFromWords`, `QuarterFromPeriods`, `StressFromQuarter` and `LabelsFromStress` are not proved yet.
-
 `WordInputs` is `PeriodicInputs` with the smeared correlations `W` as datum. In place of `PointLimit` it asks for `limit` (the correlations at the periods converge, for all words with disjoint supports) and `momentum` (the smeared translation law).
-The functions at points, their smoothness, and the two clauses on all rotations of the labels (`null_rot`, `star_rot`) are to follow. It is an exchange of inputs, and no step is finished by it.
+
+* `pointsFromWords`: the functions at points are defined from `W` (`pointsOf`). They are smooth at different points, and `W` is the integral against them. The argument uses `momentum` again and again on shells around the points, so that the Fourier coefficients decay faster than any power. It uses no cone and no rotation.
+* `labelsFromStress`: the two clauses on all rotations of the labels (`null_rot`, `star_rot`) follow from the clauses with right angles and five laws of the stress tensor (`LabelTurns.TurnLaws`): parity, adjoint, and the three clauses on its flux. The rotations of one plane solve a linear differential equation on a finite-dimensional space of labels.
+* `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
+
+`WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.

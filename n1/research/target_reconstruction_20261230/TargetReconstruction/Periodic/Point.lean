@@ -13,7 +13,7 @@ variable {V : Type}
 variable [AddCommGroup V] [Module ℂ V] {o : Ops V} {G : Points V}
     {d : ℕ → ℝ} {S : ℕ → Word V → ℂ} {k : ℕ} {y : Fin k → Space}
 
-theorem double_null (p : PeriodicLaws o d S) (q : PointLimit o G S) (v : V) :
+theorem double_null (p : PeriodicLaws o d S) (q : SmoothLimit G S) (v : V) :
     IsNull G (o.star (o.star v) - v) := by
   intro k i w y hy
   let u := Function.update w i (o.star (o.star v) - v)
@@ -26,6 +26,22 @@ theorem double_null (p : PeriodicLaws o d S) (q : PointLimit o G S) (v : V) :
   obtain ⟨a,b,he⟩ := List.append_of_mem hm
   rw [he] at hn ⊢
   exact p.star_star n v a b _ hn
+
+/-- The adjoint of a label turned by a right angle. -/
+theorem star_turn (p : PeriodicLaws o d S) (q : SmoothLimit G S) {A B A' B' : SL2}
+    (h : RightAngle A B) (ha : IsConj B A') (hb : IsConj A B') (v : V) :
+    IsNull G (o.star (o.rot (A,B) v) - o.rot (A',B') (o.star v)) := by
+  intro k i w y hy
+  let u := Function.update w i (o.star (o.rot (A,B) v) - o.rot (A',B') (o.star v))
+  refine extend (.refl ℝ Space) y (H := fun _ => 0) (cont q u hy) continuousAt_const ?_
+  intro x hx _
+  refine transfer p q u u hx hx (fun _ => 0) continuous_const ?_
+  intro r _ n hn
+  have hm : (o.star (o.rot (A,B) v) - o.rot (A',B') (o.star v),test r (x i)) ∈ smear r x u :=
+    List.mem_ofFn.mpr ⟨i,by simp [u]⟩
+  obtain ⟨a,b,he⟩ := List.append_of_mem hm
+  rw [he] at hn ⊢
+  exact p.star_rot n A B A' B' h ha hb v a b _ hn
 
 def reflectedPoints (y : Fin k → Space) := fun i : Fin k => mirror 3 (y i.rev)
 
@@ -45,7 +61,7 @@ theorem smear_reflected (o : Ops V) (v : Fin k → V) (y : Fin k → Space)
   refine List.forall₂_same.mpr fun i _ => ⟨rfl,fun x => ?_⟩
   simp [test_apply hr,flip_eq_mirror,rho,raw,← map_sub]
 
-theorem real_points (p : PeriodicLaws o d S) (q : PointLimit o G S)
+theorem real_points (p : PeriodicLaws o d S) (q : SmoothLimit G S)
     (v : Fin k → V) (hy : Distinct y) :
     G k (reflectedPoints y) (fun i => o.star (v i.rev)) = conj (G k y v) := by
   let u := fun i : Fin k => o.star (v i.rev)
@@ -56,7 +72,7 @@ theorem real_points (p : PeriodicLaws o d S) (q : PointLimit o G S)
   exact real_timed p q h h' (smear_reflected o v y hr)
 
 /-- In the reflected slot the double adjoint can be replaced by the original null label. -/
-theorem null_star (p : PeriodicLaws o d S) (q : PointLimit o G S) (v : V)
+theorem null_star (p : PeriodicLaws o d S) (q : SmoothLimit G S) (v : V)
     (hv : IsNull G v) : IsNull G (o.star v) := by
   intro k i w y hy
   let u := Function.update w i (o.star v)
@@ -75,7 +91,8 @@ end Point
 
 theorem pointNode : PointNode := by
   intro V _ _ o G d S p q l
-  refine ⟨?_,?_,?_,?_,?_,Point.null_star p q,Point.double_null p q⟩
+  refine ⟨?_,?_,?_,?_,?_,Point.null_star p q,Point.double_null p q,
+    fun _ _ _ _ h a b v => Point.star_turn p q h a b v⟩
   · intro y v
     refine tendsto_nhds_unique_of_eventuallyEq
       (Point.limit q.smooth v (y := y) (Function.injective_of_subsingleton _)) tendsto_const_nhds ?_

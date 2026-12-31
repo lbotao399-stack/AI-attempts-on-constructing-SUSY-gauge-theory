@@ -85,12 +85,12 @@ theorem adjacent {i j : Fin k} (h : i.val + 1 = j.val) (f : Fin k → V) :
 variable [AddCommGroup V] [Module ℂ V] {o : Ops V} {G : Points V}
     {d : ℕ → ℝ} {S : ℕ → Word V → ℂ}
 
-theorem cont (q : PointLimit o G S) (v : Fin k → V) (hy : Function.Injective y) :
+theorem cont (q : SmoothLimit G S) (v : Fin k → V) (hy : Function.Injective y) :
     ContinuousAt (fun x => G k x v) y :=
   (q.smooth k v).continuousOn.continuousAt ((inj_open k).mem_nhds hy)
 
 /-- First take the limit of periods, then shrink the supports. -/
-theorem transfer (p : PeriodicLaws o d S) (q : PointLimit o G S)
+theorem transfer (p : PeriodicLaws o d S) (q : SmoothLimit G S)
     (v v' : Fin k → V) (hy : Distinct y) (hy' : Distinct y')
     (F : ℂ → ℂ) (hf : Continuous F)
     (h : ∀ r > 0, ∀ i, Separate (d i) (smear r y v) →
@@ -104,7 +104,7 @@ theorem transfer (p : PeriodicLaws o d S) (q : PointLimit o G S)
   filter_upwards [separate p.periods h1] with i hi
   exact h r hr i hi
 
-theorem swap (p : PeriodicLaws o d S) (q : PointLimit o G S)
+theorem swap (p : PeriodicLaws o d S) (q : SmoothLimit G S)
     {i j : Fin k} (hij : i.val + 1 = j.val) (v : Fin k → V) (hy : Function.Injective y)
     (F : ℂ → ℂ) (hf : Continuous F)
     (h : ∀ n u w (e f : V × Test), Separate (d n) (u ++ e :: f :: w) →
@@ -123,7 +123,7 @@ theorem swap (p : PeriodicLaws o d S) (q : PointLimit o G S)
   rw [hb,smear,ha]
   exact h n _ _ _ _ hn rfl rfl
 
-theorem translate (p : PeriodicLaws o d S) (q : PointLimit o G S) (a : Space)
+theorem translate (p : PeriodicLaws o d S) (q : SmoothLimit G S) (a : Space)
     (v : Fin k → V) (hy : Function.Injective y) : G k (fun j => y j + a) v = G k y v := by
   have hi : Function.Injective (fun j => y j + a) := fun _ _ e => hy (add_right_cancel e)
   refine extend (.refl ℝ Space) y (F := fun x => G k (fun i => x i + a) v)
@@ -141,7 +141,7 @@ theorem translate (p : PeriodicLaws o d S) (q : PointLimit o G S) (a : Space)
   intro j
   exact ⟨rfl,fun z => by simp [test_apply hr,rho]⟩
 
-theorem rotate (p : PeriodicLaws o d S) (q : PointLimit o G S) {A B : SL2}
+theorem rotate (p : PeriodicLaws o d S) (q : SmoothLimit G S) {A B : SL2}
     (h : RightAngle A B) (hy : Function.Injective y)
     (he : ∀ j, quaternion (y' j) = A.val * quaternion (y j) * B.valᵀ) (v : Fin k → V) :
     G k y' (fun j => o.rot (A,B) (v j)) = G k y v := by
