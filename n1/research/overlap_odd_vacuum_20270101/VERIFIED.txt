@@ -1,0 +1,95 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 456 vacuum sources and objects
+checked OddVacuum.Stride 3
+checked OddVacuum.Rank 2
+checked OddVacuum.Size 1
+checked OddVacuum.Carrier 2
+checked OddVacuum.Balance 3
+checked OddVacuum.Quadratic 2
+checked OddVacuum.Band 6
+checked OddVacuum.Null 4
+checked OddVacuum.Capacity 2
+checked OddVacuum.Prefix 2
+checked OddVacuum.Entries 5
+checked OddVacuum.Increase 4
+checked OddVacuum.Geometric 2
+checked OddVacuum.Factors 2
+checked OddVacuum.Support 2
+checked OddVacuum.Radius 2
+checked OddVacuum.Axis 1
+checked OddVacuum.Readout 3
+checked OddVacuum.Evaluate 2
+checked OddVacuum.Dimension 3
+checked OddVacuum.Orders 2
+checked OddVacuum.EvenPrice 2
+checked OddVacuum.Ratio 3
+checked OddVacuum.FixedProbe 4
+checked OddVacuum.Field 1
+checked OddVacuum.MassRow 4
+checked OddVacuum.EvenField 1
+checked OddVacuum.Sharp 2
+checked OddVacuum.PairedList 3
+checked OddVacuum.Bound 3
+checked OddVacuum.ChoosePair 2
+checked OddVacuum.Residual 1
+checked OddVacuum.Average 3
+checked OddVacuum.Literal 2
+checked OddVacuum.TwoOrders 3
+checked OddVacuum.Witness 2
+checked OddVacuum.Tests 3
+checked OddVacuum.Rates 3
+checked OddVacuum.Uniform 3
+checked OddVacuum.Cutoff 2
+checked OddVacuum.Source 3
+PASS 105 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+First replay driver stopped at Check.lean:294 on a stale line. See RECEIPT.md.
+Corrected driver on the same checked objects
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+support dependency check passed, 48661 constants
+words dependency check passed, 50196 constants
+power dependency check passed, 50019 constants
+uniform dependency check passed, 50184 constants
+silence dependency check passed, 51402 constants
+signed dependency check passed, 51820 constants
+kernel input 105 roots, 51963 constants
+kernel accepted 105 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 41 modules with identical sources, objects and reports
