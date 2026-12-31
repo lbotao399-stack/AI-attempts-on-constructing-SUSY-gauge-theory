@@ -285,6 +285,12 @@ INPUTS = (
     "ChargeLimit.Heat.Period.Tests",
     "ChargeLimit.Heat.Period.MeasuredTests",
     "ChargeLimit.Heat.Period.Supply",
+    "ChargeLimit.Heat.Mesh.Tight",
+    "ChargeLimit.Heat.Mesh.Probes",
+    "ChargeLimit.Heat.Mesh.Compared",
+    "ChargeLimit.Heat.Mesh.Wick",
+    "ChargeLimit.Heat.Mesh.Short",
+    "ChargeLimit.Heat.Mesh.Signed",
 )
 
 

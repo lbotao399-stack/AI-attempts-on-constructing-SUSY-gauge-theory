@@ -704,6 +704,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Period.Supply.synchronize
 #check ChargeLimit.Heat.Period.simultaneous_ae
 #check ChargeLimit.Heat.Period.simultaneous_exists
+#check ChargeLimit.Coordinates.Track.threshold_iff
+#check ChargeLimit.Coordinates.Track.all_periods
+#check ChargeLimit.Coordinates.panel_bound
+#check ChargeLimit.Heat.Mesh.track_iff
+#check ChargeLimit.Heat.Mesh.tight_iff
+#check ChargeLimit.Heat.Mesh.joint_iff
+#check ChargeLimit.Heat.Mesh.robust_iff
+#check ChargeLimit.Heat.Mesh.robust_heat_iff
+#check ChargeLimit.Heat.Mesh.Signed.threshold
+#check ChargeLimit.Heat.Mesh.Signed.each_period
+#check ChargeLimit.Coordinates.Example.iterated
+#check ChargeLimit.Coordinates.Example.finite_support
+#check ChargeLimit.Coordinates.Example.unbounded
+#check ChargeLimit.Coordinates.Example.impossible
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1391,6 +1405,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Period.Supply.synchronize
 #print axioms ChargeLimit.Heat.Period.simultaneous_ae
 #print axioms ChargeLimit.Heat.Period.simultaneous_exists
+#print axioms ChargeLimit.Coordinates.Track.threshold_iff
+#print axioms ChargeLimit.Coordinates.Track.all_periods
+#print axioms ChargeLimit.Coordinates.panel_bound
+#print axioms ChargeLimit.Heat.Mesh.track_iff
+#print axioms ChargeLimit.Heat.Mesh.tight_iff
+#print axioms ChargeLimit.Heat.Mesh.joint_iff
+#print axioms ChargeLimit.Heat.Mesh.robust_iff
+#print axioms ChargeLimit.Heat.Mesh.robust_heat_iff
+#print axioms ChargeLimit.Heat.Mesh.Signed.threshold
+#print axioms ChargeLimit.Heat.Mesh.Signed.each_period
+#print axioms ChargeLimit.Coordinates.Example.iterated
+#print axioms ChargeLimit.Coordinates.Example.finite_support
+#print axioms ChargeLimit.Coordinates.Example.unbounded
+#print axioms ChargeLimit.Coordinates.Example.impossible
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1704,5 +1732,11 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Period.Tests true
   checkInput env `ChargeLimit.Heat.Period.MeasuredTests true
   checkInput env `ChargeLimit.Heat.Period.Supply true
+  checkInput env `ChargeLimit.Heat.Mesh.Tight true
+  checkInput env `ChargeLimit.Heat.Mesh.Probes true
+  checkInput env `ChargeLimit.Heat.Mesh.Compared true
+  checkInput env `ChargeLimit.Heat.Mesh.Wick true
+  checkInput env `ChargeLimit.Heat.Mesh.Short true
+  checkInput env `ChargeLimit.Heat.Mesh.Signed true
 
 end ChargeLimitAudit
