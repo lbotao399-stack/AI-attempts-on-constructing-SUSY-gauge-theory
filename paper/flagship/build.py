@@ -97,7 +97,14 @@ def main():
             problems.append(f'{theorem} is not in {path}')
 
     pages = None
-    if '--no-tex' not in sys.argv:
+    if '--no-tex' in sys.argv:
+        # main.pdf must belong to these sources and have the prescribed length
+        last = json.loads((HERE / 'build.json').read_text()) if (HERE / 'build.json').exists() else {}
+        if last.get('tex') != digest(names):
+            problems.append('main.pdf is older than the sources; run build.py')
+        if last.get('pages') not in PAGES:
+            problems.append(f"{last.get('pages')} pages, allowed are {PAGES[0]} to {PAGES[-1]}")
+    else:
         tool = os.environ.get('TECTONIC') or shutil.which('tectonic')
         if not tool:
             problems.append('tectonic not found; set TECTONIC')
