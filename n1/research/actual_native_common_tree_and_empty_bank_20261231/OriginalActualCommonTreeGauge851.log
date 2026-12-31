@@ -1,0 +1,11 @@
+OriginalActualCommonTreeGauge851.lean:63:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualCommonTreeGauge851.clippedRelative`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualCommonTreeGauge851.relTree_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.gaugeFrame_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.commonFine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.actualCommonTreeLinkCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.actualCommonTreePathCap' depends on axioms: [propext, Classical.choice, Quot.sound]
