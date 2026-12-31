@@ -987,6 +987,76 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ultraviolet.power
 #check ChargeLimit.Ultraviolet.from_ordered
 #check ChargeLimit.Ultraviolet.estimates
+#check ChargeLimit.Sector.phase_ext
+#check ChargeLimit.Sector.letter
+#check ChargeLimit.Sector.Homogeneous.support
+#check ChargeLimit.Sector.vacuum
+#check ChargeLimit.Sector.word_charge
+#check ChargeLimit.Sector.expansion
+#check ChargeLimit.Sector.weighted_sum
+#check ChargeLimit.Sector.support
+#check ChargeLimit.Sector.integrable
+#check ChargeLimit.Sector.formula
+#check ChargeLimit.Sector.pure
+#check ChargeLimit.Sector.theta
+#check ChargeLimit.Sector.vacuum_source
+#check ChargeLimit.Sector.theta_vacuum
+#check ChargeLimit.Sector.smear
+#check ChargeLimit.Sector.ordered_theta
+#check ChargeLimit.Sector.ordered_sum
+#check ChargeLimit.Sector.orthogonal
+#check ChargeLimit.Sector.recover
+#check ChargeLimit.Sector.ordered_recover
+#check ChargeLimit.Sector.outside
+#check ChargeLimit.Sector.Degree.contracted
+#check ChargeLimit.Sector.Degree.index_bound
+#check ChargeLimit.Sector.Degree.literal
+#check ChargeLimit.Sector.action_add
+#check ChargeLimit.Sector.action_join
+#check ChargeLimit.Sector.action_read
+#check ChargeLimit.Sector.calculus_mul
+#check ChargeLimit.Sector.calculus_angle
+#check ChargeLimit.Sector.calculus_sector
+#check ChargeLimit.Sector.calculus_read
+#check ChargeLimit.Sector.measured_integrable
+#check ChargeLimit.Sector.measured_eq
+#check ChargeLimit.Sector.measured_theta
+#check ChargeLimit.Sector.measured_sector
+#check ChargeLimit.Sector.resolution
+#check ChargeLimit.Sector.literal_recover
+#check ChargeLimit.Sector.literal_ordered
+#check ChargeLimit.Sector.literal_unweighted
+#check ChargeLimit.Sector.observed_sum
+#check ChargeLimit.Sector.sector_limits
+#check ChargeLimit.Sector.criterion
+#check ChargeLimit.Sector.uniform
+#check ChargeLimit.Sector.uniform_theta
+#check ChargeLimit.Sector.series_deriv
+#check ChargeLimit.Sector.derivatives
+#check ChargeLimit.Sector.at_zero
+#check ChargeLimit.Sector.measured_zero
+#check ChargeLimit.Sector.short_orthogonal
+#check ChargeLimit.Sector.short_recover
+#check ChargeLimit.Sector.short_le
+#check ChargeLimit.Sector.compressed
+#check ChargeLimit.Sector.same_recovery
+#check ChargeLimit.Sector.eigenvector
+#check ChargeLimit.Sector.lagrange_pick
+#check ChargeLimit.Sector.matrix_action
+#check ChargeLimit.Sector.matrix_recovery
+#check ChargeLimit.Sector.stable_of_respects
+#check ChargeLimit.Sector.Stable.limit
+#check ChargeLimit.Sector.Stable.samples
+#check ChargeLimit.Sector.Stable.agrees
+#check ChargeLimit.Sector.Stable.response_limit
+#check ChargeLimit.Sector.Stable.unit
+#check ChargeLimit.Sector.Stable.action
+#check ChargeLimit.Sector.Stable.eigen
+#check ChargeLimit.Sector.sharp_support
+#check ChargeLimit.Sector.low
+#check ChargeLimit.Sector.strength_pair
+#check ChargeLimit.Sector.Respects.ordered
+#check ChargeLimit.Sector.pure_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1957,6 +2027,76 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ultraviolet.power
 #print axioms ChargeLimit.Ultraviolet.from_ordered
 #print axioms ChargeLimit.Ultraviolet.estimates
+#print axioms ChargeLimit.Sector.phase_ext
+#print axioms ChargeLimit.Sector.letter
+#print axioms ChargeLimit.Sector.Homogeneous.support
+#print axioms ChargeLimit.Sector.vacuum
+#print axioms ChargeLimit.Sector.word_charge
+#print axioms ChargeLimit.Sector.expansion
+#print axioms ChargeLimit.Sector.weighted_sum
+#print axioms ChargeLimit.Sector.support
+#print axioms ChargeLimit.Sector.integrable
+#print axioms ChargeLimit.Sector.formula
+#print axioms ChargeLimit.Sector.pure
+#print axioms ChargeLimit.Sector.theta
+#print axioms ChargeLimit.Sector.vacuum_source
+#print axioms ChargeLimit.Sector.theta_vacuum
+#print axioms ChargeLimit.Sector.smear
+#print axioms ChargeLimit.Sector.ordered_theta
+#print axioms ChargeLimit.Sector.ordered_sum
+#print axioms ChargeLimit.Sector.orthogonal
+#print axioms ChargeLimit.Sector.recover
+#print axioms ChargeLimit.Sector.ordered_recover
+#print axioms ChargeLimit.Sector.outside
+#print axioms ChargeLimit.Sector.Degree.contracted
+#print axioms ChargeLimit.Sector.Degree.index_bound
+#print axioms ChargeLimit.Sector.Degree.literal
+#print axioms ChargeLimit.Sector.action_add
+#print axioms ChargeLimit.Sector.action_join
+#print axioms ChargeLimit.Sector.action_read
+#print axioms ChargeLimit.Sector.calculus_mul
+#print axioms ChargeLimit.Sector.calculus_angle
+#print axioms ChargeLimit.Sector.calculus_sector
+#print axioms ChargeLimit.Sector.calculus_read
+#print axioms ChargeLimit.Sector.measured_integrable
+#print axioms ChargeLimit.Sector.measured_eq
+#print axioms ChargeLimit.Sector.measured_theta
+#print axioms ChargeLimit.Sector.measured_sector
+#print axioms ChargeLimit.Sector.resolution
+#print axioms ChargeLimit.Sector.literal_recover
+#print axioms ChargeLimit.Sector.literal_ordered
+#print axioms ChargeLimit.Sector.literal_unweighted
+#print axioms ChargeLimit.Sector.observed_sum
+#print axioms ChargeLimit.Sector.sector_limits
+#print axioms ChargeLimit.Sector.criterion
+#print axioms ChargeLimit.Sector.uniform
+#print axioms ChargeLimit.Sector.uniform_theta
+#print axioms ChargeLimit.Sector.series_deriv
+#print axioms ChargeLimit.Sector.derivatives
+#print axioms ChargeLimit.Sector.at_zero
+#print axioms ChargeLimit.Sector.measured_zero
+#print axioms ChargeLimit.Sector.short_orthogonal
+#print axioms ChargeLimit.Sector.short_recover
+#print axioms ChargeLimit.Sector.short_le
+#print axioms ChargeLimit.Sector.compressed
+#print axioms ChargeLimit.Sector.same_recovery
+#print axioms ChargeLimit.Sector.eigenvector
+#print axioms ChargeLimit.Sector.lagrange_pick
+#print axioms ChargeLimit.Sector.matrix_action
+#print axioms ChargeLimit.Sector.matrix_recovery
+#print axioms ChargeLimit.Sector.stable_of_respects
+#print axioms ChargeLimit.Sector.Stable.limit
+#print axioms ChargeLimit.Sector.Stable.samples
+#print axioms ChargeLimit.Sector.Stable.agrees
+#print axioms ChargeLimit.Sector.Stable.response_limit
+#print axioms ChargeLimit.Sector.Stable.unit
+#print axioms ChargeLimit.Sector.Stable.action
+#print axioms ChargeLimit.Sector.Stable.eigen
+#print axioms ChargeLimit.Sector.sharp_support
+#print axioms ChargeLimit.Sector.low
+#print axioms ChargeLimit.Sector.strength_pair
+#print axioms ChargeLimit.Sector.Respects.ordered
+#print axioms ChargeLimit.Sector.pure_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2307,5 +2447,14 @@ run_cmd do
   checkInput env `ChargeLimit.MassBound.Controlled true
   checkInput env `ChargeLimit.Ultraviolet.Detected true
   checkInput env `ChargeLimit.Ultraviolet.Large true
+  checkInput env `ChargeLimit.Sector.Homogeneous true
+  checkInput env `ChargeLimit.Sector.source true
+  checkInput env `ChargeLimit.Sector.measured true
+  checkInput env `ChargeLimit.Sector.Samples true
+  checkInput env `ChargeLimit.Sector.observed true
+  checkInput env `ChargeLimit.Sector.ShortSamples true
+  checkInput env `ChargeLimit.Sector.Implements true
+  checkInput env `ChargeLimit.Sector.Stable true
+  checkInput env `ChargeLimit.Sector.Respects true
 
 end ChargeLimitAudit

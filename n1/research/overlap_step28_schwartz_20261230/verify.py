@@ -330,6 +330,15 @@ INPUTS = (
     "ChargeLimit.MassBound.Controlled",
     "ChargeLimit.Ultraviolet.Detected",
     "ChargeLimit.Ultraviolet.Large",
+    "ChargeLimit.Sector.Homogeneous",
+    "ChargeLimit.Sector.source",
+    "ChargeLimit.Sector.measured",
+    "ChargeLimit.Sector.Samples",
+    "ChargeLimit.Sector.observed",
+    "ChargeLimit.Sector.ShortSamples",
+    "ChargeLimit.Sector.Implements",
+    "ChargeLimit.Sector.Stable",
+    "ChargeLimit.Sector.Respects",
 )
 
 

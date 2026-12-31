@@ -98,6 +98,11 @@ import ChargeLimit.MassCriterion
 import ChargeLimit.UltravioletRows
 import ChargeLimit.UltravioletOrdered
 import ChargeLimit.UltravioletPower
+import ChargeLimit.SectorObservable
+import ChargeLimit.SectorCompressed
+import ChargeLimit.SectorSpectrum
+import ChargeLimit.SectorPure
+import ChargeLimit.SectorLow
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

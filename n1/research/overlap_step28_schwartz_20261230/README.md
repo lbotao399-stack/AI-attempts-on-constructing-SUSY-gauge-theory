@@ -10,6 +10,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [positive-mass bounds for the massless expectation](MASS.md),
 [a necessary separated signal at short distances](ULTRAVIOLET.md),
+[index restrictions, angle derivatives and mixed rows](SECTORS.md),
 [rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
@@ -233,6 +234,14 @@ near it in physical units, some pair of sites must satisfy
 $d^6\log^2(d)|E|>\delta$ for one fixed $\delta>0$. This is a
 necessary implication of the short-distance measurement. No
 single finite constant can bound all separated point values.
+
+[Index restrictions](SECTORS.md) have exact finite support for
+the literal fields including all contact terms. On an index
+window at most $k+1$ ordinary twisted tables recover every signed
+index source at order $k$ on strictly ordered tests. If the input
+charges act on the output rows by matrices converging entrywise,
+the untwisted ordered limit already determines every restriction
+by a finite polynomial in the limiting row action.
 
 [The full same-chirality pair matrices](PLAQUETTES.md) have rank
 $12 N^4$ on the index window, with a positive definite six-face
