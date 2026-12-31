@@ -27,6 +27,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
 | `ChargeExtension` (`Statements/ChargeExtension.lean`) | charges that are given on words extend to all smooth vectors and satisfy `ChargeLaws`; one vacuum | 28–30, for the gap theorem | `TargetReconstruction/ChargeExtension.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
+| `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
+| `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
 
 ## Compiling
 
@@ -119,3 +121,48 @@ their covariance and the variations of all fields (`ChargeLaws`). The proof does
 
 The hypotheses are clauses of `Wightman`, `Regular`, `Theory.Unique`, `Charges` and the two algebra equations of `LabelLaws`, read in the sector.
 `ChargeAlgebra` is not used and is not a substitute: its hypothesis asks for the limits on all smooth vectors, which the theory of the notes does not satisfy.
+
+## `WardInputs`: the charges from one Ward identity for the average
+
+```lean
+theorem TargetReconstruction.inputsFromWard : InputsFromWard
+theorem TargetReconstruction.superYangMills_of_wardInputs (X : WardInputs) : Paper.SuperYangMills
+```
+
+`WardInputs` is `Inputs` with other conditions on the charges. It has no proof here, so `superYangMills_of_wardInputs` is conditional like `superYangMills_of_inputs`. The table of `Root` holds with one change: the row `charges` becomes
+
+| Field of `WardInputs` | Step | In the paper |
+|---|---|---|
+| `ward` (`WardLaws o G δ`): for the Euclidean correlations of the average, the signed sum over the fields, each once replaced by its variation, is zero; the variation is covariant under rotations | 26(b), 27(a), 28, 29, 30(a) | yes |
+| `currents` (`SectorCurrents`), in almost every sector: the integrals of `S⁰` converge to the varied words, and these stay in the closed subspace of the target fields | 28 | yes |
+
+The operators `Q`, `Q*`, their adjoints, their graded commutators with the fields and their covariance in each sector are then proved. This is less to prove for Steps 27–29 and not less physics: `ward` contains the vacuum energy zero.
+
+1. The Ward identity passes from Euclidean points to real time by continuation, and the covariance from unitary matrices to the Lorentz group.
+2. In the theory of the average a vector that is invariant under translations is invariant under the Lorentz group. The variation is odd under a turn by 2π. With the Ward identity and the mean ergodic theorem the varied words are orthogonal to all invariant vectors.
+3. So the expectation of each varied word is zero in almost every sector, with one null set for all words.
+4. In such a sector the varied word depends only on the vector of the word, so it defines the charge.
+
+## `FluxInputs`: the Ward identity and the charges from the flux around one field
+
+```lean
+theorem TargetReconstruction.wardFromFlux : WardFromFlux
+theorem TargetReconstruction.chargeLimits (X : FluxInputs) …
+theorem TargetReconstruction.superYangMills_of_fluxInputs (X : FluxInputs) : Paper.SuperYangMills
+```
+
+`FluxInputs` is `WardInputs` with other conditions on the charges. It has no proof here, so `superYangMills_of_fluxInputs` is conditional like `superYangMills_of_inputs`. In the table of `Root` the row `charges` becomes
+
+| Field of `FluxInputs` | Step | In the paper |
+|---|---|---|
+| `flux` (`FluxLaws.flux`): the flux of the supercurrent through a small box around one field is the variation of this field | 27(a) | yes |
+| `vacuum` (`FluxLaws.vacuum`): the expectation of the flux of `S_α` around the time component of its adjoint is zero; this is the vacuum energy density | 30(a) | yes |
+
+The Ward identity, its covariance, the limits of the currents and their range are then proved, for the average and for almost every sector. Nothing of Step 28 is left as an input. `chargeLimits` gives the limits between words in all labels of `V`, for the current and for its adjoint, not only for the target fields.
+
+1. The flux gives the graded commutator of `S⁰(h R)` with one field, by continuation in the time and locality; it passes to the sectors by `SectorIdentities`.
+2. The norm of `S⁰(h R) Ω` is at most `C R^(1/2)`: by locality the leading term is the number in `vacuum` times the volume. In almost every sector this number is zero too, since it is never negative and its mean is zero.
+3. The mean of an odd word over translates in a cube of side `n` has the norm `C n^(-3/2)` on the vacuum, since distant translates anticommute.
+4. From 1 to 3 the varied words have expectation zero, and `S⁰(h R)` converges between words.
+
+No estimate at large distance, no spectrum and no gap is an input. The proof uses `Euclidean`, so also the rotations of Step 17: a proof of Step 17, or of the forward cone before it, must not take a Ward identity from here.
