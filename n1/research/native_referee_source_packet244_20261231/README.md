@@ -1,0 +1,5 @@
+## Original old self-height variance and concrete physical registration
+
+D01 independent narrow ACCEPT: exact normalized old finite matrix D_U positive trace variance, small-height and large-height nuclear estimates, no number-of-heights or inverse Gram condition loss; actual suppression of D_U remains a named physical donor and is not inferred from coherent TK_I=0. This sharply reduces remaining old masked matrix, not a new U1 gate.
+
+D01 accepted actual selected Approximated/MomentumOn #2390 connector §§1–4, common translation/finite homogeneous split and old signed stress. Newest parity simplification and raw typed registrations are source candidates; no all-label producer or target PointLimit theorem is claimed. Original physical mask/charge, signed linear grouping before Funded, all-four AP lift, continuation product and traversal Walk are exact source candidates, with previous D01/U10 peer scope where stated. Native full producer and current labels/physical bank remain. No rubric, target theorem or score edits.

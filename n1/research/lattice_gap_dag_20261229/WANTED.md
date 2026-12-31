@@ -1,6 +1,6 @@
 # The leaves
 
-This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 are open.
+This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 were open at those merges. The [current list for `Final`](../lattice_gap_open_20261230/README.md) has 27 open leaves at gluino mass 0 and 28 with a small mass.
 
 | proved leaves | package |
 |---|---|
@@ -324,6 +324,8 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 | `LogLower` | `⟨φφ̄⟩` smeared at distance r is `b r²/(log r)²`, `b ≠ 0` | `overlap_running_witness_dec25.md` (fc25eb5e0e) Thm 2 (19), first line | none | all | nobody |
 | `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | proved in Lean by upstream, PR to follow |
 
+Of the smaller leaves in [SPLITS.md](SPLITS.md), `RSquareHalf` is not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay.
+
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
 ## Wanted: leaves of `Curl`, `RotationsOnCohomology`, `Expansion`, `Ring`
@@ -455,7 +457,7 @@ about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuat
 | `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody |
 | `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | `mass_gap_u03_actual_overlap_fitted_trajectory_20261229`: the fit as a complex contraction. By its README the correction of the finer scales is an input | we did not compare its theorems with this leaf | U03 |
 | `TwoBoxes` | the lattice `(i + k, N)` at `δ` is the lattice `(i, N + K)` at a coupling `δ'` that is smaller by at most `C₁` | Vacuum energy (15), (16); Division periods §§1, 2 | `originalU05ActualRatioRecursion851` | the identity (16) is a hypothesis there | nobody |
-| `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody |
+| `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody; not needed for `Final` since #2368 (`SlopeSelection.final_of_massless`); the definition and the older roots stay |
 | `EnergyNonneg` | at bounded deficit `e` is not negative for large periods, uniformly in the coupling | Vacuum energy Lemma 7 (22); Sign Thm 2 | `originalU05BoundedDeficitSign_ae851` | compactness with a coupling that varies with the period | nobody |
 | `FluxNonneg` (finite lattice) | `Z_P >= 0` at mass 0 | Vacuum energy §1: "The Pfaffian is nonnegative" | `actualU2_original_denominator_positive` for `Z_A`; `Xi.vacuum_real` | the argument for the twisted boundary condition | nobody |
 | `AnalyticMoment` (closed) | a holomorphic function with an upper bound on a disk and a lower bound at one point is rarely very small | Vacuum energy Lemma 6 (a) | `originalU05DeficitFactorSource851` | the factorization (Jensen, Blaschke, Harnack); about 300 lines | claimed by us |

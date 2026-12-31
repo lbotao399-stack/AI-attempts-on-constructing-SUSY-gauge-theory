@@ -4,7 +4,6 @@ family twist TwistBound
 family small SmallBoxes
 family coupling CouplingRate
 family shift CouplingShift
-family growth EnergyGrowth
 family sign EnergyNonneg
 programme filledCells FilledCellsO
 programme manyFields ManyFieldsO
@@ -19,7 +18,6 @@ programme runningWitness RunningWitness
 programme expansionBound ExpansionBound
 programme wardBeside WardBesideHalf
 programme stressWard StressWard
-programme rSquareHalf RSquareHalf
 programme halfMultiplet HalfMultiplet
 programme latticeCharge LatticeCharge
 programme twistedPair TwistedPair

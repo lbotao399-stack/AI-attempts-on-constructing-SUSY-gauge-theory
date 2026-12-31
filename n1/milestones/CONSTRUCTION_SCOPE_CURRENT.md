@@ -15,6 +15,8 @@ their respective acceptance records, including the November 2026 manuscript.
 The score records internal reviewed mathematical arguments; it is not itself
 external peer review or a fully formalized, unconditional construction proof.
 
+**31 December 2026 audit update.** The [occupied-transfer common-frame audit](../research/actual_raw_repaired_common_frame_audit_20261231/README.md) finds a missing common fine-frame comparison in the earlier C14.2/C16 input; downstream C17/C18 and dependent consumers are under revalidation. The root-fixed auxiliary alignment preserves the physical raw column and integration law. The complete signed activity/fitted-source re-registration is in progress, and the frozen assessment has not been revised. Read the recorded 100 in this historical reviewed-map scope.
+
 The last gate, D01.2, uses the reviewed common sequence of positive residual
 gluino masses tending to zero, with the mass-specific subtraction on that
 sequence. It is not a proof of the sharp comparison at exactly zero bare mass.

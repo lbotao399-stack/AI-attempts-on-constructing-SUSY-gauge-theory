@@ -1,0 +1,4 @@
+'ActualBoundedDeficitCalibration432.bad_energy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBoundedDeficitCalibration432.positive_mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBoundedDeficitCalibration432.bad_sequence_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualBoundedDeficitCalibration432.fixed_prefix_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
