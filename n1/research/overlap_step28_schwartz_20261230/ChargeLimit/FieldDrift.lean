@@ -12,9 +12,9 @@ namespace ChargeLimit.Physical
 
 variable {T : QuantumTheory}
 
-def insertionCLM (W : IsWightman T) (l : Paper.Field) (v : T.domain) :
+def insertionCLM (W : SectorBase T) (l : Paper.Field) (v : T.domain) :
     Test →L[ℂ] T.H where
-  toLinearMap := T.domain.subtype.comp (insertion (kin W) [] l v)
+  toLinearMap := T.domain.subtype.comp (insertion (kinBase W) [] l v)
   cont := (regular_field W l v).continuous
 
 lemma shift_undo (V : Kinematics T) (x : X) (v : T.domain) :
@@ -38,7 +38,7 @@ lemma shift_adjoint (V : Kinematics T) (l : Paper.Field) (f : Test)
       LinearIsometryEquiv.inner_map_map,LinearIsometryEquiv.inner_map_map,field_adj V l f]
   rwa [hb] at ht
 
-theorem drift_component (W : IsWightman T) (l : Paper.Field)
+theorem drift_component (W : SectorBase T) (l : Paper.Field)
     {f : Test} (hf : HasCompactSupport (⇑f)) (u v : T.domain) (μ : Fin 4) :
     ⟪T.momentum μ u,(T.field l f v:T.H)⟫_ℂ -
       ⟪T.momentum μ (dagger T l f u),(v:T.H)⟫_ℂ =
@@ -49,8 +49,8 @@ theorem drift_component (W : IsWightman T) (l : Paper.Field)
   have hb := (hd (dagger T l f u)).inner ℂ (hasDerivAt_const (0:ℝ) (v:T.H))
   have he : (fun t => ⟪orbit T μ u t,insertionCLM W l v (forward f μ t)⟫_ℂ) =
       fun t => ⟪orbit T μ (dagger T l f u) t,(v:T.H)⟫_ℂ :=
-    funext fun _ => shift_adjoint (kin W) l f u v _
-  rw [he,forward_zero,orbit_at_zero (kin W)] at ha
+    funext fun _ => shift_adjoint (kinBase W) l f u v _
+  rw [he,forward_zero,orbit_at_zero (kinBase W)] at ha
   have h := ha.unique hb
   rw [inner_zero_right,zero_add,inner_neg_right] at h
   change ⟪-I • deriv (orbit T μ u) 0, insertionCLM W l v f⟫_ℂ -
@@ -62,7 +62,7 @@ theorem drift_component (W : IsWightman T) (l : Paper.Field)
 def driftField (T : QuantumTheory) (k : Fin 4 → ℂ) (l : Paper.Field) (f : Test) : Op T :=
   ∑ μ, (k μ * I) • T.field l (partialTest f μ)
 
-theorem field_drift (W : IsWightman T) (k : Fin 4 → ℂ) (l : Paper.Field)
+theorem field_drift (W : SectorBase T) (k : Fin 4 → ℂ) (l : Paper.Field)
     {f : Test} (hf : HasCompactSupport (⇑f)) (u v : T.domain) :
     drift k (T.field l f) (dagger T l f) u v = ⟪(u:T.H),(driftField T k l f v:T.H)⟫_ℂ := by
   simp only [drift,momentumForm,driftField,LinearMap.sum_apply,LinearMap.smul_apply,

@@ -24,6 +24,7 @@ import ChargeLimit.Disintegration
 import ChargeLimit.MeanProjection
 import ChargeLimit.BoundedConstruction
 import ChargeLimit.Resolution
+import ChargeLimit.WardModels
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

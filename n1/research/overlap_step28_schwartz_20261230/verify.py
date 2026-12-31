@@ -90,6 +90,11 @@ INPUTS = (
     "ChargeLimit.Physical.Unseparated",
     "ChargeLimit.Physical.SmoothDomain",
     "ChargeLimit.Vacua.RegularShear",
+    "ChargeLimit.GNS.Ward.Tests",
+    "ChargeLimit.GNS.Ward.Counted",
+    "ChargeLimit.Ordered.WardLimit",
+    "ChargeLimit.Physical.LocalEquations",
+    "ChargeLimit.Physical.Moment.Aggregate",
 )
 
 

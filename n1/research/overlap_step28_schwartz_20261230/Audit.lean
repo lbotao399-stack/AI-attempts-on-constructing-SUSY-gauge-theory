@@ -175,6 +175,23 @@ open ChargeLimit.Physical
 #check ChargeLimit.Vacua.Family.uniform_tube
 #check ChargeLimit.Physical.Unseparated.resolve
 #check ChargeLimit.Physical.Unseparated.resolve_smooth
+#check ChargeLimit.Physical.insertion_iff
+#check ChargeLimit.Physical.Moment.Represents.charges
+#check ChargeLimit.Physical.Moment.Aggregate.charges_iff
+#check ChargeLimit.Physical.OperatorLaw.charges_iff
+#check ChargeLimit.Physical.OperatorLaw.restriction_iff
+#check ChargeLimit.Physical.OperatorLaw.descend
+#check ChargeLimit.Physical.OperatorLaw.physical
+#check ChargeLimit.Physical.Unseparated.construct
+#check ChargeLimit.GNS.Ward.criterion
+#check ChargeLimit.GNS.Ward.Tests.spectral
+#check ChargeLimit.GNS.Ward.counted_iff
+#check ChargeLimit.GNS.WordMean.ward_iff
+#check ChargeLimit.Ordered.ward_table
+#check ChargeLimit.Ordered.ward_law_iff
+#check ChargeLimit.Ordered.ward_limit_iff
+#check ChargeLimit.Ordered.WardLimit.separated
+#check ChargeLimit.Ordered.WardLimit.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -333,6 +350,23 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Vacua.Family.uniform_tube
 #print axioms ChargeLimit.Physical.Unseparated.resolve
 #print axioms ChargeLimit.Physical.Unseparated.resolve_smooth
+#print axioms ChargeLimit.Physical.insertion_iff
+#print axioms ChargeLimit.Physical.Moment.Represents.charges
+#print axioms ChargeLimit.Physical.Moment.Aggregate.charges_iff
+#print axioms ChargeLimit.Physical.OperatorLaw.charges_iff
+#print axioms ChargeLimit.Physical.OperatorLaw.restriction_iff
+#print axioms ChargeLimit.Physical.OperatorLaw.descend
+#print axioms ChargeLimit.Physical.OperatorLaw.physical
+#print axioms ChargeLimit.Physical.Unseparated.construct
+#print axioms ChargeLimit.GNS.Ward.criterion
+#print axioms ChargeLimit.GNS.Ward.Tests.spectral
+#print axioms ChargeLimit.GNS.Ward.counted_iff
+#print axioms ChargeLimit.GNS.WordMean.ward_iff
+#print axioms ChargeLimit.Ordered.ward_table
+#print axioms ChargeLimit.Ordered.ward_law_iff
+#print axioms ChargeLimit.Ordered.ward_limit_iff
+#print axioms ChargeLimit.Ordered.WardLimit.separated
+#print axioms ChargeLimit.Ordered.WardLimit.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -450,5 +484,10 @@ run_cmd do
   checkInput env `ChargeLimit.Physical.Unseparated
   checkInput env `ChargeLimit.Physical.SmoothDomain
   checkInput env `ChargeLimit.Vacua.RegularShear
+  checkInput env `ChargeLimit.GNS.Ward.Tests true
+  checkInput env `ChargeLimit.GNS.Ward.Counted true
+  checkInput env `ChargeLimit.Ordered.WardLimit true
+  checkInput env `ChargeLimit.Physical.LocalEquations
+  checkInput env `ChargeLimit.Physical.Moment.Aggregate
 
 end ChargeLimitAudit

@@ -80,18 +80,18 @@ lemma finite_pure_iff (V : Kinematics T) (c : conserved T z y) (α β : Fin 2) :
   have he := finite_double_iff V (direct c α) (direct c β) 0
   rwa [left_eq,left_eq] at he
 
-theorem finite_ward_iff {W : IsWightman T} (D : WordDomain W) :
-    FiniteWard (kin W) z y w ↔ WardData (kin W) z y w := by
+theorem finite_ward_iff {W : SectorBase T} (D : WordCore W) :
+    FiniteWard (kinBase W) z y w ↔ WardData (kinBase W) z y w := by
   constructor
   · intro h
     let c := (divergence_iff D).mp h.conserved
     exact ⟨h.w_ne,h.conserved,h.trace,(finite_single_iff _ c _).mp h.bilinear,
-      fun α β => (finite_cross_iff (kin W) c α β).mp (h.mixed α β),
-      fun α β => (finite_pure_iff (kin W) c α β).mp (h.zero α β)⟩
+      fun α β => (finite_cross_iff (kinBase W) c α β).mp (h.mixed α β),
+      fun α β => (finite_pure_iff (kinBase W) c α β).mp (h.zero α β)⟩
   · intro h
     let c := (divergence_iff D).mp h.conserved
     exact ⟨h.w_ne,h.conserved,h.trace,(finite_single_iff _ c _).mpr h.bilinear,
-      fun α β => (finite_cross_iff (kin W) c α β).mpr (h.mixed α β),
-      fun α β => (finite_pure_iff (kin W) c α β).mpr (h.zero α β)⟩
+      fun α β => (finite_cross_iff (kinBase W) c α β).mpr (h.mixed α β),
+      fun α β => (finite_pure_iff (kinBase W) c α β).mpr (h.zero α β)⟩
 
 end ChargeLimit.Physical

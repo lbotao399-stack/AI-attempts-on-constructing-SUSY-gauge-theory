@@ -61,10 +61,10 @@ lemma scale (hu : Regular u) (z : ℂ) : Regular fun f => z • u f := by
 
 end Regular
 
-lemma regular_field (W : IsWightman T) (l : Paper.Field) (v : T.domain) :
+lemma regular_field (W : SectorBase T) (l : Paper.Field) (v : T.domain) :
     Regular fun f => T.field l f v := by
   intro P P' hP
-  let F := P.comp (insertion (kin W) [] l v)
+  let F := P.comp (insertion (kinBase W) [] l v)
   have h (u : T.domain) : Continuous fun f => ⟪u,F f⟫_ℂ := by
     have he (f : Test) : ⟪u,F f⟫_ℂ = ⟪(P' u:T.H),(T.field l f v:T.H)⟫_ℂ :=
       (hP u _).symm

@@ -110,7 +110,7 @@ theorem operator_form (n : ℕ) (hf : HasCompactSupport (⇑f)) (z y w t : ℂ) 
       (((drift (mixedWeight α β) l hf).smul t).mono (by decide))
   | pure α β l => exact double (left z y α) (left z y β) n l hf
 
-theorem operator_value {T : QuantumTheory} (W : IsWightman T) (u v : T.domain)
+theorem operator_value {T : QuantumTheory} (W : SectorBase T) (u v : T.domain)
     (n : ℕ) (hf : HasCompactSupport (⇑f)) (z y w t : ℂ) (s : Slot) :
     residual u v n f z y w t s = element (operator n f z y w t s T) u v := by
   cases s with

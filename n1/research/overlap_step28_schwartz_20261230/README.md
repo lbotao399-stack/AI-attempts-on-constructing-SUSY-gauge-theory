@@ -4,7 +4,8 @@ Research contribution to [#305](https://github.com/lbotao399-stack/AI-attempts-o
 on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI Codex
 (GPT-6), proof development and checks. Independent scope review pending.
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
-[vacuum law and averaging proof](LAWS.md) and
+[vacuum law and averaging proof](LAWS.md),
+[Ward test and sector transfer](WARD.md) and
 [reproduction and attribution](VERIFY.md).
 
 **Status.** These are reductions of the construction problem. The existence of a
@@ -29,6 +30,9 @@ The deductive starting point depends on the work available upstream.
 | The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | A theory with all Wightman clauses except vacuum uniqueness, with invariant vectors in the domain and differentiable shear orbits there | [Physical.Unseparated.resolve](ChargeLimit/Resolution.lean) | Wightman sectors on word domains, with all polynomial identities, uniform compact tube bounds and exact averages |
+| An integrable probability mean of local scalar moment lists | [GNS.WordMean.ward_iff](ChargeLimit/WardMeans.lean), [GNS.Ward.Tests.spectral](ChargeLimit/WardCriterion.lean) | The aggregate and almost-everywhere Ward tests are equivalent, before imposing spectrum. They imply the forward spectrum |
+| A single local list, countable Ward tests and the signed limit comparison with the vacuum bounds and shear test | [Ordered.ward_limit_iff](ChargeLimit/WardModels.lean), [WardLimit.construct](ChargeLimit/WardModels.lean) | Exact criterion for a bounded law with actual charges at the same coefficients. Adding the separated tests gives the article target |
+| An operator resolution of a theory with several vacua | [Physical.OperatorLaw.restriction_iff](ChargeLimit/WardReturn.lean), [Unseparated.construct](ChargeLimit/OperatorLimit.lean) | Fixed-coefficient supersymmetry on the aggregate word domain is equivalent to almost-everywhere supersymmetry with that triple |
 | One signed limit, projected adjoint bounds and a shear test | [Ordered.bounded_limit_iff](ChargeLimit/LawLimit.lean), [Ordered.bounded_suffices](ChargeLimit/LawConstruction.lean) | Exact criterion for a Wightman law with bounded word readings and no multiplicity bound. The separated estimates and common Ward fit then give the target |
 | A law with integrable boundary words | [Ordered.signed_mean_iff](ChargeLimit/Barycenter.lean), [SignedLimits.mean_construction](ChargeLimit/LawConstruction.lean) | Averaging commutes with ordered continuation. Running and a common fit suffice without extra domination of continued functions |
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
