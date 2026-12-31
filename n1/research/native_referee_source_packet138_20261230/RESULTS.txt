@@ -1,0 +1,18 @@
+EXPLORATORY ONLY; NOT CERTIFIED QUADRATURE or score.
+Physical convention Gamma1=+1/2 logdet H* - sum logJ, negative log density.
+N is internal BZ trapezoidal sample count per axis (not physical coarse period).
+N2 p0 q1 .3761543367346933
+N2 p.2 q1 .32409762107805695, (q(p)-q(0))/(4sin^2(p/2)) -1.3057646409641606
+N4 p0 q1 .004238141800482561
+N4 p.2 q1 -.040493245951040285, subtract q0 -1.1220197765156126
+N4 p.1 q1 -.007096458403140132, subtract q0 -1.1344050428417227
+N6 p0 q1 .00008713631697413075
+N6 p.1 q1 -.011236866850666504, subtract q0 -1.1333444557154666
+N6 p.05 q1 -.002753537652973979, subtract q0 -1.1365063404033626
+N8 p0 q1 .0000021832703347657518
+N8 p.1 q1 -.011321884332903237, subtract q0 -1.1333509046475223
+N8 p.05 q1 -.002838511703651436, subtract q0 -1.1365147437691545
+N8 naive p^2 extrapolation approx -1.13757, not certified interval.
+At random k=(.31,-.27,.45,1.2), p=.23 checks H-D†D max1.5701e-16, M_minus+M_plus† 3.1402e-16, W Hermitian0.
+Run OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python cold2_one_loop_probe_fast.py 8 0 .1 .05.
+Actual continuum BZ coefficient q1(0)=0 by gauge invariance (trapezoid alias residual finite). No exact numerical result asserted.
