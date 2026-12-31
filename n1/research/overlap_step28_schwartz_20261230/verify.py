@@ -270,6 +270,21 @@ INPUTS = (
     "ChargeLimit.Heat.Bridge.ListTest",
     "ChargeLimit.Heat.Bridge.SpinList",
     "ChargeLimit.Heat.Bridge.Counted",
+    "ChargeLimit.Heat.Period.CompactTest",
+    "ChargeLimit.Heat.Period.GramTest",
+    "ChargeLimit.Heat.Period.Symmetry",
+    "ChargeLimit.Heat.Period.ShiftTest",
+    "ChargeLimit.Heat.Period.SlopeTest",
+    "ChargeLimit.Heat.Period.CalculusTest",
+    "ChargeLimit.Heat.Period.JoinTest",
+    "ChargeLimit.Heat.Period.CutTest",
+    "ChargeLimit.Heat.Period.Mixed",
+    "ChargeLimit.Heat.Period.BandTest",
+    "ChargeLimit.Heat.Period.SampleTest",
+    "ChargeLimit.Heat.Period.Bounds",
+    "ChargeLimit.Heat.Period.Tests",
+    "ChargeLimit.Heat.Period.MeasuredTests",
+    "ChargeLimit.Heat.Period.Supply",
 )
 
 

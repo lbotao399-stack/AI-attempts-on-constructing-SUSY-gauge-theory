@@ -74,6 +74,7 @@ import ChargeLimit.CoreVacuum
 import ChargeLimit.CoreRotation
 import ChargeLimit.FormAlgebra
 import ChargeLimit.BridgeCounted
+import ChargeLimit.PeriodCommon
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

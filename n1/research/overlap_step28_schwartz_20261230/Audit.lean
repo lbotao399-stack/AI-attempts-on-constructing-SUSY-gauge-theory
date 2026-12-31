@@ -690,6 +690,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Bridge.list_iff
 #check ChargeLimit.Heat.Bridge.counted_iff
 #check ChargeLimit.Heat.Bridge.Counted.construct
+#check ChargeLimit.Heat.Period.extract
+#check ChargeLimit.Heat.Period.GramTest.limit
+#check ChargeLimit.Heat.Period.Panels.extract
+#check ChargeLimit.Heat.Period.ReadsGram.calculus_iff
+#check ChargeLimit.Heat.Period.ReadsGram.matrix
+#check ChargeLimit.Heat.Period.ReadsGram.flat
+#check ChargeLimit.Heat.Period.Record.result
+#check ChargeLimit.Heat.Period.Bounds.extract
+#check ChargeLimit.Heat.Period.Bounds.refine
+#check ChargeLimit.Heat.Period.Clusters.full
+#check ChargeLimit.Heat.Period.Supply.full
+#check ChargeLimit.Heat.Period.Supply.synchronize
+#check ChargeLimit.Heat.Period.simultaneous_ae
+#check ChargeLimit.Heat.Period.simultaneous_exists
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1363,6 +1377,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Bridge.list_iff
 #print axioms ChargeLimit.Heat.Bridge.counted_iff
 #print axioms ChargeLimit.Heat.Bridge.Counted.construct
+#print axioms ChargeLimit.Heat.Period.extract
+#print axioms ChargeLimit.Heat.Period.GramTest.limit
+#print axioms ChargeLimit.Heat.Period.Panels.extract
+#print axioms ChargeLimit.Heat.Period.ReadsGram.calculus_iff
+#print axioms ChargeLimit.Heat.Period.ReadsGram.matrix
+#print axioms ChargeLimit.Heat.Period.ReadsGram.flat
+#print axioms ChargeLimit.Heat.Period.Record.result
+#print axioms ChargeLimit.Heat.Period.Bounds.extract
+#print axioms ChargeLimit.Heat.Period.Bounds.refine
+#print axioms ChargeLimit.Heat.Period.Clusters.full
+#print axioms ChargeLimit.Heat.Period.Supply.full
+#print axioms ChargeLimit.Heat.Period.Supply.synchronize
+#print axioms ChargeLimit.Heat.Period.simultaneous_ae
+#print axioms ChargeLimit.Heat.Period.simultaneous_exists
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1661,5 +1689,20 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Bridge.ListTest true
   checkInput env `ChargeLimit.Heat.Bridge.SpinList true
   checkInput env `ChargeLimit.Heat.Bridge.Counted true
+  checkInput env `ChargeLimit.Heat.Period.CompactTest true
+  checkInput env `ChargeLimit.Heat.Period.GramTest true
+  checkInput env `ChargeLimit.Heat.Period.Symmetry true
+  checkInput env `ChargeLimit.Heat.Period.ShiftTest true
+  checkInput env `ChargeLimit.Heat.Period.SlopeTest true
+  checkInput env `ChargeLimit.Heat.Period.CalculusTest true
+  checkInput env `ChargeLimit.Heat.Period.JoinTest true
+  checkInput env `ChargeLimit.Heat.Period.CutTest true
+  checkInput env `ChargeLimit.Heat.Period.Mixed true
+  checkInput env `ChargeLimit.Heat.Period.BandTest true
+  checkInput env `ChargeLimit.Heat.Period.SampleTest true
+  checkInput env `ChargeLimit.Heat.Period.Bounds true
+  checkInput env `ChargeLimit.Heat.Period.Tests true
+  checkInput env `ChargeLimit.Heat.Period.MeasuredTests true
+  checkInput env `ChargeLimit.Heat.Period.Supply true
 
 end ChargeLimitAudit
