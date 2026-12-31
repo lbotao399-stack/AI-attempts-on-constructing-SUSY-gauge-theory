@@ -5,6 +5,8 @@ Tasks #1639 and #1686.
 ```lean
 theorem GapAverage.gapFromAverage : Nonempty GapAverageInputs → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromAllAverage : Nonempty AllAverageInputs → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.gapFromPeriods :
+    (∃ X : TargetReconstruction.PeriodicInputs, Nonempty (GapClauses X.o X.G X.j X.d X.δ X.z X.y)) → GapFromTarget.SuperYangMillsWithGap
 ```
 
 **The theorems are conditional. No clause of the inputs is proved, and no inhabitant is constructed.** They say what is enough. In `AllAverageInputs` (`AllAverage.lean`) no clause speaks about a
@@ -46,6 +48,12 @@ There is no map from `GapAverageInputs` to `GapFluxInputs`: these inputs give th
 All four are open. This is not less physics: only the closed mathematics between the estimates of the notes and the sectors is gone. Statements of the steps: `Square/Nodes.lean`; proofs:
 `Square/{Labels,Ring,Bilinear,Pair}.lean`; composition `Square/Compose.lean`; final theorem `Square/Root.lean`. The step from `GapAverageInputs` is used as it stands
 (`AllAverageInputs.toGapAverage`).
+
+## The clauses beside other inputs of the target
+
+`Clauses.lean`: `GapClauses o G j d δ z y` has the clauses of `AllAverageInputs` that serve only the gap, with the same texts, as a structure of its own. `superYangMillsWithGap_of_clauses` takes any `AverageInputs`
+and the clauses for its data. `Periods.lean`: `PeriodicInputs` (correlations at fixed periods, labels, supercurrent) gives `AverageInputs` with the same data, so these inputs and the clauses give the target with the gap.
+Neither structure is proved.
 
 ## Sources
 

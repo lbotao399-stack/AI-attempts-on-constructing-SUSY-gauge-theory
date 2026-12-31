@@ -18,15 +18,16 @@ OTHER = {"Step16Prep.DiagonalSequence": HERE.parent / "overlap_step16_lean_20261
 LIBRARIES = {"Mathlib", "Paper"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|debug\.skipKernelTC)\b")
-CHECK = """import GapAverage.Square.Root
+CHECK = """import GapAverage.Periods
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
 example : GapAverage.FourInSectors := GapAverage.fourInSectors
 example : GapAverage.GapFromAllAverage := GapAverage.gapFromAllAverage
+example : GapAverage.GapFromPeriods := GapAverage.gapFromPeriods
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
-            "GapAverage.gapFromAllAverage"]
+            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods"]
 
 
 def fail(text):
