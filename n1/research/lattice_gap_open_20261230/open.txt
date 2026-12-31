@@ -18,7 +18,6 @@ programme runningWitness RunningWitness
 programme expansionBound ExpansionBound
 programme wardBeside WardBesideHalf
 programme stressWard StressWard
-programme rSquareHalf RSquareHalf
 programme halfMultiplet HalfMultiplet
 programme latticeCharge LatticeCharge
 programme twistedPair TwistedPair
