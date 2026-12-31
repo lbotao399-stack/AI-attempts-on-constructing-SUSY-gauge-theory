@@ -33,3 +33,6 @@ On this actual top-collar repeated family alone, local hit after distinct-rep ga
 
 
 Independent narrow mathematical acceptance: Author unmarked no-hole scalar hCost exact product; B1 multi-collar repeated guard variants, physical representative deduplication and common Gaussian rare bound. Individual live per-label pre-sum and full guarded roster still required; no score.
+
+
+**Target-scope correction (2026-12-31):** This nonzero good-collar companion belongs to the original convolution/alternative cutoff family. The literal archived first-compound target in packet143 (#2234) chooses c=1 near identity and κ_corr=0; good fine plaquettes in that target have factor 1, so this good-collar rare term is absent on the target. The estimate is not additional target-specific evidence or score credit. See the exact clipped Wilson/B/K residual source in this directory.
