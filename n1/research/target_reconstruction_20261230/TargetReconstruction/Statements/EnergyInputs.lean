@@ -6,7 +6,8 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 # The vacuum energy from the partition functions: statement (Step 30 (a), the clause `UpperFluxLaws.vacuum`)
 
 `WordInputs` asks that the vacuum energy density is not positive. No step of the paper gives this for a single sequence of lattices. The note `overlap_vacuum_energy_zero_dec26.md` proves it for almost every value of the coupling in an interval,
-along periods that are chosen with the coupling, by a comparison of two partition functions: `Z_A` (all fields antiperiodic) and `Z_P` (one direction periodic for the gluino). Here the clause is replaced by
+along periods that are chosen with the coupling, by a comparison of two partition functions. In `Z_A` the gluino is antiperiodic on all axes and the gauge field is periodic. In `Z_P` the gluino is periodic on all axes, and
+the gauge field is periodic up to two constant rotations that anticommute in SU(2): one unit of magnetic flux, in the plane 12. Here the clause is replaced by
 
 * `Model`, `Good`: two families of functions of a complex coupling `δ`, for each period `i` and cutoff `N`, and their estimates. These are the texts of `LatticeDag/Energy/Family.lean` (Lean 4.19, on main), unchanged. Each estimate is about finite lattices, or
   about the limit of the cutoff at one fixed period, except for `sign`, which is about large periods;
@@ -107,7 +108,7 @@ structure Good : Prop where
 end Model
 
 /-- **Closed: no lattice and no field.** One sequence `c` of cutoffs and one sequence `q` of periods, such that for almost every `δ` the limits exist, the energies tend to zero, and the deficits are bounded along a subsequence `s`.
-In Lean 4.19 it follows from the proofs of `AnalyticMoment`, `FamilyAnalysis`, `mean_energy` and `one_coupling`. **Not proved here.** -/
+The proof is `Energy.selection` in `Energy.lean`. -/
 def Selection : Prop :=
   ∀ X : Model, X.Good → ∃ c q : ℕ → ℕ, StrictMono c ∧ StrictMono q ∧ ∃ H r e : ℕ → ℝ → ℝ, ∀ᵐ δ : ℝ ∂volume.restrict (Icc (X.lo + X.C₁) X.hi),
     (∀ i, X.At δ i c (H i δ) (r i δ) (e i δ)) ∧ Tendsto (fun n => e (q n) δ) atTop (𝓝 0) ∧ ∃ s : ℕ → ℕ, StrictMono s ∧ ∃ B : ℝ, ∀ n, H (q (s n)) δ ≤ B

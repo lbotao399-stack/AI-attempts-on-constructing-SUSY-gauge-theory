@@ -39,7 +39,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
 | `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
-| `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | no: text, and the composition from `Energy.Selection` |
+| `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | `TargetReconstruction/Energy.lean` |
 
 ## Compiling
 
@@ -346,3 +346,23 @@ theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Pap
 * `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
 
 `WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
+
+## `EnergyInputs`: the vacuum energy from two partition functions
+
+```lean
+theorem TargetReconstruction.Energy.selection : Energy.Selection
+theorem TargetReconstruction.rootFromEnergy : RootFromEnergy
+theorem TargetReconstruction.superYangMills_of_energyInputs (X : EnergyInputs) : Paper.SuperYangMills
+theorem TargetReconstruction.nonempty_energyInputs_iff : Nonempty EnergyInputs ↔ Nonempty WordInputs
+```
+
+`WordInputs` asks that the vacuum energy density is at most zero (`flux.vacuum`). `EnergyInputs` replaces this clause by the estimates of the note `overlap_vacuum_energy_zero_dec26.md`. There the energy vanishes for almost every coupling in an interval, along chosen periods, by a comparison of two partition functions: in `Z_A` the gluino is antiperiodic on all axes; in `Z_P` it is periodic on all axes and the gauge field has one unit of magnetic flux.
+
+| Field of `EnergyInputs` | Step | In the paper |
+|---|---|---|
+| `good` (`Energy.Model.Good`): estimates of the two partition functions, uniform in period and cutoff, and the sign of the energy at large periods | 30(a) | yes, in the notes |
+| `tie` (`Energy.Model.Tie`): for almost every coupling the other data of `WordInputs` exist along the chosen periods, and their vacuum energy is a positive multiple of the limit of the energies of the model | 14–18, 20, 22, 23(a), 26–29 as in `WordInputs`; the multiple is the trace identity | yes, except 22 |
+
+`Energy.selection` is closed: no lattice and no field. It chooses the cutoffs and the periods before the coupling. The proof is that of Lean 4.19 (`AnalyticMoment`, `FamilyAnalysis`, `mean_energy`, `one_coupling`), ported in `donors/`. The one change is in `one_coupling`: the periods come first, then the coupling outside a null set.
+
+`EnergyInputs` has no proof here, so the root theorem is conditional. It is an exchange of inputs, and no step is finished by it. As statements of existence the two lists of inputs are equivalent (`nonempty_energyInputs_iff`), because a model with constant partition functions satisfies the text. The use of the text is the model of the notes: it says what has to be proved for the partition functions of the lattice. A proof of `tie` must not use that the vacuum energy is zero, nor what `WordInputs` forbids for its own clauses.
