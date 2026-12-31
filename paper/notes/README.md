@@ -63,3 +63,12 @@ The [two-page proof](radial-free-kernel.tex) gives the free Maxwell and Majorana
 ## Accumulated flat curvature metric
 
 The [one-page argument](flat-history-metric.tex) derives the geometric noise sum and the sharp all-depth ideal curvature covariance estimate. Compile with [the wrapper](flat-history-metric-check.tex). The ideal flat metric is the source estimate in [#2258](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2258); the nonlinear physical pressure estimate is a distinct step.
+
+
+## Finite first-block alias filter
+
+The [short derivation](first-alias-filter.tex) explains how one fixed soft first block can test any prescribed finite jet order, by covariant per-factor filters and the actual EOM donor contacts. Compile with [the wrapper](first-alias-filter-check.tex). The complete actual first rank source, including nonlocal overlap chains, is in [#2260](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2260).
+
+## Conserved supercurrent and normalized local scalar flux
+
+The [two-page proof](flux-source.tex) follows the physical Haar lift, five-current transport, fixed-volume null quotient and exact nested-scalar Ward normalization. The conserved line is unique in the signed two-channel current space; the double scalar flux has positive coefficient and is normalized to one. Compile with [the wrapper](flux-source-check.tex). Independent scientific source review: [#2262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2262).
