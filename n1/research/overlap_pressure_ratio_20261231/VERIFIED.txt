@@ -1,0 +1,65 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 133 original fit and local reset modules
+checked PressureRatio.Absorb 1
+checked PressureRatio.Tilt 3
+checked PressureRatio.Histories 2
+checked PressureRatio.Cap 4
+checked PressureRatio.Witness 3
+checked PressureRatio.Weights 4
+checked PressureRatio.Fraction 3
+checked PressureRatio.Scale 2
+checked PressureRatio.Secants 2
+checked PressureRatio.Toll 3
+checked PressureRatio.Undo 2
+checked PressureRatio.Pair 2
+checked PressureRatio.Slow 2
+checked PressureRatio.Envelopes 1
+checked PressureRatio.Expense 2
+checked PressureRatio.Montel 1
+checked PressureRatio.Shift 3
+checked PressureRatio.Display 4
+checked PressureRatio.Area 2
+checked PressureRatio.Controls 1
+checked PressureRatio.Negative 2
+checked PressureRatio.Mass 2
+checked PressureRatio.Small 3
+checked PressureRatio.Transfer 1
+checked PressureRatio.Equivalence 2
+checked PressureRatio.Mean 3
+checked PressureRatio.Common 2
+checked PressureRatio.Crossing 2
+checked PressureRatio.Selection 2
+checked PressureRatio.Choice 1
+checked PressureRatio.Inputs 4
+checked PressureRatio.Example 2
+checked PressureRatio.Existence 4
+checked PressureRatio.Damped 2
+checked PressureRatio.Final 4
+checked PressureRatio.Sharp 4
+PASS 87 individual and joint reports
+leaves massless: 24 -> 24, two estimates share a weight witness
+leaves programme: 25 -> 25, two estimates share a weight witness
+PASS Comparison and AtScaleSign. Size, floor and shift retained.
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+choice dependency check passed, 49049 constants
+area dependency check passed, 42055 constants
+previous dependency check passed, 30665 constants
+controls dependency check passed, 43512 constants
+construction dependency check passed, 81209 constants
+final dependency check passed, 94911 constants
+kernel input 87 roots, 95028 constants
+kernel accepted 87 roots, axioms #[propext, Classical.choice, Quot.sound]
