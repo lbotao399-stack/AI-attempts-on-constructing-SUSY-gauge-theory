@@ -314,7 +314,9 @@ $$
 This proves convergence at fixed $N$. The bound contains the number
 of modes. Moreover the leading scalar varies with the links.
 [The two-boundary calculation](reflection.md) shows why it cannot
-simply be divided out of the positive form.
+simply be divided out of the positive form. The [optimal scalar](finite-column.md)
+gives the exact minimum error on all exterior matrices. The error
+has a sharp transition on flat links.
 
 [`check_fock.py`](check_fock.py) compares exterior minors and explicit
 creation and removal with the doubled Grassmann polynomial on 1,104

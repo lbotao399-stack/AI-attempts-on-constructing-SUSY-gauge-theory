@@ -14,7 +14,7 @@ ROOT = HERE.parent
 GROUPS = {
     "fields": ("finite", "frames", "chiral", "ordered", "fock"),
     "measure": ("conditional", "large", "low_modes", "susceptibility", "time_separation", "moving_times"),
-    "reflection": ("reflection", "auxiliary", "auxiliary_mass", "holonomy", "plane_weight"),
+    "reflection": ("reflection", "auxiliary", "auxiliary_mass", "holonomy", "plane_weight", "finite_column"),
     "flow": ("screening", "transfer"),
 }
 

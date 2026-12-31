@@ -65,6 +65,11 @@ conjugacy, so its contribution cancels from $\Delta T$. This proves
 the bound, including the case $N=2$ where the two hops join the
 same rows.
 
+The [mixed derivative for two adjacent layers](plane-deficit.md)
+gives a matching lower bound in the power of $N$ on specific
+backgrounds. This prevents a uniform comparison even if one
+optimizes over all positive semidefinite scalar kernels.
+
 ## Keep only a strip
 
 On the [support of the article](regulator.md) all three kernels

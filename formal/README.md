@@ -151,10 +151,13 @@ the center and need a new proof here:
    require controlling the interacting flow and eliminating the thirteen
    spectators in every normalized observable.
 
-   **Open assumption.** The [positivity file](overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
+   **False assumption.** The [positivity file](overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
    declares `YM.CF.Py.Rate.exactTop_missing` and installs it as an
    instance of `ExactTop`. It identifies the bare density with a
-   finite-length comparison for which the required flow is missing.
+   finite-length comparison. The [empty and reference coefficients](../paper/finite-column.md)
+   cannot both match, even allowing an arbitrary scalar. This is a
+   statement about the adjoint port. The November pairing varies
+   with the frame.
    Importing the file and using the axiom are different questions.
    Every theorem that depends on this axiom is excluded from the
    receipt. A proof with `[ExactTop]` as a hypothesis also needs an

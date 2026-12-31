@@ -38,7 +38,10 @@ same two-link hops and positive Berezin exponent as the article.
    sufficiently large time. The bound is independent of the volume.
    [Passing to the filled state](fock.md) changes the gauge weight.
    Removing the two diagonal factors gives an [explicit lower bound](plane-weight.md)
-   with a residual weight near the planes.
+   with a residual weight near the planes. [Two matrix elements](finite-column.md)
+   rule out an exact identification with the occupied state.
+   A [surface term](plane-deficit.md) prevents a uniform approximation
+   by scalar factors that preserve every positive kernel.
    [Which Wilson modes are filled?](occupied.md) Check the positive
    projection, the two color bases and the seam on every insertion.
    A [negative reflected norm](reflection-test.md)
@@ -251,7 +254,7 @@ Replace **all** with a single group to repeat one calculation.
 |---|---|
 | **fields** | [Pair signs](check_finite.py), [moving frames](check_frames.py), [zero modes](check_chiral.py), [ordered products](check_ordered.py), [exterior states](check_fock.py) |
 | **measure** | [Cells](check_conditional.py), [interpolation](check_large.py), [low modes](check_low_modes.py), [susceptibility](check_susceptibility.py), [time separation](check_time_separation.py), [growing intervals](check_moving_times.py) |
-| **reflection** | [Crossings](check_reflection.py), [auxiliary vacuum](check_auxiliary.py), [comparison mass](check_auxiliary_mass.py), [negative direction](check_holonomy.py), [plane energy](check_plane_weight.py) |
+| **reflection** | [Crossings](check_reflection.py), [auxiliary vacuum](check_auxiliary.py), [comparison mass](check_auxiliary_mass.py), [negative direction](check_holonomy.py), [plane energy](check_plane_weight.py), [exterior readings and surface term](check_finite_column.py) |
 | **flow** | [Screening](check_screening.py), [November identities](check_transfer.py) |
 | **ward** | [Spinors and contact terms](ward/check_spinors.py), [audit controls](ward/test_audit.py) |
 

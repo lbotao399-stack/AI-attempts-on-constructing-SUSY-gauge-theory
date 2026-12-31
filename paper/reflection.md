@@ -305,6 +305,12 @@ matrix test as well. The histories specify boundary data of Haar
 measure zero. For a test with support strictly inside each half one
 must [integrate the intervening links](reflection-test.md#integrating-the-two-gaps-between-the-slabs).
 
+The [two exterior readings](finite-column.md#two-readings-at-one-field)
+disprove the adjoint equality on all matrices. On [two adjacent layers](plane-deficit.md)
+no choice of finite time and positive scalar kernel makes the
+worst error tend to zero. The physical comparison only needs a
+restricted set of insertions after integration.
+
 ## Inputs still needed in Step 5
 
 * Control the gauge-dependent scalar in the fit and bound the relevant

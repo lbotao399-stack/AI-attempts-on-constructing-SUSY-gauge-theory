@@ -239,9 +239,14 @@ It does not certify the limits.
 ## The first unverified inputs
 
 The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
-postulates **exactTop_missing**. It installs an instance equating the
-bare density with a finite auxiliary construction. Neither this file
-nor this axiom occurs in the selected proofs. The header check parsed
+postulates **exactTop_missing**. It equates the bare density with a
+finite auxiliary construction on every matrix insertion. [Two readings](finite-column.md)
+give a written contradiction, even after arbitrary scalar multiplication.
+The [surface bound](plane-deficit.md) rules out a uniform replacement
+by scalar kernels that preserve all positive forms. The
+[finite tests](check_finite_column.py) check 30 scalar and rank-one
+examples, 128 spin traces and ten full time-chain inverses.
+Neither the postulate nor its file occurs in the selected proofs. The header check parsed
 16,801 project modules. The selected modules reach 1,397, including
 imports from which no declaration is used.
 
