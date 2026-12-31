@@ -254,6 +254,9 @@ INPUTS = (
     "ChargeLimit.Heat.Gaps.Turns",
     "ChargeLimit.Heat.Gaps.Slabs",
     "ChargeLimit.Heat.Gaps.Data",
+    "ChargeLimit.Heat.Paired",
+    "ChargeLimit.Heat.Regularized",
+    "ChargeLimit.Heat.Gaps.Expression",
 )
 
 

@@ -626,6 +626,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Gaps.Data.slice
 #check ChargeLimit.Heat.Gaps.Data.laws
 #check ChargeLimit.Heat.Gaps.Data.selected
+#check ChargeLimit.Heat.Paired.zero
+#check ChargeLimit.Heat.Paired.commutes
+#check ChargeLimit.Heat.Paired.maximal
+#check ChargeLimit.Heat.Paired.closed_adjoint
+#check ChargeLimit.Heat.Gaps.Calculus.energy
+#check ChargeLimit.Heat.Gaps.Calculus.half_order
+#check ChargeLimit.Heat.Gaps.Calculus.maximal
+#check ChargeLimit.Heat.Gaps.Expression.regular
+#check ChargeLimit.Heat.Gaps.Expression.maximal
+#check ChargeLimit.Heat.Gaps.Expression.closed_adjoint
+#check ChargeLimit.Heat.Gaps.Expression.selfadjoint
+#check ChargeLimit.Heat.Gaps.Expression.momentum
+#check ChargeLimit.Heat.Evolution.word_derivative
+#check ChargeLimit.Heat.Evolution.generator
+#check ChargeLimit.Heat.Evolution.domain
+#check ChargeLimit.Heat.Evolution.generator_value
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1235,6 +1251,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Gaps.Data.slice
 #print axioms ChargeLimit.Heat.Gaps.Data.laws
 #print axioms ChargeLimit.Heat.Gaps.Data.selected
+#print axioms ChargeLimit.Heat.Paired.zero
+#print axioms ChargeLimit.Heat.Paired.commutes
+#print axioms ChargeLimit.Heat.Paired.maximal
+#print axioms ChargeLimit.Heat.Paired.closed_adjoint
+#print axioms ChargeLimit.Heat.Gaps.Calculus.energy
+#print axioms ChargeLimit.Heat.Gaps.Calculus.half_order
+#print axioms ChargeLimit.Heat.Gaps.Calculus.maximal
+#print axioms ChargeLimit.Heat.Gaps.Expression.regular
+#print axioms ChargeLimit.Heat.Gaps.Expression.maximal
+#print axioms ChargeLimit.Heat.Gaps.Expression.closed_adjoint
+#print axioms ChargeLimit.Heat.Gaps.Expression.selfadjoint
+#print axioms ChargeLimit.Heat.Gaps.Expression.momentum
+#print axioms ChargeLimit.Heat.Evolution.word_derivative
+#print axioms ChargeLimit.Heat.Evolution.generator
+#print axioms ChargeLimit.Heat.Evolution.domain
+#print axioms ChargeLimit.Heat.Evolution.generator_value
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1517,5 +1549,8 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Gaps.Turns true
   checkInput env `ChargeLimit.Heat.Gaps.Slabs true
   checkInput env `ChargeLimit.Heat.Gaps.Data true
+  checkInput env `ChargeLimit.Heat.Paired true
+  checkInput env `ChargeLimit.Heat.Regularized true
+  checkInput env `ChargeLimit.Heat.Gaps.Expression true
 
 end ChargeLimitAudit

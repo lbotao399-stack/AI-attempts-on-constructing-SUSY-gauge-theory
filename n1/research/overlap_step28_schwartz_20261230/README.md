@@ -7,6 +7,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [construction on finite Euclidean word sums](GRAM.md),
+[closed charge operators and strong generators](OPERATORS.md),
 [the joint Ward and spectrum induction](GAPS.md),
 [spatial analyticity from a single leg](JETS.md),
 [the Ward identity in a time slice](FLAT.md),
@@ -48,6 +49,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| Positive-time adjoint pairings and the single-letter calculus on the Euclidean word space | [Expression.closed_adjoint](ChargeLimit/OperatorPolynomial.lean) and [Evolution.generator](ChargeLimit/OperatorGenerator.lean) | Maximal adjoints for polynomial actions and exact strong generator domains for all four translations |
 | One measured zero-energy limit with time-slice tests, right-angle covariance, reflected word data and the graded cut and join rules | [Gaps.Data.selected](ChargeLimit/GapMeasured.lean) | Ward identities at all distinct Euclidean points and the forward spectrum test on the word space, before continuous rotations |
 | Commuting formal derivatives, reflected shifts and one-axis positivity on a derivative subspace | [Jets.Motion.estimate](ChargeLimit/JetOrbit.lean), [right and left](ChargeLimit/JetLine.lean) | Uniform all-order spatial derivative bounds and real analyticity with just one leg in that subspace |
 | A measured zero-flux extraction, both reflected orientations and smooth local variation tests for a word in one plane | [Flat.Components.vanish](ChargeLimit/FlatBands.lean) | Zero complex Ward reading for that word before assuming the cone, from estimates at finite orders of differentiation |
