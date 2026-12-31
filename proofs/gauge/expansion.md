@@ -14,7 +14,7 @@ statements on the exact expansion of one renormalization step that the older tex
 
 | old label | here | status |
 |---|---|---|
-| `ext:ch5-gas` | Theorems 6.2 (finite lists), 6.3 (infinite lists), 6.4 (after the logarithm) | proved from the hypotheses (P), (L), (F), (A), (G) of §3 and (C) of §6.3; (E) of §6.3 is Theorem 5 of `rough.md` |
+| `ext:ch5-gas` | Theorems 6.2 (finite lists), 6.3 (infinite lists), 6.4 (after the logarithm) | proved from the hypotheses (P), (L), (F), (A), (G) of §3 and (C) of §6.3; (E) of §6.3 is Theorem 5 of `rough.md`, proved from (J′) there |
 | `ext:ch5-cov` (i), (ii), (iii) | Propositions 4.2, 4.4, 4.5 | proved from (P), (L), (F), (A); (F) contains a slightly sharper bound of second derivatives than the old text |
 | `lem:ch5-firstsum`, `prop:ch5-tree` ("Lemma 12.1, (12.14)") | Lemmas 1.1–1.6 | proved, no hypothesis |
 | `prop:ch5-activities`, `prop:ch5-large` ("§§11–12") | Theorem 7.4, Corollaries 7.5, 7.6 | proved from the same hypotheses |
@@ -625,7 +625,7 @@ All supports are enlarged by $40b$ after projection to the coarse lattice; so th
 
 1. seeds $q$, $X_q=\mathrm{ball}(q,100b)$;
 2. tests $\theta_q-1$ and chart factors $\chi_e-1$;
-3. *small scalar factors* $\pi_\gamma(e^{w_\gamma}-1)$, where $w_\gamma$ is: $-\beta T_X$; a chain of the linear or quadratic term in (6.5); $\log\hat\jmath(a_e)$; a term of the determinants (4.2), minus the corresponding term of $\mathsf F^\flat$; $-S_{{\rm loop},X}(V)$; $+S_{{\rm loop},s,X}(U)$; $(u_{g,s}+u_{f,s})S_{{\rm cl},s,X}(U)$; $-\beta c_X(U)$; a slot-free term $E_X(V)$; a path term of $I_s(U_*)-I_{s+1}(W)+\log\varLambda_z-\log\varLambda_0(1,1)$, with its flat value at $z=0$ subtracted; each with its indicator, in which $\mathrm{Bad}(V)$ is replaced by $\mathrm{Bad}_D(V)$;
+3. *small scalar factors* $\pi_\gamma(e^{w_\gamma}-1)$, where $w_\gamma$ is: $-\beta T_X$; the cut-off tails $-\beta\mathfrak c_X$ of (11a) in `rough.md`, which are defined and bounded on all fields and carry no indicator; a chain of the linear or quadratic term in (6.5); $\log\hat\jmath(a_e)$; a term of the determinants (4.2), minus the corresponding term of $\mathsf F^\flat$; $-S_{{\rm loop},X}(V)$; $+S_{{\rm loop},s,X}(U)$; $(u_{g,s}+u_{f,s})S_{{\rm cl},s,X}(U)$; $-\beta c_X(U)$; a slot-free term $E_X(V)$; a path term of $I_s(U_*)-I_{s+1}(W)+\log\varLambda_z-\log\varLambda_0(1,1)$, with its flat value at $z=0$ subtracted; each with its indicator, in which $\mathrm{Bad}(V)$ is replaced by $\mathrm{Bad}_D(V)$;
 4. *slot factors*: $\pi_XE_{X,I}(V)\psi_I$, $|I|>0$ (exactly $e^{E_{X,I}\psi_I}-1$, since $\psi_I^2=0$), and path terms of $D_z$ (again $e^{x\psi^+\psi^-}-1=x\psi^+\psi^-$);
 5. exceptional factors $\kappa=(X,\mathcal F,I)$: $\pi_XK_{X,\mathcal F,I}(V)1[X\cap\mathrm{Bad}_D(V)=\mathcal F]\psi_I$;
 6. paths of the operators $\mathsf Q^{(i)}$ of (5.6), which change the reference field from $W$ to $V_*^D$, and pairs $(k,i)$ of (5.7) with a path of $S_{V^D}-S_W$;

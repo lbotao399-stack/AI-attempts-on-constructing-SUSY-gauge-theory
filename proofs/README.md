@@ -40,7 +40,7 @@ A statement without an entry is proved in the article itself.
 
 | Statement | Complete proof |
 |---|---|
-| Introduction to the section | [proof for the classical action](../proofs/gauge/action.md) |
+| Introduction to the section | [list of inputs of the complete proofs](../proofs/SOURCES.md) |
 | Theorem 5.3 (One integration step) | [proof for the minimizer](../proofs/gauge/predictor.md); [proof for the fluctuation form](../proofs/gauge/fluctuation.md) |
 | Proposition 5.5 (Logarithm of a dilute gas) | [exact form of the expansion](../proofs/gauge/expansion.md) |
 | Proposition 5.6 (Large fields) | [proof of the energy bound near rough fields](../proofs/gauge/rough.md); [proof for regions of large fields](../n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md); [proof of the cluster bounds](../proofs/gauge/expansion.md) |
