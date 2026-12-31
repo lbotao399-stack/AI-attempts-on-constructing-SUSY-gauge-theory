@@ -1,0 +1,181 @@
+import ActualOldProvenanceRegisteredBranchFromReads432
+import ActualOldComparisonOwnedOriginalRoster432
+import B7ActualOldOptionalCurrentPhysicalReadDispatcher432
+import B7ActualOldRHSXiPhysicalReadAttachment432
+import ActualOldSelectedComponentPostReadRegistry432
+
+/-! Actual original direct RHS selected branch table, to be
+passed to the concrete signed raw numerical source. True old
+numbered keys, owned original chronological comparison word
+and physical d/bs assignment drive the native graph. Current
+mandatory/optional packet comes from the exact current
+physical read dispatcher; prior/graph/SL source keeps their
+own path and actual selected external/basis origin. No
+arbitrary independently supplied decorated table. Whole-site
+unaggregated original eligibility remains an explicit source
+receipt (bs alone need not determine tensor-leg ordinal).
+Source only. -/
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open XuGap XuGap.Sprint19 XuGap.ActualFiniteSU2OverlapU01
+  XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualOrdinaryProjectedComponentWindow851
+  XuGap.ActualRecordPathAssignments851 XuGap.ActualPathMatrixWickRead851
+open OriginalActualCompletePathMatrix948 OriginalActualThreeListArgumentMatrices948
+open scoped BigOperators
+noncomputable section
+variable {N M:ℕ+}{I RR E K Optional Seed Mark Region Chart:Type}
+ [Fintype I][DecidableEq I][Fintype RR][Fintype E][DecidableEq E]
+ [Fintype Seed][DecidableEq K][DecidableEq Optional]
+ [Fintype Mark][LinearOrder Mark][DecidableEq Region]
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+local notation "NS"=>Slot M.val
+local notation "Read"=>OldPhysicalRead (N:=N)(M:=M)
+local notation "Bs"=>Finset (SignedSlot (Slot N.val))
+variable [LinearOrder (Slot N.val)][LinearOrder (SignedSlot (Slot N.val))]
+variable [LinearOrder NS][LinearOrder (SignedSlot NS)][DecidableEq NS]
+
+variable (D SLog:ActualHeldPathFamily Chart NS NS)
+local notation "DP"=>D.shape
+local notation "SP"=>SLog.shape
+local instance : Fintype (ActualPostGraphKey DP):=by
+  letI:∀i j:NS,Fintype (DP.Path i j):=DP.finite i j
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SP):=by
+  letI:∀i:NS,Fintype (SP.Path i i):=fun i=>SP.finite i i
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey DP):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SP):=Classical.decEq _
+variable (mult:ActualStageExponentKey DP SP E→ℕ)
+variable (sites:Seed→Finset (NativeSite M.val))(r:ℝ)
+local notation "Owner"=>originalFullSeedComponent851 sites r
+local instance : DecidableEq Owner:=Classical.decEq _
+local notation "Bset"=>actualOldGlobalFullOwnerRoster432 sites r
+variable (Kset:Finset K)(O:Finset Optional)
+local notation "Bank"=>actualOccupiedSelectedBank mult Bset Kset O
+local notation "Key"=>ActualSelectedGasKey Bank
+variable (L:ℕ)(cutN:Paper.Lattice N)
+variable (read0:Key→ActualOrdinaryDecoratedRead N.val M.val)
+local notation "read"=>actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O cutN read0
+variable (c:ActualPhysicalComponent N M L cutN Bank read)
+variable (selected:ActualOldOrderedComponentKeys432 DP SP mult Bset Kset O N M L cutN read c)
+local notation "Roles"=>actualOldComponentInheritedRoles432 DP SP mult Bset Kset O N M L cutN read c selected
+local notation "Role"=>ActualOldComponentInheritedRole432 DP SP mult
+variable (W0:ActualOldResolvedWick432 N M Read)
+variable (z0:Chart)
+variable (regions:List (Region×List(ActualOldPricedNumberedWord432 (Slot N.val) Read Chart)))
+local notation "Lw"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) z0 (regions.map Prod.snd)
+variable (regionKey:Region→Key)
+variable (hRegion:∀r:Region,regionKey r∈selected.keys)
+
+local notation "Packet"=>ActualOldCurrentReadPacket432 N.val M.val I
+variable (mandatoryPacket:Owner→Packet)(optionalPacket:Optional→Packet)
+variable (w:Windows I (Link N.val×Fin 3))
+/-- Globally registered actual current gauge key packet from the
+existing original selected ticket dispatch and whole owner
+product. For other physical keys use their original role
+source, not a fabricated numerical gauge particle. --/
+def actualOldRHSProvenanceCurrentPacket432(k:Key):Packet:=
+  match k.val with
+  | .inl o=>mandatoryPacket o
+  | .inr (.inr (.inl q))=>optionalPacket q
+  | _=>{}
+
+variable (rD:ActualPathReadRegistry432 DP Read)(rS:ActualPathReadRegistry432 SP Read)
+variable (globalReads:Key→List Read)(globalRaw:Key→Finset (Link N.val))
+variable (globalCoarse:Key→Finset (Link M.val))
+variable (priorRead:Role→Finset Mark→Bs→List Read)
+variable (comparisonRead:Fin Lw.count→Region→List Read)
+
+/-- The actual per-key prior read of this numbered occurrence,
+external subset and canonical basis. Other component metadata
+remains in true global original source. ComparisonRegionRead
+must retain full local chosen numbered word path, including
+deleted letters and original tests, not simply surviving C. -/
+def actualOldRHSSelectedPriorKeyReads432
+    (cs:List (Finset Mark×Finset Mark))(hcs:cs.length=Roles.length)
+    (bs:List(Bs×Bs))(hbs:bs.length=Roles.length)(k:Key):List Read:=
+  ((List.finRange Roles.length).map fun i=>
+    if actualOldComponentInheritedRole432 DP SP mult Bset Kset O k=some (Roles.get i)
+    then priorRead (Roles.get i)
+      (cs.get ⟨i.val,hcs.symm ▸ i.isLt⟩).1 (bs.get ⟨i.val,hbs.symm ▸ i.isLt⟩).1
+    else []).flatten
+
+def actualOldRHSSelectedBranchBaseReads432
+    (cs:List (Finset Mark×Finset Mark))(hcs:cs.length=Roles.length)
+    (j:Fin Lw.count)(bs:List(Bs×Bs))(hbs:bs.length=Roles.length)(k:Key):List Read:=
+  let P:=actualOldRHSProvenanceCurrentPacket432 DP SP mult sites r Kset O mandatoryPacket optionalPacket k
+  globalReads k++
+  (P.raw.toList.map ActualOldPhysicalRead432.raw)++
+  actualOldSelectedPostRoleReads432 D SLog rD rS
+    (actualOldSelectedPostRoleOfKey432 D SLog mult Bset Kset O k)++
+  actualOldRHSSelectedPriorKeyReads432 D SLog mult sites r Kset O L cutN read0 c selected
+    priorRead cs hcs bs hbs k++
+  ((regions.map Prod.fst).filter fun a=>regionKey a=k).flatMap (comparisonRead j)
+
+variable (RF:ActualOldRHSRepairInstruction432 (n:=N.val))
+variable (RC:ActualOldRHSRepairInstruction432 (n:=M.val))
+variable (forest:ActualAuxiliaryForestPaths N.val)
+variable (xiF:Link N.val→Finset (NativeSite N.val))
+variable (xiC:Link M.val→Finset (NativeSite M.val))
+
+local notation "CPacket"=>actualOldRHSProvenanceCurrentPacket432 DP SP mult sites r Kset O mandatoryPacket optionalPacket
+local notation "rr"=>fun k rs=>actualOldRHSCompleteFineRawRead432 RF forest rs (globalRaw k∪(CPacket k).raw)
+local notation "cr"=>fun k rs=>actualOldRHSCompleteCoarseRawRead432 RC L rs (globalCoarse k∪(CPacket k).held)
+
+/-- True base current gauge packet and actual exact RHS repair
+reads are attached to complete d-dependent read list BEFORE
+the original graph. Includes mandatory 500r full-owner hull
+using precisely original owner's physical key. The same hull
+may be unioned again by the consumer; set union is idempotent. -/
+def actualOldRHSBranchDecoratedBase432(k:Key)(rs:List Read):
+    ActualOrdinaryDecoratedRead N.val M.val:=
+  let P:=CPacket k
+  let B:=read0 k
+  let D:ActualOrdinaryDecoratedRead N.val M.val:=
+    {B with
+      base:=B.base∪actualOldPhysicalLinkEndpoints432 P.raw,
+      windowReads:=B.windowReads∪P.columns.image (fun a=>a.1.1)∪
+        ((actualOldComponentCoordinates432 w (rr k rs) P.z).biUnion w.patch).image (fun a=>a.1.1),
+      outputSupport:=B.outputSupport∪
+        ((actualOldPhysicalLinkEndpoints432 P.held∪P.siteTags∪
+          actualOldPhysicalLinkEndpoints432 P.bondTags).image toNativeSite)}
+  let H:=actualOldRHSDecorateOwnerRead432 RF RC forest L rs (globalRaw k∪P.raw)
+    (globalCoarse k∪P.held) xiF xiC D
+  match k.val with
+  | .inl o=>{H with outputSupport:=H.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
+  | _=>H
+
+local notation "Table"=>ActualOldLaterRegisteredBranchTable432 (N:=N)(M:=M) DP SP mult Bset Kset O
+
+/-- Exact original whole-site tensor term, label and geometric
+admissibility source. This is not implied by canonical basis
+bs alone: true unaggregated original tensor/leg provenance is
+required or a genuine invariance receipt. No numerical
+coefficient equality supplies it. -/
+variable (admitted:Finset Mark→List(Finset Mark×Finset Mark)→Fin Lw.count→
+  ∀A C:Bs,ActualOldLaterInheritedWickAssignment432 W0 A C→List(Bs×Bs)→Prop)
+
+def actualOldRHSConcreteProvenanceBranchTable432
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs)):Table:=by
+  classical
+  let word:=actualOldComparisonOwnedRosterAt432 z0 regions j
+  by_cases hvalid:actualOldValidBasisProvenance432 A bs∧bs.length=Roles.length∧
+      cs.length=Roles.length∧C⊆word.value.raw.toFinset
+  · let own:=actualOldPregraphPhysicalSlotGasKey432 DP SP mult Bset Kset O selected.keys
+      regionKey A C bs hvalid.1 hvalid.2.1 word hvalid.2.2.2
+    let rb:=actualOldRHSSelectedBranchBaseReads432 D SLog rD rS mult sites r Kset O L cutN read0 c selected
+      z0 regions regionKey globalReads priorRead comparisonRead mandatoryPacket optionalPacket
+      cs hvalid.2.2.1 j bs hvalid.2.1
+    let base:=fun k=>actualOldRHSBranchDecoratedBase432 D SLog mult sites r Kset O L cutN read0
+      mandatoryPacket optionalPacket w globalRaw globalCoarse RF RC forest xiF xiC k
+      (actualOldProvenanceKeyCompleteRead432 W0 A C d own rb k)
+    exact actualOldProvenanceRegisteredBranchFromReads432 DP SP mult W0 Bset Kset O A C d
+      own base rb rr cr selected.keys
+      (admitted I0 cs j A C d bs∧actualOldProvenancePhysicalMatch432 W0 A C d)
+  · exact {decorated:=read0,completeRead:=[],admissible:=False}
+
+end
+end Step17Source.Occupied.Marked
