@@ -1,0 +1,13 @@
+import ActualFirstGoodRowLocalQuadratic432
+#print axioms XuGap.ActualSixPhysicalRows851.actualClamp_good432
+#print axioms XuGap.ActualSixPhysicalRows851.actualCarry_good432
+#print axioms XuGap.ActualSixPhysicalRows851.actualFineGoodRow_square432
+#print axioms XuGap.ActualSixPhysicalRows851.actualNoiseGoodRow_square432
+#print axioms XuGap.ActualSixPhysicalRows851.actualCoarseGoodRow_chord432
+#print axioms XuGap.ActualSixPhysicalRows851.actualFineGoodRow_affine_difference432
+#print axioms XuGap.ActualSixPhysicalRows851.actualNoiseGoodRow_affine_difference432
+#print axioms XuGap.ActualSixPhysicalRows851.actualFineGoodRow_affine_abs432
+#print axioms XuGap.ActualSixPhysicalRows851.actualNoiseGoodRow_affine_abs432
+#print axioms XuGap.ActualSixPhysicalRows851.actualMismatchRow_abs432
+#print axioms XuGap.ActualSixPhysicalRows851.actualDefectRow_abs432
+#print axioms XuGap.ActualSixPhysicalRows851.actualComplementRow_abs432
