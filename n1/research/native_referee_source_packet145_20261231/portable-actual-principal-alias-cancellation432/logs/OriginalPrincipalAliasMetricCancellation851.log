@@ -1,0 +1,9 @@
+'XuGap.OriginalPrincipalAliasMetricCancellation851.principalMetricCancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalPrincipalAliasMetricCancellation851.principalMetricDivisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalPrincipalAliasMetricCancellation851.originalPrincipalMetricDifference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
