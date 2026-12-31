@@ -1,0 +1,27 @@
+ActualHistoryComplexSeamCore432.lean:24:40: warning: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualHistoryComplexSeamCore432.lean:49:48: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵]̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryComplexSeamCore432.lean:53:48: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵a̵]̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲h̲j̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryComplexSeamCore432.lean:63:46: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵]̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲]̲ at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistorySeamBoxEq432' depends on axioms: [propext, Classical.choice, Quot.sound]

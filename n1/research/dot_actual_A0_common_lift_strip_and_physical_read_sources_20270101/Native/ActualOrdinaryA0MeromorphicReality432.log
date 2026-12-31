@@ -1,0 +1,12 @@
+ActualOrdinaryA0MeromorphicReality432.lean:126:68: warning: This simp argument is unused:
+  star_inv₀
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.map_apply, ̲star_add, ̲star_mul', ̲star_sub, ̲star_div₀,s̵t̵a̵r̵_̵i̵n̵v̵₀̵,̵
+  ̵  ̵ ̵ ̵hf, ̲ho, ̲hRhoEven, ̲hRhoReal,
+  ̲ ̲ ̲ ̲ ̲actualHistoryEvenGmer432 S hEven,
+  ̵  ̵ ̵ ̵actualHistoryEvenGmer432 (actualOrdinaryPoleStep S step) hOE,
+  ̲ ̲ ̲ ̲ ̲star_natCast, ̲star_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualA0MerSplitReality432' depends on axioms: [propext, Classical.choice, Quot.sound]
