@@ -120,3 +120,8 @@ The [one-page argument](interaction-sector.tex) follows the actual same-law seve
 ## Finite-cutoff reflection positivity comparison
 
 The [one-page proof](step05-finite-comparison.tex) explains the actual fixed-family comparison between the physical microscopic birth and the retained auxiliary heat law. It gives the zero-reading, collision and scalar birth estimate, then the fixed-retained fitted heat estimate, with the two cutoff choices made in that order. Compile with [the wrapper](step05-finite-comparison-check.tex). See independently reviewed actual physical polynomial and paired-history sources [#2281](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2281), [#2284](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2284), and [#2285](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2285). The full native history proof is being registered separately.
+
+
+## Pre-rotation labels, cone, and full Euclidean covariance
+
+The [one-page crosswalk](pre-rotation-labels.tex) gives the actual nested angular-shell Lie bracket and finite-order matching of the integrated label representation with the signed lattice action. Point smoothness and stress flux are formulated before full rotations. The conditional native receivers for the cone and stress rotations are [#2295](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2295) and [#2288](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2288); exact native replay of their source is in progress. Compile with [the wrapper](pre-rotation-labels-check.tex).

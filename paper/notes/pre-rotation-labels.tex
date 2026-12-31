@@ -1,0 +1,33 @@
+\paragraph{The label action before the rotation theorem.}
+On the selected local separated-null quotient, write the angular action for \(X\in\mathfrak{so}(4)\) as \(M_X=\Sigma_X-L_X\), where \(L_X=(Xx)\cdot\partial\) acts on profiles. Centering separates the scalar part of each field. The actual angular shell is
+\[
+ m_X(f)=\Theta_{\mu\nu}\big((Xx)_\nu\partial_\mu f\big).
+\]
+Use three nested cutoffs, equal to one on the preceding support. The commutator of two shell actions reduces to the outer action on the stress insertion in the inner shell, because the disjoint even shells can be interchanged. The stress insertion has the local rank-two tensor action. In particular its spin contribution on \(g_Y=\nabla f\otimes Yx\) is
+\[
+ (X\nabla f)\otimes Yx+\nabla f\otimes XYx .
+\]
+Subtracting the orbital derivative and using
+\(L_X\nabla f=\nabla L_X f+X\nabla f\) gives
+\[
+ [M_X,M_Y]=m_{[X,Y]}(f)-m_Y(L_Xf)=M_{[X,Y]}.
+\]
+The second term vanishes by conservation, since \(L_Xf\) vanishes near each insertion. The possible scalar term on the stress tensor is zero: it defines an invariant pairing between \(\Lambda^2\mathbb R^4\) and \(\operatorname{Sym}^2\mathbb R^4\) under proper signed permutations of the axes. Sign changes restrict an off-diagonal pair to itself or its complement; a transposition with a compensating sign change excludes either possibility. As \([L_X,L_Y]=-L_{[X,Y]}\), on centered labels
+\[
+ [\Sigma_X,\Sigma_Y]=\Sigma_{[X,Y]}.
+\]
+Each finite weight quotient therefore has an integrated \(\mathrm{Spin}(4)\) representation, with its algebraic complexification.
+
+Let \(D_{\rm disc}(g)\) be the original signed lattice action and \(D_{\rm int}(g)\) the integrated one. Both conjugate \(\Sigma_X\) to \(\Sigma_{\operatorname{Ad}g X}\). Their discrepancy \(K=D_{\rm disc}(g)^{-1}D_{\rm int}(g)\) commutes with each infinitesimal generator and hence with the integrated group. For \(g\) of order \(m\), \(K^m=1\). On the common finite coefficient space the actual free short-scale comparison intertwines the discrete action and takes \(\Sigma\) to its free limit. Thus the conjugate of \(K\) tends to \(1\). Its characteristic polynomial is unchanged, and finite order implies diagonalizability, so \(K=1\). This identifies the label action at right angles without invoking continuous rotation covariance of the interacting point functions.
+
+\paragraph{Cone and full rotations, in this order.}
+Smooth point functions off all diagonals follow before rotations: take a high-order moment-zero mollifier difference and transfer its derivatives to fixed nested translation-stress shells. The actual many-separated seminorm estimate, uniform in the number of fixed shell insertions at bounded field weight, gives summable dyadic differences in every derivative. In the odd shell action retain the unit explicitly: \(\delta(v)=\delta_{\rm centered}(v)+n(v)1\), with \(\delta(1)=0\). The nested local supercharge algebra transfers from low to high labels before discarding any scalar number. The exact conditional cone theorem uses the right-angle point laws, target label intertwiners, local variation identities and box flux laws (including the zero vacuum value). It first gives the Ward identity on flat words and the Euclidean cone there; analytic continuation in the point gaps extends these to arbitrary separated words. The stress-rotation theorem then uses that cone and the local stress Ward identity. For distinct points, take the outward flux through a small box. With \(R_{\rm coord}=\operatorname{diag}(1,1,1,-1)\), the target tensor is \(T=-R_{\rm coord}\Theta R_{\rm coord}^{\top}\) because the derivative of the interior cutoff is minus the outward surface distribution. This yields the momentum derivative and the centered angular spin action, allowing the scalar number on a general label. The large-box flux vanishes by the cone and stress bounds, so infinitesimal covariance integrates to full rotations.
+
+The dependency is thus
+\[
+ \begin{gathered}
+ \text{local shells}\longrightarrow\text{label representation and right angles}\\
+ \longrightarrow\text{Euclidean cone}\longrightarrow\text{full covariance}.
+ \end{gathered}
+\]
+The two conditional native connectors are separated from the actual limiting-field registration.
