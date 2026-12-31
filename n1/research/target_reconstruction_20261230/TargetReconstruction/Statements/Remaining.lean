@@ -31,13 +31,16 @@ The paper arguments are conditional on the estimates that they cite.
 
 The reduction stays available in its file.
 
+**The mass in `comparison`** is the additive mass of `auxOperator`, not the centered mass of the fit: a centered mass `m_c` belongs to `m_c/(1 - m_c)`, and `u = 2s` for the heat time `s`. The contact map between the two forms belongs into the fields `Y`
+(see the header of `Statements/Auxiliary.lean`).
+
 ## The clauses, in the order of the quantifiers
 
 **0. Beside the list.**
 
 | statement | kind | step | source | a proof must not use |
 |---|---|---|---|---|
-| `AuxiliaryPositive`: the auxiliary integral is reflection positive on every even lattice | exact, closed, **not proved here** | 5 | upstream: `integral_reflected_split`, `midpoint_complex_psd` are in Lean; the assembly is a draft (packet 187) | – |
+| `AuxiliaryPositive`: the auxiliary integral is reflection positive on every even lattice | exact, closed, **proved** (`Auxiliary/Positive.lean`) | 5 | another route, in Fock space, is upstream's: `integral_reflected_split`, `midpoint_complex_psd` are in Lean; the assembly is a draft (packet 187) | – |
 
 **1. Chosen first** (`P : Energy.Partitions`): the cutoff function, the periods, the numbers of sites, the bare coupling as a function of `δ`, the scalar factors `u`. Its clauses are choices or exact.
 
@@ -178,7 +181,7 @@ structure RemainingInputs where
       ∃ t v : ℕ → ℕ, StrictMono t ∧ StrictMono v ∧
         Nonempty (RemainingArray P.c (fun m => P.p (q (s (v m)))) (fun m n => P.n (q (s (v m))) (c (t n))) (fun m n => (P.b (q (s (v m))) (c (t n)) δ).re) (fun m => e (v m)))
 
-/-- **The root from what is left.** `AuxiliaryPositive` is a closed statement about finitely many integrals; upstream has its parts. -/
+/-- **The root from what is left.** `AuxiliaryPositive` is a closed statement about finitely many integrals; it is proved in `Auxiliary/Positive.lean`. -/
 def RootFromRemaining : Prop := AuxiliaryPositive → Nonempty RemainingInputs → Paper.SuperYangMills
 
 /-! ## The composition -/
