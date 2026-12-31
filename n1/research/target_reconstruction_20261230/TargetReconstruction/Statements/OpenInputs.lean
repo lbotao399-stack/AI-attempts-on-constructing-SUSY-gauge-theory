@@ -7,7 +7,10 @@ import TargetReconstruction.Statements.LowerInputs
 `OpenInputs` is the list of statements that are not proved in Lean and that together give `Paper.SuperYangMills` (`RootFromOpen`). It joins two earlier lists, `BoundInputs` (nothing is assumed to converge) and `LowerInputs` (the exact laws are asked beside finitely many labels). `rootFromOpen_of` derives `RootFromOpen` from seven closed statements that are
 proved in other files: `TargetCutoffs`, `FirstFromCutoff`, `FieldsFromRaw`, `MomentumFromLower`, `NullFromLower`, `AlgebraFromLower`, `RootFromBounds`.
 
-**It is conditional.** No clause below is proved in Lean for the lattice fields, and no step of the paper is finished by this list. The places in the notes are paper arguments, conditional on the packets that they cite.
+**It is conditional.** No clause below is proved in Lean for the lattice fields, and no step of the paper is finished by this list. The column "note" names the place of the paper argument. These arguments are conditional on the estimates and packets that they cite.
+
+**The names of the notes.** All are in `n1/research/overlap_adjoint_20261205`. "Schedule x" is `overlap_schedule_x_dec26.md` (limits, translations, reflection, operators, symmetry, generation, older fields, breaking); "Older fields" is Schedule older fields; "Algebra" is `overlap_supercharge_algebra_dec25.md`; "Higher action" is `overlap_higher_action_dec26.md`;
+"Cubic rotations" is `overlap_cubic_rotations_dec26.md`; "Both deletions" is `overlap_composite_contacts_dec25.md`; "Vacuum energy" is `overlap_vacuum_energy_zero_dec26.md`. "Packet n" is `n1/research/native_referee_source_packetn_20261231`. "Carried over" means: proved for an older functional and transferred by Older fields, Theorem 2 (10).
 
 ## The clauses, in the order of the quantifiers
 
@@ -16,36 +19,49 @@ each cutoff (Steps 13 to 15). That one choice serves for everything below is its
 
 **2. About the finite lattices, with no limit.**
 
-| clause | in words | kind | step |
-|---|---|---|---|
-| `words` | at a fixed period each word is bounded in the cutoff; the bound may depend on everything else | estimate | 14 |
-| `bounded` | the correlations of the target at decreasing times: one bound with one order of the test functions for all long periods | estimate | 14–16 |
+| clause | in words | kind | step | note |
+|---|---|---|---|---|
+| `words` | at a fixed period each word is bounded in the cutoff; the bound may depend on everything else | estimate | 14 | Schedule limits §1 (Theorem), §4 (9); packet 211, common selectand §3 |
+| `bounded` | the correlations of the target at decreasing times: one bound with one order of the test functions for all long periods | estimate | 14–16 | Schedule limits §§3, 4; packet 211, common selectand §4 |
 
 **3. About every limit `S` of the cutoffs** (`laws`, for each sequence of cutoffs along which all words converge at all periods).
 
-| clause | in words | kind | step |
-|---|---|---|---|
-| `rotation` | right angles, with the raw labels turned | an error that has to vanish in the limit (one forward plaquette) | 17 |
-| `reflection` | reflection positivity on the torus | comparison with an auxiliary integral | 5, 18 |
-| `many` | many separated fields: one factor for the volume, one for each field | estimate; the constants may depend on `S` | 15, 20 |
+| clause | in words | kind | step | note |
+|---|---|---|---|---|
+| `rotation` | right angles, with the raw labels turned | an error that has to vanish in the limit (one forward plaquette) | 17 | Schedule translations §§2, 3; packet 211, forward face §§1–4 |
+| `reflection` | reflection positivity on the torus | comparison with an auxiliary integral | 5, 18 | Schedule reflection §1 (1), Schedule translations §4; packet 213, positive/cells/periods §§2–4 |
+| `many` | many separated fields: one factor for the volume, one for each field | estimate; the constants may depend on `S` | 15, 20 | Schedule operators, Proposition 1 (11); for the averaged scalar packet 201, many separated bound |
 
 **4. About every limit `W` of the periods** (`rest`, for each `S` as in 3. and each sequence of periods along which all words converge). The data of `LimitData` are chosen after `W`: the labels `V`, the space `M`, the variations `δ`, the numbers `z`, `y`, `w`, `n` and the fields `R`.
 
-| clause | beside | in words | kind | step |
-|---|---|---|---|---|
-| `momentum` | words of `M` | the flux of `Θ` around a field gives its derivative | Ward | 17 |
-| `laws.conserved` | words of `M` | the supercurrent is conserved | Ward | 26 (a) |
-| `algebra` | words of `M` | `{δ, δ*}` is a derivative and `{δ, δ} = 0` | Ward | 23 (a), 27 (a), 30 (b) |
-| `laws.upper`, `laws.lower` | words of `M` | the variations of the two bilinears | Ward | 29 |
-| `variation.antisymmetric` | words of `M` | the antisymmetric part of the variation of the current is a curl | Ward | 23 (a), 26 (a) |
-| `approximated` | all words | each field is approximated near its support by words of `M` | **estimate, the hard one of this part** | – |
-| `flux.flux` | all words | the flux of the supercurrent around a field `v` is a field `δ v` | Ward | 27 (a) |
-| `variation.spin` | all words | the flux of the angular current turns a field | Ward | 17, 27 (a) |
-| `flux.vacuum` | – | the vacuum energy density is not positive | estimate | 30 (a) |
-| `interaction` | – | at short distance the bilinear has a logarithm, and four fermions do not follow the pairing rule | estimate, **no complete proof on paper is known to us** | 22 |
-| `laws.derivative` | all words | the derivative of a local field is a local field | exact, then the limit | 14–16 |
-| `laws.w_ne` | – | one number is not zero | from the notes | 29 |
-| `finite`, `onto`, `kernel`, `rot`, `star`, `label`, `faithful`, `limit`, `labels`, `variation.mean` | – | `V` are the raw labels modulo those that vanish in `W`, with the operations of the target; labels are centred | choice of labels; `kernel` and `faithful` are statements about `W` | 14, 17, 18, 20 |
+| clause | beside | in words | kind | step | note |
+|---|---|---|---|---|---|
+| `momentum` | words of `M` | the flux of `Θ` around a field gives its derivative | Ward | 17 | Older fields, Corollary 3 (a), (14) |
+| `laws.conserved` | words of `M` | the supercurrent is conserved | Ward | 26 (a) | Both deletions (7), carried over; Schedule symmetry, Lemma 1 (a) |
+| `algebra` | words of `M` | `{δ, δ*}` is a derivative and `{δ, δ} = 0` | Ward | 23 (a), 27 (a), 30 (b) | Higher action, Theorem 3 (15), carried over; Schedule symmetry, Theorem 2 (c) |
+| `laws.upper`, `laws.lower` | words of `M` | the variations of the two bilinears | Ward | 29 | Algebra, Lemma 2 and §3, carried over, up to the normalization of the target |
+| `variation.antisymmetric` | words of `M` | the antisymmetric part of the variation of the current is a curl | Ward | 23 (a), 26 (a) | Algebra, Theorem 2 (17), carried over |
+| `approximated` | all words | each field is approximated near its support by words of `M` | **estimate, the hard one of this part** | – | Schedule generation, Theorem 2 (a) |
+| `flux.flux` | all words | the flux of the supercurrent around a field `v` is a field `δ v` | Ward | 27 (a) | Schedule symmetry, Theorem 1 (2) |
+| `variation.spin` | all words | the flux of the angular current turns a field | Ward | 17, 27 (a) | Algebra, Theorem 5; for all labels Schedule symmetry, Theorem 1 (2) |
+| `flux.vacuum` | – | the vacuum energy density is not positive | estimate | 30 (a) | Vacuum energy, Theorem 1 (almost every coupling); Schedule symmetry, Proposition 1, §6 |
+| `interaction` | – | at short distance the bilinear has a logarithm, and four fermions do not follow the pairing rule | estimate, **no complete proof on paper is known to us** | 22 | none known to us |
+| `laws.derivative` | all words | the derivative of a local field is a local field | exact, then the limit | 14–16 | Schedule symmetry, Theorem 2, the sentence after (5) |
+| `laws.w_ne` | – | one number is not zero | Ward; on paper it follows from the other clauses only through `interaction` | 29 | Algebra, Lemma 2 |
+
+The rest of `LimitData` ties the labels to `W`. `V` is the space of raw labels modulo those that vanish in `W` beside all separated words.
+
+| clause | kind | why it is true |
+|---|---|---|
+| `onto`, `star`, `label`, `finite` | choice | `π` is the quotient map, `o.star` and `j` are defined by these equations, and `M` is chosen (the classes of dimension at most `9/2`) |
+| `limit` | statement about `W` | the correlations are multilinear, so a word changes by zero if a label changes by one that vanishes in `W` |
+| `kernel` | statement about `W` | `W` is invariant under right angles and real under the reflection, by `rotation` and `reflection` at each period; so the finite group maps labels that vanish in `W` to such labels |
+| `faithful` | statement about `W` | the target fields are linearly independent in `W`, apart from the antisymmetry of the field strength, which the raw labels have too. **This one needs nonzero fields**, unless the raw labels of the target are zero |
+| `rot` | statement about `W` | the turn of the raw labels by a right angle is the value there of the representation with the generators of `variation.spin`. Representation: Schedule symmetry, Theorem 2 (b); right angles: Cubic rotations, §3, for the older fields; for all labels by the same separation argument |
+| `labels` | statement about `W` | the target fields have the adjoints and the rotations of their indices (Schedule reflection §§1, 5; Algebra, Theorem 5) and the antisymmetry (exact on the lattice) |
+| `variation.mean` | choice | the labels are centred: one field alone has the value zero |
+
+`limit`, `kernel`, `rot`, `labels` hold also for vanishing fields.
 
 ## Why the clauses of 4. may be asked for every limit
 
@@ -60,11 +76,18 @@ each cutoff (Steps 13 to 15). That one choice serves for everything below is its
 For each `W` the composition first gets the correlations at the periods for labels in `V` (`FieldsFromRaw`) and the clauses `PeriodicLaws`. Then: the translation law for all labels (`MomentumFromLower`), the four null labels beside all words (`NullFromLower`), the algebra for all labels (`AlgebraFromLower`). The result is `BoundInputs`.
 
 **No circle.** All clauses must be proved without the forward cone, rotations by other angles, `RightAngles`, smooth functions at points, and without convergence of the correlations. The clauses beside words of `M` must not be obtained from the same laws beside all words. A proof of `algebra` may use `flux.vacuum`; the proof of `flux.vacuum` may use (17) of the algebra
-note, which is proved without `e = 0`, and must not use `algebra` with `e = 0`.
+note, which is proved without `e = 0`, and must not use `algebra` with `e = 0`. The representation in the row `rot` uses `e = 0` too.
 
-**Is it empty?** With `Z = 0` and vanishing target fields, `interaction` fails; it is the only clause that excludes this. For `M = ⊤` the clause `approximated` is trivial, but `finite` forbids it unless `V` is finite-dimensional.
+**Is it empty?** With `Z = 0` and `b = 0` in `RawArray` the target fields vanish; then `faithful` says nothing, and `interaction` fails. So `interaction` is the only clause that excludes vanishing target fields. For `M = ⊤` the clause `approximated` is trivial, but `finite` forbids it unless `V` is finite-dimensional.
 
-**Sufficient conditions that are proved in Lean** (each has its own unproved hypotheses): `reflection` (`PositiveFromTwo`), `rotation` (`RotationFromDefect`), `laws.conserved` (`ConservedFromBreaking`), `flux.vacuum` (`EnergyInputs`), `interaction` and `bounded` (Guo, #2272, #2321). They are not used here, so that the list stays independent of the way in which a clause is proved.
+**Theorems that give a clause for one limit.** They are proved in Lean, each from its own unproved hypotheses, in other PRs. None gives a clause as it stands here, for every `S` or `W`: for this the hypotheses would be needed for every limit too.
+
+* `reflection`: `PositiveFromTwo` (#2367), for one period and one limit of the cutoffs, for fields with labels in one `V`.
+* `rotation`: `RotationFromDefect` (#2355) and `rotation_of_reference` (#2359), in the same setting.
+* `laws.conserved`: `ConservedFromBreaking` for one period and `ConservedFromPeriods` for one `W` whose translation law is known (#2365). They give the conservation beside all words, which is more than the clause asks.
+* `interaction`: `step22`, `point_short`, `lattice_short` (#2272), for one limit, from comparison estimates.
+
+For `flux.vacuum` and `bounded` there is no such theorem that fits this list yet. `EnergyInputs` (#2336) ties the vacuum energy of one limit to its own choices; whether every subsequence with bounded deficits has the tie is an open question to the authors. #2321 gets the common bound from a bound for each period, but it assumes that the correlations converge.
 
 This file has definitions only, except for the composition.
 -/

@@ -44,6 +44,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `AlgebraFromLower` (`Statements/AlgebraFromLower.lean`) | the algebra of the two variations for all labels follows from the algebra for a subspace of labels, the approximation property of that subspace and the flux for all labels | 23(a), 27(a), 30(b) | `TargetReconstruction/AlgebraFromLower.lean` |
 | `NullFromLower` (`Statements/NullFromLower.lean`) | a field that is zero beside words of a subspace of labels is zero beside all words, by the approximation property of that subspace | – | `TargetReconstruction/NullFromLower.lean` |
 | `RootFromLower` (`Statements/LowerInputs.lean`), conditional | the target from `LowerInputs`: the exact laws beside finitely many labels and one density estimate | – | `TargetReconstruction/LowerInputs.lean` |
+| `RootFromOpen` (`Statements/OpenInputs.lean`), conditional | the target from `OpenInputs`, one list of what is left: bounds on the finite lattices, the laws of every limit, the exact laws beside finitely many labels | – | `TargetReconstruction/OpenInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -436,6 +437,7 @@ theorem TargetReconstruction.superYangMills_of_lowerInputs : Nonempty LowerInput
 
 * It is an exchange, and no step is finished by it: neither the laws on `M` nor `Approximated` is proved for the fields of the notes.
 * The flux of the supercurrent and of the angular current (`flux.flux`, `variation.spin`) stay clauses for all labels.
+
 ## `LabelSection` and `OneSite`: labels and fields of the target lattice
 
 `OneLatticeInputs` asks two things of the same lattice fields: the target labels give the fields of `Paper.Target` exactly at each cutoff, and the right angles and the reflection hold at each period with the operations of `V`. #2339 noted that an arbitrary equivariant choice of raw labels does not give both. `SectionFixing` gives a choice that does: the average over the finite group of a section that already fixes the target labels. It assumes that the span of the target labels is stable and that none of them vanishes in infinite volume. `FieldsFromRaw` applies this to the fields and correlations. The structure `RawFields` is a hypothesis; nobody has proved in Lean that the lattice satisfies it.
@@ -462,3 +464,17 @@ The proof is in `Bounds/`; `Nodes.lean` has the six statements and `Compose.lean
 No step uses the cone, rotations in infinite volume or a value of the vacuum energy.
 
 To compile: `compile.py` with the module name `TargetReconstruction.LimitsFromBounds` after `OUT`.
+
+## `OpenInputs`: one list of what is left
+
+```lean
+theorem TargetReconstruction.superYangMills_of_openInputs : Nonempty OpenInputs → Paper.SuperYangMills
+```
+
+`OpenInputs` joins `BoundInputs` and `LowerInputs`. The header of `Statements/OpenInputs.lean` has a table of all clauses: in words, beside which words they are asked, whether they are an estimate, a Ward identity or a choice, and the step of the paper.
+
+* No convergence is assumed, and no clause is about one limit only: the laws are asked for every limit of the cutoffs and of the periods.
+* The exact laws are asked beside words of a finite-dimensional space `M` of labels, with one estimate, `Approximated`. The data `M`, `δ`, `z`, `y`, `w`, `R`, `n` may depend on the limit.
+* It is conditional, and no step is finished by it: no clause is proved for the lattice fields.
+
+To compile: `compile.py` with the module name `TargetReconstruction.OpenInputs` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
