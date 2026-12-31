@@ -1,0 +1,5 @@
+# Native point-null finite quotient and minimal physical reference columns
+
+Root exact lexical semantic extraction PASS5 (only first namespace, not full smeared equivalence): actualPointNull, actualNullSlotReplace, actualQuotientPoints, actualQuotientPointsMk, actualQuotientNullZero, standard axioms only. Source d50c3a493e003939f0f962a2502d418ec259da637a22bba489f67fbbd56da888, object12c84748e7feb4cf4404e7958930f0fcf18b38b941e2dee1d70e19bb0adcb3cc, loga10ce0b5920158af8266cba691e1e551bf2048280aaa9b0e154b9e3cb3478388. Actual source-first patch 55ac8e95… included. No full PointLimit verification.
+
+D01/B1 accepted actual minimal full 6/24 old coefficient column and signed centered placement reference, exact U finite inverse order and hard parent/normalized fiber Haar symmetry. Actual full signed T/P record registration still named; no finite one-sided forward-face symmetry, no independent 2×2 inverse or MID repair. Also correct old boost ordering scope in packet230 (separate updated source); no score change.
