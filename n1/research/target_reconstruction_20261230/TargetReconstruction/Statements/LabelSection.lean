@@ -1,4 +1,5 @@
 import TargetReconstruction.Statements.TargetCutoffs
+import TargetReconstruction.Statements.PointsFromWords
 
 /-!
 # A section that fixes the labels of the target: statements (Steps 14 and 17)
@@ -18,7 +19,8 @@ Without the values on `B` this is the section of packet 201, §2.
 * `B` is stable as a space of *labels*. The lattice fields of `Paper.Target` with one forward plaquette are not stable at a cutoff. This is no contradiction: `rotation` below is asked only for the correlations after the limit of the cutoff at a fixed
   period (packet 211, `actual-forward-face-right-angle-same-Z.md`, §3 and §4).
 * `faithful`: no combination of the target fields vanishes in infinite volume, except those that are zero already by the antisymmetry of the field strength. In the notes: Schedule short distance, Theorem 3
-  ("all 6 fields of dimension 3 and all 24 fields of dimension 7/2 are independent"). If it failed, no choice of `σ` would give `target` for this `V`.
+  ("all 6 fields of dimension 3 and all 24 fields of dimension 7/2 are independent"). This is sufficient. If a target label vanished in infinite volume and
+  its raw field did not vanish at a cutoff, no choice of `σ` would give `target` for this `V`.
 
 This file has definitions only. Nothing about the lattice is proved here; `RawFields` is an input.
 -/
@@ -84,14 +86,18 @@ structure RawFields (o : Ops V) (t : (Field → ℂ) →ₗ[ℂ] V) (c : SU2 →
       ‖S m w‖ ≤ Real.exp (C * p m ^ 4) * (w.map fun e => C / ε ^ K * (Finset.range (j+1)).sup (SchwartzMap.seminorm ℂ 0) e.2).prod
 attribute [instance] RawFields.group RawFields.module RawFields.mul RawFields.finite RawFields.action
 
-/-- **From raw labels to labels in infinite volume.** The conclusion has the clauses `target`, `cutoffs`, `turns`, `remaining` of `OneLatticeInputs`, for the same fields `F` and correlations `C`. The two hypotheses on `o` are identities of the
+/-- **From raw labels to labels in infinite volume.** The conclusion has the clauses `target`, `cutoffs`, `turns`, `remaining` of `OneLatticeInputs`, for the same fields `F` and correlations `C`.
+`F` and `C` are the raw fields and correlations at the labels `σ v`. So the last clause gives `words.limit`, if the raw correlations converge to `W` at the labels in infinite volume. The two hypotheses on `o` are identities of the
 operations on `V` (on paper: Schedule reflection §5, Schedule symmetry §9 (b); packet 201, `actual-periodic-quotient-equivariant-section.md`, §1). -/
 def FieldsFromRaw : Prop :=
   ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (t : (Field → ℂ) →ₗ[ℂ] V) (c : SU2 → ℝ) (p : ℕ → ℝ) (N : ℕ → ℕ → ℕ+) (β : ℕ → ℕ → ℝ) (Z : ℕ → ℕ → Matrix Field Field ℂ),
     (∀ v, o.star (o.star v) = v) → (∀ A B A' B' : SL2, RightAngle A B → IsConj B A' → IsConj A B' → ∀ v, o.star (o.rot (A,B) v) = o.rot (A',B') (o.star v)) →
-    Tendsto p atTop atTop → (∃ ℓ > 0, ∀ᶠ m in atTop, ∃ H : ℕ, p m = 2 * H * ℓ) → Nonempty (RawFields o t c p N β Z) →
-      ∃ (F : ∀ m n, SiteFields o (N m n)) (C : ℕ → Word V → ℂ), (∀ m n, (F m n).IsTarget t (Z m n)) ∧
-        (∀ m w, Separate (p m) w → Tendsto (fun n => (F m n).value (p m) (β m n) c w) atTop (𝓝 (C m w))) ∧ (∀ m, TurnLaws o (p m) (C m)) ∧ Remaining o p C
+    Tendsto p atTop atTop → (∃ ℓ > 0, ∀ᶠ m in atTop, ∃ H : ℕ, p m = 2 * H * ℓ) → ∀ X : RawFields o t c p N β Z,
+      ∃ σ : V →ₗ[ℂ] X.R, (∀ v, X.π (σ v) = v) ∧ ∃ (F : ∀ m n, SiteFields o (N m n)) (C : ℕ → Word V → ℂ),
+        (∀ m n v x U, (F m n).φ v x U = X.Φ m n (σ v) x U) ∧ (∀ m w, C m w = X.S m (w.map fun e => (σ e.1, e.2))) ∧ (∀ m n, (F m n).IsTarget t (Z m n)) ∧
+        (∀ m w, Separate (p m) w → Tendsto (fun n => (F m n).value (p m) (β m n) c w) atTop (𝓝 (C m w))) ∧ (∀ m, TurnLaws o (p m) (C m)) ∧ Remaining o p C ∧
+        ∀ W : Word V → ℂ, (∀ w : Word X.R, Disjoined w → Tendsto (fun m => X.S m w) atTop (𝓝 (W (w.map fun e => (X.π e.1, e.2))))) →
+          ∀ w, Disjoined w → Tendsto (fun m => C m w) atTop (𝓝 (W w))
 
 end
 end TargetReconstruction
