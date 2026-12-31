@@ -1,0 +1,24 @@
+ActualPeriodicGaugePlaneTaylor432.lean:40:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPeriodicGaugePlaneTaylor432.lean:42:41: warning: '(funext u; rfl)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPeriodicGaugePlaneTaylor432.lean:42:59: warning: '(simp [f, actualPeriodicGaugePlaneRead432, Function.comp_apply, Pi.sub_apply])' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPeriodicGaugePlaneTaylor432.lean:40:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPeriodicGaugePlaneTaylor432.lean:42:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPeriodicGaugePlaneTaylor432.lean:42:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualPeriodicGaugePlaneRootDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPeriodicGaugePlaneAffineRemainder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
