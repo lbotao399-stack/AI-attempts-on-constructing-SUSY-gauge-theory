@@ -40,7 +40,7 @@ The [short derivation](occupied-band.tex) explicitly cancels the principal compl
 
 ## Common physical trajectory
 
-The [two-page conditional proof](common-schedule.tex) states the precise first-prefix finite-order reentry hypotheses, then gives the common-spacing continuation, actual tangent endpoint telescope, six-mid-pair ratio and exact scalar comparison. Compile with [the wrapper](common-schedule-check.tex). Reentry and the full ratio estimates are the explicit source obligations; [#2250](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2250) records the current source proofs.
+The [two-page proof](common-schedule.tex) gives the actual common-spacing continuation, arbitrary prescribed finite-order first reentry, tangent endpoint telescope, determining six mid-fermion pair insertions and exact scalar comparison. Compile with [the wrapper](common-schedule-check.tex). The special prefix and ordinary source proofs were independently reviewed and reconciled in [#2253](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2253); this is the unmarked common trajectory and its determining measurement.
 
 ## Physical determining support of repaired coefficients
 
