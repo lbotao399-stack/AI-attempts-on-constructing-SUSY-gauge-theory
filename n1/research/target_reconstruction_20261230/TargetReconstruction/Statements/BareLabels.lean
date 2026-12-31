@@ -203,7 +203,7 @@ def RotationFromReference : Prop :=
 /-- **The comparison from the labels of the target only**, on the same lattices. -/
 def ReferenceFromNull : Prop :=
   ∀ (c : SU2 → ℝ) (p : ℕ → ℝ) (N : ℕ → ℕ → ℕ+) (β : ℕ → ℕ → ℝ) (Z : ℕ → ℕ → Matrix Field Field ℂ) (mix : ℕ → ℕ → Bare →ₗ[ℂ] Bare) (X : RawArray p N Z) (ι : Bare →ₗ[ℂ] X.R)
-    (ref : (Field → ℂ) →ₗ[ℂ] Bare), (∀ m, 0 < p m) → IsBare X mix ι → (∀ m n A B, RightAngle A B → CommutesAt A B (mix m n)) → Equivariant ref → NullReference X ι c β ref → Reference X ι c β
+    (ref : (Field → ℂ) →ₗ[ℂ] Bare), IsCutoff c → (∀ m, 0 < p m) → IsBare X mix ι → (∀ m n A B, RightAngle A B → CommutesAt A B (mix m n)) → Equivariant ref → NullReference X ι c β ref → Reference X ι c β
 
 /-! ## The list -/
 
@@ -256,7 +256,7 @@ theorem rootFromBare_of (ha : BareArray) (hr : RotationFromReference) (hn : Refe
   exact h ⟨{ I with
     X := X
     words := I.words X ι hX
-    laws := fun φ S hφ hS => ⟨hr _ _ _ _ _ _ X ι I.cutoff I.period hX (hn _ _ _ _ _ _ X ι I.ref I.period hX I.turns I.equivariant (I.null X ι hX)) φ S hφ hS,
+    laws := fun φ S hφ hS => ⟨hr _ _ _ _ _ _ X ι I.cutoff I.period hX (hn _ _ _ _ _ _ X ι I.ref I.cutoff I.period hX I.turns I.equivariant (I.null X ι hX)) φ S hφ hS,
       (I.laws X ι hX φ S hφ hS).reflection, (I.laws X ι hX φ S hφ hS).many⟩
     rest := I.rest X ι hX }⟩
 

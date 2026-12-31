@@ -46,6 +46,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `NullFromLower` (`Statements/NullFromLower.lean`) | a field that is zero beside words of a subspace of labels is zero beside all words, by the approximation property of that subspace | – | `TargetReconstruction/NullFromLower.lean` |
 | `RootFromLower` (`Statements/LowerInputs.lean`), conditional | the target from `LowerInputs`: the exact laws beside finitely many labels and one density estimate | – | `TargetReconstruction/LowerInputs.lean` |
 | `RootFromOpen` (`Statements/OpenInputs.lean`), conditional | the target from `OpenInputs`, one list of what is left: bounds on the finite lattices, the laws of every limit, the exact laws beside finitely many labels | – | `TargetReconstruction/OpenInputs.lean` |
+| `BareArray`, `BareTurns`, `RotationFromReference`, `ReferenceFromNull`; `RootFromBare`, conditional (`Statements/BareLabels.lean`) | polynomials in the links and the gluino give the lattice fields of `OpenInputs`; they turn exactly by right angles on each lattice, so the clause on right angles follows from one comparison, which stays open | 14, 17 | `TargetReconstruction/BareLabels.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -500,3 +501,25 @@ theorem TargetReconstruction.superYangMills_of_openInputs : Nonempty OpenInputs 
 * It is conditional, and no step is finished by it: no clause is proved for the lattice fields.
 
 To compile: `compile.py` with the module name `TargetReconstruction.OpenInputs` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+
+## `BareLabels`: the lattice fields as bare polynomials
+
+```lean
+theorem TargetReconstruction.bareArray : BareArray
+theorem TargetReconstruction.bareTurns : BareTurns
+theorem TargetReconstruction.rotationFromReference : RotationFromReference
+theorem TargetReconstruction.referenceFromNull : ReferenceFromNull
+theorem TargetReconstruction.labelsAgree : LabelsAgree
+theorem TargetReconstruction.rootFromBare : RootFromBare
+```
+
+The first five are closed. A *bare polynomial* is a polynomial in the entries of the link matrices and the gluino components on the infinite lattice; it is read at each site of each periodic lattice.
+
+1. `BareArray`: for all numbers `mix` that commute with the parity, the bare polynomials together with the labels of the target give a `RawArray`, the lattice fields that `OpenInputs` asks for.
+2. `BareTurns`: if the numbers commute with the right angles, the values of all words of bare polynomials are invariant under the right angles, on each lattice, without a defect. The step is `BareQuarter` in `Bare/Nodes.lean`: a turn in a coordinate plane, site by site, with the sign at the seam.
+3. `RotationFromReference`, `ReferenceFromNull`: the clause `rotation` of `RawArray.Laws` follows if, for each field of the target, its difference from a bare polynomial that turns exactly vanishes in the limit beside all words (`NullReference`).
+4. `LabelsAgree`: the right angles and the adjoint on the labels are those of `Paper.Target`.
+
+`RootFromBare` is **conditional** and a change of form: in `BareInputs` the numbers `mix`, `ref` replace the lattice fields of `OpenInputs`, and `null` replaces `rotation`. `NullReference` is an estimate and is not proved, so Step 17 is not finished by this. The numbers `mix` and `ref` of the notes are not constructed here.
+
+To compile: `compile.py` with the module name `TargetReconstruction.BareLabels` after `OUT`; the paths as for `TurnDefect`.

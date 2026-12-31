@@ -34,7 +34,7 @@ private lemma TurnLabelLor {i j : Fin 4} (ne : i ≠ j) {A B : SL2} (q : Quarter
     _ = (Cone.Turn.wt μ * lor A B μ ρ) * (TurnLabelTime ρ * TurnLabelTime μ) := by rw [← t μ]; ring
     _ = _ := by rw [← e,← t ρ]; ring
 
-theorem labelTurn : LabelTurn := by
+theorem quarterLabelTurn : LabelTurn := by
   intro o h i j ne A B q
   have r (l m : Field) : o.rot (A,B) (unit l) m = coeff A B l m := by
     rw [Flux.Algebra.rot_target h]

@@ -22,7 +22,7 @@ namespace TargetReconstruction
 theorem defectAtSites : DefectAtSites := defectAtSites_of quarterPoints
 
 /-- The defect of a target field is a commutator of `Z` and the difference of two plaquettes. -/
-theorem targetDefect : TargetDefect := targetDefect_of labelTurn fieldTurn
+theorem targetDefect : TargetDefect := targetDefect_of quarterLabelTurn fieldTurn
 
 /-- If the words with one defect tend to zero, the limits are invariant under right angles. -/
 theorem rotationFromDefect : RotationFromDefect :=
