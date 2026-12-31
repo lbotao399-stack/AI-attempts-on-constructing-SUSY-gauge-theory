@@ -156,6 +156,10 @@ INPUTS = (
     "ChargeLimit.Heat.Model",
     "ChargeLimit.Heat.Nondegenerate",
     "ChargeLimit.Heat.Difference",
+    "ChargeLimit.Heat.Equations",
+    "ChargeLimit.Heat.Matches",
+    "ChargeLimit.Heat.Represents",
+    "ChargeLimit.Heat.Recovers",
 )
 
 

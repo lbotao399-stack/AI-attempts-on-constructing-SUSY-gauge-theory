@@ -429,6 +429,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.nondegenerate_iff
 #check ChargeLimit.Heat.Comparisons.test_iff
 #check ChargeLimit.Heat.Nondegenerate.difference
+#check ChargeLimit.Heat.ScalarStep.classify
+#check ChargeLimit.Heat.observations_embedding
+#check ChargeLimit.Heat.Equations.continuous_read
+#check ChargeLimit.Heat.ConeSymbols.differentiable
+#check ChargeLimit.Heat.Equations.represents
+#check ChargeLimit.Heat.Matches.unique
+#check ChargeLimit.Heat.extension_iff
+#check ChargeLimit.Heat.calculus_iff
+#check ChargeLimit.Heat.euclidean_iff
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -841,6 +850,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.nondegenerate_iff
 #print axioms ChargeLimit.Heat.Comparisons.test_iff
 #print axioms ChargeLimit.Heat.Nondegenerate.difference
+#print axioms ChargeLimit.Heat.ScalarStep.classify
+#print axioms ChargeLimit.Heat.observations_embedding
+#print axioms ChargeLimit.Heat.Equations.continuous_read
+#print axioms ChargeLimit.Heat.ConeSymbols.differentiable
+#print axioms ChargeLimit.Heat.Equations.represents
+#print axioms ChargeLimit.Heat.Matches.unique
+#print axioms ChargeLimit.Heat.extension_iff
+#print axioms ChargeLimit.Heat.calculus_iff
+#print axioms ChargeLimit.Heat.euclidean_iff
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1025,5 +1043,9 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Model true
   checkInput env `ChargeLimit.Heat.Nondegenerate true
   checkInput env `ChargeLimit.Heat.Difference true
+  checkInput env `ChargeLimit.Heat.Equations true
+  checkInput env `ChargeLimit.Heat.Matches true
+  checkInput env `ChargeLimit.Heat.Represents true
+  checkInput env `ChargeLimit.Heat.Recovers true
 
 end ChargeLimitAudit
