@@ -2,15 +2,16 @@
 
 LEAN=<lean 4.32.0> LEAN_PATH=<Mathlib and its packages, and a directory with Paper/*.olean> python3 compile.py OUT [MODULE...]
 
-Sources are `TargetReconstruction/` here, the ported library in `donors/`, and the lattice translations of Renko6626 in the directory
-`overlap_actual_source_20261231/translation` beside this one (read there, not copied). Objects go to OUT, one log per module to OUT/log.
+Sources are `TargetReconstruction/` here, the ported library in `donors/`, and, beside this directory (read there, not copied), the lattice translations of Renko6626
+in `overlap_actual_source_20261231/translation` and the lattice reflections and axis swaps in `native_referee_source_packet{108,109,110,112}_20261230`. Objects go to OUT, one log per module to OUT/log.
 Without MODULE it compiles `TargetReconstruction.Reconstruction`. J is the number of processes (default 4).
 A module whose object is newer than its source and its imports is not compiled again.
 """
 import concurrent.futures as cf, os, pathlib, re, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOTS = HERE, HERE / "donors", HERE.parent / "overlap_actual_source_20261231" / "translation"
+ROOTS = (HERE, HERE / "donors", HERE.parent / "overlap_actual_source_20261231" / "translation",
+         *(HERE.parent / f"native_referee_source_packet{n}_20261230" for n in (108, 109, 110, 112)))
 OUT = pathlib.Path(sys.argv[1]).resolve()
 LEAN = os.environ["LEAN"]
 ENV = {**os.environ, "LEAN_PATH": f"{OUT}:{os.environ['LEAN_PATH']}"}

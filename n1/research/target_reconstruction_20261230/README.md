@@ -36,6 +36,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `SectionFixing`, `FieldsFromRaw` (`Statements/LabelSection.lean`) | one choice of raw labels keeps the target fields exact at each cutoff and respects the right angles and the reflection at each period; the raw fields (`RawFields`) are an input | 14, 17, 18 | `TargetReconstruction/LabelSection/Compose.lean` |
 | `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
 | `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | `TargetReconstruction/LimitsFromBounds.lean` |
+| `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
+| `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`); both stay hypotheses | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -45,6 +47,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `NullFromLower` (`Statements/NullFromLower.lean`) | a field that is zero beside words of a subspace of labels is zero beside all words, by the approximation property of that subspace | – | `TargetReconstruction/NullFromLower.lean` |
 | `RootFromLower` (`Statements/LowerInputs.lean`), conditional | the target from `LowerInputs`: the exact laws beside finitely many labels and one density estimate | – | `TargetReconstruction/LowerInputs.lean` |
 | `RootFromOpen` (`Statements/OpenInputs.lean`), conditional | the target from `OpenInputs`, one list of what is left: bounds on the finite lattices, the laws of every limit, the exact laws beside finitely many labels | – | `TargetReconstruction/OpenInputs.lean` |
+| `BareArray`, `BareTurns`, `RotationFromReference`, `ReferenceFromNull`; `RootFromBare`, conditional (`Statements/BareLabels.lean`) | polynomials in the links and the gluino give the lattice fields of `OpenInputs`; they turn exactly by right angles on each lattice, so the clause on right angles follows from one comparison, which stays open | 14, 17 | `TargetReconstruction/BareLabels.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -369,6 +372,27 @@ The clause `bounded` of `LatticeLimit` does not follow and stays an input. `OneL
 
 To compile it: `compile.py` with the module name `TargetReconstruction.OneLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
 
+## `RotationFromDefect`: right angles on the lattice of the target
+
+```lean
+theorem TargetReconstruction.turnExpectation : TurnExpectation
+theorem TargetReconstruction.rotationFromDefect : RotationFromDefect
+theorem TargetReconstruction.defectAtSites : DefectAtSites
+theorem TargetReconstruction.targetDefect : TargetDefect
+```
+
+All four are closed. They separate the exact part of the clause `TurnLaws.rotation` from the part that has to be estimated.
+
+1. `TurnExpectation`: a turn of the links and the gluino by a right angle in a coordinate plane keeps the expectation value of `Paper.Target`, for each function and for each number of sites.
+2. `RotationFromDefect`: the *defect* of a field is the field with the turned label minus the turned field. If each word with one defect tends to zero with the cutoff (`DefectsVanish`), the limits are invariant under all right angles.
+3. `DefectAtSites`: the defect of a smeared field is the sum of the defects at the sites.
+4. `TargetDefect`: for the target labels the defect is the commutator of `Z` with the turn, and `Z` times the difference of two plaquettes at one corner. It is not assumed that `Z` commutes with the turns.
+
+`DefectsVanish` is an estimate. It is not proved here, so Step 17 is not finished by this. Only words with separate supports occur in it, and no rate is asked.
+
+A turn is a reflection after an exchange of two axes. The invariance under both is proved in the packets 109 and 112, and the action on the fine links in 110. `compile.py` reads these files in `n1/research/native_referee_source_packet{108,109,110,112}_20261230`; nothing is copied.
+To compile it: `compile.py` with the module name `TargetReconstruction.TurnDefect` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`, and with `Paper.Symmetry`, `Paper.Bilinear`, `Paper.Average`, `Paper.Positivity` of the same branch.
+
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
 ```lean
@@ -518,3 +542,31 @@ theorem TargetReconstruction.superYangMills_of_energyBoundInputs (I : EnergyBoun
 * **What stays open:** the estimates of the partition functions (`size`, `scalar`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign`) and all clauses of `BoundArray`. None is proved for the lattice, so both root theorems are conditional and no step is finished by them. A proof of `sign` or of `energy` must not use that the vacuum energy is zero.
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyOnLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+## `BareLabels`: the lattice fields as bare polynomials
+
+```lean
+theorem TargetReconstruction.bareArray : BareArray
+theorem TargetReconstruction.bareTurns : BareTurns
+theorem TargetReconstruction.rotationFromReference : RotationFromReference
+theorem TargetReconstruction.referenceFromNull : ReferenceFromNull
+theorem TargetReconstruction.labelsAgree : LabelsAgree
+theorem TargetReconstruction.rootFromBare : RootFromBare
+```
+
+The first five are closed. A *bare polynomial* is a polynomial in the entries of the link matrices and the gluino components on the infinite lattice; it is read at each site of each periodic lattice.
+
+1. `BareArray`: for all numbers `mix` that commute with the parity, the bare polynomials together with the labels of the target give a `RawArray`, the lattice fields that `OpenInputs` asks for.
+2. `BareTurns`: if the numbers commute with the right angles, the values of all words of bare polynomials are invariant under the right angles, on each lattice, without a defect. The step is `BareQuarter` in `Bare/Nodes.lean`: a turn in a coordinate plane, site by site, with the sign at the seam.
+3. `RotationFromReference`, `ReferenceFromNull`: the clause `rotation` of `RawArray.Laws` follows if, for each field of the target, its difference from a bare polynomial that turns exactly vanishes in the limit beside all words (`NullReference`).
+4. `LabelsAgree`: the right angles and the adjoint on the labels are those of `Paper.Target`.
+
+`RootFromBare` is **conditional** and a change of form: in `BareInputs` the numbers `mix`, `ref` replace the lattice fields of `OpenInputs`, and `null` replaces `rotation`. `NullReference` is an estimate and is not proved, so Step 17 is not finished by this. The numbers `mix` and `ref` of the notes are not constructed here.
+
+To compile: `compile.py` with the module name `TargetReconstruction.BareLabels` after `OUT`; the paths as for `TurnDefect`.
+## `Auxiliary`: Step 5 as an exact part and an estimate
+
+The clause `positive` of `PeriodicLaws` needs a second integral that is reflection positive at each cutoff. `Statements/Auxiliary.lean` defines it in closed form (`auxIntegral`: `sign H` becomes `tanh (uH/2)`, a mass is added, and the weight gets `det (cosh (uH/2))^(1/2)`) and separates two statements. `AuxiliaryPositive` is exact, for finitely many integrals. `Compared` is the estimate: at a fixed period the correlations of the target and those of the second integral, for given fields `Y`, differ by at most `r t` for all large cutoffs, and `r t → 0`.
+
+Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
+
+Proved: `positiveFromTwo` (the two together give the clause `positive`, for an even number of sites at all large cutoffs), `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
