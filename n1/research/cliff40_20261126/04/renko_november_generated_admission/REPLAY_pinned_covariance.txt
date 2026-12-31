@@ -1,0 +1,74 @@
+Issue #138 / cliff40-04 / Wilson–Majorana C15 / PR #274
+Input git rev-parse HEAD
+c314346715d8feaee109cced66676fe5bbecacf8
+
+Repo-owned files are under n1/research/cliff40_20261126/04/renko_november_generated_admission/.
+Run the following from that directory in the pinned checkout. The packet can be unpacked over that checkout. The Python programs use the standard library. Versions actually used here were Python 3.12.14 and official Lean 4.19.0 x86_64, commit 6caaee842e94. No package installation is needed for the proof file beyond Lean's bundled Std.
+
+1. lean PosteriorOddsAlgebra.lean
+Actual binary /tmp/posterior-lean-419/lean-4.19.0-linux/bin/lean, exit 0, no warnings.
+'PosteriorOddsAlgebra.orbitGradientZero' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.shellSplit' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.goodBadCovariance' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.perturbedCoercivity' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.integrateMinor' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.fourCopyNumerator' depends on axioms: [propext, Quot.sound]
+'PosteriorOddsAlgebra.normalizedOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The declarations certify finite cancellations, energy splitting, the correctly normalized two-part mixture, a two-sided Schur perturbation and double-copy ratio algebra. Four-copy and odds algebra are auxiliary. No declaration asserts an analytic lattice Gibbs mixing theorem.
+
+2. python3 -I -B verify_pinned_chart_covariance.py
+Actual exit 0.
+PASS hike 15552
+PASS crossing 5184
+PASS frame_Hessian 60
+PASS Schur 4004
+PASS transport 448
+PASS cube 40
+PASS budget 12
+PASS conditional_staples 90
+PASS incompatible_pair 90
+PASS colour_gradient_equivariance 216
+PASS singlet_mean_gradient 18
+PASS ordered_Hessian_interpolation 36
+PASS nonzero_singlet_Hessian 26
+PASS nonzero_same_factor_contact 30
+PASS distinct_noncommuting_orders 20
+PASS Hessian_perimeter 5904
+Finite arithmetic and geometry controls only.
+
+The crossing count is a subset of the hike count. The three nonzero/distinct Hessian counts are subsets of the 36 comparisons. The original fine Wilson staple and SU(2) orientation tests are finite geometry. The nonnormal trace, Schur, curvature and covariance examples test exact algebra, not physical samples.
+
+3. Reproduce the standalone exact controls in the alarm note.
+python3 -I -B - <<'PY'
+from pathlib import Path
+p = Path("posterior_mass_alarm_shell.md")
+code = p.read_text().split("~~~python\n", 1)[1].split("\n~~~", 1)[0]
+exec(compile(code, str(p), "exec"))
+PY
+Actual exit 0, output
+29984 30464 480 1000 336 504
+Counts in order: configurations, selected owners, configurations with several disjoint owners, polynomial growth prices, threshold substitutions, same-number-of-free-links Gaussian/reset volume cancellations.
+
+4. Run the same Markdown code-block extraction command as in step 3 on localized_pinned_mass_covariance.md.
+Actual exit 0, output
+492 4760 37
+These check wrapped two-mark collar geometry, exterior sum weights and normalized single/joint moment derivative signs.
+
+5. Pinned upstream regression (part of the checkout).
+python3 -I -B verify_root_hull_algebra.py
+Actual exit 0.
+PASS: exact finite algebra controls {'mass_sign_contact_common_denominator_colour': 179, 'periodic_geometry_and_anchor_payment': 1894, 'abstract_RMS_nonimplication_only': 4}
+Scope: no physical posterior simulation, no mixing estimate, no Lean verification.
+
+Scope review
+Separate OpenAI Codex agents checked the anchored compact-Haar coercivity, positive oriented Pfaffian and forest slice, original finite tagged probabilities, half-turn symmetry, weighted Neumann argument with rectangular boundary, normalized rough tail, and costs for interior path anchors. A separate mathematical review of the localized argument checked removal of exterior-only hard factors before differentiation, tangent derivatives of the complete Pf, uniform exterior summation and the comparison of both first moments and their product to one common identity-exterior reference. The finite tests and Lean output above were rerun by the principal agent. Scientific claims about the full continuous measure are written mathematical proofs. These reviews are internal AI reviews. No physical simulation or external scientific referee is claimed.
+
+The live PR advanced after the requested input. The only supplemental comparison of definitions is with actual_mass_covariance_reduction.md (6), publicly available at f3f00d5f6483599d6215e0e5df55d2430437f9a4. The proof does not require checking out that revision. No GitHub commit, push, comment, PR change, or score action was made.
+
+Member SHA-256
+01151eac4c604933e8b9802e0fd6970868d9571cc16be67f3df64f40946c2255  pinned_chart_mass_covariance.md
+7073c47197095639be4233dea14952b0a9784ec1c4e405e19cfbecef644adc8d  localized_pinned_mass_covariance.md
+2f12474b00c44c92072c1d5894647991937655e3aa9ce43e4985a5bf96390578  posterior_mass_alarm_shell.md
+131f674557f6f346d298168d1576e5379489bd46c56e03e6cbc02734048ffbce  PosteriorOddsAlgebra.lean
+17f969840128ed5a1fd253dec8ffac65ed62320e387fb7646a3283202c7b662d  verify_pinned_chart_covariance.py

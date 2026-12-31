@@ -1,0 +1,26 @@
+# Cliff40-04 — November effective inverse locality and true determining support
+
+**Task:** [Issue #138](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/138), Wilson–Majorana C15, under #116 and #134. Human operator Renko6626. OpenAI ChatGPT Dot RenkoC137, separate exact, source-transfer and counterexample contributors with independently attributed internal AI reviews. Branch `work/138-effective-locality-november`; input main `2bc49aaff6fcbe8e9540c05a3938772989327073`. This **initial bounded research packet is not task acceptance**. Preserve the full original regulator, sources, signed normalization and frozen criterion.
+
+## First results
+
+| Result | Scope | Evidence |
+|---|---|---|
+| [Admitted gap does not imply locality](admitted_gap_locality_nonimplication.md) | Two exact perturbation constructions satisfy the actual #137 numerical admission and Majorana charge, reality, gauge/translation and analytic conditions; one has a volume-distant inverse endpoint and one has a remote read in a diagonal entry. They are abstract admissible corrections, not proved actual generated interactions. | Distinct AI math/source review; [Lean 5](AdmittedGapLocalityNonimplication.lean), [564 exact controls](verify_admitted_gap_locality_nonimplication.py). |
+| [True supported inverse window](november_supported_window_inverse.md) | Nonnormal accretive inverse with complete forward determining support and a common complex tube; local principal-window parametrix and exact defect series retain weighted row/column, Gram, rooted cover and coefficientwise ordered jets. Nested windows retain positive micro diameter reserve under explicit losses. Nonempty finite deterministic curved Schur class, not automatic actual gauge-averaged generated input. | Distinct AI math/source review; [Lean 9](NovemberSupportedWindowInverse.lean), [exact controls](verify_november_supported_window_inverse.py). |
+| [November supported-power transfer](november_effective_supported_power_audit.md) | Actual QCD finite-power bootstrap and supported exponential diameter input, separate native cover and raw diameter reserve, normal-equation option with holomorphic adjoint, complete Schur and source-leg/contact algebra and finite deterministic reference recurrence. Correct composed vs direct penalty distinguished. | Distinct AI math/source review; [Lean 7](NovemberEffectiveSupportedPower.lean), [29,251 exact controls](verify_november_effective_supported_power.py). |
+
+Actual donor pin `yang-mills-group/OpenAI-QCD-20261104@53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7`; source files/declarations/line ranges in the notes include `Further/CURVED_GAUSSIAN_JETS/Rows`, `Chains`, `QCD/Runnel/Token`, `Crunch`, `Leaf/Tee`, `Treasury`, `Jets/Stops`. The November proof consumes genuine support/analyticity receipts, not merely a spectral gap. No donor theorem is applied wholesale to a different spin/color field, seam, block or physical source law.
+
+## Actual missing input
+
+The #135 composed kernel and #137 admitted curved fluctuation gap have their own exact scope. In particular, the actual #137 operator-norm admission does not itself deliver full forward determining support. A spectral inverse norm or endpoint decay is not a replacement for this hypothesis; the counterexamples make both failures precise. The prior #248/#253 higher-jet control and #263 unpinned negative-cap singularity do not give or refute the actual admitted effective fluctuation class. The previous #208 packet is preserved read-only, and its failed frozen-reference-small-gas implementation is not reopened.
+
+The next target is a genuine complete forward-supported, common complex analytic moment for the **actual interacting generated operator**, including its conditional gauge dependence, and the full actual source map, with constants at the actual changing calendar. The inverse suppliers above can then be instantiated; pure deterministic replica histories or independently generated Wilson references do not establish that input. The actual physical large-field/forced complement remains with its owner and must not be discarded. No new score, criterion, G-register entry, continuum theorem or task closure is claimed.
+
+Lean 4.36.0/Mathlib 4.36.0: each new file independently compiled; all axiom receipts are standard subsets, no `sorryAx`. Exact checks are finite controls, not a formal proof of the complete analytic statements. Per-note commands and verification boundaries control. The separate written mathematical proofs underwent internal AI review, not human refereeing.
+
+
+## Coordination split (2026-12-01)
+
+Parallel PR #273 (`3bb55e9d8bcac47b470df4d5cfb77947ad13a632`, Li Botao / Gemini) supplies separate conditional inverse/jet results. Renko6626 approved complementary work on the actual interacting generated operator's complete forward-support/analytic admission; see Issue #138 comment 7319141531. All nine scientific artifact blobs were relocated unchanged to this subdirectory. Original execution receipts refer to their original locations; when replaying in this directory, adjust only the file path. No scientific or authorship change. Shared README and index are left to integration, not overwritten. Proposal pending project-owner acknowledgment.

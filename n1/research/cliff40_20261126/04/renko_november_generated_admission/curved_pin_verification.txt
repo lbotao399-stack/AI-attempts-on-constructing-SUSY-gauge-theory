@@ -1,0 +1,67 @@
+Last checked: 2026-12-02 (Asia/Shanghai)
+Task: Issue #138 / PR #274 / Wilson-Majorana C15
+Input: c64603920bde112039193f27b9392c11a34f9faa
+
+Actual local commands (Git Bash, Python standard library):
+  python -I -B outputs/verify_curved_pin.py
+  python -I -B outputs/verify_bad_radius.py
+
+Root execution results:
+  noncommuting curvature/gauge fixture r=2: 432 incident bonds; exact PASS
+  noncommuting curvature/gauge fixture r=3: 1280 incident bonds; exact PASS
+  PASS: 5276 exact checks. No Haar integration or Lean verification is claimed.
+
+  PASS: 259 exact finite controls.
+  Scope: normalization, root-path counting, energy/mass constants,
+         pin factor-2 regression.
+  Not a Haar-posterior simulation, not a proof of conditional hypothesis (P),
+  not Lean formalization.
+
+Independent reviewer replay of final delivered scripts:
+  python -I -B outputs/verify_curved_pin.py: exit 0, 5276 exact checks.
+  python -I -B outputs/verify_bad_radius.py: exit 0, 259 exact controls.
+  Final review accepts the stated finite-defect theorem and the explicitly
+  conditional bad-radius theorem. Required path simplicity and mass-uniform
+  quantifiers for hypothesis (P) were added and rechecked. No pending repair.
+  See curved_pin_independent_review.md. The general posterior hypothesis remains open.
+
+Verifier repair during development:
+  The factor-two negative control initially required a strictly negative
+  massless bound; the exact massless value was zero. The control now includes
+  the stated positive x0 and is strictly negative, as intended. The theorem
+  and its final constants were unchanged by this verifier assertion repair.
+
+What the scripts check:
+  Fraction/integer algebra, the true elementary 1/9 block normalization,
+  physical kernel coefficient, explicit noncommuting unit quaternions,
+  coordinate-path plaquette area counts, flat-boundary axial-gauge bounds,
+  incident-edge counts, signed-energy and pin constants, finite path
+  multiplicity, and a negative control for omitting the Ad factor of two.
+
+What the scripts do not establish:
+  Haar or tagged posterior concentration; hypothesis (P); all-volume
+  analytic validity by numerical extrapolation; full physical source norms;
+  general rough-target signed gap; critical trajectory; all-depth C15.
+  The analytic claims are written proofs with the precise sourced premises.
+
+Lean:
+  Get-Command lean,lake,elan returned no installed command.
+  No available Lean installation was found in the original native environment.
+  No Lean build/replay was performed; no placeholder Lean file was created.
+
+Research/review provenance:
+  Root: OpenAI Codex main chat; exact underlying model not independently
+        exposed by these task tools, so not relabeled Astra.
+  Mathematics: native collaboration.spawn_agent with model=gpt-6-astra,
+        reasoning_effort=ultra, fork_turns=none, task curved_pin_math.
+  Source audit: native collaboration.spawn_agent with model=gpt-6.1-sol,
+        reasoning_effort=high, fork_turns=none, task source_audit.
+  Independent review: native collaboration.spawn_agent with model=gpt-6.1-sol,
+        reasoning_effort=high, fork_turns=none, task independent_review.
+  These are recorded invocation settings, not an external model attestation.
+  All reviews are internal AI reviews, not external human refereeing.
+
+Remote operations:
+  Read-only GitHub connector calls. No push, comments, assignments, edits,
+  deployments, purchases, or API credit operations.
+  Existing project files were not modified. All deliverables are local.

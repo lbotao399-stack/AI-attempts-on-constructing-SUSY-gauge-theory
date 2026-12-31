@@ -1,0 +1,7 @@
+# Fine-specific donor price recipe: scope
+
+Issue #138 / PR #274, C15, Wilson–Majorana; donor QCD immutable pin 53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7. Human operator Renko6626; separately tasked ChatGPT Dot proof_audit and fresh_scope_audit AI formal/source reviews. Extends [explicit witness audit](e6_l3_scope_and_strengthened_result.md).
+
+Splitting the E04 fine guide into Bdown=max(paths_below,sqrt(d_below)) and Cwide=card(Layers2)*P.C improves the reason for quoting a single common Maximum. The original source proves an upper-bound recipe, no lower bound on the actual fine guide. In the equal-stage C≥1 donor Bedrock/Campaign classes, Bdown*Cwide≥12 sqrt(d_top); even replacing the original factor 2 by any late factor near 1 cannot satisfy the first L3 fine condition using this recipe. This is not a physical L3 counterexample nor an obstruction for all arbitrary/asymmetric Tellers or all actual cancellations. It also does not address the independent order/quote gates. See [written source audit](fine_price_split_review.md).
+
+[Exact supplemental Lean](E6FinePriceSplit.lean), SHA256 468cd8420d6c574d7763c2ec9d33e73927c0b634bcbc7d9ad5839ac10ba00f0b, independently replayed strict actual Lean4.36+Mathlib with 7 standard-axiom declarations, exit0/no warnings/sorryAx. Re-fetched source pins and exact campaign assumptions independently confirmed. Only scalar implications formally verified; not upstream donor build or actual new chart. No scores/criteria/closure.

@@ -1,0 +1,79 @@
+Issue #138 / C15 — final validation, 2026-12-01 UTC
+Input 27703e60f87b0c81f45105b621154eae2a89afbb
+All commands ran in n1/research/cliff40_20261126/04/renko_november_generated_admission.
+“lean” below was the actual /tmp/lean-4.19.0-linux/bin/lean executable.
+
+$ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Exit 0.
+
+$ lean -DwarningAsError=true -o /tmp/c15_packet_orbit.olean ActualGaugeOrbitBudget.lean
+'ActualGaugeOrbitBudget.convexSecantFee' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.denseSecantLower' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.stageMonotone' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.factorMonotone' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.positiveDenominator' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.atLeastOne' does not depend on any axioms
+'ActualGaugeOrbitBudget.tailMonotone' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.firstCorrection' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.coshQuadraticTruncation' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.edgeSquare' depends on axioms: [propext, Quot.sound]
+'ActualGaugeOrbitBudget.graphBudget' depends on axioms: [propext, Quot.sound]
+Exit 0.
+
+$ lean -DwarningAsError=true -o /tmp/c15_packet_bessel.olean ActualStarBessel.lean
+'ActualStarBessel.dotSubtract' depends on axioms: [propext, Quot.sound]
+'ActualStarBessel.squaredResidual' depends on axioms: [propext, Quot.sound]
+'ActualStarBessel.nonnegativeEnergy' depends on axioms: [propext, Quot.sound]
+'ActualStarBessel.orthogonalResidual' depends on axioms: [propext, Quot.sound]
+'ActualStarBessel.pythagoras' depends on axioms: [propext, Quot.sound]
+'ActualStarBessel.bessel' depends on axioms: [propext, Quot.sound]
+Exit 0.
+
+$ lean -DwarningAsError=true -o /tmp/c15_packet_score.olean ActualTerminalScoreAlgebra.lean
+'ActualTerminalScoreAlgebra.mixedProductRule' depends on axioms: [propext, Quot.sound]
+'ActualTerminalScoreAlgebra.centeredHessian' depends on axioms: [propext, Quot.sound]
+'ActualTerminalScoreAlgebra.centeredIntegrand' depends on axioms: [propext, Quot.sound]
+'ActualTerminalScoreAlgebra.orderedCommutator' depends on axioms: [propext, Quot.sound]
+'ActualTerminalScoreAlgebra.appendValid' depends on axioms: [propext, Quot.sound]
+'ActualTerminalScoreAlgebra.allDiceValid' depends on axioms: [propext, Quot.sound]
+Exit 0.
+
+$ Source-level check for declarations of custom axioms or placeholder proofs
+ActualGaugeOrbitBudget.lean 11 axiom reports
+ActualStarBessel.lean 6 axiom reports
+ActualTerminalScoreAlgebra.lean 6 axiom reports
+Exit 0.
+
+$ python3 -I -B verify_actual_terminal_orbit.py
+PASS 243 exact two-ended SU(2) polar and residual-link cases
+PASS 243 exact Haar coefficients for all three star-score axes
+PASS 5 simple periodic geometry cases
+Exit 0.
+
+$ python3 -I -B (literal Python block in actual_annealed_terminal_score.md)
+PASS: 128 Haar Taylor identities and 400 radial tilt identities
+Exit 0.
+
+$ python3 -I -B (literal Schur-replay block in actual_massive_history_tube.md at input SHA)
+exact nonnormal Schur energy checks: 6
+Exit 0.
+
+The eleven dense-budget declarations concern integer/exact rational convex and
+Taylor polynomial estimates and a finite incidence budget. The six Bessel
+declarations prove the finite residue identity and weighted inequality on finite
+integer-mass samples after clearing denominators. The six score declarations
+verify the quotient/Hessian algebra and fourth-moment budgets. Haar disintegration,
+holomorphic continuation, the actual physical integral, analytic limits, and the
+source/donor comparisons are established in the written proofs. The 23 axiom
+reports contain only propext, Quot.sound or the empty set. No custom axioms
+or proof placeholders appear in the three new source files.
+
+Reproducing the new Python check requires only the standard library. To run the
+second check, execute the sole ~~~python block in actual_annealed_terminal_score.md.
+The inherited six-case replay is in the input Git tree and uses SymPy. The package
+does not duplicate the inherited paper. The Lean inputs need only Std with the
+repository's lean/lean-toolchain version v4.19.0. An optional Mathlib binary-cache
+request during development returned HTTP 403. The actual delivered standalone
+sources above compiled successfully with the unmodified pinned native compiler.
+

@@ -1,0 +1,29 @@
+# Independent Astra referee: E6 side cutoff versus the first L=3 stage
+
+Verdict: PASS for the literal constructed-witness obstruction, including the stronger E03 bound. This is NOT a proof that every admissible Cash/GrantBodies or all possible proof witnesses fail at L=3. It is not a physical counterexample to the conditional #138 frozen-chart theorem.
+
+## Pinned source chain
+
+Primary November donor: https://github.com/yang-mills-group/OpenAI-QCD-20261104/tree/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM
+
+The same literal formulas and source lines were independently fetched at the original October archive https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM (paths below omit November proof/ prefix).
+
+- Work/E04.lean lines 206–215 defines capacity(a) as (card(PlaqAxes)+1)*a.paths + sqrt(a.clip.direct). Stage.paths_pos follows RG/History.lean 37–50; direct positivity follows RG/PathActions.lean 126–133. At s=sqrt(P.top.clip.direct)>0, capacity(top)>s and capacity(below)>0.
+- Work/E03.lean 228–233 chooses C=max(1,max(a,max(b,d)))>=1. E04.answer 282–287 obtains its C from E03 and defines A_in=capacity(top)+capacity(below); its displayed witness is A_out=2*A_in*(1+C)>4s.
+- AnalyticNext/CONNECTED_ACTIVITY_JETS_E6/Room.lean 95–108 max_prices literally obtains Work.E03.answer and Work.E04.answer Work.E03.answer P, then passes their unchanged displayed A and C to LaneCounts and Maximum.
+- Peak.lean 63–68 Goals demands positive tau, (2/s)*(A/L^2+tau)<1/4 and a separate W-dependent noise condition. For L=3 the fine inequality is A/9+tau<s/8. Substituting A_out>4s gives fine lhs >8/9 at any positive tau, hence no such tau or W. The weaker A_out>2s already suffices. This contradiction is independent of late x, beta, and the physical field.
+- Peak.scopes 71–86 chooses tau=s/32 and an n>A/tau. The literal witness yields n>128, hence n>=129. The fine-only exact equivalent for this fixed tau is 32A<3s L^2 (so with A>4s, L>=7); this would sharpen scopes' conservative numerical linear cutoff, but NOT make L=3 admissible. For arbitrary positive tau, the equivalent feasibility criterion is A/L^2<s/8; at L=3 it needs A<9s/8 (fixed tau=s/32 instead needs A<27s/32). These are numerical criteria for a new proof, not evidence any actual such smaller A exists.
+- Issue.lean 94–107 Target.issue obtains N from Grant.order, A from max_prices, n from Coat.scopes and M from Quotation.recommends, then constructs N+n+M as admissible lower endpoint. Its Coat.ready invocation 116 needs H_2: Goals. Peak.ready 164–176 pays A/L^2+tau through the same fine field X.t/4 comparison. Enlarging W cannot change that fine budget; 180–187 concerns the separate noise budget.
+- Quotation.lean 50–56 recommends only an eventual side cutoff from Raw.inherit_bills; Receiving.lean 26–32 core_bills also has its own Fees.exponent cutoff, retained at line 140 inherit_bills. Repairing only the explicit Peak scalar inequality does not certify the Grant.order or quotation/receiving premises at side 3.
+- Bid/Energy.lean 74–91 LaneCounts and Maximum demand inequalities on actual row/column/field values, not a lower bound A>=capacity(top)+capacity(below). E04 and max_prices are existential propositions; the displayed proof witness's size does not imply all existential witnesses have this size. Lean theorem opacity also means we are auditing the syntactic exhibited construction, not proving a definitional equality for opaque choice. A sharper fine-specific actual Maximum.phi estimate, a different lawful witness, or a genuinely new L=3 Cash admission theorem may yet exist; none follows here.
+- November QCD/Beam/Insertion.lean 57–65, 116–117, 150–153 consumes K:Cash (laws.data/intake), not constructs it. Heli, Grape, Reap, Tense, Toll likewise consume it. A downstream insertion based on an assumed lawful Cash does not fill the missing source witness.
+
+## Scope within PR #274
+
+The actual frozen-chart quadratic tube (actual_frozen_chart_quadratic_tube.md, section 1) requires the original lawful pure Rep/Intake/Target.issue chart and fresh margins. It remains conditional, not refuted by this witness obstruction; its current source construction cannot alone populate that premise at a first L=3 stage. Curved frame/full-noise results that inherit the same chart remain conditional too. Previous direct bare-law results (e.g. positive-mass covariance/shell or signed mass at fixed real V) do not need this E6 witness and are not invalidated. Do not present this as a source-independent no-go for SYM or a gap in Lean's proved eventual-L theorem. The proper next mathematical task is an independently justified small-side supplier (all scalar budgets and independent support/order/quotation margins), or an explicitly authorized alternative scale calendar.
+
+## Independent exact replay, 2026-12-02 UTC
+
+The exact Lean source E6SideCutoff.lean, 4008 UTF-8 bytes, was hashed through stdin on cloud and matched f5aef13c270b926813f5a0fb9389ed194904998dc3d6b1fbb41739af4a5fabd2. Actual Lean 4.36.0 commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, installed Mathlib, executed via lake env lean -DwarningAsError=true --stdin. Exit 0; 11 declarations each depend only on [propext, Classical.choice, Quot.sound], no warnings or sorryAx. These formally verify only scalar arithmetic and cutoff implications; source matching is the independently attributed AI mathematical source review above.
+
+Original native file verify_e6_l3_cutoff.py, exact 2269 bytes, SHA c1e4f2d38d7ee8e4a479618f078a15142338050948cd0bb0d951e0c63893c4ba, independently executed python3 -I -B - exit 0; PASS 2370 exact integer/rational checks. This is the original weaker A>2s variant (n>=65, exact fixed-tau fine-only L>=5), consistent with stronger Lean additions. No lattice simulation or actual Cash construction claimed. No GitHub changes or native Codex invocation.

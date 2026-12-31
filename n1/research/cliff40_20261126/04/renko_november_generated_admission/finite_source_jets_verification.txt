@@ -1,0 +1,98 @@
+Finite-source ordered-jet verification receipt
+Date: 2026-12-02 (Asia/Shanghai)
+Input research pin: PR #274 c64603920bde112039193f27b9392c11a34f9faa, Issue #138.
+Executed in the isolated local research workspace; no GitHub or account changes.
+Interpreter: Python 3.15.2; standard library only; no packages installed.
+Actual command (Git Bash, pipeline failure propagation enabled):
+  python -I -B outputs/verify_finite_source_jets.py | tee outputs/finite_source_jets_verification.txt
+Final process exit code: 0.
+
+Interpretation and bounds:
+- Positive absorption coverage: A in {1,3/2,2,3}, s in {1,3/4,1/2,1/5},
+  M=0..8, n=0..12, R in {A^2,A^2+1,2A^2}; all nonnegative k1,k2 with
+  m=k1+2k2<=M. The theorem must state A>=1. The finite grid is a check,
+  not a replacement for the general algebraic proof.
+- Sixteen 8-generator exterior fixtures: eight exponents with three rational
+  states each, tested under both raw weights (1,2,3) and (-1,2,3).
+  The complete nonzero scalar denominator (6 or 4) is retained. These are
+  algebra fixtures, not physical scalar laws, gauge integrals or SU(2) Haar.
+- Every quartic subset has all three covariance matchings, with their signs.
+  Ordered derivative convention D_i1...D_ir acts rightmost first. All words
+  of length 0..4 over eight generators are tested on two complete log fixtures.
+  Weighted coefficient contraction uses the original positive radii and no
+  r! loss. A degree-four monomial attains the bound for all 24 orders.
+- The two actual face stencils use axes (1,2) and (2,3), preserving all eight
+  directed edges. Score tests preserve the entire original ball while checking
+  that its internal endpoint-frame reads lie inside; R=2,3,5 are finite geometric
+  cases only, not substitutes for the physical R_S=J+6+40B receipt.
+  The extra-ball checks provide a cover-extension witness, not a computed
+  minimum covering number. Reverse-root multiplicity is 81 on Z^4 and at most
+  81 on the checked finite tori, periods 2..5. Diameter uses the sup metric.
+- Exact noncommuting gauge test uses the two nilpotent sl2 generators and
+  rational normalized matrix-entry jets. It checks ordered coefficients,
+  normalization and mixed Grassmann contraction, not a physical chart integral.
+- No physical chart admission, actual analytic tube, full original physical
+  source-envelope hypothesis, uniform volume/scale estimate or Lean theorem
+  is certified. Full sources and receipts must be supplied by the main proof.
+
+Captured final verifier output follows:
+
+Execution receipt, checked 2026-12-02 (Asia/Shanghai).
+Command from the local research workspace:
+  python -I -B outputs/verify_finite_source_jets.py
+Final verifier author run: exit 0.
+Main Codex session independent replay: exit 0, identical final counts.
+Independent mathematics reviewer replay: exit 0, identical final counts.
+No Lean/lake execution. No physical Haar integration or chart admission tested.
+
+Finite-source ordered-jet exact verifier
+Arithmetic: integers/Fraction only. Mixtures: algebra fixtures, not Haar or a physical measure.
+R<A^2 witnesses (A=2,s=1/2,M=4,m=0): [('1', 7), ('2', 13), ('3', 29), ('15/4', 129)]
+No-cap ratio for n=k2=0,k1=m,A=2,s=1/2 is 8^m; fixed-cap M=3 fails for m=4..16.
+Ordered normalized gauge t*u coefficients: 10/27 4/27
+Geometry uses axes (1,2),(2,3) in four dimensions; all 8 directed face edges retained.
+Finite score radii 2,3,5 test geometry only, not the physical R_S=J+6+40B receipt.
+
+Coverage (each number is a successfully checked assertion):
+  grade identity/degree bound: 59280
+  finite-source absorption: 59280
+  negative control R<A^2: 4
+  negative control missing source cap: 13
+  negative control missing A>=1: 1
+  left derivative sign convention D0D1: 1
+  left derivative sign convention D1D0: 1
+  left derivative graded Leibniz: 1024
+  original algebra-fixture denominator retained: 16
+  normalized scalar body is one: 16
+  exp/log exact inverse: 16
+  complete reference factorization: 16
+  complete reference log subtraction: 16
+  all three quartic contact matchings: 1120
+  ordered quartic contact extraction: 1120
+  left Grassmann anticommutation: 1024
+  left Grassmann repeated derivative zero: 128
+  original-radius ordered contraction, no factorial: 9362
+  all repeated ordered words vanish: 5200
+  factorial-free contraction attained: 24
+  negative control invalid derivative 1/r!: 24
+  negative control project after log: 1
+  negative control discard source-pair contact: 1
+  actual exterior pair grade census: 764
+  noncommuting gauge ordered raw coefficient: 1
+  gauge jet exact original denominator: 2
+  ordered mixed gauge/Grassmann coefficient: 128
+  negative control commuting gauge order: 1
+  two complete positive plaquette stencils: 81
+  frame stencil halo one: 81
+  score full ball retained: 972
+  score internal frame read closure: 972
+  original complete support retained: 12
+  external full support halo one: 12
+  complete support diameter plus two: 12
+  one extra B-ball per rotating site: 36
+  reverse-root count exactly 81 on Z^4: 155
+  new hit has an old reverse root: 155
+  periodic reverse-root count at most 81: 978
+  periodic complete support diameter plus two: 16
+TOTAL: 142066 exact finite assertions; PASS
+Scope: no Lean; no integration, physical chart receipt, analytic tube, infinite-volume or continuum theorem tested.
