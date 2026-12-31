@@ -1,0 +1,4 @@
+'XuGap.ActualSameWJointSpin851.actualTwoSpinorDetNeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSameWJointSpin851.actualTwoHighestSlotJointKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

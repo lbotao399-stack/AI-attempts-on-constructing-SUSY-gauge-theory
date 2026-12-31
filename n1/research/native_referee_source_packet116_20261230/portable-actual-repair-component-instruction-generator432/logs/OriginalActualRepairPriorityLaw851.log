@@ -1,0 +1,7 @@
+'XuGap.ActualRepairPriorityLaw851.cubeMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.actualLowEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.lowCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.cdfStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.actualQuantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.actualQuantileBin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.actualUniformCDF' depends on axioms: [propext, Classical.choice, Quot.sound]

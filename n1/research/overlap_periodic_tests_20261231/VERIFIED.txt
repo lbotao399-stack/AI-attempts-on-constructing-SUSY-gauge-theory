@@ -1,0 +1,42 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+checked PeriodicTests.Closure 4
+checked PeriodicTests.Finite 3
+checked PeriodicTests.Corners 1
+checked PeriodicTests.Inner 2
+checked PeriodicTests.Jets 3
+checked PeriodicTests.Outer 3
+checked PeriodicTests.Scale 2
+checked PeriodicTests.Readings 2
+checked PeriodicTests.Bound 4
+checked PeriodicTests.Cone 2
+checked PeriodicTests.Inputs 1
+checked PeriodicTests.Scalar 5
+checked PeriodicTests.Selection 2
+checked PeriodicTests.Shift 3
+checked PeriodicTests.Ordinary 3
+checked PeriodicTests.Labels 2
+checked PeriodicTests.Probability 2
+checked PeriodicTests.Profile 2
+checked PeriodicTests.Programme 2
+checked PeriodicTests.Numerator 4
+checked PeriodicTests.Existence 4
+checked PeriodicTests.Criterion 4
+checked PeriodicTests.Final 4
+PASS 64 individual and joint reports
+leaves massless: 26 -> 26, only periodicEstimate has a different type
+leaves programme: 27 -> 27, only periodicEstimate has a different type
+PASS Pointwise replaces PeriodicEstimate. All other projection types agree.
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+testing dependency check passed, 47794 constants
+construction dependency check passed, 81124 constants
+final dependency check passed, 94823 constants
+kernel input 64 roots, 94877 constants
+kernel accepted 64 roots, axioms #[propext, Classical.choice, Quot.sound]

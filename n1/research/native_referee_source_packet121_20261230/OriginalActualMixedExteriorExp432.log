@@ -1,0 +1,5 @@
+'XuGap.OriginalActualMixedExteriorExp432.inverseCap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedExteriorExp432.mixed_outer_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedExteriorExp432.actual_mixed_exterior_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

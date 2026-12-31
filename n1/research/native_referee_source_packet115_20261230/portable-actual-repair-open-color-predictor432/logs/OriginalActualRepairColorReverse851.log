@@ -1,0 +1,3 @@
+'XuGap.ActualRepairColorWord851.properReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.deletionsReverse' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.BReverse' depends on axioms: [propext, Classical.choice, Quot.sound]

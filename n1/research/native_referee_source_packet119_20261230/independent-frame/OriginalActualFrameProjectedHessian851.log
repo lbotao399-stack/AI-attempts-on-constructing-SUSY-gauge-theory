@@ -1,0 +1,4 @@
+'XuGap.ActualFrameHessianPrice851.meanPAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameHessianPrice851.meanPIdempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameHessianPrice851.actualProjectedErrCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameHessianPrice851.actualFrameHessianFloor' depends on axioms: [propext, Classical.choice, Quot.sound]

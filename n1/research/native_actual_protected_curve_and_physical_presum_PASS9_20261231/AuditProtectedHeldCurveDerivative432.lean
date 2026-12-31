@@ -1,0 +1,9 @@
+import ActualProtectedHeldCurveDerivative432
+#print axioms Step17Source.Occupied.HardTwo.actualProtectedAngleCap
+#print axioms Step17Source.Occupied.HardTwo.actualClipAsinFactor_positive
+#print axioms Step17Source.Occupied.HardTwo.actualProtectedLogSinc_eq
+#print axioms Step17Source.Occupied.HardTwo.actualClipVector_curve_differentiableAt
+#print axioms Step17Source.Occupied.HardTwo.actualClipAsinFactor_curve_differentiableAt
+#print axioms Step17Source.Occupied.HardTwo.actualProtectedRelativeLog3_curve_differentiableAt
+#print axioms Step17Source.Occupied.HardTwo.actualProtectedHaarLog_curve_differentiableAt
+#print axioms Step17Source.Occupied.HardTwo.actualHeldRelativeEntries_differentiableAt

@@ -1,0 +1,16 @@
+'XuGap.ActualWickSeparateComponent851.actualContractOpenZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickSeparateComponent851.actualContractWholeRecordZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickSeparateComponent851.actualContractWordMulRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickSeparateComponent851.actualContractRecordsMulRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickSeparateComponent851.actualWickSeparateSuffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickSeparateComponent851.actualSeparatedPhysicalWickOutput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

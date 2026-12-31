@@ -1,0 +1,4 @@
+'XuGap.ActualRepairInstructionOrbit851.actualFiniteRecordDistinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairColorWord851.positiveCyclicLawProper' depends on axioms: [propext, Classical.choice, Quot.sound]

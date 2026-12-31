@@ -1,0 +1,41 @@
+# Actual bare cumulative action lower-tail on original positive residual: local radial IBP
+
+Frozen December 31. New mathematical probability receiver using genuine actual bare SU2 Wilson+smooth collar+positive residual p_m (auxiliary subsequent kernels normalized). Does not assert exponential negative tilt or a lower-tail bound on renormalized coarse action. Exact gauge weight original overlap_adjoint_20261205/gauge_weight.md §1: W_β(U)=exp[(β/2)Tr U] w_collar(U), w_collar=f*f smooth central inversion-invariant supported admitted cap, w_collar(1)>0. Actual local bare fermionic score squared bound B7-actual-local-fermionic-link-score-second-moment-from-microscopic-spurion-dec31.md independently U13 ACCEPT, same original physical sea m=aρ. No derivative of auxiliary repair or adaptive old rows in this proof.
+
+## 1. Deterministic local link radial fields on the true Haar measure
+
+Fix any deterministic finite local set Λ of original unoriented plaquettes; E_Λ=Σ_{p∈Λ}(1−Tr U_p/2) actual total bare Wilson energy (ALL weak and strong faces). Let J be deterministic set of M links such that all plaquettes incident to each l lie inside Λ (e.g. all interior links of a lifted box of radius R with fixed boundary margin, M≥cR⁴). For each l choose one deterministic adjacent plaquette p(l); each p assigned by at most its four local links. No independent-link/cell probabilities assumed; summing coordinate integration by parts does not require different J links to be nonadjacent.
+
+With all other links held, there is a unique target U_l^0 making plaquette p(l) identity; for either positive or negative oriented incidence, E_{p(l)} equals its SU2 radial energy in relative coordinate U_l(U_l^0)^-1 or its inverse/conjugate. In small logarithm ball let u_l=log[U_l(U_l^0)^-1] in original Lie norm, V_l the radial tangent along exp(t u_l) U_l. It is precisely radial coordinate vector in that logarithm chart; Haar divergence 3+u_l·∇log Jacobian ≥c>0 on a fixed success ball, and |V_l|≤C sqrt(E_{p(l)}). Uniform constants independent neighbor staples by Haar translation. Near identity collar positive and smooth, choose fixed sufficiently small e0>0 such that w_collar>c0 there and on larger 2e0 energy sublevel, all chosen radial logs inside divergence ball. Since central inversion symmetry forces first derivative at identity zero, smoothness on this compact inner collar implies |∇ log w_collar(U)|≤C sqrt(E_p). This collar is NOT assumed flat.
+
+Take smooth scalar local cutoff χ_l=product over plaquettes incident to l of χ_0(E_p/e0), with χ_0=1 on ≤1, zero on ≥2, 0≤χ≤1. The compactly supported χ_l V_l extends smoothly by zero outside local log ball, no support boundary division. Its divergence is χ_l div V_l+∇χ_l·V_l. On any E_Λ≤2A (fixed A>0), the number of chosen links with χ_l≠1 or nonzero angular cutoff derivative is ≤C A (constant may depend e0): each such link sees an incident E_p≥e0 and each plaquette only four links. Every local cutoff derivative factor bounded uniformly on compact support, as |V_l| bounded; hence on this event
+ Σ_l χ_l div V_l≥c(M−CA),  Σ_l |∇χ_l·V_l|≤CA,
+ Σ_l χ_l |V_l|²≤C E_Λ≤CA.
+Actual |∇_l E_p|≤C sqrt(E_p) for incident p (trace derivative zero at identity, smooth compact); Wilson+collar score at l contracted with V_l on χ_l support therefore has summed absolute value ≤C(β+1) E_Λ. Proof: each |V_l|≤C√E_{p(l)}, local Wilson/collar derivatives ≤C(β+1)Σ_{p∋l}√E_p, Cauchy or 2ab≤a²+b² and fixed incidence count, all these incident plaquettes inside Λ. Likewise Σ_l χ_l |V_l·∇_l E_Λ|≤C E_Λ. No derivative of bare admissible-boundary indicator: collar is actual smooth w and χ makes its log derivative bounded on incident factors. Nonincident factors do not vary.
+
+## 2. One exact integration by parts and probability bound
+
+Let g(E)=(1−E/(2A))_+², C¹ nonnegative, ≤1, supported E≤2A, g≥1/4 on E≤A, |g'|≤√g/A on support. C¹ vector field adequate for Haar integration by parts (or smooth approximation preserving bounds). Use original bare density π_m∝p_m(U)∏_p W_β(U_p) on compact product Haar. Auxiliary histories integrate one, so actual physical π_m expectation of bare event exactly this. The actual polar determinant smooth on neighborhood of closed admitted support (uniform Wilson gap), m>0 positive Pf; outside support density extends by smooth collar zero. Our incident local vector cutoffs keep log derivative safe. At density zero the underlying undivided derivative identity used, no division by zero. For each chosen l take vector g(E_Λ) χ_l V_l in the l coordinate and sum exact Haar divergence identities. In normalized expectation the terms are
+
+ 0=E_m Σ_l [g χ_l div V_l + g ∇χ_l·V_l
+             +g' χ_l ∇E_Λ·V_l
+             +g χ_l V_l· ∇_l log(∏ W_β)
+             +g χ_l V_l·∇_l log p_m].
+
+Use §1 on support g. The energy-cutoff derivative sum ≤C√g (because E_Λ≤2A). Fermionic gradient in three fixed Lie tangent axes has E_m||∇_l log p_m||²≤P_N uniformly deterministic l by actual local spurion score result, no conditional law needed. Cauchy on same original expectation and finite l sum gives
+ |E_m Σ_l g χ_l V_l·∇ log p_m|
+ ≤ [E_m g Σ χ_l² |V_l|²]^(1/2)[E_m g Σ ||∇ log p_m||²]^(1/2)
+ ≤ C sqrt(A (E_m g) M P_N).
+Consequently
+ [c M−C(β+1)A] E_m g ≤ C sqrt(E_m g) + C sqrt(A M P_N E_m g),
+with all constants actual fixed collar/geometric, P_N polynomial source bound. For M≥C'(β+1)A, absorb positive coefficient and divide by sqrt(E_m g) when nonzero. Therefore exact same positive law
+
+ P_m(E_Λ≤A) ≤4 E_m g ≤ C [M^-2 + A P_N/M].
+
+No conditional gauge distribution or Pf lower, no independent-link model; only localized radial Haar identity. For fixed A and M~R⁴≫β this is P_N A/R⁴. The factor is polynomial, not an exponentially small negative tilt. It is a real new lower-tail event bound precisely for bounded cumulative raw action, including all weak faces.
+
+## 3. Large fine-radius localized packet class, actual source removal
+
+At fixed selected physical period d, fine side n~d/a. Consider existence of a local lifted ball of radius R≥a^{-(1/2+ε)} (fixed 0<ε<1/2, with R bounded by liftable physical period) whose actual TOTAL bare Wilson action on ball including needed interior margin is ≤A fixed. Cover possible centers by deterministic radius-R/8 grid and use contained inner boxes of comparable radius R/4: if such ball occurs, at least one deterministic inner box has total energy≤A (energy nonnegative). Each M~R⁴ and count C_d a^-4/R⁴. For varying radii ≥R_min, use dyadic R scales with contained boxes; sum a^-4/R⁸ geometrically. Thus actual same-law probability of any such bounded-action ball is ≤P_N A a^{8ε}. This goes to zero with genuine positive cutoff power and beats every fixed inverse ρ or polynomial cost on original residual path. Actual fixed old retained F_I or elementary finite independent-height source family has the original pointwise P_Nρ^-K bound by fixed Pf expansion/contact and native orthogonal height CS, so its source-weighted contribution on this event is rapid as well. No derivative of those old adaptive rows was needed; do NOT infer corresponding local score derivative for them.
+
+This proves actual rare event suppression for sufficiently large FINE-radius bounded-TOTAL-raw-action packet class (e.g. a genuinely smooth shrinking instanton of physical radius a^1/4 has R=a^-3/4 and bounded total localized raw action). It complements the large-action STRONG bare face atlas, since no strong faces required. It does not prove actual source-bearing nearzero eigenvectors localize to such bounded-action balls, does not cover R much smaller than a^-1/2 or UV-divergent raw action in localized physical region, and does not establish exponential lower-tail or actual coarse owner action conversion. It also does not contradict deterministic shrinking-instanton Gram obstruction (that one is a possible gauge configuration, not typical). Original U13+B7 conditional sharp localized Dirac threshold 8π²/9 uses bounded local action and small plaquette cap after packet cutoff; this new probability bound can discard that entire class only at above fine radii, independent of threshold, while remaining packets need different physical geometry. No fractional direct-cell gate or score.

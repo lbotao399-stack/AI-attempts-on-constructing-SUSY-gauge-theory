@@ -16,7 +16,7 @@ rotations and the derivatives of labels. The labels are those of `P.R`.
 
 **Three kinds of leaves.**
 * About the lattice limit `s.S`: `PointFunctions`, `Translations`, `Rotations`, `Derivatives`,
-  `ReflectionPositivity`, `FieldEquations`, `Chessboard` (in `Chessboard.lean`), `FreeLimitLevel` (in `FreeLevel.lean`; it gives `FreeLimit`), `ManyFieldsO` (in `Ordered/Large.lean`).
+  `ReflectionPositivity`, `FieldEquations`, `Chessboard` (in `Chessboard.lean`), `ManyFieldsO` (in `Ordered/Large.lean`).
 * Closed, from Euclidean functions to operators: `WordSpace`, `PoincareAction`, `RealTimeFields`,
   `CovariantCyclic`, `TubeContinuation`, `Swap`. There is no lattice in them. Together they give one theory
   (`built_of_leaves`).
@@ -225,7 +225,7 @@ def CanonicalSize {n : ℕ} (r : ℕ → ℝ) (T : ℕ → Label.dim n →ₗ[�
     ∀ ε : ℝ, 0 < ε → ∀ k V (l : Label →ₗ[ℂ] ℂ), ∃ C : ℝ, ∀ q, ‖l (A q k V)‖ ≤ C * r q ^ (-ε)
 
 /-- At short distance the two-point functions of suitable fields of `P.R` tend to those of the free theory, where
-only the free field equations are zero. This is not a leaf: `freeLimit_of_level` in `FreeLevel.lean` derives it from `FreeLimitLevel`, which has the form of the notes, and `Derivatives`. One may take `∫ g a = 0`, so that expectation values of single fields play no role. `r q` are the interior scales and `T q` is the normalization at that scale.
+only the free field equations are zero. This is no leaf and no hypothesis of the final theorems; it is used on paper in the proof of `SectorFreeLimit`. `freeLimit_of_level` in `FreeLevel.lean` derives it from `FreeLimitLevel`, which has the form of the notes, and `Derivatives`. One may take `∫ g a = 0`, so that expectation values of single fields play no role. `r q` are the interior scales and `T q` is the normalization at that scale.
 The leaf uses only the rank of the free two-point form, so it does not say that `Γ` is the form of the free theory. `CanonicalSize` says that the fields are
 not smaller than in the free theory, up to `r q ^ (-ε)`. Without it any theory with few enough null fields would do (`Checks/Trivial`).
 Source: Short distance, Theorem 1 (9); Symmetry, Lemma 3 (a), for `CanonicalSize`; Field equations, Lemma 1, for the last clause. `T q` may depend on the selection. As in `Derivatives` the fields of `P.R` must be all fields:
@@ -242,7 +242,9 @@ def FreeLimit : Prop :=
 
 /-- **Leaf.** Up to each dimension there are at least as many null fields as in the free theory: the field equations hold in the
 limit. `NullFields` is the other inequality, and no node has this one.
-Source: Field equations, Theorem 1. Owner: nobody. Closest merged: nothing found. -/
+It follows from `ShortDistanceFrame` and a count of free polynomials (`LatticeOpen.equations_of_frame`). A proof of `ShortDistanceFrame`, `RotationsOnLabels`, `Derivatives` or
+`WordRotationO` must not use that theorem: the note proves the frame from the field equations.
+Source: Field equations, Theorem 1. Owner: nobody. -/
 def FieldEquations : Prop :=
   ∀ (s : Selection P.R) (n : ℕ), finrank ℂ ↥(freeNull ⊓ Label.dim n) ≤ finrank ℂ ↥(null (E.G s) ⊓ Label.dim n)
 

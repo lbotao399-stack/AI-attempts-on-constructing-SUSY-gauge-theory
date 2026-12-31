@@ -1,0 +1,6 @@
+'Paper.ActualFirstLinkPush851.first_ne_of_coarse_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualFirstLinkPush851.second_ne_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualFirstLinkPush851.fermionLinks_turn_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualFirstLinkPush851.first_ne_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualFirstLinkPush851.second_ne_of_coarse_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualFirstLinkPush851.fermionLinks_turn_second_right' depends on axioms: [propext, Classical.choice, Quot.sound]

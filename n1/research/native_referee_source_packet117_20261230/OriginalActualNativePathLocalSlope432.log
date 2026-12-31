@@ -1,0 +1,12 @@
+'XuGap.OriginalActualNativePathLocalSlope432.actual_left_exp_path_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativePathLocalSlope432.actual_step_jet_on_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativePathLocalSlope432.actual_path_jet_on_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualNativePathLocalSlope432.actual_path_root_weighted_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

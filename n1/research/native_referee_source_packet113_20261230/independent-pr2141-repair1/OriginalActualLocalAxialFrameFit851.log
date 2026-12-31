@@ -1,0 +1,3 @@
+'XuGap.ActualLocalAxialFrameFit851.positiveSquarePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalAxialFrameFit851.positiveSquaresCount' depends on axioms: [propext]
+'XuGap.ActualLocalAxialFrameFit851.actualLocalAxialFit' depends on axioms: [propext, Classical.choice, Quot.sound]

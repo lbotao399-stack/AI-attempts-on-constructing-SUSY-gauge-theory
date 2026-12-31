@@ -1,0 +1,6 @@
+'XuGap.OriginalActualSelectedInverseGap432.inverse_cap_from_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualSelectedInverseGap432.actual_inverse_rc_from_selected_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

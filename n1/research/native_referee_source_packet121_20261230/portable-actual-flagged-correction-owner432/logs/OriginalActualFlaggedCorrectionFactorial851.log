@@ -1,0 +1,6 @@
+'XuGap.ActualFlaggedCorrectionOwner851.actualCorrectionCountAllOrZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlaggedCorrectionOwner851.actualCorrectionFactorialOnce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'OriginalActualCompletePathMatrix948.bandCoeff_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.powerSeriesPathBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.bandPathBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompletePathMatrix948.powerSeriesPathSigned' depends on axioms: [propext, Classical.choice, Quot.sound]

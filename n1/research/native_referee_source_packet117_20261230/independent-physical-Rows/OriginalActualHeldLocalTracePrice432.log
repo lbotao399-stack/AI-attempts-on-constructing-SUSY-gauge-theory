@@ -1,0 +1,9 @@
+'XuGap.OriginalActualHeldLocalTracePrice432.entryMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldLocalTracePrice432.rc_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldLocalTracePrice432.localized_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldLocalTracePrice432.localized_ordered_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldLocalTracePrice432.localized_first_score_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

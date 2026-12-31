@@ -3,43 +3,64 @@
 Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686).
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UTC. Route: adjoint overlap. Milestone: none.
 
-`LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of
-[`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`.
+`FixedWords.final_of_massless_seven` ([`overlap_fixed_words_20261231`](../overlap_fixed_words_20261231), #2463, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf` and `FilledCellsO` are gone and `contactZero` asks for less.
 
-**33 leaves are open.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
+**26 leaves are open at gluino mass 0.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
 
-- 8 about the family of couplings, the fields of `Recon.ScalarEstimates`;
-- 25 about one programme, the fields of `LatticeOpen.MasslessLeaves` (24 of them in `CommonLeaves`, `LatticeOpen/Leaves.lean`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
+- 7 about the family of couplings, the fields of `SlopeSelection.Seven`.
+- 19 about one programme, the fields of `FixedWords.ZeroRest` (18 in `FixedWords.Remaining` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
 
 | Group | Open leaves |
 |---|---|
-| 1. Size of correlation functions on the large torus | `FilledCellsO`, `ManyFieldsO`, `ReflectionPositiveO` |
-| 2. Ordinary polynomials | the clause `zero` of `Contact` (`contactZero`) |
-| 3. Derivatives, field equations, rotations | `Derivatives`, `FieldEquations`, `WordRotationO`, `RotationsOnLabels` |
-| 4. The vacuum energy is zero | `PartitionBound`, `ScalarShift`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `CouplingShift`, `EnergyGrowth`, `EnergyNonneg`, `FluxFormulaHalf` |
-| 5. Short distances | `FreeLimitLevel`, `SectorFreeLimit`, `ShortDistanceFrame`, `RunningWitness`, `ExpansionBound` |
-| 6. Charges | `WardBesideHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `LatticeCharge` |
-| 7. The small torus | `TwistedPair`, `PeriodicEstimate`, `PeriodicDerivative`, `NullInP`, `SameExpansion` |
+| 1. Size of correlation functions on the large torus | `ManyFieldsO`, `ReflectionPositiveO` |
+| 2. Ordinary polynomials | `ContactIsLowerN` at mass 0 (`contactZero`) |
+| 3. Derivatives, rotations | `Derivatives`, `WordRotationO`, `LatticeRotations` |
+| 4. The vacuum energy is zero | `PartitionBound`, `ScalarShift`, `TwistBound`, `SmallBoxes`, `CouplingRate`, `CouplingShift`, `EnergyNonneg`, `FluxFormulaHalf` |
+| 5. Short distances | `SectorFreeLimit`, `ShortDistanceFrame`, `RunningWitness`, `ExpansionBound` |
+| 6. Charges | `WardBesideHalf`, `StressWard`, `HalfMultiplet`, `LatticeCharge` |
+| 7. The small torus | `TwistedPair`, `PeriodicEstimate`, `NullOnP`, `SameExpansion` |
 
 The gluino mass is exactly 0 on each lattice here, as in the notes and in the article #2008 (the choice `Massless`, which can always be made: `massless_atMassZero`).
 
-**The second theorem, `LatticeOpen.final_of_open`** (`LatticeOpen/Final.lean`), has the same conclusion and allows a small positive gluino mass. It has 34 open leaves: `Contact` with both clauses in place of
-`contactZero`, and `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 34.
+**The second theorem, `FixedWords.final_of_open_seven`,** has the same conclusion and allows a small positive gluino mass. It has 27 open leaves, 7 about the family and 20 in `FixedWords.OpenRest`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 27.
+
+`EnergyGrowth`, the growth estimate of the vacuum energy (OA Vacuum energy, Lemma 6 (b)), is no hypothesis since [#2368](../overlap_energy_selection_20261231) (GPT-6.3, operator Guo Shaoyang). The couplings and periods are selected without it. The other seven estimates are the same propositions. The estimates (19), (21) of the vacuum energy note are still used on paper, at a fixed size of the cells, for `EnergyNonneg`. Only the small cells of Lemma 6 (b) are no longer needed.
+
+`RSquareHalf` is no hypothesis since #2414. The square of one supercharge variation vanishes on the axial current. This follows from the other leaves of the same programme (`ChargeSquare.supply_square`). The roots of #2368 still ask for `RSquareHalf`.
+
+`FilledCellsO`, the bound for words with fields in every cell of the torus, is no hypothesis since #2463. The limit is built from `ManyFieldsO` for one fixed word at a time, and the cutoff may depend on the word.
+**One leaf less, not less physics.** In the notes the proof of `ManyFieldsO` (OA Schedule operators, Proposition 1 (11)) goes through the levels and the chessboard inequality, so the estimate of filled cells sits inside `ManyFieldsO`.
+A proof of `ManyFieldsO` must not use anything derived from this list.
+
+`contactZero` asks for less since #2463: `ContactIsLowerN` in place of `ContactIsLower`. The number of derivatives in the estimate may depend on the number of fields. For a small mass, `FixedWords.ContactN` is `Contact` with this change in the clause `zero`.
+
+`LatticeOpen/Selected.lean` checks that the other programme fields are the same propositions in the same order, and that the contact estimates differ only in this way. The older theorems of this package (`final_of_open`, `final_of_massless` and those in `Weaker.lean`, `Scalar.lean`, `Strict.lean`) keep `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and the old contact estimate. The `ChargeSquare` roots keep the last two.
 
 `ChargesAct`, a leaf of the DAG package, is no hypothesis here: it follows from `ShortDistanceFrame`, which says that the charges tend to the free ones at short distance (`LatticeOpen/Act.lean`).
 `SmallCluster` is none either: it follows from `ExpansionBound` (`Recon.smallCluster`). `OrderedKernel` follows from the bounds, reflection positivity and `WordRotationO` (`Recon.orderedKernel`), so a proof of `WordRotationO` must not use it.
 `SquareNotClosed` follows from `ShortDistanceFrame` and finite facts about the free polynomials (`Recon.squareNotClosed`), so a proof of `ShortDistanceFrame` must not use the curl identity.
-**The count goes down, the physics does not.** The note proves this part of `ShortDistanceFrame` FROM `a > 0` (Supercharge action, Theorem 4), so whoever proves that leaf needs the content of `ChargesAct` first.
 
-`FreeLimitLevel` stays in the list on purpose: its only use, the node `NullFields`, would also follow from `ShortDistanceFrame` and a finite statement that is not proved here (`LabelCount`: modulo the free null labels there are, up to each dimension, at most as many labels as free invariant polynomials).
-The note goes the other way and proves the frame FROM the free limit (Field equations, Theorem 1; Symmetry, Theorem 3), so that exchange would shorten the list and hide what has to be proved first.
+A proof of `ShortDistanceFrame` may use $Q_0^2 = 0$ only after the comparison of rotations (`ChargeSquare.RotationComparison`). Prove that comparison and `HalfMultiplet` without $Q_0^2 = 0$. The proof of the square uses both (`ChargeSquare.from_ordered`, #2414, GPT-6.3 Astra, operator Guo Shaoyang).
+
+`RotationsOnLabels` and `CurrentSpinHalf`, two leaves of the DAG package, are exchanged for one stronger leaf, `Recon.Quarter.LatticeRotations`: on labels, the quarter turns of the lattice act as `rot` does, up to labels with field 0.
+The exchange also brings two conditions on the data, `QuarterConditions` (table below). It proves none of the three leaves ([`LatticeRotations.md`](../reconstruction_leaves_20261230/leaves/LatticeRotations.md)).
+`PeriodicDerivative` and `NullInP`, two leaves of the DAG package, are joined to one, `Recon.NullOnP`: a field with derivatives of the test function that vanishes on the large torus vanishes on the small one.
+Both are cases of it, and with the facts at hand it is equivalent to the two together, so no estimate goes away ([`NullOnP.md`](../reconstruction_leaves_20261230/leaves/NullOnP.md)).
+**The count goes down, the physics does not.** The note proves the part of `ShortDistanceFrame` used for `ChargesAct` FROM `a > 0` (Supercharge action, Theorem 4), so whoever proves that leaf needs the content of `ChargesAct` first.
+
+`FreeLimitLevel`, free fields at short distance in the vacuum of the whole theory, is no hypothesis: its only use was the node `NullFields`, and `SectorFreeLimit`, the same statement in almost every sector, gives this node
+(`LatticeDag.FieldNodes.null_from_sectors`, copied from #2105 by GPT-6.3, operator Guo Shaoyang). Here too the count goes down and the physics does not: the note proves `SectorFreeLimit` from the statement for the whole theory (Schedule sectors §6).
+
+`FieldEquations`, in each dimension at least as many fields vanish as in the free theory, is no hypothesis: it follows from `ShortDistanceFrame` and a count of free polynomials (`LatticeOpen.equations_of_frame`).
+The count, for every dimension, and the step from the frame to the ranks are by GPT-6 (#2121, [`mass_gap_u18_normalized_sector_20261230`](../mass_gap_u18_normalized_sector_20261230), operator Li Botao).
+**Here too the count goes down and the physics does not.** The note proves the frame FROM the field equations: the remainder of the lattice field equation goes to 0 (Schedule field equations, Theorem 1 (15)). This estimate is now part of what `ShortDistanceFrame` asks.
+A proof of `ShortDistanceFrame`, `LatticeRotations`, `Derivatives` or `WordRotationO` must not use it: the note uses the field equations for the frame, and the other three come before the limit theories, so their proofs may use no leaf that presupposes one.
 
 **One leaf is exchanged.** `OnePoint`, a leaf of the DAG package, is no hypothesis here. In its place stands `ScalarShift`: one lattice at one bare coupling, read as two boxes of the family, has two scalars `u₀`,
 and the first exceeds the second by at most a constant times the volume. `OnePoint` follows by induction in the period (`Recon.OnePt.onePoint`). The number of leaves does not change. The exchange needs a longer range of the
 coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` below). A proof of `ScalarShift`, `CouplingShift` or `TwistBound` must not use `OnePoint` or the lower bound of the target note.
 
-**Three leaves in a weaker form.** `final_of_open_weak` and `final_of_massless_weak` (`LatticeOpen/Weaker.lean`) are the same theorems with `WeakEstimates` in place of `ScalarEstimates`.
-The number of open leaves is the same, 34 and 33. Three of them ask for less, by lemmas of [`mass_gap_u19_physical_sector_20261230`](../mass_gap_u19_physical_sector_20261230) (#2057):
+**Three leaves in a weaker form.** `final_of_open_selected` and `final_of_massless_selected` (`LatticeOpen/Selected.lean`) use `SelectedEstimates` in place of `SlopeSelection.Seven`. They keep `FixedWords.OpenRest` and `FixedWords.ZeroRest`, respectively. The number of open leaves stays at 27 and 26. Three of them ask for less, by lemmas of [`mass_gap_u19_physical_sector_20261230`](../mass_gap_u19_physical_sector_20261230) (#2057).
 
 | Leaf | Weaker form | What is no longer asked |
 |---|---|---|
@@ -47,13 +68,11 @@ The number of open leaves is the same, 34 and 33. Three of them ask for less, by
 | `SmallBoxes` | `SmallEach` | no bound uniform in the coupling or the cutoff: one for each box and coupling, for all fine lattices |
 | `CouplingShift` | `ShiftBounds` | two inequalities between bare couplings, no solution of an equation |
 
-With the other leaves the two versions are equivalent (`weak_iff`). A proof may use either form.
+With the other leaves the two versions are equivalent (`SelectedEstimates.seven`, `selected_of_seven`). A proof may use either form.
 
-**Positive masses.** `strictFinal_of_massless` (`LatticeOpen/Strict.lean`): the hypotheses of `final_of_massless`, with the same 33 leaves, also give `PositiveMass.StrictFinal`, that is `Final` with bare gluino mass
-`> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass; it is not the prescribed mass of #1628.
+**Positive masses.** `PositiveMass.strict_final.mp (FixedWords.final_of_massless_seven ..)` gives `PositiveMass.StrictFinal` from the same 26 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `FixedWords.final_of_open_seven`.
 
-**The scalar of the notes.** `final_of_massless_averaged` and `final_of_open_averaged` (`LatticeOpen/Scalar.lean`) are the two theorems with `AveragedRenorm` in place of `Renorm`: the scalar `D.z` that the notes subtract is given by
-coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions, 33 and 34.
+**The scalar of the notes.** `FixedWords.final_of_massless_averaged_seven` and `FixedWords.final_of_open_averaged_seven` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
 
 The number is not a measure of difficulty: the leaves are unequal, and one estimate often settles several of them.
 
@@ -64,13 +83,13 @@ So this proves no lattice estimate and no existence statement.
 
 ## Conditions inside the data types
 
-The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 70 propositions of this kind for the two theorems with the averaged scalar: the fields of the structures below them,
+The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 72 propositions of this kind for the two theorems with the averaged scalar: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares. The kind of each is our judgement:
 
 - `definition` (26): it says what a datum is, or fixes a name or a normalization;
 - `choice` (25): it can always be satisfied. For the two rules `odd` and `mirror` this is not enough, see below;
 - `scalar` (1): `AveragedRenorm.centred`, the scalar `D.z` is near the mean value of the field. It can be satisfied, but it is needed for the scalar for which the leaves hold;
-- `prove` (18): **it has to be proved for the data for which the leaves hold.** Most of them are easy to satisfy for some data; the point is that the same data serve for the leaves.
+- `prove` (20): **it has to be proved for the data for which the leaves hold.** Most of them are easy to satisfy for some data; the point is that the same data serve for the leaves.
 
 OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are paper proofs, most of them conditional on the November estimates.
 
@@ -84,6 +103,8 @@ OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are pap
 | `Renormalization.ren_bound` | the coefficients have canonical size up to `a^(-ε)`, uniformly in the period | #1905, from OA Schedule short distance |
 | `Renormalization.ren_dim` | a field contains only polynomials up to its own dimension | #1905 |
 | `Covariant.refl`, `Covariant.par` | the renormalization commutes with the lattice reflections and with parity. It is enough to prove this up to null fields (`exists_covariant`) | #1905, from OA Schedule short distance, proof of Theorem 5, and Schedule reflection §5 |
+| `QuarterConditions.maps` (`QuarterCovariant`) | the renormalization commutes with the quarter turns of the lattice | OA Schedule symmetry, §8 (a) |
+| `QuarterConditions.current` (`QuarterCurrent`) | the labels of `J` are a vector-spinor under the quarter turns | OA Schedule symmetry, §8 (a) |
 | `AveragedRenorm.plus` with `Auxiliary.Z_pos` | the field `φ` is the bare bilinear times one positive number, exactly | MG Twisted pair (2) |
 | `NameDims.δ` | the supersymmetry variation raises the dimension by at most 1/2 | OA Schedule symmetry, Theorem 1 |
 | `Moves.der_dim` | the derivative of a field is a field of dimension at most one higher | #1905, `Derivatives` |
@@ -94,11 +115,11 @@ OA is `overlap_adjoint_20261205`, MG is `mass_gap_20261227`. The sources are pap
 | `AveragedRenorm.odd` (kind `choice`) | the coefficients `k` of the scalar are 0 for odd labels | OA Schedule products §4 |
 | `AveragedRenorm.mirror` (kind `choice`) | reflecting the label conjugates the coefficients, with the sign of the derivatives | OA Schedule translations §4, Schedule reflection (13), (14) |
 
-**The last three rows belong together.** The kind `choice` of `odd` and `mirror` only says that some `k` satisfies them, for example `k = 0`. The leaves (only `contactZero`, or `Contact` with a small mass, contains `D.z`) and `centred` are meant for the SAME `k`: the coefficients of the notes.
+**The last three rows belong together.** The kind `choice` of `odd` and `mirror` only says that some `k` satisfies them, for example `k = 0`. The leaves (only `contactZero`, or `ContactN` with a small mass, contains `D.z`) and `centred` are meant for the SAME `k`: the coefficients of the notes.
 For these the two rules have the paper sources above and no Lean proof. That the scalar of the notes has the form of `AveragedRenorm.scalar` is a reading of OA Schedule translations §2 and Schedule products §4, also on paper only.
 
 **`contactZero` and the averaged scalar.** Its paper proof (#1884) is written with the scalar of Schedule products, before the average. The author of #1884 gave a short argument on #1686 (2026-12-30, paper) that the average keeps it, but with a
-number `r` of derivatives that grows with the number of fields. The leaf `ContactIsLower` asks for one `r` for each set of labels. So for the averaged scalar the present text of this leaf has no paper proof yet; a weaker text is in preparation.
+number `r` of derivatives that grows with the number of fields. The leaf now allows this (`ContactIsLowerN`, #2463). The older theorems of this package ask for one `r` for each set of labels (`ContactIsLower`), and for the averaged scalar that has no paper proof.
 
 The exact mean value of the field is another scalar with all five clauses of `Renorm` (`renorm_exact` in `LatticeOpen/Choices.lean`, by the author of that review). It shows that `Renorm` can be satisfied. The leaves are not known for it.
 
@@ -108,13 +129,13 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
 ## When a leaf is proved
 
-1. Remove its field from `CommonLeaves` or `OpenLeaves` and its line from `open.txt`.
-2. In `Final.lean` import the theorem and put it where the field was used. Lean shows the place.
-3. If its package is new, add it to `PROOFS` in `verify.py`. Change the number and the table above.
+1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `SlopeSelection.Seven` for the family and `FixedWords.Remaining` with the extra fields of `OpenRest` or `ZeroRest` for one programme.
+2. Update the weaker forms and the checks in `LatticeOpen/Selected.lean`. Remove the line from `open.txt` if the leaf is listed there.
+3. Update `LEFT` and add any new source package in `verify.py`. Change the counts and the table above.
 
 ## Check
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR --jobs 8
 
-`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles all modules below `final_of_open` with `--trust=0`, among them all proofs of leaves. It fails if
+`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the two `FixedWords` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
 the open leaves in Lean differ from `open.txt`, if the conditions differ from `conditions.txt`, if the conclusion is not `LatticeGap.Final`, or if another axiom is used.

@@ -1,0 +1,2 @@
+'OriginalQuarter.quarterCurrent_of_coeffInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.quarterCurrent_of_oddInjection' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,33 @@
+# Exact simultaneous two-mark operator insertion in actual finite Packed state, no unmarked-factor division (31 Dec 08:04 UTC)
+
+Continuation of PR2368-actual-original-two-current-mask-operator-and-StartPair-registration-dec31.md §§6–8 (complete actual K-mask bank, actual old projected matrix/phase and actual numerical restored K source). This directly addresses native StartPair microscopic/retained equality: full marked partial packing is not obtained by dividing completed unmarked packing. No conditional scalar A0 inverse.
+
+At fixed actual held w, take two external odd labels η1,η2 (reflected and ordinary lowest current rows), source-left order as original Birth. Let R(η)=R0+η1 R1+η2 R2+η1η2 R12 be complete regular/graph/scalar log (actual emitted scalar in same own ledger, no odd scalar singleton). R_J acts pointwise as physical projected relative multiplier, support mask empty (regular good indicator inside coefficient). For each actual nonempty flag mask m=(X,D_m), let fully assembled actual exceptional K_m(η)=K_{m,0}+η1 K_{m,1}+η2 K_{m,2}+η1η2 K_{m,12}. Include all actual generated source subsets, forced scalar corrections and true outside open tests. T_{m,J}=maskMove X D_m hD (actualRelativeLeftMul P K_{m,J}), T_m(η) same polynomial.
+
+Exact root compiled overlap law implies for EVERY J,J' at same mask (X nonempty as D_m nonempty), T_{m,J}T_{m,J'}=0. If distinct masks overlap, both ordered products vanish; disjoint gives exact merged mask and relative coefficient product. Each coefficient parity is number of odd external labels mod2, so combined-even source-marked operators commute (actual projected CAR, η signs included), as do pointwise regular R in that algebra. Hence
+
+  1+T_m(η)=(1+T_{m,0})(1+η1T_{m,1}+η2T_{m,2}+η1η2T_{m,12})
+           =(1+T_{m,0}) exp(η1T_{m,1}+η2T_{m,2}+η1η2T_{m,12}).
+
+No inverse of unmarked factor. Second equality exact square-zero same-mask transitions. Empty bank unit. Reorder all combined-even factors and use exp addition, define
+
+  C1=R1+Σ_m T_{m,1}, C2=R2+Σ_m T_{m,2}, C12=R12+Σ_m T_{m,12},
+  ξ0=exp(R0) Π_m(1+T_{m,0}) ηempty.
+
+Actual whole marked partial state = exp(η1 C1+η2 C2+η1η2 C12) ξ0. Its η1η2 coefficient exactly (C12−C1C2) ξ0 because η2 crosses odd C1 and C2C1=−C1C2 (projected relative algebra including mask-overlap zero). This **derives** native actualPairLists/actualPairBras read; not an assumed product of independently valued C1/C2. Physical convention converts whole coefficient by ε2 once as appropriate; original ScheduleReflection(14) A_i=iH_i physical i² included once, align actualPairRead sign with fixed convention. No i on both C and extraction. If raw new births not yet relative array, first apply original true three-list measured transfer and connected grouping; formula is at retained physical state with complete marked relative arrays.
+
+Source-free scalar factors in ξ0 actual original own compensated density at s (or normalize by integrated d_s once). Final bra V_D=filled-plus physical V summed over masks assigned union D(U), all compatibility. Prior unmarked K choices conflicting with marked X excluded automatically by transition, including same-mask replacement. Unmarked partial packing itself real Packed, not result of dividing final coverage. Formula simultaneously all xy midpoint pair labels on same unmarked history. Comparison start uses literal marked arrays on SAME unmarked run, same finite mask roster zero if absent. Actual Products(6),(9),(10) aggregate discrepancy charges via actual projected operator norm and maskMove_sub, actual sup state norm and final coverage price. No independence or extra mask factor.
+
+Same argument max-three actual labels for fixed-probe h, square-zero per label and exact U10 graded three-mark signs. For all odd labels, source-left coefficient is C123+C12C3−C13C2+C1C23−C1C2C3. Actual probe-shell-center has its own true parity, use general formula from U10. No native replay. This is the direct actual physical numerical marked K/regular bank→StartPair identity; genuine generated numeric arrays and uniform majorants remain named, not solved solely by this finite identity.
+U10 NARROW ACCEPT with explicit premise: actual R_J is a pointwise fixed held-w relative multiplier, independent of current partial coverage mask (its genuine regular good predicate is determined by physical U, not artificially recomputed from mask). Thus commutation with mask moves is legitimate. This is literal original regular log. No inferred numeric closure.
+Scalar ledger precision: original ScheduleReflection f_s=e^{-u_s} H_s where H_s carries the previously extracted total constant e^{u_s}. The actual effective-stage R_s, K_s plus clipped action and stationary graph are the already COMPENSATED f_s construction; do NOT insert another -u_s into x on that compensated representation. If using unremoved H_s expression, remove e^{u_s} first. Thus Packed.x scalar norm uses actual bounded fixed-s residual/clip rows from ScheduleReflection around (10),(11), not the possibly huge total microscopic extracted u_s. Final normalized low ξ0/d_s uses positive integrated d_s=e^{-u_s} Z once. If StartPair instead retains unnormalized ξ0 and applies 1/d_s at common bra, same identity once. This avoids both double removal and fictitious uniform bound for raw u_s.
+
+## Concrete h-weight/native phase leaf continuation
+
+The output GraphExt of actualCompleteWeightedPhysicalPathSource has h^d times physical coefficient in d-slot target; actual relative multiplier on physical ket must evaluate at weight 1. Instead of a separate exterior map proof define directly
+~~~lean
+def actualWeightedRelativeMatrix (P:Op n)(K:OldRelativeExt n)(h:ℝ):OldBitMat n :=
+  ∑ s:Finset (Slot n⊕Slot n),
+    (((h:ℂ) ^ s.card)⁻¹ * actualOutputCoefficient s K) • actualRelativeWord P s
+~~~
+If K is original unweighted coefficient use h=1. Actual generator uses physical h>0 and graph h² as proved. For h≥1, ‖((h:ℂ)^d)⁻¹‖=h^{-d}≤1, so norm bound by actualExteriorL1 K follows from the true projected CAR word cap. This is exact weight *removal*, not added path factor or extra output count. Native strict matrix proof can leverage Mathlib declarations verified in hot oleans: NormedSpace.exp_mem_unitary_of_mem_skewAdjoint, CStarRing.norm_of_mem_unitary, CStarRing.norm_mem_unitary_mul, CStarRing.norm_star_mul_self; rank-one E0 diagonal with one 1. Thus actualReferenceK skew from star (B−B†) and scalar real, exp unitary, actualReferenceKet norm=‖E0‖=1. The physical Ω+ bra uses phase-correct U_+† and empty entry as defined, bounded by opnorm. No global unitary reconstruction needed. Actual Mat norm L2OpNorm; no sup-entry norm substitution. No native replay.

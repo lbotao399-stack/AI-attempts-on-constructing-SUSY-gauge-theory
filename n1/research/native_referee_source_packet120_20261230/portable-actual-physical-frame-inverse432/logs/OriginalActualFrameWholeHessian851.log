@@ -1,0 +1,8 @@
+'XuGap.ActualFramePhysicalPair851.physicalFrameObjectiveRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.physicalFrameGradientExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.physicalFrameHessianExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.flatPairGlobalSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualScaledFrameHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFramePhysicalPair851.actualProjectedFrameCompletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

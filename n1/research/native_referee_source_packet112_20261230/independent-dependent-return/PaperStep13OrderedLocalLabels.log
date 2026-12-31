@@ -1,0 +1,4 @@
+'Paper.Step13OrderedLocalLabels.rectangular_row_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13OrderedLocalLabels.rectangular_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13OrderedLocalLabels.ordered_word_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13OrderedLocalLabels.ordered_word_row_price' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ActualU08RosterHeightCap432.actualResidualKMinusMassCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualResidualSelectedLowReplacementCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

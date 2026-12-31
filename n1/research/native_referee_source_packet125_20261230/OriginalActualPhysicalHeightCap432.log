@@ -1,0 +1,5 @@
+'OriginalActualPairedGram432.actualModeRepresentativeCoeff_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalModeCoeffNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalGroupedHeightCap' depends on axioms: [propext, Classical.choice, Quot.sound]

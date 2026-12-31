@@ -1,0 +1,4 @@
+'XuGap.ActualRepairClippedField851.anglePathOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairClippedField851.compactClipSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairClippedField851.clippedFieldRelative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairClippedField851.clippedFieldUnchanged' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'XuGap.OriginalActualHeldMixedBell432.blockSum_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBell432.blockSum_cons_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBell432.blockSum_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBell432.blockTerm_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBell432.blockSum_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldMixedBell432.actual_mixed_score_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

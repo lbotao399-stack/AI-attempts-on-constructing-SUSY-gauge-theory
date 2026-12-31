@@ -1,0 +1,3 @@
+PASS 16 exact hard-two flat constrained Fourier modes, genuine covariance sum-zero
+C= Matrix([[4231/10752, -555/3584, -555/3584, -901/10752], [-555/3584, 4231/10752, -901/10752, -555/3584], [-555/3584, -901/10752, 4231/10752, -555/3584], [-901/10752, -555/3584, -555/3584, 4231/10752]])
+intrinsic cubic coefficient = -14495/5376 = -2.69624255952

@@ -1,0 +1,243 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact component b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curvature 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    },
+    "exact Repair1 0c74eb20": {
+      "manifest_sha256": "0c74eb20b13fa08db0545f7062ac5f67dc954df89b18a4ec39c91905ff25c4e6",
+      "environment": "REFERENCE_BUNDLE"
+    },
+    "exact Repair1 Borel 98f3319b": {
+      "manifest_sha256": "98f3319bb97e3c76ba2c5e1429fededbb12d863e06f982dd56b6a9298f4f6519",
+      "environment": "BOREL_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualRepairScheduleMeasurable851",
+    "OriginalActualRepairNetGenerator851",
+    "OriginalActualCountableSandwichSigned851",
+    "OriginalActualRepairColorWord851",
+    "OriginalActualRepairColorLeading851",
+    "OriginalActualRepairColorGapList851",
+    "OriginalActualPredictorBranchChord851",
+    "OriginalActualPredictorTrueMean851",
+    "OriginalActualRepairColorReverse851",
+    "OriginalActualRepairColorInterior851",
+    "OriginalActualRepairColorGapIdentity851",
+    "OriginalActualFrameHessianPrice851"
+  ],
+  "all_sources": {
+    "OriginalActualRepairScheduleMeasurable851": {
+      "source": "OriginalActualRepairScheduleMeasurable851.lean",
+      "sha256": "d45cb01465cd7da6fccc244db98d5bf7a5dc8d4cc8877728a6f8d3c4ffe15a8e",
+      "log": "logs/OriginalActualRepairScheduleMeasurable851.log",
+      "log_sha256": "5e45946afabe504e8a8a69da27448f183c01ab106634035c0bf523fbc0833c89",
+      "imports": [
+        "OriginalActualRepairReferenceMeasurable851",
+        "OriginalActualRepairFramedReference851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "d689738a972f978e6c8dfba22d3ed47272f18b5fc4d5165d75402c29fd972255",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairNetGenerator851": {
+      "source": "OriginalActualRepairNetGenerator851.lean",
+      "sha256": "c78c52f7ce8383135a3b0b18641d40d92aad52cbb49effed98bb9f27b0a08c9b",
+      "log": "logs/OriginalActualRepairNetGenerator851.log",
+      "log_sha256": "d75d8e204938692a8682ae54056807053e2d73377ad96b00c773922d4ccfb04b",
+      "imports": [
+        "OriginalActualRepairLocalNet851",
+        "OriginalActualRepairReferenceGenerated851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "ee6d50982852406017df8772cb6075afdebe1d37db1cbe5c3ab3757f0245611d",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualCountableSandwichSigned851": {
+      "source": "OriginalActualCountableSandwichSigned851.lean",
+      "sha256": "f97757df45a2eab8550cae2832903d13c507abf372ad24e2e3aff085bd7f88fa",
+      "log": "logs/OriginalActualCountableSandwichSigned851.log",
+      "log_sha256": "6231979083a9afc2700460bf48ce6274db8f765e98c873ec26da44b64a6ce71e",
+      "imports": [
+        "OriginalActualCountableSandwichPath851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "b9630a98d1dc330fe0f5a4fd7b6bc33b526adccc2c625d175f4846e86279ff40",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorWord851": {
+      "source": "OriginalActualRepairColorWord851.lean",
+      "sha256": "8691a2bd79477e85b5e319d6467bfd4499288f3cc997babe40bb21f158f0e6d1",
+      "log": "logs/OriginalActualRepairColorWord851.log",
+      "log_sha256": "41846ac5c58c15aa62d96a4acd9b4a2454f3a8df7ccc3ba62cf502ca9f499f7b",
+      "imports": [
+        "Mathlib.Data.List.Basic",
+        "Mathlib.Algebra.BigOperators.Group.List.Basic",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "885ec65b067fec56ed03297e917fc9a00e177ae349077a0b410669b50ada5de1",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorLeading851": {
+      "source": "OriginalActualRepairColorLeading851.lean",
+      "sha256": "39dd7da435a6379d7299e10f76a17f7097351a75de9167dde477126d01fc2967",
+      "log": "logs/OriginalActualRepairColorLeading851.log",
+      "log_sha256": "f80dec6cf6f5c11c499c1ce3cb11b5d1dba4f470e060e67584cf34f591b86074",
+      "imports": [
+        "OriginalActualRepairColorWord851",
+        "Mathlib.Algebra.BigOperators.Ring.List",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "0e47c14859595fc321961f294c7412bf7695f16ae12fc7634440b782e966cb88",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorGapList851": {
+      "source": "OriginalActualRepairColorGapList851.lean",
+      "sha256": "8b22ee805996b95c7149d59e35e7384a7ad15bc084912eb6d8dbd96e1f7720ec",
+      "log": "logs/OriginalActualRepairColorGapList851.log",
+      "log_sha256": "cdd7d2c4e7ddb26678abcfc1bd4d65684d09c886ce00183836102ea30d424fc1",
+      "imports": [
+        "OriginalActualRepairColorWord851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "50ce9a20dd486a7f61bce844028fc4bc2c3e7e14b16e071d633f0dfc5f73d5a1",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualPredictorTrueMean851": {
+      "source": "OriginalActualPredictorTrueMean851.lean",
+      "sha256": "a7552d7d9a79958302c90d21c3be8f776dd74e4a108216eefcec0dfaaaa6bfb5",
+      "log": "logs/OriginalActualPredictorTrueMean851.log",
+      "log_sha256": "b7ec3e555843895da7c169ec3407038ec21c29dce5ec8827bfdece0286ea2fc4",
+      "imports": [
+        "OriginalActualRepairCompactAngle851",
+        "OriginalActualNativeQuaternionChord851",
+        "OriginalActualPredictorBranchChord851",
+        "OriginalActualRepairClippedField851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "628200d5e97387ad68c34e01b5c8f7346139a14dde2f6e60560fce23c52d91bc",
+      "author_exit": 0,
+      "reports": 7,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorReverse851": {
+      "source": "OriginalActualRepairColorReverse851.lean",
+      "sha256": "7371d46c0fd7ffe58d1adf93224d644b90bbbcdc8059b4b19df57c77c71bf5e0",
+      "log": "logs/OriginalActualRepairColorReverse851.log",
+      "log_sha256": "155f6a6a1a435ecd38e197033ea27b68288b6710b966a65c161d3443cf0c6b81",
+      "imports": [
+        "OriginalActualRepairColorGapList851",
+        "Mathlib.Data.List.Chain",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "c659815a030088555b5d3bc48d28d037b046e610e0193c2d98a91adde03c4ac7",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorInterior851": {
+      "source": "OriginalActualRepairColorInterior851.lean",
+      "sha256": "f5f3278bb2ab2d79760227b6525fa8c58580e5cfcce27207adf144f894729eb2",
+      "log": "logs/OriginalActualRepairColorInterior851.log",
+      "log_sha256": "02d0e02ba54c1fd63f0415a1792e914a28a3bc057079cb2b7804e118dd404873",
+      "imports": [
+        "OriginalActualRepairColorGapList851",
+        "OriginalActualRepairColorLeading851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "fd887b97c5eb59f8d7dfa2ee9f312beef71f88ce839bdeab19d5d55f6cdd8a6c",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualRepairColorGapIdentity851": {
+      "source": "OriginalActualRepairColorGapIdentity851.lean",
+      "sha256": "4ab146f0a7f9cab3a08b6dacc1773826d83ee57719b77c17422fc8c55475bbd0",
+      "log": "logs/OriginalActualRepairColorGapIdentity851.log",
+      "log_sha256": "5805f86205c638d5586223a29cd8f195310de269fdbc091dac2c1db8025b0042",
+      "imports": [
+        "OriginalActualRepairColorInterior851",
+        "OriginalActualRepairColorReverse851",
+        "Mathlib.Algebra.BigOperators.Ring.List",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "30796e9e09a27614f045ca7aad5b827895b24446fa0ff84dfe1ccb6591f776a4",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualFrameHessianPrice851": {
+      "source": "OriginalActualFrameHessianPrice851.lean",
+      "sha256": "57fa5c087acf54881e8edbc0ca2589aed69bb979f0694a33460e12ada9e2e371",
+      "log": "logs/OriginalActualFrameHessianPrice851.log",
+      "log_sha256": "4033bdb7306aada99c61fc4531ed99fab0b41743799249f64b9b65e55de4d032",
+      "imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "object_sha256": "1561f4709f2ef92e3dc65ff50608e7448a0dc8510575fb955385aedc2db7e5ea",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New original native actual Repair1/selected physical predictor and complete countable path coefficient proof, strict compiled exact source. No formal all-history grade."
+    },
+    "OriginalActualPredictorBranchChord851": {
+      "source": "OriginalActualPredictorBranchChord851.lean",
+      "sha256": "8ae2181b5a9e27c78867f1b7a47b548179a5bd0d4e91c5d99a445b81f75e4677",
+      "log": "logs/OriginalActualPredictorBranchChord851.log",
+      "log_sha256": "d2a06da99464d3156850e44c01dcf0964e165dc289bdccdbccbbe7483a466926",
+      "imports": [
+        "OriginalActualNativeSelectorCut851",
+        "Mathlib.Analysis.Normed.Group.Basic",
+        "Mathlib.Analysis.Normed.Module.Basic"
+      ],
+      "object_sha256": "026e6f7a8db42c6f5eb87a26fd9d1422762e1baa2487cec6b08a2fa802d81eee",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "Historical exact strict native predictor branch chord proof v98. Included only to fill recursive portable topology; no new theorem count."
+    }
+  }
+}

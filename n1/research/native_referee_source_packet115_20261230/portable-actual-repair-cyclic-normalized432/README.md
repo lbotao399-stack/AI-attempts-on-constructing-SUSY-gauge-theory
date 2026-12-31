@@ -1,0 +1,5 @@
+# Actual original normalized cyclic insertion law and arbitrary separated runs
+
+Four new strict Lean4.32 roots, 21 standard author axiom reports. Exact actual cyclic recursive weight (proper two-letter weight 2), rotation from positional deletion, bad seam and bad head zero. Both endpoint forbidden-color corrections and middle term lead to direct second Eq(118.3) for every nonempty open word. Exact full finite color arrays with Fin positional insertion equivalence give positive original normalizers and normalized open gap independence and cyclic-to-open marginal. True finite Fubini through actual unobserved color, normalized mass one; dependent arbitrary finite cut tree generates full products of separated-run tests. Cyclic cut at the genuine unobserved position uses same law. No uniform proper-color law assumption, no interacting weight factorization. Physical instruction record symmetry/min-priority selection and actual repair window geometry separate.
+
+All exact source/log/object hash receipts (no object files), strict --trust=0 -DwarningAsError=true; independent peer first three accepted, fourth requested. No grade claim.

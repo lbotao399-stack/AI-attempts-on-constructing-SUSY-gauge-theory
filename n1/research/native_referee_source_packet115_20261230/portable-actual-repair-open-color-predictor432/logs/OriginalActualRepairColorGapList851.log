@@ -1,0 +1,4 @@
+'XuGap.ActualRepairColorWord851.deletionsAppend' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.BwholeRec' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.duplicateBoundaryLeft' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.properInteriorGap' depends on axioms: [propext, Quot.sound]

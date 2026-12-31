@@ -1,0 +1,5 @@
+rank 1 nullspace [Matrix([
+[1],
+[0]])]
+example ((0, 0, 0, 0, 1, 0, 0), [0, 2*I])
+PASS each lower trace-merger contribution is the literal gamma-traceless J direction.

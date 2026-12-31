@@ -1,0 +1,12 @@
+'XuGap.ActualRepairScheduleMeasurable851.repairedReferenceMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairScheduleMeasurable851.scheduleFramesMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairScheduleMeasurable851.generatedReferenceMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairScheduleMeasurable851.gaugeFrameJointMeasurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -25032,3 +25032,59 @@ construction leaves still have to hold on compatible data.
 [Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4c523d728f443c6dbb6e438d39e7cafeb949d722/n1/research/mass_gap_d01_ordered_mass_comparison_20261230/replay.md) passed for 512 named local declarations,
 including 370 theorems, with the standard axioms. Independent scientific
 review remains open. No change of grade or claim of existence of a lattice limit.
+
+## 2026-12-30 UTC · #305 and #1686 · Ordered fields in the paired Wilson comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[Task #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · `overlap-adjoint-20261205` ·
+XuGap U1.U05, ordered reflection.
+[Proof at `cf6efd992`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/README.md)
+in `n1/research/mass_gap_u05_paired_words_20261230`.
+
+The [finite theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/Result.lean)
+gives a positive semidefinite matrix of reflected paired readings,
+including for odd words, with the two cuts, all spin seams and the
+original SU(2) collar. For ordered smeared fields the
+[coefficient conditions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/PhysicalHeat.lean)
+give one cutoff threshold for all nonnegative comparison couplings
+and heat times and all real comparison masses. The site shift is
+half a lattice spacing. The proof treats the contacts within each
+factor and the shift of the scalar subtraction separately.
+
+The [transfer](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/MeanCriterion.lean)
+to `LatticeDag.Ordered.ReflectionPositiveO` still needs the
+physical diagonal and the integrated comparison on the scale of the
+original denominator, or the [history estimates](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/comparison.md).
+[Kernel replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/cf6efd992e2359cfacaa5e1f30ec09fb3e99fea3/n1/research/mass_gap_u05_paired_words_20261230/replay.md)
+accepted 1,001 local roots in 222 modules. Forty altered audit
+records and one object mismatch were detected. The physical
+comparison remains open. No status or score change is requested.
+
+## 2026-12-31 08:58 UTC · One clipped field in both overlap Gram calculations
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · adjoint overlap C16/C17/C18 and C14.2 source input.
+[Input be0a820e92](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/be0a820e926e307720f61c164ce2765f77c87081) and
+[proof e9e756788b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/README.md).
+
+A [second auxiliary construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/reference.md)
+uses the clipped raw array for every compatible reference argument.
+It keeps the independently repaired projection in the incoming
+particles and holes. Both Gram tests now sort paths on a single
+field. I [recomputed the signed change](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/assembly.md)
+with the old vacuum term allowed to vanish, including deleted
+tests, and followed it through the [fits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/feedback.md),
+[marked inverse and collisions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/columns.md).
+The [full paired-line scalar](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/normalization.md)
+permits one physical selection for all exact regroupings with
+common data and the stated bounds.
+
+The [source check](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/sources.py) resolved 139 references
+and the [geometry test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/check.py) checked the signed
+root paths and every plaquette on a rational four-torus.
+[Top pairing and Wick](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/wick.py) agreed on 4,369
+ordinary and 576 marked words. All 19 nonzero marked answers
+at a vanishing vacuum image detect the wrong incoming projection.
+These are finite tests. Independent analytic review of this
+alternative and downstream positive-mass checks remain separate.
+No ledger change or formal chronological proof is claimed.

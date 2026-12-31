@@ -1,0 +1,4 @@
+'XuGap.ActualRepairPriorityLaw851.actualTwoPriorityTieNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.actualAllPriorityTiesNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.chosenMinSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairPriorityLaw851.chosenMinMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]

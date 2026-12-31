@@ -1,0 +1,6 @@
+'OriginalActualPairedGram432.actualPhysicalLabelD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalLabelD_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalSelectedMinor_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualPairedGram432.actualPhysicalGroupedMinorBound' depends on axioms: [propext, Classical.choice, Quot.sound]

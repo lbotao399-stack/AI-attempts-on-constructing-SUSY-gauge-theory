@@ -1,0 +1,6 @@
+'Step17Source.Occupied.HardTwo.actualClipAsinFactor_sin_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualClipVector_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualProtectedRelativeLog3_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHeldNativeField_log_at' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,90 @@
+[
+  'plus',
+  'F opposite',
+  { variables: 24, rank: 24, nullity: 0, nonzeroMinor: 44 }
+]
+[
+  'plus',
+  'F same',
+  { variables: 24, rank: 23, nullity: 1, nonzeroMinor: 83 }
+]
+[
+  'plus',
+  'dF opposite',
+  { variables: 96, rank: 94, nullity: 2, nonzeroMinor: 47 }
+]
+[
+  'plus',
+  'dF same',
+  { variables: 96, rank: 96, nullity: 0, nonzeroMinor: 62 }
+]
+[
+  'plus',
+  'wedge3 opposite',
+  { variables: 16, rank: 15, nullity: 1, nonzeroMinor: 70 }
+]
+[
+  'plus',
+  'triple all same',
+  { variables: 8, rank: 8, nullity: 0, nonzeroMinor: 66 }
+]
+[
+  'plus',
+  'triple one same two opposite',
+  { variables: 12, rank: 12, nullity: 0, nonzeroMinor: 19 }
+]
+[
+  'plus',
+  'triple all opposite',
+  { variables: 8, rank: 8, nullity: 0, nonzeroMinor: 66 }
+]
+[
+  'plus',
+  'triple two same one opposite',
+  { variables: 12, rank: 12, nullity: 0, nonzeroMinor: 19 }
+]
+[
+  'minus',
+  'F opposite',
+  { variables: 24, rank: 24, nullity: 0, nonzeroMinor: 44 }
+]
+[
+  'minus',
+  'F same',
+  { variables: 24, rank: 23, nullity: 1, nonzeroMinor: 83 }
+]
+[
+  'minus',
+  'dF opposite',
+  { variables: 96, rank: 94, nullity: 2, nonzeroMinor: 54 }
+]
+[
+  'minus',
+  'dF same',
+  { variables: 96, rank: 96, nullity: 0, nonzeroMinor: 39 }
+]
+[
+  'minus',
+  'wedge3 opposite',
+  { variables: 16, rank: 15, nullity: 1, nonzeroMinor: 70 }
+]
+[
+  'minus',
+  'triple all same',
+  { variables: 8, rank: 8, nullity: 0, nonzeroMinor: 66 }
+]
+[
+  'minus',
+  'triple one same two opposite',
+  { variables: 12, rank: 12, nullity: 0, nonzeroMinor: 82 }
+]
+[
+  'minus',
+  'triple all opposite',
+  { variables: 8, rank: 8, nullity: 0, nonzeroMinor: 66 }
+]
+[
+  'minus',
+  'triple two same one opposite',
+  { variables: 12, rank: 12, nullity: 0, nonzeroMinor: 82 }
+]

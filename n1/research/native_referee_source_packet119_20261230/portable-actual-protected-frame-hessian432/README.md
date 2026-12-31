@@ -1,0 +1,7 @@
+# Actual original protected frame compact minimizer, quaternion center, and Hessian
+
+Seven new strict Lean4.32 sources with 26 standard author axiom reports, source-only portable delta to the exact 218-module earlier chain. The actual finite global pair objective has a compact minimum, root-fixing by common gauge leaves it invariant. Weak pair transport yields a true averaged cluster root and actual frozen normalized-row minimum yields a pointwise cluster, not an L2-to-L∞ assertion.
+
+Actual SU(2) quaternion left multiplication maps the normalized site mean to a real scalar and the three imaginary coordinates sum to zero exactly. Explicit real coordinate sqrt chart has exact first and second derivatives and quantitative errors on the true positive branch. The separate projected pair Hessian uses the actual mean-zero projector with row/column cap two, literal endpoint incidence and per-pair error price; its completed Hessian has positive floor, and inverse of the SAME matrix has row and column cap (2−8C)^−1 by the actual induced infinity norm geometric series. The per-pair Hessian perturbation on the protected chart is supplied mathematically, not fully connected to the native pair error in this bundle.
+
+Author normal trust and warnings-as-errors, clean logs and exact source/object/log hashes. First four and scalar chart already independently U10 static accepted; final center/inverse peers requested. No native entire history, no frozen gate or score change. Source provenance actual original protected frame, not altered manuscript law.

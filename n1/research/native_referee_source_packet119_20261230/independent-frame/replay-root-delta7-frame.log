@@ -1,0 +1,8 @@
+Verified exact all source bundles and topology, total 225 modules.
+PASS OriginalActualFrameClusterPrice851
+PASS OriginalActualFrameSupCluster851
+PASS OriginalActualFrameMinimumExistence851
+PASS OriginalActualFrameProjectedHessian851
+PASS OriginalActualFrameQuaternionCenter851
+PASS OriginalActualFrameSqrtChart851
+PASS OriginalActualFrameInverse851

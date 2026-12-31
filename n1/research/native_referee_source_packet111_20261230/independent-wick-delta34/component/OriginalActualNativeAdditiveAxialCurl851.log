@@ -1,0 +1,7 @@
+'XuGap.ActualNativeAdditiveAxialCurl851.advance_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdditiveAxialCurl851.pathEnd_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdditiveAxialCurl851.pathEnd_append' depends on axioms: [propext]
+'XuGap.ActualNativeAdditiveAxialCurl851.pathSum_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdditiveAxialCurl851.pathStokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdditiveAxialCurl851.axialRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeAdditiveAxialCurl851.pathSum_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]

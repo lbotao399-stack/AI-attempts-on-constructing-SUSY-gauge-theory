@@ -1,0 +1,7 @@
+# Referee source packet 148 — quantitative first mixed-grid occupied cap
+
+- Actual first mixed-grid occupied components, generated regular/forced low-jet and cap source at zero trial wave. D01 and Cold2 independently narrow accepted exact physical fine Gaussian/coarse two-link field, old mid transfer and support lifting, single gauge measure, seed and connected component estimates. The first unprofiled order-g² contractions have gauge-degree zero (without S_y), so the first regular cap is o(w/L); the forced price is exp(-c S_y²). These are actual unmarked first-output source estimates, not a theorem for fully fitted wave or marked local observables.
+- Separate exact convolution-cutoff option allowed by the existing target's cutoff definition, with one fine bare Wilson measure, fixed slope absorbed in common auxiliary beta, scalar constants restored once. Independently reviewed; the earlier plateau weak Witten branch is not transferred or imported here. This is a concrete regulator option, not a silent target or trajectory change.
+- Exact original root-fixed tree-slice stationary inverse Fourier row/path source with a translation-invariant fixed template for coefficient determination, preserving actual physical tree-tag law. The original stationary graph derivative and full selected all-history source remain separate.
+
+No score change.

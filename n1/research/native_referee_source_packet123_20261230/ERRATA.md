@@ -1,0 +1,5 @@
+# Errata for the original three-current/W source notes
+
+2026-12-30: the weighted normal degree-zero field coefficient and the ordinary plateau action differ by half the derivative of the normal-linear coefficient. See the [precise normal-versus-plateau correction](../referee_source_errata_20261230/U12-original-three-current-normal-vs-plateau-derivative-erratum-dec30.md). The archived exact tensor scripts and their receipts are retained unchanged; the correction is to the interpretation of their input coefficients and the formulas written in physical notation. No score or measured coefficient is asserted.
+
+2026-12-30: literal original C_old is opposite the C used by the archived symbolic recoupling scripts. [Seven exact literal-C replays and erratum](../referee_source_errata_20261230/old_C_recoupling/README.md) show the physical final tensor coefficients, trace rows, plateau correction, and collinear results are unchanged. **The displayed transverse dual-basis conversion alone changes diag(−i,+i) to diag(+i,−i) for each chirality.** Historical scripts/logs retained; use corrected basis in new work. No numerical Ward value or score change.

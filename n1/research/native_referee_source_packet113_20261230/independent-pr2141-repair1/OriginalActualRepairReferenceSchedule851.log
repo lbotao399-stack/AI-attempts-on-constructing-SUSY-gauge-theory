@@ -1,0 +1,3 @@
+'XuGap.ActualRepairReferenceSchedule851.firstFitGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.lowerLinkUnchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.scheduleFitThrough' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'OriginalQuarter.physical_section_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.physicalNullCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.physicalNullCoordinates_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]

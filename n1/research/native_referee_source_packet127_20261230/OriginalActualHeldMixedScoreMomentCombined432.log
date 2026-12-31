@@ -1,0 +1,18 @@
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.blockTerm_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.blockSum_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.protectedMixed_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.protectedMixed_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.actual_mixed_score_supplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldMixedScoreMomentCombined432.actual_selected_marginal_mixed_score_LTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

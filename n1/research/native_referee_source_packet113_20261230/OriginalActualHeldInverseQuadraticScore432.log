@@ -1,0 +1,12 @@
+'XuGap.OriginalActualHeldInverseQuadraticScore432.matrix_mul_curve_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldInverseQuadraticScore432.actual_inverse_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldInverseQuadraticScore432.qform_curve_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldInverseQuadraticScore432.actual_held_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

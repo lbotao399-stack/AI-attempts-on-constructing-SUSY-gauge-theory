@@ -1,0 +1,2 @@
+'OriginalQuarter.centered_word_zero_of_subwords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.raw_word_zero_of_centered_subwords' depends on axioms: [propext, Classical.choice, Quot.sound]

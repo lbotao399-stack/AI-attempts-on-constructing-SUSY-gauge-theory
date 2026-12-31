@@ -1,0 +1,263 @@
+{
+  "FirstPeriod.all_cutoffs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.anchor_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.anchor_eventual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.anchor_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.anchor_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.bounded_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_formulas": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.change_twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.choose_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.enough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.existence_of_massless_averaged_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.existence_of_massless_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.existence_of_open_averaged_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.existence_of_open_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.final_of_massless_averaged_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.final_of_massless_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.final_of_open_averaged_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.final_of_open_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.high_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.magnetic_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.model_facts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.move_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.noncollapse_of_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.noncollapse_of_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.norm_pos_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.norm_pos_P": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.of_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.original_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.original_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.original_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.point_of_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.priced_of_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.push_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.six_of_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.strict_period": [],
+  "FirstPeriod.surcharge_breaks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.surcharge_kept": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.surcharge_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.surcharge_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.surcharge_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.survives_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.volume_ge_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.volume_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FirstPeriod.volume_pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

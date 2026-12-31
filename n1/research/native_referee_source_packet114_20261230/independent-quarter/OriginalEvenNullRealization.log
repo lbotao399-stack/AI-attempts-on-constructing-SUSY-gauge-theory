@@ -1,0 +1,3 @@
+'OriginalQuarter.odd_irrep_dimension_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.pair_coordinates_of_even_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.odd_null_action_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

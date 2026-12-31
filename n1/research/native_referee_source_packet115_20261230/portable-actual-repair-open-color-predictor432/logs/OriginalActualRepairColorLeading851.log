@@ -1,0 +1,2 @@
+'XuGap.ActualRepairColorWord851.leadRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualLeadingDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]

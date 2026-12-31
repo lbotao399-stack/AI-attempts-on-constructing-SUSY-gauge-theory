@@ -1,0 +1,5 @@
+'XuGap.ActualNativeSignedPathStokes948.signed_step_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedPathStokes948.elementary_signed_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignedPathStokes948.signedStokesChord' depends on axioms: [propext, Classical.choice, Quot.sound]

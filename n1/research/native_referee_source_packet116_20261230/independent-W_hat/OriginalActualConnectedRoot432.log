@@ -1,0 +1,6 @@
+'OriginalActualConnectedRoot432.opRow_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedRoot432.vertexOpen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedRoot432.contraction_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedRoot432.vertexClosed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedRoot432.attachRoot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualConnectedRoot432.actualConnectedRoot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

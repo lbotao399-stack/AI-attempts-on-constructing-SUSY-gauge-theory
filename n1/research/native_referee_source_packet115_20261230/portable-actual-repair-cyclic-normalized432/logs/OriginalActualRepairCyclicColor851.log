@@ -1,0 +1,5 @@
+'XuGap.ActualRepairColorWord851.cyclicProperRotate' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.Cbase' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.CwholeRec' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairColorWord851.Crotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.CduplicateSeam' depends on axioms: [propext, Classical.choice, Quot.sound]

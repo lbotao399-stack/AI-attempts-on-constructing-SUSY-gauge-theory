@@ -1,0 +1,7 @@
+'XuGap.OriginalAveragedColumnAlgebra851.actualTwoStartA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualTwoStartZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualTwoStartQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualTwoStartShortReadings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalAveragedColumnAlgebra851.actualTwoStartV' depends on axioms: [propext, Classical.choice, Quot.sound]

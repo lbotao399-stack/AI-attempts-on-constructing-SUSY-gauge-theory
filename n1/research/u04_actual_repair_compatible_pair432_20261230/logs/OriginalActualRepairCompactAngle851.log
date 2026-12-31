@@ -1,0 +1,4 @@
+'XuGap.ActualRepairCompactAngle851.quatUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompactAngle851.angleQuatNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompactAngle851.anglePath_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompactAngle851.compactClipCap' depends on axioms: [propext, Classical.choice, Quot.sound]

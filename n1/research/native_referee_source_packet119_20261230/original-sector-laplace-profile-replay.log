@@ -1,0 +1,8 @@
+'OriginalQuarter.rtProfile_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.rtProfile_zeroMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.scaleRT_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.scaleRT_zeroMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.physical_laplace_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.scaleRT_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.exact_sector_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.exact_sector_profile_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

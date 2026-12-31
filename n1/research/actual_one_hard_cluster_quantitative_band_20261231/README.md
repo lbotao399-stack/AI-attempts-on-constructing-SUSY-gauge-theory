@@ -1,0 +1,6 @@
+# One bounded hard cluster: quantitative low-spectrum band reduction
+
+The compact kinetic Schur chart of the preceding packet has a uniform nonzero finite jet for the one-bounded-hard-cluster, opposite-chirality compact regular quartet class. An actual accretive directional-mass Pfaffian displacement envelope transfers the resulting small-ball gain into the same original joint strong-action and polynomial local-mass tilt. Consequently the earlier fixed-action entropy threshold is reduced by a strictly positive, nonconstructive band in this class, conditional on the explicitly named original physical profile and admission sources. Multiple separated index-protected cores, lower action outside the band, and general near-height/coherent spectrum are not covered. No new score.
+
+- [hard-anchor-Schur-compactness-and-uniform-jet.md](hard-anchor-Schur-compactness-and-uniform-jet.md): U13 independently accepted extended §§5–6 direct sum and one bounded hard cluster uniform finite jet, no multicore.
+- [joint-strong-action-positive-directional-mass-envelope.md](joint-strong-action-positive-directional-mass-envelope.md): D01 and U13 independently accepted actual joint positive-envelope source and scoped single-cluster threshold band, with original joint source hypotheses retained.

@@ -1,0 +1,233 @@
+{
+  "compiler": "Lean 4.32.0",
+  "compiler_githash": "8c9756b28d64dab099da31a4c09229a9e6a2ef35",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "prior_bundles": {
+    "#2078": {
+      "manifest_sha256": "3ed45c6dd9d3e44721da0059db0a2e53a86fc36967326f79cdcd9dc481532d79",
+      "environment": "BASE_BUNDLE"
+    },
+    "#2085": {
+      "manifest_sha256": "653995d8ff951acbe7893bb717f43c499a3e3395092dff05c0595472c49f3e19",
+      "environment": "WINDOW_BUNDLE"
+    },
+    "#2094": {
+      "manifest_sha256": "3dce42b127f25e0cec11bbf2f02a31c37063a263309df52fa579b5e64e3a10b3",
+      "environment": "OWNER_BUNDLE"
+    },
+    "#2104": {
+      "manifest_sha256": "a7a68b20960fcdb21b8c507629a4385328a1cb18e25f878ed8c6da5753271669",
+      "environment": "WICK_BUNDLE"
+    },
+    "#2114": {
+      "manifest_sha256": "0751829914eb0e299b52e9a5804fbdcc28280381c14463a5b013c9467453494c",
+      "environment": "GENERATED_BUNDLE"
+    },
+    "exact component b407cef5": {
+      "manifest_sha256": "b407cef5d8895a89168cfa8802c6149b6ec5c8c0764810edc56eda222ff9aa80",
+      "environment": "COMPONENT_BUNDLE"
+    },
+    "exact curvature 8a7fd416": {
+      "manifest_sha256": "8a7fd4167bd99251a4feccc0a40a3cfe3a512a76be64d796a00ffcb5b9a50a58",
+      "environment": "CURVATURE_BUNDLE"
+    },
+    "exact Repair2 1fd1b82a": {
+      "manifest_sha256": "1fd1b82a72b25705ec7bec5431f30072005b83e7e72a1e507c769baae9b3ad8b",
+      "environment": "REPAIR_BUNDLE"
+    },
+    "exact Repair1 0c74eb20": {
+      "manifest_sha256": "0c74eb20b13fa08db0545f7062ac5f67dc954df89b18a4ec39c91905ff25c4e6",
+      "environment": "REFERENCE_BUNDLE"
+    },
+    "exact Repair1 Borel 98f3319b": {
+      "manifest_sha256": "98f3319bb97e3c76ba2c5e1429fededbb12d863e06f982dd56b6a9298f4f6519",
+      "environment": "BOREL_BUNDLE"
+    },
+    "exact Repair1 Open color d2abfe7a": {
+      "manifest_sha256": "d2abfe7a849e215b2fbac140569ce72d28fb22ce88e7a4a86f1b1ae72f5c40a2",
+      "environment": "OPEN_COLOR_BUNDLE"
+    },
+    "exact Repair1 normalized color 7dde9d5a": {
+      "manifest_sha256": "7dde9d5a328d446257611bed09df4b1be0095159ee829bebd726f1ca6c21779a",
+      "environment": "CYCLIC_BUNDLE"
+    }
+  },
+  "ordered_modules": [
+    "OriginalActualRepairMarkComponents851",
+    "OriginalActualRepairComponentField851",
+    "OriginalActualRepairPriorityLaw851",
+    "OriginalActualRepairPrioritySelection851",
+    "OriginalActualRepairCyclicSymmetry851",
+    "OriginalActualRepairInstructionOrbit851",
+    "OriginalActualRepairInstructionDistinct851",
+    "OriginalActualRepairInstructionOrder851",
+    "OriginalActualRepairTagDraw851",
+    "OriginalActualRepairInstructionRoster851",
+    "OriginalActualRepairFiniteRecordDistinct851"
+  ],
+  "all_sources": {
+    "OriginalActualRepairMarkComponents851": {
+      "source": "OriginalActualRepairMarkComponents851.lean",
+      "sha256": "40bebbfa46641bcb8664645be46ccce8ee89e73a141ab9e6462a9ef5a135b348",
+      "log": "logs/OriginalActualRepairMarkComponents851.log",
+      "log_sha256": "97ad566959e797e3951b335049e6731f86c4a448b5dd0c9d794df76a0bc21e23",
+      "imports": [
+        "OriginalActualRepairCompatiblePair851",
+        "OriginalActualStoredFaceSelectorPrice851",
+        "OriginalActualNativeH2OwnerJoin851",
+        "OriginalActualNativeOwnerFineCount851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "c0b065daae511155a3b64c546364fc45a0fa93ce1c66f401913091e14fe8b851",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairComponentField851": {
+      "source": "OriginalActualRepairComponentField851.lean",
+      "sha256": "ca38cb885808020bf1fc6578987c1d27ee8b40fb814b1d3d2ced6a87957afb59",
+      "log": "logs/OriginalActualRepairComponentField851.log",
+      "log_sha256": "6584486d29700abcbbc00cd394d82f1cf11143998116b17d811f70cbb51f994d",
+      "imports": [
+        "OriginalActualRepairMarkComponents851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "f6f839375bba814f8ba9188a10a861df44bd49da072dd579dfde0612848dd700",
+      "author_exit": 0,
+      "reports": 5,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairPriorityLaw851": {
+      "source": "OriginalActualRepairPriorityLaw851.lean",
+      "sha256": "21efa6eca8086c5c0bf62328769dc1bc95ef95d14e9d406f40904bf977fc8776",
+      "log": "logs/OriginalActualRepairPriorityLaw851.log",
+      "log_sha256": "f4d67469035b531da5b0f2667d082fb272730c3a3851305c39672d7cf5bee3d6",
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+        "Mathlib.Topology.Order.IntermediateValue",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "536b3432bfcb16260e7035a79ae7a50a53a65a65e7eb45d555760f143ba228b5",
+      "author_exit": 0,
+      "reports": 7,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairPrioritySelection851": {
+      "source": "OriginalActualRepairPrioritySelection851.lean",
+      "sha256": "42181c89128f4ba394fdfb6cef3517921fd81ef7ef5dc37462dde83126ebb558",
+      "log": "logs/OriginalActualRepairPrioritySelection851.log",
+      "log_sha256": "6d958a156b2c0dba8e073b6df46c447ca5b712fac7ad63cbc04eff4add273729",
+      "imports": [
+        "OriginalActualRepairPriorityLaw851",
+        "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "3c6cbe361199c136cc960ce70ebf65992977012a499ac8a7293f4f067e5c1415",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairCyclicSymmetry851": {
+      "source": "OriginalActualRepairCyclicSymmetry851.lean",
+      "sha256": "ccb3821aa7e07a850aa6bfb5abce2e524de2a05552160bd7e005f4fed1f99ddb",
+      "log": "logs/OriginalActualRepairCyclicSymmetry851.log",
+      "log_sha256": "02408a51f89f5357f04ea8517e29d2ecd4d37b11fae6933b041c56182df37e5d",
+      "imports": [
+        "OriginalActualRepairColorSeparated851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "e3f37be21b629a039b118e9084ab299d6ec6cfda4bed3dfa8bb7bc665223f1e9",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairInstructionOrbit851": {
+      "source": "OriginalActualRepairInstructionOrbit851.lean",
+      "sha256": "75cc3e99cd292477e2152f184fb32ed2c615787c6ae377d48935adfc78c7d67c",
+      "log": "logs/OriginalActualRepairInstructionOrbit851.log",
+      "log_sha256": "1387c1fe84fa224174da7ca3cf7ca666cf0c56ff837eab929ff01b50932e7f64",
+      "imports": [
+        "OriginalActualNativeFaceSelectorBall851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "861fd804e35e089de950d81104221053fb81726139922bd3b11e9560906c1ef8",
+      "author_exit": 0,
+      "reports": 4,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairInstructionDistinct851": {
+      "source": "OriginalActualRepairInstructionDistinct851.lean",
+      "sha256": "1f92e478f92ff55082edff995a5d6c292906d05f524148ef488cbe1e89d7450d",
+      "log": "logs/OriginalActualRepairInstructionDistinct851.log",
+      "log_sha256": "4cf43cde189f21ac1132553b080f502464733c10fb45400734a3802f0f387ac0",
+      "imports": [
+        "OriginalActualRepairInstructionOrbit851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "340bed7fd689f7adf3b6cdbf40189f9b37f7dc72f7233ab2335c326e2f36d5fc",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairInstructionOrder851": {
+      "source": "OriginalActualRepairInstructionOrder851.lean",
+      "sha256": "6f7ac9a1f6d22dbd6fb26585e2b1825743da4392845056bf350af429321dadd4",
+      "log": "logs/OriginalActualRepairInstructionOrder851.log",
+      "log_sha256": "d8f0fb5f91e12a89a8769ad9dc802a4aac73b04a12a73e6023bf02167f403ec8",
+      "imports": [
+        "OriginalActualRepairInstructionDistinct851",
+        "Mathlib.GroupTheory.OrderOfElement",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "1cf7eaa8ec91571a63f3d011ff317245a381421dd365432faef35a7ff993aed4",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairTagDraw851": {
+      "source": "OriginalActualRepairTagDraw851.lean",
+      "sha256": "c3d6988e4f2d7af0802e256a4a1a18c1e24fcc17d66439982ef15c4158493ebe",
+      "log": "logs/OriginalActualRepairTagDraw851.log",
+      "log_sha256": "b1d2190a6e736f252edb63be0c3bd0ac5298c49b26bdabf032d8d45438040b50",
+      "imports": [
+        "OriginalActualRepairPrioritySelection851",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "5c739a66b4d4e1e87cb8113a62cc4f6af99e55deec9fc086ee645f83d0d7de2f",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairInstructionRoster851": {
+      "source": "OriginalActualRepairInstructionRoster851.lean",
+      "sha256": "d9ce702d6214548e5b27988e6e0d0b7b4f1f1af16941be3ed03dc6aada211c81",
+      "log": "logs/OriginalActualRepairInstructionRoster851.log",
+      "log_sha256": "9e9acc862d151e706f86bdac936528df25453be4dad078cdbd0149bac1ee6b38",
+      "imports": [
+        "OriginalActualRepairInstructionDistinct851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "614514c471d09d61cc6e084abfb25bf94ce3aa519e077b130fe2d51d41a411b6",
+      "author_exit": 0,
+      "reports": 3,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    },
+    "OriginalActualRepairFiniteRecordDistinct851": {
+      "source": "OriginalActualRepairFiniteRecordDistinct851.lean",
+      "sha256": "0c01f438e7dd0afd5fbe37346458f71d116af4eb09e124da5645c23b3e3dc0af",
+      "log": "logs/OriginalActualRepairFiniteRecordDistinct851.log",
+      "log_sha256": "18c4e1308d141ca185f1604015825d1d94051346e1368d53847284e39892e6c9",
+      "imports": [
+        "OriginalActualRepairInstructionRoster851",
+        "OriginalActualRepairInstructionOrder851",
+        "OriginalActualRepairCyclicSymmetry851",
+        "Mathlib.Tactic"
+      ],
+      "object_sha256": "6c92f4d992fda4cd762afadfec1845c33df315dd194b520dd0b72373eaf577c6",
+      "author_exit": 0,
+      "reports": 2,
+      "provenance": "New native original exact Repair1 actual physical component and finite instruction roster generator, strict compiled source. Global interacting all-history source separate."
+    }
+  }
+}

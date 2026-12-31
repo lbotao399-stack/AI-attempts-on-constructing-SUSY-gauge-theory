@@ -1,0 +1,2 @@
+'XuGap.ActualRepairColorWord851.trailingDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairColorWord851.actualOpenGapDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]

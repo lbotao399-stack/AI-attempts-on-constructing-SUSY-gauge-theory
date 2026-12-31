@@ -1,0 +1,12 @@
+'XuGap.ActualRepairPathCompatibility851.actualRouteRelativeChord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairPathCompatibility851.actualPlaquetteTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairPathCompatibility851.actualRepairedPlaquetteCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairPathCompatibility851.actualRepairedStraightCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'XuGap.OriginalActualHeldHaarScore432.haarLog_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualHeldHaarScore432.actual_haar_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldHaarScore432.actual_full_held_score' depends on axioms: [propext, Classical.choice, Quot.sound]

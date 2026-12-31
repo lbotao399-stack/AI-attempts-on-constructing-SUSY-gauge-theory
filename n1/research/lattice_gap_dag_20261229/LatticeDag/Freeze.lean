@@ -113,8 +113,8 @@ elab_rules : command | `(check_frozen $[$n:ident $k:num]*) => liftTermElabM do
     let h := (fingerprint env n).toNat
     if h != k then bad := bad.push s!"  {n} {h}"
   let unused := known.filter fun n => !used.contains n && !isTheorem env n && n != ``LatticeGap.Final
-  -- `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends`, `WardBeside` and `OuterDecay` were; they follow from `WardBesideHalf` and `OuterDecayHalf`, as `DilationFlux` from `DilationFluxHalf`. What the final theorems used of `DilationFluxHalf` follows from `ExpansionBound`, `StressWard` and `LinearDilation`. What the final theorems used of `TotalVariationHalf` follows from `TotalFromCharge`. Their texts stay frozen
-  unless unused == [``OneMap.ReflectedIntegral, ``Decay.DilationFlux, ``NameList.TotalVariationHalf, ``Construct.VariationDescends, ``Ordered.WardBeside, ``Ordered.OuterDecay, ``Decay.DilationFluxHalf] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
+  -- `FreeLimitLevel` was a hypothesis; `SectorFreeLimit` gives what it was used for. `ReflectedIntegral` helps to choose the maps of `Renorm` (`OneMap.null_refl`); it is no hypothesis of the final theorems. `VariationDescends`, `WardBeside` and `OuterDecay` were; they follow from `WardBesideHalf` and `OuterDecayHalf`, as `DilationFlux` from `DilationFluxHalf`. What the final theorems used of `DilationFluxHalf` follows from `ExpansionBound`, `StressWard` and `LinearDilation`. What the final theorems used of `TotalVariationHalf` follows from `TotalFromCharge`. Their texts stay frozen
+  unless unused == [``FieldNodes.FreeLimitLevel, ``OneMap.ReflectedIntegral, ``Decay.DilationFlux, ``NameList.TotalVariationHalf, ``Construct.VariationDescends, ``Ordered.WardBeside, ``Ordered.OuterDecay, ``Decay.DilationFluxHalf] do bad := bad.push s!"in the table, but no hypothesis of a final theorem: {unused}"
   logInfo m!"{tab.length} entries"
   unless bad.isEmpty do throwError "{"\n".intercalate bad.toList}"
 
@@ -208,8 +208,8 @@ check_frozen
   LatticeDag.Energy.OddNames 9394162647370408249
   LatticeGap.Final 14211787169190504812
   LatticeGap.final_of_nodes 16918613510013641647
-  LatticeDag.final_of_leaves 15147365836313440226
-  LatticeDag.final_of_core 17961817485879254945
+  LatticeDag.final_of_leaves 12101782470305940538
+  LatticeDag.final_of_core 16101418509378718436
   LatticeDag.Action.HalfMultiplet 10921935643762135170
   LatticeDag.Decay.DilationFlux 11444727623246782810
   LatticeDag.Decay.SmallCluster 6291194249228393066
@@ -244,10 +244,10 @@ check_frozen
   LatticeDag.Energy.FluxFormulaHalf 2840008884353849024
   LatticeDag.Decay.DilationFluxHalf 18181885533202857566
   LatticeDag.Construct.MirrorList 4841184861627772196
-  LatticeDag.final_of_small 10558862672120329580
+  LatticeDag.final_of_small 12539481522322638013
   LatticeDag.Energy.CouplingShift 15085169622307932650
   LatticeDag.Energy.Lattices 10475094948605131821
   LatticeDag.Energy.PartitionHolomorphic 7327592716643590301
   LatticeDag.Energy.PartitionBound 9033089540372833087
   LatticeDag.Energy.Formulas 5643804498498370556
-  LatticeDag.final_of_lattices 4343346795803750051
+  LatticeDag.final_of_lattices 17388942533521916018

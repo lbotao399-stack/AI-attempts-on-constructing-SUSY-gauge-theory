@@ -1,0 +1,2 @@
+PASS native WvSymbol both spinor kernels (rank1 each), both curvature Bianchi/Maxwell, exact old-time positive-energy chart w=eps*bar(z).
+spatial momenta: [-2*a*c - 2*b*d, -2*a*d + 2*b*c, -a**2 - b**2 + c**2 + d**2] time derivative: -a**2 - b**2 - c**2 - d**2

@@ -1,0 +1,17 @@
+# PR2169 tiny mass path implies exact pure rank-four zero-image B−T closeness (not physical residual extension)
+
+Frozen 2026-12-30 23:53 UTC. Source exact PR2169 head28e80ac790fd035ca391ec11ce4a2376fd143cd1, fifth path n1/research/overlap_d01_retained_pairs_20261231/SOURCES.md §§1–5 and PROOF.md; read exact GitHub connector. B7 independent fifth source review. Actual same fixed period, fixed retained s, original plateau, actual B_s and signed comparison T_s. This extracts a legitimate t→0 consequence of that tiny path, not applying its raw vacuum ratio at physical m=aρ.
+
+SOURCES §2 exact same mass-only scalar b(z)=exp(−b_N(z))/Z0, canceled Chiral pair t factor: for a fixed actual paired row f,
+    a ∫ g p_t ||f K_t||² dμ ≤ 2 M_f Z_t,
+for t positive up to bare y=a²e^-sqrt x, deriving M_f from the positive-order compensated signed Taylor norm at physical dimensionless radius R=L^-ceil sqrt u. SOURCES §3 actual f=l B_s gives M_B=P_N (not rapid). §4 actual f=l(B_s−T_s), both measured indices carrying the same signed difference prior to integrating, gives M_Δ=P_N L^-u/4/R rapid from pre-evaluation Columns joined/singleton costs. These are same actual original histories and fixed recorded rows.
+
+Restrict the nonnegative integrand to true actual pure index-four sector C_σ={ν=4σ, complex null rank4 of Weyl σ}. On each such history exact positive mass product gives p_t/t²→p_*(U), the original pure-sign rank-four nonzero-mode weight, and K_t E0=t^-1 E0. Normal K_t, orthogonal E0, actual f held under bare mass variation; hence
+    p_t ||f K_t||² ≥ (p_t/t²)||f E0||² → p_*||f E0||² as t→0.
+Fatou, together with Z_t→Z0 from this actual finite polynomial same law (or exact source tiny path bound), yields
+    (a/Z0) ∫_{Cσ} g p_*||l(B_s−T_s)E0||² dμ ≤ 2 M_Δ,
+and analogous ≤2 P_N for B_s. Sum finitely many fixed paired coordinates, still rapid difference. No division by p0 on singular sector; pure nonzero-mode p_* weight is undivided. The physical residual m=aρ never enters this limit.
+
+Combine with genuine massless one-retained+one-same-sign unsmeared fine pair atom §3: its exact amplitude (q_N/Z0)∫p_*||f E0||². If q_N/a is at most a deterministic polynomial/subpower in the actual inverse-coupling variable (as original fitted letter strength), then under the very same positive pure rank-four numerator B_s and T_s image difference has rapid weighted L². By Cauchy with ordinary B bound and T≤B+Δ, their one-pair exact-zero atom strengths differ rapidly for each fixed observed row. This is an honest fixed-physical-observer **pure index sector** transfer B→T at massless endpoint, independent of physical residual raw mass ratio. It may make coherent comparator source analysis relevant for topological zero modes, but it does not give either image a lower, nor control full ultrasoft band/all ranks.
+
+Regarding requested mode-weighted local curvature donor: SOURCES §3–4 fixed retained B/l(B−T) rows and complete fixed two-slot extraction are not arbitrary bare fine-coordinate rows, and there is no multiplication by actual local plaquette defect in the recorded family. Hence #2169 does NOT directly bound Tr(E0 Ṽ_U) or compressed local gradient potential under pure sector, nor generic positive-residual low projection. Such a marked local source requires separate original signed mass/strong-curvature registration; Target gross terminal density bound also cannot turn a scalar bad fraction into adaptive eigenvector mass. No gate.

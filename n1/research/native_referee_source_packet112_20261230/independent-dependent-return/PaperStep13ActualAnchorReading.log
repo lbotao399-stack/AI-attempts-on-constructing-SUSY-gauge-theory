@@ -1,0 +1,5 @@
+'Paper.Step13ActualAnchorReading.extensive_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ActualAnchorReading.extensive_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ActualAnchorReading.intensive_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ActualAnchorReading.actual_intensive_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step13ActualAnchorReading.actual_extensive_price' depends on axioms: [propext, Classical.choice, Quot.sound]

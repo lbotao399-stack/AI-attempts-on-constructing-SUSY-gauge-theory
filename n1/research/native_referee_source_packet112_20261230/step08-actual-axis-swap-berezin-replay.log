@@ -1,0 +1,6 @@
+'Paper.axisSwapComponent_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwapPermutationMatrix_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwapSourceFrame_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwapSourceFrame_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.axisSwap_charge_operator_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actual_axisSwap_centered_berezin' depends on axioms: [propext, Classical.choice, Quot.sound]

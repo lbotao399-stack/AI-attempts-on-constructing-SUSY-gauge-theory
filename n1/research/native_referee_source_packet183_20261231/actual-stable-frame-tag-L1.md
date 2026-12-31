@@ -1,0 +1,29 @@
+# Actual stable-tag local predictor derivative at arbitrary branch: expected L^-3 column price
+
+Literal sources: original primary 6ca21d9 §7.1 finite frame and bond minimizing/fallback rule (lines1944ff); §8.7.2 clustering and complete graph centered Hessian (lines3827ff); §10.1.1 axial average root estimate (lines6134ff). This extends B1 weak quotient derivative only on stable discrete branch/tag segments, not switching. New parameter qualifications below.
+
+## 1. Uniform centered minimizing frame path derivative
+
+Actual true minimizing frame has all pair transports X_xx' = h_x U(path_xx') h_x'^-1 within O(delta_F) of I by literal clustering theorem, uniformly in p0=n^4 (n~JL). Use fixed actual background gauge, not moving axial derivative. Let a_x=dot h_x h_x^-1. Since objective p^-2 sum(1−Re X), root minimizer is also unrooted by common left invariance, and stationarity at every x gives sum_{x'} av Im X_xx'=0 (incoming inverse pairs supply same outgoing derivative). Differentiate:
+ 0 = p^-1 sum_{x'} av Im[a_x X − X a_x' + h_x dot U(path) h_x'^-1].
+Writing X=q0+q, unit quaternion, Im(a_x X−X a_x')=q0(a_x−a_x')+(a_x+a_x')×q. Stationarity cancels common vertical a and sum_x equation zero by inverse pairing. With b_x=a_x−uniform mean, solve b+R b=−s on mean-zero row space, s_x=p^-1 sum_{x'} av Im(h_x dot U h_x'^-1). Row and column sums of R absolute norm <=C delta_F by q0−1 and q bounds over complete graph (same source independently gives uniform centered Hessian row/column estimate). Hence avg_x |b_x|<=C avg_x |s_x| for true small delta_F, no p dependence.
+
+For uniform independent x,x' in patch and fixed ordered coordinate path, fixed fine edge direction i is traversed only if each of three transverse edge coordinates agrees with x' or x according to whether that coordinate was traversed before or after i. Probability <=n^-3; direction i constraint ignored. Reverse signs and path order average unchanged. Thus avg |s_x|<=n^-3 sum_{e in patch}|omega_e|, where omega_e actual left fine link tangent. Since w is convolution of normalized uniform L-block probabilities, sup w<=L^-4 and w support inside n~C_J L: weighted avg_x |b_x|<= (n/L)^4 avg |b|. Choose common root vertical A_y=uniform mean a or weighted mean (latter costs factor2). Then
+ sum_x w(x−Ly)|a_x−A_y| <= C_J L^-3 sum_{e in actual patch}|omega_e|.
+This holds for local minimizing frame even when the adjacent bond mean itself is hard; does not require actual bond sample cluster.
+
+## 2. Expected axial fallback frame derivative
+
+Original §10.1.1 proof averages axial total defect over n^4 roots for each fixed order, yielding avg D(root,order)<=C_dim n sum_p r(U_p). Actual eligible predicate uses C n sum_p r(U_p), with C described as sufficiently large dimensional constant. IF literal chosen C>=2 C_dim, at least half root/order labels eligible by Markov (if sum zero all eligible). More generally need fixed positive eligible fraction; do not infer numerical fraction if actual C not pinned. Uniform eligible labels then probability of any event <=2 times uniform all labels. Choose x from actual w independently conditional frame label, x density relative uniform <=C_J. Axial path root y1→x crosses any fixed edge only if three transverse coordinates fixed from independent uniform root or weighted x as above; probability <=C_J L^-3. For actual frame h_x=H_L H_x^-1, remove common A_y=dot H_L H_L^-1; remaining a_x−A_y is unitary transport of −omega(H_x). Hence
+ E_frame sum_x w|a_x−A_y| <= C_J L^-3 sum_{e in patch}|omega_e|.
+The actual eligible set must remain stable along considered local perturbation; uniform labels can then be shared. This is an expected bound, not pointwise for a selected worst frame. On path pieces with switch no derivative inferred.
+
+## 3. Actual bond derivative and root compatibility
+
+For both chosen frame types use their one common A_y at every incident bond. Literal sample X_x derivative is a_y(x)+Ad(h_y)omega(line path)−Ad(X_x)a_y'(x'). For actual bond normalized mean Q=bar X/|bar X| on minimizing branch, mean derivative of common vertical endpoint factors exactly A_y−Ad Q A_y' by equivariance. Remaining derivative bounded by (1−delta_Q)^-1 sum_x w(|a_y−A_y|+|omega(line)|+|a_y'−A_y'|). On actual sampled fallback, same common endpoint removal exact and conditional expected |remaining| is bounded by same weighted sum. Thus independent conditional shared local bond tag law supplies a unified bound; frame randomness may determine bond branch, but both branches have same upper bound, so no need independence of branch.
+
+Sum over positive coarse bonds, exact line column sum L^-3, each fine edge belongs to O_J(1) actual root patches and each root O(1) incident bonds. Therefore expected stable-stratum horizontal L1 derivative <=C_J L^-3 ||omega||_1, including hard branches (no smallness assumption beyond local branch-specific analytic tubes and eligible fraction). Integrating along paths avoiding switching with same shared tags; indicators of no switch only decrease positive expectation upper bounds at each path parameter. If actual fixed L>C_J, this has q1,stable<L^-2, so squared sensitivity count of ancestors remains geometric even with arbitrary stable hard tags. Must check actual fixed ratio L relative explicit C_J; cannot retune lattice to claim it.
+
+## 4. Remaining genuine gap
+
+Switches of selected eligible subsets or min/fallback branches can cause jumps. B1 exact semialgebraic tube under prior ordinary centered noise gives first-moment jump price C_L t^B delta (or e^-ct times if prior predictable center safely weak). Even if stable hard derivative now small, the switching term on hard-center paths requires actual chronological local hard visit count, or exploit cancellation of discrete tag changes, not supplied. No global hard derivative, no physical mass-gap score. Original hard2 first pair separate.

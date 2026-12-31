@@ -1,0 +1,6 @@
+'OriginalActualCompressionGramPaths851.actualZPath_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompressionGramPaths851.actualZprimePath_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualCompressionGramPaths851.actualKTPath_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualCompressionGramPaths851.actualEndPath_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

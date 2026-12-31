@@ -1,0 +1,12 @@
+'XuGap.OriginalPrincipalAliasMetricCancellation851.cumulativePrincipalTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalPrincipalAliasMetricCancellation851.cumulativePrincipalSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalPrincipalAliasMetricCancellation851.regularizedReciprocalTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalPrincipalAliasMetricCancellation851.originalCumulativeMetricDivisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

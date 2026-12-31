@@ -1,0 +1,2 @@
+PASS exact arbitrary differential-symbol row spaces rank8; Maxwell+Bianchi ↔ chiral symmetric spinor divergences. det curvature frame = -128 det d-frame = -1/4 det rows = -1/65536
+row transform B=U A: Matrix([[-I/8, -1/8, 0, 0, 0, 0, 1/8, -I/8], [0, 0, I/8, 1/8, -1/8, I/8, 0, 0], [0, 0, I/8, -1/8, 1/8, I/8, 0, 0], [I/8, -1/8, 0, 0, 0, 0, 1/8, I/8], [I/8, 1/8, 0, 0, 0, 0, 1/8, -I/8], [0, 0, -I/8, 1/8, 1/8, I/8, 0, 0], [0, 0, -I/8, -1/8, -1/8, I/8, 0, 0], [-I/8, 1/8, 0, 0, 0, 0, 1/8, I/8]])

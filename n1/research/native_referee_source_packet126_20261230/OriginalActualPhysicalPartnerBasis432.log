@@ -1,0 +1,4 @@
+'ActualU08RosterHeightCap432.actualPhysicalPartnerBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualPhysicalPartnerWeightedGram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

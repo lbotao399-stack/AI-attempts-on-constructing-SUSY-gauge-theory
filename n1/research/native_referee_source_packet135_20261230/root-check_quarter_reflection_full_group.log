@@ -1,0 +1,3 @@
+PASS exact quarter/reflection normalization: 48 mixed relations; negative on [(0, 1, 1), (0, 2, 2), (0, 3, 3), (1, 0, 0), (1, 2, 2), (1, 3, 3), (2, 0, 0), (2, 1, 1), (2, 3, 3), (3, 0, 0), (3, 1, 1), (3, 2, 2)]
+Proper lifts normalize reflection-parity group; q rν q^-1=par^[ν=σ] r_{swap(ρ,σ)ν}.
+PASS 12 two-reflection relations r_mu r_nu = par q_(mu,nu)^2; full group is proper double cover plus one improper coset.

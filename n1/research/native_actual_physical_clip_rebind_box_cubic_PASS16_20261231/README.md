@@ -1,0 +1,3 @@
+# Native actual physical scalar/clip rebind and variable count
+
+Lean 4.32.0 trust-zero replay. Sixteen standard axiom reports (13 actual frame scalar trig/quaternion/chord and exact physical clip/repaired pair rebind; literal variable-m residue count1; bare grouped numeric reserve1; actual canonical top cubic coefficient1). Only propext, Classical.choice, Quot.sound, no sorryAx. Exact source and logs; core clip and scalar FTC from #2553 and #2532. All coefficient arithmetic is physically scoped source, not actual full guarded native T12. No score.

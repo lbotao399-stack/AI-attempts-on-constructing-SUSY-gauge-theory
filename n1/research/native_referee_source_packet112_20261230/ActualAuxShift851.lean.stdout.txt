@@ -1,0 +1,3 @@
+'Paper.ActualAuxShift851.localDerivFar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualAuxShift851.wordDerivFar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualAuxShift851.auxiliaryShiftSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]

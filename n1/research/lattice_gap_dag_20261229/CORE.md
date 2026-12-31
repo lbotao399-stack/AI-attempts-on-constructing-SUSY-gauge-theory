@@ -15,7 +15,7 @@ Row 1 comes first, the cited proofs of most other rows use it.
 
 | | estimate | core leaves that follow | in the notes |
 |---|---|---|---|
-| 1 | Local size: the fields in one cell have a bounded weight, uniformly in cutoff and period, however many cells are filled (renormalization group, U03, U04) | `FilledCellsO`, `ManyFieldsO`; at a fixed small volume `PeriodicBound` | OA Schedule limits §3 (6), §4 (8); Schedule operators, Proposition 1 (11) |
+| 1 | Local size: the fields in one cell have a bounded weight, uniformly in cutoff and period, however many cells are filled (renormalization group, U03, U04) | `FilledCellsO` (not needed for `Final` since #2463 (`FixedWords.final_of_massless_seven`); the definition and the older roots stay), `ManyFieldsO`; at a fixed small volume `PeriodicBound` | OA Schedule limits §3 (6), §4 (8); Schedule operators, Proposition 1 (11) |
 | 2 | The gluino mass term is small on every scale | `MassComparisonO` | #1628, `products.md` §4 (4) |
 | 3 | A contraction inside one field goes to 0 against the renormalized field | `Contact` | #1884 Theorem 3; #1910 Theorem 2 |
 | 4 | The lattice equations and derivatives of the fields hold up to a remainder that goes to 0, with the same coefficients on both tori | `Derivatives`, `FieldEquations`, `NullInP` | OA Schedule field equations, Theorem 1 (15); Schedule derivatives (2), (8); #1905 |
@@ -24,8 +24,8 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes` | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
 | 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
 | 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
-| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyGrowth`, `EnergyNonneg` | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
-| 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `FreeLimitLevel`, `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
+| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyNonneg` (`EnergyGrowth` is not needed since #2368) | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
+| 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
 | 12 | The running of the coupling at short distance, in the continuum limit and in a finite box | `LogLower`; in the finite box `FluxFormula` | OA Running witness, Theorem 2 (19); in the box Trace action (16) |
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
 | 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` | MG Twisted pair (4), (10) |
@@ -39,35 +39,37 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 1 | `PeriodicEstimate`, `OrderedKernel` |
 | 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
-| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
+| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
 | 11 | `ShortDistanceFrame` |
 | 12 | `RunningWitness` |
 | 13 | `ExpansionBound`, `SmallCluster` |
 | new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
 
-The 26 leaves one by one, grouped by subject:
+The 25 leaves one by one, grouped by subject. `FreeLimitLevel`, the same statement as `SectorFreeLimit` for the vacuum of the whole theory, was one more. It is no hypothesis any more (`null_from_sectors`); the paper proof of `SectorFreeLimit` uses it, so there is one leaf less and not less physics:
 
 ## 1. Size of correlation functions on the large torus
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FilledCellsO` | with at most `k` fields in each cell of the whole torus, a word is at most `K` to the number of cells; `K` knows neither period nor cutoff | OA Schedule limits §3 (6); averaged scalar: #1913 §1 | the renormalization group estimates of U03, U04. The steps after them are proved in Lean (#1766). The route through a uniform trace estimate is closed (`mass_gap_u04_spectral_pressure_obstruction_20261230`) |
-| `ManyFieldsO` | the same for any number of fields at distance `ε`, with a power of `1/ε` for each field | OA Schedule operators, Proposition 1 (11) | the same estimates. One proof should give both leaves |
+| `FilledCellsO` (not needed for `Final` since #2463 (`FixedWords.final_of_massless_seven`); the definition and the older roots stay) | with at most `k` fields in each cell of the whole torus, a word is at most `K` to the number of cells; `K` knows neither period nor cutoff | OA Schedule limits §3 (6); averaged scalar: #1913 §1 | the renormalization group estimates of U03, U04. The steps after them are proved in Lean (#1766). The route through a uniform trace estimate is closed (`mass_gap_u04_spectral_pressure_obstruction_20261230`) |
+| `ManyFieldsO` | the same for any number of fields at distance `ε`, with a power of `1/ε` for each field | OA Schedule operators, Proposition 1 (11) | the same estimates: the proof in the notes goes through the levels and the chessboard inequality, so the estimate of filled cells is part of it. It must not use anything derived from the list of leaves |
 | `MassComparisonO` | at a fixed period, the small gluino mass changes no word in the cutoff limit | #1628, `products.md` §4 (4) | the size of the mass term on each scale. The only leaf that compares masses |
 
 ## 2. From the fields of the notes to ordinary polynomials
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `Contact` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G` | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
+| `Contact` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G`. Since #2463 the number of derivatives may depend on the number of fields (`ContactIsLowerN`) | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
 
 ## 3. The fields: derivatives, field equations, rotations
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
 | `Derivatives` | the derivative of a renormalized field is a renormalized field of the same map. The only place where "these are all fields" enters | OA Schedule derivatives (2), (8); #1905 Lemmas 1, 2 | that the new labels of each dimension can be normalized at one interior level for all selections (paper, open review) |
-| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory; proved up to dimension 7/2 (#1957), open from dimension 4 on | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0 |
+| `FieldEquations` | in each dimension at least as many fields vanish as in the free theory | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0. No separate leaf in the [open package](../lattice_gap_open_20261230): it follows there from `ShortDistanceFrame` and a count of free polynomials (#2121), and this estimate is needed for `ShortDistanceFrame` |
 | `Rotations` | the limit is invariant under all rotations, and the fields rotate as in the free theory. Needs vacuum energy zero | OA Schedule rotations, Theorem 3; Schedule symmetry, Theorem 2 | the irrelevance of the lattice axes |
+
+**Rule against a circle.** The note proves `ShortDistanceFrame` from the field equations. A proof of `ShortDistanceFrame`, `RotationsOnLabels` (or `LatticeRotations`), `Derivatives` or `WordRotationO` must not use the theorem `LatticeOpen.equations_of_frame`.
 
 ## 4. The vacuum energy is zero
 
@@ -81,7 +83,7 @@ One family of partition functions with its continuation to complex couplings (`E
 | `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
 | `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | |
 | `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)) |
-| `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21) |
+| `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21); not needed for `Final` since #2368 (`SlopeSelection.final_of_massless`); the definition and the older roots stay |
 | `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box |
 
 The last two, and the bounded `κ` in the next group, use the same estimate (19)-(21) and the trace identity (13).
@@ -95,8 +97,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `FreeLimitLevel` | for two fields at a small scale the limit is that of free fields: only fields that vanish for free fields vanish in the limit | OA Schedule short distance, Theorem 1 (9) | asymptotic freedom, uniformly in period and cutoff |
-| `SectorFreeLimit` | the same in almost every vacuum | OA Schedule sectors §6 | two limits: the mean over the vacua (Theorem 1 above) and the variance (14), which is the same theorem for four fields. Upstream writes the reduction |
+| `SectorFreeLimit` | in almost every vacuum, for two fields at a small scale the limit is that of free fields: only fields that vanish for free fields vanish in the limit | OA Schedule sectors §6, from Schedule short distance, Theorem 1 (9) | asymptotic freedom, uniformly in period and cutoff. Two limits: the mean over the vacua (that Theorem 1) and the variance (14), which is the same theorem for four fields. Upstream writes the reduction |
 | `LogLower` | `⟨φ φ̄⟩` at distance `r` is a non-zero multiple of `r²/(log r)²` in our units | OA Running witness, Theorem 2 (19) | the running of the coupling in the continuum limit. It gives the anomaly |
 
 ## 6. Charges

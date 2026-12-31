@@ -1,0 +1,6 @@
+'XuGap.ActualRepairMarkComponents851.actualMarkJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.storedStepDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.edgeSameOwner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkComponents851.repairOwnerNeighborhoodSeparated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

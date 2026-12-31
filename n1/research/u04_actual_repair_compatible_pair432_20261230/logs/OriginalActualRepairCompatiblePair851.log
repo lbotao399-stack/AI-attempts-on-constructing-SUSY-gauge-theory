@@ -1,0 +1,5 @@
+'XuGap.ActualRepairCompatiblePair851.fineCenterParent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.repairedFinePlaquette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.repairedFineStraight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.repairedFineUnchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.fineCenterStraightEnd' depends on axioms: [propext, Classical.choice, Quot.sound]

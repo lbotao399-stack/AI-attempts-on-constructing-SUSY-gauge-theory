@@ -1,0 +1,4 @@
+PASS exact standard q-barLambda-Lambda order: 64 entries, pure trace epsilon_plus coefficient +1, symmetric current coefficient 0
+PASS exact qbar-barLambda-barLambda: 64 entries, epsilon_minus coefficient -1/2
+PASS exact qbar-Lambda-barLambda order: 64 entries, pure trace epsilon_minus coefficient +1, symmetric current coefficient 0
+PASS exact q-Lambda-Lambda: 64 entries, epsilon_plus coefficient -1/2

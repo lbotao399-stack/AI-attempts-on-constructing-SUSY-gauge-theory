@@ -1,0 +1,6 @@
+'XuGap.ActualFreeCellMomentFamily851.actualFreeCellPointMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFreeCellMomentFamily851.actualFreeCellMomentFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

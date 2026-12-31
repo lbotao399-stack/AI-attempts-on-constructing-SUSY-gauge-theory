@@ -1,0 +1,27 @@
+# Actual protected nonadjacent-star wedge: dimension-free small-ball and weighted visibility
+
+Frozen 2026-12-30 23:10 UTC. Source: original nonadjacent-star conditional radial law and aggregate visibility, commit 4f09814db59708457bc4fed099cb21d7f19f01a0, n1/research/mass_gap_actual_local_first_inverse_native_noise_small_ball_and_massless_plateau_20261230/U13/U13-1716-actual-native-nonadjacent-star-conditional-radial-law-and-aggregate-visibility-dec30.md. The exact conditional law is the genuine pre-tilt product cube law on the protected common chart, with bare U and complete pulled-back records held. The prior positive-source rare transfer has been independently accepted by B7 and D01.
+
+## 1. Log concavity on the actual chart
+Each coordinate x_z lies in [-1,1]^3, with radial factor proportional to (1+t)^(-3) exp[η(1−t)/(1+t)], t=δ_z² |x_z|², η≥0. Write l(t) for its logarithm. Then l'=-3/(1+t)-2η/(1+t)^2<0 and l'+2t l''=-3(1−t)/(1+t)^2−2η(1−3t)/(1+t)^3≤0 for t≤1/3. The Hessian has tangential eigenvalue 2δ_z² l' and radial eigenvalue 2δ_z²(l'+2t l''). For δ_max≤1/3 the whole cube is log-concave. Extend density by zero outside the cube. Their true conditional product measure is log-concave; no dimension-dependent density comparison product is used.
+
+## 2. Uniform finite-degree approximation in the orthogonal ANOVA
+Let V_{D,z} be real local functions expressible as p(x)/(1+δ_z²|x|²)^{2D}, deg p≤4D. Constants and all rotation-entry monomials of degree≤D belong. For local f, let J̃_z f be p times the Taylor polynomial of degree M in t for (1+t)^{-2D}. Uniform relative error in L² of actual local probability is ≤ε=C_{D,M} δ_max^{2(M+1)}: pointwise error is bounded by ε|f| since denominator positive bounded and Taylor remainder uniform. This is a well-defined linear map; the polynomial numerator is uniquely determined on the cube. Define J_z f=E f + J̃_z(f−E f)−E J̃_z(f−E f). On mean-zero functions J_z preserves mean zero and has ||J_z−I||_{2→2}≤2ε. J_z 1=1.
+
+A finite polynomial P of total degree D in actual star rotations (arbitrary held complex coefficients split to real parts) has orthogonal product-ANOVA expansion P=Σ_{|S|≤D}P_S, with P_S in tensor product of centered V_{D,z} for z∈S. Replace P_S by Q_S=(⊗_{z∈S} J_z)P_S. Tensor telescoping gives ||Q_S−P_S||₂≤[(1+2ε)^D−1]||P_S||₂. Q_S retains exact same mean-zero support, so errors are orthogonal across S. Thus Q=ΣQ_S is one ordinary real polynomial in all cube coordinates of total degree at most d=D(4D+2M), and
+||Q−P||₂≤C'_{D,M}δ_max^{2(M+1)}||P||₂.
+Neither number of stars nor held coefficients enters the constants. This is why no full clearing of the product of rational denominators is needed.
+
+## 3. Small-ball inequality
+Carbery–Wright, Distributional and L^q norm inequalities for polynomials over convex bodies in R^n, Math. Res. Lett. 8 (2001), 233–248, Theorem 8, q=d, yields for real degree≤d ordinary polynomial under log-concave probability ν:
+ν(|Q|≤u ||Q||₁)≤C d u^{1/d}.
+Primary text https://intlpress.com/site/pub/files/_fulltext/journals/mrl/2001/0008/0003/MRL-2001-0008-0003-a001.pdf .
+
+Previous accepted local-product hypercontractive inequality for original rational P gives ||P||₄≤θ^{-D}||P||₂, hence ||P||₁≥θ^{2D}||P||₂ (Hölder interpolation). For δ_max sufficiently small, triangle ||Q||₁≥||P||₁−||Q−P||₂≥(θ^{2D}/2)||P||₂. On |P|≤t||P||₂ and |Q−P|≤t||P||₂, one has |Q|≤2t||P||₂. Chebyshev for the discarded difference gives the exact dimension-free bound
+ν(|P|≤t||P||₂) ≤ C_{D,M} [ t^{1/d} + δ_max^{4(M+1)} / t² ].
+When P=0 no visibility is claimed. For the actual finite-dimensional Euclidean wedge W, take one real component P with ||P||₂≥||W||₂/√dim_R(output); on ||W||≤t||W||₂ this component satisfies |P|≤√dim_R(output)t||P||₂. Thus same bound with harmless fixed output dimension constant. For actual protected W of degree 2 and source's positive conditional aggregate L² lower L(H)>0, the unconditional-in-x chart sublevel ||W||≤t L(H) also satisfies this bound. For instance M=1 and t=δ_max² gives d=24 and failure O(δ_max^{1/12}+δ_max^4), hence vanishes as δ_max→0 (δ_z~β_j^{-1/2}). The square-root weighted transfer previously accepted now yields chart-restricted failure under any fixed-degree actual nonnegative positive paired output/low-selected fine-source P_weight:
+E[1_C P_weight 1_{||W||≤tL(H)}|H]≤C_{D_weight} (δ_max^{1/24}+δ_max²) E[1_C P_weight|H],
+with M=1 and degree-2 W. Here constants uniform in number of stars, held bare spectrum, source covectors, and all coefficients; this is a true rare error bound in the actual normalized positive paired source, not a pointwise covariance quotient.
+
+## 4. Scope
+This supplies a dimension-free protected-chart sublevel estimate, the mathematical problem raised in original §4, with a fixed inverse-power gain. It applies on genuine certified chart conditional records, whenever the actual aggregate L² visibility lower is positive. It does NOT establish the probability/positive-source mass of the complement of the protected chart, positivity of the actual aggregate for each low spectral mode, or an arbitrary-power tail. In particular M↑ does not by itself imply arbitrarily large decay exponents because d↑ with M. If one must beat a polynomial normalization loss on bad events, that still requires a stronger receiver. The newly proved weighted transfer eliminates independent source amplification on-chart where the source has its own uniform same-law total. No unrestricted low-source smallness, U08/U09 gate, or physical NP correction follows.

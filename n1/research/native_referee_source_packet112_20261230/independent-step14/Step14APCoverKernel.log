@@ -1,0 +1,6 @@
+'Paper.APCoverKernel.phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.phase_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.phase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.cover_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.cover_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.APCoverKernel.finite_source_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+# Actual compact spread low packet exclusion
+
+For a genuine compact spread near-null overlap spinor with bounded total local action, weighted commutator, polar and doubler estimates remove the need for a vanishing *maximum* plaquette defect throughout the hull. The signed adjoint skew curvature has squared effective Lie norm at most 8 times Wilson energy. Together with the sharp Weyl norm and refined Kato 3/4, the local Wilson action liminf is 8π²/9. U13 independently reviewed the full source.
+
+On the true localized regular quaternion quartet class in polynomial raw packets, with strong leakage, spread, coherent inverse preimage and growing radius meeting the required weak-face total bound, the same-profile old read and local positive mass tilt give the quadratic rank-four determinant gain. D01 accepted the joint source; the action factor with reserve 15/16 defeats anchor entropy. This excludes the stated hard microcore class in the same old weighted measure, not all localized geometries or rank-two zero modes. The full actual source and scope are in the two notes. No score edits.

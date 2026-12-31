@@ -1,0 +1,5 @@
+'FreeRealForm.real_form_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeRealForm.eval_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeRealForm.chart_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeRealForm.chart_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeRealForm.conjugate_pairs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

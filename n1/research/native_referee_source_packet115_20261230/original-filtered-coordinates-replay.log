@@ -1,0 +1,2 @@
+'OriginalQuarter.nested_increments_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalQuarter.nested_increments_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

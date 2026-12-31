@@ -1,0 +1,1 @@
+Strict literal original principal alias metric difference (8.22) algebra, analytic-adjoint proxies and exact input/output covariance factors. Does not itself prove actual symbol analytic continuation or path bounds.

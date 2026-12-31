@@ -1,0 +1,4 @@
+'XuGap.ActualFrameSqrtChart851.actualScalarD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameSqrtChart851.actualScalarDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameSqrtChart851.actualScalarFirstPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameSqrtChart851.actualScalarSecondPrice' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+'XuGap.OriginalActualMixedPhysicalRows432.splitSum_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.splitSum_cons_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.splitMarks_order' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.splitSum_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.actual_mixedGram_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.actual_mixedSource_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.actual_mixedGram_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.actual_mixedSource_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

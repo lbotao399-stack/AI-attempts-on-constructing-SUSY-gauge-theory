@@ -1,0 +1,4 @@
+'ActualMeasuredForestLeaf432.actualHaarRightMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestLeaf432.actualHaarInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestLeaf432.actualLeafMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestLeaf432.actualLeafIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]

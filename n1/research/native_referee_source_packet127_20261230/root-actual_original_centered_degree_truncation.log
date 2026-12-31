@@ -1,0 +1,2 @@
+PASS exact centered box residue mass L^-1, all L=3,5,9,27 and m=1..7: dimension4 product L^-4
+PASS 36 exact four-stage degree-truncated centered chronological coefficients, arbitrary initial full exterior polynomial, raw odd words, rectangular/singular transfers and final retained degrees 0..2

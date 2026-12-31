@@ -1,0 +1,21 @@
+ActualOriginalMaskMove432.lean:18:0: warning: automatically included section variable(s) unused in theorem `ActualOriginalPair.maskMove_apply_has`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOriginalMaskMove432.lean:24:0: warning: automatically included section variable(s) unused in theorem `ActualOriginalPair.maskMove_apply_none`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOriginalMaskMove432.lean:43:15: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+ActualOriginalMaskMove432.lean:45:15: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+'ActualOriginalPair.maskMove_apply_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOriginalPair.maskMove_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOriginalPair.maskMove_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
