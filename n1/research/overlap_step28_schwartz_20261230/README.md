@@ -30,6 +30,8 @@ The deductive starting point depends on the work available upstream.
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
 | Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
 | One signed limit, finite rank and common fit, with finite-regulator Wick comparisons | [Free.construct](ChargeLimit/LatticeShort.lean) | The same target with a one-sided bound at integer separations |
+| Protected regulators, rank at most two and common fit | [Ordered.two_scales_suffice](ChargeLimit/TwoScales.lean) | Long- and short-distance observations of a single signed pair suffice with the aggregate hypotheses |
+| Arbitrary Wightman law with signed limits | [Ordered.SignedLimits.remote](ChargeLimit/RemoteMean.lean) | The distant conjugate pair measures the second moment of the sector one-point function |
 | Arbitrary Wightman law, including non-atomic laws | [Ordered.SignedLimits.construct_euclidean](ChargeLimit/EuclideanConstruction.lean) | The averaged Euclidean bounds and zero mean defect suffice |
 
 [Results.lean](ChargeLimit/Results.lean) imports the whole development.
@@ -69,6 +71,13 @@ following requirements.
    Gaussian-rational fits including the vacuum cost. The data are extracted from
    orders at most six. All batches are quantified. This does not reduce the
    signed limit in item 1 to six-point convergence.
+
+A second sufficient route changes items 3 and 4. Use protected
+regulators, rank at most two, and the [two-scale tests](ChargeLimit/TwoScales.lean).
+A long-distance lower bound or rank at most one, together with a recurrent
+short-distance annulus bound on the same signed pair, suffices. The
+[proof guide](PROOF.md) gives the order of the scale and cutoff limits.
+This route needs no short-distance four-point estimate.
 
 Items 2 and 3 are a route to a law, and the common fit in item 5 is an extra
 restriction on that law. The equivalence in `moment_criterion` avoids both finite

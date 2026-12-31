@@ -388,3 +388,81 @@ physical laws. [AxialLimit](ChargeLimit/AxialLimit.lean) passes the zeros
 to the aggregate moments by uniqueness on the tube, and to the mean over
 arbitrary sectors by the signed limits. Individual vacua can break the
 symmetry.
+
+## A single conjugate pair at two scales
+
+Here "odd" counts **bilinears** in pure bilinear products. Every such
+product has even fermionic parity. In particular this test is distinct
+from the fermionic selection rule.
+
+[GeneratorFrame](ChargeLimit/GeneratorFrame.lean) uses the word Gram form
+of the aggregate. A finite list generates if every compact word is a
+linear combination of the list modulo the closed span of translation
+differences. [FrameCluster](ChargeLimit/FrameCluster.lean) proves that a
+word has the same value in all sectors precisely when its averaged
+large-translation correlator factorizes against each generator. One
+direction uses uniqueness of each sector vacuum. For the converse,
+the generators separate arbitrary weights on the sector list.
+
+Suppose the unit and finitely many compact odd words generate. Then all
+even bilinear products agree across the sectors. Indeed, concatenating
+an odd generator and a translated even word gives zero in the aggregate
+at *every* translation. Taking the large-translation limit of an even
+concatenation made of two odd words now shows that the products of their
+sector readings are also common. Either all odd readings vanish or one
+nonzero reading fixes all the others up to a common sign. Using generation
+again excludes multiple distinct sectors with the same sign. The aggregate
+zeros force equal weights in the second case
+[AxialDichotomy](ChargeLimit/AxialDichotomy.lean).
+[AxialRank](ChargeLimit/AxialRank.lean) proves the converse criterion.
+Under the scalar spectral and zero hypotheses this generation condition
+is equivalent to rank at most one, or rank at most two with a nonzero
+odd vacuum projection. It is **not** a derivation of a rank bound from
+the finite symmetry alone.
+
+For a profile $g$ supported strictly before time zero, move $g$ further
+into the past by $j+2$ and take its conjugate reflection for the other
+entry. Write $R_j$ for the resulting ordered pair. For any Wightman law
+with the signed limits, [RemoteMean](ChargeLimit/RemoteMean.lean) proves
+
+$$
+\lim_{j\to\infty}\operatorname{Re} R_j
+  = \int |m_s([(\mathsf{bilinear}\;\mathsf{true},g)])|^2\,dP(s).
+$$
+
+The proof replaces the Euclidean displacement of a vector by a
+Schwartz average of real translations. [RemoteProfile](ChargeLimit/RemoteProfile.lean)
+matches the damping multiplier on a neighborhood of the closed forward
+cone, including its apex. The averaging kernel has integral one.
+[RemoteCluster](ChargeLimit/RemoteCluster.lean) uses the invariant
+projection in each sector and the one-point translation identity.
+[RemoteBound](ChargeLimit/RemoteBound.lean) dominates the sector integrand
+uniformly by a fixed constant times the modulus of its original pair,
+integrable by the signed-limit hypothesis. This applies to non-atomic
+laws as well. The identity detects a nonzero one-point reading on a set
+of positive probability even when its signed mean is zero.
+
+[TwoScales](ChargeLimit/TwoScales.lean) retains the all-order limits,
+regularity, spectral tests, protected regulators, rank at most two and
+common Ward fit. The additional observations are on the **finite signed
+tables**, with a single $g$ of nonzero integral.
+
+* Unless rank at most one has already been proved, require a fixed
+  $\delta>0$ with $\operatorname{Re} R_{j,n}\ge\delta$ for arbitrarily
+  large $j$, and at each such $j$ for arbitrarily large cutoffs $n$.
+  [LongPair](ChargeLimit/LongPair.lean) then gives the required nonzero
+  projection and selects the broken case.
+* For some $0<A\le C$ and $r_q\to0^+$, require the modulus of the pair
+  scaled as in section 5 to lie in $[A,C]$ for arbitrarily large $q$,
+  again at arbitrarily large cutoffs for each such $q$.
+  [PairCriterion](ChargeLimit/PairCriterion.lean) identifies this with
+  a nonzero subsequential limit on the aggregate. The even pair is common
+  to all sectors and the disconnected term is negligible there. Thus the
+  running test follows without estimating a reflected double.
+  [AxialComparison](ChargeLimit/AxialComparison.lean) gives a sufficient
+  two-point comparison with the explicit free reference of section 6.
+
+Neither observation permits a single cutoff tied to each scale. Removing
+the four-point estimate here uses information about vacuum generation.
+It does not reduce the number of orders in the convergence or positivity
+hypotheses.

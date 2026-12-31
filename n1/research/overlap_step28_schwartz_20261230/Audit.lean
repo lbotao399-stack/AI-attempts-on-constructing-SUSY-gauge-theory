@@ -107,6 +107,21 @@ open ChargeLimit.Physical
 #check ChargeLimit.Finite.Protected.odd_moment
 #check ChargeLimit.Finite.Protected.odd_mean
 #check ChargeLimit.Finite.protected_sequence
+#check ChargeLimit.GNS.Split.frame_iff
+#check ChargeLimit.GNS.Split.even_common
+#check ChargeLimit.GNS.Split.dichotomy
+#check ChargeLimit.GNS.AxialFrame.rank_two
+#check ChargeLimit.GNS.axial_rank_iff
+#check ChargeLimit.GNS.axial_projection_iff
+#check ChargeLimit.Ordered.AxialLimit.construct
+#check ChargeLimit.Ordered.pair_criterion
+#check ChargeLimit.Ordered.WightmanData.remote_cluster
+#check ChargeLimit.Ordered.SignedLimits.remote
+#check ChargeLimit.Ordered.SignedLimits.long_pair
+#check ChargeLimit.Ordered.AggregateLimit.remote
+#check ChargeLimit.Ordered.LongPair.two
+#check ChargeLimit.Ordered.two_scales_suffice
+#check ChargeLimit.Ordered.two_scales_free
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -197,6 +212,21 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Finite.Protected.odd_moment
 #print axioms ChargeLimit.Finite.Protected.odd_mean
 #print axioms ChargeLimit.Finite.protected_sequence
+#print axioms ChargeLimit.GNS.Split.frame_iff
+#print axioms ChargeLimit.GNS.Split.even_common
+#print axioms ChargeLimit.GNS.Split.dichotomy
+#print axioms ChargeLimit.GNS.AxialFrame.rank_two
+#print axioms ChargeLimit.GNS.axial_rank_iff
+#print axioms ChargeLimit.GNS.axial_projection_iff
+#print axioms ChargeLimit.Ordered.AxialLimit.construct
+#print axioms ChargeLimit.Ordered.pair_criterion
+#print axioms ChargeLimit.Ordered.WightmanData.remote_cluster
+#print axioms ChargeLimit.Ordered.SignedLimits.remote
+#print axioms ChargeLimit.Ordered.SignedLimits.long_pair
+#print axioms ChargeLimit.Ordered.AggregateLimit.remote
+#print axioms ChargeLimit.Ordered.LongPair.two
+#print axioms ChargeLimit.Ordered.two_scales_suffice
+#print axioms ChargeLimit.Ordered.two_scales_free
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -292,5 +322,12 @@ run_cmd do
   checkInput env `ChargeLimit.Free.ClusterTests true
   checkInput env `ChargeLimit.Finite.IndexWindow true
   checkInput env `ChargeLimit.Finite.Protected true
+  checkInput env `ChargeLimit.GNS.AxialFrame true
+  checkInput env `ChargeLimit.GNS.AxialRank true
+  checkInput env `ChargeLimit.Ordered.AxialLimit true
+  checkInput env `ChargeLimit.Ordered.PairWindow true
+  checkInput env `ChargeLimit.Free.PairComparison true
+  checkInput env `ChargeLimit.Ordered.LongPair true
+  checkInput env `ChargeLimit.Ordered.TwoScaleConstruction true
 
 end ChargeLimitAudit

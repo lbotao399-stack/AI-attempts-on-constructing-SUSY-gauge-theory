@@ -68,6 +68,13 @@ INPUTS = (
     "ChargeLimit.Free.ClusterTests",
     "ChargeLimit.Finite.IndexWindow",
     "ChargeLimit.Finite.Protected",
+    "ChargeLimit.GNS.AxialFrame",
+    "ChargeLimit.GNS.AxialRank",
+    "ChargeLimit.Ordered.AxialLimit",
+    "ChargeLimit.Ordered.PairWindow",
+    "ChargeLimit.Free.PairComparison",
+    "ChargeLimit.Ordered.LongPair",
+    "ChargeLimit.Ordered.TwoScaleConstruction",
 )
 
 
