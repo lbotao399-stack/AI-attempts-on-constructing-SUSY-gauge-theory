@@ -103,7 +103,16 @@ So this proves no lattice estimate and no existence statement.
 The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 72 propositions of this kind for the two older theorems with the averaged scalar, `final_of_open_averaged` and `final_of_massless_averaged`: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares.
 
-**The present theorems, `RealSlopes.final_of_open_averaged_five` and `RealSlopes.final_of_massless_averaged_five`, ask for 68 of them.** The four fields of `Energy.Formulas` (`W_hol`, `W_eq`, `F_def`, `FP_def`) are gone since #2558.
+**The present theorems, `RealSlopes.final_of_open_averaged_five` and `RealSlopes.final_of_massless_averaged_five`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
+
+| | averaged scalar | direct (`Renorm`) |
+|---|---|---|
+| gluino mass 0 (`final_of_massless_…`) | 68 | 69 |
+| small residual mass (`final_of_open_…`) | 64 | 65 |
+
+The lists for small residual mass lack the four fields `mass`, `plain`, `ordered`, `scalar` of `LatticeOpen.Massless`; so 68 is also the list for mass 0 alone.
+
+The four fields of `Energy.Formulas` (`W_hol`, `W_eq`, `F_def`, `FP_def`) are gone since #2558.
 `LatticeOpen/ConditionsLeft.lean` reads this shorter list from Lean, and `verify.py` checks that the four are the only difference. `conditions.txt` and `Conditions.lean` stay as they are, because other packages compare with them.
 The kind of each is our judgement, here for the 68:
 
