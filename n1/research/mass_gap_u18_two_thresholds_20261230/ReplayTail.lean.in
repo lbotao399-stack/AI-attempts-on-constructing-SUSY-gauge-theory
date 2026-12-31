@@ -574,6 +574,60 @@ def checkDipoles (s : Loaded) (extra : List Name) : IO Unit := do
     unless extra.contains n do refuse s!"dipole result outside replay {n}"
   IO.println s!"reflected panel: {tests.size} selected inputs, {raw.size} in the finite scalar"
 
+def checkPairs (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_pairs
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.PairClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong stress application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.FromPairs]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.ReverseSupply.Before, `SectorGap.ReverseSupply.TheoryBefore,
+      `SectorGap.PointInputs, `SectorGap.ReverseWard.price, `LatticeDag.RingSplit.ShortDistanceFrame,
+      `LatticeDag.RingSplit.ExpansionBound, `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing stress application input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `LatticeDag.NameList.CurrentSpinHalf,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.WardLabels.StressWard,
+      `SectorGap.ReverseWard.At, `SectorGap.StressTest.Weak, `SectorGap.StressTest.Strong,
+      `SectorGap.DipoleSupply.Before, `SectorGap.MixedSupply.Before, `SectorGap.Remaining,
+      `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"stress application assumes {n}"
+  let raw ← closure s.info [`SectorGap.ReverseWard.price]
+  for n in [`SectorGap.ReverseWard.tally, `SectorGap.ReverseWard.cost, `SectorGap.ReverseWard.target,
+      `SectorGap.ReverseWard.column, `SectorGap.ReverseWard.generator, `LatticeGap.Label.dim,
+      `SectorGap.Dipole.estimate, `SectorGap.Dipole.realFit, `SectorGap.Dipole.stressTarget,
+      `SectorGap.Dipole.stressColumn, `SectorGap.Point.sample, `SectorGap.Point.axis,
+      `LatticeGap.Renormalization.corr] do
+    unless raw.contains n do refuse s!"missing regulator entry {n}"
+  for n in [`SectorGap.ReverseWard.At, `SectorGap.ReverseWard.Table, `SectorGap.Dipole.kernel,
+      `SectorGap.Dipole.fits, `SectorGap.Dipole.Model, `LatticeDag.FieldNodes.Built,
+      `LatticeGap.Mixture, `SectorGap.Outcome] do
+    if raw.contains n then refuse s!"stress price uses {n}"
+  let pay ← closure s.info [`SectorGap.ReverseWard.recover]
+  for n in [`LatticeDag.WardLabels.nested, `LatticeDag.WardLabels.flux_C1,
+      `LatticeDag.WardLabels.flux_C3, `LatticeDag.WardLabels.comp_eq, `SectorGap.Dipole.both,
+      `SectorGap.ReverseWard.all_nested, `SectorGap.ReverseWard.flux_projection,
+      `SectorGap.ReverseWard.translation_projection, `SectorGap.ReverseWard.stress,
+      `SectorGap.ReverseWard.complete_table, `SectorGap.ReverseWard.compatible,
+      `SectorGap.ReverseWard.exact_price, `SectorGap.ReverseWard.lower_le] do
+    unless pay.contains n do refuse s!"missing reverse Ward step {n}"
+  for n in [`LatticeDag.WardLabels.flux_stress, `LatticeDag.WardLabels.mixed,
+      `LatticeDag.WardLabels.labelAlgebra, `LatticeDag.Decay.a_pos_of_act, `ChargeSquare.original,
+      `ChargeSquare.programme_square, `SectorGap.ReverseWard.extract, `SectorGap.Outcome] do
+    if pay.contains n then refuse s!"reversed Ward argument uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.ReverseWard.recover, `SectorGap.ReverseSupply.restore,
+      `SectorGap.SiteMean.into_mixed, `SectorGap.SiteMean.from_pairs, `SectorGap.MixedSupply.balance,
+      `SectorGap.MixedSupply.axial, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing stress application step {n}"
+  for n in [`SectorGap.ReverseWard.necessary, `SectorGap.ReverseWard.extract,
+      `SectorGap.ReverseSupply.extract, `SectorGap.SiteMean.same_pairs] do
+    if proof.contains n then refuse s!"forward application depends on converse {n}"
+  for n in [`SectorGap.ReverseWard.count, `SectorGap.ReverseWard.extract,
+      `SectorGap.SiteMean.same_pairs, `SectorGap.StressTest.from_pairs, `SectorGap.StressTest.equivalent] do
+    unless extra.contains n do refuse s!"missing stress replay {n}"
+  IO.println s!"stress pairs: {tests.size} selected inputs, {raw.size} finite, {pay.size} in recovery"
+
 def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
   let target := `SectorGap.conditional_of_ratios
   let panel := `SectorGap.conditional_of_panels
@@ -864,6 +918,7 @@ def main (args : List String) : IO UInt32 := do
   checkJets s extra
   checkMixed s extra
   checkDipoles s extra
+  checkPairs s extra
   checkWindows s extra
   checkProjected s extra
   let all ← closure s.info (target :: (literals ++ extra))

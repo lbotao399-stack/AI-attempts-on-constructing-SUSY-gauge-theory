@@ -14,6 +14,8 @@ import SectorGap.BlockProgramme
 import SectorGap.JetMagnetic
 import SectorGap.MixedProgramme
 import SectorGap.DipoleProgramme
+import SectorGap.ReverseProgramme
+import SectorGap.StressEquivalent
 import SectorGap.PlainFamily
 import SectorGap.WindowFamily
 
@@ -597,6 +599,20 @@ def DipoleClaim : Prop :=
         ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Dipoles X) →
     Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
 
+/-- On each selection, one bound on ordinary reflected pairs
+also recovers the stress Ward identity beside every word.
+The existing supercurrent hypotheses are still needed. -/
+def PairClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.FromPairs X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
 private theorem ratio_transfer
     (W : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop)
     (supply : ∀ {P : Programme} (X : LatticeGap.Xi.Auxiliary P) {j l : ℕ},
@@ -643,6 +659,9 @@ theorem conditional_of_mixed : MixedClaim :=
 theorem conditional_of_dipoles : DipoleClaim :=
   ratio_transfer (fun X => SiteMean.Dipoles X) (fun X _ _ => SiteMean.from_dipoles X)
 
+theorem conditional_of_pairs : PairClaim :=
+  ratio_transfer (fun X => SiteMean.FromPairs X) (fun X _ _ => SiteMean.from_pairs X)
+
 /-- Optional relative panels are interchangeable with raw pairs. -/
 def PanelClaim : Prop :=
   ∀ (s : BareRunning.Schedule), RatioTest.WithPanels s →
@@ -667,6 +686,7 @@ end SectorGap
 #print axioms SectorGap.conditional_of_jets
 #print axioms SectorGap.conditional_of_mixed
 #print axioms SectorGap.conditional_of_dipoles
+#print axioms SectorGap.conditional_of_pairs
 #print axioms SectorGap.conditional_of_panels
 
 #print axioms SectorGap.conditional_of_corrected

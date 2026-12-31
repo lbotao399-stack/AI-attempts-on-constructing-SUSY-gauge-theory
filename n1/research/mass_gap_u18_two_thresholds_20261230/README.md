@@ -36,6 +36,10 @@ axial-square hypothesis from this selection.
 replaces current spin and the half multiplet by [one real test
 on 137 ordinary pairs](reflected-panel.md), including the case of
 vanishing normalization columns.
+[`conditional_of_pairs`](SectorGap/Application.lean) also derives
+the stress Ward law for words of every length from [a cumulative
+estimate on pairs](stress-pairs.md) and the retained hypotheses.
+The additional tables are finite at each field weight.
 The [input inventory](closure.md) lists the estimates still needed.
 
 | Step | Result |

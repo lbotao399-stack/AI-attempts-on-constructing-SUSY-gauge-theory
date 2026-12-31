@@ -587,6 +587,18 @@ Dipole.Model.nonneg Dipole.Model.vanishes Dipole.Model.singular Dipole.Model.exp
 Dipole.Model.loss_nonneg Dipole.Model.loss_zero Dipole.Model.coefficient Dipole.price_spin
 Dipole.axial_one Dipole.axial_mul Dipole.axial_dg Dipole.scalar_all Dipole.axial_all
 Dipole.axial_formula Dipole.three_planes Dipole.generate Dipole.formula MixedSupply.balance
+conditional_of_pairs ReverseWard.nonneg ReverseWard.zero ReverseWard.last ReverseWard.limit
+ReverseWard.extract ReverseWard.flux_projection ReverseWard.translation_projection
+ReverseWard.shell_smul ReverseWard.restrict ReverseWard.unique ReverseWard.compatible
+ReverseWard.all_weights ReverseWard.flux ReverseWard.stress ReverseWard.necessary
+ReverseWard.shell_linear ReverseWard.all_parities ReverseWard.all_nested SiteMean.same_pairs
+SiteMean.from_pairs ReverseWard.read_price ReverseWard.recover ReverseWard.count ReverseWard.decode
+ReverseWard.complete_table ReverseSupply.restore ReverseSupply.extract ReverseSupply.same
+ReverseWard.limit_reading ReverseWard.base_nonneg ReverseWard.base_le ReverseWard.lower_le
+ReverseWard.exact_price StressTest.from_weak StressTest.to_strong StressTest.equivalent
+StressTest.from_pairs StressTest.strong_weak StressTest.tail StressTest.full_tail
+StressTest.arbitrarily StressTest.derivative
+SiteMean.pair_lattice SiteMean.into_mixed
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
@@ -845,6 +857,19 @@ def independent_source():
            tested.count(panel) == 1 and tested.replace(panel, "") == supplier,
            "current panel changes another input or the conclusion")
     print("PASS reflected panel replaces exactly current spin and the half multiplet.", flush=True)
+    pairs = app.split("def PairClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    pair_code = (HERE / "SectorGap/ReverseProgramme.lean").read_text()
+    selected_pairs = pair_code.split("def FromPairs : Prop :=\n", 1)[1].split("\n\n")[0]
+    reverse = (HERE / "SectorGap/ReverseSupply.lean").read_text()
+    residual = reverse.split("structure TheoryBefore ", 1)[1].split("\n\n")[0]
+    price = reverse.split("structure Before ", 1)[1].split("\n\n")[0]
+    stress = "  -- charges\n  stress : WardLabels.StressWard P\n"
+    ensure(dipoles.replace("SiteMean.Dipoles X", "SiteMean.FromPairs X") == pairs and
+           selected_panel.replace("DipoleSupply.Before", "ReverseSupply.Before") == selected_pairs and
+           narrow.count(stress) == 1 and narrow.replace(stress, "") == residual and
+           tested.replace("Dipole.joint s", "ReverseWard.price s") == price,
+           "reversed stress comparison changes another input or the conclusion")
+    print("PASS cumulative pairs also replace exactly the stress Ward input.", flush=True)
     reg = (HERE / "SectorGap/Registered.lean").read_text()
     proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
     old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
@@ -1372,7 +1397,7 @@ DEPENDENCY_REPORTS = (
     "physical charge representation", "moment application", "simultaneous lower bound",
     "zero-list application", "calibrated application", "strip application",
     "finite cutoff application", "ordinary application", "quartic correction",
-    "grouped derivatives", "jet representatives", "mixed square", "reflected panel",
+    "grouped derivatives", "jet representatives", "mixed square", "reflected panel", "stress pairs",
     "rational windows", "projected comparison",
 )
 

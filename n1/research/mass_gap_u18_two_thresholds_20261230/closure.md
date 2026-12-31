@@ -121,6 +121,15 @@ at each measured row nor an independently constructed limit is used.
 The rotation comparison, dimension bounds, label operations and
 stress Ward identity remain necessary.
 
+[`PairClaim`](stress-pairs.md) removes the stress Ward input as well.
+Replace `Dipole.joint` by `ReverseWard.price` for the same selection.
+It keeps the original 137 readings and adds a finite table for each
+weight through a growing cutoff. The same real multiplier fits all
+four translations of every basis field and the improved stress tensor
+in each table. The retained supercurrent Ward input is essential.
+The remaining theory inputs are `charge`, `frame`, `expand` and `ranks`.
+The forward proof and the converse are checked separately.
+
 The word test for interaction and the mixed rank test have different
 domains and neither implies the other here.
 
