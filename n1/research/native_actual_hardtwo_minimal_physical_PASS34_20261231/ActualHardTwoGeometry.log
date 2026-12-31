@@ -1,0 +1,5 @@
+'Step17Source.Occupied.HardTwo.fineSite_val' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.fineSite_injective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.firstLink_injective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.secondLink_injective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.first_ne_second' depends on axioms: [propext, Classical.choice, Quot.sound]
