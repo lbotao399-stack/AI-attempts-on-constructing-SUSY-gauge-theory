@@ -1,0 +1,242 @@
+{
+  "LatticeCentre.averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.averaged_residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.averaged_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.central_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.centred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.cube": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.extend_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.final_of_massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.final_of_massless_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.final_of_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.final_of_open_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.forget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.jet_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.jet_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.jet_lip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.jets_proper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.net": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.norm_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.of_massless_leaves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.of_open_leaves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.of_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.off_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.on_ball": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.pick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.quantitative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.reading_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.recenter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.refl_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.refl_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.reflected.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.residual_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.sampled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.scale_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.small_patches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.small_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.stays": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.sub_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.to_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.uniform_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeCentre.zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
