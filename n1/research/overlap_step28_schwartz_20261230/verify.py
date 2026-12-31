@@ -257,6 +257,10 @@ INPUTS = (
     "ChargeLimit.Heat.Paired",
     "ChargeLimit.Heat.Regularized",
     "ChargeLimit.Heat.Gaps.Expression",
+    "ChargeLimit.Heat.Gaps.NoChiralFlux",
+    "ChargeLimit.Heat.Gaps.ThreeRays",
+    "ChargeLimit.Heat.Gaps.SpinTurn",
+    "ChargeLimit.Heat.Gaps.Ray",
 )
 
 

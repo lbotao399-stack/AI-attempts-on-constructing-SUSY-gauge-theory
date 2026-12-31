@@ -642,6 +642,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Evolution.generator
 #check ChargeLimit.Heat.Evolution.domain
 #check ChargeLimit.Heat.Evolution.generator_value
+#check ChargeLimit.Heat.Gaps.Expression.intersection
+#check ChargeLimit.Heat.Gaps.Expression.same_closure
+#check ChargeLimit.Heat.Gaps.Expression.formal
+#check ChargeLimit.Heat.Gaps.Calculus.mixed
+#check ChargeLimit.Heat.Gaps.Calculus.inverse
+#check ChargeLimit.Heat.Evolution.smooth_iff
+#check ChargeLimit.Heat.Evolution.preserves
+#check ChargeLimit.Heat.Evolution.momentum
+#check ChargeLimit.Heat.Gaps.Calculus.pure
+#check ChargeLimit.Heat.Gaps.Calculus.polynomial_central
+#check ChargeLimit.Heat.Evolution.time_graph
+#check ChargeLimit.Heat.Evolution.translation_iff
+#check ChargeLimit.Heat.Evolution.covariant
+#check ChargeLimit.Heat.Evolution.ground
+#check ChargeLimit.Heat.Evolution.kernel
+#check ChargeLimit.Heat.ShiftLaw.faithful
+#check ChargeLimit.Heat.ShiftLaw.one_level
+#check ChargeLimit.Heat.Gaps.three_rays_iff
+#check ChargeLimit.Heat.Gaps.one_ray_iff
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1267,6 +1286,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Evolution.generator
 #print axioms ChargeLimit.Heat.Evolution.domain
 #print axioms ChargeLimit.Heat.Evolution.generator_value
+#print axioms ChargeLimit.Heat.Gaps.Expression.intersection
+#print axioms ChargeLimit.Heat.Gaps.Expression.same_closure
+#print axioms ChargeLimit.Heat.Gaps.Expression.formal
+#print axioms ChargeLimit.Heat.Gaps.Calculus.mixed
+#print axioms ChargeLimit.Heat.Gaps.Calculus.inverse
+#print axioms ChargeLimit.Heat.Evolution.smooth_iff
+#print axioms ChargeLimit.Heat.Evolution.preserves
+#print axioms ChargeLimit.Heat.Evolution.momentum
+#print axioms ChargeLimit.Heat.Gaps.Calculus.pure
+#print axioms ChargeLimit.Heat.Gaps.Calculus.polynomial_central
+#print axioms ChargeLimit.Heat.Evolution.time_graph
+#print axioms ChargeLimit.Heat.Evolution.translation_iff
+#print axioms ChargeLimit.Heat.Evolution.covariant
+#print axioms ChargeLimit.Heat.Evolution.ground
+#print axioms ChargeLimit.Heat.Evolution.kernel
+#print axioms ChargeLimit.Heat.ShiftLaw.faithful
+#print axioms ChargeLimit.Heat.ShiftLaw.one_level
+#print axioms ChargeLimit.Heat.Gaps.three_rays_iff
+#print axioms ChargeLimit.Heat.Gaps.one_ray_iff
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1552,5 +1590,9 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Paired true
   checkInput env `ChargeLimit.Heat.Regularized true
   checkInput env `ChargeLimit.Heat.Gaps.Expression true
+  checkInput env `ChargeLimit.Heat.Gaps.NoChiralFlux true
+  checkInput env `ChargeLimit.Heat.Gaps.ThreeRays true
+  checkInput env `ChargeLimit.Heat.Gaps.SpinTurn true
+  checkInput env `ChargeLimit.Heat.Gaps.Ray true
 
 end ChargeLimitAudit

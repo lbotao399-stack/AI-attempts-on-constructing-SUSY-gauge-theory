@@ -70,6 +70,8 @@ import ChargeLimit.JetLine
 import ChargeLimit.GapInsertion
 import ChargeLimit.GapMeasured
 import ChargeLimit.OperatorGenerator
+import ChargeLimit.CoreVacuum
+import ChargeLimit.CoreRotation
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

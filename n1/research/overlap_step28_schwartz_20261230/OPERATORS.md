@@ -1,6 +1,6 @@
 # Operators obtained before continuous rotations
 
-[Guide](README.md) · [Joint Ward and spectrum proof](GAPS.md) · [Heat flow](FLOW.md) · [Later physical charges](PROOF.md)
+[Guide](README.md) · [Joint Ward and spectrum proof](GAPS.md) · [The common domain](SMOOTH.md) · [Heat flow](FLOW.md) · [Later physical charges](PROOF.md)
 
 ## Results
 
