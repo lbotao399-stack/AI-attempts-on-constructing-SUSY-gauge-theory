@@ -34,6 +34,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
 | `ConvergesFromCutoffs`, `RootFromOneLattice` (`Statements/OneLattice.lean`) | the convergence in `LatticeLimit` follows from the limits of smeared words on the lattice of `Paper.Target`; `Paper.SuperYangMills` follows from inputs with one lattice | 14–16 | `TargetReconstruction/OneLattice.lean` |
 | `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
+| `rotation_of_reference`, `rotation_of_whole`, `rotation_iff` (no separate statement file) | the right angles hold in the limit if whole words have the same limits as words of local fields that turn exactly; the comparison stays open | 17 | `TargetReconstruction/WholeWords.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -377,6 +378,24 @@ All four are closed. They separate the exact part of the clause `TurnLaws.rotati
 
 A turn is a reflection after an exchange of two axes. The invariance under both is proved in the packets 109 and 112, and the action on the fine links in 110. `compile.py` reads these files in `n1/research/native_referee_source_packet{108,109,110,112}_20261230`; nothing is copied.
 To compile it: `compile.py` with the module name `TargetReconstruction.TurnDefect` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`, and with `Paper.Symmetry`, `Paper.Bilinear`, `Paper.Average`, `Paper.Positivity` of the same branch.
+
+## `rotation_of_reference`: right angles from whole words
+
+`DefectsVanish` asks for words that contain fields and turned fields. Upstream's packet 211 (§§3, 4) compares only whole words. This is enough:
+
+```lean
+theorem TargetReconstruction.rotation_of_reference   -- HasReference gives the clause TurnLaws.rotation
+theorem TargetReconstruction.rotation_of_whole       -- the same, if the defects of the reference only tend to zero
+theorem TargetReconstruction.rotation_iff            -- without a reference the comparison is the conclusion
+```
+
+`HasReference o d c β N F` says: there are local fields `R n` (`SiteFields`, on lattices and with couplings of their own) that turn exactly at each site, and for each word with separate supports the values in `R n` and in `F n` have the difference zero in the limit.
+
+**Both parts of `HasReference` are open**, for all labels. The comparison is the estimate of packet 211, §3, which is written for the target labels. The exact turns need a construction of `R n`: packet 211 has the exact symmetry of the reference only after the limit of the cutoff, and at the cutoff "if the chosen finite auxiliary history is equivariant". So Step 17 is not finished by this.
+
+A condition that would say nothing: that the word with turned labels and the word of the turned fields have the same limit. By `rotation_iff` this is equivalent to the conclusion, word by word. The same holds for a reference that is only a functional on words.
+
+`HasReference` and `DefectsVanish` are two sufficient conditions; neither is derived from the other here.
 
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
