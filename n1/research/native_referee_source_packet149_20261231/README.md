@@ -1,0 +1,7 @@
+# Referee source packet 149 — actual first fitted unmarked output and sharp-height obstruction
+
+- Actual first compound RG source installs the fitted fermionic wave, periodic gauge response and short cancellations on the single selected law, with exact no-hole determinant and scalar increment. Cold2 and D01 independently narrow accepted the wave/normalization algebra and source estimates. The final all-axis AP finite test is the **original** diagonal W^chi from the prior hierarchy, not the alternative transverse-sign-average formula; the appended reconciliation specifies the exact continuation. The outgoing first unmarked state has o(w) regular norm, exponentially small forced norm and one scalar fit, and reenters the ordinary hierarchy as a special finite prefix. Ordinary all-depth trajectory, marked response and nonzero continuum normalization remain separate.
+- Candidate simultaneous coupling splice uses the actual first prefix and one bare beta, keeping any required Ward nonidentity and later modified ordinary center bounds explicit.
+- Independent sharp-height obstruction: two arbitrarily close native heights can evade all fixed smooth projected paired-moment tests while a separately resolved sharp cell remains large. U13/B7 independently checked exact finite algebra and rational cases; not a Wilson-geometry or full signed marked-source counterexample.
+
+No rubric or score change.

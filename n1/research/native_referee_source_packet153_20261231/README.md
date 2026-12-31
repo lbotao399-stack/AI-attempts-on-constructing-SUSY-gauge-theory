@@ -1,0 +1,8 @@
+# Referee source packet 153 — common-bare tangent source and finite radial free producer
+
+- Actual common-bare variable-order scalar comparison receiver: both compensated densities at the same intermediate physical box are bounded, so their quotient controls the scalar difference; equality of the individual auxiliary normalizations is not assumed. Actual ordinary tangent mass/axial endpoint Ward/Schur elimination is independently narrow accepted on the modified hard-initial metric. The shared-prefix high-order exact reentry and six-mid-pair ratio are source candidates in this packet; a complete common two-scheme estimate is not asserted here.
+- Actual fine site-plane conditional heat Gram factorization, candidate; it concerns the doubled fine gauge geometry and actual positive heat channels, not the normalized physical sharp overlap comparison.
+- Concrete full nonlinear radial Raw triangular automorphism and unconstrained ideal/free derivative transport, independently accepted by D01 and B1. Actual typed Ops and separated Gaussian data constructors, plus exact finite radial gauge, inverse-row rotation and finite-mode mixed Wick/OS checks. Lean source definitions remain uncompiled; native raw law and Axioms registration still open.
+- Conditional discrete refined Kato interpolation receiver with sharp scalar constant and actual local anchor parallel transport. Quantitative discrete polar/naive/doubler curvature bounds and conversion to genuine hard owner action remain separate; this is not a lattice concentration or measure estimate.
+
+No score change.

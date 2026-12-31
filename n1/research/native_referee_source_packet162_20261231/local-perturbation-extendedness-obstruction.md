@@ -1,0 +1,9 @@
+# Actual local link perturbation scale obstruction, not a Wilson-law counterexample
+
+Use B7-actual-local-gauge-displacement-Pf-comparison-from-order-uniform-raw-source-dec31.md §1, independently accepted. Two actual admitted U,U' differing on V≥1 deterministic bare links satisfy endpoint resolvent envelope
+|ΔD_{xy}|≤C Σ_{z∈S+} exp[-c(d(x,z)+d(y,z))],
+with |S+|≤CV and bounded finite spin/color multiplicity. No interpolation.
+
+Let L be any actual low subspace of D(U) with ||Dψ||₂≤u||ψ||₂ for every ψ in L. Suppose the strong deterministic extendedness bound sup_x ||ψ(x)||≤H a²||ψ||₂ holds for every ψ in L, with H allowed subpower. Then each inner sum over y is at most C H a²||ψ||₂. Write g(x)=Σ_z exp[-c d(x,z)]. Uniform torus polynomial volume growth and distinct anchors give sup g≤C and Σ_x g≤CV, hence ||g||₂≤C√V. Consequently ||ΔD ψ||₂≤C H a²√V ||ψ||₂ and ||D'ψ||₂≤(u+C H a²√V)||ψ||₂. By actual D'†D' minmax, dim L singular modes remain below this increased cutoff regardless of chosen admitted changed values.
+
+On fixed plateau actual m=aρ with ρ^{-1}=subexponential in cutoff N and a exponentially small, V≤poly(N), H=subpower gives H a²√V=o(aρ). Thus an arbitrary finite/polylog-size local link replacement cannot push such an existing extended near-mass subspace out of a slightly widened near-mass window. This is a deterministic limitation on using B7's fixed-support conditional gauge small-ball transfer, not evidence that a delocalized nearzero subspace actually exists under the physical gauge law. Coherent large-support perturbation or genuine effective coarse spectral analysis remains necessary if this branch contributes. No score claim.
