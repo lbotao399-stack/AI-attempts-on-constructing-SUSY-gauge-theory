@@ -1,6 +1,6 @@
 # Continuation of actual four-phase estimate (#2392), §4 (#2393)
 
-Root checked the trace/rank-halving derivation and old-span algebra independently; additional U13/D01 peer check pending. No score or full gate.
+Root checked the trace/rank-halving derivation and old-span algebra independently; D01 independently narrow accepted §§1–6, additional U13 peer pending. No score or full gate.
 
 ## 5. Rank-free strong operator localization by normalized trace and iterative rank halving
 
