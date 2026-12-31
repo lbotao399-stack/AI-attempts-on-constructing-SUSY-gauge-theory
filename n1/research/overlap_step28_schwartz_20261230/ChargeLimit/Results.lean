@@ -67,6 +67,8 @@ import ChargeLimit.SelectedFlux
 import ChargeLimit.FlatWard
 import ChargeLimit.FlatBands
 import ChargeLimit.JetLine
+import ChargeLimit.GapInsertion
+import ChargeLimit.GapMeasured
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

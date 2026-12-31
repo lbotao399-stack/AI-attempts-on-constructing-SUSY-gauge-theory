@@ -606,6 +606,26 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Jets.identity
 #check ChargeLimit.Heat.Jets.Motion.right
 #check ChargeLimit.Heat.Jets.Motion.left
+#check ChargeLimit.Heat.Gaps.propagate
+#check ChargeLimit.Heat.Gaps.middle
+#check ChargeLimit.Heat.Gaps.induction
+#check ChargeLimit.Heat.Gaps.Calculus.positive
+#check ChargeLimit.Heat.Gaps.Insert.system
+#check ChargeLimit.Heat.Gaps.System.ward
+#check ChargeLimit.Heat.Gaps.System.mates
+#check ChargeLimit.Heat.Gaps.System.pauli
+#check ChargeLimit.Heat.Gaps.System.words
+#check ChargeLimit.Heat.Gaps.recover_points
+#check ChargeLimit.Heat.Gaps.recover_gaps
+#check ChargeLimit.Heat.Gaps.place_line
+#check ChargeLimit.Heat.Gaps.turn_det
+#check ChargeLimit.Heat.Gaps.turn_norm
+#check ChargeLimit.Heat.Gaps.distinct
+#check ChargeLimit.Heat.Gaps.Turns.plane
+#check ChargeLimit.Heat.Gaps.Vanishes.distinct
+#check ChargeLimit.Heat.Gaps.Data.slice
+#check ChargeLimit.Heat.Gaps.Data.laws
+#check ChargeLimit.Heat.Gaps.Data.selected
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1195,6 +1215,26 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Jets.identity
 #print axioms ChargeLimit.Heat.Jets.Motion.right
 #print axioms ChargeLimit.Heat.Jets.Motion.left
+#print axioms ChargeLimit.Heat.Gaps.propagate
+#print axioms ChargeLimit.Heat.Gaps.middle
+#print axioms ChargeLimit.Heat.Gaps.induction
+#print axioms ChargeLimit.Heat.Gaps.Calculus.positive
+#print axioms ChargeLimit.Heat.Gaps.Insert.system
+#print axioms ChargeLimit.Heat.Gaps.System.ward
+#print axioms ChargeLimit.Heat.Gaps.System.mates
+#print axioms ChargeLimit.Heat.Gaps.System.pauli
+#print axioms ChargeLimit.Heat.Gaps.System.words
+#print axioms ChargeLimit.Heat.Gaps.recover_points
+#print axioms ChargeLimit.Heat.Gaps.recover_gaps
+#print axioms ChargeLimit.Heat.Gaps.place_line
+#print axioms ChargeLimit.Heat.Gaps.turn_det
+#print axioms ChargeLimit.Heat.Gaps.turn_norm
+#print axioms ChargeLimit.Heat.Gaps.distinct
+#print axioms ChargeLimit.Heat.Gaps.Turns.plane
+#print axioms ChargeLimit.Heat.Gaps.Vanishes.distinct
+#print axioms ChargeLimit.Heat.Gaps.Data.slice
+#print axioms ChargeLimit.Heat.Gaps.Data.laws
+#print axioms ChargeLimit.Heat.Gaps.Data.selected
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1462,5 +1502,20 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Jets.Positive true
   checkInput env `ChargeLimit.Heat.Jets.Dominates true
   checkInput env `ChargeLimit.Heat.Jets.Bound true
+  checkInput env `ChargeLimit.Heat.Gaps.Derivatives true
+  checkInput env `ChargeLimit.Heat.Gaps.Plane true
+  checkInput env `ChargeLimit.Heat.Gaps.Calculus true
+  checkInput env `ChargeLimit.Heat.Gaps.Preserves true
+  checkInput env `ChargeLimit.Heat.Gaps.Legs.Grading true
+  checkInput env `ChargeLimit.Heat.Gaps.Join true
+  checkInput env `ChargeLimit.Heat.Gaps.Cut true
+  checkInput env `ChargeLimit.Heat.Gaps.System true
+  checkInput env `ChargeLimit.Heat.Gaps.Insert true
+  checkInput env `ChargeLimit.Heat.Gaps.Commute true
+  checkInput env `ChargeLimit.Heat.Gaps.Separate true
+  checkInput env `ChargeLimit.Heat.Gaps.Permutes true
+  checkInput env `ChargeLimit.Heat.Gaps.Turns true
+  checkInput env `ChargeLimit.Heat.Gaps.Slabs true
+  checkInput env `ChargeLimit.Heat.Gaps.Data true
 
 end ChargeLimitAudit

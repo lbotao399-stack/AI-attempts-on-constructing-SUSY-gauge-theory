@@ -239,6 +239,21 @@ INPUTS = (
     "ChargeLimit.Heat.Jets.Positive",
     "ChargeLimit.Heat.Jets.Dominates",
     "ChargeLimit.Heat.Jets.Bound",
+    "ChargeLimit.Heat.Gaps.Derivatives",
+    "ChargeLimit.Heat.Gaps.Plane",
+    "ChargeLimit.Heat.Gaps.Calculus",
+    "ChargeLimit.Heat.Gaps.Preserves",
+    "ChargeLimit.Heat.Gaps.Legs.Grading",
+    "ChargeLimit.Heat.Gaps.Join",
+    "ChargeLimit.Heat.Gaps.Cut",
+    "ChargeLimit.Heat.Gaps.System",
+    "ChargeLimit.Heat.Gaps.Insert",
+    "ChargeLimit.Heat.Gaps.Commute",
+    "ChargeLimit.Heat.Gaps.Separate",
+    "ChargeLimit.Heat.Gaps.Permutes",
+    "ChargeLimit.Heat.Gaps.Turns",
+    "ChargeLimit.Heat.Gaps.Slabs",
+    "ChargeLimit.Heat.Gaps.Data",
 )
 
 
