@@ -6,7 +6,7 @@ import TargetReconstruction.Statements.FluxInputs
 The lattice has the translations and the right angles. `RotationFromStress` says that the Euclidean correlations then have all rotations of `SU(2) × SU(2)`, for all labels, if there is a stress tensor
 among the labels whose flux around each field is the infinitesimal motion of this field. `ConeFromFlux` gives the forward cone that this proof needs, from the flux of the supercurrent and the right angles.
 Both are closed statements about `G` and the labels. No renormalization group and no lattice occurs. `RotationFromStress` is proved in
-`TargetReconstruction/RotationFromStress.lean`; `ConeFromFlux` is *not proved yet.*
+`TargetReconstruction/RotationFromStress.lean`; `ConeFromFlux` in `TargetReconstruction/ConeFromFlux.lean`.
 
 | hypothesis | step of the paper |
 |---|---|

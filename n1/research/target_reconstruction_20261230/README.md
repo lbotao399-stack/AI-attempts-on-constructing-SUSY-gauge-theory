@@ -27,7 +27,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
 | `ChargeExtension` (`Statements/ChargeExtension.lean`) | charges that are given on words extend to all smooth vectors and satisfy `ChargeLaws`; one vacuum | 28–30, for the gap theorem | `TargetReconstruction/ChargeExtension.lean` |
 | `RotationFromStress` (`Statements/RotationFromStress.lean`) | right angles, the forward cone and a stress tensor with its Ward identity give all rotations | 17 | `TargetReconstruction/RotationFromStress.lean` |
-| `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone | 19(b), 23(a) | no |
+| `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone and the Ward identity of the charges | 19(b), 23(a) | `TargetReconstruction/ConeFromFlux.lean` |
+| `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -209,7 +210,7 @@ theorem TargetReconstruction.rotationFromStress : RotationFromStress
 | Hypothesis | Step | In the paper |
 |---|---|---|
 | `RightAngles`: the conditions of `Euclidean`, with the right angles in place of all rotations | 14–18, 20 | yes |
-| `EuclideanCone`: the forward cone for the Euclidean correlations; it is the first conclusion of `ConeFromFlux`, which is not proved here | 19(b) | yes |
+| `EuclideanCone`: the forward cone for the Euclidean correlations; it is the first conclusion of `ConeFromFlux` | 19(b) | yes |
 | `StressLaws`: a stress tensor among the labels, whose flux around a field is the infinitesimal motion of this field | 26(a), 27(a), 17 | yes |
 
 1. The two-point function of the stress tensor is a positive measure in the momenta inside the cone. By the right angles and the conservation law each of its functions on spheres is a polynomial of bounded degree, and the values at different radii are compared by the equations of the conservation law. The result is the bound `C r⁻⁶`: the stress tensor at the distance `r` has the norm `C r⁻³`.
@@ -220,3 +221,25 @@ theorem TargetReconstruction.rotationFromStress : RotationFromStress
 The paper first proves the covariance of the two-point functions of the current multiplet, with an estimate at short distance. Neither is used here.
 
 The proof uses no theorem of this directory that assumes `Euclidean`, `Wightman` or a Ward identity of the charges, so there is no circle with `Reconstruction`, `ChargeExtension`, `SectorWard` and `WardFromFlux`.
+
+## `ConeFromFlux`: the forward cone from the flux of the supercurrent, with the right angles only
+
+```lean
+theorem TargetReconstruction.coneFromFlux : ConeFromFlux
+theorem TargetReconstruction.Cone.rightUpperVacuum : RightUpperVacuum
+```
+
+Both are closed statements without another hypothesis. `ConeFromFlux`: for every type of labels and all correlations `G`, `RightAngles o G`, `TargetLabels`, `LabelLaws` and `FluxLaws` give `EuclideanCone o G` and the Ward identity of the charges for all words at different points. It does not finish Step 19 (b): these conditions have to be proved for the limit of the lattice.
+
+`RightUpperVacuum` is `UpperVacuum` with `RightAngles` in place of `Euclidean`: a vacuum energy density that is at most zero is zero. `UpperVacuum` assumes all rotations. They come from `RotationFromStress`, which needs the cone, and the cone needs this vacuum value, so at this place only the version with the right angles can be used.
+
+The argument is that of `overlap_forward_cone_dec26.md`. It is split into 20 closed statements (`Cone/Nodes.lean`); `Cone/Assembly.lean` puts them together.
+
+1. *The current.* The time component of the current, smeared over a ball of radius `R` and in the time on the scale of the time itself, has a two-point function of the form: vacuum value times the volume, plus an odd smooth function of the time, plus an error of the order `R` with a power of the inverse time. Positivity removes the odd function up to any power of the time, and it shows that the vacuum value is not negative. By `FluxLaws` this value is zero, so the norm is much smaller than the square root of the volume.
+2. *Words in one hyperplane.* By reflection positivity the flux beside such a word is at most the product of the norms of the plates and of the mean of the translates of the word. The two time sides together are an odd smooth function of the time. Plates at several times, with coefficients that remove the low orders, make the side faces small. So the Ward identity holds for words in a hyperplane, for each of the four axes by the right angles.
+3. *The cone for these words.* The charges are then well defined on the vectors of the words in a hyperplane that contains the time axis, and the positivity of `{Q,Q*}` gives `H ≥ |P|` there.
+4. *All words.* The cone makes the correlations analytic in the differences of the points, and the Ward identity vanishes with all derivatives at a hyperplane. By induction on the number of fields it holds for all words, and so does the cone.
+
+Two points differ from the note. `RightAngles.bound` bounds only smeared fields, so all estimates are for fields that are smeared in the time. And any power of the time in this bound is enough.
+
+The proof uses no theorem of this directory that assumes `Euclidean`, `Wightman` or a Ward identity of the charges: not `Reconstruction`, `ChargeExtension`, `SectorWard` or `WardFromFlux`, and not `RotationFromStress`.
