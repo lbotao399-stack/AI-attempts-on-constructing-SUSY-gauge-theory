@@ -1,0 +1,17 @@
+'XuGap.ActualRepairMarkHaloLocality851.nativeReachAmbient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.ambientReachNative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.reachMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.actualHaloReachEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.actualNativeOwnerSetSame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.actualRLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.markStatusFromReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.actualNativeOwnerSetFromRawHalo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.windowPairDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.seenWindowOwnerHalo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairMarkHaloLocality851.actualWindowMarkFromRawHalo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
