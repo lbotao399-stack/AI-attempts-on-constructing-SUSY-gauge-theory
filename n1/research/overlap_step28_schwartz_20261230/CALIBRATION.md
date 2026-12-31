@@ -6,7 +6,9 @@ The six numbers are **derived readings**. Four are of order two
 and two are of order three. The latter two use the two basis
 currents separately. They require no guessed ratio of their
 coefficients. A single successful index suffices. The proof of
-existence uses a fixed countable library.
+existence uses a fixed countable library. The [finite signed
+estimator](ESTIMATOR.md) pools that library without selecting
+an index in advance.
 
 The results have two scopes.
 

@@ -54,6 +54,9 @@ a preassigned reference](REFERENCE.md) gives a prescribed spectator
 and a direct finite-cutoff tuning formula under its comparison
 assumptions. The [operator identities](NORMALIZATION.md) explain
 the normalization in both approaches.
+The [finite estimator](ESTIMATOR.md) uses measurements on one
+chosen open patch at each of orders two and three, with explicit
+order of limits and a joint subsequence theorem.
 
 ## Quantifiers of the stronger result
 

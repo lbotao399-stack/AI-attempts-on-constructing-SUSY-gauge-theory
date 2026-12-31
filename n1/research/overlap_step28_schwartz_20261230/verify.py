@@ -413,6 +413,13 @@ INPUTS = (
     "ChargeLimit.Intrinsic.WordConstruction",
     "ChargeLimit.Intrinsic.Normalized",
     "ChargeLimit.Intrinsic.Construction",
+    "ChargeLimit.Intrinsic.combine",
+    "ChargeLimit.Intrinsic.weights",
+    "ChargeLimit.Intrinsic.finiteSix",
+    "ChargeLimit.Intrinsic.pool",
+    "ChargeLimit.Intrinsic.estimator",
+    "ChargeLimit.Intrinsic.Numerical",
+    "ChargeLimit.Intrinsic.SamePatch",
 )
 
 

@@ -120,6 +120,7 @@ import ChargeLimit.CubeAligned
 import ChargeLimit.CubeBridge
 import ChargeLimit.BornTarget
 import ChargeLimit.IntrinsicWords
+import ChargeLimit.IntrinsicPatches
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

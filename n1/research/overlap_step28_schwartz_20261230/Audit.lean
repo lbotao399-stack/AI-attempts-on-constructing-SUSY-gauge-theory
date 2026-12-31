@@ -1289,6 +1289,21 @@ open ChargeLimit.Physical
 #check ChargeLimit.Intrinsic.measured_criterion
 #check ChargeLimit.Intrinsic.WordTests.axioms
 #check ChargeLimit.Intrinsic.word_criterion
+#check ChargeLimit.Intrinsic.accessible_momentum
+#check ChargeLimit.Intrinsic.accessible_test
+#check ChargeLimit.Intrinsic.accessible_words
+#check ChargeLimit.Intrinsic.finite_limit
+#check ChargeLimit.Intrinsic.finite_six
+#check ChargeLimit.Intrinsic.schedule
+#check ChargeLimit.Intrinsic.subtotal_limit
+#check ChargeLimit.Intrinsic.estimate_limit
+#check ChargeLimit.Intrinsic.pool_limit
+#check ChargeLimit.Intrinsic.estimate_signed
+#check ChargeLimit.Intrinsic.shared_schedule
+#check ChargeLimit.Intrinsic.estimate_canonical
+#check ChargeLimit.Intrinsic.numerical_iff
+#check ChargeLimit.Intrinsic.Numerical.construct
+#check ChargeLimit.Intrinsic.identify_patches
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2561,6 +2576,21 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Intrinsic.measured_criterion
 #print axioms ChargeLimit.Intrinsic.WordTests.axioms
 #print axioms ChargeLimit.Intrinsic.word_criterion
+#print axioms ChargeLimit.Intrinsic.accessible_momentum
+#print axioms ChargeLimit.Intrinsic.accessible_test
+#print axioms ChargeLimit.Intrinsic.accessible_words
+#print axioms ChargeLimit.Intrinsic.finite_limit
+#print axioms ChargeLimit.Intrinsic.finite_six
+#print axioms ChargeLimit.Intrinsic.schedule
+#print axioms ChargeLimit.Intrinsic.subtotal_limit
+#print axioms ChargeLimit.Intrinsic.estimate_limit
+#print axioms ChargeLimit.Intrinsic.pool_limit
+#print axioms ChargeLimit.Intrinsic.estimate_signed
+#print axioms ChargeLimit.Intrinsic.shared_schedule
+#print axioms ChargeLimit.Intrinsic.estimate_canonical
+#print axioms ChargeLimit.Intrinsic.numerical_iff
+#print axioms ChargeLimit.Intrinsic.Numerical.construct
+#print axioms ChargeLimit.Intrinsic.identify_patches
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2994,5 +3024,12 @@ run_cmd do
   checkInput env `ChargeLimit.Intrinsic.WordConstruction true
   checkInput env `ChargeLimit.Intrinsic.Normalized
   checkInput env `ChargeLimit.Intrinsic.Construction
+  checkInput env `ChargeLimit.Intrinsic.combine true
+  checkInput env `ChargeLimit.Intrinsic.weights true
+  checkInput env `ChargeLimit.Intrinsic.finiteSix true
+  checkInput env `ChargeLimit.Intrinsic.pool true
+  checkInput env `ChargeLimit.Intrinsic.estimator true
+  checkInput env `ChargeLimit.Intrinsic.Numerical true
+  checkInput env `ChargeLimit.Intrinsic.SamePatch true
 
 end ChargeLimitAudit
