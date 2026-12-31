@@ -1,0 +1,15 @@
+/-! Appended to the pinned statement and roster comparison from #2691. -/
+
+run_cmd do
+  let prev := (← getConstInfo ``ChargedWave.WaveData.charged).type
+  liftTermElabM do
+    forallBoundedTelescope prev (some 7) fun xs goal => do
+      unless xs.size == 7 do throwError "unexpected parameter count"
+      let candidate := mkAppN (mkConst ``MarkedProduct.for_estimates) #[xs[0]!, xs[4]!, xs[1]!, xs[5]!]
+      let want := goal.replace fun e =>
+        if e.isAppOfArity ``ChargedWave.Pair 2 then
+          some (mkAppN (mkConst ``MarkedProduct.Original) e.getAppArgs) else none
+      unless goal != want do throwError "missing charged pair"
+      unless ← isDefEq (← inferType candidate) (← mkArrow want goal) do
+        throwError "different estimate input or target"
+      logInfo "matched new supplier at the original charged projection"
