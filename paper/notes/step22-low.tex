@@ -1,0 +1,64 @@
+\paragraph{Low products and their short-distance limits.}
+Use the selected massless law on the fine gauge lattice with fermions on the actual two-link lattice. Denote by $a_q=a_0L^{-q}$ the retained spacings of the ordinary reference trajectory below the fixed first compound step. Write $\omega$ for the limiting low-field functional, first taking the cutoff limit at each retained period and then taking the period limit. Its six quadratic and twenty-four curvature–gluino directions are normalized by the actual marked transfer. In particular
+\[
+ \frac{\operatorname{Tr}(\sigma_a U_p)}{2i}
+       =-\frac12 k^a(U_p),\qquad
+ k(U_p)=(U_p-U_p^{-1})/2,
+\]
+in the Lie basis $T_a=-i\sigma_a/2$. The fine-to-mid constant-curl factor is $1/4$, so the first odd reading has the coefficient $-1/8$, included in its inverse matrix once. The bilinear subtraction $-6$ is exactly the local field-order contact: $-\sum(CP_\pm)_{ij}(C^{-1})_{ij}=\operatorname{Tr}P_\pm=2$ per colour. No pointwise vacuum division is involved.
+
+The reflected form of the low fields is positive on each coordinate half-space in the cutoff limit at a fixed period. To obtain this form, use their matched ordinary intermediate birth at
+$t=\lfloor(\log_L\log x_N)/8\rfloor$ and the same physical marked coefficients in the auxiliary heat comparison. The fine reflection planes are site planes, so the heat Gram form factors conditional on the tangential gauge links on the planes. The first compound ratio is fixed, and the two adjusted histories have a common ordinary continuation. Their compensated densities differ by $2^{-(N-1-t)}\exp(C(1+x_t)V_t)$, with $V_t=O_d((\log x_N)^{1/2})$ at fixed period $d$; division uses the selected integrated physical vacuum. The intermediate birth and microscopic birth have the same low limit by the zero-reading contraction. Thus the one-face microscopic strength need not itself be reflection covariant at finite spacing.
+
+The bound on a finite word in a buffered cell is uniform in the period. For a cell side $\ell$ and $M=d/\ell$ cells in each direction, repeat the word in every cell using the reflected orientations. The marked norm is a supremum over roots, with separate label sets and fixed radii per label. Connected support forces an entry meeting distinct cells to read both supports, providing the extra cover weight. At the first compound step a nonzero monomial has at most twelve raw slots at each mid root; a fine flag meets only boundedly many such roots. Thus the first-step estimate has a fixed flag cost, not a factorial in the total number of marks. The filled value is bounded by $\kappa^{M^4}$ times the product of profile and auxiliary norms. Four applications of reflection Schwarz give
+\[
+ \big|\omega_d(A)\big|
+ \leq \kappa\,\|Y\|_{L^1}\prod_i\|f_i\|_{C^4},
+\]
+for a buffered cell word $A$ with auxiliary factor $Y$, independently of $d$.
+
+Let $O_i^{[q]}$ be the actual normalized low fields at scale $q$, expressed in the fixed reference labels, and let
+$f_i^{[q]}(x)=f_i(x/a_q)$ for fixed pairwise separated compact profiles.
+Write $n_F,n_\lambda$ for the total numbers of curvature and gluino factors. With
+$\widehat S_q=t_q\sqrt{\beta_q}$, their short-distance comparison is
+\[
+ \widehat S_q^{n_F}h^{n_\lambda}
+ \omega\!\left(\prod_i O_i^{[q]}(f_i^{[q]})\right)
+   =\left\langle\prod_i\Phi_i(f_i)\right\rangle_0+o(1).
+ \tag{SD}
+\]
+Here $\Phi_i$ are the corresponding free Wick monomials of three Maxwell fields and one adjoint Majorana field. The error tends to zero for any fixed number of labels on separated compact profiles. For this comparison, the summed distinguished mark below $q$ contracts by $L^{-29/10}$. The filled-cell estimate with the additional weight
+$L^{(14/5)(q-s)}$ gives the partition remainder $p_q a_q^{14/5}$, where
+$\log p_q=O((1+\log\log x_q)^2)$.
+
+In the ordinary window $[q-K,q+2K]$, keep the conditional noise in the joint Gaussian law. The linear gauge substitution is the stationary curl plus $\mathrm dZ/(t_{s+1}\sqrt{\beta_q})$, with the actual fixed-output covariance on the selected space. The marked-only logarithm consists of chains and closed chains of quadratic forms. The actual minimizing predictor is independent of the tree tag modulo root-fixing gradients; these do not change curls. Hence the full curl mean and covariance do not depend on the tag. The terms with changed external paths, background covariance, omitted windows or unmarked factors have total cost $p_qt_q$ per product of model norms. The exact Gaussian Schur identity and the occupied Wick transfer compose these flat steps. The modified ordinary metric has $H_s(0)=I$, and the spin graph has pole $2p/|p|^2$. The remaining Fourier kernels have one extra inverse power of distance. With $K=\lceil(\log x_q)^u\rceil$, $0<u<1$, the errors $p_qL^{-K/20}$ and $p_q^{CK}t_q$ vanish; this proves (SD) for the low fields of this law.
+
+\paragraph{The two averaged interaction tests (Step 22).}
+Choose one fixed conjugate pair of charged bilinear labels $M_-,M_+$ in this reference family. Its normalization includes the finite limiting mass mixing and the product of actual mass responses. The endpoint identity gives
+$\beta_q/\log(1/a_q)\to3/\pi^2$ and
+$K_q=(\beta_0/\beta_q)\prod_{s<q}\lambda_s\to K_\infty>0$.
+Consequently, for $r=a_q$ and $f_r(x)=f(x/r)$,
+$r^{-1}\log(1/r)M_\pm(f_r)$ has the free charged Wick normalization with one fixed positive coefficient $A$ (the same coefficient on both chiralities).
+
+Take $g\geq0$ smooth, compactly supported near $-e_3/4$,
+$\int g>0$, and $f(x)=\overline{g(\theta x)}$, where $\theta$ reverses target time. Their supports are strictly time ordered, $f$ later than $g$. On a common sequence $r_n=a_{q_n}\to0$, the word
+\[
+ w_n=\big[r_n^{-2}\log^2(r_n)M_-(f_{r_n}),\ M_+(g_{r_n})\big]
+\]
+satisfies
+\[
+ \omega(w_n)\longrightarrow c=
+ A^2\frac3{\pi^4}\int\!\!\int
+                   \frac{f(x)g(y)}{|x-y|^6}\,dx\,dy>0 .
+\]
+The unnormalized profiles contribute $r^8$ and the two-point kernel contributes $r^{-6}$, so their combined scaling is $r^2$; neither test is divided by its integral. For any fixed sufficiently large $T$, put the reversed adjoint of $w_n$ a further distance $Tr_n$ to the later-time side and concatenate it before $w_n$. In the native convention \texttt{Earlier}, the parameter is $-Tr_n$. The supports are strictly separated. By (SD), the reflected doubled word tends to its free value at fixed $T$. Free cross contractions tend to zero as $T\to\infty$, leaving $|c|^2$. Given a tolerance, first choose $T$ and then take $n$ large. This proves the required averaged reflected-square upper estimate with no sector-dependent rescaling.
+
+For the four odd fields choose the same spatial plane $F_{12}$ in the old spin frame and spin indices $(1,4,1,4)$. Use four compact disjoint profiles about equally spaced times, decreasing in target time. Normalize each field by $\widehat S_{q_n}h O_i^{[q_n]}$, a linear combination of the same twenty-four reference strength labels. For unit time differences, stripping positive propagator constants, the three Maxwell pairings have weights
+$1,1/256,1/81$; the signed gluino pairings are $1,0,1/27$.
+The equal matchings have colour factor $9$ and cancel in the fermionic Pfaffian combination of the two-point functions. The distinct matchings have colour factor $3$, giving connected remainder
+\[
+ 3\left[\frac1{256}+\frac1{81}
+            +\frac1{27}\left(1+\frac1{256}\right)\right]
+       =\frac{277}{1728}\ne0 .
+\]
+Sufficiently small fixed smooth bumps preserve this nonzero value. Equation (SD) gives the limits of all six pairs and the four-point function, with the same normalization in every word. For each of the seven words, its reversed adjoint at the additional distance $Tr_n$ has, in the same order of limits, the free factorized square $|\text{mean}|^2$. These are the averaged mean and reflected-square hypotheses of Step 22. The conclusion here concerns the physical low-field functional and its source estimates; the subsequent operator reconstruction and native registration are separate.

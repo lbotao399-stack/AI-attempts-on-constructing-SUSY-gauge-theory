@@ -27,3 +27,39 @@ The [two-page proof fragment](free-sector-source.tex) gives the original running
 ## Compound first gauge block
 
 The [two-page proposition](compound-gauge.tex) gives the exact hard-two/ordinary soft norm completion, the actual rough seed energy estimate, selected Gaussian precision and tag-independent Haar/determinant scalar. The proof uses the fine Wilson action with the actual two-link intermediate gauge field. Compile with [the wrapper](compound-gauge-check.tex). The occupied fermion transfer belongs to the subsequent proof. Supporting source: [#2236](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2236).
+
+
+## First occupied output and continuation
+
+The [two-page proposition](first-output-fit.tex) gives the actual fitted wave, periodic gauge response, short moments and single physical scalar reset on the compound first output, followed by the ordinary modified metric and stationary estimates. Compile with [the wrapper](first-output-fit-check.tex). Source proofs: [#2244](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2244), [#2245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2245).
+
+## Regular occupied-band symbol
+
+The [short derivation](occupied-band.tex) explicitly cancels the principal complex bilinear pole and recovers the full projection, including its zero-momentum limit and derivative. The scalar Clifford identity holds at the full complex zero set of the denominator D. Seven exact native identities are archived in [#2245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2245). Compile with [the wrapper](occupied-band-check.tex).
+
+
+## Common physical trajectory
+
+The [two-page proof](common-schedule.tex) gives the actual common-spacing continuation, arbitrary prescribed finite-order first reentry, tangent endpoint telescope, determining six mid-fermion pair insertions and exact scalar comparison. Compile with [the wrapper](common-schedule-check.tex). The special prefix and ordinary source proofs were independently reviewed and reconciled in [#2253](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2253); this is the unmarked common trajectory and its determining measurement.
+
+## Physical determining support of repaired coefficients
+
+The [one-page derivation](repair-locality.tex) explains the original owner closure, first-fit failed tests, local instruction record and componentwise negative halo. The exact fixed-record schedule locality passed six native checks in [#2247](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2247); variable-record support is the associated mathematical source. Compile with [the wrapper](repair-locality-check.tex).
+
+
+## Actual low-field interaction estimates (Step 22)
+
+The [two-page proof](step22-low.tex) presents the actual low Gram/Volume argument, normalized Short-distance ordinary window, compact conjugate bilinear logarithmic mean and reflected-square upper limit, and the seven odd-strength words with nonzero Wick defect. Compile using [the wrapper](step22-low-check.tex). [#2255](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2255) and [#2256](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2256) contain the underlying actual same-selected source and independent peer receipt. This is the low-field input to the conditional Step 22 sector theorem; native full operator reconstruction is separate.
+
+
+## Actual high retained fields and continuous translations
+
+The [two-page derivation](high-products.tex) presents the retained radial births, ordered block inverses and scalar Taylor corrections, fixed-group contacts and volume bounds, and the connected scalar correction that restores translations. Compile with [the wrapper](high-products-check.tex). The high Products, Volume and Short-distance low matching are independently reviewed in [#2259](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2259).
+
+## Exact free-jet kernel
+
+The [two-page proof](radial-free-kernel.tex) gives the free Maxwell and Majorana equations in the original spinor frame and the arbitrary-order symmetric tensor argument identifying every smooth free jet with the helicity symbol. Compile with [the wrapper](radial-free-kernel-check.tex). The exact off-shell coefficient identity and independent source review are archived in [#2259](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2259).
+
+## Accumulated flat curvature metric
+
+The [one-page argument](flat-history-metric.tex) derives the geometric noise sum and the sharp all-depth ideal curvature covariance estimate. Compile with [the wrapper](flat-history-metric-check.tex). The ideal flat metric is the source estimate in [#2258](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2258); the nonlinear physical pressure estimate is a distinct step.
