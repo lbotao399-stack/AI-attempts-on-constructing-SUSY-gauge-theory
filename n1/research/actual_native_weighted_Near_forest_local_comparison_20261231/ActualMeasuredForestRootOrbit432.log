@@ -1,0 +1,8 @@
+ActualMeasuredForestRootOrbit432.lean:22:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ActualMeasuredForest432.terminal_cons_tail' depends on axioms: [propext]
+'ActualMeasuredForest432.preserves_held_edge' depends on axioms: [propext]
+'ActualMeasuredForest432.root_left_at_terminal' depends on axioms: [propext]
+'ActualMeasuredForest432.realize_terminal_left' depends on axioms: [propext]
+'ActualMeasuredForest432.one_open_adjoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
