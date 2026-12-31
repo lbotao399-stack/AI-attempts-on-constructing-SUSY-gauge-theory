@@ -21,7 +21,11 @@ theorem weight_ne (μ : Fin 4) : weight μ ≠ 0 := by unfold weight; split_ifs 
 
 /-- The Pauli matrices are orthogonal. -/
 theorem trace_sigma (μ ν : Fin 4) : ∑ α, ∑ β, sigma ν β α * sigma μ α β = if μ = ν then 2 else 0 := by
-  fin_cases μ <;> fin_cases ν <;> simp [sigma, pauli, Fin.sum_univ_two, Matrix.one_apply] <;> norm_num
+  have s0 : sigma 0 = pauli 0 := rfl
+  have s1 : sigma 1 = pauli 1 := rfl
+  have s2 : sigma 2 = pauli 2 := rfl
+  have s3 : sigma 3 = 1 := rfl
+  fin_cases μ <;> fin_cases ν <;> simp [s0, s1, s2, s3, pauli, Fin.sum_univ_two, Matrix.one_apply] <;> norm_num
 
 /-- Terms of the variation, with the weight of the current inside. -/
 theorem tensor_sum (μ ν : Fin 4) : variationTensor o j δ z y μ ν = ∑ p : Fin 2 × Fin 2, (sigma ν p.2 p.1 / (8 * weight ν)) •
