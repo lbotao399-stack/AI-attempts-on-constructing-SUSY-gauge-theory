@@ -136,3 +136,9 @@ construction, including the case of different chiral normalizers.
 The actual current and the test use the same matrix sequence for all
 profiles. Existence of such a calibration along the physical curve
 and the bound on the resulting breaking remain analytic requirements.
+
+The [separated free calculation](REFERENCE.md) gives an explicit
+spin and spectator for the second divergence, and proves how to
+use a nonzero reading for both versions of the lattice current.
+[Normalization at orders two and three](NORMALIZATION.md) treats
+the common coefficients of the resulting physical laws.

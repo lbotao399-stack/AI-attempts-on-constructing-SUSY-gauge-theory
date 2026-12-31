@@ -1200,6 +1200,60 @@ open ChargeLimit.Physical
 #check ChargeLimit.Cube.Calibration.quiet
 #check ChargeLimit.Cube.Calibration.first_iff
 #check ChargeLimit.Cube.Calibration.all_orders
+#check ChargeLimit.Born.slash_square
+#check ChargeLimit.Born.from_potential
+#check ChargeLimit.Born.harmonic
+#check ChargeLimit.Born.spin_gradient
+#check ChargeLimit.Born.dirac
+#check ChargeLimit.Born.exterior
+#check ChargeLimit.Born.curvature_sandwich
+#check ChargeLimit.Born.expand_S
+#check ChargeLimit.Born.expand_T
+#check ChargeLimit.Born.first_div
+#check ChargeLimit.Born.second_div
+#check ChargeLimit.Born.Diverges.test
+#check ChargeLimit.Born.size_pos
+#check ChargeLimit.Born.reference
+#check ChargeLimit.Born.explicit
+#check ChargeLimit.Born.first_contract
+#check ChargeLimit.Born.second_contract
+#check ChargeLimit.Born.column_first
+#check ChargeLimit.Born.column_second
+#check ChargeLimit.Born.Within.bound
+#check ChargeLimit.Born.Within.witness
+#check ChargeLimit.Born.UV.fixed
+#check ChargeLimit.Born.UV.constraint
+#check ChargeLimit.Born.Witness.cancellation
+#check ChargeLimit.Born.Witness.independent
+#check ChargeLimit.Born.Witness.rigid
+#check ChargeLimit.Born.signed_columns
+#check ChargeLimit.Born.clover_columns
+#check ChargeLimit.Born.Columns.bound
+#check ChargeLimit.Born.Columns.limit
+#check ChargeLimit.Born.Columns.selection
+#check ChargeLimit.Born.Columns.all_orders
+#check ChargeLimit.Born.exact_signed
+#check ChargeLimit.Born.exact_clover
+#check ChargeLimit.Born.compatible
+#check ChargeLimit.Born.Witness.nonzero
+#check ChargeLimit.Born.Witness.phase
+#check ChargeLimit.Born.Phase.unique
+#check ChargeLimit.Born.rotate_phase
+#check ChargeLimit.Born.energy_identity
+#check ChargeLimit.Born.finite_upper
+#check ChargeLimit.Born.response_countable
+#check ChargeLimit.Born.mean_response
+#check ChargeLimit.Born.observe
+#check ChargeLimit.Born.Observed.modulus
+#check ChargeLimit.Born.identified
+#check ChargeLimit.Born.unique_positive
+#check ChargeLimit.Born.extraction
+#check ChargeLimit.Born.Observed.magnitude
+#check ChargeLimit.Born.Observed.leading
+#check ChargeLimit.Born.reconstruct
+#check ChargeLimit.Born.calibrated
+#check ChargeLimit.Born.fixed_iff
+#check ChargeLimit.Born.FixedTest.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2383,6 +2437,60 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Cube.Calibration.quiet
 #print axioms ChargeLimit.Cube.Calibration.first_iff
 #print axioms ChargeLimit.Cube.Calibration.all_orders
+#print axioms ChargeLimit.Born.slash_square
+#print axioms ChargeLimit.Born.from_potential
+#print axioms ChargeLimit.Born.harmonic
+#print axioms ChargeLimit.Born.spin_gradient
+#print axioms ChargeLimit.Born.dirac
+#print axioms ChargeLimit.Born.exterior
+#print axioms ChargeLimit.Born.curvature_sandwich
+#print axioms ChargeLimit.Born.expand_S
+#print axioms ChargeLimit.Born.expand_T
+#print axioms ChargeLimit.Born.first_div
+#print axioms ChargeLimit.Born.second_div
+#print axioms ChargeLimit.Born.Diverges.test
+#print axioms ChargeLimit.Born.size_pos
+#print axioms ChargeLimit.Born.reference
+#print axioms ChargeLimit.Born.explicit
+#print axioms ChargeLimit.Born.first_contract
+#print axioms ChargeLimit.Born.second_contract
+#print axioms ChargeLimit.Born.column_first
+#print axioms ChargeLimit.Born.column_second
+#print axioms ChargeLimit.Born.Within.bound
+#print axioms ChargeLimit.Born.Within.witness
+#print axioms ChargeLimit.Born.UV.fixed
+#print axioms ChargeLimit.Born.UV.constraint
+#print axioms ChargeLimit.Born.Witness.cancellation
+#print axioms ChargeLimit.Born.Witness.independent
+#print axioms ChargeLimit.Born.Witness.rigid
+#print axioms ChargeLimit.Born.signed_columns
+#print axioms ChargeLimit.Born.clover_columns
+#print axioms ChargeLimit.Born.Columns.bound
+#print axioms ChargeLimit.Born.Columns.limit
+#print axioms ChargeLimit.Born.Columns.selection
+#print axioms ChargeLimit.Born.Columns.all_orders
+#print axioms ChargeLimit.Born.exact_signed
+#print axioms ChargeLimit.Born.exact_clover
+#print axioms ChargeLimit.Born.compatible
+#print axioms ChargeLimit.Born.Witness.nonzero
+#print axioms ChargeLimit.Born.Witness.phase
+#print axioms ChargeLimit.Born.Phase.unique
+#print axioms ChargeLimit.Born.rotate_phase
+#print axioms ChargeLimit.Born.energy_identity
+#print axioms ChargeLimit.Born.finite_upper
+#print axioms ChargeLimit.Born.response_countable
+#print axioms ChargeLimit.Born.mean_response
+#print axioms ChargeLimit.Born.observe
+#print axioms ChargeLimit.Born.Observed.modulus
+#print axioms ChargeLimit.Born.identified
+#print axioms ChargeLimit.Born.unique_positive
+#print axioms ChargeLimit.Born.extraction
+#print axioms ChargeLimit.Born.Observed.magnitude
+#print axioms ChargeLimit.Born.Observed.leading
+#print axioms ChargeLimit.Born.reconstruct
+#print axioms ChargeLimit.Born.calibrated
+#print axioms ChargeLimit.Born.fixed_iff
+#print axioms ChargeLimit.Born.FixedTest.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2786,5 +2894,18 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Assembly.CloverFit true
   checkInput env `ChargeLimit.Heat.Assembly.CloverTrials true
   checkInput env `ChargeLimit.Cube.Calibration true
+  checkInput env `ChargeLimit.Born.Witness true
+  checkInput env `ChargeLimit.Born.Within true
+  checkInput env `ChargeLimit.Born.Matched true
+  checkInput env `ChargeLimit.Born.UV true
+  checkInput env `ChargeLimit.Born.Columns true
+  checkInput env `ChargeLimit.Born.fitted true
+  checkInput env `ChargeLimit.Born.tune true
+  checkInput env `ChargeLimit.Born.weight2 true
+  checkInput env `ChargeLimit.Born.energy2 true
+  checkInput env `ChargeLimit.Born.current3 true
+  checkInput env `ChargeLimit.Born.magnitude true
+  checkInput env `ChargeLimit.Born.leading true
+  checkInput env `ChargeLimit.Born.FixedTest true
 
 end ChargeLimitAudit

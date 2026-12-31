@@ -36,6 +36,18 @@ calibration on the 24 independent curvature–gluino components,
 the two currents. Its [bridge](ChargeLimit/CubeBridge.lean) allows
 the resulting scalars to depend on the output chirality.
 
+## Determining the current coefficients
+
+With one [nonzero reference](REFERENCE.md), two charged
+realizations with the same limiting ordered two- and three-point
+tables have the [same coefficients up to a common phase](NORMALIZATION.md).
+This comparison applies across probability spaces. Each side
+requires a common triple for its sectors. The
+[`FixedTest.construct` variant](ChargeLimit/BornTarget.lean) uses
+the recovered coefficients directly in `WardLimit` and retains the
+separated short-distance test on the bilinear. Its equivalence
+theorem specifies the reference and bilinear assumptions.
+
 ## Quantifiers of the stronger result
 
 Consider one archive with a fixed cutoff $c$ and entries
