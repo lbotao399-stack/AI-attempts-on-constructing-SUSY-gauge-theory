@@ -122,6 +122,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ordered.LongPair.two
 #check ChargeLimit.Ordered.two_scales_suffice
 #check ChargeLimit.Ordered.two_scales_free
+#check ChargeLimit.Vacua.Image.compressed
+#check ChargeLimit.Vacua.projection_cost
+#check ChargeLimit.Vacua.odd_parallel
+#check ChargeLimit.GNS.AxialSpan.pair
+#check ChargeLimit.GNS.AxialSpan.rank_two
+#check ChargeLimit.GNS.axial_span_iff
+#check ChargeLimit.Ordered.one_pair_suffices
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -227,6 +234,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ordered.LongPair.two
 #print axioms ChargeLimit.Ordered.two_scales_suffice
 #print axioms ChargeLimit.Ordered.two_scales_free
+#print axioms ChargeLimit.Vacua.Image.compressed
+#print axioms ChargeLimit.Vacua.projection_cost
+#print axioms ChargeLimit.Vacua.odd_parallel
+#print axioms ChargeLimit.GNS.AxialSpan.pair
+#print axioms ChargeLimit.GNS.AxialSpan.rank_two
+#print axioms ChargeLimit.GNS.axial_span_iff
+#print axioms ChargeLimit.Ordered.one_pair_suffices
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -329,5 +343,7 @@ run_cmd do
   checkInput env `ChargeLimit.Free.PairComparison true
   checkInput env `ChargeLimit.Ordered.LongPair true
   checkInput env `ChargeLimit.Ordered.TwoScaleConstruction true
+  checkInput env `ChargeLimit.GNS.AxialSpan true
+  checkInput env `ChargeLimit.Ordered.OnePairConstruction true
 
 end ChargeLimitAudit

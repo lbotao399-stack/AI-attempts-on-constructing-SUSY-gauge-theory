@@ -466,3 +466,75 @@ Neither observation permits a single cutoff tied to each scale. Removing
 the four-point estimate here uses information about vacuum generation.
 It does not reduce the number of orders in the convergence or positivity
 hypotheses.
+
+## Deriving the rank bound from density
+
+[AxialSpan](ChargeLimit/AxialSpan.lean) permits the list of odd words
+and the coefficients to depend on both the word being approximated and
+the requested error. In terms of the aggregate Gram form the test is
+
+$$
+\forall w\ {\rm compact},\ \forall\epsilon>0,\quad
+\exists u\in\operatorname{span}\{[1],[v]\ (v\ {\rm compact,\ odd})\},
+\quad \exists d\in\mathcal D_c,\quad
+\|[w]-u-d\|_m^2<\epsilon ,
+$$
+
+where $\mathcal D_c$ consists of compact sums in the span of translation
+differences. There is no dimension bound in this test. Under the field,
+invariance and axial zero conditions,
+[AxialDensity](ChargeLimit/AxialDensity.lean) proves that the unit and
+**one** compact odd word already suffice, with the empty word allowed as
+a second generator in the unbroken case. No energy inequality or
+decomposition is used in the proof.
+
+Here are the steps that prevent a circular appeal to finite rank. Write
+$P$ for the translation-invariant projection.
+
+1. [ProjectionCost](ChargeLimit/ProjectionCost.lean) identifies the scalar
+   infimum of the squared distances to $\mathcal D_c$ with $\|P x\|^2$
+   for every compact sum. The upper estimate follows from the closed
+   convex hull of translates. Contractivity gives the lower estimate.
+   Thus the scalar test gives density in the full invariant space.
+2. For $y=P C\Omega$ with $C$ compact, the simultaneous graph bounds
+   from section 4 still apply. Write $A y$ for its weak image under a
+   compact polynomial, characterized by
+   $\langle A y,p\rangle=\langle y,A^\dagger p\rangle$ for domain vectors
+   $p$. [PartialImages](ChargeLimit/PartialImages.lean) proves, for even
+   fermionic grades,
+
+   $$
+   \langle P A^\dagger x,P B y\rangle
+      = \langle P B^\dagger x,P A y\rangle .
+   $$
+
+   Only the individual weak images are needed, with simultaneous
+   approximants on the right. Displace $B$ until locality applies and
+   take a common convex average for the two matrix coefficients. No
+   bounded action on the full fixed space is assumed.
+3. Projected odd and even products are orthogonal by the selection rule
+   applied before averaging. For $y$ the projection of an odd product
+   and $B$ odd, $P B y$ pairs to zero with every projected odd word.
+   Move $B^\dagger$ onto a translated test word to see this, then
+   project. Hence density gives
+   $P B y=\langle P B^\dagger\Omega,y\rangle\Omega$
+   [AxialLine](ChargeLimit/AxialLine.lean).
+4. If some $y=P A^\dagger\Omega$ is a nonzero compact odd projection,
+   apply step 2 to $A,B$ and use step 3. For every such $B$ this yields
+
+   $$
+   \|y\|^2 P B\Omega
+     = \langle P B^\dagger\Omega,y\rangle P A\Omega .
+   $$
+
+   Compact projected test vectors separate both sides.
+   [OddParallel](ChargeLimit/OddParallel.lean) and
+   [OddGenerator](ChargeLimit/OddGenerator.lean) reduce all odd
+   projections to a single line and return the generators in the
+   original scalar quotient.
+
+[OnePair](ChargeLimit/OnePair.lean) therefore needs only the small-scale
+observation in the previous section when the density test holds. The
+test remains a substantive hypothesis on **all** compact words, including
+those containing strength fields. It does not follow just from the
+symmetry of the cutoff.

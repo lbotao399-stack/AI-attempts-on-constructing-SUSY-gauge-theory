@@ -19,6 +19,7 @@ import ChargeLimit.FreeSubsequence
 import ChargeLimit.AxialWindow
 import ChargeLimit.AxialPeriod
 import ChargeLimit.TwoScales
+import ChargeLimit.OnePair
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 finite vacuum decomposition, Ward tests and short-distance criteria. -/

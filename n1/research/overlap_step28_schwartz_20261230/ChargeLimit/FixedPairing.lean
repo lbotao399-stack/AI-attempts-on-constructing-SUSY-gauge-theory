@@ -26,21 +26,4 @@ lemma action_product (ha : LocalPoly A) (hd : LocalPoly D) (he : Adj A D)
     (action_limit W (ha.mul hb) ht h₂ (x:T.H))
   exact Eventually.of_forall fun n => image W hd he.symm x (B (u n))
 
-lemma action_displace (hb : LocalPoly B) (x : Fixed W) (a : X) :
-    action W (displace (kinBase W) a B) x = (translations W).U a (action W B x) := by
-  let V := kinBase W
-  obtain ⟨D,_,hd⟩ := hb.adjoint V
-  apply (image W (displace_local V a hb) (displace_adj V a hd) x).unique W
-  intro p
-  suffices h : ∀ u, ⟪(translations W).U a (action W B x),(act V a 1 u:T.H)⟫_ℂ =
-      ⟪(x:T.H),(displace V a D (act V a 1 u):T.H)⟫_ℂ from by
-    simpa only [act_undo] using h (undo V a 1 p)
-  intro u
-  rw [displace_act]
-  change ⟪(translations W).U a (action W B x),(translations W).U a u⟫_ℂ =
-    ⟪(x:T.H),(translations W).U a (D u)⟫_ℂ
-  rw [LinearIsometryEquiv.inner_map_map,← (translations W).fixed_mem x a,
-    LinearIsometryEquiv.inner_map_map]
-  exact image W hb hd x u
-
 end ChargeLimit.Vacua

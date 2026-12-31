@@ -75,6 +75,8 @@ INPUTS = (
     "ChargeLimit.Free.PairComparison",
     "ChargeLimit.Ordered.LongPair",
     "ChargeLimit.Ordered.TwoScaleConstruction",
+    "ChargeLimit.GNS.AxialSpan",
+    "ChargeLimit.Ordered.OnePairConstruction",
 )
 
 

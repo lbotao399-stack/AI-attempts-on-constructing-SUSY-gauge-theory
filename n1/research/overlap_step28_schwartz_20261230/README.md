@@ -30,6 +30,7 @@ The deductive starting point depends on the work available upstream.
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
 | Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
 | One signed limit, finite rank and common fit, with finite-regulator Wick comparisons | [Free.construct](ChargeLimit/LatticeShort.lean) | The same target with a one-sided bound at integer separations |
+| Protected regulators and density by the unit and odd bilinear products | [GNS.AxialSpan.pair](ChargeLimit/AxialDensity.lean), [Ordered.one_pair_suffices](ChargeLimit/OnePair.lean) | Derive rank at most two and use just a short-distance pair with the remaining aggregate and Ward hypotheses |
 | Protected regulators, rank at most two and common fit | [Ordered.two_scales_suffice](ChargeLimit/TwoScales.lean) | Long- and short-distance observations of a single signed pair suffice with the aggregate hypotheses |
 | Arbitrary Wightman law with signed limits | [Ordered.SignedLimits.remote](ChargeLimit/RemoteMean.lean) | The distant conjugate pair measures the second moment of the sector one-point function |
 | Arbitrary Wightman law, including non-atomic laws | [Ordered.SignedLimits.construct_euclidean](ChargeLimit/EuclideanConstruction.lean) | The averaged Euclidean bounds and zero mean defect suffice |
@@ -78,6 +79,11 @@ A long-distance lower bound or rank at most one, together with a recurrent
 short-distance annulus bound on the same signed pair, suffices. The
 [proof guide](PROOF.md) gives the order of the scale and cutoff limits.
 This route needs no short-distance four-point estimate.
+
+The [density test](ChargeLimit/AxialSpan.lean) is another way to supply
+the vacuum input. It allows arbitrarily many generators depending on the
+requested accuracy. Locality and the aggregate selection rule then imply
+the rank bound, and the long-distance observation can be dropped.
 
 Items 2 and 3 are a route to a law, and the common fit in item 5 is an extra
 restriction on that law. The equivalence in `moment_criterion` avoids both finite
