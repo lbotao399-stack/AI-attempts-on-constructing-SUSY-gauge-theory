@@ -65,8 +65,7 @@ def modules(root):
 
 
 def sources():
-    """All modules: one file for each name; two copies must be equal, and the copies of the
-    merged ones must be the files that were merged."""
+    """All modules: one file for each name; the copies of the merged ones must be the files that were merged."""
     merged, files = modules(HERE / "merged"), dict(OTHER)
     rows = [r.split("\t") for r in (HERE / "merged/SOURCES.tsv").read_text().splitlines()[1:]]
     if {r[0] for r in rows} != set(merged):
@@ -79,7 +78,7 @@ def sources():
             if m in files and m not in merged:
                 if files[m].read_bytes() != p.read_bytes():
                     fail(f"two sources for {m}: {files[m]} and {p}")
-                continue  # the same file in two packages: the first copy counts
+                continue  # exact duplicate; retain the first source
             files[m] = p
     return {**files, **merged}
 
