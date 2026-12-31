@@ -31,6 +31,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
 | `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
 | `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
+| `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -321,6 +322,17 @@ Ten of the fourteen clauses of `PeriodicLaws` follow. `periods`, `cells`, `posit
 At a cutoff only the vectors of the grid are symmetries. The step to all vectors needs no estimate uniform in the cutoff: values that converge for all test functions in fixed closed sets are equicontinuous there (Banach-Steinhaus, `Cutoff/Slot.lean`), one slot after the other (`Cutoff/Words.lean`), and the nearest vectors of the grids tend to the given one (`Cutoff/Near.lean`).
 
 Not proved: that the lattice fields satisfy `CutoffLaws` and `CutoffTurns`, and the convergence. In `Paper.Target` the field strength is one forward plaquette, so the right angles are symmetries only up to an error; for that lattice `rotation` has to come from the limit (`periodicLaws_of_parts`).
+
+## `TargetCutoffs`: the lattice of the target as a sequence of cutoffs
+
+`SiteFields` are fields at the sites of the lattice of `Paper.Target`: linear in the label, bounded and measurable in the links, with a parity, and going to the next site under a lattice step. For them the finite identities of `CutoffLaws` hold with the expectation value of the target, for every size, coupling and cutoff function (`TargetCutoffs`). `CutoffLaws` also contains the convergence, which is a hypothesis.
+The fields of `Paper.Field`, mixed by a matrix that keeps bosons and fermions apart, are such fields (`TargetSiteFields`). For test functions inside the box the values are `Paper.latticeCorrelation` (`BoxWords`).
+
+So the seven clauses `FirstLaws` of `PeriodicLaws` follow after the limit (`firstLaws_of_target`). Still open: `rotation`, `limit`, `positive`, `many`. Fields for labels beyond `Paper.Field` are not constructed.
+
+The invariance of the expectation value under one lattice step is the theorem `expectation_translate` of Renko6626, and the step of the fields is `signedSubst_renField`. `compile.py` reads the five files `FiniteTargetTranslation`, `FiniteSignedBerezin`, `FiniteTargetMajorana`, `FiniteTargetExpectation`, `FiniteTargetCorrelation` in `n1/research/overlap_actual_source_20261231/translation` (state of main at `c97fa2933`); nothing is copied.
+That the expectation value is defined and normalized is `Paper.step03` of #1639 (`formal/overlay/Paper/Step03.lean` at `e427e0ca5`). It is not on main, so `LEAN_PATH` needs the objects of `Paper.Step03` and its imports from that branch.
+To compile it: `compile.py` with the module name `TargetReconstruction.TargetCutoffs` after `OUT` (46 modules).
 
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
