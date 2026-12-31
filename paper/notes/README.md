@@ -45,3 +45,8 @@ The [two-page proof](common-schedule.tex) gives the actual common-spacing contin
 ## Physical determining support of repaired coefficients
 
 The [one-page derivation](repair-locality.tex) explains the original owner closure, first-fit failed tests, local instruction record and componentwise negative halo. The exact fixed-record schedule locality passed six native checks in [#2247](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2247); variable-record support is the associated mathematical source. Compile with [the wrapper](repair-locality-check.tex).
+
+
+## Actual low-field interaction estimates (Step 22)
+
+The [two-page proof](step22-low.tex) presents the actual low Gram/Volume argument, normalized Short-distance ordinary window, compact conjugate bilinear logarithmic mean and reflected-square upper limit, and the seven odd-strength words with nonzero Wick defect. Compile using [the wrapper](step22-low-check.tex). [#2255](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2255) and [#2256](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2256) contain the underlying actual same-selected source and independent peer receipt. This is the low-field input to the conditional Step 22 sector theorem; native full operator reconstruction is separate.
