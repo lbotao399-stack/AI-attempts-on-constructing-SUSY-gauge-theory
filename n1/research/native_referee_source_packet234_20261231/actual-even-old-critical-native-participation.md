@@ -1,0 +1,14 @@
+# Actual even-old weighted critical native participation-volume endpoint
+
+Earlier unweighted participation bound used actual raw trace and deterministic F_I cap, requiring physical V_eff<a^-2. True even-old constrained local inverse source now removes residual old loss and pays critical volume and moderate residual enlargement. This is an actual native-compatible endpoint class, not arbitrary coherent hybrid split.
+
+Fix original positive m=aρ, fixed complete EVEN old raw rows B_s (mass-independent actual fit), physical old F_I≥0 and K_I=K−Δ, rank Δ≤2k, ||Δ||≤2/m, trace norm ≤4k/m. Actual E_m F_I≤P_N. Original true same-law local constrained inverse energy E_m F_I Tr(P_x|K_I|²)≤P_N per deterministic fine site x; sum fixed physical period V~a^-4 gives E F_I Tr|K_I|²≤P_N a^-4. Native low U=c≤C_* m, exact ||K| singular≥c_*/m on E_U. Rank interlace removing Δ range yields n_U≤2k+C m²Tr|K_I|², hence E F_I n_U≤P_N a^-2ρ² (physical positive powers dominate extra fixed k). No global mode assumption.
+
+For each actual native height c∈U choose any adaptive subprojection P_c≤E_c, orthogonal across c, with orthonormal basis vectors ψ of ℓ¹(raw site-spin-color norm)²≤V_eff deterministic. P=Σ_c P_c; no need P_c commute chiral K within height. Actual physical fixed external row f literal smooth auxiliary path row has ||f||∞²≤P_N a⁵ and ||f||₂²≤P_N a at fixed retained spacing (same original normalization). Then pointwise
+||fP||²=Σ_basis |<f,ψ>|²≤P_N a⁵ V_eff rank P≤P_N a⁵ V_eff n_U.
+Thus E F_I||fP||²≤P_N a³ V_eff ρ². Adaptive choice appears only in deterministic inequality and actual old law, not inserted mark.
+
+For other external row g with ||g||²≤P_N a, actual independent native height cells with selected endpoint fP_c and other E_dg:
+native K direct diagonal c=d, sum ≤m^-1||fP||||g|| by orthogonal CS. For old Δ use SVD rank trace bound ≤4k/m; orthogonal independent c,d CS per singular vector gives total ≤4k m^-1||fP||||g||. No height count, no swapping P_c and E_d, no assumed reducing K within E_c. Multiply physical max-height weight max(c,d)^p/a^p≤Cρ^p on c,d≤C_*m, integrate old weight by weighted CS:
+E_m F_I Σ_{c,d∈U} (max(c,d)/a)^p |f P_c K_I E_d g| ≤P_N ρ^p (√a/m) √(E F_I ×E F_I||fP||²) ≤P_N ρ^p a√V_eff.
+Hence critical V_eff=a^-2 paid, and even V_eff≤a^-2 ρ^{-ν} for any fixed ν<2p, since actual P_N residual-subpower. If both endpoints split into native P_c and complements, at least one selected P_c term paid symmetrically; entirely selected native low subspace paid. A spatial row mask BEFORE E_c is separately allowed if its norm obeys this estimate. An arbitrary coherent nonnative P=L does NOT justify this endpoint bound after E_c: f E_c L may contain diffuse amplitude (the original hybrid issue). No generic split coverage or new score. Prior unweighted endpoint bound strictly weaker due deterministic old cap; B7 noted this new weighted critical extension.
