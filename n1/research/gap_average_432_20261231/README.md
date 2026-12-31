@@ -86,4 +86,4 @@ The idea to test the rank by two-point functions that settle is that of the pack
 
 ## Check
 
-`verify.py` compiles this package (with `--objects`, only this package against finished objects of the others) and checks types and axioms. The pull request says which run was made.
+`verify.py` compiles this package (with `--objects`, only this package against finished objects of the others) and checks types and axioms. It names the roots of this package and the later roots of `../target_reconstruction_20261230` (auxiliary integral, words, twist, recursion, floor, real slopes, family). The pull request says which run was made.
