@@ -1,0 +1,7 @@
+FreeEnergyChoicesLite.lean:80:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'FreeEnergyChoicesLite.weight_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeEnergyChoicesLite.chosen_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeEnergyChoicesLite.weighted_selected_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeEnergyChoicesLite.heat_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
