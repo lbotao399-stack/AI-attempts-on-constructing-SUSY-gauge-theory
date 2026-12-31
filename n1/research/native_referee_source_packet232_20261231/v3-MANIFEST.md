@@ -1,0 +1,10 @@
+Exact source-only v3 snapshot 06:08 UTC. D01 narrow math ACCEPT seven modules FreeWickKernelBind, FreeSeparatedIBP, FreeZRegistration, FreeCovarianceDerivatives, FreeTKernel, FreeTRegistration, FreeSConservation. FreeLocalFlux new source mathematical nested SS note pending separate peer. Native full replay not done. See PR2302-actual-free-read-registration-and-nested-SS-contact-dec31.md.
+
+ccc91b74559400ac087640dcc27def306d97d8772cbcdbf30c387d18315a00aa  u10-charge-calibration-next/ActualFreeCovarianceDerivatives432.lean
+dbeca5b343001e7b654f750de2d896ac4ddbee92aab44f238f0b51dd7e3aacf6  u10-charge-calibration-next/ActualFreeLocalFlux432.lean
+febdccb110d53a1a40ea076373bf7782c4383cbc058906b339db50345777e961  u10-charge-calibration-next/ActualFreeSConservation432.lean
+fa7dc986605d5e2f8fa36dbbf0c0c6e7f7873753573e3bcfa9e863ea794d01cd  u10-charge-calibration-next/ActualFreeSeparatedIBP432.lean
+2baacc9b935d69939c4b15ccbeb4c8a5c2434f623c3e2f21e5ac7b2f28803766  u10-charge-calibration-next/ActualFreeTKernel432.lean
+9f39bc8699113ebac8d626e4caacae6ed3750dfecf058940465628a5c5a57d15  u10-charge-calibration-next/ActualFreeTRegistration432.lean
+b779365dc0c123c3e74aa288b420d4ca2d4ead3ffca477ae8838ec09632a8285  u10-charge-calibration-next/ActualFreeWickKernelBind432.lean
+76b8fdd6372053838db73b916a47c21260b8fc0c2cb37a043637fcede2de03e8  u10-charge-calibration-next/ActualFreeZRegistration432.lean

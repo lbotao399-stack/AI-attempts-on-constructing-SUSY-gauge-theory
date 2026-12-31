@@ -1,0 +1,5 @@
+## Derived common concentration and original concrete source registration
+
+U13 final independent narrow ACCEPT actual left singular high-leverage support for X=C_I P, rankR≤rankP, no need global C_I rank. Uniform old weighted fourth-power leakage bound implies all significant constrained outputs simultaneously concentrate on an adaptive residual-sparse support if actual rankP subpower. Native near-mass outside H differs from genuine finite old rank≤2k map by O(eta+alpha). This is a derived concentration structure, not physical microscopic localization or a new level-gap theorem. Exact continuation of #2392; no score change.
+
+B1/U10/D01 actual concrete filled-word tickets, precise original lowest odd renormalization coefficient source and separate actual two-current retained mask/compatibility source: the newest source candidates are not yet natively replayed. The full actual chronological complete bank and original physical analytic row source remain named suppliers. No assumption of finite raw reflection positivity or target doubled law.

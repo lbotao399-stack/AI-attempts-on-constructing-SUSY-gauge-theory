@@ -1,0 +1,7 @@
+## Original fixed-cell history and actual sharp point source
+
+D01 and Cold2 independently checked original single-grid Volume, Products and ScheduleReflection source: actual compensated vacuum, same-history marked words, positivity of auxiliary comparison, fixed N→∞ then t→∞, then volume. The earliest native missing integrations are `FilledLeafSources.LocalExpansion` and `PairedWords.FixedEstimates` for true physical complete histories. No new assumption of finite raw reflection positivity, no target-board circularity. The dense-good extension is an explicit source candidate.
+
+Cold2 centered sharp-read and 16-primitive Cauchy sources accepted mathematically by U10 (D01 also checked first three centered sections); actual compact cutoff-jet registration is an uncompiled candidate. These derive Cauchy before a point operator and separate the actual native PointLimit integration. No score claim.
+
+B7/U13 independent narrow acceptance of actual separated double leakage and predetermined sparse atlas flow, with genuine physical leakage, fixed frame and support thresholds; deterministic atlas variant removes global overlap count, not generic split. B1 three new executable sender contraction/full physical choice lift/expanded root-hit source candidates are **uncompiled and pending full independent peer review**. The original scalar analytic per-path sup and actual chronological graph suppliers remain separate. No rubric or target theorem changes.

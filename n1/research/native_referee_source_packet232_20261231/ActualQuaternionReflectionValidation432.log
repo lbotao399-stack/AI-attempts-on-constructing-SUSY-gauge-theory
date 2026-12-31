@@ -1,0 +1,4 @@
+'ActualQuaternionReflectionValidation.actualQuaternionFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualQuaternionReflectionValidation.actualQuaternionReflectTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
