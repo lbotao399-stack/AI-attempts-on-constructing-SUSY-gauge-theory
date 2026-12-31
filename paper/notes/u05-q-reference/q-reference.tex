@@ -1,0 +1,128 @@
+\subsection{The reference-scale current tests}
+\label{sec:reference-current-tests}
+
+Let $w=3$ or $7/2$, and let $V_w$ denote the lowest even or odd
+space of local invariant polynomials. We use the six spinor pairs
+$B_{\alpha\beta}=X_\alpha\cdot X_\beta$ ($\alpha<\beta$) as coordinates
+of $V_3$, and the twenty-four curvature--spinor pairs
+$F_{\rho\sigma}\cdot X_\alpha$ ($\rho<\sigma$) as coordinates of
+$V_{7/2}$. The curvature components are in the physical basis
+$T_a=-\mathrm i\sigma_a/2$.
+In these two spaces there is no lower positive-weight coordinate of
+the same parity and no derivative-profile coordinate. The bare
+reading isomorphism $E_w$ is obtained by differentiating the
+normalized stencil at the identity, as in the construction of the
+columns. In particular it is independent of the state. We keep $E_w$
+explicit below, since choosing the reading coordinates themselves
+as a basis makes it the identity.
+
+\paragraph{A reference-scale insertion on the physical lattice.}
+Write $a_s$ for the spacing at level $s$, $t_s$ for its curvature
+unit and $h$ for its spinor unit. On the minimal-weight block let
+$M_s$ take the normalized reading at $s+1$ to that at $s$. Set
+\[
+  L_{T,q}=\left(\frac{a_T}{a_q}\right)^4
+     M_{T-1}^{-1}\cdots M_q^{-1}.
+\]
+The order of the matrices is part of this definition. A test
+$O^{[q]}(v;f)$ has reading $v$ at $q$, with no volume factor at that
+level. At the terminal cutoff $T$ its bare array is therefore
+$D_T L_{T,q}v$. Since the bare column is
+\[
+  D_T u=t_T^{-n_F}h^{-n_X} P(E_w^{-1}u),
+\]
+where $P$ is the indicated bare pair polynomial, its coefficient
+in the physical lattice smearing is
+\begin{equation}
+  \boxed{\displaystyle
+  Q_{T,q}(v)= a_T^{w-4} t_T^{-n_F}h^{-n_X}
+      P(E_w^{-1}L_{T,q}v).}
+  \label{eq:q-reference-bare-lift}
+\end{equation}
+Indeed the physical smearing multiplies the value of a weight-$w$
+polynomial by $a_T^4a_T^{-w}$. Equation
+\eqref{eq:q-reference-bare-lift} cancels precisely this factor.
+Here $(n_F,n_X)=(0,2)$ or $(1,1)$, respectively.
+
+For comparison the physical field with a fixed reference $r$ has
+array $a_r^4D_TL_{T,r}u$. The equality
+$L_{T,r}=L_{T,q}L_{q,r}$ shows that the choice
+\[
+              u=a_r^{-4}L_{q,r}^{-1}v
+\]
+gives exactly the same insertion $O^{[q]}(v;f)$.
+Thus changing the test scale does not require changing the
+renormalization or the vacuum denominator. The bare current's
+physical coupling normalization remains in its reference vector;
+the standardized tests at level $q$ do not acquire a second factor
+of the bare coupling.
+
+\paragraph{The centered spinor convention.}
+In the original field order the full and centered Gaussian
+covariances differ by $C^{-1}\delta_{xy}$:
+\[
+  -(D^{-1}-1)C^{-1}=-D^{-1}C^{-1}+C^{-1}.
+\]
+With $C=\operatorname{diag}(-\varepsilon,+\varepsilon)$ and
+$\varepsilon_{12}=1$, the color-contracted pairs
+$B_{12}$ and $B_{34}$ consequently differ from the full bare pairs
+by $+3$ and $-3$, respectively. These constants carry the same
+physical scaling as the pairs. The undivided source identity
+establishes this fine contact also at singular configurations.
+For separated profiles there is no mutual fine contact between
+different insertion points.
+
+It is unnecessary to introduce a constant into the space of raw
+polynomials. If $\mathfrak m$ denotes the normalized lattice
+expectation, then $\mathfrak m(1)=1$, and any deterministic scalar
+$c$ satisfies
+\[
+  (A+c1)-\mathfrak m(A+c1)1=A-\mathfrak m(A)1.
+\]
+The typed mean subtraction therefore implements the same convention.
+The original two charged pairs have expectation zero by the
+discrete chiral symmetry, and the odd pairs by parity.
+The resulting separated words are literally those of the original
+centered prescription.
+
+\paragraph{A single finite panel.}
+The two normalized current labels are
+\[
+ S_{\mu}=\sum_{\rho<\sigma}
+ F_{\rho\sigma}\cdot\gamma_\rho\gamma_\sigma\gamma_\mu X,
+ \qquad T_\mu=\sum_\nu F_{\mu\nu}\cdot\gamma_\nu X.
+\]
+Choose the fixed compact bump pair $g,g'$ and nested plateau
+profiles $f_2,f,f_1$, in that order. The profiles at level $q$ are
+obtained by dilation from these fixed functions; their stripped
+derivative is $a_q\partial$ of the dilated function, hence the
+dilation of the original derivative. The seven entries are the
+two divergence tests, the differentiated pair, and four nested
+current tests, with the reflected current in the first slot.
+All use the same lift \eqref{eq:q-reference-bare-lift} and the same
+selected finite-volume functional. In each nested test the outer
+profile is $f_1-f_2$, not a new fitted test.
+
+For the conserved physical current write
+$J=\Lambda_q O^{[q]}(\sigma_q S+\tau_q T)$, where
+$|\sigma_q|^2+|\tau_q|^2=1$ and $\Lambda_q>0$.
+Its reflected coefficients are conjugate. If $v$ denotes the seven
+stripped readings, the local identities are
+\[
+ \frac{\Lambda_q}{a_q}(\sigma_q v_S+\tau_q v_T)=0,
+ \qquad
+ \left(\frac{\Lambda_q}{a_q}\right)^2
+ \left(\overline\sigma_q\sigma_q v_{SS}
+ +\overline\sigma_q\tau_q v_{ST}
+ +\overline\tau_q\sigma_q v_{TS}
+ +\overline\tau_q\tau_q v_{TT}\right)=\frac{a}{a_q}v_Z .
+\]
+There are two derivative factors on the left of the second identity
+and one on its right. Accordingly the physical gain is
+$\Lambda_q^2/(a_q\widehat S_q^2h^2)$, not
+$\Lambda_q^2/(a_q^2\widehat S_q^2h^2)$.
+The four nested terms are kept in their given order. In the free
+limit the principal coefficient is $c_0=16$, and the two nonzero
+free tests fix the relative normalization. These are the finite
+readings to which the uniform short-distance and local volume
+estimates are applied.
