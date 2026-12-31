@@ -670,6 +670,26 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Evolution.form_derivative
 #check ChargeLimit.Heat.Evolution.form_mixed
 #check ChargeLimit.Heat.Evolution.form_pure
+#check ChargeLimit.Heat.Gaps.Expression.at_heat
+#check ChargeLimit.Heat.Gaps.Expression.separated
+#check ChargeLimit.Heat.Bridge.compare_iff
+#check ChargeLimit.Heat.Bridge.Placement.translates
+#check ChargeLimit.Heat.Bridge.Placement.momentum
+#check ChargeLimit.Heat.Bridge.Placement.trace
+#check ChargeLimit.Heat.Bridge.Placement.schwartz
+#check ChargeLimit.Heat.Bridge.Placement.joint
+#check ChargeLimit.Heat.Bridge.Placement.algebra
+#check ChargeLimit.Heat.Bridge.Placement.algebra_zero
+#check ChargeLimit.Heat.Bridge.Placement.charges
+#check ChargeLimit.Heat.Bridge.ward
+#check ChargeLimit.Heat.Bridge.complete
+#check ChargeLimit.Heat.Bridge.Checks.construct
+#check ChargeLimit.Heat.Bridge.probe_iff
+#check ChargeLimit.Heat.Bridge.spin_iff
+#check ChargeLimit.Heat.Bridge.single_ray_iff
+#check ChargeLimit.Heat.Bridge.list_iff
+#check ChargeLimit.Heat.Bridge.counted_iff
+#check ChargeLimit.Heat.Bridge.Counted.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1323,6 +1343,26 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Evolution.form_derivative
 #print axioms ChargeLimit.Heat.Evolution.form_mixed
 #print axioms ChargeLimit.Heat.Evolution.form_pure
+#print axioms ChargeLimit.Heat.Gaps.Expression.at_heat
+#print axioms ChargeLimit.Heat.Gaps.Expression.separated
+#print axioms ChargeLimit.Heat.Bridge.compare_iff
+#print axioms ChargeLimit.Heat.Bridge.Placement.translates
+#print axioms ChargeLimit.Heat.Bridge.Placement.momentum
+#print axioms ChargeLimit.Heat.Bridge.Placement.trace
+#print axioms ChargeLimit.Heat.Bridge.Placement.schwartz
+#print axioms ChargeLimit.Heat.Bridge.Placement.joint
+#print axioms ChargeLimit.Heat.Bridge.Placement.algebra
+#print axioms ChargeLimit.Heat.Bridge.Placement.algebra_zero
+#print axioms ChargeLimit.Heat.Bridge.Placement.charges
+#print axioms ChargeLimit.Heat.Bridge.ward
+#print axioms ChargeLimit.Heat.Bridge.complete
+#print axioms ChargeLimit.Heat.Bridge.Checks.construct
+#print axioms ChargeLimit.Heat.Bridge.probe_iff
+#print axioms ChargeLimit.Heat.Bridge.spin_iff
+#print axioms ChargeLimit.Heat.Bridge.single_ray_iff
+#print axioms ChargeLimit.Heat.Bridge.list_iff
+#print axioms ChargeLimit.Heat.Bridge.counted_iff
+#print axioms ChargeLimit.Heat.Bridge.Counted.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1613,5 +1653,13 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Gaps.SpinTurn true
   checkInput env `ChargeLimit.Heat.Gaps.Ray true
   checkInput env `ChargeLimit.Heat.Gaps.FiniteCost true
+  checkInput env `ChargeLimit.Heat.Bridge.Compare true
+  checkInput env `ChargeLimit.Heat.Bridge.SingleFlux true
+  checkInput env `ChargeLimit.Heat.Bridge.First true
+  checkInput env `ChargeLimit.Heat.Bridge.Checks true
+  checkInput env `ChargeLimit.Heat.Bridge.Total true
+  checkInput env `ChargeLimit.Heat.Bridge.ListTest true
+  checkInput env `ChargeLimit.Heat.Bridge.SpinList true
+  checkInput env `ChargeLimit.Heat.Bridge.Counted true
 
 end ChargeLimitAudit

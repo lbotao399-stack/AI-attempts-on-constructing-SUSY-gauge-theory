@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
+[physical supersymmetry from single currents](BRIDGE.md),
 [construction on finite Euclidean word sums](GRAM.md),
 [closed charge operators and strong generators](OPERATORS.md),
 [the common smooth domain and the chiral test](SMOOTH.md),
@@ -51,6 +52,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| A Gram construction with paired Euclidean variations, the three diagonal tests, a single current comparison and the elementary Ward tests | [Bridge.Counted.construct](ChargeLimit/BridgeCounted.lean), [charge identification](ChargeLimit/BridgeRealization.lean) and [guide](BRIDGE.md) | Derive the vacuum obstruction's vanishing and the two algebra clauses. With the signed products, charts and short-distance tests obtain the article target |
 | Positive-time word calculus and adjoint relations | [Form criterion](FORMDOMAIN.md) and [weak momentum](ChargeLimit/FormDifferential.lean) | Exact domain of all four closed charges from a scalar heat loss, including the divergent case, and differentiable translation matrix elements on the joint domain |
 | The paired word calculus, with three extra diagonal spinor tests for the homogeneous brackets | [Smooth domain](SMOOTH.md), [kernel](ChargeLimit/CoreVacuum.lean), [translation graphs](ChargeLimit/CoreCovariance.lean) and [one-component test](ChargeLimit/CoreRotation.lean) | A common invariant domain of actual polynomial products, joint charge kernel equal to the vacuum space, and full translation covariance under the extra test |
 | Positive-time adjoint pairings and the single-letter calculus on the Euclidean word space | [Expression.closed_adjoint](ChargeLimit/OperatorPolynomial.lean) and [Evolution.generator](ChargeLimit/OperatorGenerator.lean) | Maximal adjoints for polynomial actions and exact strong generator domains for all four translations |
@@ -107,6 +109,12 @@ prefixes in the table are relative to `ChargeLimit`. The fixed family `B` of
 countable compact tests exists independently of the law or the fitted coefficients.
 
 ## What a lattice proof would still have to supply
+
+In the [single-current route](BRIDGE.md) it remains essential to
+match the Euclidean action to the finite current on the prepared
+words at the same renormalization. The positive gap can be fixed at one.
+This comparison, the chiral tests, divergence and bilinear law replace
+the independent vacuum and double-action tests for the Gram construction.
 
 The [finite-reading route](RAW.md) puts the conditions on the regulators
 before selecting a convergent subsequence. It needs scaling, the two

@@ -262,6 +262,14 @@ INPUTS = (
     "ChargeLimit.Heat.Gaps.SpinTurn",
     "ChargeLimit.Heat.Gaps.Ray",
     "ChargeLimit.Heat.Gaps.FiniteCost",
+    "ChargeLimit.Heat.Bridge.Compare",
+    "ChargeLimit.Heat.Bridge.SingleFlux",
+    "ChargeLimit.Heat.Bridge.First",
+    "ChargeLimit.Heat.Bridge.Checks",
+    "ChargeLimit.Heat.Bridge.Total",
+    "ChargeLimit.Heat.Bridge.ListTest",
+    "ChargeLimit.Heat.Bridge.SpinList",
+    "ChargeLimit.Heat.Bridge.Counted",
 )
 
 
