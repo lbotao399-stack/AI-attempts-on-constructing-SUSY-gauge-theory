@@ -291,6 +291,12 @@ INPUTS = (
     "ChargeLimit.Heat.Mesh.Wick",
     "ChargeLimit.Heat.Mesh.Short",
     "ChargeLimit.Heat.Mesh.Signed",
+    "ChargeLimit.Heat.Assembly.Spin",
+    "ChargeLimit.Heat.Assembly.Matrices",
+    "ChargeLimit.Heat.Assembly.Checks",
+    "ChargeLimit.Heat.Assembly.Fit",
+    "ChargeLimit.Heat.Assembly.Inputs",
+    "ChargeLimit.Heat.Assembly.TrialChecks",
 )
 
 

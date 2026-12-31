@@ -1,0 +1,117 @@
+# A single conditional theorem for the construction
+
+[Guide](README.md) · [Period selection](PERIODS.md) · [The cutoff threshold](THRESHOLD.md) · [Current comparison](BRIDGE.md) · [Verification](VERIFY.md)
+
+The entry point is
+[`ChargeLimit.Heat.Assembly.TrialChecks.construct`](ChargeLimit/AssemblyTarget.lean).
+Its conclusion is the article's `Paper.SuperYangMills`. The theorem
+takes **proofs of the inputs** in the left column below. Building
+those inputs for the actual signed gauge theory remains open. In
+particular the theorem is not an existence proof for the required
+lattice estimates.
+
+## Quantifiers of the stronger result
+
+Consider one archive with a fixed cutoff $c$ and entries
+$(N,a,\beta,Z)$ at period index $i$, offset $l$, displacement $x$
+and finer cutoff index $k$. The microscopic mixing matrices are
+26 by 26. Their [expansion to 66 labels](ASSEMBLY.md), the signs in
+the bare weight and the actual bare coupling are used in the
+lattice correlations. The array of measured frames has indices
+$(i,l,x)$. The two arrays have distinct roles. Their common
+calibration is required by the hypotheses described below.
+
+For any prescribed countable list of schedules $l_j(i)$,
+[`TrialChecks.realized_ae` and `TrialChecks.realize`](ChargeLimit/AssemblyTarget.lean)
+give the following result for almost every $x$ in the interval and
+in particular for some $x$.
+
+1. There is **one** strictly increasing sequence $i_n$ of selected
+   periods. For each $j$ the energy tends to zero and the limiting
+   current has zero flux in the sense of
+   [`Period.Result`](ChargeLimit/PeriodResult.lean). The Gram entries
+   and the full Ward table converge together. The adjoint relations,
+   spectrum and all separated Ward identities hold for those limits.
+2. There is a family of [ensembles](ChargeLimit/AssemblyLaw.lean),
+   one per schedule. Each has a fixed probability measure and a
+   family of actual interacting Wightman theories. Each theory has
+   physical supercharges in the sense of the article. The coefficients
+   $(z,y,w)$ are common to every sector of that ensemble.
+3. There is **one threshold** $b$ for all schedules. For every
+   sequence $(n_p,k_p)$ with $n_p\to\infty$ and $k_p\ge b(n_p)$
+   eventually, use exactly the archive entries
+   \[
+       (i_{n_p},\ l_j(i_{n_p}),\ x,\ k_p).
+   \]
+   After discarding a finite prefix, possibly depending on $j$ and
+   the sequence, these entries give the full signed limit to the
+   ensemble in item 2. This includes integrability, every order and
+   every ordered joint test. In particular there exists a strictly
+   increasing choice $k_n$ that uses every selected period $i_n$
+   up to such a prefix.
+4. The displacement and initial period sequence may depend on the
+   list of schedules. The ensembles can differ among schedules.
+   For a given schedule its ensemble works for **all** the fine
+   sequences in item 3. This asserts neither uniqueness of the
+   probability law nor uniqueness of any sector.
+
+`TrialChecks.construct` applies the result to the constant-offset
+schedules, takes one of them, and uses the actual lattice sequence,
+measure and theories as witnesses for the target.
+
+## Inputs and deductions
+
+| What to prove on the candidate | What is proved here |
+|---|---|
+| Analytic scalar trials, the matched boxes and derivative law for their ratios, the [measured current sources and upper cap](MEASURED.md) | [Exponential deficit moment](DISK.md), [sign](SIGN.md) and a common zero-energy period selection |
+| [Two-plane Gram bounds, eventual approximation by a countable family, local oscillation and point bounds off the diagonals](PERIODS.md) | A joint extraction with a positive limiting Gram matrix and a total family of probes |
+| The finite time bands and side measurements with regularity, the two oriented mixed comparisons, discrete symmetries, grading and commutations, reflected shift, slope and cut and join tests in [`Period.Tests`](ChargeLimit/PeriodSeries.lean) | [Flat vanishing](ChargeLimit/PeriodSamples.lean), [gap induction and cone](GAPS.md), [closed generators](OPERATORS.md) and [all four closed variation forms](FORMDOMAIN.md) |
+| Endpoint normalization and three diagonal spinor limits on the same Gram probes. Supply compact spatial insertion matrices with reversal and the two-sided heat bounds of [`Insertions`](GRAM.md) | The word carrier, vacuum, time evolution, point rows and homogeneous algebra. [`pure_iff`](ChargeLimit/AssemblySpin.lean) gives the exact chiral criterion |
+| On this carrier the [signed grid checks](ChargeLimit/TrackHeat.lean), including a uniform estimate on chosen products and their nested limit to its heat table, scaling and [short-distance comparisons](THRESHOLD.md) | One common cutoff threshold for every ordered test and the interaction argument |
+| Interior chart identities, divergence and bilinear transformation, and the [single-current comparison](BRIDGE.md) at unit separation for this very table and one common triple | Physical charge limits on the full cyclic Schwartz domain, the two algebra clauses, and [sector resolution](LAWS.md) with the common triple |
+
+These last three rows are grouped in
+[`Assembly.Fit`](ChargeLimit/AssemblyInput.lean). The quantifiers over
+`EuclideanWords` and `VacuumPair` there specify which constructed
+carrier to test. When the fit is applied, the first proof is supplied
+by the measured gap theorem, and the second follows from the two
+finite normalization limits. Those quantifiers do not allow an
+alternative Hilbert representation to be substituted. The matrix
+and coefficient choices need only be made for the Gram limit of
+the row under test.
+
+## Synchronization and reuse of the law
+
+[`Inputs`](ChargeLimit/AssemblyVolume.lean) allows a further extraction
+for the signed comparisons on each individual selected period
+sequence. These comparisons and the measured tests can be obtained
+in successive refinements. The proof invokes the former after
+obtaining the latter and proves that the measured limits are retained.
+The [outer tail relation](ChargeLimit/AssemblyRows.lean) preserves the
+nested inner estimates, including the actual coupling, comparison
+of the two short-distance words and expansion of the matrices.
+[Uniqueness of a convergent Gram reading](ChargeLimit/AssemblyRetain.lean)
+keeps the fit on the diagonal. This is why separate extractions for
+the schedules suffice.
+
+For each schedule, first use a reference curve to [construct the
+physical charges](ChargeLimit/AssemblyInput.lean) and obtain the
+probability space of theories by the bounded law theorem. Its mean
+equals the prepared heat table on all ordered tests. By
+[`Ensemble.keep`](ChargeLimit/AssemblyLaw.lean), the same probability
+space and theories witness the limit for every other fine curve
+with that table. Countable conjunction of the resulting threshold
+conditions chooses a single threshold for the entire list.
+
+## Scope of the checks
+
+[`Audit.lean`](Audit.lean) prints the signatures and axioms of the
+entry points and traverses the dependencies of the mathematical
+inputs, including their constructor types. The input checks guard
+against inserting a target, a physical charge record, a sector base,
+or the Wightman and interaction predicates into the hypotheses.
+They cannot establish that numerical assumptions hold on the
+overlap-adjoint lattice. In particular, the prescribed measurements
+must still be identified with the chosen bare family, with the stated
+sign and normalization. A separate scope review of that identification
+and of the relation to the article is needed.

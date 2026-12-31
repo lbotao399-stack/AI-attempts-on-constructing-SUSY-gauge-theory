@@ -718,6 +718,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Coordinates.Example.finite_support
 #check ChargeLimit.Coordinates.Example.unbounded
 #check ChargeLimit.Coordinates.Example.impossible
+#check ChargeLimit.Heat.Assembly.Ensemble.keep
+#check ChargeLimit.Heat.Assembly.shared
+#check ChargeLimit.Heat.Assembly.pure_iff
+#check ChargeLimit.Heat.Assembly.component_iff
+#check ChargeLimit.Heat.Assembly.counted
+#check ChargeLimit.Heat.Assembly.ensemble
+#check ChargeLimit.Heat.Assembly.Fit.retain
+#check ChargeLimit.Heat.Assembly.Inputs.achieve
+#check ChargeLimit.Heat.Assembly.Achieved.realized
+#check ChargeLimit.Heat.Assembly.TrialChecks.realized_ae
+#check ChargeLimit.Heat.Assembly.TrialChecks.realize
+#check ChargeLimit.Heat.Assembly.TrialChecks.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1419,6 +1431,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Coordinates.Example.finite_support
 #print axioms ChargeLimit.Coordinates.Example.unbounded
 #print axioms ChargeLimit.Coordinates.Example.impossible
+#print axioms ChargeLimit.Heat.Assembly.Ensemble.keep
+#print axioms ChargeLimit.Heat.Assembly.shared
+#print axioms ChargeLimit.Heat.Assembly.pure_iff
+#print axioms ChargeLimit.Heat.Assembly.component_iff
+#print axioms ChargeLimit.Heat.Assembly.counted
+#print axioms ChargeLimit.Heat.Assembly.ensemble
+#print axioms ChargeLimit.Heat.Assembly.Fit.retain
+#print axioms ChargeLimit.Heat.Assembly.Inputs.achieve
+#print axioms ChargeLimit.Heat.Assembly.Achieved.realized
+#print axioms ChargeLimit.Heat.Assembly.TrialChecks.realized_ae
+#print axioms ChargeLimit.Heat.Assembly.TrialChecks.realize
+#print axioms ChargeLimit.Heat.Assembly.TrialChecks.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1738,5 +1762,11 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Mesh.Wick true
   checkInput env `ChargeLimit.Heat.Mesh.Short true
   checkInput env `ChargeLimit.Heat.Mesh.Signed true
+  checkInput env `ChargeLimit.Heat.Assembly.Spin true
+  checkInput env `ChargeLimit.Heat.Assembly.Matrices true
+  checkInput env `ChargeLimit.Heat.Assembly.Checks true
+  checkInput env `ChargeLimit.Heat.Assembly.Fit true
+  checkInput env `ChargeLimit.Heat.Assembly.Inputs true
+  checkInput env `ChargeLimit.Heat.Assembly.TrialChecks true
 
 end ChargeLimitAudit

@@ -4,6 +4,7 @@ Research contribution to [#305](https://github.com/lbotao399-stack/AI-attempts-o
 on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI Codex
 (GPT-6), proof development and checks. Independent scope review pending.
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
+[the combined construction theorem](CONSTRUCTION.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [a cutoff threshold for all orders](THRESHOLD.md),
@@ -54,6 +55,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| Scalar trials, joint current and Gram measurements, the signed grid, local insertions and the single-current checks | [Heat.Assembly.TrialChecks.realize and construct](ChargeLimit/AssemblyTarget.lean) and [input guide](CONSTRUCTION.md) | A common period sequence and cutoff threshold with a fixed interacting charged law for each schedule, hence the article target |
 | Two-index signed grid and a locally linear candidate table | [Mesh.robust_iff](ChargeLimit/TrackCriterion.lean), [joint_iff](ChargeLimit/TrackOrdered.lean) and [counterexample](ChargeLimit/TrackExample.lean) | Uniform estimates and nested convergence on chosen products are equivalent to one common cutoff threshold above which every cofinal choice works for every ordered test |
 | Analytic trials, matched volumes, measured current sources and finite Ward and Gram tests at bounded deficit | [Period.simultaneous_ae and simultaneous_exists](ChargeLimit/PeriodCommon.lean) and [the full sequence](ChargeLimit/PeriodFull.lean) | One displacement and common periods with zero energy and flux, all the Euclidean Ward identities and the cone. Compact-uniform vanishing survives multiple Gram clusters |
 | A Gram construction with paired Euclidean variations, the three diagonal tests, a single current comparison and the elementary Ward tests | [Bridge.Counted.construct](ChargeLimit/BridgeCounted.lean), [charge identification](ChargeLimit/BridgeRealization.lean) and [guide](BRIDGE.md) | Derive the vacuum obstruction's vanishing and the two algebra clauses. With the signed products, charts and short-distance tests obtain the article target |
