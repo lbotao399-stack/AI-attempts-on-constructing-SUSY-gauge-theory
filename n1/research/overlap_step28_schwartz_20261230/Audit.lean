@@ -487,6 +487,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Generation.pauli_iff
 #check ChargeLimit.Heat.Generation.flux
 #check ChargeLimit.Heat.Generation.patches
+#check ChargeLimit.Selection.LogRate.positive
+#check ChargeLimit.Selection.Box.balance
+#check ChargeLimit.Selection.Recursion.vanishes
+#check ChargeLimit.Selection.Matching.uniform
+#check ChargeLimit.Selection.Matching.vanishing
+#check ChargeLimit.Selection.Deficit.cutoff
+#check ChargeLimit.Selection.Deficit.vanishes
+#check ChargeLimit.Selection.bounded_subsequence
+#check ChargeLimit.Selection.common_costs
+#check ChargeLimit.Selection.Selected.energy
+#check ChargeLimit.Selection.Selected.further
+#check ChargeLimit.Selection.Matching.select
+#check ChargeLimit.Selection.Matching.choose
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -957,6 +970,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Generation.pauli_iff
 #print axioms ChargeLimit.Heat.Generation.flux
 #print axioms ChargeLimit.Heat.Generation.patches
+#print axioms ChargeLimit.Selection.LogRate.positive
+#print axioms ChargeLimit.Selection.Box.balance
+#print axioms ChargeLimit.Selection.Recursion.vanishes
+#print axioms ChargeLimit.Selection.Matching.uniform
+#print axioms ChargeLimit.Selection.Matching.vanishing
+#print axioms ChargeLimit.Selection.Deficit.cutoff
+#print axioms ChargeLimit.Selection.Deficit.vanishes
+#print axioms ChargeLimit.Selection.bounded_subsequence
+#print axioms ChargeLimit.Selection.common_costs
+#print axioms ChargeLimit.Selection.Selected.energy
+#print axioms ChargeLimit.Selection.Selected.further
+#print axioms ChargeLimit.Selection.Matching.select
+#print axioms ChargeLimit.Selection.Matching.choose
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1169,5 +1195,10 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Flux.Action.Built true
   checkInput env `ChargeLimit.Heat.Flux.Coordinates true
   checkInput env `ChargeLimit.Heat.Flux.Patches true
+  checkInput env `ChargeLimit.Selection.LogRate true
+  checkInput env `ChargeLimit.Selection.Box true
+  checkInput env `ChargeLimit.Selection.Matching true
+  checkInput env `ChargeLimit.Selection.Deficit true
+  checkInput env `ChargeLimit.Selection.Sign true
 
 end ChargeLimitAudit

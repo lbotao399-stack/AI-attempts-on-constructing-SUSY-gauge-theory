@@ -1,7 +1,7 @@
 # Local Euclidean fluxes give the forward spectrum
 
 [Guide](README.md) · [Four derivatives](TANGENT.md) ·
-[Scalar word data](GRAM.md) · [Physical Ward tests](WARD.md)
+[Vacuum selection](SELECTION.md) · [Scalar word data](GRAM.md) · [Physical Ward tests](WARD.md)
 
 This part concerns the order of operations in
 [Step 19(b)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e34fd4259/paper/main.tex#L282-L285).

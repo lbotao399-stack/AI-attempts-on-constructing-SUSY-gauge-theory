@@ -184,6 +184,11 @@ INPUTS = (
     "ChargeLimit.Heat.Flux.Action.Built",
     "ChargeLimit.Heat.Flux.Coordinates",
     "ChargeLimit.Heat.Flux.Patches",
+    "ChargeLimit.Selection.LogRate",
+    "ChargeLimit.Selection.Box",
+    "ChargeLimit.Selection.Matching",
+    "ChargeLimit.Selection.Deficit",
+    "ChargeLimit.Selection.Sign",
 )
 
 
