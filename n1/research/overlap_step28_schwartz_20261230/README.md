@@ -9,6 +9,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [positive-mass bounds for the massless expectation](MASS.md),
+[a necessary separated signal at short distances](ULTRAVIOLET.md),
 [rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
@@ -225,6 +226,13 @@ bound by the row product at price $N$ is equivalent to boundedness of
 the vacuum ratio at some fixed positive multiple of $N^{-2}$.
 This is an equivalence for the upper bound. Cancellations in the
 signed correlators can be stronger.
+
+[The short-distance test forces a large separated signal](ULTRAVIOLET.md).
+Arbitrarily far from the diagonal in mesh units, but arbitrarily
+near it in physical units, some pair of sites must satisfy
+$d^6\log^2(d)|E|>\delta$ for one fixed $\delta>0$. This is a
+necessary implication of the short-distance measurement. No
+single finite constant can bound all separated point values.
 
 [The full same-chirality pair matrices](PLAQUETTES.md) have rank
 $12 N^4$ on the index window, with a positive definite six-face

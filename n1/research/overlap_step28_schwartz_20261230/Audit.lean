@@ -969,6 +969,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.MassBound.window_necessary
 #check ChargeLimit.MassBound.sufficient
 #check ChargeLimit.MassBound.window_iff
+#check ChargeLimit.Ultraviolet.witness
+#check ChargeLimit.Ultraviolet.finite_read
+#check ChargeLimit.Ultraviolet.scaled_read
+#check ChargeLimit.Ultraviolet.signal
+#check ChargeLimit.Ultraviolet.locate
+#check ChargeLimit.Ultraviolet.separated_sites
+#check ChargeLimit.Ultraviolet.nested_sites
+#check ChargeLimit.Ultraviolet.must_grow
+#check ChargeLimit.Ultraviolet.separated_growth
+#check ChargeLimit.Ultraviolet.absolute_growth
+#check ChargeLimit.Ultraviolet.bare_growth
+#check ChargeLimit.Ultraviolet.nested_growth
+#check ChargeLimit.Ultraviolet.annulus
+#check ChargeLimit.Ultraviolet.necessary
+#check ChargeLimit.Ultraviolet.grid_necessary
+#check ChargeLimit.Ultraviolet.power
+#check ChargeLimit.Ultraviolet.from_ordered
+#check ChargeLimit.Ultraviolet.estimates
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1921,6 +1939,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.MassBound.window_necessary
 #print axioms ChargeLimit.MassBound.sufficient
 #print axioms ChargeLimit.MassBound.window_iff
+#print axioms ChargeLimit.Ultraviolet.witness
+#print axioms ChargeLimit.Ultraviolet.finite_read
+#print axioms ChargeLimit.Ultraviolet.scaled_read
+#print axioms ChargeLimit.Ultraviolet.signal
+#print axioms ChargeLimit.Ultraviolet.locate
+#print axioms ChargeLimit.Ultraviolet.separated_sites
+#print axioms ChargeLimit.Ultraviolet.nested_sites
+#print axioms ChargeLimit.Ultraviolet.must_grow
+#print axioms ChargeLimit.Ultraviolet.separated_growth
+#print axioms ChargeLimit.Ultraviolet.absolute_growth
+#print axioms ChargeLimit.Ultraviolet.bare_growth
+#print axioms ChargeLimit.Ultraviolet.nested_growth
+#print axioms ChargeLimit.Ultraviolet.annulus
+#print axioms ChargeLimit.Ultraviolet.necessary
+#print axioms ChargeLimit.Ultraviolet.grid_necessary
+#print axioms ChargeLimit.Ultraviolet.power
+#print axioms ChargeLimit.Ultraviolet.from_ordered
+#print axioms ChargeLimit.Ultraviolet.estimates
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2269,5 +2305,7 @@ run_cmd do
   checkInput env `ChargeLimit.MassBound.estimate true
   checkInput env `ChargeLimit.MassBound.HasWindow true
   checkInput env `ChargeLimit.MassBound.Controlled true
+  checkInput env `ChargeLimit.Ultraviolet.Detected true
+  checkInput env `ChargeLimit.Ultraviolet.Large true
 
 end ChargeLimitAudit

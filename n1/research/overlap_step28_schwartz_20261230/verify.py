@@ -328,6 +328,8 @@ INPUTS = (
     "ChargeLimit.MassBound.estimate",
     "ChargeLimit.MassBound.HasWindow",
     "ChargeLimit.MassBound.Controlled",
+    "ChargeLimit.Ultraviolet.Detected",
+    "ChargeLimit.Ultraviolet.Large",
 )
 
 
