@@ -37,57 +37,70 @@ The sum includes repeats, regarded as incompatible with themselves. The exact fi
 \]
 The second term is essential; an integrated individual polynomial (v_{A,2}) need not have the full physical normalized quadratic response. A proof of separate first/second onsite cumulants without the (-1/2) disconnected subtraction is insufficient. This coefficient formula uses no marked distributions, positivity of an exterior word, or additional normalization.
 
-### Uniform tail estimate, with explicit one-step hypothesis
+### Uniform tail estimate under the ACTUAL cover norm (corrected)
 
-Use the actual submultiplicative exterior/path coefficient norm with fixed derivatives and all required slot/cover weights. For derivatives it may be represented by the sum over multi-indices of (\|D^\alpha v\|t'^{|\alpha|}/\alpha!\); the ordinary Leibniz formula gives submultiplicativity. Attach the desired output exponential support weight to each factor ((e^{a|\cup B_i|}\le\prod_i e^{a|B_i|})). If geometric support length is used instead, use its subadditivity under the connected union. Let (q_A(R)) be the positive integrated absolute *pre-sum* cost of all elementary choices of activity (A), with each marked occurrence weighted (R^r) and with those weights attached. It is not (\|v_A(R)\|) after cancellation.
-
-**Root-budget hypothesis Hreg.** For some fixed (\sigma>0), uniformly in period and actual allowed complex trial parameters,
+Use the actual submultiplicative exterior/path coefficient norm with fixed derivatives and required slot/cover weights. For derivatives a factorial-weighted finite derivative norm is submultiplicative by Leibniz. The true complete site read set \(B_A\) is used only for incidence/intersection. Put
 \[
-  \sup_x\sum_{A:x\in B_A}q_A(R)e^{\sigma|B_A|}\le\sigma,
-  \qquad R=\frac{c}{p(b,S_y)g}>1
+ m_A=n_b(B_A)\ge1,\qquad |B_A|\le D_bm_A,\qquad D_b=C_{L_*}(1+b)^4.
 \]
-with (c>0) sufficiently small and (p) a fixed polynomial in (b,S_y). This is the precise absolute integrated no-seed local source input. It is stronger than a signed bound on (Z_R) and weaker than arbitrary marked source estimates.
+This is the original connected ball cover count, not site cardinal. For connected unions \(m_{\cup_i A_i}\le\sum_i m_{A_i}\) after choosing the original geometric cover convention (any fixed enlargement is included in the exponent before fixing scales). Attach the desired output cover weight \(e^{a m_A}\), with a fixed extra \(e^{2\sigma m_A}\) reserve for the later mixed tree, to the positive integrated absolute PRE-SUM cost \(q_A(R)\). The auxiliary degree marker gives each elementary degree-\(r\) contribution \(R^r\); \(q_A\) is not the norm after signed cancellation. No weight \(e^{\sigma |B_A|}\) is required or used.
 
-For a fixed tuple, order all possible incompatible edges. Kruskal's algorithm sends each connected graph to a spanning tree. The graphs with a given tree (T) are all subsets lying between (T) and its edge-order closure: adding an edge that appears later than every edge on its path in (T) cannot alter the minimum spanning tree, and adding an earlier edge does. Thus their alternating sums are 0 or ((-1)^{n-1}). Hence (|\varphi^T|\le\sum_{T\text{ tree}}\prod_{ij\in T}\mathbf1_{B_i\cap B_j\ne\varnothing}).
-
-The absolute rooted tree majorant (T_A) obeys the finite-depth recursion
+**Root-budget hypothesis Hreg (corrected).** For fixed \(\sigma>0\), actual period and complex trial parameters,
 \[
- T_A^{(0)}=q_A,qquad T_A^{(d+1)}=q_A\exp\bigl(\sum_{B:B_A\cap B_B\ne\varnothing}T_B^{(d)}\bigr).
+ \sup_x\sum_{A:x\in B_A}q_A(R)e^{\sigma m_A}\le\frac{\sigma}{D_b},
+ \qquad R=\frac{c}{p(b,S_y)g}>1.
 \]
-Induction by Hreg gives (T_A^{(d)}\le q_A e^{\sigma|B_A|}), since the sum over incompatible activities is bounded by the sum of the per-site budget over (B_A). The ordered labelled rooted expansion has the child factorials of the exponential; summing a log cluster with some support containing (x) is bounded by rooting at one of those activities (replaces (1/n!) by (1/(n-1)!)). Therefore the total anchored weighted absolute log-cluster series at (R) is at most (\sigma), independently of volume/cutoff. Since every term of total degree (r\ge3) has gained (R^r), at (u=1)
-\[
- \|E_{\ge3}\|_{\mathrm{root}}\le \sigma R^{-3}
-       \le C p(b,S_y)^3g^3.
-\]
-This argument is positive absolute summation and does not require choosing complex (u) to be a physical trial, nor a nonzero physical denominator. It applies to finite truncations uniformly and then by absolute convergence to countable rosters.
+Here \(p\) is enlarged by fixed polynomial factors as needed, including \(D_b\), and \(c\) fixed small. This is the actual weighted local integrated incidence sum, stronger than a signed bound on \(Z_R\), weaker than arbitrary marked source estimates.
 
-## 2. Forced accounting from the same source
-
-For each actual selected exceptional family (K) put (B(K)=\cup_{k\in K}B_k). Its regular attached factor is precisely the original excluded-support normalized regular gas:
+For a fixed tuple, order the possible incompatible edges. Kruskal's algorithm sends each connected graph to a spanning tree. The graphs with a given tree \(T\) form an interval between \(T\) and its edge-order closure: adding an edge later than every edge on its path in \(T\) cannot change the minimum spanning tree, whereas an earlier edge would. Their alternating sums are 0 or \((-1)^{n-1}\). Hence
 \[
- \frac{Z_{R,B(K)^c}}{Z_R}=\exp\bigl(-\sum_{C:\,B(C)\cap B(K)\ne\varnothing}E_C\bigr).
+ |\varphi^T|\le\sum_{T\text{ tree}}\prod_{ij\in T}\mathbf1_{B_i\cap B_j\ne\varnothing}.
 \]
-This is an algebraic identity in the small regular even coefficient algebra (or as an identity of formal expansions), not another normalized physical integral. It proves that each removed regular cluster is attached **once** to the entire selected exceptional union, even if it hits several owners. Expanding the RHS and splitting by actual joined support restores exactly the excluded regular clusters. Pairing/graph/trace signs remain those already present in the whole selected assignment; after (I=\varnothing) all outgoing activities are even.
-
-For fixed (K) the absolute dressing multiplier is bounded by
+For finite-depth rooted trees,
 \[
- \exp\bigl(\sum_{x\in B(K)}\|E\|_{\mathrm{root},x}\bigr)
- \le\exp(\sigma|B(K)|).
+ T_A^{(0)}=q_A,\qquad
+ T_A^{(d+1)}=q_A\exp\Big(\sum_{B:B_A\cap B_B\ne\varnothing} T_B^{(d)}\Big).
 \]
-On true seed owner (m\ge1), the count-only #2485 owner inequality supplies (e^{-c\operatorname{Re}\zeta,t'^2m/2}\le e^{-c' S_y^2m}), before the actual ancillary/occupied reserve split. The changed MID startup comparison (V_{\rm raw}\to V_*) and later (X\to V_*) comparison are distinct physical occurrences. Their costs are both bounded by (e^{C(1+b)^k m}), with the former charged to the startup clipped action reserve and the latter to the compound owner reserve; this is not use of two independent rare probabilities for one factor. A polynomial number of true seed-neighborhood labels, fixed finite mark-free CAR slot counts, and local route/cover factors are paid by that reserve. Long routes remain weighted by the original spare path rate; do not replace them by a fixed-radius hull when they extend farther.
-
-**Root-budget hypothesis Hseed.** Let (q_K) be actual integrated exceptional absolute activities on nonempty true seed supports after that charging and with a spare support/route rate. Require
+If \(T_B^{(d)}\le q_Be^{\sigma m_B}\), then the incompatible sum is at most
 \[
- \sup_x\sum_{K:x\in B_K}q_K e^{2\sigma|B_K|}
- \le C e^{-c'' S_y^2}.
+ \sum_{x\in B_A}\sum_{B:x\in B_B}q_Be^{\sigma m_B}
+ \le |B_A|\,\sigma/D_b\le\sigma m_A.
 \]
-The literal #2485 numerical reserve is a per-record estimate, not this summed anchor bound. Hseed is the exact remaining summation over genuine owner and path labels (including negative and derivative-only supports); no normalized mark is input. It is the absolute bound asserted at source level by #2487 §4 for the empty-label case.
-
-For the connected forced output, overcount all mixed connected collections whose vertices are exceptional activities and removed regular cluster activities; both have support intersection edges. For an unordered collection the factorials are the expansion factorial for duplicate removed regular clusters and the unordered selected exceptional family count; if ordered lists are used they give the respective (1/n!) factors. Connectivity indicator is bounded by the rooted tree sum. Reduce (c) in Hreg, or delay (x), to reserve half of a fixed tree budget for the regular clusters. Scale each exceptional vertex's positive weight by (e^{c''S_y^2/2}). Hseed implies the scaled budget is exponentially small. The same tree proof with the union of regular and exceptional vertices bounds the weighted connected rooted series by a constant. Every forced output contains an exceptional vertex, hence undoing the exponent gives
+Thus induction gives \(T_A^{(d)}\le q_Ae^{\sigma m_A}\). The ordered labelled rooted expansion has the child factorials of the exponential; any log cluster whose support hits \(x\) may be rooted at one of the activities hitting \(x\), replacing \(1/n!\) by \(1/(n-1)!\). Therefore the total weighted log-cluster hit at \(R\) is at most \(\sigma/D_b\), uniformly in period/cutoff, retaining its additional \(e^{2\sigma m_C}\) reserve by cover subadditivity. Since every term of total degree \(r\ge3\) has gained \(R^r\), at \(u=1\)
 \[
- \|K_0\|_{\mathrm{root}}\le C e^{-c''S_y^2/2}.
+ \|E_{\ge3}\|_{\mathrm{root}}\le(\sigma/D_b)R^{-3}\le Cp(b,S_y)^3g^3.
 \]
-If the actual geometry uses a fixed-size cover norm, the exponential weight of the connected union is bounded by the product of the individual cover weights; each attachment is charged once through its true support. This is the only combinatorial use of the forced species. No higher marked Products or actual selected vacuum lower is needed.
+The entire unscaled regular hit with the reserve is at most \(\sigma/(D_b R)\), since all activities have positive degree. This uses positive absolute summation and does not require making \(u\) a physical trial or assuming a nonzero physical denominator. Uniform finite truncations justify the countable limit.
+
+## 2. Forced accounting from the same source, using cover rather than site exponent
+
+For each actual selected exceptional family \(K\), let \(B(K)=\cup_{k\in K} B_k\) and \(m(K)\le\sum_k m_k\) be its true complete support union/cover. Its regular attached factor is the original excluded-support normalized regular gas
+\[
+ \frac{Z_{R,B(K)^c}}{Z_R}=\exp\left(-\sum_{C:\,B(C)\cap B(K)\ne\varnothing}E_C\right).
+\]
+Algebraic identity in the small even coefficient algebra (or formal expansions), not a second physical integral. Every removed regular cluster is attached ONCE to the entire exceptional union, even if it hits multiple owners. Its exact restored components are joined by the complete actual support. Actual signs already belong to the chronological assignment.
+
+For fixed \(K\), the absolute dressing multiplier is bounded by
+\[
+ \exp\left(\sum_{x\in B(K)}\|E\|_{\mathrm{root},x}\right)
+ \le\exp\left(|B(K)|\,\frac{\sigma}{D_b R}\right)
+ \le\exp\left(\frac{\sigma}{R}\sum_k m_k\right).
+\]
+The actual site count appears only as the incidence divisor \(D_b\); the dressing costs a fixed cover reserve, not \(e^{\sigma b^4}\).
+
+On a true seed group of \(m_{\rm seed}\ge1\), #2485 count-only owner inequality gives \(e^{-c\Re\zeta\,t'^2m_{\rm seed}/2}\le e^{-c'S_y^2m_{\rm seed}}\), before ancillary/occupied charging. The changed MID startup comparison \(V_{\rm raw}\to V_*\) and later \(X\to V_*\) comparison are distinct physical occurrences; both costs bounded by \(e^{C(1+b)^k m_{\rm seed}}\) but charged respectively to the remaining startup clipped action and later compound owner reserve. Not two independent rare probabilities for one factor. Long routes retain their original spare path length rate; actual cover need not be a fixed-radius hull around a seed.
+
+**Root-budget hypothesis Hseed (corrected).** Let \(q_K\) be actual integrated exceptional absolute activities, weighted with the requested cover and spare path rate, nonempty true seed supports. Require
+\[
+ \sup_x\sum_{K:x\in B_K}q_K e^{2\sigma m_K}\le C e^{-c''S_y^2}.
+\]
+This is over genuinely measured owner and path labels, including negative and derivative-only supports. #2485's per-record numerical reserve is not this summed incidence bound. #2487 §4 and original Components §4–5 provide the source-level rooted estimate under the underlying complete path/owner hypotheses (see §8 below).
+
+For the connected forced output overcount every restored connected collection of exceptional vertices and removed regular-cluster vertices by a rooted tree. Each intersection uses the actual \(B\) while its bound uses its cover \(m\). The expansion of removed clusters supplies their usual factorials and exceptional family selection is unordered (or ordered with the corresponding divisor). Connectivity indicator is bounded by the rooted tree sum. Regular cluster vertices retain their \(e^{2\sigma m_C}\) reserve and hit \(\sigma/(D_bR)\). Give each exceptional vertex the auxiliary factor \(e^{c''S_y^2/2}\); its weighted root budget is now \(Ce^{-c''S_y^2/2}\ll 1/D_b\). Both species combined fit the same \(\sigma/D_b\) criterion after delaying \(x\). The identical tree recursion bounds their rooted connected total by \(\sigma/D_b\), preserving desired cover weight. Each forced output contains at least one exceptional vertex, so undoing at least one scaling gives
+\[
+ \|K_0\|_{\mathrm{root}}\le C e^{-c'' S_y^2/2}.
+\]
+This is the only combinatorial use of the forced species. There is no stronger site-cardinal exponential assumption, no penalty \(e^{\mathrm{const}\,b^4}\) to be bought by regular weak \(g\), and no higher marked Products or selected vacuum lower input.
 
 ## 3. What gives the *regular* (o(w)) cap
 
@@ -284,4 +297,44 @@ In the still-profiled actual scalar term, use one true protected used Gaussian a
 Thus the precise common remaining quantitative/native supplier is the **actual measured empty-label first compound rooted one/two-hit tensor roster**: register the literal actual \(W_1,W_2,D^2v,\partial R_3\) contracted source arrays and their common \(C\) rows, actual output stationary \(I/G/u\) shifts with same roots, plus all scalar \(\S11\) factors, complete retained cutoff/support and one-tag root comparisons, in the true same-\(X/P_0/P_1\) selected chronology. Establish their occupied/full common no-seed cut-to-ideal/profile estimates and summed allowed Hreg/Hseed root budgets (not from per-owner reserve alone). With that single source binding the exact log coefficient, Gaussian algebra, tag cancellation and one scalar wave/reset are already supplied. No requirement for arbitrary higher marked products, selected continuum-measure vacuum lower, C14.2/C18, or exact finite reflection positivity enters this Step12. No branch or score change and no claim of a complete native replay.
 
 
-Independent B1 narrow acceptance §§1–2, §5.1–2 and §6 exact identities; Cold2 separately checked residual cubic, actual BCH D² and physical covariance. Remaining actual measured rooted source/profile cap and Hreg/Hseed registration explicit, not a complete native T12 theorem.
+## 8. Deriving the corrected cover-hit budgets from the original component estimates (conditional source bind)
+
+Original exact pin `4f09814d`, `n1/research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md` blob `78e89b5f5123d3c7a9104642d7f2c4751a5217e4` §1 is the actual norm: \(n_{b(y)}(X)\) connected ball cover, regular anchor sum and optional hit sum, exceptional hit/value sum. Its §2 explicitly gives a connected collection of enlarged cover \(m\) at most \(C_L(1+b)^4m\) actual read coordinates. §4 (2) gives output cover \(\le C(1+n/L)+Cd+CD/b\) from old cover count n, actual slot count d, added true path length D. The hit conversion uses possible anchor choices polynomial in \(b,n,d,D\) and spare exponents; §4 (3) is the summed comparison-generator price at a fixed seed product; §5 states the preliminary site sum \(pg\) at every required fixed cover reserve and both trees, grading at radius \(c g^{-1}[C_{L,h}(1+b+S_y)]^{-M}\), exceptional extra \(\zeta^3\) once and removable \(e^{c''_L S_y^2}\) before summation. Thus the original estimate is precisely a COVER-weighted rooted estimate, not a per-site exponential bound. The true count-only #2485 support and #2487 actual chronological graph adapt this geometry to the literal first compound: fixed \(L_*\) hard factor changes \(C_L\), not the power of b. Incoming slots live on MID, physical gauge supports fine. Actual path lengths double under hard map, paid by fixed smaller rate; no 16-fold additional spin-slot cardinal factor.
+
+### 8.1 Regular pre-sum root budget: extra polynomial divisor costs nothing essential
+
+At the first compound, use the actual complete protected no-seed finite-label integrated component factors. The original one-marginal Hölder/ratio/score estimate gives a nonnegative majorant for each complete selected record *before cancellation* and before summing over output exterior coefficient targets; the shared Gaussian is never factorized into independent expectations to establish this majorant. #2241 (merge b0b69dcbd…, blob aceef8fefe7… §5, blob 78b879cff9… §2) explicitly adapts the original regular absolute hit \(pg\), exceptional exp-small, exact factorial two tree and degree rescaling to the actual first compound. #2487 §3–4 identifies the selected records with the actual corrected chronology and their true complete support.
+
+A useful quantitative implication of the primitive bound is the following. Suppose at some \(R_0=c_0/(p_0g)>1\) the already summed positive regular incidence majorant at any requested fixed cover reserve is bounded by \(C_0\) uniformly. This is the scaled first-tree statement using the pre-sum decorated path/root bound and fixed integrated-component envelope; if starting from primitive activities, run the same rooted incidence/cover tree proof at the first tree, with enlarged \(p_0\), before the intersection log. Every nonflat regular term has positive **auxiliary** degree: after extracting genuine flat constants, ordinary short terms have their physical degree \(\ge1\); incoming pure startup scalar has \(g^{3-o(1)}\) and may be marked separately at grade 3; regular long/seed/tail/exception terms carry one auxiliary grade-three marker as in original Components §5 (no mark per repeated occurrence of the same tail event). Therefore for \(R\le R_0\), monotonicity of positive coefficients yields
+\[
+ q_A(R)\le \frac{R}{R_0} q_A(R_0).
+\]
+Set \(R=R_0\min(1,\sigma/(C_0D_b))\), and keep the fixed extra \(e^{(a+3\sigma)m_A}\) cover reserve at \(R_0\). This proves Hreg immediately with \(p=p_0\max(1,C_0D_b/\sigma)\) up to constants. In particular the stronger incidence smallness \(\sigma/D_b\) never costs an exponential in \(b^4\): \(D_b\) is polynomial, and \(R\to\infty\). The grade-three remainder at \(u=1\) remains \(C p^3g^3\). The absorbed prefactors from fixed selected component counts, root hit conversion and polynomial derivatives merely enlarge p finitely.
+
+Equivalently, at the primitive level the bound at radius \(R\) is a finite collection of terms \(\lesssim p_j(gR)^j\) for the ordinary short grades \(j=1,2,\ge3\), plus \(\lesssim p\delta_{\rm in}R^3\) from the first pure scalar and \(\lesssim p e^{-cS_y^2}R^3\) or \(p e^{-c b}R^3\) from genuinely exceptional/long pieces. Choose \(p\) large enough that the first-tree primitive site sum at \(R\) is \(\le \sigma/(4D_b)\) at its fixed cover reserves. Degree factors for high occurrence numbers multiply and are handled by the original exponential factorial (a bound of a whole integrated signed sum alone would not suffice). The exact Regions(5) component tree/labeled exponential bound and the cover-incident tree estimate of §1 then give Hreg for the actual *integrated* regular activities. This is a source-level implication once the literal primitive all-target pre-sum envelope has been instantiated; not a deduction from the per-owner numerical reserve alone.
+
+### 8.2 Sum over a true seed product: count, path far-hit and one positive reserve
+
+The original Components §4 (3) explicitly gives, after summing decorated generators at a fixed true seed product,
+\[
+ \exp[-cS_y^2 m + C_{L_*,h,A}\{(1+b)^C+1+\log y\}m]\le e^{-c_1S_y^2m}.
+\]
+Here m is the genuine seed count, not cover count or volume. The fixed cover weight per actual short root and fixed derivative losses are included in that polynomial exponent, as are the actual fine/soft owner/likelihood/determinant ancillary prices where required. The distinct incoming startup K and later Qorig comparisons have their separate literal origins and assigned positive factors; do not duplicate a Gaussian ratio or rare event. There is one conditional marginal and its one \(L^4\) ratio product. #2485 actual numerical count/seed owner bound supplies the negative term, and #2487 full chronological roster with original Regions paths supplies fixed finite derivative choices, positive slot/route/path sums, real flag witnesses and assignments. The main distinction is per-record hNum versus the above **summed decorated generator** estimate. The latter cannot follow from a single conditional negative exponent with no count/path envelope.
+
+For the remaining seed-position incidence sum at a prescribed output site \(x\), a first owner is built by connected components of true seed neighborhoods of radius \(O(b)\). The underlying finite candidate seed graph has degree \(D_{\rm seed}\le C_{L_*}(1+b)^4\), including finitely many true physical seed types. Number of connected seed sets of cardinal m containing one fixed actual anchor is \(\le(4D_{\rm seed})^{m-1}\): choose a spanning tree in deterministic order, then a rooted plane tree shape (at most \(4^{m-1}\)) and an actual adjacent graph vertex per edge (at most \(D_{\rm seed}\) choices). This is an upper bound even with repeats and ignores forbidden choices, never an alternate seed law. If \(x\) hits a short compulsory neighborhood, some seed is within \(O(b)\) and the choice costs \(C D_{\rm seed}\). Further local finite tag/profile choices are already included in the fixed-product estimate above; allowing the same polynomial counting factor again as an upper bound is harmless.
+
+If instead \(x\) hits the support via a long retained path, the original Regions connected exponential length reserve gives a factor from that path to some incident true seed. A weaker cover-distance bound \(e^{-c d(x,z)/b}\) sums over the possible seed anchor \(z\) with cost \(C(1+b)^4\) on the physical output torus, uniformly in period (sum in a lift or use minimal periodic distance and shell cardinal). This is conditional on the literal path endpoint/cover parent registration; there is no arbitrary far-seed support bound. Original Components §4 explicitly uses this far-hit spare path rate. The extra fixed cover weights for long attached supports are paid by the true path-length exponent and the cover inequality \(m_{\rm cover}\le C(n+d+D/b)\), not by charging \(e^{\mathrm{const}\,|B|}\).
+
+Consequently the elementary seed-family hit, after any prescribed FIXED cover reserve, has bound
+\[
+ C D_{\rm seed}\sum_{m\ge1}(4D_{\rm seed})^{m-1}
+        e^{-c_1 S_y^2m}\le C e^{-c_2S_y^2}
+\]
+after delay (possible further \(e^{C\operatorname{poly}(b)m}\) is dominated because \(S_y^2\gg (1+b)^j\) for every fixed j). The seed term may be multiplied by \(e^{c_2 S_y^2/2}\) **once per nonempty seed group or flagged component** before the first tree. Then its root budget is still exponentially small, \(\ll D_b^{-1}\). Combine these elementary seed vertices with the regular/tail vertices on the actual complete-support intersection graph using the same first-tree positive bound; every connected exceptional output component includes at least one true seed vertex. Undoing one auxiliary exponential proves Hseed for the fully integrated exceptional activities, at slightly decreased positive rate. The actual selected output flagged family subsequently uses the independent exclusion-tree restoration in §2, which may reduce the positive rate again but cannot remove it. No second independent rare probability or per-volume exponential appears; root choices are counted only to establish a positive upper bound.
+
+### 8.3 What is and is not now supplied
+
+The cover-correct combinatorial sums and all scale losses are explicit and derive from the original Components estimates with the first-compound fixed constants. In particular they show the actual **source-level** root Hreg/Hseed estimates follow once the adapted local pre-sum factor/row and per-fixed-seed group bounds have been registered on #2487's corrected true chronology. The multiplication of \(p\) by \(D_b\) costs only a finite ordinary polynomial; no stronger site-cardinal weight survives. The unstated native assumption has not disappeared: exact actual complete path/argument/derivative roster and the corresponding integrated one-marginal all-target absolute primitive bound remain the physical source work, together with the local cut/profiled Taylor and shared-tag root registration already isolated in §7. #2485 proves mathematical local count/owner reserve, not these completed native root sums. #2241/#2487 give the source-level path/registration construction conditional on aforementioned local contracts. This is the precise derivation and remaining scope, not a claim of native replay or score.
+
+
+Independent B1 narrow acceptance §§1–2, §5.1–2 and §6 exact identities; Cold2 separately checked residual cubic and BCH D². Corrected cover-weighted root budget uses actual connected cover m_A, |B_A|≤D_b m_A, σ/D_b incidence, no weak control exp(σ|B_A|); scope continues to require actual complete same-law integrated primitive registration and genuine summed hit, not fixed-owner reserve. No T12 score.
