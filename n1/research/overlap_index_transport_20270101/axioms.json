@@ -1,0 +1,285 @@
+{
+  "IndexTransport.Covered.bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.Covered.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.Covered.integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.Covered.involution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.Covered.rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.Covered.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.angles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.angular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.base_angles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.boundary_comm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.boundary_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.boundary_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.boundary_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.changedL": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.changedR": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.chir_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.circular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.covered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.edge_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.exact_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.fixed_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.frame_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.frame_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.grade_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.h_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.holonomy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.index_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.initial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.late_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.literal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.minus_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.multiple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.of_thermal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.on_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.original_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.physical_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.rank_no_rise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.rotated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.same_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.sign_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.sign_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.signs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.square_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.thermal_values": [
+    "propext"
+  ],
+  "IndexTransport.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.trivial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "IndexTransport.unit_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
