@@ -30,6 +30,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone and the Ward identity of the charges | 19(b), 23(a) | `TargetReconstruction/ConeFromFlux.lean` |
 | `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
+| `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -263,3 +264,25 @@ theorem TargetReconstruction.superYangMills_of_rightInputs (X : RightInputs) : P
 It is an exchange: all rotations are no input any more, and the stress tensor is a new one. No step is finished by it.
 
 The order of the proof excludes a circle: `rightUpperVacuum` (the vacuum energy density is zero), `coneFromFlux` (the forward cone), `rotationFromStress` (all rotations), and only then `superYangMills_of_averageInputs`, whose theorems assume all rotations.
+
+## `CurrentInputs`: the target from the supercurrent, without a separate stress tensor
+
+```lean
+theorem TargetReconstruction.stressFromCurrent : StressFromCurrent
+theorem TargetReconstruction.rootFromCurrent : RootFromCurrent
+theorem TargetReconstruction.superYangMills_of_currentInputs (X : CurrentInputs) : Paper.SuperYangMills
+```
+
+`CurrentInputs` is `RightInputs` without the datum `T`. The stress tensor is defined there, as the symmetric part of the variation of the supercurrent (`stressOf`). `CurrentInputs` has no proof here, so the last theorem is conditional.
+
+| Clause of `StressLaws` | In `CurrentInputs` | Step |
+|---|---|---|
+| `momentum`, `conserved`, `tensor`, `star` | no input any more; they follow from the Ward identity, the algebra and the covariance of the supercurrent | 17, 18, 26(a), 27(a) |
+| `symmetric` | exchanged for `antisymmetric`: the antisymmetric part of the variation is a curl | 26(a) |
+| `spin`, `mean`, `generator` | kept, for `stressOf` | 17, 27(a) |
+
+No step is finished by it. The clause `algebra` of `LabelLaws` is now used twice, for the cone and for `momentum`. So a proof of `algebra` must not use `momentum` or Step 17; `notes/algebra_all_labels.md` has an argument on paper for this.
+
+The proof has six parts, in `TargetReconstruction/Current/`: the flux of the adjoint current is the adjoint variation (`StarFlows`), the flux of the variation of a current is a double variation (`Twice*`), the variation of the supercurrent is a tensor under
+the right angles (`Tensor*`), the derivatives commute and the adjoint exchanges the two halves of the variation (`Labels`), and a curl has no flux through a small box (`Curl`). It uses the right angles, `rightUpperVacuum` and `coneFromFlux`, and no theorem that assumes
+all rotations.
