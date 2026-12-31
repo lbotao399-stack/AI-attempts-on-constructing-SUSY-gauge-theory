@@ -38,4 +38,4 @@ python3 -I -B -W error "$p/verify.py" --sources-only
 python3 -I -B -W error -u "$p/verify.py" --lean "$LEAN" --project "$PROJECT" --out "$STAGE"
 ~~~
 
-The staged audit checked 825 frozen and 30 local modules, 8,288 constants and 3,613 named roots including 151 local. This skips 41 compiler-generated partial recursors. Individual and joint reports matched at SHA-256 `e5ada97818f2759d431d3b3c68a5a509d77591ec6a72e1eac4ea4ba000f44fa2`. Permitted axioms were `propext`, `Classical.choice` and `Quot.sound`.
+The staged audit and empty-stage trust-zero replay agreed on 825 frozen and 30 local modules, 8,288 constants and 3,613 named roots including 151 local. Both skipped 41 compiler-generated partial recursors. Individual and joint reports matched at SHA-256 `e5ada97818f2759d431d3b3c68a5a509d77591ec6a72e1eac4ea4ba000f44fa2`. Permitted axioms were `propext`, `Classical.choice` and `Quot.sound`.
