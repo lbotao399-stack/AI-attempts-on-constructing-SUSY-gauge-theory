@@ -1,0 +1,15 @@
+ActualAuthorTwoBondPhysicalJoint432.lean:24:26: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [h̵n̵e̵,̵Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualAuthorTwoBondPhysicalJoint432.lean:27:37: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [h̵n̵e̵,̵Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'YM.RG.actualAuthorTwoBondPhysicalJointIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]

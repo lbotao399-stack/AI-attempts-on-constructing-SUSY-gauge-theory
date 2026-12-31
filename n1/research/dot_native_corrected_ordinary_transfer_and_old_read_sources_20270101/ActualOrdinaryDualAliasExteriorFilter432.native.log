@@ -1,0 +1,21 @@
+ActualOrdinaryDualAliasExteriorFilter432.lean:23:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryDualAliasExteriorFilter432.lean:23:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryDualAliasExteriorFilter432.lean:36:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOrdinaryDualAliasQLine432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryDualAliasQLineNeg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryAliasExteriorForward432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryAliasExteriorDual432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,22 @@
+ActualOrdinaryDualMeromorphicTransfer432.lean:100:6: warning: This simp argument is unused:
+  actualDualQCol432
+
+Hint: Omit it from the simp argument list.
+  simp only [actualA0MerSplit432, ̲actualHistGmerDiag432, ̲histF1Diag, ̲Matrix.diagonal_mul_diagonal,
+        Matrix.add_apply, ̲Matrix.smul_apply, ̲smul_eq_mul, ̲Matrix.diagonal_mul,
+  ̵  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵Q̵C̵o̵l̵4̵3̵2̵,̵L, ̲histFilterStar]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicTransfer432.lean:101:45: warning: This simp argument is unused:
+  L
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.mul_apply, ̲actualDualQCol432,L̵,̵ ̲k, ̲O]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicTransfer432.lean:102:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOrdinaryRegularTTransfer432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

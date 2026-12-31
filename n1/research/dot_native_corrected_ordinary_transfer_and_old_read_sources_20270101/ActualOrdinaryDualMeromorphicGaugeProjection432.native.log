@@ -1,0 +1,68 @@
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:41:12: warning: This simp argument is unused:
+  hjb
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵j̵b̵,̵h̵j̵a̵,̵h̵a̵b̵.̵n̵e̵]̵[̲h̲j̲a̲,̲ ̲h̲a̲b̲.̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:42:20: warning: This simp argument is unused:
+  hab.ne
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵j̵b̵,̵h̵j̵a̵,̵h̵a̵b̵.̵n̵e̵]̵[̲h̲j̲b̲,̲ ̲h̲j̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:84:6: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualHistRankOneK432,
+  ̵  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵ix̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵i̵f_true, ̲Matrix.sub_apply, ̲Matrix.smul_apply, ̲Matrix.mul_apply,
+        actualDualQCol432, ̲actualDualqGRow432, ̲smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:84:23: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp [actualHistRankOneK432, M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵i̵f̵_̵t̵r̵u̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵Q̵C̵o̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵q̵G̵R̵o̵w̵4̵3̵2̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲Q̲C̲o̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲q̲G̲R̲o̲w̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:88:6: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualHistRankOneK432, M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵Q̵C̵o̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵q̵G̵R̵o̵w̵4̵3̵2̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲Q̲C̲o̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲q̲G̲R̲o̲w̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:88:25: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp [actualHistRankOneK432, M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵Q̵C̵o̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵D̵u̵a̵l̵q̵G̵R̵o̵w̵4̵3̵2̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲Q̲C̲o̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲D̲u̲a̲l̲q̲G̲R̲o̲w̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:86:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:90:34: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:86:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryDualMeromorphicGaugeProjection432.lean:90:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualDualMerPiComplementLeft432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualDualMerPiComplementRight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
