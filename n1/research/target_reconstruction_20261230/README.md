@@ -32,6 +32,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
 | `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
 | `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
+| `SectionFixing`, `FieldsFromRaw` (`Statements/LabelSection.lean`) | one choice of raw labels keeps the target fields exact at each cutoff and respects the right angles and the reflection at each period; the raw fields (`RawFields`) are an input | 14, 17, 18 | `TargetReconstruction/LabelSection/Compose.lean` |
+| `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -367,3 +369,11 @@ theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Pap
 * `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
 
 `WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
+
+## `LabelSection` and `OneSite`: labels and fields of the target lattice
+
+`OneLatticeInputs` asks two things of the same lattice fields: the target labels give the fields of `Paper.Target` exactly at each cutoff, and the right angles and the reflection hold at each period with the operations of `V`. #2339 noted that an arbitrary equivariant choice of raw labels does not give both. `SectionFixing` gives a choice that does: the average over the finite group of a section that already fixes the target labels. It assumes that the span of the target labels is stable and that none of them vanishes in infinite volume. `FieldsFromRaw` applies this to the fields and correlations. The structure `RawFields` is a hypothesis; nobody has proved in Lean that the lattice satisfies it.
+
+`FromOneSite` carries a tame field with the right parity from the site `0` to the whole torus. `Difference` is the exact lattice form of the clause `laws.derivative`; the limit is not treated.
+
+To compile: `compile.py` with the module names `TargetReconstruction.LabelSection.Compose`, `TargetReconstruction.OneSite.Extend`, `TargetReconstruction.OneSite.Difference` after `OUT`.
