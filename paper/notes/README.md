@@ -36,3 +36,12 @@ The [two-page proposition](first-output-fit.tex) gives the actual fitted wave, p
 ## Regular occupied-band symbol
 
 The [short derivation](occupied-band.tex) explicitly cancels the principal complex bilinear pole and recovers the full projection, including its zero-momentum limit and derivative. The scalar Clifford identity holds at the full complex zero set of the denominator D. Seven exact native identities are archived in [#2245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2245). Compile with [the wrapper](occupied-band-check.tex).
+
+
+## Common physical trajectory
+
+The [two-page conditional proof](common-schedule.tex) states the precise first-prefix finite-order reentry hypotheses, then gives the common-spacing continuation, actual tangent endpoint telescope, six-mid-pair ratio and exact scalar comparison. Compile with [the wrapper](common-schedule-check.tex). Reentry and the full ratio estimates are the explicit source obligations; [#2250](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2250) records the current source proofs.
+
+## Physical determining support of repaired coefficients
+
+The [one-page derivation](repair-locality.tex) explains the original owner closure, first-fit failed tests, local instruction record and componentwise negative halo. The exact fixed-record schedule locality passed six native checks in [#2247](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2247); variable-record support is the associated mathematical source. Compile with [the wrapper](repair-locality-check.tex).

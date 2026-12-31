@@ -1,0 +1,73 @@
+\paragraph{A common physical trajectory.}
+Compare fixed ordinary ratio $L_1$ with increasing orders $J_s$, using the same microscopic integral on fine links $U$, mid fermion links $V=Q_hU$, convolution cutoff and all-antiperiodic spin structure. Both use an identical first compound block of fixed odd soft ratio $L_*$, ending at $T$, with bare fermion spacing $a_N=a_T/L_*$ and fine gauge spacing $a_N/2$.
+
+\medskip
+\noindent\textbf{Proposition (common-trajectory continuation).}
+Suppose the special prefix has the finite-order regular and marked estimates, with the same actual source and all prescribed finite reentry orders. Suppose the reference trajectory has the small-box and selected-period vacuum bounds. Then the increasing-order continuation can use a subsequence of the reference bare spacings and bare couplings. At a sufficiently late matched reference level it lies within the terminal coupling band, and its compensated vacuum satisfies
+\[
+                    e^{-u_0^{(2)}}\mathcal Z\ge e^{-C V_0}.
+\]
+Here $\mathcal Z$ is the unchanged microscopic vacuum, $u_0^{(2)}$ is the scalar extracted by the second prescription, and $V_0$ is the matched terminal site count. The constant can depend on the choice of terminal reference level.
+
+\emph{Proof.}
+Choose $L(j)=L_1^{k(j)}$, with $k(j)\mid k(j+1)$. Successive infinitely recurring reduced-depth residues modulo $k(j)$ give one cutoff per plateau and identical reduced upper meshes. Appending the common prefix gives identical physical bare meshes; plateau lengths allow all finite delays.
+
+For the ordinary history let $M_{s,t}=a_s/a_t$. The product of the centered spin-averaging boxes contains one cumulative box $h_{M_{s,t}}$ even when the common first prefix has fixed low averaging order. The additional factors on a complex momentum strip have cost
+\[
+ \exp\!\left(C|\operatorname{Im}p|
+       \sum_{t>s}\frac{m_t-1}{M_{s,t-1}}\right)\le C_{J_s},
+\]
+because the ordinary orders increase by at most one per level. The final fixed first factor only adds a bounded term. The cumulative box gives the alias decay and the unit principal residue; the current step's own high order supplies its higher moment estimates. The analogous gauge product uses one fixed minimum power of the cumulative box and the actual hard-block Schur metric. This retains the ordinary analytic diagonal metric class, with value $1$ at zero momentum.
+
+At the shared reduced top reset the wave by the exact exterior multiplier fixing the physical plus bra on every ket, and the auxiliary coupling by extraction and return of local coefficients. Neither reset changes the bare coupling or source. With $g=x^{-1/2}$, $b=\lceil(\log x)^2\rceil$, $S=\exp((\log\log x)^2)$, the required first reentry estimate is a regular cap
+\[
+       C_j\bigl(g^2\operatorname{poly}(b)
+           +g^3\operatorname{poly}(b,S)\bigr)=o(g^2 S)
+\]
+and an exceptional cap $C_j e^{-c_j S^2}$, at each fixed delayed input index. The finite change of auxiliary coupling is $o(S^{-1})$ after division by the field-radius square. These estimates must apply to the complete first-prefix coefficients at the chosen new orders and repaired-reference supports, not merely their low-order restrictions.
+
+The refined running centers have slope $3/\pi^2$ in $\log M_{s,t}$. The ordinary gauge contribution comes from the cut determinant and ghost telescope; the occupied line supplies the screening telescope. Both use the actual neighboring stationary data. In particular the fixed first correction is an endpoint term, not a new logarithmic coefficient.
+
+\medskip
+\noindent\textbf{The determining measurement.}
+At matched intermediate scales take the same physical box and the same raw two-bilinear profiles in the two microscopic theories. The measured ratio is
+\[
+ \mathcal R(r)=-4\,
+ \frac{\langle \mathrm M_+(f_r)\mathrm M_-(g_r)\rangle}
+ {\sum_\mu\langle\mathrm A_\mu(f_r)\mathrm A_\mu(g_r)\rangle}.
+\]
+The six insertions here are raw centered mid-lattice fermion pairs, and the profiles are separated. Thus no fine-strength insertion or coincident subtraction is involved.
+
+The mass-minus-wave inverse-pole test is
+\[
+ \mathcal P(R)=\frac1{12}\operatorname{Tr}
+ \left(\partial_\mu R(0)+2i\gamma_0\partial_{p_0}R(0)\right).
+\]
+At each ordinary step let $P_s^{\rm loc}$ be the corresponding local correction. The two eliminations of the same joint cut Gaussian give
+\[
+ \alpha_s=P_{s+1}^{\rm loc}-P_s^{\rm loc}
+ +\frac1{\beta_{s+1}}\lim_{d\downarrow0}
+       \{J_{s+1}(d)-J_s(L_{s+1}d)\}.
+\]
+The unit small-momentum gauge metric and the gauge covariance of the inverse pole fix the vertex $i\gamma_\nu T/2$. Contracting the two vertices gives the angular mass weight $4-2+4\omega_0^2$, whose mean is three; the axial weight is identically zero. With the unit Pauli color generators, the adjoint Casimir is eight, so
+\[
+ J_s(d)=\frac3{\pi^2}\log(1/d)+O_j(1),
+ \qquad J_s^{\rm a}(d)=O_j(1).
+\]
+Taking the cut $M_{s,t}d$ at successive levels telescopes the exact same endpoint terms before sending $d$ to zero. Summation by parts with the incoming $\beta_{s+1}^{-1}$ then gives the mass and axial transfer factors. The one special-prefix factor differs from the normalized identity by a delayed $O(p_N g_N^\eta)$ for some $\eta>0$.
+
+Write $R_l=a_q/a_l$. At $T=N-1$ the special constant response is its normalized six-pair matrix. Profile variation costs $p_qR_T^{-19/10}$; the first joined array and one-time scalar cost $p_qR_T^{-17/10}\exp(-cR_T^{19/20}/b_q)$, counting $L_*^4$ mid-site preimages. These initialize the ordinary recurrences without a sharp first-step contraction. The ordinary replacement window uses the actual whole-history spin bands, giving
+\[
+       \left| (\beta_q/\mathrm b)^2
+              \mathcal R(a_q/a_N)-1\right|\le C S_q^{-1/2},
+\]
+where $\mathrm b$ is the common bare coefficient, including the collar shift.
+
+Choose the comparison window as in the continuation argument, away from a change of plateau. The two measured ratios are exactly equal because their underlying microscopic mesh, coupling and profiles are equal. Their nonzero denominators and the two estimates therefore give
+\[
+       |\beta_q^{(2)}-\beta_{\bar q}^{(1)}|
+                   \le C(1+x_q S_q^{-1/2})
+\]
+at matched levels. Near the upper end compare instead the identical physical bare coefficient. Propagating this bound to a putative stopping level with the refined center estimates and the summable retained increments gives an error $o(r_s)$ for $r_s=x_s/(1+\log x_s)^{30}$. This contradicts stopping at the half-band boundary. The continuation reaches its terminal level within the desired band.
+
+Finally, on the common intermediate box the scalar-normalized small-box bounds for the two histories compare the very same $\mathcal Z$. They imply $|u^{(1)}-u^{(2)}|\le C V_0$. The per-site change-of-side estimate transports this scalar comparison to the selected periods. Multiplying the reference vacuum lower bound by $e^{u^{(1)}-u^{(2)}}$ proves the proposition.
