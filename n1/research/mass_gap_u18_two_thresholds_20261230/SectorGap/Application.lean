@@ -12,6 +12,7 @@ import SectorGap.ProjectedReadings
 import SectorGap.CorrectedWords
 import SectorGap.BlockProgramme
 import SectorGap.JetMagnetic
+import SectorGap.MixedProgramme
 import SectorGap.PlainFamily
 import SectorGap.WindowFamily
 
@@ -567,10 +568,24 @@ def JetClaim : Prop :=
         ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Lifted X) →
     Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
 
+/-- The jet choice with no independent axial square. The energy
+selection is inherited on the fitted trajectory and supplies the
+vacuum condition for the mixed charge argument. -/
+def MixedClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.FromMixed X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
 private theorem ratio_transfer
     (W : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop)
     (supply : ∀ {P : Programme} (X : LatticeGap.Xi.Auxiliary P) {j l : ℕ},
-      ExplicitLattice P.tr j l → W X → MomentBlueprint X) :
+      Energy.Choice P.tr → ExplicitLattice P.tr j l → W X → MomentBlueprint X) :
   ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
     ∀ {G : ℕ → ℝ → Prop},
     (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
@@ -591,7 +606,7 @@ private theorem ratio_transfer
     have lat := ExplicitLattice.of_massless eq (((s.lattices.explicit a).sub hp hc).sub hq he)
     obtain ⟨P',⟨u,v,hu,hv,r⟩,Y,data⟩ :=
       data_on_selection FreeSamples.samples s.lattices ch (P := P) ⟨q,e,hq,he,eq⟩
-        ((same_blueprint X).mp (supply X lat w))
+        ((same_blueprint X).mp (supply X (choice_of_massless eq (ch.sub hq he)) lat w))
     have chosen := choice_of_massless r (ch.sub hu hv)
     have sizes := ExplicitLattice.of_massless r (((s.lattices.explicit a).sub hp hc).sub hu hv)
     exact ⟨ha,g,p,hp,P',⟨u,v,hu,hv,r⟩,sizes,chosen,Y,data,registered_of_data chosen data⟩
@@ -599,13 +614,16 @@ private theorem ratio_transfer
   exact ⟨inhabited_interval all,⟨c,hc,all⟩,mass,on_interval (fam := f) mass⟩
 
 theorem conditional_of_ratios : RatioClaim :=
-  ratio_transfer (fun X => SiteMean.Corrected X) (fun X _ _ => SiteMean.corrected X)
+  ratio_transfer (fun X => SiteMean.Corrected X) (fun X _ _ _ => SiteMean.corrected X)
 
 theorem conditional_of_grouped : GroupedClaim :=
-  ratio_transfer (fun X => SiteMean.Grouped X) (fun X _ _ => SiteMean.of_grouped X)
+  ratio_transfer (fun X => SiteMean.Grouped X) (fun X _ _ _ => SiteMean.of_grouped X)
 
 theorem conditional_of_jets : JetClaim :=
-  ratio_transfer (fun X => SiteMean.Lifted X) (fun X _ _ => SiteMean.of_lift X)
+  ratio_transfer (fun X => SiteMean.Lifted X) (fun X _ _ _ => SiteMean.of_lift X)
+
+theorem conditional_of_mixed : MixedClaim :=
+  ratio_transfer (fun X => SiteMean.FromMixed X) (fun X _ _ => SiteMean.from_mixed X)
 
 /-- Optional relative panels are interchangeable with raw pairs. -/
 def PanelClaim : Prop :=
@@ -629,6 +647,7 @@ end SectorGap
 #print axioms SectorGap.conditional_of_ratios
 #print axioms SectorGap.conditional_of_grouped
 #print axioms SectorGap.conditional_of_jets
+#print axioms SectorGap.conditional_of_mixed
 #print axioms SectorGap.conditional_of_panels
 
 #print axioms SectorGap.conditional_of_corrected

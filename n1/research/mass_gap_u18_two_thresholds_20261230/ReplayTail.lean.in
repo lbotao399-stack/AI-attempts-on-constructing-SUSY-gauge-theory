@@ -495,6 +495,40 @@ def checkJets (s : Loaded) (extra : List Name) : IO Unit := do
     unless extra.contains n do refuse s!"jet result outside replay {n}"
   IO.println s!"jet representatives: {tests.size} selected input constants, {proof.size} in proof"
 
+def checkMixed (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_mixed
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.MixedClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong mixed application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.FromMixed]
+  for n in [`SectorGap.SiteMean.LiftSetup, `SectorGap.SiteMean.LiftTests,
+      `SectorGap.MixedSupply.Before, `SectorGap.MixedSupply.TheoryBefore, `SectorGap.PointInputs,
+      `LatticeDag.NameList.CurrentSpinHalf, `LatticeDag.WardLabels.StressWard,
+      `LatticeDag.Action.HalfMultiplet, `LatticeDag.RingSplit.ShortDistanceFrame,
+      `SectorGap.UV.MixedRanks] do
+    unless tests.contains n do refuse s!"missing mixed input {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `SectorGap.TheoryInputs, `SectorGap.Remaining,
+      `SectorGap.SiteMean.Lifted, `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"mixed input assumes {n}"
+  let square ← closure s.info [`SectorGap.MixedSupply.all_labels]
+  for n in [`ChargeSquare.programme_square, `ChargeSquare.translations, `ChargeSquare.implement,
+      `ChargeSquare.operator_square, `ChargeSquare.label_square,
+      `LatticeDag.Energy.vacuumEnergyZero_of_leaves, `Recon.outerDecayHalf] do
+    unless square.contains n do refuse s!"missing charge-square step {n}"
+  for n in [`LatticeDag.NameList.RSquareHalf, `SectorGap.TheoryInputs,
+      `SectorGap.Remaining, `SectorGap.registered_of_data, `SectorGap.Outcome] do
+    if square.contains n then refuse s!"charge-square proof uses {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.MixedSupply.all_functions, `SectorGap.MixedSupply.all_labels,
+      `SectorGap.MixedSupply.axial, `ChargeSquare.rotation_part, `SectorGap.MixedSupply.restore,
+      `SectorGap.SiteMean.same_mixed, `SectorGap.SiteMean.from_mixed, `SectorGap.SiteMean.of_lift,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.RatioTest.choose,
+      `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing mixed step {n}"
+  unless extra.contains `SectorGap.MixedSupply.same do refuse "mixed equivalence outside replay"
+  IO.println s!"mixed square: {tests.size} selected inputs, {square.size} constants for the square"
+
 def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
   let target := `SectorGap.conditional_of_ratios
   let panel := `SectorGap.conditional_of_panels
@@ -783,6 +817,7 @@ def main (args : List String) : IO UInt32 := do
   checkCorrection s extra
   checkGrouped s extra
   checkJets s extra
+  checkMixed s extra
   checkWindows s extra
   checkProjected s extra
   let all ← closure s.info (target :: (literals ++ extra))

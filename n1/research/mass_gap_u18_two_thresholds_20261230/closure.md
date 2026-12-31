@@ -108,6 +108,11 @@ Its `limit` field must work for every reconstruction satisfying
 `Chosen`, `Named` and `Action.Supplied` for these functions. In particular
 the limit data cannot be supplied by assigning convenient fields to the
 input placeholder `P.limit`. The construction actually replaces it.
+[`MixedClaim`](mixed-square.md) uses `MixedSupply.Before` in place of
+`Remaining` and removes only `square` in the charges row. The spin and
+stress identities, the half multiplet and the short-distance rotation
+comparison are needed before applying that argument.
+
 The word test for interaction and the mixed rank test have different
 domains and neither implies the other here.
 

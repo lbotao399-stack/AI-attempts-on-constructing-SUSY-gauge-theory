@@ -29,6 +29,9 @@ and still requires the actual [selected programme](SectorGap/CorrectedWords.lean
 family with a different ordered prescription after selection.
 [`conditional_of_jets`](SectorGap/Application.lean) first fixes the
 ordinary scheme by a symmetric choice of classical representative.
+[`conditional_of_mixed`](SectorGap/Application.lean) uses the
+[mixed charge argument](mixed-square.md) to remove the independent
+axial-square hypothesis from this selection.
 The [input inventory](closure.md) lists the estimates still needed.
 
 | Step | Result |

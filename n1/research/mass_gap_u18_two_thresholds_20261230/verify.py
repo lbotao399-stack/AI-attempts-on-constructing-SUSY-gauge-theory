@@ -51,6 +51,8 @@ CREF = "45f55bfccafff3ef7bada9b9412e876b29fdabe8"
 AVERAGE_REF = "8a888ab19218a5b403edfe86024dfbc5860cbc37"
 SYMMETRY = RESEARCH / "overlap_lattice_symmetries_20261231"
 SYMMETRY_REF = "69741617af3ad3a14c29454b15122bd1d0c7cca6"
+SQUARE = RESEARCH / "overlap_charge_square_20261231"
+SQUARE_REF = "b2804609ed02cdde364dfff973abe5a04d256f14"
 SLOPE = RESEARCH / "overlap_energy_selection_20261231"
 SLOPE_REF = "d82facbfa5eec80d161e8c663fdbabb0d06d2254"
 RREF = "c1f4aedb6ec6b669fe2daf58684cc4cb98cbdb0d"
@@ -76,6 +78,9 @@ SUPPLIERS = {
 RECON = RESEARCH / "reconstruction_leaves_20261230"
 STATEMENT_TREE = "6fabb7f7b1a6d1271c7152baff43c46664eac0b8"
 PINS = {
+    SQUARE_REF: {SQUARE: "8404838b866946876165b3c51a6eb508ea651bc6",
+                 RECON: "7e2aaed95974eca09842dd9fa49eec42ecb7481c",
+                 DAG: "5622e05ce6f98d1857f31c993b3982108a28d0fb"},
     SLOPE_REF: {SLOPE: "dd1686a71b175be4d77100fc921dcfd0e8f57fd2",
                 RECON: "7e2aaed95974eca09842dd9fa49eec42ecb7481c",
                 DAG: "6dd242b224672418b005b92226cf21309a68afde"},
@@ -561,6 +566,9 @@ LocalOrder.Jets.best_plus LocalOrder.Jets.reflected_rows LocalOrder.Jets.spin_ad
 LocalOrder.Jets.quarter_rows LocalOrder.Jets.stable_refl LocalOrder.Jets.stable_quarter
 LocalOrder.Jets.best_refl LocalOrder.Jets.best_quarter LocalOrder.Jets.join_factor
 LocalOrder.Jets.join_pair LocalOrder.Jets.tensor
+conditional_of_mixed MixedSupply.restore MixedSupply.forget MixedSupply.same
+MixedSupply.all_functions SiteMean.same_mixed SiteMean.from_mixed MixedSupply.all_labels
+MixedSupply.axial
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
@@ -789,6 +797,22 @@ def independent_source():
            .replace("Setup X n V", "LiftSetup X R n V").replace("GroupedTests", "LiftTests")
            == selected_lift, "symmetric representative changes other data or the conclusion")
     print("PASS jet replacement fixes the input map before the same remaining tests.", flush=True)
+    mixed = app.split("def MixedClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    branch = (HERE / "SectorGap/MixedProgramme.lean").read_text()
+    chosen = branch.split("def FromMixed : Prop :=\n", 1)[1].split("\n\n")[0]
+    reference = (HERE / "SectorGap/Contract.lean").read_text()
+    adjusted = (HERE / "SectorGap/MixedConditions.lean").read_text()
+    original = reference.split("structure TheoryInputs ", 1)[1].split("\n\n")[0]
+    before = adjusted.split("structure TheoryBefore ", 1)[1].split("\n\n")[0]
+    old = reference.split("structure Remaining ", 1)[1].split("\n\n")[0]
+    supplier = adjusted.split("structure Before ", 1)[1].split("\n\n")[0]
+    square = "  square : RSquareHalf P\n"
+    ensure(jets.replace("SiteMean.Lifted X", "SiteMean.FromMixed X") == mixed and
+           selected_lift.replace("Remaining P", "MixedSupply.Before P") == chosen and
+           original.count(square) == 1 and original.replace(square, "") == before and
+           old.replace("TheoryInputs", "TheoryBefore") == supplier,
+           "mixed application changes another input or the conclusion")
+    print("PASS mixed application deletes exactly the independent axial square.", flush=True)
     reg = (HERE / "SectorGap/Registered.lean").read_text()
     proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
     old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
@@ -816,7 +840,7 @@ def new_files(got):
                     "SectorCharge", "OneVacuum", "SectorRoot", "LimitForm", "SchwartzKernel",
                     "Shell", "TorusSum", "RealFlux", "WardReal", "CoreDense", "IrExtend", "IrCoefficient", "IrScalar",
                     "MixSpace", "MixTranslate", "IrDense", "OddFaces", "PuBlend",
-                    "ChargeCalibration", "LatticeSymm", "SlopeSelection")
+                    "ChargeCalibration", "LatticeSymm", "SlopeSelection", "ChargeSquare")
         for n, f in sorted(files.items()):
             text = f.read_bytes().decode("utf-8")
             imports = got.scan(n, text)
@@ -1120,39 +1144,52 @@ def symmetry_files(base):
     return sources
 
 
-def slope_files(base, existing):
-    """Take only the dependency closure of the common-subsequence theorem and endpoints."""
-    dest = base / "_slope"
-    package(dest, SLOPE_REF, SLOPE / "SlopeSelection")
-    catalog = git("cat-file", "blob", f"{SLOPE_REF}:{SLOPE}/MODULES.sha256").decode()
+def pinned_closure(base, existing, name, folder, ref, root, extra, count, direct):
+    """Verify each reachable module against its upstream manifest and every shared boundary."""
+    dest = base / ("_" + name)
+    namespace = root.split(".")[0]
+    package(dest, ref, folder / namespace)
+    catalog = git("cat-file", "blob", f"{ref}:{folder}/MODULES.sha256").decode()
     expected = {path: sha for sha, path in (row.split() for row in catalog.splitlines())}
-    extra = ("Recon.Compose.ScalarFamily", "Recon.Proof.OnePoint", "Recon.Stmt.Scalar")
-    copy_blobs(dest, SLOPE_REF, [RECON / rel(n) for n in extra])
-    chosen, shared, todo = {}, set(), ["SlopeSelection.Vacuum"]
+    copy_blobs(dest, ref, [RECON / rel(n) for n in extra])
+    chosen, shared, todo = {}, set(), [root]
     while todo:
         n = todo.pop()
         if n in chosen or n in shared or n.startswith("Mathlib."):
             continue
-        if n.startswith("SlopeSelection."):
-            path = dest / SLOPE / rel(n)
+        if n.startswith(namespace + "."):
+            path = dest / folder / rel(n)
             ensure(hashlib.sha256(path.read_bytes()).hexdigest() == expected[str(rel(n))],
-                   f"slope source mismatch {n}")
+                   f"{name} source mismatch {n}")
         elif n in extra:
             path = dest / RECON / rel(n)
         else:
             where = RECON if n.startswith("Recon.") else DAG
-            source = git("cat-file", "blob", f"{SLOPE_REF}:{where / rel(n)}")
+            source = git("cat-file", "blob", f"{ref}:{where / rel(n)}")
             ensure(n in existing and existing[n].read_bytes() == source,
-                   f"changed direct slope supplier {n}")
+                   f"changed direct {name} supplier {n}")
             shared.add(n)
             continue
-        ensure(n not in existing, f"slope selection shadow {n}")
+        ensure(n not in existing, f"{name} shadow {n}")
         chosen[n] = path
         todo.extend(re.findall(r"^import (\S+)", path.read_text(), re.M))
-    ensure(len(chosen) == 53 and len(shared) == 10 and set(extra) <= chosen.keys(),
-           "slope selection inventory")
-    print("PASS 50 slope modules, three scalar inputs and ten identical direct suppliers.", flush=True)
+    ensure(len(chosen) == count + len(extra) and len(shared) == direct and set(extra) <= chosen.keys(),
+           f"{name} inventory")
+    print(f"PASS {count} {name} modules, {len(extra)} reconstruction inputs "
+          f"and {direct} identical direct suppliers.", flush=True)
     return chosen
+
+
+def slope_files(base, existing):
+    extra = ("Recon.Compose.ScalarFamily", "Recon.Proof.OnePoint", "Recon.Stmt.Scalar")
+    return pinned_closure(base, existing, "slope", SLOPE, SLOPE_REF,
+                          "SlopeSelection.Vacuum", extra, 50, 10)
+
+
+def square_files(base, existing):
+    extra = ("Recon.Compose.QuarterSpin", "Recon.Proof.QuarterWeights")
+    return pinned_closure(base, existing, "square", SQUARE, SQUARE_REF,
+                          "ChargeSquare.Original", extra, 15, 10)
 
 
 def original_files(base, extra):
@@ -1171,7 +1208,8 @@ def original_files(base, extra):
     symmetry = symmetry_files(base)
     ensure(not symmetry.keys() & (files.keys() | extra.keys() | additions.keys()), "symmetry shadow")
     common = files | extra | additions | symmetry
-    return common | slope_files(base, common)
+    common.update(slope_files(base, common))
+    return common | square_files(base, common)
 
 
 def check_graph(got, files):
@@ -1199,7 +1237,7 @@ def check_graph(got, files):
     ensure({"XuGap.ContinuumGap", "XuGap.OddCurlFromCircles", "D4Bridge.CurrentProfile", "SectorGap.Suppliers",
             "D4Bridge.RawOddShell", "XuGap.ActualCommonRNU18Registry", "LatticeOpen.Weaker",
             "PhysicalSector.Positive", "PhysicalSector.FreeRank", "MassLift.Potential",
-            "SectorGap.RegistryScalar", "SectorGap.RegisteredModel", "ChargeCalibration.Growth",
+            "ChargeSquare.Original", "SectorGap.RegistryScalar", "SectorGap.RegisteredModel", "ChargeCalibration.Growth",
             "SectorGap.ChargedFamily", "SectorGap.Linked", "SectorGap.CellFloor",
             "XuGap.ActualFiniteSU2OverlapU01", "SectorGap.Registered"} <= seen, "missing endpoint")
     print(f"PASS {len(files)} application modules, {len(seen)} reachable including GoT. "
@@ -1302,7 +1340,7 @@ DEPENDENCY_REPORTS = (
     "physical charge representation", "moment application", "simultaneous lower bound",
     "zero-list application", "calibrated application", "strip application",
     "finite cutoff application", "ordinary application", "quartic correction",
-    "grouped derivatives", "jet representatives", "rational windows", "projected comparison",
+    "grouped derivatives", "jet representatives", "mixed square", "rational windows", "projected comparison",
 )
 
 

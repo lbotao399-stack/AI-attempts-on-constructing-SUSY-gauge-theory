@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 31 December 2026 UTC.** The source checks and
-finite calculations cover 459 selected-sector modules and
-1,917 requested local reports. The 1,616 modules needed for the
+finite calculations cover 463 selected-sector modules and
+1,926 requested local reports. The 1,637 modules needed for the
 compact application compiled with Lean 4.19.0 at `--trust=0`
 in an incremental build with source and transitive dependency
 checks. The complete verification below is pending.
@@ -20,7 +20,7 @@ original whole-Mathlib imports is the reference check.
 
 For diagnosis, with that standalone check set aside, the reader
 rebuilt the contract apart with identical object bytes and produced
-2,108 individual and 9,845 aggregate reports with only the three
+2,117 individual and 9,895 aggregate reports with only the three
 permitted axioms. The charge traversal covered 65,486 constants,
 including the Lorentz shears and the single closed kernel, without
 using a gap theorem. The earlier revisions `ec01833f5` and `de86b6190`
@@ -35,7 +35,12 @@ traversal passed separately on the same objects, with 44,453 input
 constants and 101,796 proof constants. The source check now compares
 declared and invoked checks. At runtime the driver requires every
 named traversal to report exactly once. The replay with all these
-checks together is pending.
+checks together is pending. The first run accepted 105,107
+constants and 1,984 individual reports. The additional jet and
+mixed-square traversals passed individually. The latter covered
+45,172 selected input constants and 72,200 constants for the square
+itself, with neither the independent square nor the gap in this
+derivation.
 
 An earlier compiled reader exhausted the stack during
 the reverse dependency traversal. The current search records a
@@ -64,6 +69,7 @@ including the following commits.
 | Scalar averaging input, #2102 | `8a888ab19218a5b403edfe86024dfbc5860cbc37` |
 | Lattice symmetry data and current uniqueness, #2334 | `69741617af3ad3a14c29454b15122bd1d0c7cca6` |
 | Slope selection and its lattice endpoints, #2368 | `d82facbfa5eec80d161e8c663fdbabb0d06d2254` |
+| Mixed action and rotation weights, #2414 | `b2804609ed02cdde364dfff973abe5a04d256f14` |
 
 The staging code compares the GoT Lean files, verifier and compiler
 inputs across the two builds. It checks the original
