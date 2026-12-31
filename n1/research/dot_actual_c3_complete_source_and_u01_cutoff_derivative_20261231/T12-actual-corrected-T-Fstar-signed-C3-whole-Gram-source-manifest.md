@@ -1,0 +1,22 @@
+# Actual corrected T analytic Fstar, signed C3 and entire M,N Gram source
+
+All exact source-only, native replay pending. Parent already has separate corrected T/closure and joint Div/double matrix lift manifests. The following 14 source files and stated physical math note are independent latest delta.
+
+Cold2 independent narrow peer accepted all six corrected T uniform analytic/Fstar matrix closure candidates and all eight signed/metric/degree3/average/actual row Gram candidates, exact mathematical scope; did not audit tactics. Actual incoming-H corrected T mandatory; genuine principal/nonprincipal safe domains, actual bare before-L uniform common analytic width and complex four-axis extension of exact real closure; actual shared-momentum double lift and true signed stored predecessor phases. One actual physical 384-channel average, D3D2 comparator zero, one L^4 fine cell normalization and one kappa^-1 noise. Full M,N Gram algebra conditional on actual spectral/real C3/J/T receipts, no independent fitted B/Hreg/global theorem or score.
+ 
+## Exact dependency order and SHA256
+6ef8b4b9f3425643f60dc569afe6ca7da8ea462288e713d3598f087ed4b7e0a4  ActualOrdinaryCorrectedTFactorsAnalytic432.lean
+eb3e3798a107ce9299f20e956da0cbc5c2e8cd93c1252a63215cff931c927d97  ActualOrdinaryCorrectedTAliasAnalytic432.lean
+2b9d295142cb1549cfbc54f39dcbe17a70eff05884996b18631303279f39db93  ActualOrdinaryCorrectedFstarAnalytic432.lean
+7d5647ce0ab219b379df6f2d402427d381f5a41f2f19e7d415ffe6eda3a16a43  ActualOrdinaryCorrectedTBoxGeometry432.lean
+35ba668fdff93b7f9d8a354292919d271848cdc191621d5a0faff1813f2195dc  ActualOrdinaryBareCorrectedTUniformAnalytic432.lean
+36eb31ecff256b21dc43b7fe10c024fffbdd0c455b04684dd928cf33df406d0c  ActualOrdinaryBareCorrectedDoubleBianchi432.lean
+bc9087d5af8b585a42711fcf4bc3bc12903d7fdaf77c69888b81250b71890370  ActualHistoryExteriorSignedPhase432.lean
+8c69c6c056cae61621065b2ac2c21f8c827651f0b7133cdf984113b6fae26ac9  ActualHistoryExteriorSignedAction432.lean
+746ea62ccd0e38b4877306d25462a5fed20745170340e632926331d431d4001d  ActualHistoryExteriorSignedSharp432.lean
+291ad747e205ff8b8cd1bb10779b68bca67c9077725389dafc267e122df4bb51  ActualHistoryExteriorD3D2432.lean
+d03a8ba3cab0acd0af6d55a0f01991e219ef83a75845d6ee40dd8add59e1fd9a  ActualHistoryC3SymmetricFactor432.lean
+e36ab420882eb154ccfe22b17cf921c29f58b129817bc6ad9c076d6eeafd236d  ActualHistoryExteriorSignedMetric432.lean
+697c54f94ba69ca9af1e7803c0a82099011d68edff591221a1fd5611b6162721  ActualOrdinaryCorrectedPositiveRowsGram432.lean
+5881cf5868fcff059eebc65330454f289eb095b64a2047198904804921e84be7  ActualOrdinaryCorrectedWholeGram432.lean
+dcf832a6d9777a36177a6eb770b7ad9a41c218abcc8cc7f85a9bb7e61d9c0534  T12-actual-corrected-T-Fstar-signed-cohomological-C3-average-source.md
