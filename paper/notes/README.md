@@ -87,3 +87,8 @@ The [two-page proof](free-Gaussian-reference.tex) constructs the literal separat
 ## Actual low generators and the selected charge graph
 
 The [two-page proof](low-generation.tex) gives the one-root tuning and norm approximations for all weight-three and weight-four fields, then the exact target charge normalization and domain receiver. The low generation and form-level receiver have independent source acceptance. The cyclicity assertion uses the named cubic and higher generation inputs, and the closed-charge construction uses the common reducing sector and field dictionary. Compile with [the wrapper](low-generation-check.tex); see [#2267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2267). The final combined high source is still being checked.
+
+
+## Same-bare older-to-increasing operator dictionary
+
+The [one-page comparison](older-map.tex) identifies the finite old low multiplets through weight 9/2 with actual local increasing-schedule classes using the original raw insertion, finite first effective map, null quotient and reflected Gram. Compile with [the wrapper](older-map-check.tex). The actual comparison source was independently reviewed in [#2269](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2269).
