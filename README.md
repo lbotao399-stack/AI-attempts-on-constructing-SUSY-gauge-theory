@@ -17,6 +17,8 @@ Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ super
 
 **What the 100 means.** Every listed proof obligation on the adjoint overlap route has a written argument that AI review has accepted. Those arguments are conditional on the inputs they cite, including the November 2026 manuscript. It is not a refereed or fully formalized proof that the theory has been constructed.
 
+**Current proof audit (31 December):** [common tree-frame correction](n1/research/actual_raw_repaired_common_frame_audit_20261231/README.md) identifies a missing occupied-transfer comparison in C14.2/C16 and their downstream inputs. A local root-fixed auxiliary correction is available; full signed activity and fitted-source revalidation is underway. The 100 above remains the frozen reviewed ledger value, pending that audit.
+
 The last gate, [D01.2](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/908), was completed on a sequence of positive gluino masses that tend to zero, bringing the adjoint overlap ledger to **100.00 / 100** (103/103 complete). The sharp comparison at exactly zero mass is not proved, and the subtraction on this sequence depends on the mass; see [current construction scope](n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md) and [decision and its limits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1628#issuecomment-8190365586). The construction score includes no mass gap; mass-gap progress is tracked on two dedicated 100-point ledgers below.
 
 | Mass-gap ledger | Scope | Score / 100 | Obligations complete |
