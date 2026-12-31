@@ -1,6 +1,6 @@
 # The common domain and the supersymmetry algebra
 
-[Guide](README.md) · [Closed generators](OPERATORS.md) · [Euclidean Ward proof](GAPS.md) · [Current limits](PROOF.md)
+[Guide](README.md) · [Closed generators](OPERATORS.md) · [Joint form domain](FORMDOMAIN.md) · [Euclidean Ward proof](GAPS.md) · [Current limits](PROOF.md)
 
 These results continue the construction in
 [Steps 19, 28 and 30](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/paper/main.tex).

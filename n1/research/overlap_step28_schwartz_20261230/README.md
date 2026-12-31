@@ -9,6 +9,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [construction on finite Euclidean word sums](GRAM.md),
 [closed charge operators and strong generators](OPERATORS.md),
 [the common smooth domain and the chiral test](SMOOTH.md),
+[the scalar form-domain criterion](FORMDOMAIN.md),
 [the joint Ward and spectrum induction](GAPS.md),
 [spatial analyticity from a single leg](JETS.md),
 [the Ward identity in a time slice](FLAT.md),
@@ -50,6 +51,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| Positive-time word calculus and adjoint relations | [Form criterion](FORMDOMAIN.md) and [weak momentum](ChargeLimit/FormDifferential.lean) | Exact domain of all four closed charges from a scalar heat loss, including the divergent case, and differentiable translation matrix elements on the joint domain |
 | The paired word calculus, with three extra diagonal spinor tests for the homogeneous brackets | [Smooth domain](SMOOTH.md), [kernel](ChargeLimit/CoreVacuum.lean), [translation graphs](ChargeLimit/CoreCovariance.lean) and [one-component test](ChargeLimit/CoreRotation.lean) | A common invariant domain of actual polynomial products, joint charge kernel equal to the vacuum space, and full translation covariance under the extra test |
 | Positive-time adjoint pairings and the single-letter calculus on the Euclidean word space | [Expression.closed_adjoint](ChargeLimit/OperatorPolynomial.lean) and [Evolution.generator](ChargeLimit/OperatorGenerator.lean) | Maximal adjoints for polynomial actions and exact strong generator domains for all four translations |
 | One measured zero-energy limit with time-slice tests, right-angle covariance, reflected word data and the graded cut and join rules | [Gaps.Data.selected](ChargeLimit/GapMeasured.lean) | Ward identities at all distinct Euclidean points and the forward spectrum test on the word space, before continuous rotations |

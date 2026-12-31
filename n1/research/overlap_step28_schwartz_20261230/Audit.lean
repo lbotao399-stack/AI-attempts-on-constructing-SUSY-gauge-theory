@@ -661,6 +661,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.ShiftLaw.one_level
 #check ChargeLimit.Heat.Gaps.three_rays_iff
 #check ChargeLimit.Heat.Gaps.one_ray_iff
+#check ChargeLimit.Heat.Gaps.Calculus.form_domain
+#check ChargeLimit.Heat.Gaps.Calculus.secant
+#check ChargeLimit.Heat.Gaps.Calculus.slope
+#check ChargeLimit.Heat.Gaps.Calculus.diverges
+#check ChargeLimit.Heat.Evolution.form_invariant
+#check ChargeLimit.Heat.Evolution.form_norm
+#check ChargeLimit.Heat.Evolution.form_derivative
+#check ChargeLimit.Heat.Evolution.form_mixed
+#check ChargeLimit.Heat.Evolution.form_pure
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1305,6 +1314,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.ShiftLaw.one_level
 #print axioms ChargeLimit.Heat.Gaps.three_rays_iff
 #print axioms ChargeLimit.Heat.Gaps.one_ray_iff
+#print axioms ChargeLimit.Heat.Gaps.Calculus.form_domain
+#print axioms ChargeLimit.Heat.Gaps.Calculus.secant
+#print axioms ChargeLimit.Heat.Gaps.Calculus.slope
+#print axioms ChargeLimit.Heat.Gaps.Calculus.diverges
+#print axioms ChargeLimit.Heat.Evolution.form_invariant
+#print axioms ChargeLimit.Heat.Evolution.form_norm
+#print axioms ChargeLimit.Heat.Evolution.form_derivative
+#print axioms ChargeLimit.Heat.Evolution.form_mixed
+#print axioms ChargeLimit.Heat.Evolution.form_pure
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1594,5 +1612,6 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Gaps.ThreeRays true
   checkInput env `ChargeLimit.Heat.Gaps.SpinTurn true
   checkInput env `ChargeLimit.Heat.Gaps.Ray true
+  checkInput env `ChargeLimit.Heat.Gaps.FiniteCost true
 
 end ChargeLimitAudit

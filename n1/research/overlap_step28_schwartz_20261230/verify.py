@@ -261,6 +261,7 @@ INPUTS = (
     "ChargeLimit.Heat.Gaps.ThreeRays",
     "ChargeLimit.Heat.Gaps.SpinTurn",
     "ChargeLimit.Heat.Gaps.Ray",
+    "ChargeLimit.Heat.Gaps.FiniteCost",
 )
 
 
