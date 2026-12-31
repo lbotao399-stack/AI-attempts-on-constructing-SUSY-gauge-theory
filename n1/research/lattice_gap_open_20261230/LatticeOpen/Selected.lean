@@ -25,7 +25,7 @@ namespace LatticeOpen
 
 variable {fam : CouplingFamily} {S : Energy.Disk fam} {l K : ℕ} {C₁ : ℝ}
 
-/-- The bare coupling is continuous on the real window, by the upper secant bound of `CouplingFamily.rate` alone. -/
+/-- The bare coupling is continuous on the real window, by the real secant bounds of `CouplingFamily.rate`: the lower one gives monotonicity, the upper one the Lipschitz constant. -/
 theorem bare_continuousOn (fam : CouplingFamily) (i N : ℕ) : ContinuousOn (fun x => (fam.tr x).β i N) fam.I := by
   obtain ⟨c, hc, D, h⟩ := fam.rate
   have le : ∀ x ∈ fam.I, ∀ y ∈ fam.I, x ≤ y → |(fam.tr x).β i N - (fam.tr y).β i N| ≤ |D| * |x - y| := by
