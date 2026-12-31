@@ -7,7 +7,9 @@ from replay import pinned_text
 
 def difference(out, research):
     op = research / "lattice_gap_open_20261230"
-    census = pinned_text(op / "open.txt",
+    # Compare #open_leaves with its historical list, even when the live
+    # checklist counts a newer theorem. The original SHA stays mandatory.
+    census = pinned_text(research / "overlap_lattice_symmetries_20261231/original.txt",
                          "f649a3cab3c85fff15c2aec96e12dbacaa59d3e19c4dd9a3aabc7e3000d95fdc")
     original = pinned_text(op / "conditions.txt",
                            "f8ea38750627bfdeb0505cc4bad866c4672d6cd0ef974c284cdaee8625f3cb24")
