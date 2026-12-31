@@ -1,0 +1,73 @@
+\paragraph{A compound gauge block.}
+The first soft block can also be performed without introducing an intermediate effective Gibbs density. Write $V=Q_h U$ for the actual two-link variables and $Q_s(V)$ for the ordinary tagged soft predictor of odd ratio $L$. At fixed output $W$, the gauge action is the fine Wilson action plus the single soft penalty with coefficient $\kappa$, applied to $W Q_s(V)^{-1}$. The common inverse coupling is $\beta$ and the fine/output ratio is $n=2L$. Write $d_{f,1},d_{m,1},d_{o,1}$ for the curl differentials and $d_{m,2}$ for the intermediate two-form differential.
+
+\medskip
+\noindent\textbf{Proposition (compound block, scalar gauge estimates).}
+Choose the block constants before $L$, then $L$ sufficiently large and the coupling sufficiently small. The compound block has exponentially local flat norm-completion maps $M,N$ on doubled output curvatures. They satisfy
+\[
+ M^*M+N^*N=1,\qquad
+ M^*\binom{J_f d_{f,1}a}{\sqrt\kappa(B-Q_r a)}=J_o d_{o,1}B.
+\]
+Here $J_f,J_o$ are the two-row curvature maps of the input and output metrics and $Q_r$ is the rooted differential of the actual composed predictor. The fine component of $M$ has absolute row bound $C_J L^{-2}$, whereas its noise component has bound $C_J$. In the clipped scalar energy, a connected component $A$ of fine-plaquette, soft-noise and output-flag seeds satisfies
+\[
+ E_A\ge c_L t^2 |A|,
+ \qquad t=\beta^{-1/2}\exp((\log\log\beta)^2).
+\]
+The selected affine Gaussian has a uniformly gapped precision, exponentially local principal-window inverse and a tree-independent no-hole determinant.
+
+\emph{Proof.}
+For the hard block let $Q_0$ sample even fine vertices and $Q_1$ sum the two fine edges of a coarse edge. The prolongation $E_0$ is linear interpolation and $E_1$ assigns half a coarse edge to each fine edge. In one dimension the homotopy $h$ on fine one-cochains has value zero at even vertices and $(a_{2r}-a_{2r+1})/2$ at $2r+1$. Thus $dh+hd=1-EQ$ and $Qh=0$; their tensor extensions give these identities in four dimensions.
+
+Let $D$ be the curl on the root-fixed relative tree slice with $Q_1 a=0$. Its Gram matrix has a volume-independent gap: each free link is reconstructed from a bounded number of plaquette differences and the zero coarse paths. Put
+\[
+ P=1-D(D^*D)^{-1}D^*,\qquad L_h=PE_2 .
+\]
+These kernels decay exponentially. The hard stationary column satisfies $d_{f,1}A_h=L_h d_{m,1}$ and $Q_1 A_h=1$; $d_{f,1}(a-A_hQ_1a)$ lies in $\operatorname{ran} D$.
+
+The hard Schur metric $H_m$ may be taken in the diagonal auxiliary-covariance class. On exact curvatures it agrees with $H_a=L_h^*L_h$. Both are analytic positive metrics with value $1$ at zero momentum. Since $d_{m,1}^*(H_a-H_m)d_{m,1}=0$, the exterior lifts give $H_a-H_m=d_{m,2}^*F+F^*d_{m,2}$. Set $L'_h=L_h(1-H_a^{-1}F^*d_{m,2})$. Then
+\[
+ (L'_h)^*L'_h d_{m,1}=H_m d_{m,1},\qquad
+ T_h=(L'_h)H_m^{-1},\qquad T_h^*d_{f,1}=d_{m,1}Q_1
+\]
+The remaining metric difference factors through $d_{m,2}$ on both sides. Increasing the complementary inverse-metric coefficient makes its norm deficit positive. The analytic square root and the doubled-row range complement give $N_h$. With $\widetilde H_f=J_f^*J_f$, the hard row is
+$M_h=J_f\widetilde H_f^{-1}T_hJ_m^*$.
+It satisfies $M_h^*M_h+N_h^*N_h=1$ and $M_h^*J_f d_{f,1}=J_m d_{m,1}Q_1$. There is no hard-block noise. Combining with the ordinary soft maps $(M_{s,f},M_{s,n}),N_s$ gives
+\[
+ M=\binom{M_h M_{s,f}}{M_{s,n}},\qquad
+ N=\binom{N_h M_{s,f}}{N_s}.
+\]
+The gradient correction from centered to rooted predictor is killed by the noise adjoint. Local hard kernels preserve the soft $L^{-2}$ fine-row bound.
+
+For the nonlinear estimates use the fine cell trees and the second fine edge of each intermediate tree bond. Their contraction gives the ordinary tree, and the copied field $\bar U(W)$ is the lift of the intermediate copy. The four-tile identity $r(V_p)\le\sum_{f\in p}r(U_f)$, $r(g)=\|1-g\|$, yields the predictor comparison
+\[
+ r(W_q)\le\sum_{b\in\partial q} n_b+
+ C_J L^{-2}\sum_{p\subset\mathcal B(q)}r(U_p),
+ \qquad n_b=r(W_bQ_s(V)_b^{-1}).
+\]
+The boxes have bounded overlap. The relative tree reconstruction and ordinary link comparison bound $r(U_e\bar U_e^{-1})$ by local fine chords and noise.
+
+Use the original clipped direct energies, retained curvature rows and truncated transported $M,N$. Denote their fine and output curvature vectors by $e,e'$, the noise vector by $Y$, and the clamped output vector by $v'$; put $(v,z)=Mv'$. The transported square completion is an exact sum of the fine and noise squares, the clipped output remainder and the three terms
+\[
+ v'\cdot(M^*(e,Y)-e'),\qquad
+ \tfrac12|Nv'|^2,\qquad
+ \tfrac12 v'\cdot(1-M^*M-N^*N)v'.
+\]
+The last defect is retained exactly. The row bounds leave fixed fractions of the fine clipped energy $t r(U_p)$ and noise energy $n_b^2$.
+
+On a row away from inputs larger than $t_{\rm large}=\beta^{-0.49}$, the local axial chart has logarithms bounded by $C_L R t_{\rm large}$, where $R=\lceil(\log\beta)^2\rceil$. The exact flat identities and Taylor expansion bound the mismatch by $C_Lt(R^2 t_{\rm large}^2+e^{-c_L R})$ and the defect by $C_Lt^2(Rt_{\rm large}+e^{-c_L R})$. On the affected rows use absolute row and column sums and the coarse chord comparison above. If $m_{\rm large}$ counts the very large inputs in $A$, the possible loss is bounded by
+\[
+ C_JtL^{-2}\sum_{r(U_p)>t}r(U_p)
+ +C_Jt\sum_{n_b>2W_0t}n_b
+ +C_Lt^2R^4m_{\rm large}.
+\]
+Choose $L$ and then $W_0$ large for the first two losses; $R^4t/t_{\rm large}\to0$ absorbs the third. The unaffected losses over $O_L(R^4|A|)$ anchors are $o(t^2|A|)$. Moderate output flags have positive clipped energy, and each very large output flag requires a very large input, with bounded multiplicity.
+
+On active relative log coordinates, let $b=Q_1a$ for the compound tree tangent $a$. Relative reconstruction bounds $|a_e|$ by fine curls and $|b|$. Apply the ordinary tree estimate to $b$; $d_{m,1}b=Q_2d_{f,1}a$. The actual affine Gram rows are $O_L(t)$ perturbations of these flat rows. Selecting every potential active argument and extending inactive inputs by zero yields the precision
+\[
+ \mathcal A=P_a\mathcal L^*\mathcal L P_a+1-P_a
+\]
+therefore satisfies $c_L I\le\mathcal A\le C_LI$. Principal compressions retain crossing Gram rows. The local derivative and path estimates give exponential row sums. The symmetrized principal-window inverse $C$ has $\mathcal A C-1=O(e^{-c_LR})$ in exponential row norm. Thus $C>0$, and the density and determinant ratios are convergent ordered products of this error.
+
+The no-hole flat rows annihilate root-fixed gradients; the triangular change of tree slice has determinant of absolute value one. Thus $\det\mathcal A_\flat$ is tag-independent. There are $3n^4+1$ non-tree links per output cell. With $s_g=(2\pi/\beta)^{\dim G/2}J(0)$ their constant Gaussian/Haar factor is $s_g^{N_{\rm nt}}(\det\mathcal A_\flat)^{-1/2}$, multiplied by the normalization of the single soft kernel. All remaining determinant and density factors are taken relative to this same scalar. This completes the compound scalar gauge estimates. \qed
+
+The fermion starts on $V$, rather than on the fine lattice. Its transfer and marked source expansion are performed in this selected gauge law.
