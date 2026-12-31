@@ -398,6 +398,23 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.AllProducts.construct
 #check ChargeLimit.Heat.CarrierChecks.charged
 #check ChargeLimit.Heat.CarrierChecks.construct
+#check ChargeLimit.Heat.Forward.of_core
+#check ChargeLimit.Heat.Live.allowed
+#check ChargeLimit.Heat.Vanishing.realize
+#check ChargeLimit.Heat.symbol_quadratic
+#check ChargeLimit.Heat.Forward.analytic
+#check ChargeLimit.Heat.Forward.flow
+#check ChargeLimit.Heat.Forward.reflected
+#check ChargeLimit.Heat.Forward.fixed_space
+#check ChargeLimit.Heat.Forward.smear_rate
+#check ChargeLimit.Heat.Forward.recovery
+#check ChargeLimit.Heat.Forward.boundary
+#check ChargeLimit.Heat.Realizes.translate
+#check ChargeLimit.Heat.Realizes.joint
+#check ChargeLimit.Heat.Realizes.unique
+#check ChargeLimit.Heat.Realizes.forward
+#check ChargeLimit.Heat.forward_iff
+#check ChargeLimit.Heat.core_iff
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -779,6 +796,23 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.AllProducts.construct
 #print axioms ChargeLimit.Heat.CarrierChecks.charged
 #print axioms ChargeLimit.Heat.CarrierChecks.construct
+#print axioms ChargeLimit.Heat.Forward.of_core
+#print axioms ChargeLimit.Heat.Live.allowed
+#print axioms ChargeLimit.Heat.Vanishing.realize
+#print axioms ChargeLimit.Heat.symbol_quadratic
+#print axioms ChargeLimit.Heat.Forward.analytic
+#print axioms ChargeLimit.Heat.Forward.flow
+#print axioms ChargeLimit.Heat.Forward.reflected
+#print axioms ChargeLimit.Heat.Forward.fixed_space
+#print axioms ChargeLimit.Heat.Forward.smear_rate
+#print axioms ChargeLimit.Heat.Forward.recovery
+#print axioms ChargeLimit.Heat.Forward.boundary
+#print axioms ChargeLimit.Heat.Realizes.translate
+#print axioms ChargeLimit.Heat.Realizes.joint
+#print axioms ChargeLimit.Heat.Realizes.unique
+#print axioms ChargeLimit.Heat.Realizes.forward
+#print axioms ChargeLimit.Heat.forward_iff
+#print axioms ChargeLimit.Heat.core_iff
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -954,5 +988,7 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.ChosenProducts true
   checkInput env `ChargeLimit.Heat.Charts true
   checkInput env `ChargeLimit.Heat.CarrierChecks true
+  checkInput env `ChargeLimit.Heat.Forward true
+  checkInput env `ChargeLimit.Heat.Realizes true
 
 end ChargeLimitAudit

@@ -147,6 +147,8 @@ INPUTS = (
     "ChargeLimit.Heat.ChosenProducts",
     "ChargeLimit.Heat.Charts",
     "ChargeLimit.Heat.CarrierChecks",
+    "ChargeLimit.Heat.Forward",
+    "ChargeLimit.Heat.Realizes",
 )
 
 
