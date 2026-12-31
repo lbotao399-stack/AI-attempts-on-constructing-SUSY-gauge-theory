@@ -1,0 +1,9 @@
+ActualRetainedHighStencilColor432.lean:19:111: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRetainedHighStencilColor432.lean:19:111: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ActualRetainedHighStencilColor432.comm01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualRetainedHighStencilColor432.extract_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualRetainedHighStencilColor432.selected_high_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
