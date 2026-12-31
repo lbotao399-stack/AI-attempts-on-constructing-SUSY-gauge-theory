@@ -1,0 +1,72 @@
+\section*{Bounded sharp-point operators from compact test derivatives}
+
+Work on the broad reflected Hilbert space of the selected functional
+$W$, with heat semigroup $T(t)$ and spatial translations $U(a)$.
+Fix $\delta>0$ and choose an admitted narrow slab width $2e$,
+$e=\ell/(2m_0)<\delta/8$.
+For a smooth label-valued test $g$ supported in a sufficiently small
+cube about the origin, let $B_e(g)$ be the bounded narrow-slab
+insertion. Define the padded read
+\[
+ F_\delta(g)=T(\delta-e)B_e(g)T(\delta-e).
+\]
+The actual dense-word append formula shows linearity in the test and
+independence of the chosen narrow width on common support. It also gives
+the exact translated read, for small $a=(a_3,a_{\mathrm{sp}})$,
+\[
+ F_\delta(g(\cdot-a))=
+ U(a_{\mathrm{sp}})T(\delta-e-a_3)
+ B_e(g)T(\delta-e+a_3)U(-a_{\mathrm{sp}}).
+\]
+Both heat parameters stay positive. The transported old-family forward cone bounds the
+momentum and energy powers after positive heat damping. Differentiating
+the identity at $a=0$ therefore yields, for each fixed multi-index,
+\[
+ \|F_\delta(\partial^\alpha g)\|
+ \leq C_{\alpha,\delta}\|g\|_{C^r}.
+\]
+Here $r$ is the finite order in the narrow-slab estimate, and the
+derivative of the translated test contributes $(-1)^{|\alpha|}$.
+
+\paragraph{A compact primitive.}
+Choose an even integer $m\geq r+2$ and a smooth compact cutoff $\chi$
+which equals one in a neighborhood of zero. In one dimension put
+\[
+ b_1(t)=\frac{\chi(t)t_+^{m-1}}{(m-1)!},
+ \qquad b_0=\delta_0-\partial^m b_1 .
+\]
+Then $b_1\in C^{m-2}_c$ and $b_0$ is a smooth compact function supported
+away from zero, since differentiating the uncut positive-part power
+$m$ times gives $\delta_0$. Shrink the cutoff support inside the
+allowed cube. Tensoring the identity in four coordinates gives
+\[
+  \delta_0=\sum_{\epsilon\in\{0,1\}^4}
+       \partial^{m\epsilon}p_\epsilon,
+ \qquad
+ p_\epsilon(x)=\prod_{j=1}^4 b_{\epsilon_j}(x_j).
+\]
+Each of the sixteen maps $g\mapsto
+F_\delta(\partial^{m\epsilon}g)$ extends continuously to $C^r$ on
+a fixed compact support, by the derivative bound. For a nonnegative compact
+mollifier $\eta_h$ of unit mass and shrinking support, the tensor identity gives
+\[
+ F_\delta(\eta_h)=
+ \sum_{\epsilon} F_\delta\bigl(
+     \partial^{m\epsilon}(p_\epsilon*\eta_h)\bigr).
+\]
+As $h\to0$, each compact convolution tends to $p_\epsilon$ in
+$C^r$. Thus the sum converges in operator norm to a bounded
+operator $A_\delta$ independent of the mollifier. Linearity in the
+field label is inherited from $F_\delta$.
+
+\paragraph{The insertion formula.}
+The translated-read identity gives the same operator-norm limit
+uniformly at centers $x$ in a compact interior cube. Riemann sums
+of the translated mollifier weighted by $g(x)$ converge in $C^r$
+to $g*\eta_h$, and then to $g$. The continuous read therefore equals
+the integral of its translated sharp-point density. Exact padding of
+the physical word formula before taking the limit also gives
+$A_{\delta+d}=T(d)A_\delta T(d)$ for $d>0$. These identities allow
+arbitrary ordered compact slabs to be assembled by finite splitting
+and positive left and right heat pads, without introducing an
+unheated point operator.
