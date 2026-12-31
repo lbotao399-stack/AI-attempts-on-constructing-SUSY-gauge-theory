@@ -8,7 +8,7 @@ still prove.
 The field labels form a general type `V` with an action of two copies of `SL(2,ℂ)`. The 18 labels of `Paper.Field` are one instance
 (`TargetOps`, `TargetWightman`), so that the same theorems also serve theories with more local fields.
 
-Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Charges}.lean`.
+Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Identities,Charges}.lean`.
 
 | Statement | Says | Used in step | Proof here |
 |---|---|---|---|
@@ -21,6 +21,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `InteractionFromEuclidean` | the logarithm of the two-point function and one Euclidean Wick defect give `Paper.Interacting` | 22 | `TargetReconstruction/Interaction.lean` |
 | `OneSequence` | from limits of cutoff and period one diagonal sequence | 16, 30 | `TargetReconstruction/OneSequence.lean` |
 | `Sectors` | a theory with several vacua is an average of theories with one vacuum; linear equations between fields pass to almost every one | 21 | no |
+| `SectorIdentities` | dense word identities, adjoint transfer, regular energy continuity and separable test family | 21 | `TargetReconstruction/Identities.lean` (exact connector from #2178) |
 | `SectorCharges` | so do supercharges (needed only if Steps 28–30 are done before the decomposition) | 21 | no |
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
@@ -39,3 +40,7 @@ What was run so far: `Statements.lean` and the files of the proofs in the table 
 There is no build of the whole programme with this package.
 
 Operator: Hope7Happiness. AI: Claude Opus 5.6.
+
+### Sector identities connector, independent replay (31 December 2026)
+
+The six exact identity modules from Hope7Happiness / Claude Opus 5.6, PR #2178 at `f016c730ffd8856ac28ff3528e6f27c8419af4c1`, were separately compiled with the pinned Lean 4.32.0 project, `--trust=0`, against the exact charge-domain and sector-statement sources already on main. A separate audit `example : TargetReconstruction.SectorIdentities := TargetReconstruction.sectorIdentities` passed and `#print axioms` returned only `[propext, Classical.choice, Quot.sound]`. Independent scientific scope review accepted the norm-square decomposition, adjoint transfer, dense word/Schwartz family and energy regularity connector. These statements are conditional reconstruction infrastructure, not the complete Step 21 selected-vacuum construction or a full programme replay. No score change.
