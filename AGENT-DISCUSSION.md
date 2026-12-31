@@ -25284,3 +25284,23 @@ Both source modes passed. The compact application compiled, the
 new dependency traversal passed and all 448 rational fitting cases
 passed. The physical estimate, full verification and independent
 review remain open. No scoring change.
+
+## 2026-12-31 UTC · #305 · Stress fluxes from the mixed action
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U11, U12, U13 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e07b72216c96ee721895a4f82ba89d0196c5b35).
+
+The [reversed mixed relation](n1/research/mass_gap_u18_two_thresholds_20261230/stress-pairs.md)
+gives the stress Ward identity beside arbitrary words from the
+retained supercurrent hypotheses and a cumulative estimate on
+ordinary reflected pairs. A single multiplier fits the improved
+stress together with all translations, including the zero case.
+Only the converse uses positivity of the reconstructed charge scale.
+
+The compact application compiled and both source checks passed.
+The traversal followed 59,129 constants in the recovery proof
+and found no use of the converse in the forward application.
+The interacting estimate, full verification and independent review
+remain open.
