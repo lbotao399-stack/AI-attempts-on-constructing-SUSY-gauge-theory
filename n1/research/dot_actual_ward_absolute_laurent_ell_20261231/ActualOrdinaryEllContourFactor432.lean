@@ -91,7 +91,7 @@ source and actual partial-integrand integrability. No assumed
 shift equality remains. -/
 theorem actualOrdinaryEllShiftFromActualAnalytic432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)
-    (η:ℝ)(hper:ActualEllPhysicalPeriod432 gaugeHs row)
+    (η:ℝ)(hper:ActualEllPhysicalPeriod432 gaugeHs row η)
     (hhol:ActualEllPhysicalSliceAnalytic432 gaugeHs row η)
     (hInt:∀(z:LiftVector)(a b:HistTwo)(S:Finset (Fin 4)),
       IntegrableOn (actualEllPartialIntegrand432 gaugeHs row η z a b S)
@@ -112,7 +112,7 @@ abstract coefficient decay or shift assumption at this output. -/
 theorem actualOrdinaryEllAbsFromActualAnalytic432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)
     (η C:ℝ)(hη:0<η)(hC:0≤C)
-    (hper:ActualEllPhysicalPeriod432 gaugeHs row)
+    (hper:ActualEllPhysicalPeriod432 gaugeHs row η)
     (hhol:ActualEllPhysicalSliceAnalytic432 gaugeHs row η)
     (hInt:∀(z:LiftVector)(a b:HistTwo)(S:Finset (Fin 4)),
       IntegrableOn (actualEllPartialIntegrand432 gaugeHs row η z a b S)
