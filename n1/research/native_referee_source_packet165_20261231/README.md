@@ -1,0 +1,6 @@
+# Native free reference subproofs and whole-low Gram reduction
+
+- U10 actual free-reference construction: concrete actual invariant nonconstant raw section, tensor rotation group and central parity, exact separated covariance partner dual and finite Wick slot descent. Mathematical source still awaits full pinned upstream registration; the isolated Lean 4.32 tensor rows PASS4 and Fourier-Laplace half-line PASS are strict receipts, not full 4.19 replay. Independent exact symbolic arbitrary-matrix rotation/reflection scripts are included; root reran both successfully. The failed heavy simp attempt is not a proof certificate.
+- B7/U13 actual whole native low U=E_{c≤ab} Gram-only observer receiver, with the high block HK_IU controlled separately via original weighted cofactor. U includes exact zero. Wave normalization exp(±Σz) is only subpower in ρ, not automatically polynomial. Both endpoint heights ≤aρ^α pay fractional powers under the eligible Gram. The illustrative class of globally gauge-equivalent ||U_l−I||≤Ca and independently compatible actual long-path C_j is super-rare in the actual law by packet160 (E_box≤Ca²R⁴→0 for R=N^D), so it does not provide typical coverage. The actual coherent/coarse eligible subspace source remains separate.
+
+No score change.
