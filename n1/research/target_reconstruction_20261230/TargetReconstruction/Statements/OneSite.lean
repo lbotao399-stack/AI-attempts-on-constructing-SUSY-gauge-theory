@@ -27,7 +27,7 @@ def FromOneSite : Prop :=
 /-- **Summation by parts.** `stepGluino μ (F.φ v 0 (stepLinks μ U))` is the field `v` at the site `e_μ`. The spacing is `d / N`. -/
 def Difference : Prop :=
   ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (N : ℕ+) (F : SiteFields o N) (d β : ℝ) (c : SU2 → ℝ) (μ : Fin 4) (v v' : V),
-    0 < d → IsCutoff c → (∀ U, F.φ v' 0 U = ((N / d : ℝ) : ℂ) • (stepGluino μ (F.φ v 0 (stepLinks μ U)) - F.φ v 0 U)) →
+    0 < d → (∀ U, F.φ v' 0 U = ((N / d : ℝ) : ℂ) • (stepGluino μ (F.φ v 0 (stepLinks μ U)) - F.φ v 0 U)) →
     ∀ (u u' : Word V) (f f' : Test), (∀ x : Space, f' x = ((N / d : ℝ) : ℂ) * (f (x - (d / N) • EuclideanSpace.single μ 1) - f x)) →
       F.value d β c (u ++ (v',f) :: u') = F.value d β c (u ++ (v,f') :: u')
 
