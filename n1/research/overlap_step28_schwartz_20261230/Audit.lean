@@ -1579,6 +1579,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.Center.select
 #check ChargeLimit.Center.read_select
 #check ChargeLimit.Center.charged
+#check ChargeLimit.Tail.power
+#check ChargeLimit.Tail.rem_change
+#check ChargeLimit.Tail.lipschitz
+#check ChargeLimit.Tail.through
+#check ChargeLimit.Tail.entry
+#check ChargeLimit.Tail.hop_bound
+#check ChargeLimit.Tail.velocity
+#check ChargeLimit.Tail.poly_fixed
+#check ChargeLimit.Tail.local_bound
+#check ChargeLimit.Tail.endpoint
+#check ChargeLimit.Tail.swap
+#check ChargeLimit.Tail.rooted_bound
+#check ChargeLimit.Tail.overlap_bound
+#check ChargeLimit.Tail.shell_card
+#check ChargeLimit.Tail.radial
+#check ChargeLimit.Tail.sum_ray
+#check ChargeLimit.Tail.ordinary_sum
+#check ChargeLimit.Tail.derivative_sum
+#check ChargeLimit.Tail.derivative_rows
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3141,6 +3160,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Center.select
 #print axioms ChargeLimit.Center.read_select
 #print axioms ChargeLimit.Center.charged
+#print axioms ChargeLimit.Tail.power
+#print axioms ChargeLimit.Tail.rem_change
+#print axioms ChargeLimit.Tail.lipschitz
+#print axioms ChargeLimit.Tail.through
+#print axioms ChargeLimit.Tail.entry
+#print axioms ChargeLimit.Tail.hop_bound
+#print axioms ChargeLimit.Tail.velocity
+#print axioms ChargeLimit.Tail.poly_fixed
+#print axioms ChargeLimit.Tail.local_bound
+#print axioms ChargeLimit.Tail.endpoint
+#print axioms ChargeLimit.Tail.swap
+#print axioms ChargeLimit.Tail.rooted_bound
+#print axioms ChargeLimit.Tail.overlap_bound
+#print axioms ChargeLimit.Tail.shell_card
+#print axioms ChargeLimit.Tail.radial
+#print axioms ChargeLimit.Tail.sum_ray
+#print axioms ChargeLimit.Tail.ordinary_sum
+#print axioms ChargeLimit.Tail.derivative_sum
+#print axioms ChargeLimit.Tail.derivative_rows
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3720,5 +3758,14 @@ run_cmd do
   checkInput env `ChargeLimit.Center.read true
   checkInput env `ChargeLimit.Center.Admitted true
   checkInput env `ChargeLimit.Center.Balance true
+  checkInput env `ChargeLimit.Tail.rate true
+  checkInput env `ChargeLimit.Tail.near true
+  checkInput env `ChargeLimit.Tail.cost true
+  checkInput env `ChargeLimit.Tail.leg true
+  checkInput env `ChargeLimit.Tail.ray true
+  checkInput env `ChargeLimit.Tail.total true
+  checkInput env `ChargeLimit.Tail.ordinaryCost true
+  checkInput env `ChargeLimit.Tail.derivativeCost true
+  checkInput env `ChargeLimit.Tail.depth true
 
 end ChargeLimitAudit

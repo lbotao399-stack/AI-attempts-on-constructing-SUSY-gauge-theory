@@ -26,6 +26,10 @@ bound for the calibrated coefficients, including perturbations of
 the signed measurements. Its numerical nondegeneracy test is a
 necessary consequence of a successful construction.
 
+The [locality bounds](LOCALITY.md) apply to the actual overlap
+and its rooted derivative in the [centered equations](CENTERED.md).
+They include the unrestricted sum over the second endpoint.
+
 ## Equivalent input using the actual breaking
 
 [`MicroTrials.construct`](ChargeLimit/WardTarget.lean) replaces the

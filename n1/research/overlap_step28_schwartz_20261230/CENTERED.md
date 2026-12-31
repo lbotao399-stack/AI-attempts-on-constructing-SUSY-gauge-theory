@@ -160,3 +160,6 @@ smallness estimate one needs bounds on the surviving overlap
 and differentiated overlap contributions after signed vacuum
 normalization. A pointwise bound on their matrix entries alone
 does not control that normalization.
+
+The [two-endpoint estimates](LOCALITY.md) give volume-independent
+absolute sums for both matrix kernels on the Wilson support.

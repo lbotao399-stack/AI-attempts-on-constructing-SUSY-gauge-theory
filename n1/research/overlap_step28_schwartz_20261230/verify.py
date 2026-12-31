@@ -542,6 +542,15 @@ INPUTS = (
     "ChargeLimit.Center.read",
     "ChargeLimit.Center.Admitted",
     "ChargeLimit.Center.Balance",
+    "ChargeLimit.Tail.rate",
+    "ChargeLimit.Tail.near",
+    "ChargeLimit.Tail.cost",
+    "ChargeLimit.Tail.leg",
+    "ChargeLimit.Tail.ray",
+    "ChargeLimit.Tail.total",
+    "ChargeLimit.Tail.ordinaryCost",
+    "ChargeLimit.Tail.derivativeCost",
+    "ChargeLimit.Tail.depth",
 )
 
 
