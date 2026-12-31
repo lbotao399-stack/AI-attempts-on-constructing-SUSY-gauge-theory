@@ -1,0 +1,9 @@
+'XuGap.OriginalSymmetricRatioErrorAlgebra851.transposeWindowDefectCompanion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalSymmetricRatioErrorAlgebra851.physicalRatioErrorIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalSymmetricRatioErrorAlgebra851.physicalMeanResidualIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
