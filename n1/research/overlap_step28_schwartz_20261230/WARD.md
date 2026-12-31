@@ -101,7 +101,7 @@ spectator letters is unbounded.
 [ward_limit_iff](ChargeLimit/WardModels.lean) is a two-way theorem.
 On the input side, [WardLimit](ChargeLimit/WardLimit.lean) requires
 one converging regulator sequence, one local list with the vacuum
-bounds and shear test of [LAWS](LAWS.md), the countable Ward tests,
+bounds of [LAWS](LAWS.md), the countable Ward tests,
 and agreement of the signed ordered limits with the canonical
 Fourier–Laplace transform of the list. On the output side there is
 a probability law of actual Wightman theories with the same signed

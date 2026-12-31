@@ -49,11 +49,11 @@ open Ordered Vacua Tubes
 variable {T : QuantumTheory} (H : Unseparated T)
   {L : Regulators} {z y w : ℂ} {g : Test}
 
-theorem construct (hd : Vacua.Fixed H.W ≤ T.domain) (hr : RegularShear H.W)
+theorem construct (hd : Vacua.Fixed H.W ≤ T.domain)
     (hl : L.Converges) (ht : L.LimitOf T) (hw : WardData H.V z y w)
     (hg : Before g) (hi : (∫ x, g x) ≠ 0) (he : SeparatedSD L.table g) :
     Paper.SuperYangMills := by
-  obtain ⟨_,_,_,_,_,_,_,_,h⟩ := H.resolve hd hr
+  obtain ⟨_,_,_,_,_,_,_,_,h⟩ := H.resolve hd
   exact h.construct hl ht hw hg hi (by norm_num) (he.estimates hg.compact)
 
 end ChargeLimit.Physical.Unseparated

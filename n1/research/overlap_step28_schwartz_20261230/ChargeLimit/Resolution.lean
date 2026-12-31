@@ -2,7 +2,7 @@ import ChargeLimit.OperatorLaw
 import ChargeLimit.CharacterKernel
 
 /-! A sector resolution for the exact field list of the article.
-The domain assumptions refer only to the invariant subspace.
+The domain assumption refers only to the invariant subspace.
 The resulting probability law is on a compact Hausdorff space.
 Outside one exceptional set all its characters work, and on that
 set the proof takes one fixed good representative. -/
@@ -52,7 +52,7 @@ namespace ChargeLimit.Physical.Unseparated
 open Ordered GNS Vacua
 variable {T : QuantumTheory} (H : Unseparated T)
 
-theorem resolve (hd : Vacua.Fixed H.W ≤ T.domain) (hr : RegularShear H.W) :
+theorem resolve (hd : Vacua.Fixed H.W ≤ T.domain) :
     ∃ (S : Type) (_ : TopologicalSpace S) (_ : CompactSpace S) (_ : T2Space S)
       (_ : MeasurableSpace S) (_ : BorelSpace S) (P : Measure S) (A : S → QuantumTheory),
       OperatorLaw H P A := by
@@ -60,7 +60,7 @@ theorem resolve (hd : Vacua.Fixed H.W ≤ T.domain) (hr : RegularShear H.W) :
   letI : MeasurableSpace F.Point := borel F.Point
   haveI : BorelSpace F.Point := ⟨rfl⟩
   haveI := F.probability H.vacuum_unit
-  have hv := (regular_iff H.W).mp hr
+  have hv := Wedge.scalars H.W H.spectrum
   obtain ⟨r,hm,hs⟩ := F.representatives (F.good H.spectral H.antisymmetric hv) H.vacuum_unit
   choose A ha using fun s => SectorModel.exists_of (hs s)
   have he (s : F.Point) : Preserves T (A s) :=
@@ -73,10 +73,10 @@ theorem resolve (hd : Vacua.Fixed H.W ≤ T.domain) (hr : RegularShear H.W) :
   rw [(ha s).analytic l (hk hz)]
   exact hC (r s) (hs s).toSpectralMoments z hz
 
-theorem resolve_smooth (hd : SmoothDomain T) (hr : RegularShear H.W) :
+theorem resolve_smooth (hd : SmoothDomain T) :
     ∃ (S : Type) (_ : MeasurableSpace S) (P : Measure S) (A : S → QuantumTheory),
       OperatorLaw H P A := by
-  obtain ⟨S,_,_,_,_,_,P,A,hA⟩ := H.resolve (fixed_domain H.W hd) hr
+  obtain ⟨S,_,_,_,_,_,P,A,hA⟩ := H.resolve (fixed_domain H.W hd)
   exact ⟨S,inferInstance,P,A,hA⟩
 
 end ChargeLimit.Physical.Unseparated

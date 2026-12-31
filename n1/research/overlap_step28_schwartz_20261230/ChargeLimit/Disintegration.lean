@@ -1,6 +1,7 @@
 import ChargeLimit.SharpVariance
 import ChargeLimit.SharpVacuum
 import ChargeLimit.CharacterLaw
+import ChargeLimit.VacuumScalars
 
 /-! A decomposition with no cardinality hypothesis. Both the
 positivity and invariance conditions are obtained at every character.
@@ -35,7 +36,7 @@ def CompactLaw (m : Word → ℂ) : Prop :=
       (∀ᵐ s ∂P, MomentAxioms (M s))
 
 theorem SpectralMoments.disintegrate {m : Word → ℂ} (h : SpectralMoments m)
-    (hb : VacuumBounds m) (hs : ShearTest m) : CompactLaw m := by
+    (hb : VacuumBounds m) : CompactLaw m := by
   let Z : Data := ⟨fun _ _ => 0⟩
   let R := hilbert h.fields.positive
   let W := R.prior h.invariant Z h.fields
@@ -45,7 +46,7 @@ theorem SpectralMoments.disintegrate {m : Word → ℂ} (h : SpectralMoments m)
     fun ρ σ α f u => DFunLike.congr_fun (R.antisymmetric h.fields ρ σ α f) u
   have hc := R.canonical h.invariant Z h.fields
   obtain ⟨F⟩ := (family_iff W).mpr ((rows_iff W hc).mp (he.symm ▸ hb))
-  have hv := (scalars_iff W).mpr (he.symm ▸ hs)
+  have hv := (scalars_iff W).mpr (he.symm ▸ h.shear)
   letI : MeasurableSpace F.Point := borel F.Point
   haveI : BorelSpace F.Point := ⟨rfl⟩
   refine ⟨F.Point,inferInstance,inferInstance,inferInstance,inferInstance,inferInstance,

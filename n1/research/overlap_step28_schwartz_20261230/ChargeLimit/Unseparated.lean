@@ -86,11 +86,11 @@ theorem tube_eq {k : ℕ} (l : Fin k → Paper.Field) {z : ComplexPoints k}
     ⟨(H.spectral.restricted l).holomorphic,fun f hf => H.agrees k l f hf⟩
   exact hp.unique hq hz
 
-theorem tests (hd : Vacua.Fixed H.W ≤ T.domain) (hr : RegularShear H.W) : LawTests H.number :=
-  ⟨H.spectral,bounds_of_domain H.W hd,(scalars_iff H.W).mp ((regular_iff H.W).mp hr)⟩
+theorem tests (hd : Vacua.Fixed H.W ≤ T.domain) : LawTests H.number :=
+  ⟨H.spectral,bounds_of_domain H.W hd⟩
 
-theorem bounded (hd : SmoothDomain T) (hr : RegularShear H.W) : BoundedLaw H.number :=
-  bounded_law_iff.mpr (H.tests (fixed_domain H.W hd) hr)
+theorem bounded (hd : SmoothDomain T) : BoundedLaw H.number :=
+  bounded_law_iff.mpr (H.tests (fixed_domain H.W hd))
 
 end Unseparated
 end ChargeLimit.Physical

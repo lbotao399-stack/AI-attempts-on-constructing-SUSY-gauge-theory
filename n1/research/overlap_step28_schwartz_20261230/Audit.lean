@@ -192,6 +192,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ordered.ward_limit_iff
 #check ChargeLimit.Ordered.WardLimit.separated
 #check ChargeLimit.Ordered.WardLimit.construct
+#check ChargeLimit.Wedge.transform_support
+#check ChargeLimit.Wedge.amplitude_boundary
+#check ChargeLimit.Wedge.turn_value
+#check ChargeLimit.Wedge.edge_swap
+#check ChargeLimit.Wedge.turn_constant
+#check ChargeLimit.Wedge.unique
+#check ChargeLimit.Wedge.amplitude_injective
+#check ChargeLimit.Wedge.boost_fixed
+#check ChargeLimit.Wedge.scalars
+#check ChargeLimit.Wedge.regular
+#check ChargeLimit.GNS.SpectralMoments.shear
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -367,6 +378,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ordered.ward_limit_iff
 #print axioms ChargeLimit.Ordered.WardLimit.separated
 #print axioms ChargeLimit.Ordered.WardLimit.construct
+#print axioms ChargeLimit.Wedge.transform_support
+#print axioms ChargeLimit.Wedge.amplitude_boundary
+#print axioms ChargeLimit.Wedge.turn_value
+#print axioms ChargeLimit.Wedge.edge_swap
+#print axioms ChargeLimit.Wedge.turn_constant
+#print axioms ChargeLimit.Wedge.unique
+#print axioms ChargeLimit.Wedge.amplitude_injective
+#print axioms ChargeLimit.Wedge.boost_fixed
+#print axioms ChargeLimit.Wedge.scalars
+#print axioms ChargeLimit.Wedge.regular
+#print axioms ChargeLimit.GNS.SpectralMoments.shear
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=

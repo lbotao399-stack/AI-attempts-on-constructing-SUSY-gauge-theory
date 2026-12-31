@@ -24,10 +24,11 @@ ingredients of the following tests are scalar functions of this table.
 * [Projected adjoint bound](ChargeLimit/VacuumBounds.lean). For each word
   $w$ there is a finite $C_w\ge 0$ such that $r(w^\dagger v)\le C_w^2 q(v)$
   for every formal $v$. The dagger uses the article's conjugation matrix.
-* [Shear test](ChargeLimit/ShearDescent.lean). For every compact word
-  $w$, the difference between its spin transform by `Pauli.shear 1` and
-  itself can be approximated by the $d$ above in Gram seminorm. Equivalently
-  its $r$ is zero.
+
+The shear test is automatic. [SpectralMoments.shear](ChargeLimit/VacuumScalars.lean)
+says that the difference between a compact word and its transform by
+`Pauli.shear 1` has zero $r$. The [boost argument](BOOST.md) applies
+before any row bound is imposed.
 
 [`bounded_limit_iff`](ChargeLimit/LawLimit.lean) proves that these conditions
 are necessary and sufficient for a probability law of Wightman tables with
@@ -84,10 +85,9 @@ law in the article does not itself include a bound on each word.
    for finite sums with independent vectors on the two sides. Hence a
    character evaluated on $C_{v^\dagger v}$ is nonnegative. Locality,
    linearity and antisymmetry pass through polynomial identities on the
-   original domain. Conjugating the one shear by the diagonal spin
-   matrices gives arbitrary upper shears. The opposite shears and the
-   elementary matrix factorization then give invariance under every
-   spin transformation on $K$. This is the role of the extra shear test.
+   original domain. [Wedge.scalars](ChargeLimit/VacuumScalars.lean)
+   proves that spin acts trivially on $K$. This gives invariance of each
+   character's word list under the full Poincaré group.
 
 5. **Construct the probability.** Take the commutative unital
    [bicommutant](ChargeLimit/JointAlgebra.lean) and its character space.
@@ -124,7 +124,7 @@ translation averages. The difference from $v$ belongs to the difference
 span. First let the quadrature converge and then enlarge the averaging
 radius. Dominated convergence uses the integrable Gram diagonal of $v$.
 No uniform rate of ergodic convergence is needed.
-Invariance now gives the shear test. To get the row bound apply
+To get the row bound apply
 $|m_s(w^\dagger v)|^2\le q_s(w)q_s(v)$ and use the essential bound on
 the finite expansion of $q_s(w)$.
 See [`WordMean.bounds`](ChargeLimit/LawBounds.lean).
@@ -172,8 +172,8 @@ ends in `Paper.SuperYangMills`. [`Free.bounded_subsequence`](ChargeLimit/Bounded
 also accepts comparisons on the actual finite lattices, with the other
 tests required on convergent subsequences.
 
-These implications do not derive the row estimate, the shear test, or
-the other continuum estimates for the proposed lattice action. They
+These implications do not derive the row estimate or the other
+continuum estimates for the proposed lattice action. They
 specify what has to be checked and where each check enters the proof.
 
 ## Starting with an operator realization
@@ -183,22 +183,14 @@ has already produced one theory $T$ with all the axioms except uniqueness
 of the vacuum. [Unseparated](ChargeLimit/Unseparated.lean) spells out this
 hypothesis for the actual multiplet in `Paper.Target`. Its vacuum vectors
 are normalized as in the article. It need not be an irreducible theory.
-Two checks on the translation-fixed subspace $K$ suffice.
-
-1. Require $K$ to lie in the common field domain. This holds, for instance,
-   if the domain contains every translation-smooth vector. The formal
-   adjoint of each reversed word is then defined on $K$. Its restriction
-   is closed as a map into the original Hilbert space, so it is bounded
-   by the [closed graph theorem](ChargeLimit/VacuumDomain.lean). This is
-   enough for the projected adjoint bound.
-2. For each $x\in K$, require differentiability at zero of its orbit
-   under the real one-parameter shear. In
-   [regular_iff](ChargeLimit/ShearRegular.lean), uniform boundedness
-   controls the difference quotients along the sequence of shear
-   parameters obtained by conjugating the unit shear by boosts.
-   The unit shear consequently acts as the identity, which forces the
-   whole spin group to act trivially on $K$. The converse is immediate.
-   Translation smoothness by itself was not used to infer spin smoothness.
+The one additional hypothesis for this result is inclusion of the
+translation-fixed subspace $K$ in the common field domain. This holds,
+for instance, if the domain contains every translation-smooth vector.
+The formal adjoint of each reversed word is then defined on $K$.
+The adjoint restricted to $K$ has closed graph into the original Hilbert
+space, so it is bounded by the [closed graph theorem](ChargeLimit/VacuumDomain.lean).
+This is enough for the projected adjoint bound. The differentiability
+of shear orbits on $K$ follows separately from [spin invariance](BOOST.md).
 
 [Unseparated.resolve](ChargeLimit/Resolution.lean) gives a probability
 measure on a compact Hausdorff space with an

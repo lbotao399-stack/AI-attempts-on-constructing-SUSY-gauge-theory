@@ -13,21 +13,21 @@ open Physical GNS
 variable (B : TestFamily) {L : Regulators} {z y w : ℂ}
 
 def WardLimit (L : Regulators) (z y w : ℂ) : Prop :=
-  L.Converges ∧ ∃ m : Word → ℂ, LocalMoments m ∧ VacuumBounds m ∧ ShearTest m ∧
+  L.Converges ∧ ∃ m : Word → ℂ, LocalMoments m ∧ VacuumBounds m ∧
     Ward.Counted B m z y w ∧ ∀ k, Agrees L.table (Tubes.euclidean m) k
 
 theorem ward_table : WardLimit B L z y w ↔
     BoundedLimit L ∧ Ward.Tests L.table.moment z y w := by
   constructor
-  · rintro ⟨hc,m,hl,hv,ht,hw,ha⟩
+  · rintro ⟨hc,m,hl,hv,hw,ha⟩
     have he := (Ward.counted_iff B hl).mp hw
     have hs := he.spectral hl
     have hr := hs.table.1.congr ha
     have hm := ((agrees_iff hr hs.table.1).mp ha).trans hs.table.2
-    exact ⟨⟨hc,hr,hm.symm ▸ (show LawTests m from ⟨hs,hv,ht⟩)⟩,hm.symm ▸ he⟩
+    exact ⟨⟨hc,hr,hm.symm ▸ (show LawTests m from ⟨hs,hv⟩)⟩,hm.symm ▸ he⟩
   rintro ⟨hl,hw⟩
-  obtain ⟨hs,hv,ht⟩ := hl.tests
-  exact ⟨hl.converges,_,⟨hs.fields,hs.invariant⟩,hv,ht,hw.counted B,
+  obtain ⟨hs,hv⟩ := hl.tests
+  exact ⟨hl.converges,_,⟨hs.fields,hs.invariant⟩,hv,hw.counted B,
     (agrees_iff hl.regular hs.table.1).mpr hs.table.2.symm⟩
 
 theorem ward_law_iff : WardLimit B L z y w ↔

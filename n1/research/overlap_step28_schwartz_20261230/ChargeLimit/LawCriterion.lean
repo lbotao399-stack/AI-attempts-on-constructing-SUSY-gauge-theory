@@ -14,7 +14,7 @@ def BoundedLaw (m : Word → ℂ) : Prop :=
       (∀ᵐ s ∂P, MomentAxioms (M s))
 
 def LawTests (m : Word → ℂ) : Prop :=
-  SpectralMoments m ∧ VacuumBounds m ∧ ShearTest m
+  SpectralMoments m ∧ VacuumBounds m
 
 variable {m : Word → ℂ}
 
@@ -29,10 +29,10 @@ theorem CompactLaw.bounded (h : CompactLaw m) : BoundedLaw m := by
 theorem BoundedLaw.tests (h : BoundedLaw m) : LawTests m := by
   obtain ⟨S,_,P,M,hp,hb,hm,ha⟩ := h
   haveI := hp
-  exact ⟨hm.spectral (ha.mono fun _ g => g.toSpectralMoments),hm.bounds ha hb,hm.shear ha⟩
+  exact ⟨hm.spectral (ha.mono fun _ g => g.toSpectralMoments),hm.bounds ha hb⟩
 
 theorem compact_law_iff : CompactLaw m ↔ LawTests m :=
-  ⟨fun h => h.bounded.tests,fun h => h.1.disintegrate h.2.1 h.2.2⟩
+  ⟨fun h => h.bounded.tests,fun h => h.1.disintegrate h.2⟩
 
 theorem bounded_law_iff : BoundedLaw m ↔ LawTests m :=
   ⟨BoundedLaw.tests,fun h => (compact_law_iff.mpr h).bounded⟩

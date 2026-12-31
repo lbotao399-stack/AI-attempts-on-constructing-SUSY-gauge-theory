@@ -1,4 +1,5 @@
 import ChargeLimit.Unseparated
+import ChargeLimit.VectorExtension
 
 /-! Joint Schwartz kernels with values in the commutative algebra.
 Specialization at a character has norm at most one. This also
@@ -7,20 +8,6 @@ sector, including when the law has no atoms. -/
 noncomputable section
 open Paper Filter SchwartzKernel FourierTransform
 open scoped Topology SchwartzMap FourierTransform
-namespace ChargeLimit.Ordered.Separate
-open Tubes
-theorem bundle {H : Type*} [NormedAddCommGroup H] [NormedSpace ℂ H] [CompleteSpace H]
-    {k : ℕ} {G : (Fin k → Test) → H} (h : Separate G) :
-    ∃ B : 𝓢(Bundle k,ℂ) →L[ℂ] H, ∀ (f : Fin k → Test) (q : 𝓢(Bundle k,ℂ)),
-      (∀ x, q x = ∏ j, f j (x j)) → B q = G f := by
-  obtain ⟨C,n,hC,hn⟩ := h.estimate
-  obtain ⟨A,hA⟩ := exists_kernel h.multi C hC n hn
-  let R : 𝓢(Bundle k,ℂ) →L[ℂ] 𝓢(Points k,ℂ) :=
-    SchwartzMap.compCLMOfContinuousLinearEquiv ℂ (ee X k).symm
-  exact ⟨A.comp R,fun f q hq => hA f (R q) (fun x => hq ((ee X k).symm x))⟩
-
-end ChargeLimit.Ordered.Separate
-
 namespace ChargeLimit.Vacua.Family
 open Physical Ordered GNS Tubes
 variable {T : QuantumTheory} {W : SectorBase T} (F : Family W)
