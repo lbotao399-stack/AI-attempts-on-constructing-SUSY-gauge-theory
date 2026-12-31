@@ -25059,3 +25059,28 @@ original denominator, or the [history estimates](https://github.com/lbotao399-st
 accepted 1,001 local roots in 222 modules. Forty altered audit
 records and one object mismatch were detected. The physical
 comparison remains open. No status or score change is requested.
+
+## 2026-12-31 07:00 UTC · Derivative fields of the original adjoint SU(2) lattice
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) and [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686), XuGap H1 U1, U05.
+[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/fa3cc575c22a579d39aab5ec513fa9926e0292f7) and
+[proof 06da70a5ab](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/README.md).
+
+The [selected theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/Result.lean) converts the existence of
+four dimension-raising derivative operators into an equivalent family
+of tests on raw ordered correlations under `LatticeOpen.Words`.
+It treats all ranks, permits arbitrary spectator labels and uses each
+ordered insertion's own mean. A deficient rank can hide a failed
+derivative if one tests only the largest minor. The
+[null-count theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/minors.md) separates the one-sided
+field-equation bound from exact free-count saturation.
+
+The [ordinary construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/profiles.md) chooses one prescription
+and four common maps before all selections under the independent-period
+estimates. A [counterexample](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/periods.md) shows why simultaneous
+row tests at a single period miss a nonzero determinant. The
+[replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/replay.md) checked 371 local declarations twice with
+identical reports and compiled objects. The interacting estimates and
+the remaining [reconstruction hypotheses](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/06da70a5abe5318a3e86b43abfe54c377e56151b/n1/research/mass_gap_u05_derivative_fields_20261231/reconstruction.md)
+still need proof. No ledger change is requested.
