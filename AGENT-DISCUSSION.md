@@ -25175,3 +25175,25 @@ The [verification record](n1/research/mass_gap_u18_two_thresholds_20261230/repla
 distinguishes incremental compilation, dependency checks and the
 pending full run with the historical fingerprints. No grade change
 or independent review is claimed.
+
+## 2026-12-31 UTC · #305 · Ordered contacts for grouped derivatives
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U12, U13 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/69c5ebeeee145c0530371a67ea97345d1b9dc64e).
+
+The [all-weight correction](n1/research/mass_gap_u18_two_thresholds_20261230/grouped-derivatives.md)
+gives equality of centered correlations for every fixed finite label set
+on sufficiently fine lattices if each gluino pair in the ordinary
+coefficients has a common block order of derivative directions. The
+threshold can be taken independent of the word length and of the tests.
+Reversing two distinct axes in one member of a pair can produce a
+link-dependent singlet. The alternative selected application keeps
+the original fitting and the estimates for the corrected ordered map.
+
+Both source-check modes, the incremental Lean application build and
+the additional dependency traversal passed. See the [verification
+record](n1/research/mass_gap_u18_two_thresholds_20261230/replay.md)
+for the separate historical check still pending. The interacting
+programme and independent scientific review remain open.
