@@ -1,0 +1,36 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+reused ChargeSquare.Action 3
+reused ChargeSquare.Inputs 0
+reused ChargeSquare.Orbit 4
+reused ChargeSquare.Spectrum 6
+reused ChargeSquare.Normal 2
+reused ChargeSquare.Lattice 3
+reused ChargeSquare.Words 2
+reused ChargeSquare.Transport 3
+reused ChargeSquare.Weights 6
+reused ChargeSquare.Positivity 3
+reused ChargeSquare.Frame 3
+reused ChargeSquare.Powers 5
+reused ChargeSquare.Rotation 4
+reused ChargeSquare.Vanishing 3
+reused ChargeSquare.Mixed 2
+reused ChargeSquare.Supply 2
+reused ChargeSquare.Original 2
+checked ChargeSquare.FromWard 1
+checked ChargeSquare.Restore 3
+checked ChargeSquare.Final 2
+checked ChargeSquare.Averaged 2
+PASS 61 individual and joint reports
+leaves massless: 29 -> 28, removed only rSquareHalf
+leaves programme: 30 -> 29, removed only rSquareHalf
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+vanishing audit passed, 55117 constants
+ordered audit passed, 64759 constants
+supply audit passed, 66971 constants
+kernel input 61 roots, 94984 constants
+kernel accepted 61 roots, axioms #[propext, Classical.choice, Quot.sound]

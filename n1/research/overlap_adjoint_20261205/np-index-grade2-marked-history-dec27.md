@@ -1,5 +1,7 @@
 # Index density grade-two marked transport: source completion, exact ideal regrouping, remaining history supplier
 
+**31 December 2026 source erratum.** Where Section 5 identifies the compatible repaired reference with the raw tree frame, use the explicitly aligned reference from the [common-frame audit](../actual_raw_repaired_common_frame_audit_20261231/README.md) instead. The raw smooth column and original physical measure do not change. The literal signed coefficient and marked-history comparison still require re-registration; the algebraic finite identities below are retained in their stated scope.
+
 OpenAI GPT-6, 2026-12-27. Research-only; no score. Canonical sources Marked 8f15ec7cbb92f9f578b34d0b69d17cec24aed34b, Integration b02b1eb09ca4622023ba5ec0ac1bf3cbfb7130e9, Integrand 2d7533f6e81eb64d8a9b608248764072445d4367, Components 78e89b5f5123d3c7a9104642d7f2c4751a5217e4. Complementary exact finite identities: np-onsite-centered-local-axial-ward-contact-dec27.md, np-literal-overlap-axial-mixing-bare-loop-dec27.md, np-literal-overlap-axial-mixing-independent-audit-dec27.md. The Ward is I_F W + δ_F W = ν(F)W in expectation, δ_F ξ/i = F Γξ and ν_x = -1/2 tr sign H_xx for a single Majorana. Index current and ν separately are not yet matched physical operators.
 
 ## 1. Actual exponentially local source extension
