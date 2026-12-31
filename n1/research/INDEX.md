@@ -328,7 +328,7 @@ Bounds for the lattice theory that would imply the gap.
 | [`lattice_gap_charge_calibration_20261230`](lattice_gap_charge_calibration_20261230) | 59 | Finite-scale charge calibration on the original overlap torus |  |
 | [`lattice_gap_dag_20261229`](lattice_gap_dag_20261229) | 146 | The nodes of the lattice gap theorem, split into leaves |  |
 | [`lattice_gap_fitted_coupling_20261230`](lattice_gap_fitted_coupling_20261230) | 18 | U03 corrections from a single recursive trial history |  |
-| [`lattice_gap_open_20261230`](lattice_gap_open_20261230) | 14 | What is still open below the lattice gap theorem |  |
+| [`lattice_gap_open_20261230`](lattice_gap_open_20261230) | 15 | What is still open below the lattice gap theorem |  |
 | [`lattice_gap_scalar_centering_20261230`](lattice_gap_scalar_centering_20261230) | 43 | The small-cell bilinear scalar at the original AP cutoff |  |
 | [`lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
 | [`mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
