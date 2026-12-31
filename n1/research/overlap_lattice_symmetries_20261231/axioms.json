@@ -1,0 +1,377 @@
+{
+  "LatticeSymm.S_nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.S_transforms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.T_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.T_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.T_transforms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.Transforms.gamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.Transforms.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_basis_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_gamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_proj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.act_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.carry_reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.component_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.component_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.contracted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.core_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.covariant_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.currentS_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.currentT_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.current_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.current_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.current_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.current_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.explicit_core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.field_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.field_intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.final_of_massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.final_of_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.gamma_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.gamma_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.gamma_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.inverse_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.label_intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.label_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.lattice_components": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.lift_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.lift_times_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.list_of_current": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.massless_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.move_indices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.named_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.observed_S": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.observed_T": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.observed_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.observed_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.observed_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.odd_current": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.odd_names": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.pair_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.pair_transforms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.pair_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.pair_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.parity_of_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.plane_transforms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.potential_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.rawPair_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.rawPair_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.raw_intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.reflect_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.spin_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.spin_intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.test_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.test_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.three_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.time_planes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.turned_coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.unpack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.unturn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeSymm.upper_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
