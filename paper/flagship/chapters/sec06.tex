@@ -17,20 +17,20 @@ $F_{\mu\nu}^AF_{\mu\nu}^A$ & $4$ & $1$ & moves with the one-loop coefficient (Th
 \caption{The local terms that do not contract. $F\widetilde F$ is excluded by reflections of one axis.}\label{tab:flow-coordinates}
 \end{table}
 
-We use the notation of Section~\ref{sec:step} for the step from level $s+1$ to level $s$ with $L=L_{s+1}$. The logarithmic reference value of the coupling is $x_s=x+\frac{11}{3\pi^2}\log M_{0,s}$ with a large number $x$. From it one computes the range $b_s=\lceil(\log x_s)^2\rceil$, the factor $S_s=\exp((\log\log x_s)^2)$, the size $t_s=x_s^{-1/2}S_s$ of admitted fields and the size $w_s=x_{s+1}^{-1/2}t_s$ of the interaction. We abbreviate $g=x_{s+1}^{-1/2}$ and $h=h_{s+1}$, the weight of a gluino slot in the norm $\norm{\cdot}_A$ of Definition~\ref{def:norms}. Constants $C_j$ are fixed before the block ratio $L$, constants $C'_j$ after it, and $p_s\le\exp(C(1+\log\log x_s)^3)$ is a bound for powers of $\log x_s$, $S_s$ and the ratios. A support is \emph{short} if it is covered by fewer than $m=\lceil L(J_s)^{1/3}\rceil$ balls of radius $b_s$, where $L(J_s)$ is the ratio of the next step.
+We use the notation of Section~\ref{sec:step} for the step from level $s+1$ to level $s$ with $L=L_{s+1}$: the reference coupling $x_s$ and the scales $b_s$, $S_s$, $t_s$ of \eqref{eq:step-scales}, the size $w_s=g\,t_s$ of the interaction with $g=x_{s+1}^{-1/2}$, and the constants $C_j$, $C_j'$ and $p_s$. The weight of a gluino slot in the norm $\norm{\cdot}_A$ of Definition~\ref{def:norms} is $h=h_{s+1}$. A support is \emph{short} if it is covered by fewer than $m=\lceil L(J_s)^{1/3}\rceil$ balls of radius $b_s$, where $L(J_s)$ is the ratio of the next step.
 
 \subsection{Charge modulo four}\label{sec:flow-mass}
 
 In the classical massless theory the rotation $\lambda\to\ee^{\ii\alpha\gamma_5}\lambda$ is a symmetry, and it forbids a mass. In the quantum theory it is anomalous. A gauge field of index $\nu$ has a surplus of $\nu$ zero modes of one chirality, and the integral over $\lambda$ picks up the phase $\ee^{\ii\alpha\nu}$. For the adjoint representation of $\SU(2)$ the index is a multiple of four (Theorem~\ref{thm:index}). The rotation by $\alpha=\pi/2$ therefore survives. It changes the sign of $\lambda^TC\lambda$, and this is enough to forbid a mass. What has to be shown is that the argument holds for the exact integral, at gauge fields where $D$ is not invertible, and after any number of averages.
 
-Let $D=\frac12(1+V)$ be the massless overlap operator, with $V=\gamma_5\sgn H$ unitary and $\gamma_5V\gamma_5=V^{-1}$. Let $\eta$ be a Grassmann source with twelve components at each site. Put
+Let $D=\frac12(1+\mathsf V)$ be the massless overlap operator, with $\mathsf V=\gamma_5\sgn H$ unitary and $\gamma_5\mathsf V\gamma_5=\mathsf V^{-1}$. Let $\eta$ be a Grassmann source with twelve components at each site. Put
 \[
  Z_U(\eta)=\int\dd\lambda\,\exp\Bigl(\tfrac12\lambda^TCD\lambda+\eta^T\lambda\Bigr),\qquad
  \Phi_U(\eta)=\ee^{-\frac12\eta^TC^{-1}\eta}\,Z_U(\eta).
 \]
 The factor in $\Phi_U$ removes a contact term which couples $\eta$ to itself at one site and does not affect correlations between different sites. It carries the whole breaking of $\gamma_5$ in the Ginsparg--Wilson relation (Proposition~\ref{prop:gw}). We call $\Phi_U$ the \emph{centred} source polynomial. Write $P_\pm=\frac12(1\pm\gamma_5)$ and $\eta_\pm=P_\pm^T\eta$; this is the source of $P_\pm\lambda$. The \emph{charge} of a monomial is the number of its factors $\eta_+$ minus the number of its factors $\eta_-$. A mass would produce the monomials $\eta_+\eta_+$ and $\eta_-\eta_-$ of charge $\pm2$. Indeed, if $D$ is replaced by $m+(1-m)D=:D_m$, then the part of $D_m^{-1}-1$ that commutes with $\gamma_5$ is
 \[
- \frac{m(1-m)}2\,\bigl(D_m^\dagger D_m\bigr)^{-1}\Bigl(1-\frac{V+V^{-1}}2\Bigr),
+ \frac{m(1-m)}2\,\bigl(D_m^\dagger D_m\bigr)^{-1}\Bigl(1-\frac{\mathsf V+\mathsf V^{-1}}2\Bigr),
 \]
 which vanishes only for $m=0$ and $m=1$.
 
@@ -49,11 +49,11 @@ Hence the gluino mass is zero at every level, and no bare parameter is tuned for
 \begin{proof}[Proof of (a)]
 \emph{The propagator.} Where $D$ is invertible,
 \begin{equation}\label{eq:flow-prop}
- D^{-1}-1=\frac{1-V}{1+V},\qquad \gamma_5\,\frac{1-V}{1+V}\,\gamma_5=\frac{1-V^{-1}}{1+V^{-1}}=-\frac{1-V}{1+V}.
+ D^{-1}-1=\frac{1-\mathsf V}{1+\mathsf V},\qquad \gamma_5\,\frac{1-\mathsf V}{1+\mathsf V}\,\gamma_5=\frac{1-\mathsf V^{-1}}{1+\mathsf V^{-1}}=-\frac{1-\mathsf V}{1+\mathsf V}.
 \end{equation}
 So $D^{-1}-1$ anticommutes with $\gamma_5$, and $P_a(D^{-1}-1)P_a=0$ for $a=\pm$.
 
-\emph{The kernel.} $D$ is normal, and its kernel $\mathcal K$ is the eigenspace $V=-1$. If $Vk=-k$, then $V\gamma_5k=\gamma_5V^{-1}k=-\gamma_5k$. So $\gamma_5$ acts on $\mathcal K$, and there is an orthonormal basis $k_1,\dots,k_r$ of $\mathcal K$ with $n_+$ vectors of chirality $+1$ and $n_-$ vectors of chirality $-1$. Let $P_{\mathcal K}$ be the orthogonal projection onto $\mathcal K$, and let $D^+$ be the inverse of $D$ on $\mathcal K^\perp$, extended by zero to $\mathcal K$. The vectors of $\mathcal K$ are null vectors of the antisymmetric form $CD$. If $\lambda=\sum_i\zeta_ik_i+\lambda_\perp$, the quadratic form does not contain the $\zeta_i$. They occur only in $\eta^T\lambda$, and their integral gives $\pm\prod_i(\eta^Tk_i)$.
+\emph{The kernel.} $D$ is normal, and its kernel $\mathcal K$ is the eigenspace $\mathsf V=-1$. If $Vk=-k$, then $\mathsf V\gamma_5k=\gamma_5\mathsf V^{-1}k=-\gamma_5k$. So $\gamma_5$ acts on $\mathcal K$, and there is an orthonormal basis $k_1,\dots,k_r$ of $\mathcal K$ with $n_+$ vectors of chirality $+1$ and $n_-$ vectors of chirality $-1$. Let $P_{\mathcal K}$ be the orthogonal projection onto $\mathcal K$, and let $D^+$ be the inverse of $D$ on $\mathcal K^\perp$, extended by zero to $\mathcal K$. The vectors of $\mathcal K$ are null vectors of the antisymmetric form $CD$. If $\lambda=\sum_i\zeta_ik_i+\lambda_\perp$, the quadratic form does not contain the $\zeta_i$. They occur only in $\eta^T\lambda$, and their integral gives $\pm\prod_i(\eta^Tk_i)$.
 
 \emph{The other modes.} From $(CD)^T=-CD$ and $C^T=-C$ we get $D^T=CDC^{-1}$, hence also $P_{\mathcal K}^T=CP_{\mathcal K}C^{-1}$, since $P_{\mathcal K}$ is a polynomial in $D$. For $a=D^+C^{-1}\eta$ this gives $CD\,a=C(1-P_{\mathcal K})C^{-1}\eta=\eta-P_{\mathcal K}^T\eta$. The components of $P_{\mathcal K}^T\eta$ are linear combinations of the $\eta^Tk_i$, so they vanish after multiplication by $\prod_i(\eta^Tk_i)$. The shift $\lambda_\perp\to\lambda_\perp+a$ completes the square and leaves the exponent $\frac12\eta^TD^+C^{-1}\eta$. With a constant $c_U\ne0$ we obtain
 \begin{equation}\label{eq:flow-Phi}
@@ -67,16 +67,16 @@ The term with $P_{\mathcal K}$ was added freely, because $\eta^TP_{\mathcal K}C^
 \begin{proof}[Proof of (b)]
 By Theorem~\ref{thm:block} the averaged gluino has the source polynomial $\ee^{\frac12\eta^TC^{-1}\eta}\,\Phi_s(U;\eta)$ with the \emph{same} contact term at every level, and the centred polynomials obey
 \[
- \Phi_s(U;\eta)=\int\dd V\ \sum_\tau k_\tau(V,U)\ \Phi_{s+1}\bigl(V;\ee^{z_s/2}S_\tau^T\eta\bigr).
+ \Phi_s(U;\eta)=\int\dd V\ \sum_\tau p(\tau\mid V)\,k_\tau(V,U)\ \Phi_{s+1}\bigl(V;\ee^{z_s/2}S_\tau^T\eta\bigr).
 \]
-Here $V$ are the finer links, $k_\tau\ge0$ is the kernel of the gauge block with its auxiliary choices $\tau$, $S_\tau$ is the average of the gluino (Definition~\ref{def:blockgluino}), and $z_s$ is the wave factor of Section~\ref{sec:flow-wave}. The matrix $S_\tau$ acts by real adjoint transports on colour and as the identity on spin, so $S_\tau^T\eta_\pm=(S_\tau^T\eta)_\pm$. The substitution keeps the charge of each monomial. The weight, the kernel and the Haar measure are numbers. A sum of polynomials with charges in $4\Z$ has charges in $4\Z$. Induction from the bare level, where (a) holds, proves the claim. No step divides by the gluino integral at a fixed gauge field, so fields with zero modes contribute like all others.
+Here $V$ are the finer links, $p(\tau\mid V)\,k_\tau\ge0$ is the kernel of the gauge block with its auxiliary choices $\tau$, $S_\tau$ is the average of the gluino (Definition~\ref{def:blockgluino}), and $z_s$ is the wave factor of Section~\ref{sec:flow-wave}. The matrix $S_\tau$ acts by real adjoint transports on colour and as the identity on spin, so $S_\tau^T\eta_\pm=(S_\tau^T\eta)_\pm$. The substitution keeps the charge of each monomial. The weight, the kernel and the Haar measure are numbers. A sum of polynomials with charges in $4\Z$ has charges in $4\Z$. Induction from the bare level, where (a) holds, proves the claim. No step divides by the gluino integral at a fixed gauge field, so fields with zero modes contribute like all others.
 \end{proof}
 
 For (c) we need a small fact about spin matrices. Let
 \[
- T_\mu=\tfrac{\ii}2P_+\gamma_\mu P_-,\qquad \Tr T_\mu^\dagger T_\nu=\tfrac14\Tr P_-\gamma_\mu\gamma_\nu P_-=\tfrac12\delta_{\mu\nu}.
+ \Upsilon_\mu=\tfrac{\ii}2P_+\gamma_\mu P_-,\qquad \Tr \Upsilon_\mu^\dagger \Upsilon_\nu=\tfrac14\Tr P_-\gamma_\mu\gamma_\nu P_-=\tfrac12\delta_{\mu\nu}.
 \]
-The four $T_\mu$ are a basis of the matrices that map negative to positive chirality, and the lattice rotations act on them as on a vector. An invariant matrix $\sum_\mu\kappa_\mu T_\mu$ vanishes, because the rotation that reverses the axes $\mu$ and $\nu$ gives $\kappa_\mu=-\kappa_\mu$. A family $k_\mu$ that transforms as a vector is $k_\mu=J\,T_\mu$ with one number $J$: reversing $\mu$ and a third axis removes the coefficient of $T_\nu$ in $k_\mu$ for $\nu\neq\mu$, and permutations make the diagonal coefficients equal.
+The four $\Upsilon_\mu$ are a basis of the matrices that map negative to positive chirality, and the lattice rotations act on them as on a vector. An invariant matrix $\sum_\mu\kappa_\mu \Upsilon_\mu$ vanishes, because the rotation that reverses the axes $\mu$ and $\nu$ gives $\kappa_\mu=-\kappa_\mu$. A family $k_\mu$ that transforms as a vector is $k_\mu=J\,\Upsilon_\mu$ with one number $J$: reversing $\mu$ and a third axis removes the coefficient of $\Upsilon_\nu$ in $k_\mu$ for $\nu\neq\mu$, and permutations make the diagonal coefficients equal.
 
 \begin{proof}[Proof of (c)]
 Creation at positive chirality and removal at negative chirality correspond to $\eta_+$ and $\eta_-$ (Proposition~\ref{prop:fock}). So by (b) the number of particles in the density at level $s$ differs from $\rank P_+$ by a multiple of four. By Proposition~\ref{prop:curved} also $\rank P_s(U)\equiv\rank P_+$ modulo $4$. Relative to the filled state of $P_s(U)$ every term thus creates and removes numbers of particles that agree modulo four. The operations that produce $E_s$ and $K_s$ preserve this property for each coefficient: a contraction takes away one creating and one removing slot, the quadratic graph and the wave factor conserve the particle number, the logarithm is taken in the commutative algebra of even elements, and the integration over links does not touch the slots. A coefficient with two slots of the same type would have charge $\pm2$ and vanishes.
@@ -85,10 +85,10 @@ It remains to treat one creating and one removing slot. At $U=1$ and on short su
 \begin{equation}\label{eq:flow-Pshort}
  \mathsf P_<(p)=\bigl(1-P_s(p)\bigr)\Bigl(\sum_d\ee^{\ii p\cdot d}k(d)\Bigr)P_s(p).
 \end{equation}
-By Proposition~\ref{prop:filter}, $P_s(0)=P_-$. So $\mathsf P_<(0)$ maps negative to positive chirality. A short support does not wind around the torus, hence the boundary signs of the gluino can be removed there and $\mathsf P_<(0)$ is invariant under all rotations of the lattice. By the remark on $T_\mu$ it is zero.
+By Proposition~\ref{prop:filter}, $P_s(0)=P_-$. So $\mathsf P_<(0)$ maps negative to positive chirality. A short support does not wind around the torus, hence the boundary signs of the gluino can be removed there and $\mathsf P_<(0)$ is invariant under all rotations of the lattice. By the remark on $\Upsilon_\mu$ it is zero.
 \end{proof}
 
-Differentiating \eqref{eq:flow-Pshort} at $p=0$ and using $\mathsf P_<(0)=0$ one finds a vector of matrices of the same kind, so $\partial_\mu\mathsf P_<(0)=J_<\,T_\mu\otimes1$. The number $J_<$ is real, by the reality of the adjoint links. It is the coefficient of a kinetic term.
+Differentiating \eqref{eq:flow-Pshort} at $p=0$ and using $\mathsf P_<(0)=0$ one finds a vector of matrices of the same kind, so $\partial_\mu\mathsf P_<(0)=J_<\,\Upsilon_\mu\otimes1$. The number $J_<$ is real, by the reality of the adjoint links. It is the coefficient of a kinetic term.
 
 The theorem admits terms of charge $\pm4$. They are present: on a gauge field with $\nu=4$ formula \eqref{eq:flow-Phi} begins with four sources of one chirality. This is 't~Hooft's vertex of an $\SU(2)$ instanton with its four adjoint zero modes. The exact symmetry $\eta_\pm\to\ee^{\pm\ii\pi/2}\eta_\pm$ is the discrete chiral group $\Z_4$ of super Yang--Mills theory. With 't~Hooft's magnetic fluxes $b_{\mu\nu}\in\{0,1\}$ \cite{thooft} \repo{n1/research/overlap_adjoint_20261205/nonabelian_center_index.md}{the index is $2(b_{01}b_{23}+b_{02}b_{13}+b_{03}b_{12})$ modulo $4$}, and the symmetry is lost if the bracket is odd. For the periodic links used here all $b_{\mu\nu}$ vanish. A version of (b), for a gluino which is first averaged with a Gaussian at each site and then blocked an arbitrary number of times, is checked in Lean as \lean{Paper/Step11.lean}{Paper.step11}.
 
@@ -98,16 +98,16 @@ The coefficient of the kinetic term is kept fixed by rescaling the averaged glui
 
 The coefficient must be read from the complete regular interaction, including supports that wind around the torus, and at momenta that exist on every torus. Take $Q_s=32\cdot3^{k(J_s)}$ with $2\pi/Q_s\le\ee^{-L(J_s)}$ and $Q_s\le b_s$, and put $q_{f,s}=\pi/Q_s$, $q_{g,s}=2\pi/Q_s$. The sides are $32$ times powers of three, so $n_s/Q_s$ is odd, $\pm q_{f,s}(1,1,1,1)$ are momenta of the antiperiodic gluino, and $q_{g,s}$ is a momentum of the periodic gauge field. Let $\mathsf P_E(p)$ be the sum \eqref{eq:flow-Pshort} over all supports of a regular array $E$. With $q=q_{f,s}$ and $n=(1,1,1,1)$ define
 \[
- W^\chi(E)=\frac23\Tr\Bigl[(T_0^\dagger\otimes1)\,\frac{\mathsf P_E(qn)-\mathsf P_E(-qn)}{2q}\Bigr].
+ W^\chi(E)=\frac23\Tr\Bigl[(\Upsilon_0^\dagger\otimes1)\,\frac{\mathsf P_E(qn)-\mathsf P_E(-qn)}{2q}\Bigr].
 \]
-If $\mathsf P_E$ is linear in $p$ the result is $\frac23\cdot3\cdot\frac12\,J_<=J_<$: the colour trace gives $3$ and $\Tr T_0^\dagger T_\mu=\frac12\delta_{0\mu}$. In general, by Taylor's formula on short supports and one derivative on long ones,
+If $\mathsf P_E$ is linear in $p$ the result is $\frac23\cdot3\cdot\frac12\,J_<=J_<$: the colour trace gives $3$ and $\Tr \Upsilon_0^\dagger \Upsilon_\mu=\frac12\delta_{0\mu}$. In general, by Taylor's formula on short supports and one derivative on long ones,
 \begin{equation}\label{eq:flow-Wb}
  \abs{W^\chi(E)}+\abs{J_<(E)}\le C_wh^{-2}\norm E_A,\qquad \abs{W^\chi(E)-J_<(E)}\le C_wh^{-2}(q+\ee^{-Am})\norm E_A .
 \end{equation}
 
 Let $F(z)$ be the regular interaction that the integration of Section~\ref{sec:step} produces with the parameter $z$. The free theory tells us how it depends on $z$. At $U=1$ the filled state of $P_s$ responds with
 \[
- \cD(p)=-(1-P_s(p))P_+P_s(p),\qquad \cD(0)=0,\qquad\partial_\mu\cD(0)=-T_\mu ,
+ \cD(p)=-(1-P_s(p))P_+P_s(p),\qquad \cD(0)=0,\qquad\partial_\mu\cD(0)=-\Upsilon_\mu ,
 \]
 because $P_s(p)=P_-+\frac\ii2\gamma_5\gamma_\mu p_\mu+O(p^2)$ and $P_+\gamma_5\gamma_\mu P_-=P_+\gamma_\mu P_-$. The reading of $\cD$ is therefore $-1+O(q)$.
 
@@ -133,7 +133,7 @@ Let $\phi(z)=z+W^\chi(F(z))$. A fixed point of $\phi$ is a zero of the reading. 
 \]
 For $\abs z\le r_z$ the three terms are at most $r_z/32$ each, so $\abs{\phi}\le\frac3{32}r_z$. Cauchy's estimate gives $\abs{\phi'}\le\frac{3r_z/32}{r_z/2}=\frac3{16}$ for $\abs z\le r_z/2$. So $\phi$ is a contraction of this disk into itself. Its fixed point is the limit of the iteration from $z=0$, which converges uniformly in the couplings; this gives holomorphy and reality. It satisfies $\abs{z_s}\le\frac3{32}r_z$, that is $h^2\abs{z_s}\le3C_wC_jw_s/L$. Insert this into \eqref{eq:flow-F} and use $p_sg\le h^2/(32C_w)$ to obtain \eqref{eq:flow-zbound}.
 
-Now let $Z=J_<(F(z_s))$. The complete reading vanishes, so \eqref{eq:flow-Wb} gives $h^2\abs Z\le C_w(q+\ee^{-Am})\norm{F(z_s)}_A$. Add $Z$ times the nearest-neighbour term with symbol $-\sum_\mu T_\mu\sin p_\mu$ on short supports and subtract the same term on supports enlarged to cover number $m$. The two cancel in $\mathsf P_E$, and the new short coefficient is $J_<-Z=0$. The enlargement costs $C_jh^2\ee^{Am}\abs Z\le2C_jC_w\norm{F(z_s)}_A$, because $Am\le L(J_s)$ and $q\le\ee^{-L(J_s)}$. The differences of indicator functions are supported on failed tests and go to $K_s$.
+Now let $Z=J_<(F(z_s))$. The complete reading vanishes, so \eqref{eq:flow-Wb} gives $h^2\abs Z\le C_w(q+\ee^{-Am})\norm{F(z_s)}_A$. Add $Z$ times the nearest-neighbour term with symbol $-\sum_\mu \Upsilon_\mu\sin p_\mu$ on short supports and subtract the same term on supports enlarged to cover number $m$. The two cancel in $\mathsf P_E$, and the new short coefficient is $J_<-Z=0$. The enlargement costs $C_jh^2\ee^{Am}\abs Z\le2C_jC_w\norm{F(z_s)}_A$, because $Am\le L(J_s)$ and $q\le\ee^{-L(J_s)}$. The differences of indicator functions are supported on failed tests and go to $K_s$.
 \end{proof}
 
 The gain $1/L$ must beat $\widetilde C_j$, so $\widetilde C_j$ may not depend on $L$. This is why the reading is taken at a momentum as small as $\ee^{-L}$.

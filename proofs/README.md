@@ -31,7 +31,7 @@ A statement without an entry is proved in the article itself.
 
 | Statement | Complete proof |
 |---|---|
-| Proposition 4.3 (One step in a slowly varying gauge field) | [proof of the transfer in a curved field](../proofs/matter/filled-states.md) |
+| Proposition 4.3 (One step in a slowly varying gauge field) | [path of projections](../proofs/matter/filter.md); [proof of the transfer in a curved field](../proofs/matter/filled-states.md); [proof of the kernel bounds](../proofs/matter/kernels.md) |
 | Lemma 4.4 (Linear renormalization of the gauge field) | [proof of the linear flow](../proofs/gauge/linear-flow.md) |
 | Theorem 4.6 (Gap, decay and determinant) | [proof of the gap in a background](../proofs/gauge/fluctuation.md) |
 | Theorem 4.7 (Stationary data) | [proof of the stationary history](../n1/research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md); [proof for the gauge determinant](../proofs/gauge/loop.md) |
@@ -77,8 +77,8 @@ A statement without an entry is proved in the article itself.
 
 | Statement | Complete proof |
 |---|---|
-| Lemma 9.4 | [proof for the two flows](../proofs/matter/limits.md) |
-| Lemma 9.8 | [proof of the bound on the filled torus](../proofs/matter/limits.md) |
+| Lemma 9.3 | [proof for the two flows](../proofs/matter/limits.md) |
+| Lemma 9.7 | [proof of the bound on the filled torus](../proofs/matter/limits.md) |
 
 ## 10. Quantum equations of motion and the breaking of supersymmetry
 
@@ -120,7 +120,7 @@ A statement without an entry is proved in the article itself.
 | Statement | Complete proof |
 |---|---|
 | Proposition 13.2 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md); [approximate the local fields of all dimensions](../n1/research/overlap_adjoint_20261205/overlap_schedule_generation_dec26.md) |
-| Theorem 13.3 | [complete proof for $\mathfrak M$](../n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md); [for all dimensions](../n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) |
+| Theorem 13.3 | [proof](../n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md); [complete proof for $\mathfrak M$](../n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md); [for all dimensions](../n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) |
 | Theorem 13.5 | [proofs for all dimensions](../n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md); [proof of locality](../n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md) |
 | Theorem 13.6 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md) |
 

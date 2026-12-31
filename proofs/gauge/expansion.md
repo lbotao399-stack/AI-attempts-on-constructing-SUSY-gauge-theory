@@ -35,8 +35,8 @@ statements on the exact expansion of one renormalization step that the older tex
    needed as hypotheses (A) in §3 and (C) in §6.3. At the first level (A) is verified here (Lemma 3.1). At lower levels (A) and (C) are
    statements about the classical recursion and the low orders. They are not proved in this document.
 3. **Gluino kernels.** Summability of the gluino kernels in a capped background, and the cost of a change of the reference state,
-   are used in the form (G) of §3. We prove the algebra, and we derive the cost of a change of state from the kernel bounds (Lemmas 5.1, 5.2). The kernel
-   bounds themselves are taken from the project notes linked there and are not re-proved; the old text (`prop:ch4-transfer`) gives only the main steps.
+   are used in the form (G) of §3. The algebra is proved here (Lemmas 5.1, 5.2). The kernel bounds are proved in
+   [kernels.md](../matter/kernels.md), for every choice of the graphs and scalars with the bounds (S) stated there.
 4. **Transport.** The sentence "the transfer enlarges supports by a fixed number of sites and factorizes on distant even
    insertions" does not hold for the forward transfer $T_s$ of `ch08.tex` (fine insertion, conditioned on the coarse field):
    it already fails for a Gaussian chain (§10.3). It is true for the transpose, which evaluates coarse insertions on the fine lattice (Theorem 10.1).
@@ -309,8 +309,11 @@ $\sup_Y\sum_i\le C_jL^{5/2}$. At $W=1,U_*=1,z=0$ one has $\mathsf G'=C_s=0$ and 
 2. Let $W',W''$ be capped fields that differ only on links in a set $\mathsf S$. There is an operator $\mathsf Q$ on the fine Fock space with $\mathsf Qv_{s+1}(W')=v_{s+1}(W'')$ of the form $\mathsf Q=\sum_\Pi\mathsf Q_\Pi$, the sum over finite sets $\Pi$ of paths which all meet $\mathsf S$. $\mathsf Q_\Pi$ is a sum of ordered words in the operators $a_i^\dagger,a_i$ at sites on the paths of $\Pi$. All words
 change the particle number by a multiple of four. The sum of the absolute values of their coefficients, with weight $h$ per letter, is at most $\prod_{\pi\in\Pi}\varepsilon_{\mathsf Q}(\pi)$, where $\sum_\pi\varepsilon_{\mathsf Q}(\pi)e^{c'|\pi|}\le C_{L,h}$ if $\pi$ runs over the paths which meet a given site. The same holds for $R+2$ derivatives in the links, with an additional factor $(1+|\Pi|)^{C}$.
 
-*Sources for (G).* Item 1: [curved transfer](../../n1/research/overlap_adjoint_20261205/overlap_occupied_curvature_dec24.md) §§1–4 with the powers for the schedule in [kernels](../../n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec26.md) §3; `prop:ch4-transfer`. Item 2: [change of the reference state](../../n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md) §§1, 3, 4 and
-[simultaneous changes](../../n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md) §2. We derive item 2 from item 1 in Lemma 5.2. These proofs do not depend on the estimates of the present document.
+*Proof of (G).* [kernels.md](../matter/kernels.md), Corollary 5.3: item 1 is Theorem 3.1 with Lemmas 3.2, 4.1, 4.2, item 2 is Theorem 5.2 (our Lemma 5.2 with the kernel bounds inserted). There a path is a pair $\pi=(X,\ell)$, where $X$ is a finite connected set of fine and coarse links and $|\pi|=\ell$ is at least the total length of $X$. A term reads only the links of $X$. By Lemma 2.2 there $X$ is covered by at most $C(1+|\pi|/(Lb))$ balls of radius $b$. "Lattice symmetries" are those that preserve the boundary signs. The clauses on $C_s,C_{s+1},I_s,I_{s+1}$ follow from
+
+**(S)** $C_s,C_{s+1}$ and $I_s,I_{s+1}$ are built from local rows with norms at most $C'_j$, uniformly in the level ([filled states](../matter/filled-states.md), (7.1), (7.2)).
+
+(S) holds for $C=I=0$. For the stationary graphs and scalars, which make the low orders small, it is Theorem 7.1 of [filled states](../matter/filled-states.md). Below the first level that theorem uses (G2) there, a bound of the cubic part of the classical action.
 
 ### Lemma 3.1 (the first level)
 
@@ -458,7 +461,7 @@ senders and acceptors match, each letter has the three possibilities *open*, *se
 
 (iii) (G) item 2 holds.
 
-*Proof.* (i) In a paired basis $(u,-\jmath u)$ of $\mathrm{ran}P$ the operator $B^\dagger(P)$ is, with a sign that depends only on the convention for $\mathcal J$, the sum of the pair creators $a_1^\dagger a_2^\dagger$. On one pair $\frac\pi2(a_1^\dagger a_2^\dagger-a_2a_1)$ rotates $|\emptyset\rangle$ into $|12\rangle$ by the angle $\frac\pi2$, so its exponential maps $|\emptyset\rangle$ to $|12\rangle$. Different pairs commute. (If the sign is negative, replace $\mathcal J$ by $-\mathcal J$ in $B^\dagger$.)
+*Proof.* The congruence of the ranks in (ii) holds for the reference projections in capped fields: [filter.md](../matter/filter.md), Proposition 4, together with the index theorem of the article. (i) In a paired basis $(u,-\jmath u)$ of $\mathrm{ran}P$ the operator $B^\dagger(P)$ is, with a sign that depends only on the convention for $\mathcal J$, the sum of the pair creators $a_1^\dagger a_2^\dagger$. On one pair $\frac\pi2(a_1^\dagger a_2^\dagger-a_2a_1)$ rotates $|\emptyset\rangle$ into $|12\rangle$ by the angle $\frac\pi2$, so its exponential maps $|\emptyset\rangle$ to $|12\rangle$. Different pairs commute. (If the sign is negative, replace $\mathcal J$ by $-\mathcal J$ in $B^\dagger$.)
 $\mathsf K(1)=\mathsf K(P)+\mathsf K(1-P)$ with commuting summands, because the two are built from orthogonal sets of pairs. So $e^{\mathsf D(P)}e^{\mathsf K(1)/2}|\emptyset\rangle=e^{\mathsf K(P)}|\emptyset\rangle=\Psi_P$, hence $e^{-\mathsf D(P_0)}\Psi_{P_0}=e^{\mathsf K(1)/2}|\emptyset\rangle$ for every $P_0$.
 
 (ii) $\Psi_{P_0}$ and $\Psi_{P_1}$ are eigenvectors of the particle number $N$ with eigenvalues congruent mod $4$. $\mathcal P_4\mathsf Q=\frac14\sum_{k=0}^3e^{i\pi kN/2}\mathsf Qe^{-i\pi kN/2}$, and the phases cancel on $\Psi_{P_0}$.
@@ -761,7 +764,7 @@ A path of coarse length $|\pi|$ adds at most $C(1+|\pi|/b)$. The factor $e^{(A+3
 
 *Slots.* A slot factor is decorated as after (5.3): each letter carries the choice open, sender or acceptor, with its line. The support of the decorated label contains its lines. If the given site lies on the line of a letter and not in $X$, sum first over the position of the letter at the cost of a part of $e^{c'|\pi|}$. This multiplies the bound by $C$ times the number of letters, at most $C\,2^{d}$, which is paid by $h$. The moment satisfies $(1+d_{o'}(I'))^P\le2^P(1+d_o(I))^P\prod(1+l_i)^P$.
 
-*Gluino paths.* The value at the flat field for $z=0$ has been subtracted, or is zero for $D_z$. Let $\pi$ be a path that does not wind around the torus. In the axial gauge at a point of $\pi$ all links read on the protector satisfy $|\log|\le p(1+|\pi|)^2t$. By (G) and Cauchy's inequality in $z$ the term is at most $p(g+|z|)(1+|\pi|)^{C}e^{-c'|\pi|}$, summed over $\pi$ through a site. Winding paths have $|\pi|\ge n_s\ge b^2$ and cost at most $C_Le^{-c'|\pi|}\le g\,e^{-c'|\pi|/2}$.
+*Gluino paths.* The expansion is chosen such that each term vanishes at the flat field for $z=0$ ([kernels.md](../matter/kernels.md), Lemma 4.1). First let $|\pi|\le Lb$ (length in fine units). Such a path does not wind around the torus, since $n_s\ge b^2$. The surfaces between $\pi$ and the coordinate paths from one of its points lie within coarse distance $4b$ of $\pi$, inside the support. So in the axial gauge at a point of $\pi$ the protector gives $|\log|\le p\,t$ for all links read. By (G) and Cauchy's inequality in $z$ (Lemma 6.1 there) the terms are at most $p(g+|z|)e^{-c'|\pi|}$, summed over $\pi$ through a site. Now let $|\pi|>Lb$. This includes all paths that wind. No smallness of the links is needed: the terms cost at most $C_Le^{-c'|\pi|}\le C_Le^{-c'Lb/2}e^{-c'|\pi|/2}\le g\,e^{-c'|\pi|/2}$ by (0.2).
 
 *Labels near $D$.* Determinant terms that read frozen links or see the boundary of the active set number at most $C_L(1+b)^4$ per seed and are bounded by $C_L$, apart from chains, which are small. Gluino terms that read a link near $D$, the paths of $\mathsf Q^{(i)}$ and the pairs of (5.7) are not small, but by (G) their sum over all paths meeting $X_q$ is at most $H=C'(1+b)^{C'}$, with $e^{c'|\pi|}$. They are attachments in the sense of Lemma 1.6. All other labels obey the table also near $D$, because the quoted bounds hold for every active set and every value of the frozen links.
 
@@ -877,6 +880,14 @@ Let $f$ satisfy the hypotheses of Lemma 8.2 (`def:ch5-zeros`(i)). For $\mathcal 
 Consider the $i$-th derivative in $\mathsf y$ with directions $\lVert\mathsf y_k\rVert'\le1$. Terms in which a derivative acts on the Gaussian law, or a second or higher variation of the fine field occurs, contain a factor $p\,g$ (Propositions 4.2, 8.1). The rest is $\int d\nu\,\chi\,D^i\hat f(\mathsf u)[T\mathsf y_1,\dots,T\mathsf y_i]$. For $i\ge5$ it is at most $C_jL^{-5}|f|_o$. Let $i\le4$. Replace $\mathsf u$ by $T\mathsf y+\frac gt\mathsf Z$, at a cost $p\,g$, and expand in $\frac gt\mathsf Z$ to first order. The term of first order is odd
 in $Z$, the law and $\chi$ are even, so it integrates to zero. The remainder uses at most $i+2\le6\le R$ derivatives and is at most $C_j(g/t)^2\,\mathbb E\lVert\mathsf Z\rVert^2|f|_o\le C'(1+b)^{C'}S^{-2}|f|_o$. The integral of $\chi$ is $1+O(e^{-c'S^2})$. There remains $D^i\hat f(T\mathsf y)[T\mathsf y_1,\dots,T\mathsf y_i]$. Expand it at $0$ to total order four. The remainder has five arguments $T\mathsf y$ or $T\mathsf y_k$ and is at most $C_jL^{-5}|f|_o$. Insert (8.1) in all arguments of the terms of order
 $k\le4$. By Lemma 8.2 the surviving combinations are: order two: $(\mathsf l,\mathsf r)$, $(\mathsf r,\mathsf r)$, at most $L^{-2-3}$; order three: $(\mathsf c,\mathsf c,\mathsf r)$, $(\mathsf c,\mathsf l,\mathsf l)$ or smaller, $L^{-1-1-3}$, $L^{-1-2-2}$; order four: $(\mathsf c,\mathsf c,\mathsf c,\mathsf l)$ or smaller, $L^{-1-1-1-2}$. ∎
+
+### Corollary 8.4 (zeros of a sum)
+
+Let $f_1,\dots,f_n$ be gauge invariant terms without slots with the same anchor $o$ and short supports, and suppose that only the sum $f=\sum_kf_k$ satisfies the hypotheses of Lemma 8.2. Then there are functions $\mathsf Z_k$ of the coarse links with $\sum_k\mathsf Z_k=0$, gauge invariant and supported where $\mathcal Tf_k$ is, such that $|\mathcal Tf_k-\mathsf Z_k|_{o'}$ is bounded as in Proposition 8.3 with $|f_k|_o$ on the right.
+
+*Proof.* For each $k$ do the expansion in the proof of Proposition 8.3. The splitting (8.1) depends on $o$, $o'$ and $\mathsf y$ only and not on $k$. Let $\mathsf Z_k(\mathsf y)$ be the sum of those terms of the Taylor polynomial of $\hat f_k(T\mathsf y)$ that contain one of the seven expressions of Lemma 8.2. These expressions are linear in $f_k$, and they vanish for $f$. So $\sum_k\mathsf Z_k=0$. In the axial gauge at $o'$ a gauge transformation is a constant rotation of $\mathsf y$, and $\hat f_k$ is invariant under it. The other terms are bounded as before. ∎
+
+This is the form that is used: the fit of the coupling removes the constant and the affine Hessian from the sum of the short terms at an anchor and not from each term.
 
 The old text has $C'(1+b)^{C'}(t+S^{-2})$; here $t$ is replaced by $p\,g$, which contains a power of $S$. In the use (`thm:ch5-inherited`) the error $\varepsilon$ contains $p\,g$ anyway.
 

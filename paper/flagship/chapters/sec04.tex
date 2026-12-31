@@ -101,7 +101,7 @@ There are $\kappa_j,C_j>0$, depending on $j=J_{s+1}$ only, such that $P_s$ conti
 \begin{equation}\label{eq:gauss-zero}
  P_s(0)=\tfrac12(1-\gamma_5),\qquad \partial_\mu P_s(0)=\tfrac\ii2\gamma_5\gamma^\mu ,
 \end{equation}
-and $\abs{v_s(p)-2p/p^2}\le C_j$ for small real $p\ne0$. The position kernel obeys $\norm{P_s(x,y)}\le C_j\ee^{-\kappa_j\abs{x-y}/2}$, also on a torus with periodic or antiperiodic boundary conditions.
+and $\abs{v_s(p)-2p/p^2}\le C_j\abs p$ for small real $p\ne0$. The position kernel obeys $\norm{P_s(x,y)}\le C_j\ee^{-\kappa_j\abs{x-y}/2}$, also on a torus with periodic or antiperiodic boundary conditions.
 \end{proposition}
 
 Every level thus has the same massless particle with the same velocity, and the lattice details stay bounded and local.
@@ -130,7 +130,7 @@ Inserting this into \eqref{eq:gauss-Pv} gives
 \begin{equation}\label{eq:gauss-fraction}
  P_s=\tfrac12(1-\gamma_5)+\gamma_5\frac{\Delta}{\mathsf R}+\ii\gamma_5\,\gamma\cdot\frac{\Delta\,\mathsf u+\mathsf a\,\mathsf d}{\mathsf R} .
 \end{equation}
-The functions $\mathsf a,\mathsf d,\mathsf u,\Delta$ are analytic with derivatives bounded uniformly in $M$. At $p=0$ we have $\Delta=0$, $\mathsf d=0$, $\mathsf a=1$, $\omega-k=2$, hence $\mathsf R=2$, and $\mathsf R\ge1$ in a ball of radius $\rho_j$. For the other real $p$ we have $\mathsf R\ge\Delta\ge\frac2{\pi^2}\rho_j^2$. So $\mathsf R$ has no zero on a strip of some width $\kappa_j$, and \eqref{eq:gauss-fraction} is analytic and bounded there. Periodicity is clear from \eqref{eq:gauss-vs}. Near $0$, $\Delta=O(p^2)$ and $\mathsf d=p+O(p^3)$. This gives \eqref{eq:gauss-zero}, and $\mathsf a\mathsf d/\Delta=2p/p^2+O(\abs p)$ gives the statement on $v_s$. The kernel decays because the contour of the Fourier integral can be shifted. On a torus one sums over the images of $y$ with their signs.
+The functions $\mathsf a,\mathsf d,\mathsf u,\Delta$ are analytic with derivatives bounded uniformly in $M$. At $p=0$ we have $\Delta=0$, $\mathsf d=0$, $\mathsf a=1$, $\omega-k=2$, hence $\mathsf R=2$, and $\mathsf R\ge1$ in a ball of radius $\rho_j$. For the other real $p$ we have $\mathsf R\ge\Delta\ge\frac2{\pi^2}\rho_j^2$. So $\mathsf R$ has no zero on a strip of some width $\kappa_j$, and \eqref{eq:gauss-fraction} is analytic and bounded there. Periodicity is clear from \eqref{eq:gauss-vs}. Near $0$, $\Delta=O(p^2)$ and $\mathsf d=p+O(p^3)$. This gives \eqref{eq:gauss-zero}, and $\mathsf a\mathsf d/\Delta=2p/p^2+O(\abs p)$ gives the statement on $v_s$, because $\mathsf u$ is odd and hence $O(\abs p)$. The kernel decays because the contour of the Fourier integral can be shifted. On a torus one sums over the images of $y$ with their signs.
 \end{proof}
 
 \subsection{A fine gluino in terms of the coarse gluino}\label{sec:gauss-ends}
@@ -216,20 +216,20 @@ The matrix $\mathsf G'$ maps $\operatorname{ran}P_s(U)$ to $\ker P_s(U)$ and van
 A subspace close to $\operatorname{ran}P_s(U)$ is a graph over it, and $\bigwedge(1+\mathsf G')\Psi$ is its filled state. In a curved field the reference state is displaced by $\mathsf G'$, and $\varLambda$ depends on $U$.
 
 \begin{proof}[Proof of (i) and idea of (ii), (iii)]
-The first part of (i) follows from \eqref{eq:gauss-lift}, since $(1+\mathsf r)^{-1/2}$ is given by its power series for small $\mathsf r$. A derivative acts on the transport along a path, and the exponential decay pays for the length. For the rank consider the projections $P[(1-\tau)v_s+\tau v_N]$, $0\le\tau\le1$, at $U=1$. They depend smoothly on $p$ and $\tau$, also at $p=0$, because $v_s$ and $v_N$ have the same pole. By \eqref{eq:gauss-lift} the lifted matrices stay invertible along this path. So $\rank P_s(U)$ is equal to the rank of $\frac12(1+\sgn H)$ on the same lattice, which differs from that of $\frac12(1+\gamma_5)$ by the index $\nu\in4\Z$ of Theorem~\ref{thm:index}.
+The first part of (i) follows from \eqref{eq:gauss-lift}, since $(1+\mathsf r)^{-1/2}$ is given by its power series for small $\mathsf r$. A derivative acts on the transport along a path, and the exponential decay pays for the length. For the rank we connect $P_s$ and $P_N$ at $U=1$. By Proposition~\ref{prop:filter} $v_s$ and $v_N$ have the same pole $2p/p^2$ up to $O(\abs p)$. So there is a \repo{proofs/matter/filter.md}{path of projections} between them whose derivatives in $p$ are bounded, also at $p=0$. By \eqref{eq:gauss-lift} the lifted matrices stay invertible along this path. So $\rank P_s(U)$ is equal to the rank of $\frac12(1+\sgn H)$ on the same lattice, which differs from that of $\frac12(1+\gamma_5)$ by the index $\nu\in4\Z$ of Theorem~\ref{thm:index}.
 
-For (ii) write $\varLambda$ as the determinant of a matrix $\mathsf Z$ that is built from $P_{s+1}(W)$, $P_s(U)$ and $S_W$ and is local. For the free field Lemma~\ref{lem:gauss-ends} gives $\norm{\mathsf Z^{-1}}\le C_jL$. By \eqref{eq:gauss-lift} the lift of the free inverse is an approximate inverse with an error $\delta$ times a power of $L$, and a geometric series gives the exact one. The gap of $\mathsf Z^\dagger\mathsf Z$ makes $\log\det\mathsf Z=\frac12\Tr\log\mathsf Z^\dagger\mathsf Z$ local. The sign is fixed because $\mathsf Z$ commutes with an antiunitary map of square $-1$, the charge conjugation combined with $\gamma_5$. Its singular values come in equal pairs, and the determinant is a product of squares. The number $\delta_L$ is chosen after $L$, so only the free ends enter with their powers of $L$. The details are in the \repo{proofs/matter/filled-states.md}{proof of the transfer in a curved field}, \S5.
+For (ii) write $\varLambda$ as the determinant of a matrix $\mathsf Z$ that is built from $P_{s+1}(W)$, $P_s(U)$ and $S_W$ and is local. For the free field Lemma~\ref{lem:gauss-ends} gives $\norm{\mathsf Z^{-1}}\le C_jL$. By \eqref{eq:gauss-lift} the lift of the free inverse is an approximate inverse with an error $\delta$ times a power of $L$, and a geometric series gives the exact one. The gap of $\mathsf Z^\dagger\mathsf Z$ makes $\log\det\mathsf Z=\frac12\Tr\log\mathsf Z^\dagger\mathsf Z$ local. The sign is fixed because $\mathsf Z$ commutes with an antiunitary map of square $-1$, the charge conjugation combined with $\gamma_5$. Its singular values come in equal pairs, and the determinant is a product of squares. The number $\delta_L$ is chosen after $L$, so only the free ends enter with their powers of $L$. The details are in the \repo{proofs/matter/filled-states.md}{proof of the transfer in a curved field}, \S5, and the form used in the cluster expansion in the \repo{proofs/matter/kernels.md}{proof of the kernel bounds}.
 \end{proof}
 
 \subsection{The gauge field: why the fluctuations have a gap}\label{sec:gauss-gauge}
 
 For the gauge field write $V=\ee^a$ for the fine and $U=\ee^B$ for the coarse links near the identity. The quadratic part of the action at level $s$ is
 \begin{equation}\label{eq:gauss-K}
- \tfrac12\ip a{K_sa}=\tfrac12\ip{d a}{\mathsf g_s\,d a},
+ \tfrac12\ip a{\mathsf K_sa}=\tfrac12\ip{d a}{\mathsf g_s\,d a},
 \end{equation}
 where $d$ is the lattice curl and $\mathsf g_s$ is a translation invariant positive matrix on plaquette functions. At level $N$, $\mathsf g_N=1$. Let $Qa$ be the derivative of the block average of Definition~\ref{def:blockgauge} at $V=1$. It is the average over parallel lines of the sum of $a$ along a line of $L$ links, corrected by a gradient that fixes the frames at the block centres. The Gaussian weight of the coarse link around the average contributes $\frac\alpha2\norm{B-Qa}^2$ with a fixed $\alpha>0$. Minimizing over $a$ we obtain the next quadratic form, on transverse fields
 \begin{equation}\label{eq:gauss-gaugeprop}
- K_s^{-1}(p)=\alpha^{-1}+\sum_lQ_l\,K_{s+1}^{-1}(q_l)\,Q_l^\dagger ,\qquad a=\mathsf A B:=K_{s+1}^{-1}Q^\dagger K_s B .
+ \mathsf K_s^{-1}(p)=\alpha^{-1}+\sum_lQ_l\,\mathsf K_{s+1}^{-1}(q_l)\,Q_l^\dagger ,\qquad a=\mathsf A B:=\mathsf K_{s+1}^{-1}Q^\dagger \mathsf K_s B .
 \end{equation}
 The principal alias has $Q_0=L\cdot L^{-2}$, the length of the line times the normalization, and $L^{-2}\,(p/L)^{-2}=p^{-2}$. So the Maxwell propagator reproduces itself, as in \eqref{eq:gauss-onestep}, and the coupling is dimensionless.
 
@@ -309,7 +309,7 @@ We shall use the theorem with $r$ proportional to $(\log x_s)^2$, where $x_s$ is
 
 \subsection{Data that reproduce themselves}\label{sec:gauss-stationary}
 
-In a curved background a step displaces the filled state by $\mathsf G'$ and produces the scalar $\log\varLambda$, by \eqref{eq:gauss-transfer}. If we counted these terms as part of the correction, they would be produced again in every step with a size that is too large by a power of $\log x_s$. We therefore determine a displacement and a scalar that reproduce themselves to second order in the curvature. One part of the scalar cannot be kept fixed: a multiple of the gauge action, which is the contribution of the gluino to the running coupling.
+In a curved background a step displaces the filled state by $\mathsf G'$ and produces the scalar $\log\varLambda$, by \eqref{eq:gauss-transfer}. If we counted these terms as part of the correction, they would be produced again in every step with a size that is too large by a power of $\log x_s$. In the language of perturbation theory these are the one-loop effective interactions of the gluino in a weak background field, and one can bring them to a form which the block transformation maps to itself. We therefore determine a displacement and a scalar that reproduce themselves to second order in the curvature. One part of the scalar cannot be kept fixed: a multiple of the gauge action, which is the contribution of the gluino to the running coupling.
 
 We call a gauge covariant matrix $\mathsf G(x,y)$ a \emph{row of degree $k$} if it is a sum of terms with $k$ factors of curvature and one transport from $y$ to $x$. If $r$ denotes the sum of the distances from $x$ of all objects in a term, the norm is
 \begin{equation}\label{eq:gauss-rownorm}
@@ -323,7 +323,7 @@ Let $V(B)$ be the fine field that minimizes the gauge action for the coarse fiel
 \begin{equation}\label{eq:gauss-match}
 \begin{aligned}
  \bigl[\mathsf G'(B)-(1-P_s)\mathsf G_sP_s\bigr]_{\le2}&=0,\\
- \bigl[I_{s+1}(V(B))-\log\varLambda(B)+\log\varLambda(0)-I_s(U)\bigr]_{\le2}&=u_{f,s}\,\tfrac12\ip B{K_sB},
+ \bigl[I_{s+1}(V(B))-\log\varLambda(B)+\log\varLambda(0)-I_s(U)\bigr]_{\le2}&=u_{f,s}\,\tfrac12\ip B{\mathsf K_sB},
 \end{aligned}
 \end{equation}
 where the number $u_{f,s}$ is chosen such that $I_s$ contains no multiple of the gauge action. For the gauge field alone, the logarithm of the fluctuation determinant defines in the same way a \emph{loop row} $\cS^{\rm loop}_s$ of degree two and a number $u_{g,s}$. With these definitions the inverse coupling $\beta$ becomes $\beta+u_{g,s}+u_{f,s}$ in one step, to this order.

@@ -74,11 +74,11 @@ For each local field $V$ and each $h\in\mathcal S(\R^4)$, with the maps $\mathsf
 \begin{equation}\label{eq:algebra-commutator}
  [\hQ_a,O_V(h)\}=O_{\mathsf Q_aV}(h),\qquad[\hQ^\dagger_{\dot a},O_V(h)\}=O_{\bar{\mathsf Q}_{\dot a}V}(h) .
 \end{equation}
-There is a scalar bilinear $\varphi$ of the gluino, unique up to a factor, that is the lowest member of a chiral multiplet. With $\Lambda_a=\mathsf Q_a\varphi$, $F=\mathsf Q_+\mathsf Q_-\varphi$ and $\partial_{a\dot a}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\partial_\nu$
+There is a scalar bilinear $\varphi$ of the gluino, unique up to a factor, that is the lowest member of a chiral multiplet. With $\Lambda_a=\mathsf Q_a\varphi$, $\mathsf F=-2\,\mathsf Q_+\mathsf Q_-\varphi$ and $\partial_{a\dot a}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\partial_\nu$
 \begin{equation}\label{eq:algebra-multiplet}
 \begin{aligned}
- \bar{\mathsf Q}_{\dot a}\varphi&=0,&\qquad \mathsf Q_a\Lambda_b&=-\varepsilon_{ab}F,&\qquad\mathsf Q_aF&=0,\\
- \mathsf Q_a\varphi&=\Lambda_a,& \bar{\mathsf Q}_{\dot a}\Lambda_b&=\partial_{b\dot a}\varphi,&\bar{\mathsf Q}_{\dot a}F&=\varepsilon^{ab}\partial_{a\dot a}\Lambda_b .
+ \bar{\mathsf Q}_{\dot a}\varphi&=0,&\qquad \mathsf Q_a\Lambda_b&=\tfrac12\varepsilon_{ab}\mathsf F,&\qquad\mathsf Q_a\mathsf F&=0,\\
+ \mathsf Q_a\varphi&=\Lambda_a,& \bar{\mathsf Q}_{\dot a}\Lambda_b&=\partial_{b\dot a}\varphi,&\bar{\mathsf Q}_{\dot a}\mathsf F&=-2\,\varepsilon^{ab}\partial_{a\dot a}\Lambda_b .
 \end{aligned}
 \end{equation}
 \end{proposition}
@@ -92,16 +92,16 @@ This is \eqref{eq:algebra-commutator} for the operators \eqref{eq:minkowski-slab
 
 \emph{The chiral field.} We first show which bilinear is annihilated by $\bar{\mathsf Q}$. Let $\mathcal U$ be the two-dimensional space of the scalar bilinears of $\lambda$, and $B\in\mathcal U$. The field $\bar{\mathsf Q}_{\dot a}B$ has dimension at most $\frac72$, one dotted index, and the charge $-1$ modulo $4$ under the rotation by $\pi/2$. There is only one such field, the contraction of the antiselfdual curvature with the gluino of the same chirality. We call it $\bar\Psi_{\dot a}$. So $\bar{\mathsf Q}_{\dot a}B=\bar l(B)\bar\Psi_{\dot a}$ with a linear function $\bar l$ on $\mathcal U$. In the same way $\mathsf Q_aB=l(B)\Psi_a$. If $l$ and $\bar l$ both vanished on some $B\ne0$, \eqref{eq:energy-algebra} would give $\partial_\nu B=0$. This is false, since $B$ has nontrivial correlations. So $l$ and $\bar l$ have different kernels, each of dimension one. We take $\varphi$ in the kernel of $\bar l$ and $\bar\varphi$ in the kernel of $l$. At short distance they become the bilinears of definite chirality of the free gluino.
 
-\emph{The multiplet.} The other relations follow from this and \eqref{eq:energy-algebra}. The field $\mathsf Q_a\mathsf Q_b\varphi$ is antisymmetric in $a,b$, which defines $F$ with $\varepsilon_{+-}=-1$. Next, $\bar{\mathsf Q}_{\dot a}\mathsf Q_b\varphi=\{\bar{\mathsf Q}_{\dot a},\mathsf Q_b\}\varphi$. A product of three $\mathsf Q$'s vanishes, since two indices are equal. Finally,
+\emph{The multiplet.} The other relations follow from this and \eqref{eq:energy-algebra}. The field $\mathsf Q_a\mathsf Q_b\varphi$ is antisymmetric in $a,b$, which defines $\mathsf F$, with $\varepsilon_{+-}=-1$. Up to the normalization of the charges it is the field of \eqref{eq:current-chiral}. Next, $\bar{\mathsf Q}_{\dot a}\mathsf Q_b\varphi=\{\bar{\mathsf Q}_{\dot a},\mathsf Q_b\}\varphi$. A product of three $\mathsf Q$'s vanishes, since two indices are equal. Finally,
 \begin{equation*}
  \bar{\mathsf Q}_{\dot a}\mathsf Q_+\Lambda_-=\partial_{+\dot a}\Lambda_--\mathsf Q_+\partial_{-\dot a}\varphi=\partial_{+\dot a}\Lambda_--\partial_{-\dot a}\Lambda_+ .
 \end{equation*}
 The \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{table for the whole multiplet} contains also the currents.
 \end{proof}
 
-In the classical theory $\varphi=\lambda^{A}\lambda^{A}$ with the two components of one chirality contracted. The transformation $\mathsf Q_a\lambda_b\propto F_{ab}$, with $F_{ab}$ the selfdual part of the curvature, gives $\Lambda_a\propto F^A_{ab}\lambda^{A\,b}$ and $F\propto F^A_{ab}F^{A\,ab}+\cdots$. In the quantum theory \eqref{eq:algebra-multiplet} \emph{defines} the renormalized composite fields $\Lambda$ and $F$ from $\varphi$. The gluino itself is not gauge invariant and has no transformation law as an operator on $\cH$. Because of the anomaly (Theorem~\ref{thm:anomaly}) this multiplet is linked to the current. The spinor trace $\gamma^\mu J_\mu$, which would vanish in a superconformal theory, is a nonzero multiple of $\Lambda$ and its conjugate, and $\Theta_{\mu\mu}$ and $\partial_\mu R_\mu$ are combinations of $F$ and its conjugate. This is the multiplet of Ferrara and Zumino~\cite{fz}.
+In the classical theory $\varphi=\lambda^{A}\lambda^{A}$ with the two components of one chirality contracted. The transformation $\mathsf Q_a\lambda_b\propto F_{ab}$, with $F_{ab}$ the selfdual part of the curvature, gives $\Lambda_a\propto F^A_{ab}\lambda^{A\,b}$ and $\mathsf F\propto F^A_{ab}F^{A\,ab}+\cdots$. In the quantum theory \eqref{eq:algebra-multiplet} \emph{defines} the renormalized composite fields $\Lambda$ and $\mathsf F$ from $\varphi$. The gluino itself is not gauge invariant and has no transformation law as an operator on $\cH$. Because of the anomaly (Theorem~\ref{thm:anomaly}) this multiplet is linked to the current. The spinor trace $\gamma^\mu J_\mu$, which would vanish in a superconformal theory, is a nonzero multiple of $\Lambda$ and its conjugate, and $\Theta_{\mu\mu}$ and $\partial_\mu R_\mu$ are combinations of $\mathsf F$ and its conjugate. This is the multiplet of Ferrara and Zumino~\cite{fz}.
 
-The top component $F$ is a variation. So its expectation value vanishes in almost every sector, and with it the value of $\Theta_{\mu\mu}$. For $\varphi$ this argument gives nothing.
+The top component $\mathsf F$ is a variation. So its expectation value vanishes in almost every sector, and with it the value of $\Theta_{\mu\mu}$. For $\varphi$ this argument gives nothing.
 
 For the current itself \eqref{eq:energy-contact} with $\evac=0$ becomes
 \begin{equation*}
@@ -120,7 +120,7 @@ with $\sigma^\mu=(1,\vec\sigma)$, $\hP_0=-\hH$, and
 \begin{equation*}
  \hQ_a\Omega=\hQ^\dagger_{\dot a}\Omega=0 .
 \end{equation*}
-A vector is annihilated by all charges if and only if it is invariant under translations. The charges are not zero. They transform as a Weyl spinor, $U(g)\hQ_aU(g)^{-1}=\sum_b(g^{-1})_a{}^b\hQ_b$ for $g\in\SL(2,\C)$. They are decomposable in the decomposition of Theorem~\ref{thm:sectors}, and all statements of this section up to here hold in almost every sector, where $\Omega_\lambda$ is up to a factor the only vector annihilated by all charges.
+A vector is annihilated by all charges if and only if it is invariant under translations. The charges are not zero. They transform as a Weyl spinor, $U(g)\hQ_aU(g)^{-1}=\sum_b(g^{-1})_a{}^b\hQ_b$ for $g\in\SL(2,\C)$. They are decomposable in the decomposition of Theorem~\ref{thm:sectors}, and all statements of this section up to here hold in almost every sector, where $\Omega_v$ is up to a factor the only vector annihilated by all charges.
 \end{theorem}
 
 \begin{proof}
@@ -135,7 +135,7 @@ No constant appears in \eqref{eq:algebra-algebra}, although a priori the energy 
 
 \subsection{Interaction}\label{sec:algebra-interaction}
 
-At short distance the theory approaches free fields. We have to exclude that it is free at all distances. For a free field and its composites the leading behaviour of a two-point function at short distance is a pure power. In the interacting theory the running of the coupling is visible. With the action \eqref{eq:intro-action} the gluino is $\lambda=g\lambda_{\rm c}$, where $\lambda_{\rm c}$ has the canonical normalization. At the distance $r$ the bilinear $\varphi=\lambda\lambda$ is therefore $g^2(r)\lambda_{\rm c}\lambda_{\rm c}$, and by \eqref{eq:intro-running} $g^2(r)\approx\frac{4\pi^2}{3}(\log\frac1r)^{-1}$. The axial current $R_\mu$ carries a factor $1/g^2$ and shows no logarithm at this order.
+At short distance the theory approaches free fields. We have to exclude that it is free at all distances. For a free field and its composites the leading behaviour of a two-point function at short distance is a pure power. Here the correlation of $\varphi$ and $\bar\varphi$ contains the logarithm of Section~\ref{current:sec-short}, which comes from the running coupling.
 
 Let $\bar\varphi$ be the reflection of $\varphi$, and let $\om^{\rm c}$ denote connected correlations. For a smooth function $f$ of several points, with compact support where the points are different, let $f_r(x_1,\dots)=f(x_1/r,\dots)$.
 
@@ -146,20 +146,20 @@ Let $\bar\varphi$ be the reflection of $\varphi$, and let $\om^{\rm c}$ denote c
  r^{-2}\bigl(\log\tfrac1r\bigr)^2\int\om\bigl(\varphi(x)\bar\varphi(y)\bigr)f_r(x,y)\,\dd x\,\dd y\longrightarrow\mathfrak b\int\frac{f(x,y)}{\abs{x-y}^6}\,\dd x\,\dd y .
 \end{equation}
 The function $r^{-4}(\log\frac1r)^4\om^{\rm c}(\varphi\bar\varphi\varphi\bar\varphi;f_r)$ converges to the integral of $f$ with a multiple of the connected four-point function of the free massless bilinears, which is not zero.
-\item There is one sequence $r_j\to0$ such that in almost every sector $r_j^6(\log\frac1{r_j})^2\,\om^{\rm c}_\lambda(\varphi(x_j)\bar\varphi(0))\to\mathfrak b$ for $\abs{x_j}=r_j$. In particular this function is not zero, and it is not asymptotic to $c\abs x^{-d}$ for $x\to0$ with any numbers $c\ne0$ and $d$.
+\item There is one sequence $r_j\to0$ such that in almost every sector $r_j^6(\log\frac1{r_j})^2\,\om^{\rm c}_v(\varphi(x_j)\bar\varphi(0))\to\mathfrak b$ for $\abs{x_j}=r_j$. In particular this function is not zero, and it is not asymptotic to $c\abs x^{-d}$ for $x\to0$ with any numbers $c\ne0$ and $d$.
 \item In $\om$ and in almost every sector the two-point functions of $\varphi,\bar\varphi,R_\mu$ are not those of the bilinears of a Majorana field in the adjoint representation with a Gaussian distribution, whatever its two-point function is.
 \item In almost every sector some four-point function of the fields of the form $F^A_{\rho\sigma}\lambda^A_\alpha$ is not the antisymmetrized sum of products of two-point functions.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(a) At the scale $r=a_q$ let $\varphi^{[q]}$, $\bar\varphi^{[q]}$ be the bilinears normalized at the level $q$. By Proposition~\ref{prop:asymptotic} their correlations at distances of order $a_q$ tend to those of free fields. The physical fields are the normalized ones multiplied by the wave factors of all steps between $a_q$ and $a_0$. By Theorem~\ref{thm:oneloop} the product behaves like $\beta_q^{-1}$, up to a factor that converges, and $\beta_q\sim\frac3{\pi^2}\log\frac1{a_q}$. The proof of the limit and of $\mathfrak b>0$ is in the \repo{n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md}{proof of the logarithm}, Theorems 2 and 4, for steps with a constant ratio. The bilinears obtained with the two ways of integration \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md}{have the same correlations}.
+(a) At the scale $r=a_q$ let $\varphi^{[q]}$, $\bar\varphi^{[q]}$ be the bilinears normalized at the level $q$. By Proposition~\ref{prop:asymptotic} their correlations at distances of order $a_q$ tend to those of free fields. The physical fields are the normalized ones multiplied by the wave factors of all steps between $a_q$ and $a_0$. By \eqref{eq:current-factor} the product behaves like $\beta_q^{-1}$, up to a factor that converges, and $\beta_q\sim\frac3{\pi^2}\log\frac1{a_q}$. The proof of the limit and of $\mathfrak b>0$ is in the \repo{n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md}{proof of the logarithm}, Theorems 2 and 4, for steps with a constant ratio. The bilinears obtained with the two ways of integration \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md}{have the same correlations}.
 
-(b) We compare a sector with the average. Let $X_q$ be a product of two of the normalized fields, smeared at the scale $a_q$ in $x_0>0$. Its value in the sector is $\om_\lambda(X_q)=(\mathsf E[X_q])_\lambda$, where $\mathsf E$ projects to the translation-invariant vectors. For every $T>0$
+(b) We compare a sector with the average. Let $X_q$ be a product of two of the normalized fields, smeared at the scale $a_q$ in $x_0>0$. Its value in the sector is $\om_v(X_q)=(\mathsf E[X_q])_v$, where $\mathsf E$ projects to the translation-invariant vectors. For every $T>0$
 \begin{equation}\label{eq:algebra-variance}
- \int\abs{\om_\lambda(X_q)}^2\dd\mu=\norm{\mathsf E[X_q]}^2\le\norm{\ee^{-Ta_q\hH}[X_q]}^2 .
+ \int\abs{\om_v(X_q)}^2\dd\mu=\norm{\mathsf E[X_q]}^2\le\norm{\ee^{-Ta_q\hH}[X_q]}^2 .
 \end{equation}
-The right-hand side is a four-point function at the scale $a_q$. For $q\to\infty$ it tends to its free value, and for $T\to\infty$ this tends to $\abs{\langle X\rangle_0}^2$, the square of the free expectation value, since the free vacuum is unique. The mean of $\om_\lambda(X_q)$ tends to $\langle X\rangle_0$. So the variance over the sectors tends to zero. Along a subsequence the values converge for almost every $\lambda$, for a countable dense set of test functions. Multiplying with the factors in (a), which do not depend on $\lambda$, we get \eqref{eq:algebra-log} for $\om_\lambda$ along $r_j=a_{q_j}$. By Theorem~\ref{thm:sectors} $\om_\lambda^{\rm c}(\varphi(x)\bar\varphi(0))$ is a function $G(\abs x)$. By reflection positivity it is a matrix element of $\ee^{-\abs x\hH}$, so it decreases. The decreasing functions $s\mapsto r_j^6(\log\frac1{r_j})^2G(r_js)$ converge to $\mathfrak bs^{-6}$ when integrated with test functions, and the limit is continuous. So they converge at each $s$. If $G(r)\sim cr^{-d}$, then $r^{6-d}(\log\frac1r)^2$ would have a finite nonzero limit along $r_j$, which is impossible for every $d$.
+The right-hand side is a four-point function at the scale $a_q$. For $q\to\infty$ it tends to its free value, and for $T\to\infty$ this tends to $\abs{\langle X\rangle_0}^2$, the square of the free expectation value, since the free vacuum is unique. The mean of $\om_v(X_q)$ tends to $\langle X\rangle_0$. So the variance over the sectors tends to zero. Along a subsequence the values converge for almost every $v$, for a countable dense set of test functions. Multiplying with the factors in (a), which do not depend on $v$, we get \eqref{eq:algebra-log} for $\om_v$ along $r_j=a_{q_j}$. By Theorem~\ref{thm:sectors} $\om_v^{\rm c}(\varphi(x)\bar\varphi(0))$ is a function $G(\abs x)$. By reflection positivity it is a matrix element of $\ee^{-\abs x\hH}$, so it decreases. The decreasing functions $s\mapsto r_j^6(\log\frac1{r_j})^2G(r_js)$ converge to $\mathfrak bs^{-6}$ when integrated with test functions, and the limit is continuous. So they converge at each $s$. If $G(r)\sim cr^{-d}$, then $r^{6-d}(\log\frac1r)^2$ would have a finite nonzero limit along $r_j$, which is impossible for every $d$.
 
 (c) Let $\psi$ be a Gaussian adjoint Majorana field with $\langle\psi^A_\alpha(x)\psi^B_\beta(0)\rangle=\delta^{AB}S_{\alpha\beta}(x)$. Its bilinears without derivatives are $X_\Gamma=\frac12\Gamma^{\alpha\beta}\psi^A_\alpha\psi_\beta^A$ with antisymmetric $\Gamma$, a six-dimensional space, and $\langle X_\Gamma(x)X_{\Gamma'}(0)\rangle^{\rm c}$ is a constant times $\Gamma^{\alpha\beta}(S\Gamma'S^T)_{\alpha\beta}$. Since $\Pf(S\Gamma'S^T)=\det S\,\Pf\Gamma'$, the $6\times6$ matrix $W(x)$ of the two-point functions in a basis $\Gamma_i$ satisfies
 \begin{equation}\label{eq:algebra-pfaffian}
@@ -177,4 +177,4 @@ Suppose that \eqref{eq:algebra-pfaffian} holds with some $K$. Multiply it by $r^
 \end{equation*}
 \end{proof}
 
-Each part excludes something different. A free theory, with any mass, is excluded by (b), since the bilinears of free fields behave like $\abs x^{-6}$. A scale-invariant theory in which $\varphi$ has a dimension is excluded in the same way. Part (c) excludes that a Gaussian field with an unusual two-point function imitates the logarithm. Part (d) says that the composite fields $F\lambda$ are not themselves Gaussian. All of this uses only short distances. The spectrum of $\hH$ in a sector, in particular whether there is a gap above the vacuum, is a different question.
+By (b) the theory is neither free, with any mass, nor scale invariant. By (c) and (d) this remains true if one admits Gaussian fields with other two-point functions, for the gluino or for the composite fields $F\lambda$. The proof uses only short distances and gives no information on the spectrum of $\hH$ above the vacuum.

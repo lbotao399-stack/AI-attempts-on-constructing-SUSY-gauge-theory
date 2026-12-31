@@ -37,8 +37,6 @@ proves one of them changes the entry in the same pull request.
 | Statement | Where it is stated | Status |
 |---|---|---|
 | Classical action below the first level: covariant quadratic form plus local terms of third and higher order, with bounds uniform in the number of steps | [rough fields](gauge/rough.md), (J′); [loop](gauge/loop.md), (J) and (C′); [expansion](gauge/expansion.md), (A); [filled states](matter/filled-states.md), (G2) | trivial at the first level; for lower levels no proof is in the repository |
-| Gluino kernels in a field with small plaquettes, in the form used by the cluster expansion | [expansion](gauge/expansion.md), (G) | kernel bounds in [filled states](matter/filled-states.md), Theorem 5.7, and in the notes cited at (G); the two formulations have not been compared line by line |
-| Free gluino filter: analyticity and constants uniform in the level | [filled states](matter/filled-states.md), (F1)–(F3) | quoted from the note `overlap_schedule_bands_dec26.md` |
 | A history with constant index and the growing one, started from the same bare coupling, stay together | notes `overlap_schedule_common_dec26.md` and `overlap_schedule_ratio_dec26.md` | proved in these notes, not rewritten in `proofs/`. Needed only for results on fields of dimension at most 9/2 that a note proves at constant index and `overlap_schedule_older_fields_dec26.md` carries over. The lower bound of the partition function does not need it: [limits](matter/limits.md), Section 3, proves it directly on the growing schedule |
 
 None of these is taken from the November 2026 manuscripts.
@@ -50,5 +48,3 @@ agents; a second Claude agent that reads a proof is not an independent review.
 
 The steps with a finished Lean proof are listed in [`paper/STATUS.md`](../paper/STATUS.md). The Lean proof uses its own lattice weight
 and block map. It is not a formalization of the text in `proofs/`, and it does not prove the statements assumed above.
-`formal/overlay/Paper/FilledPfaffian.lean` proves that the scalar product of two filled states used in the Lean proof is the
-ratio of Pfaffians in the definition of the theory.
