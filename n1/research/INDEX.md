@@ -1048,6 +1048,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`referee_source_errata_20261230`](referee_source_errata_20261230) | 23 | Erratum: packet128/129 original column transport is averaged, not per child |  |
 | [`target_actual_board_20261231`](target_actual_board_20261231) | 11 | Step 16. Exact torus shift/reflection covariance, actual-board carrier, and centered-grid atlas bridge |  |
 | [`target_cell_bounds_20261231`](target_cell_bounds_20261231) | 55 | Step 16. Chessboard cell bounds, mesh placement, and selected cutoff bounds |  |
+| [`target_exact_clauses_20261231`](target_exact_clauses_20261231) | 9 | Step 16. Exact Step 13(b) parameter schedules, countable label spans, and continuum derivative law |  |
 | [`target_product_atlas_20261231`](target_product_atlas_20261231) | 34 | Step 16. Countable product-table identification and compactly supported limit distributions |  |
 | [`target_product_periods_20261231`](target_product_periods_20261231) | 57 | Step 16. Shared cutoff depths and compensated marked limits across periods |  |
 | [`target_product_readings_20261231`](target_product_readings_20261231) | 68 | Step 16. From ordered products to joint tests |  |
