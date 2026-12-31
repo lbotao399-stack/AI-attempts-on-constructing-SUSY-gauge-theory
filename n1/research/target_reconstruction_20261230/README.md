@@ -35,7 +35,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ConvergesFromCutoffs`, `RootFromOneLattice` (`Statements/OneLattice.lean`) | the convergence in `LatticeLimit` follows from the limits of smeared words on the lattice of `Paper.Target`; `Paper.SuperYangMills` follows from inputs with one lattice | 14–16 | `TargetReconstruction/OneLattice.lean` |
 | `SectionFixing`, `FieldsFromRaw` (`Statements/LabelSection.lean`) | one choice of raw labels keeps the target fields exact at each cutoff and respects the right angles and the reflection at each period; the raw fields (`RawFields`) are an input | 14, 17, 18 | `TargetReconstruction/LabelSection/Compose.lean` |
 | `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
-| `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | statement only; the composition `rootFromBounds_of` is proved in the same file |
+| `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | `TargetReconstruction/LimitsFromBounds.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -403,6 +403,19 @@ To compile: `compile.py` with the module names `TargetReconstruction.LabelSectio
 
 ## `LimitsFromBounds`: no input asks for a limit
 
-`OneLatticeInputs` and `RawFields` contain two convergences: of the words at a fixed period when the cutoff is removed, and of the limits when the period grows. `LimitsFromBounds` says that both hold along subsequences if the words at each fixed period are bounded in the cutoff and the limits satisfy the clauses `rotation`, `reflection` and `many`. One sequence of cutoffs serves all periods. The statement is closed; it is not proved yet.
+`OneLatticeInputs` and `RawFields` contain two convergences: of the words at a fixed period when the cutoff is removed, and of the limits when the period grows. `LimitsFromBounds` says that both hold along subsequences if the words at each fixed period are bounded in the cutoff and the limits satisfy the clauses `rotation`, `reflection` and `many`. One sequence of cutoffs serves all periods. The statement is closed and proved.
 
-`BoundInputs` therefore asks for bounds only, and asks for the laws of whatever limits the subsequences give. Its clauses are unproved inputs. `rootFromBounds_of` derives `RootFromBounds` from `LimitsFromBounds`, `FieldsFromRaw` and `RootFromOneLattice`; the last two are proved. #2321 and #2358 treat the same steps for the correlations of the target fields alone.
+`BoundInputs` therefore asks for bounds only, and asks for the laws of whatever limits the subsequences give. Its clauses are unproved inputs, so `RootFromBounds` is conditional. It follows from `LimitsFromBounds`, `FieldsFromRaw` and `RootFromOneLattice`. #2321 and #2358 treat the same steps for the correlations of the target fields alone.
+
+The proof is in `Bounds/`; `Nodes.lean` has the six statements and `Compose.lean` puts them together.
+
+1. *One subsequence* (`Diagonal*`). Values that are linear and continuous in each test function and bounded for each word have one bound by seminorms (Baire). So convergence on a countable dense set of words is enough, and a diagonal sequence gives it.
+2. *Supports* (`Support`). Countably many systems of supports are enough, and supports that are disjoint in space are separate on every large torus.
+3. *Finite cutoff* (`Array`). The values of a word are linear in each entry and continuous in each test function.
+4. *Labels* (`Enlarge*`). The raw labels carry only the right angles. They are the image of labels on which the whole spin group acts, and the correlations are pulled back to these.
+5. *Laws* (`Laws`). The pulled back limits satisfy `PeriodicLaws`. The clauses `rotation`, `reflection` and `many` are hypotheses; the others hold at each cutoff.
+6. *Bound at the periods* (`Wall`). The chessboard estimate bounds words whose fields lie inside cells. Any fields with disjoint supports are cut into small pieces, and the grid is moved so that no piece meets a wall.
+
+No step uses the cone, rotations in infinite volume or a value of the vacuum energy.
+
+To compile: `compile.py` with the module name `TargetReconstruction.LimitsFromBounds` after `OUT`.
