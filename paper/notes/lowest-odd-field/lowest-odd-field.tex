@@ -1,0 +1,73 @@
+\section*{The lowest odd fields and the selected column}
+Write $w$ for physical dimension, so that $[F]=2$ and $[\lambda]=3/2$.
+The first odd invariant polynomials occur at $w=7/2$. Their basis is
+\[
+ O_{\rho\sigma,\alpha}=\sum_{c=1}^3 F^c_{\rho\sigma}\lambda^c_\alpha,
+ \quad \rho<\sigma,\quad \alpha=1,\ldots,4 .
+\]
+Indeed, below dimension $7/2$ an odd monomial has only one gluino (possibly differentiated) and hence
+carries a single adjoint color vector. The three actual half-turns in
+$SU(2)$ have adjoint matrices
+$\mathrm{diag}(1,-1,-1)$ and its cyclic permutations; their sum with
+the identity annihilates such a vector. At dimension $7/2$ the only
+remaining odd invariant monomial has one curvature and one gluino.
+The same half-turns remove the unequal-color pairs, and a cyclic
+color rotation forces the three equal-color coefficients to agree.
+The curvature is antisymmetric and is bosonic, so these give the 24
+displayed classes.
+To check independence, fix a sorted plane $(\rho,\sigma)$ and a spin
+component $\alpha$, put
+\[
+ A_\mu(x)=\tfrac12(x_\rho\delta_{\mu\sigma}
+ -x_\sigma\delta_{\mu\rho})T_1,\qquad
+ \lambda_\beta=\delta_{\alpha\beta}T_1\vartheta ,
+\]
+where $\vartheta$ is one nonzero Grassmann generator. This radial
+potential has precisely the prescribed constant unit curvature in the
+chosen color, and the spinor is constant. Evaluation on these 24 smooth
+configurations separates the coefficients. This proves independence before imposing equations of motion.
+
+\paragraph{The normalized local column.}
+Let $D_s(v)$ denote the prepared local stencil at level $s$ normalized
+by its reading $P_{7/2}D_s(v)=v$. With the fitted unmarked trajectory
+held fixed, the actual one-mark linear transformation $T_s$ gives
+\[
+ B_s(v)=L_{s+1}^{-4}\sum_{u\to o}T_s D_{s+1}^{u}(v),\qquad
+ M_s=P_{7/2}B_s,\qquad D_s(v)=B_s(M_s^{-1}v).
+\]
+Here the sum is over the actual children of the root, rather than a
+per-child equality of columns. The absence of lower odd readings
+is what makes this a single $24\times24$ block. At a fixed reference
+level $r$, the selected microscopic coefficients at physical fine
+depth $N$ are
+\[
+ Z_{N,r}v=(a_N/a_r)^{7/2}\frac{t_rh_r}{t_Nh_N}
+             M_{N-1}^{-1}\cdots M_r^{-1}v .
+\]
+The renormalization polynomial multiplies the raw curvature--spinor
+basis by $Z_{N,r}$. The physical smearing already contains
+$a_N^{4-7/2}=a_N^{1/2}$; this factor must not be inserted again in
+$Z_{N,r}$. In the raw free algebra it is convenient to represent the
+basis by $\frac12(F\lambda+\lambda F)$, because reflection reverses
+word order. Both orders have identical physical and classical values,
+as the curvature factor is scalar.
+
+For the selected compatible assembly into the full dimension filtration,
+no lower map changes their value: the lower space through dimension
+three is even, and the parity-commuting gluing projection annihilates
+these lowest odd fields there. This is an exact statement about their
+finite-regulator coefficients, not merely a statement in the continuum
+quotient.
+
+\paragraph{Ordered physical insertions.}
+For separated lowest odd insertions each mark contains precisely one
+microscopic fermion row. The auxiliary local charge contact is
+site-diagonal, so no contact links distinct mark supports. The marked
+initial word is exactly its original field-order Berezin word. In the
+occupied representation it is equivalently the ordered product of
+these rows between the original plus bra and occupied ket, with the
+usual fixed source-to-field phase. Thus the marked RG calculation acts
+on the actual microscopic word, before division by the vacuum
+partition function. The connected coefficient and its signed
+principal transfer must retain the same physical history and the
+original local grouping.

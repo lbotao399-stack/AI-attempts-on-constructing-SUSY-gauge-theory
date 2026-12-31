@@ -1,0 +1,67 @@
+\section*{The old quarter-plane boost and the projected pairing}
+
+Fix the old reconstructed multiplet and its Hilbert space $\mathcal H$.
+The reflection plane is normal to $a$ and $b$ is an orthogonal
+Euclidean time direction. Let $D$ be the family of old compact disjoined
+words supported in the open quadrant $x_a,x_b>0$. Write $y_i$ for
+the vector of such a word and $y_i'$ for the vector after the positive
+quarter turn, $c=\pi/2$. The old cone and compact support estimates
+give density of the span of the $y_i$: shorten the $a$-heat by a
+common support margin and use the old-cone holomorphic tangent strip
+after translating an old half-word along $b$ into the quadrant.
+
+For each broad old half-word, take the connected interval of angles
+around zero for which every support stays in the open $a$-half-space.
+Euclidean rotation preserves disjointness of the supports. The actual old
+two-word Gram matrix depends on the sum of the two rotation angles:
+reflection reverses one angle and simultaneous Euclidean covariance
+moves it to the other slot. The compact seminorm estimate gives smooth
+dependence on these angles. The local-group construction therefore
+supplies a unitary real flow $U(t)$ whose orbit
+\[
+ z\longmapsto U(\operatorname{Re}z)\,y_i(\operatorname{Im}z)
+\]
+is holomorphic for the allowed imaginary angles. For a quadrant word,
+compactness gives an open strip containing $0\leq\operatorname{Im}z\leq
+c$. This use of the broad carrier allows the time order of disjoint
+supports to change under the turn.
+
+\paragraph{Density of two rotated families.}
+Let $x$ be perpendicular to all $y'_i+i y_i$ (respectively
+$y'_i-i y_i$). Put $f_i(z)=(x,U(\operatorname{Re}z)y_i(\operatorname{Im}z))$,
+with the scalar product linear in the second argument. Rotating an
+initial quadrant word by a small real angle preserves that quadrant.
+The perpendicularity identity on these rotated words gives
+\[
+ f_i(z+ic)=\lambda f_i(z),\qquad \lambda=\mp i,
+\]
+first on a small imaginary interval, and then on the entire overlap of
+the two strips by holomorphy. Translating the strip vertically and
+multiplying by the corresponding powers of $\lambda$ defines one
+entire function. It is bounded: the real flow is unitary and the
+imaginary-angle vectors have bounded norm on a compact fundamental
+strip. Liouville's theorem makes it constant, and $\lambda\ne1$ makes it
+zero. At $z=0$ this gives $(x,y_i)=0$ for every $i$, so $x=0$.
+Thus both families
+\[
+ X_i=y'_i+i y_i,\qquad Z_i=y'_i-i y_i
+\]
+have dense spans.
+
+\paragraph{The mixed projected pairing.}
+Old reflected covariance gives $(y_i,y'_j)=(y'_i,y_j)$, hence the
+two dense families $X_i$ and $Z_i$ have equal Gram matrices. Their
+identification extends to a unitary $C$ with $CX_i=Z_i$.
+
+For a pair $(u,v)$ of projected higher-field vectors, the actual
+one-old-side identity reads $(u,y'_i)=(v,y_i)$.
+Expansion gives $(v+i u,X_i)=(v-i u,Z_i)$. Density then yields
+$C(v+i u)=v-i u$. Applying the same argument to the second mixed
+pair $(s,t)$ and preserving their scalar product gives
+\[
+ (v+i u,t+i s)=(v-i u,t-i s)
+ \quad\Longrightarrow\quad (u,t)=(v,s).
+\]
+The two one-old-side identities are precisely the hypotheses needed
+for direction independence of the projected higher-field correlation.
+Only old-field rotations enter the argument.

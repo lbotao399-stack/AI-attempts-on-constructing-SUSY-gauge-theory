@@ -1,0 +1,7 @@
+{"upstream": "c25fd49037bce98f862e50c99f9f8599f0945bc67d3247916c483e14bf136632", "result": "2df7e1c1f1d9fad3b216e274fe73cd3c3398cf520fd4abd2b62961401dd16bd1", "edits": [[24, 60, 64, "Species"],
+ [26, 19, 23, "Species"],
+ [48, 6, 6, "(k:SU.Slot)"],
+ [48, 51, 58, "halfTurn k"],
+ [53, 71, 72, "k"],
+ [53, 110, 110, "("],
+ [53, 111, 111, " k)"]]}

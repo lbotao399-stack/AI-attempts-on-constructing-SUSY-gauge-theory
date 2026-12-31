@@ -1,0 +1,35 @@
+% Insertion in the reference repair / physical support description.
+\paragraph{Determining support of the repaired coefficients.}
+Write $C(e)$ for the cell owning a stored link $e$ and
+$\overline C$ for its finite bond closure. The geometric construction
+gives $\overline{C(e)}\subseteq\overline C$ whenever
+$e\in\overline C$. For a fixed instruction record, the retention test of
+$C$ depends only on the original links in $\overline C$. At each repair
+pass, the first admissible frame is selected by testing the lower-owner
+boundary links in that same closure. Induction over the five dimension
+passes shows that two inputs agreeing on $\overline C$ give identical
+retention tests, candidate outcomes and selected boundary frames for
+$C$ and its lower owners. In particular the repaired value at $e$
+depends only on $\overline{C(e)}$. When site frames are included, both
+endpoints of every queried link are read.
+
+The instruction record itself is local: acceptance of a center and
+choice of its radius recurse through strictly lower colors, and the
+finite sequence of face cuts uses meeting parent cubes. The resulting
+determination radius is fixed before the period. This also determines
+the orientation and ordered finite net of each queried cell. For a
+component-selected instruction, the choice of the record has a
+different support: if $D$ is the actual component of marks, one reads
+its whole adjacency halo, including unmarked sites. Agreement of
+these tests fixes $D$, since a path leaving $D$ would have to cross
+an unmarked halo site. The minimum-priority tag is then read on $D$.
+
+Consequently a transported coefficient is assigned the union of the
+actual route's repaired-link queries, their site frames and instruction
+reads, with the complete marked component and negative tests when
+applicable. For a grouped holonomy difference, the two routes both
+belong to the same determining support; plaquettes used only to bound
+the difference do not add numerical field reads. At larger cover scale
+$b$, a fixed-radius enlargement of a route of length $d$ costs
+$O(1+d/b)$ balls. This is the support counted in the connected
+coefficient estimate.

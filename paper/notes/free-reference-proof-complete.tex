@@ -1,0 +1,232 @@
+\subsection*{The Gaussian comparison functional}
+
+We use the old Euclidean spinor frame, with time coordinate $x_4$,
+$C_o=\operatorname{diag}(-\epsilon,\epsilon)$ and
+$\gamma_\mu^T=-C_o\gamma_\mu C_o^{-1}$. All colour contractions are
+$\delta^{ab}$. The ordinary covariances are obtained by differentiation
+from
+\[
+ K_A(x)=\frac1{\pi^2|x|^2},\qquad
+ K_X(x)=-\frac{\gamma^\mu x_\mu C_o^{-1}}{\pi^2|x|^4}.
+\]
+For the curvature use the double curl of $\delta_{\mu\nu}K_A$.
+For a radial polynomial $P$ let $EP$ denote its full ordinary-jet
+expansion, including the nonlinear terms in the covariant derivatives.
+For distinct insertion points define $G$ by evaluating the polynomials
+$EP_i$ with only inter-insertion Wick pairs, with the ordered fermionic
+sign. The Schwinger functional $S$ is its integral on compact strictly
+time-ordered profiles.
+
+\paragraph{Ordinary-jet relations.}
+Fix an external letter, including any of its derivatives, and a
+nonzero separation. A column of the free curvature kernel is the curl
+of
+\[
+ A_\sigma=-(\delta_{\sigma\upsilon}\partial_\tau
+             -\delta_{\sigma\tau}\partial_\upsilon)K_A.
+\]
+This potential is harmonic and divergence free. A spinor column is
+$\frac12\gamma\cdot\partial K_A C_o^{-1}$; it solves the Dirac equation.
+The same conclusions hold after taking any ordinary derivatives of
+these columns. Taylor expansion about the fixed separation yields
+finite ordinary curvature and spinor jets of the free equations.
+For a homogeneous curvature Taylor term $B$ of degree $r$, the radial
+potential
+\[
+             A_\sigma(y)=\frac{y^\rho B_{\rho\sigma}(y)}{r+2}
+\]
+has curl $B$, by the Bianchi identity and Euler's identity. Real and
+imaginary parts give the corresponding real smooth tests, with a
+Grassmann coordinate for each odd test. Thus pairing with the fixed
+external letter descends to the ordinary free Weyl packet of the
+variable letter. This proves descent already at arbitrary nonzero
+Euclidean separation.
+
+Now fix all polynomial slots except one. Classify pairings by the
+external letters paired to this slot and by a pairing of their
+complement. In each class the even pairings form a permanent and the
+odd pairings a determinant. Equivalently, their sum is the coefficient
+of the product of distinct marked variables in the corresponding
+evaluation of the superpolynomial. A zero symbol has every such
+coefficient zero. The radial kernel relation therefore implies
+well-defined point functions on classical labels. Translation and
+rotation act on the explicit covariance tensors and on the polynomial
+labels; differentiation of a slot acts by the Leibniz rule on its
+constituents. The point functions are smooth off the diagonals.
+
+\paragraph{Reflected shell amplitudes.}
+For $t>0$ the scalar kernel has the representation
+\[
+ \frac1{\pi^2(t^2+|\mathbf x|^2)}
+  =\int\frac{d^3p}{(2\pi)^3}\frac2\omega
+      e^{-\omega t-i\mathbf p\cdot\mathbf x},
+ \qquad \omega=|\mathbf p|.
+\]
+Indeed, in the plane transverse to $\mathbf x$ the radial integral
+is $(2\pi/t)e^{-t|q|}$ and the longitudinal integral is
+$2t/(t^2+|\mathbf x|^2)$. Put $k=(i\mathbf p,-\omega)$ and
+\[
+ \Pi_T=1-\frac{\mathbf p\mathbf p^T}{\omega^2},\qquad
+ \Pi_X=\frac12\left(1-\frac{iC_o\gamma_4
+              (\gamma\cdot\mathbf p)C_o^{-1}}{\omega}\right).
+\]
+The reflected one-particle amplitudes, for the common measure
+$d\mu(p)=d^3p/(2\pi)^3$ and the additional finite colour and polarization
+indices, are
+\[
+ u_{F_{\rho\sigma}}(p)=\sqrt{2/\omega}
+       (k_\rho\Pi_Te_\sigma-k_\sigma\Pi_Te_\rho),\qquad
+ u_{X_\alpha}(p)=\sqrt2\,\Pi_Xe_\alpha.
+\]
+Here $\Pi_Te_4=0$. The Maxwell Gram identity follows by inserting
+$\Pi_T=\delta_{\mathrm{spatial}}-pp^T/\omega^2$ into the double wedge:
+the time--time correction cancels the longitudinal correction.
+The Majorana identity uses $S_o=C_o\gamma_4$ and
+$S_o\gamma_4 C_o^{-1}=1$. The reflected shell matrix is $2\Pi_X$.
+Both projectors are Hermitian and idempotent; each has rank two.
+An ordinary derivative produces one factor $k_\mu$; the reflection
+of its conjugate contributes precisely the sign of the reflected
+coordinate. The reflected pair is therefore the one-particle
+inner product of these amplitudes. Reflection reverses both the
+insertion order and the constituent order within each insertion.
+
+\paragraph{Finite sector reconstruction.}
+For a positive-time word $W$, perform partial Wick pairings inside
+the word. For each retained leg at $(t,x)$ attach
+$u(p)e^{-\omega t+i\mathbf p\cdot x}$, including the derivative factors.
+Sum the internal pairing coefficients times the unnormalized even
+symmetrizer and odd antisymmetrizer. Call this finite-sector
+amplitude $A_W^{s,t}$ for $s$ even and $t$ odd particles.
+
+The sign of an odd pair depends on the odd endpoints between it.
+For two oriented disjoint pairs, moving the order of their removal
+changes the exponent by an even integer: a nested pair has two
+interior endpoints, and a crossing pair has one in either order.
+Thus the full pairing sign is the crossing parity. Separate any
+reflected matching into the two internal partial matchings and
+their remaining cross matching. The reversed bra and forward ket
+cross sign is the sign of the permutation of odd retained legs.
+For a permutation $\pi$, the row contribution to its exponent is the
+number of earlier rows plus the number of earlier smaller mates.
+Modulo two this is the number of earlier larger mates, the inversion
+number. The resulting Gram identity is
+\[
+ S(\Theta W,V)=\sum_{s,t\ge0}\frac1{s!t!}
+    \int\overline{A_W^{s,t}}A_V^{s,t}\,d\mu^{s+t}.
+\]
+The sum is finite for fixed words. In fact, in the double permutation
+sum of the amplitudes one permutation can be reindexed relative to
+the other, supplying one factor $s!t!$; the remaining sum is the
+same permanent or determinant as the cross matching. On any fixed
+compact ordered profile product the same-half covariances are
+bounded, and all retained legs have a common positive-time margin.
+Each open finite-sector amplitude is consequently dominated by a
+constant times
+\[
+                \prod_j(1+\omega_j)^D e^{-\delta\omega_j}
+\]
+for some fixed $D$ and $\delta>0$. Its square is integrable, including
+the massless endpoint. This justifies the displayed integrals and
+the finite reindexings. Translation of the positive-time word by $T$
+multiplies each retained leg by $e^{-T\omega}$; hence the heat norm is
+nonincreasing. As $T\to\infty$ every nonvacuum sector tends to zero
+because $\sum_j\omega_j>0$ almost everywhere. The reconstruction has
+one invariant vacuum.
+
+\paragraph{Two-sided heat bound.}
+Consider a normal-ordered monomial insertion at time $|x_4|\le
+\varepsilon/2$ between the two exterior words shifted by
+$\varepsilon$. Partition its constituents into those contracted
+to the bra and those to the ket. The odd crossing sign of this
+partition is exactly the sign for moving the former to the left of
+the latter. On the bra the deletion order is the order of the
+creators, and on the ket it is the reverse order of the annihilators.
+This is also the Laplace expansion of the retained-particle
+permanent and determinant along the selected coordinate.
+
+For a roster of $m$ even and $n$ odd selected legs use heat
+$\beta\ge\varepsilon/2$ on that side and weight
+$\prod_j \omega_j e^{\beta\omega_j}$ in Cauchy--Schwarz.
+Summing the ordered distinct particle choices, and denoting total
+energy by $E$, bounds the weighted product by $E^{m+n}e^{-\beta E}$.
+More precisely the two species factor, and
+\[
+ \sum_{\mathrm{distinct}\ i_1,\ldots,i_m}
+ \prod_{a=1}^m\omega_{i_a}
+ \le E_{\rm even}^{m},\qquad
+ \sup_{E_{\rm even}\ge0} E_{\rm even}^m e^{-\beta E_{\rm even}}
+ \le m!\,\beta^{-m},
+\]
+with the corresponding $n!\beta^{-n}$ for odd legs.
+The factorial weights of the open sectors compensate exactly the
+number of ordered choices under mode relabelling. The remaining
+factor for each removed leg is
+\[
+ I_u(\beta)=\int\frac{|u(p)|^2}{\omega}
+                                  e^{-\beta\omega}\,d\mu(p).
+\]
+For a curvature derivative of order $r$, $|u|^2\le C\omega^{2r+1}$;
+for a gluino derivative of order $r$, $|u|^2\le C\omega^{2r}$.
+The radial integrals give
+$I_F\le C_r\beta^{-(2r+3)}$ and
+$I_X\le C_r\beta^{-(2r+2)}$.
+Together with the energy weight for each deletion, the squared
+operator bound has precisely twice the engineering dimension:
+$2r+4$ for $F$ and $2r+3$ for $X$. The two deletion rosters leave a
+cross-pairing of spectator modes. Cauchy--Schwarz in this remaining
+sector and then in the finite sector sum gives the product of the
+two exterior vector norms, uniformly in their particle ranks.
+A finite sum over the insertion monomials and over their creator
+splits gives a fixed integer power of $\varepsilon^{-1}$. Smearing
+uses the Schwartz seminorm bound for the $L^1$ norm of the insertion
+profile. These are the required polynomial two-sided heat estimates.
+
+\paragraph{The free null criterion.}
+For a single normal-ordered polynomial, the reflected pair at
+$-e_4,e_4$ has the Gram identity above. It follows from the same
+matching directly, or by unit-integral compact positive profiles
+shrinking to $e_4$, whose open-amplitude squared norms converge by
+the common positive-time domination. If the point label is null,
+the resulting sum of nonnegative sector integrals is zero.
+Continuity on the open set with nonzero individual momenta gives
+vanishing of every sector there. Removing the strictly positive
+factor $e^{-\sum\omega_j}$ leaves the bare polynomial probes zero.
+
+In the spinor chart $w=\epsilon\bar z$ the momentum satisfies
+$k_4=-\|z\|^2$. It spans the positive-energy null shell and its Weyl
+spinor and curvature waves span the actual physical polarization
+rows at that momentum. For spinors this follows from $\Pi_X^T\psi=\psi$
+on the Dirac kernel. For curvature use $F=k\wedge A$ with
+$A_4=0$, $\mathbf p\cdot A=0$, from Maxwell and Bianchi.
+The real-form polynomial identity in $(z,\bar z)$ shows that these
+physical reads separate the complex Weyl packets. For any finite
+letter roster their linear span contains every dual evaluation.
+Each symmetrized or antisymmetrized polynomial probe is multilinear
+in its independently chosen rows; hence every dual probe is zero.
+
+There is a direct inverse to this polarization test. At any smooth
+free jet, take all even rows equal to its curvature evaluation and
+the odd rows to its Grassmann-coordinate evaluations. Symmetrizing
+identical even rows multiplies the original scalar monomial by $s!$.
+For the odd part, sum the alternating coordinate probe against the
+ordered exterior basis element. Under a permutation of the
+coordinates the exterior basis acquires the same sign as the
+alternating probe; the product of signs is $+1$. The sum therefore
+equals $t!$ times the original exterior product. In bidegree $(s,t)$,
+division by $s!t!$ recovers the actual normal polynomial evaluation.
+Every finite bidegree is zero. Radial expansion identifies this
+ordinary evaluation with the original local free label, establishing
+the point-null criterion.
+
+For the additional dimension tests one compact positive-time
+zero-integral smearing suffices: $f(t,x)=\eta(t)\partial_{x_1}g(x)$,
+where $\eta\ge0$ is nonzero with strictly positive-time support and
+$g$ has nonzero integral. In a nonvacuum sector its scalar factor is
+\[
+   \left(\int\eta(t)e^{-Et}\,dt\right)(-iP_1)\widehat g(P),
+   \quad E=\sum_j\omega_j,\quad P=\sum_j\mathbf p_j.
+\]
+It is nonzero almost everywhere, by positivity of the Laplace
+transform and analyticity of the nonzero compact-profile Fourier
+transform. This detects the same free null labels on the centered
+finite Gram tests used in the short-distance analysis.

@@ -6,6 +6,7 @@ for review? It is separate from the route scores in `coordination/` and
 
 The main article is [`main.pdf`](main.pdf) (source [`main.tex`](main.tex)); extended derivations are in [`details.pdf`](details.pdf) (source [`details.tex`](details.tex)).
 The current value is in [`STATUS.md`](STATUS.md), written by `score.py`.
+The [source map](SOURCE-MAP.md) locates the original and target-regulator proof sources for each group of steps.
 For an independent reader check, give the reviewer only the exact main PDF and [`blind-questions.txt`](blind-questions.txt); the answer key remains separate in `questions.json`.
 
 For the finite Ward identity, the common mixing test, and a second-checker

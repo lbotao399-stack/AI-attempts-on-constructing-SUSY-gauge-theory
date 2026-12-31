@@ -1,0 +1,106 @@
+\subsection*{The free polynomial reference in covariant coordinates}
+Let $\mathcal A$ be the algebra of finite polynomials in coloured curvature
+and gluino jets, with factor order retained before imposing the relations of
+smooth fields. The filtration is the engineering half-weight:
+$w(F)=4$, $w(\lambda)=3$, and $w(\partial)=2$. Write $\mathcal I$ for the
+kernel of evaluation on unrestricted smooth fields and $\mathcal I_{\rm lin}$
+for the kernel of evaluation on ordinary jets of $B=dA$ and $X=\lambda$.
+Neither ideal imposes a field equation.
+
+\paragraph{Radial coordinates.}
+At the observation point take $x^\mu A_\mu=0$. For a derivative list $I$
+of length $m$ the potential is recovered from the closed curvature jets by
+\[
+ A_\mu(I)=\frac1{m+1}\sum_{j=1}^{m}
+ B_{i_j\mu}(I\setminus i_j).
+\]
+Here the sum is over positions, including repetitions. This identity follows
+by differentiating $x\cdot A=0$ in the $m+1$ directions $(I,\mu)$ at the
+origin and using $B_{\nu\mu}=\partial_\nu A_\mu-\partial_\mu A_\nu$.
+Substitute $F=B+A\times A$ and $D_\mu=\partial_\mu+A_\mu\times$ in every
+covariant jet, with the Leibniz rule at each derivative. Denote the resulting
+polynomial substitution by $E$.
+
+\begin{proposition}[Filtered radial change of coordinates]
+The map $E:\mathcal A\to\mathcal A$ is a weight-preserving algebra
+automorphism. It commutes with the constant adjoint colour action and maps
+$\mathcal I$ onto $\mathcal I_{\rm lin}$.
+\end{proposition}
+\begin{proof}
+The one-factor part of $E$ is the identity and each of its other terms
+increases the number of factors, without changing the half-weight. On
+weight $\le n$, every monomial contains at most $\lfloor n/3\rfloor$ factors.
+Hence $N=1-E$ is nilpotent on this finite filtered piece, and
+\[
+ E^{-1}=\sum_{j=0}^{\lfloor n/3\rfloor}N^j.
+\]
+These inverses agree on overlapping pieces. The adjoint action preserves
+$\times$ (equivalently, it preserves the Lie bracket), so it commutes with
+$E$ and its inverse.
+
+Every finite smooth jet of $(A,X)$ admits a radial representative preserving
+its covariant jets at the origin: successively apply gauge transformations
+$\exp\varphi_{m+1}$, with $\varphi_{m+1}$ homogeneous of degree $m+1$ and chosen
+to cancel the degree-$m+1$ part of $x\cdot A$. At that degree the change is
+$-(m+1)\varphi_{m+1}$; all commutator corrections have higher degree.
+The transformation equals the identity at the origin. Conversely, every
+ordinary jet of $B=dA$ admits an abelian radial potential, leaving the
+ordinary $X$ jet unchanged. Finite Taylor jets are realized by smooth
+fields with a cutoff equal to one near the origin. Evaluation in radial
+coordinates is exactly the substitution $E$, which proves the ideal equality.
+\end{proof}
+The ordinary derivative $\delta_\mu$ increases half-weight by two and preserves
+$\mathcal I_{\rm lin}$: translate the two unrestricted smooth fields before
+evaluation and differentiate. The derivative in covariant polynomial
+coordinates is therefore $E^{-1}\delta_\mu E$ on $\mathcal A/\mathcal I$.
+
+\paragraph{Free equations and Weyl symbols.}
+For the free reference impose the linear Maxwell and Dirac equations in
+radial gauge. In the old Euclidean spin frame put
+$\epsilon=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ and
+$D(p)=\gamma^\mu p_\mu$. The linear derivative coordinate $K(p)$ is defined
+by
+\[
+ D(p)=\begin{pmatrix}0&-2K(p)\epsilon\\2K(p)^T\epsilon&0\end{pmatrix},
+ \qquad K(k(z,w))=zw^T .
+\]
+Here $k(z,w)$ is the Weyl symbol of the derivative. Both identities hold as
+polynomial identities; $p\mapsto K(p)$ is invertible. In the native curvature
+basis the two symmetric spinors $L$ and $R$ have components
+\[
+\begin{aligned}
+ B_{01}&=-2i(L_{01}+R_{01}), & B_{02}&=L_{00}+L_{11}+R_{00}+R_{11},\\
+ B_{03}&=-i(L_{00}-L_{11}-R_{00}+R_{11}), & B_{12}&=i(L_{00}-L_{11}+R_{00}-R_{11}),\\
+ B_{13}&=L_{00}+L_{11}-R_{00}-R_{11}, & B_{23}&=2i(L_{01}-R_{01}).
+\end{aligned}
+\]
+The eight Maxwell--Bianchi rows are equivalent by a constant invertible
+matrix to the eight entries of $K^T\epsilon L$ and $-K\epsilon R$;
+this is an identity for arbitrary $p,L,R$, before restriction to the null
+cone. The Dirac rows are the two corresponding Weyl divergences.
+
+Let $\nabla_{\alpha\dot\alpha}=K_{\alpha\dot\alpha}(\partial)$.
+For a left field with $s=1$ (gluino) or $s=2$ (curvature), its order-$r$ jet
+is a tensor with $r$ derivative pairs and $s$ undotted field indices.
+The differentiated divergence equation says that contraction with $\epsilon$
+of a derivative undotted index and a field index vanishes. In dimension two
+this is precisely symmetry under their transposition. These transpositions
+and the field symmetry generate full symmetry of the $r+s$ undotted slots.
+Commutativity of derivative pairs then gives separately full symmetry of the
+$r$ dotted slots. The right field gives the mirror bidegree. Thus every free
+jet is an evaluation of a symmetric Weyl polynomial of bidegree
+$(r+s,r)$ or $(r,r+s)$.
+
+More explicitly, a jet prescribes a linear functional on the corresponding
+monomials
+\[z_{\alpha_1}\cdots z_{\alpha_{r+s}}
+ w_{\dot\alpha_1}\cdots w_{\dot\alpha_r}\]
+by their symmetric tensor components, without factorials. Colour and each coefficient of the
+Grassmann field are independent. These functionals reproduce the original
+ordinary jets by the invertible derivative and curvature coordinate maps.
+Conversely, pure powers span each symmetric tensor space and are realized
+by homogeneous solutions. It follows that the ordinary free polynomial
+kernel is the kernel of the Weyl-symbol map. In covariant coordinates this
+map must be composed with $E$: its kernel is exactly the space of
+classical labels vanishing on the free radial solutions. In particular,
+commutator terms at higher weight are retained in the Wick reference.

@@ -1,0 +1,116 @@
+\subsection*{Gaussian reference and its vacuum test}
+Write $C_o=\operatorname{diag}(-\epsilon,\epsilon)$ in the old spinor frame.
+The ordinary letters have the free covariances obtained by differentiating
+\[
+ K_A(x)=\frac{1}{\pi^2|x|^2},\qquad
+ K_X(x)=-\frac{\gamma^\mu x_\mu C_o^{-1}}{\pi^2|x|^4}.
+\]
+The curvature covariance is the double curl of $\delta_{\mu\nu}K_A$;
+colour is paired by $\delta^{ab}$. At distinct insertion points evaluate
+each label by its radial polynomial $E P$ and use ordinary normal-Wick
+ordering: pair only letters belonging to different insertions, with the
+fermionic sign of the ordered pairing. Let $G$ denote the resulting point
+functional; the Schwinger functional $S$ is its integral on compact strictly
+ordered time supports.
+
+\paragraph{Descent to the polynomial labels.}
+A linear relation among the ordinary Weyl packets annihilates every
+physical free mode. Consequently, at distinct points, the covariance with
+a fixed external letter is a linear functional of the packet of the other
+letter. This follows first for a pure time separation from the mass-shell
+representation below, and in general by a compact rotation. To check
+polynomial descent, fix the words in every slot but one. Partition the
+pairings according to the set of external letters paired with that slot
+and a pairing of its complement. Within each part, the even pairings form
+a permanent and the odd pairings a determinant; the remaining sign is
+fixed by the chosen external pairing. Equivalently, this sum is a
+square-free coefficient of the superpolynomial symbol of the variable
+slot, evaluated on the external covariance functionals. For the commuting
+variables one may polarize a single linear functional; for the anticommuting
+variables take the coefficient of the corresponding exterior monomial.
+It vanishes when the symbol vanishes. Thus $G$ is well defined on the
+classical label quotient by the radial kernel identity. There is no
+constant term in the label space, and the one-point function is zero.
+
+\paragraph{Positive-time amplitudes.}
+With $\omega=|\mathbf p|>0$, the scalar kernel is
+\[
+ \frac{1}{\pi^2(t^2+|\mathbf x|^2)}
+ =\int\frac{d^3p}{(2\pi)^3}\,\frac{2}{\omega}
+ e^{-\omega t-i\mathbf p\cdot\mathbf x},\qquad t>0.
+\]
+For example, resolving $\mathbf p=(q,\mathbf u)$ along $\mathbf x$, the
+transverse radial integral of $e^{-t\sqrt{q^2+|\mathbf u|^2}}/
+\sqrt{q^2+|\mathbf u|^2}$ is $(2\pi/t)e^{-t|q|}$, and the remaining
+longitudinal integral is $2t/(t^2+|\mathbf x|^2)$. Set
+\[
+ k=(i\mathbf p,-\omega),\quad
+ \Pi_T=1-\frac{\mathbf p\mathbf p^T}{\omega^2},\quad
+ \Pi_S=\frac12\left(1-\frac{i C_o\gamma_4(\gamma\cdot\mathbf p)C_o^{-1}}{\omega}\right).
+\]
+The time axis is the fourth old coordinate. The reflected one-particle
+curvature and gluino amplitudes can be taken, with the common measure
+$d^3p/(2\pi)^3$, as
+\[
+ u_{F_{\rho\sigma}}=\sqrt{2/\omega}\,
+ (k_\rho\Pi_T e_\sigma-k_\sigma\Pi_T e_\rho),\qquad
+ u_{X_\alpha}=\sqrt2\,\Pi_S e_\alpha,
+\]
+where the time component of the transverse projector is zero. Both
+projectors are Hermitian of rank two, and their products reproduce the
+reflected differentiated kernels. The spinor reflection is $C_o\gamma_4$;
+it reverses an ordered word and its constituent order. The adjoint kernel
+identity and the usual odd exchange sign follow directly from the displayed
+$K_X$.
+
+For a finite ordered positive-time word, expand by partial Wick pairings
+between its distinct slots. The unpaired legs have amplitudes
+$u(p)e^{-\omega t+i\mathbf p\cdot x}$, with additional $k$ factors for
+ordinary derivative jets. Symmetrize the even legs and antisymmetrize the
+odd legs in each particle sector, using unnormalized permutation sums and
+the measure divided by the corresponding particle factorials. The reflected
+pairing of two words is the sum of inner products of these amplitudes.
+Indeed every full matching decomposes uniquely into the internal partial
+pairings of the two words and a cross permutation. The cross permutation
+sum is the permanent or determinant of the one-particle pairings; one
+factorial cancels in the double permutation sum. This proves reflection
+positivity, including all graded signs. Translating the positive-time word
+by $T$ multiplies each open leg by $e^{-T\omega}$; the norm is therefore
+nonincreasing and converges by dominated convergence to the vacuum
+component, since every nonvacuum particle sector has positive total energy
+almost everywhere.
+
+\paragraph{Heat bound.}
+For a normal-ordered insertion at time $|t|\le\varepsilon/2$ between words
+shifted by $\varepsilon$, each side has heat damping at least
+$\beta=\varepsilon/2$. Move the creation factors to the bra. For $k$ ordered
+distinct annihilation choices the sum of their energy products is at most
+$E^k$ on a particle configuration of total energy $E$; with the heat
+weights, the corresponding quadratic estimate is bounded by
+$\sup_{E\ge0}E^k e^{-\beta E}$. Cauchy--Schwarz with one-particle weights
+$\omega_i e^{\beta\omega_i}$ leaves one integral
+\[
+ \int\frac{|u(p)|^2}{\omega}e^{-\beta\omega}\,d^3p
+\]
+for each selected leg. A curvature derivative of order $r$ has amplitude
+$O(\omega^{r+1/2})$, a gluino derivative $O(\omega^r)$; these integrals are
+finite also at zero momentum and are bounded by fixed powers of
+$\beta^{-1}$. This yields the required polynomial heat bound after smearing
+the insertion, using a fixed Schwartz bound on its $L^1$ norm. No bound of
+particle number by energy is needed.
+
+The free functional thus admits the reconstruction with the stated energy
+bound; the dense-word heat limit shows that its invariant vacuum is unique.
+One compact positive-time, zero-integral test already detects the free
+null labels. Take $f(t,x)=\eta(t)\partial_{x_1}g(x)$ with $\eta\ge0$ nonzero
+at strictly positive times and $g$ compact smooth with nonzero integral.
+For every nonvacuum particle sector the smearing factor is
+$\left(\int\eta(t)e^{-Et}dt\right)(-iP_1)\int g(x)e^{iP\cdot x}dx$,
+where $E=\sum_j\omega_j$ and $P=\sum_j\mathbf p_j$;
+it is nonzero almost everywhere (the Laplace transform is positive and
+the analytic Fourier transform has a null zero set). Orthogonal particle
+sectors cannot cancel. In the physical spin chart $w=\epsilon\bar z$,
+$k_4=-\|z\|^2$ and $k$ spans the positive-energy shell; thus vanishing on it
+implies vanishing of the independent complex Weyl polynomial by the
+real-form identity. This is the free-null criterion used for the finite
+Gram tests on the normalized short-distance words.

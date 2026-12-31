@@ -1,6 +1,4 @@
-{"upstream": "6fd705fe08fc11a15e7797f72cfad9180d6e199a15872e7798b03fb618c1cf1e", "result": "dae8df674fa2dc247f9ce603be67620cf6729963f43a3707639f67264485aef8", "edits": [[68, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
+{"upstream": "6fd705fe08fc11a15e7797f72cfad9180d6e199a15872e7798b03fb618c1cf1e", "result": "3bec06ed1c00989ed52a15fb47cbad412bc71032395752044ec54641f7d769ea", "edits": [[1, 0, 0, "import YM.SU5.FiniteGaugeData.LocalLimit.Positivity\n"],
  [77, 9, 36, ""],
  [77, 47, 57, "exact_top"],
- [77, 58, 59, "inferInstance"],
- [85, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"],
- [101, 0, 0, "variable [YM.CF.Py.Rate.ExactTop] in\n"]]}
+ [77, 58, 59, "inferInstance"]]}

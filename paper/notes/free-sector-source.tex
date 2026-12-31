@@ -1,0 +1,118 @@
+% Source-level reader supplement: original selected common law (not altered regulator).
+\paragraph{Free comparison and vacuum sectors.}
+Write \(a_q\) for the interior-level spacings of the common schedule and
+\(x_q\) for its inverse-coupling parameter. The exact running-scale identity
+is
+\[
+ x_s-x_q=\frac{11}{3\pi^2}\log\frac{a_q}{a_s}.
+\]
+For a fixed finite filtered field space, the comparison coordinates
+\(I_q=a_r^{-4}\mathcal L_{q,r}^{-1}E_q\) are the original reference
+coordinates, including their profile-derivative terms. Their coefficients
+of field weight \(w\) and derivative order \(|\gamma|\) satisfy
+\[
+ |v_{w,\gamma}(q)|\le C P_q^C
+       a_q^{w+|\gamma|-4-\epsilon},\qquad
+ P_q=\exp((1+\log\log x_q)^3).
+\]
+Here the fixed constants absorb the reference spacing. The separated
+free-word error is \(\varepsilon_q=\exp(-(1+\log\log x_q)^4)\).
+Both \(P_q^C\varepsilon_q\) and \(P_q^C a_q^\delta\), for every fixed
+\(\delta>0\), tend to zero.
+
+The reference is the Gaussian Wick theory of three Maxwell fields and
+three Majorana color components. In the original free spinor phase the
+reflected kernel at Euclidean times \((-s,t)\) is
+\[
+ \pi^2\kappa e^{-\omega(s+t)}
+ \bigl(1+iC\gamma_4(\gamma\cdot p/\omega)C^{-1}\bigr),
+ \qquad \omega=|p|,\quad \kappa=\pi^{-2}.
+\]
+The bracket is twice an orthogonal projector of rank two. The analogous
+Maxwell kernel on curvature tests keeps exactly the two transverse
+polarizations: the source conservation equation cancels the longitudinal
+term against the reflected time component.
+
+The free null comparison uses the same field coordinates as the
+short-distance limit, including covariant-derivative commutators.
+On the independent radial jets, use the filtered map
+\(F=dA+A\wedge A,\ D=\partial+[A,\,\cdot\,]\) at the origin, evaluated
+on \(A_\mu=x^\rho B_{\rho\mu}/(r+2)\) for each closed homogeneous
+curvature jet \(B\) of degree \(r\).
+It is triangular by the number of factors. The free solution test
+keeps its full polynomial, including the terms of higher factor number.
+
+For the literal Weyl symbols indexed by \(\mu=0,1,2,3\), the old
+Euclidean time axis is \(\mu=3\). A physical positive-energy mode is
+obtained by \(w=(\bar z_1,-\bar z_0)\), not componentwise conjugation
+in the dotted basis. Its derivative momentum satisfies
+\[
+ k_3=-\|z\|^2,\qquad k_j=ip_j\ (j<3),\qquad |p|=\|z\|^2.
+\]
+The two Weyl and two curvature helicities are the nonzero on-shell
+symbols at this momentum. In every fixed free Fock component a smearing
+multiplies the polarization polynomial by the Laplace--Fourier
+transform at the total energy and momentum. Take
+\(f(t,x)=\eta(t)\partial_{x_1}g(x)\), with \(\eta\geq0\) nonzero and
+\(g\) nonzero smooth and compact in a strictly positive-time box.
+It has integral zero. The temporal Laplace transform is positive, and its
+spatial Fourier transform is nonzero almost everywhere; the exceptional
+set pulls back to a null set under the total spatial momentum map.
+Thus a zero free vector for this test has zero amplitude in every
+particle, species, helicity and color component.
+The Hopf parameterization has full support, so each polynomial vanishes
+on all dotted conjugate pairs. The invertible chart
+\((a,b)\mapsto(a+ib,a-ib)\), followed by the dotted signed permutation,
+makes this a polynomial identity. By homogeneous jet polarization
+it gives the free null relation on arbitrary solution jets.
+
+Fix finitely many positive-time profiles and normalized field
+vectors \(X_{q,i}\) of one parity. The fixed selected law admits
+the original bounded heat-slab operators, so
+\(X_{q,i}=\mathbf O_{q,i}\Omega\).
+For a central sector decomposition let
+\(G^q_\lambda(i,j)=\langle X_{q,i,\lambda},X_{q,j,\lambda}\rangle\)
+and \(Y_q=\mathbf O_{q,i}^*\mathbf O_{q,j}\Omega\).
+The two-word comparison gives \(\mathbb E G^q_\lambda(i,j)\to
+G^0(i,j)\). For each fixed \(T\geq0\) the four-word comparison gives
+\[
+ \mathbb E|G^q_\lambda(i,j)|^2
+ =\|\mathrm E Y_q\|^2
+ \leq \|e^{-Ta_qH}Y_q\|^2
+ \longrightarrow \|e^{-TH_0}Y_0\|^2.
+\]
+Taking \(T\to\infty\) uses the unique free vacuum, and proves
+\(L^2\)-convergence of every Gram entry to its free value.
+A countable diagonal subsequence gives almost-everywhere convergence
+for every chosen finite tuple. The free even bilinears
+\(X_\alpha\cdot X_\beta\) with \(\alpha\ne\beta\) and odd
+strengths \(F_{ab}\cdot X_\alpha\) give independent vectors of
+arbitrary finite rank: their two-particle amplitudes are nonzero
+on an open set of total energy and momentum, and independent
+compact profiles have independent analytic Laplace--Fourier transforms.
+Consequently both parity spaces have infinite dimension in almost
+every original sector. Combining the finite-rank Gram argument with
+the equality of free and actual null dimensions also gives
+all-field injectivity in those sectors.
+
+% Literal sources: original Schedule Short (1),(2),(8),(9);
+% Symmetry Lemma 3(a); Sectors Thm5, proof (14);
+% original Short distance Theorem3.  This is not a claim that the
+% altered doubled regulator has already been identified with this law.
+
+\paragraph{Placement in the proof.}
+This is the free-reference and sector-rank input to Steps~17--21.
+Step~17 uses the original fixed-frame rotations and analytic
+continuation; the Weyl chart fixes the frame of the reference but
+does not prove the interacting angular flux estimate.
+Step~18 supplies positivity of the actual limiting law, while the
+kernel calculation above supplies it independently for the free
+reference.
+Step~19 gives the actual reconstructed Hilbert space and its energy
+semigroup. Step~20 supplies the local fields and the heat-slab vectors,
+and the null-space comparison supplies injectivity of these fields.
+The Gram variance argument belongs to Step~21b, after decomposition
+into sectors and before the separate interaction test of Step~22.
+All these comparisons here refer to the original selected common
+law; identifying a different finite regulator with this same law is
+the Step~14 comparison, not a consequence of the free comparison.

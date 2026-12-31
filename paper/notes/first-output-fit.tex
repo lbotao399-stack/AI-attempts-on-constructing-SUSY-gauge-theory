@@ -1,0 +1,57 @@
+\paragraph{The first occupied RG output.}
+Let $L$ denote the ratio of the ordinary soft step following the fixed hard-two step. The original fine Wilson inverse coupling is $\beta$; for the central convolution cutoff, write $\zeta=\beta+2\kappa_{\mathrm{collar}}$ for the common auxiliary inverse coupling. All Gaussian, occupied and source integrals below refer to this one underlying fine gauge law with fermions on the actual two-link variables. Let $E_0$ and $K_0$ be the regular and forced arrays of the first output before moment normalization. The compound component estimates give, for fixed special $L$,
+\[
+ \|E_0\|\leq\alpha(y)
+ =C_{L,h}\bigl[g^2\operatorname{poly}(b)
+      +g^3\operatorname{poly}(b,S_y)+p\delta_{\rm in}\bigr]
+ =o(w/L),
+ \qquad \|K_0\|\leq C e^{-cS_y^2}.
+\]
+Here $g=y^{-1/2}$ and $w$ is the regular-array allowance. The order-$g^2$ contributions of the fixed unprofiled Gaussian pairings have gauge degree zero; this is why they do not carry an additional $S_y$ factor.
+
+\medskip
+\noindent\textbf{Proposition (first fitted unmarked output).}
+The actual first output admits one fitted occupied wave $z_w^*$ and one renormalized auxiliary coupling $\zeta'$. Its regular and forced arrays retain the bounds $o(w)$ and $C e^{-cS_y^2}$, respectively. The two short moment conditions and the finite wave and gauge responses vanish. The scalar of the first output is obtained by one exact extraction from the same physical integral.
+
+\emph{Proof.}
+Use the ordinary occupied wave on the output of the actual mid-grid fermion transfer. Its linear free variation is
+$D=-(1-P_M)P_+P_M$. Removing its flat scalar once and retaining the full transported stencil gives
+\[
+ \|E(z_w)-E_0-z_w D\|\leq p g|z_w| ,
+ \qquad |z_w|\leq g .
+\]
+For the all-axis antiperiodic hierarchy the original finite wave functional is
+\[
+ \mathcal W^{\chi}(E)=\frac23\operatorname{Tr}
+ \left[(T_0^\dagger\otimes1)
+     \frac{P_E(qe)-P_E(-qe)}{2q}\right],
+ \qquad e=(1,1,1,1),\quad q=\pi/n_0 .
+\]
+The fermion periods are odd multiples of $n_0$, so both momenta are physical. By the position-moment estimates and Clifford orthogonality, $\mathcal W^{\chi}(D)=-1+O(q)$, and the finite functional is bounded uniformly as $q\to0$. On a disc of radius $32 C_W\alpha(y)/h^2$, the map $z_w\mapsto z_w+\mathcal W^{\chi}(E(z_w))$ is a strict contraction after the fixed choice of $n_0$ and sufficiently large $y$. It gives $z_w^*$ with $\mathcal W^{\chi}(E(z_w^*))=0$. The original short-neighbor stencil is added on short support and subtracted on enlarged support, leaving the full Fourier polynomial unchanged. This restores the short moment without changing the finite wave condition. Its omitted mask terms are attached to the actual forced output.
+
+For the scalar reset, remove each short constant $c_i=f_i(1)$ from the positive correction logarithm. At a fixed root the gauge Hessian annihilates gradient directions, so its affine coefficient is a quadratic form in the constant curl. Evaluate it on the four oriented clovers, preserving the existing masks and attaching the omitted terms to the forced array. Their aligned coefficient $d_{\rm loc}$ satisfies
+\[
+ |d_{\rm loc}|\leq C_{L,h}(t')^{-2}\alpha(y).
+\]
+Subtracting the clover term changes the inverse coupling by $-d_{\rm loc}$. Next use the original periodic gauge plane test $\mathcal G_q$ with $q=2\pi/n_0$ and the unit-action response $\kappa_q>0$. Setting
+\[
+ d_q=-\mathcal G_q(E_1)/\kappa_q,
+ \qquad
+ \zeta'=\zeta+u_g+u_f-d_{\rm loc}+d_q
+\]
+gives the vanishing finite gauge response. The short scalar atoms are redistributed to larger support so their short affine cancellation remains exact. The total fit correction is $O(\operatorname{poly}(b)/S_y^2)=o(1/S_y)$ and increases the regular norm by at most $C_{L,h}\alpha(y)$.
+
+Finally, write $n_o$ for the output side, $E_o$ for its positive bonds and $N_{\rm nt}=(3(2L)^4+1)n_o^4$ for the non-tree fine links. The normalized soft kernel contributes once. The actual fine quotient determinant is independent of the tree tag, and the occupied scalar is the actual ordinary transfer on the intermediate lattice. Thus
+\[
+\begin{split}
+ u_{\rm out}-u_{\rm in}
+  ={}&-|E_o|\log Z_{\zeta\kappa_{\rm noise}}
+      +N_{\rm nt}\log\left[(2\pi/\zeta)^{3/2}j(0)\right] \\
+     &-\tfrac12\log\det A_{\rm flat,comp}
+      +\log\lambda_{z_w^*}(1,1)+\sum_i c_i .
+\end{split}
+\]
+The bare Wilson and cutoff constants occur in $u_{\rm in}$; the hard-fiber determinant is already part of the compound determinant. This completes the first fitted unmarked output. \qed
+
+\paragraph{Continuation.}
+The later ordinary scales start from this output state. Their modified auxiliary metric is analytic with value $I$ at zero momentum; the difference from the standard free auxiliary metric after ratio $M$ is $O(M^{-2})$ on a fixed strip. The inherited stationary graph of fermion degree $2k$ contracts by $C L^{1-2k}$, and the zero-pair-moment scalar term by $C L^{-1/2}$. These estimates and the direct fermion screening telescope apply to the modified metrics. The first block is a fixed finite prefix; the subsequent coupled fit uses one bare trajectory, with the special first running interval $11\log L/(3\pi^2)$ and ordinary intervals thereafter. Marked local fields and the comparison of the fixed and increasing-order integrations are the next estimates on this trajectory.

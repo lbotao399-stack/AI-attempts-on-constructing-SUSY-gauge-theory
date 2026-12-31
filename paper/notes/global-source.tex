@@ -1,0 +1,161 @@
+\paragraph{From local flux to global supercharges.}
+Fix the selected coupling with $e=0$ before increasing the
+ordinary schedule. The local multiplet has the separated identities
+\[
+ \{\mathrm q_\alpha,\overline{\mathrm q}_{\dot\beta}\}
+ =a t^\nu_{\alpha\dot\beta}\partial_\nu,\qquad
+ a>0,\qquad
+ \{\mathrm q_\alpha,\mathrm q_\beta\}=0
+\]
+and their mirrors, with no added scalar. Positive-time reflection reverses
+the word and gives
+$\mathrm q_\alpha(\Theta E)=(-1)^{|E|}
+ \Theta(\sum_{\dot\beta}\mathrm S_{\alpha\dot\beta}
+ \overline{\mathrm q}_{\dot\beta}E)$ in the old spin frame,
+$\mathrm S=C\gamma_4$. Smooth point functions follow without
+increasing the bare field order: use the actual fixed-roster fine-profile
+bound at scales $q_i\ge q$,
+\[
+ |\omega(\prod_i O_i(\phi_i))|
+ \le C_\epsilon a_q^{-\sum_iw_i-\epsilon}
+     L^{\sum_i(w_i-2.9+\epsilon)(q_i-q)} .
+\]
+For mollifiers differing by
+$a_p^K\sum_\nu\partial_\nu^K\zeta_{\nu,p}$, use the exact local
+translation insertion $K$ times, with disjoint nested stress shells of
+radius $a_q$. Each shell costs $a_q^{-1-\epsilon}$. The differences
+are summable for $K>|\alpha|+\sum_i(w_i-2.9+\epsilon)$,
+proving uniform separated point derivative bounds of order $\alpha$.
+
+For the reflected current norm
+$A_R(t)=R^{-3}\sum_\alpha\|[J_{4\alpha}(t/2,\phi_R)]\|^2$,
+conservation and zero vacuum number give, for $0<t\le1$,
+\[
+ 0\le A_R(t)\le C_\epsilon
+   (R^{-2/5+\epsilon}+R^{-2}t^{-2-\epsilon}) .
+\]
+Indeed the weighted current flux through a small surrounding box is
+$O(R^{-2}t^{-2-\epsilon})$; the far spatial term is even in $t$,
+has second derivative $O(R^2)$ and is bounded above by
+$CR^{-2}t^{-3-\epsilon}$. Split at $\min(t,R^{-4/5})$.
+
+For an odd word $W$ in one time plane, let $B_R(t)$ be $R^3$
+times the squared norm of its spatial average shifted by $t/2$,
+and $B'_R(t)$ its reflected counterpart. Their sum is an integral
+of $G(t,z)-G(-t,z)$, with a bounded-coincidence contribution
+$O(t^{-K})$ and smooth odd far contribution with derivatives $O(R^3)$.
+The polynomial
+\[
+ p_k(x)=x\sum_{j=0}^{k-1}\big((1-x^2)/2\big)^j
+\]
+satisfies $p_k(x)/x\ge1$ for $0\le x\le1$ and
+$p_k(e^{-u})=1/\cosh u+O(u^k)$. Its signed combination
+of heat times cancels all odd Taylor terms below $k$, giving
+$B_R+B'_R\le C_k(t^{-K}+R^3t^k)$.
+The Ward flux is the difference of the two time caps plus a smooth
+odd side integral with derivatives $O(R^2)$. Reflection
+bounds the caps by $C[A_R(B_R+B'_R)]^{1/2}$. Combine finitely
+many times to cancel odd side terms, and use
+$t=R^{-1/(5K)}$, $k\ge15K$. The flux tends to zero.
+This proves the global Ward identity for all coordinate-plane words,
+including normal derivatives.
+
+On positive-time words in a spatial hyperplane, reflection and this
+Ward identity make $Q_\alpha[E]=[\mathrm q_\alpha E]$ well defined,
+with adjoint $-\mathrm S\overline{\mathrm q}$. The algebra gives
+\[
+ 0\le\|Q_\xi\Psi\|^2+\|Q_\xi^\dagger\Psi\|^2
+ =a\langle\Psi,(H+\mathbf n\cdot\mathbf P)\Psi\rangle .
+\]
+Use invariance under $H,\mathbf P,e^{-tH}$: in each joint spectral
+measure for $(E,p)$ with $p=\mathbf n\cdot\mathbf P$, testing the two
+signs with $(E\mp p)p^j h(E)$ gives
+$\int E p^{2j+2}|h|^2\le\int E^3p^{2j}|h|^2$.
+Localizing $E$ and iterating yields $|p|\le E$ on $E>0$;
+heat localization at $E=0$ gives $p=0$. Thus these word vectors
+are in the forward cone.
+
+Induct simultaneously: cone support for all words of at most $m$
+fields gives global Ward for at most $2m+2$ fields. Order the times,
+and let $u_j$ be consecutive spatial increments along one coordinate.
+All Ward-defect derivatives vanish when $u=0$ by the plane argument.
+For each cut where one side has $\le m$ fields, the cone of that
+side gives analyticity in $u_j$ by the heat-damped spectral pairing.
+At the sole exceptional middle cut, vary that coordinate first,
+with all other increments zero: both sides are then plane words.
+Successive one-variable analytic uniqueness proves Ward for all
+increments. Applying the positive reflected algebra now gives cone
+support for $m+1$ fields. This induction needs neither joint
+analyticity in advance nor continuous rotation invariance.
+On the full dense word domain the norm bound
+$\|Q_\alpha\Psi\|^2+\|Q_\alpha^\dagger\Psi\|^2
+ \le2a\|H^{1/2}\Psi\|^2$
+gives closed charges with $D(H^{1/2})$ in their domains.
+Heat smoothing of either adjoint domain identifies closure with the
+true adjoint, and the algebra extends to $D(H)$.
+
+\paragraph{Rotations and all field weights.}
+The pointwise cone supplies analytic coordinate tubes. Complex
+rotation on a coordinate circle has available damping at least
+$\varrho e^{-|\operatorname{Im}\theta|}/\sqrt2$, where $\varrho$
+is the radius in its plane. The point bound makes each two-point
+function a finite angular harmonic sum. The actual small-cluster
+estimate against a fixed separated shell is $O(p_q a_q^{14/5})$
+for normalized lists; for two dimension-three bilinears its
+rotation defect, radially smeared at radius $r$, is therefore
+$O(r^{-16/5-\epsilon})$ in point units.
+If the nonsinglet part of the two-point function is nonzero,
+the proper signed permutation symmetry forces a highest boost
+weight $K\ge4$. Its normalized large-boost limit is a nonzero
+positive spectral measure. Null rotations and boost scaling on a
+field of boost weight $b$ give the diagonal density
+$p_+^{K+2b}\,dp_+/p_+\,d^2p_\perp\,d\sigma(m^2)$,
+so its positive Euclidean-time integral is bounded below by
+$c t^{-(K+2b+2)}$. For the bilinears $b\ge-1$, contradicting
+the preceding power bound. Their remaining descendants vanish
+by the already proven Ward identity and reflected adjoints.
+Hence two-point functions are rotationally covariant.
+
+The positive, conserved stress spectral tensor consequently
+splits into a massive part of norm $o(t^{-3})$ and a massless
+Hessian $\partial_\mu\partial_\nu\pi$ with
+$\|\partial^j\pi(t)\|\le Ct^{-1-j}$.
+There is no zero-momentum atom, since $\Theta$ is a charge
+descendant modulo derivatives. Independently the angular
+Fourier bound for a translated even word gives
+$\|(1-\mathrm E_0)[T_{ra}W]\|=O(r^{-1})$ in each coordinate
+time direction $a$. Thus its stress pairing in each cone is
+$o(r^{-4})+\partial_\mu\partial_\nu P^a$ with
+$\partial^j P^a=O(r^{-2-j})$. Cone overlaps differ by
+$\nabla(P^a-P^b)=o(r^{-3})$ by radial integration.
+The Hessian part of the radial rotation flux is a divergence;
+a partition of unity cancels common $P$, leaving $o(1)$.
+The global rotation flux is zero. Exponentiating the
+local rotation generators and continuing their symmetric
+local semigroups gives the unitary Poincar\'e representation.
+
+Finally, on the increasing scheme use the actual common
+finite comparison of the old fields through weight $9/2$;
+it preserves centered separated words and the stress multiplet.
+The tuned thin products generate the higher fields: if a
+cluster has top weight $w$, its residual norm is
+$O(p_qM_{0,q}^{-(w+1)+8\epsilon})$. The $M_{0,q}^4$ cells and
+the inverse field coefficients $M_{0,q}^{w-4+\epsilon}$
+still leave a vanishing $O(M_{0,q}^{-4/5})$.
+Local supercharge and rotation maps on arbitrary weight are
+obtained by tuning a thin current shell and a thin field
+together, with output weight $w+s$ ($s=1/2$ or $0$).
+Remove the one-field lower readings first and use induction
+for them. The joined residual costs
+\[
+ M_{0,q}^4 M_{0,q}^{s+\epsilon}M_{0,q}^{w-4+\epsilon}
+ M_{0,q}^{-(w+s+1)+5\epsilon}=M_{0,q}^{-1+7\epsilon}.
+\]
+The sum over centers preserves total weight including profile
+derivatives. A finite separating list in the null quotient
+then determines the limiting map, without assuming bounds
+on its approximating coordinates. Nested separated shells
+give the same supersymmetry algebra on all these quotients.
+This argument concerns separated, centered field products
+on the selected law; it does not identify coincident
+renormalization prescriptions.

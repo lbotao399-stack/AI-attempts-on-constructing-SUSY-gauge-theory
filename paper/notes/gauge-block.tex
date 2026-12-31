@@ -1,0 +1,58 @@
+\paragraph{Integration over the relative gauge field.}
+The two-link variables $V$ determine the coarse adjoint overlap operator exactly.
+In the relative tree gauge, the remaining free fine links have coordinates
+$U_e=\exp(A_e)U_e^{(0)}(V)$ with product Haar density $J(A)$. Thus the first gauge blocking is an ordinary finite-dimensional integral at fixed $V$. We write its Wilson part as $S(A,V)=\sum_p(1-\frac12\operatorname{Re}\operatorname{Tr}P_p)$, so that, up to the constant Wilson factor, the induced gauge density is
+\[
+ \rho_\beta(V)=\int \exp[-\beta S(A,V)]\prod_p c(P_p)J(A)\,dA.
+\]
+The overlap functional and the bilinear subtraction are spectators in this unmarked integral; fine plaquette insertions are averaged with its normalized conditional measure.
+
+\medskip
+\noindent\textbf{Proposition (weak-curvature block).}
+Fix the monotone smooth plateau cutoff with $c(P)=e^{-f(s(P))}$, where $s(P)=1-\frac12\operatorname{Re}\operatorname{Tr}P$, $f$ is convex and flat below the plateau, and $f(s)$ diverges as $(s_1-s)^{-1}$ at the cutoff boundary. For sufficiently large $\beta$ and coarse links in a fixed weak-curvature region with a uniform interior margin, the stationary relative gauge field $A_*(V)$ is interior and the Wilson Hessian is uniformly positive on the relative log-coordinate hull. Write $H_*=S_{AA}(A_*,V)$ and $\xi=A-A_*$. The following statements hold uniformly in the number of lattice sites:
+\begin{enumerate}
+\item Every fixed local moment has a normalized asymptotic expansion in powers of $\beta^{-1/2}$, with centered Gaussian leading moments after rescaling $\xi$ by $\sqrt\beta$. In particular,
+\[
+ \partial_v\log\rho_\beta
+ =\partial_v\left[-\beta S(A_*,V)-\frac12\log\det H_*+\log J(A_*)\right]
+   +O(\beta^{-1/2})
+\]
+for a bounded single coarse-link tangent $v$.
+\item If $F,G$ are local observables in weighted $H^1$, with support distance $d$, then
+\[
+ |\operatorname{Cov}_V(F,G)|\le\frac{C}{\beta}e^{-\gamma d}
+       \|dF\|_{L^2(\mu_V)}\|dG\|_{L^2(\mu_V)} .
+\]
+For every fixed derivative order and every fixed truncation of the inverse-$\beta$ expansion, the remainder of the connected coarse-link derivative has a spatially summable exponential bound at the corresponding inverse power of $\beta$.
+\item On a uniform weak log-coordinate patch, the remainder action is a sum of anchored interactions supported on balls, with exponentially summable diameter weights. For a smooth connection on a trivial periodic bundle, the classical term has the same continuum Yang--Mills marginal as the coarse Wilson action. Every fixed-loop scalar term can shift only that marginal (apart from constants).
+\end{enumerate}
+
+\emph{Proof.} The relative tree reconstruction expresses each free link by at most six plaquette factors and the held coarse links. The incidence bounds give a positive Wilson Hessian throughout the log-coordinate hull; the quantitative bound in the chosen cutoff is $S_{AA}\ge c_0I$ with $c_0>0.023$. Around the stationary field use $X_e=\sum_k w_e(k)\xi_k\partial_{A_k}$ with $w_e(k)=e^{-\kappa d(e,k)}$. Weighted radial integration by parts, the monotonic cutoff and the local Hessian bound give
+\[
+ \mathbb E_V\exp\bigl(c\beta\sum_k w_e(k)|\xi_k|^2\bigr)\le C .
+\]
+Fixed derivatives of a cutoff factor are integrated by temporarily replacing the finitely many touched factors $c$ by $c^\theta$, $0<\theta<1$. This preserves the support and radial estimate. Their transition events have exponentially small normalized weight. Consequently coordinate integration by parts yields the Gaussian moment recursion for $y=\sqrt\beta\,\xi$:
+\[
+ \mathbb E[y_i F(y)]
+ =\sum_j(H_*^{-1})_{ij}\mathbb E[\partial_jF(y)]
+   +\sum_{r=1}^M\beta^{-r/2}\sum_j(H_*^{-1})_{ij}\mathbb E[P_{jr}(y)F(y)]
+   +O(\beta^{-(M+1)/2}).
+\]
+Here $P_{jr}$ are the fixed local Taylor polynomials of the action and Haar logarithm. The inverse Hessian has exponentially summable rows. The recursion is triangular in the expansion order and degree of the moment, and its parity gives integer inverse-$\beta$ orders for smooth local observables. Applying the first nonconstant terms to $\partial_v S$ gives the displayed determinant/Haar force formula.
+
+For the covariance bound let $W=\beta S+\sum_p f(s_p)-\log J$, and use the one-form operator
+\[
+ L_1=(-\Delta+\nabla W\cdot\nabla)I+\operatorname{Hess}W.
+\]
+The cutoff is convex in $s$, not necessarily in $A$. Put $G_e=X_e\sum_p f(s_p)\ge0$. Relative log-chart integration by parts for compact $h$ gives
+\[
+ \mathbb E[h^2G_e]\le C\mathbb E h^2+
+      \frac{C}{\beta}\mathbb E|\nabla h|^2,\qquad
+ \mathbb E[h^2G_e^2]\le C\mathbb E(h^2+|\nabla h|^2).
+\]
+The first estimate absorbs the negative part of the cutoff Hessian; the second bounds the absolute local Hessian entries as a form. Thus
+$q_1(b)\ge\frac12\|\nabla b\|_2^2+c\beta\|b\|_2^2$.
+The scalar and one-form operators have a compactly supported smooth operator core: after multiplication by $e^{-W/2}$ their Schr\"odinger potentials dominate the inverse fourth power of the distance to the boundary. Testing a possible deficiency vector with a cutoff proportional to $e^{-t/\mathrm{dist}}$ proves dense range at a real resolvent point. Gradient intertwining therefore gives
+$\operatorname{Cov}(F,G)=\langle dF,L_1^{-1}dG\rangle$. Exponentially weighting the physical component index of the one-form inverse changes its Hessian form by at most $C\gamma^2(\|\nabla b\|_2^2+\beta\|b\|_2^2)$; the finite-range weight defect is absorbed for small fixed $\gamma$. This proves the spatial covariance estimate.
+
+Each coarse-link derivative of $\log\rho_\beta$ is a finite sum of cumulants of local score insertions and their derivatives. For a tuple of at least two derivative labels, splitting it along the longest edge of a minimal spanning tree makes every connected cumulant exponentially small in its diameter $D$. A fixed higher-order Taylor remainder is consequently bounded by both $C_L\beta^{-L-1}$ and $C_L\beta^M e^{-\gamma D}$. Their geometric mean gives an exponentially summable remainder of any prescribed fixed inverse power after taking sufficiently many expansion orders. Integrating the residual force on the radial coordinate segment and subtracting successive ball truncations yields the exact anchored action decomposition. The smooth-field marginal follows by the Taylor expansion of the exponentially local kernels, exact coarse gauge and hypercubic invariance, and the free Schur complement, whose leading Maxwell coefficient is one. \qed

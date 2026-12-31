@@ -1,0 +1,57 @@
+\paragraph{The many-field estimate after translation correction.}
+Fix physical period \(d\), separation \(0<\epsilon\leq1\), and a finite list
+\(w=(v_i,f_i)_{i=1}^n\) of fields of bounded weight. By multilinearity we
+normalize \(|v_i|\|f_i\|_{C^j}=1\). The original many-separated estimate, before
+the translation correction, reads
+\[
+ |\omega_d(w_J)|\leq e^{Cd^4}A^{|J|},
+ \qquad A=C_0\epsilon^{-K},\qquad K\geq33,
+\]
+for every subword \(w_J\). The translation scalar correction is
+\(D=C-PC\), with \(P\) the original translation average. On separated
+supports its multilinear coefficients of order at least two vanish: every
+such term contains test derivatives at a common site. The remaining
+deterministic singleton \(D_i\) is zero in odd parity. Thus
+\[
+ \bar\omega_d(w)=
+ \sum_{J\subset\{1,\ldots,n\}}\omega_d(w_J)
+       \prod_{i\notin J}D_i .
+\]
+The subtracted singleton value of a translate supported in a fixed unit
+cube is uniformly bounded by the original one-field estimate. Partition the
+torus into \(O(d^4)\) fixed-size smooth boxes with bounded derivatives.
+Each box meets at most \(C\epsilon^{-4}\) of the separated supports, by
+packing disjoint \(\epsilon/2\)-balls. The same bound holds after a common
+translation. Consequently
+\[
+ \sum_i |D_i|\leq C d^4\epsilon^{-4}.
+\]
+Centering a field by its continuum one-point value adds a deterministic
+even singleton and obeys the same bound. There is no separate estimate on
+the divergent scalars \(C\) and \(PC\).
+Combining the subword bound with the exact coefficient formula gives
+\begin{align*}
+ |\bar\omega_d(w)|
+ &\leq e^{Cd^4}
+       \sum_{J} A^{|J|}\prod_{i\notin J}|D_i|\\
+ &=e^{Cd^4}A^n\prod_i(1+|D_i|/A)\\
+ &\leq e^{Cd^4+A^{-1}\sum_i|D_i|}A^n
+ \leq \exp(C'd^4)A^n .
+\end{align*}
+Restoring the profile and label norms gives the corrected many-field
+estimate with one extensive factor. The bound uses the same selected
+normalized functional throughout.
+
+\paragraph{Period representatives.}
+Let \(q:V_{\rm raw}\to V\) be the quotient by the continuum null space.
+The finite lifted right-angle group, together with the antilinear reflection,
+acts on each weight filtration and intertwines \(q\). Average a
+complex-linear section over this finite group; the conjugations by antilinear
+elements are complex-linear. Choosing invariant complements of successive
+weight layers makes the sections compatible. Their union \(j:V\to V_{\rm raw}\)
+is equivariant and \(qj=1\). At every finite period use the original
+correlations with each label replaced by \(jv\). On a fixed finite set of
+labels, \(j\) has a fixed norm and weight bound, which the corrected
+many-field estimate absorbs. Reflection and discrete rotations intertwine
+exactly, and the continuum limit is the original quotient correlation
+because \(qj=1\).

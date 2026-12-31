@@ -1,0 +1,53 @@
+\paragraph{Generators of the physical Hilbert space.}
+The field space at weight three consists of the six bilinears $X_\alpha\cdot X_\beta$ with $\alpha<\beta$; at weight $7/2$ it consists of the 24 strengths $F_p\cdot X_\alpha$. We show that the strengths generate the bilinears themselves on the selected common law. This is a norm approximation, not just a short-distance coefficient identity.
+
+At an interior ordinary scale $q$, take two thin profiles with disjoint supports, at relative distance comparable to $a_q$. Let $G_s(I)$ denote a marked array of a nonempty subset of these labels, assigned to the ancestor of one common root. This reassignment carries its support and old owners along; spare cover pays the sum over former roots. The actual step gives
+\[
+ G_s(I)=T_sG_{s+1}(I)+B_s(I),\qquad
+ |B_s(I)|\le P_q^C\sum_{\pi:\,|\pi|\ge2}\prod_{A\in\pi}|G_{s+1}(A)|.
+\]
+There is only one root, so there is no child-count factor. For readings $P$ through weight $v$, put $M_s=PT_sD_{s+1}$ and $D_s=T_sD_{s+1}M_s^{-1}$, where $PD_s=1$. These one-root lifts use the zero-reading estimate $L^{-v-1}$ and the leading compact reading $L^{-w}H_w$. For $c_s=PG_s$ the remainder $Q_s=G_s-D_sc_s$ satisfies
+\[
+ c_s=M_sc_{s+1}+z_s,\qquad Q_s=(1-D_sP)(T_sQ_{s+1}+B_s).
+\]
+If $v+1/2<\theta\le v+1-\epsilon$ and the forcing is bounded by $P_q^C M_{s,q}^{-\theta}$, the remainder and $z_s$ have this bound. The single linear condition
+\[
+ c_q+\sum_{i<q}(M_i\cdots M_{q-1})^{-1}z_i=0
+\]
+(starting at the first scale admitting the readings) gives the same estimate for $c_s$ by summing backwards from that scale.
+
+For a fixed profile $\psi$ of integral one, the condition determines a unique actual coefficient $d$ of the thin field $O(d,\psi)$. In fact the projected Wick recurrence in the ordinary window has
+$C_t=T C_{q'}T^T+N$. In its connected coefficient the $N$-lines connect the incident labels. Each line $T C_{q'}T^T$ is bounded, in the units of scale $q$, by $P_q^C R^{-\Delta-\Delta'}$ with $R=M_{q',q}$. Undoing the Wick order and reading finite radial jets therefore gives
+\[
+       d=\mu_\psi^{-1}(\tau^0)_{\le v}+O(P_q^CR^{-1/2}),
+\]
+where $\tau^0$ is the connected free contraction coefficient and $\mu_\psi$ is the triangular polynomial translation map. Invertibility follows because a unit coefficient in the kernel of the tuning condition would have all normalized readings bounded by $P_q^C R^{v-\theta}$, contradicting the invertibility of $\mu_\psi$. The scalar term is the sum of the actual connected scalar extractions.
+
+Apply this with $v=3$, input weights $7/2$ and singleton subtraction thresholds $5/2$. There is no odd field below weight $7/2$. For the same spatial curvature plane $p=(1,2)$ the free contraction at separation $re_4$ has value $4/(\pi^2r^4)$; the remaining two spinors give $X_\alpha\cdot X_\beta$. The single spinor contraction, leaving two curvatures, has weight four and is not read. Six choices of $\alpha<\beta$ thus give a uniformly invertible perturbation of the weight-three reference basis. The actual thin residual
+\[
+ X_o=O(c_1,\phi_1)_oO(c_2,\phi_2)_o-O(d,\psi)_o-N_o
+\]
+has the reflected norm bound
+$\|[X_oW]\|\le C_W P_q^C M_{0,q}^{-4+8\epsilon}$ beside each fixed separated word $W$. This is the many-cell bound with the actual common scalar and owner weights, followed by the chessboard inequality. A finite-dimensional absorption gives the same bound for any unit thin bilinear modulo strength-pair words; single-label tuning replaces $\psi$ by any uniformly bounded thin profile. The macroscopic partition contains $O(M_{0,q}^4)$ cells and its weight-three transport coefficient is at most $CM_{0,q}^{-1+\epsilon}$. The norm error is therefore at most $P_q^CM_{0,q}^{-1+9\epsilon}\to0$. The thin strengths are the original reference strengths after the invertible weight-$7/2$ transport, with no lower positive odd label.
+
+At weight four use pairs of strengths or of bilinears, now tuning through weight four. The two-spin contraction of $(F_p\cdot X_2)(F_r\cdot X_4)$ supplies all $F_p\cdot F_r$ modulo two-spin terms. The bilinear pairs supply the three free spin-derivative representations modulo total derivatives and the equations of motion. The actual increasing null relation is obtained by the same finite filtered equation donors, including the profile-derivative coordinate, transported from the special prefix by the ordinary inverse and zero-reading estimates. Its normalized null space converges to the free null space. Thus the actual tuned coefficients and the null relations span the weight-four quotient. Here the thin remainder is $P_q^CM_{0,q}^{-5+8\epsilon}$, again giving $P_q^CM_{0,q}^{-1+9\epsilon}$ after macroscopic transport. Combined with the cubic and higher generation this reduces any separated word to words of the 24 strengths and numbers, successively beside the other fixed labels.
+
+For a separated positive-time word, deleting strips of nearly equal times changes its reflected norm by a quantity tending to zero: the reflected kernel on these supports is bounded and smooth since every spacetime diagonal is avoided. A finite smooth partition of the remaining domain into disjoint time slabs, followed by product-test approximation, puts it in the closure of the real-time cyclic span. The same holds almost everywhere in the physical direct integral: take a countable dense family of word sections and choose approximants with summable squared norm errors before decomposing. Hence the 26 fields of the statement are cyclic in the selected vacuum sectors.
+
+\paragraph{Domain and charge normalization.}
+In each such sector choose the algebraic span $\mathcal D$ of the real-time Schwartz words of the 26 fields on the vacuum. It is dense and field- and Poincar\'e-invariant by the energy and covariance estimates. It lies in $\bigcap_kD(H^k)$. The target charge maps have values in the Hilbert space; their weak algebra does not require their images to be in this smaller cyclic domain.
+
+The actual old enclosing fluxes on the common positive-time core have the reflected adjoints and nested algebra
+\[
+ \{Q^0_\alpha,Q^{0\dagger}_\beta\}
+       =a(HI+\mathbf P^{\rm old}\cdot\boldsymbol\sigma)_{\alpha\beta},
+ \qquad \{Q^0_\alpha,Q^0_\beta\}=0.
+\]
+The core is heat invariant and dense. Apply $e^{-tH}$ before approximating and let $t\downarrow0$ to obtain a core for every positive power of $H$. The charge identity bounds both adjoint rows by $\sqrt{2a}\|H^{1/2}\psi\|$; the closures are mutual reflected adjoints, as is seen by commuting the adjoint through the heat operators and taking the graph limit. They map $D(H^{s+1/2})$ into $D(H^s)$, so the algebra holds with the closed rows on $D(H)$. The common-law generation and vacuum-sector decomposition transport these graphs and the positive-energy representation together.
+
+In the matrices of the statement the old charge conjugation is $C_{\rm old}=-C$. The real change of spin frame $-\gamma_5\gamma_4$ exchanges the chiralities and transports the old star to $-(C\gamma_3)^T$ (the latter uses target time index 3). The target row is
+\[
+ Q=-\sqrt{2/a}\,\bar Q^0=\sqrt{2/a}\,\varepsilon(Q^0)^*,
+ \qquad \varepsilon=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\]
+It has mixed algebra $2(HI-\mathbf P^{\rm old}\cdot\boldsymbol\sigma)$, exactly the stated lower-index momenta. The same factor $\sqrt{2/a}$ multiplies both current coefficients: if the Euclidean current has coefficients $u_1,u_2$ of $\gamma(F)\gamma_\mu X$ and $F_{\mu\nu}\gamma_\nu X$, their target full-index coefficients are proportional to $u_1/2-u_2/4$ and $u_2/4$. This common normalization follows from the physical current, not an independent normalization of the charge.

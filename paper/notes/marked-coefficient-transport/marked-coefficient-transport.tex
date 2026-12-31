@@ -1,0 +1,50 @@
+\section*{Marked coefficients on the selected gauge chart}
+It is useful to keep the gauge marginal and the fermionic Wick operation in the same finite expression. Fix a component of the selected history, with all the retained coarse links, frame and instruction variables held. Its actual selected affine gauge rows have the form
+\[
+ F(a)=La+f,\qquad A=L^\top L,\quad j=L^\top f .
+\]
+Here the active coordinates and their local inverse column bank $R_0$ are those of the selected construction. On the protected branch put $C=(R_0+R_0^\top)/2>0$, $m=-R_0^\top j$, and $g=y^{-1/2}$. In the raw link chart $a=m+gz$, the actual action separates as
+\[
+ E(z)=E_{\rm rem}(z)+gz^\top(Am+j)+\tfrac12g^2z^\top Az,
+\]
+where $E_{\rm rem}$ retains the full physical row remainder. Thus the normalized Gaussian for $z$ has precision $Q=g^2C^{-1}$. The remaining scalar of the physical chart contains
+\[
+ \exp\!\left\{-\beta E_{\rm rem}(z)-\beta gz^\top(Am+j)
+        -\tfrac12\beta g^2z^\top(A-C^{-1})z\right\}.
+\]
+The normalized determinant factor, the Haar Jacobian, original conditional noise and instruction weights, and the scalar of the occupied transfer occur in this remaining scalar, not in a second Gaussian law. In the activity expansion one uses the actual selected factors of this product. In particular an exponential already expanded as $1+(e^X-1)$ must not be multiplied by $e^X$ again.
+
+\subsection*{Occupied transfer and Wick reading}
+For the occupied transfer let $P,H$ be the actual compatible fine and coarse projections, $B_0=1+C_{\rm gr}$ the input graph, and
+\[
+ \mathcal A(u,w)=A_F B_0 u+A_G w,
+ \qquad (K,T)=\mathcal A^{-1},
+ \qquad d_{\mathcal A}=\det\mathcal A .
+\]
+On the compatible chart the outgoing graph is $Y=-TA_GH$ and its correction relative to the chosen reference is the exterior two-form $D$. A newly measured raw creation end $x$ is mapped to $TA_Fx$; an old projected end retains its original argument projection. The pair kernel is the ordered contraction with $M=B_0KA_F$ (creation then removal) or $1-M$ (reverse order). These are different readings of the same transfer, not independently normalized fields.
+
+For example, write a marked lowest odd field at a root as $\sum_a v_a X_a$, where $v_a$ is its actual curvature/profile/renormalization coefficient on the raw links. For a retained old/comparison word $w$ let $W(w)$ be its Wick polynomial on the exterior algebra of formal occurrence keys, and let $\mathcal T$ be the actual open transfer. If $\delta_a$ denotes left contraction by the genuine ordered pair kernel on occurrence keys, the one-mark receiver is
+\[
+ S(z)e^D\sum_a v_a(z)\,
+ \mathcal T\bigl(e_a\wedge W(w)+\delta_aW(w)\bigr).
+\]
+The contraction is before $\mathcal T$, since distinct input occurrences can have the same output image. The common scalar $S$ here is the selected scalar described above, including the actual determinant. This formula includes contractions from the measured letter into the old word. With no old letters the coefficient of output degree one reduces to the true single open row; $D$ contributes only in higher degree.
+
+\newpage
+\section*{Marginal and response}
+Form the union $I$ of all physical Gaussian coordinates read by the complete coefficient, including its scalar, test predicates, occupied paths and any shared pair. The unused entries can be integrated before the signed coefficient is bounded:
+\[
+ \int\rho_{Q,\beta}(z)\,R(z_I)\,dz
+ =\int\rho_{g^2(C_{II})^{-1},\beta}(z_I)\,R(z_I)\,dz_I .
+\]
+This is the principal covariance marginal of the same selected law, not the inverse of the principal precision block. The identity follows by completion of the square in the unused variables with the normalized determinant identity. For complex $\beta$ the absolute-integrability comparison uses the positive real normalized density; its finite-dimensional factor is $(|\beta|/\Re\beta)^{d/2}$. Eliminating the unused coordinates by the \emph{signed} marginal before estimating the coefficient charges only the used dimension.
+
+For a local protected coarse-field variation, differentiate the reduced normalized marginal after this identity. Its density score is
+\[
+ s_Q=\tfrac12\operatorname{Tr}(Q^{-1}\dot Q)
+         -\tfrac\beta2 z^\top\dot Qz .
+\]
+A full-coordinate score need not depend only on the used coordinates. Its conditional integral, not its pointwise value, is the reduced score. The first derivative of the coefficient is the integral of $\dot R+s_Q R$ (with the original hold-coordinate Jacobian and physical product derivatives). This is why a connection between a curvature reading and a spin end on one chart cannot be replaced by the product of two separately averaged readings. In particular the quadratic Gaussian correction contains the cross term $\beta^{-1}\sum_{ij}(Q^{-1})_{ij}\partial_i k\,\partial_j E$ for the actual curvature coefficient $k$ and open row $E$.
+
+\subsection*{Connected coefficient}
+The regular connected coefficient is obtained from the formal regular activity logarithm after these actual component integrals. Its inverse unmarked series has empty activity coefficient one; it is not a division by the physical vacuum partition or a single selected component coefficient. Flagged packing and the exclusion restoration retain their original support incidence.

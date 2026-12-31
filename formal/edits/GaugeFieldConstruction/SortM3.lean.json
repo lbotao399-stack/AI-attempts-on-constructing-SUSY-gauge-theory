@@ -1,0 +1,3 @@
+{"upstream": "2e209dfce308d9d77a6157efe68128133dd33d66d726347978d34e2b223f8b67", "result": "c1a803bca65ffbea977760adb56fdca528697c72cb9db13b54b8d9b203eadd41", "edits": [[52, 0, 0, " calm(V:Orbit n)(c:Scree.Rot): sauce false false (Scree.phaseU _ c) (F V)=F V\n"],
+ [54, 70, 70, ",fun i c=>?_"],
+ [61, 0, 0, " rotate_left\n · apply Subtype.ext; change sauce false false (Scree.phaseU _ c) (fair _).val=(fair _).val\n   rw[pie_s _ S (t.lit _),show sauce false false (Scree.phaseU _ c) (κ (K i))=κ (sauce false false (Scree.phaseU _ c) (K i)) from plower ..,t.calm]\n"]]}

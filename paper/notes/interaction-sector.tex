@@ -1,0 +1,39 @@
+\paragraph{Interaction in almost every vacuum sector.}
+Let $\omega=\int\omega_s\,dP(s)$ be the decomposition furnished by the vacuum center, and let $w_n$ be one of the eight words in the preceding short-distance tests (one charged bilinear pair, one odd four-point word, and its six pairs). Write its limiting mean as $A$. A translated reflected copy of $w_n$ forms a doubled value in the same selected law. In a sector its value is a heat pairing of the vector created by $w_n$:
+\[
+ \langle v_{s,n},e^{-\tau_n H_s}v_{s,n}\rangle
+ \;\geq\; |\langle\Omega_s,v_{s,n}\rangle|^2
+ \;=\;|\omega_s(w_n)|^2 .
+\]
+Here the profiles are translated to a strictly ordered positive-time slab before making the vector, and $\tau_n>0$. The inequality follows from the projection onto the invariant vacuum, as the heat operator is positive and equals one on $\Omega_s$. The averaged mean and reflected-square upper estimate therefore give
+\[
+ \int \big|\omega_s(w_n)-A\big|^2\,dP(s)\longrightarrow0 .
+\]
+Taking a common subsequence with summable squared errors for the eight words gives their pointwise limits in almost every sector. All eight limits refer to one state and one scale sequence.
+
+For the odd four-point function, the six paired limits and the four-point limit obey the nonzero signed difference calculated above. Thus the pairing identity cannot hold at every finite scale in such a sector. At a scale where it fails, expand the four normalized odd labels in the target strength basis. The difference is multilinear in the four slots, since each paired product uses each slot exactly once. At least one four-tuple of strength labels has nonzero difference. The Euclidean Wick factors are the same nonzero product in the full word and in each pairing. If the real-time pairing identity held for every set of tests, uniqueness of the analytic continuation of its boundary distributions would give the same Euclidean identity. The nonzero Euclidean difference excludes this.
+
+For the bilinear pair, the connected subtraction does not change the logarithmic limit. Indeed, in each sector a one-point functional is constant in space-time, so $f_r(x)=f(x/r)$ contributes its factor $r^4$. The subtracted product, after multiplication by $r^{-2}\log^2r$, is of order $r^6\log^2r$ and tends to zero. We hence obtain, for the single reflected pair $f,g$ chosen above,
+\[
+ r_n^{-2}\log^2r_n\,
+ E_s(f_{r_n},g_{r_n})\longrightarrow c\ne0 ,
+\]
+where $E_s$ is the connected Euclidean two-point function. In particular its real-time connected two-point function $W_s$ is not identically zero: the zero boundary distribution has the zero analytic continuation.
+
+We show that no nonzero pure-power scaling limit of $W_s$ can exist. By positive energy, a compact earlier test $g$ can be slid in the imaginary-time direction to a real-time Schwartz test $G$ using the multiplier $e^{-tE}$ on $E\geq0$. The reflected test $f$ slides to the conjugate test $\overline G$. The same identity at scale $r$ gives
+\[
+ E_s(f_r,g_r)=W_s(\overline G_r,G_r),
+ \qquad \int G=\int g\ne0 .
+\]
+Suppose a finite limit $\Lambda$ of $r^{-d}W_s(F_r,H_r)$ exists for all pairs of Schwartz tests. If $d>2$, multiplication by $r^{d-2}\log^2r$ contradicts $c\ne0$. If $d\leq2$, multiplication of the displayed logarithmic limit by $r^{2-d}/\log^2r$ gives $\Lambda(\overline G,G)=0$.
+
+For completeness the last equality forces $\Lambda$ to vanish everywhere. Normalize $G$ to integral one and let $B_r h$ be the centered vector created by the scaled bilinear test, with factor $r^{-d/2}$. Positivity gives
+$\|B_rh\|^2=r^{-d}W_s(\overline h_r,h_r)$.
+Convolving with the rescaled test $G$ at a fixed relative scale $\eta>0$ and integrating the first-derivative remainder yields
+\[
+ \|B_r h\|
+ \leq \|h\|_1\,\eta^{d/2-4}\|B_{r\eta}G\|
+ +\eta\sum_\mu \left(\int |x_\mu G(x)|\,dx\right)
+        \|B_r(\partial_\mu h)\| .
+\]
+First take $r\downarrow0$. The first term vanishes, and every derivative norm has a finite limit under the hypothesized power law. Then let $\eta\downarrow0$. All limiting vector seminorms vanish, so Cauchy--Schwarz gives $\Lambda=0$. This contradiction excludes a nonzero pure-power limit without needing logarithmic limits for arbitrary pairs of tests in every sector.

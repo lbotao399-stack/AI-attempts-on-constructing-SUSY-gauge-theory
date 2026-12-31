@@ -1,0 +1,91 @@
+\section*{The reflection core and time ordering}
+
+Let $W$ be the selected Euclidean functional on compactly supported
+words with pairwise disjoint supports. Denote by $r$ the actual reflected
+adjoint: reverse the full word, apply the adjoint to each label and
+reflect and conjugate the profiles, with the physical graded signs. Use the negative-time
+half-space. There are two natural classes of words:
+\[
+\begin{split}
+\mathcal D_-&=\{(v_i,f_i)_{i=1}^k:\ 
+   \operatorname{supp}f_i\subset\{t<0\},   \operatorname{supp}f_i\cap\operatorname{supp}f_j=\varnothing
+   \ (i\ne j)\},\\
+\mathcal T_-&=\{F\in\mathcal D_-:\ 
+   \text{the time projections of the supports are strictly ordered}\}.
+\end{split}
+\]
+The field order in $\mathcal T_-$ is the decreasing-time order. The
+supports of a word in $\mathcal D_-$ can overlap in time. In particular a
+stress-current flux on a disjoint spatial shell is naturally a word in
+$\mathcal D_-$.
+
+\paragraph{The broad carrier.}
+On the linear span of $\mathcal D_-$ define the reflected form by
+\[
+   ([F],[G])=W(rF\,G).
+\]
+Each reflected pair consists of disjoint supports, since the two
+words are in opposite open half-spaces. The selected finite-period
+positive ray passes to this form by evaluating the finite sum
+\[
+   \sum_{i,j}\overline{z_i}z_j W(rF_iF_j)
+\]
+on the same selected sequence. It is nonnegative and real; polarization
+gives Hermiticity. Quotient by its null space and complete. The empty
+word has norm one and gives the vacuum $\Omega$. In particular the
+vector pairing with $\Omega$ is the original selected functional, not a
+separately normalized read.
+
+The inclusion of $\mathcal T_-$ into $\mathcal D_-$ preserves every
+finite Gram matrix. It therefore induces an isometry from the completed
+timed carrier into the broad carrier, with image the closed span of
+timed vectors. Surjectivity is a later conclusion. Use the broad
+carrier for the simultaneous lower-field approximants in the stress
+Ward identity and for the positive heat semigroup. The multiple-cell
+estimates control the reflected pairs of finitely many broad exterior
+words uniformly under earlier shifts: a single cell mesh at each
+fixed compact roster can be offset to avoid the enlarged support
+intervals. Small shifts converge by the uniform compact seminorm
+estimate. The resulting contraction and spatial unitary extensions act
+on the broad completion.
+
+\paragraph{Postpoint identification of the carriers.}
+Suppose the broad reconstruction has now supplied the smooth
+off-diagonal Euclidean point kernels of the selected $W$. Fix a word
+$F=(v_i,f_i)_{i=1}^k$ in $\mathcal D_-$ with homogeneous parity labels.
+Let $K_i=\operatorname{supp}f_i$ and $K=\prod K_i$.
+For $h>0$, choose a nonnegative smooth time partition of unity subordinate
+to intervals of length at most $2h$ along the $h$-grid over the time
+projections of all $K_i$. Expand $F$ by multiplying each profile by its
+partition functions. When the chosen intervals have pairwise disjoint
+closures, graded permutation arranges the resulting word into a timed
+one. Let $F_h$ be the sum of these terms with their exact signs.
+
+The omitted terms have their original order. Their combined product test
+$b_h$ satisfies
+\[
+ |b_h(x_1,\ldots,x_k)|\leq \prod_i|f_i(x_i)|,
+ \qquad
+ \operatorname{supp} b_h\subset
+ K\cap\bigcup_{i<j}\{|t_i-t_j|\leq4h\}.
+\]
+Time coincidence sets have Lebesgue measure zero, so dominated
+convergence gives $\|b_h\|_{L^1(K)}\to0$.
+
+Reflecting the first factor in the Gram form gives a finite expansion
+of the same $(2k)$-point selected kernel. All coordinates in
+$K\times rK$ are mutually separated: the $K_i$ are disjoint, and the two
+halves have positive separation from the reflection plane.
+The kernel is therefore bounded by some $C_F$ on this fixed compact set.
+Consequently
+\[
+ \|[F]-[F_h]\|^2
+   \leq C_F\|b_h\|_{L^1(K)}^2\longrightarrow0.
+\]
+Split mixed-parity labels into their even and odd parts and apply the
+same argument by linearity. Since the broad words generate their
+completion, the isometric inclusion of the timed carrier is onto.
+
+The order is thus reflection core, broad motion and cone, broad smooth
+kernels, and finally timed density. The construction uses only
+representations of the same selected $W$.
