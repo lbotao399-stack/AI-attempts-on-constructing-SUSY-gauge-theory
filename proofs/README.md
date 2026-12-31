@@ -109,11 +109,11 @@ A statement without an entry is proved in the article itself.
 |---|---|
 | Proposition 12.1 | [proof](../n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md); [extension to all fields](../n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md); [construction of the algebra](../n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md) |
 | Lemma 12.2 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md) |
-| Proposition 12.3 | [proof of the index with seams](../n1/research/overlap_adjoint_20261205/nonabelian_center_index.md); [up to their normalization](../n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md) |
-| Proposition 12.4 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_color_seams_dec30.md) |
+| Proposition 12.3 | [proof of the index with seams](../n1/research/overlap_adjoint_20261205/nonabelian_center_index.md) |
+| Proposition 12.4 | [complete proof for one step](../n1/research/overlap_adjoint_20261205/overlap_color_seams_dec30.md); [sum over the levels](../proofs/matter/energy.md) |
 | Lemma 12.5 | [proof of the energy theorem](../n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md) |
-| Proposition 12.6 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md) |
-| Theorem 12.7 | [pass to subsequences](../n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) |
+| Proposition 12.6 | [complete proof](../n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md); [proof](../proofs/matter/energy.md) |
+| Theorem 12.7 | [proof](../proofs/matter/energy.md); [pass to subsequences](../n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md) |
 
 ## 13. Rotations and the theory on Minkowski space
 

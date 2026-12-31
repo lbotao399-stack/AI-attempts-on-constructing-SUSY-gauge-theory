@@ -29,6 +29,8 @@ number in a note, use the proof listed here. Do not add new citations of this ki
 
 [Limits](matter/limits.md), §10, has one line for each note.
 
+The note on the vacuum energy uses steps of constant ratio. [Energy](matter/energy.md) carries it to the growing schedule.
+
 ## What is still assumed
 
 The proofs above are complete relative to the following statements. Each is stated precisely at the place given. Whoever
